@@ -1717,8 +1717,8 @@
    ]
   },
   "SAA-D-041": {
-   "stem": "Una empresa necesita certificados públicos gratuitos de renovación automática TLS para su distribución Application Load Balancer y CloudFront. ¿Qué servicio les proporciona?",
-   "explanation": "ACM emite certificados públicos sin cargo y los renueva automáticamente cuando se utilizan con servicios integrados como ELB y CloudFront. Para CloudFront el certificado debe ser solicitado en nosotros-este-1.",
+   "stem": "Una empresa necesita certificados TLS públicos gratuitos con renovación automática para su Application Load Balancer y su distribución de CloudFront. ¿Qué servicio los proporciona?",
+   "explanation": "ACM emite certificados públicos sin costo y los renueva automáticamente cuando se usan con servicios integrados, como ELB y CloudFront. Para CloudFront, el certificado debe solicitarse en us-east-1.",
    "options": [
     "AWS CloudHSM",
     "AWS Secrets Manager",
@@ -1728,17 +1728,17 @@
   },
   "SAA-D-042": {
    "stem": "Una empresa quiere que sus puntos de recuperación de AWS Backup sean inmutables para que incluso un administrador no pueda eliminarlos antes de que termine su retención. ¿Qué debe utilizar?",
-   "explanation": "Vault Lock en modo de cumplimiento hace que los puntos de recuperación escriban una vez, lea muchos: después del período de gracia nadie, incluido el usuario raíz, puede cambiar el bloqueo o eliminar copias de seguridad temprano. Un denegar IAM puede ser eliminado por un administrador.",
+   "explanation": "Vault Lock en modo de cumplimiento convierte los puntos de recuperación en datos de escritura única y lectura múltiple: después del período de gracia nadie, incluido el usuario raíz, puede cambiar el bloqueo ni eliminar las copias de seguridad antes de tiempo. Un administrador puede eliminar una denegación de IAM.",
    "options": [
-    "Una regla de ciclo de vida que mueve copias de seguridad al almacenamiento en frío",
+    "Una regla de ciclo de vida que mueve las copias de seguridad a almacenamiento en frío",
     "AWS Backup Vault Lock en modo de cumplimiento",
-    "Copia de las copias de seguridad de la sección transversal a una segunda bóveda",
-    "Una política IAM que niega backup:DeleteRecoveryPoint"
+    "Copiar las copias de seguridad entre regiones a un segundo almacén de copias de seguridad",
+    "Una política de IAM que deniegue backup:DeleteRecoveryPoint"
    ]
   },
   "SAA-D-043": {
-   "stem": "Una empresa está construyendo un lago de datos en S3 y quiere gestionar permisos de tabla, columna y fila de fino nivel para los usuarios de Athena y Redshift Spectrum en un solo lugar. ¿Qué servicio es adecuado?",
-   "explanation": "Lake Formation establece el lago de datos y gobierna centralmente el acceso fino en las tablas Glue Data Catalog para los servicios de análisis integrados. Macie encuentra datos sensibles pero no otorga acceso.",
+   "stem": "Una empresa está construyendo un lago de datos en S3 y quiere gestionar permisos detallados a nivel de tabla, columna y fila para los usuarios de Athena y Redshift Spectrum desde un solo lugar. ¿Qué servicio es adecuado?",
+   "explanation": "Lake Formation configura el lago de datos y administra de forma centralizada el acceso detallado a las tablas de Glue Data Catalog para los servicios de análisis integrados. Macie detecta datos confidenciales, pero no concede acceso.",
    "options": [
     "AWS Config",
     "Grupos de usuarios de Amazon Cognito",
@@ -1748,62 +1748,62 @@
   },
   "SAA-D-044": {
    "stem": "Un instituto de investigación comparte un gran conjunto de datos públicos en S3 y quiere que las personas que lo descargan paguen los cargos de solicitud y transferencia de datos. ¿Qué debe permitir?",
-   "explanation": "Con el solicitante paga al solicitante, que debe ser un usuario autenticado de AWS, paga solicitudes y datos descargados, mientras que el propietario paga por el almacenamiento.",
+   "explanation": "Con Requester Pays, el solicitante, que debe ser un usuario autenticado de AWS, paga las solicitudes y los datos descargados, mientras que el propietario paga el almacenamiento.",
    "options": [
     "S3 Intelligent-Tiering",
-    "Solicitante paga en el bucket",
-    "Replicación de la región",
-    "S3 Transfer Acceleration endpoint"
+    "Requester Pays en el bucket",
+    "Replicación entre regiones",
+    "Punto de conexión de S3 Transfer Acceleration"
    ]
   },
   "SAA-D-045": {
-   "stem": "Un equipo ejecuta contenedores en Amazon ECS en EC2 y quiere que la capacidad EC2 del clúster crezca y se encoge automáticamente a medida que se agregan o eliminan tareas. ¿Qué debe utilizar?",
-   "explanation": "Los proveedores de capacidad con escalado gestionado ajustan el grupo de escalado automático basado en la capacidad que necesitan las tareas. Alternativamente, Fargate elimina las instancias en conjunto.",
+   "stem": "Un equipo ejecuta contenedores en Amazon ECS sobre EC2 y quiere que la capacidad EC2 del clúster aumente y disminuya automáticamente conforme se agregan o eliminan tareas. ¿Qué debe utilizar?",
+   "explanation": "Los proveedores de capacidad con escalado administrado ajustan el grupo de Auto Scaling según la capacidad necesaria para las tareas. Como alternativa, Fargate elimina por completo la necesidad de instancias.",
    "options": [
-    "AWS Batch ambientes de computación en lugar de las tareas de servicio ECS",
-    "Un proveedor de capacidad ECS con escalado gestionado en un grupo de escalado automático",
-    "Un grupo de escalado automático de tamaño fijo con suficiente capacidad para la hora pico",
-    "Una función programada de Lambda que redimensiona el cluster una vez por hora"
+    "Entornos de cómputo de AWS Batch en lugar de las tareas del servicio ECS",
+    "Un proveedor de capacidad de ECS con escalado administrado en un grupo de Auto Scaling",
+    "Un grupo de Auto Scaling de tamaño fijo con suficiente capacidad para la hora pico",
+    "Una función de Lambda programada que cambia el tamaño del clúster cada hora"
    ]
   },
   "SAA-D-046": {
    "stem": "Un desarrollador borró accidentalmente elementos de una tabla DynamoDB hace 2 horas. ¿Qué característica, si está habilitada de antemano, permite restaurar la tabla a un momento antes de la eliminación?",
    "explanation": "PITR mantiene copias de seguridad continuas y restaura la tabla a cualquier segundo en la ventana de retención (hasta 35 días) en una nueva tabla. TTL elimina los elementos a propósito, no los protege.",
    "options": [
-    "Escalado automático de la capacidad de lectura",
-    "Recuperación puntual (PITR)",
+    "Escalado automático de capacidad de lectura",
+    "Recuperación a un momento dado (PITR)",
     "DynamoDB Accelerator (DAX)",
-    "Tiempo para vivir (TTL) en los artículos"
+    "Tiempo de vida (TTL) de los elementos"
    ]
   },
   "SAA-D-047": {
-   "stem": "Las nuevas instancias en un grupo de escalado automático necesitan varios minutos para cargar datos antes de poder servir el tráfico, y el escalado es demasiado lento durante los picos. ¿Qué característica reduce el retraso?",
+   "stem": "Las nuevas instancias de un grupo de Auto Scaling necesitan varios minutos para cargar datos antes de poder atender tráfico y el escalado horizontal es demasiado lento durante los picos. ¿Qué característica reduce el retraso?",
    "explanation": "Un grupo de reserva (warm pool) mantiene instancias ya inicializadas, detenidas o en ejecución, para que se incorporen al grupo mucho más rápido cuando aumenta la capacidad. Aumentar el tamaño máximo no acelera el lanzamiento de cada instancia.",
    "options": [
-    "Spot Instances en la plantilla de lanzamiento",
-    "Un tamaño máximo más grande en el grupo",
-    "Períodos de gracia de comprobación de salud más cortos en el grupo",
-    "Un estanque cálido de casos preinicializados"
+    "Instancias de spot en la plantilla de lanzamiento",
+    "Un tamaño máximo mayor para el grupo",
+    "Períodos de gracia más cortos para las comprobaciones de estado del grupo",
+    "Un grupo de reserva (warm pool) de instancias previamente inicializadas"
    ]
   },
   "SAA-D-048": {
    "stem": "Una cuenta de red posee una VPC. Las cuentas de aplicaciones en la misma organización deben lanzar instancias en sus subredes. ¿Qué servicio comparte las subredes?",
-   "explanation": "AWS RAM comparte subreds de un propietario de VPC a cuentas de participante (compartir VPC), por lo que se lanzan en una red gestionada centralmente. Peering conecta VPCs separados en lugar de compartir uno.",
+   "explanation": "AWS RAM comparte subredes del propietario de una VPC con cuentas participantes (VPC compartida), de modo que pueden lanzar instancias en una red administrada centralmente. El emparejamiento conecta VPC separadas, en lugar de compartir una.",
    "options": [
     "AWS Resource Access Manager (AWS RAM)",
-    "VPC entre cada par de cuentas",
-    "AWS Organizations tag policies",
-    "Puerta de entrada AWS Direct Connect"
+    "Emparejamiento de VPC entre cada par de cuentas",
+    "Políticas de etiquetas de AWS Organizations",
+    "Puerta de enlace de AWS Direct Connect"
    ]
   },
   "SAA-D-049": {
-   "stem": "Una red personalizada ACL en una subred pública permite HTTPS de entrada. Los clientes pueden conectarse pero no reciben respuestas. ¿Cuál es la causa más probable?",
-   "explanation": "Network ACLs son apátridas, por lo que el tráfico de retorno a los puertos efímeros de clientes debe ser permitido salir explícitamente. Grupos de seguridad permitirían el tráfico de retorno automáticamente.",
+   "stem": "Una ACL de red personalizada en una subred pública permite HTTPS entrante. Los clientes pueden conectarse, pero no reciben respuestas. ¿Cuál es la causa más probable?",
+   "explanation": "Las ACL de red no tienen estado, por lo que el tráfico de respuesta hacia los puertos efímeros de los clientes debe permitirse explícitamente en dirección saliente. Los grupos de seguridad permitirían automáticamente el tráfico de respuesta.",
    "options": [
-    "Las instancias carecen de un papel de IAM que permite el tráfico en",
-    "El grupo de seguridad no tiene regla de salida para el puerto HTTPS 443",
-    "La puerta de entrada de Internet está conectada a la tabla de ruta equivocada",
-    "La NACL no tiene regla de salida para puertos efímeros 1024 a 65535"
+    "Las instancias carecen de un rol de IAM que permita tráfico entrante",
+    "El grupo de seguridad no tiene regla saliente para el puerto HTTPS 443",
+    "La puerta de enlace de Internet está asociada a la tabla de rutas equivocada",
+    "La NACL no tiene una regla saliente para los puertos efímeros 1024 a 65535"
    ]
   },
   "SAA-D-050": {
@@ -1811,44 +1811,44 @@
    "explanation": "Macie identifica datos sensibles como PII y datos financieros en S3 y emite hallazgos a EventBridge, donde la automatización puede etiquetar o mover objetos. GuardDuty S3 Protection detecta acceso sospechoso, no contenido de datos.",
    "options": [
     "Habilitar Amazon GuardDuty S3 Protection en la cuenta",
-    "Enciende los registros de acceso del servidor S3 y léelos manualmente",
-    "Ejecutar Amazon Macie trabajos de descubrimiento y actuar en los hallazgos",
-    "Use AWS Trusted Advisor checks en cada bucket S3"
+    "Activar los registros de acceso del servidor de S3 y leerlos manualmente",
+    "Ejecutar trabajos de detección de Amazon Macie y actuar según los hallazgos",
+    "Usar las comprobaciones de AWS Trusted Advisor en cada bucket de S3"
    ]
   },
   "SAA-D-051": {
-   "stem": "Dos VPCs en la misma Región, propiedad de diferentes equipos con CIDRs no superpuestas, necesitan conectividad privada entre sí. ¿Cuál es la opción más simple?",
-   "explanation": "VPC pare conecta dos VPCs en privado sin ninguna puerta de entrada adicional para funcionar. Transit Gateway paga con muchos VPCs, y VPN y Direct Connect son para enlaces en locales.",
+   "stem": "Dos VPC de la misma región, pertenecientes a equipos diferentes y con CIDR que no se superponen, solo necesitan conectividad privada entre sí. ¿Cuál es la opción más sencilla?",
+   "explanation": "El emparejamiento de VPC conecta dos VPC de forma privada sin otra puerta de enlace que administrar. Transit Gateway resulta rentable cuando hay muchas VPC, y VPN y Direct Connect se usan para enlaces con el entorno local.",
    "options": [
-    "Una conexión de pares VPC",
+    "Una conexión de emparejamiento de VPC",
     "AWS Transit Gateway con VPN",
     "Dos túneles de VPN de sitio a sitio",
-    "Puerta de entrada AWS Direct Connect"
+    "Puerta de enlace de AWS Direct Connect"
    ]
   },
   "SAA-D-052": {
-   "stem": "Una empresa quiere datos de clickstream capturados y cargados en Amazon S3 en tiempo casi real, batidos y comprimidos, sin código de consumo para escribir o servidores para ejecutar. ¿Qué servicio es adecuado?",
-   "explanation": "Amazon Data Firehose (antes Kinesis Data Firehose) buffers, transforma y comprime opcionalmente, y entrega datos de streaming a S3, Redshift, OpenSearch y otros destinos, gestionados completamente. Kinesis Data Streams necesita código de consumo para aterrizar datos en S3.",
+   "stem": "Una empresa quiere capturar datos de secuencias de clics y cargarlos en Amazon S3 casi en tiempo real, agrupados por lotes y comprimidos, sin escribir código de consumidor ni ejecutar servidores. ¿Qué servicio es adecuado?",
+   "explanation": "Amazon Data Firehose (antes Kinesis Data Firehose) almacena temporalmente los datos, puede transformarlos y comprimirlos, y los entrega a S3, Redshift, OpenSearch y otros destinos de forma totalmente administrada. Kinesis Data Streams necesita código de consumidor para depositar los datos en S3.",
    "options": [
-    "AWS Glue trailers",
+    "Rastreadores de AWS Glue",
     "Amazon Data Firehose",
-    "Amazon SQS FIFO cola",
-    "Amazon Kinesis Data Streams alone"
+    "Cola FIFO de Amazon SQS",
+    "Solo Amazon Kinesis Data Streams"
    ]
   },
   "SAA-D-053": {
-   "stem": "Una plataforma comercial debe seguir funcionando con una pérdida de datos casi cero y casi cero, incluso si una región entera falla, y el costo es una prioridad menor. ¿Qué enfoque de DR se ajusta?",
-   "explanation": "Multi-site active/active ejecuta la producción completa en más de una Región con tráfico va a todos ellos, por lo que perder una Región no interrumpe el servicio. Es la estrategia más cara.",
+   "stem": "Una plataforma de operaciones financieras debe seguir funcionando con tiempo de inactividad y pérdida de datos casi nulos incluso si falla una región completa, y el costo tiene menor prioridad. ¿Qué enfoque de recuperación ante desastres es adecuado?",
+   "explanation": "El enfoque activo-activo en varias ubicaciones ejecuta el entorno de producción completo en más de una región y dirige tráfico a todas ellas, de modo que perder una región no interrumpe el servicio. Es la estrategia más costosa.",
    "options": [
-    "Multi-site active/active across Regions",
-    "Luz piloto en una segunda Región",
-    "Armada caliente con replicación por hora",
-    "Retrocede y restaura de instantáneas diarias"
+    "Activo-activo en varias ubicaciones entre regiones",
+    "Luz piloto (pilot light) en una segunda región",
+    "Espera en caliente reducida (warm standby) con replicación cada hora",
+    "Copia de seguridad y restauración a partir de instantáneas diarias"
    ]
   },
   "SAA-D-054": {
-   "stem": "Un equipo de investigación presenta miles de trabajos de lotes basados en contenedores con dependencias y quiere que AWS proporcione y escala el compute correcto, incluyendo Spot, automáticamente. ¿Qué servicio se ajusta?",
-   "explanation": "AWS Batch cola trabajos, maneja dependencias y disposiciones EC2, capacidad Spot o Fargate para ellos. Las funciones de Lambda se limitan a 15 minutos por invocación.",
+   "stem": "Un equipo de investigación envía miles de trabajos por lotes basados en contenedores con dependencias y quiere que AWS aprovisione y escale automáticamente la capacidad de cómputo adecuada, incluidas instancias de spot. ¿Qué servicio es adecuado?",
+   "explanation": "AWS Batch pone trabajos en cola, gestiona las dependencias y aprovisiona capacidad EC2, Spot o Fargate para ejecutarlos. Las funciones de Lambda tienen un límite de 15 minutos por invocación.",
    "options": [
     "Amazon EventBridge",
     "Amazon Lightsail",
@@ -1857,12 +1857,12 @@
    ]
   },
   "SAA-D-055": {
-   "stem": "Una empresa con 15 cuentas AWS quiere un billete y compartir los precios de volumen de los niveles y descuentos de Saving Plan en cuentas. ¿Qué debe utilizar?",
-   "explanation": "La facturación consolidada combina el uso en las cuentas de la organización, que alcanza los niveles de descuento de volumen antes y permite que los descuentos de Plan de Instancia y Ahorros Reservados se apliquen en las cuentas (la distribución puede ser apagada).",
+   "stem": "Una empresa con 15 cuentas de AWS quiere una única factura y compartir los niveles de precios por volumen y descuentos de Savings Plans entre cuentas. ¿Qué debe usar?",
+   "explanation": "La facturación consolidada combina el uso de las cuentas de la organización, lo que permite alcanzar antes los niveles de descuento por volumen y aplicar los descuentos de instancias reservadas y Savings Plans entre cuentas (se puede desactivar el uso compartido).",
    "options": [
-    "AWS Cost y Informe de Uso en cada cuenta",
-    "AWS Budgets en la cuenta más grande solamente",
-    "Una tarjeta de pago separada para cada cuenta",
+    "AWS Cost and Usage Report en cada cuenta",
+    "AWS Budgets solo en la cuenta más grande",
+    "Una tarjeta de pago distinta para cada cuenta",
     "Facturación consolidada en AWS Organizations"
    ]
   },

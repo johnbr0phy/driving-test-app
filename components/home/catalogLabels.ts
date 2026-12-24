@@ -1,6 +1,7 @@
 import { getExamById } from "@/lib/exams";
 import type { TestCatalogEntry } from "@/lib/testCatalog";
 import type { SearchHit } from "@/lib/testSearch";
+import { hasSpanishV2 } from "@/lib/v2/languages";
 import spanishNames from "@/lib/v2/spanishNames.json";
 
 // Only names belong in the shared catalog. The rest of a v2 translation
@@ -8,7 +9,7 @@ import spanishNames from "@/lib/v2/spanishNames.json";
 const v2Es: Record<string, { name: string; shortName: string }> = spanishNames;
 
 function spanishLabel(id: string) {
-  return getExamById(id)?.translations?.es ?? v2Es[id];
+  return getExamById(id)?.translations?.es ?? (hasSpanishV2(id) ? v2Es[id] : undefined);
 }
 
 // The base catalog is English, even for native exams. Keep the two English-only

@@ -13,7 +13,9 @@ A full practice translation gets one stable URL. A translated menu, a PDF, a stu
 
 #### Spanish releases
 
-All 164 Spanish pages in `lib/spanishRelease.json` are available for practice. The first eight become eligible for indexing on the initial deployment. The remaining batches stay out of search through `lib/indexHold.ts`. This keeps the original URL available, omits the held translation from both sides of hreflang and keeps it out of the sitemap, IndexNow and the weekly inspection sample. Existing Spanish pages and the four NYC pages are outside the queue.
+**Paused since Dec 24 2026** (`paused: true`): batch 1 is live and stays, and no new batch is published. Most of the remaining pages are hidden for repair (`lib/hiddenSpanish.json`, see "Hidden Spanish versions" in [v1-engine.md](v1-engine.md)): they redirect (307) to the exam's own landing and are in no sitemap or llms file. Before unpausing, repair the hidden pages or move them out of the unpublished batches. A batch with a hidden page would never appear complete in the sitemap and would block the ones after it.
+
+The 164 Spanish pages in `lib/spanishRelease.json` are available for practice unless hidden. The first eight become eligible for indexing on the initial deployment. The remaining batches stay out of search through `lib/indexHold.ts`. This keeps the original URL available, omits the held translation from both sides of hreflang and keeps it out of the sitemap, IndexNow and the weekly inspection sample. Existing Spanish pages and the four NYC pages are outside the queue.
 
 The production build reads the previous deployment's public `/spanish-release.json`. The first normal deployment at least seven UTC calendar days after a release adds one batch of up to eight pages, provided the earlier batches appear in the live exam sitemap. A quiet week delays the next batch. Missed weeks never accumulate. Only a successful deployment publishes the new record. It contains dates and public URLs. Each newly listed URL gets its own release date as a floor for the sitemap lastmod, so IndexNow can pick it up without changing dates on unrelated pages.
 

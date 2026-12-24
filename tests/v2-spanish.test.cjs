@@ -1,5 +1,6 @@
 require("tsx/cjs");
 require("tsx/esm/api").register();
+require("./fixtures/spanish-switch.cjs").showAllSpanish(); // hidden translations keep being checked
 const assert = require("node:assert/strict");
 const { test } = require("node:test");
 const { readdirSync } = require("node:fs");

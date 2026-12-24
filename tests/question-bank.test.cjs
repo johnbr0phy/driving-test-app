@@ -78,7 +78,7 @@ test('validates registry ids and uses the same authorization across engines', as
 });
 
 test('v2 Spanish requests require a supported exam, preserve access and use a separate revision', async () => {
-  const request = { kind: 'v2', id: 'awssaa' };
+  const request = { kind: 'v2', id: 'netplus' };
   const spanish = { ...request, language: 'es' };
   await read({ ...spanish, id: 'sat' }, {}, 400);
   await read({ ...request, language: 'unknown' }, {}, 400);
@@ -96,6 +96,15 @@ test('v2 Spanish requests require a supported exam, preserve access and use a se
   assert.ok(restricted.bank.questions.some(q => q.redacted));
   assert.deepEqual(restricted.bank.questions.filter(q => q.redacted),
     (await read(request)).bank.questions.filter(q => q.redacted));
+});
+
+test('a tab still asking for a hidden Spanish version gets the original bank, not an error', async () => {
+  for (const id of require('../lib/hiddenSpanish.json').filter(id => require('../lib/v2/spanishIds.json').includes(id)).slice(0, 1)) {
+    const en = await read({ kind: 'v2', id });
+    const es = await read({ kind: 'v2', id, language: 'es' });
+    assert.deepEqual(es.bank, en.bank);
+    assert.equal(es.fullAccess, false);
+  }
 });
 
 test('a recent bank revision never substitutes for current access', async () => {

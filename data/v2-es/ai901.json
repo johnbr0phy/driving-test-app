@@ -211,232 +211,232 @@
    "explanation": "Con detail establecido en low, el modelo procesa una versión de menor resolución (512 × 512), lo que permite respuestas más rápidas y menos tokens. High activa el modo de alta resolución y auto deja que el modelo decida."
   },
   "AI901-T1-021": {
-   "stem": "Para cada declaración sobre los principios de IA responsables de Microsoft, seleccione Sí si es verdad o No si es falso.",
+   "stem": "Por cada afirmación sobre los principios de IA responsable de Microsoft, selecciona Sí si es verdadera o No si es falsa.",
    "rows": [
-    "La inclusión significa diseñar para que las personas con discapacidad puedan utilizar el sistema.",
-    "La privacidad y la seguridad se aplican sólo después de que se implemente un modelo, no a sus datos de entrenamiento.",
-    "La fiabilidad y la seguridad incluyen responder con seguridad a condiciones inesperadas.",
-    "La rendición de cuentas significa que el sistema de inteligencia artificial es la autoridad final sobre las decisiones sobre las personas."
+    "La inclusión supone diseñar el sistema para que lo puedan usar las personas con discapacidades.",
+    "La privacidad y seguridad solo se aplica después de implementar el modelo, no a sus datos de entrenamiento.",
+    "La confiabilidad y seguridad incluye responder de forma segura a situaciones inesperadas.",
+    "La responsabilidad significa que el sistema de IA tiene la autoridad definitiva sobre las decisiones que afectan a personas."
    ],
    "columns": [
     "Sí",
     "No"
    ],
-   "explanation": "La inclusión es sobre el empoderamiento de todos, incluyendo personas con discapacidad. La rendición de cuentas significa que las personas siguen siendo respondidas y la IA no es la autoridad final en decisiones que afectan vidas. La fiabilidad y la seguridad cubre condiciones inesperadas y la resistencia a la manipulación. La privacidad se aplica a los datos utilizados para entrenar y ejecutar el sistema."
+   "explanation": "La inclusión busca empoderar a todos, incluidas las personas con discapacidades. La responsabilidad significa que las personas siguen respondiendo por el sistema y la IA no tiene la autoridad definitiva sobre decisiones que afectan a sus vidas. La confiabilidad y seguridad abarca las situaciones inesperadas y la resistencia a manipulaciones. La privacidad se aplica a los datos utilizados para entrenar y ejecutar el sistema."
   },
   "AI901-T1-022": {
-   "stem": "¿Qué capacidad de expresión convierte el texto escrito en audio hablado de sonido natural?",
+   "stem": "¿Qué capacidad de voz convierte texto escrito en audio hablado de sonido natural?",
    "options": [
-    "Reconocimiento de discursos",
-    "Diarización de los oradores",
-    "SUMEN DE SUMEN DE SUS",
-    "Identificación de idiomas"
+    "Reconocimiento de voz",
+    "Diarización de hablantes",
+    "Síntesis de voz",
+    "Identificación del idioma"
    ],
-   "explanation": "Sintetización de discursos, también llamada texto a discurso, convierte texto en audio hablado, por ejemplo con voces neuronales. El reconocimiento de voz va de otra manera, de audio a texto."
+   "explanation": "La síntesis de voz, también llamada texto a voz, convierte el texto en audio hablado, por ejemplo mediante voces neuronales. El reconocimiento de voz funciona al revés, de audio a texto."
   },
   "AI901-T1-023": {
-   "stem": "Una aplicación Python se conecta a un proyecto Foundry con AIProjectClient. ¿Qué valor se debe dar para encontrar el proyecto?",
+   "stem": "Una aplicación de Python se conecta a un proyecto Foundry mediante AIProjectClient. ¿Qué valor debe recibir para localizar el proyecto?",
    "options": [
     "El nombre de dominio del inquilino",
-    "El punto final del proyecto",
-    "La identificación de suscripción de Azure",
-    "El camino de datos de entrenamiento del modelo"
+    "El punto de conexión del proyecto",
+    "El identificador de suscripción de Azure",
+    "La ruta de los datos de entrenamiento del modelo"
    ],
-   "explanation": "AIProjectClient toma el punto final del proyecto, en el formulario https://<resource-name>.services.ai.azure.com/api/projects/<project-name>, más una credencial como DefaultAzureCredential."
+   "explanation": "AIProjectClient recibe el punto de conexión del proyecto, con el formato https://<resource-name>.services.ai.azure.com/api/projects/<project-name>, además de una credencial como DefaultAzureCredential."
   },
   "AI901-T1-024": {
-   "stem": "Un equipo legal utiliza un modelo para redactar cláusulas contractuales y quiere una redacción centrada y consistente en lugar de una variación creativa. ¿Cómo deben establecer la temperatura?",
+   "stem": "Un equipo jurídico usa un modelo para redactar cláusulas contractuales y quiere una redacción precisa y uniforme, sin variaciones creativas. ¿Cómo debe configurar temperature?",
    "options": [
-    "Bajo, por ejemplo 0,2",
-    "Subir top_p a su máximo también",
+    "Baja, por ejemplo 0,2",
+    "Aumentar también top_p a su valor máximo",
     "Al máximo de 2",
-    "Alto, como 1,5"
+    "Alta, por ejemplo 1,5"
    ],
-   "explanation": "La temperatura baja hace que la salida sea más enfocada y concreta; la temperatura más alta lo hace más aleatorio. Microsoft sugiere una temperatura mucho menor para los documentos legales y la temperatura cambiante o top_p, no ambos."
+   "explanation": "Una temperatura baja hace que la salida sea más precisa y concreta; una temperatura alta la vuelve más aleatoria. Microsoft sugiere una temperatura mucho más baja para documentos jurídicos y cambiar temperature o top_p, no ambas."
   },
   "AI901-T1-025": {
-   "stem": "Después de crear un agente en el portal Foundry, ¿dónde puedes charlar con él para comprobar sus respuestas antes de publicar?",
+   "stem": "Después de crear un agente en el portal Foundry, ¿dónde puedes conversar con él para comprobar sus respuestas antes de publicarlo?",
    "options": [
-    "La lista de despliegues",
-    "El catálogo de modelos",
-    "La página de los Guardrails",
-    "Los agentes del parque infantil"
+    "La lista Deployments",
+    "El catálogo Models",
+    "La página Guardrails",
+    "El entorno de pruebas de agentes"
    ],
-   "explanation": "El ciclo de vida del Agente Service es crear, probar, rastrear, evaluar, optimizar, publicar y monitorear. Usted prueba charlando con el agente en el patio de juegos de agentes."
+   "explanation": "El ciclo de vida de Agent Service consiste en crear, probar, rastrear, evaluar, optimizar, publicar y supervisar. Puedes probarlo conversando con el agente en el entorno de pruebas de agentes."
   },
   "AI901-T1-026": {
-   "stem": "Un agente de voz debe responder a los calladores con la latencia más baja. ¿Qué arquitectura de voz está optimizada para eso?",
+   "stem": "Un agente de voz debe responder llamadas con la menor latencia. ¿Qué arquitectura de voz está optimizada para ello?",
    "options": [
-    "Reconocimiento de discurso, luego modelo de texto, luego síntesis de discursos",
-    "transcripción de lotes, luego un email sumario",
-    "discurso a voz con un modelo de discurso en tiempo real",
-    "Un texto para hablar vídeo avatar que se ha dejado fuera de línea"
+    "Reconocimiento de voz, seguido de un modelo de texto y síntesis de voz",
+    "Transcripción por lotes seguida de un correo electrónico con el resumen",
+    "Voz a voz nativa con un modelo de voz en tiempo real",
+    "Un video de avatar de texto a voz renderizado fuera de línea"
    ],
-   "explanation": "En el diseño nativo de habla-hablar el modelo en tiempo real maneja la entrada y salida habladas directamente, que se optimiza para la conversación natural y de baja latencia. El diseño cascada añade latencia en cada etapa."
+   "explanation": "En el diseño nativo de voz a voz, el modelo en tiempo real gestiona directamente entrada y salida habladas, lo que está optimizado para conversaciones naturales y de baja latencia. El diseño en cascada agrega latencia en cada etapa."
   },
   "AI901-T1-027": {
-   "stem": "Un equipo de cuentas quiere enviar totales de facturas extraídas directamente al pago a menos que el sistema no esté seguro. ¿Qué producto de Entendimiento de Contenidos soporta esto?",
+   "stem": "Un equipo de contabilidad quiere enviar los totales extraídos de facturas directamente al proceso de pago, salvo cuando el sistema no tenga suficiente certeza. ¿Qué salida de Content Understanding permite hacerlo?",
    "options": [
-    "Notas de confianza de 0 a 1 para cada campo",
-    "Fecha de creación del analizador",
-    "La temperatura del modelo configurada para cada ejecución del analizador",
-    "Una tabla de marcado de contenidos"
+    "Puntuaciones de confianza de 0 a 1 para cada campo",
+    "La fecha de creación del analizador",
+    "La configuración de temperatura del modelo para cada ejecución del analizador",
+    "Un índice en Markdown"
    ],
-   "explanation": "Content Understanding da una puntuación de confianza de 0 a 1 para cada campo. Las puntuaciones altas permiten el procesamiento directo; las puntuaciones bajas se pueden enrutar a una persona."
+   "explanation": "Content Understanding proporciona una puntuación de confianza de 0 a 1 para cada campo. Las puntuaciones altas permiten el procesamiento automático de principio a fin; las bajas pueden enviarse a una persona."
   },
   "AI901-T1-028": {
-   "stem": "Para cada declaración sobre la visión de la computadora y la generación de imagen, seleccione Sí si es verdad o No si es falso.",
+   "stem": "Por cada afirmación sobre visión por computadora y generación de imágenes, selecciona Sí si es verdadera o No si es falsa.",
    "rows": [
-    "La detección de objetos encuentra donde cada objeto está en una imagen, no sólo lo que muestra la imagen.",
-    "La clasificación de imágenes dibuja una caja alrededor de cada elemento que encuentra.",
-    "El reconocimiento óptico de caracteres lee texto impreso o manuscrito a mano en una imagen.",
-    "Un modelo de generación de imágenes es la herramienta adecuada para contar a la gente en una foto."
+    "La detección de objetos encuentra la ubicación de cada objeto en una imagen, no solo lo que muestra.",
+    "La clasificación de imágenes dibuja un cuadro alrededor de cada elemento que encuentra.",
+    "El reconocimiento óptico de caracteres lee texto impreso o manuscrito en una imagen.",
+    "Un modelo de generación de imágenes es la herramienta adecuada para contar personas en una fotografía."
    ],
    "columns": [
     "Sí",
     "No"
    ],
-   "explanation": "La detección de objetos devuelve la ubicación de cada objeto, y OCR extrae texto de imágenes. Generación de imágenes crea nuevas imágenes; no analiza las existentes. Clasificación etiqueta toda la imagen en lugar de localizar elementos."
+   "explanation": "La detección de objetos devuelve la ubicación de cada objeto y OCR extrae texto de imágenes. La generación de imágenes crea imágenes nuevas; no analiza las existentes. La clasificación etiqueta la imagen completa en lugar de localizar elementos individuales."
   },
   "AI901-T1-029": {
-   "stem": "En el arranque rápido de Foundry, después de crear un AIProjectClient, ¿cómo envía el código Python un instrucción a un modelo implementado?",
+   "stem": "En el inicio rápido de Foundry, después de crear un AIProjectClient, ¿cómo envía el código de Python una instrucción a un modelo implementado?",
    "options": [
-    "Recibe un cliente OpenAI del proyecto y llama responses.create",
-    "Llama a project.agents.create_version con el instrucción",
+    "Obtiene un cliente OpenAI del proyecto y llama a responses.create",
+    "Llama a project.agents.create_version con la instrucción",
     "Llama a project.deployments.get y lee la respuesta",
-    "Llama a project.connections.get y pasa el instrucción"
+    "Llama a project.connections.get y le pasa la instrucción"
    ],
-   "explanation": "El inicio rápido llama project.get_openai_client() y luego openai.responses.create(model=..., input=...), leyendo la respuesta de output_text."
+   "explanation": "El inicio rápido llama a project.get_openai_client() y después a openai.responses.create(model=..., input=...), y lee la respuesta de output_text."
   },
   "AI901-T1-030": {
-   "stem": "Una empresa quiere que un equipo nombrado revise su sistema AI, apruebe las liberaciones y responda por cómo se comporta el sistema en producción. ¿Qué principio apoya este sistema?",
+   "stem": "Una empresa quiere que un equipo designado revise su sistema de IA, apruebe las versiones y responda por su comportamiento en producción. ¿Qué principio respalda esto?",
    "options": [
     "Confiabilidad y seguridad",
     "Inclusión",
-    "Rendición de cuentas",
+    "Responsabilidad",
     "Transparencia"
    ],
-   "explanation": "La rendición de cuentas significa que las personas que diseñan y implementan sistemas de inteligencia artificial responden por cómo funcionan, con normas de gobernanza y control humano sobre sistemas altamente autónomos."
+   "explanation": "La responsabilidad significa que quienes diseñan e implementan sistemas de IA responden por su funcionamiento, con normas de gobernanza y control humano de los sistemas altamente autónomos."
   },
   "AI901-T1-031": {
-   "stem": "Un desarrollador quiere generar imágenes de marketing en Foundry. DALL-E 3 ya no funciona. ¿Qué familia modelo debe utilizar?",
+   "stem": "Un desarrollador quiere generar imágenes de marketing en Foundry. DALL-E 3 ya no funciona. ¿Qué familia de modelos debe utilizar?",
    "options": [
-    "Un modelo de serie de imágenes gpt",
-    "Modelo de embedición",
-    "Un análisis de texto para el modelo de salud",
-    "Un discurso al modelo de texto"
+    "Un modelo de la serie gpt-image",
+    "Un modelo de representación vectorial (embedding)",
+    "Un modelo de análisis de texto para salud",
+    "Un modelo de voz a texto"
    ],
-   "explanation": "DALL-E 3 fue retirado el 4 de marzo de 2026, y las implementaciones existentes dejaron de funcionar. Microsoft dice que usar un modelo de serie de gpt-image, como GPT-Image-2, en cambio."
+   "explanation": "DALL-E 3 se retiró el 4 de marzo de 2026 y las implementaciones existentes dejaron de funcionar. Microsoft recomienda usar en su lugar un modelo de la serie gpt-image, como GPT-Image-2."
   },
   "AI901-T1-032": {
-   "stem": "Coincide cada requisito con el tipo de modelo que se ajuste a él.",
+   "stem": "Relaciona cada requisito con el tipo de modelo que encaja.",
    "rows": [
-    "Responder preguntas sobre una foto que el usuario sube",
-    "Convierte las descripciones de los productos en vectores para búsqueda de similitud",
-    "Crear una nueva imagen de banner de una descripción de texto"
+    "Responder preguntas sobre una fotografía que carga el usuario",
+    "Convertir descripciones de productos en vectores para búsqueda por similitud",
+    "Crear una nueva imagen de banner a partir de una descripción textual"
    ],
    "columns": [
-    "Modelo de integración",
-    "Modelo de generación de imagen",
+    "Modelo de representación vectorial (embedding)",
+    "Modelo de generación de imágenes",
     "Modelo de chat multimodal"
    ],
-   "explanation": "Los modelos de integración convierten el texto en vectores numéricos para la búsqueda y la similitud. Modelos de generación de imágenes como la serie gpt-image crean imágenes de los instrucciones. Un modelo de chat multimodal acepta una imagen en el prompt y responde al respecto."
+   "explanation": "Los modelos de representación vectorial convierten texto en vectores numéricos para búsqueda y similitud. Los modelos de generación de imágenes, como la serie gpt-image, crean imágenes a partir de instrucciones. Un modelo de chat multimodal acepta una imagen en la instrucción y responde preguntas sobre ella."
   },
   "AI901-T1-033": {
-   "stem": "Para cada declaración sobre la muestra del agente de Python, seleccione Sí si es verdad o No si es falso.",
+   "stem": "Por cada afirmación sobre el ejemplo de agente de Python, selecciona Sí si es verdadera o No si es falsa.",
    "rows": [
-    "Cada nueva pregunta necesita un nuevo agente para mantener la historia.",
-    "Las instrucciones del agente deben ser resentidas en cada mensaje del usuario.",
+    "Cada pregunta nueva necesita un agente completamente nuevo para conservar el historial.",
+    "Las instrucciones del agente deben reenviarse en cada mensaje de usuario.",
     "get_openai_client(agent_name=...) devuelve un cliente vinculado a ese agente.",
-    "project.agents.create_version crea un agente o una nueva versión de ella."
+    "project.agents.create_version crea un agente o una nueva versión de este."
    ],
    "columns": [
     "Sí",
     "No"
    ],
-   "explanation": "create-version con un PromptAgentDefinition crea el agente, y get.openai.client(agent-name=...) une a un cliente a él. El agente mantiene sus instrucciones, para no reenviarlas, y una conversación mantiene la historia."
+   "explanation": "create_version con PromptAgentDefinition crea el agente y get_openai_client(agent_name=...) vincula un cliente a él. El agente conserva sus instrucciones, por lo que no necesitas reenviarlas, y una conversación conserva el historial."
   },
   "AI901-T1-034": {
-   "stem": "Un asegurador recibe miles de formularios de reclamación como PDFs y quiere el número de política, fecha de reclamación y cantidad de cada uno como datos estructurados. ¿Qué volumen de trabajo es este?",
+   "stem": "Una aseguradora recibe miles de formularios de reclamaciones en PDF y quiere extraer de cada uno el número de póliza, la fecha y el importe de la reclamación como datos estructurados. ¿Qué carga de trabajo es esta?",
    "options": [
-    "SUMEN DE SUMEN DE SUS",
-    "Texto a la síntesis de discurso",
+    "Síntesis de voz",
+    "Síntesis de texto a voz",
     "Generación de imágenes",
     "Extracción de información"
    ],
-   "explanation": "Sacar campos específicos de documentos y formularios en datos estructurados es la extracción de información, el trabajo de un servicio como Azure Content Understanding in Foundry Tools."
+   "explanation": "Extraer campos específicos de documentos y formularios como datos estructurados es extracción de información, la función de un servicio como Azure Content Understanding en Foundry Tools."
   },
   "AI901-T1-035": {
-   "stem": "Para cada declaración sobre los instrucciones, seleccione Sí si es verdad o No si es falso.",
+   "stem": "Por cada afirmación sobre las instrucciones a modelos, selecciona Sí si es verdadera o No si es falsa.",
    "rows": [
-    "Repetir instrucciones clave al final de un instrucción puede ayudar debido a la parcialidad rectificada.",
-    "Decir el modelo para responder 'no encontrado' cuando la respuesta no está en el texto puede reducir las respuestas de maquillaje.",
-    "Zero-shot significa que el instrucción incluye varios ejemplos trabajados.",
-    "Los separadores como --- hacen un instrucción más difícil para que el modelo siga."
+    "Repetir instrucciones clave al final puede ayudar debido a la mayor influencia de lo más reciente.",
+    "Indicar al modelo que responda «no encontrado» si la respuesta no está en el texto puede reducir las respuestas inventadas.",
+    "Zero-shot significa que la instrucción incluye varios ejemplos resueltos.",
+    "Separadores como --- dificultan que el modelo siga las instrucciones."
    ],
    "columns": [
     "Sí",
     "No"
    ],
-   "explanation": "Los modelos pueden pesar el final de un instrucción más, por lo que repetir instrucciones puede ayudar. Dar el modelo un out reduce las respuestas inventadas. La sintaxis clara como los separadores ayuda. Zero-shot significa no ejemplos."
+   "explanation": "Los modelos pueden dar más peso al final de una instrucción, por lo que repetir allí instrucciones puede ayudar. Ofrecer al modelo una salida si no conoce la respuesta reduce las invenciones. Una sintaxis clara, como los separadores, ayuda. Zero-shot significa sin ejemplos."
   },
   "AI901-T1-036": {
-   "stem": "Para cada afirmación sobre Azure Speech en Foundry Tools, selecciona Sí si es verdadera o No si es falsa.",
+   "stem": "Por cada afirmación sobre Azure Speech en Foundry Tools, selecciona Sí si es verdadera o No si es falsa.",
    "rows": [
-    "La transcripción rápida está destinada para el audio en vivo, streaming de micrófono.",
-    "Los modelos de discurso personalizados se entrenan sólo en imágenes.",
-    "SSML puede ajustar el campo, la tasa de habla y la pronunciación del discurso sintetizado.",
-    "Azure Speech puede funcionar en contenedores más cercanos a sus datos."
+    "La transcripción rápida está pensada para audio de micrófono transmitido en directo.",
+    "Los modelos de voz personalizados se entrenan únicamente con imágenes.",
+    "SSML puede ajustar el tono, la velocidad del habla y la pronunciación de la voz sintetizada.",
+    "Azure Speech puede ejecutarse en contenedores más cerca de tus datos."
    ],
    "columns": [
     "Sí",
     "No"
    ],
-   "explanation": "SSML de punta fina, tasa, volumen y pronunciación, y el habla puede funcionar en contenedores. Trenes de habla personalizados en datos acústicos, de lenguaje y de pronunciación. La transcripción rápida es para archivos pregrabados; la transcripción en tiempo real maneja secuencias."
+   "explanation": "SSML ajusta el tono, ritmo, volumen y pronunciación, y Speech puede ejecutarse en contenedores. Los modelos de voz personalizados se entrenan con datos acústicos, lingüísticos y de pronunciación. La transcripción rápida se utiliza para archivos previamente grabados; la transcripción en tiempo real gestiona los flujos en directo."
   },
   "AI901-T1-037": {
-   "stem": "Una solución RAG debe indexar manuales escaneados, incluyendo el significado de sus gráficos y diagramas. ¿Qué contenido Comprensión de salida se adapta a la ingestión de búsqueda?",
+   "stem": "Una solución RAG debe indexar manuales escaneados, incluido el significado de sus gráficos y diagramas. ¿Qué salida de Content Understanding es adecuada para incorporar contenido a la búsqueda?",
    "options": [
-    "JSON con sólo los campos en un esquema personalizado",
-    "Plain OCR texto con el diseño eliminado",
+    "JSON con solo los campos de un esquema personalizado",
+    "Texto OCR sin formato con el diseño eliminado",
     "Una etiqueta de clasificación para cada página",
-    "Marcar con descripciones de figuras y diseño conservado"
+    "Markdown con descripciones de figuras y diseño conservado"
    ],
-   "explanation": "Para búsqueda y RAG, Contenido Entendiendo los resultados Marcadown, con descripciones de figuras que hacen que los gráficos sean buscados y el análisis de diseño que guarda tablas y secciones."
+   "explanation": "Para búsqueda y RAG, Content Understanding genera Markdown con descripciones de figuras que permiten buscar en gráficos y análisis de diseño que conserva tablas y secciones."
   },
   "AI901-T1-038": {
-   "stem": "Un chatbot se construye en las transcripciones de soporte al cliente. Antes de entrenar, el equipo elimina nombres, números de teléfono y números de cuenta. ¿Qué principio están aplicando?",
+   "stem": "Se crea un chatbot a partir de transcripciones de soporte a clientes. Antes de entrenarlo, el equipo elimina nombres, números de teléfono y números de cuenta. ¿Qué principio aplica?",
    "options": [
     "Transparencia",
     "Confiabilidad y seguridad",
     "Privacidad y seguridad",
-    "Rendición de cuentas"
+    "Responsabilidad"
    ],
-   "explanation": "La protección de la información personal en los datos que un sistema AI utiliza es el principio de privacidad y seguridad. La eliminación de datos personales antes de la capacitación reduce lo que el sistema podría exponer."
+   "explanation": "Proteger la información personal de los datos utilizados por un sistema de IA es el principio de privacidad y seguridad. Retirar datos personales antes del entrenamiento reduce lo que el sistema podría exponer."
   },
   "AI901-T1-039": {
-   "stem": "Para cada declaración sobre los tipos de despliegue Foundry, seleccione Sí si es verdad o No si es falso.",
+   "stem": "Por cada afirmación sobre tipos de implementación de Foundry, selecciona Sí si es verdadera o No si es falsa.",
    "rows": [
     "Data Zone Standard mantiene el procesamiento dentro de una zona de datos definida por Microsoft, como la UE.",
-    "Los despliegues previstos se facturan por token sin capacidad reservada.",
-    "Un despliegue de desarrolladores está destinado al tráfico de producción y tiene un SLA.",
-    "Global Batch se dirige a un cambio de 24 horas a un costo menor que Global Standard."
+    "Las implementaciones Provisioned se facturan por token sin capacidad reservada.",
+    "Una implementación Developer está destinada al tráfico de producción y tiene un SLA.",
+    "Global Batch tiene como objetivo un plazo de 24 horas a menor costo que Global Standard."
    ],
    "columns": [
     "Sí",
     "No"
    ],
-   "explanation": "Los tipos de lotes dan un ahorro de aproximadamente 50% con un objetivo de 24 horas. Los tipos de zona de datos sólo se procesan dentro de la zona de EE.UU., UE o APAC. Capacidad de reserva de tipos previstos en PTUs. Los despliegues de desarrolladores son para evaluar modelos definados, duran 24 horas y no tienen SLA."
+   "explanation": "Los tipos Batch ofrecen alrededor de un 50 % de ahorro con un objetivo de 24 horas. Los tipos Data Zone solo procesan datos dentro de la zona EE. UU., UE o APAC. Los tipos Provisioned reservan capacidad en PTU. Las implementaciones Developer sirven para evaluar modelos ajustados, duran 24 horas y no tienen SLA."
   },
   "AI901-T1-040": {
-   "stem": "Un agente debe trabajar el promedio de una columna en un archivo CSV que un usuario adjunta. ¿Qué herramienta es mejor adaptada?",
+   "stem": "Un agente debe calcular el promedio de una columna de un archivo CSV adjunto por un usuario. ¿Qué herramienta es la más adecuada?",
    "options": [
-    "Búsqueda en la Web",
+    "Búsqueda web",
     "Búsqueda de archivos",
-    "Intérprete en el Código",
-    "Un texto para hablar voz"
+    "Intérprete de código",
+    "Una voz de texto a voz"
    ],
-   "explanation": "El intérprete del código permite al agente escribir y ejecutar código, por ejemplo para cargar una CSV y estadísticas de cálculo. La búsqueda de archivos recupera pasajes pero no calcula."
+   "explanation": "El intérprete de código permite al agente escribir y ejecutar código, por ejemplo para cargar un CSV y calcular estadísticas. La búsqueda de archivos recupera fragmentos, pero no realiza cálculos."
   },
   "AI901-T1-041": {
    "stem": "¿Qué más separa a un agente de una charla básica con un modelo?",

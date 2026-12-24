@@ -809,67 +809,67 @@
    ]
   },
   "SAA-T2-016": {
-   "stem": "Un sitio web estático se almacena en un bucket S3 y se sirve a través de Amazon CloudFront. Los usuarios no deben ser capaces de pasar por CloudFront y leer objetos directamente del bucket. ¿Qué debe configurar el arquitecto?",
-   "explanation": "Los signos de control de acceso de origen CloudFront solicitan a S3, y la política de buckets sólo permite que la distribución, por lo que se rechazan las solicitudes directas al bucket. OAC reemplaza la identidad de acceso de origen antiguo.",
+   "stem": "Un sitio web estático está almacenado en un bucket de S3 y se distribuye a través de Amazon CloudFront. Los usuarios no deben poder omitir CloudFront y leer objetos directamente desde el bucket. ¿Qué debe configurar el arquitecto?",
+   "explanation": "El control de acceso al origen firma las solicitudes de CloudFront a S3 y la política del bucket solo permite esa distribución, por lo que se rechazan las solicitudes directas al bucket. OAC reemplaza la antigua identidad de acceso al origen.",
    "options": [
-    "Una política de bucket público combinada con el alojamiento web estático S3 habilitado",
-    "S3 Transfer Acceleration junto con una restricción geométrica CloudFront",
-    "Un punto final de la puerta de entrada VPC para S3 conectado a la distribución CloudFront",
+    "Una política de bucket público junto con el alojamiento de sitios web estáticos de S3 habilitado",
+    "S3 Transfer Acceleration junto con una restricción geográfica de CloudFront",
+    "Un punto de conexión de VPC de tipo gateway para S3 asociado a la distribución de CloudFront",
     "Control de acceso al origen (OAC) y una política de bucket que confía en CloudFront"
    ]
   },
   "SAA-T2-017": {
-   "stem": "Una empresa utiliza una clave KMS gestionada por el cliente para SSE-KMS y debe rotar el material clave cada año sin reencriptar los datos existentes o cambiar las aplicaciones. ¿Qué debe hacer?",
-   "explanation": "La rotación automática crea nuevo material clave en un programa mientras mantiene el mismo ID clave. El material antiguo permanece disponible para descifrar los datos existentes, por lo que las aplicaciones no cambian nada. Eliminar una clave hace que los datos encriptados bajo él descubrieran.",
+   "stem": "Una empresa utiliza una clave KMS administrada por el cliente para SSE-KMS y debe rotar el material de clave cada año sin volver a cifrar los datos existentes ni cambiar las aplicaciones. ¿Qué debe hacer?",
+   "explanation": "La rotación automática crea material de clave nuevo según una programación y conserva el mismo ID de clave. El material anterior sigue disponible para descifrar datos existentes, por lo que las aplicaciones no tienen que cambiar. Eliminar una clave hace que los datos cifrados con ella sean irrecuperables.",
    "options": [
     "Eliminar la clave cada año y dejar que AWS cree un reemplazo",
-    "Crear una nueva clave cada año y volver a encriptar cada objeto a mano",
-    "Activar la rotación automática de llave en la llave gestionada por el cliente",
-    "Cambiar a SSE-C y subir una nueva clave con cada solicitud"
+    "Crear una clave nueva cada año y volver a cifrar cada objeto manualmente",
+    "Activar la rotación automática de la clave administrada por el cliente",
+    "Cambiar a SSE-C y cargar una clave nueva con cada solicitud"
    ]
   },
   "SAA-T2-018": {
    "stem": "Varios equipos comparten una cuenta de AWS. Finanzas quiere ver el costo mensual de cada equipo en Cost Explorer. ¿Qué debe configurarse?",
-   "explanation": "Las etiquetas definidas por el usuario activadas como etiquetas de asignación de costos aparecen en Cost Explorer y Cost and Usage Report, por lo que los costos pueden ser agrupados por el equipo. VPCs no separa facturación.",
+   "explanation": "Las etiquetas definidas por el usuario activadas como etiquetas de asignación de costos aparecen en Cost Explorer y Cost and Usage Report, de modo que los costos pueden agruparse por equipo. Las VPC no separan la facturación.",
    "options": [
     "Activar eventos de datos de AWS CloudTrail para cada servicio",
-    "Comprar un plan de ahorros para cada uno de los equipos",
-    "Recursos de etiqueta por equipo y activar etiquetas de asignación de costos",
-    "Crear un VPC separado para cada equipo en la misma cuenta"
+    "Comprar un Savings Plan separado para cada equipo",
+    "Etiquetar los recursos por equipo y activar etiquetas de asignación de costos",
+    "Crear una VPC separada para cada equipo en la misma cuenta"
    ]
   },
   "SAA-T2-019": {
-   "stem": "Una aplicación de distribución de paseos envía actualizaciones de ubicación de 100.000 dispositivos cada segundo. Varias aplicaciones deben leer la misma secuencia en tiempo real, en orden por dispositivo, y reproducir las últimas 24 horas si es necesario. ¿Qué servicio es adecuado?",
-   "explanation": "Kinesis Data Streams ordena registros por clave de partición, permite a varios consumidores leer los mismos datos de forma independiente, y lo conserva por 24 horas por defecto (hasta 365 días) para la repetición. Un mensaje SQS se consume una vez y luego se elimina.",
+   "stem": "Una aplicación de transporte compartido envía actualizaciones de ubicación de 100 000 dispositivos cada segundo. Varias aplicaciones deben leer el mismo flujo en tiempo real, en orden por dispositivo, y volver a procesar las últimas 24 horas si es necesario. ¿Qué servicio es adecuado?",
+   "explanation": "Kinesis Data Streams ordena los registros por clave de partición, permite que varios consumidores lean los mismos datos de forma independiente y los conserva durante 24 horas de forma predeterminada (hasta 365 días) para volver a procesarlos. Un mensaje de SQS se consume una vez y después se elimina.",
    "options": [
-    "Amazon SQS línea estándar",
+    "Cola estándar de Amazon SQS",
     "Amazon Kinesis Data Streams",
-    "Amazon SNS tema estándar",
+    "Tema estándar de Amazon SNS",
     "Amazon S3 con notificaciones de eventos"
    ]
   },
   "SAA-T2-020": {
-   "stem": "Una empresa quiere un plan DR de bajo costo con un RTO de unas pocas horas. Los datos deben ser reproducidos continuamente a una segunda Región, pero los servidores de aplicaciones deben funcionar allí sólo durante un desastre. ¿Qué estrategia es esta?",
-   "explanation": "La luz piloto mantiene el núcleo (Basaciones replicadas, AMIs, infraestructura como código) listo en la Región DR y se enciende y escala los servidores de aplicación sólo cuando sea necesario. La reserva de calentamiento mantiene una copia de abajo de todo funcionando todo el tiempo.",
+   "stem": "Una empresa quiere un plan de recuperación ante desastres de bajo costo con un RTO de unas pocas horas. Los datos deben replicarse continuamente a una segunda región, pero los servidores de aplicaciones solo deben ejecutarse allí durante un desastre. ¿Qué estrategia es esta?",
+   "explanation": "Pilot light mantiene los componentes básicos (bases de datos replicadas, AMI e infraestructura como código) preparados en la región de recuperación y pone en marcha y escala los servidores de aplicaciones solo cuando es necesario. Warm standby mantiene una copia reducida de todo el sistema en ejecución permanente.",
    "options": [
-    "Reparación y restauración sólo",
-    "Luz piloto",
-    "Armada caliente",
-    "Multi-site active/active"
+    "Solo copia de seguridad y restauración",
+    "Luz piloto (pilot light)",
+    "Espera en caliente reducida (warm standby)",
+    "Activo-activo en varias ubicaciones"
    ]
   },
   "SAA-T2-021": {
-   "stem": "Un trabajo de análisis lee millones de objetos pequeños de un bucket S3 y golpes que se mueven (503 Abajo) en un prefijo de una sola llave. ¿Qué ayuda más?",
-   "explanation": "S3 soporta por lo menos 3.500 escritos y 5.500 lecturas por segundo por prefijo, y tasas de solicitud escala a través de prefijos, por lo que los prefijos paralelos multiplican la rentabilidad. Clase de almacenamiento no cambia los límites de solicitud por prefijo.",
+   "stem": "Un trabajo de análisis lee millones de objetos pequeños de un bucket de S3 y experimenta limitación de solicitudes (503 Slow Down) en un solo prefijo de clave. ¿Qué ayuda más?",
+   "explanation": "S3 admite al menos 3500 escrituras y 5500 lecturas por segundo por prefijo, y las tasas de solicitudes escalan entre prefijos, por lo que los prefijos paralelos multiplican el rendimiento. La clase de almacenamiento no cambia los límites de solicitudes por prefijo.",
    "options": [
-    "Convertir el bucket en almacenamiento S3 One Zone-IA",
+    "Convertir el bucket al almacenamiento S3 One Zone-IA",
     "Activar S3 Object Lock en modo de gobernanza",
-    "Difundir los objetos a través de varios prefijos clave",
-    "Mueva cada objeto en un prefijo combinado más grande"
+    "Distribuir los objetos entre varios prefijos de clave",
+    "Mover todos los objetos a un único prefijo combinado más grande"
    ]
   },
   "SAA-T2-022": {
-   "stem": "Una aplicación de comercio financiero utiliza conexiones TCP, necesita manejar millones de solicitudes por segundo con latencia ultra-bajo, y requiere una dirección IP estática por AZ. ¿Qué balanceador de carga encaja?",
+   "stem": "Una aplicación de operaciones financieras usa conexiones TCP, necesita procesar millones de solicitudes por segundo con latencia ultrabaja y requiere una dirección IP estática por AZ. ¿Qué balanceador de carga es adecuado?",
    "explanation": "Un NLB funciona en la capa 4, admite millones de solicitudes por segundo con muy poca latencia y permite una IP estática o una Elastic IP por zona de disponibilidad. Un ALB funciona en la capa 7 y no tiene IP estáticas.",
    "options": [
     "Classic Load Balancer",
@@ -879,83 +879,83 @@
    ]
   },
   "SAA-T2-023": {
-   "stem": "Una plataforma de lotes containerizzato utiliza Spot Instances y ve interrupciones frecuentes en un tipo de instancia. ¿Qué enfoque mejora la disponibilidad Spot?",
-   "explanation": "AWS recomienda flexibilidad en todo tipo de instancias, tamaños y AZs, con la estrategia de asignación optimizada para la capacidad de precio que elige los grupos menos probable que se interrumpan. Un grupo más barata es la más probable que se agote.",
+   "stem": "Una plataforma de trabajos por lotes en contenedores utiliza instancias de spot y experimenta interrupciones frecuentes en un tipo de instancia. ¿Qué enfoque mejora la disponibilidad de spot?",
+   "explanation": "AWS recomienda flexibilidad entre tipos, tamaños de instancia y AZ, con la estrategia de asignación optimizada para precio y capacidad que elige los grupos de capacidad con menor probabilidad de interrupción. Un único grupo de capacidad con el precio más bajo es el que tiene más probabilidad de agotarse.",
    "options": [
-    "Cambiar la flota a un grupo de colocación de clúster para todas las instancias",
-    "Utilice sólo el tipo de instancia más barato en una Zona de disponibilidad",
-    "Diversificar a través de muchos tipos de instancias y AZs con asignación optimizada para la capacidad de precios",
-    "Establecer un precio máximo Spot bien por encima del precio On-Demand"
+    "Cambiar la flota a un grupo de ubicación de clúster para todas las instancias",
+    "Usar únicamente el tipo de instancia más económico en una zona de disponibilidad",
+    "Diversificar entre numerosos tipos de instancia y AZ con asignación optimizada para precio y capacidad",
+    "Establecer un precio máximo de spot muy superior al precio bajo demanda"
    ]
   },
   "SAA-T2-024": {
-   "stem": "Un equipo de seguridad quiere evitar que las cuentas de los miembros salgan de AWS Organizations o que se desactiven AWS CloudTrail, mientras que los administradores de cuentas sigan dejando todo lo que sea. ¿Qué deben hacer?",
-   "explanation": "Una lista de denegación SCP bloquea organizations:LeaveOrganization y cloudtrail:StopLogging o DeleteTrail por cada director en el OUs, mientras que otros permisos siguen fluyendo desde IAM. Alarmas sólo notificar después del daño, y SCPs no afectan a la cuenta de gestión de todos modos.",
+   "stem": "Un equipo de seguridad quiere impedir que las cuentas miembro salgan de AWS Organizations o desactiven AWS CloudTrail, sin dejar de permitir que los administradores de esas cuentas gestionen todo lo demás. ¿Qué deben hacer?",
+   "explanation": "Una SCP con lista de denegación bloquea organizations:LeaveOrganization y cloudtrail:StopLogging o DeleteTrail para cada entidad principal en las OU de destino, mientras que los demás permisos siguen concediéndose desde IAM. Las alarmas solo notifican después del daño y, de todos modos, las SCP no afectan a la cuenta de administración.",
    "options": [
-    "Adjuntar un SCP negando esas acciones al miembro OUs",
-    "Eliminar el papel de administrador de IAM de cada cuenta de miembro",
-    "Adjuntar un límite de permisos al usuario root de la cuenta de gestión",
-    "Activar CloudTrail en cada cuenta y confiar en las alarmas CloudWatch"
+    "Asociar una SCP que deniegue esas acciones a las OU de las cuentas miembro",
+    "Eliminar el rol de administrador de IAM de todas las cuentas miembro",
+    "Asociar un límite de permisos al usuario raíz de la cuenta de administración",
+    "Activar CloudTrail en cada cuenta y confiar en las alarmas de CloudWatch"
    ]
   },
   "SAA-T2-025": {
-   "stem": "Un sitio de noticias en Amazon RDS for MySQL tiene tráfico de lectura pesado que está disminuyendo las escrituras de los editores. ¿Qué escalas de cambio lee con mínimos cambios de aplicación?",
-   "explanation": "Leer réplicas copiar datos de forma asincrónica y servir sólo lecturas consultas, tomando carga de la primaria. La reserva de una instancia DB multi-AZ no sirve lecturas (sólo la opción de agrupación DB Multi-AZ tiene standbys legibles), y una instancia más grande sólo escala verticalmente.",
+   "stem": "Un sitio de noticias en Amazon RDS for MySQL tiene un volumen elevado de lecturas que está ralentizando las escrituras de los editores. ¿Qué cambio escala las lecturas con cambios mínimos en la aplicación?",
+   "explanation": "Las réplicas de lectura copian datos de forma asincrónica y atienden consultas de solo lectura, reduciendo la carga de la instancia primaria. La instancia en espera de una instancia de base de datos Multi-AZ no atiende lecturas (solo la opción de clúster de base de datos Multi-AZ tiene instancias en espera que admiten lecturas), y una instancia más grande solo escala verticalmente.",
    "options": [
-    "Convertir la base de datos en una clase de instancia más grande con más vCPUs",
-    "Añadir réplicas de lectura y enviar consultas de lectura a los puntos finales de réplica",
-    "Mover el almacenamiento de la base de datos de SSD de Propósito General a Magnetic",
-    "Activar Multi-AZ para que el caso de espera pueda responder a las consultas"
+    "Convertir la base de datos a una clase de instancia más grande con más vCPU",
+    "Agregar réplicas de lectura y enviar las consultas de lectura a los puntos de conexión de las réplicas",
+    "Cambiar el almacenamiento de la base de datos de SSD de uso general a almacenamiento magnético",
+    "Activar Multi-AZ para que la instancia en espera pueda atender consultas de lectura"
    ]
   },
   "SAA-T2-026": {
-   "stem": "Una empresa está construyendo una API REST en Amazon API Gateway para su aplicación móvil. Sólo los usuarios que se inscribieron y firmaron a través de la aplicación deben poder llamarla. ¿Qué opción necesita el código menos personalizado?",
-   "explanation": "Un grupo de usuarios Cognito maneja el registro y registro y los problemas JWTs, y API Gateway los valida con un autor incorporado. Una aplicación móvil no tiene dirección IP fija, y los usuarios de IAM no están destinados a clientes finales.",
+   "stem": "Una empresa está creando una API REST en Amazon API Gateway para su aplicación móvil. Solo los usuarios que se hayan registrado e iniciado sesión a través de la aplicación deben poder invocarla. ¿Qué opción requiere menos código personalizado?",
+   "explanation": "Un grupo de usuarios de Cognito gestiona el registro y el inicio de sesión y emite JWT. API Gateway los valida con un autorizador integrado. Una aplicación móvil no tiene una dirección IP fija y los usuarios de IAM no están destinados a clientes finales.",
    "options": [
-    "Autorizador de Lambda que comprueba una contraseña codificada",
+    "Un autorizador de Lambda que comprueba una contraseña insertada directamente en el código",
     "Un usuario de IAM por cliente con claves de acceso en la aplicación",
-    "Un autorizador de grupos de usuarios de Amazon Cognito en la API",
-    "Una regla AWS WAF que permite la dirección IP de la aplicación"
+    "Un autorizador de grupo de usuarios de Amazon Cognito en la API",
+    "Una regla de AWS WAF que permita la dirección IP de la aplicación"
    ]
   },
   "SAA-T2-027": {
-   "stem": "Una empresa replica datos cifrados entre dos regiones de AWS y quiere descifrar en la segunda región sin llamar al punto final de KMS de la primera Región. ¿Qué debe usar?",
-   "explanation": "Las claves de la MultiRegión comparten material clave y ID clave en todas las regiones, por lo que los datos cifrados en una región pueden ser descifrados en otra localmente. Una clave de una sola región es usable sólo en su propia Región.",
+   "stem": "Una empresa replica datos cifrados entre dos regiones de AWS y quiere descifrarlos en la segunda región sin llamar al punto de conexión de KMS de la primera. ¿Qué debe utilizar?",
+   "explanation": "Las claves multirregión comparten material de clave e ID de clave entre regiones, por lo que los datos cifrados en una región pueden descifrarse localmente en otra. Una clave de una sola región solo puede usarse en su propia región.",
    "options": [
-    "Una clave KMS compartida a través de AWS RAM",
-    "AWS KMS multi-region keys",
-    "SSE-S3 con sincronización de modificación de replicación",
-    "AWS gestionado claves para cada servicio"
+    "Una clave de KMS compartida mediante AWS RAM",
+    "Claves multirregión de AWS KMS",
+    "SSE-S3 con sincronización de modificaciones de réplicas",
+    "Claves administradas por AWS para cada servicio"
    ]
   },
   "SAA-T2-028": {
    "stem": "Una empresa mantiene instantáneas mensuales de EBS durante 7 años para el cumplimiento y casi nunca las restaura. ¿Qué cambio reduce el costo de almacenamiento de instantáneas?",
-   "explanation": "EBS Snapshots Archive almacena instantáneas completas a un costo de hasta 75 por ciento más bajo para instantáneas raramente accesibles mantenidos 90 días o más, con restauraciones de hasta 72 horas. Fast Snapshot Restore añade costo.",
+   "explanation": "EBS Snapshots Archive almacena instantáneas completas con un costo hasta un 75 % menor para instantáneas de acceso poco frecuente conservadas durante 90 días o más, con restauraciones que pueden tardar hasta 72 horas. Fast Snapshot Restore añade costos.",
    "options": [
     "Convertir los volúmenes de gp3 a io2",
-    "Activar la recuperación rápida de instantáneas en ellos",
-    "Mueva las instantáneas al nivel de Archivo de EBS Snapshots",
-    "Copia las instantáneas a una segunda región"
+    "Activar Fast Snapshot Restore en las instantáneas",
+    "Mover las instantáneas al nivel EBS Snapshots Archive",
+    "Copiar las instantáneas a una segunda región"
    ]
   },
   "SAA-T2-029": {
-   "stem": "Un juego móvil almacena perfiles de jugadores en Amazon DynamoDB. Los jugadores en América del Norte, Europa y Asia deben leer y escribir con baja latencia, y los datos deben sobrevivir a un outage regional. ¿Qué debe ser utilizado?",
-   "explanation": "Las tablas globales replican una tabla en las Regiones elegidas, cada réplica aceptando lecturas y escritos, por lo que los jugadores utilizan la Región más cercana y los otros siguen trabajando si uno falla. DAX es un caché en el registro.",
+   "stem": "Un juego móvil almacena perfiles de jugadores en Amazon DynamoDB. Los jugadores de Norteamérica, Europa y Asia deben leer y escribir con baja latencia, y los datos deben sobrevivir a una interrupción regional. ¿Qué debe utilizarse?",
+   "explanation": "Las tablas globales replican una tabla entre las regiones elegidas y cada réplica acepta lecturas y escrituras. Así, los jugadores utilizan la región más cercana y las demás regiones siguen funcionando si falla una. DAX es una caché dentro de una región.",
    "options": [
     "DynamoDB Streams a S3",
-    "Copia de seguridad a pedido diariamente",
+    "Copias de seguridad bajo demanda copiadas diariamente",
     "DynamoDB Accelerator (DAX)",
-    "tablas globales DynamoDB"
+    "Tablas globales de DynamoDB"
    ]
   },
   "SAA-T2-030": {
-   "stem": "Una aplicación de análisis en memoria necesita una cantidad muy grande RAM por vCPU en una sola instancia EC2. ¿Qué familia de instancia debe ser elegido?",
-   "explanation": "Los casos R y X tienen altas ratios de memoria a vCPU para bases de datos en memoria y análisis de datos en tiempo real. Los casos G son instancias GPU para gráficos y inferencia ML.",
+   "stem": "Una aplicación de análisis en memoria necesita una cantidad muy grande de RAM por vCPU en una sola instancia EC2. ¿Qué familia de instancias debe elegirse?",
+   "explanation": "Las instancias R y X tienen una proporción alta de memoria respecto a vCPU para bases de datos en memoria y análisis de macrodatos en tiempo real. Las instancias G tienen GPU para gráficos e inferencia de aprendizaje automático.",
    "options": [
-    "Compute optimizado (C familia)",
-    "Memoria optimizada (R o X familia)",
-    "propósito general burstable (familia T)",
-    "Computación acelerada (familia G)"
+    "Optimizada para cómputo (familia C)",
+    "Optimizada para memoria (familia R o X)",
+    "De uso general con rendimiento ampliable (familia T)",
+    "Cómputo acelerado (familia G)"
    ]
   },
   "SAA-T2-031": {

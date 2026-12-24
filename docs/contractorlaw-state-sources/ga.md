@@ -48,7 +48,7 @@ Main Georgia sources: the [board rules, Department 553](https://rules.sos.ga.gov
 
 ## Questions added from other banks
 
-`data/universal/contractorlaw-ga.json` lists 64 general questions of 5 other contractor state banks and 67 of the
+`data/universal/contractorlaw-ga.json` lists 63 general questions of 5 other contractor state banks and 68 of the
 national bank by ID, which with the 19 new questions below bring the practice bank to 200. The counts above are for the 50 questions of
 the full-length practice exam, which stays as it was: the added questions (IDs `CBLGA-X...`) are in
 the training sets and in the three short tests, which split all 200. Each one keeps the evidence and

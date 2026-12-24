@@ -1388,20 +1388,6 @@
  {
   "type": "CONTRLAW",
   "state": "ALL",
-  "questionId": "CBL-TAX-021",
-  "category": "cblTax",
-  "question": "A sole proprietor with no withholding generally pays income and self-employment tax through:",
-  "optionA": "Quarterly estimated payments",
-  "optionB": "Form 941 deposits",
-  "optionC": "One payment at year end",
-  "optionD": "Payroll withholding by the firm",
-  "correctAnswer": "A",
-  "correctIndex": 0,
-  "explanation": "Publication 583 explains that tax is pay-as-you-go; a self-employed person who has no withholding makes estimated payments with Form 1040-ES."
- },
- {
-  "type": "CONTRLAW",
-  "state": "ALL",
   "questionId": "CBL-TAX-023",
   "category": "cblTax",
   "question": "A contractor hires a payroll company. If that company fails to deposit the taxes, who is responsible?",
@@ -2252,21 +2238,6 @@
   "correctIndex": 1,
   "explanation": "A change clearly beyond the general scope is a cardinal change. Even in private work it cannot be forced on the contractor.",
   "sourceQuestionId": "CBLVA-CON-047"
- },
- {
-  "type": "CONTRLAW",
-  "state": "VA",
-  "questionId": "CBLVA-CON-048",
-  "category": "cblContract",
-  "question": "Liquidated damages are $600 a day. A job ends 25 days late, 15 from the contractor alone and 10 from both sides at once. What is due?",
-  "optionA": "$15,000",
-  "optionB": "$12,000",
-  "optionC": "$6,000",
-  "optionD": "$9,000",
-  "correctAnswer": "D",
-  "correctIndex": 3,
-  "explanation": "Liquidated damages cover only delay caused by the contractor alone: 15 x $600 = $9,000. The 10 days when the owner was also delaying the job do not count, not even at half.",
-  "sourceQuestionId": "CBLVA-CON-048"
  },
  {
   "type": "CONTRLAW",

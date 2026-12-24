@@ -51,7 +51,7 @@ Main Mississippi sources: the board's [commercial law and rules](https://www.msb
 
 ## Questions added from other banks
 
-`data/universal/contractorlaw-ms.json` lists 64 general questions of 5 other contractor state banks and 68 of the
+`data/universal/contractorlaw-ms.json` lists 63 general questions of 5 other contractor state banks and 69 of the
 national bank by ID, which with the 18 new questions below bring the practice bank to 200. The counts above are for the 50 questions of
 the full-length practice exam, which stays as it was: the added questions (IDs `CBLMS-X...`) are in
 the training sets and in the three short tests, which split all 200. Each one keeps the evidence and

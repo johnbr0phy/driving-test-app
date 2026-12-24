@@ -46,7 +46,7 @@ inherited item. Rebuild with `python3 -I tools/statefamily/build.py contractorla
 
 ## Questions added from other banks
 
-`data/universal/contractorlaw-fl.json` lists 34 general questions of 5 other contractor state banks and 46 of the
+`data/universal/contractorlaw-fl.json` lists 31 general questions of 4 other contractor state banks and 49 of the
 national bank by ID, which bring the practice bank to 200. The counts above are for the 120 questions of
 the full-length practice exam, which stays as it was: the added questions (IDs `CBLFL-X...`) are in
 the training sets and in the three short tests, which split all 200. Each one keeps the evidence and

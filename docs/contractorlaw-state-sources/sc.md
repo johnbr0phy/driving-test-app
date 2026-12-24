@@ -51,7 +51,7 @@ Main South Carolina sources: [Title 40, Chapter 11](https://www.scstatehouse.gov
 
 ## Questions added from other banks
 
-`data/universal/contractorlaw-sc.json` lists 66 general questions of 6 other contractor state banks and 73 of the
+`data/universal/contractorlaw-sc.json` lists 65 general questions of 6 other contractor state banks and 74 of the
 national bank by ID, which with the 11 new questions below bring the practice bank to 200. The counts above are for the 50 questions of
 the full-length practice exam, which stays as it was: the added questions (IDs `CBLSC-X...`) are in
 the training sets and in the three short tests, which split all 200. Each one keeps the evidence and

@@ -61,7 +61,7 @@
    "explanation": "Sin autorización escrita de quien tenga la autoridad correspondiente, las pruebas podrían ser ilegales. El alcance y las reglas de participación también protegen los sistemas de producción y establecen qué pueden hacer los evaluadores."
   },
   "CISSP-T1-007": {
-   "stem": "¿Quién es el responsable de decidir la clasificación de una base de datos de clientes?",
+   "stem": "¿Quién es el responsable en última instancia de decidir la clasificación de una base de datos de clientes?",
    "options": [
     "El analista de seguridad",
     "El custodio de datos",
@@ -410,7 +410,7 @@
     "El monitor de referencia",
     "El programador de hipervisores"
    ],
-   "explanation": "El monitor de referencia es el concepto abstracto que media todo acceso; el núcleo de seguridad lo implementa. Debe ser resistente a manipulaciones, invocarse siempre y ser lo bastante pequeño para verificarlo."
+   "explanation": "El monitor de referencia es el concepto abstracto que media todo acceso; el núcleo de seguridad lo implementa. Debe ser inmune a manipulaciones, invocarse siempre y ser lo bastante pequeño para verificarlo."
   },
   "CISSP-T1-042": {
    "stem": "Un hospital quiere colocar los portátiles sin parches actuales en una red de cuarentena hasta corregirlos. ¿Qué control lo permite?",
@@ -640,7 +640,7 @@
     "Normalización",
     "Concurrencia"
    ],
-   "explanation": "La inferencia consiste en deducir información sensible a partir de datos que el usuario está autorizado a ver. Los controles incluyen suprimir celdas de resultados pequeños o añadir ruido."
+   "explanation": "La inferencia consiste en deducir información sensible a partir de datos que el usuario está autorizado a ver. Los controles incluyen suprimir las celdas con pocos registros o añadir ruido."
   },
   "CISSP-T1-065": {
    "stem": "Se robó la clave privada de un empleado. ¿Qué debe ocurrir con el certificado correspondiente?",
@@ -843,7 +843,7 @@
    "explanation": "Las amenazas de repudio permiten que una parte niegue una acción. El control es el no repudio: autenticación sólida junto con registro seguro o firmas digitales."
   },
   "CISSP-T1-085": {
-   "stem": "Los ingenieros copian archivos confidenciales de diseño a unidades USB y carpetas personales de la nube de sus laptops, a menudo mientras trabajan lejos de la red corporativa. ¿Qué control BEST detecta y bloquea esto?",
+   "stem": "Los ingenieros copian archivos confidenciales de diseño a unidades USB y carpetas personales de la nube de sus laptops, a menudo mientras trabajan lejos de la red corporativa. ¿Qué control MEJOR detecta y bloquea esto?",
    "options": [
     "Supervisión de la integridad de archivos",
     "Prevención de pérdida de datos en la red, en la puerta de enlace a Internet",
@@ -1016,7 +1016,7 @@
     "Categorizar el sistema",
     "Autorizar el sistema"
    ],
-   "explanation": "Después de Preparar, el RMF sigue Categorizar, Seleccionar, Implementar, Evaluar, Autorizar y Supervisar. La categorización determina la configuración de referencia que se selecciona, y el funcionario autorizador acepta el riesgo residual antes de la operación."
+   "explanation": "Después de Preparar, el RMF sigue Categorizar, Seleccionar, Implementar, Evaluar, Autorizar y Supervisar. La categorización determina el conjunto de controles de referencia que se selecciona, y el funcionario autorizador acepta el riesgo residual antes de la operación."
   },
   "CISSP-T2-001": {
    "stem": "Dos cánones del Código de Ética ISC2 parecen estar en conflicto en una situación. ¿Cómo debe resolver un miembro?",
@@ -1401,7 +1401,7 @@
   "CISSP-T2-039": {
    "stem": "Un equipo informa que sus casos de prueba ejercitan el 60% de las rutas de código de la aplicación. ¿Qué métrica es esta?",
    "options": [
-    "Análisis de la cobertura de los ensayos",
+    "Análisis de la cobertura de las pruebas",
     "Densidad de defectos",
     "Tiempo medio para detectar",
     "Objetivo de tiempo de recuperación"
@@ -1409,7 +1409,7 @@
    "explanation": "La cobertura de código mide qué parte del código ejercitan las pruebas. Una cobertura baja significa que puede haber defectos ocultos en rutas no probadas."
   },
   "CISSP-T2-040": {
-   "stem": "Un equipo de marketing quiere recopilar datos biométricos de los clientes para una característica menor. La exposición legal es alta y el beneficio es pequeño. ¿Cuál respuesta es MOST apropiado?",
+   "stem": "Un equipo de marketing quiere recopilar datos biométricos de los clientes para una característica menor. La exposición legal es alta y el beneficio es pequeño. ¿Qué respuesta es MÁS apropiada?",
    "options": [
     "Aceptar el riesgo porque la característica tiene valor de marketing",
     "Evite el riesgo al no recolectar los datos biométricos",
@@ -1893,7 +1893,7 @@
    "options": [
     "Prevención del delito mediante el diseño ambiental",
     "Control obligatorio del acceso del perímetro",
-    "Defensa a través de la oscuridad del edificio",
+    "Defensa mediante la ocultación del edificio",
     "Escudo electromagnético de la instalación"
    ],
    "explanation": "El CPTED utiliza vigilancia natural, control de acceso natural y refuerzo territorial para desalentar la delincuencia mediante el diseño del medio ambiente."

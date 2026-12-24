@@ -959,8 +959,8 @@
    ]
   },
   "SAA-T2-031": {
-   "stem": "Una empresa debe mover 50 TB de archivos desde un servidor NFS en el local a Amazon EFS sobre su conexión de red, con cifrado, programación e integridad de cheques manejados automáticamente. ¿Qué servicio se ajusta?",
-   "explanation": "DataSync mueve archivos entre almacenamiento en locales (NFS, SMB, HDFS, objeto) y S3, EFS o FSx, con cifrado en tránsito, programación y verificación de datos. Transfer Family proporciona puntos finales SFTP, FTPS y FTP para socios.",
+   "stem": "Una empresa debe mover 50 TB de archivos desde un servidor NFS local a Amazon EFS mediante su conexión de red, con cifrado, programación y comprobaciones de integridad automatizados. ¿Qué servicio es adecuado?",
+   "explanation": "DataSync mueve archivos entre almacenamiento local (NFS, SMB, HDFS y de objetos) y S3, EFS o FSx, con cifrado en tránsito, programación y verificación de datos. Transfer Family proporciona puntos de conexión SFTP, FTPS y FTP para socios.",
    "options": [
     "AWS Transfer Family",
     "Amazon Data Firehose",
@@ -969,48 +969,48 @@
    ]
   },
   "SAA-T2-032": {
-   "stem": "Una aplicación móvil necesita dejar que los usuarios registrados suban fotos directamente a Amazon S3 sin incorporar las teclas AWS en la aplicación. ¿Qué servicio proporciona credenciales AWS temporales y limitadas a los usuarios de la aplicación?",
-   "explanation": "Los pools de identidad de Cognito intercambian la token de usuario registrada para credenciales temporales de AWS en un rol de IAM, por lo que la aplicación nunca tiene claves a largo plazo. IAM Identity Center es para la firma de la fuerza laboral en cuentas AWS, no para clientes de una aplicación.",
+   "stem": "Una aplicación móvil necesita permitir que los usuarios que han iniciado sesión carguen fotos directamente en Amazon S3 sin incorporar claves de AWS en la aplicación. ¿Qué servicio proporciona credenciales temporales y limitadas de AWS a los usuarios de la aplicación?",
+   "explanation": "Los grupos de identidades de Cognito intercambian el token de un usuario que ha iniciado sesión por credenciales temporales de AWS cuyo alcance está definido por un rol de IAM, por lo que la aplicación nunca contiene claves a largo plazo. IAM Identity Center está diseñado para que el personal inicie sesión en cuentas de AWS, no para clientes de aplicaciones.",
    "options": [
-    "AWS IAM Identity Center sets de permiso",
+    "Conjuntos de permisos de AWS IAM Identity Center",
     "Grupos de identidades de Amazon Cognito",
     "AWS Directory Service Simple AD",
     "AWS Secrets Manager con rotación"
    ]
   },
   "SAA-T2-033": {
-   "stem": "La aplicación web sube cada día a las 8 AM y baja a las 6 PM, y entre ellas varía con el tráfico. ¿Qué configuración de escalado automático maneja ambos patrones?",
-   "explanation": "Las acciones programadas aumentan la capacidad antes de la rampa predecible de la mañana, y el seguimiento de objetivos se ajusta dentro del día para mantener una métrica como la CPU cerca de su objetivo. El escalado predictivo también podría aprender el ciclo diario.",
+   "stem": "La carga de una aplicación web aumenta todos los días laborables a las 8 a. m. y disminuye a las 6 p. m. Entre esas horas, varía según el tráfico. ¿Qué configuración de Auto Scaling gestiona ambos patrones?",
+   "explanation": "Las acciones programadas aumentan la capacidad antes del aumento previsible de la mañana, y el seguimiento de objetivo la ajusta durante el día para mantener una métrica, como la CPU, cerca de su objetivo. El escalado predictivo también podría aprender el ciclo diario. Una capacidad fija desperdicia dinero fuera de las horas pico.",
    "options": [
-    "Escalada simple con una refrigeración de 60 minutos después de cada evento de escalada",
-    "Una capacidad fija deseada para la carga más alta de la semana",
-    "Acciones programadas para los tiempos conocidos más seguimiento de objetivos en la CPU",
-    "Escala manual por un operador que observa los gráficos CloudWatch"
+    "Escalado simple con un período de recuperación de 60 minutos después de cada evento de escalado",
+    "Una capacidad deseada fija dimensionada para la mayor carga de la semana",
+    "Acciones programadas para los horarios conocidos más seguimiento de objetivo según la CPU",
+    "Escalado manual por un operador que observa los gráficos de CloudWatch"
    ]
   },
   "SAA-T2-034": {
-   "stem": "Una API interna recibe unas pocas cientos de solicitudes al día aleatorias y actualmente se ejecuta en dos casos EC2 siempre atrasados detrás de un ALB. ¿Qué recortes de cambio cuestan la mayoría?",
-   "explanation": "Con API Gateway y Lambda la empresa paga por solicitud y por milisegundo de tiempo de ejecución, por lo que una API de uso ligero cuesta muy poco y nada mientras ocio. Servidores de descuento Reserved Instances que todavía se sientan ociosos la mayor parte del día.",
+   "stem": "Una API interna recibe unos cientos de solicitudes al día en momentos aleatorios y actualmente se ejecuta en dos instancias EC2 permanentemente activas detrás de un ALB. ¿Qué cambio reduce más el costo?",
+   "explanation": "Con API Gateway y Lambda, la empresa paga por solicitud y por milisegundo de ejecución. Una API de poco uso cuesta muy poco y no incurre en cargos mientras está inactiva. Las instancias reservadas ofrecen descuentos en servidores que siguen inactivos la mayor parte del día.",
    "options": [
-    "Muévelo a instancias On-Demand más grandes",
-    "Comprar Reserved Instances para ambos servidores",
-    "Añadir un tercer caso en otro AZ",
-    "Recompilarlo en API Gateway y Lambda"
+    "Migrarla a instancias bajo demanda más grandes",
+    "Comprar instancias reservadas para ambos servidores",
+    "Agregar una tercera instancia en otra AZ",
+    "Reconstruirla con API Gateway y Lambda"
    ]
   },
   "SAA-T2-035": {
-   "stem": "Una compañía de juegos gestiona un servicio basado en UDP en dos regiones. Los clientes necesitan dos direcciones IP estáticas para permitir, y el tráfico debe cambiar a la Región sana en segundos de un fallo sin depender de caché DNS. ¿Qué servicio es adecuado?",
-   "explanation": "Global Accelerator da dos direcciones IP de cualquiercast estáticos, soporta TCP y UDP, y redirige hacia puntos finales saludables en segundos sobre la red AWS. La falla Route 53 depende los clientes que honran DNS TTLs, y CloudFront y ALB no proxy arbitrario tráfico UDP.",
+   "stem": "Una empresa de videojuegos opera un servicio basado en UDP en dos regiones. Los clientes necesitan dos direcciones IP estáticas para incluirlas en su lista de permitidos, y el tráfico debe cambiar a la región que esté operativa en segundos tras un fallo sin depender de la caché de DNS. ¿Qué servicio es adecuado?",
+   "explanation": "Global Accelerator proporciona dos direcciones IP estáticas anycast, admite TCP y UDP y redirige el tráfico a puntos de conexión en buen estado en segundos mediante la red de AWS. La conmutación por error de Route 53 depende de que los clientes respeten los TTL de DNS; CloudFront y ALB no actúan como proxy de tráfico UDP arbitrario.",
    "options": [
     "Amazon CloudFront",
-    "Route 53 latencia routing",
+    "Enrutamiento por latencia de Route 53",
     "Application Load Balancer",
     "AWS Global Accelerator"
    ]
   },
   "SAA-T2-036": {
    "stem": "Un sistema de gestión de contenidos en instancias de Linux EC2 necesita almacenamiento compartido que crece y se encoge automáticamente sin planificación de capacidades. ¿Qué servicio se ajusta?",
-   "explanation": "EFS es un sistema de archivos NFS elástico que crece y se contrae a medida que se agregan y eliminan los archivos, y muchas instancias de Linux pueden montarlo de inmediato. Los volúmenes EBS tienen un tamaño de conjunto y se conectan a una instancia (Multi-Attach).",
+   "explanation": "EFS es un sistema de archivos NFS elástico que crece y se contrae conforme se agregan y eliminan archivos, y numerosas instancias Linux pueden montarlo simultáneamente. Los volúmenes EBS tienen un tamaño definido y se asocian a una instancia (excepto con Multi-Attach).",
    "options": [
     "Amazon FSx for Windows",
     "Amazon EBS gp3",
@@ -1019,32 +1019,32 @@
    ]
   },
   "SAA-T2-037": {
-   "stem": "Una base de datos de Oracle de 5 TB respalda un sistema de orden 24/7. Se está moviendo a Amazon Aurora PostgreSQL, sus procedimientos almacenados deben ser reescritos para PostgreSQL y el negocio permite sólo un outage de 10 minutos en la reducción. ¿Qué enfoque cabe?",
-   "explanation": "La herramienta de conversión de Schema (o la conversión de esquema DMS) convierte el esquema y código de Oracle a PostgreSQL, y la captura de datos de carga completa de DMS mantiene el objetivo en sincronización mientras la fuente permanece en vivo, por lo que la reducción es sólo el interruptor final. DataSync copia archivos, no cambios de base en vivo.",
+   "stem": "Una base de datos Oracle local de 5 TB da soporte a un sistema de pedidos que funciona continuamente. Se está migrando a Amazon Aurora PostgreSQL, sus procedimientos almacenados deben reescribirse para PostgreSQL y la empresa solo permite 10 minutos de interrupción en el cambio al nuevo sistema. ¿Qué enfoque es adecuado?",
+   "explanation": "Schema Conversion Tool (o DMS Schema Conversion) convierte el esquema y código de Oracle a PostgreSQL. La carga completa y captura de cambios de datos de DMS mantienen sincronizado el destino mientras el origen sigue en servicio, por lo que la transición solo requiere el cambio final. DataSync copia archivos, no cambios en una base de datos activa.",
    "options": [
-    "Un S3 File Gateway montado en el servidor Oracle para la reducción",
+    "Un S3 File Gateway montado en el servidor Oracle para el cambio al nuevo sistema",
     "AWS SCT para la conversión de esquemas y AWS DMS con replicación continua",
-    "Amazon Data Firehose streaming de las tablas en Aurora PostgreSQL",
+    "Amazon Data Firehose transmitiendo las tablas a Aurora PostgreSQL",
     "AWS DataSync para los archivos de datos y AWS Backup para la base de datos"
    ]
   },
   "SAA-T2-038": {
-   "stem": "Una instancia Amazon RDS for PostgreSQL de producción funcionará sin cambios alrededor del reloj durante al menos tres años. ¿Qué opción más baja su costo?",
-   "explanation": "RDS Reserved Instances ofrece un descuento grande para un compromiso de uno o tres años en una base de datos estable. Compute Savings Plans no se aplica a RDS. Base de datos Savings Plans (diciembre 2025) hacer, pero sólo en un plazo de un año con descuentos más pequeños que un RI de tres años. Una base de datos de producción debe seguir funcionando por la noche.",
+   "stem": "Una instancia de producción Amazon RDS for PostgreSQL funcionará sin cambios las 24 horas del día durante al menos tres años. ¿Qué opción reduce más su costo?",
+   "explanation": "Las instancias reservadas de RDS ofrecen un descuento considerable a cambio de un compromiso de uno o tres años para una base de datos estable. Compute Savings Plans no se aplica a RDS. Database Savings Plans (diciembre de 2025) sí se aplica, pero solo por un plazo de un año con descuentos menores que una instancia reservada por tres años. Una base de datos de producción debe seguir funcionando por la noche.",
    "options": [
-    "Detén el caso cada noche y comienza cada día",
-    "Use Savings Plans de costos para cubrir la base de datos",
-    "Compra una instalación reservada RDS durante tres años",
-    "Cambia a un clúster sin servidor Aurora v2"
+    "Detener la instancia cada noche e iniciarla cada día",
+    "Usar Compute Savings Plans para cubrir la base de datos",
+    "Comprar una instancia reservada de RDS por tres años",
+    "Cambiarla a un clúster Aurora Serverless v2"
    ]
   },
   "SAA-T2-039": {
-   "stem": "Una empresa debe inspeccionar y filtrar todo el tráfico dejando sus VPCs para internet, incluyendo listas de permisos de dominio y prevención de intrusiones, utilizando un servicio AWS gestionado. ¿Qué servicio es adecuado?",
-   "explanation": "AWS Network Firewall es un firewall gestionado y estatal para VPCs con reglas de prevención de intrusiones compatibles con el dominio y Suricata. Los grupos de seguridad no pueden filtrarse por nombre de dominio o inspeccionar cargas de pago.",
+   "stem": "Una empresa debe inspeccionar y filtrar todo el tráfico que sale de sus VPC hacia Internet, incluidas listas de dominios permitidos y prevención de intrusiones, mediante un servicio administrado de AWS. ¿Qué servicio es adecuado?",
+   "explanation": "AWS Network Firewall es un firewall administrado con estado para VPC con filtrado por dominio y reglas de prevención de intrusiones compatibles con Suricata. Los grupos de seguridad no pueden filtrar por nombre de dominio ni inspeccionar contenido de paquetes.",
    "options": [
-    "AWS Shield Advanced en las puertas de NAT",
-    "Grupos de seguridad en cada instancia en el VPCs",
-    "Amazon Route 53 cheques de salud en tráfico fuera de línea",
+    "AWS Shield Advanced en las puertas de enlace NAT",
+    "Grupos de seguridad en cada instancia de las VPC",
+    "Comprobaciones de estado de Amazon Route 53 en el tráfico saliente",
     "AWS Network Firewall"
    ]
   },
@@ -1059,28 +1059,28 @@
    ]
   },
   "SAA-T2-041": {
-   "stem": "Una API REST pública construida en API Gateway y Lambda debe proteger su backend de las ráfagas de tráfico y darle a cada socio su cuota de solicitud. ¿Qué debe configurar el arquitecto?",
-   "explanation": "API Gateway triturando tapas velocidad y ráfagas constantes, y planes de uso ligados a las teclas API conjunto por cliente troteles y cuotas. Más memoria Lambda hace cada llamada más rápido pero no limita los callers.",
+   "stem": "Una API REST pública construida con API Gateway y Lambda debe proteger su backend contra ráfagas de tráfico y proporcionar a cada socio su propia cuota de solicitudes. ¿Qué debe configurar el arquitecto?",
+   "explanation": "La limitación de solicitudes de API Gateway establece máximos para el ritmo sostenido y las ráfagas. Los planes de uso vinculados a claves de API establecen límites de frecuencia y cuotas por cliente. Aumentar la memoria de Lambda acelera cada llamada, pero no limita a quienes realizan solicitudes.",
    "options": [
     "Un Network Load Balancer delante de API Gateway para cada socio",
-    "Una cola SQS delante de API Gateway para amortiguar las solicitudes",
-    "Un tamaño de memoria Lambda más grande para cada función detrás de la API",
-    "Planes de uso con claves API, además de los límites de trituración de fase"
+    "Una cola SQS delante de API Gateway para almacenar temporalmente las solicitudes",
+    "Un tamaño de memoria de Lambda mayor para cada función detrás de la API",
+    "Planes de uso con claves de API, además de límites de solicitudes por etapa"
    ]
   },
   "SAA-T2-042": {
-   "stem": "Una empresa quiere garantizar que los objetos en un bucket S3 sólo pueden ser leídos por los directores en su propio AWS Organization, sin importar qué políticas IAM existen en otras cuentas. ¿Qué debe añadirse a la política de bucket?",
-   "explanation": "La clave de condición global aws:PrincipalOrgID permite que una declaración de política de bucket niegue a cada director fuera de la organización, sin enumerar los IDs de cuenta. Permitir \"*\" abre el bucket, y negar HTTPS bloquearía el tráfico cifrado legítimo.",
+   "stem": "Una empresa quiere garantizar que los objetos de un bucket de S3 solo puedan leerse por entidades principales de su propia organización de AWS, independientemente de las políticas de IAM presentes en otras cuentas. ¿Qué debe agregarse a la política del bucket?",
+   "explanation": "La clave de condición global aws:PrincipalOrgID permite que una sola instrucción de política de bucket deniegue a todas las entidades principales externas a la organización, sin enumerar los ID de las cuentas. Permitir \"*\" abre el bucket y denegar HTTPS bloquearía tráfico cifrado legítimo.",
    "options": [
-    "Una declaración de denegación con la condición aws:PrincipalOrgID no igual a la ID de la org",
-    "Una declaración de denegación para cualquier solicitud que llegue sobre conexiones HTTPS",
-    "Una declaración de Permitir que lista el usuario raíz de la cuenta de gestión",
-    "Una declaración de permiso para el principal \"*\" sin condiciones en absoluto"
+    "Una instrucción Deny con la condición de que aws:PrincipalOrgID no sea igual al ID de la organización",
+    "Una instrucción Deny para cualquier solicitud que llegue a través de HTTPS",
+    "Una instrucción Allow que enumere al usuario raíz de la cuenta de administración",
+    "Una instrucción Allow para la entidad principal \"*\" sin ninguna condición"
    ]
   },
   "SAA-T2-043": {
-   "stem": "Los costos de una empresa varían de día a día, por lo que los umbrales de presupuesto fijos están muy alertas o demasiado tarde. Quiere ser notificado automáticamente cuando el gasto de un servicio se eleva inusualmente en comparación con su patrón normal. ¿Qué servicio es adecuado?",
-   "explanation": "Cost Anomaly Detection utiliza el aprendizaje automático en el pasado para aprender el patrón normal de cada servicio y envía alertas sobre aumentos inusuales, con detalles de la raíz, sin umbrales fijos. La Calculadora de Precios estima arquitecturas planificadas, y el CUR es datos de facturación cruda.",
+   "stem": "Los costos de una empresa varían de un día a otro, por lo que los umbrales fijos de presupuesto generan alertas con demasiada frecuencia o demasiado tarde. Quiere recibir una notificación automática cuando el gasto de un servicio aumente de manera inusual respecto a su patrón normal. ¿Qué servicio es adecuado?",
+   "explanation": "Cost Anomaly Detection aplica aprendizaje automático al gasto anterior para conocer el patrón normal de cada servicio y envía alertas sobre aumentos inusuales, con detalles de la causa raíz, sin umbrales fijos. Pricing Calculator estima costos de arquitecturas planificadas y CUR contiene datos de facturación sin procesar.",
    "options": [
     "AWS Compute Optimizer",
     "AWS Pricing Calculator",
@@ -1090,21 +1090,21 @@
   },
   "SAA-T2-044": {
    "stem": "Una empresa debe mantener una copia de cada nuevo objeto en un bucket S3 en una segunda Región para la recuperación de desastres, con la mayoría de los objetos replicados en 15 minutos respaldados por un SLA. ¿Qué debe configurar?",
-   "explanation": "Replicación de la región cruzada copia nuevos objetos a un bucket en otra Región (ambas buckets necesitan versionar), y Control de Tiempo de Replicación añade una réplica de 15 minutos SLA con métricas. Transferencia Aceleración velocidades cliente sólo sube.",
+   "explanation": "La replicación entre regiones copia objetos nuevos a un bucket de otra región (ambos buckets necesitan control de versiones). Replication Time Control agrega un SLA de replicación de 15 minutos con métricas. Transfer Acceleration acelera únicamente las cargas realizadas por clientes.",
    "options": [
     "Una regla de ciclo de vida que mueve los objetos a S3 Glacier Deep Archive",
-    "Replicación de la región cruzada con S3 Replication Time Control",
-    "S3 Transfer Acceleration en el bucket fuente y el objetivo",
-    "Replicación de la misma región en un segundo bucket en la misma Región"
+    "Replicación entre regiones con S3 Replication Time Control",
+    "S3 Transfer Acceleration en el bucket de origen y el de destino",
+    "Replicación en la misma región hacia un segundo bucket en esa región"
    ]
   },
   "SAA-T2-045": {
-   "stem": "Un trabajo de entrenamiento de machine learning en una AZ lee los mismos objetos pequeños S3 a tasas de solicitud muy altas y necesita una latencia millisecond de un dígito consistente. ¿Qué opción de almacenamiento está diseñada para esto?",
-   "explanation": "S3 Express One Zone almacena datos en un solo AZ en buckets de directorio y ofrece acceso constante de un solo dígito milisegundo con tasas de solicitud muy altas, que se adapta a trabajos sensibles a latencia de latencia colocados en el mismo AZ. Glacier Instant Retrieval es para datos raramente accesibles.",
+   "stem": "Un trabajo de entrenamiento de aprendizaje automático en una AZ lee los mismos objetos pequeños de S3 con tasas de solicitudes muy altas y necesita latencia constante de milisegundos de un solo dígito. ¿Qué opción de almacenamiento está diseñada para esto?",
+   "explanation": "S3 Express One Zone almacena datos en una sola AZ en buckets de directorio y ofrece acceso constante en milisegundos de un solo dígito con tasas de solicitudes muy altas. Es adecuado para trabajos sensibles a la latencia ubicados en la misma AZ. Glacier Instant Retrieval es para datos de acceso infrecuente.",
    "options": [
-    "S3 Standard-IA con transiciones del ciclo de vida",
-    "S3 Intelligent-Tiering con fichas de archivo",
-    "S3 Glacier Instant Retrieval clase de almacenamiento",
+    "S3 Standard-IA con transiciones de ciclo de vida",
+    "S3 Intelligent-Tiering con niveles de archivo",
+    "Clase de almacenamiento S3 Glacier Instant Retrieval",
     "S3 Express One Zone en un bucket de directorio"
    ]
   },

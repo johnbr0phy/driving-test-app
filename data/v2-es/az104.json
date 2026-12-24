@@ -100,7 +100,7 @@
     "$\\texttt{az bicep build-params}$",
     "$\\texttt{az bicep decompile}$"
    ],
-   "explanation": "exttt{az bicep build}$|$"
+   "explanation": "az bicep decompile convierte JSON de ARM en Bicep. az bicep build realiza la operación inversa: compila Bicep en JSON."
   },
   "AZ104-T1-013": {
    "stem": "Una máquina virtual existente debe incluirse en un conjunto de disponibilidad. ¿Qué se debe hacer?",
@@ -183,7 +183,7 @@
    "explanation": "El emparejamiento no es transitivo, por lo que A y C necesitan su propio emparejamiento. Permitir tráfico reenviado solo ayuda si un dispositivo de red en B enruta el tráfico."
   },
   "AZ104-T1-021": {
-   "stem": "Una aplicación web necesita una ranura de ensayo para intercambiarla con producción. ¿Cuál es el nivel mínimo del plan que dispone de ranuras?",
+   "stem": "Una aplicación web necesita una ranura de preproducción para intercambiarla con producción. ¿Cuál es el nivel mínimo del plan que dispone de ranuras?",
    "options": [
     "Basic",
     "Standard",
@@ -298,7 +298,7 @@
     "Internet",
     "Puerta de enlace de red virtual",
     "Emparejamiento de redes virtuales",
-    "Aplicación virtual (Virtual appliance)"
+    "Dispositivo virtual (Virtual appliance)"
    ],
    "explanation": "Virtual appliance envía el tráfico a la dirección IP de un dispositivo de red virtual, como una máquina virtual que actúa como firewall."
   },
@@ -957,7 +957,7 @@
    "explanation": "La compatibilidad con clientes nativos requiere el SKU Standard o Premium. Basic y Developer solo funcionan mediante el navegador."
   },
   "AZ104-T2-049": {
-   "stem": "¿En cuáles de estos dos elementos se puede establecer el ámbito de una asignación de roles de Azure? (Elige dos opciones).",
+   "stem": "¿En cuáles de los siguientes elementos se puede establecer el ámbito de una asignación de roles de Azure? (Elige dos opciones).",
    "options": [
     "Grupo de Microsoft Entra",
     "Grupo de recursos",
@@ -1714,7 +1714,7 @@
    "explanation": "Los recursos compartidos de archivos SSD se encuentran en cuentas FileStorage. BlockBlobStorage es el tipo de cuenta prémium para blobs en bloques y GPv2 estándar contiene recursos compartidos en HDD."
   },
   "AZ104-D-078": {
-   "stem": "Una cadena de conexión debe permanecer con la ranura de ensayo cuando se intercambian ranuras. ¿Qué debe hacerse?",
+   "stem": "Una cadena de conexión debe permanecer con la ranura de preproducción cuando se intercambian ranuras. ¿Qué debe hacerse?",
    "options": [
     "Agregarla a ambas ranuras antes del intercambio",
     "Utilizar un dominio personalizado",

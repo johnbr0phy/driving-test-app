@@ -1080,44 +1080,44 @@
   "explanation": "El ransomware suele buscar copias de seguridad accesibles. Las copias que no pueden modificarse o que están desconectadas de la red sobreviven al ataque."
  },
  "CISA-OPS-040": {
-  "question": "Dos empresas aceptan acogerse a los sistemas del otro después de un desastre. ¿Cuál es la debilidad principal?",
-  "optionA": "Siempre cuesta más que un sitio caliente",
-  "optionB": "No se puede poner por escrito",
-  "optionC": "Necesita un tercero para ejecutarlo",
-  "optionD": "La capacidad no puede estar allí",
-  "explanation": "Los sistemas y las cargas de trabajo de cada socio cambian con el tiempo, y en un desastre regional ambos pueden necesitar ayuda. La compatibilidad y la capacidad de repuesto son difíciles de garantizar."
+  "question": "Dos empresas acuerdan alojar los sistemas de la otra después de un desastre. ¿Cuál es la principal debilidad?",
+  "optionA": "Siempre cuesta más que un sitio de recuperación en caliente",
+  "optionB": "No se puede formalizar por escrito",
+  "optionC": "Necesita un tercero para gestionarlo",
+  "optionD": "Puede no haber capacidad disponible",
+  "explanation": "Los sistemas y las cargas de trabajo de cada socio cambian, y en un desastre regional ambos pueden necesitar ayuda. Es difícil garantizar la compatibilidad y la capacidad disponible."
  },
  "CISA-OPS-041": {
-  "question": "Una organización contrata un sitio comercial caliente compartido por muchos clientes. ¿Qué debe comprobar el auditor IS?",
-  "optionA": "¿Cuántos clientes podrían invocarlo de inmediato?",
-  "optionB": "Ya sea que el sitio tenga sus propios guardias de seguridad",
-  "optionC": "Número de personal de ventas del proveedor",
-  "optionD": "Edad de los edificios del sitio",
-  "explanation": "Si muchos suscriptores de una región declaran un desastre juntos, el sitio puede ser sobresubscrito. Los contratos y datos de proveedores muestran cómo se gestiona."
+  "question": "Una organización contrata un sitio comercial de recuperación en caliente compartido por muchos clientes. ¿Qué debería comprobar el auditor de SI?",
+  "optionA": "Cuántos clientes podrían activarlo simultáneamente",
+  "optionB": "Si el sitio tiene sus propios guardias de seguridad",
+  "optionC": "El número de empleados de ventas del proveedor",
+  "optionD": "La antigüedad de los edificios",
+  "explanation": "Si demasiados suscriptores de una región declaran un desastre al mismo tiempo, la demanda puede superar la capacidad del sitio. Los contratos y los datos del proveedor muestran cómo se gestiona esto."
  },
  "CISA-OPS-042": {
-  "question": "¿Qué nivel de RAID refleja datos para que cada disco tenga una copia idéntica?",
+  "question": "¿Qué nivel de RAID duplica datos en espejo para que cada disco tenga una copia idéntica?",
   "optionA": "RAID 0",
   "optionB": "RAID 1",
   "optionC": "RAID 5",
   "optionD": "RAID 6",
-  "explanation": "RAID 1 escribe los mismos datos a dos discos, por lo que puede fallar sin pérdida de datos. RAID 0 tiras sin redundancia."
+  "explanation": "RAID 1 escribe los mismos datos en dos discos, por lo que cualquiera de ellos puede fallar sin pérdida de datos. RAID 0 distribuye datos en bandas sin redundancia."
  },
  "CISA-OPS-043": {
-  "question": "¿Qué proporciona el agrupamiento de dos servidores de aplicaciones principalmente?",
-  "optionA": "Protección contra la corrupción de datos",
-  "optionB": "Cuentas de licencia de software más bajos",
-  "optionC": "Failover si un servidor se detiene",
-  "optionD": "Reemplazamiento para copias de seguridad fuera del sitio",
-  "explanation": "En un grupo, un nodo sobreviviente se encarga de la carga de trabajo, mejorando la disponibilidad. Los grupos no protegen contra la corrupción de datos, por lo que todavía se necesitan copias de seguridad."
+  "question": "¿Qué proporciona principalmente un clúster de dos servidores de aplicaciones?",
+  "optionA": "Protección contra corrupción de datos",
+  "optionB": "Menor número de licencias de software",
+  "optionC": "Conmutación por error si un servidor deja de funcionar",
+  "optionD": "Sustitución de las copias de seguridad fuera del sitio",
+  "explanation": "En un clúster, un nodo superviviente asume la carga de trabajo, lo que mejora la disponibilidad. Los clústeres no protegen contra corrupción de datos, por lo que siguen siendo necesarias las copias de seguridad."
  },
  "CISA-OPS-044": {
-  "question": "¿Qué seguro cubre los ingresos perdidos mientras las operaciones se detienen después de un desastre?",
-  "optionA": "Cubierta de desglose del equipo",
-  "optionB": "Fideicomiso de Fidelidad para robo de empleados",
-  "optionC": "Cubierta de reconstrucción de medios de comunicación y datos",
-  "optionD": "Cifras de interrupción de la actividad",
-  "explanation": "La cobertura de la interrupción de la actividad paga los ingresos perdidos y gastos extras durante el desembolso. El seguro apoya la planificación de la continuidad pero no restaura el servicio."
+  "question": "¿Qué seguro cubre ingresos perdidos mientras las operaciones están detenidas tras un desastre?",
+  "optionA": "Cobertura por avería de equipos",
+  "optionB": "Seguro de fidelidad por robo de empleados",
+  "optionC": "Cobertura para reconstrucción de soportes y datos",
+  "optionD": "Cobertura por interrupción de negocio",
+  "explanation": "La cobertura por interrupción de negocio paga los ingresos perdidos y gastos extraordinarios durante la interrupción. El seguro apoya la planificación de continuidad, pero no restablece el servicio."
  },
  "CISA-OPS-045": {
   "question": "¿Quién debería ser el dueño del programa de continuidad de negocios?",
@@ -1128,36 +1128,36 @@
   "explanation": "La continuidad es un riesgo de negocio, por lo que el personal directivo superior establece prioridades, aprueba recursos y es responsable del programa."
  },
  "CISA-OPS-046": {
-  "question": "Sólo un ingeniero sabe cómo restaurar un sistema crítico. ¿Qué debe la dirección del plan de continuidad?",
-  "optionA": "El salario más alto para el ingeniero",
-  "optionB": "Capacitación y documentación cruzadas",
-  "optionC": "Rotación en la cabina para el ingeniero",
-  "optionD": "Eliminación del sistema del plan",
-  "explanation": "La dependencia de la persona clave es un riesgo de continuidad. Procedimientos documentados y copias de seguridad capacitadas significa que la recuperación no depende de que una persona esté disponible."
+  "question": "Solo un ingeniero sabe restaurar un sistema crítico. ¿Qué debería abordar el plan de continuidad?",
+  "optionA": "Un salario más alto para el ingeniero",
+  "optionB": "Capacitación cruzada y documentación",
+  "optionC": "Un turno de guardia para el ingeniero",
+  "optionD": "Eliminar el sistema del plan",
+  "explanation": "La dependencia de una persona clave es un riesgo de continuidad. Los procedimientos documentados y los sustitutos capacitados hacen que la recuperación no dependa de la disponibilidad de una sola persona."
  },
  "CISA-OPS-047": {
-  "question": "Una aplicación básica se ejecuta en una plataforma de nube. ¿Cómo debería la organización obtener seguridad sobre su recuperación?",
-  "optionA": "Suponga que el SLA del proveedor lo cubre todo",
-  "optionB": "Pregúntele al administrador de la cuenta del proveedor",
-  "optionC": "Revisar la prueba de recuperación del proveedor",
+  "question": "Una aplicación esencial se ejecuta en una plataforma en la nube. ¿Cómo debería obtener la organización aseguramiento sobre su recuperación?",
+  "optionA": "Suponer que el SLA del proveedor lo cubre todo",
+  "optionB": "Preguntar al gestor de cuenta del proveedor",
+  "optionC": "Revisar la evidencia de las pruebas de recuperación del proveedor",
   "optionD": "Confiar en la cifra de disponibilidad del contrato",
-  "explanation": "La resiliencia se comparte: la organización revisa la seguridad independiente sobre la capacidad de recuperación del proveedor y todavía planea sus propios datos y configuraciones."
+  "explanation": "La resiliencia es compartida: la organización revisa el aseguramiento independiente sobre la capacidad de recuperación del proveedor y sigue planificando la recuperación de sus propios datos y configuraciones."
  },
  "CISA-OPS-048": {
-  "question": "¿Dónde deben guardarse copias del plan de recuperación en casos de desastre?",
-  "optionA": "Sólo en el servidor de archivos del sitio primario",
+  "question": "¿Dónde deberían conservarse copias del plan de recuperación ante desastres?",
+  "optionA": "Solo en el servidor de archivos del sitio principal",
   "optionB": "En la sala de servidores del centro de datos",
-  "optionC": "Con el administrador de recuperación sólo",
-  "optionD": "In situ y accesible en un outage",
-  "explanation": "Un plan almacenado sólo en el sitio afectado puede perderse con él. Copias fuera del sitio, o en un sistema que no depende del sitio primario, se puede utilizar en un desastre."
+  "optionC": "Únicamente con el responsable de recuperación",
+  "optionD": "Fuera del sitio y accesibles durante una interrupción",
+  "explanation": "Un plan almacenado únicamente en el sitio afectado puede perderse con él. Las copias fuera del sitio, o en un sistema independiente del sitio principal, pueden utilizarse durante un desastre."
  },
  "CISA-OPS-049": {
-  "question": "¿Qué debe decidir cuándo se declara oficialmente un desastre?",
-  "optionA": "Establecer criterios y autoridad nombrada",
-  "optionB": "El primer gerente que llega al sitio",
-  "optionC": "Voto del equipo de TI entero",
-  "optionD": "Proveedor del sitio caliente",
-  "explanation": "Borrar los umbrales y nombrar a personas con autoridad para declarar evitar demoras y confusión sobre si invocar el plan de recuperación."
+  "question": "¿Qué debe determinar cuándo se declara formalmente un desastre?",
+  "optionA": "Criterios establecidos y una autoridad designada",
+  "optionB": "El primer directivo que llegue al sitio",
+  "optionC": "Una votación de todo el equipo de TI",
+  "optionD": "El proveedor del sitio de recuperación en caliente",
+  "explanation": "Unos umbrales claros y personas designadas con autoridad para declarar evitan demoras y confusión sobre si debe activarse el plan de recuperación."
  },
  "CISA-OPS-050": {
   "question": "¿Por qué deberían incluirse los proveedores clave en la planificación de la continuidad de las operaciones?",
@@ -1168,12 +1168,12 @@
   "explanation": "Un proceso sólo puede recuperarse si los servicios y partes en los que se basa también están disponibles, por lo que los arreglos de recuperación de proveedores y contactos pertenecen al plan."
  },
  "CISA-OPS-051": {
-  "question": "¿Qué prueba permite a los miembros del equipo hablar a través de sus funciones de recuperación paso a paso, sin mover ningún sistema?",
-  "optionA": "Prueba de interrupción completa del sitio",
-  "optionB": "Prueba de paralelo",
-  "optionC": "Caminata estructurada",
-  "optionD": "Fallo en vivo",
-  "explanation": "En un paseo por el equipo se reúne y se pasos a través del plan para encontrar brechas y papeles de verificación. Es bajo costo y no perturba las operaciones."
+  "question": "¿Qué prueba permite que los integrantes del equipo revisen verbalmente sus roles de recuperación paso a paso sin trasladar sistemas?",
+  "optionA": "Prueba de interrupción total del sitio",
+  "optionB": "Prueba en paralelo",
+  "optionC": "Revisión estructurada paso a paso (walk-through)",
+  "optionD": "Conmutación por error en vivo",
+  "explanation": "En una revisión paso a paso, el equipo se reúne y recorre el plan para detectar deficiencias y comprobar los roles. Tiene bajo costo y no interrumpe las operaciones."
  },
  "CISA-OPS-052": {
   "question": "¿Cuál es el riesgo principal si el hardware no se mantiene en el horario que recomienda el fabricante?",
@@ -1184,124 +1184,124 @@
   "explanation": "El mantenimiento preventivo evitado aumenta la posibilidad de fallas y puede anular contratos de apoyo, perjudicando la disponibilidad."
  },
  "CISA-PRO-001": {
-  "question": "¿Cuál es la mejor prueba de si se elimina el acceso al sistema de los levaduras?",
-  "optionA": "Listas de los licenciadores de RRHHP coinciden con las cuentas activas",
-  "optionB": "Pregúntele si elimina el acceso rápidamente",
-  "optionC": "Lea la política de gestión de acceso",
-  "optionD": "Cuenta las cuentas creadas este año",
-  "explanation": "La comparación de personas que se fueron con cuentas todavía habilitadas da evidencia directa. La investigación o la lectura de la política muestra sólo lo que debe suceder."
+  "question": "¿Cuál es la mejor prueba de que se eliminan los accesos al sistema de quienes dejan la organización?",
+  "optionA": "Comparar las listas de bajas de RR. HH. con las cuentas activas",
+  "optionB": "Preguntar a TI si retira los accesos con rapidez",
+  "optionC": "Leer la política de gestión de accesos",
+  "optionD": "Contar las cuentas creadas este año",
+  "explanation": "Comparar a quienes han dejado la organización con las cuentas que siguen habilitadas proporciona evidencia directa. Indagar o leer la política solo muestra lo que debería ocurrir."
  },
  "CISA-PRO-002": {
-  "question": "Los administradores aprueban a cada usuario en cada revisión de acceso sin un solo cambio, año tras año. ¿Qué debe el sospechoso de auditor de IS?",
-  "optionA": "El acceso se gestiona sin falta",
-  "optionB": "Las opiniones son de goma",
-  "optionC": "La herramienta de revisión funciona muy lentamente",
+  "question": "Los responsables aprueban a todos los usuarios en cada revisión de accesos sin cambiar nada año tras año. ¿Qué debería sospechar el auditor de SI?",
+  "optionA": "El acceso se gestiona sin errores",
+  "optionB": "Las revisiones se aprueban de forma mecánica, sin comprobarlas",
+  "optionC": "La herramienta de revisión es demasiado lenta",
   "optionD": "Los usuarios tienen muy pocos permisos",
-  "explanation": "En un cambio de la fuerza de trabajo se debe eliminar un cierto acceso cada ciclo. Las revisiones sin cambios sugieren que los revisores no están comprobando, por lo que el auditor prueba una muestra de aprobaciones."
+  "explanation": "En una plantilla que cambia debería retirarse algún acceso en cada ciclo. Las revisiones sin cambios sugieren que quienes revisan no comprueban realmente, por lo que el auditor prueba una muestra de aprobaciones."
  },
  "CISA-PRO-003": {
-  "question": "Los administradores comparten una cuenta de emergencia de \"call\" en servidores críticos. ¿Qué control da la mejor rendición de cuentas?",
-  "optionA": "La contraseña cambió una vez al año",
+  "question": "Los administradores comparten una cuenta de emergencia (firecall) en servidores críticos. ¿Qué control ofrece la mejor rendición de cuentas?",
+  "optionA": "Cambio de contraseña una vez al año",
   "optionB": "Lista de todos los que conocen la contraseña",
-  "optionC": "Verificación por defecto con una razón registrada",
-  "optionD": "Regla que sólo los ancianos lo usan",
-  "explanation": "Una bóveda de acceso privilegiado libera la contraseña a una persona llamada a la vez, registra por qué y cuándo, y puede rotarla después de su uso, por lo que cada uso es rastreable."
+  "optionC": "Retirada de la credencial de una bóveda registrando el motivo",
+  "optionD": "Regla que solo la pueden usar administradores de mayor rango",
+  "explanation": "Una bóveda de acceso privilegiado entrega la contraseña a una persona identificada cada vez, registra cuándo y por qué, y puede rotarla tras el uso, para que cada uso sea rastreable."
  },
  "CISA-PRO-004": {
-  "question": "Se están instalando nuevos interruptores de red. ¿Qué debe comprobar el auditor de la IS primero?",
-  "optionA": "Los interruptores vinieron de un proveedor",
-  "optionB": "Los interruptores son el modelo más nuevo",
-  "optionC": "Los interruptores de repuesto se mantienen en stock",
-  "optionD": "Se han cambiado las contraseñas predeterminadas",
-  "explanation": "Las credenciales predeterminadas del vendedor se publican y se conocen ampliamente, por lo que dejarlas en su lugar le da a cualquiera una manera fácil de entrar."
+  "question": "Se están instalando nuevos conmutadores de red. ¿Qué debería comprobar primero el auditor de SI?",
+  "optionA": "Que proceden de un único proveedor",
+  "optionB": "Que son del modelo más reciente",
+  "optionC": "Que hay conmutadores de repuesto en existencias",
+  "optionD": "Que se han cambiado las contraseñas predeterminadas",
+  "explanation": "Las credenciales predeterminadas del proveedor suelen publicarse y conocerse ampliamente. Dejarlas sin cambiar ofrece una vía de acceso fácil."
  },
  "CISA-PRO-005": {
-  "question": "¿Cuál es el control más importante al inscribir personal en un sistema de acceso biométrico?",
-  "optionA": "Verificación de identidad antes de la inscripción",
-  "optionB": "Usando el lector con la tasa de error más baja",
-  "optionC": "Inscribir a todos el mismo día",
-  "optionD": "Que el personal se inscriba",
-  "explanation": "Un biométrico sólo prueba que la persona coincide con la plantilla. Si la persona equivocada está inscrita bajo un nombre, cada partido posterior también es incorrecto."
+  "question": "¿Cuál es el control más importante al registrar al personal en un sistema de acceso biométrico?",
+  "optionA": "Verificar la identidad antes del registro",
+  "optionB": "Utilizar el lector con la menor tasa de error",
+  "optionC": "Registrar a todos el mismo día",
+  "optionD": "Dejar que el personal se registre por sí mismo",
+  "explanation": "Una prueba biométrica solo demuestra que la persona coincide con la plantilla. Si se registra a la persona equivocada con un nombre, cada coincidencia posterior también será incorrecta."
  },
  "CISA-PRO-006": {
-  "question": "Las cuentas bloquean después de algunos intentos fallidos de inicio de sesión. ¿Qué ataque hace esto principalmente lento?",
-  "optionA": "Frases para credenciales",
-  "optionB": "Conjetura de contraseñas en línea",
-  "optionC": "Robo de contraseñas",
-  "optionD": "Secuestramiento de las cookies de sesión",
-  "explanation": "Lockout limita cuántas adivinaciones puede hacer un atacante contra un login en vivo. No hace nada contra los hashes robados que se han roto fuera de línea o las credenciales entregadas a una página de phishing."
+  "question": "Las cuentas se bloquean después de varios intentos fallidos de inicio de sesión. ¿Qué ataque ralentiza principalmente esta medida?",
+  "optionA": "Phishing de credenciales",
+  "optionB": "Adivinación de contraseñas en línea",
+  "optionC": "Robo de hashes de contraseñas",
+  "optionD": "Secuestro de cookies de sesión",
+  "explanation": "El bloqueo limita el número de intentos que un atacante puede realizar contra un inicio de sesión activo. No impide que se descifren hashes robados fuera de línea ni que se entreguen credenciales a una página de phishing."
  },
  "CISA-PRO-007": {
-  "question": "Un auditor de IS quiere encontrar usuarios que pueden crear proveedores y aprobar pagos en un sistema de planificación de los recursos institucionales. ¿Cuál es el mejor enfoque?",
-  "optionA": "Entrevista a algunos administradores de finanzas",
-  "optionB": "Lea las descripciones de trabajo realizadas en archivo",
-  "optionC": "Ejecutar un análisis de conflictos basado en normas",
-  "optionD": "Revisión del informe de auditoría del año pasado",
-  "explanation": "Analizar los permisos reales de todos los usuarios contra una matriz de deberes incompatibles encuentra cada conflicto, no sólo los que la gente recuerda."
+  "question": "Un auditor de SI quiere identificar usuarios que pueden tanto dar de alta proveedores como aprobar pagos en un sistema ERP. ¿Cuál es el mejor enfoque?",
+  "optionA": "Entrevistar a algunos responsables de finanzas",
+  "optionB": "Leer las descripciones de puestos archivadas",
+  "optionC": "Ejecutar un análisis de conflictos basado en reglas",
+  "optionD": "Revisar el informe de auditoría del año anterior",
+  "explanation": "Analizar los permisos reales de todos los usuarios frente a una matriz de funciones incompatibles detecta todos los conflictos, no solo los que recuerda el personal."
  },
  "CISA-PRO-008": {
-  "question": "Los registros de placas muestran quién entró en el centro de datos. ¿Cómo se deben utilizar como control?",
-  "optionA": "Mantenlos sin leer a menos que haya un robo",
-  "optionB": "Suprímalos al final de cada semana",
-  "optionC": "Compártelos con todo el personal cada mes",
-  "optionD": "Comparar las entradas con la lista autorizada",
-  "explanation": "El examen periódico de las entradas en contra de las personas con acceso aprobado encuentra el intercambio de insignias, la entrada no autorizada y el acceso que debe eliminarse."
+  "question": "Los registros de tarjetas de acceso muestran quién entró en el centro de datos. ¿Cómo deberían utilizarse como control?",
+  "optionA": "Conservarlos sin revisarlos salvo si hay un robo",
+  "optionB": "Eliminarlos al acabar cada semana",
+  "optionC": "Compartirlos mensualmente con todo el personal",
+  "optionD": "Comparar las entradas con la lista de personas autorizadas",
+  "explanation": "Revisar periódicamente las entradas frente a quienes tienen acceso aprobado detecta el uso compartido de tarjetas, las entradas no autorizadas y accesos que deberían retirarse."
  },
  "CISA-PRO-009": {
-  "question": "El enfriamiento de una sala de servidores falló durante la noche y el equipo se recalcó antes de que alguien se diera cuenta. ¿Qué control faltaba?",
-  "optionA": "Alarmas de temperatura para el personal en guardia",
-  "optionB": "Unidad de refrigeración más grande en la habitación",
-  "optionC": "Verificación semanal del termostato",
-  "optionD": "Firme pidiendo al personal que cierre la puerta",
-  "explanation": "Sensores ambientales que alertan a alguien a cualquier hora dejan que el personal actúe antes de que ocurra el daño. Una unidad más grande todavía puede fallar, y cheques semanales no atraparían una falla de la noche a la mañana."
+  "question": "Falló la refrigeración de una sala de servidores durante la noche y los equipos se sobrecalentaron antes de que alguien lo advirtiera. ¿Qué control faltaba?",
+  "optionA": "Alarmas de temperatura al personal de guardia",
+  "optionB": "Una unidad de refrigeración más grande",
+  "optionC": "Revisión semanal del termostato",
+  "optionD": "Un cartel que pida cerrar la puerta",
+  "explanation": "Los sensores ambientales que alertan a alguien a cualquier hora permiten actuar antes de que se produzcan daños. Una unidad mayor también puede fallar y las revisiones semanales no detectarían un fallo nocturno."
  },
  "CISA-PRO-010": {
-  "question": "¿Dónde son los detectores de agua más útiles en un centro de datos con un piso elevado?",
-  "optionA": "En las baldosas de techo",
-  "optionB": "Bajo la planta alta",
-  "optionC": "En la zona de recepción",
+  "question": "¿Dónde son más útiles los detectores de agua en un centro de datos con suelo técnico elevado?",
+  "optionA": "En las placas del techo",
+  "optionB": "Debajo del suelo elevado",
+  "optionC": "En la recepción",
   "optionD": "En el panel frontal de cada servidor",
-  "explanation": "Los lÃ¡pices de tuberías de refrigeración o de ingreso de agua recogen los invisibles debajo del suelo, cerca de cables y energía, por lo que los sensores dan alerta temprana."
+  "explanation": "Las fugas de tuberías de refrigeración o las entradas de agua se acumulan sin verse debajo del suelo, cerca del cableado y la alimentación eléctrica. Los sensores en ese lugar proporcionan aviso temprano."
  },
  "CISA-PRO-011": {
-  "question": "¿Por qué los sistemas de gas de agente limpio son elegidos a menudo para proteger las salas de ordenador?",
-  "optionA": "Son más baratos que cualquier aspersor",
-  "optionB": "No necesitan mantenimiento en absoluto",
-  "optionC": "No dejan residuos en el equipo",
-  "optionD": "También enfrian el aire de la habitación",
-  "explanation": "Los agentes limpios apagan fuego sin agua o polvo, por lo que la electrónica no está dañada por el supresor. Las habitaciones todavía necesitan procedimientos de evacuación."
+  "question": "¿Por qué se suelen elegir sistemas de extinción por agentes limpios gaseosos para proteger las salas de ordenadores?",
+  "optionA": "Son más baratos que cualquier sistema de rociadores",
+  "optionB": "No requieren ningún mantenimiento",
+  "optionC": "No dejan residuos en los equipos",
+  "optionD": "También enfrían el aire de la sala",
+  "explanation": "Los agentes limpios extinguen incendios sin agua ni polvo, de modo que el agente extintor no daña la electrónica. Las salas siguen necesitando procedimientos de evacuación."
  },
  "CISA-PRO-012": {
-  "question": "¿Dónde debe colocarse un interruptor de encendido de emergencia en un centro de datos?",
-  "optionA": "Junto a la barra principal del servidor",
-  "optionB": "En la oficina del gerente de la instalación",
+  "question": "¿Dónde debería situarse un interruptor de desconexión eléctrica de emergencia de un centro de datos?",
+  "optionA": "Junto al rack principal de servidores",
+  "optionB": "En el despacho cerrado con llave del responsable de instalaciones",
   "optionC": "Fuera de la puerta principal del edificio",
-  "optionD": "Cerca de salidas, detrás de una cubierta protectora",
-  "explanation": "El personal debe llegar rápidamente mientras se va, pero una cubierta detiene que ser presionado por accidente y cerrar todo."
+  "optionD": "Cerca de las salidas, detrás de una cubierta protectora",
+  "explanation": "El personal debe poder alcanzarlo rápidamente al salir, pero una cubierta impide que se presione por accidente y se apague todo."
  },
  "CISA-PRO-013": {
-  "question": "¿Cuál es el propósito principal de una fuente de alimentación ininterrumpida en un centro de datos?",
-  "optionA": "Para puentear la energía hasta que el generador se agote",
-  "optionB": "Para reemplazar el generador de respaldo por completo",
-  "optionC": "Para cortar la factura de poder del edificio cada mes",
-  "optionD": "Para enfriar los servidores durante un incendio",
-  "explanation": "Una UPS suministra energía limpia durante minutos, cubriendo los bajos y el tiempo que un generador necesita para empezar. Los largos outages dependen del generador."
+  "question": "¿Cuál es el propósito principal de un sistema de alimentación ininterrumpida (SAI/UPS) en un centro de datos?",
+  "optionA": "Mantener la alimentación hasta que arranque el generador",
+  "optionB": "Sustituir por completo el generador de respaldo",
+  "optionC": "Reducir mensualmente la factura eléctrica del edificio",
+  "optionD": "Refrigerar los servidores durante un incendio",
+  "explanation": "Un SAI proporciona alimentación limpia durante minutos, cubriendo interrupciones cortas y el tiempo que necesita el generador para arrancar. Las interrupciones prolongadas dependen del generador."
  },
  "CISA-PRO-014": {
-  "question": "¿Qué ubicación es generalmente mejor para un centro de datos dentro de un edificio multi-story?",
-  "optionA": "Base de referencia",
-  "optionB": "Planta baja",
-  "optionC": "Planta superior",
+  "question": "¿Qué ubicación es generalmente mejor para un centro de datos dentro de un edificio de varias plantas?",
+  "optionA": "Sótano",
+  "optionB": "Planta intermedia",
+  "optionC": "Última planta",
   "optionD": "Planta baja junto a la calle",
-  "explanation": "Los pisos medios evitan los riesgos de inundación en sótanos y las fugas de techo o un acceso más fácil desde arriba, y son más difíciles de llegar desde la calle."
+  "explanation": "Las plantas intermedias evitan el riesgo de inundación de sótanos y las filtraciones de cubierta o el acceso más fácil desde arriba, y son menos accesibles desde la calle."
  },
  "CISA-PRO-015": {
-  "question": "¿Qué debería buscar un auditor de la IS primero en una revisión de la base de reglas de cortafuegos?",
-  "optionA": "La última versión de firmware del vendedor",
-  "optionB": "Número de administradores",
-  "optionC": "Normas excesivamente amplias o no utilizadas",
-  "optionD": "Edad del hardware de cortafuegos",
-  "explanation": "Reglas que permiten cualquier fuente o cualquier servicio, o que ya no sirven un propósito, los atacantes pueden usar caminos abiertos. Cada regla debe rastrear una necesidad aprobada."
+  "question": "¿Qué debería buscar primero un auditor de SI al revisar las reglas de un firewall?",
+  "optionA": "La versión de firmware más reciente del proveedor",
+  "optionB": "El número de administradores",
+  "optionC": "Reglas demasiado amplias o sin uso",
+  "optionD": "La antigüedad del hardware del firewall",
+  "explanation": "Las reglas que permiten cualquier origen o servicio, o que ya no cumplen ninguna finalidad, abren vías que un atacante puede utilizar. Cada regla debería remontarse a una necesidad aprobada."
  },
  "CISA-PRO-016": {
   "question": "Un minorista separa sus sistemas de pago de tarjetas del resto de la red. ¿Cuál es el principal beneficio?",
@@ -1312,132 +1312,132 @@
   "explanation": "La segmentación mantiene los datos de la tarjeta en una zona más pequeña y bien controlada, reduciendo el número de sistemas que un atacante puede alcanzar y que debe cumplir con las reglas de la industria de la tarjeta."
  },
  "CISA-PRO-017": {
-  "question": "Un sistema de prevención de intrusiones se cambia a modo de bloqueo antes de que se ajuste. ¿Cuál es el riesgo principal?",
-  "optionA": "Tráfico legítimo se bloquea",
+  "question": "Un sistema de prevención de intrusiones pasa al modo de bloqueo antes de ajustarlo. ¿Cuál es el riesgo principal?",
+  "optionA": "Se bloquea tráfico legítimo",
   "optionB": "Los ataques se registran dos veces",
-  "optionC": "El IPS detiene los ataques de registro que ve",
-  "optionD": "Los archivos de registro crecen demasiado pequeños",
-  "explanation": "Un IPS no estudiado produce falsos positivos, y en modo de bloqueo que detienen el tráfico de negocios real. El ajuste en modo de detección reduce primero ese riesgo."
+  "optionC": "El IPS deja de registrar los ataques detectados",
+  "optionD": "Los archivos de registro quedan demasiado pequeños",
+  "explanation": "Un IPS sin ajustar genera falsos positivos y, en modo de bloqueo, estos interrumpen tráfico legítimo del negocio. Ajustarlo primero en modo de detección reduce ese riesgo."
  },
  "CISA-PRO-018": {
-  "question": "El personal remoto utiliza una VPN con túneles divididos encendidos. ¿Cuál es la preocupación principal?",
-  "optionA": "El VPN se vuelve más lento para cada usuario",
-  "optionB": "Tráfico de Internet salta controles corporativos",
-  "optionC": "Los usuarios no pueden llegar a sistemas internos en absoluto",
-  "optionD": "El VPN deja de cifrar tráfico",
-  "explanation": "Con túneles divididos, un dispositivo habla directamente a Internet mientras se conecta a la red corporativa, pasando por filtrado web y monitorización."
+  "question": "El personal remoto usa una VPN con tunelización dividida (split tunneling) activada. ¿Cuál es la preocupación principal?",
+  "optionA": "La VPN se vuelve más lenta para todos los usuarios",
+  "optionB": "El tráfico de Internet elude los controles corporativos",
+  "optionC": "Los usuarios no pueden acceder a los sistemas internos",
+  "optionD": "La VPN deja de cifrar el tráfico",
+  "explanation": "Con la tunelización dividida, el dispositivo se comunica directamente con Internet mientras está conectado a la red corporativa, eludiendo el filtrado web y la supervisión."
  },
  "CISA-PRO-019": {
-  "question": "¿Cómo puede una organización encontrar mejor puntos de acceso inalámbrico no autorizados en sus locales?",
-  "optionA": "Pedir al personal que les informe",
-  "optionB": "Cambiar el nombre de Wi-Fi",
-  "optionC": "Escaneo inalámbrico regular",
-  "optionD": "Apagando el Wi-Fi de los huéspedes",
-  "explanation": "Los puntos de acceso de rogue pueden ser establecidos por personal o atacantes y controles de red de bypass. Los escaneos inalámbricos programados o continuos los detectan."
+  "question": "¿Cómo puede una organización detectar mejor puntos de acceso inalámbricos no autorizados en sus instalaciones?",
+  "optionA": "Pedir al personal que los notifique",
+  "optionB": "Cambiar el nombre de la red Wi-Fi",
+  "optionC": "Escaneos inalámbricos periódicos",
+  "optionD": "Desactivar la Wi-Fi de invitados",
+  "explanation": "El personal o los atacantes pueden instalar puntos de acceso no autorizados para eludir controles de red. Los escaneos inalámbricos programados o continuos los detectan."
  },
  "CISA-PRO-020": {
-  "question": "Los laptops que contienen datos de clientes se pierden a menudo. ¿Qué control mejor protege los datos?",
-  "optionA": "Cerradura de cable para cada portátil",
-  "optionB": "Etiquetas de activos en el caso",
-  "optionC": "contraseña de BIOS fuerte",
+  "question": "Se pierden con frecuencia portátiles que contienen datos de clientes. ¿Qué control protege mejor los datos?",
+  "optionA": "Un candado de cable para cada portátil",
+  "optionB": "Una etiqueta de inventario en la carcasa",
+  "optionC": "Una contraseña robusta del BIOS",
   "optionD": "Cifrado de disco completo",
-  "explanation": "La cifración mantiene los datos inalcanzables en un dispositivo perdido. Una contraseña de BIOS puede ser evitada eliminando la unidad."
+  "explanation": "El cifrado mantiene ilegibles los datos de un dispositivo perdido. Una contraseña del BIOS se puede eludir extrayendo la unidad."
  },
  "CISA-PRO-021": {
-  "question": "El personal lee correo electrónico de trabajo en sus propios teléfonos. ¿Qué capacidad importa más si se pierde un teléfono?",
-  "optionA": "Borre remoto de los datos de trabajo",
-  "optionB": "Pantalla de teléfono más grande",
-  "optionC": "Más rápidos planes de datos móviles",
-  "optionD": "Caso de teléfono con logo",
-  "explanation": "La gestión de dispositivos móviles permite que la organización limpie el contenedor de trabajo o el dispositivo de forma remota, por lo que los teléfonos perdidos no exponen los datos de la empresa."
+  "question": "El personal consulta el correo de trabajo en sus propios teléfonos. ¿Qué capacidad es más importante si se pierde uno?",
+  "optionA": "Borrado remoto de datos de trabajo",
+  "optionB": "Una pantalla más grande",
+  "optionC": "Planes de datos móviles más rápidos",
+  "optionD": "Una funda con logotipo",
+  "explanation": "La gestión de dispositivos móviles permite a la organización borrar de forma remota el contenedor de trabajo o el dispositivo, para que los teléfonos perdidos no expongan datos de la empresa."
  },
  "CISA-PRO-022": {
-  "question": "Los routers y los conmutadores se administran sobre Telnet. ¿Cuál es la preocupación principal?",
-  "optionA": "Las sesiones de Telnet tiempo fuera demasiado rápido",
-  "optionB": "Las contraseñas cruzan la red en texto claro",
+  "question": "Los routers y conmutadores se administran mediante Telnet. ¿Cuál es la preocupación principal?",
+  "optionA": "Las sesiones de Telnet caducan demasiado pronto",
+  "optionB": "Las contraseñas atraviesan la red en texto claro",
   "optionC": "Telnet no puede llegar a sitios remotos",
-  "optionD": "Telnet usa demasiado ancho de banda",
-  "explanation": "Telnet envía todo lo que no está encriptado, incluyendo los logins, para que cualquiera que pueda capturar el tráfico obtenga las credenciales de administrador. SSH debe reemplazarlo."
+  "optionD": "Telnet utiliza demasiado ancho de banda",
+  "explanation": "Telnet envía todo sin cifrar, incluidas las credenciales. Quien pueda capturar el tráfico obtiene las credenciales de administración. SSH debería sustituirlo."
  },
  "CISA-PRO-023": {
-  "question": "Se está implementando una nueva herramienta de prevención de la pérdida de datos. ¿Cómo debería empezar normalmente?",
-  "optionA": "Bloquear todos los archivos adjuntos de correo electrónico de inmediato",
-  "optionB": "Sólo en los propios dispositivos del equipo de TI",
-  "optionC": "En modo solo monitor para sintonizar reglas",
-  "optionD": "Con cada regla apagada",
-  "explanation": "Ver primero el tráfico muestra cómo los datos realmente se mueven y qué reglas causan falsas alarmas, por lo que el bloqueo puede encenderse sin interrumpir el negocio."
+  "question": "Se está implantando una nueva herramienta de prevención de pérdida de datos. ¿Cómo debería empezar normalmente?",
+  "optionA": "Bloquear inmediatamente todos los archivos adjuntos de correo",
+  "optionB": "Solo en los dispositivos del propio equipo de TI",
+  "optionC": "En modo de solo supervisión para ajustar las reglas",
+  "optionD": "Con todas las reglas desactivadas",
+  "explanation": "Observar primero el tráfico muestra cómo se mueven realmente los datos y qué reglas provocan falsas alarmas, para que se pueda activar el bloqueo sin interrumpir el negocio."
  },
  "CISA-PRO-024": {
-  "question": "¿Dónde deben almacenarse las claves utilizadas para encriptar una base de datos de clientes?",
-  "optionA": "En el mismo cuadro que los datos",
+  "question": "¿Dónde deben almacenarse las claves utilizadas para cifrar una base de datos de clientes?",
+  "optionA": "En la misma tabla que los datos",
   "optionB": "En el archivo de configuración de la aplicación",
   "optionC": "En el escritorio del servidor de bases de datos",
-  "optionD": "Separadamente de los datos cifrados",
-  "explanation": "Si las teclas se sientan junto a los datos, cualquiera que roba los datos también obtiene las claves. Un sistema de gestión clave o módulo de seguridad de hardware las mantiene separadas."
+  "optionD": "Separadas de los datos cifrados",
+  "explanation": "Si las claves están junto a los datos, quien sustraiga los datos también obtiene las claves. Un sistema de gestión de claves o módulo de seguridad de hardware permite mantenerlas separadas."
  },
  "CISA-PRO-025": {
-  "question": "Un servidor web no verifica el estado de revocación de certificados. ¿Cuál es el riesgo principal?",
-  "optionA": "Se puede confiar en certificados revocados",
+  "question": "Un servidor web no comprueba el estado de revocación de los certificados. ¿Cuál es el riesgo principal?",
+  "optionA": "Podría confiarse en certificados revocados",
   "optionB": "Los certificados caducan demasiado rápido",
-  "optionC": "La cifración deja de funcionar por completo",
+  "optionC": "El cifrado deja de funcionar por completo",
   "optionD": "El servidor rechaza todos los certificados",
-  "explanation": "Un certificado revocado después de que el compromiso se vea válido a menos que se revise la revocación, por lo que un atacante que sostiene su clave podría confiarse."
+  "explanation": "Un certificado revocado tras verse comprometido parece válido si no se comprueba la revocación, por lo que podría considerarse fiable a un atacante que posea su clave."
  },
  "CISA-PRO-026": {
-  "question": "¿Qué servicio de seguridad hace una firma digital que proporciona un código de autenticación de mensajes compartido-key no?",
+  "question": "¿Qué servicio de seguridad proporciona una firma digital que no proporciona un código de autenticación de mensajes con clave compartida?",
   "optionA": "Confidencialidad",
-  "optionB": "No repudiación",
+  "optionB": "No repudio",
   "optionC": "Disponibilidad",
   "optionD": "Compresión",
-  "explanation": "Sólo el firmante tiene la llave privada, por lo que el firmante no puede negarse a firmar. Con una llave compartida, cualquiera de las partes podría haber producido el código."
+  "explanation": "Solo el firmante posee la clave privada, por lo que no puede negar de manera creíble haber firmado. Con una clave compartida, cualquiera de las partes podría haber producido el código."
  },
  "CISA-PRO-027": {
-  "question": "¿Cómo puede el personal confirmar que un archivo de software descargado no ha sido alterado?",
-  "optionA": "Compruebe el nombre y el tamaño del archivo del partido",
-  "optionB": "Ábrelo para ver si funciona",
-  "optionC": "Compare su hash con el publicado",
-  "optionD": "Pregúntele a un colega si parece correcto",
-  "explanation": "Un hash criptográfico cambia si incluso un bit cambia. Combinarlo con el valor que el vendedor publica sobre un canal de confianza muestra integridad."
+  "question": "¿Cómo puede el personal confirmar que un archivo de software descargado no se ha alterado?",
+  "optionA": "Comprobar que coinciden su nombre y tamaño",
+  "optionB": "Abrirlo para ver si funciona",
+  "optionC": "Comparar su hash con el publicado",
+  "optionD": "Preguntar a un colega si parece correcto",
+  "explanation": "Un hash criptográfico cambia cuando cambia incluso un bit. Compararlo con el valor que el proveedor publica por un canal de confianza demuestra integridad."
  },
  "CISA-PRO-028": {
-  "question": "En un arreglo SaaS, ¿qué tarea normalmente se mantiene con el cliente?",
-  "optionA": "Pasear el código de aplicación",
-  "optionB": "Mantener el hardware del servidor físico",
-  "optionC": "Funcionando la energía del centro de datos",
-  "optionD": "Conceder y eliminar el acceso de los usuarios",
-  "explanation": "Bajo el modelo de responsabilidad compartida, el proveedor ejecuta la plataforma y la aplicación, pero el cliente decide quién puede utilizar el servicio y qué datos se inscriben."
+  "question": "En un servicio SaaS, ¿qué tarea suele seguir siendo responsabilidad del cliente?",
+  "optionA": "Aplicar parches al código de la aplicación",
+  "optionB": "Mantener el hardware de servidores físicos",
+  "optionC": "Gestionar la alimentación eléctrica del centro de datos",
+  "optionD": "Conceder y retirar el acceso de usuarios",
+  "explanation": "Según el modelo de responsabilidad compartida, el proveedor opera la plataforma y la aplicación, pero el cliente decide quién puede usar el servicio y qué datos se introducen."
  },
  "CISA-PRO-029": {
-  "question": "Una organización ejecuta servidores en una plataforma de infraestructura como servicio. ¿Quién remplaza los sistemas operativos invitados?",
-  "optionA": "Cliente",
-  "optionB": "Proveedor de nube",
-  "optionC": "Hardware fabricante",
-  "optionD": "Proveedor de Internet",
-  "explanation": "Con IaaS el proveedor asegura las capas físicas y de virtualización; todo desde el sistema operativo hasta arriba es el trabajo del cliente."
+  "question": "Una organización ejecuta servidores en una plataforma de infraestructura como servicio (IaaS). ¿Quién aplica parches a los sistemas operativos invitados?",
+  "optionA": "El cliente",
+  "optionB": "El proveedor de nube",
+  "optionC": "El fabricante de hardware",
+  "optionD": "El proveedor de Internet",
+  "explanation": "Con IaaS, el proveedor protege las capas física y de virtualización; todo desde el sistema operativo hacia arriba es responsabilidad del cliente."
  },
  "CISA-PRO-030": {
-  "question": "¿Qué debe venir primero en un programa para proteger datos sensibles?",
-  "optionA": "Comprar y desplegar un producto de cifrado",
-  "optionB": "Encontrar y clasificar los datos",
-  "optionC": "Bloquear todos los medios extraíbles",
-  "optionD": "Escribir un plan de respuesta de incumplimiento de datos",
-  "explanation": "Los datos no pueden ser protegidos en proporción a su valor hasta que la organización sepa dónde es y qué tan sensible es."
+  "question": "¿Qué debería hacerse primero en un programa de protección de datos sensibles?",
+  "optionA": "Comprar e implementar un producto de cifrado",
+  "optionB": "Identificar y clasificar los datos",
+  "optionC": "Bloquear todos los dispositivos extraíbles",
+  "optionD": "Redactar un plan de respuesta a brechas de datos",
+  "explanation": "No es posible proteger los datos proporcionalmente a su valor hasta que la organización conozca dónde están y cuál es su sensibilidad."
  },
  "CISA-PRO-031": {
-  "question": "Los registros llegan al final de su período de retención, pero se espera una demanda. ¿Qué debe pasar?",
-  "optionA": "Suprimirlos como se ha programado",
-  "optionB": "Muévanlos a las computadoras portátiles del personal",
-  "optionC": "Mantenerlos bajo un control legal",
-  "optionD": "Imprimalos y desgarra los archivos",
-  "explanation": "Un embargo legal suspende la supresión normal, por lo que se conservan las pruebas. Destruir los registros pertinentes una vez que se espera que el litigio pueda producir graves penas."
+  "question": "Los registros llegan al final de su plazo de conservación, pero se prevé un litigio. ¿Qué debería ocurrir?",
+  "optionA": "Eliminarlos según lo programado",
+  "optionB": "Transferirlos a los portátiles del personal",
+  "optionC": "Conservarlos bajo una orden de preservación por motivos legales (legal hold)",
+  "optionD": "Imprimirlos y destruir los archivos",
+  "explanation": "Una orden de preservación por motivos legales suspende la eliminación ordinaria para conservar evidencia. Destruir registros pertinentes cuando se prevé un litigio puede acarrear sanciones graves."
  },
  "CISA-PRO-032": {
-  "question": "¿Qué enfoque de la capacitación en sensibilización en materia de seguridad es más eficaz?",
-  "optionA": "Un largo curso cuando el personal se une",
-  "optionB": "Poster en cada sala de descanso",
-  "optionC": "Correo electrónico anual con la política completa",
-  "optionD": "Formación continua equipada para cada función",
-  "explanation": "La formación periódica basada en el papel mantiene los riesgos frescos y pertinentes. Pronto se olvida una sola sesión de contratación."
+  "question": "¿Qué enfoque de capacitación en concienciación sobre seguridad es más eficaz?",
+  "optionA": "Un curso largo al incorporarse el personal",
+  "optionB": "Un cartel en cada sala de descanso",
+  "optionC": "Un correo anual con la política completa",
+  "optionD": "Capacitación continua adaptada a cada función",
+  "explanation": "La capacitación periódica adaptada al rol mantiene presentes y pertinentes los riesgos. Una única sesión en la incorporación pronto se olvida."
  },
  "CISA-PRO-033": {
   "question": "Un programador añade código que mueve las fracciones de un centavo de muchas cuentas en una cuenta. ¿Cómo se llama este ataque?",
@@ -1448,76 +1448,76 @@
   "explanation": "El corte de salami toma pequeñas cantidades de muchas transacciones, lo suficientemente pequeña para escapar de aviso individualmente."
  },
  "CISA-PRO-034": {
-  "question": "Un empleado cambia las cifras de los documentos fuente antes de que se claven en el sistema. ¿Cómo se llama esto?",
-  "optionA": "Acceso no autorizado aprovechando el de otra persona",
-  "optionB": "Manipulación de datos",
+  "question": "Un empleado modifica cifras en documentos de origen antes de introducirlas en el sistema. ¿Cómo se denomina esto?",
+  "optionA": "Acceso aprovechando el de otra persona (piggybacking)",
+  "optionB": "Manipulación de datos (data diddling)",
   "optionC": "Secuestro de sesión",
-  "optionD": "Posición IP",
-  "explanation": "El tratamiento de datos altera los datos antes o durante el ingreso. Los controles de entrada y los controles independientes de los documentos de origen ayudan a detectarlos."
+  "optionD": "Suplantación de IP",
+  "explanation": "La manipulación de datos altera datos antes o durante su introducción. Los controles de entrada y las comprobaciones independientes de documentos de origen ayudan a detectarla."
  },
  "CISA-PRO-035": {
-  "question": "Un programa está escrito para eliminar los archivos de nómina si el nombre de su autor es eliminado de la nómina. ¿Qué es esto?",
-  "optionA": "Lombriz autocopiadora",
+  "question": "Se escribe un programa para eliminar archivos de nómina si alguna vez se retira de la nómina el nombre de su autor. ¿Qué es?",
+  "optionA": "Un gusano que se autorreplica",
   "optionB": "Spyware",
   "optionC": "Bomba lógica",
   "optionD": "Rootkit",
-  "explanation": "Una bomba lógica está inactiva hasta que se produce una condición establecida. El control de códigos y cambios son las principales defensas."
+  "explanation": "Una bomba lógica permanece inactiva hasta que se cumple una condición establecida. La revisión de código y el control de cambios son las defensas principales."
  },
  "CISA-PRO-036": {
-  "question": "Alguien conduce alrededor de un parque de oficinas buscando redes inalámbricas para entrar. ¿Cómo se llama esto?",
-  "optionA": "Surfismo de hombro",
-  "optionB": "Buceo de buceador",
+  "question": "Alguien conduce alrededor de un parque empresarial buscando redes inalámbricas para acceder sin autorización. ¿Cómo se denomina?",
+  "optionA": "Observación por encima del hombro (shoulder surfing)",
+  "optionB": "Búsqueda en la basura (dumpster diving)",
   "optionC": "Vishing",
-  "optionD": "Conduciendo guerra",
-  "explanation": "La conducción de la guerra busca redes inalámbricas de un vehículo en movimiento, a menudo para encontrar debilidad asegurada."
+  "optionD": "Wardriving",
+  "explanation": "El wardriving busca redes inalámbricas desde un vehículo en movimiento, a menudo para localizar redes mal protegidas."
  },
  "CISA-PRO-037": {
-  "question": "Una persona que dice ser del mostrador de ayuda de TI pide a un usuario su contraseña para solucionar un problema urgente. ¿Qué es esto?",
-  "optionA": "Pretexting",
-  "optionB": "Tailgating",
-  "optionC": "Engaño mediante un señuelo",
+  "question": "Una persona que afirma pertenecer a la mesa de ayuda de TI llama a una usuaria y le solicita su contraseña para resolver un problema urgente. ¿Qué es esto?",
+  "optionA": "Pretexting (uso de pretextos)",
+  "optionB": "Tailgating (acceso siguiendo a otra persona)",
+  "optionC": "Baiting (engaño mediante señuelo)",
   "optionD": "Typosquatting",
-  "explanation": "El pretexto utiliza una historia inventada para obtener información de confianza y extraída. Los usuarios deben saber que el personal de TI nunca pide contraseñas."
+  "explanation": "El pretexting utiliza una historia inventada para ganarse la confianza y obtener información. Los usuarios deberían saber que el personal de TI nunca solicita contraseñas."
  },
  "CISA-PRO-038": {
-  "question": "Un empleado de finanzas recibe una llamada en la voz del CEO pidiendo una transferencia urgente. ¿Cuál es el mejor control?",
-  "optionA": "Transfiera de inmediato si la voz coincide",
-  "optionB": "Llame a un número conocido para confirmar",
-  "optionC": "Pregúntele al solicitante por su número de empleado",
-  "optionD": "Respuesta por correo electrónico a la dirección del callador",
-  "explanation": "Las voces pueden ser clonadas con AI. Verificando a través de un canal separado y conocido antes de pagar las derrotas la impersonación."
+  "question": "Un empleado de finanzas recibe una llamada con la voz del director ejecutivo solicitando una transferencia urgente. ¿Cuál es el mejor control?",
+  "optionA": "Transferir inmediatamente si la voz coincide",
+  "optionB": "Devolver la llamada a un número conocido para confirmar",
+  "optionC": "Pedir a quien llama su número de empleado",
+  "optionD": "Responder por correo a la dirección de quien llama",
+  "explanation": "Las voces pueden clonarse con IA. Verificar por un canal independiente y conocido antes de pagar evita la suplantación."
  },
  "CISA-PRO-039": {
-  "question": "¿Qué control es más efectivo contra el scripting cruzado?",
-  "optionA": "Períodos de sesiones más largos",
-  "optionB": "Ajustes de cifrado TLS más fuertes",
-  "optionC": "Incodificación de salida antes de la pantalla",
-  "optionD": "Encriptación de disco más fuerte en servidores",
-  "explanation": "La codificación de datos suministrados por el usuario antes de que se muestre en una página impide que el navegador ejecute como script, junto con validación de entrada."
+  "question": "¿Qué control es más eficaz contra el cross-site scripting (XSS)?",
+  "optionA": "Periodos de caducidad de sesión más largos",
+  "optionB": "Configuraciones de cifrado TLS más robustas",
+  "optionC": "Codificar la salida antes de mostrarla",
+  "optionD": "Cifrado de disco más robusto en los servidores",
+  "explanation": "La codificación de los datos proporcionados por el usuario antes de mostrarlos en una página, junto con la validación de entradas, impide que el navegador los ejecute como scripts."
  },
  "CISA-PRO-040": {
-  "question": "Una empresa inicia un programa de recompensas de fallos públicos. ¿Qué debe definir primero?",
-  "optionA": "Tamaño de su presupuesto de marketing",
-  "optionB": "Que personal puede presentar errores",
-  "optionC": "Duración de su aviso de privacidad",
-  "optionD": "Reglas de cobertura y seguridad del puerto",
-  "explanation": "Los investigadores necesitan saber qué sistemas pueden probar y que las pruebas de buena fe no serán procesadas, mientras que la empresa establece límites que protegen la producción."
+  "question": "Una empresa inicia un programa público de recompensas por vulnerabilidades (bug bounty). ¿Qué debe definir primero?",
+  "optionA": "El tamaño de su presupuesto de marketing",
+  "optionB": "Qué empleados pueden presentar errores",
+  "optionC": "La longitud de su aviso de privacidad",
+  "optionD": "El alcance y las reglas de protección para la investigación de buena fe (safe harbor)",
+  "explanation": "Los investigadores necesitan saber qué sistemas pueden probar y que las pruebas de buena fe no darán lugar a acciones legales, mientras la empresa establece límites que protegen la producción."
  },
  "CISA-PRO-041": {
-  "question": "Un SIEM levanta miles de alertas al día, casi todas falsas. ¿Qué se debe hacer?",
-  "optionA": "Sintonizar las reglas de correlación",
-  "optionB": "Apaga el SIEM",
+  "question": "Un SIEM genera miles de alertas al día, casi todas falsas. ¿Qué debería hacerse?",
+  "optionA": "Ajustar las reglas de correlación",
+  "optionB": "Apagar el SIEM",
   "optionC": "Contratar personal para leer cada alerta",
-  "optionD": "Deja de recoger los registros",
-  "explanation": "La fatiga de alerta significa que los ataques reales se pierden. Las reglas de ajuste al medio ambiente corta el ruido para que los analistas puedan actuar en lo que importa."
+  "optionD": "Dejar de recopilar registros",
+  "explanation": "La fatiga por alertas hace que se pasen por alto ataques reales. Ajustar las reglas al entorno reduce el ruido para que los analistas puedan actuar sobre lo importante."
  },
  "CISA-PRO-042": {
-  "question": "Ransomware se encuentra encriptando archivos en dos estaciones de trabajo. ¿Qué debe hacer el equipo de respuesta primero?",
-  "optionA": "Paga el rescate de inmediato",
-  "optionB": "Aislar las máquinas afectadas",
-  "optionC": "Restaurar cada servidor desde la copia de seguridad",
-  "optionD": "Correo electrónico a todo el personal la nota de rescate",
-  "explanation": "La retención detiene la propagación a más sistemas. La erradicación y recuperación siguen una vez que se conoce el alcance."
+  "question": "Se detecta ransomware cifrando archivos en dos estaciones de trabajo. ¿Qué debe hacer primero el equipo de respuesta?",
+  "optionA": "Pagar el rescate inmediatamente",
+  "optionB": "Aislar los equipos afectados",
+  "optionC": "Restaurar todos los servidores desde copias de seguridad",
+  "optionD": "Enviar por correo la nota de rescate a todo el personal",
+  "explanation": "La contención detiene la propagación hacia otros sistemas. La erradicación y recuperación vienen después, una vez conocido el alcance."
  },
  "CISA-PRO-043": {
   "question": "¿Cuándo se debe probar el plan de respuesta a incidentes de una organización?",
@@ -1536,28 +1536,28 @@
   "explanation": "La revisión analiza lo que sucedió, lo que funcionó y lo que no lo hizo, y alimenta los cambios en los controles y el plan de respuesta."
  },
  "CISA-PRO-045": {
-  "question": "¿Cómo debe un investigador copiar el disco duro de un sospechoso para el análisis forense?",
-  "optionA": "Imagen de bit-stream a través de un bloqueador de escritura",
-  "optionB": "Copiar todos los archivos a un palo USB",
-  "optionC": "Coloque la unidad y ejecute una copia de seguridad normal",
-  "optionD": "Enviar los archivos al analista",
-  "explanation": "Una imagen de bit-stream captura todo, incluyendo datos borrados, y un bloqueador de escritura impide que el original sea cambiado."
+  "question": "¿Cómo debería copiar un investigador el disco duro de un sospechoso para un análisis forense?",
+  "optionA": "Imagen bit a bit mediante un bloqueador de escritura",
+  "optionB": "Copiar todos los archivos a una memoria USB",
+  "optionC": "Arrancar desde la unidad y realizar una copia de seguridad normal",
+  "optionD": "Enviar los archivos por correo electrónico al analista",
+  "explanation": "Una imagen bit a bit captura todo, incluidos datos eliminados, y un bloqueador de escritura impide modificar el original."
  },
  "CISA-PRO-046": {
-  "question": "Después de imaginar una unidad, ¿cómo muestra el investigador la copia es exacta?",
-  "optionA": "Comparando los dos conteos de archivos de las unidades",
-  "optionB": "Hachas de imagen y original",
-  "optionC": "Consultar la fecha de creación de archivos de la imagen",
-  "optionD": "Pedir al propietario que confirme",
-  "explanation": "Los valores de hash índrico prueban que la imagen es una copia verdadera. El análisis se hace en la copia, manteniendo el original como evidencia."
+  "question": "Después de crear una imagen de una unidad, ¿cómo demuestra el investigador que la copia es exacta?",
+  "optionA": "Comparando el número de archivos de ambas unidades",
+  "optionB": "Comprobando que coincidan los hashes de la imagen y el original",
+  "optionC": "Comprobando la fecha de creación del archivo de imagen",
+  "optionD": "Pidiendo al propietario que lo confirme",
+  "explanation": "Los valores hash idénticos demuestran que la imagen es una copia fiel. El análisis se realiza después sobre la copia, conservando el original como evidencia."
  },
  "CISA-PRO-047": {
-  "question": "Los datos personales de los clientes han sido expuestos en una violación. ¿Quién debería participar en la decisión temprana de la notificación?",
-  "optionA": "Equipo de comercialización",
-  "optionB": "Auditor externo",
-  "optionC": "Asesor jurídico",
-  "optionD": "Personal de asistencia",
-  "explanation": "Los derechos y plazos de notificación dependen de las leyes aplicables, por lo que se necesita asesoramiento jurídico antes de cumplirlos."
+  "question": "Se han expuesto datos personales de clientes en una brecha de seguridad. ¿Quién debería participar desde el principio en la decisión sobre la notificación?",
+  "optionA": "El equipo de marketing",
+  "optionB": "El auditor externo",
+  "optionC": "El asesor jurídico",
+  "optionD": "El personal de mesa de ayuda",
+  "explanation": "Las obligaciones y los plazos de notificación dependen de las leyes aplicables, por lo que se necesita asesoramiento jurídico desde el principio para cumplirlos."
  },
  "CISA-PRO-048": {
   "question": "La administración dice que su certificado ISO/IEC 27001 significa que el auditor de la IS no necesita controles de prueba sobre un nuevo sistema de pagos. ¿Qué debe hacer el auditor primero?",
@@ -1568,12 +1568,12 @@
   "explanation": "Un certificado cubre únicamente el alcance del sistema de gestión que se evaluó en ese momento. El auditor comprueba si el nuevo sistema cae dentro de él antes de decidir hasta qué punto depende de él."
  },
  "CISA-PRO-049": {
-  "question": "¿Bajo ISO/IEC 27001, que documento enumera los controles que una organización eligió y por qué?",
-  "optionA": "Declaración de aplicabilidad",
+  "question": "Según ISO/IEC 27001, ¿qué documento enumera los controles elegidos por una organización y por qué?",
+  "optionA": "Declaración de Aplicabilidad",
   "optionB": "Resumen del plan de tratamiento de riesgos",
-  "optionC": "Comité de Auditoría",
-  "optionD": "Plan de continuidad de las operaciones",
-  "explanation": "La Declaración de registros de aplicabilidad que se aplican controles de referencia, ya estén en vigor y la razón de cualquier exclusión."
+  "optionC": "Estatuto del comité de auditoría",
+  "optionD": "Plan de continuidad del negocio",
+  "explanation": "La Declaración de Aplicabilidad registra qué controles de referencia se aplican, si están implementados y la justificación de las exclusiones."
  },
  "CISA-PRO-050": {
   "question": "¿Quién debería aprobar la política de seguridad de la información de la organización?",
@@ -1584,19 +1584,19 @@
   "explanation": "La aprobación en la parte superior muestra la política refleja la intención de la administración y le da autoridad en toda la organización."
  },
  "CISA-PRO-051": {
-  "question": "¿Cómo debe almacenar una contraseña de usuario de la aplicación?",
-  "optionA": "En texto llano",
-  "optionB": "Texto de la base64",
-  "optionC": "Como hachís salados",
+  "question": "¿Cómo debería almacenar una aplicación las contraseñas de los usuarios?",
+  "optionA": "En texto claro",
+  "optionB": "Como texto base64",
+  "optionC": "Como hashes con sal",
   "optionD": "Como códigos reversibles",
-  "explanation": "No se puede revertir un hachís salado, y la sal detiene contraseñas idénticas que producen los mismos hahes, que derrota las tablas precomputadas."
+  "explanation": "Un hash con sal no puede revertirse, y la sal impide que contraseñas idénticas produzcan hashes idénticos, lo que invalida las tablas precalculadas."
  },
  "CISA-PRO-052": {
-  "question": "El personal está pegando registros de clientes en una herramienta publica generativa de IA para redactar letras. ¿Cuál es el mejor primer control?",
-  "optionA": "Formación sólo para el equipo de TI",
-  "optionB": "Supervisión de la historia de la navegación del personal",
-  "optionC": "Mayor cuota de almacenamiento de email",
-  "optionD": "Política con una herramienta AI aprobada",
-  "explanation": "Las personas utilizan herramientas de inteligencia artificial porque ayudan. Darles una herramienta aprobada con protección de datos, además de una política clara sobre lo que puede ser ingresado, reduce la fuga."
+  "question": "El personal copia registros de clientes en una herramienta pública de IA generativa para redactar cartas. ¿Cuál es el mejor primer control?",
+  "optionA": "Capacitación únicamente para el equipo de TI",
+  "optionB": "Supervisión del historial de navegación del personal",
+  "optionC": "Mayor cuota de almacenamiento de correo electrónico",
+  "optionD": "Una política con una herramienta de IA aprobada",
+  "explanation": "El personal utiliza herramientas de IA porque le resultan útiles. Proporcionar una herramienta aprobada con protección de datos, junto con una política clara sobre qué puede introducirse, reduce las fugas."
  }
 }

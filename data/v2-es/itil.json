@@ -951,44 +951,44 @@
    "explanation": "Un producto es una configuración de los recursos de una organización diseñada para ofrecer valor a un consumidor. Las ofertas de servicio se basan en productos. Un entregable tangible es una salida y un componente gestionado es un elemento de configuración."
   },
   "ITIL-D-016": {
-   "stem": "¿Qué declaración sobre 'abrir donde estás' es CORRECT?",
+   "stem": "¿Qué afirmación sobre «empezar donde se está» es CORRECTA?",
    "options": [
-    "Los servicios, procesos e instrumentos existentes deben evaluarse para lo que puede ser reutilizado antes de construir algo nuevo",
-    "El estado actual debe evaluarse sólo leyendo informes y nunca observando el trabajo",
-    "Todo lo que ya existe debe ser eliminado primero, de modo que la nueva solución no se vea afectada por errores pasados",
-    "Comenzar desde cero es siempre la forma más confiable de construir un servicio mejorado"
+    "Los servicios, procesos y herramientas existentes deben evaluarse para determinar qué puede reutilizarse antes de crear algo nuevo",
+    "El estado actual debe evaluarse únicamente mediante informes, nunca observando el trabajo",
+    "Primero debe eliminarse todo lo que ya existe para que la nueva solución no se vea afectada por errores del pasado",
+    "Empezar desde cero siempre es la forma más fiable de crear un servicio mejorado"
    ],
-   "explanation": "Comenzando sin considerar lo que ya existe, los desechos funcionan. Gran parte del estado actual puede ser reutilizado, adaptado o construido sobre, y debe ser evaluado por observación directa."
+   "explanation": "Empezar de nuevo sin considerar lo que ya existe desperdicia trabajo. A menudo puede reutilizarse, adaptarse o aprovecharse gran parte del estado actual, que debe evaluarse mediante observación directa."
   },
   "ITIL-D-017": {
    "stem": "¿Cuál es la definición de ITIL de un proceso?",
    "options": [
-    "Un conjunto de recursos de organización diseñados para realizar trabajos o lograr un objetivo",
-    "Una serie de pasos utilizados para crear y entregar productos y servicios a los consumidores",
-    "Un conjunto de actividades interrelacionadas o de interacción que transforman los insumos en productos",
-    "Una recomendación que guíe a una organización en todas las circunstancias"
+    "Un conjunto de recursos organizacionales diseñados para realizar trabajo o alcanzar un objetivo",
+    "Una serie de pasos para crear y entregar productos y servicios a consumidores",
+    "Un conjunto de actividades interrelacionadas o que interactúan y transforman entradas en salidas",
+    "Una recomendación que guía a una organización en todas las circunstancias"
    ],
-   "explanation": "Un proceso es un conjunto de actividades interrelacionadas o de interacción que transforman los insumos en productos. Una corriente de valor es la serie de pasos finales a finales; una práctica es un conjunto de recursos para el trabajo; un principio rector es una recomendación."
+   "explanation": "Un proceso es un conjunto de actividades interrelacionadas o que interactúan y transforman entradas en salidas. Un flujo de valor es la serie de pasos de principio a fin; una práctica es un conjunto de recursos para realizar trabajo; un principio guía es una recomendación."
   },
   "ITIL-D-018": {
-   "stem": "Se nombra un nuevo jefe de una unidad de negocio. La organización IT organiza reuniones para comprender sus prioridades y explicar cómo sus servicios pueden apoyarlos. ¿Qué práctica es esta?",
+   "stem": "Se designa a una nueva responsable de una unidad de negocio. La organización de TI organiza reuniones para comprender sus prioridades y explicar cómo sus servicios pueden apoyarlas. ¿Qué práctica es esta?",
    "options": [
-    "Gestión de solicitudes de servicios",
-    "Gestión de las relaciones",
+    "Gestión de solicitudes de servicio",
+    "Gestión de relaciones",
     "Gestión de proveedores",
-    "Servicio de recepción"
+    "Mesa de servicio"
    ],
-   "explanation": "La gestión de las relaciones establece y fomenta los vínculos entre la organización y sus interesados a nivel estratégico y táctico, entre ellos la determinación y el análisis de los interesados y la comprensión de sus prioridades."
+   "explanation": "La gestión de relaciones establece y fomenta vínculos entre la organización y sus partes interesadas en los niveles estratégico y táctico, incluida su identificación, análisis y comprensión de sus prioridades."
   },
   "ITIL-D-019": {
    "stem": "¿Qué declaración sobre el modelo de mejora continua es CORRECT?",
    "options": [
-    "Debe utilizarse únicamente para grandes iniciativas estratégicas que necesiten aprobación del consejo de administración",
-    "Sus pasos deben completarse completamente, en orden, sin iteraciones",
-    "Se aplica sólo a la infraestructura de TI de la organización",
-    "Puede aplicarse a mejoras de cualquier tamaño, desde una pequeña fijación a toda una organización"
+    "Debe usarse solo en grandes iniciativas estratégicas que requieren aprobación del consejo de administración",
+    "Sus pasos deben completarse íntegramente en orden, sin iteraciones",
+    "Solo se aplica a la infraestructura de TI de la organización",
+    "Puede aplicarse a mejoras de cualquier tamaño, desde una pequeña corrección hasta toda una organización"
    ],
-   "explanation": "El modelo de mejora continua es una guía de alto nivel que se aplica al sistema de valor de servicio en su conjunto y a los productos, servicios, prácticas y componentes individuales, en cualquier escala, que refleja los principios rectores, incluido el progreso iterativamente."
+   "explanation": "El modelo de mejora continua es una guía de alto nivel que se aplica al conjunto del sistema de valor del servicio y a productos, servicios, prácticas y componentes individuales, a cualquier escala. Refleja los principios guía, incluido progresar iterativamente."
   },
   "ITIL-D-020": {
    "stem": "¿Qué declaración sobre la gestión de incidentes y la gestión de problemas es CORRECT?",
@@ -998,7 +998,7 @@
     "Están estrechamente vinculados, pero son prácticas separadas con diferentes propósitos",
     "La gestión de incidentes encuentra las causas profundas y la gestión de problemas restaura el servicio"
    ],
-   "explanation": "La gestión de incidentes restaura el servicio; la gestión de problemas encuentra y gestiona causas. Un problema puede ser investigado mucho después de que se resuelva el incidente, y los arreglos de gestión de problemas ayudan a la gestión de incidentes."
+   "explanation": "La gestión de incidentes restaura el servicio; la gestión de problemas identifica y gestiona causas. Un problema puede investigarse mucho después de que se resuelva el incidente, y las soluciones provisionales procedentes de la gestión de problemas ayudan a la gestión de incidentes."
   },
   "ITIL-D-021": {
    "stem": "¿Qué es una oferta de servicio?",
@@ -1008,77 +1008,77 @@
     "Una descripción formal de uno o más servicios, diseñado para atender las necesidades de un grupo de consumidores objetivo",
     "Una lista de cada producto que una organización ha construido, con los recursos que cada uno utiliza"
    ],
-   "explanation": "Una oferta de servicios es una descripción formal de uno o más servicios diseñados para un grupo de consumidores objetivo, y puede incluir bienes, acceso a recursos y acciones de servicio.El acuerdo sobre los niveles de servicio es un SLA."
+   "explanation": "Una oferta de servicio es una descripción formal de uno o más servicios diseñados para un grupo objetivo de consumidores y puede incluir bienes, acceso a recursos y acciones de servicio. El acuerdo sobre niveles de servicio es un SLA."
   },
   "ITIL-D-022": {
    "stem": "Al aplicar 'colaborar y promover la visibilidad', ¿quién debería estar involucrado en una iniciativa de mejora?",
    "options": [
-    "Las personas adecuadas, en las funciones correctas, incluidas las que están fuera del equipo inmediato, donde se ven afectadas",
-    "Todos en la organización, en cada etapa, sean afectados o no",
-    "Sólo los directivos superiores, porque adoptarán todas las decisiones sobre el alcance y los resultados de la iniciativa",
-    "Sólo el personal de TI, porque los interesados empresariales no entienden las cuestiones técnicas"
+    "Las personas adecuadas en los roles adecuados, incluidas las ajenas al equipo inmediato cuando se vean afectadas",
+    "Todas las personas de la organización, en todas las etapas, se vean afectadas o no",
+    "Solo los altos directivos, porque tomarán todas las decisiones sobre el alcance y resultado de la iniciativa",
+    "Solo el personal de TI, porque las partes interesadas del negocio no entienden cuestiones técnicas"
    ],
-   "explanation": "La colaboración implica a las personas adecuadas en los roles adecuados, que pueden incluir clientes, proveedores, desarrolladores y usuarios. La participación de todos en cada etapa es poco práctica; involucrar demasiados crea silos."
+   "explanation": "Colaborar implica involucrar a las personas adecuadas en los roles adecuados, que pueden incluir clientes, proveedores, desarrolladores y usuarios. Involucrar a todos en todas las etapas no es práctico; involucrar a demasiado pocas personas crea silos."
   },
   "ITIL-D-023": {
-   "stem": "¿Qué es un componente del sistema de valor de servicio ITIL?",
+   "stem": "¿Cuál es un componente del sistema de valor del servicio de ITIL?",
    "options": [
-    "Acuerdos de nivel de servicios",
+    "Acuerdos de nivel de servicio",
     "Gobernanza",
-    "El mostrador de servicios",
-    "El calendario de cambio"
+    "Mesa de servicio",
+    "Calendario de cambios"
    ],
-   "explanation": "Los componentes del sistema de valor de los servicios son los principios rectores, la gobernanza, la cadena de valor de los servicios, las prácticas y la mejora continua."
+   "explanation": "Los componentes del sistema de valor del servicio son los principios guía, la gobernanza, la cadena de valor del servicio, las prácticas y la mejora continua. Las demás opciones corresponden a prácticas específicas."
   },
   "ITIL-D-024": {
    "stem": "¿Cuál es el propósito de la práctica de gestión de proveedores?",
    "options": [
-    "Establecer metas claras basadas en las empresas para el desempeño de los servicios y evaluar la ejecución en su contra",
-    "Para hacer nuevos y modificados servicios y características disponibles para uso por los consumidores de la organización",
-    "Establecer y nutrir los vínculos entre la organización y sus clientes a nivel estratégico y táctico",
-    "Para asegurar que los proveedores de la organización y su desempeño se gestionan adecuadamente para apoyar la provisión de productos y servicios de calidad"
+    "Establecer objetivos claros de desempeño de servicios basados en el negocio y evaluar la prestación con respecto a ellos",
+    "Poner servicios y características nuevos o modificados a disposición de los consumidores de la organización",
+    "Establecer y fomentar vínculos entre la organización y sus clientes en los niveles estratégico y táctico",
+    "Garantizar que los proveedores de la organización y su desempeño se gestionen adecuadamente para respaldar la prestación de productos y servicios de calidad"
    ],
    "explanation": "La gestión de proveedores garantiza que los proveedores y su desempeño se gestionan adecuadamente para apoyar la prestación sin problemas de productos y servicios de calidad, incluso creando relaciones más estrechas con los proveedores clave."
   },
   "ITIL-D-025": {
    "stem": "Una organización ha recogido muchas ideas de mejora pero recursos limitados. ¿Cómo debe decidir en qué trabajar?",
    "options": [
-    "Implementar todos ellos de inmediato, así que no se pierde idea",
-    "Aplicar las ideas estrictamente en el orden en que fueron recibidas, de modo que cada contribuyente sea tratado con justicia",
-    "Implementar sólo las ideas que están libres de coste",
-    "Grabar y priorizarlos en un registro de mejora continua, basado en el valor que cada uno puede entregar"
+    "Implementar todas las ideas a la vez para que no se pierda ninguna",
+    "Implementar las ideas estrictamente en el orden recibido para tratar a todos los contribuyentes de forma justa",
+    "Implementar únicamente las ideas que no tengan costo",
+    "Registrarlas y priorizarlas en un registro de mejora continua según el valor que pueda aportar cada una"
    ],
-   "explanation": "Las ideas se registran en un CIR y se priorizan como nuevas se documentan, sobre la base de factores como el valor, el costo y la urgencia. Las ideas se reevaluan como las circunstancias cambian."
+   "explanation": "Las ideas se registran en un CIR y se priorizan conforme se documentan otras nuevas, según factores como valor, costo y urgencia. Se reevalúan a medida que cambian las circunstancias."
   },
   "ITIL-D-026": {
    "stem": "¿Cuál es una fuente que la gestión de problemas utiliza para identificar problemas?",
    "options": [
-    "Marcas de satisfacción del cliente para el servicio",
-    "Presupuesto para el próximo ejercicio económico",
-    "La lista de cambios estándar aprobados y programados para su aplicación en el próximo trimestre",
-    "Información de proveedores, socios, desarrolladores y testers sobre cuestiones conocidas"
+    "Puntuaciones de satisfacción del cliente respecto a la mesa de servicio",
+    "Presupuesto del próximo ejercicio",
+    "Lista de cambios estándar aprobados y programados para implementarse el próximo trimestre",
+    "Información de proveedores, socios, desarrolladores y encargados de pruebas sobre problemas conocidos"
    ],
-   "explanation": "La identificación de problemas utiliza análisis de tendencias de incidentes, problemas recurrentes, exámenes de incidentes importantes e información de proveedores, socios, desarrolladores y testadores sobre posibles causas."
+   "explanation": "La identificación de problemas usa análisis de tendencias de incidentes, problemas recurrentes, revisiones de incidentes graves e información sobre causas potenciales proporcionada por proveedores, socios, desarrolladores y encargados de pruebas."
   },
   "ITIL-D-027": {
-   "stem": "¿Cuál es la definición de un resultado de ITIL?",
+   "stem": "¿Cuál es la definición de un resultado (outcome) según ITIL?",
    "options": [
     "La cantidad de dinero gastado en una actividad o recurso específico",
-    "Los beneficios percibidos, utilidad e importancia de algo",
-    "Un resultado para un interesado habilitado por uno o más productos",
-    "Una entrega tangible o intangible de una actividad"
+    "Los beneficios, utilidad e importancia percibidos de algo",
+    "Un resultado para una parte interesada posibilitado por una o más salidas",
+    "Un entregable tangible o intangible de una actividad"
    ],
-   "explanation": "Un resultado es un resultado para un interesado habilitado por uno o más productos. Un producto es un rendimiento, el valor se percibe beneficio, y el costo es dinero gastado."
+   "explanation": "Un resultado es un efecto para una parte interesada posibilitado por una o más salidas. Una salida (output) es un entregable, el valor es el beneficio percibido y el costo es el dinero gastado."
   },
   "ITIL-D-028": {
-   "stem": "¿Qué resultado \"colabora y promueve la visibilidad\" apunta a?",
+   "stem": "¿Qué resultado busca «colaborar y promover la visibilidad»?",
    "options": [
-    "Menos personas involucradas para que las decisiones puedan tomarse más rápido",
-    "Mejor compra, más relevancia y mayor probabilidad de éxito a largo plazo",
-    "Equipos que trabajan independientemente para que cada uno pueda optimizar su propia parte del trabajo",
-    "Información sobre la base de la necesidad de conocer para evitar confusiones"
+    "Menos personas involucradas para tomar decisiones más rápidamente",
+    "Mayor aceptación, más pertinencia y mayor probabilidad de éxito a largo plazo",
+    "Equipos que trabajan de manera independiente para que cada uno optimice su parte del trabajo",
+    "Información restringida según la necesidad de conocerla para evitar confusión"
    ],
-   "explanation": "Trabajar juntos en los límites produce resultados con mayor entrada, mayor relevancia para los objetivos y una mejor oportunidad de éxito a largo plazo. La información de embarque y equipos aislados conducen a supuestos y silos."
+   "explanation": "La colaboración entre áreas produce resultados con mayor aceptación, más pertinentes para los objetivos y con más posibilidades de éxito a largo plazo. Ocultar información y aislar equipos conduce a suposiciones y silos."
   },
   "ITIL-D-029": {
    "stem": "¿Qué declaración sobre la gobernanza en el sistema de valor de servicio es CORRECT?",
@@ -1091,32 +1091,32 @@
    "explanation": "La gobernanza es el medio por el cual una organización está dirigida y controlada. El órgano rector evalúa, dirige y supervisa las actividades de la organización."
   },
   "ITIL-D-030": {
-   "stem": "Una herramienta de monitoreo informa que el disco de un servidor ha pasado 75 por ciento lleno. No se afecta ningún servicio todavía, pero actuar ahora pararía el llenado del disco y causaría un outage. ¿Cómo es este evento BEST clasificado?",
+   "stem": "Una herramienta de monitoreo indica que el disco de un servidor ha superado el 75 % de ocupación. Todavía no se ve afectado ningún servicio, pero actuar ahora evitaría que el disco se llenara y provocara una interrupción. ¿Cuál es la MEJOR clasificación de este evento?",
    "options": [
     "Un evento de advertencia",
     "Un evento informativo",
     "Un evento de excepción",
     "Un incidente"
    ],
-   "explanation": "La supervisión y la gestión de eventos distingue los acontecimientos informativos (no es necesario adoptar medidas), los acontecimientos de alerta (a continuación, la acción antes de que surjan efectos negativos) y los acontecimientos de excepción (un incumplimiento de una norma que exige la adopción de medidas)."
+   "explanation": "El monitoreo y la gestión de eventos distinguen los eventos informativos (no requieren acción), de advertencia (permiten actuar antes de un impacto negativo) y de excepción (incumplimiento de una norma que requiere acción)."
   },
   "ITIL-D-031": {
-   "stem": "Identificar las palabras que faltan en la siguiente frase. La persona o grupo responsable de autorizar un cambio se llama la [?].",
+   "stem": "Identifica las palabras que faltan en la siguiente frase. La persona o grupo responsable de autorizar un cambio se denomina [?].",
    "options": [
     "propietario del servicio",
-    "cambio de gerente",
-    "autoridad de cambio",
-    "solicitud de cambio"
+    "gestor de cambios",
+    "autoridad de cambios",
+    "solicitante del cambio"
    ],
-   "explanation": "ITIL llama a la persona o grupo que autoriza un cambio de autoridad del cambio. Debe ser apropiado al tipo de cambio, y diferentes tipos de cambio pueden tener diferentes autoridades de cambio."
+   "explanation": "ITIL denomina autoridad de cambios a la persona o grupo que autoriza un cambio. Debe ser apropiada para el tipo de cambio, y diferentes tipos pueden tener distintas autoridades."
   },
   "ITIL-D-032": {
    "stem": "¿Cómo prioriza el control de problemas?",
    "options": [
-    "Sobre la base del riesgo que plantean a la organización",
-    "Sobre la base de los equipos disponibles para analizarlos",
-    "Basado en la fecha en que se registró el primer incidente relacionado",
-    "Basado en cuántos usuarios llaman al mostrador de servicios sobre ellos en un día"
+    "Según el riesgo que representan para la organización",
+    "Según el equipo disponible para analizarlos",
+    "Según la fecha en que se registró el primer incidente relacionado",
+    "Según cuántos usuarios llaman a la mesa de servicio por ellos en un día"
    ],
    "explanation": "En el control de problemas, los problemas se priorizan para la investigación y el análisis según el riesgo que plantean, considerando la probabilidad y el impacto."
   },
@@ -1131,24 +1131,24 @@
    "explanation": "Un riesgo es un posible evento que podría causar daño o pérdida, o dificultar la consecución de objetivos; también puede considerarse como incertidumbre de resultados. Las otras opciones definen un incidente, un problema y un evento."
   },
   "ITIL-D-034": {
-   "stem": "Una organización diseña un nuevo servicio y considera sus habilidades de personal, la tecnología necesaria, sus contratos de proveedores y las corrientes de valor implicadas. ¿Qué principio rector está aplicando?",
+   "stem": "Una organización diseña un servicio nuevo y considera las habilidades del personal, la tecnología necesaria, sus contratos con proveedores y los flujos de valor implicados. ¿Qué principio guía está aplicando?",
    "options": [
-    "Piensa y trabaja holísticamente",
+    "Pensar y trabajar de manera holística",
     "Mantenerlo sencillo y práctico",
-    "Comience donde está",
-    "Progresos iterativamente con la retroalimentación"
+    "Empezar donde se está",
+    "Progresar iterativamente con retroalimentación"
    ],
-   "explanation": "Pensar holísticamente significa tomar una visión final a fin del servicio y cómo todas sus partes trabajan juntas, lo que incluye las cuatro dimensiones de la gestión de servicios."
+   "explanation": "Pensar de manera holística significa adoptar una perspectiva de principio a fin del servicio y de cómo colaboran todas sus partes, incluyendo las cuatro dimensiones de la gestión de servicios."
   },
   "ITIL-D-035": {
-   "stem": "¿Por qué el sistema de valor de servicio está diseñado para funcionar como un sistema único?",
+   "stem": "¿Por qué está diseñado el sistema de valor del servicio para funcionar como un sistema único?",
    "options": [
     "Para evitar silos organizativos que reduzcan la flexibilidad y la agilidad",
     "Para eliminar la necesidad de gobernanza en toda la organización",
     "Permitir a cada departamento optimizar su propio trabajo independientemente",
     "Para asegurar que cada equipo siga la misma secuencia fija de actividades"
    ],
-   "explanation": "Silos hace difícil responder a cambios y ralentizar el trabajo en equipos. El sistema de valor de servicio está diseñado para permitir la integración y coordinación en toda la organización."
+   "explanation": "Los silos dificultan la respuesta al cambio y ralentizan el trabajo entre equipos. El sistema de valor del servicio está diseñado para permitir la integración y coordinación en toda la organización."
   },
   "ITIL-D-036": {
    "stem": "¿Qué práctica observa sistemáticamente componentes de servicio y registra cambios de estado que necesitan atención?",

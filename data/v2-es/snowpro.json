@@ -758,7 +758,7 @@
    "explanation": "PUT sube y, de forma predeterminada, comprime archivos locales en un stage interno. GET los descarga y LIST muestra el contenido del stage."
   },
   "SNOWPRO-T2-026": {
-   "stem": "¿Qué función traslada partes de análisis grandes con filtros selectivos a cómputo compartido?",
+   "stem": "¿Qué función traslada partes de escaneos de grandes volúmenes de datos con filtros selectivos a recursos de cómputo compartidos?",
    "options": [
     "Servicio de aceleración de consultas",
     "Almacén optimizado para Snowpark",
@@ -1136,7 +1136,7 @@
    "options": [
     "No, el 100% es el máximo",
     "Sí, por encima del 100% está permitido",
-    "Sólo para notificar las acciones",
+    "Solo para acciones de notificación",
     "Sólo en Enterprise Edition"
    ],
    "explanation": "Los umbrales pueden fijarse por encima del 100 %, por ejemplo, para suspender solo después de un pequeño exceso de consumo."
@@ -1613,14 +1613,14 @@
    "explanation": "Snowpark Container Services ejecuta imágenes de contenedores OCI en grupos de cómputo gestionados por Snowflake. Los almacenes optimizados para Snowpark proporcionan más memoria al código Snowpark, pero no ejecutan contenedores."
   },
   "SNOWPRO-D-061": {
-   "stem": "¿Qué tipo semiestructurado almacena pares de valor clave?",
+   "stem": "¿Qué tipo semiestructurado almacena pares clave-valor?",
    "options": [
     "OBJECT",
     "ARRAY",
     "GEOMETRY",
     "BINARY"
    ],
-   "explanation": "OBJECT mantiene pares de valor clave como un objeto JSON. ARRAY contiene una lista ordenada de valores."
+   "explanation": "OBJECT mantiene pares clave-valor como un objeto JSON. ARRAY contiene una lista ordenada de valores."
   },
   "SNOWPRO-D-062": {
    "stem": "¿Qué privilegio de almacén permite a un rol ejecutar consultas en él?",

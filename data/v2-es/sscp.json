@@ -751,54 +751,54 @@
    "explanation": "Elimina la concesión de acceso del grupo obsoleto y conserva los permisos justificados para el nuevo rol. Cambiar el nombre o esperar deja el acceso vigente."
   },
   "SSCP-ACCESS-036": {
-   "stem": "Una credencial de aplicación se reveló en un apego de apoyo. ¿Qué acción del ciclo de vida aborda su validez?",
+   "stem": "Una credencial de aplicación se divulgó en un archivo adjunto de soporte. ¿Qué acción del ciclo de vida aborda su validez?",
    "options": [
-    "Suprimir el adjunto de soporte",
+    "Eliminar el adjunto de soporte",
     "Restringir quién puede leer el ticket",
-    "Supervisar la credencial para el uso indebido",
-    "Rotadlo y revocad el valor expuesto"
+    "Supervisar el uso indebido de la credencial",
+    "Rotarla y revocar el valor expuesto"
    ],
-   "explanation": "Reemplazar y revocar el secreto expuesto a través de un proceso de rotación coordinado; eliminar el apego por sí solo no invalida una copia que alguien ya tiene."
+   "explanation": "Sustituye y revoca el secreto expuesto mediante un proceso de rotación coordinado. Eliminar el adjunto por sí solo no invalida una copia que alguien ya tiene."
   },
   "SSCP-ACCESS-037": {
-   "stem": "Dominio A acepta identidades del dominio B, pero B no acepta A's. ¿Cuál confianza es esta?",
+   "stem": "El dominio A acepta identidades del dominio B, pero B no acepta las de A. ¿Qué relación de confianza es esta?",
    "options": [
-    "Confianza de una sola dirección",
-    "Confianza de dos vías",
-    "Confianza transitativa",
+    "Confianza unidireccional",
+    "Confianza bidireccional",
+    "Confianza transitiva",
     "Confianza en todo el bosque"
    ],
-   "explanation": "La confianza de una sola dirección permite el reconocimiento en una sola dirección; no implica confianza recíproca."
+   "explanation": "La confianza unidireccional permite el reconocimiento en una sola dirección; no implica confianza recíproca."
   },
   "SSCP-ACCESS-038": {
-   "stem": "Dos dominios aceptan explícitamente las identidades de los demás bajo el acuerdo configurado. ¿Qué descripción de confianza encaja?",
+   "stem": "Dos dominios aceptan explícitamente las identidades del otro según el acuerdo configurado. ¿Qué descripción de confianza corresponde?",
    "options": [
-    "Confianza transitativa a través de un tercer dominio",
+    "Confianza transitiva a través de un tercer dominio",
     "Confianza bidireccional",
-    "Confianza entrante",
-    "Confianza de salida"
+    "Confianza unidireccional entrante",
+    "Confianza unidireccional saliente"
    ],
    "explanation": "Una relación bidireccional permite el reconocimiento de identidad en ambas direcciones, sujeto a reglas de autorización separadas."
   },
   "SSCP-ACCESS-039": {
-   "stem": "Una confianza permite el reconocimiento a través de un dominio de confianza intermedia, sin acuerdos directos entre cada par. ¿Cuál confianza es esta?",
+   "stem": "Una relación de confianza permite el reconocimiento a través de un dominio intermedio de confianza, sin acuerdos directos entre cada par de dominios. ¿Qué tipo de confianza es?",
    "options": [
-    "Confianza de una sola dirección",
-    "Explicita confianza en pareja",
-    "Confianza transitativa",
-    "Confianza no transitativa"
+    "Confianza unidireccional",
+    "Confianza explícita por pares",
+    "Confianza transitiva",
+    "Confianza no transitiva"
    ],
-   "explanation": "La transitividad permite que la confianza se extienda a través de relaciones definidas. No debe ser asumido por cada acuerdo de confianza."
+   "explanation": "La transitividad permite extender la confianza mediante relaciones definidas. No se debe suponer que toda relación de confianza es transitiva."
   },
   "SSCP-ACCESS-040": {
-   "stem": "Un sistema confía en una identidad de pareja pero todavía verifica cada operación solicitada contra la política. ¿Qué decisión permanece separada?",
+   "stem": "Un sistema confía en una identidad de un socio, pero sigue comprobando cada operación solicitada respecto a la política. ¿Qué decisión permanece separada?",
    "options": [
     "Acuerdo de federación de identidad",
-    "autenticación del usuario en el registro",
-    "Configuración de la confianza en el dominio cruzado",
-    "Autorización de nivel de recursos"
+    "Autenticación del usuario al iniciar sesión",
+    "Configuración de la confianza entre dominios",
+    "Autorización a nivel de recurso"
    ],
-   "explanation": "El reconocimiento de una identidad no autoriza automáticamente cada operación de recursos. La autorización de recursos sigue siendo necesaria."
+   "explanation": "Reconocer una identidad no autoriza automáticamente todas las operaciones sobre recursos. La autorización de recursos sigue siendo necesaria."
   },
   "SSCP-RISK-001": {
    "stem": "Un grupo organizado tiene la intención y capacidad de interrumpir la organización. ¿Qué representa el grupo?",
@@ -813,50 +813,50 @@
   "SSCP-RISK-002": {
    "stem": "Una aplicación pública ejecuta un componente sin soporte con un defecto explotable conocido. ¿Qué representa esa debilidad?",
    "options": [
-    "Acto de riesgo",
+    "Evento de riesgo",
     "Vulnerabilidad",
     "Agente de amenazas",
     "Exploit"
    ],
-   "explanation": "La debilidad explotable es una vulnerabilidad. Un exploit es el código o técnica que aprovecha, y un agente de amenazas es el actor."
+   "explanation": "La debilidad explotable es una vulnerabilidad. Un exploit es el código o técnica que la aprovecha, y un agente de amenazas es quien actúa."
   },
   "SSCP-RISK-003": {
-   "stem": "Una interrupción de los servicios evitaría el procesamiento de la nómina y crearía sanciones contractuales. ¿Qué representan esas consecuencias?",
+   "stem": "Una interrupción del servicio impediría procesar la nómina y generaría sanciones contractuales. ¿Qué representan esas consecuencias?",
    "options": [
-    "Actos de amenaza",
-    "Faltas de control",
+    "Eventos de amenaza",
+    "Deficiencias de control",
     "Impacto en el negocio",
-    "La probabilidad de que ocurra"
+    "Probabilidad de ocurrencia"
    ],
    "explanation": "Las consecuencias para los objetivos organizativos son los impactos empresariales. La probabilidad se refiere a lo probable que es el evento, no a lo que costaría."
   },
   "SSCP-RISK-004": {
-   "stem": "Una puerta de acceso implementada impone la política de conexión aprobada. ¿Qué representa esta medida?",
+   "stem": "Una puerta de enlace de acceso implementada aplica la política de conexión aprobada. ¿Qué representa esta medida?",
    "options": [
     "Riesgo residual",
     "Vulnerabilidad",
-    "Amenazas",
-    "Salvaguardias"
+    "Vector de amenaza",
+    "Salvaguarda"
    ],
    "explanation": "Una salvaguardia implementada modifica el riesgo mediante la aplicación de una medida de protección. El riesgo residual es lo que queda después de tales medidas."
   },
   "SSCP-RISK-005": {
-   "stem": "Un negocio deja caer un servicio propuesto porque su exposición excede la tolerancia y no se ajustan los controles. ¿Qué tratamiento es este?",
+   "stem": "Una empresa abandona un servicio propuesto porque su exposición supera la tolerancia y no hay controles adecuados. ¿Qué tratamiento es este?",
    "options": [
     "Evitación del riesgo",
-    "Reducción del riesgo",
-    "Transferencia de riesgos",
-    "Arancelario de riesgo"
+    "Mitigación del riesgo",
+    "Transferencia del riesgo",
+    "Aplazamiento del riesgo"
    ],
-   "explanation": "La evitación elimina la actividad creando la exposición en lugar de operarla con controles."
+   "explanation": "La evitación elimina la actividad que genera la exposición, en lugar de ejecutarla con controles."
   },
   "SSCP-RISK-006": {
    "stem": "Un equipo implementa restricciones probadas para reducir la probabilidad de acceso no autorizado y mantiene el servicio. ¿Qué tratamiento es este?",
    "options": [
-    "Aumento del riesgo",
-    "Reducción del riesgo",
+    "Escalamiento del riesgo",
+    "Mitigación del riesgo",
     "Evitación del riesgo",
-    "Transferencia de riesgos"
+    "Transferencia del riesgo"
    ],
    "explanation": "La mitigación reduce la probabilidad o el impacto a través de controles mientras la actividad continúa."
   },
@@ -871,7 +871,7 @@
    "explanation": "El seguro puede transferir la exposición financiera especificada, sin transferir toda la responsabilidad o eliminar el riesgo."
   },
   "SSCP-RISK-008": {
-   "stem": "El propietario autorizado documenta una decisión de hacer una exposición pequeña y en tolerancia sin más controles. ¿Qué tratamiento es este?",
+   "stem": "El responsable autorizado documenta la decisión de mantener una exposición pequeña, dentro de la tolerancia, sin más controles. ¿Qué tratamiento es este?",
    "options": [
     "Evitación del riesgo",
     "Transferencia de riesgos",
@@ -881,134 +881,134 @@
    "explanation": "La aceptación autorizada mantiene explícitamente el riesgo residual evaluado."
   },
   "SSCP-RISK-009": {
-   "stem": "Nadie acepta qué subsidiarias, redes o periodo de una revisión solicitada cubre. ¿Cuál tarea resuelve esto primero?",
+   "stem": "Nadie se pone de acuerdo sobre qué filiales, redes o periodo abarca una revisión solicitada. ¿Qué tarea resuelve esto primero?",
    "options": [
-    "Elaboración de la evaluación",
-    "Cobertura de probabilidad e impacto",
-    "Inventario de los activos afectados",
-    "Selección de tratamientos de riesgo"
+    "Definir el alcance de la evaluación",
+    "Calificar la probabilidad y el impacto",
+    "Inventariar los activos afectados",
+    "Seleccionar tratamientos del riesgo"
    ],
-   "explanation": "El alcance establece lo que es y no está incluido en el examen. Los activos y las calificaciones no pueden ser resueltos hasta que se convenga el límite."
+   "explanation": "El alcance establece lo que se incluye y lo que se excluye de la revisión. No se pueden determinar los activos y las calificaciones hasta acordar esos límites."
   },
   "SSCP-RISK-010": {
-   "stem": "Un evaluador debe encontrar qué almacenes de datos y servicios dependen de una plataforma de envejecimiento. ¿Cuál es la tarea?",
+   "stem": "Un evaluador debe determinar qué almacenes de datos y servicios dependen de una plataforma antigua. ¿Qué tarea es esta?",
    "options": [
     "Determinación del alcance de la evaluación",
     "Identificar los activos afectados",
     "Estimación de la probabilidad de explotación",
     "Seleccionar controles de compensación"
    ],
-   "explanation": "Identificar los activos y dependencias antes de interpretar su exposición. El alcance ya está establecido; esta tarea encuentra lo que se encuentra dentro de ella."
+   "explanation": "Identifica los activos y dependencias antes de interpretar su exposición. El alcance ya está establecido; esta tarea identifica lo que está dentro de él."
   },
   "SSCP-RISK-011": {
-   "stem": "Se sabe que es una debilidad, y la gestión necesita una visión de lo probable y de lo grave que sería la explotación. ¿Qué tarea proporciona esto?",
+   "stem": "Se conoce una debilidad y la dirección necesita saber la probabilidad de su explotación y la gravedad de sus efectos. ¿Qué tarea proporciona dicha información?",
    "options": [
     "Selección de un tratamiento de riesgo",
     "Reconciliación del inventario de activos",
     "Análisis de riesgos de probabilidad e impacto",
     "Escaneo de vulnerabilidad de la plataforma"
    ],
-   "explanation": "La estimación de riesgos considera la probabilidad y el impacto en el contexto, en lugar de tratar la debilidad sola como el riesgo completo."
+   "explanation": "La estimación del riesgo considera la probabilidad y el impacto en contexto, en lugar de tratar la debilidad por sí sola como el riesgo completo. La selección del tratamiento se realiza después del análisis."
   },
   "SSCP-RISK-012": {
-   "stem": "Una entrada de registro de riesgos tiene una respuesta acordada pero nadie responde por ello. ¿Qué tarea falta?",
+   "stem": "Una entrada del registro de riesgos tiene una respuesta acordada, pero nadie responde por ella. ¿Qué tarea falta?",
    "options": [
-    "Rescortando la probabilidad del riesgo",
-    "Añadiendo el riesgo a la evaluación del año próximo",
-    "Aprobando la respuesta por segunda vez",
-    "Nombrar un propietario responsable"
+    "Volver a puntuar la probabilidad del riesgo",
+    "Añadir el riesgo a la evaluación del año próximo",
+    "Aprobar la respuesta por segunda vez",
+    "Designar a un responsable"
    ],
-   "explanation": "Asignar un responsable de la respuesta hace que el seguimiento rinda cuentas y rastree."
+   "explanation": "Asignar un responsable de la respuesta permite exigir responsabilidades y hacer seguimiento de su ejecución."
   },
   "SSCP-RISK-013": {
-   "stem": "Una puntuación de vulnerabilidad resume los rasgos técnicos de un defecto antes de que se considere el uso de negocios de esta organización. ¿Qué expresa?",
+   "stem": "Una puntuación de vulnerabilidad resume las características técnicas de un defecto antes de considerar su uso empresarial en esta organización. ¿Qué expresa?",
    "options": [
     "Severidad técnica del defecto",
     "Riesgo comercial para la organización",
     "Facilidad para aprovechar el fallo en esta red",
     "Eficacia de los controles existentes"
    ],
-   "explanation": "Un puntaje de gravedad de base describe el defecto en sí mismo. Es útil pero no sólo establecer prioridad organizativa o exposición local."
+   "explanation": "Una puntuación de gravedad base describe el defecto en sí mismo. Es información útil, pero por sí sola no determina la prioridad de la organización ni la exposición local."
   },
   "SSCP-RISK-014": {
    "stem": "Dos sistemas expuestos comparten un defecto, pero uno apoya un servicio clínico esencial. ¿Qué factor justifica priorizarlo?",
    "options": [
-    "Cobertura de control",
-    "Criterios de activos",
+    "Cobertura de los controles",
+    "Criticidad del activo",
     "Gravedad técnica",
-    "Mayoría de explotación"
+    "Madurez de la explotación"
    ],
-   "explanation": "La crítica de activos refleja la importancia y el impacto empresarial potencial del servicio afectado. La severidad y la madurez de explotación son los mismos para ambos sistemas."
+   "explanation": "La criticidad del activo refleja la importancia y el impacto empresarial potencial del servicio afectado. La gravedad y la madurez de la explotación son iguales para ambos sistemas."
   },
   "SSCP-RISK-015": {
    "stem": "Los atacantes están usando activamente una debilidad contra organizaciones comparables. ¿Qué factor ha cambiado?",
    "options": [
-    "Puntaje de gravedad técnica",
-    "Eficacia de control",
-    "La probabilidad de explotación",
-    "Criterios de activos"
+    "Puntuación de gravedad técnica",
+    "Eficacia de los controles",
+    "Probabilidad de explotación",
+    "Criticidad del activo"
    ],
    "explanation": "La explotación observada cambia las pruebas sobre la actividad de amenaza y la probabilidad. La gravedad técnica del defecto no cambia."
   },
   "SSCP-RISK-016": {
-   "stem": "Se implementa una mitigación, pero las pruebas muestran las solicitudes que aún no se desvían. ¿Qué factor debe ser reevaluado?",
+   "stem": "Se implementa una mitigación, pero las pruebas muestran que las solicitudes aún la eluden. ¿Qué factor debe reevaluarse?",
    "options": [
-    "Criterios de activos",
-    "Capacidad de amenaza",
+    "Criticidad del activo",
+    "Capacidad de la amenaza",
     "Gravedad técnica",
-    "Eficacia de control"
+    "Eficacia del control"
    ],
-   "explanation": "La eficacia del control es pobre aunque su instalación haya sido completada."
+   "explanation": "La eficacia del control es baja, aunque se haya completado su instalación."
   },
   "SSCP-RISK-017": {
-   "stem": "Un escáner informa de una versión vulnerable, pero el proveedor puede haber backportado una solución. ¿Qué paso confirma si se aplica?",
+   "stem": "Un analizador indica una versión vulnerable, pero el proveedor puede haber aplicado una corrección a esa versión anterior. ¿Qué paso confirma si la vulnerabilidad se aplica?",
    "options": [
-    "Validar contra la asesoría del vendedor",
-    "Patch inmediatamente en el resultado del escáner",
-    "Cierralo como un falso positivo",
-    "Criterios para la prioridad crítica"
+    "Validarla respecto al aviso del proveedor",
+    "Aplicar inmediatamente el parche basándose en el resultado del analizador",
+    "Cerrarla como falso positivo",
+    "Elevarla a prioridad crítica"
    ],
-   "explanation": "Validar evidencia y aplicabilidad de proveedores antes de tratar el resultado del escáner como confirmado o desestimarlo."
+   "explanation": "Valida las pruebas y la aplicabilidad del aviso del proveedor antes de confirmar o descartar el resultado del análisis."
   },
   "SSCP-RISK-018": {
    "stem": "Varias debilidades confirmadas compiten por tiempo limitado de mantenimiento. ¿Cuál tarea decide qué se fija primero?",
    "options": [
-    "Arreglos por puntuación base sola",
+    "Corregirlas solo por su puntuación base",
     "Priorización basada en el riesgo",
-    "Arreglarlos para el descubrimiento",
-    "Arreglar los más fáciles primero"
+    "Corregirlas en orden de descubrimiento",
+    "Corregir primero las más fáciles"
    ],
-   "explanation": "Las categorías de priorización confirman el trabajo de remediación utilizando la exposición y el impacto empresarial, no sólo orden de descubrimiento, esfuerzo o una puntuación cruda."
+   "explanation": "La priorización ordena el trabajo de corrección confirmado según la exposición y el impacto empresarial, no solo el orden de descubrimiento, el esfuerzo o una puntuación sin contextualizar."
   },
   "SSCP-RISK-019": {
    "stem": "Un parche probado tiene aprobación para la ventana de esta noche. ¿Cuál es el siguiente paso de la remediación?",
    "options": [
-    "Cerrar el registro de cambios como completado",
-    "Actualizar la base de configuración al estado parcheado",
-    "Instala el parche según lo programado",
-    "Reescan el sistema para confirmar la solución"
+    "Cerrar el registro de cambio como completado",
+    "Actualizar la configuración de referencia al estado con el parche",
+    "Instalar el parche según lo programado",
+    "Volver a analizar el sistema para confirmar la corrección"
    ],
-   "explanation": "Implementar la corrección autorizada según el plan de cambio. Reescanning, cerrando el registro y actualizando la base de referencia todos siguen un despliegue exitoso."
+   "explanation": "Implementa la corrección autorizada según el plan de cambios. Volver a analizar, cerrar el registro y actualizar la configuración de referencia son pasos posteriores a un despliegue exitoso."
   },
   "SSCP-RISK-020": {
-   "stem": "Un parche reporta éxito, pero se necesita prueba de que la vulnerabilidad se ha ido. ¿Qué tarea lo proporciona?",
+   "stem": "Una tarea de aplicación de parches informa que ha tenido éxito, pero se necesitan pruebas de que la vulnerabilidad se ha eliminado. ¿Qué tarea las proporciona?",
    "options": [
-    "Confiando en el registro de despliegue",
-    "Cierra el billete en el aviso del vendedor",
-    "Pídale al propietario que confirme por correo electrónico",
-    "Reescan o reprueban el sistema"
+    "Confiar en el registro del despliegue",
+    "Cerrar el ticket basándose en el aviso del proveedor",
+    "Pedir al responsable que confirme por correo",
+    "Volver a analizar o probar el sistema"
    ],
-   "explanation": "La verificación verifica la condición resultante; un registro de implementación exitoso o la declaración de un propietario es insuficiente."
+   "explanation": "La verificación comprueba el estado resultante. Un registro de despliegue exitoso o una declaración del responsable no bastan por sí solos."
   },
   "SSCP-RISK-021": {
-   "stem": "Una alerta banderas un login malicioso, pero el login demuestra ser legítimo. ¿Cómo está clasificado la alerta?",
+   "stem": "Una alerta señala un inicio de sesión malicioso, pero se demuestra que es legítimo. ¿Cómo se clasifica la alerta?",
    "options": [
     "Falso positivo",
     "Falso negativo",
-    "Verdaderamente negativo",
+    "Verdadero negativo",
     "Alerta de prueba"
    ],
-   "explanation": "Una falsa bandera positiva un evento tan malicioso cuando la condición maliciosa está ausente."
+   "explanation": "Un falso positivo señala un evento como malicioso cuando la condición maliciosa está ausente."
   },
   "SSCP-RISK-022": {
    "stem": "Se produjo una transferencia maliciosa confirmada, pero la regla no alertó. ¿Cómo se clasifica el resultado?",
@@ -1016,14 +1016,14 @@
     "Alerta duplicada",
     "Falso negativo",
     "Falso positivo",
-    "Verdaderamente negativo"
+    "Verdadero negativo"
    ],
-   "explanation": "Un falso negativo pierde la condición maliciosa que estaba presente."
+   "explanation": "Un falso negativo no detecta una condición maliciosa que estaba presente."
   },
   "SSCP-RISK-023": {
-   "stem": "Una regla alerta sobre una transferencia de archivos que la investigación confirma era maliciosa. ¿Cómo está clasificado?",
+   "stem": "Una regla alerta sobre una transferencia de archivos cuya investigación confirma que fue maliciosa. ¿Cómo se clasifica?",
    "options": [
-    "Verdaderamente negativo",
+    "Verdadero negativo",
     "Alerta informativa",
     "Verdadero positivo",
     "Falso positivo"
@@ -1031,24 +1031,24 @@
    "explanation": "Un verdadero positivo detecta correctamente la condición maliciosa."
   },
   "SSCP-RISK-024": {
-   "stem": "Un control de salud benigno ocurre y el sistema de detección no eleva correctamente ninguna alerta. ¿Cómo se clasifica?",
+   "stem": "Se produce una comprobación de estado legítima y el sistema de detección acierta al no generar ninguna alerta. ¿Cómo se clasifica?",
    "options": [
     "Falso negativo",
     "Verdadero positivo",
-    "Alerta de sopa",
-    "Verdaderamente negativo"
+    "Alerta suprimida",
+    "Verdadero negativo"
    ],
-   "explanation": "Un verdadero negativo correctamente deja la afección maliciosa ausente sin aplanar. Una alerta suprimida significaría una alerta disparada y estaba oculta."
+   "explanation": "Un verdadero negativo acierta al no señalar una condición maliciosa que está ausente. Una alerta suprimida significaría que se generó una alerta y se ocultó."
   },
   "SSCP-RISK-025": {
-   "stem": "Un equipo no puede decir volumen inusual de salida desde el procesamiento nocturno porque normal es indefinido. ¿Cuál tarea cierra la brecha?",
+   "stem": "Un equipo no puede distinguir un volumen inusual de tráfico saliente del procesamiento nocturno porque no se ha definido qué es normal. ¿Qué tarea corrige esta carencia?",
    "options": [
-    "tráfico esperado con el tiempo",
-    "Aumento del umbral de volumen de salida",
-    "Correlativo volumen con eventos de inicio de sesión",
-    "Bloquear todas las transferencias nocturnas"
+    "Elaborar un perfil del tráfico esperado a lo largo del tiempo",
+    "Elevar el umbral del volumen de tráfico saliente",
+    "Correlacionar el volumen con los eventos de inicio de sesión",
+    "Bloquear todas las transferencias salientes nocturnas"
    ],
-   "explanation": "Una línea de referencia representativa establece comportamiento y variación esperados. El aumento de un umbral sin uno solo oculta alertas."
+   "explanation": "Una línea de referencia representativa establece el comportamiento esperado y sus variaciones. Aumentar un umbral sin ella solo oculta las alertas."
   },
   "SSCP-RISK-026": {
    "stem": "Un acceso fallido es inconclusivo, pero fallos repetidos más cambios posteriores de privilegio pueden formar un patrón. ¿Qué análisis es necesario?",
@@ -1058,60 +1058,60 @@
     "Normalización de los registros de cada fuente",
     "Perfil de referencia de cada fuente"
    ],
-   "explanation": "La correlación vincula los acontecimientos pertinentes entre las fuentes y el tiempo para apoyar la interpretación."
+   "explanation": "La correlación vincula eventos pertinentes de distintas fuentes y momentos para facilitar su interpretación."
   },
   "SSCP-RISK-027": {
-   "stem": "Dos sistemas registran el mismo incidente en diferentes zonas horarias con un reloj sin explicación offset. ¿Qué se necesita antes de ordenar eventos?",
+   "stem": "Dos sistemas registran el mismo incidente en distintas zonas horarias y con un desfase inexplicado de reloj. ¿Qué se necesita antes de ordenar los eventos?",
    "options": [
-    "Excluya el sistema cuyo reloj está equivocado",
-    "Editar los registros originales al momento correcto",
-    "Convertir tiempos en una referencia y registrar el offset",
-    "Ordena los eventos por cuando el SIEM los recibió"
+    "Excluir el sistema cuyo reloj es incorrecto",
+    "Editar los registros originales para corregir las horas",
+    "Convertir las horas a una referencia común y registrar el desfase",
+    "Ordenar los eventos según el momento de recepción por el SIEM"
    ],
-   "explanation": "Normalizar la información de tiempo manteniendo la evidencia original y registrando las suposiciones de compensación. Editar originales daña evidencia."
+   "explanation": "Normaliza la información horaria, conserva las pruebas originales y documenta los supuestos sobre el desfase. Editar los originales daña las pruebas."
   },
   "SSCP-RISK-028": {
    "stem": "Una investigación se basa en registros que los administradores de aplicaciones pueden alterar silenciosamente. ¿Qué control aborda esto?",
    "options": [
-    "Mantener los registros durante un período de retención más largo",
-    "Compresa y archiva los registros mensualmente",
-    "Aumentar la verbosidad de la tala",
-    "Enviar registros a una tienda central protegida por escrito"
+    "Conservar los registros durante más tiempo",
+    "Comprimir y archivar los registros mensualmente",
+    "Aumentar el nivel de detalle del registro de eventos",
+    "Enviar los registros a un repositorio central protegido contra escritura"
    ],
-   "explanation": "Restringir y proteger los registros retenidos contra la modificación no autorizada. La retención más larga o más detalles no detiene a los administradores alterándolos."
+   "explanation": "Restringe y protege los registros conservados contra modificaciones no autorizadas. Conservarlos durante más tiempo o añadir detalles no impide que los administradores los alteren."
   },
   "SSCP-RISK-029": {
-   "stem": "Los asesores inspeccionarán paquetes y ajustes en cada host con una cuenta de lectura aprobada. ¿Qué enfoque se ajusta?",
+   "stem": "Los evaluadores inspeccionarán paquetes y configuraciones de cada host con una cuenta de lectura aprobada. ¿Qué enfoque corresponde?",
    "options": [
-    "Analización de vulnerabilidades con credenciales",
-    "Escaneo de red no autenticado",
+    "Análisis de vulnerabilidades con credenciales",
+    "Análisis de red sin autenticación",
     "Pruebas de penetración",
     "Análisis de tráfico pasivo"
    ],
-   "explanation": "La evaluación tripartita puede inspeccionar la configuración interna que un escaneo no registrado puede no revelar."
+   "explanation": "Una evaluación con credenciales puede inspeccionar configuraciones internas que un análisis sin autenticación podría no revelar."
   },
   "SSCP-RISK-030": {
    "stem": "Un equipo necesita saber qué servicios se pueden acceder desde internet sin credenciales internas. ¿Qué enfoque se ajusta?",
    "options": [
-    "Revisión del código estadístico",
-    "Escaneos externos no autenticados",
-    "Escaneo tripartito de cada huésped",
-    "Prueba interna de segmentación"
+    "Revisión estática de código",
+    "Análisis externo sin autenticación",
+    "Análisis con credenciales de cada host",
+    "Prueba de segmentación interna"
    ],
    "explanation": "La evaluación de la exposición externa examina la organización desde el punto de vista exterior pertinente."
   },
   "SSCP-RISK-031": {
-   "stem": "Según las reglas de compromiso firmadas, los testers verifican si las debilidades pueden ser encadenadas para alcanzar un objetivo acordado. ¿Qué enfoque cabe?",
+   "stem": "Con unas reglas de participación firmadas, los evaluadores comprueban si es posible encadenar debilidades para alcanzar un objetivo acordado. ¿Qué enfoque corresponde?",
    "options": [
     "Auditoría de cumplimiento",
     "Ejercicio de mesa (tabletop)",
     "Prueba de penetración",
     "Escaneo de vulnerabilidades"
    ],
-   "explanation": "Las pruebas de penetración autorizadas validan las trayectorias de explotación dentro de un alcance y limitaciones explícitas. Un escaneo encuentra debilidades pero no las encadena."
+   "explanation": "Las pruebas de penetración autorizadas validan las vías de explotación dentro de un alcance y unas restricciones explícitos. Un análisis encuentra debilidades, pero no las encadena."
   },
   "SSCP-RISK-032": {
-   "stem": "Un evaluador verifica si se mantienen las aprobaciones y los registros de acceso a un requisito declarado. ¿Qué enfoque se ajusta?",
+   "stem": "Un evaluador comprueba los registros conservados de aprobaciones y de revisiones de acceso respecto a un requisito establecido. ¿Qué enfoque corresponde?",
    "options": [
     "Prueba de penetración del sistema de acceso",
     "Análisis de vulnerabilidad de la herramienta de revisión",
@@ -1121,24 +1121,24 @@
    "explanation": "El examen de las pruebas de cumplimiento evalúa la conformidad con los requisitos establecidos, en lugar de explotar activamente los sistemas."
   },
   "SSCP-RISK-033": {
-   "stem": "Un equipo debe decidir cuándo se pueden eliminar los registros antiguos de clientes, espaciándolos bajo control legal. ¿Qué obligación se aplica?",
+   "stem": "Un equipo debe decidir cuándo pueden eliminarse los registros antiguos de clientes, conservando los sujetos a una orden legal de conservación. ¿Qué obligación se aplica?",
    "options": [
-    "Obligaciones de retención",
+    "Obligaciones de conservación",
     "Obligaciones de localización de datos",
-    "Obligaciones de notificación de daños y perjuicios",
-    "Obligaciones de limitación de los objetivos"
+    "Obligaciones de notificación de brechas de datos",
+    "Obligaciones de limitación de la finalidad"
    ],
-   "explanation": "Retención y mantenimiento de requisitos rigen cuánto tiempo deben permanecer los registros disponibles y cuando se permite la eliminación."
+   "explanation": "Los requisitos de conservación y las órdenes legales determinan cuánto tiempo deben permanecer disponibles los registros y cuándo se permite eliminarlos."
   },
   "SSCP-RISK-034": {
    "stem": "Un servicio trasladaría registros regulados a otra jurisdicción. ¿Qué obligación rige esa colocación?",
    "options": [
-    "Normas de consentimiento y retiro",
+    "Normas de consentimiento y retirada",
     "Normas de residencia y transferencia de datos",
-    "Reglas de retención y eliminación",
-    "Normas de notificación de incumplimiento"
+    "Normas de conservación y eliminación",
+    "Normas sobre los plazos de notificación de brechas"
    ],
-   "explanation": "Los requisitos de localización de datos y de localización transfronteriza deben evaluarse en el contexto específico."
+   "explanation": "Los requisitos de localización de datos y de transferencias transfronterizas deben evaluarse en el contexto específico."
   },
   "SSCP-RISK-035": {
    "stem": "Un analista quiere reutilizar los registros personales por algo no relacionado con por qué fueron recogidos. ¿Qué problema de privacidad se aplica?",
@@ -1148,37 +1148,37 @@
     "Limitación de la finalidad",
     "Reducción al mínimo de los datos"
    ],
-   "explanation": "El propósito permitido y la autoridad aplicable para el procesamiento determinan si se permite el nuevo uso. La minimización se refiere a cuántos datos se recopilan, no se reutilizan."
+   "explanation": "El propósito permitido y la autoridad aplicable al tratamiento determinan si el nuevo uso está autorizado. La minimización se refiere a la cantidad de datos recopilados, no a su reutilización."
   },
   "SSCP-RISK-036": {
-   "stem": "Una revelación confirmada puede requerir decirle a un regulador o a las personas afectadas dentro de un período determinado. ¿Qué obligación está implicada?",
+   "stem": "Una divulgación confirmada puede exigir informar a un organismo regulador o a las personas afectadas dentro de un periodo determinado. ¿Qué obligación corresponde?",
    "options": [
-    "Requisitos de retención de registros",
+    "Requisitos de conservación de registros",
     "Requisitos de residencia de datos",
-    "Requisitos de limitación de los objetivos",
-    "Necesidades de notificación de daños de parto"
+    "Requisitos de limitación de la finalidad",
+    "Requisitos de notificación de brechas de datos"
    ],
-   "explanation": "Los derechos de notificación dependen de la ley y los hechos aplicables; ningún plazo único se aplica universalmente."
+   "explanation": "Las obligaciones de notificación dependen de la ley aplicable y de los hechos; ningún plazo es universal."
   },
   "SSCP-RISK-037": {
-   "stem": "Una muestra de revisión 200 exigió aprobaciones de acceso y encuentra 10 desaparecidos. ¿Qué proporción falta?",
+   "stem": "Una revisión toma una muestra de 200 aprobaciones de acceso requeridas y detecta que faltan 10. ¿Qué proporción falta?",
    "options": [
     "5%",
     "10%",
     "2%",
     "20%"
    ],
-   "explanation": "10 divididos por 200 equivale a 0,05, o 5%. La muestra no establece por sí misma la tasa de población total."
+   "explanation": "10 dividido entre 200 equivale a 0,05, o 5%. La muestra no establece por sí sola la tasa de toda la población."
   },
   "SSCP-RISK-038": {
-   "stem": "De 150 vulnerabilidades adeudadas este mes, 30 permanecen abiertas en el plazo. ¿Qué porcentaje sigue abierto?",
+   "stem": "De las 150 vulnerabilidades que debían corregirse este mes, 30 siguen abiertas al vencimiento del plazo. ¿Qué porcentaje permanece abierto?",
    "options": [
     "80%",
     "20%",
     "30%",
     "15%"
    ],
-   "explanation": "30 divididos por 150 equivale a 0.20, o 20%. 80% es la parte que se cerró."
+   "explanation": "30 dividido entre 150 equivale a 0,20, o 20%. El 80% es la proporción cerrada."
   },
   "SSCP-RISK-039": {
    "stem": "Una regla detecta 40 de 50 eventos de prueba maliciosos. ¿Qué porcentaje se detectó?",
@@ -1211,7 +1211,7 @@
    "explanation": "La preparación establece las capacidades necesarias para responder eficazmente antes de que ocurra algo."
   },
   "SSCP-INCIDENT-002": {
-   "stem": "Los encuestados examinan las pruebas de una alerta inusual de la cuenta para decidir si existe un incidente. ¿Qué actividad es esta?",
+   "stem": "Los responsables de respuesta examinan las pruebas de una alerta de actividad inusual de una cuenta para decidir si existe un incidente. ¿Qué actividad es esta?",
    "options": [
     "Recuperación y restauración",
     "Clasificación inicial y análisis",
@@ -1221,14 +1221,14 @@
    "explanation": "El análisis interpreta el evento y establece si es un incidente y hasta dónde llega."
   },
   "SSCP-INCIDENT-003": {
-   "stem": "En el marco del plan de respuesta, se reduce una estación de trabajo comprometida de otros sistemas de producción. ¿Qué actividad es esta?",
+   "stem": "Según el plan de respuesta, se aísla una estación de trabajo comprometida del resto de sistemas de producción. ¿Qué actividad es esta?",
    "options": [
     "Recuperación",
     "Preparación",
     "Contención",
     "Erradicación"
    ],
-   "explanation": "La retención limita los daños y la propagación continuos, al tiempo que apoya una respuesta más amplia."
+   "explanation": "La contención limita los daños y la propagación en curso y facilita el resto de la respuesta. Eliminar la causa es la erradicación, que viene después."
   },
   "SSCP-INCIDENT-004": {
    "stem": "Después de la recuperación, un equipo registra por qué la escalada falló y cambia el procedimiento. ¿Qué actividad es esta?",
@@ -1248,107 +1248,107 @@
     "Recuperación",
     "Preservación"
    ],
-   "explanation": "La erradicación elimina la causa y persistencia malintencionada establecida, en lugar de limitarse a aislar o reconectar el servicio."
+   "explanation": "La erradicación elimina la causa maliciosa establecida y su persistencia, en lugar de limitarse a aislar o reconectar el servicio."
   },
   "SSCP-INCIDENT-006": {
    "stem": "Un sistema limpio y una copia de seguridad verificada están listos, y el propietario autoriza a restaurar la función. ¿Qué actividad sigue?",
    "options": [
-    "Imaging el disco para evidencia",
-    "Devolución del servicio a la producción",
-    "Eliminación del mecanismo de persistencia",
-    "Solución del host de la red"
+    "Crear una imagen del disco como prueba",
+    "Devolver el servicio a producción",
+    "Eliminar el mecanismo de persistencia",
+    "Aislar el host de la red"
    ],
-   "explanation": "La restauración devuelve un servicio de confianza a la operación bajo el plan de recuperación. La limpieza y el aislamiento ya están completos."
+   "explanation": "La restauración devuelve a funcionamiento un servicio de confianza según el plan de recuperación. La limpieza y el aislamiento ya se han completado."
   },
   "SSCP-INCIDENT-007": {
    "stem": "Un servicio recuperado está funcionando, y los equipos de respuesta buscan la recurrencia o comportamiento residual. ¿Qué actividad es esta?",
    "options": [
-    "Segundo paso de erradicación",
+    "Segunda fase de erradicación",
     "Adquisición de pruebas",
-    "Supervisión de la recuperación posterior",
+    "Supervisión posterior a la restauración",
     "Contención adicional"
    ],
-   "explanation": "La vigilancia después de la restauración ayuda a identificar la recuperación incompleta o un compromiso renovado."
+   "explanation": "La supervisión posterior a la restauración ayuda a identificar una recuperación incompleta o un nuevo compromiso."
   },
   "SSCP-INCIDENT-008": {
    "stem": "El líder de respuesta debe proporcionar a los equipos de negocios una actualización fáctica sobre el alcance, impacto y próximos pasos. ¿Qué actividad es esta?",
    "options": [
-    "Declaración pública sobre los medios sociales",
-    "Aviso legal de detención de los custodios",
+    "Declaración pública en redes sociales",
+    "Aviso de conservación legal a los custodios",
     "Informe técnico de la causa raíz",
-    "Reunión informativa sobre el estado por conducto acordado"
+    "Informe de situación a través del canal acordado"
    ],
    "explanation": "La comunicación del estado coordina a los interesados utilizando información verificada y el canal acordado. Un informe de la causa raíz viene más tarde y sirve a un público diferente."
   },
   "SSCP-INCIDENT-009": {
    "stem": "Un analista está a punto de trabajar en la única copia de una imagen de almacenamiento relevante. ¿Qué salvaguardia se necesita primero?",
    "options": [
-    "Hacer un duplicado verificado y analizar que en lugar de eso",
-    "Analizar la imagen directamente y registrar cada acción",
-    "Hash la imagen una vez que el análisis se termine",
-    "Compre la imagen primero para guardar espacio"
+    "Crear un duplicado verificado y analizarlo en su lugar",
+    "Analizar directamente la imagen y registrar cada acción",
+    "Calcular el hash de la imagen al finalizar el análisis",
+    "Comprimir primero la imagen para ahorrar espacio"
    ],
-   "explanation": "Preserve el original y trabajar en copias controladas para que la evidencia fuente siga disponible. Las acciones de registro no deshacer cambios en la única copia."
+   "explanation": "Conserva el original y trabaja con copias controladas para que las pruebas originales sigan disponibles. Registrar las acciones no deshace cambios realizados en la única copia."
   },
   "SSCP-INCIDENT-010": {
-   "stem": "Una unidad de evidencia pasa del coleccionista al forense. ¿Qué registro conserva el desvío?",
+   "stem": "Una unidad de almacenamiento que contiene pruebas pasa de quien las recopiló al examinador forense. ¿Qué registro documenta el traspaso?",
    "options": [
-    "Plazo de caso",
-    "Registro de la cadena de custodia",
+    "Cronología del caso",
+    "Registro de cadena de custodia",
     "Informe de análisis forense",
-    "Lista de pruebas"
+    "Lista de hashes de las pruebas"
    ],
-   "explanation": "Recordar quién transfirió y recibió la evidencia, cuándo y bajo qué condiciones de manejo. Un hash muestra el contenido no es cambiado pero no quién lo sostuvo."
+   "explanation": "Registra quién transfirió y recibió las pruebas, cuándo y en qué condiciones de manejo. Un hash indica que el contenido no ha cambiado, pero no quién lo tuvo en su poder."
   },
   "SSCP-INCIDENT-011": {
    "stem": "Un examen se extendería a dispositivos de propiedad privada fuera de la autorización actual. ¿Qué debe resolverse primero?",
    "options": [
-    "Herramientas que pueden leer los dispositivos privados",
-    "Almacenamiento para las imágenes de dispositivo privado",
+    "Herramientas que puedan leer los dispositivos privados",
+    "Almacenamiento para las imágenes de dispositivos privados",
     "Base jurídica para examinar esos dispositivos",
-    "Hashes de los dispositivos privados antes de la imagen"
+    "Hashes de los dispositivos privados antes de crear las imágenes"
    ],
-   "explanation": "Confirme la autoridad jurídica y organizativa para el alcance adicional en lugar de asumir el permiso de acceso."
+   "explanation": "Confirma la autoridad legal y organizativa para el alcance adicional en lugar de suponer que existe permiso de acceso. Las herramientas y el almacenamiento son irrelevantes hasta que exista dicha autorización."
   },
   "SSCP-INCIDENT-012": {
    "stem": "La conclusión de un examinador se basa en varias herramientas y transformaciones. ¿Qué registro permite a un par evaluar el razonamiento?",
    "options": [
-    "Finalización con la firma del examinador",
+    "Conclusión final con la firma del examinador",
     "Lista de elementos de prueba recibidos",
-    "Registro de custodia para las pruebas",
-    "Notas sobre métodos, versiones de herramientas y hipótesis"
+    "Registro de custodia de las pruebas",
+    "Notas sobre métodos, versiones de herramientas y supuestos"
    ],
-   "explanation": "Métodos de documentos, detalles de herramientas, hipótesis y resultados pertinentes para que el análisis pueda repetirse y evaluarse."
+   "explanation": "Documenta los métodos, detalles de las herramientas, supuestos y resultados pertinentes para que se pueda repetir y evaluar el análisis."
   },
   "SSCP-INCIDENT-013": {
-   "stem": "Un examinador necesita un estado de procesamiento y memoria que se pierde en el power-off. ¿Qué actividad de evidencia encaja?",
+   "stem": "Un examinador necesita el estado de los procesos en ejecución y de la memoria, que se pierde al apagar el equipo. ¿Qué actividad de adquisición de pruebas corresponde?",
    "options": [
     "Recopilación de datos volátiles",
-    "Imagen de disco después de apagado",
+    "Creación de una imagen de disco después del apagado",
     "Exportación de los registros del SIEM",
-    "Haciendo la unidad de encendido"
+    "Cálculo del hash de la unidad apagada"
    ],
-   "explanation": "Capture la evidencia volátil relevante usando un método aprobado antes de desaparecer, mientras se registran los cambios causados por la colección."
+   "explanation": "Captura las pruebas volátiles pertinentes mediante un método aprobado antes de que desaparezcan, registrando los cambios causados por la recopilación."
   },
   "SSCP-INCIDENT-014": {
    "stem": "Un caso necesita una copia controlada de los archivos almacenados y metadatos del sistema de archivos para un estudio posterior. ¿Qué actividad encaja?",
    "options": [
-    "Captura de Pantalla del escritorio",
-    "Imágenes forenses en disco",
+    "Captura de pantalla del escritorio",
+    "Creación de imágenes forenses de disco",
     "Captura de memoria en vivo",
-    "Captura de paquete de red"
+    "Captura de paquetes de red"
    ],
-   "explanation": "Adquirir pruebas persistentes de almacenamiento utilizando procedimientos aprobados que preserven los metadatos del sistema de archivos. La memoria y la captura de paquetes recogen diferentes pruebas."
+   "explanation": "Adquiere las pruebas del almacenamiento persistente mediante procedimientos aprobados que preserven los metadatos del sistema de archivos. Las capturas de memoria y de paquetes recopilan otras pruebas."
   },
   "SSCP-INCIDENT-015": {
-   "stem": "Después de mover una imagen recolectada, un examinador compara su digesto con el digest de adquisición. ¿Cuál es el propósito?",
+   "stem": "Tras trasladar una imagen recopilada, un examinador compara su hash con el hash de adquisición. ¿Cuál es el propósito?",
    "options": [
-    "Para probar quién creó los archivos originales",
-    "A veces, la evidencia para uso judicial",
-    "Para confirmar la copia coincide con lo que se adquirió",
-    "Para cifrar la copia mientras se transfiere"
+    "Demostrar quién creó los archivos originales",
+    "Añadir una marca de tiempo a las pruebas para uso judicial",
+    "Confirmar que la copia coincide con lo adquirido",
+    "Cifrar la copia durante la transferencia"
    ],
-   "explanation": "La comparación comprueba que la evidencia copiada coincide con la imagen grabada; no la encripta ni prueba todos los hechos sobre su fuente."
+   "explanation": "La comparación comprueba que la copia de las pruebas coincide con la imagen registrada. No la cifra ni demuestra todos los hechos sobre su origen."
   },
   "SSCP-INCIDENT-016": {
    "stem": "Los encuestados deben ordenar validados eventos de inicio de sesión, proceso y transferencia para ver cómo se desarrolla el compromiso. ¿Qué producto sirve para esto?",

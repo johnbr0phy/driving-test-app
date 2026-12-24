@@ -1951,157 +1951,157 @@
    "explanation": "El acceso virtual a escritorio presenta una sesión remota de escritorio; todavía se necesitan controles para las transferencias de datos permitidas."
   },
   "SSCP-NETWORK-016": {
-   "stem": "Los usuarios externos llegan a una aplicación web a través de una puerta de entrada que se dirige a su backend, sin unirse a la red. ¿Qué patrón es este?",
+   "stem": "Los usuarios externos acceden a una aplicación web mediante una puerta de enlace que reenvía las solicitudes a su backend, sin incorporarse a la red. ¿Qué patrón es este?",
    "options": [
     "Proxy de reenvío (forward proxy)",
     "VPN de acceso remoto",
     "VPN de sitio a sitio",
     "Proxy inverso"
    ],
-   "explanation": "Un proxy inverso encabeza la aplicación publicada en lugar de otorgar la membresía de red general. Un proxy adelante sirve a los usuarios internos saliendo."
+   "explanation": "Un proxy inverso actúa delante de la aplicación publicada en lugar de conceder acceso general a la red. Un proxy directo atiende a los usuarios internos que acceden a servicios externos."
   },
   "SSCP-NETWORK-017": {
-   "stem": "Un cliente de Wi-Fi no debe aceptar un servidor de autenticación empresarial impersonado durante EAP. ¿Qué cheque se dirige a esto?",
+   "stem": "Un cliente Wi-Fi no debe aceptar un servidor de autenticación empresarial suplantado durante EAP. ¿Qué comprobación aborda esto?",
    "options": [
     "Validar el certificado del servidor RADIUS",
     "Aceptar cualquier certificado que presente la red",
-    "Esconder la red SSID",
-    "Permite filtrar la dirección MAC"
+    "Ocultar el SSID de la red",
+    "Activar el filtrado de direcciones MAC"
    ],
-   "explanation": "La validación correcta de certificado servidor ayuda a evitar confiar en un servicio de autenticación impersonado."
+   "explanation": "Validar correctamente el certificado del servidor ayuda a evitar confiar en un servicio de autenticación suplantado."
   },
   "SSCP-NETWORK-018": {
    "stem": "Una organización debe revocar el acceso Wi-Fi de un empleado sin cambiar un secreto compartido. ¿Qué diseño apoya esto?",
    "options": [
-    "Escondido SSID",
+    "SSID oculto",
     "WPA3-Enterprise con 802.1X",
-    "WPA3-Personal con una contraseña compartida",
-    "Filtro de dirección MAC"
+    "WPA3-Personal con una frase de contraseña compartida",
+    "Filtrado de direcciones MAC"
    ],
-   "explanation": "Las credenciales de empresa individuales permiten el ciclo de vida y la revocación por usuario en lugar de depender de una contraseña compartida."
+   "explanation": "Las credenciales empresariales individuales permiten gestionar el ciclo de vida y revocar el acceso de cada usuario, sin depender de una frase de contraseña compartida."
   },
   "SSCP-NETWORK-019": {
-   "stem": "Los huéspedes de Wi-Fi públicos no deben llegar directamente a los dispositivos del otro. ¿Qué comportamiento debe configurarse?",
+   "stem": "Los invitados de una red Wi-Fi pública no deben acceder directamente a los dispositivos de los demás. ¿Qué comportamiento debe configurarse?",
    "options": [
-    "Encriptación personal WPA3",
-    "Dirección de banda entre radios",
-    "Aislamiento del cliente (peer-to-peer)",
-    "Red oculta SSID"
+    "Cifrado WPA3-Personal",
+    "Selección de banda entre radios",
+    "Aislamiento de clientes (peer-to-peer)",
+    "SSID de red oculto"
    ],
-   "explanation": "El aislamiento del cliente limita la capacidad directa de cliente a invitado cuando está compatible y configurado correctamente. El cifrado protege el enlace de aire, no la posibilidad de llegar al dispositivo."
+   "explanation": "El aislamiento de clientes limita el acceso directo entre invitados cuando es compatible y está configurado correctamente. El cifrado protege el enlace inalámbrico, no la posibilidad de acceder directamente a otros dispositivos."
   },
   "SSCP-NETWORK-020": {
-   "stem": "Un punto de acceso no consigue correcciones de seguridad y no puede cumplir con la protección inalámbrica necesaria. ¿Qué respuesta encaja?",
+   "stem": "Un punto de acceso no recibe correcciones de seguridad y no puede cumplir los requisitos de protección inalámbrica. ¿Qué respuesta corresponde?",
    "options": [
-    "Permite WPA3 a través de la configuración",
+    "Activar WPA3 mediante la configuración",
     "Ocultar el nombre de la red",
-    "Baja la energía de transmisión de radio",
-    "Reemplazarlo con hardware compatible"
+    "Reducir la potencia de transmisión de radio",
+    "Sustituirlo por hardware con soporte"
    ],
-   "explanation": "Reemplazar o retirar equipo no compatible con el plan aprobado en lugar de asumir la configuración puede añadir capacidades no disponibles."
+   "explanation": "Sustituye o retira el equipo sin soporte según el plan aprobado, en lugar de suponer que la configuración puede añadir funciones no disponibles."
   },
   "SSCP-NETWORK-021": {
-   "stem": "Miles de anfitriones inundan un sitio web público para que los clientes legítimos no reciban respuesta. ¿Cuál es la amenaza?",
+   "stem": "Miles de hosts inundan un sitio web público y los clientes legítimos no reciben respuesta. ¿Qué amenaza es esta?",
    "options": [
-    "Negación de servicio distribuida",
+    "Denegación de servicio distribuida",
     "Envenenamiento de la caché DNS",
-    "Intercepción en curso del tráfico",
-    "ARP se deslizamiento"
+    "Interceptación de tráfico en ruta",
+    "Suplantación ARP"
    ],
-   "explanation": "Distribuida negación de la disponibilidad de los objetivos de servicio mediante el agotamiento de los recursos o el tráfico de múltiples fuentes."
+   "explanation": "La denegación de servicio distribuida afecta a la disponibilidad mediante tráfico o agotamiento de recursos procedente de múltiples fuentes."
   },
   "SSCP-NETWORK-022": {
-   "stem": "En el hotel Wi-Fi, un atacante transmite el tráfico de un huésped a través de su portátil y lo altera. ¿Cuál amenaza es esta?",
+   "stem": "En una red Wi-Fi de un hotel, un atacante retransmite el tráfico de un invitado a través de su portátil y lo modifica. ¿Qué amenaza es esta?",
    "options": [
     "Escaneo de puertos",
-    "Ataque en marcha (hombre en medio)",
-    "Negación de servicio distribuida",
-    "Reproducción del tráfico capturado"
+    "Ataque en ruta (man-in-the-middle)",
+    "Denegación de servicio distribuida",
+    "Repetición de tráfico capturado"
    ],
-   "explanation": "Un adversario en el camino puede interceptar tráfico; los canales protegidos autenticados ayudan a abordar esta amenaza."
+   "explanation": "Un adversario en la ruta puede interceptar el tráfico; los canales protegidos y autenticados ayudan a abordar esta amenaza."
   },
   "SSCP-NETWORK-023": {
-   "stem": "Un resolver almacena un resultado falsificado de nombre a dirección y envía usuarios al host equivocado. ¿Cuál amenaza es esta?",
+   "stem": "Un solucionador DNS almacena una correspondencia falsificada entre un nombre y una dirección y envía a los usuarios al host equivocado. ¿Qué amenaza es esta?",
    "options": [
-    "Tiposas de dominio",
-    "Amplificación de DNS",
+    "Typosquatting de dominios",
+    "Amplificación DNS",
     "Envenenamiento de la caché DNS",
-    "ARP se deslizamiento"
+    "Suplantación ARP"
    ],
-   "explanation": "El envenenamiento de caché DNS introduce datos de resolución falsa en el caché de un resolver. El titulado depende de los usuarios que malinterpreten un nombre en su lugar."
+   "explanation": "El envenenamiento de la caché DNS introduce datos de resolución falsos en la caché del solucionador. El typosquatting depende, en cambio, de que los usuarios escriban mal un nombre."
   },
   "SSCP-NETWORK-024": {
-   "stem": "Un visitante conecta un portátil personal en un gato de pared y consigue una dirección interna destinada a dispositivos gestionados. ¿Cuál amenaza es esta?",
+   "stem": "Un visitante conecta su portátil personal a una toma de pared y obtiene una dirección interna destinada a dispositivos administrados. ¿Qué amenaza es esta?",
    "options": [
-    "Punto de acceso gemelo maligno",
-    "VLAN atravesando un puerto de troncos",
-    "MAC inundación del interruptor",
-    "Punto final de carga en un puerto cableado"
+    "Punto de acceso gemelo malicioso",
+    "Salto de VLAN a través de un puerto troncal",
+    "Saturación de la tabla MAC del switch",
+    "Dispositivo final no autorizado en un puerto cableado"
    ],
-   "explanation": "El problema es el accesorio no autorizado de la red, que los controles de admisión y puertos pueden ayudar a abordar."
+   "explanation": "El problema es la conexión no autorizada a la red, que los controles de admisión y de puertos pueden ayudar a evitar."
   },
   "SSCP-NETWORK-025": {
    "stem": "Un ataque volumétrico satura el circuito de internet antes de que el equipo local vea el tráfico. ¿Qué medida ayuda?",
    "options": [
-    "Expropiación de aguas arriba por el ISP",
-    "Más grande en el edificio cortafuegos",
-    "Tasa de limitación en el servidor web",
-    "Puertos más rápidos en el interruptor local"
+    "Depuración del tráfico aguas arriba por parte del ISP",
+    "Firewall local de mayor capacidad",
+    "Limitación de tráfico en el servidor web",
+    "Puertos más rápidos en el switch local"
    ],
-   "explanation": "El filtrado de corriente puede reducir el tráfico de ataque antes de consumir el enlace restringido. Cualquier cosa en el local se sienta detrás del circuito saturado."
+   "explanation": "El filtrado aguas arriba puede reducir el tráfico del ataque antes de que consuma la capacidad del enlace limitado. Todos los equipos locales están detrás del circuito saturado."
   },
   "SSCP-NETWORK-026": {
-   "stem": "Un cliente en una red no confiada debe detectar la impersonación de pares y el manipulado de mensajes. ¿Qué control protege el intercambio?",
+   "stem": "Un cliente de una red no confiable debe detectar la suplantación de la contraparte y la manipulación de mensajes. ¿Qué control protege el intercambio?",
    "options": [
     "SSID inalámbrico oculto",
-    "Canal TLS autenticado mutuo",
-    "VLAN privado en el lado cliente",
-    "Hachís sin llave de cada mensaje"
+    "Canal TLS con autenticación mutua",
+    "VLAN privada en el lado del cliente",
+    "Hash sin clave de cada mensaje"
    ],
-   "explanation": "Un canal protegido autenticado proporciona validación e integridad de pares cuando está configurado correctamente. Un atacante puede volver a computar un hash no deseado."
+   "explanation": "Un canal protegido y autenticado proporciona validación de la contraparte e integridad cuando está configurado correctamente. Un atacante puede volver a calcular un hash sin clave."
   },
   "SSCP-NETWORK-027": {
-   "stem": "Un resolución validador debe detectar datos firmados por DNS falsificados a través de una cadena de confianza. ¿Qué mecanismo proporciona esto?",
+   "stem": "Un solucionador con validación debe detectar datos DNS firmados falsificados mediante una cadena de confianza. ¿Qué mecanismo lo permite?",
    "options": [
-    "DNS de caballo de división",
-    "Tasa de respuesta del DNS",
+    "DNS de horizonte dividido (split-horizon)",
+    "Limitación de la tasa de respuestas DNS",
     "DNSSEC",
     "DNS sobre HTTPS"
    ],
-   "explanation": "DNSSEC valida los datos firmados DNS usando relaciones de confianza; no cifra las consultas DNS ordinarias. DNS sobre las consultas de cifrado HTTPS, pero no valida los datos."
+   "explanation": "DNSSEC valida datos DNS firmados mediante relaciones de confianza, pero no cifra las consultas DNS ordinarias. DNS sobre HTTPS cifra las consultas, pero no valida los datos."
   },
   "SSCP-NETWORK-028": {
-   "stem": "Sólo los dispositivos aprobados deben obtener acceso normal a través de puertos de red de empresas. ¿Qué mecanismo impone esa condición de unión?",
+   "stem": "Solo los dispositivos aprobados deben obtener acceso normal a través de los puertos de la red empresarial. ¿Qué mecanismo hace cumplir esa condición de admisión?",
    "options": [
     "Control de tormentas en puertos de acceso",
     "DHCP snooping",
     "Root guard de spanning tree",
-    "autentificación portuaria 802.1X"
+    "Autenticación 802.1X basada en puertos"
    ],
-   "explanation": "La admisión portuaria puede evaluar la política de identidad y dispositivo antes de conceder acceso. Las otras características protegen la operación del interruptor, no la admisión."
+   "explanation": "La admisión basada en puertos puede evaluar las políticas de identidad y de dispositivos antes de conceder acceso. Las demás funciones protegen el funcionamiento del switch, no la admisión."
   },
   "SSCP-NETWORK-029": {
-   "stem": "Un sensor de edificio informa a una aplicación de gestión pero puede contactar con cada subred interno. ¿Qué cambio encaja?",
+   "stem": "Un sensor de un edificio envía información a una aplicación de gestión, pero puede contactar con todas las subredes internas. ¿Qué cambio corresponde?",
    "options": [
-    "Dispararlo para llegar a ese servicio",
-    "Cambiar su contraseña de administración predeterminada",
-    "Actualizarlo al último firmware",
-    "Muévete a la Wi-Fi de invitados"
+    "Utilizar un firewall para que solo acceda a ese servicio",
+    "Cambiar su contraseña de administrador predeterminada",
+    "Actualizarlo al firmware más reciente",
+    "Trasladarlo a la red Wi-Fi de invitados"
    ],
    "explanation": "Limita las rutas de red a las comunicaciones necesarias y gestiona las excepciones de forma explícita. Las demás medidas dejan accesibles todas las subredes."
   },
   "SSCP-NETWORK-030": {
    "stem": "Un administrador recibe una imagen de firmware en un mensaje no verificado. ¿Qué debe establecerse antes de instalarla?",
    "options": [
-    "Que la configuración actual está respaldada",
-    "Que la firma del vendedor o los partidos de hah",
-    "Que un escáner antivirus no encuentra nada",
-    "Que una ventana de mantenimiento está reservada"
+    "Que la configuración actual tiene una copia de seguridad",
+    "Que la firma o el hash del proveedor coinciden",
+    "Que un análisis antivirus no detecta nada",
+    "Que se ha reservado una ventana de mantenimiento"
    ],
-   "explanation": "Verifique la fuente autorizada e integridad a través del proceso de validación compatible del proveedor. Un análisis antivirus limpio no prueba que la imagen es genuina."
+   "explanation": "Verifica la fuente autorizada y la integridad mediante el proceso de validación admitido por el proveedor. Un análisis antivirus limpio no demuestra que la imagen sea auténtica."
   },
   "SSCP-NETWORK-031": {
-   "stem": "Un nuevo dispositivo todavía utiliza el inicio de sesión del fabricante ampliamente conocido. ¿Qué acción de provisión aborda esto?",
+   "stem": "Un dispositivo nuevo sigue utilizando las credenciales iniciales del fabricante ampliamente conocidas. ¿Qué acción de aprovisionamiento aborda esto?",
    "options": [
     "Aplicar el último firmware primero",
     "Añadir el dispositivo al inventario de activos",
@@ -2113,112 +2113,112 @@
   "SSCP-NETWORK-032": {
    "stem": "El mantenimiento de seguridad para un sensor implementado termina el próximo año. ¿Qué actividad del ciclo de vida debe comenzar?",
    "options": [
-    "Mantenlo funcionando sin cambios",
+    "Mantenerlo funcionando sin cambios",
     "Comprar unidades de repuesto del mismo modelo",
-    "Retírelo de la vigilancia",
-    "Planifique sus controles de sustitución y de transición"
+    "Retirarlo de la supervisión",
+    "Planificar su sustitución y los controles provisionales"
    ],
-   "explanation": "Planifique un reemplazo o retiro aprobado y gestione la exposición durante la transición."
+   "explanation": "Planifica una sustitución con soporte o una retirada aprobada y gestiona la exposición durante la transición."
   },
   "SSCP-NETWORK-033": {
-   "stem": "Nadie puede explicar o poseer una excepción activa de cortafuegos. ¿Qué información de gobernanza falta?",
+   "stem": "Nadie puede explicar una excepción activa del firewall ni hacerse responsable de ella. ¿Qué información de gobernanza falta?",
    "options": [
-    "Nombre del propietario y justificación comercial",
-    "Reglas de la cuenta de éxito",
-    "La posición de la regla en la política",
-    "Tiempos de creación de la regla"
+    "Responsable designado y justificación empresarial",
+    "Número de coincidencias de la regla",
+    "Posición de la regla en la política",
+    "Marca de tiempo de creación de la regla"
    ],
-   "explanation": "Se necesita un propietario responsable y un propósito justificado para examinar si la excepción sigue siendo apropiada. Los detalles técnicos no explican por qué existe."
+   "explanation": "Se necesita un responsable y un propósito justificado para evaluar si la excepción sigue siendo apropiada. Los detalles técnicos no explican por qué existe."
   },
   "SSCP-NETWORK-034": {
-   "stem": "En una política de primera, una norma de negar nunca se dispara porque una anterior amplia permite primero los partidos. ¿Qué debe ser examinado?",
+   "stem": "En una política de primera coincidencia, una regla de denegación nunca se aplica porque una autorización amplia anterior coincide primero. ¿Qué debe examinarse?",
    "options": [
-    "Nombres de grupo de objetos de la regla",
-    "Secuencia de las normas en la política",
-    "Niego la puesta en marcha de la administración",
-    "Negación por defecto al final"
+    "Nombres de los grupos de objetos de la regla",
+    "Secuencia de reglas en la política",
+    "Configuración de registro de la regla de denegación",
+    "Denegación predeterminada al final"
    ],
-   "explanation": "El orden de reglas determina qué medida de juego se aplica en una política de primera."
+   "explanation": "El orden de las reglas determina qué acción coincidente se aplica en una política de primera coincidencia."
   },
   "SSCP-NETWORK-035": {
-   "stem": "Un cambio aprobado de firewall necesita evidencia de que la aplicación funciona y caminos prohibidos permanecen bloqueados. ¿Qué actividad la suministra?",
+   "stem": "Un cambio aprobado de firewall necesita pruebas de que la aplicación funciona y de que las rutas prohibidas siguen bloqueadas. ¿Qué actividad las proporciona?",
    "options": [
-    "Revisión más estricta del texto de la regla",
-    "Comparando la regla cuenta antes y después",
-    "Pruebas permitidas y denegadas corrientes",
-    "Control de sintaxis de configuración"
+    "Revisión por pares del texto de la regla",
+    "Comparación del número de reglas antes y después",
+    "Pruebas de flujos permitidos y denegados",
+    "Comprobación de la sintaxis de configuración"
    ],
-   "explanation": "El representante de prueba permitió y negó flujos en lugar de depender sólo de una configuración sintacticamente válida."
+   "explanation": "Prueba flujos representativos permitidos y denegados, en lugar de confiar solo en una configuración sintácticamente válida."
   },
   "SSCP-NETWORK-036": {
-   "stem": "Una conexión con los socios sólo fue autorizada hasta que un proyecto terminó ayer, sin ninguna extensión. ¿Qué acción sigue?",
+   "stem": "Una conexión con un socio estaba autorizada solo hasta que finalizara un proyecto que terminó ayer, sin prórroga. ¿Qué acción corresponde?",
    "options": [
-    "Déjalo hasta la auditoría anual",
-    "Lograr su tráfico durante otro mes",
-    "Pida al socio que deje de utilizarlo",
-    "Quitar o desactivar la regla de los socios"
+    "Mantenerla hasta la auditoría anual",
+    "Registrar su tráfico durante otro mes",
+    "Pedir al socio que deje de utilizarla",
+    "Eliminar o desactivar la regla del socio"
    ],
    "explanation": "Eliminar o desactivar la excepción caducada a través del proceso autorizado para que el acceso temporal no se vuelva permanente."
   },
   "SSCP-NETWORK-037": {
    "stem": "Un router se administra en una sesión remota sin protección. ¿Qué mejora protege el intercambio del administrador?",
    "options": [
-    "Use SSH desde un subnet de administración restringido",
-    "Cambiar la contraseña del router",
-    "Añadir una bandera legal a la entrada",
-    "Mueva Telnet a un puerto no estándar"
+    "Usar SSH desde una subred de administración restringida",
+    "Cambiar la contraseña de acceso al modo enable del router",
+    "Añadir un aviso legal al inicio de sesión",
+    "Mover Telnet a un puerto no estándar"
    ],
-   "explanation": "Utilice la administración cifrada autenticada, como SSH configurada correctamente, y restringe su capacidad de acceso. Telnet en cualquier puerto todavía envía tráfico en texto claro."
+   "explanation": "Utiliza administración cifrada y autenticada, como SSH correctamente configurado, y restringe su accesibilidad. Telnet envía tráfico en texto claro independientemente del puerto."
   },
   "SSCP-NETWORK-038": {
-   "stem": "Los eventos de dispositivos no pueden ser correlacionados porque sus horarios difieren ampliamente. ¿Qué control aborda esto?",
+   "stem": "No se pueden correlacionar los eventos de los dispositivos porque sus marcas de tiempo difieren mucho. ¿Qué control aborda esto?",
    "options": [
-    "Buffers de tronco local más grande",
-    "Sincronización del tiempo NTP",
-    "El reenvío de Syslog",
+    "Búferes de registros locales más grandes",
+    "Sincronización horaria mediante NTP",
+    "Reenvío de syslog",
     "Sondeo SNMP"
    ],
-   "explanation": "Mantenga la sincronización del tiempo y registrar la información de la zona horaria para la correlación útil. Los registros de avance no fijan los relojes incorrectos."
+   "explanation": "Mantén la sincronización horaria y registra la información de zona horaria para que la correlación sea útil. Reenviar registros no corrige los relojes incorrectos."
   },
   "SSCP-NETWORK-039": {
-   "stem": "Un dispositivo fallido puede llevar su historial de eventos almacenado localmente con él. ¿Qué diseño de registro reduce este riesgo?",
+   "stem": "Un dispositivo averiado puede perder también su historial de eventos almacenado localmente. ¿Qué diseño de registro reduce este riesgo?",
    "options": [
-    "Escriba los registros a una unidad USB en el dispositivo",
-    "Activar la desconexión en el dispositivo",
-    "Eventos previos a un síslo central o SIEM",
-    "Aumentar el búfer de registro local"
+    "Escribir los registros en una unidad USB del dispositivo",
+    "Activar el registro de depuración del dispositivo",
+    "Reenviar eventos a un servicio central de syslog o SIEM",
+    "Aumentar el búfer de registros local"
    ],
-   "explanation": "Avance eventos relevantes a un servicio de recogida central protegido. Cualquier cosa que se mantenga en o en el dispositivo se puede perder con él."
+   "explanation": "Reenvía los eventos pertinentes a un servicio central de recopilación protegido. Todo lo que se conserve en el dispositivo puede perderse junto con él."
   },
   "SSCP-NETWORK-040": {
    "stem": "Un dispositivo de reemplazo debe ser reconstruido después de la falla del hardware. ¿Qué artefacto ayuda a restaurar su política?",
    "options": [
     "Configuración original de fábrica del dispositivo",
-    "Guía de endurecimiento del vendedor",
-    "Última exportación de síslogo",
-    "Respaldo de la configuración conocida-buena"
+    "Guía de fortalecimiento del proveedor",
+    "Última exportación de syslog",
+    "Copia de seguridad de la configuración válida conocida"
    ],
    "explanation": "Una copia de seguridad protegida de la configuración aprobada admite reconstrucción y validación controladas."
   },
   "SSCP-SYSTEMS-001": {
-   "stem": "Una estación de trabajo debe ejecutar sólo software permitido por una política de aplicación. ¿Qué control de punta hace cumplir esto?",
+   "stem": "Una estación de trabajo solo debe ejecutar el software permitido por una política de aplicaciones. ¿Qué control del dispositivo final lo hace cumplir?",
    "options": [
-    "Solicitud de autorización",
-    "Análisis de firmas antivirus",
-    "Detección y respuesta de puntos finales",
+    "Lista de aplicaciones permitidas",
+    "Análisis de firmas de antivirus",
+    "Detección y respuesta en dispositivos finales",
     "Firewall basado en host"
    ],
-   "explanation": "Permitlisting restringe la ejecución al conjunto permitido. El antivirus bloquea archivos malos conocidos pero permite que el software desconocido funcione."
+   "explanation": "La lista de aplicaciones permitidas restringe la ejecución al conjunto autorizado. El antivirus bloquea archivos maliciosos conocidos, pero permite ejecutar software desconocido."
   },
   "SSCP-SYSTEMS-002": {
-   "stem": "Un equipo necesita visibilidad en cadenas de procesos sospechosas y actividad de acogida para investigar compromisos. ¿Qué capacidad se ajusta?",
+   "stem": "Un equipo necesita visibilidad de las cadenas de procesos sospechosas y de la actividad del host para investigar un compromiso. ¿Qué capacidad corresponde?",
    "options": [
     "Firewall basado en host",
-    "Detección y respuesta de puntos finales",
-    "Política de aplicación que permita la inclusión",
+    "Detección y respuesta en dispositivos finales (EDR)",
+    "Política de lista de aplicaciones permitidas",
     "Cifrado de disco completo"
    ],
-   "explanation": "EDR registra el proceso y la actividad de endpoint para la detección e investigación."
+   "explanation": "EDR registra la actividad de los procesos y dispositivos finales para la detección y la investigación."
   },
   "SSCP-SYSTEMS-003": {
    "stem": "Una organización quiere limitar la divulgación de un portátil robado y apagado. ¿Qué protección de endpoint aborda esto?",
@@ -2228,20 +2228,20 @@
     "Cifrado de disco completo",
     "Autorizaciones de acceso a nivel de archivos"
    ],
-   "explanation": "El cifrado completo protege los datos almacenados bajo la condición de clave y dispositivo declarada. Los permisos de archivo pueden ser pasados por alto leyendo la unidad en otra máquina."
+   "explanation": "El cifrado de disco completo protege los datos almacenados bajo las condiciones de claves y dispositivo indicadas. Los permisos de archivos pueden eludirse leyendo la unidad en otro equipo."
   },
   "SSCP-SYSTEMS-004": {
-   "stem": "Un portátil debe rechazar conexiones incompetentes no solicitadas incluso fuera de la red corporativa. ¿Qué control local hace esto?",
+   "stem": "Un portátil debe rechazar conexiones entrantes no solicitadas incluso fuera de la red corporativa. ¿Qué control local lo hace?",
    "options": [
     "Cifrado de disco completo",
-    "Solicitud de autorización",
-    "Cliente VPN a pedido",
+    "Lista de aplicaciones permitidas",
+    "Cliente VPN bajo demanda",
     "Firewall basado en host"
    ],
-   "explanation": "Un firewall host aplica la política de red en el punto final, incluso lejos del perímetro de la empresa."
+   "explanation": "Un firewall de host aplica la política de red en el dispositivo final, incluso fuera del perímetro de la empresa."
   },
   "SSCP-SYSTEMS-005": {
-   "stem": "Una utilidad de documento aparente secretamente realiza acciones no autorizadas una vez instaladas. ¿Qué tipo de malware es este?",
+   "stem": "Una utilidad aparentemente destinada a documentos realiza en secreto acciones no autorizadas una vez instalada. ¿Qué tipo de malware es este?",
    "options": [
     "Troyano",
     "Gusano",
@@ -2261,17 +2261,17 @@
    "explanation": "Un gusano auto-propaga entre sistemas. Un virus necesita un archivo host para propagarse."
   },
   "SSCP-SYSTEMS-007": {
-   "stem": "Un programa hace que los archivos de negocios inaccesibles y exige el pago de la recuperación. ¿Qué tipo de malware es este?",
+   "stem": "Un programa hace inaccesibles archivos de la empresa y exige un pago para recuperarlos. ¿Qué tipo de malware es este?",
    "options": [
     "Rootkit",
     "Wiper",
     "Ransomware",
     "Spyware"
    ],
-   "explanation": "Ransomware utiliza encriptación u otra negación de acceso para la extorsión; el pago no garantiza la recuperación. Un limpiaparabrisas destruye datos sin ofrecer recuperación."
+   "explanation": "El ransomware utiliza cifrado u otra denegación de acceso con fines de extorsión; pagar no garantiza la recuperación. Un wiper destruye datos sin ofrecer recuperación."
   },
   "SSCP-SYSTEMS-008": {
-   "stem": "Un programa no autorizado registra silenciosamente la navegación y la actividad de una parte externa. ¿Qué tipo de malware es este?",
+   "stem": "Un programa no autorizado registra en secreto la navegación y la actividad para una entidad externa. ¿Qué tipo de malware es este?",
    "options": [
     "Adware",
     "Rootkit",
@@ -2283,49 +2283,49 @@
   "SSCP-SYSTEMS-009": {
    "stem": "Un email convincente pide urgentemente cambiar la cuenta de pago de un proveedor. ¿Qué valida la solicitud primero?",
    "options": [
-    "Llame al proveedor en un número de registros existentes",
-    "Respuesta al correo electrónico para confirmar el cambio",
-    "Llame el número en la firma del correo electrónico",
-    "Compruebe que el dominio del remitente se ve bien"
+    "Llamar al proveedor mediante un número de los registros existentes",
+    "Responder al correo para confirmar el cambio",
+    "Llamar al número de la firma del correo",
+    "Comprobar que el dominio del remitente parece correcto"
    ],
-   "explanation": "Utilice un método de contacto independiente establecido anteriormente en lugar de los detalles de contacto suministrados en la solicitud no verificada. Un dominio parecido puede pasar un cheque rápido."
+   "explanation": "Utiliza un método de contacto independiente establecido previamente, no los datos de contacto proporcionados en la solicitud sin verificar. Un dominio de imitación puede superar una comprobación rápida."
   },
   "SSCP-SYSTEMS-010": {
-   "stem": "Un empleado recibe un mensaje de phishing sospechoso, no ha interactuado con él, y debe reportarlo. ¿Qué deben hacer?",
+   "stem": "Un empleado recibe un mensaje sospechoso de phishing, no ha interactuado con él y debe notificarlo. ¿Qué debe hacer?",
    "options": [
-    "Súbanlo y no digan a nadie",
-    "Presentarlo usando el botón de informe designado o buzón de correo",
-    "Adelante el mensaje de phishing a los colegas como advertencia",
-    "Respuesta al mensaje de phishing preguntando quién lo envió"
+    "Eliminarlo y no decir nada a nadie",
+    "Enviarlo mediante el botón o buzón de notificación designado",
+    "Reenviar el mensaje de phishing a los compañeros como advertencia",
+    "Responder al mensaje de phishing preguntando quién lo envió"
    ],
-   "explanation": "Informe a través del canal designado para que el equipo de seguridad pueda evaluar y responder. La avance difunde el mensaje, y eliminando deja a otros expuestos."
+   "explanation": "Notifica mediante el canal designado para que el equipo de seguridad pueda evaluar y responder. Reenviar propaga el mensaje y eliminarlo deja expuestos a otros."
   },
   "SSCP-SYSTEMS-011": {
-   "stem": "Un usuario escribió una contraseña de cuenta en una página fraudulenta confirmada. ¿Qué acción credencial detiene más uso indebido?",
+   "stem": "Un usuario introdujo la contraseña de una cuenta en una página fraudulenta confirmada. ¿Qué acción sobre las credenciales impide que sigan utilizándose indebidamente?",
    "options": [
-    "Escríbase el portátil y mantenga la contraseña",
-    "Eliminar el correo electrónico de lure y mantener la contraseña",
-    "Reiniciar la contraseña y revocar las sesiones activas",
-    "Bloquear la página fraudulenta y mantener la contraseña"
+    "Analizar el portátil y conservar la contraseña",
+    "Eliminar el correo señuelo y conservar la contraseña",
+    "Restablecer la contraseña y revocar las sesiones activas",
+    "Bloquear la página fraudulenta y conservar la contraseña"
    ],
-   "explanation": "Revoque o reemplace las sesiones activas de credencial expuestas y diríjase a través del proceso de respuesta. Bloquear la página no detiene a un atacante que ya tiene la contraseña."
+   "explanation": "Revoca o sustituye la credencial expuesta y gestiona las sesiones activas mediante el proceso de respuesta. Bloquear la página no detiene a un atacante que ya tiene la contraseña."
   },
   "SSCP-SYSTEMS-012": {
-   "stem": "Los encuestados que investigan una impersonación dirigida necesitan sus encabezados y contenidos originales. ¿Qué acción de manejo ayuda?",
+   "stem": "Los responsables de respuesta que investigan una suplantación dirigida necesitan las cabeceras y el contenido originales del mensaje. ¿Qué acción ayuda?",
    "options": [
-    "Envía a los socorristas una captura de pantalla de ella",
-    "Suprímalo para que nadie más lo haga",
-    "Pruebe su texto en un nuevo correo electrónico para ellos",
-    "Exportar el archivo original del mensaje intacto"
+    "Enviarles una captura de pantalla",
+    "Eliminar el mensaje para que nadie más haga clic",
+    "Pegar su texto en un nuevo correo para ellos",
+    "Exportar intacto el archivo del mensaje original"
    ],
-   "explanation": "Preserve la evidencia del mensaje usando el proceso aprobado. Una captura de pantalla o un texto pegado pierde la necesidad de los respuestares."
+   "explanation": "Conserva las pruebas del mensaje mediante el proceso aprobado. Una captura de pantalla o un texto pegado pierde las cabeceras que necesitan los responsables de respuesta."
   },
   "SSCP-SYSTEMS-013": {
    "stem": "Una organización debe hacer cumplir la configuración, el inventario y el cumplimiento de los teléfonos inscritos. ¿Qué capacidad cabe?",
    "options": [
     "Gestión de dispositivos móviles (MDM)",
     "Gestión de aplicaciones móviles (MAM)",
-    "Servicio de limpieza remota",
+    "Servicio de borrado remoto",
     "Control de acceso a la red"
    ],
    "explanation": "La gestión de dispositivos móviles rige la configuración y el cumplimiento a nivel de dispositivo. MAM administra sólo las aplicaciones de negocio y sus datos."
@@ -2336,29 +2336,29 @@
     "Perfil de VPN móvil",
     "Gestión de aplicaciones móviles (MAM)",
     "Gestión de dispositivos móviles (MDM)",
-    "Toallaje remoto de dispositivo completo"
+    "Borrado remoto del dispositivo completo"
    ],
    "explanation": "La gestión de aplicaciones móviles aplica políticas a nivel de aplicaciones y datos de negocios sin gestionar todo el dispositivo."
   },
   "SSCP-SYSTEMS-015": {
-   "stem": "Un programa de dispositivos de tu propiedad debe mantener documentos de trabajo aparte de fotos y mensajes personales. ¿Qué principio se aplica?",
+   "stem": "Un programa de dispositivos personales (BYOD) debe mantener separados los documentos de trabajo de las fotos y mensajes personales. ¿Qué principio se aplica?",
    "options": [
-    "Política de limpieza completa de dispositivos",
+    "Política de borrado completo del dispositivo",
     "Perfil de VPN móvil",
     "Aislamiento de los datos de trabajo en contenedores",
-    "Cifrado de dispositivos completos"
+    "Cifrado completo del dispositivo"
    ],
    "explanation": "Un contenedor gestionado separa el trabajo y los datos personales con una política clara. El cifrado de dispositivos completos protege ambos juntos pero no los separa."
   },
   "SSCP-SYSTEMS-016": {
    "stem": "Se pierde un teléfono gestionado con datos de trabajo sensibles, y la política permite eliminar esos datos de forma remota. ¿Qué capacidad se necesita?",
    "options": [
-    "Seguimiento de la ubicación remota",
-    "Cerradura remota con un nuevo PIN",
-    "Cargar bloque SIM",
-    "Mando de limpieza remoto"
+    "Seguimiento remoto de ubicación",
+    "Bloqueo remoto con un PIN nuevo",
+    "Bloqueo de la SIM por el operador",
+    "Comando de borrado remoto"
    ],
-   "explanation": "Una borrada remota autorizada elimina los datos designados cuando el dispositivo es accesible; no es una garantía de que se haya borrado un dispositivo sin conexión. La bloqueo o el seguimiento deja los datos en el teléfono."
+   "explanation": "Un borrado remoto autorizado elimina los datos designados cuando el dispositivo es accesible; no garantiza que se haya borrado un dispositivo sin conexión. Bloquearlo o rastrearlo deja los datos en el teléfono."
   },
   "SSCP-SYSTEMS-017": {
    "stem": "Un proveedor suministra VMs y almacenamiento; el cliente administra el sistema operativo invitado y las aplicaciones. ¿Qué modelo de servicio es este?",
@@ -2368,13 +2368,13 @@
     "Software como servicio",
     "Función como servicio"
    ],
-   "explanation": "IaaS suministra infraestructura al dejar los sistemas operativos y aplicaciones de huéspedes bajo gestión del cliente."
+   "explanation": "IaaS proporciona infraestructura y deja la administración de los sistemas operativos invitados y las aplicaciones a cargo del cliente."
   },
   "SSCP-SYSTEMS-018": {
-   "stem": "Un proveedor administra el sistema operativo y el tiempo de ejecución; el cliente despliega su propia aplicación. ¿Qué modelo de servicio es este?",
+   "stem": "Un proveedor administra el sistema operativo y el entorno de ejecución; el cliente despliega su propia aplicación. ¿Qué modelo de servicio es este?",
    "options": [
-    "Alojamiento en locales",
-    "Plataforma como Servicio",
+    "Alojamiento en instalaciones propias",
+    "Plataforma como servicio",
     "Infraestructura como servicio",
     "Software como servicio"
    ],
@@ -2391,14 +2391,14 @@
    "explanation": "SaaS proporciona la aplicación en sí, con configuración limitada de clientes en lugar de la gestión de la pila subyacente."
   },
   "SSCP-SYSTEMS-020": {
-   "stem": "Una organización ejecuta sus propios servidores, sistemas operativos y aplicación en su propia instalación. ¿Qué arreglo es este?",
+   "stem": "Una organización ejecuta sus propios servidores, sistemas operativos y aplicaciones en sus propias instalaciones. ¿Qué modalidad es esta?",
    "options": [
-    "IaaaS de nube privada de un proveedor",
-    "Colocación en el centro de datos de un proveedor",
+    "IaaS de nube privada ofrecida por un proveedor",
+    "Colocation en el centro de datos de un proveedor",
     "Software como servicio",
-    "Alojamiento en locales"
+    "Alojamiento en instalaciones propias"
    ],
-   "explanation": "Esto es un alojamiento en locales gestionado por el cliente. Colocation coloca servidores de propiedad en las instalaciones de otra persona."
+   "explanation": "Se trata de alojamiento en instalaciones propias, administrado por el cliente. El colocation sitúa servidores propios en las instalaciones de otra entidad."
   },
   "SSCP-SYSTEMS-021": {
    "stem": "Se proporciona una nube para el uso exclusivo de una organización con varias unidades de negocio. ¿Qué modelo cabe?",
@@ -2408,23 +2408,23 @@
     "Nube híbrida",
     "Nube pública"
    ],
-   "explanation": "Una nube privada es para uso exclusivo de la organización y puede ser operada en o fuera de locales."
+   "explanation": "Una nube privada es de uso exclusivo de la organización y puede operar dentro o fuera de sus instalaciones."
   },
   "SSCP-SYSTEMS-022": {
-   "stem": "Un proveedor ofrece servicios de nube para los que alguien puede registrarse y utilizar.¿Qué modelo de implementación se ajusta?",
+   "stem": "Un proveedor ofrece servicios en la nube para los que cualquier persona puede registrarse y utilizarlos. ¿Qué modelo de despliegue corresponde?",
    "options": [
     "Multinube",
     "Nube pública",
     "Nube privada",
     "Nube comunitaria"
    ],
-   "explanation": "El público en general dispone de una nube pública que se utilizará de forma abierta, con sujeción a acuerdos de servicio."
+   "explanation": "Una nube pública se proporciona para el uso abierto del público general, sujeto a los acuerdos de servicio."
   },
   "SSCP-SYSTEMS-023": {
    "stem": "Varias organizaciones con necesidades de cumplimiento compartida utilizan una nube proporcionada sólo para ese grupo. ¿Qué modelo se ajusta?",
    "options": [
     "Nube híbrida",
-    "SaaS multi-teniente",
+    "SaaS multiinquilino",
     "Nube comunitaria",
     "Nube privada"
    ],
@@ -2438,167 +2438,167 @@
     "Nube privada",
     "Nube híbrida"
    ],
-   "explanation": "Una nube híbrida combina infraestructuras de nube distintas ligadas por la tecnología portabilidad. Multi-cloud significa utilizar varios proveedores, no necesariamente unidos."
+   "explanation": "Una nube híbrida combina infraestructuras de nube distintas, vinculadas mediante tecnología de portabilidad. Multinube significa utilizar varios proveedores, no necesariamente conectados entre sí."
   },
   "SSCP-SYSTEMS-025": {
-   "stem": "Un contrato de IaaS hace que el cliente mantenga el sistema operativo de huéspedes, y una actualización de seguridad es debida. ¿Qué debe hacer el cliente?",
+   "stem": "Un contrato de IaaS exige al cliente mantener el sistema operativo invitado y hay una actualización de seguridad pendiente. ¿Qué debe hacer el cliente?",
    "options": [
     "Aplicar la actualización al propio sistema operativo invitado",
     "Espere a que el proveedor actualice al invitado",
     "Aplicar actualizaciones a los servidores que ejecutan el hipervisor del proveedor",
     "Abrir un ticket pidiendo al proveedor que lo actualice"
    ],
-   "explanation": "El cliente debe remplazar al huésped bajo el modelo de responsabilidad declarado; el mantenimiento de infraestructura del proveedor no reemplaza este deber."
+   "explanation": "El cliente debe aplicar el parche al sistema operativo invitado según el modelo de responsabilidad establecido. El mantenimiento de la infraestructura por parte del proveedor no sustituye esta obligación."
   },
   "SSCP-SYSTEMS-026": {
    "stem": "Un cliente de SaaS ha abierto un espacio de trabajo confidencial a cada empleado. ¿Qué acción del cliente arregla esto?",
    "options": [
     "Solicitar el informe de auditoría del proveedor",
-    "Limitar el intercambio a las personas que lo necesitan",
-    "Pedir al proveedor que encripte el espacio de trabajo",
-    "Permite la protección DDoS del proveedor"
+    "Limitar el uso compartido a las personas que lo necesitan",
+    "Pedir al proveedor que cifre el espacio de trabajo",
+    "Activar la protección DDoS del proveedor"
    ],
-   "explanation": "Revisión y correctos permisos de inquilino. Encriptación o garantía del proveedor no decide las propias opciones de compartir del cliente."
+   "explanation": "Revisa y corrige los permisos del inquilino. El cifrado o las garantías del proveedor no determinan las decisiones de uso compartido del propio cliente."
   },
   "SSCP-SYSTEMS-027": {
    "stem": "Antes de aprobar un proveedor de nube, una organización necesita evidencia de sus controles y alcance de evaluación independiente. ¿Qué actividad encaja?",
    "options": [
-    "Prueba su plataforma sin su permiso",
-    "Solicitar su lista de referencias al cliente",
+    "Probar su plataforma sin permiso",
+    "Pedir su lista de referencias de clientes",
     "Revisar su informe SOC 2 Tipo II o ISO 27001",
-    "Rely en su página de seguridad de marketing"
+    "Confiar en su página comercial de seguridad"
    ],
-   "explanation": "Evaluar las pruebas de seguridad aplicables y su alcance en lugar de inferir la eficacia del control de una reclamación de marketing. No es aceptable realizar pruebas no autorizadas de un proveedor."
+   "explanation": "Evalúa las pruebas de aseguramiento pertinentes y su alcance, en vez de inferir la eficacia de los controles de una afirmación comercial. No es aceptable realizar pruebas no autorizadas de un proveedor."
   },
   "SSCP-SYSTEMS-028": {
    "stem": "Un negocio puede dejar su servicio de nube el próximo año y debe mantener sus registros usables. ¿Qué tarea de contrato aborda esto?",
    "options": [
-    "Convenir en un plazo de contrato inicial más largo",
-    "Convenir en un programa de crédito de nivel de servicio",
-    "Convenir en una integración única de firmas",
-    "Condiciones de exportación y eliminación de datos convenidos"
+    "Acordar una duración inicial del contrato mayor",
+    "Acordar un calendario de créditos por niveles de servicio",
+    "Acordar una integración de inicio de sesión único",
+    "Acordar las condiciones de exportación y eliminación de datos"
    ],
-   "explanation": "Definir las necesidades de salida, exportación de datos, retención y eliminación antes de que la dependencia haga difícil la migración."
+   "explanation": "Define los requisitos de salida, exportación de datos, conservación y eliminación antes de que la dependencia dificulte la migración."
   },
   "SSCP-SYSTEMS-029": {
    "stem": "VMs se ejecutan bajo un hipervisor instalado directamente en hardware, sin sistema operativo host debajo. ¿Qué arquitectura es esta?",
    "options": [
-    "Hipervisor tipo 1 (bare-metal)",
-    "Hipervisor tipo 2 (hosted)",
-    "Hora de ejecución de contenedores",
+    "Hipervisor de tipo 1 (bare-metal)",
+    "Hipervisor de tipo 2 (alojado)",
+    "Entorno de ejecución de contenedores",
     "Emulador de hardware"
    ],
    "explanation": "Un hipervisor tipo 1 funciona directamente en el hardware."
   },
   "SSCP-SYSTEMS-030": {
-   "stem": "Una aplicación de virtualización de escritorio funciona en la parte superior de un sistema operativo host de uso general. ¿Qué arquitectura es esta?",
+   "stem": "Una aplicación de virtualización de escritorio se ejecuta sobre un sistema operativo anfitrión de uso general. ¿Qué arquitectura es esta?",
    "options": [
     "Emulador de hardware",
-    "Hipervisor tipo 2",
-    "Hipervisor tipo 1",
-    "Container en el kernel host"
+    "Hipervisor de tipo 2",
+    "Hipervisor de tipo 1",
+    "Contenedor sobre el núcleo del anfitrión"
    ],
    "explanation": "Un hipervisor tipo 2 es hospedado por un sistema operativo."
   },
   "SSCP-SYSTEMS-031": {
    "stem": "Los entornos de aplicación aislados comparten el núcleo host en lugar de ejecutar kernels invitados separados. ¿Qué arquitectura es esta?",
    "options": [
-    "Tipo 2 hipervisor invitados",
+    "Máquinas invitadas de un hipervisor de tipo 2",
     "Particiones de hardware",
-    "Contenedores de nivel operativo",
-    "Tipo 1 hipervisor invitados"
+    "Contenedores a nivel de sistema operativo",
+    "Máquinas invitadas de un hipervisor de tipo 1"
    ],
-   "explanation": "Los contenedores comparten el núcleo anfitrión, haciendo que el aislamiento de host y endurecimiento sea importante. Los invitados Hypervisor cada uno ejecuta su propio núcleo."
+   "explanation": "Los contenedores comparten el núcleo del anfitrión, por lo que su aislamiento y fortalecimiento son importantes. Cada sistema invitado de un hipervisor ejecuta su propio núcleo."
   },
   "SSCP-SYSTEMS-032": {
-   "stem": "Un administrador ahorra un estado de VM en un momento en el tiempo para la devolución a corto plazo. ¿Qué se crea?",
+   "stem": "Un administrador guarda el estado de una máquina virtual en un momento dado para permitir una reversión a corto plazo. ¿Qué se crea?",
    "options": [
-    "Plantilla de imagen de oro",
+    "Plantilla de imagen maestra (golden image)",
     "Migración en vivo",
     "Exportación de VM a OVF",
-    "instantánea VM"
+    "Instantánea de VM"
    ],
-   "explanation": "Una instantánea registra un estado puntual. No debe ser tratado automáticamente como una copia de seguridad protegida independiente."
+   "explanation": "Una instantánea registra el estado en un momento determinado. No debe considerarse automáticamente una copia de seguridad protegida e independiente."
   },
   "SSCP-SYSTEMS-033": {
-   "stem": "Una consola de administración puede cambiar cada VM en un grupo. ¿Qué enfoque de seguridad aborda su privilegio concentrado?",
+   "stem": "Una consola de administración puede modificar todas las máquinas virtuales de un clúster. ¿Qué enfoque de seguridad aborda esta concentración de privilegios?",
    "options": [
-    "Refuerzo de la seguridad del plano de administración",
+    "Refuerzo del plano de administración",
     "Aplicar parches a los sistemas operativos invitados",
-    "Encriptación de cada disco virtual",
-    "Añadiendo más anfitriones al grupo"
+    "Cifrar cada disco virtual",
+    "Añadir más hosts al clúster"
    ],
-   "explanation": "Protege el plano de gestión con acceso restringido, autenticación fuerte, monitoreo y cambios aprobados. El parche de invitados no limita la consola."
+   "explanation": "Protege el plano de administración con acceso restringido, autenticación sólida, supervisión y cambios aprobados. Aplicar parches a los sistemas invitados no limita la consola."
   },
   "SSCP-SYSTEMS-034": {
-   "stem": "Un invitado sensible tiene carpetas compartidas sin necesidad y el paso del dispositivo a su anfitrión. ¿Qué cambio de endurecimiento encaja?",
+   "stem": "Un sistema invitado sensible tiene carpetas compartidas y acceso directo a dispositivos del anfitrión que no necesita. ¿Qué cambio de fortalecimiento corresponde?",
    "options": [
-    "Migrar al invitado a otro anfitrión",
-    "Desactivar las características de integración sin necesidad",
+    "Migrar el sistema invitado a otro anfitrión",
+    "Desactivar las funciones de integración innecesarias",
     "Cifrar las carpetas compartidas",
-    "Captura al invitado antes de cualquier cambio"
+    "Crear una instantánea del sistema invitado antes de cualquier cambio"
    ],
-   "explanation": "Eliminar la integración innecesaria del host para reducir la exposición preservando la funcionalidad necesaria. La cifración deja las rutas abiertas."
+   "explanation": "Elimina la integración innecesaria con el anfitrión para reducir la exposición conservando la funcionalidad requerida. El cifrado deja las rutas abiertas."
   },
   "SSCP-SYSTEMS-035": {
-   "stem": "Un equipo quiere desplegar un dispositivo virtual desde un espejo no verificado. ¿Qué cheque se necesita primero?",
+   "stem": "Un equipo quiere desplegar un dispositivo virtual desde una réplica no verificada. ¿Qué comprobación se necesita primero?",
    "options": [
-    "Importarlo en una red aislada primero",
-    "Verificar el certificado TLS del sitio del espejo",
-    "Verifiquen contra el hachón publicado del vendedor",
-    "Escríbalo con antivirus antes de importar"
+    "Importarlo primero a una red aislada",
+    "Comprobar el certificado TLS del sitio réplica",
+    "Verificarlo respecto al hash publicado por el proveedor",
+    "Analizarlo con un antivirus antes de importarlo"
    ],
-   "explanation": "Validar la procedencia e integridad a través de la fuente autorizada. Un certificado TLS válido sólo prueba el nombre del espejo, no que el archivo es genuino."
+   "explanation": "Valida la procedencia y la integridad mediante la fuente autorizada. Un certificado TLS válido solo demuestra el nombre del sitio réplica, no que el archivo sea auténtico."
   },
   "SSCP-SYSTEMS-036": {
-   "stem": "Un clúster tiene invitados de prueba sin uso y sin propiedad con credenciales antiguas. ¿Qué acción del ciclo de vida reduce esta exposición?",
+   "stem": "Un clúster contiene máquinas virtuales de prueba sin uso ni responsable, con credenciales antiguas. ¿Qué acción del ciclo de vida reduce esta exposición?",
    "options": [
-    "Capturarlos para su posible uso posterior",
-    "Rotar sus contraseñas y mantenerlas",
-    "Muévanlos a un grupo de pruebas separado",
-    "Decomisar a los invitados no reconocidos"
+    "Crear instantáneas para un posible uso futuro",
+    "Rotar sus contraseñas y conservarlas",
+    "Trasladarlas a un clúster de pruebas separado",
+    "Retirar las máquinas virtuales sin responsable"
    ],
-   "explanation": "Identificar a los clientes abandonados y jubilados a través del proceso aprobado, incluyendo el manejo de datos retenidos."
+   "explanation": "Identifica a los responsables y retira las máquinas virtuales abandonadas mediante el proceso aprobado, incluido el manejo de los datos conservados."
   },
   "SSCP-SYSTEMS-037": {
    "stem": "Una aplicación mezcla valores suministrados por el usuario en el texto de consulta de bases de datos. ¿Qué cambio separa los valores de la estructura de consultas?",
    "options": [
-    "Declaraciones preparadas con parámetros consolidados",
-    "Aplicación de secuencias de escape a las comillas de la entrada del usuario",
-    "Validación de entrada lado cliente",
+    "Sentencias preparadas con parámetros vinculados",
+    "Aplicar secuencias de escape a las comillas de la entrada del usuario",
+    "Validación de entrada del lado del cliente",
     "Procedimientos almacenados construidos con SQL dinámico"
    ],
-   "explanation": "Las consultas parametizadas mantienen valores suministrados distintos de la estructura de comandos. Los controles de escape y de lado cliente pueden ser pasados por alto."
+   "explanation": "Las consultas parametrizadas mantienen los valores proporcionados separados de la estructura de los comandos. Las secuencias de escape y las comprobaciones del lado del cliente pueden eludirse."
   },
   "SSCP-SYSTEMS-038": {
-   "stem": "Una página web muestra texto no confiable en HTML. ¿Qué protección lo hace renderizar como datos, no marcar?",
+   "stem": "Una página web muestra texto no confiable en HTML. ¿Qué protección hace que se represente como datos, no como marcado?",
    "options": [
-    "Servir la página sobre HTTPS",
-    "Codificación de salida de contexto",
-    "Consultas de bases de datos parametizadas",
-    "Límites de longitud de entrada lado del servidor"
+    "Servir la página mediante HTTPS",
+    "Codificación de salida según el contexto",
+    "Consultas de bases de datos parametrizadas",
+    "Límites de longitud de entrada del lado del servidor"
    ],
-   "explanation": "La codificación de contenido no confiable para su contexto HTML impide que se interprete como marcado ejecutable. Límites de longitud y HTTPS no detengan la escritura transversal."
+   "explanation": "Codificar contenido no confiable para su contexto HTML impide que se interprete como marcado ejecutable. Los límites de longitud y HTTPS no evitan los ataques de secuencias de comandos entre sitios (XSS)."
   },
   "SSCP-SYSTEMS-039": {
-   "stem": "Un usuario registrado edita un ID de registro y obtiene el registro privado de otro cliente. ¿Qué cheque de servidor falta?",
+   "stem": "Un usuario que ha iniciado sesión modifica el identificador de un registro y obtiene el registro privado de otro cliente. ¿Qué comprobación falta en el servidor?",
    "options": [
-    "Identificadores de registro cifrados",
-    "Tasa de limitación de las solicitudes de registro",
-    "Verificación de la autorización a nivel de objetos",
-    "Principales fichas de sesión"
+    "Identificadores de registros cifrados",
+    "Limitación de la tasa de solicitudes de registros",
+    "Comprobación de autorización a nivel de objeto",
+    "Tokens de sesión más sólidos"
    ],
-   "explanation": "El servicio debe autorizar el acceso al objeto solicitado para el usuario actual, no sólo verificar que alguien está firmado. El registro de identificadores no reemplaza el cheque."
+   "explanation": "El servicio debe autorizar al usuario actual a acceder al objeto solicitado, no limitarse a comprobar que alguien ha iniciado sesión. Ocultar los identificadores no sustituye esta comprobación."
   },
   "SSCP-SYSTEMS-040": {
    "stem": "Una aplicación importa una biblioteca anticuada con un defecto conocido. ¿Qué actividad del ciclo de vida aborda esto?",
    "options": [
-    "Pinning la biblioteca a su versión actual",
-    "Añadiendo una regla de firewall de aplicación web",
-    "Obfuscación del código de aplicación",
-    "Analización y actualización de la dependencia del componente"
+    "Fijar la biblioteca en su versión actual",
+    "Añadir una regla de firewall de aplicaciones web",
+    "Ofuscar el código de la aplicación",
+    "Analizar las dependencias y actualizar el componente"
    ],
-   "explanation": "Seguimiento y evaluación de las dependencias, luego actualizar o mitigar el componente afectado. Pinning mantiene la versión incorrecta."
+   "explanation": "Realiza el seguimiento y evalúa las dependencias; actualiza o mitiga el componente afectado de otra manera. Fijar la versión conserva la versión vulnerable."
   }
  },
  "stimuli": {}

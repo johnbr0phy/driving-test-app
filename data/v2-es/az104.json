@@ -183,204 +183,204 @@
    "explanation": "El emparejamiento no es transitivo, por lo que A y C necesitan su propio emparejamiento. Permitir tráfico reenviado solo ayuda si un dispositivo de red en B enruta el tráfico."
   },
   "AZ104-T1-021": {
-   "stem": "Una aplicación web necesita una ranura de estadificación para cambiar en producción. ¿Cuál es el nivel de plan más bajo con ranuras?",
+   "stem": "Una aplicación web necesita una ranura de ensayo para intercambiarla con producción. ¿Cuál es el nivel mínimo del plan que dispone de ranuras?",
    "options": [
     "Basic",
     "Standard",
     "Free",
     "Shared"
    ],
-   "explanation": "Las ranuras de despliegue comienzan en el nivel estándar, que permite cinco. Los planes básicos, libres y compartidos no tienen ranuras."
+   "explanation": "Las ranuras de implementación están disponibles a partir del nivel Standard, que permite cinco. Los planes Basic, Free y Shared no tienen ranuras."
   },
   "AZ104-T1-022": {
-   "stem": "Un tamaño falla porque el nuevo tamaño no está disponible en el grupo de hardware actual de VM. ¿Qué se debe hacer?",
+   "stem": "Falla un cambio de tamaño porque el tamaño nuevo no está disponible en el clúster de hardware actual de la máquina virtual. ¿Qué debe hacerse?",
    "options": [
-    "Cambiar su zona de disponibilidad primero",
-    "Desprenda sus discos de datos primero",
-    "Redistribuir el VM, luego cambiar el tamaño",
-    "Traicionar el VM, luego cambiar el tamaño"
+    "Cambiar primero su zona de disponibilidad",
+    "Desconectar primero sus discos de datos",
+    "Volver a implementar la máquina virtual y luego cambiar su tamaño",
+    "Desasignar la máquina virtual y luego cambiar su tamaño"
    ],
-   "explanation": "Cuando el tamaño de destino no se ofrece en el grupo actual, detener y trazar el VM permite que Azure lo coloque en hardware que tiene el tamaño."
+   "explanation": "Cuando el tamaño de destino no está disponible en el clúster actual, detener y desasignar la máquina virtual permite a Azure colocarla en un hardware que admita ese tamaño."
   },
   "AZ104-T1-023": {
-   "stem": "¿Cómo debe ser el subred para un host Azure Bastion (Basic SKU o superior)?",
+   "stem": "¿Qué características debe tener la subred de un host de Azure Bastion (SKU Basic o superior)?",
    "options": [
-    "BastionSubnet, /26 o mayor",
-    "Cualquier nombre, /24 o mayor",
+    "BastionSubnet, /26 o más grande",
+    "Cualquier nombre, /24 o más grande",
     "AzureBastionSubnet, /29 o más grande",
     "AzureBastionSubnet, /26 o más grande"
    ],
-   "explanation": "Bastion necesita un subnet dedicado llamado AzureBastionSubnet con un prefijo /26 o mayor. El desarrollador SKU funciona sin uno."
+   "explanation": "Bastion necesita una subred dedicada llamada AzureBastionSubnet con un tamaño de /26 o superior. El SKU Developer funciona sin ella."
   },
   "AZ104-T1-024": {
-   "stem": "Fabrikam quiere que los usuarios demuestren su identidad dos veces antes de que reasienten su propia contraseña. ¿Qué configuración SSPR controla esto?",
+   "stem": "Fabrikam quiere que los usuarios demuestren su identidad dos veces antes de restablecer su propia contraseña. ¿Qué configuración de SSPR controla esto?",
    "options": [
-    "Requiere a los usuarios que se registren al firmar",
-    "Notificar a los usuarios en reiniciamientos de contraseña",
-    "Días antes de que los usuarios deben volver a confirmar",
+    "Exigir a los usuarios registrarse al iniciar sesión",
+    "Notificar a los usuarios los restablecimientos de contraseña",
+    "Días antes de que los usuarios deban volver a confirmar",
     "Número de métodos necesarios para restablecer"
    ],
-   "explanation": "La página de métodos de autenticación de SSPR establece cuántos métodos debe pasar un usuario, uno o dos. Los ajustes de registro y notificación no cambian cuántos cheques requiere un reset."
+   "explanation": "La página Métodos de autenticación de SSPR establece cuántos métodos, uno o dos, debe superar un usuario. Las configuraciones de registro y notificación no modifican cuántas comprobaciones necesita un restablecimiento."
   },
   "AZ104-T1-025": {
-   "stem": "El grupo de recursos RG1 tiene la etiqueta CostCenter=42, pero una VM creado en RG1 no muestra etiquetas. ¿Por qué?",
+   "stem": "El grupo de recursos RG1 tiene la etiqueta CostCenter=42, pero una máquina virtual creada en RG1 no muestra etiquetas. ¿Por qué?",
    "options": [
-    "Los VM no pueden tener etiquetas",
-    "Etiquetas alcanzar nuevos VMs sólo después de un día",
-    "RG1 alcanzó su límite de etiqueta",
-    "Las etiquetas no son heredadas"
+    "Las máquinas virtuales no admiten etiquetas",
+    "Las etiquetas llegan a las nuevas máquinas virtuales al cabo de un día",
+    "RG1 ha alcanzado el límite de etiquetas",
+    "Las etiquetas no se heredan"
    ],
-   "explanation": "Los recursos no heredan etiquetas de su grupo de recursos o su suscripción. Una política como la que hereda una etiqueta del grupo de recursos puede agregarlos."
+   "explanation": "Los recursos no heredan etiquetas de su grupo de recursos ni de su suscripción. Una directiva, como una que hereda una etiqueta del grupo de recursos, puede agregarlas."
   },
   "AZ104-T1-026": {
-   "stem": "Un administrador establece la replicación de objetos entre dos cuentas de almacenamiento. ¿Qué característica debe estar en ambas cuentas?",
+   "stem": "Un administrador configura la replicación de objetos entre dos cuentas de almacenamiento. ¿Qué función debe estar habilitada en ambas cuentas?",
    "options": [
-    "Cambio de alimento",
-    "Borrón suave",
-    "Versión de bloques",
-    "Espacio de nombre jerárquico"
+    "Fuente de cambios",
+    "Eliminación temporal de blobs",
+    "Control de versiones de blobs",
+    "Espacio de nombres jerárquico"
    ],
-   "explanation": "La replicación de objetos necesita una versión blob en la fuente y el destino, y cambiar el alimento en la fuente solamente. Las cuentas con un espacio jerárquico de nombres no son compatibles."
+   "explanation": "La replicación de objetos requiere el control de versiones de blobs en el origen y el destino y una fuente de cambios solo en el origen. Las cuentas con espacios de nombres jerárquicos no son compatibles."
   },
   "AZ104-T1-027": {
-   "stem": "Varias reglas de alerta deben enviar por correo electrónico al equipo de llamadas y llamar a un webhook. ¿Qué comparten?",
+   "stem": "Varias reglas de alerta deben enviar un correo electrónico al equipo de guardia y llamar a un webhook. ¿Qué comparten?",
    "options": [
-    "Un grupo de acción",
-    "Una regla de procesamiento de alerta",
-    "Un entorno de diagnóstico",
-    "Una norma de recopilación de datos"
+    "Un grupo de acciones",
+    "Una regla de procesamiento de alertas",
+    "Una configuración de diagnóstico",
+    "Una regla de recopilación de datos"
    ],
-   "explanation": "Un grupo de acción es una lista reutilizable de notificaciones y acciones, como correo electrónico, SMS, webhooks y runbooks, que llaman reglas de alerta."
+   "explanation": "Un grupo de acciones es una lista reutilizable de notificaciones y acciones, como correo electrónico, SMS, webhooks y runbooks, a las que llaman las reglas de alerta."
   },
   "AZ104-T1-028": {
-   "stem": "Un registro de contenedores debe reproducirse a dos regiones y ser accesible a través de un punto final privado. ¿Qué nivel de ACR es necesario?",
+   "stem": "Un registro de contenedores debe replicarse en dos regiones y ser accesible mediante un punto de conexión privado. ¿Qué nivel de ACR se necesita?",
    "options": [
     "Premium",
-    "Cualquier nivel con un add-on",
+    "Cualquier nivel con un complemento",
     "Standard",
     "Basic"
    ],
-   "explanation": "Geo-replicación y puntos finales privados son características exclusivas de Azure Container Registry."
+   "explanation": "La replicación geográfica y los puntos de conexión privados son funciones exclusivas de Premium de Azure Container Registry."
   },
   "AZ104-T1-029": {
-   "stem": "¿Qué tipo de disco gestionado no puede ser utilizado como un disco OS de VM?",
+   "stem": "¿Qué tipo de disco administrado no se puede utilizar como disco del sistema operativo de una máquina virtual?",
    "options": [
     "Premium SSD",
-    "SSD Premium v2",
+    "Premium SSD v2",
     "Standard HDD",
     "Standard SSD"
    ],
-   "explanation": "Los SSD v2 y Ultra Disk son para discos de datos solamente. Premium SSD, Standard SSD y Standard HDD pueden mantener el OS."
+   "explanation": "Premium SSD v2 y Ultra Disk solo se utilizan como discos de datos. Premium SSD, Standard SSD y Standard HDD pueden contener el sistema operativo."
   },
   "AZ104-T1-030": {
-   "stem": "Se creó un endpoint privado para el servicio de bloques de una cuenta de almacenamiento, pero las VM todavía resuelven su IP pública. ¿Qué falta?",
+   "stem": "Se ha creado un punto de conexión privado para el servicio Blob de una cuenta de almacenamiento, pero las máquinas virtuales siguen resolviendo su dirección IP pública. ¿Qué falta?",
    "options": [
-    "Un punto final de servicio en la subred",
-    "Una IP pública en el punto final privado",
-    "Zona DNS vinculada a un enlace privado vinculado",
+    "Un punto de conexión de servicio en la subred",
+    "Una IP pública en el punto de conexión privado",
+    "Una zona DNS de privatelink vinculada",
     "Una ruta a internet"
    ],
-   "explanation": "VMs encuentran la IP privada a través de la zona privada DNS privatelink.blob.core.windows.net vinculada a su red virtual. Sin ella, DNS devuelve la dirección pública."
+   "explanation": "Las máquinas virtuales encuentran la dirección IP privada mediante la zona DNS privada privatelink.blob.core.windows.net, vinculada a su red virtual. Sin ella, DNS devuelve la dirección pública."
   },
   "AZ104-T1-031": {
-   "stem": "Un firewall de almacenamiento debe admitir VMs en subnet S1. ¿Qué necesita S1 para una regla de red virtual?",
+   "stem": "El firewall de una cuenta de almacenamiento debe permitir el acceso de máquinas virtuales de la subred S1. ¿Qué necesita S1 para que se pueda usar una regla de red virtual?",
    "options": [
-    "Una puerta de entrada NAT",
-    "Un punto final de servicio para el almacenamiento",
-    "Una dirección IP pública en cada VM NIC",
-    "Una ruta al público de almacenamiento IPs"
+    "Una puerta de enlace NAT",
+    "Un punto de conexión de servicio para Storage",
+    "Una dirección IP pública en la NIC de cada máquina virtual",
+    "Una ruta a las direcciones IP públicas de Storage"
    ],
-   "explanation": "Las reglas de red virtuales en una cuenta de almacenamiento funcionan con subredes que tienen habilitado el endpoint de servicio Microsoft.Storage.Las IPs públicas y las rutas no hacen que una subred sea elegible."
+   "explanation": "Las reglas de redes virtuales de una cuenta de almacenamiento funcionan con subredes que tienen habilitado el punto de conexión de servicio Microsoft.Storage. Las direcciones IP públicas y las rutas no hacen que una subred sea apta."
   },
   "AZ104-T1-032": {
-   "stem": "Una tabla de ruta debe enviar el tráfico de Internet de una subred a través de un firewall VM. ¿Cuál siguiente tipo de hop es utilizado?",
+   "stem": "Una tabla de rutas debe enviar el tráfico de internet de una subred a través de una máquina virtual que actúa como firewall. ¿Qué tipo de próximo salto se utiliza?",
    "options": [
     "Internet",
-    "Interruptor de red virtual",
-    "Intereses de red virtual",
-    "Aplicado virtual"
+    "Puerta de enlace de red virtual",
+    "Emparejamiento de redes virtuales",
+    "Aplicación virtual (Virtual appliance)"
    ],
-   "explanation": "El dispositivo virtual envía tráfico a la IP de un dispositivo virtual de red como un firewall VM."
+   "explanation": "Virtual appliance envía el tráfico a la dirección IP de un dispositivo de red virtual, como una máquina virtual que actúa como firewall."
   },
   "AZ104-T1-033": {
-   "stem": "Un técnico debe comenzar, detener y cambiar el tamaño de las máquinas virtuales pero no gestionar su red o almacenamiento. ¿Cuál papel se ajusta al menos privilegio?",
+   "stem": "Un técnico debe iniciar, detener y cambiar el tamaño de máquinas virtuales, pero no administrar su red ni almacenamiento. ¿Qué rol se ajusta al principio de privilegios mínimos?",
    "options": [
     "Contributor",
     "Virtual Machine Administrator Login",
     "Virtual Machine Data Access Administrator",
     "Virtual Machine Contributor"
    ],
-   "explanation": "El distribuidor automático virtual administra máquinas virtuales pero no la cuenta de red o almacenamiento a la que se conectan. El distribuidor cubre todos los recursos del grupo, y el Administrador Iniciar sesión sólo se registra en el huésped OS."
+   "explanation": "Virtual Machine Contributor administra máquinas virtuales, pero no la red ni la cuenta de almacenamiento a las que se conectan. Contributor abarca todos los recursos del grupo y el rol Virtual Machine Administrator Login solo permite iniciar sesión en el sistema operativo invitado."
   },
   "AZ104-T1-034": {
-   "stem": "Los VM Azure en el oeste de EE.UU. deben estar respaldados hasta una bóveda de Servicios de Recuperación. ¿Dónde debe crearse la bóveda?",
+   "stem": "Se deben realizar copias de seguridad de las máquinas virtuales de Azure en West US en un almacén de Recovery Services. ¿Dónde se debe crear el almacén?",
    "options": [
-    "En la región de los VM",
+    "En la región de las máquinas virtuales",
     "En el mismo grupo de recursos",
     "En la región emparejada",
     "En cualquier región"
    ],
-   "explanation": "Una bóveda de Servicios de Recuperación protege las VM en su propia región. La bóveda puede estar en un grupo de recursos diferente."
+   "explanation": "Un almacén de Recovery Services protege máquinas virtuales de su propia región. El almacén puede estar en un grupo de recursos diferente."
   },
   "AZ104-T1-035": {
-   "stem": "Se crea una nueva suscripción y no se ha establecido ningún grupo de gestión predeterminado. ¿Dónde aparece en la jerarquía?",
+   "stem": "Se crea una nueva suscripción y no se ha establecido un grupo de administración predeterminado. ¿Dónde aparece en la jerarquía?",
    "options": [
-    "Bajo el grupo de gestión de raíces",
+    "Debajo del grupo de administración raíz",
     "En un grupo llamado Default",
     "Fuera de la jerarquía",
-    "Bajo el grupo de gestión más reciente"
+    "Debajo del grupo de administración más reciente"
    ],
-   "explanation": "Las nuevas suscripciones se colocan bajo el grupo de gestión de raíz a menos que un grupo de gestión por defecto se configura en los ajustes de jerarquía."
+   "explanation": "Las nuevas suscripciones se colocan debajo del grupo de administración raíz a menos que se configure otro grupo de administración predeterminado en las opciones de jerarquía."
   },
   "AZ104-T1-036": {
-   "stem": "Una cuota de archivo se suprimió hace tres días en una cuenta con ajustes predeterminados. ¿Cómo se puede recuperar?",
+   "stem": "Un recurso compartido de archivos se eliminó hace tres días en una cuenta con configuración predeterminada. ¿Cómo puede recuperarse?",
    "options": [
-    "Recompilar la parte de las instantáneas",
-    "Restoree de la alimentación de cambio de bloque",
-    "No puede ser, la eliminación es definitiva",
-    "Undelete la parte de la"
+    "Reconstruir el recurso compartido a partir de instantáneas",
+    "Restaurarlo a partir de la fuente de cambios de blobs",
+    "No se puede, la eliminación es definitiva",
+    "Recuperar el recurso compartido eliminado"
    ],
-   "explanation": "Suave borrado para acciones de archivos está por defecto para nuevas cuentas con 7 días de retención, por lo que la parte puede ser sin borrar con sus instantáneas. El pienso de cambio cubre bloques solamente."
+   "explanation": "La eliminación temporal de recursos compartidos de archivos está habilitada de forma predeterminada en cuentas nuevas con 7 días de retención, por lo que se puede recuperar el recurso compartido junto con sus instantáneas. La fuente de cambios solo abarca blobs."
   },
   "AZ104-T1-037": {
-   "stem": "Una API containerizzada debe escalar a cero cuando se encaje y añadir réplicas cuando las solicitudes HTTP aumentan. ¿Qué servicio se ajusta?",
+   "stem": "Una API en contenedores debe poder escalar a cero cuando esté inactiva y agregar réplicas al aumentar las solicitudes HTTP. ¿Qué servicio encaja?",
    "options": [
     "Azure Container Apps",
     "Azure Container Instances",
     "Azure Container Registry",
-    "App Service sobre un plan básico"
+    "App Service en un plan Basic"
    ],
-   "explanation": "Escala de aplicaciones de contenedores en HTTP, TCP o reglas de eventos y puede escalar a cero. Container Instances ejecuta grupos de contenedores a un tamaño de conjunto, y un registro sólo almacena imágenes."
+   "explanation": "Container Apps escala según reglas HTTP, TCP o de eventos y puede escalar a cero. Container Instances ejecuta grupos de contenedores de tamaño fijo y un registro solo almacena imágenes."
   },
   "AZ104-T1-038": {
-   "stem": "Una VM y sus recursos dependientes deben ser trasladados a otra región de Azure. ¿Qué servicio se construye para esto?",
+   "stem": "Una máquina virtual y sus recursos dependientes deben trasladarse a otra región de Azure. ¿Qué servicio está diseñado para ello?",
    "options": [
     "Azure Resource Mover",
-    "Movimiento de un grupo de recursos",
+    "Un traslado de grupo de recursos",
     "Azure Storage Explorer",
     "Azure Advisor"
    ],
-   "explanation": "Azure Resource Mover mueve recursos como VMs en regiones, con sus dependencias. Un grupo de recursos o movimiento de suscripción mantiene la región."
+   "explanation": "Azure Resource Mover traslada recursos, como máquinas virtuales, entre regiones junto con sus dependencias. Un traslado de grupo de recursos o suscripción conserva la región."
   },
   "AZ104-T1-039": {
-   "stem": "Los nuevos VM en VNet1 deben obtener registros en una zona DNS privada automáticamente. ¿Qué debe configurarse en el enlace de la zona?",
+   "stem": "Las máquinas virtuales nuevas de VNet1 deben obtener automáticamente registros en una zona DNS privada. ¿Qué debe configurarse en el vínculo de la zona?",
    "options": [
-    "Un reenvío condicional",
+    "Un reenviador condicional",
     "Registro automático",
-    "Un registro de CNAME",
-    "Delegación de zonas"
+    "Un registro CNAME",
+    "Delegación de zona"
    ],
-   "explanation": "Encendiendo el registro de autos en un enlace de red virtual hace que Azure cree y quite los registros para VMs en esa VNet."
+   "explanation": "Habilitar el registro automático en un vínculo de red virtual hace que Azure cree y elimine registros de máquinas virtuales de esa red."
   },
   "AZ104-T1-040": {
-   "stem": "Ana tiene Reader en una suscripción y Distribuidor en grupo de recursos RG1 en él. ¿Qué puede hacer a máquinas virtuales en RG1?",
+   "stem": "Ana tiene el rol Reader en una suscripción y Contributor en su grupo de recursos RG1. ¿Qué puede hacer con las máquinas virtuales de RG1?",
    "options": [
-    "Sólo leídlos",
-    "Cámbialos pero no leas",
-    "Tampoco los papeles del conflicto",
-    "Léalos y cámbialos"
+    "Solo leerlas",
+    "Modificarlas, pero no leerlas",
+    "Nada, los roles entran en conflicto",
+    "Leerlas y modificarlas"
    ],
-   "explanation": "Las asignaciones de rol de Azure agregan: los permisos efectivos son la unión de cada asignación que se aplica. Contribuidor en RG1 plus Reader heredados de la suscripción le permite gestionar las VM en RG1."
+   "explanation": "Las asignaciones de roles de Azure se suman: los permisos efectivos son la unión de todas las asignaciones aplicables. Contributor en RG1 más Reader heredado de la suscripción permite a Ana administrar las máquinas virtuales de RG1."
   },
   "AZ104-T1-041": {
    "stem": "¿Qué tipo de bóveda se utiliza para respaldar a Azure Blobs y Azure Disks?",

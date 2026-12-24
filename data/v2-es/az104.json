@@ -1144,201 +1144,201 @@
    "explanation": "Los miembros de un grupo dinámico proceden solo de su regla, por lo que la adición manual está deshabilitada. Los invitados y los usuarios sin licencia pueden agregarse a grupos de pertenencia asignada."
   },
   "AZ104-D-021": {
-   "stem": "¿Cuántos nombres de etiquetas y pares de valor pueden tener un recurso Azure? Introduzca el número sólo.",
-   "explanation": "Cada recurso, grupo de recursos y suscripción pueden tener hasta 50 nombres de etiquetas y pares de valor."
+   "stem": "¿Cuántos pares de nombres y valores de etiquetas puede tener un recurso de Azure? Escribe solo el número.",
+   "explanation": "Cada recurso, grupo de recursos y suscripción puede tener hasta 50 pares de nombres y valores de etiquetas."
   },
   "AZ104-D-022": {
-   "stem": "¿Qué nivel de acceso no se puede establecer como una cuenta de almacenamiento por defecto?",
+   "stem": "¿Qué nivel de acceso no puede establecerse como nivel predeterminado de una cuenta de almacenamiento?",
    "options": [
     "Cool",
     "Cold",
     "Archive",
     "Hot"
    ],
-   "explanation": "El valor predeterminado de la cuenta puede ser caliente, fresco o frío. El archivo sólo puede ser establecido en bloques individuales."
+   "explanation": "El nivel predeterminado de una cuenta puede ser Hot, Cool o Cold. Archive solo se puede establecer en blobs individuales."
   },
   "AZ104-D-023": {
-   "stem": "Un parámetro Bicep debe aceptar sólo los valores Standard_LRS y Standard_GRS. ¿Qué decorador hace eso?",
+   "stem": "Un parámetro de Bicep debe aceptar únicamente los valores Standard_LRS y Standard_GRS. ¿Qué decorador lo permite?",
    "options": [
     "@description",
     "@minLength",
     "@allowed",
     "@secure"
    ],
-   "explanation": "@allowed enumera los valores permitidos, y el despliegue falla en cualquier otro. @secure oculta un valor de los registros."
+   "explanation": "@allowed enumera los valores permitidos y la implementación falla con cualquier otro valor. @secure oculta un valor en los registros."
   },
   "AZ104-D-024": {
-   "stem": "Un juego de escala debe mezclar varios tamaños de VM y permitir que se añadan VMs individuales. ¿Qué modo de orquestación encaja?",
+   "stem": "Un conjunto de escalado debe combinar varios tamaños de máquinas virtuales y permitir agregar máquinas virtuales individuales. ¿Qué modo de orquestación encaja?",
    "options": [
     "Manual",
-    "Uniforme",
+    "Uniform",
     "Flexible",
     "Spot"
    ],
-   "explanation": "La orquestación flexible admite tamaños mixtos y operaciones estándar de VM, y es el predeterminado en nuevas implementaciones. Uniform utiliza un modelo idéntico para cada instancia."
+   "explanation": "La orquestación Flexible admite tamaños mixtos y operaciones estándar de máquinas virtuales, y es el modo predeterminado en implementaciones nuevas. Uniform utiliza un modelo idéntico para cada instancia."
   },
   "AZ104-D-025": {
-   "stem": "¿Un administrador añade un NIC de VNet2 a un grupo de seguridad de aplicaciones que ya tiene un NIC de VNet1?",
+   "stem": "Un administrador agrega una NIC de VNet2 a un grupo de seguridad de aplicaciones que ya contiene una NIC de VNet1. La operación falla. ¿Por qué?",
    "options": [
-    "Un ASG puede contener sólo un NIC",
-    "ASG de un NICs debe compartir un VNet",
-    "ASGs trabajo en subnets solamente",
-    "ASGs necesita una IP pública estándar en cada NIC"
+    "Un ASG solo puede contener una NIC",
+    "Las NIC de un ASG deben compartir una misma red virtual",
+    "Los ASG solo funcionan en subredes",
+    "Los ASG necesitan una IP pública Standard en cada NIC"
    ],
-   "explanation": "Todo NICs en un grupo de seguridad de aplicaciones debe estar en la misma red virtual que el primer NIC añadido."
+   "explanation": "Todas las NIC de un grupo de seguridad de aplicaciones deben estar en la misma red virtual que la primera NIC agregada."
   },
   "AZ104-D-026": {
-   "stem": "Un servicio ad hoc SAS sin una política de acceso almacenado ha filtrado. ¿Cómo puede ser revocado antes de que expire?",
+   "stem": "Se ha filtrado una SAS de servicio ad hoc sin directiva de acceso almacenada. ¿Cómo se puede revocar antes de que expire?",
    "options": [
     "Acortar su tiempo de expiración",
-    "Rotar la clave de la cuenta que la firmó",
-    "Apaga la versión de bloques",
-    "Suprímase su política de acceso almacenado"
+    "Rotar la clave de cuenta con la que se firmó",
+    "Deshabilitar el control de versiones de blobs",
+    "Eliminar su directiva de acceso almacenada"
    ],
-   "explanation": "Un SAS ad hoc lleva sus propias limitaciones en la URI, por lo que permanece válido hasta que la clave de firma cambie. Su expiración no puede ser editada después de que se publique."
+   "explanation": "Una SAS ad hoc lleva sus propias restricciones en el URI, por lo que sigue siendo válida hasta que cambia la clave utilizada para firmarla. Su expiración no puede editarse después de emitirla."
   },
   "AZ104-D-027": {
-   "stem": "Una ruta definida por el usuario y una ruta del sistema tienen la misma dirección prefijo. ¿Cuál es usado?",
+   "stem": "Una ruta definida por el usuario y una ruta del sistema tienen el mismo prefijo de dirección. ¿Cuál se utiliza?",
    "options": [
     "La ruta definida por el usuario",
-    "Tampoco, se cancelan entre sí",
-    "Cualquiera fue creado primero",
+    "Ninguna, se cancelan entre sí",
+    "La que se creó primero",
     "La ruta del sistema"
    ],
-   "explanation": "Cuando los prefijos son iguales, una ruta definida por el usuario supera una ruta BGP, que supera una ruta del sistema."
+   "explanation": "Cuando los prefijos son iguales, una ruta definida por el usuario prevalece sobre una ruta BGP, que prevalece sobre una ruta del sistema."
   },
   "AZ104-D-028": {
-   "stem": "¿Qué característica de Azure Monitor ofrece vistas preconstruidas de capacidad, transacciones y latencia en las cuentas de almacenamiento?",
+   "stem": "¿Qué función de Azure Monitor ofrece vistas predefinidas de capacidad, transacciones y latencia de las cuentas de almacenamiento?",
    "options": [
-    "Perspectivas de almacenamiento",
-    "Información de máquinas virtuales",
-    "Monitor de conexión",
-    "Actividad de registro"
+    "Storage Insights",
+    "VM Insights",
+    "Connection monitor",
+    "Registro de actividad"
    ],
-   "explanation": "Las entradas para las cuentas de almacenamiento proporcionan libros de trabajo listos para la disponibilidad, capacidad, transacciones y latencia."
+   "explanation": "Insights para cuentas de almacenamiento ofrece libros de trabajo predefinidos sobre disponibilidad, capacidad, transacciones y latencia."
   },
   "AZ104-D-029": {
-   "stem": "Sólo los administradores y los titulares del papel Invitador Invitado de Invitados deben poder invitar a los invitados. ¿Dónde está este set?",
+   "stem": "Solo los administradores y quienes tengan el rol Guest Inviter deben poder invitar a usuarios externos. ¿Dónde se configura esto?",
    "options": [
-    "Ajustes de colaboración externa",
-    "Política de vencimiento del grupo",
-    "Propiedades de reajuste de contraseñas autoservicio",
-    "Conditional Access políticas de registro"
+    "Configuración de colaboración externa",
+    "Directiva de expiración de grupos",
+    "Propiedades de restablecimiento de contraseña de autoservicio",
+    "Directivas de inicio de sesión de acceso condicional"
    ],
-   "explanation": "Control de configuración de colaboración externa que puede invitar a los huéspedes y lo que pueden ver los huéspedes. Conditional Access rige las condiciones de entrada, no las invitaciones."
+   "explanation": "La configuración de colaboración externa controla quién puede invitar a invitados y qué pueden ver. El acceso condicional regula las condiciones de inicio de sesión, no las invitaciones."
   },
   "AZ104-D-030": {
-   "stem": "Se deben asignar y seguir diez políticas conexas como una unidad. ¿Qué se debe crear?",
+   "stem": "Diez directivas relacionadas deben asignarse y supervisarse juntas como una unidad. ¿Qué debe crearse?",
    "options": [
-    "Una iniciativa de política",
-    "Una exención de políticas para cada política",
-    "Una jerarquía de grupo de gestión",
+    "Una iniciativa de directivas",
+    "Una exención de directiva por cada directiva",
+    "Una jerarquía de grupos de administración",
     "Un grupo de recursos"
    ],
-   "explanation": "Una iniciativa, o conjunto de políticas, agrupa las definiciones de política para que sean asignadas y reportadas juntos. Una exención elimina un alcance de la evaluación."
+   "explanation": "Una iniciativa, o conjunto de directivas, agrupa definiciones de directivas para asignarlas y generar informes sobre ellas de forma conjunta. Una exención elimina un ámbito de la evaluación."
   },
   "AZ104-D-031": {
-   "stem": "Un usuario borró una carpeta de una cuota de archivo Azure montada sobre SMB en Windows. Existe una instantánea de compartir de anoche. ¿Cómo puede el usuario recuperar la carpeta sin un administrador?",
+   "stem": "Un usuario eliminó una carpeta de un recurso compartido de archivos de Azure montado mediante SMB en Windows. Existe una instantánea del recurso compartido de anoche. ¿Cómo puede recuperarla sin un administrador?",
    "options": [
-    "Undelete la parte del portal",
-    "Rehidratar la carpeta desde el tier del Archivo",
-    "Promover la versión anterior de la carpeta",
-    "Restaurar de versiones anteriores en File Explorer"
+    "Recuperar el recurso compartido eliminado desde el portal",
+    "Rehidratar la carpeta desde el nivel Archivo",
+    "Promover la versión anterior del blob de la carpeta",
+    "Restaurarla desde Versiones anteriores del Explorador de archivos"
    ],
-   "explanation": "Compartir instantáneas aparecen en la pestaña versiones anteriores de la parte montada en Windows, por lo que un usuario puede copiar o restaurar la carpeta desde allí. Compartir undelete trae de nuevo una parte eliminada entera, y las versiones Archivo y Blob se aplican a los bloques, no las acciones de archivos."
+   "explanation": "Las instantáneas de recursos compartidos aparecen en la pestaña Versiones anteriores del recurso montado en Windows, desde donde el usuario puede copiar o restaurar la carpeta. Recuperar un recurso compartido eliminado recupera todo el recurso. Archivo y las versiones de blobs se aplican a blobs, no a recursos compartidos de archivos."
   },
   "AZ104-D-032": {
-   "stem": "¿Qué modo de implementación se utiliza cuando no se da ninguno?",
+   "stem": "¿Qué modo de implementación se utiliza si no se especifica ninguno?",
    "options": [
-    "Validación",
-    "Incrementable",
-    "Análisis de hipótesis (what-if)",
-    "Completa"
+    "Validate",
+    "Incremental",
+    "What-if",
+    "Complete"
    ],
-   "explanation": "Incremental es el predeterminado y deja los recursos no listados en su lugar. Lo que-si es una vista previa de los cambios, no un modo."
+   "explanation": "Incremental es el modo predeterminado y deja intactos los recursos que no aparecen en la plantilla. What-if es una vista previa de cambios, no un modo de implementación."
   },
   "AZ104-D-033": {
-   "stem": "Una base de datos VM necesita el IOPS más alto y debe cambiar el rendimiento del disco sin desprender el disco. ¿Qué tipo cabe?",
+   "stem": "Una máquina virtual de base de datos necesita las IOPS más altas y debe cambiar el rendimiento del disco sin desconectarlo. ¿Qué tipo encaja?",
    "options": [
     "Standard HDD",
     "Premium SSD",
-    "Discote Ultra",
+    "Ultra Disk",
     "Standard SSD"
    ],
-   "explanation": "Ultra Disk ofrece el IOPS más alto y la potencia, y su rendimiento se puede ajustar en la mosca."
+   "explanation": "Ultra Disk ofrece las mayores IOPS y rendimiento de transferencia, y su rendimiento se puede ajustar sobre la marcha."
   },
   "AZ104-D-034": {
-   "stem": "Una nueva zona pública de Azure DNS para contoso.com no resuelve en internet. ¿Qué debe cambiar en el registrador?",
+   "stem": "Una nueva zona DNS pública de Azure para contoso.com no se resuelve en internet. ¿Qué debe cambiarse en el registrador?",
    "options": [
-    "Bajar la zona TTL",
+    "Reducir el TTL de la zona",
     "Agregar un registro MX",
-    "Indique los registros de NS a Azure DNS",
-    "Enlace de la zona a una red virtual"
+    "Dirigir los registros NS a Azure DNS",
+    "Vincular la zona a una red virtual"
    ],
-   "explanation": "Delegación significa cambiar los registros de servidores de nombres de dominio en el registrador a los servidores de nombres de Azure DNS asignados a la zona."
+   "explanation": "Delegar significa configurar en el registrador los registros de servidores de nombres del dominio para que apunten a los servidores de nombres de Azure DNS asignados a la zona."
   },
   "AZ104-D-035": {
-   "stem": "Una aplicación debe crear tokens de la delegación de usuarios SAS para bloques y no necesita nada más. ¿Qué papel cabe?",
+   "stem": "Una aplicación solo debe crear tokens SAS de delegación de usuario para blobs. ¿Qué rol encaja?",
    "options": [
     "Reader",
     "Storage Queue Data Reader",
     "Storage Blob Delegator",
-    "Función del servicio de operador clave de la cuenta de almacenamiento"
+    "Storage Account Key Operator Service Role"
    ],
-   "explanation": "Crear una delegación de usuarios necesita la acción generateUserDelegationKey, que otorga el Delegador de Storage Blob. El papel clave del operador funciona con claves de cuenta en su lugar."
+   "explanation": "Crear una clave de delegación de usuario requiere la acción generateUserDelegationKey, que concede Storage Blob Delegator. El rol de operador de claves trabaja con claves de cuenta."
   },
   "AZ104-D-036": {
-   "stem": "¿Es verdad cada declaración sobre la red virtual pareando?",
+   "stem": "¿Es verdadera cada afirmación sobre emparejamiento de redes virtuales?",
    "rows": [
-    "Las redes de redes de redes de diferentes regiones pueden ser analizadas.",
-    "VNets en diferentes suscripciones pueden ser analizados.",
-    "Peering rutas de tráfico a través de una puerta de entrada VPN por defecto."
+    "Se pueden emparejar redes virtuales de distintas regiones.",
+    "Se pueden emparejar redes virtuales de distintas suscripciones.",
+    "El emparejamiento enruta el tráfico a través de una puerta de enlace VPN de forma predeterminada."
    ],
    "columns": [
     "Sí",
     "No"
    ],
-   "explanation": "El emparejamiento global conecta redes virtuales (VNets) de distintas regiones y permite vincular redes de distintas suscripciones e inquilinos. El tráfico circula directamente por la red troncal de Microsoft sin pasar por una puerta de enlace."
+   "explanation": "El emparejamiento global conecta redes virtuales entre regiones y el emparejamiento funciona entre suscripciones e inquilinos. El tráfico utiliza directamente la red troncal de Microsoft, sin puerta de enlace."
   },
   "AZ104-D-037": {
-   "stem": "Un administrador debe comprobar si un NSG permite TCP 443 de una VM a una dirección IP. ¿Qué herramienta responde rápidamente?",
+   "stem": "Un administrador necesita comprobar si un NSG permite TCP 443 desde una máquina virtual hacia una dirección IP específica. ¿Qué herramienta responde rápidamente?",
    "options": [
-    "Control de flujo IP",
-    "Problemas de VPN",
+    "IP flow verify",
+    "VPN troubleshoot",
     "Rutas efectivas",
-    "Monitor de conexión"
+    "Connection monitor"
    ],
-   "explanation": "El flujo IP verifica las pruebas de cinco puntos de un paquete contra las reglas del NSG y nombra la regla que lo permite o niega."
+   "explanation": "IP flow verify comprueba los cinco elementos de un paquete según las reglas del NSG e identifica la regla que lo permite o deniega."
   },
   "AZ104-D-038": {
-   "stem": "Una cuenta de usuario fue eliminada por error hace 10 días. ¿Qué puede hacer el administrador?",
+   "stem": "Se eliminó por error una cuenta de usuario hace 10 días. ¿Qué puede hacer el administrador?",
    "options": [
-    "que no hay nada, la eliminación es definitiva",
-    "Restaurarlo de usuarios eliminados",
-    "Deshacerlo del registro de actividad",
-    "Recrear con el mismo objeto ID"
+    "Nada, la eliminación es definitiva",
+    "Restaurarla desde Usuarios eliminados",
+    "Deshacer la operación desde el registro de actividad",
+    "Volver a crearla con el mismo ID de objeto"
    ],
-   "explanation": "Los usuarios eliminados permanecen en un estado de borrado suave durante 30 días y pueden ser restaurados con sus miembros. Una nueva cuenta conseguiría un nuevo ID de objeto."
+   "explanation": "Los usuarios eliminados permanecen en un estado de eliminación temporal durante 30 días y pueden restaurarse junto con sus pertenencias a grupos. Una cuenta nueva recibiría un ID de objeto nuevo."
   },
   "AZ104-D-039": {
-   "stem": "Un grupo de recursos cumple con el objetivo de una política a través de otro control. ¿Cómo se mantiene fuera de los resultados de cumplimiento con esa razón registrada?",
+   "stem": "Un grupo de recursos alcanza el objetivo de una directiva mediante otro control. ¿Cómo se excluye de los resultados de cumplimiento registrando ese motivo?",
    "options": [
-    "Establecer el efecto político de los discapacitados",
-    "Exención, categoría de exención",
-    "Exclusión de la asignación de políticas",
+    "Establecer el efecto de la directiva en Disabled",
+    "Exención, categoría Waiver",
+    "Una exclusión en la asignación de directiva",
     "Exención, categoría Mitigated"
    ],
-   "explanation": "Una exención con los registros Mitigated de categoría que la intención de la política se cumple de otra manera. Waiver significa que el incumplimiento es aceptado, y una exclusión no tiene ninguna razón."
+   "explanation": "Una exención de categoría Mitigated registra que la intención de la directiva se cumple de otra forma. Waiver significa que se acepta el incumplimiento, y una exclusión no registra el motivo."
   },
   "AZ104-D-040": {
-   "stem": "Para la replicación de objetos, ¿qué característica debe ser habilitada en la cuenta de origen solamente?",
+   "stem": "Para la replicación de objetos, ¿qué función debe habilitarse solo en la cuenta de origen?",
    "options": [
-    "Cambio de alimento",
-    "Versión de bloques",
-    "Sitio web de la estadística",
-    "Último seguimiento de acceso"
+    "Fuente de cambios",
+    "Control de versiones de blobs",
+    "Sitio web estático",
+    "Seguimiento del último acceso"
    ],
-   "explanation": "El cambio se alimenta de los registros de fuentes de los cambios a replicar. Se necesita la versión en ambas cuentas."
+   "explanation": "La fuente de cambios del origen registra los cambios que deben replicarse. El control de versiones se necesita en ambas cuentas."
   },
   "AZ104-D-041": {
    "stem": "La página de claves de acceso de un nuevo registro no muestra ningún nombre de usuario o contraseña para iniciar sesión. ¿Por qué?",

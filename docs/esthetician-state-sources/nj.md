@@ -37,7 +37,7 @@ N.J.A.C. 13:28-2.15(b) bars licensees from eyebrow and eyelash tinting, so no pr
 
 ## Questions added from other state banks
 
-`data/universal/esthetician-nj.json` lists 95 general questions of 32 other state banks (barber, cosmetology, esthetician and nail technician) by ID, which
+`data/universal/esthetician-nj.json` lists 95 general questions of 31 other state banks (barber, cosmetology, esthetician and nail technician) by ID, which
 brings the practice bank to 200. The counts above are for the 105 questions of the full-length
 practice exam, which stays as it was: the added questions (IDs `ESTHNJ-X...`) are in the training
 sets and in the three short tests, which split all 200. Each one keeps the evidence and

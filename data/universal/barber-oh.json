@@ -3,6 +3,7 @@
   "bank": [
     "data/barber-co-questions.json",
     "data/barber-in-questions.json",
+    "data/barber-ks-questions.json",
     "data/barber-md-questions.json",
     "data/barber-mi-questions.json",
     "data/barber-nc-questions.json",
@@ -26,7 +27,6 @@
     "data/esthetician-ar-questions.json",
     "data/esthetician-in-questions.json",
     "data/esthetician-ks-questions.json",
-    "data/esthetician-ky-questions.json",
     "data/esthetician-mn-questions.json",
     "data/esthetician-nj-questions.json",
     "data/esthetician-oh-questions.json",
@@ -40,10 +40,11 @@
       "BARBERIN-SAF-011",
       "BARBERMD-CHM-020",
       "BARBERMD-MDSAF-003",
-      "BARBERMI-INF-003",
       "BARBERMI-INF-005",
       "BARBERNC-SCI-013",
       "COSMOCO-INF-036",
+      "COSMOHI-HISAFE-006",
+      "COSMOHI-HISAFE-007",
       "COSMOHI-HISAFE-008",
       "COSMOHI-INF-015",
       "COSMOIN-SAF-026",
@@ -54,7 +55,6 @@
       "ESTHIN-SAF-026",
       "ESTHMN-MNSAF-020",
       "ESTHOH-INF-003",
-      "ESTHOH-INF-021",
       "ESTHOH-INF-034",
       "ESTHVA-VAINF-007",
       "ESTHVA-VAINF-008",
@@ -64,6 +64,7 @@
       "NAILOH-INF-021"
     ],
     "ohBarAnatomy": [
+      "BARBERKS-SCI-024",
       "BARBERNJ-ANA-012",
       "BARBERVA-VASCI-011",
       "COSMOAR-SCI-026",
@@ -81,24 +82,21 @@
       "COSMOOH-ANA-012",
       "COSMOOH-ANA-014",
       "ESTHAL-SKN-005",
-      "ESTHAR-ANA-009",
       "ESTHAR-SKN-014",
       "ESTHMN-DIS-024",
       "ESTHMN-MNPAN-006",
+      "ESTHMN-SKN-001",
       "ESTHNJ-SKN-008",
       "ESTHVA-ANA-006",
-      "NAILOH-ANA-014",
       "NAILOH-ANA-015"
     ],
     "ohBarHair": [
-      "BARBERMD-MDCHM-004",
       "BARBERMD-MDSHA-006",
       "BARBERMD-MDSTY-003",
       "BARBERNC-HAIR-036",
       "BARBERNJ-HAIR-003",
       "BARBERNJ-HAIR-011",
       "BARBERNJ-HAIR-030",
-      "BARBERPA-CHEM-017",
       "BARBERPA-CHEM-019",
       "COSMOAR-HAIR-019",
       "COSMOAR-HAIR-024",
@@ -106,6 +104,7 @@
       "COSMOCO-COSTYLE-001",
       "COSMOIN-COL-018",
       "COSMOIN-COL-023",
+      "COSMOIN-STY-002",
       "COSMOIN-STY-004",
       "COSMOIN-WAV-008",
       "COSMOMI-MICOLOR-002",
@@ -115,15 +114,16 @@
       "COSMONV-CUT-004",
       "COSMONV-CUT-006",
       "COSMONV-REL-005",
+      "COSMOOH-HAR-017",
       "COSMOVA-HAIR-011",
       "COSMOVA-HAIR-035",
       "COSMOVA-HAIR-042"
     ],
     "ohBarChem": [
-      "BARBERNC-SCI-033",
+      "BARBERPA-CHEM-015",
+      "COSMOAR-HAIR-030",
       "COSMONJ-SCI-029",
       "COSMOOH-CHM-001",
-      "COSMOOH-CHM-005",
       "COSMOVA-HAIR-016",
       "COSMOVA-SCI-030",
       "COSMOVA-SCI-035",
@@ -134,19 +134,19 @@
     "ohBarTools": [
       "BARBERCO-COSAFE-018",
       "BARBERMD-MDCUT-008",
+      "BARBERNC-HAIR-025",
       "BARBERNJ-TOOL-003",
       "BARBERNJ-TOOL-005",
-      "COSMOMI-CHM-013",
-      "COSMOMN-CUT-010"
+      "COSMOMI-CHM-013"
     ],
     "ohBarSkin": [
       "BARBERIN-SKN-004",
       "BARBERNC-FACE-012",
       "BARBERNC-FACE-014",
       "BARBERNC-FACE-015",
-      "BARBERNJ-FACE-010",
+      "COSMOVA-SKN-008",
       "ESTHKS-SERV-005",
-      "ESTHKY-KYSKIN-005"
+      "ESTHMN-MNSKN-004"
     ]
   },
   "review": null

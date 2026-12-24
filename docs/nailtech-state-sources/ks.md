@@ -167,7 +167,7 @@ Questions appear in bank order. K.S.A. references are to the board's law book. K
 
 ## Questions added from other state banks
 
-`data/universal/nailtech-ks.json` lists 100 general questions of 35 other state banks (barber, cosmetology, esthetician and nail technician) by ID, which
+`data/universal/nailtech-ks.json` lists 100 general questions of 34 other state banks (barber, cosmetology, esthetician and nail technician) by ID, which
 brings the practice bank to 200. The counts above are for the 100 questions of the full-length
 practice exam, which stays as it was: the added questions (IDs `NAILKS-X...`) are in the training
 sets and in the three short tests, which split all 200. Each one keeps the evidence and

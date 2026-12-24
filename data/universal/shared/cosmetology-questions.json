@@ -121,6 +121,21 @@
  },
  {
   "type": "BARBER",
+  "state": "IN",
+  "questionId": "BARBERIN-SKN-005",
+  "category": "inBarSkin",
+  "question": "Which electric current is believed to improve muscle tone?",
+  "optionA": "Faradic",
+  "optionB": "Galvanic",
+  "optionC": "Static",
+  "optionD": "High-frequency",
+  "correctAnswer": "A",
+  "correctIndex": 0,
+  "explanation": "Faradic current is a weak alternating current believed to improve muscle tone.",
+  "sourceQuestionId": "BARBERIN-SKN-005"
+ },
+ {
+  "type": "BARBER",
   "state": "KS",
   "questionId": "BARBERKS-HAIR-037",
   "category": "ksBarHair",
@@ -242,6 +257,21 @@
  {
   "type": "BARBER",
   "state": "MD",
+  "questionId": "BARBERMD-MDCHM-013",
+  "category": "mdBarChemical",
+  "question": "Which relaxer ingredient makes a product a lye relaxer?",
+  "optionA": "Calcium hydroxide",
+  "optionB": "Guanidine carbonate",
+  "optionC": "Lithium hydroxide",
+  "optionD": "Sodium hydroxide",
+  "correctAnswer": "D",
+  "correctIndex": 3,
+  "explanation": "Sodium hydroxide is the lye relaxer. Guanidine carbonate with calcium hydroxide is no-lye.",
+  "sourceQuestionId": "BARBERMD-MDCHM-013"
+ },
+ {
+  "type": "BARBER",
+  "state": "MD",
   "questionId": "BARBERMD-MDCON-002",
   "category": "mdBarConsult",
   "question": "A client has used box color at home. Which additive in it may react with professional haircolor?",
@@ -313,21 +343,6 @@
   "correctIndex": 3,
   "explanation": "Blowing from the scalp to the ends avoids damage to the cuticle.",
   "sourceQuestionId": "BARBERMD-MDSTY-003"
- },
- {
-  "type": "BARBER",
-  "state": "MD",
-  "questionId": "BARBERMD-TOO-015",
-  "category": "mdBarSafety",
-  "question": "Which device compares the current in the hot and neutral wires and trips when they differ too much?",
-  "optionA": "Circuit breaker",
-  "optionB": "Ground fault interrupter",
-  "optionC": "Fuse",
-  "optionD": "Surge protector",
-  "correctAnswer": "B",
-  "correctIndex": 1,
-  "explanation": "A ground fault interrupter trips when the two currents differ by more than a safe value. A breaker or fuse protects against thermal overload.",
-  "sourceQuestionId": "BARBER-TOO-015"
  },
  {
   "type": "BARBER",
@@ -436,21 +451,6 @@
  },
  {
   "type": "BARBER",
-  "state": "NC",
-  "questionId": "BARBERNC-TOOL-006",
-  "category": "ncBarTools",
-  "question": "What does the voltage of an electric tool describe?",
-  "optionA": "The rate of electron flow",
-  "optionB": "The power the tool uses",
-  "optionC": "The resistance of the wire",
-  "optionD": "The push on the electrons",
-  "correctAnswer": "D",
-  "correctIndex": 3,
-  "explanation": "Voltage is the push that makes electrons flow. A complete circuit is also needed.",
-  "sourceQuestionId": "BARBERNC-TOOL-006"
- },
- {
-  "type": "BARBER",
   "state": "NJ",
   "questionId": "BARBERNJ-ANA-012",
   "category": "njBarScience",
@@ -463,21 +463,6 @@
   "correctIndex": 1,
   "explanation": "Canities is the technical term for grayness of the hair. Split ends are called trichoptilosis.",
   "sourceQuestionId": "BARBER-ANA-012"
- },
- {
-  "type": "BARBER",
-  "state": "NJ",
-  "questionId": "BARBERNJ-FACE-010",
-  "category": "njBarFacial",
-  "question": "Which mask ingredient is added to soothe the skin?",
-  "optionA": "Kaolin",
-  "optionB": "Talc",
-  "optionC": "Allantoin",
-  "optionD": "Alcohol",
-  "correctAnswer": "C",
-  "correctIndex": 2,
-  "explanation": "Allantoin soothes and conditions the skin. Kaolin and talc absorb excess oil.",
-  "sourceQuestionId": "BARBERNJ-FACE-010"
  },
  {
   "type": "BARBER",
@@ -617,21 +602,6 @@
  {
   "type": "BARBER",
   "state": "PA",
-  "questionId": "BARBERPA-CHEM-017",
-  "category": "paBarChemical",
-  "question": "In a perm wrap, what should the width of each main section of hair match?",
-  "optionA": "Hair length",
-  "optionB": "Rod diameter",
-  "optionC": "Rod length",
-  "optionD": "End paper width",
-  "correctAnswer": "C",
-  "correctIndex": 2,
-  "explanation": "The section is as wide as the rod is long. The smaller subsection for each rod matches the diameter of the rod.",
-  "sourceQuestionId": "BARBERPA-CHEM-017"
- },
- {
-  "type": "BARBER",
-  "state": "PA",
   "questionId": "BARBERPA-CHEM-019",
   "category": "paBarChemical",
   "question": "How does a vegetable dye such as henna color the hair?",
@@ -658,6 +628,21 @@
   "correctIndex": 3,
   "explanation": "The ampere is the unit for current. Watts measure power, and voltage is the push behind the current.",
   "sourceQuestionId": "BARBER-TOO-016"
+ },
+ {
+  "type": "BARBER",
+  "state": "PA",
+  "questionId": "BARBERPA-SAFE-024",
+  "category": "paBarSafety",
+  "question": "What does an autoclave use to sterilize metal implements?",
+  "optionA": "Moist heat",
+  "optionB": "Chemical vapor",
+  "optionC": "Dry heat",
+  "optionD": "Ultraviolet light",
+  "correctAnswer": "A",
+  "correctIndex": 0,
+  "explanation": "An autoclave relies on moist heat. Steam trapped in the sealed chamber raises the temperature above the boiling point of water.",
+  "sourceQuestionId": "BARBERPA-SAFE-024"
  },
  {
   "type": "BARBER",
@@ -778,21 +763,6 @@
   "correctIndex": 3,
   "explanation": "Once the whole head is curled, the hair is left to cool completely. It is then brushed or combed into the style.",
   "sourceQuestionId": "COSMOCO-COSTYLE-001"
- },
- {
-  "type": "COSMO",
-  "state": "CO",
-  "questionId": "COSMOCO-INF-036",
-  "category": "psiSafety",
-  "question": "Disinfectants are intended for use on:",
-  "optionA": "Skin, hair and nails",
-  "optionB": "Porous towels, capes and linens",
-  "optionC": "Open cuts and abrasions",
-  "optionD": "Hard, nonporous surfaces",
-  "correctAnswer": "D",
-  "correctIndex": 3,
-  "explanation": "Disinfectants are pesticides for tools, counters and chairs and are never applied to the body. Skin gets an antiseptic and fabrics get laundered.",
-  "sourceQuestionId": "COSMO-INF-036"
  },
  {
   "type": "COSMO",
@@ -992,6 +962,21 @@
  {
   "type": "COSMO",
   "state": "IN",
+  "questionId": "COSMOIN-REL-004",
+  "category": "inRelaxing",
+  "question": "A client is about to get a hydroxide relaxer. How should her hair be prepared?",
+  "optionA": "Not shampooed, and lightly misted",
+  "optionB": "Not shampooed, and fully dry",
+  "optionC": "Shampooed, and fully dry",
+  "optionD": "Shampooed, and towel-dried",
+  "correctAnswer": "B",
+  "correctIndex": 1,
+  "explanation": "The hair is not shampooed, to avoid scalp irritation. The hair and scalp must be completely dry before the relaxer goes on.",
+  "sourceQuestionId": "COSMOIN-REL-004"
+ },
+ {
+  "type": "COSMO",
+  "state": "IN",
   "questionId": "COSMOIN-SAF-026",
   "category": "inSafety",
   "question": "A client wears a neck strip and a fastened haircutting cape. What is the next step in draping her?",
@@ -1097,21 +1082,6 @@
  {
   "type": "COSMO",
   "state": "KY",
-  "questionId": "COSMOKY-KYNAIL-006",
-  "category": "psiNails",
-  "question": "A set of acrylic nails has hardened. Which leftover substance is known to cause an allergic rash?",
-  "optionA": "Monomer",
-  "optionB": "Polymer",
-  "optionC": "Acetone",
-  "optionD": "Dehydrator",
-  "correctAnswer": "A",
-  "correctIndex": 0,
-  "explanation": "Curing of methacrylate monomers is often incomplete, and the residual monomer can cause allergic contact dermatitis. The EPA guide says powder MMA polymers are considered safer than liquid MMA monomer because they do not penetrate the skin.",
-  "sourceQuestionId": "COSMOKY-KYNAIL-006"
- },
- {
-  "type": "COSMO",
-  "state": "KY",
   "questionId": "COSMOKY-NAL-010",
   "category": "psiNails",
   "question": "Per EPA guidance, which order of steps treats a foot spa basin after each client?",
@@ -1138,6 +1108,21 @@
   "correctIndex": 0,
   "explanation": "Permanent color reaches the cortex and stays there. Color that stays on the cuticle surface washes out after a number of shampoos.",
   "sourceQuestionId": "COSMOMI-MICOLOR-002"
+ },
+ {
+  "type": "COSMO",
+  "state": "MI",
+  "questionId": "COSMOMI-MICOLOR-008",
+  "category": "psiColor",
+  "question": "Which ingredient is a primary intermediate, a pigment former, in permanent haircolor?",
+  "optionA": "Resorcinol",
+  "optionB": "Ammonia",
+  "optionC": "Para-aminophenol",
+  "optionD": "Hydrogen peroxide",
+  "correctAnswer": "C",
+  "correctIndex": 2,
+  "explanation": "Para-phenylenediamine, para-toluenediamine and para-aminophenol are the primary intermediates. Hydrogen peroxide supplies the oxygen, ammonia raises the pH, and resorcinol is a separate ingredient.",
+  "sourceQuestionId": "COSMOMI-MICOLOR-008"
  },
  {
   "type": "COSMO",
@@ -1457,17 +1442,17 @@
  {
   "type": "COSMO",
   "state": "OH",
-  "questionId": "COSMOOH-CHM-005",
-  "category": "ohChemistry",
-  "question": "A cream holds oil and water together with a binder such as soap or gum. Which type of mixture is it?",
-  "optionA": "A solution",
-  "optionB": "An emulsion",
-  "optionC": "A suspension",
-  "optionD": "A compound",
+  "questionId": "COSMOOH-HAR-017",
+  "category": "ohHair",
+  "question": "Dark hair passes through stages as it lightens. Which stage is the last and lightest?",
+  "optionA": "Gold",
+  "optionB": "Pale yellow",
+  "optionC": "Red-gold",
+  "optionD": "White",
   "correctAnswer": "B",
   "correctIndex": 1,
-  "explanation": "Creams are emulsions: substances that will not mix are held together by a binder, or emulsifier. A solution is fully dissolved, a suspension settles out and a compound is chemically bonded.",
-  "sourceQuestionId": "COSMO-CHM-006"
+  "explanation": "Hair lightens from black through brown, red, red-gold and gold to pale yellow. Pale yellow is the last stage.",
+  "sourceQuestionId": "COSMOOH-HAR-017"
  },
  {
   "type": "COSMO",
@@ -1862,6 +1847,21 @@
  {
   "type": "ESTH",
   "state": "MN",
+  "questionId": "ESTHMN-MNPMU-006",
+  "category": "mnEstpMakeup",
+  "question": "When applying individual false lashes, where does the first upper lash go?",
+  "optionA": "At the inner corner",
+  "optionB": "At the outer corner",
+  "optionC": "At the longest natural lash",
+  "optionD": "At the center of the lid",
+  "correctAnswer": "B",
+  "correctIndex": 1,
+  "explanation": "Place the first lash at the outer corner, then work side by side toward the inner corner.",
+  "sourceQuestionId": "ESTHMN-MNPMU-006"
+ },
+ {
+  "type": "ESTH",
+  "state": "MN",
   "questionId": "ESTHMN-MNSAF-010",
   "category": "mnEstSafety",
   "question": "Soaps and detergents contain surfactants. What does a surfactant do to water?",
@@ -1888,21 +1888,6 @@
   "correctIndex": 0,
   "explanation": "Staph skin infections may start as folliculitis and lead to furuncles, or to deeper abscesses called carbuncles.",
   "sourceQuestionId": "ESTHMN-MNSAF-020"
- },
- {
-  "type": "ESTH",
-  "state": "NJ",
-  "questionId": "ESTHNJ-CHM-009",
-  "category": "njEstScience",
-  "question": "Glycolic and lactic acids belong to which group of exfoliants?",
-  "optionA": "Beta hydroxy acids",
-  "optionB": "Alpha hydroxy acids",
-  "optionC": "Proteolytic enzymes",
-  "optionD": "Retinoids",
-  "correctAnswer": "B",
-  "correctIndex": 1,
-  "explanation": "Glycolic and lactic acids are the main AHAs in cosmetics. How safe and effective an AHA product is depends on its concentration, its pH and how long it stays on.",
-  "sourceQuestionId": "ESTH-CHM-009"
  },
  {
   "type": "ESTH",
@@ -2326,21 +2311,6 @@
  },
  {
   "type": "NAILTECH",
-  "state": "CO",
-  "questionId": "NAILCO-TOO-004",
-  "category": "psiNails",
-  "question": "A client has a hangnail. Which implement does a standard manicure text assign to removing it?",
-  "optionA": "Cuticle knife",
-  "optionB": "Nail scissors",
-  "optionC": "Toenail clippers",
-  "optionD": "Cuticle nipper",
-  "correctAnswer": "D",
-  "correctIndex": 3,
-  "explanation": "The cuticle nipper removes hangnails and dead skin around the cuticle. The same text gives the cuticle knife to moulding back the cuticle, and scissors and clippers to cutting the nails.",
-  "sourceQuestionId": "NAIL-TOO-004"
- },
- {
-  "type": "NAILTECH",
   "state": "IN",
   "questionId": "NAILIN-INSERV-005",
   "category": "inNailServices",
@@ -2428,21 +2398,6 @@
   "correctIndex": 1,
   "explanation": "Cuticle remover is caustic. It is applied sparingly with a cotton wool bud and is not spread onto the surrounding skin.",
   "sourceQuestionId": "NAILKY-KYNAIL-004"
- },
- {
-  "type": "NAILTECH",
-  "state": "KY",
-  "questionId": "NAILKY-MAN-012",
-  "category": "psiSkin",
-  "question": "In a foot massage, the thumbs rub in deep circles over the sole. Which movement is this?",
-  "optionA": "Petrissage",
-  "optionB": "Tapotement",
-  "optionC": "Friction",
-  "optionD": "Effleurage",
-  "correctAnswer": "C",
-  "correctIndex": 2,
-  "explanation": "Friction is deep, circular rubbing. Petrissage is kneading and squeezing.",
-  "sourceQuestionId": "NAIL-MAN-012"
  },
  {
   "type": "NAILTECH",
@@ -2548,21 +2503,6 @@
   "correctIndex": 2,
   "explanation": "Primers help acrylic overlays adhere to the nail and may contain methacrylic acid. Overexposure may burn the eyes and skin.",
   "sourceQuestionId": "NAILMN-ART-007"
- },
- {
-  "type": "NAILTECH",
-  "state": "MN",
-  "questionId": "NAILMN-PAN-003",
-  "category": "mnpNailAnalysis",
-  "question": "A client's record card says onychophagy. What does it describe?",
-  "optionA": "Nail overgrowth",
-  "optionB": "White spots",
-  "optionC": "Split nails",
-  "optionD": "Nail biting",
-  "correctAnswer": "D",
-  "correctIndex": 3,
-  "explanation": "Onychophagy is the technical name for nail biting.",
-  "sourceQuestionId": "NAILMN-PAN-003"
  },
  {
   "type": "NAILTECH",
@@ -2818,6 +2758,21 @@
   "correctIndex": 0,
   "explanation": "Nail wrapping strengthens soft and fragile nails.",
   "sourceQuestionId": "NAILOH-SVC-026"
+ },
+ {
+  "type": "NAILTECH",
+  "state": "OH",
+  "questionId": "NAILOH-TLS-003",
+  "category": "ohNailTools",
+  "question": "Household alternating current in the United States is rated at how many cycles per second?",
+  "optionA": "50",
+  "optionB": "110",
+  "optionC": "60",
+  "optionD": "120",
+  "correctAnswer": "C",
+  "correctIndex": 2,
+  "explanation": "The current reverses direction 120 times a second. Two reversals make one cycle, so that is 60 cycles.",
+  "sourceQuestionId": "NAILOH-TLS-003"
  },
  {
   "type": "NAILTECH",

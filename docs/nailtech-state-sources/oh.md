@@ -47,7 +47,7 @@ The [item references](../../tools/nailtech/states/nailtech-oh/sources.md) docume
 
 ## Questions added from other state banks
 
-`data/universal/nailtech-oh.json` lists 100 general questions of 38 other state banks (barber, cosmetology, esthetician and nail technician) by ID, which
+`data/universal/nailtech-oh.json` lists 100 general questions of 36 other state banks (barber, cosmetology, esthetician and nail technician) by ID, which
 brings the practice bank to 200. The counts above are for the 100 questions of the full-length
 practice exam, which stays as it was: the added questions (IDs `NAILOH-X...`) are in the training
 sets and in the three short tests, which split all 200. Each one keeps the evidence and

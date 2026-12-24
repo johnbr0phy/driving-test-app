@@ -44,7 +44,7 @@ Maryland's rule sets an EPA-registered, hospital-grade tuberculocidal disinfecta
 
 ## Questions added from other state banks
 
-`data/universal/barber-md.json` lists 100 general questions of 31 other state banks (barber, cosmetology, esthetician and nail technician) by ID, which
+`data/universal/barber-md.json` lists 100 general questions of 32 other state banks (barber, cosmetology, esthetician and nail technician) by ID, which
 brings the practice bank to 200. The counts above are for the 100 questions of the full-length
 practice exam, which stays as it was: the added questions (IDs `BARBERMD-X...`) are in the training
 sets and in the three short tests, which split all 200. Each one keeps the evidence and

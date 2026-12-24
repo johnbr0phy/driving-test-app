@@ -753,7 +753,7 @@
    "explanation": "Los libros de trabajo (workbooks) son libros de Azure utilizados para visualizar datos e interactuar con ellos en Sentinel. Las reglas de análisis detectan amenazas y los conectores de datos incorporan información."
   },
   "SC900-T2-023": {
-   "stem": "Las etiquetas de confidencialidad pueden aplicar configuraciones de privacidad y uso compartido externo a ¿cuáles de estos contenedores?",
+   "stem": "¿A cuáles de estos contenedores pueden aplicar las etiquetas de confidencialidad configuraciones de privacidad y uso compartido externo?",
    "options": [
     "Suscripciones de Azure y grupos de recursos",
     "Controladores de dominio",
@@ -1895,216 +1895,216 @@
    "explanation": "La detección electrónica (eDiscovery) identifica y entrega información almacenada electrónicamente que puede utilizarse como prueba en investigaciones y casos legales."
   },
   "SC900-D-082": {
-   "stem": "Para cada declaración sobre Azure Key Vault, seleccione Sí si es verdad o No si es falso.",
+   "stem": "Por cada afirmación sobre Azure Key Vault, selecciona Sí si es verdadera o No si es falsa.",
    "rows": [
     "Key Vault puede almacenar secretos como contraseñas.",
-    "El acceso a la Key Vault puede ser controlado con Azure RBAC.",
-    "Key Vault almacena imágenes de disco de máquina virtual.",
-    "Key Vault filtra el tráfico de red a máquinas virtuales."
+    "El acceso a Key Vault puede controlarse con Azure RBAC.",
+    "Key Vault almacena imágenes de discos de máquinas virtuales.",
+    "Key Vault filtra el tráfico de red hacia máquinas virtuales."
    ],
    "columns": [
     "Sí",
     "No"
    ],
-   "explanation": "Key Vault almacena secretos, claves y certificados, controles que pueden utilizarlos y los sirve a aplicaciones autorizadas cuando sea necesario. Filtrar tráfico de red es un trabajo para NSGs y Azure Firewall."
+   "explanation": "Key Vault almacena secretos, claves y certificados, controla quién puede usarlos y los proporciona a las aplicaciones autorizadas cuando los necesitan. Filtrar tráfico de red es función de los NSG y Azure Firewall."
   },
   "SC900-D-083": {
-   "stem": "En Microsoft Sentinel, ¿qué grupos relacionaron alertas juntas para que un analista investigara?",
+   "stem": "En Microsoft Sentinel, ¿qué agrupa alertas relacionadas para que un analista las investigue?",
    "options": [
     "Un libro de trabajo",
-    "Una lista de vigilancia",
+    "Una lista de seguimiento",
     "Un conector de datos",
     "Un incidente"
    ],
-   "explanation": "Las alertas que se relacionan con el mismo ataque se agrupan en un incidente, que es lo que los analistas asignan, investigan y cierran."
+   "explanation": "Las alertas relacionadas con el mismo ataque se agrupan en un incidente, que los analistas asignan, investigan y cierran."
   },
   "SC900-D-084": {
-   "stem": "Una política de DLP debe detener a los usuarios copiando archivos sensibles a las unidades USB. ¿Qué ubicación debe incluir la política?",
+   "stem": "Una directiva DLP debe impedir a los usuarios copiar archivos sensibles a unidades USB. ¿Qué ubicación debe incluir la directiva?",
    "options": [
-    "Correo electrónico de intercambio",
-    "Dispositivos (punto final DLP)",
-    "Sitios SharePoint",
-    "Los equipos chats"
+    "Correo electrónico de Exchange",
+    "Dispositivos (DLP de punto de conexión)",
+    "Sitios de SharePoint",
+    "Chats de Teams"
    ],
-   "explanation": "Endpoint DLP extiende políticas a dispositivos Windows y macOS, donde puede auditar o bloquear acciones tales como copiar a medios extraíbles."
+   "explanation": "DLP de punto de conexión amplía las directivas a dispositivos Windows y macOS donde puede auditar o bloquear acciones como copiar a medios extraíbles."
   },
   "SC900-D-085": {
-   "stem": "¿Qué servicio de identidad funciona tradicionalmente en sus propios controladores de dominio?",
+   "stem": "¿Qué servicio de identidad ejecutan tradicionalmente las organizaciones en sus propios controladores de dominio?",
    "options": [
     "Microsoft Entra Domain Services",
     "Microsoft Entra ID",
-    "Servicios de dominio de directorio activo",
+    "Active Directory Domain Services",
     "Azure Key Vault"
    ],
-   "explanation": "Active Directory Domain Services (AD DS) funciona con controladores de dominio en locales. Microsoft Entra ID es el servicio de identidad de nube de Microsoft."
+   "explanation": "Active Directory Domain Services (AD DS) se ejecuta en controladores de dominio locales. Microsoft Entra ID es el servicio de identidad en la nube de Microsoft."
   },
   "SC900-D-086": {
-   "stem": "Con contraseña hash sync, un usuario reajusta su contraseña en la nube. ¿Cuál función envía la nueva contraseña de nuevo a Active Directory en el local?",
+   "stem": "Con sincronización de hash de contraseñas, una usuaria restablece su contraseña en la nube. ¿Qué función envía la nueva contraseña de vuelta a Active Directory local?",
    "options": [
-    "La lista de contraseñas prohibidas a nivel mundial",
-    "Autenticación paso a paso",
-    "Recusar contraseña",
-    "Un solo signo sin costura"
+    "La lista global de contraseñas prohibidas",
+    "Autenticación de paso a través",
+    "Escritura diferida de contraseñas",
+    "Inicio de sesión único sin inconvenientes (Seamless SSO)"
    ],
-   "explanation": "El anotación de contraseñas escribe cambios de contraseña hechos en Microsoft Entra ID de nuevo al directorio on-premises, así que ambos se mantienen iguales. La autenticación de paso a través sólo valida contraseñas en el inicio de sesión."
+   "explanation": "La escritura diferida de contraseñas escribe los cambios de contraseña realizados en Microsoft Entra ID en el directorio local para mantener ambos sincronizados. La autenticación de paso a través solo valida contraseñas al iniciar sesión."
   },
   "SC900-D-087": {
-   "stem": "La protección de identificación marca la cuenta de un usuario de la nube para las credenciales filtradas. ¿Qué remedia ese riesgo de usuario?",
+   "stem": "ID Protection marca la cuenta de un usuario de la nube por credenciales filtradas. ¿Qué corrige ese riesgo de usuario?",
    "options": [
-    "Un reinicio seguro de contraseña",
-    "Iniciándose desde un nuevo dispositivo",
-    "Remoción de los métodos MFA del usuario",
-    "Agregar el usuario a un nuevo grupo"
+    "Un restablecimiento seguro de contraseña",
+    "Iniciar sesión desde un dispositivo nuevo",
+    "Eliminar los métodos de MFA del usuario",
+    "Agregar al usuario a un grupo nuevo"
    ],
-   "explanation": "Las credenciales conducidas significa que la contraseña actual es conocida por los atacantes, por lo que la fijación es un reset seguro de contraseña."
+   "explanation": "Credenciales filtradas significa que los atacantes conocen la contraseña actual, por lo que la solución es un restablecimiento seguro de contraseña. Cambiar dispositivos o grupos mantiene vigente la contraseña expuesta."
   },
   "SC900-D-088": {
-   "stem": "Para cada declaración sobre Microsoft Defender for Cloud Apps, seleccione Sí si es verdad o No si es falso.",
+   "stem": "Por cada afirmación sobre Microsoft Defender for Cloud Apps, selecciona Sí si es verdadera o No si es falsa.",
    "rows": [
-    "Es un corredor de seguridad de acceso a la nube (CASB).",
-    "Puede descubrir la sombra de TI de los registros de firewall.",
-    "Reemplaza el Conditional Access para el control de entrada.",
-    "Protege controladores de dominio en locales."
+    "Es un agente de seguridad de acceso a la nube (CASB).",
+    "Puede descubrir TI en la sombra a partir de registros de firewall.",
+    "Sustituye el acceso condicional para controlar inicios de sesión.",
+    "Protege controladores de dominio locales."
    ],
    "columns": [
     "Sí",
     "No"
    ],
-   "explanation": "Defender for Cloud Apps es un CASB que descubre el uso de aplicaciones cloud, Microsoft y no Microsoft por igual, da visibilidad en aplicaciones y controles sancionados a través de Conditional Access App Control, que funciona con Conditional Access en lugar de reemplazarlo. Los controladores de dominio en locales son el trabajo de Defender for Identity."
+   "explanation": "Defender for Cloud Apps es un CASB que descubre el uso de aplicaciones en la nube, tanto de Microsoft como de otros proveedores, ofrece visibilidad en aplicaciones autorizadas y controla sesiones mediante Conditional Access App Control, que funciona con acceso condicional en lugar de reemplazarlo. Los controladores de dominio locales corresponden a Defender for Identity."
   },
   "SC900-D-089": {
-   "stem": "Un administrador debe averiguar quién borró un archivo SharePoint el mes pasado. ¿Qué debe buscar el administrador?",
+   "stem": "Un administrador debe averiguar quién eliminó un archivo de SharePoint el mes pasado. ¿Dónde debe buscar?",
    "options": [
-    "El portal Service Trust Portal",
-    "Explorador de contenidos",
+    "Service Trust Portal",
+    "Explorador de contenido",
     "Compliance Manager",
-    "El diario de auditoría unificado"
+    "Registro unificado de auditoría"
    ],
-   "explanation": "El registro de auditoría unificado registra miles de actividades de usuario y administración en todos los servicios de Microsoft, incluyendo borraciones de archivos, y puede ser buscado en el portal Purview."
+   "explanation": "El registro unificado de auditoría registra miles de actividades de usuarios y administradores de distintos servicios de Microsoft, incluidas eliminaciones de archivos, y puede consultarse en el portal de Purview."
   },
   "SC900-D-090": {
-   "stem": "Una regla de cortafuegos permite que los servidores en una subred alcancen sólo *.contoso.com sobre HTTPS. ¿Qué clase de regla de cortafuegos Azure es este?",
+   "stem": "Una regla de firewall permite a los servidores de una subred acceder solo a *.contoso.com mediante HTTPS. ¿Qué tipo de regla de Azure Firewall es esta?",
    "options": [
     "Una regla DNAT",
     "Una regla de red",
     "Una regla de aplicación",
-    "Una norma de seguridad del NSG"
+    "Una regla de seguridad de NSG"
    ],
-   "explanation": "Las reglas de aplicación filtran el tráfico saliente por nombres de dominio completos y admiten comodines. Las reglas de red filtran por dirección IP, puerto y protocolo. Las reglas DNAT traducen las direcciones del tráfico entrante."
+   "explanation": "Las reglas de aplicación filtran tráfico saliente por nombre de dominio completamente calificado, incluidos los comodines. Las reglas de red filtran por dirección IP, puerto y protocolo, y las reglas DNAT traducen tráfico entrante."
   },
   "SC900-D-091": {
-   "stem": "¿Qué función Defender for Cloud puede ejecutar automáticamente una aplicación Logic cuando aparece una nueva recomendación o alerta?",
+   "stem": "¿Qué función de Defender for Cloud puede ejecutar automáticamente una aplicación lógica cuando aparece una alerta o recomendación nueva?",
    "options": [
-    "Automatización del flujo de trabajo",
-    "Explorador de seguridad en la nube",
-    "Análisis de la ruta de ataque",
-    "Puntaje seguro"
+    "Automatización de flujos de trabajo",
+    "Cloud security explorer",
+    "Análisis de rutas de ataque",
+    "Puntuación de seguridad"
    ],
-   "explanation": "La automatización de flujos de trabajo activa Logic Apps sobre recomendaciones, alertas y cambios de cumplimiento regulatorios, y está disponible en la CSPM de la Fundación."
+   "explanation": "La automatización de flujos de trabajo desencadena Logic Apps ante recomendaciones, alertas y cambios de cumplimiento normativo, y está disponible en Foundational CSPM."
   },
   "SC900-D-092": {
-   "stem": "Para cada declaración sobre retención en Microsoft Purview, seleccione Sí si es verdad o No si es falso.",
+   "stem": "Por cada afirmación acerca de retención en Microsoft Purview, selecciona Sí si es verdadera o No si es falsa.",
    "rows": [
-    "Los ajustes de retención pueden retener, eliminar o retener el contenido.",
+    "Las configuraciones de retención pueden conservar, eliminar, o conservar y después eliminar contenido.",
     "Una etiqueta de retención se aplica a toda una ubicación a la vez.",
-    "Un artículo eliminado que aún está bajo retención se elimina de una vez por la vez.",
-    "Las etiquetas de retención se pueden aplicar automáticamente por política."
+    "Un elemento eliminado que sigue sujeto a retención se elimina definitivamente de inmediato.",
+    "Las etiquetas de retención pueden aplicarse automáticamente mediante directivas."
    ],
    "columns": [
     "Sí",
     "No"
    ],
-   "explanation": "La configuración de retención puede retener solamente, eliminar solamente, o retener y luego eliminar. Una política de retención cubre lugares enteros, mientras que una etiqueta de retención se aplica a los artículos individuales, por los usuarios o automáticamente por una política de aplicación automática. Un artículo eliminado en retención se mantiene en un lugar seguro hasta que el período termina."
+   "explanation": "Las configuraciones de retención permiten conservar solo, eliminar solo o conservar y después eliminar. Una directiva de retención cubre ubicaciones completas, mientras que una etiqueta se aplica a elementos individuales, por parte de usuarios o automáticamente mediante una directiva de aplicación automática. Un elemento eliminado sujeto a retención se conserva en una ubicación segura hasta que termine el período."
   },
   "SC900-D-093": {
-   "stem": "Un sitio de descarga publica un hash junto a cada archivo. ¿Qué puede confirmar un usuario con él?",
+   "stem": "Un sitio de descargas publica un hash junto a cada archivo. ¿Qué puede comprobar un usuario con él?",
    "options": [
-    "Que el archivo no tiene virus",
-    "Que el archivo no fue cambiado",
-    "Quien escribió el archivo",
-    "Que el archivo está encriptado"
+    "Que el archivo no tenga virus",
+    "Que el archivo no haya sido modificado",
+    "Quién escribió el archivo",
+    "Que el archivo esté cifrado"
    ],
-   "explanation": "Si el hash del archivo descargado coincide con el publicado, el archivo es el mismo que el original. Un hash coincidente no dice nada acerca de quién lo escribió o si el original era seguro."
+   "explanation": "Si el hash del archivo descargado coincide con el publicado, el archivo es igual al original. Un hash coincidente no indica quién lo escribió ni si el archivo original era seguro."
   },
   "SC900-D-094": {
-   "stem": "¿Qué método permite a los usuarios iniciar sesión en Microsoft Entra ID con un certificado X.509 en una tarjeta inteligente?",
+   "stem": "¿Qué método permite a los usuarios iniciar sesión en Microsoft Entra ID mediante un certificado X.509 en una tarjeta inteligente?",
    "options": [
     "Windows Hello for Business",
-    "OATH tokens software",
-    "A Temporary Access Pass",
-    "Autentificación basada en certificados"
+    "Tokens OATH de software",
+    "Un pase de acceso temporal",
+    "Autenticación basada en certificados"
    ],
-   "explanation": "La autenticación basada en certificados muestra a los usuarios directamente con un certificado X.509, por ejemplo en una tarjeta inteligente, contra Microsoft Entra ID."
+   "explanation": "La autenticación basada en certificados permite a los usuarios iniciar sesión directamente en Microsoft Entra ID con un certificado X.509, por ejemplo en una tarjeta inteligente."
   },
   "SC900-D-095": {
-   "stem": "Un usuario debe gestionar máquinas virtuales en una suscripción a Azure. ¿Qué tipo de papel debe asignarse?",
+   "stem": "Un usuario debe administrar máquinas virtuales en una suscripción de Azure. ¿Qué tipo de rol se debe asignar?",
    "options": [
-    "Un grupo de rol de Microsoft Purview",
+    "Un grupo de roles de Microsoft Purview",
     "Un rol de Azure RBAC",
-    "Política de Conditional Access",
-    "Un papel de Microsoft Entra"
+    "Una directiva de acceso condicional",
+    "Un rol de Microsoft Entra"
    ],
-   "explanation": "El control de acceso basado en roles Azure rige acciones sobre recursos Azure como máquinas virtuales, en un ámbito como una suscripción. Los roles de Microsoft Entra rigen objetos de directorio como usuarios y aplicaciones."
+   "explanation": "El control de acceso basado en roles de Azure regula acciones sobre recursos de Azure, como máquinas virtuales, en ámbitos como una suscripción. Los roles de Microsoft Entra regulan objetos de directorio, como usuarios y aplicaciones."
   },
   "SC900-D-096": {
-   "stem": "¿Qué informes en el portal Defender, escrito por investigadores de seguridad de Microsoft, también muestran si una amenaza emergente afecta a su propia organización?",
+   "stem": "¿Qué informes del portal de Defender escritos por investigadores de seguridad de Microsoft también muestran si una amenaza emergente afecta a tu propia organización?",
    "options": [
-    "Registros de registros de auditoría",
-    "Evaluaciones del Administrador de Cumplimiento",
+    "Búsquedas de registros de auditoría",
+    "Evaluaciones de Compliance Manager",
     "Informes de análisis de amenazas",
-    "Recomendaciones de puntuación seguras"
+    "Recomendaciones de puntuación de seguridad"
    ],
-   "explanation": "Informes de análisis de amenazas describen amenazas, actores y técnicas, y agregan datos de su entorno para mostrar si usted está afectado y si las protecciones están en su lugar."
+   "explanation": "Los informes de análisis de amenazas describen amenazas, actores y técnicas, y agregan datos de tu entorno para mostrar si estás afectado y si existen protecciones."
   },
   "SC900-D-097": {
-   "stem": "Una empresa debe mantener los registros de auditoría de ciertos usuarios durante 10 años. ¿Qué necesita además de Auditoría (Premium)?",
+   "stem": "Una empresa debe conservar los registros de auditoría de determinados usuarios durante 10 años. ¿Qué necesita además de Audit (Premium)?",
    "options": [
-    "Una etiqueta de retención en cada buzón de correo",
-    "Una licencia Defender XDR",
-    "Un soporte de eDiscovery en el registro de auditoría",
-    "Una licencia adicional de retención de 10 años"
+    "Una etiqueta de retención en cada buzón",
+    "Una licencia de Defender XDR",
+    "Una retención de eDiscovery en el registro de auditoría",
+    "Una licencia complementaria de retención durante 10 años"
    ],
-   "explanation": "Para conservar los registros durante diez años se necesita una licencia adicional de 10-Year Audit Log Retention por usuario y una directiva de retención de auditoría correspondiente. El cambio no es retroactivo."
+   "explanation": "La retención durante diez años requiere una licencia complementaria 10-Year Audit Log Retention por usuario y una directiva de retención de registros de auditoría correspondiente. No es retroactiva."
   },
   "SC900-D-098": {
-   "stem": "El tráfico de Internet a la dirección IP pública de un firewall debe ser traducido y enviado a un servidor privado. ¿Qué regAzure Firewall hace esto?",
+   "stem": "El tráfico entrante de internet dirigido a la dirección IP pública de un firewall debe traducirse y enviarse a un servidor privado. ¿Qué regla de Azure Firewall lo hace?",
    "options": [
     "Una regla de aplicación",
     "Una regla DNAT",
-    "Una regla personalizada de WAF",
+    "Una regla personalizada WAF",
     "Una regla de red"
    ],
-   "explanation": "Las reglas de traducción de dirección de red de destino (DNAT) traducen y filtran el tráfico de entrada llegando a la IP pública del firewall a una dirección privada."
+   "explanation": "Las reglas de traducción de direcciones de red de destino (DNAT) traducen y filtran tráfico entrante que llega a la IP pública del firewall hacia una dirección privada."
   },
   "SC900-D-099": {
-   "stem": "Un equipo quiere preguntar por cada VM que se exhibe en Internet que tiene vulnerabilidades de alta resistencia. ¿Qué herramienta Defender CSPM encaja?",
+   "stem": "Un equipo quiere consultar todas las máquinas virtuales expuestas a internet que tengan vulnerabilidades de gravedad alta. ¿Qué herramienta de Defender CSPM encaja?",
    "options": [
-    "Automatización del flujo de trabajo",
-    "Explorador de seguridad en la nube",
-    "Puntaje seguro",
-    "El parámetro de referencia de seguridad de la nube de Microsoft"
+    "Automatización de flujos de trabajo",
+    "Cloud security explorer",
+    "Puntuación de seguridad",
+    "Microsoft Cloud Security Benchmark"
    ],
-   "explanation": "Cloud security explorer, una herramienta Defender CSPM, permite a los equipos buscar riesgo con consultas basadas en gráficos que combinan la exposición, vulnerabilidades y otros contextos."
+   "explanation": "Cloud security explorer, una herramienta de Defender CSPM, permite buscar riesgos mediante consultas basadas en grafos que combinan exposición, vulnerabilidades y otro contexto."
   },
   "SC900-D-100": {
-   "stem": "¿Qué herramienta de gestión de registros permite a una empresa crear y gestionar sus etiquetas de retención y sus propiedades en un solo lugar?",
+   "stem": "¿Qué herramienta de administración de registros permite a una empresa crear y administrar sus etiquetas de retención y propiedades en un único lugar?",
    "options": [
-    "Explorador de contenidos",
-    "Clasificación",
+    "Explorador de contenido",
+    "Puntuación de cumplimiento",
     "Explorador de actividades",
-    "Plan de archivo"
+    "Plan de archivos (File plan)"
    ],
-   "explanation": "El plan de archivos en la gestión de registros es donde se crean, importan y administran etiquetas de retención en granel, junto con propiedades descriptivas."
+   "explanation": "En administración de registros, File plan es donde se crean, importan y administran etiquetas de retención de forma masiva, junto con sus propiedades descriptivas."
   },
   "SC900-D-101": {
-   "stem": "Una empresa utiliza TLS en su sitio web para que los datos no puedan leerse mientras cruza el Internet. ¿Qué tipo de cifrado es este?",
+   "stem": "Una empresa utiliza TLS en su sitio web para que los datos no puedan leerse mientras atraviesan internet. ¿Qué tipo de cifrado es este?",
    "options": [
     "Hashing",
     "Cifrado en reposo",
     "Cifrado en uso",
     "Cifrado en tránsito"
    ],
-   "explanation": "Encriptar datos mientras se mueve a través de una red es encriptación en tránsito, por ejemplo con TLS. Encryption at rest protege los datos almacenados en discos y en bases de datos."
+   "explanation": "Cifrar los datos mientras se desplazan por una red es cifrado en tránsito, por ejemplo mediante TLS. El cifrado en reposo protege datos almacenados en discos y bases de datos."
   }
  },
  "stimuli": {}

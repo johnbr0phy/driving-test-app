@@ -1,14 +1,14 @@
 {
  "questions": {
   "ISC2CC-T1-001": {
-   "stem": "Un usuario escribe su nombre de usuario en una pantalla de inicio de sesión. ¿Qué paso está realizando?",
+   "stem": "Una usuaria escribe su nombre de usuario en una pantalla de inicio de sesión. ¿Qué paso realiza?",
    "options": [
     "Contabilidad (Accounting)",
     "Autenticación",
     "Autorización",
     "Identificación"
    ],
-   "explanation": "Reclamar una identidad, como introducir un nombre de usuario, es identificación. Probarla con una contraseña o señalización es autenticación."
+   "explanation": "Declarar una identidad, como introducir un nombre de usuario, es identificación. Demostrarla mediante una contraseña o un token es autenticación."
   },
   "ISC2CC-T1-002": {
    "stem": "¿Qué significa la C en GRC?",
@@ -28,7 +28,7 @@
     "No repudiación",
     "Disponibilidad"
    ],
-   "explanation": "Mantener la información legible sólo por personas autorizadas es confidencial. La cifrado también puede apoyar cheques de integridad, pero ocultar el contenido es su trabajo principal aquí."
+   "explanation": "Mantener la información legible únicamente para personas autorizadas es confidencialidad. El cifrado también puede contribuir a las comprobaciones de integridad, pero aquí su función principal es ocultar el contenido."
   },
   "ISC2CC-T1-004": {
    "stem": "Un servidor web ejecuta software con un defecto conocido sin parche. En términos de riesgo, ¿cuál es el defecto sin parche?",
@@ -41,7 +41,7 @@
    "explanation": "Una vulnerabilidad es una debilidad que podría explotarse.El atacante que podría explotarla es la amenaza, y el daño que seguiría es el impacto."
   },
   "ISC2CC-T1-005": {
-   "stem": "Poner estas capas de OSI en orden desde el fondo (capa 1) hasta la parte superior.",
+   "stem": "Ordena estas capas del modelo OSI desde la inferior (capa 1) hasta la superior.",
    "options": [
     "Transporte",
     "Red",
@@ -56,40 +56,40 @@
    "options": [
     "Los servidores de pago ya no necesitan registros",
     "El tráfico de pago se cifra automáticamente",
-    "Los PC del personal ya no pueden ser eliminados",
-    "Un PC hackeado no puede llegar directamente a ellos"
+    "Los PC del personal ya no pueden ser objeto de phishing",
+    "Un PC comprometido no puede acceder directamente a ellos"
    ],
-   "explanation": "La segmentación limita hasta qué punto un atacante puede moverse de un dispositivo comprometido. Los sistemas de pago todavía necesitan parche; segmentación es una capa entre varios."
+   "explanation": "La segmentación limita hasta dónde puede desplazarse un atacante desde un dispositivo comprometido. Los sistemas de pago siguen necesitando parches; la segmentación es una capa de protección entre varias."
   },
   "ISC2CC-T1-007": {
    "stem": "¿Por qué los equipos de seguridad envían registros de muchos sistemas a una plataforma central?",
    "options": [
-    "Para reducir el almacenamiento total de troncos",
-    "Reemplazar la protección de puntos finales",
-    "Vincular eventos a través de sistemas",
-    "Para detener a los anfitriones escribiendo registros locales"
+    "Reducir el almacenamiento total de registros",
+    "Sustituir la protección de endpoints",
+    "Relacionar eventos entre sistemas",
+    "Impedir que los hosts escriban registros locales"
    ],
-   "explanation": "La colección central, como en un SIEM, permite a los analistas vincular eventos relacionados de diferentes sistemas, como un registro VPN y una descarga de archivos, y mantiene los registros seguros si un host está comprometido."
+   "explanation": "La recopilación centralizada, como en un SIEM, permite a los analistas relacionar eventos de distintos sistemas, como un inicio de sesión en una VPN y la descarga de un archivo, y protege los registros si un host se ve comprometido."
   },
   "ISC2CC-T1-008": {
    "stem": "¿Por qué las organizaciones clasifican sus datos?",
    "options": [
-    "Para igualar la protección a la sensibilidad",
-    "Para decidir qué archivos se copia de seguridad primero",
-    "Para cifrar cada archivo de la misma manera",
-    "Para dejar que elija quién es el dueño de cada archivo"
+    "Adaptar la protección al nivel de sensibilidad",
+    "Decidir de qué archivos hacer una copia de seguridad primero",
+    "Cifrar todos los archivos de la misma manera",
+    "Permitir a TI elegir el propietario de cada archivo"
    ],
-   "explanation": "La clasificación clasifica los datos por sensibilidad y valor, por lo que cada nivel obtiene los controles adecuados de manejo, almacenamiento y acceso."
+   "explanation": "La clasificación ordena los datos por sensibilidad y valor, de modo que cada nivel recibe los controles adecuados de manejo, almacenamiento y acceso."
   },
   "ISC2CC-T1-009": {
-   "stem": "Poner estas etapas de ciclo de vida de identidad para un nuevo contrato que más tarde sale.",
+   "stem": "Ordena estas etapas del ciclo de vida de identidad para una persona recién contratada que después deja la empresa.",
    "options": [
-    "Deprovisionar la cuenta",
-    "Definir el acceso del papel",
-    "Disposición de la cuenta",
+    "Desaprovisionar la cuenta",
+    "Definir el acceso del rol",
+    "Aprovisionar la cuenta",
     "Revisar el acceso periódicamente"
    ],
-   "explanation": "El acceso se define para el papel, se proporciona cuando la persona se une, se revisa mientras trabaja allí y se retira rápidamente cuando se va."
+   "explanation": "El acceso se define para el rol, se aprovisiona cuando la persona se incorpora, se revisa mientras trabaja allí y se retira sin demora cuando se marcha."
   },
   "ISC2CC-T1-010": {
    "stem": "¿Cuál es el principal beneficio de la gestión de gobierno, riesgo y cumplimiento como un programa?",
@@ -99,47 +99,47 @@
     "Las auditorías sólo tienen que suceder una vez",
     "El cumplimiento reemplaza la gestión del riesgo"
    ],
-   "explanation": "Un programa integrado de la Comisión de Reforma y Gestión de Recursos Humanos proporciona a los dirigentes una imagen coherente de los riesgos, los controles y las obligaciones, por lo que las decisiones se coordinan y no eliminan el riesgo ni la necesidad de auditorías."
+   "explanation": "Un programa integrado de GRC ofrece a los responsables una visión coherente de los riesgos, controles y obligaciones para coordinar las decisiones. No elimina el riesgo ni la necesidad de auditorías."
   },
   "ISC2CC-T1-011": {
-   "stem": "Un empleado de nómina cambia la figura de salario de un empleado sin aprobación. ¿Qué parte de la tríada de la CIA ha sido dañada?",
+   "stem": "Un empleado de nóminas cambia el importe del salario de otro empleado sin aprobación. ¿Qué parte de la tríada CIA se ha visto afectada?",
    "options": [
     "Integridad",
     "Confidencialidad",
     "Autenticación",
     "Disponibilidad"
    ],
-   "explanation": "La integridad significa que los datos son exactos y cambiados sólo de manera autorizada. Una edición no aprobada rompe la integridad incluso si ningún extraño nunca leyó la figura."
+   "explanation": "La integridad significa que los datos son exactos y solo se modifican de manera autorizada. Un cambio no aprobado vulnera la integridad incluso si ninguna persona externa llegó a leer el importe."
   },
   "ISC2CC-T1-012": {
    "stem": "¿Qué par de factores se combinan para juzgar el nivel de riesgo?",
    "options": [
     "Costo y calendario",
-    "Prelidad e impacto",
-    "Valor de activos y propietario de activos",
+    "Probabilidad e impacto",
+    "Valor del activo y propietario del activo",
     "Amenaza y control"
    ],
    "explanation": "El riesgo se juzga por lo probable que es un evento y cuánto daño causaría. Un evento raro con un impacto enorme y un menor frecuente puede ambos calificar de alto."
   },
   "ISC2CC-T1-013": {
-   "stem": "¿Qué práctica mejor es apoyar la provisión segura de una cuenta de nuevo contrato?",
+   "stem": "¿Qué práctica favorece mejor el aprovisionamiento seguro de la cuenta de una persona recién contratada?",
    "options": [
-    "Dar acceso completo, luego recortarlo más tarde",
+    "Conceder acceso completo y reducirlo posteriormente",
     "Copiar el acceso de la última persona contratada",
-    "Conceder el acceso aprobado del papel",
-    "Deje que el nuevo contrato solicite cualquier sistema"
+    "Conceder el acceso del rol aprobado",
+    "Permitir que la persona recién contratada solicite cualquier sistema"
    ],
-   "explanation": "El suministro de un papel aprobado da el acceso correcto desde el primer día. Copiar a otro usuario a menudo pasa por derechos extra que recogieron con el tiempo."
+   "explanation": "Aprovisionar a partir de un rol aprobado ofrece el acceso adecuado desde el primer día. Copiar a otro usuario suele transferir permisos adicionales acumulados con el tiempo."
   },
   "ISC2CC-T1-014": {
-   "stem": "Un dispositivo lee la dirección IP de destino de cada paquete para elegir el siguiente tubo hacia otra red. ¿En qué capa OSI está funcionando?",
+   "stem": "Un dispositivo lee la dirección IP de destino de cada paquete para elegir el siguiente salto hacia otra red. ¿En qué capa del modelo OSI funciona?",
    "options": [
     "Capa 4, Transporte",
     "Capa 2, Enlace de datos",
     "Capa 7, Aplicación",
     "Capa 3, Red"
    ],
-   "explanation": "Los routers trabajan en la capa de red, seleccionando caminos por dirección IP. Los interruptores trabajan principalmente en la capa 2 con direcciones MAC."
+   "explanation": "Los routers trabajan en la capa de red y eligen rutas por dirección IP. Los switches trabajan principalmente en la capa 2 con direcciones MAC."
   },
   "ISC2CC-T1-015": {
    "stem": "Un auditor comprueba si los controles de una empresa cumplen con los requisitos de una regulación. ¿Qué parte de GRC es esta?",

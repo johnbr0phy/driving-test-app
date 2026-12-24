@@ -158,37 +158,37 @@
     "El nivel más bajo del WBS, donde el trabajo se estima y se asigna a un solo propietario",
     "Un punto de gestión en el que se comparan los trabajos previstos, el presupuesto y los gastos efectivos para medir el desempeño"
    ],
-   "explanation": "Una cuenta de control es un punto de control de gestión donde se integran el alcance, el presupuesto, los costos y el calendario reales y se comparan con el valor ganado para la medición del desempeño. Se encuentra por encima de uno o más paquetes de trabajo; el paquete de trabajo es el nivel más bajo de WBS, y los cambios aprobados van en el registro de cambio."
+   "explanation": "Una cuenta de control es un punto de control de gestión donde se integran alcance, presupuesto, costo real y cronograma y se comparan con el valor ganado para medir el desempeño. Está por encima de uno o más paquetes de trabajo; el paquete de trabajo es el nivel inferior de la WBS, y los cambios aprobados se registran en el registro de cambios."
   },
   "CAPM-T1-017": {
    "stem": "Un requisito dice: \"La empresa debe reducir las quejas de clientes en un 20 por ciento dentro de un año.\" ¿Qué tipo de requisito es este?",
    "options": [
-    "Especificación del diseño técnico",
-    "Requisitos para empresas",
-    "Necesidades no funcionales",
-    "Requisitos de transición"
+    "Especificación de diseño técnico",
+    "Requisito de negocio",
+    "Requisito no funcional",
+    "Requisito de transición"
    ],
-   "explanation": "Los requisitos de las empresas describen las necesidades de mayor nivel de la organización, como objetivos y metas. Los requisitos de transición abarcan el traslado al nuevo estado, los requisitos no funcionales describen las cualidades de una solución, y una especificación de diseño no es un tipo de requisito."
+   "explanation": "Los requisitos de negocio describen necesidades de alto nivel de la organización, como metas y objetivos. Los requisitos de transición cubren el paso al nuevo estado, los no funcionales describen cualidades de una solución, y una especificación de diseño no es un tipo de requisito."
   },
   "CAPM-T1-018": {
-   "stem": "¿Qué declaración describe mejor el papel del Maestro de Escrúpulos?",
+   "stem": "¿Qué afirmación describe mejor el rol del Scrum Master?",
    "options": [
-    "Experto en negocios que escribe todas las historias de usuarios para todo el equipo de desarrollo",
-    "Un probador que se muestra en cada aumento antes de que se libera",
-    "Líder de servicio que entrena al equipo en Scrum y ayuda a eliminar los obstáculos",
-    "Manager que asigna tareas a los desarrolladores y aprueba su trabajo diario"
+    "Experto de negocio que escribe todas las historias de usuario del equipo de desarrollo",
+    "Un evaluador que aprueba cada incremento antes de su lanzamiento",
+    "Líder al servicio del equipo que lo capacita en Scrum y ayuda a eliminar impedimentos",
+    "Gerente que asigna tareas a desarrolladores y aprueba su trabajo diario"
    ],
-   "explanation": "El Scrum Master sirve al equipo y la organización entrenando a Scrum, ayudando al equipo a mejorar y causar obstáculos para ser eliminados. Los desarrolladores eligen sus propias tareas, el propietario del producto gestiona el atraso, y la calidad es el trabajo de todo el equipo."
+   "explanation": "El Scrum Master sirve al equipo y a la organización enseñando Scrum, ayudando al equipo a mejorar y facilitando la eliminación de impedimentos. Los desarrolladores eligen sus propias tareas, el propietario del producto gestiona el backlog y la calidad es responsabilidad de todo el equipo."
   },
   "CAPM-T1-019": {
    "stem": "En un nuevo proyecto de oficina, el equipo escribe que el propietario terminará el trabajo eléctrico para junio. Nadie lo ha confirmado todavía. ¿Cómo se clasificará esta declaración?",
    "options": [
-    "Cuestión",
+    "Problema",
     "Restricción",
-    "Suposición",
-    "Una lección aprendida que se registra en futuros proyectos"
+    "Supuesto",
+    "Una lección aprendida que se registra para proyectos futuros"
    ],
-   "explanation": "Una hipótesis es un factor considerado verdadero para la planificación sin pruebas, por lo que pertenece al registro de suposiciones y debe ser validado. Una limitación es un límite conocido, una cuestión es un problema actual, y una lección aprendida es el conocimiento adquirido de la experiencia."
+   "explanation": "Un supuesto es un factor que se considera verdadero para planificar sin tener pruebas, por lo que se anota en el registro de supuestos y debe validarse. Una restricción es un límite conocido, un problema es una dificultad actual, y una lección aprendida es conocimiento obtenido de la experiencia."
   },
   "CAPM-T1-020": {
    "stem": "¿Cómo difiere el liderazgo de la dirección?",
@@ -198,7 +198,7 @@
     "El liderazgo se centra en los presupuestos y controles; la gestión se centra en inspirar a las personas",
     "El liderazgo sólo se necesita en proyectos ágiles; la gestión sólo en los predictivos"
    ],
-   "explanation": "El liderazgo se centra en influir, motivar y alinear a las personas hacia una visión compartida, mientras que la administración se centra en dirigir y controlar el uso de recursos y procesos para alcanzar objetivos."
+   "explanation": "El liderazgo consiste en influir, motivar y alinear a las personas hacia una visión común, mientras la gestión dirige y controla el uso de recursos y procesos para alcanzar objetivos. Los directores de proyectos necesitan ambos en todo tipo de proyecto."
   },
   "CAPM-T1-021": {
    "stem": "¿Qué proporciona un diccionario WBS?",
@@ -208,37 +208,37 @@
     "Una lista de los proveedores que entregarán cada parte separada del alcance del proyecto",
     "Traducción de los documentos de proyecto para los interesados en otros países"
    ],
-   "explanation": "El diccionario WBS ofrece detalles de entrega, actividad y programación para cada componente WBS, como una descripción del trabajo, la organización responsable, los hitos y los criterios de aceptación. Es parte del nivel de referencia."
+   "explanation": "El diccionario de la WBS proporciona detalles de entregables, actividades y cronograma de cada componente, como descripción del trabajo, organización responsable, hitos y criterios de aceptación. Forma parte de la línea base del alcance."
   },
   "CAPM-T1-022": {
    "stem": "En un proyecto predictivo, ¿qué artefacto generalmente contiene los requisitos detallados que los interesados han aprobado?",
    "options": [
-    "Un documento de requisitos que se ha firmado y se ha basado en la base",
-    "Un atraso de producto que se reordena al inicio de cada sprint",
-    "radiador de información en la pared de la sala de equipo",
-    "Sprint backlog propiedad de los desarrolladores"
+    "Un documento de requisitos aprobado y establecido como línea base",
+    "Un product backlog reordenado al comienzo de cada sprint",
+    "Radiador de información en la pared de la sala del equipo",
+    "Sprint backlog de los desarrolladores"
    ],
-   "explanation": "Los proyectos predictivos generan y documentan los requisitos en detalle temprano, los aprueban y los basan, por lo que los cambios posteriores pasan por control de cambio. Los atrasos y radiadores de información son artefactos adaptativos que apoyan la elaboración de tiempo justo."
+   "explanation": "Los proyectos predictivos obtienen y documentan los requisitos detallados al principio, los aprueban y establecen una línea base, de modo que cambios posteriores pasan por control de cambios. Los backlogs y radiadores de información son artefactos adaptativos que permiten elaborar detalles justo a tiempo."
   },
   "CAPM-T1-023": {
-   "stem": "¿Qué elementos se crean durante la planificación de la huella?",
+   "stem": "¿Qué elementos se crean durante la planificación del sprint?",
    "options": [
     "Registro de riesgos y registro de problemas",
     "Informe final y registro de lecciones",
-    "Carta de proyecto y un caso de negocios",
-    "Objetivo de Sprint y un atraso de sprint"
+    "Acta de constitución y caso de negocio",
+    "Objetivo del sprint y sprint backlog"
    ],
-   "explanation": "La planificación de la impresión produce un objetivo de sprint y el atraso de la sprint: los artículos de atraso de productos seleccionados más un plan para entregarlos. Los casos de la Carta y de negocios vienen en iniciación, y los informes finales al cierre."
+   "explanation": "La planificación del sprint produce un objetivo del sprint y el sprint backlog: los elementos seleccionados del product backlog más un plan para entregarlos. Las actas de constitución y casos de negocio se crean en la iniciación, y los informes finales en el cierre."
   },
   "CAPM-T1-024": {
    "stem": "¿Cuál de estos es un requisito no funcional?",
    "options": [
-    "El sistema debe enviar un recibo después de cada pago",
-    "El sistema debe calcular el impuesto de ventas en cada pedido",
-    "El sistema debe permitir que los usuarios reasienten sus propias contraseñas",
+    "El sistema debe enviar por correo un recibo después de cada pago",
+    "El sistema debe calcular el impuesto sobre ventas en cada pedido",
+    "El sistema debe permitir a los usuarios restablecer sus contraseñas",
     "El sistema debe mostrar los resultados de búsqueda en 2 segundos"
    ],
-   "explanation": "Los requisitos no funcionales describen las cualidades o condiciones que debe tener una solución, como el rendimiento, la seguridad o la usabilidad. Reiniciar contraseñas, calcular los ingresos fiscales y de correo electrónico son funciones, por lo que son requisitos funcionales."
+   "explanation": "Los requisitos no funcionales describen cualidades o condiciones que debe tener una solución, como rendimiento, seguridad o usabilidad. Restablecer contraseñas, calcular impuestos y enviar recibos por correo son funciones, por lo que son requisitos funcionales."
   },
   "CAPM-T1-025": {
    "stem": "¿Cuál es la diferencia principal entre un riesgo y un problema?",
@@ -248,47 +248,47 @@
     "El patrocinador registra un riesgo, mientras que el equipo del proyecto siempre registra un problema",
     "Un riesgo afecta sólo al presupuesto, mientras que una cuestión afecta sólo al calendario del proyecto"
    ],
-   "explanation": "Un riesgo es un evento o condición futuro incierto que podría afectar objetivos, positiva o negativamente. Un problema es una condición actual que debe tratarse ahora. Ambos pueden afectar cualquier objetivo y cualquiera puede ser conectado por cualquiera en el proyecto."
+   "explanation": "Un riesgo es un evento o condición futura incierta que podría afectar a los objetivos positiva o negativamente. Un problema es una condición existente que debe abordarse ahora. Ambos pueden afectar a cualquier objetivo y cualquier persona del proyecto puede registrarlos."
   },
   "CAPM-T1-026": {
    "stem": "Durante una reunión tensa, un director de proyecto nota que se está frustrando como sucede. ¿Qué parte de la inteligencia emocional está mostrando?",
    "options": [
     "Autoconciencia",
-    "Gestión de las relaciones",
+    "Gestión de relaciones",
     "Gestión técnica de proyectos",
-    "Sensibilización social"
+    "Conciencia social"
    ],
-   "explanation": "Reconocer las propias emociones que se producen es la conciencia de sí mismo. La conciencia social está leyendo las emociones de otras personas, y la gestión de relaciones está manejando interacciones con otros. La gestión de proyectos técnicos es una zona de habilidad, no parte de la inteligencia emocional."
+   "explanation": "Reconocer las propias emociones a medida que ocurren es autoconciencia. La conciencia social es reconocer las emociones ajenas y la gestión de relaciones es manejar interacciones con otros. La gestión técnica de proyectos es una competencia, no parte de la inteligencia emocional."
   },
   "CAPM-T1-027": {
-   "stem": "¿Cuál es el camino crítico en un programa de proyectos?",
+   "stem": "¿Qué es la ruta crítica en el cronograma de un proyecto?",
    "options": [
-    "El camino más corto a través de la red, que da el primer final",
-    "Sendero que contiene las actividades más peligrosas, según lo valorado por el equipo en su taller de riesgos",
-    "Sendero que contiene las actividades con el mayor costo del proyecto",
-    "El camino más largo a través de la red, que establece la duración más corta del proyecto"
+    "La ruta más corta de la red, que permite terminar antes",
+    "Ruta que contiene las actividades más arriesgadas según la evaluación del equipo en el taller de riesgos",
+    "Ruta que contiene las actividades de mayor costo del proyecto",
+    "La ruta más larga de la red, que establece la duración mínima del proyecto"
    ],
-   "explanation": "El camino crítico es la secuencia más larga de actividades a través de la red de programación, y determina la duración más corta posible del proyecto. Cualquier demora en él retrasa el proyecto a menos que el calendario sea cambiado. Costo y riesgo no lo definen."
+   "explanation": "La ruta crítica es la secuencia de actividades más larga en la red del cronograma y determina la duración mínima del proyecto. Cualquier retraso en ella retrasa el proyecto salvo que se modifique el cronograma. El costo y el riesgo no la definen."
   },
   "CAPM-T1-028": {
-   "stem": "¿Cuál es el propósito del escrutinio diario?",
+   "stem": "¿Cuál es el propósito del daily scrum?",
    "options": [
-    "Para decidir qué elementos del producto atraso entran en la próxima versión",
-    "Para demostrar el aumento terminado a clientes y otros interesados",
-    "Para inspeccionar el progreso hacia el objetivo de la sprint y adaptar el plan para el día siguiente",
-    "Para informar las horas de cada desarrollador al director del proyecto para las hojas de horario semanales"
+    "Decidir qué elementos del product backlog entrarán en la próxima versión",
+    "Mostrar el incremento terminado a clientes y demás interesados",
+    "Inspeccionar el progreso hacia el objetivo del sprint y adaptar el plan para el próximo día",
+    "Informar de las horas de cada desarrollador al director del proyecto para los partes semanales"
    ],
-   "explanation": "El escrúpulo diario es un evento de 15 minutos para que los desarrolladores puedan inspeccionar los avances hacia el objetivo de la sprint y adaptar el próximo trabajo planeado. Demostrar el aumento ocurre en la revisión de la sprint, y ordenar el atraso es el trabajo del propietario del producto."
+   "explanation": "El daily scrum es un evento de 15 minutos para que los desarrolladores inspeccionen el progreso hacia el objetivo del sprint y adapten el trabajo próximo. Mostrar el incremento ocurre en la revisión del sprint, y ordenar el backlog corresponde al propietario del producto."
   },
   "CAPM-T1-029": {
    "stem": "En un proyecto adaptable, ¿cómo se manejan los requisitos?",
    "options": [
-    "Están congelados después de la primera sprint y no pueden cambiar de ninguna manera después de eso",
-    "Están completamente especificados y firmados antes de que cualquier trabajo pueda comenzar",
-    "Ellos evolucionan en un atraso y son detallados justo antes de que se construyan",
-    "Están escritos por el Maestro de Escrúpulos al final del proyecto"
+    "Quedan congelados tras el primer sprint y no pueden cambiar a partir de entonces",
+    "Se especifican por completo y aprueban antes de iniciar cualquier trabajo",
+    "Evolucionan en un backlog y se detallan justo antes de desarrollarlos",
+    "El Scrum Master los escribe al final del proyecto"
    ],
-   "explanation": "Los proyectos adaptables mantienen los requisitos en un retraso priorizado y los elaboran progresivamente, agregando detalles justo a tiempo como elementos cercanos al desarrollo, de modo que el producto pueda responder a la retroalimentación."
+   "explanation": "Los proyectos adaptativos mantienen requisitos en un backlog priorizado y los elaboran progresivamente, añadiendo detalles justo a tiempo cuando los elementos se acercan al desarrollo, para que el producto responda a la retroalimentación."
   },
   "CAPM-T1-030": {
    "stem": "¿Cuáles son dos de los cuatro valores del Código de Ética y Conducta Profesional del PMI? Elige dos.",
@@ -304,46 +304,46 @@
   "CAPM-T1-031": {
    "stem": "Un analista de negocios necesita información detallada y confidencial sobre cómo un gerente superior aprueba los presupuestos. ¿Qué técnica de la obtención de datos mejor se ajusta?",
    "options": [
-    "Una entrevista única",
-    "Grupo de enfoque público con clientes",
+    "Una entrevista individual",
+    "Grupo focal público con clientes",
     "Encuesta en línea enviada a todo el personal",
-    "Taller facilitado en gran medida"
+    "Taller facilitado con muchos participantes"
    ],
-   "explanation": "Las entrevistas son adecuadas para recopilar información detallada o sensible de una persona, porque el analista puede hacer preguntas de seguimiento en privado. Los ajustes de grupo y encuestas amplias no son adecuados para detalles confidenciales de un solo experto."
+   "explanation": "Las entrevistas son adecuadas para recopilar información detallada o confidencial de una persona, porque el analista puede hacer preguntas de seguimiento en privado. Los entornos grupales y encuestas amplias no sirven para obtener detalles confidenciales de un único experto."
   },
   "CAPM-T1-032": {
    "stem": "Durante una sesión de intercambio de ideas, ¿cuál es el papel principal del director del proyecto?",
    "options": [
-    "Juez que evalúa cada idea tan pronto como se sugiere ahorrar tiempo",
-    "Toma de decisiones que elige la mejor idea antes de que comience la sesión",
-    "Facilitador que guía el debate y alienta a todos a contribuir",
-    "La persona que toma notas en silencio y deja la sesión en manos de los miembros de mayor rango"
+    "Juez que evalúa cada idea en cuanto se propone para ahorrar tiempo",
+    "Responsable de decidir que elige la mejor idea antes de iniciar la sesión",
+    "Facilitador que guía el debate y anima a todos a contribuir",
+    "Persona que toma notas en silencio y deja la sesión en manos del personal de mayor rango"
    ],
-   "explanation": "Al crear una idea de la capacidad de respuesta, el director del proyecto actúa como facilitador, sacando ideas de todos sin criticarlos durante la generación de ideas."
+   "explanation": "Durante la lluvia de ideas, el director del proyecto actúa como facilitador, extrae ideas de todos sin criticarlas durante su generación. Evaluar las ideas demasiado pronto desalienta las contribuciones."
   },
   "CAPM-T1-033": {
-   "stem": "Un proyecto tiene cuatro actividades. A dura 3 días. B tarda 5 días y C tarda 4 días; ambos comienzan después de A acabados. D toma 2 días y comienza después de terminar B y C. ¿Cuál es la duración más corta posible del proyecto en días? Introduzca el número sólo.",
+   "stem": "Un proyecto tiene cuatro actividades. A dura 3 días. B dura 5 días y C dura 4 días; ambas comienzan al terminar A. D dura 2 días y comienza después de que terminen B y C. ¿Cuál es la duración mínima posible del proyecto en días? Introduce solo el número.",
    "explanation": "Hay dos caminos: A-B-D = 3 + 5 + 2 = 10 días y A-C-D = 3 + 4 + 2 = 9 días. El camino más largo, A-B-D, es el camino crítico, por lo que el proyecto necesita al menos 10 días."
   },
   "CAPM-T1-034": {
-   "stem": "¿Cuál es la definición de hecho?",
+   "stem": "¿Qué es la definición de terminado (Definition of Done)?",
    "options": [
-    "Una descripción compartida de la calidad un aumento debe cumplir para ser completo",
-    "Firma del patrocinador aceptando todo el proyecto en su cierre formal",
-    "La fecha por la que el propietario del producto quiere que cada característica sea liberada",
+    "Una descripción compartida de la calidad que debe cumplir un incremento para estar completo",
+    "La firma del patrocinador aceptando todo el proyecto en su cierre formal",
+    "La fecha límite en que el propietario del producto quiere publicadas todas las funciones",
     "Lista de tareas que cada desarrollador planea completar durante el día"
    ],
-   "explanation": "La definición de hecho es una descripción formal del estado del incremento cuando cumple con las medidas de calidad requeridas para el producto. El trabajo que no lo cumple no es parte del incremento."
+   "explanation": "La definición de terminado es una descripción formal del estado del incremento cuando cumple las medidas de calidad requeridas para el producto. El trabajo que no la cumple no forma parte del incremento."
   },
   "CAPM-T1-035": {
    "stem": "Se le pide que ayude a elegir un proveedor para su proyecto. Una de las empresas de licitación es propiedad de su cuñado. ¿Qué debe hacer?",
    "options": [
-    "Mantente callado, ya que estás seguro de que puedes marcar cada oferta de manera justa",
-    "Pídele a tu cuñado que retire su oferta para que el conflicto se vaya",
-    "Marcar la empresa de tu cuñado más bajo que los otros para evitar cualquier apariencia de favoritismo",
-    "Discúlpese la relación con su gerente y retroceda de la decisión a menos que se le diga otra cosa"
+    "Mantenerse en silencio porque confía en poder puntuar todas las ofertas con equidad",
+    "Pedir a su cuñado que retire su oferta para resolver el conflicto",
+    "Puntuar peor a la empresa de su cuñado para evitar toda apariencia de favoritismo",
+    "Comunicar la relación a su gerente y abstenerse de la decisión salvo que se le indique lo contrario"
    ],
-   "explanation": "El estándar de equidad del Código de Ética PMI pide a los profesionales que divulguen conflictos reales o potenciales de interés a los interesados pertinentes y se abstengan de tomar la decisión a menos que se les diga que continúen. Esconder la relación, anotar injustamente o presionar al licitador no son justas o transparentes."
+   "explanation": "La norma de equidad del Código de Ética de PMI pide a los profesionales revelar conflictos de interés reales o potenciales a los interesados pertinentes y abstenerse de decidir salvo que se les indique continuar. Ocultar la relación, puntuar injustamente o presionar al licitador no son acciones equitativas ni transparentes."
   },
   "CAPM-T1-036": {
    "stem": "¿Qué describe un plan de gestión de comunicaciones?",
@@ -353,7 +353,7 @@
     "¿Quién necesita qué información, cuándo la necesitan, y cómo se entregará",
     "Cómo el equipo manejará los conflictos entre los miembros durante el proyecto"
    ],
-   "explanation": "En el plan de gestión de las comunicaciones se describe cómo, cuándo y por quién se planificará, estructurará, facilitará, supervisará, incluidas las necesidades, formatos y frecuencia de las partes interesadas. No script cada mensaje o cubre el diseño del sistema de TI."
+   "explanation": "El plan de gestión de comunicaciones describe cómo, cuándo y por quién se planifica, estructura, entrega y monitoriza la información, incluidas necesidades de interesados, formatos y frecuencia. No redacta cada mensaje ni cubre el diseño de sistemas de TI."
   },
   "CAPM-T1-037": {
    "stem": "¿Qué muestra un gráfico Gantt?",
@@ -363,47 +363,47 @@
     "Actividades como barras contra un calendario, mostrando cuando cada uno está programado",
     "Autoridad de cada parte interesada en comparación con su nivel de interés"
    ],
-   "explanation": "Un gráfico Gantt es un gráfico de barras de información del horario: las actividades se enumeran en un eje y fechas en el otro, con barras que muestran duración. matrices de riesgo, gráficos Pareto y redes de potencia e interés muestran la otra información."
+   "explanation": "Un gráfico de Gantt es un gráfico de barras de información del cronograma: las actividades se enumeran en un eje y las fechas en el otro, con barras que muestran la duración. Las matrices de riesgo, gráficos de Pareto y matrices de poder e interés muestran las demás informaciones."
   },
   "CAPM-T1-038": {
    "stem": "¿Qué formato se utiliza comúnmente para escribir una historia de usuario?",
    "options": [
-    "Dado неринираниинихина, cuando недетениениенниени, entonces наспоvalниханиинаниине",
-    "Tareas لمненихиних, propietario нанихинаних, horas неprecite confianza",
-    "Riesgo ⁇ event título, probabilidad ⁇ level título, impacto ⁇ cost",
-    "Como un ⁇ role título, quiero ⁇ goal título, para que ⁇ benefit título"
+    "Dado <presupuesto>, cuando <fecha>, entonces <aprobación>",
+    "Tarea <número>, responsable <nombre>, horas <estimación>",
+    "Riesgo <evento>, probabilidad <nivel>, impacto <costo>",
+    "Como <rol>, quiero <objetivo>, para <beneficio>"
    ],
    "explanation": "Una historia de usuario describe la necesidad desde el punto de vista del usuario: quién lo quiere, qué quieren y por qué. Los otros formatos describen presupuestos, seguimiento de tareas y entradas de riesgo en lugar de necesidades del usuario."
   },
   "CAPM-T1-039": {
    "stem": "El personal de almacén encuentra difícil explicar los pasos que siguen cuando se empacan los pedidos. ¿Qué técnica ayudaría al analista a entender mejor el proceso?",
    "options": [
-    "Cuestionario con sí o sin respuestas",
-    "Revisión del registro de riesgo del proyecto",
-    "Observación del personal en el trabajo",
-    "Pautas de referencia contra otras empresas"
+    "Cuestionario con respuestas de sí o no",
+    "Revisar el registro de riesgos del proyecto",
+    "Observar al personal mientras trabaja",
+    "Comparar con otras empresas (benchmarking)"
    ],
-   "explanation": "La observación, también llamada sombra de trabajo, permite al analista ver cómo se hace el trabajo, lo que es útil cuando la gente encuentra difícil describir su proceso o tomar medidas para conceder. Un cuestionario cerrado perdería el detalle."
+   "explanation": "La observación, también llamada acompañamiento laboral, permite al analista ver cómo se hace realmente el trabajo. Es útil cuando las personas tienen dificultades para describir el proceso o dan algunos pasos por supuestos. Un cuestionario cerrado perdería detalles."
   },
   "CAPM-T1-040": {
    "stem": "¿Cuáles son los criterios de aceptación?",
    "options": [
-    "Los pasos que el cliente toma para pagar por cada liberación final",
-    "Las reglas para elegir qué proveedores pueden ofrecer sobre el trabajo",
+    "Los pasos que da el cliente para pagar cada versión terminada",
+    "Las reglas para elegir qué proveedores pueden licitar el trabajo",
     "Normas utilizadas para contratar nuevos miembros del equipo del proyecto",
-    "Las condiciones que un relato o una entrega deben cumplir para ser aceptadas"
+    "Las condiciones que debe cumplir un entregable o historia para ser aceptado"
    ],
-   "explanation": "Los criterios de aceptación son las condiciones que deben cumplirse antes de que se acepte una historia de entrega o usuario, lo que hace que los requisitos sean verificables. No son reglas de pago, contratación o contratación."
+   "explanation": "Los criterios de aceptación son condiciones que se deben cumplir antes de aceptar un entregable o historia de usuario, lo que hace verificables los requisitos. No son reglas de pago, adquisiciones o contratación."
   },
   "CAPM-T1-041": {
    "stem": "¿Qué documento autoriza formalmente un proyecto y da a la dirección del proyecto autoridad para utilizar los recursos organizativos?",
    "options": [
-    "Carta de proyectos",
-    "Declaración de alcance",
-    "Plan de gestión de proyectos",
-    "Registro de interesados para el proyecto"
+    "Acta de constitución del proyecto",
+    "Enunciado del alcance",
+    "Plan de dirección del proyecto",
+    "Registro de interesados del proyecto"
    ],
-   "explanation": "La carta del proyecto, emitida por el patrocinador, autoriza formalmente al proyecto y designa al director del proyecto con la autoridad para aplicar recursos.El plan de gestión del proyecto y la declaración de alcance vienen más adelante, durante la planificación."
+   "explanation": "El acta de constitución del proyecto, emitida por el patrocinador, autoriza formalmente el proyecto y nombra al director con autoridad para utilizar recursos. El plan de dirección y el enunciado del alcance se elaboran después, durante la planificación."
   },
   "CAPM-T1-042": {
    "stem": "Un equipo completó 18, 22 y 20 puntos de historia en sus tres últimos sprints. ¿Cuál es su velocidad promedio en los puntos de historia por sprint? Escriba el número solamente.",
@@ -414,24 +414,24 @@
    "explanation": "Canales de comunicación = n(n - 1) / 2, donde n es el número de personas. 8 x 7 / 2 = 28."
   },
   "CAPM-T1-044": {
-   "stem": "En una relación de meta a inicio entre las actividades A y B, ¿qué es verdad?",
+   "stem": "En una relación de final a inicio entre las actividades A y B, ¿qué afirmación es verdadera?",
    "options": [
     "B no puede comenzar hasta que A haya terminado",
     "A y B deben terminar el mismo día",
     "B no puede terminar hasta que A haya comenzado",
     "A y B deben comenzar el mismo día"
    ],
-   "explanation": "Final a inicio, la dependencia más común, significa que el sucesor no puede comenzar hasta que el predecesor haya terminado. Inicio a fin, inicio a inicio y final de describir las otras relaciones."
+   "explanation": "La relación de final a inicio, la dependencia más común, significa que la sucesora no puede comenzar hasta que la predecesora termine. Inicio a final, inicio a inicio y final a final describen las otras relaciones."
   },
   "CAPM-T1-045": {
    "stem": "¿Qué hace una matriz de trazabilidad de requisitos?",
    "options": [
-    "Rankea cada requisito por el costo para construirlo, desde el más alto hasta el más bajo",
-    "Lista a los actores que pueden cambiar los requisitos del proyecto",
-    "Enlaces cada requisito a su fuente y a los entregables que lo satisfacen",
-    "Registra el tiempo que cada analista gasta en escribir cada uno de los requisitos"
+    "Ordena cada requisito por el costo de implementarlo, de mayor a menor",
+    "Enumera los interesados autorizados para cambiar los requisitos del proyecto",
+    "Vincula cada requisito con su fuente y con los entregables que lo satisfacen",
+    "Registra el tiempo que cada analista dedicó a redactar los requisitos"
    ],
-   "explanation": "Una matriz de trazabilidad vincula los requisitos de su origen a los productos, pruebas y objetivos que los satisfacen, lo que ayuda a asegurar que cada requisito agrega valor y se entrega y prueba. No es una lista de permisos, clasificación de costos o hoja de cálculo."
+   "explanation": "Una matriz de trazabilidad vincula los requisitos desde su origen hasta los entregables, pruebas y objetivos que los satisfacen, lo que ayuda a garantizar que cada requisito aporte valor, se entregue y se pruebe. No es una lista de permisos, clasificación de costos ni parte de horas."
   },
   "CAPM-T1-046": {
    "stem": "¿Qué describe el plan de gestión del proyecto?",

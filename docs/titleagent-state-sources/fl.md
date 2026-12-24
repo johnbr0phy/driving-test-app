@@ -50,7 +50,8 @@ intangible tax rates and the statutes each summer, when the new Florida Statutes
 
 ## The bank behind the form
 
-The full-length exam is the 70 questions above. The bank adds 80 general questions (ids `TIAFL-X...`), so it holds
-150. They come from the national bank, or are general questions first written for another state's title agent
-bank. They feed the three short tests and the training sets, and never the full-length exam. `bank` in
+The full-length exam is the 70 questions above. The bank adds 80 general questions (ids `TIAFL-X...`), and
+50 more are listed by ID in `data/universal/titleagent-fl.json` (7 from other title agent states, 43 from the real estate broker
+states), so it holds 200. The copied ones come from the national bank, or are general questions first written for another state's title agent
+bank. All of them feed the three short tests and the training sets, and never the full-length exam. `bank` in
 `lib/stateVariantSpecs.json` holds the count of each section, and `blueprint` stays the exam's own count.

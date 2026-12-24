@@ -54,21 +54,21 @@
       "PESTICIDE-FRM-041"
     ],
     "pestHazard": [
-      "PESTICIDE-HAZ-038",
-      "PESTICIDE-HAZ-049",
-      "PESTICIDE-HAZ-056",
-      "PESTICIDE-HAZ-044",
-      "PESTICIDE-HAZ-035",
-      "PESTICIDE-HAZ-034",
-      "PESTICIDE-HAZ-048",
-      "PESTICIDE-HAZ-043",
-      "PESTICIDE-HAZ-028",
       "PESTICIDE-HAZ-019",
+      "PESTICIDE-HAZ-026",
+      "PESTICIDE-HAZ-028",
       "PESTICIDE-HAZ-029",
       "PESTICIDE-HAZ-030",
+      "PESTICIDE-HAZ-034",
+      "PESTICIDE-HAZ-035",
+      "PESTICIDE-HAZ-038",
       "PESTICIDE-HAZ-040",
-      "PESTICIDE-HAZ-054",
-      "PESTICIDE-HAZ-046"
+      "PESTICIDE-HAZ-043",
+      "PESTICIDE-HAZ-044",
+      "PESTICIDE-HAZ-046",
+      "PESTICIDE-HAZ-048",
+      "PESTICIDE-HAZ-049",
+      "PESTICIDE-HAZ-054"
     ],
     "pestPpe": [
       "PESTICIDE-PPE-036",
@@ -170,13 +170,14 @@
       "PESTICIDE-APP-029"
     ],
     "read for Georgia and judged not fit: same fact as, or gives away, a state question, or conflicts with state rules": [
-      "PESTICIDE-LBL-019",
-      "PESTICIDE-LBL-032",
-      "PESTICIDE-HAZ-037",
+      "PESTICIDE-APP-001",
+      "PESTICIDE-APP-011",
       "PESTICIDE-ENV-037",
       "PESTICIDE-ENV-048",
-      "PESTICIDE-APP-001",
-      "PESTICIDE-APP-011"
+      "PESTICIDE-HAZ-037",
+      "PESTICIDE-HAZ-056",
+      "PESTICIDE-LBL-019",
+      "PESTICIDE-LBL-032"
     ],
     "repeat of or gives away another question in this list": [
       "PESTICIDE-LAW-045",
@@ -220,7 +221,6 @@
       "PESTICIDE-FRM-026",
       "PESTICIDE-FRM-018",
       "PESTICIDE-HAZ-005",
-      "PESTICIDE-HAZ-026",
       "PESTICIDE-PPE-018",
       "PESTICIDE-PPE-025",
       "PESTICIDE-ENV-009",
@@ -241,5 +241,9 @@
       "PESTICIDE-APP-014"
     ]
   },
-  "review": null
+  "review": {
+    "reader": "statefit-reader-final-1",
+    "date": "2026-12-24",
+    "list": "1cb61598c255be790167054d086bd999391028cd06c0f4ef0e04b86d1242c8bd"
+  }
 }

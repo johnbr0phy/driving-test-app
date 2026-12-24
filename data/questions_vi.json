@@ -1475,13 +1475,13 @@
   "questionId": "U-107",
   "category": "safeDriving",
   "question": "Tại sao bám đuôi lại nguy hiểm?",
-  "optionA": "Làm giảm thời gian phản ứng",
+  "optionA": "Để lại ít thời gian phản ứng hơn",
   "optionB": "Che khuất tầm nhìn của bạn",
   "optionC": "Làm phiền các tài xế khác",
   "optionD": "Cả A và B",
   "correctAnswer": "D",
   "correctIndex": 3,
-  "explanation": "Bám đuôi làm giảm thời gian phản ứng và hạn chế tầm nhìn của bạn về phía trước."
+  "explanation": "Bám đuôi khiến bạn có ít thời gian để phản ứng hơn và hạn chế tầm nhìn của bạn về phía trước."
  },
  {
   "type": "Universal",
@@ -4743,7 +4743,7 @@
   "optionD": "Đến 9 tuổi",
   "correctAnswer": "D",
   "correctIndex": 3,
-  "explanation": "Luật Colorado yêu cầu trẻ em dưới 9 tuổi nặng ít nhất 40 pounds phải ngồi ghế nâng hoặc hệ thống ghế an toàn trẻ em, tốt nhất ở ghế sau."
+  "explanation": "Colorado yêu cầu trẻ em dưới 9 tuổi ngồi trong hệ thống ghế an toàn trẻ em, ở ghế sau nếu xe có ghế sau. Từ 4 tuổi và 40 pound trở lên, có thể dùng ghế nâng."
  },
  {
   "type": "State-Specific",
@@ -5240,11 +5240,11 @@
   "state": "CT",
   "questionId": "CT-015",
   "category": "cellPhone",
-  "question": "Luật rảnh tay của Connecticut áp dụng cho tài xế khi nào?",
-  "optionA": "Khi xe đang chuyển động",
-  "optionB": "Khi lái trên đường cao tốc và interstate",
-  "optionC": "Khi dừng đèn tín hiệu hoặc trong dòng xe",
-  "optionD": "Khi lái trong giờ học",
+  "question": "Luật rảnh tay của Connecticut có áp dụng khi bạn đang dừng ở đèn đỏ không?",
+  "optionA": "Không, chỉ khi xe đang chạy",
+  "optionB": "Không, chỉ trên đường interstate",
+  "optionC": "Có, cả ở đèn đỏ và khi kẹt xe",
+  "optionD": "Có, nhưng chỉ ở khu vực trường học",
   "correctAnswer": "C",
   "correctIndex": 2,
   "explanation": "Luật chống sao nhãng khi lái xe của Connecticut áp dụng ngay cả khi tạm dừng trong dòng xe, tại đèn tín hiệu, hoặc biển STOP."
@@ -15337,7 +15337,7 @@
   "question": "Theo luật nhắn tin của Mississippi, tin nhắn nào không được tính là tin nhắn văn bản?",
   "optionA": "Một email",
   "optionB": "Một tin nhắn tức thời",
-  "optionC": "Một bài đăng mạng xã hội",
+  "optionC": "Một tin nhắn văn bản nhóm",
   "optionD": "Một cảnh báo thời tiết hoặc giao thông",
   "correctAnswer": "D",
   "correctIndex": 3,
@@ -15349,13 +15349,13 @@
   "questionId": "MS-017",
   "category": "cellPhone",
   "question": "Những hoạt động nào được tính là nhắn tin theo luật Mississippi?",
-  "optionA": "Tin nhắn, email, mạng xã hội",
+  "optionA": "Tin nhắn, tin nhắn tức thời, email",
   "optionB": "Chỉ tin nhắn",
   "optionC": "Chỉ tin nhắn tức thời",
   "optionD": "Chỉ mạng xã hội",
   "correctAnswer": "A",
   "correctIndex": 0,
-  "explanation": "Nhắn tin theo luật bao gồm tin nhắn văn bản, email và hoạt động trên mạng xã hội."
+  "explanation": "Theo luật, tin nhắn văn bản gồm tin nhắn, tin nhắn tức thời và email. Đọc hoặc đăng bài lên mạng xã hội bằng điện thoại cầm tay là một lệnh cấm riêng."
  },
  {
   "type": "State-Specific",
@@ -15530,14 +15530,14 @@
   "state": "MS",
   "questionId": "MS-030",
   "category": "stateUnique",
-  "question": "Tốc độ tối thiểu trên đường cao tốc liên bang bốn làn ở Mississippi là bao nhiêu?",
+  "question": "Theo sổ tay lái xe Mississippi, tốc độ tối thiểu trên đường cao tốc liên bang (U.S.) bốn làn là bao nhiêu?",
   "optionA": "25 mph",
-  "optionB": "30 mph",
+  "optionB": "45 mph",
   "optionC": "40 mph",
   "optionD": "35 mph",
-  "correctAnswer": "B",
-  "correctIndex": 1,
-  "explanation": "Tốc độ tối thiểu trên đường cao tốc liên bang bốn làn là 30 mph khi không có nguy hiểm."
+  "correctAnswer": "C",
+  "correctIndex": 2,
+  "explanation": "Sổ tay lái xe Mississippi ghi tốc độ tối thiểu là 40 mph trên đường cao tốc tiểu bang và liên bang (U.S.) bốn làn, bằng với đường interstate."
  },
  {
   "type": "State-Specific",
@@ -20937,11 +20937,11 @@
   "question": "Ở Ohio, tài xế từ 18 tuổi trở lên có được cầm điện thoại khi dừng đèn đỏ không?",
   "optionA": "Chỉ để dùng ứng dụng dẫn đường",
   "optionB": "Chỉ để gọi khẩn cấp",
-  "optionC": "Không, chỉ khi đã đỗ ngoài đường",
+  "optionC": "Không, chỉ khi đã đỗ xe bên ngoài lòng đường",
   "optionD": "Có, khi đang dừng ở đèn đỏ",
   "correctAnswer": "D",
   "correctIndex": 3,
-  "explanation": "Luật lái xe mất tập trung của Ohio cho phép tài xế từ 18 tuổi dùng điện thoại khi đang dừng ở đèn tín hiệu màu đỏ. Tài xế dưới 18 tuổi hoàn toàn không được dùng điện thoại trừ khi khẩn cấp."
+  "explanation": "Luật lái xe mất tập trung của Ohio cho phép tài xế từ 18 tuổi dùng điện thoại khi đang dừng ở đèn tín hiệu màu đỏ. Tài xế dưới 18 tuổi không được dùng điện thoại trừ khi khẩn cấp hoặc dùng dẫn đường rảnh tay."
  },
  {
   "type": "State-Specific",
@@ -23763,13 +23763,13 @@
   "questionId": "SC-018",
   "category": "cellPhone",
   "question": "Những hoạt động nào bị cấm khi lái xe theo luật rảnh tay của South Carolina?",
-  "optionA": "Gọi điện khi đang lái xe",
-  "optionB": "Đọc tin nhắn/video hoặc dùng thiết bị",
-  "optionC": "Lướt mạng xã hội khi đang lái xe",
-  "optionD": "Quay video khi đang lái xe",
+  "optionA": "Gọi điện rảnh tay",
+  "optionB": "Đọc tin nhắn hoặc cầm điện thoại",
+  "optionC": "Đi theo chỉ dẫn GPS rảnh tay",
+  "optionD": "Nghe âm thanh rảnh tay",
   "correctAnswer": "B",
   "correctIndex": 1,
-  "explanation": "Đọc tin nhắn hoặc video và dùng thiết bị cầm tay bị cấm khi lái xe."
+  "explanation": "Khi lái xe, bạn không được cầm điện thoại, đọc, viết hoặc gửi tin nhắn, hay xem video. Gọi điện, dẫn đường và nghe âm thanh được phép khi rảnh tay."
  },
  {
   "type": "State-Specific",
@@ -23944,14 +23944,14 @@
   "state": "SC",
   "questionId": "SC-031",
   "category": "stateUnique",
-  "question": "Khi nào bạn phải dùng đèn pha ở South Carolina?",
-  "optionA": "Khi lái vào ban đêm",
-  "optionB": "Khi lái trong mưa lớn",
+  "question": "Ngoài ban đêm, luật South Carolina yêu cầu bật đèn pha khi nào?",
+  "optionA": "Chỉ trong khu vực thi công đường",
+  "optionB": "Chỉ trong đường hầm",
   "optionC": "Khi đang dùng gạt nước",
   "optionD": "Khi lái trên đường cao tốc",
   "correctAnswer": "C",
   "correctIndex": 2,
-  "explanation": "Phải dùng đèn pha bất cứ khi nào gạt nước kính chắn gió đang hoạt động."
+  "explanation": "South Carolina yêu cầu bật đèn pha từ nửa giờ sau khi mặt trời lặn đến nửa giờ trước khi mặt trời mọc, và khi dùng gạt nước vì mưa, mưa tuyết hoặc tuyết."
  },
  {
   "type": "State-Specific",
@@ -27486,14 +27486,14 @@
   "state": "WA",
   "questionId": "WA-004",
   "category": "gdlLicensing",
-  "question": "Trong sáu tháng đầu của bằng lái Trung cấp, ai có thể là hành khách trong xe?",
+  "question": "Trong sáu tháng đầu của bằng lái Trung cấp, hành khách dưới 20 tuổi nào được đi trong xe?",
   "optionA": "Bất kỳ bạn bè nào ở trường",
   "optionB": "Chỉ một hành khách không phải người thân",
   "optionC": "Tối đa hai hành khách không phải người thân",
-  "optionD": "Chỉ các thành viên gia đình ruột thịt",
+  "optionD": "Chỉ các thành viên gia đình trực hệ",
   "correctAnswer": "D",
   "correctIndex": 3,
-  "explanation": "Trong sáu tháng đầu của bằng lái Trung cấp, chỉ các thành viên gia đình ruột thịt mới được làm hành khách trong xe."
+  "explanation": "Trong sáu tháng đầu của bằng lái Trung cấp, hành khách dưới 20 tuổi chỉ được đi trong xe nếu là thành viên gia đình trực hệ."
  },
  {
   "type": "State-Specific",

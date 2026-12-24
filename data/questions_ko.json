@@ -1475,13 +1475,13 @@
   "questionId": "U-107",
   "category": "safeDriving",
   "question": "바짝 붙어 따라가는 것은 왜 위험합니까?",
-  "optionA": "반응 시간이 줄어듭니다",
+  "optionA": "반응할 시간이 줄어듭니다",
   "optionB": "시야를 가립니다",
   "optionC": "다른 운전자를 짜증나게 합니다",
   "optionD": "A와 B",
   "correctAnswer": "D",
   "correctIndex": 3,
-  "explanation": "바짝 붙어 따라가면 반응 시간이 줄고 전방 시야도 좁아집니다."
+  "explanation": "바짝 붙어 따라가면 반응할 시간이 줄고 전방 시야도 좁아집니다."
  },
  {
   "type": "Universal",
@@ -4736,14 +4736,14 @@
   "state": "CO",
   "questionId": "CO-019",
   "category": "safetyEquipment",
-  "question": "콜로라도에서 어린이는 몇 세까지 부스터 시트나 어린이 보호 장치에 타야 합니까?",
-  "optionA": "6세까지",
-  "optionB": "7세까지",
-  "optionC": "8세까지",
-  "optionD": "9세까지",
+  "question": "콜로라도에서 몇 세 미만의 어린이가 부스터 시트나 어린이 보호 장치에 타야 합니까?",
+  "optionA": "6세 미만",
+  "optionB": "7세 미만",
+  "optionC": "8세 미만",
+  "optionD": "9세 미만",
   "correctAnswer": "D",
   "correctIndex": 3,
-  "explanation": "콜로라도 법은 만 9세 미만이면서 체중이 최소 40파운드인 어린이를 부스터 시트나 어린이 보호 장치에, 가급적 뒷좌석에 태우도록 요구합니다."
+  "explanation": "콜로라도에서는 9세 미만 어린이를 어린이 보호 장치에 태워야 하며, 뒷좌석이 있으면 뒷좌석에 태워야 합니다. 4세 이상이고 체중이 40파운드 이상이면 부스터 시트를 사용할 수 있습니다."
  },
  {
   "type": "State-Specific",
@@ -5240,11 +5240,11 @@
   "state": "CT",
   "questionId": "CT-015",
   "category": "cellPhone",
-  "question": "코네티컷의 핸즈프리 법은 운전자에게 언제 적용됩니까?",
-  "optionA": "차량이 실제로 움직일 때",
-  "optionB": "고속도로와 주간고속도로에서 운전할 때",
-  "optionC": "신호에 정차했거나 정체 중일 때",
-  "optionD": "학교 시간대에 운전할 때",
+  "question": "코네티컷의 핸즈프리 법은 적색 신호에 멈춰 있을 때도 적용됩니까?",
+  "optionA": "아니요, 움직일 때만",
+  "optionB": "아니요, 주간 고속도로에서만",
+  "optionC": "예, 신호등과 정체 구간에서도",
+  "optionD": "예, 단 스쿨존에서만",
   "correctAnswer": "C",
   "correctIndex": 2,
   "explanation": "코네티컷의 주의 분산 운전 법은 정체, 신호, 정지 표지판에서 일시적으로 정차한 경우에도 적용됩니다."
@@ -15337,7 +15337,7 @@
   "question": "미시시피의 문자 금지법에서 문자메시지로 간주되지 않는 메시지는 무엇입니까?",
   "optionA": "이메일",
   "optionB": "인스턴트 메시지",
-  "optionC": "소셜 미디어 게시물",
+  "optionC": "단체 문자메시지",
   "optionD": "날씨 또는 교통 경보",
   "correctAnswer": "D",
   "correctIndex": 3,
@@ -15349,13 +15349,13 @@
   "questionId": "MS-017",
   "category": "cellPhone",
   "question": "미시시피 법에서 문자에 해당하는 활동은 무엇입니까?",
-  "optionA": "문자, 이메일, 소셜",
+  "optionA": "문자, 인스턴트 메시지, 이메일",
   "optionB": "문자만",
   "optionC": "인스턴트 메시지만",
   "optionD": "소셜 미디어만",
   "correctAnswer": "A",
   "correctIndex": 0,
-  "explanation": "법에서 문자는 문자 메시지, 이메일, 소셜 미디어 활동을 포함합니다."
+  "explanation": "법에서 문자메시지에는 문자, 인스턴트 메시지, 이메일이 포함됩니다. 손에 든 휴대폰으로 소셜 미디어를 읽거나 게시하는 것은 별도로 금지됩니다."
  },
  {
   "type": "State-Specific",
@@ -15530,14 +15530,14 @@
   "state": "MS",
   "questionId": "MS-030",
   "category": "stateUnique",
-  "question": "미시시피에서 4차로 U.S. 고속도로의 최저 속도는 얼마입니까?",
+  "question": "미시시피 운전자 매뉴얼에 따르면 4차로 U.S. 고속도로의 최저 속도는 얼마입니까?",
   "optionA": "25mph",
-  "optionB": "30mph",
+  "optionB": "45mph",
   "optionC": "40mph",
   "optionD": "35mph",
-  "correctAnswer": "B",
-  "correctIndex": 1,
-  "explanation": "위험이 없을 때 4차로 U.S. 고속도로의 최저 속도는 30mph입니다."
+  "correctAnswer": "C",
+  "correctIndex": 2,
+  "explanation": "미시시피 운전자 매뉴얼은 4차로 주 고속도로와 U.S. 고속도로의 최저 속도를 주간고속도로와 같은 40mph로 정하고 있습니다."
  },
  {
   "type": "State-Specific",
@@ -20941,7 +20941,7 @@
   "optionD": "예, 적색 신호에 정차한 동안",
   "correctAnswer": "D",
   "correctIndex": 3,
-  "explanation": "오하이오의 주의 분산 운전법은 만 18세 이상 운전자가 적색 신호에 정차한 동안 휴대폰을 사용하는 것을 허용합니다. 18세 미만 운전자는 응급 상황을 제외하고 휴대폰을 전혀 사용할 수 없습니다."
+  "explanation": "오하이오의 주의 분산 운전법은 만 18세 이상 운전자가 적색 신호에 정차한 동안 휴대폰을 사용하는 것을 허용합니다. 18세 미만 운전자는 응급 상황이나 핸즈프리 내비게이션을 제외하고 휴대폰을 사용할 수 없습니다."
  },
  {
   "type": "State-Specific",
@@ -23763,13 +23763,13 @@
   "questionId": "SC-018",
   "category": "cellPhone",
   "question": "사우스캐롤라이나의 핸즈프리 법에서 운전 중 금지되는 행위는 무엇입니까?",
-  "optionA": "운전 중 전화 통화",
-  "optionB": "문자/영상 읽기 또는 기기 사용",
-  "optionC": "운전 중 소셜 미디어 탐색",
-  "optionD": "운전 중 영상 녹화",
+  "optionA": "핸즈프리로 전화 통화하기",
+  "optionB": "문자를 읽거나 휴대폰을 손에 들기",
+  "optionC": "핸즈프리로 GPS 길 안내 따라가기",
+  "optionD": "핸즈프리로 오디오 듣기",
   "correctAnswer": "B",
   "correctIndex": 1,
-  "explanation": "운전 중 문자나 영상을 읽고 손에 든 기기를 사용하는 것은 금지됩니다."
+  "explanation": "운전 중에는 휴대폰을 손에 들거나, 문자를 읽고 쓰고 보내거나, 영상을 볼 수 없습니다. 통화, 내비게이션, 오디오는 핸즈프리로 허용됩니다."
  },
  {
   "type": "State-Specific",
@@ -23944,14 +23944,14 @@
   "state": "SC",
   "questionId": "SC-031",
   "category": "stateUnique",
-  "question": "사우스캐롤라이나에서 전조등은 언제 사용해야 합니까?",
-  "optionA": "야간에 운전할 때",
-  "optionB": "폭우 속에서 운전할 때",
+  "question": "사우스캐롤라이나 법에 따르면 야간 외에 전조등을 켜야 하는 때는 언제입니까?",
+  "optionA": "도로 공사 구역에서만",
+  "optionB": "터널에서만",
   "optionC": "와이퍼를 사용할 때",
   "optionD": "고속도로에서 운전할 때",
   "correctAnswer": "C",
   "correctIndex": 2,
-  "explanation": "앞유리 와이퍼를 사용할 때마다 전조등을 사용해야 합니다."
+  "explanation": "사우스캐롤라이나에서는 일몰 30분 후부터 일출 30분 전까지, 그리고 비, 진눈깨비 또는 눈 때문에 와이퍼를 사용할 때 전조등을 켜야 합니다."
  },
  {
   "type": "State-Specific",
@@ -27486,14 +27486,14 @@
   "state": "WA",
   "questionId": "WA-004",
   "category": "gdlLicensing",
-  "question": "Intermediate Driver's License의 첫 6개월 동안 차량에 승객으로 탈 수 있는 사람은 누구입니까?",
+  "question": "Intermediate Driver's License의 첫 6개월 동안 20세 미만 승객 중 차량에 탈 수 있는 사람은 누구입니까?",
   "optionA": "학교 친구 누구나",
   "optionB": "비가족 승객 1명만",
   "optionC": "비가족 승객 최대 2명",
   "optionD": "직계 가족만",
   "correctAnswer": "D",
   "correctIndex": 3,
-  "explanation": "Intermediate Driver's License의 첫 6개월 동안에는 직계 가족만 차량에 승객으로 탈 수 있습니다."
+  "explanation": "Intermediate Driver's License의 첫 6개월 동안 20세 미만 승객은 직계 가족인 경우에만 차량에 탈 수 있습니다."
  },
  {
   "type": "State-Specific",

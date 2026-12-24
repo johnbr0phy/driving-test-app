@@ -777,204 +777,204 @@
    "explanation": "La persistencia de IP del cliente envía el tráfico de un cliente al mismo back-end. None, la opción predeterminada, distribuye flujos mediante un hash de cinco elementos."
   },
   "AZ104-T2-031": {
-   "stem": "Azure Backup debe llegar a una cuenta de almacenamiento cuyo firewall permite las redes seleccionadas solamente. ¿Qué excepción ayuda?",
+   "stem": "Azure Backup debe acceder a una cuenta de almacenamiento cuyo firewall únicamente permite redes seleccionadas. ¿Qué excepción ayuda?",
    "options": [
-    "Permitir servicios de Azure en la lista de confianza",
-    "Permitir la replicación de los componentes cruzados",
-    "Permitir acceso clave compartido",
-    "Permitir acceso a los bloques públicos"
+    "Permitir servicios de Azure de la lista de confianza",
+    "Permitir replicación entre inquilinos",
+    "Permitir acceso con clave compartida",
+    "Permitir acceso público a blobs"
    ],
-   "explanation": "La excepción de servicios de confianza permite que los servicios de Azure listados, incluyendo Azure Backup, lleguen a la cuenta a través del firewall."
+   "explanation": "La excepción de servicios de confianza permite que los servicios de Azure incluidos en la lista, incluido Azure Backup, accedan a la cuenta mediante el firewall. Las demás opciones se refieren a autorización y replicación."
   },
   "AZ104-T2-032": {
-   "stem": "El tráfico de una subred a 10.9.0.0/16 debe ser bajado. ¿Qué tipo de hop siguiente hace eso?",
+   "stem": "Debe descartarse el tráfico de una subred destinado a 10.9.0.0/16. ¿Qué tipo de próximo salto lo hace?",
    "options": [
     "Red virtual",
-    "Ninguno",
+    "None (Ninguno)",
     "Internet",
-    "Aplicado virtual"
+    "Dispositivo virtual"
    ],
-   "explanation": "Una ruta con el siguiente tubo Ninguno descarta tráfico que coincida."
+   "explanation": "Una ruta con próximo salto None descarta el tráfico que coincide con ella."
   },
   "AZ104-T2-033": {
-   "stem": "Un equipo de proyecto debe crear y cambiar recursos en RG2 pero no debe dar acceso a nadie más. ¿Qué papel incorporado encaja?",
+   "stem": "Un equipo de proyecto debe crear y modificar recursos en RG2, pero no debe conceder acceso a nadie más. ¿Qué rol integrado encaja?",
    "options": [
     "User Access Administrator",
     "Owner",
     "Contributor",
     "Reader"
    ],
-   "explanation": "El contribuyente otorga la plena gestión de los recursos pero no tiene derecho a asignar funciones. El propietario añade asignación de funciones, que el equipo no debe tener."
+   "explanation": "Contributor concede la administración completa de recursos, pero no el derecho de asignar roles. Owner también permite asignar roles, lo que el equipo no debe poder hacer."
   },
   "AZ104-T2-034": {
-   "stem": "Los VM Azure deben estar respaldados cada cuatro horas. ¿Qué tipo de política lo soporta?",
+   "stem": "Se deben realizar copias de seguridad de máquinas virtuales de Azure cada cuatro horas. ¿Qué tipo de directiva lo admite?",
    "options": [
-    "Política de nivel de archivo",
-    "Mejora de la política",
-    "Política de restauración instantánea",
-    "Política estándar"
+    "Directiva de nivel de archivo",
+    "Directiva mejorada (Enhanced)",
+    "Directiva de restauración instantánea",
+    "Directiva estándar (Standard)"
    ],
-   "explanation": "La política mejorada puede respaldar cada 4, 6, 8, 12 o 24 horas. La política estándar funciona una vez al día."
+   "explanation": "La directiva Enhanced permite realizar copias de seguridad cada 4, 6, 8, 12 o 24 horas. La directiva Standard se ejecuta una vez al día."
   },
   "AZ104-T2-035": {
-   "stem": "Una VM se traslada del grupo de recursos RG1 a RG2 en la misma suscripción. ¿Qué le pasa al VM durante el movimiento?",
+   "stem": "Una máquina virtual se traslada del grupo de recursos RG1 a RG2 dentro de la misma suscripción. ¿Qué le ocurre durante el traslado?",
    "options": [
-    "Se obtiene una nueva IP privada",
-    "Se detuvo",
-    "Se mueve a la región de RG2",
-    "Sigue en ejecución"
+    "Recibe una nueva IP privada",
+    "Se detiene",
+    "Se traslada a la región de RG2",
+    "Sigue funcionando"
    ],
-   "explanation": "Avanzar recursos entre grupos de recursos no los detiene ni cambia su región. Ambos grupos están bloqueados para escribir y elimina mientras el movimiento se ejecuta."
+   "explanation": "Trasladar recursos entre grupos de recursos no los detiene ni cambia su región. Durante el traslado, ambos grupos están bloqueados para escrituras y eliminaciones."
   },
   "AZ104-T2-036": {
-   "stem": "La versión de Blob está encendida, y un usuario sobrescribió un bloque importante hace una hora. ¿Cómo es que el contenido anterior trajo de vuelta?",
+   "stem": "El control de versiones de blobs está habilitado y un usuario sobrescribió un blob importante hace una hora. ¿Cómo se recupera el contenido anterior?",
    "options": [
-    "Restaurar de una copia de instantánea de bloque",
+    "Restaurar desde una copia de instantánea del blob",
     "Promover la versión anterior",
-    "Undelete el contenedor",
-    "Rehidratar una copia anterior del archivo"
+    "Recuperar el contenedor eliminado",
+    "Rehidratar una copia antigua de Archivo"
    ],
-   "explanation": "Cada escritura crea una nueva versión y mantiene el antiguo solo de lectura, así que promocionar la versión anterior lo hace actual de nuevo."
+   "explanation": "Cada escritura crea una versión nueva y conserva la antigua en modo de solo lectura. Promover la versión anterior hace que vuelva a ser la versión actual."
   },
   "AZ104-T2-037": {
-   "stem": "Una aplicación web en un plan básico debe añadir instancias por sí solas cuando la CPU es alta. ¿Qué debe hacerse primero?",
+   "stem": "Una aplicación web de un plan Basic debe agregar instancias por sí sola cuando el uso de CPU es alto. ¿Qué debe hacerse primero?",
    "options": [
-    "Añadir una ranura de despliegue",
-    "Escala hasta Estándar o Superior",
-    "Enciende siempre",
-    "Permitir la integración de VNet en la aplicación"
+    "Agregar una ranura de implementación",
+    "Escalar verticalmente a Standard o superior",
+    "Habilitar Always On",
+    "Habilitar la integración con VNet en la aplicación"
    ],
-   "explanation": "Las reglas de autoescala están disponibles en los planes estándar y arriba."
+   "explanation": "Las reglas de escalado automático están disponibles en planes Standard y superiores. Basic solo admite escalado horizontal manual."
   },
   "AZ104-T2-038": {
-   "stem": "Azure Disk Encryption está programado para la jubilación. ¿Qué recomienda Microsoft para nuevos VMs en su lugar?",
+   "stem": "Azure Disk Encryption está programado para retirarse. ¿Qué recomienda Microsoft para las nuevas máquinas virtuales en su lugar?",
    "options": [
-    "Encriptación en el host",
-    "Un bloqueo de recurso ReadOnly",
-    "Encriptación de infraestructura",
-    "BitLocker sin una llave de la cámara"
+    "Cifrado en el host",
+    "Un bloqueo de recursos ReadOnly",
+    "Cifrado de infraestructura",
+    "BitLocker sin almacén de claves"
    ],
-   "explanation": "Azure Disk Encryption se jubiló el 15 de septiembre de 2028, y Microsoft recomienda encriptación en host, que también cubre discos temporales y caches."
+   "explanation": "Azure Disk Encryption se retirará el 15 de septiembre de 2028 y Microsoft recomienda cifrado en el host, que también cubre discos temporales y cachés."
   },
   "AZ104-T2-039": {
-   "stem": "Un nivel de aplicación debe ser cargado equilibrado pero accesible sólo desde el interior de la red virtual. ¿Qué balanceador de carga encaja?",
+   "stem": "Se debe equilibrar la carga de una capa de aplicación, pero solo debe ser accesible desde dentro de la red virtual. ¿Qué equilibrador de carga encaja?",
    "options": [
-    "Perfil de gerente de tráfico",
-    "Perfil de puerta delantera",
-    "Un balanceador de carga interno",
-    "Balanceador de carga pública"
+    "Perfil de Traffic Manager",
+    "Perfil de Front Door",
+    "Un equilibrador de carga interno",
+    "Equilibrador de carga público"
    ],
-   "explanation": "Un balanceador de carga interno utiliza una IP de frontend privada en la VNet. Un balanceador de carga público tiene una IP de frontend público."
+   "explanation": "Un equilibrador de carga interno utiliza una IP privada de front-end en la red virtual. Un equilibrador de carga público tiene una IP pública de front-end."
   },
   "AZ104-T2-040": {
-   "stem": "Un administrador debe ver cada papel que un usuario tiene en una cuenta de almacenamiento, los heredados incluidos. ¿Dónde se muestra?",
+   "stem": "Un administrador necesita ver todos los roles que tiene un usuario en una cuenta de almacenamiento, incluidos los heredados. ¿Dónde se muestra esto?",
    "options": [
     "Recomendaciones de Azure Advisor",
-    "Cuenta de almacenamiento",
-    "pestaña de acceso IAM Check",
+    "Registro de actividad de la cuenta de almacenamiento",
+    "Pestaña Comprobar acceso de IAM",
     "Registros de auditoría de Microsoft Entra"
    ],
-   "explanation": "La pestaña de acceso de acceso de control de acceso (IAM) enumera las asignaciones de un director en ese ámbito, incluyendo las heredadas de arriba. Las operaciones de registro de actividad, no el acceso actual."
+   "explanation": "La pestaña Comprobar acceso de Control de acceso (IAM) enumera las asignaciones de rol de una entidad en ese ámbito, incluidas las heredadas desde ámbitos superiores. El registro de actividad registra operaciones, no el acceso actual."
   },
   "AZ104-T2-041": {
-   "stem": "Se eliminaron los datos de copia de seguridad de una VM protegido, con ajustes de eliminación suaves predeterminados. ¿Cuánto tiempo se mantiene antes de la eliminación?",
+   "stem": "Se eliminaron los datos de copia de seguridad de una máquina virtual protegida con la configuración predeterminada de eliminación temporal. ¿Cuánto tiempo se conservan antes de eliminarlos?",
    "options": [
-    "30 días extra",
-    "En absoluto",
-    "7 días extra",
-    "14 días extra"
+    "30 días adicionales",
+    "Nada",
+    "7 días adicionales",
+    "14 días adicionales"
    ],
-   "explanation": "La eliminación temporal conserva las copias de seguridad eliminadas durante 14 días adicionales de forma predeterminada. La eliminación temporal mejorada permite ampliar el período a 180 días."
+   "explanation": "La eliminación temporal conserva los datos de copias de seguridad eliminados durante 14 días adicionales de forma predeterminada, y la eliminación temporal mejorada puede ampliar ese plazo a 180 días."
   },
   "AZ104-T2-042": {
-   "stem": "Un equipo de seguridad quiere solicitudes de bloques autorizados sólo con Microsoft Entra ID, nunca con la clave de la cuenta. ¿Qué debe establecerse?",
+   "stem": "Un equipo de seguridad quiere que las solicitudes de blobs se autoricen únicamente mediante Microsoft Entra ID, nunca con la clave de cuenta. ¿Qué debe configurar?",
    "options": [
-    "Desactivar el acceso compartido clave",
-    "Enciende el cifrado de infraestructura",
-    "Utilice una política de acceso almacenado",
-    "Regenerar ambas teclas de acceso"
+    "Deshabilitar el acceso con clave compartida",
+    "Activar el cifrado de infraestructura",
+    "Usar una directiva de acceso almacenada",
+    "Regenerar ambas claves de acceso"
    ],
-   "explanation": "Apagar la autorización clave compartida rechaza las solicitudes firmadas con la clave de la cuenta, incluyendo el servicio y la cuenta SAS. Las claves regeneradas todavía funcionan como claves."
+   "explanation": "Deshabilitar la autorización con clave compartida rechaza las solicitudes firmadas con la clave de la cuenta, incluidas las SAS de servicio y cuenta. Las claves regeneradas siguen funcionando como claves."
   },
   "AZ104-T2-043": {
-   "stem": "Un administrador debe ver cada ruta aplicada a la NIC de un VM, sistema y definido por el usuario. ¿Qué muestra esto?",
+   "stem": "Un administrador debe ver todas las rutas que se aplican a la NIC de una máquina virtual, tanto las del sistema como las definidas por el usuario. ¿Qué las muestra?",
    "options": [
-    "Rutas efectivas en el NIC",
-    "Resultados de prueba de monitor de conexión",
-    "Control de flujo IP",
-    "Captura de paquete"
+    "Rutas efectivas de la NIC",
+    "Resultados de pruebas de Connection Monitor",
+    "IP flow verify",
+    "Captura de paquetes"
    ],
-   "explanation": "Las rutas efectivas enumeran las rutas del sistema, las rutas definidas por el usuario y las rutas BGP en vigor en un NIC. El flujo IP verifica las reglas NSG, no las rutas."
+   "explanation": "Las rutas efectivas enumeran las rutas del sistema, las definidas por el usuario y las rutas BGP que están vigentes en una NIC. IP flow verify comprueba reglas NSG, no rutas."
   },
   "AZ104-T2-044": {
-   "stem": "¿Qué categoría Azure Advisor recomienda cerrar o redimensionar VMs que rara vez se utilizan?",
+   "stem": "¿Qué categoría de Azure Advisor recomienda detener o ajustar el tamaño de máquinas virtuales que se usan poco?",
    "options": [
-    "Excelencia operacional",
-    "Ejecución",
+    "Excelencia operativa",
+    "Rendimiento",
     "Costo",
-    "Fiabilidad"
+    "Confiabilidad"
    ],
-   "explanation": "Las recomendaciones de costos indican recursos infrautilizados, como los ecosistemas de inversión inactivos. La fiabilidad y el rendimiento se centran en la disponibilidad y la velocidad."
+   "explanation": "Las recomendaciones de costo señalan recursos infrautilizados, como máquinas virtuales inactivas. Confiabilidad y Rendimiento se centran en disponibilidad y velocidad."
   },
   "AZ104-T2-045": {
-   "stem": "Una aplicación necesita redundancia en zona en la región primaria y lecturas secundarias durante un outage. ¿Qué opción encaja?",
+   "stem": "Una aplicación necesita redundancia por zonas en la región primaria y acceso de lectura a la secundaria durante una interrupción. ¿Qué opción encaja?",
    "options": [
     "ZRS",
     "GZRS",
     "RA-GZRS",
     "RA-GRS"
    ],
-   "explanation": "RA-GZRS replica en zonas de la región primaria y da acceso a la enseñanza secundaria. GZRS no tiene acceso a lectura secundaria sin fallo, y RA-GRS no tiene zona de redundancia en la primaria."
+   "explanation": "RA-GZRS replica datos entre zonas de la región primaria y permite leer la secundaria. GZRS no ofrece acceso de lectura a la secundaria sin conmutación por error y RA-GRS no tiene redundancia por zonas en la primaria."
   },
   "AZ104-T2-046": {
-   "stem": "Una aplicación web debe llamar a un SQL Server VM en su IP privada en Azure. ¿Qué característica hace que ese camino fuera de juego?",
+   "stem": "Una aplicación web debe comunicarse con una máquina virtual de SQL Server mediante su IP privada en Azure. ¿Qué función establece esa ruta saliente?",
    "options": [
-    "Un punto final privado en la aplicación",
-    "Integración virtual de la red en la aplicación",
-    "Una unión de dominio personalizada",
+    "Un punto de conexión privado en la aplicación",
+    "Integración de red virtual en la aplicación",
+    "Un enlace a un dominio personalizado",
     "Restricciones de acceso"
    ],
-   "explanation": "La integración de VNet da acceso a la aplicación de salida a la red virtual. Un punto final privado es para el tráfico de entrada a la aplicación."
+   "explanation": "La integración con una red virtual proporciona acceso saliente de la aplicación a la red virtual. Un punto de conexión privado sirve para tráfico entrante hacia la aplicación."
   },
   "AZ104-T2-047": {
-   "stem": "Una VM se traslada a otra suscripción. ¿Qué dos recursos deben moverse con él? (Elija dos.)",
+   "stem": "Una máquina virtual se traslada a otra suscripción. ¿Qué dos recursos deben trasladarse con ella? (Elige dos opciones).",
    "options": [
-    "Sus discos gestionados",
-    "Su puerta de red virtual",
-    "Su espacio de trabajo Log Analytics",
+    "Sus discos administrados",
+    "Su puerta de enlace de red virtual",
+    "Su área de trabajo de Log Analytics",
     "Su interfaz de red"
    ],
-   "explanation": "Los discos de VM y la interfaz de red deben ser conmovidos junto con él. Servicios compartidos como una puerta de entrada o espacio de trabajo pueden permanecer donde están."
+   "explanation": "Los discos y la interfaz de red de una máquina virtual deben trasladarse junto con ella. Los servicios compartidos, como una puerta de enlace o un área de trabajo, pueden permanecer donde están."
   },
   "AZ104-T2-048": {
-   "stem": "Los administradores quieren RDP a VMs a través de Azure Bastion con el cliente nativo de Windows. ¿Cuál Bastion SKU es el más bajo que lo permite?",
+   "stem": "Los administradores quieren conectarse a máquinas virtuales mediante RDP a través de Azure Bastion usando el cliente nativo de Windows. ¿Cuál es el SKU mínimo de Bastion que lo permite?",
    "options": [
     "Developer",
     "Free",
     "Basic",
     "Standard"
    ],
-   "explanation": "El soporte para clientes nativos necesita el estándar o Premium SKU. Trabajo básico y desarrollador a través del navegador solamente."
+   "explanation": "La compatibilidad con clientes nativos requiere el SKU Standard o Premium. Basic y Developer solo funcionan mediante el navegador."
   },
   "AZ104-T2-049": {
-   "stem": "¿A qué dos elementos se puede llegar a una asignación de rol Azure? (Elija dos.)",
+   "stem": "¿En cuáles de estos dos elementos se puede establecer el ámbito de una asignación de roles de Azure? (Elige dos opciones).",
    "options": [
-    "Grupo Microsoft Entra",
+    "Grupo de Microsoft Entra",
     "Grupo de recursos",
-    "Etiquetas de los recursos",
-    "Grupo de gestión"
+    "Etiqueta de recurso",
+    "Grupo de administración"
    ],
-   "explanation": "Los alcances de Azure RBAC son grupos de gestión, suscripciones, grupos de recursos y recursos. Un grupo de Microsoft Entra es un director de seguridad que recibe un papel, no un alcance, y las etiquetas no pueden abarcar una asignación."
+   "explanation": "Los ámbitos de Azure RBAC son grupos de administración, suscripciones, grupos de recursos y recursos. Un grupo de Microsoft Entra es una entidad de seguridad que recibe un rol, no un ámbito, y las etiquetas no permiten establecer el ámbito de una asignación."
   },
   "AZ104-T2-050": {
-   "stem": "Ponga los pasos de recuperación del sitio para mover una VM a la región secundaria y protegerlo de nuevo con el fin de:",
+   "stem": "Ordena los pasos de Site Recovery para trasladar una máquina virtual a la región secundaria y volver a protegerla:",
    "options": [
-    "Fail hacia la región secundaria",
-    "Compromiso de la falla",
-    "Reproteger el VM",
-    "Retorno cuando la primaria se recupera"
+    "Conmutar por error a la región secundaria",
+    "Confirmar la conmutación por error",
+    "Volver a proteger la máquina virtual",
+    "Conmutar de nuevo a la región primaria cuando se recupere"
    ],
-   "explanation": "Después de la falla se compromete a terminar el interruptor, luego re-proteger para que el VM vuelva a la región primaria, y falla cuando se recupera."
+   "explanation": "Después de conmutar por error, confirma la operación para completar el cambio. Luego vuelve a proteger la máquina virtual para que se replique a la región primaria y conmuta de nuevo a la primaria cuando se recupere."
   },
   "AZ104-D-001": {
    "stem": "¿Cuántos días tiene el registro de actividad guardado en Azure Monitor antes de que se exporte? Introduzca el número solamente.",

@@ -1,154 +1,154 @@
 {
  "questions": {
   "GCDL-T1-001": {
-   "stem": "¿Qué declaración describe mejor la transformación digital?",
+   "stem": "¿Qué afirmación describe mejor la transformación digital?",
    "options": [
-    "Reemplazando cada servidor en el local con un nuevo modelo que tiene más memoria y almacenamiento",
+    "Reemplazar cada servidor local por un modelo más reciente con más memoria y almacenamiento",
     "Convertir el departamento de TI en una empresa independiente que vende sus equipos usados a otras compañías",
-    "Utilizando tecnología de nube para cambiar cómo opera y ofrece valor a los clientes",
-    "Escáner registros de papel en archivos PDF para que el personal pueda encontrar documentos más rápidamente"
+    "Usar tecnología de nube para cambiar cómo opera la organización y ofrece valor a los clientes",
+    "Escanear registros en papel a archivos PDF para que el personal pueda buscar documentos más rápidamente"
    ],
-   "explanation": "La transformación digital es un cambio en cómo funciona el negocio y crea valor, habilitado por tecnología como la nube, datos y AI. La digitalización de documentos o la compra de servidores más rápidos cambia las herramientas, pero no el modelo de negocio o formas de trabajo."
+   "explanation": "La transformación digital es un cambio en la forma de operar y crear valor del negocio, posibilitado por tecnologías como la nube, los datos y la IA. Digitalizar documentos o comprar servidores más rápidos cambia las herramientas, pero no el modelo de negocio ni las formas de trabajar."
   },
   "GCDL-T1-002": {
    "stem": "¿Cómo difiere un lago de datos de un almacén de datos?",
    "options": [
-    "Un lago se utiliza para transacciones diarias; un almacén se utiliza para ejecutar el sistema de checkout",
-    "Un lago se mantiene en locales, mientras que un almacén se hospeda en una nube pública",
-    "Un lago almacena datos brutos de cualquier tipo; un almacén almacena datos estructurados organizados para el análisis",
-    "Un lago almacena sólo mesas estructuradas; un almacén almacena sólo imágenes y archivos de vídeo"
+    "Un lago se utiliza para transacciones diarias; un almacén se utiliza para operar el sistema de cajas",
+    "Un lago se mantiene en el entorno local, mientras que un almacén se aloja en una nube pública",
+    "Un lago conserva datos sin procesar de cualquier tipo; un almacén conserva datos estructurados organizados para el análisis",
+    "Un lago conserva solo tablas estructuradas; un almacén conserva solo archivos de imágenes y video"
    ],
-   "explanation": "Un lago de datos contiene grandes volúmenes de datos estructurados, semiestructurados y no estructurados en su formato nativo. Un almacén de datos tiene datos limpios y estructurados modelados para análisis y presentación de informes. El procesamiento de transacciones es el trabajo de bases de datos operacionales."
+   "explanation": "Un lago de datos conserva grandes volúmenes de datos sin procesar estructurados, semiestructurados y no estructurados en su formato nativo. Un almacén de datos conserva datos limpios y estructurados modelados para análisis e informes. El procesamiento de transacciones corresponde a las bases de datos operativas."
   },
   "GCDL-T1-003": {
-   "stem": "¿Cómo es el aprendizaje de máquina relacionado con la inteligencia artificial?",
+   "stem": "¿Cómo se relaciona el aprendizaje automático con la inteligencia artificial?",
    "options": [
-    "ML y AI son campos no relacionados: uno es sobre estadísticas y el otro es sobre robots solamente",
-    "ML es un subconjunto de AI en el que los sistemas aprenden patrones de datos en lugar de seguir reglas fijas",
-    "ML es un campo más amplio que AI, y AI es una técnica dentro de ML",
-    "ML es un tipo de base de datos, mientras que AI es la herramienta de presentación de informes que se lee en esa base de datos"
+    "ML e IA son campos no relacionados: uno se refiere a estadísticas y el otro solo a robots",
+    "ML es un subconjunto de la IA en el que los sistemas aprenden patrones de datos en vez de seguir reglas fijas",
+    "ML es un campo más amplio que la IA y la IA es una técnica dentro de ML",
+    "ML es un tipo de base de datos y la IA es la herramienta de informes que lee de esa base de datos"
    ],
-   "explanation": "La inteligencia artificial es el amplio campo de hacer que las máquinas realicen tareas que normalmente necesitan inteligencia humana. El aprendizaje automático es un subconjunto que aprende de los datos. La IA Generativa es un subconjuntito que crea nuevos contenidos."
+   "explanation": "La inteligencia artificial es el campo amplio que permite que las máquinas realicen tareas que normalmente exigen inteligencia humana. El aprendizaje automático es un subconjunto que aprende de los datos. La IA generativa es un subconjunto adicional que crea contenido nuevo."
   },
   "GCDL-T1-004": {
    "stem": "Los atacantes inundan el sitio web de una empresa con tráfico desde miles de máquinas hasta que los clientes reales no pueden llegar a él. ¿Qué ataque es este?",
    "options": [
-    "Negación de servicio distribuida (DDoS)",
-    "Campaña de doctorado",
-    "Encriptación de ransomware",
-    "Criptografía de malware"
+    "Denegación de servicio distribuida (DDoS)",
+    "Campaña de phishing",
+    "Cifrado mediante ransomware",
+    "Malware de minería de criptomonedas"
    ],
-   "explanation": "Un ataque DDoS abruma un servicio con tráfico de muchas fuentes para que no esté disponible. Armador de Google Cloud y la red global de Google ayudan a absorber y filtrar tales ataques."
+   "explanation": "Un ataque DDoS satura un servicio con tráfico de múltiples fuentes hasta dejarlo inaccesible. Google Cloud Armor y la red global de Google ayudan a absorber y filtrar estos ataques."
   },
   "GCDL-T1-005": {
-   "stem": "Una empresa mueve sus VMs al Compute Engine sin cambios en las aplicaciones, para salir de su centro de datos rápidamente. ¿Qué enfoque de migración es este?",
+   "stem": "Una empresa traslada sus máquinas virtuales a Compute Engine sin cambios en las aplicaciones para abandonar rápidamente su centro de datos. ¿Qué enfoque de migración es este?",
    "options": [
-    "Retire la aplicación",
-    "Rehost (avanzado y turno)",
+    "Retirar la aplicación",
+    "Rehost (realojar sin cambios, lift and shift)",
     "Refactorizar la aplicación",
-    "Reimagina la aplicación"
+    "Reimaginar la aplicación"
    ],
-   "explanation": "Reasignar mueve cargas de trabajo como son, que es el camino más rápido pero trae pocos beneficios nativos de la nube. Reajustar cambia el código; reimagin reconstruir la solución; retirar la apaga."
+   "explanation": "Rehost traslada cargas de trabajo tal cual, lo que constituye la ruta más rápida pero aporta pocos beneficios nativos de la nube. Refactorizar modifica el código; reimaginar reconstruye la solución; retirar la desactiva."
   },
   "GCDL-T1-006": {
-   "stem": "¿Cómo se mueve desde servidores locales a la nube cambiar cómo una empresa pasa en TI?",
+   "stem": "¿Cómo cambia la forma en que una empresa gasta en TI al migrar de servidores locales a la nube?",
    "options": [
     "Cambia el gasto de compras de capital inicial a los costos operativos en curso",
     "Elimina todos los costos de TI, ya que los proveedores de nube no cobran por la computación",
     "Requiere que la empresa pague por diez años de capacidad el día uno",
     "Cambia el gasto de los costos operativos mensuales a grandes compras de capital inicial"
    ],
-   "explanation": "En locales, las empresas compran hardware por delante (gasto de capital). En la nube, pagan por lo que utilizan como gasto operativo, que preserva el dinero y los partidos cuestan demandar."
+   "explanation": "En el entorno local, las empresas compran hardware por adelantado (gasto de capital). En la nube pagan lo que usan como gasto operativo, lo que conserva efectivo y ajusta el costo a la demanda."
   },
   "GCDL-T1-007": {
-   "stem": "Un minorista quiere software que puede tomar el objetivo del cliente, planificar los pasos, utilizar herramientas como el sistema de pedidos, y completar la tarea con dirección humana limitada. ¿Cómo se llama esto?",
+   "stem": "Un minorista quiere software que tome el objetivo de un cliente, planifique los pasos, utilice herramientas como el sistema de pedidos y complete la tarea con poca intervención humana. ¿Cómo se denomina esto?",
    "options": [
-    "IA agrágeno",
-    "Almacenes de datos",
+    "IA agéntica (Agentic AI)",
+    "Almacenamiento de datos",
     "Inteligencia empresarial",
-    "Automatización basada en las normas"
+    "Automatización basada en reglas"
    ],
-   "explanation": "Los sistemas de IA de la Agencia de Seguridad Nacional buscan un objetivo en nombre de un usuario: razonan sobre los pasos, llaman herramientas y sistemas, y actúan, con personas que establecen controles. La automatización basada en reglas solo sigue instrucciones fijas escritas por adelantado."
+   "explanation": "Los sistemas de IA agéntica persiguen un objetivo en nombre de un usuario: razonan sobre los pasos, invocan herramientas y sistemas y actúan, con límites establecidos por las personas. La automatización basada en reglas solo sigue instrucciones fijas escritas de antemano."
   },
   "GCDL-T1-008": {
    "stem": "Una tienda recoge el historial de compra de su propio programa de lealtad. ¿Qué tipo de datos es este?",
    "options": [
     "Datos sintéticos",
     "Datos de terceros",
-    "Datos de segundas partes",
-    "Datos de primera instancia"
+    "Datos de segunda parte",
+    "Datos de primera parte"
    ],
-   "explanation": "Los datos de primera persona son recopilados directamente por la organización de sus propios clientes y canales. Los datos de segundas partes son los datos de primera parte de otra organización compartidos con usted; los datos de terceros se agregan por proveedores externos."
+   "explanation": "Los datos de primera parte los recopila directamente la organización de sus propios clientes y canales. Los datos de segunda parte son datos de primera parte de otra organización que esta comparte contigo; los datos de terceros son agregados por proveedores externos."
   },
   "GCDL-T1-009": {
    "stem": "¿Qué tarea es un ejemplo de IA generativa?",
    "options": [
-    "Clasificación de registros de clientes alfabéticamente por nombre de familia en una base de datos",
-    "Mostrando un gráfico de barras del tráfico web de ayer en un panel de control estático",
-    "Redacción de una primera versión de una descripción del producto a corto plazo",
-    "Añadiendo las ventas del mes pasado por región en una fórmula de hoja de cálculo fija"
+    "Ordenar alfabéticamente los registros de clientes por apellido en una base de datos",
+    "Mostrar un gráfico de barras del tráfico web de ayer en un panel estático",
+    "Redactar una primera versión de una descripción de producto a partir de una instrucción breve",
+    "Sumar las ventas del mes pasado por región mediante una fórmula fija de hoja de cálculo"
    ],
-   "explanation": "Generative AI crea nuevos contenidos, como texto, imágenes, código o audio, en respuesta a un aviso. Totales, clasificaciones y gráficos fijos son la informática estándar o la inteligencia empresarial."
+   "explanation": "La IA generativa crea contenido nuevo, como texto, imágenes, código o audio, en respuesta a una instrucción. Las sumas, la ordenación y los gráficos fijos son informática convencional o inteligencia empresarial."
   },
   "GCDL-T1-010": {
-   "stem": "¿Qué declaración sobre seguridad en la nube en comparación con en locales es correcta?",
+   "stem": "¿Qué afirmación sobre la seguridad en la nube en comparación con la seguridad local es correcta?",
    "options": [
-    "Seguridad funciona igual que en locales, con el cliente que ejecuta cada capa en sí",
-    "El cliente se hace responsable de la seguridad física de los centros de datos del proveedor",
-    "El proveedor asegura la infraestructura subyacente, mientras que el cliente todavía asegura sus datos y acceso",
-    "El proveedor se hace cargo de cada tarea de seguridad, por lo que el cliente no tiene ninguna izquierda"
+    "La seguridad funciona igual que en el entorno local y el cliente gestiona todas las capas",
+    "El cliente pasa a ser responsable de la seguridad física de los centros de datos del proveedor",
+    "El proveedor protege la infraestructura subyacente, mientras el cliente sigue protegiendo sus datos y accesos",
+    "El proveedor asume todas las tareas de seguridad, por lo que al cliente no le queda ninguna"
    ],
-   "explanation": "La seguridad de la nube es compartida: Google asegura la infraestructura que funciona, y los clientes siguen siendo responsables de lo que ponen en la nube, como identidades, permisos, datos y configuración. La división depende del modelo de servicio."
+   "explanation": "La seguridad en la nube es compartida: Google protege la infraestructura que opera y los clientes siguen siendo responsables de lo que colocan en la nube, como identidades, permisos, datos y configuración. El reparto depende del modelo de servicio."
   },
   "GCDL-T1-011": {
-   "stem": "Durante la migración, un equipo mueve su aplicación a un VM pero cambia su base de datos autogestionada para Cloud SQL. ¿Qué enfoque es este?",
+   "stem": "Durante la migración, un equipo traslada su aplicación a una máquina virtual, pero sustituye su base de datos autoadministrada por Cloud SQL. ¿Qué enfoque es este?",
    "options": [
-    "Replatform (move y mejora)",
-    "Rehost (avanzado y cambio) como está",
-    "Retener la aplicación en locales",
-    "Retire la aplicación completamente"
+    "Replatform (migrar y mejorar)",
+    "Rehost (realojar sin cambios, lift and shift)",
+    "Conservar la aplicación en el entorno local",
+    "Retirar la aplicación por completo"
    ],
-   "explanation": "Replatforming hace algunos cambios específicos, como la adopción de una base de datos gestionada, para obtener beneficios en la nube sin reescribir la aplicación."
+   "explanation": "Replatforming realiza unos cambios específicos, como adoptar una base de datos administrada, para obtener beneficios de la nube sin reescribir la aplicación."
   },
   "GCDL-T1-012": {
    "stem": "Una startup no sabe si su aplicación tendrá 100 o 100.000 usuarios el mes próximo. ¿Qué beneficio de la nube importa más a ella?",
    "options": [
-    "Residencia de datos: datos se quedan dentro de un solo país",
-    "Fuente abierta: el código puede ser leído por cualquiera en absoluto",
-    "Escalabilidad: la capacidad crece y se contrae con demanda",
-    "Nube privada: el hardware es utilizado por un inquilino solamente"
+    "Residencia de datos: los datos permanecen dentro de un solo país",
+    "Código abierto: cualquiera puede leer el código",
+    "Escalabilidad: la capacidad aumenta y disminuye según la demanda",
+    "Nube privada: un único inquilino usa el hardware"
    ],
-   "explanation": "La escalabilidad permite que la startup agregue recursos cuando los usuarios llegan y los liberan cuando la demanda cae, pagando sólo por lo que utiliza. Las otras opciones son características de nube real pero no abordan la demanda impredecible."
+   "explanation": "La escalabilidad permite que la empresa emergente agregue recursos cuando llegan usuarios y los libere cuando cae la demanda, pagando solo por lo que usa. Las demás opciones son características reales de la nube, pero no resuelven la demanda impredecible."
   },
   "GCDL-T1-013": {
    "stem": "¿Cuál de estos es un ejemplo de datos no estructurados?",
    "options": [
-    "Precios de producto en una tabla relacional",
-    "Saldos bancarios mantenidos en un servicio de base de datos SQL gestionado",
-    "Llamadas grabadas de teléfono al cliente",
-    "Una tabla de órdenes con columnas fijas"
+    "Precios de productos en una tabla relacional",
+    "Saldos bancarios en un servicio de bases de datos SQL administrado",
+    "Grabaciones de llamadas telefónicas de clientes",
+    "Una tabla de pedidos con columnas fijas"
    ],
    "explanation": "Los datos no estructurados no tienen esquema predefinido: audio, vídeo, imágenes y texto libre. Las tablas con columnas fijas están estructuradas. JSON con campos flexibles es semiestructurado."
   },
   "GCDL-T1-014": {
-   "stem": "Las reglas de fraude de un banco han crecido en miles de condiciones escritas a mano que pierden nuevos patrones de fraude. ¿Por qué es ML un buen ajuste?",
+   "stem": "Las reglas antifraude de un banco han crecido hasta convertirse en miles de condiciones escritas manualmente que no detectan nuevos patrones de fraude. ¿Por qué es adecuado el aprendizaje automático (ML)?",
    "options": [
     "ML es la única manera de almacenar las transacciones de forma segura, por lo que la base de datos puede ser eliminada",
     "ML puede aprender patrones complejos de transacciones pasadas y adaptarse a medida que llegan nuevos datos",
     "ML garantiza que cada predicción será correcta para cada transacción",
     "ML no necesita datos para nada, por lo que el banco puede dejar de recoger su historial de transacciones"
    ],
-   "explanation": "ML es muy adecuado para reemplazar o simplificar sistemas complejos basados en reglas: aprende patrones de datos históricos y puede ser reentrenado a medida que cambian los patrones. Necesita buenos datos y aún hace algunos errores."
+   "explanation": "ML es adecuado para sustituir o simplificar sistemas complejos basados en reglas: aprende patrones de datos históricos y puede volver a entrenarse a medida que cambian. Necesita datos de calidad y sigue cometiendo algunos errores."
   },
   "GCDL-T1-015": {
-   "stem": "Un contratista necesita leer informes en un proyecto durante un mes. Aplicando menos privilegios, ¿qué debe conceder el administrador?",
+   "stem": "Un contratista necesita leer informes en un proyecto durante un mes. Según el principio de mínimo privilegio, ¿qué debe conceder el administrador?",
    "options": [
-    "Acceso de editor en cada proyecto, ya que el contratista es de confianza",
-    "Un papel único en ese proyecto, eliminado cuando termina el trabajo",
-    "el papel de Propietario en toda la organización, así que nunca se bloquea nada",
-    "La propia contraseña del administrador, compartida por la duración del trabajo"
+    "Acceso de editor en todos los proyectos, ya que el contratista es de confianza",
+    "Un rol de solo lectura en ese único proyecto, que se retira cuando finaliza el trabajo",
+    "El rol Propietario en toda la organización para que nada quede bloqueado",
+    "La contraseña del administrador compartida mientras dure el trabajo"
    ],
-   "explanation": "El mínimo privilegio sólo otorga el acceso necesario para la tarea, sobre el recurso más estrecho, por sólo mientras sea necesario. Las funciones amplias y las credenciales compartidas aumentan el daño si se utiliza una cuenta errónea."
+   "explanation": "El mínimo privilegio concede solo el acceso necesario para la tarea, sobre el recurso de alcance más limitado y solo durante el tiempo necesario. Los roles amplios y las credenciales compartidas aumentan los daños si se utiliza indebidamente una cuenta."
   },
   "GCDL-T1-016": {
    "stem": "¿Qué ocurre en la fase de descubrimiento y evaluación de una migración en la nube?",

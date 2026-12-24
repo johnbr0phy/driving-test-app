@@ -1881,18 +1881,18 @@
    ]
   },
   "AWS-D-056": {
-   "stem": "Un auditor necesita una lista de todos los usuarios de IAM que muestren el estado de sus contraseñas, claves de acceso y dispositivos MFA. ¿Qué debe proporcionar el administrador?",
-   "explanation": "El informe credencial de IAM lista a cada usuario y el estado de sus contraseñas, claves de acceso y dispositivos MFA. AWS Artifact contiene los informes de cumplimiento de AWS, no cuenta detalles credenciales.",
+   "stem": "Un auditor necesita una lista de todos los usuarios de IAM que muestre el estado de sus contraseñas, claves de acceso y dispositivos MFA. ¿Qué debe proporcionar el administrador?",
+   "explanation": "El informe de credenciales de IAM enumera todos los usuarios y el estado de sus contraseñas, claves de acceso y dispositivos MFA. AWS Artifact contiene informes de cumplimiento de AWS, no detalles de credenciales de cuentas.",
    "options": [
     "Un informe de AWS Artifact",
-    "Historial del evento CloudTrail",
-    "Un hallazgo Amazon Inspector",
-    "El informe de la IAM credencial"
+    "Historial de eventos de CloudTrail",
+    "Un hallazgo de Amazon Inspector",
+    "El informe de credenciales de IAM"
    ]
   },
   "AWS-D-057": {
-   "stem": "Un equipo de operaciones quiere una alerta enviada cuando el uso promedio de la CPU en sus instancias EC2 se mantiene por encima del 80 por ciento durante 10 minutos. ¿Qué servicio debe utilizar?",
-   "explanation": "CloudWatch recoge métricas como la utilización de CPU y utiliza alarmas para activar notificaciones o acciones cuando se cruzan los umbrales. CloudTrail registra la actividad API para la auditoría y no monitorea métricas de rendimiento.",
+   "stem": "Un equipo de operaciones quiere recibir una alerta cuando el uso medio de CPU de sus instancias EC2 se mantenga por encima del 80 % durante 10 minutos. ¿Qué servicio debe utilizar?",
+   "explanation": "CloudWatch recopila métricas como la utilización de CPU y utiliza alarmas para desencadenar notificaciones o acciones al superar umbrales. CloudTrail registra la actividad de API para auditorías y no supervisa métricas de rendimiento.",
    "options": [
     "Amazon CloudWatch",
     "AWS CloudTrail",
@@ -1901,8 +1901,8 @@
    ]
   },
   "AWS-D-058": {
-   "stem": "Una empresa quiere comprar un dispositivo de cortafuegos de terceros, implementarlo en minutos y pagarlo a través de su factura de AWS. ¿Qué recurso debe utilizar?",
-   "explanation": "AWS Marketplace es un catálogo curado de software de terceros que se puede implementar rápidamente y facturar a través de la cuenta AWS. La Red de Socios es un programa para consultoría y socios tecnológicos, no un escaparate de software.",
+   "stem": "Una empresa quiere comprar un dispositivo de firewall de terceros, implementarlo en minutos y pagarlo a través de su factura de AWS. ¿Qué recurso debe emplear?",
+   "explanation": "AWS Marketplace es un catálogo seleccionado de software de terceros que se puede implementar rápidamente y facturar mediante la cuenta de AWS. Partner Network es un programa para socios de consultoría y tecnología, no una tienda de software.",
    "options": [
     "AWS Partner Network",
     "AWS Marketplace",
@@ -1911,8 +1911,8 @@
    ]
   },
   "AWS-D-059": {
-   "stem": "Un ingeniero de seguridad quiere mantenerse al día con nuevas características de seguridad de AWS, mejores prácticas y soluciones escritas por expertos en seguridad de AWS. ¿Qué recurso debe seguir el ingeniero?",
-   "explanation": "El AWS Security Blog publica anuncios de seguridad, mejores prácticas y soluciones de los expertos de AWS. El AWS Health Dashboard informa eventos de servicios que afectan a cuentas, no artículos de orientación.",
+   "stem": "Un ingeniero de seguridad quiere mantenerse actualizado sobre nuevas funciones de seguridad, prácticas recomendadas y soluciones de AWS escritas por sus expertos en seguridad. ¿Qué recurso debe seguir?",
+   "explanation": "AWS Security Blog publica novedades de seguridad, prácticas recomendadas y guías paso a paso de soluciones escritas por expertos de AWS. AWS Health Dashboard informa sobre eventos de servicios que afectan a cuentas, no publica artículos de orientación.",
    "options": [
     "AWS Artifact",
     "AWS Health Dashboard",
@@ -1921,18 +1921,18 @@
    ]
   },
   "AWS-D-060": {
-   "stem": "Una empresa quiere el costo de cálculo más bajo para los trabajos de lote tolerante a fallas que pueden ser detenido y reiniciados en cualquier momento. ¿Qué modelo de fijación de precios se ajusta mejor?",
-   "explanation": "Spot Instances utiliza la capacidad EC2 de repuesto a un 90% de los precios de On-Demand pero puede interrumpirse con una advertencia de dos minutos, que los trabajos de lote pueden tolerar. Reserved Instances requieren un compromiso de uno o tres años y se adapta a las cargas de trabajo constantes en su lugar.",
+   "stem": "Una empresa busca el menor costo de cómputo para trabajos por lotes tolerantes a fallos que se pueden detener y reiniciar en cualquier momento. ¿Qué modelo de precios encaja mejor?",
+   "explanation": "Las instancias de spot utilizan capacidad sobrante de EC2 con descuentos de hasta el 90 % frente a los precios bajo demanda, pero pueden interrumpirse con dos minutos de aviso, algo que toleran estos trabajos por lotes. Las instancias reservadas requieren un compromiso de uno o tres años y convienen a cargas de trabajo estables.",
    "options": [
-    "On-Demand Instances",
-    "Spot Instances",
-    "Dedicated Hosts",
-    "Standard Reserved Instances"
+    "Instancias bajo demanda",
+    "Instancias de spot",
+    "Hosts dedicados",
+    "Instancias reservadas estándar"
    ]
   },
   "AWS-D-061": {
-   "stem": "Un administrador necesita remplazar y ejecutar comandos en una flota de instancias EC2 y servidores locales sin abrir puertos SSH o utilizar hosts bastion. ¿Qué debe ser utilizado?",
-   "explanation": "Systems Manager proporciona el Administrador de parches, Run Command y Session Manager para operar servidores EC2 y locales sin SSH. El Inspector encuentra vulnerabilidades de software, pero no aplica parches.",
+   "stem": "Un administrador necesita aplicar parches y ejecutar comandos en un conjunto de instancias EC2 y servidores locales, sin abrir puertos SSH ni utilizar hosts bastión. ¿Qué debe usar?",
+   "explanation": "Systems Manager ofrece Patch Manager, Run Command y Session Manager para operar instancias EC2 y servidores locales sin acceso SSH entrante. Inspector detecta vulnerabilidades de software, pero no aplica parches.",
    "options": [
     "AWS Config",
     "Amazon Inspector",
@@ -1941,8 +1941,8 @@
    ]
   },
   "AWS-D-062": {
-   "stem": "Un desarrollador tiene una pregunta sobre cómo conseguir un bucket S3 y quiere respuestas de la comunidad AWS y expertos de AWS en un foro Q C.A. ¿Qué recurso cabe?",
-   "explanation": "AWS re:Post es el servicio comunitario Q PulsA donde expertos y usuarios de AWS responden preguntas, y también alberga artículos del Centro de Conocimiento. Trusted Advisor ejecuta cheques automatizados en lugar de responder preguntas.",
+   "stem": "Un desarrollador tiene una pregunta sobre cómo proteger un bucket de S3 y quiere recibir respuestas de la comunidad y de expertos de AWS en un foro de preguntas y respuestas. ¿Qué recurso encaja?",
+   "explanation": "AWS re:Post es el servicio comunitario de preguntas y respuestas en el que expertos de AWS y usuarios responden consultas. También aloja artículos de Knowledge Center. Trusted Advisor realiza comprobaciones automáticas en lugar de responder preguntas.",
    "options": [
     "AWS re:Post",
     "AWS Artifact",
@@ -1951,8 +1951,8 @@
    ]
   },
   "AWS-D-063": {
-   "stem": "Una empresa con personal remoto quiere escritorios virtuales gestionados, persistentes de Windows y Linux que los empleados pueden alcanzar desde cualquier dispositivo. ¿Qué servicio AWS satisface esta necesidad?",
-   "explanation": "WorkSpaces es una gestión de escritorio como servicio que ofrece escritorios virtuales persistentes. WorkSpaces Aplicaciones (antes AppStream 2.0) transmite aplicaciones individuales a un navegador en lugar de proporcionar un escritorio persistente completo.",
+   "stem": "Una empresa con personal remoto quiere escritorios virtuales Windows y Linux persistentes y administrados, accesibles a los empleados desde cualquier dispositivo. ¿Qué servicio de AWS satisface esta necesidad?",
+   "explanation": "WorkSpaces ofrece escritorios virtuales persistentes administrados (escritorio como servicio). WorkSpaces Applications (anteriormente AppStream 2.0) transmite aplicaciones individuales a un navegador en lugar de proporcionar un escritorio completo y persistente.",
    "options": [
     "Amazon WorkSpaces Applications",
     "Amazon WorkSpaces",
@@ -1961,31 +1961,31 @@
    ]
   },
   "AWS-D-064": {
-   "stem": "La aplicación de una empresa se ejecuta en Amazon EC2 a un nivel constante alrededor del reloj y no debe ser interrumpido durante los próximos tres años. ¿Qué opciones de compra reducen su costo a cambio de un compromiso? (Elija dos.)",
-   "explanation": "Compute Savings Plans (hasta 66 por ciento de descuento) y Standard Reserved Instances (hasta 72 por ciento de descuento) ambos comercio un compromiso de 1 o 3 años para un descuento en uso constante. Spot Instances puede ser más barato todavía, pero AWS puede recuperarlos con una advertencia de dos minutos, y On-Demand Capacity Reservations capacidad de reserva al precio completo On-Demand.",
+   "stem": "Una aplicación empresarial se ejecuta en Amazon EC2 con carga constante las 24 horas y no debe interrumpirse durante los próximos tres años. ¿Qué opciones de compra reducen su costo a cambio de un compromiso? (Elige dos opciones).",
+   "explanation": "Compute Savings Plans (hasta un 66 % de descuento) y las instancias reservadas estándar (hasta un 72 %) ofrecen descuentos por uso constante a cambio de un compromiso de uno o tres años. Las instancias de spot pueden ser aún más baratas, pero AWS puede recuperar la capacidad con dos minutos de aviso. Las reservas de capacidad bajo demanda reservan capacidad al precio completo bajo demanda.",
    "options": [
-    "Spot Instances",
+    "Instancias de spot",
     "Compute Savings Plans",
-    "On-Demand Capacity Reservations",
-    "Standard Reserved Instances",
-    "On-Demand Instances"
+    "Reservas de capacidad bajo demanda",
+    "Instancias reservadas estándar",
+    "Instancias bajo demanda"
    ]
   },
   "AWS-D-065": {
-   "stem": "Un equipo de seguridad está escribiendo reglas para la gestión de identidad en sus cuentas de AWS. ¿Qué prácticas siguen las mejores prácticas de seguridad de IAM? (Elija tres.)",
-   "explanation": "Los privilegios mínimos, el MFA para las personas y las funciones del IAM con credenciales temporales para el volumen de trabajo son las mejores prácticas básicas del IAM. Dar acceso a los desarrolladores puede parecer un ahorrador de tiempo, pero rompe menos privilegios, y las claves de acceso compartidas o integradas son credenciales de largo plazo que se filtran fácilmente.",
+   "stem": "Un equipo de seguridad está redactando reglas de gestión de identidades para sus cuentas de AWS. ¿Qué prácticas siguen las recomendaciones de seguridad de IAM? (Elige tres opciones).",
+   "explanation": "Los privilegios mínimos, la MFA para personas y los roles de IAM con credenciales temporales para cargas de trabajo son prácticas fundamentales de IAM. Dar a los desarrolladores acceso de administrador puede parecer un ahorro de tiempo, pero infringe el principio de privilegios mínimos, y las claves de acceso compartidas o incorporadas al código constituyen credenciales de larga duración que pueden filtrarse con facilidad.",
    "options": [
-    "Conceder sólo los permisos necesarios",
-    "Compartir las claves de acceso dentro de cada equipo",
-    "Requiere MFA para usuarios humanos",
-    "Insertar claves de acceso en código de aplicación",
-    "Utilizar funciones de IAM para cargas de trabajo en AWS",
-    "Dar acceso a todos los desarrolladores"
+    "Conceder únicamente los permisos necesarios",
+    "Compartir claves de acceso en cada equipo",
+    "Exigir MFA a los usuarios humanos",
+    "Incorporar claves de acceso al código de aplicaciones",
+    "Usar roles de IAM para cargas de trabajo en AWS",
+    "Conceder acceso de administrador a todos los desarrolladores"
    ]
   },
   "AWS-D-066": {
-   "stem": "Miles de sensores de fábrica deben conectarse de forma segura a AWS y publicar telemetría usando MQTT, con reglas que enruzan los mensajes a otros servicios. ¿Qué servicio se debe utilizar?",
-   "explanation": "IoT Core conecta de forma segura dispositivos con AWS sobre protocolos como MQTT y envía sus mensajes a otros servicios con reglas. SNS es un servicio de notificación de pub/sub para aplicaciones y no gestiona conexiones de dispositivos o identidad.",
+   "stem": "Miles de sensores de una fábrica deben conectarse de forma segura a AWS y publicar datos de telemetría mediante MQTT, con reglas que dirijan los mensajes a otros servicios. ¿Qué servicio debe utilizarse?",
+   "explanation": "IoT Core conecta dispositivos de forma segura a AWS mediante protocolos como MQTT y enruta sus mensajes a otros servicios mediante reglas. SNS es un servicio de notificaciones de publicación y suscripción para aplicaciones que no administra conexiones ni identidades de dispositivos.",
    "options": [
     "AWS IoT Core",
     "Amazon SNS",
@@ -1994,39 +1994,39 @@
    ]
   },
   "AWS-D-067": {
-   "stem": "Una empresa nota que una instancia de Amazon EC2 en otra cuenta de AWS está enviando spam y escaneos portuarios a sus servidores. ¿A quién debe informar la empresa a esto?",
-   "explanation": "El equipo de AWS Abuse (AWS Trust & Safety) investiga informes sobre recursos AWS utilizados para spam, escaneo portuario, DDoS u otros abusos. AWS Health Dashboard muestra eventos de servicios que afectan a su propia cuenta y no toma informes de abuso.",
+   "stem": "Una empresa observa que una instancia de Amazon EC2 de otra cuenta de AWS envía spam y escanea los puertos de sus servidores. ¿A quién debe informar la empresa?",
+   "explanation": "El equipo de AWS Abuse (AWS Trust & Safety) investiga denuncias de recursos de AWS utilizados para spam, escaneo de puertos, DDoS u otros usos abusivos. AWS Health Dashboard muestra eventos de servicios que afectan a tu propia cuenta y no recibe denuncias de abuso.",
    "options": [
     "AWS Concierge Support Team",
     "AWS Health Dashboard",
-    "Equipo AWS Abuse",
+    "Equipo de AWS Abuse",
     "Technical Account Manager"
    ]
   },
   "AWS-D-068": {
-   "stem": "Una empresa está lanzando un proyecto a corto plazo con uso impredecible que no puede ser interrumpido y no permite ningún compromiso a largo plazo. ¿Qué modelo de fijación de precios se ajusta?",
-   "explanation": "Las instancias bajo demanda (On-Demand Instances) no exigen compromisos y se ejecutan hasta que la empresa las detiene. Por eso son adecuadas para cargas de trabajo breves e impredecibles. Savings Plans y Reserved Instances exigen compromisos de uno o tres años y las instancias de spot (Spot Instances) pueden sufrir interrupciones.",
+   "stem": "Una empresa lanza un proyecto a corto plazo con uso impredecible, que no puede interrumpirse y no admite compromisos a largo plazo. ¿Qué modelo de precios encaja?",
+   "explanation": "Las instancias bajo demanda no requieren compromiso y se ejecutan hasta que la empresa las detiene, por lo que encajan con cargas de trabajo breves e impredecibles. Savings Plans y las instancias reservadas exigen compromisos de uno o tres años, y las instancias de spot pueden interrumpirse.",
    "options": [
-    "Spot Instances",
-    "Reserved Instances trienal",
+    "Instancias de spot",
+    "Instancias reservadas de tres años",
     "Compute Savings Plans",
-    "On-Demand Instances"
+    "Instancias bajo demanda"
    ]
   },
   "AWS-D-069": {
-   "stem": "Una empresa carece de experiencia en seguridad interna y quiere expertos para ayudar a diseñar y construir su arquitectura de seguridad en la nube. ¿Qué opciones proporcionan esta ayuda práctica? (Elija dos.)",
-   "explanation": "AWS Professional Services y consultorías en el AWS Partner Network proporcionan expertos que diseñan e implementan soluciones con el cliente. Trusted Advisor es tentador porque da recomendaciones de seguridad, pero sus cheques automatizados no diseñan ni construyen nada, y re:Post ofrece respuestas comunitarias solamente.",
+   "stem": "Una empresa carece de conocimientos internos de seguridad y quiere expertos que ayuden a diseñar y construir su arquitectura de seguridad en la nube. ¿Qué opciones proporcionan esa ayuda práctica? (Elige dos opciones).",
+   "explanation": "AWS Professional Services y las firmas de consultoría de AWS Partner Network proporcionan expertos que diseñan e implementan soluciones con el cliente. Trusted Advisor parece una opción plausible porque da recomendaciones de seguridad, pero sus comprobaciones automáticas no diseñan ni construyen soluciones. re:Post solo ofrece respuestas de la comunidad.",
    "options": [
     "AWS Professional Services",
     "AWS Trusted Advisor",
-    "Asociados de consultoría de AWS",
+    "Socios de consultoría de AWS",
     "AWS Artifact",
     "AWS re:Post"
    ]
   },
   "AWS-D-070": {
-   "stem": "Los desarrolladores de Front-end quieren construir, acoger y desplegar rápidamente una aplicación web y móvil de alta calidad con autenticación integrada y CI/CD, con poca experiencia en backend. ¿Qué servicio se adapta mejor?",
-   "explanation": "Amplify ofrece herramientas de desarrolladores de gama delantera y alojamiento gestionado para crear, conectar e implementar aplicaciones web y móviles de alta calidad. AppSync es sólo una capa de API de GraphQL gestionada, y las aplicaciones de pruebas de Device Farm en dispositivos reales.",
+   "stem": "Unos desarrolladores de front-end quieren crear, alojar e implementar rápidamente una aplicación web y móvil de pila completa con autenticación e integración y entrega continuas (CI/CD) integradas, teniendo poca experiencia de back-end. ¿Qué servicio encaja mejor?",
+   "explanation": "Amplify ofrece a desarrolladores de front-end herramientas y alojamiento administrado para crear, conectar e implementar aplicaciones web y móviles de pila completa. AppSync solo proporciona una capa administrada de API GraphQL, y Device Farm prueba aplicaciones en dispositivos reales.",
    "options": [
     "AWS AppSync",
     "AWS Amplify",

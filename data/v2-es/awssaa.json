@@ -501,48 +501,48 @@
    ]
   },
   "SAA-T1-051": {
-   "stem": "Los desarrolladores deben tener permisos para crear roles de IAM para sus funciones de Lambda, pero ningún papel que creen puede tener más permisos que un conjunto que el equipo de seguridad define. ¿Qué función IAM impone esto?",
-   "explanation": "Un límite de permisos establece los permisos máximos que una identidad puede tener. Requirirlo a través de una condición en iam:CreateRole impide a los desarrolladores crear roles que lo excedan. Una política de confianza sólo controla quién puede asumir un papel, y Access Analyzer informa sobre el acceso en lugar de hacer cumplir un techo.",
+   "stem": "Se debe permitir que los desarrolladores creen roles de IAM para sus funciones de Lambda, pero ningún rol que creen puede tener más permisos que el conjunto definido por el equipo de seguridad. ¿Qué característica de IAM impone este límite?",
+   "explanation": "Un límite de permisos establece los permisos máximos que puede tener una identidad. Exigirlo mediante una condición en iam:CreateRole impide a los desarrolladores crear roles que lo excedan. Una política de confianza solo controla quién puede asumir un rol, y Access Analyzer informa sobre el acceso en lugar de imponer un límite.",
    "options": [
-    "Una política de confianza sobre el papel de los desarrolladores que nombran el servicio Lambda",
-    "Una política de inlineación en cada desarrollador que enumera las acciones permitidas",
+    "Una política de confianza en el rol de los desarrolladores que identifica al servicio Lambda",
+    "Una política insertada en cada identidad de desarrollador que enumera las acciones permitidas",
     "Generación semanal de políticas con IAM Access Analyzer",
-    "Un límite de permisos requerido en cada nuevo papel"
+    "Un límite de permisos obligatorio en cada nuevo rol"
    ]
   },
   "SAA-T1-052": {
-   "stem": "Una revisión de costos encuentra docenas de volúmenes EBS sin marcar y balanceadores de carga ociosos dejados de proyectos antiguos. ¿Qué servicio destaca tales residuos con cheques incorporados?",
+   "stem": "Una revisión de costos descubre decenas de volúmenes EBS sin asociar y balanceadores de carga inactivos que quedaron de proyectos antiguos. ¿Qué servicio identifica estos gastos innecesarios con comprobaciones integradas?",
    "explanation": "Las comprobaciones de optimización de costos de Trusted Advisor detectan balanceadores inactivos, instancias EC2 infrautilizadas y direcciones Elastic IP sin asociar, entre otros gastos innecesarios. El conjunto completo requiere Business Support o superior. CloudTrail registra la actividad de las API y no los costos.",
    "options": [
-    "Conclusiones de Amazon GuardDuty",
+    "Hallazgos de Amazon GuardDuty",
     "AWS CloudTrail",
     "AWS Artifact",
     "AWS Trusted Advisor"
    ]
   },
   "SAA-T1-053": {
-   "stem": "Las instancias de Linux EC2 en un grupo de escalado automático en tres AZs necesitan un sistema de archivos POSIX compartido que sobrevive la pérdida de una AZ. ¿Qué almacenamiento encaja?",
-   "explanation": "EFS Los sistemas de archivos regionales almacenan datos de forma redundante en múltiples AZs y pueden montarse al mismo tiempo por instancias en cada AZ. Los volúmenes EBS, Multi-Agregado incluido, viven en un AZ.",
+   "stem": "Las instancias EC2 Linux de un grupo de Auto Scaling que abarca tres AZ necesitan un sistema de archivos POSIX compartido que sobreviva a la pérdida de una AZ. ¿Qué almacenamiento es adecuado?",
+   "explanation": "Los sistemas de archivos EFS Regional almacenan datos de forma redundante en varias AZ y las instancias de todas ellas pueden montarlos simultáneamente. Los volúmenes EBS, incluidos los que utilizan Multi-Attach, residen en una sola AZ.",
    "options": [
-    "Un volumen EBS con Multi-Asociado compartido por todas las instancias",
-    "Amazon FSx for Windows File Server, despliegue de Single-AZ",
-    "Volumen de la tienda de la instalación replicado por un trabajo de cron nocturno",
+    "Un volumen EBS con Multi-Attach compartido por todas las instancias",
+    "Amazon FSx for Windows File Server, implementación Single-AZ",
+    "Volúmenes del almacén de instancias replicados por un trabajo cron nocturno",
     "Amazon EFS con la clase de almacenamiento regional (Standard)"
    ]
   },
   "SAA-T1-054": {
-   "stem": "Una función Lambda que procesa imágenes está atada por CPU y funciona lentamente. ¿Cómo puede el arquitecto darle más CPU?",
-   "explanation": "Lambda asigna CPU en proporción a la memoria configurada, hasta 10,240 MB y aproximadamente 6 vCPU. Por eso, al aumentar la memoria también aumenta la capacidad de CPU. El tiempo de espera solo permite ejecuciones más largas.",
+   "stem": "Una función de Lambda que procesa imágenes está limitada por la CPU y se ejecuta lentamente. ¿Cómo puede el arquitecto darle más capacidad de CPU?",
+   "explanation": "Lambda asigna CPU en proporción a la memoria configurada (hasta 10 240 MB, aproximadamente 6 vCPU), por lo que aumentar la memoria también aumenta la capacidad de CPU. El tiempo de espera solo permite ejecuciones más largas, no las hace más rápidas.",
    "options": [
-    "Añadir concurrencia reservada a la función",
-    "Aumentar el tiempo de la función",
-    "Aumentar el ajuste de memoria de la función",
-    "Mover la función en un subnet privado"
+    "Agregar concurrencia reservada a la función",
+    "Aumentar el tiempo de espera de la función",
+    "Aumentar la configuración de memoria de la función",
+    "Mover la función a una subred privada"
    ]
   },
   "SAA-T1-055": {
    "stem": "Una empresa quiere descubrir el esquema de nuevos conjuntos de datos en S3, mantener un catálogo central de metadatos y ejecutar trabajos sin servidor ETL para convertirlos en Parquet. ¿Qué servicio es adecuado?",
-   "explanation": "Los rastreadores AWS Glue inferir esquemas en el Glue Data Catalog, y Glue ETL trabajos ejecutan Spark sin servidor para transformar datos. EMR puede hacer la transformación pero significa gestionar los grupos.",
+   "explanation": "Los rastreadores de AWS Glue infieren esquemas y los incorporan al Glue Data Catalog. Los trabajos ETL de Glue ejecutan Spark sin servidor para transformar datos. EMR puede realizar la transformación, pero exige administrar clústeres.",
    "options": [
     "AWS DataSync",
     "Amazon EMR en EC2",
@@ -551,28 +551,28 @@
    ]
   },
   "SAA-T1-056": {
-   "stem": "Una empresa tiene muchas fuentes de eventos de SaaS y AWS y quiere hacer que los eventos se conviertan en objetivos diferentes basados en contenidos, como enviar pedidos por una cantidad determinada a una función de Lambda de fraude. ¿Qué servicio se ajusta mejor?",
-   "explanation": "EventBridge reglas coinciden con los eventos por contenido (incluyendo los rangos numéricos) y los dirigen a objetivos, y EventBridge tiene integraciones integradas con los socios de SaaS. SNS también puede filtrar en los atributos de mensajes, pero EventBridge es el autobús de eventos construido para muchas fuentes y la enrutación de contenidos.",
+   "stem": "Una empresa tiene muchas fuentes de eventos de SaaS y AWS y desea dirigir los eventos a destinos diferentes según su contenido, por ejemplo, enviar solo pedidos de importe superior a un umbral a una función de Lambda que comprueba fraudes. ¿Qué servicio es el más adecuado?",
+   "explanation": "Las reglas de EventBridge hacen coincidir los eventos según su contenido (incluidos rangos numéricos) y los dirigen a los destinos. EventBridge tiene integraciones incorporadas con socios de SaaS. SNS también puede filtrar según atributos de mensajes, pero EventBridge es el bus de eventos diseñado para numerosas fuentes y para el enrutamiento por contenido.",
    "options": [
-    "AWS Step Functions Express Workflows encuestando cada fuente de eventos",
+    "AWS Step Functions Express Workflows sondeando cada fuente de eventos",
     "Amazon Kinesis Data Streams con un único fragmento para todos los eventos",
-    "Amazon SQS FIFO colas, una para cada tipo de evento que llega",
-    "Amazon EventBridge con reglas que coinciden en los patrones de eventos"
+    "Colas FIFO de Amazon SQS, una para cada tipo de evento recibido",
+    "Amazon EventBridge con reglas que hacen coincidir patrones de eventos"
    ]
   },
   "SAA-T1-057": {
    "stem": "Las instancias EC2 y las bases de datos RDS de un equipo de desarrollo funcionan las 24 horas, los 7 días de la semana. Solo se usan de lunes a viernes, de 9 a. m. a 6 p. m. ¿Cuál es la manera más sencilla de reducir los costos?",
-   "explanation": "Parar las instancias y bases de datos noches y fines de semana (por ejemplo con AWS Instance Scheduler o EventBridge Scheduler) elimina alrededor del 70% de sus horas de cálculo. Reserved Instances paga por el uso 24/7 que no es necesario.",
+   "explanation": "Detener las instancias y bases de datos por las noches y los fines de semana (por ejemplo, con AWS Instance Scheduler o EventBridge Scheduler) elimina aproximadamente el 70 % de sus horas de cómputo. Las instancias reservadas pagan por un uso continuo que no se necesita.",
    "options": [
-    "Mueva las instancias a los Dedicated Hosts en una AZ",
-    "Detenga los recursos fuera de las horas de trabajo en un horario",
+    "Mover las instancias a Dedicated Hosts en una AZ",
+    "Detener los recursos fuera del horario laboral siguiendo una programación",
     "Activar el monitoreo detallado para cada instancia",
-    "Comprar Reserved Instances trienal para cada recurso"
+    "Comprar instancias reservadas por tres años para cada recurso"
    ]
   },
   "SAA-T1-058": {
-   "stem": "Un equipo de seguridad quiere la detección continua de casos comprometidos de EC2 y llamadas inusuales de API, además de la exploración automatizada de casos e imágenes de contenedores para vulnerabilidades de software. ¿Qué servicios satisfacen estas necesidades? (Elija dos.)",
-   "explanation": "GuardDuty analiza CloudTrail, VPC Flow Logs y DNS logs para detectar amenazas como cripto-mining o mal uso credencial. El inspector analiza casos EC2, imágenes ECR y funciones Lambda para CVEs conocida. Macie encuentra datos sensibles en S3, y Artifact proporciona informes de cumplimiento.",
+   "stem": "Un equipo de seguridad quiere detectar continuamente instancias EC2 comprometidas y llamadas de API inusuales, además de analizar automáticamente las instancias e imágenes de contenedores en busca de vulnerabilidades de software. ¿Qué servicios cumplen estas necesidades? (Elige dos).",
+   "explanation": "GuardDuty analiza CloudTrail, VPC Flow Logs y registros DNS para detectar amenazas como la minería de criptomonedas o el uso indebido de credenciales. Inspector analiza instancias EC2, imágenes de ECR y funciones de Lambda en busca de CVE conocidas. Macie detecta datos confidenciales en S3 y Artifact proporciona informes de cumplimiento.",
    "options": [
     "Amazon GuardDuty",
     "AWS Artifact",
@@ -583,79 +583,79 @@
   },
   "SAA-T1-059": {
    "stem": "Una empresa quiere recuperarse rápidamente si un empleado elimina accidentalmente o sobrescribe objetos en un bucket S3 crítico. ¿Qué características ayudan? (Elija dos.)",
-   "explanation": "La versión mantiene versiones anteriores para que se pueda deshacer una sobreescritura o borrado, y MFA Delete requiere que el MFA borre permanentemente una versión o cambie el estado de versionado.",
+   "explanation": "El control de versiones conserva versiones anteriores para que se pueda deshacer una sobrescritura o eliminación. MFA Delete exige MFA para eliminar una versión permanentemente o cambiar el estado del control de versiones. Los registros de acceso muestran lo que ocurrió, pero no restauran nada.",
    "options": [
-    "Permitir acceso al servidor registrar y mantener los registros en un segundo bucket",
-    "Utilice la clase de almacenamiento S3 One Zone-IA",
-    "Activar la S3 Transfer Acceleration",
-    "Requiere MFA Delete para borrar permanentemente versiones",
+    "Habilitar el registro de acceso del servidor y conservar los registros en un segundo bucket",
+    "Usar la clase de almacenamiento S3 One Zone-IA",
+    "Activar S3 Transfer Acceleration",
+    "Exigir MFA Delete para eliminar versiones permanentemente",
     "Activar S3 Versioning en el bucket"
    ]
   },
   "SAA-T1-060": {
-   "stem": "Una empresa quiere encontrar y eliminar permisos que son más amplios que sus roles de IAM realmente necesitan, y para detectar cualquier bucket S3 compartido con una cuenta externa. ¿Qué pasos ayudan? (Elija dos.)",
-   "explanation": "Información actualizada y generación de políticas de Access Analyzer (basada en CloudTrail logs) muestran qué permisos un papel realmente utiliza, y Access Analyzer de acceso externo descubre buckets de bandera, claves y roles compartidos fuera de la zona de confianza. Transferencia Velocidades de aceleración suben y no tiene nada que ver con el acceso.",
+   "stem": "Una empresa quiere encontrar y eliminar permisos más amplios de lo que necesitan sus roles de IAM y detectar cualquier bucket de S3 compartido con una cuenta externa. ¿Qué pasos ayudan? (Elige dos).",
+   "explanation": "La información de último acceso y la generación de políticas de Access Analyzer (basada en registros de CloudTrail) muestran qué permisos utiliza realmente un rol. Los hallazgos de acceso externo de Access Analyzer identifican buckets, claves y roles compartidos fuera de la zona de confianza. Transfer Acceleration acelera las cargas y no tiene relación con el acceso.",
    "options": [
-    "Reemplazar cada papel de IAM con usuarios de IAM que tienen claves de acceso a largo plazo",
-    "Use IAM Access Analyzer para encontrar recursos compartidos fuera de la organización",
-    "Activa la S3 Transfer Acceleration para los buckets que contienen datos compartidos",
-    "Revise los datos de última generación de IAM y genere políticas de actividad CloudTrail",
-    "Adjuntar la política AdministratorAccess a cada papel para que nada fracase inesperadamente"
+    "Reemplazar cada rol de IAM por usuarios de IAM con claves de acceso a largo plazo",
+    "Usar IAM Access Analyzer para encontrar recursos compartidos fuera de la organización",
+    "Activar S3 Transfer Acceleration para los buckets que contienen datos compartidos",
+    "Revisar los datos de último acceso de IAM y generar políticas a partir de la actividad de CloudTrail",
+    "Asociar la política AdministratorAccess a cada rol para que nada falle inesperadamente"
    ]
   },
   "SAA-T1-061": {
-   "stem": "Una empresa debe respaldar los recursos EC2, EBS, RDS y DynamoDB en un horario de un lugar, y mantener copias en una segunda Región para la recuperación de desastres. ¿Qué pasos se dan a esto? (Elija dos.)",
-   "explanation": "AWS Backup programa centralmente copias de seguridad en muchos servicios, seleccionando recursos por etiqueta, y una regla de copia envía puntos de recuperación a una bóveda en otra Región. Multi-AZ mejora la disponibilidad pero no es una copia de seguridad: una tabla eliminada también en la reserva.",
+   "stem": "Una empresa debe crear copias de seguridad de recursos EC2, EBS, RDS y DynamoDB según una programación desde un solo lugar y conservar copias en una segunda región para la recuperación ante desastres. ¿Qué pasos cumplen estos requisitos? (Elige dos).",
+   "explanation": "AWS Backup programa copias de seguridad de forma centralizada en numerosos servicios, seleccionando recursos por etiqueta. Una regla de copia envía puntos de recuperación a un almacén de copias de seguridad en otra región. Multi-AZ mejora la disponibilidad, pero no es una copia de seguridad: una tabla eliminada también se elimina en la instancia en espera.",
    "options": [
-    "Escribe un trabajo de cron en cada instancia que copia archivos a S3",
-    "Crear planes AWS Backup que apuntan recursos por etiqueta",
-    "Activar la S3 Transfer Acceleration en el bucket de respaldo",
-    "Añadir una regla de copia de la sección cruzada al plan de respaldo",
-    "Activa Multi-AZ para cada base de datos RDS como respaldo"
+    "Crear un trabajo cron en cada instancia que copie archivos a S3",
+    "Crear planes de AWS Backup que seleccionen recursos por etiqueta",
+    "Activar S3 Transfer Acceleration en el bucket de respaldo",
+    "Agregar una regla de copia entre regiones al plan de copias de seguridad",
+    "Activar Multi-AZ para cada base de datos RDS como copia de seguridad"
    ]
   },
   "SAA-T1-062": {
-   "stem": "Una aplicación en EC2 necesita un espacio de rasguños muy rápido para archivos temporales que pueden perderse sin daño, y su volumen de base debe guardar datos si el caso se detiene. ¿Qué opciones caben? (Elija dos.)",
-   "explanation": "La tienda de instalación está físicamente conectada almacenamiento NVMe con muy alto I/O, pero sus datos se pierden cuando la instancia se detiene o termina, que es fino para rascar. EBS persiste independientemente de la instancia, que se adapta a la base de datos.",
+   "stem": "Una aplicación en EC2 necesita almacenamiento de trabajo muy rápido para archivos temporales que pueden perderse sin consecuencias. Su volumen de base de datos debe conservar datos si la instancia se detiene. ¿Qué opciones son adecuadas? (Elige dos).",
+   "explanation": "El almacén de instancias es almacenamiento NVMe conectado físicamente con un rendimiento de E/S muy alto, pero pierde los datos cuando se detiene o termina la instancia, lo que es aceptable para archivos temporales. EBS conserva los datos independientemente de la instancia, lo cual resulta adecuado para la base de datos.",
    "options": [
     "Un volumen EBS para los datos de la base de datos",
-    "Volumen de almacén de instalación para los datos de la base de datos",
-    "Volumen de la tienda de la instalación para los archivos de rasguños",
-    "Amazon S3 Glacier Instant Retrieval para rascar",
+    "Volúmenes del almacén de instancias para los datos de la base de datos",
+    "Volúmenes del almacén de instancias para los archivos temporales",
+    "Amazon S3 Glacier Instant Retrieval para los archivos temporales",
     "Amazon EFS One Zone-IA para los datos de la base de datos"
    ]
   },
   "SAA-T1-063": {
-   "stem": "Coincide con la necesidad de la base de datos con propósito. ¿Qué pares son correctos? (Elija dos.)",
-   "explanation": "Neptune es una base de datos gráfica para datos altamente conectados como anillos de fraude y redes sociales, y Redshift es un almacén de datos columnar para análisis. Los carritos de valor clave se adaptan a DynamoDB, SQL sobre trajes S3 Athena y trajes de caché ElastiCache o DAX.",
+   "stem": "Relaciona cada necesidad con la base de datos especializada correspondiente. ¿Qué pares son correctos? (Elige dos).",
+   "explanation": "Neptune es una base de datos de grafos para datos muy interconectados, como redes de fraude y redes sociales. Redshift es un almacén de datos columnar para análisis. Los carritos de clave-valor son adecuados para DynamoDB, SQL sobre S3 para Athena y la caché para ElastiCache o DAX.",
    "options": [
-    "Almacén SQL para analizar petabytes de datos con Amazon Redshift",
-    "Gráfico de Fraude cuentas vinculadas: Amazon Neptune",
-    "SQL ad hoc sobre archivos S3: Amazon Neptune",
-    "Datos del carrito de compra de valor clave en cualquier escala: Amazon Redshift",
-    "capa de caché de microsegundo: Amazon Aurora"
+    "Almacén analítico SQL a escala de petabytes: Amazon Redshift",
+    "Grafo de fraude de cuentas vinculadas: Amazon Neptune",
+    "SQL ad hoc sobre archivos de S3: Amazon Neptune",
+    "Datos de carritos de compra de clave-valor a cualquier escala: Amazon Redshift",
+    "Capa de caché con latencia de microsegundos: Amazon Aurora"
    ]
   },
   "SAA-T1-064": {
-   "stem": "Una empresa está rompiendo un monolito en microservicios containerizzatos. No quiere que servidores o grupos de instancias EC2 se administren, y solicita que se enruinen a los servicios por vía URL. ¿Qué opciones caben? (Elija dos.)",
-   "explanation": "Fargate ejecuta tareas ECS sin instancias EC2 para gestionar, y una ruta ALB solicita por vía (por ejemplo /orders y /users) para separar grupos de destino. Un Network Load Balancer trabaja en la capa 4 y no puede recorrer por vía URL.",
+   "stem": "Una empresa está dividiendo un monolito en microservicios en contenedores. No quiere administrar servidores ni clústeres de instancias EC2 y desea enrutar solicitudes a servicios según la ruta URL. ¿Qué opciones son adecuadas? (Elige dos).",
+   "explanation": "Fargate ejecuta tareas ECS sin instancias EC2 que administrar y un ALB enruta solicitudes según la ruta (por ejemplo, /orders y /users) a grupos de destino distintos. Un Network Load Balancer funciona en la capa 4 y no puede enrutar según la ruta URL.",
    "options": [
-    "Use Amazon EC2 Dedicated Hosts para cada microservicio",
-    "Run Docker en una gran instancia EC2 autogestionada",
-    "Use un Application Load Balancer con reglas de enrutamiento basadas en caminos",
-    "Use un Network Load Balancer con reglas de enrutamiento basadas en caminos por servicio",
-    "Ejecute los contenedores en Amazon ECS con AWS Fargate"
+    "Usar Amazon EC2 Dedicated Hosts para cada microservicio",
+    "Ejecutar Docker en una única instancia EC2 grande autoadministrada",
+    "Usar un Application Load Balancer con reglas de enrutamiento por ruta",
+    "Usar un Network Load Balancer con reglas de enrutamiento por ruta para cada servicio",
+    "Ejecutar los contenedores en Amazon ECS con AWS Fargate"
    ]
   },
   "SAA-T1-065": {
-   "stem": "Un nivel de la web apátrida tiene una carga mínima y picos impredecibles. ¿Qué opciones cuestan menos mientras mantiene la capacidad mínima confiable? (Elija dos.)",
-   "explanation": "Los compromisos son más baratos para la capacidad que siempre funciona, y Spot en unas instancias mixtas Auto Scaling group cubre picos interrumpibles a un descuento profundo. Reservar para el pico más alto paga por la capacidad de ocio la mayor parte del tiempo.",
+   "stem": "Una capa web sin estado tiene una carga mínima estable y picos impredecibles. ¿Qué opciones reducen el costo mientras mantienen una capacidad mínima fiable? (Elige dos).",
+   "explanation": "Los compromisos son más económicos para capacidad que siempre está en uso, y las instancias de spot de un grupo de Auto Scaling con instancias mixtas cubren picos interrumpibles con un descuento considerable. Reservar para el pico más alto implica pagar por capacidad inactiva la mayor parte del tiempo.",
    "options": [
-    "Use Dedicated Hosts tanto para la base como para los picos",
-    "Ejecute cada caso On-Demand sin descuentos así que la capacidad nunca está en riesgo",
-    "Cubra la base estable con un Plan de Ahorros o Reserved Instances",
-    "Utilice Spot Instances en el grupo de escalado automático para los picos",
-    "Comprar Reserved Instances tamaño para el pico más alto"
+    "Usar Dedicated Hosts para la carga base y los picos",
+    "Ejecutar todas las instancias bajo demanda sin descuentos para que la capacidad nunca esté en riesgo",
+    "Cubrir la carga base estable con un Savings Plan o instancias reservadas",
+    "Usar instancias de spot en el grupo de Auto Scaling para los picos",
+    "Comprar instancias reservadas dimensionadas para el pico más alto"
    ]
   },
   "SAA-T2-001": {

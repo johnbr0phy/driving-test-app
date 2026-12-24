@@ -1867,18 +1867,18 @@
    ]
   },
   "SAA-D-056": {
-   "stem": "Una empresa utiliza SCPs para limitar lo que sus propios directores pueden hacer. También quiere un techo de toda la organización sobre lo que cualquier director, incluyendo los de fuera de la organización, puede hacer a sus buckets S3 y claves KMS. ¿Qué tipo de política añade esto?",
-   "explanation": "RCPs, añadido a AWS Organizations a finales de 2024, establece los permisos máximos sobre recursos en cuentas de miembros para cualquier solicitante, que complementa SCPs (que limita solamente los propios directores de la organización).",
+   "stem": "Una empresa utiliza SCP para limitar lo que pueden hacer sus propias entidades principales. También quiere imponer un límite en toda la organización a lo que cualquier entidad principal, incluso externa a la organización, puede hacer con sus buckets de S3 y claves KMS. ¿Qué tipo de política añade este control?",
+   "explanation": "Las RCP, incorporadas a AWS Organizations a finales de 2024, establecen permisos máximos sobre recursos de cuentas miembro para cualquier solicitante. Complementan a las SCP, que solo limitan a las propias entidades principales de la organización. Las políticas de etiquetas solo estandarizan las etiquetas.",
    "options": [
-    "Políticas de sesión aprobadas en cada llamada de AssumeRole",
-    "IAM autoriza límites en los usuarios de la cuenta root",
-    "Políticas de control de recursos (PCR) en las organizaciones de la sociedad civil",
-    "Políticas de etiqueta aplicadas a cada dependencia orgánica"
+    "Políticas de sesión proporcionadas en cada llamada a AssumeRole",
+    "Límites de permisos de IAM para los usuarios raíz de las cuentas",
+    "Políticas de control de recursos (RCP) en AWS Organizations",
+    "Políticas de etiquetas aplicadas a cada unidad organizativa"
    ]
   },
   "SAA-D-057": {
-   "stem": "GuardDuty informa que una instancia EC2 está hablando con un servidor de comandos y control conocido. El equipo de seguridad quiere investigar la causa raíz con visualizaciones vinculadas de los flujos de red de la instancia, llamadas API y hallazgos relacionados con el tiempo, sin construir su propio conducto de registro. ¿Qué servicio es adecuado?",
-   "explanation": "El detective construye automáticamente un gráfico de comportamiento de CloudTrail, VPC Flow Logs, GuardDuty findings y otras fuentes para que los analistas puedan rastrear lo que una entidad hizo antes y después de un hallazgo. Security Hub agrega y prioriza las conclusiones pero no es un instrumento de investigación, y el Administrador de Auditoría recopila pruebas de cumplimiento.",
+   "stem": "GuardDuty informa que una instancia EC2 se comunica con un servidor de comando y control conocido. El equipo de seguridad quiere investigar la causa raíz con visualizaciones relacionadas de los flujos de red de la instancia, llamadas de API y hallazgos a lo largo del tiempo, sin crear su propia canalización de registros. ¿Qué servicio es adecuado?",
+   "explanation": "Detective crea automáticamente un grafo de comportamiento a partir de CloudTrail, VPC Flow Logs, hallazgos de GuardDuty y otras fuentes, para que los analistas rastreen lo que hizo una entidad antes y después de un hallazgo. Security Hub agrega y prioriza hallazgos, pero no es una herramienta de investigación, y Audit Manager recopila pruebas de cumplimiento.",
    "options": [
     "AWS Audit Manager",
     "AWS Security Hub",
@@ -1887,38 +1887,38 @@
    ]
   },
   "SAA-D-058": {
-   "stem": "Una clave KMS cifra datos para varios inquilinos. La compañía quiere que la descifración falle a menos que el callador proporcione el mismo ID de inquilino usado en cifrado, y quiere que ID conectado en CloudTrail. ¿Qué debe utilizar?",
-   "explanation": "Un contexto de cifrado es datos autenticados adicionales: la descifración sólo tiene éxito con el mismo contexto exacto, y el contexto aparece en los registros CloudTrail. Las políticas clave también pueden requerir valores de contexto específicos.",
+   "stem": "Una clave KMS cifra datos de varios inquilinos. La empresa quiere que el descifrado falle a menos que el solicitante proporcione el mismo ID de inquilino usado al cifrar, y que ese ID se registre en CloudTrail. ¿Qué debe utilizar?",
+   "explanation": "Un contexto de cifrado son datos autenticados adicionales: el descifrado solo tiene éxito con exactamente el mismo contexto, y este aparece en los registros de CloudTrail. Las políticas de clave también pueden exigir valores específicos del contexto.",
    "options": [
-    "Un contexto de encriptación que contiene el ID de inquilino",
-    "Una etiqueta en la tecla KMS que nombre a cada inquilino",
-    "Cifrado lado cliente con una clave estática compartida",
-    "Una cuenta separada de AWS para cada inquilino"
+    "Un contexto de cifrado que contenga el ID de inquilino",
+    "Una etiqueta en la clave KMS que identifique a cada inquilino",
+    "Cifrado del lado del cliente con una clave estática compartida",
+    "Una cuenta de AWS separada para cada inquilino"
    ]
   },
   "SAA-D-059": {
-   "stem": "Una empresa gestiona un almacén de datos Redshift para BI y quiere consultar datos históricos fríos mantenidos en S3 junto con tablas de almacén, sin cargarlo. ¿Qué característica encaja?",
-   "explanation": "Redshift Spectrum consulta datos en S3 a través de tablas externas y se une a él con tablas locales, por lo que los datos fríos se quedan en almacenamiento barato. El escalado de concurrencia añade capacidad para las ráfagas de consultas pero no lee datos S3.",
+   "stem": "Una empresa tiene un almacén de datos de Redshift para inteligencia empresarial y quiere consultar datos históricos de acceso infrecuente conservados en S3 junto con tablas del almacén, sin cargarlos en él. ¿Qué característica es adecuada?",
+   "explanation": "Redshift Spectrum consulta datos de S3 mediante tablas externas y los combina con tablas locales, de modo que los datos de acceso infrecuente permanecen en almacenamiento económico. El escalado de concurrencia aumenta la capacidad para ráfagas de consultas, pero no lee datos de S3.",
    "options": [
-    "Escalada de concurrencia Redshift",
+    "Escalado de concurrencia de Redshift",
     "Amazon ElastiCache for Redshift",
-    "Redimensionado elástico de Redshift",
+    "Redimensionamiento elástico de Redshift",
     "Amazon Redshift Spectrum"
    ]
   },
   "SAA-D-060": {
-   "stem": "Los consumidores de una cola estándar SQS reciben ocasionalmente el mismo mensaje dos veces. El negocio no puede cargar a un cliente dos veces. ¿Qué debe hacer el arquitecto?",
-   "explanation": "Las colas estándar ofrecen al menos una vez, por lo que los consumidores deben manejar duplicados. Grabar los IDs procesados (por ejemplo con una escritura condicional de DynamoDB) hace una repetición inofensiva. Moving to FIFO es la otra opción, pero la retención y la configuración de votación no detiene duplicados.",
+   "stem": "Los consumidores de una cola estándar de SQS reciben ocasionalmente el mismo mensaje dos veces. La empresa no puede cobrar dos veces al mismo cliente. ¿Qué debe hacer el arquitecto?",
+   "explanation": "Las colas estándar entregan mensajes al menos una vez, por lo que los consumidores deben gestionar duplicados. Registrar los ID procesados (por ejemplo, mediante una escritura condicional de DynamoDB) hace que las repeticiones sean inocuas. Cambiar a FIFO es la otra opción, pero la configuración de retención y sondeo no evita duplicados.",
    "options": [
-    "Apaga las entradas en la configuración de cola SQS para el grupo de consumidores",
-    "Hacer el procesamiento idempotente, como por ejemplo mediante el seguimiento de los IDs de mensaje procesados",
-    "Aumente el período de retención de mensajes de la cola al máximo de 14 días",
-    "Use encuestas cortas para que cada llamada reciba cheques por cada servidor"
+    "Desactivar los reintentos en la configuración de la cola SQS para el grupo de consumidores",
+    "Hacer que el procesamiento sea idempotente, por ejemplo, registrando los ID de mensajes ya procesados",
+    "Aumentar el período de retención de mensajes de la cola al máximo de 14 días",
+    "Usar sondeo corto para que cada llamada de recepción compruebe cada servidor"
    ]
   },
   "SAA-D-061": {
-   "stem": "Una aplicación en tres AZs necesita 6 instancias para servir carga máxima. Para mantenerse a plena capacidad si uno AZ falla, sin esperar a que se inicien nuevos casos, ¿cuántas instancias deben ejecutarse en total?",
-   "explanation": "Si uno AZ falla, los dos AZs restantes deben tener los 6 casos necesarios, por lo que cada AZ necesita 3, que es 9 en total. Seis dejarían sólo 4 después de una pérdida AZ, y 12 sobreprovisiones.",
+   "stem": "Una aplicación en tres AZ necesita seis instancias para atender la carga máxima. Para mantener toda su capacidad si falla una AZ, sin esperar el lanzamiento de instancias nuevas, ¿cuántas instancias deben ejecutarse en total?",
+   "explanation": "Si falla una AZ, las dos AZ restantes deben contener las seis instancias necesarias, por lo que cada AZ necesita tres, nueve en total. Seis dejarían solo cuatro tras perder una AZ, y doce aprovisionarían capacidad excesiva.",
    "options": [
     "9, tres en cada AZ",
     "7, con un repuesto",
@@ -1927,101 +1927,101 @@
    ]
   },
   "SAA-D-062": {
-   "stem": "Una aplicación agrupada en dos casos EC2 en el mismo AZ debe escribir al mismo volumen de bloque al mismo tiempo y gestiona el pedido de escritura. ¿Qué opción cabe?",
-   "explanation": "Multi-Attach se apoya en volúmenes de SSD IOPS (io1 y io2) previstos en el mismo AZ, para aplicaciones que gestionan los escritos concurrentes, como sistemas de archivos agrupados. No está disponible en volúmenes gp3 o HDD.",
+   "stem": "Una aplicación en clúster en dos instancias EC2 de la misma AZ debe escribir simultáneamente en el mismo volumen de bloques y gestiona por sí misma el orden de escritura. ¿Qué opción es adecuada?",
+   "explanation": "Multi-Attach es compatible con volúmenes SSD de IOPS aprovisionadas (io1 e io2) en la misma AZ, para aplicaciones que gestionan escrituras simultáneas, como sistemas de archivos en clúster. No está disponible en volúmenes gp3 ni HDD.",
    "options": [
-    "Un volumen gp3 apegado a cada instancia",
-    "Un volumen de la tienda de instancia compartido por ambos",
-    "Un volumen de io2 con Multi-Acoplamiento habilitado",
+    "Un volumen gp3 asociado a cada instancia",
+    "Un volumen del almacén de instancias compartido por ambas",
+    "Un volumen io2 con Multi-Attach habilitado",
     "Un volumen st1 con Multi-Attach habilitado"
    ]
   },
   "SAA-D-063": {
-   "stem": "Una aplicación web apátridas se ejecuta en instancias On-Demand x86 tamaño para el pico alrededor del reloj. ¿Qué pasos reducen el costo? (Elija dos.)",
-   "explanation": "Auto Scaling elimina la capacidad que las hojas de tamaño pico descamado, y las instancias de Graviton suelen dar mejor rendimiento de precio. La reserva para las cerraduras máximas en los desechos, y los Dedicated Hosts cuestan más.",
+   "stem": "Una aplicación web sin estado se ejecuta permanentemente en instancias x86 bajo demanda dimensionadas para la carga máxima. ¿Qué pasos reducen el costo? (Elige dos).",
+   "explanation": "Auto Scaling elimina la capacidad dimensionada para picos que queda inactiva fuera de las horas pico, y las instancias Graviton normalmente ofrecen una mejor relación precio-rendimiento. Reservar para la carga máxima perpetúa el desperdicio, y Dedicated Hosts cuesta más.",
    "options": [
-    "Muévete a las instancias de Graviton después de probar",
-    "Mueva cada instancia a un huésped dedicado",
-    "Comprar tamaño Reserved Instances de tres años para la carga máxima",
-    "Utilizar escalado automático para que la capacidad siga la demanda",
-    "Añadir una segunda flota en otra Región"
+    "Migrar a instancias Graviton después de realizar pruebas",
+    "Mover todas las instancias a Dedicated Hosts",
+    "Comprar instancias reservadas por tres años dimensionadas para la carga máxima",
+    "Usar Auto Scaling para que la capacidad se adapte a la demanda",
+    "Agregar una segunda flota en otra región"
    ]
   },
   "SAA-D-064": {
    "stem": "¿Qué prácticas recomienda AWS para el usuario raíz de una cuenta miembro? (Elija dos.)",
-   "explanation": "AWS recomienda limitar al usuario raíz a tareas que lo requieran y protegerlo con MFA. Con acceso en raíces centralizado en las Organizaciones, las cuentas miembros pueden incluso funcionar sin credenciales de raíz. Las claves de acceso raíz y el uso diario de raíz son desalentados.",
+   "explanation": "AWS recomienda limitar el uso del usuario raíz a tareas que lo requieren y protegerlo con MFA. Con acceso raíz centralizado en Organizations, las cuentas miembro pueden incluso funcionar sin credenciales raíz. Se desaconsejan tanto las claves de acceso raíz como el uso diario del usuario raíz.",
    "options": [
-    "Cree claves de acceso para que scripts puedan llamar a API de AWS durante los outages",
-    "Compartir sus credenciales con el equipo para que el acceso nunca se pierda",
-    "Úsalo para la administración diaria para que las acciones nunca sean bloqueadas",
-    "Úsalo sólo para las pocas tareas que requieren credenciales de usuario root",
-    "Protégelo con el MFA o gestiona de forma centralizada el acceso a las raíces a través de las Organizaciones"
+    "Crear claves de acceso para que los scripts puedan llamar a las API de AWS durante interrupciones",
+    "Compartir sus credenciales con el equipo para no perder nunca el acceso",
+    "Usarlo para la administración diaria para que nunca se bloqueen acciones",
+    "Usarlo solo para las pocas tareas que requieren credenciales del usuario raíz",
+    "Protegerlo con MFA o administrar de forma centralizada el acceso raíz mediante AWS Organizations"
    ]
   },
   "SAA-D-065": {
-   "stem": "Una aplicación web pública en EC2 detrás de un ALB debe ser protegida contra las explotaciones web comunes y debe ocultar las instancias del acceso directo a Internet. ¿Qué pasos ayuda? (Elija dos.)",
-   "explanation": "Las instalaciones en subredes privados aceptan tráfico sólo a través de ALB, y WAF en los bloques ALB explotaciones comunes como la inyección SQL y scripting cruzado. Elastic IPs y grupos de seguridad abiertos exponen las instancias directamente.",
+   "stem": "Una aplicación web pública en EC2 detrás de un ALB debe protegerse contra ataques web comunes y ocultar las instancias del acceso directo a Internet. ¿Qué pasos ayudan? (Elige dos).",
+   "explanation": "Las instancias de subredes privadas solo aceptan tráfico a través del ALB, y WAF en el ALB bloquea ataques comunes como inyección SQL y secuencias de comandos entre sitios (XSS). Las IP elásticas y los grupos de seguridad abiertos exponen directamente las instancias.",
    "options": [
-    "Adjuntar un AWS WAF web ACL con reglas gestionadas al ALB",
-    "Dar cada instancia un Elastic IP así que el tráfico evita el ALB",
-    "Abra los grupos de seguridad de las instancias a 0.0.0.0/0 en todos los puertos",
-    "Poner las instancias EC2 en subredes privados detrás del ALB",
-    "Disable TLS en el ALB para acelerar la inspección de la WAF"
+    "Asociar una ACL web de AWS WAF con reglas administradas al ALB",
+    "Dar a cada instancia una IP elástica para que el tráfico evite el ALB",
+    "Abrir los grupos de seguridad de las instancias a 0.0.0.0/0 en todos los puertos",
+    "Colocar las instancias EC2 en subredes privadas detrás del ALB",
+    "Desactivar TLS en el ALB para acelerar la inspección de solicitudes de WAF"
    ]
   },
   "SAA-D-066": {
    "stem": "¿Qué acciones protegen los datos en tránsito entre los clientes y una aplicación detrás de un Application Load Balancer? (Elija dos.)",
-   "explanation": "Un oyente HTTPS cifra el tráfico entre clientes y ALB, y una red de HTTP a HTTPS se asegura de que ningún cliente se quede en la cifración sencilla HTTP. EBS, S3 y RDS protege los datos en reposo.",
+   "explanation": "Un agente de escucha HTTPS cifra el tráfico entre los clientes y el ALB, y una redirección de HTTP a HTTPS garantiza que ningún cliente siga utilizando HTTP sin cifrar. El cifrado de EBS, S3 y RDS protege datos en reposo.",
    "options": [
-    "Activar el cifrado de EBS en todas las instancias que se sientan detrás del ALB",
-    "Rotar las teclas KMS que protegen la base de datos RDS",
-    "Usa un oyente HTTPS en el ALB con un certificado de ACM",
-    "Redirección de las solicitudes HTTP en el puerto 80 a HTTPS en el puerto 443",
-    "Encienda el cifrado predeterminado S3 para los registros de aplicaciones"
+    "Activar el cifrado de EBS en todas las instancias detrás del ALB",
+    "Rotar las claves de KMS que protegen la base de datos RDS",
+    "Usar un agente de escucha HTTPS en el ALB con un certificado de ACM",
+    "Redirigir solicitudes HTTP del puerto 80 a HTTPS en el puerto 443",
+    "Activar el cifrado predeterminado de S3 para los registros de aplicación"
    ]
   },
   "SAA-D-067": {
-   "stem": "Una empresa necesita recoger eventos de streaming en tiempo real, almacenarlos duramente en S3 en lotes, y consultarlos con SQL. ¿Qué servicios encajan juntos? (Elija dos.)",
-   "explanation": "Firehose captura datos de transmisión y lo entrega a S3 en lotes, opcionalmente convirtiéndola en Parquet, y Athena lo consulta en su lugar con SQL. ElastiCache es una caché en memoria, no almacenamiento de archivo duradero.",
+   "stem": "Una empresa necesita recopilar eventos de flujos de datos en tiempo real, almacenarlos de forma duradera en S3 por lotes y consultarlos mediante SQL. ¿Qué servicios funcionan juntos? (Elige dos).",
+   "explanation": "Firehose captura flujos de datos y los entrega a S3 por lotes, con la opción de convertirlos a Parquet, y Athena los consulta directamente mediante SQL. ElastiCache es una caché en memoria, no almacenamiento de archivo duradero.",
    "options": [
     "AWS Snowball Edge para mover cada lote diario",
     "Amazon Data Firehose para entregar el flujo a S3",
-    "Amazon ElastiCache para archivar los eventos crudos",
-    "Amazon Neptune para almacenar los lotes del evento",
+    "Amazon ElastiCache para archivar eventos sin procesar",
+    "Amazon Neptune para almacenar los lotes de eventos",
     "Amazon Athena para consultar los datos en S3"
    ]
   },
   "SAA-D-068": {
-   "stem": "Una startup quiere una API REST que escala de cero a miles de solicitudes por segundo sin servidores para fijar y pagar por demanda. ¿Qué servicios caben? (Elija dos.)",
-   "explanation": "API Gateway y Lambda son gestionados, escalan automáticamente y facturan por solicitud y duración. EC2 instancias, entornos de Beanstalk en EC2 y las instancias de RDS proporcionadas funcionan y facturan incluso cuando se invierten.",
+   "stem": "Una empresa emergente quiere una API REST que escale de cero a miles de solicitudes por segundo sin servidores que actualizar con parches y con precios por solicitud. ¿Qué servicios son adecuados? (Elige dos).",
+   "explanation": "API Gateway y Lambda son servicios totalmente administrados que escalan automáticamente y facturan por solicitud y duración. Las instancias EC2, los entornos Beanstalk en EC2 y las instancias RDS aprovisionadas siguen ejecutándose y facturándose incluso cuando están inactivos.",
    "options": [
-    "AWS Elastic Beanstalk on EC2",
+    "AWS Elastic Beanstalk en EC2",
     "Amazon API Gateway",
-    "Amazon EC2 Reserved Instances",
-    "Un caso Amazon RDS Multi-AZ DB",
+    "Instancias reservadas de Amazon EC2",
+    "Una instancia de base de datos Amazon RDS Multi-AZ",
     "AWS Lambda"
    ]
   },
   "SAA-D-069": {
-   "stem": "¿Qué componentes juntos dan una recuperación automática de la cadena web de casos y fallas de AZ? (Elija dos.)",
-   "explanation": "El balanceador de carga deja de enviar tráfico a objetivos fallidos, y el grupo multi-AZ Auto Scaling los reemplaza y rebalances en AZs. Un solo caso o un grupo de un solo grupo de cúmulos sigue siendo un solo punto de fracaso.",
+   "stem": "¿Qué componentes proporcionan juntos recuperación automática de una capa web ante fallos de instancias y AZ? (Elige dos).",
+   "explanation": "El balanceador de carga deja de enviar tráfico a los destinos que fallan, y el grupo de Auto Scaling Multi-AZ los reemplaza y redistribuye capacidad entre AZ. Una única instancia o un grupo de ubicación de clúster de una sola AZ sigue siendo un punto único de fallo.",
    "options": [
-    "Un grupo de escalado automático que abarca varios AZs",
-    "Un grupo de colocación en clúster en una zona de disponibilidad única",
-    "Volumen de la tienda de instalación para el contenido web",
-    "Una sola instancia EC2 con IP elástica",
-    "Elastic Load Balancer con cheques de salud"
+    "Un grupo de Auto Scaling que abarca varias AZ",
+    "Un grupo de ubicación de clúster en una sola zona de disponibilidad",
+    "Volúmenes del almacén de instancias para el contenido web",
+    "Una única instancia EC2 con una IP elástica",
+    "Elastic Load Balancer con comprobaciones de estado"
    ]
   },
   "SAA-D-070": {
    "stem": "¿Qué cargas de trabajo son buenas para AWS Lambda? (Elija dos.)",
    "explanation": "Lambda resulta adecuado para tareas breves impulsadas por eventos. Admite hasta 15 minutos por invocación y escala según los eventos. Los procesos de renderizado largos, las bases de datos siempre activas y las licencias vinculadas a un host se adaptan mejor a EC2 o a contenedores.",
    "options": [
-    "Un vídeo que funciona durante tres horas por trabajo",
-    "Procesando cada nuevo objeto S3 en unos segundos",
-    "Manejadores de API cortos que escalan con solicitudes",
-    "Un servidor de bases de datos que debe seguir funcionando sin detener",
-    "Una aplicación licenciada que está atada a un servidor físico"
+    "Un proceso de renderizado de video que tarda tres horas por trabajo",
+    "Procesar cada objeto nuevo de S3 en unos segundos",
+    "Ejecutar controladores de API breves que escalen según las solicitudes",
+    "Un servidor de base de datos que debe seguir funcionando sin interrupción",
+    "Una aplicación con licencia vinculada a un servidor físico"
    ]
   }
  },

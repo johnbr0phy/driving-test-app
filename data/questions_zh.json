@@ -1383,7 +1383,7 @@
   "optionD": "以上都对",
   "correctAnswer": "D",
   "correctIndex": 3,
-  "explanation": "疲劳会影响驾驶的各个方面，包括反应速度、判断力和警觉性。"
+  "explanation": "疲劳会减慢反应、削弱判断力，并降低警觉性。"
  },
  {
   "type": "Universal",
@@ -2608,14 +2608,14 @@
   "state": "CA",
   "questionId": "CA-027",
   "category": "stateTrafficLaws",
-  "question": "在加州，什么时候必须打开前大灯？",
-  "optionA": "能见度低于500英尺或有雾时",
+  "question": "以下哪一项符合加州关于何时必须打开前大灯的规定？",
+  "optionA": "能见度低于500英尺或雨刷高速运转时",
   "optionB": "能见度不足1,000英尺或雨刷持续工作时",
-  "optionC": "从日落后到日出前一小时",
-  "optionD": "雨雪降低道路能见度时",
+  "optionC": "从日落到日出前一小时",
+  "optionD": "能见度低于300英尺或路面潮湿时",
   "correctAnswer": "B",
   "correctIndex": 1,
-  "explanation": "加州法律要求在看不清1,000英尺远时、日落后30分钟至日出前30分钟，以及雨刷持续工作时打开前大灯。"
+  "explanation": "加州要求在看不清1,000英尺远时、日落后30分钟至日出前30分钟，以及因雾、雨或雪而需要使用雨刷时打开前大灯。"
  },
  {
   "type": "State-Specific",
@@ -4456,11 +4456,11 @@
   "state": "MD",
   "questionId": "MD-039",
   "category": "stateUnique",
-  "question": "在马里兰州，行人在什么情况下在人行横道拥有优先通行权？",
-  "optionA": "在有标线的人行横道且信号显示可以通行时",
-  "optionB": "在有标线的人行横道且遵守信号时",
-  "optionC": "在有标线和无标线的人行横道且遵守信号时",
-  "optionD": "在有标线的人行横道且在白天时",
+  "question": "在马里兰州，行人在哪些人行横道拥有优先通行权？",
+  "optionA": "有标线的，但不包括无标线的",
+  "optionB": "有行人信号灯的，但不包括其他的",
+  "optionC": "有标线和无标线的，且遵守信号时",
+  "optionD": "白天在有标线的，但夜间都没有",
   "correctAnswer": "C",
   "correctIndex": 2,
   "explanation": "行人在遵守交通信号时，在有标线和无标线的人行横道都拥有优先通行权。"
@@ -4834,14 +4834,14 @@
   "state": "NJ",
   "questionId": "NJ-026",
   "category": "seatbeltChild",
-  "question": "在新泽西州，儿童必须坐增高座椅直到几岁或多高？",
+  "question": "在新泽西州，儿童必须坐儿童安全座椅或增高座椅直到几岁或多高？",
   "optionA": "6岁或身高50英寸",
   "optionB": "8岁或身高57英寸",
   "optionC": "10岁或身高60英寸",
   "optionD": "5岁或身高48英寸",
   "correctAnswer": "B",
   "correctIndex": 1,
-  "explanation": "儿童必须坐增高座椅，直到年满8岁或身高达到57英寸，以先达到者为准。之后，安全带必须正确贴合。"
+  "explanation": "儿童必须坐儿童安全座椅或增高座椅，直到年满8岁或身高达到57英寸，以先达到者为准。之后，安全带必须正确贴合。"
  },
  {
   "type": "State-Specific",
@@ -5282,10 +5282,10 @@
   "state": "NY",
   "questionId": "NY-018",
   "category": "cellPhone",
-  "question": "在纽约州，商业驾驶人在车流中停下时有什么限制？",
-  "optionA": "除非完全停好车，否则不能使用",
+  "question": "在纽约州，商业驾驶人在车流中停下时，关于手持式手机适用什么规定？",
+  "optionA": "车流移动之前可以使用",
   "optionB": "即使停下也不能使用",
-  "optionC": "没有耳机就不能使用",
+  "optionC": "可以用来打简短电话",
   "optionD": "不能发短信，但可以打电话",
   "correctAnswer": "B",
   "correctIndex": 1,
@@ -6612,14 +6612,14 @@
   "state": "TX",
   "questionId": "TX-033",
   "category": "stateUnique",
-  "question": "在德克萨斯州，如果发生财产损失超过$1,000的车祸，您必须怎么做？",
-  "optionA": "不需要报告",
-  "optionB": "只需通知您的保险公司",
-  "optionC": "向DPS提交车祸报告",
-  "optionD": "在30天内报告",
+  "question": "警察在德克萨斯州调查一起财产损失超过$1,000的车祸。谁必须提交书面车祸报告？",
+  "optionA": "无人提交，不需要报告",
+  "optionB": "各驾驶人的保险公司",
+  "optionC": "负责调查的警察",
+  "optionD": "每位驾驶人，在10天内",
   "correctAnswer": "C",
   "correctIndex": 2,
-  "explanation": "涉及人员受伤、死亡或财产损失达$1,000或以上的车祸，必须在10天内使用CR-2车祸报告表向公共安全部（DPS）报告。"
+  "explanation": "警察调查造成人员受伤、死亡或财产损失达$1,000或以上的车祸时，必须在10天内向德州交通部提交书面报告。过去由驾驶人填写的CR-2车祸报告表已不再使用。"
  },
  {
   "type": "State-Specific",
@@ -7046,14 +7046,14 @@
   "state": "VA",
   "questionId": "VA-024",
   "category": "seatbeltLaws",
-  "question": "截至2025年，在弗吉尼亚州谁必须系安全带？",
+  "question": "在弗吉尼亚州乘车时谁必须使用安全带或儿童约束装置？",
   "optionA": "只有前座乘员",
   "optionB": "只有18岁以下的乘员",
   "optionC": "所有乘员，不论坐在哪个位置",
   "optionD": "只有驾驶人和前排乘客",
   "correctAnswer": "C",
   "correctIndex": 2,
-  "explanation": "机动车辆的所有乘员，不论年龄或座位，都必须系好安全带。"
+  "explanation": "除少数例外情况外，机动车内的所有人无论坐在哪里都必须受到约束保护。成人和较大的儿童系安全带，8岁以下儿童使用儿童约束装置。"
  },
  {
   "type": "State-Specific",
@@ -7312,14 +7312,14 @@
   "state": "WA",
   "questionId": "WA-003",
   "category": "gdlLicensing",
-  "question": "在华盛顿州的学习驾照阶段，谁必须陪同学习驾照持有人坐在车内？",
-  "optionA": "21岁以上、有1年驾龄的持照成年人",
-  "optionB": "18岁以上、有3年驾龄的持照成年人",
-  "optionC": "21岁以上、有5年驾龄的持照成年人",
-  "optionD": "25岁以上、有5年驾龄的持照成年人",
+  "question": "在华盛顿州的学习驾照阶段，持照驾驶人至少需要多少年驾驶经验才能陪同学习驾照持有人？",
+  "optionA": "至少1年",
+  "optionB": "至少3年",
+  "optionC": "至少5年",
+  "optionD": "至少10年",
   "correctAnswer": "C",
   "correctIndex": 2,
-  "explanation": "在学习驾照阶段，必须有一名21岁或以上、至少有5年驾驶经验的持照成年人陪同学习驾照持有人。"
+  "explanation": "必须由一名至少有5年驾驶经验的持照驾驶人或驾驶培训课程教练坐在学习驾照持有人旁边。"
  },
  {
   "type": "State-Specific",
@@ -7424,14 +7424,14 @@
   "state": "WA",
   "questionId": "WA-011",
   "category": "gdlLicensing",
-  "question": "谁可以证明青少年已完成申请中级驾照所需的监督驾驶时数？",
-  "optionA": "父母、监护人或持证教练",
-  "optionB": "只有父母或监护人",
-  "optionC": "父母、监护人或雇主",
-  "optionD": "只有父母或持证驾驶教练",
+  "question": "华盛顿州法律列出的可以证明青少年已完成中级驾照所需监督驾驶时数的人员是哪一组？",
+  "optionA": "父母、监护人、持证教练或雇主",
+  "optionB": "父母、监护人、学校辅导员或医生",
+  "optionC": "父母、监护人、雇主或负责任的成年人",
+  "optionD": "父母、监护人或持证教练",
   "correctAnswer": "C",
   "correctIndex": 2,
-  "explanation": "父母、监护人或雇主可以证明青少年已完成申请中级驾照所需的监督驾驶时数。"
+  "explanation": "父母、监护人、雇主或负责任的成年人可以证明青少年已完成申请中级驾照所需的监督驾驶时数。"
  },
  {
   "type": "State-Specific",
@@ -7692,12 +7692,12 @@
   "category": "stateUnique",
   "question": "在华盛顿州的多车道公路上，什么时候应该使用左侧车道？",
   "optionA": "任何你喜欢的时候",
-  "optionB": "只在超车或左转时",
-  "optionC": "只在交通高峰时段",
+  "optionB": "超车或左转时",
+  "optionC": "交通高峰时段",
   "optionD": "按限速行驶时",
   "correctAnswer": "B",
   "correctIndex": 1,
-  "explanation": "在多车道公路上，驾驶人必须靠右行驶，左侧车道只用于超车或左转。"
+  "explanation": "在多车道公路上，驾驶人必须靠右行驶。左侧车道用于超车、比车流更快行驶、让其他车辆并入，或准备左转。"
  },
  {
   "type": "State-Specific",

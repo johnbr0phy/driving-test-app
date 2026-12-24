@@ -1377,74 +1377,74 @@
    "explanation": "Las medidas son los valores numéricos que se agregan. Las dimensiones son las entidades, como cliente o fecha, según las cuales se agregan esos valores."
   },
   "DP900-D-033": {
-   "stem": "¿Qué tienda se adapta a archivos estructurados, semiestructurados y no estructurados analizados con Apache Spark?",
+   "stem": "¿Qué almacén es adecuado para archivos estructurados, semiestructurados y no estructurados que se analizan con Apache Spark?",
    "options": [
     "Un lago de datos",
     "Una base de datos OLTP",
     "Un modelo semántico",
     "Un almacén de datos"
    ],
-   "explanation": "Un lago de datos es una tienda de archivos en un sistema de archivos distribuido que contiene cualquier tipo de datos y se procesa comúnmente con Spark."
+   "explanation": "Un lago de datos es un almacén de archivos en un sistema de archivos distribuido que contiene cualquier tipo de datos y generalmente se procesa con Spark."
   },
   "DP900-D-034": {
-   "stem": "¿Qué formato es de base en fila y bueno para comprimir datos para cortar el almacenamiento y el uso de la red?",
+   "stem": "¿Qué formato basado en filas es adecuado para comprimir datos y reducir el uso de almacenamiento y red?",
    "options": [
     "Avro",
     "Texto de ancho fijo",
     "Parquet",
     "XML"
    ],
-   "explanation": "Avro almacena registros binarios en bloques después de un encabezado JSON, que comprime bien y reduce el almacenamiento y ancho de banda. Parquet es columnar en lugar de basado en filas."
+   "explanation": "Avro almacena registros binarios en bloques después de un encabezado JSON, lo que permite una buena compresión y reduce el uso de almacenamiento y ancho de banda. Parquet es columnar en lugar de estar basado en filas."
   },
   "DP900-D-035": {
-   "stem": "¿Qué unidad mide la entrada en Azure Cosmos DB?",
+   "stem": "¿Qué unidad mide la capacidad de procesamiento en Azure Cosmos DB?",
    "options": [
-    "vCore segundos",
-    "Unidades de transacción de bases de datos",
+    "Segundos de vCore",
+    "Unidades de transacción de base de datos",
     "Unidades de solicitud por segundo",
     "IOPS por contenedor"
    ],
-   "explanation": "Cosmos DB throughput se mide en unidades de solicitud por segundo (RU/s); una RU es aproximadamente el costo de leer un artículo de 1 KB por su clave de identificación y partición."
+   "explanation": "La capacidad de procesamiento de Cosmos DB se mide en unidades de solicitud por segundo (RU/s); una RU equivale aproximadamente al costo de leer un elemento de 1 KB por su ID y clave de partición."
   },
   "DP900-D-036": {
-   "stem": "¿El trabajo de un ingeniero de datos se centra más a menudo en qué?",
+   "stem": "¿En qué se centra habitualmente el trabajo de un ingeniero de datos?",
    "options": [
-    "Respaldos, restauraciones y trabajos de afinación de índices",
-    "Pipelines que mueven y dan forma a datos",
+    "Copias de seguridad, restauraciones y optimización de índices",
+    "Canalizaciones que mueven y transforman datos",
     "Gráficos finales para ejecutivos",
-    "Conceder los logins de la base de datos"
+    "Conceder inicios de sesión en bases de datos"
    ],
-   "explanation": "Los ingenieros de datos construyen y gestionan los procesos y procesos que ingieren, limpian y transforman los datos en tiendas analíticas."
+   "explanation": "Los ingenieros de datos construyen y administran las canalizaciones y procesos que ingieren, limpian y transforman datos hacia almacenes analíticos."
   },
   "DP900-D-037": {
-   "stem": "¿Qué declaración añade una nueva columna a una tabla existente?",
+   "stem": "¿Qué instrucción agrega una nueva columna a una tabla existente?",
    "options": [
     "INSERT INTO",
     "ALTER TABLE",
     "CREATE TABLE",
     "UPDATE"
    ],
-   "explanation": "ALTER es una declaración DDL que cambia la definición de un objeto existente, como agregar una columna. INSERT añade filas, no columnas."
+   "explanation": "ALTER es una instrucción DDL que modifica la definición de un objeto existente, por ejemplo, agregando una columna. INSERT agrega filas, no columnas."
   },
   "DP900-D-038": {
-   "stem": "¿Qué dos tareas tiene Microsoft para Azure SQL Database? (Elija dos.)",
+   "stem": "¿Qué dos tareas realiza Microsoft para Azure SQL Database? (Elige dos).",
    "options": [
-    "Tomando copias de seguridad automatizadas",
-    "Diseñando su esquema de tabla",
-    "Escribir sus consultas de T-SQL",
-    "Pasear el software de la base de datos"
+    "Realizar copias de seguridad automatizadas",
+    "Diseñar el esquema de las tablas",
+    "Escribir las consultas T-SQL",
+    "Aplicar parches al software de base de datos"
    ],
-   "explanation": "Como PaaS, SQL Database se parchea y toma copias de seguridad automatizadas, con la restauración puntual. Diseño de esquemas y consultas permanecen su trabajo."
+   "explanation": "Como PaaS, SQL Database aplica sus propios parches y realiza copias de seguridad automatizadas con restauración a un momento dado. El diseño de esquemas y las consultas siguen siendo responsabilidad del cliente."
   },
   "DP900-D-039": {
-   "stem": "Un equipo almacena grandes archivos de vídeo que rara vez cambian una vez subidos. ¿Qué tipo de bloque encaja?",
+   "stem": "Un equipo guarda archivos de video grandes que rara vez cambian una vez cargados. ¿Qué tipo de blob es adecuado?",
    "options": [
-    "Entidad de la tabla",
-    "Apéndice blob",
-    "Blob de bloque",
-    "Página blob"
+    "Entidad de tabla",
+    "Blob en anexos",
+    "Blob en bloques",
+    "Blob en páginas"
    ],
-   "explanation": "Blobs bloque están hechos de bloques subidos por separado y se adaptan a objetos binarios grandes y discretos que cambian de forma infrecuente."
+   "explanation": "Los blobs en bloques se componen de bloques cargados por separado y son adecuados para objetos binarios grandes e independientes que cambian con poca frecuencia."
   },
   "DP900-D-040": {
    "stem": "¿Qué idioma se utiliza para escribir medidas en un modelo semántico Power BI?",
@@ -1454,50 +1454,50 @@
     "CQL",
     "XML"
    ],
-   "explanation": "Las medidas en un modelo semántico tabular están escritas en DAX. KQL consulta Eventhouse y datos Azure Data Explorer."
+   "explanation": "Las medidas de un modelo semántico tabular se escriben en DAX. KQL permite consultar datos de Eventhouse y Azure Data Explorer."
   },
   "DP900-D-041": {
    "stem": "En un almacén de datos, ¿qué suele tener una tabla de hechos?",
    "options": [
-    "Valores numéricos para eventos",
-    "Autorizaciones de usuario",
+    "Valores numéricos de eventos",
+    "Permisos de usuario",
     "Atributos descriptivos de cada producto",
-    "Presentación de informes"
+    "Diseños de informes"
    ],
-   "explanation": "Las tablas de datos contienen valores numéricos, como las cantidades de ventas, una fila por evento. Las tablas de dimensión contienen los atributos descriptivos, como detalles del producto."
+   "explanation": "Las tablas de hechos contienen valores numéricos, como importes de ventas, una fila por evento. Las tablas de dimensiones contienen atributos descriptivos, como los detalles del producto."
   },
   "DP900-D-042": {
-   "stem": "¿Qué formato legible para humanos fue popular en los años 1990 y 2000 pero ha dado lugar en gran medida a JSON?",
+   "stem": "¿Qué formato legible por personas era popular en los años 1990 y 2000 pero ha sido reemplazado en gran parte por JSON?",
    "options": [
     "XML",
     "Parquet",
     "Delta",
     "Avro"
    ],
-   "explanation": "XML utiliza etiquetas en los soportes de ángulo y es más verbosa que JSON, que en gran medida lo ha reemplazado, aunque algunos sistemas todavía utilizan XML."
+   "explanation": "XML utiliza etiquetas entre corchetes angulares y es más detallado que JSON, que lo ha reemplazado en gran medida, aunque algunos sistemas todavía usan XML."
   },
   "DP900-D-043": {
-   "stem": "Una aplicación tiene cortos, impredecibles ráfagas de tráfico y corre en una región. ¿Qué opción de entrada factura sólo para RUs utilizado?",
+   "stem": "Una aplicación tiene ráfagas de tráfico breves e impredecibles y se ejecuta en una sola región. ¿Qué opción de capacidad de procesamiento factura solo por las RU utilizadas?",
    "options": [
-    "Disposición de recursos",
-    "Rendimiento compartido de la base de datos",
+    "Capacidad aprovisionada dedicada",
+    "Capacidad de procesamiento compartida a nivel de base de datos",
     "Serverless",
-    "Multi-región escribe"
+    "Escrituras en múltiples regiones"
    ],
-   "explanation": "Las facturas sin servidor por RU consumidas y se adaptan al tráfico intermitente, pero sólo es una sola lista."
+   "explanation": "Serverless factura por RU consumida y es adecuado para tráfico intermitente, pero solo admite una región."
   },
   "DP900-D-044": {
-   "stem": "¿Qué función utiliza servicios como Microsoft Foundry para agregar características como chat sobre datos de la empresa a aplicaciones?",
+   "stem": "¿Qué rol usa servicios como Microsoft Foundry para añadir a aplicaciones funciones como chat sobre datos de la empresa?",
    "options": [
-    "Ingeniero de red",
+    "Ingeniero de redes",
     "Analista de datos",
-    "Ingeniero de inteligencia",
+    "Ingeniero de IA",
     "Administrador de bases de datos"
    ],
-   "explanation": "El DP-900 caminos de aprendizaje denomina ingenieros de inteligencia artificial, que construyen características de inteligencia artificial y flujos de trabajo que funcionan con datos, utilizando servicios como Microsoft Foundry."
+   "explanation": "La ruta de aprendizaje de DP-900 incluye a los ingenieros de IA, que crean funciones y flujos de trabajo de inteligencia artificial que operan con datos mediante servicios como Microsoft Foundry."
   },
   "DP900-D-045": {
-   "stem": "¿Qué cláusula clasifica las filas que un SELECT regresa?",
+   "stem": "¿Qué cláusula ordena las filas que devuelve un SELECT?",
    "options": [
     "WHERE",
     "GROUP BY",
@@ -1510,44 +1510,44 @@
    "stem": "¿Qué característica le alerta a posibles ataques de inyección SQL en Azure SQL Database?",
    "options": [
     "Microsoft Defender for SQL",
-    "Replicación geo",
-    "Encriptación de datos transparentes",
-    "Grupo elástica"
+    "Replicación geográfica",
+    "Cifrado de datos transparente",
+    "Grupo elástico"
    ],
-   "explanation": "Microsoft Defender for SQL incluye evaluación de vulnerabilidad y protección de amenazas avanzadas, que marca la inyección SQL y el acceso anómalo."
+   "explanation": "Microsoft Defender for SQL incluye evaluación de vulnerabilidades y Advanced Threat Protection, que detecta inyección SQL y acceso anómalo."
   },
   "DP900-D-047": {
    "stem": "¿Qué añade RA-GRS al almacenamiento geo-redundante (GRS)?",
    "options": [
     "Una tercera zona de disponibilidad",
-    "Lea el acceso a la región secundaria",
-    "Escribe en ambas regiones de inmediato",
-    "Copias sincronizadas en la secundaria"
+    "Acceso de lectura a la región secundaria",
+    "Escrituras simultáneas en ambas regiones",
+    "Copias síncronas a la región secundaria"
    ],
-   "explanation": "GRS copia los datos de forma asincrónica a una región secundaria; RA-GRS añade acceso a la lectura de esa copia secundaria. Tampoco le permite escribir a ambas regiones."
+   "explanation": "GRS copia los datos de forma asíncrona a una región secundaria; RA-GRS añade acceso de lectura a esa copia secundaria. Ninguno permite escribir en las dos regiones."
   },
   "DP900-D-048": {
-   "stem": "¿Quién utiliza principalmente la aplicación Power BI?",
+   "stem": "¿Quién usa principalmente la aplicación móvil de Power BI?",
    "options": [
-    "Datos de modelado de autores",
-    "Administradores de parcheo servidores",
+    "Autores que modelan datos",
+    "Administradores que aplican parches a servidores",
     "Personas que consumen informes",
-    "Ingenieros escribiendo canalizaciones"
+    "Ingenieros que escriben canalizaciones"
    ],
-   "explanation": "La aplicación de teléfono es para consumir informes y paneles. Los autores construyen modelos e informes en Power BI Desktop."
+   "explanation": "La aplicación móvil se utiliza para consumir informes y paneles. Los autores crean modelos e informes en Power BI Desktop."
   },
   "DP900-D-049": {
-   "stem": "¿Qué característica de Azure Databricks funciona las consultas SQL para herramientas de BI en el computador sin servidor, pro o clásico?",
+   "stem": "¿Qué característica de Azure Databricks ejecuta consultas SQL para herramientas de BI con cómputo sin servidor, pro o clásico?",
    "options": [
-    "canalizaciones de lagos",
+    "Canalizaciones de Lakeflow",
     "Almacenes SQL",
-    "Cuadernos de notas",
+    "Cuadernos",
     "Unity Catalog"
    ],
    "explanation": "Databricks SQL proporciona almacenes SQL, en tipos sin servidor, pro y clásicos, para análisis BI y SQL."
   },
   "DP900-D-050": {
-   "stem": "Para cada declaración, seleccione Sí si es verdad o No si es falso:",
+   "stem": "Para cada afirmación, selecciona Sí si es verdadera o No si es falsa:",
    "rows": [
     "JSON puede contener datos estructurados y semiestructurados.",
     "Los datos vectoriales son una representación numérica del contenido.",
@@ -1557,27 +1557,27 @@
     "Sí",
     "No"
    ],
-   "explanation": "Los documentos flexibles de JSON se adaptan a ambos tipos de datos. Los vectores (embeddings) son números que representan texto o imágenes. Datos no estructurados como el vídeo se suelen conservar como archivos o bloques, no en tablas."
+   "explanation": "Los documentos flexibles de JSON sirven para ambos tipos de datos. Los vectores (embeddings) son números que representan texto o imágenes. Los datos no estructurados, como el video, suelen conservarse como archivos o blobs, no en tablas."
   },
   "DP900-D-051": {
-   "stem": "¿Con el equipo de rendimiento compartido en el nivel de base de datos, hasta cuántos contenedores pueden compartirlo?",
+   "stem": "Con capacidad de procesamiento compartida configurada a nivel de base de datos, ¿hasta cuántos contenedores pueden compartirla?",
    "options": [
     "5",
     "25",
     "100",
     "500"
    ],
-   "explanation": "La entrada de base de datos compartida puede ser distribuida en hasta 25 contenedores. La entrada dedicada pertenece a un solo contenedor."
+   "explanation": "La capacidad de procesamiento compartida a nivel de base de datos puede distribuirse entre hasta 25 contenedores. La capacidad dedicada pertenece a un único contenedor."
   },
   "DP900-D-052": {
-   "stem": "Un equipo ya utiliza Spark en varias nubes y quiere cuadernos de código primero. ¿Qué plataforma sugiere Microsoft?",
+   "stem": "Un equipo ya usa Spark en varias nubes y quiere cuadernos centrados en el código. ¿Qué plataforma sugiere Microsoft?",
    "options": [
     "Azure Databricks",
     "Fabric Warehouse",
     "Azure SQL Database",
     "Azure Stream Analytics"
    ],
-   "explanation": "Microsoft apunta equipos que quieren código-primer Spark, portabilidad multicloud o habilidades Databricks existentes a Azure Databricks."
+   "explanation": "Microsoft recomienda Azure Databricks a equipos que buscan Spark centrado en el código, portabilidad entre nubes o aprovechar conocimientos existentes de Databricks."
   },
   "DP900-D-053": {
    "stem": "¿Qué dos tareas pertenecen a un analista de datos? (Elija dos.)",

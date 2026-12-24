@@ -966,74 +966,74 @@
    "explanation": "Azure Stream Analytics ejecuta trabajos de procesamiento de flujos con una consulta permanente desde las entradas hasta las salidas y es adecuado para soluciones independientes o híbridas fuera de Fabric."
   },
   "DP900-T2-043": {
-   "stem": "Para cada declaración sobre Azure Cosmos DB, seleccione Sí si es verdad o No si es falso:",
+   "stem": "Para cada afirmación sobre Azure Cosmos DB, selecciona Sí si es verdadera o No si es falsa:",
    "rows": [
-    "Indice cada propiedad de cada artículo por defecto.",
-    "Los artículos en un contenedor deben compartir el mismo esquema.",
-    "Las regiones pueden ser agregadas a una cuenta en cualquier momento."
+    "Indexa todas las propiedades de cada elemento de forma predeterminada.",
+    "Todos los elementos de un contenedor deben compartir el mismo esquema.",
+    "Se pueden agregar regiones a una cuenta en cualquier momento."
    ],
    "columns": [
     "Sí",
     "No"
    ],
-   "explanation": "Cosmos DB es esquema-agnostic, por lo que los elementos en un contenedor pueden diferir. Indice automáticamente todas las propiedades por defecto, y puede añadir regiones cuando las necesite."
+   "explanation": "Cosmos DB no exige un esquema fijo, por lo que los elementos de un contenedor pueden ser distintos. Indexa automáticamente todas las propiedades de forma predeterminada y permite agregar regiones cuando se necesiten."
   },
   "DP900-T2-044": {
-   "stem": "Coincide cada necesidad al servicio de Azure Storage que se ajusta:",
+   "stem": "Relaciona cada necesidad con el servicio de Azure Storage adecuado:",
    "rows": [
-    "Participación en la red de una oficina",
-    "Renglones de valor clave para la configuración de la aplicación",
-    "Imágenes servidas a un sitio web"
+    "Recurso compartido de archivos de red para una oficina",
+    "Filas de clave-valor para la configuración de aplicaciones",
+    "Imágenes distribuidas a un sitio web"
    ],
    "columns": [
     "Azure Blob Storage",
     "Azure Files",
     "Azure Table Storage"
    ],
-   "explanation": "Azure Files proporciona acciones de archivos de red, Table Storage posee entidades de valor clave, y Blob Storage tiene objetos no estructurados como imágenes."
+   "explanation": "Azure Files ofrece recursos compartidos de archivos de red, Table Storage conserva entidades de clave-valor y Blob Storage aloja objetos no estructurados, como imágenes."
   },
   "DP900-T2-045": {
-   "stem": "Los usuarios de negocios exploran los totales de ventas por región, luego perforan hacia la ciudad. ¿Qué tipo de tienda soporta esto mejor?",
+   "stem": "Los usuarios de negocio exploran totales de ventas por región y luego profundizan hasta el nivel de ciudad. ¿Qué tipo de almacén es el más adecuado?",
    "options": [
     "Una base de datos OLTP",
-    "Una cuota de archivo",
+    "Un recurso compartido de archivos",
     "Un modelo semántico",
-    "Una cola de mensaje"
+    "Una cola de mensajes"
    ],
-   "explanation": "Un modelo semántico (OLAP) preagregantes medidas a través de jerarquías de dimensión, por lo que los usuarios pueden perforar y bajar rápidamente."
+   "explanation": "Un modelo semántico (OLAP) agrega previamente medidas entre jerarquías de dimensiones, por lo que los usuarios pueden subir y bajar rápidamente entre niveles."
   },
   "DP900-T2-046": {
-   "stem": "Un equipo quiere una lógica reutilizable que toma un parámetro y ejecuta varias declaraciones SQL bajo demanda. ¿Qué debe crear?",
+   "stem": "Un equipo quiere lógica reutilizable que acepte un parámetro y ejecute varias instrucciones SQL bajo demanda. ¿Qué debe crear?",
    "options": [
     "Un índice",
     "Una vista",
-    "Una llave extranjera",
-    "Procedimiento almacenado"
+    "Una clave externa",
+    "Un procedimiento almacenado"
    ],
-   "explanation": "Un procedimiento almacenado contiene las declaraciones SQL que se ejecutan en el comando, puede tomar parámetros y encapsula la lógica. Una vista sólo devuelve el resultado de una consulta."
+   "explanation": "Un procedimiento almacenado contiene instrucciones SQL que se ejecutan al invocarlo, puede aceptar parámetros y encapsula lógica. Una vista solo devuelve el resultado de una consulta."
   },
   "DP900-T2-047": {
-   "stem": "En Azure Database for MySQL, ¿cuál es la retención de respaldo predeterminada para la restauración puntual?",
+   "stem": "En Azure Database for MySQL, ¿cuál es el período predeterminado de retención de copias de seguridad para restaurar a un momento dado?",
    "options": [
     "7 días",
     "14 días",
     "35 días",
     "90 días"
    ],
-   "explanation": "Soporte automático de respaldos de punto a tiempo restaurado por hasta 35 días, con 7 días fijados por defecto."
+   "explanation": "Las copias de seguridad automáticas permiten restaurar a un momento dado dentro de un período de hasta 35 días, con siete días configurados de forma predeterminada."
   },
   "DP900-T2-048": {
-   "stem": "¿Power BI es una carga de trabajo básica de la que la plataforma de análisis de Microsoft?",
+   "stem": "¿De qué plataforma de análisis de Microsoft es Power BI una carga de trabajo fundamental?",
    "options": [
     "Microsoft Fabric",
     "Azure Stream Analytics",
     "Microsoft Purview",
     "Azure Databricks"
    ],
-   "explanation": "Power BI es una carga de trabajo básica de Microsoft Fabric, y en Fabric se construye en modelos semánticos sobre datos de OneLake."
+   "explanation": "Power BI es una carga de trabajo fundamental de Microsoft Fabric y, dentro de Fabric, se basa en modelos semánticos sobre datos de OneLake."
   },
   "DP900-T2-049": {
-   "stem": "Coincide cada formato de archivo en cómo almacena datos:",
+   "stem": "Relaciona cada formato de archivo con su forma de almacenar los datos:",
    "rows": [
     "Parquet",
     "Avro",
@@ -1041,50 +1041,50 @@
    ],
    "columns": [
     "Texto delimitado",
-    "Base de fila binaria",
-    "Columna binaria"
+    "Formato binario basado en filas",
+    "Formato binario columnar"
    ],
-   "explanation": "El parquet agrupa los valores de cada columna juntos; Avro almacena registros binarios fila por fila; CSV es texto legible por humanos con delimitadores de coma."
+   "explanation": "Parquet agrupa los valores de cada columna; Avro almacena registros binarios fila por fila; CSV es texto legible por personas con comas como delimitadores."
   },
   "DP900-T2-050": {
-   "stem": "¿Microsoft Fabric almacena todos sus datos en qué lago de datos lógico único?",
+   "stem": "¿En qué único lago de datos lógico almacena Microsoft Fabric todos sus datos?",
    "options": [
     "Unity Catalog",
     "OneLake",
     "Azure Files",
     "Azure Data Explorer"
    ],
-   "explanation": "Cada inquilino de Fabric consigue OneLake, un único lago de datos lógico. Artículos de Fabric como casas de lagos y almacenes almacenan sus tablas allí en formato Delta."
+   "explanation": "Cada inquilino de Fabric obtiene OneLake, un único lago de datos lógico. Los elementos de Fabric, como lakehouses y almacenes de datos, conservan allí sus tablas en formato Delta."
   },
   "DP900-D-001": {
-   "stem": "Un equipo de Fabric debe orquestar varios pasos de copia y transformar en secuencia en un horario. ¿Qué artículo cabe?",
+   "stem": "Un equipo de Fabric debe coordinar varios pasos de copia y transformación en secuencia según una programación. ¿Qué elemento es adecuado?",
    "options": [
-    "Un endpoint de analítica SQL",
-    "Un proceso de datos",
+    "Un punto de conexión de análisis SQL",
+    "Una canalización de datos",
     "Un panel en tiempo real",
     "Un modelo semántico"
    ],
-   "explanation": "Pipelines en Fabric Data Factory orquestar actividades multi-paso en secuencia o en paralelo. Los modelos y paneles semánticos sirven análisis, no orquestación."
+   "explanation": "Las canalizaciones de Fabric Data Factory orquestan actividades de varios pasos en secuencia o en paralelo. Los modelos semánticos y los paneles sirven para el análisis, no para la orquestación."
   },
   "DP900-D-002": {
    "stem": "En un documento JSON, ¿qué encierra una colección de objetos?",
    "options": [
-    "Patrocinadores cuadrados",
-    "Brazos curvos",
-    "Patrocinadores angostos",
-    "Doble comillas"
+    "Corchetes",
+    "Llaves",
+    "Corchetes angulares",
+    "Comillas dobles"
    ],
-   "explanation": "JSON envuelve un objeto en los frenos rizados y una colección (un array) entre corchetes. Los corchetes Angle marcan etiquetas XML."
+   "explanation": "JSON encierra un objeto entre llaves y una colección (matriz o array) entre corchetes. Los corchetes angulares marcan etiquetas de XML."
   },
   "DP900-D-003": {
-   "stem": "Una aplicación de valor clave construida sobre claves de partición y teclas de fila ahora necesita distribución global. ¿Qué API encaja?",
+   "stem": "Una aplicación de clave-valor basada en claves de partición y de fila necesita ahora distribución global. ¿Qué API es adecuada?",
    "options": [
     "Azure Cosmos DB for Apache Cassandra",
     "Azure Cosmos DB for NoSQL",
     "Azure Cosmos DB for Apache Gremlin",
     "Azure Cosmos DB for Table"
    ],
-   "explanation": "La API para Table utiliza el modelo de almacenamiento de tablas de partición y teclas de fila, y añade la distribución global llave en mano y el indexado automático."
+   "explanation": "La API para Table utiliza el modelo de Table Storage de claves de partición y de fila y añade distribución global lista para usar e indexación automática."
   },
   "DP900-D-004": {
    "stem": "¿Qué propiedad ACID dice que una transacción sólo puede mover la base de datos de un estado válido a otro?",
@@ -1094,17 +1094,17 @@
     "Atomicidad",
     "Aislamiento"
    ],
-   "explanation": "La coherencia significa que cada transacción completa deja datos en un estado válido, como el dinero movido de una cuenta y añadido a la otra."
+   "explanation": "La consistencia significa que cada transacción completada deja los datos en un estado válido, como cuando se retira dinero de una cuenta y se agrega a otra."
   },
   "DP900-D-005": {
-   "stem": "¿Qué identifica singularmente cada fila en una tabla relacional?",
+   "stem": "¿Qué identifica de forma única cada fila en una tabla relacional?",
    "options": [
     "La primera columna",
-    "La clave principal",
-    "Tipo de datos",
-    "El número de filas"
+    "La clave primaria",
+    "El tipo de datos",
+    "El número de fila"
    ],
-   "explanation": "Cada fila es identificada por su clave principal, que otros cuadros pueden referirse como una clave extranjera."
+   "explanation": "Cada fila se identifica por su clave primaria, a la que otras tablas pueden hacer referencia mediante una clave externa."
   },
   "DP900-D-006": {
    "stem": "En SQL Server en Azure VMs, ¿quién es responsable de aplicar actualizaciones SQL Server?",
@@ -1114,7 +1114,7 @@
     "Microsoft",
     "La región de Azure"
    ],
-   "explanation": "Con IaaS usted administra el sistema operativo, actualizaciones SQL Server y copias de seguridad usted mismo. Las opciones PaaS le dan esas tareas a Microsoft."
+   "explanation": "Con IaaS, el cliente administra el sistema operativo, las actualizaciones de SQL Server y las copias de seguridad. Las opciones PaaS delegan esas tareas en Microsoft."
   },
   "DP900-D-007": {
    "stem": "¿Cuál nivel de acceso es el predeterminado para los datos leídos con frecuencia?",
@@ -1124,37 +1124,37 @@
     "Hot",
     "Archive"
    ],
-   "explanation": "El calentador es el nivel predeterminado, con el mayor coste de almacenamiento y el menor costo de acceso, para los datos leídos a menudo."
+   "explanation": "Hot es el nivel predeterminado, con el mayor costo de almacenamiento y el menor costo de acceso, para los datos que se leen con frecuencia."
   },
   "DP900-D-008": {
    "stem": "En Power BI Desktop, ¿dónde creas relaciones entre tablas?",
    "options": [
-    "Vista modelo",
-    "Vista del informe",
+    "Vista de modelo",
+    "Vista de informe",
     "Servicio de Power BI",
-    "Aplicación del teléfono"
+    "Aplicación móvil"
    ],
-   "explanation": "Vista modelo en Power BI Desktop muestra tablas y le permite definir relaciones, jerarquías, tipos de datos y formatos de visualización."
+   "explanation": "La vista de modelo de Power BI Desktop muestra las tablas y permite definir relaciones, jerarquías, tipos de datos y formatos de visualización."
   },
   "DP900-D-009": {
-   "stem": "Un equipo que no utiliza Fabric necesita canalizaciones entre Azure y sistemas en locales. ¿Qué servicio es adecuado?",
+   "stem": "Un equipo que no utiliza Fabric necesita canalizaciones entre Azure y sistemas locales. ¿Qué servicio es adecuado?",
    "options": [
     "Azure Event Hubs",
     "Power BI Desktop",
     "Fabric Data Factory",
     "Azure Data Factory"
    ],
-   "explanation": "Standalone Azure Data Factory, que utiliza servicios vinculados, trajes de destino fuera de Fabric y híbrido en el trabajo local. Fabric Data Factory se construye en Fabric."
+   "explanation": "Azure Data Factory independiente, que utiliza servicios vinculados, es adecuado para destinos fuera de Fabric y trabajos híbridos con sistemas locales. Fabric Data Factory está integrado en Fabric."
   },
   "DP900-D-010": {
    "stem": "¿Cómo difieren los datos semiestructurados de los datos estructurados?",
    "options": [
-    "Debe ser almacenado en tablas",
-    "Sólo tiene valores numéricos",
-    "No tiene nombres de campo en absoluto",
-    "Los campos pueden variar entre los registros"
+    "Deben almacenarse en tablas",
+    "Solo contienen valores numéricos",
+    "Carecen por completo de nombres de campo",
+    "Los campos pueden variar entre registros"
    ],
-   "explanation": "Los datos semiestructurados tienen alguna organización, como campos denominados, pero los registros individuales pueden agregar o soltar campos. Las columnas fijas describen datos estructurados."
+   "explanation": "Los datos semiestructurados tienen cierta organización, como campos con nombre, pero los registros individuales pueden agregar o quitar campos. Las columnas fijas caracterizan los datos estructurados."
   },
   "DP900-D-011": {
    "stem": "Un equipo de fraude necesita seguir cadenas de relaciones entre cuentas y dispositivos. ¿Qué API encaja?",
@@ -1164,17 +1164,17 @@
     "Azure Cosmos DB for Table",
     "Azure Cosmos DB for MongoDB"
    ],
-   "explanation": "Gremlin almacena gráficos de vértices y bordes, que se adapta a las redes sociales, recomendaciones y detección de fraude."
+   "explanation": "Gremlin almacena grafos de vértices y aristas, lo que resulta adecuado para redes sociales, recomendaciones y detección de fraudes."
   },
   "DP900-D-012": {
-   "stem": "¿Qué significan las cartas en CRUD?",
+   "stem": "¿Qué significan las letras CRUD?",
    "options": [
-    "Computar, replicar, usar, destruir",
+    "Calcular, replicar, usar, destruir",
     "Crear, recuperar, actualizar, eliminar",
-    "¡En marcha, vuelta, deshacer, caída!",
-    "Copiar, leer, subir, desplegar"
+    "Confirmar, revertir, deshacer, eliminar un objeto",
+    "Copiar, leer, cargar, implementar"
    ],
-   "explanation": "CRUD es crear, recuperar (read), actualizar y eliminar, las operaciones un sistema OLTP se aplica transaccionalmente."
+   "explanation": "CRUD significa crear, recuperar (leer), actualizar y eliminar, las operaciones que aplica un sistema OLTP de forma transaccional."
   },
   "DP900-D-013": {
    "stem": "Un cliente no tiene nombre medio. ¿Qué valor tiene esa columna en la fila?",

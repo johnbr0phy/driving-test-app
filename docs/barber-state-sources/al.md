@@ -155,3 +155,12 @@ Questions appear in bank order.
 | BARBERAL-SHV-007 | American Academy of Dermatology, Razor bump remedies, last updated 2/7/22, Tip 2. |
 | BARBERAL-ALSHAV-016 | BCcampus, Barbering Techniques for Hairstylists (2021), Section 4.2, The Facial Shave Procedure. |
 | BARBERAL-ALSHAV-017 | 29 CFR 1910.1030, July 1, 2024 edition (GPO), 29 CFR 1910.1030(g)(1)(i)(C). |
+
+## Questions added from other state banks
+
+`data/universal/barber-al.json` lists 115 general questions of 35 other state banks (barber, cosmetology, esthetician and nail technician) by ID, which
+brings the practice bank to 200. The counts above are for the 85 questions of the full-length
+practice exam, which stays as it was: the added questions (IDs `BARBERAL-X...`) are in the training
+sets and in the three short tests, which split all 200. Each one keeps the evidence and
+difficulty record of the bank it comes from. The independent state-fit review of the list is
+recorded in its `review` field; while that is null the list is unreviewed.

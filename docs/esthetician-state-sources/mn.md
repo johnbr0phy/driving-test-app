@@ -226,3 +226,12 @@ Questions appear in bank order.
 | ESTHMN-MNPHR-009 | American Academy of Dermatology, Hair removal: How to wax, page read 2026-12-22, Soothe your skin, closing advice. |
 | ESTHMN-MNPHR-010 | Minn. R. 2105.0375, subp. 7, item O; Minn. R. 2105.0375, subp. 7, item O(6). |
 | ESTHMN-MNPHR-011 | American Academy of Dermatology, Hair removal: How to wax, page read 2026-12-22, Reduce discomfort. |
+
+## Questions added from other state banks
+
+`data/universal/esthetician-mn.json` lists 45 general questions of 23 other state banks (barber, cosmetology, esthetician and nail technician) by ID, which
+brings the practice bank to 200. The counts above are for the 155 questions of the full-length
+practice exam, which stays as it was: the added questions (IDs `ESTHMN-X...`) are in the training
+sets and in the three short tests, which split all 200. Each one keeps the evidence and
+difficulty record of the bank it comes from. The independent state-fit review of the list is
+recorded in its `review` field; while that is null the list is unreviewed.

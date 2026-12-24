@@ -2,6 +2,9 @@
 import { Question } from "@/types";
 import questions from "@/data/nail-technician-nv-questions.json";
 import es from "@/i18n/nailtech-nv/es.json";
+import national from "@/data/universal/shared/nail-technician-questions.json";
+import list from "@/data/universal/nailtech-nv.json";
+import { withUniversal } from "@/lib/stateUniversal";
 import { registerExamBanks } from "@/lib/examData";
 
-registerExamBanks({ "nailtech-nv": questions as Question[] }, { "nailtech-nv": { es } });
+registerExamBanks({ "nailtech-nv": withUniversal(questions as Question[], national as Question[], list, "NV", {"state":"NAILNV-","national":"NAIL-"}) }, { "nailtech-nv": { es } });

@@ -137,3 +137,12 @@ Questions appear in bank order. Each row names the sources and the points they s
 | BARBERMI-SHV-017 | BCcampus, Barbering Techniques for Hairstylists (Magtiza and Franceschini, 2021), Section 4.2, The Straight Razor Shave Service: Sequence keeps dry skin above for the free hand. |
 | BARBERMI-SHV-018 | BCcampus, Barbering Techniques for Hairstylists (Magtiza and Franceschini, 2021), Section 4.1, Introduction to the Straight Razor Shave: Honing is first; Stropping is second. McConnaughay TJ, Barbers' Manual (Chicago, 1898), Project Gutenberg eBook 52850, Honing: The razor is sharpened on the hone; Stropping follows honing and is done on leather. |
 | BARBERMI-SHV-019 | New York Department of State, List of Tasks Evaluated: Barber practical examination, Shaving, task 6: Point leads in a forward sawing motion. |
+
+## Questions added from other state banks
+
+`data/universal/barber-mi.json` lists 115 general questions of 34 other state banks (barber, cosmetology, esthetician and nail technician) by ID, which
+brings the practice bank to 200. The counts above are for the 85 questions of the full-length
+practice exam, which stays as it was: the added questions (IDs `BARBERMI-X...`) are in the training
+sets and in the three short tests, which split all 200. Each one keeps the evidence and
+difficulty record of the bank it comes from. The independent state-fit review of the list is
+recorded in its `review` field; while that is null the list is unreviewed.

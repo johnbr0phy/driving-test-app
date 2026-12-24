@@ -35,3 +35,12 @@ Counts are from the [Prov exam page](https://provexam.com/test-information/virgi
 The [item references](../../tools/esthetician/states/esthetician-va/sources.md) document the source of each question. Of 110 practice questions, 56 reuse national questions and 54 are new: 10 from the [Virginia esthetics regulations](https://register.dls.virginia.gov/vol42/iss05/v42i05.pdf), and 44 general questions from public texts. Federal rules on cosmetics, sunscreen labels and color additives are cited from the published laws, regulations and Federal Register notices on [govinfo](https://www.govinfo.gov/). The [editable rows](../../tools/esthetician/states/va.json) identify the national items. Rebuild with `python3 -I tools/statefamily/build.py esthetician`.
 
 Practice shows raw scores, because the bulletin gives the passing score of 75 without a scale.
+
+## Questions added from other state banks
+
+`data/universal/esthetician-va.json` lists 90 general questions of 33 other state banks (barber, cosmetology, esthetician and nail technician) by ID, which
+brings the practice bank to 200. The counts above are for the 110 questions of the full-length
+practice exam, which stays as it was: the added questions (IDs `ESTHVA-X...`) are in the training
+sets and in the three short tests, which split all 200. Each one keeps the evidence and
+difficulty record of the bank it comes from. The independent state-fit review of the list is
+recorded in its `review` field; while that is null the list is unreviewed.

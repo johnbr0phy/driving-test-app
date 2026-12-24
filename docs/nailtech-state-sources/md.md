@@ -109,3 +109,12 @@ Questions appear in bank order. California citations support the general standar
 | NAILMD-MDNAIL-007 | AAD Removing gel nail polish, Growing your nails offers a safe alternative. |
 
 Rebuild this state's bank from the editable rows with `tools/statefamily/build.py` (`banks("nailtech")`).
+
+## Questions added from other state banks
+
+`data/universal/nailtech-md.json` lists 140 general questions of 40 other state banks (barber, cosmetology, esthetician and nail technician) by ID, which
+brings the practice bank to 200. The counts above are for the 60 questions of the full-length
+practice exam, which stays as it was: the added questions (IDs `NAILMD-X...`) are in the training
+sets and in the three short tests, which split all 200. Each one keeps the evidence and
+difficulty record of the bank it comes from. The independent state-fit review of the list is
+recorded in its `review` field; while that is null the list is unreviewed.

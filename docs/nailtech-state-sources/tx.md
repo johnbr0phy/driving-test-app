@@ -31,3 +31,12 @@ PSI specifies 25 Nail Care questions. The 12 and 13 split within that subject is
 ## Sources and state mapping
 
 The [item references](../../tools/nailtech/states/nailtech-tx/sources.md) document the original material. Of 60 practice questions, 35 use national sources with state-specific overrides and 25 are new. The [editable rows](../../tools/nailtech/states/tx.json) identify the source of each inherited item. Rebuild with `python3 -I tools/statefamily/build.py nailtech`.
+
+## Questions added from other state banks
+
+`data/universal/nailtech-tx.json` lists 140 general questions of 39 other state banks (barber, cosmetology, esthetician and nail technician) by ID, which
+brings the practice bank to 200. The counts above are for the 60 questions of the full-length
+practice exam, which stays as it was: the added questions (IDs `NAILTX-X...`) are in the training
+sets and in the three short tests, which split all 200. Each one keeps the evidence and
+difficulty record of the bank it comes from. The independent state-fit review of the list is
+recorded in its `review` field; while that is null the list is unreviewed.

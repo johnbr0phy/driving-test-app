@@ -106,3 +106,12 @@ Questions appear in bank order. Each row lists all of the IDs covered by the cit
 | BARBERCA-SHV-016 | California Board course section 6, advice to a bleeding client. Rutgers Barbering p. 39, no shared styptic pencils. |
 | BARBERCA-CASHAV-001, BARBERCA-CASHAV-002 | AAD How to shave, rinsing and dry storage at home. |
 | BARBERCA-CASHAV-003 | California BPC 7316(a) and Board Barbering scope leaflet. |
+
+## Questions added from other state banks
+
+`data/universal/barber-ca.json` lists 115 general questions of 32 other state banks (barber, cosmetology, esthetician and nail technician) by ID, which
+brings the practice bank to 200. The counts above are for the 85 questions of the full-length
+practice exam, which stays as it was: the added questions (IDs `BARBERCA-X...`) are in the training
+sets and in the three short tests, which split all 200. Each one keeps the evidence and
+difficulty record of the bank it comes from. The independent state-fit review of the list is
+recorded in its `review` field; while that is null the list is unreviewed.

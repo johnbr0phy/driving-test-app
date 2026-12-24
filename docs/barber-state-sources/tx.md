@@ -32,3 +32,12 @@ PSI bulletin 701, November 30, 2026, p. 14. Use the printed counts where the per
 ## Sources and state mapping
 
 The [item references](../../tools/barber/states/barber-tx/sources.md) document the original material. Of 85 practice questions, 59 use national sources with state-specific overrides and 26 are new. The [editable rows](../../tools/barber/states/tx.json) identify the source of each inherited item. Rebuild with `python3 -I tools/statefamily/build.py barber`.
+
+## Questions added from other state banks
+
+`data/universal/barber-tx.json` lists 115 general questions of 33 other state banks (barber, cosmetology, esthetician and nail technician) by ID, which
+brings the practice bank to 200. The counts above are for the 85 questions of the full-length
+practice exam, which stays as it was: the added questions (IDs `BARBERTX-X...`) are in the training
+sets and in the three short tests, which split all 200. Each one keeps the evidence and
+difficulty record of the bank it comes from. The independent state-fit review of the list is
+recorded in its `review` field; while that is null the list is unreviewed.

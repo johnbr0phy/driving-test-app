@@ -1,0 +1,98 @@
+{
+  "exam": "esthetician-mn",
+  "bank": [
+    "data/barber-co-questions.json",
+    "data/barber-in-questions.json",
+    "data/barber-ks-questions.json",
+    "data/barber-md-questions.json",
+    "data/barber-mi-questions.json",
+    "data/barber-nc-questions.json",
+    "data/barber-pa-questions.json",
+    "data/cosmetology-al-questions.json",
+    "data/cosmetology-co-questions.json",
+    "data/cosmetology-hi-questions.json",
+    "data/cosmetology-ky-questions.json",
+    "data/cosmetology-md-questions.json",
+    "data/cosmetology-mi-questions.json",
+    "data/cosmetology-nj-questions.json",
+    "data/esthetician-al-questions.json",
+    "data/esthetician-ar-questions.json",
+    "data/esthetician-mi-questions.json",
+    "data/esthetician-nj-questions.json",
+    "data/esthetician-oh-questions.json",
+    "data/esthetician-va-questions.json",
+    "data/nail-technician-al-questions.json",
+    "data/nail-technician-nj-questions.json",
+    "data/nail-technician-oh-questions.json"
+  ],
+  "categories": {
+    "mnEstSafety": [
+      "BARBERMD-MDSAF-003",
+      "BARBERNC-SCI-007",
+      "COSMOAL-INF-018",
+      "COSMOCO-INF-036",
+      "COSMOHI-HISAFE-008",
+      "COSMONJ-SCI-034",
+      "ESTHVA-VAINF-007",
+      "ESTHVA-VAINF-008",
+      "NAILNJ-INF-009",
+      "NAILOH-INF-021"
+    ],
+    "mnEstClient": [
+      "ESTHVA-VASCI-004"
+    ],
+    "mnEstSkin": [
+      "BARBERMI-CON-001",
+      "COSMOHI-HICONS-012",
+      "COSMOMD-ANA-001",
+      "ESTHAL-SKN-005",
+      "ESTHAR-SKN-014"
+    ],
+    "mnEstFacials": [
+      "COSMOHI-HISKIN-003",
+      "COSMONJ-SCI-029",
+      "ESTHAL-ALSKIN-007",
+      "ESTHAR-SCI-013",
+      "ESTHNJ-NJFAC-009",
+      "ESTHNJ-NJFAC-016",
+      "ESTHVA-VAFAC-016"
+    ],
+    "mnEstHairRemoval": [
+      "COSMOMI-MIREMO-005"
+    ],
+    "mnEstMakeup": [
+      "ESTHAR-SERV-003"
+    ],
+    "mnEstpSafety": [
+      "BARBERIN-SAF-011",
+      "BARBERMI-INF-003",
+      "ESTHOH-INF-003",
+      "NAILAL-ALSAFE-025"
+    ],
+    "mnEstpAnalysis": [
+      "BARBERKS-SCI-024",
+      "COSMOCO-ANA-012",
+      "ESTHAR-SCI-009",
+      "ESTHVA-ANA-006"
+    ],
+    "mnEstpFacial": [
+      "BARBERCO-COSAFE-018",
+      "BARBERPA-SAFE-021",
+      "ESTHAR-SERV-009",
+      "ESTHNJ-NJSVC-013",
+      "NAILOH-TLS-003"
+    ],
+    "mnEstpMakeup": [
+      "COSMOAL-LASH-002",
+      "COSMOKY-KYLASH-004",
+      "ESTHAR-MUP-001",
+      "ESTHMI-MILASH-003"
+    ],
+    "mnEstpHairRemoval": [
+      "COSMOHI-HIREMO-003",
+      "COSMOMI-MIREMO-004",
+      "ESTHNJ-NJSVC-008"
+    ]
+  },
+  "review": null
+}

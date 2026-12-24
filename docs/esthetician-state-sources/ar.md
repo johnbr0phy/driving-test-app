@@ -38,3 +38,12 @@ The rules are cited from the clean copy filed with the Legislative Council in Au
 The statute and the rules disagree on training hours: Ark. Code 17-26-304(3)(C) asks for at least 480 hours for an aesthetician, while section 207(o) of the rules still sets a 600-hour course. No question asks for the hours.
 
 Practice shows raw scores, because the bulletin gives the passing score of 70 without a scale.
+
+## Questions added from other state banks
+
+`data/universal/esthetician-ar.json` lists 85 general questions of 31 other state banks (barber, cosmetology, esthetician and nail technician) by ID, which
+brings the practice bank to 200. The counts above are for the 115 questions of the full-length
+practice exam, which stays as it was: the added questions (IDs `ESTHAR-X...`) are in the training
+sets and in the three short tests, which split all 200. Each one keeps the evidence and
+difficulty record of the bank it comes from. The independent state-fit review of the list is
+recorded in its `review` field; while that is null the list is unreviewed.

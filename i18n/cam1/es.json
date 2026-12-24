@@ -104,7 +104,7 @@
   "explanation": "Un curso aprobado de seguridad para motociclistas reduce el mínimo del nivel dos de 22 a 18 meses."
  },
  "CAM1-LIC-014": {
-  "question": "En Ontario, ¿hasta cuánto tiempo puedes permanecer en el nivel dos desde el día en que apruebas el examen práctico de nivel uno?",
+  "question": "En Ontario, ¿cuánto tiempo como máximo puedes permanecer en el nivel dos desde el día en que apruebas el examen práctico de nivel uno?",
   "optionA": "Como máximo dos años",
   "optionB": "Como máximo cinco años",
   "optionC": "Como máximo tres años",
@@ -429,7 +429,7 @@
   "optionB": "La luz de freno está apagada",
   "optionC": "La luz de freno permanece encendida",
   "optionD": "Las luces de emergencia están encendidas",
-  "explanation": "Bajar de marcha o soltar el acelerador reduce la velocidad, pero no enciende la luz de freno."
+  "explanation": "Bajar de marcha o reducir la aceleración reduce la velocidad, pero no enciende la luz de freno."
  },
  "CAM1-TEC-007": {
   "question": "¿Qué debes hacer para indicar a los conductores que van detrás que estás reduciendo la velocidad de tu motocicleta?",
@@ -437,7 +437,7 @@
   "optionB": "Soltar el acelerador",
   "optionC": "Accionar los frenos",
   "optionD": "Dar destellos con la luz larga",
-  "explanation": "Solo los frenos encienden la luz de freno. Bajar de marcha o soltar el acelerador reduce la velocidad sin indicarlo."
+  "explanation": "Solo los frenos encienden la luz de freno. Bajar de marcha o reducir la aceleración reduce la velocidad sin indicarlo."
  },
  "CAM1-TEC-008": {
   "question": "Cuando estás detenido en una motocicleta, ¿qué pie debes apoyar en el suelo?",
@@ -645,7 +645,7 @@
   "optionB": "Por la huella de los neumáticos izquierda",
   "optionC": "Por el centro del carril",
   "optionD": "Junto a la mediana",
-  "explanation": "En un carril de adelantamiento, circula por la huella de los neumáticos derecha. En el carril derecho, circula por la izquierda."
+  "explanation": "En un carril de adelantamiento, circula por la huella de los neumáticos del lado derecho. En el carril derecho, circula por la huella del lado izquierdo."
  },
  "CAM1-POS-006": {
   "question": "En una autopista con tres carriles o más, ¿qué carril debe evitar un motociclista si es posible y por qué?",
@@ -833,10 +833,10 @@
  },
  "CAM1-POS-029": {
   "question": "Al incorporarte a una autopista desde la rampa de entrada, ¿a dónde te desplazas?",
-  "optionA": "A la huella de los neumáticos izquierda del carril más próximo",
-  "optionB": "A la huella de los neumáticos derecha del carril más próximo",
+  "optionA": "A la huella de los neumáticos del lado izquierdo del carril más próximo",
+  "optionB": "A la huella de los neumáticos del lado derecho del carril más próximo",
   "optionC": "Al centro del carril más próximo",
-  "optionD": "A la huella de los neumáticos derecha del carril lejano",
+  "optionD": "A la huella de los neumáticos del lado derecho del carril lejano",
   "explanation": "Incorpórate a la huella de los neumáticos izquierda del carril más próximo."
  },
  "CAM1-POS-030": {
@@ -1074,7 +1074,7 @@
  "CAM1-HAZ-027": {
   "question": "Una cadena rota bloquea la rueda trasera. ¿Qué puede hacer la motocicleta?",
   "optionA": "Acelerar",
-  "optionB": "Calarse y quedar vertical",
+  "optionB": "Calarse el motor y mantenerse vertical la motocicleta",
   "optionC": "Derrapar",
   "optionD": "Desviarse bruscamente hacia la izquierda",
   "explanation": "Si una cadena rota bloquea la rueda trasera, la motocicleta puede derrapar."
@@ -1130,10 +1130,10 @@
  "CAM1-PAS-002": {
   "question": "¿En qué posición del asiento debe sentarse el pasajero de una motocicleta?",
   "optionA": "Muy atrás, para dar espacio al conductor",
-  "optionB": "Lo más adelante posible, sin apretar al conductor",
+  "optionB": "Lo más adelante posible, sin quitarle espacio al conductor",
   "optionC": "En el centro, para equilibrar la carga",
   "optionD": "Pegado al conductor, para mantenerse estable",
-  "explanation": "El pasajero debe sentarse lo más adelante posible sin apretar al conductor."
+  "explanation": "El pasajero debe sentarse lo más adelante posible sin quitarle espacio al conductor."
  },
  "CAM1-PAS-003": {
   "question": "Al circular por una curva, ¿cómo debe utilizar los reposapiés el pasajero de una motocicleta?",
@@ -1344,15 +1344,15 @@
   "explanation": "Las luces ámbar intermitentes indican que el autobús está a punto de detenerse para recoger o dejar pasajeros."
  },
  "CAM1-RUL-005": {
-  "question": "En Ontario, ¿a qué distancia de un cruce peatonal está prohibido adelantar a cualquier vehículo?",
+  "question": "En Ontario, ¿a qué distancia de un paso peatonal señalizado (pedestrian crossover) está prohibido adelantar a cualquier vehículo?",
   "optionA": "30 metros",
   "optionB": "10 metros",
   "optionC": "15 metros",
   "optionD": "50 metros",
-  "explanation": "No debes adelantar a ningún vehículo a menos de 30 metros de un cruce peatonal."
+  "explanation": "No debes adelantar a ningún vehículo a menos de 30 metros de un paso peatonal señalizado (pedestrian crossover)."
  },
  "CAM1-RUL-006": {
-  "question": "En Ontario, un tranvía se ha detenido y están bajando pasajeros. ¿A qué distancia de sus puertas traseras debes permanecer?",
+  "question": "En Ontario, un tranvía se ha detenido y están bajando pasajeros. ¿A qué distancia detrás de sus puertas traseras debes permanecer?",
   "optionA": "Al menos un metro",
   "optionB": "Al menos dos metros",
   "optionC": "Al menos cinco metros",
@@ -1549,7 +1549,7 @@
   "optionB": "Ceder el paso a un autobús que sale de un apartadero",
   "optionC": "Detenerte detrás de un autobús con las puertas abiertas",
   "optionD": "No entrar en el carril de autobús",
-  "explanation": "La señal de ceder el paso a un autobús indica que debes cederlo a un autobús que sale de un apartadero."
+  "explanation": "La señal indica que debes ceder el paso a un autobús que sale de un apartadero."
  },
  "CAM1-SGN-015": {
   "question": "En Ontario, ante una señal de incorporación, ¿quién es responsable de incorporarse de forma segura?",

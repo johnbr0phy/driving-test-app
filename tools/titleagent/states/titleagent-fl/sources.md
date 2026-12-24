@@ -150,7 +150,7 @@ The outline does not split general and state questions.
   EXAM-004.
 - [Glossaries of BLM Surveying and Mapping Terms, PDF version](https://www.ntc.blm.gov/krc/system/files?file=legacy%2Fuploads%2F14265%2FBLM_Glossary.pdf):
   SRC-005, SRC-007, SRC-008.
-- [Official interpretation of 12 CFR 1026.37](https://www.consumerfinance.gov/rules-policy/regulations/1026/interp-37/):
+- [Official interpretation of 12 CFR 1026.37](https://www.law.cornell.edu/cfr/text/12/appendix-Supplement_I_to_part_1026):
   CLO-003.
 - [Rule 69B-186.008, F.A.C., effective 10-28-15, Cornell LII copy read 2026-12-22](https://www.law.cornell.edu/regulations/florida/Fla-Admin-Code-Ann-R-69B-186-008):
   ESC-005.
@@ -168,7 +168,7 @@ The outline does not split general and state questions.
 The bank adds 80 general questions to the Florida form (ids with an X segment). Each one is a question of the
 national bank, or a general question of another state's title agent bank, worded for this bank where needed. None rests on
 Florida law. The passages were read 2026-12-22 for the [shared sources](../../sources.md) and the other state lists, and
-have to be read again before release.
+were read again 2026-12-24 with every citation below.
 
 - 11 U.S.C. 541, 2024 edition. <https://www.govinfo.gov/content/pkg/USCODE-2024-title11/pdf/USCODE-2024-title11-chap5-subchapIII-sec541.pdf> , fetched 2026-12-22.
   TIAFL-XCLR-415.
@@ -230,13 +230,13 @@ have to be read again before release.
   TIAFL-XPOL-412.
 - Business Law and the Legal Environment, v. 1.0, open textbook. <https://saylordotorg.github.io/text_business-law-and-the-legal-environment-v1.0-a/s40-03-insurer-s-defenses.html> , fetched 2026-12-22.
   TIAFL-XPOL-413.
-- CFPB official interpretation of 12 CFR 1026.17. <https://www.consumerfinance.gov/rules-policy/regulations/1026/interp-17/> , fetched 2026-12-22.
+- CFPB official interpretation of 12 CFR 1026.17. <https://www.law.cornell.edu/cfr/text/12/appendix-Supplement_I_to_part_1026> , fetched 2026-12-24.
   TIAFL-XCLO-341.
 - Glossaries of BLM Surveying and Mapping Terms, PDF version. <https://www.ntc.blm.gov/krc/system/files?file=legacy%2Fuploads%2F14265%2FBLM_Glossary.pdf> , fetched 2026-12-22.
   TIAFL-XDES-001, TIAFL-XDES-004, TIAFL-XDES-006, TIAFL-XPRO-020, TIAFL-XPRO-031, TIAFL-XPROP-417, TIAFL-XPROP-418, TIAFL-XSRC-026.
 - Internal Revenue Manual 5.17.2, Federal Tax Liens. <https://www.irs.gov/irm/part5/irm_05-017-002> , fetched 2026-12-22.
   TIAFL-XPRO-005.
-- Official interpretation of 12 CFR 1026.37. <https://www.consumerfinance.gov/rules-policy/regulations/1026/interp-37/> , fetched 2026-12-22.
+- Official interpretation of 12 CFR 1026.37. <https://www.law.cornell.edu/cfr/text/12/appendix-Supplement_I_to_part_1026> , fetched 2026-12-24.
   TIAFL-XCLO-010, TIAFL-XCLO-011.
 - Regulations of the Attorney General Governing the Review and Approval of Title for Federal Land Acquisitions (2016). <https://www.justice.gov/enrd/page/file/922431/dl> , fetched 2026-12-22.
   TIAFL-XDES-009, TIAFL-XSRC-011, TIAFL-XSRC-017, TIAFL-XSRC-024.

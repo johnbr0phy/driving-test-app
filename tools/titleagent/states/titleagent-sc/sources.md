@@ -174,7 +174,7 @@ were used. Everything below was read 2026-12-22.
 The bank adds 72 general questions to the South Carolina form (ids with an X segment). Each one is a question of the
 national bank, or a general question of another state's title agent bank, worded for this bank where needed. None rests on
 South Carolina law. The passages were read 2026-12-22 for the [shared sources](../../sources.md) and the other state lists, and
-have to be read again before release.
+were read again 2026-12-24 with every citation below.
 
 - 2026 Minimum Standard Detail Requirements for ALTA/NSPS Land Title Surveys, effective February 23, 2026. <https://www.alta.org/policies-and-standards/policy-forms/download?formID=721&type=pdf> , fetched 2026-12-22.
   TIASC-XDES-102, TIASC-XDES-104.

@@ -180,7 +180,7 @@ Read these before adding a citation:
 The bank adds 71 general questions to the North Carolina form (ids with an X segment). Each one is a question of the
 national bank, or a general question of another state's title agent bank, worded for this bank where needed. None rests on
 North Carolina law. The passages were read 2026-12-22 for the [shared sources](../../sources.md) and the other state lists, and
-have to be read again before release.
+were read again 2026-12-24 with every citation below.
 
 - 11 U.S.C. 541, 2024 edition. <https://www.govinfo.gov/content/pkg/USCODE-2024-title11/pdf/USCODE-2024-title11-chap5-subchapIII-sec541.pdf> , fetched 2026-12-22.
   TIANC-XCLR-415.

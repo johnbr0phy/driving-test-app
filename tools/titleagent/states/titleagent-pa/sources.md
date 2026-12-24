@@ -114,11 +114,11 @@ numbers (P.S.) in the evidence locators are the ones the exam outline and practi
   edition](https://www.govinfo.gov/content/pkg/CFR-2026-title12-vol9/pdf/CFR-2026-title12-vol9-sec1026-19.pdf),
   fetched 2026-12-22. Supports CLO-006.
 - [Official interpretation of 12 CFR
-  1026.37](https://www.consumerfinance.gov/rules-policy/regulations/1026/interp-37/),
-  fetched 2026-12-22. Supports CLO-012.
+  1026.37](https://www.law.cornell.edu/cfr/text/12/appendix-Supplement_I_to_part_1026),
+  fetched 2026-12-24. Supports CLO-012.
 - [CFPB official interpretation of 12 CFR
-  1026.17](https://www.consumerfinance.gov/rules-policy/regulations/1026/interp-17/),
-  fetched 2026-12-22. Supports CLO-041.
+  1026.17](https://www.law.cornell.edu/cfr/text/12/appendix-Supplement_I_to_part_1026),
+  fetched 2026-12-24. Supports CLO-041.
 - [26 U.S.C. 1445, 2024
   edition](https://www.govinfo.gov/content/pkg/USCODE-2024-title26/pdf/USCODE-2024-title26-subtitleA-chap3-subchapA-sec1445.pdf),
   fetched 2026-12-22. Supports CLO-016.
@@ -191,7 +191,7 @@ topic has no open official source that defines it, so no question asks for it.
 The bank adds 90 general questions to the Pennsylvania form (ids with an X segment). Each one is a question of the
 national bank, or a general question of another state's title agent bank, worded for this bank where needed. None rests on
 Pennsylvania law. The passages were read 2026-12-22 for the [shared sources](../../sources.md) and the other state lists, and
-have to be read again before release.
+were read again 2026-12-24 with every citation below.
 
 - 11 U.S.C. 541, 2024 edition. <https://www.govinfo.gov/content/pkg/USCODE-2024-title11/pdf/USCODE-2024-title11-chap5-subchapIII-sec541.pdf> , fetched 2026-12-22.
   TIAPA-XCLR-415.
@@ -265,7 +265,7 @@ have to be read again before release.
   TIAPA-XDES-001, TIAPA-XDES-003, TIAPA-XDES-004, TIAPA-XPRO-016, TIAPA-XPRO-020, TIAPA-XPROP-417, TIAPA-XPROP-418, TIAPA-XSRC-026, TIAPA-XSRC-205, TIAPA-XSRC-207.
 - Internal Revenue Manual 5.17.2, Federal Tax Liens. <https://www.irs.gov/irm/part5/irm_05-017-002> , fetched 2026-12-22.
   TIAPA-XPRO-005.
-- Official interpretation of 12 CFR 1026.37. <https://www.consumerfinance.gov/rules-policy/regulations/1026/interp-37/> , fetched 2026-12-22.
+- Official interpretation of 12 CFR 1026.37. <https://www.law.cornell.edu/cfr/text/12/appendix-Supplement_I_to_part_1026> , fetched 2026-12-24.
   TIAPA-XCLO-010, TIAPA-XCLO-011.
 - Regulations of the Attorney General Governing the Review and Approval of Title for Federal Land Acquisitions (2016). <https://www.justice.gov/enrd/page/file/922431/dl> , fetched 2026-12-22.
   TIAPA-XDES-009, TIAPA-XPRO-016, TIAPA-XPRO-019, TIAPA-XSRC-011, TIAPA-XSRC-017.

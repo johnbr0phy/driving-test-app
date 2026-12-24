@@ -56,7 +56,7 @@
   "explanation": "Con los párpados cerrados, el oxígeno que llega a la córnea proviene de los vasos sanguíneos de la conjuntiva palpebral. Los párpados impiden el suministro de aire."
  },
  "NCLE-ANA-008": {
-  "question": "¿Qué estructura proporciona la mayor parte de la glucosa que utiliza la córnea?",
+  "question": "¿Qué proporciona la mayor parte de la glucosa que utiliza la córnea?",
   "optionA": "Película lagrimal",
   "optionB": "Vasos sanguíneos del limbo",
   "optionC": "Secreciones de glándula meibomiana",
@@ -163,8 +163,8 @@
   "question": "¿Qué hallazgo de retinoscopia es un signo temprano de keratocono?",
   "optionA": "Reflejo en tijera",
   "optionB": "Reflejo tenue y lento",
-  "optionC": "Rápido con movimiento",
-  "optionD": "Rápido contra el movimiento",
+  "optionC": "Reflejo rápido con movimiento directo",
+  "optionD": "Reflejo rápido con movimiento inverso",
   "explanation": "Un reflejo en tijera en la retinoscopia es un signo temprano de queratocono."
  },
  "NCLE-ANA-022": {
@@ -224,12 +224,12 @@
   "explanation": "Una prescripción de gafas de -5.00 D se convierte en aproximadamente -4.75 D en el plano corneal. Una lente negativa necesita menor magnitud de potencia negativa al acercarse al ojo."
  },
  "NCLE-REF-005": {
-  "question": "Una lectura de queratometros de 45.00 D equivale a qué radio de curvatura?",
+  "question": "¿A qué radio de curvatura equivale una lectura del queratómetro de 45.00 D?",
   "optionA": "7.50 mm",
   "optionB": "7.20 mm",
   "optionC": "7.80 mm",
   "optionD": "8.10 mm",
-  "explanation": "45.00 D iguala un radio de 7,50 mm. Un radio de 7,80 mm es más plana, a 43,25 D."
+  "explanation": "45.00 D equivalen a un radio de 7,50 mm. Una curvatura con radio de 7,80 mm es más plana y corresponde a 43,25 D."
  },
  "NCLE-REF-006": {
   "question": "En el centro de la gama K, un cambio de curva base de 0.05 mm es sobre cuántos diopteros?",
@@ -466,7 +466,7 @@
  "NCLE-PRE-003": {
   "question": "¿Qué indica un ángulo de humectación superior a 90° sobre una superficie de lente?",
   "optionA": "Está muy bien mojada",
-  "optionB": "Permite a través de más oxígeno",
+  "optionB": "Deja pasar más oxígeno",
   "optionC": "Se humecta mal",
   "optionD": "Resistente a depósitos",
   "explanation": "Un ángulo de humectación superior a 90° indica que la superficie se humecta mal y presenta zonas secas; un ángulo menor proporciona mejor humectación."
@@ -506,7 +506,7 @@
  "NCLE-PRE-008": {
   "question": "Una lente rígida queda demasiado alta bajo el párpado superior. ¿Qué propiedad del material ayuda a bajarla?",
   "optionA": "Baja gravedad específica",
-  "optionB": "Ángulo de alto nivel de humectación",
+  "optionB": "Ángulo de humectación alto",
   "optionC": "Alta permeabilidad de oxígeno",
   "optionD": "Alta gravedad específica",
   "explanation": "Un material rígido de densidad relativa alta ayuda a bajar una lente que queda demasiado alta bajo el párpado superior."
@@ -657,9 +657,9 @@
  },
  "NCLE-PRE-027": {
   "question": "¿Cómo corrigen la miopía las lentes de ortoqueratología?",
-  "optionA": "Reforma la córnea permanentemente",
+  "optionA": "Remodelan la córnea permanentemente",
   "optionB": "Cubren la córnea sin tocarla mediante una capa de líquido",
-  "optionC": "Reformar la córnea temporalmente",
+  "optionC": "Remodelan la córnea temporalmente",
   "optionD": "Añaden potencia positiva en el borde",
   "explanation": "Las lentes de ortoqueratología son lentes rígidas, generalmente de uso nocturno, que remodelan temporalmente la córnea, principalmente para corregir la miopía."
  },
@@ -673,7 +673,7 @@
  },
  "NCLE-PRE-029": {
   "question": "Un paciente de queratocono tiene un cono grande y bajo. ¿Qué lente no es adecuado para él?",
-  "optionA": "Lente de corneal de pequeño diámetro",
+  "optionA": "Lente corneal de pequeño diámetro",
   "optionB": "Lente rígido intralimbal grande",
   "optionC": "Sistema de lentes superpuestas (piggyback)",
   "optionD": "Lente escleral",
@@ -891,7 +891,7 @@
   "question": "¿Cuándo se revisa por primera vez a un paciente de ortoqueratología?",
   "optionA": "Una semana después de la dispensación",
   "optionB": "La noche del día de dispensación",
-  "optionC": "Después de un mes de desgaste",
+  "optionC": "Después de un mes de uso",
   "optionD": "Mañana después de la primera noche",
   "explanation": "Un paciente de ortoqueratología se revisa por primera vez la mañana posterior a la primera noche de uso."
  },
@@ -1021,7 +1021,7 @@
   "optionB": "Punta y tapa verdes",
   "optionC": "Punta y tapa amarillas",
   "optionD": "Punta y tapa rojas",
-  "explanation": "Una punta roja y una tapa marcan una botella de solución de peróxido de hidrógeno."
+  "explanation": "Una punta y una tapa rojas identifican una botella de solución de peróxido de hidrógeno para lentes de contacto."
  },
  "NCLE-DSP-017": {
   "question": "Por orientación del CDC, ¿cuánto tiempo permanecen los lentes en un sistema de peróxido de hidrógeno antes de que se usen?",
@@ -1051,7 +1051,7 @@
   "question": "¿Para qué se utiliza la solución salina en el cuidado de las lentes?",
   "optionA": "Desinfectar las lentes durante la noche",
   "optionB": "Eliminación de depósitos de proteínas",
-  "optionC": "Lentes de almacenamiento por una semana",
+  "optionC": "Guardar las lentes durante una semana",
   "optionD": "Enjuagar lentes desinfectadas",
   "explanation": "La solución salina no desinfecta; solo sirve para enjuagar las lentes que ya se han limpiado y desinfectado."
  },
@@ -1408,12 +1408,12 @@
   "explanation": "La queratitis limbar vascularizada es una lesión elevada y mal definida del limbo a las posiciones de las 3 o las 9 en un usuario de lentes rígidas. Un dellen es un adelgazamiento, no una lesión elevada."
  },
  "NCLE-FOL-025": {
-  "question": "Para un portador de lente rígido con ceratitis vascularizada del limbo, ¿qué par de parámetros de lentes sugiere modificar el informe CLEAR?",
+  "question": "Para un usuario de lentes rígidas con queratitis limbar vascularizada, ¿qué par de parámetros de la lente sugiere modificar el informe CLEAR?",
   "optionA": "Diámetro de lentes y curvas periféricas",
   "optionB": "Diámetro y espesor del centro",
-  "optionC": "Tratamiento del espesor y la superficie del centro",
+  "optionC": "Grosor central y tratamiento superficial",
   "optionD": "Curvas periféricas y tratamiento superficial",
-  "explanation": "El informe CLEAR denomina el diámetro de la lente y el diseño de curva periférica como ajustes para la ceratitis vascularizada del limbo."
+  "explanation": "El informe CLEAR indica que el diámetro de la lente y el diseño de la curva periférica son parámetros que se pueden modificar en casos de queratitis limbar vascularizada."
  },
  "NCLE-FOL-026": {
   "question": "La desecación persistente a las posiciones de las 3 y las 9 produce un adelgazamiento localizado de la córnea. ¿Cómo se denomina?",

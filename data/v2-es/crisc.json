@@ -1,154 +1,154 @@
 {
  "questions": {
   "CRISC-T1-001": {
-   "stem": "¿Por qué debería evaluarse el riesgo de TI contra objetivos empresariales en lugar de contrar los objetivos de TI?",
+   "stem": "¿Por qué debe evaluarse el riesgo de TI respecto de los objetivos del negocio y no solo de los objetivos de TI?",
    "options": [
-    "Los objetivos de TI se auditan con más frecuencia que los objetivos de negocio",
-    "Los objetivos de las empresas son demasiado amplios para evaluarlos contra",
+    "Los objetivos de TI se auditan con más frecuencia que los del negocio",
+    "Los objetivos empresariales son demasiado amplios para evaluar riesgos respecto de ellos",
     "Los objetivos de TI ya incluyen todos los riesgos empresariales",
-    "Cuestiones de riesgo mediante su efecto en los resultados"
+    "El riesgo importa por su efecto sobre los resultados"
    ],
-   "explanation": "Un profesional de riesgo corre el riesgo de que la empresa pueda detener sus objetivos, un objetivo de TI es sólo un medio para lograr un resultado empresarial."
+   "explanation": "Un profesional de riesgos evalúa el riesgo según cómo podría impedir que la empresa alcanzara sus objetivos. Un objetivo de TI solo es un medio para conseguir un resultado empresarial."
   },
   "CRISC-T1-002": {
-   "stem": "¿Por qué debería gestionarse el riesgo de TI dentro de la gestión del riesgo empresarial en lugar de separarlo?",
+   "stem": "¿Por qué debe gestionarse el riesgo de TI dentro de la gestión de riesgos empresariales en lugar de por separado?",
    "options": [
-    "Para permitir que la TI se apetezca por sí misma para los riesgos tecnológicos",
-    "Para mantenerlo dentro del proceso presupuestario anual de TI solo",
-    "Mantener los riesgos tecnológicos fuera de la presentación de informes de los usuarios",
-    "Para compararlo con otros riesgos comerciales"
+    "Para que TI establezca su propio apetito de riesgo tecnológico",
+    "Para mantenerlo únicamente dentro del proceso presupuestario anual de TI",
+    "Para excluir los riesgos tecnológicos de los informes al consejo",
+    "Para compararlo con otros riesgos empresariales"
    ],
-   "explanation": "El riesgo de la tecnología de la información en la opinión de la GRI permite a los líderes sopesarla contra el riesgo financiero, operacional y estratégico de una base común."
+   "explanation": "Incluir el riesgo de TI en la gestión de riesgos empresariales (ERM) permite que los líderes lo comparen con riesgos financieros, operativos y estratégicos usando una base común."
   },
   "CRISC-T1-003": {
-   "stem": "Los pasajes siguen recurriendo a una causa desconocida. ¿Qué proceso debe encontrar y eliminarlo?",
+   "stem": "Se repiten interrupciones por una causa desconocida. ¿Qué proceso debe encontrar y eliminar esa causa?",
    "options": [
-    "Gestión de la capacidad",
+    "Gestión de capacidad",
     "Gestión de incidentes",
-    "Gestión de la liberación",
+    "Gestión de versiones",
     "Gestión de problemas"
    ],
-   "explanation": "La gestión de incidentes restaura el servicio cada vez. La gestión de problemas investiga la causa subyacente para que los outages detengan."
+   "explanation": "La gestión de incidentes restablece el servicio cada vez. La gestión de problemas investiga la causa subyacente para que cesen las interrupciones."
   },
   "CRISC-T1-004": {
    "stem": "¿Qué elementos constituyen un escenario completo de riesgo de TI?",
    "options": [
-    "Amenaza, vulnerabilidad y control solamente",
-    "Fecha de entrada, propietario, presupuesto, control y auditoría",
-    "Actor, amenaza, evento, activo y tiempo",
+    "Solo amenaza, vulnerabilidad y control",
+    "Activo, propietario, presupuesto, control y fecha de auditoría",
+    "Actor, amenaza, evento, activo y momento",
     "Servidor, red y centro de datos"
    ],
-   "explanation": "Un escenario describe quién o qué actos, el tipo de amenaza, el evento, el activo o el recurso afectado y cuando sucede, para que se pueda juzgar su probabilidad y su impacto."
+   "explanation": "Un escenario describe quién o qué actúa, el tipo de amenaza, el evento, el activo o recurso afectado y cuándo sucede, para poder evaluar probabilidad e impacto."
   },
   "CRISC-T1-005": {
-   "stem": "Ransomware destruiría el 30% del valor de una base de datos de clientes que vale \\$500,000. ¿Cuál es la única pérdida en dólares?",
+   "stem": "El ransomware destruiría el 30 % del valor de una base de datos de clientes valorada en 500 000 dólares. ¿Cuál es la pérdida esperada por un único incidente (SLE) en dólares?",
    "options": [
     "150000",
     "350000",
     "500000",
     "1666667"
    ],
-   "explanation": "SLE = valor de activo x factor de exposición = 500.000 x 0.30 = 150.000 dólares. 350.000 es el valor que sobreviviría; dividir por 0.30 da 1.666.667."
+   "explanation": "SLE = valor del activo × factor de exposición = 500 000 × 0,30 = 150 000 dólares. 350 000 es el valor que se conservaría; dividir entre 0,30 da 1 666 667."
   },
   "CRISC-T1-006": {
-   "stem": "Un riesgo está bien dentro del apetito y tratarlo costaría más de lo que ahorra. ¿Qué respuesta encaja?",
+   "stem": "Un riesgo está claramente dentro del apetito de riesgo y tratarlo costaría más de lo que ahorraría. ¿Qué respuesta es adecuada?",
    "options": [
     "Mitigación",
-    "Transferir",
+    "Transferencia",
     "Evitación",
     "Aceptación"
    ],
-   "explanation": "Cuando la exposición está dentro del apetito y el tratamiento no vale la pena su costo, el propietario puede aceptar el riesgo formalmente y mantener el control de él."
+   "explanation": "Cuando la exposición está dentro del apetito de riesgo y el tratamiento no justifica su costo, el propietario puede aceptar formalmente el riesgo y seguir supervisándolo."
   },
   "CRISC-T1-007": {
-   "stem": "¿Qué método de prueba da a la evidencia más contundente que funciona un control?",
+   "stem": "¿Qué método de prueba ofrece la evidencia más sólida del funcionamiento de un control?",
    "options": [
-    "Reperformance por el probador",
-    "Leyendo el documento de política escrito",
-    "Investigación del propietario y el equipo del control",
-    "Una encuesta de opinión de los usuarios"
+    "Reejecución del control por el evaluador",
+    "Leer el documento de política",
+    "Consultar al propietario del control y su equipo",
+    "Una encuesta de opinión de usuarios"
    ],
-   "explanation": "Repercuperando el control muestra directamente si produce el resultado correcto. La investigación y la revisión de políticas sólo muestran lo que debería suceder."
+   "explanation": "Volver a ejecutar el control demuestra directamente si produce el resultado correcto. Las consultas y revisión de políticas solo muestran lo que debería ocurrir."
   },
   "CRISC-T1-008": {
    "stem": "¿Qué es lo que mide un indicador clave de control (KCI)?",
    "options": [
-    "Cuánta riesgo residual tiene la empresa",
-    "¿Qué tan bien funciona un control?",
-    "Qué provechoso es una unidad",
-    "Lo probable es que una amenaza tenga éxito este año"
+    "Cuánto riesgo residual tiene la empresa",
+    "Qué tan bien funciona un control",
+    "Qué tan rentable es una unidad",
+    "Qué tan probable es que una amenaza tenga éxito este año"
    ],
-   "explanation": "Un KCI rastrea el rendimiento de un control, como la parte de las opiniones de acceso realizadas a tiempo. Un KRI rastrea el nivel de riesgo."
+   "explanation": "Un KCI sigue el desempeño de un control, por ejemplo la proporción de revisiones de acceso realizadas a tiempo. Un KRI sigue el nivel de un riesgo."
   },
   "CRISC-T1-009": {
-   "stem": "Un control de seguridad es fuerte, pero deja al personal haciendo trabajo rutinario. ¿Cuál es el resultado probable del MOST?",
+   "stem": "Un control de seguridad es fuerte, pero impide al personal realizar su trabajo habitual. ¿Cuál es el resultado más probable?",
    "options": [
-    "El personal encuentra formas de hacerlo",
+    "El personal encuentra maneras de eludirlo",
     "Auditoría cierra el riesgo relacionado",
-    "La productividad aumenta una vez que el personal se ajusta",
-    "El riesgo cae a cero para ese proceso"
+    "La productividad aumenta cuando se adapta el personal",
+    "El riesgo cae a cero en ese proceso"
    ],
-   "explanation": "Controles que bloquean el trabajo normal invitan a los trabajos, que pueden dejar el riesgo más alto que un control equilibrado. La usabilidad es parte del diseño de control."
+   "explanation": "Los controles que bloquean el trabajo normal fomentan formas de eludirlos, lo que puede dejar el riesgo más alto que con un control equilibrado. La facilidad de uso forma parte del diseño de un control."
   },
   "CRISC-T1-010": {
-   "stem": "¿Quién es responsable de decidir cuánto riesgo tomará la empresa?",
+   "stem": "¿Quién tiene la responsabilidad última de decidir cuánto riesgo de TI aceptará la empresa?",
    "options": [
-    "El practicante de riesgo que ejecuta el programa de riesgo",
-    "Gestores de líneas en cada unidad de negocio",
-    "Oficial de información jefe actuando solo",
-    "Junta y personal directivo superior"
+    "Profesional de riesgos que dirige el programa de riesgos",
+    "Gerentes de línea de cada unidad de negocio",
+    "Director de información (CIO) actuando por su cuenta",
+    "Consejo y alta dirección"
    ],
-   "explanation": "Establecer el nivel de riesgo que acepta la empresa es una decisión de gobernanza para la junta directiva y el personal directivo superior."
+   "explanation": "Establecer el nivel de riesgo que acepta la empresa es una decisión de gobernanza del consejo y la alta dirección. El profesional de riesgos asesora e informa."
   },
   "CRISC-T1-011": {
    "stem": "En el modelo de tres líneas, ¿qué línea posee y administra riesgos día a día?",
    "options": [
-    "Gestión operacional",
+    "Gestión operativa",
     "Reguladores que supervisan la empresa",
-    "Presentación de informes de auditoría interna a la Junta",
-    "Funciones de gestión y cumplimiento de los riesgos"
+    "Auditoría interna que informa al consejo",
+    "Funciones de gestión de riesgos y cumplimiento"
    ],
-   "explanation": "Los directores de empresas y operacionales son dueños de los riesgos en sus zonas y controlan las funciones de segunda línea y se enfrentan a problemas; la auditoría interna da garantías independientes."
+   "explanation": "Los responsables de negocio y operaciones son propietarios de los riesgos de sus áreas y operan los controles. Las funciones de segunda línea supervisan y cuestionan; auditoría interna proporciona aseguramiento independiente."
   },
   "CRISC-T1-012": {
-   "stem": "¿En qué fase SDLC está arreglando un defecto de seguridad generalmente más barato?",
+   "stem": "¿En qué fase del ciclo de vida de desarrollo de software (SDLC) suele ser más barato corregir un fallo de seguridad?",
    "options": [
     "Requisitos y diseño",
-    "Pruebas de aceptación del usuario",
-    "Operación de producción",
-    "Pruebas de codificación y unidad"
+    "Pruebas de aceptación de usuarios",
+    "Operación en producción",
+    "Codificación y pruebas unitarias"
    ],
-   "explanation": "Cambiar un diseño cuesta poco comparado con el código de reworking que se construye, se prueba y se utiliza."
+   "explanation": "Cambiar un diseño cuesta poco en comparación con rehacer código ya escrito, probado y en uso."
   },
   "CRISC-T1-013": {
-   "stem": "¿Cuál es la fuerza MAIN de un enfoque de arriba hacia abajo para construir escenarios de riesgo?",
+   "stem": "¿Cuál es la principal fortaleza de un enfoque descendente (top-down) para crear escenarios de riesgo?",
    "options": [
-    "Escenarios de los escenarios a los objetivos de negocio",
-    "Utiliza datos de incidentes anteriores por sí solos",
-    "Atacadas de todos los defectos técnicos en cada sistema",
-    "No necesita ninguna aportación de los gerentes de negocios"
+    "Vincula escenarios a objetivos del negocio",
+    "Solo utiliza datos de incidentes anteriores",
+    "Detecta todos los defectos técnicos de cada sistema",
+    "No necesita aportaciones de responsables de negocio"
    ],
-   "explanation": "La parte superior comienza por objetivos y pregunta qué podría detenerlos, por lo que los escenarios siguen siendo relevantes para los líderes. La base comienza por activos y amenazas y captura detalles técnicos."
+   "explanation": "El enfoque descendente parte de los objetivos y pregunta qué podría impedirlos, por lo que los escenarios siguen siendo relevantes para los líderes. El ascendente parte de activos y amenazas y captura detalles técnicos."
   },
   "CRISC-T1-014": {
-   "stem": "¿Cuál es la debilidad MAIN de un mapa de calor construido a partir de calificaciones cualitativas?",
+   "stem": "¿Cuál es la principal debilidad de un mapa de calor construido con calificaciones cualitativas?",
    "options": [
     "Las clasificaciones son difíciles de comparar con precisión",
     "Necesita cifras exactas de dólares para todos los riesgos empresariales",
     "Sólo los especialistas pueden leerlo",
     "No puede mostrar probabilidad e impacto juntos"
    ],
-   "explanation": "Las etiquetas como media y alta son subjetivas y gruesas, por lo que dos riesgos en una celda pueden diferir enormemente. Los mapas de calor todavía ayudan a priorizar."
+   "explanation": "Etiquetas como medio y alto son subjetivas y poco precisas, así que dos riesgos de una misma celda pueden diferir mucho. Los mapas de calor siguen ayudando a priorizar."
   },
   "CRISC-T1-015": {
-   "stem": "¿Qué factor debería influir en la elección entre las respuestas de riesgo?",
+   "stem": "¿Qué factor debe influir más al elegir entre respuestas a riesgos?",
    "options": [
-    "Facilidad de redactar el informe",
-    "Fit con el apetito de riesgo y el costo",
+    "Facilidad para redactar el informe",
+    "Adecuación al apetito de riesgo y costo",
     "Preferencia del equipo de operaciones de TI",
-    "La respuesta que una compañía pare escogió para un riesgo similar"
+    "Respuesta elegida por una empresa similar para un riesgo semejante"
    ],
-   "explanation": "Una respuesta debe traer riesgo dentro del apetito a un costo que el negocio acepta. El hábito o la imitación no es una base sólida."
+   "explanation": "Una respuesta debe situar el riesgo dentro del apetito de riesgo a un costo aceptable para el negocio. El hábito o la imitación no son una base sólida."
   },
   "CRISC-T1-016": {
    "stem": "Una pantalla de inicio de sesión que bloquea el acceso después de una contraseña incorrecta es ¿qué tipo de control?",

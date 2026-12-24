@@ -1,4 +1,4 @@
-// State banks filled from the family's national bank by ID (lib/stateUniversal.ts). What every
+// State banks filled from the family's national bank, or from sibling state banks, by ID (lib/stateUniversal.ts). What every
 // larger state bank owes its short tests and full-length form is in state-practice-forms.test.cjs.
 const test = require('node:test');
 const assert = require('node:assert/strict');
@@ -18,7 +18,7 @@ const { nationalQuestionId, withUniversal } = require('../lib/stateUniversal.ts'
 const root = join(__dirname, '..');
 const json = (path) => JSON.parse(readFileSync(join(root, path), 'utf8'));
 const ids = (questions) => questions.map((q) => q.questionId).sort();
-const lists = readdirSync(join(root, 'data/universal')).map((name) => name.replace('.json', ''));
+const lists = readdirSync(join(root, 'data/universal')).filter((name) => name.endsWith('.json')).map((name) => name.replace('.json', ''));
 const filled = EXAM_VARIANTS.filter((e) => lists.includes(e.id));
 const listOf = (exam) => json(`data/universal/${exam.id}.json`);
 const prefixesOf = (exam) => ({ state: exam.questionIdPrefix, national: getExamById(exam.variantOf).questionIdPrefix });
@@ -40,18 +40,21 @@ test('every list belongs to a state version with a larger bank, and brings it to
   }
 });
 
-test('listed questions show the national text and never repeat one the state bank adapted', () => {
+test('listed questions show the text of the bank they come from and never repeat one the state bank adapted', () => {
   for (const exam of filled) {
-    const national = new Map(json(listOf(exam).bank).map((q) => [q.questionId, q]));
+    const source = new Map([listOf(exam).bank].flat().flatMap(json).map((q) => [q.questionId, q]));
     const bank = getExamQuestions(exam.id);
     for (const q of bank.filter(isListed(exam))) {
-      const source = national.get(q.sourceQuestionId);
-      for (const field of ['question', 'optionA', 'optionB', 'optionC', 'optionD', 'correctAnswer', 'explanation']) assert.equal(q[field], source[field], q.questionId);
+      const home = source.get(q.sourceQuestionId);
+      for (const field of ['question', 'optionA', 'optionB', 'optionC', 'optionD', 'correctAnswer', 'explanation']) assert.equal(q[field], home[field], q.questionId);
       assert.equal(q.state, exam.jurisdiction.code);
       assert.ok(exam.categoryLabels[q.category], q.questionId);
       assert.equal(nationalQuestionId(q.questionId, prefixesOf(exam)), q.sourceQuestionId);
     }
-    assert.equal(new Set(bank.map((q) => q.sourceQuestionId)).size, bank.length, `${exam.id}: a national question is used twice`);
+    // A sibling's question can adapt a national one too, so compare what each rests on.
+    const roots = bank.map((q) => (isListed(exam)(q) && source.get(q.sourceQuestionId).sourceQuestionId) || q.sourceQuestionId);
+    assert.equal(new Set(roots).size, bank.length, `${exam.id}: a question is used twice`);
+    assert.equal(new Set(bank.map((q) => q.question)).size, bank.length, `${exam.id}: two questions read the same`);
   }
 });
 
@@ -86,6 +89,27 @@ test('every question is in one training set of the promised size, and the free t
   }
 });
 
+test('a list over sibling banks loads only the rows it needs, and its IDs lead back to the right state', () => {
+  const siblingLists = filled.filter((exam) => Array.isArray(listOf(exam).bank));
+  assert.ok(siblingLists.length > 0);
+  for (const family of new Set(siblingLists.map((exam) => exam.variantOf))) {
+    const states = siblingLists.filter((exam) => exam.variantOf === family);
+    const stem = STATE_FAMILY_REGISTRY.find((f) => f.id === family).bankStem;
+    const used = new Set(states.flatMap((exam) => Object.values(listOf(exam).categories).flat()));
+    assert.deepEqual(ids(json(`data/universal/shared/${stem}-questions.json`)), [...used].sort(), family);
+    for (const exam of states) {
+      const listed = getExamQuestions(exam.id).filter(isListed(exam));
+      const siblings = EXAM_VARIANTS.filter((v) => v.variantOf === family && v.id !== exam.id);
+      for (const q of listed) {
+        const home = siblings.filter((v) => q.sourceQuestionId.startsWith(v.questionIdPrefix));
+        assert.equal(home.length, 1, q.questionId);
+        assert.ok(ownRows(home[0]).some((row) => row.questionId === q.sourceQuestionId), q.questionId);
+        assert.ok(q.questionId.startsWith(`${exam.questionIdPrefix}X${home[0].jurisdiction.code}-`), q.questionId);
+      }
+    }
+  }
+});
+
 test('a bad list or row is refused', () => {
   const q = (questionId, sourceQuestionId) => ({ questionId, sourceQuestionId, category: 'a', question: 'x' });
   const add = (categories, own = []) => withUniversal(own, [q('NAT-A-001'), q('NAT-A-002')], { exam: 't', bank: 'b', categories, review: null }, 'PA', { state: 'TPA-', national: 'NAT-' });
@@ -94,6 +118,17 @@ test('a bad list or row is refused', () => {
   assert.throws(() => add({ a: ['NAT-A-001', 'NAT-A-001'] }), /listed twice/);
   assert.throws(() => add({ a: ['NAT-A-001'] }, [q('TPA-A-001', 'NAT-A-001')]), /already in the state bank/);
   assert.throws(() => add({ a: ['NAT-A-001'] }, [q('TPA-ZON-001', 'TPA-ZON-001')]), /must sort after TPA-ZON-001/);
+  // From sibling banks: the ID keeps the sibling's state, and two adaptations of one national question never meet.
+  const prefixes = { state: 'TPA-', national: 'NATIONAL-' };
+  const rows = [q('TGA-A-001', 'NATIONAL-A-001'), q('TVA-A-004', 'NATIONAL-A-001'), q('TVA-A-005', 'TVA-A-005')];
+  const from = (list, own = []) => withUniversal(own, rows, { exam: 't', bank: ['ga', 'va'], categories: { a: list }, review: null }, 'PA', prefixes);
+  assert.deepEqual(from(['TGA-A-001', 'TVA-A-005']).map((r) => [r.questionId, r.sourceQuestionId]), [['TPA-XGA-A-001', 'TGA-A-001'], ['TPA-XVA-A-005', 'TVA-A-005']]);
+  assert.equal(nationalQuestionId('TPA-XGA-A-001', prefixes), 'TGA-A-001');
+  assert.equal(nationalQuestionId('TPA-XA-001', prefixes), 'NATIONAL-A-001');
+  assert.equal(nationalQuestionId('TPA-A-001', prefixes), null);
+  assert.throws(() => from(['TGA-A-001', 'TVA-A-004']), /listed twice/);
+  assert.throws(() => from(['TGA-A-001'], [q('TPA-A-009', 'NATIONAL-A-001')]), /already in the state bank/);
+  assert.throws(() => from(['TGA-A-001'], [q('TPA-XZ-001', 'TPA-XZ-001')]), /must sort after/);
   const row = json('lib/stateVariantSpecs.json').pesticide.find((r) => r.code === 'PA');
   assert.throws(() => stateVariantFromSpec('pesticide', { ...row, bank: { ...row.bank, nope: 3 } }), /bank must hold/);
 });

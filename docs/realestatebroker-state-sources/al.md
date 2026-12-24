@@ -57,3 +57,12 @@ item. Rebuild with `python3 -I tools/statefamily/build.py realestatebroker`.
 
 Recheck the law before October 1, 2028, when Act 2025-379 takes effect, and whenever
 Pearson VUE posts a new outline.
+
+## Questions added from sibling state banks
+
+`data/universal/realestatebroker-al.json` lists 80 general questions of 21 other broker state banks by ID, which
+brings the practice bank to 200. The counts above are for the 120 questions of the full-length
+practice exam, which stays as it was: the added questions (IDs `REBRAL-X...`) are in the training
+sets and in the three short tests, which split all 200. Each one keeps the evidence and
+difficulty record of the bank it comes from. The independent state-fit review of the list is
+recorded in its `review` field; while that is null the list is unreviewed.

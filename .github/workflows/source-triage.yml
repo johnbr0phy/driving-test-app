@@ -200,7 +200,7 @@ jobs:
 
             If you changed any sources.md run python3 -I tools/build_exam_sources.py.
             If you changed a bank run python3 -I tools/check_banks.py,
-            npx tsx scripts/build-training-parts.ts, and the exam's validator, and fix
+            npx tsx scripts/build-training-parts.ts, npx tsx scripts/build-state-bank-modules.ts, and the exam's validator, and fix
             what they report. If you changed a landing or bank run
             npx tsx scripts/build-landing-dates.ts.
 

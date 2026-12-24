@@ -68,7 +68,7 @@ test("a state landing counts the whole practice bank, and the main practice test
     : node === null || node === undefined || typeof node === "boolean" ? ""
     : typeof node === "object" ? `\n${node.props.subtitle ?? ""}\n${text(node.props.children)}\n` : String(node);
   const grown = EXAM_VARIANTS.filter(v => v.stateBank);
-  assert.ok(grown.some(v => v.variantOf === "pesticide") && grown.some(v => v.variantOf === "titleagent"));
+  assert.ok(grown.some(v => v.variantOf === "pesticide") && grown.some(v => v.variantOf === "titleagent") && grown.some(v => v.variantOf === "realestatebroker"));
   for (const variant of EXAM_VARIANTS.filter(v => v.statePracticeCount)) {
     const total = stateBankTotal(variant);
     assert.equal(total, getExamQuestions(variant.id).length, variant.id);

@@ -150,7 +150,7 @@ jobs:
 
             After your changes run python3 -I tools/build_exam_sources.py if you changed a
             sources.md, and for every bank you changed: python3 -I tools/check_banks.py,
-            npx tsx scripts/build-training-parts.ts, the exam's validator, and
+            npx tsx scripts/build-training-parts.ts, npx tsx scripts/build-state-bank-modules.ts, the exam's validator, and
             npx tsx scripts/build-landing-dates.ts. Fix what they report.
 
             Write ${{ steps.pick.outputs.report }}: a short Markdown summary, one section per

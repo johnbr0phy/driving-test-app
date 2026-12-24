@@ -58,3 +58,12 @@ item. Rebuild with `python3 -I tools/statefamily/build.py realestatebroker`.
 State law comes from the South Carolina Code of Laws on the General Assembly site,
 current through the 2026 session. Recheck Section 40-57-360 on real estate teams, whose
 wording changes on May 15, 2027.
+
+## Questions added from sibling state banks
+
+`data/universal/realestatebroker-sc.json` lists 75 general questions of 19 other broker state banks by ID, which
+brings the practice bank to 200. The counts above are for the 125 questions of the full-length
+practice exam, which stays as it was: the added questions (IDs `REBRSC-X...`) are in the training
+sets and in the three short tests, which split all 200. Each one keeps the evidence and
+difficulty record of the bank it comes from. The independent state-fit review of the list is
+recorded in its `review` field; while that is null the list is unreviewed.

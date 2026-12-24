@@ -80,7 +80,7 @@
   "explanation": "Un grupo excluido debe estar anidado en un grupo de ámbito asignado o incluido por separado en el ámbito del rol."
  },
  "MD102-INF-011": {
-  "question": "Un portátil tiene tres administradores locales. ¿Cuántos pueden administrar Windows LAPS simultáneamente en ese portátil?",
+  "question": "Un portátil tiene tres cuentas de administrador local. ¿Cuántas puede administrar Windows LAPS simultáneamente en ese portátil?",
   "optionA": "Dos",
   "optionB": "Tres",
   "optionC": "Uno",
@@ -122,7 +122,7 @@
  "MD102-INF-016": {
   "question": "Un nuevo iPad se inscribió sin supervisión. ¿Qué herramienta de Apple puede utilizar para prepararlo para la supervisión?",
   "optionA": "Apple Business Manager",
-  "optionB": "Gerente de escuela de Apple",
+  "optionB": "Apple School Manager",
   "optionC": "Portal de certificados de Apple Push",
   "optionD": "Configurador de Apple",
   "explanation": "Configurador de Apple puede supervisar un dispositivo iOS que se inscribió sin supervisión."
@@ -256,7 +256,7 @@
   "explanation": "Unir un dispositivo Windows a Entra ID con la inscripción automática de MDM deshabilitada puede producir dos registros en Intune después de la inscripción."
  },
  "MD102-INF-033": {
-  "question": "Las asignaciones de grupos dan un PC tanto de París como de Finanzas. ¿Qué etiquetas aplican?",
+  "question": "Las asignaciones de grupos asignan a un equipo las etiquetas de ámbito París y Finanzas. ¿Qué etiquetas se aplican?",
   "optionA": "París y Finanzas",
   "optionB": "París sólo",
   "optionC": "Finanzas solamente",
@@ -306,7 +306,7 @@
  "MD102-INF-039": {
   "question": "Una asignación de funciones Intune carece de etiquetas de alcance. ¿Qué puede ver el administrador?",
   "optionA": "Objetos con una etiqueta predeterminada",
-  "optionB": "Objetos del administrador creado",
+  "optionB": "Objetos que el administrador creó",
   "optionC": "Todos los objetos que permiten sus permisos",
   "optionD": "Dispositivos sin grupo",
   "explanation": "Sin una etiqueta de alcance en la asignación, los permisos de función determinan la visibilidad en todos los objetos."
@@ -449,7 +449,7 @@
  },
  "MD102-DEV-009": {
   "question": "¿Qué evento activa una actualización de la lista de revocación de certificados de Cloud PKI?",
-  "optionA": "Revoque un certificado",
+  "optionA": "Revocación de un certificado",
   "optionB": "Renovar un perfil",
   "optionC": "Etiqueta de CA emisor",
   "optionD": "Descarga de un certificado de raíz",
@@ -529,7 +529,7 @@
  },
  "MD102-DEV-019": {
   "question": "IT reprovisiona un PC Cloud bajo una política inalterada. ¿Qué cambios locales sobreviven?",
-  "optionA": "Sólo aplicaciones de instalación de usuario",
+  "optionA": "Solo las aplicaciones instaladas por el usuario",
   "optionB": "Sólo personalizaciones de escritorio",
   "optionC": "Ni aplicaciones ni personalizaciones",
   "optionD": "Tanto las aplicaciones como las personalizaciones",
@@ -753,10 +753,10 @@
  },
  "MD102-DEV-047": {
   "question": "TI borra un equipo pero conserva la inscripción y el usuario asociado. ¿Qué ocurre con las directivas de MDM existentes?",
-  "optionA": "Retenido junto con la inscripción",
-  "optionB": "Retirado junto con la inscripción",
-  "optionC": "Retirada mientras se mantiene la inscripción",
-  "optionD": "Retenido después de los fines de inscripción",
+  "optionA": "Se conservan junto con la inscripción",
+  "optionB": "Se eliminan junto con la inscripción",
+  "optionC": "Se eliminan mientras se mantiene la inscripción",
+  "optionD": "Se conservan después de finalizar la inscripción",
   "explanation": "La opción de borrado de Windows que conserva la inscripción elimina las políticas MDM pero mantiene la inscripción Intune."
  },
  "MD102-DEV-048": {
@@ -792,7 +792,7 @@
   "explanation": "El inicio de sesión remoto desatendido abre una sesión independiente en un dispositivo Windows corporativo."
  },
  "MD102-DEV-052": {
-  "question": "El personal necesita ser miembro de dominio local y la identidad Entra durante Autopilot. ¿Qué tipo de unión encaja?",
+  "question": "El personal necesita pertenecer a un dominio local y tener identidad de Entra durante Autopilot iniciado por el usuario. ¿Qué tipo de unión es adecuado?",
   "optionA": "Unión a Microsoft Entra",
   "optionB": "Registro del dispositivo Entra",
   "optionC": "Unión únicamente a un dominio de AD",
@@ -848,7 +848,7 @@
   "explanation": "Las reglas intunes de cortafuegos con rangos de puertos requieren TCP o UDP."
  },
  "MD102-SEC-003": {
-  "question": "Dos políticas de ASR entran en conflicto en un entorno y cada una añade ajustes únicos. ¿Qué llega al dispositivo después de fusionarse?",
+  "question": "Dos directivas de ASR entran en conflicto en un parámetro y cada una añade parámetros exclusivos. ¿Qué llega al dispositivo después de combinarlas?",
   "optionA": "Sólo los ajustes comunes a ambos",
   "optionB": "Todo en la nueva política",
   "optionC": "Toda la configuración que no esté en conflicto",
@@ -896,7 +896,7 @@
   "explanation": "La rotación remota necesita información de recuperación guardada en Entra ID y la política de rotación."
  },
  "MD102-SEC-009": {
-  "question": "Una línea de referencia requiere un PIN al inicio. ¿Qué impide que BitLocker pueda permitir silenciosamente?",
+  "question": "Una línea base exige un PIN al inicio. ¿Qué impide que BitLocker se habilite de forma silenciosa?",
   "optionA": "Interacción del usuario",
   "optionB": "Custodia de claves de recuperación",
   "optionC": "Compatibilidad con TPM",
@@ -1005,7 +1005,7 @@
   "optionB": "35 días",
   "optionC": "42 días",
   "optionD": "21 días",
-  "explanation": "Actualizar las pausas del anillo caducan automáticamente después de un máximo de 35 días."
+  "explanation": "Las pausas del anillo de actualización caducan automáticamente después de un máximo de 35 días."
  },
  "MD102-SEC-023": {
   "question": "Dos perfiles de firewall intune permiten diferentes aplicaciones sin reglas conflictivas. ¿Qué tráfico pasa bajo estas reglas?",
@@ -1141,7 +1141,7 @@
   "optionB": "Una licencia de Windows 365",
   "optionC": "Una licencia de usuario Intune",
   "optionD": "Una asignación de rol de Entra",
-  "explanation": "Los usuarios ofrecen aplicaciones sin necesidad de inscripción deben tener licencias Intune."
+  "explanation": "Los usuarios a los que se ofrecen aplicaciones sin exigir inscripción deben tener licencias de Intune."
  },
  "MD102-APP-004": {
   "question": "¿Qué par de plataformas móviles no inscritas pueden utilizar Microsoft Tunnel para MAM para el acceso en locales?",
@@ -1192,7 +1192,7 @@
   "explanation": "Los requisitos de aplicación Win32 pueden limitar la instalación por arquitectura OS y sistema operativo mínimo."
  },
  "MD102-APP-010": {
-  "question": "Una aplicación Win32 pasa la detección del registro pero no detecta archivos. ¿Cómo evalúa Intune las dos reglas configuradas?",
+  "question": "Una aplicación Win32 supera la detección del Registro, pero no supera la detección de archivos. ¿Cómo evalúa Intune las dos reglas configuradas?",
   "optionA": "Aplicación detectada",
   "optionB": "Aplicación no detectada",
   "optionC": "Resultado del registro gana",
@@ -1208,7 +1208,7 @@
   "explanation": "Las asignaciones Obligatoria (Required) y Desinstalar (Uninstall) requieren inscripción. Disponible con o sin inscripción admite usuarios elegibles sin inscripción."
  },
  "MD102-APP-012": {
-  "question": "¿Qué infraestructura existente se extiende Tunnel para MAM para servir dispositivos móviles no inscritos?",
+  "question": "¿Qué infraestructura existente amplía Tunnel para MAM para atender a dispositivos móviles no inscritos?",
   "optionA": "Proxy de aplicación de Entra",
   "optionB": "Puerta de acceso remoto",
   "optionC": "Conector de certificados de Intune",
@@ -1240,7 +1240,7 @@
   "explanation": "Intune no reinstala automáticamente una aplicación Win32 disponible que un usuario elimina."
  },
  "MD102-APP-016": {
-  "question": "Un script de detección sale cero, escribe una versión a STDOUT y advierte sobre STDERR. ¿Qué informa Intune?",
+  "question": "Un script de detección termina con código cero, escribe una versión en STDOUT y emite una advertencia en STDERR. ¿Qué informa Intune?",
   "optionA": "Instalado",
   "optionB": "Instalado con advertencias",
   "optionC": "Pendiente de reiniciar",
@@ -1333,7 +1333,7 @@
   "optionB": "Memoria física",
   "optionC": "Arquitectura de sistema operativo",
   "optionD": "Conteo de procesadores lógicos",
-  "explanation": "El requisito de arquitectura permite al editor encontrar plataformas de procesador compatibles antes de la instalación."
+  "explanation": "El requisito de arquitectura permite al editor seleccionar las plataformas de procesador compatibles antes de la instalación."
  },
  "MD102-APP-028": {
   "question": "¿Qué componente maneja las implementaciones Win32 en un PC Windows gestionado después de que un administrador asigne un paquete?",
@@ -1365,7 +1365,7 @@
   "optionB": "Primer PIN configurado",
   "optionC": "PIN de protección de aplicaciones de Intune",
   "optionD": "PIN más reciente configurado",
-  "explanation": "El Intune PIN tiene precedencia cuando aparece junto con la aplicación de Outlook PIN."
+  "explanation": "El PIN de Intune tiene prioridad cuando aparece junto con el PIN de la aplicación Outlook."
  },
  "MD102-APP-032": {
   "question": "El personal matriculado debe elegir si instalar una aplicación a través de Company Portal. ¿Qué asignación se ajusta?",
@@ -1424,7 +1424,7 @@
   "explanation": "Endpoint analytics pondera las puntuaciones de arranque e inicio de sesión para calcular la puntuación de inicio."
  },
  "MD102-OPS-003": {
-  "question": "Un paquete de Intune Remediations detecta una falla. ¿Qué código de salida del script de detección activa la fijación?",
+  "question": "Un paquete de Intune Remediations detecta una falla. ¿Qué código de salida del script de detección activa la corrección?",
   "optionA": "0",
   "optionB": "2",
   "optionC": "1",
@@ -1516,7 +1516,7 @@
   "optionA": "Ajustes JSON",
   "optionB": "Script de detección",
   "optionC": "Exportación de inventario de dispositivos",
-  "optionD": "Paquete de rehabilitación",
+  "optionD": "Paquete de corrección",
   "explanation": "Sube el script de descubrimiento de cumplimiento personalizado antes de crear la política y agregar su archivo JSON."
  },
  "MD102-OPS-015": {
@@ -1545,8 +1545,8 @@
  },
  "MD102-OPS-018": {
   "question": "Un analista revisa la frecuencia de fallo para una aplicación de escritorio en Endpoint analytics. ¿Qué ventana de tiempo se aplica?",
-  "optionA": "Últimos 30 días móviles",
-  "optionB": "Últimos 14 días móviles",
+  "optionA": "Últimos 30 días (período móvil)",
+  "optionB": "Últimos 14 días (período móvil)",
   "optionC": "Semana anterior",
   "optionD": "Mes calendario actual",
   "explanation": "El cálculo de fiabilidad utiliza los recuentos de fallos y la duración del uso de los últimos 14 días."

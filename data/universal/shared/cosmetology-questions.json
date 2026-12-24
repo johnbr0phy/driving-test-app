@@ -631,21 +631,6 @@
  },
  {
   "type": "BARBER",
-  "state": "PA",
-  "questionId": "BARBERPA-SAFE-024",
-  "category": "paBarSafety",
-  "question": "What does an autoclave use to sterilize metal implements?",
-  "optionA": "Moist heat",
-  "optionB": "Chemical vapor",
-  "optionC": "Dry heat",
-  "optionD": "Ultraviolet light",
-  "correctAnswer": "A",
-  "correctIndex": 0,
-  "explanation": "An autoclave relies on moist heat. Steam trapped in the sealed chamber raises the temperature above the boiling point of water.",
-  "sourceQuestionId": "BARBERPA-SAFE-024"
- },
- {
-  "type": "BARBER",
   "state": "VA",
   "questionId": "BARBERVA-VAHAR-008",
   "category": "vaBarHair",
@@ -1288,6 +1273,21 @@
   "correctIndex": 3,
   "explanation": "Sensitization usually results from repeated or prolonged contact with a substance that interacts with the immune system. EPA gives latex gloves worn for weeks or months as an example.",
   "sourceQuestionId": "COSMONJ-SCI-034"
+ },
+ {
+  "type": "COSMO",
+  "state": "NJ",
+  "questionId": "COSMONJ-SKN-003",
+  "category": "njSkin",
+  "question": "Which hair length before waxing does the American Academy of Dermatology recommend?",
+  "optionA": "1 1/2 to 2 inches",
+  "optionB": "1 to 1 1/4 inches",
+  "optionC": "1/16 to 1/8 inch",
+  "optionD": "1/4 to 3/4 inch",
+  "correctAnswer": "D",
+  "correctIndex": 3,
+  "explanation": "The Academy says hair should be about one-fourth to three-fourths of an inch long before waxing. Longer hair is trimmed first.",
+  "sourceQuestionId": "COSMONJ-SKN-003"
  },
  {
   "type": "COSMO",

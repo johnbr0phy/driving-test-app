@@ -31,6 +31,21 @@
  },
  {
   "type": "BARBER",
+  "state": "IN",
+  "questionId": "BARBERIN-SAF-014",
+  "category": "inBarSafety",
+  "question": "How often, at minimum, must an employer review its bloodborne exposure control plan under the federal rule?",
+  "optionA": "Every 6 months",
+  "optionB": "Every 2 years",
+  "optionC": "Every year",
+  "optionD": "Every 5 years",
+  "correctAnswer": "C",
+  "correctIndex": 2,
+  "explanation": "The exposure control plan is reviewed and updated at least annually.",
+  "sourceQuestionId": "BARBERIN-SAF-014"
+ },
+ {
+  "type": "BARBER",
   "state": "KS",
   "questionId": "BARBERKS-SCI-003",
   "category": "ksBarScience",
@@ -257,6 +272,21 @@
  {
   "type": "COSMO",
   "state": "AL",
+  "questionId": "COSMOAL-INF-036",
+  "category": "psiSafety",
+  "question": "A salon buys an EPA registered disinfectant. As what kind of product does the EPA register it?",
+  "optionA": "A medical device",
+  "optionB": "A cosmetic cleanser",
+  "optionC": "An over-the-counter drug",
+  "optionD": "A pesticide",
+  "correctAnswer": "D",
+  "correctIndex": 3,
+  "explanation": "The EPA regulates and registers antimicrobial pesticides, such as salon disinfectants, and approves the label language.",
+  "sourceQuestionId": "COSMO-INF-036"
+ },
+ {
+  "type": "COSMO",
+  "state": "AL",
   "questionId": "COSMOAL-NAIL-004",
   "category": "psiNails",
   "question": "A client's natural nails split easily. In which direction should each nail be filed?",
@@ -436,21 +466,6 @@
  },
  {
   "type": "COSMO",
-  "state": "HI",
-  "questionId": "COSMOHI-NAL-010",
-  "category": "psiNails",
-  "question": "What does EPA add at night to a whirlpool foot spa's after-each-client cleaning?",
-  "optionA": "Draining the basin water",
-  "optionB": "Washing the basin with soap",
-  "optionC": "Clearing debris behind the screen",
-  "optionD": "Disinfecting the basin surface",
-  "correctAnswer": "C",
-  "correctIndex": 2,
-  "explanation": "Each night the filter screen, inlet jets and other removable parts come out and trapped debris is cleaned away. Draining, washing and disinfecting are done after each client.",
-  "sourceQuestionId": "COSMO-NAL-010"
- },
- {
-  "type": "COSMO",
   "state": "IN",
   "questionId": "COSMOIN-NAI-001",
   "category": "inNails",
@@ -568,6 +583,21 @@
   "correctIndex": 0,
   "explanation": "Green nail syndrome comes from Pseudomonas aeruginosa, a bacterium that produces the blue-green pigment pyocyanin.",
   "sourceQuestionId": "COSMONJ-NAL-006"
+ },
+ {
+  "type": "COSMO",
+  "state": "NJ",
+  "questionId": "COSMONJ-NAL-009",
+  "category": "njNails",
+  "question": "Where does the first stroke of nail polish go in a standard manicure?",
+  "optionA": "Across the free edge",
+  "optionB": "Along the left side",
+  "optionC": "Along the right side",
+  "optionD": "Down the center",
+  "correctAnswer": "D",
+  "correctIndex": 3,
+  "explanation": "The first stroke goes on the center of the nail from base to end. The second and third strokes cover the sides.",
+  "sourceQuestionId": "COSMONJ-NAL-009"
  },
  {
   "type": "COSMO",
@@ -868,21 +898,6 @@
   "correctIndex": 2,
   "explanation": "The required label warning says not to store the can above 120 degrees Fahrenheit. It also says not to puncture or incinerate the can and to avoid spraying in the eyes.",
   "sourceQuestionId": "ESTHMI-CHM-002"
- },
- {
-  "type": "ESTH",
-  "state": "MN",
-  "questionId": "ESTHMN-MNPFA-010",
-  "category": "mnEstpFacial",
-  "question": "One toner has a pH of 4 and another a pH of 6. How much more acidic is the first?",
-  "optionA": "20 times",
-  "optionB": "2 times",
-  "optionC": "100 times",
-  "optionD": "10 times",
-  "correctAnswer": "C",
-  "correctIndex": 2,
-  "explanation": "Each step on the pH scale is a tenfold change in hydrogen ion concentration, so two steps make a hundredfold difference.",
-  "sourceQuestionId": "ESTHMN-MNPFA-010"
  },
  {
   "type": "ESTH",
@@ -1307,21 +1322,6 @@
  {
   "type": "NAILTECH",
   "state": "AR",
-  "questionId": "NAILAR-ENH-018",
-  "category": "arNailEnhance",
-  "question": "Why are people who wear acrylic extensions prone to the nail plate lifting from its bed?",
-  "optionA": "The adhesive grips harder than the nail bed",
-  "optionB": "The added weight slows growth at the matrix",
-  "optionC": "The monomer slowly dissolves the nail bed",
-  "optionD": "The overlay dries out the nail bed",
-  "correctAnswer": "A",
-  "correctIndex": 0,
-  "explanation": "The adhesive bond is stronger than the nail plate's natural bond, so an extension can lever the plate off the bed. The overlay traps moisture; it does not dry the bed.",
-  "sourceQuestionId": "NAILAR-ENH-018"
- },
- {
-  "type": "NAILTECH",
-  "state": "AR",
   "questionId": "NAILAR-INF-011",
   "category": "arNailInfection",
   "question": "A plugged-in electric file shorts out and catches fire. What class of fire is it?",
@@ -1397,6 +1397,21 @@
  {
   "type": "NAILTECH",
   "state": "AR",
+  "questionId": "NAILAR-TOO-004",
+  "category": "arNailTools",
+  "question": "What is the coarse side of an emery board for?",
+  "optionA": "Buffing the plate",
+  "optionB": "Smoothing calluses",
+  "optionC": "Beveling the edge",
+  "optionD": "Shortening nails",
+  "correctAnswer": "D",
+  "correctIndex": 3,
+  "explanation": "The coarse side shortens nails. The fine side is for shaping and beveling.",
+  "sourceQuestionId": "NAILAR-TOO-004"
+ },
+ {
+  "type": "NAILTECH",
+  "state": "AR",
   "questionId": "NAILAR-TOO-006",
   "category": "arNailTools",
   "question": "How does the EPA nail salon guide say to handle razor-type callus shavers?",
@@ -1468,21 +1483,6 @@
   "correctIndex": 2,
   "explanation": "MedlinePlus lists Raynaud phenomenon, in which cold or strong emotion sets off blood vessel spasms that block blood flow to the fingers and toes. It adds that people with this bluish color do not normally have anemia.",
   "sourceQuestionId": "NAIL-DIS-015"
- },
- {
-  "type": "NAILTECH",
-  "state": "IN",
-  "questionId": "NAILIN-INANA-002",
-  "category": "inNailAnalysis",
-  "question": "Why does the lunula look paler than the rest of the nail bed?",
-  "optionA": "Air is trapped under the nail plate",
-  "optionB": "Thick epithelium covers the matrix",
-  "optionC": "The cuticle extends over the nail plate",
-  "optionD": "The nail plate is thinnest there",
-  "correctAnswer": "B",
-  "correctIndex": 1,
-  "explanation": "Blood vessels make the nail bed look pink. At the base, a thick layer of epithelium over the matrix forms the pale crescent.",
-  "sourceQuestionId": "NAILIN-INANA-002"
  },
  {
   "type": "NAILTECH",
@@ -2282,21 +2282,6 @@
  {
   "type": "NAILTECH",
   "state": "NJ",
-  "questionId": "NAILNJ-TOO-003",
-  "category": "njNailTools",
-  "question": "Which tool takes out lengthwise and horizontal lines and smooths the nail?",
-  "optionA": "Chamois buffer",
-  "optionB": "Cuticle knife",
-  "optionC": "3-way buffer",
-  "optionD": "Emery board",
-  "correctAnswer": "C",
-  "correctIndex": 2,
-  "explanation": "A 3-way buffer smooths the nail and removes longitudinal and horizontal lines.",
-  "sourceQuestionId": "NAIL-TOO-001"
- },
- {
-  "type": "NAILTECH",
-  "state": "NJ",
   "questionId": "NAILNJ-TOO-004",
   "category": "njNailTools",
   "question": "What material covers the pad of a traditional nail buffer with a handle?",
@@ -2383,6 +2368,21 @@
   "correctIndex": 3,
   "explanation": "The soleus is wide and flat and lies deep to the gastrocnemius, the most superficial calf muscle.",
   "sourceQuestionId": "NAILNV-NVSVC-003"
+ },
+ {
+  "type": "NAILTECH",
+  "state": "NV",
+  "questionId": "NAILNV-NVSVC-013",
+  "category": "nvNailServices",
+  "question": "Soft nails that split and peel usually have too much of what?",
+  "optionA": "Natural oil",
+  "optionB": "Calcium",
+  "optionC": "Keratin",
+  "optionD": "Moisture",
+  "correctAnswer": "D",
+  "correctIndex": 3,
+  "explanation": "Weak nails are soft, and they split and peel because they hold too much moisture. Brittle nails lack moisture.",
+  "sourceQuestionId": "NAILNV-NVSVC-013"
  },
  {
   "type": "NAILTECH",

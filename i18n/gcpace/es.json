@@ -373,7 +373,7 @@
   "optionB": "Las sustituye por VMs estándar",
   "optionC": "Las vuelve a crear cuando hay recursos disponibles",
   "optionD": "Espera a que un administrador las reinicie",
-  "explanation": "Un grupo administrado de instancias intenta volver a crear las VMs Spot cuya capacidad se recuperó a partir de su plantilla cuando hay recursos disponibles."
+  "explanation": "Un grupo administrado de instancias intenta volver a crear, a partir de su plantilla, las VMs Spot que Google ha interrumpido cuando vuelve a haber recursos disponibles."
  },
  "GCPACE-CMP-008": {
   "question": "Un grupo regional administrado de instancias de Compute Engine debe utilizar tres zonas específicas. ¿Dónde se enumeran esas zonas?",
@@ -411,7 +411,7 @@
   "question": "Una plantilla de instancia necesita un tipo de máquina más grande. ¿Qué debe hacerse?",
   "optionA": "Editar la plantilla existente",
   "optionB": "Editar el tipo de máquina de cada VM",
-  "optionC": "Cambiar el autoescaladero del grupo",
+  "optionC": "Cambiar el escalador automático del grupo",
   "optionD": "Crear una nueva plantilla",
   "explanation": "Una plantilla de instancia no puede cambiarse después de que se crea. Para cambiar la configuración se crea una nueva plantilla."
  },
@@ -749,7 +749,7 @@
   "optionB": "30 días",
   "optionC": "20 días",
   "optionD": "40 días",
-  "explanation": "Eliminar un objeto antes de que su duración mínima de almacenamiento se carga como si hubiera sido almacenado por el mínimo total, que es de 30 días para Nearline."
+  "explanation": "Si se elimina un objeto antes de cumplir la duración mínima de almacenamiento, se factura como si se hubiera almacenado durante todo ese plazo mínimo, que es de 30 días para Nearline."
  },
  "GCPACE-DAT-011": {
   "question": "Un objeto de Nearline se traslada a Coldline después de 10 días. ¿Qué método evita un cargo de eliminación anticipada?",
@@ -912,12 +912,12 @@
   "explanation": "Una regla de firewall de VPC pertenece a una única red VPC y no se aplica en redes conectadas mediante peering o VPN."
  },
  "GCPACE-NET-007": {
-  "question": "¿Qué destinos puede utilizar una sola regla de firewall de VPC?",
+  "question": "¿Qué tipos de objetivos (targets) puede usar una sola regla de firewall de VPC?",
   "optionA": "Etiquetas de red y cuentas de servicio juntas",
   "optionB": "Solo etiquetas de red",
   "optionC": "Etiquetas de red o cuentas de servicio, pero no ambas",
   "optionD": "Solo cuentas de servicio",
-  "explanation": "Una regla de firewall puede utilizar etiquetas de red o cuentas de servicio como destinos, pero no ambas."
+  "explanation": "Una regla de firewall puede identificar las instancias objetivo mediante etiquetas de red o cuentas de servicio, pero no mediante ambas."
  },
  "GCPACE-NET-008": {
   "question": "Una regla de firewall de VPC permite tráfico de entrada y no tiene origen configurado. ¿Con qué direcciones de origen coincide?",
@@ -1248,7 +1248,7 @@
   "explanation": "Los registros de auditoría de Policy Denied se generan de forma predeterminada y se cobra su almacenamiento."
  },
  "GCPACE-OPS-025": {
-  "question": "Ningún agente está instalado en un VM de Motor de Computación. ¿Qué métrica puede Compute Engine todavía mostrar para él?",
+  "question": "No hay ningún agente instalado en una VM de Compute Engine. ¿Qué métrica puede seguir mostrando Compute Engine para esa VM?",
   "optionA": "Utilización de la CPU",
   "optionB": "Utilización de la memoria",
   "optionC": "Espacio de disco utilizado",
@@ -1421,7 +1421,7 @@
   "optionB": "Carpeta y todo debajo de ella",
   "optionC": "Organización de los padres también",
   "optionD": "Sólo proyectos realizados más tarde",
-  "explanation": "Negar políticas son heredadas por los recursos que están por debajo de la organización, carpeta o proyecto a los que están apegados."
+  "explanation": "Las políticas de denegación se heredan en los recursos que están por debajo de la organización, carpeta o proyecto al que se adjuntan."
  },
  "GCPACE-IAM-019": {
   "question": "Una VM del proyecto B debe utilizar una cuenta de servicio del proyecto A. ¿Dónde se debe desactivar disableCrossProjectServiceAccountUsage?",
@@ -1528,7 +1528,7 @@
   "explanation": "Cada delegado necesita Service Account Token Creator sobre la siguiente cuenta de la cadena. B es el último delegado y necesita ese rol sobre C."
  },
  "GCPACE-IAM-032": {
-  "question": "Por defecto, ¿cuál es la vida más larga de una cuenta de servicio OAuth acceso token?",
+  "question": "De forma predeterminada, ¿cuál es la vigencia máxima de un token de acceso OAuth de una cuenta de servicio?",
   "optionA": "12 horas",
   "optionB": "24 horas",
   "optionC": "15 minutos",
@@ -1546,7 +1546,7 @@
  "GCPACE-IAM-034": {
   "question": "Sin Workload Identity Federation for GKE, ¿qué identidad comparten todos los pods de un nodo?",
   "optionA": "Cuenta de administración Kubernetes de Cluster",
-  "optionB": "Cuenta de servicio de Node",
+  "optionB": "Cuenta de servicio del nodo",
   "optionC": "Cuenta App Engine del proyecto",
   "optionD": "La cuenta propia de cada pod",
   "explanation": "Sin Workload Identity Federation for GKE, los pods de un mismo nodo comparten la cuenta de servicio de Compute Engine del nodo."

@@ -1567,8 +1567,8 @@
    ]
   },
   "SAA-D-026": {
-   "stem": "Una empresa está moviendo un array de almacenamiento NetApp utilizado por clientes de Linux (NFS) y Windows (SMB) y depende sus instantáneas y replicación. ¿Qué servicio guarda esas características?",
-   "explanation": "FSx para NetApp ONTAP funciona como un servicio gestionado con acceso NFS, SMB e iSCSI, instantáneas, réplica de SnapMirror y deduplicación de datos. EFS admite NFS solamente.",
+   "stem": "Una empresa está migrando una matriz de almacenamiento NetApp que usan clientes Linux (NFS) y Windows (SMB) y depende de sus instantáneas y replicación. ¿Qué servicio conserva estas características?",
+   "explanation": "FSx for NetApp ONTAP ejecuta ONTAP como servicio administrado con acceso NFS, SMB e iSCSI, instantáneas, replicación SnapMirror y deduplicación de datos. EFS solo admite NFS.",
    "options": [
     "AWS Storage Gateway Volume Gateway",
     "Amazon EFS Standard",
@@ -1578,7 +1578,7 @@
   },
   "SAA-D-027": {
    "stem": "Un equipo quiere ver los últimos 12 meses de costos por servicio y pronosticar los próximos tres meses en una herramienta gráfica. ¿Qué servicio es adecuado?",
-   "explanation": "Cost Explorer muestra el costo y uso histórico, filtros por servicio, cuenta o etiqueta, y previsiones futuras gastar. La Calculadora de Precios estima nuevas arquitecturas, no pasadas gastar.",
+   "explanation": "Cost Explorer muestra el historial de costos y uso, permite filtrar por servicio, cuenta o etiqueta y pronostica gastos futuros. Pricing Calculator estima los costos de arquitecturas nuevas, no gastos pasados.",
    "options": [
     "AWS Pricing Calculator",
     "Amazon CloudWatch",
@@ -1587,8 +1587,8 @@
    ]
   },
   "SAA-D-028": {
-   "stem": "Un equipo de datos ejecuta grandes trabajos Apache Spark y Hadoop y necesita control sobre los marcos y la configuración del cluster. ¿Qué servicio se ajusta?",
-   "explanation": "EMR gestiona grupos gestionados (en EC2, EKS o sin servidor) para Spark, Hadoop, Hive y Presto con control sobre marcos y afinación. Athena es SQL sin servidor, no una plataforma marco.",
+   "stem": "Un equipo de datos ejecuta trabajos grandes de Apache Spark y Hadoop y necesita controlar los frameworks y configuración del clúster. ¿Qué servicio es adecuado?",
+   "explanation": "EMR ejecuta clústeres administrados (en EC2, EKS o sin servidores) para Spark, Hadoop, Hive y Presto, con control sobre frameworks y ajustes de rendimiento. Athena es SQL sin servidor, no una plataforma de frameworks.",
    "options": [
     "Amazon EMR",
     "Amazon Athena",
@@ -1597,28 +1597,28 @@
    ]
   },
   "SAA-D-029": {
-   "stem": "Un SCP conectado a un OU permite sólo acciones Amazon S3 y Amazon EC2. Un usuario IAM en una cuenta en que OU tiene la política AdministratorAccess. ¿Qué puede hacer el usuario?",
-   "explanation": "Los permisos eficaces son la intersección del SCP y la política del IAM. El SCP no otorga nada, pero filtra el permiso del administrador hasta S3 y EC2.",
+   "stem": "Una SCP asociada a una OU solo permite acciones de Amazon S3 y Amazon EC2. Un usuario de IAM de una cuenta de esa OU tiene la política AdministratorAccess. ¿Qué puede hacer el usuario?",
+   "explanation": "Los permisos efectivos son la intersección de la SCP y la política de IAM. La SCP no concede ningún permiso, pero restringe los permisos del administrador a S3 y EC2.",
    "options": [
-    "Sólo acciones en Regiones nombradas en la Región del SCP",
-    "Sólo acciones S3 y EC2, porque el SCP limita los permisos máximos",
-    "Nada en absoluto, porque SCPs nunca concede permisos por su cuenta",
-    "Cada acción en la cuenta, porque AdministratorAccess otorga todas"
+    "Solo acciones en las regiones identificadas en la clave de condición regional de la SCP",
+    "Solo acciones de S3 y EC2 porque la SCP limita los permisos máximos",
+    "Nada en absoluto, porque las SCP nunca conceden permisos por sí solas",
+    "Todas las acciones de la cuenta porque AdministratorAccess las concede todas"
    ]
   },
   "SAA-D-030": {
-   "stem": "Un proveedor de SaaS quiere que cientos de VPCs clientes alcancen su servicio en privado, sin que VPC se interese, superando los conflictos CIDR o el tráfico que cruza Internet. ¿Qué debe construir el proveedor?",
-   "explanation": "AWS PrivateLink permite a los consumidores crear puntos de interfaz de acceso al servicio endpoint de un proveedor frente a un NLB. El tráfico permanece en la red AWS y la superposición CIDR no importa. El peering en esa escala falla en los rangos de superposición.",
+   "stem": "Un proveedor de SaaS quiere que cientos de VPC de clientes accedan a su servicio de forma privada, sin emparejamiento de VPC, conflictos por CIDR superpuestos ni tráfico por Internet. ¿Qué debe crear el proveedor?",
+   "explanation": "AWS PrivateLink permite que los consumidores creen puntos de conexión de interfaz hacia el servicio de punto de conexión de un proveedor situado detrás de un NLB. El tráfico permanece en la red de AWS y la superposición de CIDR no supone un problema. El emparejamiento a esa escala falla si se superponen rangos.",
    "options": [
-    "Una conexión de pares VPC con cada cliente VPC en todas las cuentas",
-    "Un Application Load Balancer público protegido por IP cliente permite listas",
-    "Una puerta de tránsito que cada uno de los clientes adjunta su VPC a",
-    "Servicio de endpoint detrás de un Network Load Balancer, compartido a través de PrivateLink"
+    "Una conexión de emparejamiento de VPC con cada VPC de cliente en todas las cuentas",
+    "Un Application Load Balancer público protegido por listas de IP de clientes permitidas",
+    "Un Transit Gateway al que cada cliente asocie su VPC",
+    "Un servicio de punto de conexión detrás de un Network Load Balancer, compartido mediante PrivateLink"
    ]
   },
   "SAA-D-031": {
    "stem": "Una carga de trabajo del gobierno requiere dos capas independientes de cifrado lado servidor en objetos almacenados en Amazon S3. ¿Qué opción proporciona esto?",
-   "explanation": "Encriptación lado-siervo de doble capa con teclas KMS (DSSE-KMS) aplica dos capas de cifrado a cada objeto para satisfacer requisitos tales como CNSSP 15. Las teclas de bucket reducen las llamadas KMS pero no añaden ninguna capa.",
+   "explanation": "El cifrado de doble capa del lado del servidor con claves KMS (DSSE-KMS) aplica dos capas de cifrado a cada objeto para satisfacer requisitos como CNSSP 15. Bucket Keys reduce las llamadas a KMS, pero no agrega ninguna capa.",
    "options": [
     "S3 Bucket Keys",
     "SSE-C",
@@ -1627,28 +1627,28 @@
    ]
   },
   "SAA-D-032": {
-   "stem": "Una función de Lambda que llama a una API de terceros frágil nunca debe ejecutar más de 50 copias a la vez, incluso bajo carga pesada. ¿Qué debe configurarse?",
-   "explanation": "La concurrencia reservada garantiza y cubre el número de ejecuciones simultáneas de una función. La concurrencia proporcionada mantiene ambientes cálidos para cortar el frío comienza pero no es una tapa por sí misma.",
+   "stem": "Una función de Lambda que llama a una API de terceros frágil no debe ejecutar nunca más de 50 copias simultáneas, ni siquiera bajo una carga elevada. ¿Qué debe configurarse?",
+   "explanation": "La concurrencia reservada garantiza y limita el número de ejecuciones simultáneas de una función. La concurrencia aprovisionada mantiene entornos preparados para reducir arranques en frío, pero no impone un límite por sí sola.",
    "options": [
-    "Coincidencia reservada de 50 en la función",
-    "Un ajuste de memoria de 50 MB para la función",
-    "Concurrencia prevista de 50 años en la función",
-    "Un tiempo de 50 segundos para cada invocación"
+    "Concurrencia reservada de 50 para la función",
+    "Una configuración de memoria de 50 MB para la función",
+    "Concurrencia aprovisionada de 50 para la función",
+    "Un tiempo de espera de 50 segundos por invocación"
    ]
   },
   "SAA-D-033": {
-   "stem": "Una empresa quiere un despliegue RDS for MySQL con una falla automática que es típicamente más rápida que una instancia Multi-AZ DB y con standbys que pueden servir al tráfico de lectura. ¿Qué opción cabe?",
-   "explanation": "Un grupo DB multi-AZ tiene un escritor y dos instancias de reserva legibles en tres AZs, con una falla típica más rápida. La reserva de una instancia DB multi-AZ no toma tráfico de lectura.",
+   "stem": "Una empresa quiere una implementación de RDS for MySQL con conmutación por error automática que normalmente sea más rápida que una instancia de base de datos Multi-AZ, y con instancias en espera que puedan atender tráfico de lectura. ¿Qué opción es adecuada?",
+   "explanation": "Un clúster de base de datos Multi-AZ tiene una instancia de escritura y dos instancias en espera que admiten lecturas en tres AZ, con una conmutación por error que normalmente es más rápida. La instancia en espera de una instancia de base de datos Multi-AZ no atiende tráfico de lectura.",
    "options": [
-    "Una instancia DB Single-AZ con respaldos automatizados",
-    "Un ejemplo de DB multi-AZ con una réplica de standby",
-    "Un grupo multi-AZ DB con dos standbys legibles",
-    "Una réplica de lectura cruzada en una segunda Región"
+    "Una instancia de base de datos Single-AZ con copias de seguridad automatizadas",
+    "Una instancia de base de datos Multi-AZ con una réplica en espera",
+    "Un clúster de base de datos Multi-AZ con dos instancias en espera que admiten lecturas",
+    "Una réplica de lectura entre regiones en una segunda región"
    ]
   },
   "SAA-D-034": {
-   "stem": "Una aplicación de copia de seguridad en el local escribe a una biblioteca de cintas físicas. ¿La empresa quiere dejar de manipular cintas y almacenar copias de seguridad en AWS, archivado a almacenamiento de bajo costo, sin cambiar su software de copia de seguridad?",
-   "explanation": "Tape Gateway presenta una biblioteca de cinta virtual sobre iSCSI que el software de copia de seguridad existente ya entiende, almacena cintas virtuales en S3 y los archiva a S3 Glacier Flexible Retrieval o Deep Archive. DataSync y Transfer Family mover archivos, no graba el software de copia de reserva puede escribir.",
+   "stem": "Una aplicación de copias de seguridad local escribe en una biblioteca de cintas físicas. La empresa quiere dejar de manipular cintas y almacenar copias de seguridad en AWS, archivadas en almacenamiento económico, sin cambiar su software de copias de seguridad. ¿Qué servicio es adecuado?",
+   "explanation": "Tape Gateway presenta una biblioteca virtual de cintas mediante iSCSI que el software existente ya reconoce, almacena cintas virtuales en S3 y las archiva en S3 Glacier Flexible Retrieval o Deep Archive. DataSync y Transfer Family mueven archivos, no proporcionan cintas en las que pueda escribir el software de copias de seguridad.",
    "options": [
     "Agente AWS DataSync en una tarea programada",
     "AWS Storage Gateway Tape Gateway",
@@ -1658,7 +1658,7 @@
   },
   "SAA-D-035": {
    "stem": "Los socios comerciales deben seguir enviando archivos a través de SFTP después de que la empresa mueva su almacenamiento a Amazon S3, sin cambiar su configuración de cliente. ¿Qué servicio es adecuado?",
-   "explanation": "Transfer Family proporciona SFTP, FTPS, FTP y AS2 endpoints que almacenan archivos directamente en S3 o EFS, por lo que los socios mantienen a sus clientes. DataSync es para los propios movimientos de la compañía.",
+   "explanation": "Transfer Family proporciona puntos de conexión administrados SFTP, FTPS, FTP y AS2 que almacenan archivos directamente en S3 o EFS, por lo que los socios conservan sus clientes existentes. DataSync está destinado a las transferencias masivas de la propia empresa.",
    "options": [
     "Amazon AppFlow",
     "AWS DataSync",
@@ -1667,53 +1667,53 @@
    ]
   },
   "SAA-D-036": {
-   "stem": "Una tabla DynamoDB almacena años de historia de pedidos que raramente se lee, y almacenamiento, no de rendimiento, es ahora la mayor parte de su costo. ¿Qué cambio lo reduce?",
-   "explanation": "La clase de tabla de acceso estándar-infrecuente DynamoDB reduce el precio de almacenamiento en cerca del 60 por ciento para tablas donde el almacenamiento domina, a un precio de búsqueda un tanto más alto. DAX y tablas globales añaden costo.",
+   "stem": "Una tabla de DynamoDB almacena años de historiales de pedidos que rara vez se leen, y el almacenamiento, no la capacidad de procesamiento, representa ahora la mayor parte de su costo. ¿Qué cambio lo reduce?",
+   "explanation": "La clase de tabla Standard-Infrequent Access de DynamoDB reduce el precio de almacenamiento aproximadamente un 60 % para tablas en las que predominan los costos de almacenamiento, a cambio de un precio por solicitud algo mayor. DAX y las tablas globales añaden costos.",
    "options": [
-    "Cambiar la tabla al modo de capacidad previsto",
-    "Enciende los cuadros globales en una segunda región",
-    "Utilice la clase de tabla Standard-IA",
-    "Añadir un grupo DAX delante de la tabla"
+    "Cambiar la tabla al modo de capacidad aprovisionada",
+    "Activar tablas globales en una segunda región",
+    "Usar la clase de tabla Standard-IA",
+    "Agregar un clúster DAX delante de la tabla"
    ]
   },
   "SAA-D-037": {
-   "stem": "Los usuarios suben archivos de vídeo grandes que se transcodifican más tarde. Los servidores web luchan para proxy las cargas. ¿Qué diseño toma las cargas de la web?",
-   "explanation": "Las URLs prescribidas permiten a los clientes subir directamente a S3 con permiso limitado por tiempo, por lo que el nivel web sólo emite la URL. Un evento S3 puede comenzar a transcodificar. Los mensajes SQS son demasiado pequeños para archivos de vídeo.",
+   "stem": "Los usuarios cargan archivos de video grandes que se transcodifican más tarde. Los servidores web tienen dificultades para actuar como proxy de las cargas. ¿Qué diseño retira las cargas de la capa web?",
+   "explanation": "Las URL prefirmadas permiten que los clientes carguen archivos directamente en S3 con permiso por tiempo limitado, de modo que la capa web solo emite la URL. Después, un evento de S3 puede iniciar la transcodificación. Los mensajes de SQS son demasiado pequeños para archivos de video.",
    "options": [
-    "Envíe el vídeo bytes a través de una cola SQS a los transcodificadores",
-    "Haga que los clientes suban directamente a S3 con URLs presignadas",
-    "Aumente el tamaño de volumen EBS de los servidores web para archivos temporales",
-    "Utilice sesiones pegajosas para que cada carga permanezca en un servidor"
+    "Enviar los bytes de video a través de una cola SQS a los transcodificadores",
+    "Hacer que los clientes carguen directamente en S3 mediante URL prefirmadas",
+    "Aumentar el tamaño de los volúmenes EBS de los servidores web para archivos temporales",
+    "Usar sesiones persistentes para que cada carga permanezca en un servidor"
    ]
   },
   "SAA-D-038": {
-   "stem": "Route 53 está configurado con una respuesta multivalorada enrutándose para cuatro servidores web, cada uno con un cheque de salud. ¿Qué vuelve Route 53 a los clientes?",
-   "explanation": "Respuesta multivalor La routing devuelve hasta ocho registros saludables para cada consulta, lo que da una carga simple lado del cliente que se propaga con la comprobación de salud. No es un sustituto de un balanceador de carga.",
+   "stem": "Route 53 está configurado con enrutamiento de respuesta multivalor para cuatro servidores web, cada uno con una comprobación de estado. ¿Qué devuelve Route 53 a los clientes?",
+   "explanation": "El enrutamiento de respuesta multivalor devuelve hasta ocho registros en buen estado por consulta, lo que proporciona una distribución sencilla de carga en el cliente con comprobaciones de estado. No sustituye a un balanceador de carga.",
    "options": [
-    "Sólo el registro del servidor primario",
-    "Hasta ocho registros saludables",
-    "Sólo el registro con la latencia más baja",
-    "Todos los registros, saludables o no, en orden fijo"
+    "Solo el registro del servidor primario",
+    "Hasta ocho registros en buen estado",
+    "Solo el registro con la menor latencia",
+    "Todos los registros, estén o no en buen estado, en un orden fijo"
    ]
   },
   "SAA-D-039": {
-   "stem": "Un volumen gp3 ofrece su IOPS pero la aplicación necesita más de los 125 MB/s que actualmente recibe. ¿Qué puede hacer el arquitecto?",
-   "explanation": "gp3 de rendimiento se puede aumentar independientemente del tamaño y IOPS, muy por encima de la base de 125 MB/s. sc1 es un tipo HDD frío con menor rendimiento.",
+   "stem": "Un volumen gp3 proporciona las IOPS necesarias, pero la aplicación necesita más de los 125 MB/s que recibe actualmente. ¿Qué puede hacer el arquitecto?",
+   "explanation": "El rendimiento de transferencia de gp3 puede aumentarse independientemente del tamaño y las IOPS, muy por encima de los 125 MB/s de referencia. sc1 es un tipo de HDD frío con rendimiento menor.",
    "options": [
-    "Cambiar a un volumen de HDD frío sc1 del mismo tamaño",
-    "Toma una instantánea del volumen cada hora",
-    "Suministro de mayor rendimiento en el volumen gp3",
-    "Enable encriptación en el volumen"
+    "Cambiar a un volumen HDD frío sc1 del mismo tamaño",
+    "Tomar una instantánea del volumen cada hora",
+    "Aprovisionar mayor rendimiento de transferencia en el volumen gp3",
+    "Habilitar el cifrado en el volumen"
    ]
   },
   "SAA-D-040": {
-   "stem": "Una empresa de monitoreo de terceros necesita asumir un papel en la cuenta del cliente. ¿Cómo puede el cliente prevenir el problema confuso adjunto?",
-   "explanation": "Una condición de identificación externa en la política de confianza asegura que el proveedor asume el papel sólo en nombre del cliente adecuado, que bloquea el problema confuso adjunto. Confiando \"*\" permitiría que cualquier cuenta de AWS intentara asumir el papel.",
+   "stem": "Una empresa de monitoreo externa necesita asumir un rol en la cuenta de un cliente. ¿Cómo puede el cliente evitar el problema del suplente confuso (confused deputy)?",
+   "explanation": "Una condición de ID externo en la política de confianza garantiza que el proveedor asuma el rol solo en nombre del cliente correcto, lo que evita el problema del suplente confuso. Confiar en \"*\" permitiría que cualquier cuenta de AWS intentara asumir el rol.",
    "options": [
-    "Encienda S3 Block Public Access para toda la cuenta",
-    "Compartir la contraseña de usuario raíz con el proveedor de terceros",
-    "Permitir al principal \"*\" en la política de confianza del papel",
-    "Requiere un ID externo único en la política de confianza del papel"
+    "Activar S3 Block Public Access en toda la cuenta",
+    "Compartir la contraseña del usuario raíz con el proveedor externo",
+    "Permitir la entidad principal \"*\" en la política de confianza del rol",
+    "Exigir un ID externo único en la política de confianza del rol"
    ]
   },
   "SAA-D-041": {

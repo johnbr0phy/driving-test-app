@@ -1,24 +1,24 @@
 {
  "questions": {
   "CISSP-T1-001": {
-   "stem": "Un empleador presiona a una CISSP para certificar que el sistema de control de una utilidad de agua es seguro, aunque la CISSP sabe de fallas que podrían poner en peligro al público. ¿Qué canon ISC2 debe tener precedencia?",
+   "stem": "Un empleador presiona a un profesional CISSP para que certifique que el sistema de control de una empresa de suministro de agua es seguro, aunque el profesional conoce fallos que podrían poner en peligro al público. ¿Qué canon de ISC2 debe tener prioridad?",
    "options": [
-    "Actúa honorablemente, honestamente, justamente, responsable y legalmente",
-    "Protege la sociedad, el bien común, la confianza y la infraestructura pública necesaria",
-    "Avance y protección de la profesión",
-    "Brindar un servicio diligente y competente a los directores"
+    "Actuar de manera honorable, honesta, justa, responsable y legal",
+    "Proteger a la sociedad, el bien común, la confianza y seguridad públicas necesarias y la infraestructura",
+    "Promover y proteger la profesión",
+    "Prestar un servicio diligente y competente a quienes lo contratan"
    ],
-   "explanation": "Los cánones se aplican en orden, y el primero es proteger la sociedad y la infraestructura. El deber al empleador (un principal) llega tercero, por lo que no puede justificar el ocultamiento de un riesgo para la seguridad pública."
+   "explanation": "Los cánones se aplican en orden y el primero es proteger a la sociedad y la infraestructura. El deber hacia el empleador (quien contrata el servicio) ocupa el tercer lugar, por lo que no justifica ocultar un riesgo para la seguridad pública."
   },
   "CISSP-T1-002": {
-   "stem": "Un sistema impone la regla de que un sujeto despejado para Secret no puede escribir información a un archivo Confidencial. ¿De qué modelo es esta regla?",
+   "stem": "Un sistema impone la regla de que un sujeto con autorización de nivel Secreto no puede escribir información en un archivo de nivel inferior, Confidencial. ¿De qué modelo procede esta regla?",
    "options": [
     "Biba",
     "Bell-LaPadula",
-    "Cervecería-Nash",
+    "Brewer-Nash",
     "Clark-Wilson"
    ],
-   "explanation": "Bell-LaPadula protege la confidencialidad sin leer (simple propiedad de seguridad) y no anota (bienestar). Biba protege la integridad y revierte las direcciones."
+   "explanation": "Bell-LaPadula protege la confidencialidad mediante la regla de no leer hacia niveles superiores (propiedad de seguridad simple) y no escribir hacia niveles inferiores (propiedad estrella). Biba protege la integridad e invierte las direcciones."
   },
   "CISSP-T1-003": {
    "stem": "¿En qué capa OSI los routers toman decisiones de reenvío basadas en direcciones IP?",
@@ -28,37 +28,37 @@
     "Capa de transporte",
     "Capa de red"
    ],
-   "explanation": "Los routers trabajan en la capa 3, la capa de red, utilizando direcciones lógicas. Los switches hacia adelante en direcciones MAC en la capa 2, y TCP y UDP son la capa 4."
+   "explanation": "Los routers operan en la capa 3, la capa de red, mediante direcciones lógicas. Los switches reenvían según direcciones MAC en la capa 2, y TCP y UDP operan en la capa 4."
   },
   "CISSP-T1-004": {
    "stem": "Un auditor revisa cuatro diseños de inicio de sesión propuestos. ¿Cuál realmente proporciona autenticación multifactorial?",
    "options": [
-    "Una PIN y una contraseña",
+    "Un PIN y una frase de contraseña",
     "Una contraseña y un código de un token de hardware",
-    "Una huella dactilar y un escaneo de palma",
+    "Una huella dactilar y un escaneo de la palma",
     "Una contraseña y la respuesta a una pregunta de seguridad"
    ],
-   "explanation": "MFA necesita factores de diferentes tipos: algo que usted sabe, tiene o son. Una contraseña y una respuesta de seguridad son tanto el conocimiento, y dos biometrías son ambos la inherencia."
+   "explanation": "La MFA requiere factores de distintos tipos: algo que sabes, algo que tienes o algo que eres. Una contraseña y una respuesta de seguridad son factores de conocimiento; dos características biométricas son factores de inherencia."
   },
   "CISSP-T1-005": {
-   "stem": "El personal de seguridad confirma que un atacante está copiando activamente datos de un servidor de archivos. ¿Qué deben hacer?",
+   "stem": "El personal de seguridad confirma que un atacante está copiando activamente datos de un servidor de archivos. ¿Qué deben hacer PRIMERO?",
    "options": [
-    "Escribir el informe sobre las lecciones aprendidas",
-    "Notificar a la prensa antes de que se filtre la historia",
-    "Limpiar y reconstruir el servidor de una imagen buena conocida para eliminar el atacante",
+    "Escribir el informe de lecciones aprendidas",
+    "Notificar a la prensa antes de que se filtre la noticia",
+    "Borrar y reconstruir el servidor a partir de una imagen válida conocida para eliminar al atacante",
     "Contener el incidente aislando el servidor afectado"
    ],
-   "explanation": "Después de la detección y la respuesta inicial, la mitigación (contención) limita el daño. La reconstrucción destruye evidencia y viene después de la contención y el análisis; las lecciones aprendidas son las últimas."
+   "explanation": "Después de la detección y la respuesta inicial, la mitigación (contención) limita el daño. Reconstruir destruye pruebas y se realiza después de la contención y el análisis; las lecciones aprendidas vienen al final."
   },
   "CISSP-T1-006": {
-   "stem": "Un gerente de seguridad está planeando una prueba de penetración de los sistemas públicos de la empresa. ¿Qué debe obtenerse PRIMERA?",
+   "stem": "Un responsable de seguridad planifica una prueba de penetración de los sistemas públicos de la empresa. ¿Qué debe obtener PRIMERO?",
    "options": [
-    "Una lista de vulnerabilidades conocidas de la última exploración",
-    "Aprobación por correo electrónico de cada administrador de los sistemas que serán probados en el alcance",
-    "Autorización escrita de los altos directivos que definen el alcance y las reglas de compromiso",
-    "Código de explotación de los sistemas en alcance"
+    "Una lista de vulnerabilidades conocidas del último análisis",
+    "Aprobación por correo de cada administrador de los sistemas comprendidos en el alcance de las pruebas",
+    "Autorización escrita de la alta dirección que defina el alcance y las reglas de participación",
+    "Código de explotación de los sistemas comprendidos en el alcance"
    ],
-   "explanation": "Sin autorización escrita de alguien con autoridad, las pruebas pueden ser ilegales. El alcance y las reglas de compromiso también protegen los sistemas de producción y establecen lo que los testadores pueden hacer."
+   "explanation": "Sin autorización escrita de quien tenga la autoridad correspondiente, las pruebas podrían ser ilegales. El alcance y las reglas de participación también protegen los sistemas de producción y establecen qué pueden hacer los evaluadores."
   },
   "CISSP-T1-007": {
    "stem": "¿Quién es el responsable de decidir la clasificación de una base de datos de clientes?",
@@ -71,34 +71,34 @@
    "explanation": "El propietario de los datos, generalmente un gerente de negocios superior, es responsable de los datos y establece su clasificación. Los custodios, como DBAs, implementan la protección que el propietario requiere."
   },
   "CISSP-T1-008": {
-   "stem": "¿En qué momento es rentable MOST abordar la seguridad en una nueva aplicación?",
+   "stem": "¿En qué momento resulta MÁS rentable abordar la seguridad de una aplicación nueva?",
    "options": [
-    "Durante la primera prueba de penetración de la aplicación final",
-    "Justo después de la aplicación va en vivo",
-    "Durante las pruebas de aceptación del usuario",
+    "Durante la primera prueba de penetración de la aplicación terminada",
+    "Justo después de que la aplicación entre en producción",
+    "Durante las pruebas de aceptación de usuarios",
     "Cuando se definen los requisitos"
    ],
-   "explanation": "Las normas fijadas en requisitos y diseño cuestan mucho menos que las encontradas en pruebas o producción. Los requisitos de seguridad deben establecerse junto con los funcionales."
+   "explanation": "Corregir fallos durante los requisitos y el diseño cuesta mucho menos que corregirlos cuando se detectan en pruebas o en producción. Los requisitos de seguridad deben establecerse junto con los funcionales."
   },
   "CISSP-T1-009": {
-   "stem": "Después de una brecha, los reguladores piden a una empresa que demuestre que había estado comprobando si su política de parche se seguía realmente. ¿Qué están pidiendo a la empresa que demuestre?",
+   "stem": "Tras una brecha de seguridad, los organismos reguladores piden a una empresa que demuestre que comprobaba si se seguía realmente su política de aplicación de parches. ¿Qué le piden demostrar?",
    "options": [
     "Debido cuidado",
     "Separación de funciones",
     "Transferencia de riesgos",
     "Debida diligencia"
    ],
-   "explanation": "La debida atención es hacer lo que una organización razonable haría, como tener una política de parche. La debida diligencia es la investigación y verificación en curso de que esas medidas están en vigor y funcionan."
+   "explanation": "El debido cuidado consiste en hacer lo que haría una organización razonable, como establecer una política de parches. La debida diligencia consiste en investigar y verificar continuamente que esas medidas estén implantadas y funcionen."
   },
   "CISSP-T1-010": {
-   "stem": "Un sistema de fabricación debe dejar de datos de sensores no verificados de corromper los registros de producción confiables. ¿Cuáles reglas de modelo mejor abordan esto?",
+   "stem": "Un sistema de fabricación debe impedir que datos de sensores no verificados corrompan registros de producción de confianza. ¿Qué reglas de modelo abordan MEJOR esto?",
    "options": [
-    "Brewer-Nash, que bloquea el acceso después de un conflicto de intereses",
-    "Bell-LaPadula, que prohíbe la lectura hasta un nivel superior",
-    "Biba, que prohíbe escribir hasta un nivel de integridad superior",
-    "Take-Grant, que rastrea cómo se mueven los derechos entre sujetos"
+    "Brewer-Nash, que bloquea el acceso tras un conflicto de intereses",
+    "Bell-LaPadula, que prohíbe leer hacia un nivel superior",
+    "Biba, que prohíbe escribir hacia un nivel superior de integridad",
+    "Take-Grant, que rastrea cómo se transfieren los derechos entre sujetos"
    ],
-   "explanation": "Biba es un modelo de integridad: ningún escrito impide que las fuentes de baja integridad contaminan datos de alta integridad, y ninguna lectura impide que los sujetos de confianza dependan de datos de baja integridad."
+   "explanation": "Biba es un modelo de integridad: no escribir hacia niveles superiores impide que fuentes de integridad baja contaminen datos de integridad alta, y no leer hacia niveles inferiores evita que sujetos de confianza dependan de datos de baja integridad."
   },
   "CISSP-T1-011": {
    "stem": "Una empresa enlaza dos oficinas en Internet con IPsec y quiere los encabezados IP originales ocultos así como la carga útil. ¿Qué configuración se ajusta?",
@@ -108,20 +108,20 @@
     "AH en modo de transporte",
     "AH en modo de túnel"
    ],
-   "explanation": "ESP proporciona confidencialidad. El modo túnel encapsula todo el paquete original, encabezados incluidos, dentro de un nuevo paquete, que se adapta a las VPNs de puerta a puerta. AH autentica pero no encripta."
+   "explanation": "ESP proporciona confidencialidad. El modo túnel encapsula todo el paquete original, incluidas las cabeceras, dentro de un paquete nuevo, lo que resulta adecuado para VPN entre puertas de enlace. AH autentica, pero no cifra."
   },
   "CISSP-T1-012": {
-   "stem": "Un centro de datos utiliza un lector de huellas dactilares. La administración está más preocupada por que se acepte a personas no autorizadas. ¿Qué tipo debe minimizarse?",
+   "stem": "Un centro de datos utiliza un lector de huellas dactilares. La dirección está especialmente preocupada por que se acepte a personas no autorizadas. ¿Qué tasa se debe minimizar?",
    "options": [
-    "Tasa de error cruzada",
-    "Tasa de rechazo falsa (error tipo I)",
-    "Tasa de inscripciones",
-    "Tasa de aceptación falsa (error tipo II)"
+    "Tasa de error cruzado",
+    "Tasa de falsos rechazos (error de tipo I)",
+    "Tasa de fallos de registro",
+    "Tasa de falsas aceptaciones (error de tipo II)"
    ],
-   "explanation": "La aceptación falsa permite a un impostor en, que es el peligroso error para un área de alta seguridad. La afinación para un FAR inferior generalmente eleva el FRR, que inconveniences usuarios legítimos."
+   "explanation": "Una falsa aceptación permite entrar a un impostor, el error peligroso en una zona de alta seguridad. Ajustar el sistema para reducir la FAR suele aumentar la FRR, lo que incomoda a los usuarios legítimos."
   },
   "CISSP-T1-013": {
-   "stem": "Coloque estos pasos de gestión de incidentes en el orden en que el esquema de la CISSP los enumera.",
+   "stem": "Ordena estos pasos de gestión de incidentes tal como se enumeran en el temario de CISSP.",
    "options": [
     "Mitigación",
     "Respuesta",
@@ -130,25 +130,25 @@
     "Lecciones aprendidas",
     "Detección"
    ],
-   "explanation": "El esquema enumera la detección, respuesta, mitigación, presentación de informes, recuperación, rehabilitación y lecciones aprendidas. La presentación de informes se ejecuta junto con los demás y se deja aquí."
+   "explanation": "El temario enumera detección, respuesta, mitigación, informes, recuperación, remediación y lecciones aprendidas. La presentación de informes se realiza en paralelo con los demás pasos y se omite aquí."
   },
   "CISSP-T1-014": {
-   "stem": "Para obtener la mayor cobertura de un compromiso de dos semanas, una empresa informa a sus testers sobre la arquitectura completa y entrega los documentos de diseño de la aplicación. ¿Cuál perspectiva de prueba ha elegido?",
+   "stem": "Para maximizar la cobertura de un encargo de dos semanas, una empresa informa a los evaluadores de toda la arquitectura y les entrega los documentos de diseño de la aplicación. ¿Qué perspectiva de pruebas ha elegido?",
    "options": [
-    "Caja gris (ambiente conocido en parte)",
-    "Prueba de ciego sin aviso al personal",
-    "Caja negra (ambiente desconocido)",
-    "Caja blanca (ambiente conocido)"
+    "Caja gris (entorno parcialmente conocido)",
+    "Prueba ciega sin aviso al personal",
+    "Caja negra (entorno desconocido)",
+    "Caja blanca (entorno conocido)"
    ],
-   "explanation": "El conocimiento completo lo convierte en una caja blanca o una prueba de ambiente conocido, que es eficiente y minucioso. Los testadores de caja negra comienzan sin nada, como un atacante externo."
+   "explanation": "El conocimiento completo permite realizar una prueba de caja blanca o de entorno conocido, eficiente y exhaustiva. Los evaluadores de caja negra comienzan sin información, como un atacante externo."
   },
   "CISSP-T1-015": {
-   "stem": "Una empresa nunca ha clasificado su información. ¿Qué debe hacer el gerente de seguridad PRIMER?",
+   "stem": "Una empresa nunca ha clasificado su información. ¿Qué debe hacer PRIMERO el responsable de seguridad?",
    "options": [
-    "Encriptar todos los servidores de archivos y bases de datos inmediatamente",
-    "Comprar una herramienta de prevención de la pérdida de datos para escanear acciones de archivos",
-    "Etiquetar todos los documentos y archivos comparten como Confidencial hasta que cada uno haya sido revisado",
-    "Elaborar un inventario de los bienes de información e identificar a sus propietarios"
+    "Cifrar de inmediato todos los servidores de archivos y bases de datos",
+    "Comprar una herramienta de prevención de pérdida de datos para analizar los recursos compartidos de archivos",
+    "Etiquetar todos los documentos y recursos compartidos de archivos como Confidencial hasta revisar cada uno",
+    "Elaborar un inventario de activos de información e identificar a sus propietarios"
    ],
    "explanation": "La clasificación depende de saber qué activos existen y quién los posee. Las herramientas y los controles son elegidos una vez que se conozcan los activos y su clasificación."
   },

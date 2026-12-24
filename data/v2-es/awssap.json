@@ -405,98 +405,98 @@
    ]
   },
   "SAP-T1-041": {
-   "stem": "Los servidores locales ya tienen certificados de la empresa CA y necesitan acceso AWS sin claves a largo plazo. ¿Qué se ajusta?",
-   "explanation": "IAM Roles Anywhere registra su CA como un anclaje de confianza, y cargas de trabajo fuera de AWS presente certificados X.509 de él para obtener credenciales temporales para un papel IAM. Las claves de acceso de almacenamiento o almacenamiento todavía deja credenciales a largo plazo en los servidores.",
+   "stem": "Los servidores locales ya tienen certificados de la CA de la empresa y necesitan acceder a AWS sin claves de larga duración. ¿Qué opción es adecuada?",
+   "explanation": "IAM Roles Anywhere registra la CA como anclaje de confianza, y las cargas de trabajo externas a AWS presentan certificados X.509 de esa CA para obtener credenciales temporales de un rol de IAM. Rotar o almacenar claves de acceso sigue dejando credenciales de larga duración en los servidores.",
    "options": [
-    "Grupo de identidad de Cognito para servidores",
-    "IAM Roles Anywhere fideicomiso ancla",
-    "Parameter Store llave de acceso",
-    "Llaves de acceso de usuario IAM rotadas mensualmente"
+    "Grupo de identidades de Cognito para servidores",
+    "Anclaje de confianza de IAM Roles Anywhere",
+    "Parameter Store para guardar claves de acceso",
+    "Claves de acceso de usuarios de IAM rotadas cada mes"
    ]
   },
   "SAP-T1-042": {
    "stem": "Los visitantes reales reportan páginas lentas en algunas redes. El equipo necesita tiempos de carga por sesión y errores relacionados con trazas de backend. ¿Qué cabe?",
-   "explanation": "CloudWatch RUM recoge tiempos de carga de página y errores de cliente de sesiones de usuario reales, y con el rastreo X-Ray y el cliente web agregando el encabezado de traza, sus solicitudes se conectan a trazas de backend. Canarios con robots de tracing medidos de scripts, Application Signals informa métricas y trazas de servicio, y Internet Monitor informa de la salud de red por ubicación y ISP, no sesiones del navegador.",
+   "explanation": "CloudWatch RUM recopila tiempos de carga de páginas y errores de clientes de sesiones reales; con el rastreo de X-Ray activado y el cliente web añadiendo el encabezado de rastreo, sus solicitudes se conectan a las trazas del backend. Los canarios con rastreo miden robots programados, Application Signals informa métricas y trazas del lado del servicio, e Internet Monitor informa sobre el estado de la red por ubicación y proveedor de internet, no sobre sesiones de navegador.",
    "options": [
-    "Canarios sintéticos con localización X-Ray",
-    "CloudWatch RUM con cabeceras de traza X-Ray",
-    "Monitor de Internet con rastreo X-Ray en",
-    "Application Signals con trazas X-Ray"
+    "Canarios de Synthetics con rastreo de X-Ray",
+    "CloudWatch RUM con encabezados de rastreo de X-Ray",
+    "Internet Monitor con rastreo de X-Ray activado",
+    "Application Signals con trazas de X-Ray"
    ]
   },
   "SAP-T1-043": {
-   "stem": "Una puerta de entrada privada virtual aprende un prefijo en el local tanto de Direct Connect BGP como de BGP VPN. ¿Qué camino gana?",
-   "explanation": "Para prefijos idénticos en una puerta de entrada privada virtual, las rutas BGP de Direct Connect son preferidas sobre rutas estáticas de VPN, que superan las rutas BGP VPN. ECMP en túneles VPN necesita una puerta de entrada de tránsito, y la longitud de la ruta AS se compara sólo entre las rutas VPN.",
+   "stem": "Una puerta de enlace privada virtual aprende el mismo prefijo local tanto mediante BGP de Direct Connect como mediante una VPN con BGP. ¿Qué ruta prevalece?",
+   "explanation": "Para prefijos idénticos en una puerta de enlace privada virtual, las rutas BGP de Direct Connect tienen prioridad sobre las rutas estáticas de VPN, que a su vez prevalecen sobre las rutas BGP de VPN. ECMP entre túneles de VPN requiere una Transit Gateway, y la longitud de la ruta AS solo se compara entre rutas de VPN.",
    "options": [
-    "Ambos, usando multipataje de costo igual",
-    "Cualquiera tiene el camino más corto AS",
-    "Direct Connect, siempre y cuando esté saludable",
-    "El VPN, con Direct Connect como respaldo"
+    "Ambas, mediante rutas múltiples de costo igual (ECMP)",
+    "La que tenga la ruta AS más corta",
+    "Direct Connect, siempre que esté operativo",
+    "La VPN, con Direct Connect de respaldo"
    ]
   },
   "SAP-T1-044": {
-   "stem": "Una cuenta central de datos debe compartir cientos de tablas de Glue con otras cuentas, otorgando acceso por columna. ¿Qué escalas mejor?",
-   "explanation": "Formación de Lagos LF-Tags se adhieren a bases de datos, tablas y columnas, por lo que algunas subvenciones de etiquetas reemplazan miles de políticas por fuente, y Lake Formation puede compartir cuentas y hacer cumplir filtros de columna, fila y celda. Las políticas de bucket S3 funcionan en objetos y prefijos, por lo que no pueden ocultar columnas individuales.",
+   "stem": "Una cuenta central de datos debe compartir cientos de tablas de Glue con otras cuentas, concediendo acceso por columnas. ¿Qué opción escala mejor?",
+   "explanation": "Las LF-Tags de Lake Formation se asocian a bases de datos, tablas y columnas, de modo que unas pocas concesiones por etiquetas sustituyen miles de políticas por recurso. Lake Formation puede compartir datos entre cuentas y aplicar filtros por columnas, filas y celdas. Las políticas de bucket de S3 funcionan sobre objetos y prefijos, por lo que no pueden ocultar columnas individuales.",
    "options": [
-    "S3 políticas de bucket por prefijo",
-    "Política de recursos de los grupos por cuadro",
-    "Becas de formación de lago LF-Tag",
-    "Funciones de IAM para cada propietario de la tabla"
+    "Políticas de bucket de S3 por prefijo",
+    "Política de recursos de Glue por tabla",
+    "Concesiones de LF-Tags de Lake Formation",
+    "Roles de IAM para cada propietario de tabla"
    ]
   },
   "SAP-T1-045": {
-   "stem": "El optimizador de la computación sugiere la reducción, pero los servidores alcanzan su punto máximo al final del trimestre. ¿Cómo puede ver esos picos?",
-   "explanation": "Por defecto Compute Optimizer mira hacia atrás 14 días; la función de métricas de infraestructura mejorada pagada extiende el lookback a 93 días, que captura los picos trimestrales. Opting en más cuentas no cambia la ventana.",
+   "stem": "Compute Optimizer sugiere reducir el tamaño, pero los servidores solo alcanzan picos al final del trimestre. ¿Cómo puede ver esos picos?",
+   "explanation": "De forma predeterminada, Compute Optimizer analiza los últimos 14 días; la función de pago de métricas de infraestructura mejoradas amplía ese período a 93 días, lo que capta los picos trimestrales. Activarlo en más cuentas no cambia el período.",
    "options": [
-    "Opto en cada cuenta miembro",
-    "Cost Explorer recomendaciones de la RRI",
-    "Mejora de las métricas de infraestructura",
-    "Trusted Advisor Idle instance check"
+    "Activarlo en cada cuenta miembro",
+    "Recomendaciones de instancias reservadas de Cost Explorer",
+    "Métricas de infraestructura mejoradas",
+    "Comprobación de instancias inactivas de Trusted Advisor"
    ]
   },
   "SAP-T1-046": {
-   "stem": "Los operadores quieren una falla regional DNS que sólo depende acciones de plano de datos altamente disponibles. ¿Qué opción cabe?",
-   "explanation": "Los controles de enrutamiento ARC actúan como interruptores de encendido/apagado detrás de los controles de salud Route 53 y utilizan una API de plano de datos altamente disponible. Cambiar pesos récord o diales de tráfico funciona pero es una operación de control de avión, que AWS dice que es menos resistente durante la falla.",
+   "stem": "Los operadores quieren una conmutación por error de DNS entre regiones que dependa únicamente de acciones del plano de datos de alta disponibilidad. ¿Qué opción es adecuada?",
+   "explanation": "Los controles de enrutamiento de ARC actúan como interruptores de encendido y apagado detrás de las comprobaciones de estado de Route 53 y utilizan una API del plano de datos de alta disponibilidad. Cambiar los pesos de registros o los controles de tráfico funciona, pero es una operación del plano de control, que AWS considera menos resiliente durante la conmutación por error.",
    "options": [
-    "Global Accelerator traffic dials",
-    "Actualización de la pila de CloudFormation",
-    "Interruptores de control de enrutamiento ARC",
-    "Cambiar pesos récord Route 53"
+    "Controles de tráfico de Global Accelerator",
+    "Actualización de una pila de CloudFormation",
+    "Interruptores de control de enrutamiento de ARC",
+    "Cambiar los pesos de los registros de Route 53"
    ]
   },
   "SAP-T1-047": {
    "stem": "Dos cuentas tienen buckets S3 en eu-west-1. Nuevos objetos en el primero deben aparecer automáticamente en el segundo. ¿Qué configuración de replicación S3 se ajusta?",
    "explanation": "Ambos buckets están en una Región, por lo que SRR se aplica incluso a través de cuentas. La replicación en vivo cubre nuevos objetos. La replicación del lote es para una operación a pedido.",
    "options": [
-    "Reproducción en vivo con SRR",
-    "Replicación en tiempo real con CRR",
-    "Replicación de lotes bajo demanda con SRR",
+    "Replicación en directo con SRR",
+    "Replicación en directo con CRR",
+    "Replicación por lotes bajo demanda con SRR",
     "Replicación por lotes bajo demanda con CRR"
    ]
   },
   "SAP-T1-048": {
-   "stem": "¿Qué patrón de alarma recomienda CloudWatch para el índice de quemaduras SLO para reducir las falsas alertas?",
-   "explanation": "CloudWatch sugiere emparejar una ventana de mira hacia atrás de largo índice de quemadura con una alrededor de un duodécimo como largo en una alarma compuesta. La ventana corta confirma que la quemadura sigue ocurriendo, por lo que los picos breves no página.",
+   "stem": "¿Qué patrón de alarmas recomienda CloudWatch para la tasa de consumo del presupuesto de error de un SLO a fin de reducir las falsas alertas?",
+   "explanation": "CloudWatch sugiere combinar en una alarma compuesta un período largo de observación de la tasa de consumo con otro de aproximadamente una doceava parte de su duración. El período corto confirma que el consumo continúa, así que los picos breves no generan avisos de guardia.",
    "options": [
-    "Una alarma en una ventana de 1 minuto",
-    "Compuesto de ventanas largas y cortas",
-    "Banda de anomalías en el conteo de errores",
-    "umbral estatico en la latencia cruda"
+    "Una alarma con un período de 1 minuto",
+    "Alarma compuesta con períodos largo y corto",
+    "Banda de anomalías sobre el recuento de errores",
+    "Umbral estático sobre la latencia sin procesar"
    ]
   },
   "SAP-T1-049": {
-   "stem": "Los perfiles deben extraer imágenes de Docker Hub a través de un registro privado de ECR. ECR debe actualizar las etiquetas previamente traídas mientras los clientes continúan tirando de ellas. ¿Qué configuración suministra este comportamiento?",
-   "explanation": "Un tirador a través de caché comprueba la etiqueta de arriba en tiras posteriores al menos una vez por 24 horas e intenta actualizar la imagen local. Una plantilla de repositorio establece la configuración inicial del repositorio.",
+   "stem": "Las compilaciones deben descargar imágenes de Docker Hub mediante un registro privado de ECR. ECR debe actualizar las etiquetas recuperadas previamente a medida que los clientes sigan descargándolas. ¿Qué configuración proporciona este comportamiento?",
+   "explanation": "Una caché de extracción verifica la etiqueta del origen en descargas posteriores al menos una vez cada 24 horas e intenta actualizar la imagen local. Una plantilla de repositorio establece la configuración inicial del repositorio.",
    "options": [
     "Regla de replicación para el registro de destino",
-    "Retire la regla de caché para el registro de aguas arriba",
-    "Plantilla de creación de repositorio para el prefijo de corriente",
-    "Política de ciclo de vida para etiquetas previamente tiradas"
+    "Regla de caché de extracción (pull through cache) para el registro de origen",
+    "Plantilla de creación de repositorios para el prefijo de origen",
+    "Política de ciclo de vida para etiquetas descargadas previamente"
    ]
   },
   "SAP-T1-050": {
    "stem": "Una clave de KMS simétrica gestionada por el cliente es compatible con la rotación automática. La política requiere el intervalo automático más corto con la identidad clave preservada. ¿Qué período debe especificar el equipo?",
-   "explanation": "El mínimo RotationPeriodInDays es de 90. El predeterminado es de 365 días. Rotating el material no reemplaza la tecla KMS.",
+   "explanation": "RotationPeriodInDays tiene un mínimo de 90 días. El valor predeterminado es de 365 días. Rotar el material de clave no sustituye la clave de KMS.",
    "options": [
     "365 días",
     "180 días",
@@ -505,78 +505,78 @@
    ]
   },
   "SAP-T1-051": {
-   "stem": "El servidor de video de una empresa de medios está sobrecargado por las faltas de caché de los puntos de CloudFront en todo el mundo. ¿Qué corta su carga?",
-   "explanation": "Origin Shield añade una capa central de caché frente al origen, por lo que las faltas de muchos puntos de borde se desploman en menos solicitudes de origen; se adapta a los espectadores que se extienden por regiones y orígenes en locales. TTLs más cortos envían más solicitudes al origen, no menos.",
+   "stem": "El servidor de video local de una empresa de medios está sobrecargado por los fallos de caché en ubicaciones de borde de CloudFront de todo el mundo. ¿Qué reduce su carga?",
+   "explanation": "Origin Shield añade una capa central de caché delante del origen, de modo que los fallos de caché de muchas ubicaciones de borde se concentran en menos solicitudes al origen; es adecuado para espectadores repartidos entre regiones y orígenes locales. Los TTL más cortos envían más solicitudes al origen, no menos.",
    "options": [
     "S3 Transfer Acceleration",
-    "Más corto CloudFront cache TTLs",
+    "TTL de caché de CloudFront más cortos",
     "CloudFront Origin Shield",
-    "AWS Global Accelerator endpoint"
+    "Punto de conexión de AWS Global Accelerator"
    ]
   },
   "SAP-T1-052": {
-   "stem": "Cientos de cuentas necesitan un plan de respaldo, retención más larga en una OU y una vista central del trabajo. ¿Qué encaja?",
-   "explanation": "Las políticas AWS Backup en las Organizaciones crean planes de respaldo en cada cuenta, y una política adjunta a un OU puede anular el ciclo de vida. La vigilancia de cuentas cruzadas muestra trabajos de copia de seguridad, copia y restauración para todas las cuentas de un lugar.",
+   "stem": "Cientos de cuentas necesitan un plan de copia de seguridad, una retención más larga en una OU y una vista central de los trabajos. ¿Qué opción es adecuada?",
+   "explanation": "Las políticas de AWS Backup en Organizations crean planes de copia de seguridad en cada cuenta y una política adjunta a una OU puede modificar el ciclo de vida. La supervisión entre cuentas muestra los trabajos de copia de seguridad, copia y restauración de todas las cuentas en un único lugar.",
    "options": [
-    "Planes de contabilidad y una regla de Config",
-    "Data Lifecycle Manager políticas por cuenta",
-    "SCPs que requieren etiquetas de respaldo",
-    "AWS Backup policies in Organizations"
+    "Planes por cuenta y una regla de Config",
+    "Políticas de Data Lifecycle Manager por cuenta",
+    "SCP que requieren etiquetas de copia de seguridad",
+    "Políticas de AWS Backup en Organizations"
    ]
   },
   "SAP-T1-053": {
    "stem": "El tráfico sigue un patrón diario y las nuevas instancias tardan 10 minutos en empezar. ¿Qué tipo de escalado añade capacidad antes del pico?",
-   "explanation": "El escalado predictivo aprende patrones diarios y semanales de la historia y lanza la capacidad por delante de la carga de pronóstico, que se adapta a las aplicaciones con la puesta en marcha larga. Seguimiento de objetivos, paso y simple escalada todos reaccionan después de los movimientos métricos.",
+   "explanation": "El escalado predictivo aprende patrones diarios y semanales del historial e inicia capacidad antes de la carga pronosticada, adecuado para aplicaciones con tiempos de arranque largos. El seguimiento de destino y los escalados por pasos y simple reaccionan después de que varía la métrica.",
    "options": [
-    "Sencillo escalado en alarma",
-    "Escalada predictiva",
-    "Seguimiento de objetivos en la CPU",
-    "Escalada paso en CPU"
+    "Escalado simple mediante alarma",
+    "Escalado predictivo",
+    "Seguimiento de destino de CPU",
+    "Escalado por pasos de CPU"
    ]
   },
   "SAP-T1-054": {
    "stem": "Los registros de auditoría en S3 deben estar protegidos de la eliminación durante siete años, pero dos oficiales de cumplimiento nombrados deben ser capaces de borrar un registro temprano si un tribunal lo ordena. ¿Qué cabe?",
-   "explanation": "El modo de gobernanza impide que la mayoría de los usuarios eliminen una versión de objeto bloqueado o cambien su retención, mientras que los usuarios otorgan s3:BypassGovernanceRetention puede hacerlo cuando sea necesario. En modo de cumplimiento ningún usuario, incluido el usuario root, puede eliminar la versión antes de que termine su retención, por lo que no se pudo cumplir una orden judicial.",
+   "explanation": "El modo de gobernanza impide que la mayoría de usuarios eliminen una versión de objeto bloqueada o cambien su retención, mientras que quienes tienen el permiso s3:BypassGovernanceRetention pueden hacerlo cuando sea necesario. En modo de cumplimiento ningún usuario, incluido el usuario raíz, puede eliminar la versión antes de que termine su retención, por lo que no se podría cumplir una orden judicial.",
    "options": [
-    "Modo de cumplimiento de la cerradura de objetos",
-    "Modo de gobernanza de Objeción bloqueada",
-    "glaciar política de bloqueo",
-    "MFA Eliminar en el bucket de registro"
+    "Modo de cumplimiento de Object Lock",
+    "Modo de gobernanza de Object Lock",
+    "Política Glacier Vault Lock",
+    "MFA Delete en el bucket de registros"
    ]
   },
   "SAP-T1-055": {
-   "stem": "VPCs en 30 cuentas consulta DNS en locales, nunca el revés. Cada VPC necesita todas las zonas privadas y reglas de reenvío en una asociación. ¿Qué DNS configuración cuesta menos?",
-   "explanation": "Un perfil Route 53 tiene zonas privadas alojadas y reglas Resolver, se puede compartir en cuentas con AWS RAM, y las aplica todas cuando se asocia con un VPC. Un punto final de salida de las consultas al centro de datos. Un punto de final de entrada requiere consultas provenientes del centro de datos, que nadie necesita aquí, por lo que sólo añade costo. Las reglas compartidas por sí solas dejan cada zona privada alojada para estar asociada con cada VPC por separado.",
+   "stem": "Las VPC de 30 cuentas consultan DNS locales, nunca a la inversa. Cada VPC necesita todas las zonas privadas y reglas de reenvío en una sola asociación. ¿Qué configuración DNS cuesta menos?",
+   "explanation": "Un perfil de Route 53 contiene zonas hospedadas privadas y reglas de Resolver, puede compartirse entre cuentas mediante AWS RAM y las aplica todas al asociarse con una VPC. Un punto de conexión de salida reenvía consultas al centro de datos. Uno de entrada recibe consultas procedentes del centro de datos, algo innecesario aquí que solo añade costo. Compartir solo reglas obliga a asociar cada zona hospedada privada con cada VPC por separado.",
    "options": [
-    "Perfil Route 53 compartido, sólo saliente",
-    "Reglas de Resolver de RAM, de entrada y salida",
-    "Perfil Route 53 compartido, encuadernado y ensalzado",
-    "reglas de Resolver de RAM, outbound only"
+    "Perfil de Route 53 compartido, solo salida",
+    "Reglas de Resolver compartidas mediante RAM, entrada y salida",
+    "Perfil de Route 53 compartido, entrada y salida",
+    "Reglas de Resolver compartidas mediante RAM, solo salida"
    ]
   },
   "SAP-T1-056": {
-   "stem": "Una aplicación Aurora MySQL necesita recuperación de la región cruzada con un lag de replicación generalmente bajo un segundo y lee local en el extranjero. ¿Qué cabe?",
-   "explanation": "Aurora Global Database replica desde la Región primaria a regiones secundarias de sólo lectura con latencia típicamente inferior a un segundo, y soporta la transferencia y la falta de acceso a un secundario. Las réplicas de Aurora en una región no sobreviven a un outage regional, y copia instantáneas pierden horas de datos.",
+   "stem": "Una aplicación Aurora MySQL necesita recuperación entre regiones con un retraso de replicación generalmente inferior a un segundo y lecturas locales en otras regiones. ¿Qué opción es adecuada?",
+   "explanation": "Aurora Global Database replica desde la región primaria a regiones secundarias de solo lectura con latencia generalmente inferior a un segundo y admite el cambio controlado y la conmutación por error a una secundaria. Las réplicas de Aurora en una región no sobreviven a una caída regional y las instantáneas copiadas pierden horas de datos.",
    "options": [
-    "Tareas DMS replicando a RDS MySQL",
-    "Grupo de base de datos mundial Aurora",
-    "Replicaciones de Aurora en tres AZs",
-    "Corridas copiadas a una segunda Región"
+    "Tarea de DMS que replica a RDS MySQL",
+    "Clúster de Aurora Global Database",
+    "Réplicas de Aurora en tres zonas de disponibilidad",
+    "Instantáneas copiadas a una segunda región"
    ]
   },
   "SAP-T1-057": {
-   "stem": "Un regulador requiere un solo soporte HSMs donde la empresa solo gestiona las llaves y los usuarios, para las aplicaciones PKCS #11 existentes. ¿Qué cabe?",
-   "explanation": "AWS CloudHSM proporciona HSMs de una sola pieza, validada por FIPS, donde administra usuarios de cripto fuera de IAM, y soporta PKCS #11 para migrar las aplicaciones existentes. KMS es la opción gestionada para equipos que no quieren operar sus propios HSM, por lo que no da HSMs de un solo número bajo el único control de la empresa.",
+   "stem": "Un regulador exige módulos HSM de uso exclusivo de un solo cliente, en los que únicamente la empresa gestione claves y usuarios, para aplicaciones PKCS #11 existentes. ¿Qué opción es adecuada?",
+   "explanation": "AWS CloudHSM proporciona HSM exclusivos de un cliente, validados según FIPS, donde se administran usuarios criptográficos fuera de IAM; admite PKCS #11 para migrar aplicaciones existentes. KMS es la opción administrada para equipos que no quieren operar sus propios HSM y no proporciona HSM exclusivos bajo el control único de la empresa.",
    "options": [
-    "Nitro Enclaves con acceso KMS",
-    "Llaves KMS con material importado",
-    "Llaves KMS con una estricta política clave",
-    "AWS CloudHSM cluster en el VPC"
+    "Nitro Enclaves con acceso a KMS",
+    "Claves de KMS con material importado",
+    "Claves de KMS con una política de claves estricta",
+    "Clúster de AWS CloudHSM en la VPC"
    ]
   },
   "SAP-T1-058": {
-   "stem": "¿Qué métrica es una mala opción para el seguimiento de objetivos porque no cambia en proporción a la cuenta de instancia?",
-   "explanation": "El seguimiento de objetivos necesita una métrica que cae como instancias se agregan. AWS enumera la métrica SQS ApproximateNumberOfMessagesVisible como inapropiable por sí mismo; se construyen para ella las métricas predefinidas de CPU, red y de solicitud por objetivo.",
+   "stem": "¿Qué métrica es una mala opción para el escalado de seguimiento de destino porque no cambia en proporción al número de instancias?",
+   "explanation": "El seguimiento de destino necesita una métrica que disminuya al añadir instancias. AWS considera inadecuada por sí sola la métrica ApproximateNumberOfMessagesVisible de SQS; las métricas predefinidas de CPU, red y solicitudes por destino están diseñadas para este fin.",
    "options": [
     "ASGAverageNetworkIn",
     "Mensajes SQS visibles",
@@ -585,72 +585,72 @@
    ]
   },
   "SAP-T1-059": {
-   "stem": "Los cargos de I/O son la mayoría de la factura y la carga de un clúster Aurora es estable. ¿Qué cambio disminuye el costo total?",
-   "explanation": "Aurora I/O-Optimized no tiene cargos por leer y escribir I/O, en instancia superior y precios de almacenamiento, por lo que paga cuando I/O es una gran parte de gasto. Replicaciones adicionales añaden costo de instancia, y auto-pausa ayuda sólo las bases de datos ocio.",
+   "stem": "Los cargos de E/S constituyen la mayor parte de la factura de un clúster de Aurora y la carga es constante. ¿Qué cambio reduce el costo total?",
+   "explanation": "Aurora I/O-Optimized no cobra por operaciones de E/S de lectura y escritura, a cambio de precios mayores de instancia y almacenamiento; resulta rentable cuando las operaciones de E/S representan una parte importante del gasto. Las réplicas adicionales aumentan el costo de instancias y la pausa automática solo ayuda en bases de datos inactivas.",
    "options": [
-    "IOPS sobre el volumen de los grupos temáticos",
-    "Configuración optimizada de Aurora I/O",
-    "Aurora sin servidor con autopausa",
-    "Más Aurora Replica en Estándar"
+    "IOPS aprovisionadas en el volumen del clúster",
+    "Configuración Aurora I/O-Optimized",
+    "Aurora Serverless con pausa automática",
+    "Más réplicas de Aurora en Standard"
    ]
   },
   "SAP-T1-060": {
-   "stem": "Los respaldos deben ser indelebles, incluso por root, después de un corto período de prueba que permite correcciones. ¿Qué configuración?",
-   "explanation": "Un Vault Lock de memoria de cumplimiento tiene un tiempo de gracia durante el cual todavía puede ser cambiado; después de eso, ningún usuario o AWS puede alterarlo, y los respaldos permanecen hasta que su retención termina. El modo de gobernanza puede ser eliminado por los usuarios con suficientes permisos IAM.",
+   "stem": "Las copias de seguridad deben quedar protegidas contra la eliminación, incluso por el usuario raíz, después de un período breve de prueba que permita correcciones. ¿Qué configuración se debe usar?",
+   "explanation": "Vault Lock en modo de cumplimiento tiene un período de gracia durante el cual aún se puede modificar; después de ese período, ningún usuario ni AWS puede alterarlo, y las copias permanecen hasta que termine su retención. Los usuarios con suficientes permisos de IAM pueden quitar el bloqueo de gobernanza.",
    "options": [
-    "Bloqueo de fallos en modo de gobernanza",
-    "Política de acceso por defecto con una denegación",
-    "Bloqueo de Vault en modo de cumplimiento",
-    "Copia de cada copia de seguridad de la sección"
+    "Vault Lock en modo de gobernanza",
+    "Política de acceso al almacén con una denegación",
+    "Vault Lock en modo de cumplimiento",
+    "Copia entre regiones de cada copia de seguridad"
    ]
   },
   "SAP-T1-061": {
-   "stem": "Un sitio debe reescribir URLs y añadir cabeceras de seguridad en cada solicitud a millones por segundo. ¿Qué es lo mejor?",
-   "explanation": "CloudFront Funcionalidades se adaptan al encabezado ligero y al trabajo URL, se ejecutan bajo un milisegundo y escalan a millones de solicitudes por segundo. Lambda@Edge soporta mucho menos solicitudes por segundo y está destinado a una lógica más pesada que necesita más tiempo, memoria o llamadas de red.",
+   "stem": "Un sitio debe reescribir URL y añadir encabezados de seguridad en cada solicitud, con millones de solicitudes por segundo. ¿Qué opción es la más adecuada?",
+   "explanation": "CloudFront Functions es adecuado para tareas ligeras de encabezados y URL, se ejecuta en menos de un milisegundo y escala a millones de solicitudes por segundo. Lambda@Edge admite muchas menos solicitudes por segundo y está destinado a lógica más compleja que necesita más tiempo, memoria o llamadas de red.",
    "options": [
-    "Funciones CloudFront en el espectador",
+    "CloudFront Functions en el visor (viewer)",
     "Función Lambda detrás de API Gateway",
-    "Normas de escucha de un ALB regional",
-    "Lambda@Edge en los eventos de solicitud de origen"
+    "Reglas de listener de un ALB regional",
+    "Lambda@Edge en eventos de solicitud al origen"
    ]
   },
   "SAP-T1-062": {
-   "stem": "Cada llamada modelo Bedrock en todas las cuentas miembros debe pasar un protector aprobado, sin cambios de aplicación. ¿Qué cabe?",
-   "explanation": "Las políticas Amazon Bedrock en AWS Organizations imponen un salvaguardia elegido en todas las invocaciones de modelos Bedrock en las cuentas de destino o OUs, por lo que las aplicaciones no necesitan cambios. Crear un salvaguarda en cada cuenta no lo hace: cada cuenta también necesitaría su propio entorno de ejecución, y habría muchas copias en lugar de una. Un proxy significa cambiar cada cliente.",
+   "stem": "Cada llamada a un modelo de Bedrock en todas las cuentas miembro debe pasar por un guardrail aprobado, sin cambiar las aplicaciones. ¿Qué opción es adecuada?",
+   "explanation": "Las políticas de Amazon Bedrock de AWS Organizations imponen un guardrail seleccionado en todas las invocaciones de modelos de Bedrock de las cuentas u OU de destino, de modo que no hace falta cambiar las aplicaciones. Crear un guardrail en cada cuenta no lo impone: cada cuenta necesitaría su propia configuración de aplicación obligatoria y habría muchas copias en vez de una. Un proxy implica modificar cada cliente.",
    "options": [
-    "Guardrail en cada cuenta por StackSets",
-    "Organizations Bedrock policy",
-    "Lambda proxy llamando a ApplyGuardrail",
-    "Alertas de registro de invocación modelo"
+    "Guardrail en cada cuenta mediante StackSets",
+    "Política de Bedrock de Organizations",
+    "Proxy Lambda que llama a ApplyGuardrail",
+    "Alertas de registro de invocaciones de modelos"
    ]
   },
   "SAP-T1-063": {
-   "stem": "Un despliegue de ECS falla repetidamente sus controles de salud. Un despliegue anterior llegó a COMPLETED. Sin alarmas configuradas, ¿qué par de banderas de interruptor de despliegue permite que el servicio se recupere en el umbral de falla?",
-   "explanation": "El interruptor evalúa la salud de tareas y marca el despliegue fallido. Con la devolución de rollos, ECS vuelve a la última implementación completa.",
+   "stem": "Un despliegue gradual de ECS falla repetidamente en las comprobaciones de estado. Un despliegue anterior alcanzó COMPLETED. Sin alarmas configuradas, ¿qué par de indicadores del interruptor de circuito de despliegue permite al servicio recuperarse al alcanzar el umbral de fallos?",
+   "explanation": "El interruptor de circuito evalúa el estado de las tareas y marca el despliegue como fallido. Con la reversión habilitada, ECS vuelve al último despliegue completado.",
    "options": [
-    "Hable verdadero, retroceder verdadero",
-    "Hable falso, revuelva falso",
-    "Hable falso, retroceder verdadero",
-    "Hable verdadero, revolver falso"
+    "Enable true, rollback true",
+    "Enable false, rollback false",
+    "Enable false, rollback true",
+    "Enable true, rollback false"
    ]
   },
   "SAP-T1-064": {
-   "stem": "Los microservicios internos necesitan certificados para TLS mutuo, encadenados a la propia raíz de la confianza de la empresa. ¿Qué cabe?",
-   "explanation": "AWS Private CA construye jerarquías privadas de raíz y CA subordinadas que emiten certificados X.509 para TLS y para autenticar puntos finales. Los certificados auto-firmados no tienen cadena compartida para verificar, y las claves KMS por sí solas no son certificados.",
+   "stem": "Los microservicios internos necesitan certificados para TLS mutuo encadenados a la propia raíz de confianza de la empresa. ¿Qué opción es adecuada?",
+   "explanation": "AWS Private CA crea jerarquías privadas de CA raíz y subordinadas que emiten certificados X.509 para TLS y autenticación de puntos de conexión. Los certificados autofirmados no tienen una cadena compartida que verificar y las claves KMS, por sí solas, no son certificados.",
    "options": [
-    "Certificados públicos ACM por servicio",
-    "KMS llaves asimétricas por servicio",
-    "Certificados auto-firmados por huésped",
-    "AWS Private CA subordinate CA"
+    "Certificados públicos de ACM por servicio",
+    "Claves asimétricas de KMS por servicio",
+    "Certificados autofirmados por host",
+    "CA subordinada de AWS Private CA"
    ]
   },
   "SAP-T1-065": {
-   "stem": "Los registros de depuración de verbosa se mantienen 90 días para las consultas raras de Insights, y ninguna alarma los usa. ¿Qué reduce el costo de la ingestión?",
-   "explanation": "La clase de registro Essentials tiene un precio de ingestión más bajo y todavía soporta Logs Insights, pero no tiene filtros métricos, filtros de suscripción o Live Tail. La clase se establece cuando se crea un grupo de registro y no se puede cambiar más adelante.",
+   "stem": "Los registros detallados de depuración se guardan 90 días para consultas poco frecuentes de Insights, y ninguna alarma los utiliza. ¿Qué reduce el costo de incorporación de registros?",
+   "explanation": "La clase de registros Essentials tiene un precio de incorporación menor y sigue admitiendo Logs Insights, pero no filtros de métricas, filtros de suscripción ni Live Tail. La clase se establece al crear un grupo de registros y no puede modificarse después.",
    "options": [
-    "Clase estándar con clave KMS",
-    "Clase de registro de elementos esenciales para nuevos grupos",
-    "Filtros métricos en cada grupo de registro",
+    "Clase Standard con una clave KMS",
+    "Clase de registros Essentials para grupos nuevos",
+    "Filtros de métricas en cada grupo de registros",
     "Filtro de suscripción a Data Firehose"
    ]
   },

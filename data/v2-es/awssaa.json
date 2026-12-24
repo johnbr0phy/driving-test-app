@@ -659,8 +659,8 @@
    ]
   },
   "SAA-T2-001": {
-   "stem": "Una empresa debe seguir escaneando documentos durante 10 años. Se recuperan algunas veces al año, y cuando lo son, una espera de 12 horas es aceptable. ¿Qué clase de almacenamiento es más barata?",
-   "explanation": "Deep Archive es la clase de bajo costo S3, con retrieval estándar dentro de 12 horas, que coincide con el requisito. Glacier Instant Retrieval da acceso de milisegundos a un precio de almacenamiento más alto.",
+   "stem": "Una empresa debe conservar documentos escaneados durante 10 años. Se recuperan unas pocas veces al año y, cuando se recuperan, es aceptable esperar 12 horas. ¿Qué clase de almacenamiento es la más económica?",
+   "explanation": "Deep Archive es la clase de S3 más económica, con recuperación estándar en un plazo de 12 horas, lo que cumple el requisito. Glacier Instant Retrieval ofrece acceso en milisegundos a un precio de almacenamiento mayor.",
    "options": [
     "S3 Glacier Deep Archive",
     "S3 Standard-IA",
@@ -670,77 +670,77 @@
   },
   "SAA-T2-002": {
    "stem": "Los consumidores de una cola estándar SQS tardan aproximadamente 4 minutos en procesar cada mensaje. Algunos mensajes están siendo procesados dos veces por diferentes consumidores. ¿Cuál es la solución más probable?",
-   "explanation": "Si el procesamiento supera el tiempo de visibilidad (30 segundos por defecto) el mensaje se vuelve visible de nuevo y otro consumidor lo recoge. Configurar el tiempo por encima del tiempo de procesamiento, o ampliarlo mientras trabaja, detiene los duplicados. Los consumidores deben ser todavía idempotentes, ya que las colas estándar son al menos una vez.",
+   "explanation": "Si el procesamiento tarda más que el tiempo de espera de visibilidad (30 segundos de forma predeterminada), el mensaje vuelve a ser visible y otro consumidor lo recibe. Configurar ese tiempo de espera por encima del tiempo de procesamiento, o ampliarlo durante el trabajo, evita estos duplicados. Los consumidores deben seguir siendo idempotentes, ya que las colas estándar garantizan entrega al menos una vez.",
    "options": [
-    "Aumentar el tiempo de visibilidad por encima del tiempo de procesamiento",
-    "Bajar el período de retención de mensajes a un minuto",
-    "Enciende la votación larga con un tiempo de espera de 20 segundos",
-    "Bajar el retraso de entrega de la cola a cero segundos"
+    "Aumentar el tiempo de espera de visibilidad por encima del tiempo de procesamiento",
+    "Reducir el período de retención de mensajes a un minuto",
+    "Activar el sondeo prolongado con un tiempo de espera de 20 segundos",
+    "Reducir el retraso de entrega de la cola a cero segundos"
    ]
   },
   "SAA-T2-003": {
-   "stem": "Un ALB sigue enviando solicitudes a un caso cuya aplicación se ha bloqueado, aunque la instancia misma está funcionando. ¿Qué debe cambiarse?",
-   "explanation": "Un cheque de salud de grupo objetivo contra una URL de aplicación (por ejemplo /salud) detecta una aplicación bloqueada, por lo que el ALB deja de routing a ella. Con el tipo de comprobación de salud ELB en el grupo de escalado automático, la instancia también se reemplaza.",
+   "stem": "Un ALB sigue enviando solicitudes a una instancia cuya aplicación ha fallado, aunque la instancia sigue en ejecución. ¿Qué debe cambiarse?",
+   "explanation": "Una comprobación de estado del grupo de destino dirigida a una URL de la aplicación (por ejemplo, /health) detecta una aplicación que ha fallado, por lo que el ALB deja de dirigirle tráfico. Con el tipo de comprobación de estado ELB en el grupo de Auto Scaling, también se reemplaza la instancia.",
    "options": [
-    "Cambiar el protocolo de grupo de destino de HTTP a TCP",
-    "Aumente el tiempo ocioso del ALB a 4.000 segundos",
-    "Activar la vigilancia detallada de EC2 para los casos",
-    "Indicar el cheque de salud del grupo objetivo en una ruta de aplicación"
+    "Cambiar el protocolo del grupo de destino de HTTP a TCP",
+    "Aumentar el tiempo de espera de inactividad del ALB a 4000 segundos",
+    "Activar el monitoreo detallado de EC2 para las instancias",
+    "Dirigir la comprobación de estado del grupo de destino a una ruta de la aplicación"
    ]
   },
   "SAA-T2-004": {
    "stem": "Un equipo utiliza un volumen de 200 GB gp2 solo para obtener más IOPS, aunque necesita sólo 50 GB de espacio. Necesita 6.000 IOPS. ¿Qué cambio proporciona esto a un costo menor?",
-   "explanation": "gp3 permite que IOPS y la entrada se proporcionen independientemente del tamaño, comenzando por 3.000 IOPS y 125 MB/s, y cuesta menos por GB que gp2. gp2 lazos IOPS a tamaño de volumen, por lo que obliga a pagar por espacio no utilizado.",
+   "explanation": "gp3 permite aprovisionar IOPS y rendimiento de transferencia independientemente del tamaño, a partir de 3000 IOPS y 125 MB/s, y cuesta menos por GB que gp2. gp2 vincula las IOPS al tamaño del volumen, por lo que obliga a pagar por espacio sin usar.",
    "options": [
-    "Utilice un volumen de 50 GB gp3 proporcionado con 6.000 IOPS",
-    "Utilice un volumen de 2 TB gp2 para obtener la base de IOPS",
-    "Usar un volumen de 50 GB st1 rayado con RAID 0",
-    "Utilice un volumen de 50 GB sc1 con créditos de explosión"
+    "Usar un volumen gp3 de 50 GB con 6000 IOPS aprovisionadas",
+    "Usar un volumen gp2 de 2 TB para obtener las IOPS de referencia",
+    "Usar un volumen st1 de 50 GB con distribución de datos RAID 0",
+    "Usar un volumen sc1 de 50 GB con créditos de ráfaga"
    ]
   },
   "SAA-T2-005": {
-   "stem": "La base de datos relacional de una aplicación SaaS es inactiva la mayor parte de la noche y se eleva indepredeciblemente por día. La empresa quiere capacidad para ajustarse automáticamente en pasos finos sin gestionar tamaños de instancia. ¿Qué opción cabe?",
-   "explanation": "Aurora Servidor v2 escala capacidad en incrementos de grano fino en segundos como cambios de carga, y puede escalar muy bajo (a cero ACUs donde se admite la auto-pausa). Una instancia fija debe ser tamaño para el pico.",
+   "stem": "La base de datos relacional de una aplicación SaaS está inactiva la mayor parte de la noche y presenta picos impredecibles durante el día. La empresa quiere que la capacidad se ajuste automáticamente en incrementos pequeños, sin administrar tamaños de instancia. ¿Qué opción es adecuada?",
+   "explanation": "Aurora Serverless v2 escala la capacidad en pequeños incrementos en segundos conforme cambia la carga, y puede reducirla a niveles muy bajos (hasta cero ACU si admite la pausa automática). Una instancia fija debe dimensionarse para el pico.",
    "options": [
-    "Grupos de suministro de Amazon Redshift",
+    "Clústeres aprovisionados de Amazon Redshift",
     "Amazon Aurora Serverless v2",
-    "MySQL autogestionado en EC2 Spot Instances",
+    "MySQL autoadministrado en instancias de spot de EC2",
     "Amazon RDS con un tamaño de instancia fijo"
    ]
   },
   "SAA-T2-006": {
-   "stem": "Los empleados autentican a un directorio activo Microsoft en el local. La compañía quiere que utilicen esas mismas credenciales para iniciar sesión en el AWS Management Console de una cuenta AWS. ¿Qué enfoque cabe?",
-   "explanation": "IAM Identity Center puede utilizar Active Directory (a través de AWS Directory Service o AD Connector) como su fuente de identidad, por lo que los usuarios se inscriben con las credenciales existentes y reciben acceso a consolas basados en roles. Los usuarios Duplicados de IAM crean un segundo conjunto de credenciales para gestionar.",
+   "stem": "Los empleados se autentican en Microsoft Active Directory en el entorno local. La empresa quiere que utilicen esas mismas credenciales para iniciar sesión en la consola de administración de una única cuenta de AWS. ¿Qué enfoque es adecuado?",
+   "explanation": "IAM Identity Center puede utilizar Active Directory (mediante AWS Directory Service o AD Connector) como origen de identidad, de modo que los usuarios inician sesión con las credenciales existentes y reciben acceso a la consola basado en roles. Duplicar usuarios de IAM genera un segundo conjunto de credenciales que administrar.",
    "options": [
-    "Crear usuarios de IAM que coincidan y sincronizar contraseñas por script cada noche",
-    "Dar a cada empleado las credenciales de usuario raíz de la cuenta",
-    "Federado a través de IAM Identity Center con AD como fuente de identidad",
-    "Configurar los grupos de identidad Amazon Cognito para los usuarios de la consola"
+    "Crear usuarios de IAM equivalentes y sincronizar las contraseñas mediante un script todas las noches",
+    "Dar a cada empleado las credenciales del usuario raíz de la cuenta",
+    "Establecer una federación mediante IAM Identity Center con AD como origen de identidad",
+    "Configurar grupos de identidades de Amazon Cognito para los usuarios de la consola"
    ]
   },
   "SAA-T2-007": {
-   "stem": "Los administradores necesitan acceso a los conchas en las subredes privadas Linux. La empresa no quiere puertos SSH abiertos y cada sesión registrada. ¿Qué solución cabe?",
-   "explanation": "El Administrador de Sesión abre sesiones de shell a través del Agente SSM sobre HTTPS de salida, sin puertos de entrada y con registros de sesión a CloudWatch Logs o S3. Un host de bajo aún necesita SSH abierto y su propio parche.",
+   "stem": "Los administradores necesitan acceso al intérprete de comandos de instancias Linux en subredes privadas. La empresa no quiere abrir puertos SSH entrantes y desea registrar cada sesión. ¿Qué solución es adecuada?",
+   "explanation": "Session Manager abre sesiones de comandos mediante SSM Agent a través de HTTPS saliente, sin puertos entrantes y con registros de sesión en CloudWatch Logs o S3. Un host bastión sigue necesitando SSH abierto y sus propios parches.",
    "options": [
     "AWS Systems Manager Session Manager",
-    "Una VPN de sitio a sitio con SSH abierta desde todo el rango corporativo",
+    "Una VPN de sitio a sitio con SSH abierto desde todo el rango de direcciones corporativas",
     "Pares de claves de EC2 compartidos mediante un servidor de archivos central",
-    "Un host de bastion en un subnet público con puerto 22 abierto"
+    "Un host bastión en una subred pública con el puerto 22 abierto"
    ]
   },
   "SAA-T2-008": {
    "stem": "Una instancia EC2 tiene un volumen de datos EBS no cifrado. La empresa debe cifrarlo con un riesgo mínimo de pérdida de datos. ¿Qué enfoque funciona?",
-   "explanation": "Un volumen EBS existente no puede ser cifrado en su lugar. Copiar una instantánea con cifrado y crear un volumen de él produce una copia cifrada para cambiar. Activar la encriptación EBS por defecto cubre sólo nuevos volúmenes.",
+   "explanation": "Un volumen EBS existente no se puede cifrar directamente. Copiar una instantánea con cifrado y crear un volumen a partir de ella produce una copia cifrada con la que se puede sustituir el volumen anterior. Activar el cifrado predeterminado de EBS solo cubre los volúmenes nuevos.",
    "options": [
-    "Enciende el cifrado predeterminado S3 para el bucket que almacena las instantáneas EBS",
-    "Seleccione Enable cifrado en el volumen adjunto en la consola EC2",
-    "Captura el volumen, copia la instantánea encriptada y crea un nuevo volumen",
-    "Desprenda el volumen y adjuntelo de nuevo con el conjunto de banderas encriptadas"
+    "Activar el cifrado predeterminado de S3 para el bucket que almacena las instantáneas EBS",
+    "Seleccionar la opción de habilitar el cifrado en el volumen asociado desde la consola EC2",
+    "Tomar una instantánea del volumen, copiarla con cifrado y crear un nuevo volumen",
+    "Desasociar el volumen y volver a asociarlo con el indicador de cifrado activado"
    ]
   },
   "SAA-T2-009": {
-   "stem": "Una empresa almacena miniaturas que pueden regenerarse de originales en cualquier momento. Se acceden de forma infrecuente pero necesitan acceso milisegundos. ¿Qué clase de almacenamiento es más barata?",
-   "explanation": "Una Zona-IA almacena datos en un solo AZ a un 20 por ciento menos que Standard-IA, que es aceptable para datos que pueden ser re-creados si se pierde el AZ. Archivo profundo no puede dar acceso milisegundo.",
+   "stem": "Una empresa almacena miniaturas que pueden regenerarse a partir de los originales en cualquier momento. Se accede a ellas con poca frecuencia, pero necesitan acceso en milisegundos. ¿Qué clase de almacenamiento es la más económica?",
+   "explanation": "One Zone-IA almacena datos en una sola AZ a un costo aproximadamente un 20 % menor que Standard-IA. Esto es aceptable para datos que pueden volver a crearse si se pierde la AZ. Deep Archive no puede proporcionar acceso en milisegundos.",
    "options": [
     "S3 Standard-IA",
     "S3 One Zone-IA",
@@ -749,13 +749,13 @@
    ]
   },
   "SAA-T2-010": {
-   "stem": "Algunos mensajes malformados siguen fallando y regresando a una cola SQS, bloqueando la capacidad de los trabajadores. El equipo quiere que se desvíen para un análisis posterior. ¿Qué debe configurarse?",
-   "explanation": "Una política redireccionante mueve un mensaje a la cola de la carta muerta después de que se ha recibido maxReceiveCount tiempos sin ser eliminado, por lo que deja el ciclismo y puede ser inspeccionado. La retención sólo controla cuánto tiempo se guardan los mensajes sin procesar.",
+   "stem": "Unos pocos mensajes mal formados siguen fallando y regresando a una cola de SQS, lo que bloquea capacidad de procesamiento. El equipo quiere apartarlos para analizarlos posteriormente. ¿Qué debe configurarse?",
+   "explanation": "Una política de redireccionamiento mueve un mensaje a la cola de mensajes fallidos después de que se haya recibido maxReceiveCount veces sin eliminarlo, de modo que deja de circular y puede inspeccionarse. La retención solo controla cuánto tiempo se conservan los mensajes sin procesar.",
    "options": [
-    "Una cola de letras muertas con una política de redireccionamiento maxReceiveCount",
-    "Retención de mensajes de 14 días en la cola fuente SQS",
-    "Un tiempo de visibilidad más corto para que los fallos vuelvan a entrar más a menudo",
-    "Una cola de FIFO así que los mensajes malformados se eliminan automáticamente"
+    "Una cola de mensajes fallidos con una política de redireccionamiento que utilice maxReceiveCount",
+    "Retención de mensajes de 14 días en la cola de origen de SQS",
+    "Un tiempo de espera de visibilidad más corto para reintentar los mensajes fallidos más a menudo",
+    "Una cola FIFO para eliminar automáticamente los mensajes mal formados"
    ]
   },
   "SAA-T2-011": {
@@ -763,14 +763,14 @@
    "explanation": "El objetivo de punto de recuperación es la pérdida máxima aceptable de datos, medida en el tiempo, y el objetivo de tiempo de recuperación es el tiempo máximo aceptable para restaurar el servicio.",
    "options": [
     "Un SLA de 15 minutos y un MTTR de 1 hora",
-    "Una RTO de 15 minutos y una RPO de 1 hora",
-    "Una RPO de 1 hora y un MTBF de 15 minutos",
-    "Una RPO de 15 minutos y una RTO de 1 hora"
+    "Un RTO de 15 minutos y un RPO de 1 hora",
+    "Un RPO de 1 hora y un MTBF de 15 minutos",
+    "Un RPO de 15 minutos y un RTO de 1 hora"
    ]
   },
   "SAA-T2-012": {
-   "stem": "Una empresa está moviendo aplicaciones de Windows que utilizan acciones de archivo SMB integradas con Microsoft Active Directory, con espacios de nombres DFS y Windows ACLs. ¿Qué servicio se ajusta?",
-   "explanation": "FSx para Windows File Server proporciona acciones de archivo nativos de Windows completamente gestionadas sobre SMB con integración AD, NTFS ACLs y DFS. EFS es NFS para clientes de Linux.",
+   "stem": "Una empresa está migrando aplicaciones de Windows que utilizan recursos compartidos de archivos SMB integrados con Microsoft Active Directory, con espacios de nombres DFS y ACL de Windows. ¿Qué servicio es adecuado?",
+   "explanation": "FSx for Windows File Server proporciona recursos compartidos de archivos nativos de Windows completamente administrados a través de SMB con integración con AD, ACL de NTFS y DFS. EFS utiliza NFS para clientes Linux.",
    "options": [
     "Amazon FSx for Lustre Persistent",
     "Amazon S3 con S3 Access Points",
@@ -779,32 +779,32 @@
    ]
   },
   "SAA-T2-013": {
-   "stem": "Una empresa ejecuta las mismas pilas de aplicaciones en nosotros-este-1, eu-west-1 y ap-southeast-1. Cada usuario debe ser enviado a la Región que les da la menor latencia de la red. ¿Cuál política Route 53 encaja?",
-   "explanation": "Latency routing responde a la Región que tiene la latencia más baja medida para el solucionador del usuario. Rutas de geolocalización por la ubicación del usuario, que se trata de cumplimiento o localización y no siempre es el camino más rápido.",
+   "stem": "Una empresa ejecuta pilas de aplicaciones idénticas en us-east-1, eu-west-1 y ap-southeast-1. Cada usuario debe ser dirigido a la región que le ofrezca menor latencia de red. ¿Qué política de Route 53 es adecuada?",
+   "explanation": "El enrutamiento por latencia responde con la región que tiene la menor latencia medida para el resolvedor DNS del usuario. La geolocalización enruta según la ubicación del usuario, lo que sirve para cumplimiento normativo o localización y no siempre corresponde a la ruta más rápida.",
    "options": [
-    "Enrutamiento sencillo",
-    "Geolocalización de la enrutamiento",
-    "Latency routing",
-    "Ritmo de peso"
+    "Enrutamiento simple",
+    "Enrutamiento por geolocalización",
+    "Enrutamiento por latencia",
+    "Enrutamiento ponderado"
    ]
   },
   "SAA-T2-014": {
-   "stem": "Una empresa ejecuta microservicios basados en Linux en instancias x86 EC2. El código está en idiomas interpretados y funciona en ARM sin cambios. ¿Cómo puede obtener un mejor rendimiento de precio?",
-   "explanation": "En muchas cargas de trabajo, las instancias Graviton basadas en ARM ofrecen hasta un 40 % más de rendimiento por el mismo precio que instancias x86 comparables. Los lenguajes interpretados suelen requerir pocos o ningún cambio. Usar instancias x86 más grandes aumenta el costo.",
+   "stem": "Una empresa ejecuta microservicios basados en Linux en instancias EC2 x86. El código está escrito en lenguajes interpretados y funciona en ARM sin cambios. ¿Cómo puede obtener una mejor relación precio-rendimiento?",
+   "explanation": "En muchas cargas de trabajo, las instancias Graviton (basadas en ARM) ofrecen una relación precio-rendimiento hasta un 40 % mejor que las instancias x86 comparables. Los lenguajes interpretados suelen funcionar sin cambios en el código. Usar instancias x86 más grandes aumenta el costo.",
    "options": [
-    "Mover a las instancias dedicadas para el aislamiento",
-    "Activar la vigilancia detallada EC2",
-    "Muévete a tipos de instancia AWS Graviton-based",
-    "Muévete al mayor tamaño de instancia x86"
+    "Migrar a instancias dedicadas para obtener aislamiento",
+    "Activar el monitoreo detallado de EC2",
+    "Migrar a tipos de instancia basados en AWS Graviton",
+    "Migrar al tamaño de instancia x86 más grande"
    ]
   },
   "SAA-T2-015": {
-   "stem": "Un usuario IAM tiene una política basada en la identidad que permite a s3:* en un bucket. La política del bucket niega explícitamente s3:DeleteObject a ese usuario. ¿Qué sucede cuando el usuario intenta eliminar un objeto?",
-   "explanation": "En la evaluación de políticas de IAM una negación explícita en cualquier política aplicable anula cada permiso. Orden de evaluación no permite que un triunfo sobre una negación.",
+   "stem": "Un usuario de IAM tiene una política basada en identidad que permite s3:* en un bucket. La política del bucket deniega explícitamente s3:DeleteObject a ese usuario. ¿Qué ocurre cuando el usuario intenta eliminar un objeto?",
+   "explanation": "En la evaluación de políticas de IAM, una denegación explícita de cualquier política aplicable prevalece sobre todos los permisos. El orden de evaluación no permite que un permiso prevalezca sobre una denegación.",
    "options": [
-    "La solicitud es denegada porque una negación explícita siempre gana",
+    "La solicitud se deniega porque una denegación explícita siempre prevalece",
     "La solicitud se permite porque la política de identidad permite s3:*",
-    "La solicitud se niega sólo si el usuario se ha firmado sin MFA",
+    "La solicitud se deniega solo si el usuario inició sesión sin MFA",
     "La solicitud se permite porque las políticas de identidad se evalúan primero"
    ]
   },

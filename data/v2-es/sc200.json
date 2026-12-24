@@ -151,90 +151,90 @@
    "explanation": "Con datos de Defender XDR, el periodo de consulta retrospectiva está determinado por la frecuencia: cada 3 horas consulta las últimas 12 horas. Las reglas horarias consultan 4 horas y las de 12 horas consultan 48 horas. La superposición captura los eventos que llegan tarde y los duplicados se agrupan en una alerta."
   },
   "SC200-T1-016": {
-   "stem": "Un analista recopila un paquete de investigación de un servidor de Windows y quiere ver qué puntos de entrada de inicio de autos de registro un atacante puede haber utilizado para la persistencia. ¿Cuál carpeta del paquete debe abrir el analista?",
+   "stem": "Un analista recopila un paquete de investigación de un servidor Windows y quiere ver qué puntos de entrada de inicio automático del registro pudo usar un atacante para mantener persistencia. ¿Qué carpeta del paquete debe abrir?",
    "options": [
-    "Autocorrencias",
-    "Directores de Temporada",
-    "Programas instalados",
-    "Archivo de prefetch"
+    "Autoruns",
+    "Temp Directories (directorios temporales)",
+    "Installed programs (programas instalados)",
+    "Prefetch files (archivos prefetch)"
    ],
-   "explanation": "La carpeta Autoruns contiene los contenidos de las claves de registro de puntos de entrada de inicio automático conocidas, que es donde aparece la persistencia. Los archivos prefetch muestran programas de ejecución recientemente, no las entradas que los inician."
+   "explanation": "La carpeta Autoruns contiene los valores de las claves del registro de puntos de entrada conocidos de inicio automático, donde se evidencia la persistencia. Los archivos prefetch muestran programas ejecutados recientemente, no las entradas que los inician."
   },
   "SC200-T1-017": {
-   "stem": "Coincide cada actividad vista por Microsoft Defender for Identity a la alerta que eleva:",
+   "stem": "Relaciona cada actividad observada por Microsoft Defender for Identity con la alerta que genera:",
    "rows": [
     "Solicitud de replicación de una estación de trabajo",
-    "Inscribirse por una cuenta de decoy no utilizada",
-    "DNS consultas que mapean la red",
-    "Un billete de Kerberos reutilizado en otro host"
+    "Inicio de sesión mediante una cuenta señuelo sin uso",
+    "Consultas DNS que permiten cartografiar la red",
+    "Ticket Kerberos reutilizado en otro host"
    ],
    "columns": [
-    "Suspección del ataque DCSync",
-    "Actividad de miel",
-    "Pasa el truco",
-    "Reanudación de la red"
+    "Sospecha de ataque DCSync",
+    "Actividad de honeytoken",
+    "Pass-the-ticket",
+    "Reconocimiento de la topología de red"
    ],
-   "explanation": "Una solicitud de replicación de una computadora que no es un controlador de dominio es un supuesto ataque de DCSync. Cualquier autenticación por cuenta de honeytoken es sospechosa, el reconocimiento DNS mapea la red, y un boleto robado de un host y usado en otro es el ticket."
+   "explanation": "Una solicitud de replicación desde un equipo que no es controlador de dominio es un posible ataque DCSync. Cualquier autenticación mediante una cuenta honeytoken es sospechosa; el reconocimiento DNS cartografía la red y un ticket robado de un host y usado en otro es pass-the-ticket."
   },
   "SC200-T1-018": {
-   "stem": "Antes de aplicar la norma ASR que bloquea las aplicaciones de Office de crear procesos infantiles, un ingeniero quiere ver qué macros de línea de negocio se romperían sin detener ninguno de ellos. ¿Qué modo de regla debe establecerse primero?",
+   "stem": "Antes de aplicar la regla ASR que impide que las aplicaciones de Office creen procesos secundarios, un ingeniero quiere ver qué macros de aplicaciones empresariales dejarían de funcionar sin detener ninguna. ¿Qué modo de regla debe establecer primero?",
    "options": [
-    "No configurado",
-    "Bloque",
-    "Saludo",
-    "Audit"
+    "Sin configurar (Not configured)",
+    "Bloquear (Block)",
+    "Advertir (Warn)",
+    "Auditar (Audit)"
    ],
-   "explanation": "El modo de auditoría registra lo que la regla habría bloqueado, como AsrOfficeChildProcessAudited eventos, sin bloquear nada. El modo de alerta sigue interrumpiendo a los usuarios con un instrucción que deben eludir."
+   "explanation": "El modo Audit registra lo que la regla habría bloqueado, mediante eventos AsrOfficeChildProcessAudited, sin bloquear nada. El modo Warn sigue interrumpiendo a los usuarios con un aviso que deben omitir."
   },
   "SC200-T1-019": {
-   "stem": "Un analista filtra URLs para el término login, como en https://login.contoso-sso.example/start, y quiere que el partido use el índice de término en lugar de escanear para cualquier subestring. ¿Qué operador debe el uso analista?",
+   "stem": "Un analista filtra URL por el término login, como en https://login.contoso-sso.example/start, y quiere que la coincidencia utilice el índice de términos en lugar de buscar cualquier subcadena. ¿Qué operador debe utilizar?",
    "options": [
     "$\\texttt{==}$",
     "$\\texttt{startswith}$",
     "$\\texttt{contains}$",
     "$\\texttt{has}$"
    ],
-   "explanation": "El operador tiene un conjunto de términos y utiliza el índice de término, por lo que es más rápido que contiene, que busca el texto en cualquier lugar. Una prueba de igualdad necesitaría la URL completa, y startwith perdería el término después del esquema."
+   "explanation": "El operador has identifica términos completos y utiliza el índice de términos, de modo que es más rápido que contains, que busca texto en cualquier posición. Una comparación de igualdad necesitaría la URL completa y startswith no encontraría el término después del esquema."
   },
   "SC200-T1-020": {
-   "stem": "Fabrikam debe mantener registros de cortafuegos durante siete años para un auditor pero rara vez los consulta, y quiere el menor costo de almacenamiento. ¿Qué ajuste de lata se ajusta?",
+   "stem": "Fabrikam debe conservar registros de firewall durante siete años para un auditor, pero rara vez los consulta y quiere minimizar el costo de almacenamiento. ¿Qué configuración de nivel corresponde?",
    "options": [
-    "Analítica de 90 días",
-    "Analítica de 2 años",
-    "Nivel de lago de datos solamente",
-    "Tierno predeterminado XDR"
+    "Nivel de análisis (Analytics), 90 días",
+    "Nivel de análisis (Analytics), 2 años",
+    "Solo nivel de lago de datos (Data lake)",
+    "Nivel predeterminado de XDR"
    ],
-   "explanation": "El nivel de lavado de datos es el nivel de frío de bajo costo, y la retención total puede extenderse hasta 12 años. La retención de análisis se eleva a dos años y cuesta más."
+   "explanation": "El nivel Data lake es el nivel de almacenamiento frío de bajo costo y su retención total puede ampliarse hasta 12 años. El nivel Analytics admite hasta dos años y cuesta más."
   },
   "SC200-T1-021": {
-   "stem": "Dos años de registros de firewall se sientan en el nivel de lago de datos de Microsoft Sentinel. Un analista debe unirse a ellos con datos de inicio de sesión y luego consultar los resultados en Advanced Hunting. ¿Qué debe crear el analista?",
+   "stem": "Dos años de registros de firewall están en el nivel Data lake de Microsoft Sentinel. Un analista debe combinarlos con datos de inicio de sesión y luego consultar los resultados desde Advanced Hunting. ¿Qué debe crear?",
    "options": [
-    "Una regla de análisis de NRT",
-    "Un marcador en la tabla",
-    "Un trabajo de restauración para la tabla del lago",
-    "Un trabajo de KQL para el nivel de analítica"
+    "Regla de análisis NRT",
+    "Marcador en la tabla",
+    "Trabajo de restauración de la tabla del lago",
+    "Trabajo KQL al nivel Analytics"
    ],
-   "explanation": "Los trabajos de KQL realizan consultas de una sola vez o programadas sobre el lago de datos, incluyendo los ensamblados, y pueden promover los resultados a una tabla de nivel analítico que las consultas de Búsqueda Avanzada. Restaurar no está disponible para tablas de nivel del lago de datos."
+   "explanation": "Los trabajos KQL ejecutan consultas únicas o programadas sobre el lago de datos, incluidas uniones (joins), y pueden promover los resultados a una tabla del nivel Analytics que Advanced Hunting puede consultar. La restauración no está disponible para tablas del nivel Data lake."
   },
   "SC200-T1-022": {
-   "stem": "Un líder de SOC quiere encontrar, en la cola del incidente, cada incidente donde la perturbación del ataque automático tomó acción. ¿Qué debe filtrar?",
+   "stem": "Una responsable del SOC quiere encontrar en la cola de incidentes todos aquellos en los que intervino la interrupción automática de ataques. ¿Por qué debe filtrar?",
    "options": [
-    "La etiqueta de la disrupción de ataque",
-    "La etiqueta de los expertos defensores",
-    "Clasificación de la información",
+    "Etiqueta Attack Disruption",
+    "Etiqueta Defender Experts",
+    "Clasificación Informational",
     "Incidentes sin propietario"
    ],
-   "explanation": "Los incidentes en los que la perturbación del ataque actuó llevan una etiqueta de Disrupción de Ataque en la cola, y la página de incidente muestra una bandera amarilla y los activos contenidos. Defender Experts es una etiqueta de sistema diferente."
+   "explanation": "Los incidentes en los que intervino la interrupción automática llevan la etiqueta Attack Disruption en la cola. La página del incidente muestra un aviso amarillo y los activos contenidos. Defender Experts es una etiqueta de sistema distinta."
   },
   "SC200-T1-023": {
-   "stem": "Defender for Endpoint debe remediar archivos maliciosos automáticamente en estaciones de trabajo, pero en controladores de dominio cualquier remediación en carpetas del sistema operativo debe esperar a la aprobación analista. ¿Qué nivel de remediación se adapta al grupo del dispositivo controlador de dominio?",
+   "stem": "Defender for Endpoint debe corregir archivos maliciosos automáticamente en estaciones de trabajo, pero en los controladores de dominio cualquier corrección en carpetas del sistema operativo debe esperar la aprobación de un analista. ¿Qué nivel de corrección corresponde al grupo de dispositivos de controladores de dominio?",
    "options": [
-    "Semi, carpetas de núcleo",
-    "Semi, todas las carpetas",
+    "Semiautomático, carpetas principales (Semi, core folders)",
+    "Semiautomático, todas las carpetas (Semi, all folders)",
     "Automatización completa",
-    "No hay respuesta automatizada"
+    "Sin respuesta automatizada"
    ],
-   "explanation": "Con la aprobación necesaria para carpetas de núcleo, archivos en directorios del sistema operativo como Windows esperar en el centro de acción mientras que otras carpetas se remedian automáticamente. La aprobación para todas las carpetas también mantendría la remediación en cada otra ubicación."
+   "explanation": "Con aprobación requerida para carpetas principales, los archivos de directorios del sistema operativo, como Windows, esperan en el centro de acciones; otras carpetas se corrigen automáticamente. Exigir aprobación para todas las carpetas también detendría las correcciones en las demás ubicaciones."
   },
   "SC200-T1-024": {
    "stem": "Un firewall envía mensajes CEF a un reenviador de registros de Linux que ejecuta rsyslog junto con Azure Monitor Agent. ¿En qué tabla se almacenarán los eventos una vez analizados?",
@@ -244,88 +244,88 @@
     "$\\texttt{WindowsEvent}$",
     "$\\texttt{SecurityEvent}$"
    ],
-   "explanation": "CEF a través de AMA escribe mensajes paresed CEF a CommonSecurityLog. Plain syslog mensajes recopilados por Syslog a través de AMA tierra en la tabla Syslog."
+   "explanation": "CEF via AMA escribe los mensajes CEF analizados en CommonSecurityLog. Los mensajes syslog simples recopilados por Syslog via AMA se almacenan en la tabla Syslog."
   },
   "SC200-T1-025": {
-   "stem": "Un SOC quiere mover varias reglas de detección personalizadas a la frecuencia Continuous (NRT). ¿Cuáles dos consultas califican? (Elija dos.)",
+   "stem": "Un SOC quiere cambiar varias reglas de detección personalizada a frecuencia continua (Continuous, NRT). ¿Qué dos consultas cumplen los requisitos? (Elige dos opciones).",
    "options": [
-    "Una búsqueda externa de una lista de hash",
-    "Una unión de dos tablas de eventos de dispositivos",
-    "Un lazo de DeviceLogonEvents a IdentityInfo",
-    "Un filtro en los dominios de remitente EmailEvents",
-    "Un filtro en DeviceProcessEvents solo"
+    "Consulta con externaldata de una lista de hashes",
+    "Unión (union) de dos tablas de eventos de dispositivos",
+    "Unión (join) de DeviceLogonEvents con IdentityInfo",
+    "Filtro de dominios de remitentes en EmailEvents",
+    "Filtro únicamente en DeviceProcessEvents"
    ],
-   "explanation": "La frecuencia continua necesita una consulta en una tabla soportada que use operadores soportados, sin uniones, uniones, datos externos o líneas de comentarios. DeviceProcessEvents y EmailEvents son tablas soportadas; las consultas de unión y externaldata deben permanecer en una frecuencia programada."
+   "explanation": "La frecuencia continua requiere una consulta sobre una única tabla admitida con operadores admitidos, sin joins, unions, externaldata ni líneas de comentarios. DeviceProcessEvents y EmailEvents son tablas admitidas; las consultas con join, union o externaldata deben mantener una frecuencia programada."
   },
   "SC200-T1-026": {
    "stem": "Durante una sesión de respuesta en vivo, un analista quiere ejecutar un script PowerShell que el SOC escribió para recoger artefactos del navegador. ¿Qué debe pasar antes de que el analista pueda utilizar el comando run?",
    "options": [
     "Copiar el script con putfile",
     "Subirlo a la biblioteca",
-    "Aisla el dispositivo primero",
-    "Activa la protección de los manipuladores"
+    "Aislar primero el dispositivo",
+    "Activar la protección contra alteraciones"
    ],
-   "explanation": "La respuesta en vivo solo funciona con scripts que ya están en la biblioteca de respuesta en vivo del inquilino, por lo que el script se sube primero y luego se ejecuta por nombre. El comando putfile copia un archivo de biblioteca al dispositivo pero no hace un script no listado ejecutable."
+   "explanation": "La respuesta en directo solo ejecuta scripts que ya están en la biblioteca de respuesta en directo del inquilino, por lo que primero se carga el script y luego se ejecuta por nombre. putfile copia un archivo de la biblioteca al dispositivo, pero no hace ejecutable un script que no figure en ella."
   },
   "SC200-T1-027": {
-   "stem": "Un atacante tenía acceso a un buzón de correo del ejecutivo durante dos días. Con la concesión de licencias de Auditoría (Premio), ¿qué actividad auditada muestra qué elementos de correo abrió el atacante?",
+   "stem": "Un atacante tuvo acceso al buzón de un directivo durante dos días. Con una licencia Audit (Premium), ¿qué actividad auditada muestra qué elementos de correo abrió el atacante?",
    "options": [
     "SearchQueryInitiated",
     "MessageSent",
     "MailItemsAccessed",
     "New-InboxRule"
    ],
-   "explanation": "MailItemsAccessed registra el acceso a los artículos de correo y es el evento clave de Auditoría (Premium) para analizar una brecha de correo. Los eventos de búsqueda muestran lo que se buscó, no qué mensajes fueron leídos."
+   "explanation": "MailItemsAccessed registra el acceso a elementos de correo y es el evento clave de Audit (Premium) para determinar el alcance de una brecha de buzón. Los eventos de búsqueda indican lo que se buscó, no qué mensajes se leyeron."
   },
   "SC200-T1-028": {
    "stem": "Un analista ejecuta esta consulta sobre el inventario de dispositivos.\n\n$$\\begin{array}{l}\\texttt{DeviceInfo}\\\\\\texttt{| summarize arg\\_max(Timestamp, *) by DeviceId}\\end{array}$$\n\n¿Qué devuelve?",
    "options": [
     "La fila más antigua para cada dispositivo",
     "Cada fila para el dispositivo más ocupado",
-    "Una fila con el más nuevo",
+    "Una fila con la marca de tiempo más reciente",
     "La última fila para cada dispositivo"
    ],
-   "explanation": "arg_max(Timestamp, *) de DeviceId mantiene, para cada dispositivo, toda la fila con el Timestamp más grande, por lo que devuelve el registro de inventario más reciente por dispositivo. Sin la cláusula por la que devolvería una sola fila."
+   "explanation": "arg_max(Timestamp, *) by DeviceId conserva, por cada dispositivo, la fila completa con el valor Timestamp mayor, por lo que devuelve el registro de inventario más reciente de cada dispositivo. Sin la cláusula by devolvería una única fila."
   },
   "SC200-T1-029": {
-   "stem": "Un incidente incluye una larga línea de comando Base64-encoded PowerShell y el analista necesita saber qué hace. ¿Qué capacidad Microsoft Security Copilot incrustada debe usar?",
+   "stem": "Un incidente incluye una larga línea de comandos de PowerShell codificada en Base64 y la analista necesita saber qué hace. ¿Qué función integrada de Microsoft Security Copilot debe utilizar?",
    "options": [
-    "Resumen de dispositivos",
-    "El informe de incidentes",
-    "Resumen de incidentes",
+    "Resumen de dispositivo",
+    "Informe de incidente",
+    "Resumen de incidente",
     "Análisis de scripts"
    ],
-   "explanation": "El análisis de script explica scripts y líneas de comandos obfuscados de la historia de ataque. Un resumen de incidentes describe todo el ataque, y un resumen de dispositivo cubre la postura del dispositivo en lugar del script."
+   "explanation": "El análisis de scripts explica los scripts y líneas de comandos ofuscados de la secuencia del ataque. Un resumen de incidente describe el ataque completo; un resumen de dispositivo cubre el estado de seguridad del dispositivo, no el script."
   },
   "SC200-T1-030": {
-   "stem": "Una recomendación de optimización SOC dice que una tabla de alto volumen en el espacio de trabajo Contoso no es utilizada por reglas de análisis. ¿Qué clase de recomendación es esta?",
+   "stem": "Una recomendación de optimización del SOC indica que ninguna regla de análisis utiliza una tabla de gran volumen del área de trabajo de Contoso. ¿Qué tipo de recomendación es esta?",
    "options": [
-    "Cobertura basada en la amenaza",
-    "Valor de datos",
-    "Cobertura basada en el riesgo",
-    "INIC MITRE ATT plagaCK tagging"
+    "Cobertura basada en amenazas",
+    "Valor de los datos",
+    "Cobertura basada en riesgos",
+    "Etiquetado MITRE ATT&CK mediante IA"
    ],
-   "explanation": "Las recomendaciones de valor de datos indican datos ingeridos que añaden poco valor de seguridad y sugieren utilizarlo en reglas o trasladarlo a un plan más barato. Las recomendaciones de cobertura son sobre las lagunas en contra de las amenazas."
+   "explanation": "Las recomendaciones de valor de datos identifican datos ingeridos que aportan poco valor de seguridad y sugieren utilizarlos en reglas o trasladarlos a un plan más económico. Las recomendaciones de cobertura se refieren a carencias frente a amenazas."
   },
   "SC200-T1-031": {
-   "stem": "Un SOC mantiene registros indirectos en el nivel de lago de datos para ahorrar costes pero necesita contar por hora por destino para una regla de análisis. ¿Cuál es el enfoque más rentable?",
+   "stem": "Un SOC conserva registros detallados de proxy en el nivel Data lake para ahorrar costos, pero necesita recuentos por hora y destino para una regla de análisis. ¿Cuál es el enfoque más rentable?",
    "options": [
-    "Crear una regla sumaria",
-    "Ejecute un trabajo de búsqueda por hora",
-    "Mueva la tabla a los análisis",
-    "Marcar los resultados por hora"
+    "Crear una regla de resumen",
+    "Ejecutar un trabajo de búsqueda cada hora",
+    "Mover la tabla a Analytics",
+    "Guardar los resultados por hora como marcadores"
    ],
-   "explanation": "Una regla sumaria agrega los datos brutos en un programa en una tabla de análisis personalizado, por lo que la regla de análisis lee pequeñas filas sumarias mientras que las registros crudos permanecen en el nivel barato. Moving la tabla entera al nivel de análisis aumenta el costo de la ingestión."
+   "explanation": "Una regla de resumen agrega los datos brutos de forma programada en una tabla personalizada del nivel Analytics. Así, la regla de análisis lee filas de resumen pequeñas y los registros originales permanecen en el nivel económico. Mover toda la tabla a Analytics aumenta el costo de ingesta."
   },
   "SC200-T1-032": {
-   "stem": "Una prueba de penetración se ejecuta contra Contoso la semana próxima y desencadenará muchos incidentes conocidos de dos reglas de análisis. ¿Cómo debe detener la SOC estos incidentes que rompen la cola durante la prueba solamente?",
+   "stem": "Una prueba de penetración se ejecutará contra Contoso la próxima semana y generará muchos incidentes conocidos de dos reglas de análisis. ¿Cómo debe impedir el SOC que dichos incidentes saturen la cola solo durante la prueba?",
    "options": [
-    "Regla de automatización que los cierra, con fecha de caducidad",
-    "Playbook que elimina los incidentes a medida que llegan",
-    "Desactivar ambas reglas de análisis hasta que el examen termine",
-    "Lista de control de IPs de los probadores que las reglas nunca caducan"
+    "Regla de automatización que los cierre y tenga fecha de caducidad",
+    "Playbook que elimine los incidentes cuando lleguen",
+    "Desactivar ambas reglas de análisis hasta terminar la prueba",
+    "Lista de seguimiento de IP de los evaluadores que las reglas no dejan de aplicar"
    ],
-   "explanation": "Una regla de automatización puede cerrar los incidentes de coincidencia en la creación, etiquetarlos y expirar después de la prueba para que se apaga. Desactivar las reglas de análisis también ocultaría cualquier ataque real durante esa semana."
+   "explanation": "Una regla de automatización puede cerrar incidentes coincidentes al crearse, etiquetarlos y caducar tras la prueba para desactivarse automáticamente. Desactivar las reglas de análisis ocultaría también cualquier ataque real durante esa semana."
   },
   "SC200-T1-033": {
    "stem": "Un especialista en búsqueda de amenazas ejecuta la siguiente consulta.\n\n$$\\begin{array}{l}\\texttt{let Seen = DeviceNetworkEvents}\\\\\\texttt{\\ \\ | where Timestamp between (ago(30d) .. ago(1d))}\\\\\\texttt{\\ \\ | distinct RemoteIP;}\\\\\\texttt{DeviceNetworkEvents}\\\\\\texttt{| where Timestamp > ago(1d)}\\\\\\texttt{| join kind=leftanti Seen on RemoteIP}\\\\\\texttt{| distinct RemoteIP}\\end{array}$$\n\n¿Qué direcciones devuelve?",
@@ -335,115 +335,115 @@
     "IPs contactados todos los días de este mes",
     "IPs vistas en ambas ventanas"
    ],
-   "explanation": "Un izquierdanti mantiene filas desde el último día, cuyo RemoteIP no tiene partido en los últimos 29 días, por lo que el resultado es direcciones contactadas por primera vez. Un ensamblaje interior devolvería las direcciones vistas en ambas ventanas."
+   "explanation": "Una unión leftanti conserva las filas del último día cuyo RemoteIP no coincide con las de los 29 días anteriores, de modo que devuelve direcciones contactadas por primera vez. Una unión inner devolvería las direcciones vistas en ambas ventanas."
   },
   "SC200-T1-034": {
-   "stem": "Defender for Cloud Apps eleva una alerta de viaje imposible para un usuario. El analista confirma que la segunda dirección pertenece a la VPN sancionada por la compañía, que no está etiquetada. ¿Qué debe hacer?",
+   "stem": "Defender for Cloud Apps genera una alerta de viaje imposible para un usuario. La analista confirma que la segunda dirección pertenece a la VPN autorizada de la empresa, que no está etiquetada. ¿Qué debe hacer?",
    "options": [
-    "Marcar el usuario como comprometido",
-    "Aumentar la sensibilidad normativa a la alta",
+    "Marcar al usuario como comprometido",
+    "Elevar la sensibilidad de la política a alta",
     "Excluir al usuario de la política",
-    "Desestimarlo y etiquetar el rango VPN"
+    "Descartar la alerta y etiquetar el intervalo de IP de la VPN"
    ],
-   "explanation": "Un VPN corporativo sin etiquetar es un falso positivo: desestimar la alerta y añadir la gama IP de VPN a Defender for Cloud Apps con una etiqueta corporativa, por lo que es de confianza viajar a través de ella. Una sensibilidad superior suprime menos, excluyendo el usuario elimina la cobertura, y marcar el usuario sólo encaja en un verdadero positivo."
+   "explanation": "Una VPN corporativa sin etiquetar genera un falso positivo: descarta la alerta y añade el intervalo de IP de la VPN a Defender for Cloud Apps con una etiqueta corporativa, para que se confíe en los desplazamientos a través de ella. Una sensibilidad mayor suprime menos alertas, excluir al usuario elimina la cobertura y marcar al usuario solo corresponde a un verdadero positivo."
   },
   "SC200-T1-035": {
-   "stem": "Un grupo de intercambio de industrias publica indicadores STIX 2.1 de un servidor TAXII 2.1. ¿Cómo debe Contoso introducirlos en Microsoft Sentinel con el código menos personalizado?",
+   "stem": "Un grupo sectorial de intercambio de información publica indicadores STIX 2.1 desde un servidor TAXII 2.1. ¿Cómo debe Contoso incorporarlos a Microsoft Sentinel con el mínimo código personalizado?",
    "options": [
-    "El conector de Inteligencia de la Amenaza - TAXII",
-    "La API de Inteligencia de la Amenaza",
-    "El conector de la plataforma de inteligencia amenazante",
-    "Un libro de juegos que encuesta el alimento por hora"
+    "Conector Threat Intelligence - TAXII",
+    "API de carga de Threat Intelligence",
+    "Conector Threat Intelligence Platform",
+    "Playbook que consulta la fuente cada hora"
    ],
-   "explanation": "Sentinel tiene un cliente incorporado de TAXII en el conector Threat Intelligence - TAXII; le da la API root y ID de colección del servidor. La API de carga es para una plataforma de inteligencia de amenaza empujando objetos a través de REST."
+   "explanation": "Sentinel tiene un cliente TAXII integrado en el conector Threat Intelligence - TAXII. Se le proporciona la raíz de API y el identificador de colección del servidor. La API de carga está destinada a una plataforma de inteligencia de amenazas que envía objetos mediante REST."
   },
   "SC200-T1-036": {
-   "stem": "Un ingeniero necesita una regla de análisis de Microsoft Sentinel que comprueba nuevas fallas de inicio de sesión tan cerca de tiempo real como sea posible. ¿Con qué frecuencia se ejecuta una regla de tiempo casi real (NRT)?",
+   "stem": "Un ingeniero necesita una regla de análisis de Microsoft Sentinel que compruebe los nuevos errores de inicio de sesión lo más cerca posible del tiempo real. ¿Con qué frecuencia se ejecuta una regla de tiempo casi real (NRT)?",
    "options": [
     "Una vez por nueva fila de registro",
     "Una vez cada cinco minutos",
     "Una vez cada minuto",
     "Una vez cada hora"
    ],
-   "explanation": "Las reglas de NRT son un subconjunto limitado de reglas programadas diseñadas para funcionar una vez cada minuto. Están configuradas como reglas programadas pero con menos opciones, y todavía funcionan en un temporizador en lugar de por evento."
+   "explanation": "Las reglas NRT son un subconjunto limitado de reglas programadas diseñadas para ejecutarse una vez por minuto. Se configuran como reglas programadas, pero con menos opciones, y siguen funcionando mediante un temporizador en lugar de activarse por evento."
   },
   "SC200-T1-037": {
-   "stem": "Un analista abre el plazo de un dispositivo involucrado en un incidente y ve miles de eventos de la semana pasada. El analista quiere mostrar sólo los 20 minutos alrededor de un archivo malicioso escribir. ¿Qué debe hacer el analista?",
+   "stem": "Un analista abre la cronología de un dispositivo implicado en un incidente y observa miles de eventos de la última semana. Quiere mostrar únicamente los 20 minutos alrededor de la escritura de un archivo malicioso. ¿Qué debe hacer?",
    "options": [
     "Abrir el inventario de software del dispositivo",
     "Recopilar un paquete de investigación",
     "Establecer una fecha y un rango de tiempo personalizados",
     "Exportar el cronograma a CSV primero"
    ],
-   "explanation": "El plazo del dispositivo puede ser reducido a una fecha y un rango de tiempo personalizados, por lo que el analista ve los eventos alrededor del archivo escribir sin dejar la página. Exportar a CSV mueve el trabajo en otro lugar y la página del inventario no muestra ningún evento."
+   "explanation": "La cronología del dispositivo puede restringirse a un intervalo personalizado de fechas y horas para ver los eventos alrededor de la escritura del archivo sin salir de la página. Exportar a CSV desplaza el trabajo a otro lugar y el inventario no muestra eventos."
   },
   "SC200-T1-038": {
-   "stem": "El equipo rojo realizó una simulación de ataque aprobada, y el Defender XDR planteó un incidente para ello. ¿Cómo debería clasificar el incidente cuando lo resuelve?",
+   "stem": "El equipo rojo realizó una simulación de ataque aprobada y Defender XDR generó un incidente por ella. ¿Cómo debe clasificarlo la analista al resolverlo?",
    "options": [
-    "Actividades de información y actividades previstas",
-    "Falsa alerta positiva, inexacta",
-    "No está listo",
+    "Informativo, actividad esperada",
+    "Falso positivo, alerta inexacta",
+    "Sin establecer",
     "Verdadero positivo, malware"
    ],
-   "explanation": "La actividad informativa y esperada cubre pruebas de seguridad, actividad de equipo rojo y comportamiento inusual esperado de usuarios y aplicaciones confiables. Falso positivo es para alertas que son técnicamente inexactas, que no fueron."
+   "explanation": "Informativo, actividad esperada abarca pruebas de seguridad, actividad del equipo rojo y comportamiento inusual previsto de usuarios y aplicaciones de confianza. Falso positivo corresponde a alertas técnicamente inexactas, que no es el caso."
   },
   "SC200-T1-039": {
-   "stem": "Un analista debe ejecutar manualmente un libro de juego existente de disparos de incidentes de la página de incidente en Microsoft Sentinel, pero no debe ser capaz de editar los libros de juego. ¿Qué dos roles debe mantener el analista? (Elija dos.)",
+   "stem": "Un analista debe ejecutar manualmente un playbook existente con desencadenador de incidente desde la página de incidente de Microsoft Sentinel, pero no debe poder editar playbooks. ¿Qué dos roles debe tener? (Elige dos opciones).",
    "options": [
     "Microsoft Sentinel Playbook Operator",
     "Logic App Contributor",
     "Microsoft Sentinel Automation Contributor",
     "Microsoft Sentinel Responder"
    ],
-   "explanation": "El encuestador da acceso al incidente y Playbook Operator permite al analista ejecutar manualmente un libro de juego. Logic App Contributor también permitiría editar el libro de reproducción, y Automation Contributor es sólo para la cuenta de servicio Sentinel, no para los usuarios."
+   "explanation": "Responder da acceso al incidente y Playbook Operator permite al analista ejecutar manualmente un playbook. Logic App Contributor también permitiría editarlo, y Automation Contributor es solo para la cuenta de servicio de Sentinel, no para usuarios."
   },
   "SC200-T1-040": {
-   "stem": "Un informe de análisis de amenazas cubre un grupo de ransomware. El gerente de SOC pregunta qué dispositivos todavía faltan los parches y los ajustes seguros que recomienda el informe. ¿Dónde debe buscar el analista?",
+   "stem": "Un informe de análisis de amenazas describe un grupo de ransomware. El responsable del SOC pregunta a qué dispositivos todavía les faltan los parches y configuraciones seguras recomendados por el informe. ¿Dónde debe buscar el analista?",
    "options": [
-    "La historia de un incidente",
-    "Exposición y mitigación",
-    "La sección del informe de analistas",
-    "La pestaña de incidentes conexos"
+    "Secuencia de ataque de un incidente",
+    "Exposición y mitigaciones",
+    "Sección del informe del analista",
+    "Pestaña de incidentes relacionados"
    ],
-   "explanation": "La analítica de amenazas muestra la exposición y las atenuaciones, enumerando dispositivos con vulnerabilidades y mitigacións perdidas relevantes para esa amenaza.El informe analista describe la amenaza en sí mismo en lugar de sus propios dispositivos."
+   "explanation": "El análisis de amenazas muestra exposición y mitigaciones, con una lista de dispositivos que tienen vulnerabilidades y carecen de mitigaciones pertinentes para esa amenaza. El informe del analista describe la amenaza en sí, no los dispositivos propios."
   },
   "SC200-T1-041": {
-   "stem": "Transmisiones de Contoso Microsoft Graph actividad se registra en su espacio de trabajo Log Analytics a través de la configuración de diagnóstico Entra. ¿Qué tabla debería una consulta analista para ver la API llama una aplicación sospechosa?",
+   "stem": "Contoso transmite registros de actividad de Microsoft Graph a su área de trabajo de Log Analytics mediante la configuración de diagnóstico de Entra. ¿Qué tabla debe consultar un analista para ver las llamadas de API de una aplicación sospechosa?",
    "options": [
     "AADServicePrincipalSignInLogs",
     "MicrosoftGraphActivityLogs",
     "OfficeActivity",
     "AuditLogs"
    ],
-   "explanation": "Los registros de actividad de Gráficos aterrizan en la tabla MicrosoftGraphActivityLogs, con columnas como AppId, RequestUri, RequestMethod y ResponseStatusCode. Las tablas de registro y auditoría muestran autenticaciones y cambios de directorio, no cada solicitud de Gráfico."
+   "explanation": "Los registros de actividad de Graph se almacenan en MicrosoftGraphActivityLogs, con columnas como AppId, RequestUri, RequestMethod y ResponseStatusCode. Las tablas de inicio de sesión y auditoría muestran autenticaciones y cambios de directorio, no cada solicitud de Graph."
   },
   "SC200-T1-042": {
-   "stem": "Entra ID Protection muestra que un atacante tiene la contraseña de un usuario y también puede completar MFA para la cuenta. ¿Qué dos acciones debe tomar el analista de inmediato? (Elija dos.)",
+   "stem": "Entra ID Protection muestra que un atacante posee la contraseña de un usuario y también puede completar MFA para esa cuenta. ¿Qué dos acciones debe realizar el analista de inmediato? (Elige dos opciones).",
    "options": [
-    "Desestimar el riesgo de usuario",
-    "Confirme el registro seguro",
-    "Bloquear el usuario",
-    "Exportar el informe de los usuarios riesgosos",
-    "Rechazar todas las tokens de actualización"
+    "Descartar el riesgo de usuario",
+    "Confirmar que el inicio de sesión es seguro",
+    "Bloquear al usuario",
+    "Exportar el informe de usuarios de riesgo",
+    "Revocar todos los tokens de actualización"
    ],
-   "explanation": "Cuando el atacante puede restablecer la contraseña o realizar MFA, la guía de Microsoft es bloquear al usuario y revocar todas las tokens de actualización y acceso, luego restablecer la contraseña. Desestimar el riesgo o confirmar la seguridad de registro ocultaría un compromiso real."
+   "explanation": "Cuando el atacante puede restablecer la contraseña o realizar MFA, Microsoft recomienda bloquear al usuario y revocar todos los tokens de actualización y acceso, y después restablecer la contraseña. Descartar el riesgo o confirmar que el inicio de sesión es seguro ocultaría un compromiso real."
   },
   "SC200-T1-043": {
-   "stem": "Un analista sostiene a Microsoft Sentinel Responder y debe construir un nuevo libro de trabajo que traduzca fallos de registro. ¿Qué papel adicional es necesario?",
+   "stem": "Un analista tiene el rol Microsoft Sentinel Responder y debe crear un libro de trabajo nuevo con gráficos de los errores de inicio de sesión. ¿Qué rol adicional necesita?",
    "options": [
-    "Monitoreo del lector",
-    "Distribuidor de libros de trabajo",
+    "Monitoring Reader",
+    "Workbook Contributor",
     "Logic App Contributor",
-    "Operador de Playbook"
+    "Playbook Operator"
    ],
-   "explanation": "Crear o eliminar libros de trabajo necesita Contributor de Sentinel, o un papel menos Centinela junto con el Contribuidor de Workbook. Logic App Contributor es para los libros de juego."
+   "explanation": "Crear o eliminar libros de trabajo requiere Sentinel Contributor, o un rol Sentinel con menos permisos junto con Workbook Contributor. Logic App Contributor corresponde a playbooks."
   },
   "SC200-T1-044": {
-   "stem": "Un ingeniero de SOC quiere un asistente de AI en el Código de Visual Studio para responder preguntas sobre datos en el lago de datos Sentinel en lenguaje simple, sin que el ingeniero conozca los nombres de tablas o escriba KQL. ¿Qué debe conectar el ingeniero?",
+   "stem": "Un ingeniero del SOC quiere que un asistente de IA en Visual Studio Code responda preguntas en lenguaje natural sobre los datos del lago de datos de Sentinel, sin que el ingeniero conozca los nombres de tablas o escriba KQL. ¿Qué debe conectar?",
    "options": [
-    "El servidor Sentinel MCP",
-    "Un libro de juegos Logic Apps",
-    "Un conector de Inteligencia de Amenaza",
+    "Servidor MCP de Sentinel",
+    "Playbook de Logic Apps",
+    "Conector de inteligencia de amenazas",
     "Azure Monitor Agent"
    ],
    "explanation": "El servidor MCP de Microsoft Sentinel ofrece colecciones de herramientas alojadas, como la exploración de datos, que permiten a los clientes compatibles consultar datos del lago en lenguaje natural. Un playbook automatiza respuestas pero no permite que un asistente explore datos."
@@ -451,66 +451,66 @@
   "SC200-T1-045": {
    "stem": "Contoso tiene 30 suscripciones Azure y quiere registros de actividad de cada uno de ellos enviados a su espacio de trabajo Microsoft Sentinel, incluyendo suscripciones creadas más adelante. ¿Qué dos pasos debe tomar el ingeniero? (Elija dos.)",
    "options": [
-    "Permitir el Syslog a través de conector AMA",
-    "Instalar AMA en una VM en cada suscripción",
-    "Ejecutar una tarea de remediación para las suscripciones existentes",
-    "Asignar Azure Policy para la configuración de registros de actividad"
+    "Habilitar el conector Syslog via AMA",
+    "Instalar AMA en una VM de cada suscripción",
+    "Ejecutar una tarea de corrección para las suscripciones existentes",
+    "Asignar Azure Policy a la configuración de registros de actividad"
    ],
-   "explanation": "El conector Azure Activity utiliza Azure Policy para aplicar ajustes de diagnóstico que transmiten registros de actividad al espacio de trabajo, y una tarea de rehabilitación aplica la política a los recursos que ya existen. Los registros de actividad son un registro de plataformas, por lo que ningún agente está involucrado."
+   "explanation": "El conector Azure Activity usa Azure Policy para aplicar ajustes de diagnóstico que transmiten registros de actividad al área de trabajo. Una tarea de corrección aplica la política a los recursos existentes. Los registros de actividad son registros de plataforma, por lo que no interviene ningún agente."
   },
   "SC200-T1-046": {
-   "stem": "Coincide cada descripción del tipo de regla de análisis de Microsoft Sentinel que describe:",
+   "stem": "Relaciona cada descripción con el tipo de regla de análisis de Microsoft Sentinel que describe:",
    "rows": [
-    "Ejecuta una consulta KQL en un horario sobre un lookback",
-    "Escribe hallazgos a una tabla, no a alertas",
-    "Coincide con datos CEF, Syslog y DNS a indicadores de Microsoft",
-    "Corre cada minuto con menos configuraciones"
+    "Ejecuta una consulta KQL de forma programada sobre un periodo retrospectivo",
+    "Escribe hallazgos en una tabla, no en alertas",
+    "Compara datos CEF, Syslog y DNS con indicadores de Microsoft",
+    "Se ejecuta cada minuto con menos opciones"
    ],
    "columns": [
     "Anomalía",
     "Inteligencia de amenazas",
-    "Programado",
+    "Programada",
     "NRT"
    ],
-   "explanation": "Las reglas programadas ejecutan una consulta a intervalos de tiempo sobre una ventana de retrovisor. La anomalía reglas récord resultados en la tabla de anomalías en lugar de levantar alertas, la regla de Microsoft Threat Intelligence Analytics coincide con eventos CEF, Syslog y DNS a indicadores de Microsoft, y las reglas NRT funcionan cada minuto."
+   "explanation": "Las reglas programadas ejecutan consultas a intervalos determinados sobre un periodo retrospectivo. Las reglas de anomalías registran resultados en la tabla Anomalies en lugar de generar alertas; la regla Microsoft Threat Intelligence Analytics compara eventos CEF, Syslog y DNS con indicadores de Microsoft; las reglas NRT se ejecutan cada minuto."
   },
   "SC200-T1-047": {
-   "stem": "¿Qué acción de respuesta Defender for Endpoint encaja mejor en cada situación?",
+   "stem": "¿Qué acción de respuesta de Defender for Endpoint corresponde mejor a cada situación?",
    "rows": [
-    "Unmanaged laptop spread malware sobre SMB",
-    "PC a bordo debe detener todo tráfico de red",
-    "PC a bordo debe ejecutar sólo código de Microsoft-signed"
+    "Portátil no administrado que propaga malware mediante SMB",
+    "PC incorporado que debe detener todo el tráfico de red",
+    "PC incorporado que solo debe ejecutar código firmado por Microsoft"
    ],
    "columns": [
-    "Ejecución de la aplicación restringida",
+    "Restringir ejecución de aplicaciones",
     "Contener dispositivo",
-    "Dispositivo de aislamiento"
+    "Aislar dispositivo"
    ],
-   "explanation": "Contain device funciona en dispositivos que no están a bordo diciéndoles a los dispositivos a bordo que bloqueen el tráfico con ellos. Isolation necesita el sensor en el dispositivo en sí mismo, y restringir la ejecución de la aplicación limita el dispositivo a los archivos firmados con un certificado de Microsoft."
+   "explanation": "Contener dispositivo funciona con dispositivos no incorporados al indicar a los dispositivos incorporados que bloqueen el tráfico con ellos. Aislar necesita el sensor en el propio dispositivo; restringir la ejecución de aplicaciones limita el dispositivo a archivos firmados con un certificado emitido por Microsoft."
   },
   "SC200-T1-048": {
-   "stem": "Coincide cada requisito para el Defender for Endpoint función avanzada que lo cumple:",
+   "stem": "Relaciona cada requisito con la función avanzada de Defender for Endpoint que lo cumple:",
    "rows": [
-    "Bloquear un hash de archivos maliciosos a través de dispositivos",
-    "Bloquear una lista de direcciones IP en puntos finales",
-    "Detener aplicaciones que cambian la configuración de Defender Antivirus",
-    "Ejecute scripts en un dispositivo durante una investigación"
+    "Bloquear un hash de archivo malicioso en todos los dispositivos",
+    "Bloquear una lista de direcciones IP en dispositivos finales",
+    "Impedir que aplicaciones cambien la configuración de Defender Antivirus",
+    "Ejecutar scripts en un dispositivo durante una investigación"
    ],
    "columns": [
-    "Respuesta en vivo",
+    "Respuesta en directo",
     "Indicadores de red personalizados",
-    "Permitir o bloquear el archivo",
-    "Protección de los tamperes"
+    "Permitir o bloquear archivo",
+    "Protección contra alteraciones"
    ],
-   "explanation": "Permitir o bloquear archivo le permite añadir indicadores de archivo, indicadores de red personalizados manejan IPs, dominios y URLs, y tamper protección bloquea la configuración Defender Antivirus. Respuesta en vivo abre una shell remota para scripts y la colección de archivos."
+   "explanation": "Permitir o bloquear archivos permite añadir indicadores de archivo; los indicadores de red personalizados gestionan IP, dominios y URL; y la protección contra alteraciones bloquea cambios en la configuración de Defender Antivirus. La respuesta en directo abre una consola remota para scripts y recopilación de archivos."
   },
   "SC200-T1-049": {
-   "stem": "¿Qué tabla de caza avanzada registra cada actividad?",
+   "stem": "¿Qué tabla de Advanced Hunting registra cada actividad?",
    "rows": [
-    "Un usuario selecciona una URL de enlaces seguros en el correo electrónico",
-    "Un registro de Kerberos a un controlador de dominio",
-    "Un valor se añade bajo una tecla Run",
-    "El SHA256 de un adjunto de correo electrónico"
+    "Un usuario selecciona una URL de Safe Links en correo electrónico",
+    "Inicio de sesión Kerberos en un controlador de dominio",
+    "Se añade un valor bajo una clave Run del registro",
+    "SHA256 de un archivo adjunto de correo electrónico"
    ],
    "columns": [
     "IdentityLogonEvents",
@@ -518,87 +518,87 @@
     "DeviceRegistryEvents",
     "EmailAttachmentInfo"
    ],
-   "explanation": "Registros UrlClickEvents Safe Links clicks, autenticación de registros IdentityLogonEvents contra Active Directory y servicios en línea, cambios de registro de archivos DeviceRegistryEvents como Run keys, y EmailAttachmentInfo contiene detalles de adjuntos incluyendo hashes."
+   "explanation": "UrlClickEvents registra clics de Safe Links; IdentityLogonEvents registra autenticaciones en Active Directory y servicios en línea; DeviceRegistryEvents registra cambios del registro, como claves Run; y EmailAttachmentInfo contiene detalles de adjuntos, incluidos los hashes."
   },
   "SC200-T1-050": {
-   "stem": "Desde el 12 de octubre de 2026, una regla de ajuste de alerta integrada en Defender XDR establece Microsoft Purview alertas de prevención de la pérdida de datos como comportamientos, por lo que ya no llegan a la cola de incidentes por defecto. ¿Dónde puede un analista Contoso todavía cazar estas señales DLP en Defender XDR?",
+   "stem": "Desde el 12 de octubre de 2026, una regla integrada de ajuste de alertas en Defender XDR establece las alertas de prevención de pérdida de datos de Microsoft Purview como comportamientos, por lo que ya no llegan a la cola de incidentes de forma predeterminada. ¿Dónde puede un analista de Contoso seguir buscando estas señales DLP en Defender XDR?",
    "options": [
     "Las tablas CloudAppEvents y EmailEvents",
     "Las tablas AlertInfo y AlertEvidence",
     "Las tablas BehaviorInfo y BehaviorEntities",
     "Las tablas IdentityInfo y IdentityQueryEvents"
    ],
-   "explanation": "El conjunto incorporado como regla de comportamiento para las alertas Purview DLP las mantiene en las tablas BehaviorInfo y BehaviorEntities en Búsqueda Avanzada, y en el portal Purview. Un administrador que quiere alertas DLP de vuelta en la cola de incidente puede apagar la regla bajo el afinado Alerta."
+   "explanation": "La regla integrada Set as behavior para alertas de Purview DLP las mantiene en las tablas BehaviorInfo y BehaviorEntities de Advanced Hunting y en el portal Purview. Un administrador que quiera devolver las alertas DLP a la cola de incidentes puede desactivar la regla en Alert tuning."
   },
   "SC200-T2-001": {
    "stem": "ZAP movió un boletín de proveedores legítimo a la carpeta Junk Email para muchos usuarios. ¿Qué debe hacer el administrador para que Microsoft pueda corregir el veredicto?",
    "options": [
-    "Informe a Microsoft como bueno",
-    "Libera los mensajes de cuarentena",
-    "Agregar al remitente a la lista de permitidos y bloqueados del inquilino",
-    "Regrese los mensajes con el Explorador de la Amenaza"
+    "Enviar a Microsoft como legítimo (good)",
+    "Liberar los mensajes de cuarentena",
+    "Añadir el remitente a la lista Tenant Allow/Block List",
+    "Mover los mensajes de vuelta con Threat Explorer"
    ],
-   "explanation": "Un falso positivo de ZAP se reporta a Microsoft a través de Submissions, que envía el mensaje para el análisis y también puede crear entradas de permiso. Moving o libera copias, o agrega una entrada de permiso por su cuenta, fija esta entrega pero no pide a Microsoft para corregir el veredicto."
+   "explanation": "Un falso positivo de ZAP se comunica a Microsoft mediante Submissions, que envía el mensaje para analizarlo y puede crear entradas de permiso. Mover o liberar las copias, o añadir solo una entrada de permiso, corrige esa entrega, pero no pide a Microsoft que corrija la clasificación."
   },
   "SC200-T2-002": {
-   "stem": "Un portátil Contoso es etiquetado Finanzas y funciona Windows 11. Se corresponde con el grupo de Finanzas clasificado 3 y el grupo Windows 11 clasificado 1. ¿A qué grupo de dispositivos pertenecerá el portátil?",
+   "stem": "Un portátil de Contoso tiene la etiqueta Finance y ejecuta Windows 11. Coincide con el grupo Finance de prioridad 3 y el grupo Windows 11 de prioridad 1. ¿A qué grupo pertenecerá el portátil?",
    "options": [
-    "Dispositivos no agrupados",
-    "Cada uno de los dos grupos",
-    "El grupo financiero",
-    "El grupo Windows 11"
+    "Dispositivos sin agrupar",
+    "A ambos grupos",
+    "Grupo Finance",
+    "Grupo Windows 11"
    ],
    "explanation": "Cuando un dispositivo coincide con más de un grupo de dispositivos, se añade sólo al grupo más alto, y el rango 1 es el más alto. Un dispositivo nunca se coloca en dos grupos a la vez."
   },
   "SC200-T2-003": {
-   "stem": "Defender for Identity alerta sobre un posible reconocimiento, y el analista quiere ver qué cuentas corrieron las consultas de LDAP para los miembros de grupos privilegiados. ¿Qué tabla debería usar la cacería?",
+   "stem": "Defender for Identity alerta de un posible reconocimiento y el analista quiere ver qué cuentas ejecutaron consultas LDAP de miembros de grupos privilegiados. ¿Qué tabla debe utilizar?",
    "options": [
     "$\\texttt{IdentityLogonEvents}$",
     "$\\texttt{IdentityDirectoryEvents}$",
     "$\\texttt{IdentityQueryEvents}$",
     "$\\texttt{DeviceNetworkEvents}$"
    ],
-   "explanation": "IdentityQueryEvents registra consultas contra objetos Active Directory como usuarios, grupos y dispositivos, donde se muestra el reconocimiento de LDAP. IdentityDirectoryEvents registra cambios en los objetos del directorio, no en los buscadores."
+   "explanation": "IdentityQueryEvents registra consultas a objetos de Active Directory, como usuarios, grupos y dispositivos, donde aparece el reconocimiento LDAP. IdentityDirectoryEvents registra cambios en objetos del directorio, no consultas de búsqueda."
   },
   "SC200-T2-004": {
-   "stem": "Contoso recoge eventos de seguridad a través de Windows Event Hacia un coleccionista con AMA y el conector Windows Forwarded Events. Varias reglas Sentinel incorporadas para eventos Windows Security nunca disparan. ¿Cuál es la causa más probable?",
+   "stem": "Contoso recopila eventos del registro de seguridad mediante Windows Event Forwarding (WEF) en un recopilador con AMA y el conector Windows Forwarded Events. Varias reglas integradas de Sentinel para eventos de seguridad de Windows nunca se activan. ¿Cuál es la causa más probable?",
    "options": [
-    "El coleccionista necesita también al agente Log Analytics",
-    "Los eventos aterrizan en WindowsEvent, no SecurityEvent",
-    "Los acontecimientos futuros se mantienen durante un día sólo",
-    "WEF despoja los IDs de eventos de Seguridad en el futuro"
+    "El recopilador necesita también el agente Log Analytics",
+    "Los eventos se almacenan en WindowsEvent, no en SecurityEvent",
+    "Los eventos reenviados solo se conservan un día",
+    "WEF elimina los identificadores de los eventos de seguridad reenviados"
    ],
-   "explanation": "Los eventos previstos, incluidos los eventos de registro de seguridad, se escriben en la tabla WindowsEvent, mientras que muchas reglas incorporadas consultan SecurityEvent. Use Windows Security Events vía AMA, o adapte las reglas a los paresers WindowsEvent o ASIM."
+   "explanation": "Los eventos reenviados, incluidos los del registro de seguridad, se escriben en WindowsEvent, mientras que muchas reglas integradas consultan SecurityEvent. Utiliza Windows Security Events via AMA, o adapta las reglas a WindowsEvent o a analizadores ASIM."
   },
   "SC200-T2-005": {
-   "stem": "Después de que un espacio de trabajo de Microsoft Sentinel está a bordo del portal Microsoft Defender, un ingeniero revisa sus viejas reglas de creación de incidentes de seguridad de Microsoft. ¿Qué les ha pasado?",
+   "stem": "Después de incorporar un área de trabajo de Microsoft Sentinel al portal de Microsoft Defender, un ingeniero revisa las antiguas reglas de creación de incidentes de seguridad de Microsoft. ¿Qué ocurrió con ellas?",
    "options": [
     "Están desactivados automáticamente",
     "Se siguen ejecutando como reglas NRT",
     "Están fusionados con Fusion",
     "Se convierten en reglas programadas"
    ],
-   "explanation": "Las reglas de seguridad de Microsoft no están disponibles una vez que Sentinel está a bordo del portal Defender, porque el Defender XDR crea los incidentes; las reglas existentes se desactivan automáticamente. No se convierten a otro tipo de regla."
+   "explanation": "Las reglas de seguridad de Microsoft ya no están disponibles cuando Sentinel se incorpora al portal Defender, porque Defender XDR crea los incidentes. Las reglas existentes se desactivan automáticamente; no se convierten en otro tipo de regla."
   },
   "SC200-T2-006": {
-   "stem": "El portátil de un gerente de ventas en Fabrikam debe estar aislado, pero el gerente todavía necesita utilizar Outlook y equipos para hablar con el equipo de seguridad. ¿Qué opción de aislamiento satisface esta necesidad?",
+   "stem": "El portátil de un responsable de ventas de Fabrikam debe aislarse, pero este aún necesita usar Outlook y Microsoft Teams para comunicarse con seguridad. ¿Qué opción de aislamiento satisface la necesidad?",
    "options": [
     "Aislamiento selectivo",
     "Aislamiento completo",
     "Contener dispositivo",
-    "Ejecución de la aplicación restringida"
+    "Restringir la ejecución de aplicaciones"
    ],
-   "explanation": "El aislamiento selectivo puede mantener la conectividad de Outlook y Microsoft Teams al bloquear el tráfico de otras redes. El aislamiento completo bloquea esas aplicaciones también, y contener dispositivo está destinado a dispositivos que no están a bordo."
+   "explanation": "El aislamiento selectivo puede mantener la conectividad con Outlook y Microsoft Teams mientras bloquea el tráfico restante. El aislamiento completo bloquea también esas aplicaciones y contener dispositivo se destina a dispositivos no incorporados."
   },
   "SC200-T2-007": {
-   "stem": "Por defecto, ¿cuánto tiempo se dispone de datos avanzados de caza del Defender XDR en el nivel de análisis antes de que se prorrogue cualquier retención?",
+   "stem": "De forma predeterminada, ¿durante cuánto tiempo están disponibles los datos de búsqueda avanzada de Defender XDR en el nivel Analytics antes de ampliar la retención?",
    "options": [
     "180 días",
     "90 días",
     "1 año",
     "30 días"
    ],
-   "explanation": "Los datos de caza de amenazas Defender XDR se guardan en el nivel predeterminado XDR durante 30 días por defecto, incluido en la licencia XDR. Extender hasta 90 días en el nivel de análisis añade costos de ingestión Sentinel."
+   "explanation": "Los datos de búsqueda de amenazas de Defender XDR se conservan de forma predeterminada 30 días en el nivel predeterminado de XDR, incluido en la licencia XDR. Ampliarlos hasta 90 días en el nivel Analytics añade costos de ingesta de Sentinel."
   },
   "SC200-T2-008": {
    "stem": "Durante un ataque en curso, un analista quiere programar una consulta de búsqueda para comprobar con regularidad si persiste el comportamiento del atacante y guardar los resultados de cada ejecución en el lago de datos para analizarlos más adelante. ¿Qué debe configurar?",
@@ -608,10 +608,10 @@
     "Un marcador",
     "Un trabajo programado de KQL"
    ],
-   "explanation": "La guía de caza de Microsoft es utilizar trabajos KQL para monitorear comportamiento de atacante y los resultados de búsqueda persistentes en el lago de datos Sentinel; Los flujos de vida de Sentinel ya no están disponibles. Un marcador guarda filas una vez y no funciona de nuevo."
+   "explanation": "La guía de búsqueda de Microsoft recomienda utilizar trabajos KQL para supervisar el comportamiento del atacante y conservar los resultados de consulta en el lago de datos de Sentinel. Las sesiones de streaming en directo de Sentinel (livestreams) ya no están disponibles. Un marcador guarda filas una vez y no vuelve a ejecutarse."
   },
   "SC200-T2-009": {
-   "stem": "¿Hasta dónde hace la búsqueda de purge de automóviles de cero horas entregada correo electrónico cuando actúa en un nuevo veredicto?",
+   "stem": "¿Hasta qué momento anterior busca la purga automática de hora cero (ZAP) entre los correos entregados cuando actúa según una nueva clasificación?",
    "options": [
     "30 días",
     "7 días",
@@ -621,54 +621,54 @@
    "explanation": "La búsqueda de ZAP se limita a las últimas 48 horas de correo electrónico entregado, y los usuarios no son notificados cuando mueve un mensaje."
   },
   "SC200-T2-010": {
-   "stem": "Un analista construyó una búsqueda que encuentra un mensaje de phishing en muchos buzones, pero New-ComplianceSearchAction -Purge falla con un error sobre el parámetro Purge. ¿Qué papel tiene más probabilidades de falta?",
+   "stem": "Una analista creó una búsqueda que encuentra un mensaje de phishing en muchos buzones, pero New-ComplianceSearchAction -Purge falla con un error sobre el parámetro Purge. ¿De qué rol carece probablemente?",
    "options": [
     "eDiscovery Manager",
-    "Búsqueda de cumplimiento",
+    "Compliance Search",
     "Security Reader",
-    "Búsqueda y Purge"
+    "Search And Purge"
    ],
-   "explanation": "Eliminar mensajes necesita el papel de Búsqueda y Purga en el portal Purview, directamente o a través de la Administración de la Organización allí. Compliance Search y eDiscovery Manager permiten la búsqueda pero no borragir."
+   "explanation": "Eliminar mensajes requiere el rol Search And Purge en el portal Purview, directamente o mediante Organization Management de ese portal. Compliance Search y eDiscovery Manager permiten buscar, pero no eliminar."
   },
   "SC200-T2-011": {
-   "stem": "La interrupción automática de los ataques podría contener dispositivos de un hospital que controlan el paciente, que nunca deben ser cortados automáticamente. ¿Cuál es la forma recomendada para protegerlos?",
+   "stem": "La interrupción automática de ataques podría contener dispositivos de un hospital que monitorizan a pacientes y que no deben desconectarse automáticamente bajo ninguna circunstancia. ¿Cuál es la forma recomendada de protegerlos?",
    "options": [
-    "Etiquetarlas como activos críticos en el inventario",
-    "Añádalos como exclusiones de perturbación de ataque",
-    "Restringir la ejecución de la aplicación en los dispositivos",
-    "Establecer su grupo de dispositivos a semi automatización"
+    "Etiquetarlos como activos críticos en el inventario",
+    "Añadirlos como exclusiones de interrupción de ataques",
+    "Restringir la ejecución de aplicaciones en los dispositivos",
+    "Establecer el grupo de dispositivos en automatización parcial"
    ],
-   "explanation": "Defender le permite excluir usuarios, dispositivos y direcciones IP compatibles de la contención automatizada, por lo que los activos críticos se ahorran mientras la perturbación todavía protege todo lo demás. Desactivar la función elimina la protección para todo el inquilino."
+   "explanation": "Defender permite excluir de la contención automatizada a usuarios, dispositivos y direcciones IP admitidos. Así se preservan los activos críticos mientras la interrupción mantiene protegidos los demás. Desactivar la función elimina la protección de todo el inquilino."
   },
   "SC200-T2-012": {
    "stem": "Un analista ejecuta la siguiente consulta.\n\n$$\\begin{array}{l}\\texttt{DeviceLogonEvents}\\\\\\texttt{| where Timestamp > ago(1d)}\\\\\\texttt{| where ActionType == \"LogonFailed\"}\\\\\\texttt{| summarize Failures = count() by DeviceName, bin(Timestamp, 1h)}\\\\\\texttt{| where Failures > 50}\\end{array}$$\n\n¿Qué representa cada fila del resultado?",
    "options": [
-    "Una hora en la que más de 50 dispositivos fallaron",
+    "Una hora en la que fallaron más de 50 dispositivos",
     "Un dispositivo y una hora con más de 50 fallos",
-    "Un dispositivo con más de 50 fallas ese día",
-    "Un logotipo fallido que duró más de 50 segundos"
+    "Un dispositivo con más de 50 fallos ese día",
+    "Un inicio de sesión fallido que duró más de 50 segundos"
    ],
-   "explanation": "La agrupa por DeviceName y bin(Timestamp, 1h) da una fila por dispositivo por hora, y el filtro final mantiene los buckets con más de 50 enchufadores fallidos. Los totales para todo el día necesitarían quitar la papelera."
+   "explanation": "Agrupar por DeviceName y bin(Timestamp, 1h) produce una fila por dispositivo y hora. El filtro final conserva los intervalos con más de 50 intentos fallidos de inicio de sesión. Para obtener totales de todo el día habría que eliminar bin."
   },
   "SC200-T2-013": {
-   "stem": "Defender for Identity reporta que la hachilla NTLM de una cuenta de escritorio de ayuda se utilizó para autenticar desde un ordenador donde ese usuario nunca se firmó. ¿Qué alerta es esta?",
+   "stem": "Defender for Identity informa de que se utilizó el hash NTLM de una cuenta de la mesa de ayuda para autenticarse desde un equipo donde ese usuario nunca había iniciado sesión. ¿Qué alerta es esta?",
    "options": [
-    "Suspección de ataque de asombro AS-REP",
-    "Uso de billetes de oro sospechosos",
-    "Suspección de Kerberos SPN exposición",
-    "Suspendido paso-el-hash"
+    "Sospecha de ataque AS-REP Roasting",
+    "Sospecha de uso de Golden Ticket",
+    "Sospecha de exposición de SPN de Kerberos",
+    "Sospecha de pass-the-hash"
    ],
-   "explanation": "Reutilizar un hash robado de NTLM de otro equipo es pasar-el-hash, una alerta de movimiento lateral. Golden Ticket implica entradas de Kerberos falsificados, y la exposición SPN y asado AS-REP son ataques de acceso credencial contra Kerberos."
+   "explanation": "Reutilizar un hash NTLM robado desde otro equipo es pass-the-hash, una alerta de movimiento lateral. Golden Ticket implica tickets Kerberos falsificados; la exposición de SPN y AS-REP Roasting son ataques de acceso a credenciales contra Kerberos."
   },
   "SC200-T2-014": {
-   "stem": "En un Syslog a través de la regla de recogida de datos AMA, el ingeniero selecciona LOG_ERR como el nivel mínimo para la instalación authpriv. ¿Qué mensajes se recopilan?",
+   "stem": "En una regla de recopilación de datos Syslog via AMA, el ingeniero selecciona LOG_ERR como nivel mínimo para la categoría (facility) authpriv. ¿Qué mensajes se recopilan?",
    "options": [
-    "LOG_ERR mensajes solamente",
-    "LOG_ERR y cada nivel menos severo",
-    "LOG_ERR y cada nivel más severo",
-    "Cada nivel de los derechos de los ciudadanos"
+    "Solo mensajes LOG_ERR",
+    "LOG_ERR y todos los niveles menos graves",
+    "LOG_ERR y todos los niveles más graves",
+    "Todos los niveles de authpriv"
    ],
-   "explanation": "Eligiendo un nivel mínimo de registro recoge ese nivel y todos los niveles con mayor gravedad, por lo que LOG_ERR trae LOG_CRIT, LOG_ALERT y LOG_EMERG también. Niveles menos severos como LOG_WARNING se dejan fuera."
+   "explanation": "Seleccionar un nivel mínimo de registro recopila ese nivel y todos los niveles de mayor gravedad, de modo que LOG_ERR también incluye LOG_CRIT, LOG_ALERT y LOG_EMERG. Se excluyen los niveles menos graves, como LOG_WARNING."
   },
   "SC200-T2-015": {
    "stem": "Un ingeniero quiere que la regla de detección personalizada que usa esta consulta ponga automáticamente el archivo en cuarentena.\n\n$$\\begin{array}{l}\\texttt{DeviceFileEvents}\\\\\\texttt{| where FolderPath startswith @\"C:\\textbackslash{}ProgramData\\textbackslash{}\" and FileName endswith \".dll\"}\\\\\\texttt{| where InitiatingProcessFileName =\\~{} \"mshta.exe\"}\\\\\\texttt{| project Timestamp, ReportId, DeviceId, FileName, FolderPath}\\end{array}$$\n\n¿Qué columna adicional debe devolver la consulta?",
@@ -678,57 +678,57 @@
     "MD5",
     "SHA256"
    ],
-   "explanation": "La acción de archivo Quarantine funciona en archivos en la columna SHA1, InitiatingProcessSHA1, SHA256 o InitiatingProcessSHA256. Un nombre de archivo y la ruta no son suficientes, MD5 no es una de las columnas soportadas, y AccountSid se utiliza para las acciones del usuario."
+   "explanation": "La acción Quarantine file funciona con archivos en las columnas SHA1, InitiatingProcessSHA1, SHA256 o InitiatingProcessSHA256. El nombre y la ruta del archivo no bastan; MD5 no es una columna admitida, y AccountSid se utiliza para acciones de usuario."
   },
   "SC200-T2-016": {
-   "stem": "Un analista contiene un dispositivo NAS comprometido y no gestionado. Un minuto más tarde otro servidor a bordo todavía puede alcanzarlo. ¿Cuál es la explicación más probable?",
+   "stem": "Un analista contiene un dispositivo NAS comprometido y no administrado. Un minuto después, otro servidor incorporado aún puede acceder a él. ¿Cuál es la explicación más probable?",
    "options": [
-    "El contenido necesita el NAS a bordo",
+    "La contención requiere que el NAS esté incorporado",
     "La política puede tardar hasta 5 minutos",
-    "Los dispositivos contenidos están bloqueados sólo en el límite",
+    "Los dispositivos contenidos solo se bloquean en dirección entrante",
     "El servidor necesita un reinicio manual"
    ],
-   "explanation": "Defender for Endpoint documenta que los detalles de un dispositivo recién contenido pueden tardar hasta 5 minutos en llegar a dispositivos a bordo. La contención está diseñada para dispositivos que no están a bordo y bloquea el tráfico en ambas direcciones."
+   "explanation": "Defender for Endpoint documenta que los detalles de un dispositivo recién contenido pueden tardar hasta 5 minutos en llegar a los dispositivos incorporados. La contención se diseñó para dispositivos no incorporados y bloquea el tráfico en ambas direcciones."
   },
   "SC200-T2-017": {
-   "stem": "Un analista ejecuta Desactivar usuario de Defender XDR en una cuenta comprometida que vive en Active Directory solo en locales. ¿Dónde se lleva a cabo la acción?",
+   "stem": "Un analista ejecuta Disable user desde Defender XDR sobre una cuenta comprometida que solo existe en Active Directory local. ¿Dónde se ejecuta la acción?",
    "options": [
-    "En la Entra ID a través de sincronización",
-    "En DCs con el sensor",
-    "En el centro de administración de intercambio",
+    "En Entra ID mediante sincronización",
+    "En los controladores de dominio con sensor",
+    "En el centro de administración de Exchange",
     "En el propio dispositivo del usuario"
    ],
-   "explanation": "Para una cuenta Active Directory, Defender for Identity activa la acción deshabilitada a través de controladores de dominio que ejecutan su sensor. Una cuenta sincronizada también está deshabilitada en Entra ID, y una cuenta solo en la nube está deshabilitada directamente en Entra ID."
+   "explanation": "Para una cuenta de Active Directory, Defender for Identity desencadena la desactivación mediante controladores de dominio que ejecutan su sensor. Una cuenta sincronizada también se desactiva en Entra ID; una cuenta solo en la nube se desactiva directamente en Entra ID."
   },
   "SC200-T2-018": {
-   "stem": "Regla de automatización A (orden 1) reduce la gravedad de los incidentes de coincidencia de Medium a Low. La regla de automatización B (orden 2) asigna a un propietario sólo a incidentes de gravedad media o superior. Ambos utilizan el desencadenante creado. ¿Qué sucede con un nuevo incidente que coincide con A?",
+   "stem": "La regla de automatización A (orden 1) reduce la gravedad de los incidentes coincidentes de media a baja. La regla B (orden 2) asigna un propietario solo a incidentes de gravedad media o superior. Ambas usan el desencadenador de creación de incidente. ¿Qué ocurre con un nuevo incidente de gravedad media que coincide con A?",
    "options": [
-    "Ambas reglas funcionan en paralelo",
-    "B asigna al propietario de todos modos",
-    "B corre primero porque es más nuevo",
+    "Ambas reglas se ejecutan en paralelo",
+    "B asigna un propietario de todos modos",
+    "B se ejecuta primero porque es más reciente",
     "B no ejecuta sus acciones"
    ],
-   "explanation": "Las reglas funcionan en orden, y las reglas posteriores evalúan el incidente como reglas anteriores lo dejaron, por lo que B ve un incidente bajo y su condición falla. Las reglas de automatización siempre funcionan secuencialmente, nunca en paralelo."
+   "explanation": "Las reglas se ejecutan en orden y las posteriores evalúan el incidente tal como lo dejaron las anteriores. Por tanto, B ve un incidente de gravedad baja y no se cumple su condición. Las reglas de automatización se ejecutan secuencialmente, nunca en paralelo."
   },
   "SC200-T2-019": {
    "stem": "La consulta genera un error porque no se puede resolver FolderPath.\n\n$$\\begin{array}{l}\\texttt{DeviceFileEvents}\\\\\\texttt{| where Timestamp > ago(3d)}\\\\\\texttt{| project Timestamp, DeviceName, FileName}\\\\\\texttt{| where FolderPath has \"Startup\"}\\end{array}$$\n\n¿Qué cambio corrige el error?",
    "options": [
-    "Añadir FolderPath a la línea de proyecto",
-    "Mover proyecto a la primera línea",
-    "Cambios hace(3d) a hace(30d)",
-    "El cambio tiene que contener en el filtro"
+    "Añadir FolderPath a la línea project",
+    "Mover project a la primera línea",
+    "Cambiar ago(3d) por ago(30d)",
+    "Cambiar has por contains en el filtro"
    ],
-   "explanation": "El proyecto guarda sólo las columnas listadas, por lo que FolderPath ya no existe cuando el último filtro funciona. Añadiéndolo a la lista de proyectos, o filtrando antes de proyectar, arregla la consulta; cambiar el operador no trae la columna de vuelta."
+   "explanation": "project conserva solo las columnas enumeradas y, por eso, FolderPath ya no existe cuando se ejecuta el último filtro. Añadirla a la lista de project o filtrar antes de project corrige la consulta; cambiar el operador no recupera la columna."
   },
   "SC200-T2-020": {
    "stem": "Una tabla tiene 180 días de retención de analítica y 180 días de retención total. Un ingeniero corta la retención de analítica a 90 días y deja la retención total a 180 días. ¿Qué sucede con datos que tienen 120 días?",
    "options": [
-    "Se queda en el lago de datos sólo",
-    "Se elimina de una vez",
-    "Se mantiene en la retención de analítica",
+    "Permanece únicamente en el lago de datos",
+    "Se elimina inmediatamente",
+    "Permanece en el nivel Analytics",
     "Se elimina después de 30 días"
    ],
-   "explanation": "Datos mayores que la nueva retención de analítica deja el estado de análisis pero se queda en el nivel del lago de datos hasta que finalice la retención total. Sólo la reducción de la retención total comienza la eliminación, después de una espera de 30 días."
+   "explanation": "Los datos anteriores a la nueva retención de Analytics salen del estado de análisis, pero permanecen en Data lake hasta que termine la retención total. Solo acortar la retención total inicia la eliminación, tras una espera de 30 días."
   },
   "SC200-T2-021": {
    "stem": "Un trabajo de KQL escribe su salida a una nueva tabla en el nivel de análisis. ¿Qué sufijo obtiene el nuevo nombre de tabla?",
@@ -738,47 +738,47 @@
     "$\\texttt{\\_KQL\\_CL}$",
     "$\\texttt{\\_KQL}$"
    ],
-   "explanation": "Una nueva tabla de nivel de análisis creada por un trabajo de KQL se sufija con _KQL_CL. El sufijo _KQL se utiliza cuando un trabajo escribe una nueva tabla en el espacio de trabajo de las tablas del Sistema en el lago de datos, y _SRCH marca resultados de búsqueda."
+   "explanation": "Una tabla nueva del nivel Analytics creada por un trabajo KQL recibe el sufijo _KQL_CL. El sufijo _KQL se usa cuando un trabajo escribe una tabla nueva en el área de trabajo System tables del lago de datos, y _SRCH identifica resultados de trabajos de búsqueda."
   },
   "SC200-T2-022": {
-   "stem": "El servidor de base de datos de nómina de sueldos de Contoso nunca debe contenerse automáticamente, incluso durante un ataque, pero el resto de la finca debe mantenerse protegido. ¿Qué debe configurar el SOC?",
+   "stem": "El servidor de base de datos de nómina de Contoso nunca debe contenerse automáticamente, incluso durante un ataque, pero todos los demás activos deben seguir protegidos. ¿Qué debe configurar el SOC?",
    "options": [
-    "Una exclusión de la perturbación del ataque",
-    "Una regla de supresión",
-    "Un nivel de automatización inferior",
-    "Una etiqueta de dispositivo en el inventario"
+    "Exclusión de interrupción de ataques",
+    "Regla de supresión",
+    "Nivel de automatización inferior",
+    "Etiqueta de dispositivo en el inventario"
    ],
-   "explanation": "La interrupción automática de ataques admite exclusiones para usuarios, dispositivos y direcciones IP que no deben contenerse, mientras que todos los demás activos permanecen cubiertos. Bajar las alertas de automatización o suprimir reduciría la protección en general."
+   "explanation": "La interrupción automática de ataques permite excluir a usuarios, dispositivos y direcciones IP que no deben contenerse mientras todos los demás activos siguen protegidos. Reducir la automatización o suprimir alertas reduciría la protección en general."
   },
   "SC200-T2-023": {
-   "stem": "Una regla de automatización debe ejecutar un libro de juegos, pero el libro de juegos muestra que no está disponible en la lista de libros de reglas. ¿Qué debe hacerse?",
+   "stem": "Una regla de automatización debe ejecutar un playbook, pero este figura como no disponible en la lista de playbooks de la regla. ¿Qué debe hacerse?",
    "options": [
-    "Derechos de Grant Sentinel en el grupo de recursos del libro de juego",
-    "Recrear el libro de juego con un disparador de alerta en lugar de",
-    "Mueva el libro de juegos en el espacio de trabajo Sentinel",
-    "Asignar el analista del rol de Contributor de App Logic"
+    "Conceder permisos a Sentinel en el grupo de recursos del playbook",
+    "Volver a crear el playbook con un desencadenador de alerta",
+    "Trasladar el playbook al área de trabajo de Sentinel",
+    "Asignar al analista el rol Logic App Contributor"
    ],
-   "explanation": "Sentinel ejecuta los libros de juego a través de su propia cuenta de servicio, que necesita permisos explícitos en el grupo de recursos donde vive el libro de juegos; los libros de juego que no puede utilizar aparecen despreocupados."
+   "explanation": "Sentinel ejecuta playbooks mediante su propia cuenta de servicio, que necesita permisos explícitos en el grupo de recursos donde se encuentra el playbook. Los playbooks que no puede utilizar aparecen atenuados. Los roles del usuario no conceden acceso a la cuenta de servicio."
   },
   "SC200-T2-024": {
-   "stem": "En un reenvío Linux, un ingeniero recoge la instalación local4 con el Syslog vía AMA y el CEF a través de reglas de AMA. ¿Qué problema deberían esperar?",
+   "stem": "En un reenviador Linux, un ingeniero recopila la categoría (facility) local4 mediante las reglas Syslog via AMA y CEF via AMA. ¿Qué problema debería esperar?",
    "options": [
-    "Eventos de Syslog se escriben en SecurityEvent",
-    "Los mensajes de CEF se despiden completamente",
-    "Ingestión duplicada de los mismos eventos",
-    "El reenvío deja de escuchar en el puerto 514"
+    "Los eventos Syslog se escriben en SecurityEvent",
+    "Se descartan por completo los mensajes CEF",
+    "Ingesta duplicada de los mismos eventos",
+    "El reenviador deja de escuchar en el puerto 514"
    ],
-   "explanation": "Utilizando la misma instalación para la colección de síslogo y CEF puede ingerir los mismos mensajes dos veces, una vez en Syslog y una vez en CommonSecurityLog. Mantenga cada instalación en una sola secuencia."
+   "explanation": "Usar la misma categoría para la recopilación de syslog y CEF puede ingerir los mismos mensajes dos veces, una en Syslog y otra en CommonSecurityLog. Mantén cada categoría en un solo flujo."
   },
   "SC200-T2-025": {
-   "stem": "Un ingeniero de detección quiere ver qué tácticas y técnicas MITRE ATT plagaCK cubren las reglas activas de análisis Sentinel, y dónde están las brechas. ¿Dónde debería buscar?",
+   "stem": "Una ingeniera de detección quiere ver qué tácticas y técnicas MITRE ATT&CK cubren las reglas de análisis activas de Sentinel y dónde están las carencias. ¿Dónde debe consultar?",
    "options": [
-    "El inventario del dispositivo Defender XDR",
-    "La página MITRE ATT limitadaCK en Sentinel",
-    "La tabla de anomalías en los registros",
-    "Los filtros de cola de incidentes"
+    "Inventario de dispositivos de Defender XDR",
+    "Página MITRE ATT&CK de Sentinel",
+    "Tabla Anomalies de Logs",
+    "Filtros de la cola de incidentes"
    ],
-   "explanation": "La página MITRE ATT plagaCK en Microsoft Sentinel mapea reglas activas a tácticas y técnicas y muestra dónde la cobertura es delgada. La tabla de anomalías tiene resultados de anomalía, y la cola de incidentes muestra lo que disparó, no lo que está cubierto."
+   "explanation": "La página MITRE ATT&CK de Microsoft Sentinel asigna las reglas activas a tácticas y técnicas y muestra dónde escasea la cobertura. La tabla Anomalies contiene resultados de anomalías y la cola de incidentes muestra qué se activó, no qué está cubierto."
   },
   "SC200-T2-026": {
    "stem": "Un analista intenta descargar un vertedero de memoria de 4 GB desde un dispositivo Windows con el comando getfile y el comando falla. ¿Cuál es la causa más probable?",

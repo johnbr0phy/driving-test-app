@@ -1383,7 +1383,7 @@
   "optionD": "이 모두",
   "correctAnswer": "D",
   "correctIndex": 3,
-  "explanation": "피로는 반응 속도, 판단력, 상황 인식 등 운전의 모든 측면을 저하시킵니다."
+  "explanation": "피로는 반응을 늦추고 판단력을 떨어뜨리며 주의력을 낮춥니다."
  },
  {
   "type": "Universal",
@@ -4288,14 +4288,14 @@
   "state": "CA",
   "questionId": "CA-027",
   "category": "stateTrafficLaws",
-  "question": "캘리포니아에서 전조등은 언제 켜야 합니까?",
-  "optionA": "가시거리가 500피트 미만이거나 안개가 있을 때",
+  "question": "다음 중 전조등을 켜야 하는 시기에 관한 캘리포니아의 규정과 일치하는 것은 무엇입니까?",
+  "optionA": "가시거리가 500피트 미만이거나 와이퍼를 고속으로 작동할 때",
   "optionB": "가시거리가 1,000피트 미만이거나 와이퍼를 계속 사용할 때",
-  "optionC": "일몰 후부터 일출 1시간 전까지 운전할 때",
-  "optionD": "비나 눈이 도로 시야를 줄일 때",
+  "optionC": "일몰부터 일출 1시간 전까지",
+  "optionD": "가시거리가 300피트 미만이거나 도로가 젖어 있을 때",
   "correctAnswer": "B",
   "correctIndex": 1,
-  "explanation": "캘리포니아 법은 1,000피트 밖이 보이지 않을 때, 일몰 30분 후부터 일출 30분 전까지, 그리고 앞유리 와이퍼를 계속 사용할 때마다 전조등을 켜도록 요구합니다."
+  "explanation": "캘리포니아는 1,000피트 밖이 보이지 않을 때, 일몰 30분 후부터 일출 30분 전까지, 그리고 안개, 비, 눈 때문에 와이퍼를 사용할 때마다 전조등을 켜도록 요구합니다."
  },
  {
   "type": "State-Specific",
@@ -4547,7 +4547,7 @@
   "optionD": "만 18세가 된 후 90일",
   "correctAnswer": "A",
   "correctIndex": 0,
-  "explanation": "콜로라도의 미성년 면허는 운전자가 만 21세가 된 뒤 20일까지 유효하며, 그 시점에 성인 면허를 받으러 DMV를 방문해야 합니다."
+  "explanation": "콜로라도의 미성년 운전면허는 운전자가 만 21세가 되는 생일로부터 20일 후에 만료됩니다."
  },
  {
   "type": "State-Specific",
@@ -4596,14 +4596,14 @@
   "state": "CO",
   "questionId": "CO-009",
   "category": "gdlLicensing",
-  "question": "콜로라도의 미성년 면허 소지자는 운전 중 휴대폰을 사용할 수 있습니까?",
-  "optionA": "휴대폰 사용 허용 안 됨",
-  "optionB": "핸즈프리 사용에 제한 없음",
-  "optionC": "16세 초과 운전자는 제한 없음",
-  "optionD": "내비게이션 앱은 제한 없음",
+  "question": "콜로라도의 18세 미만 운전자는 운전 중 휴대폰을 손에 들고 통화할 수 있습니까?",
+  "optionA": "아니요, 응급 상황은 예외입니다",
+  "optionB": "아니요, 교통량이 적을 때는 예외입니다",
+  "optionC": "예, 운전자가 17세가 되면 가능합니다",
+  "optionD": "예, 1분 미만의 통화는 가능합니다",
   "correctAnswer": "A",
   "correctIndex": 0,
-  "explanation": "콜로라도의 18세 미만 운전자는 응급 상황을 제외하고 운전 중 휴대폰 사용이 전면 금지됩니다."
+  "explanation": "콜로라도는 나이와 상관없이 운전 중 휴대폰을 손에 들고 통화하는 것을 금지합니다. 응급 상황과 공공안전 기관에 연락하는 경우 등은 예외입니다."
  },
  {
   "type": "State-Specific",
@@ -4680,14 +4680,14 @@
   "state": "CO",
   "questionId": "CO-015",
   "category": "cellPhone",
-  "question": "콜로라도에서 적색 신호에 정차한 동안 휴대폰을 귀에 대고 있는 것은 합법입니까?",
+  "question": "응급 상황을 제외하고, 콜로라도에서 적색 신호에 정차한 동안 휴대폰을 귀에 대고 있는 것은 합법입니까?",
   "optionA": "네, 정차 중이면 통화가 허용됩니다",
   "optionB": "네, 하지만 짧은 통화만 잠시",
   "optionC": "아니요, 신호에서 휴대폰을 드는 것은 금지됩니다",
-  "optionD": "긴급하거나 응급 통화인 경우만",
+  "optionD": "네, 하지만 스피커폰을 켠 경우만",
   "correctAnswer": "C",
   "correctIndex": 2,
-  "explanation": "콜로라도의 핸즈프리 법은 신호에 정차했거나 정체 중일 때를 포함해 운전 중 휴대폰을 드는 것을 금지합니다."
+  "explanation": "콜로라도의 핸즈프리 법은 신호에 정차했거나 정체 중일 때를 포함해 운전 중 휴대폰을 손에 들고 통화하는 것을 금지합니다. 응급 상황과 공공안전 기관에 연락하는 경우 등은 예외입니다."
  },
  {
   "type": "State-Specific",
@@ -5226,14 +5226,14 @@
   "state": "CT",
   "questionId": "CT-014",
   "category": "cellPhone",
-  "question": "코네티컷의 18세 미만 운전자는 운전 중 핸즈프리 휴대폰을 사용할 수 있습니까?",
-  "optionA": "아니요, 부모가 차에 있을 때만",
-  "optionB": "아니요, 모든 휴대폰 사용이 금지됩니다",
-  "optionC": "아니요, 응급 상황은 제외",
-  "optionD": "아니요, 기기가 거치된 경우만",
+  "question": "응급 상황을 제외하고, 코네티컷의 18세 미만 운전자는 운전 중 핸즈프리로 휴대폰을 사용할 수 있습니까?",
+  "optionA": "아니요, 부모가 차에 있을 때만 가능합니다",
+  "optionB": "아니요, 핸즈프리 사용도 금지됩니다",
+  "optionC": "아니요, 정체로 정차 중일 때만 가능합니다",
+  "optionD": "아니요, 기기를 거치했을 때만 가능합니다",
   "correctAnswer": "B",
   "correctIndex": 1,
-  "explanation": "코네티컷은 18세 미만 운전자에게 핸즈프리 기기를 포함한 모든 휴대폰 사용을 금지합니다."
+  "explanation": "코네티컷은 18세 미만 운전자가 운전 중 휴대폰을 사용하는 것을 금지하며, 핸즈프리 기기를 쓰는 경우도 마찬가지입니다. 응급 상황에서 응급 기관에 연락하는 것은 예외입니다."
  },
  {
   "type": "State-Specific",
@@ -5884,42 +5884,42 @@
   "state": "DE",
   "questionId": "DE-021",
   "category": "duiStateLaws",
-  "question": "델라웨어의 모든 초범 DUI 위반자는 취소 기간이 끝난 뒤 어떤 장치를 설치해야 합니까?",
+  "question": "델라웨어의 초범 DUI 위반자가 면허 취소 기간 중에 운전하려면 먼저 어떤 장치를 설치해야 합니까?",
   "optionA": "시동 잠금 장치",
   "optionB": "호흡 감시 팔찌",
   "optionC": "GPS 추적 시스템",
   "optionD": "속도 제한 장치",
   "correctAnswer": "A",
   "correctIndex": 0,
-  "explanation": "모든 초범 DUI 위반자는 취소 기간이 끝난 뒤 시동 잠금 장치를 설치해야 합니다."
+  "explanation": "델라웨어의 초범 DUI 위반자가 취소 기간 중에 운전하려면 시동 잠금 장치 면허가 있어야 하고, 운전하는 모든 차량에 시동 잠금 장치를 설치해야 합니다."
  },
  {
   "type": "State-Specific",
   "state": "DE",
   "questionId": "DE-022",
   "category": "duiStateLaws",
-  "question": "델라웨어 상용차 운전자의 BAC 한도는 얼마입니까?",
+  "question": "델라웨어에서 상용차를 운전하다가 상용차 운전 자격이 정지되는 가장 낮은 BAC는 얼마입니까?",
   "optionA": "0.02%",
   "optionB": "0.04%",
   "optionC": "0.06%",
   "optionD": "0.08%",
   "correctAnswer": "B",
   "correctIndex": 1,
-  "explanation": "상용차 운전자의 BAC 한도는 0.04%입니다."
+  "explanation": "BAC 0.04% 이상으로 상용차를 운전하면 상용차 운전 자격이 정지됩니다. 0.02%부터는 이미 24시간 동안 운행이 금지됩니다."
  },
  {
   "type": "State-Specific",
   "state": "DE",
   "questionId": "DE-023",
   "category": "duiStateLaws",
-  "question": "델라웨어에서 17세 미만 운전자가 BAC 0.08% 이상으로 체포되면 어떻게 됩니까?",
-  "optionA": "면허가 1년간 정지됩니다",
-  "optionB": "만 18세까지 면허가 정지됩니다",
-  "optionC": "만 21세가 될 때까지 면허를 받을 수 없습니다",
-  "optionD": "의무 DUI 교육만",
+  "question": "델라웨어 법원은 미성년자의 DUI 비행 사실을 인정한 경우 그 면허에 대해 무엇을 명령해야 합니까?",
+  "optionA": "1년간 취소 또는 정지",
+  "optionB": "만 18세까지 취소 또는 정지",
+  "optionC": "만 21세까지 취소 또는 정지",
+  "optionD": "면허 상실 없이 DUI 교육 이수",
   "correctAnswer": "C",
   "correctIndex": 2,
-  "explanation": "BAC 0.08% 이상으로 체포된 17세 미만 운전자는 만 21세가 될 때까지 면허를 받을 수 없습니다."
+  "explanation": "미성년자의 DUI 비행 사실이 인정되면 법원은 만 21세가 될 때까지 면허를 취소하거나 정지하도록 명령해야 합니다. 최소 6개월이 지난 뒤, 필수 교육을 마치고 절실한 필요를 입증한 미성년자는 제한된 운전 자격을 받을 수 있습니다."
  },
  {
   "type": "State-Specific",
@@ -5954,14 +5954,14 @@
   "state": "DE",
   "questionId": "DE-026",
   "category": "duiStateLaws",
-  "question": "델라웨어 스쿨버스 및 어린이집 운전자의 BAC 한도는 얼마입니까?",
+  "question": "델라웨어 스쿨버스 운전자가 24시간 운행 정지되는 가장 낮은 BAC는 얼마입니까?",
   "optionA": "0.00%",
   "optionB": "0.02%",
   "optionC": "0.04%",
   "optionD": "0.08%",
   "correctAnswer": "B",
   "correctIndex": 1,
-  "explanation": "스쿨버스 및 어린이집 운전자의 BAC 한도는 0.02%입니다."
+  "explanation": "스쿨버스 운전자는 상업용 면허가 있어야 합니다. 측정 가능한 양의 알코올, 즉 0.02% 이상인 상태로 상업용 차량을 운전하면 24시간 운행 정지됩니다. BAC가 0.04% 이상이면 상업용 차량 운전 자격도 박탈됩니다."
  },
  {
   "type": "State-Specific",
@@ -6052,14 +6052,14 @@
   "state": "DE",
   "questionId": "DE-033",
   "category": "stateUnique",
-  "question": "델라웨어에서 24개월 내 몇 점이 쌓이면 의무 조치가 발동됩니까?",
+  "question": "델라웨어에서 24개월 내 계산 벌점이 몇 점이면 운전자에게 의무 조치가 내려집니까?",
   "optionA": "12점",
   "optionB": "10점",
   "optionC": "15점",
   "optionD": "8점",
   "correctAnswer": "A",
   "correctIndex": 0,
-  "explanation": "24개월 이내에 12점이 쌓이면 운전 기록에 대한 의무 조치가 발동됩니다."
+  "explanation": "24개월 내 계산 벌점이 12점이 되면 운전자는 행동 교정 운전 교육을 마쳐야 하며, 그러지 않으면 2개월간 의무적으로 면허가 정지됩니다. 벌점은 위반 후 첫 12개월 동안은 전액, 그다음 12개월 동안은 절반으로 계산됩니다."
  },
  {
   "type": "State-Specific",
@@ -6080,14 +6080,14 @@
   "state": "DE",
   "questionId": "DE-035",
   "category": "stateUnique",
-  "question": "델라웨어 운전 기록에서 위반 벌점은 얼마나 오래 전액으로 반영됩니까?",
+  "question": "델라웨어가 운전자에 대한 조치를 결정하려고 벌점을 계산할 때, 위반 벌점은 얼마 동안 전액으로 반영됩니까?",
   "optionA": "6개월",
   "optionB": "24개월",
   "optionC": "12개월",
   "optionD": "18개월",
   "correctAnswer": "C",
   "correctIndex": 2,
-  "explanation": "위반 벌점은 운전 기록에서 12개월간 전액으로 반영됩니다."
+  "explanation": "이 계산에서 벌점은 위반일로부터 첫 12개월 동안은 전액으로, 그다음 12개월 동안은 절반으로 반영됩니다."
  },
  {
   "type": "State-Specific",
@@ -8236,14 +8236,14 @@
   "state": "IA",
   "questionId": "IA-029",
   "category": "stateUnique",
-  "question": "아이오와의 분리되지 않은 고속도로에서 적색 점멸등을 켠 스쿨버스에 언제 정지해야 합니까?",
+  "question": "아이오와의 2차로 도로에서 적색 점멸등을 켜고 정지 팔을 펼친 스쿨버스를 위해 누가 정지해야 합니까?",
   "optionA": "버스 뒤의 차량만 정지해야 합니다",
   "optionB": "버스에 가장 가까운 차로만 정지해야 합니다",
   "optionC": "양방향 차량이 모두 정지해야 합니다",
   "optionD": "학교 구역의 차량만 정지해야 합니다",
   "correctAnswer": "C",
   "correctIndex": 2,
-  "explanation": "아이오와의 분리되지 않은 고속도로에서는 스쿨버스가 적색 점멸등을 켜고 정지 팔을 펼치면 양방향으로 주행하는 차량이 모두 정지해야 합니다."
+  "explanation": "아이오와에서 3차로 이하인 도로에서는 스쿨버스가 정지 팔을 펼치고 서면 양방향 차량이 모두 정지해야 합니다. 방향별로 2차로 이상인 도로에서는 버스와 마주 오는 운전자는 정지하지 않아도 됩니다."
  },
  {
   "type": "State-Specific",
@@ -8264,14 +8264,14 @@
   "state": "IA",
   "questionId": "IA-031",
   "category": "stateUnique",
-  "question": "농기계를 운전할 때 아이오와 운전면허가 면제되는 경우는 언제입니까?",
-  "optionA": "집과 농장 사이 50마일 이내",
-  "optionB": "주간에만 집과 농장 사이",
-  "optionC": "집과 농장 사이 2마일 이내",
-  "optionD": "두 개의 사유 농지 사이",
+  "question": "아이오와에서 운전면허 없이 농기계를 운전할 수 있는 경우는 언제입니까?",
+  "optionA": "본인 농장과 50마일 이내의 농지 사이",
+  "optionB": "주간에 본인 농장과 모든 마을 사이",
+  "optionC": "본인 농장과 2마일 이내의 농지 사이",
+  "optionD": "본인 농장과 10마일 이내의 상점 사이",
   "correctAnswer": "C",
   "correctIndex": 2,
-  "explanation": "집 농장과 인근 농지 사이 2마일 이내에서 농기계를 운전할 때는 아이오와 운전면허가 필요하지 않습니다."
+  "explanation": "본인 농장과 2마일 이내의 인근 농지 사이에서 농기계를 운전할 때는 아이오와 운전면허가 필요하지 않습니다."
  },
  {
   "type": "State-Specific",
@@ -9762,14 +9762,14 @@
   "state": "IN",
   "questionId": "IN-018",
   "category": "cellPhone",
-  "question": "인디애나에서 전조등은 언제 켜야 합니까?",
+  "question": "인디애나 법이 전조등을 켜도록 정한 야간 시간대는 언제입니까?",
   "optionA": "일몰부터 일출까지",
-  "optionB": "해질녘부터 자정까지만",
-  "optionC": "오후 10시부터 오전 6시까지만",
-  "optionD": "고속도로에서 어두워진 뒤부터 새벽까지",
+  "optionB": "해질녘부터 자정까지",
+  "optionC": "오후 10시부터 오전 6시까지",
+  "optionD": "일몰 1시간 후부터 일출까지",
   "correctAnswer": "A",
   "correctIndex": 0,
-  "explanation": "전조등은 일몰부터 일출까지, 그리고 시야가 나쁜 상황에서 켜야 합니다."
+  "explanation": "전조등은 일몰부터 일출까지, 그리고 가시거리가 500피트 미만인 때에는 언제든지 켜야 합니다."
  },
  {
   "type": "State-Specific",
@@ -10548,12 +10548,12 @@
   "category": "stateUnique",
   "question": "캔자스에서 적색 점멸등을 켠 스쿨버스를 위해 언제 정지해야 합니까?",
   "optionA": "마주 오는 방향이 아니라 버스 뒤쪽만",
-  "optionB": "양방향, 분리 고속도로는 제외",
+  "optionB": "양방향, 중앙이 분리된 도로는 제외",
   "optionC": "같은 방향만, 마주 오는 방향은 제외",
   "optionD": "양방향, 등하교 시간에만",
   "correctAnswer": "B",
   "correctIndex": 1,
-  "explanation": "분리 고속도로가 아닌 도로에서는 양방향 운전자 모두 적색 점멸등을 켠 스쿨버스를 위해 정지해야 합니다."
+  "explanation": "중앙이 분리된 도로가 아니면 양방향 운전자 모두 적색 점멸등을 켠 스쿨버스를 위해 정지해야 합니다."
  },
  {
   "type": "State-Specific",
@@ -11162,28 +11162,28 @@
   "state": "KY",
   "questionId": "KY-038",
   "category": "stateUnique",
-  "question": "켄터키에서 정차한 스쿨버스에 접근할 때 적색 신호 우회전 규칙은 무엇입니까?",
-  "optionA": "버스가 움직인 경우가 아니면 허용되지 않음",
+  "question": "켄터키에서 정지 팔과 경고등을 작동한 채 정차한 스쿨버스에 접근할 때 적색 신호 우회전 규칙은 무엇입니까?",
+  "optionA": "먼저 정지한 경우가 아니면 허용되지 않음",
   "optionB": "허용되지 않음, 버스를 기다림",
   "optionC": "어린이가 없는 경우가 아니면 허용되지 않음",
   "optionD": "통행이 한산한 경우가 아니면 허용되지 않음",
   "correctAnswer": "B",
   "correctIndex": 1,
-  "explanation": "정지 표시판을 펼친 스쿨버스가 교차로에 서 있을 때는 적색 신호 우회전이 허용되지 않으며, 운전자는 버스를 기다려야 합니다."
+  "explanation": "버스가 승객을 다 태우거나 내려 주고 다시 움직일 때까지 정지해 있어야 하므로, 적색 신호에 우회전해 버스를 지나갈 수 없습니다. 높은 장벽이나 비포장 중앙분리대로 나뉜 4차로 이상 도로에서 반대 방향으로 오는 차량만 예외입니다."
  },
  {
   "type": "State-Specific",
   "state": "KY",
   "questionId": "KY-039",
   "category": "stateUnique",
-  "question": "켄터키의 4차로 고속도로에서 적색 점멸등을 켠 스쿨버스를 위해 누가 정지해야 합니까?",
+  "question": "켄터키에서 높은 장벽이나 비포장 중앙분리대로 나뉜 4차로 도로에서 정지 팔과 경고등을 작동한 스쿨버스를 위해 누가 정지해야 합니까?",
   "optionA": "양방향의 모든 차량",
   "optionB": "아무도 정지할 필요 없음",
   "optionC": "같은 방향 차량만",
-  "optionD": "버스 뒤 차량만",
+  "optionD": "버스 옆 차로의 차량만",
   "correctAnswer": "C",
   "correctIndex": 2,
-  "explanation": "4차로 고속도로에서는 스쿨버스와 같은 방향으로 가는 차량만 적색 점멸등을 위해 정지해야 합니다."
+  "explanation": "높은 장벽이나 비포장 중앙분리대로 나뉜 4차로 이상 도로에서는 반대 방향에서 오는 차량은 정지하지 않아도 됩니다. 그런 분리 시설이 없으면 양방향 차량이 모두 정지해야 합니다."
  },
  {
   "type": "State-Specific",
@@ -11617,7 +11617,7 @@
   "optionD": "승객은 언제든지 개봉 용기를 가질 수 있음",
   "correctAnswer": "C",
   "correctIndex": 2,
-  "explanation": "차량이 공공 도로에 있는 동안 운전자와 승객 모두 개봉된 주류 용기를 소지하는 것이 금지됩니다."
+  "explanation": "루이지애나에서는 차량이 공공 도로를 주행하는 동안 운전자와 승객 모두 승객 공간에 개봉된 주류 용기를 소지할 수 없습니다. 트렁크에 있는 개봉 용기는 허용됩니다."
  },
  {
   "type": "State-Specific",
@@ -11736,14 +11736,14 @@
   "state": "LA",
   "questionId": "LA-039",
   "category": "stateUnique",
-  "question": "루이지애나에서 고속도로에 전용 중앙 회전 차로가 있을 때 무엇이 요구됩니까?",
-  "optionA": "좌회전 차량에만 양보해야 함",
-  "optionB": "분리 고속도로로 취급해야 함",
-  "optionC": "양방향에서 스쿨버스를 위해 정지해야 함",
-  "optionD": "긴급 차량을 위해 비워 두어야 함",
+  "question": "루이지애나에서 방향별 1차로에 중앙 회전 차로가 있는 도로에 스쿨버스가 신호등을 켜고 정차했습니다. 운전자는 어떻게 해야 합니까?",
+  "optionA": "버스 뒤에 있을 때만 정지",
+  "optionB": "버스와 마주 볼 때만 정지",
+  "optionC": "양방향 모두 정지",
+  "optionD": "중앙 차로로 천천히 통과",
   "correctAnswer": "C",
   "correctIndex": 2,
-  "explanation": "고속도로에 전용 중앙 회전 차로가 있으면 양방향 운전자 모두 스쿨버스를 위해 정지해야 합니다."
+  "explanation": "방향별 1차로에 양방향 좌회전 차로가 있는 도로는 분리된 도로로 보지 않습니다. 어린이를 태우거나 내리려고 신호등을 켜고 정차한 스쿨버스를 위해 양방향 운전자 모두 정지해야 합니다."
  },
  {
   "type": "State-Specific",
@@ -12856,11 +12856,11 @@
   "state": "MD",
   "questionId": "MD-039",
   "category": "stateUnique",
-  "question": "메릴랜드에서 보행자는 횡단보도에서 언제 통행 우선권을 가집니까?",
-  "optionA": "보행 신호가 켜졌을 때 표시된 횡단보도에서",
-  "optionB": "신호를 지키는 경우 표시된 횡단보도에서",
-  "optionC": "신호를 지키는 경우 표시된 횡단보도와 표시되지 않은 횡단보도에서",
-  "optionD": "주간 시간대에 표시된 횡단보도에서",
+  "question": "메릴랜드에서 보행자는 어떤 횡단보도에서 통행 우선권을 가집니까?",
+  "optionA": "표시된 횡단보도에서만, 표시되지 않은 곳은 제외",
+  "optionB": "보행 신호가 있는 횡단보도에서만, 그 외는 제외",
+  "optionC": "신호를 지키는 경우 표시된 곳과 표시되지 않은 곳 모두",
+  "optionD": "낮에는 표시된 횡단보도, 밤에는 어디에서도 안 됨",
   "correctAnswer": "C",
   "correctIndex": 2,
   "explanation": "보행자는 교통 신호를 지키는 경우 표시된 횡단보도와 표시되지 않은 횡단보도 모두에서 통행 우선권을 가집니다."
@@ -13360,14 +13360,14 @@
   "state": "ME",
   "questionId": "ME-035",
   "category": "stateUnique",
-  "question": "메인에서 운전자는 자전거를 추월하기 위해 추월 금지 구역에서 중앙선을 넘을 수 있습니까?",
+  "question": "메인에서 운전자는 추월 금지 구역에서 자전거를 추월할 수 있습니까?",
   "optionA": "예, 안전하게 할 수 있으면",
   "optionB": "아니요, 절대 안 됩니다",
   "optionC": "지방 도로에서만",
   "optionD": "25mph 미만일 때만",
   "correctAnswer": "A",
   "correctIndex": 0,
-  "explanation": "운전자는 안전하게 할 수 있으면 자전거를 추월하기 위해 추월 금지 구역에서 중앙선을 넘을 수 있습니다."
+  "explanation": "메인 법에 따르면 운전자는 추월 금지 구역에서 안전할 때에만 같은 방향으로 가는 자전거를 추월할 수 있습니다."
  },
  {
   "type": "State-Specific",
@@ -13871,7 +13871,7 @@
   "optionD": "오른쪽으로 합류한 뒤 신호에서 좌회전",
   "correctAnswer": "C",
   "correctIndex": 2,
-  "explanation": "이 유형의 좌회전은 교차로에서 직진한 뒤 지정된 중앙분리대 개구부에서 U턴하는 방식으로, 곧바로 좌회전하지 않습니다."
+  "explanation": "곧바로 좌회전하는 대신, 교차로를 직진해 통과하거나 우회전한 다음 중앙분리대 개구부에서 U턴합니다."
  },
  {
   "type": "State-Specific",
@@ -14466,14 +14466,14 @@
   "state": "MN",
   "questionId": "MN-034",
   "category": "stateUnique",
-  "question": "미네소타의 확대된 Move Over Law는 이제 무엇을 포함합니까?",
+  "question": "2023년에 확대된 미네소타의 Move Over Law에 추가된 것은 무엇입니까?",
   "optionA": "긴급등을 켠 차량",
   "optionB": "비상등을 켠 차량",
   "optionC": "황색 점멸등을 켠 차량",
   "optionD": "지붕등을 켠 차량",
   "correctAnswer": "B",
   "correctIndex": 1,
-  "explanation": "확대된 Move Over Law는 이제 긴급 차량뿐 아니라 비상등을 켠 모든 차량에 대해 차로를 옮기거나 속도를 줄이도록 요구합니다."
+  "explanation": "2023년 확대된 법은 긴급 차량과 서비스 차량뿐 아니라, 비상등을 켰거나 차 밖에 사람이 보이는 멈춰 선 차량에 대해서도 차로를 옮기고, 옮길 수 없으면 속도를 줄이도록 요구합니다."
  },
  {
   "type": "State-Specific",
@@ -15509,7 +15509,7 @@
   "optionD": "40mph",
   "correctAnswer": "D",
   "correctIndex": 3,
-  "explanation": "위험이 없을 때 주간고속도로의 최저 속도는 40mph입니다."
+  "explanation": "미시시피 주간고속도로의 최저 속도는 40mph입니다."
  },
  {
   "type": "State-Specific",
@@ -15544,14 +15544,14 @@
   "state": "MS",
   "questionId": "MS-031",
   "category": "stateUnique",
-  "question": "미시시피에서 전조등은 언제 사용해야 합니까?",
-  "optionA": "해가 진 뒤 30분부터 새벽까지",
-  "optionB": "비 오기 30분 전부터 갠 뒤까지",
-  "optionC": "일몰 30분 후부터 일출까지",
-  "optionD": "고속도로 진입 30분 전",
+  "question": "미시시피에서 밤 동안 전조등을 켜야 하는 시간대는 언제입니까?",
+  "optionA": "일몰 30분 후부터 일출까지",
+  "optionB": "일몰부터 일출 30분 전까지",
+  "optionC": "일몰부터 일출까지",
+  "optionD": "어두워진 지 30분 후부터 새벽까지",
   "correctAnswer": "C",
   "correctIndex": 2,
-  "explanation": "전조등은 일몰 30분 후부터 일출 30분 전까지 사용해야 합니다."
+  "explanation": "일몰부터 일출까지, 그리고 500피트 앞이 선명하게 보이지 않는 때에는 언제든지 전조등을 사용하십시오."
  },
  {
   "type": "State-Specific",
@@ -16216,14 +16216,14 @@
   "state": "MT",
   "questionId": "MT-039",
   "category": "stateUnique",
-  "question": "몬태나의 Move Over Law에 이제 어떤 차량이 포함됩니까?",
-  "optionA": "긴급 차량만",
-  "optionB": "구급차와 소방차만",
-  "optionC": "긴급 및 시설 작업",
-  "optionD": "경찰차와 견인차만",
+  "question": "몬태나의 Move Over Law는 경광등을 켜고 정차한 어떤 차량에 적용됩니까?",
+  "optionA": "긴급 차량, 단 견인차는 제외",
+  "optionB": "경찰차, 단 제설차는 제외",
+  "optionC": "긴급 차량과 도로 작업 차량",
+  "optionD": "도로 작업 차량, 단 경찰차는 제외",
   "correctAnswer": "C",
   "correctIndex": 2,
-  "explanation": "Move Over Law는 긴급 차량과 시설 작업 차량 모두에 적용됩니다."
+  "explanation": "Move Over Law는 경광등을 켜고 정차한 경찰차, 긴급 차량, 도로 작업 차량에 적용됩니다. 도로 작업 차량에는 견인차와 제설차가 포함됩니다."
  },
  {
   "type": "State-Specific",
@@ -17196,14 +17196,14 @@
   "state": "ND",
   "questionId": "ND-029",
   "category": "stateUnique",
-  "question": "노스다코타에서 저속 차량은 후면에 무엇을 표시해야 합니까?",
+  "question": "다음 중 저속 농기계가 노스다코타 법을 지키기 위해 후면에 표시할 수 있는 것은 무엇입니까?",
   "optionA": "주황색 삼각형 표식",
   "optionB": "왼쪽에 다는 빨간 깃발",
-  "optionC": "노란색 반사 테이프만",
-  "optionD": "파란색 점멸등만",
+  "optionC": "노란색 반사 테이프",
+  "optionD": "파란색 점멸등",
   "correctAnswer": "A",
   "correctIndex": 0,
-  "explanation": "25mph 이하로 설계된 저속 차량은 후면에 주황색 삼각형 저속 차량 표식을 표시해야 합니다."
+  "explanation": "25mph 이하로 설계된 농기계와 기계류는 도로에서 주황색 삼각형 저속 차량 표식이나 회전 또는 점멸하는 황색등 중 하나를 표시해야 합니다."
  },
  {
   "type": "State-Specific",
@@ -17280,7 +17280,7 @@
   "state": "ND",
   "questionId": "ND-035",
   "category": "stateUnique",
-  "question": "노스다코타에서 악천후 시 전조등은 언제 켜야 합니까?",
+  "question": "악천후일 때 노스다코타에서는 어느 가시거리 기준부터 전조등을 켜야 합니까?",
   "optionA": "500피트 너머가 선명하게 보이지 않습니다",
   "optionB": "전방 도로가 전혀 보이지 않습니다",
   "optionC": "1,000피트에서 차량이 선명하게 보이지 않습니다",
@@ -17350,14 +17350,14 @@
   "state": "ND",
   "questionId": "ND-040",
   "category": "stateUnique",
-  "question": "노스다코타에서 차량은 최고 속도가 얼마일 때 저속 차량 표식을 표시해야 합니까?",
-  "optionA": "설계 속도 15mph 이하",
-  "optionB": "설계 속도 20mph 이하",
-  "optionC": "설계 속도 25mph 이하",
-  "optionD": "설계 속도 30mph 이하",
+  "question": "노스다코타에서 설계 속도가 얼마 이하인 농기계가 저속 차량 표식이나 황색등을 표시해야 합니까?",
+  "optionA": "15mph 이하",
+  "optionB": "20mph 이하",
+  "optionC": "25mph 이하",
+  "optionD": "30mph 이하",
   "correctAnswer": "C",
   "correctIndex": 2,
-  "explanation": "25mph 이하로 운행하도록 설계된 차량은 저속 차량 표식을 표시해야 합니다."
+  "explanation": "25mph 이하로 설계된 농기계와 기계류는 도로에서 삼각형 저속 차량 표식이나 회전 또는 점멸하는 황색등 중 하나를 표시해야 합니다."
  },
  {
   "type": "State-Specific",
@@ -18834,14 +18834,14 @@
   "state": "NJ",
   "questionId": "NJ-026",
   "category": "seatbeltChild",
-  "question": "뉴저지에서 어린이는 몇 세 또는 키 몇까지 부스터 시트에 타야 합니까?",
+  "question": "뉴저지에서 어린이는 몇 세 또는 키 몇까지 어린이 안전 시트나 부스터 시트에 타야 합니까?",
   "optionA": "만 6세 또는 키 50인치까지",
   "optionB": "만 8세 또는 키 57인치까지",
   "optionC": "만 10세 또는 키 60인치까지",
   "optionD": "만 5세 또는 키 48인치까지",
   "correctAnswer": "B",
   "correctIndex": 1,
-  "explanation": "어린이는 만 8세가 되거나 키 57인치가 될 때까지 중 먼저 도래하는 시점까지 부스터 시트에 타야 합니다. 그 후에는 안전벨트가 몸에 맞아야 합니다."
+  "explanation": "어린이는 만 8세가 되거나 키 57인치가 될 때까지 중 먼저 도래하는 시점까지 어린이 안전 시트나 부스터 시트에 타야 합니다. 그 후에는 안전벨트가 몸에 맞아야 합니다."
  },
  {
   "type": "State-Specific",
@@ -19241,10 +19241,10 @@
   "questionId": "NM-015",
   "category": "cellPhone",
   "question": "뉴멕시코에서 교습 허가증과 조건부 면허 소지자에게 금지된 휴대폰 사용은 무엇입니까?",
-  "optionA": "손에 들고 하는 모든 통화",
-  "optionB": "모든 문자메시지",
+  "optionA": "손에 들고 하는 통화만",
+  "optionB": "문자메시지만",
   "optionC": "운전 중 모든 휴대폰 사용",
-  "optionD": "모든 동영상 스트리밍",
+  "optionD": "동영상 스트리밍만",
   "correctAnswer": "C",
   "correctIndex": 2,
   "explanation": "교습 허가증과 조건부 면허 소지자는 운전 중 모든 휴대폰 사용이 금지됩니다."
@@ -20024,11 +20024,11 @@
   "state": "NV",
   "questionId": "NV-031",
   "category": "stateUnique",
-  "question": "네바다에서 전조등은 언제 필요합니까?",
-  "optionA": "해질녘부터 새벽까지만",
-  "optionB": "비나 눈이 올 때만",
-  "optionC": "일몰 30분 후부터 일출 전까지",
-  "optionD": "고속도로에서만",
+  "question": "네바다 법이 전조등을 의무적으로 켜도록 정한 야간 시간대는 언제입니까?",
+  "optionA": "일몰 30분 전부터 일출 30분 후까지",
+  "optionB": "일몰 1시간 후부터 일출 1시간 전까지",
+  "optionC": "일몰 30분 후부터 일출 30분 전까지",
+  "optionD": "일몰 2시간 후부터 일출 2시간 전까지",
   "correctAnswer": "C",
   "correctIndex": 2,
   "explanation": "네바다는 일몰 30분 후부터 일출 30분 전까지, 그리고 빛이 부족하거나 사람과 차량이 1,000피트에서 보이지 않을 때마다 전조등을 요구합니다."
@@ -20402,10 +20402,10 @@
   "state": "NY",
   "questionId": "NY-018",
   "category": "cellPhone",
-  "question": "뉴욕에서 정체 중 정차한 상용차 운전자에게 적용되는 제한은 무엇입니까?",
-  "optionA": "완전히 주차한 경우가 아니면 사용할 수 없습니다",
+  "question": "뉴욕에서 정체 중 정차한 상용차 운전자에게 적용되는 손에 드는 휴대폰 관련 규칙은 무엇입니까?",
+  "optionA": "차량 흐름이 움직일 때까지 사용할 수 있습니다",
   "optionB": "정차 중에도 사용할 수 없습니다",
-  "optionC": "헤드셋 없이는 사용할 수 없습니다",
+  "optionC": "짧은 통화에는 사용할 수 있습니다",
   "optionD": "문자는 안 되지만 통화는 됩니다",
   "correctAnswer": "B",
   "correctIndex": 1,
@@ -20850,14 +20850,14 @@
   "state": "OH",
   "questionId": "OH-010",
   "category": "gdlLicensing",
-  "question": "오하이오에서 보호관찰 면허 소지자는 핸즈프리 휴대폰 기능을 사용할 수 있습니까?",
-  "optionA": "아니요, 핸즈프리만 예외입니다",
-  "optionB": "아니요, 모든 기기 사용이 금지됩니다",
-  "optionC": "아니요, 만 17세를 넘는 운전자는 제외",
-  "optionD": "아니요, 응급 통화를 제외하고",
+  "question": "응급 상황을 제외하고, 오하이오에서 조건부 면허(probationary license) 소지자는 운전 중 핸즈프리 통화를 할 수 있습니까?",
+  "optionA": "예, 핸즈프리 통화는 허용됩니다",
+  "optionB": "아니요, 핸즈프리 통화도 금지됩니다",
+  "optionC": "아니요, 17세 이상인 운전자만 가능합니다",
+  "optionD": "예, 통화가 짧으면 가능합니다",
   "correctAnswer": "B",
   "correctIndex": 1,
-  "explanation": "보호관찰 면허 소지자는 운전 중 핸즈프리 기능을 포함해 모든 기기 사용이 금지됩니다."
+  "explanation": "오하이오는 조건부 면허 소지자가 운전 중 핸즈프리 통화를 포함해 어떤 방식으로든 휴대폰을 사용하는 것을 금지합니다. 응급 상황과 음성 또는 핸즈프리로 쓰는 내비게이션 기기는 예외입니다."
  },
  {
   "type": "State-Specific",
@@ -21666,10 +21666,10 @@
   "optionA": "모든 피해 금액",
   "optionB": "$500 이상",
   "optionC": "$1,000 이상",
-  "optionD": "$300 이상",
+  "optionD": "$3,000 이상",
   "correctAnswer": "D",
   "correctIndex": 3,
-  "explanation": "재산 피해가 $300 이상이면 DPS에 서면 사고 보고서를 제출해야 합니다."
+  "explanation": "2026년 11월 1일부터 DPS에 서면 보고서를 내야 하는 재산 피해 기준은 $300에서 $3,000로 올랐습니다. 사고 후 6개월 안에 합의되지 않으면 보고서를 내야 합니다. 모든 당사자가 정보 교환에 동의하고 부상이나 사망 없이 차량만 손상된 경우에는 보고서가 필요 없습니다."
  },
  {
   "type": "State-Specific",
@@ -22362,14 +22362,14 @@
   "state": "OR",
   "questionId": "OR-038",
   "category": "stateUnique",
-  "question": "오리건에서 만 8세 미만 어린이에게 어떤 어린이 보호 장치가 필요합니까?",
+  "question": "오리건에서 키가 4피트 9인치 미만인 만 8세 미만 어린이에게 어떤 어린이 보호 장치가 필요합니까?",
   "optionA": "일반 안전벨트만",
   "optionB": "승인된 어린이 안전 시트나 부스터 시트",
   "optionC": "골반 벨트만",
   "optionD": "구체적인 요건 없음",
   "correctAnswer": "B",
   "correctIndex": 1,
-  "explanation": "오리건은 만 8세 미만 모든 어린이를 적절한 어린이 안전 시트나 부스터 시트에 고정하도록 요구하며, 나이와 체격 요건을 충족할 때까지 안전벨트만으로는 충분하지 않습니다."
+  "explanation": "오리건은 어린이가 만 8세가 되거나 키가 4피트 9인치 이상이 되고 성인용 안전벨트가 몸에 맞을 때까지 어린이 안전 시트나 부스터 시트를 사용하도록 요구합니다."
  },
  {
   "type": "State-Specific",
@@ -23517,7 +23517,7 @@
   "optionD": "예, 완전 정지와 양보 후",
   "correctAnswer": "D",
   "correctIndex": 3,
-  "explanation": "운전자는 '적색 신호 회전 금지' 표지판이 없는 한 완전히 정지하고 마주 오는 모든 차량과 보행자에게 양보한 뒤 적색 신호에 우회전할 수 있습니다."
+  "explanation": "'적색 신호 회전 금지' 표지판이나 적색 화살표 신호가 없으면 완전히 정지한 뒤 적색 신호에 우회전할 수 있습니다. 보행자와, 교차로 안에 있거나 위험할 만큼 가까이 온 차량에 양보해야 합니다."
  },
  {
   "type": "State-Specific",
@@ -23748,14 +23748,14 @@
   "state": "SC",
   "questionId": "SC-017",
   "category": "stateUnique",
-  "question": "사우스캐롤라이나에서 17세 이하 승객이 안전벨트를 착용하도록 책임지는 사람은 누구입니까?",
+  "question": "사우스캐롤라이나에서 면허나 허가증이 없는 17세 이하 승객이 안전벨트를 착용하도록 책임지는 사람은 누구입니까?",
   "optionA": "그 차량의 운전자",
   "optionB": "승객 본인",
   "optionC": "차량 소유자",
   "optionD": "앞좌석 승객만",
   "correctAnswer": "A",
   "correctIndex": 0,
-  "explanation": "운전자는 만 17세 이하 탑승자 전원이 안전벨트를 착용하거나 어린이 보호 장치에 고정되도록 할 책임이 있습니다."
+  "explanation": "운전자는 만 17세 이하 탑승자 모두가 안전벨트를 착용하거나 어린이 보호 장치에 고정되도록 해야 합니다. 그 나이의 탑승자라도 운전면허나 허가증이 있으면 자신의 안전벨트는 본인이 책임집니다."
  },
  {
   "type": "State-Specific",
@@ -24059,11 +24059,11 @@
   "question": "사우스캐롤라이나에서 개봉된 주류 용기는 차량의 어디에 보관해야 합니까?",
   "optionA": "운전석 아래에",
   "optionB": "글로브박스에",
-  "optionC": "뒷좌석 뒤",
+  "optionC": "뒷좌석 바닥에",
   "optionD": "트렁크나 짐칸에",
   "correctAnswer": "D",
   "correctIndex": 3,
-  "explanation": "개봉된 주류 용기는 차량의 트렁크나 짐칸에 보관해야 합니다."
+  "explanation": "개봉된 맥주나 와인 용기는 트렁크나 짐칸에 보관해야 합니다. 개봉된 증류주는 운전석 및 승객 공간과 분리된 화물 공간에도 둘 수 있습니다."
  },
  {
   "type": "State-Specific",
@@ -24497,7 +24497,7 @@
   "optionD": "주 단속",
   "correctAnswer": "D",
   "correctIndex": 3,
-  "explanation": "만 17세 이하 탑승자 전원은 1차 단속에 따라 안전벨트를 착용해야 하며, 경찰관은 이 위반만으로도 차를 세울 수 있습니다."
+  "explanation": "만 14~17세 승객은 주 단속에 따라 안전벨트를 착용해야 하며, 경찰관은 이 위반만으로도 차를 세울 수 있습니다. 보조 단속 규정은 운전자와 앞좌석 승객에 관한 별도의 법에 속합니다."
  },
  {
   "type": "State-Specific",
@@ -25652,14 +25652,14 @@
   "state": "TX",
   "questionId": "TX-033",
   "category": "stateUnique",
-  "question": "텍사스에서 재산 피해 $1,000를 넘는 사고에 연루되면 무엇을 해야 합니까?",
-  "optionA": "보고가 필요 없음",
-  "optionB": "보험사에만 알림",
-  "optionC": "DPS에 사고 보고서를 제출합니다",
-  "optionD": "30일 이내에 신고",
+  "question": "텍사스에서 재산 피해가 $1,000를 넘는 사고를 경찰이 조사합니다. 서면 사고 보고서는 누가 제출해야 합니까?",
+  "optionA": "아무도 제출하지 않음, 보고서 불필요",
+  "optionB": "운전자들의 보험사",
+  "optionC": "조사를 맡은 경찰관",
+  "optionD": "각 운전자, 10일 이내",
   "correctAnswer": "C",
   "correctIndex": 2,
-  "explanation": "부상, 사망 또는 재산 피해 $1,000 이상인 사고는 CR-2 사고 보고서 양식을 사용해 10일 이내에 공공안전부에 신고해야 합니다."
+  "explanation": "부상, 사망 또는 $1,000 이상의 재산 피해가 있는 사고를 조사한 경찰관은 10일 이내에 텍사스 교통부에 서면 보고서를 제출해야 합니다. 예전에 운전자가 쓰던 CR-2 사고 보고서 양식은 더 이상 사용되지 않습니다."
  },
  {
   "type": "State-Specific",
@@ -26646,14 +26646,14 @@
   "state": "VA",
   "questionId": "VA-024",
   "category": "seatbeltLaws",
-  "question": "2025년 기준으로 버지니아에서 안전벨트를 착용해야 하는 사람은 누구입니까?",
+  "question": "버지니아에서 차량 탑승 시 안전벨트나 어린이 보호 장치로 고정되어야 하는 사람은 누구입니까?",
   "optionA": "앞좌석 탑승자만",
   "optionB": "18세 미만 탑승자만",
   "optionC": "좌석 위치와 상관없이 탑승자 전원",
   "optionD": "운전자와 앞좌석 승객만",
   "correctAnswer": "C",
   "correctIndex": 2,
-  "explanation": "자동차 탑승자 전원은 연령이나 좌석 위치와 상관없이 안전벨트로 보호되어야 합니다."
+  "explanation": "일부 예외를 빼고, 자동차 탑승자는 좌석 위치와 상관없이 모두 고정되어야 합니다. 성인과 큰 어린이는 안전벨트를 착용하고, 만 8세 미만 어린이는 어린이 보호 장치에 앉습니다."
  },
  {
   "type": "State-Specific",
@@ -27472,14 +27472,14 @@
   "state": "WA",
   "questionId": "WA-003",
   "category": "gdlLicensing",
-  "question": "워싱턴의 임시 면허 단계에서 허가증 소지자와 함께 차량에 타야 하는 사람은 누구입니까?",
-  "optionA": "면허 성인 21세 이상, 경력 1년",
-  "optionB": "면허 성인 18세 이상, 경력 3년",
-  "optionC": "면허 성인 21세 이상, 경력 5년",
-  "optionD": "면허 성인 25세 이상, 경력 5년",
+  "question": "워싱턴의 임시 면허 단계에서 허가증 소지자와 동승하는 면허 소지 운전자에게 필요한 최소 운전 경력은 얼마입니까?",
+  "optionA": "최소 1년",
+  "optionB": "최소 3년",
+  "optionC": "최소 5년",
+  "optionD": "최소 10년",
   "correctAnswer": "C",
   "correctIndex": 2,
-  "explanation": "임시 면허 단계에서는 운전 경력 5년 이상인 만 21세 이상 면허 소지 성인이 허가증 소지자와 동승해야 합니다."
+  "explanation": "운전 경력이 5년 이상인 면허 소지 운전자나 운전 교육 과정 강사가 허가증 소지자의 옆자리에 앉아야 합니다."
  },
  {
   "type": "State-Specific",
@@ -27584,14 +27584,14 @@
   "state": "WA",
   "questionId": "WA-011",
   "category": "gdlLicensing",
-  "question": "중간 면허에 필요한 보호자 동반 운전 시간을 청소년이 완료했음을 누가 증명할 수 있습니까?",
-  "optionA": "부모, 후견인 또는 면허 강사",
-  "optionB": "부모 또는 후견인만",
-  "optionC": "부모, 후견인 또는 고용주",
-  "optionD": "부모 또는 면허 운전 강사만",
+  "question": "워싱턴 법이 중간 면허에 필요한 청소년의 감독 운전 시간을 증명할 수 있는 사람으로 정한 목록은 무엇입니까?",
+  "optionA": "부모, 후견인, 면허 강사 또는 고용주",
+  "optionB": "부모, 후견인, 학교 상담사 또는 의사",
+  "optionC": "부모, 후견인, 고용주 또는 책임 있는 성인",
+  "optionD": "부모, 후견인 또는 면허 강사",
   "correctAnswer": "C",
   "correctIndex": 2,
-  "explanation": "부모, 후견인 또는 고용주가 청소년이 Intermediate License에 필요한 보호자 동반 운전 시간을 완료했음을 증명할 수 있습니다."
+  "explanation": "부모, 후견인, 고용주 또는 책임 있는 성인이 청소년이 중간 면허에 필요한 감독 운전 시간을 완료했음을 증명할 수 있습니다."
  },
  {
   "type": "State-Specific",
@@ -27852,12 +27852,12 @@
   "category": "stateUnique",
   "question": "워싱턴의 다차로 고속도로에서 왼쪽 차로는 언제 사용해야 합니까?",
   "optionA": "원할 때 언제든",
-  "optionB": "추월하거나 좌회전할 때만",
-  "optionC": "혼잡 시간대에만",
+  "optionB": "추월하거나 좌회전할 때",
+  "optionC": "혼잡 시간대에",
   "optionD": "제한속도로 주행할 때",
   "correctAnswer": "B",
   "correctIndex": 1,
-  "explanation": "운전자는 다차로 고속도로에서 오른쪽으로 주행하고 왼쪽 차로는 추월이나 좌회전에만 사용해야 합니다."
+  "explanation": "운전자는 다차로 고속도로에서 오른쪽으로 주행해야 합니다. 왼쪽 차로는 추월할 때, 교통 흐름보다 빠르게 주행할 때, 다른 차량의 합류를 도울 때 또는 좌회전을 준비할 때 사용합니다."
  },
  {
   "type": "State-Specific",
@@ -28396,14 +28396,14 @@
   "state": "WI",
   "questionId": "WI-029",
   "category": "stateUnique",
-  "question": "위스콘신에서 회전하기 얼마나 앞서 신호해야 합니까?",
-  "optionA": "최소 50피트",
-  "optionB": "최소 100피트",
-  "optionC": "최소 200피트",
-  "optionD": "최소 150피트",
+  "question": "위스콘신에서 교차로에서 회전하려면 회전 지점에서 대략 얼마나 앞서 신호를 켜기 시작해야 합니까?",
+  "optionA": "약 50피트",
+  "optionB": "약 100피트",
+  "optionC": "약 200피트",
+  "optionD": "약 150피트",
   "correctAnswer": "B",
   "correctIndex": 1,
-  "explanation": "운전자는 회전하기 전에 최소 100피트 동안 계속 신호를 넣어야 합니다."
+  "explanation": "위스콘신 운전자 안내서는 교차로에서 회전하기 약 3초 전, 즉 약 100피트 전에 신호를 켜기 시작하라고 안내합니다."
  },
  {
   "type": "State-Specific",
@@ -28424,7 +28424,7 @@
   "state": "WI",
   "questionId": "WI-031",
   "category": "stateUnique",
-  "question": "위스콘신에서 전조등은 언제 사용해야 합니까?",
+  "question": "위스콘신에서는 일몰 후 언제부터 전조등을 사용해야 합니까?",
   "optionA": "일몰 30분 후",
   "optionB": "일몰 60분 후",
   "optionC": "일몰 15분 후",
@@ -29503,13 +29503,13 @@
   "questionId": "WY-028",
   "category": "stateUnique",
   "question": "위험한 겨울 상황에서 WYDOT는 고속도로 통행을 무엇으로 제한할 수 있습니까?",
-  "optionA": "체인 또는 스노타이어가 있는 차량",
-  "optionB": "상용차만",
-  "optionC": "4도어 차량만",
+  "optionA": "체인, 스노타이어 또는 사륜구동을 갖춘 차량",
+  "optionB": "전륜구동이거나 문이 네 개인 차량",
+  "optionC": "와이오밍 번호판이나 상업용 허가가 있는 차량",
   "optionD": "제한이 허용되지 않음",
   "correctAnswer": "A",
   "correctIndex": 0,
-  "explanation": "위험한 겨울 상황에서는 고속도로 통행이 체인이나 스노타이어를 갖춘 차량으로 제한될 수 있습니다."
+  "explanation": "위험한 겨울 상황에서는 고속도로 통행이 타이어 체인이나 적절한 스노타이어를 갖춘 차량, 사륜구동 차량, 그리고 제설차를 포함한 긴급 차량으로 제한될 수 있습니다."
  },
  {
   "type": "State-Specific",
@@ -29573,13 +29573,13 @@
   "questionId": "WY-033",
   "category": "stateUnique",
   "question": "극히 위험한 겨울 상황에서 와이오밍은 통행을 어떤 차량으로 제한할 수 있습니까?",
-  "optionA": "사륜구동만",
-  "optionB": "긴급 차량과 제설차",
-  "optionC": "상용 트럭만",
-  "optionD": "어떤 차량도 허용되지 않음",
+  "optionA": "긴급 차량, 그리고 타이어 종류와 상관없이 사륜구동 차량",
+  "optionB": "긴급 차량, 체인을 단 차량, 그리고 스노타이어를 갖춘 사륜구동 차량",
+  "optionC": "긴급 차량, 그리고 타이어 종류와 상관없이 상용 트럭",
+  "optionD": "긴급 차량, 그리고 스노타이어를 갖춘 이륜구동 차량",
   "correctAnswer": "B",
   "correctIndex": 1,
-  "explanation": "극히 위험한 겨울 상황에서는 긴급 차량과 제설차로 통행이 제한될 수 있습니다."
+  "explanation": "극히 위험한 겨울 상황에서는 통행이 제설차를 포함한 긴급 차량, 타이어 체인을 단 차량, 적절한 스노타이어를 갖춘 사륜구동 차량으로 제한될 수 있습니다."
  },
  {
   "type": "State-Specific",
@@ -29642,11 +29642,11 @@
   "state": "WY",
   "questionId": "WY-038",
   "category": "stateUnique",
-  "question": "와이오밍에서 날씨 때문에 전조등이 필요한 때는 언제입니까?",
-  "optionA": "가시거리 1,500피트 미만",
-  "optionB": "가시거리 1,000피트 미만",
-  "optionC": "가시거리 500피트 미만",
-  "optionD": "가시거리 2,000피트 미만",
+  "question": "와이오밍에서는 날씨 때문에 가시거리가 얼마 미만으로 떨어지면 전조등이 의무가 됩니까?",
+  "optionA": "1,500피트",
+  "optionB": "1,000피트",
+  "optionC": "500피트",
+  "optionD": "2,000피트",
   "correctAnswer": "B",
   "correctIndex": 1,
   "explanation": "날씨 때문에 가시거리가 1,000피트 미만으로 떨어질 때마다 전조등이 필요합니다."
@@ -30265,7 +30265,7 @@
   "optionD": "최소 9개월",
   "correctAnswer": "B",
   "correctIndex": 1,
-  "explanation": "애리조나는 청소년이 Class G 면허를 신청하기 전에 유효한 교습 면허를 최소 6개월간 보유하도록 요구합니다. 이 보유 기간은 초보 운전자가 도로주행 시험 전에 경험을 쌓게 합니다."
+  "explanation": "애리조나는 청소년이 Class G 면허를 신청하기 전에 유효한 교습 면허를 최소 6개월간 보유하도록 요구합니다."
  },
  {
   "type": "State-Specific",
@@ -30335,21 +30335,21 @@
   "optionD": "면허 발급 9개월 후",
   "correctAnswer": "C",
   "correctIndex": 2,
-  "explanation": "자정 통금과 승객 제한을 포함한 Class G 제한은 면허 발급 후 첫 6개월 동안만 적용됩니다. 운전자가 만 18세가 되면 Class G는 자동으로 일반 Class D 면허로 전환됩니다."
+  "explanation": "자정 통금과 승객 제한을 포함한 Class G 제한은 면허 발급 후 첫 6개월 동안 적용되며, 운전자가 그 전에 만 18세가 되면 더 일찍 끝납니다. 만 18세부터 Class G 소지자는 일반 Class D 면허를 신청할 수 있습니다."
  },
  {
   "type": "State-Specific",
   "state": "AZ",
   "questionId": "AZ-008",
   "category": "gdlLicensing",
-  "question": "Class G 운전자가 18세 미만 승객을 여러 명 태우려면 어떤 조건을 충족해야 합니까?",
+  "question": "Class G 면허를 받은 후 첫 6개월 동안 운전자가 18세 미만 승객을 여러 명 태울 수 있는 조건은 무엇입니까?",
   "optionA": "운전자가 면허를 받은 지 3개월이 됨",
   "optionB": "승객 전원이 안전벨트를 착용함",
   "optionC": "주간에만",
   "optionD": "면허가 있는 부모나 후견인이 운전자 옆에 앉아 있음",
   "correctAnswer": "D",
   "correctIndex": 3,
-  "explanation": "면허가 있는 부모나 법정 후견인이 청소년 운전자 바로 옆 좌석에 앉아 모든 탑승자를 즉시 지도하면 Class G 운전자의 승객 제한이 면제됩니다."
+  "explanation": "첫 6개월 동안 Class G 운전자는 18세 미만 승객을 한 명만 태울 수 있습니다. 면허가 있는 부모나 법정 후견인이 운전자 옆에 앉거나 승객이 운전자의 형제자매인 경우에는 이 제한이 적용되지 않습니다."
  },
  {
   "type": "State-Specific",
@@ -30370,14 +30370,14 @@
   "state": "AZ",
   "questionId": "AZ-010",
   "category": "gdlLicensing",
-  "question": "Class G 면허는 몇 세에 자동으로 Class D 면허가 됩니까?",
+  "question": "애리조나 Class G 면허 소지자는 몇 세부터 Class D 면허를 신청할 수 있습니까?",
   "optionA": "17세",
   "optionB": "18세",
   "optionC": "19세",
   "optionD": "21세",
   "correctAnswer": "B",
   "correctIndex": 1,
-  "explanation": "Class G 면허는 18세 미만 운전자 전용입니다. Class G 면허를 가진 청소년이 만 18세가 되면 면허가 자동으로 일반 Class D 면허로 전환되면서 모든 단계별 면허 제한이 사라집니다."
+  "explanation": "Class G 소지자는 만 18세 생일부터 Class D 면허를 신청할 수 있습니다. Class G의 통금과 승객 제한도 만 18세부터는 적용되지 않습니다."
  },
  {
   "type": "State-Specific",
@@ -30783,7 +30783,7 @@
   "optionD": "비상 조명탄만",
   "correctAnswer": "C",
   "correctIndex": 2,
-  "explanation": "애리조나의 극심한 더위는 사소한 고장도 몇 분 만에 생명을 위협하는 응급 상황으로 만들 수 있습니다. 사막의 더위 속에서 차량이 멈췄을 때를 대비해 수분 보충용 물과 도움을 요청할 충전된 휴대폰을 항상 지니세요."
+  "explanation": "애리조나의 여름 더위에는 탈수를 막기 위해 항상 물을 가지고 다니고, 차량이 고장 났을 때 도움을 요청할 수 있도록 휴대폰을 충전해 두십시오."
  },
  {
   "type": "State-Specific",

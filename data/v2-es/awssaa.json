@@ -1,88 +1,88 @@
 {
  "questions": {
   "SAA-T1-001": {
-   "stem": "Los archivos de registro en S3 se leen a menudo durante 30 días, raramente durante los próximos 60 días, y luego deben ser mantenidos durante 7 años, pero casi nunca se leen. ¿Qué plan de ciclo de vida cuesta menos?",
-   "explanation": "Las transiciones de ciclo de vida coinciden con el costo de almacenamiento: Standard mientras que caliente, Standard-IA (30 días mínimo) para un acceso raro, y Deep Archive, la clase más barata, para una retención larga con recuperación en horas. Sin fichas de archivo, Intelligent-Tiering no alcanzaría los precios de Deep Archive.",
+   "stem": "Los archivos de registro de S3 se leen a menudo durante 30 días, rara vez durante los siguientes 60 días y luego deben conservarse durante 7 años, pero casi nunca se leen. ¿Qué plan de ciclo de vida cuesta menos?",
+   "explanation": "Las transiciones del ciclo de vida ajustan el costo de almacenamiento al acceso: Standard mientras el acceso es frecuente, Standard-IA (mínimo de 30 días) para el acceso infrecuente y Deep Archive, la clase más económica, para la retención a largo plazo con recuperación en horas. Sin niveles de archivo, Intelligent-Tiering no alcanzaría los precios de Deep Archive.",
    "options": [
-    "Mueva los registros a S3 One Zone-IA el día uno y déjelos allí para siempre",
-    "Inteligente-Tiering del día uno sin ningún nivel de archivo encendido",
-    "Mantenga todos los registros en S3 Standard para los siete años enteros de retención",
-    "Estándar, luego Standard-IA a 30 días, luego Glacier Deep Archive a 90 días"
+    "Mover los registros a S3 One Zone-IA el primer día y dejarlos allí permanentemente",
+    "Intelligent-Tiering desde el primer día sin activar niveles de archivo",
+    "Conservar todos los registros en S3 Standard durante los siete años de retención",
+    "Standard, luego Standard-IA a los 30 días y después Glacier Deep Archive a los 90 días"
    ]
   },
   "SAA-T1-002": {
-   "stem": "Un sitio web de pedidos envía pedidos directamente a una ficha de procesamiento. Durante las ventas el nivel de procesamiento se encuentra detrás y se pierden los pedidos. ¿Qué cambio hace que el sistema sea resistente a estos picos?",
-   "explanation": "Un buffer de cola SQS ordena duramente para que el tier web pueda aceptarlos a cualquier ritmo y los procesadores trabajan a través del atraso a su propio ritmo. Una instancia individual más grande todavía tiene un techo y es un solo punto de fracaso.",
+   "stem": "Un sitio web de pedidos envía los pedidos directamente a una capa de procesamiento. Durante las rebajas, dicha capa se retrasa y se pierden pedidos. ¿Qué cambio hace que el sistema sea resiliente ante estos picos?",
+   "explanation": "Una cola de SQS almacena los pedidos temporalmente de forma duradera, de modo que la capa web puede aceptarlos a cualquier ritmo y los procesadores pueden atender los pedidos pendientes a su propio ritmo. Una única instancia más grande sigue teniendo un límite y constituye un punto único de fallo.",
    "options": [
-    "Ponga una cola de Amazon SQS entre el nivel de la web y el nivel de procesamiento",
-    "Mueva el nivel de procesamiento a una instancia EC2 más grande con más memoria",
-    "Añadir una distribución Amazon CloudFront delante del nivel de procesamiento",
-    "Reemplazar los volúmenes de EBS de la línea de procesamiento con volúmenes IOPS previstos"
+    "Colocar una cola de Amazon SQS entre la capa web y la de procesamiento",
+    "Mover la capa de procesamiento a una única instancia EC2 más grande con más memoria",
+    "Agregar una distribución de Amazon CloudFront delante de la capa de procesamiento",
+    "Reemplazar los volúmenes EBS de la capa de procesamiento por volúmenes de IOPS aprovisionadas"
    ]
   },
   "SAA-T1-003": {
-   "stem": "La base de datos Amazon RDS for PostgreSQL de una empresa debe seguir funcionando con la failover automática si una Zona de Disponibilidad falla, sin ningún cambio de aplicación. ¿Qué debe habilitar el arquitecto?",
-   "explanation": "Multi-AZ mantiene una reserva sincronizada en otra AZ y falla automáticamente, y el punto final DNS se mantiene igual. Los respaldos restauran los datos pero no proporcionan una falla automática.",
+   "stem": "La base de datos Amazon RDS for PostgreSQL de una empresa debe seguir funcionando con conmutación por error automática si falla una zona de disponibilidad, sin modificar la aplicación. ¿Qué debe habilitar el arquitecto?",
+   "explanation": "Multi-AZ mantiene una instancia en espera sincronizada en otra AZ y realiza la conmutación por error automáticamente; el punto de conexión DNS permanece igual. Las copias de seguridad permiten restaurar datos, pero no proporcionan conmutación por error automática.",
    "options": [
-    "Una clase de instancia DB más grande",
-    "Copia de seguridad automatizada cada hora",
-    "Una réplica de lectura en el mismo AZ",
-    "Una implementación de Multi-AZ"
+    "Una clase de instancia de base de datos más grande",
+    "Copias de seguridad automatizadas cada hora",
+    "Una réplica de lectura en la misma AZ",
+    "Una implementación Multi-AZ"
    ]
   },
   "SAA-T1-004": {
-   "stem": "Una base de datos en EC2 necesita 40.000 IOPS con latencia constante de submillisecond y la durabilidad del volumen 99.999%. ¿Qué tipo de volumen EBS encaja?",
-   "explanation": "io2 Block Express está construido para bases de datos I/O-heavy, con IOPS de hasta 256.000, latencia de sub-millisecond y durabilidad 99.999%. gp3 comienza en una base de referencia de 3.000 IOPS y está diseñado para la durabilidad del 99,8 a 99,9%. Los volúmenes HDD son para la entrada, no IOPS.",
+   "stem": "Una base de datos en EC2 necesita 40 000 IOPS con latencia constante inferior a un milisegundo y durabilidad del volumen del 99,999 %. ¿Qué tipo de volumen EBS es adecuado?",
+   "explanation": "io2 Block Express está diseñado para bases de datos con uso intensivo de E/S, con hasta 256 000 IOPS aprovisionadas, latencia inferior a un milisegundo y durabilidad del 99,999 %. gp3 parte de un rendimiento de referencia de 3000 IOPS y está diseñado para una durabilidad del 99,8 al 99,9 %. Los volúmenes HDD están destinados al rendimiento de transferencia, no a las IOPS.",
    "options": [
-    "Mediador Optimizado HDD (st1)",
-    "SSD de Propósito General (gp3) en su base de referencia",
+    "HDD optimizado para rendimiento (st1)",
+    "SSD de uso general (gp3) con su rendimiento de referencia",
     "HDD frío (sc1)",
-    "SSD IOPS (io2 Block Express)"
+    "SSD de IOPS aprovisionadas (io2 Block Express)"
    ]
   },
   "SAA-T1-005": {
-   "stem": "Un catálogo de productos en Amazon RDS obtiene las mismas consultas de lectura miles de veces por segundo, y la base de datos CPU está maxed out. ¿Qué cambio corta la base de datos carga más?",
-   "explanation": "Un caché en memoria sirve lecturas repetidas en microsegundos a milisegundos y los mantiene alejados de la base de datos. Multi-AZ añade una reserva que no sirve lecturas, y almacenamiento IOPS no fija CPU gastado en consultas repetidas.",
+   "stem": "Un catálogo de productos en Amazon RDS recibe las mismas consultas de lectura miles de veces por segundo y la CPU de la base de datos está al máximo. ¿Qué cambio reduce más la carga de la base de datos?",
+   "explanation": "Una caché en memoria atiende lecturas repetidas en microsegundos o milisegundos y evita que lleguen a la base de datos. Multi-AZ agrega una instancia en espera que no atiende lecturas, y las IOPS de almacenamiento no solucionan el consumo de CPU debido a consultas repetidas.",
    "options": [
-    "Mover el almacenamiento de RDS a IOPS",
-    "Resultados de la consulta de la búsqueda en Amazon ElastiCache",
-    "Activa Multi-AZ para la instancia RDS",
+    "Cambiar el almacenamiento de RDS a IOPS aprovisionadas",
+    "Almacenar los resultados de las consultas en caché en Amazon ElastiCache",
+    "Activar Multi-AZ para la instancia RDS",
     "Tomar instantáneas automatizadas cada cinco minutos"
    ]
   },
   "SAA-T1-006": {
-   "stem": "Una aplicación en Amazon EC2 casos deben leer objetos de un bucket Amazon S3. El equipo de seguridad prohíbe las credenciales a largo plazo almacenadas en los casos. ¿Qué debe hacer un arquitecto de soluciones?",
-   "explanation": "Un perfil de instancia le da al caso un papel IAM, y el servicio de metadatos de instancia da las credenciales temporales de aplicación que rotan automáticamente. Las claves de acceso para un usuario IAM son credenciales a largo plazo si el archivo que las sostiene está cifrado.",
+   "stem": "Una aplicación en instancias Amazon EC2 debe leer objetos de un bucket de Amazon S3. El equipo de seguridad prohíbe almacenar credenciales a largo plazo en las instancias. ¿Qué debe hacer un arquitecto de soluciones?",
+   "explanation": "Un perfil de instancia proporciona un rol de IAM a la instancia, y el servicio de metadatos de instancia entrega a la aplicación credenciales temporales que rotan automáticamente. Las claves de acceso de un usuario de IAM son credenciales a largo plazo, independientemente de que el archivo que las contiene esté cifrado.",
    "options": [
-    "Crear un usuario de IAM y almacenar sus claves de acceso en el configuración de la aplicación",
-    "Hacer el bucket público y restringirlo con una condición de árbitro",
-    "Adjuntar un papel de IAM a las instancias mediante un perfil de instancia",
-    "Almacene las teclas de acceso de un usuario de IAM en un archivo cifrado en el volumen EBS"
+    "Crear un usuario de IAM y guardar sus claves de acceso en la configuración de la aplicación",
+    "Hacer público el bucket y restringirlo con una condición de referer",
+    "Asociar un rol de IAM a las instancias mediante un perfil de instancia",
+    "Guardar las claves de acceso de un usuario de IAM en un archivo cifrado en el volumen EBS"
    ]
   },
   "SAA-T1-007": {
-   "stem": "Una aplicación web de tres niveles funciona con servidores web detrás de una base de datos Application Load Balancer y MySQL en Amazon RDS. La base de datos no debe ser accesible desde Internet. ¿Dónde debe ir la instancia RDS?",
-   "explanation": "Los subredes privados no tienen ruta a una puerta de entrada de Internet, y un grupo de seguridad que hace referencia al grupo de seguridad de la línea de nivel web permite que sólo esas instancias se conecten en 3306. Un subred público con una manta de la negación NACL también bloquearía el nivel de la web.",
+   "stem": "Una aplicación web de tres capas ejecuta servidores web detrás de un Application Load Balancer y usa una base de datos MySQL en Amazon RDS. No se debe poder acceder a la base de datos desde Internet. ¿Dónde se debe ubicar la instancia RDS?",
+   "explanation": "Las subredes privadas no tienen una ruta hacia una puerta de enlace de Internet. Un grupo de seguridad que hace referencia al grupo de seguridad de la capa web permite que solo esas instancias se conecten por el puerto 3306. Una subred pública con una denegación general en la ACL de red también bloquearía la capa web.",
    "options": [
-    "En subred pública, con una red ACL que bloquea todo el tráfico abundado",
-    "En subred pública, con un grupo de seguridad que permite 0.0.0.0/0 en puerto 3306",
-    "En subredes privados, con un grupo de seguridad que permite el grupo de nivel web",
-    "En el mismo subnet que el balanceador de carga, con una dirección IP pública"
+    "En subredes públicas, con una ACL de red que bloquee todo el tráfico entrante",
+    "En subredes públicas, con un grupo de seguridad que permita 0.0.0.0/0 en el puerto 3306",
+    "En subredes privadas, con un grupo de seguridad que permita el grupo de la capa web",
+    "En la misma subred que el balanceador de carga, con una dirección IP pública"
    ]
   },
   "SAA-T1-008": {
-   "stem": "Una instancia Amazon RDS for MySQL DB fue creada sin cifrado. El cumplimiento ahora requiere cifrado en reposo. ¿Qué debe hacer el arquitecto de soluciones?",
-   "explanation": "La cifración para una instancia RDS sólo puede ser elegida en la creación. La ruta soportada es copiar una instantánea sin cifrar con encriptación habilitada y restaurar una nueva instancia cifrada de ella. TLS protege los datos en tránsito, no en reposo.",
+   "stem": "Se creó una instancia de base de datos Amazon RDS for MySQL sin cifrado. Ahora las normas de cumplimiento exigen cifrado en reposo. ¿Qué debe hacer el arquitecto de soluciones?",
+   "explanation": "El cifrado de una instancia de RDS solo se puede elegir al crearla. El procedimiento admitido consiste en copiar una instantánea sin cifrar con el cifrado habilitado y restaurar a partir de ella una nueva instancia cifrada. TLS protege los datos en tránsito, no en reposo.",
    "options": [
-    "Modificar la instancia DB y seleccionar la opción de cifrado en la consola",
-    "Captura, copia la instantánea con cifrado y restaura de la copia",
-    "Añadir un certificado SSL a la instancia y exigir TLS para todos los clientes",
-    "Encienda el cifrado EBS por defecto en la Región y reinicia la instancia"
+    "Modificar la instancia y seleccionar la opción de cifrado en la consola",
+    "Tomar una instantánea, copiarla con cifrado y restaurar desde la copia",
+    "Agregar un certificado SSL a la instancia y exigir TLS para todos los clientes",
+    "Activar el cifrado de EBS por defecto en la región y reiniciar la instancia"
    ]
   },
   "SAA-T1-009": {
-   "stem": "Un lago de datos contiene objetos cuyos patrones de acceso son desconocidos y cambian con el tiempo. Algunos objetos son calientes durante una semana y luego frío durante meses. ¿El equipo quiere ahorros sin honorarios de recuperación o sin afinación del ciclo de vida?",
-   "explanation": "El sistema inteligente mueve objetos entre los niveles de acceso automáticamente basados en el uso, para un pequeño cargo de monitoreo por objeto y sin honorarios de recuperación. Standard-IA cobra honorarios de recuperación, que duele cuando los objetos fríos vuelven calientes de nuevo.",
+   "stem": "Un lago de datos contiene objetos cuyos patrones de acceso se desconocen y cambian con el tiempo. A algunos objetos se accede con frecuencia durante una semana y después casi nunca durante meses. El equipo quiere ahorrar sin cargos por recuperación ni ajustes del ciclo de vida. ¿Qué clase de almacenamiento es adecuada?",
+   "explanation": "Intelligent-Tiering mueve automáticamente los objetos entre niveles de acceso según su uso, con un pequeño cargo de monitoreo por objeto y sin cargos por recuperación. Standard-IA cobra por la recuperación, lo que aumenta los costos cuando se vuelve a acceder frecuentemente a objetos antes poco utilizados.",
    "options": [
     "S3 Glacier Flexible Retrieval",
     "S3 Intelligent-Tiering",
@@ -91,113 +91,113 @@
    ]
   },
   "SAA-T1-010": {
-   "stem": "Cuando se coloca un pedido, tres servicios independientes (billing, shipping y analítica) deben recibir cada uno una copia del evento y procesarlo a su propio ritmo. ¿Qué diseño cabe?",
-   "explanation": "SNS a SQS fan-out ofrece una copia de cada mensaje a cada cola suscrita, y cada buffer de cola para su propio consumidor. Con una cola compartida cada mensaje va a sólo un consumidor.",
+   "stem": "Al realizarse un pedido, tres servicios independientes (facturación, envío y análisis) deben recibir cada uno una copia del evento y procesarla a su propio ritmo. ¿Qué diseño es adecuado?",
+   "explanation": "La distribución de SNS a SQS entrega una copia de cada mensaje a cada cola suscrita, y cada cola almacena temporalmente los mensajes para su propio consumidor. Con una sola cola compartida, cada mensaje llega a un único consumidor.",
    "options": [
-    "Tener la web tier llamar a cada API de servicio uno tras otro en un bucle",
-    "Escribe cada pedido a un bucket S3 y tienes cada lista de servicios el bucket",
-    "Publicar un tema SNS con una cola SQS suscrito para cada servicio",
-    "Enviar cada pedido a una sola cola SQS que los tres servicios encuesta"
+    "Hacer que la capa web llame a la API de cada servicio una tras otra en un bucle",
+    "Escribir cada pedido en un bucket de S3 y hacer que cada servicio enumere los objetos del bucket",
+    "Publicar en un tema de SNS con una cola de SQS suscrita para cada servicio",
+    "Enviar cada pedido a una única cola de SQS que consulten los tres servicios"
    ]
   },
   "SAA-T1-011": {
-   "stem": "Una aplicación web se ejecuta en seis casos EC2 en una Zona de disponibilidad detrás de un ALB. ¿Qué cambio mejor mejora la disponibilidad?",
-   "explanation": "Un grupo de escalado automático que abarca múltiples AZs, con el ALB habilitado en esos AZs, sigue sirviendo si uno AZ falla y reemplaza casos poco saludables. Un grupo de colocación de clúster concentra instancias aún más ajustadamente.",
+   "stem": "Una aplicación web se ejecuta en seis instancias EC2 en una sola zona de disponibilidad detrás de un ALB. ¿Qué cambio mejora más la disponibilidad?",
+   "explanation": "Un grupo de Auto Scaling que abarca varias AZ, con el ALB habilitado en esas AZ, sigue prestando servicio si una AZ falla y reemplaza instancias que no están en buen estado. Un grupo de ubicación de clúster concentra aún más las instancias.",
    "options": [
-    "Dirija el grupo de escalado automático en al menos dos AZs",
-    "Adjuntar una dirección Elastic IP a cada instancia",
-    "Doble el tamaño de la instancia y mantener la única AZ",
-    "Mueva los seis casos a un grupo de colocación en clúster"
+    "Ejecutar el grupo de Auto Scaling en al menos dos AZ",
+    "Asociar una dirección IP elástica a cada instancia",
+    "Duplicar el tamaño de las instancias y conservar la única AZ",
+    "Mover las seis instancias a un grupo de ubicación de clúster"
    ]
   },
   "SAA-T1-012": {
-   "stem": "Un grupo de procesamiento de registros lee archivos grandes secuencialmente y necesita una alta rentabilidad al costo más bajo por GB. Los datos se acceden a menudo. ¿Qué tipo de volumen EBS encaja?",
-   "explanation": "st1 es un almacenamiento HDD de bajo costo diseñado para las cargas de trabajo secuenciales de acceso frecuente, con un rendimiento elevado, como los datos grandes y el procesamiento de registros. sc1 es más barato pero está destinado a datos de acceso infrecuente, y los tipos SSD cuestan más por GB.",
+   "stem": "Un clúster de procesamiento de registros lee archivos grandes de forma secuencial y necesita un alto rendimiento de transferencia con el menor costo por GB. Se accede a los datos con frecuencia. ¿Qué tipo de volumen EBS es adecuado?",
+   "explanation": "st1 es almacenamiento HDD económico diseñado para cargas de trabajo secuenciales de uso frecuente y alto rendimiento de transferencia, como el procesamiento de macrodatos y registros. sc1 es más barato, pero está diseñado para datos de acceso infrecuente, y los tipos SSD cuestan más por GB.",
    "options": [
     "HDD frío (sc1)",
-    "SSD de Propósito General (gp3)",
-    "Mediador Optimizado HDD (st1)",
-    "SSD IOPS (io2 Block Express)"
+    "SSD de uso general (gp3)",
+    "HDD optimizado para rendimiento (st1)",
+    "SSD de IOPS aprovisionadas (io2 Block Express)"
    ]
   },
   "SAA-T1-013": {
-   "stem": "Una tabla de juego en DynamoDB necesita latencia de lectura en microsegundos para artículos calientes, sin cambios en la lógica de acceso de datos de la aplicación más allá del cliente. ¿Qué servicio es adecuado?",
-   "explanation": "DAX es un caché en memoria construido para DynamoDB que es compatible con API, por lo que las aplicaciones cambian al cliente DAX y obtienen lecturas de microsegundo. Las tablas globales se replican en Regiones pero aún se leen en milisegundos de un dígito.",
+   "stem": "Una tabla de clasificación de un juego en DynamoDB necesita latencia de lectura de microsegundos para elementos de acceso frecuente, sin cambios en la lógica de acceso a los datos de la aplicación más allá del cliente. ¿Qué servicio es adecuado?",
+   "explanation": "DAX es una caché en memoria diseñada para DynamoDB y compatible con su API, por lo que las aplicaciones cambian al cliente DAX y obtienen lecturas en microsegundos. Las tablas globales replican datos entre regiones, pero siguen realizando lecturas en milisegundos de un solo dígito.",
    "options": [
-    "tablas globales DynamoDB",
-    "Amazon CloudFront caching",
+    "Tablas globales de DynamoDB",
+    "Caché de Amazon CloudFront",
     "DynamoDB Accelerator (DAX)",
-    "Amazon RDS cross-Region lee réplicas"
+    "Réplicas de lectura de Amazon RDS entre regiones"
    ]
   },
   "SAA-T1-014": {
-   "stem": "Una empresa gestiona una flota constante de casos EC2 24/7 y espera moverse entre las familias de instancia y Regiones, y adoptar Fargate y Lambda, en los próximos tres años. ¿Qué opción de compra ahorra más al tiempo que mantiene esa flexibilidad?",
-   "explanation": "Compute Savings Plans aplica un gasto por hora comprometido a EC2 en cualquier familia, tamaño o región, y a Fargate y Lambda. EC2 Instance Savings Plans y Standard RIs ofrecen descuentos más profundos pero encerran en una familia de instancia en una región.",
+   "stem": "Una empresa ejecuta una flota estable de instancias EC2 las 24 horas del día, todos los días. Espera cambiar entre familias de instancias y regiones, y adoptar Fargate y Lambda en los próximos tres años. ¿Qué opción de compra permite ahorrar más conservando esa flexibilidad?",
+   "explanation": "Compute Savings Plans aplican un compromiso de gasto por hora a EC2 en cualquier familia, tamaño o región, además de Fargate y Lambda. EC2 Instance Savings Plans y las instancias reservadas estándar ofrecen mayores descuentos, pero están vinculados a una familia de instancias en una región.",
    "options": [
     "EC2 Instance Savings Plans",
     "Compute Savings Plans",
-    "Standard Reserved Instances",
-    "Spot Instances para la carga base"
+    "Instancias reservadas estándar",
+    "Instancias de spot para la carga base"
    ]
   },
   "SAA-T1-015": {
-   "stem": "Una empresa con 40 cuentas AWS en AWS Organizations quiere que los empleados se inscriban de una vez con su proveedor de identidad corporativa y alcancen sólo las cuentas y permisos asignados a su trabajo. ¿Qué solución necesita el menor esfuerzo continuo?",
-   "explanation": "IAM Identity Center federa con el proveedor de identidad corporativa y presiona los permisos para que se establezcan en cada cuenta asignada como roles, por lo que el acceso se gestiona en un solo lugar. Los usuarios de IAM de cuenta previa multiplican las credenciales, y Cognito es para los usuarios de aplicaciones, no para el acceso a las cuentas AWS.",
+   "stem": "Una empresa con 40 cuentas de AWS en AWS Organizations quiere que los empleados inicien sesión una sola vez con su proveedor de identidad corporativo y accedan únicamente a las cuentas y permisos asignados a su puesto. ¿Qué solución requiere menos esfuerzo de mantenimiento?",
+   "explanation": "IAM Identity Center establece una federación con el proveedor de identidad corporativo y aprovisiona conjuntos de permisos como roles en cada cuenta asignada, de modo que el acceso se administra desde un solo lugar. Los usuarios de IAM por cuenta multiplican las credenciales y Cognito está destinado a usuarios de aplicaciones, no al acceso del personal a cuentas de AWS.",
    "options": [
-    "Amazon Cognito grupos de usuarios vinculadas a los usuarios de IAM de cada cuenta",
-    "Un usuario de IAM por empleado en cada cuenta, agrupado por función de trabajo",
-    "IAM Identity Center con los grupos de permiso asignados",
-    "Un usuario compartido de IAM por equipo con credenciales guardadas en una bóveda"
+    "Grupos de usuarios de Amazon Cognito vinculados a los usuarios de IAM de cada cuenta",
+    "Un usuario de IAM por empleado en cada cuenta, agrupado por función laboral",
+    "IAM Identity Center con conjuntos de permisos asignados a grupos",
+    "Un usuario de IAM compartido por equipo con credenciales guardadas en un almacén seguro"
    ]
   },
   "SAA-T1-016": {
-   "stem": "Una empresa debe bloquear todo el tráfico de una dirección IP maliciosa conocida a cada instancia en una subred. Los grupos de seguridad ya están en uso. ¿Qué debe añadirse?",
-   "explanation": "Network ACLs apoya reglas de denegación explícitas a nivel de subnet. Los grupos de seguridad sólo han permitido reglas, por lo que no pueden negar una dirección al permitir a todos los demás.",
+   "stem": "Una empresa debe bloquear todo el tráfico procedente de una dirección IP maliciosa conocida hacia todas las instancias de una subred. Ya se utilizan grupos de seguridad. ¿Qué debe agregarse?",
+   "explanation": "Las ACL de red admiten reglas de denegación explícitas en el nivel de la subred. Los grupos de seguridad solo tienen reglas de permiso, por lo que no pueden denegar una dirección y permitir a todas las demás.",
    "options": [
-    "Una norma de denegación para esa dirección en la red de la subred ACL",
-    "Una suscripción AWS Shield Standard para el VPC afectado",
-    "Una norma de denegación de esa dirección en el grupo de seguridad de cada instancia",
-    "Una entrada de la tabla de ruta que envía la dirección a una puerta de entrada NAT"
+    "Una regla de denegación para esa dirección en la ACL de red de la subred",
+    "Una suscripción a AWS Shield Standard para la VPC afectada",
+    "Una regla de denegación para esa dirección en el grupo de seguridad de cada instancia",
+    "Una entrada en la tabla de rutas que envíe esa dirección a una puerta de enlace NAT"
    ]
   },
   "SAA-T1-017": {
-   "stem": "Una firma financiera debe mantener registros comerciales en Amazon S3 durante siete años para que ningún usuario, incluido el usuario raíz, pueda eliminarlos o sobreescribirlos durante ese tiempo. ¿Qué debe configurarse?",
-   "explanation": "El modo de cumplimiento impide que cualquier usuario, incluyendo root, elimine o sobreescriba una versión bloqueada hasta que finalice el período de retención. El modo de gobernanza puede ser pasado por los usuarios con permiso especial, y una política de bucket puede ser cambiada por un administrador.",
+   "stem": "Una entidad financiera debe conservar los registros de operaciones bursátiles en Amazon S3 durante siete años, de modo que ningún usuario, ni siquiera el usuario raíz, pueda eliminarlos ni sobrescribirlos durante ese período. ¿Qué debe configurarse?",
+   "explanation": "El modo de cumplimiento impide que cualquier usuario, incluido el usuario raíz, elimine o sobrescriba una versión de objeto bloqueada hasta que finalice el período de retención. Los usuarios con permisos especiales pueden omitir el modo de gobernanza, y un administrador puede cambiar una política de bucket.",
    "options": [
-    "Una política de bucket que niega s3:DeleteObject a todos los usuarios de IAM en la cuenta",
+    "Una política de bucket que deniegue s3:DeleteObject a todos los usuarios de IAM de la cuenta",
     "S3 Object Lock en modo de gobernanza con un período de retención de siete años",
-    "S3 Versioning con una regla de ciclo de vida que expira objetos después de siete años",
-    "S3 Object Lock en modo de cumplimiento de un período de retención de siete años"
+    "S3 Versioning con una regla de ciclo de vida que haga expirar los objetos después de siete años",
+    "S3 Object Lock en modo de cumplimiento con un período de retención de siete años"
    ]
   },
   "SAA-T1-018": {
-   "stem": "Un trabajo de lote nocturno procesa imágenes, se puede detener y reanudar en cualquier momento, y no tiene fecha límite dentro de la noche. ¿Cuál opción de compra EC2 es más barata?",
-   "explanation": "Spot Instances utilizan la capacidad EC2 de repuesto hasta un 90% de descuento en On-Demand, y AWS puede recuperarlos con una advertencia de dos minutos, que está bien para trabajos interrumpidos y puestos de control. Las reservas de capacidades cuestan el precio en Demand ya sea utilizado o no.",
+   "stem": "Un trabajo nocturno por lotes procesa imágenes, puede detenerse y reanudarse en cualquier momento y no tiene un plazo de finalización dentro de la noche. ¿Qué opción de compra de EC2 es la más económica?",
+   "explanation": "Las instancias de spot utilizan capacidad sobrante de EC2 con un descuento de hasta el 90 % respecto al precio bajo demanda. AWS puede recuperarlas con un aviso de dos minutos, lo que resulta adecuado para trabajos interrumpibles que guardan puntos de control. Las reservas de capacidad cuestan lo mismo que las instancias bajo demanda, se utilicen o no.",
    "options": [
-    "On-Demand Capacity Reservations",
-    "Spot Instances",
-    "Dedicated Instances",
-    "On-Demand Instances"
+    "Reservas de capacidad bajo demanda",
+    "Instancias de spot",
+    "Instancias dedicadas",
+    "Instancias bajo demanda"
    ]
   },
   "SAA-T1-019": {
-   "stem": "Una solicitud bancaria debe procesar transacciones de cuenta exactamente una vez y en el orden que fueron enviados para cada cuenta. ¿Qué configuración de servicio cumple con esto?",
-   "explanation": "Las colas FIFO preservan el orden dentro de un grupo de mensajes y mensajes deduplicados para el procesamiento exactamente posterior. Usando el ID de cuenta como el grupo mantiene cada cuenta en orden mientras que diferentes procesos de cuentas en paralelo. Las colas estándar ofrecen el mejor orden de esfuerzo y la entrega al menor.",
+   "stem": "Una aplicación bancaria debe procesar las transacciones de cada cuenta exactamente una vez y en el orden en que se enviaron. ¿Qué configuración de servicio cumple este requisito?",
+   "explanation": "Las colas FIFO conservan el orden dentro de cada grupo de mensajes y eliminan duplicados para que el procesamiento se realice exactamente una vez. Usar el ID de cuenta como grupo mantiene el orden de cada cuenta mientras las distintas cuentas se procesan en paralelo. Las colas estándar ofrecen orden de entrega según el mejor esfuerzo y entrega al menos una vez.",
    "options": [
-    "Una cola de SQS FIFO usando el ID de la cuenta como ID del grupo de mensajes",
-    "Una cola estándar SQS con una cola de letras muertas para mensajes fallidos",
-    "Una cola estándar SQS con encuestas largas encendidas para los consumidores",
-    "Un tema estándar SNS con una suscripción por correo electrónico para cada cuenta"
+    "Una cola FIFO de SQS que utilice el ID de cuenta como ID de grupo de mensajes",
+    "Una cola estándar de SQS con una cola de mensajes fallidos",
+    "Una cola estándar de SQS con sondeo prolongado activado para los consumidores",
+    "Un tema estándar de SNS con una suscripción por correo electrónico para cada cuenta"
    ]
   },
   "SAA-T1-020": {
-   "stem": "Una empresa necesita un plan de recuperación de desastres para una aplicación crítica con una RTO de unos minutos. Una copia de escalada pero totalmente funcional debe funcionar siempre en una segunda Región y escalar en la failover. ¿Qué estrategia es esta?",
-   "explanation": "La reserva de calor mantiene una copia escalada y siempre corredera de la pila completa que puede tomar el tráfico inmediatamente y escalar. La luz piloto mantiene sólo piezas básicas como la reproducción de datos, con servidores apagados, por lo que la recuperación tarda más.",
+   "stem": "Una empresa necesita un plan de recuperación ante desastres para una aplicación crítica con un RTO de pocos minutos. Una copia reducida pero plenamente funcional debe ejecutarse siempre en una segunda región y aumentar su capacidad durante la conmutación por error. ¿Qué estrategia es esta?",
+   "explanation": "Warm standby mantiene una copia reducida de toda la pila en ejecución permanente, que puede atender tráfico inmediatamente y aumentar su capacidad. Pilot light mantiene en funcionamiento solamente componentes centrales, como los datos replicados, con los servidores apagados, por lo que la recuperación tarda más.",
    "options": [
-    "Luz piloto",
-    "Retroceder y restaurar",
-    "Armada caliente",
-    "Sitio frío con cinta"
+    "Luz piloto (pilot light)",
+    "Copia de seguridad y restauración",
+    "Espera en caliente reducida (warm standby)",
+    "Sitio frío con cintas"
    ]
   },
   "SAA-T1-021": {

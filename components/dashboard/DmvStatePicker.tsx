@@ -43,6 +43,10 @@ export function useSuggestedState(active: boolean): { state: string | null; done
   return result;
 }
 
+/** The hero's Change control: plain text and a chevron, like the one in TestSettingsLine, with no box behind it. */
+export const CHANGE_TRIGGER =
+  "w-auto h-auto px-0 py-1 -my-1 border-none bg-transparent shadow-none focus:ring-0 focus:ring-offset-0 focus-visible:ring-2 focus-visible:ring-brand text-brand-dark font-medium text-xs gap-1 flex-shrink-0 [&>svg]:h-3.5 [&>svg]:w-3.5 [&>svg]:opacity-100";
+
 function useDmvStateChoice() {
   const { t } = useTranslation();
   const selectedState = useStore((state) => state.selectedState);
@@ -100,7 +104,7 @@ export function DmvStatePrompt({ nudge = 0 }: { nudge?: number }) {
         <Select onValueChange={choose} open={open} onOpenChange={setOpen}>
           <SelectTrigger
             aria-label={t("signup.selectLocation")}
-            className="w-auto inline-flex text-lg font-semibold text-brand-dark border-none shadow-none focus:ring-0 focus:ring-offset-0 px-1 underline decoration-brand-border decoration-2 underline-offset-4 hover:decoration-brand h-auto"
+            className="w-auto inline-flex text-lg font-semibold text-brand-dark border-none bg-transparent shadow-none focus:ring-0 focus:ring-offset-0 px-1 underline decoration-brand-border decoration-2 underline-offset-4 hover:decoration-brand h-auto"
           >
             <SelectValue placeholder={t("onboarding.chooseState")} />
           </SelectTrigger>
@@ -163,7 +167,7 @@ export function DmvStateLine({ language }: { language?: TestLanguageSetting }) {
         <span className="font-semibold text-gray-800 dark:text-gray-100 min-w-0">{name}</span>
         {stateSelect(
           t("common.change"),
-          "w-auto h-auto px-0 py-1 -my-1 border-none shadow-none focus:ring-0 focus:ring-offset-0 text-brand-dark font-medium text-xs gap-1 flex-shrink-0"
+          CHANGE_TRIGGER
         )}
       </div>
     </>

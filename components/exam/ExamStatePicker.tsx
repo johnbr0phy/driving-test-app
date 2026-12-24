@@ -25,7 +25,7 @@ import { useStore } from "@/store/useStore";
 import { useHydration } from "@/hooks/useHydration";
 import { useAuth } from "@/contexts/AuthContext";
 import { TestLanguageSettings } from "@/components/TestLanguageChoice";
-import { useSuggestedState } from "@/components/dashboard/DmvStatePicker";
+import { CHANGE_TRIGGER, useSuggestedState } from "@/components/dashboard/DmvStatePicker";
 import { ExamConfig, examBaseLanguage, examFamilyId, examPracticeLanguages, getExamById, getExamVariant, getExamVariants } from "@/lib/exams";
 import { useTestLanguage } from "@/hooks/useTestLanguage";
 import { mayForwardToVariant, stateDashboardHref } from "@/lib/stateForward";
@@ -155,7 +155,7 @@ export function ExamStatePrompt({ exam, lang }: { exam: ExamConfig; lang: TestLa
           value={undefined}
           onChange={(next) => choose(next)}
           placeholder={lang === "es" ? "elige un estado" : "choose a state"}
-          className="w-auto inline-flex text-lg font-semibold text-brand-dark border-none shadow-none focus:ring-0 focus:ring-offset-0 px-1 underline decoration-brand-border decoration-2 underline-offset-4 hover:decoration-brand h-auto"
+          className="w-auto inline-flex text-lg font-semibold text-brand-dark border-none bg-transparent shadow-none focus:ring-0 focus:ring-offset-0 px-1 underline decoration-brand-border decoration-2 underline-offset-4 hover:decoration-brand h-auto"
         />
       </div>
       <p className="text-xs text-gray-500 dark:text-gray-400 mt-1">
@@ -177,7 +177,7 @@ function useMayForward(exam: ExamConfig) {
   return (variant: ExamConfig) => mayForwardToVariant(family, variant, lang, { completedTests, currentTests, trainingSets });
 }
 
-/** One line in the dashboard hero: the chosen state, its coverage and a Change control. */
+/** One line in the dashboard hero: the chosen state and a Change control, plus a note on the national version. */
 export function ExamStateLine({ exam, lang, offered, onLanguageChange }: {
   exam: ExamConfig;
   lang: TestLanguage;
@@ -194,23 +194,16 @@ export function ExamStateLine({ exam, lang, offered, onLanguageChange }: {
   const ownVersion = exam.jurisdiction ? undefined : getExamVariant(familyId, code);
 
   const displayName = ownVersion ? (lang === "es" ? "Versión nacional" : "National version") : name;
-  const coverage = lang === "es"
-          ? exam.jurisdiction
-            ? ` · ${exam.testCount * exam.questionsPerTest} preguntas del temario estatal`
-            : ownVersion
-              ? <>{" · "}<Link href={stateDashboardHref(ownVersion, lang)} className="text-brand-dark font-medium underline underline-offset-2">Cambiar a {name}</Link></>
-              : " · temario nacional"
-          : exam.jurisdiction
-          ? exam.theoryProvider
-            ? ` · ${exam.questionsPerTest} questions on the ${exam.theoryProvider} theory outline`
-            : exam.statePracticeCount
-              ? ` · ${exam.questionsPerTest} questions including ${name} law`
-              : ` · every question written from ${name} law`
-          : ownVersion
-            ? <>{" · "}<Link href={stateDashboardHref(ownVersion, lang)} className="text-brand-dark font-medium underline underline-offset-2">Switch to {name}</Link></>
-            : code === OTHER_STATE && OTHER_NOTE[familyId]
-              ? ` · ${OTHER_NOTE[familyId]}`
-              : " · national topics only, state law not covered yet";
+  // A state's own version shows only its name. The national version says so, or links to the state's own.
+  const coverage = exam.jurisdiction
+    ? null
+    : ownVersion
+      ? <>{" · "}<Link href={stateDashboardHref(ownVersion, lang)} className="text-brand-dark font-medium underline underline-offset-2">{lang === "es" ? `Cambiar a ${name}` : `Switch to ${name}`}</Link></>
+      : lang === "es"
+        ? " · temario nacional"
+        : code === OTHER_STATE && OTHER_NOTE[familyId]
+          ? ` · ${OTHER_NOTE[familyId]}`
+          : " · national topics only, state law not covered yet";
 
   if (offered.length > 1) {
     return (
@@ -223,10 +216,12 @@ export function ExamStateLine({ exam, lang, offered, onLanguageChange }: {
           placeholder={lang === "es" ? "Elige un estado" : "Choose a state"}
           className="h-9 w-full text-sm"
         />
-        <p className="text-xs text-gray-500 dark:text-gray-400">
-          {displayName}
-          {coverage}
-        </p>
+        {coverage && (
+          <p className="text-xs text-gray-500 dark:text-gray-400">
+            {displayName}
+            {coverage}
+          </p>
+        )}
       </TestLanguageSettings>
     );
   }
@@ -244,7 +239,7 @@ export function ExamStateLine({ exam, lang, offered, onLanguageChange }: {
         onChange={(next) => choose(next)}
         placeholder={lang === "es" ? "Cambiar" : "Change"}
         label={lang === "es" ? "Cambiar" : "Change"}
-        className="w-auto h-auto px-0 py-1 -my-1 border-none shadow-none focus:ring-0 focus:ring-offset-0 text-brand-dark font-medium text-xs gap-1 flex-shrink-0"
+        className={CHANGE_TRIGGER}
       />
     </div>
   );

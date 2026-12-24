@@ -752,24 +752,24 @@
    "explanation": "El autoservicio bajo demanda significa que los clientes pueden aprovisionar recursos por sí mismos sin interacción humana con el proveedor (NIST SP 800-145)."
   },
   "ISC2CC-T1-076": {
-   "stem": "Una empresa todavía administra un sistema operativo que su proveedor dejó de apoyar el año pasado. ¿Cuál es el principal riesgo de seguridad?",
+   "stem": "Una empresa sigue ejecutando un sistema operativo al que su proveedor dejó de dar soporte el año pasado. ¿Cuál es el principal riesgo de seguridad?",
    "options": [
-    "Los nuevos defectos nunca serán reparados",
-    "Su licencia se hace ilegal para usar",
+    "Las nuevas vulnerabilidades nunca recibirán parches",
+    "Su licencia se vuelve ilegal",
     "Dejará de funcionar de inmediato",
-    "Sus datos se vuelven insensibles"
+    "Sus datos dejan de estar cifrados"
    ],
-   "explanation": "El software de fin de vida ya no recibe actualizaciones de seguridad, así que cada defecto recién encontrado permanece abierto. Debe ser actualizado, reemplazado o aislado."
+   "explanation": "El software al final de su vida útil ya no recibe actualizaciones de seguridad, por lo que cada nueva vulnerabilidad detectada queda sin corregir. Debe actualizarse, sustituirse o aislarse."
   },
   "ISC2CC-T1-077": {
-   "stem": "Un administrador lee correo electrónico y navega por la web mientras se firma con los derechos de administración de dominio. ¿Cuál es el riesgo principal?",
+   "stem": "Una administradora lee correo y navega por Internet mientras tiene iniciada sesión con permisos de administradora de dominio. ¿Cuál es el riesgo principal?",
    "options": [
-    "Su buzón de correo se llenará más rápido",
-    "Un mal enlace podría funcionar con los derechos de administración",
-    "Su correo electrónico será almacenado sin cifrar",
-    "El navegador saltará sus actualizaciones"
+    "Su buzón se llenará más rápidamente",
+    "Un enlace malicioso podría ejecutar código con permisos de administrador",
+    "Su correo se almacenará sin cifrar",
+    "El navegador omitirá sus actualizaciones"
    ],
-   "explanation": "Los enlaces de correo electrónico y web son donde se encuentran phishing y malware. Done como administrador, un mal clic se ejecuta con derechos de administración, por lo que los administradores utilizan una cuenta diaria para el correo electrónico y la navegación y la cuenta de administrador sólo cuando sea necesario."
+   "explanation": "Los enlaces de correo y web son vías habituales de phishing y malware. Un clic peligroso bajo una cuenta de administrador puede ejecutar código con esos permisos; por eso los administradores usan una cuenta cotidiana para correo y navegación y la cuenta de administrador solo cuando se necesita."
   },
   "ISC2CC-T1-078": {
    "stem": "Una empresa publica una clave en su sitio web para que los clientes puedan enviarle archivos que sólo la empresa puede abrir. ¿Qué clave publica?",
@@ -820,20 +820,20 @@
     "Reutilizar una contraseña fuerte en cada sitio",
     "Escribir contraseñas en una nota bajo el teclado"
    ],
-   "explanation": "Un gestor de contraseña hace que las contraseñas únicas sean prácticas largas, por lo que una brecha en un sitio no desbloquea a otros. Reutilizar incluso una contraseña fuerte difunde el daño."
+   "explanation": "Un gestor de contraseñas permite utilizar contraseñas largas y únicas, de modo que una filtración en un sitio no permita acceder a los demás. Reutilizar incluso una contraseña sólida propaga el daño."
   },
   "ISC2CC-T1-083": {
    "stem": "¿Qué práctica es mejor para una cuenta de servicio que una aplicación utiliza para llegar a una base de datos?",
    "options": [
-    "Deje que el personal se inscriba con él para probar aplicaciones",
-    "Utilice la misma contraseña que otras aplicaciones",
-    "Darlo sólo los derechos de base que necesita",
-    "Hazlo miembro del grupo de administración"
+    "Permitir al personal iniciar sesión con ella para probar aplicaciones",
+    "Usar la misma contraseña que otras aplicaciones",
+    "Concederle solo los permisos de base de datos que necesita",
+    "Hacerla miembro del grupo de administradores"
    ],
-   "explanation": "Las cuentas de servicio deben seguir menos privilegios como las personas, y no deben ser utilizados para los registros interactivos. contraseñas compartidas y derechos de administración amplían cualquier violación."
+   "explanation": "Las cuentas de servicio deben cumplir el mínimo privilegio igual que las personas y no deben usarse para inicios de sesión interactivos. Las contraseñas compartidas y los permisos de administrador amplían el alcance de cualquier incidente."
   },
   "ISC2CC-T1-084": {
-   "stem": "Una nube es construida y compartida sólo por un grupo de sindicatos de crédito que enfrentan los mismos reguladores. ¿Qué modelo de implementación es este?",
+   "stem": "Una nube se construye y comparte únicamente entre cooperativas de crédito sujetas a los mismos reguladores. ¿Qué modelo de implementación es este?",
    "options": [
     "Nube híbrida",
     "Nube privada",
@@ -845,12 +845,12 @@
   "ISC2CC-T1-085": {
    "stem": "¿Cuál es el propósito principal de un proceso de gestión del cambio?",
    "options": [
-    "Activos de hardware de seguimiento por etiqueta",
-    "Acelerar cada cambio en la producción",
-    "Reemplazar las pruebas antes de una liberación",
-    "Cambios de Vet antes de que se hagan"
+    "Registrar activos de hardware mediante etiquetas",
+    "Acelerar todos los cambios en producción",
+    "Sustituir las pruebas antes de un lanzamiento",
+    "Evaluar los cambios antes de realizarlos"
    ],
-   "explanation": "La gestión del cambio asegura que se soliciten cambios, se evalúen para el riesgo, se apruebe, se pruebe, documente y se puedan revertir, lo que evita los desvíos no planificados y las deficiencias de seguridad."
+   "explanation": "La gestión del cambio garantiza que los cambios se soliciten, se evalúen en función del riesgo, se aprueben, se prueben, se documenten y puedan revertirse para evitar interrupciones imprevistas y brechas de seguridad."
   },
   "ISC2CC-T1-086": {
    "stem": "¿Cómo difiere un indicador clave de riesgo (KRI) de un indicador clave de rendimiento (KPI)?",
@@ -860,7 +860,7 @@
     "Un KRI cuenta incidentes ya cerrados",
     "Un KRI reemplaza el registro de riesgo"
    ],
-   "explanation": "Los KRI son señales de alerta temprana que la exposición está creciendo, como un creciente número de servidores no parpachados. Los KPI miden lo bien que un proceso está funcionando contra sus objetivos."
+   "explanation": "Los KRI son señales de alerta temprana de aumento de la exposición, como un número creciente de servidores sin parches. Los KPI miden el rendimiento de un proceso respecto a sus objetivos."
   },
   "ISC2CC-T1-087": {
    "stem": "Las cámaras de seguridad registran un allanamiento por la noche, y el vídeo se revisa la mañana siguiente. ¿Cuál es la función principal de las cámaras en este caso?",
@@ -873,14 +873,14 @@
    "explanation": "Un control que identifica o graba un evento después de que comience es detective. Las cámaras visibles también pueden disuadir, pero grabar el allanamiento para posterior revisión es detección."
   },
   "ISC2CC-T1-088": {
-   "stem": "Siguiendo la política de parche, un gerente tiene su equipo instalando los parches de seguridad de cada mes en cada servidor. ¿Qué concepto hace este show?",
+   "stem": "Siguiendo la política de parches, una gerente hace que su equipo instale los parches de seguridad de cada mes en todos los servidores. ¿Qué concepto demuestra?",
    "options": [
     "Debida diligencia",
     "Debido cuidado",
-    "Riesgo de apetito",
+    "Apetito de riesgo",
     "Separación de funciones"
    ],
-   "explanation": "El cuidado adecuado es hacer lo que una persona razonable haría para proteger activos, como llevar a cabo el parche. La diligencia debida es la investigación y la comprobación que le dice qué cuidado es necesario."
+   "explanation": "El debido cuidado consiste en hacer lo que haría una persona razonable para proteger los activos, como aplicar parches. La debida diligencia es la investigación y comprobación que indican qué cuidado se necesita."
   },
   "ISC2CC-T1-089": {
    "stem": "Un ingeniero obtiene derechos de administración en un servidor durante dos horas después de la aprobación, y los derechos entonces expiran. ¿Qué es este enfoque?",
@@ -900,46 +900,46 @@
     "Una red abierta",
     "WEP"
    ],
-   "explanation": "WPA3 es el estándar de seguridad Wi-Fi actual. WEP y TKIP están rotos, y una red abierta envía tráfico en el claro."
+   "explanation": "WPA3 es el estándar de seguridad Wi-Fi actual. WEP y TKIP están vulnerados, y una red abierta transmite el tráfico sin cifrar."
   },
   "ISC2CC-T1-091": {
-   "stem": "¿Quién es un panel de seguridad de alto nivel que muestra algunas líneas de tendencia y clasificaciones rojas, ámbares y verdes principalmente para?",
+   "stem": "¿A quién se dirige principalmente un panel de seguridad de alto nivel con algunas líneas de tendencia e indicadores rojos, ámbar y verdes?",
    "options": [
-    "Ingenieros de red",
+    "Ingenieros de redes",
     "Analistas de malware",
-    "Ayudar a los agentes de escritorio",
-    "Altos dirigentes"
+    "Agentes de la mesa de ayuda",
+    "Alta dirección"
    ],
-   "explanation": "Los paneles ejecutivos resumen la postura de riesgo a un vistazo para que los líderes puedan decidir y financiar. Los equipos técnicos necesitan los datos detallados debajo."
+   "explanation": "Los paneles ejecutivos resumen la postura de riesgo de un vistazo para que los responsables puedan tomar decisiones y asignar presupuesto. Los equipos técnicos necesitan los datos detallados subyacentes."
   },
   "ISC2CC-T1-092": {
-   "stem": "¿Qué declaraciones de la OMPI sobre el control de acceso basado en roles son verdaderas? (Elija dos.)",
+   "stem": "¿Qué dos afirmaciones sobre el control de acceso basado en roles son verdaderas? (Elige dos opciones).",
    "options": [
-    "Los usuarios obtienen acceso al ser dado un papel",
-    "Las misiones se asignan a funciones",
-    "El acceso depende sólo del tiempo del día",
+    "Los usuarios obtienen acceso al asignárseles un rol",
+    "Los permisos se asignan a roles",
+    "El acceso depende únicamente de la hora del día",
     "Cada objeto lleva una etiqueta de clasificación",
-    "Los propietarios establecen permisos en sus propios archivos"
+    "Los propietarios establecen los permisos de sus propios archivos"
    ],
-   "explanation": "En RBAC, los permisos pertenecen a roles y los usuarios los heredan por la membresía de funciones. Los permisos de propiedad describen DAC y las etiquetas de clasificación describen MAC."
+   "explanation": "En RBAC, los permisos pertenecen a roles y los usuarios los heredan al pertenecer a estos. Los permisos establecidos por propietarios describen DAC, y las etiquetas de clasificación describen MAC."
   },
   "ISC2CC-T1-093": {
    "stem": "¿Qué declaración sobre una función de hash es verdad?",
    "options": [
-    "Necesita una clave para producir su producción",
-    "Su longitud de salida crece con la entrada",
-    "Es igual que encriptación simétrica",
-    "No se puede revertir para obtener la entrada"
+    "Necesita una clave para producir su salida",
+    "La longitud de salida aumenta con la entrada",
+    "Es lo mismo que el cifrado simétrico",
+    "No se puede invertir para obtener la entrada"
    ],
-   "explanation": "Un hash criptográfico es un digesto de una sola vía, de longitud fija. Un pequeño cambio a la entrada da un hash muy diferente, por lo que los hashes verifican la integridad."
+   "explanation": "Un hash criptográfico es un resumen unidireccional de longitud fija. Un cambio muy pequeño en la entrada genera un hash muy diferente, por lo que los hashes verifican la integridad."
   },
   "ISC2CC-T1-094": {
-   "stem": "En una aplicación de Software como Servicio, ¿quién es el responsable principal de cada artículo?",
+   "stem": "En una aplicación de software como servicio, ¿quién es el responsable principal de cada elemento?",
    "rows": [
-    "Que usuarios obtienen acceso a la aplicación",
-    "Pasear los servidores de la aplicación",
-    "Los usuarios de datos se pusieron en la aplicación",
-    "La seguridad física del centro de datos"
+    "Qué usuarios acceden a la aplicación",
+    "Aplicar parches a los servidores de la aplicación",
+    "Los datos que los usuarios introducen en la aplicación",
+    "Seguridad física del centro de datos"
    ],
    "columns": [
     "Cliente",
@@ -950,32 +950,32 @@
   "ISC2CC-T1-095": {
    "stem": "¿Qué equipo simula a los verdaderos atacantes para probar las defensas de una organización?",
    "options": [
-    "El tablero de cambio",
-    "El equipo púrpura",
-    "El equipo rojo",
-    "El equipo azul"
+    "Comité de cambios",
+    "Equipo púrpura",
+    "Equipo rojo",
+    "Equipo azul"
    ],
-   "explanation": "El equipo rojo juega al atacante. El equipo azul defiende, y un ejercicio de equipo púrpura ha trabajado juntos para mejorar la detección."
+   "explanation": "El equipo rojo desempeña el papel del atacante. El equipo azul defiende, y en un ejercicio de equipo púrpura ambos trabajan juntos para mejorar la detección."
   },
   "ISC2CC-T1-096": {
    "stem": "¿Qué técnica permite a un usuario comprobar que un archivo descargado no fue alterado en el camino?",
    "options": [
-    "Coincidiendo con su hah publicado",
-    "Descarga el archivo por segunda vez",
-    "Abrir el archivo en modo sólo lectura",
-    "Revisando la fecha de creación del archivo"
+    "Comparar su hash con el publicado",
+    "Descargar el archivo una segunda vez",
+    "Abrir el archivo en modo de solo lectura",
+    "Comprobar la fecha de creación del archivo"
    ],
-   "explanation": "Si el hash del archivo descargado coincide con el hash publicado, el archivo no se ha cambiado, lo que confirma la integridad. Descarga dos veces no demuestra nada si la fuente fue manipulada."
+   "explanation": "Si el hash del archivo descargado coincide con el hash publicado por el proveedor, el archivo no se ha modificado, lo que confirma su integridad. Descargarlo dos veces no demuestra nada si la fuente fue manipulada."
   },
   "ISC2CC-T1-097": {
    "stem": "¿Qué canon viene primero en el Código de Ética ISC2?",
    "options": [
-    "Avance y protección de la profesión",
-    "Proteger la sociedad y la infraestructura",
-    "Actúa honorablemente, honestamente, justamente y legalmente",
-    "Servir a los directores diligentemente"
+    "Promover y proteger la profesión",
+    "Proteger a la sociedad y la infraestructura",
+    "Actuar de forma honorable, honesta, justa y legal",
+    "Servir diligentemente a quienes se deben obligaciones profesionales"
    ],
-   "explanation": "Los cánones funcionan para proteger a la sociedad, al bien común y a la infraestructura; actuar de manera honorable, honesta, justa, responsable y legal; servir a los principales diligente y competentemente; avanzar y proteger la profesión."
+   "explanation": "Los cánones van en este orden: proteger a la sociedad, al bien común y a la infraestructura; actuar de forma honorable, honesta, justa, responsable y legal; servir diligente y competentemente a quienes se deben obligaciones profesionales; promover y proteger la profesión."
   },
   "ISC2CC-T1-098": {
    "stem": "¿Por qué los sistemas de control industrial son a menudo difíciles de parchear rápidamente?",
@@ -985,27 +985,27 @@
     "Nunca se conectan a ninguna red",
     "El tiempo de inactividad puede detener los procesos físicos"
    ],
-   "explanation": "El ICS ejecuta procesos físicos como el poder y el agua, por lo que llevarlos a parche puede ser costoso o inseguro. A menudo están protegidos con segmentación y monitoreo en su lugar."
+   "explanation": "Los sistemas ICS controlan procesos físicos, como los de energía y agua, por lo que detenerlos para aplicar parches puede ser costoso o inseguro. A menudo se protegen mediante segmentación y monitorización."
   },
   "ISC2CC-T1-099": {
-   "stem": "¿Cuál es la métrica más útil de si el entrenamiento de phishing está funcionando?",
+   "stem": "¿Qué métrica es más útil para saber si la capacitación contra el phishing funciona?",
    "options": [
-    "La duración del vídeo de entrenamiento",
-    "Los correos electrónicos enviados cada día",
-    "Parte de los phishes de los exámenes de presentación de informes del personal",
-    "El número de diapositivas en la cubierta de entrenamiento"
+    "Duración del video de capacitación",
+    "Total de correos enviados cada día",
+    "Proporción del personal que denuncia intentos de phishing simulados",
+    "Número de diapositivas del material de capacitación"
    ],
-   "explanation": "El cambio de comportamiento muestra las obras de entrenamiento: más personas que informan de phishing simulado, y menos clic. Conteos de diapositivas y esfuerzo de medición de la longitud de vídeo, no resultados."
+   "explanation": "El cambio de comportamiento demuestra que la capacitación funciona: más personas denuncian phishing simulado y menos hacen clic. El número de diapositivas y la duración del video miden esfuerzo, no resultados."
   },
   "ISC2CC-T1-100": {
-   "stem": "Un gerente tiene la máxima autorización secreta pero se le niega un archivo secreto superior fuera de su proyecto. ¿Qué principio se aplica?",
+   "stem": "Una gerente tiene autorización de seguridad de nivel alto secreto, pero se le niega un archivo alto secreto ajeno a su proyecto. ¿Qué principio se aplica?",
    "options": [
-    "Necesita saber",
+    "Necesidad de saber",
     "Debida diligencia",
-    "Rotación de empleo",
+    "Rotación de puestos",
     "Separación de funciones"
    ],
-   "explanation": "La claridad por sí sola no es suficiente: el acceso también requiere una necesidad de conocer la información específica para sus deberes."
+   "explanation": "La autorización de seguridad por sí sola no basta: el acceso también requiere que la persona necesite conocer esa información específica para sus funciones."
   },
   "ISC2CC-T2-001": {
    "stem": "¿Qué paso demuestra que un usuario es quien ella afirma ser?",
@@ -1028,14 +1028,14 @@
    "explanation": "La gobernanza es cómo el liderazgo dirige y supervisa la seguridad mediante estrategias, políticas y roles. El cumplimiento verifica que se cumplen las normas."
   },
   "ISC2CC-T2-003": {
-   "stem": "Un empleado lee el salario de un colega en una hoja de cálculo compartida que nunca fue destinada a ver. ¿Cuál objetivo de seguridad fue roto?",
+   "stem": "Una empleada lee el salario de un compañero en una hoja de cálculo compartida que nunca debió poder ver. ¿Qué objetivo de seguridad se vulneró?",
    "options": [
     "Confidencialidad",
     "Integridad",
     "Disponibilidad",
     "No repudiación"
    ],
-   "explanation": "La revelación a alguien sin autorización es una pérdida de confidencialidad. Nada fue cambiado o no estaba disponible."
+   "explanation": "Revelar información a una persona no autorizada supone una pérdida de confidencialidad. Nada se modificó ni dejó de estar disponible."
   },
   "ISC2CC-T2-004": {
    "stem": "¿Un ex empleado descontento que todavía sabe una contraseña compartida es mejor descrito como qué?",
@@ -1048,14 +1048,14 @@
    "explanation": "Una amenaza es cualquiera o cualquier cosa que pueda causar daño. La contraseña compartida que nunca se cambió es la vulnerabilidad que la amenaza podría explotar."
   },
   "ISC2CC-T2-005": {
-   "stem": "Interruptores de marcos de avance utilizando direcciones MAC. ¿En qué capa OSI esto sucede?",
+   "stem": "Los switches reenvían tramas mediante direcciones MAC. ¿En qué capa OSI ocurre esto?",
    "options": [
     "Red",
     "Enlace de datos",
     "Físico",
     "Presentación"
    ],
-   "explanation": "Las direcciones y marcos de MAC pertenecen a la capa de enlace de datos (capa 2). La capa de red (capa 3) utiliza direcciones IP."
+   "explanation": "Las direcciones MAC y las tramas pertenecen a la capa de enlace de datos (capa 2). La capa de red (capa 3) utiliza direcciones IP."
   },
   "ISC2CC-T2-006": {
    "stem": "¿Qué arreglo mejor protege una base de datos interna de Internet?",

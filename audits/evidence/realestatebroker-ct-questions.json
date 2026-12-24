@@ -911,9 +911,9 @@
         }
       ],
       "review": {
-        "revision": "e83a9d693a354ae2a8d89a237254bc52e0c18f42d9eb080fe34444d6cf8f75cb",
-        "reviewer": "reader-broker-republished",
-        "reason": "The page adds the index and margin to get the new rate and keeps the margin fixed after closing. At reset the index is 4%, so 4 + 2.25 = 6.25%. The stem removes caps. 5.75% wrongly uses the 3.5% closing index, 4.5% leaves out the margin and only adds the index change to the reset index, and 6.75% adds that half point on top of the correct rate.",
+        "revision": "16219126ef859ab1546f7b7012ee25724b0828b9d457e439906b9854e1977f7d",
+        "reviewer": "reader-realestatebroker-ct",
+        "reason": "The CFPB page adds index and margin after the initial period, says the index moves and the margin stays fixed. I recomputed 4 + 2.25 = 6.25. A uses the closing index, C omits the margin and D counts the index rise twice.",
         "math": "checked",
         "official": true,
         "question": true,
@@ -921,9 +921,9 @@
         "alternatives": true,
         "explanation": true
       },
-      "verified_on": "2026-12-24",
+      "verified_on": "2026-12-22",
       "documents": {
-        "https://www.consumerfinance.gov/ask-cfpb/for-an-adjustable-rate-mortgage-arm-what-are-the-index-and-margin-and-how-do-they-work-en-1949/": "5515c56578718c27fe184e0e7655777608d6c8c52e25285cd2a893c92f627ec0"
+        "https://www.consumerfinance.gov/ask-cfpb/for-an-adjustable-rate-mortgage-arm-what-are-the-index-and-margin-and-how-do-they-work-en-1949/": "220efff82fe451dfcaad7a9427e75e3e2954f6294c8bdbc3089d2f7486e32bc9"
       }
     },
     "REBRCT-AGENCY-041": {
@@ -2614,9 +2614,9 @@
         }
       ],
       "review": {
-        "revision": "b4b289f6ec68f0eb7883bd7df9e9a2bbab04c8f33ad8803ca6e81bc87dd34712",
-        "reviewer": "reader-broker-republished",
-        "reason": "CFPB bases a point on the loan amount. With 15% down on $400,000 the loan is $340,000, and 1.5% of it is $5,100. $6,000 takes 1.5% of the price, $900 takes 1.5% of the $60,000 down payment and $3,400 counts one point only. The explanation's loan-not-price statement follows from the same passage.",
+        "revision": "7c005f1b325764a7dc997ad0b4a4182db4d9a81d3ee18d55fcd694aac30ca23f",
+        "reviewer": "reader-realestatebroker-ct",
+        "reason": "The CFPB page sets one point at one percent of the loan amount. I recomputed 400,000 x 0.85 = 340,000 and 1.5% of it = 5,100. A uses the price, B the down payment and D a single point.",
         "math": "checked",
         "official": true,
         "question": true,
@@ -2624,9 +2624,9 @@
         "alternatives": true,
         "explanation": true
       },
-      "verified_on": "2026-12-24",
+      "verified_on": "2026-12-22",
       "documents": {
-        "https://www.consumerfinance.gov/ask-cfpb/how-should-i-use-lender-credits-and-points-also-called-discount-points-en-136/": "64db032b37b3ef3f885afabca9072a450fc779e0392aa3953ac628cb68805123"
+        "https://www.consumerfinance.gov/ask-cfpb/how-should-i-use-lender-credits-and-points-also-called-discount-points-en-136/": "abee00cf4e1ba9bfeb000bec24fdd73da424e1efb5d17ca67949e1f0dfbd9d65"
       }
     },
     "REBRCT-MATH-015": {

@@ -1401,61 +1401,61 @@
    "explanation": "El cierre se decide según el plan: el responsable de incidentes confirma la contención, la recuperación y el traspaso de acciones de seguimiento. Cerrar prematuramente por decisión de quien está a cargo en ese instante implica riesgo de dejar asuntos pendientes."
   },
   "CISM-T2-066": {
-   "stem": "¿Cómo debe el gerente de seguridad manejar una unidad de negocio que ignora los resultados repetidos?",
+   "stem": "¿Cómo debe actuar el responsable de seguridad ante una unidad de negocio que ignora hallazgos repetidos?",
    "options": [
-    "Arregla sus sistemas sin preguntar",
-    "Deja de informarles de los resultados",
-    "Escalada mediante la gobernanza",
+    "Corregir sus sistemas sin consultar",
+    "Dejar de informarle de los hallazgos",
+    "Escalar mediante los mecanismos de gobernanza",
     "Publicar sus nombres en toda la empresa"
    ],
-   "explanation": "El incumplimiento persistente es una cuestión de gobernanza para los líderes que poseen el riesgo. El aumento mantiene la rendición de cuentas con el negocio."
+   "explanation": "El incumplimiento persistente es una cuestión de gobernanza para los líderes propietarios del riesgo. Escalar mantiene la responsabilidad en el negocio."
   },
   "CISM-T2-067": {
-   "stem": "Un desarrollador mantiene los derechos de administrador de producción después de pasar a un papel de prueba. ¿Qué principio está roto?",
+   "stem": "Un desarrollador conserva sus permisos de administrador de producción tras pasar a una función de pruebas. ¿Qué principio se incumple?",
    "options": [
-    "Mínimo privilegio",
+    "Privilegio mínimo",
     "Confianza implícita",
-    "Rotación de empleo",
+    "Rotación de puestos",
     "Defensa en profundidad"
    ],
-   "explanation": "El acceso debe corresponder al papel actual. Los derechos que quedan de un papel antiguo exceden lo que el trabajo necesita y aumentan el daño que un error o compromiso podría causar."
+   "explanation": "El acceso debe coincidir con la función actual. Los permisos de una función anterior superan lo que el trabajo necesita y amplían los daños que podría causar un error o compromiso."
   },
   "CISM-T2-068": {
-   "stem": "¿Qué medida mejor rastrea si la cultura de seguridad está mejorando?",
+   "stem": "¿Qué medida permite seguir mejor si mejora la cultura de seguridad?",
    "options": [
-    "Casi faltas informaron cada trimestre",
-    "El gasto en seguridad aumentó considerablemente este año",
-    "Más funcionarios aprobaron el examen anual",
-    "Muchos sitios web están bloqueados"
+    "Incidentes que casi ocurren comunicados cada trimestre",
+    "El gasto en seguridad aumentó mucho este año",
+    "Más empleados aprobaron el cuestionario anual",
+    "Ahora hay muchos sitios web bloqueados"
    ],
-   "explanation": "El aumento de los informes de faltas cercanas y actividad sospechosa muestran a la gente que observan riesgo y confían en el proceso. El gasto y bloqueo dicen poco sobre el comportamiento."
+   "explanation": "El aumento de informes de incidentes que casi ocurrieron y de actividad sospechosa indica que las personas detectan riesgos y confían en el proceso. El gasto y el bloqueo dicen poco sobre su comportamiento."
   },
   "CISM-T2-069": {
-   "stem": "Una hoja de ruta de seguridad tiene más proyectos que el personal. ¿Cuál es la mejor base para secuenciarlos?",
+   "stem": "Una hoja de ruta de seguridad contiene más proyectos de los que el personal puede abordar. ¿Cuál es la mejor base para secuenciarlos?",
    "options": [
-    "Orden en que se han recibido solicitudes",
-    "Reducción del riesgo y dependencia",
+    "Orden de llegada de solicitudes",
+    "Reducción del riesgo y dependencias",
     "Tamaño de cada proyecto",
     "Preferencia del equipo de TI"
    ],
-   "explanation": "Los proyectos deben ir primero donde se cortan más riesgo, respetando las dependencias como el trabajo de identidad que otros construyen. Orden de llegada y tamaño ignoran el riesgo."
+   "explanation": "Deben priorizarse los proyectos que más reducen el riesgo, respetando dependencias como el trabajo de identidad del que dependen otros. El orden de llegada y el tamaño no tienen en cuenta el riesgo."
   },
   "CISM-T2-070": {
-   "stem": "¿Qué debe hacer un panel de riesgo para los ejecutivos enfatizar?",
+   "stem": "¿Qué debe destacar un panel de riesgos para ejecutivos?",
    "options": [
     "Cada vulnerabilidad abierta por host",
     "Volumen de alerta diaria",
     "Principales riesgos y tendencias",
     "Número de licencias de herramientas en uso"
    ],
-   "explanation": "Los ejecutivos necesitan los pocos riesgos que más importan y si están mejorando o empeorando. Listas detalladas abruman la decisión."
+   "explanation": "Los ejecutivos necesitan conocer los pocos riesgos más importantes y saber si mejoran o empeoran. Las listas detalladas dificultan tomar decisiones."
   },
   "CISM-T2-071": {
    "stem": "¿Cuál es el objetivo principal de construir escenarios de riesgo?",
    "options": [
-    "Listar todas las amenazas posibles",
-    "Describe plausible los eventos de pérdida",
-    "Sustitúyase el inventario de activos",
+    "Enumerar todas las amenazas posibles",
+    "Describir eventos de pérdida plausibles",
+    "Sustituir el inventario de activos",
     "Establecer el calendario de auditoría interna"
    ],
    "explanation": "Un escenario de riesgo describe cómo una amenaza podría explotar una debilidad y qué pérdida seguiría, lo que hace que el riesgo sea concreto para los propietarios y los responsables de la adopción de decisiones."
@@ -1463,22 +1463,22 @@
   "CISM-T2-072": {
    "stem": "¿Qué documento da a los equipos de respuesta los pasos específicos para un tipo de incidente, como ransomware?",
    "options": [
-    "Libro de juegos de incidentes",
-    "Inventario de bienes",
+    "Guía operativa de incidentes (playbook)",
+    "Inventario de activos",
     "Registro de riesgos",
-    "Caso de negocios"
+    "Justificación de negocio"
    ],
-   "explanation": "Los libros de texto se encuentran bajo el plan de respuesta al incidente y establecen las acciones detalladas para un escenario común. El registro de riesgos y la planificación de los inventarios de activos, pero no dan pasos de respuesta."
+   "explanation": "Los playbooks forman parte del plan de respuesta a incidentes y establecen las acciones detalladas para un escenario habitual. El registro de riesgos y el inventario de activos alimentan la planificación, pero no proporcionan pasos de respuesta."
   },
   "CISM-T2-073": {
-   "stem": "Un atacante sigue activo en un segmento, y el equipo quiere verlos para aprender más. ¿Qué debe ser pesado PRIMERO?",
+   "stem": "Un atacante sigue activo en un segmento y el equipo quiere observarlo para saber más. ¿Qué debe sopesarse primero?",
    "options": [
     "Preferencias del vendedor",
     "Riesgo de nuevos daños",
     "Costo de los instrumentos de vigilancia",
     "Duración del informe final"
    ],
-   "explanation": "Ver a un atacante puede producir inteligencia, pero sólo si el riesgo de pérdida adicional es aceptable, esa decisión pertenece al gerente del incidente bajo el plan."
+   "explanation": "Observar al atacante puede aportar inteligencia, pero solo si el riesgo de pérdidas adicionales es aceptable. Esa decisión corresponde al responsable de incidentes según el plan."
   },
   "CISM-T2-074": {
    "stem": "¿Por qué alinear los controles de seguridad con los procesos de gestión de servicios de TI?",
@@ -1488,47 +1488,47 @@
     "Ya no necesitan control de cambio",
     "Funcionan como parte del trabajo diario"
    ],
-   "explanation": "Los controles de inserción en los procesos de incidencia, cambio y acceso los hacen rutinarios, por lo que se realizan de forma sistemática."
+   "explanation": "Integrar los controles en procesos de incidentes, cambios y accesos los convierte en rutinarios, de modo que se aplican coherentemente."
   },
   "CISM-T2-075": {
-   "stem": "¿Qué control BEST detiene al personal enviando archivos clasificados a direcciones externas?",
+   "stem": "¿Qué control impide mejor que el personal envíe archivos clasificados por correo electrónico a direcciones externas?",
    "options": [
-    "Normas de prevención de la pérdida de datos",
+    "Reglas de prevención de pérdida de datos",
     "Antivirus en servidores",
-    "contraseñas más largas para todo el personal",
+    "Contraseñas más largas para todo el personal",
     "Firma anual de la política"
    ],
-   "explanation": "DLP inspecciona el contenido saliente contra la clasificación y puede bloquear o cuarentena. Los antivirus y contraseñas no se dirigen a este camino."
+   "explanation": "DLP inspecciona el contenido saliente según su clasificación y puede bloquearlo o ponerlo en cuarentena. Los antivirus y contraseñas no abordan esta vía."
   },
   "CISM-D-001": {
-   "stem": "¿Cuál es el beneficio MAIN del gerente de seguridad que informa fuera del departamento de TI?",
+   "stem": "¿Cuál es el principal beneficio de que el responsable de seguridad dependa de un área externa a TI?",
    "options": [
-    "Gastos de personal inferiores",
+    "Menores costos de personal",
     "Independencia y visibilidad",
-    "Se construye un servidor más rápido para proyectos",
+    "Creación más rápida de servidores para proyectos",
     "Menos solicitudes de auditoría"
    ],
-   "explanation": "Una línea de reportaje fuera de IT permite que el gerente de seguridad aumente riesgos en los propios sistemas de TI sin un conflicto y da a la seguridad una voz con el liderazgo superior."
+   "explanation": "Una línea jerárquica fuera de TI permite al responsable de seguridad plantear riesgos de los propios sistemas de TI sin conflicto de intereses y da voz a seguridad ante la alta dirección."
   },
   "CISM-D-002": {
-   "stem": "¿Qué plazo de tiempo cubre una estrategia de seguridad de la información?",
+   "stem": "¿Qué horizonte temporal suele cubrir una estrategia de seguridad de la información?",
    "options": [
-    "Un cuarto",
+    "Un trimestre",
     "El próximo ciclo de auditoría",
-    "Tres a cinco años",
+    "De tres a cinco años",
     "Hasta el próximo incidente"
    ],
    "explanation": "Una estrategia establece dirección a lo largo de varios años, con planes anuales y presupuestos debajo de ella. Los horizontes cortos son para planes tácticos."
   },
   "CISM-D-003": {
-   "stem": "Las pérdidas de fraude corren \\$15,000 por evento, y unos seis eventos ocurren al año. ¿Cuál es la única pérdida en dólares?",
+   "stem": "Las pérdidas por fraude ascienden a 15 000 dólares por evento y ocurren unos seis eventos al año. ¿Cuál es la pérdida esperada por un solo incidente (SLE) en dólares?",
    "options": [
     "2500",
     "6000",
     "15000",
     "90000"
    ],
-   "explanation": "La esperanza de pérdida única es la pérdida de un evento, 15.000 dólares. La ALE sería 15.000 x 6 = 90.000, que es la respuesta equivocada tentadora."
+   "explanation": "La SLE es la pérdida de un único evento: 15 000 dólares. La ALE sería 15 000 × 6 = 90 000, que es la opción incorrecta tentadora."
   },
   "CISM-D-004": {
    "stem": "Comprar seguro cibernético contra pérdidas ransomware es un ejemplo de:",
@@ -1543,32 +1543,32 @@
   "CISM-D-005": {
    "stem": "¿Qué declaración pertenece a una política de seguridad de la información de alto nivel?",
    "options": [
-    "Haga clic en Guardar, luego Presentar",
-    "Usa el botón de inicio de sesión azul",
-    "La información está protegida por su valor",
+    "Haz clic en Guardar y luego en Enviar",
+    "Usa el botón azul de inicio de sesión",
+    "La información se protege según su valor",
     "Las contraseñas deben tener 14 caracteres"
    ],
-   "explanation": "Una política de gestión de estados tiene una intención en términos generales. Una longitud de contraseña es un estándar, y los pasos de clic son el procedimiento."
+   "explanation": "Una política expresa la intención de la dirección en términos generales. La longitud de una contraseña corresponde a un estándar; los pasos de clics, a un procedimiento."
   },
   "CISM-D-006": {
-   "stem": "¿Qué evidencia da la seguridad más estricta de que los exámenes de acceso ocurren?",
+   "stem": "¿Qué evidencia ofrece el mayor aseguramiento de que se realizan revisiones de acceso?",
    "options": [
-    "Política que requiere exámenes",
-    "Declaración verbal del administrador",
-    "recordatorios de correo electrónico enviados a cada administrador",
-    "Opiniones firmadas de auditoría"
+    "Política que exige revisiones",
+    "Declaración verbal del gerente",
+    "Recordatorios por correo electrónico enviados a todos los gerentes",
+    "Revisiones firmadas examinadas por muestreo de auditoría"
    ],
-   "explanation": "Los registros comprobados muestran que se realizaron las revisiones. Las políticas y las declaraciones muestran la intención, no la operación."
+   "explanation": "Los registros comprobados muestran que se realizaron las revisiones. Las políticas y declaraciones muestran intención, no funcionamiento."
   },
   "CISM-D-007": {
-   "stem": "¿Qué término significa que el proceso más largo puede ser indisponible antes de que el daño se vuelva inaceptable?",
+   "stem": "¿Qué término designa el tiempo máximo que un proceso puede estar indisponible antes de que el daño sea inaceptable?",
    "options": [
-    "Objetivo del nivel de servicio",
-    "Tiempo máximo tolerable",
-    "Tiempo medio entre fallas",
+    "Objetivo de nivel de servicio",
+    "Tiempo máximo tolerable de inactividad",
+    "Tiempo medio entre fallos",
     "Objetivo de punto de recuperación"
    ],
-   "explanation": "El tiempo máximo tolerable es el límite exterior para la perturbación. La RTO debe establecerse dentro de ella."
+   "explanation": "El tiempo máximo tolerable de inactividad es el límite superior de la interrupción. El RTO debe establecerse dentro de ese límite."
   },
   "CISM-D-008": {
    "stem": "¿Por qué los investigadores deben trabajar desde una copia forense en lugar del disco original?",
@@ -1581,111 +1581,111 @@
    "explanation": "El análisis puede cambiar datos. Trabajar en una copia verificada mantiene la evidencia original sin alterar para el tribunal o para una revisión posterior."
   },
   "CISM-D-009": {
-   "stem": "El apoyo directivo superior a la seguridad se muestra claramente por:",
+   "stem": "El apoyo de la alta dirección a la seguridad se demuestra más claramente mediante:",
    "options": [
     "Aprobación y financiación del programa",
     "Asistir a las sesiones de sensibilización",
     "Lectura de informes mensuales sobre incidentes",
     "Firmar la política de uso aceptable"
    ],
-   "explanation": "El compromiso significa autoridad y recursos. Los líderes que aprueban la estrategia y el fondo que da al programa lo que necesita; asistir a la formación es bienvenido pero muestra menos."
+   "explanation": "El compromiso significa conceder autoridad y recursos. Los líderes que aprueban y financian la estrategia proporcionan al programa lo necesario; asistir a la formación es positivo, pero demuestra menos."
   },
   "CISM-D-010": {
-   "stem": "Una hoja de ruta enumera proyectos pero sin medidas de éxito. ¿Qué es probable que el MOST sufra?",
+   "stem": "Una hoja de ruta enumera proyectos, pero no medidas de éxito. ¿Qué es lo más probable que se vea afectado?",
    "options": [
-    "Velocidad de la contratación pública",
-    "Calidad de los conjuntos de reglas de cortafuegos",
+    "Velocidad de adquisición",
+    "Calidad de los conjuntos de reglas de firewall",
     "Número de proveedores contratados",
-    "Capacidad para mostrar progreso"
+    "Capacidad de demostrar el progreso"
    ],
    "explanation": "Sin métricas vinculadas a objetivos, el liderazgo no puede decir si la estrategia está funcionando. La definición de medidas es parte de la elaboración de la estrategia."
   },
   "CISM-D-011": {
    "stem": "En análisis de riesgo, ¿qué describe la velocidad de riesgo?",
    "options": [
-    "¿Cuántos activos toca?",
-    "¿Con qué frecuencia ocurre el evento?",
+    "Cuántos activos afecta",
+    "Con qué frecuencia ocurre el evento",
     "Cuánto cuesta un control",
-    "Qué impacto rápido se siente"
+    "Con qué rapidez se manifiesta el impacto"
    ],
-   "explanation": "La velocidad es el momento entre un evento y su impacto. Un riesgo rápido, como ransomware, deja poco tiempo para responder, lo que afecta cómo se prioriza."
+   "explanation": "La velocidad se refiere al tiempo entre un evento y su impacto. Un riesgo que evoluciona rápido, como ransomware, deja poco tiempo para responder, lo cual afecta su prioridad."
   },
   "CISM-D-012": {
    "stem": "Agregar cifrado a los portátiles para reducir el impacto del robo es:",
    "options": [
-    "Participación en el riesgo",
+    "Compartir el riesgo",
     "Mitigación",
     "Evitación",
     "Retención"
    ],
-   "explanation": "La cifración reduce el daño si se roba un portátil, lo que es la mitigación de riesgos. Los portátiles y su uso continúan."
+   "explanation": "El cifrado reduce el daño si se roba un portátil, lo que constituye mitigación de riesgos. Se siguen utilizando los portátiles."
   },
   "CISM-D-013": {
    "stem": "Un control requerido es poco práctico, por lo que otro control cumple la misma intención. ¿Cómo se llama ese control?",
    "options": [
     "Compensatorio",
     "Correctivo",
-    "Directiva",
+    "Directivo",
     "De detección"
    ],
-   "explanation": "Un control compensatorio satisface la intención de un requisito que no puede cumplirse como escrito. Correctivo, detective y directiva describen la función de un control, no su papel como sustituto."
+   "explanation": "Un control compensatorio cumple la intención de un requisito que no puede satisfacerse tal como está redactado. Correctivo, de detección y directivo describen la función del control, no su papel como sustituto."
   },
   "CISM-D-014": {
-   "stem": "¿Por qué adaptar el contenido de la conciencia a diferentes roles?",
+   "stem": "¿Por qué adaptar el contenido de concienciación a distintas funciones?",
    "options": [
     "El contenido genérico es ilegal",
     "Los auditores prohíben el contenido genérico",
     "Los riesgos difieren por función",
     "Cuesta menos en general"
    ],
-   "explanation": "El personal financiero enfrenta fraude de pago, los desarrolladores enfrentan defectos de código y los ejecutivos enfrentan ataques selectivos. El contenido basado en roles aborda los riesgos que cada grupo se reúne."
+   "explanation": "El personal de finanzas afronta fraudes de pagos, los desarrolladores fallos de código y los ejecutivos ataques dirigidos. El contenido adaptado a funciones aborda los riesgos que afronta cada grupo."
   },
   "CISM-D-015": {
-   "stem": "Un BIA encuentra que un proceso de aspecto menor alimenta la nómina de sueldos. ¿Qué debe seguir?",
+   "stem": "Un análisis de impacto en el negocio (BIA) descubre que un proceso aparentemente menor alimenta la nómina. ¿Qué debe hacerse?",
    "options": [
-    "Retire de la BIA",
-    "Aumentar su prioridad de recuperación",
-    "Dejar sin cambios su prioridad",
-    "Mover la nómina de pago fuera de línea"
+    "Retirarlo del BIA",
+    "Elevar su prioridad de recuperación",
+    "Dejar su prioridad sin cambios",
+    "Desconectar la nómina"
    ],
-   "explanation": "Las dependencias revelan una crítica oculta. Un proceso en el que la nómina depende debe recuperarse a tiempo para que la nómina funcione."
+   "explanation": "Las dependencias revelan una criticidad oculta. Un proceso del que depende la nómina debe recuperarse a tiempo para que esta funcione."
   },
   "CISM-D-016": {
-   "stem": "Una revisión encuentra la misma causa raíz que dos incidentes anteriores. ¿Qué es lo que probablemente muestra este MOST?",
+   "stem": "Una revisión descubre la misma causa raíz que en dos incidentes anteriores. ¿Qué indica con mayor probabilidad?",
    "options": [
-    "Las críticas deben ser saltadas",
-    "Los atacantes son inmejorables",
-    "El plan es demasiado largo para seguir",
-    "No se realizaron correcciones anteriores"
+    "Omitir las revisiones",
+    "Los atacantes son invencibles",
+    "El plan es demasiado largo para seguirlo",
+    "No se realizaron las correcciones anteriores"
    ],
-   "explanation": "Las causas reiteradas sugieren que las lecciones aprendidas no se completaron las acciones."
+   "explanation": "La repetición de causas sugiere que las lecciones aprendidas no se convirtieron en acciones completadas. Hacer seguimiento de las acciones correctivas hasta cerrarlas evita la recurrencia."
   },
   "CISM-D-017": {
-   "stem": "La junta pregunta cómo la seguridad ayuda a la empresa. ¿Cuál respuesta es MOST útil para ellos?",
+   "stem": "El consejo pregunta cómo la seguridad ayuda a la empresa. ¿Qué respuesta le resulta más útil?",
    "options": [
-    "¿Cuántos ataques fueron bloqueados?",
-    "¿Cuánto tiempo se quedaron los cortafuegos?",
-    "¿Cuántos parches se aplicaron el mes pasado?",
-    "Cómo los controles permiten objetivos estratégicos"
+    "Cuántos ataques se bloquearon",
+    "Cuánto tiempo permanecieron operativos los firewalls",
+    "Cuántos parches se aplicaron el mes pasado",
+    "Cómo permiten los controles alcanzar objetivos estratégicos"
    ],
-   "explanation": "Las juntas gobiernan por los resultados empresariales. Demostrar cómo la seguridad permite objetivos estratégicos y reduce el riesgo de negocio habla su idioma; los conteos operativos no."
+   "explanation": "Los consejos gobiernan según resultados empresariales. Mostrar cómo la seguridad permite alcanzar objetivos estratégicos y reduce el riesgo de negocio habla su idioma; los recuentos operativos no."
   },
   "CISM-D-018": {
-   "stem": "¿Qué hace una declaración ISO/IEC 27001 de registro de aplicabilidad?",
+   "stem": "¿Qué registra una declaración de aplicabilidad de ISO/IEC 27001?",
    "options": [
     "Fechas de auditoría y auditores",
-    "Controles y razones seleccionados",
+    "Controles seleccionados y sus razones",
     "Historial de incidentes por año y gravedad",
-    "Licencias de software que se celebran"
+    "Licencias de software en posesión"
    ],
-   "explanation": "La declaración de aplicabilidad enumera los controles elegidos, ya estén en vigor, y por qué se excluyeron los controles, vincula las opciones de control con el plan de tratamiento de riesgos."
+   "explanation": "La declaración de aplicabilidad enumera los controles elegidos, si están implantados y por qué se excluyeron otros. Vincula las decisiones de control con el plan de tratamiento de riesgos."
   },
   "CISM-D-019": {
-   "stem": "Un grupo de actores amenaza comienza a atacar a proveedores de software para llegar a sus clientes. ¿Qué riesgo debería reevaluar la empresa?",
+   "stem": "Un grupo de actores de amenazas empieza a atacar a proveedores de software para llegar a sus clientes. ¿Qué riesgo debe reevaluar la empresa?",
    "options": [
     "Fallo de la red eléctrica",
     "Compromiso de la cadena de suministro",
-    "Correo electrónico de negocios",
+    "Interrupción del correo electrónico empresarial",
     "Robo físico de portátiles"
    ],
    "explanation": "Los ataques a proveedores llegan a los clientes mediante actualizaciones y servicios confiables, por lo que el riesgo de cadena de suministro es el que cambia."
@@ -1693,22 +1693,22 @@
   "CISM-D-020": {
    "stem": "¿Por qué hay que vigilar los riesgos después del tratamiento?",
    "options": [
-    "Los auditores cierran riesgos una vez al año",
-    "Los dueños cambian cada semana",
+    "Los auditores cierran los riesgos una vez al año",
+    "Los propietarios cambian cada semana",
     "El tratamiento nunca es eficaz",
-    "Condiciones y cambios de amenazas"
+    "Las condiciones y amenazas cambian"
    ],
-   "explanation": "Las nuevas amenazas, el cambio de negocio y la deriva de control pueden aumentar un riesgo tratado de nuevo, por lo que las calificaciones y los controles necesitan una revisión continua."
+   "explanation": "Las nuevas amenazas, los cambios de negocio y las desviaciones en controles pueden volver a aumentar un riesgo tratado, así que las calificaciones y los controles necesitan revisión continua."
   },
   "CISM-D-021": {
-   "stem": "¿Qué fuente es útil para encontrar servicios de nube desconocidos en uso?",
+   "stem": "¿Qué fuente es más útil para descubrir servicios en la nube desconocidos que se están utilizando?",
    "options": [
     "Directorio telefónico del personal",
-    "Registros de redes y gastos",
-    "Planes de oficina",
-    "Reunión de la Junta"
+    "Registros de red y de gastos",
+    "Planos de oficinas",
+    "Actas de reuniones del consejo"
    ],
-   "explanation": "Los registros de tráfico y los gastos de tarjeta de la empresa revelan el software comprado o utilizado fuera de TI. Las otras fuentes no muestran el uso de servicio."
+   "explanation": "Los registros de tráfico y gastos con tarjetas de la empresa revelan software adquirido o usado fuera de TI. Las demás fuentes no muestran el uso de servicios."
   },
   "CISM-D-022": {
    "stem": "¿Cuál es la mejor manera de mantener el riesgo de proveedor actual entre las evaluaciones completas?",
@@ -1718,27 +1718,27 @@
     "Confiando en el primer cuestionario",
     "Correos electrónicos recordatorios anuales"
    ],
-   "explanation": "La vigilancia de las infracciones, certificaciones, cambios en la salud financiera y los servicios conlleva un nuevo riesgo entre las evaluaciones periódicas."
+   "explanation": "La supervisión de filtraciones, certificaciones, situación financiera y cambios en los servicios detecta riesgos nuevos entre las evaluaciones periódicas."
   },
   "CISM-D-023": {
    "stem": "¿Qué distingue un incidente de seguridad de un evento de seguridad?",
    "options": [
-    "Tiempo del día que ocurre",
+    "Hora del día en que ocurre",
     "Daño real o probable",
     "Número de líneas de registro",
-    "¿Qué herramienta la crió?"
+    "Qué herramienta lo detectó"
    ],
    "explanation": "Un evento es cualquier ocurrencia observable. Se convierte en un incidente cuando daña, o amenaza con dañar, confidencialidad, integridad o disponibilidad."
   },
   "CISM-D-024": {
-   "stem": "¿Qué práctica MOST ayuda a los equipos a saber cómo es la actividad normal?",
+   "stem": "¿Qué práctica ayuda más al equipo de respuesta a saber cómo es la actividad normal?",
    "options": [
-    "Sistemas de Basilea y tráfico",
-    "contraseñas rotativas a menudo",
-    "Encriptación de todos los medios de copia de seguridad",
-    "Documentos de laboratorio"
+    "Establecer líneas base de sistemas y tráfico",
+    "Rotar contraseñas con frecuencia",
+    "Cifrar todos los medios de copia de seguridad",
+    "Etiquetar documentos"
    ],
-   "explanation": "Una base de conducta normal hace destacar las anomalías, lo que acelera la detección e investigación."
+   "explanation": "Una línea base de comportamiento normal hace que destaquen las anomalías, lo que acelera la detección y la investigación."
   },
   "CISM-D-025": {
    "stem": "¿Quién debería mantener la política de seguridad de la información actualizada y proponer actualizaciones?",
@@ -1748,7 +1748,7 @@
     "Administrador de seguridad de la información",
     "Auditores externos"
    ],
-   "explanation": "El gerente de seguridad mantiene la política y trae cambios a la dirección superior para su aprobación. Los auditores prueban contra ella pero no deben escribirla."
+   "explanation": "El responsable de seguridad mantiene la política y presenta cambios a la alta dirección para su aprobación. Los auditores evalúan el cumplimiento de la política, pero no deben redactarla."
   },
   "CISM-D-026": {
    "stem": "¿Por qué una empresa podría adoptar un marco industrial en lugar de escribir su propio conjunto de control?",
@@ -1761,24 +1761,24 @@
    "explanation": "Un marco aporta práctica comprobada, ampliamente aceptada y un lenguaje común, pero aún debe adaptarse a riesgos y no eliminar obligaciones jurídicas."
   },
   "CISM-D-027": {
-   "stem": "¿Qué es una vulnerabilidad más que una amenaza?",
+   "stem": "¿Qué opción es una vulnerabilidad y no una amenaza?",
    "options": [
-    "Servidor web no parpachado",
-    "Ransomware pandilla",
-    "Ex empleado descontento",
+    "Servidor web sin parches",
+    "Banda de ransomware",
+    "Exempleado descontento",
     "Inundación grave en la región"
    ],
-   "explanation": "Una vulnerabilidad es una debilidad que una amenaza podría explotar. Los grupos criminales, los enraizados y las inundaciones son amenazas."
+   "explanation": "Una vulnerabilidad es una debilidad que una amenaza puede explotar. Los grupos delictivos, las personas internas descontentas y las inundaciones son amenazas."
   },
   "CISM-D-028": {
-   "stem": "¿Cómo difiere el apetito de riesgo y la tolerancia al riesgo?",
+   "stem": "¿En qué se diferencian el apetito de riesgo y la tolerancia al riesgo?",
    "options": [
     "Son lo mismo",
-    "Appetite aplica a IT solamente",
-    "Tolerancia se permite variación",
-    "La tolerancia es fijada por los auditores"
+    "El apetito se aplica solo a TI",
+    "La tolerancia es la variación permitida",
+    "Los auditores fijan la tolerancia"
    ],
-   "explanation": "La competencia es la gran cantidad de riesgo que la empresa aceptará en la consecución de sus objetivos. La tolerancia es la desviación aceptable en torno a objetivos específicos."
+   "explanation": "El apetito es la cantidad general de riesgo que la empresa aceptará en la consecución de sus objetivos. La tolerancia es la desviación aceptable respecto de objetivos específicos."
   },
   "CISM-D-029": {
    "stem": "¿Qué debe definirse antes de que se reporte alguna métrica de seguridad?",
@@ -1791,19 +1791,19 @@
    "explanation": "Cada métrica necesita un propósito y un público para que mida algo que informe una decisión."
   },
   "CISM-D-030": {
-   "stem": "Una métrica muestra si el programa evita las infracciones penalizadas este año. ¿Qué tipo de indicador es?",
+   "stem": "Una métrica muestra si el programa evitó este año filtraciones que conllevan sanciones. ¿Qué tipo de indicador es?",
    "options": [
-    "Indicador principal",
+    "Indicador adelantado",
     "Indicador clave de riesgo",
-    "Indicador clave del objetivo",
+    "Indicador clave de objetivo",
     "Indicador clave de desempeño"
    ],
-   "explanation": "Un KGI muestra si se logró un objetivo después del hecho. Los KPI miden qué tan bien funcionan los procesos, y los KRI advierten de un riesgo creciente."
+   "explanation": "Un KGI muestra retrospectivamente si se alcanzó un objetivo. Los KPI miden qué tan bien funcionan los procesos y los KRI alertan de un riesgo creciente."
   },
   "CISM-D-031": {
-   "stem": "¿Cuál es la salida MAIN de una prueba de plan de continuidad?",
+   "stem": "¿Cuál es el resultado principal de una prueba del plan de continuidad?",
    "options": [
-    "Gaps para fijar en el plan",
+    "Deficiencias del plan que se deben corregir",
     "Certificado de cumplimiento de los auditores",
     "Una nueva solicitud presupuestaria",
     "Una lista de contraseñas"
@@ -1818,67 +1818,67 @@
     "Manejarlo informalmente",
     "Reclasificar y escalar"
    ],
-   "explanation": "La severidad debe cambiar como cambios de impacto. La reclasificación trae a la gente y los recursos adecuados."
+   "explanation": "La gravedad debe cambiar cuando cambia el impacto. Reclasificar permite involucrar a las personas y recursos adecuados."
   },
   "CISM-D-033": {
    "stem": "¿Cómo debe el programa de seguridad hacer un seguimiento de los deberes legales y contractuales que debe cumplir?",
    "options": [
-    "Personal de estudios una vez al año",
-    "Siga las notas de liberación del producto",
+    "Encuestar al personal una vez al año",
+    "Seguir las notas de versiones de productos",
     "Mantener un registro de obligaciones",
-    "Revisar registros de cambio de firewall"
+    "Revisar registros de cambios de firewall"
    ],
-   "explanation": "Un registro mantenido de obligaciones, propietarios y controles conexos permite que el programa vea cambios y lagunas. Las otras fuentes no enumeran obligaciones."
+   "explanation": "Un registro actualizado de obligaciones, propietarios y controles asociados permite al programa conocer los cambios y las deficiencias. Las otras fuentes no enumeran obligaciones."
   },
   "CISM-D-034": {
-   "stem": "¿Qué MEJOR métrico apoya un caso de negocio a ejecutivos?",
+   "stem": "¿Qué métrica respalda mejor una justificación de negocio ante los ejecutivos?",
    "options": [
-    "Pérdida esperada evitada por año",
-    "Número de alertas manejadas",
-    "Resoluciones de las normas de cortafuegos",
-    "Servidores escaneados por semana"
+    "Pérdida esperada evitada al año",
+    "Cantidad de alertas gestionadas",
+    "Reglas de firewall revisadas",
+    "Servidores analizados por semana"
    ],
-   "explanation": "Los ejecutivos comparan las inversiones por dinero y impacto empresarial, por lo que la reducción anual de pérdidas esperada les habla. Los recuentos de actividad no muestran valor."
+   "explanation": "Los ejecutivos comparan inversiones según su costo e impacto en el negocio, por lo que la reducción esperada de pérdidas anuales les resulta relevante. Contar actividades no demuestra valor."
   },
   "CISM-D-035": {
-   "stem": "¿Quién es el mejor puesto para valorar el impacto empresarial de perder un sistema de nómina?",
+   "stem": "¿Quién está mejor situado para evaluar el impacto en el negocio de perder un sistema de nómina?",
    "options": [
     "Administrador de redes",
     "Propietario del proceso de nómina",
-    "Tester de penetración externa",
-    "Ayudar a la oficina principal"
+    "Especialista externo en pruebas de penetración",
+    "Responsable de la mesa de ayuda"
    ],
    "explanation": "El propietario del proceso sabe lo que el negocio sufriría sin el sistema. El personal técnico puede calificar la exposición, no el impacto empresarial."
   },
   "CISM-D-036": {
-   "stem": "Un control no tiene nombre de propietario. ¿Cuál es el resultado probable de MOST?",
+   "stem": "Un control no tiene propietario designado. ¿Cuál es el resultado más probable?",
    "options": [
-    "Coste menos correr",
-    "Se degrada sin darse cuenta",
+    "Cuesta menos operarlo",
+    "Se degrada sin que nadie lo note",
     "Se vuelve más fuerte",
-    "Pasa cada auditoría"
+    "Supera todas las auditorías"
    ],
-   "explanation": "Sin un propietario, nadie verifica que el control todavía funciona, así que los fallos no se dan cuenta hasta que algo sale mal."
+   "explanation": "Sin propietario, nadie comprueba que el control siga funcionando, de modo que los fallos pasan inadvertidos hasta que algo sale mal."
   },
   "CISM-D-037": {
-   "stem": "¿Qué principio de diseño significa que un control fallido debe denegar el acceso?",
+   "stem": "¿Qué principio de diseño implica que un control que falla debe denegar el acceso de forma predeterminada?",
    "options": [
-    "Fápido abierto",
+    "Fallo abierto (fail open)",
     "Diseño abierto",
-    "Fail seguro",
-    "Economía del mecanismo"
+    "Fallo seguro (fail secure)",
+    "Economía de mecanismos"
    ],
-   "explanation": "El velo mantiene los activos protegidos cuando se rompe el control. El fracaso restaura el acceso al fracaso, que puede adaptarse a la seguridad de la vida pero no a la protección de datos."
+   "explanation": "El fallo seguro mantiene los activos protegidos cuando falla un control. El fallo abierto restablece el acceso cuando se produce un fallo, lo que puede ser adecuado para proteger vidas, pero no para proteger datos."
   },
   "CISM-D-038": {
-   "stem": "Una salida precipitada saltó a prueba de usuario de un nuevo control de acceso. ¿Cuál es el riesgo MAIN?",
+   "stem": "Un despliegue apresurado omitió las pruebas de usuario de un nuevo control de acceso. ¿Cuál es el principal riesgo?",
    "options": [
-    "Tasas de licencia más elevadas",
-    "Ciclos de auditoría o examen más lentos",
-    "Disrupción o solución de trabajo",
-    "Encriptación de Weaker"
+    "Tarifas de licencia mayores",
+    "Ciclos de auditoría o revisión más lentos",
+    "Interrupciones o formas de eludir el control",
+    "Cifrado más débil"
    ],
-   "explanation": "Los controles no probados pueden bloquear el trabajo legítimo, y los usuarios frustrados encuentran formas alrededor de ellos, que elimina la protección."
+   "explanation": "Los controles no probados pueden bloquear trabajo legítimo y los usuarios frustrados buscan formas de eludirlos, eliminando así la protección."
   },
   "CISM-D-039": {
    "stem": "Dos centros de datos comparten una red eléctrica y una llanura de inundación. ¿Qué debilita esto?",
@@ -1891,24 +1891,24 @@
    "explanation": "Un sitio de recuperación expuesto al mismo desastre que el primario puede fallar al mismo tiempo. Los sitios no deben compartir los peligros regionales."
   },
   "CISM-D-040": {
-   "stem": "¿En qué orden deben restaurarse los sistemas después de una generalización?",
+   "stem": "¿En qué orden deben restaurarse los sistemas tras una interrupción generalizada?",
    "options": [
     "Alfabéticamente por nombre de host",
-    "Nuevo hardware primero",
-    "Prioridad de recuperación de BIA",
+    "El hardware más nuevo primero",
+    "Según la prioridad de recuperación del BIA",
     "Lo que sea más fácil de restaurar primero"
    ],
-   "explanation": "Las prioridades de recuperación de BIA aseguran que los procesos más críticos y sus dependencias regresen primero."
+   "explanation": "Las prioridades de recuperación del BIA garantizan que los procesos más críticos y sus dependencias se restablezcan primero."
   },
   "CISM-D-041": {
    "stem": "Un administrador puede cambiar la configuración de registros de auditoría y también revisar esos registros para sus propias acciones. ¿Qué control falta?",
    "options": [
-    "Mínimo privilegio",
-    "Necesita saber",
+    "Privilegio mínimo",
+    "Necesidad de conocer",
     "Segregación de funciones",
     "Vacaciones obligatorias"
    ],
-   "explanation": "Nadie debe ser capaz de alterar el registro de sus propias acciones y luego revisarlo. Dar revisión de registro a alguien independiente del administrador es la segregación de deberes."
+   "explanation": "Nadie debería poder alterar el registro de sus propias acciones y luego revisarlo. Asignar su revisión a alguien independiente del administrador constituye segregación de funciones."
   },
   "CISM-D-042": {
    "stem": "Se planea una migración en la nube. ¿Cuándo se deben definir los requisitos de arquitectura de seguridad?",
@@ -1921,41 +1921,41 @@
    "explanation": "Los requisitos establecidos durante el diseño son más baratos y más eficaces que los controles añadidos después del despliegue. Esperar auditorías o incidentes deja vacíos en la producción."
   },
   "CISM-D-043": {
-   "stem": "Varios riesgos bajos comparten un servicio de autenticación débil. ¿Por qué necesitan atención juntos?",
+   "stem": "Varios riesgos bajos comparten un servicio de autenticación débil. ¿Por qué podrían requerir atención conjunta?",
    "options": [
     "Combinados pueden ser significativos",
-    "Se cancelan el uno al otro",
-    "Los auditores sólo tienen altos riesgos",
+    "Se anulan entre sí",
+    "Los auditores solo cuentan riesgos altos",
     "Los riesgos bajos nunca necesitan revisión"
    ],
-   "explanation": "Los riesgos que dependen de una debilidad común pueden aumentar hasta una exposición mucho mayor. Agregarlos muestra el verdadero riesgo y el valor de fijar la causa compartida."
+   "explanation": "Los riesgos que dependen de una debilidad común pueden sumarse y generar una exposición mucho mayor. Agregarlos muestra el riesgo real y el valor de corregir la causa compartida."
   },
   "CISM-D-044": {
    "stem": "Muchos equipos tienen excepciones al mismo estándar de contraseña. ¿Qué debe concluir el gerente de seguridad?",
    "options": [
-    "Las auditorías deben cesar durante un año",
-    "El estándar puede necesitar revisar",
-    "Los equipos deben enfrentarse a la disciplina",
-    "Las excepciones deben ocultarse"
+    "Las auditorías deben suspenderse durante un año",
+    "Puede ser necesario revisar el estándar",
+    "Los equipos deben afrontar medidas disciplinarias",
+    "Se deben ocultar las excepciones"
    ],
-   "explanation": "Un patrón de excepciones sugiere que el estándar no encaja en cómo funciona el negocio. Revisar puede reducir el riesgo más que conceder excepciones sin fin."
+   "explanation": "Un patrón de excepciones sugiere que el estándar no encaja con el funcionamiento del negocio. Revisarlo puede reducir el riesgo más que conceder excepciones sin fin."
   },
   "CISM-D-045": {
    "stem": "Un control cumple con una regulación pero añade horas a cada pedido de cliente. ¿Qué debe buscar el gerente?",
    "options": [
-    "Una manera de saltar la regulación",
-    "Eliminación silenciosa del control",
+    "Una manera de eludir la regulación",
+    "Eliminar el control sin comunicarlo",
     "Más personal para absorber el retraso",
-    "Un control compatible con menos fricción"
+    "Un control que cumpla la regulación y genere menos fricción"
    ],
-   "explanation": "El objetivo es el cumplimiento al menos costo para el negocio. Se deben ponderar alternativas que cumplan con el mismo requisito con menos fricción."
+   "explanation": "El objetivo es el cumplimiento al menor costo para el negocio. Se deben valorar alternativas que cumplan el mismo requisito con menos fricción."
   },
   "CISM-D-046": {
    "stem": "El liderazgo pregunta si el programa vale su costo. ¿Qué informe mejor responde esto?",
    "options": [
-    "Lista de certificaciones de equipo",
-    "Cuenta de herramientas desplegadas",
-    "Riesgo reducido contra el dinero gastado",
+    "Lista de certificaciones del equipo",
+    "Cantidad de herramientas desplegadas",
+    "Reducción de riesgo en relación con el dinero invertido",
     "Número de políticas escritas"
    ],
    "explanation": "El valor se muestra comparando el riesgo de negocio reducido con la inversión. Los recuentos de herramientas y políticas muestran actividad solamente."
@@ -1963,22 +1963,22 @@
   "CISM-D-047": {
    "stem": "¿Dónde deben mantenerse los datos actualizados de contacto para el equipo de respuesta?",
    "options": [
-    "Sólo en el servidor de archivos principal",
-    "Alcanzado incluso si los sistemas están caídos",
-    "En la cabeza de un gerente",
-    "En el sistema de correo electrónico sólo"
+    "Solo en el servidor de archivos principal",
+    "En un lugar accesible incluso si los sistemas están caídos",
+    "En la memoria de un gerente",
+    "Solo en el sistema de correo electrónico"
    ],
-   "explanation": "Si la red o el correo electrónico es el objetivo, los equipos de respuesta todavía necesitan alcanzarse entre sí, por lo que las listas de contacto deben estar disponibles fuera de línea o fuera de banda."
+   "explanation": "Si la red o el correo son el objetivo, los miembros del equipo de respuesta aún necesitan comunicarse entre sí, así que las listas de contactos deben estar disponibles sin conexión o mediante un canal alternativo."
   },
   "CISM-D-048": {
-   "stem": "¿Por qué las actualizaciones de incidentes a los ejecutivos evitar detalles no confirmados?",
+   "stem": "¿Por qué deben evitarse los detalles sin confirmar en las actualizaciones a los ejecutivos sobre incidentes?",
    "options": [
-    "Los ejecutivos no les gustan los correos electrónicos largos",
-    "Los registros pueden ser eliminados",
-    "Las primeras conjeturas engañan las decisiones",
+    "A los ejecutivos no les gustan los correos electrónicos largos",
+    "Los registros pueden eliminarse",
+    "Las primeras conjeturas llevan a decisiones equivocadas",
     "Las actualizaciones se facturan por mensaje"
    ],
-   "explanation": "Los líderes actúan sobre lo que se les dice. Separar hechos confirmados de teorías de trabajo mantiene las decisiones sonoras."
+   "explanation": "Los líderes actúan según lo que se les comunica. Separar los hechos confirmados de las hipótesis de trabajo permite tomar decisiones sólidas."
   }
  },
  "stimuli": {}

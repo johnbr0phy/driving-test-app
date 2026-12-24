@@ -865,8 +865,8 @@
    ]
   },
   "AWS-T2-021": {
-   "stem": "Un AWS Partner que revender AWS quiere agrupar cuentas de clientes, aplicar sus propios precios y producir facturas pro forma para cada grupo. ¿Qué servicio debe utilizar?",
-   "explanation": "AWS Billing Conductor le permite agrupar cuentas, definir reglas de precios personalizados y generar datos de facturación pro forma para mostrar o cargarback. Cost Explorer solo analiza los cargos AWS reales y no puede aplicar tarifas personalizadas.",
+   "stem": "Un socio de AWS que revende sus servicios quiere agrupar cuentas de clientes, aplicar sus propias tarifas de precios y generar facturas proforma de cada grupo. ¿Qué servicio debe utilizar?",
+   "explanation": "AWS Billing Conductor permite agrupar cuentas, definir reglas de precios personalizadas y generar datos de facturación proforma para informar o imputar los costos. Cost Explorer solo analiza los cargos reales de AWS y no permite aplicar tarifas personalizadas.",
    "options": [
     "AWS Billing Conductor",
     "AWS Cost Explorer",
@@ -875,38 +875,38 @@
    ]
   },
   "AWS-T2-022": {
-   "stem": "Una compañía de juegos necesita una base de datos sin servidor NoSQL de valor clave que ofrezca un rendimiento de milisegundos de un dígito en cualquier escala para los perfiles de los jugadores. ¿Qué servicio debería elegir?",
-   "explanation": "DynamoDB es una base de datos de valor clave y documento totalmente gestionada y sin servidor con una latencia millisecond de un dígito constante en cualquier escala. RDS for PostgreSQL es relacional y requiere elegir y dimensionar instancias de base de datos.",
+   "stem": "Una empresa de videojuegos necesita una base de datos NoSQL de clave-valor sin servidor, capaz de ofrecer un rendimiento de latencia inferior a diez milisegundos a cualquier escala para perfiles de jugadores. ¿Qué servicio debe elegir?",
+   "explanation": "DynamoDB es una base de datos de clave-valor y documentos totalmente administrada, sin servidor, con latencia uniforme de un solo dígito en milisegundos a cualquier escala. RDS para PostgreSQL es relacional y requiere elegir y dimensionar instancias de base de datos.",
    "options": [
-    "Amazon RDS for PostgreSQL",
+    "Amazon RDS para PostgreSQL",
     "Amazon Neptune",
     "Amazon DynamoDB",
     "Amazon Redshift"
    ]
   },
   "AWS-T2-023": {
-   "stem": "Las leyes de residencia de datos requieren que una empresa mantenga datos de clientes dentro de la Unión Europea. ¿Cómo puede controlar la empresa dónde se almacenan sus datos en AWS?",
-   "explanation": "Los clientes eligen la Región donde se almacena el contenido, y AWS no lo mueve fuera de esa Región sin acción de los clientes. Lugares de bordes de caché para la entrega y no son un control de residencia de datos.",
+   "stem": "Las leyes de residencia de datos exigen que una empresa conserve los datos de sus clientes dentro de la Unión Europea. ¿Cómo puede controlar la ubicación de sus datos en AWS?",
+   "explanation": "Los clientes eligen la región donde se almacena el contenido y AWS no lo traslada fuera de ella sin que actúe el cliente. Las ubicaciones de borde guardan contenido en caché para entregarlo y no son un control de residencia de datos.",
    "options": [
-    "Desplorar recursos sólo en las regiones de la UE",
+    "Implementar recursos únicamente en regiones de la UE",
     "Habilitar AWS Shield Advanced en todas las cuentas",
-    "Solicitar AWS Support para colocar los datos",
-    "Datos de la tienda en los puntos de borde la UE"
+    "Pedir a AWS Support que ubique los datos",
+    "Almacenar datos en ubicaciones de borde de la UE"
    ]
   },
   "AWS-T2-024": {
-   "stem": "Una empresa quiere manejar el aumento del tráfico web añadiendo más casos EC2 detrás de un Elastic Load Balancer. ¿Qué tipo de escalado es este?",
-   "explanation": "Añadiendo más instancias es el escalado horizontal (saliendo), que también elimina puntos únicos de fracaso. Escala vertical significa moverse a una instancia más grande, que tiene límites de tamaño y mantiene un punto de fracaso.",
+   "stem": "Una empresa quiere gestionar el aumento de tráfico web agregando instancias EC2 detrás de un equilibrador de Elastic Load Balancing. ¿Qué tipo de escalado es este?",
+   "explanation": "Agregar más instancias es escalado horizontal (escalar hacia afuera), lo que también elimina puntos únicos de fallo. Escalar verticalmente significa migrar a una instancia mayor, lo cual tiene límites de tamaño y mantiene un único punto de fallo.",
    "options": [
     "Escalado vertical",
-    "Capacidad de la derecha",
+    "Ajuste de tamaño",
     "Reserva de capacidad",
-    "Escalada horizontal"
+    "Escalado horizontal"
    ]
   },
   "AWS-T2-025": {
-   "stem": "Una red social quiere almacenar usuarios y las relaciones entre ellos para impulsar recomendaciones de amigos. ¿Qué servicio de base de datos está diseñado para esto?",
-   "explanation": "Neptune es una base de datos de gráficos gestionada diseñada para almacenar y consultar datos altamente conectados como las relaciones sociales. DocumentDB es una base de datos con documentos compatibles con MongoDB y no está optimizada para la exploración de relaciones.",
+   "stem": "Una red social quiere almacenar usuarios y sus relaciones para generar recomendaciones de amigos de amigos. ¿Qué servicio de base de datos está diseñado específicamente para ello?",
+   "explanation": "Neptune es una base de datos de grafos administrada diseñada para almacenar y consultar datos muy interconectados, como relaciones sociales. DocumentDB es una base de datos documental compatible con MongoDB y no está optimizada para recorrer relaciones.",
    "options": [
     "Amazon DocumentDB",
     "Amazon Neptune",
@@ -915,20 +915,20 @@
    ]
   },
   "AWS-T2-026": {
-   "stem": "Una empresa debe mostrar a los auditores cómo protege los datos almacenados. ¿Qué medidas protegen los datos en reposo? (Elija tres.)",
-   "explanation": "Encriptación predeterminada S3, volúmenes EBS cifrados por KMS y almacenamiento RDS cifrado protegen todos los datos donde se almacena. TLS y un túnel VPN están tentando porque se cifran, pero protegen los datos en tránsito, y un grupo de seguridad filtra el tráfico sin cifrar nada.",
+   "stem": "Una empresa debe mostrar a los auditores cómo protege los datos almacenados. ¿Qué medidas protegen los datos en reposo? (Elige tres opciones).",
+   "explanation": "El cifrado predeterminado de S3, los volúmenes EBS cifrados con KMS y el almacenamiento RDS cifrado protegen los datos donde se almacenan. TLS y un túnel VPN parecen opciones plausibles porque cifran, pero protegen datos en tránsito. Un grupo de seguridad filtra tráfico sin cifrarlo.",
    "options": [
-    "Encriptación predeterminada en un bucket S3",
-    "Forzando HTTPS con TLS",
+    "Cifrado predeterminado de un bucket de S3",
+    "Exigir HTTPS con TLS",
     "Cifrar un volumen EBS con KMS",
-    "Conexión a través de un VPN de Sitio a Sitio",
-    "Almacenamiento de bases de datos RDS encriptado",
-    "Restringir puertos en un grupo de seguridad"
+    "Conectarse mediante Site-to-Site VPN",
+    "Cifrar el almacenamiento de una base de datos RDS",
+    "Restringir puertos de un grupo de seguridad"
    ]
   },
   "AWS-T2-027": {
-   "stem": "Una empresa quiere crear ambientes idénticos y repetibles de plantillas en lugar de configurar los recursos manualmente en la consola. ¿Qué servicio AWS soporta esto?",
-   "explanation": "CloudFormation proporciona recursos de plantillas de infraestructura como código, apoyando el principio de diseño de las operaciones como código. AWS Config registra y evalúa las configuraciones de recursos, pero no construye entornos.",
+   "stem": "Una empresa quiere crear entornos idénticos y repetibles a partir de plantillas, en vez de configurar recursos manualmente en la consola. ¿Qué servicio de AWS permite hacerlo?",
+   "explanation": "CloudFormation aprovisiona recursos a partir de plantillas de infraestructura como código, aplicando el principio de diseño de realizar operaciones como código. AWS Config registra y evalúa configuraciones de recursos, pero no crea entornos.",
    "options": [
     "AWS Config",
     "AWS CloudFormation",
@@ -937,18 +937,18 @@
    ]
   },
   "AWS-T2-028": {
-   "stem": "Los analistas de negocios necesitan realizar complejas consultas SQL a través de petabytes de datos de ventas históricos para informar e inteligencia de negocios. ¿Qué servicio AWS debería utilizar la empresa?",
-   "explanation": "Redshift es un almacén de datos columnar construido para consultas SQL analíticas sobre conjuntos de datos muy grandes. RDS está diseñado para cargas de trabajo transaccionales (OLTP) y no está optimizado para análisis de pequeña porte.",
+   "stem": "Los analistas empresariales deben realizar consultas SQL complejas sobre petabytes de datos históricos de ventas para generar informes e inteligencia empresarial. ¿Qué servicio de AWS debe utilizar la empresa?",
+   "explanation": "Redshift es un almacén de datos en columnas diseñado para consultas SQL analíticas sobre conjuntos de datos muy grandes. RDS está diseñado para cargas de trabajo transaccionales (OLTP) y no está optimizado para análisis a escala de petabytes.",
    "options": [
-    "Amazon RDS for MySQL",
+    "Amazon RDS para MySQL",
     "Amazon DynamoDB",
     "Amazon ElastiCache",
     "Amazon Redshift"
    ]
   },
   "AWS-T2-029": {
-   "stem": "Un equipo quiere recibir una alerta por correo electrónico cuando la previsión mensual de gastos de AWS supere los \\$5,000. ¿Qué servicio ofrece esta función?",
-   "explanation": "AWS Budgets envía alertas cuando el costo o uso real o previsto supera un umbral que establece. Cost Explorer puede mostrar pronósticos pero no envía alertas, y un CloudWatch relojes de alarma de facturación sólo cargas estimadas reales.",
+   "stem": "Un equipo quiere recibir una alerta por correo electrónico cuando la previsión del gasto mensual de AWS supere los 5.000 dólares. ¿Qué servicio cumple este requisito?",
+   "explanation": "AWS Budgets envía alertas cuando el costo o uso real o previsto supera el umbral establecido. Cost Explorer puede mostrar previsiones, pero no envía alertas, y una alarma de facturación de CloudWatch solo supervisa los cargos reales estimados.",
    "options": [
     "AWS Cost Explorer",
     "AWS Budgets",
@@ -957,8 +957,8 @@
    ]
   },
   "AWS-T2-030": {
-   "stem": "Una empresa quiere descubrir automáticamente datos sensibles, como números de tarjetas de crédito e información personal, almacenados en sus buckets Amazon S3. ¿Qué servicio debe utilizar?",
-   "explanation": "Macie utiliza el aprendizaje automático y el patrón de coincidencia para encontrar y reportar datos sensibles como PII en S3. GuardDuty detecta amenazas de análisis de registros pero no clasifica el contenido de datos.",
+   "stem": "Una empresa quiere descubrir automáticamente datos sensibles, como números de tarjetas de crédito e información personal, almacenados en sus buckets de Amazon S3. ¿Qué servicio debe utilizar?",
+   "explanation": "Macie utiliza aprendizaje automático y coincidencias de patrones para detectar y notificar datos confidenciales, como información de identificación personal (PII), en S3. GuardDuty detecta amenazas mediante el análisis de registros, pero no clasifica el contenido de los datos.",
    "options": [
     "Amazon GuardDuty",
     "Amazon Macie",
@@ -967,18 +967,18 @@
    ]
   },
   "AWS-T2-031": {
-   "stem": "Una empresa quiere reducir el tiempo dedicado a parchear bases de datos, copias de seguridad y suministro de hardware. ¿Qué enfoque mejor sigue los principios de diseño de AWS?",
-   "explanation": "Servicios gestionados como Amazon RDS manejan parches, copias de seguridad y hardware para que los equipos puedan centrarse en aplicaciones. Ejecuta la base de datos en EC2 hojas de sistema operativo y mantenimiento de bases de datos con el cliente.",
+   "stem": "Una empresa quiere reducir el tiempo dedicado a aplicar parches a bases de datos, realizar copias de seguridad y aprovisionar hardware. ¿Qué enfoque se ajusta mejor a los principios de diseño de AWS?",
+   "explanation": "Los servicios administrados como Amazon RDS se encargan de los parches, las copias de seguridad y el hardware para que los equipos puedan centrarse en las aplicaciones. Ejecutar la base de datos en EC2 deja el mantenimiento del sistema operativo y de la base de datos a cargo del cliente.",
    "options": [
-    "Instalar el software de base de datos en las instancias de Amazon EC2",
-    "Mantenga la base de datos en servidores locales",
-    "Utilice un servicio de base de datos gestionado como Amazon RDS",
-    "Adjuntar volúmenes EBS más grandes al servidor de bases de datos"
+    "Instalar software de base de datos en instancias de Amazon EC2",
+    "Mantener la base de datos en servidores locales",
+    "Utilizar un servicio administrado de base de datos como Amazon RDS",
+    "Conectar volúmenes EBS más grandes al servidor de la base de datos"
    ]
   },
   "AWS-T2-032": {
-   "stem": "La base de datos relacional de una aplicación se sobrecarga por repetidas consultas de lectura idénticas. ¿La empresa quiere mantener los resultados a menudo accedidos en la memoria para respuestas de microsegundo?",
-   "explanation": "ElastiCache proporciona caché en memoria gestionado con Redis OSS, Valkey o Memcached, que descarga repetidos de la base de datos. CloudFront caches web content en ubicaciones de bordes, no resultados de consulta de bases de datos dentro del nivel de aplicación.",
+   "stem": "La base de datos relacional de una aplicación está sobrecargada por consultas de lectura idénticas que se repiten. La empresa quiere conservar en memoria los resultados de acceso frecuente para responder en microsegundos. ¿Qué servicio debe agregar?",
+   "explanation": "ElastiCache proporciona almacenamiento en caché administrado en memoria con Redis OSS, Valkey o Memcached, lo que descarga las lecturas repetidas de la base de datos. CloudFront almacena contenido web en caché en ubicaciones de borde, no resultados de consultas a bases de datos dentro de la capa de aplicación.",
    "options": [
     "Amazon ElastiCache",
     "Amazon Redshift",
@@ -987,8 +987,8 @@
    ]
   },
   "AWS-T2-033": {
-   "stem": "Una empresa quiere una detección inteligente de amenazas que analiza los eventos CloudTrail, los registros VPC Flow Logs y DNS para encontrar actividad como la extracción de criptomonedas. ¿Qué servicio es adecuado?",
-   "explanation": "GuardDuty analiza continuamente CloudTrail, VPC Flow Logs y registros DNS para detectar comportamientos maliciosos o no autorizados. El detective ayuda a investigar los hallazgos después de que ocurran en lugar de detectar amenazas.",
+   "stem": "Una empresa quiere una detección inteligente de amenazas que analice eventos de CloudTrail, registros de flujo de VPC y registros de DNS para encontrar actividades como la minería de criptomonedas. ¿Qué servicio encaja?",
+   "explanation": "GuardDuty analiza continuamente CloudTrail, los registros de flujo de VPC y registros DNS para detectar comportamientos maliciosos o no autorizados. Detective ayuda a investigar los hallazgos una vez producidos, en vez de detectar amenazas por sí mismo.",
    "options": [
     "Amazon Macie",
     "Amazon Detective",
@@ -997,28 +997,28 @@
    ]
   },
   "AWS-T2-034": {
-   "stem": "Una empresa quiere migrar una base de datos Oracle en el local a Amazon Aurora PostgreSQL con tiempo mínimo de inactividad, incluyendo la conversión del esquema. ¿Qué herramientas AWS debería utilizar?",
-   "explanation": "La herramienta de conversión de Schema convierte el esquema de Oracle a PostgreSQL, y DMS replica los datos con replicación continua para minimizar el tiempo de inactividad. Application Migration Service rehabilita servidores enteros y no convierte un motor de base de datos.",
+   "stem": "Una empresa quiere migrar una base de datos Oracle local a Amazon Aurora PostgreSQL con el menor tiempo de inactividad posible, incluida la conversión del esquema. ¿Qué herramientas de AWS debe utilizar?",
+   "explanation": "Schema Conversion Tool convierte el esquema de Oracle a PostgreSQL y DMS replica los datos de manera continua para minimizar el tiempo de inactividad. Application Migration Service vuelve a alojar servidores completos y no convierte motores de base de datos.",
    "options": [
     "AWS DataSync con AWS Snowball Edge",
-    "AWS DMS con el AWS Schema Conversion Tool",
+    "AWS DMS con AWS Schema Conversion Tool",
     "AWS Application Migration Service",
     "AWS Storage Gateway con AWS Backup"
    ]
   },
   "AWS-T2-035": {
-   "stem": "Una empresa quiere que cualquier servidor web sea reemplazable en cualquier momento sin perder datos de sesión de usuario. ¿Qué práctica de diseño soporta esto?",
-   "explanation": "Mantener servidores apátridas, con datos de sesión en una tienda compartida como DynamoDB o ElastiCache, permite que cualquier instancia sea terminada o reemplazada. Los datos en un disco local se pierden cuando la instancia es reemplazada.",
+   "stem": "Una empresa quiere poder reemplazar cualquier servidor web en cualquier momento sin perder los datos de sesión de usuarios. ¿Qué práctica de diseño lo permite?",
+   "explanation": "Mantener servidores sin estado, almacenando los datos de sesión en un repositorio compartido como DynamoDB o ElastiCache, permite terminar o reemplazar cualquier instancia. Los datos en un disco local se pierden al reemplazar la instancia.",
    "options": [
-    "Mantenga datos de sesión en el disco local de cada instancia",
-    "Store session state externally en Amazon DynamoDB",
-    "Asignar una dirección Elastic IP a cada servidor",
+    "Guardar datos de sesión en el disco local de cada instancia",
+    "Almacenar el estado de sesión externamente en Amazon DynamoDB",
+    "Asignar una dirección IP elástica a cada servidor",
     "Aumentar el tamaño de cada servidor web"
    ]
   },
   "AWS-T2-036": {
-   "stem": "Una empresa quiere un análisis automatizado y continuo de sus instancias EC2, imágenes de contenedores y funciones de Lambda para vulnerabilidades de software. ¿Qué servicio debe utilizar?",
-   "explanation": "El inspector escanea EC2, ECR container images and Lambda functions for known software vulnerabilities (CVEs) and unintended network exposure. GuardDuty detects active threats from logs, not software vulnerabilities.",
+   "stem": "Una empresa quiere analizar automática y continuamente sus instancias EC2, imágenes de contenedores y funciones Lambda para detectar vulnerabilidades de software. ¿Qué servicio debe utilizar?",
+   "explanation": "Inspector analiza instancias EC2, imágenes de contenedores de ECR y funciones Lambda para detectar vulnerabilidades de software conocidas (CVE) y exposición accidental a la red. GuardDuty detecta amenazas activas a partir de registros, no vulnerabilidades de software.",
    "options": [
     "Amazon GuardDuty",
     "Amazon Inspector",
@@ -1027,8 +1027,8 @@
    ]
   },
   "AWS-T2-037": {
-   "stem": "Un analista financiero quiere ver los gráficos de los últimos 12 meses de gasto por servicio y ver un pronóstico para los próximos meses. ¿Qué herramienta debe usar el analista?",
-   "explanation": "AWS Cost Explorer ofrece una visión interactiva de los costos históricos, filtrando por servicio, cuenta o etiqueta, y pronósticos de costes. El Cost and Usage Report es los datos más detallados, pero se entrega como archivos brutos en lugar de listas.",
+   "stem": "Un analista financiero quiere visualizar gráficos del gasto por servicio durante los últimos 12 meses y ver una previsión para los próximos meses. ¿Qué herramienta debe utilizar?",
+   "explanation": "AWS Cost Explorer ofrece una vista interactiva de los costos históricos, con filtros por servicio, cuenta o etiqueta y previsiones de costos. Cost and Usage Report proporciona los datos más detallados, pero se entrega en archivos de datos sin procesar en lugar de gráficos listos para usar.",
    "options": [
     "AWS Pricing Calculator",
     "AWS Cost and Usage Report",
@@ -1037,28 +1037,28 @@
    ]
   },
   "AWS-T2-038": {
-   "stem": "En un Amazon VPC, ¿qué hace que un subnet sea un subnet público?",
-   "explanation": "Un subnet es público cuando su tabla de ruta asociada envía tráfico a Internet (0.0.0.0/0) a una puerta de entrada de Internet. Un subnet cuya ruta predeterminada apunta a una puerta de entrada NAT es un subnet privado, y grupos de seguridad permisivos o ACLs no crean un camino a Internet.",
+   "stem": "En una Amazon VPC, ¿qué hace que una subred sea pública?",
+   "explanation": "Una subred es pública cuando su tabla de enrutamiento asociada dirige el tráfico destinado a internet (0.0.0.0/0) hacia una puerta de enlace de internet. Una subred cuya ruta predeterminada apunta a una puerta de enlace NAT es privada. Un grupo de seguridad o una ACL permisivos no crean una ruta hacia internet.",
    "options": [
-    "Su tabla de ruta tiene una ruta hacia una puerta de entrada a internet",
-    "Su red ACL permite todo el tráfico HTTP en",
+    "Su tabla de enrutamiento tiene una ruta a una puerta de enlace de internet",
+    "Su ACL de red permite todo el tráfico HTTP entrante",
     "Sus instancias utilizan un grupo de seguridad que permite todos los puertos",
-    "Envía tráfico a través de una puerta de entrada NAT"
+    "Envía tráfico saliente a través de una puerta de enlace NAT"
    ]
   },
   "AWS-T2-039": {
-   "stem": "Una empresa quiere proteger su aplicación con controles en el borde, el VPC, la subred, la instancia y el código. ¿Cuál es el principio del diseño de seguridad?",
-   "explanation": "Aplicar seguridad en todas las capas significa defensa en profundidad a través de los controles de bordes, red, computación y aplicación. La trazabilidad de la capacidad es también un principio de seguridad, pero se refiere a acciones de registro y monitoreo en lugar de defensas capas.",
+   "stem": "Una empresa quiere proteger su aplicación con controles en el borde, la VPC, la subred, la instancia y el código. ¿Qué principio de diseño de seguridad representa esto?",
+   "explanation": "Aplicar seguridad en todas las capas significa establecer una defensa en profundidad mediante controles en el borde, la red, el cómputo y la aplicación. Habilitar la trazabilidad también es un principio de seguridad, pero se refiere a registrar y supervisar acciones en lugar de implementar defensas en capas.",
    "options": [
-    "Trazabilidad de la capacidad",
-    "Automatizar las mejores prácticas de seguridad",
-    "Mantener a la gente alejada de los datos",
+    "Habilitar la trazabilidad",
+    "Automatizar las prácticas recomendadas de seguridad",
+    "Mantener a las personas alejadas de los datos",
     "Aplicar seguridad en todas las capas"
    ]
   },
   "AWS-T2-040": {
-   "stem": "Un equipo de seguridad quiere un lugar que agrega las conclusiones de GuardDuty, Inspector y Macie y verifica las cuentas contra las normas de seguridad de mejores prácticas. ¿Qué servicio se ajusta?",
-   "explanation": "Security Hub reúne y prioriza los hallazgos de los servicios de seguridad de AWS y ejecuta comprobaciones automáticas con estándares como los de CIS. Amazon Detective sirve para investigar las causas de los incidentes.",
+   "stem": "Un equipo de seguridad quiere un único lugar que agregue hallazgos de GuardDuty, Inspector y Macie, y compruebe las cuentas en función de estándares de prácticas recomendadas de seguridad. ¿Qué servicio encaja?",
+   "explanation": "Security Hub agrega y prioriza hallazgos de los servicios de seguridad de AWS y ejecuta comprobaciones automáticas en función de estándares como los CIS Benchmarks. Detective sirve para investigar causas fundamentales, no para consolidar información sobre la postura de seguridad.",
    "options": [
     "Amazon Detective",
     "AWS Firewall Manager",

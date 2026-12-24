@@ -2087,7 +2087,22 @@
           "quote": "for the improvement of real property may file with the clerk of court or register of deeds"
         }
       ],
-      "calculations": []
+      "calculations": [],
+      "review": {
+        "revision": "316f3708a85792c93ca822be01c3dd8fcb5f422baf95719d9bd649b5cdb1e10e",
+        "reviewer": "subject-contractor-va-ga",
+        "reason": "29-5-23 says the notice may be filed, and must be filed within 15 days of the commencement of work. The stem says the contractor decides to file, which matches the optional wording. The last statement is supported: without the notice, 29-5-20(B) and 29-5-60(B), which limit liens of sub-subcontractors and suppliers, do not apply.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-24",
+      "documents": {
+        "https://www.scstatehouse.gov/code/t29c005": "677df342efeb3e33e5babdb621bbbfe5b15456375aec7b55f274fa81c2245594"
+      }
     },
     "CBLSC-SCLIE-005": {
       "author": "writer-contractor-ms-sc-ut",
@@ -2107,7 +2122,22 @@
           "quote": "unless the sub-subcontractor or supplier has provided notice of furnishing labor or materials by certified or registered mail to the contractor."
         }
       ],
-      "calculations": []
+      "calculations": [],
+      "review": {
+        "revision": "13f7b23b4419799e03027b0337fdd38fcf76e6d9f935f4834b6a8f4eaf8e5b54",
+        "reviewer": "subject-contractor-va-ga",
+        "reason": "29-5-20(D) lifts the cap in 29-5-20(B) for individual laborers whose lien is less than $2,000, and (B) is the cap that applies when no notice was mailed to the contractor. The stem names the cap, the missing notice and the individual laborer. $5,000 belongs to landscape service liens. It affects what a contractor can owe beyond its subcontract balance, so it is a fair item.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-24",
+      "documents": {
+        "https://www.scstatehouse.gov/code/t29c005": "677df342efeb3e33e5babdb621bbbfe5b15456375aec7b55f274fa81c2245594"
+      }
     },
     "CBLSC-SCLIE-006": {
       "author": "writer-contractor-ms-sc-ut",
@@ -2127,7 +2157,22 @@
           "quote": "This section shall apply to any payment bond, whether statutory, public, common law, or private in nature"
         }
       ],
-      "calculations": []
+      "calculations": [],
+      "review": {
+        "revision": "516b74143b0fef8cf7121f73bb6679d592c3a0eb8954ea8fc061bea3e5bb7536",
+        "reviewer": "subject-contractor-va-ga",
+        "reason": "29-5-440 gives the right to sue on the payment bond once the claimant is still unpaid 90 days after its last labor or materials, and it covers private bonds. A subcontractor of the bonded contractor needs no extra notice, so the wait is the only step asked about. 60, 120 and 180 days are not in the section, which the current code page still prints.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-24",
+      "documents": {
+        "https://www.scstatehouse.gov/code/t29c005": "677df342efeb3e33e5babdb621bbbfe5b15456375aec7b55f274fa81c2245594"
+      }
     },
     "CBLSC-SCLIE-007": {
       "author": "writer-contractor-ms-sc-ut",
@@ -2161,27 +2206,22 @@
           "quote": "within six months after the person desiring to avail himself of it ceases to labor on or furnish labor or material"
         }
       ],
-      "calculations": []
-    },
-    "CBLSC-SCLIE-008": {
-      "author": "writer-contractor-ms-sc-ut",
-      "citations": [
-        {
-          "claim": "Later payments to the prime do not cut the lien.",
-          "url": "https://www.scstatehouse.gov/code/t29c005",
-          "edition": "South Carolina Code of Laws, Title 29, Chapter 5, Mechanics' Liens",
-          "locator": "29-5-50",
-          "quote": "no payment by the owner to the contractor thereafter shall operate to lessen the amount recoverable by the person so giving the notice."
-        },
-        {
-          "claim": "The overall cap is what the owner owes on the contract.",
-          "url": "https://www.scstatehouse.gov/code/t29c005",
-          "edition": "South Carolina Code of Laws, Title 29, Chapter 5, Mechanics' Liens",
-          "locator": "29-5-40",
-          "quote": "in no event shall the aggregate amount of liens set up hereby exceed the amount due by the owner on the contract price of the improvement made."
-        }
-      ],
-      "calculations": []
+      "calculations": [],
+      "review": {
+        "revision": "61a957145641e1ea9b0bdd580bbbe1c73bdea08669b4d23fc0d2154de5e08d77",
+        "reviewer": "subject-contractor-va-ga",
+        "reason": "29-5-440 bars a suit begun more than one year after the last furnishing of labor or materials, and the stem starts from finished work on a private bonded job. The explanation is right that the lien periods are separate and shorter: 90 days to serve and file in 29-5-90 and six months to sue in 29-5-120(A). Two years appears nowhere in the section.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-24",
+      "documents": {
+        "https://www.scstatehouse.gov/code/t29c005": "677df342efeb3e33e5babdb621bbbfe5b15456375aec7b55f274fa81c2245594"
+      }
     },
     "CBLSC-SCLIE-009": {
       "author": "writer-contractor-ms-sc-ut",
@@ -2194,7 +2234,22 @@
           "quote": "which service exceeds five thousand dollars, by virtue of a written agreement with the owner of the real estate"
         }
       ],
-      "calculations": []
+      "calculations": [],
+      "review": {
+        "revision": "d25e34a8deeea52cfe0f0e1815e83daf0154862083eb25e4e13de5deb713f7d0",
+        "reviewer": "subject-contractor-ms-sc-ut",
+        "reason": "29-5-26(A): the landscape service must exceed $5,000 and arise under a written agreement with the owner. The stem names this specific lien and both conditions, so the general lien in 29-5-10 does not make a lower figure right.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-24",
+      "documents": {
+        "https://www.scstatehouse.gov/code/t29c005": "677df342efeb3e33e5babdb621bbbfe5b15456375aec7b55f274fa81c2245594"
+      }
     },
     "CBLSC-SCLIE-010": {
       "author": "writer-contractor-ms-sc-ut",
@@ -2207,7 +2262,22 @@
           "quote": "to the extent of the reasonable rental value of the tools, appliances, machinery, or equipment for the period of actual use."
         }
       ],
-      "calculations": []
+      "calculations": [],
+      "review": {
+        "revision": "8ac1c18448c191a27ed9ea88e136a7042ec8b081c520173b5317b82c1668df1b",
+        "reviewer": "subject-contractor-va-ga",
+        "reason": "29-5-22 treats a supplier of equipment as having furnished material to the extent of the reasonable rental value for the period of actual use. Both parts matter: contract rent fails the reasonable value test, and days on site fail the actual use test. Only the second option meets both, and the explanation says no more than the section.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-24",
+      "documents": {
+        "https://www.scstatehouse.gov/code/t29c005": "677df342efeb3e33e5babdb621bbbfe5b15456375aec7b55f274fa81c2245594"
+      }
     },
     "CBLSC-SCLIE-011": {
       "author": "writer-contractor-ms-sc-ut",
@@ -2220,7 +2290,22 @@
           "quote": "A contractor who files a frivolous lien is subject to a fine up to five thousand dollars, the loss of his registration or contractor license, or both."
         }
       ],
-      "calculations": []
+      "calculations": [],
+      "review": {
+        "revision": "c2fe919d1fc8a2356878c1de31affb3b916f69c629269d42fd53e51201366ac4",
+        "reviewer": "subject-contractor-ms-sc-ut",
+        "reason": "29-5-15(B): a frivolous lien exposes the contractor to a fine up to $5,000, loss of the registration or license, or both. The explanation reproduces all three outcomes and no other cap appears in the section.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-24",
+      "documents": {
+        "https://www.scstatehouse.gov/code/t29c005": "677df342efeb3e33e5babdb621bbbfe5b15456375aec7b55f274fa81c2245594"
+      }
     },
     "CBLSC-SCLIE-012": {
       "author": "writer-contractor-ms-sc-ut",
@@ -2253,7 +2338,22 @@
           "quote": "Approved plans remain valid for 5 years from the date of an approval."
         }
       ],
-      "calculations": []
+      "calculations": [],
+      "review": {
+        "revision": "5752f34cc55d675fae77b73d5072d7447d5c4d6a4012b5417b61a62b0c666e42",
+        "reviewer": "subject-contractor-ms-sc-ut",
+        "reason": "R. 72-305(K): approved plans remain valid for 5 years from the approval date, and the agency grants extensions or renewals on written request. The stem excludes extensions. The regulation file is the current one on the state site and the section shows no later amendment.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-24",
+      "documents": {
+        "https://www.scstatehouse.gov/coderegs/Chapter%2072.pdf": "b96dcd6382b89f2c5868c9d7d34d74dd4b250e7b8d3cc21bfaff3e34753d5447"
+      }
     },
     "CBLSC-SCENV-003": {
       "author": "writer-contractor-ms-sc-ut",
@@ -2273,7 +2373,22 @@
           "quote": "For land disturbing activities disturbing more than five (5) acres, the requirements of R.72-305 and R.72-307 will apply."
         }
       ],
-      "calculations": []
+      "calculations": [],
+      "review": {
+        "revision": "fedd68a86bea9b3f7c233329c6b94d26594ef65fb85f6cc90adc0a8a9bf46e15",
+        "reviewer": "subject-contractor-ms-sc-ut",
+        "reason": "R. 72-305(M) gives the agency 20 working days on a completed application and treats silence as approval. Eight acres is above five, so the ten-day simplified review in (B)(2) does not apply and (B)(3) does. The stem says the plan is complete, which the rule needs.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-24",
+      "documents": {
+        "https://www.scstatehouse.gov/coderegs/Chapter%2072.pdf": "b96dcd6382b89f2c5868c9d7d34d74dd4b250e7b8d3cc21bfaff3e34753d5447"
+      }
     }
   }
 }

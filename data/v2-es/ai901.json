@@ -439,216 +439,216 @@
    "explanation": "El intérprete de código permite al agente escribir y ejecutar código, por ejemplo para cargar un CSV y calcular estadísticas. La búsqueda de archivos recupera fragmentos, pero no realiza cálculos."
   },
   "AI901-T1-041": {
-   "stem": "¿Qué más separa a un agente de una charla básica con un modelo?",
+   "stem": "¿Qué distingue principalmente a un agente de una conversación básica con un modelo?",
    "options": [
-    "El agente siempre se ejecuta en un modelo más grande y más nuevo que el chat",
-    "El agente sólo responde sus datos de entrenamiento",
-    "El agente no puede mantener una conversación multi-voz",
-    "El agente puede usar herramientas para tomar acciones hacia una meta"
+    "El agente siempre se ejecuta en un modelo más grande y nuevo que el chat",
+    "El agente responde únicamente a partir de sus datos de entrenamiento",
+    "El agente no puede mantener una conversación de varios turnos",
+    "El agente puede utilizar herramientas para actuar en busca de un objetivo"
    ],
-   "explanation": "Un agente empareja un modelo con instrucciones y herramientas, por lo que puede razonar sobre una solicitud y tomar acciones como buscar, ejecutar código o llamar a una API. Una llamada básica modelo sólo devuelve texto generado."
+   "explanation": "Un agente combina un modelo con instrucciones y herramientas, para poder razonar sobre una petición y actuar mediante búsquedas, ejecución de código o llamadas a API. Una llamada básica a un modelo solo devuelve texto generado."
   },
   "AI901-T1-042": {
-   "stem": "¿Qué dos elementos tiene el Python rapidstart necesidad de autenticar y conectarse a un proyecto de Foundry? (Elija dos.)",
+   "stem": "¿Qué dos elementos necesita el inicio rápido de Python para autenticar y conectarse a un proyecto Foundry? (Elige dos opciones).",
    "options": [
-    "Una cadena de conexión de proyecto basada en un hub desde el portal clásico",
-    "El paquete de proyectos azure-ai",
+    "Una cadena de conexión a un proyecto basado en un centro del portal clásico",
+    "El paquete azure-ai-projects",
     "DefaultAzureCredential después de iniciar sesión con az login",
-    "Una clave de suscripción a Speech SDK"
+    "Una clave de suscripción del SDK de Speech"
    ],
-   "explanation": "El SDK actual es azure-ai-proyectos (2.x), y las muestras autentican con DefaultAzureCredential de la identidad de azure después de iniciar sesión en az. Las cadenas de conexión basadas en Hub pertenecen a la experiencia clásica."
+   "explanation": "El SDK actual es azure-ai-projects (2.x) y los ejemplos se autentican con DefaultAzureCredential de azure-identity después de az login. Las cadenas de conexión de proyectos basados en centros pertenecen a la experiencia clásica."
   },
   "AI901-T1-043": {
-   "stem": "Para cada declaración sobre la generación de imagen con modelos de imagen gpt, seleccione Sí si es verdad o No si es falso.",
+   "stem": "Por cada afirmación sobre generación de imágenes con modelos gpt-image, selecciona Sí si es verdadera o No si es falsa.",
    "rows": [
-    "Las imágenes generadas se devuelven como datos base64, no como URLs.",
+    "Las imágenes generadas se devuelven como datos base64, no como URL.",
     "WEBP es un formato de salida compatible.",
-    "Los prontitos y las imágenes generadas pasan a través de un filtro de contenido.",
+    "Las instrucciones y las imágenes generadas pasan por un filtro de contenido.",
     "Una solicitud no puede devolver más de una imagen."
    ],
    "columns": [
     "Sí",
     "No"
    ],
-   "explanation": "Los modelos GPT-image devuelven b64_json solamente. Los resultados y los resultados son moderados. Los formatos de salida son PNG (por defecto) y JPEG, no WEBP, y n pueden ser de 1 a 10 imágenes por solicitud."
+   "explanation": "Los modelos GPT-image solo devuelven b64_json. Las instrucciones y los resultados se moderan. Los formatos de salida son PNG (predeterminado) y JPEG, no WEBP, y n puede ser de 1 a 10 imágenes por solicitud."
   },
   "AI901-T1-044": {
-   "stem": "¿Qué herramientas de desarrollador pueden usar una aplicación para llamar a las funciones de Azure Language?",
+   "stem": "¿Qué herramientas de desarrollo puede utilizar una aplicación para llamar a las funciones de Azure Language?",
    "options": [
-    "Azure Data Factory sólo canalizaciones",
-    "El SDK de Speech y la CLI de Speech",
+    "Solo canalizaciones de Azure Data Factory",
+    "SDK de Speech y CLI de Speech",
     "API REST y bibliotecas cliente, o el portal Foundry",
-    "Portal de Foundry solamente; no tiene API pública"
+    "Solo el portal Foundry; no tiene API pública"
    ],
-   "explanation": "Azure Language se puede utilizar a través del portal Foundry, APIs REST y bibliotecas de clientes, y sus características también se ofrecen como herramientas en el servidor Azure Language MCP."
+   "explanation": "Azure Language puede utilizarse mediante el portal Foundry, API REST y bibliotecas cliente, y sus funciones también se ofrecen como herramientas en el servidor MCP de Azure Language."
   },
   "AI901-T1-045": {
-   "stem": "Para cada afirmación sobre Azure Content Understanding en Foundry Tools, selecciona Sí si es verdadera o No si es falsa.",
+   "stem": "Por cada afirmación sobre Azure Content Understanding en Foundry Tools, selecciona Sí si es verdadera o No si es falsa.",
    "rows": [
-    "Ofrece analizadores preconstruidos para escenarios como procesamiento de impuestos y contratos.",
-    "No necesita ningún recurso Foundry para usar.",
-    "Funciona sólo con documentos impresos, no audio o vídeo.",
-    "Puedes crear analizadores personalizados con tu propio esquema de campo."
+    "Ofrece analizadores preconfigurados para situaciones como procesamiento fiscal y de contratos.",
+    "No requiere un recurso de Foundry.",
+    "Solo funciona con documentos impresos, no con audio ni video.",
+    "Puedes crear analizadores personalizados con tu propio esquema de campos."
    ],
    "columns": [
     "Sí",
     "No"
    ],
-   "explanation": "Content Understanding cuenta con analizadores preconstruidos de la industria y soporta analizadores personalizados. Procesa documentos, imágenes, audio y vídeo, y se utiliza a través de un recurso de Foundry."
+   "explanation": "Content Understanding incluye analizadores preconfigurados de distintos sectores y permite crear analizadores personalizados. Procesa documentos, imágenes, audio y video, y se utiliza mediante un recurso de Foundry."
   },
   "AI901-T1-046": {
-   "stem": "Coincide cada práctica con el principio responsable de AI que apoya más directamente.",
+   "stem": "Relaciona cada práctica con el principio de IA responsable que respalda más directamente.",
    "rows": [
-    "Comparación de las tasas de error en grupos de edad y género",
-    "Pruebas de una aplicación de discurso con hablantes de muchos acentos y patrones de discurso",
-    "Pruebas de estrés un modelo con entradas inusuales y adversarias"
+    "Comparar tasas de error entre grupos de edad y género",
+    "Probar una aplicación de voz con hablantes de muchos acentos y patrones de habla",
+    "Someter un modelo a pruebas de estrés con entradas inusuales y adversarias"
    ],
    "columns": [
     "Equidad",
     "Inclusión",
     "Confiabilidad y seguridad"
    ],
-   "explanation": "El diseño para la mayor gama de usuarios es la inclusión. Comparar los resultados en grupos sensibles es un control de equidad. El análisis de comportamiento bajo insumos inesperados o hostiles es la fiabilidad y la seguridad."
+   "explanation": "Diseñar para el mayor número posible de usuarios es inclusión. Comparar resultados entre grupos sensibles es una comprobación de equidad. Probar el comportamiento ante entradas inesperadas u hostiles corresponde a confiabilidad y seguridad."
   },
   "AI901-T1-047": {
-   "stem": "Un chatbot afirma con confianza una política de reembolso que la empresa nunca tuvo. ¿Cuál es la mejor manera de reducir esto?",
+   "stem": "Un chatbot afirma con seguridad una política de reembolsos que la empresa nunca tuvo. ¿Cuál es la mejor manera de reducir este problema?",
    "options": [
-    "Aumente la temperatura para que explore más respuestas",
-    "Añada algunos ejemplos de respuestas de reembolso cortés",
-    "Cambiar a un modelo con una ventana de contexto más grande y mantener el instrucción",
-    "Colocar el modelo añadiendo el texto de política real al instrucción"
+    "Aumentar la temperatura para que explore más respuestas",
+    "Agregar unos pocos ejemplos de respuestas corteses sobre reembolsos",
+    "Cambiar a un modelo con una ventana de contexto mayor y conservar la instrucción",
+    "Fundamentar el modelo agregando el texto real de la política a la instrucción"
    ],
-   "explanation": "Dar los datos de base modelo, el texto de origen real, es una de las maneras más eficaces para obtener respuestas confiables. La temperatura superior añade aleatoriedad, y una ventana de contexto más grande no hace nada si los hechos no están en él."
+   "explanation": "Proporcionar datos de fundamentación al modelo, es decir, el texto de la fuente real, es una de las formas más eficaces de obtener respuestas confiables. Una temperatura mayor agrega aleatoriedad y una ventana de contexto más grande no ayuda si no contiene los hechos."
   },
   "AI901-T1-048": {
-   "stem": "¿Qué dos maneras puedes añadir herramientas personalizadas a un agente de Foundry? (Elija dos.)",
+   "stem": "¿Qué dos maneras permiten agregar herramientas personalizadas a un agente Foundry? (Elige dos opciones).",
    "options": [
-    "Subir un nuevo modelo base",
+    "Cargar un modelo base nuevo",
     "Conectar un servidor MCP",
-    "Aumentar la cuota de tokens por minuto del despliegue",
-    "Describa una API con una especta OpenAPI"
+    "Aumentar la cuota de tokens por minuto de la implementación",
+    "Describir una API mediante una especificación OpenAPI"
    ],
-   "explanation": "Además de herramientas incorporadas, Foundry le permite añadir herramientas personalizadas a través de funciones, OpenAPI specs y servidores MCP. La carga de un modelo o cuota de crianza no añade una herramienta."
+   "explanation": "Además de las herramientas integradas, Foundry permite agregar herramientas personalizadas mediante funciones, especificaciones OpenAPI y servidores MCP. Cargar un modelo o aumentar la cuota no agrega ninguna herramienta."
   },
   "AI901-T1-049": {
-   "stem": "Un escritorio de ayuda quiere una breve recaptura de un largo hilo de tickets que mantiene algunas de las oraciones originales palabra por palabra. ¿Qué tipo de resumen es este?",
+   "stem": "Un equipo de soporte quiere un resumen breve de una conversación extensa sobre un ticket que conserve algunas oraciones originales palabra por palabra. ¿Qué tipo de resumen es?",
    "options": [
-    "Sumas extractivas",
-    "Entidades que vinculan",
+    "Resumen extractivo",
+    "Vinculación de entidades",
     "Extracción de frases clave",
-    "Sumasificación abstracta"
+    "Resumen abstractivo"
    ],
-   "explanation": "La sumaria extractiva selecciona frases clave del texto y las mantiene como escritas. La sumamarización abstracta escribe nuevas frases que no se copian del original."
+   "explanation": "El resumen extractivo selecciona oraciones clave del texto y las conserva tal como se escribieron. El resumen abstractivo redacta oraciones nuevas que no se copian del original."
   },
   "AI901-T1-050": {
-   "stem": "Un desarrollador abre un proyecto en el portal Foundry y quiere charlar con gpt-5-mini a través de un despliegue. ¿Qué debe ocurrir primero?",
+   "stem": "Un desarrollador abre un proyecto en el portal Foundry y quiere conversar con gpt-5-mini mediante una implementación. ¿Qué debe ocurrir primero?",
    "options": [
-    "Implementar el modelo al proyecto",
+    "Implementar el modelo en el proyecto",
     "Crear un contenedor de agente hospedado",
-    "Publicar el proyecto a Microsoft Teams",
-    "Fina el modelo de datos de la empresa"
+    "Publicar el proyecto en Microsoft Teams",
+    "Ajustar el modelo con datos de la empresa"
    ],
-   "explanation": "Para llamar a un modelo a través de un despliegue lo implementa primero, eligiendo un tipo de implementación. El ajuste de las multas y los agentes son extras opcionales. (El acceso instantáneo, en vista previa, puede saltar el despliegue para algunos modelos.)"
+   "explanation": "Para llamar a un modelo mediante una implementación debes implementarlo primero y elegir un tipo de implementación. El ajuste fino y los agentes son complementos opcionales. (El acceso instantáneo, en versión preliminar, permite omitir la implementación para algunos modelos)."
   },
   "AI901-T2-001": {
-   "stem": "Una plataforma de blogs quiere una lista corta de los temas principales en cada post, como \"autores eléctricos\" y \"tarea de la batería\". ¿Qué técnica encaja?",
+   "stem": "Una plataforma de blogs quiere una lista breve de los temas principales de cada publicación, como «automóviles eléctricos» y «autonomía de la batería». ¿Qué técnica encaja?",
    "options": [
-    "Nombre de entidad",
-    "Análisis de las tensiones",
-    "Detección de idiomas",
+    "Reconocimiento de entidades con nombre",
+    "Análisis de sentimiento",
+    "Detección de idioma",
     "Extracción de frases clave"
    ],
-   "explanation": "La extracción de frases clave evalúa el texto y devuelve sus conceptos principales como una lista de frases. La actitud de la tasa de concentración y la tasa de minería de opinión en su lugar."
+   "explanation": "La extracción de frases clave evalúa el texto y devuelve sus conceptos principales como una lista de frases. El análisis de sentimiento y la minería de opiniones evalúan la actitud expresada."
   },
   "AI901-T2-002": {
-   "stem": "Las respuestas de un bot de apoyo se alejan de la política de retorno de la empresa. ¿Qué cambio rápido es más probable que lo mantengan exacto?",
+   "stem": "Las respuestas de un bot de soporte se apartan de la política de devoluciones de la empresa. ¿Qué cambio de instrucción tiene más probabilidades de mantenerlas precisas?",
    "options": [
-    "Eleve la temperatura para que considere más respuestas",
-    "Cambiar a un modelo más grande y dejar el instrucción sin cambios",
-    "Añadir ejemplos de saludos cordiales",
-    "Agregue el texto de política al instrucción y diga al modelo que responda sólo de él"
+    "Aumentar la temperatura para que considere más respuestas",
+    "Cambiar a un modelo más grande y dejar la instrucción sin cambios",
+    "Agregar unos pocos ejemplos de saludos amigables",
+    "Agregar el texto de la política a la instrucción e indicar al modelo que responda solo a partir de ella"
    ],
-   "explanation": "Proporcionar datos de base y limitar respuestas a ella es una de las maneras más eficaces para obtener respuestas confiables. Decir el modelo para tener confianza no lo hace correcto."
+   "explanation": "Proporcionar datos de fundamentación y limitar las respuestas a ellos es una de las formas más eficaces de obtener respuestas confiables. Decirle al modelo que responda con seguridad no hace que sus respuestas sean correctas."
   },
   "AI901-T2-003": {
    "stem": "¿Qué limita la ventana de contexto de un modelo?",
    "options": [
-    "Cuántos días el modelo recuerda los chats pasados",
-    "¿Cuántos idiomas se entrenó el modelo?",
-    "Cuantas tokens de entrada y salida puede manejar en una sola solicitud",
-    "¿Cuántos usuarios separados pueden llamar al modelo desplegado al mismo tiempo"
+    "Cuántos días recuerda el modelo los chats anteriores",
+    "En cuántos idiomas se entrenó el modelo",
+    "Cuántos tokens de entrada y salida puede manejar en una solicitud",
+    "Cuántos usuarios diferentes pueden llamar simultáneamente al modelo implementado"
    ],
-   "explanation": "La ventana contextual es el número máximo de tokens que el modelo puede tener en cuenta para una solicitud, el instrucción más lo que genera. No es un límite para los usuarios, la memoria entre sesiones o idiomas."
+   "explanation": "La ventana de contexto es el número máximo de tokens que el modelo puede tener en cuenta en una solicitud, tanto los de la instrucción como los que genera. No limita el número de usuarios, la memoria entre sesiones ni los idiomas."
   },
   "AI901-T2-004": {
-   "stem": "Una empresa ya ejecuta código de agente construido con LangGraph y quiere que Foundry lo aloje con un endpoint gestionado y escalar. ¿Qué tipo de agente encaja?",
+   "stem": "Una empresa ya ejecuta código de agentes creado con LangGraph y quiere que Foundry lo aloje con un punto de conexión y escalado administrados. ¿Qué tipo de agente encaja?",
    "options": [
-    "Un agente anfitrión",
-    "Implementación de desarrolladores",
-    "Despliegue global de lotes",
-    "Un agente rápido"
+    "Un agente hospedado",
+    "Implementación Developer",
+    "Implementación Global Batch",
+    "Un agente de instrucciones"
    ],
-   "explanation": "Los agentes hospedados ejecutan su propio código y marco, como Microsoft Agent Framework o LangGraph, como un contenedor con un punto final gestionado, escalado e identidad."
+   "explanation": "Los agentes hospedados ejecutan tu propio código y marco, como Microsoft Agent Framework o LangGraph, en un contenedor con punto de conexión, escalado e identidad administrados."
   },
   "AI901-T2-005": {
-   "stem": "Un asistente de triage médico realiza bien en pruebas pero da consejos deficientes para las condiciones raras que rara vez vio en sus datos de entrenamiento. ¿Qué principio afecta más a esta debilidad?",
+   "stem": "Un asistente de triaje médico funciona bien en pruebas, pero da consejos deficientes en afecciones raras que apenas encontró en sus datos de entrenamiento. ¿A qué principio afecta más esta limitación?",
    "options": [
     "Transparencia",
-    "Rendición de cuentas",
+    "Responsabilidad",
     "Privacidad y seguridad",
     "Confiabilidad y seguridad"
    ],
-   "explanation": "La fiabilidad y la seguridad significa que un sistema se comporta según lo diseñado en toda la gama de condiciones que encuentra. El desempeño en los insumos rara vez vistos es un problema de fiabilidad que el análisis de errores pretende encontrar."
+   "explanation": "La confiabilidad y seguridad significa que un sistema se comporta según su diseño en las distintas condiciones que encuentra. El bajo rendimiento ante entradas poco frecuentes es un problema de confiabilidad que el análisis de errores busca detectar."
   },
   "AI901-T2-006": {
-   "stem": "¿Qué herramienta le permite utilizar la mayoría de las características Azure Speech de la línea de comandos sin código de escritura?",
+   "stem": "¿Qué herramienta permite utilizar la mayoría de las funciones de Azure Speech desde la línea de comandos sin escribir código?",
    "options": [
-    "Speech CLI",
+    "CLI de Speech",
     "Content Understanding Studio",
-    "Foundry SDK for Java",
+    "SDK de Foundry para Java",
     "Azure Storage Explorer"
    ],
-   "explanation": "El Speech CLI expone la mayoría de las funciones de Speech SDK de la línea de comandos sin código. Las API de Speech SDK y REST son las opciones de codificación."
+   "explanation": "La CLI de Speech ofrece la mayoría de las funciones del SDK de Speech desde la línea de comandos sin escribir código. El SDK de Speech y las API REST son las opciones para programación."
   },
   "AI901-T2-007": {
-   "stem": "Un revisor quiere ver exactamente de dónde vino cada valor extraído en una página de contrato. ¿Qué característica de Entendimiento de Contenido proporciona esto?",
+   "stem": "Un revisor quiere ver exactamente de qué parte de la página de un contrato procede cada valor extraído. ¿Qué función de Content Understanding ofrece esto?",
    "options": [
-    "SUMEN DE SUMEN DE SUS",
-    "Fundamentación",
+    "Síntesis de voz",
+    "Fundamentación (grounding)",
     "Tokens de contextualización",
     "Segmentación"
    ],
-   "explanation": "El origen identifica la región específica en el contenido donde se extrajo o generó cada valor, por lo que una persona puede rastrearlo de nuevo a la fuente y comprobarlo."
+   "explanation": "La fundamentación identifica la región específica del contenido de la que se extrajo o generó cada valor, para que una persona pueda remontarse a la fuente y comprobarlo."
   },
   "AI901-T2-008": {
-   "stem": "Una aplicación de visión pasa enlaces de imagen de una cuenta de almacenamiento que sólo es accesible a través de un punto final privado, y las solicitudes fallan. ¿Por qué?",
+   "stem": "Una aplicación de visión envía enlaces a imágenes de una cuenta de almacenamiento accesible solo mediante un punto de conexión privado y las solicitudes fallan. ¿Por qué?",
    "options": [
-    "El modelo no puede leer imágenes PNG desde el almacenamiento",
-    "Image URLs debe utilizar el ajuste de alto detalle",
-    "La solicitud necesita un despliegue de lotes",
-    "Image URLs debe ser accesible públicamente"
+    "El modelo no puede leer imágenes PNG del almacenamiento",
+    "Las URL de imágenes deben utilizar el valor high de detail",
+    "La solicitud necesita una implementación Batch",
+    "Las URL de las imágenes deben ser accesibles públicamente"
    ],
-   "explanation": "Microsoft señala que las URL de la imagen deben ser accesibles públicamente; endpoint privado, VNet y firewall URLs restringidos no son compatibles. Un archivo local se puede enviar como base64 en su lugar."
+   "explanation": "Microsoft señala que las URL de imágenes deben ser accesibles públicamente. No se admiten URL restringidas por puntos de conexión privados, redes virtuales ni firewall. Un archivo local puede enviarse en base64."
   },
   "AI901-T2-009": {
-   "stem": "Una aplicación de aprendizaje de idiomas escucha a un estudiante leer una frase y puntua lo precisa y fluida que sonaba. ¿Qué característica del discurso hace esto?",
+   "stem": "Una aplicación de aprendizaje de idiomas escucha a un estudiante leer una oración y puntúa la precisión y fluidez de su pronunciación. ¿Qué función de voz lo hace?",
    "options": [
     "Traducción de voz",
-    "Discurso a la transcripción de texto",
-    "Texto para el discurso avatar",
-    "Evaluación de la denuncia"
+    "Transcripción de voz a texto",
+    "Avatar de texto a voz",
+    "Evaluación de pronunciación"
    ],
-   "explanation": "Evaluación de la pronunciación evalúa el audio hablado y da retroalimentación sobre la precisión y la fluidez, un escenario común de aprendizaje de idiomas para Azure Speech."
+   "explanation": "La evaluación de pronunciación analiza audio hablado y proporciona comentarios sobre precisión y fluidez, un uso habitual de Azure Speech en el aprendizaje de idiomas."
   },
   "AI901-T2-010": {
-   "stem": "Un instrucción termina con \"Aquí hay una lista de puntos claves con balas\" seguido de una dash. ¿Cómo se llama esta técnica?",
+   "stem": "Una instrucción termina con «Aquí tienes una lista con viñetas de los puntos clave:» seguida de un guion. ¿Cómo se llama esta técnica?",
    "options": [
     "Aumentar la temperatura",
-    "Priming la salida con un cue",
-    "Basando el modelo con datos de origen",
-    "Aprendizaje caliente"
+    "Preparar la salida mediante una señal",
+    "Fundamentar el modelo con datos de la fuente",
+    "Aprendizaje con pocos ejemplos"
    ],
-   "explanation": "Una señal, unas palabras al final de un instrucción, prepara el modelo para continuar en la forma deseada, como una lista de balas."
+   "explanation": "Una señal, unas pocas palabras al final de una instrucción, predispone al modelo a continuar en el formato deseado, como una lista con viñetas."
   },
   "AI901-T2-011": {
    "stem": "Un desarrollador debe elegir un modelo para un chatbot de receipt escaneado que responda a preguntas sobre la foto que un usuario carga. ¿Qué capacidad debe tener el modelo?",

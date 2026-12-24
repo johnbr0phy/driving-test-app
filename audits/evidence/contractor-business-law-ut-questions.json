@@ -3003,14 +3003,43 @@
       "author": "writer-contractor-ms-sc-ut",
       "citations": [
         {
-          "claim": "Day laborers rank first.",
+          "claim": "Mid-size claims need 175%.",
           "url": "https://le.utah.gov/xcode/Title38/Chapter1A/C38-1a_1800010118000101.pdf",
           "edition": "Utah Code Title 38, Chapter 1a, as amended through the 2026 General Session",
-          "locator": "38-1a-703",
-          "quote": "(1) subcontractors who are laborers or mechanics working by the day or piece, but who have not furnished materials; (2) all other subcontractors and all materialmen; and (3) original contractors."
+          "locator": "38-1a-804(2)(c)(ii)(B)",
+          "quote": "if the lien claim is for at least $15,000 but less than $25,000;"
+        },
+        {
+          "claim": "The rate for that band is 175%.",
+          "url": "https://le.utah.gov/xcode/Title38/Chapter1A/C38-1a_1800010118000101.pdf",
+          "edition": "Utah Code Title 38, Chapter 1a, as amended through the 2026 General Session",
+          "locator": "38-1a-804(2)(c)(ii)(B)",
+          "quote": "175% of the amount claimed by the claimant under the preconstruction or construction lien"
+        },
+        {
+          "claim": "Claims of $25,000 or more need 150%.",
+          "url": "https://le.utah.gov/xcode/Title38/Chapter1A/C38-1a_1800010118000101.pdf",
+          "edition": "Utah Code Title 38, Chapter 1a, as amended through the 2026 General Session",
+          "locator": "38-1a-804(2)(c)(ii)(A)",
+          "quote": "150% of the amount claimed by the claimant under the preconstruction or construction lien or as determined under Subsection (7), if the lien claim is for $25,000 or more;"
+        },
+        {
+          "claim": "Claims under $15,000 need 200%.",
+          "url": "https://le.utah.gov/xcode/Title38/Chapter1A/C38-1a_1800010118000101.pdf",
+          "edition": "Utah Code Title 38, Chapter 1a, as amended through the 2026 General Session",
+          "locator": "38-1a-804(2)(c)(ii)(C)",
+          "quote": "200% of the amount claimed by the claimant under the preconstruction or construction lien or as determined under Subsection (7), if the lien claim is for less than $15,000;"
         }
       ],
-      "calculations": []
+      "calculations": [
+        {
+          "expression": "20000*1.75",
+          "result": "35,000",
+          "format": "grouped-en",
+          "unit": "$",
+          "target": "answer"
+        }
+      ]
     },
     "CBLUT-UTLIEN-009": {
       "author": "writer-contractor-ms-sc-ut",

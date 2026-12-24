@@ -1262,82 +1262,82 @@
    ]
   },
   "SAA-T2-061": {
-   "stem": "¿Qué características hacen que un clúster Amazon Aurora resiliente dentro de una región? (Elija dos.)",
-   "explanation": "El almacenamiento de Aurora mantiene seis copias a través de tres AZs y se cura a sí mismo, y si el escritor falla una réplica de Aurora en otra AZ es promovido, generalmente en menos de un minuto. instantáneas manuales semanales perderían hasta una semana de datos.",
+   "stem": "¿Qué características hacen que un clúster de Amazon Aurora sea resiliente dentro de una región? (Elige dos).",
+   "explanation": "El almacenamiento de Aurora conserva seis copias en tres AZ y se repara automáticamente. Si falla la instancia de escritura, se promueve una réplica de Aurora en otra AZ, normalmente en menos de un minuto. Las instantáneas manuales semanales podrían perder hasta una semana de datos.",
    "options": [
-    "Aurora Replicas en otros AZs promovidos por el fracaso",
-    "Un único ejemplo de DB con todo su almacenamiento guardado en un solo AZ",
-    "Volumen de la tienda de instalación que contiene los archivos de datos",
-    "Seis copias de los datos almacenados en tres AZs",
-    "instantáneas manuales tomadas una vez por semana"
+    "Réplicas de Aurora en otras AZ que se promueven si se produce un fallo",
+    "Una única instancia de base de datos con todo su almacenamiento en una sola AZ",
+    "Volúmenes del almacén de instancias que contienen los archivos de datos",
+    "Seis copias de los datos almacenadas en tres AZ",
+    "Instantáneas tomadas manualmente una vez por semana"
    ]
   },
   "SAA-T2-062": {
-   "stem": "Un proceso de datos descarga objetos multi-GB de Amazon S3 y está limitado por la velocidad de descarga de un solo flujo. ¿Qué acciones mejora la rentabilidad? (Elija dos.)",
-   "explanation": "Los GETs de rango medio dividen un objeto en rangos que se recogen en paralelo, y conexiones más paralelas agregan rendimiento agregado. Versioning y MFA Eliminar son características de protección de datos, y Deep Archive necesita horas para restaurar.",
+   "stem": "Una canalización de datos descarga objetos de varios GB desde Amazon S3 y está limitada por la velocidad de descarga de un solo flujo. ¿Qué acciones mejoran el rendimiento de transferencia? (Elige dos).",
+   "explanation": "Las solicitudes GET por intervalos de bytes dividen un objeto en intervalos recuperados en paralelo, y más conexiones paralelas aumentan el rendimiento total de transferencia. Versioning y MFA Delete son características de protección de datos, y Deep Archive necesita horas para restaurar.",
    "options": [
-    "Habilitar MFA Eliminar en el bucket de fuente",
-    "Mueva los objetos a S3 Glacier Deep Archive para leer más rápido",
-    "Ejecute conexiones más paralelas del cliente",
-    "Enciende S3 Versioning en el bucket de fuente",
-    "Use fetches byte-range para descargar partes en paralelo"
+    "Habilitar MFA Delete en el bucket de origen",
+    "Mover los objetos a S3 Glacier Deep Archive para leer más rápido",
+    "Ejecutar más conexiones paralelas desde el cliente",
+    "Activar S3 Versioning en el bucket de origen",
+    "Usar peticiones por intervalos de bytes para descargar partes en paralelo"
    ]
   },
   "SAA-T2-063": {
-   "stem": "Una aplicación web dinámica en una Región sirve a los usuarios de todo el mundo.¿Qué pasos mejoran su experiencia sin desplegarse en más Regiones? (Elija dos.)",
-   "explanation": "CloudFront caches activos estáticos en el borde y también acelera solicitudes dinámicas y sin escala al terminar TLS cerca del usuario y utilizar conexiones persistentes sobre la red AWS al origen. Una base de datos pública y ninguna TLS son fallos de seguridad.",
+   "stem": "Una aplicación web dinámica en una región presta servicio a usuarios de todo el mundo. ¿Qué pasos mejoran su experiencia sin desplegarla en más regiones? (Elige dos).",
+   "explanation": "CloudFront almacena recursos estáticos en caché en ubicaciones de borde y también acelera solicitudes dinámicas sin caché al terminar TLS cerca del usuario y usar conexiones persistentes a través de la red de AWS hasta el origen. Una base de datos pública y la ausencia de TLS son fallos de seguridad.",
    "options": [
-    "Apaga TLS para que las páginas se carguen con menos viajes redondos",
-    "Mueva la base de datos en una subred pública para un acceso más rápido",
-    "Ponga CloudFront delante del ALB al contenido estático de caché",
-    "Utilice CloudFront para contenido dinámico sobre la columna vertebral de AWS",
-    "Reemplazar el ALB con una sola instancia EC2 más grande"
+    "Desactivar TLS para que las páginas se carguen con menos recorridos de ida y vuelta",
+    "Mover la base de datos a una subred pública para acceder más rápido",
+    "Colocar CloudFront delante del ALB para almacenar contenido estático en caché",
+    "Usar CloudFront para contenido dinámico a través de la red troncal de AWS",
+    "Reemplazar el ALB por una única instancia EC2 más grande"
    ]
   },
   "SAA-T2-064": {
-   "stem": "¿Qué opciones de diseño hacen una aplicación multi-tier más acoplada? (Elija dos.)",
-   "explanation": "Los puestos y los autobuses de eventos permiten que los productores y los consumidores trabajen de forma independiente, y los balanceadores de carga ocultan casos individuales detrás de un punto final para que los casos puedan venir y ir.",
+   "stem": "¿Qué decisiones de diseño reducen el acoplamiento de una aplicación de varias capas? (Elige dos).",
+   "explanation": "Las colas y buses de eventos permiten que productores y consumidores trabajen de forma independiente, y los balanceadores de carga ocultan las instancias individuales detrás de un único punto de conexión para que puedan agregarse o eliminarse. Las IP fijas en el código y los archivos locales compartidos vinculan los componentes a servidores específicos.",
    "options": [
-    "Hardcode la dirección IP privada de cada servidor de downstream",
-    "Que cada tier llame al siguiente sincronalmente y espere",
-    "Comunicar entre los niveles a través de colas o autobuses de eventos",
-    "Ponga un balanceador de carga delante de las instancias de cada nivel",
-    "Almacene todo estado compartido en archivos locales en un caso"
+    "Fijar en el código la dirección IP privada de cada servidor posterior",
+    "Hacer que cada capa llame a la siguiente de forma síncrona y espere la respuesta",
+    "Comunicar las capas mediante colas o buses de eventos",
+    "Colocar un balanceador de carga delante de las instancias de cada capa",
+    "Almacenar todo el estado compartido en archivos locales de una instancia"
    ]
   },
   "SAA-T2-065": {
-   "stem": "Un bucket S3 ha crecido a 500 TB, con muchas versiones antiguas de objetos y subidas incompletas de multiparte. ¿Qué reglas de ciclo de vida han reducido el costo? (Elija dos.)",
-   "explanation": "Las versiones no periódicas y las partes de carga multiparte incompleta se facturan como almacenamiento, y las reglas del ciclo de vida pueden expirar versiones y abortar automáticamente las cargas de establo.",
+   "stem": "Un bucket de S3 ha crecido hasta 500 TB, con numerosas versiones antiguas de objetos y cargas multiparte incompletas abandonadas. ¿Qué reglas de ciclo de vida reducen costos? (Elige dos).",
+   "explanation": "Las versiones no actuales y las partes de cargas multiparte incompletas se facturan como almacenamiento. Las reglas de ciclo de vida pueden hacer expirar versiones y cancelar cargas antiguas automáticamente. La replicación duplica el almacenamiento y Object Lock impide la eliminación.",
    "options": [
-    "Encienda S3 Object Lock en modo de cumplimiento para cada objeto en el bucket",
-    "Abortar cargas incompletas de multiparte después de unos días",
-    "Enciende la replicación de la región cruzada a un segundo bucket",
-    "Activa la S3 Transfer Acceleration para todo el bucket",
-    "Expire versiones de objetos no corrientes después de un número de días"
+    "Activar S3 Object Lock en modo de cumplimiento para cada objeto del bucket",
+    "Cancelar las cargas multiparte incompletas después de unos días",
+    "Activar la replicación entre regiones hacia un segundo bucket",
+    "Activar S3 Transfer Acceleration para todo el bucket",
+    "Hacer expirar versiones no actuales de objetos tras un número definido de días"
    ]
   },
   "SAA-D-001": {
-   "stem": "¿Qué significa escalar para un tier en la web en Amazon EC2?",
-   "explanation": "Escalar hacia fuera (calado horizontal) añade casos, que se combinan con el equilibrio de carga y escalado automático. Cambiar a un tipo de instancia más grande es escalar hacia arriba, que tiene un techo duro y generalmente significa tiempo de inactividad.",
+   "stem": "¿Qué significa escalar horizontalmente una capa web en Amazon EC2?",
+   "explanation": "El escalado horizontal (scale out) agrega instancias, lo que se combina con el balanceo de carga y Auto Scaling. Cambiar a un tipo de instancia mayor es escalado vertical (scale up), que tiene un límite máximo y normalmente implica tiempo de inactividad.",
    "options": [
-    "Aumentar la IOPS del volumen de EBS de la instancia",
-    "Añadiendo más casos detrás del balanceador de carga",
+    "Aumentar las IOPS del volumen EBS de la instancia",
+    "Agregar más instancias detrás del balanceador de carga",
     "Cambiar a un tipo de instancia con más memoria",
-    "Mover la instancia a otra zona de disponibilidad (AZ)"
+    "Mover la instancia a otra AZ"
    ]
   },
   "SAA-D-002": {
    "stem": "¿Por qué AWS recomienda implementar en múltiples Zonas de Disponibilidad?",
-   "explanation": "Cada AZ tiene poder independiente, refrigeración y networking y se encuentra a una distancia significativa de los demás dentro de la Región, por lo que los fallos permanecen contenidos. Todos los AZs de una Región están en la misma zona geográfica.",
+   "explanation": "Cada AZ tiene suministro eléctrico, refrigeración y redes independientes y está a una distancia considerable de las demás dentro de la región, de modo que los fallos quedan contenidos. Todas las AZ de una región están en la misma área geográfica.",
    "options": [
     "Las zonas de disponibilidad están separadas físicamente, de modo que si una AZ falla, las demás siguen funcionando",
-    "Las solicitudes en más de una AZ siempre reciben un precio por hora más bajo",
-    "AZs están en diferentes países, que satisface cada regla de residencia de datos",
-    "Múltiples AZs eliminan la necesidad de tomar copias de seguridad de los datos de la aplicación"
+    "Las instancias en más de una AZ siempre reciben un precio por hora menor",
+    "Las AZ están en países distintos, lo que cumple todas las reglas de residencia de datos",
+    "Varias AZ eliminan la necesidad de respaldar los datos de la aplicación"
    ]
   },
   "SAA-D-003": {
-   "stem": "¿Qué servicio de almacenamiento presenta volúmenes de nivel de bloques que se adhieren a una sola instancia EC2 como un disco duro?",
+   "stem": "¿Qué servicio de almacenamiento proporciona volúmenes a nivel de bloques que se asocian a una sola instancia EC2 como un disco duro?",
    "explanation": "EBS proporciona volúmenes de almacenamiento de bloques para EC2. EFS y FSx son sistemas de archivos compartidos en la red, y S3 es almacenamiento de objetos accedido a través de una API.",
    "options": [
     "Amazon S3",
@@ -1347,8 +1347,8 @@
    ]
   },
   "SAA-D-004": {
-   "stem": "Una aplicación necesita un análisis de valor clave de un dígito milisegundos en cualquier escala, con un esquema flexible y sin servidores para administrar. ¿Qué base de datos se ajusta?",
-   "explanation": "DynamoDB es una base de datos de valor clave y documento sin servidor con un rendimiento constante de milisegundos de un dígito en cualquier escala. Redshift es para análisis, Neptune para gráficos.",
+   "stem": "Una aplicación necesita búsquedas de clave-valor con latencia de milisegundos de un solo dígito a cualquier escala, con un esquema flexible y sin servidores que administrar. ¿Qué base de datos es adecuada?",
+   "explanation": "DynamoDB es una base de datos sin servidor de clave-valor y documentos con rendimiento constante de milisegundos de un solo dígito a cualquier escala. Redshift es para análisis y Neptune para grafos.",
    "options": [
     "Amazon Redshift",
     "Amazon DynamoDB",
@@ -1358,22 +1358,22 @@
   },
   "SAA-D-005": {
    "stem": "Un equipo de 25 analistas necesita el mismo acceso sólo lectura a Amazon Athena y Amazon S3. ¿Cuál es la manera más simple de gestionar sus permisos?",
-   "explanation": "Las políticas adjuntas a un grupo IAM se aplican a cada miembro, por lo que añadir o eliminar un analista es un cambio único. (Con IAM Identity Center la misma idea es un conjunto de permiso asignado a un grupo.) Políticas de línea en cada usuario se distancia con el tiempo.",
+   "explanation": "Las políticas asociadas a un grupo de IAM se aplican a todos sus miembros, por lo que agregar o quitar un analista requiere un solo cambio. (Con IAM Identity Center, la misma idea se implementa mediante un conjunto de permisos asignado a un grupo). Las políticas insertadas en cada usuario tienden a divergir con el tiempo.",
    "options": [
     "Adjuntar la política al usuario raíz para que cada analista la herede",
-    "Dar a todos los analistas un usuario compartido de IAM y una contraseña compartida",
-    "Poner a los analistas en un grupo de IAM y adjuntar la política al grupo",
-    "Adjuntar la misma política de línea a cada uno de los 25 analistas uno por uno"
+    "Dar a todos los analistas un usuario de IAM y una contraseña compartidos",
+    "Colocar a los analistas en un grupo de IAM y asociar la política al grupo",
+    "Asociar la misma política insertada a cada uno de los 25 analistas, uno por uno"
    ]
   },
   "SAA-D-006": {
-   "stem": "Un grupo de seguridad permite que HTTPS de entrada de cualquier lugar, y todas sus reglas de salida han sido eliminadas. ¿Puede el caso enviar todavía respuestas a esos clientes HTTPS?",
-   "explanation": "Los grupos de seguridad siguen las conexiones, por lo que se permiten respuestas al tráfico en el límite permitido fuera independientemente de las reglas en el campo. La red ACLs es la capa apátrida que necesita reglas de puerto efímero.",
+   "stem": "Un grupo de seguridad permite HTTPS entrante desde cualquier lugar y se han eliminado todas sus reglas salientes. ¿Puede la instancia seguir enviando respuestas a esos clientes HTTPS?",
+   "explanation": "Los grupos de seguridad realizan el seguimiento de conexiones, por lo que se permiten las respuestas al tráfico entrante permitido independientemente de las reglas salientes. Las ACL de red son la capa sin estado que necesita reglas para puertos efímeros.",
    "options": [
-    "No, a menos que la red de subred ACL también permita que HTTPS salga de la red",
-    "No, cada paquete de respuesta necesita una regla de salida coincidente en el puerto 443",
-    "Sí, los grupos de seguridad son estacionarios y permiten el tráfico de retorno automáticamente",
-    "Sí, porque AWS Shield Standard permite automáticamente las respuestas"
+    "No, a menos que la ACL de red de la subred también permita HTTPS saliente",
+    "No, cada paquete de respuesta necesita una regla saliente correspondiente en el puerto 443",
+    "Sí, los grupos de seguridad tienen estado y permiten el tráfico de respuesta automáticamente",
+    "Sí, porque AWS Shield Standard permite las respuestas automáticamente"
    ]
   },
   "SAA-D-007": {
@@ -1387,8 +1387,8 @@
    ]
   },
   "SAA-D-008": {
-   "stem": "¿Qué opción de compra EC2 no tiene compromiso, facturas por segundo para Linux, y se adapta a cargas de trabajo a corto plazo, impredecibles que no pueden interrumpirse?",
-   "explanation": "On-Demand no necesita compromiso y no puede ser reclamado por AWS. Spot es más barato pero puede ser interrumpido, y Reserved Instances y Savings Plans necesitan un compromiso de uno o tres años.",
+   "stem": "¿Qué opción de compra de EC2 no exige compromiso, factura por segundo para Linux y es adecuada para cargas de trabajo impredecibles y de corta duración que no pueden interrumpirse?",
+   "explanation": "Las instancias bajo demanda no requieren compromiso y AWS no puede recuperarlas como las de spot. Spot es más económico, pero puede interrumpirse. Las instancias reservadas y Savings Plans requieren un compromiso de uno o tres años.",
    "options": [
     "Standard Reserved Instances",
     "Savings Plans",
@@ -1397,23 +1397,23 @@
    ]
   },
   "SAA-D-009": {
-   "stem": "Los consumidores encuestan una cola SQS en un bucle ajustado y la mayoría de los recibes regresan vacíos, agregando coste. ¿Qué ajuste reduce las respuestas vacías?",
-   "explanation": "La votación larga hace una solicitud de recepción esperar hasta 20 segundos para que un mensaje llegue, que corta respuestas vacías y pide cargos. El tiempo de visibilidad y retención no afectan los receptores vacíos.",
+   "stem": "Los consumidores sondean una cola SQS en un bucle continuo y la mayoría de las solicitudes de recepción regresan vacías, aumentando el costo. ¿Qué ajuste reduce las respuestas vacías?",
+   "explanation": "El sondeo prolongado hace que una solicitud de recepción espere hasta 20 segundos a que llegue un mensaje, lo que reduce las respuestas vacías y los cargos por solicitudes. El tiempo de espera de visibilidad y la retención no afectan a recepciones vacías.",
    "options": [
     "Cambiar la cola estándar a una cola FIFO",
-    "Permite una larga votación con una espera de 20 segundos",
-    "Establecer el período de retención de mensajes a 60 segundos",
-    "Bajar el tiempo de visibilidad a cero segundos"
+    "Habilitar el sondeo prolongado con una espera de 20 segundos",
+    "Establecer el período de retención de mensajes en 60 segundos",
+    "Reducir el tiempo de espera de visibilidad a cero segundos"
    ]
   },
   "SAA-D-010": {
-   "stem": "¿Cuál estrategia de DR tiene el menor costo y el tiempo de recuperación más largo?",
-   "explanation": "El respaldo y la restauración sólo mantiene copias de seguridad en la ubicación de la DR y lo reconstruye todo después de un desastre, por lo que cuesta menos pero toma horas o más.",
+   "stem": "¿Qué estrategia de recuperación ante desastres tiene el menor costo y el mayor tiempo de recuperación?",
+   "explanation": "La copia de seguridad y restauración conserva solamente copias de seguridad en la ubicación de recuperación y reconstruye todo tras un desastre. Por tanto, cuesta menos, pero tarda horas o más. Activo-activo es la estrategia más costosa y se recupera casi instantáneamente.",
    "options": [
-    "Multi-site active/active",
-    "Retroceder y restaurar",
-    "Luz piloto",
-    "Armada caliente"
+    "Activo-activo en varias ubicaciones",
+    "Copia de seguridad y restauración",
+    "Luz piloto (pilot light)",
+    "Espera en caliente reducida (warm standby)"
    ]
   },
   "SAA-D-011": {

@@ -2,10 +2,10 @@
  "PCKS-GEN-001": {
   "question": "¿Qué exposición es un riesgo puro?",
   "optionA": "Resultado de una apuesta",
-  "optionB": "Daños al fuego en una casa de alquiler",
+  "optionB": "Daños por incendio en una vivienda de alquiler",
   "optionC": "Cambio en el precio de la reventa de una casa",
-  "optionD": "Regreso a una inversión empresarial",
-  "explanation": "El riesgo puro ofrece la posibilidad de pérdida o no pérdida. Un cambio en el precio de reventa también puede producir un beneficio, haciendo que la exposición especulativa."
+  "optionD": "Rendimiento de una inversión empresarial",
+  "explanation": "El riesgo puro ofrece la posibilidad de pérdida o de no pérdida. Un cambio en el precio de reventa también puede producir una ganancia, lo que convierte esa exposición en especulativa."
  },
  "PCKS-GEN-002": {
   "question": "Un incendio destruye un garaje asegurado. En términos de seguros, ¿cómo se clasifica el incendio en sí?",
@@ -40,20 +40,20 @@
   "explanation": "El riesgo por descuido surge cuando tener seguro fomenta la negligencia. Exagerar la pérdida o simular un robo implica deshonestidad, un riesgo moral. Instalar cerraduras reduce el riesgo."
  },
  "PCKS-GEN-006": {
-  "question": "¿Qué prevé la ley de grandes números como un conjunto de riesgos independientes similares?",
+  "question": "¿Qué predice la ley de los grandes números a medida que crece un conjunto de riesgos independientes similares?",
   "optionA": "Menos reclamaciones en total",
   "optionB": "Menos daños por reclamación",
   "optionC": "Pérdidas medias más estables",
   "optionD": "Menor pérdida prevista por póliza",
-  "explanation": "A medida que crece la piscina, la pérdida promedio por exposición tiende hacia el promedio esperado. Agregar riesgos similares mejora la predicción sin reducir la pérdida esperada de cada póliza."
+  "explanation": "A medida que crece el conjunto, la pérdida media por exposición tiende hacia el promedio esperado. Añadir riesgos similares mejora la predicción sin reducir la pérdida esperada de cada póliza."
  },
  "PCKS-GEN-007": {
-  "question": "Una inundación puede dañar cada casa en la cartera de un asegurador. ¿Qué condición para la insurabilidad sufre?",
+  "question": "Una sola inundación puede dañar todas las viviendas de la cartera de una aseguradora. ¿Qué condición de asegurabilidad se ve afectada?",
   "optionA": "Pérdidas mensurables",
   "optionB": "Exposiciones similares",
   "optionC": "Exposiciones independientes",
   "optionD": "Pérdidas accidentales",
-  "explanation": "Cuando un evento afecta a muchas viviendas, las pérdidas están correlacionadas. Añadiendo casas más similares en el mismo llanura de inundación no hace mucho para propagar ese riesgo."
+  "explanation": "Cuando un mismo evento afecta a muchas viviendas, las pérdidas están correlacionadas. Añadir más viviendas similares en la misma llanura de inundación apenas distribuye ese riesgo."
  },
  "PCKS-GEN-008": {
   "question": "Una empresa decide no abrir un puesto de venta de fuegos artificiales por el riesgo de incendio. ¿Qué técnica de gestión del riesgo emplea?",
@@ -81,11 +81,11 @@
  },
  "PCKS-GEN-011": {
   "question": "¿Cuál es el objetivo de indemnización en el seguro de propiedad?",
-  "optionA": "Mejorar las normas actuales",
+  "optionA": "Financiar una mejora para cumplir las normas actuales",
   "optionB": "Restaurar la situación financiera anterior",
   "optionC": "Pagar el precio de compra original",
-  "optionD": "Coincide con el límite asegurado de la propiedad",
-  "explanation": "La indemnización tiene por objeto compensar la pérdida financiera real del asegurado. El límite de la póliza se limita al pago y puede exceder la pérdida."
+  "optionD": "Igualar el límite asegurado del bien",
+  "explanation": "La indemnización busca compensar al asegurado por su pérdida financiera real. El límite de la póliza fija el máximo que se puede pagar y puede ser superior a la pérdida."
  },
  "PCKS-GEN-012": {
   "question": "Una aseguradora ofrece un contrato estándar cuyas cláusulas solo se pueden aceptar o rechazar en bloque. ¿Qué tipo de contrato es?",
@@ -96,15 +96,15 @@
   "explanation": "La adhesión significa que una parte suministra los términos y la otra puede aceptarlos o rechazarlos. Un contrato aleatorio vincula el desempeño con un evento incierto."
  },
  "PCKS-GEN-013": {
-  "question": "Una prima de $800 podría no producir ninguna reclamación o un pago de fuego de $200,000. ¿Qué característica de contrato ilustra esto?",
+  "question": "Una prima de $800 podría no dar lugar a reclamación alguna o generar una indemnización por incendio de $200,000. ¿Qué característica del contrato ilustra?",
   "optionA": "Personal",
   "optionB": "Adhesión",
   "optionC": "Aleatorio",
   "optionD": "Unilateral",
-  "explanation": "Un contrato aleatorio depende de un evento incierto, por lo que los valores intercambiados pueden diferir enormemente. Unilateral describe qué parte hace una promesa ejecutable."
+  "explanation": "Un contrato aleatorio depende de un acontecimiento incierto, por lo que los valores intercambiados pueden diferir enormemente. Unilateral describe qué parte asume una promesa legalmente exigible."
  },
  "PCKS-GEN-014": {
-  "question": "¿Qué tipo de contrato intercambia un acto del solicitante para una promesa ejecutable del asegurador?",
+  "question": "¿Qué tipo de contrato intercambia un acto del solicitante por una promesa legalmente exigible de la aseguradora?",
   "optionA": "Ejecutado",
   "optionB": "Aleatorio",
   "optionC": "Bilateral",
@@ -117,7 +117,7 @@
   "optionB": "Partes con capacidad legal",
   "optionC": "Objeto lícito",
   "optionD": "Oferta y aceptación",
-  "explanation": "Consideración es lo que las partes intercambian. Oferta y aceptación establecen que las partes están de acuerdo con los términos."
+  "explanation": "La contraprestación es lo que las partes intercambian. La oferta y aceptación establecen que las partes acuerdan las condiciones."
  },
  "PCKS-GEN-016": {
   "question": "Un solicitante da una respuesta creída verdadera sin garantizar su exactitud. ¿Qué es esta declaración?",
@@ -128,20 +128,20 @@
   "explanation": "Las declaraciones reflejan lo que el solicitante cree cierto según su leal saber y entender. Una garantía exige que lo afirmado sea cierto, un criterio más estricto."
  },
  "PCKS-GEN-019": {
-  "question": "Un cliente se basa en las reiteradas garantías de un asegurador de que los pagos tardíos son aceptables. ¿Qué doctrina puede prohibir una negación de la fuga?",
+  "question": "Un cliente confía en las reiteradas garantías de una aseguradora de que los pagos tardíos son aceptables. ¿Qué doctrina puede impedir que se deniegue la cobertura por caducidad?",
   "optionA": "Rectificación del contrato",
   "optionB": "Rescisión",
   "optionC": "Subrogación",
   "optionD": "Impedimento legal (estoppel)",
-  "explanation": "Estoppel puede impedir que un asegurador tome una posición incompatible con las garantías sobre las que el asegurado se basa razonablemente en su detrimento. La rescisión deshacería el contrato."
+  "explanation": "El estoppel puede impedir que una aseguradora adopte una postura incompatible con las garantías en las que el asegurado confió razonablemente en su perjuicio. La rescisión desharía el contrato."
  },
  "PCKS-GEN-020": {
-  "question": "¿Cuál es el trabajo principal de un escritor?",
+  "question": "¿Cuál es la función principal de un suscriptor de seguros?",
   "optionA": "Seleccionar y clasificar riesgos",
   "optionB": "Establecer reservas de cartera",
   "optionC": "Investigar y resolver reclamaciones",
   "optionD": "Desarrollar tablas de clasificación",
-  "explanation": "Un subscriptor evalúa los riesgos individuales y decide si aceptarlos y en qué términos. Los Ajustadores manejan las reclamaciones."
+  "explanation": "Un suscriptor evalúa los riesgos individuales y decide si aceptarlos y en qué condiciones. Los ajustadores gestionan las reclamaciones."
  },
  "PCKS-GEN-021": {
   "question": "¿Cómo se llama la tendencia de las personas con una probabilidad de pérdida superior al promedio a buscar cobertura de seguro?",
@@ -152,52 +152,52 @@
   "explanation": "Hay selección adversa cuando las personas de mayor riesgo buscan cobertura con más interés que las de menor riesgo. La suscripción la contrarresta evaluando a los solicitantes y fijando tarifas adecuadas."
  },
  "PCKS-GEN-022": {
-  "question": "¿Qué es una tasa de seguro?",
+  "question": "¿Qué es una tarifa de seguro?",
   "optionA": "Pago máximo por pérdida",
   "optionB": "Comisión por póliza vendida",
-  "optionC": "Premium para el término completo",
+  "optionC": "Prima correspondiente a toda la vigencia",
   "optionD": "Precio por unidad de exposición",
-  "explanation": "Una tasa de precios de una unidad de exposición. Multiplicando la tasa por el número de unidades da la prima base."
+  "explanation": "Una tarifa determina el precio de una unidad de exposición. Multiplicarla por el número de unidades da la prima base."
  },
  "PCKS-GEN-023": {
-  "question": "Un asegurador paga otro transportista para asumir parte de su exposición en una gran cuenta. ¿Qué es esto?",
+  "question": "Una aseguradora paga a otra aseguradora para que asuma parte de su exposición al riesgo en una cuenta grande. ¿Qué es esto?",
   "optionA": "Autoseguro",
   "optionB": "Reaseguro",
   "optionC": "Coseguro",
   "optionD": "Subrogación",
-  "explanation": "La reaseguro permite al asegurador de ceder el riesgo y escribir cuentas más grandes. La coinsuranza es una cláusula de póliza sobre el asegurado que transporta límites adecuados, no una transferencia entre aseguradores."
+  "explanation": "El reaseguro permite a la aseguradora cedente distribuir el riesgo y suscribir cuentas más grandes. El coseguro es una cláusula de la póliza relativa al mantenimiento de límites adecuados por el asegurado, no una transferencia entre aseguradoras."
  },
  "PCKS-GEN-025": {
-  "question": "El contrato de agencia permite específicamente a un productor emitir carpetas. ¿Qué autoridad hace esta concesión?",
+  "question": "El contrato de agencia autoriza específicamente al agente a emitir contratos provisionales de seguro. ¿Qué autoridad le otorga?",
   "optionA": "Autoridad aparente",
   "optionB": "Autoridad expresa",
   "optionC": "Autoridad de emergencia",
   "optionD": "Autoridad implícita",
-  "explanation": "La autoridad expresa viene directamente de las instrucciones del asegurador. La autoridad implícita cubre las acciones que el agente entiende razonablemente esas instrucciones para permitir sin una subvención específica."
+  "explanation": "La autoridad expresa proviene directamente de las instrucciones de la aseguradora. La autoridad implícita abarca actos que el agente entiende razonablemente que esas instrucciones permiten sin una autorización específica."
  },
  "PCKS-GEN-026": {
-  "question": "Un asegurador conduce a un cliente a creer razonablemente que un productor puede vincular la cobertura a pesar de una restricción privada. ¿Qué autoridad puede surgir?",
+  "question": "Una aseguradora lleva razonablemente a un cliente a creer que un agente puede otorgar cobertura vinculante a pesar de una restricción privada. ¿Qué autoridad puede surgir?",
   "optionA": "Autoridad expresa",
   "optionB": "Autoridad delegada",
   "optionC": "Autoridad implícita",
   "optionD": "Autoridad aparente",
-  "explanation": "La autoridad aparente se basa en la creencia razonable de un cliente causada por la conducta del asegurador. La autoridad impliada descansa en la comprensión del agente de las instrucciones del asegurador."
+  "explanation": "La autoridad aparente se basa en la creencia razonable de un cliente causada por la actuación de la aseguradora. La autoridad implícita se basa en la interpretación del agente de las instrucciones de la aseguradora."
  },
  "PCKS-GEN-027": {
-  "question": "Cuando un agente cautivo emite un carpeta dentro del acuerdo de agencia, ¿quién representa el agente?",
-  "optionA": "Aplicante",
+  "question": "Cuando un agente cautivo emite un contrato provisional de seguro dentro del acuerdo de agencia, ¿a quién representa?",
+  "optionA": "Solicitante",
   "optionB": "Aseguradora",
-  "optionC": "Lender de hipoteca",
-  "optionD": "Interventor de minoristas",
+  "optionC": "Prestamista hipotecario",
+  "optionD": "Corredor minorista",
   "explanation": "Un agente cautivo actúa para el asegurador dentro de la autoridad que otorga. Un corredor que coloca la cobertura para un comprador tiene un papel diferente."
  },
  "PCKS-GEN-028": {
-  "question": "¿Qué proporciona un productor autorizado emitiendo un carpeta?",
+  "question": "¿Qué proporciona un agente autorizado al emitir un contrato provisional de seguro (binder)?",
   "optionA": "Una oferta de renovación firme",
   "optionB": "Una enmienda de póliza permanente",
   "optionC": "Una prima final garantizada",
   "optionD": "Cobertura de seguro temporal",
-  "explanation": "Una carpeta proporciona cobertura a corto plazo mientras se prepara la póliza, y no garantiza la prima final ni la emisión de una póliza permanente."
+  "explanation": "Un contrato provisional proporciona cobertura a corto plazo mientras se prepara la póliza. No garantiza la prima final ni la emisión de una póliza permanente."
  },
  "PCKS-KSREG-001": {
   "question": "¿Cuánto tiempo es un término completo para el comisionado de seguros de Kansas?",
@@ -205,39 +205,39 @@
   "optionB": "Dos años",
   "optionC": "Seis años",
   "optionD": "Cuatro años",
-  "explanation": "Kansas elige a su comisionado por cuatro años. Una cita de mitad de período llena el mandato restante. (K.S.A. 40-106)"
+  "explanation": "Kansas elige a su comisionado por cuatro años. Un nombramiento durante el mandato cubre el período restante. (K.S.A. 40-106)"
  },
  "PCKS-KSREG-002": {
-  "question": "¿Qué debe servir el comisionado de Kansas a un agente antes de una audiencia de prácticas comerciales injustas?",
-  "optionA": "Orden de cesar y desistir",
+  "question": "¿Qué debe notificar el comisionado de Kansas a un agente antes de una audiencia por prácticas comerciales desleales?",
+  "optionA": "Orden de cese y desistimiento",
   "optionB": "Declaración de los cargos",
   "optionC": "Aviso de suspensión de licencias",
   "optionD": "Orden de restitución del consumidor",
-  "explanation": "El comisionado hace los cargos antes de celebrar una audiencia. Una decisión sobre la restitución viene después de las conclusiones. (K.S.A. 40-2406)"
+  "explanation": "El comisionado notifica los cargos antes de celebrar una audiencia. Una decisión sobre la restitución se toma después de las conclusiones. (K.S.A. 40-2406)"
  },
  "PCKS-KSREG-003": {
-  "question": "Después de encontrar una práctica injusta, ¿qué remedio puede el comisionado de Kansas ordenar a los consumidores afectados?",
+  "question": "Tras determinar que existe una práctica desleal, ¿qué reparación puede ordenar el comisionado de Kansas para los consumidores afectados?",
   "optionA": "Renuncia de deducibles futuros",
   "optionB": "Prórroga de las condiciones de póliza",
   "optionC": "Reembolso de primas",
   "optionD": "Aumento de los límites de cobertura",
-  "explanation": "El comisionado puede requerir un reembolso de prima o pago de dinero retenido. Una multa de licencia no devuelve fondos a un cliente. (K.S.A. 40-2407)"
+  "explanation": "El comisionado puede exigir la devolución de primas o el pago de dinero retenido. Una sanción sobre la licencia no devuelve fondos a un cliente. (K.S.A. 40-2407)"
  },
  "PCKS-KSREG-004": {
-  "question": "¿Quién representa un corredor de Kansas cuando se pone un riesgo bajo la definición legal?",
+  "question": "Según la definición legal, ¿a quién representa un corredor de Kansas cuando coloca un riesgo?",
   "optionA": "Reaseguradora",
-  "optionB": "Seguro",
+  "optionB": "Asegurado",
   "optionC": "Regulador estatal",
-  "optionD": "Seguros",
-  "explanation": "Un agente de la empresa ejerce cobertura en nombre del asegurado. En cambio, un agente de la empresa actúa en nombre del transportista. (K.S.A. 40-4902)"
+  "optionD": "Aseguradora",
+  "explanation": "Un corredor coloca cobertura en nombre del asegurado. En cambio, un agente de compañía actúa en nombre de la aseguradora. (K.S.A. 40-4902)"
  },
  "PCKS-KSREG-005": {
   "question": "Un agente de Kansas aconseja a un comprador sobre exclusiones en una póliza que el agente vende. ¿Qué actividad es esta?",
   "optionA": "Negociación",
   "optionB": "Nombramiento",
-  "optionC": "Bajo escritura",
-  "optionD": "Convocatoria",
-  "explanation": "El asesoramiento directo sobre los términos del contrato material por alguien que vende o obtiene cobertura es negociación. La solicitud implica la petición de una solicitud. (K.S.A. 40-4902)"
+  "optionC": "Suscripción",
+  "optionD": "Promoción de la contratación de seguros (solicitation)",
+  "explanation": "El asesoramiento directo sobre condiciones contractuales relevantes por quien vende u obtiene cobertura es negociación. La promoción de la contratación implica instar a una persona a presentar una solicitud. (K.S.A. 40-4902)"
  },
  "PCKS-KSREG-006": {
   "question": "¿Qué línea de Kansas cubre la responsabilidad legal por daños al edificio de otra persona?",
@@ -245,10 +245,10 @@
   "optionB": "Crédito",
   "optionC": "Accidentes y salud",
   "optionD": "Responsabilidad civil",
-  "explanation": "La propiedad cubre la responsabilidad por daños causados por lesiones o bienes. La cobertura de la propiedad protege contra la pérdida de la propiedad misma. (K.S.A. 40-4903)"
+  "explanation": "La responsabilidad civil cubre la responsabilidad por lesiones o daños materiales. El seguro de bienes protege contra pérdidas de los propios bienes. (K.S.A. 40-4903)"
  },
  "PCKS-KSREG-007": {
-  "question": "¿Quién debe designar una agencia de seguros de Kansas para supervisar el cumplimiento de las leyes de seguros?",
+  "question": "¿A quién debe designar una agencia de seguros de Kansas para supervisar el cumplimiento de las leyes de seguros?",
   "optionA": "Abogado de la empresa",
   "optionB": "Propietario de la mayoría",
   "optionC": "Director residente",
@@ -256,52 +256,52 @@
   "explanation": "Una entidad de negocios debe identificar un agente de seguros con licencia por nombre y dirección. La propiedad por sí sola no califica a alguien. (K.S.A. 40-4905)"
  },
  "PCKS-KSREG-008": {
-  "question": "¿Dónde puede Kansas verificar la licencia de seguro de un solicitante no residente bajo K.S.A. 40-4906?",
+  "question": "¿Dónde puede Kansas verificar la licencia de seguros de un solicitante no residente conforme a K.S.A. 40-4906?",
   "optionA": "Base de datos de los productores de NAIC",
   "optionB": "Listas de nombramientos de aseguradoras",
-  "optionC": "Archivos de personal del Organismo",
+  "optionC": "Archivos de personal de la agencia",
   "optionD": "Registros educativos continuos",
-  "explanation": "El comisionado puede utilizar la base de datos de productores mantenida por la NAIC o sus filiales o filiales. Un nombramiento muestra una relación con un transportista y no establece el estado actual de licencia."
+  "explanation": "El comisionado puede utilizar la base de datos de agentes que mantiene la NAIC o sus entidades afiliadas o subsidiarias. Un nombramiento demuestra una relación con una aseguradora y no acredita el estado vigente de la licencia."
  },
  "PCKS-KSREG-009": {
   "question": "Un agente no residente de Kansas se mueve entre otros estados. ¿Qué debe acompañar el cambio de dirección?",
   "optionA": "Carta de autorización del estado anterior",
-  "optionB": "Nuevo estado de casa certificación",
+  "optionB": "Certificación del nuevo estado de residencia",
   "optionC": "Formulario de nombramiento de sustitución",
-  "optionD": "Prueba de la educación permanente",
+  "optionD": "Prueba de educación continua",
   "explanation": "El agente debe presentar el cambio y proporcionar certificación del nuevo estado residente dentro de 30 días. Una carta de autorización del antiguo estado no establece el nuevo estado de residencia."
  },
  "PCKS-KSREG-010": {
   "question": "Un agente de Kansas entra en servicio militar activo. ¿Quién es elegible específicamente para una licencia temporal?",
   "optionA": "El empleado superior del agente",
-  "optionB": "Ajuste de reclamaciones de la Agencia",
-  "optionC": "Persona el agente designa",
+  "optionB": "Ajustador de reclamaciones de la agencia",
+  "optionC": "Persona designada por el agente",
   "optionD": "Director de la sucursal del asegurador",
   "explanation": "Un agente que entra en servicio militar activo puede nombrar a alguien para mantener el negocio en funcionamiento. El comisionado decide si emitir la licencia. (K.S.A. 40-4907)"
  },
  "PCKS-KSREG-011": {
   "question": "Un agente de Kansas muere. ¿Qué le pasa a la autoridad temporal cuando el representante vende el negocio?",
   "optionA": "Se transfiere al comprador",
-  "optionB": "Termina a la venta",
-  "optionC": "Dura la renovación",
+  "optionB": "Termina cuando se vende el negocio",
+  "optionC": "Dura hasta la renovación",
   "optionD": "Termina después de 30 días",
   "explanation": "La autoridad temporal no puede continuar después de que el propietario o representante personal disponga de la empresa. El comprador necesita autoridad independiente. (K.S.A. 40-4907)"
  },
  "PCKS-KSREG-012": {
   "question": "¿Quién puede patrocinar un licenciatario de Kansas temporal si el comisionado requiere un patrocinador?",
   "optionA": "Agente o asegurador autorizado",
-  "optionB": "Ejecutor o administrador de bienes",
+  "optionB": "Albacea o administrador de la herencia",
   "optionC": "Propietario o director de la agencia",
   "optionD": "Procurador o contador",
-  "explanation": "Un agente autorizado o un asegurador puede patrocinar al titular y asumir la responsabilidad por los actos del titular. Manejar una finca por sí sola no califica a un patrocinador. (K.S.A. 40-4907)"
+  "explanation": "Un agente con licencia o una aseguradora pueden patrocinar al titular y asumir responsabilidad por sus actos. Administrar una herencia por sí solo no habilita a alguien como patrocinador. (K.S.A. 40-4907)"
  },
  "PCKS-KSREG-013": {
-  "question": "¿Cuál es el mínimo habitual para la formación ética por mandato de dos años para los agentes residentes de Kansas PróC?",
+  "question": "¿Cuál es el mínimo habitual de formación en ética por período de dos años para los agentes residentes de Kansas de seguros de bienes y responsabilidad civil?",
   "optionA": "1 hora",
   "optionB": "6 horas",
   "optionC": "3 horas",
   "optionD": "4 horas",
-  "explanation": "Al menos tres de los 18 créditos de educación continua habituales deben cubrir la ética de seguros, y cuentan con el total. (K.S.A. 40-4903)"
+  "explanation": "Al menos tres de los 18 créditos habituales de educación continua deben cubrir la ética de seguros. Estos cuentan para el total. (K.S.A. 40-4903)"
  },
  "PCKS-KSREG-014": {
   "question": "Un curso de Kansas otorga un crédito de educación continua. ¿Qué tiempo mínimo de instrucción representa?",
@@ -317,15 +317,15 @@
   "optionB": "Cuatro años más",
   "optionC": "Un año más",
   "optionD": "Seis meses más",
-  "explanation": "Mantenga el registro del curso y el certificado de asistencia a través del resto del período actual y el próximo período de dos años. (K.S.A. 40-4903)"
+  "explanation": "Se deben conservar el registro del curso y el certificado de asistencia durante el resto del período actual y todo el período siguiente de dos años. (K.S.A. 40-4903)"
  },
  "PCKS-KSREG-016": {
-  "question": "El comisario de Kansas pregunta a un agente sobre una queja por el consumidor escrito. ¿Qué plazo de respuesta se aplica?",
+  "question": "El comisionado de Kansas consulta a un agente sobre una queja escrita de un consumidor. ¿Qué plazo de respuesta se aplica?",
   "optionA": "30 días hábiles",
   "optionB": "20 días naturales",
   "optionC": "14 días calendario",
   "optionD": "15 días hábiles",
-  "explanation": "Las preguntas sobre las reclamaciones tienen un plazo de 14 días. La norma de 15 días-negocios se aplica a las consultas generales. (K.S.A. 40-4909)"
+  "explanation": "Las consultas sobre quejas tienen un plazo de 14 días naturales. La regla distinta de 15 días hábiles corresponde a consultas generales. (K.S.A. 40-4909)"
  },
  "PCKS-KSREG-017": {
   "question": "Un agente propaga falsos rumores de solvencia para dañar a un competidor de Kansas. ¿Qué práctica injusta encaja?",
@@ -333,79 +333,79 @@
   "optionB": "Sustitución engañosa de una póliza (twisting)",
   "optionC": "Devolución indebida de parte de la prima (rebating)",
   "optionD": "Discriminación injustificada",
-  "explanation": "Un ataque falso contra las finanzas de otra firma que pretende causar daño es difamación. El intercambio implica engañosar a un titular de la póliza para dejar caer la cobertura. (K.S.A. 40-2404)"
+  "explanation": "Un ataque falso contra las finanzas de otra empresa destinado a causar daño es difamación. El twisting implica engañar a un titular de póliza para que abandone una cobertura. (K.S.A. 40-2404)"
  },
  "PCKS-KSREG-018": {
-  "question": "Las agencias de Kansas aceptan recortar un transportista para restringir la competencia. ¿Qué práctica prohibida encaja?",
+  "question": "Agencias de Kansas acuerdan dejar de hacer negocios con una aseguradora para restringir la competencia. ¿Qué práctica prohibida es?",
   "optionA": "Devolución indebida de prima",
   "optionB": "Declaración falsa o inexacta",
   "optionC": "Boicot",
-  "optionD": "Moción de alta diversión",
+  "optionD": "Desvío de primas",
   "explanation": "Una negativa coordinada a hacer negocios que restringen irrazonablemente el mercado es un boicot. La conducta se refiere a la competencia, no a la gestión de primas. (K.S.A. 40-2404)"
  },
  "PCKS-KSREG-019": {
-  "question": "¿Quién debe notificar a la asociación de garantía de Kansas P PulC de la insolvencia de un asegurador miembro?",
-  "optionA": "Receptor nombrado por el tribunal",
+  "question": "¿Quién debe notificar a la asociación de garantía de seguros de bienes y responsabilidad civil de Kansas la insolvencia de una aseguradora miembro?",
+  "optionA": "Administrador judicial designado por el tribunal",
   "optionB": "Comisario de seguros",
   "optionC": "Presidente de la asociación",
   "optionD": "Secretario corporativo de la aseguradora",
   "explanation": "El comisionado debe notificar a la asociación dentro de tres días hábiles regulares después de recibir la determinación de insolvencia. Los productores no dan la notificación legal. (K.S.A. 40-2908)"
  },
  "PCKS-KSREG-020": {
-  "question": "¿De quiénes deben considerar los ingresos de inversión en Kansas al revisar una tasa de propiedad?",
+  "question": "¿Los ingresos de inversión de quién debe considerar Kansas al revisar una presentación de tarifas de seguros de bienes?",
   "optionA": "Aseguradora",
   "optionB": "Productor",
   "optionC": "Titular de la póliza",
-  "optionD": "Lender de hipoteca",
-  "explanation": "La ley de calificación señala los ingresos de inversión del asegurador junto con la experiencia de pérdida y los riesgos de catástrofe. Los rendimientos de inversión personal del asegurado son un asunto diferente. (K.S.A. 40-954)"
+  "optionD": "Prestamista hipotecario",
+  "explanation": "La ley de tarificación menciona los ingresos de inversión de la aseguradora junto con la experiencia de pérdidas y los riesgos de catástrofes. Los rendimientos de inversión personal del asegurado son distintos. (K.S.A. 40-954)"
  },
  "PCKS-KSREG-021": {
-  "question": "¿Qué fecha debe incluir un asegurador de Kansas en una presentación de tarifas de propietarios?",
+  "question": "¿Qué fecha debe incluir una aseguradora de Kansas en una presentación de tarifas de seguros para propietarios de vivienda?",
   "optionA": "Fecha efectiva propuesta",
   "optionB": "Fecha de revisión de la tarifa siguiente",
   "optionC": "Fecha de finalización de la auditoría",
   "optionD": "Fecha de envío de la primera renovación",
-  "explanation": "Una tasa de presentación identifica cuándo el plan debe entrar en vigor y el alcance de la cobertura. Las fechas de renovación del agente están separadas del plan. (K.S.A. 40-955)"
+  "explanation": "La presentación de tarifas identifica cuándo debe entrar en vigor el plan y el alcance de la cobertura. Las fechas de renovación de la licencia del agente son independientes del plan. (K.S.A. 40-955)"
  },
  "PCKS-KSREG-022": {
-  "question": "Un productor de Kansas ofrece un descuento de primera calidad fuera de la póliza y tarifas archivadas para asegurar una venta. ¿Qué es esto?",
+  "question": "Un agente de Kansas ofrece un descuento de prima que no figura en la póliza ni en las tarifas presentadas para conseguir una venta. ¿Qué es esto?",
   "optionA": "Coseguro",
   "optionB": "Devolución indebida de parte de la prima (rebating)",
   "optionC": "Declaración falsa o inexacta",
   "optionD": "Sustitución engañosa de una póliza (twisting)",
-  "explanation": "Los descuentos o reducciones no autorizados de la ley de tarifas se ofrecen como incentivos. Esto es diferente de aplicar un descuento en un plan de calificación archivado. (K.S.A. 40-966)"
+  "explanation": "La ley de tarifas prohíbe ofrecer descuentos o reducciones no autorizados como incentivos. Esto es distinto de aplicar un descuento de un plan de tarifas presentado. (K.S.A. 40-966)"
  },
  "PCKS-KSPOL-001": {
   "question": "¿Qué requiere Kansas generalmente antes de que un asegurador comience a entregar avisos de póliza por correo electrónico?",
   "optionA": "Consentimiento afirmativo",
   "optionB": "No hay objeción a un aviso por correo",
   "optionC": "Pago electrónico anterior",
-  "optionD": "Una aplicación en línea",
+  "optionD": "Una solicitud en línea",
   "explanation": "Después de las declaraciones requeridas, el destinatario debe consentir o confirmar el consentimiento electrónicamente de una manera que demuestre el acceso. El pago en línea por sí solo no basta. (K.S.A. 40-5804)"
  },
  "PCKS-KSPOL-002": {
-  "question": "Según las reglas de los asentamientos de Kansas, ¿qué debe acompañar el pago a una identificación asegurada?",
+  "question": "Según las normas de liquidación de reclamaciones de Kansas, ¿qué debe identificar la declaración que acompaña a un pago al asegurado?",
   "optionA": "Cobertura utilizada para el pago",
   "optionB": "Limitación anual restante",
   "optionC": "Ajustador que aprobó el pago",
-  "optionD": "Fecha límite para solicitar la evaluación",
-  "explanation": "Las declaraciones de pago identifican la cobertura utilizada para el pago. Omitir esta información puede ser una práctica de reclamaciones injustas. (K.S.A. 40-2404)"
+  "optionD": "Fecha límite para solicitar una tasación",
+  "explanation": "Las declaraciones de pago identifican la cobertura utilizada para el pago. Omitir habitualmente esta información puede constituir una práctica desleal de reclamaciones. (K.S.A. 40-2404)"
  },
  "PCKS-KSPOL-003": {
   "question": "Un asegurador de Kansas niega rutinariamente las reclamaciones sin revisar los hechos disponibles. ¿Qué deber de liquidación viola?",
   "optionA": "Investigar las pérdidas razonablemente",
-  "optionB": "Reconocimiento de avisos con prontitud",
+  "optionB": "Acusar recibo de los avisos con prontitud",
   "optionC": "Explicar las exclusiones de póliza",
-  "optionD": "Proporción de formularios de reclamación con prontitud",
-  "explanation": "Un asegurador debe realizar una investigación razonable basada en la información disponible antes de rechazar el pago. Un fracaso habitual puede equivaler a una práctica de liquidación injusta. (K.S.A. 40-2404)"
+  "optionD": "Proporcionar formularios de reclamación con prontitud",
+  "explanation": "Una aseguradora debe realizar una investigación razonable basada en la información disponible antes de denegar el pago. Incumplir habitualmente esa obligación puede constituir una práctica desleal de liquidación. (K.S.A. 40-2404)"
  },
  "PCKS-KSPOL-004": {
-  "question": "Según Kansas, ¿cuándo comienza el período razonable para afirmar o negar la cobertura?",
+  "question": "Según las normas de reclamaciones de Kansas, ¿cuándo comienza el plazo razonable para confirmar o denegar cobertura?",
   "optionA": "Recibo del primer aviso de pérdida",
   "optionB": "Finalización de la prueba de pérdida",
   "optionC": "Nombramiento de un ajustador",
   "optionD": "Inspección de los bienes dañados",
-  "explanation": "El período se prolonga desde la terminación de la prueba de pérdida. Rutinamente, no decidir en un plazo razonable después de ese punto puede ser una práctica de arreglo injusta. (K.S.A. 40-2404)"
+  "explanation": "El plazo comienza al completarse la prueba de pérdida. No decidir habitualmente dentro de un plazo razonable a partir de ese momento puede constituir una práctica desleal de liquidación. (K.S.A. 40-2404)"
  },
  "PCKS-POL-001": {
   "question": "¿Qué parte de la póliza identifica al asegurado nombrado, el período de vigencia, las ubicaciones cubiertas y los límites?",
@@ -429,15 +429,15 @@
   "optionB": "Identificar los deberes después de una pérdida",
   "optionC": "Establecer límites para determinados bienes",
   "optionD": "Eliminar las causas específicas de la pérdida",
-  "explanation": "Una exclusión toma riesgos o pérdidas especificados fuera del subsidio de cobertura. Un límite cubre el pago por una pérdida cubierta."
+  "explanation": "Una exclusión deja determinados riesgos o pérdidas fuera de la cobertura concedida. Un límite fija el importe máximo que se paga por una pérdida cubierta."
  },
  "PCKS-POL-006": {
-  "question": "Un asegurador emite una enmienda escrita que cambia la forma base. ¿Qué texto rige?",
-  "optionA": "Condiciones de aplicación",
+  "question": "Una aseguradora emite una modificación escrita que cambia el formulario base. ¿Qué texto prevalece?",
+  "optionA": "Condiciones de la solicitud",
   "optionB": "Declaraciones originales",
-  "optionC": "Forma de base impresa",
-  "optionD": "Aprobación de pólizas",
-  "explanation": "Un jinete, también llamado aval, modifica la póliza. Su control de cambio específico sobre el lenguaje conflictivo en la forma original."
+  "optionC": "Formulario base impreso",
+  "optionD": "Endoso de la póliza",
+  "explanation": "Una cláusula adicional, también llamada endoso, modifica la póliza. Su modificación específica prevalece sobre el texto contradictorio del formulario original."
  },
  "PCKS-POL-007": {
   "question": "Una póliza cubre toda pérdida física directa salvo las causas expresamente excluidas. ¿Qué modalidad de cobertura utiliza?",
@@ -456,15 +456,15 @@
   "explanation": "Las pérdidas indirectas o consiguientes se derivan del daño directo, como los ingresos perdidos o gastos extras. La pérdida directa es el daño físico del incendio en sí mismo."
  },
  "PCKS-POL-010": {
-  "question": "El viento arranca un techo, dejando que la lluvia empapa el interior inmediatamente. ¿Qué papel jugó el viento?",
+  "question": "El viento arranca un techo, lo que permite que la lluvia empape inmediatamente el interior. ¿Qué papel tuvo el viento?",
   "optionA": "Riesgo físico",
-  "optionB": "Causa de intervención",
+  "optionB": "Causa interviniente",
   "optionC": "Causa próxima",
   "optionD": "Pérdida indirecta",
-  "explanation": "Wind comenzó la cadena de eventos que llevaron directamente al daño interior. Si la póliza paga depende de los términos de cobertura y exclusiones."
+  "explanation": "El viento inició la cadena de acontecimientos que condujo directamente a daños en el interior. Que la póliza pague depende de las condiciones de cobertura y exclusiones."
  },
  "PCKS-POL-011": {
-  "question": "Una máquina costaría $9.000 para reemplazar y tiene $2,000 depreciación. ¿Cuál es su valor efectivo real habitual?",
+  "question": "Reponer una máquina costaría $9,000 y tiene una depreciación de $2,000. ¿Cuál es su valor real en efectivo habitual?",
   "optionA": "$7,000",
   "optionB": "$2,000",
   "optionC": "$11,000",
@@ -472,7 +472,7 @@
   "explanation": "Reducir $2,000 de depreciación del costo de $9,000 de una máquina nueva equivalente. Los $ 9.000 completos serían su costo de sustitución."
  },
  "PCKS-POL-012": {
-  "question": "Una cláusula de garantía del 80% se aplica a un edificio valorado en 500.000 dólares a la pérdida. ¿Qué límite mínimo evita una penalización?",
+  "question": "Una cláusula de coseguro del 80 % se aplica a un edificio valorado en $500,000 al momento de la pérdida. ¿Qué límite mínimo evita una penalización?",
   "optionA": "$500,000",
   "optionB": "$400,000",
   "optionC": "$300,000",
@@ -480,9 +480,9 @@
   "explanation": "La cantidad necesaria es el 80% del valor del edificio en el momento de la pérdida, o $400.000. Un límite más alto es posible pero innecesario para cumplir la cláusula."
  },
  "PCKS-POL-013": {
-  "question": "Un propietario del edificio lleva menos seguro que la cláusula de la garantía. ¿Cómo puede afectar a una pérdida parcial?",
+  "question": "El propietario de un edificio contrata menos seguro del exigido por la cláusula de coseguro. ¿Cómo puede afectar a una pérdida parcial?",
   "optionA": "Aumenta el deducible",
-  "optionB": "Pago de las divisiones entre aseguradoras",
+  "optionB": "Divide el pago entre aseguradoras",
   "optionC": "Reduce el pago de la reclamación",
   "optionD": "Baja la valoración del edificio",
   "explanation": "El asegurador compara la cantidad adquirida con la cantidad requerida y puede reducir el pago proporcionalmente. El deducible es un cálculo separado."
@@ -496,7 +496,7 @@
   "explanation": "El límite más pequeño representa $ 200.000 de los $500,000 combinados, o 40%. Su cuota es 40% de $50,000, o $20,000. Igual participación habría producido $ 25.000 cada uno."
  },
  "PCKS-POL-015": {
-  "question": "Dos aseguradoras con 100.000 dólares y 300.000 dólares de los límites comparten una pérdida de 250.000 dólares por acciones iguales. ¿Qué paga cada uno, respectivamente?",
+  "question": "Dos aseguradoras con límites de $100,000 y $300,000 comparten una pérdida de $250,000 mediante contribución por partes iguales. ¿Cuánto paga cada una, respectivamente?",
   "optionA": "62.500 dólares y 187.500 dólares",
   "optionB": "125.000 dólares y 125.000 dólares",
   "optionC": "$50.000 y $ 200.000",
@@ -504,116 +504,116 @@
   "explanation": "Cada uno paga $ 100.000 hasta que el límite inferior se agote. La póliza más grande entonces paga los $50,000 restantes, por un total de $ 150.000."
  },
  "PCKS-POL-016": {
-  "question": "Una póliza primaria y un exceso cubre la misma pérdida de responsabilidad. ¿Cuándo paga el exceso de capa?",
+  "question": "Una póliza primaria y una póliza en exceso cubren la misma pérdida de responsabilidad civil. ¿Cuándo paga la cobertura en exceso?",
   "optionA": "Cuando se cumple el deducible primario",
   "optionB": "Después de que el límite primario se agote",
   "optionC": "Una vez que el asegurador principal comience la defensa",
-  "optionD": "Cuando se ofrece el primer asentamiento",
-  "explanation": "La cobertura excesiva de la misma pérdida comienza por encima del límite primario. Pagar el deducible primario no agota ese límite."
+  "optionD": "Cuando se ofrece la primera liquidación",
+  "explanation": "La cobertura en exceso de la misma pérdida empieza por encima del límite primario. Pagar el deducible primario no agota ese límite."
  },
  "PCKS-POL-017": {
-  "question": "Una pérdida cubierta es de $4,800 con un $750 deducible y amplios límites. ¿Cuánto paga el asegurador?",
+  "question": "Una pérdida cubierta asciende a $4,800 con un deducible de $750 y límites suficientes. ¿Cuánto paga la aseguradora?",
   "optionA": "$4,800",
   "optionB": "$4,050",
   "optionC": "$750",
   "optionD": "$5,550",
-  "explanation": "Retraer los $750 deducibles de $4,800. El asegurado tiene $750 y el asegurador paga $4,050."
+  "explanation": "Se resta el deducible de $750 de $4,800. El asegurado asume $750 y la aseguradora paga $4,050."
  },
  "PCKS-POL-018": {
-  "question": "Un asegurador de colisión paga a su cliente, luego persigue al conductor que causó el accidente. ¿Qué derecho es el ejercicio?",
+  "question": "Una aseguradora con cobertura de colisión indemniza a su cliente y después reclama al conductor que causó el accidente. ¿Qué derecho está ejerciendo?",
   "optionA": "Salvamento",
   "optionB": "Indemnización",
   "optionC": "Subrogación",
   "optionD": "Arbitraje",
-  "explanation": "La subrogación permite a un asegurador utilizar el derecho del asegurado a recuperarse del conductor responsable. Salvage se refiere al valor de la propiedad dañada."
+  "explanation": "La subrogación permite a la aseguradora ejercer el derecho del asegurado a reclamar al conductor responsable. El salvamento se refiere al valor de los bienes dañados."
  },
  "PCKS-POL-019": {
   "question": "¿Qué acto después de una colisión podría perjudicar los derechos de subrogación de un asegurador?",
-  "optionA": "Tomando fotos antes de las reparaciones",
-  "optionB": "Liberando al conductor a la culpa",
+  "optionA": "Tomar fotografías antes de reparar",
+  "optionB": "Eximir de responsabilidad al conductor responsable",
   "optionC": "Pagar el deducible de reparación",
-  "optionD": "Solicitud de un informe policial",
-  "explanation": "Firmar una liberación después de una pérdida puede renunciar a la afirmación que el asegurador buscaría de otra manera contra el otro conductor. Pagar un deducible no entrega ese derecho."
+  "optionD": "Solicitar un informe policial",
+  "explanation": "Firmar una renuncia a reclamar después de una pérdida puede extinguir la reclamación que de otro modo la aseguradora podría ejercer contra el otro conductor. Pagar un deducible no supone renunciar a ese derecho."
  },
  "PCKS-POL-020": {
-  "question": "Las partes están de acuerdo en cobertura pero costos de reparación de disputas. ¿Qué procedimiento HO-3 permite a cada lado seleccionar un experto?",
+  "question": "Las partes coinciden sobre la cobertura, pero discrepan sobre el costo de reparación. ¿Qué procedimiento de la HO-3 permite a cada parte elegir un experto?",
   "optionA": "Arbitraje",
   "optionB": "Mediación",
   "optionC": "Tasación",
   "optionD": "Abandono",
-  "explanation": "Cada lado selecciona un evaluador. Si no están de acuerdo, presentan diferencias a un árbitro, y el acuerdo por cualquiera establece la cantidad de pérdida. Las disputas de cobertura permanecen separadas."
+  "explanation": "Cada parte elige un tasador. Si no coinciden, presentan sus diferencias a un árbitro y el acuerdo entre dos de los tres determina la cuantía de la pérdida. Las disputas sobre la cobertura son independientes."
  },
  "PCKS-POL-021": {
-  "question": "Un propietario quiere entregar la propiedad dañada y recoger el límite completo. ¿Qué condición permite que el asegurador se niegue?",
+  "question": "Un propietario quiere entregar los bienes dañados y cobrar el límite íntegro. ¿Qué condición permite a la aseguradora negarse?",
   "optionA": "No abandono",
-  "optionB": "Pareja y set",
+  "optionB": "Par o conjunto",
   "optionC": "Otros seguros",
-  "optionD": "Pérdida por pagar",
-  "explanation": "La condición de abandono permite al asegurador rechazar la propiedad que el propietario quiere entregar. La cantidad pagada todavía depende del daño cubierto."
+  "optionD": "Pago de la pérdida",
+  "explanation": "La condición de abandono permite que la aseguradora rechace los bienes que el propietario quiere entregar. La cuantía pagadera sigue dependiendo del daño cubierto."
  },
  "PCKS-POL-022": {
-  "question": "Un robo cubierto toma un pendiente. Si el asegurador HO-3 elige un liquidación en efectivo, ¿qué medida la cláusula par o conjunto?",
+  "question": "Un robo cubierto sustrae un pendiente. Si la aseguradora de la HO-3 elige liquidar en efectivo, ¿qué mide la cláusula de par o conjunto?",
   "optionA": "La mitad del valor del par",
   "optionB": "Valor completo del par",
-  "optionC": "Costo de un par de parejas",
-  "optionD": "Disminuir el valor del par",
+  "optionC": "Costo de un par idéntico",
+  "optionD": "Disminución del valor del par",
   "explanation": "La opción de efectivo paga la diferencia en el valor efectivo real antes y después de la pérdida. El asegurador puede reparar o reemplazar una parte para restaurar el valor del par."
  },
  "PCKS-POL-023": {
-  "question": "Un asegurador HO-3 niega la reclamación del propietario. Un hipotecario llamado tiene una reclamación válida y cumple sus deberes. ¿Qué puede recuperar?",
+  "question": "Una aseguradora de la HO-3 deniega la reclamación del propietario. Un acreedor hipotecario designado tiene una reclamación válida y cumple sus obligaciones. ¿Qué puede recuperar?",
   "optionA": "Sólo sus cuotas atrasadas",
   "optionB": "El límite de vivienda completo",
   "optionC": "Su interés por la pérdida cubierta",
   "optionD": "Nada después de la negación del dueño",
-  "explanation": "La cláusula de hipoteca protege un prestamista calificado independientemente del propietario. El prestamista debe informar de cambios conocidos en el riesgo, pagar primas atrasadas en la demanda y la prueba de la oferta de la deuda cuando sea necesario. El pago se limita al interés del prestamista."
+  "explanation": "La cláusula hipotecaria protege al prestamista que cumple los requisitos independientemente del propietario. Debe comunicar cambios conocidos en el riesgo, pagar las primas vencidas cuando se le exijan y presentar prueba de pérdida jurada cuando se requiera. El pago se limita al interés del prestamista."
  },
  "PCKS-POL-026": {
-  "question": "Un asegurador amplía la edición HO-3 actual en todo el estado sin prima de mitad de período. ¿Qué cláusula puede aplicar la mejora automáticamente?",
-  "optionA": "Cláusula de asignación",
-  "optionB": "Cláusula de seguridad",
+  "question": "Una aseguradora amplía la edición vigente de la HO-3 en todo el estado, sin prima adicional, durante la vigencia de la póliza. ¿Qué cláusula puede aplicar la mejora automáticamente?",
+  "optionA": "Cláusula de cesión",
+  "optionB": "Cláusula de separación de asegurados",
   "optionC": "Cláusula de liberalización",
   "optionD": "Cláusula del período de póliza",
-  "explanation": "La cláusula de liberalización aplica una mejora de calificación a las pólizas ya vigentes, excluye revisiones generales que combinan una cobertura más amplia con restricciones."
+  "explanation": "La cláusula de liberalización aplica una mejora que cumple los requisitos a las pólizas ya vigentes. Excluye las revisiones generales que combinan cobertura ampliada con restricciones."
  },
  "PCKS-POL-027": {
-  "question": "¿Qué requiere la condición de asignación HO-3 transferir una póliza existente a un comprador antes de una pérdida?",
+  "question": "¿Qué exige la condición de cesión de la HO-3 para transferir una póliza existente a un comprador antes de una pérdida?",
   "optionA": "El consentimiento escrito del asegurador",
   "optionB": "Aviso escrito del vendedor",
   "optionC": "Nueva aprobación hipotecaria",
-  "optionD": "Grabación de la escritura",
-  "explanation": "La transferencia de propiedad de la casa no transfiere la póliza, sino que debe consentir por escrito una asignación de la póliza."
+  "optionD": "Inscripción de la escritura",
+  "explanation": "Transferir la propiedad de la vivienda no transfiere la póliza. La aseguradora debe consentir por escrito la cesión de la póliza."
  },
  "PCKS-POL-028": {
   "question": "¿Qué tipo de póliza paga una cantidad acordada para una pérdida total cubierta independientemente del valor efectivo real?",
-  "optionA": "Póliza de Blanket",
-  "optionB": "Póliza de valor",
-  "optionC": "Póliza de presentación de informes",
+  "optionA": "Póliza de cobertura global (blanket)",
+  "optionB": "Póliza de valor convenido",
+  "optionC": "Póliza con declaración periódica de valores",
   "optionD": "Póliza de valor efectivo real",
-  "explanation": "Una póliza valorada establece la cantidad de anticipación para una pérdida total. El seguro de Blanket pone múltiples ubicaciones o clases de propiedad bajo un límite."
+  "explanation": "Una póliza de valor convenido fija de antemano la cantidad para una pérdida total. El seguro de cobertura global reúne múltiples ubicaciones o clases de bienes bajo un límite."
  },
  "PCKS-HO-002": {
-  "question": "¿Qué forma de vivienda ofrece cobertura de los vehículos abiertos en el edificio?",
+  "question": "¿Qué formulario de seguro de vivienda ofrece cobertura de todos los riesgos salvo los excluidos sobre el edificio?",
   "optionA": "DP-1 Formulario básico",
   "optionB": "DP-3 Formulario especial",
   "optionC": "DP-2 de cobertura amplia",
   "optionD": "DP-1 con cobertura ampliada",
-  "explanation": "DP-3 cubre la pérdida física directa de la vivienda, a menos que se excluya. DP-1 y DP-2 utilizan listas de peligros nombrados."
+  "explanation": "DP-3 cubre la pérdida física directa de la vivienda salvo exclusión. DP-1 y DP-2 utilizan listas de riesgos enumerados."
  },
  "PCKS-HO-003": {
   "question": "¿Qué causa de daño aporta DP-2 más allá de la cobertura básica y ampliada?",
-  "optionA": "huelga de rayo",
-  "optionB": "Objetos caídos",
+  "optionA": "Impacto de un rayo",
+  "optionB": "Caída de objetos",
   "optionC": "Daños por incendios",
   "optionD": "Tormenta de viento",
-  "explanation": "DP-2 extiende la cobertura de los peligros llamados a causas como el descenso de objetos y el peso de la nieve. Fuego y relámpagos son peligros básicos, y la tormenta de viento es un peligro de cobertura extendido."
+  "explanation": "DP-2 amplía la cobertura de riesgos enumerados a causas como la caída de objetos y el peso de la nieve. Incendio y rayo son riesgos básicos; la tormenta de viento es un riesgo de cobertura extendida."
  },
  "PCKS-HO-009": {
   "question": "¿Qué edificio separado excluiría el HO-3 de la cobertura B?",
-  "optionA": "Funda de herramientas utilizada por el propietario",
+  "optionA": "Cobertizo de herramientas utilizado por el propietario",
   "optionB": "Garaje alquilado únicamente para estacionamiento privado",
   "optionC": "Taller alquilado a un carpintero no residente",
   "optionD": "Gazebo conectado por una cerca de jardín",
-  "explanation": "El HO-3 excluye una estructura alquilada a alguien que no sea un arrendatario de la vivienda, excepto para ser utilizada únicamente como garaje privado. Una cerca por sí sola no hace una parte de la vivienda."
+  "explanation": "La HO-3 excluye una estructura alquilada a alguien distinto del arrendatario de la vivienda, salvo que se use únicamente como garaje privado. Una cerca por sí sola no hace que un cenador forme parte de la vivienda."
  },
  "PCKS-HO-010": {
   "question": "¿Qué cobertura HO-3 se aplica al sofá de un propietario destruido en un incendio de la casa?",
@@ -624,7 +624,7 @@
   "explanation": "La cobertura C protege la propiedad personal como los muebles. La cobertura A se aplica a la vivienda y las estructuras adjuntas."
  },
  "PCKS-HO-015": {
-  "question": "Un fuego cubierto hace que un hogar no habitable. Bajo HO-3, ¿cuánto tiempo puede continuar los gastos de vida extra si el propietario se reconstruye?",
+  "question": "Un incendio cubierto deja inhabitable una vivienda. Según la HO-3, ¿durante cuánto tiempo pueden continuar los gastos adicionales de manutención si el propietario reconstruye?",
   "optionA": "Hasta que la póliza actual expira",
   "optionB": "Hasta que el asegurador pague la reclamación de construcción",
   "optionC": "Por el tiempo más corto necesario para reconstruir",
@@ -632,12 +632,12 @@
   "explanation": "Sujeto al límite de cobertura D, el formulario permite el tiempo más corto necesario para reparar o reemplazar el daño. La caducidad de la póliza no termina el período de pago."
  },
  "PCKS-HO-017": {
-  "question": "Un vecino trae un traje sin tierra que alega lesiones corporales cubiertas. ¿Qué proporciona la cobertura HO-3 E?",
+  "question": "Un vecino interpone una demanda infundada alegando lesiones corporales cubiertas. ¿Qué proporciona la cobertura E de la HO-3?",
   "optionA": "Ayuda legal después de una constatación de la culpa",
   "optionB": "Reembolso después de un arreglo",
   "optionC": "Defensa a expensas del asegurador",
   "optionD": "Asesoramiento del ajustador de reclamaciones únicamente",
-  "explanation": "Coverage E proporciona una defensa contra un recurso que busca daños cubiertos, incluso si las acusaciones son infundadas. Un juicio contra el asegurado es innecesario."
+  "explanation": "La cobertura E proporciona defensa frente a una demanda de indemnización por daños cubiertos, aunque las alegaciones sean infundadas. No hace falta una sentencia contra el asegurado."
  },
  "PCKS-HO-019": {
   "question": "Bajo ISO HO-3 (05 11), ¿cuánto tiempo puede permanecer vacante una vivienda terminada antes de la cobertura A excluye el vandalismo?",
@@ -653,23 +653,23 @@
   "optionB": "HO-6 para propietarios de unidades de condominio",
   "optionC": "HO-5 de cobertura integral",
   "optionD": "HO-3 de cobertura especial",
-  "explanation": "HO-5 cubre tanto la vivienda como la propiedad personal sobre una base de entrada abierta. HO-3 utiliza los peligros nombrados para la propiedad personal."
+  "explanation": "HO-5 cubre tanto la vivienda como los bienes personales contra todos los riesgos salvo los excluidos. HO-3 utiliza riesgos enumerados para los bienes personales."
  },
  "PCKS-HO-022": {
-  "question": "¿Qué forma de propietarios está diseñada para inquilinos que necesitan cobertura para sus pertenencias y responsabilidad personal?",
+  "question": "¿Qué formulario de seguro de vivienda se diseñó para inquilinos que necesitan cobertura para sus pertenencias y responsabilidad civil personal?",
   "optionA": "HO-6",
   "optionB": "DP-3",
   "optionC": "HO-8",
   "optionD": "HO-4",
-  "explanation": "HO-4 proporciona seguros de alquiler sin asegurar el edificio del propietario. HO-6 está diseñado para propietarios de unidades de condominio."
+  "explanation": "HO-4 proporciona seguro para inquilinos sin asegurar el edificio del propietario. HO-6 se diseñó para propietarios de unidades de condominio."
  },
  "PCKS-HO-024": {
-  "question": "¿Qué forma de propietarios fue diseñada para ofrecer cobertura modificada para hogares mayores?",
+  "question": "¿Qué formulario de seguro para propietarios se diseñó para ofrecer cobertura modificada a viviendas antiguas?",
   "optionA": "HO-4",
   "optionB": "HO-3",
   "optionC": "HO-5",
   "optionD": "HO-8",
-  "explanation": "HO-8 es el Formulario de cobertura modificado para hogares de mayor o mayor riesgo. HO-5 es la forma completa."
+  "explanation": "HO-8 es el formulario de cobertura modificada para viviendas antiguas o de mayor riesgo. HO-5 es el formulario de cobertura integral."
  },
  "PCKS-HO-030": {
   "question": "Bajo ISO HO-3 (05 11), ¿cuál es el límite de per-árbol para el daño al fuego en árboles ornamentales?",
@@ -680,31 +680,31 @@
   "explanation": "Esta edición permite hasta $500 por árbol y 5% del límite de vivienda en total para pérdidas de plantas cubiertas. La eliminación de árboles tiene reglas separadas."
  },
  "PCKS-HO-035": {
-  "question": "¿Qué causa de daño causado por el agua a una vivienda HO-3 generalmente requiere cobertura extra?",
-  "optionA": "Tubo de suministro interior de la explosión",
-  "optionB": "Resistente al sótano",
+  "question": "¿Qué causa de daños por agua a una vivienda cubierta por la HO-3 generalmente requiere cobertura adicional?",
+  "optionA": "Rotura de una tubería interior de suministro",
+  "optionB": "Reflujo de alcantarillado hacia un sótano",
   "optionC": "Desbordamiento de lavavajillas repentino",
-  "optionD": "Tanque de calefacción de agua",
-  "explanation": "La exclusión del agua se aplica a las copias de seguridad a través de alcantarillas o drenajes. El resultado de los daños causados por la descarga repentina de la fontanería interior o un dispositivo puede cubrirse incluso cuando la parte fallida está excluida."
+  "optionD": "Rotura del tanque del calentador de agua",
+  "explanation": "La exclusión de agua se aplica al reflujo a través de alcantarillas o desagües. Los daños resultantes de una descarga repentina de agua de las tuberías interiores o de un electrodoméstico pueden cubrirse incluso cuando la pieza averiada está excluida."
  },
  "PCKS-HO-036": {
-  "question": "Un propietario quiere asegurar un anillo valioso más allá del límite de robo HO-3. ¿Qué cambio de blancos ese artículo?",
-  "optionA": "Agregue guardia de inflación",
+  "question": "Un propietario quiere asegurar un anillo valioso por encima del sublímite de robo de la HO-3. ¿Qué cambio se aplica específicamente a ese artículo?",
+  "optionA": "Añadir protección contra inflación",
   "optionB": "Aumentar el límite de vivienda",
-  "optionC": "Cómpralo por separado",
-  "optionD": "Bajar la joyería deducible",
-  "explanation": "Un horario individual puede proporcionar un límite separado para el anillo. Aumentar el límite de vivienda deja el límite especial del robo para la joyería en su lugar."
+  "optionC": "Asegurarlo individualmente mediante una lista de bienes",
+  "optionD": "Reducir el deducible de joyas",
+  "explanation": "Una lista de bienes asegurados individualmente puede asignar al anillo un límite separado. Aumentar el límite de vivienda no modifica el sublímite especial por robo de joyas."
  },
  "PCKS-KSHOME-001": {
   "question": "¿Qué programa de Kansas ayuda a los propietarios elegibles que no pueden obtener seguro básico de propiedad en el mercado voluntario?",
   "optionA": "Programa Federal de Inundación",
-  "optionB": "Asociación de Guaranty",
+  "optionB": "Asociación de garantía",
   "optionC": "Plan automovilístico de riesgo asignado",
-  "optionD": "Plan de acción",
-  "explanation": "El plan FAIR pone a disposición la cobertura básica para los riesgos de propiedad de Kansas el mercado voluntario no puede colocar. Una asociación de garantía aborda la insolvencia. (K.S.A. 40-2142)"
+  "optionD": "Plan FAIR",
+  "explanation": "El Plan FAIR ofrece cobertura básica para riesgos de bienes de Kansas elegibles que no consiguen cobertura en el mercado voluntario. Una asociación de garantía se ocupa de la insolvencia. (K.S.A. 40-2142)"
  },
  "PCKS-KSHOME-002": {
-  "question": "Un insegurador de incendios de Kansas recibe aviso y una solicitud escrita de formularios de prueba de pérdida juntos. ¿Cuándo debe enviarlos?",
+  "question": "Una aseguradora contra incendios de Kansas recibe simultáneamente aviso y una solicitud escrita de formularios de prueba de pérdida. ¿Cuándo debe enviarlos?",
   "optionA": "Dentro de 5 días",
   "optionB": "Dentro de 30 días",
   "optionC": "Dentro de 10 días",
@@ -713,62 +713,62 @@
  },
  "PCKS-KSHOME-003": {
   "question": "Un asegurador de tornado de Kansas ignora una solicitud escrita oportuna para formularios de reclamación. ¿Qué defensa pierde?",
-  "optionA": "Inadecuado prueba de pérdida antes de la demanda",
+  "optionA": "Prueba de pérdida insuficiente antes de interponer una demanda",
   "optionB": "No proteger los bienes no dañados",
   "optionC": "Pérdida fuera del período de cobertura",
   "optionD": "Daño debajo del deducible",
-  "explanation": "El incumplimiento de las formas y direcciones necesarias impide que el asegurador dependa de la prueba que falta antes del traje. Las exclusiones de cobertura siguen siendo cuestiones separadas. (K.S.A. 40-924)"
+  "explanation": "No proporcionar los formularios e instrucciones exigidos impide que la aseguradora alegue la falta de prueba de pérdida antes de la demanda. Las exclusiones de cobertura son cuestiones distintas. (K.S.A. 40-924)"
  },
  "PCKS-KSHOME-004": {
-  "question": "¿Qué efecto tiene el envío de formularios de prueba de pérdida después de que un incendio de Kansas tenga la responsabilidad del asegurador?",
-  "optionA": "Responsabilidad por licencias no resuelta",
+  "question": "¿Qué efecto tiene enviar formularios de prueba de pérdida tras un incendio en Kansas sobre la responsabilidad de la aseguradora?",
+  "optionA": "Deja la responsabilidad sin determinar",
   "optionB": "Admite responsabilidad parcial",
-  "optionC": "Exenciones de cobertura defensas",
+  "optionC": "Renuncia a las defensas relativas a cobertura",
   "optionD": "Acepta la cantidad de pérdida",
   "explanation": "El envío de los formularios y instrucciones solicitados no admite responsabilidad. El asegurador todavía puede investigar la causa y la cantidad de la pérdida. (K.S.A. 40-924)"
  },
  "PCKS-AUTO-002": {
-  "question": "¿Qué gasto es un pago complementario en la parte A de la Póliza Personal Automática?",
-  "optionA": "Costo de fianza después de un accidente cubierto",
+  "question": "¿Qué gasto es un pago suplementario de la Parte A de la póliza personal de automóvil?",
+  "optionA": "Costo de una fianza tras un accidente cubierto",
   "optionB": "Reparaciones al coche del otro conductor",
   "optionC": "Alquiler durante las reparaciones al coche asegurado",
   "optionD": "Indemnización por lesiones de un peatón",
-  "explanation": "La parte A paga una cantidad limitada hacia un bono de fianza relacionado con accidentes que se clasifica, además del límite de responsabilidad. Los daños adeudados a otros conductores y peatones cuentan con ese límite."
+  "explanation": "La Parte A paga una cantidad limitada para una fianza que reúna los requisitos y esté relacionada con un accidente, además del límite de responsabilidad civil. Los daños adeudados a otros conductores y peatones sí cuentan contra ese límite."
  },
  "PCKS-AUTO-004": {
-  "question": "Una póliza de 100/300/50 cubre las reclamaciones por daños causados por lesiones de 120.000 dólares, 90.000 dólares y 80.000 dólares más 60.000 dólares por daños causados por un accidente. ¿Cuál es el pago total de la responsabilidad?",
+  "question": "Una póliza 100/300/50 cubre reclamaciones por lesiones de $120,000, $90,000 y $80,000 más $60,000 por daños materiales de un mismo accidente. ¿Cuál es el pago total de responsabilidad civil?",
   "optionA": "$320,000",
   "optionB": "$340,000",
   "optionC": "$350,000",
   "optionD": "$290,000",
-  "explanation": "La lesión corporal se calcula en 100.000 dólares por persona, por lo que el asegurador paga 100.000 dólares + 90.000 dólares + 80.000 dólares = 270.000 dólares, dentro de los 300.000 dólares por límite de accidente. Los daños de la propiedad se suben a 50.000 dólares, por un total de 320.000 dólares."
+  "explanation": "Las lesiones corporales tienen un límite de $100,000 por persona, de modo que la aseguradora paga $100,000 + $90,000 + $80,000 = $270,000 dentro del límite de $300,000 por accidente. Los daños materiales tienen un límite de $50,000, para un total de $320,000."
  },
  "PCKS-AUTO-006": {
-  "question": "Una póliza de autos de negocios muestra un límite de responsabilidad individual combinado de 300.000 dólares. ¿Cómo se aplica?",
-  "optionA": "Una gorra para todos los accidentes en el año",
-  "optionB": "Una tapa separada para cada persona lesionada",
-  "optionC": "Daños separados y gorras de propiedad",
-  "optionD": "Una tapa para lesiones y daños por accidente",
-  "explanation": "Las lesiones corporales y los daños de propiedad comparten un único límite por accidente. Los límites de división colocarían techos separados en los dos tipos de daño."
+  "question": "Una póliza de automóvil comercial indica un límite único combinado de responsabilidad de $300,000. ¿Cómo se aplica?",
+  "optionA": "Un límite para todos los accidentes del año",
+  "optionB": "Un límite separado para cada persona lesionada",
+  "optionC": "Límites separados para lesiones y daños materiales",
+  "optionD": "Un único límite para lesiones y daños materiales por accidente",
+  "explanation": "Las lesiones corporales y daños materiales comparten un único límite por accidente. Los límites separados fijarían máximos distintos para ambos tipos de daño."
  },
  "PCKS-AUTO-010": {
-  "question": "Un asegurado presta el coche de un amigo mientras el coche listado está siendo reparado. ¿Cómo la cobertura de responsabilidad autocrítica lo clasifica?",
+  "question": "Un asegurado toma prestado el automóvil de un amigo mientras se repara el vehículo indicado en la póliza. ¿Cómo lo clasifica la cobertura de responsabilidad civil de automóvil?",
   "optionA": "Carro sustitutivo temporal",
   "optionB": "Auto adquirido recientemente",
   "optionC": "Auto disponible para uso regular",
-  "optionD": "Extracto de automóviles no propiedad",
-  "explanation": "En virtud de la Parte A, un coche prestado que reemplaza temporalmente un coche cubierto retirado del uso para reparación califica como un automóvil cubierto. La parte D trata al sustituto como un auto no propiedad."
+  "optionD": "Vehículo ajeno excluido",
+  "explanation": "Según la Parte A, un vehículo prestado que sustituye temporalmente a un vehículo cubierto retirado del uso por reparaciones se considera cubierto. La Parte D considera al sustituto un vehículo ajeno."
  },
  "PCKS-AUTO-016": {
   "question": "Bajo la Póliza Personal de ISO Auto, ¿qué evento puede hacer que un vehículo asegurado cuente como no asegurado?",
-  "optionA": "La seguridad de responsabilidad se vuelve insolvente",
+  "optionA": "La aseguradora de responsabilidad civil se vuelve insolvente",
   "optionB": "El asegurador disputa la estimación de daños",
   "optionC": "El conductor cambia de aseguradoras después del accidente",
   "optionD": "El asegurador aumenta la prima de renovación",
-  "explanation": "La parte C incluye un vehículo de calificación diferente cuyo asegurador de responsabilidad es o se vuelve insolvente. Un desacuerdo sobre la cantidad de daño es diferente de una denegación de cobertura."
+  "explanation": "La Parte C incluye un vehículo que cumple los demás requisitos cuando su aseguradora de responsabilidad civil es o se vuelve insolvente. Una discrepancia sobre la cuantía de los daños es distinta de una denegación de cobertura."
  },
  "PCKS-AUTO-017": {
-  "question": "Un conductor tiene 100.000 dólares de cobertura motorista infrasegura y 80.000 dólares en daños por lesiones. ¿Qué conductor a la culpa presenta una posible reclamación UIM?",
+  "question": "Un conductor tiene $100,000 de cobertura de automovilistas con seguro insuficiente y $80,000 de daños por lesiones. ¿Qué conductor responsable podría dar lugar a una reclamación UIM?",
   "optionA": "Conductor con cobertura de responsabilidad de 100.000 dólares",
   "optionB": "Conductor sin cobertura de responsabilidad",
   "optionC": "Conductor con cobertura de responsabilidad de $25.000",
@@ -776,12 +776,12 @@
   "explanation": "El límite de responsabilidad de $25,000 se encuentra por debajo de los daños y el límite UIM del conductor lesionado. El pago real depende de la póliza y la ley aplicable. Un conductor sin seguro de responsabilidad presenta una reclamación motorista no asegurada."
  },
  "PCKS-AUTO-019": {
-  "question": "¿Qué pérdida cae bajo colisión en una póliza de auto personal?",
-  "optionA": "Extremidad del árbol cayendo sobre un coche estacionado",
-  "optionB": "Vendedor golpeando un coche en el tráfico",
-  "optionC": "Ave denting un techo de coche",
-  "optionD": "Carretera desplazándose en una zanja",
-  "explanation": "La parte D trata la recesión como colisión incluso sin impacto con otro vehículo. Ocultar objetos, contactar con animales y el granizo son pérdidas de otra a la colisión."
+  "question": "¿Qué pérdida corresponde a la cobertura por colisión de una póliza personal de automóvil?",
+  "optionA": "Una rama cae sobre un automóvil estacionado",
+  "optionB": "Un ciervo golpea un automóvil en circulación",
+  "optionC": "El granizo abolla el techo de un automóvil",
+  "optionD": "Un automóvil vuelca en una zanja",
+  "explanation": "La Parte D considera el vuelco una colisión incluso sin impacto con otro vehículo. La caída de objetos, el contacto con animales y el granizo son pérdidas distintas de una colisión."
  },
  "PCKS-AUTO-024": {
   "question": "Un coche cubierto tiene un valor efectivo de $12,000, $14,000 costo de reparación y $16,000 saldo de préstamo. ¿Cuál es el límite de la Parte D antes de la deducible?",
@@ -792,20 +792,20 @@
   "explanation": "La parte D limita el pago al menor del valor efectivo real o el costo de reparación o sustitución equivalente. Los costos de reparación exceden de 12.000 dólares, y el saldo de préstamo no aumenta ese límite."
  },
  "PCKS-AUTO-035": {
-  "question": "¿Cuál etapa de un cambio de conducción puede desencadenar primero una exclusión de póliza personal permitida en Kansas?",
-  "optionA": "Pasajeros embarque",
+  "question": "¿En qué primera etapa de un turno de conducción mediante una plataforma de transporte compartido puede activarse una exclusión de póliza personal permitida en Kansas?",
+  "optionA": "Subida del pasajero",
   "optionB": "Aceptación de viaje",
-  "optionC": "Ingreso de aplicación para el trabajo",
-  "optionD": "Llegada a la camioneta",
-  "explanation": "Kansas permite que los aseguradores personales de automóviles excluyan la cobertura durante el período de espera, así como durante los paseos. La cobertura primaria de calificación debe aplicarse mientras el conductor está disponible a través de la aplicación. (K.S.A. 8-2708 y 8-2710)"
+  "optionC": "Conexión a la aplicación para trabajar",
+  "optionD": "Llegada al punto de recogida",
+  "explanation": "Kansas permite a las aseguradoras de automóviles particulares excluir la cobertura tanto durante el período de espera como durante los trayectos. Una cobertura primaria que cumpla los requisitos debe aplicarse mientras el conductor esté disponible en la aplicación. (K.S.A. 8-2708 y 8-2710)"
  },
  "PCKS-AUTO-036": {
-  "question": "¿Cuándo termina la parte A de la Póliza Personal Automática la obligación de defender un traje cubierto?",
+  "question": "¿Cuándo termina la Parte A de la póliza personal de automóvil su obligación de defender una demanda cubierta?",
   "optionA": "Cuando el asegurado retiene un abogado separado",
   "optionB": "Cuando la defensa cuesta igual al límite de responsabilidad",
-  "optionC": "Cuando el actual mandato de póliza expira",
-  "optionD": "Cuando los juicios o los asentamientos utilizan el límite",
-  "explanation": "Los pagos de juicios o asentamientos deben agotar el límite de responsabilidad. Los costos de defensa que incurre el asegurador son adicionales y no utilizan ese límite."
+  "optionC": "Cuando vence la vigencia actual de la póliza",
+  "optionD": "Cuando las sentencias o acuerdos de liquidación agotan el límite",
+  "explanation": "Los pagos de sentencias o acuerdos de liquidación deben agotar el límite de responsabilidad civil. Los costos de defensa que afronta la aseguradora son adicionales y no consumen ese límite."
  },
  "PCKS-KSAUTO-001": {
   "question": "¿Cuándo las restricciones de Kansas por motivos de cancelación generalmente comienzan por una nueva póliza de responsabilidad personal de auto?",
@@ -817,19 +817,19 @@
  },
  "PCKS-KSAUTO-002": {
   "question": "¿Cuál razón permite por sí misma la cancelación de una póliza de responsabilidad automotriz renovada de Kansas?",
-  "optionA": "Pagos de primas atrasados",
+  "optionA": "Cuota de prima vencida",
   "optionB": "Aumento de la edad del conductor",
-  "optionC": "Suelta la puntuación de crédito del conductor",
+  "optionC": "Disminución de la puntuación crediticia del conductor",
   "optionD": "Gastos de reclamación más altos en todo el Estado",
-  "explanation": "Las restricciones de cancelación se aplican inmediatamente a las renovaciones. Falta de un pago premium cuando el debido es un terreno permitido, pero la edad del conductor no es. (K.S.A. 40-277)"
+  "explanation": "Las restricciones de cancelación se aplican inmediatamente a las renovaciones. No pagar una prima al vencimiento es un motivo permitido, pero la edad del conductor por sí sola no lo es. (K.S.A. 40-277)"
  },
  "PCKS-KSAUTO-003": {
-  "question": "Cuando un asegurador de Kansas declive la renovación para la historia de la conducción, ¿qué programa debe mencionar su aviso?",
+  "question": "Cuando una aseguradora de automóvil de Kansas se niega a renovar por el historial de conducción, ¿qué programa debe mencionar en el aviso?",
   "optionA": "Plan de seguro de vehículos de Kansas",
   "optionB": "Fondo estatal de seguridad vial",
   "optionC": "Plan de Kansas FAIR",
-  "optionD": "Asociación de garantía de garantía del seguro estatal",
-  "explanation": "Un asegurador que declina la renovación por una razón que no sea el pago debe mencionar el posible elegibilidad para el plan de seguro de automóvil. El plan FAIR sirve un mercado diferente. (K.S.A. 40-278)"
+  "optionD": "Asociación estatal de garantía de seguros",
+  "explanation": "Una aseguradora que se niega a renovar por un motivo distinto del impago debe mencionar la posible elegibilidad para el plan de seguro de automóvil. El Plan FAIR atiende un mercado distinto. (K.S.A. 40-278)"
  },
  "PCKS-KSAUTO-004": {
   "question": "¿Cuáles son los límites mínimos de responsabilidad auto privado de Kansas en miles de dólares?",
@@ -864,63 +864,63 @@
   "explanation": "Los pagos atrasados del PIP tienen un interés anual simple del 18%. La tasa se aplica a los beneficios atrasados, no a todas las reclamaciones pendientes. (K.S.A. 40-3110)"
  },
  "PCKS-KSAUTO-008": {
-  "question": "¿Qué beneficios tiene Kansas para proteger las lesiones personales después de un accidente relacionado con el trabajo?",
+  "question": "¿Qué descuenta Kansas de las prestaciones de protección contra lesiones personales después de un accidente de automóvil relacionado con el trabajo?",
   "optionA": "Beneficios de salud de grupo del empleador",
   "optionB": "Limitaciones de responsabilidad del empleador",
   "optionC": "Beneficios de compensación de trabajadores pagaderos",
-  "optionD": "El conductor de la licencia de enfermedad balance",
-  "explanation": "El PIP normalmente paga primero, pero las prestaciones pagaderas en virtud de la ley de compensación de los trabajadores se acreditan en contra de ella. Un límite de responsabilidad no es una prestación pagada por el daño. (K.S.A. 40-3110)"
+  "optionD": "Saldo de licencia por enfermedad del conductor",
+  "explanation": "La PIP normalmente paga primero, pero se descuentan las prestaciones pagaderas conforme a la ley de compensación laboral. Un límite de responsabilidad civil no es una prestación pagada por la lesión. (K.S.A. 40-3110)"
  },
  "PCKS-KSAUTO-009": {
-  "question": "¿Cómo puede un Kansas llamado declinación asegurado límite motorista no asegurado por encima del mínimo legal?",
+  "question": "¿Cómo puede un asegurado designado de Kansas rechazar los límites de cobertura de automovilistas sin seguro por encima del mínimo legal?",
   "optionA": "Instruyendo verbalmente a un corredor",
   "optionB": "Llamando al asegurador",
   "optionC": "Al pagar una prima reducida",
   "optionD": "Por rechazo escrito",
-  "explanation": "Un asegurado nombrado puede rechazar el exceso de escrito en nombre de todos asegurados bajo la póliza. El asegurado no puede utilizar ese rechazo para caer por debajo del mínimo legal. (K.S.A. 40-284)"
+  "explanation": "Un asegurado designado puede rechazar por escrito el exceso en nombre de todos los asegurados de la póliza. El rechazo no permite reducir la cobertura por debajo del mínimo legal. (K.S.A. 40-284)"
  },
  "PCKS-KSAUTO-010": {
-  "question": "Un reclamante de Kansas tiene límites motoristas no asegurados aplicables de $50.000 y $ 100.000. ¿Cuál es la recuperación máxima combinada?",
+  "question": "Un reclamante de Kansas tiene límites aplicables de cobertura de automovilistas sin seguro de $50,000 y $100,000. ¿Cuál es la indemnización combinada máxima?",
   "optionA": "$75,000",
   "optionB": "$100,000",
   "optionC": "$150,000",
   "optionD": "$50,000",
-  "explanation": "Kansas limita la recuperación al límite máximo aplicable. La póliza más grande proporciona el techo, por lo que los límites no se unen. (K.S.A. 40-284)"
+  "explanation": "Kansas limita la indemnización al mayor límite individual aplicable. La póliza de mayor límite establece el máximo, por lo que no se suman los límites. (K.S.A. 40-284)"
  },
  "PCKS-COM-001": {
-  "question": "¿Cuál es el número mínimo de partes de cobertura en una póliza comercial de paquetes?",
+  "question": "¿Cuál es el número mínimo de secciones de cobertura de una póliza comercial combinada?",
   "optionA": "Cuatro",
   "optionB": "Uno",
   "optionC": "Tres",
   "optionD": "Dos",
-  "explanation": "Un paquete comercial combina al menos dos coberturas, como propiedad comercial y responsabilidad general. Una póliza con una parte de cobertura es monolinea."
+  "explanation": "Una póliza comercial combinada reúne al menos dos coberturas, como bienes comerciales y responsabilidad civil general. Una sola sección sería una póliza de un solo ramo."
  },
  "PCKS-COM-004": {
-  "question": "¿Qué clasifica el Formulario de cobertura de edificios y bienes personales como parte de un edificio de tiendas?",
-  "optionA": "Escáneres de control portátiles",
+  "question": "¿Qué clasifica el formulario de cobertura de edificios y bienes personales como parte del edificio de una tienda?",
+  "optionA": "Escáneres portátiles de caja",
   "optionB": "Inventario en exhibición",
-  "optionC": "Mecanismo permanentemente instalado",
-  "optionD": "Oficinas y sillas",
-  "explanation": "La cobertura de la construcción incluye maquinaria y equipo permanentemente instalados. Mobiliario de oficina móvil y acciones para la venta son propiedad personal de negocios."
+  "optionC": "Maquinaria instalada permanentemente",
+  "optionD": "Escritorios y sillas de oficina",
+  "explanation": "La cobertura de edificios incluye maquinaria y equipos instalados de forma permanente. Los muebles de oficina movibles y mercancías destinadas a la venta son bienes personales comerciales."
  },
  "PCKS-COM-006": {
   "question": "¿Qué propiedad excluye el Formulario de cobertura de edificios y bienes personales?",
   "optionA": "Mobiliario de oficina",
-  "optionB": "Mecanismo permanentemente instalado",
+  "optionB": "Maquinaria instalada permanentemente",
   "optionC": "Mercancías destinadas a la venta",
   "optionD": "Dinero y valores",
   "explanation": "El formulario enumera dinero y valores como propiedad no cubierta. Seguro comercial de delitos puede cubrir estos activos."
  },
  "PCKS-COM-008": {
-  "question": "¿Qué conjunto de peligros cubren las causas comerciales de la forma básica de pérdida?",
+  "question": "¿Qué conjunto de riesgos cubre el formulario comercial básico de causas de pérdida?",
   "optionA": "Incendio, vandalismo y fugas de los rociadores",
   "optionB": "Fuego, granizo y peso de nieve",
-  "optionC": "Iluminación, humo y objetos caídos",
+  "optionC": "Rayo, humo y caída de objetos",
   "optionD": "Tormenta de viento, disturbios e inundación",
-  "explanation": "La forma básica enumera el fuego, el vandalismo y la fuga de espolvoradores. La forma amplia agrega objetos de caída y el peso de la nieve. El diluvio requiere protección separada."
+  "explanation": "El formulario básico enumera incendio, vandalismo y fugas de rociadores. El formulario amplio añade caída de objetos y peso de la nieve. La inundación requiere cobertura independiente."
  },
  "PCKS-COM-011": {
-  "question": "¿Qué causa de pérdida excluye generalmente el formulario especial comercial no endodado?",
+  "question": "¿Qué causa de pérdida suele excluir el formulario comercial especial sin endosos?",
   "optionA": "Inundación de ríos",
   "optionB": "Conmoción civil",
   "optionC": "Rayos",
@@ -928,44 +928,44 @@
   "explanation": "La forma especial abarca los riesgos de pérdida física directa a menos que se excluya o se limite. Su exclusión de agua incluye inundaciones, aunque la póliza abarca muchas otras pérdidas de tormenta."
  },
  "PCKS-COM-012": {
-  "question": "Un edificio de $1,000,000 lleva $600,000 en cobertura, 90% de coinsurance y un $1,000 deducible. ¿Qué paga el asegurador en una pérdida de fuego cubierta $90.000?",
+  "question": "Un edificio valorado en $1,000,000 tiene $600,000 de cobertura, una cláusula de coseguro del 90 % y un deducible de $1,000. ¿Cuánto paga la aseguradora por una pérdida cubierta de $90,000 por incendio?",
   "optionA": "$89,000",
   "optionB": "$54,000",
   "optionC": "$59,000",
   "optionD": "$60,000",
-  "explanation": "El seguro obligatorio es de 90% de $1,000,000, o $900,000. El propietario llevó dos tercios de eso, por lo que multiplica $90.000 por dos tercios para obtener $60,000. Subterrestre los $1,000 deducible para obtener $59,000."
+  "explanation": "El seguro exigido es el 90 % de $1,000,000, es decir, $900,000. El propietario contrató dos tercios de esa cantidad, por lo que se multiplican $90,000 por dos tercios para obtener $60,000. Se resta el deducible de $1,000 para obtener $59,000."
  },
  "PCKS-COM-013": {
-  "question": "¿Qué hace la opción Valor Acordado en un formulario comercial de Edificio y Propiedad Personal?",
-  "optionA": "Garantías de costo de sustitución completo",
-  "optionB": "Suspende la condición de la garantía de la moneda",
+  "question": "¿Qué hace la opción de valor convenido en un formulario comercial de cobertura de edificios y bienes personales?",
+  "optionA": "Garantiza el costo de reposición íntegro",
+  "optionB": "Suspende la condición de coseguro",
   "optionC": "Aumenta el límite con la inflación",
-  "optionD": "Elimina la pérdida deducible",
-  "explanation": "La garantía no se aplica mientras la opción de valor acordada está en vigor. El pago todavía puede reducirse si el límite es inferior al valor acordado."
+  "optionD": "Elimina el deducible por pérdida",
+  "explanation": "El coseguro no se aplica mientras esté vigente la opción de valor convenido. El pago puede reducirse si el límite es inferior al valor convenido."
  },
  "PCKS-COM-021": {
-  "question": "¿Qué negocio generalmente se ajusta mejor a un pequeño negocio BOP?",
-  "optionA": "Transporte de carga regional",
+  "question": "¿Qué negocio generalmente se ajusta mejor a una póliza BOP de pequeñas empresas?",
+  "optionA": "Transportista regional de carga",
   "optionB": "Fundición industrial",
-  "optionC": "Mango de tierra del aeropuerto",
-  "optionD": "Tienda de hardware para vecinos",
-  "explanation": "Una póliza de propietarios de negocios está diseñada para las pequeñas operaciones de la calle principal que reúnen los requisitos, incluyendo tiendas minoristas. Los riesgos industriales y de transporte generalmente necesitan una cobertura más especializada."
+  "optionC": "Operador de servicios de tierra de aeropuerto",
+  "optionD": "Ferretería del barrio",
+  "explanation": "Una póliza para propietarios de negocios está diseñada para pequeños establecimientos comerciales elegibles, incluidas tiendas minoristas. Los riesgos industriales y de transporte suelen requerir cobertura más especializada."
  },
  "PCKS-COM-024": {
-  "question": "¿Qué protección tiene una póliza típica de propietarios de negocios que incluye más allá del formulario comercial de Edificios y Propiedad Personal?",
+  "question": "¿Qué protección incluye una póliza típica para propietarios de negocios además del formulario comercial de cobertura de edificios y bienes personales?",
   "optionA": "Prestaciones por accidentes de trabajo",
   "optionB": "Responsabilidad comercial de automóviles",
-  "optionC": "Responsabilidad general",
+  "optionC": "Responsabilidad civil general",
   "optionD": "Responsabilidad de los directores y funcionarios",
-  "explanation": "Un BOP combina propiedad comercial y responsabilidad general, comúnmente con cobertura de interrupción de negocios. El formulario de construcción y propiedad personal por sí mismo cubre pérdidas de propiedad."
+  "explanation": "Una BOP combina cobertura de bienes comerciales y responsabilidad civil general, comúnmente con cobertura por interrupción del negocio. El formulario de edificios y bienes personales por sí solo cubre pérdidas de bienes."
  },
  "PCKS-COM-032": {
-  "question": "Un cajero de la tienda en secreto guarda depósitos. ¿Qué cobertura del crimen aborda la pérdida de la tienda?",
+  "question": "Un cajero de una tienda se apropia en secreto de depósitos. ¿Qué cobertura contra delitos responde por la pérdida de la tienda?",
   "optionA": "Deshonestidad de los empleados",
   "optionB": "Falsificación o alteración",
   "optionC": "Dinero falsificado",
-  "optionD": "Fondos de transferencia de fraude",
-  "explanation": "La cobertura de la falsificación del empleado aborda el robo del dinero del empleador por un trabajador. La cobertura de la falencia se refiere a instrumentos falsos o alterados."
+  "optionD": "Fraude en transferencias de fondos",
+  "explanation": "La cobertura de deshonestidad de empleados protege contra el robo de dinero del empleador cometido por un trabajador. La cobertura de falsificación corresponde a instrumentos falsos o alterados."
  },
  "PCKS-LIA-002": {
   "question": "¿Qué acusación se encuentra dentro de la cobertura B de CGL?",
@@ -973,95 +973,95 @@
   "optionB": "Daños por incendios en locales arrendados",
   "optionC": "Lesiones causadas por un producto defectuoso",
   "optionD": "Falsa detención de un comprador",
-  "explanation": "La cobertura B incluye arresto o detención falsos entre sus delitos de lesiones personales y publicitarias. Daños corporales accidentales y daños de propiedad caen bajo la cobertura A."
+  "explanation": "La cobertura B incluye el arresto o detención ilegal entre los actos que constituyen lesiones personales y publicitarias. Las lesiones corporales accidentales y los daños materiales corresponden a la cobertura A."
  },
  "PCKS-LIA-003": {
-  "question": "Un comprador viaja en una tienda. ¿Qué debe establecerse sobre negligencia bajo CGL Coverage C?",
-  "optionA": "El dueño de la tienda fue culpable",
-  "optionB": "Shopper era libre de culpa",
+  "question": "Un comprador tropieza dentro de una tienda. ¿Qué debe establecerse sobre la negligencia según la cobertura C del CGL?",
+  "optionA": "El propietario de la tienda tuvo la culpa",
+  "optionB": "El comprador no tuvo la culpa",
   "optionC": "Ambas partes compartieron la culpa",
-  "optionD": "No se necesita encontrar la culpa",
-  "explanation": "La cobertura C puede pagar los gastos médicos calificados sin una determinación de responsabilidad. Los gastos deben cumplir con las condiciones de presentación de informes y de tiempo de la póliza."
+  "optionD": "No hace falta determinar la culpa",
+  "explanation": "La cobertura C puede pagar gastos médicos que cumplan los requisitos sin determinar responsabilidad civil. Los gastos deben cumplir las condiciones de notificación y plazos de la póliza."
  },
  "PCKS-LIA-005": {
-  "question": "¿Qué evento puede calificar como un evento bajo la definición CGL?",
+  "question": "¿Qué evento puede considerarse una ocurrencia según la definición del CGL?",
   "optionA": "Una demanda de daños",
   "optionB": "Un aviso de intención de demandar",
   "optionC": "Exposición accidental repetida",
   "optionD": "Una oferta de liquidación escrita",
-  "explanation": "Un incidente es un accidente e incluye una exposición continua o reiterada a las mismas condiciones dañinas. Una demanda de indemnización es una reclamación."
+  "explanation": "Una ocurrencia es un accidente e incluye una exposición continua o repetida a condiciones perjudiciales sustancialmente iguales. Una demanda de indemnización es una reclamación."
  },
  "PCKS-LIA-007": {
-  "question": "Una póliza hecha por reclamaciones 2026 tiene una fecha retroactiva del 1 de julio de 2025. ¿Qué lesión se produce en el período que reúne los requisitos?",
+  "question": "Una póliza de 2026 basada en reclamaciones presentadas tiene una fecha retroactiva del 1 de julio de 2025. ¿Qué lesión se produce dentro del período elegible?",
   "optionA": "1 de diciembre de 2024",
   "optionB": "1o de abril de 2025",
   "optionC": "1 de enero de 2027",
   "optionD": "1 de septiembre de 2025",
-  "explanation": "La fecha retroactiva establece la fecha de prescripción más temprana, incluso si precede a este plazo de póliza. La reclamación también debe cumplir los requisitos de presentación."
+  "explanation": "La fecha retroactiva establece la primera fecha elegible de lesión, incluso si precede a la vigencia de esta póliza. La reclamación también debe cumplir los requisitos de presentación."
  },
  "PCKS-LIA-008": {
-  "question": "¿Qué puede añadir un período prolongado de presentación de informes a una póliza de responsabilidad por reclamaciones?",
+  "question": "¿Qué puede añadir un período ampliado de notificación a una póliza de responsabilidad civil basada en reclamaciones presentadas?",
   "optionA": "Cobertura para lesiones durante la extensión",
   "optionB": "Aumento del límite de reclamaciones",
   "optionC": "Una fecha retroactiva anterior",
-  "optionD": "Más tiempo para presentar reclamaciones calificativas",
-  "explanation": "La extensión permite que las reclamaciones que implican clasificar eventos pasados se hagan después de que la póliza termine. No extiende el período en que puede ocurrir una nueva lesión."
+  "optionD": "Más tiempo para presentar reclamaciones que cumplan los requisitos",
+  "explanation": "La ampliación permite presentar reclamaciones por acontecimientos pasados que cumplan los requisitos después de que termine la póliza. No amplía el período en que puede ocurrir una nueva lesión."
  },
  "PCKS-LIA-011": {
-  "question": "Un arrendatario causa $140,000 en daños cubiertos de fuego a una oficina arrendada. ¿El límite de ocurrencia de CGL es de $500,000 y el límite de locales alquilados es de $100,000?",
+  "question": "Un arrendatario causa $140,000 de daños cubiertos por incendio a una oficina arrendada. El límite por ocurrencia del CGL es de $500,000 y el límite de daños a locales arrendados es de $100,000. ¿Cuál es el límite de indemnización en este caso?",
   "optionA": "$40,000",
   "optionB": "$140,000",
   "optionC": "$100,000",
   "optionD": "$500,000",
-  "explanation": "El daño separado a los locales alquilados a usted limita el pago de tapas a $ 100.000 para esta ubicación. El límite de ocurrencia superior no aumenta esa tapa."
+  "explanation": "El límite independiente de daños a locales arrendados fija un máximo de $100,000 para esta ubicación. El límite por ocurrencia, aunque sea superior, no aumenta ese máximo."
  },
  "PCKS-LIA-012": {
   "question": "¿Qué reclamación directa de lesión contra una tienda cae bajo la exclusión de responsabilidad del empleador CGL?",
   "optionA": "Conductor de entrega visitando la tienda",
-  "optionB": "Estantes de almacén de dinero dañado",
+  "optionB": "Cajero lesionado al reponer productos en los estantes de la tienda",
   "optionC": "El comprador herido en el estacionamiento",
   "optionD": "Cliente herido por un producto",
-  "explanation": "La exclusión se aplica a lesiones corporales al empleado del asegurado que surge de y en el curso del trabajo. El conductor del proveedor visitante no es un empleado de la tienda."
+  "explanation": "La exclusión se aplica a lesiones corporales de un empleado del asegurado que surgen del trabajo y durante su ejercicio. Un conductor de un proveedor que visita la tienda no es empleado de esta."
  },
  "PCKS-LIA-014": {
   "question": "¿Qué acuerdo enumera específicamente el CGL como contrato asegurado?",
-  "optionA": "Acuerdo de vía lateral de ferrocarril",
+  "optionA": "Acuerdo sobre vía ferroviaria secundaria (sidetrack)",
   "optionB": "Acuerdo de compensación de empleados",
   "optionC": "Acuerdo de garantía de producto",
   "optionD": "Acuerdo de préstamo comercial",
-  "explanation": "La definición incluye expresamente acuerdos de margen. La exclusión de responsabilidad contractual tiene una excepción para la responsabilidad calificativa asumida en un contrato asegurado cuando el daño o daño ocurre después de la ejecución."
+  "explanation": "La definición incluye expresamente los acuerdos sobre vías ferroviarias secundarias. La exclusión de responsabilidad contractual tiene una excepción para la responsabilidad que reúna los requisitos asumida en un contrato asegurado si las lesiones o daños ocurren después de su celebración."
  },
  "PCKS-LIA-015": {
   "question": "¿Qué determina los beneficios que se pagan en virtud de la primera parte de una póliza de compensación de trabajadores?",
   "optionA": "Limitaciones de responsabilidad del empleador",
   "optionB": "Programa de compensación del empleador",
-  "optionC": "Ley de indemnización aplicable",
+  "optionC": "Ley de compensación laboral aplicable",
   "optionD": "Plan de salud del empleado",
-  "explanation": "La primera parte paga las prestaciones requeridas en virtud de la ley de compensación laboral aplicable. La segunda parte se aplica a los daños de responsabilidad de los empleadores."
+  "explanation": "La Parte Uno paga las prestaciones exigidas por la ley de compensación laboral aplicable. Los límites de la Parte Dos corresponden a indemnizaciones por responsabilidad civil del empleador."
  },
  "PCKS-LIA-019": {
   "question": "¿Qué significa generalmente remedio exclusivo para un empleado con una lesión resarcible en el lugar de trabajo?",
   "optionA": "Los beneficios dependen de probar negligencia",
   "optionB": "Beneficios reemplazan una demanda de negligencia contra el empleador",
-  "optionC": "Prestaciones de la barra de beneficios contra terceros no relacionados",
+  "optionC": "Las prestaciones impiden reclamar contra terceros ajenos",
   "optionD": "Beneficios reemplazan el derecho a la atención médica",
-  "explanation": "Un empleado generalmente recibe beneficios legales sin probar negligencia y no puede demandar al empleador por negligencia sobre esa lesión. La regla no libera automáticamente a un tercero no relacionado."
+  "explanation": "En general, un empleado recibe prestaciones establecidas por ley sin demostrar negligencia y no puede además demandar al empleador por negligencia respecto a esa lesión. La norma no exime automáticamente de responsabilidad a terceros ajenos."
  },
  "PCKS-LIA-021": {
-  "question": "Un paraguas cubre una reclamación excluida por la póliza subyacente. ¿Qué cantidad puede tener que absorber primero el negocio?",
-  "optionA": "Limitación de las pólizas",
-  "optionB": "Retención asegurada por cuenta propia",
-  "optionC": "Subyacente anual",
-  "optionD": "Limite de la ocurrencia de Umbrella",
-  "explanation": "Un paraguas puede cubrir algunas lagunas en el seguro subyacente después de que el asegurado paga una retención de autoseguro. El límite subyacente completo no es necesariamente la cantidad retenida."
+  "question": "Una póliza de responsabilidad civil tipo sombrilla (umbrella) cubre una reclamación excluida por la póliza subyacente. ¿Qué importe puede tener que asumir primero la empresa?",
+  "optionA": "Límite de la póliza subyacente",
+  "optionB": "Retención a cargo del asegurado",
+  "optionC": "Límite agregado anual subyacente",
+  "optionD": "Límite por ocurrencia de la póliza sombrilla",
+  "explanation": "Una póliza sombrilla puede cubrir algunas carencias del seguro subyacente después de que el asegurado pague una retención a su cargo. El importe retenido no es necesariamente todo el límite subyacente."
  },
  "PCKS-LIA-024": {
-  "question": "¿Qué reclamación es el seguro de responsabilidad de directores y oficiales diseñado para abordar?",
-  "optionA": "Daños visitantes durante una reunión de la junta",
-  "optionB": "Adecuación de los accionistas sobre mala gestión",
+  "question": "¿Qué reclamación pretende cubrir el seguro de responsabilidad de directores y administradores?",
+  "optionA": "Lesión de un visitante durante una reunión de la junta",
+  "optionB": "Demanda de accionistas por mala gestión",
   "optionC": "Lesiones del cliente de un producto defectuoso",
   "optionD": "Robo de fondos de la empresa por un empleado",
-  "explanation": "La cobertura de DTL aborda las reclamaciones de actos ilícitos por directores y oficiales en sus funciones de gestión."
+  "explanation": "La cobertura D&O responde a reclamaciones por actos indebidos de directores y administradores en sus funciones de gestión. El robo cometido por empleados requiere cobertura contra delitos."
  },
  "PCKS-OTH-002": {
   "question": "Una póliza de NFIP recién adquirida generalmente tiene efecto después de un período de espera de:",
@@ -1072,40 +1072,40 @@
   "explanation": "El período de espera estándar es de 30 días a partir de la compra. Una excepción se aplica cuando la cobertura de inundación es necesaria en un cierre de préstamo."
  },
  "PCKS-OTH-005": {
-  "question": "Para el rápido despido superficial, ¿qué área mínima o propiedad cuenta cumple con la definición de inundación NFIP?",
-  "optionA": "Una acre o dos propiedades",
+  "question": "En caso de escorrentía superficial rápida, ¿qué superficie mínima o número de propiedades cumple la definición de inundación del NFIP?",
+  "optionA": "Un acre o dos propiedades",
   "optionB": "Dos acres o dos propiedades",
   "optionC": "Dos acres o tres propiedades",
   "optionD": "Tres acres o una propiedad",
-  "explanation": "El desvío inusual y rápido debe generalmente inundar temporalmente al menos dos acres de tierra normalmente seca o dos o más propiedades, una de ellas tuya. Una pequeña área en un solo terreno cae corto."
+  "explanation": "Una escorrentía inusual y rápida debe inundar de manera general y temporal al menos dos acres de terreno normalmente seco o dos propiedades o más, una de ellas del asegurado. Una pequeña superficie en un solo terreno no basta."
  },
  "PCKS-OTH-006": {
   "question": "¿Qué hacen las aseguradoras que participan en el programa Write Your Own del NFIP?",
   "optionA": "Establecer tasas de prima de inundaciones locales",
   "optionB": "Escribir nuevas exclusiones para cada región",
   "optionC": "Decide límites de la zona de inundación federal",
-  "optionD": "Pólizas de emisión y manejo de reclamaciones",
-  "explanation": "Participar aseguradores emiten pólizas federales estándar de inundación y organizan ajustes y pagos de reclamos. Deben seguir las tasas y reglas federales."
+  "optionD": "Emitir pólizas y tramitar reclamaciones",
+  "explanation": "Las aseguradoras participantes emiten pólizas federales estándar de inundación y gestionan la tasación y pago de reclamaciones. Deben seguir las tarifas y normas federales."
  },
  "PCKS-OTH-007": {
-  "question": "En un bono de construcción, ¿cómo se llama el contratista cuyo trabajo está garantizado?",
+  "question": "En una fianza de construcción, ¿cómo se llama el contratista cuyo trabajo está garantizado?",
   "optionA": "Beneficiario de la fianza (obligee)",
   "optionB": "Fiador (surety)",
   "optionC": "Beneficiario",
   "optionD": "Obligado principal",
-  "explanation": "El contratista es el principal. La garantía respalda la obligación, y el propietario del proyecto es el deudor."
+  "explanation": "El contratista es el obligado principal. El fiador garantiza la obligación y el propietario del proyecto es el beneficiario de la fianza."
  },
  "PCKS-OTH-010": {
   "question": "¿Qué fianza garantiza que un contratista termine la construcción según el contrato?",
-  "optionA": "Fijo de Fidelidad",
-  "optionB": "Pagos",
-  "optionC": "Activo de ejecución",
-  "optionD": "Bono de mantenimiento",
-  "explanation": "Un bono de rendimiento respalda la obligación del contratista de completar el trabajo. Un bono de pago protege a proveedores y subcontratistas contra el impago."
+  "optionA": "Fianza de fidelidad",
+  "optionB": "Fianza de pago",
+  "optionC": "Fianza de cumplimiento",
+  "optionD": "Fianza de mantenimiento",
+  "explanation": "Una fianza de cumplimiento respalda la obligación del contratista de terminar la obra. Una fianza de pago protege a proveedores y subcontratistas contra el impago."
  },
  "PCKS-OTH-015": {
-  "question": "En el marco de la Iniciativa de Viena, ¿qué parte de una oferta de pérdidas de terrorismo certificadas puede diferir materialmente de otros riesgos abarcados?",
-  "optionA": "Premium cobrado",
+  "question": "Según TRIA, ¿qué parte de una oferta de cobertura para pérdidas por actos de terrorismo certificados puede diferir significativamente de otros riesgos cubiertos?",
+  "optionA": "Prima cobrada",
   "optionB": "Límites de cobertura",
   "optionC": "Cantidad deducible",
   "optionD": "Condiciones de póliza",
@@ -1117,6 +1117,6 @@
   "optionB": "Difamación",
   "optionC": "Devolución indebida de parte de la prima (rebating)",
   "optionD": "Coacción",
-  "explanation": "Twisting utiliza comparaciones o declaraciones engañosas para inducir a un titular de la póliza a renunciar a la cobertura existente. La reducción implica un inductor no autorizado como un descuento de prima."
+  "explanation": "El twisting utiliza comparaciones o declaraciones engañosas para inducir a un titular de póliza a abandonar la cobertura existente. El rebating implica un incentivo no autorizado, como un descuento de prima."
  }
 }

@@ -768,7 +768,7 @@
     "Adaptable, pero con toda la retroalimentación retenida hasta la liberación final",
     "Adaptación, liberación de pequeños incrementos y aprendizaje de la retroalimentación del usuario"
    ],
-   "explanation": "Alta incertidumbre sobre lo que los usuarios valoran pide un enfoque adaptable con frecuentes versiones y retroalimentación. Un plan detallado no puede eliminar la incertidumbre sobre las necesidades, y mantener retroalimentación los comentarios derrota el propósito de adaptarse."
+   "explanation": "La gran incertidumbre sobre lo que los usuarios valoran requiere un enfoque adaptativo con entregas frecuentes y retroalimentación. Un plan inicial detallado no elimina la incertidumbre sobre las necesidades y retrasar los comentarios anula la finalidad de adaptarse."
   },
   "CAPM-T2-002": {
    "stem": "¿Qué término describe un grupo de proyectos relacionados gestionados de manera coordinada para obtener beneficios que no estarían disponibles para gestionarlos individualmente?",
@@ -778,17 +778,17 @@
     "Programa",
     "Fase"
    ],
-   "explanation": "Es decir, la definición de un programa de PMI. Una cartera es más amplia y se organiza en torno a objetivos estratégicos, una fase es parte del ciclo de vida de un proyecto, y las operaciones están en marcha."
+   "explanation": "Esta es la definición de programa de PMI. Un portafolio es más amplio y se organiza en torno a objetivos estratégicos, una fase es parte del ciclo de vida de un proyecto y las operaciones son trabajo continuo."
   },
   "CAPM-T2-003": {
    "stem": "¿Cuál es la responsabilidad principal del equipo del proyecto?",
    "options": [
-    "Realización de la obra que produce los productos del proyecto",
-    "Aprobando la carta y la financiación del proyecto desde el inicio",
-    "Selección de los proyectos que pertenecen a la cartera de la empresa",
+    "Realizar el trabajo que produce los entregables del proyecto",
+    "Aprobar el acta de constitución y financiar el proyecto desde el inicio",
+    "Seleccionar los proyectos que pertenecen al portafolio de la empresa",
     "Establecer los objetivos estratégicos de toda la organización"
    ],
-   "explanation": "El equipo del proyecto realiza la labor del proyecto para crear sus productos. Patrocinadores aprueban y financian, estrategia de conjunto de ejecutivos y gestión de cartera selecciona proyectos."
+   "explanation": "El equipo realiza el trabajo del proyecto para crear sus entregables. Los patrocinadores aprueban y financian, los ejecutivos establecen la estrategia y la gestión del portafolio selecciona proyectos."
   },
   "CAPM-T2-004": {
    "stem": "Una empresa está construyendo un puente bajo estrictas normas de seguridad, con un contrato de precio fijo y un diseño que ya ha sido aprobado. ¿Qué enfoque se ajusta mejor?",
@@ -801,14 +801,14 @@
    "explanation": "El alcance definido, el control regulatorio y el alto costo del cambio apuntan a un enfoque predictivo. Los métodos adaptables se utilizan mucho más allá del software, por lo que no es la razón; la razón es el diseño estable y aprobado."
   },
   "CAPM-T2-005": {
-   "stem": "¿En un proyecto adaptable, que papel suele ser propietario y prioriza el atraso del producto donde se mantienen los requisitos?",
+   "stem": "En un proyecto adaptativo, ¿qué rol suele ser propietario del product backlog donde se mantienen los requisitos y lo prioriza?",
    "options": [
     "Patrocinador del proyecto",
-    "Plan de control de cambios",
+    "Comité de control de cambios",
     "Propietario del producto",
-    "Funcional manager"
+    "Gerente funcional"
    ],
-   "explanation": "En proyectos de adaptación el propietario del producto posee y ordena el atraso, a menudo con ayuda de un analista de negocios. Los consejos de control de cambios pertenecen a la gobernanza predictiva, y los patrocinadores y administradores funcionales no gestionan el atraso."
+   "explanation": "En proyectos adaptativos, el propietario del producto posee y ordena el backlog, a menudo con ayuda de un analista de negocio. Los comités de control de cambios pertenecen a la gobernanza predictiva, y los patrocinadores y gerentes funcionales no gestionan el backlog."
   },
   "CAPM-T2-006": {
    "stem": "¿Cuál es la razón principal para compartir una hoja de ruta de productos con los interesados?",
@@ -824,31 +824,31 @@
    "stem": "Según los principios del Manifiesto Agil, ¿cuál es la medida primaria del progreso?",
    "options": [
     "Documentos aprobados",
-    "Porcentaje de gastos en el presupuesto",
+    "Porcentaje del presupuesto gastado",
     "Horas trabajadas por el equipo",
-    "Programa de trabajo"
+    "Software funcionando"
    ],
-   "explanation": "El principio establece que el software de trabajo es la medida primaria de progreso. Horas, documentos y gastos no muestran si se ha entregado el valor."
+   "explanation": "El principio establece que el software funcionando es la medida principal del progreso. Las horas, documentos y gastos no indican si se ha entregado valor."
   },
   "CAPM-T2-008": {
-   "stem": "Un equipo entrega un sistema de nómina usable cada pocos meses, con cada entrega agregando nuevas funciones de trabajo al último. ¿Qué ciclo de vida del desarrollo es este?",
+   "stem": "Un equipo entrega una parte utilizable de un sistema de nóminas cada pocos meses y cada entrega añade funciones que funcionan a la anterior. ¿Qué ciclo de vida de desarrollo es este?",
    "options": [
-    "Incrementable",
-    "Linear con una sola entrega",
+    "Incremental",
+    "Lineal con un solo traspaso",
     "Predictivo",
-    "Cascada con una versión final"
+    "Cascada con una única entrega final"
    ],
    "explanation": "Un ciclo de vida incremental produce el entregable a través de una serie de adiciones, cada una una pieza útil del todo. Los enfoques predictivos, lineales y de cascada entregan el producto terminado una vez, al final."
   },
   "CAPM-T2-009": {
    "stem": "¿En una organización matriz fuerte, que generalmente tiene más autoridad sobre el proyecto: el gerente del proyecto o el administrador funcional?",
    "options": [
-    "Siempre tienen la misma autoridad",
-    "Director de proyectos",
-    "Tampoco, ya que el cliente tiene toda autoridad",
-    "Funcional manager"
+    "Siempre tienen exactamente la misma autoridad",
+    "Director del proyecto",
+    "Ninguno, porque el cliente tiene toda la autoridad",
+    "Gerente funcional"
    ],
-   "explanation": "En una matriz fuerte el gerente del proyecto tiene autoridad moderada a alta, más que el administrador funcional. En una matriz débil el balance apunta hacia el administrador funcional, y en una autoridad matriz equilibrada se comparte."
+   "explanation": "En una matriz fuerte, el director del proyecto tiene autoridad moderada a alta, mayor que el gerente funcional. En una matriz débil, la autoridad se inclina hacia el gerente funcional, y en una matriz equilibrada se comparte."
   },
   "CAPM-T2-010": {
    "stem": "¿Qué dice la regla del 100 por ciento sobre una estructura de desglose de trabajo?",
@@ -858,7 +858,7 @@
     "El WBS debe ser aprobado por todos los interesados antes de que pueda ser utilizado",
     "El WBS incluye todo el trabajo del proyecto y ningún trabajo más allá de él"
    ],
-   "explanation": "Bajo la regla del 100 por ciento, el WBS captura todo el trabajo definido por el alcance del proyecto, incluyendo el trabajo de gestión de proyectos, y los hijos de cualquier elemento suman hasta el 100 por ciento de ese elemento. El trabajo fuera del ámbito no pertenece a ella."
+   "explanation": "Según la regla del 100 %, la WBS recoge todo el trabajo definido por el alcance del proyecto, incluido el trabajo de dirección del proyecto, y los componentes secundarios de un elemento suman el 100 % de ese elemento. El trabajo fuera del alcance no pertenece a la WBS."
   },
   "CAPM-T2-011": {
    "stem": "¿Qué es un requisito de los interesados?",
@@ -868,17 +868,17 @@
     "Una lista de interesados que deben asistir a cada una de las reuniones del proyecto",
     "Una regla que limita a los que se les permite unirse al comité directivo del proyecto"
    ],
-   "explanation": "Los requisitos de los interesados describen las necesidades de un grupo de interesados y se ajustan a los requisitos de las empresas y a los requisitos de solución que describen lo que debe hacer el producto."
+   "explanation": "Los requisitos de los interesados describen las necesidades de un interesado o grupo. Conectan los requisitos de negocio con los requisitos de solución que especifican qué debe hacer el producto."
   },
   "CAPM-T2-012": {
-   "stem": "¿Qué es un buzón de tiempo?",
+   "stem": "¿Qué es un timebox (intervalo de tiempo fijo)?",
    "options": [
     "Un área de almacenamiento donde el equipo mantiene terminados los entregables hasta la liberación",
     "Calendario en el que el director del proyecto registra los días de licencia del equipo",
     "Reserva de tiempo extra añadido al final del proyecto para cualquier demora inesperada",
     "Un período fijo de tiempo en el que se debe realizar una actividad o un trabajo"
    ],
-   "explanation": "Un horario es un período de tiempo fijo y corto, como un sprint de dos semanas o un escrúpulo diario de 15 minutos, dentro del cual se realiza el trabajo. No es almacenaje, un calendario de vacaciones o una reserva programada."
+   "explanation": "Un timebox es un período de tiempo fijo y corto, como un sprint de dos semanas o un daily scrum de 15 minutos, durante el cual se realiza el trabajo. No es almacenamiento, un calendario de permisos ni una reserva de cronograma."
   },
   "CAPM-T2-013": {
    "stem": "Un competidor lanza una nueva característica que cambia las expectativas del cliente. ¿Qué debe pasar con la hoja de ruta del producto?",
@@ -888,7 +888,7 @@
     "Añada la característica del competidor en la parte superior sin evaluar su valor",
     "Revise y actualice las prioridades si la nueva información lo justifica"
    ],
-   "explanation": "Una hoja de ruta es un documento de vida que se revisa y actualiza como condiciones de mercado, retroalimentación y cambio de estrategia. Los cambios deben seguir basándose en una evaluación de valor, no copiados sin pensamiento."
+   "explanation": "Una hoja de ruta es un documento vivo que se revisa y actualiza a medida que cambian las condiciones de mercado, la retroalimentación y la estrategia. Los cambios deben basarse en una evaluación del valor, no copiarse sin reflexión."
   },
   "CAPM-T2-014": {
    "stem": "¿Qué es un ciclo híbrido de vida de proyecto?",
@@ -903,42 +903,42 @@
   "CAPM-T2-015": {
    "stem": "Un director de proyecto se reúne con un gerente funcional para acordar que un especialista en bases de datos se unirá al proyecto durante dos meses. ¿Cuál es el papel que juega principalmente el director del proyecto?",
    "options": [
-    "Patrocinadores",
+    "Patrocinador",
     "Negociador",
     "Propietario del producto",
     "Auditor de calidad"
    ],
-   "explanation": "Para obtener recursos de los administradores funcionales es necesario negociar. Los fondos patrocinadores y los campeones del proyecto, el propietario del producto gestiona el atraso en el trabajo ágil y un proceso de examen de calidad."
+   "explanation": "Asegurar recursos de los gerentes funcionales requiere negociación. El patrocinador financia y respalda el proyecto, el propietario del producto gestiona el backlog en trabajo ágil y el auditor de calidad revisa procesos."
   },
   "CAPM-T2-016": {
-   "stem": "Un director de proyecto comprime el programa haciendo actividades paralelas que se planearon ejecutar una después de la otra. ¿Cómo se llama esta técnica?",
+   "stem": "Un director del proyecto comprime el cronograma al realizar en paralelo actividades que se habían planificado en secuencia. ¿Cómo se llama esta técnica?",
    "options": [
-    "Planificación de ondas",
-    "Aplastamiento",
-    "Nivelación de los recursos",
-    "Seguimiento rápido"
+    "Planificación gradual (rolling wave)",
+    "Intensificación (crashing)",
+    "Nivelación de recursos",
+    "Ejecución rápida (fast tracking)"
    ],
-   "explanation": "El seguimiento rápido realiza actividades o fases paralelas por lo menos parte de su duración, lo que ahorra tiempo pero añade riesgo y posible re-work. Crashing añade recursos, nivelación ajusta para los límites de recursos, y la planificación de ondas onduladas es sobre el nivel de detalle."
+   "explanation": "La ejecución rápida realiza actividades o fases en paralelo durante al menos una parte de su duración, lo que ahorra tiempo pero añade riesgo y posibles retrabajos. La intensificación añade recursos, la nivelación ajusta el trabajo a los límites de recursos y la planificación gradual trata sobre el nivel de detalle."
   },
   "CAPM-T2-017": {
    "stem": "¿Cuál de estos es un ejemplo de un requisito de transición?",
    "options": [
-    "La empresa debe aumentar las ventas online en un 10 por ciento este año",
-    "El sistema debe permitir que un gerente apruebe las reclamaciones de gastos de un teléfono",
-    "Personal de capacitación para utilizar el nuevo sistema antes de que el antiguo se apaga",
-    "El nuevo sistema debe manejar a 5.000 usuarios al mismo tiempo sin demoras notables"
+    "La empresa debe aumentar las ventas en línea un 10 % este año",
+    "El sistema debe permitir que un gerente apruebe solicitudes de gastos desde un teléfono",
+    "Capacitar al personal para usar el nuevo sistema antes de apagar el anterior",
+    "El nuevo sistema debe admitir 5.000 usuarios simultáneos sin demoras perceptibles"
    ],
    "explanation": "Los requisitos de transición describen las capacidades temporales necesarias para pasar del estado actual al estado futuro, como la capacitación y la conversión de datos. Los otros son requisitos no funcionales, funcionales y empresariales."
   },
   "CAPM-T2-018": {
-   "stem": "¿Qué sucede durante el refinamiento de acumulación de productos?",
+   "stem": "¿Qué sucede durante el refinamiento del product backlog?",
    "options": [
-    "Los elementos de retraso se desglosan, aclaran, se calculan y se ordenan",
-    "El patrocinador aprueba el presupuesto para la próxima liberación del producto",
-    "Los artículos terminados son liberados al cliente y el sprint está cerrado",
-    "El equipo revisa su propio proceso y acepta formas de trabajar mejor"
+    "Los elementos del backlog se desglosan, aclaran, estiman y ordenan",
+    "El patrocinador aprueba el presupuesto para la próxima versión del producto",
+    "Los elementos terminados se entregan al cliente y se cierra el sprint",
+    "El equipo revisa su propio proceso y acuerda cómo trabajar mejor"
    ],
-   "explanation": "La refinamiento es el acto continuo de descomponer y agregar detalles, como descripciones, orden y tamaño, a los artículos de atraso de productos para que estén listos para futuras sprints. La retrospectiva es donde el equipo revisa su proceso."
+   "explanation": "El refinamiento es el proceso continuo de dividir y añadir detalles, como descripciones, orden y tamaño, a elementos del product backlog para prepararlos para futuros sprints. En la retrospectiva el equipo revisa su proceso."
   },
   "CAPM-T2-019": {
    "stem": "¿Por qué los proyectos se describen a menudo como un vehículo para el cambio en una organización?",
@@ -951,7 +951,7 @@
    "explanation": "Los proyectos impulsan el cambio: llevan a la organización de un estado actual a un estado futuro, por ejemplo un nuevo producto, sistema o proceso. No reemplazan las operaciones y se utilizan mucho más que las reorganizaciones."
   },
   "CAPM-T2-020": {
-   "stem": "Un miembro del equipo junior no está seguro de cómo estimar sus tareas. El director del proyecto se sienta con ella, hace preguntas y ayuda a su trabajo en un enfoque. ¿Cuál es el papel?",
+   "stem": "Una integrante junior del equipo no está segura de cómo estimar sus tareas. El director del proyecto se sienta con ella, hace preguntas y le ayuda a determinar un enfoque. ¿Qué rol desempeña?",
    "options": [
     "Administrador de contratos",
     "Entrenador",
@@ -961,57 +961,57 @@
    "explanation": "Ayudar a una persona a desarrollar sus propias habilidades guiando en lugar de hacer el trabajo para ellos es coaching. Los otros roles son sobre comenzar, controlar o administrar el trabajo, no desarrollar a la gente."
   },
   "CAPM-T2-021": {
-   "stem": "¿Qué es generalmente el resultado de estrellarse un horario?",
+   "stem": "¿Cuál suele ser el resultado de intensificar (crashing) un cronograma?",
    "options": [
     "La duración es mayor pero el costo se reduce",
     "Las normas de calidad se reducen para cada tarea",
     "La duración es más corta pero el costo aumenta",
     "El alcance se reduce para que se puedan cumplir las fechas"
    ],
-   "explanation": "La reducción de la duración acorta el costo añadido más bajo al añadir recursos, como horas extraordinarias o personal extra, a actividades de trayectoria crítica. Aumenta el costo; no reduce el alcance o la calidad por el diseño."
+   "explanation": "La intensificación acorta la duración con el menor costo adicional al añadir recursos, como horas extra o personal adicional, a las actividades de la ruta crítica. Aumenta el costo; no reduce deliberadamente el alcance ni la calidad."
   },
   "CAPM-T2-022": {
    "stem": "En un proyecto híbrido, el hardware se construye con un enfoque predictivo y el software con sprints. ¿Cómo se debe manejar el análisis de negocios?",
    "options": [
-    "Definir los requisitos de hardware en el frente y refinar los software en un atraso",
-    "Saltar requisitos formales en el hardware, ya que las sprints se utilizan en el proyecto",
-    "Tratar cada requisito de la misma manera, así que todos ellos están fijos antes de que el trabajo comience",
-    "Que cada desarrollador decida si los requisitos deben ser escritos en absoluto"
+    "Definir los requisitos de hardware al principio y refinar los del software en un backlog",
+    "Omitir requisitos formales del hardware, puesto que se usan sprints en el proyecto",
+    "Tratar todos los requisitos igual y fijarlos antes de comenzar",
+    "Dejar que cada desarrollador decida si se necesita escribir requisitos"
    ],
-   "explanation": "En proyectos híbridos el análisis de negocios se adapta a cada parte: se definen y basan rápidamente requisitos estables de hardware de alto costo de cambio, mientras que los requisitos de software pueden evolucionar en un atraso."
+   "explanation": "En proyectos híbridos, el análisis de negocio se adapta a cada parte: los requisitos estables del hardware, cuyo cambio es costoso, se definen y establecen como línea base al principio, mientras los del software pueden evolucionar en un backlog."
   },
   "CAPM-T2-023": {
    "stem": "¿Qué estiman los puntos de historia?",
    "options": [
-    "Esfuerzo relativo y complejidad de un tema atrasado",
-    "El número exacto de horas que un desarrollador necesita para un artículo",
-    "La cantidad de dinero que el artículo ganará una vez liberado",
-    "Número de personas que necesitan para terminar un artículo en un día"
+    "Esfuerzo y complejidad relativos de un elemento del backlog",
+    "Número exacto de horas que un desarrollador necesita para un elemento",
+    "Cantidad de dinero que generará al publicarse",
+    "Número de personas necesarias para terminar el elemento en un día"
    ],
-   "explanation": "Los puntos de historia son una medida relativa del esfuerzo, la complejidad e incertidumbre de un artículo en comparación con otros artículos. Ellos no son deliberadamente horas, dinero o cuenta de cabeza."
+   "explanation": "Los puntos de historia son una medida relativa del esfuerzo, complejidad e incertidumbre de un elemento respecto a otros. Deliberadamente no representan horas, dinero ni número de personas."
   },
   "CAPM-T2-024": {
-   "stem": "Las ventas, las finanzas y la TI no están de acuerdo sobre cómo debe funcionar el nuevo proceso de orden. ¿Qué técnica es más probable que resolva las diferencias rápidamente?",
+   "stem": "Los equipos de ventas, finanzas y TI no están de acuerdo sobre cómo debe funcionar el nuevo proceso de pedidos. ¿Qué técnica es más probable que resuelva rápidamente las diferencias?",
    "options": [
     "Pedir al grupo IT que decida, ya que construirá la solución",
     "Taller facilitado con representantes de los tres grupos",
     "Encuestas separadas enviadas a cada grupo, en comparación con después de un mes",
     "Leer el manual de usuario del sistema antiguo en lugar de hablar con los usuarios"
    ],
-   "explanation": "Los talleres facilitados reúnen a los interesados directos para definir rápidamente las necesidades y conciliar las diferencias, fomentar la confianza y el consenso. Los estudios separados retrasan el acuerdo y dejar que un grupo decida ignorar a los demás."
+   "explanation": "Los talleres facilitados reúnen a interesados de distintas funciones para definir requisitos y conciliar diferencias rápidamente, creando confianza y consenso. Las encuestas separadas retrasan el acuerdo y dejar que un grupo decida ignora a los demás."
   },
   "CAPM-T2-025": {
-   "stem": "El cliente dice que el nuevo sitio web debe ir en directo antes del programa de comercio el 1 de marzo. En términos de proyecto, ¿qué es esta fecha?",
+   "stem": "El cliente indica que la web nueva debe ponerse en funcionamiento antes de la feria comercial del 1 de marzo. En términos de proyecto, ¿qué representa esa fecha?",
    "options": [
     "Riesgo",
     "Una cuestión que ya está afectando el trabajo",
     "Restricción",
     "Suposición"
    ],
-   "explanation": "Un factor limitante en el proyecto, aquí un plazo fijo. Se cree que una suposición es verdadera sin pruebas, un riesgo es un acontecimiento incierto, y una cuestión es un problema que existe ahora."
+   "explanation": "Una restricción es un factor limitante del proyecto, en este caso un plazo fijo. Un supuesto se considera verdadero sin pruebas, un riesgo es un evento incierto y un problema es una condición que existe ahora."
   },
   "CAPM-T2-026": {
-   "stem": "En una red de energía e interés, ¿cómo se debe administrar generalmente un stakeholder con alta potencia pero bajo interés en el proyecto?",
+   "stem": "En una matriz de poder e interés, ¿cómo se suele gestionar a un interesado con poder alto pero interés bajo en el proyecto?",
    "options": [
     "Mantenerlos satisfechos",
     "Supervisarlas con mínimo esfuerzo",
@@ -1021,8 +1021,8 @@
    "explanation": "La guía común es: alto poder y alto interés, gestionar de cerca; alto poder y bajo interés, mantener satisfecho; bajo poder y alto interés, mantenerse informado; bajo poder y bajo interés, monitorear."
   },
   "CAPM-T2-027": {
-   "stem": "Actividad A lleva 4 días. B dura 6 días y C tarda 2 días; ambos comienzan después de A acabados. D tarda 3 días y comienza después de terminar B y C. ¿Cuál es el flotador total de actividad C, en días? Introduzca el número sólo.",
-   "explanation": "Sendero A-B-D = 4 + 6 + 3 = 13 días (crítica). Sendero A-C-D = 4 + 2 + 3 = 9 días. C puede deslizarse por 13 - 9 = 4 días sin demorar el proyecto, por lo que su flota total es de 4 días."
+   "stem": "La actividad A dura 4 días. B dura 6 días y C dura 2 días; ambas comienzan después de A. D dura 3 días y empieza después de que terminen B y C. ¿Cuál es la holgura total de C, en días? Introduce solo el número.",
+   "explanation": "Ruta A-B-D = 4 + 6 + 3 = 13 días (crítica). Ruta A-C-D = 4 + 2 + 3 = 9 días. C puede retrasarse 13 - 9 = 4 días sin demorar el proyecto, por lo que su holgura total es de 4 días."
   },
   "CAPM-T2-028": {
    "stem": "En la planificación del póquer, los miembros del equipo revelan sus estimaciones al mismo tiempo. ¿Por qué?",
@@ -1032,7 +1032,7 @@
     "Para permitir que el propietario del producto elija la estimación más baja",
     "Para permitir que la persona más alta pueda establecer la respuesta"
    ],
-   "explanation": "Revelar a la vez evita anclarse, donde el primer número hablado pasa a todos los demás. Las diferencias luego conducen a la discusión, y el equipo calcula de nuevo hasta que converge."
+   "explanation": "Revelar las estimaciones a la vez evita el anclaje, cuando el primer número que se dice influye en los demás. Las diferencias dan lugar a debate y el equipo vuelve a estimar hasta llegar a un acuerdo."
   },
   "CAPM-T2-029": {
    "stem": "En un proyecto predictivo, ¿por qué los interesados suelen firmar el documento de requisitos?",
@@ -1042,17 +1042,17 @@
     "Aprobar una base de referencia que los cambios posteriores se controlan",
     "Para dar permiso al equipo para saltar las pruebas de cada característica"
    ],
-   "explanation": "El inicio de sesión confirma el acuerdo y crea las necesidades de base, por lo que cualquier cambio posterior se evalúa mediante el control del cambio. No transfiere el riesgo ni elimina la necesidad de pruebas."
+   "explanation": "La aprobación formal confirma el acuerdo y crea la línea base de requisitos, por lo que cualquier cambio posterior se evalúa mediante control de cambios. No transfiere el riesgo ni elimina la necesidad de pruebas."
   },
   "CAPM-T2-030": {
-   "stem": "¿Cuál es el propósito de un registro de suposición?",
+   "stem": "¿Cuál es el propósito de un registro de supuestos?",
    "options": [
     "Para registrar cambios aprobados en el alcance de modo que el equipo pueda actualizar las bases de referencia",
     "Para registrar hipótesis y limitaciones, así se pueden comprobar como continúa el proyecto",
     "Para registrar los costos que el equipo espera para que puedan compararse con las facturas reales de los proveedores",
     "Para registrar las horas de trabajo de cada miembro del equipo para el departamento de nóminas de pago para procesar"
    ],
-   "explanation": "Las hipótesis de registro de registros de registros de registros de hipótesis y las limitaciones identificadas durante el proyecto para que puedan ser validadas con el tiempo. El seguimiento de costos, las hojas de cálculo y el registro de cambios sirven a los demás propósitos."
+   "explanation": "El registro de supuestos recoge los supuestos y restricciones identificados durante el proyecto para validarlos con el tiempo. El seguimiento de costos, partes de horas y registro de cambios cumplen los demás propósitos."
   },
   "CAPM-T2-031": {
    "stem": "Los usuarios luchan por describir lo que quieren de una nueva pantalla. ¿Cómo ayudaría un prototipo?",

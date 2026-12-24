@@ -1166,28 +1166,28 @@
    ]
   },
   "SAP-T2-041": {
-   "stem": "Los volúmenes de trabajo llegan a S3 a través de un punto final de la puerta y no deben copiar datos al almacenamiento S3 fuera de la organización. ¿Qué hace esto?",
+   "stem": "Las cargas de trabajo acceden a S3 mediante un punto de conexión de puerta de enlace y no deben copiar datos a almacenamiento S3 fuera de la organización. ¿Qué lo impone?",
    "explanation": "La política de un punto de conexión de VPC puede restringir los destinos a buckets de la organización. En una política de bucket, aws:PrincipalOrgID controla quién puede usar los buckets. Los destinos donde pueden escribir las cargas de trabajo se controlan por separado.",
    "options": [
-    "Red ACL con la lista de prefijo S3",
-    "Política de punta final para buckets de org solamente",
+    "ACL de red con la lista de prefijos de S3",
+    "Política de punto de conexión que solo permite buckets de la organización",
     "Política de bucket con aws:PrincipalOrgID",
-    "Regla del grupo de seguridad sobre el punto final"
+    "Regla del grupo de seguridad en el punto de conexión"
    ]
   },
   "SAP-T2-042": {
-   "stem": "Un equipo de EKS quiere nodo, vaina y contenedor CPU y métricas de memoria con poco configuración. ¿Qué debe instalar?",
-   "explanation": "Las visiones de contenedores en EKS se establecen con el gráfico de observación de relojes de amazon-cloud o Helm, que recopila datos de CPU, memoria, disco y red en el nivel de cluster, nodo, pod y contenedor.",
+   "stem": "Un equipo de EKS quiere métricas de CPU y memoria por nodo, pod y contenedor con poca configuración. ¿Qué debe instalar?",
+   "explanation": "Container Insights en EKS se configura mediante el complemento amazon-cloudwatch-observability o un gráfico de Helm, que recopila datos de CPU, memoria, disco y red a nivel de clúster, nodo, pod y contenedor.",
    "options": [
-    "Canario sintético para cada pod",
-    "X-Ray daemon como un sidecar en cada pod",
-    "CloudWatch Observability add-on",
-    "CloudWatch RUM web snippet"
+    "Canario de Synthetics para cada pod",
+    "Daemon de X-Ray como sidecar en cada pod",
+    "Complemento CloudWatch Observability",
+    "Fragmento de código web de CloudWatch RUM"
    ]
   },
   "SAP-T2-043": {
-   "stem": "Los proveedores envían archivos EDI sobre AS2, y deben aterrizar en S3 sin servidores para ejecutar. ¿Qué cabe?",
-   "explanation": "Transfer Family es un servicio gestionado para transferencias SFTP, FTPS, FTP y AS2 a S3 o EFS, por lo que los socios comerciales mantienen su configuración AS2. DataSync y File Gateway mueven archivos desde el propio almacenamiento de la empresa, no mensajes AS2 socios.",
+   "stem": "Los proveedores envían archivos EDI mediante AS2 y deben llegar a S3 sin tener que ejecutar servidores. ¿Qué opción es adecuada?",
+   "explanation": "Transfer Family es un servicio administrado para transferencias SFTP, FTPS, FTP y AS2 a S3 o EFS, de modo que los socios comerciales conservan su configuración de AS2. DataSync y File Gateway transfieren archivos del almacenamiento de la propia empresa, no mensajes AS2 de socios.",
    "options": [
     "Amazon MQ broker",
     "AWS DataSync agent",
@@ -1196,78 +1196,78 @@
    ]
   },
   "SAP-T2-044": {
-   "stem": "Los analistas en Redshift deben unirse a las tablas de almacén con años de historia de S3 sin cargar esa historia. ¿Qué cabe?",
-   "explanation": "Redshift Spectrum consulta archivos estructurados y semiestructurados en S3 a través de tablas externas sin cargarlos en Redshift, y puede unirse a ellos con tablas locales. COPY carga los datos, que los analistas quieren evitar.",
+   "stem": "Los analistas de Redshift deben combinar tablas del almacén de datos con años de historial en S3 sin cargar dicho historial. ¿Qué opción es adecuada?",
+   "explanation": "Redshift Spectrum consulta archivos estructurados y semiestructurados en S3 mediante tablas externas sin cargarlos en Redshift y puede combinarlos con tablas locales. COPY carga los datos, que es lo que los analistas quieren evitar.",
    "options": [
-    "Redshift COPY en nuevas tablas",
-    "S3 Select llama a cada objeto de historia",
-    "tablas externas de especias rojas",
-    "Athena federada búsqueda en Redshift"
+    "Redshift COPY hacia tablas nuevas",
+    "Llamadas S3 Select para cada objeto histórico",
+    "Tablas externas de Redshift Spectrum",
+    "Consulta federada de Athena a Redshift"
    ]
   },
   "SAP-T2-045": {
    "stem": "Una firma ejecuta RDS para SQL Server License Included y RDS para PostgreSQL. ¿Qué instancias reservadas obtienen flexibilidad de tamaño?",
-   "explanation": "La flexibilidad de tamaño se aplica dentro de un tipo de clase de instancia para MySQL, MariaDB, PostgreSQL, Db2 y Oracle BYOL, pero no para SQL Server o Oracle License Included. Los casos DB reservados también se aplican tanto a Single-AZ como a Multi-AZ.",
+   "explanation": "La flexibilidad de tamaño se aplica dentro de un tipo de clase de instancia para MySQL, MariaDB, PostgreSQL, Db2 y Oracle BYOL, pero no para SQL Server ni Oracle License Included. Las instancias de base de datos reservadas también se aplican tanto a Single-AZ como a Multi-AZ.",
    "options": [
     "Ninguno de los dos motores",
     "Ambos motores por igual",
-    "SQL Server instancias DB sólo",
-    "PostgreSQL DB casos solamente"
+    "Solo instancias de base de datos de SQL Server",
+    "Solo instancias de base de datos de PostgreSQL"
    ]
   },
   "SAP-T2-046": {
-   "stem": "Aplicaciones leer y escribir objetos S3 a través de un punto final y debe pasar a una segunda Región durante un outage. ¿Qué cabe?",
-   "explanation": "Los controles de fallos Access Point de la región múltiple dan un punto final global y desplazan todas las solicitudes, incluyendo PUTs, desde el bucket activo hasta el pasivo, con la réplica de dos vías de la región cruzada manteniéndolos en sincronía. CloudFront no se puede pasar a un segundo origen sólo para las solicitudes GET, HEAD y OPTIONS, por lo que los escritos no se moverían.",
+   "stem": "Las aplicaciones leen y escriben objetos de S3 mediante un punto de conexión y deben trasladarse a una segunda región durante una interrupción. ¿Qué opción es adecuada?",
+   "explanation": "Los controles de conmutación por error de Multi-Region Access Point proporcionan un punto de conexión global y trasladan todas las solicitudes, incluidas las PUT, del bucket activo al pasivo, mientras la replicación bidireccional entre regiones los mantiene sincronizados. CloudFront solo conmuta a un segundo origen para solicitudes GET, HEAD y OPTIONS, por lo que no trasladaría las escrituras.",
    "options": [
     "S3 Transfer Acceleration en cada región",
-    "Fallo Route 53 entre puntos finales de bucket",
-    "Controles de falla Access Point de la región múltiple",
-    "Grupo de origen CloudFront con dos buckets"
+    "Conmutación por error de Route 53 entre puntos de conexión de buckets",
+    "Controles de conmutación por error de Multi-Region Access Point",
+    "Grupo de orígenes de CloudFront con dos buckets"
    ]
   },
   "SAP-T2-047": {
-   "stem": "La seguridad debe seguir encontrando datos personales en buckets S3 a través de 200 cuentas de miembros, sin establecer trabajos por cuenta. ¿Qué cabe?",
-   "explanation": "Como administrador de Macie de la organización puede activar el descubrimiento de datos sensibles automatizado, que mantiene el muestreo de objetos en los buckets de cuentas de miembros e informa datos confidenciales. GuardDuty S3 Protection busca acceso sospechoso, no datos personales dentro de objetos, y trabajos de descubrimiento por cuenta propia son la configuración que el equipo quiere evitar.",
+   "stem": "Seguridad debe detectar continuamente datos personales en buckets de S3 de 200 cuentas miembro, sin configurar trabajos por cuenta. ¿Qué opción es adecuada?",
+   "explanation": "Como administrador de Macie de la organización puedes activar la detección automatizada de datos confidenciales, que sigue tomando muestras de objetos en buckets de cuentas miembro e informa de datos sensibles. GuardDuty S3 Protection busca accesos sospechosos, no datos personales dentro de objetos, y los trabajos de detección por cuenta son la configuración que el equipo quiere evitar.",
    "options": [
-    "Macie descubrimiento automatizado, org-wide",
-    "Análisis de Athena de informes S3 Inventory",
-    "Trabajos de descubrimiento de Macie en cada cuenta",
-    "GuardDuty S3 Protection, org-wide"
+    "Detección automatizada de Macie para toda la organización",
+    "Análisis de Athena de informes de S3 Inventory",
+    "Trabajos de detección de Macie en cada cuenta",
+    "GuardDuty S3 Protection para toda la organización"
    ]
   },
   "SAP-T2-048": {
-   "stem": "Los servicios envían rastros al servicio X-Ray y OpenSearch. ¿Cómo puede un equipo instrumentar cada servicio una vez y capturar todos los fallos pero sólo una muestra de éxitos?",
-   "explanation": "El muestreo de cola decide después de que todos los lados de un trazo estén completos, por lo que una política puede mantener cada error y un pequeño porcentaje de éxitos, y el AWS Distro for OpenTelemetry envía al servicio X-Ray y OpenSearch de una instrumentación. El impulso de muestreo X-Ray todavía decide al comienzo de una solicitud, y AWS dice que puede no capturar cada traza de anomalía.",
+   "stem": "Los servicios envían trazas a X-Ray y OpenSearch Service. ¿Cómo puede un equipo instrumentar cada servicio una sola vez y capturar todos los fallos pero solo una muestra de éxitos?",
+   "explanation": "El muestreo final decide cuando se completan todos los segmentos (spans) de una traza, por lo que una política puede conservar todos los errores y un pequeño porcentaje de éxitos, y AWS Distro for OpenTelemetry envía a X-Ray y OpenSearch Service desde una sola instrumentación. El aumento de muestreo de X-Ray sigue decidiendo al inicio de la solicitud; AWS indica que quizá no capte todas las trazas anómalas. Reenviar todas las trazas supera el presupuesto.",
    "options": [
-    "OpenTelemetry reenviando todos los rastros a ambos",
-    "OpenTelemetry con muestreo de cola de coleccionista",
-    "OpenTelemetry con el impulso de muestreo X-Ray",
-    "X-Ray SDK más una biblioteca de OpenSearch independiente"
+    "OpenTelemetry que reenvía todas las trazas a ambos",
+    "OpenTelemetry con muestreo final (tail sampling) del recolector",
+    "OpenTelemetry con aumento de muestreo de X-Ray",
+    "SDK de X-Ray más una biblioteca separada de OpenSearch"
    ]
   },
   "SAP-T2-049": {
-   "stem": "Una API de Lambda necesita ambientes cálidos sólo durante un pico conocido del día de semana. ¿Qué mantiene el costo más bajo?",
+   "stem": "Una API de Lambda necesita entornos preparados solo durante un pico conocido de días laborables. ¿Qué mantiene el costo más bajo?",
    "explanation": "Application Auto Scaling permite aumentar y reducir la concurrencia aprovisionada según un horario. Así solo se paga por los entornos preparados durante los períodos de máxima demanda. La concurrencia reservada solo limita y reserva capacidad. No se puede configurar la concurrencia aprovisionada en \\$LATEST.",
    "options": [
-    "Coincidencia reservada fijada en el pico",
-    "Concurrencia prevista prevista",
+    "Concurrencia reservada ajustada al pico",
+    "Concurrencia aprovisionada programada",
     "Concurrencia aprovisionada en \\$LATEST",
-    "Residencia fijada todo el día"
+    "Concurrencia aprovisionada fija todo el día"
    ]
   },
   "SAP-T2-050": {
-   "stem": "Los contratistas deben llegar a una aplicación web interna sin VPN, con cada solicitud comprobada para la postura de identidad y dispositivo. ¿Qué cabe?",
-   "explanation": "AWS Verified Access da acceso a aplicaciones sin VPN y evalúa cada solicitud contra políticas que utilizan datos de identidad y dispositivo de proveedores de confianza. Un registro Cognito en una identificación de ALB pero no postura de dispositivo.",
+   "stem": "Los contratistas deben acceder a una aplicación web interna sin VPN, comprobando en cada solicitud la identidad y el estado del dispositivo. ¿Qué opción es adecuada?",
+   "explanation": "AWS Verified Access da acceso a aplicaciones sin VPN y evalúa cada solicitud respecto de políticas que utilizan datos de identidad y dispositivo de proveedores de confianza. Un inicio de sesión de Cognito en un ALB verifica la identidad, pero no el estado del dispositivo.",
    "options": [
-    "AWS Verified Access endpoint",
-    "ALB público con el registro de Cognito",
-    "Soporte de Bastion con el Administrador de Sesión",
-    "Cliente VPN con firma SAML"
+    "Punto de conexión de AWS Verified Access",
+    "ALB público con inicio de sesión mediante Cognito",
+    "Host bastión con Session Manager",
+    "Client VPN con inicio de sesión SAML"
    ]
   },
   "SAP-T2-051": {
    "stem": "Un plan de respaldo mueve copias de seguridad de EFS a almacenamiento en frío después de 30 días. ¿Cuál es la retención más corta que acepta?",
-   "explanation": "Los respaldos en almacenamiento frío deben permanecer allí al menos 90 días, por lo que el ajuste de eliminación debe ser al menos 90 días más que el entorno de transición: 30 más 90 es 120.",
+   "explanation": "Las copias de seguridad en almacenamiento frío deben permanecer allí al menos 90 días, así que el ajuste de eliminación debe ser al menos 90 días mayor que el de transición: 30 más 90 son 120.",
    "options": [
     "31 días",
     "120 días",
@@ -1276,18 +1276,18 @@
    ]
   },
   "SAP-T2-052": {
-   "stem": "Una cuenta de recuperación debe restaurar copias de seguridad incluso si su cuenta de propiedad está comprometida o cerrada. ¿Qué tipo de bóveda?",
-   "explanation": "Una bóveda lógicamente accionada por aire está bloqueada en modo de cumplimiento, puede ser compartida a otras cuentas con AWS RAM, y con aprobación multipartidista sus copias de seguridad todavía se puede restaurar si la cuenta de propiedad es inaccesible. Las bóvedas estándar no pueden ser compartidas a través de RAM.",
+   "stem": "Una cuenta de recuperación debe restaurar copias de seguridad incluso si la cuenta propietaria está comprometida o cerrada. ¿Qué tipo de almacén (vault) es adecuado?",
+   "explanation": "Un almacén con aislamiento lógico está bloqueado en modo de cumplimiento, puede compartirse con otras cuentas mediante AWS RAM y, con aprobación de varias partes, sus copias pueden restaurarse aun si la cuenta propietaria es inaccesible. Los almacenes estándar no se pueden compartir mediante RAM.",
    "options": [
-    "Bóveda estándar con cerradura de gobernanza",
-    "Bóveda estándar en la misma cuenta",
-    "Bóveda con aire comprimido",
-    "Bóveda con una política de acceso restrictivo"
+    "Almacén estándar con bloqueo de gobernanza",
+    "Almacén estándar en la misma cuenta",
+    "Almacén con aislamiento lógico (logically air-gapped vault)",
+    "Almacén con política de acceso restrictiva"
    ]
   },
   "SAP-T2-053": {
    "stem": "Una cuota soportada está en modo Notificar y Ajuste automático. ¿Qué resultado puede ocurrir cuando se cruza su umbral?",
-   "explanation": "La Gestión Automática puede presentar una solicitud de aumento para el procesamiento automatizado sin un caso de soporte. Eligibilidad no garantiza la aprobación.",
+   "explanation": "La administración automática puede enviar una solicitud de aumento para procesamiento automatizado sin un caso de soporte. La elegibilidad no garantiza su aprobación.",
    "options": [
     "La cuota aumenta después de una confirmación manual necesaria",
     "Una solicitud de aumento puede rechazarse sin un caso de apoyo",
@@ -1297,82 +1297,82 @@
   },
   "SAP-T2-054": {
    "stem": "Los auditores deben poder probar si cualquier archivo de registro de CloudTrail fue cambiado o eliminado después de la entrega. ¿Qué proporciona esa prueba?",
-   "explanation": "La validación de integridad escribe archivos de procesamiento por hora con los hashes SHA-256, firmados con RSA, para que pueda mostrar si un archivo de registro entregado fue modificado o eliminado. Object Lock y MFA delete ayudan a prevenir cambios pero no dan forma a probar que un archivo no se cambia.",
+   "explanation": "La validación de integridad escribe archivos de resumen cada hora con hashes SHA-256 firmados mediante RSA, de modo que se puede demostrar si un archivo de registro entregado fue modificado o eliminado. Object Lock y MFA Delete ayudan a evitar cambios, pero no demuestran que un archivo permanezca sin modificar.",
    "options": [
-    "Validación de integridad del archivo de registro",
+    "Validación de integridad de archivos de registro",
     "S3 Object Lock en modo de cumplimiento",
-    "SSE-KMS con una estricta política clave",
-    "Versión con el borrador MFA"
+    "SSE-KMS con una política de claves estricta",
+    "Control de versiones con MFA Delete"
    ]
   },
   "SAP-T2-055": {
-   "stem": "Una firma necesita 200 TB copiado de Azure Blob Storage a S3 con cheques de integridad y sin scripts. ¿Qué cabe?",
-   "explanation": "DataSync admite Azure Blob Storage y otras nubes como fuentes, cifra datos en tránsito y valida la integridad. Transfer Family sirve a clientes de protocolo que empujan archivos, y Storage Gateway conecta aplicaciones en locales al almacenamiento AWS.",
+   "stem": "Una firma necesita copiar 200 TB de Azure Blob Storage a S3 con comprobaciones de integridad y sin scripts. ¿Qué opción es adecuada?",
+   "explanation": "DataSync admite Azure Blob Storage y otras nubes como orígenes, cifra datos en tránsito y valida su integridad. Transfer Family atiende a clientes de protocolo que envían archivos y Storage Gateway conecta aplicaciones locales al almacenamiento de AWS.",
    "options": [
-    "Storage Gateway compartir archivo",
-    "Transfer Family SFTP server",
-    "AWS DataSync transfer task",
+    "Recurso compartido de archivos de Storage Gateway",
+    "Servidor SFTP de Transfer Family",
+    "Tarea de transferencia de AWS DataSync",
     "S3 Transfer Acceleration"
    ]
   },
   "SAP-T2-056": {
-   "stem": "Un minorista y un socio de anuncios quieren que el público conjunto cuente sin ver las filas de clientes crudas del otro. ¿Qué cabe?",
-   "explanation": "AWS Clean Rooms permite a los socios analizar sus conjuntos de datos sin revelar los datos subyacentes, leer los datos de cada miembro en su lugar y aplicar reglas de análisis que restrinjan consultas y salidas. Una beca de formación de lago o una parte de datos le da al socio acceso directo a las filas.",
+   "stem": "Un comercio minorista y un socio publicitario quieren contar su audiencia conjunta sin que ninguno vea las filas originales de datos de clientes del otro. ¿Qué opción es adecuada?",
+   "explanation": "AWS Clean Rooms permite a los socios analizar sus conjuntos de datos combinados sin revelar datos subyacentes, leyendo los datos de cada miembro donde residen y aplicando reglas de análisis que restringen consultas y resultados. Una concesión de Lake Formation o el uso compartido de datos da al socio acceso directo de lectura a las filas.",
    "options": [
-    "Redshift data sharing to partner",
-    "AWS Clean Rooms collaboration",
-    "Beca de venta cruzada de Lake Formation",
-    "Cuchara S3 compartida por punto de acceso"
+    "Uso compartido de datos de Redshift con el socio",
+    "Colaboración de AWS Clean Rooms",
+    "Concesión de Lake Formation entre cuentas",
+    "Bucket de S3 compartido mediante un punto de acceso"
    ]
   },
   "SAP-T2-057": {
-   "stem": "Un equipo de firmware firma liberaciones y quiere firmas que resistan futuros ataques cuánticos, manteniendo la llave privada en KMS. ¿Qué cabe?",
-   "explanation": "ML-DSA es el estándar de firma digital posquantum de NIST, y KMS admite pares clave ML-DSA para la firma y verificación. Las claves ML-KEM encapsulan secretos compartidos para el establecimiento clave, por lo que no pueden firmar.",
+   "stem": "Un equipo de firmware firma versiones y quiere firmas resistentes a ataques cuánticos futuros, manteniendo la clave privada en KMS. ¿Qué opción es adecuada?",
+   "explanation": "ML-DSA es el estándar de firma digital poscuántica de NIST, y KMS admite pares de claves ML-DSA para firmar y verificar. Las claves ML-KEM encapsulan secretos compartidos para establecer claves, por lo que no pueden firmar.",
    "options": [
-    "Llave KMS con una especificación clave ML-KEM",
-    "Llavera KMS con una especifica clave ML-DSA",
-    "Llave HMAC con SHA-512 en KMS",
-    "RSA 4096 clave de firma en KMS"
+    "Clave KMS con especificación de clave ML-KEM",
+    "Clave KMS con especificación de clave ML-DSA",
+    "Clave HMAC con SHA-512 en KMS",
+    "Clave de firma RSA 4096 en KMS"
    ]
   },
   "SAP-T2-058": {
-   "stem": "Los reemplazos EC2 Auto Scaling necesitan 12 minutos para calentarse. ¿Cómo puede el grupo mantener la capacidad durante los fallos de comprobación de salud, los límites de vida y las actualizaciones de imagen sin repuestos permanentes?",
-   "explanation": "Una política de mantenimiento de instancias cubre el control de salud, la vida máxima y los reemplazos de refrescos de instancia, y el lanzamiento primero mantiene el servidor antiguo hasta que el nuevo es saludable y su calentamiento ha pasado. Un gancho de lanzamiento retrasa el nuevo servidor pero no la terminación del antiguo, y una capacidad deseada superior paga por servidores adicionales todo el tiempo.",
+   "stem": "Los reemplazos de EC2 Auto Scaling necesitan 12 minutos para prepararse. ¿Cómo puede el grupo mantener capacidad durante fallos de comprobación de estado, límites de vida útil y actualizaciones de imágenes sin repuestos permanentes?",
+   "explanation": "Una política de mantenimiento de instancias cubre los reemplazos por fallos de estado, vida útil máxima y actualización de instancias; lanzar primero conserva el servidor antiguo hasta que el nuevo esté en buen estado y termine su período de preparación. Las preferencias de actualización solo rigen las actualizaciones de instancias. Un hook de lanzamiento retrasa el nuevo servidor pero no la terminación del anterior, y una capacidad deseada mayor paga servidores adicionales todo el tiempo.",
    "options": [
-    "Lanzar gancho de ciclo de vida que espera para el calentamiento",
-    "Política de mantenimiento para lanzar primero con calentamiento",
-    "Mayor capacidad deseada para cubrir los reemplazos",
-    "Actualización de la instalación con 100% mínimo saludable y calentamiento"
+    "Hook de ciclo de vida de lanzamiento que espera a que la instancia esté preparada",
+    "Política de mantenimiento para lanzar primero con período de preparación",
+    "Capacidad deseada mayor para cubrir reemplazos",
+    "Actualización de instancias (instance refresh) con mínimo saludable del 100 % y período de preparación"
    ]
   },
   "SAP-T2-059": {
-   "stem": "Diez casos EC2 funcionan sin parar, con 200 más por cuatro horas cada día de semana. La familia y la región se fijan durante tres años. ¿Cuál compromiso por hora minimiza el costo total?",
-   "explanation": "Un Plan de Ahorros es un compromiso por hora, y el compromiso no utilizado en una hora no se puede llevar a cabo, por lo que cubrir 200 servidores que funcionan 20 horas a la semana desperdiciaría la mayoría de él. Pagar tasas en Demand para ese corto costo de pico menos. Un Plan EC2 de Ahorros de Instancia ofrece ahorros más profundos que un Plan de Ahorros Compute a cambio de quedarse con una familia de instancia en una región, que el régimen del vendedor ya requiere.",
+   "stem": "Diez instancias EC2 se ejecutan sin interrupción, con otras 200 durante cuatro horas cada día laborable. La familia y la región se mantienen fijas durante tres años. ¿Qué compromiso por hora minimiza el costo total?",
+   "explanation": "Un Savings Plan es un compromiso por hora y no se puede trasladar a otra hora el compromiso que no se utiliza, por lo que cubrir 200 servidores que funcionan 20 horas a la semana desperdiciaría la mayor parte. Pagar precios bajo demanda por ese pico breve cuesta menos. EC2 Instance Savings Plan ofrece mayores ahorros que Compute Savings Plan a cambio de mantener una familia de instancias en una región, algo que las reglas del proveedor ya exigen.",
    "options": [
-    "Plan de ahorros de costos para 210 casos",
-    "EC2 Plan de ahorros de instalación para 10 casos",
-    "EC2 Plan de ahorro de instalación para 210 casos",
-    "Plan de ahorros de alta calidad para 10 casos"
+    "Compute Savings Plan para 210 instancias",
+    "EC2 Instance Savings Plan para 10 instancias",
+    "EC2 Instance Savings Plan para 210 instancias",
+    "Compute Savings Plan para 10 instancias"
    ]
   },
   "SAP-T2-060": {
    "stem": "Los operadores quieren decidir por sí mismos cuando mover el tráfico de un balanceador de carga fuera de una Zona de Disponibilidad por unas horas, con que regresa después sin otro paso. ¿Qué deben usar?",
-   "explanation": "Usted comienza un cambio zonal para un recurso soportado y se establece cuando expira, de un minuto hasta tres días, después de lo cual el tráfico regresa a la zona. El autoshift Zonal permite que AWS comience el cambio basado en su propia telemetría. Control de rutina y registros de fallas se desplazan entre puntos finales como Regiones, no lejos de una zona de un balanceador de carga.",
+   "explanation": "El operador inicia un desplazamiento zonal para un recurso compatible y establece su vencimiento, de un minuto a tres días, tras el cual el tráfico vuelve a la zona. Zonal autoshift permite que AWS inicie el desplazamiento según su propia telemetría. Los controles de enrutamiento y registros de conmutación por error dirigen tráfico entre puntos de conexión como regiones, no fuera de una zona de un balanceador.",
    "options": [
-    "ARC zonal autoshift",
-    "Route 53 failover routing",
-    "Control de la enrutamiento ARC",
-    "Cambio zonal ARC"
+    "Desplazamiento zonal automático de ARC (zonal autoshift)",
+    "Enrutamiento de conmutación por error de Route 53",
+    "Control de enrutamiento de ARC",
+    "Desplazamiento zonal de ARC (zonal shift)"
    ]
   },
   "SAP-T2-061": {
-   "stem": "Un backend de API de WebSocket debe empujar un mensaje a un cliente conectado minutos después. ¿Cómo?",
+   "stem": "El backend de una API WebSocket debe enviar un mensaje a un cliente conectado varios minutos después. ¿Cómo lo hace?",
    "explanation": "Para enviar datos a un cliente conectado, el servidor envía una solicitud POST a la API @connections con el ID de conexión del cliente. La ruta \\$connect se ejecuta cuando el cliente abre la conexión. La ruta \\$default procesa los mensajes que no coinciden con otra ruta. Ninguna de estas dos rutas envía datos al cliente más adelante.",
    "options": [
     "Solicitud POST a @connections con el ID de conexión",
     "Devolverlo desde la ruta \\$connect",
-    "Enviarlo por la ruta \\$default",
-    "Pubúalo a un tema SNS por cliente"
+    "Enviarlo mediante la ruta \\$default",
+    "Publicarlo en un tema SNS por cliente"
    ]
   },
   "SAP-T2-062": {
@@ -1386,33 +1386,33 @@
    ]
   },
   "SAP-T2-063": {
-   "stem": "Un equipo construyó una producción VPC y una base de datos a mano. CloudFormation debe gestionarlos sin recrear nada. ¿Qué cabe?",
-   "explanation": "La importación de recursos utiliza un conjunto de cambios para introducir los recursos existentes en una pila nueva o existente sin eliminarlos y recrearlos, y cada recurso importado necesita un atributo DeletionPolicy. Una actualización normal de pila trata nuevas entradas de plantilla como recursos para crear, y las políticas de detección y eliminación de deriva sólo funcionan en recursos que una pila ya administra.",
+   "stem": "Un equipo creó manualmente una VPC y una base de datos de producción. CloudFormation debe administrarlas sin volver a crear nada. ¿Qué opción es adecuada?",
+   "explanation": "La importación de recursos usa un conjunto de cambios para incorporar recursos existentes a una pila nueva o existente sin eliminarlos ni recrearlos; cada recurso importado necesita un atributo DeletionPolicy. Una actualización normal de pila trata entradas nuevas de la plantilla como recursos que debe crear, y la detección de desviaciones y las políticas de pila solo funcionan en recursos que ya administra una pila.",
    "options": [
-    "Política de estatura que los adopta",
-    "Actualización de la plataforma que los declara",
-    "Conjunto de cambios en las importaciones de recursos",
-    "Detección de derivación en una nueva pila"
+    "Política de pila que las adopta",
+    "Actualización de pila que las declara",
+    "Conjunto de cambios de importación de recursos",
+    "Detección de desviaciones en una pila nueva"
    ]
   },
   "SAP-T2-064": {
-   "stem": "Los datos cifrados del lado del cliente se copian entre dos regiones y deben descifrarse en cualquiera de ellas sin llamadas KMS de reencriptación o de registro cruzado. ¿Qué cabe?",
-   "explanation": "Las claves multiregión relacionadas comparten el ID clave y el material clave, por lo que el cifrado de una región descifra en la otra sin una llamada de la región. Dos claves de una sola región tienen diferentes materiales clave incluso con el mismo alias, y las tiendas de clave personalizadas no pueden tener claves de varias regiones.",
+   "stem": "Los datos cifrados del lado del cliente se copian entre dos regiones y deben poder descifrarse en cualquiera sin volver a cifrarlos ni hacer llamadas de KMS entre regiones. ¿Qué opción es adecuada?",
+   "explanation": "Las claves multirregionales relacionadas comparten ID y material de clave, de modo que el texto cifrado de una región se descifra en la otra sin una llamada entre regiones. Dos claves de una sola región tienen material de clave diferente incluso con el mismo alias, y los almacenes de claves personalizados no admiten claves multirregionales.",
    "options": [
-    "KMS multiregion primario y réplica",
-    "CloudHSM tienda de llaves en cada región",
-    "Mismo alias en dos teclas de una sola región",
-    "Una llave de KMS llamada a través de las regiones"
+    "Clave multirregional primaria y réplica de KMS",
+    "Almacén de claves de CloudHSM en cada región",
+    "Mismo alias en dos claves de una sola región",
+    "Una clave de KMS invocada desde distintas regiones"
    ]
   },
   "SAP-T2-065": {
-   "stem": "Finanzas quiere artículos detallados de línea de facturación con columnas elegidas entregadas a las consultas S3 for Athena. ¿Qué cabe?",
+   "stem": "Finanzas quiere que las partidas detalladas de facturación con columnas elegidas se entreguen en S3 para consultas de Athena. ¿Qué opción es adecuada?",
    "explanation": "Data Exports entrega Cost and Usage Report 2.0 en S3 y permite seleccionar columnas con SQL. Cost Explorer permite descargar resúmenes manualmente y Budgets envía informes por correo electrónico.",
    "options": [
-    "Cost Explorer CSV descargas",
-    "Costo de anomalía alerta emails",
+    "Descargas CSV de Cost Explorer",
+    "Correos de alerta de Cost Anomaly",
     "CUR 2.0 mediante Data Exports",
-    "AWS Budgets report emails"
+    "Correos de informes de AWS Budgets"
    ]
   },
   "SAP-T2-066": {

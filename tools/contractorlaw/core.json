@@ -38,8 +38,8 @@
     "claim": "Schedule K-1 reports a partner's share from the partnership return.",
     "url": "https://www.irs.gov/pub/irs-prior/p541--2025.pdf",
     "edition": "IRS Publication 541 (2025)",
-    "locator": "Filing a partnership return",
-    "quote": "Schedule K-1 (Form 1065), Partner’s Share of Income, Deductions, Credits, etc."
+    "locator": "Introduction",
+    "quote": "U.S. Return of Partnership Income; the Partner’s Instructions for Schedule K-1 (Form 1065), Partner’s Share of Income, Deductions, Credits, etc."
    }
   ],
   "calculations": []
@@ -1045,18 +1045,25 @@
  "CBL-EST-010": {
   "citations": [
    {
-    "claim": "Contingencies cover unintended events that cannot be directly controlled.",
-    "url": "https://www.wbdg.org/FFC/GSA/ARCHIVES/p120_2016.pdf",
-    "edition": "GSA P-120, Cost and Schedule Management Policy Requirements, 2016",
-    "locator": "Allowances and contingencies",
-    "quote": "Contingencies are used for unintended, not directly controllable project occurrences."
+    "claim": "Contractors put contingencies in their bids to protect themselves against unknown conditions.",
+    "url": "https://vtechworks.lib.vt.edu/server/api/core/bitstreams/5e013897-8071-474d-92e3-c109cb942662/content",
+    "edition": "Bartholomew, Construction Contracting: Business and Legal Principles, 2nd edition, Virginia Tech, 2022 (open textbook)",
+    "locator": "Chapter 15, Differing Site Conditions, opening section",
+    "quote": "prudent contractors included substantial cost contingencies in their bids to protect themselves if unknown adverse site conditions were encountered."
    },
    {
-    "claim": "A contingency covers cost growth from unexpected circumstances.",
-    "url": "https://www.wbdg.org/FFC/GSA/ARCHIVES/p120_2016.pdf",
-    "edition": "GSA P-120, Cost and Schedule Management Policy Requirements, 2016",
-    "locator": "Construction Contingency",
-    "quote": "This contingency is an allowance for cost growth that may occur during construction as a result of unexpected circumstances or incomplete design documents."
+    "claim": "The condition covered may never occur.",
+    "url": "https://vtechworks.lib.vt.edu/server/api/core/bitstreams/5e013897-8071-474d-92e3-c109cb942662/content",
+    "edition": "Bartholomew, Construction Contracting: Business and Legal Principles, 2nd edition, Virginia Tech, 2022 (open textbook)",
+    "locator": "Chapter 15, Differing Site Conditions, opening section",
+    "quote": "this practice also resulted in the owner paying costs to overcome unknown adverse conditions whether such conditions actually were encountered or not"
+   },
+   {
+    "claim": "A change order modifies a contract already made.",
+    "url": "https://www.tfc.texas.gov/divisions/facilities/prog/construct/formsindex/2015%20UGC%2010.24.2016.Final.pdf",
+    "edition": "Texas Facilities Commission, 2015 Uniform General Conditions",
+    "locator": "Article 1, definition 1.9",
+    "quote": "Change Order means a written modification of the Contract between Owner and Contractor, signed by Owner, Contractor, and A/E."
    }
   ],
   "calculations": []
@@ -1117,6 +1124,13 @@
     "edition": "48 CFR (Federal Acquisition Regulation), revised as of October 1, 2025",
     "locator": "FAR 14.207",
     "quote": "It shall never be used as a substitute for amending a defective or ambiguous invitation."
+   },
+   {
+    "claim": "The owner changes the bidding documents by an addendum to all who hold them.",
+    "url": "https://vtechworks.lib.vt.edu/server/api/core/bitstreams/5e013897-8071-474d-92e3-c109cb942662/content",
+    "edition": "Bartholomew, Construction Contracting: Business and Legal Principles, 2nd edition, Virginia Tech, 2022 (open textbook)",
+    "locator": "Chapter 11, bid document addendum",
+    "quote": "A bid document addendum is a modification to the bidding documents formally issued by the owner to all holders of bidding documents before bids are received."
    }
   ],
   "calculations": []
@@ -1155,6 +1169,13 @@
     "edition": "Bartholomew, Construction Contracting: Business and Legal Principles, 2nd edition, Virginia Tech, 2022 (open textbook)",
     "locator": "Chapter 9, Surety Bonds",
     "quote": "schedules have been heavily front-end loaded—that is, payment heavily unbalanced in favor of work items scheduled to be performed early in the contract."
+   },
+   {
+    "claim": "An owner rejects a schedule of values that shows front-end loading.",
+    "url": "https://umaec.umich.edu/wp-content/uploads/2024/02/240213-Contractor-General-Conditions-Template.pdf",
+    "edition": "University of Michigan Standard General Conditions, Rev. 2/24",
+    "locator": "Article 9, Schedule of Values",
+    "quote": "is unbalanced or exhibits “front-end loading” of the value of the Work will be rejected."
    }
   ],
   "calculations": []
@@ -1243,10 +1264,10 @@
   "citations": [
    {
     "claim": "Float is the time an activity can slip before the program's finish date is affected.",
-    "url": "https://www.wbdg.org/FFC/GSA/ARCHIVES/p120_2016.pdf",
-    "edition": "GSA P-120, Cost and Schedule Management Policy Requirements, 2016",
-    "locator": "Ensuring reasonable total float",
-    "quote": "The schedule should identify reasonable float (or slack)—the amount of time by which a predecessor activity can slip before the delay affects the program’s estimated finish date"
+    "url": "https://www.wbdg.org/FFC/GSA/p120_2022.pdf",
+    "edition": "GSA P-120, PBS 1000.6B, November 7, 2022",
+    "locator": "Glossary, Float, Total",
+    "quote": "The amount of time by which a predecessor activity can slip before the delay affects the project’s or program’s estimated finish date"
    },
    {
     "claim": "Critical path activities have zero float.",
@@ -1339,14 +1360,14 @@
     "claim": "A request for information asks for clarification of the design intent.",
     "url": "https://libraryarchives.metro.net/DPGTL/usdot/2006-construction-project-management-handbook-december.pdf",
     "edition": "Federal Transit Administration, Construction Project Management Handbook, December 2006",
-    "locator": "Section 5, Role of the designer",
+    "locator": "Chapter 6, section 6.0, Role of the Design Consultant(s) in Construction",
     "quote": "An RFI is a request by the contractor for clarification of the design intent of the drawings and specifications."
    },
    {
     "claim": "Change requests are a separate step that leads to change orders.",
     "url": "https://libraryarchives.metro.net/DPGTL/usdot/2006-construction-project-management-handbook-december.pdf",
     "edition": "Federal Transit Administration, Construction Project Management Handbook, December 2006",
-    "locator": "Section 5, Role of the designer",
+    "locator": "Chapter 6, section 6.0, Role of the Design Consultant(s) in Construction",
     "quote": "Review change requests and estimate costs for change orders."
    }
   ],
@@ -1439,6 +1460,13 @@
     "edition": "48 CFR chapter 5 (GSA Acquisition Regulation), revised as of October 1, 2025",
     "locator": "GSAR 552.236-15(f)",
     "quote": "The schedule of values must contain sufficient detail to enable the Contracting Officer to evaluate applications for payment."
+   },
+   {
+    "claim": "Progress payments follow the percentage completed against the schedule of values.",
+    "url": "https://umaec.umich.edu/wp-content/uploads/2024/02/240213-Contractor-General-Conditions-Template.pdf",
+    "edition": "University of Michigan Standard General Conditions, Rev. 2/24",
+    "locator": "Article 9, Progress Payments",
+    "quote": "Progress payments will be made based on the percentage of Work completed in comparison to the schedule of values."
    }
   ],
   "calculations": []
@@ -1579,6 +1607,13 @@
     "edition": "Saylor Academy, Business Law and the Legal Environment, v. 1.0 (open textbook)",
     "locator": "Silence as Acceptance, Exceptions",
     "quote": "The second situation occurs when the offer states that the offeree may accept without responding and the offeree, remaining silent, intends to accept. The third situation is that of previous dealings"
+   },
+   {
+    "claim": "Taking offered services with reason to know payment is expected can be acceptance by silence.",
+    "url": "https://saylordotorg.github.io/text_business-law-and-the-legal-environment-v1.0-a/s12-03-the-acceptance.html",
+    "edition": "Saylor Academy, Business Law and the Legal Environment, v. 1.0 (open textbook)",
+    "locator": "Silence as Acceptance, Exceptions",
+    "quote": "The first occurs when the offeree avails himself of services proffered by the offeror, even though he could have rejected them and had reason to know that the offeror offered them expecting compensation."
    }
   ],
   "calculations": []
@@ -1710,6 +1745,13 @@
     "edition": "Bartholomew, Construction Contracting: Business and Legal Principles, 2nd edition, Virginia Tech, 2022 (open textbook)",
     "locator": "Chapter 5, Indemnification Requirements",
     "quote": "Such indemnification usually extends to providing the legal defense in court for the indemnified parties if they are sued by persons or entities who allege they have been damaged as a result of the contract work"
+   },
+   {
+    "claim": "Some clauses reach the indemnified party's own negligence.",
+    "url": "https://vtechworks.lib.vt.edu/server/api/core/bitstreams/5e013897-8071-474d-92e3-c109cb942662/content",
+    "edition": "Bartholomew, Construction Contracting: Business and Legal Principles, 2nd edition, Virginia Tech, 2022 (open textbook)",
+    "locator": "Chapter 5, Indemnification Requirements",
+    "quote": "such requirements have sometimes gone to the extreme of requiring the contractor to indemnify the owner and architect/engineer for the self-inflicted consequences of their own negligence."
    }
   ],
   "calculations": []
@@ -1832,9 +1874,9 @@
    },
    {
     "claim": "The owner may end the contract in its own interest and pays compensation.",
-    "url": "https://www.govinfo.gov/content/pkg/CFR-2025-title48-vol2/pdf/CFR-2025-title48-vol2-sec52-249-2.pdf",
+    "url": "https://www.govinfo.gov/content/pkg/CFR-2025-title48-vol2/pdf/CFR-2025-title48-vol2-sec52-249-1.pdf",
     "edition": "48 CFR (Federal Acquisition Regulation), revised as of October 1, 2025",
-    "locator": "FAR 52.249-2",
+    "locator": "FAR 52.249-1, Termination for Convenience of the Government (Fixed-Price) (Short Form)",
     "quote": "The Contracting Officer, by written notice, may terminate this contract, in whole or in part, when it is in the Government’s interest. If this contract is terminated, the rights, duties, and obligations of the parties, including compensation to the Contractor"
    }
   ],
@@ -1917,6 +1959,13 @@
     "edition": "48 CFR (Federal Acquisition Regulation), revised as of October 1, 2025",
     "locator": "FAR 52.215-8",
     "quote": "Any inconsistency in this solicitation or contract shall be resolved by giving precedence in the following order: (a) The Schedule (excluding the specifications). (b) Representations and other instructions. (c) Contract clauses. (d) Other documents, exhibits, and attachments. (e) The specifications."
+   },
+   {
+    "claim": "A federal construction clause puts the specifications above the drawings.",
+    "url": "https://www.govinfo.gov/content/pkg/CFR-2025-title48-vol2/pdf/CFR-2025-title48-vol2-sec52-236-21.pdf",
+    "edition": "48 CFR (Federal Acquisition Regulation), revised as of October 1, 2025",
+    "locator": "FAR 52.236-21(a)",
+    "quote": "In case of difference between drawings and specifications, the specifications shall govern."
    }
   ],
   "calculations": []
@@ -1955,6 +2004,13 @@
     "edition": "Wex, Legal Information Institute",
     "locator": "Severability clause",
     "quote": "A severability clause is a contract provision that keeps the remaining portions of the contract in force should a court declare one or more of its provisions unconstitutional, void, or unenforceable."
+   },
+   {
+    "claim": "An integration clause states that the contract is the complete agreement.",
+    "url": "https://www.law.cornell.edu/wex/integration_clause",
+    "edition": "Legal Information Institute, Wex",
+    "locator": "Integration clause",
+    "quote": "is a legal provision in contract law that states that the terms of a contract are the complete and final agreement between the parties."
    }
   ],
   "calculations": []
@@ -2199,11 +2255,18 @@
  "CBL-RSK-013": {
   "citations": [
    {
-    "claim": "A policy can be endorsed to add another party, who then has the same coverage.",
-    "url": "https://vtechworks.lib.vt.edu/server/api/core/bitstreams/5e013897-8071-474d-92e3-c109cb942662/content",
-    "edition": "Bartholomew, Construction Contracting: Business and Legal Principles, 2nd edition, Virginia Tech, 2022 (open textbook)",
-    "locator": "Chapter 8, Additional Named Insureds",
-    "quote": "An insurance policy may, by endorsement, add other insured parties in addition to the insured contractor. These other insured parties are called additional named insureds. The named parties then have the same insurance coverage as the insured contractor."
+    "claim": "Others are added as additional insureds for the operations of the named insured.",
+    "url": "https://www.tfc.texas.gov/divisions/facilities/prog/construct/formsindex/2015%20UGC%2010.24.2016.Final.pdf",
+    "edition": "Texas Facilities Commission, 2015 Uniform General Conditions",
+    "locator": "Article 5, paragraph 5.2.3.3",
+    "quote": "are added as additional insureds as respects operations and activities of, or on behalf of the named insured performed under Contract with Owner."
+   },
+   {
+    "claim": "The party that takes out the policy is the named insured, not an additional insured.",
+    "url": "https://umaec.umich.edu/wp-content/uploads/2024/02/240213-Contractor-General-Conditions-Template.pdf",
+    "edition": "University of Michigan Standard General Conditions, Rev. 2/24",
+    "locator": "Article 11, Insurance",
+    "quote": "will name the Contractor as a “named insured,” as opposed to an “additional insured.”"
    }
   ],
   "calculations": []
@@ -2216,6 +2279,13 @@
     "edition": "Bartholomew, Construction Contracting: Business and Legal Principles, 2nd edition, Virginia Tech, 2022 (open textbook)",
     "locator": "Chapter 8, Subrogation",
     "quote": "once the insurance company has paid a claim or judgment entered against the insured, they are free to attempt to recover the money paid by suing (in the name of the insured) the original party at fault."
+   },
+   {
+    "claim": "A contractor gives the owner a waiver of subrogation in its policies.",
+    "url": "https://www.tfc.texas.gov/divisions/facilities/prog/construct/formsindex/2015%20UGC%2010.24.2016.Final.pdf",
+    "edition": "Texas Facilities Commission, 2015 Uniform General Conditions",
+    "locator": "Article 5, paragraph 5.2.3.4",
+    "quote": "A waiver of subrogation in favor of Owner shall be provided in all policies."
    }
   ],
   "calculations": []
@@ -2868,6 +2938,13 @@
     "edition": "29 CFR, revised as of July 1, 2025",
     "locator": "29 CFR 570.2(a)(1)(ii)",
     "quote": "The Act sets an 18-year minimum age with respect to employment in any occupation found and declared by the Secretary of Labor to be particularly hazardous for the employment of minors of such age or detrimental to their health or well-being"
+   },
+   {
+    "claim": "Qualifying apprentices and student-learners are exempt.",
+    "url": "https://www.govinfo.gov/content/pkg/CFR-2025-title29-vol3/pdf/CFR-2025-title29-vol3-sec570-67.pdf",
+    "edition": "29 CFR, revised as of July 1, 2025",
+    "locator": "29 CFR 570.67(c)",
+    "quote": "(c) Exemptions. This section shall not apply to the employment of apprentices or student-learners under the conditions prescribed in § 570.50 (b) and (c). [27 FR 102, Jan. 5, 1962."
    }
   ],
   "calculations": []
@@ -3045,10 +3122,10 @@
    },
    {
     "claim": "The 26-week limit is for care of a covered servicemember.",
-    "url": "https://www.govinfo.gov/content/pkg/CFR-2025-title29-vol3/pdf/CFR-2025-title29-vol3-sec825-200.pdf",
+    "url": "https://www.govinfo.gov/content/pkg/CFR-2025-title29-vol3/pdf/CFR-2025-title29-vol3-sec825-127.pdf",
     "edition": "29 CFR, revised as of July 1, 2025",
-    "locator": "29 CFR 825.200(g)",
-    "quote": "the employee is limited to taking no more than 26 workweeks of leave in each single 12-month period."
+    "locator": "29 CFR 825.127(e)",
+    "quote": "An eligible employee is entitled to 26 workweeks of leave to care for a covered servicemember with a serious injury or illness during a single 12-month period."
    }
   ],
   "calculations": []
@@ -3312,6 +3389,13 @@
     "edition": "40 CFR, revised as of July 1, 2025",
     "locator": "40 CFR 745.90(b)",
     "quote": "Must provide training to workers on the work practices required by § 745.85(a) that they will be using in performing their assigned tasks."
+   },
+   {
+    "claim": "A certified renovator verifies the cleaning.",
+    "url": "https://www.govinfo.gov/content/pkg/CFR-2025-title40-vol34/pdf/CFR-2025-title40-vol34-sec745-85.pdf",
+    "edition": "40 CFR, revised as of July 1, 2025",
+    "locator": "40 CFR 745.85(b)(1)",
+    "quote": "After a successful visual inspection, a certified renovator must: (A) Verify that each windowsill in the work area has been adequately cleaned"
    }
   ],
   "calculations": []

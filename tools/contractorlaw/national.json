@@ -25,7 +25,7 @@
     "optionD": "Schedule C",
     "correctAnswer": "D",
     "correctIndex": 3,
-    "explanation": "IRS Publication 583 lists Form 1040 with Schedule C for a sole proprietor's business profit or loss. Schedule K-1 reports a partner's or shareholder's share from an entity return."
+    "explanation": "IRS Publication 583 lists Form 1040 with Schedule C for a sole proprietor's business profit or loss. Schedule K-1 reports a partner's share from the partnership return."
   },
   {
     "type": "CONTRLAW",
@@ -473,7 +473,7 @@
     "optionD": "Setting the owner's yearly draw",
     "correctAnswer": "C",
     "correctIndex": 2,
-    "explanation": "A job cost report tracks labor, materials, equipment and subcontract costs on each job against the budget, so overruns show up while there is time to act."
+    "explanation": "A job cost report sets the labor, material and overhead costs of each job against the budget, so overruns show up while there is time to act."
   },
   {
     "type": "CONTRLAW",
@@ -571,7 +571,7 @@
     "optionD": "30%",
     "correctAnswer": "C",
     "correctIndex": 2,
-    "explanation": "Return on sales is net profit divided by revenue: 45,000 / 1,500,000 = 0.03, or 3%."
+    "explanation": "Return on sales, or profit margin, is net profit divided by revenue: 45,000 / 1,500,000 = 0.03, or 3%."
   },
   {
     "type": "CONTRLAW",
@@ -606,14 +606,14 @@
     "state": "ALL",
     "questionId": "CBL-FIN-028",
     "category": "cblFinance",
-    "question": "Gross profit is $210,000 and overhead is $150,000. What is net profit before tax?",
+    "question": "Gross profit is $210,000 and overhead is $150,000. There is no other income or expense, including interest. What is net profit before tax?",
     "optionA": "$360,000",
     "optionB": "$60,000",
     "optionC": "$150,000",
     "optionD": "$40,000",
     "correctAnswer": "B",
     "correctIndex": 1,
-    "explanation": "Net profit before tax is gross profit minus overhead: $210,000 - $150,000 = $60,000."
+    "explanation": "With no interest or other items, net profit before tax is gross profit minus overhead: $210,000 - $150,000 = $60,000."
   },
   {
     "type": "CONTRLAW",
@@ -648,7 +648,7 @@
     "state": "ALL",
     "questionId": "CBL-EST-003",
     "category": "cblEstimate",
-    "question": "Three workers spend 5 eight-hour days on a task at $32 an hour. What is the labor cost?",
+    "question": "Three workers spend 5 eight-hour days on a task at $32 an hour. What is the base wage cost, before labor burden?",
     "optionA": "$1,280",
     "optionB": "$3,840",
     "optionC": "$768",
@@ -753,7 +753,7 @@
     "optionD": "To price owner-requested extras",
     "correctAnswer": "A",
     "correctIndex": 0,
-    "explanation": "A contingency is an allowance for risks the estimator cannot price exactly, such as unknown conditions. Owner-requested extras are priced later as change orders."
+    "explanation": "A contingency covers risks that may or may not happen, such as unknown site conditions. Owner-requested extras after signing are handled by change order."
   },
   {
     "type": "CONTRLAW",
@@ -875,11 +875,11 @@
     "question": "What usually happens at a prebid conference?",
     "optionA": "Sealed bids are opened",
     "optionB": "The contract is signed",
-    "optionC": "Bidders ask about the documents",
+    "optionC": "The specs are explained",
     "optionD": "Lien waivers are traded",
     "correctAnswer": "C",
     "correctIndex": 2,
-    "explanation": "A prebid meeting lets bidders ask about the plans and specifications. Answers that change the documents are issued in writing as addenda."
+    "explanation": "A prebid meeting briefs bidders and explains the specifications before bids are opened. It does not change the documents: the owner does that with an addendum sent to everyone who holds them."
   },
   {
     "type": "CONTRLAW",
@@ -907,7 +907,7 @@
     "optionD": "Front-end loading",
     "correctAnswer": "D",
     "correctIndex": 3,
-    "explanation": "Front-end loading inflates early items in the schedule of values or unit prices. Owners and architects review payment breakdowns to catch it."
+    "explanation": "Front-end loading inflates early items in the schedule of values or unit prices. An owner may reject a payment breakdown that shows it."
   },
   {
     "type": "CONTRLAW",
@@ -1299,7 +1299,7 @@
     "optionD": "A binding option",
     "correctAnswer": "A",
     "correctIndex": 0,
-    "explanation": "Acceptance normally has to be communicated, so silence does not create a contract unless the parties' past dealings or an agreement make silence a way to accept."
+    "explanation": "Acceptance normally has to be communicated, so silence generally does not create a contract. Exceptions include past dealings that make silence an acceptance and taking services while knowing the other side expects payment."
   },
   {
     "type": "CONTRLAW",
@@ -1397,7 +1397,7 @@
     "optionD": "Restitution damages",
     "correctAnswer": "A",
     "correctIndex": 0,
-    "explanation": "Consequential damages flow indirectly from the breach, such as lost rent or profits. Many construction contracts include a mutual waiver of them."
+    "explanation": "Consequential damages result from the breach but not directly, such as sales or profits lost while a building cannot open. Direct damages are the immediate loss."
   },
   {
     "type": "CONTRLAW",
@@ -1411,7 +1411,7 @@
     "optionD": "Waiver of lien",
     "correctAnswer": "C",
     "correctIndex": 2,
-    "explanation": "An indemnity clause shifts responsibility for certain losses and claims to one party. How far it can go, such as covering the other party's own negligence, varies by state."
+    "explanation": "An indemnity clause makes one party cover certain losses and claims against the other. Some clauses go as far as covering the other party's own negligence."
   },
   {
     "type": "CONTRLAW",
@@ -1579,7 +1579,7 @@
     "optionD": "Price escalation",
     "correctAnswer": "A",
     "correctIndex": 0,
-    "explanation": "An order of precedence clause ranks the documents, for example the agreement over the specifications and the specifications over the drawings."
+    "explanation": "An order of precedence clause ranks the documents. A federal construction clause, for example, puts the specifications above the drawings."
   },
   {
     "type": "CONTRLAW",
@@ -1789,7 +1789,7 @@
     "optionD": "Certificate of insurance",
     "correctAnswer": "D",
     "correctIndex": 3,
-    "explanation": "A certificate of insurance shows the sub's current policies and limits. Without it, the general contractor may end up paying for the sub's uninsured losses."
+    "explanation": "A certificate of insurance shows the sub's coverage and limits. It lets the general contractor check that the sub meets the contract's insurance requirements."
   },
   {
     "type": "CONTRLAW",
@@ -1803,7 +1803,7 @@
     "optionD": "Certificate holder",
     "correctAnswer": "B",
     "correctIndex": 1,
-    "explanation": "An additional insured endorsement extends the sub's policy to the general contractor for covered claims. A certificate holder only receives notice of the coverage."
+    "explanation": "An additional insured endorsement extends the sub's policy to the general contractor for claims from the sub's work. The named insured is the sub, whose policy it is."
   },
   {
     "type": "CONTRLAW",
@@ -2237,7 +2237,7 @@
     "optionD": "21",
     "correctAnswer": "C",
     "correctIndex": 2,
-    "explanation": "Hazardous Order 16 (29 CFR 570.67) bars minors aged 16 and 17 from roofing and work on or about a roof, so the minimum is 18."
+    "explanation": "Hazardous Order 16 (29 CFR 570.67) bars minors aged 16 and 17 from roofing and work on or about a roof, so the minimum is 18. Qualifying apprentices and student-learners are exempt."
   },
   {
     "type": "CONTRLAW",
@@ -2720,7 +2720,7 @@
     "state": "ALL",
     "questionId": "CBL-SAF-015",
     "category": "cblSafety",
-    "question": "OSHA requires frequent and regular inspections of job sites, materials and equipment by:",
+    "question": "OSHA requires the employer to have frequent and regular inspections of job sites, materials and equipment made by:",
     "optionA": "OSHA compliance officers",
     "optionB": "The owner's architect",
     "optionC": "Competent persons it names",

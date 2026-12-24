@@ -194,7 +194,7 @@
  "ASE-A1-025": {
   "question": "¿Qué herramienta se usa normalmente para medir el juego axial del cigüeñal?\nWhich tool is normally used to measure crankshaft end play?",
   "optionA": "Reloj comparador\nDial indicator",
-  "optionB": "Plastigaje\nPlastigage",
+  "optionB": "Plastigage\nPlastigage",
   "optionC": "Calibre telescópico\nTelescoping gauge",
   "optionD": "Vacuómetro\nVacuum gauge",
   "explanation": "Se desplaza el cigüeñal en ambos sentidos y se mide el recorrido axial total con un reloj comparador. También se puede usar una galga en el cojinete de empuje."
@@ -232,7 +232,7 @@
   "explanation": "En un motor de interferencia, las válvulas abiertas y los pistones comparten espacio; cuando se detiene el árbol de levas, los pistones golpean y doblan las válvulas."
  },
  "ASE-A1-030": {
-  "question": "Un motor está perdiendo refrigerante sin fuga externa y da escape blanco y dulce. ¿Qué está pasando?\nAn engine is losing coolant with no outside leak and gives white, sweet-smelling exhaust. What is happening?",
+  "question": "Un motor pierde refrigerante sin fuga externa y emite gases de escape blancos de olor dulce. ¿Qué ocurre?\nAn engine is losing coolant with no outside leak and gives white, sweet-smelling exhaust. What is happening?",
   "optionA": "El aceite se quema\nOil is burning",
   "optionB": "Se está quemando refrigerante\nCoolant is burning",
   "optionC": "La mezcla es demasiado rica\nThe mixture is too rich",
@@ -280,7 +280,7 @@
   "explanation": "Las tapas se mecanizan en su lugar con los alojamientos; cada una debe volver al mismo muñón y en la misma orientación, de lo contrario el alojamiento no quedará circular."
  },
  "ASE-A1-036": {
-  "question": "La información de servicio indica que los tornillos de culata se aprietan hasta el límite elástico (torque-to-yield). ¿Qué se hace durante el montaje?\nThe service information lists the cylinder head bolts as torque-to-yield. What should be done during reassembly?",
+  "question": "La información de servicio indica que los tornillos de culata se aprietan hasta provocar deformación plástica (torque-to-yield). ¿Qué se hace durante el montaje?\nThe service information lists the cylinder head bolts as torque-to-yield. What should be done during reassembly?",
   "optionA": "Reutilizarlos si la rosca está bien\nReuse them if the threads look good",
   "optionB": "Apretarlos a un par inferior\nTorque them to a lower value",
   "optionC": "Recubrirlos con fijador de roscas\nCoat them with thread locker",
@@ -312,7 +312,7 @@
   "explanation": "El aceite que llega al lado del compresor del turbo procede de retenes del eje desgastados o de un drenaje de aceite obstruido y se acumula en el sistema de aire de sobrealimentación."
  },
  "ASE-A1-040": {
-  "question": "¿Qué es un resultado común de una válvula PCV cerrada?\nWhat is a common result of a stuck-closed PCV valve?",
+  "question": "¿Qué resultado es habitual si una válvula PCV queda atascada en posición cerrada?\nWhat is a common result of a stuck-closed PCV valve?",
   "optionA": "Mezcla pobre al ralentí\nLean mixture at idle",
   "optionB": "Baja presión de aceite al ralentí\nLow oil pressure at idle",
   "optionC": "Refrigerante en el aceite del motor\nCoolant in the engine oil",
@@ -468,7 +468,7 @@
   "optionA": "Enfriamiento del líquido a alta velocidad\nCooling the fluid at high speed",
   "optionB": "Lubricar los engranajes de la transmisión final\nLubricating the final drive gears",
   "optionC": "Mantener la presión al detenerse el motor\nHolding pressure at engine stop",
-  "optionD": "Llenar el convertidor durante los turnos\nFilling the converter during shifts",
+  "optionD": "Llenar el convertidor durante los cambios de marcha\nFilling the converter during shifts",
   "explanation": "Al detenerse el motor en un semáforo también se detiene la bomba principal; una bomba auxiliar o acumulador mantiene aplicado el embrague de arranque para iniciar la marcha de inmediato."
  },
  "ASE-A2-020": {
@@ -530,7 +530,7 @@
  "ASE-A2-027": {
   "question": "Con un solenoide de cambio energizado, se miden 2.5 voltios en su circuito de masa. ¿Qué indica esto?\nWith a shift solenoid energized, 2.5 volts is measured across its ground circuit. What does this show?",
   "optionA": "Bobinado del solenoide en cortocircuito\nShorted solenoid winding",
-  "optionB": "Lecturas normales\nNormal ground reading",
+  "optionB": "Lectura normal de caída de tensión en masa\nNormal ground reading",
   "optionC": "Resistencia excesiva en la conexión a tierra\nExcess ground resistance",
   "optionD": "Conductor de alimentación abierto\nOpen power feed wire",
   "explanation": "Una buena masa solo presenta una caída de unas décimas de voltio o menos bajo carga. Una lectura de 2.5 voltios indica que la resistencia del circuito de masa está restando tensión al solenoide."
@@ -618,7 +618,7 @@
  "ASE-A2-038": {
   "question": "Tras estar estacionado toda la noche, el vehículo tarda varios segundos en acoplar Drive. ¿Cuál es una causa probable?\nAfter the vehicle sits overnight, engagement into Drive is delayed for several seconds. What is a likely cause?",
   "optionA": "Rodamiento del eje de salida desgastado\nWorn output shaft bearing",
-  "optionB": "Retorno del líquido del convertidor\nConverter drain-back",
+  "optionB": "Vaciado del convertidor hacia el cárter\nConverter drain-back",
   "optionC": "Válvula solenoide TCC atascada\nSticking TCC solenoid valve",
   "optionD": "Transmisión sobrellenada\nOverfilled transmission",
   "explanation": "Si el líquido retorna al vaciarse el convertidor mientras está estacionado, la bomba debe rellenarlo antes de que pueda aplicarse el embrague de avance, lo que produce demora solo en el primer acoplamiento."
@@ -628,7 +628,7 @@
   "optionA": "Limpiar sólo las tablas adaptables\nClear only the adaptive tables",
   "optionB": "Reemplazar el cable de cambio\nReplace the shift cable",
   "optionC": "Ajustarlo y comprobar todas las posiciones del selector\nSet it and check every range",
-  "optionD": "Añadir un cuarto extra de líquido\nAdd one extra quart of fluid",
+  "optionD": "Añadir un cuarto de galón adicional de líquido\nAdd one extra quart of fluid",
   "explanation": "Muchos sensores de rango se ajustan a la posición Neutral con un calibre o siguiendo el procedimiento de servicio. Después se comprueba que solo arranque en Park y Neutral, el indicador de marchas y las luces de marcha atrás."
  },
  "ASE-A2-040": {
@@ -643,7 +643,7 @@
   "question": "Una camioneta con tracción 4WD conectable da tirones y saltos en curvas cerradas sobre pavimento seco en modo 4-High. ¿Por qué?\nA part-time 4WD truck binds and hops in tight turns on dry pavement in 4-High. Why?",
   "optionA": "Carece de diferencial central\nIt has no center differential",
   "optionB": "Su cadena de transferencia es estirada\nIts transfer chain is stretched",
-  "optionC": "Sus centros delanteros están desbloqueados\nIts front hubs are unlocked",
+  "optionC": "Sus cubos delanteros están desbloqueados\nIts front hubs are unlocked",
   "optionD": "Su relación de eje trasero es baja\nIts rear axle ratio is low",
   "explanation": "Una caja de transferencia conectable bloquea juntos los árboles delantero y trasero, pero los ejes recorren distancias diferentes al girar. En pavimento seco los neumáticos no pueden deslizarse y la transmisión se tensa."
  },
@@ -754,9 +754,9 @@
  "ASE-A3-015": {
   "question": "Después de una reparación, un transeje con cambios por cable no engrana marcha atrás, pero sí todas las marchas de avance. ¿Qué se comprueba primero?\nAfter a repair, a cable-shifted transaxle will not go into Reverse, but all forward gears engage. What should be checked first?",
   "optionA": "Espesor del disco de embrague\nClutch disc thickness",
-  "optionB": "Precarga de rodamientos diferenciales\nDifferential bearing preload",
+  "optionB": "Precarga de los rodamientos del diferencial\nDifferential bearing preload",
   "optionC": "Ajuste del cable de cambios\nShift cable adjustment",
-  "optionD": "Torque de montaje motor\nEngine mount torque",
+  "optionD": "Par de apriete del soporte del motor\nEngine mount torque",
   "explanation": "Si no se puede alcanzar una posición de selección y las demás engranan, el cable selector o de cambios suele estar desajustado o mal conectado tras la reparación."
  },
  "ASE-A3-016": {
@@ -891,7 +891,7 @@
   "question": "Un respiradero del transeje obstruido suele causar:\nA plugged transaxle vent most often causes:",
   "optionA": "Dificultad para engranar primera\nHard shifting into first",
   "optionB": "Deslizamiento de embrague cuando hace frío\nClutch slippage when cold",
-  "optionC": "Choque sincronizador en quinto lugar\nSynchronizer clash in fifth",
+  "optionC": "Rascado del sincronizador en quinta marcha\nSynchronizer clash in fifth",
   "optionD": "El líquido sale a presión por los retenes\nFluid forced past seals",
   "explanation": "Al calentarse la unidad, el aire interior se expande. Con el respiradero obstruido, aumenta la presión y fuerza la salida de aceite por los retenes de semiejes y ejes."
  },
@@ -1024,12 +1024,12 @@
   "explanation": "Los sistemas de dirección eléctrica y estabilidad necesitan saber cuál es la posición recta, por lo que el procedimiento de servicio calibra o inicializa el sensor de ángulo de dirección y el módulo de asistencia."
  },
  "ASE-A4-009": {
-  "question": "Un vehículo sigue rebotando después de pasar por un bache y sus neumáticos presentan desgaste en forma de copas. ¿Qué suele estar desgastado?\nA vehicle keeps bouncing after a bump and the tires show cupping. What is likely worn?",
+  "question": "Un vehículo sigue rebotando después de pasar por un bache y sus neumáticos presentan desgaste ondulado (en cazoletas). ¿Qué suele estar desgastado?\nA vehicle keeps bouncing after a bump and the tires show cupping. What is likely worn?",
   "optionA": "Amortiguadores\nShock absorbers",
   "optionB": "Terminales exteriores de las barras de dirección\nThe outer tie rod ends",
   "optionC": "Bieletas de la barra estabilizadora\nStabilizer bar links",
   "optionD": "Bujes de montaje de la cremallera\nRack mounting bushings",
-  "explanation": "Los amortiguadores controlan el movimiento de los resortes. Si se desgastan, la carrocería y las ruedas siguen rebotando y se forman zonas de desgaste en forma de copas en los neumáticos."
+  "explanation": "Los amortiguadores controlan el movimiento de los resortes. Si se desgastan, la carrocería y las ruedas siguen rebotando y se forman zonas de desgaste ondulado (en cazoletas) en los neumáticos."
  },
  "ASE-A4-010": {
   "question": "El avance es de +4,5 grados a la izquierda y +2,5 grados a la derecha. ¿Hacia qué lado tenderá a desviarse el vehículo?\nCaster is +4.5 degrees on the left and +2.5 degrees on the right. Which way will the vehicle tend to pull?",
@@ -1053,7 +1053,7 @@
   "optionB": "Bieleta estabilizadora trasera\nRear stabilizer link",
   "optionC": "Fuelle de la junta homocinética exterior\nOuter CV joint boot",
   "optionD": "Rodamiento superior del puntal\nUpper strut bearing",
-  "explanation": "El puntal y el resorte giran sobre un rodamiento en el soporte superior. Cuando se desgasta o se atasca, puede crujir y dificultar el retorno del volante."
+  "explanation": "El puntal y el resorte giran sobre un rodamiento en el soporte superior. Si se desgasta o se agarrota, produce crujidos, dificulta el giro y puede provocar dirección con memoria."
  },
  "ASE-A4-013": {
   "question": "¿Cómo detecta un TPMS indirecto un neumático con presión baja?\nHow does an indirect TPMS detect a low tire?",
@@ -1112,12 +1112,12 @@
   "explanation": "El anclaje trasero de la barra de torsión tiene un tornillo de ajuste que tensa o destensa la barra, elevando o bajando la parte delantera. La altura se ajusta antes de alinear."
  },
  "ASE-A4-020": {
-  "question": "En un vehículo con una cámara de asistencia para el conductor que se enfrente hacia delante, ¿qué se puede necesitar después de que una alineación trasera cambie el ángulo del empuje?\nOn a vehicle with a forward-facing driver assistance camera, what may be needed after a rear alignment changes the thrust angle?",
+  "question": "En un vehículo con cámara de asistencia al conductor orientada hacia delante, ¿qué puede necesitarse tras una alineación trasera que cambie el ángulo de empuje?\nOn a vehicle with a forward-facing driver assistance camera, what may be needed after a rear alignment changes the thrust angle?",
   "optionA": "Renovación del líquido de frenos\nBrake fluid flush",
   "optionB": "Restablecimiento de la vida del aceite\nOil life reset",
   "optionC": "Procedimiento de reaprendizaje del mando a distancia\nKey fob relearn procedure",
   "optionD": "Calibración de cámara\nCamera calibration",
-  "explanation": "Las cámaras de asistencia del conductor y el radar apuntan a lo largo de la línea de empuje, por lo que después de una alineación que lo cambie, la información del servicio puede llamar a calibración."
+  "explanation": "Las cámaras de asistencia al conductor y el radar se orientan según la línea de empuje. Después de una alineación que la modifique, la información de servicio puede exigir una calibración."
  },
  "ASE-A4-021": {
   "question": "Un conjunto de rueda y neumático muestra descentramiento radial superior a la especificación en la banda de rodadura. ¿Qué suele intentarse primero?\nA wheel and tire assembly shows radial runout above specification at the tread. What is often tried first?",
@@ -1211,7 +1211,7 @@
   "question": "En un varillaje de dirección en paralelogramo, un brazo auxiliar desgastado suele causar:\nOn a parallelogram steering linkage, a worn idler arm most often causes:",
   "optionA": "Dirección difícil al estacionamiento\nHard steering when parking",
   "optionB": "Pulsación del pedal de freno\nPulsing brake pedal",
-  "optionC": "Desgaste en forma de copas en los neumáticos traseros\nCupping of the rear tires",
+  "optionC": "Desgaste ondulado (en cazoletas) de los neumáticos traseros\nCupping of the rear tires",
   "optionD": "Inestabilidad de la dirección y cambios de convergencia\nWander and toe change",
   "explanation": "Un brazo auxiliar flojo permite que la barra central descienda y se mueva, de modo que cambia la convergencia al pasar por baches y el vehículo pierde estabilidad de trayectoria."
  },
@@ -1237,7 +1237,7 @@
   "optionB": "Rótulas inferiores\nLower ball joints",
   "optionC": "Solenoide de control de la asistencia\nAssist control solenoid",
   "optionD": "Airbag de la columna de dirección\nSteering column airbag",
-  "explanation": "Los sistemas de asistencia variable reducen la asistencia a medida que aumenta la velocidad controlando un solenoide o válvula. Si está pegado o su circuito es defectuoso, la asistencia puede mantenerse baja incluso cuando el aparcamiento."
+  "explanation": "Los sistemas de asistencia variable reducen la asistencia al aumentar la velocidad mediante un solenoide o válvula. Si se atasca o falla su circuito, la asistencia puede seguir siendo baja incluso al estacionar."
  },
  "ASE-A4-036": {
   "question": "Un perno central de ballesta roto puede permitir que se desplace el eje trasero. ¿Qué causa esto?\nA broken leaf spring center bolt can let the rear axle shift. What does this cause?",
@@ -1245,7 +1245,7 @@
   "optionB": "pedal de freno esponjoso\nSpongy brake pedal",
   "optionC": "Ralentí del motor más alto\nHigher engine idle speed",
   "optionD": "Cambio del ángulo de empuje\nChanged thrust angle",
-  "explanation": "El perno central fija la posición del eje en la ballesta. Si se rompe, un lado del eje puede desplazarse y cambiar el ángulo de empuje. El vehículo avanza desviado y tira hacia un lado."
+  "explanation": "El perno central fija la posición del eje en la ballesta. Si se rompe, el eje puede desplazarse hacia delante o atrás en uno de sus lados, cambiando el ángulo de empuje. El vehículo avanza desviado y tira hacia un lado."
  },
  "ASE-A4-037": {
   "question": "¿Por qué las tuercas de rueda se aprietan en estrella al par especificado?\nWhy are lug nuts tightened in a star pattern to the specified torque?",
@@ -1456,7 +1456,7 @@
   "explanation": "Las láminas antirruido correctas y el lubricante especificado en apoyos y guías de las pastillas evitan la vibración que causa chirridos. Nunca debe aplicarse lubricante en las superficies de fricción."
  },
  "ASE-A5-023": {
-  "question": "¿Qué hace una válvula de medición en un sistema de disco y tambor?\nWhat does a metering valve do on a disc and drum system?",
+  "question": "¿Qué hace una válvula dosificadora en un sistema de frenos de disco y tambor?\nWhat does a metering valve do on a disc and drum system?",
   "optionA": "Mantiene la presión residual del tambor\nHolds residual drum pressure",
   "optionB": "Aumenta la presión delantera durante frenadas ABS\nBoosts front pressure on ABS stops",
   "optionC": "Retrasa la aplicación de los frenos de disco delanteros\nDelays front disc apply",
@@ -1514,7 +1514,7 @@
  "ASE-A5-030": {
   "question": "Al purgar manualmente un sistema convencional, ¿qué rueda se purga normalmente primero?\nWhen manually bleeding a conventional system, which wheel is usually bled first?",
   "optionA": "La más cercana al cilindro maestro\nThe one nearest the master",
-  "optionB": "El más alejado del cilindro maestro\nThe one farthest from the master",
+  "optionB": "La más alejada del cilindro maestro\nThe one farthest from the master",
   "optionC": "La rueda más fácil de alcanzar\nWhichever wheel is easiest to reach",
   "optionD": "Rueda delantera a la izquierda\nFront wheel on the left",
   "explanation": "Salvo que la información de servicio indique otro orden, se comienza por la rueda con la tubería más larga y se continúa hacia la más cercana. Las unidades ABS suelen requerir un procedimiento específico."
@@ -1696,7 +1696,7 @@
   "explanation": "Con menos bombillas en el circuito, un relé térmico de intermitentes se calienta antes, y muchos módulos parpadean rápidamente a propósito para advertir de una bombilla apagada."
  },
  "ASE-A6-013": {
-  "question": "Un asiento calentado no calienta, y su elemento mide resistencia infinita. ¿Cuál es la culpa?\nA heated seat does not warm, and its element measures infinite resistance. What is the fault?",
+  "question": "Un asiento calentado no calienta, y su elemento mide resistencia infinita. ¿Cuál es la falla?\nA heated seat does not warm, and its element measures infinite resistance. What is the fault?",
   "optionA": "Elemento calefactor con circuito abierto\nOpen heating element",
   "optionB": "Elemento calefactor en cortocircuito\nShorted heating element",
   "optionC": "Motor de desplazamiento del asiento defectuoso\nFaulty seat track motor",
@@ -1736,7 +1736,7 @@
   "explanation": "Una sola línea inactiva tiene una interrupción. Un compuesto conductor para reparar rejillas puentea la interrupción, una vez localizada al medir con un voltímetro a lo largo de la línea."
  },
  "ASE-A6-018": {
-  "question": "Una bombilla no se ilumina, y 12 voltios se mide en ambos de sus terminales con el interruptor encendido. ¿Cuál es la culpa?\nA bulb does not light, and 12 volts is measured at both of its terminals with the switch on. What is the fault?",
+  "question": "Una bombilla no se ilumina y se miden 12 voltios en ambos terminales con el interruptor encendido. ¿Cuál es la falla?\nA bulb does not light, and 12 volts is measured at both of its terminals with the switch on. What is the fault?",
   "optionA": "Cable de alimentación abierto\nOpen feed wire",
   "optionB": "Circuito de tierra abierto\nOpen ground",
   "optionC": "Filamento de bombilla en cortocircuito\nShorted bulb filament",
@@ -1816,7 +1816,7 @@
   "explanation": "Con el medidor conectado, se extraen los fusibles de uno en uno (o se mide la pequeña caída de tensión en cada fusible) hasta encontrar el circuito que consume corriente."
  },
  "ASE-A6-028": {
-  "question": "Los limpiaparabrisas se detienen donde estén cuando se apagan en lugar de regresar a descansar. ¿Qué parte es probable que sea culpable?\nThe wipers stop wherever they are when switched off instead of returning to rest. Which part is likely at fault?",
+  "question": "Los limpiaparabrisas se detienen en cualquier posición al apagarlos, en lugar de volver a la posición de reposo. ¿Qué pieza es probable que falle?\nThe wipers stop wherever they are when switched off instead of returning to rest. Which part is likely at fault?",
   "optionA": "Bomba del lavaparabrisas\nWasher pump",
   "optionB": "Escobillas del limpiaparabrisas\nWiper blades",
   "optionC": "Tuerca del brazo del limpiaparabrisas\nWiper arm nut",
@@ -2011,7 +2011,7 @@
   "question": "¿Por qué muchos PCM desconectan el compresor de aire acondicionado con el acelerador totalmente abierto?\nWhy do many PCMs switch off the A/C compressor at wide open throttle?",
   "optionA": "Para proteger el motor de soplador\nTo protect the blower motor",
   "optionB": "Para elevar la presión de descarga\nTo raise head pressure",
-  "optionC": "Para descongelar las ventanas\nTo defrost the windows",
+  "optionC": "Para desempañar las ventanas\nTo defrost the windows",
   "optionD": "Para disponer de toda la potencia del motor\nTo give full engine power",
   "explanation": "El compresor consume potencia del motor. Desacoplarlo durante una aceleración intensa devuelve esa potencia para adelantar o incorporarse al tráfico, y el aire acondicionado vuelve a funcionar después."
  },
@@ -2114,9 +2114,9 @@
  "ASE-A7-025": {
   "question": "¿Cómo se comprueba un recipiente de refrigerante recuperado para detectar gases no condensables?\nHow is a container of recovered refrigerant checked for non-condensable gases?",
   "optionA": "Compare la presión con la temperatura\nCompare pressure with temperature",
-  "optionB": "Pesa en la escala de carga\nWeigh it on the charging scale",
+  "optionB": "Pesándolo en la báscula de carga\nWeigh it on the charging scale",
   "optionC": "Olerlo en la salida de la válvula\nSmell it at the valve outlet",
-  "optionD": "Míralo a través del cristal de visión\nLook at it through the sight glass",
+  "optionD": "Observándolo por la mirilla\nLook at it through the sight glass",
   "explanation": "Tras estabilizarse, se compara la presión del recipiente con la tabla de presión-temperatura del refrigerante. Una presión superior a la de la tabla indica presencia de aire."
  },
  "ASE-A7-026": {
@@ -2306,7 +2306,7 @@
  "ASE-A8-009": {
   "question": "Varios monitores de preparación indican incompleto justo después de una reparación. ¿Cuál es la razón habitual?\nSeveral readiness monitors show incomplete right after a repair. What is the usual reason?",
   "optionA": "Se borraron los códigos\nCodes were cleared",
-  "optionB": "El PCM necesita reemplazar\nThe PCM needs replacing",
+  "optionB": "Es necesario sustituir el PCM\nThe PCM needs replacing",
   "optionC": "Un sensor está desconectado\nA sensor is unplugged",
   "optionD": "El combustible es demasiado viejo\nThe fuel is too old",
   "explanation": "Borrar códigos o desconectar la batería reinicia los monitores. Se completan al conducir el vehículo en las condiciones de habilitación de cada monitor."
@@ -2514,7 +2514,7 @@
  "ASE-A8-035": {
   "question": "Un problema de funcionamiento comenzó justo después de instalar un sistema de arranque remoto de posventa. ¿Por qué es relevante?\nA driveability problem began right after an aftermarket remote starter was installed. Why is that relevant?",
   "optionA": "Aumenta la compresión del motor\nIt raises engine compression",
-  "optionB": "Cambia la octana de combustible\nIt changes the fuel octane",
+  "optionB": "Cambia el octanaje del combustible\nIt changes the fuel octane",
   "optionC": "Su cableado puede alterar los circuitos\nIts wiring can upset circuits",
   "optionD": "Baja el nivel de refrigeración\nIt lowers the coolant level",
   "explanation": "La lista de tareas de ASE incluye problemas causados por accesorios no originales. Empalmes deficientes en circuitos de encendido, datos o seguridad pueden provocar paradas del motor, fallas de arranque y códigos."

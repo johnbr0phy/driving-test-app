@@ -1269,8 +1269,8 @@
    ]
   },
   "AWS-T2-061": {
-   "stem": "Una empresa necesita una base de datos relacional gestionada para un sistema de orden transaccional que utiliza los agregados SQL. ¿Qué servicios AWS caben? (Elija dos.)",
-   "explanation": "Amazon Aurora y Amazon RDS son gestionados servicios de base de datos relacionales para las cargas de trabajo SQL transaccionales. DynamoDB es tentador porque es totalmente gestionado y rápido, pero es una base de datos de valor clave NoSQL sin ensamblaciones; Neptune es una base de datos gráfica y DocumentDB una base de datos de documentos.",
+   "stem": "Una empresa necesita una base de datos relacional administrada para un sistema transaccional de pedidos que usa combinaciones (JOIN) de SQL. ¿Qué servicios de AWS son adecuados? (Elige dos opciones).",
+   "explanation": "Amazon Aurora y Amazon RDS son servicios administrados de bases de datos relacionales para cargas transaccionales SQL. DynamoDB parece una opción plausible porque es rápido y totalmente administrado, pero es una base de datos NoSQL de clave-valor sin JOIN. Neptune es una base de datos de grafos y DocumentDB es una base de datos documental.",
    "options": [
     "Amazon Aurora",
     "Amazon DynamoDB",
@@ -1280,40 +1280,40 @@
    ]
   },
   "AWS-T2-062": {
-   "stem": "Una empresa con 15 cuentas AWS se convierte en facturación consolidada en AWS Organizations. ¿Qué beneficios gana? (Elija dos.)",
-   "explanation": "La facturación consolidada da un proyecto de ley para la organización y combina el uso en cuentas, por lo que los precios empatados y los descuentos Reservados de Instance o Savings Plans se aplican más ampliamente. No incluye un plan de Soporte, que todavía se compra y factura por cuenta.",
+   "stem": "Una empresa con 15 cuentas de AWS activa la facturación unificada de AWS Organizations. ¿Qué ventajas obtiene? (Elige dos opciones).",
+   "explanation": "La facturación unificada ofrece una sola factura a la organización y combina el uso de sus cuentas, por lo que los precios por niveles y los descuentos de instancias reservadas o Savings Plans se aplican más ampliamente. No incluye un plan de soporte, que se adquiere y factura por cuenta.",
    "options": [
-    "Un proyecto de ley para todas las cuentas de los miembros",
-    "Business Support gratis para cada cuenta",
-    "Uso combinado para el precio del volumen",
-    "Automatización de los casos",
-    "Billetes separados para cada usuario de IAM"
+    "Una sola factura para todas las cuentas miembro",
+    "Business Support gratuito para todas las cuentas",
+    "Uso combinado para precios por volumen",
+    "Ajuste automático del tamaño de instancias",
+    "Facturas separadas para cada usuario de IAM"
    ]
   },
   "AWS-T2-063": {
-   "stem": "Una empresa quiere re-arquitectar una aplicación monolítica en microservicios sin servidor para añadir características y mejorar la escalabilidad. ¿Cuál es la estrategia migratoria?",
-   "explanation": "Refactoring (re-arquitecting) cambia cómo se construye la aplicación para utilizar características nativas de la nube, impulsadas por necesidades difíciles de satisfacer en el diseño actual. Replatforming hace sólo pequeñas optimizaciones sin cambiar la arquitectura.",
+   "stem": "Una empresa quiere rediseñar una aplicación monolítica como microservicios sin servidor para agregar funciones y mejorar la escalabilidad. ¿Qué estrategia de migración es esta?",
+   "explanation": "La refactorización (rediseño de la arquitectura) cambia la forma en que se construye la aplicación para aprovechar funciones nativas de la nube, motivada por necesidades difíciles de satisfacer con el diseño actual. El cambio de plataforma solo realiza pequeñas optimizaciones sin cambiar la arquitectura.",
    "options": [
-    "Refactorizar",
-    "Cambiar de alojamiento",
-    "Relocate",
-    "Replataforma"
+    "Refactorización (refactor)",
+    "Realojamiento (rehost)",
+    "Reubicación (relocate)",
+    "Cambio de plataforma (replatform)"
    ]
   },
   "AWS-T2-064": {
-   "stem": "Una empresa quiere controlar quién puede leer objetos en sus buckets Amazon S3. ¿Qué características controlan el acceso a los datos S3? (Elija dos.)",
-   "explanation": "Las políticas de bucket conceden o niegan el acceso a un bucket y sus objetos, y Block Public Access anula cualquier entorno que haga público los datos. Las reglas del ciclo de vida son tentadores porque actúan en objetos automáticamente, pero administran la clase de almacenamiento y la caducidad, no quién puede leer los datos.",
+   "stem": "Una empresa quiere controlar quién puede leer objetos de sus buckets de Amazon S3. ¿Qué funciones controlan el acceso a datos de S3? (Elige dos opciones).",
+   "explanation": "Las políticas de buckets autorizan o deniegan acceso a un bucket y sus objetos, y Block Public Access prevalece sobre cualquier configuración que haga públicos los datos. Las reglas de Lifecycle parecen una opción plausible porque actúan automáticamente sobre objetos, pero administran las clases de almacenamiento y la caducidad, no quién puede leer los datos.",
    "options": [
-    "Políticas de bucket S3",
-    "Reglas S3 Lifecycle",
+    "Políticas de buckets de S3",
+    "Reglas de S3 Lifecycle",
     "S3 Block Public Access",
     "S3 Transfer Acceleration",
     "S3 Intelligent-Tiering"
    ]
   },
   "AWS-T2-065": {
-   "stem": "¿Qué clases de almacenamiento Amazon S3 guardan datos en una sola Zona de Disponibilidad? (Elija dos.)",
-   "explanation": "S3 One Zone-IA y S3 Express One Zone almacenan datos en una Zona de Disponibilidad, intercambiando resistencia a nivel AZ para un menor costo o, con Express One Zone, acceso de un solo dígito milisegundos. S3 Intelligent-Tiering es tentador porque mueve datos a los niveles más baratos, pero como S3 Standard y Glacier Deep Archive almacena datos en al menos tres Zonas de Disponibilidad.",
+   "stem": "¿Qué clases de almacenamiento de Amazon S3 conservan datos en una sola zona de disponibilidad? (Elige dos opciones).",
+   "explanation": "S3 One Zone-IA y S3 Express One Zone almacenan los datos en una zona de disponibilidad, renunciando a la resiliencia frente a fallos de toda la zona a cambio de menor costo o, en Express One Zone, acceso en menos de diez milisegundos. S3 Intelligent-Tiering parece una opción plausible porque traslada datos a niveles más económicos, pero, al igual que S3 Standard y Glacier Deep Archive, almacena datos en al menos tres zonas de disponibilidad.",
    "options": [
     "S3 Standard",
     "S3 One Zone-IA",
@@ -1323,8 +1323,8 @@
    ]
   },
   "AWS-D-001": {
-   "stem": "Los registros de auditoría deben mantenerse durante diez años, casi nunca se leen, y es aceptable un tiempo de recuperación de hasta 48 horas. ¿Cuál clase de almacenamiento S3 tiene el menor costo de almacenamiento?",
-   "explanation": "Glacier Deep Archive es la clase de almacenamiento S3 más barata, construida para retención a largo plazo con retenciones dentro de 12 a 48 horas. Glacier Flexible Retrieval restaura los datos más rápido pero cuesta más almacenar.",
+   "stem": "Los registros de auditoría deben conservarse durante diez años, casi nunca se consultan y se acepta un tiempo de recuperación de hasta 48 horas. ¿Qué clase de almacenamiento de S3 tiene el costo de almacenamiento más bajo?",
+   "explanation": "Glacier Deep Archive es la clase de S3 de menor costo de almacenamiento, diseñada para retención prolongada con recuperaciones entre 12 y 48 horas. Glacier Flexible Retrieval recupera datos más rápido, pero su almacenamiento cuesta más.",
    "options": [
     "S3 Glacier Deep Archive",
     "S3 Glacier Instant Retrieval",
@@ -1333,18 +1333,18 @@
    ]
   },
   "AWS-D-002": {
-   "stem": "Una empresa debe bloquear un rango específico de direcciones IP maliciosas desde llegar a cada instancia en una subred. ¿Qué característica de VPC debe utilizar?",
-   "explanation": "Red ACLs se aplica a nivel de subred y soporta reglas explícitas de negación, de modo que pueden bloquear un rango IP. Los grupos de seguridad solo admiten reglas, por lo que no pueden negar explícitamente una dirección.",
+   "stem": "Una empresa debe impedir que un intervalo concreto de direcciones IP maliciosas llegue a todas las instancias de una subred. ¿Qué función de VPC debe utilizar?",
+   "explanation": "Las ACL de red se aplican a nivel de subred y admiten reglas de denegación explícita, por lo que pueden bloquear un intervalo de direcciones IP. Los grupos de seguridad solo admiten reglas de autorización, por lo que no pueden denegar explícitamente una dirección.",
    "options": [
-    "Un grupo de seguridad niega la regla",
-    "Una red ACL niega la regla",
-    "Una política de la IAM niega una declaración",
-    "Una norma AWS Shield Standard"
+    "Una regla de denegación de grupo de seguridad",
+    "Una regla de denegación de una ACL de red",
+    "Una declaración de denegación de una política de IAM",
+    "Una regla de AWS Shield Standard"
    ]
   },
   "AWS-D-003": {
-   "stem": "Una empresa ha terminado de planificar su migración. ¿Qué servicios de AWS copian sus servidores y bases de datos locales en AWS? (Elija dos.)",
-   "explanation": "AWS Application Migration Service replica servidores para una reducción de ascensores y turnos, y AWS DMS migra bases de datos mientras la fuente permanece en línea. Application Discovery Service es tentador porque es una herramienta de migración, pero sólo recopila datos de servidor y dependencia para la planificación y no mueve cargas de trabajo.",
+   "stem": "Una empresa ha concluido la planificación de su migración. ¿Qué servicios copian sus servidores y bases de datos locales a AWS? (Elige dos opciones).",
+   "explanation": "AWS Application Migration Service replica servidores para un traslado tal como están (lift and shift), y AWS DMS migra bases de datos mientras el origen sigue disponible. Application Discovery Service parece una opción plausible porque es una herramienta de migración, pero solo recopila información de servidores y dependencias para la planificación, sin trasladar cargas de trabajo.",
    "options": [
     "AWS Application Discovery Service",
     "AWS Application Migration Service",
@@ -1354,28 +1354,28 @@
    ]
   },
   "AWS-D-004": {
-   "stem": "Los archivos de registro en un bucket S3 deben moverse a una clase de almacenamiento más barata después de 30 días y ser eliminados automáticamente después de un año. ¿Qué característica S3 hace esto?",
-   "explanation": "Reglas de ciclo de vida transfiere objetos a otras clases de almacenamiento y los expira después de los períodos establecidos. La versión guarda versiones anteriores de objetos pero no los mueve o elimina en un horario.",
+   "stem": "Los archivos de registro de un bucket de S3 deben trasladarse a una clase de almacenamiento más económica después de 30 días y eliminarse automáticamente después de un año. ¿Qué función de S3 lo permite?",
+   "explanation": "Las reglas de Lifecycle trasladan objetos a otras clases de almacenamiento y los hacen caducar tras períodos establecidos. Versioning conserva versiones anteriores de objetos, pero no los traslada ni elimina según una programación.",
    "options": [
     "S3 Versioning",
-    "Reglas S3 Lifecycle",
+    "Reglas de S3 Lifecycle",
     "S3 Replication",
     "S3 Transfer Acceleration"
    ]
   },
   "AWS-D-005": {
-   "stem": "Una empresa quiere que sus informes de facturación descompongan los costos de AWS por departamento y proyecto. ¿Qué debe hacer la empresa?",
-   "explanation": "Después de que los recursos estén etiquetados y las etiquetas se activan como etiquetas de asignación de costos, Cost Explorer y Cost and Usage Report pueden agrupar los costos por esas etiquetas. Los grupos VPCs y IAM organizan redes y permisos, no facturando datos.",
+   "stem": "Una empresa quiere que sus informes de facturación desglosen los costos de AWS por departamento y proyecto. ¿Qué debe hacer?",
+   "explanation": "Después de etiquetar los recursos y activar las etiquetas como etiquetas de asignación de costos, Cost Explorer y Cost and Usage Report pueden agrupar costos por esas etiquetas. Las VPC y los grupos de IAM organizan redes y permisos, no los datos de facturación.",
    "options": [
-    "Activar la logging AWS CloudTrail",
-    "Crear un VPC separado por departamento",
+    "Habilitar el registro de AWS CloudTrail",
+    "Crear una VPC independiente por departamento",
     "Activar etiquetas de asignación de costos",
-    "Grupos de Asignación IAM por departamento"
+    "Asignar grupos de IAM por departamento"
    ]
   },
   "AWS-D-006": {
-   "stem": "Una empresa quiere cheques automatizados gratuitos que marcan grupos de seguridad con puertos no restringidos y confirman que MFA está habilitado en el usuario raíz. ¿Qué servicio proporciona estos?",
-   "explanation": "Los controles básicos de seguridad Trusted Advisor, gratuitos para todas las cuentas, incluyen puertos de grupos de seguridad sin restricciones y usuarios raíz MFA. El inspector analiza las cargas de trabajo para vulnerabilidades de software en lugar de las mejores prácticas de configuración de cuentas.",
+   "stem": "Una empresa quiere comprobaciones automáticas gratuitas que detecten grupos de seguridad con puertos sin restricciones y confirmen que el usuario raíz tiene MFA habilitada. ¿Qué servicio ofrece estas funciones?",
+   "explanation": "Las comprobaciones básicas de seguridad de Trusted Advisor, gratuitas para todas las cuentas, incluyen puertos de grupos de seguridad sin restricciones y MFA del usuario raíz. Inspector analiza las cargas de trabajo en busca de vulnerabilidades de software, no de buenas prácticas de configuración de cuentas.",
    "options": [
     "Amazon Inspector",
     "Amazon GuardDuty",
@@ -1384,8 +1384,8 @@
    ]
   },
   "AWS-D-007": {
-   "stem": "Una empresa quiere reunir especificaciones de servidor, datos de utilización y dependencias de su centro de datos local para planificar una migración. ¿Qué servicio de AWS ayuda?",
-   "explanation": "Application Discovery Service recopila datos de configuración, uso y dependencia de servidores locales para ayudar a planificar las migraciones. Application Migration Service realiza la replicación de elevación y desplazamiento real después de la planificación.",
+   "stem": "Una empresa quiere recopilar especificaciones de servidores, datos de utilización y dependencias de su centro de datos local para planificar una migración. ¿Qué servicio de AWS ayuda?",
+   "explanation": "Application Discovery Service recopila datos de configuración, utilización y dependencias de servidores locales para ayudar a planificar migraciones. Application Migration Service realiza la replicación efectiva para trasladar cargas tal como están (lift and shift) después de planificar.",
    "options": [
     "AWS Application Migration Service",
     "AWS Application Discovery Service",
@@ -1394,38 +1394,38 @@
    ]
   },
   "AWS-D-008": {
-   "stem": "Los reguladores requieren que los registros comerciales se almacenen en un modelo de escritura-once-read-many (WORM) para que nadie, incluso un administrador, pueda eliminarlos durante la retención. ¿Qué característica cumple con esto?",
-   "explanation": "S3 Object Lock en modo de cumplimiento impone la retención WORM, por lo que ningún usuario, incluido el usuario root, puede eliminar o sobreescribir una versión protegida hasta que la retención expira. La versión con MFA Delete hace que la eliminación sea más difícil, pero un usuario autorizado con MFA todavía puede eliminar versiones.",
+   "stem": "Los reguladores exigen que los registros de operaciones comerciales se almacenen en el modelo de escritura única y lectura múltiple (WORM) para que nadie, ni siquiera un administrador, pueda eliminarlos durante el período de retención. ¿Qué función cumple este requisito?",
+   "explanation": "S3 Object Lock en modo de cumplimiento aplica retención WORM, por lo que ningún usuario, ni siquiera el usuario raíz, puede eliminar ni sobrescribir una versión protegida hasta que caduque la retención. Versioning con MFA Delete dificulta la eliminación, pero un usuario autorizado con MFA puede eliminar versiones.",
    "options": [
-    "Control de versiones de S3 con MFA Delete activado",
-    "S3 Cross-Region Replication",
+    "S3 Versioning con MFA Delete habilitado",
+    "Replicación entre regiones de S3",
     "S3 Glacier Instant Retrieval",
     "S3 Object Lock en modo de cumplimiento"
    ]
   },
   "AWS-D-009": {
-   "stem": "Un administrador debe dar doce desarrolladores permisos idénticos y ser capaz de cambiarlos todos a la vez más tarde. ¿Cuál es el enfoque más eficiente?",
-   "explanation": "Adjuntar una política a un grupo IAM le otorga a cada miembro, y un cambio actualiza todos. Las políticas de inline separadas deben ser editadas usuario por el usuario, y las credenciales compartidas rompen la rendición de cuentas.",
+   "stem": "Un administrador debe otorgar permisos idénticos a doce desarrolladores y poder cambiarlos todos a la vez más adelante. ¿Cuál es el enfoque más eficiente?",
+   "explanation": "Adjuntar una política a un grupo de IAM la concede a cada miembro, y un solo cambio actualiza los permisos de todos. Las políticas en línea independientes deben editarse usuario por usuario, y las credenciales compartidas impiden atribuir acciones a individuos.",
    "options": [
-    "Adjuntar la misma política de línea a cada usuario",
-    "Comparte una credenciales de usuario de IAM entre ellos",
-    "Añadir a los usuarios a un grupo IAM con una política",
-    "Dar a cada desarrollador la contraseña de usuario raíz"
+    "Adjuntar la misma política en línea a cada usuario",
+    "Compartir las credenciales de un usuario de IAM entre todos",
+    "Agregar los usuarios a un grupo de IAM con una política",
+    "Dar a cada desarrollador la contraseña del usuario raíz"
    ]
   },
   "AWS-D-010": {
-   "stem": "Una base de datos autogestionada en una instancia EC2 necesita almacenamiento de bloques de baja latencia que persiste cuando la instancia se detiene y puede ser respaldada con instantáneas puntuales. ¿Qué opción encaja?",
-   "explanation": "EBS proporciona almacenamiento de bloques persistentes conectado a una instancia EC2, y las instantáneas EBS proporcionan copias de seguridad incrementales de punto en tiempo almacenadas en S3. La tienda de instalación también es almacenamiento de bloques, pero sus datos se pierden cuando la instancia se detiene o termina.",
+   "stem": "Una base de datos autoadministrada en una instancia EC2 necesita almacenamiento en bloques de baja latencia que persista al detener la instancia y permita crear copias de seguridad mediante instantáneas de un momento dado. ¿Qué opción encaja?",
+   "explanation": "EBS ofrece almacenamiento en bloques persistente conectado a una instancia EC2, y las instantáneas de EBS proporcionan copias de seguridad incrementales de un momento dado almacenadas en S3. El almacén de instancias también es almacenamiento en bloques, pero sus datos se pierden si se detiene o termina la instancia.",
    "options": [
-    "EC2 instance store",
+    "Almacén de instancias de EC2",
     "Amazon S3 Standard",
     "Volumen de Amazon EBS",
-    "Amazon FSx for Lustre"
+    "Amazon FSx para Lustre"
    ]
   },
   "AWS-D-011": {
-   "stem": "Una empresa quiere levantar y cambiar servidores físicos y virtuales a AWS con réplica continua de nivel de bloques y tiempo mínimo de reducción de tiempo. ¿Qué servicio debe utilizar?",
-   "explanation": "AWS Application Migration Service (MGN) replica continuamente servidores fuente a AWS y los lanza con ventanas cortas, lo que lo convierte en la herramienta recomendada para rehost. Application Discovery Service sólo recopila datos de planificación y no mueve servidores.",
+   "stem": "Una empresa quiere trasladar tal como están sus servidores físicos y virtuales a AWS, con replicación continua a nivel de bloques y un tiempo de inactividad mínimo durante la transición. ¿Qué servicio debe usar?",
+   "explanation": "AWS Application Migration Service (MGN) replica continuamente los servidores de origen en AWS y los inicia con ventanas de transición breves, por lo que es la herramienta recomendada para el realojamiento. Application Discovery Service solo recopila datos de planificación y no traslada servidores.",
    "options": [
     "AWS Application Discovery Service",
     "AWS DataSync",
@@ -1434,43 +1434,43 @@
    ]
   },
   "AWS-D-012": {
-   "stem": "Una aplicación que se ejecuta en Amazon EC2 necesita leer objetos de un bucket S3. ¿Cuál es la forma más segura de otorgar este acceso?",
-   "explanation": "Un papel de IAM que se adjunta a través de un perfil de instancia proporciona credenciales temporales, rotadas automáticamente a la aplicación. Guardar teclas de acceso a largo plazo en la instancia riesgos que las filtran.",
+   "stem": "Una aplicación que se ejecuta en Amazon EC2 necesita leer objetos de un bucket de S3. ¿Cuál es la forma más segura de conceder acceso?",
+   "explanation": "Un rol de IAM asociado mediante un perfil de instancia proporciona credenciales temporales con rotación automática a la aplicación. Almacenar claves de acceso de larga duración en la instancia introduce el riesgo de que se filtren.",
    "options": [
-    "Almacene las teclas de acceso de un usuario de IAM en el caso",
-    "Insertar las teclas de acceso del usuario raíz en el código",
-    "Hacer que el bucket sea de lectura pública",
-    "Adjuntar un papel de IAM a la instancia EC2"
+    "Almacenar claves de acceso de un usuario de IAM en la instancia",
+    "Incorporar claves de acceso del usuario raíz al código",
+    "Hacer que el bucket sea legible públicamente",
+    "Asociar un rol de IAM a la instancia EC2"
    ]
   },
   "AWS-D-013": {
-   "stem": "Cientos de instancias de Linux EC2 en varias Zonas de Disponibilidad deben leer y escribir los mismos archivos de una vez a través de NFS, y la capacidad debe crecer automáticamente. ¿Qué servicio debe ser utilizado?",
-   "explanation": "Amazon EFS es un sistema de archivos NFS gestionado y elástico que muchas instancias de Linux en múltiples Zonas de Disponibilidad pueden montar al mismo tiempo. Un volumen EBS es almacenamiento de bloques normalmente conectado a una sola instancia en una Zona de Disponibilidad, y FSx para Windows File Server sirve acciones SMB a clientes de Windows.",
+   "stem": "Cientos de instancias EC2 de Linux de varias zonas de disponibilidad deben leer y escribir simultáneamente los mismos archivos mediante NFS, y la capacidad debe crecer automáticamente. ¿Qué servicio deben utilizar?",
+   "explanation": "Amazon EFS es un sistema de archivos NFS elástico y administrado que muchas instancias Linux de varias zonas de disponibilidad pueden montar al mismo tiempo. Un volumen EBS es almacenamiento en bloques que normalmente se conecta a una sola instancia en una zona de disponibilidad; FSx para Windows File Server ofrece recursos compartidos SMB a clientes Windows.",
    "options": [
     "Amazon EBS",
     "Amazon EFS",
-    "Amazon FSx for Windows File Server",
+    "Amazon FSx para Windows File Server",
     "AWS Storage Gateway Volume Gateway"
    ]
   },
   "AWS-D-014": {
-   "stem": "Una empresa quiere ser notificada automáticamente cuando su patrón de gasto de repente se desvía de lo normal, utilizando el aprendizaje automático para detectar el cambio. ¿Qué servicio debe utilizar?",
-   "explanation": "AWS Cost Anomaly Detection utiliza el aprendizaje automático para detectar gastos inusuales y envía alertas con detalles de la causa raíz. Una alarma de facturación CloudWatch dispara sólo cuando los cargos cruzan un umbral fijo, y Compute Optimizer da consejos de tamaño adecuado.",
+   "stem": "Una empresa quiere recibir una notificación automática cuando sus patrones de gasto se aparten repentinamente de lo normal, utilizando aprendizaje automático para detectar el cambio. ¿Qué servicio debe usar?",
+   "explanation": "AWS Cost Anomaly Detection utiliza aprendizaje automático para detectar gastos inusuales y envía alertas con detalles de la causa fundamental. Una alarma de facturación de CloudWatch solo se activa cuando los cargos superan un umbral fijo, y Compute Optimizer recomienda ajustes de tamaño.",
    "options": [
-    "alarma de facturación Amazon CloudWatch",
+    "Alarma de facturación de Amazon CloudWatch",
     "AWS Compute Optimizer",
     "AWS Trusted Advisor",
     "AWS Cost Anomaly Detection"
    ]
   },
   "AWS-D-015": {
-   "stem": "¿Qué declaración describe el principio del mínimo privilegio?",
-   "explanation": "El privilegio mínimo significa conceder sólo los permisos necesarios para realizar una tarea, y nada más. Comenzar amplio y recortar más adelante deja el exceso de acceso en su lugar mientras tanto.",
+   "stem": "¿Qué afirmación describe el principio de privilegios mínimos?",
+   "explanation": "Los privilegios mínimos consisten en conceder únicamente los permisos necesarios para realizar una tarea, nada más. Empezar con acceso amplio y reducirlo más tarde deja permisos excesivos durante el período intermedio.",
    "options": [
-    "Acceso del administrador de Grant, luego recortarlo durante las auditorías",
-    "Dar a cada usuario acceso solo lectura a todos los servicios",
-    "Conceder sólo los permisos necesarios para una tarea",
-    "Autorizaciones de subvención basadas en la antigüedad de cada usuario"
+    "Conceder acceso de administrador y luego reducirlo durante auditorías",
+    "Dar a cada usuario acceso de solo lectura a todos los servicios",
+    "Conceder únicamente los permisos necesarios para una tarea",
+    "Conceder permisos según la antigüedad de cada usuario"
    ]
   },
   "AWS-D-016": {

@@ -1264,212 +1264,212 @@
    "explanation": "Para eliminaciones, lo explícito prevalece sobre lo implícito: la acción de eliminación de una etiqueta de retención del elemento tiene prioridad sobre la directiva de retención de todo el sitio."
   },
   "SC900-D-021": {
-   "stem": "Dos organizaciones quieren que los usuarios trabajen juntos en los canales compartidos de Equipos sin crear cuentas de invitados en los inquilinos de los demás. ¿Qué capacidad cabe?",
+   "stem": "Dos organizaciones quieren que sus usuarios colaboren en canales compartidos de Teams sin crear cuentas de invitado en los inquilinos respectivos. ¿Qué capacidad encaja?",
    "options": [
-    "Autenticación paso a paso",
+    "Autenticación de paso a través",
     "Colaboración B2B",
     "Microsoft Entra Domain Services",
-    "B2B conexión directa"
+    "Conexión directa B2B"
    ],
-   "explanation": "La conexión directa B2B crea una relación de confianza entre dos organizaciones de Microsoft Entra para participar en canales compartidos de Teams sin agregar invitados. La colaboración B2B sí crea usuarios invitados."
+   "explanation": "La conexión directa B2B establece confianza mutua entre dos organizaciones de Microsoft Entra para que sus usuarios puedan participar en canales compartidos de Teams sin agregarse como invitados. La colaboración B2B crea usuarios invitados."
   },
   "SC900-D-022": {
-   "stem": "Para cada declaración sobre las opiniones de acceso, seleccione Sí si es verdad o No si es falso.",
+   "stem": "Por cada afirmación sobre revisiones de acceso, selecciona Sí si es verdadera o No si es falsa.",
    "rows": [
-    "Las opiniones de acceso están incluidas en Microsoft Entra ID Free.",
-    "Las reseñas de acceso pueden cubrir las asignaciones de funciones de Microsoft Entra.",
-    "Los examinadores deben ser administradores mundiales.",
-    "El acceso denegado se puede eliminar automáticamente."
+    "Las revisiones de acceso se incluyen en Microsoft Entra ID Free.",
+    "Las revisiones de acceso pueden abarcar asignaciones de roles de Microsoft Entra.",
+    "Los revisores deben ser Global Administrator.",
+    "El acceso denegado puede retirarse automáticamente."
    ],
    "columns": [
     "Sí",
     "No"
    ],
-   "explanation": "Las reseñas de acceso necesitan licencias de Microsoft Entra ID P2 o ID Governance. Las reseñas pueden cubrir grupos, aplicaciones y roles privilegiados, y los revisores pueden ser administradores, propietarios, usuarios elegidos o los propios usuarios. Los resultados se pueden aplicar automáticamente cuando la revisión termina."
+   "explanation": "Las revisiones de acceso necesitan licencias de Microsoft Entra ID P2 o ID Governance. Pueden abarcar grupos, aplicaciones y roles con privilegios, y los revisores pueden ser gerentes, propietarios, usuarios seleccionados o los propios usuarios. Los resultados pueden aplicarse automáticamente cuando finaliza la revisión."
   },
   "SC900-D-023": {
-   "stem": "Defender for Cloud Apps se conecta a una API de aplicación de nube sancionada para ver sus actividades y archivos. ¿Qué utiliza?",
+   "stem": "Defender for Cloud Apps se conecta a la API de una aplicación de nube autorizada para ver sus actividades y archivos. ¿Qué utiliza?",
    "options": [
     "Un libro de trabajo de Sentinel",
-    "Sensor Defender for Identity",
-    "Un coleccionista de registros",
-    "Un conector de aplicación"
+    "Un sensor de Defender for Identity",
+    "Un recopilador de registros",
+    "Un conector de aplicaciones"
    ],
-   "explanation": "Los conectores de aplicaciones utilizan APIs del proveedor de aplicaciones para dar visibilidad y control dentro de aplicaciones autorizadas. Los coleccionistas de registros suben firewall y registros proxy para Cloud Discovery."
+   "explanation": "Los conectores de aplicaciones utilizan las API del proveedor de la aplicación para ofrecer visibilidad y control dentro de aplicaciones autorizadas. Los recopiladores de registros cargan los registros de firewalls y proxies para Cloud Discovery."
   },
   "SC900-D-024": {
-   "stem": "La puntuación de cumplimiento de una empresa en Compliance Manager alcanza el 90%. ¿Qué muestra esa puntuación?",
+   "stem": "La puntuación de cumplimiento de una empresa en Compliance Manager alcanza el 90 %. ¿Qué muestra esa puntuación?",
    "options": [
-    "Cumplimiento certificado del RGPD (GDPR)",
-    "Una auditoría externa pasada de sus controles",
+    "Cumplimiento certificado del RGPD",
+    "Una auditoría externa de sus controles aprobada",
     "La propia verificación de Microsoft de sus controles",
-    "Puntos ganados para las medidas de mejora terminadas"
+    "Puntos obtenidos por acciones de mejora completadas"
    ],
-   "explanation": "La puntuación de cumplimiento agrega puntos para acciones de mejora que se completan y prueban. Microsoft afirma que el Administrador de Cumplimiento no es una garantía de cumplimiento: no prueba ningún resultado de certificación o auditoría, y cada organización debe evaluar sus propios controles."
+   "explanation": "La puntuación de cumplimiento suma puntos de acciones de mejora completadas y probadas. Microsoft afirma que Compliance Manager no garantiza el cumplimiento: no demuestra ninguna certificación ni resultado de auditoría, y cada organización debe evaluar sus propios controles."
   },
   "SC900-D-025": {
-   "stem": "Los administradores obtienen acceso justo a tiempo, justo a través de un acceso que expira después de una tarea. ¿Qué principio de Zero Trust aplica esto?",
+   "stem": "Los administradores obtienen acceso justo a tiempo y con solo los privilegios necesarios, que caduca después de una tarea. ¿Qué principio de Confianza cero aplica esto?",
    "options": [
     "Defensa en profundidad",
-    "Violación del consumo",
-    "Uso de accesos menos privilegiados",
+    "Asumir una vulneración",
+    "Usar acceso con privilegios mínimos",
     "Verificar explícitamente"
    ],
-   "explanation": "El acceso al acceso menos privilegiado limita a los usuarios el acceso que necesitan, sólo mientras lo necesiten, con acceso justo a tiempo y justo a lo largo. La defensa en profundidad es un modelo capado, no un principio Zero Trust."
+   "explanation": "El acceso con privilegios mínimos limita a los usuarios al acceso que necesitan, solo durante el tiempo necesario, con acceso justo a tiempo y suficiente para la tarea. La defensa en profundidad es un modelo por capas, no un principio de Confianza cero."
   },
   "SC900-D-026": {
-   "stem": "¿Qué es un beneficio de seguridad de Azure Bastion?",
+   "stem": "¿Qué ventaja de seguridad ofrece Azure Bastion?",
    "options": [
-    "Anuncios ingrese sin credenciales",
-    "El tráfico de VM se escanea para el malware",
-    "VMs son parcheados por Bastion automáticamente",
-    "VMs no necesita dirección IP pública"
+    "Los administradores inician sesión sin credenciales",
+    "El tráfico de las máquinas virtuales se analiza en busca de malware",
+    "Bastion aplica parches automáticamente a las máquinas virtuales",
+    "Las máquinas virtuales no necesitan dirección IP pública"
    ],
-   "explanation": "Debido a que Bastion se conecta a VMs sobre sus direcciones IP privadas, las VM no necesitan IPs públicas o puertos RDP y SSH abiertos, que elimina un objetivo común para el escaneo portuario. Bastion no parche VMs, escaneo de tráfico para malware o eliminar la necesidad de iniciar sesión."
+   "explanation": "Como Bastion se conecta a las máquinas virtuales mediante sus direcciones IP privadas, estas no necesitan direcciones IP públicas ni puertos RDP y SSH abiertos, lo que elimina un blanco habitual de escaneo de puertos. Bastion no aplica parches a las máquinas virtuales, no analiza tráfico en busca de malware ni elimina la necesidad de iniciar sesión."
   },
   "SC900-D-027": {
-   "stem": "¿Qué capacidad de Sentinel aprende comportamiento normal para los usuarios y los anfitriones para que pueda detectar anomalías?",
+   "stem": "¿Qué capacidad de Sentinel aprende el comportamiento normal de usuarios y hosts para poder detectar anomalías?",
    "options": [
     "Libros de trabajo",
     "Conectores de datos",
-    "Listas de vigilancia",
-    "Análisis de comportamiento de usuario y entidad"
+    "Listas de seguimiento",
+    "Análisis de comportamiento de usuarios y entidades"
    ],
-   "explanation": "La UEBA construye bases de referencia para entidades como usuarios y anfitriones y actividades de banderas que se alejan de ellos. Los listados de los relojes son listas de datos de referencia utilizados en las consultas."
+   "explanation": "UEBA crea líneas de base de comportamiento de entidades como usuarios y hosts, e identifica actividades que difieren de ellas. Las listas de seguimiento contienen datos de referencia empleados en consultas."
   },
   "SC900-D-028": {
-   "stem": "Dos políticas de retención de sólo borrar se aplican al mismo buzón de correo: uno elimina después de 2 años, el otro después 4. ¿Cuándo se elimina un correo electrónico?",
+   "stem": "Dos directivas de retención que solo eliminan se aplican al mismo buzón: una elimina después de 2 años y la otra después de 4. ¿Cuándo se elimina un correo?",
    "options": [
     "Después de 6 años",
     "Después de 3 años",
     "Después de 2 años",
     "Después de 4 años"
    ],
-   "explanation": "Cuando las eliminaciones provienen de políticas del mismo alcance, el período de eliminación más corto gana. Nada aquí retiene el correo electrónico, por lo que se elimina después de 2 años."
+   "explanation": "Cuando las eliminaciones proceden de directivas del mismo ámbito, prevalece el período de eliminación más corto. Aquí nada conserva el correo, por lo que se elimina después de 2 años."
   },
   "SC900-D-029": {
-   "stem": "En Microsoft Entra ID, ¿qué es un director de servicio?",
+   "stem": "En Microsoft Entra ID, ¿qué es una entidad de servicio?",
    "options": [
-    "Un dispositivo gestionado que ejecuta aplicaciones",
-    "Una persona que administra las aplicaciones",
-    "Plantilla global de una aplicación para todos los inquilinos",
-    "Una instancia local de una aplicación en un inquilino"
+    "Un dispositivo administrado que ejecuta aplicaciones",
+    "Una persona que administra aplicaciones",
+    "La plantilla global de una aplicación para todos los inquilinos",
+    "La instancia local de una aplicación en un inquilino"
    ],
-   "explanation": "El objeto de aplicación es la plantilla global. La entidad de servicio representa esa aplicación localmente en un inquilino específico y define lo que puede hacer allí."
+   "explanation": "El objeto de aplicación es la plantilla global. Una entidad de servicio es la representación local de esa aplicación en un inquilino específico y define lo que puede hacer allí."
   },
   "SC900-D-030": {
-   "stem": "Un administrador quiere que los usuarios valoren el alto riesgo de usuario para cambiar su contraseña de forma segura. ¿Qué debe crear el administrador?",
+   "stem": "Un administrador quiere que los usuarios clasificados con riesgo de usuario alto cambien la contraseña de forma segura. ¿Qué debe crear?",
    "options": [
-    "Examen del acceso",
-    "Política de riesgo de usuario",
-    "Una política de riesgo de entrada en vigor",
+    "Una revisión de acceso",
+    "Una directiva de riesgo de usuario",
+    "Una directiva de riesgo de inicio de sesión",
     "Un flujo de trabajo de ciclo de vida"
    ],
-   "explanation": "El riesgo de usuario significa que la cuenta está probablemente comprometida, por ejemplo mediante credenciales filtradas, y un cambio de contraseña seguro lo remedia. Una política de riesgo de inicio de sesión reacciona a un registro sospechoso."
+   "explanation": "El riesgo de usuario significa que la cuenta probablemente está comprometida, por ejemplo debido a credenciales filtradas, y un cambio de contraseña seguro lo corrige. Una directiva de riesgo de inicio de sesión reacciona ante un inicio de sesión sospechoso concreto."
   },
   "SC900-D-031": {
-   "stem": "¿Cómo ayuda Defender for Cloud Apps a los administradores a juzgar si una aplicación de nube descubierta es segura de usar?",
+   "stem": "¿Cómo ayuda Defender for Cloud Apps a los administradores a evaluar si una aplicación de nube descubierta es segura?",
    "options": [
-    "Lista de usuarios autorizados de la aplicación",
+    "Enumera los usuarios con licencia de la aplicación",
     "Bloquea cada aplicación que descubre",
-    "Prueba el código de la aplicación para fallas",
-    "Le da a cada aplicación una puntuación de riesgo"
+    "Prueba el código de la aplicación en busca de defectos",
+    "Asigna una puntuación de riesgo a cada aplicación"
    ],
-   "explanation": "El catálogo de aplicaciones en la nube evalúa miles de aplicaciones según criterios de seguridad, cumplimiento y requisitos legales. Asigna una puntuación de riesgo a cada aplicación para que los administradores puedan aprobarla o bloquearla."
+   "explanation": "El catálogo de aplicaciones de nube evalúa miles de aplicaciones según criterios de seguridad, cumplimiento y legales, y asigna una puntuación de riesgo a cada una, lo que ayuda a los administradores a autorizarlas o bloquearlas."
   },
   "SC900-D-032": {
-   "stem": "En el Portal de la Confianza de Servicio, ¿cómo puede un usuario obtener un correo electrónico cuando se actualiza un documento que utiliza?",
+   "stem": "En Service Trust Portal, ¿cómo puede un usuario recibir un correo electrónico cuando se actualice un documento que utiliza?",
    "options": [
-    "Guárdalo a Mi Biblioteca",
-    "Pinarlo en el portal Defensor",
-    "Crear una política de retención de auditoría",
-    "Añádalo a una evaluación del Administrador de Cumplimiento"
+    "Guardarlo en My Library",
+    "Fijarlo en el portal de Defender",
+    "Crear una directiva de retención de auditoría",
+    "Agregarlo a una evaluación de Compliance Manager"
    ],
-   "explanation": "Los documentos guardados a Mi Biblioteca pueden tener un conjunto de notificaciones, por lo que el usuario es enviado por correo electrónico cuando Microsoft los actualiza."
+   "explanation": "Los documentos guardados en My Library pueden tener notificaciones configuradas, de modo que el usuario reciba un correo cuando Microsoft los actualice."
   },
   "SC900-D-033": {
-   "stem": "El modelo Zero Trust de Microsoft denomina seis pilares fundamentales. ¿Cuál es uno de ellos?",
+   "stem": "El modelo de Confianza cero de Microsoft define seis pilares fundamentales. ¿Cuál es uno de ellos?",
    "options": [
     "Dispositivos",
-    "cortafuegos",
+    "Firewalls",
     "Centros de datos",
     "Contraseñas"
    ],
-   "explanation": "Los seis pilares son identidades, dispositivos, aplicaciones, datos, infraestructura y redes. Los cortafuegos y contraseñas son controles utilizados dentro de esos pilares, no pilares ellos mismos."
+   "explanation": "Los seis pilares son identidades, dispositivos, aplicaciones, datos, infraestructura y redes. Los firewalls y las contraseñas son controles utilizados dentro de los pilares, no pilares por sí mismos."
   },
   "SC900-D-034": {
-   "stem": "¿Qué beneficio tiene tener secretos de una organización en Azure Key Vault?",
+   "stem": "¿Cuál es una ventaja de mantener los secretos de una organización en Azure Key Vault?",
    "options": [
-    "Están encriptados sólo en tránsito",
-    "Rotulan sin ninguna configuración",
+    "Solo se cifran en tránsito",
+    "Rotan sin ninguna configuración",
     "Cualquier usuario del inquilino puede leerlos",
-    "El acceso a ellos es controlado y registrado"
+    "Su acceso se controla y registra"
    ],
-   "explanation": "Key Vault centraliza secretos, por lo que el acceso puede limitarse con permisos y monitorearse a través de registros. La rotación tiene que ser establecida, sólo las identidades otorgadas acceso pueden leerlas, y están cifradas en reposo así como en tránsito."
+   "explanation": "Key Vault centraliza los secretos, por lo que el acceso puede restringirse con permisos y supervisarse mediante registros. Es necesario configurar la rotación; solo las identidades a las que se conceda acceso pueden leerlos, y están cifrados en reposo y en tránsito."
   },
   "SC900-D-035": {
-   "stem": "¿Qué idioma usan las consultas de caza de Microsoft Sentinel?",
+   "stem": "¿Qué lenguaje utilizan las consultas de búsqueda de amenazas de Microsoft Sentinel?",
    "options": [
-    "Buste Lengua de consulta (KQL)",
-    "Lenguaje de consulta de palabras clave (KeyQL)",
+    "Kusto Query Language (KQL)",
+    "Keyword Query Language (KeyQL)",
     "Transact-SQL",
     "PowerShell"
    ],
-   "explanation": "Sentinel consultas, reglas analíticas y uso de caza Kusto Query Language. KeyQL es el idioma de búsqueda de Microsoft Purview eDiscovery."
+   "explanation": "Las consultas, reglas de análisis y búsqueda de amenazas de Sentinel utilizan Kusto Query Language. KeyQL es el lenguaje de búsqueda de eDiscovery de Microsoft Purview."
   },
   "SC900-D-036": {
-   "stem": "¿Qué clase de registro no puede ser desbloqueado o quitar su etiqueta, incluso por un administrador?",
+   "stem": "¿Qué tipo de registro no puede desbloquearse ni perder su etiqueta, ni siquiera por un administrador?",
    "options": [
-    "Un archivo de etiqueta de sensibilidad",
+    "Un archivo con etiqueta de confidencialidad",
     "Un registro estándar",
-    "Un registro reglamentario",
-    "Un archivo en eDiscovery hold"
+    "Un registro normativo",
+    "Un archivo en retención de eDiscovery"
    ],
-   "explanation": "Un registro regulatorio tiene los controles más estrictos: la etiqueta no puede ser eliminada y el registro no puede ser desbloqueado. Un registro estándar puede ser desbabilitado para la edición cuando se permite."
+   "explanation": "Un registro normativo tiene los controles más estrictos: no se puede quitar la etiqueta ni desbloquear el registro. Un registro estándar puede desbloquearse para editarlo si está permitido."
   },
   "SC900-D-037": {
-   "stem": "Con autenticación federada, ¿qué sistema revisa la contraseña del usuario?",
+   "stem": "Con la autenticación federada, ¿qué sistema comprueba la contraseña del usuario?",
    "options": [
     "El dispositivo del usuario",
-    "El proveedor de identidad en el local",
+    "El proveedor de identidad local",
     "Microsoft Entra ID",
-    "Servidores Microsoft Entra Connect Sync"
+    "Los servidores de Microsoft Entra Connect Sync"
    ],
-   "explanation": "En una configuración federada, Microsoft Entra ID da autenticación a un proveedor de identidad confiable como AD FS, que valida la contraseña. Connect Sync sólo sincroniza objetos."
+   "explanation": "En una configuración federada, Microsoft Entra ID delega la autenticación en un proveedor de identidad de confianza como AD FS, que valida la contraseña. Connect Sync únicamente sincroniza objetos."
   },
   "SC900-D-038": {
-   "stem": "¿Qué detección de Microsoft Entra ID Protection se calcula fuera de línea en lugar de durante el registro?",
+   "stem": "¿Qué detección de Microsoft Entra ID Protection se calcula sin conexión en lugar de durante el inicio de sesión?",
    "options": [
-    "Viajes atípicos",
-    "C. credenciales principales",
-    "Propiedades desconocidas del registro",
-    "Dirección IP anónima"
+    "Atypical travel",
+    "Leaked credentials",
+    "Unfamiliar sign-in properties",
+    "Anonymous IP address"
    ],
-   "explanation": "Las credenciales principales se encuentran escaneando datos de incumplimiento fuera de cualquier registro, por lo que se calcula fuera de línea. Dirección IP anónima, viajes atípicos y propiedades de registro desconocidas se calculan en tiempo real."
+   "explanation": "Leaked credentials se detecta analizando datos de filtraciones fuera de un inicio de sesión, por lo que se calcula sin conexión. Anonymous IP address, Atypical travel y Unfamiliar sign-in properties se calculan en tiempo real."
   },
   "SC900-D-039": {
-   "stem": "¿Qué función Defender for Office 365 advierte cuando un correo electrónico pretende venir del CEO de la compañía?",
+   "stem": "¿Qué función de Defender for Office 365 advierte cuando un correo electrónico aparenta proceder del director ejecutivo de una empresa?",
    "options": [
-    "Protección de la personalidad",
-    "Purga de auto de cero horas",
-    "Protección contra spam",
+    "Protección contra suplantación",
+    "Zero-hour auto purge",
+    "Protección contra correo no deseado saliente",
     "Safe Attachments"
    ],
-   "explanation": "Políticas anti-phishing en Defender for Office 365 añaden protección de impersonación de usuario y dominio, que detecta a los remitentes que se presentan como personas o dominios importantes."
+   "explanation": "Las directivas antiphishing de Defender for Office 365 agregan protección contra la suplantación de usuarios y dominios, que detecta a remitentes que se hacen pasar por personas o dominios importantes."
   },
   "SC900-D-040": {
-   "stem": "Para cada declaración sobre los compromisos de privacidad de Microsoft para su nube comercial, seleccione Sí si es verdad o No si es falso.",
+   "stem": "Por cada afirmación sobre los compromisos de privacidad de Microsoft en su nube comercial, selecciona Sí si es verdadera o No si es falsa.",
    "rows": [
-    "Los clientes pueden acceder, cambiar o eliminar sus datos en cualquier momento.",
-    "Microsoft mines datos de clientes para publicidad.",
-    "Los clientes pueden elegir dónde se almacenan sus datos para muchos servicios.",
-    "Los gobiernos tienen acceso directo a los datos de los clientes."
+    "Los clientes pueden acceder a sus datos, cambiarlos o eliminarlos en cualquier momento.",
+    "Microsoft analiza datos de clientes para publicidad.",
+    "Los clientes pueden elegir dónde se almacenan sus datos en muchos servicios.",
+    "Los gobiernos obtienen acceso directo a datos de clientes."
    ],
    "columns": [
     "Sí",
     "No"
    ],
-   "explanation": "Los compromisos de Microsoft cubren el control de sus datos, sabiendo dónde está ubicado, asegurandolo en reposo y en tránsito, y defendiéndolo. Microsoft no lo mina para publicidad o dar acceso directo a los gobiernos."
+   "explanation": "Los compromisos de Microsoft abarcan el control de tus datos, saber dónde se encuentran, protegerlos en reposo y en tránsito y defenderlos. Microsoft no los analiza para publicidad ni proporciona a los gobiernos acceso directo."
   },
   "SC900-D-041": {
    "stem": "En la gobernanza, el riesgo y el cumplimiento (GRC), ¿qué significa la gobernanza?",

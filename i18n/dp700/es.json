@@ -16,68 +16,68 @@
   "explanation": "De forma predeterminada, hasta cinco cuadernos pueden compartir una sesión de alta concurrencia. El límite de 50 solo se aplica si se aumenta el valor de spark.highConcurrency.max en el entorno."
  },
  "DP700-MGT-003": {
-  "question": "Un área de trabajo envía sus eventos diagnósticos OneLake a un lakehouse. ¿Qué debe esa cuota lakehouse con el área de trabajo?",
+  "question": "Un área de trabajo envía sus eventos de diagnóstico de OneLake a un lakehouse. ¿Qué debe compartir ese lakehouse con el área de trabajo?",
   "optionA": "El mismo dominio",
   "optionB": "El mismo espacio de trabajo",
   "optionC": "La misma capacidad",
   "optionD": "La misma rama de Git",
-  "explanation": "El destino lakehouse para el diagnóstico OneLake debe estar en la misma capacidad que el área de trabajo que recoge eventos para. No tiene que sentarse en ese área de trabajo o su dominio."
+  "explanation": "El lakehouse de destino de los diagnósticos de OneLake debe estar en la misma capacidad que el área de trabajo cuyos eventos recopila. No tiene que pertenecer a esa área de trabajo ni a su dominio."
  },
  "DP700-MGT-004": {
-  "question": "En la integración de Fabric Git, ¿cuál es el papel más bajo del espacio de trabajo que puede utilizar Branch hacia otro espacio de trabajo?",
+  "question": "En la integración de Git de Fabric, ¿cuál es el rol mínimo del área de trabajo que puede utilizar Branch out to another workspace (crear una rama en otra área de trabajo)?",
   "optionA": "Viewer",
   "optionB": "Member",
   "optionC": "Admin",
   "optionD": "Contributor",
-  "explanation": "Regresar a otro espacio de trabajo está abierto a los contribuyentes y arriba. Verificar nueva rama es la acción rama que necesita el papel de administración del espacio de trabajo."
+  "explanation": "Branch out to another workspace está disponible para Contributor y roles superiores. Checkout new branch es la acción de rama que requiere el rol Admin del área de trabajo."
  },
  "DP700-MGT-005": {
   "question": "La etapa de destino contiene un elemento con el mismo nombre, tipo y carpeta que uno está desplegando, pero los dos no están emparejados. ¿Qué hace el despliegue?",
   "optionA": "Crea una copia duplicada",
-  "optionB": "Sobreescribir el objeto objetivo",
+  "optionB": "Sobrescribe el elemento de destino",
   "optionC": "Para con un error de emparejamiento",
-  "optionD": "Saltea ese tema",
-  "explanation": "Los elementos no pagados no se sobrescriben incluso cuando el nombre, el tipo y la carpeta coinciden. El despliegue crea una copia duplicada en la etapa de destino en su lugar."
+  "optionD": "Omite ese elemento",
+  "explanation": "Los elementos no emparejados no se sobrescriben aunque coincidan el nombre, tipo y carpeta. La implementación crea en su lugar una copia duplicada en la etapa de destino."
  },
  "DP700-MGT-006": {
-  "question": "Se añade una regel lakehouse predeterminada para un cuaderno ya desplegado en la etapa de prueba. ¿Qué lakehouse utiliza ese cuaderno una vez que se guarda la regla?",
-  "optionA": "Su actual, hasta que el cuaderno se vaya",
-  "optionB": "Su actual, hasta el próximo despliegue para probar",
-  "optionC": "La regla es lakehouse, de inmediato",
-  "optionD": "La regla es lakehouse, una vez que el propietario aprueba",
-  "explanation": "Una regla de despliegue no cambia nada por sí misma cuando se guarda. Se aplica el contenido de la próxima vez que se despliega en la etapa a la que pertenece la regla."
+  "question": "Se añade una regla de lakehouse predeterminado para un cuaderno ya implementado en la etapa de prueba. ¿Qué lakehouse usa el cuaderno cuando se guarda la regla?",
+  "optionA": "El actual, hasta la siguiente ejecución del cuaderno",
+  "optionB": "El actual, hasta la siguiente implementación en prueba",
+  "optionC": "El de la regla, inmediatamente",
+  "optionD": "El de la regla, cuando lo apruebe el propietario",
+  "explanation": "Una regla de implementación no cambia nada por sí misma al guardarse. Se aplica en la siguiente implementación de contenido en la etapa a la que pertenece."
  },
  "DP700-MGT-007": {
-  "question": "¿Con ajustes predeterminados, después de cuánto tiempo expira una sesión interactiva Spark cuaderno en un Fabric área de trabajo?",
+  "question": "Con la configuración predeterminada, ¿después de cuánto tiempo caduca una sesión interactiva de cuaderno de Spark en un área de trabajo de Fabric?",
   "optionA": "2 minutos",
   "optionB": "10 minutos",
   "optionC": "20 minutos",
   "optionD": "60 minutos",
-  "explanation": "La sesión predeterminada expira para las sesiones interactivas de Spark es de 20 minutos. La figura de 2 minutos es la autopausa predeterminada de un grupo personalizada."
+  "explanation": "El tiempo de expiración predeterminado de las sesiones interactivas de Spark es de 20 minutos. La cifra de 2 minutos es la pausa automática predeterminada de un grupo personalizado."
  },
  "DP700-MGT-008": {
-  "question": "Un administrador área de trabajo no puede crear un grupo Spark personalizada. ¿Quién debe cambiar cuál es el primer ajuste?",
-  "optionA": "El administrador Fabric permite grupos área de trabajo personalizadas",
-  "optionB": "Administración de capacidad apaga el grupo de inicio",
-  "optionC": "Fabric admin apaga el grupo de arranque",
-  "optionD": "Capacidad admin permite grupos área de trabajo personalizadas",
-  "explanation": "Un administrador de capacidad tiene que permitir a los grupos área de trabajo personalizadas en la configuración de Compute Spark de la capacidad antes de que un administrador área de trabajo pueda crear un grupo personalizada."
+  "question": "Un administrador del área de trabajo no puede crear un grupo personalizado de Spark. ¿Quién debe cambiar qué parámetro primero?",
+  "optionA": "El administrador de Fabric habilita Customized workspace pools",
+  "optionB": "El administrador de capacidad desactiva el grupo de inicio",
+  "optionC": "El administrador de Fabric desactiva el grupo de inicio",
+  "optionD": "El administrador de capacidad habilita Customized workspace pools",
+  "explanation": "Un administrador de capacidad debe habilitar Customized workspace pools en la configuración Spark Compute de la capacidad antes de que un administrador de área de trabajo pueda crear un grupo personalizado."
  },
  "DP700-MGT-009": {
-  "question": "Con ajustes predeterminados, después de la inactividad ¿cuánto hace un grupo Spark personalizada autopausa?",
+  "question": "Con la configuración predeterminada, ¿después de cuánto tiempo de inactividad se pausa automáticamente un grupo personalizado de Spark?",
   "optionA": "2 minutos",
   "optionB": "1 minuto",
   "optionC": "5 minutos",
   "optionD": "20 minutos",
-  "explanation": "Una grupo Spark personalizada autopausas después de 2 minutos de inactividad por defecto. La figura de 20 minutos es la expiración predeterminada de una sesión interactiva."
+  "explanation": "Un grupo personalizado de Spark se pausa automáticamente después de 2 minutos de inactividad de forma predeterminada. La cifra de 20 minutos corresponde a la expiración predeterminada de una sesión interactiva."
  },
  "DP700-MGT-010": {
-  "question": "Un equipo tamaño un grupo de Spark personalizada en Fabric. ¿Cuál es la mayoría de los nodos que el grupo puede tener?",
+  "question": "Un equipo dimensiona un grupo personalizado de Spark en Fabric. ¿Cuál es el número máximo de nodos que puede tener?",
   "optionA": "50 nodos",
   "optionB": "200 nodos",
   "optionC": "100 nodos",
   "optionD": "500 nodos",
-  "explanation": "Una grupo Spark personalizada puede ser de hasta 200 nodos."
+  "explanation": "Un grupo personalizado de Spark puede tener hasta 200 nodos."
  },
  "DP700-MGT-011": {
   "question": "¿Qué tamaño de nodo utiliza los grupos de arranque de Fabric Spark?",
@@ -85,35 +85,35 @@
   "optionB": "Large",
   "optionC": "Medium",
   "optionD": "X-Large",
-  "explanation": "Las grupos de arranque de Spark usan los nodos medianos. Un equipo que quiere otro tamaño de nodo crea un grupo de Spark personalizada."
+  "explanation": "Los grupos de inicio de Spark usan nodos Medium. Un equipo que quiera otro tamaño de nodo puede crear un grupo personalizado de Spark."
  },
  "DP700-MGT-012": {
   "question": "Dos cuadernos comparten un usuario y la configuración de computación Spark. ¿Qué más debe coincidir para una sesión de alta concurrencia?",
-  "optionA": "Idioma de la libreta",
+  "optionA": "Lenguaje del cuaderno",
   "optionB": "Carpeta de espacio de trabajo",
   "optionC": "Etiquetas de sensibilidad",
   "optionD": "Lakehouse predeterminado",
   "explanation": "Los cuadernos comparten una sesión de alta concurrencia cuando se ejecutan como el mismo usuario, usan el mismo lakehouse predeterminado y usan los mismos ajustes de computación Spark."
  },
  "DP700-MGT-013": {
-  "question": "¿Después de cuánto inactividad cierra un grupo de arranque Apache Airflow trabajo?",
+  "question": "¿Después de cuánto tiempo de inactividad se apaga un grupo de inicio de trabajos de Apache Airflow?",
   "optionA": "20 minutos",
   "optionB": "5 minutos",
   "optionC": "30 minutos",
   "optionD": "120 minutos",
-  "explanation": "Una grupo de arranque Apache Airflow trabajo se cierra después de 20 minutos de inactividad. Una grupo personalizada se mantiene en hasta que se detiene a mano."
+  "explanation": "Un grupo de inicio de trabajos de Apache Airflow se apaga después de 20 minutos de inactividad. Un grupo personalizado permanece activo hasta que se pausa manualmente."
  },
  "DP700-MGT-014": {
-  "question": "Un nodo extra se añade a un grupo Apache Airflow personalizada. ¿Cuántos más trabajadores pueden ejecutar el grupo?",
+  "question": "Se añade un nodo a un grupo personalizado de Apache Airflow. ¿Cuántos trabajadores adicionales puede ejecutar?",
   "optionA": "Uno",
   "optionB": "Tres",
   "optionC": "Dos",
   "optionD": "Cinco",
-  "explanation": "Cada nodo adicional añadido a un grupo de Apache Airflow personalizada ofrece capacidad para tres trabajadores más."
+  "explanation": "Cada nodo adicional de un grupo personalizado de Apache Airflow ofrece capacidad para tres trabajadores más."
  },
  "DP700-MGT-015": {
   "question": "¿Quién puede cambiar el nombre de un dominio Fabric o añadir otro administrador de dominio a él?",
-  "optionA": "Administración de dominio",
+  "optionA": "Administrador de dominio",
   "optionB": "Contribuyente de dominio",
   "optionC": "Administrador de Fabric",
   "optionD": "Administrador de la capacidad",
@@ -136,39 +136,39 @@
   "explanation": "Un subdominio no tiene administradores de dominio propios. Los administradores de su dominio padre lo administran."
  },
  "DP700-MGT-018": {
-  "question": "¿Quién puede conectar un Fabric área de trabajo a un repo Git?",
+  "question": "¿Quién puede conectar un área de trabajo de Fabric a un repositorio de Git?",
   "optionA": "Un miembro del espacio de trabajo o un administrador",
-  "optionB": "Un espacio de trabajo Admin sólo",
-  "optionC": "Un distribuidor de espacio de trabajo o superior",
+  "optionB": "Solo un Admin del área de trabajo",
+  "optionC": "Contributor del área de trabajo o superior",
   "optionD": "Cualquier usuario que pueda escribir al repo",
   "explanation": "Conectar un espacio de trabajo a un repo Git, o desconectarlo, está reservado para un administrador del espacio de trabajo."
  },
  "DP700-MGT-019": {
   "question": "En la integración Fabric Git, ¿qué trae Update al área de trabajo?",
-  "optionA": "Una rama entera, un compromiso elegido",
-  "optionB": "Artículos seleccionados, más reciente commit",
-  "optionC": "Sucursal entera, última confirmación",
-  "optionD": "Artículos seleccionados, un commit elegido",
-  "explanation": "Actualizar sincroniza toda la rama a su más reciente compromiso. A diferencia de comprometerse y deshacer, no le permite elegir elementos."
+  "optionA": "Toda la rama, un commit elegido",
+  "optionB": "Elementos seleccionados, el commit más reciente",
+  "optionC": "Toda la rama, el commit más reciente",
+  "optionD": "Elementos seleccionados, un commit elegido",
+  "explanation": "Update sincroniza toda la rama con su commit más reciente. A diferencia de commit y undo, no permite seleccionar elementos."
  },
  "DP700-MGT-020": {
   "question": "Un usuario cambia un Fabric área de trabajo conectado a Git a otra rama. ¿Qué sucede con los elementos área de trabajo?",
   "optionA": "Están fusionados con esa rama",
   "optionB": "Están guardados junto a los nuevos",
   "optionC": "Se mueven a un nuevo espacio de trabajo",
-  "optionD": "Están sobresididas por esa rama",
-  "explanation": "La rama de conmutación anula cada elemento en el espacio de trabajo con el contenido de la rama seleccionada."
+  "optionD": "Se sobrescriben con el contenido de esa rama",
+  "explanation": "Switch branch sobrescribe todos los elementos del área de trabajo con el contenido de la rama seleccionada."
  },
  "DP700-MGT-021": {
-  "question": "Un equipo intenta conectar varios Fabric áreas de trabajo a Git. ¿Cuál es rechazado?",
+  "question": "Un equipo intenta conectar varias áreas de trabajo de Fabric a Git. ¿Cuál se rechaza?",
   "optionA": "Una con una aplicación de plantilla instalada",
   "optionB": "Una asignada a un dominio",
-  "optionC": "Uno con un grupo Spark personalizada",
+  "optionC": "Una con un grupo personalizado de Spark",
   "optionD": "Uno utilizado como etapa de canalización",
   "explanation": "Un espacio de trabajo con una aplicación de plantilla instalada no puede conectarse a Git. Lo mismo sostiene para Mi espacio de trabajo."
  },
  "DP700-MGT-022": {
-  "question": "¿Cuántas etapas puede tener un Fabric canalización de implementación?",
+  "question": "¿Cuántas etapas puede tener una canalización de implementación de Fabric?",
   "optionA": "2 a 20",
   "optionB": "2 a 10",
   "optionC": "3 a 10",
@@ -184,11 +184,11 @@
   "explanation": "La cantidad de etapas y sus nombres son permanentes. No se pueden cambiar una vez creada la canalización."
  },
  "DP700-MGT-024": {
-  "question": "Un proceso de despliegue implementa un modelo semántico de desarrollo a prueba. ¿Qué se copia en la etapa de prueba?",
-  "optionA": "La definición modelo y sus datos",
-  "optionB": "Los datos modelo, no su definición",
+  "question": "Una canalización de implementación despliega un modelo semántico de desarrollo a prueba. ¿Qué se copia en la etapa de prueba?",
+  "optionA": "La definición del modelo y sus datos",
+  "optionB": "Los datos del modelo, no su definición",
   "optionC": "Un vínculo con el modelo de desarrollo",
-  "optionD": "La definición modelo, no sus datos",
+  "optionD": "La definición del modelo, no sus datos",
   "explanation": "Un despliegue copia las definiciones de elementos, no los datos. Por eso el modelo semántico en la etapa de destino se actualiza después del despliegue."
  },
  "DP700-MGT-025": {
@@ -213,31 +213,31 @@
   "optionB": "Su tamaño de el grupo Spark",
   "optionC": "Su lakehouse predeterminado",
   "optionD": "Su horario de ejecución",
-  "explanation": "El tipo de regla disponible para un cuaderno es la regel lakehouse predeterminada, que establece el lakehouse predeterminado del cuaderno en la etapa de destino."
+  "explanation": "El tipo de regla disponible para un cuaderno es la regla de lakehouse predeterminado, que establece el lakehouse predeterminado del cuaderno en la etapa de destino."
  },
  "DP700-MGT-028": {
-  "question": "Un espacio de trabajo no se asigna desde una etapa de implementación del proceso. ¿Qué pierde esa etapa?",
-  "optionA": "Temas en el espacio de trabajo",
+  "question": "Se quita la asignación de un área de trabajo a una etapa de una canalización de implementación. ¿Qué pierde esa etapa?",
+  "optionA": "Elementos del área de trabajo",
   "optionB": "Conexión de Git y rama",
   "optionC": "Funciones del espacio de trabajo",
   "optionD": "Historia y normas del despliegue",
-  "explanation": "Unaseñando un espacio de trabajo pierde el historial de despliegue del escenario y sus reglas configuradas."
+  "explanation": "Quitar la asignación de un área de trabajo elimina el historial de implementación de la etapa y sus reglas configuradas."
  },
  "DP700-SEC-001": {
-  "question": "Un usuario tiene sólo el papel área de trabajo Viewer y ningún permiso de artículo. ¿Cómo puede ese usuario leer datos lakehouse?",
-  "optionA": "T-SQL en el extremo SQL",
+  "question": "Un usuario solo tiene el rol Viewer del área de trabajo y ningún permiso de elemento. ¿Cómo puede leer datos del lakehouse?",
+  "optionA": "T-SQL mediante el punto de conexión SQL",
   "optionB": "Spark en un cuaderno",
   "optionC": "Las API de OneLake",
   "optionD": "Una definición de trabajo de Spark",
   "explanation": "Un usuario con el rol Viewer puede leer datos de un lakehouse y de un almacén mediante T-SQL a través del punto de conexión SQL. Para usar las API de OneLake y Spark se necesita el rol Contributor o uno superior."
  },
  "DP700-SEC-002": {
-  "question": "El propietario de un Fabric almacén de datos tabla consultas está habilitado mientras que una política de filtro seguridad de nivel de fila está habilitada. ¿Qué es devuelto?",
+  "question": "El propietario de una tabla de un almacén de Fabric la consulta mientras está habilitada una directiva de filtro de seguridad de nivel de fila. ¿Qué se devuelve?",
   "optionA": "Cada fila en la tabla",
   "optionB": "Las filas que el predicado permite",
   "optionC": "No hay filas en absoluto",
   "optionD": "Cada fila, con columnas enmascaradas",
-  "explanation": "Una política almacén de datos seguridad de nivel de fila también filtra filas para usuarios dbo, miembros de db_owner y el propietario de tabla. La propiedad no pasa por el predicado."
+  "explanation": "Una directiva de seguridad de nivel de fila del almacén también filtra filas para usuarios dbo, miembros de db_owner y el propietario de la tabla. La propiedad no permite omitir el predicado."
  },
  "DP700-SEC-003": {
   "question": "¿Qué muestra la máscara partial(1,\"XXXXXXX\",0) para el número de teléfono 555.123.1234?",
@@ -245,23 +245,23 @@
   "optionB": "5XXXXXXX4",
   "optionC": "5XXXXXXX",
   "optionD": "555XXXXXXX",
-  "explanation": "El primer argumento mantiene un personaje líder, la cadena de relleno sigue, y el último argumento mantiene cero caracteres que siguen. El resultado es 5XXXXXXX."
+  "explanation": "El primer argumento conserva un carácter inicial, seguido de la cadena de relleno, y el último argumento conserva cero caracteres finales. El resultado es 5XXXXXXX."
  },
  "DP700-SEC-004": {
   "question": "Un usuario pertenece a dos roles de seguridad OneLake en un lakehouse. ¿Cómo se combina el acceso desde los dos roles?",
-  "optionA": "Como intersección de las funciones",
+  "optionA": "Como intersección de los roles",
   "optionB": "El papel creado primero aplica",
   "optionC": "El papel creado último aplica",
   "optionD": "Como unión de los roles",
-  "explanation": "Dentro de un papel el objeto, la fila y las reglas de columna se intersecten. A través de roles OneLake combina los resultados como un sindicato, el modelo menos restrictivo."
+  "explanation": "Dentro de un rol, las reglas de objetos, filas y columnas se intersectan. Entre roles, OneLake combina los resultados mediante una unión, el modelo menos restrictivo."
  },
  "DP700-SEC-005": {
-  "question": "¿Cuánto tiempo se necesita para aplicar un cambio a una definición de función de seguridad OneLake?",
+  "question": "¿Aproximadamente cuánto tarda en aplicarse un cambio en la definición de un rol de seguridad de OneLake?",
   "optionA": "5 minutos",
   "optionB": "30 segundos",
   "optionC": "2 horas",
   "optionD": "24 horas",
-  "explanation": "Microsoft da unos 5 minutos para que se aplique un cambio de definición de papel. Dos horas es la figura para un permiso de artículo revocado que llega a un usuario registrado."
+  "explanation": "Microsoft indica unos 5 minutos para que se aplique un cambio en la definición de un rol. Dos horas es el tiempo máximo para que la revocación de un permiso de elemento surta efecto en un usuario que inició sesión."
  },
  "DP700-SEC-006": {
   "question": "Bajo el respaldo Fabric, ¿quién puede certificar un artículo?",
@@ -277,7 +277,7 @@
   "optionB": "Administrador, miembro y colaborador",
   "optionC": "Admin y Member",
   "optionD": "Los cuatro roles del espacio de trabajo",
-  "explanation": "Un Miembro puede agregar miembros y usuarios con funciones más bajas, y así puede un Administrador. Un Distribuidor no puede. Agregar otro administrador necesita el papel de Administrador."
+  "explanation": "Member puede añadir miembros y usuarios con roles inferiores, al igual que Admin. Contributor no puede hacerlo. Añadir otro administrador requiere el rol Admin."
  },
  "DP700-SEC-008": {
   "question": "Un usuario está en varios grupos que tienen diferentes roles en un espacio de trabajo. ¿Qué nivel de permiso se aplica?",
@@ -293,15 +293,15 @@
   "optionB": "SQL sólo",
   "optionC": "OneLake sólo",
   "optionD": "SQL y OneLake",
-  "explanation": "Compartir becas Lea sobre el artículo por defecto. Lea por sí solo no permite al receptor alcanzar los datos subyacentes en SQL o OneLake."
+  "explanation": "Compartir concede de forma predeterminada el permiso Read sobre el elemento. Read por sí solo no permite al destinatario acceder a los datos subyacentes mediante SQL ni OneLake."
  },
  "DP700-SEC-010": {
-  "question": "Un permiso de artículo es revocado por un usuario registrado. ¿Hasta cuánto tiempo puede el cambio tomar para aplicar?",
+  "question": "Se revoca un permiso de elemento de un usuario que ha iniciado sesión. ¿Cuánto puede tardar como máximo en aplicarse el cambio?",
   "optionA": "15 minutos",
   "optionB": "2 horas",
   "optionC": "1 hora",
   "optionD": "24 horas",
-  "explanation": "Después de revocar un permiso de artículo, puede tomar hasta dos horas para entrar en vigor para un usuario que se inscriba."
+  "explanation": "Tras revocar un permiso de elemento, el cambio puede tardar hasta dos horas en surtir efecto para un usuario que ha iniciado sesión."
  },
  "DP700-SEC-011": {
   "question": "Fabric tiene cuatro roles área de trabajo. ¿Cuántos de ellos pueden cancelar una ejecución canalización y cuántos pueden ver su salida?",
@@ -309,47 +309,47 @@
   "optionB": "3 puede cancelar, 3 puede ver",
   "optionC": "3 puede cancelar, 4 puede ver",
   "optionD": "2 puede cancelar, 3 puede ver",
-  "explanation": "Los administradores, Miembros y Contribudores pueden ejecutar o cancelar los procesos. Un Visor puede ver la salida de funcionamiento de los procesoes y cuadernos pero no puede ejecutarlos o cancelarlos."
+  "explanation": "Admin, Member y Contributor pueden ejecutar o cancelar canalizaciones. Viewer puede ver los resultados de ejecución de canalizaciones y cuadernos, pero no ejecutarlos ni cancelarlos."
  },
  "DP700-SEC-012": {
-  "question": "La seguridad de nivel de fila se define en el punto final de análisis SQL bajo un informe Direct Lake. ¿Qué hace su consultas?",
+  "question": "La seguridad de nivel de fila se define en el punto de conexión de análisis SQL que utiliza un informe Direct Lake. ¿Qué hacen sus consultas?",
   "optionA": "Mantenerse en modo Direct Lake",
   "optionB": "Cambiar al modo Importar",
-  "optionC": "Fallecimiento hasta que se desplace la política",
-  "optionD": "Regrese al modo DirectQuery",
-  "explanation": "Cuando la seguridad de nivel fila o nivel de objeto se define en el punto final de análisis SQL, Direct Lake consultas se vuelve al modo DirectQuery automáticamente."
+  "optionC": "Fallan hasta que se elimina la directiva",
+  "optionD": "Recurren al modo DirectQuery",
+  "explanation": "Cuando se define seguridad de nivel de fila o de objeto en el punto de conexión de análisis SQL, las consultas Direct Lake recurren automáticamente al modo DirectQuery."
  },
  "DP700-SEC-013": {
   "question": "Se crea una política de seguridad con SCHEMABINDING = OFF. ¿Qué permiso extra necesitan los usuarios para consultar la tabla?",
-  "optionA": "SELECT o EXECUTE en la función predicada",
+  "optionA": "SELECT o EXECUTE sobre la función de predicado",
   "optionB": "ALTER o CONTROL sobre la política de seguridad",
   "optionC": "VIEW DEFINITION en el esquema",
   "optionD": "UNMASK en las columnas filtradas",
-  "explanation": "Con SCHEMABINDING = OFF, los usuarios necesitan SELECT o EXECUTE en la función predicada. Con el predeterminado en esos cheques se pasan por alto."
+  "explanation": "Con SCHEMABINDING = OFF, los usuarios necesitan SELECT o EXECUTE sobre la función de predicado. Con el valor predeterminado ON se omiten esas comprobaciones."
  },
  "DP700-SEC-014": {
-  "question": "¿Qué declaración se rechaza en un punto final de análisis lakehouse SQL?",
+  "question": "¿Qué instrucción se rechaza en un punto de conexión de análisis SQL de lakehouse?",
   "optionA": "CREATE SCHEMA",
   "optionB": "CREATE TABLE",
   "optionC": "CREATE FUNCTION",
   "optionD": "CREATE SECURITY POLICY",
-  "explanation": "Un punto final de análisis lakehouse SQL no permite CREATE TABLE. Permite CREATE SCHEMA, CREATE FUNCTION y CREATE SECURITY POLICY."
+  "explanation": "Un punto de conexión de análisis SQL de lakehouse no admite CREATE TABLE. Sí admite CREATE SCHEMA, CREATE FUNCTION y CREATE SECURITY POLICY."
  },
  "DP700-SEC-015": {
-  "question": "¿Qué declaración T-SQL limita un usuario Fabric almacén de datos para llamar columnas de una tabla?",
+  "question": "¿Qué instrucción T-SQL limita a un usuario de un almacén de Fabric a determinadas columnas de una tabla?",
   "optionA": "CREATE SECURITY POLICY con un filtro",
   "optionB": "ALTER COLUMN con ADD MASKED",
-  "optionC": "GRANT SELECT con una lista columna",
+  "optionC": "GRANT SELECT con una lista de columnas",
   "optionD": "CREATE ROLE con una lista de columnas",
-  "explanation": "La seguridad de nivel de columna se establece con una declaración GRANT SELECT que enumera las columnas permitidas. A SELECT * por ese usuario entonces falla en la columna izquierda."
+  "explanation": "La seguridad de nivel de columna se establece con una instrucción GRANT SELECT que enumera las columnas permitidas. SELECT * para ese usuario falla en la columna omitida."
  },
  "DP700-SEC-016": {
-  "question": "Workspace Contributors ver datos desenmascarados en un Fabric almacén de datos por defecto. ¿Qué permiso tienen en él?",
+  "question": "Los Contributors del área de trabajo ven de forma predeterminada datos sin enmascarar de un almacén de Fabric. ¿Qué permiso tienen?",
   "optionA": "ALTER ANY MASK",
   "optionB": "VIEW DEFINITION",
   "optionC": "SELECT",
   "optionD": "CONTROL",
-  "explanation": "Workspace Admins, Los Miembros y los Contribudores tienen CONTROL en el almacén de datos por diseño, por lo que ven datos desenmascarados por defecto."
+  "explanation": "Los roles Admin, Member y Contributor del área de trabajo tienen CONTROL sobre el almacén por diseño, por lo que ven datos sin enmascarar de forma predeterminada."
  },
  "DP700-SEC-017": {
   "question": "¿Qué muestra el email() máscara para la dirección anna@contoso.org?",
@@ -365,7 +365,7 @@
   "optionB": "int",
   "optionC": "date",
   "optionD": "uniqueidentifier",
-  "explanation": "La máscara random() funciona en tipos numéricos y reemplaza el valor con una máscara aleatoria dentro de un rango dado."
+  "explanation": "La máscara random() funciona con tipos numéricos y sustituye el valor por uno aleatorio dentro de un intervalo dado."
  },
  "DP700-SEC-019": {
   "question": "¿Qué muestra la máscara default() para una fecha columna?",
@@ -385,70 +385,70 @@
  },
  "DP700-SEC-021": {
   "question": "¿Qué tipos de rol se pueden crear en la seguridad OneLake?",
-  "optionA": "Funciones de subvención",
-  "optionB": "Negación de funciones",
-  "optionC": "Funciones de concesión y denegación de funciones",
-  "optionD": "Funciones de propietario y funciones de lector",
-  "explanation": "La seguridad OneLake tiene roles de Grant y no niega roles. Niega por defecto, por lo que un usuario no tiene acceso a datos hasta que un rol lo conceda."
+  "optionA": "Roles de concesión (Grant)",
+  "optionB": "Roles de denegación (Deny)",
+  "optionC": "Roles de concesión y denegación",
+  "optionD": "Roles de propietario y lector",
+  "explanation": "La seguridad de OneLake tiene roles Grant y no roles Deny. Deniega de forma predeterminada, por lo que un usuario no tiene acceso a los datos hasta que un rol lo concede."
  },
  "DP700-SEC-022": {
   "question": "¿Cuál de estos se niega en un rol de seguridad OneLake que otorga ReadWrite?",
-  "optionA": "Entrar grupos de seguridad como miembros",
+  "optionA": "Grupos de seguridad de Entra como miembros",
   "optionB": "Reglas de seguridad de nivel de fila",
   "optionC": "Carpetas bajo archivos",
   "optionD": "Más de una tabla",
   "explanation": "Un papel de seguridad OneLake que otorga ReadWrite no puede contener restricciones de seguridad de nivel de fila o de columna."
  },
  "DP700-SEC-023": {
-  "question": "¿Qué usuarios hacen el papel de seguridad DefaultReader OneLake de una nueva cubierta lakehouse?",
+  "question": "¿A qué usuarios abarca el rol de seguridad DefaultReader de OneLake de un lakehouse nuevo?",
   "optionA": "Usuarios con el permiso de lectura",
   "optionB": "Usuarios con permiso ReadData",
   "optionC": "Usuarios con permiso ReadAll",
   "optionD": "Usuarios con el permiso Reshare",
-  "explanation": "Un nuevo lakehouse obtiene un papel DefaultReader que otorga Read a cada usuario que tiene el permiso ReadAll."
+  "explanation": "Un nuevo lakehouse recibe un rol DefaultReader que concede Read a todos los usuarios con el permiso ReadAll."
  },
  "DP700-SEC-024": {
-  "question": "Con ajustes predeterminados, ¿qué identidad hace un uso atajo OneLake-to-OneLake para alcanzar su objetivo?",
+  "question": "Con la configuración predeterminada, ¿qué identidad usa un acceso directo de OneLake a OneLake para acceder a su destino?",
   "optionA": "La identidad del creador de acceso directo",
   "optionB": "La identidad del espacio de trabajo",
-  "optionC": "Un director de servicio almacenado",
+  "optionC": "Una entidad de servicio almacenada",
   "optionD": "La identidad del usuario que llama",
-  "explanation": "Los atajos OneLake-to-OneLake utilizan el paso de la identidad del usuario que llama por defecto. Los atajos a sistemas externos utilizan la autenticación delegada."
+  "explanation": "Los accesos directos de OneLake a OneLake transmiten de forma predeterminada la identidad del usuario que realiza la llamada. Los accesos directos a sistemas externos usan autenticación delegada."
  },
  "DP700-SEC-025": {
-  "question": "¿Cuál de estos elementos se puede dar la placa de datos Master?",
+  "question": "¿A cuál de estos elementos se le puede asignar la insignia Master data?",
   "optionA": "Lakehouse",
   "optionB": "Canalización",
   "optionC": "Cuaderno",
   "optionD": "Environment",
-  "explanation": "La placa de datos Master es para elementos que contienen datos, como lakehouses y modelos semánticos."
+  "explanation": "La insignia Master data se aplica a elementos que contienen datos, como lakehouses y modelos semánticos."
  },
  "DP700-SEC-026": {
-  "question": "¿Dónde se realiza una búsqueda de la auditoría Fabric registro realizada?",
+  "question": "¿Dónde se realiza una búsqueda del registro de auditoría de Fabric?",
   "optionA": "Portal de administración Fabric",
   "optionB": "Portal Microsoft Purview",
   "optionC": "Centro de supervisión de Fabric",
   "optionD": "Portal de Azure",
-  "explanation": "La auditoría registro se encuentra en el portal Microsoft Purview, y la búsqueda necesita el papel Audit Logs en Exchange Online."
+  "explanation": "El registro de auditoría se consulta en el portal de Microsoft Purview, y la búsqueda requiere el rol Audit Logs de Exchange Online."
  },
  "DP700-SEC-027": {
-  "question": "Un inquilino se enciende en etiquetas de sensibilidad obligatorias. ¿Qué elementos ya no se pueden guardar sin etiqueta?",
-  "optionA": "Lakehouses and almacenes de datos",
-  "optionB": "Pípedos y cuadernos",
+  "question": "Un inquilino activa etiquetas de sensibilidad obligatorias. ¿Qué elementos ya no pueden guardarse sin una etiqueta?",
+  "optionA": "Lakehouses y almacenes de datos",
+  "optionB": "Canalizaciones y cuadernos",
   "optionC": "Elementos de Power BI",
-  "optionD": "Fabric artículos de cualquier tipo",
+  "optionD": "Elementos de Fabric de cualquier tipo",
   "explanation": "Se aplica el etiquetado obligatorio para los elementos Power BI. A lakehouse, canalización o almacén de datos todavía se puede guardar sin etiquetar."
  },
  "DP700-SEC-028": {
-  "question": "¿Cuál dirección de la herencia de etiqueta de sensibilidad de abajostream NO es compatible?",
+  "question": "¿Qué dirección de herencia descendente de etiquetas de sensibilidad NO es compatible?",
   "optionA": "Fabric artículo a Power BI artículo",
   "optionB": "Fabric artículo a Fabric artículo",
   "optionC": "Power BI elemento a Power BI elemento",
   "optionD": "Power BI artículo a Fabric artículo",
-  "explanation": "La herencia de abajo funciona desde un artículo Fabric a un artículo Power BI, pero no desde un artículo Power BI a un artículo Fabric."
+  "explanation": "La herencia descendente funciona de un elemento Fabric a un elemento Power BI, pero no de Power BI a Fabric."
  },
  "DP700-ORC-001": {
-  "question": "Un programa canalización pasa un parámetro cuyo nombre no coincide con ningún parámetro en la canalización. ¿Qué sucede en el momento de ejecución?",
+  "question": "Una programación de canalización pasa un parámetro cuyo nombre no coincide con ningún parámetro de la canalización. ¿Qué pasa durante la ejecución?",
   "optionA": "El parámetro es ignorado",
   "optionB": "La ejecución falla al principio",
   "optionC": "El horario se apaga",
@@ -456,47 +456,47 @@
   "explanation": "Los nombres de parámetros en un horario deben coincidir exactamente con los nombres de parámetro del proceso. Un nombre desajustado es ignorado en el tiempo de ejecución, por lo que la ejecución no falla en él."
  },
  "DP700-ORC-002": {
-  "question": "En el contenido dinámico Fabric canalización, ¿qué devuelve la cadena \"@@\"?",
+  "question": "En el contenido dinámico de una canalización de Fabric, ¿qué devuelve la cadena \"@@\"?",
   "optionA": "Una cadena de dos caracteres, '@@'",
-  "optionB": "Una cadena de un solo personaje, '@'",
-  "optionC": "Una cuerda vacía",
+  "optionB": "Una cadena de un carácter, '@'",
+  "optionC": "Una cadena vacía",
   "optionD": "Un valor nulo",
-  "explanation": "El doble es la salida para un letrero literal. \"@@\" devuelve una cadena de un solo personaje que contiene '@'."
+  "explanation": "Duplicar el símbolo permite escapar una arroba literal. \"@@\" devuelve una cadena de un carácter que contiene '@'."
  },
  "DP700-ORC-003": {
   "question": "En la guía de decisión de Microsoft, ¿qué herramienta carga las tablas habilitadas para CDC en su totalidad primero, luego incrementalmente, con código bajo?",
   "optionA": "Actividad de copia",
   "optionB": "Dataflow Gen2",
-  "optionC": "Copiado",
+  "optionC": "Trabajo de copia (Copy job)",
   "optionD": "Espejo",
-  "explanation": "El guía elige el trabajo Copiado para una carga de código bajo de las tablas de código CDC que comienza con una carga completa y luego cambia a cargas incrementales por sí solas."
+  "explanation": "La guía elige Copy job para cargar tablas de origen habilitadas para CDC con poco código, comenzando con una carga completa y pasando automáticamente a cargas incrementales."
  },
  "DP700-ORC-004": {
   "question": "En la guía de decisión de Microsoft, ¿qué herramienta se adapta a un usuario de Power Query limpiando volúmenes de datos modestos para varios destinos?",
-  "optionA": "Copiado",
+  "optionA": "Trabajo de copia (Copy job)",
   "optionB": "Cuaderno de Spark",
   "optionC": "Eventstream",
   "optionD": "Dataflow Gen2",
   "explanation": "La guía selecciona Dataflow Gen2 para un usuario de Power Query que limpia volúmenes de datos bajos a medianos y escribe a varios destinos."
  },
  "DP700-ORC-005": {
-  "question": "¿Cuál canalizaciones puede llamar la actividad Invoke pipeline (Legacy)?",
+  "question": "¿Qué canalizaciones puede invocar la actividad Invoke pipeline (Legacy)?",
   "optionA": "Fabric pipelines, mismo espacio de trabajo",
   "optionB": "Fabric canalizaciones, cualquier área de trabajo",
   "optionC": "Data Factory canalizaciones, misma región",
   "optionD": "Data Factory canalizaciones, cualquier región",
-  "explanation": "La actividad heredada llama a los procesos de Fabric en el propio espacio de trabajo del proceso padre. No puede invocar Azure Data Factory o Synapse o procesos."
+  "explanation": "La actividad heredada invoca canalizaciones de Fabric en la misma área de trabajo de la canalización principal. No puede invocar canalizaciones de Azure Data Factory ni Synapse."
  },
  "DP700-ORC-006": {
-  "question": "¿Qué fechas necesita un horario Fabric canalización?",
-  "optionA": "Una fecha de inicio, con el extremo opcional",
+  "question": "¿Qué fechas necesita la programación de una canalización de Fabric?",
+  "optionA": "Una fecha de inicio, con finalización opcional",
   "optionB": "Tanto un comienzo como una fecha de finalización",
   "optionC": "Una fecha final, con el inicio opcional",
   "optionD": "Tampoco; ambas fechas son opcionales",
-  "explanation": "Un programa canalización tiene una fecha de inicio y una fecha de finalización. No hay un horario de participación abierta."
+  "explanation": "La programación de una canalización tiene fecha de inicio y fecha de finalización. No puede programarse sin fecha de finalización."
  },
  "DP700-ORC-007": {
-  "question": "¿Cuántos horarios puede tener un Fabric canalización?",
+  "question": "¿Cuántas programaciones puede tener una canalización de Fabric?",
   "optionA": "Hasta 5",
   "optionB": "Hasta 10",
   "optionC": "Hasta 20",
@@ -513,19 +513,19 @@
  },
  "DP700-ORC-009": {
   "question": "Un desencadenante de evento de almacenamiento se añade a un Fabric canalización. ¿Cuál es el elemento que se guarda en el área de trabajo?",
-  "optionA": "Artículo de reflejo",
-  "optionB": "Tema del medio ambiente",
+  "optionA": "Elemento Reflex",
+  "optionB": "Elemento Environment",
   "optionC": "Elemento de conjunto de consultas KQL",
-  "optionD": "Spark trabajo definition",
-  "explanation": "El gatillo se guarda en el espacio de trabajo como un elemento Reflex, y se crea un torrente de eventos para los eventos."
+  "optionD": "Definición de trabajo de Spark",
+  "explanation": "El desencadenador se guarda en el área de trabajo como elemento Reflex, y se crea un eventstream para los eventos."
  },
  "DP700-ORC-010": {
   "question": "Un proceso ejecuta un cuaderno que tiene una célula de parámetros. ¿Cómo llegan los valores pasados al cuaderno?",
-  "optionA": "En una nueva célula que se añade encima",
-  "optionB": "En una nueva célula que se agrega debajo de ella",
-  "optionC": "Por edita a la celda de parámetros",
+  "optionA": "En una nueva celda añadida encima",
+  "optionB": "En una nueva celda añadida debajo",
+  "optionC": "Mediante modificaciones de la celda de parámetros",
   "optionD": "Mediante variables de entorno de sesión",
-  "explanation": "El motor añade una nueva célula debajo de la celda de parámetros con los valores pasados, que sobreescriben los defectos."
+  "explanation": "El motor añade una nueva celda debajo de la celda de parámetros con los valores pasados, que sobrescriben los valores predeterminados."
  },
  "DP700-ORC-011": {
   "question": "¿Qué llamada devuelve un valor de Fabric cuaderno a la canalización que lo ejecutó?",
@@ -533,26 +533,26 @@
   "optionB": "mssparkutils.session.stop",
   "optionC": "mssparkutils.notebook.exit",
   "optionD": "mssparkutils.runtime.context",
-  "explanation": "Un cuaderno devuelve un valor a su llamada llamando a mssparkutils.notebook.exit con el valor antes de que la ejecución complete."
+  "explanation": "Un cuaderno devuelve un valor a quien lo invocó mediante mssparkutils.notebook.exit con el valor antes de completar la ejecución."
  },
  "DP700-ORC-012": {
-  "question": "¿Cómo activan las variables de sistema de fecha y hora devuelven los valores en las expresiones Fabric canalización?",
+  "question": "¿Cómo devuelven valores las variables de sistema de fecha y hora del desencadenador en expresiones de canalización de Fabric?",
   "optionA": "ISO 8601, en la zona horaria programada",
   "optionB": "Unix epoch segundos, en UTC",
   "optionC": "Unix epoch segundos, en la zona horaria programada",
   "optionD": "ISO 8601, en UTC",
-  "explanation": "Las variables de sistema de fecha y hora de prueba devuelven UTC en formato ISO 8601."
+  "explanation": "Las variables de sistema de fecha y hora del desencadenador devuelven UTC en formato ISO 8601."
  },
  "DP700-ING-001": {
-  "question": "En el tutorial de copia incremental de marca de agua de Microsoft, ¿qué actividad de canalización ahorra la nueva marca de agua después de la copia?",
-  "optionA": "Una actividad de procedimiento almacenada",
+  "question": "En el tutorial de Microsoft de copia incremental mediante marca de agua, ¿qué actividad de canalización guarda la marca de agua nueva tras la copia?",
+  "optionA": "Una actividad de procedimiento almacenado",
   "optionB": "Una actividad de búsqueda",
   "optionC": "Actividad variable de configuración",
   "optionD": "Una actividad de script",
-  "explanation": "El proceso utiliza dos actividades de Lookup para leer la última marca de agua y el nuevo máximo, copia las filas entre ellas, luego ejecuta una actividad de procedimiento almacenado que ahorra la nueva marca de agua para la próxima ejecución."
+  "explanation": "La canalización usa dos actividades Lookup para leer la última marca de agua y el nuevo valor máximo, copia las filas comprendidas entre ambos y luego ejecuta una actividad de procedimiento almacenado que guarda la nueva marca de agua para la siguiente ejecución."
  },
  "DP700-ING-002": {
-  "question": "¿Cuántos buckets hace Dataflow Gen2 refrescos incrementales permiten un solo consulta?",
+  "question": "¿Cuántas particiones (buckets) permite la actualización incremental de Dataflow Gen2 por consulta?",
   "optionA": "10 buckets",
   "optionB": "50 buckets",
   "optionC": "150 buckets",
@@ -565,47 +565,47 @@
   "optionB": "10 enlaces",
   "optionC": "5 enlaces",
   "optionD": "20 enlaces",
-  "explanation": "El número máximo de enlaces directos acortados es 5. La cifra de 10 es el número de atajos que soporta un solo sendero OneLake."
+  "explanation": "El número máximo de enlaces directos entre accesos directos es 5. La cifra 10 corresponde al número de accesos directos que admite una sola ruta de OneLake."
  },
  "DP700-ING-004": {
-  "question": "Una base de datos reflejada sólo copia las tablas seleccionadas. Una de ellas se deja caer en la fuente. ¿Qué pasa con su tabla reflejada?",
+  "question": "Una base de datos replicada mediante reflejo copia solo las tablas seleccionadas. Una se elimina en el origen. ¿Qué ocurre con su tabla reflejada?",
   "optionA": "Se queda, y el monitoreo no muestra cambio",
-  "optionB": "Se ha caído, y el monitoreo muestra un error",
-  "optionC": "Se ha caído, y el monitoreo no muestra cambio",
+  "optionB": "Se elimina y la supervisión muestra un error",
+  "optionC": "Se elimina y la supervisión no muestra cambios",
   "optionD": "Se queda, y el monitoreo muestra un error",
-  "explanation": "Cuando sólo se selecciona tablas se reflejan, la tabla reflejado permanece después de que se desplome la fuente tabla. Monitoreo muestra el error La fuente tabla no existe."
+  "explanation": "Cuando solo se reflejan tablas seleccionadas, la tabla reflejada permanece después de eliminar la tabla del origen. La supervisión muestra el error The source table doesn't exist."
  },
  "DP700-ING-005": {
-  "question": "Una declaración COPY INTO en un Fabric almacén de datos no significa ninguna credencial. ¿Cuál identidad lee los archivos fuente?",
+  "question": "Una instrucción COPY INTO en un almacén de Fabric no especifica credenciales. ¿Qué identidad lee los archivos de origen?",
   "optionA": "Identidad Entra del usuario ejecutor",
-  "optionB": "El espacio de trabajo gestiona la identidad",
+  "optionB": "La identidad administrada del área de trabajo",
   "optionC": "Identidad Entra del propietario del almacén de datos",
-  "optionD": "Un símbolo de acceso compartido",
+  "optionD": "Un token de firma de acceso compartido",
   "explanation": "Por defecto COPY INTO utiliza la identidad de Microsoft Entra del usuario que ejecuta la declaración para llegar a la fuente."
  },
  "DP700-ING-006": {
-  "question": "Requiere copia rápida está apagada. ¿De qué tamaño de archivo CSV inicia la copia rápida Dataflow Gen2 por su cuenta?",
+  "question": "Require fast copy está desactivado. ¿A partir de qué tamaño de archivo CSV se inicia automáticamente Fast copy en Dataflow Gen2?",
   "optionA": "4 MB",
   "optionB": "100 MB",
   "optionC": "1 GB",
   "optionD": "5 GB",
-  "explanation": "La copia rápida comienza por sí misma para archivos CSV o Parquet de al menos 100 MB, o fuentes de base de datos de 5 millones de filas o más. Requiere copia rápida porte esos umbrales."
+  "explanation": "Fast copy se inicia automáticamente para archivos CSV o Parquet de al menos 100 MB, o fuentes de bases de datos de 5 millones de filas o más. Require fast copy omite esos umbrales."
  },
  "DP700-ING-007": {
-  "question": "Dataflow Gen2 revisa cada bucket para cambios. ¿Qué se compara con el último refresco?",
+  "question": "La actualización incremental de Dataflow Gen2 comprueba cambios en cada partición (bucket). ¿Qué compara con la última actualización?",
   "optionA": "El mínimo de la columna de cambio",
-  "optionB": "El conteo fila de la bucket",
+  "optionB": "El recuento de filas de la partición",
   "optionC": "El máximo de la columna de cambio",
   "optionD": "Una suma de comprobación de cada fila",
-  "explanation": "Una bucket se extrae de nuevo cuando el valor máximo del cambio elegido columna en que bucket difiere de la última actualización. De lo contrario, el bucket se salta."
+  "explanation": "Una partición se vuelve a extraer cuando el valor máximo de la columna de cambios elegida en ella difiere del de la última actualización. De lo contrario, se omite la partición."
  },
  "DP700-ING-008": {
-  "question": "¿Cómo actualiza el destino Dataflow Gen2 incremental para un bucket cambiado?",
-  "optionA": "Renglones de fusión en las columnas clave",
-  "optionB": "Apende las filas cambiadas",
-  "optionC": "Truncates la tabla, luego recarga",
-  "optionD": "Elimina el bucket de filas, luego inserta",
-  "explanation": "El método de actualización es reemplazado: las viejas filas del bucket cambiado se eliminan y las frescas insertadas. Los datos fuera del rango de bucket no se tocan."
+  "question": "¿Cómo actualiza Dataflow Gen2 el destino de una partición (bucket) que cambió durante una actualización incremental?",
+  "optionA": "Combina filas por las columnas de clave",
+  "optionB": "Anexa las filas modificadas",
+  "optionC": "Trunca la tabla y la vuelve a cargar",
+  "optionD": "Elimina las filas de la partición y luego inserta",
+  "explanation": "El método de actualización es reemplazar: se eliminan las antiguas filas de la partición que cambió y se insertan las nuevas. Los datos fuera del intervalo de la partición no se modifican."
  },
  "DP700-ING-009": {
   "question": "¿Qué necesita el refresco incremental Dataflow Gen2 de la tabla de destino?",
@@ -613,15 +613,15 @@
   "optionB": "Un esquema dinámico",
   "optionC": "Una clave primaria",
   "optionD": "Una columna de partición",
-  "explanation": "El refresco intensivo necesita una tabla de destino fijada en un esquema fijo. Un esquema dinámico se cambia primero."
+  "explanation": "La actualización incremental requiere una tabla de destino configurada con esquema fijo. Si el esquema es dinámico, debe cambiarse primero."
  },
  "DP700-ING-010": {
-  "question": "Un refrescante incremental Dataflow Gen2 cubre buckets durante los últimos 12 meses. El destino también tiene filas de hace tres años. ¿Qué hace un refresco con ellos?",
-  "optionA": "Eliminarlos como fuera de rango",
+  "question": "Una actualización incremental de Dataflow Gen2 abarca particiones de los últimos 12 meses. El destino también contiene filas de hace tres años. ¿Qué hace la actualización con ellas?",
+  "optionA": "Las elimina por estar fuera del intervalo",
   "optionB": "Los deja como son",
-  "optionC": "Los descarga de la fuente",
-  "optionD": "Los mueve a una tabla en estado de estancamiento",
-  "explanation": "El refrescante adicional reemplaza el filas del buckets que cambió. Los datos en el destino que está fuera de la gama bucket no se ve afectado."
+  "optionC": "Las vuelve a cargar desde el origen",
+  "optionD": "Las mueve a una tabla de almacenamiento provisional",
+  "explanation": "La actualización incremental reemplaza las filas de las particiones que cambiaron. Los datos del destino fuera del intervalo de las particiones no se ven afectados."
  },
  "DP700-ING-011": {
   "question": "En la guía de decisión de Microsoft, la opción almacén de datos o lakehouse descansa en habilidades de equipo y ¿qué más?",
@@ -632,7 +632,7 @@
   "explanation": "El guía denomina el conjunto de habilidades del equipo y la necesidad de transacciones multi-tabla como los puntos principales al elegir entre un almacén de datos y un lakehouse."
  },
  "DP700-ING-012": {
-  "question": "Guía de decisión de Microsoft: un equipo tiene habilidades PySpark y T-SQL, y los usuarios de T-SQL sólo leen. ¿Qué tienda se ajusta?",
+  "question": "Según la guía de decisión de Microsoft, un equipo domina PySpark y T-SQL y los usuarios de T-SQL solo leen datos. ¿Qué almacén es adecuado?",
   "optionA": "Warehouse",
   "optionB": "Eventhouse",
   "optionC": "Base de datos SQL",
@@ -640,12 +640,12 @@
   "explanation": "La guía elige un lakehouse para un equipo con habilidades PySpark y T-SQL mixtas cuyos usuarios T-SQL solo leen datos."
  },
  "DP700-ING-013": {
-  "question": "¿Para qué tienda de datos Fabric es la disponibilidad OneLake en formato tabla abierto opt-in, no por defecto?",
+  "question": "¿Para qué almacén de datos de Fabric la disponibilidad de OneLake en formato de tabla abierto es opcional y no predeterminada?",
   "optionA": "Base de datos KQL",
   "optionB": "Warehouse",
   "optionC": "Lakehouse",
   "optionD": "Base de datos espejo",
-  "explanation": "Las tiendas de datos Fabric están disponibles en OneLake en formato tabla abierto por defecto, excepto una base de datos KQL en un hostal, donde la disponibilidad OneLake está activada."
+  "explanation": "Los almacenes de datos de Fabric están disponibles de forma predeterminada en OneLake en formato abierto de tabla, salvo una base de datos KQL de un eventhouse, donde la disponibilidad de OneLake debe habilitarse explícitamente."
  },
  "DP700-ING-014": {
   "question": "¿Dónde en una carpeta de Tablas lakehouse se puede crear un acceso directo?",
@@ -657,8 +657,8 @@
  },
  "DP700-ING-015": {
   "question": "Un acceso directo en una carpeta de Tablas lakehouse tiene un espacio en su nombre. ¿Cuál es el efecto?",
-  "optionA": "Refusido cuando se crea",
-  "optionB": "Renombrado con un subrayado",
+  "optionA": "Se rechaza al crearlo",
+  "optionB": "Se cambia el nombre con un guion bajo",
   "optionC": "No reconocido como Delta tabla",
   "optionD": "Listado en Archivos en su lugar",
   "explanation": "Si el nombre de un acceso directo contiene un espacio, el lakehouse no lo reconoce como tabla Delta."
@@ -669,7 +669,7 @@
   "optionB": "Una tabla nativo",
   "optionC": "Una función almacenada",
   "optionD": "Una tabla externa",
-  "explanation": "Un acceso directo en una base de datos KQL se considera como una tabla externa y se pregunta con la función external_table."
+  "explanation": "Un acceso directo en una base de datos KQL se considera una tabla externa y se consulta con la función external_table."
  },
  "DP700-ING-017": {
   "question": "¿Cuántos días como máximo puede conservarse un archivo en la caché de accesos directos de OneLake?",
@@ -680,20 +680,20 @@
   "explanation": "El período de retención para el caché atajo se establece entre 1 y 28 días."
  },
  "DP700-ING-018": {
-  "question": "¿El caché de acceso directo OneLake salta un solo archivo sobre qué tamaño?",
+  "question": "¿Por encima de qué tamaño omite un archivo individual la caché de accesos directos de OneLake?",
   "optionA": "100 MB",
   "optionB": "1 GB",
   "optionC": "6 GB",
   "optionD": "50 GB",
-  "explanation": "El caché de acceso directo no caché archivos individuales más de 1 GB."
+  "explanation": "La caché de accesos directos no almacena archivos individuales mayores de 1 GB."
  },
  "DP700-ING-019": {
-  "question": "¿Cuántos accesos soportan un solo sendero OneLake?",
+  "question": "¿Cuántos accesos directos admite una sola ruta de OneLake?",
   "optionA": "Hasta 5 atajos",
   "optionB": "Hasta 20 atajos",
   "optionC": "Hasta 10 atajos",
   "optionD": "Hasta 100 atajos",
-  "explanation": "Un único camino OneLake soporta hasta 10 atajos. La figura de 5 es el límite en los enlaces directos atajos a cortocircuitos."
+  "explanation": "Una sola ruta de OneLake admite hasta 10 accesos directos. La cifra 5 es el límite de enlaces directos entre accesos directos."
  },
  "DP700-ING-020": {
   "question": "Se crea un acceso directo a una tabla Delta en la carpeta Files de un lakehouse. ¿Cómo lo muestra el lakehouse?",
@@ -704,52 +704,52 @@
   "explanation": "El descubrimiento de la tabla para accesos directos ocurre en la carpeta Tablas de un lakehouse. No ocurre en la carpeta Archivos, por lo que el acceso directo allí permanece una carpeta."
  },
  "DP700-ING-021": {
-  "question": "Para el espejo Fabric, es una capacidad de funcionamiento necesaria, y ¿la replicación de antecedentes utiliza unidades de capacidad?",
+  "question": "Para el reflejo de datos en Fabric, ¿se necesita una capacidad activa y la replicación en segundo plano consume unidades de capacidad?",
   "optionA": "Capacidad necesaria, no se utilizan unidades",
   "optionB": "Capacidad necesaria, unidades utilizadas",
   "optionC": "No se necesita capacidad, no se utilizan unidades",
   "optionD": "No se necesita capacidad, unidades utilizadas",
-  "explanation": "El espejo necesita una capacidad Fabric en funcionamiento, pero el computador de antecedentes que replica los datos no consume unidades de capacidad."
+  "explanation": "El reflejo requiere una capacidad de Fabric en funcionamiento, pero el cómputo en segundo plano que replica los datos no consume unidades de capacidad."
  },
  "DP700-ING-022": {
-  "question": "El almacenamiento de espejo está bajo el límite libre de la capacidad. ¿En qué caso se carga de todos modos?",
+  "question": "El almacenamiento de reflejo está por debajo del límite gratuito de la capacidad. ¿En qué caso se factura de todos modos?",
   "optionA": "Cuando la capacidad se escala",
-  "optionB": "Cuando se detiene la capacidad",
+  "optionB": "Cuando se pausa la capacidad",
   "optionC": "Cuando se detiene la replicación",
   "optionD": "Cuando la replicación se reinicia",
-  "explanation": "El almacenamiento de espejo es gratuito hasta un límite fijado por el tamaño de la capacidad. Se carga cuando se pasa ese límite o cuando se detiene la capacidad."
+  "explanation": "El almacenamiento de reflejo es gratuito hasta el límite determinado por el tamaño de la capacidad. Se factura al superar ese límite o cuando la capacidad está en pausa."
  },
  "DP700-ING-023": {
-  "question": "Una base de datos de fuentes espejo contiene tablas y vistas regulares. ¿Cuál de ellas se replica?",
-  "optionA": "Vistas solas",
-  "optionB": "Cuadros y opiniones ordinarios",
-  "optionC": "Cuadros ordinarios",
-  "optionD": "Cuadros regulares y vistas indizadas",
-  "explanation": "La base de datos que refleja las réplicas de tablas regulares. Las vistas en la fuente no se replican."
+  "question": "Una base de datos de origen reflejada contiene tablas normales y vistas. ¿Cuáles replica el reflejo?",
+  "optionA": "Solo vistas",
+  "optionB": "Tablas normales y vistas",
+  "optionC": "Solo tablas normales",
+  "optionD": "Tablas normales y vistas indexadas",
+  "explanation": "El reflejo de bases de datos replica tablas normales. Las vistas del origen no se replican."
  },
  "DP700-ING-024": {
-  "question": "Una copia debe mover datos entre dos fuentes en diferentes portales en locales. ¿Cómo se hace?",
-  "optionA": "Una actividad con ambas portadas",
-  "optionB": "Una actividad con un grupo de puerta de entrada",
+  "question": "Una copia debe transferir datos entre dos orígenes con puertas de enlace locales distintas. ¿Cómo se realiza?",
+  "optionA": "Una actividad con ambas puertas de enlace",
+  "optionB": "Una actividad con un clúster de puertas de enlace",
   "optionC": "Dos actividades a través de una tercera puerta de entrada",
-  "optionD": "Dos actividades a través de una tienda de nubes",
-  "explanation": "La actividad One Copy puede utilizar una sola puerta de entrada de datos local. Los datos se copian en dos actividades a través de una tienda de nube intermedia."
+  "optionD": "Dos actividades mediante un almacén en la nube",
+  "explanation": "Una actividad Copy puede usar una sola puerta de enlace de datos local. Los datos se copian en dos actividades mediante un almacén intermedio en la nube."
  },
  "DP700-ING-025": {
-  "question": "¿Después de cuánto tiempo se estanca el espacio de trabajo en una actividad de Copia?",
+  "question": "¿Cuánto tarda en agotarse el tiempo de espera del almacenamiento provisional del área de trabajo en una actividad Copy?",
   "optionA": "60 minutos",
   "optionB": "15 minutos",
   "optionC": "30 minutos",
   "optionD": "120 minutos",
-  "explanation": "Workspace estadándose en una Copia de actividad se hace tiempo después de 60 minutos."
+  "explanation": "El almacenamiento provisional del área de trabajo en una actividad Copy agota el tiempo de espera después de 60 minutos."
  },
  "DP700-ING-026": {
-  "question": "Para la ingestión T-SQL en un Fabric almacén de datos, ¿dónde debe ser una fuente tabla?",
+  "question": "Para ingerir datos mediante T-SQL en un almacén de Fabric, ¿dónde debe estar una tabla de origen?",
   "optionA": "En la misma capacidad Fabric",
   "optionB": "En el mismo Fabric área de trabajo",
   "optionC": "En el mismo dominio Fabric",
   "optionD": "En cualquier área de trabajo del inquilino",
-  "explanation": "Para la ingestión T-SQL, las fuentes tabla deben estar en el mismo Fabric área de trabajo. Las fuentes de archivo deben estar en el almacenamiento Azure Data Lake o Azure Blob."
+  "explanation": "Para la ingesta mediante T-SQL, las tablas de origen deben estar en la misma área de trabajo de Fabric. Los archivos de origen deben estar en Azure Data Lake o Azure Blob Storage."
  },
  "DP700-ING-027": {
   "question": "Para el mejor rendimiento, ¿cuánto debe ser cada archivo cargado en un Fabric almacén de datos como datos externos?",
@@ -760,20 +760,20 @@
   "explanation": "Los archivos cargados en un almacén como datos externos deben ser por lo menos 4 MB cada uno para un mejor rendimiento."
  },
  "DP700-ING-028": {
-  "question": "La copia rápida debe alimentar un destino aparte de un lakehouse. ¿Cómo se maneja Dataflow Gen2 la consulta?",
-  "optionA": "Cargado directamente con el estancamiento",
+  "question": "Fast copy debe alimentar un destino distinto de un lakehouse. ¿Cómo gestiona Dataflow Gen2 la consulta?",
+  "optionA": "Carga directa con almacenamiento provisional desactivado",
   "optionB": "Se divide en una consulta por partición",
   "optionC": "Corre en la puerta de entrada en un solo paso",
-  "optionD": "Apilada, luego leída por una segunda consulta",
-  "explanation": "La consulta se realiza primero, y una segunda consulta que hace referencia al destino preferido."
+  "optionD": "Se almacena provisionalmente y luego la lee una segunda consulta",
+  "explanation": "La consulta se almacena primero de forma provisional, y una segunda consulta que hace referencia a ella escribe en el destino elegido."
  },
  "DP700-TRN-001": {
-  "question": "Una fila de hecho está cargada para una dimensión tipo SCD 2.¿Qué clave de dimensión busca la carga?",
+  "question": "Se carga una fila de hechos para una dimensión SCD de tipo 2. ¿Qué clave de dimensión busca la carga?",
   "optionA": "La llave sustituta de la versión actual",
   "optionB": "La llave sustituta de la primera versión",
   "optionC": "La clave natural de la versión actual",
   "optionD": "La clave natural de la primera versión",
-  "explanation": "Varias versiones de un miembro tipo 2 comparten una llave natural, por lo que la carga de hecho recupera la llave surrogada de la versión actual del miembro."
+  "explanation": "Varias versiones de un miembro de tipo 2 comparten una clave natural, por lo que la carga de hechos recupera la clave suplente de la versión actual del miembro."
  },
  "DP700-TRN-002": {
   "question": "Una consulta debe devolver todo la fila con el último Timestamp para cada Key. ¿Qué KQL hace eso?",
@@ -784,11 +784,11 @@
   "explanation": "arg_max() devuelve las otras columnas junto con el valor máximo, por lo que la estrella trae de vuelta toda la fila que sostiene el último Timestamp. max() devuelve sólo el valor Timestamp."
  },
  "DP700-TRN-003": {
-  "question": "Los detalles de la fuente llegan para un miembro de dimensión inferida. ¿Cómo se trata la carga su fila y IsInferredMember?",
-  "optionA": "Actualiza la fila, bandera izquierda TRUE",
-  "optionB": "Inserta una nueva versión, lista de banderas para FALSE",
-  "optionC": "Actualiza la fila, bandera fijada en FALSE",
-  "optionD": "Inserta una nueva versión, bandera izquierda TRUE",
+  "question": "Llegan detalles del origen para un miembro de dimensión inferido. ¿Cómo trata la carga su fila y IsInferredMember?",
+  "optionA": "Actualiza la fila y deja la marca en TRUE",
+  "optionB": "Inserta una versión y establece la marca en FALSE",
+  "optionC": "Actualiza la fila y establece la marca en FALSE",
+  "optionD": "Inserta una versión y deja la marca en TRUE",
   "explanation": "La carga actualiza los atributos de la fila existente y establece la bandera a FALSE. No se maneja como un cambio SCD, por lo que no se inserta nueva versión."
  },
  "DP700-TRN-004": {
@@ -796,24 +796,24 @@
   "optionA": "Actualiza la fila existente en el lugar",
   "optionB": "Sobreescribir la fila, mantener el valor viejo",
   "optionC": "Elimina la fila y la recarga",
-  "optionD": "Explora la fila actual, inserta una nueva",
+  "optionD": "Da por vencida la fila actual e inserta una nueva",
   "explanation": "Un cambio tipo 2 expira la versión actual de fila e inserta una nueva fila. Un cambio tipo 1 actualiza la fila existente en su lugar."
  },
  "DP700-TRN-005": {
-  "question": "En una dimensión tipo 2 del SCD, ¿qué hacen varias versiones de una parte miembro?",
+  "question": "En una dimensión SCD de tipo 2, ¿qué comparten varias versiones de un miembro?",
   "optionA": "La clave natural",
-  "optionB": "La llave sustituta",
+  "optionB": "La clave suplente",
   "optionC": "La fecha de inicio",
-  "optionD": "La bandera actual",
-  "explanation": "Varias versiones de un miembro comparten la misma clave natural, por lo que una dimensión tipo 2 necesita una llave surrogada."
+  "optionD": "La marca de versión actual",
+  "explanation": "Varias versiones de un miembro comparten la misma clave natural, por lo que una dimensión de tipo 2 necesita una clave suplente."
  },
  "DP700-TRN-006": {
   "question": "¿Qué tablas de dimensión no deben ser truncadas y recargadas completamente?",
-  "optionA": "Los que se llave en las llaves naturales solo",
-  "optionB": "Aquellos con claves de surrogado generadas",
+  "optionA": "Las que usan únicamente claves naturales",
+  "optionB": "Las que tienen claves suplentes generadas automáticamente",
   "optionC": "Los menores de 1.000 filas",
   "optionD": "Los cargados una vez al día",
-  "explanation": "Una tabla de dimensión con las teclas de surrogativas generadas automáticamente no debe ser truncada y totalmente recargada."
+  "explanation": "Una tabla de dimensión con claves suplentes generadas automáticamente no debe truncarse y volver a cargarse por completo."
  },
  "DP700-TRN-007": {
   "question": "¿Qué tipo SCD sobreescribe la fila y mantiene la historia limitada en atributos extra?",
@@ -824,26 +824,26 @@
   "explanation": "Un cambio tipo 3 sobrescribe la fila como tipo 1 hace y mantiene la historia limitada en atributos extra, sin insertar una nueva fila."
  },
  "DP700-TRN-008": {
-  "question": "Un hecho de instantánea periódica almacena el stock a mano por producto, tienda y día. ¿Qué tipo de medida es la cantidad de stock?",
+  "question": "Una tabla de hechos de instantánea periódica almacena las existencias disponibles por producto, tienda y día. ¿Qué tipo de medida es la cantidad de existencias?",
   "optionA": "Totalmente aditivo",
   "optionB": "No aditivo",
   "optionC": "Derivado",
   "optionD": "Semiaditiva",
-  "explanation": "Una medida en una tabla de datos de instantáneas periódicas es semi-aditiva. Se puede resumir en algunas dimensiones, como el producto o la tienda, pero no en períodos de tiempo."
+  "explanation": "Una medida de una tabla de hechos de instantánea periódica es semiaditiva. Se puede sumar entre algunas dimensiones, como producto o tienda, pero no entre períodos temporales."
  },
  "DP700-TRN-009": {
-  "question": "Un KQL no da ningún tipo. ¿Qué combinación de sabor se ejecuta?",
+  "question": "Una operación join de KQL no especifica kind. ¿Qué tipo de combinación se ejecuta?",
   "optionA": "innerunique",
   "optionB": "inner",
   "optionC": "leftouter",
   "optionD": "fullouter",
-  "explanation": "Un unirse sin ningún tipo dado es inunico, que elimina las teclas duplicadas del lado izquierdo antes de coincidir."
+  "explanation": "Una operación join sin kind especificado utiliza innerunique, que elimina las claves duplicadas del lado izquierdo antes de buscar coincidencias."
  },
  "DP700-TRN-010": {
   "question": "¿Qué devuelve la función dcount() de KQL?",
   "optionA": "Un número exacto distinto",
   "optionB": "Un número estimado distinto",
-  "optionC": "Un conteo de null filas",
+  "optionC": "Un recuento de filas no nulas",
   "optionD": "Un recuento de filas duplicadas",
   "explanation": "dcount() devuelve una estimación del número de valores distintos, no un recuento exacto."
  },
@@ -864,7 +864,7 @@
   "explanation": "count() incluye filas que sostienen un null, por lo que los cuatro filas son contados."
  },
  "DP700-TRN-013": {
-  "question": "¿Qué opción debe llevar un coacción UNIQUE en un Fabric Warehouse?",
+  "question": "¿Qué opción debe incluir una restricción UNIQUE en un almacén de Fabric?",
   "optionA": "NOT ENFORCED",
   "optionB": "WITH CHECK",
   "optionC": "CLUSTERED",
@@ -872,36 +872,36 @@
   "explanation": "Un almacén de Fabric admite restricciones PRIMARY KEY, UNIQUE y FOREIGN KEY con la opción NOT ENFORCED."
  },
  "DP700-TRN-014": {
-  "question": "Una carga de hecho inserta un miembro de dimensión sabiendo sólo su llave natural. ¿Qué tienen sus otros atributos?",
+  "question": "Una carga de hechos inserta un miembro de dimensión del que solo conoce la clave natural. ¿Qué contienen sus demás atributos?",
   "optionA": "El valor NULL",
   "optionB": "El valor Desconocido",
-  "optionC": "Una cuerda vacía",
+  "optionC": "Una cadena vacía",
   "optionD": "Una copia de la llave natural",
-  "explanation": "Tal fila es un miembro inferido. Se obtiene valores de atributo desconocidos y IsInferredMember se establece en TRUE."
+  "explanation": "Esa fila es un miembro inferido. Recibe valores de atributos Unknown e IsInferredMember se establece en TRUE."
  },
  "DP700-TRN-015": {
   "question": "Las filas de hechos se cargaron contra el miembro especial de dimensión desconocida. ¿Qué debe hacer un proceso periódico más adelante?",
   "optionA": "Eliminar y recargar las filas",
-  "optionB": "Insertar filas offset",
-  "optionC": "Actualice sus teclas de dimensión",
+  "optionB": "Insertar filas de compensación",
+  "optionC": "Actualizar sus claves de dimensión",
   "optionD": "Muévanlos a una tabla de errores",
-  "explanation": "Un proceso periódico actualiza las claves de dimensión de esos valores filas a true."
+  "explanation": "Un proceso periódico actualiza posteriormente las claves de dimensión de esas filas de hechos con los valores reales."
  },
  "DP700-TRN-016": {
-  "question": "La tabla A tiene dos filas con Key 1 y tabla B tiene tres filas con Key 1. ¿Cuántos filas vuelve A | join B on Key?",
+  "question": "La tabla A tiene dos filas con Key 1 y la tabla B tiene tres filas con Key 1. ¿Cuántas filas devuelve A | join B on Key?",
   "optionA": "1 fila",
   "optionB": "2 filas",
   "optionC": "6 hileras",
   "optionD": "3 filas",
-  "explanation": "Un ensamblaje sin ningún tipo dado es interiorunique, un ensamblaje interior que primero elimina las teclas duplicadas del lado izquierdo. Una fila de A se mantiene y coincide con las tres filas de B, por lo que tres filas regresan."
+  "explanation": "Una operación join sin kind especificado utiliza innerunique, una combinación interna que primero elimina claves duplicadas del lado izquierdo. Se conserva una fila de A y coincide con las tres filas de B, por lo que se devuelven tres filas."
  },
  "DP700-STR-001": {
-  "question": "Un eventostream envía eventos a un lakehouse tabla que aún no existe. ¿Qué utiliza para establecer el columnas del nuevo tabla?",
-  "optionA": "El primer disco",
+  "question": "Un eventstream envía eventos a una tabla de lakehouse que todavía no existe. ¿Qué usa para establecer las columnas de la nueva tabla?",
+  "optionA": "El primer registro",
   "optionB": "Los primeros 100 registros",
   "optionC": "El primer lote de registros",
   "optionD": "El último registro de la primera lote",
-  "explanation": "El esquema de una nueva tabla Delta se crea desde el primer registro. Columnas posteriores que la tabla de esquemas carece se dejan fuera de los datos escritos."
+  "explanation": "El esquema de una tabla Delta nueva se crea a partir del primer registro. Las columnas posteriores que no existan en el esquema se omiten de los datos escritos."
  },
  "DP700-STR-002": {
   "question": "¿Cuál es el período de retención más largo que se puede establecer un torrente de eventos para mantener sus eventos?",
@@ -917,42 +917,42 @@
   "optionB": "partitionBy()",
   "optionC": "coalesce()",
   "optionD": "bucketBy()",
-  "explanation": "coalesce() sólo disminuye las particiones y mantiene el movimiento de datos pequeño. repartition() puede elevar o reducir el conteo pero hace un shuffle completo."
+  "explanation": "coalesce() solo reduce las particiones y minimiza el movimiento de datos. repartition() puede aumentar o reducir su número, pero realiza una redistribución completa (shuffle)."
  },
  "DP700-STR-004": {
-  "question": "La función de una política de actualización de KQL utiliza el operador de la unión. ¿Qué política debe ser desactivada para que funcione?",
-  "optionA": "Política de reducción de la ingestión",
-  "optionB": "Política de caducidad",
+  "question": "La función de una directiva de actualización de KQL utiliza el operador join. ¿Qué directiva debe desactivarse para que funcione?",
+  "optionA": "Directiva de ingesta por lotes",
+  "optionB": "Directiva de almacenamiento en caché",
   "optionC": "Política de retención",
-  "optionD": "Racionalización de la política de ingestión",
-  "explanation": "Una función que utiliza el operador de la unión puede ejecutarse en una política de actualización sólo cuando la política de ingestión de corriente es deshabilitada."
+  "optionD": "Directiva de ingesta de streaming",
+  "explanation": "Una función que utiliza el operador join puede ejecutarse en una directiva de actualización únicamente si la directiva de ingesta de streaming está deshabilitada."
  },
  "DP700-STR-005": {
-  "question": "Un flujo consulta grupos por HoppingWindow(second,10,5). ¿Con qué frecuencia comienza una nueva ventana?",
+  "question": "Una consulta de streaming agrupa por HoppingWindow(second,10,5). ¿Con qué frecuencia empieza una nueva ventana?",
   "optionA": "Cada 5 segundos",
   "optionB": "Cada 2 segundos",
   "optionC": "Cada 10 segundos",
   "optionD": "Cada 15 segundos",
-  "explanation": "La ventana es de 10 segundos y el tubo es de 5 segundos, por lo que una nueva ventana comienza cada 5 segundos. Un evento puede caer en más de una ventana."
+  "explanation": "La ventana dura 10 segundos y el salto es de 5 segundos, por lo que se inicia una ventana nueva cada 5 segundos. Un evento puede pertenecer a más de una ventana."
  },
  "DP700-STR-006": {
-  "question": "¿Qué dos modos de ingestión hace un destino de Eventhouse en una oferta de evento?",
-  "optionA": "Ingestión directa o ingestión en Queued",
+  "question": "¿Qué dos modos de ingesta ofrece un destino Eventhouse en un eventstream?",
+  "optionA": "Ingesta directa o ingesta en cola",
   "optionB": "Ingestión directa o procesamiento de eventos antes de la ingestión",
-  "optionC": "Aumentar la ingestión o la ingestión encendiada",
-  "optionD": "Aumentar la ingestión o el procesamiento de eventos antes de la ingestión",
-  "explanation": "Un destino de Eventhouse tiene dos modos de ingestión, ingestión directa y procesamiento de eventos antes de la ingestión. El segundo es el que se utiliza cuando operadores como filtro o agregado se ejecutan antes de que los datos se desplacen."
+  "optionC": "Ingesta de streaming o ingesta en cola",
+  "optionD": "Ingesta de streaming o procesamiento de eventos antes de la ingesta",
+  "explanation": "Un destino Eventhouse ofrece dos modos de ingesta, ingesta directa y procesamiento de eventos antes de la ingesta. El segundo se utiliza cuando operadores como un filtro o agregación se ejecutan antes de que lleguen los datos."
  },
  "DP700-STR-007": {
-  "question": "Un destino de la corriente de eventos no puede tomar un operador antes de la ingestión. ¿Dónde se envía la salida del operador?",
+  "question": "Un destino de eventstream no admite un operador antes de la ingesta. ¿Adónde se envía la salida del operador?",
   "optionA": "A la secuencia predeterminada",
-  "optionB": "A una tabla en estado",
+  "optionB": "A una tabla de almacenamiento provisional",
   "optionC": "A una corriente derivada",
-  "optionD": "A un punto de referencia personalizado",
-  "explanation": "Para un destino que no puede tomar un operador antes de la ingestión, la salida del operador va a una corriente derivada."
+  "optionD": "A un punto de conexión personalizado",
+  "explanation": "Si un destino no permite operadores antes de la ingesta, la salida del operador se dirige a un flujo derivado."
  },
  "DP700-STR-008": {
-  "question": "¿Cuál es el valor mínimo filas por archivo para un destino de eventstream lakehouse?",
+  "question": "¿Cuál es el valor máximo del parámetro Minimum rows por archivo para un destino lakehouse de eventstream?",
   "optionA": "100.000 hileras",
   "optionB": "1 millón de filas",
   "optionC": "10 millones de filas",
@@ -960,20 +960,20 @@
   "explanation": "El ajuste de filas Mínimas se extiende de 1 fila a 2 millones de filas por archivo."
  },
  "DP700-STR-009": {
-  "question": "¿Cómo se eliminan los eventos de un evento?",
+  "question": "¿Cómo se eliminan los eventos de un eventstream?",
   "optionA": "Cuando el período de retención expira",
-  "optionB": "Por un comando manual de purge",
+  "optionB": "Mediante un comando manual de purga",
   "optionC": "Cuando un destino confirma la entrega",
   "optionD": "Cuando el torrente de eventos se republique",
   "explanation": "Los eventos en un flujo de eventos no pueden ser eliminados a mano. Se eliminan cuando el período de retención expira."
  },
  "DP700-STR-010": {
-  "question": "Un flujo de eventos lleva datos CDC cuyo esquema sigue cambiando. ¿En qué destino Microsoft aconseja para ello?",
+  "question": "Un eventstream transporta datos CDC de bases de datos cuyo esquema cambia constantemente. ¿Qué destino desaconseja Microsoft?",
   "optionA": "Eventhouse",
   "optionB": "Lakehouse",
   "optionC": "Activator",
   "optionD": "Punto final personalizado",
-  "explanation": "Un destino lakehouse construye el esquema tabla del primer registro, por lo que columnas o registros enteros pueden perderse cuando el esquema cambia. Microsoft no recomienda un lakehouse para tales flujos, por ejemplo datos de base CDC."
+  "explanation": "Un destino lakehouse crea el esquema de la tabla a partir del primer registro, por lo que pueden perderse columnas o registros completos al cambiar el esquema. Microsoft desaconseja un lakehouse para dichos flujos, por ejemplo datos CDC de bases de datos."
  },
  "DP700-STR-011": {
   "question": "¿Cuándo se crea un flujo predeterminado de eventstream?",
@@ -984,12 +984,12 @@
   "explanation": "El flujo predeterminado se crea automáticamente cuando se añade una fuente. Un flujo derivado es el flujo predeterminado después de las operaciones de procesamiento."
  },
  "DP700-STR-012": {
-  "question": "Una política de aceleración de consultas se establece en un atajo de Eventhouse OneLake. ¿Qué fija la política para los datos de caché?",
+  "question": "Se configura una directiva de aceleración de consultas sobre un acceso directo de OneLake de un Eventhouse. ¿Qué determina la directiva acerca de los datos en caché?",
   "optionA": "¿Cuántas columnas?",
   "optionB": "¿Cuántos archivos",
   "optionC": "¿Cuántas filas?",
   "optionD": "¿Cuántos días?",
-  "explanation": "La política establece el número de días de los datos de la tabla del Delta externo para realizar consultas rápidas."
+  "explanation": "La directiva establece el número de días de datos de la tabla Delta externa que se almacenan en caché para consultas rápidas."
  },
  "DP700-STR-013": {
   "question": "¿Cuál es una razón por la que las consultas sobre un atajo simple de Eventhouse OneLake pueden ser más lentas que los datos ingeridos?",
@@ -1009,34 +1009,34 @@
  },
  "DP700-STR-015": {
   "question": "No se puede cambiar un nombre de tabla KQL. ¿Qué configuración se activa para ello?",
-  "optionA": "Racionalización de la ingestión",
+  "optionA": "Ingesta de streaming",
   "optionB": "Aceleración de consultas",
   "optionC": "Disponibilidad de OneLake",
   "optionD": "Política de caché caliente",
   "explanation": "Mientras que la disponibilidad OneLake se activa para un KQL tabla, la tabla no puede ser renombrado."
  },
  "DP700-STR-016": {
-  "question": "Una consulta de streaming estructurada Spark no establece ningún disparador. ¿Cuándo comienza cada microbarco?",
+  "question": "Una consulta de streaming estructurado de Spark no establece desencadenador. ¿Cuándo empieza cada microlote?",
   "optionA": "Tan pronto como llegue un nuevo archivo",
   "optionB": "Una vez cada 10 segundos",
   "optionC": "Una vez cada minuto",
   "optionD": "Tan pronto como el anterior termine",
-  "explanation": "Sin un conjunto de disparadores, cada microbatch comienza tan pronto como el anterior termina. Un processingTime dispara los lotes en menos, escribe más grande."
+  "explanation": "Sin un desencadenador configurado, cada microlote empieza en cuanto termina el anterior. Un desencadenador processingTime agrupa los eventos en menos escrituras de mayor tamaño."
  },
  "DP700-STR-017": {
   "question": "¿Qué recomienda Microsoft para un trabajo de streaming que debe funcionar continuamente en producción?",
-  "optionA": "Una definición de trabajo Spark con una política de retratamiento",
+  "optionA": "Una definición de trabajo de Spark con una directiva de reintentos",
   "optionB": "Una definición de trabajo de Spark en un horario diario",
   "optionC": "Un cuaderno de notas sobre un calendario de un minuto",
-  "optionD": "Un cuaderno en una sesión de alto nivel",
-  "explanation": "Microsoft recomienda una definición de trabajo Spark con una política de reingreso en lugar de un cuaderno para un trabajo de streaming que debe funcionar continuamente."
+  "optionD": "Un cuaderno en una sesión de alta concurrencia",
+  "explanation": "Microsoft recomienda una definición de trabajo de Spark con una directiva de reintentos en lugar de un cuaderno para un trabajo de streaming que debe ejecutarse continuamente."
  },
  "DP700-STR-018": {
-  "question": "Una política de actualización mantiene IsTransactional por defecto y su consulta falla. ¿Dónde están los datos ingeridos?",
-  "optionA": "Cuadro de objetivos, no fuente",
-  "optionB": "Cuadro de fuentes, no objetivo",
+  "question": "Una directiva de actualización conserva el valor predeterminado de IsTransactional y su consulta falla. ¿Dónde se ingieren los datos?",
+  "optionA": "En la tabla de destino, no en origen",
+  "optionB": "En la tabla de origen, no en destino",
   "optionC": "Ambas tablas",
-  "optionD": "Ni tabla",
+  "optionD": "En ninguna tabla",
   "explanation": "IsTransactional es falso por defecto. Una política de actualización fallida entonces todavía ingiere datos en la tabla fuente pero no el objetivo."
  },
  "DP700-STR-019": {
@@ -1048,44 +1048,44 @@
   "explanation": "En la tabla de origen se establece el período de eliminación temporal en 0 segundos y se configura la directiva de actualización como transaccional."
  },
  "DP700-STR-020": {
-  "question": "¿Qué puede una consulta que utiliza la función materialized_view() falta?",
+  "question": "¿Qué puede omitir una consulta que utiliza la función materialized_view()?",
   "optionA": "Los registros más antiguos",
   "optionB": "Registros con llaves null",
   "optionC": "Registros en el caché caliente",
   "optionD": "Los registros más recientes",
-  "explanation": "La función se pregunta por la parte materializada de la vista, que es más rápida pero puede perderse los registros más recientes."
+  "explanation": "La función consulta la parte materializada de la vista, que es más rápida pero puede omitir los registros más recientes."
  },
  "DP700-STR-021": {
-  "question": "El tamaño de la ventana de acaparamiento es igual al tamaño de la ventana. ¿Qué tipo de ventana coincide ahora?",
-  "optionA": "Ventana de saltos de tamaño constante",
+  "question": "El intervalo de avance de una ventana con saltos (hopping) es igual al tamaño de la ventana. ¿A qué tipo de ventana equivale ahora?",
+  "optionA": "Ventana de saltos contiguos (tumbling)",
   "optionB": "Ventana deslizante",
   "optionC": "Sesión",
   "optionD": "Snapshot",
-  "explanation": "Una ventana de acaparamiento cuyo tamaño de aro es igual a su tamaño de ventana se comporta igual que una ventana de afinación."
+  "explanation": "Una ventana con saltos cuyo intervalo de avance es igual a su tamaño se comporta como una ventana de saltos contiguos (tumbling)."
  },
  "DP700-STR-022": {
   "question": "¿Cuándo da salida una ventana corredera?",
-  "optionA": "En cada intervalo de manguera fijo",
+  "optionA": "En cada intervalo fijo de avance",
   "optionB": "Cuando el contenido de la ventana cambia",
   "optionC": "Al final de cada período fijo",
-  "optionD": "Cuando un tiempo de salida pasa sin eventos",
+  "optionD": "Cuando vence un tiempo de espera sin eventos",
   "explanation": "Una ventana corredera da salida en momentos cuando el contenido de la ventana cambia en realidad."
  },
  "DP700-STR-023": {
-  "question": "¿Qué tipo de ventana toma un tiempo, una duración máxima y una llave de partición opcional?",
+  "question": "¿Qué tipo de ventana acepta un tiempo de espera, una duración máxima y una clave de partición opcional?",
   "optionA": "Ventana de saltos de tamaño constante",
   "optionB": "Ventana de salto",
   "optionC": "Sesión",
   "optionD": "Ventana deslizante",
-  "explanation": "Una ventana de sesión toma un tiempo, una duración máxima y una clave de partición opcional. Se mantiene extendiendo mientras los eventos llegan dentro del tiempo de salida, hasta la duración máxima."
+  "explanation": "Una ventana de sesión acepta un tiempo de espera, una duración máxima y una clave de partición opcional. Sigue ampliándose mientras lleguen eventos dentro del tiempo de espera, hasta alcanzar la duración máxima."
  },
  "DP700-STR-024": {
   "question": "¿Qué tienen en común los eventos agrupados por una ventana de instantáneas?",
   "optionA": "La misma clave de partición",
-  "optionB": "La misma fuente de corriente",
+  "optionB": "El mismo flujo de origen",
   "optionC": "El mismo 5 segundos de salto",
   "optionD": "La misma marca de tiempo",
-  "explanation": "Una ventana de instantáneas grupos eventos que tienen el mismo timetamp."
+  "explanation": "Una ventana de instantánea agrupa eventos que tienen la misma marca de tiempo."
  },
  "DP700-MON-001": {
   "question": "Por defecto, ¿cuánto tiempo mantiene la vigilancia Fabric área de trabajo los datos que recopila?",
@@ -1096,36 +1096,36 @@
   "explanation": "Los datos de monitoreo del espacio de trabajo se conservan durante 30 días por defecto."
  },
  "DP700-MON-002": {
-  "question": "Con ajustes predeterminados, ¿qué tipo de refrescos funciona la actividad de refresco del modelo Semántico del proceso?",
+  "question": "Con la configuración predeterminada, ¿qué tipo de actualización ejecuta la actividad Semantic model refresh de una canalización?",
   "optionA": "Un refresco incremental",
   "optionB": "Un refresco completo",
   "optionC": "Un refresco de metadatos",
   "optionD": "Un refresco de un solo tabla",
-  "explanation": "La actividad funciona con un refresco completo por defecto. Elija tablas y particiones específicas es una opción que hace que el refresco más rápido."
+  "explanation": "La actividad realiza una actualización completa de forma predeterminada. Seleccionar tablas y particiones concretas permite acelerar la actualización."
  },
  "DP700-MON-003": {
-  "question": "Una regla Activator de estado rastrea si la temperatura del congelador es superior a 5. Las lecturas del congelador llegan como 4, 6, 8, 8, 3, 7. Ir por la visión general de las reglas Activator de Microsoft, ¿cuántas veces el incendio de la regla?",
+  "question": "Una regla con estado de Activator supervisa si la temperatura de un congelador supera 5. Las lecturas son 4, 6, 8, 8, 3, 7. Según la descripción de reglas de Activator de Microsoft, ¿cuántas veces se activa la regla?",
   "optionA": "1",
   "optionB": "3",
   "optionC": "2",
   "optionD": "4",
-  "explanation": "Una regla de estado se dispara sólo en la entrada en un nuevo estado. La lectura entra en el estado anterior 5 dos veces: a 6 y, después de caer a 3, a 7. Las lecturas de 8 todavía están en el mismo estado, por lo que no se disparan, aunque cuatro lecturas son superiores a 5 y tres son aumentos. Cayendo a 3 sale del estado sin disparar."
+  "explanation": "Una regla con estado solo se activa al entrar en un estado nuevo. Se entra en el estado superior a 5 dos veces: al llegar a 6 y, tras bajar a 3, al llegar a 7. Las lecturas de 8 permanecen en el mismo estado y no activan la regla, aunque cuatro lecturas superan 5 y tres son aumentos. Bajar a 3 hace salir del estado sin activar la regla."
  },
  "DP700-MON-004": {
-  "question": "¿Qué actividades tiene la lista de hub Fabric Monitor para un usuario?",
-  "optionA": "Los usuarios comenzaron",
-  "optionB": "Aquellos en espacios de trabajo los administradores del usuario",
-  "optionC": "Los que tienen toda la capacidad",
-  "optionD": "Los para los elementos que el usuario puede ver",
+  "question": "¿Qué actividades enumera el centro Monitor de Fabric para un usuario?",
+  "optionA": "Las que el usuario inició",
+  "optionB": "Las de áreas de trabajo que administra el usuario",
+  "optionC": "Las de toda la capacidad",
+  "optionD": "Las de los elementos que el usuario puede ver",
   "explanation": "Cualquier usuario Fabric puede abrir el centro Monitor, y enumera actividades para los elementos que el usuario tiene permiso para ver."
  },
  "DP700-MON-005": {
-  "question": "Pipeline run registros debe mantenerse en un casa de eventos y se pregunta con KQL. ¿Qué opción se activa?",
+  "question": "Los registros de ejecución de canalizaciones deben conservarse en un eventhouse y consultarse mediante KQL. ¿Qué opción se activa?",
   "optionA": "Supervisión del espacio de trabajo",
   "optionB": "Diagnósticos de OneLake",
   "optionC": "Perspectivas de consulta",
   "optionD": "Aplicación Capacity Metrics",
-  "explanation": "El monitoreo del espacio de trabajo mantiene canalización y el nivel de actividad registros en un casa de eventos, donde pueden ser consultados con KQL en el área de trabajo."
+  "explanation": "La supervisión del área de trabajo conserva los registros de ejecución de canalizaciones y actividades en un eventhouse, donde pueden consultarse mediante KQL en toda el área de trabajo."
  },
  "DP700-MON-006": {
   "question": "¿Cuántos elementos de Monitoreo pueden recoger telemetría para un Fabric área de trabajo por vez?",
@@ -1133,26 +1133,26 @@
   "optionB": "1",
   "optionC": "5",
   "optionD": "10",
-  "explanation": "El artículo One Monitoring puede recoger la telemetría para un área de trabajo a la vez."
+  "explanation": "Un único elemento Monitoring puede recopilar telemetría del área de trabajo en un momento dado."
  },
  "DP700-MON-007": {
   "question": "¿Cuál de estos usuarios puede ejecutar consultas en la base de datos de monitoreo de un espacio de trabajo?",
   "optionA": "Un Visor de espacio de trabajo",
   "optionB": "Un administrador de capacidad sin papel en el espacio de trabajo",
-  "optionC": "Un distribuidor de espacio de trabajo",
+  "optionC": "Un Contributor del área de trabajo",
   "optionD": "Un administrador de dominio sin papel en el espacio de trabajo",
-  "explanation": "Para que la base de datos de monitoreo necesite al menos el papel de Contributor en el espacio de trabajo."
+  "explanation": "Consultar la base de datos de supervisión requiere al menos el rol Contributor del área de trabajo."
  },
  "DP700-MON-008": {
-  "question": "Un Dataflow Gen2 ha refrescado 80 veces este mes. ¿Cuántos refrescos muestra su página de historia refrescante?",
+  "question": "Un Dataflow Gen2 se actualizó 80 veces este mes. ¿Cuántas actualizaciones muestra su página de historial?",
   "optionA": "10",
   "optionB": "30",
   "optionC": "80",
   "optionD": "50",
-  "explanation": "La página de historia de refrescos muestra hasta 50 refrescos."
+  "explanation": "La página del historial de actualizaciones muestra hasta 50 actualizaciones."
  },
  "DP700-MON-009": {
-  "question": "Un Dataflow Gen2 refresca una vez a la semana. ¿Cuán lejos va su página de historia de refrescos?",
+  "question": "Un Dataflow Gen2 se actualiza una vez por semana. ¿Qué antigüedad máxima tiene su historial de actualizaciones?",
   "optionA": "Seis meses",
   "optionB": "Un mes",
   "optionC": "Tres meses",
@@ -1160,7 +1160,7 @@
   "explanation": "La página muestra hasta seis meses de historia. Un refresco semanal se queda bajo el límite en el número de refrescos en ese tiempo."
  },
  "DP700-MON-010": {
-  "question": "¿Cuánto tiempo se puede descargar Dataflow Gen2 refresca la estancia registros?",
+  "question": "¿Durante cuánto tiempo se pueden descargar los registros detallados de actualizaciones de Dataflow Gen2?",
   "optionA": "14 días",
   "optionB": "28 días",
   "optionC": "30 días",
@@ -1168,15 +1168,15 @@
   "explanation": "Los registros de actualización detallados se mantienen disponibles para descargar hasta 28 días."
  },
  "DP700-MON-011": {
-  "question": "¿Cuánto historia consulta tiene Fabric almacén de datos consulta?",
+  "question": "¿Cuánto historial de consultas conserva Query insights del almacén de Fabric?",
   "optionA": "24 horas",
   "optionB": "7 días",
   "optionC": "30 días",
   "optionD": "180 días",
-  "explanation": "Las ideas de consulta guardan 30 días de historia de la consulta."
+  "explanation": "Query insights conserva 30 días del historial de consultas."
  },
  "DP700-MON-012": {
-  "question": "Una consulta de almacén acaba de completar. ¿Hasta cuánto tiempo puede tardar para aparecer en las ideas de consulta?",
+  "question": "Acaba de terminar una consulta de almacén. ¿Cuánto puede tardar como máximo en aparecer en Query insights?",
   "optionA": "5 minutos",
   "optionB": "60 minutos",
   "optionC": "24 horas",
@@ -1184,28 +1184,28 @@
   "explanation": "Una consulta completa puede tardar hasta 15 minutos para aparecer en las ideas de consulta."
  },
  "DP700-MON-013": {
-  "question": "¿Qué consultas hace Fabric almacén de datos consulta ideas dejar fuera?",
+  "question": "¿Qué consultas omite Query insights de un almacén de Fabric?",
   "optionA": "Consultas del sistema",
   "optionB": "Consultas de usuario fallidas",
   "optionC": "Consultas bajo un segundo",
   "optionD": "Consultas del Power BI",
-  "explanation": "Consultas de registros de consultas se ejecutan en el contexto de un usuario. Las consultas del sistema se dejan fuera."
+  "explanation": "Query insights registra las consultas ejecutadas en el contexto de un usuario. Las consultas del sistema se omiten."
  },
  "DP700-MON-014": {
-  "question": "Una actividad de actualización del modelo Semántico con configuración predeterminada es seguida por una actividad de correo electrónico. El correo electrónico debe salir sólo después de los fines de actualización. ¿Qué es necesario?",
+  "question": "Tras una actividad Semantic model refresh con configuración predeterminada, hay una actividad de correo electrónico que solo debe ejecutarse cuando se termine la actualización. ¿Qué se necesita?",
   "optionA": "Activar Esperar la finalización",
   "optionB": "Mantenga la configuración predeterminada",
   "optionC": "Agregar una actividad de Espera después de ella",
-  "optionD": "Agregar una actividad de hasta alrededor",
-  "explanation": "Espera en completarse ya está activado por defecto, por lo que el proceso espera a que la actualización termine antes de que siga adelante. No hay que añadir nada."
+  "optionD": "Añadir una actividad Until que la englobe",
+  "explanation": "Wait on completion ya está activado de forma predeterminada, por lo que la canalización espera a que termine la actualización antes de continuar. No hay que añadir nada."
  },
  "DP700-MON-015": {
-  "question": "¿Con qué modelos semánticos funciona la actividad de refresco del modelo Semántico?",
+  "question": "¿Con qué modelos semánticos funciona la actividad Semantic model refresh de la canalización?",
   "optionA": "Modelos en el mismo espacio de trabajo",
-  "optionB": "Modelos que el usuario puede construir sobre",
+  "optionB": "Modelos sobre los que el usuario tiene permiso Build",
   "optionC": "Modelos creados por el usuario",
   "optionD": "Modelos sobre la misma capacidad",
-  "explanation": "La actividad funciona con modelos semánticos que el usuario se creó."
+  "explanation": "La actividad funciona con modelos semánticos que el propio usuario creó."
  },
  "DP700-MON-016": {
   "question": "La supervisión de un área de trabajo de Fabric está activada. El equipo quiere recibir una alerta cuando aparezca cierto tipo de entrada en los registros recopilados. ¿Qué debe crear a partir de esos datos?",
@@ -1216,7 +1216,7 @@
   "explanation": "Los registros de monitoreo del espacio de trabajo pueden impulsar alertas creando activadores en los datos recogidos. Alertas métricas, grupos de acción y ajustes de diagnóstico pertenecen a Azure Monitor, que no contiene estos registros."
  },
  "DP700-ERR-001": {
-  "question": "Se presenta un cuaderno mientras que el Spark VCores de la capacidad se utiliza completamente. ¿Con qué código de respuesta HTTP falla?",
+  "question": "Se envía un cuaderno cuando los núcleos virtuales de Spark de la capacidad están completamente ocupados. ¿Con qué código de respuesta HTTP falla?",
   "optionA": "430",
   "optionB": "409",
   "optionC": "429",
@@ -1224,35 +1224,35 @@
   "explanation": "El cuaderno falla con TooManyRequestsForCapacity y HTTP código de respuesta 430, que muestra el límite de computación de Spark de la capacidad se ha alcanzado."
  },
  "DP700-ERR-002": {
-  "question": "Dos transacciones Fabric almacén de datos actualizan una tabla y golpean un conflicto de actualización de aislamiento instantánea. ¿Qué sucede?",
+  "question": "Dos transacciones de un almacén de Fabric actualizan la misma tabla y encuentran un conflicto de actualización con aislamiento de instantánea. ¿Qué transacción tiene éxito?",
   "optionA": "El primero en empezar",
-  "optionB": "El primero en comprometerse",
-  "optionC": "El último en comprometerse",
+  "optionB": "La primera que confirma la transacción",
+  "optionC": "La última que confirma la transacción",
   "optionD": "El que cambia menos filas",
-  "explanation": "En un conflicto de escritura la primera transacción para comprometer completa. Los otros se reenrollan con un error."
+  "explanation": "En un conflicto entre escrituras, la primera transacción que confirma sus cambios se completa. Las demás se revierten con un error."
  },
  "DP700-ERR-003": {
-  "question": "Un Dataflow Gen2 en una puerta de entrada no lee datos escenificados del punto final de análisis lakehouse SQL. ¿Qué puerto de salida hace que lea necesidad?",
+  "question": "Un Dataflow Gen2 con puerta de enlace falla al leer datos almacenados provisionalmente desde el punto de conexión de análisis SQL del lakehouse. ¿Qué puerto de salida requiere esa lectura?",
   "optionA": "TCP 443",
   "optionB": "TCP 445",
   "optionC": "TCP 1433",
   "optionD": "TCP 3389",
-  "explanation": "Leer datos escenificados a través del punto final de análisis lakehouse SQL necesita el puerto TCP 1433 en la puerta de entrada. Puerto 443 es lo que escribe al uso lakehouse."
+  "explanation": "Leer los datos provisionales mediante el punto de conexión de análisis SQL del lakehouse requiere el puerto TCP 1433 de salida en la puerta de enlace. Las escrituras en el lakehouse usan el puerto 443."
  },
  "DP700-ERR-004": {
   "question": "Cancela un refresco de Dataflow Gen2 mientras una consulta está escribiendo filas a su destino de datos. ¿Qué sucede con las filas escritas hasta ahora?",
-  "optionA": "Están rodados de vuelta",
-  "optionB": "Se mueven a una tabla de estancamiento",
-  "optionC": "Se eliminan en el próximo refrescante",
+  "optionA": "Se revierten",
+  "optionB": "Se mueven a una tabla de almacenamiento provisional",
+  "optionC": "Se eliminan en la siguiente actualización",
   "optionD": "Se quedan en el destino",
-  "explanation": "Cuando se cancela una actualización mientras una consulta se carga a un destino de datos, los datos escritos hasta el punto de cancelación se quedan disponibles. No se reenrolla."
+  "explanation": "Si se cancela una actualización mientras una consulta está cargando datos en un destino, los datos escritos hasta la cancelación permanecen disponibles. No se revierten."
  },
  "DP700-ERR-005": {
   "question": "Un atajo de base de datos KQL no puede crearse sobre una tabla con un asterisco en un nombre de columna. ¿Cuál es la solución?",
   "optionA": "Renombrar las columnas primero",
   "optionB": "Activa la aceleración de la consulta",
   "optionC": "Activar la disponibilidad de OneLake",
-  "optionD": "Cotizar el nombre entre paréntesis",
+  "optionD": "Escribir el nombre entre corchetes",
   "explanation": "Un atajo no puede ser creado sobre una tabla que tiene un asterisco en cualquier nombre de columna. Las columnas son renombradas antes de que se crea el atajo."
  },
  "DP700-ERR-006": {
@@ -1264,12 +1264,12 @@
   "explanation": "Los trabajos iniciados mediante canalizaciones, el programador o definiciones de trabajos de Spark se ponen en cola y se reintentan. Las ejecuciones interactivas y las que se solicitan mediante la API pública de cuadernos quedan fuera de la cola."
  },
  "DP700-ERR-007": {
-  "question": "¿Cuánto tiempo después de la presentación es un trabajo de Spark descontado de la cola?",
+  "question": "¿Cuánto tiempo después de enviarlo se retira un trabajo de Spark de la cola?",
   "optionA": "2 horas",
   "optionB": "12 horas",
   "optionC": "24 horas",
   "optionD": "72 horas",
-  "explanation": "Un trabajo de Spark queued se retira de la cola 24 horas después de la presentación y tiene que ser presentado a mano."
+  "explanation": "Un trabajo de Spark en cola se retira 24 horas después de enviarlo y debe volver a enviarse manualmente."
  },
  "DP700-ERR-008": {
   "question": "Una capacidad de Fabric está limitada por exceso de uso. ¿Qué sucede con un nuevo trabajo de Spark enviado por una canalización?",
@@ -1288,12 +1288,12 @@
   "explanation": "Los nombres de columna de un lakehouse admiten hasta 128 caracteres. Solo se permiten caracteres de palabra Unicode sin espacios. De lo contrario, la carga falla por un nombre de columna no válido."
  },
  "DP700-ERR-010": {
-  "question": "Un cuaderno falla con: El usuario requiere al menos permiso 'ReadAll' en el artefacto. ¿Qué artículo es leer o escribir?",
+  "question": "Un cuaderno falla con el mensaje: User requires at least 'ReadAll' permission on the artifact. ¿Qué elemento está leyendo o escribiendo?",
   "optionA": "Un almacén",
   "optionB": "Un lakehouse",
-  "optionC": "Un casa de eventos",
+  "optionC": "Un eventhouse",
   "optionD": "Un modelo semántico",
-  "explanation": "Ese error apunta a una definición cuaderno o Spark trabajo que lee o escribe un lakehouse sin el permiso de nivel de artículo que necesita."
+  "explanation": "Ese error indica que un cuaderno o una definición de trabajo de Spark lee o escribe un lakehouse sin el permiso de nivel de elemento requerido."
  },
  "DP700-ERR-011": {
   "question": "Una instrucción MERGE solo añade filas nuevas a una tabla de un almacén de Fabric. Otra transacción modifica la misma tabla al mismo tiempo. ¿Qué ocurre con MERGE?",
@@ -1320,12 +1320,12 @@
   "explanation": "Fabric Warehouse no soporta los desencadenantes. Sinónimos, consultas recursivas y vistas materializadas tampoco son compatibles."
  },
  "DP700-ERR-014": {
-  "question": "Un Dataflow Gen2 en una puerta de entrada falla cuando lee datos escenificados. ¿Qué rediseño es uno de los arreglos?",
-  "optionA": "Carga de puerta, luego una segunda puerta de entrada",
-  "optionB": "Carga de puerta de entrada, luego un flujo de datos solo en la nube",
+  "question": "Un Dataflow Gen2 con puerta de enlace falla al leer datos almacenados provisionalmente. ¿Qué rediseño puede resolverlo?",
+  "optionA": "Carga mediante puerta de enlace seguida de una segunda puerta de enlace",
+  "optionB": "Carga mediante puerta de enlace seguida de un flujo de datos solo en la nube",
   "optionC": "Copia rápida en cada consulta de puerta de entrada",
-  "optionD": "Consulta por puerta de entrada tabla",
-  "explanation": "Una solución es aterrizar los datos con el flujo de datos de la puerta de entrada y transformarlo en un segundo Dataflow Gen2 que sólo tiene conexiones de nube."
+  "optionD": "Una consulta por tabla de origen de la puerta de enlace",
+  "explanation": "Una solución consiste en cargar los datos mediante el flujo de datos de la puerta de enlace y transformarlos en un segundo Dataflow Gen2 que solo tenga conexiones en la nube."
  },
  "DP700-ERR-015": {
   "question": "Un Dataflow Gen2 tiene 6 consultas, y 2 usan una puerta de entrada. ¿Cuántos mueven datos a través de esa puerta?",
@@ -1341,7 +1341,7 @@
   "optionB": "24 horas",
   "optionC": "72 horas",
   "optionD": "8 horas",
-  "explanation": "Una evaluación de una sola consulta se limita a 8 horas. La cifra de 24 horas es el límite para un repaso completo de datos."
+  "explanation": "La evaluación de una sola consulta está limitada a 8 horas. La cifra de 24 horas es el límite de una actualización completa del flujo de datos."
  },
  "DP700-ERR-017": {
   "question": "¿Cuántas consultas y consultas escenificadas con un destino de salida puede un Dataflow Gen2 mantener, contados juntos?",
@@ -1352,7 +1352,7 @@
   "explanation": "Un Dataflow Gen2 admite como máximo 50 consultas en total entre las preparadas en el almacenamiento provisional y las que tienen un destino de salida."
  },
  "DP700-ERR-018": {
-  "question": "Una actividad web canalización falla con código de error 2001. ¿De qué tamaño pasó su salida de ejecución?",
+  "question": "Una actividad Web de canalización falla con el código de error 2001. ¿Aproximadamente qué tamaño superó su salida de ejecución?",
   "optionA": "256 KB",
   "optionB": "4 MB",
   "optionC": "16 MB",
@@ -1360,12 +1360,12 @@
   "explanation": "Una actividad Web falla con el código de error 2001 cuando su salida de ejecución es mayor que alrededor de 4 MB."
  },
  "DP700-ERR-019": {
-  "question": "Una actividad de copia falla en un archivo zip hecho con un algoritmo sin soporte. ¿Qué algoritmo debe ser re-cerrado con?",
+  "question": "Una actividad Copy falla al procesar un archivo ZIP creado con un algoritmo no compatible. ¿Con qué algoritmo debe volver a comprimirse?",
   "optionA": "deflate64",
   "optionB": "bzip2",
   "optionC": "deflate",
   "optionD": "LZMA",
-  "explanation": "La biblioteca de zip Data Factory admite deflate. Un archivo comprimido con deflate64 falla y se re-cipped con deflate."
+  "explanation": "La biblioteca ZIP de Data Factory admite deflate. Un archivo comprimido con deflate64 falla y debe volver a comprimirse con deflate."
  },
  "DP700-ERR-020": {
   "question": "¿Cuánto tiempo se mantienen los registros de fallos de ingestión de Eventhouse?",
@@ -1376,31 +1376,31 @@
   "explanation": "Los registros de fallos de ingestión de Eventhouse se mantienen durante 14 días."
  },
  "DP700-ERR-021": {
-  "question": "¿Qué fallas cubre el comando KQL.show ingestion failures?",
-  "optionA": "Fallos de gestión de la ingestión",
+  "question": "¿Qué fallos abarca el comando KQL .show ingestion failures?",
+  "optionA": "Fallos de los comandos de administración de ingesta",
   "optionB": "Fallos en cada etapa de ingestión",
   "optionC": "Fallos de consulta en la tabla",
   "optionD": "Fallos de comandos de exportación",
   "explanation": "El comando cubre fallos de los comandos de gestión de la ingestión de datos. No se incluyen fallos de otras etapas de ingestión."
  },
  "DP700-ERR-022": {
-  "question": "Una política de actualización de KQL lee una tabla externa Delta y sigue fallando en un desfase de esquemas. ¿Después de cuántos días consecutivos es la política apagada?",
+  "question": "Una directiva de actualización de KQL lee una tabla Delta externa y falla continuamente por una discrepancia de esquema. ¿Después de cuántos días consecutivos se desactiva la directiva?",
   "optionA": "1 día",
   "optionB": "7 días",
   "optionC": "3 días",
   "optionD": "14 días",
-  "explanation": "La política de actualización se desactiva automáticamente después de un error permanente, como un desfase de esquemas, dura siete días consecutivos."
+  "explanation": "La directiva de actualización se desactiva automáticamente después de que un error permanente, como una discrepancia de esquema, dure siete días consecutivos."
  },
  "DP700-ERR-023": {
-  "question": "La tabla de fuentes de un atajo tiene seguridad de nivel de fila de OneLake. ¿Qué hace un punto final de análisis SQL de modo delegado con el atajo?",
-  "optionA": "Bloques hileras que el usuario no puede ver",
+  "question": "La tabla de origen de un acceso directo tiene seguridad de nivel de fila de OneLake. ¿Qué hace con el acceso directo un punto de conexión de análisis SQL en modo delegado?",
+  "optionA": "Bloquea las filas que el usuario no puede ver",
   "optionB": "Devuelve cada fila sin filtrar",
-  "optionC": "Bloquea el atajo",
-  "optionD": "Devuelve una tabla vacío",
-  "explanation": "En modo de identidad delegado, se bloquea un atajo cuando su tabla de origen tiene seguridad de fila, columna o nivel de objeto definida en la seguridad OneLake."
+  "optionC": "Bloquea el acceso directo",
+  "optionD": "Devuelve una tabla vacía",
+  "explanation": "En modo de identidad delegada, se bloquea un acceso directo si su tabla de origen tiene seguridad de nivel de fila, columna u objeto definida en OneLake."
  },
  "DP700-ERR-024": {
-  "question": "Un atajo OneLake se niega debido a su nombre. ¿Qué dos caracteres prohíben los límites de acceso directo de Microsoft de nombres atajos?",
+  "question": "Se rechaza un acceso directo de OneLake debido a su nombre. ¿Qué dos caracteres prohíben los límites de nombres de accesos directos de Microsoft?",
   "optionA": "# y &",
   "optionB": "? y =",
   "optionC": "@ y !",
@@ -1408,12 +1408,12 @@
   "explanation": "No se permite un nombre de acceso directo, ruta de padre o ruta de destino que contenga un % o + carácter."
  },
  "DP700-OPT-001": {
-  "question": "Una capacidad Fabric ha comprado 128 Spark VCores. ¿Con estallido, hasta cuántos VCores pueden usar Spark trabajos?",
+  "question": "Una capacidad de Fabric tiene 128 núcleos virtuales de Spark adquiridos. Con la capacidad de ráfaga (bursting), ¿hasta cuántos núcleos virtuales pueden usar los trabajos de Spark?",
   "optionA": "384 VCores",
   "optionB": "192 VCores",
   "optionC": "256 VCores",
   "optionD": "512 VCores",
-  "explanation": "Bursting permite hasta 3 veces el Spark VCores comprado, y 128 x 3 = 384."
+  "explanation": "Bursting permite usar hasta tres veces los núcleos virtuales de Spark adquiridos: 128 × 3 = 384."
  },
  "DP700-OPT-002": {
   "question": "Una tabla KQL tiene un período de eliminación temporal de 56 días y una directiva de caché activa de 28 días. ¿Cuántos días de datos se pueden consultar?",
@@ -1424,23 +1424,23 @@
   "explanation": "Los últimos 28 días están en SSD y los 28 días anteriores en almacenamiento de acceso infrecuente. Se pueden consultar los 56 días completos."
  },
  "DP700-OPT-003": {
-  "question": "Una solicitud de portal VACUUM en un lakehouse tabla pide una retención de 3 días. Las propiedades Spark están en sus defectos. ¿Qué sucede?",
-  "optionA": "Archivos mayores de 3 días go",
-  "optionB": "Archivos mayores de 7 días go",
-  "optionC": "La solicitud no cumple",
+  "question": "Una solicitud VACUUM desde el portal para una tabla de un lakehouse solicita una retención de 3 días. Las propiedades de Spark tienen valores predeterminados. ¿Qué ocurre?",
+  "optionA": "Se eliminan los archivos con antigüedad superior a 3 días",
+  "optionB": "Se eliminan los archivos con antigüedad superior a 7 días",
+  "optionC": "Falla la solicitud",
   "optionD": "La tabla se compacta en su lugar",
   "explanation": "El umbral de retención predeterminado es de siete días. Las solicitudes de mantenimiento de portal y API con un intervalo más corto fallan por defecto."
  },
  "DP700-OPT-004": {
-  "question": "En queryinsights.exec_requests_history, que result_cache_hit value muestra que una consulta utilizó el cache del conjunto de resultados?",
+  "question": "En queryinsights.exec_requests_history, ¿qué valor de result_cache_hit muestra que una consulta utilizó la caché de conjunto de resultados?",
   "optionA": "0",
   "optionB": "1",
   "optionC": "3",
   "optionD": "2",
-  "explanation": "Un valor de 2 es un golpe de caché, 1 significa que la consulta creó el caché, y 0 significa caché no se aplica."
+  "explanation": "Un valor de 2 indica un acierto de caché, 1 significa que la consulta creó la caché y 0 indica que la caché no se aplicó."
  },
  "DP700-OPT-005": {
-  "question": "¿Cuántos columnas pueden CLUSTER BY definir agrupación de datos para un Fabric almacén de datos tabla?",
+  "question": "¿En cuántas columnas puede CLUSTER BY definir el agrupamiento de datos de una tabla de almacén de Fabric?",
   "optionA": "Uno a cuatro",
   "optionB": "Sólo uno",
   "optionC": "Uno a ocho",
@@ -1464,12 +1464,12 @@
   "explanation": "Para Spark, una unidad de capacidad equivale a dos Spark VCores, por lo que 64 unidades de capacidad dan 64 x 2 = 128 VCores."
  },
  "DP700-OPT-008": {
-  "question": "El estallido de nivel de trabajo está deshabilitado en una capacidad Fabric. ¿Puede Spark trabajos todavía utilizar los núcleos de estallido?",
-  "optionA": "Sí, pero sólo mientras no se busca otro trabajo",
+  "question": "El uso de ráfagas por trabajo está deshabilitado en una capacidad de Fabric. ¿Pueden los trabajos de Spark seguir usando los núcleos adicionales de ráfaga?",
+  "optionA": "Sí, pero únicamente mientras no haya otro trabajo en cola",
   "optionB": "No, todos los trabajos juntos permanecen dentro de los núcleos base",
-  "optionC": "No, los núcleos de la explosión se eliminan de la capacidad",
+  "optionC": "No, los núcleos de ráfaga se retiran de la capacidad",
   "optionD": "Sí, pero un trabajo solo se queda dentro de los núcleos base",
-  "explanation": "Con discapacidad de nivel de trabajo, un único trabajo de Spark está cubierto en el límite básico. Los núcleos de ráfagas permanecen disponibles para la capacidad, por lo que otros trabajos mantienen la sala de trabajo."
+  "explanation": "Con las ráfagas por trabajo deshabilitadas, un solo trabajo de Spark queda limitado a los núcleos base. Los núcleos de ráfaga siguen disponibles en la capacidad, por lo que otros trabajos conservan margen de recursos."
  },
  "DP700-OPT-009": {
   "question": "Autotune está apagado por defecto. ¿En qué ámbitos puede spark.ms.autotune.enabled=true encenderlo?",
@@ -1496,7 +1496,7 @@
   "explanation": "El caché inteligente está habilitado por defecto para los grupos Fabric Spark con un tamaño de caché del 50%. Libera los datos menos leídos cuando el caché se llena."
  },
  "DP700-OPT-012": {
-  "question": "La política de batidora de ingestión de Eventhouse predeterminada sella un lote a 500 artículos o 1 GB. ¿Cuál es su límite de tiempo?",
+  "question": "La directiva predeterminada de ingesta por lotes de Eventhouse cierra un lote cuando llega a 500 elementos o 1 GB. ¿Cuál es su límite de tiempo?",
   "optionA": "1 minuto",
   "optionB": "10 minutos",
   "optionC": "30 minutos",
@@ -1504,12 +1504,12 @@
   "explanation": "La política predeterminada sella un lote a 5 minutos, 500 artículos o 1 GB, lo que sea primero."
  },
  "DP700-OPT-013": {
-  "question": "Los eventos en espera tardan demasiado en ser consultables en un KQL tabla. ¿Cuál límite es el más eficaz para reducir ese retraso?",
-  "optionA": "El límite de tiempo de la política de batido",
-  "optionB": "El límite de la política de batido",
-  "optionC": "El límite de tamaño de la política de bateo",
-  "optionD": "La política de endurecimiento de la fila cuenta",
-  "explanation": "La forma más eficaz de controlar la latencia final a fin con la política de batido de ingestión es alterar su límite de tiempo, a nivel tabla. Los límites de elementos y tamaño también sellan un lote, pero el límite de tiempo es el único Microsoft nombres para latencia."
+  "question": "Los eventos en cola tardan demasiado en estar disponibles para consultas en una tabla KQL. ¿Qué límite es más eficaz reducir para disminuir ese retraso?",
+  "optionA": "Límite de tiempo de la directiva de ingesta por lotes",
+  "optionB": "Límite de elementos de la directiva de ingesta por lotes",
+  "optionC": "Límite de tamaño de la directiva de ingesta por lotes",
+  "optionD": "Recuento de filas de la directiva de particionamiento",
+  "explanation": "La manera más eficaz de controlar la latencia de extremo a extremo mediante la directiva de ingesta por lotes es modificar el límite de tiempo a nivel de tabla. Los límites de elementos y tamaño también cierran un lote, pero Microsoft identifica el límite de tiempo para controlar la latencia."
  },
  "DP700-OPT-014": {
   "question": "Una directiva de retención de KQL tiene habilitada la recuperación. ¿Cuánto tiempo se pueden recuperar los datos después de su eliminación temporal?",
@@ -1528,12 +1528,12 @@
   "explanation": "El nivel de rendimiento no puede cambiarse mientras que esos nodos están activos. Se desactivan primero y se reactivan después de la actualización."
  },
  "DP700-OPT-016": {
-  "question": "En un nuevo Fabric área de trabajo con ajustes predeterminados, ¿cuál es el estado de V-Order, y qué trabajo hace que favorezca?",
-  "optionA": "A favor de la labor de lectura",
-  "optionB": "Sobre, para favorecer el trabajo de escritura-pesada",
-  "optionC": "Sobre, para favorecer el trabajo de lectura-peso",
-  "optionD": "Fuera, para favorecer el trabajo de escritura-heavy",
-  "explanation": "V-Order está deshabilitado por defecto en nuevos espacios de trabajo para favorecer el trabajo de escritura-peso. Está habilitado para el trabajo de lectura-peso como consultas interactivas y tableros de instrumentos."
+  "question": "En un área de trabajo nueva de Fabric con configuración predeterminada, ¿cuál es el estado de V-Order y qué carga de trabajo favorece?",
+  "optionA": "Desactivado, para favorecer cargas intensivas en lectura",
+  "optionB": "Activado, para favorecer cargas intensivas en escritura",
+  "optionC": "Activado, para favorecer cargas intensivas en lectura",
+  "optionD": "Desactivado, para favorecer cargas intensivas en escritura",
+  "explanation": "V-Order está deshabilitado de forma predeterminada en áreas de trabajo nuevas para favorecer las cargas intensivas en escritura. Se habilita para cargas intensivas en lectura, como consultas interactivas y paneles."
  },
  "DP700-OPT-017": {
   "question": "Con el tamaño de archivo de destino adaptable, ¿qué tamaño de archivo es el objetivo de Fabric Spark para una tabla Delta bajo 10 GB?",
@@ -1544,31 +1544,31 @@
   "explanation": "Fabric Spark apunta 128 MB de archivos para tablas Delta bajo 10 GB y escala hasta 1 GB para tablas de más de 10 TB."
  },
  "DP700-OPT-018": {
-  "question": "¿Para qué escribir patrón en una tabla Delta, Microsoft lista optimiza escribir como comúnmente beneficioso?",
-  "optionA": "Grandes apéndices a una tabla no incluida",
-  "optionB": "MERGE ejecuta que tocan muchos archivos",
+  "question": "¿Para qué patrón de escritura de una tabla Delta indica Microsoft que Optimize write suele ser útil?",
+  "optionA": "Anexiones grandes a una tabla sin particiones",
+  "optionB": "Operaciones MERGE que afectan muchos archivos",
   "optionC": "Sobreescritura completa de una tabla no particionada",
-  "optionD": "Carga única a granel de datos preseleccionados",
-  "explanation": "Optimize write ayuda a la mayoría en tablas partidas, tablas con pequeñas inserciones frecuentes, y MERGE, UPDATE o DELETE operaciones que tocan muchos archivos."
+  "optionD": "Cargas masivas únicas de datos ordenados previamente",
+  "explanation": "Optimize write beneficia especialmente a tablas particionadas, tablas con pequeñas inserciones frecuentes y operaciones MERGE, UPDATE o DELETE que afectan muchos archivos."
  },
  "DP700-OPT-019": {
   "question": "¿Qué estadísticas puede crear un usuario a mano en un Fabric Warehouse?",
   "optionA": "Estadísticas de histogramas multicolumnas",
-  "optionB": "Estadísticas filtradas de un solo alumno",
-  "optionC": "Estadísticas de histogramas de un solo alumno",
+  "optionB": "Estadísticas filtradas de una sola columna",
+  "optionC": "Estadísticas de histograma de una sola columna",
   "optionD": "Estadísticas filtradas de varios columnas",
-  "explanation": "Los usuarios pueden crear y actualizar manualmente estadísticas de histogramas de un solo alumno. No se admiten estadísticas de varios alumnos."
+  "explanation": "Los usuarios pueden crear y actualizar manualmente estadísticas de histograma de una sola columna. No se admiten estadísticas de varias columnas."
  },
  "DP700-OPT-020": {
-  "question": "¿Cómo se establece el caché de resultado en un Fabric Warehouse antes de que alguien lo cambie?",
-  "optionA": "Descargue por defecto, configura por elemento",
-  "optionB": "Por defecto, se establece por espacio de trabajo",
-  "optionC": "De forma predeterminada, configurado por espacio de trabajo",
-  "optionD": "En función de predeterminado, establece por elemento",
-  "explanation": "El caché de resultados se activa por defecto en los puntos finales de análisis Fabric Warehouses y lakehouse SQL y se configura a nivel de elementos."
+  "question": "¿Cómo se configura la caché de conjuntos de resultados en un almacén de Fabric antes de realizar cambios?",
+  "optionA": "Desactivada de forma predeterminada, se configura por elemento",
+  "optionB": "Activada de forma predeterminada, se configura por área de trabajo",
+  "optionC": "Desactivada de forma predeterminada, se configura por área de trabajo",
+  "optionD": "Activada de forma predeterminada, se configura por elemento",
+  "explanation": "La caché de conjuntos de resultados está activada de forma predeterminada en almacenes de Fabric y puntos de conexión de análisis SQL de lakehouse, y se configura a nivel de elemento."
  },
  "DP700-OPT-021": {
-  "question": "¿Después de cuánto tiempo sin uso es un resultado Fabric almacén de datos caché ya no se reutiliza?",
+  "question": "¿Después de cuánto tiempo sin uso deja de reutilizarse un conjunto de resultados almacenado en caché de un almacén de Fabric?",
   "optionA": "24 horas",
   "optionB": "1 hora",
   "optionC": "12 horas",
@@ -1584,19 +1584,19 @@
   "explanation": "El agrupamiento de datos ayuda a repetidas consultas con filtros WHERE en las columnas agrupadas, ya que sólo los archivos que sostienen filas en el rango del filtro se escanean."
  },
  "DP700-OPT-023": {
-  "question": "Una actividad de copia tiene grado de paralelismo copiado fijado a 8. ¿Qué es ese límite de valor?",
-  "optionA": "Conexiones a la tienda de datos",
+  "question": "Una actividad Copy tiene Degree of copy parallelism establecido en 8. ¿Qué limita ese valor?",
+  "optionA": "Conexiones al almacén de datos",
   "optionB": "Unidades de capacidad para el funcionamiento",
-  "optionC": "Panes dentro de la actividad",
-  "optionD": "Actividades de copia se ejecutan de inmediato",
+  "optionC": "Hilos de ejecución dentro de la actividad",
+  "optionD": "Actividades Copy que se ejecutan simultáneamente",
   "explanation": "El grado de paralelismo de copia es el número máximo de hilos dentro de la actividad Copiar. Optimización de rendimiento inteligente es un entorno separado con los valores Auto, Estándar, Equilibrado o Máximo."
  },
  "DP700-OPT-024": {
-  "question": "El grado de paralelismo de copia se deja sin par en una actividad de copia. ¿En qué basa el servicio el ajuste de copia paralela para cada ejecución?",
+  "question": "Degree of copy parallelism no se establece en una actividad Copy. ¿En qué basa el servicio el ajuste de copia paralela para cada ejecución?",
   "optionA": "El tamaño de la capacidad y sus núcleos libres",
   "optionB": "La última duración de funcionamiento y recuento de filas",
-  "optionC": "La puerta de entrada CPU cuenta y memoria",
-  "optionD": "El par de destinatario fuente y el patrón de datos",
-  "explanation": "Cuando el ajuste se deja sin par, el servicio elige el ajuste de copia paralela para cada ejecución del par de destinación fuente y patrón de datos."
+  "optionC": "Número de CPU y memoria de la puerta de enlace",
+  "optionD": "Pareja de origen y destino y patrón de datos",
+  "explanation": "Si no se establece el parámetro, el servicio elige la configuración de copia paralela para cada ejecución según la pareja de origen y destino y el patrón de datos."
  }
 }

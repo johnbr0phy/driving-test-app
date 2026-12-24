@@ -1,154 +1,154 @@
 {
  "questions": {
   "CYSA-T1-001": {
-   "stem": "Durante los picos de tráfico el SIEM está perdiendo eventos de cortafuegos, y el cortafuegos envía sus registros como silog sobre UDP 514. ¿Qué cambio mejor detiene la pérdida?",
+   "stem": "Durante los picos de tráfico el SIEM pierde eventos del firewall, que envía sus registros mediante syslog sobre UDP 514. ¿Qué cambio evita mejor la pérdida?",
    "options": [
-    "Levantar la tala de cortafuegos para depurar",
-    "Enviar los eventos como trampas SNMP",
-    "Duración del período de retención SIEM",
-    "Enviar syslog sobre TCP con TLS"
+    "Elevar el nivel de registro del firewall a debug",
+    "Enviar eventos como traps de SNMP",
+    "Ampliar el período de retención del SIEM",
+    "Enviar syslog mediante TCP con TLS"
    ],
-   "explanation": "UDP no da garantía de entrega, por lo que los eventos se desploman silenciosamente cuando el coleccionista está ocupado; TCP añade reconocimiento y TLS protege los registros en tránsito. Un período de retención más largo mantiene los eventos almacenados más tiempo pero no hace nada para eventos que nunca llegaron."
+   "explanation": "UDP no garantiza la entrega, por lo que se descartan eventos silenciosamente cuando el recolector está ocupado; TCP añade confirmaciones de recepción y TLS protege los registros en tránsito. Una retención mayor conserva más tiempo los eventos almacenados, pero no recupera los que nunca llegaron."
   },
   "CYSA-T1-002": {
    "stem": "Los registros de proxy para una estación de trabajo muestran este patrón toda la tarde:\n\n$$\\begin{array}{l}\\texttt{13:02:10 10.1.2.15 GET cdn-sync.example/u 200 412 bytes}\\\\\\texttt{13:03:10 10.1.2.15 GET cdn-sync.example/u 200 409 bytes}\\\\\\texttt{13:04:11 10.1.2.15 GET cdn-sync.example/u 200 415 bytes}\\\\\\texttt{13:05:10 10.1.2.15 GET cdn-sync.example/u 200 411 bytes}\\end{array}$$\n\n¿Qué indica esto lo más probable?",
    "options": [
     "Un cliente NTP sincronizando su reloj",
-    "Un usuario streaming de vídeo en línea",
-    "Un trabajo de descarga de Windows Update",
+    "Un usuario reproduciendo video en línea",
+    "Una tarea de descarga de Windows Update",
     "Comunicaciones periódicas con el servidor de mando y control"
    ],
-   "explanation": "Las pequeñas solicitudes de casi el mismo tamaño a un dominio a intervalos fijos son la firma clásica de la comprobación de malware con su controlador. Streaming y actualizaciones descargas mueven mucho más datos, y NTP utiliza UDP 123, no solicitudes web."
+   "explanation": "Solicitudes pequeñas de tamaño casi idéntico a un dominio a intervalos fijos son la señal clásica de malware que se comunica periódicamente con su controlador. La transmisión de video y las descargas de actualizaciones mueven muchos más datos; NTP utiliza UDP 123, no solicitudes web."
   },
   "CYSA-T1-003": {
-   "stem": "Un análisis semanal sin autenticar de la granja del servidor de Windows informa sólo unos pocos hallazgos bajos, pero la propia auditoría del equipo de parche muestra docenas de actualizaciones de seguridad perdidas en los mismos servidores. ¿Qué debe cambiar el analista para que el análisis vea lo que la auditoría ve?",
+   "stem": "Un análisis semanal no autenticado de una granja de servidores de Windows informa de pocos hallazgos de baja gravedad, pero la auditoría del equipo de parches muestra decenas de actualizaciones de seguridad faltantes en los mismos servidores. ¿Qué debe cambiar el analista para que el análisis detecte lo mismo que la auditoría?",
    "options": [
-    "Programar el escaneo fuera de horarios de negocios",
-    "Mueva el escáner en el servidor VLAN",
-    "Ampliar el escaneo a los 65.535 puertos TCP",
-    "Scan con una cuenta de servicio login"
+    "Programar el análisis fuera del horario laboral",
+    "Mover el escáner a la VLAN de servidores",
+    "Ampliar el análisis a los 65 535 puertos TCP",
+    "Realizar el análisis iniciando sesión con una cuenta de servicio"
    ],
-   "explanation": "Un escáner credencializado entra y lee parches instalados, valores de registro y versiones de archivos, que un escáner remoto no puede ver. El escanear más puertos todavía sólo muestra lo que cada servicio expone sobre la red."
+   "explanation": "Un análisis con credenciales inicia sesión y lee los parches instalados, valores del registro y versiones de archivos que un análisis remoto no puede ver. Analizar más puertos sigue mostrando solo lo que cada servicio expone en la red."
   },
   "CYSA-T1-004": {
    "stem": "Un hallazgo lleva este vector:\n$$\\begin{array}{l}\\texttt{CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H}\\end{array}$$\n¿Qué descripción coincide?",
    "options": [
-    "Remote, login de administrador, sin acción de usuario",
-    "Remoto, sin login, sin acción de usuario",
-    "Física, sin login, sin acción de usuario",
-    "Local, sin login, un usuario debe hacer clic"
+    "Remoto, inicio de sesión de administrador, sin acción de usuario",
+    "Remoto, sin inicio de sesión, sin acción de usuario",
+    "Físico, sin inicio de sesión, sin acción de usuario",
+    "Local, sin inicio de sesión, el usuario debe hacer clic"
    ],
-   "explanation": "AV:N es red (remote), PR:N significa que no se requieren privilegios y UI:N significa que ningún usuario tiene que hacer nada, con un alto impacto en los tres de C, I y A, que puntua 9.8. AV:L sería local y AV:P acceso físico."
+   "explanation": "AV:N significa red (remoto), PR:N indica que no se requieren privilegios y UI:N que el usuario no debe realizar ninguna acción. El impacto es alto en confidencialidad, integridad y disponibilidad (C, I y A), lo que da una puntuación de 9,8. AV:L sería local y AV:P acceso físico."
   },
   "CYSA-T1-005": {
    "stem": "Un analista etiqueta una alerta EDR con el identificador T1059.001 por lo que se alinea con un catálogo compartido de tácticas y técnicas adversarias. ¿Qué marco utiliza identificadores como este?",
    "options": [
     "OSSTMM",
     "MITRE ATT&CK",
-    "Ciberma de asesinato",
-    "Modelo de diamante"
+    "Cyber Kill Chain",
+    "Modelo del Diamante"
    ],
-   "explanation": "MITRE ATT limitadaCK numera cada técnica y sub-técnica (T1059.001 es PowerShell bajo el Comando y el Interpretador de Escrituras). La cadena de Ciber Kill tiene siete fases nombradas pero no identificadores de técnica."
+   "explanation": "MITRE ATT&CK numera cada técnica y subtécnica (T1059.001 es PowerShell dentro de Command and Scripting Interpreter). Cyber Kill Chain tiene siete fases con nombre, pero no identificadores de técnicas."
   },
   "CYSA-T1-006": {
-   "stem": "Un analista elimina una unidad de un portátil comprometido y lo entrega al laboratorio forense. ¿Qué registro muestra a cada persona que sostuvo el disco, cuándo y por qué?",
+   "stem": "Un analista extrae una unidad de almacenamiento de un portátil comprometido y la entrega al laboratorio forense. ¿Qué registro muestra quién tuvo la unidad, cuándo y por qué?",
    "options": [
-    "Plazo de entrada",
-    "Evidencia de hah log",
-    "la notificación legal",
-    "Formulario de custodia"
+    "Cronología del ticket de incidente",
+    "Registro de hashes de evidencia",
+    "Aviso de retención legal",
+    "Formulario de cadena de custodia"
    ],
-   "explanation": "Un formulario de cadena de custodia documenta cada transferencia de evidencia, con nombres, tiempos y propósito, para que las pruebas puedan ser inalteradas. Un registro de hash prueba que los datos no son cambiados pero no quién lo maneja."
+   "explanation": "Un formulario de cadena de custodia documenta cada transferencia de evidencia con nombres, horas y propósito para demostrar que no fue manipulada. Un registro de hashes demuestra que los datos no han cambiado, pero no quién los manejó."
   },
   "CYSA-T1-007": {
-   "stem": "El CIO pide al equipo de vulnerabilidad que decida si el riesgo está aumentando y dónde gastar el próximo trimestre. ¿Qué informe se ajusta a este lector?",
+   "stem": "El CIO pide al equipo de vulnerabilidades un informe mensual para decidir si aumenta el riesgo y dónde invertir el próximo trimestre. ¿Qué informe corresponde a su público?",
    "options": [
-    "Una lista por hospedaje de parches y versiones desaparecidos",
-    "Tendencias de riesgo y exposiciones superiores por unidad de negocio",
-    "El escáner crudo CSV ordenados por dirección IP",
-    "Una exportación completa de cada hallazgo con salida de plugin"
+    "Lista de parches y versiones faltantes por host",
+    "Tendencias de riesgos y principales exposiciones por unidad de negocio",
+    "CSV sin procesar del escáner ordenado por dirección IP",
+    "Exportación completa de cada hallazgo con salida de complementos"
    ],
-   "explanation": "Los ejecutivos necesitan tendencias, riesgos y las pocas exposiciones que impulsan las decisiones, no detalles técnicos. Listas de parches per-host se adaptan a los administradores del sistema, que hacen la fijación."
+   "explanation": "Los ejecutivos necesitan tendencias, riesgos y las pocas exposiciones determinantes para decidir, no detalles técnicos. Las listas de parches por host sirven a los administradores de sistemas que realizan las correcciones."
   },
   "CYSA-T1-008": {
    "stem": "El CEO quiere una vista de una página del incidente de ransomware de la semana pasada antes de una reunión de la junta. ¿Qué pertenece al resumen ejecutivo?",
    "options": [
-    "Notas desmontables de malware y listas de IoC",
-    "Notas de cambio y números de tickets de cada analista",
-    "Cada evento de registro en el tiempo de incidentes completos",
-    "Repercusiones, situación y decisiones institucionales necesarias"
+    "Notas de desensamblado de malware y listas de IoC",
+    "Notas de turno y números de tickets de cada analista",
+    "Cada evento de registro de la cronología completa del incidente",
+    "Impacto en el negocio, estado y decisiones necesarias"
    ],
-   "explanation": "Un resumen ejecutivo indica lo que pasó, lo que costó el negocio, donde están las cosas y lo que los líderes deben decidir. Detalle técnico como IoCs y eventos de registro va en el cuerpo o apéndices."
+   "explanation": "Un resumen ejecutivo indica qué pasó, cuánto costó al negocio, cuál es la situación y qué deben decidir los líderes. Los detalles técnicos, como IoC y eventos de registro, van en el cuerpo o apéndices."
   },
   "CYSA-T1-009": {
-   "stem": "Mientras se construye un timeline de incidentes, un analista ve que cada evento del servidor web aparece unos 7 minutos después del evento de firewall coincidente. Ambos dispositivos se registran en UTC. ¿Cuál es la causa más probable?",
+   "stem": "Al construir la cronología de un incidente, un analista observa que cada evento del servidor web aparece unos 7 minutos después del evento correspondiente del firewall. Ambos dispositivos registran en UTC. ¿Cuál es la causa más probable?",
    "options": [
-    "El servidor web rota sus registros por hora",
-    "El analizador SIEM utiliza el formato equivocado",
-    "Los anfitriones no utilizan ninguna fuente común de NTP",
-    "Los registros de cortafuegos a otra instalación"
+    "El servidor web rota sus registros cada hora",
+    "El analizador del SIEM usa un formato incorrecto",
+    "Los hosts no utilizan una fuente NTP común",
+    "El firewall usa otra categoría de registro (facility)"
    ],
-   "explanation": "Un desplazamiento constante de unos minutos entre dispositivos que ambos se conectan a UTC es la deriva del reloj, que una fuente NTP compartida previene. Un error de zona horaria se mostraría como horas enteras, y un parser o ajuste de instalaciones no cambiaría cada vez más en los mismos minutos."
+   "explanation": "Un desfase constante de pocos minutos entre dispositivos que registran en UTC es una deriva de reloj, que se evita con una fuente NTP común. Un error de zona horaria aparecería en horas enteras y el analizador o una configuración de facility no desplazaría todas las marcas de tiempo los mismos minutos."
   },
   "CYSA-T1-010": {
-   "stem": "Coincide cada patrón de tráfico visto en los registros de cortafuegos a la actividad que más probable muestra.",
+   "stem": "Relaciona cada patrón de tráfico de los registros del firewall con la actividad que indica con mayor probabilidad.",
    "rows": [
-    "Una fuente, muchos puertos, un objetivo",
-    "Una fuente, un puerto, muchos objetivos",
-    "Muchas fuentes inundan un objetivo",
+    "Un origen, muchos puertos, un destino",
+    "Un origen, un puerto, muchos destinos",
+    "Muchos orígenes inundan un destino",
     "Pequeñas solicitudes periódicas a un dominio"
    ],
    "columns": [
     "Comunicación periódica (beaconing)",
-    "Barrer el host",
-    "Escaneos de puerto",
+    "Barrido de hosts",
+    "Análisis de puertos",
     "DDoS"
    ],
-   "explanation": "Un puerto de escaneo sonda muchos puertos en un host, mientras que un barrido comprueba un puerto a través de muchos anfitriones para encontrar sistemas en vivo. Una inundación de muchas fuentes es un DDoS, y pequeñas peticiones a un ritmo fijo sugieren el pavonado."
+   "explanation": "Un análisis de puertos sondea varios puertos de un host, mientras que un barrido comprueba un puerto de varios hosts para encontrar sistemas activos. Una inundación desde muchos orígenes es un DDoS y las solicitudes pequeñas a intervalos fijos indican comunicaciones periódicas (beaconing)."
   },
   "CYSA-T1-011": {
    "stem": "El personal de ventas trabaja desde casa y se conecta a la VPN sólo unos minutos a la semana, por lo que el análisis semanal de red casi nunca encuentra sus laptops en línea. ¿Qué enfoque da datos de vulnerabilidad actual para estos portátiles?",
    "options": [
-    "Escaneo basado en agentes en cada portátil",
-    "Un sensor pasivo en el interruptor de núcleo",
-    "Un escaneo externo de la puerta de entrada VPN",
-    "Un escáner credencializado del centro de datos"
+    "Análisis mediante agente en cada portátil",
+    "Un sensor pasivo en el switch central",
+    "Un análisis externo de la puerta de enlace VPN",
+    "Un análisis autenticado desde el centro de datos"
    ],
-   "explanation": "Un agente se ejecuta en el ordenador portátil en sí mismo, lo evalúa en un horario donde sea y informa cuando el siguiente tiene una conexión. Un escáner de red, credencializado o no, sólo llega a los anfitriones que están en línea cuando se ejecuta."
+   "explanation": "Un agente se ejecuta en el propio portátil, lo evalúa según una programación esté donde esté y comunica los resultados cuando vuelva a tener conexión. Un análisis de red, autenticado o no, solo alcanza hosts en línea cuando se ejecuta."
   },
   "CYSA-T1-012": {
-   "stem": "CVSS v4.0 dejó caer la métrica de Scope que v3.1 usó para fallas cuyo impacto llega más allá del componente vulnerable. ¿Cómo expresa v4.0 ese impacto en su lugar?",
+   "stem": "CVSS v4.0 eliminó la métrica Scope que v3.1 usaba para vulnerabilidades cuyo impacto va más allá del componente vulnerable. ¿Cómo expresa v4.0 ese impacto ahora?",
    "options": [
-    "La métrica de seguridad suplementaria",
-    "Las métricas del sistema subsiguiente",
-    "Requisitos de ataque métrica",
-    "La métrica de la madurez de explotación"
+    "Métrica suplementaria Safety",
+    "Métricas Subsequent System",
+    "Métrica Attack Requirements",
+    "Métrica Exploit Maturity"
    ],
-   "explanation": "CVSS v4.0 divide el impacto en métricas Vulnerable System (VC, VI, VA) y Subsequent System (SC, SI, SA), que reemplazan el Alcance. Requisitos de Ataque es una nueva métrica de explotabilidad, y la madurez de Exploit se encuentra en el grupo de amenazas."
+   "explanation": "CVSS v4.0 divide el impacto en métricas Vulnerable System (VC, VI, VA) y Subsequent System (SC, SI, SA), que sustituyen a Scope. Attack Requirements es una métrica nueva de explotabilidad y Exploit Maturity pertenece al grupo de amenazas."
   },
   "CYSA-T1-013": {
-   "stem": "Un analista registra una intrusión con el modelo Diamante: un grupo conocido, un troyán de acceso remoto personalizado, un VPS alquilado utilizado para el comando y el control, y el servidor de archivos del departamento de finanzas. ¿Cuál vértice es el troyán de acceso remota?",
+   "stem": "Un analista registra una intrusión con el Modelo del Diamante: un grupo conocido, un troyano de acceso remoto personalizado, un VPS alquilado usado para mando y control, y el servidor de archivos del departamento de finanzas. ¿Qué vértice representa el troyano de acceso remoto?",
    "options": [
     "Víctima",
     "Adversario",
     "Capacidad",
     "Infraestructura"
    ],
-   "explanation": "En el Modelo Diamante la capacidad es la herramienta o técnica que el adversario utiliza, aquí el troyán. El VPS alquilado es el vertex de infraestructura, los medios de entregar y controlar la capacidad."
+   "explanation": "En el Modelo del Diamante, la capacidad es la herramienta o técnica utilizada por el adversario, aquí el troyano. El VPS alquilado es el vértice de infraestructura, el medio de entregar y controlar la capacidad."
   },
   "CYSA-T1-014": {
-   "stem": "Un analista en un servidor Linux en vivo tiene tiempo para capturar sólo una fuente de evidencia antes de que el negocio desactive el servidor. ¿Cuál debe ser capturado?",
+   "stem": "Un analista en un servidor Linux en funcionamiento solo tiene tiempo para capturar una fuente de evidencia antes de que la empresa apague el servidor. ¿Cuál debe capturar?",
    "options": [
-    "Archivos en /var/log",
-    "Registros de SIEM fuera del anfitrión",
+    "Archivos de /var/log",
+    "Registros del SIEM almacenados fuera del host",
     "Memoria del sistema (RAM)",
-    "La imagen del disco local"
+    "Imagen del disco local"
    ],
-   "explanation": "RAM se pierde en el power-off y mantiene procesos de funcionamiento, conexiones de red y claves, por lo que se captura primero. El disco y sus archivos de registro sobreviven apagado, y los registros SIEM ya se almacenan en otros lugares."
+   "explanation": "La RAM se pierde al apagar el equipo y contiene procesos en ejecución, conexiones de red y claves, así que se captura primero. El disco y sus registros sobreviven al apagado y los registros del SIEM están almacenados en otro lugar."
   },
   "CYSA-T1-015": {
-   "stem": "Un firewall registra una conexión de salida a las 18:20 UTC. La estación de trabajo que lo hizo registrar el tiempo local en una zona que es UTC menos 5 horas, sin ningún ahorro de luz en efecto. A qué hora del día (24 horas de reloj) muestra la misma conexión el registro de la estación de trabajo? Introduzca el número solamente.",
-   "explanation": "El tiempo local es UTC menos 5 horas, por lo que 18:20 UTC es 13:20 en la estación de trabajo. Normalizar cada fuente a UTC en el SIEM evita esta clase de conversión de mano durante una investigación."
+   "stem": "Un firewall registra una conexión saliente a las 18:20 UTC. La estación de trabajo que la realizó registra la hora local en una zona UTC menos 5 horas, sin horario de verano. ¿A qué hora del día (reloj de 24 horas) registra esa conexión la estación de trabajo? Escribe solo el número.",
+   "explanation": "La hora local es UTC menos 5 horas, así que las 18:20 UTC son las 13:20 en la estación de trabajo. Normalizar cada fuente a UTC en el SIEM evita realizar estas conversiones manuales durante una investigación."
   },
   "CYSA-T1-016": {
    "stem": "Una alerta de control de acceso a la red informa de una nueva dirección MAC en una sala de conferencias, y su prefijo de proveedor pertenece a un fabricante de ordenadores de una sola tabla de la empresa nunca compra. ¿Qué debe hacer el analista primero para localizarla?",

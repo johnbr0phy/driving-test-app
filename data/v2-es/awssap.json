@@ -155,8 +155,8 @@
    ]
   },
   "SAP-T1-016": {
-   "stem": "Una firma funciona Aurora, DynamoDB y ElastiCache para Valkey en las instancias de generación actual y puede cambiar motores de base de datos este año. ¿Qué compromiso cubre los tres?",
-   "explanation": "Los planes de ahorro de bases de datos cubren Aurora, RDS, DynamoDB, ElastiCache para Valkey y otros servicios de bases de datos bajo un compromiso por hora para un período de un año, en generación 7 y instancias más nuevas. Las instancias de la BD reservadas cubren únicamente RDS y Aurora, y los Savings Plans de costos cubren EC2, Fargate y Lambda.",
+   "stem": "Una firma utiliza Aurora, DynamoDB y ElastiCache para Valkey en instancias de generación actual y podría cambiar de motores de bases de datos este año. ¿Qué compromiso cubre los tres?",
+   "explanation": "Database Savings Plans cubre Aurora, RDS, DynamoDB, ElastiCache para Valkey y otros servicios de bases de datos mediante un único compromiso por hora durante un año, con instancias de generación 7 y posteriores. Las instancias de base de datos reservadas solo cubren RDS y Aurora, y Compute Savings Plans cubre EC2, Fargate y Lambda.",
    "options": [
     "Instancias reservadas de base de datos de RDS",
     "EC2 Instance Savings Plans",
@@ -165,133 +165,133 @@
    ]
   },
   "SAP-T1-017": {
-   "stem": "Un equipo de migración precarga el objetivo de una exportación consistente. La fuente admite CDC desde un tiempo de inicio personalizado y se conoce el cronograma de exportación. ¿Cómo configurar DMS para los restantes escritos?",
-   "explanation": "Iniciar CDC en el punto representado por la exportación. Comenzar ahora evitaría las escrituras de intervención. Repetir la carga es innecesaria para el objetivo precargado.",
+   "stem": "Un equipo de migración precargó el destino a partir de una exportación coherente. El origen admite CDC desde un momento de inicio personalizado y se conoce la marca de tiempo de la exportación. ¿Cómo debe configurar DMS para las escrituras restantes?",
+   "explanation": "Inicia CDC en el punto representado por la exportación. Empezar ahora omitiría las escrituras intermedias. Repetir la carga no es necesario para el destino precargado.",
    "options": [
-    "CDC sólo desde el horario actual",
-    "Carga completa más CDC del cronograma de exportación",
-    "CDC sólo desde el cronograma de exportación",
-    "Carga completa más CDC desde el horario actual"
+    "Solo CDC desde la marca de tiempo actual",
+    "Carga completa más CDC desde la marca de tiempo de la exportación",
+    "Solo CDC desde la marca de tiempo de la exportación",
+    "Carga completa más CDC desde la marca de tiempo actual"
    ]
   },
   "SAP-T1-018": {
-   "stem": "Un proceso en una cuenta de herramientas se despliega a una cuenta de producción que debe leer los artefactos. ¿Qué debe encriptar la tienda de artefactos?",
-   "explanation": "El CodePipeline de cuenta cruzada necesita una clave KMS gestionada por el cliente cuya política otorga el acceso a la otra cuenta, además de una política de bucket y un papel de cuenta cruzada. Aliases resuelve sólo en la cuenta de propiedad, por lo que el canalización debe utilizar el ID clave o ARN.",
+   "stem": "Una canalización de una cuenta de herramientas despliega en una cuenta de producción que debe leer los artefactos. ¿Qué debe cifrar el almacén de artefactos?",
+   "explanation": "CodePipeline entre cuentas necesita una clave de KMS administrada por el cliente cuya política conceda acceso a la otra cuenta, además de una política del bucket y un rol entre cuentas. Los alias solo se resuelven en la cuenta propietaria, así que la canalización debe usar el ID o el ARN de la clave.",
    "options": [
-    "Key alias shared by name",
-    "Cifrado por defecto de bucket SSE-S3",
-    "Clave KMS gestionada por el cliente",
-    "AWS gestionado clave para Amazon S3"
+    "Alias de clave compartido por nombre",
+    "Cifrado predeterminado SSE-S3 del bucket",
+    "Clave de KMS administrada por el cliente",
+    "Clave administrada por AWS para Amazon S3"
    ]
   },
   "SAP-T1-019": {
-   "stem": "Un modelo de CPU recibe llamadas raras, rebosantes, tolera los inicios del frío y los calladores esperan cada respuesta. ¿Qué opción cuesta menos?",
-   "explanation": "Inferencia sin servidor escala a cero entre las ráfagas y las facturas por uso, que se adapta a las lagunas ociosas cuando el frío comienza son aceptables. Inferencia asincrona también puede escalar a cero, pero que cola las solicitudes y escribe resultados a S3 en lugar de responder en la misma llamada.",
+   "stem": "Un modelo que utiliza CPU recibe llamadas poco frecuentes en ráfagas, admite arranques en frío y los clientes esperan cada respuesta. ¿Qué opción cuesta menos?",
+   "explanation": "Serverless Inference escala a cero entre ráfagas y factura según el uso, lo que se adapta a períodos de inactividad cuando los arranques en frío son aceptables. Asynchronous Inference también puede escalar a cero, pero pone las solicitudes en cola y escribe los resultados en S3 en lugar de responder en la misma llamada.",
    "options": [
-    "Punto final multimodelo en las instancias de GPU",
-    "Punto final de inferencia sin servidor",
-    "Punto final en tiempo real en una instancia",
-    "Punto final de referencia inferencia asincrono"
+    "Punto de conexión multimodelo en instancias GPU",
+    "Punto de conexión de Serverless Inference",
+    "Punto de conexión en tiempo real en una instancia",
+    "Punto de conexión de Asynchronous Inference"
    ]
   },
   "SAP-T1-020": {
-   "stem": "Los equipos de 60 cuentas crean VPCs. ¿Cómo pueden cada uno obtener un CIDR no superpuesto de rangos aprobados automáticamente?",
-   "explanation": "Amazon VPC IPAM asigna CIDRs de los grupos por reglas de negocio, y cuando IPAM está integrado con AWS Organizations un grupo se puede compartir con RAM para que otras cuentas destinen VPC CIDRs de él. Una regla de Config sólo encuentra superposiciones después de que el VPCs ya exista.",
+   "stem": "Los equipos de 60 cuentas crean VPC. ¿Cómo puede cada uno obtener automáticamente un CIDR que no se solape con otros, a partir de rangos aprobados?",
+   "explanation": "Amazon VPC IPAM asigna CIDR desde grupos de direcciones según reglas empresariales. Cuando IPAM se integra con AWS Organizations, un grupo puede compartirse mediante RAM para que otras cuentas asignen sus CIDR de VPC desde él. Una regla de Config solo detecta solapamientos después de que las VPC existan.",
    "options": [
-    "Grupos IPAM compartidas a través de AWS RAM",
-    "Listas de prefijo compartidas a cada cuenta",
-    "Regla de Config que marca cualquier solapamiento",
+    "Grupos de direcciones IPAM compartidos mediante AWS RAM",
+    "Listas de prefijos compartidas con cada cuenta",
+    "Regla de Config que señala cualquier solapamiento",
     "Lista de CIDR guardada en Parameter Store"
    ]
   },
   "SAP-T1-021": {
-   "stem": "Un proveedor asume roles en miles de cuentas de clientes. ¿Qué condición de confianza detiene a un cliente dirigiendo al proveedor en la cuenta de otro?",
-   "explanation": "El ID externo debe ser único entre los clientes del proveedor y controlado por el proveedor, por lo que otro cliente no puede cambiar el ID que envía el proveedor. Un ID elegido por el cliente o compartido puede ser copiado, y estrechar el principal al papel del proveedor no ayuda porque ese papel es el adjunto.",
+   "stem": "Un proveedor asume roles en miles de cuentas de clientes. ¿Qué condición de confianza impide que un cliente induzca al proveedor a acceder a la cuenta de otro?",
+   "explanation": "El ID externo debe ser único entre los clientes del proveedor y estar bajo su control, de forma que otro cliente no pueda cambiar el ID que envía el proveedor. Un ID elegido por el cliente o compartido puede copiarse; limitar la entidad principal al rol del proveedor no ayuda porque dicho rol es el delegado.",
    "options": [
     "Un ID externo compartido por todos los clientes",
-    "Principal limitándose a la función de proveedor ARN",
-    "ID externo expedido por el proveedor por cliente",
-    "ID elegido por el cliente el proveedor envía"
+    "Entidad principal limitada al ARN del rol del proveedor",
+    "ID externo emitido por el proveedor para cada cliente",
+    "ID elegido por el cliente que envía el proveedor"
    ]
   },
   "SAP-T1-022": {
    "stem": "Un equipo de auditoría debe implementar las mismas reglas y remediaciones de AWS Config a cada cuenta. ¿Qué enfoque funciona?",
    "explanation": "Un paquete de conformidad contiene reglas de Config y acciones de remediación como una unidad, y paquetes personalizados pueden ser desplegados en una organización. Un agregador sólo da una visión de sólo lectura de las cuentas de origen; no puede implementar reglas en ellas.",
    "options": [
-    "Security Lake fuente personalizada",
-    "Reglas empujadas a través de un agregador",
-    "Paquete de conformidad de la Organización",
-    "Normas de Config compartidas a través de RAM"
+    "Fuente personalizada de Security Lake",
+    "Reglas distribuidas mediante un agregador",
+    "Paquete de conformidad de la organización",
+    "Reglas de Config compartidas mediante RAM"
    ]
   },
   "SAP-T1-023": {
-   "stem": "Una liberación de Lambda debe mover el 10% del tráfico, esperar, luego mover el resto, y volver por sí mismo si una alarma dispara. ¿Qué cabe?",
-   "explanation": "Una configuración canaria CodeDeploy cambia una parte de tráfico, espera, luego cambia el resto, y puede volver a rodar cuando una alarma CloudWatch dispara. Los turnos lineales son iguales en un temporizador, un alias ponderado solo no tiene ningún voltaje de alarma, y un canario de API Gateway se promueve a mano después de comprobar sus métricas.",
+   "stem": "Una versión nueva de Lambda debe trasladar el 10 % del tráfico, esperar, trasladar después el resto y revertirse automáticamente si se activa una alarma. ¿Qué opción es adecuada?",
+   "explanation": "Una configuración canaria de CodeDeploy traslada una parte definida del tráfico, espera y traslada el resto; puede revertir el despliegue cuando se activa una alarma de CloudWatch. El despliegue lineal traslada porciones iguales a intervalos regulares, un alias ponderado por sí solo no tiene reversión por alarma y un canario de API Gateway se promueve manualmente tras comprobar sus métricas.",
    "options": [
-    "Implementación lineal con CodeDeploy en el alias",
-    "CodeDeploy canary on the alias",
-    "alias ponderados actualizados por un script",
-    "API Gateway canario en el escenario"
+    "Despliegue lineal de CodeDeploy sobre el alias",
+    "Despliegue canario de CodeDeploy sobre el alias",
+    "Alias ponderado actualizado por un script",
+    "Despliegue canario de API Gateway en la etapa"
    ]
   },
   "SAP-T1-024": {
-   "stem": "Los eventos IoT desencadenan 50.000 flujos de trabajo ídempotentes por segundo, cada uno menos de un minuto. Los remitentes sólo necesitan confirmación de la puesta en marcha. ¿Qué tipo Step Functions se adapta a esta carga de trabajo?",
-   "explanation": "La factura de flujos de trabajo Express por cuenta de ejecución, duración y memoria y traje de procesamiento de eventos de alto volumen que se ejecuta hasta cinco minutos. El tipo asincrónico confirma sólo que el flujo de trabajo comenzó, que se ajusta a un remitente que no espera; el tipo sincronizado mantiene al callador hasta que el flujo de trabajo termina. Standard workflows bill por estado de transición, que crece rápidamente en este volumen.",
+   "stem": "Los eventos de IoT desencadenan 50 000 flujos de trabajo idempotentes por segundo, cada uno de menos de un minuto. Los remitentes solo necesitan confirmación de inicio. ¿Qué tipo de Step Functions se adapta a esta carga de trabajo?",
+   "explanation": "Los flujos Express facturan según el número de ejecuciones, la duración y la memoria; son adecuados para un gran volumen de eventos que tardan hasta cinco minutos. El tipo asíncrono solo confirma que el flujo se inició, lo que sirve a un remitente que no espera; el síncrono mantiene al solicitante a la espera hasta el fin del flujo. Standard factura por transición de estado, lo que crece rápidamente con este volumen.",
    "options": [
     "Asynchronous Express",
-    "Estándar con un estado de mapa",
+    "Standard con un estado Map",
     "Synchronous Express",
     "Standard"
    ]
   },
   "SAP-T1-025": {
-   "stem": "Las características dejan un monolito a la vez. Las solicitudes de cada función móvil URL deben alcanzar su nuevo servicio. ¿Qué cabe?",
-   "explanation": "El patrón de higuera estrangulador pone un proxy como API Gateway delante del monolito y recorre cada uno de los caminos de API de la característica movida al nuevo servicio, mientras que otras llamadas todavía llegan al monolito. Registros y diales de tráfico de pesos se dividen tráfico por parte, no por vía URL, y la falla de origen sólo cambia cuando la falla primaria.",
+   "stem": "Las funcionalidades se extraen de un monolito una a una. Las solicitudes a las rutas URL de cada funcionalidad trasladada deben llegar a su nuevo servicio. ¿Qué opción es adecuada?",
+   "explanation": "El patrón strangler fig coloca un proxy, como API Gateway, frente al monolito y dirige las rutas de API de cada funcionalidad trasladada al nuevo servicio, mientras las demás llamadas siguen llegando al monolito. Los registros ponderados y controles de tráfico reparten solicitudes por proporciones, no por ruta URL, y la conmutación por error de origen solo actúa cuando falla el primario.",
    "options": [
-    "Grupo de fallas de origen CloudFront",
+    "Grupo de conmutación por error de orígenes de CloudFront",
     "Rutas proxy en API Gateway",
-    "Global Accelerator traffic dials",
-    "Registros de peso Route 53"
+    "Controles de distribución de tráfico de Global Accelerator",
+    "Registros ponderados de Route 53"
    ]
   },
   "SAP-T1-026": {
-   "stem": "Los desarrolladores pueden crear roles para sus propias funciones de Lambda. ¿Cómo se puede aprovechar lo que esos roles pueden hacer alguna vez?",
-   "explanation": "Una condición iam:PermissionsBoundary puede forzar cada papel que los desarrolladores crean para llevar un límite de permisos aprobado, que establece los permisos máximos que las políticas de identidad pueden otorgar. Un SCP negando CreateRole bloquea por completo la delegación en lugar de capping.",
+   "stem": "Los desarrolladores pueden crear roles para sus propias funciones Lambda. ¿Cómo se limita lo que esos roles pueden llegar a hacer?",
+   "explanation": "Una condición iam:PermissionsBoundary puede obligar a que cada rol creado por desarrolladores tenga un límite de permisos aprobado, que establece los permisos máximos que pueden conceder las políticas de identidad. Una SCP que deniegue CreateRole bloquea por completo la delegación en vez de limitarla.",
    "options": [
-    "Límites obligatorios de permisos",
-    "validación de políticas Access Analyzer",
-    "SCP negando iam:CreateRole",
-    "Política de sesión en el registro del desarrollador"
+    "Límite de permisos obligatorio",
+    "Validación de políticas de Access Analyzer",
+    "SCP que deniega iam:CreateRole",
+    "Política de sesión al iniciar sesión el desarrollador"
    ]
   },
   "SAP-T1-027": {
-   "stem": "Los pasos de orden Python en Lambda deben poner un punto de control y esperar días para su aprobación sin pagar por el computo ocioso. ¿Qué cabe?",
+   "stem": "Los pasos de un pedido en Python en Lambda deben guardar puntos de control y esperar días una aprobación sin pagar por cómputo inactivo. ¿Qué opción es adecuada?",
    "explanation": "Las funciones duraderas guardan el estado de cada paso, reanudan la ejecución después de una interrupción y pueden durar hasta un año. Las esperas suspenden la ejecución sin cargos de cómputo. Los flujos Express se detienen a los cinco minutos y la concurrencia aprovisionada mantiene los entornos preparados con un costo adicional.",
    "options": [
-    "Lambda reservada concurrencia",
-    "Step Functions Expreso de flujo de trabajo",
-    "Lambda funciones duraderas con esperas",
-    "Lambda provisioned concurrency"
+    "Concurrencia reservada de Lambda",
+    "Flujo de trabajo Express de Step Functions",
+    "Funciones duraderas de Lambda con esperas",
+    "Concurrencia aprovisionada de Lambda"
    ]
   },
   "SAP-T1-028": {
-   "stem": "Los grupos de EKS en 30 cuentas deben ejecutar sólo imágenes aprobadas por un equipo central. Los equipos locales pueden extraer de cualquier registro. Las imágenes alteradas o no aprobadas deben ser rechazadas en el despliegue, y la aprobación de una imagen debe ser revocable. ¿Qué cabe?",
-   "explanation": "Las firmas de un perfil central de AWS Signer permiten que un controlador de admisión revise el origen de cada imagen y la integridad en el despliegue, y revocar una firma hace que la validación posterior falle. El escaneo busca vulnerabilidades, no aprobación. Etiquetas inmutables detienen una etiqueta siendo sobrescrito en ese repositorio, y un SCP en los límites de los permisos de IAM, por lo que ninguno detiene un grupo que ejecuta una imagen de otro registro.",
+   "stem": "Los clústeres de EKS de 30 cuentas deben ejecutar solo imágenes aprobadas por un equipo central. Los equipos locales pueden descargar imágenes de cualquier registro. Las imágenes alteradas o no aprobadas deben rechazarse durante el despliegue, y la aprobación de una imagen debe poder revocarse. ¿Qué opción es adecuada?",
+   "explanation": "Las firmas de un perfil central de AWS Signer permiten que un controlador de admisión compruebe el origen y la integridad de cada imagen al desplegarla, y revocar una firma hace que la validación posterior falle. El análisis busca vulnerabilidades, no aprobaciones. Las etiquetas inmutables impiden sobrescribir una etiqueta en ese repositorio y una SCP sobre las subidas limita permisos de IAM; ninguna de las dos impide que un clúster ejecute una imagen de otro registro.",
    "options": [
-    "Mejora de la exploración en cada cuenta, con canalizaciones que se detienen en los hallazgos severos",
-    "Etiquetas inmutables en un registro central, con replicación a cada cuenta",
-    "SCP en todas las cuentas, con impulsos de imagen permitidos sólo para el papel central de construcción",
-    "Perfil de AWS Signer en una cuenta central, con cheques en la entrada de la pod"
+    "Análisis mejorado en cada cuenta, con canalizaciones que se detienen ante hallazgos graves",
+    "Etiquetas inmutables en un registro central con replicación a cada cuenta",
+    "SCP en todas las cuentas que permite subir imágenes solo al rol central de compilación",
+    "Perfil de AWS Signer en una cuenta central, con comprobaciones durante la admisión de pods"
    ]
   },
   "SAP-T1-029": {
-   "stem": "Las cuentas de Workload ejecutan aplicaciones en subnets compartidos desde una cuenta de red. ¿Quién puede agregar una ruta?",
-   "explanation": "En VPC compartir el propietario crea y administra subnets, tablas de ruta, ACLs de red y gateways. Los participantes pueden describir tablas de ruta pero no pueden crear, eliminar o asociarlas; gestionan sólo sus propios recursos, como instancias y grupos de seguridad.",
+   "stem": "Las cuentas de carga de trabajo ejecutan aplicaciones en subredes compartidas desde una cuenta de red. ¿Quién puede añadir una ruta?",
+   "explanation": "Al compartir una VPC, el propietario crea y administra subredes, tablas de rutas, ACL de red y puertas de enlace. Los participantes pueden describir las tablas de rutas, pero no crearlas, eliminarlas ni asociarlas; administran solo sus propios recursos, como instancias y grupos de seguridad.",
    "options": [
     "Cualquier participante con acceso a RAM",
-    "Participante, en su propia tabla de ruta",
-    "Cuenta de gestión de la org",
-    "Sólo la cuenta de propietario de VPC"
+    "Un participante, en su propia tabla de rutas",
+    "Cuenta de administración de la organización",
+    "Solo la cuenta propietaria de la VPC"
    ]
   },
   "SAP-T1-030": {
@@ -299,98 +299,98 @@
    "explanation": "La base se coloca primero. Un peso de cero Fargate luego deja Spot como el único proveedor con peso para tareas adicionales. Un peso positivo Fargate lo mantendría en esa distribución.",
    "options": [
     "Fargate peso 2. Spot base 2, peso 1",
-    "Base de Fargate 2, peso 0. Peso de mancha 1",
-    "Fargate base 0, peso 1. peso en el punto 2",
-    "Fargate base 2, peso 1. peso en el punto 1"
+    "Fargate base 2, peso 0. Spot peso 1",
+    "Fargate base 0, peso 1. Spot peso 2",
+    "Fargate base 2, peso 1. Spot peso 1"
    ]
   },
   "SAP-T1-031": {
-   "stem": "Una región de recuperación debe servir al tráfico inmediatamente después de un desastre, por menos de una copia completa. ¿Qué estrategia?",
-   "explanation": "La espera de calor mantiene una copia de trabajo a escala baja pero funcionando completamente, por lo que puede tomar tráfico a la vez y luego escalar. La luz piloto no puede servir solicitudes hasta que los servidores se enciendan.",
+   "stem": "Una región de recuperación debe atender tráfico de inmediato tras un desastre, con un costo inferior al de una copia completa. ¿Qué estrategia es adecuada?",
+   "explanation": "Warm standby mantiene una copia reducida pero plenamente operativa, para que pueda atender tráfico de inmediato y luego ampliar su capacidad. Pilot light no puede responder solicitudes hasta que se inicien los servidores.",
    "options": [
-    "Retroceder y restaurar",
-    "Multi-site active/active",
-    "Armada caliente",
-    "Luz piloto"
+    "Copia de seguridad y restauración",
+    "Activo/activo en varios sitios",
+    "Reserva activa reducida (warm standby)",
+    "Luz piloto (pilot light)"
    ]
   },
   "SAP-T1-032": {
    "stem": "Las cargas de trabajo no críticas necesitan Direct Connect que sobrevive la falla del dispositivo pero no la pérdida de ubicación. ¿Qué modelo cuesta menos?",
-   "explanation": "El modelo de desarrollo y prueba utiliza conexiones separadas en dispositivos separados en un lugar, protegiendo contra la falla del dispositivo pero no fallo de ubicación. Alta y máxima resiliencia añadir ubicaciones y costo para sobrevivir una pérdida de ubicación.",
+   "explanation": "El modelo de desarrollo y pruebas utiliza conexiones separadas en dispositivos distintos de una sola ubicación, lo que protege frente al fallo de dispositivos, pero no de la ubicación. Los modelos de alta y máxima resiliencia añaden ubicaciones y costo para sobrevivir a la pérdida de una ubicación.",
    "options": [
-    "Dos sitios con respaldo VPN",
-    "Modelo de desarrollo y prueba",
+    "Dos ubicaciones con respaldo VPN",
+    "Modelo de desarrollo y pruebas",
     "Modelo de resiliencia máxima",
-    "Modelo de alta resistencia"
+    "Modelo de alta resiliencia"
    ]
   },
   "SAP-T1-033": {
-   "stem": "Los socios pueden permitir sólo dos IPs fijos, y el tráfico debe cambiar rápidamente a otra Región en el fracaso. ¿Qué cabe?",
-   "explanation": "Global Accelerator ofrece dos direcciones IPv4 de cualquiercast estática y redirige el tráfico de una vez a puntos finales saludables en la próxima región más cercana. Las políticas Route 53 cambian las respuestas DNS a direcciones regionales, por lo que los socios de IPs deben permitir que el listado cambie durante la falla.",
+   "stem": "Los socios solo pueden incluir dos IP fijas en su lista de permitidas y el tráfico debe cambiar rápidamente a otra región en caso de fallo. ¿Qué opción es adecuada?",
+   "explanation": "Global Accelerator proporciona dos direcciones IPv4 anycast estáticas y redirige inmediatamente el tráfico a puntos de conexión en buen estado de la siguiente región más cercana. Las políticas de Route 53 cambian las respuestas DNS a direcciones regionales, por lo que las IP que los socios deben incluir en sus listas cambiarían durante la conmutación por error.",
    "options": [
-    "Registros de la ruta de latencia Route 53",
-    "Puntos finales de AWS Global Accelerator",
+    "Registros de enrutamiento basado en latencia de Route 53",
+    "Puntos de conexión de AWS Global Accelerator",
     "Direcciones Elastic IP en un NLB por región",
-    "Registros de fallos Route 53"
+    "Registros de conmutación por error de Route 53"
    ]
   },
   "SAP-T1-034": {
-   "stem": "Un equipo debe marcar miles de respuestas RAG para la corrección, con una razón escrita para cada puntuación y sin revisores del personal. ¿Qué debe utilizar?",
-   "explanation": "Amazon Bedrock Evaluations ofrece LLM-as-a-juez, donde un segundo modelo marca cada respuesta y explica la puntuación, y apoya la evaluación RAG para bases de conocimiento. Un trabajo programático compute métricas sin razones por respuesta, y un trabajo de trabajadores humanos necesita su propio personal.",
+   "stem": "Un equipo debe evaluar la exactitud de miles de respuestas de RAG, con una justificación escrita para cada puntuación y sin revisores humanos de la empresa. ¿Qué debe usar?",
+   "explanation": "Amazon Bedrock Evaluations ofrece LLM-as-a-judge, donde un segundo modelo puntúa cada respuesta y explica la puntuación, y admite la evaluación RAG de bases de conocimiento. Un trabajo programático calcula métricas sin justificar cada respuesta; uno con revisores humanos requiere personal propio.",
    "options": [
-    "Bedrock LLM-as-a-juudge evaluation",
-    "Detectación de anomalías en CloudWatch",
-    "Trabajo de evaluación de los trabajadores humanos",
-    "Trabajo de evaluación del modelo programático"
+    "Evaluación LLM-as-a-judge de Bedrock",
+    "Detección de anomalías de CloudWatch",
+    "Trabajo de evaluación por revisores humanos",
+    "Trabajo de evaluación programática de modelos"
    ]
   },
   "SAP-T1-035": {
-   "stem": "Los Pods en un grupo EKS funcionan sólo en Fargate y necesitan permisos AWS distintos por cuenta de servicio, sin claves a largo plazo. ¿Qué cabe?",
-   "explanation": "Los roles de IAM para las cuentas de servicio utilizan el proveedor OIDC del clúster para dar a cada cuenta de servicio Kubernetes su propio papel y credenciales temporales, y trabajan para las pods en Fargate. EKS Pod Identity no necesita ningún proveedor OIDC, pero sólo admite las pods en las instancias de Linux EC2. Un papel de ejecución de pods compartidos no separa permisos por cuenta de servicio.",
+   "stem": "Los pods de un clúster de EKS se ejecutan solo en Fargate y necesitan permisos de AWS distintos por cuenta de servicio, sin claves de larga duración. ¿Qué opción es adecuada?",
+   "explanation": "Los roles de IAM para cuentas de servicio utilizan el proveedor OIDC del clúster para dar a cada cuenta de servicio de Kubernetes su propio rol y credenciales temporales, y funcionan con pods de Fargate. EKS Pod Identity no necesita un proveedor OIDC, pero solo admite pods en instancias Linux de EC2. Un rol de ejecución de pods compartido no separa los permisos por cuenta de servicio.",
    "options": [
-    "Un papel de ejecución de pods compartido",
-    "Teclas de acceso en secretos de Kubernetes",
-    "Funciones de la IAM para las cuentas de servicios",
-    "EKS Asociación de Identidad Pod"
+    "Un rol de ejecución de pods compartido",
+    "Claves de acceso en secretos de Kubernetes",
+    "Roles de IAM para cuentas de servicio",
+    "Asociaciones de EKS Pod Identity"
    ]
   },
   "SAP-T1-036": {
-   "stem": "Los eventos de la cuenta A llegan a un autobús en la cuenta B, y una regla los envía al autobús de la cuenta C. Nada llega a C. ¿Qué lo arregla?",
-   "explanation": "Las reglas en los autobuses de eventos por defecto y Classic no entregan eventos que una cuenta de recepción se envía a una tercera cuenta, por lo que la cuenta A debe enviar directamente al autobús de C. La política de autobuses de C sólo otorga permiso y no puede hacer el trabajo de reenvío de B.",
+   "stem": "Los eventos de la cuenta A llegan a un bus de la cuenta B y una regla de este los reenvía al bus de la cuenta C. Nada llega a C. ¿Qué lo soluciona?",
+   "explanation": "Las reglas en los buses de eventos predeterminados y Classic no entregan eventos que una cuenta receptora reenvía a una tercera cuenta, así que la cuenta A debe enviarlos directamente al bus de C. La política del bus de C solo concede permisos y no puede hacer que funcione el reenvío de B.",
    "options": [
-    "Añadir una regla en A que apunta el autobús de C",
-    "Enciende un archivo en el autobús de B",
-    "Permitir la cuenta B en la política de autobuses de C",
-    "Añadir el ID de la cuenta de C a la regla de B"
+    "Añadir una regla en A que tiene como destino el bus de C",
+    "Activar un archivo en el bus de B",
+    "Permitir la cuenta B en la política del bus de C",
+    "Añadir el ID de la cuenta C a la regla de B"
    ]
   },
   "SAP-T1-037": {
-   "stem": "Las flotas EC2 en 40 cuentas y tres Regiones necesitan un horario de parche con la menor configuración. ¿Qué cabe?",
-   "explanation": "Una política de parche Quick Setup puede escanear e instalar en un programa para todas las cuentas y Regiones en una organización desde una configuración. Host Management sólo puede escanear con la línea de referencia predeterminada, y ventanas de mantenimiento y Patch ahora cada objetivo un solo par cuenta-región.",
+   "stem": "Las flotas de EC2 de 40 cuentas y tres regiones necesitan una única programación de parches con la menor configuración posible. ¿Qué opción es adecuada?",
+   "explanation": "Una política de parches de Quick Setup permite analizar e instalar según una programación para todas las cuentas y regiones de una organización desde una sola configuración. Host Management solo puede analizar con la línea base predeterminada, y cada ventana de mantenimiento y Patch now se dirige a un único par de cuenta y región.",
    "options": [
-    "Política de parche en Configuración rápida",
+    "Política de parches de Quick Setup",
     "Ventana de mantenimiento en cada cuenta",
-    "Gestión de Host en Configuración rápida",
-    "Patch ahora en cada cuenta-Región"
+    "Host Management de Quick Setup",
+    "Patch now en cada par de cuenta y región"
    ]
   },
   "SAP-T1-038": {
    "stem": "Una granja de renderización corre Capacidad Spot en muchos tipos de instancias. ¿Qué estrategia de asignación recomienda AWS para la mayoría de las cargas de trabajo?",
-   "explanation": "La capacidad de precio-optimizada escoge los grupos más baratas que también tienen la capacidad más libre, por lo que disminuye tanto los costos como las interrupciones. el precio más bajo puede aumentar las interrupciones, y las estrategias optimizadas para la capacidad no pesan el precio.",
+   "explanation": "price-capacity-optimized elige los grupos de instancias con menor precio entre los que tienen más capacidad disponible, reduciendo tanto costos como interrupciones. lowest-price puede aumentar las interrupciones, mientras que las estrategias optimizadas por capacidad no consideran el precio.",
    "options": [
-    "optimización de la capacidad de precios",
-    "precio más bajo",
-    "capacidad optimizada",
-    "de la capacidad óptima"
+    "price-capacity-optimized",
+    "lowest-price",
+    "capacity-optimized",
+    "capacity-optimized-prioritized"
    ]
   },
   "SAP-T1-039": {
-   "stem": "Los servidores locales necesitan protección en AWS con replicación continua de nivel de bloque, soporte barato y posterior revés. ¿Qué servicio se ajusta?",
-   "explanation": "Elastic Disaster Recovery replica servidores a un subnet de área de estadificación de bajo costo, lanza instancias de recuperación en minutos y soporta simulacros de falla. MGN utiliza replicación similar pero se construye para la migración y la reducción de una sola vía, no recuperación continua y retroceso.",
+   "stem": "Los servidores locales necesitan protección en AWS con replicación continua a nivel de bloques, reserva de bajo costo y retorno posterior al entorno original. ¿Qué servicio es adecuado?",
+   "explanation": "Elastic Disaster Recovery replica servidores en una subred de preparación de bajo costo, inicia instancias de recuperación en minutos y admite simulacros de retorno al entorno original (failback). MGN utiliza una replicación similar, pero está diseñado para migrar y realizar una transición en un solo sentido, no para recuperación continua y retorno.",
    "options": [
-    "Replicación AWS Transform MGN",
-    "Tareas programadas AWS DataSync",
-    "AWS Backup con copia de la sección",
+    "Replicación de AWS Transform MGN",
+    "Tareas programadas de AWS DataSync",
+    "AWS Backup con copia entre regiones",
     "AWS Elastic Disaster Recovery"
    ]
   },
@@ -398,10 +398,10 @@
    "stem": "Una cuenta de operaciones debe consultar métricas, registros y trazas en cuentas de carga de trabajo vinculadas en una sola Región. ¿Cuál función CloudWatch soporta los tres?",
    "explanation": "La observabilidad de cuenta cruzada CloudWatch hace que las métricas, registros y trazas estén disponibles juntas en cuentas vinculadas en una Región. Una suscripción o panel de control para una señal no proporciona ese alcance combinado.",
    "options": [
-    "Suscripciones de registros de cuentas cruzadas",
-    "Paneles métricos de venta cruzada",
-    "Visibilidad de venta cruzada",
-    "Acciones de alarma cruzadas"
+    "Suscripciones a registros entre cuentas",
+    "Paneles de métricas entre cuentas",
+    "Observabilidad entre cuentas",
+    "Acciones de alarma entre cuentas"
    ]
   },
   "SAP-T1-041": {

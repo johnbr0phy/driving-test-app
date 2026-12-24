@@ -1,37 +1,37 @@
 {
  "questions": {
   "PL900-T1-001": {
-   "stem": "El equipo de campo de Contoso necesita una aplicación de teléfono de código bajo con un diseño arrastrar y soltar que lee de SharePoint y SQL Server. ¿Qué tipo de aplicación se ajusta?",
+   "stem": "El equipo de campo de Contoso necesita una aplicación móvil de poco código con diseño de arrastrar y soltar que lee datos de SharePoint y SQL Server. ¿Qué tipo de aplicación es adecuado?",
    "options": [
-    "Sitio de las Power Pages",
+    "Sitio de Power Pages",
     "Aplicación de lienzo",
-    "Flujo de proceso de negocios",
+    "Flujo de proceso de negocio",
     "Aplicación basada en modelos"
    ],
-   "explanation": "Las aplicaciones de Canvas comienzan desde una superficie de diseño en blanco, conectan a cientos de fuentes de datos y pueden diseñarse para teléfonos."
+   "explanation": "Las aplicaciones de lienzo comienzan con una superficie de diseño en blanco, se conectan a cientos de orígenes de datos y pueden diseñarse para teléfonos."
   },
   "PL900-T1-002": {
-   "stem": "En un agente que utiliza orquestación generativa, ¿qué lee el agente para decidir cuándo se ajusta a la petición de un usuario?",
+   "stem": "En un agente que usa orquestación generativa, ¿qué lee el agente para decidir cuándo un tema es adecuado para una solicitud del usuario?",
    "options": [
     "La descripción del tema",
-    "El tema sólo dispara frases",
-    "El tema es el nombre de archivo YAML",
-    "El tema es nombres de nodos"
+    "Solo las frases desencadenadoras del tema",
+    "El nombre del archivo YAML del tema",
+    "Los nombres de los nodos del tema"
    ],
-   "explanation": "Con orquestación generativa cada tema tiene una descripción que le dice al agente su propósito. La orquestación clásica coincide con frases disparadoras en su lugar."
+   "explanation": "Con orquestación generativa, cada tema tiene una descripción que indica al agente su propósito. La orquestación clásica, en cambio, hace coincidir frases desencadenadoras."
   },
   "PL900-T1-003": {
-   "stem": "Fabrikam necesita una tabla Dataverse que muestra filas de una Azure SQL Database en el momento de ejecución, sin copiar los datos en Dataverse. ¿Qué tipo de tabla se ajusta?",
+   "stem": "Fabrikam necesita una tabla de Dataverse que muestre filas de Azure SQL Database en tiempo de ejecución, sin copiar datos a Dataverse. ¿Qué tipo de tabla es adecuado?",
    "options": [
-    "Standard",
+    "Estándar",
     "Actividad",
     "Virtual",
-    "Elástico"
+    "Elástica"
    ],
    "explanation": "Una tabla virtual tiene columnas cuyos datos provienen de una fuente externa, como Azure SQL Database, cuando la aplicación se ejecuta."
   },
   "PL900-T1-004": {
-   "stem": "Fabrikam quiere un informe enviado por correo electrónico todos los lunes en 9:00 a. m. ¿Qué tipo de flujo de nube debe crear un fabricante?",
+   "stem": "Fabrikam quiere que se envíe un informe por correo electrónico todos los lunes a las 9 a. m. ¿Qué tipo de flujo de nube debe crear el creador de aplicaciones?",
    "options": [
     "Instantáneo",
     "Escritorio",
@@ -41,24 +41,24 @@
    "explanation": "Los flujos de nube programados se ejecutan a una hora determinada o de forma periódica mediante el desencadenador Recurrence."
   },
   "PL900-T1-005": {
-   "stem": "En un flujo que se envía a los Equipos cuando su administrador le envía un correo electrónico, ¿qué parte es el correo electrónico que llega?",
+   "stem": "En un flujo que publica en Teams cuando tu gerente te envía un correo electrónico, ¿qué parte es el correo electrónico entrante?",
    "options": [
-    "El gatillo",
+    "El desencadenador",
     "Una condición",
     "Una conexión",
     "Una acción"
    ],
-   "explanation": "Un desencadenante es el evento que inicia un flujo; las acciones son lo que el flujo hace después, como el posting a los Equipos."
+   "explanation": "Un desencadenador es el evento que inicia un flujo; las acciones son lo que el flujo hace después, como publicar en Teams."
   },
   "PL900-T1-006": {
-   "stem": "Contoso quiere un lugar de no producción para probar cambios, con la capacidad de copiar y restablecerlo, antes de llegar a la aplicación en vivo. ¿Qué tipo de medio ambiente encaja?",
+   "stem": "Contoso quiere un entorno que no sea de producción para probar cambios, con la capacidad de copiarlo y restablecerlo antes de llevarlos a la aplicación en producción. ¿Qué tipo de entorno es adecuado?",
    "options": [
-    "Espacio aislado",
+    "Espacio aislado (Sandbox)",
     "Prueba",
     "Producción",
-    "Fallo"
+    "Predeterminado"
    ],
-   "explanation": "Los entornos de Sandbox son entornos de no producción con características como copia y reseteo, utilizados para el desarrollo y pruebas."
+   "explanation": "Los entornos de espacio aislado son entornos que no son de producción, con características como copia y restablecimiento, que se utilizan para desarrollo y pruebas."
   },
   "PL900-T1-007": {
    "stem": "Fabrikam quiere que clientes fuera de la empresa registren productos para el servicio de garantía en un sitio web que lee y escribe filas Dataverse. ¿Qué producto cabe?",
@@ -68,17 +68,17 @@
     "Power Automate",
     "Power Pages"
    ],
-   "explanation": "Power Pages es la plataforma de código bajo para sitios web de negocios externos, y sus sitios utilizan los mismos datos Dataverse que el resto de Power Platform."
+   "explanation": "Power Pages es la plataforma de poco código para sitios web empresariales orientados a usuarios externos. Sus sitios utilizan los mismos datos de Dataverse que el resto de Power Platform."
   },
   "PL900-T1-008": {
    "stem": "¿Dónde ve un administrador una lista de los agentes de la organización, de Microsoft, partners y equipos internos, con el propietario, uso y riesgos de cada agente?",
    "options": [
-    "Temas Página en Copilot Studio",
-    "Página de Medios en el centro de administración de Power Platform",
-    "Área de soluciones en Power Apps",
-    "Registro de agentes en el centro de administración Microsoft 365"
+    "Página Temas en Copilot Studio",
+    "Página Entornos del centro de administración de Power Platform",
+    "Área de soluciones de Power Apps",
+    "Registro de agentes del centro de administración de Microsoft 365"
    ],
-   "explanation": "El registro de agentes de Microsoft Agent 365 vive en el centro de administración de Microsoft 365 y lista agentes con sus propietarios, uso y riesgos."
+   "explanation": "El registro de agentes de Microsoft Agent 365 se encuentra en el centro de administración de Microsoft 365 y enumera agentes con sus propietarios, uso y riesgos."
   },
   "PL900-T1-009": {
    "stem": "¿Qué plataforma de datos requiere una aplicación basada en modelos?",
@@ -88,7 +88,7 @@
     "Libros de trabajo de Excel",
     "Listas SharePoint"
    ],
-   "explanation": "Las aplicaciones basadas en modelos se construyen en un modelo de datos en Dataverse; sin Dataverse no se puede crear una. Las aplicaciones de Canvas pueden utilizar muchas fuentes a través de conectores."
+   "explanation": "Las aplicaciones basadas en modelos se crean sobre un modelo de datos de Dataverse; sin Dataverse no es posible crear una. Las aplicaciones de lienzo pueden utilizar numerosas fuentes mediante conectores."
   },
   "PL900-T1-010": {
    "stem": "¿Qué nodo en un tema le pide al cliente algo y almacena la respuesta en una variable?",
@@ -98,62 +98,62 @@
     "Redirección",
     "Mensaje"
    ],
-   "explanation": "Un nodo de preguntas hace al cliente una pregunta y salva la respuesta. Los nodos del mensaje sólo envían texto, y la rama de los nodos de condición."
+   "explanation": "Un nodo Pregunta formula una pregunta al cliente y guarda la respuesta. Los nodos Mensaje solo envían texto y los nodos Condición crean bifurcaciones."
   },
   "PL900-T1-011": {
-   "stem": "Coincide cada descripción con el tipo de aplicación.",
+   "stem": "Relaciona cada descripción con el tipo de aplicación.",
    "rows": [
-    "El fabricante diseña el control de diseño por control",
-    "Receptivo y accesible automáticamente",
-    "La mayoría de la distribución viene de los formularios y vistas que agrega",
-    "Construido en el Código de Visual Studio con React y ejecuta en Power Platform"
+    "El creador diseña el diseño de pantalla control por control",
+    "Adaptable y accesible automáticamente",
+    "La mayor parte del diseño procede de los formularios y vistas que se agregan",
+    "Se crea en Visual Studio Code con React y se ejecuta en Power Platform"
    ],
    "columns": [
     "Aplicación de lienzo",
     "Aplicación basada en modelos",
     "Aplicación de código"
    ],
-   "explanation": "Las aplicaciones de Canvas proporcionan control de diseño completo, las aplicaciones basadas en modelos derivan su interfaz de componentes y son sensibles por defecto, y las aplicaciones de código se construyen en un IDE código-primer."
+   "explanation": "Las aplicaciones de lienzo ofrecen control total del diseño, las aplicaciones basadas en modelos derivan su interfaz de componentes y son adaptables de forma predeterminada, y las aplicaciones de código se crean en un IDE centrado en código."
   },
   "PL900-T1-012": {
-   "stem": "¿Cuál de estas tablas Dataverse fuera de la caja es una tabla de actividad, con un tema, tiempo de inicio, fecha y duración debida?",
+   "stem": "¿Cuál de estas tablas de Dataverse incluidas de forma predeterminada es una tabla de actividad, con asunto, hora de inicio, fecha de vencimiento y duración?",
    "options": [
     "Contacto",
     "Cuenta",
     "Unidad de negocio",
-    "Teléfono"
+    "Llamada telefónica"
    ],
-   "explanation": "Tablas de actividades rastrean acciones que podría poner en un calendario. Nombramiento, correo electrónico, llamada telefónica y tarea son tablas de actividad, y sólo un usuario o equipo pueden poseerlas. Cuenta y contacto son tablas estándar."
+   "explanation": "Las tablas de actividad registran acciones que podrían incluirse en un calendario. Cita, correo electrónico, llamada telefónica y tarea son tablas de actividad, y solo pueden pertenecer a un usuario o equipo. Cuenta y contacto son tablas estándar."
   },
   "PL900-T1-013": {
-   "stem": "Adventure Works debe introducir datos en una antigua aplicación de finanzas con terminal que no tiene API. ¿Qué capacidad Power Automate se ajusta?",
+   "stem": "Adventure Works debe introducir datos en una antigua aplicación financiera basada en terminal que no tiene API. ¿Qué capacidad de Power Automate es adecuada?",
    "options": [
-    "Corrientes de nube programadas",
-    "Corrientes de procesos institucionales",
-    "Corrientes de nube instantánea",
-    "Corrientes de escritorio"
+    "Flujos de nube programados",
+    "Flujos de proceso de negocio",
+    "Flujos de nube instantáneos",
+    "Flujos de escritorio"
    ],
-   "explanation": "Los flujos de escritorio traen automatización de procesos robótica a Power Automate y pueden trabajar con aplicaciones heredadas como los emuladores de terminales a través de su interfaz de usuario."
+   "explanation": "Los flujos de escritorio aportan automatización robótica de procesos a Power Automate y pueden trabajar con aplicaciones heredadas, como los emuladores de terminal, a través de su interfaz de usuario."
   },
   "PL900-T1-014": {
-   "stem": "¿Qué disparador utiliza un flujo de nube programado?",
+   "stem": "¿Qué desencadenador utiliza un flujo de nube programado?",
    "options": [
-    "Recurrencia",
+    "Recurrence (Recurrencia)",
     "Cuando se crea un elemento",
-    "Activar manualmente un flujo",
-    "Cuando un nuevo correo electrónico llega (V3)"
+    "Desencadenar manualmente un flujo",
+    "Cuando llega un nuevo correo electrónico (V3)"
    ],
-   "explanation": "Crear un flujo de nube programado añade el gatillo Recurrence, que corre el flujo en una fecha, hora y frecuencia de conjunto."
+   "explanation": "Crear un flujo de nube programado agrega el desencadenador Recurrence, que ejecuta el flujo según una fecha, hora y frecuencia determinadas."
   },
   "PL900-T1-015": {
-   "stem": "Cuando un administrador crea una nueva política de datos, ¿con qué grupo se colocan todos los conectores para empezar?",
+   "stem": "Cuando un administrador crea una política de datos, ¿en qué grupo se colocan inicialmente todos los conectores?",
    "options": [
-    "No comercial",
-    "Negocios",
-    "Ignoro",
-    "Bloqueados"
+    "No empresarial (Non-Business)",
+    "Empresarial (Business)",
+    "Ignorar (Ignore)",
+    "Bloqueado (Blocked)"
    ],
-   "explanation": "Las nuevas políticas ponen cada conector en Non-Business, y Microsoft aconseja mantener Non-Businesse como el grupo predeterminado para nuevos conectores."
+   "explanation": "Las políticas nuevas colocan todos los conectores en Non-Business, y Microsoft aconseja conservar Non-Business como grupo predeterminado para conectores nuevos."
   },
   "PL900-T1-016": {
    "stem": "Para cada declaración sobre temas, seleccione Sí si es verdad o No si es falso.",

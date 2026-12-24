@@ -194,7 +194,7 @@
  "AI200-ORC-005": {
   "question": "Cambias el valor de un secreto de Container Apps. ¿Qué debe suceder antes de que los contenedores vean el cambio?",
   "optionA": "Reiniciar o volver a implementar",
-  "optionB": "Nada, se aplica a la vez",
+  "optionB": "Nada, se aplica de inmediato",
   "optionC": "Esperar la actualización de 24 horas",
   "optionD": "Cambiar la configuración de entrada",
   "explanation": "Cambiar un secreto no crea una revisión, de modo que los contenedores en ejecución conservan el valor anterior. Reinicia la revisión o implementa una nueva."
@@ -456,12 +456,12 @@
   "explanation": "La coherencia fuerte no está disponible en cuentas con varias regiones de escritura."
  },
  "AI200-COS-010": {
-  "question": "Una directiva de inserción de vectores no especifica dimensiones ni función de distancia. ¿Cuáles son los valores predeterminados?",
+  "question": "Una directiva de embeddings vectoriales no especifica dimensiones ni función de distancia. ¿Cuáles son los valores predeterminados?",
   "optionA": "1,536 dimensiones, euclidiana",
   "optionB": "1,536 dimensiones, coseno",
   "optionC": "505 dimensiones, coseno",
   "optionD": "4,096 dimensiones, producto escalar",
-  "explanation": "Una directiva de inserción de vectores de Cosmos DB usa de forma predeterminada 1,536 dimensiones y la función de distancia coseno."
+  "explanation": "Una directiva de embeddings vectoriales de Cosmos DB usa de forma predeterminada 1,536 dimensiones y la función de distancia coseno."
  },
  "AI200-COS-011": {
   "question": "¿Cuál es el máximo de dimensiones que admite un índice vectorial flat de Cosmos DB?",
@@ -476,13 +476,13 @@
   "optionA": "Mediante el índice diskANN",
   "optionB": "Falla con un error",
   "optionC": "Mediante un índice flat en su lugar",
-  "optionD": "Como un examen completo",
-  "explanation": "quantizedFlat y diskANN necesitan al menos 1,000 vectores. Con menos, la consulta realiza un examen completo."
+  "optionD": "Como un recorrido completo",
+  "explanation": "quantizedFlat y diskANN necesitan al menos 1,000 vectores. Con menos, la consulta realiza un recorrido completo."
  },
  "AI200-COS-013": {
   "question": "¿Cómo debe redactarse una consulta de búsqueda vectorial en Cosmos DB para reducir su costo en RU?",
   "optionA": "TOP N junto con ORDER BY VectorDistance",
-  "optionB": "SELECT * con un WHERE on VectorDistance",
+  "optionB": "SELECT * con una condición WHERE sobre VectorDistance",
   "optionC": "TOP N sin ORDER BY",
   "optionD": "ORDER BY VectorDistance, sin TOP",
   "explanation": "Seleccione TOP N y ORDER BY VectorDistance. Sin ellos la consulta devuelve más resultados y cuesta más RUs."
@@ -557,7 +557,7 @@
   "optionB": "vector(3)",
   "optionC": "embedding(3)",
   "optionD": "float4(3)",
-  "explanation": "Las columnas de pgvector toman la dimensión conteo entre paréntesis, por lo que tres dimensiones es vector(3)."
+  "explanation": "Las columnas de pgvector especifican el número de dimensiones entre paréntesis; para tres dimensiones se usa vector(3)."
  },
  "AI200-PGS-003": {
   "question": "¿Qué índice de pgvector ofrece un mejor equilibrio entre velocidad y exhaustividad de recuperación (recall), pero tarda más en construirse?",
@@ -757,7 +757,7 @@
   "optionB": "Alrededor de 12 GB",
   "optionC": "Alrededor de 6 GB",
   "optionD": "Acerca de 600 MB",
-  "explanation": "Cada float4 toma 4 bytes, por lo que un vector es 1,536 x 4 = 6.144 bytes, y un millón de vectores necesitan alrededor de 6 GB."
+  "explanation": "Cada float4 ocupa 4 bytes, por lo que un vector ocupa 1,536 × 4 = 6,144 bytes, y un millón de vectores necesita aproximadamente 6 GB."
  },
  "AI200-PGS-028": {
   "question": "¿Cuándo acelera las búsquedas particionar una tabla vectorial?",
@@ -1370,8 +1370,8 @@
  "AI200-SEC-020": {
   "question": "¿Por qué supervisar una clave centinela con refresh_on?",
   "optionA": "Recargar cada clave en su propio temporizador",
-  "optionB": "Bloquear llaves durante un despliegue",
-  "optionC": "Saltar las teclas sin etiqueta",
+  "optionB": "Bloquear claves durante una implementación",
+  "optionC": "Omitir claves sin etiqueta",
   "optionD": "Recargar todo sólo cuando cambie",
   "explanation": "Supervisar una clave centinela reduce las solicitudes: la configuración se recarga únicamente cuando cambia esa clave."
  },
@@ -1504,7 +1504,7 @@
   "explanation": "Establece logger_name en el registrador de tu aplicación para que se recopilen solo esos registros, no los del propio SDK."
  },
  "AI200-MON-013": {
-  "question": "¿Qué instrumentation_options valor deshabilita el rastreo de Flask al dejar Django habilitado en la distribución de Python de Azure Monitor?",
+  "question": "¿Qué valor de instrumentation_options deshabilita las trazas de Flask y deja Django habilitado en la distribución de Azure Monitor para Python?",
   "optionA": "{\"flask\": {\"enabled\": False}}",
   "optionB": "{\"flask\": False}",
   "optionC": "{\"disabled\": [\"flask\"]}",
@@ -1576,7 +1576,7 @@
   "explanation": "La cláusula summarize con by bin(TimeGenerated, 5m) agrupa las filas en intervalos de cinco minutos y cuenta las filas de cada intervalo."
  },
  "AI200-MON-022": {
-  "question": "¿Qué operador KQL añade una columna calculada y mantiene a los demás?",
+  "question": "¿Qué operador KQL añade una columna calculada y conserva las demás?",
   "optionA": "project",
   "optionB": "extend",
   "optionC": "summarize",

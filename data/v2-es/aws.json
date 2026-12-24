@@ -1474,8 +1474,8 @@
    ]
   },
   "AWS-D-016": {
-   "stem": "Una empresa quiere migrar una base de datos Oracle a Amazon Aurora mientras mantiene la base de datos fuente totalmente operativa durante la migración. ¿Qué servicio debe utilizar?",
-   "explanation": "AWS DMS migra bases de datos mientras la fuente permanece en funcionamiento y soporta migraciones heterogéneas, con la herramienta de conversión de Schema. DataSync copia archivos y objetos, no cambia la base de datos en vivo.",
+   "stem": "Una empresa quiere migrar una base de datos Oracle a Amazon Aurora manteniendo la base de datos de origen plenamente operativa durante la migración. ¿Qué servicio debe utilizar?",
+   "explanation": "AWS DMS migra bases de datos mientras el origen sigue funcionando y admite migraciones heterogéneas, en las que Schema Conversion Tool convierte el esquema. DataSync copia archivos y objetos, no cambios de una base de datos en funcionamiento.",
    "options": [
     "AWS DataSync",
     "AWS Snowball Edge",
@@ -1484,30 +1484,30 @@
    ]
   },
   "AWS-D-017": {
-   "stem": "Muchas instancias de Amazon EC2 deben montar el mismo sistema de archivos compartidos al mismo tiempo. ¿Qué servicios de AWS proporcionan este almacenamiento de archivos gestionado? (Elija dos.)",
-   "explanation": "Amazon EFS y la familia Amazon FSx (para Windows File Server, Lustre, NetApp ONTAP y OpenZFS) son sistemas de archivos gestionados que muchas instancias pueden montar a la vez. Un volumen EBS es tentador porque es rápido, pero es almacenamiento de bloques conectado a una sola instancia, y los volúmenes gp3 no admiten Multi-Attach.",
+   "stem": "Muchas instancias de Amazon EC2 deben montar simultáneamente el mismo sistema de archivos compartido. ¿Qué servicios de AWS ofrecen ese almacenamiento de archivos administrado? (Elige dos opciones).",
+   "explanation": "Amazon EFS y la familia Amazon FSx (para Windows File Server, Lustre, NetApp ONTAP y OpenZFS) son sistemas de archivos administrados que muchas instancias pueden montar al mismo tiempo. Un volumen EBS parece una opción plausible porque es rápido, pero es almacenamiento en bloques conectado a una sola instancia y los volúmenes gp3 no admiten Multi-Attach.",
    "options": [
     "Amazon EFS",
-    "Amazon EBS gp3 volúmenes",
+    "Volúmenes gp3 de Amazon EBS",
     "Amazon FSx",
-    "EC2 instance store",
+    "Almacén de instancias EC2",
     "S3 Glacier Deep Archive"
    ]
   },
   "AWS-D-018": {
-   "stem": "Una empresa acaba de crear una nueva cuenta de AWS. ¿Qué acciones siguen la mejor práctica para el usuario raíz? (Elija dos.)",
-   "explanation": "AWS recomienda proteger al usuario raíz con MFA y utilizarlo sólo para las pocas tareas que lo requieren, con identidades IAM para todo lo demás. Las claves de acceso raíz para scripts pueden parecer convenientes, pero dan acceso sin restricciones a largo plazo y no deben existir.",
+   "stem": "Una empresa acaba de crear una cuenta de AWS. ¿Qué acciones siguen las prácticas recomendadas para el usuario raíz? (Elige dos opciones).",
+   "explanation": "AWS recomienda proteger el usuario raíz mediante MFA y utilizarlo solo para las pocas tareas que lo requieren, con identidades IAM para todo lo demás. Las claves de acceso raíz para scripts parecen prácticas, pero otorgan acceso sin restricciones y de larga duración y no deben existir.",
    "options": [
-    "Habilitar MFA en el usuario raíz",
-    "Crear claves de acceso root para scripts",
-    "Compartir la contraseña de raíz con los administradores",
-    "Úsalo sólo para tareas que lo necesiten",
-    "Úsalo para administración diaria"
+    "Habilitar MFA para el usuario raíz",
+    "Crear claves de acceso raíz para scripts",
+    "Compartir la contraseña raíz con administradores",
+    "Usarlo solo para tareas que lo requieren",
+    "Usarlo para la administración diaria"
    ]
   },
   "AWS-D-019": {
-   "stem": "Las aplicaciones en locales deben seguir escribiendo a las acciones locales de archivos NFS y SMB mientras los archivos se almacenan duramente en Amazon S3, con datos usados frecuentemente caché localmente. ¿Qué servicio es adecuado?",
-   "explanation": "Storage Gateway (S3 File Gateway) presenta acciones de archivos locales y almacena archivos como objetos en S3, con un caché local para el acceso a baja latencia. Direct Connect es sólo un enlace de red y no proporciona acciones de archivos.",
+   "stem": "Las aplicaciones locales deben seguir escribiendo en recursos compartidos de archivos NFS y SMB locales mientras los archivos se almacenan de forma duradera en Amazon S3, con los datos de acceso frecuente en caché local. ¿Qué servicio encaja?",
+   "explanation": "Storage Gateway (S3 File Gateway) presenta recursos compartidos de archivos locales y almacena archivos como objetos en S3, con una caché local para acceso de baja latencia. Direct Connect es solo un enlace de red y no proporciona recursos compartidos de archivos.",
    "options": [
     "AWS Snowball Edge",
     "AWS Storage Gateway",
@@ -1516,8 +1516,8 @@
    ]
   },
   "AWS-D-020": {
-   "stem": "Una empresa que ya ordena dispositivos AWS Snowball Edge quiere mover 500 TB de datos archivados a AWS, pero su conexión a Internet tardaría meses en transferirlo. ¿Qué servicio debería utilizar?",
-   "explanation": "Los dispositivos Snowball Edge mueven grandes conjuntos de datos físicamente, lo que es más rápido que una red lenta para cientos de terabytes; desde noviembre de 2025 sólo los clientes existentes pueden ordenarlos. S3 Transfer Acceleration velocidades carga sobre el Internet pero todavía depende la conexión limitada.",
+   "stem": "Una empresa que ya adquiere dispositivos AWS Snowball Edge quiere trasladar 500 TB de datos archivados a AWS, pero su conexión a internet tardaría meses en transferirlos. ¿Qué servicio debe utilizar?",
+   "explanation": "Los dispositivos Snowball Edge trasladan físicamente grandes conjuntos de datos, más rápido que una red lenta para cientos de terabytes. Desde noviembre de 2025, solo los clientes existentes pueden solicitarlos. S3 Transfer Acceleration acelera las cargas por internet, pero sigue dependiendo de la conexión limitada.",
    "options": [
     "AWS Snowball Edge",
     "AWS DataSync",
@@ -1526,28 +1526,28 @@
    ]
   },
   "AWS-D-021": {
-   "stem": "En una cuenta independiente AWS, ¿qué tarea requiere iniciar sesión como usuario raíz?",
-   "explanation": "Cerrar una cuenta independiente es una de las pocas tareas que requieren credenciales de usuario raíz. Crear grupos, lanzar instancias y ver la historia de CloudTrail se puede otorgar a las identidades de IAM.",
+   "stem": "En una cuenta de AWS independiente, ¿qué tarea requiere iniciar sesión como usuario raíz?",
+   "explanation": "Cerrar una cuenta independiente es una de las pocas tareas que requieren credenciales del usuario raíz. Crear grupos, iniciar instancias y ver el historial de CloudTrail son acciones que se pueden conceder a identidades IAM.",
    "options": [
     "Crear un grupo de IAM",
-    "Lanzamiento de una instancia EC2",
-    "Cierre de la cuenta AWS",
-    "Ver historia de eventos de CloudTrail"
+    "Iniciar una instancia EC2",
+    "Cerrar la cuenta de AWS",
+    "Consultar el historial de eventos de CloudTrail"
    ]
   },
   "AWS-D-022": {
-   "stem": "Una empresa quiere una política central para programar y retener copias de seguridad de sus volúmenes EBS, bases de datos RDS, tablas DynamoDB y sistemas de archivos EFS en cuentas. ¿Qué debe utilizar?",
-   "explanation": "AWS Backup gestiona y automatiza los planes de respaldo y retención en muchos servicios y cuentas de AWS. Elastic Disaster Recovery replica continuamente servidores para una rápida falla; no es un servicio de respaldo basado en políticas para bases de datos y sistemas de archivos.",
+   "stem": "Una empresa quiere una sola política central para programar y conservar copias de seguridad de volúmenes EBS, bases de datos RDS, tablas DynamoDB y sistemas de archivos EFS en varias cuentas. ¿Qué debe utilizar?",
+   "explanation": "AWS Backup administra y automatiza de forma centralizada los planes de copias de seguridad y su retención en muchos servicios y cuentas de AWS. Elastic Disaster Recovery replica servidores continuamente para una conmutación por error rápida; no es un servicio de copias de seguridad basado en políticas para bases de datos y sistemas de archivos.",
    "options": [
     "AWS Elastic Disaster Recovery",
-    "S3 Cross-Region Replication",
+    "Replicación entre regiones de S3",
     "AWS Backup",
     "Amazon Data Lifecycle Manager"
    ]
   },
   "AWS-D-023": {
-   "stem": "Una empresa necesita un administrador de cuenta técnica designado y una respuesta de 15 minutos para los outages críticos de negocio, al menor costo. ¿Qué plan de soporte debe elegir?",
-   "explanation": "Enterprise Support asigna un administrador de cuenta técnica designado y apunta una respuesta de 15 minutos para los outages críticos para negocios. Business Support+ cuesta menos, pero su objetivo de respuesta más rápido es de 30 minutos y no incluye un TAM designado.",
+   "stem": "Una empresa necesita un administrador técnico de cuenta (TAM) asignado y una respuesta en 15 minutos ante interrupciones críticas para el negocio, al menor costo. ¿Qué plan de soporte debe elegir?",
+   "explanation": "Enterprise Support asigna un administrador técnico de cuenta y tiene como objetivo responder en 15 minutos ante interrupciones críticas para el negocio. Business Support+ cuesta menos, pero su objetivo de respuesta más rápido es de 30 minutos y no incluye un TAM asignado.",
    "options": [
     "AWS Enterprise Support",
     "AWS Business Support+",
@@ -1556,18 +1556,18 @@
    ]
   },
   "AWS-D-024": {
-   "stem": "Un empleado utiliza el AWS CLI en una estación de trabajo para llamar a API AWS con credenciales de usuario de IAM a largo plazo. ¿Qué tipo de credenciales requiere el CLI?",
-   "explanation": "El acceso programático a través de CLI, SDKs o API utiliza una clave de acceso ID clave y acceso secreto. Una contraseña de consola sólo se registra en los pares clave AWS Management Console, y EC2 son para iniciar sesión en casos.",
+   "stem": "Un empleado utiliza AWS CLI en una estación de trabajo para llamar a las API de AWS mediante credenciales de larga duración de un usuario IAM. ¿Qué tipo de credenciales requiere la CLI?",
+   "explanation": "El acceso programático mediante CLI, SDK o API utiliza un ID de clave de acceso y una clave de acceso secreta. Una contraseña de consola solo sirve para iniciar sesión en AWS Management Console, y los pares de claves EC2 se utilizan para iniciar sesión en instancias.",
    "options": [
-    "Un nombre de usuario de consola y contraseña",
-    "Un par de teclas Amazon EC2",
-    "Una clave de acceso ID y clave de acceso secreto",
-    "Un certificado público de la ACM"
+    "Un nombre de usuario y contraseña de consola",
+    "Un par de claves de Amazon EC2",
+    "Un ID de clave de acceso y una clave de acceso secreta",
+    "Un certificado público de ACM"
    ]
   },
   "AWS-D-025": {
-   "stem": "Una empresa quiere automatizar las transferencias recurrentes en línea de archivos de las acciones de NFS en los locales a Amazon S3 y Amazon EFS. ¿Qué servicio debe utilizar?",
-   "explanation": "DataSync automatiza y acelera el movimiento de datos en línea entre almacenamiento en locales como acciones NFS o SMB y servicios de almacenamiento AWS. Transfer Family proporciona endpoints gestionados SFTP, FTPS y FTP para socios, copias en granel no programadas de acciones de archivos.",
+   "stem": "Una empresa quiere automatizar transferencias en línea periódicas de archivos desde recursos compartidos NFS locales a Amazon S3 y Amazon EFS. ¿Qué servicio debe usar?",
+   "explanation": "DataSync automatiza y acelera el movimiento de datos en línea entre almacenamiento local, como recursos compartidos NFS o SMB, y servicios de almacenamiento de AWS. Transfer Family proporciona puntos de conexión administrados SFTP, FTPS y FTP para socios, no copias masivas programadas desde recursos compartidos de archivos.",
    "options": [
     "AWS Transfer Family",
     "AWS Snowball Edge",
@@ -1576,28 +1576,28 @@
    ]
   },
   "AWS-D-026": {
-   "stem": "Una startup de redes sociales quiere detectar caras, objetos y contenido inseguro en fotos cargadas de usuario sin construir o entrenar sus propios modelos de aprendizaje automático. ¿Qué servicio se ajusta?",
-   "explanation": "Rekognition es un servicio de análisis de imágenes y vídeo preentrenado que detecta caras, objetos y contenido inapropiado a través de una API. SageMaker también podría hacer esto, pero el equipo tendría que construir, entrenar y albergar sus propios modelos.",
+   "stem": "Una empresa emergente de redes sociales quiere detectar rostros, objetos y contenido inapropiado en fotografías cargadas por los usuarios sin crear ni entrenar sus propios modelos de aprendizaje automático. ¿Qué servicio encaja?",
+   "explanation": "Rekognition es un servicio de análisis de imágenes y video preentrenado que detecta rostros, objetos y contenido inapropiado mediante una API. SageMaker también podría hacerlo, pero el equipo tendría que crear, entrenar y alojar sus propios modelos.",
    "options": [
     "Amazon Rekognition",
     "Amazon Textract",
     "Amazon Comprehend",
-    "Amazon SageMaker modelos personalizados"
+    "Modelos personalizados de Amazon SageMaker"
    ]
   },
   "AWS-D-027": {
-   "stem": "Una empresa con 40 cuentas AWS quiere que los empleados firmen una vez con sus credenciales de directorio corporativo y lleguen a sus cuentas asignadas. ¿Qué servicio debe utilizar?",
-   "explanation": "IAM Identity Center proporciona un solo acceso para usuarios de fuerza laboral en todas las cuentas de una organización y se conecta a proveedores de identidad existentes. Cognito está diseñado para clientes de aplicaciones, no empleados.",
+   "stem": "Una empresa con 40 cuentas de AWS quiere que sus empleados inicien sesión una sola vez con credenciales del directorio corporativo y accedan a sus cuentas asignadas. ¿Qué servicio debe usar?",
+   "explanation": "IAM Identity Center proporciona inicio de sesión único a los empleados en todas las cuentas de una organización y se conecta a proveedores de identidad existentes. Cognito está diseñado para usuarios de aplicaciones, no empleados.",
    "options": [
     "Amazon Cognito",
-    "Usuarios IAM en cada cuenta",
+    "Usuarios de IAM en cada cuenta",
     "AWS Secrets Manager",
     "AWS IAM Identity Center"
    ]
   },
   "AWS-D-028": {
-   "stem": "Un asegurador recibe miles de formularios de reclamación escaneados y quiere extraer automáticamente texto impreso, escritura, tablas y campos de formulario. ¿Qué servicio de AWS debería utilizar?",
-   "explanation": "Textract extrae texto, escritura, tablas y datos de formulario de valor clave de documentos escaneados. La rekognición puede encontrar texto en imágenes, pero no entiende la estructura de documentos como formas y tablas.",
+   "stem": "Una aseguradora recibe miles de formularios de reclamaciones escaneados y quiere extraer automáticamente texto impreso, escritura a mano, tablas y campos de formularios. ¿Qué servicio debe usar?",
+   "explanation": "Textract extrae texto, escritura a mano, tablas y datos de formularios de clave-valor de documentos escaneados. Rekognition puede identificar texto en imágenes, pero no interpreta estructuras documentales como formularios y tablas.",
    "options": [
     "Amazon Rekognition",
     "Amazon Comprehend",
@@ -1606,28 +1606,28 @@
    ]
   },
   "AWS-D-029": {
-   "stem": "Una empresa está comparando los costos locales con AWS. ¿Cuál de ellos es un gasto fijo y directo en un centro de datos tradicional?",
-   "explanation": "Las compras de hardware son gastos de capital pagados por adelantado independientemente del uso posterior, lo que los hace un costo fijo. EC2, S3, y Lambda los gastos son costos variables que rastrean el consumo real.",
+   "stem": "Una empresa compara los costos locales con los de AWS. ¿Cuál de estos es un gasto fijo inicial de un centro de datos tradicional?",
+   "explanation": "Las compras de hardware son gastos de capital que se pagan por adelantado independientemente del uso posterior, por lo que constituyen costos fijos. Los cargos de EC2, S3 y Lambda son costos variables que reflejan el consumo real.",
    "options": [
-    "Pagar por segundo por uso de la instancia EC2",
-    "Pagar por gigabyte de almacenamiento Amazon S3 utilizado",
-    "Compra de servidores físicos y arrays de almacenamiento",
-    "Pagar por solicitud de funciones de AWS Lambda"
+    "Pagar por segundo de uso de instancias EC2",
+    "Pagar por GB de almacenamiento utilizado en Amazon S3",
+    "Comprar servidores físicos y matrices de almacenamiento",
+    "Pagar por solicitud de funciones AWS Lambda"
    ]
   },
   "AWS-D-030": {
-   "stem": "Una aplicación móvil necesita registrarse y registrarse para millones de clientes, incluyendo registrarse a través de proveedores de identidad social. ¿Qué servicio de AWS debería utilizar los desarrolladores?",
-   "explanation": "Cognito proporciona registro de usuarios, registro y federación con proveedores sociales para usuarios de aplicaciones web y móviles a escala. IAM Identity Center gestiona el acceso de la fuerza de trabajo a cuentas AWS, no a clientes de aplicaciones.",
+   "stem": "Una aplicación móvil necesita registro e inicio de sesión para millones de clientes, incluido el acceso mediante proveedores de identidad de redes sociales. ¿Qué servicio deben usar los desarrolladores?",
+   "explanation": "Cognito proporciona registro, inicio de sesión y federación con proveedores de redes sociales a gran escala para usuarios de aplicaciones web y móviles. IAM Identity Center administra el acceso de empleados a cuentas de AWS, no el de clientes de aplicaciones.",
    "options": [
     "AWS IAM Identity Center",
     "Amazon Cognito",
-    "Usuarios y grupos IAM",
+    "Usuarios y grupos de IAM",
     "AWS Directory Service"
    ]
   },
   "AWS-D-031": {
-   "stem": "Un minorista quiere analizar miles de reseñas de productos escritos para encontrar sentimientos de clientes y frases clave usando el procesamiento de lenguaje natural. ¿Qué servicio debería elegir?",
-   "explanation": "Comprehend es un servicio de procesamiento de lenguaje natural que identifica sentimientos, frases clave, entidades y lenguaje en texto. Transcribe convierte el discurso en texto y no analiza el sentimiento en las reseñas escritas.",
+   "stem": "Un comercio quiere analizar miles de reseñas escritas de productos para identificar sentimientos de clientes y frases clave mediante procesamiento de lenguaje natural. ¿Qué servicio debe elegir?",
+   "explanation": "Comprehend es un servicio de procesamiento de lenguaje natural que identifica el sentimiento, frases clave, entidades e idioma de un texto. Transcribe convierte voz en texto y no analiza sentimientos en reseñas escritas.",
    "options": [
     "Amazon Translate",
     "Amazon Transcribe",
@@ -1636,8 +1636,8 @@
    ]
   },
   "AWS-D-032": {
-   "stem": "Una nueva cuenta de AWS no ha comprado ningún plan de soporte. ¿Qué plan de soporte tiene ya sin costo adicional?",
-   "explanation": "El soporte básico viene con cada cuenta AWS y cubre la cuenta y facturación de servicio al cliente, documentación, AWS re:Post, AWS Health y los cheques Trusted Advisor básicos. El soporte para desarrolladores es tentador como el plan de nivel de entrada, pero es un plan pagado.",
+   "stem": "Una cuenta nueva de AWS no ha adquirido ningún plan de soporte. ¿Qué plan ya tiene sin costo adicional?",
+   "explanation": "Basic Support se incluye en todas las cuentas de AWS y abarca atención al cliente en temas de cuenta y facturación, documentación, AWS re:Post, AWS Health y las comprobaciones básicas de Trusted Advisor. Developer Support parece el plan inicial, pero es un plan de pago.",
    "options": [
     "AWS Developer Support",
     "AWS Basic Support",
@@ -1646,28 +1646,28 @@
    ]
   },
   "AWS-D-033": {
-   "stem": "Una empresa encuentra que sus instancias Amazon EC2 promedio 5 por ciento de utilización de CPU todo el mes. ¿Qué acción de optimización de costes debe tomar primero?",
-   "explanation": "Los tipos de instancias de corte de derechas a las necesidades reales de volumen de trabajo, y AWS Compute Optimizer recomienda tamaños más pequeños para casos subutilizados. Añadiendo casos aumentaría el gasto en capacidad que ya está ocioso.",
+   "stem": "Una empresa observa que sus instancias de Amazon EC2 tienen una utilización media de CPU del 5 % durante todo el mes. ¿Qué medida de optimización de costos debe adoptar primero?",
+   "explanation": "El ajuste de tamaño adapta los tipos de instancias a las necesidades reales de la carga, y AWS Compute Optimizer recomienda tamaños menores para instancias infrautilizadas. Agregar instancias aumentaría los gastos de capacidad que ya está inactiva.",
    "options": [
-    "Añadir más casos al grupo de escalado automático",
-    "Mover las instancias a los Dedicated Hosts",
-    "Migrar los mismos casos a un AWS Region diferente para precios más bajos",
-    "Tamaño derecho de los casos a tipos de instancia más pequeños"
+    "Agregar más instancias al grupo de Auto Scaling",
+    "Mover las instancias a hosts dedicados",
+    "Migrar las mismas instancias a una región de AWS diferente para obtener precios menores",
+    "Ajustar las instancias a tipos de menor tamaño"
    ]
   },
   "AWS-D-034": {
-   "stem": "Una empresa de auditoría necesita acceso temporal a recursos en la cuenta AWS de una empresa sin la empresa que crea usuarios de IAM para ello. ¿Qué debe configurar la empresa?",
-   "explanation": "Un papel de contabilidad cruzada permite que las identidades en otra cuenta lo asuman y reciban credenciales temporales. Las claves de acceso compartido son a largo plazo, difíciles de auditar y contra la mejor práctica.",
+   "stem": "Una firma de auditoría necesita acceso temporal a recursos de la cuenta de AWS de una empresa sin que esta cree usuarios IAM para ella. ¿Qué debe configurar la empresa?",
+   "explanation": "Un rol entre cuentas permite a las identidades de otra cuenta asumirlo y recibir credenciales temporales. Las claves de acceso compartidas son de larga duración, difíciles de auditar y contrarias a las prácticas recomendadas.",
    "options": [
-    "Un usuario de IAM con claves de acceso compartidas",
-    "Las credenciales de usuario root protegidas por MFA",
-    "Un grupo de seguridad que permite la IP de la firma",
-    "Un papel de IAM de cuentas cruzadas que la firma puede asumir"
+    "Un usuario IAM con claves de acceso compartidas",
+    "Las credenciales del usuario raíz protegidas mediante MFA",
+    "Un grupo de seguridad que permita la dirección IP de la firma",
+    "Un rol de IAM entre cuentas que la firma pueda asumir"
    ]
   },
   "AWS-D-035": {
-   "stem": "Un centro de llamadas quiere convertir las llamadas de clientes registradas en texto y luego traducir ese texto en español. ¿Qué servicios de AWS debería utilizar? (Elija dos.)",
-   "explanation": "Amazon Transcribe convierte el discurso al texto, y Amazon Translate traduce el texto entre idiomas. Amazon Polly es tentador porque funciona con el discurso, pero hace el reverso, convirtiendo el texto en audio hablado.",
+   "stem": "Un centro de llamadas quiere convertir las llamadas grabadas de clientes en texto y luego traducirlo al español. ¿Qué servicios de AWS debe usar? (Elige dos opciones).",
+   "explanation": "Amazon Transcribe convierte voz en texto y Amazon Translate traduce texto entre idiomas. Amazon Polly parece una opción plausible porque trabaja con voz, pero realiza la operación inversa: convierte texto en audio hablado.",
    "options": [
     "Amazon Transcribe",
     "Amazon Polly",

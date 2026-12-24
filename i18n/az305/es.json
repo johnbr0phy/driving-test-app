@@ -65,7 +65,7 @@
  },
  "AZ305-IDN-009": {
   "question": "¿Cuándo recomienda la guía de identidad híbrida de Microsoft la federación en lugar de la autenticación de paso a través?",
-  "optionA": "Cuando Entra ID no puede satisfacer una necesidad nativa",
+  "optionA": "Cuando Entra ID no puede satisfacer una necesidad de forma nativa",
   "optionB": "Cuando debe aplicarse la política de contraseñas local",
   "optionC": "Cuando los equipos del dominio necesitan inicio de sesión único",
   "optionD": "Cuando más de 100,000 usuarios inician sesión cada día",
@@ -157,7 +157,7 @@
   "optionB": "El socio administra ambos",
   "optionC": "La organización anfitriona administra ambos",
   "optionD": "El socio administra las credenciales y la organización anfitriona controla el acceso",
-  "explanation": "Los huéspedes utilizan sus propias identidades, gestionadas por el socio o su proveedor de identidad. La organización invitada controla el acceso a su aplicación."
+  "explanation": "Los huéspedes utilizan sus propias identidades, gestionadas por el socio o su proveedor de identidad. La organización que invita controla el acceso a su aplicación."
  },
  "AZ305-GOV-001": {
   "question": "Una empresa diseña una jerarquía de grupo de gestión. ¿Cuántos niveles puede tener, sin contar la raíz o el nivel de suscripción?",
@@ -170,7 +170,7 @@
  "AZ305-GOV-002": {
   "question": "Una empresa no ha establecido ningún grupo de gestión predeterminada. ¿Dónde están colocadas sus nuevas suscripciones?",
   "optionA": "En un grupo de gestión de Sandbox",
-  "optionB": "Bajo el grupo de gestión de raíces",
+  "optionB": "Bajo el grupo de administración raíz",
   "optionC": "Bajo el grupo superior del creador",
   "optionD": "En el grupo de plataformas",
   "explanation": "Las nuevas suscripciones se colocan bajo el grupo de gestión de raíz a menos que se establezca un grupo de gestión predeterminado."
@@ -242,17 +242,17 @@
  "AZ305-GOV-011": {
   "question": "Un equipo de carga de trabajo utiliza tres suscripciones bajo un grupo de administración. Según las recomendaciones de Cloud Adoption Framework sobre grupos de administración, ¿dónde se asigna el rol Azure RBAC del equipo?",
   "optionA": "Sobre ese grupo de gestión",
-  "optionB": "Sobre el grupo de gestión de raíces",
+  "optionB": "En el grupo de administración raíz",
   "optionC": "En cada suscripción",
   "optionD": "En un grupo de recursos compartido",
   "explanation": "Cloud Adoption Framework desaconseja conceder roles Azure RBAC a equipos de cargas de trabajo en el ámbito de grupo de administración, por lo que el rol se asigna en las suscripciones."
  },
  "AZ305-GOV-012": {
-  "question": "Una carga de trabajo comparte una suscripción con otros y superará un límite de suscripción que no puede ser elevado. ¿Qué sugiere Microsoft Learn?",
+  "question": "Una carga de trabajo comparte una suscripción con otras cargas de trabajo y superará un límite de suscripción que no puede aumentarse. ¿Qué sugiere Microsoft Learn?",
   "optionA": "Utilice un nuevo grupo de recursos",
   "optionB": "Utilice un nuevo grupo de gestión",
   "optionC": "Dividirlo en dos regiones",
-  "optionD": "Muévete a una nueva suscripción",
+  "optionD": "Trasladarla a una nueva suscripción",
   "explanation": "Una carga de trabajo recibe su propia suscripción cuando necesita políticas adicionales o excedería los límites de una suscripción. Los grupos de recursos y grupos de gestión no cambian los límites de una suscripción ."
  },
  "AZ305-GOV-013": {
@@ -333,7 +333,7 @@
   "optionB": "Cuenta de almacenamiento",
   "optionC": "Application Insights",
   "optionD": "Punto de conexión de recopilación de datos",
-  "explanation": "Un entorno de diagnóstico que envía datos a una cuenta de almacenamiento es la opción para archivarla. Un centro de eventos transmite datos a otra herramienta."
+  "explanation": "Una configuración de diagnóstico que envía datos a una cuenta de almacenamiento es la opción para archivarlos. Un centro de eventos transmite los datos a otra herramienta."
  },
  "AZ305-MON-003": {
   "question": "Una empresa debe recoger los registros de eventos de Windows desde sus VMs Azure en Log Analytics. ¿Qué necesita?",
@@ -444,7 +444,7 @@
   "optionA": "Key Vault Standard solo",
   "optionB": "Un espacio de trabajo por clave",
   "optionC": "El plan de registros básicos",
-  "optionD": "Un grupo dedicado",
+  "optionD": "Un clúster dedicado",
   "explanation": "Las claves gestionadas por el cliente para los datos de Log Analytics necesitan un clúster dedicado."
  },
  "AZ305-REL-001": {
@@ -515,7 +515,7 @@
   "question": "Una base de datos Business Critical necesita una réplica de sólo lectura para los informes sin cargo adicional. ¿Qué debe usar la empresa?",
   "optionA": "Escalado horizontal de lectura",
   "optionB": "Geo-replicación activa",
-  "optionC": "Una réplica llamada Hyperscale",
+  "optionC": "Una réplica con nombre de Hyperscale",
   "optionD": "Una copia de la base de datos nocturna",
   "explanation": "Business Critical y Premium ofrecen una réplica de solo lectura mediante escalado horizontal de lectura sin cargo adicional. La replicación geográfica activa añade una base de datos secundaria facturada."
  },
@@ -604,7 +604,7 @@
   "optionA": "Always Encrypted",
   "optionB": "Seguridad de la capa de transporte",
   "optionC": "Enmascaramiento dinámico de datos",
-  "optionD": "Encriptación de datos transparentes",
+  "optionD": "Cifrado de datos transparente",
   "explanation": "El cifrado de datos transparente cubre la base de datos, copias de seguridad asociadas y registros de transacciones sin requerir cambios de aplicación."
  },
  "AZ305-NRL-001": {
@@ -629,7 +629,7 @@
   "optionB": "Hasta 24 horas",
   "optionC": "Hasta 15 horas",
   "optionD": "Hasta 1 hora",
-  "explanation": "Los datos archivados deben ser rehidratados antes de leer. Dependiendo de la prioridad, que puede tardar hasta 15 horas, por lo que un plazo de cuatro horas está en riesgo."
+  "explanation": "Los datos archivados deben rehidratarse antes de su lectura. Según la prioridad, esto puede tardar hasta 15 horas, por lo que un plazo de cuatro horas está en riesgo."
  },
  "AZ305-NRL-004": {
   "question": "¿Qué acción NO puede realizar la administración del ciclo de vida de Azure Blob Storage?",
@@ -1275,7 +1275,7 @@
   "question": "Un flujo de trabajo de pedidos necesita procesar eventos en secuencia estricta. ¿Qué servicio NO debe elegirse?",
   "optionA": "Service Bus con sesiones",
   "optionB": "Event Hubs, una partición",
-  "optionC": "Service Bus FIFO cola",
+  "optionC": "Cola FIFO de Service Bus",
   "optionD": "Event Grid",
   "explanation": "Event Grid enruta eventos discretos de forma reactiva y no garantiza el orden. Las sesiones de Service Bus y las particiones de Event Hubs conservan el orden."
  },
@@ -1301,7 +1301,7 @@
   "optionB": "Service Bus Premium cola",
   "optionC": "Queue Storage",
   "optionD": "Tema de Event Grid",
-  "explanation": "Queue Storage se ajusta a una cola más de 80 GB, mientras que Service Bus colas encaja mensajes mayores de 64 KB."
+  "explanation": "Queue Storage es adecuado para una cola de más de 80 GB, mientras que las colas de Service Bus admiten mensajes de más de 64 KB."
  },
  "AZ305-APP-008": {
   "question": "Una cola debe transportar mensajes de 200 KB cada uno. ¿Qué servicio recomienda Microsoft Learn?",
@@ -1549,7 +1549,7 @@
   "optionB": "VPN de sitio a sitio coexistente",
   "optionC": "VPN punto a sitio para los usuarios",
   "optionD": "Puerta de enlace NAT en cada subred",
-  "explanation": "Un VPN sitio a sitio puede coexistir con ExpressRoute como su ruta de respaldo."
+  "explanation": "Una VPN de sitio a sitio puede coexistir con el emparejamiento privado de ExpressRoute como ruta de respaldo."
  },
  "AZ305-NET-015": {
   "question": "Una red virtual creada después del 31 de marzo de 2026 tiene VMs sin IPs públicas que necesitan acceso a Internet. ¿Qué debe añadirse?",

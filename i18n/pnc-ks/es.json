@@ -212,13 +212,13 @@
   "optionA": "Orden de cese y desistimiento",
   "optionB": "Declaración de los cargos",
   "optionC": "Aviso de suspensión de licencias",
-  "optionD": "Orden de restitución del consumidor",
+  "optionD": "Orden de restitución a los consumidores",
   "explanation": "El comisionado notifica los cargos antes de celebrar una audiencia. Una decisión sobre la restitución se toma después de las conclusiones. (K.S.A. 40-2406)"
  },
  "PCKS-KSREG-003": {
   "question": "Tras determinar que existe una práctica desleal, ¿qué reparación puede ordenar el comisionado de Kansas para los consumidores afectados?",
   "optionA": "Renuncia de deducibles futuros",
-  "optionB": "Prórroga de las condiciones de póliza",
+  "optionB": "Prórroga de la vigencia de las pólizas",
   "optionC": "Reembolso de primas",
   "optionD": "Aumento de los límites de cobertura",
   "explanation": "El comisionado puede exigir la devolución de primas o el pago de dinero retenido. Una sanción sobre la licencia no devuelve fondos a un cliente. (K.S.A. 40-2407)"
@@ -346,7 +346,7 @@
  "PCKS-KSREG-019": {
   "question": "¿Quién debe notificar a la asociación de garantía de seguros de bienes y responsabilidad civil de Kansas la insolvencia de una aseguradora miembro?",
   "optionA": "Administrador judicial designado por el tribunal",
-  "optionB": "Comisario de seguros",
+  "optionB": "Comisionado de seguros",
   "optionC": "Presidente de la asociación",
   "optionD": "Secretario corporativo de la aseguradora",
   "explanation": "El comisionado debe notificar a la asociación dentro de tres días hábiles regulares después de recibir la determinación de insolvencia. Los productores no dan la notificación legal. (K.S.A. 40-2908)"
@@ -421,14 +421,14 @@
   "optionB": "Definiciones",
   "optionC": "Declaraciones",
   "optionD": "Cláusula de cobertura (insuring agreement)",
-  "explanation": "El acuerdo de aseguramiento describe la protección que promete el asegurador. Las declaraciones identifican los bienes asegurados y los límites."
+  "explanation": "La cláusula de cobertura describe la protección que promete el asegurador. Las declaraciones identifican los bienes asegurados y los límites."
  },
  "PCKS-POL-004": {
   "question": "¿Qué hacen las exclusiones en una póliza de propiedad?",
   "optionA": "Establecer el precio para cobertura opcional",
   "optionB": "Identificar los deberes después de una pérdida",
   "optionC": "Establecer límites para determinados bienes",
-  "optionD": "Eliminar las causas específicas de la pérdida",
+  "optionD": "Excluir determinadas causas de pérdida de la cobertura",
   "explanation": "Una exclusión deja determinados riesgos o pérdidas fuera de la cobertura concedida. Un límite fija el importe máximo que se paga por una pérdida cubierta."
  },
  "PCKS-POL-006": {
@@ -626,7 +626,7 @@
  "PCKS-HO-015": {
   "question": "Un incendio cubierto deja inhabitable una vivienda. Según la HO-3, ¿durante cuánto tiempo pueden continuar los gastos adicionales de manutención si el propietario reconstruye?",
   "optionA": "Hasta que la póliza actual expira",
-  "optionB": "Hasta que el asegurador pague la reclamación de construcción",
+  "optionB": "Hasta que la aseguradora pague la reclamación por daños al edificio",
   "optionC": "Por el tiempo más corto necesario para reconstruir",
   "optionD": "Por un año fijo después del incendio",
   "explanation": "Sujeto al límite de cobertura D, el formulario permite el tiempo más corto necesario para reparar o reemplazar el daño. La caducidad de la póliza no termina el período de pago."
@@ -672,7 +672,7 @@
   "explanation": "HO-8 es el formulario de cobertura modificada para viviendas antiguas o de mayor riesgo. HO-5 es el formulario de cobertura integral."
  },
  "PCKS-HO-030": {
-  "question": "Bajo ISO HO-3 (05 11), ¿cuál es el límite de per-árbol para el daño al fuego en árboles ornamentales?",
+  "question": "Según el formulario ISO HO-3 (05 11), ¿cuál es el límite por árbol para daños por incendio a árboles ornamentales?",
   "optionA": "$1,000",
   "optionB": "$1,500",
   "optionC": "$250",
@@ -729,11 +729,11 @@
  },
  "PCKS-AUTO-002": {
   "question": "¿Qué gasto es un pago suplementario de la Parte A de la póliza personal de automóvil?",
-  "optionA": "Costo de una fianza tras un accidente cubierto",
+  "optionA": "Costo de una fianza judicial para la puesta en libertad tras un accidente cubierto",
   "optionB": "Reparaciones al coche del otro conductor",
   "optionC": "Alquiler durante las reparaciones al coche asegurado",
   "optionD": "Indemnización por lesiones de un peatón",
-  "explanation": "La Parte A paga una cantidad limitada para una fianza que reúna los requisitos y esté relacionada con un accidente, además del límite de responsabilidad civil. Los daños adeudados a otros conductores y peatones sí cuentan contra ese límite."
+  "explanation": "La Parte A paga una cantidad limitada para una fianza judicial para la puesta en libertad que reúna los requisitos y esté relacionada con un accidente, además del límite de responsabilidad civil. Los daños adeudados a otros conductores y peatones sí cuentan contra ese límite."
  },
  "PCKS-AUTO-004": {
   "question": "Una póliza 100/300/50 cubre reclamaciones por lesiones de $120,000, $90,000 y $80,000 más $60,000 por daños materiales de un mismo accidente. ¿Cuál es el pago total de responsabilidad civil?",
@@ -773,7 +773,7 @@
   "optionB": "Conductor sin cobertura de responsabilidad",
   "optionC": "Conductor con cobertura de responsabilidad de $25.000",
   "optionD": "Conductor con cobertura de responsabilidad $80.000",
-  "explanation": "El límite de responsabilidad de $25,000 se encuentra por debajo de los daños y el límite UIM del conductor lesionado. El pago real depende de la póliza y la ley aplicable. Un conductor sin seguro de responsabilidad presenta una reclamación motorista no asegurada."
+  "explanation": "El límite de responsabilidad de $25,000 se encuentra por debajo de los daños y el límite UIM del conductor lesionado. El pago real depende de la póliza y la ley aplicable. Un conductor sin seguro de responsabilidad civil da lugar a una reclamación de cobertura de automovilistas sin seguro."
  },
  "PCKS-AUTO-019": {
   "question": "¿Qué pérdida corresponde a la cobertura por colisión de una póliza personal de automóvil?",
@@ -784,7 +784,7 @@
   "explanation": "La Parte D considera el vuelco una colisión incluso sin impacto con otro vehículo. La caída de objetos, el contacto con animales y el granizo son pérdidas distintas de una colisión."
  },
  "PCKS-AUTO-024": {
-  "question": "Un coche cubierto tiene un valor efectivo de $12,000, $14,000 costo de reparación y $16,000 saldo de préstamo. ¿Cuál es el límite de la Parte D antes de la deducible?",
+  "question": "Un automóvil cubierto tiene un valor real en efectivo de $12,000, un costo de reparación de $14,000 y un saldo de préstamo de $16,000. ¿Cuál es el límite de la Parte D antes de restar el deducible?",
   "optionA": "$14,000",
   "optionB": "$12,000",
   "optionC": "$16,000",
@@ -840,7 +840,7 @@
   "explanation": "Kansas requiere 25.000 dólares para lesiones a una persona, 50.000 dólares por lesiones por accidente y 25.000 dólares por daños de propiedad. Cada límite debe cumplir su propio mínimo. (K.S.A. 40-3107)"
  },
  "PCKS-KSAUTO-005": {
-  "question": "Fuera de los Estados Unidos, ¿qué país debe cubrir una póliza de responsabilidad motor de Kansas para conducir ordinario?",
+  "question": "Fuera de Estados Unidos, ¿en qué país debe proporcionar cobertura una póliza de responsabilidad civil de automóvil de Kansas para la conducción habitual?",
   "optionA": "Canadá",
   "optionB": "Costa Rica",
   "optionC": "Belice",
@@ -972,7 +972,7 @@
   "optionA": "Lesión en un piso resbaladizo",
   "optionB": "Daños por incendios en locales arrendados",
   "optionC": "Lesiones causadas por un producto defectuoso",
-  "optionD": "Falsa detención de un comprador",
+  "optionD": "Detención ilegal de un comprador",
   "explanation": "La cobertura B incluye el arresto o detención ilegal entre los actos que constituyen lesiones personales y publicitarias. Las lesiones corporales accidentales y los daños materiales corresponden a la cobertura A."
  },
  "PCKS-LIA-003": {
@@ -985,11 +985,11 @@
  },
  "PCKS-LIA-005": {
   "question": "¿Qué evento puede considerarse una ocurrencia según la definición del CGL?",
-  "optionA": "Una demanda de daños",
+  "optionA": "Una solicitud de indemnización",
   "optionB": "Un aviso de intención de demandar",
   "optionC": "Exposición accidental repetida",
   "optionD": "Una oferta de liquidación escrita",
-  "explanation": "Una ocurrencia es un accidente e incluye una exposición continua o repetida a condiciones perjudiciales sustancialmente iguales. Una demanda de indemnización es una reclamación."
+  "explanation": "Una ocurrencia es un accidente e incluye una exposición continua o repetida a condiciones perjudiciales sustancialmente iguales. Una solicitud de indemnización es una reclamación."
  },
  "PCKS-LIA-007": {
   "question": "Una póliza de 2026 basada en reclamaciones presentadas tiene una fecha retroactiva del 1 de julio de 2025. ¿Qué lesión se produce dentro del período elegible?",
@@ -1085,7 +1085,7 @@
   "optionB": "Escribir nuevas exclusiones para cada región",
   "optionC": "Decide límites de la zona de inundación federal",
   "optionD": "Emitir pólizas y tramitar reclamaciones",
-  "explanation": "Las aseguradoras participantes emiten pólizas federales estándar de inundación y gestionan la tasación y pago de reclamaciones. Deben seguir las tarifas y normas federales."
+  "explanation": "Las aseguradoras participantes emiten pólizas federales estándar de inundación y gestionan el ajuste y pago de reclamaciones. Deben seguir las tarifas y normas federales."
  },
  "PCKS-OTH-007": {
   "question": "En una fianza de construcción, ¿cómo se llama el contratista cuyo trabajo está garantizado?",

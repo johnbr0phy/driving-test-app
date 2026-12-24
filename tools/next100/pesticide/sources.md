@@ -59,7 +59,7 @@ training provider is named. Checked 2026-11-18.
   products and bees, drift (wind 3 to 10 mph, inversions, droplet size, boom height 20 to 24
   inches), storage (locked, posted, ventilated, nonporous floors, heavy items low, replacement
   labels), transport, the three Cs of spills and spill kits, calibration variables and the tank
-  mix examples.
+  mix formulas.
 - eCFR, 40 CFR Part 156, Labeling Requirements,
   https://www.ecfr.gov/api/renderer/v1/content/enhanced/current/title-40?part=156 (fetched 2026-11-18).
   Gave: 156.62 toxicity categories (oral LD50 50, 500, 5,000 mg/kg), 156.64 signal words

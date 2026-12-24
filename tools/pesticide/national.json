@@ -144,14 +144,14 @@
     "state": "ALL",
     "questionId": "PESTICIDE-MGT-011",
     "category": "pestMgmt",
-    "question": "Eradication is usually the goal only for:",
+    "question": "Over a large area, eradication is usually the goal only for:",
     "optionA": "Common garden insects",
     "optionB": "Annual weeds in lawns",
-    "optionC": "Household ants nests",
+    "optionC": "Ants in lawns",
     "optionD": "New invasive pests",
     "correctAnswer": "D",
     "correctIndex": 3,
-    "explanation": "Total elimination is costly and rarely possible, so it is mostly attempted against newly introduced or regulated pests in a defined area."
+    "explanation": "Over a large area eradication is costly and often has limited success, so it is mostly aimed at introduced pests. Inside a building it can work."
   },
   {
     "type": "PESTICIDE",
@@ -193,7 +193,7 @@
     "optionD": "Egg, pupa, nymph, adult",
     "correctAnswer": "B",
     "correctIndex": 1,
-    "explanation": "Complete metamorphosis has four stages, egg, larva, pupa and adult, as in beetles, flies and moths. Egg, nymph and adult is gradual metamorphosis."
+    "explanation": "Complete metamorphosis has four stages, egg, larva, pupa and adult, as in beetles, flies and butterflies. Egg, nymph and adult is gradual metamorphosis."
   },
   {
     "type": "PESTICIDE",
@@ -473,7 +473,7 @@
     "optionD": "Structural pest control",
     "correctAnswer": "B",
     "correctIndex": 1,
-    "explanation": "A private applicator uses or supervises RUPs to produce agricultural commodities on land they own, rent or manage. Work for hire is commercial."
+    "explanation": "A private applicator uses or supervises RUPs to produce agricultural commodities on land they or their employer own or rent. Work for hire is commercial."
   },
   {
     "type": "PESTICIDE",
@@ -592,7 +592,7 @@
     "state": "ALL",
     "questionId": "PESTICIDE-LAW-019",
     "category": "pestLaws",
-    "question": "Under the WPS, handlers must be trained before handling pesticides and then again every:",
+    "question": "Under the WPS, handlers who are not certified applicators or exempt crop advisors must be trained before handling pesticides and then again every:",
     "optionA": "6 months",
     "optionB": "36 months",
     "optionC": "12 months",
@@ -606,14 +606,14 @@
     "state": "ALL",
     "questionId": "PESTICIDE-LAW-020",
     "category": "pestLaws",
-    "question": "Under the WPS, a handler must stop spraying when a person is inside the:",
+    "question": "Under the WPS, a handler must stop spraying when a person not involved in the application is inside the:",
     "optionA": "Restricted-entry interval",
     "optionB": "Application exclusion zone",
     "optionC": "Treated area warning log",
     "optionD": "Posted buffer strip area",
     "correctAnswer": "B",
     "correctIndex": 1,
-    "explanation": "The application exclusion zone moves with the equipment, 100 feet for aerial, airblast, fumigant and fine sprays and 25 feet for medium or larger droplets from over 12 inches. Handlers must suspend if anyone enters it."
+    "explanation": "The application exclusion zone moves with the equipment, 100 feet for aerial, airblast, fumigant and fine sprays and 25 feet for medium or larger droplets from over 12 inches. Handlers must suspend if a worker or bystander is in it, with a narrow exception for the owner's family inside closed buildings."
   },
   {
     "type": "PESTICIDE",
@@ -627,7 +627,7 @@
     "optionD": "Loss of state license only",
     "correctAnswer": "C",
     "correctIndex": 2,
-    "explanation": "FIFRA lets EPA impose civil and criminal penalties for misuse and other unlawful acts, and to stop sale or use of a product."
+    "explanation": "FIFRA lets EPA impose civil and criminal penalties for misuse and other unlawful acts, and stop the sale or use of a product."
   },
   {
     "type": "PESTICIDE",
@@ -655,7 +655,7 @@
     "optionD": "Give them the SDS only",
     "correctAnswer": "B",
     "correctIndex": 1,
-    "explanation": "Professional conduct includes communicating exposure and risk honestly using label information, such as when pets and people may return. Calling a product harmless is never accurate."
+    "explanation": "Professional conduct includes communicating exposure and risk honestly using label information, such as when pets and people may return. Federal rules do not allow a pesticide label to call the product safe or harmless."
   },
   {
     "type": "PESTICIDE",
@@ -767,7 +767,7 @@
     "optionD": "The product as sold",
     "correctAnswer": "D",
     "correctIndex": 3,
-    "explanation": "40 CFR 156.64 says the signal word reflects the product as sold or distributed, not a diluted mix."
+    "explanation": "The signal word follows the toxicity category, and 40 CFR 156.62 bases that on the product as sold or distributed, not a diluted mix."
   },
   {
     "type": "PESTICIDE",
@@ -802,14 +802,14 @@
     "state": "ALL",
     "questionId": "PESTICIDE-LBL-010",
     "category": "pestLabel",
-    "question": "Which statement must appear on the front panel of every pesticide label?",
+    "question": "Unless EPA approves an exception, which statement must appear on the front panel of a pesticide label?",
     "optionA": "Restricted Use Pesticide",
     "optionB": "Environmentally safe product",
     "optionC": "Federal tolerance applies here",
     "optionD": "Keep Out of Reach of Children",
     "correctAnswer": "D",
     "correctIndex": 3,
-    "explanation": "40 CFR 156.66 requires Keep Out of Reach of Children on the front panel, even for Category IV products. RUP status appears only on restricted products."
+    "explanation": "40 CFR 156.66 requires Keep Out of Reach of Children on the front panel, including on Category IV products. EPA may waive or change it in limited cases. RUP status appears only on restricted products."
   },
   {
     "type": "PESTICIDE",
@@ -830,14 +830,14 @@
     "state": "ALL",
     "questionId": "PESTICIDE-LBL-012",
     "category": "pestLabel",
-    "question": "A product that is neither general use nor restricted use is:",
+    "question": "Most products that people call general use pesticides are officially:",
     "optionA": "Unregistered",
     "optionB": "Exempt from labeling",
     "optionC": "Unclassified",
     "optionD": "Illegal to sell",
     "correctAnswer": "C",
     "correctIndex": 2,
-    "explanation": "Most products are unclassified, which in practice means general use. The core standards ask applicators to know a product may be unclassified."
+    "explanation": "EPA has not classified most of these products, so they are officially unclassified. They are commonly called general use, and the public can buy them without a special permit."
   },
   {
     "type": "PESTICIDE",
@@ -879,7 +879,7 @@
     "optionD": "A marketing claim",
     "correctAnswer": "B",
     "correctIndex": 1,
-    "explanation": "Directive words like must and do not are enforceable. Words such as should or recommended are advisory."
+    "explanation": "\"Do not\" is a directive, and applicators have to follow it to use the product legally. Label wording that directs you to take or avoid a specific action is mandatory."
   },
   {
     "type": "PESTICIDE",
@@ -914,14 +914,14 @@
     "state": "ALL",
     "questionId": "PESTICIDE-LBL-018",
     "category": "pestLabel",
-    "question": "The time after an application when workers may not enter a treated area is the:",
+    "question": "The time after an application when workers generally may not enter a treated area is the:",
     "optionA": "Preharvest interval",
     "optionB": "Plantback interval",
     "optionC": "Exclusion zone buffer",
     "optionD": "Restricted-entry interval",
     "correctAnswer": "D",
     "correctIndex": 3,
-    "explanation": "The REI, under Agricultural Use Requirements on the label, is the period workers must stay out of the treated area."
+    "explanation": "The REI, under Agricultural Use Requirements on the label, is the period workers must stay out of the treated area. Limited early entry is allowed under strict conditions."
   },
   {
     "type": "PESTICIDE",
@@ -942,14 +942,14 @@
     "state": "ALL",
     "questionId": "PESTICIDE-LBL-020",
     "category": "pestLabel",
-    "question": "For a product whose only active ingredient is Category III, the REI is at least:",
+    "question": "What REI does the general federal rule give a non-fumigant whose only active ingredient is Category III?",
     "optionA": "4 hours",
     "optionB": "24 hours",
     "optionC": "12 hours",
     "optionD": "72 hours",
     "correctAnswer": "C",
     "correctIndex": 2,
-    "explanation": "Category III and IV active ingredients carry a 12-hour REI under 40 CFR 156.208."
+    "explanation": "Under the general rule in 40 CFR 156.208, Category III and IV active ingredients carry a 12-hour REI. A product-specific interval replaces it."
   },
   {
     "type": "PESTICIDE",
@@ -1170,7 +1170,7 @@
     "optionA": "Even leaf coverage",
     "optionB": "Quick leaf uptake",
     "optionC": "Low drift hazard",
-    "optionD": "Works without water",
+    "optionD": "Works best in drought",
     "correctAnswer": "C",
     "correctIndex": 2,
     "explanation": "Granules are heavy, so they drift little and are relatively safe for the applicator. They still need calibrated spreaders and do not stick to foliage well."
@@ -1180,14 +1180,14 @@
     "state": "ALL",
     "questionId": "PESTICIDE-FRM-009",
     "category": "pestForm",
-    "question": "Dusts are rarely used outdoors today mainly because they:",
+    "question": "Because its particles are so small, a dust applied outdoors tends to:",
     "optionA": "Clog the duster",
     "optionB": "Drift easily",
     "optionC": "Wash off quickly",
     "optionD": "Break down in sun",
     "correctAnswer": "B",
     "correctIndex": 1,
-    "explanation": "Fine dust particles drift readily onto nontarget areas, so dusts are mostly used in limited settings."
+    "explanation": "Dust particles are very fine, so they easily drift off target during application. Dusts are often used as seed treatments and indoors to treat cracks and crevices."
   },
   {
     "type": "PESTICIDE",
@@ -1551,7 +1551,7 @@
     "optionD": "5 minutes",
     "correctAnswer": "C",
     "correctIndex": 2,
-    "explanation": "The core manual and most labels call for gently flushing the eye with clean running water for 15 minutes."
+    "explanation": "The core manual calls for gently rinsing the eye with clean water for 15 minutes; EPA's standard label wording is 15 to 20 minutes."
   },
   {
     "type": "PESTICIDE",
@@ -2105,7 +2105,7 @@
     "questionId": "PESTICIDE-ENV-015",
     "category": "pestEnv",
     "question": "A shallow water table under sandy soil is a sign of:",
-    "optionA": "Low runoff risk",
+    "optionA": "Low leaching risk",
     "optionB": "Low drift risk",
     "optionC": "High volatility risk",
     "optionD": "High leaching risk",
@@ -2209,7 +2209,7 @@
     "optionD": "Speed later breakdown",
     "correctAnswer": "B",
     "correctIndex": 1,
-    "explanation": "Persistence beyond the control period can harm sensitive rotational crops and nontarget plants, which is why plantback limits exist."
+    "explanation": "Persistence beyond the control period can harm sensitive rotational crops and nontarget plants. It can also leave illegal residues in the next crop, so check the label for replanting limits."
   },
   {
     "type": "PESTICIDE",
@@ -2244,7 +2244,7 @@
     "state": "ALL",
     "questionId": "PESTICIDE-STO-001",
     "category": "pestStore",
-    "question": "Pesticides being hauled in a pickup should ride in the:",
+    "question": "How should pesticides be hauled in a pickup?",
     "optionA": "Tied down in the bed",
     "optionB": "In the cab, tightly capped",
     "optionC": "Loose in the open bed",
@@ -2468,14 +2468,14 @@
     "state": "ALL",
     "questionId": "PESTICIDE-APP-001",
     "category": "pestApply",
-    "question": "Before buying or mixing a pesticide, you should first confirm the label lists:",
-    "optionA": "Your site and pest",
-    "optionB": "The pest alone",
+    "question": "Unless the label says otherwise, which of these must it list for your use to be legal?",
+    "optionA": "The treatment site",
+    "optionB": "The target pest",
     "optionC": "Your nozzle type",
     "optionD": "Your state's name",
     "correctAnswer": "A",
     "correctIndex": 0,
-    "explanation": "The site (crop, animal or location) must be on the labeling, and the label must not prohibit use on your target pest."
+    "explanation": "The site (crop, animal or location) must be on the labeling. A pest that is not listed may still be treated on a listed site unless the labeling prohibits it."
   },
   {
     "type": "PESTICIDE",
@@ -2541,53 +2541,53 @@
     "question": "A worn nozzle tip usually:",
     "optionA": "Sprays less than rated",
     "optionB": "Sprays more than rated",
-    "optionC": "Makes larger droplets",
+    "optionC": "Keeps its rated output",
     "optionD": "Stops all flow",
     "correctAnswer": "B",
     "correctIndex": 1,
-    "explanation": "Wear enlarges the orifice, raising flow and distorting the pattern, so worn tips over-apply. Check and replace them during calibration."
+    "explanation": "Wear raises the flow rate, so worn tips over-apply. Check nozzle output during calibration and replace worn tips."
   },
   {
     "type": "PESTICIDE",
     "state": "ALL",
     "questionId": "PESTICIDE-APP-007",
     "category": "pestApply",
-    "question": "Your 500-gallon tank needs a product at 2 pounds per 100 gallons. How much product goes in a full tank?",
-    "optionA": "10 pounds",
+    "question": "Your 350-gallon tank needs a product at 4 pounds per 100 gallons. How much product goes in a full tank?",
+    "optionA": "14 pounds",
     "optionB": "4 pounds",
-    "optionC": "20 pounds",
-    "optionD": "25 pounds",
+    "optionC": "3.5 pounds",
+    "optionD": "87.5 pounds",
     "correctAnswer": "A",
     "correctIndex": 0,
-    "explanation": "500 gallons x 2 pounds / 100 gallons = 10 pounds."
+    "explanation": "350 gallons x 4 pounds / 100 gallons = 14 pounds."
   },
   {
     "type": "PESTICIDE",
     "state": "ALL",
     "questionId": "PESTICIDE-APP-008",
     "category": "pestApply",
-    "question": "A sprayer applies 15 gallons per acre. How much spray mix is needed for 3.5 acres?",
-    "optionA": "18.5 gallons",
-    "optionB": "4.3 gallons",
-    "optionC": "105 gallons",
-    "optionD": "52.5 gallons",
+    "question": "A sprayer applies 12 gallons per acre. How much spray mix is needed for 4.5 acres?",
+    "optionA": "16.5 gallons",
+    "optionB": "2.7 gallons",
+    "optionC": "108 gallons",
+    "optionD": "54 gallons",
     "correctAnswer": "D",
     "correctIndex": 3,
-    "explanation": "Gallons per acre x acres = 15 x 3.5 = 52.5 gallons."
+    "explanation": "Gallons per acre x acres = 12 x 4.5 = 54 gallons."
   },
   {
     "type": "PESTICIDE",
     "state": "ALL",
     "questionId": "PESTICIDE-APP-009",
     "category": "pestApply",
-    "question": "The label rate is 3 pounds of product per acre. How much product treats 3.5 acres?",
-    "optionA": "6.5 pounds",
-    "optionB": "1.17 pounds",
-    "optionC": "10.5 pounds",
-    "optionD": "14 pounds",
+    "question": "The label rate is 4 pounds of product per acre. How much product treats 6.5 acres?",
+    "optionA": "10.5 pounds",
+    "optionB": "1.63 pounds",
+    "optionC": "26 pounds",
+    "optionD": "28 pounds",
     "correctAnswer": "C",
     "correctIndex": 2,
-    "explanation": "Acres x pounds per acre = 3.5 x 3 = 10.5 pounds."
+    "explanation": "Acres x pounds per acre = 6.5 x 4 = 26 pounds."
   },
   {
     "type": "PESTICIDE",

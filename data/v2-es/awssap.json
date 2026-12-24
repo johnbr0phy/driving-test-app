@@ -655,264 +655,264 @@
    ]
   },
   "SAP-T1-066": {
-   "stem": "Probar una aplicación multi-AZ sobrevive una pérdida de zona, parando la prueba si aumentan los errores. ¿Qué debe usar el equipo?",
-   "explanation": "El FIS AZ Disponibilidad: El escenario Power Interruption inyecta los síntomas de una salida de zona completa, y una alarma CloudWatch como condición de parada lo detiene. El escenario se envía sin condiciones de parada, por lo que el equipo debe añadir uno. Una evaluación por sí solo no inyecta ningún fallo.",
+   "stem": "Demostrar que una aplicación multizona sobrevive a la pérdida de una zona, deteniendo la prueba si aumentan los errores. ¿Qué debe usar el equipo?",
+   "explanation": "El escenario AZ Availability: Power Interruption de FIS inyecta los síntomas de una interrupción completa de zona y una alarma de CloudWatch configurada como condición de parada lo detiene. El escenario viene sin condiciones de parada, así que el equipo debe añadir una. Una evaluación por sí sola no inyecta ningún fallo.",
    "options": [
-    "Evaluación del Centro de Resiliencia únicamente",
-    "Route 53 cheque de salud en cada punto final AZ",
-    "escenario FIS con condición de parada de alarma",
-    "Controles de routa ARC para cada zona"
+    "Solo evaluación de Resilience Hub",
+    "Comprobación de estado de Route 53 en cada punto de conexión de zona",
+    "Escenario de FIS con una alarma como condición de parada",
+    "Controles de enrutamiento de ARC para cada zona"
    ]
   },
   "SAP-T1-067": {
-   "stem": "Las alarmas existentes de CloudWatch en 90 cuentas necesitan una respuesta central. ¿Cómo pueden unirse automáticamente las cuentas nuevas y el personal aprueba cada solución antes de que se ejecute en la cuenta afectada? (Elija tres.)",
-   "explanation": "Para avanzar necesita una regla y un papel en cada cuenta de envío, que StackSets gestionado por los servicios puede desplegarse automáticamente en cuentas agregadas más adelante, y un autobús central que acepta eventos de la organización. Un libro de ejecución en la cuenta de operaciones puede pausar para su aprobación y luego ejecutar una segunda automatización en la cuenta afectada, porque la acción de aprobación no admite automatizaciones de múltiples cuentas. Los enlaces de observabilidad comparten métricas, registros y trazas para ver; no transmiten los cambios estatales de las alarmas existentes.",
+   "stem": "Las alarmas de CloudWatch existentes en 90 cuentas necesitan una respuesta centralizada. ¿Cómo pueden incorporarse automáticamente las cuentas nuevas y aprobar el personal cada reparación antes de que se ejecute en la cuenta afectada? (Elige tres).",
+   "explanation": "El reenvío requiere una regla y un rol en cada cuenta emisora; los StackSets administrados por el servicio pueden desplegarlos automáticamente en cuentas añadidas después. También requiere un bus central que acepte eventos de la organización. Un runbook en la cuenta de operaciones puede pausar para obtener aprobación y ejecutar luego una segunda automatización en la cuenta afectada, porque la acción de aprobación no admite automatizaciones multicuenta. Los enlaces de observabilidad comparten métricas, registros y trazas para consultarlos, pero no reenvían los cambios de estado de las alarmas existentes.",
    "options": [
-    "Regla central que inicia un libro de cálculo que busca aprobación antes de reparaciones",
-    "Libro de ejecución multicuenta con aprobación en cada cuenta de destino",
-    "StackSet gestionado por los servicios para la transmisión de reglas y funciones",
+    "Regla central que inicia un runbook que solicita aprobación antes de reparar",
+    "Runbook multicuenta con aprobación en cada cuenta de destino",
+    "StackSet administrado por el servicio para reenviar reglas y roles",
     "Enlaces de observabilidad para compartir métricas centralmente",
-    "StackSet autogestionado para la transmisión de reglas y roles",
-    "Autobús de eventos centrales aceptando eventos de la organización"
+    "StackSet autoadministrado para reenviar reglas y roles",
+    "Bus central de eventos que acepta eventos de la organización"
    ]
   },
   "SAP-T1-068": {
-   "stem": "Una base de conocimiento gestionada por el cliente debe devolver sólo los pedazos del departamento de llamadas y reflejar las ediciones. ¿Qué dos encajan? (Elija dos.)",
-   "explanation": "Filtros de metadatos en Retrieve o RetrieveAndGenerate limit results to chunks whose metadata match, such as a department attributed. After files change in the data source, an incremental sync indexes the edits again so that results reflect them.",
+   "stem": "Una base de conocimiento administrada por el cliente debe devolver solo fragmentos del departamento de quien realiza la llamada y reflejar las modificaciones. ¿Qué dos opciones son adecuadas? (Elige dos).",
+   "explanation": "Los filtros de metadatos de Retrieve o RetrieveAndGenerate limitan los resultados a fragmentos cuyos metadatos coinciden, como un atributo de departamento. Cuando se modifican archivos en el origen de datos, una sincronización incremental vuelve a indexar los cambios para que los resultados los reflejen.",
    "options": [
-    "Cambiar la fuente de datos a ningún retorcido",
-    "Retrieval de filtro en un campo de departamento",
-    "Aumentar el número de broches de origen",
-    "Sincronizar la fuente de datos después de los cambios",
-    "Un modelo para cada departamento"
+    "Cambiar el origen de datos para no dividirlo en fragmentos",
+    "Filtrar la recuperación por un campo de departamento",
+    "Aumentar el número de fragmentos de origen",
+    "Sincronizar el origen de datos después de los cambios",
+    "Ajustar un modelo para cada departamento"
    ]
   },
   "SAP-T1-069": {
-   "stem": "Los subredes privados en un VPC IPv4 solo deben llegar a Internet sobre IPv6, solo desbordando.¿Qué dos pasos son necesarios? (Elija dos.)",
-   "explanation": "La adición IPv6 comienza con la asociación de un bloque CIDR IPv6 con el VPC y un /64 con cada subred, y subredes privados luego ruta ::/0 a una puerta de acceso a Internet sólo egress, que permite la salida IPv6 y bloquea las conexiones de entrada. El soporte IPv6 de una puerta de entrada NAT es NAT64, que permite a los clientes IPv6 llegar a destinos IPv4 en lugar de IPv6, el soporte IPv4 no puede ser eliminado de una VPC, y una puerta de entrada de egress no toma ningún grupo de seguridad.",
+   "stem": "Las subredes privadas de una VPC solo IPv4 deben acceder a internet mediante IPv6, únicamente en sentido saliente. ¿Qué dos pasos son necesarios? (Elige dos).",
+   "explanation": "Añadir IPv6 empieza por asociar un bloque CIDR IPv6 a la VPC y un /64 a cada subred; después, las subredes privadas dirigen ::/0 a una puerta de enlace de internet solo de salida, que permite IPv6 saliente y bloquea conexiones entrantes. El soporte IPv6 de una puerta de enlace NAT es NAT64, que permite a los clientes IPv6 acceder a destinos IPv4 en lugar de IPv6. No se puede eliminar el soporte IPv4 de una VPC y una puerta de enlace solo de salida no admite grupos de seguridad.",
    "options": [
-    "Ruta ::/0 a la puerta de entrada NAT",
-    "Dar la puerta de entrada un grupo de seguridad IPv6",
-    "Ruta ::/0 a una puerta de entrada de un solo paso",
-    "Eliminar los CIDRs IPv4 de los subredes VPC",
-    "Agregue un CIDR IPv6 a la VPC y subredes"
+    "Dirigir ::/0 a la puerta de enlace NAT",
+    "Asignar a la puerta de enlace un grupo de seguridad IPv6",
+    "Dirigir ::/0 a una puerta de enlace solo de salida",
+    "Eliminar los CIDR IPv4 de las subredes de VPC",
+    "Añadir un CIDR IPv6 a la VPC y las subredes"
    ]
   },
   "SAP-T1-070": {
    "stem": "Un servicio de streaming necesita balanceadores de carga privados y caché de borde. Sólo los suscriptores pueden acceder a los muchos archivos de una película. ¿Cómo puede mantener las URLs sin cambios? (Elija dos.)",
-   "explanation": "Un origen VPC permite que CloudFront alcance un balanceador de carga en un subred privado, y las cookies firmadas abren muchos archivos restringidos sin cambiar su URLs. Un límite de lista de prefijos que puede conectar pero todavía necesita un balanceador de carga que se haga a través de Internet, y URLs firmó los enlaces. Global Accelerator puede alcanzar un balanceador de carga interno, pero proxie paquetes a la aplicación en lugar de archivos de caché.",
+   "explanation": "Un origen de VPC permite a CloudFront acceder a un balanceador en una subred privada y las cookies firmadas permiten abrir muchos archivos restringidos sin cambiar sus URL. Una lista de prefijos limita quién puede conectarse, pero sigue requiriendo un balanceador orientado a internet; las URL firmadas cambian los enlaces. Global Accelerator puede acceder a un balanceador interno, pero reenvía paquetes a la aplicación en lugar de almacenar archivos en caché.",
    "options": [
     "Global Accelerator con un ALB interno",
-    "CloudFront firmó URLs por archivo",
-    "CloudFront firmó cookies en el inicio de sesión",
-    "ALB público limitado a la lista de prefijos CloudFront",
-    "Origen de CloudFront VPC con un ALB interno"
+    "URL firmadas de CloudFront por archivo",
+    "Cookies firmadas de CloudFront al iniciar sesión",
+    "ALB público limitado a la lista de prefijos de CloudFront",
+    "Origen de VPC de CloudFront con un ALB interno"
    ]
   },
   "SAP-T1-071": {
-   "stem": "Cincuenta cuentas envían llamadas al cliente a Amazon Transcribe y Comprehend. Por defecto AWS no debe almacenar ese contenido para mejorar sus servicios, incluyendo en futuras cuentas. Una unidad de investigación debe ser capaz de revertir esto para su propio OU. ¿Qué cabe?",
-   "explanation": "Cada cuenta hereda una política de exclusión de servicios de IA en la raíz de la organización, incluyendo aquellos que se unen más tarde. Dejar libre las políticas infantiles para cambiar el entorno permite que la unidad de investigación vuelva a optar por una política en su propio OU; bloquear los cambios de los niños bloquearía el ajuste de la raíz para todos. Una política adjunta a cada cuenta actual pierde cuentas futuras.",
+   "stem": "Cincuenta cuentas envían llamadas de clientes a Amazon Transcribe y Comprehend. De forma predeterminada, AWS no debe almacenar ese contenido para mejorar sus servicios, incluidas las cuentas futuras. Una unidad de investigación debe poder revertirlo para su propia OU. ¿Qué opción es adecuada?",
+   "explanation": "Todas las cuentas heredan una política de exclusión de servicios de IA aplicada a la raíz de la organización, incluso las que se incorporan después. Permitir que las políticas hijas cambien la configuración permite a la unidad de investigación volver a aceptar el uso mediante una política en su propia OU; bloquear estos cambios fijaría la configuración de la raíz para todos. Adjuntar una política a cada cuenta actual no abarca cuentas futuras.",
    "options": [
-    "Políticas de exclusión de los servicios de inteligencia artificial en cada cuenta, cambios permitidos",
-    "Política de exclusión de servicios de inteligencia artificial en la raíz, los cambios de los niños",
-    "Políticas de exclusión de los servicios de inteligencia artificial en cada cuenta, los cambios de los niños bloqueados",
-    "Política de exclusión de servicios de inteligencia artificial en la raíz, los cambios de los niños bloqueados"
+    "Política de exclusión de servicios de IA de cada cuenta, cambios de políticas hijas permitidos",
+    "Política de exclusión de servicios de IA en la raíz, cambios de políticas hijas permitidos",
+    "Política de exclusión de servicios de IA de cada cuenta, cambios de políticas hijas bloqueados",
+    "Política de exclusión de servicios de IA en la raíz, cambios de políticas hijas bloqueados"
    ]
   },
   "SAP-T1-072": {
-   "stem": "Una empresa quiere la misma política de IAM para servir a cada nuevo proyecto. Un papel debe alcanzar sólo recursos pertenecientes a su propio proyecto. ¿Qué dos pasos implementan el control de acceso basado en atributos? (Elija dos.)",
-   "explanation": "ABAC puede comparar el papel y las etiquetas de los proyectos de recursos en una política común. Requirir una etiqueta que exista no compara su valor, y un valor fijo no puede distinguir los proyectos.",
+   "stem": "Una empresa quiere usar la misma política de IAM para cada proyecto nuevo. Un rol solo debe acceder a recursos pertenecientes a su propio proyecto. ¿Qué dos pasos implementan el control de acceso basado en atributos (ABAC)? (Elige dos).",
+   "explanation": "ABAC puede comparar las etiquetas de proyecto del rol y del recurso en una política común. Requerir que exista una etiqueta no compara su valor, y un valor fijo no permite distinguir proyectos.",
    "options": [
-    "Requiere solamente la presencia del atributo de recursos",
-    "Dar todos los papeles el mismo valor de proyecto fijo",
-    "Requiere valores de proyecto iguales en la política",
-    "Asignar un atributo de proyecto a las funciones y los recursos",
-    "Establecer una constante de proyecto independiente en cada política de equipo"
+    "Requerir solo la presencia del atributo del recurso",
+    "Asignar a todos los roles el mismo valor fijo de proyecto",
+    "Requerir valores de proyecto coincidentes en la política",
+    "Asignar un atributo de proyecto a roles y recursos",
+    "Establecer una constante de proyecto distinta en la política de cada equipo"
    ]
   },
   "SAP-T1-073": {
-   "stem": "Los equipos comparten un grupo de EKS, cada uno en su propio espacio de nombres. ¿Finanzas quiere que cada equipo cargado por la CPU de sus pods y el uso de la memoria?",
-   "explanation": "Los datos de asignación de costos divididos dividen el costo de las instancias EC2 compartidas entre las pods EKS o las tareas ECS por CPU y memoria, y aparece en una exportación Cost and Usage Report. Las etiquetas de los nodos sólo dan el costo de casos enteros.",
+   "stem": "Los equipos comparten un clúster de EKS, cada uno en su propio espacio de nombres. Finanzas quiere asignar a cada equipo costos según el uso de CPU y memoria de sus pods. ¿Qué opción es adecuada?",
+   "explanation": "Los datos de asignación dividida de costos reparten el costo de instancias EC2 compartidas entre pods de EKS o tareas de ECS según CPU y memoria, y aparecen en una exportación de Cost and Usage Report. Las etiquetas de nodos solo dan el costo de instancias completas.",
    "options": [
-    "Datos de asignación de gastos",
-    "Monitor de anomalías de coste por equipo",
+    "Datos de asignación dividida de costos (split cost allocation data)",
+    "Monitor de anomalías de costos por equipo",
     "Etiquetas de asignación de costos en los nodos",
-    "Plan de ahorros separados por equipo"
+    "Savings Plan independiente por equipo"
    ]
   },
   "SAP-T1-074": {
-   "stem": "¿Qué dos copias resisten a la eliminación temprana incluso por un administrador con permiso para evitar controles de gobernanza? (Elija dos.)",
-   "explanation": "La retención de cumplimiento protege una versión S3 incluso desde root. Un bloqueo de cumplimiento EBS evita el desbloqueo temprano después de su período de enfriamiento. Un administrador autorizado puede deshacer la protección de la gobernanza o desbloquear una instantánea durante el enfriamiento.",
+   "stem": "Las fechas de fin de retención aún están en el futuro. ¿Qué dos copias impiden su eliminación anticipada incluso por un administrador con permiso para eludir controles de gobernanza? (Elige dos).",
+   "explanation": "La retención de cumplimiento protege una versión de S3 incluso frente al usuario raíz. Un bloqueo de cumplimiento de EBS impide desbloquearla antes de tiempo después del período de reflexión. Un administrador autorizado puede deshacer la protección de gobernanza o desbloquear una instantánea durante el período de reflexión.",
    "options": [
-    "Una instantánea EBS en su período de enfriamiento de cumplimiento",
-    "Una instantánea EBS bloqueada en modo de gobernanza",
-    "Versión de objeto S3 bajo retención de gobernanza",
-    "Una instantánea EBS pasado su período de enfriamiento de cumplimiento",
-    "Versión de objeto S3 bajo retención de cumplimiento"
+    "Una instantánea de EBS en su período de reflexión de cumplimiento",
+    "Una instantánea de EBS bloqueada en modo de gobernanza",
+    "Una versión de objeto de S3 bajo retención de gobernanza",
+    "Una instantánea de EBS tras su período de reflexión de cumplimiento",
+    "Una versión de objeto de S3 bajo retención de cumplimiento"
    ]
   },
   "SAP-T1-075": {
-   "stem": "Cada capa de una pila de cinco capas de retries llamadas fallidas, y la base de datos lenta en la parte inferior se muestra abrumada. ¿Cuáles dos cambios coinciden con la guía AWS? (Elija dos.)",
-   "explanation": "Las entradas en cada capa se multiplican, por lo que la Biblioteca de AWS Builders aconseja volver a entrar en un solo punto en la pila y limitar cuántas veces se retrae un cliente. Retretar hasta el éxito o a intervalos cortos fijos sigue agregando carga a un servicio que ya está luchando.",
+   "stem": "Cada capa de una pila de cinco capas reintenta llamadas fallidas y la base de datos lenta de la capa inferior se sobrecarga. ¿Qué dos cambios coinciden con las recomendaciones de AWS? (Elige dos).",
+   "explanation": "Los reintentos en cada capa se multiplican, por lo que AWS Builders' Library recomienda reintentar en un único punto de la pila y limitar cuántas veces reintenta un cliente. Reintentar hasta tener éxito o a intervalos cortos fijos sigue añadiendo carga a un servicio que ya tiene problemas.",
    "options": [
-    "Tiempos de duración en cada capa",
-    "Retira a un intervalo corto fijo",
-    "Retira hasta que la llamada tenga éxito",
-    "Limite cuántas veces los clientes retry",
-    "Retrocede a una capa de la pila"
+    "Alargar los tiempos de espera en cada capa",
+    "Reintentar a intervalos breves fijos",
+    "Reintentar hasta que la llamada tenga éxito",
+    "Limitar cuántas veces reintentan los clientes",
+    "Reintentar en una sola capa de la pila"
    ]
   },
   "SAP-T2-001": {
-   "stem": "Un equipo de CDK quiere que la síntesis se desplome cuando cualquier bucket S3 en la aplicación carece de versión. ¿Qué debe añadir?",
+   "stem": "Un equipo de CDK quiere que falle la síntesis si algún bucket de S3 de la aplicación carece de control de versiones. ¿Qué debe añadir?",
    "explanation": "Durante la síntesis, un aspecto de CDK recorre cada construcción dentro de su ámbito. La llamada Annotations.of(node).addError interrumpe la síntesis e impide la implementación. Agregar una etiqueta deja que la síntesis continúe. Un enlace de CloudFormation comprueba la pila cuando se implementa y la corrección de Config actúa en recursos ya implementados.",
    "options": [
-    "Aspectos que añaden una etiqueta a cada bucket",
-    "Aspectos que agregan una anotación de error",
-    "CloudFormation Guard gancho en la pila",
-    "AWS Config regla con auto-remediación"
+    "Aspecto que añade una etiqueta a cada bucket",
+    "Aspecto que añade una anotación de error",
+    "Hook de CloudFormation Guard en la pila",
+    "Regla de AWS Config con corrección automática"
    ]
   },
   "SAP-T2-002": {
-   "stem": "Dos VPCs en una Región intercambian tráfico pesado a través de una puerta de tránsito. ¿Cuáles dos cambios reducen el costo? (Elija dos.)",
-   "explanation": "Una conexión de pares no tiene carga por hora o procesamiento, y los datos dentro de la misma AZ sobre el par de pares es gratuito; sólo se factura la transferencia cross-AZ o cross-Region. Cada accesorio de puerta de tránsito agrega cargos por hora y por GB de procesamiento.",
+   "stem": "Dos VPC de una misma región intercambian mucho tráfico mediante una Transit Gateway. ¿Qué dos cambios reducen el costo? (Elige dos).",
+   "explanation": "Una conexión de emparejamiento no tiene cargo por hora ni por procesamiento, y la transferencia dentro de la misma zona mediante emparejamiento es gratuita; solo se facturan transferencias entre zonas o regiones. Cada conexión a Transit Gateway añade cargos por hora y procesamiento por GB.",
    "options": [
-    "Mantenga los servidores de chat en el mismo AZ",
-    "Segundo acceso por puerta de tránsito",
-    "VPN de sitio a sitio entre los VPC",
-    "Puntos finales de interfaz en cada VPC",
-    "VPC entre los dos VPC"
+    "Mantener los servidores que se comunican mucho en la misma zona de disponibilidad",
+    "Segunda conexión a Transit Gateway",
+    "VPN de sitio a sitio entre las VPC",
+    "Puntos de conexión de interfaz en cada VPC",
+    "Emparejamiento entre las dos VPC"
    ]
   },
   "SAP-T2-003": {
-   "stem": "Mueva 200 TB desde ONTAP en el local sobre un enlace de 1 Gbps. NFS, SMB y las instantáneas existentes deben sobrevivir. Los escritos pueden pausar durante una hora. ¿Qué migración funciona?",
-   "explanation": "SnapMirror replica bloques entre sistemas ONTAP y preserva las instantáneas de los volúmenes de origen. Las actualizaciones programadas funcionan mientras los usuarios siguen trabajando, por lo que sólo una transferencia final ocurre durante la congelación de escritura. DataSync ignora los caminos de .snapshot, por lo que las fotos viejas se pierden, y FSx para OpenZFS sirve NFS pero no SMB. A 1 Gbps una copia completa de 200 TB tarda semanas, no una hora.",
+   "stem": "Migrar 200 TB desde ONTAP local mediante un enlace de 1 Gbps. Deben conservarse NFS, SMB y las instantáneas existentes. Las escrituras pueden pausarse una hora. ¿Qué migración funciona?",
+   "explanation": "SnapMirror replica bloques entre sistemas ONTAP y conserva las instantáneas de los volúmenes de origen. Las actualizaciones programadas se ejecutan mientras los usuarios siguen trabajando, de modo que solo la transferencia final ocurre durante la pausa de escrituras. DataSync ignora las rutas .snapshot, por lo que se pierden las instantáneas antiguas; FSx for OpenZFS admite NFS, pero no SMB. A 1 Gbps una copia completa de 200 TB tarda semanas, no una hora.",
    "options": [
-    "FSx para OpenZFS, DataSync programado y luego sincronización final",
-    "FSx para ONTAP, DataSync programado y luego sincronización final",
-    "FSx para ONTAP, SnapMirror actualizaciones y luego sincronización final",
-    "FSx para ONTAP, copia completa SnapMirror durante la pausa"
+    "FSx for OpenZFS, DataSync programado y sincronización final",
+    "FSx for ONTAP, DataSync programado y sincronización final",
+    "FSx for ONTAP, actualizaciones de SnapMirror y sincronización final",
+    "FSx for ONTAP, copia completa de SnapMirror durante la pausa"
    ]
   },
   "SAP-T2-004": {
-   "stem": "A través de IAM Identity Center, DBAs necesita acceso idéntico al administrador en 25 cuentas de miembros. ¿Qué debe crearse?",
-   "explanation": "Un conjunto de permisos es una plantilla de políticas IAM; asignarlo a un grupo para varias cuentas hace que Identity Center cree y mantenga funciones iguales en cada uno. SCPs sólo limita los permisos y nunca los otorga.",
+   "stem": "Mediante IAM Identity Center, los administradores de bases de datos necesitan acceso administrativo idéntico en 25 cuentas miembro. ¿Qué se debe crear?",
+   "explanation": "Un conjunto de permisos es una plantilla de políticas de IAM; asignarlo a un grupo para varias cuentas hace que Identity Center cree y mantenga roles coincidentes en cada una. Las SCP solo limitan permisos, nunca los conceden.",
    "options": [
-    "Un set de permiso, muchas asignaciones",
-    "Un SCP unido a la raíz",
-    "Política de grupo en la cuenta de gestión",
-    "Función separada del IAM construida en cada cuenta"
+    "Un conjunto de permisos con múltiples asignaciones",
+    "Una SCP adjunta a la raíz",
+    "Política de grupo en la cuenta de administración",
+    "Un rol de IAM creado por separado en cada cuenta"
    ]
   },
   "SAP-T2-005": {
-   "stem": "Un administrador hará cumplir un protector Bedrock en toda la organización desde la cuenta de gestión. ¿Cuáles dos de estos pasos son necesarios? (Elija dos.)",
+   "stem": "Un administrador impondrá un guardrail de Bedrock en toda la organización desde la cuenta de administración. ¿Qué dos pasos son necesarios? (Elige dos).",
    "explanation": "La política de Bedrock en AWS Organizations apunta a una versión numerada de una barrera de protección en la cuenta de administración. Las cuentas miembro no pueden modificarla y una política basada en recursos debe permitirles llamar a bedrock:ApplyGuardrail. Se usa la barrera compartida sin crear copias ni habilitar registros de invocación. Las políticas de Automated Reasoning no admiten esta aplicación obligatoria.",
    "options": [
     "Permitir ApplyGuardrail en una política de recursos",
-    "Publicar una versión de guardia numerada",
-    "Copiar el velo en cada cuenta",
-    "Agregue una política de resonancia automatizada",
-    "Activar la iniciación de la invocación modelo"
+    "Publicar una versión numerada del guardrail",
+    "Copiar el guardrail en cada cuenta",
+    "Añadir una política de Automated Reasoning",
+    "Activar el registro de invocaciones de modelos"
    ]
   },
   "SAP-T2-006": {
-   "stem": "Un flujo de Kinesis bajo demanda tiene registros independientes. Los consumidores no deben gestionar los duros, arrendamientos o puestos de control. ¿Qué cabe?",
-   "explanation": "Para el trabajo apátridas, por registro, un consumidor de cola lee un flujo On-demand a través de una cola que rastrea la entrega y reentregue registros no reconocidos, sin fisuras, arrendamientos o puestos de control para gestionar. Los consumidores de flujo KCL todavía alquilan fragmentos y puestos de control.",
+   "stem": "Un flujo bajo demanda de Kinesis contiene registros independientes. Los consumidores no deben administrar fragmentos, arrendamientos ni puntos de control. ¿Qué opción es adecuada?",
+   "explanation": "Para trabajo sin estado por registro, un consumidor de cola lee un flujo bajo demanda mediante una cola que sigue las entregas y vuelve a entregar los registros sin confirmación, sin fragmentos, arrendamientos ni puntos de control que administrar. Los consumidores de flujo de KCL siguen utilizando arrendamientos de fragmentos y puntos de control.",
    "options": [
-    "Queue consumer on the stream",
-    "Reshard el flujo por trabajador",
-    "KCL consumidor de corriente, fan-out compartido",
-    "KCL consumidor de corriente, mejorada fan-out"
+    "Consumidor de cola en el flujo",
+    "Volver a dividir el flujo en fragmentos por proceso de trabajo",
+    "Consumidor de flujo KCL, distribución compartida",
+    "Consumidor de flujo KCL, distribución mejorada (enhanced fan-out)"
    ]
   },
   "SAP-T2-007": {
    "stem": "Una aplicación AgentCore tiene un gran catálogo de APIs. Necesita una lista corta relevante para la tarea actual, incluso cuando el usuario no conoce un nombre de API. ¿Qué capacidad de Gateway debe utilizar?",
-   "explanation": "La selección de herramientas semánticas busca las herramientas disponibles por contexto. Un prefijo depende la nominación, y la autenticación y conversión de esquema no clasifican las herramientas por relevancia.",
+   "explanation": "Semantic Tool Selection busca las herramientas disponibles por contexto. Un prefijo depende de los nombres; la autenticación y la conversión de esquemas no clasifican las herramientas por relevancia.",
    "options": [
-    "Autenticación de salida",
-    "Nombre de la herramienta prefijo emparejando",
+    "Autenticación saliente",
+    "Coincidencia de prefijos de nombres de herramientas",
     "Semantic Tool Selection",
-    "Conversión de esquemas de destino"
+    "Conversión de esquemas de destinos"
    ]
   },
   "SAP-T2-008": {
    "stem": "Un nombre de host abarca cinco regiones, dos en Europa. Route 53 debe minimizar latencia, limitando las consultas europeas a las Regiones Europeas. ¿Qué diseño funciona?",
-   "explanation": "Los registros de Alias permiten anidar las políticas Route 53, por lo que un registro de geolocalización de Europa puede llevar a registros de latencia para las dos Regiones Europeas mientras que el registro predeterminado conduce a registros de latncia para los cinco. Los registros de latencia solos, o los registros de latencia leídos primero, pueden enviar una consulta europea fuera de Europa, y un sesgo geoproximity sólo crece o encoge el área que una Región sirve.",
+   "explanation": "Los registros de alias permiten anidar políticas de Route 53, de modo que un registro de geolocalización de Europa puede dirigir a registros de latencia de las dos regiones europeas y el predeterminado a registros de latencia de las cinco regiones. Los registros de latencia por sí solos o evaluados primero pueden enviar una consulta europea fuera de Europa y un sesgo de geoproximidad solo amplía o reduce el área a la que sirve una región.",
    "options": [
     "Geolocalización primero, luego latencia por grupo",
-    "Latencia en todas las regiones y luego geolocalización",
-    "Latency en todas las regiones con cheques de salud",
+    "Latencia entre todas las regiones, luego geolocalización",
+    "Latencia entre todas las regiones con comprobaciones de estado",
     "Geoproximidad con un sesgo positivo para Europa"
    ]
   },
   "SAP-T2-009": {
-   "stem": "En muchas cuentas, el equipo debe ser dicho automáticamente cuando los recursos de una pila ya no coinciden con su plantilla. ¿Qué cabe?",
+   "stem": "En muchas cuentas, el equipo debe recibir avisos automáticos cuando los recursos de una pila dejan de coincidir con su plantilla. ¿Qué opción es adecuada?",
    "explanation": "La regla administrada cloudformation-stack-drift-detection-check de AWS Config detecta desviaciones según una programación y cuando hay cambios. Marca las pilas con desviaciones como NON_COMPLIANT, lo que permite generar alertas. Las políticas de pila y la protección contra terminación solo rigen las operaciones de actualización y eliminación de CloudFormation. Los cambios externos quedan fuera de su alcance.",
    "options": [
-    "Política de estaca que niega todas las actualizaciones",
-    "Protección de cancelación en pilas",
-    "Regla de deriva gestionada de Config",
-    "Examen de la serie de cambios antes de los despliegues"
+    "Política de pila que deniega todas las actualizaciones",
+    "Protección contra terminación de pilas",
+    "Regla administrada de detección de desviaciones de Config",
+    "Revisión del conjunto de cambios antes de desplegar"
    ]
   },
   "SAP-T2-010": {
    "stem": "¿Cómo puede una organización compartir descuentos Savings Plans en cuentas dentro de cada unidad de negocio y evitar compartir entre unidades? (Elija dos.)",
-   "explanation": "El compartir grupo restringido mantiene un compromiso dentro del grupo de propiedad, por lo que el compromiso no utilizado nunca llega a otra unidad. Los grupos provienen de una categoría de costes, y sólo la dimensión de las cuentas se puede utilizar en sus reglas, por lo que una categoría basada en etiquetas no funciona. El compartir priorizado pasa el compromiso de sobra con otras cuentas de la organización, y desactivar compartir mantiene el descuento en la cuenta que lo compró.",
+   "explanation": "El uso compartido restringido de grupos mantiene un compromiso dentro del grupo propietario, por lo que un compromiso no utilizado nunca llega a otra unidad. Los grupos proceden de una categoría de costos y en sus reglas solo se puede usar la dimensión de cuentas, así que una categoría basada en etiquetas no sirve. El uso compartido priorizado pasa el compromiso sobrante a otras cuentas de la organización, y desactivarlo mantiene el descuento en la cuenta que lo compró.",
    "options": [
-    "Recursos de grupo por etiqueta de unidad en una categoría de costo",
-    "Uso restringido de grupos",
-    "Compartir deshabilitación en cada cuenta miembro",
-    "Cuentas de grupo por unidad en una categoría de gastos",
-    "Uso de grupos prioritarios"
+    "Agrupar recursos por etiqueta de unidad en una categoría de costos",
+    "Uso compartido de grupos restringido",
+    "Desactivar el uso compartido en cada cuenta miembro",
+    "Agrupar cuentas por unidad en una categoría de costos",
+    "Uso compartido de grupos priorizado"
    ]
   },
   "SAP-T2-011": {
-   "stem": "Una aplicación .NET que se mueve a Aurora PostgreSQL debe mantener su controlador SQL Server y probar llamadas T-SQL. Un paseo de fin de semana es fino pero la replicación de la fuente está prohibida. ¿Qué migración DMS funciona?",
-   "explanation": "Babelfish permite que Aurora PostgreSQL acepte conexiones de cliente SQL Server y T-SQL con pocos cambios de código y los mismos controladores. Una carga completa en la reducción copia los datos durante la salida aprobada y no necesita captura de cambio. La replicación continua de SQL Server depende MS-Replication o MS-CDC que se establezca en la fuente, que los administradores se niegan. Convertir el esquema por sí solo deja las llamadas T-SQL de la aplicación y los controladores SQL Server para ser cambiados.",
+   "stem": "Una aplicación .NET que migra a Aurora PostgreSQL debe conservar su controlador de SQL Server y las llamadas T-SQL ya probadas. Se permite una interrupción durante un fin de semana, pero se prohíbe replicar desde el origen. ¿Qué migración con DMS funciona?",
+   "explanation": "Babelfish permite que Aurora PostgreSQL acepte conexiones de clientes de SQL Server y T-SQL con pocos cambios de código y los mismos controladores. Una carga completa durante la transición copia los datos durante la interrupción aprobada y no necesita captura de cambios. La replicación continua de SQL Server depende de configurar MS-Replication o MS-CDC en el origen, lo que los administradores no permiten. Convertir solo el esquema sigue obligando a cambiar las llamadas T-SQL y los controladores de SQL Server de la aplicación.",
    "options": [
-    "Babelfish, carga completa en la corte",
-    "Conversión de esquemas solo, carga completa en la recortación",
-    "Conversión de esquemas solo, carga completa más CDC",
+    "Babelfish, carga completa durante la transición",
+    "Solo conversión de esquema, carga completa durante la transición",
+    "Solo conversión de esquema, carga completa más CDC",
     "Babelfish, carga completa más CDC"
    ]
   },
   "SAP-T2-012": {
-   "stem": "Un minorista está moviendo a los compradores de un antiguo directorio a Cognito. El directorio puede verificar contraseñas pero no pueden exportarlas o sus hashes. Los compradores activos deben mantener sus contraseñas, y el directorio cierra en un año. ¿Qué cabe?",
-   "explanation": "El activador de usuario migrate comprueba la contraseña de un comprador contra el directorio antiguo en el primer inicio de sesión y crea el perfil del grupo de usuario, por lo que la contraseña se lleva y el directorio ya no es necesario para ese comprador. Una importación CSV sin contraseña hahes deja que los usuarios tengan que restablecer sus contraseñas. Federación y desarrollador autenticados identidades siguen dependiendo del antiguo directorio para registrarse.",
+   "stem": "Un comercio minorista migra compradores de un directorio antiguo a Cognito. El directorio puede verificar contraseñas, pero no puede exportarlas ni sus hashes. Los compradores activos deben conservar sus contraseñas y el directorio se cierra dentro de un año. ¿Qué opción es adecuada?",
+   "explanation": "El desencadenador de migración de usuario comprueba la contraseña del comprador contra el directorio antiguo en el primer inicio de sesión y crea su perfil en el grupo de usuarios, de modo que conserva la contraseña y ya no necesita el directorio. Una importación CSV sin hashes de contraseñas obliga a los usuarios a restablecerlas. La federación y las identidades autenticadas por el desarrollador siguen dependiendo del directorio antiguo para iniciar sesión.",
    "options": [
-    "Grupo de usuario cargada con todos los compradores por un trabajo de importación CSV",
-    "Grupo de identidad que utiliza el antiguo directorio para las identidades autenticadas del desarrollador",
-    "Grupo de usuario con un gatillo Lambda que migra a los compradores en el inicio de sesión",
-    "Grupo de usuario que federada se inscribe en el antiguo directorio de OIDC"
+    "Grupo de usuarios cargado con todos los compradores mediante un trabajo de importación CSV",
+    "Grupo de identidades que utiliza el directorio antiguo para identidades autenticadas por el desarrollador",
+    "Grupo de usuarios con un desencadenador Lambda que migra compradores al iniciar sesión",
+    "Grupo de usuarios que federa el inicio de sesión con el directorio antiguo mediante OIDC"
    ]
   },
   "SAP-T2-013": {
    "stem": "Los analistas quieren CloudTrail, VPC Flow Logs y Route 53 Resolver logs de todas las cuentas, normalizados a OCSF. ¿Qué cabe?",
-   "explanation": "Security Lake recoge estas fuentes a través de cuentas y Regiones en buckets S3 que posee, convirtiéndolas en Parquet y el marco de esquema de ciberseguridad abierta. Security Hub CSPM trabaja con hallazgos, no datos de registro bruto.",
+   "explanation": "Security Lake recopila estos orígenes entre cuentas y regiones en buckets S3 de tu propiedad, y los convierte a Parquet y al formato Open Cybersecurity Schema Framework. Security Hub CSPM trabaja con hallazgos, no con datos de registros sin procesar.",
    "options": [
     "Security Hub CSPM",
     "Amazon Security Lake",
-    "GuardDuty delegado admin",
+    "Administrador delegado de GuardDuty",
     "CloudWatch Logs Insights"
    ]
   },
   "SAP-T2-014": {
-   "stem": "Las instancias EC2 en 60 cuentas no tienen métricas de salud. ¿Cómo puede un corredor de reparación limitar cuentas concurrentes y no iniciar cuentas adicionales después de dos fallos?",
-   "explanation": "Una automatización de múltiples cuentas puede superar cuántas cuentas y regiones funcionan a la vez, y su umbral de error de ubicación impide que otros empiecen después de un número de errores. Una alarma CloudWatch también puede cancelar una automatización, pero necesita una métrica para ver. Una asociación creada en cada cuenta no se limita a cuántos relatos cambian juntos o cuentan fracasos a través de ellos.",
+   "stem": "Las instancias EC2 de 60 cuentas no tienen métricas de estado. ¿Cómo puede un runbook de reparación limitar las cuentas simultáneas y no iniciar más cuentas tras dos fallos?",
+   "explanation": "Una automatización multicuenta puede limitar cuántas cuentas y regiones se ejecutan a la vez, y su umbral de errores por ubicación impide iniciar más cuando se alcanza un número definido de errores. Una alarma de CloudWatch también puede cancelar una automatización, pero necesita una métrica que observar. Una asociación creada en cada cuenta no limita cuántas cuentas cambian juntas ni cuenta los fallos entre ellas.",
    "options": [
-    "Administrador de Estado por cuenta, concurrencia y alarma CloudWatch",
-    "Automatización de múltiples cuentas, concurrencia de ubicación y alarma CloudWatch",
-    "Automatización de múltiples cuentas, lugar de coincidencia y umbral de error",
-    "State Manager por cuenta, umbral de concurrencia y error"
+    "State Manager por cuenta, concurrencia y alarma de CloudWatch",
+    "Automation multicuenta, concurrencia por ubicación y alarma de CloudWatch",
+    "Automation multicuenta, concurrencia por ubicación y umbral de errores",
+    "State Manager por cuenta, concurrencia y umbral de errores"
    ]
   },
   "SAP-T2-015": {
    "stem": "En EKS con Fargate, los equipos crean sus propios Ingress. ¿Cómo puede el equipo de plataforma evitar que un equipo sobrescriba las rutas de otro?",
-   "explanation": "Los ingresos que comparten un grupo de ingresos se fusionan en un ALB, y AWS advierte que cualquiera que pueda crear Ingresos podría entonces sobrescribir las reglas existentes, por lo que un grupo se adapta sólo a los equipos dentro de un límite de confianza. Sin un grupo cada Ingress mantiene su propio balanceador de carga, a un costo más alto. Los Pods en Fargate requieren objetivos IP, porque los objetivos de instancia registran los nodos de clúster.",
+   "explanation": "Los Ingress que comparten un grupo se combinan en un ALB, y AWS advierte que cualquiera que pueda crear Ingress podría sobrescribir las reglas existentes, por lo que un grupo solo es adecuado para equipos dentro de un mismo límite de confianza. Sin un grupo, cada Ingress conserva su propio balanceador de carga, a mayor costo. Los pods de Fargate requieren destinos de tipo IP porque los de tipo instancia registran nodos del clúster.",
    "options": [
-    "Objetivos de la IngressGroup compartidos",
-    "No compartido IngressGroup, IP targets",
-    "No compartidos IngressGroup, ejemplo objetivos",
-    "IngressGroup, IP targets"
+    "IngressGroup compartido, destinos de tipo instancia",
+    "Sin IngressGroup compartido, destinos de tipo IP",
+    "Sin IngressGroup compartido, destinos de tipo instancia",
+    "IngressGroup compartido, destinos de tipo IP"
    ]
   },
   "SAP-T2-016": {

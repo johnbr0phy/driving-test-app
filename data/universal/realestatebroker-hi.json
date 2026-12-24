@@ -51,7 +51,6 @@
       "REBRLA-VALUE-046"
     ],
     "rebAgency": [
-      "REBRAL-AGENCY-009",
       "REBRAL-AGENCY-021",
       "REBRAR-AGENCY-007",
       "REBRDE-AGENCY-028",
@@ -61,6 +60,7 @@
       "REBRLA-AGENCY-046",
       "REBRLA-AGENCY-048",
       "REBRMI-AGENCY-011",
+      "REBRMN-AGENCY-044",
       "REBRMN-AGENCY-045",
       "REBRMN-AGENCY-049",
       "REBRMN-AGENCY-053",
@@ -114,6 +114,9 @@
     ]
   },
   "left_out": {
+    "Too close to own REBRHI-AGENCY-050, which asks when a paid option becomes a sale contract": [
+      "REBRAL-AGENCY-009"
+    ],
     "Given away by option A of REBRHI-AGENCY-031, \"General agency for ongoing management\", which pairs this key with this fact pattern": [
       "REBRNE-AGENCY-020"
     ],

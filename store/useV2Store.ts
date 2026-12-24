@@ -1,7 +1,8 @@
 import { queueAchievementCelebration } from "@/lib/achievementCelebration";
 import { create } from "zustand";
 import { persist, createJSONStorage } from "zustand/middleware";
-import { withoutExamV2 } from "@/lib/v2/merge";
+import { creditFirstQuestion, type FirstQuestionCredit, type FirstQuestionCredits } from "@/lib/firstQuestionCredit";
+import { applyDrillAnswer, withoutExamV2 } from "@/lib/v2/merge";
 import { BasicsSkillState, DrillState, QuestionTally, TestResultV2, TestSessionV2 } from "@/lib/v2/types";
 import { EMPTY_DRILL } from "@/lib/v2/training";
 import { isAnswered } from "@/lib/v2/grading";
@@ -35,12 +36,16 @@ interface V2State {
   questionStats: Record<string, Record<string, QuestionTally>>;
   /** Account this local copy was last synced with (null = guest data). */
   syncedUid: string | null;
+  firstQuestions: FirstQuestionCredits;
+  /** Fresh answers on a landing before the dashboard account load. Not persisted. */
+  pendingFirstAnswers: Record<string, PendingFirstAnswer>;
 
   putSession: (session: TestSessionV2) => void;
   removeSession: (key: string) => void;
   addResult: (result: TestResultV2) => void;
   /** base: the state to build on when the key has none yet (a carried-over drill). */
-  answerDrill: (key: string, questionId: string, correct: boolean, base?: DrillState) => void;
+  answerDrill: (key: string, questionId: string, correct: boolean, base?: DrillState, first?: { uid: string | null }) => void;
+  restoreFirstQuestion: (examId: string, opener: FirstQuestionCredit) => void;
   resetDrill: (key: string) => void;
   /** Seed drills that have no state yet (v1 progress carried over); existing drills are left alone. */
   seedDrills: (patch: Record<string, DrillState>) => void;
@@ -52,8 +57,9 @@ interface V2State {
   replaceData: (data: V2Data, syncedUid: string | null) => void;
 }
 
-export type V2Data = Pick<V2State, "sessions" | "results" | "drills" | "basics" | "goals" | "questionStats">;
-export const EMPTY_V2: V2Data = { sessions: {}, results: [], drills: {}, basics: {}, goals: {}, questionStats: {} };
+export type V2Data = Pick<V2State, "sessions" | "results" | "drills" | "basics" | "goals" | "questionStats" | "firstQuestions">;
+export type PendingFirstAnswer = { uid: string | null; key: string; questionId: string; correct: boolean };
+export const EMPTY_V2: V2Data = { sessions: {}, results: [], drills: {}, basics: {}, goals: {}, questionStats: {}, firstQuestions: {} };
 
 export const useV2Store = create<V2State>()(
   persist(
@@ -64,6 +70,8 @@ export const useV2Store = create<V2State>()(
       basics: {},
       goals: {},
       questionStats: {},
+      firstQuestions: {},
+      pendingFirstAnswers: {},
       syncedUid: null,
 
       putSession: (session) => {
@@ -87,21 +95,27 @@ export const useV2Store = create<V2State>()(
         set((s) => ({ results: [...s.results, result] }));
       },
 
-      answerDrill: (key, questionId, correct, base) => {
-        trackQuestionsAnswered(1, examOf(key));
+      answerDrill: (key, questionId, correct, base, first) => {
+        const examId = examOf(key);
+        trackQuestionsAnswered(1, examId);
         set((s) => {
-          const d = s.drills[key] ?? base ?? EMPTY_DRILL;
-          const wrongQueue = d.wrongQueue.filter((id) => id !== questionId);
-          const next: DrillState = correct
-            ? { masteredIds: d.masteredIds.includes(questionId) ? d.masteredIds : [...d.masteredIds, questionId], wrongQueue, seen: d.seen + 1, correct: d.correct + 1 }
-            : { masteredIds: d.masteredIds, wrongQueue: [...wrongQueue, questionId], seen: d.seen + 1, correct: d.correct };
-          const examId = examOf(key);
-          const forExam = s.questionStats?.[examId] ?? {};
-          const tally = forExam[questionId] ?? { n: 0, w: 0 };
-          const questionStats = { ...s.questionStats, [examId]: { ...forExam, [questionId]: { n: tally.n + 1, w: tally.w + (correct ? 0 : 1) } } };
-          return { drills: { ...s.drills, [key]: next }, questionStats };
+          // The landing may be the first V2 page since an account switch.
+          // Never write this answer into another person's cached progress.
+          const switched = first && s.syncedUid && s.syncedUid !== first.uid;
+          const data = switched ? EMPTY_V2 : s;
+          const patch = applyDrillAnswer(data, key, questionId, correct, switched ? undefined : base);
+          if (!first) return patch;
+          const pending = { ...(switched ? {} : s.pendingFirstAnswers) };
+          if (!data.firstQuestions[examId]) pending[examId] = { uid: first.uid, key, questionId, correct };
+          return {
+            ...(switched ? { ...EMPTY_V2, syncedUid: null } : {}),
+            ...patch,
+            firstQuestions: creditFirstQuestion(data.firstQuestions, examId, { step: key, question: questionId }),
+            pendingFirstAnswers: pending,
+          };
         });
       },
+      restoreFirstQuestion: (examId, opener) => set((s) => ({ firstQuestions: creditFirstQuestion(s.firstQuestions, examId, opener) })),
       resetDrill: (key) => set((s) => ({ drills: { ...s.drills, [key]: EMPTY_DRILL } })),
       seedDrills: (patch) =>
         set((s) => {
@@ -113,14 +127,19 @@ export const useV2Store = create<V2State>()(
         trackQuestionsAnswered(state.total, examOf(key));
         set((s) => ({ basics: { ...s.basics, [key]: { ...state, done: true, completedAt: new Date().toISOString() } } }));
       },
-      resetExam: (examId) => set((s) => withoutExamV2(s, examId)),
+      resetExam: (examId) => set((s) => {
+        const pendingFirstAnswers = { ...s.pendingFirstAnswers };
+        delete pendingFirstAnswers[examId];
+        return { ...withoutExamV2(s, examId), pendingFirstAnswers };
+      }),
       setGoal: (examId, goal) => set((s) => ({ goals: { ...s.goals, [examId]: goal } })),
-      replaceData: (data, syncedUid) => set({ ...EMPTY_V2, ...data, syncedUid }),
+      replaceData: (data, syncedUid) => set({ ...EMPTY_V2, ...data, syncedUid, pendingFirstAnswers: {} }),
     }),
     {
       name: "tigertest-v2",
       storage: createJSONStorage(() => localStorage),
       version: 1,
+      partialize: ({ pendingFirstAnswers: _pending, ...rest }) => rest,
     }
   )
 );

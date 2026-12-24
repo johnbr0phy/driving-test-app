@@ -24,7 +24,7 @@ require('../lib/v2/banks/sat.ts');
 const root = path.resolve(__dirname, '..');
 const unsupported = /passing line|comfortably passing|ready to schedule|schedule your NCLEX|solid sign|measures readiness|ready to pass|you(?:'|&#x27;)re ready/i;
 const limitation = /Practice percentages do not predict your NCLEX result/;
-const emptyState = () => ({ sessions: {}, results: {}, drills: {}, basics: {}, goals: {}, setGoal() {}, removeSession() {} });
+const emptyState = () => ({ sessions: {}, results: {}, drills: {}, basics: {}, goals: {}, firstQuestions: {}, syncedUid: null, restoreFirstQuestion() {}, setGoal() {}, removeSession() {} });
 let state = emptyState();
 const stubs = {
   '@/hooks/useHydration': { useHydration: () => true },

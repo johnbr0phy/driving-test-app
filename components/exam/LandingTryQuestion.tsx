@@ -76,7 +76,7 @@ export function LandingTryQuestion({ q, rich, lang, switchLanguage = true, onAns
   /** "Keep going" switches the visitor to `lang` (a landing in its URL's language). */
   switchLanguage?: boolean;
   /** Runs before the answer is recorded; returning false shows the result without recording it. */
-  onAnswer?: () => boolean | void;
+  onAnswer?: () => boolean | "first-question" | void;
   savedLabel?: string;
   /** Only the exam landing participates in the layout test. */
   first?: { topic?: string };
@@ -180,19 +180,21 @@ export function LandingTryQuestion({ q, rich, lang, switchLanguage = true, onAns
     if (ok) playCorrectSound();
     else playIncorrectSound();
     // Lets the hero hold its Start button text, so nothing above the card moves.
-    if (onAnswer?.() === false) {
+    const outcome = onAnswer?.();
+    if (outcome === false) {
       setRecorded(false);
       return;
     }
+    const firstQuestion = outcome === "first-question";
     if (q.v2) {
       const carry = q.v2.carryOver;
       const base = carry && inheritedDrillState(useV2Store.getState().drills[carry.legacyKey], new Set(carry.questionIds));
-      answerDrill(q.v2.drillKey, q.questionId, ok, base);
+      answerDrill(q.v2.drillKey, q.questionId, ok, base, firstQuestion ? { uid: user?.uid ?? useStore.getState().userId } : undefined);
       recordClassAnswerById(q.examId, q.questionId, q.v2.domain, ok, q.v2.order[i]);
       return;
     }
     if (!loading && !user && !isGuest) startGuestSession();
-    answerTrainingSetQuestion(q.setId, q.questionId, ok);
+    answerTrainingSetQuestion(q.setId, q.questionId, ok, firstQuestion ? q.examId : undefined);
     recordClassAnswer(q.examId, { questionId: q.questionId, category: q.category as Question["category"], optionOrder: q.optionOrder }, ok, LETTERS[i]);
   };
 

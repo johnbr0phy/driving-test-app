@@ -5,7 +5,7 @@ const { test } = require('node:test');
 const Module = require('node:module');
 const { captureMcpProgressRevision } = require('../lib/mcpProgressGuard.ts');
 const emptyQuiz = { progress: {}, recent: [] };
-const emptyV2 = { sessions: {}, results: [], drills: {}, basics: {}, goals: {}, questionStats: {} };
+const emptyV2 = { sessions: {}, results: [], drills: {}, basics: {}, goals: {}, questionStats: {}, firstQuestions: {} };
 let scenario;
 let effects;
 const hooks = { useEffect: (callback) => effects.push(callback), useRef: (current) => ({ current }), useState: (initial) => [initial, () => {}] };
@@ -31,17 +31,17 @@ try {
     if (request === '@/store/useQuizStore') return quizStore;
     if (request === '@/store/useV2Store') return v2Store;
     if (request === '@/lib/quizSync') return { loadQuizData: load, mergeQuizData: merge, saveQuizData: save };
-    if (request === '@/lib/v2/sync') return { loadV2: load, mergeV2: merge, saveV2: save };
+    if (request === '@/lib/v2/sync') return { loadV2: load, mergeV2: merge, saveV2: save, registerV2Flush: () => () => {} };
     return originalLoad.call(this, request, parent, isMain);
   };
   ({ QuizSync } = require('../components/quiz/QuizSync.tsx'));
   ({ V2Sync } = require('../components/v2/V2Sync.tsx'));
 } finally { Module._load = originalLoad; }
 
-async function run({ uid, syncedUid = uid, scope, revision, local, remote }) {
+async function run({ uid, syncedUid = uid, scope, revision, local, remote, pendingFirstAnswers = {} }) {
   scenario = { uid, scope, revision, remote, saved: [], mergeInputs: [], replacements: [] };
   scenario.store = {
-    ...structuredClone(local), syncedUid,
+    ...structuredClone(local), syncedUid, pendingFirstAnswers,
     replaceData(data, account) { scenario.replacements.push({ data: structuredClone(data), account }); Object.assign(scenario.store, data, { syncedUid: account }); },
   };
   effects = [];
@@ -107,3 +107,16 @@ for (const scope of ['quiz', 'v2']) {
     assert.deepEqual(result.mergeInputs, [local], 'Do not replace fresh local work on an ordinary SPA remount');
   });
 }
+
+test("v2: actual question-first answer before an authoritative dashboard load remains saved", async () => {
+  const uid = "v2-opener-load";
+  const key = "wasscemath:number";
+  const q = "opener";
+  const local = { ...emptyV2, drills: { [key]: { masteredIds: [], wrongQueue: [q], seen: 1, correct: 0 } }, firstQuestions: { wasscemath: { step: key, question: q } } };
+  const remote = { ...emptyV2, drills: { [key]: { masteredIds: ["remote"], wrongQueue: [], seen: 2, correct: 2 } } };
+  const result = await run({ uid, scope: "v2", revision: 5, local, remote, pendingFirstAnswers: { wasscemath: { uid, key, questionId: q, correct: false } } });
+  assert.deepEqual(result.saved[0].firstQuestions, local.firstQuestions);
+  assert.deepEqual(result.saved[0].drills[key].wrongQueue, [q]);
+  assert.deepEqual(result.saved[0].drills[key].masteredIds, ["remote"]);
+  assert.deepEqual(result.saved[0].questionStats.wasscemath[q], { n: 1, w: 1 });
+});

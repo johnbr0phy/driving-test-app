@@ -78,6 +78,8 @@ function ExamDashboardContent({ exam: source }: { exam: ExamConfig }) {
   const getCurrentTest = useStore((state) => state.getCurrentTest);
   const getTrainingSetProgress = useStore((state) => state.getTrainingSetProgress);
   const trainingSets = useStore((state) => state.trainingSets);
+  const firstQuestion = useStore((state) => state.firstQuestions[exam.id]);
+  const restoreFirstQuestion = useStore((state) => state.restoreFirstQuestion);
   const completeTest = useStore((state) => state.completeTest);
   const completedTests = useStore((state) => state.completedTests);
   const trainingAnswerHistory = useStore((state) => state.trainingAnswerHistory);
@@ -220,7 +222,8 @@ function ExamDashboardContent({ exam: source }: { exam: ExamConfig }) {
     ...routes.testIds.map(testComplete),
   ].filter(Boolean).length;
   const { first, done: completedSteps, total: totalSteps } = useDashboardSteps(
-    exam.id, completedPractice, parts.length + routes.testIds.length, trainingSets,
+    exam.id, completedPractice, parts.length + routes.testIds.length, trainingSets, firstQuestion,
+    hydrated && !authLoading && (!user || firestoreLoaded), restoreFirstQuestion,
   );
   const justStarted = first === 1 && !completedPractice &&
     (guestProgress ?? v1GuestCounts(exam.stateCode, completedTests, trainingAnswerHistory)).answered === 1;

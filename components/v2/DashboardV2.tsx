@@ -66,6 +66,10 @@ export function DashboardV2({ exam }: { exam: ExamV2Config }) {
   const sessions = useV2Store((s) => s.sessions);
   const results = useV2Store((s) => s.results);
   const drills = useV2Store((s) => s.drills);
+  const firstQuestion = useV2Store((s) => s.firstQuestions[exam.id]);
+  const restoreFirstQuestion = useV2Store((s) => s.restoreFirstQuestion);
+  const syncedUid = useV2Store((s) => s.syncedUid);
+  const questionStats = useV2Store((s) => s.questionStats?.[exam.id]);
   const basics = useV2Store((s) => s.basics);
   const savedGoal = useV2Store((s) => s.goals[exam.id]);
   const setGoal = useV2Store((s) => s.setGoal);
@@ -117,7 +121,9 @@ export function DashboardV2({ exam }: { exam: ExamV2Config }) {
   });
   const completedPractice = phoneSteps.filter((s) => s.complete).length + testSteps.filter((s) => s.complete).length;
   const { first, done: doneSteps, total: totalSteps } = useDashboardSteps(
-    exam.id, completedPractice, phoneSteps.length + testSteps.length, drills,
+    exam.id, completedPractice, phoneSteps.length + testSteps.length, drills, firstQuestion,
+    hydrated && !authLoading && syncedUid === (user?.uid ?? null), restoreFirstQuestion,
+    (opener) => (questionStats?.[opener.question]?.n ?? 0) > 0,
   );
   const justStarted = first === 1 && !completedPractice && guestAnswered === 1;
   const anyProgress = drillSteps.some((s) => s.started) || testSteps.some((s) => s.attempts.length > 0 || s.session);

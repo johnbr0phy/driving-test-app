@@ -1151,7 +1151,7 @@
    "explanation": "El enfoque de gestión del riesgo, parte del PID, describe cómo se gestionará el riesgo, incluyendo el procedimiento, técnicas, normas, responsabilidades, tolerancias y presentación de informes. La lista de riesgos y su historia es el registro de riesgos."
   },
   "PRINCE2-T2-056": {
-   "stem": "Considere estas declaraciones sobre el control del cambio:\n\n1. La solicitud de cambio podrá ser aprobada, rechazada o diferida.\n\n2. Sólo el director del proyecto podrá decidir sobre una solicitud de cambio.\n\n3. La junta puede delegar algunas decisiones de cambio a una autoridad de cambio.\n\n4. Los cambios en la base de referencia no necesitan un registro acordado una vez.\n\n¿Qué dos declaraciones son correctas?",
+   "stem": "Considere estas declaraciones sobre el control del cambio:\n\n1. La solicitud de cambio podrá ser aprobada, rechazada o diferida.\n\n2. Sólo el director del proyecto podrá decidir sobre una solicitud de cambio.\n\n3. La junta puede delegar algunas decisiones de cambio a una autoridad de cambio.\n\n4. Los cambios de la línea base no necesitan registrarse una vez acordados.\n\n¿Qué dos declaraciones son correctas?",
    "options": [
     "1 y 2",
     "1 y 3",
@@ -1351,14 +1351,14 @@
    "explanation": "El director del proyecto entrega el informe de fin de fase a la junta al final de cada fase, con el desempeño durante la fase y su estado al finalizar."
   },
   "PRINCE2-D-016": {
-   "stem": "En PRINCE2, ¿qué es un horario?",
+   "stem": "En PRINCE2, ¿qué es un cronograma?",
    "options": [
-    "Registro de los informes de tiempo enviados a la junta de proyectos",
-    "Una lista de los productos que se producirán durante un plan",
+    "Registro de informes periódicos enviados a la junta de proyecto",
+    "Lista de productos que se producirán durante un plan",
     "Descripción de las especificaciones de calidad de un producto",
-    "Representación gráfica de un plan, como un gráfico Gantt"
+    "Representación gráfica de un plan, como un diagrama de Gantt"
    ],
-   "explanation": "Un calendario es una representación gráfica de un plan, como un gráfico Gantt, que normalmente muestra una secuencia de tareas con asignaciones de recursos."
+   "explanation": "Un cronograma es una representación gráfica de un plan, como un diagrama de Gantt, que normalmente muestra una secuencia de tareas con asignaciones de recursos."
   },
   "PRINCE2-D-017": {
    "stem": "¿Qué pasa durante la planificación de la calidad?",
@@ -1368,7 +1368,7 @@
     "Controles independientes confirman que el proyecto está siendo ejecutado correctamente",
     "especificaciones de calidad se capturan en descripciones de productos"
    ],
-   "explanation": "La planificación de calidad captura las especificaciones de calidad para los productos del proyecto y produce las descripciones de productos asociados y el enfoque de gestión de calidad."
+   "explanation": "La planificación de calidad recoge las especificaciones de calidad de los productos del proyecto y elabora las descripciones asociadas de productos y el enfoque de gestión de la calidad. Probar productos terminados pertenece al control de calidad."
   },
   "PRINCE2-D-018": {
    "stem": "¿Por qué PRINCE2 llama a la exposición al riesgo un concepto neutral?",
@@ -1381,54 +1381,54 @@
    "explanation": "La exposición al riesgo es el grado en que un objetivo está en riesgo. Es neutral porque la exposición puede ser positiva, desde oportunidades o negativas, desde amenazas."
   },
   "PRINCE2-D-019": {
-   "stem": "Un equipo encuentra que un componente que construyó también puede ser vendido a otro departamento, un resultado positivo que nadie esperaba. ¿Qué tipo de problema es este?",
+   "stem": "Un equipo descubre que un componente que construyó también se puede vender a otro departamento, un resultado positivo que nadie esperaba. ¿Qué tipo de incidencia es?",
    "options": [
-    "Oportunidades comerciales",
+    "Oportunidad de negocio",
     "Concesión",
     "Solicitud de cambio",
-    "Riesgo de oportunidad identificado recientemente"
+    "Riesgo de oportunidad recién identificado"
    ],
-   "explanation": "Una oportunidad de negocio es un tema que representa consecuencias positivas previamente imprevistas para el proyecto o la organización de usuarios. Ya se ha encontrado, por lo que es un problema más que un riesgo."
+   "explanation": "Una oportunidad de negocio es una incidencia que representa consecuencias positivas previamente imprevistas para el proyecto o la organización usuaria. Ya se ha descubierto, por lo que es una incidencia y no un riesgo."
   },
   "PRINCE2-D-020": {
-   "stem": "¿Cuál es el objetivo de iniciar un proyecto?",
+   "stem": "¿Cuál es un objetivo de la puesta en marcha de un proyecto?",
    "options": [
-    "Los paquetes de trabajo están autorizados para cada equipo",
-    "El caso completo de negocio es aprobado por la junta de proyecto antes de la iniciación",
-    "Los productos se entregan a los usuarios",
-    "Se evalúan los enfoques alternativos y se está de acuerdo en el enfoque del proyecto"
+    "Se autorizan los paquetes de trabajo de cada equipo",
+    "La junta de proyecto aprueba el caso de negocio completo antes del inicio",
+    "Se entregan los productos a los usuarios",
+    "Se evalúan enfoques alternativos y se acuerda el enfoque del proyecto"
    ],
-   "explanation": "Comenzar evalúa enfoques alternativos y acepta el enfoque del proyecto elegido, junto con el caso de negocio de esbozo, autoridades, breves proyectos, nombramientos y el plan de fase de iniciación."
+   "explanation": "La puesta en marcha evalúa los enfoques alternativos y acuerda el enfoque elegido, junto con el caso de negocio preliminar, las autoridades, el documento de descripción del proyecto, los nombramientos y el plan de la fase de inicio."
   },
   "PRINCE2-D-021": {
-   "stem": "En PRINCE2, ¿qué es una salida?",
+   "stem": "En PRINCE2, ¿qué es un producto (output)?",
    "options": [
-    "Entregable Tangible o intangible de una actividad",
-    "Mejora mensurable de un resultado",
-    "Conjunto completo de productos de proyectos necesarios para un resultado",
-    "Resultado del cambio en el comportamiento del mundo real"
+    "Entregable tangible o intangible de una actividad",
+    "Mejora medible derivada de un resultado",
+    "Conjunto completo de productos del proyecto necesarios para un resultado",
+    "Resultado de un cambio en el comportamiento real"
    ],
-   "explanation": "Un producto es el material o intangible de una actividad. El conjunto de productos completados necesarios para obtener un resultado es una capacidad."
+   "explanation": "Un producto (output) es el entregable tangible o intangible de una actividad. El conjunto completo de productos necesarios para obtener un resultado se denomina capacidad."
   },
   "PRINCE2-D-022": {
    "stem": "La junta de proyectos delega el examen de las pequeñas solicitudes de cambio a un grupo nominado con un presupuesto. ¿Cómo se llama este grupo?",
    "options": [
-    "Equipo de garantía de proyectos",
+    "Equipo de aseguramiento del proyecto",
     "Oficina de proyectos",
-    "Apoyo a proyectos",
-    "Autoridad de cambio"
+    "Apoyo al proyecto",
+    "Autoridad de cambios"
    ],
-   "explanation": "Una autoridad de cambio es una persona o grupo a quien la junta puede delegar la responsabilidad de considerar solicitudes de cambio o desactivación de determinadas características. Puede recibir un presupuesto de cambio y aprobar cambios dentro de ella."
+   "explanation": "Una autoridad de cambios es una persona o grupo a quien la junta puede delegar la responsabilidad de considerar solicitudes de cambio o incumplimientos de especificación. Puede recibir un presupuesto de cambios y aprobarlos dentro de sus límites."
   },
   "PRINCE2-D-023": {
-   "stem": "¿Por qué un proyecto necesita un enfoque de gestión diferente de los negocios como siempre?",
+   "stem": "¿Por qué un proyecto requiere un enfoque de gestión distinto de las operaciones habituales?",
    "options": [
-    "Nunca afecta a las personas que hacen el trabajo cotidiano",
-    "Debe ser siempre manejado por un proveedor externo",
-    "Es temporal, interfuncional y trae cambio con incertidumbre",
-    "Siempre cuesta más de lo que la organización gasta en ejecutar sus operaciones"
+    "Nunca afecta a las personas que realizan el trabajo cotidiano",
+    "Siempre debe gestionarlo un proveedor externo",
+    "Es temporal y multidisciplinar e introduce cambios con incertidumbre",
+    "Siempre cuesta más de lo que la organización gasta en sus operaciones"
    ],
-   "explanation": "Los proyectos traen cambio, son temporales y multifuncionales, son únicos y llevan incertidumbre, por lo que necesitan gestión que difiere de ejecutar el negocio. Muchos proyectos son internos y casi todos afectan a la gente que hace negocios como de costumbre."
+   "explanation": "Los proyectos introducen cambios, son temporales, multidisciplinares, únicos e inciertos, por lo que requieren una gestión distinta de las operaciones habituales. Muchos proyectos son internos y casi todos afectan a quienes realizan las operaciones habituales."
   },
   "PRINCE2-D-024": {
    "stem": "¿Qué exige el principio de justificación empresarial de un proyecto?",
@@ -1443,47 +1443,47 @@
   "PRINCE2-D-025": {
    "stem": "¿De qué depende el desempeño de un proyecto PRINCE2?",
    "options": [
-    "Mayoría de la población en la junta de proyectos",
-    "Número de productos de gestión que el proyecto produce",
-    "Cuán estrecha sigue el equipo del proyecto todo el método sin ninguna adaptación",
-    "La capacidad del equipo, sus relaciones y la gente que el cambio afecta"
+    "Antigüedad de las personas en la junta de proyecto",
+    "Número de productos de gestión que produce el proyecto",
+    "Grado en que el equipo sigue el método completo sin adaptarlo",
+    "Capacidades del equipo, sus relaciones y las personas afectadas por el cambio"
    ],
    "explanation": "Cuán bien se implementa el cambio, y por lo tanto, qué tan bien se realiza el proyecto, depende de las capacidades del equipo, la fuerza de sus relaciones y las personas afectadas por el cambio."
   },
   "PRINCE2-D-026": {
    "stem": "¿Qué informe confirma la entrega de todos los productos y revisa cómo se realizó el proyecto?",
    "options": [
-    "Informe de alto nivel",
-    "Informe de las lecciones para el negocio",
-    "Informe final",
-    "Informe final del proyecto"
+    "Informe destacado (highlight report)",
+    "Informe de lecciones para el negocio",
+    "Informe de fin de fase",
+    "Informe de fin de proyecto"
    ],
-   "explanation": "El informe final del proyecto va del director del proyecto al consejo, confirmando la entrega de todos los productos, revisando el rendimiento y solicitando la aprobación para cerrar."
+   "explanation": "El director del proyecto envía el informe de fin de proyecto a la junta, confirmando la entrega de todos los productos, revisando el desempeño y solicitando aprobación para cerrarlo."
   },
   "PRINCE2-D-027": {
-   "stem": "Iniciar un proyecto tiene como objetivo dar una comprensión común de varias cosas. ¿Cuál es una de ellas?",
+   "stem": "El inicio de un proyecto pretende establecer una comprensión común de diversos aspectos. ¿Cuál es uno de ellos?",
    "options": [
-    "Cuando se llegue al siguiente límite de fase",
-    "¿Qué productos construirá el equipo esta semana",
+    "Cuándo se alcanzará el siguiente límite de fase",
+    "Qué productos construirá el equipo esta semana",
     "Cómo se supervisará y controlará el progreso",
-    "Ya sea que haya un proyecto viable y valioso"
+    "Si existe un proyecto viable que merezca la pena"
    ],
-   "explanation": "La iniciación de un proyecto tiene por objeto comprender comúnmente las razones, el alcance, la ejecución, la adopción de decisiones, la calidad, las bases de referencia, los riesgos y las cuestiones, la forma en que se supervisan y controlan los progresos, las necesidades de información y la forma en que se aplican las políticas institucionales."
+   "explanation": "El inicio de un proyecto busca una comprensión común de las razones, el alcance, la entrega, la toma de decisiones, la calidad, las líneas base, los riesgos e incidencias, cómo se supervisa y controla el progreso, las necesidades de información y cómo se aplican las políticas de negocio."
   },
   "PRINCE2-D-028": {
    "stem": "¿Qué producto de planificación es una jerarquía de todos los productos que se producirán durante un plan?",
    "options": [
-    "Estructura de la degradación de las obras",
-    "Diagrama de flujo de producto",
+    "Estructura de desglose del trabajo",
+    "Diagrama de flujo de productos",
     "Descripción del producto del proyecto",
-    "Estructura de la desglose de productos"
+    "Estructura de desglose de productos"
    ],
-   "explanation": "Una estructura de desglose de productos es una jerarquía de todos los productos que se producen durante un plan. La estructura de desglosamiento de la obra cubre el trabajo para producirlos."
+   "explanation": "Una estructura de desglose de productos es una jerarquía de todos los productos que se producirán durante un plan. La estructura de desglose del trabajo abarca el trabajo para producirlos."
   },
   "PRINCE2-D-029": {
    "stem": "¿Qué parte del registro del proyecto identifica los productos que se entregan y registra su aceptación?",
    "options": [
-    "Registro de números",
+    "Registro de incidencias",
     "Registro de productos",
     "Registro de calidad",
     "Registro de riesgos"
@@ -1493,42 +1493,42 @@
   "PRINCE2-D-030": {
    "stem": "¿Qué es un presupuesto de riesgo?",
    "options": [
-    "Dinero para pagar por el enfoque de gestión de riesgos en sí",
-    "Dinero para cubrir los cambios en la base de referencia aprobada",
-    "Dinero para financiar respuestas a las amenazas y oportunidades del proyecto",
-    "Dinero mantenido atrás por el negocio para cubrir cualquier proyecto de sobresolución"
+    "Dinero para financiar el propio enfoque de gestión de riesgos",
+    "Dinero para cubrir cambios en la línea base aprobada",
+    "Dinero para financiar respuestas a amenazas y oportunidades del proyecto",
+    "Dinero reservado por el negocio para cubrir excesos de gasto del proyecto"
    ],
-   "explanation": "Un presupuesto de riesgo es una suma de dinero para financiar respuestas específicas a las amenazas y oportunidades, como el costo de los planes de los contingentes. El dinero para los cambios es el presupuesto de cambio."
+   "explanation": "Un presupuesto de riesgos es una suma de dinero para financiar respuestas específicas a amenazas y oportunidades, como el costo de planes de contingencia. El dinero destinado a cambios es el presupuesto de cambios."
   },
   "PRINCE2-D-031": {
-   "stem": "¿Quién debería supervisar el registro de cuestiones de forma regular?",
+   "stem": "¿Quién debe supervisar periódicamente el registro de incidencias?",
    "options": [
-    "Usuario superior",
-    "Equipo de garantía de proyectos",
-    "Director de proyectos",
-    "Director del equipo"
+    "Usuario sénior",
+    "Equipo de aseguramiento del proyecto",
+    "Director del proyecto",
+    "Jefe de equipo"
    ],
-   "explanation": "El registro de cuestiones recoge y mantiene información sobre todas las cuestiones gestionadas formalmente, y debe ser supervisado por el director del proyecto periódicamente."
+   "explanation": "El registro de incidencias recoge y mantiene información sobre todas las incidencias gestionadas formalmente, y el director del proyecto debe supervisarlo periódicamente."
   },
   "PRINCE2-D-032": {
    "stem": "¿En qué proceso se reúne la documentación de iniciación del proyecto?",
    "options": [
-    "Gestión de un límite de fase",
-    "Iniciando un proyecto",
-    "Iniciar un proyecto",
-    "Dirigir un proyecto"
+    "Gestión de los límites de fase",
+    "Inicio de un proyecto",
+    "Puesta en marcha de un proyecto",
+    "Dirección de un proyecto"
    ],
-   "explanation": "El PID se monta en la iniciación de un proyecto de los productos de gestión creados o actualizados durante el inicio, y se utiliza para obtener autorización para que el proyecto se realice."
+   "explanation": "El PID se reúne en el inicio de un proyecto a partir de los productos de gestión creados o actualizados durante el inicio y se utiliza para obtener autorización para continuar."
   },
   "PRINCE2-D-033": {
-   "stem": "¿Qué producto de gestión apoya la práctica de casos de negocios dando al proyecto un punto de partida bien definido?",
+   "stem": "¿Qué producto de gestión apoya la práctica de caso de negocio al proporcionar al proyecto un punto de partida bien definido?",
    "options": [
-    "Informe de la fecha de llegada",
+    "Informe de punto de control",
     "Registro de calidad",
-    "Registro de números",
-    "Proyecto breve"
+    "Registro de incidencias",
+    "Documento de descripción del proyecto (project brief)"
    ],
-   "explanation": "El informe del proyecto, creado al iniciar un proyecto, da al proyecto un punto de partida comúnmente entendido y bien definido. Es superpuesto por el PID y no mantenido."
+   "explanation": "El documento de descripción del proyecto, creado durante la puesta en marcha, proporciona al proyecto un punto de partida bien definido y entendido por todos. El PID lo sustituye y deja de mantenerse."
   },
   "PRINCE2-D-034": {
    "stem": "¿Qué parte del PID describe los arreglos organizativos y comerciales con los proveedores?",
@@ -1541,24 +1541,24 @@
    "explanation": "El enfoque de gestión comercial apoya la práctica de organización describiendo el modelo de ejecución: los arreglos organizativos y comerciales, reflejados en la estructura de los equipos de gestión de proyectos."
   },
   "PRINCE2-D-035": {
-   "stem": "La administración por excepción establece límites de autoridad delegada. ¿Qué límites se llaman?",
+   "stem": "Gestionar por excepción establece límites de autoridad delegada. ¿Cómo se llaman esos límites?",
    "options": [
-    "Bases",
+    "Líneas base",
     "Tolerancias",
-    "Limitaciones",
+    "Restricciones",
     "Hitos"
    ],
    "explanation": "La gestión, por excepción, define tolerancias para el desempeño frente a los planes. Cada nivel de gestión puede actuar libremente dentro de sus tolerancias y escala cuando un pronóstico dice que serán superados."
   },
   "PRINCE2-D-036": {
-   "stem": "¿Por qué un proyecto afecta el negocio de la gente como siempre?",
+   "stem": "¿Por qué un proyecto afecta a las operaciones habituales de las personas?",
    "options": [
-    "Se requiere de los negocios como trabajo habitual mientras que se ejecuta",
-    "Reemplaza la estructura normal de gestión de líneas de la organización para siempre",
+    "Asume el trabajo habitual mientras se ejecuta",
+    "Sustituye para siempre la estructura habitual de gestión jerárquica de la organización",
     "Necesita que los usuarios dejen de trabajar hasta la entrega",
-    "Ofrece cambios en sus actividades, rutinas y responsabilidades"
+    "Introduce cambios en sus actividades, rutinas y responsabilidades"
    ],
-   "explanation": "El propósito de un proyecto es generar cambios y ese cambio afecta a las personas en su negocio como actividades, rutinas y responsabilidades habituales."
+   "explanation": "El propósito de un proyecto es introducir cambios, que afectan a las actividades, rutinas y responsabilidades habituales de las personas."
   },
   "PRINCE2-D-037": {
    "stem": "En PRINCE2, ¿qué es un pronóstico?",
@@ -1575,10 +1575,10 @@
    "options": [
     "Centrado en los resultados",
     "Universal",
-    "Provención",
-    "Idioma común"
+    "Probado",
+    "Lenguaje común"
    ],
-   "explanation": "PRINCE2 es universal: puede aplicarse a cualquier proyecto de cualquier escala y se utiliza junto con modelos especializados. Provenido se refiere a su base en la práctica establecida, y el lenguaje común al vocabulario compartido que da a todos."
+   "explanation": "PRINCE2 es universal: puede aplicarse a cualquier proyecto de cualquier escala y utilizarse junto con modelos especializados. Probado significa que se basa en prácticas establecidas, y lenguaje común se refiere al vocabulario compartido que proporciona a todos."
   },
   "PRINCE2-D-039": {
    "stem": "En la técnica de planificación PRINCE2, ¿qué viene después de definir y analizar los productos?",
@@ -1603,52 +1603,52 @@
   "PRINCE2-D-041": {
    "stem": "¿Qué es el riesgo residual?",
    "options": [
-    "Riesgo que se deja sin un proyecto anterior",
-    "Un riesgo que ya ha ocurrido y convertido en un problema",
-    "El riesgo que queda después de que se haya aplicado una respuesta",
-    "Un riesgo que nadie ha sido asignado a su propiedad"
+    "Riesgo restante de un proyecto anterior",
+    "Riesgo que ya ha ocurrido y se ha convertido en una incidencia",
+    "Riesgo restante después de aplicar una respuesta",
+    "Riesgo al que no se ha asignado responsable"
    ],
-   "explanation": "El riesgo residual es el riesgo que queda después de que se haya aplicado la respuesta al riesgo. Un riesgo que se ha producido se gestiona como cuestión."
+   "explanation": "El riesgo residual es el que permanece después de aplicar la respuesta al riesgo. Un riesgo que se ha materializado se gestiona como una incidencia."
   },
   "PRINCE2-D-042": {
-   "stem": "En el paso de la técnica de la cuestión, ¿cuál es una posible decisión?",
+   "stem": "En el paso de decisión de la técnica de gestión de incidencias, ¿qué decisión es posible?",
    "options": [
-    "Registrar la cuestión",
-    "Determinar el tipo de problema",
+    "Registrar la incidencia",
+    "Determinar el tipo de incidencia",
     "Solicitar un plan de excepción",
-    "Evaluar el impacto en el caso de negocio"
+    "Evaluar el impacto sobre el caso de negocio"
    ],
-   "explanation": "En el paso de decisión el encargado de la decisión puede aprobar, rechazar, pedir un plan de excepción o solicitar más información. Registro del problema y determinación de su tipo ocurren en captura."
+   "explanation": "Durante el paso de decisión, quien decide puede aprobar, rechazar, solicitar un plan de excepción o pedir más información. Registrar la incidencia y determinar su tipo ocurre en el paso de captura."
   },
   "PRINCE2-D-043": {
-   "stem": "¿Cuándo se debe llevar a cabo la gestión de un límite de fase?",
+   "stem": "¿Cuándo debe realizarse la gestión de los límites de fase?",
    "options": [
-    "Sólo cuando se plantea una excepción",
-    "Sólo después de la etapa final",
-    "En, o cerca, el final de cada etapa",
-    "Al comienzo de cada paquete de trabajo en una etapa"
+    "Solo cuando se plantea una excepción",
+    "Solo después de la fase final",
+    "Al final de cada fase o cerca de este",
+    "Al inicio de cada paquete de trabajo de una fase"
    ],
-   "explanation": "La gestión de un límite de fase debe ejecutarse en el final de cada etapa, o cerca de él, para que el tablero pueda revisar el escenario y decidir sobre el siguiente. También se utiliza para planes de excepción."
+   "explanation": "La gestión de los límites de fase se debe ejecutar al final de cada fase o cerca de este para que la junta pueda revisar la fase y decidir respecto a la siguiente. También se utiliza para los planes de excepción."
   },
   "PRINCE2-D-044": {
-   "stem": "Una junta de proyectos pide un informe detallado cada día y aprueba cada pequeña decisión en sí. ¿Cuál es el principio de que no se aplica?",
+   "stem": "Una junta de proyecto pide un informe detallado cada día y aprueba por su cuenta todas las decisiones menores. ¿Qué principio no está aplicando?",
    "options": [
     "Centrarse en los productos",
-    "Gestionar por etapas",
+    "Gestionar por fases",
     "Aprender de la experiencia",
     "Gestionar por excepción"
    ],
-   "explanation": "Bajo control por excepción los delegados de la junta dentro de tolerancias y se involucra cuando se prevé que se exceda una tolerancia. Aprobando cada pequeña decisión hace un uso deficiente del tiempo de la junta y la autoridad del director del proyecto."
+   "explanation": "Al gestionar por excepción, la junta delega dentro de tolerancias e interviene cuando se prevé superar una tolerancia. Aprobar todas las decisiones menores desaprovecha el tiempo de la junta y la autoridad del director del proyecto."
   },
   "PRINCE2-D-045": {
    "stem": "En PRINCE2, ¿qué es la gestión?",
    "options": [
-    "Instrucción de la ejecución de tareas de acuerdo con formas de trabajo acordadas",
-    "Establecer las tolerancias a nivel de proyecto en nombre de la empresa encargada",
-    "Motivar a la gente para alcanzar los objetivos del proyecto",
-    "Aprobando el caso de negocio en cada límite de fase"
+    "Dirigir la ejecución de tareas conforme a formas de trabajo acordadas",
+    "Establecer tolerancias del proyecto en nombre del negocio que lo encarga",
+    "Motivar a las personas para alcanzar los objetivos del proyecto",
+    "Aprobar el caso de negocio en cada límite de fase"
    ],
-   "explanation": "La dirección está instruyendo la ejecución de tareas de acuerdo con formas de trabajo acordadas. Motivar a las personas para alcanzar objetivos es el liderazgo."
+   "explanation": "La gestión consiste en dirigir la ejecución de tareas conforme a las formas de trabajo acordadas. Motivar a las personas para alcanzar los objetivos es liderazgo."
   },
   "PRINCE2-D-046": {
    "stem": "¿Qué producto de gestión apoya la práctica de progreso describiendo cómo el proyecto gestionará sus datos y herramientas digitales?",
@@ -1663,9 +1663,9 @@
   "PRINCE2-D-047": {
    "stem": "La mayoría de los beneficios de un programa de formación sólo se verán un año después de que el proyecto cierre. ¿Cómo se maneja PRINCE2 esto?",
    "options": [
-    "Grabarlos como inadecuados en el registro de riesgos",
-    "Examen de las prestaciones posteriores a los proyectos en el enfoque de gestión de las prestaciones",
-    "Mantener abierto todo el proyecto hasta que se haya medido cada beneficio",
+    "Registrarlos como desbeneficios en el registro de riesgos",
+    "Revisiones de beneficios posteriores al proyecto en el enfoque de gestión de beneficios",
+    "Mantener abierto todo el proyecto hasta medir todos los beneficios",
     "Eliminar esos beneficios del caso de negocio"
    ],
    "explanation": "Los beneficios que se obtienen después del cierre se confirman mediante revisiones posteriores al proyecto previstas en el enfoque de gestión de beneficios, que se actualiza durante el cierre de un proyecto. El proyecto no se mantiene abierto para esperarlos."
@@ -1681,14 +1681,14 @@
    "explanation": "El término cliente se utiliza sólo cuando hay una relación comercial entre el negocio y el proveedor. Es la persona o grupo del negocio que comisionó el trabajo y se beneficiará de los resultados."
   },
   "PRINCE2-D-049": {
-   "stem": "¿Cuál es el objetivo de gestionar un límite de fase?",
+   "stem": "¿Cuál es un objetivo de la gestión de los límites de fase?",
    "options": [
-    "Producir el informe del proyecto para el consejo",
-    "Tolerancias de acuerdo para cada paquete de trabajo",
-    "Confirmando que el producto del proyecto es aceptado por los usuarios",
-    "Grabar lecciones que pueden ayudar a etapas posteriores u otros proyectos"
+    "Producir el documento de descripción del proyecto para la junta",
+    "Acordar las tolerancias de cada paquete de trabajo",
+    "Confirmar que los usuarios aceptan el producto del proyecto",
+    "Registrar lecciones que puedan ayudar en fases posteriores u otros proyectos"
    ],
-   "explanation": "Gestionar un límite de fase asegura que el tablero esté completo, prepara el siguiente plan de fase o excepción, actualiza el PID, informa al tablero sobre viabilidad, registra lecciones y solicita autorización para continuar."
+   "explanation": "La gestión de los límites de fase garantiza a la junta que la fase ha terminado, prepara el siguiente plan de fase o plan de excepción, actualiza el PID, informa a la junta de la viabilidad, registra lecciones y solicita autorización para continuar."
   },
   "PRINCE2-D-050": {
    "stem": "¿Cómo define PRINCE2 el alcance de un plan?",
@@ -1711,64 +1711,64 @@
    "explanation": "Las especificaciones de calidad describen las medidas de calidad que serán aplicadas por aquellos que realizan control de calidad y los niveles que el producto terminado debe cumplir."
   },
   "PRINCE2-D-052": {
-   "stem": "El equipo no puede evitar que un proveedor clave salga de los negocios, así que está de acuerdo con anticipación en lo que hará si eso sucede. ¿Cuál es la respuesta?",
+   "stem": "El equipo no puede evitar que un proveedor clave cese su actividad, por lo que acuerda de antemano qué hará si sucede. ¿Qué respuesta es?",
    "options": [
     "Evitar la amenaza",
-    "Transfiera el riesgo a un tercero",
-    "Preparar planes de contingentes",
+    "Transferir el riesgo a un tercero",
+    "Preparar planes de contingencia",
     "Aceptar el riesgo"
    ],
-   "explanation": "La preparación de planes contingentes significa planificar de antemano las acciones que deben adoptarse si el riesgo se produce. Aceptar es una decisión de no tomar ninguna medida y vivir con el riesgo."
+   "explanation": "Preparar planes de contingencia significa planificar por adelantado las acciones que se realizarán si el riesgo se materializa. Aceptarlo consiste en decidir no tomar ninguna medida y convivir con el riesgo."
   },
   "PRINCE2-D-053": {
-   "stem": "¿Cuándo debería el director del proyecto escalar un problema a la junta del proyecto?",
+   "stem": "¿Cuándo debe el director del proyecto escalar una incidencia a la junta de proyecto?",
    "options": [
-    "Siempre que se introduce cualquier problema en el diario log",
-    "Cuando se resolviera, iría más allá de la autoridad del director del proyecto",
-    "Sólo cuando el tema es planteado por un gerente de equipo",
-    "Sólo una vez que la etapa ya ha ido más allá de sus tolerancias acordadas"
+    "Cada vez que se incorpora una incidencia al diario del proyecto",
+    "Cuando resolverla excedería la autoridad del director del proyecto",
+    "Solo cuando la incidencia la plantea un jefe de equipo",
+    "Solo cuando la fase ya ha excedido las tolerancias acordadas"
    ],
-   "explanation": "En el paso recomendado, se intensifica un problema si se trata de él está más allá de la autoridad delegada del director del proyecto. La escalación se activa por un pronóstico, antes de que se exceda la tolerancia."
+   "explanation": "En el paso de recomendación, se escala una incidencia cuando resolverla excede la autoridad delegada al director del proyecto. El escalamiento lo desencadena una previsión, antes de superar las tolerancias."
   },
   "PRINCE2-D-054": {
    "stem": "Durante una etapa, el director del proyecto necesita asesoramiento sobre una decisión difícil de la junta de proyectos. ¿Qué proceso cubre la respuesta de la junta?",
    "options": [
-    "Gestión de un límite de fase",
-    "Dirigir un proyecto",
-    "Iniciando un proyecto",
-    "Controlar una etapa"
+    "Gestión de los límites de fase",
+    "Dirección de un proyecto",
+    "Inicio de un proyecto",
+    "Control de una fase"
    ],
-   "explanation": "Dirigir un proyecto proporciona dirección y control de gestión adecuados durante toda la vida del proyecto, incluyendo responder a solicitudes de asesoramiento del director del proyecto."
+   "explanation": "La dirección de un proyecto proporciona orientación y control de gestión adecuados durante toda su vida, incluido responder a las solicitudes de asesoramiento del director del proyecto."
   },
   "PRINCE2-D-055": {
-   "stem": "Un proyecto es pequeño, de bajo riesgo y dirigido por un equipo experimentado. Bajo el aderezo para adaptarse al principio del proyecto, ¿qué debe pasar?",
+   "stem": "Un proyecto es pequeño, de bajo riesgo y lo dirige un equipo experimentado. Según el principio de adaptar al proyecto, ¿qué debe ocurrir?",
    "options": [
     "El método se aplica exactamente como escrito, cualquiera que sea la escala",
     "El proyecto se ejecuta sin ninguna práctica PRINCE2",
     "Los principios se reducen a los cuatro más útiles",
     "El método se adapta a la escala y el riesgo del proyecto"
    ],
-   "explanation": "Adaptar el método al entorno, tamaño, complejidad, importancia, método de entrega, capacidad de equipo y riesgo del proyecto. Un pequeño proyecto sigue aplicando los siete principios y todas las prácticas, en forma más ligera."
+   "explanation": "Adaptar consiste en ajustar el método al entorno, tamaño, complejidad, importancia, método de entrega, capacidades del equipo y riesgo del proyecto. Incluso un proyecto pequeño aplica los siete principios y todas las prácticas, de manera más ligera."
   },
   "PRINCE2-D-056": {
-   "stem": "¿Quién debe involucrar un proyecto, según el elemento de la gente?",
+   "stem": "¿A quién debe involucrar un proyecto según el elemento de personas?",
    "options": [
-    "Aquellos con funciones de proyecto y personas clave afectadas por ella o críticas",
-    "Sólo los nombrados en la estructura del equipo de gestión del proyecto",
-    "Sólo el ejecutivo, el usuario superior y el proveedor superior en el tablero",
-    "Sólo personal de la empresa que paga por el proyecto"
+    "Quienes tienen roles en el proyecto y las personas clave afectadas por él o esenciales para su éxito",
+    "Solo quienes figuran en la estructura del equipo de gestión del proyecto",
+    "Solo el ejecutivo, el usuario sénior y el proveedor sénior de la junta",
+    "Solo el personal del negocio que financia el proyecto"
    ],
-   "explanation": "Un proyecto debe involucrar a quienes tienen un papel formal y personas clave que son o bien impactadas por o críticas para su éxito, incluso si no tienen un papel formal."
+   "explanation": "Un proyecto debe involucrar a quienes tienen un rol formal y a las personas clave afectadas por él o esenciales para su éxito, incluso si no tienen un rol formal."
   },
   "PRINCE2-D-057": {
    "stem": "Un gerente de equipo pronostica que un paquete de trabajo superará su tolerancia de tiempo. ¿Qué debe hacer el gerente de equipo?",
    "options": [
     "Cambiar las tolerancias del paquete de trabajo",
-    "Descubrir un problema con el director del proyecto",
-    "Enviar un informe de excepción a la junta de proyectos",
-    "Espera hasta que se haya superado la tolerancia"
+    "Plantear una incidencia al director del proyecto",
+    "Enviar un informe de excepción a la junta de proyecto",
+    "Esperar hasta que se haya superado la tolerancia"
    ],
-   "explanation": "Las infracciones de tolerancia se intensifican en un nivel. Para un paquete de trabajo, el gerente del equipo plantea un problema con el director del proyecto, que establece esas tolerancias. Los informes de excepción van desde el director del proyecto hasta el consejo."
+   "explanation": "La previsión de superar una tolerancia se escala al nivel inmediatamente superior. Para un paquete de trabajo, el jefe de equipo plantea una incidencia al director del proyecto, quien fija esas tolerancias. Los informes de excepción van del director del proyecto a la junta."
   },
   "PRINCE2-D-058": {
    "stem": "En PRINCE2, ¿qué es la gestión de proyectos?",
@@ -1783,22 +1783,22 @@
   "PRINCE2-D-059": {
    "stem": "¿Por qué los productos de un proyecto deben alinearse con los objetivos de negocio?",
    "options": [
-    "Así que el proveedor puede fijar los costos del proyecto",
-    "Así que el proyecto no necesita tolerancias para beneficios",
-    "Así que la junta de proyectos no necesita revisar los progresos en los extremos de la etapa",
-    "Así que los resultados conducen a resultados y beneficios que el negocio quiere"
+    "Para que el proveedor pueda fijar los costos del proyecto",
+    "Para que el proyecto no necesite tolerancias para los beneficios",
+    "Para que la junta no tenga que revisar el progreso al final de las fases",
+    "Para que los productos conduzcan a los resultados y beneficios que desea el negocio"
    ],
-   "explanation": "Los productos conducen a resultados y a beneficios que contribuyen a objetivos empresariales. La alineación de productos a esos objetivos, dentro de las tolerancias, es parte de la gestión del caso empresarial."
+   "explanation": "Los productos conducen a resultados, y estos a beneficios que contribuyen a los objetivos de negocio. Alinear los productos con esos objetivos dentro de tolerancias forma parte de gestionar el caso de negocio."
   },
   "PRINCE2-D-060": {
    "stem": "¿Qué producto de gestión describe las responsabilidades específicas de cada miembro del equipo de gestión del proyecto?",
    "options": [
     "Descripción del paquete de trabajo",
-    "Proyecto breve",
-    "descripciones del papel",
-    "Informe sobre las lecciones"
+    "Documento de descripción del proyecto (project brief)",
+    "Descripciones de roles",
+    "Informe de lecciones"
    ],
-   "explanation": "Las descripciones de funciones, parte del PID, describen los roles de los que están en el equipo de gestión del proyecto y sus responsabilidades específicas. Un papel es la función en este proyecto, no el trabajo de una persona fuera de él."
+   "explanation": "Las descripciones de roles, parte del PID, describen los roles de quienes integran el equipo de gestión del proyecto y sus responsabilidades específicas. Un rol es la función en este proyecto, no el puesto de la persona fuera de él."
   },
   "PRINCE2-D-061": {
    "stem": "¿Qué pasa con el caso de negocios mientras se controla una etapa?",
@@ -1808,17 +1808,17 @@
     "Se deja sin cambios hasta el cierre",
     "Se mantiene en examen"
    ],
-   "explanation": "Controlar una etapa mantiene el caso de negocio en examen durante la etapa, así como enfocarse en la entrega de los productos de la etapa y controlar riesgos y problemas."
+   "explanation": "El control de una fase mantiene el caso de negocio en revisión durante la fase, además de centrarse en entregar los productos de la fase y controlar los riesgos e incidencias."
   },
   "PRINCE2-D-062": {
    "stem": "¿Cómo usan los planes tolerancias?",
    "options": [
-    "Para fijar la fecha exacta cuando cada producto debe ser entregado",
-    "Eliminar la necesidad de informar sobre los progresos hasta el final",
-    "Que los directores de equipo aprueben cambios en la base de referencia",
-    "Dar cada nivel de espacio para gestionar dentro de sus limitaciones"
+    "Fijar la fecha exacta de entrega de cada producto",
+    "Eliminar la necesidad de informar del progreso hasta el final",
+    "Permitir a los jefes de equipo aprobar cambios de la línea base",
+    "Dar a cada nivel margen para gestionar dentro de sus restricciones"
    ],
-   "explanation": "Los planes utilizan tolerancias para gestionar las limitaciones: cada nivel puede manejar dentro de sus tolerancias, dando flexibilidad y escala solamente cuando un pronóstico dice que serán superados."
+   "explanation": "Los planes utilizan tolerancias para gestionar las restricciones: cada nivel gestiona dentro de las tolerancias con flexibilidad y escala solo cuando se prevé superarlas."
   },
   "PRINCE2-D-063": {
    "stem": "¿Qué tipo de aceptación es dada por el grupo que apoyará un producto después de que vaya al entorno operacional?",
@@ -1833,42 +1833,42 @@
   "PRINCE2-D-064": {
    "stem": "¿Por qué PRINCE2 pide a los equipos que entiendan el sesgo de decisión al gestionar el riesgo?",
    "options": [
-    "Las relaciones de la empresa ponen el apetito de riesgo",
-    "Se registran las parcialidades en el registro en lugar de probabilidad de riesgo",
-    "Las tendencias pueden distorsionar cómo las personas identifican y evalúan los riesgos",
-    "Bias decide quién se convierte en el propietario del riesgo"
+    "El sesgo determina el apetito de riesgo del negocio",
+    "El sesgo se registra en lugar de la probabilidad del riesgo",
+    "El sesgo puede distorsionar la identificación y evaluación de los riesgos",
+    "El sesgo determina quién será el responsable del riesgo"
    ],
-   "explanation": "La cultura de riesgo y la sesgo de decisión afectan a cómo la gente ve y juzga riesgos. La comprensión de los prejuicios ayuda a un equipo a identificar y evaluar los riesgos con mayor objetivo."
+   "explanation": "La cultura de riesgos y el sesgo en la toma de decisiones afectan a cómo se perciben y evalúan los riesgos. Comprender los sesgos ayuda al equipo a identificar y evaluar riesgos de manera más objetiva."
   },
   "PRINCE2-D-065": {
-   "stem": "En PRINCE2, ¿qué es el control del cambio?",
+   "stem": "En PRINCE2, ¿qué es el control de cambios?",
    "options": [
-    "Determinación, evaluación y aprobación, rechazo o aplazamiento de los cambios de referencia",
-    "Movilizar una organización de su estado actual a un estado objetivo",
-    "Grabar las preocupaciones menores que el director del proyecto puede manejar informalmente",
-    "Asignación de paquetes de trabajo a los directores de equipo para la ejecución"
+    "Identificar, evaluar y aprobar, rechazar o aplazar cambios en la línea base",
+    "Trasladar una organización de su estado actual a un estado objetivo",
+    "Registrar preocupaciones menores que el director del proyecto puede gestionar informalmente",
+    "Asignar paquetes de trabajo a jefes de equipo para su entrega"
    ],
-   "explanation": "El control del cambio es el proceso por el cual se identifican, evalúan y aprueban, rechazan o diferen cambios que pueden afectar la base de referencia del proyecto."
+   "explanation": "El control de cambios es el proceso por el cual se identifican, evalúan y después aprueban, rechazan o aplazan cambios que pueden afectar la línea base del proyecto. Pasar a un estado objetivo es gestión del cambio."
   },
   "PRINCE2-D-066": {
-   "stem": "El enfoque en principio de los productos se centra en la definición y la entrega de los productos, en particular en sus siguientes aspectos:",
+   "stem": "El principio de centrarse en los productos se concentra en definirlos y entregarlos, en particular en sus:",
    "options": [
-    "Riesgos y cuestiones",
+    "Riesgos e incidencias",
     "Costos y fechas de entrega",
-    "Garantías y requisitos de calidad de usuario",
-    "Contratos de proveedores y arreglos comerciales"
+    "Expectativas y requisitos de calidad del usuario",
+    "Contratos de proveedores y acuerdos comerciales"
    ],
    "explanation": "Un proyecto PRINCE2 se centra en la definición y entrega de productos, en particular sus expectativas y requisitos de calidad de usuario. Costos, fechas y riesgos se planifican en torno a esos productos."
   },
   "PRINCE2-D-067": {
    "stem": "Un equipo híbrido rara vez se reúne en persona y los miembros se sienten desconectados. ¿En qué debería enfocarse el gerente del proyecto?",
    "options": [
-    "Presentación de un informe de excepción a la junta de proyectos",
-    "Creación de cohesión social y confianza en el equipo",
-    "Agrupar el trabajo en un único paquete de trabajo",
-    "Pedir seguridades de proyecto para asumir el equipo"
+    "Presentar un informe de excepción a la junta de proyecto",
+    "Crear cohesión social y confianza en el equipo",
+    "Agrupar el trabajo en un solo paquete de trabajo",
+    "Pedir al aseguramiento del proyecto que asuma el equipo"
    ],
-   "explanation": "La agrupación de equipos y la construcción de la cohesión social, ya sea coubicada, virtual o híbrida, es parte de la gestión de equipos exitosos. Un informe de excepción es para las infracciones de tolerancia de pronóstico."
+   "explanation": "Unir a los equipos y fomentar la cohesión social, ya sean presenciales, virtuales o híbridos, forma parte de gestionar equipos eficaces. Un informe de excepción sirve cuando se prevé superar tolerancias."
   },
   "PRINCE2-D-068": {
    "stem": "En PRINCE2, ¿qué es una lección?",
@@ -1883,22 +1883,22 @@
   "PRINCE2-D-069": {
    "stem": "¿Qué objetivo de dirigir un proyecto continúa más allá del final del proyecto?",
    "options": [
-    "Hay autoridad para entregar el producto del proyecto en cada etapa",
-    "La capa de negocio está vinculada al proyecto",
-    "El proyecto sigue siendo viable en cada etapa",
-    "Se gestionan y revisan los planes para la realización de las prestaciones posteriores a los proyectos"
+    "Hay autoridad para entregar el producto del proyecto en cada fase",
+    "El nivel de negocio está vinculado al proyecto",
+    "El proyecto sigue siendo viable en cada fase",
+    "Se gestionan y revisan los planes para obtener beneficios posteriores al proyecto"
    ],
    "explanation": "Dirigir un proyecto asegura que se gestionan y revisen planes para realizar beneficios post-proyecto. Los beneficios suelen venir después del cierre, por lo que los exámenes se planifican antes de que el proyecto termine."
   },
   "PRINCE2-D-070": {
    "stem": "Un proyecto forma parte de un programa, utiliza un proveedor externo bajo contrato y debe cumplir objetivos ambientales estrictos. ¿Qué elemento integrado del PRINCE2 cubre estas circunstancias?",
    "options": [
-    "Organización de la práctica",
+    "Práctica de organización",
     "Personas",
     "Contexto del proyecto",
     "Procesos"
    ],
-   "explanation": "El contexto del proyecto es el elemento que abarca el entorno organizativo y comercial, el método de ejecución, los requisitos de sostenibilidad y la escala."
+   "explanation": "El contexto del proyecto es el elemento que abarca el entorno organizativo y comercial, el método de entrega, los requisitos de sostenibilidad y la escala. A continuación, se aplican los principios, las prácticas y los procesos adaptándolos a ese contexto."
   },
   "PRINCE2-D-071": {
    "stem": "¿Dónde está documentada la tolerancia a los beneficios?",
@@ -1908,25 +1908,25 @@
     "En el plan de fase",
     "En el caso de negocios"
    ],
-   "explanation": "La tolerancia de beneficios, la desviación permisible en los objetivos de rendimiento de los beneficios antes de la escalada, se documenta en el caso de negocios."
+   "explanation": "La tolerancia de beneficios, la desviación permitida en los objetivos de desempeño de beneficios antes de escalar, se documenta en el caso de negocio. La tolerancia de sostenibilidad también se documenta allí."
   },
   "PRINCE2-D-072": {
-   "stem": "¿Cuál es la diferencia entre ser responsable y ser responsable en PRINCE2?",
+   "stem": "¿Cuál es la diferencia entre rendir cuentas (accountability) y tener responsabilidad de ejecución (responsibility) en PRINCE2?",
    "options": [
-    "Tampoco se puede delegar una vez que el proyecto comience",
-    "No se puede delegar la responsabilidad; la rendición de cuentas puede",
-    "Ambos pueden ser delegados al administrador del proyecto",
-    "No se puede delegar la rendición de cuentas; la responsabilidad puede"
+    "Ninguna de las dos puede delegarse una vez iniciado el proyecto",
+    "La responsabilidad de ejecución no se puede delegar; la rendición de cuentas sí",
+    "Ambas se pueden delegar al director del proyecto",
+    "La rendición de cuentas no se puede delegar; la responsabilidad de ejecución sí"
    ],
-   "explanation": "La persona responsable es la persona que tiene una tarea y no puede delegarse la responsabilidad. La persona responsable tiene la autoridad y se espera que cumpla la tarea, y se puede delegar la responsabilidad."
+   "explanation": "La persona que rinde cuentas es la única que asume la titularidad de una tarea, y la rendición de cuentas no puede delegarse. La persona responsable de ejecutarla tiene autoridad y debe realizar la tarea, y la responsabilidad de ejecución se puede delegar."
   },
   "PRINCE2-D-073": {
-   "stem": "¿Cómo apoyan la sostenibilidad los planes de práctica?",
+   "stem": "¿Cómo apoya la sostenibilidad la práctica de planes?",
    "options": [
-    "Planificando cómo se cumplirán los objetivos de sostenibilidad en los partos",
-    "Al mover todo el trabajo de sostenibilidad hasta después de que el proyecto haya cerrado",
-    "Tratando la sostenibilidad como una inbeneficencia",
-    "Dejando la sostenibilidad a los propios planes del proveedor"
+    "Planificando cómo se cumplirán los objetivos de sostenibilidad durante la entrega",
+    "Aplazando todo el trabajo de sostenibilidad hasta después de cerrar el proyecto",
+    "Tratando la sostenibilidad como un desbeneficio",
+    "Dejando la sostenibilidad a los planes propios del proveedor"
    ],
    "explanation": "La sostenibilidad de la entrega es parte de una planificación eficaz: los planes muestran cómo se lograrán los objetivos de rendimiento de la sostenibilidad para el trabajo y los productos del proyecto."
   },
@@ -1951,42 +1951,42 @@
    "explanation": "La tolerancia al riesgo es un umbral mensurable para la gama tolerable de resultados para cada objetivo en riesgo, en las mismas unidades utilizadas para medir ese objetivo. El apetito por riesgo es la disposición general del negocio a correr riesgos."
   },
   "PRINCE2-D-076": {
-   "stem": "¿Qué producto de gestión describe cómo se tratarán los problemas y los cambios controlados en el proyecto?",
+   "stem": "¿Qué producto de gestión describe cómo se gestionarán las incidencias y se controlarán los cambios en el proyecto?",
    "options": [
     "Enfoque de gestión de las comunicaciones",
-    "Registro de números",
-    "Enfoque de gestión de las cuestiones",
+    "Registro de incidencias",
+    "Enfoque de gestión de incidencias",
     "Enfoque de gestión de riesgos"
    ],
-   "explanation": "El enfoque de gestión de cuestiones, parte del PID, describe los procedimientos, técnicas y responsabilidades para tratar cuestiones y controlar el cambio."
+   "explanation": "El enfoque de gestión de incidencias, parte del PID, describe procedimientos, técnicas y responsabilidades para gestionar incidencias y controlar cambios. El registro de incidencias registra las incidencias mismas."
   },
   "PRINCE2-D-077": {
-   "stem": "Un nuevo director de proyecto no está seguro de quién debería aprobar un cambio y si el proveedor superior puede comprometer recursos. ¿Qué principio se ha aplicado mal?",
+   "stem": "Un nuevo director de proyecto no sabe quién debe aprobar un cambio ni si el proveedor sénior puede comprometer recursos. ¿Qué principio se ha aplicado mal?",
    "options": [
-    "Garantizar la continuación de la justificación empresarial",
-    "Definir funciones, responsabilidades y relaciones",
+    "Garantizar la justificación comercial continua",
+    "Definir roles, responsabilidades y relaciones",
     "Centrarse en los productos",
     "Aprender de la experiencia"
    ],
-   "explanation": "Cuando la gente no sabe quién decide qué, las funciones y responsabilidades no se han definido y acordado, este principio hace que la responsabilidad y la autoridad sean claras en todo el negocio, los intereses de los usuarios y proveedores."
+   "explanation": "Cuando nadie sabe quién decide cada cuestión, los roles y responsabilidades no se han definido ni acordado. Este principio aclara la rendición de cuentas y la autoridad en los ámbitos de negocio, usuario y proveedor."
   },
   "PRINCE2-D-078": {
-   "stem": "¿Por qué PRINCE2 quiere que la información fluya tanto entre el proyecto como sus partes interesadas?",
+   "stem": "¿Por qué PRINCE2 quiere que la información fluya en ambos sentidos entre el proyecto y sus partes interesadas?",
    "options": [
-    "Mantiene a los usuarios de cambiar sus requisitos",
-    "Permite que la junta de proyecto apruebe cada decisión en persona",
-    "La retroalimentación permite alinear y ayuda a configurar el proyecto",
+    "Evita que los usuarios cambien sus requisitos",
+    "Permite a la junta de proyecto aprobar cada decisión en persona",
+    "La retroalimentación favorece la alineación y ayuda a dar forma al proyecto",
     "Elimina la necesidad de informes destacados"
    ],
    "explanation": "El enfoque de gestión de la comunicación establece un flujo controlado y bidireccional para que la retroalimentación de todo el ecosistema mantenga alineadas a las personas y ayude a configurar el proyecto."
   },
   "PRINCE2-D-079": {
-   "stem": "En PRINCE2, ¿qué es un dashboard?",
+   "stem": "En PRINCE2, ¿qué es un panel de control (dashboard)?",
    "options": [
-    "Plan de mostrar cada producto y sus dependencias",
-    "Resumen gráfico de los datos clave sobre el apoyo a la decisión sobre los progresos realizados",
-    "Informe formal que reemplaza el informe más destacado cada semana",
-    "Lista de cuestiones abiertas por prioridad"
+    "Plan que muestra cada producto y sus dependencias",
+    "Resumen gráfico de datos clave sobre el progreso para apoyar decisiones",
+    "Informe formal que sustituye al informe destacado cada semana",
+    "Lista de incidencias abiertas ordenadas por prioridad"
    ],
    "explanation": "Un panel representa grandes cantidades de datos de apoyo a la decisión como un resumen actual, fácil de leer, generalmente gráfico, de información clave sobre el progreso y el rendimiento."
   },
@@ -1994,9 +1994,9 @@
    "stem": "¿Qué documento se utiliza para gestionar la entrega de productos para pasar la responsabilidad del trabajo formalmente a un gerente de equipo?",
    "options": [
     "Descripción del paquete de trabajo",
-    "Diagrama de flujo de producto",
+    "Diagrama de flujo de productos",
     "Plan de equipo para el trabajo",
-    "Proyecto breve"
+    "Documento de descripción del proyecto (project brief)"
    ],
    "explanation": "Una descripción del paquete de trabajo describe cómo se producirá y entregará uno o más productos, y se utiliza para pasar la responsabilidad del trabajo formalmente a un gerente de equipo o miembro de equipo."
   }

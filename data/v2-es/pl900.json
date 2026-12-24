@@ -586,24 +586,24 @@
    "explanation": "Los flujos de nube instantáneos utilizan el desencadenador Desencadenar manualmente un flujo, que se ejecuta desde un botón en Power Automate o un teléfono."
   },
   "PL900-T2-006": {
-   "stem": "¿Cada nuevo usuario de Power Apps se añade automáticamente al rol del fabricante de qué entorno?",
+   "stem": "¿A qué entorno se agrega automáticamente cada nuevo usuario de Power Apps con el rol de creador?",
    "options": [
     "Producción",
-    "Fallo",
+    "Predeterminado",
     "Espacio aislado",
-    "Developer"
+    "Desarrollador"
    ],
    "explanation": "Cada inquilino tiene un entorno predeterminado, y cada usuario que se inscribe en Power Apps se añade a su rol de Environment Maker."
   },
   "PL900-T2-007": {
-   "stem": "Wide World Importers quiere un agente de asistencia en Equipos que responda a preguntas de su base de conocimientos de SharePoint. ¿Qué producto se construye para esto?",
+   "stem": "Wide World Importers quiere un agente de asistencia en Teams que responda preguntas a partir de su base de conocimiento de SharePoint. ¿Qué producto está diseñado para ello?",
    "options": [
     "Power Pages",
     "Power Automate",
     "Power Apps",
     "Copilot Studio"
    ],
-   "explanation": "Copilot Studio construye agentes que pueden utilizar SharePoint como fuente de conocimiento y ser publicados a Teams y Microsoft 365 Copilot."
+   "explanation": "Copilot Studio crea agentes que pueden usar SharePoint como origen de conocimiento y publicarse en Teams y Microsoft 365 Copilot."
   },
   "PL900-T2-008": {
    "stem": "¿En qué cuatro pilares está construido Microsoft Agent 365?",
@@ -618,7 +618,7 @@
   "PL900-T2-009": {
    "stem": "Además de la aplicación en sí, una aplicación basada en modelos necesita al menos una tabla y ¿qué otro elemento?",
    "options": [
-    "Un flujo de nubes",
+    "Un flujo de nube",
     "Una pantalla de lienzo",
     "Un mapa del sitio",
     "Un sitio de Power Pages"
@@ -626,34 +626,34 @@
    "explanation": "Como mínimo, una aplicación basada en modelos requiere una sola tabla, un mapa del sitio y la propia aplicación."
   },
   "PL900-T2-010": {
-   "stem": "Un fabricante quiere copiar un tema de otro agente al pegar su definición. ¿Qué herramienta deben abrir?",
+   "stem": "Un creador quiere copiar un tema de otro agente pegando su definición. ¿Qué herramienta debe abrir?",
    "options": [
     "Página de canales",
     "Editor de código",
-    "Página de monitores",
-    "Panel de ensayo"
+    "Página Monitor",
+    "Panel de prueba"
    ],
-   "explanation": "El editor de códigos muestra un tema como YAML, para que pueda copiar y pegar temas entre los agentes."
+   "explanation": "El editor de código muestra el tema como YAML, de modo que permite copiar y pegar temas entre agentes."
   },
   "PL900-T2-011": {
-   "stem": "¿Qué debe incluir un entorno antes de que un fabricante pueda crear un plan en Power Apps allí?",
+   "stem": "¿Qué debe incluir un entorno para que un creador pueda crear un plan de Power Apps en él?",
    "options": [
     "Una base de datos Dataverse",
     "Un sitio de Power Pages",
     "Un grupo de máquinas",
     "Una suscripción a Azure"
    ],
-   "explanation": "Los planes necesitan una base de datos Dataverse en el medio ambiente. Los fabricantes sin uno pueden ser enrutados a su propio entorno de desarrolladores."
+   "explanation": "Los planes necesitan una base de datos de Dataverse en el entorno. A los creadores que no disponen de ella se los puede dirigir a su propio entorno de desarrollador."
   },
   "PL900-T2-012": {
-   "stem": "Las filas en una nueva tabla personalizada deben pertenecer a personas individuales para que el acceso pueda ser controlado por persona. ¿Qué tipo de propiedad debe elegir el fabricante?",
+   "stem": "Las filas de una nueva tabla personalizada deben pertenecer a personas individuales para controlar el acceso por persona. ¿Qué tipo de propiedad debe elegir el creador?",
    "options": [
-    "Unidad de negocios",
+    "Unidad de negocio",
     "Usuario o equipo",
     "Organización",
-    "Ninguno"
+    "Ninguna"
    ],
-   "explanation": "La propiedad de usuario o equipo permite controlar las acciones en filas a nivel de usuario. Los datos de propiedad de la organización se controlan para toda la organización, y unidad de negocio y ninguno se aplica sólo a algunas tablas del sistema."
+   "explanation": "La propiedad de usuario o equipo permite controlar las acciones sobre filas a nivel de usuario. Los datos propiedad de la organización se controlan para toda la organización. Unidad de negocio y ninguna solo se aplican a algunas tablas del sistema."
   },
   "PL900-T2-013": {
    "stem": "Un informe de gastos debe ser aprobado primero por un jefe de equipo y luego por finanzas, uno tras otro. ¿Qué tipo de aprobación cabe?",
@@ -663,63 +663,63 @@
     "Aprobar/Rechazar - Todos deben aprobar",
     "Aprobar/Rechazar - Primero para responder"
    ],
-   "explanation": "Las aprobaciones secuenciales piden a cada aprobador en un orden establecido, y la solicitud se mueve sólo después de que cada uno responda."
+   "explanation": "Las aprobaciones secuenciales solicitan aprobación a cada aprobador en un orden establecido y la solicitud avanza únicamente después de que cada uno responde."
   },
   "PL900-T2-014": {
    "stem": "¿De dónde provienen la mayoría de los desencadenantes y acciones en un flujo de nube?",
    "options": [
-    "Plantillas Power Pages",
-    "Conectores a servicios como SharePoint y Outlook",
-    "Configuración del entorno gestionado",
-    "Funciones de seguridad definidas en la base de datos Dataverse del entorno"
+    "Plantillas de Power Pages",
+    "Conectores de servicios como SharePoint y Outlook",
+    "Configuración del entorno administrado",
+    "Roles de seguridad definidos en la base de datos de Dataverse del entorno"
    ],
-   "explanation": "Los conectores exponen disparadores como cuando se añade un nuevo artículo y acciones como Crear un archivo, y la mayoría de los conectores ofrecen ambos."
+   "explanation": "Los conectores exponen desencadenadores, como Cuando se agrega un elemento, y acciones, como Crear un archivo. La mayoría de los conectores ofrecen ambos."
   },
   "PL900-T2-015": {
    "stem": "¿Cuál de estos conectores no se puede colocar en el grupo bloqueado de una política de datos clásica?",
    "options": [
     "Microsoft Dataverse",
-    "Fuerza de venta",
+    "Salesforce",
     "Dropbox",
     "Gmail"
    ],
-   "explanation": "Los conectores Core Power Platform como Dataverse, aprobaciones y notificaciones y conectores estándar de Microsoft 365 no se pueden bloquear. Los conectores de terceros pueden."
+   "explanation": "Los conectores fundamentales de Power Platform, como Dataverse, Approvals y Notifications, y los conectores estándar de Microsoft 365, no pueden bloquearse. Los conectores de terceros sí pueden bloquearse."
   },
   "PL900-T2-016": {
-   "stem": "Coincide con cada conversación necesita al tipo de nodo.",
+   "stem": "Relaciona cada necesidad de conversación con el tipo de nodo.",
    "rows": [
-    "Llame a un flujo Power Automate para buscar un pedido",
-    "Rama cuando el estado de envío es California",
-    "Mande la conversación a un agente vivo",
-    "Di 'Gracias, tu pedido está reservado' al cliente"
+    "Llamar a un flujo de Power Automate para buscar un pedido",
+    "Bifurcar cuando el estado de envío es California",
+    "Transferir la conversación a un agente humano",
+    "Decir «Gracias, tu pedido está reservado» al cliente"
    ],
    "columns": [
     "Mensaje",
     "Condición",
-    "Gestión de los temas",
+    "Administración de temas",
     "Herramienta"
    ],
-   "explanation": "Los nodos del mensaje envían texto, rama de los nodos de condición, nodos de gestión de temas redireccionan, transfieren o terminan, y los nodos de herramientas llaman flujos, conectores y otras herramientas."
+   "explanation": "Los nodos Mensaje envían texto, los nodos Condición bifurcan el flujo, los nodos de administración de temas redirigen, transfieren o finalizan, y los nodos Herramienta llaman a flujos, conectores y otras herramientas."
   },
   "PL900-T2-017": {
-   "stem": "¿Qué dos pueden generar Planes en Power Apps como parte de una solución? (Elija dos.)",
+   "stem": "¿Qué dos elementos puede generar Plans de Power Apps como parte de una solución? (Elige dos).",
    "options": [
     "Agentes de Copilot Studio",
-    "Sitios de las Power Pages",
-    "Azure Logic Apps flujos de trabajo",
-    "Power BI modelos semánticos"
+    "Sitios de Power Pages",
+    "Flujos de trabajo de Azure Logic Apps",
+    "Modelos semánticos de Power BI"
    ],
    "explanation": "Los planes pueden generar tablas Dataverse, aplicaciones de lienzo, aplicaciones basadas en modelos, sitios de Power Pages, flujos Power Automate y agentes de Copilot Studio."
   },
   "PL900-T2-018": {
-   "stem": "La forma de 'pista tareas de mantenimiento de hoteles, habitaciones y personal' da un proyecto de fabricante Tablas y relaciones Dataverse para revisar. ¿Qué tipo de capacidad de Power Platform es este?",
+   "stem": "Escribir «registrar tareas de limpieza de hoteles, habitaciones y personal» proporciona al creador un borrador de tablas y relaciones de Dataverse para revisar. ¿Qué tipo de capacidad de Power Platform es esta?",
    "options": [
     "Prevención de pérdida de datos",
     "Gestión de ciclos de vida de aplicaciones",
     "IA generativa con Copilot",
     "Automatización de procesos robóticos"
    ],
-   "explanation": "Las características de Copilot utilizan la IA generativa para convertir una descripción en lenguaje natural en tablas, aplicaciones, flujos o agentes que el fabricante revisa y refina."
+   "explanation": "Las características de Copilot usan IA generativa para convertir una descripción en lenguaje natural en tablas, aplicaciones, flujos o agentes que el creador revisa y refina."
   },
   "PL900-T2-019": {
    "stem": "Un propietario quiere que un colega vea sólo la página de Monitor de un agente. ¿Qué papel de compartir deben usar?",
@@ -729,50 +729,50 @@
     "Environment Maker",
     "Bot Transcript Viewer"
    ],
-   "explanation": "El rol compartido de Analytics Viewer da acceso sólo a la página Monitor. Ver transcripciones también necesita el papel de seguridad de Bot Transcripción Viewer."
+   "explanation": "El rol de uso compartido Analytics Viewer solo da acceso a la página Monitor. Ver transcripciones requiere también el rol de seguridad Bot Transcript Viewer."
   },
   "PL900-T2-020": {
-   "stem": "¿Dónde están las aplicaciones de código Power Apps no compatibles, según Microsoft?",
+   "stem": "¿Dónde no se admiten las aplicaciones de código de Power Apps, según Microsoft?",
    "options": [
-    "Medio ambientes gestionados",
+    "Entornos administrados",
     "Navegadores web",
     "Power Apps for Windows",
-    "Medios con Dataverse"
+    "Entornos con Dataverse"
    ],
    "explanation": "Las aplicaciones de código funcionan en el navegador en una plataforma gestionada, pero Microsoft enumera Power Apps for Windows como no compatible."
   },
   "PL900-T2-021": {
    "stem": "Cada estudiante puede inscribirse en muchos cursos, y cada curso tiene muchos estudiantes. ¿Qué relación encaja?",
    "options": [
-    "Muchas a muchas (N:N)",
+    "Muchos a muchos (N:N)",
     "Muchos a uno (N:1)",
-    "Una columna de búsqueda en el Curso",
-    "Uno a otro (1:N)"
+    "Una columna de búsqueda en Curso",
+    "Uno a muchos (1:N)"
    ],
-   "explanation": "Las filas de ambos lados se relacionan con muchas filas en el otro, por lo que las tablas necesitan una relación de muchas a muchas. Una columna de búsqueda sólo crea una relación de uno a hombre."
+   "explanation": "Las filas de ambas tablas se relacionan con muchas filas de la otra, por lo que precisan una relación de muchos a muchos. Una columna de búsqueda solo crea una relación de uno a muchos."
   },
   "PL900-T2-022": {
-   "stem": "¿Qué debe existir en el medio ambiente antes de que los flujos de aprobación puedan almacenar sus datos?",
+   "stem": "¿Qué debe existir en el entorno antes de que los flujos de aprobación puedan almacenar sus datos?",
    "options": [
     "Un agente de Copilot Studio",
     "Una base de datos Microsoft Dataverse",
     "Un sitio de Power Pages",
     "Una máquina de flujo de escritorio"
    ],
-   "explanation": "Los flujos de aprobación se guardan en Dataverse. En un entorno no predeterminado se proporciona una base de datos por primera vez que un administrador ejecuta un flujo de aprobación."
+   "explanation": "Los flujos de aprobación se guardan en Dataverse. En un entorno no predeterminado se aprovisiona una base de datos la primera vez que un administrador ejecuta un flujo de aprobación."
   },
   "PL900-T2-023": {
-   "stem": "¿Dónde en Power Automate un fabricante comienza a crear un flujo de nubes describiéndolo en palabras?",
+   "stem": "¿Dónde comienza un creador a crear un flujo de nube en Power Automate describiéndolo en palabras?",
    "options": [
-    "Máquinas, luego nuevo grupo de máquinas",
-    "Soluciones, luego Agregue las existentes",
+    "Máquinas, después Nuevo grupo de máquinas",
+    "Soluciones, después Agregar existente",
     "Crear con Copilot en la página principal",
-    "Mis flujos, luego el paquete Importar"
+    "Mis flujos, después Importar paquete"
    ],
-   "explanation": "En la página principal, Crear con Copilot pregunta \"¿Qué hará su flujo?\" y genera un gatillo y acciones de la descripción."
+   "explanation": "En la página principal, Crear con Copilot pregunta «¿Qué hará tu flujo?» y genera un desencadenador y acciones a partir de la descripción."
   },
   "PL900-T2-024": {
-   "stem": "¿Qué fuente de conocimiento busca Bing pero devuelve resultados sólo de sitios que lista el fabricante?",
+   "stem": "¿Qué origen de conocimiento busca mediante Bing pero solo devuelve resultados de sitios que enumera el creador?",
    "options": [
     "SharePoint",
     "Sitio web público",
@@ -782,14 +782,14 @@
    "explanation": "Una fuente de conocimiento del sitio web público ejecuta la consulta en Bing y devuelve sólo los resultados de los sitios web que usted proporcionó."
   },
   "PL900-T2-025": {
-   "stem": "Un usuario debe ser capaz de dar la propiedad de una fila a un colega. ¿Qué privilegio Dataverse hace esto necesidad?",
+   "stem": "Un usuario debe poder transferir la propiedad de una fila a un colega. ¿Qué privilegio de Dataverse necesita?",
    "options": [
     "Escribir",
-    "Apéndice",
+    "Anexar a (Append To)",
     "Asignar",
     "Compartir"
    ],
-   "explanation": "Assign da propiedad de un registro a otra persona. Compartir da otro acceso al usuario mientras usted guarda el suyo."
+   "explanation": "Asignar concede la propiedad de un registro a otra persona. Compartir da acceso a otro usuario mientras se conserva el acceso propio."
   },
   "PL900-T2-026": {
    "stem": "Las aplicaciones de código se apagan en un entorno. ¿Dónde está la configuración de las aplicaciones de códigos de Activación?",

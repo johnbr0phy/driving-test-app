@@ -433,204 +433,204 @@
    "explanation": "En Microsoft Entra las identidades de carga de trabajo son aplicaciones, entidades de servicio e identidades administradas: identidades de software en lugar de personas. Los usuarios invitados son identidades humanas y los grupos solo agrupan otros objetos."
   },
   "SC900-T1-041": {
-   "stem": "¿Cuál es una decisión de Conditional Access en lugar de una señal?",
+   "stem": "¿Cuál es una decisión de acceso condicional en lugar de una señal?",
    "options": [
-    "El riesgo de registro del usuario",
-    "Requerir autenticación multifactor",
+    "El riesgo de inicio de sesión del usuario",
+    "Exigir autenticación multifactor",
     "La ubicación de la dirección IP del usuario",
     "La plataforma del dispositivo"
    ],
-   "explanation": "Las señales son las entradas de una política de verificación, como usuario, ubicación, dispositivo y riesgo. Las decisiones son el resultado: bloquear el acceso, conceder acceso o otorgarlo con requisitos como MFA o un dispositivo compatible."
+   "explanation": "Las señales son las entradas que comprueba una directiva, como usuario, ubicación, dispositivo y riesgo. Las decisiones son el resultado: bloquear acceso, concederlo o concederlo con requisitos como MFA o un dispositivo compatible con las directivas."
   },
   "SC900-T1-042": {
-   "stem": "¿Qué solución descubre vulnerabilidades de software en dispositivos y los clasifica por riesgo para la organización?",
+   "stem": "¿Qué solución descubre vulnerabilidades de software en dispositivos y las prioriza según el riesgo para la organización?",
    "options": [
     "Microsoft Defender Vulnerability Management",
     "Microsoft Purview Compliance Manager",
     "Microsoft Sentinel",
-    "Microsoft Defender for Cloud Apps discovery"
+    "Detección de Microsoft Defender for Cloud Apps"
    ],
-   "explanation": "Defender Vulnerability Management descubre y evalúa constantemente vulnerabilidades y configuraciones erróneas en dispositivos y prioriza la remediación basada en contexto de amenaza y impacto empresarial."
+   "explanation": "Defender Vulnerability Management descubre y evalúa continuamente vulnerabilidades y configuraciones incorrectas en dispositivos y prioriza su corrección según el contexto de amenazas y el impacto empresarial."
   },
   "SC900-T1-043": {
-   "stem": "El abogado le pide a IT que preserve todo el correo electrónico de tres empleados involucrados en una demanda. ¿Qué debe utilizar IT?",
+   "stem": "El asesor jurídico pide a TI que conserve todos los correos de tres empleados involucrados en una demanda judicial. ¿Qué debe utilizar TI?",
    "options": [
-    "Política de DLP",
-    "Una etiqueta de sensibilidad",
-    "Un agarre en un caso de eDiscovery",
-    "Una política de gestión de riesgos interna"
+    "Una directiva DLP",
+    "Una etiqueta de confidencialidad",
+    "Una retención en un caso de eDiscovery",
+    "Una directiva de administración de riesgos internos"
    ],
-   "explanation": "En un caso de eDiscovery, un soporte conserva contenido en los buzones y sitios seleccionados para que no pueda perderse para borrar durante la investigación. Las etiquetas de sensibilidad y DLP protegen el contenido pero no lo preservan."
+   "explanation": "En un caso de eDiscovery, una retención conserva el contenido de los buzones y sitios seleccionados, evitando que se pierda por eliminación durante la investigación. Las etiquetas de confidencialidad y DLP protegen contenido, pero no lo conservan."
   },
   "SC900-T1-044": {
-   "stem": "¿Qué dos declaraciones sobre la federación son verdaderas? (Elija dos.)",
+   "stem": "¿Qué dos afirmaciones sobre federación son verdaderas? (Elige dos opciones).",
    "options": [
-    "Depende la confianza entre dominios",
-    "Los usuarios mantienen su propia identidad casera",
+    "Depende de la confianza entre dominios",
+    "Los usuarios conservan su propia identidad de origen",
     "La confianza siempre funciona en ambas direcciones",
     "Ambos dominios comparten un directorio"
    ],
-   "explanation": "La Federación permite a los usuarios firmar en los servicios de otro dominio con la identidad de su propio proveedor de identidad, basado en una relación de confianza. Esa confianza no es necesariamente bidireccional, y los dominios mantienen directorios separados."
+   "explanation": "La federación permite a los usuarios iniciar sesión en servicios de otro dominio con la identidad de su propio proveedor de identidad, basándose en una relación de confianza. Esa confianza no es necesariamente bidireccional y los dominios mantienen directorios separados."
   },
   "SC900-T1-045": {
-   "stem": "¿Qué servicio Azure es un firewall gestionado y estatal que filtra el tráfico entre redes virtuales y a Internet?",
+   "stem": "¿Qué servicio de Azure es un firewall administrado con estado que filtra tráfico entre redes virtuales y hacia internet?",
    "options": [
     "Azure Key Vault",
     "Azure Bastion",
     "Azure Web Application Firewall",
     "Azure Firewall"
    ],
-   "explanation": "Azure Firewall es un servicio de firewall nativo de la nube, con alta disponibilidad incorporada que protege recursos en redes virtuales. Azure WAF se centra en el tráfico de aplicaciones web."
+   "explanation": "Azure Firewall es un servicio de firewall nativo de la nube, con estado y alta disponibilidad integrada que protege recursos entre redes virtuales. Azure WAF se centra en el tráfico de aplicaciones web."
   },
   "SC900-T1-046": {
-   "stem": "¿Cuáles son las capacidades SOAR en lugar de las capacidades SIEM? (Elija dos.)",
+   "stem": "¿Cuáles son dos capacidades de SOAR en lugar de capacidades de SIEM? (Elige dos opciones).",
    "options": [
-    "Correlaciones de los acontecimientos en incidentes",
-    "Automatizar una respuesta a las alertas",
-    "Recopilación de registros de cortafuegos",
-    "Ejecutando un libro de juego en un incidente"
+    "Correlacionar eventos en incidentes",
+    "Automatizar una respuesta a alertas",
+    "Recopilar registros de firewalls",
+    "Ejecutar un playbook ante un incidente"
    ],
-   "explanation": "SIEM recopila y correlaciona datos de seguridad para encontrar amenazas. SOAR, orquestación de seguridad respuesta automatizada, toma en esas alertas y ejecuta los playbooks automatizados para responder."
+   "explanation": "SIEM recopila y correlaciona datos de seguridad para encontrar amenazas. SOAR (orquestación, automatización y respuesta de seguridad) recibe esas alertas y ejecuta playbooks automáticos para responder."
   },
   "SC900-T1-047": {
-   "stem": "Un contrato firmado debe ser bloqueado para que nadie pueda editarlo o eliminarlo hasta que termine su período de retención. ¿Qué debe aplicarse?",
+   "stem": "Un contrato firmado debe bloquearse para que nadie lo edite ni elimine hasta que termine su período de retención. ¿Qué debe aplicarse?",
    "options": [
-    "Una etiqueta que encripta el archivo",
-    "Una etiqueta que lo declara un disco",
-    "Una política de DLP que bloquea el intercambio",
-    "Un soporte de eDiscovery en el sitio"
+    "Una etiqueta que cifre el archivo",
+    "Una etiqueta que lo declare registro",
+    "Una directiva DLP que bloquee el uso compartido",
+    "Una retención de eDiscovery en el sitio"
    ],
-   "explanation": "Una etiqueta de retención que declara un artículo un registro restringe las ediciones y bloquea la eliminación para el período de retención. Un soporte conserva una copia de contenido para un caso pero no impide que los usuarios editen el original."
+   "explanation": "Una etiqueta de retención que declara un elemento como registro restringe las ediciones y bloquea su eliminación durante el período de retención. La retención conserva una copia de contenido para un caso, pero no impide que usuarios editen el original."
   },
   "SC900-T1-048": {
-   "stem": "Los usuarios que olvidan sus contraseñas siguen llamando al mostrador de ayuda. ¿Qué función de Microsoft Entra ID les permite restablecer la contraseña ellos mismos después de probar quiénes son?",
+   "stem": "Los usuarios que olvidan contraseñas siguen llamando al servicio de asistencia. ¿Qué función de Microsoft Entra ID les permite restablecer por sí mismos la contraseña después de demostrar su identidad?",
    "options": [
-    "Recusar contraseña",
-    "Sincronización de la contraseña",
-    "Reiniciar la contraseña de autoservicio",
-    "Cierre inteligente"
+    "Escritura diferida de contraseñas",
+    "Sincronización de hash de contraseñas",
+    "Restablecimiento de contraseña de autoservicio",
+    "Bloqueo inteligente"
    ],
-   "explanation": "El restablecimiento de contraseña de autoservicio (SSPR) permite verificar la identidad con métodos registrados y elegir una contraseña nueva. La escritura diferida de contraseñas envía a Active Directory local la contraseña restablecida en la nube."
+   "explanation": "El restablecimiento de contraseña de autoservicio (SSPR) permite verificarse mediante métodos registrados y establecer una contraseña nueva. La escritura diferida solo devuelve una contraseña restablecida en la nube a Active Directory local."
   },
   "SC900-T1-049": {
-   "stem": "¿Qué dos pueden hacer la Gestión de Identidad Prerrogada? (Elija dos.)",
+   "stem": "¿Qué dos acciones puede realizar Privileged Identity Management? (Elige dos opciones).",
    "options": [
-    "Solicitar aprobación para activar un rol",
-    "Clasificar documentos por sensibilidad",
-    "Bloquear protocolos de autenticación legados",
-    "Dar asignaciones de funciones con plazos"
+    "Exigir aprobación para activar un rol",
+    "Clasificar documentos por confidencialidad",
+    "Bloquear protocolos de autenticación heredados",
+    "Otorgar asignaciones de roles limitadas en el tiempo"
    ],
-   "explanation": "PIM proporciona acceso justo a tiempo y tiempo-limitado, aprobaciones, MFA en activación, justificaciones, notificaciones, revisiones de acceso e historial de auditoría. Bloquear la autenticación heredada es un trabajo de Conditional Access, y clasificar documentos pertenece a Microsoft Purview."
+   "explanation": "PIM proporciona acceso justo a tiempo y limitado en el tiempo, aprobaciones, MFA durante activación, justificaciones, notificaciones, revisiones de acceso e historial de auditoría. Bloquear autenticación heredada corresponde a acceso condicional y clasificar documentos a Microsoft Purview."
   },
   "SC900-T1-050": {
-   "stem": "¿Cuáles dos características están en Defender for Office 365 Plan 2 pero no en el Plan 1? (Elija dos.)",
+   "stem": "¿Qué dos funciones están en Defender for Office 365 Plan 2, pero no en Plan 1? (Elige dos opciones).",
    "options": [
     "Safe Links",
-    "Acoplamientos seguros para SharePoint",
+    "Safe Attachments para SharePoint",
     "Threat Explorer",
-    "Capacitación de simulación de ataque"
+    "Simulación de ataques para formación"
    ],
-   "explanation": "El Plan 1 añade prevención como Enlaces Seguros, Acoplamientos Seguros y protección contra la impersonación. El Plan 2 añade entrenamiento de simulación de ataque, Explorador de Amenazas, campañas e investigación y respuesta automatizada."
+   "explanation": "Plan 1 agrega prevención como Safe Links, Safe Attachments y protección contra suplantación. Plan 2 agrega simulación de ataques para formación, Threat Explorer, campañas e investigación y respuesta automatizadas."
   },
   "SC900-T2-001": {
-   "stem": "Varias aplicaciones Azure deben compartir una identidad, y esa identidad debe mantenerse existente cuando se elimina cualquiera de las aplicaciones. ¿Qué debe utilizar?",
+   "stem": "Varias aplicaciones de Azure necesitan compartir una identidad, y esta debe seguir existiendo cuando se elimine cualquiera de ellas. ¿Qué debes utilizar?",
    "options": [
-    "Una identidad gestionada a través de un usuario",
-    "Identidad gestionada según el sistema",
-    "Una cuenta de invitados para cada aplicación",
+    "Una identidad administrada asignada por el usuario",
+    "Una identidad administrada asignada por el sistema",
+    "Una cuenta de invitado para cada aplicación",
     "Una identidad de dispositivo para cada aplicación"
    ],
-   "explanation": "Una identidad gestionada auspiciado por el usuario es un recurso independiente que puede compartirse con muchos recursos y tiene su propio ciclo de vida. Una identidad gestionada a través del sistema pertenece a un recurso y se elimina con él."
+   "explanation": "Una identidad administrada asignada por el usuario es un recurso independiente que pueden compartir muchos recursos y tiene su propio ciclo de vida. Una asignada por el sistema pertenece a un recurso y se elimina con él."
   },
   "SC900-T2-002": {
-   "stem": "Los nuevos contratistas necesitan los mismos grupos, aplicaciones y sitios SharePoint, solicitados en un paso y eliminados cuando el contrato termina. ¿Qué se ajusta?",
+   "stem": "Los contratistas nuevos necesitan los mismos grupos, aplicaciones y sitios de SharePoint, solicitados en un paso y retirados al finalizar el contrato. ¿Qué encaja?",
    "options": [
-    "Controles de la sesión de Conditional Access",
-    "Paquetes de acceso a la gestión de la titularidad",
-    "Reglas de membresía de grupo dinámico",
-    "Gestión de la identidad privilegiada para los grupos"
+    "Controles de sesión de acceso condicional",
+    "Paquetes de acceso de administración de derechos",
+    "Reglas de pertenencia dinámica a grupos",
+    "Privileged Identity Management para grupos"
    ],
-   "explanation": "En la gestión de derechos, un paquete de acceso agrupa grupos, aplicaciones y sitios que los usuarios solicitan junto, con aprobaciones y un vencimiento. Eso encaja mejor en el ciclo de vida del contratista que cualquier control único."
+   "explanation": "En la administración de derechos (entitlement management), un paquete agrupa grupos, aplicaciones y sitios que los usuarios solicitan juntos, con aprobaciones y caducidad. Se ajusta al ciclo de vida de contratistas mejor que cualquier control individual."
   },
   "SC900-T2-003": {
-   "stem": "Un enlace en un correo electrónico apunta a un sitio que se convierte en horas maliciosas después de que el mensaje llegue. ¿Qué función comprueba la URL de nuevo cuando el usuario lo hace?",
+   "stem": "Un enlace de un correo electrónico apunta a un sitio que se vuelve perjudicial horas después de llegar el mensaje. ¿Qué función vuelve a comprobar la URL cuando el usuario hace clic en ella?",
    "options": [
-    "Filtro de conexión",
+    "Filtrado de conexiones",
     "Safe Attachments",
     "Safe Links",
-    "Políticas anti-spam"
+    "Directivas antispam"
    ],
-   "explanation": "Safe Links escanea URLs en el momento del clic en el correo electrónico, aplicaciones de Office y equipos, por lo que un enlace que se hizo malicioso después de la entrega todavía se ve atrapado."
+   "explanation": "Safe Links analiza URL cuando se hace clic en ellas en correo electrónico, aplicaciones de Office y Teams, por lo que también detecta un enlace que se volvió perjudicial tras la entrega del mensaje."
   },
   "SC900-T2-004": {
-   "stem": "Una empresa mueve una aplicación de las máquinas virtuales Azure (IaaS) a un servicio PaaS. ¿Cuál es la responsabilidad que se mueve de la empresa a Microsoft?",
+   "stem": "Una empresa traslada una aplicación de máquinas virtuales de Azure (IaaS) a un servicio PaaS. ¿Qué responsabilidad pasa de la empresa a Microsoft?",
    "options": [
-    "Gestión del sistema operativo",
-    "Clasificación de los datos de la aplicación",
-    "Gestión de cuentas de usuario",
-    "Comprobando las laptops de los empleados"
+    "Administrar el sistema operativo",
+    "Clasificar los datos de la aplicación",
+    "Administrar cuentas de usuarios",
+    "Proteger los portátiles de los empleados"
    ],
-   "explanation": "En IaaS el cliente remueve y gestiona el sistema operativo; en PaaS Microsoft lo hace. Cuentas, datos y dispositivos se mantienen con el cliente en cada tipo de servicio."
+   "explanation": "En IaaS el cliente aplica parches y administra el sistema operativo; en PaaS lo hace Microsoft. Las cuentas, los datos y los dispositivos siguen siendo responsabilidad del cliente en todos los tipos de servicio."
   },
   "SC900-T2-005": {
-   "stem": "Una empresa pone sus servidores web y servidores de bases de datos en subredes separados y permite sólo el tráfico necesario entre ellos. ¿Qué es esto?",
+   "stem": "Una empresa coloca servidores web y de bases de datos en subredes separadas y solo permite el tráfico necesario entre ellas. ¿Qué es esto?",
    "options": [
-    "Intereses de red virtual",
+    "Emparejamiento de redes virtuales",
     "Clasificación de datos",
-    "Segmentación de la red",
+    "Segmentación de red",
     "Equilibrio de carga"
    ],
-   "explanation": "La segmentación divide una red en zonas, como subredes, y controla el tráfico entre ellas, por lo que una brecha en una zona no abre a los demás. Peering se une a las redes en lugar de dividirlas."
+   "explanation": "La segmentación divide una red en zonas, como subredes, y controla el tráfico entre ellas, de modo que una vulneración de una zona no abre las demás. El emparejamiento une redes en lugar de dividirlas."
   },
   "SC900-T2-006": {
-   "stem": "¿Cómo Microsoft Sentinel trae registros de Microsoft 365 y de cortafuegos no Microsoft?",
+   "stem": "¿Cómo incorpora Microsoft Sentinel registros de Microsoft 365 y de firewalls de otros fabricantes?",
    "options": [
     "Libros de trabajo",
-    "Cuadernos de Jupyter",
-    "Libros de juegos",
+    "Cuadernos Jupyter",
+    "Playbooks",
     "Conectores de datos"
    ],
-   "explanation": "Los conectores de datos ingieren datos de fuentes Microsoft y no Microsoft en Sentinel. Los cuadernos visualizan datos, los cuadernos soportan una investigación profunda y los playbooks automatizan las respuestas."
+   "explanation": "Los conectores de datos incorporan a Sentinel datos de fuentes de Microsoft y de otros proveedores. Los libros de trabajo visualizan datos, los cuadernos permiten investigaciones profundas y los playbooks automatizan respuestas."
   },
   "SC900-T2-007": {
-   "stem": "Una política de retención elimina las conversaciones de los equipos después de 1 año, pero otra conserva las mismas charlas durante 3 años. ¿Qué sucede en la marca de 1 año?",
+   "stem": "Una directiva de retención elimina chats de Teams después de 1 año, pero otra conserva esos chats durante 3 años. ¿Qué sucede al cumplirse el año?",
    "options": [
     "Se eliminan a los 2 años",
-    "Se eliminan al 1 año",
-    "Se mantienen hasta 3 años",
-    "Ellos son guardados para siempre"
+    "Se eliminan al año",
+    "Se conservan hasta completar los 3 años",
+    "Se conservan para siempre"
    ],
-   "explanation": "La retención gana sobre la eliminación: el contenido no se elimina permanentemente mientras que otro ajuste todavía requiere que se mantenga. La eliminación se suspende hasta que finalice el período de retención de 3 años."
+   "explanation": "La retención prevalece sobre la eliminación: el contenido no se elimina permanentemente mientras otra configuración exija conservarlo. La eliminación se suspende hasta finalizar el período de retención de 3 años."
   },
   "SC900-T2-008": {
-   "stem": "En Compliance Manager, ¿quién completa las acciones de Microsoft en una evaluación?",
+   "stem": "En Compliance Manager, ¿quién completa las acciones de Microsoft de una evaluación?",
    "options": [
     "El cliente y Microsoft conjuntamente",
     "El equipo de cumplimiento del cliente",
     "El auditor externo del cliente",
-    "Microsoft, por sus propios servicios"
+    "Microsoft, respecto de sus propios servicios"
    ],
-   "explanation": "Las acciones de Microsoft son controles de implementos y pruebas de Microsoft para sus servicios en la nube. Las acciones de mejora son las que la organización del cliente lleva a cabo."
+   "explanation": "Las acciones de Microsoft son controles que Microsoft implementa y prueba para sus servicios en la nube. Las acciones de mejora son las que realiza la organización del cliente."
   },
   "SC900-T2-009": {
-   "stem": "La política de la empresa dice que cada registro de la nube debe ser revisado contra Active Directory en locales, sin desplegar AD FS. ¿Qué método cumple con esto?",
+   "stem": "La política de una empresa establece que se debe comprobar cada inicio de sesión en la nube contra Active Directory local, sin implementar AD FS. ¿Qué método cumple esto?",
    "options": [
-    "Autenticación paso a paso",
-    "Sincronización de la contraseña",
+    "Autenticación de paso a través",
+    "Sincronización de hash de contraseñas",
     "Federación",
-    "Colaboración de Microsoft Entra B2B"
+    "Colaboración B2B de Microsoft Entra"
    ],
-   "explanation": "La autenticación de paso utiliza agentes ligeros en locales para validar contraseñas contra Active Directory en el inicio de sesión, sin una granja de FS. La Federación necesitaría un proveedor de identidad en el local, como AD FS."
+   "explanation": "La autenticación de paso a través utiliza agentes ligeros en las instalaciones para validar las contraseñas contra Active Directory en el inicio de sesión, sin una granja de AD FS. La federación necesitaría un proveedor de identidad local como AD FS."
   },
   "SC900-T2-010": {
-   "stem": "Un administrador quiere usuarios cuyo registro se valora alto riesgo para completar MFA antes de entrar. ¿Qué debe crear el administrador?",
+   "stem": "Un administrador quiere que los usuarios cuyo inicio de sesión tenga un riesgo alto completen MFA antes de acceder. ¿Qué debe crear?",
    "options": [
-    "Una política de riesgo de entrada en vigor",
-    "Examen del acceso",
-    "Política de riesgo de usuario",
-    "Una lista de contraseñas prohibidas personalizada"
+    "Una directiva de riesgo de inicio de sesión",
+    "Una revisión de acceso",
+    "Una directiva de riesgo de usuario",
+    "Una lista personalizada de contraseñas prohibidas"
    ],
-   "explanation": "El riesgo de inicio de sesión es la posibilidad de que un registro en particular no sea del propietario de la cuenta, y la respuesta habitual es exigir MFA. El riesgo de usuario es sobre la cuenta misma que está siendo comprometida, y generalmente se responde con un cambio de contraseña seguro."
+   "explanation": "El riesgo de inicio de sesión es la probabilidad de que un inicio de sesión particular no proceda del titular de la cuenta, y la respuesta habitual es exigir MFA. El riesgo de usuario se refiere a si la propia cuenta está comprometida y suele responderse con un cambio de contraseña seguro."
   },
   "SC900-T2-011": {
    "stem": "¿Dónde manejan los equipos de seguridad los incidentes de Defender for Endpoint, Office 365, Identity y Cloud Apps juntos?",

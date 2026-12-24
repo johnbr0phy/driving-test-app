@@ -803,65 +803,65 @@
   "CISM-T2-006": {
    "stem": "¿Qué muestra que una estrategia de seguridad de la información está alineada con el negocio?",
    "options": [
-    "Se sigue el último marco",
+    "Sigue el marco más reciente",
     "Utiliza los controles más recientes",
-    "IT aprobó",
-    "Iniciativas que se trazan a los objetivos institucionales"
+    "TI la aprobó",
+    "Las iniciativas se vinculan a los objetivos empresariales"
    ],
    "explanation": "La alineación significa que cada iniciativa de seguridad puede ser trazada a un objetivo o riesgo de negocio. Seguir un marco o comprar nuevas herramientas no prueba eso."
   },
   "CISM-T2-007": {
-   "stem": "El procesamiento de pagos externos a un proveedor certificado es MAINLY una manera de:",
+   "stem": "Subcontratar el procesamiento de pagos a un proveedor certificado es principalmente una forma de:",
    "options": [
     "Eliminar todo el riesgo",
-    "Evite la actividad por completo",
-    "Parte del riesgo",
-    "Aceptar el riesgo completo"
+    "Evitar por completo la actividad",
+    "Compartir parte del riesgo",
+    "Aceptar todo el riesgo"
    ],
-   "explanation": "Utilizar un proveedor mueve cierta exposición a un tercero, pero la empresa sigue siendo responsable de los datos de sus clientes y debe todavía administrar el proveedor."
+   "explanation": "Utilizar un proveedor traslada parte de la exposición a un tercero, pero la empresa sigue siendo responsable de los datos de sus clientes y debe continuar administrando al proveedor."
   },
   "CISM-T2-008": {
    "stem": "Un comité directivo de seguridad de la información funciona mejor cuando sus miembros incluyen:",
    "options": [
-    "Gestión de las cuentas de proveedores",
-    "Ingenieros de seguridad sólo",
-    "Asociados de auditoría externos",
-    "Líderes de unidades de negocios"
+    "Responsables de cuentas de proveedores",
+    "Solo ingenieros de seguridad",
+    "Socios externos de auditoría",
+    "Responsables de unidades de negocio"
    ],
    "explanation": "Un comité directivo alinea la seguridad con el negocio, por lo que necesita a las personas que poseen procesos de negocio y pueden comprometer recursos. Ingenieros y auditores pueden aconsejarlo."
   },
   "CISM-T2-009": {
    "stem": "¿Quién debería asignar la clasificación de un conjunto de datos de negocios?",
    "options": [
-    "El equipo de almacenamiento que lo acoge",
+    "El equipo de almacenamiento que lo aloja",
     "El analista del equipo de protección",
-    "Su propietario de negocios",
+    "Su propietario de negocio",
     "Sus usuarios"
    ],
-   "explanation": "El propietario del negocio entiende el valor y el impacto de los datos, por lo que el propietario lo clasifica. Los custodios almacenan y protegen a ese nivel."
+   "explanation": "El propietario de negocio comprende el valor y el impacto de los datos, por eso los clasifica. Los custodios los almacenan y protegen de acuerdo con esa clasificación."
   },
   "CISM-T2-010": {
-   "stem": "El análisis encuentra un control funciona sólo en algunas unidades de negocio. ¿Qué debe hacer el gerente de seguridad PRIMERO?",
+   "stem": "Las pruebas muestran que un control solo funciona en algunas unidades de negocio. ¿Qué debe hacer primero el responsable de seguridad?",
    "options": [
-    "Encuentra por qué difiere entre unidades",
-    "Retire el control por todas partes",
-    "Informar las unidades a la junta",
-    "Comprar un producto diferente"
+    "Averiguar por qué difiere entre unidades",
+    "Retirar el control en todas las unidades",
+    "Informar al consejo sobre las unidades",
+    "Comprar otro producto"
    ],
    "explanation": "Entender la causa, como los procedimientos o herramientas faltantes, muestra si la solución es la capacitación, configuración o rediseño."
   },
   "CISM-T2-011": {
-   "stem": "¿Qué objetivo de tiempo de recuperación podría MOST justificar un sitio caliente?",
+   "stem": "¿Qué objetivo de tiempo de recuperación justificaría con mayor probabilidad un sitio caliente (hot site)?",
    "options": [
     "Un mes después del evento",
     "Dos semanas",
-    "No hay conjunto objetivo todavía",
-    "Bajo una hora"
+    "Todavía no se ha fijado un objetivo",
+    "Menos de una hora"
    ],
-   "explanation": "Los RTO muy cortos necesitan sistemas listos para funcionar, como en un sitio caliente. Los RTO más largos pueden ser encontrados por sitios más cálidos o fríos baratos."
+   "explanation": "Los RTO muy cortos necesitan sistemas listos para funcionar, como en un sitio caliente. Los RTO más largos se pueden cumplir con sitios templados o fríos de menor costo."
   },
   "CISM-T2-012": {
-   "stem": "Una cuenta utilizada por un atacante pertenece a un ejecutivo de categoría superior. ¿Cuál es el paso de contención BEST?",
+   "stem": "Una cuenta utilizada por un atacante pertenece a un alto ejecutivo. ¿Cuál es la mejor medida de contención?",
    "options": [
     "Eliminar todo el correo electrónico del ejecutivo",
     "Vigilarlo durante una semana o dos",
@@ -878,17 +878,17 @@
     "Para fijar el calendario de auditoría",
     "Para decidir quién es el dueño del activo"
    ],
-   "explanation": "El riesgo hereditario ignora los controles y el riesgo residual es lo que queda con ellos, por lo que la diferencia muestra cuánto los controles reducen el riesgo y si valen su costo."
+   "explanation": "El riesgo inherente no tiene en cuenta los controles y el riesgo residual es el que queda con ellos, así que la diferencia muestra cuánto reducen los controles el riesgo y si merecen su costo."
   },
   "CISM-T2-014": {
-   "stem": "¿Por qué mantener el número de niveles de clasificación pequeños?",
+   "stem": "¿Por qué mantener una cantidad reducida de niveles de clasificación?",
    "options": [
     "Gastos de almacenamiento inferiores",
     "Más fácil de aplicar para el personal",
     "Menos visitas de auditores cada año",
     "Claves de encriptación más cortas"
    ],
-   "explanation": "El personal debe aplicar correctamente las etiquetas todos los días. Se utilizan tres o cuatro niveles claros de forma consistente; se aplican esquemas largos de forma inconsistente."
+   "explanation": "El personal debe aplicar las etiquetas correctamente todos los días. Tres o cuatro niveles claros se usan de forma coherente; los esquemas extensos se aplican de forma inconsistente."
   },
   "CISM-T2-015": {
    "stem": "Un proveedor de nube ofrece sólo un informe SOC 2 Tipo I. ¿Qué garantía falta?",
@@ -898,37 +898,37 @@
     "Independencia del auditor",
     "Controles que operan durante un período"
    ],
-   "explanation": "Un informe tipo I cubre el diseño de control en una fecha. Un informe tipo II también prueba si los controles funcionan eficazmente durante un período de examen, por lo que pide que u otra evidencia."
+   "explanation": "Un informe de tipo I abarca el diseño del control en una fecha. Uno de tipo II también prueba si los controles funcionaron eficazmente durante un período de revisión, así que se debe solicitar este último u otra prueba."
   },
   "CISM-T2-016": {
-   "stem": "Los líderes mayores discrepan sobre cuánto riesgo tendrá la empresa. ¿Qué debe pasar antes de que se establezca la estrategia de seguridad?",
+   "stem": "Los altos directivos discrepan sobre cuánto riesgo aceptará la empresa. ¿Qué debe ocurrir antes de establecer la estrategia de seguridad?",
    "options": [
-    "Elija un marco de control para seguir",
-    "Ejecutar una prueba de penetración completa",
-    "Agregue el apetito de riesgo",
+    "Elegir un marco de control",
+    "Realizar una prueba de penetración completa",
+    "Acordar el apetito de riesgo",
     "Aprobar el próximo presupuesto"
    ],
-   "explanation": "El estado objetivo de la estrategia depende de cuánto riesgo acepte el liderazgo. Hasta que se acuerde el apetito, la estrategia no tiene un objetivo estable a apuntar."
+   "explanation": "El estado deseado de la estrategia depende de cuánto riesgo acepta la dirección. Hasta que se acuerde el apetito de riesgo, la estrategia no tiene un objetivo estable."
   },
   "CISM-T2-017": {
    "stem": "Un control propuesto costaría más cada año que la pérdida que previene. ¿Cuál es generalmente la mejor decisión?",
    "options": [
-    "Cómpralo de todos modos para estar seguro",
-    "Suelte la línea de negocios correspondiente por completo",
-    "Busca una opción más barata o acepta",
-    "Pedir a los auditores o a la TI que lo financie"
+    "Comprarlo de todas formas por seguridad",
+    "Abandonar por completo la línea de negocio correspondiente",
+    "Buscar una opción más económica o aceptar el riesgo",
+    "Pedir a los auditores o a TI que lo financien"
    ],
    "explanation": "Los controles deben costar menos que el riesgo que reducen. Un control más barato, o la aceptación documentada por el propietario, generalmente sirve al negocio mejor."
   },
   "CISM-T2-018": {
    "stem": "Los respaldos funcionan cada seis horas. El negocio establece un objetivo de punto de recuperación de una hora. ¿Qué debe cambiar?",
    "options": [
-    "El tiempo de recuperación es el objetivo",
-    "Muévete a un sitio frío",
+    "Alargar el objetivo de tiempo de recuperación",
+    "Trasladarse a un sitio frío",
     "Acortar el período de retención de la copia de seguridad",
-    "Replicar datos al menos por hora"
+    "Replicar datos al menos cada hora"
    ],
-   "explanation": "Con copias de seguridad de seis horas hasta seis horas de datos se podrían perder, más de una hora RPO permite. Los datos deben ser capturados al menos por hora."
+   "explanation": "Con copias de seguridad cada seis horas podrían perderse hasta seis horas de datos, más de lo que permite el RPO de una hora. Los datos se deben capturar al menos cada hora."
   },
   "CISM-T2-019": {
    "stem": "¿Por qué deben escribirse umbrales de escalada en el plan?",
@@ -938,57 +938,57 @@
     "Así que los registros son más pequeños",
     "Así que menos gente lo sabe"
    ],
-   "explanation": "Los umbrales claros indican a los equipos cuando deben involucrar a los directivos superiores, legales y otros, así que las decisiones críticas suceden rápidamente."
+   "explanation": "Los umbrales claros indican al equipo de respuesta cuándo involucrar a la alta dirección, asesoría jurídica y otros responsables, de modo que las decisiones críticas se tomen rápidamente."
   },
   "CISM-T2-020": {
-   "stem": "¿Qué descripción BEST se ajusta a la gobernanza de seguridad de la información?",
+   "stem": "¿Qué descripción corresponde mejor a la gobernanza de seguridad de la información?",
    "options": [
-    "Controles de prueba después de la puesta en marcha",
-    "Escribir reglas de cortafuegos",
-    "Corriente diaria de herramientas de seguridad",
-    "Dirección y supervisión por parte de los dirigentes"
+    "Probar controles tras el despliegue",
+    "Redactar conjuntos de reglas de firewall",
+    "Operar diariamente herramientas de seguridad",
+    "Dirección y supervisión a cargo de los líderes"
    ],
-   "explanation": "La gobernanza establece dirección, aprueba estrategia y supervisa el desempeño. La ejecución de herramientas y reglas de escritura son actividades de gestión y operaciones realizadas bajo esa dirección."
+   "explanation": "La gobernanza fija la dirección, aprueba la estrategia y supervisa el desempeño. Operar herramientas y redactar reglas son actividades de gestión y operaciones que se realizan bajo esa dirección."
   },
   "CISM-T2-021": {
    "stem": "Restaurar datos de la copia de seguridad después de un ataque es ¿qué tipo de control?",
    "options": [
     "De detección",
     "Correctivo",
-    "Directiva",
+    "Directivo",
     "Preventivo"
    ],
-   "explanation": "Los controles correctivos fijan el efecto de un evento y restauran el estado normal. Los respaldos no paran ni detectan el ataque."
+   "explanation": "Los controles correctivos reparan los efectos de un evento y restablecen el estado normal. Las copias de seguridad no detienen ni detectan el ataque."
   },
   "CISM-T2-022": {
-   "stem": "¿Qué grupo necesita el entrenamiento especializado de seguridad MOST?",
+   "stem": "¿Qué grupo necesita la formación de seguridad más especializada?",
    "options": [
-    "Limpiadores de contratos",
-    "Internos de entrada de datos",
-    "Visitantes en el sitio",
+    "Personal de limpieza contratado",
+    "Becarios de introducción de datos",
+    "Visitantes de las instalaciones",
     "Administradores de sistemas"
    ],
-   "explanation": "Los administradores tienen un acceso poderoso y toman decisiones de configuración, por lo que necesitan capacitación basada en función de la función más allá de la conciencia general."
+   "explanation": "Los administradores disponen de accesos privilegiados y toman decisiones de configuración, por lo que necesitan formación específica de su función, además de concienciación general."
   },
   "CISM-T2-023": {
-   "stem": "¿Qué fuente da la visión relevante del MOST de las amenazas que enfrenta una industria específica?",
+   "stem": "¿Qué fuente proporciona la visión más relevante de las amenazas que enfrenta un sector específico?",
    "options": [
-    "Encuesta anual de funcionarios",
-    "Grupo de intercambio de sectores",
-    "Información sobre el marketing de proveedores",
-    "Sitios de noticias de negocios generales"
+    "Encuesta anual al personal",
+    "Grupo de intercambio de información del sector",
+    "Información comercial de proveedores",
+    "Sitios de noticias empresariales generales"
    ],
-   "explanation": "Grupos de intercambio de sectores como los ISAC intercambian información sobre amenazas entre organizaciones que se enfrentan a los mismos adversarios y sistemas."
+   "explanation": "Los grupos sectoriales de intercambio, como los ISAC, comparten inteligencia sobre amenazas entre organizaciones que afrontan los mismos adversarios y sistemas."
   },
   "CISM-T2-024": {
    "stem": "¿Qué incidente debería tener la prioridad más alta?",
    "options": [
-    "Sitio web de prueba desfavorecido",
-    "Ransomware en los servidores de pago",
-    "Correo electrónico de spam único reportado por un usuario",
-    "Insignia de visitantes explorada encontrada en el vestíbulo"
+    "Sitio web de pruebas desfigurado",
+    "Ransomware en los servidores de pagos",
+    "Un único correo spam comunicado por un usuario",
+    "Credencial de visitante vencida encontrada en el vestíbulo"
    ],
-   "explanation": "La prioridad sigue el impacto y la propagación de las empresas. El ransomware activo en sistemas que manejan pagos amenaza operaciones críticas en este momento."
+   "explanation": "La prioridad depende del impacto en el negocio y la propagación. El ransomware activo en sistemas que gestionan pagos amenaza operaciones críticas en ese momento."
   },
   "CISM-T2-025": {
    "stem": "Un proveedor de nube reporta una brecha que puede incluir los datos de sus clientes. ¿Quién es responsable de notificar a esos clientes?",
@@ -1001,14 +1001,14 @@
    "explanation": "La organización que recogió los datos normalmente mantiene la obligación de notificar, incluso cuando un procesador causó la violación. Contratos y leyes definen los detalles."
   },
   "CISM-T2-026": {
-   "stem": "¿Qué BEST ilustra la defensa en profundidad para una aplicación web?",
+   "stem": "¿Qué opción ilustra mejor la defensa en profundidad para una aplicación web?",
    "options": [
-    "Firewall, WAF, código seguro y registro",
-    "Dos cortafuegos de un proveedor",
-    "Una política de contraseña muy fuerte para todos",
-    "Encriptando sólo la base de datos"
+    "Firewall, WAF, código seguro y registro de actividad",
+    "Dos firewalls de un proveedor",
+    "Una política de contraseñas muy estricta para todos",
+    "Cifrar solo la base de datos"
    ],
-   "explanation": "Defensa en capas de profundidad diferentes tipos de control por lo que un fallo no expone el activo. Dos copias del mismo control comparten las mismas debilidades."
+   "explanation": "La defensa en profundidad aplica capas de distintos tipos de controles, de modo que un fallo no exponga el activo. Dos copias del mismo control comparten las mismas debilidades."
   },
   "CISM-T2-027": {
    "stem": "¿Qué marco separa los objetivos de gobernanza de los objetivos de gestión de la TI empresarial?",
@@ -1018,17 +1018,17 @@
     "COBIT 2019",
     "NIST SP 800-61"
    ],
-   "explanation": "COBIT 2019 coloca la gobernanza en el dominio y gestión de Evaluar, Direct y Monitor en otros cuatro dominios. ITIL 4 es un marco de gestión de servicios."
+   "explanation": "COBIT 2019 sitúa la gobernanza en el dominio Evaluar, Dirigir y Monitorizar (EDM) y la gestión en otros cuatro dominios. ITIL 4 es un marco de gestión de servicios."
   },
   "CISM-T2-028": {
-   "stem": "Después del tratamiento, el riesgo residual sigue por encima del apetito. ¿Qué debe pasar después?",
+   "stem": "Tras el tratamiento, el riesgo residual sigue por encima del apetito de riesgo. ¿Qué debe ocurrir después?",
    "options": [
     "Cerrar el riesgo como tratado",
     "Esperar un incidente o una auditoría",
-    "Baja el apetito tranquilamente",
-    "Tratamiento o escalada ulteriores"
+    "Reducir discretamente el apetito de riesgo",
+    "Tratamiento adicional o escalamiento"
    ],
-   "explanation": "El riesgo residual por encima del apetito debe ser tratado más o escalado para una decisión. Cerrarlo o cambiar el apetito sin aprobación oculta la exposición."
+   "explanation": "El riesgo residual por encima del apetito debe tratarse más o escalarse para que se tome una decisión. Cerrarlo o cambiar el apetito sin aprobación oculta la exposición."
   },
   "CISM-T2-029": {
    "stem": "¿Cuál es la mejor medida del éxito de un programa de conciencia?",
@@ -1038,77 +1038,77 @@
     "Número de carteles impresos",
     "Horas de vídeo producidas"
    ],
-   "explanation": "La concienciación tiene como objetivo cambiar lo que hace la gente, por lo que el comportamiento como las tasas de notificación y un manejo más seguro es la medida. Los recuentos de salida muestran esfuerzo, no efecto."
+   "explanation": "La concienciación busca cambiar lo que hacen las personas, así que la medida es su comportamiento, por ejemplo las tasas de notificación y las prácticas más seguras. Los recuentos de actividades muestran esfuerzo, no efecto."
   },
   "CISM-T2-030": {
-   "stem": "¿Qué debe decir el plan de respuesta al incidente sobre los derechos de decisión?",
+   "stem": "¿Qué debe establecer el plan de respuesta a incidentes sobre la autoridad de decisión?",
    "options": [
     "Cuándo dejar de registrar",
     "Cómo evitar el contacto con los reguladores",
-    "¿Qué proveedor de culpa?",
+    "A qué proveedor culpar",
     "Quién puede autorizar acciones importantes"
    ],
-   "explanation": "En una crisis, las decisiones como los sistemas de cierre o el pago de ayuda externa necesitan una autoridad nombrada para que la respuesta no se retrase."
+   "explanation": "En una crisis, decisiones como apagar sistemas o pagar por ayuda externa necesitan una autoridad designada para no retrasar la respuesta."
   },
   "CISM-T2-031": {
    "stem": "¿Qué paso pertenece a la erradicación en lugar de la contención?",
    "options": [
-    "Eliminación de la persistencia de atacantes",
+    "Eliminar los mecanismos de persistencia del atacante",
     "Desactivar una cuenta robada",
-    "Bloquear una dirección hostil en el cortafuegos",
-    "Aislando un segmento de red del resto"
+    "Bloquear una dirección hostil en el firewall",
+    "Aislar un segmento de red del resto"
    ],
-   "explanation": "Erradicación elimina la causa, como malware y backdoors. Bloqueo, aislamiento y desactivación de límite de propagación, que es contención."
+   "explanation": "La erradicación elimina la causa, como malware y puertas traseras. Bloquear, aislar y desactivar limita la propagación, lo que constituye contención."
   },
   "CISM-T2-032": {
    "stem": "Seguridad propone prohibir los teléfonos personales, pero el personal de campo depende de ellos para servir a los clientes. ¿Qué debe hacer el gerente de seguridad?",
    "options": [
-    "Hacer cumplir la prohibición sin excepción",
-    "Que cada gerente decida solo",
-    "Controles que permiten el trabajo",
-    "Retirar la propuesta para el bien"
+    "Hacer cumplir la prohibición sin excepciones",
+    "Dejar que cada gerente decida por su cuenta",
+    "Diseñar controles que permitan seguir trabajando",
+    "Retirar definitivamente la propuesta"
    ],
-   "explanation": "Existe seguridad para permitir que el negocio sea un nivel aceptable de riesgo. Controles como la matrícula de dispositivos pueden manejar el riesgo sin detener un proceso en el que se basa el negocio."
+   "explanation": "La seguridad existe para permitir el funcionamiento del negocio con un nivel de riesgo aceptable. Controles como el registro de dispositivos pueden gestionar el riesgo sin detener un proceso del que depende el negocio."
   },
   "CISM-T2-033": {
    "stem": "¿Por qué segmentar una red en zonas por nivel de confianza?",
    "options": [
-    "Retire la necesidad de conectarse a los sistemas internos",
-    "Acelerar el acceso a Internet",
-    "Limite la propagación de un compromiso",
+    "Eliminar la necesidad de registrar actividad en los sistemas internos",
+    "Acelerar el acceso a internet",
+    "Limitar la propagación de un compromiso",
     "Reducir los costos de licencia"
    ],
-   "explanation": "La segmentación contiene un atacante o malware dentro de una zona y permite que los controles se centren en los caminos entre zonas."
+   "explanation": "La segmentación contiene al atacante o malware dentro de una zona y permite centrar los controles en las rutas entre zonas."
   },
   "CISM-T2-034": {
    "stem": "¿Por qué la gestión de la vulnerabilidad debe alimentar el proceso de gestión de riesgos?",
    "options": [
-    "Las fallas cambian de probabilidad de pérdida",
-    "Los auditores requieren recuentos de escaneo",
-    "Los escaneos reemplazan por completo las evaluaciones de riesgos",
-    "Patching siempre es opcional"
+    "Las vulnerabilidades cambian la probabilidad de pérdidas",
+    "Los auditores requieren recuentos de análisis",
+    "Los análisis reemplazan completamente las evaluaciones de riesgos",
+    "Aplicar parches siempre es opcional"
    ],
    "explanation": "Una vulnerabilidad aumenta la posibilidad de que una amenaza tenga éxito, por lo que las nuevas conclusiones pueden cambiar las calificaciones de riesgo y las decisiones de tratamiento."
   },
   "CISM-T2-035": {
    "stem": "¿Cómo se deben agrupar los proveedores para realizar exámenes de seguridad en curso?",
    "options": [
-    "Por valor contractual únicamente",
-    "Para el año cada uno estaba a bordo",
+    "Solo por valor contractual",
+    "Por año de incorporación",
     "Alfabéticamente por nombre",
-    "Por el riesgo que cada uno plantea"
+    "Por el riesgo que plantea cada uno"
    ],
-   "explanation": "El acceso a los proveedores por acceso a datos y crítica centra más en los que podrían causar más daño."
+   "explanation": "Clasificar los proveedores por acceso a datos y criticidad permite enfocar revisiones más profundas en aquellos que podrían causar el mayor daño."
   },
   "CISM-T2-036": {
-   "stem": "En NIST CSF 2.0, ¿qué describen los Tiers?",
+   "stem": "En NIST CSF 2.0, ¿qué describen los niveles (Tiers)?",
    "options": [
     "Severidad de incidentes de seguridad",
     "Zonas de confianza en la red",
     "Niveles de clasificación de datos",
     "Rigor de las prácticas de gobernanza de riesgos"
    ],
-   "explanation": "CSF 2.0 Tiers, desde parcial a adaptive, caracterizan cuán rigurosos son las prácticas de gestión y gobernanza de riesgo de ciberseguridad de una organización."
+   "explanation": "Los niveles de CSF 2.0, desde Parcial hasta Adaptativo, caracterizan el rigor de las prácticas de gobernanza y gestión del riesgo de ciberseguridad de una organización."
   },
   "CISM-T2-037": {
    "stem": "¿Por qué establecer umbrales en indicadores clave de riesgo?",
@@ -1118,97 +1118,97 @@
     "Para iniciar una acción oportuna",
     "Acortar los informes de auditoría"
    ],
-   "explanation": "Los lugares de interés dicen a los propietarios cuando un KRI se ha movido lo suficiente para necesitar una respuesta, por lo que la acción ocurre antes de que el riesgo se convierta en una pérdida."
+   "explanation": "Los umbrales indican a los propietarios de riesgos cuándo un KRI ha cambiado lo suficiente como para requerir una respuesta, permitiendo actuar antes de que el riesgo se convierta en una pérdida."
   },
   "CISM-T2-038": {
-   "stem": "Una nueva aplicación de negocio mantendrá datos regulados. ¿Cuándo se deben acordar los requisitos de seguridad?",
+   "stem": "Una nueva aplicación de negocio almacenará datos regulados. ¿Cuándo deben acordarse los requisitos de seguridad?",
    "options": [
-    "Durante las pruebas de aceptación del usuario",
-    "En la fase de necesidades",
+    "Durante las pruebas de aceptación por los usuarios",
+    "En la fase de requisitos",
     "Después de la primera auditoría externa",
-    "En descomunión"
+    "Al retirar el sistema"
    ],
-   "explanation": "Los requisitos acordados temprano están diseñados a bajo costo. Descubrirlos en pruebas o después de una auditoría fuerzas costosas rework."
+   "explanation": "Los requisitos acordados desde el principio se incorporan al diseño a bajo costo. Descubrirlos durante pruebas o después de una auditoría obliga a realizar costosos trabajos adicionales."
   },
   "CISM-T2-039": {
-   "stem": "Un proceso puede ser bajado por dos semanas, y la administración quiere el sitio alternativo más barato. ¿Qué cabe?",
+   "stem": "Un proceso puede permanecer interrumpido durante dos semanas y la dirección quiere el sitio alternativo más económico. ¿Cuál es adecuado?",
    "options": [
-    "Sitio frío",
-    "Sitio de reserva caliente",
-    "Sitio caliente",
-    "Sitio completamente espejo"
+    "Sitio frío (cold site)",
+    "Sitio templado de reserva (warm standby)",
+    "Sitio caliente (hot site)",
+    "Sitio completamente replicado (mirrored site)"
    ],
-   "explanation": "Una larga y tolerable salida permite tiempo para instalar el equipo, por lo que un sitio frío con sólo espacio y energía lo cumple al menor costo."
+   "explanation": "Una interrupción tolerable larga permite instalar equipos con tiempo, así que un sitio frío con solo espacio y energía cumple el objetivo al costo más bajo."
   },
   "CISM-T2-040": {
    "stem": "¿Por qué monitorear sistemas restaurados de cerca después de un incidente?",
    "options": [
-    "Los atacantes pueden intentar regresar",
+    "Los atacantes podrían intentar volver",
     "Los usuarios prefieren alertas adicionales",
-    "Los auditores requieren nuevos tableros de mando",
-    "Honorarios de las licencias de reducción de la tasa"
+    "Los auditores requieren paneles nuevos",
+    "La supervisión reduce las tarifas de licencias"
    ],
-   "explanation": "Los atacantes a menudo retumban, y la persistencia perdida puede resurfacer. Monitoreo mejorado confirma la recuperación sostenida."
+   "explanation": "Los atacantes suelen volver a intentarlo y los mecanismos de persistencia no detectados pueden reaparecer. Una supervisión reforzada confirma que se mantiene la recuperación."
   },
   "CISM-T2-041": {
-   "stem": "Un informe de garantía de proveedor excluye el centro de datos que alberga sus sistemas. ¿Qué debe hacer?",
+   "stem": "Un informe de aseguramiento de un proveedor excluye el centro de datos donde se alojan tus sistemas. ¿Qué debes hacer?",
    "options": [
-    "Otras pruebas de auditoría para ese sitio",
+    "Obtener otras pruebas de auditoría de ese sitio",
     "Aceptar el informe como completo",
     "Terminar el contrato de inmediato",
     "Ignorar la nota de alcance"
    ],
-   "explanation": "Un informe sólo da seguridad de lo que cubre. Para el sitio excluido se necesitan otras pruebas, como una carta de puente, otro informe o una auditoría."
+   "explanation": "Un informe solo ofrece aseguramiento respecto de lo que abarca. Para el sitio excluido se necesitan otras pruebas, como una carta puente, otro informe o una auditoría."
   },
   "CISM-T2-042": {
-   "stem": "Dos unidades de negocio evalúan el mismo riesgo muy diferente. ¿Cuál es la causa probable MOST?",
+   "stem": "Dos unidades de negocio califican el mismo riesgo de manera muy distinta. ¿Cuál es la causa más probable?",
    "options": [
-    "Diferentes marcas de cortafuegos",
-    "No método de calificación común",
-    "Cuentas de personal inigualables",
-    "Edificios separados de oficinas"
+    "Diferentes marcas de firewall",
+    "Falta de un método común de calificación",
+    "Distinta cantidad de empleados",
+    "Edificios de oficinas separados"
    ],
    "explanation": "Sin escalas y criterios compartidos para la probabilidad y el impacto, las calificaciones dependen de quién las puntua. Una metodología común hace que los riesgos sean comparables."
   },
   "CISM-T2-043": {
-   "stem": "¿Qué MEJOR métrico muestra el efecto del programa de gestión de vulnerabilidad?",
+   "stem": "¿Qué métrica muestra mejor el efecto del programa de gestión de vulnerabilidades?",
    "options": [
-    "Número de escaneos que se ejecutan cada mes",
-    "Tiempo para arreglar fallas críticas",
-    "Licencias de escáner compradas",
-    "Páginas en el procedimiento de vulnerabilidad"
+    "Cantidad de análisis realizados cada mes",
+    "Tiempo para corregir vulnerabilidades críticas",
+    "Licencias de escáner adquiridas",
+    "Páginas del procedimiento de vulnerabilidades"
    ],
-   "explanation": "Tiempo para remediar las vulnerabilidades críticas medidas cuán rápido se cierra la exposición. Los recuentos y licencias de exploración miden la actividad, no el resultado."
+   "explanation": "El tiempo para corregir vulnerabilidades críticas mide con qué rapidez se reduce la exposición. Los recuentos de análisis y licencias miden actividad, no resultados."
   },
   "CISM-T2-044": {
    "stem": "¿Qué fuente es más fiable para decidir qué leyes se aplican a la empresa?",
    "options": [
-    "Asesor jurídico",
-    "Gestiones de seguridad entre pares",
-    "Papeles blancos vendedor",
-    "Alimentación de noticias de la industria"
+    "Asesoría jurídica",
+    "Otros responsables de seguridad",
+    "Documentos técnicos de proveedores",
+    "Fuentes de noticias del sector"
    ],
-   "explanation": "La aplicabilidad de una ley es un juicio legal. El abogado interpreta la jurisdicción y el alcance; las noticias y los pares pueden crear conciencia pero no son autoritativos."
+   "explanation": "La aplicabilidad de una ley es un juicio jurídico. La asesoría interpreta jurisdicción y alcance; las noticias y otros responsables pueden dar a conocer la ley, pero no son fuentes autorizadas."
   },
   "CISM-T2-045": {
-   "stem": "¿Qué prueba del plan de continuidad lleva el riesgo MOST a operaciones normales?",
+   "stem": "¿Qué prueba del plan de continuidad supone el mayor riesgo para las operaciones normales?",
    "options": [
-    "Examen de la lista de verificación",
+    "Revisión de la lista de verificación",
     "Ejercicio de mesa (tabletop)",
-    "Prueba de paralelo",
+    "Prueba en paralelo",
     "Prueba de interrupción completa"
    ],
-   "explanation": "Una prueba de interrupción completa cierra el sitio primario y se ejecuta en el sitio de recuperación, por lo que un fallo interrumpe el negocio real. Las pruebas paralelas mantienen la producción funcionando."
+   "explanation": "Una prueba de interrupción completa cierra el sitio primario y opera desde el sitio de recuperación, de modo que un fallo interrumpe el negocio real. Las pruebas en paralelo mantienen producción en marcha."
   },
   "CISM-T2-046": {
    "stem": "¿Cuándo debería tener lugar una revisión posterior al incidente?",
    "options": [
-    "Cuando el próximo incidente ocurre",
-    "Poco después del incidente se cierra",
+    "Cuando ocurre el siguiente incidente",
+    "Poco después del cierre del incidente",
     "En la próxima auditoría anual",
-    "Sólo para incidentes a un costo"
+    "Solo en incidentes que superen cierto costo"
    ],
-   "explanation": "Mantener la revisión poco después del cierre captura recuerdos precisos y consigue correcciones en el lugar antes del próximo incidente."
+   "explanation": "Realizar la revisión poco después del cierre permite recordar con precisión lo ocurrido e implantar correcciones antes del siguiente incidente."
   },
   "CISM-T2-047": {
    "stem": "Cuando un contrato de proveedor termina, ¿qué debe confirmar el gerente de seguridad?",
@@ -1218,35 +1218,35 @@
     "La factura final se paga",
     "El proveedor está agradecido"
    ],
-   "explanation": "El desbordamiento debe recuperar o destruir de forma segura los datos de la empresa y eliminar el acceso del proveedor. El pago y el archivo no son resultados de seguridad."
+   "explanation": "Al finalizar la relación con el proveedor se deben recuperar o destruir de forma segura los datos de la empresa y eliminar su acceso. El pago y el archivo no son resultados de seguridad."
   },
   "CISM-T2-048": {
-   "stem": "Dos proyectos cuestan lo mismo. ¿Qué es un caso de negocios?",
+   "stem": "Dos proyectos cuestan lo mismo. ¿Cuál debe favorecer la justificación de negocio?",
    "options": [
     "Tecnología subyacente más reciente",
     "Mayor reducción del riesgo",
-    "Contrato de proveedores más cortos",
-    "Más características fuera de la caja"
+    "Contrato de proveedor más corto",
+    "Más funciones disponibles de serie"
    ],
-   "explanation": "Con el mismo costo, la mejor inversión es la que disminuye más riesgo de negocio o añade más valor. La edad tecnológica y las características importan sólo a través de ese efecto."
+   "explanation": "Con igual costo, la mejor inversión es la que reduce más el riesgo del negocio o aporta más valor. La antigüedad tecnológica y las características importan solo por ese efecto."
   },
   "CISM-T2-049": {
    "stem": "Un sistema legado no puede soportar la autenticación multifactorial. ¿Cuál es el mejor control compensatorio?",
    "options": [
-    "Período de expiración de contraseña más largo",
-    "Soporte de salto vigilado de seguridad",
-    "Retire el sistema del inventario",
-    "Examen anual de la lista de usuarios"
+    "Período de vencimiento de contraseñas más largo",
+    "Host de salto (jump host) supervisado por seguridad",
+    "Retirar el sistema del inventario",
+    "Revisión anual de la lista de usuarios"
    ],
-   "explanation": "Un host de salto monitoreado que en sí mismo impone fuertes límites de autenticación que pueden alcanzar el sistema y la actividad de registros. La caducidad más larga debilita las contraseñas más."
+   "explanation": "Un host de salto supervisado que exige autenticación fuerte limita quién puede acceder al sistema y registra la actividad. Alargar el vencimiento debilita aún más las contraseñas."
   },
   "CISM-T2-050": {
    "stem": "Las unidades de negocios siguen construyendo sus propias herramientas de seguridad. ¿Qué propone el gerente de seguridad?",
    "options": [
-    "Prohibición de todas las herramientas nuevas",
+    "Prohibir todas las herramientas nuevas",
     "Un equipo separado por unidad",
-    "Contratación externa completa de la seguridad a la vez",
-    "Servicios compartidos bajo un programa"
+    "Subcontratar por completo la seguridad de inmediato",
+    "Servicios compartidos bajo un único programa"
    ],
    "explanation": "Los servicios compartidos y gobernados centralmente reducen los costos duplicados y la protección incoherente, al tiempo que satisfacen las necesidades de las dependencias."
   },
@@ -1254,24 +1254,24 @@
    "stem": "¿Qué componente mantiene un plan de continuidad disponible cuando el personal clave no está disponible?",
    "options": [
     "Un experto que lo sabe todo",
-    "Lista de contacto de proveedores solamente",
-    "Diagramas de red detallados para cada sitio",
-    "Nombres alternativos para cada función"
+    "Solo una lista de contactos de proveedores",
+    "Diagramas de red detallados de cada sitio",
+    "Suplentes designados para cada rol"
    ],
-   "explanation": "Las alternancias entrenadas para cada rol mantienen el plan trabajando cuando las personas primarias están ausentes, lesionadas o inalcanzables."
+   "explanation": "Los suplentes capacitados de cada rol permiten que el plan siga funcionando cuando las personas principales están ausentes, lesionadas o no localizables."
   },
   "CISM-T2-052": {
-   "stem": "¿Qué capacidad permite a los equipos aislar un portátil sospechoso remotamente?",
+   "stem": "¿Qué capacidad permite al equipo de respuesta aislar remotamente un portátil sospechoso?",
    "options": [
     "Etiquetas de clasificación de datos en archivos",
-    "Auditoría de la regla del cortafuegos",
-    "Reglas de complejidad de contraseña",
-    "Detección y respuesta de puntos finales"
+    "Auditoría de reglas de firewall",
+    "Reglas de complejidad de contraseñas",
+    "Detección y respuesta en puntos finales (EDR)"
    ],
-   "explanation": "Los agentes de EDR pueden contener un host de la red mientras mantienen el acceso a la investigación. Los otros controles no pueden aislar un dispositivo."
+   "explanation": "Los agentes de EDR pueden aislar un host de la red mientras lo mantienen accesible para investigar. Los otros controles no pueden aislar un dispositivo."
   },
   "CISM-T2-053": {
-   "stem": "Una unidad de negocio planea adoptar una nueva tecnología rápidamente. ¿Qué debe hacer el gerente de seguridad?",
+   "stem": "Una unidad de negocio planea adoptar una nueva tecnología rápidamente. ¿Qué debe hacer primero el responsable de seguridad?",
    "options": [
     "Evaluar sus riesgos con la unidad",
     "Bloquear hasta que se audite",
@@ -1291,47 +1291,47 @@
    "explanation": "Los equipos operacionales necesitan el detalle técnico para actuar. Los ejecutivos necesitan resúmenes de riesgos y tendencias."
   },
   "CISM-T2-055": {
-   "stem": "¿Por qué control de mapas a varios marcos de inmediato?",
+   "stem": "¿Por qué relacionar los controles con varios marcos a la vez?",
    "options": [
-    "Más controles generales",
+    "Más controles en total",
     "Evitar cualquier auditoría externa",
-    "Prueba una vez, cumplir con muchos requisitos",
-    "Retire la necesidad de políticas escritas"
+    "Probar una vez y cumplir muchos requisitos",
+    "Eliminar la necesidad de políticas escritas"
    ],
-   "explanation": "Una cartografía de control muestra cómo un control satisface varios marcos o leyes, por lo que puede ser probado una vez y reportado muchas maneras."
+   "explanation": "Una correspondencia de controles muestra cómo un control satisface varios marcos o leyes, para que pueda probarse una vez e informarse de múltiples formas."
   },
   "CISM-T2-056": {
    "stem": "¿Por qué la auditoría interna debe mantenerse separada de la función de seguridad?",
    "options": [
-    "Para reducir los gastos de personal",
-    "Para acelerar los cambios de control",
-    "Mantener la seguridad independiente",
-    "Compartir fácilmente los documentos de trabajo de auditoría"
+    "Reducir los gastos de personal",
+    "Acelerar cambios de controles",
+    "Mantener el aseguramiento independiente",
+    "Compartir fácilmente documentos de trabajo de auditoría"
    ],
-   "explanation": "Los auditores no deben revisar los controles que diseñaron o ejecutan. Mantener las funciones separadas preserva la objetividad de la seguridad que la junta confía en."
+   "explanation": "Los auditores no deben revisar los controles que diseñaron u operan. Mantener las funciones separadas conserva la objetividad del aseguramiento en el que confía el consejo."
   },
   "CISM-T2-057": {
-   "stem": "¿Qué grupo necesita conciencia de incidentes MOST más allá del equipo de respuesta?",
+   "stem": "¿Qué grupo necesita mayor concienciación sobre incidentes, aparte del equipo de respuesta?",
    "options": [
     "Empleados jubilados",
-    "Personal de asistencia",
-    "Visitas de edificios",
-    "Observadores de la Junta"
+    "Personal de la mesa de ayuda",
+    "Visitantes del edificio",
+    "Observadores del consejo"
    ],
-   "explanation": "El mostrador de ayuda suele recibir el primer informe de un incidente, por lo que debe reconocer uno y escalar rápidamente."
+   "explanation": "La mesa de ayuda suele recibir el primer informe de un incidente, de modo que debe reconocerlo y escalarlo rápidamente."
   },
   "CISM-T2-058": {
-   "stem": "¿Qué papel debería hablar con los medios de comunicación durante un incidente importante?",
+   "stem": "¿Qué persona debe hablar con los medios durante un incidente importante?",
    "options": [
-    "Primer analista en la escena",
-    "Un portavoz designado",
-    "Cualquier ingeniero de categoría",
-    "Tester de penetración externa"
+    "Primer analista en intervenir",
+    "Portavoz designado",
+    "Cualquier ingeniero de categoría superior",
+    "Especialista externo en pruebas de penetración"
    ],
-   "explanation": "Un portavoz designado da declaraciones coherentes y aprobadas y protege los puestos jurídicos. El personal técnico no debe hablar públicamente."
+   "explanation": "Un portavoz designado ofrece declaraciones coherentes y aprobadas y protege la posición jurídica. El personal técnico no debe hablar públicamente."
   },
   "CISM-T2-059": {
-   "stem": "¿Qué artefacto BEST ayuda al gerente de seguridad a ver dónde fluyen datos sensibles entre sistemas?",
+   "stem": "¿Qué documento ayuda mejor al responsable de seguridad a ver dónde fluyen los datos sensibles entre sistemas?",
    "options": [
     "Organigramas para cada unidad",
     "Diagramas de flujo de datos",
@@ -1341,47 +1341,47 @@
    "explanation": "Los diagramas de flujo de datos de la arquitectura empresarial muestran cómo se mueve la información, por lo que los controles pueden ser colocados en los puntos correctos. Los otros no muestran movimiento de datos."
   },
   "CISM-T2-060": {
-   "stem": "Un propietario de riesgos se niega a financiar un control necesario. ¿Qué debe hacer el gerente de seguridad?",
+   "stem": "Un propietario de riesgo se niega a financiar un control necesario. ¿Qué debe hacer el responsable de seguridad?",
    "options": [
-    "Cumplimiento del presupuesto de seguridad",
-    "Ignorar el riesgo a partir de ahora",
-    "Documentarla y escalar según lo acordado",
-    "Informe al propietario a los auditores externos"
+    "Implantarlo con el presupuesto de seguridad",
+    "Ignorar el riesgo desde ese momento",
+    "Documentarlo y escalarlo según lo acordado",
+    "Denunciar al propietario ante los auditores externos"
    ],
-   "explanation": "El propietario puede aceptar el riesgo dentro de la autoridad delegada. Si está fuera de esa autoridad o apetito, el gerente documenta la decisión y escala a través del proceso acordado."
+   "explanation": "El propietario puede aceptar el riesgo dentro de la autoridad delegada. Si supera esa autoridad o el apetito de riesgo, el responsable documenta la decisión y escala mediante el proceso acordado."
   },
   "CISM-T2-061": {
    "stem": "Una métrica muestra el 100% de cumplimiento cada mes durante dos años. ¿Qué debe preguntar el gerente?",
    "options": [
-    "Ya sea publicarlo diariamente",
-    "Ya sea para añadir color",
-    "Ya sea para contratar más personal",
+    "Si debe publicarla diariamente",
+    "Si debe añadir colores",
+    "Si debe contratar más personal",
     "Si mide algo útil"
    ],
-   "explanation": "Una métrica que nunca se mueve puede ser demasiado fácil, mal definida o midiendo la cosa equivocada. Debe ser revisado para valor."
+   "explanation": "Una métrica que nunca varía puede ser demasiado fácil de cumplir, estar mal definida o medir lo incorrecto. Debe revisarse su utilidad."
   },
   "CISM-T2-062": {
-   "stem": "¿Qué característica mejor ayuda a una política sobrevivir cambios tecnológicos?",
+   "stem": "¿Qué característica ayuda mejor a que una política siga siendo válida tras cambios tecnológicos?",
    "options": [
-    "Wording-neutral Technology",
-    "Versiones de productos nombradas",
-    "Pantallas detalladas de cada configuración",
+    "Redacción independiente de la tecnología",
+    "Versiones de productos específicas",
+    "Capturas detalladas de cada configuración",
     "Números de contratos"
    ],
-   "explanation": "Políticas que el propósito estatal en lugar de los productos siguen siendo válidos como cambio de herramientas."
+   "explanation": "Las políticas que declaran una intención en lugar de productos siguen vigentes cuando cambian las herramientas. Los detalles de productos corresponden a estándares y procedimientos."
   },
   "CISM-T2-063": {
-   "stem": "El examen muestra que un trabajo de respaldo ha fallado en silencio durante meses. ¿Cuál es la preocupación del director de seguridad?",
+   "stem": "Las pruebas muestran que un trabajo de copia de seguridad ha fallado sin dar aviso durante meses. ¿Cuál es la primera preocupación del responsable de seguridad?",
    "options": [
-    "Exposición creada por la brecha",
-    "Costo de nuevo software de copia de seguridad",
-    "¿Quién configura el trabajo?",
-    "Palabras de la política"
+    "Exposición creada por la deficiencia",
+    "Costo de software nuevo de copia de seguridad",
+    "Quién configuró el trabajo",
+    "Redacción de la política"
    ],
    "explanation": "La primera preocupación es el riesgo: datos que no pueden ser restaurados. La causa raíz y la culpa siguen una vez que se entiende y aborda la exposición."
   },
   "CISM-T2-064": {
-   "stem": "¿Qué MEJOR métrico muestra que la preparación del incidente está mejorando?",
+   "stem": "¿Qué métrica muestra mejor que mejora la preparación ante incidentes?",
    "options": [
     "Más páginas en el plan de respuesta",
     "Equipo de respuesta a incidentes más amplio",
@@ -1398,7 +1398,7 @@
     "Primer analista del caso",
     "Cualquier usuario afectado"
    ],
-   "explanation": "El cierre es una decisión en el marco del plan: el gestor de incidentes confirma la contención, recuperación y entrega de acciones de seguimiento. El cierre temprano por quien está en el caso corre riesgos de cabos sueltos."
+   "explanation": "El cierre se decide según el plan: el responsable de incidentes confirma la contención, la recuperación y el traspaso de acciones de seguimiento. Cerrar prematuramente por decisión de quien está a cargo en ese instante implica riesgo de dejar asuntos pendientes."
   },
   "CISM-T2-066": {
    "stem": "¿Cómo debe el gerente de seguridad manejar una unidad de negocio que ignora los resultados repetidos?",

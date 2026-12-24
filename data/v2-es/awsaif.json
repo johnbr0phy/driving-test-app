@@ -769,61 +769,61 @@
    ]
   },
   "AWSAIF-T2-012": {
-   "stem": "Un robot de almacén mejora su ruta ganando puntos para entregas rápidas y puntos de pérdida para colisiones. ¿Qué clase de aprendizaje es este?",
-   "explanation": "El aprendizaje de la fuerza capacita a un agente a través de recompensas y sanciones desde su entorno. No hay ejemplos etiquetados de la ruta correcta, sólo retroalimentación sobre los resultados.",
+   "stem": "Un robot de almacén mejora su ruta al ganar puntos por entregas rápidas y perderlos por colisiones. ¿Qué tipo de aprendizaje es?",
+   "explanation": "El aprendizaje por refuerzo entrena a un agente mediante recompensas y penalizaciones de su entorno. No hay ejemplos etiquetados de la ruta correcta, solo retroalimentación sobre los resultados.",
    "options": [
-    "Reforzamiento del aprendizaje",
-    "Enseñanza supervisada",
+    "Aprendizaje por refuerzo",
+    "Aprendizaje supervisado",
     "Aprendizaje semisupervisado",
     "Aprendizaje no supervisado"
    ]
   },
   "AWSAIF-T2-013": {
    "stem": "¿Qué mecanismo permite que los modelos transformadores sopesen cómo las palabras en una secuencia se relacionan entre sí?",
-   "explanation": "La autoatención marca cuánto cada token debe asistir a cada otra token, que captura el contexto a través de texto largo. Es el núcleo de LLMs transformadores.",
+   "explanation": "La autoatención puntúa cuánto debe atender cada token a cada uno de los demás, lo que capta el contexto a lo largo de textos extensos. Es el núcleo de los LLM Transformer.",
    "options": [
-    "Recortado de grado",
+    "Recorte de gradiente",
     "Autoatención",
-    "Max grupo",
-    "Abandonación"
+    "Agrupamiento máximo (max pooling)",
+    "Dropout"
    ]
   },
   "AWSAIF-T2-014": {
-   "stem": "¿Qué característica de SageMaker AI ofrece un centro de modelos de fundación pre-entrenados que pueden ser ajustados y desplegados a sus propios puntos finales?",
-   "explanation": "JumpStart proporciona modelos de base y pre-entrenamiento con un solo clic de implementación y ajuste de la infraestructura de SageMaker AI que controlas.",
+   "stem": "¿Qué función de SageMaker AI ofrece un catálogo de modelos fundacionales preentrenados que se pueden ajustar y desplegar en endpoints propios?",
+   "explanation": "JumpStart proporciona modelos fundacionales y preentrenados con despliegue y ajuste fino con un clic en infraestructura de SageMaker AI que controlas.",
    "options": [
     "SageMaker JumpStart",
     "SageMaker Model Monitor",
-    "Tienda de imágenes SageMaker",
+    "SageMaker Feature Store",
     "SageMaker Ground Truth"
    ]
   },
   "AWSAIF-T2-015": {
-   "stem": "Un modelo formado en imágenes generales se adapta a defectos de mancha con un pequeño conjunto etiquetado. ¿Qué idea es esta?",
+   "stem": "Un modelo entrenado con imágenes generales se adapta para detectar defectos con un conjunto pequeño de datos etiquetados. ¿Qué idea es esta?",
    "explanation": "El aprendizaje de transferencia reutiliza lo que un modelo aprendió en una tarea como punto de partida para otra, por lo que se necesitan menos datos y capacitación.",
    "options": [
-    "Aprendizaje de transferencia",
-    "Inferencia de lotes",
-    "Reforzamiento del aprendizaje",
-    "Intoxicación de datos"
+    "Aprendizaje por transferencia",
+    "Inferencia por lotes",
+    "Aprendizaje por refuerzo",
+    "Envenenamiento de datos"
    ]
   },
   "AWSAIF-T2-016": {
    "stem": "Una aplicación envía las mismas instrucciones y documentos largos con cada solicitud. ¿Qué característica puede reducir el costo y la latencia?",
-   "explanation": "El caché de prompta almacena un prefijo repetido de inmediato así que las llamadas posteriores no lo reprocesan, lo que reduce el costo de entrada y acelera las respuestas sobre modelos compatibles.",
+   "explanation": "La caché de instrucciones almacena un prefijo repetido para que las llamadas posteriores no lo reprocesen, lo que reduce el costo de entrada y acelera las respuestas en modelos compatibles.",
    "options": [
-    "Caché de punta",
-    "Temperatura superior",
-    "Inferencia de lotes",
-    "Limitación de salida más grande"
+    "Caché de instrucciones",
+    "Temperatura más alta",
+    "Inferencia por lotes",
+    "Un límite de salida mayor"
    ]
   },
   "AWSAIF-T2-017": {
    "stem": "Un chatbot de RAG a veces añade hechos que no están en los documentos recuperados. ¿Qué política de Guardrails puede marcar esto?",
-   "explanation": "Las respuestas de la bandera de la base contextual que no están basadas en la fuente o son irrelevantes para la consulta.",
+   "explanation": "Las comprobaciones de fundamentación contextual señalan las respuestas que no se basan en la fuente o son irrelevantes para la consulta.",
    "options": [
-    "Filtro de ataque de pronticio",
-    "Verificación de tierra contextual",
+    "Filtro de ataques a las instrucciones",
+    "Comprobación de fundamentación contextual",
     "Filtro de información sensible",
     "Temas denegados"
    ]
@@ -839,38 +839,38 @@
    ]
   },
   "AWSAIF-T2-019": {
-   "stem": "¿Qué equilibrios métricos precisión y recuerda en un número?",
-   "explanation": "La puntuación F1 es la forma armónica de precisión y memoria, útil cuando las clases están desbalanzadas. Significa un error absoluto es una métrica de regresión.",
+   "stem": "¿Qué métrica equilibra precisión y exhaustividad en un único número?",
+   "explanation": "La puntuación F1 es la media armónica de precisión y exhaustividad, útil cuando las clases están desequilibradas. El error absoluto medio es una métrica de regresión.",
    "options": [
-    "Área bajo la curva de costes",
+    "Área bajo la curva de costo",
     "Exactitud",
-    "F1 puntuación",
-    "Un error absoluto"
+    "Puntuación F1",
+    "Error absoluto medio"
    ]
   },
   "AWSAIF-T2-020": {
    "stem": "Una clínica quiere predecir si cada cita será un no-show, sí o no. ¿Qué técnica ML encaja?",
    "explanation": "La salida es una de dos categorías, por lo que es la clasificación binaria. La regresión predice un número, como minutos tarde.",
    "options": [
-    "Previsión de la serie de tiempo",
-    "Regreso lineal",
+    "Pronóstico de series temporales",
+    "Regresión lineal",
     "Clasificación binaria",
-    "K-medios agrupación"
+    "Agrupamiento K-means"
    ]
   },
   "AWSAIF-T2-021": {
-   "stem": "Un modelo acepta una foto y una pregunta sobre ella y respuestas en texto. ¿Qué tipo de modelo es este?",
+   "stem": "Un modelo acepta una foto y una pregunta sobre ella, y responde en texto. ¿Qué clase de modelo es?",
    "explanation": "Un modelo multimodal funciona con más de un tipo de entrada o salida, como imágenes y texto juntos.",
    "options": [
-    "Modelo de lenguaje sólo de texto",
-    "Modelo de reconocimiento de voz",
-    "Multimodal model",
-    "Modelo de desfusión solo"
+    "Modelo de lenguaje exclusivamente de texto",
+    "Modelo de reconocimiento del habla",
+    "Modelo multimodal",
+    "Modelo exclusivamente de difusión"
    ]
   },
   "AWSAIF-T2-022": {
    "stem": "¿Cuándo elegiría un equipo SageMaker AI sobre Amazon Bedrock para un modelo generativo?",
-   "explanation": "SageMaker AI da control sobre entrenamiento, casos y despliegue. Bedrock es la forma gestionada e inservible de llamar modelos de fundación.",
+   "explanation": "SageMaker AI ofrece control sobre el entrenamiento, instancias y despliegue. Bedrock es la forma administrada y sin servidores de llamar a modelos fundacionales.",
    "options": [
     "No hay infraestructura que gestionar en absoluto",
     "Facturación a pedido basada en token",
@@ -880,17 +880,17 @@
   },
   "AWSAIF-T2-023": {
    "stem": "¿Qué paso viene primero cuando se preparan datos para ajustar un FM?",
-   "explanation": "La curación de datos elimina errores, duplicados y contenido dañino antes de la formación. Marcado, cheques de gobernanza y dividir en conjuntos de capacitación y validación siguen.",
+   "explanation": "La selección de datos elimina errores, duplicados y contenido perjudicial antes del entrenamiento. Después vienen el etiquetado, las comprobaciones de gobernanza y la separación en conjuntos de entrenamiento y validación.",
    "options": [
-    "Ejemplos de curación y limpieza",
-    "Aumento de la tasa de aprendizaje",
-    "Implementación del modelo afinado a la producción",
-    "Ajuste de la temperatura"
+    "Seleccionar y limpiar ejemplos",
+    "Aumentar la tasa de aprendizaje",
+    "Desplegar el modelo ajustado en producción",
+    "Configurar la temperatura"
    ]
   },
   "AWSAIF-T2-024": {
    "stem": "¿Qué servicio AWS soporta la búsqueda de vectores y es una tienda de vectores común para Bases de Conocimiento Bedrock?",
-   "explanation": "OpenSearch Serverless ofrece un motor vectorial y es una tienda común para Bases de Conocimiento. Aurora PostgreSQL y Neptune Analytics son otras opciones.",
+   "explanation": "OpenSearch Serverless ofrece un motor vectorial y es un almacén habitual para Knowledge Bases. Aurora PostgreSQL y Neptune Analytics son otras opciones.",
    "options": [
     "Amazon Redshift Spectrum",
     "Amazon OpenSearch Serverless",
@@ -900,27 +900,27 @@
   },
   "AWSAIF-T2-025": {
    "stem": "Un modelo marca el 99% en datos de entrenamiento y el 70% en datos nuevos. ¿Qué está pasando?",
-   "explanation": "Una gran brecha entre los resultados de la capacitación y la prueba significa que los datos de entrenamiento memorizados modelo. Más datos, regularización o una ayuda modelo más simple.",
+   "explanation": "Una gran diferencia entre resultados de entrenamiento y prueba significa que el modelo memorizó los datos de entrenamiento. Más datos, regularización o un modelo más simple ayudan.",
    "options": [
-    "Superficie de la diferencia alta",
-    "Recaídas de los elevados prejuicios",
-    "Perfect generalization",
-    "Desequilibración de clase en el conjunto de pruebas"
+    "Sobreajuste por varianza alta",
+    "Subajuste por sesgo alto",
+    "Generalización perfecta",
+    "Desequilibrio de clases en el conjunto de prueba"
    ]
   },
   "AWSAIF-T2-026": {
-   "stem": "¿Qué es una técnica de mejora de la privacidad para la formación de datos?",
-   "explanation": "El enmascaramiento, la tokenización y el anonimato reducen la exposición de datos personales, manteniendo útil para el entrenamiento.",
+   "stem": "¿Qué técnica mejora la privacidad de los datos de entrenamiento?",
+   "explanation": "El enmascaramiento, la tokenización y la anonimización reducen la exposición de datos personales y mantienen su utilidad para el entrenamiento.",
    "options": [
-    "Eliminación de todos los controles de acceso",
-    "Duplicar cada disco",
-    "Publicación de la configuración de datos crudos",
-    "Masking campos personales"
+    "Eliminar todos los controles de acceso",
+    "Duplicar cada registro",
+    "Publicar el conjunto de datos bruto",
+    "Enmascarar campos personales"
    ]
   },
   "AWSAIF-T2-027": {
    "stem": "¿Qué es la inferencia en el aprendizaje automático?",
-   "explanation": "La formación construye el modelo de datos. La inferencia es el paso posterior donde el modelo entrenado recibe nuevos insumos y devuelve una predicción o salida generada.",
+   "explanation": "El entrenamiento crea el modelo a partir de datos. La inferencia es la etapa posterior en la que el modelo entrenado recibe nuevas entradas y devuelve una predicción o un resultado generado.",
    "options": [
     "Predecir con un modelo entrenado",
     "Elegir qué algoritmo para entrenar",
@@ -930,7 +930,7 @@
   },
   "AWSAIF-T2-028": {
    "stem": "¿Cómo encuentra una búsqueda vectorial contenido que coincida con una pregunta?",
-   "explanation": "La pregunta está incrustada en un vector, y la tienda devuelve vectores almacenados más cercanos a él por una medida de similitud como la similitud cosina.",
+   "explanation": "La pregunta se representa como un vector y el almacén devuelve los vectores almacenados más cercanos según una medida de similitud, como la similitud coseno. Los vectores cercanos tienen significados similares.",
    "options": [
     "Encuentra vectores más cercanos a la consulta",
     "Ordenar documentos por fecha de carga",
@@ -940,7 +940,7 @@
   },
   "AWSAIF-T2-029": {
    "stem": "Un agente necesita llamar a las API y funciones de Lambda existentes de una empresa como herramientas MCP. ¿Qué servicio AgentCore hace esto?",
-   "explanation": "AgentCore Gateway convierte APIs, funciones de Lambda y servicios en herramientas compatibles con MCP que los agentes pueden llamar.",
+   "explanation": "AgentCore Gateway convierte API, funciones Lambda y servicios en herramientas compatibles con MCP a las que pueden llamar los agentes. Memory almacena contexto entre turnos y sesiones.",
    "options": [
     "AgentCore Memory",
     "AgentCore Code Interpreter",
@@ -960,62 +960,62 @@
   },
   "AWSAIF-T2-031": {
    "stem": "Un equipo quiere un modelo más pequeño y más barato que copia las respuestas de un modelo grande en su tarea. ¿Qué enfoque encaja?",
-   "explanation": "La destilación forma un modelo de estudiante más pequeño en las salidas de un modelo de maestro más grande, manteniendo gran parte de su calidad a un costo de inferencia menor.",
+   "explanation": "La destilación entrena un modelo estudiante más pequeño con las respuestas de un modelo maestro más grande, conservando gran parte de su calidad a un costo de inferencia inferior.",
    "options": [
-    "Prompt templating",
-    "Destilación modelo",
+    "Plantillas de instrucciones",
+    "Destilación de modelos",
     "Generación aumentada por recuperación",
-    "Continuación de la formación previa"
+    "Preentrenamiento continuo"
    ]
   },
   "AWSAIF-T2-032": {
-   "stem": "Sólo el 1% de las transacciones son fraudes. Un modelo etiqueta cada transacción como no fraude. ¿Por qué es su 99% de precisión engañosa?",
-   "explanation": "Con clases raras, predecir la clase mayoritaria da alta precisión pero cero exhaustividad en la clase que importa. Precisión, revocación y F1 exponen esto.",
+   "stem": "Solo el 1 % de las transacciones son fraudes. Un modelo etiqueta todas las transacciones como no fraudulentas. ¿Por qué su exactitud del 99 % es engañosa?",
+   "explanation": "Cuando hay clases poco frecuentes, predecir la clase mayoritaria produce exactitud alta pero exhaustividad cero en la clase que importa. La precisión, exhaustividad y F1 revelan este problema.",
    "options": [
     "Su precisión es demasiado alta",
-    "No se ve ningún fraude en absoluto",
-    "La precisión no puede exceder del 95%",
-    "Supera los casos de fraude"
+    "No detecta ningún fraude",
+    "La exactitud no puede superar el 95 %",
+    "Sobreajusta los casos de fraude"
    ]
   },
   "AWSAIF-T2-033": {
    "stem": "Las etiquetas en un conjunto de entrenamiento fueron aplicadas incoherentemente por diferentes anotadores. ¿Qué práctica ayuda a atrapar esto?",
-   "explanation": "Revisar la calidad de la etiqueta, por ejemplo acuerdo entre anotadores, encuentra etiquetas erróneas o inconsistentes que enseñarían el sesgo modelo.",
+   "explanation": "Revisar la calidad de las etiquetas, por ejemplo, el acuerdo entre anotadores, revela etiquetas incorrectas o inconsistentes que introducirían sesgo en el modelo.",
    "options": [
-    "Calidad de la etiqueta analizadora",
-    "Temperatura creciente",
-    "Acortar el sistema de instrucción",
-    "Añadiendo más Regiones"
+    "Analizar la calidad de las etiquetas",
+    "Aumentar la temperatura",
+    "Acortar la instrucción de sistema",
+    "Añadir más regiones"
    ]
   },
   "AWSAIF-T2-034": {
-   "stem": "¿Qué técnica justifica las respuestas modelo para que puedan ser verificadas contra hechos?",
-   "explanation": "La puesta en tierra de RAG da los pasajes de confianza modelo y los cita, por lo que las respuestas pueden ser verificadas.",
+   "stem": "¿Qué técnica fundamenta las respuestas de un modelo para poder verificarlas frente a los hechos?",
+   "explanation": "La fundamentación mediante RAG da al modelo fragmentos fiables y los cita para poder verificar las respuestas. Las puntuaciones de confianza y la validación de salidas aportan comprobaciones adicionales.",
    "options": [
-    "RAG con pasajes citados fuente",
-    "muestreo de temperatura superior",
-    "Remoción del sistema de instrucción por completo",
+    "RAG con fragmentos de fuentes citados",
+    "Muestreo con temperatura más alta",
+    "Eliminar por completo la instrucción de sistema",
     "Límites de salida más largos"
    ]
   },
   "AWSAIF-T2-035": {
-   "stem": "Un instrucción muestra tres ejemplos etiquetados de tickets de soporte antes de un nuevo ticket para etiquetar. ¿Qué técnica es esta?",
-   "explanation": "Pocos instrucciones de disparos dan varios ejemplos en el instrucción para mostrar el patrón. Nada sobre los cambios de pesos del modelo.",
+   "stem": "Una instrucción muestra tres ejemplos etiquetados de solicitudes de soporte antes de una nueva solicitud que hay que etiquetar. ¿Qué técnica es?",
+   "explanation": "Las instrucciones few-shot incluyen varios ejemplos para mostrar el patrón. Los pesos del modelo no cambian.",
    "options": [
-    "Pocos disparos",
-    "La cadena de pensamiento que se inicia",
+    "Instrucciones con pocos ejemplos (few-shot)",
+    "Instrucciones de cadena de pensamiento",
     "Instrucciones sin ejemplos (zero-shot)",
     "Ajuste fino"
    ]
   },
   "AWSAIF-T2-036": {
    "stem": "Una aplicación envía grandes archivos de vídeo para análisis que pueden tardar hasta 30 minutos cada uno, y los usuarios se vuelven a revisar más tarde. ¿Qué opción de inferencia SageMaker AI encaja?",
-   "explanation": "SageMaker AI asincrónica inference queue solicitudes y maneja grandes cargas de pago (hasta 1 GB) y procesamiento largo (hasta una hora). Los puntos finales en tiempo real y sin servidor son para respuestas rápidas.",
+   "explanation": "La inferencia asíncrona de SageMaker AI pone solicitudes en cola y admite grandes cargas útiles (hasta 1 GB) y procesamiento prolongado (hasta una hora). Los endpoints en tiempo real y sin servidores están pensados para respuestas rápidas.",
    "options": [
-    "Inferencia sin servidor",
+    "Inferencia sin servidores",
     "Inferencia en tiempo real",
-    "Transformación de lotes para cada subida",
-    "Inferencia asincrona"
+    "Transformación por lotes para cada carga",
+    "Inferencia asíncrona"
    ]
   },
   "AWSAIF-T2-037": {
@@ -1029,28 +1029,28 @@
    ]
   },
   "AWSAIF-T2-038": {
-   "stem": "Un equipo fino-tuned un modelo en Amazon Bedrock y espera luz, tráfico desigual. ¿Cómo puede pagar sólo por las solicitudes que envía?",
-   "explanation": "Bedrock puede servir un modelo personalizado a través de un modelo personalizado de implementación para inferencia a pedido, facturado por lo que se utiliza. Aprovisionado de entrada compra capacidad dedicada, facturado hora, que se adapta a tráfico pesado constante.",
+   "stem": "Un equipo realizó un ajuste fino de un modelo en Amazon Bedrock y espera tráfico ligero e irregular. ¿Cómo puede pagar solo por las solicitudes enviadas?",
+   "explanation": "Bedrock puede servir un modelo personalizado mediante un despliegue de modelo personalizado para inferencia bajo demanda, facturada por uso. Provisioned Throughput compra capacidad dedicada facturada por hora, adecuada para tráfico intenso y constante.",
    "options": [
     "Comprar AWS Business Support",
-    "Compra de material de seis meses",
-    "Ejecutarlo en una instalación reservada EC2",
-    "Deplorarlo para inferencia a pedido"
+    "Comprar Provisioned Throughput de seis meses",
+    "Ejecutarlo en una instancia reservada de EC2",
+    "Desplegarlo para inferencia bajo demanda"
    ]
   },
   "AWSAIF-T2-039": {
    "stem": "¿Por qué utilizar BERTScore en lugar de solapa de palabras para comparar una respuesta con una referencia?",
-   "explanation": "BERTScore compara las incrustaciones contextuales, por lo que las parafrases marcan bien. Recompensa ROUGE y BLEU palabras coincidentes.",
+   "explanation": "BERTScore compara embeddings contextuales para que las paráfrasis obtengan buena puntuación. ROUGE y BLEU premian las coincidencias de palabras.",
    "options": [
-    "Créditos significado parafraseado",
+    "Reconoce el significado de las paráfrasis",
     "Mide la velocidad de respuesta",
     "No necesita texto de referencia",
-    "Cuenta la palabra exacta sólo coincide"
+    "Solo cuenta coincidencias exactas de palabras"
    ]
   },
   "AWSAIF-T2-040": {
    "stem": "¿Qué hace que un modelo sea transparente?",
-   "explanation": "Se pueden inspeccionar y explicar la lógica, los datos y los límites de un modelo transparente. Los pesos, datos y licencias de código abierto apoyan la transparencia.",
+   "explanation": "La lógica, datos y límites de un modelo transparente pueden inspeccionarse y explicarse. Los pesos y datos de código abierto y las licencias claras favorecen la transparencia.",
    "options": [
     "Funciona en servidores públicos, compartidos",
     "Tiene los parámetros más",

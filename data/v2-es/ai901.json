@@ -1291,204 +1291,204 @@
    "explanation": "La vinculación de entidades desambigua una entidad localizada en el texto y la vincula a una referencia conocida, que en Azure Language es una página de Wikipedia."
   },
   "AI901-D-021": {
-   "stem": "¿Por qué un instrucción podría pedir al modelo que cite qué pasaje fuente soporta cada declaración?",
+   "stem": "¿Por qué una instrucción podría pedir al modelo que cite qué fragmento de la fuente respalda cada afirmación?",
    "options": [
-    "Citaciones permiten que el modelo use fuentes fuera del instrucción",
-    "Citaciones hacen más probables las declaraciones fundamentadas y los errores más fáciles de detectar",
-    "Citaciones detienen el modelo de cometer errores",
-    "Las citas reducen el número de tokens en la respuesta"
+    "Las citas permiten al modelo usar fuentes externas a la instrucción",
+    "Las citas aumentan la probabilidad de afirmaciones fundamentadas y facilitan detectar errores",
+    "Las citas impiden que el modelo cometa errores",
+    "Las citas reducen la cantidad de tokens de la respuesta"
    ],
-   "explanation": "Pedir citas cercanas a cada declaración hace que el contenido inventado sea menos probable y permite que la gente revise las reclamaciones contra las fuentes."
+   "explanation": "Pedir citas cerca de cada afirmación reduce la probabilidad de contenido inventado y permite comprobar las afirmaciones con las fuentes."
   },
   "AI901-D-022": {
-   "stem": "Varios agentes en un proyecto necesitan el mismo conjunto de herramientas con un solo lugar para gestionar el acceso y las versiones. ¿Qué ofrece Foundry para esto?",
+   "stem": "Varios agentes de un proyecto necesitan el mismo conjunto de herramientas y un único lugar para administrar acceso y versiones. ¿Qué ofrece Foundry para ello?",
    "options": [
-    "Despliegue global de lotes",
+    "Implementación Global Batch",
     "Una voz personalizada",
-    "Una caja de herramientas",
-    "Un esquema analizador"
+    "Un conjunto de herramientas (toolbox)",
+    "Un esquema de analizador"
    ],
-   "explanation": "Una caja de herramientas agrupa herramientas en una unidad reutilizable detrás de un punto final compatible con MCP gestionado, con autenticación centralizada, gobernanza y versión."
+   "explanation": "Un toolbox agrupa herramientas en una unidad reutilizable detrás de un punto de conexión administrado compatible con MCP, con autenticación, gobernanza y control de versiones centralizados."
   },
   "AI901-D-023": {
-   "stem": "Una aplicación tiene una imagen guardada en el disco local, no en la web. ¿Cómo puede enviar esa imagen a un modelo habilitado para la visión?",
+   "stem": "Una aplicación tiene una imagen guardada en el disco local, no en la web. ¿Cómo puede enviarla a un modelo con capacidades de visión?",
    "options": [
-    "Pase la ruta del archivo local como URL de la imagen",
-    "Subirlo al trabajo de ajuste fino del modelo",
-    "Códula como base64 en una URL de datos",
-    "Envíelo como texto del mensaje del sistema"
+    "Pasar la ruta del archivo local como URL de imagen",
+    "Cargarla al trabajo de ajuste fino del modelo",
+    "Codificarla en base64 en una URL de datos",
+    "Enviarla como texto del mensaje del sistema"
    ],
-   "explanation": "Las imágenes locales se pueden convertir en base64 y pasar como una URL de datos como data:image/jpeg;base64,... en la parte de la imagen."
+   "explanation": "Las imágenes locales pueden convertirse a base64 y pasarse como una URL de datos, por ejemplo data:image/jpeg;base64,... en la parte de imagen."
   },
   "AI901-D-024": {
-   "stem": "Un equipo de campo fotografías equipo nombreplacas y necesita el número de modelo y número de serie como datos. ¿Qué herramienta de Foundry encaja?",
+   "stem": "Un equipo de campo fotografía placas de identificación de equipos y necesita el número de modelo y el número de serie como datos. ¿Qué herramienta de Foundry encaja?",
    "options": [
-    "Un modelo de embedding que indexa las fotos",
-    "Una petición de edición de gpt-image con una máscara sobre el placa de nombre",
-    "Contenido Entender analizar las imágenes",
-    "Azure Language nombra reconocimiento de entidad en las fotos"
+    "Un modelo de representación vectorial que indexa las fotografías",
+    "Una solicitud de edición de gpt-image con una máscara sobre la placa de identificación",
+    "Content Understanding que analiza las imágenes",
+    "Reconocimiento de entidades con nombre de Azure Language en las fotografías"
    ],
-   "explanation": "Contenido Entendimiento extrae información de imágenes, así como documentos, audio y vídeo, campos de retorno como modelos y números de serie."
+   "explanation": "Content Understanding extrae información de imágenes además de documentos, audio y video, devolviendo campos como números de modelo y de serie."
   },
   "AI901-D-025": {
-   "stem": "Un equipo ha perfeccionado un modelo y sólo quiere evaluarlo barato durante un día. ¿Qué tipo de implementación está diseñado para esto?",
+   "stem": "Un equipo ha ajustado un modelo y solo quiere evaluarlo con bajo costo durante un día. ¿Qué tipo de implementación está diseñado para ello?",
    "options": [
     "Data Zone Standard",
     "Developer",
     "Regional Provisioned",
     "Global Provisioned"
    ],
-   "explanation": "El tipo de desarrollador es para evaluar modelos de ajuste fino solamente. Es bajo costo, no tiene SLA ni garantía de residencia de datos y se elimina automáticamente después de 24 horas."
+   "explanation": "El tipo Developer solo se utiliza para evaluar modelos ajustados. Tiene bajo costo, no ofrece SLA ni garantía de residencia de datos y se elimina automáticamente después de 24 horas."
   },
   "AI901-D-026": {
-   "stem": "¿Qué voces Azure Speech están construidas con aprendizaje profundo para que sonen humanos?",
+   "stem": "¿Qué voces de Azure Speech se crean mediante aprendizaje profundo para que suenen humanas?",
    "options": [
     "Voces neuronales",
-    "Analizadores preconstruidos",
-    "Voces de teléfono",
-    "Voces de lote"
+    "Analizadores preconfigurados",
+    "Voces de fonemas",
+    "Voces por lotes"
    ],
-   "explanation": "Texto al discurso utiliza voces neuronales, voces humanas potenciadas por redes neuronales profundas, desde voces estándar a voces personalizadas."
+   "explanation": "Texto a voz utiliza voces neuronales, voces naturales impulsadas por redes neuronales profundas, desde voces estándar hasta personalizadas."
   },
   "AI901-D-027": {
-   "stem": "¿Quién es responsable de cómo se comporta un sistema de inteligencia artificial después de que se despliegue?",
+   "stem": "¿Quién responde por el comportamiento de un sistema de IA después de implementarlo?",
    "options": [
-    "Los usuarios que escriben las indicaciones cada día",
-    "El modelo AI en sí",
-    "Las personas que lo diseñan y lo despliegan",
-    "El proveedor de las fichas de la computadora"
+    "Los usuarios que escriben instrucciones cada día",
+    "El propio modelo de IA",
+    "Las personas que lo diseñan e implementan",
+    "El proveedor de chips informáticos"
    ],
-   "explanation": "Bajo el principio de rendición de cuentas, las personas y organizaciones que diseñan y implementan sistemas de IA responden a cómo funcionan esos sistemas."
+   "explanation": "Según el principio de responsabilidad, las personas y organizaciones que diseñan e implementan sistemas de IA responden por su funcionamiento. Un modelo no puede asumir responsabilidad."
   },
   "AI901-D-028": {
-   "stem": "¿Qué capacidad convierte las palabras habladas en texto?",
+   "stem": "¿Qué capacidad convierte palabras habladas en texto?",
    "options": [
-    "Voz neural",
-    "SUMEN DE SUMEN DE SUS",
-    "Texto para el discurso avatar",
-    "Reconocimiento de discursos"
+    "Voz neuronal",
+    "Síntesis de voz",
+    "Avatar de texto a voz",
+    "Reconocimiento de voz"
    ],
-   "explanation": "El reconocimiento de voz, también llamado discurso al texto, convierte el audio en texto. Sintesis, avatares y voces neuronales todos producen discurso del texto."
+   "explanation": "El reconocimiento de voz, también llamado voz a texto, convierte audio en texto. La síntesis, los avatares y las voces neuronales producen voz a partir de texto."
   },
   "AI901-D-029": {
-   "stem": "Un desarrollador ejecuta la muestra de Python y obtiene un error de autenticación. ¿Qué paso probablemente saltaron?",
+   "stem": "Un desarrollador ejecuta el ejemplo de Python y recibe un error de autenticación. ¿Qué paso probablemente omitió?",
    "options": [
     "Aumentar la temperatura",
-    "Creación de un segundo proyecto",
+    "Crear un segundo proyecto",
     "Iniciar sesión con az login",
-    "Añadiendo ejemplos de poca monta"
+    "Agregar unos pocos ejemplos"
    ],
-   "explanation": "Las muestras utilizan DefaultAzureCredential, que recoge la identidad de Azure CLI. Iniciar sesión con az inicio de sesión antes de ejecutar el script es un paso listado."
+   "explanation": "Los ejemplos usan DefaultAzureCredential, que obtiene la identidad de la CLI de Azure. Iniciar sesión con az login antes de ejecutar el script es uno de los pasos indicados."
   },
   "AI901-D-030": {
-   "stem": "¿Qué instrucción es más útil para un agente de ayuda de TI de un solo propósito?",
+   "stem": "¿Qué instrucción es más útil para un agente de soporte informático con una función específica?",
    "options": [
-    "Eres un asistente de ayuda",
-    "Responde cada pregunta que cualquier miembro del personal hace lo más completo y útil que pueda",
-    "Ser creativo y sorprendente",
-    "Ayuda al personal con contraseñas e impresoras; envía cualquier otra cosa al escritorio de servicio"
+    "Eres un asistente útil",
+    "Responde todas las preguntas de cualquier empleado con la mayor exhaustividad y utilidad posibles",
+    "Sé creativo y sorprendente",
+    "Ayuda al personal con contraseñas e impresoras; dirige cualquier otro asunto a la mesa de ayuda"
    ],
-   "explanation": "Buenas instrucciones nombre el papel del agente, lo que maneja y lo que debe hacer con las solicitudes fuera de ese ámbito. Las instrucciones de vague dejan al agente para adivinar."
+   "explanation": "Unas buenas instrucciones especifican el rol del agente, los asuntos que maneja y cómo debe actuar con solicitudes fuera de ese ámbito. Las instrucciones vagas obligan al agente a adivinar."
   },
   "AI901-D-031": {
-   "stem": "¿Dónde en el portal Foundry puedes probar los instrucciones de generación de imágenes sin código de escritura?",
+   "stem": "¿En qué lugar del portal Foundry puedes probar instrucciones de generación de imágenes sin escribir código?",
    "options": [
     "La página de cuotas",
     "Speech Studio",
-    "El patio de Imágenes",
-    "Los agentes rastrean la vista"
+    "El entorno de pruebas de imágenes",
+    "La vista de seguimiento de agentes"
    ],
-   "explanation": "Las imágenes pueden generarse a través de la API de generación de imágenes, la API de respuestas o el patio de juegos de imágenes en el portal de Foundry."
+   "explanation": "Las imágenes pueden generarse mediante la API de generación de imágenes, la API Responses o el entorno de pruebas de imágenes (Images playground) del portal Foundry."
   },
   "AI901-D-032": {
    "stem": "¿Qué formatos de salida ofrece Content Understanding para sus resultados?",
    "options": [
-    "HTML para búsqueda y XML que coincida con su esquema",
-    "Páginas HTML para búsqueda y documentos XML que coincidan con su esquema",
-    "Texto de la línea solamente, sin valores de campo",
-    "Marcar hacia abajo para buscar y JSON coincide con su esquema"
+    "HTML para búsqueda y XML que coincide con tu esquema",
+    "Páginas HTML para búsqueda y documentos XML que coinciden con tu esquema",
+    "Solo texto sin formato, sin valores de campos",
+    "Markdown para búsqueda y JSON que coincide con tu esquema"
    ],
-   "explanation": "El contenido puede ser la salida como Marcadown para la búsqueda y recuperación o como JSON estructurado que coincide con su esquema definido para la automatización y analítica."
+   "explanation": "El contenido puede generarse como Markdown para búsqueda y recuperación, o JSON estructurado que coincide con tu esquema para automatización y análisis."
   },
   "AI901-D-033": {
-   "stem": "Un escritor quiere ideas más variadas e imaginativas de un modelo. ¿Qué cambio ayuda más?",
+   "stem": "Un escritor quiere ideas de historias más variadas e imaginativas de un modelo. ¿Qué cambio ayuda más?",
    "options": [
-    "Acortar las tokens de salida máximas",
-    "Retire el instrucción del usuario",
-    "Aumente la temperatura",
-    "Bajar la temperatura a 0"
+    "Reducir el máximo de tokens de salida",
+    "Eliminar la instrucción del usuario",
+    "Aumentar la temperatura",
+    "Reducir la temperatura a 0"
    ],
-   "explanation": "Una temperatura más alta hace que la salida sea más aleatoria y divergente, que se adapta al trabajo creativo como ficción. La temperatura se puede configurar de 0 a 2."
+   "explanation": "Una temperatura más alta hace la salida más aleatoria y divergente, lo que conviene a trabajos creativos como la ficción. La temperatura puede establecerse de 0 a 2."
   },
   "AI901-D-034": {
-   "stem": "¿Qué característica de Azure Speech convierte el texto en un video de una persona fotorrealista hablando?",
+   "stem": "¿Qué función de Azure Speech convierte texto en video de una persona de aspecto fotorrealista hablando?",
    "options": [
-    "Discurso personalizado",
-    "Texto para el discurso avatar",
-    "Identificación de idiomas",
+    "Voz personalizada (Custom speech)",
+    "Avatar de texto a voz",
+    "Identificación de idioma",
     "Traducción de voz"
    ],
-   "explanation": "Texto para el discurso avatar convierte el texto en un vídeo digital de un humano fotorrealista hablando con una voz natural, en tiempo real o como lote."
+   "explanation": "El avatar de texto a voz convierte texto en un video digital de una persona de aspecto fotorrealista que habla con una voz natural, en tiempo real o por lotes."
   },
   "AI901-D-035": {
-   "stem": "Un atacante escribe instrucciones que intentan hacer que un chatbot ignore sus reglas. ¿Prueba que el bot resiste este principio?",
+   "stem": "Un atacante escribe instrucciones que intentan hacer que un chatbot ignore sus reglas. ¿Qué principio respalda probar que el bot resiste esto?",
    "options": [
     "Inclusión",
     "Transparencia",
     "Confiabilidad y seguridad",
     "Equidad"
    ],
-   "explanation": "La fiabilidad y la seguridad incluyen resistir la manipulación dañina y responder con seguridad a la entrada inesperada. Probando contra los intentos de anular las reglas del bot verifica exactamente eso."
+   "explanation": "La confiabilidad y seguridad incluye resistir manipulaciones perjudiciales y responder de forma segura a entradas inesperadas. Realizar pruebas contra intentos de anular las reglas del bot comprueba precisamente esto."
   },
   "AI901-D-036": {
-   "stem": "Un equipo de productos quiere una voz de marca que suena única a su empresa para su asistente de teléfono. ¿Qué opción de texto para el discurso encaja?",
+   "stem": "Un equipo de producto quiere una voz de marca única para el asistente telefónico de su empresa. ¿Qué opción de texto a voz encaja?",
    "options": [
-    "Trascripción de lotes",
+    "Transcripción por lotes",
     "Una voz estándar de la galería",
     "Una voz personalizada",
-    "Identificación de idiomas"
+    "Identificación de idioma"
    ],
-   "explanation": "La voz personalizada permite a una organización crear una voz reconocible y única a su marca. Las voces estándar son hechas y compartidas por todos."
+   "explanation": "Una voz personalizada permite a la organización crear una voz reconocible y única de su marca. Las voces estándar están listas para usar y se comparten entre todos los usuarios."
   },
   "AI901-D-037": {
-   "stem": "¿Qué paquete de pip instala el actual Foundry quickstart para Python?",
+   "stem": "¿Qué paquete pip instala el inicio rápido actual de Foundry para Python?",
    "options": [
     "azure-ai-projects",
-    "azul-almacenamiento-blob",
-    "servicios de conexión-concentramiento-discurso",
-    "azul-ai-generativo"
+    "azure-storage-blob",
+    "azure-cognitiveservices-speech",
+    "azure-ai-generative"
    ],
-   "explanation": "El inicio rápido instala proyectos azure-ai (versión 2.x), que utiliza la API de proyectos de Foundry. azure-ai-generative fue uno de los paquetes más antiguos que el cliente unificado reemplazó."
+   "explanation": "El inicio rápido instala azure-ai-projects (versión 2.x), que utiliza la API de proyectos de Foundry. azure-ai-generative era uno de los paquetes anteriores que sustituyó el cliente unificado."
   },
   "AI901-D-038": {
-   "stem": "¿Qué debe hacer en el patio de recreo antes de publicar un agente que utiliza una herramienta de servidor MCP?",
+   "stem": "¿Qué debes hacer en el entorno de pruebas antes de publicar un agente que utiliza una herramienta de servidor MCP?",
    "options": [
-    "Cambiar el despliegue a Desarrollador",
-    "Prueba que la herramienta conecta y devuelve lo que el agente necesita",
-    "Quitar las instrucciones del agente para que cada llamada de herramienta use menos tokens",
+    "Cambiar la implementación a Developer",
+    "Probar que la herramienta se conecta y devuelve lo que necesita el agente",
+    "Eliminar las instrucciones del agente para que cada llamada a la herramienta utilice menos tokens",
     "Eliminar las versiones anteriores del agente"
    ],
-   "explanation": "Microsoft señala que las integraciones de MCP pueden ser ejercidas directamente en el patio de juegos para comprobar la conectividad, permisos y comportamiento antes de publicar."
+   "explanation": "Microsoft indica que las integraciones MCP pueden probarse directamente en el entorno de pruebas para comprobar conectividad, permisos y comportamiento antes de publicar."
   },
   "AI901-D-039": {
    "stem": "¿Qué parámetro establece cuántas imágenes devuelve una solicitud de generación de imágenes?",
    "options": [
     "output_format",
     "n",
-    "tamaño",
-    "calidad"
+    "size",
+    "quality"
    ],
-   "explanation": "n establece el número de imágenes, de 1 a 10. Tamaños de conjuntos dimensiones, calidad establece bajo, medio o alto, y output_format establece PNG o JPEG."
+   "explanation": "n establece el número de imágenes, de 1 a 10. Size establece las dimensiones, quality establece calidad baja, media o alta, y output_format establece PNG o JPEG."
   },
   "AI901-D-040": {
-   "stem": "¿Qué herramienta complementa el portal de Foundry para mejorar analizadores personalizados con etiquetado de datos, especialmente para equipos que se mueven desde el Document Intelligence?",
+   "stem": "¿Qué herramienta complementa al portal Foundry para mejorar analizadores personalizados con etiquetado de datos, especialmente para equipos que migran desde Document Intelligence?",
    "options": [
-    "Los agentes del parque infantil",
+    "El entorno de pruebas de agentes",
     "Speech Studio",
-    "Diseñador de aprendizaje de máquinas Azure",
+    "Diseñador de Azure Machine Learning",
     "Content Understanding Studio"
    ],
-   "explanation": "Content Understanding Studio ofrece una experiencia optimizada para mejorar los analizadores, incluyendo datos de etiquetado, y facilita el movimiento desde el Document Intelligence."
+   "explanation": "Content Understanding Studio ofrece una experiencia optimizada para mejorar analizadores, incluido el etiquetado de datos, y facilita la migración desde Document Intelligence."
   },
   "AI901-D-041": {
    "stem": "Respuestas de un modelo implementado mantienen la interrupción de la media-sentencia. ¿Qué configuración debe ser verificada primero?",

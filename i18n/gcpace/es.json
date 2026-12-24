@@ -13,15 +13,15 @@
   "optionB": "inv-tracker-42",
   "optionC": "Billing-Prod-01",
   "optionD": "sales-reports-",
-  "explanation": "Un ID de proyecto comienza con una letra de minúscula, contiene sólo letras minúsculas, dígitos e hifén, y no termina con un hifeno. Los otros comienzan con un dígito, terminan con un hifeno o usan capitales."
+  "explanation": "Un ID de proyecto empieza con una letra minúscula, contiene únicamente letras minúsculas, dígitos y guiones, y no termina en guion. Las otras opciones empiezan con un dígito, terminan en guion o usan mayúsculas."
  },
  "GCPACE-SET-003": {
-  "question": "Un equipo intenta crear un proyecto con el ID shop-backend-. ¿Qué regla rompe?",
+  "question": "Un equipo intenta crear un proyecto con el ID shop-backend-. ¿Qué regla incumple?",
   "optionA": "Debe incluir un dígito",
-  "optionB": "Debe comenzar con un dígito",
-  "optionC": "No puede terminar en un hiphen",
-  "optionD": "No puedo soportar dos hipnosis",
-  "explanation": "Un ID de proyecto no puede terminar con un hifeno. Se admiten las hifens dentro del ID, debe comenzar con una letra de la minúscula, y los dígitos son opcionales."
+  "optionB": "Debe empezar con un dígito",
+  "optionC": "No puede terminar en guion",
+  "optionD": "No puede contener dos guiones",
+  "explanation": "Un ID de proyecto no puede terminar en guion. Se permiten guiones dentro del ID, debe comenzar con una letra minúscula y los dígitos son opcionales."
  },
  "GCPACE-SET-004": {
   "question": "Después de que se crea un proyecto, ¿cuál de ellos puede su propietario todavía cambiar?",
@@ -40,44 +40,44 @@
   "explanation": "Un nombre de proyecto no necesita ser único. Es el ID de proyecto que debe ser único y nunca puede cambiar."
  },
  "GCPACE-SET-006": {
-  "question": "Un proyecto borrado tenía el ID acme-data-01. ¿Cuándo puede un nuevo proyecto utilizar ese ID?",
+  "question": "Un proyecto eliminado tenía el ID acme-data-01. ¿Cuándo puede reutilizar ese ID un proyecto nuevo?",
   "optionA": "Después de 30 días",
   "optionB": "Nunca más",
-  "optionC": "Una vez que la eliminación completa",
-  "optionD": "Sólo en la misma organización",
-  "explanation": "Un ID de proyecto nunca puede ser utilizado de nuevo, incluso después del proyecto que lo tenía se elimina."
+  "optionC": "Una vez completada la eliminación",
+  "optionD": "Solo dentro de la misma organización",
+  "explanation": "El ID de un proyecto nunca puede reutilizarse, incluso después de que se elimine el proyecto que lo tenía."
  },
  "GCPACE-SET-007": {
-  "question": "Un proyecto está cerrado hoy. ¿Después de cuántos días se elimina completamente?",
+  "question": "Un proyecto se cierra hoy. ¿Después de cuántos días queda completamente eliminado?",
   "optionA": "7 días",
   "optionB": "14 días",
   "optionC": "30 días",
   "optionD": "90 días",
-  "explanation": "Un proyecto de cierre se elimina completamente después de 30 días."
+  "explanation": "Un proyecto cerrado se elimina por completo después de 30 días."
  },
  "GCPACE-SET-008": {
-  "question": "Una organización cercana a su cuota de proyecto cierra 5 proyectos no utilizados. ¿Cuándo dejan de contar con la cuota?",
-  "optionA": "Tan pronto como la apagada comience",
-  "optionB": "Una vez que la facturación no está vinculada con ellos",
-  "optionC": "Después de la próxima actualización de cuota",
-  "optionD": "Después de que se eliminan completamente",
-  "explanation": "Un proyecto de cierre sigue contando con la cuota del proyecto hasta que se elimina por completo, 30 días después de la clausura."
+  "question": "Una organización próxima al límite de su cuota de proyectos cierra 5 proyectos sin uso. ¿Cuándo dejan de contar para la cuota?",
+  "optionA": "Al iniciarse el cierre",
+  "optionB": "Al desvincularse de la facturación",
+  "optionC": "Tras la próxima actualización de la cuota",
+  "optionD": "Tras su eliminación completa",
+  "explanation": "Un proyecto cerrado sigue contando para la cuota de proyectos hasta que se elimina por completo, 30 días después del cierre."
  },
  "GCPACE-SET-009": {
-  "question": "Se crea un nuevo recurso de organización. ¿Qué funciones permite su concesión de políticas a todo el dominio?",
+  "question": "Se crea un nuevo recurso de organización. ¿Qué roles concede su política de permisos (allow policy) a todo el dominio?",
   "optionA": "Project Creator y Billing Account Creator",
   "optionB": "Organization Administrator y Project Creator",
   "optionC": "Project Creator y Billing Account User",
   "optionD": "Billing Account Creator y Folder Creator",
-  "explanation": "Cuando se crea un recurso de organización, su política permite otorgar Project Creator y Billing Account Creator a todo el espacio de trabajo o dominio Cloud Identity."
+  "explanation": "Cuando se crea un recurso de organización, su política de permisos concede Project Creator y Billing Account Creator a todo el dominio de Google Workspace o Cloud Identity."
  },
  "GCPACE-SET-010": {
-  "question": "¿Quién puede crear un proyecto de Google Cloud que no tiene organización como padre?",
-  "optionA": "Organization Administrators solamente",
-  "optionB": "Prueba gratuita o usuarios de tier gratis",
-  "optionC": "Cualquier usuario gestionado en el dominio",
+  "question": "¿Quién puede crear un proyecto de Google Cloud sin una organización como recurso superior?",
+  "optionA": "Solo los Organization Administrators",
+  "optionB": "Usuarios de prueba gratuita o del nivel gratuito",
+  "optionC": "Cualquier usuario gestionado del dominio",
   "optionD": "Usuarios con Project Creator en cualquier lugar",
-  "explanation": "Un proyecto sin padre de organización puede ser creado sólo por un usuario de prueba gratuita o de nivel libre. Una vez que un dominio tiene una organización, sus usuarios gestionados crean proyectos dentro de ella."
+  "explanation": "Un proyecto sin una organización como recurso superior solo puede crearlo un usuario de prueba gratuita o del nivel gratuito. Una vez que el dominio tiene una organización, sus usuarios gestionados crean proyectos dentro de ella."
  },
  "GCPACE-SET-011": {
   "question": "¿Una cuenta de Google Workspace o Cloud Identity está asociada con cuántos recursos de organización?",
@@ -96,28 +96,28 @@
   "explanation": "El principal deber Google Cloud del super admin del Workspace o Cloud Identity es otorgar el papel Organization Administrator a los usuarios adecuados, que luego administran la organización."
  },
  "GCPACE-SET-013": {
-  "question": "¿Qué control puede restringir las regiones donde se pueden crear nuevos recursos?",
+  "question": "¿Qué control puede restringir las regiones en las que se pueden crear recursos nuevos?",
   "optionA": "Organization Policy",
-  "optionB": "IAM permití la política",
+  "optionB": "Política de permisos de IAM",
   "optionC": "Política de denegación de IAM",
-  "optionD": "Reglas de cortafuegos VPC",
-  "explanation": "Organization Policy restringe los recursos de configuraciones que pueden tener, como su ubicación. IAM controla quién puede actuar sobre los recursos."
+  "optionD": "Reglas de firewall de VPC",
+  "explanation": "Organization Policy restringe las configuraciones que pueden tener los recursos, como su ubicación. IAM controla quién puede actuar sobre los recursos."
  },
  "GCPACE-SET-014": {
-  "question": "Una política de organización permite sólo ubicaciones EU. Un propietario del proyecto trata de crear un bucket en nosotros-east1. ¿Qué sucede?",
-  "optionA": "Permitido, ya que el Propietario tiene cada permiso",
-  "optionB": "Rechazada, ya que la política se aplica a los propietarios también",
-  "optionC": "Permitido, pero registrado como una violación de la política",
-  "optionD": "Rechazado a menos que el propietario sea otorgado en la organización",
-  "explanation": "IAM decide quién puede actuar, mientras que Organization Policy restringe las configuraciones permitidas. Los permisos de un propietario no levantan una restricción en la ubicación de bucket."
+  "question": "Una política de organización solo permite ubicaciones de la UE. Un usuario con el rol Owner de un proyecto intenta crear un bucket en us-east1. ¿Qué ocurre?",
+  "optionA": "Se permite, pues Owner tiene todos los permisos",
+  "optionB": "Se rechaza, pues la política también se aplica a Owner",
+  "optionC": "Se permite, pero se registra como incumplimiento de la política",
+  "optionD": "Se rechaza salvo que el rol Owner se conceda a nivel de organización",
+  "explanation": "IAM determina quién puede actuar, mientras que Organization Policy restringe las configuraciones permitidas. Los permisos de Owner no levantan una restricción sobre la ubicación del bucket."
  },
  "GCPACE-SET-015": {
-  "question": "Una nueva política de organización prohíbe un entorno que ya utilizan algunos VMs existentes. En el caso habitual, ¿qué sucede con esos VM?",
-  "optionA": "Detenido hasta que cumplan",
-  "optionB": "Cambios para cumplir automáticamente",
-  "optionC": "Se mantuvo hasta que se fijó a mano",
-  "optionD": "Suprimido en el próximo control de políticas",
-  "explanation": "Una nueva política de organización no suele ser retroactiva. Los recursos existentes que la rompen se mantienen en su lugar y deben ser fijados a mano."
+  "question": "Una nueva política de organización prohíbe una configuración que ya utilizan algunas máquinas virtuales existentes. ¿Qué ocurre normalmente con esas VMs?",
+  "optionA": "Se detienen hasta que cumplan",
+  "optionB": "Se modifican automáticamente para cumplir",
+  "optionC": "Se conservan hasta corregirse manualmente",
+  "optionD": "Se eliminan en la próxima comprobación de políticas",
+  "explanation": "Una nueva política de organización normalmente no es retroactiva. Los recursos existentes que la incumplen se mantienen y deben corregirse manualmente."
  },
  "GCPACE-SET-016": {
   "question": "Una carpeta tiene una política de organización, y un proyecto en ella no tiene política propia. ¿Qué política se aplica al proyecto?",
@@ -128,28 +128,28 @@
   "explanation": "Las carpetas y los proyectos heredan una política de organización de sus padres por defecto."
  },
  "GCPACE-SET-017": {
-  "question": "Un proyecto hereda una política de organización de su carpeta, pero necesita un entorno diferente. ¿Qué se puede hacer?",
-  "optionA": "Establecer una política sobre el proyecto en sí",
-  "optionB": "Conceder el equipo del proyecto Propietario",
-  "optionC": "Apaga la herencia en la organización",
-  "optionD": "Editar el valor predeterminado del limite",
-  "explanation": "Un recurso infantil puede anular una política de organización heredada con su propia política. La concesión de funciones de IAM como el Propietario no cambia las configuraciones permitidas."
+  "question": "Un proyecto hereda una política de organización de su carpeta, pero necesita una configuración diferente. ¿Qué se puede hacer?",
+  "optionA": "Establecer una política en el propio proyecto",
+  "optionB": "Conceder al equipo del proyecto el rol Owner",
+  "optionC": "Desactivar la herencia en la organización",
+  "optionD": "Editar el valor predeterminado de la restricción",
+  "explanation": "Un recurso descendiente puede sustituir una política de organización heredada por su propia política. Conceder roles de IAM como Owner no cambia qué configuraciones se permiten."
  },
  "GCPACE-SET-018": {
-  "question": "¿Cómo puede una limitación de política de organización aplicarse sólo a algunos recursos, sin moverlos a otra carpeta?",
-  "optionA": "Condicione en etiquetas de recursos",
-  "optionB": "Condicionarlo en las etiquetas de recursos",
-  "optionC": "Condicionarlo en las etiquetas de red",
-  "optionD": "Condicione en los roles de IAM",
-  "explanation": "Las etiquetas sobre los recursos pueden hacer que una restricción de la política de organización se aplique sólo a los recursos que llevan una etiqueta dada. Las etiquetas y las etiquetas de red son características diferentes."
+  "question": "¿Cómo puede aplicarse una restricción de política de organización únicamente a ciertos recursos, sin trasladarlos a otra carpeta?",
+  "optionA": "Condicionarla a las etiquetas de recursos (labels)",
+  "optionB": "Condicionarla a las etiquetas de recursos (tags)",
+  "optionC": "Condicionarla a etiquetas de red (network tags)",
+  "optionD": "Condicionarla a roles de IAM",
+  "explanation": "Los tags de recursos permiten que una restricción de política de organización solo se aplique a recursos que tengan un tag determinado. Las labels y los network tags son funciones distintas."
  },
  "GCPACE-SET-019": {
-  "question": "Un presupuesto mensual tiene una regla de umbral del 90% con la base de gasto predeterminado. El gasto real es del 85% y el gasto previsto es del 95%. ¿Qué sucede?",
-  "optionA": "Una alerta de previsión sólo",
-  "optionB": "Una alerta de altavoz solo",
-  "optionC": "No hay alerta para esta regla",
+  "question": "Un presupuesto mensual tiene una regla de umbral del 90% con la base de gasto predeterminada. El gasto real es del 85% y el previsto del 95%. ¿Qué ocurre?",
+  "optionA": "Solo una alerta de gasto previsto",
+  "optionB": "Solo una alerta de gasto real",
+  "optionC": "Ninguna alerta para esta regla",
   "optionD": "Ambos tipos de alertas",
-  "explanation": "Reglas de Umbral predeterminadas para el gasto actual. El gasto real permanece por debajo del 90%, por lo que el pronóstico más alto no activa esta alerta."
+  "explanation": "Las reglas de umbral utilizan el gasto actual de forma predeterminada. El gasto real permanece por debajo del 90%, de modo que la previsión superior por sí sola no activa la alerta."
  },
  "GCPACE-SET-020": {
   "question": "Se crea un nuevo presupuesto con ajustes predeterminados. ¿En qué porcentajes de gasto real lo alerta?",
@@ -160,28 +160,28 @@
   "explanation": "Un nuevo presupuesto obtiene reglas de umbral predeterminadas al 50%, 90% y 100% del monto presupuestario, medido en gasto real."
  },
  "GCPACE-SET-021": {
-  "question": "Un presupuesto de $1,000 mantiene sus umbrales predeterminados. ¿En qué gasto real sale la primera alerta?",
-  "optionA": "$500",
-  "optionB": "$250",
-  "optionC": "$750",
-  "optionD": "$900",
-  "explanation": "Los umbrales predeterminados son el 50%, el 90% y el 100% de gasto real, por lo que la primera alerta es del 50% de $1,000."
+  "question": "Un presupuesto de 1 000 dólares conserva sus umbrales predeterminados. ¿Con qué gasto real se envía la primera alerta?",
+  "optionA": "500 dólares",
+  "optionB": "250 dólares",
+  "optionC": "750 dólares",
+  "optionD": "900 dólares",
+  "explanation": "Los umbrales predeterminados son 50%, 90% y 100% de gasto real. Por tanto, la primera alerta se produce al alcanzar el 50% de 1 000 dólares."
  },
  "GCPACE-SET-022": {
-  "question": "Un presupuesto utiliza un rango de fechas personalizado. ¿Qué tipo de alerta puede no enviar?",
-  "optionA": "Alertas reales de la alta",
-  "optionB": "Alertas de altavoz preestablecidas",
+  "question": "Un presupuesto utiliza un intervalo de fechas personalizado. ¿Qué tipo de alerta no puede enviar?",
+  "optionA": "Alertas de gasto real",
+  "optionB": "Alertas de gasto previsto",
   "optionC": "Alertas a administradores de facturación",
   "optionD": "Alertas al umbral del 50%",
-  "explanation": "Un presupuesto con un rango de tiempo personalizado no puede enviar alertas de alta velocidad prevista. Todavía puede alertar sobre gasto real."
+  "explanation": "Un presupuesto con un intervalo de fechas personalizado no puede enviar alertas de gasto previsto. Sí puede enviar alertas de gasto real."
  },
  "GCPACE-SET-023": {
-  "question": "Un equipo quiere una alerta cuando se proyecta que el gasto pase su presupuesto. ¿Qué período presupuestario descarta?",
-  "optionA": "Recurrir mensualmente",
-  "optionB": "Recurriendo trimestralmente",
-  "optionC": "Custom fecha rango",
-  "optionD": "Recurriendo anualmente",
-  "explanation": "Las alertas de la palabra preestablecida no están disponibles en un presupuesto con un rango de tiempo personalizado."
+  "question": "Un equipo quiere una alerta cuando se prevé que el gasto supere su presupuesto. ¿Qué periodo presupuestario no lo permite?",
+  "optionA": "Mensual recurrente",
+  "optionB": "Trimestral recurrente",
+  "optionC": "Intervalo de fechas personalizado",
+  "optionD": "Anual recurrente",
+  "explanation": "Las alertas de gasto previsto no están disponibles para presupuestos con un intervalo de fechas personalizado."
  },
  "GCPACE-SET-024": {
   "question": "Por defecto, ¿quién recibe los correos de alerta de presupuesto de una cuenta de facturación?",
@@ -200,20 +200,20 @@
   "explanation": "Las notificaciones presupuestarias programáticas van a un tema Pub/Sub, al que un programa puede suscribirse."
  },
  "GCPACE-SET-026": {
-  "question": "Se establece una cantidad presupuestaria para el gasto del período anterior. ¿Qué períodos presupuestarios pueden usar eso?",
-  "optionA": "Custom fecha rangos sólo",
+  "question": "Se establece un importe de presupuesto basado en el gasto del periodo anterior. ¿Qué periodos presupuestarios pueden usarlo?",
+  "optionA": "Solo intervalos de fechas personalizados",
   "optionB": "Mensual, trimestral o anual",
-  "optionC": "Sólo mensual",
-  "optionD": "Cualquier período, los personalizados también",
-  "explanation": "Una cantidad presupuestaria basada en el gasto del último período está disponible sólo para presupuestos mensuales, trimestrales o anuales recurrentes, no rangos de fechas personalizados."
+  "optionC": "Solo mensual",
+  "optionD": "Cualquier periodo, incluidos los personalizados",
+  "explanation": "Un importe de presupuesto basado en el gasto del último periodo solo está disponible para presupuestos mensuales, trimestrales o anuales recurrentes, no para intervalos de fechas personalizados."
  },
  "GCPACE-SET-027": {
-  "question": "Un Cloud Billing cuesta los filtros de presupuesto por el equipo de etiquetas=web. ¿Qué alcance debe usar el presupuesto?",
-  "optionA": "Un proyecto sólo",
+  "question": "Un presupuesto de Cloud Billing filtra costos por la etiqueta (label) team=web. ¿Qué alcance debe utilizar?",
+  "optionA": "Solo un proyecto",
   "optionB": "Una carpeta y sus proyectos",
-  "optionC": "Cuenta de facturación completa",
-  "optionD": "Algunos proyectos elegidos",
-  "explanation": "Un presupuesto filtrado por etiqueta debe ser cubierto por toda la cuenta de facturación."
+  "optionC": "Toda la cuenta de facturación",
+  "optionD": "Unos pocos proyectos seleccionados",
+  "explanation": "Un presupuesto filtrado por label debe abarcar toda la cuenta de facturación."
  },
  "GCPACE-SET-028": {
   "question": "¿Cuántas etiquetas pueden filtrar el presupuesto de Cloud Billing?",
@@ -232,20 +232,20 @@
   "explanation": "Crear un presupuesto en una cuenta de facturación necesita Billing Account Costs Manager o Billing Account Administrator."
  },
  "GCPACE-SET-030": {
-  "question": "La exportación de costes de uso Standard a BigQuery se activa por primera vez con un conjunto de datos multiregión US. ¿Qué datos anteriores aparecen?",
-  "optionA": "Sólo datos nuevos",
-  "optionB": "El mes pasado",
+  "question": "Se habilita por primera vez la exportación de costos de uso estándar a BigQuery con un conjunto de datos multirregional US. ¿Qué datos anteriores aparecen?",
+  "optionA": "Solo datos nuevos",
+  "optionB": "Desde el mes anterior en adelante",
   "optionC": "Los últimos 7 días",
   "optionD": "Los últimos 12 meses",
-  "explanation": "Al activar por primera vez la exportación de costos de uso estándar para un conjunto de datos multirregional US o EU, se cargan los datos desde el inicio del mes anterior. La exportación de precios no carga datos anteriores."
+  "explanation": "Con un conjunto de datos multirregional US o EU, la exportación inicial de costos de uso estándar carga retroactivamente los datos desde el inicio del mes anterior. La exportación de precios nunca carga datos anteriores."
  },
  "GCPACE-SET-031": {
-  "question": "La exportación de facturación a BigQuery se activa por primera vez con un conjunto de datos en la región nosotros-central1. ¿Qué datos anteriores se han recubierto?",
+  "question": "Se habilita por primera vez la exportación de facturación a BigQuery con un conjunto de datos en la región us-central1. ¿Qué datos anteriores se cargan retroactivamente?",
   "optionA": "Los últimos 30 días",
-  "optionB": "Inicio del mes pasado en adelante",
-  "optionC": "Sólo datos de ahora en adelante",
-  "optionD": "Mes actual sólo",
-  "explanation": "Sólo un conjunto de datos multiregión US o EU obtiene el backfill. Un conjunto de datos regional como el us-central1 no obtiene ningún backfill."
+  "optionB": "Desde el inicio del mes anterior",
+  "optionC": "Solo datos desde ahora en adelante",
+  "optionD": "Solo el mes actual",
+  "explanation": "Solo un conjunto de datos multirregional US o EU recibe datos retroactivos. Un conjunto de datos regional como us-central1 no recibe datos retroactivos."
  },
  "GCPACE-SET-032": {
   "question": "La exportación de facturación se cambia a un conjunto de datos en otro proyecto. ¿Qué tiene el nuevo conjunto de datos al principio?",
@@ -267,33 +267,33 @@
   "question": "Un desarrollador debe vincular el proyecto P a la cuenta de facturación B. ¿Qué par de roles es suficiente?",
   "optionA": "Billing Account User en P, Project Billing Manager en B",
   "optionB": "Project Billing Manager en P y Billing Account User en B",
-  "optionC": "Editor en P, Billing Account Viewer en B",
+  "optionC": "Editor en P y Billing Account Viewer en B",
   "optionD": "Project Billing Manager en P y Billing Account Viewer en B",
-  "explanation": "Vincular las necesidades Project Billing Manager o Propietario en el proyecto y Billing Account User en la cuenta de facturación."
+  "explanation": "Para vincularlos se necesita Project Billing Manager u Owner en el proyecto y Billing Account User en la cuenta de facturación."
  },
  "GCPACE-SET-035": {
-  "question": "Un proyecto Propietario sin papel de cuenta de facturación intenta vincular el proyecto a una cuenta de facturación. ¿Qué falta?",
+  "question": "Un usuario con el rol Owner en un proyecto pero sin rol en la cuenta de facturación intenta vincular el proyecto a dicha cuenta. ¿Qué le falta?",
   "optionA": "Billing Account Viewer en la cuenta",
   "optionB": "Project Billing Manager en el proyecto",
   "optionC": "Billing Account User en la cuenta",
-  "optionD": "Folder Admin en la carpeta padre",
-  "explanation": "El propietario cubre el lado del proyecto. El enlace también necesita Billing Account User en la cuenta de facturación."
+  "optionD": "Folder Admin en la carpeta superior",
+  "explanation": "Owner cubre el lado del proyecto. La vinculación requiere además Billing Account User en la cuenta de facturación."
  },
  "GCPACE-SET-036": {
-  "question": "¿Dónde debería una empresa otorgar el papel Billing Account Creator para permitir que su líder financiero abra otra cuenta de facturación?",
+  "question": "¿Dónde debería una empresa conceder el rol Billing Account Creator para que su responsable de finanzas abra otra cuenta de facturación?",
   "optionA": "Cuenta de facturación existente",
   "optionB": "Nuevo proyecto",
-  "optionC": "Carpeta de pariente",
+  "optionC": "Carpeta superior",
   "optionD": "Organización",
-  "explanation": "El rol Billing Account Creator se concede en el nivel de la organización. En ese nivel otorga el permiso billing.accounts.create."
+  "explanation": "El rol Billing Account Creator se concede a nivel de organización. En ese nivel otorga el permiso billing.accounts.create."
  },
  "GCPACE-SET-037": {
-  "question": "¿Qué papel de facturación puede gestionar presupuestos y datos de costos de exportación, pero no puede ver datos de precios?",
-  "optionA": "Gestor de costos de cuentas de facturación (Billing Account Costs Manager)",
-  "optionB": "Lector de cuentas de facturación (Billing Account Viewer)",
-  "optionC": "Administrador de cuentas de facturación (Billing Account Administrator)",
-  "optionD": "Usuario de cuentas de facturación (Billing Account User)",
-  "explanation": "Billing Account Costs Manager puede gestionar presupuestos y datos de costos de exportación, pero no puede ver datos de precios."
+  "question": "¿Qué rol de facturación permite gestionar presupuestos y exportar datos de costos, pero no consultar datos de precios?",
+  "optionA": "Billing Account Costs Manager",
+  "optionB": "Billing Account Viewer",
+  "optionC": "Billing Account Administrator",
+  "optionD": "Billing Account User",
+  "explanation": "Billing Account Costs Manager permite gestionar presupuestos y exportar datos de costos, pero no consultar datos de precios."
  },
  "GCPACE-SET-038": {
   "question": "Un usuario tiene Project Billing Manager en un proyecto. ¿Qué pueden hacer con ese papel?",
@@ -304,12 +304,12 @@
   "explanation": "Project Billing Manager puede vincular un proyecto a una cuenta de facturación pero no tiene derechos sobre los recursos del proyecto."
  },
  "GCPACE-SET-039": {
-  "question": "Un líder financiero tiene Billing Account User en B. ¿Qué subvención adicional permite el proyecto de enlace principal P a B?",
+  "question": "Un responsable de finanzas tiene Billing Account User en B. ¿Qué concesión adicional le permite vincular el proyecto P a B?",
   "optionA": "Project Billing Manager en B",
   "optionB": "Billing Account User en P",
   "optionC": "Project Billing Manager en P",
   "optionD": "Billing Account Viewer en B",
-  "explanation": "Project Billing Manager ofrece el permiso del proyecto para crear una asignación de facturación. Billing Account User proporciona el permiso de coincidencia en la cuenta."
+  "explanation": "Project Billing Manager proporciona el permiso en el proyecto para crear una asignación de facturación. Billing Account User aporta el permiso correspondiente en la cuenta."
  },
  "GCPACE-SET-040": {
   "question": "Un usuario es Billing Account Administrator en la cuenta que paga para el proyecto P. ¿Qué acceso en P da eso?",
@@ -320,92 +320,92 @@
   "explanation": "Una cuenta de facturación no es un padre de IAM de los proyectos que paga, por lo que los proyectos no heredan roles otorgados en él."
  },
  "GCPACE-CMP-001": {
-  "question": "Un VM Spot se crea sin un conjunto de acción de terminación. ¿Qué le sucede cuando está predefinido?",
+  "question": "Se crea una VM Spot sin definir una acción de terminación. ¿Qué le ocurre cuando Google recupera su capacidad?",
   "optionA": "Se detiene",
   "optionB": "Se elimina",
-  "optionC": "Migraciones en vivo",
-  "optionD": "Recreado en otra zona",
-  "explanation": "La acción predeterminada al finalizar una VM Spot es STOP. Se puede seleccionar DELETE en su lugar."
+  "optionC": "Se migra en vivo",
+  "optionD": "Se vuelve a crear en otra zona",
+  "explanation": "La acción de terminación predeterminada de una VM Spot es STOP. Se puede seleccionar DELETE en su lugar."
  },
  "GCPACE-CMP-002": {
-  "question": "¿Qué acciones de terminación se pueden establecer en un VM Spot?",
+  "question": "¿Qué acciones de terminación se pueden configurar en una VM Spot?",
   "optionA": "STOP o SUSPEND",
   "optionB": "STOP o DELETE",
   "optionC": "DELETE o MIGRATE",
   "optionD": "STOP o RESTART",
-  "explanation": "Un VM Spot se detiene cuando está predefinido a menos que el DELETE sea elegido como su acción de terminación."
+  "explanation": "Una VM Spot se detiene cuando Google recupera su capacidad, salvo que se elija DELETE como acción de terminación."
  },
  "GCPACE-CMP-003": {
-  "question": "Un VM Spot no tiene un límite de duración de ejecución fijado. ¿Cuánto tiempo puede ejecutar antes de que Google termine?",
+  "question": "Una VM Spot no tiene un límite de duración de ejecución configurado. ¿Cuánto tiempo puede ejecutarse antes de que Google la termine?",
   "optionA": "Hasta 24 horas",
   "optionB": "Como mínimo 1 hora y como máximo 24",
-  "optionC": "No se establece mínimo o máximo",
+  "optionC": "Sin duración mínima ni máxima establecida",
   "optionD": "Hasta 30 días",
-  "explanation": "Los VM Spot no tienen un tiempo mínimo o máximo de duración a menos que establezca un límite de duración de ejecución. Todavía pueden ser predefinidos en cualquier momento."
+  "explanation": "Las VMs Spot no tienen una duración de ejecución mínima ni máxima, salvo que se configure un límite de duración. Aun así, Google puede recuperar su capacidad en cualquier momento."
  },
  "GCPACE-CMP-004": {
-  "question": "Un evento host afecta al servidor que ejecuta un Spot VM. ¿Qué característica carece el Spot VM?",
+  "question": "Un evento del host afecta al servidor que ejecuta una VM Spot. ¿De qué función carece la VM Spot?",
   "optionA": "Discos persistentes",
   "optionB": "Direcciones IP externas",
   "optionC": "Etiquetas de red",
   "optionD": "Migración en vivo",
-  "explanation": "Spot VMs no tienen SLA y no pueden vivir migrar o reiniciar automáticamente durante los eventos de host."
+  "explanation": "Las VMs Spot no tienen SLA y no permiten migración en vivo ni reinicio automático durante eventos del host."
  },
  "GCPACE-CMP-005": {
-  "question": "¿Cómo se relaciona el rendimiento Persistent Disk con el tamaño de disco?",
-  "optionA": "Montones con tamaño de disco",
-  "optionB": "Se distingue del tamaño",
-  "optionC": "Igual que todos los tamaños",
-  "optionD": "Caídas a medida que crecen los discos",
-  "explanation": "El rendimiento Persistent Disk aumenta con el tamaño disco, mientras que el rendimiento de Hyperdisk se establece independientemente de su tamaño."
+  "question": "¿Qué relación tiene el rendimiento de Persistent Disk con el tamaño del disco?",
+  "optionA": "Aumenta con el tamaño del disco",
+  "optionB": "Se configura independientemente del tamaño",
+  "optionC": "Es igual para todos los tamaños",
+  "optionD": "Disminuye al crecer los discos",
+  "explanation": "El rendimiento de Persistent Disk aumenta con el tamaño del disco, mientras que el rendimiento de Hyperdisk se configura independientemente de su tamaño."
  },
  "GCPACE-CMP-006": {
-  "question": "Un VM con Local SSD se cierra desde el interior de su OS invitado. ¿Qué pasa con los datos Local SSD?",
-  "optionA": "Se mantuvo hasta que el VM se reinicia",
-  "optionB": "Se pierde",
-  "optionC": "Se mantuvo durante 24 horas",
-  "optionD": "Guardado en una instantánea",
-  "explanation": "Parar un VM de su huésped OS descarte sus datos Local SSD a menos que los datos se apoyen primero. Una parada de Google Cloud ofrece una opción Vista previa para preservarlo en su lugar."
+  "question": "Una VM con Local SSD se detiene desde su sistema operativo invitado. ¿Qué ocurre con los datos de Local SSD?",
+  "optionA": "Se conservan hasta que la VM se reinicia",
+  "optionB": "Se pierden",
+  "optionC": "Se conservan durante 24 horas",
+  "optionD": "Se guardan en una instantánea",
+  "explanation": "Detener una VM desde el sistema operativo invitado descarta sus datos de Local SSD a menos que se hayan respaldado previamente. Detenerla desde Google Cloud ofrece una opción en versión preliminar para conservarlos."
  },
  "GCPACE-CMP-007": {
-  "question": "Un grupo de instancia gestionado ejecuta Spot VMs, y varios están predefinidos. ¿Qué hace el grupo?",
-  "optionA": "Los elimina del grupo",
-  "optionB": "Los sábanas para los VM estándar",
-  "optionC": "Recrea los recursos que permiten",
-  "optionD": "Espera a que un administrador los reinicie",
-  "explanation": "Un grupo de instancia gestionado intenta recrear los VMs de Spot predefinidos de su plantilla una vez que los recursos están disponibles."
+  "question": "Un grupo administrado de instancias ejecuta VMs Spot y Google recupera la capacidad de varias de ellas. ¿Qué hace el grupo?",
+  "optionA": "Las elimina del grupo",
+  "optionB": "Las sustituye por VMs estándar",
+  "optionC": "Las vuelve a crear cuando hay recursos disponibles",
+  "optionD": "Espera a que un administrador las reinicie",
+  "explanation": "Un grupo administrado de instancias intenta volver a crear las VMs Spot cuya capacidad se recuperó a partir de su plantilla cuando hay recursos disponibles."
  },
  "GCPACE-CMP-008": {
-  "question": "Un grupo regional de instancia gestionada Compute Engine debe utilizar tres zonas específicas. ¿Dónde están las zonas incluidas?",
-  "optionA": "Política de actualización del Grupo",
-  "optionB": "Política de automatización",
-  "optionC": "Política de auto-sanación",
-  "optionD": "Política de distribución de grupos",
-  "explanation": "La política de distribución enumera las zonas en las que un grupo regional de instancias gestionadas crea y administra las MV."
+  "question": "Un grupo regional administrado de instancias de Compute Engine debe utilizar tres zonas específicas. ¿Dónde se enumeran esas zonas?",
+  "optionA": "Política de actualización del grupo",
+  "optionB": "Política de ajuste de escala automático",
+  "optionC": "Política de reparación automática",
+  "optionD": "Política de distribución del grupo",
+  "explanation": "La política de distribución enumera las zonas donde un grupo regional administrado de instancias crea y administra VMs."
  },
  "GCPACE-CMP-009": {
-  "question": "Un equipo debe lanzar una nueva plantilla a un grupo de VMs con una actualización de onda. ¿Qué tipo de grupo apoya eso?",
-  "optionA": "Grupo de instancia gestionada solamente",
-  "optionB": "Grupo de instancia no gestionado únicamente",
-  "optionC": "Cualquier tipo de grupo",
-  "optionD": "Ni un grupo",
-  "explanation": "Los grupos de instancia no gestionados no soportan actualizaciones de rodaje, autoescalamiento, autosanación o diseminación multi-zona. Un grupo de instancia gestionado lo hace."
+  "question": "Un equipo debe desplegar una nueva plantilla en un grupo de VMs mediante una actualización gradual. ¿Qué tipo de grupo lo admite?",
+  "optionA": "Solo un grupo administrado de instancias",
+  "optionB": "Solo un grupo no administrado de instancias",
+  "optionC": "Cualquiera de los dos tipos",
+  "optionD": "Ninguno de los dos tipos",
+  "explanation": "Los grupos no administrados no admiten actualizaciones graduales, ajuste de escala automático, reparación automática ni distribución en varias zonas. Los grupos administrados sí."
  },
  "GCPACE-CMP-010": {
-  "question": "Un VM en un grupo de instancias gestionadas falla el cheque de salud del grupo. ¿Qué le pasa?",
-  "optionA": "Sacado de tráfico sólo",
+  "question": "Una VM de un grupo administrado de instancias no supera la comprobación de estado de reparación automática del grupo. ¿Qué le ocurre?",
+  "optionA": "Solo se retira del tráfico",
   "optionB": "Se vuelve a crear",
-  "optionC": "Reiniciado en su lugar",
-  "optionD": "Izquierda para un administrador para arreglar",
-  "explanation": "El cheque de salud auto-sanación de un MIG recrea las VM que lo fallan. Un cheque de salud de balanceador de carga sólo deja de enviarles tráfico."
+  "optionC": "Se reinicia en el mismo lugar",
+  "optionD": "Se deja para que la repare un administrador",
+  "explanation": "La comprobación de estado de reparación automática de un MIG vuelve a crear las VMs que no la superan. Una comprobación de estado del balanceador de carga solo deja de enviarles tráfico."
  },
  "GCPACE-CMP-011": {
-  "question": "Un VM falla sólo el control de salud del balanceador de carga, y el grupo no tiene autosanación. ¿Qué le pasa?",
-  "optionA": "Recreado por el grupo",
-  "optionB": "Suprimido después de 10 minutos",
-  "optionC": "No tiene tráfico nuevo",
-  "optionD": "Mudiéndose a otra zona",
-  "explanation": "Un control de salud de balanceador de carga sólo detiene el envío de tráfico a VMs fallando. Recrearlos es lo que hace auto-sanación."
+  "question": "Una VM no supera únicamente la comprobación de estado del balanceador de carga y el grupo no tiene reparación automática. ¿Qué le ocurre?",
+  "optionA": "El grupo la vuelve a crear",
+  "optionB": "Se elimina después de 10 minutos",
+  "optionC": "No recibe tráfico nuevo",
+  "optionD": "Se traslada a otra zona",
+  "explanation": "Una comprobación de estado del balanceador de carga solo deja de enviar tráfico a las VMs que no la superan. Volver a crearlas es función de la reparación automática."
  },
  "GCPACE-CMP-012": {
   "question": "Una plantilla de instancia necesita un tipo de máquina más grande. ¿Qué debe hacerse?",
@@ -416,100 +416,100 @@
   "explanation": "Una plantilla de instancia no puede cambiarse después de que se crea. Para cambiar la configuración se crea una nueva plantilla."
  },
  "GCPACE-CMP-013": {
-  "question": "¿Cuál es el período de inicialización predeterminado del autoescalador para un nuevo VM?",
+  "question": "¿Cuál es el periodo de inicialización predeterminado del escalador automático para una VM nueva?",
   "optionA": "60 segundos",
   "optionB": "10 segundos",
   "optionC": "5 minutos",
   "optionD": "10 minutos",
-  "explanation": "El autoescalador ignora el uso de un nuevo VM durante su período de inicialización, que se desfavorece a 60 segundos."
+  "explanation": "El escalador automático ignora el uso de una VM nueva durante su periodo de inicialización, que es de 60 segundos de forma predeterminada."
  },
  "GCPACE-CMP-014": {
-  "question": "Los nuevos VM de un grupo tardan 4 minutos en iniciar su aplicación, y el autoescalador añade demasiados. ¿Qué configuración debe ser levantado?",
-  "optionA": "Período de estabilización",
-  "optionB": "Período de iniciación",
-  "optionC": "Intervalo de comprobación de salud",
+  "question": "Las VMs nuevas de un grupo tardan 4 minutos en iniciar su aplicación y el escalador automático añade demasiadas. ¿Qué configuración debería aumentarse?",
+  "optionA": "Periodo de estabilización",
+  "optionB": "Periodo de inicialización",
+  "optionC": "Intervalo de comprobación de estado",
   "optionD": "Tamaño mínimo del grupo",
-  "explanation": "Durante el período de inicialización el autoescalador ignora el uso de un nuevo VM. Su defecto de 60 segundos es demasiado corto para una aplicación que tarda 4 minutos en comenzar."
+  "explanation": "Durante el periodo de inicialización el escalador automático ignora el uso de una VM nueva. El valor predeterminado de 60 segundos es demasiado corto para una aplicación que tarda 4 minutos en arrancar."
  },
  "GCPACE-CMP-015": {
-  "question": "Cada VM en un grupo de instancias gestionadas debe conservar su disco de datos durante la autosanación. ¿Qué configuración de grupo proporciona esa protección?",
-  "optionA": "Política de actualización",
-  "optionB": "Política de redistribución de la instalación",
-  "optionC": "Política estatal",
-  "optionD": "Política de automatización",
-  "explanation": "Una política de estado identifica discos para preservar. Esos discos sobreviven auto-sanación y la recreación de instancia."
+  "question": "Cada VM de un grupo administrado de instancias debe conservar su disco de datos durante la reparación automática. ¿Qué configuración del grupo ofrece esa protección?",
+  "optionA": "Política de actualización gradual",
+  "optionB": "Política de redistribución de instancias",
+  "optionC": "Política con estado (stateful)",
+  "optionD": "Política de ajuste de escala automático",
+  "explanation": "Una política con estado identifica qué discos se deben conservar. Esos discos sobreviven a la reparación automática y a la recreación de instancias."
  },
  "GCPACE-CMP-016": {
-  "question": "Un grupo de instancias gestionadas debe mantener un disco en particular cuando se recrea un VM. ¿Qué identifica el disco en la política de grupo?",
-  "optionA": "ID de recursos de disco",
+  "question": "Un grupo administrado de instancias debe conservar un disco específico cuando vuelve a crear una VM. ¿Qué identifica el disco en la política del grupo?",
+  "optionA": "ID de recurso del disco",
   "optionB": "Punto de montaje del sistema de archivos",
-  "optionC": "Nombre de imagen fuente",
+  "optionC": "Nombre de imagen de origen",
   "optionD": "Nombre del dispositivo de disco",
-  "explanation": "Los mapas de políticas disqueten por nombre del dispositivo. El grupo conserva los discos configurados durante la recreación."
+  "explanation": "La política asigna los discos por nombre del dispositivo. El grupo conserva los discos configurados al volver a crear instancias."
  },
  "GCPACE-CMP-017": {
-  "question": "Con ajustes predeterminados y sin controles de escala, carga gotas al mediodía. ¿Cuánto tiempo espera el autoescalador antes de que se escala?",
+  "question": "Con los ajustes predeterminados y sin controles de reducción de escala, la carga disminuye al mediodía. ¿Cuánto espera el escalador automático antes de reducir la escala?",
   "optionA": "10 minutos",
   "optionB": "60 segundos",
   "optionC": "2 minutos",
   "optionD": "30 minutos",
-  "explanation": "Por defecto el autoescalador tamaño el grupo para la carga máxima de los últimos 10 minutos (el período de estabilización), por lo que el escalado en lags una caída en carga en unos 10 minutos. 60 segundos es el período de inicialización predeterminado."
+  "explanation": "De forma predeterminada, el escalador dimensiona el grupo para la carga máxima de los últimos 10 minutos (periodo de estabilización), por lo que reducir la escala tarda unos 10 minutos tras una disminución de la carga. 60 segundos es el periodo de inicialización predeterminado."
  },
  "GCPACE-CMP-018": {
-  "question": "Un disco recibe una instantánea todos los días. ¿Qué hace la segunda tienda de instantáneas?",
+  "question": "Se toma una instantánea diaria de un disco. ¿Qué almacena la segunda instantánea?",
   "optionA": "Otra copia completa del disco",
-  "optionB": "Sólo datos nuevos o cambiados",
-  "optionC": "Sólo los metadatos del disco",
-  "optionD": "Copia completa, comprimida",
-  "explanation": "La primera instantánea de un disco es una copia completa, y las instantáneas posteriores almacenan sólo datos que son nuevos o cambiados."
+  "optionB": "Solo datos nuevos o modificados",
+  "optionC": "Solo metadatos del disco",
+  "optionD": "Una copia completa comprimida",
+  "explanation": "La primera instantánea de un disco es una copia completa y las posteriores solo almacenan datos nuevos o modificados."
  },
  "GCPACE-CMP-019": {
-  "question": "Las instantáneas S1, S2 y S3 existen para un disco. S1 se elimina. ¿Qué le pasa a S2 y S3?",
-  "optionA": "Ambos se vuelven inválidos",
-  "optionB": "Sólo S3 permanece usable",
-  "optionC": "Ambos manténganse usables",
-  "optionD": "Ambos deben ser retomados",
-  "explanation": "Eliminar una instantánea mueve cualquier dato que luego instantáneas todavía necesitan en la siguiente instantánea, por lo que esas instantáneas permanecen utilizables."
+  "question": "Existen las instantáneas S1, S2 y S3 de un disco. Se elimina S1. ¿Qué ocurre con S2 y S3?",
+  "optionA": "Ambas dejan de ser válidas",
+  "optionB": "Solo S3 sigue siendo utilizable",
+  "optionC": "Ambas siguen siendo utilizables",
+  "optionD": "Es necesario volver a crear ambas",
+  "explanation": "Eliminar una instantánea mueve a la siguiente los datos que las instantáneas posteriores todavía necesitan, por lo que estas siguen siendo utilizables."
  },
  "GCPACE-CMP-020": {
-  "question": "Un horario de instantáneas se adjunta a dos discos. ¿Qué debe suceder antes de que el horario se puede eliminar?",
-  "optionA": "Eliminar sus instantáneas primero",
-  "optionB": "Pare ambos VMs",
-  "optionC": "Pausa el horario",
-  "optionD": "Desprendiéndolo de ambos discos",
-  "explanation": "Un horario de instantáneas que se adjunta a un disco no puede ser eliminado hasta que se desprenda."
+  "question": "Una programación de instantáneas está asociada a dos discos. ¿Qué debe ocurrir antes de eliminar la programación?",
+  "optionA": "Eliminar primero sus instantáneas",
+  "optionB": "Detener ambas VMs",
+  "optionC": "Pausar la programación",
+  "optionD": "Desasociarla de ambos discos",
+  "explanation": "Una programación de instantáneas asociada a un disco no puede eliminarse hasta que se desasocie."
  },
  "GCPACE-CMP-021": {
-  "question": "Los respaldos de disco deben mantenerse durante 5 años al costo más bajo, y las restauraciones más lentas están bien. ¿Qué tipo de instantánea encaja?",
-  "optionA": "Instantáneas Archive",
-  "optionB": "Instantáneas estándar",
-  "optionC": "Instantáneas instantáneas",
+  "question": "Se deben conservar copias de seguridad de discos durante 5 años al menor costo posible y se aceptan restauraciones más lentas. ¿Qué tipo de instantánea es adecuado?",
+  "optionA": "Instantáneas de archivo (Archive)",
+  "optionB": "Instantáneas estándar (Standard)",
+  "optionC": "Instantáneas inmediatas (Instant)",
   "optionD": "Imágenes de máquina",
-  "explanation": "Las instantáneas Archive cuestan menos para la retención a largo plazo pero se recuperan más lentamente. Un horario de instantáneas no puede crearlas."
+  "explanation": "Las instantáneas de archivo cuestan menos para conservar datos a largo plazo, pero se recuperan más lentamente. Una programación de instantáneas no puede crearlas."
  },
  "GCPACE-CMP-022": {
-  "question": "Se elimina un disco que tiene instantáneas instantáneas. ¿Qué sucede con esas instantáneas instantáneas?",
-  "optionA": "Se mantuvo durante 30 días",
-  "optionB": "Suprimido con el disco",
-  "optionC": "Convertido en instantáneas estándar",
-  "optionD": "Se mantuvo hasta que se retiró a mano",
-  "explanation": "Una instantánea existe sólo hasta que se elimina su disco fuente."
+  "question": "Se elimina un disco que tiene instantáneas inmediatas (Instant snapshots). ¿Qué les ocurre a esas instantáneas?",
+  "optionA": "Se conservan durante 30 días",
+  "optionB": "Se eliminan con el disco",
+  "optionC": "Se convierten en instantáneas estándar",
+  "optionD": "Se conservan hasta que se eliminen manualmente",
+  "explanation": "Una instantánea inmediata solo existe hasta que se elimina su disco de origen."
  },
  "GCPACE-CMP-023": {
-  "question": "Un equipo necesita una copia de seguridad de un VM con tres discos. ¿Qué recurso captura los tres discos?",
-  "optionA": "Snapshot",
-  "optionB": "Plantilla de instalación",
-  "optionC": "Imagen de la máquina",
-  "optionD": "Imagen Custom",
-  "explanation": "Una imagen de la máquina respalda un VM entero con todos sus discos, mientras que una instantánea respalda un solo disco."
+  "question": "Un equipo necesita una única copia de seguridad de una VM con tres discos. ¿Qué recurso captura los tres discos?",
+  "optionA": "Instantánea",
+  "optionB": "Plantilla de instancia",
+  "optionC": "Imagen de máquina",
+  "optionD": "Imagen personalizada",
+  "explanation": "Una imagen de máquina respalda una VM completa con todos sus discos, mientras que una instantánea respalda un solo disco."
  },
  "GCPACE-CMP-024": {
-  "question": "¿Se puede tomar una instantánea de un disco mientras se adjunta a un VM en funcionamiento?",
-  "optionA": "Sí, una vez que el disco escribe para",
-  "optionB": "No, detenga el VM primero",
-  "optionC": "Sólo como instantánea",
-  "optionD": "Sí, mientras el VM corre",
-  "explanation": "Una instantánea se puede tomar de un disco que se adjunta a un VM en funcionamiento."
+  "question": "¿Puede tomarse una instantánea de un disco mientras está conectado a una VM en ejecución?",
+  "optionA": "Sí, una vez que se detengan las escrituras del disco",
+  "optionB": "No, primero hay que detener la VM",
+  "optionC": "Solo como instantánea inmediata",
+  "optionD": "Sí, mientras la VM está en ejecución",
+  "explanation": "Se puede tomar una instantánea de un disco conectado a una VM en ejecución."
  },
  "GCPACE-CMP-025": {
   "question": "¿Qué modo de operación GKE recomienda Google para la mayoría de las cargas de trabajo?",
@@ -520,12 +520,12 @@
   "explanation": "Google recomienda GKE Autopilot para la mayoría de las cargas de trabajo, a menos que una aplicación necesite privilegios o ajustes que Autopilot no permita."
  },
  "GCPACE-CMP-026": {
-  "question": "Un equipo necesita un grupo de GKE zonal. ¿Qué modo debe usar el cluster?",
+  "question": "Un equipo necesita un clúster zonal de GKE. ¿Qué modo debe utilizar?",
   "optionA": "Autopilot",
   "optionB": "Standard",
-  "optionC": "Cualquier modo",
-  "optionD": "Autopilot con clase de computación",
-  "explanation": "Los racimos de GKE Autopilot son siempre regionales, mientras que los racimos estándar pueden ser regionales o zonales."
+  "optionC": "Cualquiera de los dos modos",
+  "optionD": "Autopilot con una clase de cómputo",
+  "explanation": "Los clústeres GKE Autopilot siempre son regionales, mientras que los clústeres Standard pueden ser regionales o zonales."
  },
  "GCPACE-CMP-027": {
   "question": "En un grupo GKE Standard, ¿cómo se facturan los costos de cálculo de nodos?",
@@ -536,12 +536,12 @@
   "explanation": "En un grupo GKE Standard pagas por la capacidad de nodo, ya sea que los Pods la usen o no."
  },
  "GCPACE-CMP-028": {
-  "question": "Los ganglios del grupo GKE Standard funcionan en un 30% de capacidad. ¿Cuánto de la capacidad del nodo se factura?",
-  "optionA": "30% de ella",
-  "optionB": "Sólo las solicitudes de Pod",
-  "optionC": "70% de ella",
-  "optionD": "Todo",
-  "explanation": "En GKE Standard usted paga por la capacidad de los nodos si Pods lo usa o no, por lo que la capacidad ociosa también se factura."
+  "question": "Los nodos de un clúster GKE Standard funcionan al 30% de su capacidad. ¿Qué parte de la capacidad de nodos se factura?",
+  "optionA": "El 30%",
+  "optionB": "Solo las solicitudes de Pods",
+  "optionC": "El 70%",
+  "optionD": "Toda",
+  "explanation": "En GKE Standard se paga por la capacidad de los nodos, independientemente de si los Pods la utilizan, por lo que también se factura la capacidad ociosa."
  },
  "GCPACE-CMP-029": {
   "question": "Una carga de trabajo necesita Pods que se ejecutan en modo privilegiado. ¿Qué modo GKE les permite?",
@@ -552,20 +552,20 @@
   "explanation": "GKE Autopilot evita Pods privilegiados, mientras que un clúster estándar le permite ejecutar Pods en modo privilegiado."
  },
  "GCPACE-CMP-030": {
-  "question": "¿Cuál de estos es preconfigurado en GKE Autopilot y no puede ser apagado?",
+  "question": "¿Cuál de estas funciones está preconfigurada en GKE Autopilot y no puede desactivarse?",
   "optionA": "Binary Authorization",
-  "optionB": "Nodo auto-reparación",
+  "optionB": "Reparación automática de nodos",
   "optionC": "Backup for GKE",
   "optionD": "Cloud Service Mesh",
-  "explanation": "En GKE Autopilot, auto-aceleración de nodo, auto-reparador de nodo y Shielded GKE Nodes son pre-configurados y no pueden ser apagados."
+  "explanation": "En GKE Autopilot, la actualización automática de nodos, la reparación automática de nodos y Shielded GKE Nodes están preconfiguradas y no pueden desactivarse."
  },
  "GCPACE-CMP-031": {
-  "question": "Se crea un nuevo grupo GKE Standard con ajustes predeterminados. ¿Cuál es el estado de Workload Identity Federation para GKE?",
-  "optionA": "Siempre",
-  "optionB": "No apoyado",
-  "optionC": "Fuera, pero puede encenderse",
-  "optionD": "Encendida, pero puede ser apagada",
-  "explanation": "Workload Identity Federation for GKE está siempre en los clusters Autopilot, pero opcional y apagado por defecto en los clusters Standard."
+  "question": "Se crea un nuevo clúster GKE Standard con los ajustes predeterminados. ¿Cuál es el estado de Workload Identity Federation for GKE?",
+  "optionA": "Siempre activada",
+  "optionB": "No admitida",
+  "optionC": "Desactivada, pero puede activarse",
+  "optionD": "Activada, pero puede desactivarse",
+  "explanation": "Workload Identity Federation for GKE siempre está activada en clústeres Autopilot, pero es opcional y está desactivada de forma predeterminada en clústeres Standard."
  },
  "GCPACE-CMP-032": {
   "question": "Un grupo de nodos de GKE Standard en una sola zona tiene cuatro nodos y el ajuste automático de escala está desactivado. ¿Qué valor de nodeCount necesita setSize para agregar dos nodos?",
@@ -576,28 +576,28 @@
   "explanation": "La API toma el tamaño deseado de el grupo. Añadiendo dos nodos a cuatro requiere un objetivo de 6."
  },
  "GCPACE-CMP-033": {
-  "question": "Un grupo GKE Standard debe ejecutar una carga de trabajo en modo Autopilot. ¿Cómo puede hacerlo?",
-  "optionA": "Autopilot clase de computación",
-  "optionB": "Grupo de nodos de Autopilot",
-  "optionC": "Convertir el cluster entero",
-  "optionD": "Segundo espacio de nombres de Autopilot",
-  "explanation": "Un grupo GKE Standard puede ejecutar cargas de trabajo elegido en modo Autopilot a través de una clase de computación."
+  "question": "Un clúster GKE Standard debe ejecutar una carga de trabajo en modo Autopilot. ¿Cómo puede hacerlo?",
+  "optionA": "Una clase de cómputo de Autopilot",
+  "optionB": "Un grupo de nodos de Autopilot",
+  "optionC": "Convertir todo el clúster",
+  "optionD": "Un segundo espacio de nombres de Autopilot",
+  "explanation": "Un clúster GKE Standard puede ejecutar determinadas cargas de trabajo en modo Autopilot mediante una clase de cómputo."
  },
  "GCPACE-CMP-034": {
-  "question": "Un nuevo grupo GKE mantiene su configuración predeterminada. ¿En qué canal de liberación está inscrito?",
+  "question": "Un clúster nuevo de GKE conserva sus ajustes predeterminados. ¿En qué canal de versiones se inscribe?",
   "optionA": "Rapid",
   "optionB": "Regular",
   "optionC": "Stable",
-  "optionD": "No canal",
-  "explanation": "Los nuevos grupos GKE Autopilot y Standard están inscritos en el canal de liberación regular por defecto."
+  "optionD": "Ningún canal",
+  "explanation": "Los clústeres nuevos de GKE Autopilot y Standard se inscriben de forma predeterminada en el canal de versiones Regular."
  },
  "GCPACE-CMP-035": {
-  "question": "Una mala revisión de Cloud Run está sirviendo tráfico. ¿Qué comando de servicios de gestión de gcloud envía todo el tráfico a revisión api-00007?",
+  "question": "Una revisión defectuosa de Cloud Run recibe tráfico. ¿Qué comando de gcloud run services envía todo el tráfico a la revisión api-00007?",
   "optionA": "update-traffic --to-latest",
   "optionB": "deploy --revision api-00007",
   "optionC": "update-traffic --to-revisions api-00007=100",
   "optionD": "revisions rollback api-00007",
-  "explanation": "Para revertir un servicio de Cloud Run, dirige todo el tráfico a una revisión anterior con gcloud run services update-traffic --to-revisions REVISION=100."
+  "explanation": "Para revertir un servicio de Cloud Run, envía todo el tráfico a una revisión anterior con gcloud run services update-traffic --to-revisions REVISION=100."
  },
  "GCPACE-CMP-036": {
   "question": "Antes de que un Cloud Run reenvíe el tráfico a una revisión anterior, ¿recorrirá los controles de salud del despliegue?",

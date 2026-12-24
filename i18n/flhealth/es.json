@@ -49,7 +49,7 @@
  },
  "FLH-TYP-007": {
   "question": "¿Cómo pueden los empleados pagar primas por cobertura voluntaria de discapacidad ofrecida a través de su lugar de trabajo?",
-  "optionA": "Remuneración de las reclamaciones",
+  "optionA": "Compensación de importes de reclamaciones",
   "optionB": "Reembolsos de prestaciones",
   "optionC": "Deducciones de la nómina de sueldos",
   "optionD": "Transferencias de capital empresarial",
@@ -82,7 +82,7 @@
  "FLH-TYP-011": {
   "question": "¿Quién suele coordinar el tratamiento de un afiliado a una HMO y dirigir sus necesidades médicas habituales?",
   "optionA": "Médico hospitalario",
-  "optionB": "Consultoría médica especialista",
+  "optionB": "Médico especialista consultor",
   "optionC": "Médico de atención primaria",
   "optionD": "Médico de atención urgente",
   "explanation": "Un afiliado a una HMO suele elegir a un médico de atención primaria que coordine su atención. Un examinador de reclamaciones tramita prestaciones, pero no desempeña esta función clínica."
@@ -99,7 +99,7 @@
   "question": "¿Qué servicio sigue cubierto fuera de una red de EPO bajo la descripción DFS de estos planes?",
   "optionA": "Tratamiento de emergencia",
   "optionB": "Examen anual",
-  "optionC": "Consultas especiales",
+  "optionC": "Consulta con un especialista",
   "optionD": "Prueba de detección programada",
   "explanation": "El DFS indica que los servicios de emergencia de una EPO están cubiertos independientemente de si el proveedor pertenece a la red. La atención de rutina normalmente requiere proveedores contratados, salvo que la póliza contemple una excepción."
  },
@@ -128,7 +128,7 @@
   "explanation": "La Publicación 969 permite la atención preventiva antes de alcanzar el deducible mínimo del HDHP. Sus ejemplos incluyen las vacunas infantiles y de adultos."
  },
  "FLH-TYP-017": {
-  "question": "¿Qué acuerdo financia comúnmente las contribuciones de un empleado de salud FSA a través del plan de beneficios del empleador?",
+  "question": "¿Qué acuerdo suele financiar las aportaciones del empleado a una FSA de salud mediante el plan de prestaciones del empleador?",
   "optionA": "Reducción voluntaria de los sueldos",
   "optionB": "Evaluación de la aseguradora",
   "optionC": "Crédito de la cuenta de jubilación",
@@ -163,7 +163,7 @@
   "question": "¿Cuál es el propósito principal del seguro de Medicare Supplement adquirido por un asegurador privado?",
   "optionA": "Pagar la parte de los costos que le corresponde al beneficiario de Medicare Original",
   "optionB": "Reemplazar la cobertura original de Medicare",
-  "optionC": "Prestaciones de custodia rutinarias",
+  "optionC": "Proporcionar prestaciones habituales de cuidados de asistencia personal",
   "optionD": "Establecer elegibilidad para Medicaid",
   "explanation": "Medigap ayuda a pagar la parte del beneficiario de los costos de Medicare Original. Medicare Advantage es una forma alternativa para recibir cobertura de Medicare."
  },
@@ -180,8 +180,8 @@
   "optionA": "Ayuda con preparación de comidas",
   "optionB": "Asistencia para el mantenimiento de la casa",
   "optionC": "Atención de enfermería especializada cubierta",
-  "optionD": "Compañero personal no calificado",
-  "explanation": "DFS describe Medigap como suplemento de pagos de Medicare para cuidados de enfermería cualificados. No proporciona cobertura de atención intermedia o custodia general."
+  "optionD": "Servicios de acompañamiento personal no especializado",
+  "explanation": "El DFS describe Medigap como un complemento a los pagos de Medicare por atención de enfermería especializada. No proporciona cobertura general de atención intermedia ni de cuidados de asistencia personal."
  },
  "FLH-TYP-024": {
   "question": "¿Quién tiene la obligación financiera por las reclamaciones de empleados en un plan de salud autofinanciado de un único empleador?",
@@ -235,13 +235,13 @@
   "question": "¿Qué nivel de atención ayuda principalmente a bañarse y vestirse sin requerir habilidades de enfermería?",
   "optionA": "Atención de enfermería especializada",
   "optionB": "Cuidados de asistencia personal",
-  "optionC": "Atención intermediada de enfermería",
-  "optionD": "Atención aguda en pacientes",
+  "optionC": "Atención intermedia de enfermería",
+  "optionD": "Atención hospitalaria de agudos",
   "explanation": "Los cuidados de asistencia personal ayudan con las actividades de la vida diaria y no requieren que los preste personal de enfermería. La atención especializada implica habilidades de enfermería o rehabilitación."
  },
  "FLH-TYP-031": {
   "question": "Según la guía de consumidores del DFS, ¿qué nivel proporciona atención de enfermería y rehabilitación las 24 horas bajo supervisión médica?",
-  "optionA": "Atención a la custodia",
+  "optionA": "Cuidados de asistencia personal",
   "optionB": "Atención intermedia",
   "optionC": "Atención de enfermería especializada",
   "optionD": "Servicios de acompañantes de rutina",
@@ -249,7 +249,7 @@
  },
  "FLH-TYP-032": {
   "question": "Según la guía de consumidores del DFS, ¿qué nivel proporciona enfermería y rehabilitación bajo supervisión médica durante menos de 24 horas al día?",
-  "optionA": "Atención a la custodia",
+  "optionA": "Cuidados de asistencia personal",
   "optionB": "Atención de enfermería especializada",
   "optionC": "Atención personal no supervisada",
   "optionD": "Atención intermedia",
@@ -395,7 +395,7 @@
   "question": "¿A quién se pagan las prestaciones por fallecimiento de una póliza de salud individual cuando no está vigente ninguna designación de beneficiario en Florida?",
   "optionA": "Tesorería estatal",
   "optionB": "Patrimonio sucesorio del asegurado",
-  "optionC": "Médico asegurado",
+  "optionC": "Médico del asegurado",
   "optionD": "Automáticamente al cónyuge superviviente",
   "explanation": "La disposición de pago de reclamaciones destina las prestaciones por fallecimiento al patrimonio sucesorio del asegurado cuando no hay designación de beneficiario vigente. Un proveedor médico no es el destinatario por defecto."
  },
@@ -477,7 +477,7 @@
   "optionB": "$600",
   "optionC": "$1,050",
   "optionD": "$150",
-  "explanation": "El deducible restante es $600 menos $450, o $150. Gastos cubiertos sujetos a ese deducible primero satisfacer el resto antes de que el porcentaje compartido declarado se aplica."
+  "explanation": "El deducible restante es de $600 menos $450, es decir, $150. Los gastos cubiertos sujetos al deducible deben cubrir primero el importe restante antes de aplicar el porcentaje de reparto de costos establecido."
  },
  "FLH-PRO-021": {
   "question": "¿Qué modalidad de reparto de costos exige pagar un importe fijo en dólares por una consulta médica cubierta, en lugar de un porcentaje?",
@@ -514,7 +514,7 @@
  "FLH-PRO-025": {
   "question": "¿Qué anexo a la póliza puede añadir condiciones o prestaciones al contrato de seguro original?",
   "optionA": "Cláusula adicional",
-  "optionB": "Recibido con primas",
+  "optionB": "Recibo de prima",
   "optionC": "Estado de reclamación",
   "optionD": "Directorio de proveedores",
   "explanation": "El DFS define una cláusula adicional como un anexo que especifica condiciones o prestaciones añadidas. Un recibo registra el pago y no modifica por sí mismo la cobertura."
@@ -536,7 +536,7 @@
   "explanation": "Las normas del Compact permiten la evaluación de suscripción financiera u ocupacional para aumentos futuros sin pruebas de asegurabilidad médica. Eximir de pruebas médicas no garantiza cualquier importe de prestación solicitado."
  },
  "FLH-PRO-028": {
-  "question": "¿Qué característica de la política de discapacidad suspende la obligación de pago del asegurado después de cumplir sus requisitos de discapacidad calificados?",
+  "question": "¿Qué característica de una póliza de incapacidad suspende la obligación de pago del asegurado una vez cumplidos los requisitos de incapacidad que establece la póliza?",
   "optionA": "Opción de compra",
   "optionB": "Cláusula adicional de protección contra la inflación",
   "optionC": "Prestación por ingresos residuales",
@@ -592,7 +592,7 @@
   "explanation": "Un límite máximo de prestaciones de por vida restringe los pagos de la aseguradora durante la vigencia total del contrato. El DFS señala que la ACA prohíbe límites monetarios de por vida sobre las prestaciones esenciales de salud."
  },
  "FLH-PRO-035": {
-  "question": "Bajo la cláusula estándar de la Florida de tiempo de pago, ¿cuántas veces se siguen pagando los beneficios periódicos después de la prueba escrita?",
+  "question": "Según la cláusula estándar de Florida sobre el plazo de pago, ¿con qué frecuencia se pagan las prestaciones periódicas continuas tras presentar la prueba escrita?",
   "optionA": "Semanal",
   "optionB": "Trimestral",
   "optionC": "Mensual",
@@ -850,7 +850,7 @@
  "FLH-UND-007": {
   "question": "Aparte del asegurado adulto, ¿quién debe firmar una solicitud de cobertura de alguien más?",
   "optionA": "Beneficiario contingente",
-  "optionB": "Asistencia médica",
+  "optionB": "Médico especialista tratante",
   "optionC": "Titular de la póliza distinto del asegurado",
   "optionD": "Empleado de nómina del empleador",
   "explanation": "Las normas de solicitud del Insurance Compact incluyen la firma del titular cuando este es distinto del asegurado propuesto. Un beneficiario contingente no firma solo por dicha designación."
@@ -875,7 +875,7 @@
   "question": "Al explicar una póliza entregada, ¿qué sección identifica las afecciones o servicios fuera de la cobertura prometida?",
   "optionA": "Declaraciones",
   "optionB": "Exclusiones",
-  "optionC": "Calendario de beneficios",
+  "optionC": "Tabla de prestaciones",
   "optionD": "Calendario de primas",
   "explanation": "La guía de contratos del DFS identifica las exclusiones como una sección básica de la póliza; su guía de salud destaca la importancia de comprender qué cubre y excluye la póliza. La tabla de prestaciones describe las prestaciones, no los riesgos excluidos."
  },
@@ -1112,12 +1112,12 @@
   "explanation": "El artículo 626.837 de los Estatutos de Florida define el negocio excedente como la parte por encima de los límites aceptados por la aseguradora. El negocio rechazado se refiere a un rechazo de suscripción o a una aceptación de riesgo subestándar."
  },
  "FLH-LAW-024": {
-  "question": "El asegurador de un agente rechaza un riesgo autorizado por razones de subescritura; otro lo acepta. ¿Qué es este negocio?",
+  "question": "La aseguradora de un agente rechaza un riesgo autorizado por motivos de suscripción; otra lo acepta. ¿Cómo se clasifica este negocio?",
   "optionA": "Negocio de renovación",
   "optionB": "Negocio controlado",
   "optionC": "Negocio excedente",
   "optionD": "Negocio rechazado",
-  "explanation": "Los Estatutos de Florida 626.837 incluyen riesgos rechazados por razones de subescritura dentro de negocios rechazados. Exceso de negocios excede los límites del asegurador."
+  "explanation": "El artículo 626.837 de los Estatutos de Florida incluye en el negocio rechazado los riesgos que se rechazan por motivos de suscripción. El negocio excedente, en cambio, supera los límites de la aseguradora."
  },
  "FLH-LAW-025": {
   "question": "Cuando los agentes de seguros de salud intermedian negocios en Florida, ¿qué agente necesita un nombramiento de la aseguradora emisora?",
@@ -1212,16 +1212,16 @@
   "optionA": "Importe de prestación solicitado por el solicitante",
   "optionB": "Deducible de la póliza elegido por el solicitante",
   "optionC": "Fecha de cobertura solicitada",
-  "optionD": "Tratamiento previo solicitado para el abuso doméstico",
+  "optionD": "Tratamiento previo solicitado por motivos de violencia doméstica",
   "explanation": "Los Estatutos de la Florida 626.9541 prohíben la acción adversa basada en tratamientos o reclamaciones anteriores relacionadas con el abuso. Se distinguen las condiciones médicas de si los abusos los causaron."
  },
  "FLH-LAW-037": {
-  "question": "Un asegurador resuelve una reclamación usando una aplicación cambiada en secreto después de la firma. ¿Qué regla está implicada?",
+  "question": "Una aseguradora liquida una reclamación utilizando una solicitud modificada en secreto tras su firma. ¿Qué norma se aplica?",
   "optionA": "Prácticas desleales de liquidación de reclamaciones",
   "optionB": "Reemplazo del seguro coercitivo",
   "optionC": "Categoría de primas discriminatorias",
   "optionD": "Devolución de comisiones no autorizada",
-  "explanation": "Estatutos de Florida 626.9541 prohíbe la liquidación basada en documentos de aplicación o materiales alterados sin el aviso, conocimiento o consentimiento del asegurado."
+  "explanation": "El artículo 626.9541 de los Estatutos de Florida prohíbe liquidar reclamaciones basándose en la solicitud u otros documentos sustanciales alterados sin aviso, conocimiento o consentimiento del asegurado."
  },
  "FLH-LAW-038": {
   "question": "¿Qué deben demostrar las infracciones especificadas de tramitación de reclamaciones en Florida para cumplir el requisito legal de frecuencia?",
@@ -1256,12 +1256,12 @@
   "explanation": "Los Estatutos de Florida 626.9541 prohíben el seguro gratuito como un incentivo en ventas de bienes o servicios relacionados. Su definición incluye ningún cargo adicional identificable."
  },
  "FLH-LAW-042": {
-  "question": "Un asegurador omite deliberadamente una responsabilidad material de su informe financiero. ¿Qué violación se aplica?",
+  "question": "Una aseguradora omite deliberadamente un pasivo sustancial de su informe financiero. ¿Qué infracción se aplica?",
   "optionA": "Declaración falsa sobre las prestaciones de la póliza",
   "optionB": "Declaraciones e inscripciones falsas",
   "optionC": "Prácticas desleales de liquidación de reclamaciones",
   "optionD": "Malversación de las primas recaudadas",
-  "explanation": "Florida Estatutos 626.9541 prohíbe omitir a sabiendas hechos materiales verdaderos de los libros de negocios seguros, informes o declaraciones."
+  "explanation": "El artículo 626.9541 de los Estatutos de Florida prohíbe omitir a sabiendas hechos sustanciales verdaderos de los libros, informes o estados de la actividad aseguradora."
  },
  "FLH-LAW-043": {
   "question": "Una aseguradora paga para que aparezca el nombre de una organización en una póliza de salud. ¿Qué divulgación se exige?",
@@ -1336,12 +1336,12 @@
   "explanation": "El artículo 627.641 de los Estatutos de Florida exige las prestaciones infantiles aplicables desde el nacimiento en la cobertura familiar que reúne los requisitos. Las disposiciones de notificación y primas son independientes."
  },
  "FLH-HLT-004": {
-  "question": "¿Qué condición debe tener los beneficios necesarios para la salud de los recién nacidos de Florida bajo una política familiar calificada?",
+  "question": "¿Qué afección deben incluir las prestaciones de salud obligatorias para recién nacidos de Florida en una póliza familiar que reúna los requisitos?",
   "optionA": "Solo lesiones que ocurren después del alta",
   "optionB": "Sólo enfermedades que comienzan después de la inscripción",
   "optionC": "Gastos rutinarios del parto de la madre",
   "optionD": "Defectos congénitos diagnosticados médicamente",
-  "explanation": "Los Estatutos de la Florida 627.641 incluyen defectos congénitos, anomalías de nacimiento y prematuros. La regla no define las prestaciones de maternidad de la madre."
+  "explanation": "El artículo 627.641 de los Estatutos de Florida incluye defectos congénitos, anomalías del nacimiento y prematuridad. La norma no define las prestaciones de maternidad de la madre."
  },
  "FLH-HLT-005": {
   "question": "No se presenta el aviso de nacimiento en el plazo especificado por una póliza familiar de salud de Florida. ¿Qué ajuste de prima puede hacer la aseguradora?",
@@ -1467,7 +1467,7 @@
   "question": "¿Qué regla de marketing de Medigap aborda un correo disfrazado como una encuesta neutral de interés público?",
   "optionA": "Divulgación de la relación de reclamaciones del asegurador",
   "optionB": "Entrega de primas anuales de renovación",
-  "optionC": "Entrega de la forma de prueba de pérdidas de la política",
+  "optionC": "Entrega del formulario de prueba de pérdida de la póliza",
   "optionD": "Divulgación de la finalidad de promover la contratación de seguros",
   "explanation": "El artículo 627.6743 de los Estatutos de Florida prohíbe la comercialización que no revele de manera visible su propósito de promover la contratación de seguros y el contacto previsto por el agente o la aseguradora."
  },
@@ -1533,7 +1533,7 @@
   "optionB": "Diez días",
   "optionC": "Veinte días",
   "optionD": "Treinta días",
-  "explanation": "Los Estatutos de la Florida 627.94073 requieren al menos 30 días después de la primera prima. La política continúa en vigor durante ese período de gracia."
+  "explanation": "El artículo 627.94073 de los Estatutos de Florida exige un período de gracia de al menos 30 días para el pago de cualquier prima posterior a la primera. La póliza permanece en vigor durante ese período."
  },
  "FLH-HLT-029": {
   "question": "El impago de primas provocó la caducidad de una póliza de cuidados a largo plazo debido al deterioro cognitivo. ¿Qué remedio prevé la ley de Florida?",

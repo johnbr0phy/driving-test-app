@@ -651,216 +651,216 @@
    "explanation": "Una señal, unas pocas palabras al final de una instrucción, predispone al modelo a continuar en el formato deseado, como una lista con viñetas."
   },
   "AI901-T2-011": {
-   "stem": "Un desarrollador debe elegir un modelo para un chatbot de receipt escaneado que responda a preguntas sobre la foto que un usuario carga. ¿Qué capacidad debe tener el modelo?",
+   "stem": "Un desarrollador debe elegir un modelo para un chatbot de recibos escaneados que responde preguntas sobre la fotografía cargada por el usuario. ¿Qué capacidad debe tener el modelo?",
    "options": [
-    "Introducción de imagen",
-    "Incrustaciones de texto",
-    "SUMEN DE SUMEN DE SUS",
+    "Entrada de imágenes",
+    "Representaciones vectoriales de texto",
+    "Síntesis de voz",
     "Generación de imágenes"
    ],
-   "explanation": "Para responder a preguntas sobre una foto subida, el modelo debe aceptar imágenes como entrada, un modelo de visión habilitado o multimodal. Generación de imágenes crea imágenes, no las lee."
+   "explanation": "Para responder preguntas sobre una fotografía cargada, el modelo debe aceptar imágenes como entrada, es decir, un modelo con capacidades de visión o multimodal. La generación de imágenes crea imágenes, no las lee."
   },
   "AI901-T2-012": {
-   "stem": "Un agente responde a preguntas fuera del tema sobre deportes cuando sólo debe ayudar con las reservas de viajes. ¿Qué debe cambiar primero?",
+   "stem": "Un agente responde preguntas sobre deportes fuera de tema cuando debería ayudar únicamente con reservas de viajes. ¿Qué debe cambiarse primero?",
    "options": [
-    "Número de versión del agente",
-    "Tipo de despliegue",
-    "El punto final del proyecto",
-    "Instrucciones del agente"
+    "El número de versión del agente",
+    "El tipo de implementación",
+    "El punto de conexión del proyecto",
+    "Las instrucciones del agente"
    ],
-   "explanation": "Las instrucciones definen el papel y los límites de un agente. Aprisionarlos para decir que sólo ayuda con las reservas de viajes es la primera solución."
+   "explanation": "Las instrucciones definen el rol del agente y sus límites. Precisarlas para indicar que solo ayuda con reservas de viajes es la primera medida."
   },
   "AI901-T2-013": {
-   "stem": "Un equipo añade soporte y capciones para lectores de pantalla a su asistente de inteligencia artificial para que más personas puedan utilizarlo. ¿Qué principio responsable de inteligencia artificial refleja esto?",
+   "stem": "Un equipo incorpora compatibilidad con lectores de pantalla y subtítulos a su asistente de IA para que más personas puedan utilizarlo. ¿Qué principio de IA responsable refleja?",
    "options": [
     "Inclusión",
     "Transparencia",
     "Confiabilidad y seguridad",
     "Equidad"
    ],
-   "explanation": "La inclusión significa que AI debe empoderar y involucrar a todos, incluyendo a personas con discapacidad. Las características de accesibilidad como capciones y soporte de lector de pantalla son un ejemplo directo."
+   "explanation": "La inclusión significa que la IA debe permitir la participación y empoderar a todas las personas, incluidas las que tienen discapacidades. Las funciones de accesibilidad, como subtítulos y compatibilidad con lectores de pantalla, son un ejemplo directo."
   },
   "AI901-T2-014": {
-   "stem": "Una aplicación registra la pregunta hablada del cliente y debe responder en el discurso. Usando el diseño de voz cascada, ¿cuál es el orden de pasos?",
+   "stem": "Una aplicación graba la pregunta hablada de un cliente y debe responder con voz. Si utiliza el diseño de voz en cascada, ¿cuál es el orden de los pasos?",
    "options": [
-    "Un modelo de texto, reconocimiento de discursos, luego traducción",
-    "Traducción de palabras, luego generación de imagen",
-    "Reconocimiento de discurso, un modelo de texto, luego síntesis de discursos",
-    "síntesis de discurso, un modelo de texto, luego reconocimiento de discurso"
+    "Un modelo de texto, reconocimiento de voz y luego traducción",
+    "Traducción de voz y después generación de imágenes",
+    "Reconocimiento de voz, un modelo de texto y después síntesis de voz",
+    "Síntesis de voz, un modelo de texto y después reconocimiento de voz"
    ],
-   "explanation": "En el diseño cascada, el audio de llamada pasa por el reconocimiento del discurso, un modelo de texto razones sobre la transcripción, y la síntesis del discurso habla la respuesta."
+   "explanation": "En el diseño en cascada, el audio de la persona pasa por el reconocimiento de voz, un modelo de texto razona sobre la transcripción y la síntesis de voz pronuncia la respuesta."
   },
   "AI901-T2-015": {
-   "stem": "Un correo recibe PDFs mixtos: facturas, recibos y contratos. ¿Qué capacidad de Entendimiento de Contenidos los clasifica primero para que cada uno vaya al analizador correcto?",
+   "stem": "Un servicio de correspondencia recibe archivos PDF de distintos tipos: facturas, recibos y contratos. ¿Qué capacidad de Content Understanding los clasifica primero para que cada uno se dirija al analizador adecuado?",
    "options": [
     "Clasificación",
     "Generación de imágenes",
-    "Texto al discurso",
+    "Texto a voz",
     "Fundamentación"
    ],
-   "explanation": "Clasificación categoriza los documentos por tipo antes de enrutarlos al analizador de coincidencia para la extracción. La segmentación también puede dividir un archivo en sus documentos separados."
+   "explanation": "La clasificación organiza los documentos por tipo antes de dirigirlos al analizador correspondiente para la extracción. La segmentación también permite dividir un archivo en documentos separados."
   },
   "AI901-T2-016": {
-   "stem": "Coincide cada requisito para la función de discurso que necesita.",
+   "stem": "Relaciona cada requisito con la función de voz que necesita.",
    "rows": [
-    "Dar una charla en vivo en español subtítulos mientras el altavoz utiliza inglés",
-    "Convierta llamadas de soporte grabadas en transcripciones de búsqueda",
-    "Lea un libro electrónico en voz alta como un audiolibro"
+    "Mostrar subtítulos en español de una charla en directo cuyo orador habla inglés",
+    "Convertir llamadas grabadas de soporte en transcripciones que permitan búsqueda",
+    "Leer un libro electrónico en voz alta como audiolibro"
    ],
    "columns": [
-    "Discurso al texto",
-    "Texto al discurso",
+    "Voz a texto",
+    "Texto a voz",
     "Traducción de voz"
    ],
-   "explanation": "Convertir texto en audio es texto en discurso. Convertir el discurso en otro idioma es la traducción del discurso. Producir las transcripciones de las grabaciones es el discurso a texto."
+   "explanation": "Convertir texto en audio es texto a voz. Convertir voz de un idioma a otro es traducción de voz. Producir transcripciones de grabaciones es voz a texto."
   },
   "AI901-T2-017": {
-   "stem": "En el Python quickstart, ¿qué propiedad del objeto de respuesta contiene el texto de respuesta del modelo?",
+   "stem": "En el inicio rápido de Python, ¿qué propiedad del objeto de respuesta contiene el texto de respuesta del modelo?",
    "options": [
     "status_code",
     "output_text",
     "deployment_name",
     "input_tokens"
    ],
-   "explanation": "Después de openai.responses.create(...), la muestra imprime response.output_text para mostrar el texto generado."
+   "explanation": "Después de openai.responses.create(...), el ejemplo imprime response.output_text para mostrar el texto generado."
   },
   "AI901-T2-018": {
-   "stem": "Un hospital de la UE necesita de los instrucciones y respuestas procesados sólo dentro de la UE, con facturación por pago. ¿Qué tipo de implementación se ajusta?",
+   "stem": "Un hospital de la UE necesita procesar instrucciones y respuestas únicamente en la UE, con facturación por token. ¿Qué tipo de implementación encaja?",
    "options": [
     "Global Provisioned",
     "Global Batch",
     "Data Zone Standard",
     "Global Standard"
    ],
-   "explanation": "Data Zone Standard procesa datos sólo dentro de una zona de datos definida por Microsoft (US, UE o APAC) con facturación por pago por token. Los tipos globales pueden procesar datos en cualquier región Azure."
+   "explanation": "Data Zone Standard procesa datos únicamente dentro de una zona de datos definida por Microsoft (EE. UU., UE o APAC), con facturación por token. Los tipos Global pueden procesar datos en cualquier región de Azure."
   },
   "AI901-T2-019": {
-   "stem": "Una aplicación cliente envía una pregunta y luego un seguimiento a un agente. ¿Qué permite al agente responder el seguimiento en contexto?",
+   "stem": "Una aplicación cliente envía una pregunta y luego otra relacionada a un agente. ¿Qué permite al agente responder a la segunda teniendo en cuenta el contexto?",
    "options": [
-    "Creación de una nueva versión de agente para el seguimiento",
-    "Añadiendo el seguimiento de las instrucciones del agente",
-    "Llamando a get_openai_client otra vez antes del seguimiento",
-    "Enviar ambas peticiones en la misma conversación"
+    "Crear una nueva versión de agente para la segunda pregunta",
+    "Agregar la segunda pregunta a las instrucciones del agente",
+    "Volver a llamar a get_openai_client antes de la segunda pregunta",
+    "Enviar ambas solicitudes en la misma conversación"
    ],
-   "explanation": "Una conversación almacena la historia. La muestra crea una con conversations.create() y pasa su id en cada llamada responses.create."
+   "explanation": "Una conversación almacena el historial. El ejemplo crea una conversación con conversations.create() y pasa su id en cada llamada a responses.create."
   },
   "AI901-T2-020": {
-   "stem": "Una solicitud de edición de imágenes incluye una máscara para marcar el área para cambiar. ¿Qué debe ser verdad de la máscara?",
+   "stem": "Una solicitud de edición de imagen contiene una máscara para marcar la zona que debe modificarse. ¿Qué condición debe cumplir la máscara?",
    "options": [
-    "Es un JPEG a la mitad del tamaño de la imagen",
-    "Es una lista de texto de números de píxel",
-    "Es un archivo WEBP con una frontera transparente alrededor del área de edición",
-    "Es un PNG que coincide con las dimensiones de la imagen de entrada"
+    "Ser un JPEG de la mitad del tamaño de la imagen",
+    "Ser una lista textual de números de píxeles",
+    "Ser un archivo WEBP con un borde transparente alrededor del área de edición",
+    "Ser un PNG que coincida con las dimensiones de la imagen de entrada"
    ],
-   "explanation": "Para ediciones con inpinión, la máscara debe ser un PNG con las mismas dimensiones que la imagen de entrada."
+   "explanation": "En ediciones de relleno (inpainting), la máscara debe ser un PNG con las mismas dimensiones que la imagen de entrada."
   },
   "AI901-T2-021": {
-   "stem": "¿Qué dos acciones apoyan el principio de transparencia en una aplicación de IA generativa? (Elija dos.)",
+   "stem": "¿Qué dos medidas respaldan el principio de transparencia en una aplicación de IA generativa? (Elige dos opciones).",
    "options": [
-    "Documentando lo que el sistema puede y no puede hacer bien",
-    "Decir a los usuarios que están hablando con un sistema AI",
-    "Cifrar la historia de chat en reposo",
-    "Ejecutando el modelo en dos regiones de Azure por falla"
+    "Documentar lo que el sistema puede y no puede hacer bien",
+    "Informar a los usuarios de que hablan con un sistema de IA",
+    "Cifrar el historial de chat en reposo",
+    "Ejecutar el modelo en dos regiones de Azure para conmutación por error"
    ],
-   "explanation": "La transparencia cubre la apertura de que la IA está en uso y ayudando a las personas a comprender sus capacidades y límites. La cifración apoya la privacidad y la seguridad, y el funcionamiento en dos regiones es compatible con la fiabilidad."
+   "explanation": "La transparencia consiste en comunicar abiertamente que se utiliza IA y ayudar a las personas a entender sus capacidades y limitaciones. El cifrado favorece la privacidad y seguridad; la ejecución en dos regiones favorece la confiabilidad."
   },
   "AI901-T2-022": {
-   "stem": "Un equipo de marketing quiere cambiar sólo el cielo en una foto de producto describiendo el nuevo cielo. ¿Qué operación de generación de imágenes encaja?",
+   "stem": "Un equipo de marketing quiere cambiar solo el cielo de una fotografía de producto describiendo el nuevo cielo. ¿Qué operación de generación de imágenes encaja?",
    "options": [
-    "Clasifique el tema principal de la foto",
-    "Editar la imagen usando un instrucción y una máscara",
-    "Ejecutar OCR en la foto",
-    "Generar una nueva imagen del instrucción solo"
+    "Clasificar el sujeto principal de la fotografía",
+    "Editar la imagen con una instrucción y una máscara",
+    "Ejecutar OCR sobre la fotografía",
+    "Generar una imagen nueva solo a partir de la instrucción"
    ],
-   "explanation": "Las operaciones de edición de imágenes toman una imagen existente y un instrucción, con una máscara opcional que marca el área para cambiar (infiltrar). Generar desde un solo instrucción haría una imagen completamente nueva."
+   "explanation": "Las operaciones de edición reciben una imagen existente y una instrucción, con una máscara opcional que marca la zona que se modificará (inpainting). Generar a partir de una instrucción solamente crearía una imagen completamente nueva."
   },
   "AI901-T2-023": {
-   "stem": "Un cliente de chat debe recordar giros anteriores para que un seguimiento como \"¿Y cuál es la capital?\" tiene sentido. ¿Qué utiliza el rápido comienzo para mantener esa historia?",
+   "stem": "Un cliente de chat debe recordar los turnos anteriores para que una pregunta de seguimiento como «¿Y cuál es la capital?» tenga sentido. ¿Qué utiliza el inicio rápido para conservar ese historial?",
    "options": [
-    "Una nueva versión de agente para cada seguimiento",
-    "Una conversación, pasada por su id a cada llamada responses.create",
+    "Una versión nueva del agente para cada pregunta de seguimiento",
+    "Una conversación cuyo id se pasa a cada llamada a responses.create",
     "Un mensaje del sistema reescrito en cada turno",
-    "Un mayor valor de tokens de salida max"
+    "Un valor mayor del máximo de tokens de salida"
    ],
-   "explanation": "La muestra crea una conversación con openai.conversations.create() y pasa conversación=conversation.id a cada llamada, por lo que el seguimiento es contestado con los giros anteriores en mente."
+   "explanation": "El ejemplo crea una conversación con openai.conversations.create() y pasa conversation=conversation.id a cada llamada, de modo que la pregunta de seguimiento se responda teniendo en cuenta los turnos anteriores."
   },
   "AI901-T2-024": {
-   "stem": "Un equipo aumenta la temperatura y baja top_p al mismo tiempo, y la salida se hace difícil de predecir. ¿Qué recomienda Microsoft?",
+   "stem": "Un equipo aumenta temperature y reduce top_p al mismo tiempo, y la salida se vuelve difícil de predecir. ¿Qué recomienda Microsoft?",
    "options": [
-    "Cambiar la temperatura o top_p, pero no ambos a la vez",
-    "Siempre se establece ambos al mismo valor",
-    "Aumenten ambos juntos para que el efecto sea más fácil de ver",
-    "Establecer la temperatura a 0 y top_p a 1 para texto creativo"
+    "Cambiar temperature o top_p, pero no ambas a la vez",
+    "Establecer siempre ambas en el mismo valor",
+    "Aumentar ambas juntas para que el efecto sea más fácil de observar",
+    "Establecer temperature en 0 y top_p en 1 para texto creativo"
    ],
-   "explanation": "Temperatura y top_p controlan aleatoriedad, de diferentes maneras. La guía es ajustar uno de los dos a la vez para que pueda ver el efecto."
+   "explanation": "Temperature y top_p controlan la aleatoriedad de diferentes maneras. La recomendación es ajustar uno de los dos parámetros a la vez para poder observar su efecto."
   },
   "AI901-T2-025": {
-   "stem": "Un agente a veces llama la herramienta equivocada. ¿Cuál capacidad de Foundry le permite inspeccionar cada llamada modelo e invocación de herramientas para ver por qué?",
+   "stem": "Un agente llama a veces a la herramienta incorrecta. ¿Qué capacidad de Foundry permite inspeccionar cada llamada al modelo e invocación de herramientas para ver por qué?",
    "options": [
-    "Procesamiento de zonas de datos",
-    "Contenido Entender la segmentación",
-    "Agente rastreo",
-    "Trascripción de lotes"
+    "Procesamiento Data Zone",
+    "Segmentación de Content Understanding",
+    "Seguimiento de agentes (tracing)",
+    "Transcripción por lotes"
    ],
-   "explanation": "El rastreo muestra cada llamada modelo, invocación de herramientas y decisión que el agente tomó, que es cómo se descubre por qué eligió una herramienta."
+   "explanation": "El seguimiento muestra cada llamada al modelo, invocación de herramientas y decisión tomada por el agente, lo que permite averiguar por qué eligió una herramienta."
   },
   "AI901-T2-026": {
-   "stem": "Coincide con cada requisito de aplicación a la función Azure Language que se ajuste a ella.",
+   "stem": "Relaciona cada requisito de una aplicación con la función de Azure Language que encaja.",
    "rows": [
-    "Encontrar fechas, personas y lugares en el texto de noticias sin entrenamiento",
-    "Obtenga si un usuario quiere reservar, cancelar o cambiar un vuelo",
-    "Extraiga los propios números de piezas y términos de contrato de la empresa"
+    "Encontrar fechas, personas y lugares en noticias sin entrenamiento",
+    "Determinar si un usuario quiere reservar, cancelar o cambiar un vuelo",
+    "Extraer números de pieza y términos contractuales propios de la empresa"
    ],
    "columns": [
     "NER personalizado",
-    "NER predefinido",
-    "Comprensión del idioma conversacional"
+    "NER preconfigurado",
+    "Comprensión del lenguaje conversacional"
    ],
-   "explanation": "NER construido con anterioridad encuentra tipos de entidad estándar sin entrenamiento. NER personalizado aprende sus propias categorías de entidad de texto etiquetado. CLU predice la intención de una pronunciación."
+   "explanation": "El NER preconfigurado encuentra tipos de entidades estándar sin entrenamiento. El NER personalizado aprende tus propias categorías de entidades a partir de textos etiquetados. CLU predice la intención de una expresión."
   },
   "AI901-T2-027": {
-   "stem": "Un centro de llamadas quiere un resumen, el principal problema del callador y el sentimiento de cada llamada grabada. ¿Qué herramienta encaja?",
+   "stem": "Un centro de llamadas quiere obtener un resumen, el problema principal de la persona que llama y el sentimiento de cada llamada grabada. ¿Qué herramienta encaja?",
    "options": [
-    "Extracción de frases clave Azure Language en el archivo de audio",
-    "transcripción de lotes Azure Speech solo",
-    "Contenido Comprensión con un analizador de audio",
-    "Un modelo de integración"
+    "Extracción de frases clave de Azure Language en el archivo de audio",
+    "Solo transcripción por lotes de Azure Speech",
+    "Content Understanding con un analizador de audio",
+    "Una implementación de modelo de representación vectorial"
    ],
-   "explanation": "La analítica pos-call es un escenario de comprensión de contenidos: transscribe audio y genera o clasifica campos como resumen, edición y sentimiento."
+   "explanation": "El análisis posterior a una llamada es un caso de uso de Content Understanding: transcribe audio y genera o clasifica campos como el resumen, el problema y el sentimiento."
   },
   "AI901-T2-028": {
-   "stem": "Una empresa de medios quiere una descripción de cada escena, las palabras habladas y los momentos clave de su biblioteca de vídeo. ¿Qué tipo de carga de trabajo de AI es este?",
+   "stem": "Una empresa de medios quiere una descripción de cada escena, las palabras pronunciadas y los momentos clave de su biblioteca de videos. ¿Qué tipo de carga de trabajo de IA es esta?",
    "options": [
-    "Análisis de las tensiones de los comentarios de los espectadores",
+    "Análisis de sentimiento de comentarios de espectadores",
     "Generación de imágenes",
-    "Extracción de información desde vídeo",
-    "Texto a la síntesis de discurso"
+    "Extracción de información a partir de video",
+    "Síntesis de texto a voz"
    ],
-   "explanation": "Extracción de transcripciones, descripciones de escenas y momentos clave del vídeo es la extracción de información a través de contenido audiovisual y visual, que Content Understanding admite para vídeo."
+   "explanation": "Extraer transcripciones, descripciones de escenas y momentos clave de un video es extracción de información de contenido sonoro y visual, que Content Understanding admite para video."
   },
   "AI901-T2-029": {
-   "stem": "Coincide cada instrucción a la técnica que utiliza.",
+   "stem": "Relaciona cada instrucción con la técnica que utiliza.",
    "rows": [
-    "Regrese cada hallazgo en el formato BEHAVIOR(\"reason\")",
-    "Primera lista de las reclamaciones fácticas, luego escriba una consulta de búsqueda para cada reclamación",
-    "Respuesta sólo del siguiente texto manual del producto"
+    "Devuelve cada hallazgo en el formato BEHAVIOR(\"reason\")",
+    "Primero enumera las afirmaciones fácticas y luego escribe una consulta de búsqueda para cada una",
+    "Responde únicamente a partir del siguiente texto del manual del producto"
    ],
    "columns": [
-    "Rompe la tarea",
-    "Especifique la estructura de salida",
-    "Proporcionar contexto de tierra"
+    "Dividir la tarea",
+    "Especificar la estructura de salida",
+    "Proporcionar contexto de fundamentación"
    ],
-   "explanation": "El trabajo de dividir en pasos está descomponiendo la tarea. Pedir un formato de conjunto está especificando la estructura de salida. Proporcionar texto fuente para responder desde es la base."
+   "explanation": "Separar el trabajo en pasos consiste en dividir la tarea. Solicitar un formato establecido es especificar la estructura de salida. Proporcionar texto de una fuente del cual responder es fundamentar la respuesta."
   },
   "AI901-T2-030": {
-   "stem": "Un sistema de inteligencia artificial inscribe las reclamaciones de seguro como posible fraude. ¿Cuál diseño mejor sigue el principio de rendición de cuentas?",
+   "stem": "Un sistema de IA marca reclamaciones de seguros como posibles fraudes. ¿Qué diseño se ajusta mejor al principio de responsabilidad?",
    "options": [
-    "Una persona capacitada examina cada bandera antes de que se deniegue una reclamación",
-    "Sólo el equipo de ciencia de datos puede ver las banderas",
-    "Las reclamaciones insignias con alta confianza se niegan automáticamente",
-    "El modelo se vuelve a entrenar nocturnamente en las nuevas afirmaciones"
+    "Una persona capacitada revisa cada alerta antes de denegar una reclamación",
+    "Solo el equipo de ciencia de datos puede ver las alertas",
+    "Las reclamaciones marcadas con confianza alta se deniegan automáticamente",
+    "El modelo vuelve a entrenarse cada noche con las reclamaciones más recientes"
    ],
-   "explanation": "La rendición de cuentas significa que AI no es la autoridad final en decisiones que afectan la vida de las personas y que los humanos mantienen un control significativo. Un paso de revisión humana antes de la negación mantiene a una persona contestable para la decisión."
+   "explanation": "La responsabilidad significa que la IA no tiene la autoridad definitiva sobre decisiones que afectan a las vidas de las personas y que los humanos conservan un control efectivo. Una revisión humana antes de denegar una reclamación mantiene a una persona como responsable de la decisión."
   },
   "AI901-T2-031": {
    "stem": "Coincide cada característica de una aplicación de adopción de mascotas a la capacidad que necesita.",

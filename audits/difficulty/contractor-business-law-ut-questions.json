@@ -1,8 +1,8 @@
 {
-  "author": "ut-bank-author",
-  "novice": "ut-novice-reader",
-  "choices": "ut-options-reader",
-  "reviewer": "ut-subject-reviewer",
+  "author": "ut-bank-author, writer-contractor-ms-sc-ut",
+  "novice": "ut-novice-reader, novice-contractor-r1, novice-contractor-r2, novice-contractor-r3",
+  "choices": "ut-options-reader, choices-contractor-r1, choices-contractor-r2, choices-contractor-r3",
+  "reviewer": "ut-subject-reviewer, subject-contractor-ms-sc-ut, subject-contractor-va-ga, subject-contractor-final",
   "items": {
     "CBLUT-UTORG-001": {
       "mistakes": {
@@ -782,6 +782,383 @@
       "novice": "knowledge",
       "rule": "Must know the 4 to 1 ladder angle (20 / 4 = 5 feet).",
       "pick": 2,
+      "why": "G"
+    },
+    "CBLUT-UTLIC-011": {
+      "mistakes": {
+        "0": "Confuses it with the separate five-hour business and law course.",
+        "1": "Thinks the course is little more than the six-hour continuing education requirement.",
+        "2": "Counts only the 15 hours of financial responsibility instruction inside the course."
+      },
+      "defence": "",
+      "revision": "4da88ac500c46e11ae6dea134a213b5af23aa728e6cfbdcf94781df052ef7cd0",
+      "novice": "knowledge",
+      "rule": "The hour length of the general pre-license course.",
+      "pick": 3,
+      "why": "G"
+    },
+    "CBLUT-UTLIC-012": {
+      "mistakes": {
+        "0": "Uses the three core or live hours from the continuing education rule.",
+        "2": "Assumes the class fills an eight-hour day.",
+        "3": "Assumes the class runs over a two-day weekend."
+      },
+      "defence": "",
+      "revision": "3d7ff5b88ecbf78cbd822df083d244834ae977b8f3f576bcf6753640d2b6127e",
+      "novice": "knowledge",
+      "rule": "The length of the separate business and law course; the other course question gives no total to subtract from.",
+      "pick": 0,
+      "why": "G"
+    },
+    "CBLUT-UTLIC-013": {
+      "mistakes": {
+        "0": "Uses the one-hour topic requirement for landscape contractors.",
+        "1": "Uses the two-hour requirement for contractors who install backflow preventers.",
+        "3": "Thinks a majority of the six hours must be in the trade."
+      },
+      "defence": "",
+      "revision": "cc3b3a8cc3c7e961663b073d35b7629e6f0ce45583402386cc34ea7877046c87",
+      "novice": "knowledge",
+      "rule": "The number of core trade hours within HVAC continuing education.",
+      "pick": 1,
+      "why": "G"
+    },
+    "CBLUT-UTLIC-014": {
+      "mistakes": {
+        "0": "Thinks a retake only depends on an open seat at the test center.",
+        "1": "Assumes the one-week wait common for other computer-based tests.",
+        "2": "Assumes a two-week wait for score processing."
+      },
+      "defence": "",
+      "revision": "045ea059a7774a13b51186aa445d0ab958532486305b1a303962fb0086ab1900",
+      "novice": "knowledge",
+      "rule": "The waiting period before a first retake of the business and law exam.",
+      "pick": 0,
+      "why": "G"
+    },
+    "CBLUT-UTLIC-015": {
+      "mistakes": {
+        "0": "Thinks a qualifier belongs to one company only.",
+        "1": "Thinks a qualifier may add only one affiliated company.",
+        "3": "Reads the bar on more than three as starting after a fourth licensee."
+      },
+      "defence": "",
+      "revision": "4934165b80f7b275096e9bb72d93c7354417dfff62ceaa842a1750730d78763e",
+      "novice": "knowledge",
+      "rule": "The limit on how many licensees one person may qualify.",
+      "pick": 1,
+      "why": "G"
+    },
+    "CBLUT-UTLIC-016": {
+      "mistakes": {
+        "0": "Thinks one main trade and one companion trade is the limit.",
+        "2": "Counts the extra license a holder may apply for without knowing one must be surrendered.",
+        "3": "Thinks a firm may hold as many specialties as it can staff."
+      },
+      "defence": "",
+      "revision": "3a87209ed24dde9bc3c6e60f37857be9118a4b6e2f64b7fe381dff1730bdb1cc",
+      "novice": "knowledge",
+      "rule": "The usual cap on specialty licenses held by one firm.",
+      "pick": 0,
+      "why": "G"
+    },
+    "CBLUT-UTLIC-017": {
+      "mistakes": {
+        "0": "Thinks the license is just above the small-job handyman exemption.",
+        "1": "Applies the cap to labor alone and halves the project figure.",
+        "3": "Assumes a light commercial remodeler can take jobs up to six figures."
+      },
+      "defence": "",
+      "revision": "26579f48c572b04088458c7da9dff8d46145169266ab5fe208f67a6dd710cfc0",
+      "novice": "knowledge",
+      "rule": "The job value ceiling of the nonstructural remodeling license.",
+      "pick": 2,
+      "why": "G"
+    },
+    "CBLUT-UTLIC-018": {
+      "mistakes": {
+        "0": "Thinks incidental means only a trivial 5% of the price.",
+        "2": "Confuses it with the 20% figure used for reduced qualifier hours and qualifier ownership.",
+        "3": "Thinks up to a quarter of the job can still be secondary work."
+      },
+      "defence": "",
+      "revision": "b6186d87422bdee6d7ffb9b93eb0084e8897e41353ec0be2b1b239873384be26",
+      "novice": "knowledge",
+      "rule": "The percentage limit on incidental work in another trade.",
+      "pick": 2,
+      "why": "G"
+    },
+    "CBLUT-UTLIC-019": {
+      "mistakes": {
+        "0": "Thinks one eight-hour day a week meets the rule.",
+        "2": "Assumes a qualifier must work at least half-time.",
+        "3": "Assumes a qualifier must be a full-time employee."
+      },
+      "defence": "",
+      "revision": "911e4515812a74378657894af486564f47074f3fac0c4fc183b76ffe631b5804",
+      "novice": "knowledge",
+      "rule": "How qualifier minimum hours scale with a firm of six full-time workers.",
+      "pick": 2,
+      "why": "G"
+    },
+    "CBLUT-UTLIC-020": {
+      "mistakes": {
+        "0": "Uses the 10-day period for reporting a change of address or qualifier.",
+        "1": "Assumes the insurer's certificate must follow within about two weeks.",
+        "3": "Uses the 60 days a license stays in force after its qualifier leaves."
+      },
+      "defence": "",
+      "revision": "b25c512903d61adae59612845c7eeb4df6eea48a4291e4cb4658315790ac915e",
+      "novice": "knowledge",
+      "rule": "The deadline for producing proof of insurance to a homeowner with a claim.",
+      "pick": 2,
+      "why": "G"
+    },
+    "CBLUT-UTLIC-021": {
+      "mistakes": {
+        "0": "Thinks the exception covers only houses and duplexes.",
+        "2": "Assumes a small apartment house of six units still counts as light residential work.",
+        "3": "Assumes any low-rise apartment building falls within the residential exception."
+      },
+      "defence": "",
+      "revision": "6c26d21b96546ef4390f63dd372590b28993fbfa68947b2adef6756e18298578",
+      "novice": "knowledge",
+      "rule": "Needs the unit limit on a general building contractor doing mechanical work with its own licensed tradespeople; 2, 4, 6 and 8 units are all plausible cut-offs.",
+      "pick": 1,
+      "why": "K"
+    },
+    "CBLUT-UTLIC-022": {
+      "mistakes": {
+        "1": "Takes a quarter of the firm's hours instead of 20%.",
+        "2": "Applies the normal 12-hour minimum and misses the reduction for a small firm.",
+        "3": "Thinks the qualifier must supply half of the firm's hours."
+      },
+      "defence": "",
+      "revision": "9443aa519477283c0e103d6a63543d86f289381f1747dd4301218c644f4c0d3b",
+      "novice": "knowledge",
+      "rule": "The qualifier's minimum weekly hours when the firm's total work is 40 hours.",
+      "pick": 3,
+      "why": "G"
+    },
+    "CBLUT-UTLIC-023": {
+      "mistakes": {
+        "0": "Thinks the carpet exemption reaches every floor covering, including tile.",
+        "2": "Thinks interior work that bears no load is outside licensing.",
+        "3": "Thinks painting is unlicensed surface work, like the exempt wallpaper hanging."
+      },
+      "defence": "",
+      "revision": "dfaa77a1da10c97b876ff6057804f0730348494eeede700a5e677f78df77fc5b",
+      "novice": "knowledge",
+      "rule": "Which trades Utah leaves unlicensed; carpet and painting both look harmless to a layperson.",
+      "pick": 3,
+      "why": "S"
+    },
+    "CBLUT-UTLIC-024": {
+      "mistakes": {
+        "1": "Uses the 10% voting interest that triggers a background check.",
+        "2": "Uses the 20% ownership needed for a qualifier paid by distributions.",
+        "3": "Thinks anyone below a quarter share is treated as an employee."
+      },
+      "defence": "",
+      "revision": "3c06d4d1b589cdbf42573c81c95859f2426d275b3e3bb6c0eaa9c55b7ee0572e",
+      "novice": "knowledge",
+      "rule": "The ownership percentage below which a partner must be covered for unemployment.",
+      "pick": 2,
+      "why": "G"
+    },
+    "CBLUT-UTLIC-025": {
+      "mistakes": {
+        "0": "Uses the one hour of energy conservation education.",
+        "1": "Uses the two hours of backflow education required of some specialty contractors.",
+        "3": "Thinks only one of the six hours may be professional education."
+      },
+      "defence": "",
+      "revision": "8740d958215520bf83b12bf3e0b33bcd7872546a390c05bcfdc1b163e97c3457",
+      "novice": "knowledge",
+      "rule": "Needs the core-subject share of the Utah CE requirement; the stem gives no total, so 1, 2, 3 and 5 hours cannot be reasoned out.",
+      "pick": 1,
+      "why": "G"
+    },
+    "CBLUT-UTLIC-026": {
+      "mistakes": {
+        "0": "Thinks a clean record is judged over about one and a half license terms.",
+        "1": "Uses the five-year period reserved for plumbing and electrical companies.",
+        "2": "Uses a seven-year look-back like those in background checks."
+      },
+      "defence": "",
+      "revision": "8f495780c155999a73cc328aaf14bb94cc364590bc176259d50527b9a600562d",
+      "novice": "knowledge",
+      "rule": "The clean-record period for listing a licensed employee at renewal.",
+      "pick": 1,
+      "why": "G"
+    },
+    "CBLUT-UTLIC-027": {
+      "mistakes": {
+        "0": "Assumes a structural trade such as masonry is tested on its craft.",
+        "1": "Assumes the license with the widest scope carries the extra exam.",
+        "2": "Assumes roofing needs a trade exam because it is hazardous, as in some other states."
+      },
+      "defence": "",
+      "revision": "65020337556c76794576000a9ec74585d2a3d3375af226b0246a50adcb214324",
+      "novice": "knowledge",
+      "rule": "Needs which Utah classification still carries a trade exam; HVAC, roofing, masonry and general building can each be argued as the technical one.",
+      "pick": 1,
+      "why": "S"
+    },
+    "CBLUT-UTLIC-028": {
+      "mistakes": {
+        "0": "Applies the seven-day pass-through rule used on federal construction contracts to Utah law.",
+        "1": "Applies the 10 days Utah allows for passing on a sub's share of retention to an ordinary progress payment.",
+        "2": "Borrows Utah's 20-day preliminary notice period from lien law as the payment deadline."
+      },
+      "defence": "",
+      "revision": "b26415b0cda45fa4446a89a2c4aab13af3eb71fa928bd18fc72d8b58fc72a75a",
+      "novice": "knowledge",
+      "rule": "Need Utah's default prompt-payment period after the owner pays. 7, 10, 20 and 30 days are all believable, and the wording and value order point to none of them.",
+      "pick": 1,
+      "why": "G"
+    },
+    "CBLUT-UTLIC-029": {
+      "mistakes": {
+        "1": "Uses the three-year period for keeping federal payroll records.",
+        "2": "Uses the four-year period that binds pre-license course providers.",
+        "3": "Uses the five-year look-back that applies to past qualifiers."
+      },
+      "defence": "",
+      "revision": "fbbd485c80b06b290db2a59f684404685b3a932b62cc4554c4a11f674af92303",
+      "novice": "knowledge",
+      "rule": "The retention period for continuing education proof.",
+      "pick": 0,
+      "why": "G"
+    },
+    "CBLUT-UTLIC-030": {
+      "mistakes": {
+        "1": "Thinks steam work is reserved for boiler or mechanical contractors.",
+        "2": "Thinks any gas system needs a certified gas technician instead.",
+        "3": "Thinks the license covers water sprinklers only."
+      },
+      "defence": "",
+      "revision": "b73824032f84b1c921f88d3ab3502693f029a79e1fb37db168f78b08870f2462",
+      "novice": "knowledge",
+      "rule": "The scope exclusion in the fire suppression classification; steam, gas and cooking hoods each sound like possible carve-outs.",
+      "pick": 3,
+      "why": "G"
+    },
+    "CBLUT-UTLIC-031": {
+      "mistakes": {
+        "0": "Uses the 10% voting interest that triggers a background check.",
+        "2": "Thinks a quarter share marks a significant owner.",
+        "3": "Thinks the qualifier must hold a controlling interest."
+      },
+      "defence": "",
+      "revision": "0dadf81b2616df789ddbb40cc6db11102e378b364c11700bb89c99b6c8bfface",
+      "novice": "knowledge",
+      "rule": "The minimum ownership share for an owner-qualifier paid only by distributions.",
+      "pick": 1,
+      "why": "G"
+    },
+    "CBLUT-UTLIC-032": {
+      "mistakes": {
+        "0": "Applies the vehicle display rule for sign contractors to every trade.",
+        "1": "Thinks employee pay records must identify the employer by license number.",
+        "2": "Thinks every customer document, including the bill, must show the number."
+      },
+      "defence": "",
+      "revision": "c6c5baf24c94ead80d58c83f94f6e7accb29171b482f81b6ebfee9770321dab2",
+      "novice": "knowledge",
+      "rule": "Needs the masonry-specific license number display rule; trucks, bids, invoices and pay statements are all places a number could be required.",
+      "pick": 3,
+      "why": "G"
+    },
+    "CBLUT-UTLIEN-004": {
+      "mistakes": {
+        "0": "Uses the 10-day limit tied to a notice of completion.",
+        "1": "Assumes the copy must go out within one half-month billing cycle.",
+        "3": "Thinks the copy may wait until a lien lawsuit is being prepared."
+      },
+      "defence": "",
+      "revision": "1553caea9aa73f0f90c747aafd16c22e59ba3c409801e7a6255dd0ef45cd1880",
+      "novice": "knowledge",
+      "rule": "The delivery deadline for the copy of a recorded lien.",
+      "pick": 2,
+      "why": "G"
+    },
+    "CBLUT-UTLIEN-005": {
+      "mistakes": {
+        "1": "Thinks the sanction is loss of interest because the owner was not told of the debt.",
+        "2": "Thinks the copy is a condition of a valid lien.",
+        "3": "Thinks priority depends on when the owner is notified."
+      },
+      "defence": "",
+      "revision": "a08bb6161c6e966b8910f2d28e884013d189a9207aef848f1e559231092868c4",
+      "novice": "knowledge",
+      "rule": "The specific sanction for not sending the owner the lien copy; losing interest and losing costs and fees are both mild, believable penalties.",
+      "pick": 3,
+      "why": "G"
+    },
+    "CBLUT-UTLIEN-006": {
+      "mistakes": {
+        "0": "Charges the excess only once.",
+        "1": "Awards the actual loss without comparing it with twice the excess.",
+        "3": "Adds the loss to twice the excess instead of taking the greater."
+      },
+      "defence": "",
+      "revision": "fdb79c8cf5e98c45dde955366fc84d9b9f0660ed9ef3dbcd91788219bde3e6fe",
+      "novice": "knowledge",
+      "rule": "The abusive lien remedy formula: excess, twice the excess, actual damages or their sum.",
+      "pick": 1,
+      "why": "G"
+    },
+    "CBLUT-UTLIEN-007": {
+      "mistakes": {
+        "1": "Thinks the building permit fixes the start date for every lien.",
+        "2": "Thinks each trade's lien dates from its own first day on site.",
+        "3": "Thinks a lien ranks from recording, as a mortgage does."
+      },
+      "defence": "",
+      "revision": "90e7f45f7eca70a651186845c07f69f29f362cb64452b9ecace7102bb14b76dc",
+      "novice": "knowledge",
+      "rule": "Utah's relation-back event for lien priority; the stem rules out the painter's own dates for a sharp guesser but not permit issue against first preliminary notice.",
+      "pick": 0,
+      "why": "K"
+    },
+    "CBLUT-UTLIEN-008": {
+      "mistakes": {
+        "0": "Adds a 25 percent margin to the claim for costs and fees.",
+        "1": "Applies the 150% rate for claims of $25,000 or more.",
+        "3": "Applies the 200% rate for claims under $15,000."
+      },
+      "defence": "",
+      "revision": "86a521a89a6550b75d54ff20d75b24fbef380721c243ee60a2ac5aff68f8393e",
+      "novice": "knowledge",
+      "rule": "Needs the multiplier for a lien release bond at this claim size; $25,000 to $40,000 are all above the $20,000 lien and none follows from common sense.",
+      "pick": 0,
+      "why": "G"
+    },
+    "CBLUT-UTLIEN-009": {
+      "mistakes": {
+        "0": "Uses the five-day gap before a late preliminary notice starts to protect work.",
+        "2": "Thinks the last chance runs half a month from completion.",
+        "3": "Uses the normal 20 days after starting work."
+      },
+      "defence": "",
+      "revision": "0115d5f74bac07e7594d9a316374aa548a0501442d62c635126a37857b417a98",
+      "novice": "knowledge",
+      "rule": "The cut-off in days after the notice of completion for a preliminary notice.",
+      "pick": 1,
+      "why": "G"
+    },
+    "CBLUT-UTLIEN-010": {
+      "mistakes": {
+        "0": "Thinks the sub only has to repay the actual loss.",
+        "1": "Doubles the loss but does not know about the $2,000 minimum.",
+        "2": "Assumes treble damages, as in some other penalty laws."
+      },
+      "defence": "",
+      "revision": "f51aba4bd4e674ecd093edb26c397153a9fe33fadf6d8740df9afc491e959ddc",
+      "novice": "knowledge",
+      "rule": "The baseless notice penalty, a multiple of damages or a fixed statutory minimum, whichever governs.",
+      "pick": 1,
       "why": "G"
     }
   }

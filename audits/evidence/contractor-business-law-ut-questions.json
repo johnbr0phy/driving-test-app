@@ -3141,7 +3141,23 @@
           "quote": "A contractor shall pay a subcontractor or supplier on or before the later of: (i) 30 calendar days after the day on which the contractor receives construction funds;"
         }
       ],
-      "calculations": []
+      "calculations": [],
+      "review": {
+        "revision": "5fecbac83ccd15165f509921c88bb051bfdca482b2d645aff4502f06d95f1063",
+        "reviewer": "subject-contractor-final",
+        "reason": "Utah Code 58-55-603(2), in force through December 31, 2026, sets 30 consecutive days after the contractor receives the funds or the due date under the billing, whichever is later. Section 58-55-209(2)(a), effective January 1, 2027, keeps 30 calendar days or the day after the due date, whichever is later. With no date set, both give 30 days. Neither section separates private from public jobs, and 15-6-5 also gives 30 days on state agency work. The 10-day rule covers retention under 13-8-5, outside the licensing law named in the stem.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-24",
+      "documents": {
+        "https://le.utah.gov/xcode/Title58/Chapter55/C58-55-S603_2025050720250507.pdf": "609590b3c225aa1f2cbec8813676d3b4313006738f027eaa9b44615c4636dc37",
+        "https://le.utah.gov/xcode/Title58/Chapter55/C58-55-S209_2026050620270101.pdf": "738e854ab8355eb127c7134154fa3d7b645483fd5e6c3ac4ae226290a043966c"
+      }
     },
     "CBLUT-UTLIC-029": {
       "author": "writer-contractor-ms-sc-ut",

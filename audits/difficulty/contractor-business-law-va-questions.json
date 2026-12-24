@@ -1,8 +1,8 @@
 {
-  "author": "builder-contractorlaw-va",
-  "novice": "novice-contractorlaw-va",
-  "choices": "choices-contractorlaw-va",
-  "reviewer": "reader-contractorlaw-va",
+  "author": "builder-contractorlaw-va, writer-contractor-va-ga",
+  "novice": "novice-contractorlaw-va, novice-contractor-r1, novice-contractor-r2, novice-contractor-r3",
+  "choices": "choices-contractorlaw-va, choices-contractor-r1, choices-contractor-r2, choices-contractor-r3",
+  "reviewer": "reader-contractorlaw-va, subject-contractor-va-ga, subject-contractor-ms-sc-ut, subject-contractor-final",
   "items": {
     "CBLVA-LIC-001": {
       "mistakes": {
@@ -1277,6 +1277,344 @@
       "rule": "FUTA net rate of 0.6% on a $7,000 wage base.",
       "pick": 3,
       "why": "G"
+    },
+    "CBLVA-LIC-008": {
+      "mistakes": {
+        "0": "Remembers handyman limits of about $500 used elsewhere and applies them to Virginia.",
+        "2": "Carries over the $2,500 job value at which Georgia and some other states start licensing.",
+        "3": "Believes any job under $5,000 is too small for a state license."
+      },
+      "defence": "",
+      "revision": "60ce5675b42f9d806526d4d98b4a3232b43fc9ee60afb9ba1ec438750829652f",
+      "novice": "knowledge",
+      "rule": "The contract value at which Class C begins; $500, $1,000, $2,500 and $5,000 are all plausible floors.",
+      "pick": 1,
+      "why": "G"
+    },
+    "CBLVA-LIC-009": {
+      "mistakes": {
+        "0": "Applies the $150,000 single-contract figure that starts Class A as if it were a yearly total.",
+        "2": "Borrows the $500,000 contract size at which Virginia public jobs need bonds and treats it as a license class limit.",
+        "3": "Knows $1 million is a yearly licensing limit but forgets that Class B comes first, so uses the point where Class A starts."
+      },
+      "defence": "",
+      "revision": "03803ec38dda0700e126908eed28ea8dcead2be782e8a5751e5f2a39e39f8cf3",
+      "novice": "knowledge",
+      "rule": "Need Virginia's Class C ceiling on 12-month volume. The $25,000 job size fits evenly into all four totals and eliminates none. Guessing the smallest ($150,000) because C is the lowest class is a hunch, since $250,000 is just as plausible as a small-contractor cap.",
+      "pick": 1,
+      "why": "G"
+    },
+    "CBLVA-LIC-010": {
+      "mistakes": {
+        "0": "Applies the $1,000 point where Class C starts, unaware that work for a licensed contractor has its own exemption.",
+        "1": "Borrows the $10,000 single-contract limit for Class C well and irrigation work.",
+        "3": "Assumes the exemption matches the $30,000 top of the Class C contract range."
+      },
+      "defence": "",
+      "revision": "d44dc74305e1c04f7ca0bf1f9299adf0284f617e1ef42bbd4c173e6242f3139d",
+      "novice": "knowledge",
+      "rule": "The project value limit of the exemption for someone working under a licensed residential building contractor.",
+      "pick": 1,
+      "why": "G"
+    },
+    "CBLVA-LIC-011": {
+      "mistakes": {
+        "1": "Applies the $1,000 floor for ordinary building work to a specialty that has no floor.",
+        "2": "Applies a $2,500 small-job exemption known from another state.",
+        "3": "Mistakes $10,000, the top of Class C for well contracts, for the point where licensing begins."
+      },
+      "defence": "",
+      "revision": "11666058ed869e22437c066e0aec370c05548a91bb89233975863e6f4e7eb6b0",
+      "novice": "knowledge",
+      "rule": "Whether water well work has its own value floor or needs a license at any price; general licensing thresholds make the dollar options just as plausible.",
+      "pick": 1,
+      "why": "S"
+    },
+    "CBLVA-LIC-012": {
+      "mistakes": {
+        "0": "Applies the general long-arm practice of serving nonresidents through the Secretary of the Commonwealth.",
+        "1": "Treats the filing as part of registering a foreign corporation with the State Corporation Commission.",
+        "3": "Thinks the appointment is made locally with the permit for each job."
+      },
+      "defence": "",
+      "revision": "3eb71327c81c454edc22346cb98f4cf4c4a349c9df63697e01eb8c21fb89bdfd",
+      "novice": "knowledge",
+      "rule": "Which official the contractor statute names as agent for service; the licensing director, Secretary of the Commonwealth and SCC clerk are all credible.",
+      "pick": 2,
+      "why": "K"
+    },
+    "CBLVA-LIC-013": {
+      "mistakes": {
+        "0": "Uses the 12-month irrigation total that starts Class B.",
+        "1": "Thinks irrigation reaches Class A at half of the general yearly total.",
+        "3": "Applies the general Class A yearly total to irrigation work."
+      },
+      "defence": "",
+      "revision": "351a477b85c11bffd9cfb35fb2a59c3b72131d14c19d56d2e7c2f6feb5d9eac1",
+      "novice": "knowledge",
+      "rule": "Needs the Class A rolling 12-month dollar threshold; the $50,000 job size only rules out the single-job test, and the four totals cannot be ranked by sense.",
+      "pick": 3,
+      "why": "K"
+    },
+    "CBLVA-LIC-014": {
+      "mistakes": {
+        "0": "Gives the Board's ordinary per-violation penalty and overlooks the separate emergency one.",
+        "1": "Thinks an emergency only doubles the ordinary penalty.",
+        "2": "Thinks fraud leads to triple the ordinary penalty, as with treble damages."
+      },
+      "defence": "",
+      "revision": "ed2c3157ec2eefdb49948b7a6666f8095bf2a89dfd73e745d6a09da8a20861e5",
+      "novice": "knowledge",
+      "rule": "The extra civil penalty amount for fraud on declared-emergency repairs.",
+      "pick": 0,
+      "why": "G"
+    },
+    "CBLVA-RUL-006": {
+      "mistakes": {
+        "0": "Assumes an annual license that runs from the issue date.",
+        "1": "Knows the month-end rule but thinks the term is one year.",
+        "2": "Knows the two-year term but counts from the day of issue."
+      },
+      "defence": "",
+      "revision": "24e863c3918a3d765dcc31894cceccdf806adc53fb6487aa0c41cd6aef66686f",
+      "novice": "knowledge",
+      "rule": "The license term (one or two years) and whether it ends on the issue date or the month's last day.",
+      "pick": 1,
+      "why": "G"
+    },
+    "CBLVA-RUL-007": {
+      "mistakes": {
+        "0": "Applies the 30-day limit for a change of name, address or business entity.",
+        "1": "Thinks management changes get twice the 30 days allowed for an address change.",
+        "3": "Assumes a corporation may wait half a year, as with a slow annual filing."
+      },
+      "defence": "",
+      "revision": "948abc050fef2deec345976dfce29e7872aa2d04a8e8683636fe039397b618e9",
+      "novice": "knowledge",
+      "rule": "The Board's deadline for reporting a change in principals.",
+      "pick": 1,
+      "why": "G"
+    },
+    "CBLVA-RUL-008": {
+      "mistakes": {
+        "0": "Ties record keeping to the two-year license cycle.",
+        "1": "Uses the three-year period commonly followed for tax records.",
+        "3": "Uses the seven-year rule of thumb for business records."
+      },
+      "defence": "",
+      "revision": "32dd3d092b8aa8ffd2af57ae3eb90a571113f7994bc917bb97467fabde109499",
+      "novice": "knowledge",
+      "rule": "The record retention period for contracts and change orders.",
+      "pick": 2,
+      "why": "G"
+    },
+    "CBLVA-RUL-009": {
+      "mistakes": {
+        "1": "Counts four eight-hour days as the full-time minimum.",
+        "2": "Applies the 35-hour week many offices treat as full time.",
+        "3": "Assumes full time must mean the 40-hour week used for overtime."
+      },
+      "defence": "",
+      "revision": "dfe8e52189f1c45b3b89ba61c4aaf521290dbe6dd839b6c5a4d1e32d679eb532",
+      "novice": "knowledge",
+      "rule": "The Board's definition of full-time weekly hours; 30, 32, 35 and 40 are all used as full-time somewhere.",
+      "pick": 3,
+      "why": "G"
+    },
+    "CBLVA-RUL-010": {
+      "mistakes": {
+        "0": "Thinks a temporary license is a one-month permit.",
+        "2": "Assumes the license lasts for a typical two-month application review.",
+        "3": "Assumes the license lasts one quarter while papers from the other state are checked."
+      },
+      "defence": "",
+      "revision": "07f0887df75d761edf13486ec807eb8df8cd9badda241c718f895fcdaf94e4e9",
+      "novice": "knowledge",
+      "rule": "Needs the Virginia lifetime of a temporary contractor license counted from issue; 30, 45, 60 and 90 days all read as normal interim periods.",
+      "pick": 3,
+      "why": "K"
+    },
+    "CBLVA-COD-006": {
+      "mistakes": {
+        "1": "Uses the four-foot exemption printed in the model building code.",
+        "2": "Applies the five-foot depth at which excavations need protective systems.",
+        "3": "Applies the six-foot limit for freestanding masonry walls to a retaining wall."
+      },
+      "defence": "",
+      "revision": "f7d71d9428e8407e3cc128a5ecab4e026c4415a1dd212daec724de23326b4a03",
+      "novice": "knowledge",
+      "rule": "The unbalanced fill height that triggers a permit for a retaining wall; the options are one foot apart.",
+      "pick": 2,
+      "why": "S"
+    },
+    "CBLVA-COD-007": {
+      "mistakes": {
+        "0": "Thinks only a small leak patch is exempt on a commercial building.",
+        "2": "Thinks the exemption is two roofing squares when it is one.",
+        "3": "Confuses the roof decking allowance for homes with the roof covering allowance."
+      },
+      "defence": "",
+      "revision": "cacccdf1376ce795ae6d642da0b89e694084b47591e84491692561729f228190",
+      "novice": "knowledge",
+      "rule": "The roof-covering area exempt from permit for a non-residential building.",
+      "pick": 3,
+      "why": "K"
+    },
+    "CBLVA-COD-008": {
+      "mistakes": {
+        "0": "Expects next-day inspection to be the legal standard.",
+        "2": "Counts two full days after the day of the request and lands on a third.",
+        "3": "Applies the five working days allowed for a certificate of occupancy."
+      },
+      "defence": "",
+      "revision": "20fcac41b47923bd5c342c6ac3d9e4bce5fdbecbf5ac4ab6efe0f0553c48b18b",
+      "novice": "knowledge",
+      "rule": "The working-day wait before a third-party inspection report must be accepted for review.",
+      "pick": 2,
+      "why": "G"
+    },
+    "CBLVA-COD-009": {
+      "mistakes": {
+        "0": "Carries over the two-working-day limit for requested inspections.",
+        "1": "Assumes a passed inspection leaves only a short clerical delay of three days.",
+        "3": "Assumes the office has two working weeks to issue the document."
+      },
+      "defence": "",
+      "revision": "b71831e5b46dcb1d2cee5554c3eed8577b83c2fb98c8929c52beb95907010061",
+      "novice": "knowledge",
+      "rule": "The code's working-day limit for issuing a certificate of occupancy.",
+      "pick": 1,
+      "why": "G"
+    },
+    "CBLVA-COD-010": {
+      "mistakes": {
+        "0": "Thinks temporary means a short project of about two months.",
+        "1": "Thinks temporary structures are limited to a single season.",
+        "2": "Uses the 180-day limit of the model building code, which Virginia replaced."
+      },
+      "defence": "",
+      "revision": "f1977b4a6237a538fa146768073c96bfc96f04cd8d3c5c311c0a221032cd732a",
+      "novice": "knowledge",
+      "rule": "The maximum initial duration of a temporary building permit; a year is tempting but so are 90 and 180 days.",
+      "pick": 1,
+      "why": "G"
+    },
+    "CBLVA-FND-006": {
+      "mistakes": {
+        "0": "Applies the ordinary deadline, which runs from the final judgment when there is no bankruptcy.",
+        "1": "Thinks the petition date fixes every creditor deadline, including the Fund's.",
+        "2": "Mixes the Fund deadline with bankruptcy dates that are counted from the creditors' meeting."
+      },
+      "defence": "",
+      "revision": "06669b8ffb785272c8f0b9eb0f296fed2a3fd00113f724349cc6527aa15fc0f1",
+      "novice": "knowledge",
+      "rule": "Which bankruptcy event Virginia uses to start the Recovery Fund clock; petition, creditors' meeting, discharge and final judgment are each defensible to a layperson.",
+      "pick": 3,
+      "why": "G"
+    },
+    "CBLVA-FND-007": {
+      "mistakes": {
+        "1": "Uses the older $20,000 cap and also ignores the bond payment.",
+        "2": "Applies the $30,000 cap without counting the bond payment toward it.",
+        "3": "Takes the bond payment off the judgment and forgets the cap."
+      },
+      "defence": "",
+      "revision": "204c29f9b097ef74b9ce1b1b3b10ec5ce65cc6a5debe6aee455947c9c2fd7281",
+      "novice": "knowledge",
+      "rule": "The Recovery Fund's per-claim cap and whether the bond payment is subtracted from the cap or from the claim; arithmetic alone yields several of the options.",
+      "pick": 2,
+      "why": "G"
+    },
+    "CBLVA-FND-008": {
+      "mistakes": {
+        "1": "Reads the $50 cap as yearly and doubles it for two years.",
+        "2": "Expects a charge about the size of a license renewal fee.",
+        "3": "Expects each contractor to cover a large share of the shortfall."
+      },
+      "defence": "",
+      "revision": "f7128eff45f1482454f29da8937753e25bd1289e642d736c3b7196b158a13bda",
+      "novice": "knowledge",
+      "rule": "The cap on a contractor's Recovery Fund assessment per two years.",
+      "pick": 1,
+      "why": "G"
+    },
+    "CBLVA-FND-009": {
+      "mistakes": {
+        "0": "Thinks the Board gets only one quarter to collect competing claims.",
+        "1": "Thinks the hold lasts half a year because homeowners need prompt payment.",
+        "3": "Confuses the hold with the two-year period used for the per-contractor limit."
+      },
+      "defence": "",
+      "revision": "71ba313be75ad275d8e59f861bbe5a25afcf5153b4558fefbb721158be0992c0",
+      "novice": "knowledge",
+      "rule": "Needs the Board's holding period after a claimant's final judgment; 90 days, 6 months, 1 year and 2 years are each a believable wait for further claims.",
+      "pick": 3,
+      "why": "G"
+    },
+    "CBLVA-FND-010": {
+      "mistakes": {
+        "0": "Assumes a final notice allows only about two weeks.",
+        "2": "Uses the 45 days that follow the first notice.",
+        "3": "Assumes a contractor gets two months before losing a license."
+      },
+      "defence": "",
+      "revision": "d660bd3cdf1c54422986a5e48478ab1887b5718eeb8b840a3c7df5e6985e62c1",
+      "novice": "knowledge",
+      "rule": "The number of days after the second mailed assessment notice before automatic suspension.",
+      "pick": 1,
+      "why": "G"
+    },
+    "CBLVA-ERO-003": {
+      "mistakes": {
+        "0": "Uses the one-acre land disturbance that triggers construction stormwater permits.",
+        "2": "Uses five acres, the old line between large and small construction sites for stormwater permits.",
+        "3": "Uses the ten-acre drainage area for basins in the federal construction permit."
+      },
+      "defence": "",
+      "revision": "3bdb79a913a414c1c6d34089ecabac4d7c4a92310ae28a0b9f58521c4f2ae5de",
+      "novice": "knowledge",
+      "rule": "The drainage area at which the erosion standards switch from trap to basin.",
+      "pick": 0,
+      "why": "S"
+    },
+    "CBLVA-ERO-004": {
+      "mistakes": {
+        "0": "Thinks bare soil may wait one month before permanent cover is due.",
+        "1": "Thinks one growing season without work calls for permanent cover.",
+        "2": "Thinks half a year of inactivity makes an area long-term."
+      },
+      "defence": "",
+      "revision": "b8dd42c193ffbc9d47a506c1cf93b0610fecfc3f23d93d1be2d2b2075385f2f5",
+      "novice": "knowledge",
+      "rule": "Needs the dormancy period in Virginia's permanent stabilization standard; a strict-rule instinct points to 30 days, but nothing in the wording picks among the four periods.",
+      "pick": 2,
+      "why": "K"
+    },
+    "CBLVA-LIE-003": {
+      "mistakes": {
+        "0": "Applies a 5 percent retainage rate, the usual limit on public work, to the contract price.",
+        "1": "Thinks a lien may cover only half of the money held back.",
+        "3": "Thinks all retainage owed can go in the lien because it was earned."
+      },
+      "defence": "",
+      "revision": "9c18f1a032c11869e7ab5bf726747ef4a8de9fc5be7835a9822cbd80ac99130d",
+      "novice": "knowledge",
+      "rule": "Virginia's ceiling on retainage in a lien memorandum as a share of the contract price; the $400,000 and $60,000 figures do not reveal the percentage, and taking the whole $60,000 is a live guess.",
+      "pick": 0,
+      "why": "G"
+    },
+    "CBLVA-LIE-004": {
+      "mistakes": {
+        "0": "Reasons that misusing money received in trust is embezzlement.",
+        "1": "Confuses this with the separate Virginia law on taking advance payment for construction work.",
+        "2": "Thinks of money obtained by a lie, though here the payment itself was proper."
+      },
+      "defence": "",
+      "revision": "548d9fc7ed8cc1c44704a032a83439e64fa753b9db70d53967d87f9b73d94234",
+      "novice": "knowledge",
+      "rule": "The offense named in the lien statute for diverting job funds; the stem's facts fit embezzlement, false pretenses and construction fraud equally well by everyday meaning.",
+      "pick": 1,
+      "why": "K"
     }
   }
 }

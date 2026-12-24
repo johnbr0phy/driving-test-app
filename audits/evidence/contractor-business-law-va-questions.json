@@ -3685,7 +3685,22 @@
           "quote": "undertaken by such person within any 12-month period is $250,000 or more, but less than $1 million"
         }
       ],
-      "calculations": []
+      "calculations": [],
+      "review": {
+        "revision": "df2554a289e11a96313f58eb946c6c16e76693b2585c7d35e0910d01a520e433",
+        "reviewer": "subject-contractor-final",
+        "reason": "Va. Code 54.1-1100, read in the DPOR booklet and matched to the current Virginia LIS text, limits Class C to a 12-month total under $250,000 and starts Class B at $250,000. Jobs of $25,000 stay under the $30,000 single-job limit, so only the yearly total moves this builder. $150,000 is the Class A single-contract figure, $1 million the Class A yearly total, and $500,000 is no class limit. A Class A candidate needs the class limits.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-24",
+      "documents": {
+        "https://www.dpor.virginia.gov/sites/default/files/boards/Contractors/A501-27REGS.pdf": "2f70a89d8f64ae4ab1cf93a934084bea933b506d3aeeebc54b73473c60100bcf"
+      }
     },
     "CBLVA-LIC-010": {
       "author": "writer-contractor-va-ga",

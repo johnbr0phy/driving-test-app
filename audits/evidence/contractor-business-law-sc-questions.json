@@ -2325,7 +2325,22 @@
           "quote": "\"remote claimant\" means a person having a direct contractual relationship with a subcontractor or supplier of a bonded contractor, but no contractual relationship expressed or implied with the bonded contractor."
         }
       ],
-      "calculations": []
+      "calculations": [],
+      "review": {
+        "revision": "208c0f8dcf2d89f9f5c3fcf848e456443443e0428444df14e946f5c6465f3871",
+        "reviewer": "subject-contractor-final",
+        "reason": "S.C. Code 29-5-440 gives a remote claimant a bond claim only on written notice by certified or registered mail to the bonded contractor within 90 days of last furnishing, and a sub's supplier is a remote claimant. Section 29-5-23 lifts, when no commencement notice is filed, only the requirement of a notice of providing labor or materials. That matches the separate notice of furnishing that lifts the recovery cap, not this claim notice. SCLIE-001 tests the lien filing deadline, SCLIE-006 the wait before a bond suit and SCLIE-007 the bond suit limit, so this notice duty is a different rule.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-24",
+      "documents": {
+        "https://www.scstatehouse.gov/code/t29c005": "677df342efeb3e33e5babdb621bbbfe5b15456375aec7b55f274fa81c2245594"
+      }
     },
     "CBLSC-SCENV-002": {
       "author": "writer-contractor-ms-sc-ut",

@@ -1059,7 +1059,7 @@
    ]
   },
   "AWSAIF-T2-041": {
-   "stem": "¿Qué servicio registra cómo cambian los ajustes de la carga de trabajo de una AI y rompe las reglas de las banderas?",
+   "stem": "¿Qué servicio registra los cambios en la configuración de recursos de una carga de trabajo de IA y señala incumplimientos de reglas?",
    "explanation": "AWS Config registra configuraciones de recursos con el tiempo y las evalúa contra reglas de cumplimiento.",
    "options": [
     "AWS CloudTrail Lake",
@@ -1069,18 +1069,18 @@
    ]
   },
   "AWSAIF-T2-042": {
-   "stem": "Un instrucción de imagen añade \"ningún texto, ninguna marca de agua\". ¿Qué es esta parte del instrucción llamado?",
-   "explanation": "Un instrucción negativo enumera lo que la salida no debe contener. Es común con los modelos de generación de imágenes.",
+   "stem": "Una instrucción de generación de imágenes añade «sin texto, sin marca de agua». ¿Cómo se llama esta parte de la instrucción?",
+   "explanation": "Una instrucción negativa enumera lo que no debe contener el resultado. Es común en modelos de generación de imágenes.",
    "options": [
-    "Plantilla de pronticio",
-    "Inmediatamente negativo",
-    "Inmediatamente del sistema",
+    "Plantilla de instrucciones",
+    "Instrucción negativa",
+    "Instrucción de sistema",
     "Cadena de pensamiento"
    ]
   },
   "AWSAIF-T2-043": {
    "stem": "Un sitio de noticias quiere artículos leídos en voz natural. ¿Qué servicio AWS encaja?",
-   "explanation": "Amazon Polly es texto para el discurso. Amazon Transcribe es el discurso al texto, y Amazon Lex construye bots conversales.",
+   "explanation": "Amazon Polly convierte texto en habla. Amazon Transcribe convierte habla en texto, y Amazon Lex crea bots conversacionales.",
    "options": [
     "Amazon Polly",
     "Amazon Lex",
@@ -1100,22 +1100,22 @@
   },
   "AWSAIF-T2-045": {
    "stem": "Una tienda online añade descripciones de productos de GenAI. ¿Qué métrica mejor muestra el valor de negocio?",
-   "explanation": "La tasa de conversión vincula la característica a las ventas. Parámetros, tokens y tamaño de la incrustación describen el modelo, no el resultado de la empresa.",
+   "explanation": "La tasa de conversión vincula la función con las ventas. Los parámetros, tokens y tamaño de embeddings describen el modelo, no el resultado empresarial.",
    "options": [
     "Cambio en la tasa de conversión",
-    "Tamaño de la dimensión de la integración",
+    "Tamaño de la dimensión del embedding",
     "Tokens por descripción",
-    "Número de parámetros modelo"
+    "Número de parámetros del modelo"
    ]
   },
   "AWSAIF-T2-046": {
-   "stem": "¿Qué enfoque es mejor para juzgar tono y voz de marca en copia de marketing?",
-   "explanation": "Las cualidades subjetivas como el tono necesitan juicio humano. Bedrock apoya los trabajos de evaluación que usan su propio equipo de trabajadores humanos.",
+   "stem": "¿Qué enfoque es mejor para evaluar el tono y la voz de marca en textos de marketing?",
+   "explanation": "Las cualidades subjetivas como el tono requieren criterio humano. Bedrock admite tareas de evaluación realizadas por equipos propios de evaluadores humanos.",
    "options": [
-    "BLEU marca contra campañas pasadas",
-    "Cuenta de token por respuesta",
+    "Puntuaciones BLEU frente a campañas anteriores",
+    "Recuento de tokens por respuesta",
     "Evaluadores humanos con una rúbrica",
-    "Latency per request"
+    "Latencia por solicitud"
    ]
   },
   "AWSAIF-T2-047": {
@@ -1130,17 +1130,17 @@
   },
   "AWSAIF-T2-048": {
    "stem": "¿Qué característica es compatible con el diseño centrado en el ser humano para una herramienta de préstamo de AI?",
-   "explanation": "La inteligencia artificial, centrada en el ser humano, muestra a la gente por qué se tomó una decisión y les da formas de dar retroalimentación o desafiarlo.",
+   "explanation": "La IA explicable centrada en las personas muestra por qué se tomó una decisión y ofrece formas de aportar comentarios o impugnarla.",
    "options": [
-    "Eliminación de todas las formas de apelar una decisión",
-    "Contratación de productos modelo del personal",
+    "Eliminar todas las vías para apelar una decisión",
+    "Ocultar los resultados del modelo al personal",
     "Aumentar la temperatura del modelo",
-    "Explicación de cada decisión"
+    "Explicar cada decisión"
    ]
   },
   "AWSAIF-T2-049": {
    "stem": "Una aplicación AI se ejecuta en funciones de Lambda e imágenes de contenedores. ¿Qué servicio encuentra vulnerabilidades conocidas en ellos?",
-   "explanation": "El inspector analiza continuamente casos EC2, funciones de Lambda e imágenes de contenedores para vulnerabilidades conocidas. Macie busca datos sensibles en S3.",
+   "explanation": "Amazon Inspector analiza continuamente instancias EC2, funciones Lambda e imágenes de contenedores en busca de vulnerabilidades conocidas. Macie busca datos sensibles en S3.",
    "options": [
     "Amazon Macie",
     "AWS Artifact",
@@ -1149,7 +1149,7 @@
    ]
   },
   "AWSAIF-T2-050": {
-   "stem": "Un equipo quiere guardar versiones rápidas probadas con variables y comparar variantes. ¿Qué característica Bedrock encaja?",
+   "stem": "Un equipo quiere guardar versiones probadas de instrucciones con variables y comparar variantes. ¿Qué función de Bedrock encaja?",
    "explanation": "Prompt Management almacena los instrucciones reutilizables con variables, permite a los equipos comparar las variantes y guarda versiones para el despliegue.",
    "options": [
     "Amazon Bedrock Prompt Management",
@@ -1159,8 +1159,8 @@
    ]
   },
   "AWSAIF-T2-051": {
-   "stem": "Una empresa quiere el idioma y entidades nombradas en cada billete de soporte sin entrenar un modelo. ¿Qué servicio se ajusta?",
-   "explanation": "Amazon Comprehend es un servicio gestionado de NLP que detecta lenguaje, entidades, frases clave y sentimientos en texto. Rekognition analiza imágenes y vídeo.",
+   "stem": "Una empresa quiere identificar el idioma y las entidades nombradas en cada solicitud de soporte sin entrenar un modelo. ¿Qué servicio encaja?",
+   "explanation": "Amazon Comprehend es un servicio administrado de procesamiento de lenguaje natural (NLP) que detecta idiomas, entidades, frases clave y sentimientos en texto. Rekognition analiza imágenes y video.",
    "options": [
     "Amazon Polly",
     "Amazon Personalize",
@@ -1170,31 +1170,31 @@
   },
   "AWSAIF-T2-052": {
    "stem": "En un patrón multiagente de supervisor, ¿qué hace el agente supervisor?",
-   "explanation": "Un agente de supervisor o orquestador rompe una solicitud en subtás, entrega cada uno a un agente especialista y combina los resultados.",
+   "explanation": "Un agente supervisor u orquestador divide una solicitud en subtareas, entrega cada una a un agente especializado y combina los resultados.",
    "options": [
-    "Subtareas de ruta a agentes especializados",
-    "Almacenes de embeddings para los demás",
+    "Deriva subtareas a agentes especializados",
+    "Almacena embeddings para los demás",
     "Bloquea todas las llamadas a herramientas externas",
-    "Entrena los modelos de los otros agentes"
+    "Entrena los modelos de los demás agentes"
    ]
   },
   "AWSAIF-T2-053": {
-   "stem": "¿Por qué construir en los servicios de AWS GenAI baja la barrera a la entrada para un pequeño equipo?",
-   "explanation": "Los servicios gestionados proporcionan modelos listos, escalas y funciones de seguridad, por lo que un equipo puede construir sin modelos de entrenamiento o con grupos GPU. Los productos todavía necesitan comprobación.",
+   "stem": "¿Por qué construir sobre servicios de IA generativa de AWS reduce la barrera de entrada para un equipo pequeño?",
+   "explanation": "Los servicios administrados proporcionan modelos listos para usar, escalado y funciones de seguridad. Un equipo puede crear aplicaciones sin entrenar modelos ni operar clústeres de GPU. Los resultados todavía deben comprobarse.",
    "options": [
-    "Los productos son siempre exactos sin revisión",
-    "No GPUs o modelos para construir",
-    "Eliminan la necesidad de cualquier información",
-    "Trabajan sin una cuenta de AWS"
+    "Los resultados siempre son exactos sin revisión",
+    "No hay que preparar GPU ni crear modelos",
+    "Eliminan la necesidad de datos",
+    "Funcionan sin una cuenta de AWS"
    ]
   },
   "AWSAIF-T2-054": {
-   "stem": "¿Qué es un conjunto de datos de referencia utilizado en la evaluación FM?",
-   "explanation": "Los parámetros son conjuntos de prueba fijos con respuestas conocidas, por lo que diferentes modelos pueden compararse en igualdad de condiciones.",
+   "stem": "¿Para qué se utiliza un conjunto de datos de referencia en la evaluación de modelos fundacionales?",
+   "explanation": "Los conjuntos de referencia son conjuntos de prueba fijos con respuestas conocidas, de modo que diferentes modelos pueden compararse en igualdad de condiciones.",
    "options": [
-    "Cifrar los instrucciones en reposo",
-    "Comparación de modelos en tareas iguales",
-    "Embeddings de almacenamiento para RAG",
+    "Cifrar las instrucciones en reposo",
+    "Comparar modelos en tareas equivalentes",
+    "Almacenar embeddings para RAG",
     "Entrenar el modelo desde cero"
    ]
   },
@@ -1202,50 +1202,50 @@
    "stem": "¿Por qué las alucinaciones de un chatbot pueden crear riesgo legal para una empresa?",
    "explanation": "Las declaraciones falsas sobre políticas o productos pueden dañar a los usuarios y llevar a la responsabilidad y a la confianza perdida.",
    "options": [
-    "Los clientes pueden actuar en declaraciones falsas",
-    "Cambiaron la licencia del modelo",
-    "Eliminan registros de conversación almacenados",
-    "Ellos elevan el precio de token del modelo"
+    "Los clientes pueden actuar basándose en afirmaciones falsas",
+    "Cambian la licencia del modelo",
+    "Eliminan los registros de conversación almacenados",
+    "Aumentan el precio de los tokens del modelo"
    ]
   },
   "AWSAIF-T2-056": {
-   "stem": "Los problemas con los registros de salud sólo pueden ser procesados dentro de la UE. ¿Qué preocupación de la gobernanza de datos es esto?",
-   "explanation": "Normas de residencia de datos donde se almacenan y procesan los datos. Los equipos eligen Regiones y servicios que mantienen los datos en su lugar.",
+   "stem": "Las instrucciones que contienen expedientes médicos solo pueden procesarse dentro de la UE. ¿A qué aspecto de gobernanza de datos corresponde?",
+   "explanation": "La residencia de datos regula dónde se almacenan y procesan los datos. Los equipos eligen regiones y servicios que mantienen los datos en el lugar requerido.",
    "options": [
-    "Línea de datos",
-    "Aumento de los datos",
+    "Linaje de datos",
+    "Aumento de datos",
     "Residencia de datos",
-    "Etiquetas de datos"
+    "Etiquetado de datos"
    ]
   },
   "AWSAIF-T2-057": {
-   "stem": "Instrucciones ocultas en una página web le dicen a un agente de navegación que envíe un correo electrónico a los datos del cliente. ¿Qué riesgo es esto?",
-   "explanation": "Inyección rápida indirecta oculta comandos en contenido que el modelo lee, para secuestrar sus acciones. Las herramientas de menor privilegio, las barreras y las comprobaciones de salida reducen el riesgo.",
+   "stem": "Instrucciones ocultas en una página web indican a un agente de navegación que envíe datos de clientes por correo electrónico. ¿Qué riesgo es este?",
+   "explanation": "La inyección indirecta de instrucciones oculta comandos en contenido que el modelo lee para secuestrar sus acciones. Las herramientas con mínimo privilegio, barreras de protección y comprobaciones de salida reducen el riesgo.",
    "options": [
-    "Memorización de datos de capacitación",
-    "Limite de la token excedido",
-    "Modelo sobreadaptado",
-    "Inyección rápida directa"
+    "Memorización de datos de entrenamiento",
+    "Límite de tokens excedido",
+    "Sobreajuste del modelo",
+    "Inyección indirecta de instrucciones"
    ]
   },
   "AWSAIF-T2-058": {
    "stem": "¿Qué práctica MLOps permite que un equipo reconstruya el mismo modelo meses después?",
-   "explanation": "Los procesos repetibles dependen del seguimiento de los datos, código y ajustes producidos cada versión modelo. Esto admite auditorías, repasos y correcciones.",
+   "explanation": "Los procesos reproducibles dependen de registrar qué datos, código y configuraciones produjeron cada versión del modelo. Esto facilita auditorías, reversiones y correcciones.",
    "options": [
     "Eliminar experimentos fallidos",
-    "Datos de versión, código y modelos",
-    "Despliegue directo desde un portátil",
-    "Capacitación únicamente sobre nuevos datos"
+    "Controlar versiones de datos, código y modelos",
+    "Desplegar directamente desde un portátil",
+    "Entrenar únicamente con datos nuevos"
    ]
   },
   "AWSAIF-T2-059": {
-   "stem": "Un equipo pregunta dónde ML añade el valor más. ¿Qué dos situaciones caben? (Elija dos.)",
-   "explanation": "ML ayuda a los patrones complejos o el volumen es demasiado grande para las personas, como la detección de fraude y la revisión a gran escala. Reglas fijas como una tasa de impuestos o clasificación son código simple.",
+   "stem": "Un equipo pregunta dónde aporta más valor el aprendizaje automático. ¿Qué dos situaciones encajan? (Elige dos opciones).",
+   "explanation": "El aprendizaje automático ayuda cuando los patrones son complejos o el volumen es demasiado grande para las personas, como en detección de fraude y revisión a gran escala. Las reglas fijas, como una tasa de impuestos o un ordenamiento, se resuelven con código sencillo.",
    "options": [
-    "Determinar patrones de fraude en millones de pagos",
-    "Aplicar una tasa fija de impuestos a cada factura",
-    "Examen de los documentos de escala más allá de lo que el personal puede leer",
-    "Clasificación de nombres en orden alfabético",
+    "Detectar patrones de fraude en millones de pagos",
+    "Aplicar una tasa de impuestos fija a cada factura",
+    "Ampliar la revisión de documentos más allá de lo que el personal puede leer",
+    "Ordenar nombres alfabéticamente",
     "Guardar direcciones de clientes en una base de datos"
    ]
   },
@@ -1253,38 +1253,38 @@
    "stem": "¿Qué dos capacidades utilizan los agentes de inteligencia artificial para completar tareas multi-paso? (Elija dos.)",
    "explanation": "Los agentes razonan sobre un objetivo, planifican los pasos y utilizan herramientas para actuar. Emplean un modelo en cada paso y se ejecutan con los permisos que se les conceden.",
    "options": [
-    "Herramientas de llamada y API",
-    "Reemplazando permisos de IAM",
-    "Cambiar sus propios pesos pre-entrenados",
+    "Llamar a herramientas y API",
+    "Sustituir los permisos de IAM",
+    "Cambiar sus propios pesos preentrenados",
     "Ejecutarse sin ningún modelo",
-    "Planificación de una secuencia de pasos"
+    "Planificar una secuencia de pasos"
    ]
   },
   "AWSAIF-T2-061": {
    "stem": "¿Qué dos factores deben guiar la elección de un modelo de fundación para una aplicación de salud regulada? (Elija dos.)",
-   "explanation": "Las aplicaciones reguladas necesitan modelos que cumplan con las reglas de cumplimiento y manejo de datos y que se desempeñen bien con el contenido del dominio.",
+   "explanation": "Las aplicaciones reguladas necesitan modelos que cumplan las reglas de cumplimiento y manejo de datos y funcionen bien con contenido del dominio. El costo y la latencia también importan.",
    "options": [
-    "Precisión en el texto médico",
-    "Fecha de lanzamiento más reciente",
+    "Exactitud en texto médico",
+    "Únicamente la fecha de lanzamiento más reciente",
     "Temperatura predeterminada más alta",
-    "Parámetro más grande cuenta solo",
-    "Cumplimiento de las normas de datos"
+    "Únicamente la mayor cantidad de parámetros",
+    "Cumplimiento de las normas sobre datos"
    ]
   },
   "AWSAIF-T2-062": {
-   "stem": "Un equipo evalúa a un agente de AI que hace reuniones de libros. ¿Qué dos cheques son más útiles? (Elija dos.)",
+   "stem": "Un equipo evalúa a un agente de IA que reserva reuniones. ¿Qué dos comprobaciones son más útiles? (Elige dos opciones).",
    "explanation": "La evaluación del agente examina la selección de herramientas, los pasos adoptados y si la tarea se completó. Los resultados de solapamiento de texto no muestran eso.",
    "options": [
-    "ROUGE score of its replies",
-    "Ya sea que se llamen las herramientas adecuadas",
-    "Tamaño de su corpus de formación",
-    "Ya sea que la tarea de reserva haya terminado",
-    "Número de parámetros modelo"
+    "Puntuación ROUGE de sus respuestas",
+    "Si llamó a las herramientas correctas",
+    "Tamaño de su corpus de entrenamiento",
+    "Si completó la tarea de reserva",
+    "Número de parámetros del modelo"
    ]
   },
   "AWSAIF-T2-063": {
    "stem": "¿Qué dos rasgos hacen que un conjunto de datos de entrenamiento sea más responsable? (Elija dos.)",
-   "explanation": "Los datos equilibrados, diversos y curados disminuyen el sesgo y el error. Los datos estrechos o duplicados se desplazan al modelo.",
+   "explanation": "Los datos equilibrados, diversos y seleccionados reducen el sesgo y el error. Los datos de grupos limitados o duplicados distorsionan el modelo.",
    "options": [
     "Equilibrado entre los grupos pertinentes",
     "Lleno de registros duplicados",
@@ -1297,42 +1297,42 @@
    "stem": "¿Qué dos prácticas ayudan a una empresa a seguir sus protocolos de gobernanza de AI? (Elija dos.)",
    "explanation": "La gobernanza se basa en políticas escritas, exámenes periódicos, marcos y capacitación en equipo, con registros mantenidos para auditorías.",
    "options": [
-    "Dejar a cada equipo saltar las críticas",
-    "Personal de capacitación sobre políticas de inteligencia artificial",
-    "Aprobando modelos por defecto",
-    "Revisión de sistemas de IA en una cadencia de conjunto",
-    "Eliminar los registros de auditoría cada semana"
+    "Permitir que cada equipo omita revisiones",
+    "Capacitar al personal sobre políticas de IA",
+    "Aprobar modelos de forma predeterminada",
+    "Revisar sistemas de IA con una periodicidad establecida",
+    "Eliminar cada semana los registros de auditoría"
    ]
   },
   "AWSAIF-T2-065": {
-   "stem": "¿Qué dos prácticas suelen mejorar los resultados rápidos? (Elija dos.)",
-   "explanation": "Instrucciones específicas, concisas y experimentación iterativa mejorar la calidad. tareas vagas y tokens de desperdicios y menor precisión.",
+   "stem": "¿Qué dos prácticas suelen mejorar los resultados de las instrucciones? (Elige dos opciones).",
+   "explanation": "Las instrucciones específicas, concisas y la experimentación iterativa mejoran la calidad. Las tareas vagas y el relleno desperdician tokens y reducen la exactitud.",
    "options": [
-    "Siendo específico sobre el formato de salida",
-    "Mantener la tarea vaga a propósito",
-    "Pruebas y refinación de versiones rápidas",
-    "Añadiendo texto no relacionado para el relleno",
-    "Usando la temperatura más alta siempre"
+    "Especificar el formato de salida",
+    "Mantener la tarea vaga intencionadamente",
+    "Probar y refinar versiones de instrucciones",
+    "Añadir texto irrelevante como relleno",
+    "Usar siempre la temperatura máxima"
    ]
   },
   "AWSAIF-D-001": {
-   "stem": "¿Qué término describe un modelo que hace bien en los datos de entrenamiento pero que no es de los nuevos datos?",
-   "explanation": "Un modelo de prestaciones ha memorizado los datos de entrenamiento, incluyendo su ruido, por lo que no se generaliza. Un modelo de ajuste es demasiado simple para hacer bien incluso en los datos de entrenamiento.",
+   "stem": "¿Qué término describe un modelo que funciona bien con los datos de entrenamiento, pero mal con datos nuevos?",
+   "explanation": "Un modelo sobreajustado ha memorizado los datos de entrenamiento, incluido su ruido, de modo que no generaliza. Un modelo subajustado es demasiado simple para funcionar bien incluso con los datos de entrenamiento.",
    "options": [
-    "Difusión de datos",
+    "Deriva de datos",
     "Subajuste",
     "Buen ajuste",
     "Sobreajuste"
    ]
   },
   "AWSAIF-D-002": {
-   "stem": "Un contrato es demasiado largo para enviar a un modelo en una llamada. ¿Qué límite de modelo es golpear?",
-   "explanation": "La ventana contextual cubre cuántas tokens de entrada y salida un modelo puede procesar juntos. Los documentos largos pueden necesitar remojo o resumir para adaptarse.",
+   "stem": "Un contrato es demasiado largo para enviarlo a un modelo en una sola llamada. ¿Qué límite del modelo está alcanzando?",
+   "explanation": "La ventana de contexto limita cuántos tokens de entrada y salida puede procesar juntos un modelo. Puede ser necesario dividir documentos largos en fragmentos o resumirlos para que quepan.",
    "options": [
-    "Tasa de solicitud",
-    "Gama de temperatura",
+    "Cuota de frecuencia de solicitudes",
+    "Intervalo de temperatura",
     "Ventana de contexto",
-    "Dimensión de la integración"
+    "Dimensión de embedding"
    ]
   },
   "AWSAIF-D-003": {
@@ -1349,20 +1349,20 @@
    "stem": "¿Qué controla Top P en la generación de texto?",
    "explanation": "Top P limita el muestreo al más pequeño conjunto de tokens cuyas probabilidades se suman a P. Los valores inferiores hacen que la salida sea más enfocada.",
    "options": [
-    "Tamaño de la ventana contextual",
-    "Precio del nivel del modelo",
-    "Grupo de probada tokens de al lado",
-    "Número máximo de solicitudes por minuto"
+    "Tamaño de la ventana de contexto",
+    "Nivel de precios del modelo",
+    "Conjunto de tokens siguientes probables",
+    "Número máximo de instrucciones por minuto"
    ]
   },
   "AWSAIF-D-005": {
    "stem": "¿Qué cambia el ajuste de un modelo de fundación?",
-   "explanation": "Actualizaciones de ajuste fino parámetros modelo de datos nuevos. Prompting y RAG deja los pesos sin cambios.",
+   "explanation": "El ajuste fino actualiza los parámetros del modelo con datos nuevos. Las instrucciones y RAG dejan los pesos sin modificar.",
    "options": [
-    "Sus pesos, desde los datos de tarea",
-    "La tienda vectorial que lee desde",
-    "Sólo el instrucción enviado a tiempo de ejecución",
-    "La AWS Region que se ejecuta en"
+    "Sus pesos, a partir de datos de la tarea",
+    "El almacén vectorial del que lee",
+    "Solo la instrucción enviada en tiempo de ejecución",
+    "La región de AWS donde se ejecuta"
    ]
   },
   "AWSAIF-D-006": {

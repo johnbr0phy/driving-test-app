@@ -331,14 +331,14 @@
     },
     "TIAPA-POL-042": {
       "mistakes": {
-        "0": "The candidate applies the general rule that matters arising after the policy date are excluded.",
-        "2": "The candidate thinks coverage turns on what the insurer knew.",
-        "3": "The candidate thinks gap protection has to be bought by endorsement."
+        "0": "The learner knows the exclusion for matters attaching or created after the Date of Policy but misses that Exclusion 3.d expressly leaves Covered Risk 10 intact for the time before the deed is recorded.",
+        "2": "The learner carries over Exclusion 3.b, which applies only to matters not Known to the Company but known to and not disclosed by the insured, and thinks the insurer's knowledge also decides coverage for liens recorded in the gap.",
+        "3": "The learner thinks the base owner's policy stops at the Date of Policy and that gap coverage must be bought as a separate endorsement, not knowing it is Covered Risk 10 of the form."
       },
-      "defence": "The well-known exclusion for later matters points to the wrong answer; the gap coverage exception must be known.",
-      "revision": "145096438a32690f6432737d27ceb9ccd93dae321179fdb64e92704d4f1ce3bc",
+      "defence": "The options split evenly into two covered and two excluded, with similar length and a condition or reason on each, so they do not reveal which half is right or whether an endorsement is needed. Common sense favors exclusion because the lien postdates the policy date; choosing the key requires knowing Covered Risk 10 and the carve-out in Exclusion 3.d. The choices-only hit was marked a guess, and no surface cue supports it.",
+      "revision": "955deb84cdd9235bd92333f3c31a6de9a4687ade51ae77c1f23df69684ca2886",
       "novice": "knowledge",
-      "rule": "One has to know the 2021 owner's policy covers gap matters without an endorsement; excluded-as-later is a natural guess.",
+      "rule": "One has to know that the 2021 ALTA owner's policy gives gap coverage in its own Covered Risks for liens filed after the Date of Policy and before the deed is recorded, with no endorsement. The beginner's instinct that anything after the Date of Policy is excluded points to a wrong choice, and the two covered and two excluded choices give no shortcut.",
       "pick": 1,
       "why": "G"
     },
@@ -1839,14 +1839,14 @@
     },
     "TIAPA-XSRC-017": {
       "mistakes": {
-        "1": "Thinks the insurer covers the surface owner for the loss of minerals already severed.",
-        "2": "Thinks mineral rights are left out by the printed exclusions.",
-        "3": "Confuses a matter that stays on title with a Requirement to be met before closing."
+        "1": "The learner thinks a deed to the land always carries everything beneath it, so the minerals stay in the title being insured even though an earlier deed gave them to someone else.",
+        "2": "The learner confuses exclusions, which are printed in the policy form and apply to every property, with exceptions, which list matters the search found against this parcel.",
+        "3": "The learner thinks every recorded matter found in the search must be cleared before closing, so treats the severed minerals like a mortgage to be released instead of an interest that stays outstanding."
       },
-      "defence": "The learner must know where a known outstanding interest goes, choosing between exception, exclusion and requirement.",
-      "revision": "660aa25df406e8eed0b50f0e2f9d1c6923a054fa40db506342c8d31ff9b4c7c7",
+      "defence": "The options are short, parallel and free of place names or stock form labels, so they do not mark the key. Exception and exclusion are both real title terms that sound alike, and separating them is the skill tested: the learner must know that a recorded interest found for this parcel is an exception while exclusions are standard printed terms. The options-only reader was left with a coin flip between those two, which shows that wording alone does not settle the choice.",
+      "revision": "7ea6ef10629312d0227d260415762f0c0d9c7ffe1c0b79d72e4e907d46d7eef8",
       "novice": "knowledge",
-      "rule": "Must know severed minerals go in Schedule B as an exception, not a requirement or printed exclusion",
+      "rule": "Must know that a title commitment lists a specific recorded matter affecting this property (such as an earlier mineral severance) as a Schedule B exception, whereas exclusions are the standard preprinted matters in the policy form. Common sense only drops C (severed minerals are not part of what is insured) and probably D, leaving exception and exclusion as a near coin flip.",
       "pick": 0,
       "why": "G"
     },

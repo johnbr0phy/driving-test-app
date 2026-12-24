@@ -421,14 +421,14 @@
       "state": "PA",
       "questionId": "TIAPA-POL-042",
       "category": "taPolicies",
-      "question": "How does the 2021 ALTA owner's policy treat a lien recorded after the Date of Policy but before the deed?",
+      "question": "How does the 2021 ALTA owner's policy treat a judgment lien recorded after the Date of Policy but before the deed?",
       "optionA": "Excluded, as a later matter",
       "optionB": "Covered, with no endorsement needed",
       "optionC": "Excluded, unless the insurer knew of it",
       "optionD": "Covered, but only by endorsement",
       "correctAnswer": "B",
       "correctIndex": 1,
-      "explanation": "Covered Risk 10 of the policy itself insures liens recorded after the Date of Policy and before the deed is recorded. The exclusion for later matters does not limit that coverage.",
+      "explanation": "Covered Risk 10 of the policy itself insures a judgment lien recorded after the Date of Policy and before the deed is recorded. The exclusion for later matters does not limit that coverage.",
       "sourceQuestionId": "TIAPA-POL-042"
     }
   },
@@ -880,7 +880,7 @@
       "optionD": "One year after December 1",
       "correctAnswer": "A",
       "correctIndex": 0,
-      "explanation": "The exchange period ends on the earlier of the 180th day after the transfer or the due date, with extensions, of the return for that tax year. April 15 comes first here.",
+      "explanation": "The exchange period ends on the earlier of the 180th day after the transfer or the due date, with extensions, of the return for that tax year. April 15 is only 135 days after December 1 (136 in a leap year), so it comes first.",
       "sourceQuestionId": "TIAPA-CLO-042"
     }
   },
@@ -1117,7 +1117,7 @@
       "optionD": "$2,140 charged to the buyer",
       "correctAnswer": "B",
       "correctIndex": 1,
-      "explanation": "The seller's proportionate share of the taxes is deducted from the seller's proceeds. January 1 through May 31 is 151 days, and 151 x $10 = $1,510.",
+      "explanation": "Unpaid taxes for the seller's days are due from the seller to reimburse the buyer. January 1 through May 31 is 151 days, and 151 x $10 = $1,510.",
       "sourceQuestionId": "TA-CLO-013"
     }
   },
@@ -2171,7 +2171,13 @@
       "state": "PA",
       "questionId": "TIAPA-XSRC-017",
       "category": "taSearch",
-      "sourceQuestionId": "TA-SRC-017"
+      "sourceQuestionId": "TA-SRC-017",
+      "question": "On a title commitment, minerals severed from the surface by an earlier deed are shown as:",
+      "optionD": "A requirement for closing",
+      "explanation": "A severed mineral estate is an outstanding interest in the land, so the commitment lists it as an exception in Schedule B, Part II. ALTA's Endorsement 9 for loan policies can insure improvements against damage from future development of excepted minerals.",
+      "optionA": "An exception from coverage",
+      "optionB": "Part of the insured estate",
+      "optionC": "An exclusion from coverage"
     }
   },
   {

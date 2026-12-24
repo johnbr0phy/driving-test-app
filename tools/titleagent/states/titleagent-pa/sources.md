@@ -216,15 +216,15 @@ were read again 2026-12-24 with every citation below.
 - 43 U.S.C. 751, 2024 edition. <https://www.govinfo.gov/content/pkg/USCODE-2024-title43/pdf/USCODE-2024-title43-chap18-sec751.pdf> , fetched 2026-12-22.
   TIAPA-XDES-003, TIAPA-XDES-004, TIAPA-XSRC-205, TIAPA-XSRC-206.
 - 7 CFR part 1927, January 1, 2026 edition. <https://www.govinfo.gov/content/pkg/CFR-2026-title7-vol12/pdf/CFR-2026-title7-vol12-part1927.pdf> , fetched 2026-12-22.
-  TIAPA-XCLO-013, TIAPA-XCLO-026, TIAPA-XPOL-011, TIAPA-XPRO-009, TIAPA-XPRO-010, TIAPA-XSRC-011, TIAPA-XSRC-017.
+  TIAPA-XCLO-026, TIAPA-XPOL-011, TIAPA-XPRO-009, TIAPA-XPRO-010, TIAPA-XSRC-011, TIAPA-XSRC-017.
 - ALTA Best Practices, version 5.0. <https://www.alta.org/policies-and-standards/policy-forms/download?formID=725&type=pdf> , fetched 2026-12-22.
   TIAPA-XCLO-005, TIAPA-XCLO-026, TIAPA-XPRI-016.
 - ALTA Closing Protection Letter, Single Transaction, v. 02.00 (04-02-2021), ALTA redline. <https://www.alta.org/policies-and-standards/policy-forms/downloadSub?formSubID=2135&type=pdf> , fetched 2026-12-22.
   TIAPA-XTRM-106.
 - ALTA Commitment for Title Insurance 2021 v. 01.00 (07-01-2021), ALTA redline. <https://www.alta.org/policies-and-standards/policy-forms/downloadSub?formSubID=2159&type=pdf> , fetched 2026-12-22.
-  TIAPA-XPOL-003, TIAPA-XPOL-006, TIAPA-XPOL-008, TIAPA-XPOL-013, TIAPA-XPRI-016, TIAPA-XPRI-019.
+  TIAPA-XPOL-003, TIAPA-XPOL-006, TIAPA-XPOL-008, TIAPA-XPOL-013, TIAPA-XPRI-016, TIAPA-XPRI-019, TIAPA-XSRC-017.
 - ALTA Endorsement 9 (2021 v. 01.00, 08-01-2025), ALTA redline. <https://www.alta.org/policies-and-standards/policy-forms/downloadSub?formSubID=2266&type=pdf> , fetched 2026-12-22.
-  TIAPA-XPOL-109.
+  TIAPA-XPOL-109, TIAPA-XSRC-017.
 - ALTA Homeowner's Policy 2021 v. 01.01 (07-01-2021), ALTA redline. <https://www.alta.org/policies-and-standards/policy-forms/downloadSub?formSubID=2201&type=pdf> , fetched 2026-12-22.
   TIAPA-XPOL-106, TIAPA-XTRM-107.
 - ALTA Loan Policy comparison chart, 2021 v. 01.00 (07-01-2021) column. <https://www.alta.org/policies-and-standards/policy-forms/downloadSub?formSubID=2156&type=pdf> , fetched 2026-12-22.
@@ -233,8 +233,6 @@ were read again 2026-12-24 with every citation below.
   TIAPA-XDES-009, TIAPA-XDES-019, TIAPA-XPOL-006, TIAPA-XPOL-010, TIAPA-XPOL-011, TIAPA-XPOL-012, TIAPA-XPOL-013, TIAPA-XPOL-014, TIAPA-XPOL-015, TIAPA-XPOL-017, TIAPA-XPOL-019, TIAPA-XPOL-021, TIAPA-XPOL-027, TIAPA-XPOL-030, TIAPA-XPOL-037, TIAPA-XPOL-039, TIAPA-XPOL-103, TIAPA-XPOL-409, TIAPA-XPRI-003, TIAPA-XPRI-004, TIAPA-XPRI-010, TIAPA-XTRM-103, TIAPA-XTRM-107.
 - ALTA Short Form Commitment 2021 v. 01.00 (07-01-2021), ALTA redline. <https://www.alta.org/policies-and-standards/policy-forms/downloadSub?formSubID=2160&type=pdf> , fetched 2026-12-22.
   TIAPA-XPOL-107.
-- ALTA endorsement chart, 2006 and 2021 forms. <https://www.alta.org/policies-and-standards/policy-forms/download?formID=716&type=pdf> , fetched 2026-12-22.
-  TIAPA-XSRC-017.
 - BLM Specifications for Descriptions of Land. <https://www.blm.gov/sites/default/files/SpecificationsForDescriptionsOfLand.pdf> , fetched 2026-12-22.
   TIAPA-XDES-001, TIAPA-XDES-003, TIAPA-XDES-004, TIAPA-XSRC-205.
 - Business Law and the Legal Environment, v. 1.0, open textbook. <https://saylordotorg.github.io/text_business-law-and-the-legal-environment-v1.0-a/s16-03-interpretation-of-agreements-p.html> , fetched 2026-12-22.
@@ -267,6 +265,8 @@ were read again 2026-12-24 with every citation below.
   TIAPA-XPRO-005.
 - Official interpretation of 12 CFR 1026.37. <https://www.law.cornell.edu/cfr/text/12/appendix-Supplement_I_to_part_1026> , fetched 2026-12-24.
   TIAPA-XCLO-010, TIAPA-XCLO-011.
+- 12 CFR 1026.38, January 1, 2026 edition. <https://www.govinfo.gov/content/pkg/CFR-2026-title12-vol9/pdf/CFR-2026-title12-vol9-sec1026-38.pdf> , fetched 2026-12-24.
+  TIAPA-XCLO-013.
 - Regulations of the Attorney General Governing the Review and Approval of Title for Federal Land Acquisitions (2016). <https://www.justice.gov/enrd/page/file/922431/dl> , fetched 2026-12-22.
   TIAPA-XDES-009, TIAPA-XPRO-016, TIAPA-XPRO-019, TIAPA-XSRC-011, TIAPA-XSRC-017.
 - Wex legal encyclopedia, Cornell Legal Information Institute. <https://www.law.cornell.edu/wex/adhesion_contract> , fetched 2026-12-22.

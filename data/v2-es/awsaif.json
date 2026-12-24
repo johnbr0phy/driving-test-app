@@ -605,7 +605,7 @@
   },
   "AWSAIF-T1-061": {
    "stem": "¿Cuáles dos son las ventajas de la IA generativa para un negocio? (Elija dos.)",
-   "explanation": "Los modelos de la Fundación se adaptan a muchas tareas y generan nuevos textos, imágenes o códigos. Son no deterministas, difíciles de interpretar y todavía necesitan revisión.",
+   "explanation": "Los modelos fundacionales se adaptan a muchas tareas y generan textos, imágenes o código nuevos. Son no deterministas, difíciles de interpretar y todavía necesitan revisión.",
    "options": [
     "Adaptado a muchas tareas con un modelo",
     "No necesita ninguna revisión humana en absoluto",
@@ -713,7 +713,7 @@
    "explanation": "Miles de millones de parámetros dificultan explicar cómo surgió una respuesta concreta, lo que importa en decisiones reguladas.",
    "options": [
     "Necesitan datos etiquetados para cada respuesta",
-    "Los productos son difíciles de explicar",
+    "Las respuestas del modelo son difíciles de explicar",
     "Sólo funcionan en locales",
     "No pueden producir ningún texto"
    ]
@@ -849,7 +849,7 @@
    ]
   },
   "AWSAIF-T2-020": {
-   "stem": "Una clínica quiere predecir si cada cita será un no-show, sí o no. ¿Qué técnica ML encaja?",
+   "stem": "Una clínica quiere predecir si el paciente faltará a cada cita, sí o no. ¿Qué técnica de aprendizaje automático es adecuada?",
    "explanation": "La salida es una de dos categorías, por lo que es la clasificación binaria. La regresión predice un número, como minutos tarde.",
    "options": [
     "Pronóstico de series temporales",
@@ -1039,7 +1039,7 @@
    ]
   },
   "AWSAIF-T2-039": {
-   "stem": "¿Por qué utilizar BERTScore en lugar de solapa de palabras para comparar una respuesta con una referencia?",
+   "stem": "¿Por qué utilizar BERTScore en lugar de la coincidencia de palabras para comparar una respuesta con una referencia?",
    "explanation": "BERTScore compara embeddings contextuales para que las paráfrasis obtengan buena puntuación. ROUGE y BLEU premian las coincidencias de palabras.",
    "options": [
     "Reconoce el significado de las paráfrasis",
@@ -1336,7 +1336,7 @@
    ]
   },
   "AWSAIF-D-003": {
-   "stem": "¿Qué riesgo proviene de la detención de conocimientos de un LLM en su corte de entrenamiento?",
+   "stem": "¿Qué riesgo se deriva de que los conocimientos de un LLM se limiten a los datos disponibles hasta su fecha de corte de entrenamiento?",
    "explanation": "Un modelo sólo sabe lo que había en sus datos de entrenamiento. RAG o herramientas que buscan datos actuales mantienen respuestas actualizadas.",
    "options": [
     "Respuestas más lentas cada mes",
@@ -1846,7 +1846,7 @@
    ]
   },
   "AWSAIF-D-054": {
-   "stem": "¿Qué capacidad Amazon Bedrock ayuda a comparar la precisión y la robustez de los modelos antes de elegir uno?",
+   "stem": "¿Qué capacidad de Amazon Bedrock ayuda a comparar la exactitud y la robustez de los modelos antes de elegir uno?",
    "explanation": "Los trabajos de evaluación modelo dan puntajes comparables a través de modelos, apoyando una elección transparente y documentada.",
    "options": [
     "Bedrock Model Evaluation",

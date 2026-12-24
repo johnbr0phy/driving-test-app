@@ -96,7 +96,7 @@ function packetFromBanks(pair, base, translated, translatedIds, stimuli = {}, tr
   };
 }
 
-async function packet(pair) {
+function bankInputs(pair, { allowHidden = false } = {}) {
   require("tsx/cjs");
   if (pair.engine === "v1") {
     const { getExamQuestions, getTranslatedExamQuestions } = require("../lib/examData.ts");
@@ -105,7 +105,7 @@ async function packet(pair) {
     const base = getExamQuestions(pair.exam);
     const translated = getTranslatedExamQuestions(pair.exam, pair.language);
     const exam = ALL_EXAMS.find(exam => exam.id === pair.exam);
-    return packetFromBanks(pair, base, translated, new Set(base.map(q => q.questionId)), {}, {}, exam.translations[pair.language]);
+    return [pair, base, translated, new Set(base.map(q => q.questionId)), {}, {}, allowHidden ? exam.translations?.[pair.language] : exam.translations[pair.language]];
   }
   const { getBank } = require("../lib/v2/bank.ts");
   const { spanishBank } = require("../lib/v2/spanishBank.ts");
@@ -120,8 +120,12 @@ async function packet(pair) {
   assert.ok(copy, `${key(pair)}: missing exam copy`);
   const base = getBank(pair.exam);
   const localized = spanishBank(pair.exam, base, overlay);
-  return packetFromBanks(pair, base.questions, localized.questions,
-    new Set(Object.keys(overlay.questions)), base.stimuli, localized.stimuli, copy);
+  return [pair, base.questions, localized.questions,
+    new Set(Object.keys(overlay.questions)), base.stimuli, localized.stimuli, copy];
+}
+
+async function packet(pair) {
+  return packetFromBanks(...bankInputs(pair));
 }
 
 function verifyRecord(record, report, previousRecord) {
@@ -199,4 +203,4 @@ if (require.main === module) main(process.argv.slice(2)).catch(error => {
   console.error(error.message);
   process.exitCode = 1;
 });
-module.exports = { newlyOffered, sampleIds, packetFromBanks, verifyRecord };
+module.exports = { newlyOffered, sampleIds, packetFromBanks, verifyRecord, bankInputs, catalog, digest };

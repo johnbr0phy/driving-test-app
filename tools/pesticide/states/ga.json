@@ -1068,30 +1068,37 @@
     }
   },
   {
-    "nationalId": "PESTICIDE-PPE-007",
-    "overrides": {
+    "item": {
+      "type": "PESTICIDE",
       "state": "GA",
       "questionId": "PESTGA-PPE-001",
-      "sourceQuestionId": "PESTICIDE-PPE-007",
+      "category": "pestPpe",
       "question": "When a label names a glove material, the choice depends on the product's:",
       "optionA": "Active ingredient",
       "optionB": "Signal word",
       "optionC": "Application rate",
-      "explanation": "The solvent in the formulation determines the glove type. With the wrong glove, the solvent may degrade it quickly."
+      "optionD": "Solvent",
+      "correctAnswer": "D",
+      "correctIndex": 3,
+      "explanation": "The solvent in the formulation determines the glove type. With the wrong glove, the solvent may degrade it quickly.",
+      "sourceQuestionId": "PESTICIDE-PPE-007"
     }
   },
   {
-    "nationalId": "PESTICIDE-PPE-004",
-    "overrides": {
+    "item": {
+      "type": "PESTICIDE",
       "state": "GA",
       "questionId": "PESTGA-PPE-002",
-      "sourceQuestionId": "PESTICIDE-PPE-004",
+      "category": "pestPpe",
       "question": "How should gloves and sleeves be worn when spraying above your head?",
       "optionA": "Gloves under sleeves, cuffs folded up",
       "optionB": "Gloves under sleeves, cuffs flat",
       "optionC": "Gloves over sleeves, cuffs flat",
       "optionD": "Gloves over sleeves, cuffs folded up",
-      "explanation": "For overhead work, wear gloves outside the sleeves with the cuff folded up. When the hands are mostly lowered, sleeves go over the gloves."
+      "correctAnswer": "D",
+      "correctIndex": 3,
+      "explanation": "For overhead work, wear gloves outside the sleeves with the cuff folded up. When the hands are mostly lowered, sleeves go over the gloves.",
+      "sourceQuestionId": "PESTICIDE-PPE-004"
     }
   },
   {
@@ -1323,17 +1330,20 @@
     }
   },
   {
-    "nationalId": "PESTICIDE-STO-011",
-    "overrides": {
+    "item": {
+      "type": "PESTICIDE",
       "state": "GA",
       "questionId": "PESTGA-STO-001",
-      "sourceQuestionId": "PESTICIDE-STO-011",
+      "category": "pestStore",
       "question": "What is the correct order of the \"three Cs\" at a pesticide spill?",
       "optionA": "Contain, control, clean up",
       "optionB": "Contain, clean up, control",
       "optionC": "Control, clean up, contain",
       "optionD": "Control, contain, clean up",
-      "explanation": "Control the leak at its source, contain what has spilled, then clean it up."
+      "correctAnswer": "D",
+      "correctIndex": 3,
+      "explanation": "Control the leak at its source, contain what has spilled, then clean it up.",
+      "sourceQuestionId": "PESTICIDE-STO-011"
     }
   },
   {

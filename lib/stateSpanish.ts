@@ -39,7 +39,7 @@ export function stateSpanishTranslation(exam: ExamConfig): ExamTranslation {
   const sets = exam.trainingSets.map(set => [set.setNumber, {
     name: stateLabelEs(set.name),
     weightLabel: exam.statePracticeCount
-      ? `${set.size} de ${exam.questionsPerTest} preguntas`
+      ? `${set.categories.reduce((n, c) => n + (exam.blueprint[c] ?? 0), 0)} de ${exam.questionsPerTest} preguntas`
       : `${set.size / exam.testCount} de ${exam.questionsPerTest} preguntas por examen`,
     ...(set.partNames ? { partNames: set.partNames.map(stateLabelEs) } : {}),
   }]);

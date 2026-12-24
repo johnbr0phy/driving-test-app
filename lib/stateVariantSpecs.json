@@ -13374,6 +13374,20 @@
         "pestStore": 5,
         "pestApply": 8
       },
+      "bank": {
+        "pestNCLicense": 9,
+        "pestNCSupervise": 9,
+        "pestNCRules": 12,
+        "pestLaws": 10,
+        "pestLabel": 22,
+        "pestMgmt": 21,
+        "pestForm": 20,
+        "pestHazard": 25,
+        "pestPpe": 18,
+        "pestEnv": 23,
+        "pestStore": 16,
+        "pestApply": 15
+      },
       "vendor": "NCDA&CS",
       "sourceLine": "Based on the federal core standards North Carolina adopts (40 CFR 171.103), the North Carolina Pesticide Law of 1971 and the state rules amended November 1, 2024. Independent practice, unaffiliated with NCDA&CS.",
       "trainingCovers": "North Carolina licensing, supervision and records, federal law and labels, pests, hazards and PPE, the environment, storage and application",
@@ -13408,7 +13422,7 @@
       "heroLead": "Study by topic or take a 100-question practice exam. The real core exam is closed book and includes North Carolina's updated rules. The state publishes no question count.",
       "testsHeading": "Full practice exam with 100 questions, our choice of length",
       "passLine": "The passing grade is 70. The 100-question length and topic split are our practice choices.",
-      "note": "North Carolina pesticide Core exam, given by NCDA&CS in person or online with Everblue proctoring, closed book (exam page and online guidelines checked 2026-12-22). Passing grade 70 (02 NCAC 09L .0517). NCDA&CS publishes no question count, no core time limit, no topic weights and no state-law share, so 100 questions, the topic split and the 30 North Carolina items are Tigertest's practice choices, not official figures. The outline is 02 NCAC 09L .0531(a)-(b), which adopts the core standards of 40 CFR 171.103. The exam page says all Core exams after 7/1/2025 include questions on the state's updated rules. 31 adapted national items and 69 new items. Written core exam only; category exams are not modelled. Dashboard: four training sets, three short tests and the full exam (eight steps).",
+      "note": "North Carolina pesticide Core exam, given by NCDA&CS in person or online with Everblue proctoring, closed book (exam page and online guidelines checked 2026-12-22). Passing grade 70 (02 NCAC 09L .0517). NCDA&CS publishes no question count, no core time limit, no topic weights and no state-law share, so 100 questions, the topic split and the 30 North Carolina items are Tigertest's practice choices, not official figures. The outline is 02 NCAC 09L .0531(a)-(b), which adopts the core standards of 40 CFR 171.103. The exam page says all Core exams after 7/1/2025 include questions on the state's updated rules. 31 adapted national items and 69 new items. Written core exam only; category exams are not modelled. The bank holds 200 questions since Dec 24 2026: the form plus 100 from the national bank, listed by ID in data/universal/pesticide-nc.json. Dashboard: four training sets (30, 52, 64 and 54 questions, the third in two parts), three short tests that split the bank and the full exam, 9 steps.",
       "categoryLabels": {
         "pestNCLicense": "North Carolina Licensing & Certification",
         "pestNCSupervise": "North Carolina Supervision of Noncertified Applicators",
@@ -13447,6 +13461,20 @@
         "pestEnv": 11,
         "pestStore": 5,
         "pestApply": 7
+      },
+      "bank": {
+        "pestVALicense": 14,
+        "pestVARecords": 8,
+        "pestVAUse": 7,
+        "pestLaws": 11,
+        "pestLabel": 23,
+        "pestMgmt": 22,
+        "pestForm": 17,
+        "pestHazard": 24,
+        "pestPpe": 18,
+        "pestEnv": 24,
+        "pestStore": 16,
+        "pestApply": 16
       },
       "categoryLabels": {
         "pestVALicense": "Virginia: Certification & Licensing",
@@ -13496,7 +13524,7 @@
       },
       "heroLead": "Virginia pesticide law plus the core safety topics every commercial applicator needs.",
       "testsHeading": "Full-length practice exam · 100 questions, our choice of length, 71 core and 29 Virginia",
-      "note": "VDACS Office of Pesticide Services Commercial Core examination. The VDACS page and commercial packet (opened 2026-12-22) state no question count, time limit or passing score, so 100 questions, the split by topic and the 70% target are Tigertest's choice. Outline: 2VAC5-685-90 B, seven areas without weights. 18 adapted national items and 82 new items, 29 of them in the Virginia law categories. The Registered Technician and category exams are not modelled. Dashboard: four training sets (29, 22, 26 and 23 questions), three short tests and the full exam (eight steps)."
+      "note": "VDACS Office of Pesticide Services Commercial Core examination. The VDACS page and commercial packet (opened 2026-12-22) state no question count, time limit or passing score, so 100 questions, the split by topic and the 70% target are Tigertest's choice. Outline: 2VAC5-685-90 B, seven areas without weights. 18 adapted national items and 82 new items, 29 of them in the Virginia law categories. The Registered Technician and category exams are not modelled. The bank holds 200 questions since Dec 24 2026: the form plus 100 from the national bank, listed by ID in data/universal/pesticide-va.json. Dashboard: four training sets (29, 51, 64 and 56 questions, the third in two parts), three short tests that split the bank and the full exam, 9 steps."
     },
     {
       "code": "GA",
@@ -13520,6 +13548,20 @@
         "pestEnv": 10,
         "pestStore": 7,
         "pestApply": 12
+      },
+      "bank": {
+        "pestGALicense": 9,
+        "pestGASupervise": 6,
+        "pestGARecords": 8,
+        "pestLaws": 10,
+        "pestMgmt": 21,
+        "pestLabel": 22,
+        "pestForm": 22,
+        "pestHazard": 25,
+        "pestPpe": 17,
+        "pestEnv": 23,
+        "pestStore": 17,
+        "pestApply": 20
       },
       "categoryLabels": {
         "pestGALicense": "Georgia: Licensing & Contractors",
@@ -13567,9 +13609,9 @@
           "pestApply"
         ]
       },
-      "heroLead": "Practice 23 questions on Georgia rules and 77 on the general standards. The real exam allows 2.5 hours.",
+      "heroLead": "Practice with 200 questions, 23 of them on Georgia rules. The real exam allows 2.5 hours.",
       "testsHeading": "Full practice exam with 100 questions, a length we chose because Georgia does not publish one",
-      "note": "Georgia Department of Agriculture General Standards exam for commercial applicators, taken by computer at technical colleges (gapestexam.com). Official: 70 percent (exam page and Rule 40-21-3-.01), 2.5 hour limit, $45 testing center fee, ten outline areas in Rule 40-21-3-.01(a), effective December 21, 2026. Not published: the number of questions and the weight of each area, so the 100 questions and their split are Tigertest's practice choices. 13 adapted national items and 87 new items. Category exams and the structural pest control exams are not modelled. Dashboard: 4 training sets, 3 short tests and the full form, 8 steps."
+      "note": "Georgia Department of Agriculture General Standards exam for commercial applicators, taken by computer at technical colleges (gapestexam.com). Official: 70 percent (exam page and Rule 40-21-3-.01), 2.5 hour limit, $45 testing center fee, ten outline areas in Rule 40-21-3-.01(a), effective December 21, 2026. Not published: the number of questions and the weight of each area, so the 100 questions and their split are Tigertest's practice choices. 13 adapted national items and 87 new items. Category exams and the structural pest control exams are not modelled. The bank holds 200 questions since Dec 24 2026: the form plus 100 from the national bank, listed by ID in data/universal/pesticide-ga.json. Dashboard: four training sets (33, 65, 59 and 43 questions, the second in two parts), three short tests that split the bank and the full exam, 9 steps."
     },
     {
       "code": "PA",
@@ -13592,6 +13634,19 @@
         "pestMgmt": 4,
         "pestEnv": 4,
         "pestStore": 3
+      },
+      "bank": {
+        "pestPALicense": 6,
+        "pestPARules": 8,
+        "pestLaws": 14,
+        "pestLabel": 24,
+        "pestForm": 19,
+        "pestApply": 23,
+        "pestHazard": 22,
+        "pestPpe": 20,
+        "pestMgmt": 25,
+        "pestEnv": 22,
+        "pestStore": 17
       },
       "categoryLabels": {
         "pestPALicense": "Pennsylvania Certification & Licensing",
@@ -13639,7 +13694,7 @@
       "heroLead": "The real Core exam has 50 multiple choice questions, and so does this form. Start with Pennsylvania pesticide law.",
       "testsHeading": "Full practice exam with 50 questions",
       "passLine": "You need 35 of 50 (70%) on the Core exam.",
-      "note": "Pennsylvania commercial/public applicator Core exam, PDA exam page read 2026-12-22: 50 multiple choice questions, 35 to pass. No time limit is published for one exam (PDA sessions last 3 hours and may cover several exams). 7 Pa. Code 128.43(a) lists the areas of knowledge without weights, so the split is Tigertest's practice choice. 12 adapted national items and 38 new items, 14 of them on Pennsylvania rules. Category exams and the private applicator exam are not modelled. Dashboard: four training sets (17, 14, 8 and 11 questions), three short tests and the full exam, eight steps."
+      "note": "Pennsylvania commercial/public applicator Core exam, PDA exam page read 2026-12-22: 50 multiple choice questions, 35 to pass. No time limit is published for one exam (PDA sessions last 3 hours and may cover several exams). 7 Pa. Code 128.43(a) lists the areas of knowledge without weights, so the split is Tigertest's practice choice. 12 adapted national items and 38 new items, 14 of them on Pennsylvania rules. Category exams and the private applicator exam are not modelled. The bank holds 200 questions since Dec 24 2026: the form plus 150 from the national bank, listed by ID in data/universal/pesticide-pa.json. Dashboard: four training sets (28, 66, 42 and 64 questions, the second and fourth in two parts), three short tests that split the bank and the full exam, 10 steps."
     }
   ]
 }

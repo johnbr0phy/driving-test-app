@@ -5,7 +5,7 @@
   "optionB": "Bien mueble que el vendedor puede retirar",
   "optionC": "Accesorio comercial que conserva el vendedor",
   "optionD": "Cultivo que conserva el propietario",
-  "explanation": "La lámpara está adaptada a la casa y conectada permanentemente a su instalación eléctrica. Se considera un accesorio fijo y se transmite con el inmueble salvo que el contrato la excluya. Los accesorios comerciales son los que instalan los arrendatarios para su negocio."
+  "explanation": "Al estar conectada permanentemente a la estructura, la lámpara cumple los criterios de fijación y adaptación, por lo que es un accesorio fijo (fixture) y se transmite con el inmueble salvo que el contrato la excluya. Los accesorios comerciales corresponden solo a los arrendatarios que los instalan para un negocio, no a los propietarios."
  },
  "RERI-PROP-002": {
   "question": "El arrendatario de un restaurante atornilla unos hornos comerciales al suelo. ¿Cómo se clasifican normalmente?",
@@ -13,15 +13,15 @@
   "optionB": "Bienes inmuebles que se transmiten con el edificio",
   "optionC": "Cultivos que pueden cosecharse al terminar el contrato",
   "optionD": "Accesorios comerciales que pueden retirarse antes de vencer el contrato",
-  "explanation": "Los equipos que el inquilino instala para su negocio son bienes muebles de uso comercial. Puede retirarlos antes de que venza el contrato si repara los daños. Si los deja, el arrendador podría adquirirlos por accesión, pero no pasan automáticamente a ser suyos."
+  "explanation": "Los artículos que un inquilino instala para su oficio o negocio son accesorios comerciales (trade fixtures): siguen siendo bienes muebles del inquilino y pueden retirarse antes de que venza el contrato, reparando cualquier daño. Los que se dejan después del contrato pueden pasar a ser del arrendador por accesión, pero no le pertenecen automáticamente."
  },
  "RERI-PROP-006": {
-  "question": "¿Qué artículo es generalmente propiedad personal?",
-  "optionA": "lavavajillas incorporado",
+  "question": "¿Cuál de estos artículos es generalmente un bien mueble?",
+  "optionA": "Lavavajillas empotrado",
   "optionB": "Aire acondicionado central",
-  "optionC": "alfombra tapada",
-  "optionD": "Nevera de alquiler libre",
-  "explanation": "Un refrigerador independiente puede ser desplegado y movido sin daños, por lo que es normalmente propiedad personal. Electrodomésticos incorporados, sistemas HVAC y alfombras instaladas están acoplados y adaptados al edificio, haciendo que se fijan."
+  "optionC": "Alfombra fijada con tachuelas",
+  "optionD": "Refrigerador independiente",
+  "explanation": "Un refrigerador independiente se puede desenchufar y mover sin causar daños, por lo que normalmente es un bien mueble. Los electrodomésticos empotrados, los sistemas de climatización (HVAC) y las alfombras instaladas están fijados y adaptados al edificio, por lo que son accesorios fijos."
  },
  "RERI-PROP-011": {
   "question": "¿Qué característica física del terreno hace que los mercados inmobiliarios sean locales?",
@@ -32,12 +32,12 @@
   "explanation": "Los terrenos no se pueden trasladar. Por eso, la oferta y la demanda se ajustan en cada zona y las condiciones locales determinan los precios. La indestructibilidad ayuda a explicar la estabilidad de la inversión en terrenos."
  },
  "RERI-PROP-013": {
-  "question": "Un nuevo centro comercial eleva valores de propiedad cercanos. ¿Qué característica económica ilustra esto?",
+  "question": "Un nuevo centro comercial aumenta el valor de las propiedades cercanas. ¿Qué característica económica ilustra esto?",
   "optionA": "Indestructibilidad",
   "optionB": "Inmovilidad",
-  "optionC": "No homogénea",
+  "optionC": "Heterogeneidad",
   "optionD": "Mejoras",
-  "explanation": "La característica económica de las mejoras reconoce que construir en una parcela afecta el valor y uso de paquetes vecinos. La inmovilidad, indestructibilidad y no homogénea son características físicas y no describen este efecto de derrame."
+  "explanation": "La característica económica de las mejoras reconoce que construir en una parcela afecta el valor y el uso de las parcelas vecinas. La inmovilidad, la indestructibilidad y la heterogeneidad son características físicas y no describen este efecto sobre los alrededores."
  },
  "RERI-PROP-014": {
   "question": "¿Qué método de descripción legal del terreno empieza y termina en el mismo punto de partida?",
@@ -45,23 +45,23 @@
   "optionB": "Levantamiento rectangular",
   "optionC": "Rumbos y distancias",
   "optionD": "Registro Torrens",
-  "explanation": "La descripción por rumbos y distancias traza los límites desde un punto de partida y debe regresar a ese mismo punto para cerrar el perímetro. El sistema rectangular utiliza municipios de agrimensura y secciones."
+  "explanation": "La descripción por rumbos y distancias sigue rumbos (direcciones) y distancias desde un punto de partida y debe cerrar regresando a él. El sistema de levantamiento rectangular utiliza municipios catastrales (townships) y secciones en lugar de un lindero trazado."
  },
  "RERI-PROP-015": {
-  "question": "Un hecho identifica Lot 7, Block 3 en un mapa de subdivisión archivado. ¿Qué método de descripción se utiliza?",
+  "question": "Una escritura identifica el Lote 7, Manzana 3, en un plano de subdivisión archivado. ¿Qué método de descripción se usa?",
   "optionA": "Rumbos y distancias",
   "optionB": "Levantamiento rectangular",
-  "optionC": "Referencia Datum",
-  "optionD": "Plato grabado",
-  "explanation": "El método de lote y bloqueo (concordado de plat) identifica paquetes por referencia a un plat subdivision archivado en los registros públicos. Metes y límites traza límites con cursos y distancias en lugar de referirse a un plat."
+  "optionC": "Referencia a un datum",
+  "optionD": "Plano de subdivisión inscrito",
+  "explanation": "El método de lote y manzana (plano inscrito, recorded plat) identifica las parcelas por referencia a un plano de subdivisión archivado en los registros públicos. La descripción por rumbos y distancias traza los linderos con rumbos y distancias en lugar de remitirse a un plano."
  },
  "RERI-PROP-021": {
-  "question": "Un gobierno toma tierras agrícolas por una carretera y paga un valor de mercado justo. ¿Qué poder ejerce?",
+  "question": "El gobierno expropia tierras agrícolas para construir una carretera y paga el valor justo de mercado. ¿Qué poder está ejerciendo?",
   "optionA": "Dominio eminente",
-  "optionB": "Poder policial",
+  "optionB": "Poder de policía",
   "optionC": "Reversión al estado por falta de herederos",
   "optionD": "Tributación",
-  "explanation": "El dominio eminente es el poder del gobierno de tomar propiedad privada para uso público con justa compensación, realizada mediante condenación. El poder policial regula el uso a través de la zonificación y códigos sin tener título ni pagar compensación."
+  "explanation": "El dominio eminente (eminent domain) es la facultad del gobierno de tomar propiedad privada para uso público a cambio de una indemnización justa, mediante un procedimiento de expropiación. El poder de policía regula el uso mediante la zonificación y los códigos, sin adquirir el título ni pagar indemnización."
  },
  "RERI-PROP-022": {
   "question": "La forma irregular de un lote impide separar el garaje 10 pies del lindero, como exige la norma. ¿Qué excepción debe solicitar el propietario?",
@@ -72,36 +72,36 @@
   "explanation": "La excepción de zonificación permite apartarse de un requisito como la distancia al lindero si las condiciones especiales del terreno hacen difícil cumplirlo. Un permiso de uso condicional autoriza un uso especial del terreno, sin modificar las dimensiones exigidas."
  },
  "RERI-PROP-023": {
-  "question": "Una tienda de comestibles legal permanece después de rezonear al uso residencial. ¿Cuál es su estado?",
+  "question": "Tras un cambio de zonificación a uso residencial, sigue funcionando una tienda de comestibles que era legal. ¿Cuál es su situación?",
   "optionA": "Uso legal no conforme",
   "optionB": "Zonificación puntual",
   "optionC": "Uso condicional",
   "optionD": "Excepción a la norma de zonificación",
-  "explanation": "Un uso que era legal antes de que un cambio de zonificación pueda continuar como un uso legal no conforme (abuelo), aunque generalmente no puede ser expandido o reconstruido después de la destrucción mayor. Spot zoning está rezoning una sola parcela inconsistente con el plan circundante y es a menudo inválido."
+  "explanation": "Un uso que era legal antes de un cambio de zonificación puede continuar como uso legal no conforme (por derechos adquiridos), aunque por lo general no puede ampliarse ni reconstruirse tras una destrucción importante. La zonificación puntual (spot zoning) es la rezonificación de una sola parcela de forma incompatible con el plan de los alrededores y a menudo es inválida."
  },
  "RERI-PROP-026": {
-  "question": "Un acceso al lago registrado beneficios de la facilidad de acceso del propietario A. Un paquete vende ese paquete. ¿Qué le pasa al aliviado?",
-  "optionA": "Termina a la venta",
-  "optionB": "Corre con la tierra",
-  "optionC": "Sigue siendo personal a A",
-  "optionD": "Se requiere una nueva subvención",
-  "explanation": "Este es un aprendiz de alivianamiento: El paquete de A es el arrendamiento dominante, el lote vecino que cruza es el tenimiento serviente, y el aliviado corre con la tierra a nuevos propietarios. Un aliviado en bruto, como una línea de utilidad, beneficia a una persona o empresa en lugar de un paquete."
+  "question": "Una servidumbre de acceso al lago, inscrita en el registro, beneficia a la parcela del propietario A. A vende esa parcela. ¿Qué ocurre con la servidumbre?",
+  "optionA": "Se extingue con la venta",
+  "optionB": "Se transmite junto con el terreno",
+  "optionC": "Sigue perteneciendo personalmente a A",
+  "optionD": "Requiere una nueva concesión",
+  "explanation": "Se trata de una servidumbre real o predial (easement appurtenant): la parcela de A es el predio dominante, el lote vecino que se cruza es el predio sirviente y la servidumbre se transmite con el terreno a los nuevos propietarios. Una servidumbre personal (easement in gross), como la de una línea de servicios públicos, beneficia a una persona o empresa y no a una parcela."
  },
  "RERI-OWN-001": {
-  "question": "Los copropietarios tienen acciones desiguales que pasan a sus herederos. ¿Qué forma de propiedad es esta?",
-  "optionA": "Tenacidad conjunta",
-  "optionB": "Copropiedad matrimonial por la totalidad",
+  "question": "Los copropietarios tienen participaciones desiguales que pasan a sus herederos. ¿Qué forma de propiedad es?",
+  "optionA": "Copropiedad conjunta (joint tenancy)",
+  "optionB": "Tenencia por la totalidad",
   "optionC": "Copropiedad en común",
-  "optionD": "Propiedad en varias",
-  "explanation": "Los inquilinos en común pueden tener intereses desiguales y cada uno puede vender o compartir, sin derecho de sobrevivencia. La adolescencia conjunta requiere intereses iguales y pasa la parte del propietario fallecido a los sobrevivientes, y la variedad es propiedad de una sola persona."
+  "optionD": "Propiedad individual (severalty)",
+  "explanation": "Los copropietarios en común (tenants in common) pueden tener participaciones indivisas desiguales y cada uno puede vender o legar la suya, sin derecho de supervivencia. La copropiedad conjunta exige participaciones iguales y la parte del fallecido pasa a los sobrevivientes, y la propiedad individual (severalty) es la de una sola persona."
  },
  "RERI-OWN-003": {
   "question": "Dos cónyuges son propietarios de un inmueble. Ninguno puede transmitirlo por separado y, al fallecer uno, el otro adquiere la totalidad. ¿Qué forma de propiedad es?",
-  "optionA": "Copropiedad con derecho de supervivencia",
-  "optionB": "Copropiedad matrimonial por la totalidad",
+  "optionA": "Copropiedad conjunta con derecho de supervivencia",
+  "optionB": "Tenencia por la totalidad",
   "optionC": "Copropiedad en común",
   "optionD": "Régimen de bienes gananciales",
-  "explanation": "La adolescencia por todo el país, reconocida en algunos estados por parejas casadas, lleva sobrevivencia y no puede ser cortada o transmitida por un solo cónyuge. Un inquilino conjunto, por contraste, puede cortar la tenacidad conjunta mediante la transmisión de una parte sin el consentimiento de los demás."
+  "explanation": "La tenencia por la totalidad (tenancy by the entirety), reconocida en algunos estados para parejas casadas, incluye el derecho de supervivencia y un solo cónyuge no puede dividirla ni transmitirla. En cambio, un copropietario conjunto (joint tenant) puede romper la copropiedad conjunta al transmitir su parte sin el consentimiento de los demás."
  },
  "RERI-OWN-007": {
   "question": "Se transmite un terreno «mientras se use como parque público». ¿Qué ocurre cuando deja de dársele ese uso?",
@@ -109,31 +109,31 @@
   "optionB": "El municipio conserva el dominio pleno absoluto",
   "optionC": "El terreno pasa al estado por falta de herederos",
   "optionD": "El terreno vuelve automáticamente al otorgante o a sus herederos",
-  "explanation": "Palabras como \"tanto como\" crean una cuota simple determinante, que termina automáticamente cuando la condición se rompe, dejando al otorgante una posibilidad de reverter. Un sujeto simple de honorarios a una condición posterior ('pero si') en lugar requiere que el otorgante ejerza un derecho de reentrada."
+  "explanation": "Palabras como \"mientras\" (so long as) crean un dominio pleno determinable (fee simple determinable), que termina automáticamente cuando se incumple la condición y deja al otorgante una posibilidad de reversión. En cambio, un dominio pleno sujeto a condición resolutoria (\"pero si\") exige que el otorgante ejerza un derecho de reingreso."
  },
  "RERI-OWN-011": {
   "question": "Al vencer el contrato, el inquilino permanece en el inmueble sin el consentimiento del arrendador. ¿Qué tipo de tenencia existe?",
   "optionA": "Arrendamiento a voluntad",
   "optionB": "Arrendamiento de mes a mes",
   "optionC": "Arrendamiento por plazo fijo",
-  "optionD": "Ocupación tras el vencimiento sin consentimiento",
-  "explanation": "Al quedarse sin permiso después de vencer el contrato, el inquilino pasa a ocupar el inmueble sin consentimiento (tenancy at sufferance). Si el arrendador aceptara el pago de la renta, podría crearse un arrendamiento periódico."
+  "optionD": "Arrendamiento por tolerancia",
+  "explanation": "El inquilino que permanece después de terminar el arrendamiento sin el consentimiento del arrendador tiene un arrendamiento por tolerancia (tenancy at sufferance), el derecho de ocupación de menor rango. Si el arrendador hubiera aceptado la renta, podría haberse creado un arrendamiento periódico, pero aquí no ha dado su consentimiento."
  },
  "RERI-OWN-015": {
-  "question": "Un tejador no pagado registra el puesto de un mecánico contra la casa mejorada. ¿Cómo está clasificado el mimbre?",
+  "question": "Un techador que no recibió el pago inscribe un gravamen de construcción (mechanic's lien) contra la casa en la que hizo la mejora. ¿Cómo se clasifica ese gravamen?",
   "optionA": "General e involuntario",
   "optionB": "Específico y voluntario",
   "optionC": "Específico e involuntario",
   "optionD": "General y voluntario",
-  "explanation": "El mimbre mecánico se adhiere únicamente a la propiedad donde se realizó el trabajo, haciéndolo específico, y surge por ley sin el consentimiento del propietario, haciéndolo involuntario. Una hipoteca es un verdadero derecho voluntario, mientras que un juicio es general e involuntario."
+  "explanation": "El gravamen de construcción solo recae sobre el inmueble donde se hizo el trabajo, por lo que es específico, y surge por ley sin el consentimiento del propietario, por lo que es involuntario. Una hipoteca es un gravamen específico y voluntario, mientras que un gravamen por sentencia judicial es general e involuntario."
  },
  "RERI-OWN-017": {
-  "question": "¿Qué es innecesario para una escritura válida?",
-  "optionA": "Firma del beneficiario",
-  "optionB": "Grantor competente",
+  "question": "¿Cuál de estos elementos no es necesario para que una escritura sea válida?",
+  "optionA": "Firma del adquirente",
+  "optionB": "Otorgante con capacidad legal",
   "optionC": "Descripción jurídica",
   "optionD": "Cláusula de concesión",
-  "explanation": "Una escritura válida necesita un otorgante competente, un otorgante identificable, consideración, una cláusula de concesión, una descripción legal, la firma del otorgante, y entrega y aceptación. El concesionario generalmente no firma, y la grabación no es necesaria para la validez entre las partes."
+  "explanation": "Una escritura válida requiere un otorgante con capacidad legal, un adquirente identificable, una contraprestación, una cláusula de concesión, una descripción legal, la firma del otorgante, y la entrega y aceptación. El adquirente normalmente no firma, y no se requiere la inscripción para que sea válida entre las partes."
  },
  "RERI-OWN-018": {
   "question": "El propietario firma una escritura y la guarda para entregarla el año siguiente. ¿Cuándo se transmite la propiedad?",
@@ -144,20 +144,20 @@
   "explanation": "El título se transmite cuando el adquirente recibe y acepta la escritura en vida del otorgante. La firma por sí sola no transfiere el título mientras el otorgante conserve el control de la escritura, aunque piense entregarla más adelante."
  },
  "RERI-OWN-023": {
-  "question": "Un comprador más tarde paga valor sin previo aviso de una escritura no registrada anterior, luego registra. ¿Quién generalmente prevalece bajo actos de grabación?",
-  "optionA": "Primer comprador, porque la entrega fue anterior",
-  "optionB": "Vendedor, porque ambas acciones se vuelven nulas",
-  "optionC": "Comprador posterior, como un comprador de buena fe",
-  "optionD": "Ambos compradores como inquilinos en común",
-  "explanation": "La grabación da aviso constructivo al mundo, y un comprador de buena fe posterior para valor sin aviso real o constructivo que registra generalmente prevalece sobre una escritura no registrada anterior, con detalles que varían según el estado. La escritura del primer comprador era válida entre las partes pero no protegía contra el comprador posterior."
+  "question": "Un comprador posterior paga un precio sin tener conocimiento de una escritura anterior no inscrita y luego inscribe la suya. ¿Quién prevalece generalmente según las leyes de registro?",
+  "optionA": "El primer comprador, porque la entrega fue anterior",
+  "optionB": "El vendedor, porque ambas escrituras quedan nulas",
+  "optionC": "El comprador posterior, por ser comprador de buena fe",
+  "optionD": "Ambos compradores, como copropietarios en común",
+  "explanation": "La inscripción da aviso público a todos, y un comprador posterior de buena fe, que paga un precio, no tiene conocimiento real ni presunto (constructive notice) e inscribe su escritura, generalmente prevalece sobre una escritura anterior no inscrita, con detalles que varían según el estado. La escritura del primer comprador era válida entre las partes, pero no lo protegía frente al comprador posterior."
  },
  "RERI-OWN-024": {
-  "question": "¿Qué cobertura protege a un comprador y herederos contra defectos de título cubierto?",
-  "optionA": "Política de título de Lender",
-  "optionB": "Política de título del propietario",
-  "optionC": "Resumen del título",
-  "optionD": "Garantía de casa",
-  "explanation": "La política de un propietario protege al comprador y a sus herederos durante el tiempo que tengan título, hasta el monto de la política. La política del prestamista protege solamente la hipoteca y disminuye mientras el préstamo se paga, mientras que un resumen es simplemente un resumen de los documentos registrados."
+  "question": "¿Qué cobertura protege al comprador y a sus herederos contra los defectos de título cubiertos?",
+  "optionA": "Póliza de título del prestamista",
+  "optionB": "Póliza de título del propietario",
+  "optionC": "Resumen de título (abstract of title)",
+  "optionD": "Garantía de reparaciones del hogar",
+  "explanation": "La póliza del propietario protege al comprador y a sus herederos mientras conserven el título, hasta el monto de la póliza. La póliza del prestamista protege solo al acreedor hipotecario y su cobertura disminuye a medida que se paga el préstamo, mientras que el resumen de título es apenas una síntesis de los documentos inscritos."
  },
  "RERI-VAL-001": {
   "question": "Un comprador pagó $410,000 por una propiedad, pero las ventas comparables indican $395,000. ¿Qué representa la cifra de $395,000?",
@@ -192,28 +192,28 @@
   "explanation": "El mayor y mejor uso de un terreno debe ser legal, físicamente posible, económicamente viable y el más productivo. Un uso no conforme es un uso anterior que la zonificación actual ya no permite. Las oficinas previstas sí están permitidas."
  },
  "RERI-VAL-012": {
-  "question": "¿Qué normas profesionales rigen las evaluaciones requeridas en transacciones federales relacionadas?",
-  "optionA": "Guía de venta de Fannie Mae",
+  "question": "¿Qué normas profesionales rigen las tasaciones exigidas en las transacciones vinculadas al gobierno federal?",
+  "optionA": "Guía de ventas de Fannie Mae",
   "optionB": "USPAP",
-  "optionC": "Párrafo Z",
+  "optionC": "Reglamento Z",
   "optionD": "Reglas del MLS",
-  "explanation": "Las normas uniformes de la práctica profesional de evaluación (USPAP), emitidas por la Junta de Normas de Evaluación de la Fundación de Evaluación, establecen normas de ética de evaluación y desempeño. El Reglamento Z aplica la Ley de la Verdad en la Lending y abarca las declaraciones de crédito, no las normas de evaluación."
+  "explanation": "Las Normas Uniformes de Práctica Profesional de Tasación (USPAP), emitidas por la Junta de Normas de Tasación de la Fundación de Tasación (Appraisal Foundation), fijan las normas de ética y desempeño en las tasaciones. El Reglamento Z aplica la Ley de Veracidad en los Préstamos (Truth in Lending Act) y abarca la divulgación de información de crédito, no las normas de tasación."
  },
  "RERI-VAL-014": {
-  "question": "Después de desarrollar los enfoques de valoración aplicables, ¿qué debe hacer un evaluador después?",
-  "optionA": "Promedio de los valores indicados",
-  "optionB": "Definir el problema de evaluación",
-  "optionC": "Reconcile las indicaciones de valor",
-  "optionD": "Recopilar datos comparables de venta",
-  "explanation": "La reconciliación pesa cada enfoque según su fiabilidad para el tipo de propiedad y produce una opinión final de valor, que se reporta entonces. Un promedio simple es incorrecto porque los enfoques no se dan igual peso, y la definición del problema y la recopilación de datos vienen antes."
+  "question": "Después de desarrollar los enfoques de valoración aplicables, ¿qué debe hacer a continuación el tasador?",
+  "optionA": "Promediar los valores indicados",
+  "optionB": "Definir el problema de la tasación",
+  "optionC": "Conciliar las indicaciones de valor",
+  "optionD": "Recopilar datos de ventas comparables",
+  "explanation": "La conciliación (reconciliation) pondera cada enfoque según su fiabilidad para el tipo de propiedad y produce una sola opinión final de valor, que luego se comunica. Un promedio simple es incorrecto porque los enfoques no reciben el mismo peso, y la definición del problema y la recopilación de datos son pasos anteriores."
  },
  "RERI-VAL-018": {
-  "question": "Un evaluador precios un duplicado exacto de un ornate 1890s casa utilizando materiales idénticos. ¿Qué costo se estima?",
+  "question": "Un tasador calcula el costo de un duplicado exacto, con materiales idénticos, de una casa ornamentada de la década de 1890. ¿Qué costo está estimando?",
   "optionA": "Costo de reproducción",
   "optionB": "Costo de sustitución",
   "optionC": "Precio de mercado",
   "optionD": "Costo de sustitución depreciado",
-  "explanation": "El costo de reproducción es el costo de una réplica exacta utilizando los mismos materiales y diseño. El costo de sustitución es el costo de un edificio con igual utilidad utilizando materiales y métodos modernos, no un duplicado exacto."
+  "explanation": "El costo de reproducción es el de una réplica exacta con los mismos materiales y diseño. El costo de sustitución es el de un edificio con la misma utilidad construido con materiales y métodos modernos, no un duplicado exacto."
  },
  "RERI-VAL-020": {
   "question": "Una casa de cuatro dormitorios tiene un único baño al que solo se accede por un dormitorio. ¿A qué se debe esta pérdida de valor?",
@@ -224,44 +224,44 @@
   "explanation": "La obsolescencia funcional reduce el valor por un diseño deficiente o características anticuadas del propio inmueble, como una mala distribución. La obsolescencia externa surge de factores ajenos al inmueble."
  },
  "RERI-VAL-021": {
-  "question": "El ruido del aeropuerto reduce el valor de la casa. ¿Qué categoría de depreciación se aplica?",
-  "optionA": "Obsolescencia funcional curable",
-  "optionB": "Deterioro físico incurable",
-  "optionC": "Obsolescencia funcional incurable",
-  "optionD": "Obsolescencia externa incurable",
-  "explanation": "La obsolescencia externa (económica) surge de condiciones fuera de la propiedad, por lo que el propietario no puede curarla. La obsolescencia funcional es un defecto dentro de la propiedad misma, como el diseño deficiente, no el ruido fuera del sitio."
+  "question": "El ruido de un aeropuerto reduce el valor de una casa. ¿Qué categoría de depreciación corresponde?",
+  "optionA": "Obsolescencia funcional subsanable",
+  "optionB": "Deterioro físico insubsanable",
+  "optionC": "Obsolescencia funcional insubsanable",
+  "optionD": "Obsolescencia externa insubsanable",
+  "explanation": "La obsolescencia externa (económica) surge de condiciones ajenas a la propiedad, por lo que el propietario no puede subsanarla. La obsolescencia funcional es un defecto de la propia propiedad, como un mal diseño, no el ruido de fuera."
  },
  "RERI-VAL-024": {
-  "question": "Una casa alquila por $2,000 mensuales; ventas comparables apoyan un GRM mensual de 150. ¿Cuál es su valor estimado?",
+  "question": "Una casa se alquila por $2,000 al mes; las ventas comparables respaldan un multiplicador de renta bruta (GRM) mensual de 150. ¿Cuál es su valor estimado?",
   "optionA": "$300,000",
   "optionB": "$3,600,000",
   "optionC": "$240,000",
   "optionD": "$360,000",
-  "explanation": "Para los hogares el GRM se aplica a alquiler mensual: $2,000 x 150 = $300,000. Multiplying annual rent ($24,000 x 150 = $3,600,000) malaplica un multiplicador mensual."
+  "explanation": "En las viviendas, el GRM se aplica a la renta mensual: $2,000 x 150 = $300,000. Multiplicar la renta anual ($24,000 x 150 = $3,600,000) aplica mal un multiplicador mensual."
  },
  "RERI-VAL-026": {
-  "question": "Un banco pide a un agente para una estimación rápida de valor de propiedad de hipoteca. ¿Qué es esto generalmente llamado?",
+  "question": "Un banco le pide a un agente una estimación rápida del valor de una propiedad en ejecución hipotecaria. ¿Cómo se llama generalmente esto?",
   "optionA": "Análisis comparativo del mercado",
-  "optionB": "Broker opinión sobre el precio",
-  "optionC": "Evaluación autorizada",
-  "optionD": "Evaluación fiscal",
+  "optionB": "Opinión de precio de un corredor (BPO)",
+  "optionC": "Tasación por un tasador con licencia",
+  "optionD": "Avalúo fiscal",
   "explanation": "La opinión de precio de un corredor (BPO) es una estimación del valor que prepara el corredor para un prestamista u otro tercero, a menudo para una propiedad con problemas financieros. El análisis comparativo de mercado (CMA) ayuda al vendedor o comprador a fijar o evaluar el precio. Ninguno de los dos constituye una tasación."
  },
  "RERI-CON-001": {
-  "question": "¿Qué contrato surge de la conducta de las partes en lugar de sus palabras habladas o escritas?",
-  "optionA": "Contrato exprés",
+  "question": "¿Qué contrato surge de la conducta de las partes y no de sus palabras habladas o escritas?",
+  "optionA": "Contrato expreso",
   "optionB": "Contrato implícito",
   "optionC": "Contrato unilateral",
-  "optionD": "Contrato ejecuto",
-  "explanation": "Un contrato implícito es creado por las acciones de las partes. Un contrato expreso tiene sus términos declarados oralmente o por escrito, por lo que es el caso opuesto."
+  "optionD": "Contrato consumado",
+  "explanation": "Un contrato implícito se crea por los actos de las partes. Un contrato expreso tiene sus términos declarados de palabra o por escrito, así que es el caso contrario."
  },
  "RERI-CON-003": {
-  "question": "Un comprador y vendedor firman por escrito promesas de comprar y vender una casa. Su contrato es:",
+  "question": "Un comprador y un vendedor firman promesas por escrito de comprar y vender una casa. Su contrato es:",
   "optionA": "Bilateral y expreso",
   "optionB": "Unilateral y expreso",
-  "optionC": "Bilaterales e implícitos",
-  "optionD": "Unilateral y ejecutado",
-  "explanation": "Ambas partes intercambiaron promesas, lo que la hace bilateral, y los términos se declaran por escrito, lo que lo hace expresar. No es implícito porque nada tuvo que inferir de conducta."
+  "optionC": "Bilateral e implícito",
+  "optionD": "Unilateral y consumado",
+  "explanation": "Las dos partes intercambiaron promesas, por lo que es bilateral, y los términos constan por escrito, por lo que es expreso. No es implícito porque no hubo que deducir nada de la conducta."
  },
  "RERI-CON-004": {
   "question": "¿Qué elemento NO se exige para que un contrato de compraventa de bienes raíces sea válido?",
@@ -272,12 +272,12 @@
   "explanation": "La inscripción en el registro da aviso legal a terceros, pero no determina la validez del contrato entre las partes. Son esenciales la capacidad legal de las partes, la oferta, la aceptación y la contraprestación."
  },
  "RERI-CON-005": {
-  "question": "Después de acordar oralmente una venta de 250.000 dólares en casa, el vendedor se niega a firmar. El acuerdo es generalmente:",
-  "optionA": "Vódida por falta de consideración",
-  "optionB": "Aplicable porque se acordó el precio",
+  "question": "Después de acordar verbalmente la venta de una casa por $250,000, el vendedor se niega a firmar. Por lo general, el acuerdo es:",
+  "optionA": "Nulo por falta de contraprestación",
+  "optionB": "Exigible porque se acordó el precio",
   "optionC": "Anulable únicamente a petición del comprador",
-  "optionD": "No se puede aplicar en virtud del Estatuto de los Fraudes",
-  "explanation": "El Estatuto de Fraudes exige que los contratos de venta de bienes raíces se apliquen por escrito ante los tribunales, y no es nulo por falta de consideración porque se acordó el precio."
+  "optionD": "No exigible según el Estatuto de Fraudes",
+  "explanation": "El Estatuto de Fraudes (Statute of Frauds) exige que los contratos de compraventa de bienes raíces consten por escrito para que puedan hacerse cumplir en un tribunal. El acuerdo no es nulo por falta de contraprestación, porque se acordó el precio."
  },
  "RERI-CON-007": {
   "question": "Una persona de 17 años acepta comprarle un condominio a un adulto. Según las normas generales de contratación, ¿qué validez tiene el contrato?",
@@ -288,36 +288,36 @@
   "explanation": "El menor carece de plena capacidad legal y puede dejar sin efecto el contrato. El adulto sigue obligado. El contrato es anulable porque el menor también puede optar por cumplirlo."
  },
  "RERI-CON-010": {
-  "question": "La semana pasada se firmó un contrato de compra válido; el cierre es el mes próximo. El contrato es actualmente:",
-  "optionA": "Ejecutados",
-  "optionB": "Vacío",
-  "optionC": "Unilaterales",
-  "optionD": "Ejecución",
-  "explanation": "Un contrato es ejecutable mientras que las obligaciones permanecen por cumplir, como aquí antes de cerrar. Se ejecuta sólo después de que ambas partes hayan cumplido plenamente."
+  "question": "La semana pasada se firmó un contrato de compraventa válido; el cierre es el próximo mes. En este momento, el contrato está:",
+  "optionA": "Consumado (executed)",
+  "optionB": "Nulo",
+  "optionC": "Unilateral",
+  "optionD": "Pendiente de cumplimiento (executory)",
+  "explanation": "Un contrato está pendiente de cumplimiento mientras quedan obligaciones por cumplir, como aquí antes del cierre. Solo queda consumado cuando ambas partes han cumplido plenamente."
  },
  "RERI-CON-014": {
-  "question": "Un vendedor viola un contrato válido para una oferta superior. El comprador quiere la casa. ¿Qué remedio cabe?",
+  "question": "Un vendedor incumple un contrato válido para aceptar una oferta más alta. El comprador quiere la casa. ¿Qué recurso corresponde?",
   "optionA": "Rescisión",
   "optionB": "Indemnización pactada de antemano",
   "optionC": "Ejecución específica",
-  "optionD": "Daños compensatorios y punitivos",
-  "explanation": "Debido a que cada parcela de tierra es única, un tribunal puede ordenar al vendedor que traslade la propiedad. La rescisión cancelaría el contrato, lo contrario de lo que el comprador quiere."
+  "optionD": "Daños y perjuicios compensatorios y punitivos",
+  "explanation": "Como cada parcela de terreno es única, un tribunal puede ordenar al vendedor que incumplió que transmita la propiedad. La rescisión cancelaría el contrato, lo contrario de lo que quiere el comprador."
  },
  "RERI-CON-015": {
-  "question": "¿Qué requiere una cláusula de \"tiempo es de la esencia\" en un contrato de ventas inmobiliarias?",
-  "optionA": "Cerrar dentro de un tiempo razonable después de",
-  "optionB": "Permitir al comprador una prórroga de plazo",
-  "optionC": "Cumplir los plazos exactamente para evitar incumplimientos",
-  "optionD": "Registro rápido para evitar la caducidad",
-  "explanation": "La cláusula hace que las fechas declaradas sean estrictas, por lo que falta una violación. Sin la cláusula, los tribunales a menudo permiten el desempeño dentro de un plazo razonable."
+  "question": "¿Qué exige una cláusula de \"el plazo es esencial\" (time is of the essence) en un contrato de compraventa de bienes raíces?",
+  "optionA": "Cerrar dentro de un plazo razonable posterior",
+  "optionB": "Conceder al comprador una prórroga del plazo",
+  "optionC": "Cumplir los plazos exactamente para no incurrir en incumplimiento",
+  "optionD": "Inscribir pronto el contrato para evitar su caducidad",
+  "explanation": "La cláusula hace que las fechas fijadas sean estrictas, de modo que no cumplir una de ellas constituye un incumplimiento. Sin la cláusula, los tribunales a menudo permiten cumplir dentro de un plazo razonable."
  },
  "RERI-CON-016": {
-  "question": "Un comprador transfiere los derechos contractuales a su hermano pero sigue siendo responsable de la no ejecución. Esta transferencia es:",
+  "question": "Una compradora transfiere sus derechos contractuales a su hermano, pero sigue siendo responsable en caso de incumplimiento. Esta transferencia es:",
   "optionA": "Novación",
   "optionB": "Rescisión",
-  "optionC": "Asignación",
+  "optionC": "Cesión",
   "optionD": "Opción de compra",
-  "explanation": "En una asignación la parte original se mantiene en segundo lugar responsable. Una novación sustituye a una nueva parte o contrato y libera a la parte original, que no ocurrió aquí."
+  "explanation": "En una cesión (assignment), la parte original sigue siendo responsable de forma subsidiaria. La novación sustituye una parte o un contrato por otro nuevo y libera a la parte original, lo que aquí no ocurrió."
  },
  "RERI-CON-018": {
   "question": "Un comprador rechaza una contraoferta de $310,000. El vendedor firma después la oferta original de $300,000. ¿Qué efecto tiene esa firma?",
@@ -328,44 +328,44 @@
   "explanation": "La contraoferta pone fin a la oferta inicial, por lo que el vendedor ya no puede aceptarla. Al firmarla después, hace una nueva oferta que el comprador puede aceptar o rechazar."
  },
  "RERI-CON-021": {
-  "question": "Un prestamista niega una aplicación de buena fe antes del plazo de financiación-contingencia. ¿Qué puede hacer el comprador?",
-  "optionA": "Cerrar el uso de efectivo en su lugar",
-  "optionB": "Cancelar y recuperar dinero serio",
-  "optionC": "Prohibido dinero serio como daños",
-  "optionD": "Dele el agente de aviso para la negación",
-  "explanation": "Una contingencia de financiación permite al comprador retirarse sin penalización si el préstamo es negado a pesar de los esfuerzos de buena fe. El dinero serio no se pierde porque el comprador no ha infringido."
+  "question": "Un prestamista rechaza una solicitud presentada de buena fe antes de que venza el plazo de la contingencia de financiamiento. ¿Qué puede hacer el comprador?",
+  "optionA": "Cerrar pagando en efectivo en su lugar",
+  "optionB": "Cancelar y recuperar el depósito de buena fe",
+  "optionC": "Perder el depósito de buena fe como indemnización",
+  "optionD": "Demandar al agente del vendedor por el rechazo",
+  "explanation": "La contingencia de financiamiento permite al comprador retirarse sin penalidad si le niegan el préstamo a pesar de haberlo gestionado de buena fe. No pierde el depósito de buena fe (earnest money) porque no ha incumplido."
  },
  "RERI-CON-033": {
-  "question": "El vendedor muere tres semanas en un listado de seis meses, antes de que un comprador sea encontrado. ¿Qué pasa?",
-  "optionA": "Continúa hasta la expiración",
+  "question": "El vendedor muere cuando van tres semanas de un contrato de listado de seis meses, antes de que se encuentre un comprador. ¿Qué ocurre con el contrato?",
+  "optionA": "Continúa hasta su vencimiento",
   "optionB": "Pasa automáticamente a los herederos",
   "optionC": "Se convierte en un listado abierto",
-  "optionD": "Terminados por el funcionamiento de la ley",
-  "explanation": "La muerte o incapacidad del director o del corredor termina una relación de agencia. Los herederos o la finca deben firmar un nuevo listado si desean vender."
+  "optionD": "Termina por efecto de la ley",
+  "explanation": "La muerte o incapacidad del representado o del corredor pone fin a la relación de agencia. Los herederos o la sucesión deben firmar un nuevo contrato de listado si desean vender."
  },
  "RERI-CON-034": {
-  "question": "¿Qué evento NO terminaría una relación agencia de listado?",
-  "optionA": "El fuego destruye la propiedad",
+  "question": "¿Cuál de estos hechos NO pondría fin a una relación de agencia de listado?",
+  "optionA": "Un incendio destruye la propiedad",
   "optionB": "La quiebra del vendedor",
-  "optionC": "Broker contrata personal nuevo",
-  "optionD": "El plazo de inclusión expira",
-  "explanation": "El organismo termina por completar, expirar, mutuo acuerdo, revocación, renuncia, muerte o incapacidad, destrucción de la propiedad o bancarrota. La adición de personal a la intermediación no cambia nada acerca de la lista."
+  "optionC": "El corredor contrata personal nuevo",
+  "optionD": "Vence el plazo del listado",
+  "explanation": "La agencia termina por cumplimiento, vencimiento, mutuo acuerdo, revocación, renuncia, muerte o incapacidad, destrucción de la propiedad o quiebra. Sumar personal a la firma de corretaje no cambia nada del listado."
  },
  "RERI-CON-035": {
-  "question": "Un vendedor dice en privado que aceptaría $20,000 abajo lista. Un comprador pide al agente por lo mínimo. ¿Qué debe hacer el agente?",
-  "optionA": "Discúlpelo como un hecho material",
-  "optionB": "Discúlpese sólo a un comprador aprobado",
-  "optionC": "Mantenga la figura confidencial",
-  "optionD": "Estimación en lugar de nombrar la figura",
-  "explanation": "El deber de confidencialidad protege la posición de negociación del cliente. Rhode Island enumera la disposición del vendedor a aceptar menos que el precio que pide como información confidencial (R.I. Gen. Laws 5-20.6-2), y un representante del cliente designado debe mantenerlo confidencial (5-20.6-5(a))."
+  "question": "Un vendedor dice en privado que aceptaría $20,000 menos que el precio de lista. Un comprador le pregunta al agente cuál es el precio mínimo. ¿Qué debe hacer el agente?",
+  "optionA": "Divulgarlo como un hecho material",
+  "optionB": "Divulgarlo solo a un comprador preaprobado",
+  "optionC": "Mantener la cifra en confidencialidad",
+  "optionD": "Dar una estimación en lugar de la cifra",
+  "explanation": "El deber de confidencialidad protege la posición negociadora del cliente. Rhode Island incluye entre la información confidencial la disposición del vendedor a aceptar menos que el precio pedido (R.I. Gen. Laws 5-20.6-2), y un representante designado del cliente debe mantenerla en confidencialidad (5-20.6-5(a))."
  },
  "RERI-CON-037": {
-  "question": "Un vendedor pide al agente que oculte inundaciones de sótano no visibles durante las presentaciones. ¿Qué debe hacer el agente?",
-  "optionA": "Obedezca la instrucción de permanecer en silencio",
-  "optionB": "Discípese sólo si se le pregunta directamente",
-  "optionC": "Retirada sin revelarla",
+  "question": "Un vendedor le pide al agente que oculte una inundación del sótano que no se ve durante las visitas. ¿Qué debe hacer el agente?",
+  "optionA": "Obedecer la instrucción de guardar silencio",
+  "optionB": "Divulgarlo solo si se lo preguntan directamente",
+  "optionC": "Retirarse sin divulgarlo",
   "optionD": "Informar a los posibles compradores",
-  "explanation": "Debe revelarse un defecto material latente conocido, y el deber de obediencia sólo cubre las instrucciones legales. Esperar a un comprador a preguntar no es suficiente porque el defecto no puede ser descubierto por inspección."
+  "explanation": "Un defecto material oculto que se conoce debe divulgarse, y el deber de obediencia solo abarca las instrucciones lícitas. No basta con esperar a que un comprador pregunte, porque el defecto no puede descubrirse con una inspección."
  },
  "RERI-CON-038": {
   "question": "Un agente que representa al vendedor afirma que la vista de la casa es «la mejor de la ciudad». ¿Cómo se clasifica esa afirmación?",
@@ -376,12 +376,12 @@
   "explanation": "La exageración publicitaria es una opinión que un comprador razonable no tomaría como un hecho. Una declaración falsa sobre un hecho relevante sería afirmar, por ejemplo, que el techo es nuevo cuando no lo es."
  },
  "RERI-PRAC-001": {
-  "question": "Un vendedor quiere una cláusula de vida-estado personalizado. ¿Qué debe recomendar el vendedor?",
+  "question": "Un vendedor quiere una cláusula de usufructo vitalicio (life estate) redactada a medida. ¿Qué debe recomendar el agente de ventas?",
   "optionA": "Copiar un contrato anterior",
   "optionB": "Consultar a un abogado",
-  "optionC": "Que el corredor lo redacte",
-  "optionD": "Añádalo después de las señales del comprador",
-  "explanation": "La redacción de un idioma legal personalizado es la práctica no autorizada de derecho, por lo que los licenciatarios llenan formularios aprobados y remiten preguntas legales a un abogado. Tener el proyecto de corredor es todavía la práctica de la ley sin licencia."
+  "optionC": "Que el corredor la redacte",
+  "optionD": "Añadirla después de que firme el comprador",
+  "explanation": "Redactar cláusulas legales a medida es ejercer la abogacía sin autorización, por lo que los titulares de licencia completan formularios aprobados y remiten las preguntas legales a un abogado. Que la redacte el corredor sigue siendo ejercer el derecho sin licencia."
  },
  "RERI-PRAC-003": {
   "question": "Un corredor mezcla los depósitos de buena fe con los fondos de operación del negocio. ¿Qué infracción comete?",
@@ -389,71 +389,71 @@
   "optionB": "Conversión",
   "optionC": "Novación",
   "optionD": "Constitución de garantía sin entregar la posesión",
-  "explanation": "El mezclar es mezclar los fondos de clientes o clientes con el dinero propio del corredor. Rhode Island requiere dinero de garantía bloqueada para ser mantenido en una cuenta separada y barras que lo comuniquen con los propios fondos del licenciatario (R.I. Gen. Laws 5-20.5-26(a)(1)(i)). La conversión es el acto más serio de usar esos fondos como uno propio."
+  "explanation": "La mezcla indebida de fondos (commingling) consiste en mezclar el dinero de los clientes con el del propio corredor. Rhode Island exige que el dinero en depósito en garantía (escrow) se mantenga en una cuenta separada y prohíbe mezclarlo con los fondos del titular de licencia (R.I. Gen. Laws 5-20.5-26(a)(1)(i)). La conversión es el acto más grave de usar esos fondos como propios."
  },
  "RERI-PRAC-005": {
-  "question": "¿Quién supervisa a un vendedor que trabaja como contratista independiente?",
-  "optionA": "Comisión Estatal de Bienes Inmuebles",
+  "question": "¿Quién supervisa a un agente de ventas que trabaja como contratista independiente?",
+  "optionA": "La comisión estatal de bienes raíces",
   "optionB": "Servicio local de listados múltiples (MLS)",
   "optionC": "El corredor que lo emplea",
-  "optionD": "Ventas solas",
-  "explanation": "Un vendedor trabaja bajo un corredor licenciado, que debe supervisar las actividades inmobiliarias de ese vendedor. En Rhode Island un corredor no supervisa adecuadamente a los vendedores es un terreno para la disciplina (R.I. Gen. Laws 5-20.5-14(a)(16))."
+  "optionD": "Solo el propio agente de ventas",
+  "explanation": "Un agente de ventas trabaja bajo un corredor con licencia, que debe supervisar sus actividades inmobiliarias. En Rhode Island, que un corredor no supervise adecuadamente a sus agentes de ventas es motivo de sanción disciplinaria (R.I. Gen. Laws 5-20.5-14(a)(16))."
  },
  "RERI-PRAC-006": {
-  "question": "Un propietario encuentra un comprador de $400.000 durante un anuncio exclusivo de 5 % de derecho a vender. ¿Qué comisión se debe?",
+  "question": "Durante un contrato de listado con derecho exclusivo de venta al 5%, el propietario encuentra un comprador que paga $400,000. ¿Qué comisión se debe?",
   "optionA": "$20,000",
-  "optionB": "Sólo gastos reembolsados",
+  "optionB": "Solo el reembolso de los gastos",
   "optionC": "$10,000",
   "optionD": "$12,000",
-  "explanation": "Un listado exclusivo de derecha a venta paga al corredor sin importar quién encuentre al comprador: $400.000 x 0.05 = $20,000. Pagar nada más allá de los gastos describiría un listado exclusivo de agencia cuando el propietario vende."
+  "explanation": "En un listado con derecho exclusivo de venta (exclusive right-to-sell), el corredor cobra sin importar quién encuentre al comprador: $400,000 x 0.05 = $20,000. No pagar nada aparte de los gastos describiría un listado de agencia exclusiva cuando vende el propietario."
  },
  "RERI-PRAC-007": {
-  "question": "Bajo un listado exclusivo-organismo, un propietario vende a un vecino sin ayuda de corredor. ¿Qué comisión se debe?",
-  "optionA": "Comisión acordada",
-  "optionB": "No comision",
-  "optionC": "Mediana comisión acordada",
-  "optionD": "Comisión sólo si la MLS",
-  "explanation": "Una agencia exclusiva nombra a un corredor, pero se reserva el derecho del propietario a vender personalmente sin tener que pagar una comisión. La comisión completa independientemente de quién vende describe un listado exclusivo de derecho a venta."
+  "question": "Con un listado de agencia exclusiva, el propietario vende a un vecino sin ayuda del corredor. ¿Qué comisión se debe?",
+  "optionA": "La comisión completa acordada",
+  "optionB": "Ninguna comisión",
+  "optionC": "La mitad de la comisión acordada",
+  "optionD": "Comisión solo si figura en el MLS",
+  "explanation": "Un listado de agencia exclusiva nombra a un solo corredor, pero reserva al propietario el derecho de vender por su cuenta sin deber comisión. La comisión completa sin importar quién venda corresponde a un listado con derecho exclusivo de venta."
  },
  "RERI-PRAC-008": {
-  "question": "Un propietario le da a tres corredores listas abiertas. ¿Qué corredor gana la comisión?",
-  "optionA": "Las tres partes por igual",
-  "optionB": "Primer corredor contratado",
-  "optionC": "Broker citando el precio más alto",
-  "optionD": "Broker que adquiere la venta",
-  "explanation": "Una lista abierta no es concluyente y paga sólo al corredor que es la causa de compra de la venta, es decir, el que cuyos esfuerzos produjeron el comprador listo, dispuesto y capaz. Firmar primero no da prioridad bajo listas abiertas."
+  "question": "Un propietario da listados abiertos a tres corredores. ¿Cuál de ellos gana la comisión?",
+  "optionA": "Los tres la reparten por igual",
+  "optionB": "El primer corredor contratado",
+  "optionC": "El corredor que propone el precio más alto",
+  "optionD": "El corredor que consigue la venta",
+  "explanation": "Un listado abierto no es exclusivo y paga solo al corredor que es la causa eficiente (procuring cause) de la venta, es decir, aquel cuyas gestiones consiguieron un comprador listo, dispuesto y capaz. Firmar primero no da prioridad en los listados abiertos."
  },
  "RERI-PRAC-015": {
   "question": "Unos compradores hispanos piden ver todas las propiedades disponibles. Un agente solo les muestra viviendas en barrios hispanos. ¿Cómo se llama esta práctica?",
   "optionA": "Inducir ventas por temor a cambios demográficos (blockbusting)",
   "optionB": "Excluir del crédito a determinadas zonas (redlining)",
   "optionC": "Exageración publicitaria",
-  "optionD": "Dirigir a los compradores a ciertos barrios por discriminación (steering)",
+  "optionD": "Orientación dirigida (steering)",
   "explanation": "El steering consiste en orientar a los compradores hacia ciertas zonas o alejarlos de ellas por una característica protegida. El redlining ocurre cuando un prestamista rechaza préstamos en una zona por la raza u otra característica protegida de sus residentes."
  },
  "RERI-PRAC-016": {
-  "question": "Los volantes de un agente afirman que las minorías que llegan bajarán los valores e instan a los propietarios a vender. ¿Qué es esta práctica?",
-  "optionA": "Dirigir a los compradores a ciertos barrios por discriminación (steering)",
+  "question": "Los volantes de un agente afirman que la llegada de minorías hará bajar los valores e instan a los propietarios a vender. ¿Qué práctica es esta?",
+  "optionA": "Orientación dirigida (steering)",
   "optionB": "Inducir ventas por temor a cambios demográficos (blockbusting)",
   "optionC": "Excluir del crédito a determinadas zonas (redlining)",
-  "optionD": "Provocación legítima",
-  "explanation": "Bloquear, o inducir a los propietarios a vender, alegando que personas de una clase protegida se están moviendo. Dirección en lugar de dirigir a los compradores hacia o lejos de los barrios."
+  "optionD": "Captación legítima de clientes",
+  "explanation": "El blockbusting, o venta por pánico, consiste en inducir a los propietarios a vender afirmando que personas de una categoría protegida se están mudando al barrio. El steering, en cambio, orienta a los compradores hacia ciertos barrios o los aleja de ellos."
  },
  "RERI-PRAC-019": {
-  "question": "Un inquilino que utiliza una silla de ruedas solicita que se atrapen los bares bajo la Ley de vivienda justa. ¿Qué debe hacer el propietario privado en general?",
-  "optionA": "Rechazar las alteraciones permanentes",
-  "optionB": "Instalarlos a expensas del propietario",
-  "optionC": "Permítelos a expensas de inquilino",
-  "optionD": "Alquiler de alquiler para cubrir la instalación",
-  "explanation": "La ley de vivienda justa requiere que los propietarios permitan modificaciones razonables para una persona con discapacidad a expensas de esa persona. La Ley de Prácticas de Vivienda Justo de Rhode Island dice lo mismo y permite que el propietario requiera la restauración del interior a la salida (R.I. Gen. Laws 34-37-4(d))."
+  "question": "Un inquilino en silla de ruedas solicita barras de apoyo amparándose en la Ley de Vivienda Justa. ¿Qué debe hacer generalmente el arrendador privado?",
+  "optionA": "Negarse a las modificaciones permanentes",
+  "optionB": "Instalarlas por cuenta del arrendador",
+  "optionC": "Permitirlas por cuenta del inquilino",
+  "optionD": "Subir la renta para cubrir la instalación",
+  "explanation": "Las leyes de vivienda justa exigen que los arrendadores permitan modificaciones razonables para una persona con discapacidad, a costa de esa persona. La ley de Rhode Island sobre prácticas de vivienda justa (Fair Housing Practices Act) dice lo mismo y permite al arrendador exigir que se restaure el interior al desocupar (R.I. Gen. Laws 34-37-4(d))."
  },
  "RERI-PRAC-021": {
-  "question": "Un vendedor exagera a sabiendas las imágenes cuadradas en el MLS. ¿Qué doctrina puede hacer que el corredor de empleación sea responsable?",
-  "optionA": "Responsabilidad por actos de terceros",
-  "optionB": "Empacado de la caveta",
-  "optionC": "Causa de riesgo",
-  "optionD": "Aviso constructivo",
-  "explanation": "La responsabilidad vicaria hace que un corredor responda por los actos de licencias afiliadas dentro del ámbito de su trabajo, por lo que la supervisión es estrecha. El empuje de caveat no excusa la tergiversación de un licenciatario."
+  "question": "Un agente de ventas exagera a sabiendas los pies cuadrados en el MLS. ¿Qué doctrina puede hacer responsable también al corredor que lo emplea?",
+  "optionA": "Responsabilidad indirecta (vicarious liability)",
+  "optionB": "Que el comprador asume el riesgo (caveat emptor)",
+  "optionC": "Causa eficiente (procuring cause)",
+  "optionD": "Aviso presunto (constructive notice)",
+  "explanation": "La responsabilidad indirecta hace que un corredor responda por los actos de los titulares de licencia afiliados dentro del ámbito de su trabajo, por eso es importante una supervisión estrecha. El principio de caveat emptor no excusa la tergiversación de un titular de licencia."
  },
  "RERI-DISC-001": {
   "question": "Antes de alquilar un apartamento construido en 1970, ¿qué debe entregar el arrendador según las normas federales de divulgación de riesgos del plomo?",
@@ -464,68 +464,68 @@
   "explanation": "Para las viviendas construidas antes de 1978, los vendedores y arrendadores deben entregar el folleto de la EPA e informar de la presencia y los riesgos conocidos de pintura con plomo. Esta norma no exige hacer pruebas ni retirar la pintura."
  },
  "RERI-DISC-002": {
-  "question": "Para una casa de 1955, un período de inspección de 10 días de californamiento acordado comienza el 1 de junio. ¿Cuándo expira?",
+  "question": "Para una casa de 1955, un período acordado de inspección de plomo de 10 días naturales comienza el 1 de junio. ¿Cuándo vence?",
   "optionA": "11 de junio",
   "optionB": "4 de junio",
-  "optionC": "1o de julio",
-  "optionD": "Diez días después de cerrar",
-  "explanation": "Diez días naturales después del 1 de junio es el 11 de junio en el período acordado. La EPA requiere una oportunidad de inspección antes de que el comprador se obligue; la aceptación de contratos por sí sola no inicia un plazo federal universal."
+  "optionC": "1 de julio",
+  "optionD": "Diez días después del cierre",
+  "explanation": "Diez días naturales después del 1 de junio es el 11 de junio según el período acordado. La EPA exige que haya oportunidad de inspeccionar antes de que el comprador quede obligado; la sola aceptación del contrato no inicia un plazo federal universal."
  },
  "RERI-DISC-004": {
-  "question": "Las pruebas de radón muestran 3.2 y 5.6 pCi/L. Usando su nivel de acción promedio y de EPA, ¿qué debe hacer el propietario?",
-  "optionA": "No tome ninguna medida; un resultado fue inferior a 4",
-  "optionB": "Instala la mitigación del radón",
-  "optionC": "Retesta después de diez años",
-  "optionD": "Sellos de ático y techo",
-  "explanation": "El promedio es (3.2 + 5.6) / 2 = 4.4 pCi/L, por encima del nivel de acción de EPA de 4 pCi/L , por lo que se recomienda la mitigación . Una lectura baja no cancela un promedio alto, y el radón entra desde el suelo, no el ático."
+  "question": "Las pruebas de radón muestran 3.2 y 5.6 pCi/L. Usando el promedio de ambas y el nivel de acción de la EPA, ¿qué debe hacer el propietario?",
+  "optionA": "No hacer nada; un resultado fue inferior a 4",
+  "optionB": "Instalar un sistema de mitigación del radón",
+  "optionC": "Repetir la prueba dentro de diez años",
+  "optionD": "Sellar las ventilaciones del ático y del techo",
+  "explanation": "El promedio es (3.2 + 5.6) / 2 = 4.4 pCi/L, por encima del nivel de acción de la EPA de 4 pCi/L, por lo que se recomienda la mitigación. Una lectura baja no anula un promedio alto, y el radón entra desde el suelo, no por el ático."
  },
  "RERI-DISC-005": {
-  "question": "Mold crece detrás de una conexión de lavado de máquina de lavado. ¿Qué acción aborda el problema subyacente?",
-  "optionA": "Pintar sobre el molde",
-  "optionB": "Arregla la fuga de agua",
-  "optionC": "Renovador de aire de rayos",
-  "optionD": "Aumente la humedad interior",
-  "explanation": "Mold necesita humedad, la remediación duradera comienza por fijar la fuente de agua y luego limpiar o eliminar los materiales afectados. La pintura sobre el molde lo oculta mientras sigue creciendo."
+  "question": "Crece moho detrás de la conexión de una lavadora que tiene una fuga. ¿Qué medida resuelve el problema de fondo?",
+  "optionA": "Pintar sobre el moho",
+  "optionB": "Reparar la fuga de agua",
+  "optionC": "Rociar ambientador",
+  "optionD": "Aumentar la humedad interior",
+  "explanation": "El moho necesita humedad, así que una solución duradera empieza por corregir la fuente de agua y luego limpiar o retirar los materiales afectados. Pintar sobre el moho lo oculta mientras sigue creciendo."
  },
  "RERI-DISC-007": {
-  "question": "Un comprador planea redevelar una antigua estación de gas. ¿Cuál es la principal preocupación ambiental?",
-  "optionA": "Tanques de almacenamiento subterráneo",
-  "optionB": "Aislamiento de espuma de forma de urea",
-  "optionC": "Pintura de plomo en el recipiente",
-  "optionD": "Campos electromagnéticos de línea de energía",
-  "explanation": "Las antiguas estaciones de gas suelen tener tanques de almacenamiento subterráneo que pueden filtrar petróleo en tierra y aguas subterráneas, y las reglas federales y estatales rigen la remoción y limpieza de tanques. UFFI es un problema de aislamiento residencial, no un riesgo de estación de combustible."
+  "question": "Un comprador planea reurbanizar un terreno donde hubo una gasolinera. ¿Cuál es la principal preocupación ambiental?",
+  "optionA": "Tanques de almacenamiento subterráneos con fugas",
+  "optionB": "Aislamiento de espuma de urea-formaldehído",
+  "optionC": "Pintura con plomo en la marquesina",
+  "optionD": "Campos electromagnéticos de líneas eléctricas",
+  "explanation": "Las antiguas gasolineras suelen tener tanques de almacenamiento subterráneos que pueden filtrar petróleo al suelo y a las aguas subterráneas, y las normas federales y estatales regulan su retiro y la limpieza. La espuma de urea-formaldehído (UFFI) es un problema de aislamiento de viviendas, no un riesgo de una estación de combustible."
  },
  "RERI-DISC-009": {
-  "question": "Una hipoteca respaldada federalmente financia un hogar en un área especial de peligro de inundaciones. ¿Qué necesitará el prestamista?",
-  "optionA": "Seguro de inundaciones",
-  "optionB": "Evaluación del sitio de la fase I",
-  "optionC": "Permiso de llenado de humedales",
-  "optionD": "Garantía de casa",
-  "explanation": "La ley federal requiere un seguro de inundación, normalmente a través del NFIP, para préstamos respaldados federalmente en propiedad en un área especial de peligro de inundaciones. Una póliza de propietarios estándar y una garantía de vivienda no cubren los daños causados por inundaciones."
+  "question": "Una hipoteca con respaldo federal financia una vivienda en un área especial de riesgo de inundación (Special Flood Hazard Area). ¿Qué exigirá el prestamista?",
+  "optionA": "Seguro contra inundaciones",
+  "optionB": "Evaluación ambiental del sitio de Fase I",
+  "optionC": "Permiso para rellenar humedales",
+  "optionD": "Garantía de reparaciones del hogar",
+  "explanation": "La ley federal exige un seguro contra inundaciones, normalmente a través del NFIP, para los préstamos con respaldo federal sobre propiedades en un área especial de riesgo de inundación. Una póliza estándar de propietario y una garantía de reparaciones del hogar no cubren los daños por inundación."
  },
  "RERI-DISC-011": {
-  "question": "Antes de comprar una vieja parcela industrial, ¿qué paso ayuda a preservar la defensa inocente de los propietarios de CERCLA?",
-  "optionA": "Política de título del propietario extendido",
-  "optionB": "Evaluación de los sitios ambientales de la fase I",
-  "optionC": "Garantía de residencia",
+  "question": "Antes de comprar una antigua parcela industrial, ¿qué paso ayuda a conservar la defensa de propietario inocente prevista en CERCLA?",
+  "optionA": "Póliza de título del propietario con cobertura ampliada",
+  "optionB": "Evaluación ambiental del sitio de Fase I",
+  "optionC": "Garantía de reparaciones para vivienda",
   "optionD": "Prueba de radón a corto plazo",
-  "explanation": "Una evaluación acorde de la fase I apoya la pre-purchase necesaria todas las preguntas apropiadas. La defensa inocente del propietario tampoco requiere conocimiento o razón para conocer la contaminación y las obligaciones continuas; el seguro de título no proporciona esta protección."
+  "explanation": "Una evaluación de Fase I que cumpla la norma respalda la indagación adecuada previa a la compra (all appropriate inquiries) que se exige. La defensa de propietario inocente requiere además no saber ni tener motivos para saber de la contaminación, y cumplir obligaciones continuas; el seguro de título no brinda esta protección."
  },
  "RERI-DISC-017": {
-  "question": "Sin chequear, un agente describe un techo de 15 años como de dos años. ¿Qué responsabilidad puede resultar?",
+  "question": "Sin verificarlo, un agente dice que un techo de 15 años tiene dos años. ¿Qué responsabilidad puede derivarse?",
   "optionA": "Declaración falsa por negligencia",
   "optionB": "Exageración publicitaria",
-  "optionC": "No responsabilidad; los compradores deben verificar",
+  "optionC": "Ninguna; los compradores deben verificarlo",
   "optionD": "Mezcla indebida de fondos",
-  "explanation": "Estar es un hecho material falso que el agente debe haber verificado es una tergiversación negligente. El engaño es una opinión exagerada, como \"unas vistas hermosas\", no una declaración falsa de hecho, y el empuje cavernícola no protege a los agentes."
+  "explanation": "Afirmar un hecho material falso que el agente debió haber verificado es una declaración falsa por negligencia. La exageración publicitaria (puffing) es una opinión exagerada, como \"una vista hermosa\", no una declaración falsa sobre un hecho, y el principio de que el comprador asume el riesgo (caveat emptor) no protege a los agentes."
  },
  "RERI-DISC-018": {
-  "question": "Un hogar no tiene defectos físicos, pero fue una escena de homicidios hace años. Es:",
-  "optionA": "Defecto latente",
-  "optionB": "Propiedad estigmatizada",
-  "optionC": "Defecto de patentes",
-  "optionD": "Funcionalmente obsoleto",
-  "explanation": "Una propiedad estigmatizada tiene un impacto psicológico de un evento como un crimen o muerte, no un defecto físico. Rhode Island llama a un hogar que tiene impacto psicológico, y el hecho o sospecha no debe ser divulgado (R.I. Gen. Laws 5-20.8-6). Un defecto latente es un problema físico oculto."
+  "question": "Una casa no tiene defectos físicos, pero fue escena de un homicidio hace años. Se trata de:",
+  "optionA": "Un defecto oculto",
+  "optionB": "Una propiedad estigmatizada",
+  "optionC": "Un defecto evidente",
+  "optionD": "Una propiedad funcionalmente obsoleta",
+  "explanation": "Una propiedad estigmatizada tiene un impacto psicológico por un hecho como un delito o una muerte, no un defecto físico. Rhode Island llama a una vivienda así afectada psicológicamente (psychologically impacted), y no es obligatorio divulgar el hecho ni la sospecha (R.I. Gen. Laws 5-20.8-6). Un defecto oculto es un problema físico que no está a la vista."
  },
  "RERI-FIN-002": {
   "question": "Una hipoteca de tasa ajustable tiene un índice del 3.25 % y un margen del 2.5 %. No se aplica ningún tope. ¿Cuál es la tasa ajustada?",
@@ -576,28 +576,28 @@
   "explanation": "El prestatario debe recibir la declaración de cierre al menos tres días hábiles antes de formalizar el préstamo. Los tres días hábiles posteriores a la solicitud son el plazo para entregar la estimación del préstamo."
  },
  "RERI-FIN-016": {
-  "question": "Después de que el comprador acepta la escritura entregada, ¿qué es lo que la grabación logra principalmente?",
+  "question": "Después de que el comprador acepta la escritura que se le entrega, ¿qué logra principalmente su inscripción en el registro?",
   "optionA": "Validar la escritura entre las partes",
-  "optionB": "Posición de transferencia",
-  "optionC": "Dar aviso constructivo de propiedad",
-  "optionD": "Libera la hipoteca del vendedor",
-  "explanation": "El título pasa en la entrega y aceptación, por lo que la escritura ya es válida entre las partes; la grabación da el aviso constructivo público y protege al comprador contra reclamaciones posteriores. Transferencias de posesión como el contrato de ventas proporciona, no mediante la grabación."
+  "optionB": "Transferir la posesión",
+  "optionC": "Dar aviso público de la propiedad (constructive notice)",
+  "optionD": "Cancelar la hipoteca del vendedor",
+  "explanation": "El título se transmite con la entrega y aceptación, por lo que la escritura ya es válida entre las partes; la inscripción da aviso público y protege al comprador frente a reclamaciones posteriores. La posesión se transfiere según lo disponga el contrato de compraventa, no mediante la inscripción."
  },
  "RERI-MATH-001": {
-  "question": "¿Un lote de 330 por 660 pies contiene cuántos acres, usando 43,560 pies cuadrados por acre?",
-  "optionA": "0,5 acres",
-  "optionB": "de 5 acres",
-  "optionC": "de 41.25 acres",
-  "optionD": "de 50 acres",
-  "explanation": "330 x 660 = 217,800 pies cuadrados, y 217,800 / 43,560 = 5 acres. Dividiendo por 5,280 (pie en una milla) en lugar de 43,560 da la respuesta incorrecta de 41.25 acres."
+  "question": "¿Cuántos acres tiene un lote de 330 por 660 pies, si un acre tiene 43,560 pies cuadrados?",
+  "optionA": "0.5 acres",
+  "optionB": "5 acres",
+  "optionC": "41.25 acres",
+  "optionD": "50 acres",
+  "explanation": "330 x 660 = 217,800 pies cuadrados, y 217,800 / 43,560 = 5 acres. Dividir entre 5,280 (los pies de una milla) en lugar de 43,560 da la respuesta incorrecta de 41.25 acres."
  },
  "RERI-MATH-004": {
-  "question": "El ingreso bruto potencial es de 120.000 dólares, el 5% de vacantes, gastos de funcionamiento $42.000 y el porcentaje de gorra 8%. ¿Cuál es el valor?",
+  "question": "El ingreso bruto potencial es de $120,000, la desocupación es del 5%, los gastos de operación son de $42,000 y la tasa de capitalización es del 8%. ¿Cuál es el valor?",
   "optionA": "$975,000",
   "optionB": "$1,425,000",
   "optionC": "$900,000",
   "optionD": "$1,500,000",
-  "explanation": "El ingreso bruto efectivo es de 120.000 dólares - 5% (6.000 dólares) = 114.000 dólares; la tasa de tasa de desempleo es de 114.000 dólares - 42.000 dólares = 72.000 dólares; el valor es de 72.000 dólares / 0,08 = 900.000 dólares. La pérdida de vacantes da 78.000 dólares / 0,08 = 975.000 dólares, y los gastos de escaneo de 1.425.000 dólares."
+  "explanation": "El ingreso bruto efectivo es $120,000 - 5% ($6,000) = $114,000; el ingreso neto de operación (NOI) es $114,000 - $42,000 = $72,000; el valor es $72,000 / 0.08 = $900,000. Omitir la pérdida por desocupación da $78,000 / 0.08 = $975,000, y omitir los gastos da $1,425,000."
  },
  "RERI-MATH-005": {
   "question": "El vendedor quiere recibir $464,400 netos después de pagar una comisión del 6 % y otros gastos de $5,600. ¿Qué precio mínimo debe pedir?",
@@ -605,23 +605,23 @@
   "optionB": "$498,200",
   "optionC": "$494,042.55",
   "optionD": "$470,000",
-  "explanation": "Al sumar los gastos de cierre al importe neto se obtiene $464,400 + $5,600 = $470,000. Esa cantidad equivale al 94 % del precio tras descontar el 6 % de comisión. Por tanto, $470,000 ÷ 0.94 = $500,000. Multiplicar por 1.06 da $498,200 porque aplica la comisión sobre una base incorrecta. Dividir solo $464,400 entre 0.94 omite los gastos de cierre."
+  "explanation": "Al sumar los gastos de cierre al importe neto se obtiene $464,400 + $5,600 = $470,000. Esa cantidad equivale al 94% del precio (100% - 6%), así que $470,000 / 0.94 = $500,000. Multiplicar $470,000 por 1.06 da $498,200 porque aplica el 6% sobre una base incorrecta, y dividir solo $464,400 entre 0.94 omite los gastos de cierre."
  },
  "RERI-MATH-009": {
-  "question": "En la lista de 425.000 dólares, una casa vende por 415.000 dólares con comisión del 5,5%. ¿Cuál es la comisión total?",
+  "question": "Una casa anunciada en $425,000 se vende por $415,000 con una comisión del 5.5%. ¿Cuál es la comisión total?",
   "optionA": "$23,375",
   "optionB": "$2,282.50",
   "optionC": "$20,750",
   "optionD": "$22,825",
-  "explanation": "$415,000 x 0.055 = $22,825. Usando el precio de lista de $425,000 da $23,375, pero la comisión se debe en el precio de venta real."
+  "explanation": "$415,000 x 0.055 = $22,825. Usar el precio de lista de $425,000 da $23,375, pero la comisión se debe sobre el precio real de venta."
  },
  "RERI-MATH-011": {
-  "question": "Una venta de $289,000 incurre en comisión del 6%, un pago hipotecario de $172,400, y $3,260 otros costos. ¿Cuál es la red del vendedor?",
+  "question": "En una venta de $289,000 se pagan una comisión del 6%, $172,400 para liquidar la hipoteca y $3,260 de otros gastos. ¿Cuánto recibe neto el vendedor?",
   "optionA": "$113,340",
   "optionB": "$99,260",
   "optionC": "$96,000",
   "optionD": "$268,400",
-  "explanation": "La Comisión es de $289,000 x 0.06 = $17,340, y $289,000 - $17,340 - $172,400 - $3,260 = $96.000. Dejando fuera de la comisión da $113,340, y dejar fuera los $3,260 en costos de cierre da $99,260."
+  "explanation": "La comisión es $289,000 x 0.06 = $17,340, y $289,000 - $17,340 - $172,400 - $3,260 = $96,000. Omitir la comisión da $113,340, y omitir los $3,260 de gastos de cierre da $99,260."
  },
  "RERI-MATH-012": {
   "question": "Una compra de $300,000 se financia con un préstamo del 80 % del valor del inmueble a una tasa anual del 6.75 %. ¿Cuánto se paga de intereses el primer mes?",
@@ -632,411 +632,411 @@
   "explanation": "El préstamo asciende a $300,000 × 0.80 = $240,000. El interés anual es de $240,000 × 0.0675 = $16,200. El primer mes corresponde a $16,200 ÷ 12 = $1,350. Calcular los intereses sobre los $300,000 del precio daría $1,687.50."
  },
  "RERI-MATH-013": {
-  "question": "Una compra de $350,000 tiene un préstamo de 90% LTV cargando 1,5 puntos. ¿Qué cuestan los puntos?",
+  "question": "Una compra de $350,000 tiene un préstamo con una relación préstamo-valor (LTV) del 90% que cobra 1.5 puntos. ¿Cuánto cuestan los puntos?",
   "optionA": "$4,725",
   "optionB": "$5,250",
   "optionC": "$47,250",
   "optionD": "$525",
-  "explanation": "El préstamo es de 350.000 dólares x 0,90 = 315.000 dólares, y 1,5 puntos es el 1,5% del préstamo: 315.000 dólares x 0,015 = 4.725 dólares. Los puntos se calculan en el importe del préstamo, no en el precio, por lo que 350.000 dólares x 0,015 = 5.250 dólares está mal."
+  "explanation": "El préstamo es $350,000 x 0.90 = $315,000, y 1.5 puntos equivalen al 1.5% del préstamo: $315,000 x 0.015 = $4,725. Los puntos se calculan sobre el monto del préstamo, no sobre el precio, así que $350,000 x 0.015 = $5,250 es incorrecto."
  },
  "RERI-RIDUT-001": {
-  "question": "¿Cuánto tiempo es un mandato regular para un miembro nombrado de la Comisión de Bienes Raíces de Rhode Island?",
+  "question": "¿Cuánto dura el mandato ordinario de un miembro nombrado de la Comisión de Bienes Raíces de Rhode Island?",
   "optionA": "Tres años",
   "optionB": "Cinco años",
   "optionC": "Cuatro años",
   "optionD": "Dos años",
-  "explanation": "Después de los primeros términos escalofriantes, cada miembro sucesor de la Comisión de Bienes Raíces es nombrado por cinco años, y ningún miembro puede ser nombrado por más de un mandato completo en sucesión (R.I. Gen. Laws 5-20.5-12(a)(1))."
+  "explanation": "Después de los primeros mandatos escalonados, cada miembro sucesor de la Comisión de Bienes Raíces es nombrado por cinco años, y ningún miembro puede ser nombrado de nuevo por más de un mandato completo consecutivo (R.I. Gen. Laws 5-20.5-12(a)(1))."
  },
  "RERI-RIDUT-002": {
-  "question": "Después de una audiencia, ¿cuánto tiempo puede el director colocar un licenciatario de Rhode Island en libertad condicional?",
+  "question": "Después de una audiencia, ¿por cuánto tiempo puede el director poner en período de prueba a un titular de licencia de Rhode Island?",
   "optionA": "Hasta dos años",
   "optionB": "Hasta un año",
   "optionC": "Hasta seis meses",
   "optionD": "Hasta tres años",
-  "explanation": "El director puede rechazar, suspender o revocar una licencia, o colocar un licenciatario en libertad condicional por un período no superior a un año (R.I. Gen. Laws 5-20.5-14)."
+  "explanation": "El director puede denegar, suspender o revocar una licencia, o poner al titular en período de prueba por no más de un año (R.I. Gen. Laws 5-20.5-14)."
  },
  "RERI-RILIC-001": {
-  "question": "¿Cuántas horas de clase de estudio de bienes raíces debe completar un solicitante de vendedores de Rhode Island?",
+  "question": "¿Cuántas horas de clase de estudios de bienes raíces debe completar un solicitante de licencia de agente de ventas en Rhode Island?",
   "optionA": "60 horas",
   "optionB": "90 horas",
   "optionC": "30 horas",
   "optionD": "45 horas",
-  "explanation": "Un solicitante de vendedor debe completar 45 horas de clase de estudio de bienes raíces (R.I. Gen. Laws 5-20.5-4(b)). El curso de 90 horas es para los solicitantes de corredores."
+  "explanation": "Un solicitante de licencia de agente de ventas debe completar 45 horas de clase de estudios de bienes raíces (R.I. Gen. Laws 5-20.5-4(b)). El curso de 90 horas es para quienes solicitan la licencia de corredor."
  },
  "RERI-RILIC-002": {
-  "question": "¿Cuánto debe completar un licenciatario de Rhode Island en los dos años antes de la renovación?",
+  "question": "¿Cuánta formación aprobada debe completar un titular de licencia de Rhode Island en los dos años anteriores a la renovación?",
   "optionA": "12 horas de clase",
   "optionB": "24 horas de clase",
   "optionC": "30 horas de clase",
   "optionD": "18 horas de clase",
-  "explanation": "Un solicitante de renovación debe mostrar al menos 24 horas de clase de educación inmobiliaria aprobada en los dos años anteriores, al menos 3 de ellos en derecho de vivienda justa (R.I. Gen. Laws 5-20.5-6(b))."
+  "explanation": "Quien solicita la renovación debe acreditar al menos 24 horas de clase de formación inmobiliaria aprobada en los dos años anteriores, de ellas al menos 3 sobre la ley de vivienda justa (R.I. Gen. Laws 5-20.5-6(b))."
  },
  "RERI-RILIC-003": {
-  "question": "¿Qué cobertura debe tener cada corredor y vendedor de Rhode Island para tener una licencia?",
-  "optionA": "Seguro de errores y omisiones",
-  "optionB": "Fianza de Fidelidad para fondos de clientes",
-  "optionC": "Seguro de responsabilidad civil",
+  "question": "¿Qué cobertura debe mantener todo corredor y agente de ventas de Rhode Island para tener licencia?",
+  "optionA": "Seguro de errores y omisiones (E&O)",
+  "optionB": "Fianza de fidelidad para los fondos de clientes",
+  "optionC": "Seguro de responsabilidad civil general",
   "optionD": "Seguro de título para cada venta",
-  "explanation": "Los licenciatarios deben llevar errores y seguros de omisiones que cubren todas sus actividades con licencia y presentar un certificado de cobertura por la fecha de renovación anual (R.I. Gen. Laws 5-20.5-25(a), (d))."
+  "explanation": "Los titulares de licencia deben tener un seguro de errores y omisiones que cubra todas sus actividades autorizadas y presentar un certificado de cobertura a más tardar en la fecha de renovación anual (R.I. Gen. Laws 5-20.5-25(a), (d))."
  },
  "RERI-RILIC-004": {
-  "question": "Un comprador de Rhode Island fue defraudado por un licenciatario. Para llegar a la cuenta de recuperación más tarde, ¿cuándo debe comenzar la demanda?",
-  "optionA": "Un año después de que se descruta",
-  "optionB": "Dos años después de que se descuartice",
-  "optionC": "Tres años después de que se descuartice",
-  "optionD": "Seis años después de que se descruta",
-  "explanation": "Una acción que pueda llevar al pago de la cuenta de recuperación inmobiliaria debe iniciarse dentro de los dos años siguientes a la causa de acción acumulada, con aviso escrito al departamento (R.I. Gen. Laws 5-20.5-5(c)(1))."
+  "question": "Un comprador de Rhode Island fue defraudado por un titular de licencia. Para poder acceder después a la cuenta de recuperación, ¿cuándo debe iniciar la demanda?",
+  "optionA": "Un año después de que nazca la causa de acción",
+  "optionB": "Dos años después de que nazca la causa de acción",
+  "optionC": "Tres años después de que nazca la causa de acción",
+  "optionD": "Seis años después de que nazca la causa de acción",
+  "explanation": "La acción que pueda dar lugar a un pago de la cuenta de recuperación inmobiliaria debe iniciarse dentro de los dos años siguientes a que nazca la causa de acción, con aviso por escrito al departamento (R.I. Gen. Laws 5-20.5-5(c)(1))."
  },
  "RERI-RILIC-005": {
-  "question": "La cuenta de recuperación paga una reclamación contra un licenciatario de Rhode Island. ¿Qué le pasa a esa licencia?",
-  "optionA": "Suspendido por un año",
-  "optionB": "Queda sujeta a un período de prueba",
-  "optionC": "Activo izquierdo hasta una audiencia",
-  "optionD": "Revoque automáticamente",
-  "explanation": "La licencia se revoca automáticamente cuando el tribunal ordena el pago, y no hay nuevos problemas de licencia hasta que el licenciatario pague la cuenta íntegramente con 12% de interés anual (R.I. Gen. Laws 5-20.5-5(c)(5))."
+  "question": "La cuenta de recuperación paga una reclamación contra un titular de licencia de Rhode Island. ¿Qué ocurre con esa licencia?",
+  "optionA": "Se suspende por un año",
+  "optionB": "Queda en período de prueba",
+  "optionC": "Sigue activa hasta que haya una audiencia",
+  "optionD": "Se revoca automáticamente",
+  "explanation": "La licencia se revoca automáticamente cuando el tribunal ordena el pago, y no se emite una nueva licencia hasta que el titular reintegre la cuenta por completo con un interés anual del 12% (R.I. Gen. Laws 5-20.5-5(c)(5))."
  },
  "RERI-RILIC-006": {
-  "question": "¿Quién puede vender la casa de Rhode Island de otra persona sin licencia de bienes raíces?",
-  "optionA": "El vecino pagó una tarifa de venta plana",
-  "optionB": "Relativo pagó una parte del precio",
-  "optionC": "El escenario de casa pagó la cuota del buscador",
-  "optionD": "El fiscal que resuelve la finca del propietario",
-  "explanation": "Los ejecutores, administradores, administradores, tutores y receptores que actúan en ese papel están fuera de la ley de licencia (R.I. Gen. Laws 5-20.5-2(b)(2)). Cualquier persona que venda bienes raíces de otro por un cargo es un corredor y necesita una licencia (5-20.5-1(5))."
+  "question": "¿Quién puede vender en Rhode Island la casa de otra persona sin licencia de bienes raíces?",
+  "optionA": "Un vecino que cobra una tarifa fija por vender",
+  "optionB": "Un pariente que cobra una parte del precio",
+  "optionC": "Un especialista en home staging que cobra por conseguir comprador",
+  "optionD": "Un albacea que liquida la sucesión del propietario",
+  "explanation": "Los albaceas, administradores, fideicomisarios, tutores y síndicos (receivers) que actúan en esa función quedan fuera de la ley de licencias (R.I. Gen. Laws 5-20.5-2(b)(2)). Quien venda bienes raíces de otra persona a cambio de honorarios es un corredor y necesita licencia (5-20.5-1(5))."
  },
  "RERI-RIACT-001": {
-  "question": "Un anuncio de Rhode Island para una casa listada sólo da una dirección de la calle y un número de teléfono. Es:",
-  "optionA": "Publicidad ciega ilegal",
-  "optionB": "lícito si el precio aparece",
-  "optionC": "Incumplimiento sólo si no aparece precio",
-  "optionD": "Legal en todos los casos",
-  "explanation": "Publicidad de otra propiedad por lo que parece provenir de una fiesta privada, o con sólo una caja de correos, número de teléfono o dirección de la calle, es un terreno para la disciplina (R.I. Gen. Laws 5-20.5-14(a)(29))."
+  "question": "Un anuncio en Rhode Island de una casa en venta solo da la dirección y un número de teléfono. Ese anuncio es:",
+  "optionA": "Publicidad encubierta (blind ad) ilegal",
+  "optionB": "Lícito si aparece el precio",
+  "optionC": "Ilegal solo si no aparece el precio",
+  "optionD": "Lícito en todos los casos",
+  "explanation": "Anunciar la propiedad de otra persona de modo que parezca provenir de un particular, o solo con un apartado postal, un número de teléfono o una dirección, es motivo de sanción disciplinaria (R.I. Gen. Laws 5-20.5-14(a)(29))."
  },
  "RERI-RIACT-002": {
-  "question": "Antes de que un licenciatario ponga un signo de venta en una propiedad de Rhode Island, ¿qué se requiere?",
+  "question": "Antes de que un titular de licencia coloque un letrero de \"se vende\" en una propiedad de Rhode Island, ¿qué se requiere?",
   "optionA": "Consentimiento verbal del propietario",
   "optionB": "Aprobación verbal de la Comisión",
   "optionC": "Consentimiento escrito del propietario",
-  "optionD": "Aprobación por escrito de la Comisión",
-  "explanation": "Colocar un signo de venta o de alquiler sin el consentimiento escrito del propietario o del agente autorizado del propietario es un motivo de disciplina (R.I. Gen. Laws 5-20.5-14(a)(8))."
+  "optionD": "Aprobación escrita de la Comisión",
+  "explanation": "Colocar un letrero de venta o de alquiler sin el consentimiento escrito del propietario o de su representante autorizado es motivo de sanción disciplinaria (R.I. Gen. Laws 5-20.5-14(a)(8))."
  },
  "RERI-RIACT-003": {
-  "question": "¿De quién puede aceptar un vendedor de Rhode Island una comisión para el trabajo con licencia?",
-  "optionA": "Vendedor o comprador directamente",
-  "optionB": "Cualquier parte en la venta",
-  "optionC": "Procurador de cierre en el acuerdo",
-  "optionD": "Supervisar a corredor solo",
-  "explanation": "Un vendedor que acepte una comisión u otra consideración valiosa para los actos autorizados de cualquier persona que no sea el corredor supervisor puede ser disciplinado (R.I. Gen. Laws 5-20.5-14(a)(12))."
+  "question": "¿De quién puede un agente de ventas de Rhode Island aceptar una comisión por trabajo que requiere licencia?",
+  "optionA": "Directamente del vendedor o del comprador",
+  "optionB": "De cualquiera de las partes de la venta",
+  "optionC": "Del abogado de cierre al liquidar la operación",
+  "optionD": "Solo del corredor que lo supervisa",
+  "explanation": "Un agente de ventas que acepte una comisión u otra contraprestación de valor por actos que requieren licencia de alguien que no sea el corredor que lo supervisa puede ser sancionado (R.I. Gen. Laws 5-20.5-14(a)(12))."
  },
  "RERI-RIACT-004": {
-  "question": "El empleo de un vendedor con un corredor de Rhode Island termina. ¿Cuántos días debe notificar al director por escrito?",
+  "question": "Termina la relación de trabajo de un agente de ventas con un corredor de Rhode Island. ¿En cuántos días debe el corredor avisar por escrito al director?",
   "optionA": "5 días",
   "optionB": "10 días",
   "optionC": "15 días",
   "optionD": "30 días",
-  "explanation": "Un corredor que no notifique por escrito al director dentro de diez días cuando el empleo de un vendedor termina puede ser disciplinado; el vendedor tiene el mismo deber cuando cambia los corredores (R.I. Gen. Laws 5-20.5-14(a)(33))."
+  "explanation": "Un corredor que no avise por escrito al director dentro de diez días cuando termina la relación de trabajo de un agente de ventas puede ser sancionado; el agente de ventas tiene el mismo deber cuando cambia de corredor (R.I. Gen. Laws 5-20.5-14(a)(33))."
  },
  "RERI-RIACT-005": {
-  "question": "Un vendedor deja una corretaje de Rhode Island, y el corredor exige los archivos de transacción. ¿Qué debe hacer el vendedor?",
-  "optionA": "Regresen dentro de 30 días",
-  "optionB": "Vuelvan inmediatamente",
-  "optionC": "Guardar listados del vendedor encontrado",
-  "optionD": "Devuélvelos después de los cierres pendientes",
-  "explanation": "Al dejar un corredor, un vendedor debe entregar inmediatamente toda la información, los registros y los materiales del trabajo cuando el corredor los demanda (R.I. Gen. Laws 5-20.5-14(a)(30))."
+  "question": "Un agente de ventas deja una firma de corretaje de Rhode Island y el corredor le exige los archivos de las transacciones. ¿Qué debe hacer el agente?",
+  "optionA": "Devolverlos dentro de 30 días",
+  "optionB": "Entregarlos de inmediato",
+  "optionC": "Quedarse con los listados que él consiguió",
+  "optionD": "Devolverlos después de los cierres pendientes",
+  "explanation": "Al dejar a un corredor, el agente de ventas debe entregar de inmediato toda la información, los registros y los materiales del trabajo cuando el corredor los exija (R.I. Gen. Laws 5-20.5-14(a)(30))."
  },
  "RERI-RIACT-006": {
-  "question": "¿Dónde debe mostrarse la licencia original de un vendedor de Rhode Island?",
-  "optionA": "En la casa del vendedor",
-  "optionB": "En cada casa abierta",
+  "question": "¿Dónde debe exhibirse la licencia original de un agente de ventas de Rhode Island?",
+  "optionA": "En la casa del agente de ventas",
+  "optionB": "En cada jornada de casa abierta",
   "optionC": "En la oficina del corredor",
   "optionD": "En el sitio web de la firma",
-  "explanation": "La licencia original del corredor y la licencia original de cada vendedor que trabaja con ese corredor deben ser exhibidas prominentemente en la oficina fija del corredor (R.I. Gen. Laws 5-20.5-7)."
+  "explanation": "La licencia original del corredor y la de cada agente de ventas que trabaja con él deben exhibirse en un lugar visible de la oficina fija del corredor (R.I. Gen. Laws 5-20.5-7)."
  },
  "RERI-RIACT-007": {
-  "question": "¿Quién puede demandar en un tribunal de Rhode Island para cobrar una tarifa por los servicios de corretaje?",
-  "optionA": "Broker licenciado cuando se presenta la demanda",
-  "optionB": "Broker licenciado cuando el trabajo se hizo",
-  "optionC": "Cualquier persona con una promesa por escrito",
+  "question": "¿Quién puede demandar en un tribunal de Rhode Island para cobrar honorarios por servicios de corretaje?",
+  "optionA": "Un corredor que tiene licencia al presentar la demanda",
+  "optionB": "Un corredor que tenía licencia cuando hizo el trabajo",
+  "optionC": "Cualquier persona con una promesa de pago por escrito",
   "optionD": "Cualquier persona que haya encontrado al comprador",
-  "explanation": "Nadie puede demandar para cobrar una cuota por trabajo que sólo los corredores autorizados pueden hacer a menos que esa persona tenga la licencia de corredor cuando el trabajo fue realizado (R.I. Gen. Laws 5-20.5-21). Una licencia posterior o una promesa escrita no la cura."
+  "explanation": "Nadie puede demandar para cobrar por un trabajo que solo pueden hacer los corredores con licencia, a menos que tuviera licencia de corredor cuando lo realizó (R.I. Gen. Laws 5-20.5-21). Una licencia posterior o una promesa escrita no lo subsana."
  },
  "RERI-RIACT-008": {
-  "question": "Un vendedor de Rhode Island quiere $400,000 net y ofrece al corredor cualquier cosa por encima de él. Este listado es:",
-  "optionA": "Permitido como una lista neta",
-  "optionB": "Permitido como un listado abierto",
-  "optionC": "Prohibido por ser un contrato de venta con precio neto",
-  "optionD": "Banned como un listado abierto",
-  "explanation": "Aceptar una lista a un precio neto es un motivo de disciplina; la comisión debe añadirse al precio (R.I. Gen. Laws 5-20.5-14(a)(22))."
+  "question": "Un vendedor de Rhode Island quiere recibir $400,000 netos y ofrece al corredor todo lo que supere esa cifra. Este listado está:",
+  "optionA": "Permitido como listado de precio neto",
+  "optionB": "Permitido como listado abierto",
+  "optionC": "Prohibido por ser un listado de precio neto",
+  "optionD": "Prohibido como listado abierto",
+  "explanation": "Aceptar un listado sobre la base de un precio neto es motivo de sanción disciplinaria; la comisión debe sumarse al precio (R.I. Gen. Laws 5-20.5-14(a)(22))."
  },
  "RERI-RIACT-009": {
-  "question": "¿Con quién puede un corredor de Rhode Island no compartir una comisión?",
-  "optionA": "Persona incomprensible que encontró al comprador",
-  "optionB": "Corredor autorizado en otra empresa",
-  "optionC": "Salesperson el corredor supervisa",
-  "optionD": "Interventor asociado en la misma empresa",
-  "explanation": "Pagar o prometer cualquier parte de una comisión a una persona sin licencia que debe ser licenciada es un motivo de disciplina (R.I. Gen. Laws 5-20.5-14(a)(31))."
+  "question": "¿Con quién no puede un corredor de Rhode Island compartir una comisión?",
+  "optionA": "Una persona sin licencia que encontró al comprador",
+  "optionB": "Un corredor con licencia de otra firma",
+  "optionC": "Un agente de ventas al que el corredor supervisa",
+  "optionD": "Un corredor asociado de la misma firma",
+  "explanation": "Pagar o prometer cualquier parte de una comisión a una persona sin licencia que debería tenerla es motivo de sanción disciplinaria (R.I. Gen. Laws 5-20.5-14(a)(31))."
  },
  "RERI-RIACT-010": {
-  "question": "Un licenciatario de Rhode Island quiere comprar un hogar que el licenciatario ha enumerado. ¿Qué debe hacer el licenciatario?",
-  "optionA": "Discúlpelo al director",
-  "optionB": "Discúlpelo al cierre",
-  "optionC": "Discúlpelo en el MLS",
-  "optionD": "Discúlpelo al propietario",
-  "explanation": "No decirle al propietario que el licenciatario, directamente o a través de un tercero, está comprando o planea adquirir un interés en la propiedad lista es un motivo para la disciplina (R.I. Gen. Laws 5-20.5-14(a)(13))."
+  "question": "Un titular de licencia de Rhode Island quiere comprar una casa que él mismo tiene listada. ¿Qué debe hacer?",
+  "optionA": "Informarlo al director",
+  "optionB": "Informarlo en el cierre",
+  "optionC": "Informarlo en el MLS",
+  "optionD": "Informarlo al propietario",
+  "explanation": "No decirle al propietario que el titular de licencia, directamente o a través de un tercero, está comprando o piensa adquirir un interés en la propiedad listada es motivo de sanción disciplinaria (R.I. Gen. Laws 5-20.5-14(a)(13))."
  },
  "RERI-RIACT-011": {
-  "question": "Una casa de Rhode Island fue el sitio de un suicidio hace años. ¿Qué exige la ley al vendedor para divulgar sobre él?",
-  "optionA": "No hay revelación de ese hecho",
-  "optionB": "Divulgación sobre el formulario del vendedor",
-  "optionC": "Divulgación si menor de cinco años",
-  "optionD": "Divulgación al prestamista del comprador",
-  "explanation": "No es necesario revelar un hecho o sospecha de que una propiedad tiene efectos psicológicos, como un suicidio pasado, homicidio u otro delito (R.I. Gen. Laws 5-20.8-6(a)). El vendedor y agente todavía no puede hacer una declaración falsa al respecto (5-20.8-6(b)(2))."
+  "question": "En una casa de Rhode Island ocurrió un suicidio hace años. ¿Qué exige la ley que el vendedor divulgue al respecto?",
+  "optionA": "No tiene que divulgar ese hecho",
+  "optionB": "Divulgarlo en el formulario del vendedor",
+  "optionC": "Divulgarlo si pasaron menos de cinco años",
+  "optionD": "Divulgarlo al prestamista del comprador",
+  "explanation": "No es obligatorio divulgar el hecho ni la sospecha de que una propiedad está afectada psicológicamente, por ejemplo por un suicidio, un homicidio u otro delito grave ocurrido en el pasado (R.I. Gen. Laws 5-20.8-6(a)). Aun así, el vendedor y el agente no pueden hacer declaraciones falsas al respecto (5-20.8-6(b)(2))."
  },
  "RERI-RIACT-012": {
-  "question": "¿Cuándo debe un licenciatario de Rhode Island darle a cada firmante una copia de un nuevo contrato de lista?",
+  "question": "¿Cuándo debe un titular de licencia de Rhode Island entregar a cada firmante una copia de un nuevo contrato de listado?",
   "optionA": "Dentro de las 24 horas siguientes a la firma",
-  "optionB": "Dentro de tres días de firma",
-  "optionC": "Cuando se firma",
-  "optionD": "Al cierre",
-  "explanation": "El hecho de no entregar copias de un contrato de inclusión, venta, arrendamiento u otro contrato a todos los firmantes en el momento de la ejecución es un motivo de disciplina (R.I. Gen. Laws 5-20.5-14(a)(9))."
+  "optionB": "Dentro de los tres días siguientes a la firma",
+  "optionC": "En el momento de la firma",
+  "optionD": "En el cierre",
+  "explanation": "No entregar a todos los firmantes, en el momento de la firma, copias de un contrato de listado, venta, arrendamiento u otro es motivo de sanción disciplinaria (R.I. Gen. Laws 5-20.5-14(a)(9))."
  },
  "RERI-RIACT-013": {
-  "question": "¿Cuánto tiempo debe un corredor de Rhode Island guardar los registros de transacciones?",
+  "question": "¿Cuánto tiempo, como mínimo, debe un corredor de Rhode Island conservar los registros de las transacciones?",
   "optionA": "Tres años",
   "optionB": "Cinco años",
   "optionC": "Siete años",
   "optionD": "Dos años",
-  "explanation": "El incumplimiento de los registros de transacciones durante tres años después de la clausura es un motivo de disciplina (R.I. Gen. Laws 5-20.5-14(a)(6)), y los registros de garantía bloqueada también deben mantenerse durante tres años (5-20.5-26(a)(1)(i))."
+  "explanation": "No conservar los registros de las transacciones durante tres años después del cierre es motivo de sanción disciplinaria (R.I. Gen. Laws 5-20.5-14(a)(6)), y los registros del depósito en garantía (escrow) también deben conservarse tres años (5-20.5-26(a)(1)(i))."
  },
  "RERI-RIACT-014": {
-  "question": "¿Dónde debe un corredor de Rhode Island depositar dinero de garantía?",
-  "optionA": "Cuenta separada en un banco asegurado en cualquier estado",
-  "optionB": "Cuenta de operaciones en un banco asegurado de Rhode Island",
+  "question": "¿Dónde debe un corredor de Rhode Island depositar el dinero en depósito en garantía (escrow)?",
+  "optionA": "Cuenta separada en un banco asegurado de cualquier estado",
+  "optionB": "Cuenta operativa en un banco asegurado de Rhode Island",
   "optionC": "Cuenta separada en un banco asegurado de Rhode Island",
-  "optionD": "Cuenta de funcionamiento en un banco asegurado en cualquier estado",
-  "explanation": "El dinero del garantía bloqueado debe depositarse en una institución financiera federalmente asegurada de Rhode Island, en una cuenta separada de los fondos propios del corredor (R.I. Gen. Laws 5-20.5-26(a)(1)(i))."
+  "optionD": "Cuenta operativa en un banco asegurado de cualquier estado",
+  "explanation": "El dinero en depósito en garantía debe depositarse en una institución financiera de Rhode Island asegurada por el gobierno federal, en una cuenta separada de los fondos propios del corredor (R.I. Gen. Laws 5-20.5-26(a)(1)(i))."
  },
  "RERI-RIACT-015": {
-  "question": "Partes en una disputa de venta de Rhode Island que posee el depósito. ¿Cuándo debe enviar el corredor al tesorero general?",
-  "optionA": "Dentro de los 90 días de depósito",
-  "optionB": "Dentro de 30 días de depósito",
-  "optionC": "Dentro de un año de depósito",
-  "optionD": "Dentro de 180 días de depósito",
-  "explanation": "El dinero de garantía bloqueada debe depositarse en el tesorero general dentro de los 180 días del depósito original, a menos que las partes acuerden por escrito para extender ese tiempo (R.I. Gen. Laws 5-20.5-26(a)(1)(iv))."
+  "question": "Las partes de una venta en Rhode Island disputan a quién pertenece el depósito. ¿Cuándo debe el corredor enviarlo al tesorero general?",
+  "optionA": "Dentro de los 90 días del depósito",
+  "optionB": "Dentro de los 30 días del depósito",
+  "optionC": "Dentro de un año del depósito",
+  "optionD": "Dentro de los 180 días del depósito",
+  "explanation": "El dinero en depósito en garantía que esté en disputa debe depositarse con el tesorero general dentro de los 180 días del depósito original, salvo que las partes acuerden por escrito ampliar ese plazo (R.I. Gen. Laws 5-20.5-26(a)(1)(iv))."
  },
  "RERI-RIACT-016": {
-  "question": "Todas las partes en una venta de Rhode Island fallida firman una liberación escrita del depósito. ¿Cuándo debe pagar el agente de garantía bloqueada?",
+  "question": "Todas las partes de una venta fallida en Rhode Island firman una autorización escrita para liberar el depósito. ¿En qué plazo debe pagarlo el agente del depósito en garantía (escrow agent)?",
   "optionA": "Dentro de cinco días",
   "optionB": "Dentro de treinta días",
   "optionC": "Dentro de tres días",
   "optionD": "Dentro de diez días",
-  "explanation": "El agente de garantía bloqueada debe desembolsar los fondos según lo dispuesto en el plazo de diez días a partir de la recepción de una liberación escrita firmada por todas las partes en la transacción fallida (R.I. Gen. Laws 5-20.5-26(d), 5-20.5-14(a)(37))."
+  "explanation": "El agente del depósito en garantía debe desembolsar los fondos según se le indique dentro de los diez días siguientes a la recepción de una autorización escrita firmada por todas las partes de la transacción fallida (R.I. Gen. Laws 5-20.5-26(d), 5-20.5-14(a)(37))."
  },
  "RERI-RIACT-017": {
-  "question": "¿Con qué frecuencia un corredor de Rhode Island debe preparar un informe de estado sobre la cuenta de garantía bloqueada de oficinas?",
-  "optionA": "Mensual",
-  "optionB": "Trimestral",
-  "optionC": "Año",
-  "optionD": "Semanal",
-  "explanation": "Cada corredor o supervisor de oficina debe preparar un informe mensual sobre el estado de la cuenta de garantía bloqueada de la oficina y es responsable de su exactitud (R.I. Gen. Laws 5-20.5-26(a)(1)(i))."
+  "question": "¿Con qué frecuencia debe un corredor de Rhode Island preparar un informe sobre el estado de la cuenta de depósito en garantía (escrow) de la oficina?",
+  "optionA": "Cada mes",
+  "optionB": "Cada trimestre",
+  "optionC": "Cada año",
+  "optionD": "Cada semana",
+  "explanation": "Cada corredor o supervisor de oficina debe preparar un informe mensual sobre el estado de la cuenta de depósito en garantía de la oficina y es responsable de su exactitud (R.I. Gen. Laws 5-20.5-26(a)(1)(i))."
  },
  "RERI-RIACT-018": {
-  "question": "Un listado de Rhode Island corre hasta que el vendedor da 30 días de aviso para terminarlo. Este listado es:",
-  "optionA": "Impropio sin fecha de finalización establecida",
-  "optionB": "Propio si el vendedor lo firma",
-  "optionC": "Propio para agencia exclusiva",
-  "optionD": "Impropio sólo para alquileres",
-  "explanation": "Una lista debe tener una fecha de caducidad definitiva que no requiere que el propietario dé aviso para terminarla (R.I. Gen. Laws 5-20.5-14(a)(10), (21))."
+  "question": "Un listado en Rhode Island sigue vigente hasta que el vendedor avise con 30 días de antelación que lo termina. Este listado es:",
+  "optionA": "Indebido por no tener fecha de terminación fija",
+  "optionB": "Correcto si el vendedor lo firma",
+  "optionC": "Correcto solo para la agencia exclusiva",
+  "optionD": "Indebido solo en los alquileres",
+  "explanation": "Un listado debe tener una fecha de vencimiento definida que no obligue al propietario a avisar para terminarlo (R.I. Gen. Laws 5-20.5-14(a)(10), (21))."
  },
  "RERI-RIACT-019": {
-  "question": "Un vendedor de Rhode Island aceptó una oferta pero no ha firmado el acuerdo de compra. Una segunda oferta escrita llega. El licenciatario debe:",
-  "optionA": "Sostenlo hasta que el trato del vendedor falle",
-  "optionB": "Regresa sin decirle al vendedor",
-  "optionC": "Enséñaselo al vendedor después de cerrar",
-  "optionD": "Presentarla al vendedor",
-  "explanation": "Un licenciatario debe informar todas las ofertas escritas al propietario antes de que el propietario firme un acuerdo de compra y venta (R.I. Gen. Laws 5-20.5-14(a)(34))."
+  "question": "Un vendedor de Rhode Island aceptó una oferta, pero no ha firmado el contrato de compraventa. Llega una segunda oferta por escrito. El titular de licencia debe:",
+  "optionA": "Retenerla hasta que fracase el trato del vendedor",
+  "optionB": "Devolverla sin decirle nada al vendedor",
+  "optionC": "Mostrársela al vendedor después del cierre",
+  "optionD": "Presentársela al vendedor",
+  "explanation": "El titular de licencia debe informar al propietario de todas las ofertas escritas antes de que este firme un contrato de compraventa (R.I. Gen. Laws 5-20.5-14(a)(34))."
  },
  "RERI-RIACT-020": {
-  "question": "Un licenciatario de Rhode Island sabe que un propietario tiene un listado exclusivo con otra firma. ¿Qué acto es un motivo para la disciplina?",
-  "optionA": "Mostrando la casa a través de la firma de la lista",
-  "optionB": "Enviar una oferta a través de la firma de listado",
-  "optionC": "Negociando una venta con el propietario",
-  "optionD": "Discutir un listado después de que caduca",
-  "explanation": "Negociar directamente con un propietario conocido por tener un listado exclusivo con otro licenciatario es un motivo de disciplina. Un acuerdo que surta efecto después de los extremos de la lista exclusiva se permite (R.I. Gen. Laws 5-20.5-14(a)(23))."
+  "question": "Un titular de licencia de Rhode Island sabe que un propietario tiene un listado exclusivo con otra firma. ¿Qué acto es motivo de sanción disciplinaria?",
+  "optionA": "Mostrar la casa por medio de la firma del listado",
+  "optionB": "Enviar una oferta por medio de la firma del listado",
+  "optionC": "Negociar una venta con el propietario",
+  "optionD": "Hablar de un listado después de que venza",
+  "explanation": "Negociar directamente con un propietario que se sabe que tiene un listado exclusivo con otro titular de licencia es motivo de sanción disciplinaria. Se permite un acuerdo que surta efecto después de que termine el listado exclusivo (R.I. Gen. Laws 5-20.5-14(a)(23))."
  },
  "RERI-RIACT-021": {
-  "question": "Un licenciatario de Rhode Island presenta una oferta escrita a un propietario. ¿Qué detalle debe el estado de la oferta?",
+  "question": "Un titular de licencia de Rhode Island presenta una oferta por escrito a un propietario. ¿Qué dato debe indicar la oferta?",
   "optionA": "Cómo se pagará el precio",
-  "optionB": "¿Por qué el comprador quiere el hogar",
-  "optionC": "Precio más alto que el comprador pagará",
-  "optionD": "El rango de puntuación de crédito del comprador",
-  "explanation": "La presentación de una oferta escrita sin sus términos esenciales, incluyendo cómo se pagará el precio, es un motivo para la disciplina (R.I. Gen. Laws 5-20.5-14(a)(27)). El precio más alto de un comprador es información confidencial (5-20.6-2)."
+  "optionB": "Por qué el comprador quiere la casa",
+  "optionC": "El precio máximo que pagará el comprador",
+  "optionD": "El rango de puntaje de crédito del comprador",
+  "explanation": "Presentar una oferta por escrito sin sus condiciones esenciales, entre ellas cómo se pagará el precio, es motivo de sanción disciplinaria (R.I. Gen. Laws 5-20.5-14(a)(27)). El precio máximo de un comprador es información confidencial (5-20.6-2)."
  },
  "RERI-RIACT-022": {
-  "question": "¿Qué promoción puede un licenciatario de Rhode Island no utilizar para influir en un comprador?",
-  "optionA": "Búsqueda de compradores",
-  "optionB": "Casa abierta para compradores",
-  "optionC": "Informe de mercado para compradores",
-  "optionD": "Premio de dibujo para compradores",
-  "explanation": "Utilizar loterías, concursos o premios gratuitos para influir en un comprador o un comprador prospectivo es un motivo de disciplina (R.I. Gen. Laws 5-20.5-14(a)(18))."
+  "question": "¿Qué promoción no puede usar un titular de licencia de Rhode Island para influir en un comprador?",
+  "optionA": "Una búsqueda de viviendas para compradores",
+  "optionB": "Una jornada de casa abierta para compradores",
+  "optionC": "Un informe de mercado para compradores",
+  "optionD": "Un sorteo de premios para compradores",
+  "explanation": "Usar terrenos gratis, loterías, concursos o premios para influir en un comprador o posible comprador es motivo de sanción disciplinaria (R.I. Gen. Laws 5-20.5-14(a)(18))."
  },
  "RERI-RIACT-023": {
-  "question": "Un comprador de Rhode Island pide a un licenciatario que contrate un abogado para la compra. ¿Cuál respuesta es un motivo para la disciplina?",
-  "optionA": "Asesoramiento al comprador para que use un abogado",
-  "optionB": "Asesoramiento contra el uso de un abogado",
-  "optionC": "Dar los nombres de varios abogados",
-  "optionD": "Nombrar a un abogado solo",
+  "question": "Un comprador de Rhode Island le pregunta a un titular de licencia sobre contratar a un abogado para la compra. ¿Qué respuesta es motivo de sanción disciplinaria?",
+  "optionA": "Aconsejar al comprador que use un abogado",
+  "optionB": "Aconsejarle que no use un abogado",
+  "optionC": "Mencionarle varios abogados",
+  "optionD": "Mencionarle un solo abogado",
   "explanation": "Aconsejar a alguien que prescinda de un abogado en una transacción inmobiliaria es motivo de sanción disciplinaria (R.I. Gen. Laws 5-20.5-14(a)(25))."
  },
  "RERI-RIACT-024": {
-  "question": "¿Qué convicción es un terreno para la disciplina de un licenciatario de Rhode Island?",
-  "optionA": "Sentimiento de deshonestidad",
-  "optionB": "Misdemeanor for intruss",
-  "optionC": "Sentencia civil por deuda",
-  "optionD": "Delito de tráfico para acelerar",
-  "explanation": "Una condena o una declaración de culpabilidad o nolo contendere a un delito de deshonestidad, fraude o conducta similar es un motivo de disciplina (R.I. Gen. Laws 5-20.5-14(a)(14))."
+  "question": "¿Qué condena figura como motivo para sancionar a un titular de licencia de Rhode Island?",
+  "optionA": "Un delito grave que implique deshonestidad",
+  "optionB": "Un delito menor de entrada sin autorización",
+  "optionC": "Una sentencia civil por una deuda",
+  "optionD": "Una infracción de tránsito por exceso de velocidad",
+  "explanation": "Una condena, o una declaración de culpabilidad o de nolo contendere, por un delito grave que implique deshonestidad, fraude o conducta similar es motivo de sanción disciplinaria (R.I. Gen. Laws 5-20.5-14(a)(14))."
  },
  "RERI-RIADD-001": {
-  "question": "Un propietario de Rhode Island rechaza a cada solicitante que paga alquiler con un vale de vivienda. ¿Qué clase protegida implica esto?",
-  "optionA": "Fuente legítima de ingresos",
+  "question": "Un arrendador de Rhode Island rechaza a todo solicitante que paga la renta con un vale de vivienda. ¿Qué categoría protegida está en juego?",
+  "optionA": "Fuente legal de ingresos",
   "optionB": "Situación familiar",
   "optionC": "Estado civil",
   "optionD": "País de origen ancestral",
-  "explanation": "Rhode Island barras negando la vivienda debido a la fuente legal de ingresos, y permite al propietario juzgar el ingreso mínimo sólo en la parte del arrendatario del alquiler después de cualquier subvención (R.I. Gen. Laws 34-37-4(a), (c))."
+  "explanation": "Rhode Island prohíbe negar vivienda por la fuente legal de ingresos, y permite al propietario evaluar el ingreso mínimo solo en relación con la parte de la renta que paga el inquilino después de cualquier subsidio (R.I. Gen. Laws 34-37-4(a), (c))."
  },
  "RERI-RIADD-002": {
-  "question": "¿Qué puede un propietario de Rhode Island preguntar a un solicitante de alquiler?",
-  "optionA": "Estar casado o soltero",
-  "optionB": "Toda orden de restricción",
-  "optionC": "Ser 18 años o más",
-  "optionD": "Planes para tener hijos",
-  "explanation": "Los propietarios pueden preguntar si un solicitante tiene 18 años o más, pero no pueden preguntarse sobre el estado civil, el estado familiar o si un solicitante ha solicitado una orden de restricción contra el abuso doméstico (R.I. Gen. Laws 34-37-4(a))."
+  "question": "¿Sobre qué puede un arrendador de Rhode Island preguntar a un solicitante de alquiler?",
+  "optionA": "Si está casado o soltero",
+  "optionB": "Cualquier orden de restricción",
+  "optionC": "Si tiene 18 años o más",
+  "optionD": "Si planea tener hijos",
+  "explanation": "Los propietarios pueden preguntar si el solicitante tiene 18 años o más, pero no sobre el estado civil, la situación familiar ni si ha solicitado una orden de restricción por violencia doméstica (R.I. Gen. Laws 34-37-4(a))."
  },
  "RERI-RIADD-003": {
-  "question": "¿Cuándo puede un inquilino de Rhode Island anunciar a un compañero de habitación de un género declarado?",
-  "optionA": "Para alquilar la segunda unidad del arrendatario",
-  "optionB": "Para subelegar toda la unidad",
-  "optionC": "Para compartir la unidad del arrendatario",
-  "optionD": "Para llenar una unidad en cualquier edificio",
-  "explanation": "Un propietario, lessee, sublessee o cesionario puede anunciar o elegir a una persona del mismo o opuesto género para compartir la unidad que la persona ocupa (R.I. Gen. Laws 34-37-4(k))."
+  "question": "¿Cuándo puede un inquilino de Rhode Island anunciar que busca un compañero de vivienda de un género determinado?",
+  "optionA": "Para alquilar la segunda unidad del inquilino",
+  "optionB": "Para subarrendar toda la unidad",
+  "optionC": "Para compartir la propia unidad del inquilino",
+  "optionD": "Para ocupar una unidad en cualquier edificio",
+  "explanation": "Un propietario, arrendatario, subarrendatario o cesionario puede anunciar o elegir a una persona del mismo género o del opuesto para compartir la unidad que esa persona ocupa (R.I. Gen. Laws 34-37-4(k))."
  },
  "RERI-RIADD-004": {
-  "question": "¿Cuál es el depósito de seguridad más grande que un propietario de Rhode Island puede tomar para un apartamento sin muebles?",
-  "optionA": "Alquiler de un mes",
-  "optionB": "Alquiler de dos meses",
-  "optionC": "Alquiler de uno y medio meses",
-  "optionD": "Alquiler de tres meses",
-  "explanation": "Un propietario no puede exigir ni recibir un depósito de seguridad de más de un mes de alquiler periódico (R.I. Gen. Laws 34-18-19(a)). Un depósito de muebles separado sólo se permite para clasificar unidades amuebladas (34-18-19(e))."
+  "question": "¿Cuál es el depósito de garantía máximo que puede cobrar un arrendador de Rhode Island por un apartamento sin amueblar?",
+  "optionA": "Un mes de renta",
+  "optionB": "Dos meses de renta",
+  "optionC": "Un mes y medio de renta",
+  "optionD": "Tres meses de renta",
+  "explanation": "El arrendador no puede exigir ni recibir un depósito de garantía superior a un mes de renta periódica (R.I. Gen. Laws 34-18-19(a)). Solo se permite un depósito aparte por muebles en unidades amuebladas que cumplan los requisitos (34-18-19(e))."
  },
  "RERI-RIADD-005": {
-  "question": "Un inquilino de Rhode Island se mueve y da una dirección de reenvío. ¿Cuántos días debe el propietario devolver el depósito con deducciones desactivadas?",
+  "question": "Un inquilino de Rhode Island desocupa y da una dirección para el reenvío. ¿En cuántos días debe el arrendador devolver el depósito con las deducciones detalladas?",
   "optionA": "30 días",
   "optionB": "14 días",
   "optionC": "20 días",
   "optionD": "45 días",
-  "explanation": "El propietario debe entregar el aviso desmenuzado y el reembolso dentro de 20 días después del final de la tenencia, la entrega de la posesión o la dirección de reenvío del arrendatario (R.I. Gen. Laws 34-18-19(b)). Si no lo hace puede costar el doble de la cantidad que se retiene incorrectamente (34-18-19(c))."
+  "explanation": "El arrendador debe entregar el aviso detallado y el reembolso dentro de los 20 días posteriores a lo que ocurra más tarde: el fin del arrendamiento, la entrega de la posesión o la dirección de reenvío del inquilino (R.I. Gen. Laws 34-18-19(b)). Incumplirlo puede costar el doble de la cantidad retenida indebidamente (34-18-19(c))."
  },
  "RERI-RIADD-006": {
-  "question": "Se encuentra un pozo de cesspool que sirve una casa de Rhode Island que se vende. ¿Por cuándo debe ser reemplazado o el hogar atado en alcantarillado?",
+  "question": "Se descubre que un pozo negro (cesspool) da servicio a una casa de Rhode Island que se está vendiendo. ¿En qué plazo debe reemplazarse o conectarse la casa al alcantarillado?",
   "optionA": "12 meses después de la venta",
   "optionB": "6 meses después de la venta",
   "optionC": "24 meses después de la venta",
   "optionD": "90 días después de la venta",
-  "explanation": "Cuando un pozo sirve un edificio que se vende, debe ser reemplazado por un sistema de tratamiento de aguas residuales in situ, o el edificio conectado a alcantarillado público, dentro de los 12 meses siguientes a la venta o transferencia (R.I. Gen. Laws 23-19.15-12(a))."
+  "explanation": "Cuando un pozo negro da servicio a un edificio que se vende, debe reemplazarse por un sistema de tratamiento de aguas residuales en el sitio, o el edificio debe conectarse al alcantarillado público, dentro de los 12 meses siguientes a la venta o transferencia (R.I. Gen. Laws 23-19.15-12(a))."
  },
  "RERI-RIADD-007": {
-  "question": "Un acuerdo de compra de Rhode Island para un hogar que puede tener un pozo de cesss deja fuera la cláusula de inspección requerida. ¿Qué puede hacer el comprador?",
-  "optionA": "Lo votó por aviso después de cerrar",
-  "optionB": "Vódelo por aviso antes de cerrar",
-  "optionC": "Busque daños del agente de listado",
-  "optionD": "Exigir un precio para reparaciones",
-  "explanation": "Si el acuerdo omite la cláusula de inspección de cesspool de 10 días, el comprador puede anularla por notificación escrita al vendedor antes de que el título pase al cierre (R.I. Gen. Laws 5-20.8-13(a), d)). La omisión no es un defecto en el título (5-20.8-13(b))."
+  "question": "Un contrato de compraventa en Rhode Island de una casa que puede tener un pozo negro (cesspool) omite la cláusula de inspección obligatoria. ¿Qué puede hacer el comprador?",
+  "optionA": "Anularlo mediante aviso después del cierre",
+  "optionB": "Anularlo mediante aviso antes del cierre",
+  "optionC": "Reclamar daños al agente del vendedor",
+  "optionD": "Exigir una rebaja del precio por reparaciones",
+  "explanation": "Si el contrato omite la cláusula de 10 días para inspeccionar el pozo negro, el comprador puede anularlo avisando por escrito al vendedor antes de que se transmita el título en el cierre (R.I. Gen. Laws 5-20.8-13(a), (d)). La omisión no es un defecto del título (5-20.8-13(b))."
  },
  "RERI-RIADD-008": {
-  "question": "Rhode Island requiere un período de inspección principal en contratos de compra para una a cuatro viviendas unitarias construidas antes:",
+  "question": "Rhode Island exige un período de inspección de plomo en los contratos de compraventa de viviendas de una a cuatro unidades construidas antes de:",
   "optionA": "1978",
   "optionB": "1950",
   "optionC": "1992",
   "optionD": "2011",
-  "explanation": "Los contratos de compra para una a cuatro viviendas unitarias construidas antes de 2011 deben dar al comprador 10 días para comprobar los peligros de exposición de plomo, a menos que las partes acuerden otro período (R.I. Gen. Laws 5-20.8-11(a)). El año 1978 es el corte federal de pintura de plomo."
+  "explanation": "Los contratos de compraventa de viviendas de una a cuatro unidades construidas antes de 2011 deben dar al comprador 10 días para verificar si hay peligros de exposición al plomo, salvo que las partes acuerden otro plazo (R.I. Gen. Laws 5-20.8-11(a)). El año 1978 es la fecha límite federal sobre pintura con plomo."
  },
  "RERI-RIADD-009": {
-  "question": "¿Cuándo debe un vendedor de Rhode Island dar al comprador la declaración de estado de propiedad escrito?",
+  "question": "¿Cuándo debe un vendedor de Rhode Island entregar al comprador la declaración escrita sobre el estado de la propiedad?",
   "optionA": "Antes de la fecha de cierre",
-  "optionB": "Antes de la visita de evaluación",
-  "optionC": "Antes de firmar un acuerdo de ventas",
-  "optionD": "Dentro de 10 días de aceptación",
-  "explanation": "El vendedor debe entregar la información escrita antes de firmar cualquier acuerdo para transferir el bien, y tan pronto como sea posible (R.I. Gen. Laws 5-20.8-2(a))."
+  "optionB": "Antes de la visita de tasación",
+  "optionC": "Antes de firmar un contrato de venta",
+  "optionD": "Dentro de los 10 días de la aceptación",
+  "explanation": "El vendedor debe entregar la declaración escrita antes de firmar cualquier contrato para transmitir la propiedad, y tan pronto como sea posible (R.I. Gen. Laws 5-20.8-2(a))."
  },
  "RERI-RIADD-010": {
-  "question": "Según la ley Rhode Island, un agente no puede presentar la oferta de un comprador hasta que el comprador tenga:",
-  "optionA": "Firmó el compromiso de préstamo del prestamista",
-  "optionB": "Se canceló en una inspección de la casa",
-  "optionC": "Firmó un recibo para la divulgación del vendedor",
-  "optionD": "Firmó un contrato de representación del comprador",
-  "explanation": "Un agente no puede presentar la oferta del comprador hasta que el comprador haya recibido la revelación del vendedor y haya firmado un recibo por él; si el comprador se niega a firmar, la negativa se registra por escrito (R.I. Gen. Laws 5-20.8-2(a))."
+  "question": "Según la ley de Rhode Island, un agente no puede presentar la oferta de un comprador hasta que el comprador haya:",
+  "optionA": "Firmado un compromiso de préstamo del prestamista",
+  "optionB": "Aprobado con su firma una inspección de la casa",
+  "optionC": "Firmado un recibo de la declaración del vendedor",
+  "optionD": "Firmado un contrato de representación del comprador",
+  "explanation": "Un agente no puede presentar la oferta del comprador hasta que este haya recibido la declaración del vendedor y firmado un recibo; si el comprador se niega a firmar, la negativa se hace constar por escrito (R.I. Gen. Laws 5-20.8-2(a))."
  },
  "RERI-RIADD-011": {
-  "question": "¿Qué traslado de Rhode Island está exento del requisito de divulgación del vendedor?",
-  "optionA": "Nuevo hogar no ocupado vendido por su constructor",
-  "optionB": "Casa vendida por su propietario sin un agente",
-  "optionC": "Lote de vacaciones vendido por su propietario",
-  "optionD": "Alquiler duplex vendido por su propietario",
-  "explanation": "Las transferencias de nuevas viviendas no ocupadas por un constructor o desarrollador están exentas (R.I. Gen. Laws 5-20.8-3). Las tierras vacantes tienen su propia forma de divulgación, y la venta sin un agente no es una exención (5-20.8-2(b))."
+  "question": "¿Qué transferencia está exenta del requisito de declaración del vendedor en Rhode Island?",
+  "optionA": "Una vivienda nueva sin ocupar vendida por su constructor",
+  "optionB": "Una casa vendida por su propietario sin agente",
+  "optionC": "Un terreno baldío vendido por su propietario",
+  "optionD": "Un dúplex de alquiler vendido por su propietario",
+  "explanation": "Las transferencias de viviendas nuevas sin ocupar por un constructor o promotor están exentas (R.I. Gen. Laws 5-20.8-3). Los terrenos baldíos tienen su propio formulario de declaración, y vender sin agente no es una exención (5-20.8-2(b))."
  },
  "RERI-RIADD-012": {
-  "question": "¿La revelación de ventas de Rhode Island señala que el público puede usar la orilla hasta qué punto aterrizó la línea de alta marea reconocible?",
+  "question": "La declaración del vendedor de Rhode Island señala que el público puede usar la costa, ¿hasta qué distancia tierra adentro desde la línea reconocible de marea alta?",
   "optionA": "Cinco pies",
   "optionB": "Diez pies",
-  "optionC": "Veintidientes pies",
+  "optionC": "Veinte pies",
   "optionD": "Cincuenta pies",
-  "explanation": "Los formularios de divulgación deben indicar que el público puede utilizar la costa, incluyendo arena húmeda, arena seca o playa rocosa, hasta diez pies hacia la línea de alta marea reconocible, sujeto a otra ley (R.I. Gen. Laws 5-20.8-2(e))."
+  "explanation": "Los formularios de declaración deben indicar que el público puede usar la costa, incluidas la arena mojada, la arena seca o la playa rocosa, hasta diez pies tierra adentro desde la línea reconocible de marea alta, con sujeción a otras leyes (R.I. Gen. Laws 5-20.8-2(e))."
  },
  "RERI-RIADD-013": {
-  "question": "Sin un acuerdo firmado con el cliente, un licenciatario de Rhode Island en una venta en casa se presume que es un:",
+  "question": "Sin un acuerdo de cliente firmado, se presume que un titular de licencia de Rhode Island en una venta de vivienda es:",
   "optionA": "Subagente del vendedor",
-  "optionB": "Designado representante del cliente",
-  "optionC": "Facilitador dual",
+  "optionB": "Representante designado del cliente",
+  "optionC": "Facilitador doble",
   "optionD": "Facilitador de la transacción",
-  "explanation": "Cada licenciatario en una transacción residencial se presume que es un facilitador de transacciones a menos que el licenciatario obtenga el consentimiento escrito de la parte, en una declaración obligatoria de relaciones firmada, para actuar como representante de cliente designado (R.I. Gen. Laws 5-20.6-3(a))."
+  "explanation": "Se presume que todo titular de licencia en una transacción residencial es facilitador de la transacción (transaction facilitator), a menos que obtenga el consentimiento escrito y consciente de la parte, en una divulgación obligatoria de la relación firmada, para actuar como representante designado del cliente (R.I. Gen. Laws 5-20.6-3(a))."
  },
  "RERI-RIADD-014": {
-  "question": "Antes de actuar como facilitador dual en Rhode Island, un licenciatario necesita el consentimiento escrito informado de:",
-  "optionA": "Comprador, vendedor y el abogado de cierre",
-  "optionB": "Vendedor, principal corredor y el Departamento",
-  "optionC": "Comprador, principal corredor y el prestamista",
-  "optionD": "Comprador, vendedor y el principal corredor",
-  "explanation": "Un licenciatario puede actuar como un dual facilitador neutral sólo después de recibir el consentimiento escrito informado del principal corredor del licenciatario y de cada parte en la transacción (R.I. Gen. Laws 5-20.6-6(c))."
+  "question": "Antes de actuar como facilitador doble (dual facilitator) en Rhode Island, un titular de licencia necesita el consentimiento informado por escrito de:",
+  "optionA": "El comprador, el vendedor y el abogado de cierre",
+  "optionB": "El vendedor, el corredor principal y el Departamento",
+  "optionC": "El comprador, el corredor principal y el prestamista",
+  "optionD": "El comprador, el vendedor y el corredor principal",
+  "explanation": "Un titular de licencia puede actuar como facilitador doble neutral solo después de obtener el consentimiento informado por escrito de su corredor principal y de todas las partes de la transacción (R.I. Gen. Laws 5-20.6-6(c))."
  },
  "RERI-RIADD-015": {
-  "question": "En Rhode Island, debe establecerse una relación de representante de cliente designada, y la divulgación firmada, a más tardar:",
-  "optionA": "Programación de la primera muestra",
-  "optionB": "Preparación de una oferta o acuerdo",
-  "optionC": "Ordenación de la inspección de la casa",
-  "optionD": "Examen de la declaración de clausura",
-  "explanation": "La relación de representante de cliente designado debe establecerse y la divulgación obligatoria de la relación firmada, a más tardar la preparación de un acuerdo de venta, ofrece a la compra o arrendamiento (R.I. Gen. Laws 5-20.6-8(d))."
+  "question": "En Rhode Island, la relación de representante designado del cliente debe establecerse, y la divulgación firmarse, a más tardar al:",
+  "optionA": "Programar la primera visita",
+  "optionB": "Preparar una oferta o un contrato",
+  "optionC": "Encargar la inspección de la casa",
+  "optionD": "Revisar la declaración de cierre",
+  "explanation": "La relación de representante designado del cliente debe establecerse, y la divulgación obligatoria de la relación firmarse, a más tardar al preparar un contrato de venta, una oferta de compra o un arrendamiento (R.I. Gen. Laws 5-20.6-8(d))."
  },
  "RERI-RIADD-016": {
-  "question": "Dos vendedores en una empresa Rhode Island representan al comprador y al vendedor. ¿Qué papel tiene el principal corredor?",
-  "optionA": "Facilitador dual",
-  "optionB": "Coordinador de las transacciones",
-  "optionC": "Designado representante del cliente",
+  "question": "Dos agentes de ventas de una misma firma de Rhode Island representan al comprador y al vendedor. ¿Qué función asume el corredor principal?",
+  "optionA": "Facilitador doble",
+  "optionB": "Coordinador de la transacción",
+  "optionC": "Representante designado del cliente",
   "optionD": "Facilitador de la transacción",
-  "explanation": "Cuando las licencias afiliadas representan a ambas partes como representantes de clientes designados, el principal corredor o designado actúa como coordinador de transacciones, protegiendo la información confidencial de todas las partes y la contabilidad de los fondos (R.I. Gen. Laws 5-20.6-5(d))."
+  "explanation": "Cuando titulares de licencia afiliados representan a ambas partes como representantes designados del cliente, el corredor principal o la persona que designe actúa como coordinador de la transacción, protege la información confidencial de todas las partes y rinde cuentas de los fondos (R.I. Gen. Laws 5-20.6-5(d))."
  },
  "RERI-RIADD-017": {
-  "question": "Bajo la ley Rhode Island, ¿qué hecho sobre un vendedor es información confidencial?",
-  "optionA": "Se sabe fuga del sótano",
-  "optionB": "Impuestos anuales sobre bienes inmuebles",
-  "optionC": "Razón para vender",
-  "optionD": "Año la casa fue construida",
-  "explanation": "La información confidencial incluye las motivaciones de cualquier parte (R.I. Gen. Laws 5-20.6-2). Se excluyen los defectos materiales conocidos y deben ser divulgados, y el año fiscal y de construcción no son confidenciales."
+  "question": "Según la ley de Rhode Island, ¿qué dato sobre un vendedor es información confidencial?",
+  "optionA": "Una fuga conocida en el sótano",
+  "optionB": "El impuesto anual sobre la propiedad",
+  "optionC": "El motivo de la venta",
+  "optionD": "El año de construcción de la casa",
+  "explanation": "La información confidencial incluye las motivaciones de cualquiera de las partes (R.I. Gen. Laws 5-20.6-2). Los defectos materiales conocidos quedan excluidos y deben divulgarse, y el impuesto y el año de construcción no son confidenciales."
  },
  "RERI-RIADD-018": {
-  "question": "¿Qué crea una relación cliente entre un licenciatario de Rhode Island y un comprador?",
-  "optionA": "Consentimiento por escrito a la representación",
-  "optionB": "Acuerdo escrito para pagar una comisión",
-  "optionC": "Consentimiento escrito sobre el formulario de divulgación",
-  "optionD": "Acuerdo por escrito para pagar una comisión",
-  "explanation": "Una relación cliente necesita el consentimiento escrito del comprador sobre una declaración obligatoria de relaciones firmada (R.I. Gen. Laws 5-20.6-3(a)). Agencia no puede surgir por inferencia (5-20.6-3(b)), y ser pagado no lo crea (5-20.6-11)."
+  "question": "¿Qué crea una relación de cliente entre un titular de licencia de Rhode Island y un comprador?",
+  "optionA": "El consentimiento verbal para la representación",
+  "optionB": "Un acuerdo escrito para pagar una comisión",
+  "optionC": "El consentimiento escrito en el formulario de divulgación",
+  "optionD": "Un acuerdo verbal para pagar una comisión",
+  "explanation": "Una relación de cliente requiere el consentimiento escrito y consciente del comprador en una divulgación obligatoria de la relación firmada (R.I. Gen. Laws 5-20.6-3(a)). La agencia no puede surgir por inferencia (5-20.6-3(b)), y el hecho de recibir un pago no la crea (5-20.6-11)."
  }
 }

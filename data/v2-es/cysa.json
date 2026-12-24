@@ -151,88 +151,88 @@
    "explanation": "La hora local es UTC menos 5 horas, así que las 18:20 UTC son las 13:20 en la estación de trabajo. Normalizar cada fuente a UTC en el SIEM evita realizar estas conversiones manuales durante una investigación."
   },
   "CYSA-T1-016": {
-   "stem": "Una alerta de control de acceso a la red informa de una nueva dirección MAC en una sala de conferencias, y su prefijo de proveedor pertenece a un fabricante de ordenadores de una sola tabla de la empresa nunca compra. ¿Qué debe hacer el analista primero para localizarla?",
+   "stem": "Una alerta de control de acceso a la red informa de una dirección MAC nueva en una sala de conferencias, cuyo prefijo de proveedor pertenece a un fabricante de computadoras de placa única al que la empresa nunca compra. ¿Qué debe hacer primero el analista para localizarlo?",
    "options": [
-    "Encuentra su puerto en la mesa de conmutación MAC",
-    "Ejecutar un análisis de vulnerabilidad credencial",
-    "Reimía los PC de sala de conferencias",
-    "Bloquear el prefijo del vendedor en cada interruptor"
+    "Encontrar su puerto en la tabla MAC del switch",
+    "Ejecutar un análisis completo de vulnerabilidades con credenciales",
+    "Reinstalar la imagen de las computadoras de la sala",
+    "Bloquear el prefijo del proveedor en todos los switches"
    ],
-   "explanation": "El interruptor de la dirección MAC mapa la dirección a un puerto físico, que conduce directamente al dispositivo y su cable. Bloquear el prefijo en todas partes puede detenerlo pero pierde la oportunidad de encontrar y preservarlo."
+   "explanation": "La tabla de direcciones MAC del switch asocia la dirección a un puerto físico, lo que conduce directamente al dispositivo y su cable. Bloquear el prefijo en todos los equipos podría detenerlo, pero se pierde la oportunidad de localizarlo y preservarlo."
   },
   "CYSA-T1-017": {
    "stem": "Un escáner marca un servidor web obsoleto en un sistema de imagen. El dispositivo ejecuta el software de proveedores, y su contrato de soporte dice que sólo el proveedor puede cambiarlo. ¿Qué inhibidor de la remediación es esto?",
    "options": [
-    "Interrupción del proceso de negocios",
-    "Gobernanza de las organizaciones",
+    "Interrupción del proceso de negocio",
+    "Gobernanza organizacional",
     "Sistema propietario",
-    "Función de delimitación"
+    "Degradación de funcionalidad"
    ],
-   "explanation": "La solución está bloqueada porque el sistema es propietario y sólo el proveedor puede cambiarlo, por lo que el analista debe trabajar a través del proveedor y añadir controles compensatorios. La interrupción del proceso de negocio es sobre tiempo de inactividad que el negocio no aceptará."
+   "explanation": "La corrección está bloqueada porque el sistema es propietario y solo el proveedor puede modificarlo; por eso el analista debe trabajar con el proveedor y añadir controles compensatorios. La interrupción del proceso de negocio se refiere a tiempo de inactividad que el negocio no acepta."
   },
   "CYSA-T1-018": {
-   "stem": "Una violación expone datos personales de los residentes de la UE y es probable que ponga en riesgo sus derechos. Bajo el RGPD, dentro de cuántas horas de darse cuenta, ¿el controlador debe notificar a la autoridad supervisora? Introduzca el número solamente.",
+   "stem": "Una filtración expone datos personales de residentes de la UE y es probable que ponga en riesgo sus derechos. Según el RGPD, ¿en cuántas horas desde que tiene conocimiento de ella debe el responsable del tratamiento notificar a la autoridad supervisora? Escribe solo el número.",
    "explanation": "El artículo 33 del RGPD exige notificación a la autoridad supervisora sin demora indebida y, cuando sea posible, dentro de las 72 horas siguientes a la toma de conciencia. También se debe informar sin demora indebida a las personas cuando el riesgo para ellas es alto."
   },
   "CYSA-T1-019": {
-   "stem": "En una planta de tratamiento de agua, un escáner activo anterior hizo un controlador lógico programable reiniciar y detener una bomba. La planta todavía quiere saber qué controladores ejecutan firmware obsoleto. ¿Qué enfoque se adapta mejor?",
+   "stem": "En una planta de tratamiento de agua, un análisis activo anterior hizo que un controlador lógico programable se reiniciara y detuviera una bomba. La planta aún quiere identificar los controladores con firmware obsoleto. ¿Qué enfoque es el más adecuado?",
    "options": [
-    "Supervisión pasiva del tráfico de la red OT",
-    "Desflotando los puertos de servicio Modbus de los controladores",
-    "Un análisis de Nessus credencializado de cada controlador",
-    "Un análisis de Nmap agresivo durante el turno de noche"
+    "Supervisión pasiva del tráfico de red OT",
+    "Pruebas fuzzing en los puertos de servicio Modbus de los controladores",
+    "Análisis con credenciales de Nessus de cada controlador",
+    "Análisis agresivo de Nmap durante el turno de noche"
    ],
-   "explanation": "Herramientas pasivas identifican dispositivos OT y firmware del tráfico que ya envían, sin enviar sondas que los controladores frágiles no pueden manejar. Ejecutar un escaneo activo por la noche todavía envía las mismas sondas que causaron el reinicio."
+   "explanation": "Las herramientas pasivas identifican dispositivos OT y firmware a partir del tráfico que ya envían, sin enviar sondas que los controladores frágiles podrían no procesar. Un análisis activo de noche sigue enviando las sondas que provocaron el reinicio."
   },
   "CYSA-T1-020": {
    "stem": "Un informe de vulnerabilidad enumera una puntuación EPSS junto a cada CVE. ¿Qué estima la puntuación EPSS?",
    "options": [
-    "El daño hecho si es explotado",
-    "El tiempo hasta que un vendedor parche nave",
-    "La oportunidad de la explotación en 30 días",
-    "El número de anfitriones afectados"
+    "Daño causado si se explota",
+    "Tiempo hasta que el proveedor publique un parche",
+    "Probabilidad de explotación en los próximos 30 días",
+    "Cantidad de hosts afectados"
    ],
-   "explanation": "El sistema de exploración de FIRST proporciona la probabilidad, de 0 a 1, de que un CVE será explotado en el salvaje en los próximos 30 días. La severidad, el daño si se explota, es lo que el CVSS mide."
+   "explanation": "El sistema Exploit Prediction Scoring System de FIRST estima la probabilidad, de 0 a 1, de que se explote una CVE en el mundo real en los próximos 30 días. La gravedad, es decir, el daño si se explota, es lo que mide CVSS."
   },
   "CYSA-T1-021": {
    "stem": "Un analista encuentra un nuevo valor bajo $\\texttt{HKLM\\textbackslash{}Software\\textbackslash{}Microsoft\\textbackslash{}Windows\\textbackslash{}CurrentVersion\\textbackslash{}Run}$ que apunta a un ejecutable en una carpeta temporal. ¿Qué valor hace?",
    "options": [
-    "Carga el programa como piloto de arranque",
-    "Empieza el programa en cada logotipo de usuario",
+    "Carga el programa como controlador de arranque",
+    "Inicia el programa cada vez que un usuario inicia sesión",
     "Ejecuta el programa una vez en el siguiente reinicio",
-    "Establece el programa como asociación de archivo"
+    "Configura el programa como asociación de archivos"
    ],
-   "explanation": "Valores bajo la máquina Ejecute lanzamiento de tecla cada vez que cualquier usuario inicia sesión, por lo que el malware lo utiliza para la persistencia. Una tecla RunOnce ejecuta un programa una sola vez, y los conductores están registrados bajo la clave de Servicios, no Run."
+   "explanation": "Los valores de la clave Run del equipo inician programas cada vez que cualquier usuario inicia sesión, razón por la que el malware los usa para persistir. Una clave RunOnce ejecuta un programa una sola vez; los controladores se registran en la clave Services, no Run."
   },
   "CYSA-T1-022": {
    "stem": "La CPU de un servidor lleva dos días cerca del 100%, y el proceso superior es $\\texttt{svchost.exe}$ desde $\\texttt{C:\\textbackslash{}Users\\textbackslash{}Public\\textbackslash{}}$. ¿Qué indica esto lo más probable?",
    "options": [
-    "Malware posando como un proceso de sistema",
-    "Un trabajo de servicio de actualización de Windows",
-    "Un disco que no responde",
-    "Un huésped de servicio normal bajo carga pesada"
+    "Malware que se hace pasar por un proceso del sistema",
+    "Una tarea bloqueada del servicio Windows Update",
+    "Un disco que no responde correctamente",
+    "Un host de servicio normal bajo carga intensa"
    ],
-   "explanation": "El svchost.exe real funciona sólo desde la carpeta System32, por lo que una copia en una carpeta de usuario pública es un disfraz, y la CPU alta sostenida sugiere un criptominer. Un anfitrión de servicio legítimo nunca se ejecutaría desde ese camino."
+   "explanation": "El svchost.exe verdadero se ejecuta desde la carpeta System32, por lo que una copia en una carpeta pública de usuario es un disfraz; un uso alto y sostenido de CPU sugiere minería de criptomonedas. Un host de servicio legítimo no se ejecutaría desde esa ruta."
   },
   "CYSA-T1-023": {
-   "stem": "Los registros de correo muestran un mensaje con una hoja de cálculo macro-laden alcanzando 40 buzones. Nadie lo ha abierto todavía. ¿En qué fase de cadena de Cyber Kill fue detenido el ataque?",
+   "stem": "Los registros de correo muestran un mensaje con una hoja de cálculo que contiene macros y que llegó a 40 buzones. Nadie lo ha abierto aún. ¿En qué fase de Cyber Kill Chain se detuvo el ataque?",
    "options": [
-    "Entrega",
+    "Entrega (Delivery)",
     "Explotación",
-    "Armatización",
+    "Preparación (Weaponization)",
     "Instalación"
    ],
-   "explanation": "La entrega es la transmisión del arma al objetivo, aquí el correo electrónico que llega a los buzones. La responsabilidad ocurrió antes cuando el atacante construyó el documento macro, y la explotación comenzaría sólo cuando un usuario lo abrió."
+   "explanation": "La entrega es la transmisión de la herramienta de ataque al objetivo, aquí el correo que llega a los buzones. La preparación ocurrió antes cuando el atacante construyó el documento con macros, y la explotación empezaría solo al abrirlo un usuario."
   },
   "CYSA-T1-024": {
-   "stem": "Un analista calcula un hash SHA-256 de una imagen forense cuando se hace y de nuevo un mes después del análisis. Los dos hashes difieren. ¿Qué es lo que hace este show?",
+   "stem": "Un analista calcula un hash SHA-256 de una imagen forense al crearla y vuelve a calcularlo un mes después, antes del análisis. Los hashes son distintos. ¿Qué demuestra esto?",
    "options": [
     "La imagen está encriptada en reposo",
     "El bloqueador de escritura funcionó correctamente",
     "La unidad usó un sistema de archivos diferente",
     "La imagen fue alterada o corrompida"
    ],
-   "explanation": "Un hash de coincidencia muestra que los datos no cambian bit-for-bit, por lo que un hash diferente significa que la imagen cambió después de la adquisición. Un bloqueador de escritura de trabajo protege la unidad de fuente y no cambiaría el hash de la imagen."
+   "explanation": "Un hash coincidente muestra que los datos permanecen idénticos bit a bit, así que un hash diferente significa que la imagen cambió después de adquirirla. Un bloqueador de escritura operativo protege la unidad de origen y no cambiaría el hash de la imagen."
   },
   "CYSA-T1-025": {
    "stem": "En un servidor Linux, un analista sospecha que un atacante copió los hashes de la contraseña local. ¿Qué archivo tiene esos hashes?",
@@ -242,49 +242,49 @@
     "$\\texttt{/etc/shadow}$",
     "$\\texttt{/etc/passwd}$"
    ],
-   "explanation": "Linux moderno mantiene la contraseña en /etc/shadow, legible sólo por root. /etc/passwd lists contabilidad pero tiene sólo un marcador de lugar donde el hash fue."
+   "explanation": "Los sistemas Linux modernos conservan hashes de contraseñas en /etc/shadow, legible únicamente por el usuario raíz. /etc/passwd enumera cuentas, pero solo tiene un marcador donde antes estaba el hash."
   },
   "CYSA-T1-026": {
    "stem": "Un analista dirige $\\texttt{nmap -sn 10.20.0.0/24}$ contra una nueva subred de oficinas. ¿Qué hace este escáner?",
    "options": [
-    "Ejecuta el sistema operativo de los anfitriones",
-    "Ejecuta un TCP SYN escaneos de todos los puertos",
-    "Detecta versiones de servicio en puertos abiertos",
-    "Encuentra hosts en vivo sin puertos de exploración"
+    "Identifica el sistema operativo de los hosts",
+    "Ejecuta un análisis TCP SYN de todos los puertos",
+    "Detecta versiones de servicios en puertos abiertos",
+    "Encuentra hosts activos sin analizar puertos"
    ],
-   "explanation": "La opción -sn realiza el descubrimiento de host sólo (un barrido de ping) y salta el escaneo de puerto, que se adapta a un inventario de activos rápido. Un escaneo SYN es -sS y la detección de versiones es -sV."
+   "explanation": "La opción -sn realiza exclusivamente descubrimiento de hosts (barrido ping) y omite el análisis de puertos, lo que sirve para un inventario rápido de activos. Un análisis SYN usa -sS y la detección de versiones usa -sV."
   },
   "CYSA-T1-027": {
-   "stem": "Un escáner que encuentra enlaces a una entrada en el catálogo de vulnerabilidades exploradas conocidas de CISA. ¿Qué le dice esa entrada al analista?",
+   "stem": "Un hallazgo del escáner enlaza a una entrada del catálogo Known Exploited Vulnerabilities de CISA. ¿Qué indica al analista esa entrada?",
    "options": [
-    "Sólo afecta a los sistemas del gobierno federal",
-    "No hay parche de vendedor disponible todavía para él",
-    "Los atacantes lo explotan en la naturaleza",
-    "Su puntuación base CVSS es al menos 9.0"
+    "Solo afecta a sistemas del gobierno federal",
+    "Todavía no existe un parche del proveedor",
+    "Los atacantes la están explotando en el mundo real",
+    "Su puntuación base CVSS es al menos 9,0"
    ],
-   "explanation": "CISA añade un CVE a KEV cuando hay evidencia confiable de explotación activa y guía de remediación clara, por lo que debe saltar la cola. Las entradas KEV van desde los puntajes de CVSS, y la mayoría ya tienen una solución."
+   "explanation": "CISA añade una CVE a KEV cuando hay evidencia fiable de explotación activa y orientación clara de corrección, por lo que debe priorizarse. Las entradas de KEV abarcan distintas puntuaciones CVSS y la mayoría ya tienen corrección."
   },
   "CYSA-T1-028": {
    "stem": "Un analista enumera las tareas programadas en una estación de trabajo y encuentra esta entrada:\n\n$$\\begin{array}{l}\\texttt{TaskName: \\textbackslash{}MicrosoftEdgeCheck}\\\\\\texttt{Run As User: SYSTEM}\\\\\\texttt{Schedule: every 15 minutes}\\\\\\texttt{Task To Run: powershell.exe -w hidden -enc SQBFAFgA...}\\end{array}$$\n\n¿Cuál es el propósito más probable de la tarea?",
    "options": [
-    "Escalada de privilegios por robo de token",
-    "Exfiltración de datos sobre las consultas DNS",
-    "Movimientos laterales sobre las acciones de administración SMB",
-    "Persistencia a través de una tarea programada"
+    "Escalamiento de privilegios mediante robo de tokens",
+    "Exfiltración de datos mediante consultas DNS",
+    "Movimiento lateral mediante recursos compartidos SMB de administración",
+    "Persistencia mediante una tarea programada"
    ],
-   "explanation": "Un comando PowerShell oculto, codificado que funciona cada 15 minutos como SYSTEM bajo un nombre como navegador es una manera de mantener el malware corriendo a través de reiniciaciones. No se mueve entre los hosts o enviar datos por sí mismo."
+   "explanation": "Un comando PowerShell oculto y codificado que se ejecuta cada 15 minutos como SYSTEM bajo un nombre parecido al de un navegador permite mantener el malware en ejecución después de reinicios. No se mueve entre hosts ni envía datos por sí solo."
   },
   "CYSA-T1-029": {
-   "stem": "Un analista está escribiendo una intrusión y quiere describirla fase por fase. El reconocimiento ya está escrito. Ponga en orden las fases restantes de Lockheed Martin Cyber Kill Chain.",
+   "stem": "Un analista documenta una intrusión fase por fase. Ya ha documentado el reconocimiento. Ordena las fases restantes de Cyber Kill Chain de Lockheed Martin.",
    "options": [
-    "Armatización",
+    "Preparación (Weaponization)",
     "Entrega",
     "Explotación",
     "Instalación",
     "Mando y control",
-    "Medidas relativas a los objetivos"
+    "Acciones sobre objetivos"
    ],
-   "explanation": "La cadena se ejecuta desde la investigación del objetivo, la construcción del arma y la entrega, mediante la explotación de un defecto e instalación de la persistencia, hasta la apertura de un canal de control y finalmente actuando en el objetivo."
+   "explanation": "La cadena abarca desde investigar el objetivo, preparar y entregar la herramienta de ataque, hasta explotar una vulnerabilidad e instalar persistencia, abrir un canal de control y actuar sobre el objetivo. Interrumpir un eslabón anterior bloquea los posteriores."
   },
   "CYSA-T1-030": {
    "stem": "El abogado espera una demanda y le dice a IT que detenga la eliminación automática de correo electrónico y archivos para 12 empleados hasta nuevo aviso. ¿Qué ha emitido el abogado?",
@@ -294,161 +294,161 @@
     "Una cadena de custodia",
     "Política de retención de datos"
    ],
-   "explanation": "Un embargo legal suspende la eliminación normal de los datos pertinentes para la litigación o la investigación. Una política de retención es el horario normal que el control de retención anula."
+   "explanation": "Una retención legal suspende la eliminación normal para conservar datos relevantes para litigios o investigaciones. Una política de retención es la programación habitual que la retención legal deja sin efecto."
   },
   "CYSA-T1-031": {
-   "stem": "La política da resultados críticos 72 horas de la detección para ser remediada. Se detectó un hallazgo crítico el martes a las 08:00, y ahora es miércoles a las 20:00. ¿Cuántas horas quedan antes del plazo del SLA? Introduzca el número solamente.",
-   "explanation": "De martes 08:00 a miércoles 20:00 es 36 horas, por lo que 72 menos 36 hojas 36 horas. Tiempo de seguimiento a la izquierda, no sólo la edad, permite que el informe advierte a los propietarios antes de una violación de SLA."
+   "stem": "La política exige corregir hallazgos críticos en un máximo de 72 horas desde su detección. Se detectó un hallazgo crítico el martes a las 08:00 y ahora es miércoles a las 20:00. ¿Cuántas horas quedan antes del vencimiento del SLA? Escribe solo el número.",
+   "explanation": "Del martes a las 08:00 al miércoles a las 20:00 transcurren 36 horas, así que 72 menos 36 deja 36 horas. Seguir el tiempo restante, no solo la antigüedad, permite avisar a los propietarios antes de incumplir el SLA."
   },
   "CYSA-T1-032": {
-   "stem": "Durante un desfase causado por un incidente, un reportero llama directamente a un analista SOC y pregunta qué pasó. ¿Qué debe hacer el analista?",
+   "stem": "Durante una interrupción provocada por un incidente, un periodista llama directamente a un analista del SOC y pregunta qué ocurrió. ¿Qué debe hacer el analista?",
    "options": [
-    "Pasa la llamada al analista principal del incidente",
-    "Decline y publicar una actualización sobre las redes sociales",
-    "Confirma sólo los hechos que el equipo ha verificado",
-    "Consulte el reportero al contacto de PR designado"
+    "Pasar la llamada al analista principal del incidente",
+    "Rechazarla y publicar una actualización en redes sociales",
+    "Confirmar solo los hechos que verificó el equipo",
+    "Remitir al periodista al contacto designado de relaciones públicas"
    ],
-   "explanation": "El plan IR nombra a los medios de comunicación para que el mensaje sea preciso y coherente. Incluso los hechos verificados compartidos por un analista pueden dañar la investigación o la posición legal de la empresa."
+   "explanation": "El plan de respuesta a incidentes designa quién habla con los medios para que el mensaje sea preciso y coherente. Incluso los hechos verificados que comunica un analista pueden perjudicar la investigación o la posición jurídica de la empresa."
   },
   "CYSA-T1-033": {
-   "stem": "Después de una brecha, la revisión posterior al incidente encuentra que el atacante se trasladó de un servidor web a la base de datos y luego a los servidores de archivos porque todos ellos se sentaron en un VLAN plano. ¿Qué arquitectura cambia más directamente limita este movimiento?",
+   "stem": "Tras una filtración, la revisión posterior descubre que el atacante pasó de un servidor web al nivel de bases de datos y luego a servidores de archivos porque todos estaban en una VLAN plana. ¿Qué cambio arquitectónico limita de forma más directa ese movimiento?",
    "options": [
-    "Retención más larga de los registros de cortafuegos",
-    "Una subred más grande para el centro de datos",
-    "Microseguración entre el volumen de trabajo",
-    "Un segundo cortafuegos que se enfrenta a internet"
+    "Retención más larga de registros de firewall",
+    "Subred más grande en el centro de datos",
+    "Microsegmentación entre cargas de trabajo",
+    "Segundo firewall orientado a internet"
    ],
-   "explanation": "La microsegmentación se aplica permite reglas entre las cargas de trabajo individuales, por lo que un servidor web comprometido no puede alcanzar libremente otros niveles. Un segundo cortafuegos perímetro todavía deja el tráfico este-oeste dentro de la red plana sin control."
+   "explanation": "La microsegmentación aplica reglas de autorización entre cargas de trabajo individuales, de modo que un servidor web comprometido no puede alcanzar libremente otros niveles. Un segundo firewall perimetral sigue dejando sin controlar el tráfico este-oeste de la red plana."
   },
   "CYSA-T1-034": {
-   "stem": "Durante la noche, una nueva cuenta de administrador local llamada svc_backup2 apareció en un servidor web público sin ningún cambio de ticket. ¿Qué debe hacer el analista después?",
+   "stem": "Durante la noche apareció una cuenta nueva de administrador local llamada svc_backup2 en un servidor web público, sin ticket de cambio. ¿Qué debe hacer a continuación el analista?",
    "options": [
-    "Reiniciar el servidor web para aclararlo",
-    "Reiniciar cada contraseña de usuario de dominio ahora",
-    "Suprimir la nueva cuenta inmediatamente",
-    "Chequee los registros para lo que creó la cuenta"
+    "Reiniciar el servidor web para eliminarla",
+    "Restablecer ahora todas las contraseñas de usuarios del dominio",
+    "Eliminar inmediatamente la cuenta nueva",
+    "Examinar registros para averiguar qué creó la cuenta"
    ],
-   "explanation": "La cuenta es evidencia, por lo que el analista primero aprende cómo y por qué proceso fue creado, lo que muestra el alcance del compromiso. Eliminarlo o reiniciar destruye evidencia antes de planear la contención."
+   "explanation": "La cuenta es evidencia; el analista primero averigua cómo y mediante qué proceso se creó, lo que muestra el alcance del compromiso. Borrarla o reiniciar el servidor destruye evidencia antes de planificar la contención."
   },
   "CYSA-T1-035": {
    "stem": "Un análisis de Nmap de un servidor web devuelve esta salida:\n$$\\begin{array}{l}\\texttt{PORT\\ \\ \\ \\ \\ STATE\\ \\ \\ \\ \\ SERVICE}\\\\\\texttt{22/tcp\\ \\ \\ open\\ \\ \\ \\ \\ \\ ssh}\\\\\\texttt{80/tcp\\ \\ \\ filtered\\ \\ http}\\\\\\texttt{443/tcp\\ \\ closed\\ \\ \\ \\ https}\\end{array}$$\n¿Qué significa más probable el estado del puerto 80?",
    "options": [
-    "Un servicio está escuchando",
-    "El servidor web rechazó un login",
-    "El anfitrión respondió con un reseteo",
-    "Un cortafuegos dejó caer las sondas"
+    "Un servicio está escuchando en él",
+    "El servidor web rechazó un inicio de sesión",
+    "El host respondió con un reinicio de conexión",
+    "Un firewall descartó las sondas"
    ],
-   "explanation": "Filtrado significa que Nmap no tiene respuesta o una ICMP inalcanzable, por lo que no puede decir si el puerto está abierto, generalmente porque un firewall baja las sondas. Un puerto cerrado responde con un reajuste TCP, como el puerto 443 hizo aquí."
+   "explanation": "Filtered significa que Nmap no recibió respuesta o recibió un ICMP de destino inalcanzable, así que no puede saber si el puerto está abierto, normalmente porque un firewall descartó las sondas. Un puerto cerrado responde con un restablecimiento TCP (RST), como ocurrió con el puerto 443."
   },
   "CYSA-T1-036": {
-   "stem": "Cuatro hallazgos vienen en el mismo día: un defecto CVSS 9.1 en un servidor de laboratorio sin ruta de red a la producción, un defecto CVSS 7.5 en la puerta VPN de la cara a Internet que está en el catálogo KEV de CISA, un fallo CVSS 8.0 en el wiki interno con un EPSS de 0.01, y un defecto CVSS 6.5 en un servidor de impresión. ¿Cuál debería ser arreglado primero?",
+   "stem": "Cuatro hallazgos llegan el mismo día: una vulnerabilidad CVSS 9,1 en un servidor de laboratorio sin ruta de red a producción, otra CVSS 7,5 en la puerta de enlace VPN expuesta a internet incluida en el catálogo KEV de CISA, otra CVSS 8,0 en la wiki interna con EPSS de 0,01, y otra CVSS 6,5 en un servidor de impresión. ¿Cuál se debe corregir primero?",
    "options": [
-    "Servidor Wiki, CVSS 8.0",
-    "Servidor de laboratorio, CVSS 9.1",
-    "Puerta de enlace VPN, CVSS 7.5",
-    "Impresora, CVSS 6.5"
+    "Servidor wiki, CVSS 8,0",
+    "Servidor de laboratorio, CVSS 9,1",
+    "Puerta de enlace VPN, CVSS 7,5",
+    "Servidor de impresión, CVSS 6,5"
    ],
-   "explanation": "El defecto VPN es conocido por ser explotado y se sienta en un activo expuesto, crítico, por lo que su riesgo real es más alto. El 9.1 tiene la puntuación de base superior, pero sin ruta de red para la producción un atacante tiene poca manera de alcanzarlo."
+   "explanation": "Se sabe que la vulnerabilidad de VPN se explota y reside en un activo crítico expuesto, de modo que su riesgo real es el mayor. La de 9,1 tiene la puntuación base más alta, pero sin ruta de red a producción un atacante tiene pocas posibilidades de alcanzarla."
   },
   "CYSA-T1-037": {
-   "stem": "Un empleado remoto pasa MFA en un portátil de la empresa, pero el control de la postura del dispositivo informa que su agente EDR no ha informado durante 10 días. En un diseño de confianza cero, ¿qué debe pasar con la solicitud de acceso?",
+   "stem": "Un empleado remoto supera la MFA en un portátil de la empresa, pero la comprobación del estado del dispositivo indica que su agente EDR no ha informado en 10 días. En una arquitectura de confianza cero, ¿qué debe pasar con la solicitud de acceso?",
    "options": [
-    "Permitirlo porque el usuario pasó MFA",
-    "Permitirlo porque el dispositivo es propiedad de la empresa",
-    "Permitirlo y enviar la SOC una alerta solamente",
-    "Negar o limitarlo hasta que se fije la postura"
+    "Permitirla porque el usuario superó MFA",
+    "Permitirla porque el dispositivo pertenece a la empresa",
+    "Permitirla y enviar únicamente una alerta al SOC",
+    "Denegarla o limitarla hasta corregir el estado del dispositivo"
    ],
-   "explanation": "Cero confianza evalúa cada solicitud en la salud de identidad y dispositivo juntos, por lo que un bloqueo de verificación de posturas fallido o restringe el acceso incluso después de un buen inicio de sesión de MFA. La propiedad del dispositivo no otorga confianza implícita."
+   "explanation": "La confianza cero evalúa cada solicitud según identidad y estado del dispositivo conjuntamente, de modo que una comprobación de estado fallida bloquea o restringe el acceso incluso tras superar MFA. Ser propietario del dispositivo no confiere confianza implícita."
   },
   "CYSA-T1-038": {
-   "stem": "Un gerente de SOC está actualizando el plan IR a NIST SP 800-61 Rev. 3, publicado en abril de 2025. ¿En torno a qué modelo organiza esa revisión actividades de respuesta a incidentes?",
+   "stem": "Un responsable de SOC actualiza el plan de respuesta a incidentes según NIST SP 800-61 Rev. 3, publicada en abril de 2025. ¿En torno a qué modelo organiza esa revisión las actividades de respuesta a incidentes?",
    "options": [
-    "Las tácticas de la empresa ATT",
-    "Los canales de prueba OSSTMM",
-    "Funciones CSF 2.0",
-    "Las fases de la cadena de matar"
+    "Tácticas Enterprise de ATT&CK",
+    "Canales de pruebas de OSSTMM",
+    "Funciones de CSF 2.0",
+    "Fases de Cyber Kill Chain"
    ],
-   "explanation": "Rev. 3 mapas respuesta de incidentes a las seis Funciones del Marco de Seguridad Cibernética 2.0: Govern, Identificar, Proteger, Detectar, Responder y Recuperar. El ciclo de vida de cuatro fases más antiguo del Rev. 2 todavía es ampliamente enseñado pero ya no es la estructura del documento."
+   "explanation": "Rev. 3 relaciona la respuesta a incidentes con las seis funciones de Cybersecurity Framework 2.0: Gobernar, Identificar, Proteger, Detectar, Responder y Recuperar. El ciclo anterior de cuatro fases de Rev. 2 sigue enseñándose mucho, pero ya no es la estructura del documento."
   },
   "CYSA-T1-039": {
-   "stem": "Una estación de trabajo es el cambio de un dominio conocido de comando y control. El analista debe detenerlo alcanzando otros anfitriones mientras mantiene la memoria intacta para el análisis. ¿Qué debe hacer el analista primero?",
+   "stem": "Una estación de trabajo se comunica periódicamente con un dominio conocido de mando y control. El analista debe impedir que alcance otros hosts manteniendo intacta la memoria para su análisis. ¿Qué debe hacer primero?",
    "options": [
-    "Apaga y tira el disco",
-    "Eliminar el archivo y seguir mirando",
-    "Reimársela de la imagen de oro",
-    "Aislarlo a través del agente EDR"
+    "Apagarla y extraer la unidad",
+    "Eliminar el archivo y seguir observando",
+    "Reinstalarla desde la imagen base (golden image)",
+    "Aislarla mediante el agente EDR"
    ],
-   "explanation": "La contención de la red EDR reduce al host de todo excepto la consola de gestión, por lo que la amenaza no puede extenderse y la memoria permanece disponible. La salida o reimagen destruye evidencia volátil."
+   "explanation": "La contención de red de EDR aísla al host de todo excepto la consola de administración para que la amenaza no se propague y la memoria siga disponible. Apagar o reinstalar destruye evidencia volátil."
   },
   "CYSA-T1-040": {
    "stem": "Un correo electrónico de facturación falsificada llegó a las bandejas de entrada. Su cabecera muestra:\n\n$$\\begin{array}{l}\\texttt{Authentication-Results: mx.contoso.com;}\\\\\\texttt{\\ spf=fail smtp.mailfrom=contoso.com;}\\\\\\texttt{\\ dkim=none;}\\\\\\texttt{\\ dmarc=fail (p=none) header.from=contoso.com}\\end{array}$$\n\n¿Por qué se entregó el mensaje?",
    "options": [
-    "La longitud de la llave DKIM es demasiado corta",
-    "El mensaje pasó un cheque DNS inverso",
+    "La longitud de la clave DKIM es demasiado corta",
+    "El mensaje superó una comprobación de DNS inverso",
     "El registro SPF del remitente permite todo",
-    "La política DMARC del dominio no es ninguna"
+    "La política DMARC del dominio es none"
    ],
-   "explanation": "DMARC falló, pero una política de p=none dice que los receptores sólo deben informar, no para cuarentena o rechazar. Moving el dominio a cuarentena o rechazo detendrá dicho correo; SPF no pasó, por lo que su registro no era la razón."
+   "explanation": "DMARC falló, pero una política p=none indica a los receptores que solo informen, no que pongan en cuarentena o rechacen. Cambiar el dominio a quarantine o reject detendría este tipo de correo; SPF no se superó, así que su registro no fue el motivo."
   },
   "CYSA-T1-041": {
-   "stem": "Un informe de vulnerabilidad marca un parche de sistema operativo perdido en una máquina virtual que la empresa alquila de un proveedor de IaaS. ¿Quién es responsable de aplicar el parche?",
+   "stem": "Un informe de vulnerabilidades identifica un parche del sistema operativo faltante en una máquina virtual que la empresa alquila a un proveedor de IaaS. ¿Quién es responsable de aplicar el parche?",
    "options": [
     "El proveedor y el cliente por igual",
     "El cliente",
-    "El proveedor de la nube",
-    "El vendedor hipervisor"
+    "El proveedor de nube",
+    "El proveedor del hipervisor"
    ],
-   "explanation": "En IaaS el proveedor asegura los hosts físicos y el hipervisor, mientras que el cliente administra el sistema operativo de invitados y todo lo que está por encima. El proveedor nunca remplaza el sistema operativo de huéspedes del cliente."
+   "explanation": "En IaaS, el proveedor protege los hosts físicos y el hipervisor, mientras que el cliente administra el sistema operativo invitado y todo lo que hay por encima. El proveedor no aplica parches al sistema operativo invitado del cliente."
   },
   "CYSA-T1-042": {
-   "stem": "Durante una prueba manual de una aplicación web, un analista necesita capturar cada solicitud entre el navegador y el servidor, cambiar un campo de forma oculta y reenviarlo. ¿Qué herramienta se construye para esto?",
+   "stem": "Durante una prueba manual de una aplicación web, un analista necesita interceptar cada solicitud entre el navegador y el servidor, modificar un campo de formulario oculto y reenviarla. ¿Qué herramienta está diseñada para ello?",
    "options": [
     "Burp Suite",
     "OpenVAS",
     "Nikto",
     "ScoutSuite"
    ],
-   "explanation": "Burp Suite es un proxy que permite que el equipo de control de la aplicación, edite y vuelva a reproducir las solicitudes HTTP. Nikto escanea un servidor web para archivos conocidos y configuraciones erróneas pero no proxy traffic."
+   "explanation": "Burp Suite es un proxy de interceptación que permite pausar, editar y volver a enviar solicitudes HTTP. Nikto analiza servidores web para buscar archivos conocidos y configuraciones incorrectas, pero no actúa como proxy de tráfico."
   },
   "CYSA-T1-043": {
-   "stem": "Un registro del servidor web muestra esta petición:\n¿$$\\begin{array}{l}\\texttt{GET /products?id=12\\%27\\%20OR\\%20\\%271\\%27\\%3D\\%271 HTTP/1.1}\\end{array}$$\n¿Qué ataque es este, y cuál es la mejor solución?",
+   "stem": "Un registro del servidor web muestra esta petición:\n$\\begin{array}{l}\\texttt{GET /products?id=12\\%27\\%20OR\\%20\\%271\\%27\\%3D\\%271 HTTP/1.1}\\end{array}$$\n¿Qué ataque es este, y cuál es la mejor solución?",
    "options": [
-    "scripting cruzado; codificación de salida",
-    "Solicitud de falsificación; tokens anti-forgery",
-    "Inyección SQL; consultas parametizadas",
-    "Traversal de caminos; canonización de caminos"
+    "Script entre sitios (XSS); codificación de salida",
+    "Falsificación de solicitudes entre sitios; tokens antifalsificación",
+    "Inyección SQL; consultas parametrizadas",
+    "Recorrido de rutas; normalización de rutas"
    ],
-   "explanation": "Decodificado, el parámetro es 12' OR '1'='1, un intento clásico de hacer una cláusula WHERE siempre verdadera. Las consultas parametizadas mantienen la entrada como datos para que no pueda cambiar el SQL; la codificación de salida detiene la inyección de script, no SQL."
+   "explanation": "Decodificado, el parámetro es 12' OR '1'='1, un intento clásico de hacer que una cláusula WHERE sea siempre verdadera. Las consultas parametrizadas conservan las entradas como datos para que no puedan alterar SQL; la codificación de salida evita la inyección de scripts, no SQL."
   },
   "CYSA-T1-044": {
-   "stem": "Un gerente quiere dos KPI que muestran si el programa de gestión de vulnerabilidad está mejorando en la solución de problemas. ¿Qué métricas debe la pista de informe? (Elija dos.)",
+   "stem": "Un gerente quiere dos KPI que muestren si el programa de gestión de vulnerabilidades está mejorando al corregir problemas. ¿Qué métricas debe seguir el informe? (Elige dos).",
    "options": [
-    "Cuenta de escaneos programados cada semana",
-    "Parte de las conclusiones cerradas en el marco del SLA",
-    "Tiempo medio para remediar por gravedad",
-    "Número de plugins de escáner instalados"
+    "Cantidad de análisis programados cada semana",
+    "Proporción de hallazgos cerrados dentro del SLA",
+    "Tiempo medio de corrección por gravedad",
+    "Cantidad de complementos del escáner instalados"
    ],
-   "explanation": "Tiempo para remediar y SLA medida de cumplimiento cuan rápido y cómo se fijan los resultados fiables. Conteos de plugin y escanea mide la actividad de escaneado, no los resultados de la remediación."
+   "explanation": "El tiempo de corrección y el cumplimiento del SLA miden con qué rapidez y fiabilidad se corrigen hallazgos. Las cantidades de complementos y análisis miden la actividad de análisis, no los resultados de corrección."
   },
   "CYSA-T1-045": {
-   "stem": "Las lecciones aprendidas encontraron que un atacante falsificó la contraseña de un usuario y la usó para iniciar sesión en la VPN, que acepta contraseñas solas. ¿Cuál es la causa raíz para corregir?",
+   "stem": "Las lecciones aprendidas revelaron que un atacante obtuvo por phishing la contraseña de un usuario y la utilizó para entrar en una VPN que solo exige contraseña. ¿Qué causa raíz se debe corregir?",
    "options": [
-    "La alerta se disparó fuera de las horas de la oficina",
+    "La alerta se activó fuera del horario laboral",
     "El atacante utilizó credenciales válidas",
     "El usuario hizo clic en el enlace de phishing",
-    "Los logins VPN no requerían MFA"
+    "Los inicios de sesión de VPN no exigían MFA"
    ],
-   "explanation": "La causa raíz es la condición subyacente que permite que el incidente suceda; con MFA forzada, una contraseña robada por sí sola no habría funcionado. El clic fue el gatillo, pero los usuarios siempre harán clic en algunos enlaces."
+   "explanation": "La causa raíz es la condición subyacente que permitió que ocurriera el incidente; con MFA obligatoria, una contraseña robada por sí sola no habría funcionado. El clic desencadenó el incidente, pero siempre habrá usuarios que hagan clic en ciertos enlaces."
   },
   "CYSA-T1-046": {
    "stem": "Un correo electrónico de phishing muestra el texto del enlace https://portal.contoso.com, pero el flotante revela $\\texttt{http://contoso.com.login-verify.example/auth}$. ¿Qué dominio recibirá realmente la solicitud?",
    "options": [
     "contoso.com",
-    "verifique.example",
+    "verify.example",
     "login-verify.example",
     "portal.contoso.com"
    ],
-   "explanation": "Un nombre de host es leído a la derecha: el dominio registrado es login-verify.example, y contoso.com es sólo una etiqueta de subdominio que el atacante eligió. El texto de enlace es decoración y no tiene efecto en donde va el navegador."
+   "explanation": "Un nombre de host se lee desde la derecha: el dominio registrado es login-verify.example y contoso.com es solo una etiqueta de subdominio elegida por el atacante. El texto del enlace es decorativo y no afecta al destino del navegador."
   },
   "CYSA-T1-047": {
    "stem": "Utilizando la asignación NIST SP 800-61 Rev. 3, un equipo de IR archiva su trabajo para contener un servidor infectado y detener el acceso del atacante bajo una función CSF 2.0. ¿Cuál es la función?",
@@ -458,106 +458,106 @@
     "Detectar",
     "Recuperar"
    ],
-   "explanation": "La respuesta abarca la gestión, el análisis, la mitigación (contenimiento y erradicación) y la comunicación de incidentes. La recuperación abarca la restauración de activos y operaciones después de que el incidente esté bajo control."
+   "explanation": "Responder abarca gestión, análisis y mitigación (contención y erradicación), así como comunicación de incidentes. Recuperar abarca la restauración de activos y operaciones una vez controlado el incidente."
   },
   "CYSA-T1-048": {
-   "stem": "Un analista está escribiendo la respuesta a un servidor de archivos comprometido. Clasifique cada acción por paso de respuesta a incidentes.",
+   "stem": "Un analista documenta la respuesta a un servidor de archivos comprometido. Clasifica cada acción según la fase de respuesta a incidentes.",
    "rows": [
-    "Mueva el servidor a un VLAN cuarentena",
-    "Bloquear el dominio C2 en el resolución DNS",
+    "Mover el servidor a una VLAN de cuarentena",
+    "Bloquear el dominio C2 en el resolvedor DNS",
     "Eliminar la tarea programada del atacante",
-    "Restaurar las acciones de una copia de seguridad limpia y monitor"
+    "Restaurar recursos compartidos desde una copia limpia y supervisar"
    ],
    "columns": [
     "Contención",
     "Recuperación",
     "Erradicación"
    ],
-   "explanation": "Cualargar el servidor y bloquear su dominio C2 limitan el daño, que es contención. Eliminar el mecanismo de persistencia es la erradicación, y restaurar datos con un monitoreo cercano es la recuperación."
+   "explanation": "Poner en cuarentena el servidor y bloquear su dominio C2 limita el daño, lo que constituye contención. Eliminar el mecanismo de persistencia es erradicación y restaurar datos con supervisión estrecha es recuperación."
   },
   "CYSA-T1-049": {
-   "stem": "Un orquestador reinició un contenedor comprometido, y el analista encuentra que sus registros y archivos cambiados se han ido. ¿Qué debe estar en su lugar para mantener esta evidencia la próxima vez?",
+   "stem": "Un orquestador reinició un contenedor comprometido y el analista descubre que desaparecieron sus registros y archivos modificados. ¿Qué se debe implantar para conservar esta evidencia la próxima vez?",
    "options": [
-    "Naves de contenedores a una tienda central",
-    "Pin la imagen a su última etiqueta de la versión",
-    "Elevar el límite de memoria en el contenedor",
-    "Ejecute el contenedor como usuario raíz"
+    "Enviar registros de contenedores a un almacén central",
+    "Fijar la imagen a su etiqueta de última versión",
+    "Aumentar el límite de memoria del contenedor",
+    "Ejecutar el contenedor como usuario raíz"
    ],
-   "explanation": "Los contenedores son efímeros, por lo que cualquier cosa escrita dentro de ellos desaparece cuando son reemplazados; los registros de reenvío a una plataforma central los mantiene. Correr como raíz aumenta el riesgo y no preserva nada."
+   "explanation": "Los contenedores son efímeros, así que lo escrito en su interior desaparece cuando se sustituyen; reenviar registros a una plataforma central permite conservarlos. Ejecutar como usuario raíz aumenta el riesgo y no conserva nada."
   },
   "CYSA-T1-050": {
-   "stem": "Un equipo quiere comprobar sus cuentas de AWS contra el Benchmark de la CIS AWS Foundations, buscando cubos públicos S3, claves de acceso no utilizadas y registro que se apaga. ¿Qué herramienta encaja en este trabajo?",
+   "stem": "Un equipo quiere comprobar sus cuentas de AWS según el CIS AWS Foundations Benchmark para detectar buckets públicos de S3, claves de acceso sin uso y registro de actividad desactivado. ¿Qué herramienta encaja?",
    "options": [
     "Wireshark",
     "Metasploit",
     "Prowler",
     "Nikto"
    ],
-   "explanation": "Prowler audita configuraciones AWS (y también Azure, Google Cloud y Kubernetes) contra CIS y otros marcos a través de las APIs del proveedor. Los hosts y servicios de prueba Nikto y Metasploit no son de cuenta de nube."
+   "explanation": "Prowler audita configuraciones de AWS (y también Azure, Google Cloud y Kubernetes) frente a CIS y otros marcos mediante las API del proveedor. Nikto y Metasploit prueban hosts y servicios, no configuraciones de cuentas de nube."
   },
   "CYSA-T1-051": {
    "stem": "Un cliente cambia la dirección de $\\texttt{/api/invoices/10442}$ a $\\texttt{/api/invoices/10443}$ y ve la factura de otro cliente. ¿Qué vulnerabilidad es esta?",
    "options": [
     "Falsificación de solicitudes del lado del servidor",
-    "Referencia de objeto directo inseguro",
+    "Referencia directa insegura a objetos",
     "Falsificación de solicitudes entre sitios",
     "Deserialización insegura"
    ],
-   "explanation": "La aplicación confía en el ID de objeto en la solicitud y nunca comprueba que la factura pertenece al usuario registrado, que es un IDOR, un tipo de control de acceso roto. La solución es un cheque de autorización del lado del servidor en cada objeto."
+   "explanation": "La aplicación confía en el ID del objeto de la solicitud y nunca comprueba que la factura pertenezca al usuario conectado. Es una IDOR, una forma de control de acceso defectuoso. La corrección es comprobar la autorización del lado del servidor para cada objeto."
   },
   "CYSA-T1-052": {
-   "stem": "Un analista tiene un apego sospechoso de un email de phishing específico y quiere saber si es conocido malware sin ejecutarlo o compartir su contenido. ¿Qué deben hacer primero?",
+   "stem": "Un analista tiene un archivo adjunto sospechoso de un correo de phishing dirigido y quiere saber si es malware conocido sin ejecutarlo ni compartir su contenido. ¿Qué debe hacer primero?",
    "options": [
-    "Ábrelo en un portátil de prueba de repuesto",
-    "Revise su precipitación contra datos de reputación",
-    "Ábrelo en un buzón de arena aislado VM",
-    "Subir el archivo a un escáner en línea público"
+    "Abrirlo en un portátil de pruebas disponible",
+    "Consultar su hash en datos de reputación",
+    "Abrirlo en una VM aislada de sandbox",
+    "Subirlo a un escáner público en línea"
    ],
-   "explanation": "Mirando el archivo SHA-256 hash revela si ya se sabe sin ejecutarlo o revelar el archivo. Subir una muestra dirigida a un escáner público puede descifrar al atacante y exponer datos de la empresa en el archivo."
+   "explanation": "Consultar el hash SHA-256 del archivo revela si es conocido sin ejecutarlo ni divulgarlo. Subir una muestra de phishing dirigido a un escáner público puede alertar al atacante y exponer datos de la empresa contenidos en el archivo."
   },
   "CYSA-T1-053": {
-   "stem": "Una revisión encuentra que cinco administradores comparten una contraseña de administración de dominio almacenada en una hoja de cálculo, por lo que el SOC no puede decir quién la usó. ¿Qué fija tanto el problema de compartir y atribución?",
+   "stem": "Una revisión descubre que cinco administradores comparten una contraseña de administración de dominio almacenada en una hoja de cálculo, por lo que el SOC no distingue quién la utilizó. ¿Qué resuelve tanto el uso compartido como el problema de atribución?",
    "options": [
-    "Una hoja de cálculo separada para cada administración",
-    "Un cambio de contraseña cada 30 días",
-    "Una contraseña más larga para la cuenta compartida",
-    "Una bóveda PAM con salida por usuario"
+    "Una hoja de cálculo independiente por administrador",
+    "Cambiar la contraseña cada 30 días",
+    "Una contraseña más larga de la cuenta compartida",
+    "Almacén PAM con préstamo de credenciales por usuario"
    ],
-   "explanation": "Una bóveda de gestión de acceso privilegiado verifica las credenciales de usuarios nombrados, registra cada uso y puede rotar la contraseña después. Una contraseña más larga o más a menudo cambiada todavía es compartida, por lo que las acciones todavía no pueden ser atribuidas."
+   "explanation": "Un almacén de gestión de accesos privilegiados (PAM) entrega credenciales a usuarios identificados, registra cada uso y puede rotar la contraseña después. Una contraseña compartida más larga o cambiada con más frecuencia sigue siendo compartida, por lo que las acciones no se pueden atribuir."
   },
   "CYSA-T1-054": {
-   "stem": "Cada mes aparece la misma biblioteca anticuada en servidores web recién construidos, aunque los anfitriones del mes pasado fueron remplazados y verificados. ¿Qué debe recomendar el informe?",
+   "stem": "Cada mes aparece la misma biblioteca obsoleta en servidores web recién construidos, aunque los hosts del mes pasado se corrigieron mediante parches y se verificaron. ¿Qué debe recomendar el informe?",
    "options": [
-    "Aceptar el riesgo de los recién construidos anfitriones",
-    "Aumentar la gravedad de la constatación",
-    "Escanear los nuevos servidores web dos veces más a menudo",
-    "Actualizar la imagen base utilizada para nuevas construcciones"
+    "Aceptar el riesgo de los hosts recién construidos",
+    "Aumentar la gravedad del hallazgo",
+    "Analizar los servidores web nuevos con el doble de frecuencia",
+    "Actualizar la imagen base usada en construcciones nuevas"
    ],
-   "explanation": "Un hallazgo que se repite en los puntos de construcción frescas a la fuente, generalmente una imagen de oro o plantilla que todavía lleva la vieja biblioteca. Escaneando más a menudo sólo encuentra el mismo problema antes."
+   "explanation": "Un hallazgo que se repite en construcciones nuevas apunta al origen, normalmente una imagen base o plantilla que aún contiene la biblioteca antigua. Analizar más a menudo solo detecta antes el mismo problema."
   },
   "CYSA-T1-055": {
-   "stem": "Una reunión con lecciones se celebra dos semanas después de una intrusión contenida. ¿Qué resultados debería producir? (Elija dos.)",
+   "stem": "Se celebra una reunión de lecciones aprendidas dos semanas después de contener una intrusión. ¿Qué resultados debe producir? (Elige dos).",
    "options": [
-    "Blame asignado a la primera respuesta",
-    "El caso cerrado antes de que se establezcan medidas",
-    "Propietario y fecha de vencimiento para cada acción",
-    "Actualizaciones de Playbook para las brechas encontradas"
+    "Culpar al primer miembro del equipo de respuesta",
+    "Cerrar el caso antes de establecer acciones",
+    "Propietario y fecha límite de cada acción",
+    "Actualizaciones de las guías operativas (playbooks) para las deficiencias encontradas"
    ],
    "explanation": "Las lecciones aprendidas transforman lo que salió mal en mejoras específicas, cada una con un propietario y una fecha para que se hagan. Una revisión centrada en la culpa hace que la gente esconda errores la próxima vez."
   },
   "CYSA-T1-056": {
-   "stem": "El equipo de IR, asesor jurídico, personal de comunicaciones y dos ejecutivos se reúnen en una sala de conferencias y hablan de cómo manejarían un ataque de ransomware. No se tocan sistemas. ¿Qué tipo de ejercicio es este?",
+   "stem": "El equipo de respuesta a incidentes, asesoría jurídica, personal de comunicaciones y dos ejecutivos se reúnen en una sala y conversan sobre cómo afrontarían un ataque de ransomware. No se utiliza ningún sistema. ¿Qué tipo de ejercicio es este?",
    "options": [
-    "Compromiso del equipo rojo",
+    "Ejercicio de equipo rojo",
     "Ejercicio de mesa (tabletop)",
-    "simulación a gran escala",
-    "Prueba de recuperación paralela"
+    "Simulación a gran escala",
+    "Prueba de recuperación en paralelo"
    ],
-   "explanation": "Un ejercicio de mesa es un paso a través de un escenario basado en discusiones que prueba roles, decisiones y el plan sin tocar la producción. Una simulación a gran escala hace ejercicios de sistemas reales y personas como si el incidente fuera en vivo."
+   "explanation": "Un ejercicio de mesa es un repaso de un escenario mediante discusión que prueba funciones, decisiones y el plan sin tocar producción. Una simulación a gran escala pone a prueba sistemas reales y personas como si el incidente estuviera ocurriendo."
   },
   "CYSA-T1-057": {
-   "stem": "Para abarcar un incidente, un analista tira de estas líneas de registro de firewall:\n\n$$\\begin{array}{l}\\texttt{10.1.4.22 -> 203.0.113.50:443 ALLOW}\\\\\\texttt{10.1.4.31 -> 198.51.100.9:443 ALLOW}\\\\\\texttt{10.1.4.22 -> 203.0.113.50:443 ALLOW}\\\\\\texttt{10.1.7.15 -> 203.0.113.50:443 ALLOW}\\\\\\texttt{10.1.9.40 -> 203.0.113.50:8443 ALLOW}\\\\\\texttt{10.1.4.31 -> 203.0.113.51:443 ALLOW}\\end{array}$$\n\nCuántos hosts internos distintos conectados a la dirección C2 203.0.113.50? Escriba el número solamente.",
-   "explanation": "Los anfitriones 10.1.4.22, 10.1.7.15 y 10.1.9.40 alcanzaron 203.0.113.50 (10.1.4.22 veces). 10.1.4.31 conectados únicamente a otras direcciones, incluyendo 203.0.113.51, que no es la dirección C2."
+   "stem": "Para determinar el alcance de un incidente, un analista extrae estas líneas de registros del firewall:\n\n$$\\begin{array}{l}\\texttt{10.1.4.22 -> 203.0.113.50:443 ALLOW}\\\\\\texttt{10.1.4.31 -> 198.51.100.9:443 ALLOW}\\\\\\texttt{10.1.4.22 -> 203.0.113.50:443 ALLOW}\\\\\\texttt{10.1.7.15 -> 203.0.113.50:443 ALLOW}\\\\\\texttt{10.1.9.40 -> 203.0.113.50:8443 ALLOW}\\\\\\texttt{10.1.4.31 -> 203.0.113.51:443 ALLOW}\\end{array}$$\n\n¿Cuántos hosts internos distintos se conectaron a la dirección C2 203.0.113.50? Escribe solo el número.",
+   "explanation": "Los hosts 10.1.4.22, 10.1.7.15 y 10.1.9.40 se conectaron a 203.0.113.50 (10.1.4.22 dos veces). 10.1.4.31 solo se conectó a otras direcciones, incluida 203.0.113.51, que no es la dirección C2."
   },
   "CYSA-T1-058": {
    "stem": "Un analista necesita una captura de sólo el tráfico HTTPS a y desde el host 10.1.1.5 en interfaz eth0, guardado a un archivo. ¿Qué comando hace esto?",
@@ -567,79 +567,79 @@
     "$\\texttt{tcpdump -i eth0 -w out.pcap host 10.1.1.5 and port 443}$",
     "$\\texttt{tcpdump -i eth0 -w out.pcap host 10.1.1.5 or port 443}$"
    ],
-   "explanation": "La bandera -w escribe paquetes a un archivo, y el puerto 10.1.1.5 y 443 mantiene sólo el tráfico HTTPS de host. Usando o capturando todo el tráfico del host más cada otro puerto 443 tráfico de host, y -r lee un archivo en lugar de escribir uno."
+   "explanation": "La opción -w escribe paquetes en un archivo, y host 10.1.1.5 and port 443 conserva solo el tráfico HTTPS de ese host. Usar or capturaría todo el tráfico de ese host y el tráfico del puerto 443 de cualquier otro host; -r lee un archivo en vez de escribirlo."
   },
   "CYSA-T1-059": {
-   "stem": "Un escáner marca un servidor web de Linux tan vulnerable porque su banner de Apache muestra una versión antigua. El cambio de paquete de la distribución muestra que la solución fue reportada en el paquete instalado. ¿Cómo debe clasificar el analista el hallazgo?",
+   "stem": "Un escáner marca un servidor web Linux como vulnerable porque su banner de Apache muestra una versión antigua. El historial de cambios del paquete de la distribución muestra que la corrección fue retroportada (backport) al paquete instalado. ¿Cómo debe clasificar el hallazgo el analista?",
    "options": [
     "Falso positivo",
     "Falso negativo",
     "Verdadero positivo",
-    "Verdaderamente negativo"
+    "Verdadero negativo"
    ],
-   "explanation": "El escáner reportó un defecto que no está allí, que es un falso positivo; controles de banners a menudo se pierden los backports de proveedores. Un falso negativo es el opuesto, un fallo real que el escáner no reportó."
+   "explanation": "El escáner informó de una vulnerabilidad inexistente, un falso positivo; las comprobaciones de banners a menudo no detectan los backports del proveedor. Un falso negativo es lo contrario: una vulnerabilidad real que el escáner no notificó."
   },
   "CYSA-T1-060": {
    "stem": "Una aplicación web permite a los usuarios dar una URL para una imagen de perfil, y el servidor lo obtiene. El registro proxy muestra el servidor solicitando $\\texttt{http://169.254.169.254/latest/meta-data/iam/}$ después de una subida. ¿Qué vulnerabilidad está siendo explotada?",
    "options": [
-    "Redirrigación abierta",
+    "Redirección abierta",
     "Falsificación de solicitudes del lado del servidor",
-    "Inclusión de archivos remotos",
-    "Guionaje cruzado reflejado"
+    "Inclusión remota de archivos",
+    "Script entre sitios reflejado (XSS reflejado)"
    ],
-   "explanation": "El atacante hizo que el servidor enviara una solicitud al servicio de metadatos en la nube, que sólo el servidor puede llegar, para robar credenciales. Los dispositivos incluyen un permisor de destinos y que requiere tokens IMDSv2."
+   "explanation": "El atacante hizo que el servidor enviara una solicitud al servicio de metadatos de nube, al que solo el servidor puede acceder, para robar credenciales. Las correcciones incluyen una lista de destinos permitidos y exigir tokens de IMDSv2."
   },
   "CYSA-T1-061": {
-   "stem": "Los registros de registro muestran que un usuario recibió 40 solicitudes de aprobación de empuje entre 02:00 y 02:20, y el último fue aprobado por el teléfono del usuario. ¿Qué cambio mejor reduce la probabilidad de que este ataque tenga éxito?",
+   "stem": "Los registros de inicio de sesión muestran que un usuario recibió 40 solicitudes de aprobación mediante notificación push entre las 02:00 y las 02:20, y la última fue aprobada desde su teléfono. ¿Qué cambio reduce mejor la probabilidad de éxito de este ataque?",
    "options": [
     "Una contraseña más larga para el usuario",
-    "Códigos SMS en lugar de los avisos de empuje",
-    "Un tiempo más corto de sesiones de VPN",
-    "Número que coincide con los impulsos"
+    "Códigos SMS en lugar de notificaciones push",
+    "Un tiempo de espera de sesión VPN menor",
+    "Coincidencia numérica en notificaciones push"
    ],
-   "explanation": "Esto es fatiga MFA: el atacante ya tiene la contraseña y las inundaciones de los avisos hasta que se apruebe. El número de emparejamientos hace que el tipo de usuario se muestre en la pantalla de inicio de sesión, que un usuario cansado no puede hacer por accidente."
+   "explanation": "Esto es fatiga de MFA: el atacante ya tiene la contraseña y envía muchas solicitudes hasta que se aprueba una. La coincidencia numérica hace que el usuario introduzca un código mostrado en la pantalla de inicio de sesión, de modo que una persona cansada no pueda aprobarlo por accidente. Los códigos SMS son más débiles, no más fuertes."
   },
   "CYSA-T1-062": {
-   "stem": "Un informe de inteligencia sobre un grupo dirigido al sector de la SOC describe a las afiliadas que alquilan su ransomware, un sitio de fugas para datos robados y demandas de pago escaladas a los ingresos de cada víctima. ¿Qué tipo de actor describe el informe?",
+   "stem": "Un informe de inteligencia sobre un grupo dirigido contra el sector del SOC describe afiliados que alquilan ransomware, un sitio de filtraciones de datos robados y exigencias de pago proporcionales a los ingresos de cada víctima. ¿Qué tipo de actor describe?",
    "options": [
     "Hacktivista",
-    "Inasistente malicioso",
+    "Persona interna maliciosa",
     "Crimen organizado",
     "Estado-nación"
    ],
    "explanation": "Un modelo de ransomware como servicio con extorsión y demandas basadas en ingresos muestra un motivo financiero que se ejecuta como un negocio, que marca el crimen organizado. Los grupos de Estado-nación generalmente buscan espionaje o perturbación, y los hacktivistas actúan por una causa en lugar de pago."
   },
   "CYSA-T1-063": {
-   "stem": "Un equipo está escribiendo un libro de ransomware antes de que ocurra algún incidente. ¿Qué dos elementos debería definir el libro de juego? (Elija dos.)",
+   "stem": "Un equipo está redactando una guía operativa de respuesta a ransomware antes de que ocurra un incidente. ¿Qué dos elementos debe definir? (Elige dos).",
    "options": [
-    "Quién puede autorizar la toma de sistemas fuera de línea",
-    "Reglas de complejidad de contraseña para los usuarios",
-    "El cronograma trimestral de exploración de vulnerabilidad",
-    "Presupuesto anual para instrumentos de seguridad",
-    "Pasos para aislar un punto final infectado"
+    "Quién autoriza desconectar sistemas",
+    "Reglas de complejidad de contraseñas de usuarios",
+    "Calendario trimestral de análisis de vulnerabilidades",
+    "Presupuesto anual de herramientas de seguridad",
+    "Pasos para aislar un endpoint infectado"
    ],
-   "explanation": "Un libro de juegos proporciona a los usuarios la autoridad de decisión y las medidas concretas de respuesta para un tipo de incidente, como la aislación de un punto final. Los horarios de análisis, los presupuestos y las reglas de contraseña pertenecen a otras políticas y procedimientos."
+   "explanation": "Una guía operativa proporciona al equipo de respuesta la autoridad de decisión y medidas concretas de respuesta para un tipo de incidente, como aislar un endpoint. Los calendarios de análisis, presupuestos y reglas de contraseñas pertenecen a otras políticas y procedimientos."
   },
   "CYSA-T1-064": {
    "stem": "Una máquina virtual comprometida en una nube pública debe ser eliminada del servicio, pero el equipo necesita sus discos para análisis. ¿Qué debe hacerse antes de que se termine la instancia?",
    "options": [
-    "Reiniciarlo para despejar al atacante",
-    "Captura sus volúmenes de disco primero",
-    "Terminar y comenzar una copia limpia",
-    "Suprímase las normas del grupo de seguridad"
+    "Reiniciarla para eliminar al atacante",
+    "Tomar primero instantáneas de sus volúmenes de disco",
+    "Terminarla e iniciar una copia limpia",
+    "Eliminar sus reglas de grupo de seguridad"
    ],
-   "explanation": "Terminar una instancia puede eliminar sus volúmenes adjuntos, por lo que las instantáneas preservan los discos como evidencia. Rebooting pierde la memoria y no elimina un atacante persistente."
+   "explanation": "Terminar una instancia puede eliminar volúmenes adjuntos, así que las instantáneas preservan los discos como evidencia. Reiniciar pierde la memoria y no elimina a un atacante persistente."
   },
   "CYSA-T1-065": {
    "stem": "El SOC quiere trasladar administradores a métodos MFA que resisten a los proxies de phishing. ¿Cuáles dos métodos cumplen con ese objetivo? (Elija dos.)",
    "options": [
-    "Presione los avisos de aprobación",
+    "Solicitudes push de aprobación",
     "Claves de seguridad FIDO2",
-    "Correo electrónico códigos de una sola vez",
-    "SMS códigos de una sola vez",
+    "Códigos de un solo uso por correo electrónico",
+    "Códigos de un solo uso por SMS",
     "Tarjetas inteligentes basadas en certificados"
    ],
-   "explanation": "Las claves FIDO2 y las tarjetas inteligentes realizan un cheque criptográfico destinado al sitio real o un certificado, por lo que un sitio falso proxy no puede transmitirlos. Los códigos y las aprobaciones de un solo paso pueden ser escritos o aprobados en una página de phishing y repetidas."
+   "explanation": "Las claves FIDO2 y las tarjetas inteligentes realizan una comprobación criptográfica vinculada al sitio real o a un certificado, de modo que un sitio proxy falso no puede retransmitirlas. Los códigos de un solo uso y las aprobaciones push se pueden introducir o aprobar en una página de phishing y reutilizar."
   },
   "CYSA-T1-066": {
    "stem": "Un equipo de desarrollo está seleccionando pruebas para una nueva API de pago. ¿Cuáles son dos formas de análisis dinámico? (Elija dos.)",

@@ -1,214 +1,214 @@
 {
  "questions": {
   "AI901-T1-001": {
-   "stem": "Coincide cada escenario con la carga de trabajo de AI que describe.",
+   "stem": "Relaciona cada situación con la carga de trabajo de IA que describe.",
    "rows": [
-    "Contando coches en un estacionamiento de cámara de alimentación",
-    "Reserva una sala de reuniones después de comprobar varios calendarios",
-    "Captando un webinar en vivo mientras la gente habla",
-    "Encontrar las principales quejas en miles de reseñas escritas"
+    "Contar automóviles en las imágenes de una cámara de estacionamiento",
+    "Reservar una sala de reuniones después de consultar varios calendarios",
+    "Subtitular un seminario web en directo mientras las personas hablan",
+    "Identificar las principales quejas en miles de reseñas escritas"
    ],
    "columns": [
-    "Voz",
-    "Visión artificial",
+    "Reconocimiento de voz",
+    "Visión por computadora",
     "Análisis de texto",
-    "IA basada en agentes"
+    "IA agéntica"
    ],
-   "explanation": "Trabajar con imágenes de cámara es visión de ordenador. Tire de temas de las reseñas escritas es análisis de texto. Convertir la charla en directo en leyendas es reconocimiento de discurso. Un asistente que planea pasos y toma acciones con herramientas es la AI."
+   "explanation": "Trabajar con imágenes de cámaras es visión por computadora. Extraer temas de reseñas escritas es análisis de texto. Convertir el habla en directo en subtítulos es reconocimiento de voz. Un asistente que planifica pasos y actúa mediante herramientas es IA agéntica."
   },
   "AI901-T1-002": {
-   "stem": "En una aplicación de chat, ¿dónde debería un desarrollador poner la regla de pie \"Sólo responder preguntas sobre nuestros productos\"?",
+   "stem": "En una aplicación de chat, ¿dónde debe colocar un desarrollador la regla permanente «Responde solo preguntas sobre nuestros productos»?",
    "options": [
-    "En el ajuste de tokens de salida máx",
-    "En el nombre de despliegue",
+    "En la configuración del número máximo de tokens de salida",
+    "En el nombre de la implementación",
     "En cada mensaje de usuario",
     "En el mensaje del sistema"
    ],
-   "explanation": "Las instrucciones que deben dar forma a cada respuesta pertenecen al mensaje del sistema. Los mensajes del usuario llevan lo que la persona pide en cada turno."
+   "explanation": "Las instrucciones que deben determinar todas las respuestas pertenecen al mensaje del sistema. Los mensajes de usuario contienen lo que la persona pide en cada turno."
   },
   "AI901-T1-003": {
-   "stem": "En su núcleo, ¿qué hace un modelo de lenguaje grande cuando escribe una respuesta a un instrucción?",
+   "stem": "En esencia, ¿qué hace un modelo de lenguaje de gran tamaño cuando escribe una respuesta a una instrucción?",
    "options": [
-    "Predice el siguiente token más probable, un token a la vez",
-    "Recupera la respuesta almacenada más cercana de sus datos de formación",
-    "Escribe toda la respuesta de inmediato, y luego comprueba su gramática",
-    "Traduce el instrucción a una consulta y la ejecuta"
+    "Predice el siguiente token más probable, uno a la vez",
+    "Recupera la respuesta almacenada más similar de sus datos de entrenamiento",
+    "Escribe toda la respuesta de una vez y comprueba después su gramática",
+    "Traduce la instrucción a una consulta y la ejecuta"
    ],
-   "explanation": "Un modelo de lenguaje produce texto prediciendo repetidamente la siguiente muestra que es más probable que siga el texto hasta ahora. No recupera respuestas almacenadas o sigue reglas escritas a mano para cada pregunta."
+   "explanation": "Un modelo de lenguaje produce texto prediciendo repetidamente el siguiente token más probable según el texto generado hasta el momento. No recupera respuestas almacenadas ni sigue reglas redactadas manualmente para cada pregunta."
   },
   "AI901-T1-004": {
-   "stem": "¿Qué tres cosas definen un agente inmediato en Foundry Agent Service?",
+   "stem": "¿Qué tres elementos definen un agente de instrucciones en Foundry Agent Service?",
    "options": [
     "Un conjunto de datos, un trabajo de entrenamiento y una métrica",
     "Un modelo, instrucciones y herramientas",
-    "Una imagen de contenedor, un tamaño VM y un puerto",
+    "Una imagen de contenedor, un tamaño de máquina virtual y un puerto",
     "Una voz, un número de teléfono y un saludo"
    ],
-   "explanation": "Un agente rápido se define por configuración: el modelo que utiliza, sus instrucciones y las herramientas que puede llamar. La Foundry lo ejecuta sin código o contenedores para administrar."
+   "explanation": "Un agente de instrucciones (prompt agent) se define mediante configuración: el modelo que utiliza, sus instrucciones y las herramientas a las que puede llamar. Foundry lo ejecuta sin que tengas que administrar código ni contenedores."
   },
   "AI901-T1-005": {
-   "stem": "El modelo de préstamo de un banco aprueba a los solicitantes de un grupo de edad con mucha más frecuencia que a los solicitantes de otro con el mismo historial de ingresos y crédito. ¿Cuál principio responsable de AI está más en riesgo?",
+   "stem": "El modelo de préstamos de un banco aprueba con mucha más frecuencia las solicitudes de personas de un grupo de edad que las de otro con los mismos ingresos e historial crediticio. ¿Qué principio de IA responsable está en mayor riesgo?",
    "options": [
     "Inclusión",
     "Equidad",
     "Transparencia",
     "Confiabilidad y seguridad"
    ],
-   "explanation": "La equidad significa que personas similares obtienen resultados similares. Dos grupos con las mismas finanzas que obtienen tasas de aprobación diferentes es un problema de equidad. La transparencia es acerca de la gente que entiende cómo se tomó la decisión."
+   "explanation": "Equidad significa que personas en situaciones similares obtienen resultados similares. Que dos grupos con las mismas circunstancias financieras tengan distintas tasas de aprobación constituye un problema de equidad. La transparencia se refiere a que las personas entiendan cómo se tomó la decisión."
   },
   "AI901-T1-006": {
-   "stem": "Un desarrollador necesita detectar y ocultar información personal en chats de asistencia y documentos. ¿Qué función de Azure Language en Foundry Tools debe invocar la aplicación?",
+   "stem": "Un desarrollador necesita detectar y ocultar información personal en conversaciones de soporte técnico y documentos. ¿A qué función de Azure Language en Foundry Tools debe llamar la aplicación?",
    "options": [
-    "Detección de la PII",
-    "Clasificación de textos personalizados",
-    "Entidades que vinculan",
-    "Comprensión del idioma conversacional"
+    "Detección de PII",
+    "Clasificación de texto personalizada",
+    "Vinculación de entidades",
+    "Comprensión del lenguaje conversacional"
    ],
-   "explanation": "La detección de PII identifica entidades asociadas con individuos en texto, conversaciones y documentos para que puedan ser redactados. CLU predice intenciones y entidad que vincula nombres de enlaces a Wikipedia."
+   "explanation": "La detección de PII identifica entidades asociadas a personas en textos, conversaciones y documentos para que puedan ocultarse. CLU predice intenciones y la vinculación de entidades asocia nombres con Wikipedia."
   },
   "AI901-T1-007": {
-   "stem": "En Azure Content Understanding, ¿qué componente define los ajustes de extracción de contenidos, el esquema de campo y las implementaciones de modelos utilizadas para procesar la entrada?",
+   "stem": "En Azure Content Understanding, ¿qué componente define la configuración de extracción de contenido, el esquema de campos y las implementaciones de modelos utilizadas para procesar las entradas?",
    "options": [
-    "La caja de herramientas",
-    "El parque infantil",
+    "El conjunto de herramientas",
+    "El entorno de pruebas",
     "El analizador",
-    "El guardia"
+    "La barrera de protección"
    ],
-   "explanation": "El analizador es el componente principal: configura la extracción de contenido, el esquema de extracción de campo y las implementaciones de modelos, y las aplica consistentemente a los datos entrantes."
+   "explanation": "El analizador es el componente principal: configura la extracción de contenido, el esquema de campos y las implementaciones de modelos, y los aplica de forma uniforme a los datos entrantes."
   },
   "AI901-T1-008": {
-   "stem": "Una aplicación envía una foto de un coche dentado a un modelo habilitado para la visión y pide un resumen de daños. ¿Cómo está la imagen incluida en la solicitud?",
+   "stem": "Una aplicación envía una foto de un automóvil abollado a un modelo con capacidades de visión y solicita un resumen de los daños. ¿Cómo se incluye la imagen en la solicitud?",
    "options": [
-    "Como un archivo subido a una tienda vectorial primero",
-    "Como una incrustación calculada antes de la solicitud",
-    "Como parte de contenido de imagen junto al texto, por URL o como datos base64",
-    "Como archivo adjunto al mensaje del sistema solamente"
+    "Como archivo cargado primero en un almacén vectorial",
+    "Como una representación vectorial calculada antes de la solicitud",
+    "Como una parte de contenido de imagen junto al texto, mediante URL o datos en base64",
+    "Como archivo adjunto únicamente al mensaje del sistema"
    ],
-   "explanation": "Los modelos de chat habilitados para visión aceptan contenido de mensaje que mezcla texto e imágenes. Cada imagen es una URL accesible públicamente o una URL de datos base64-encoded."
+   "explanation": "Los modelos de chat con capacidades de visión aceptan mensajes cuyo contenido combina texto e imágenes. Cada imagen es una URL de acceso público o una URL de datos codificada en base64."
   },
   "AI901-T1-009": {
-   "stem": "Un equipo de encuestas quiere cada comentario etiquetado positivo, negativo o neutral. ¿Qué técnica de análisis de texto hace esto?",
+   "stem": "Un equipo de encuestas quiere etiquetar cada comentario como positivo, negativo o neutro. ¿Qué técnica de análisis de texto permite hacerlo?",
    "options": [
-    "Detección de idiomas",
+    "Detección de idioma",
     "Extracción de frases clave",
-    "Análisis de las tensiones",
-    "Nombre de entidad"
+    "Análisis de sentimiento",
+    "Reconocimiento de entidades con nombre"
    ],
-   "explanation": "El análisis de la sensibilidad considera positiva, negativa, neutral o mixta la opinión expresada en el texto. La extracción de frases clave enumera temas principales y el reconocimiento de entidad encuentra nombres, lugares y fechas."
+   "explanation": "El análisis de sentimiento clasifica la opinión expresada en el texto como positiva, negativa, neutra o mixta. La extracción de frases clave enumera temas principales y el reconocimiento de entidades detecta nombres, lugares y fechas."
   },
   "AI901-T1-010": {
-   "stem": "Un instrucción incluye tres titulares de muestra, cada uno seguido por su tema, antes de que el nuevo titular para clasificar. ¿Qué técnica es esta?",
+   "stem": "Una instrucción incluye tres titulares de ejemplo, cada uno seguido por su tema, antes del nuevo titular que se debe clasificar. ¿Qué técnica es esta?",
    "options": [
-    "Aprendizaje caliente",
+    "Aprendizaje con pocos ejemplos (few-shot)",
     "Cadena de pensamiento",
     "Ajuste fino",
-    "Aprendizaje sin sentido"
+    "Aprendizaje sin ejemplos (zero-shot)"
    ],
-   "explanation": "Dar algunos ejemplos de entrada y salida en el instrucción es un aprendizaje poco caliente. Sólo condiciona el modelo para esta solicitud; el modelo no se reentrenace, lo que sería un buen ajuste."
+   "explanation": "Proporcionar unos pocos ejemplos de entrada y salida en la instrucción es aprendizaje con pocos ejemplos. Condiciona el modelo solo para esa solicitud; no se vuelve a entrenar el modelo, lo que sería ajuste fino."
   },
   "AI901-T1-011": {
-   "stem": "El límite de un modelo se describe en tokens. ¿Qué es una señal?",
+   "stem": "El límite de un modelo se describe en tokens. ¿Qué es un token?",
    "options": [
-    "Una credencial que otorga acceso a una aplicación al punto final modelo",
-    "Una frase completa del instrucción",
-    "Una sola solicitud enviada al punto final",
-    "Una pequeña unidad de texto, como una palabra o un pedazo de palabra"
+    "Una credencial que concede a una aplicación acceso al punto de conexión del modelo",
+    "Una oración completa de la instrucción",
+    "Una sola solicitud enviada al punto de conexión",
+    "Una pequeña unidad de texto, como una palabra o parte de una palabra"
    ],
-   "explanation": "Los modelos rompen el texto en tokens: las palabras comunes son a menudo una token y palabras más raras divididas en varias. Los límites de contexto, el uso y los precios se cuentan en tokens."
+   "explanation": "Los modelos dividen texto en tokens: las palabras comunes suelen ser un token y las menos comunes se dividen en varios. Los límites de contexto, el uso y los precios se calculan en tokens."
   },
   "AI901-T1-012": {
-   "stem": "Un equipo quiere que un agente construido en el portal sin código de aplicación o contenedores para mantener. ¿Qué tipo de agente se ajusta?",
+   "stem": "Un equipo quiere crear un agente en el portal sin código de aplicación ni contenedores que mantener. ¿Qué tipo de agente encaja?",
    "options": [
-    "Una implementación de lotes",
-    "Un agente rápido",
-    "Un modelo de discurso personalizado",
-    "Un agente anfitrión"
+    "Una implementación por lotes",
+    "Un agente de instrucciones",
+    "Un modelo de voz personalizado",
+    "Un agente hospedado"
    ],
-   "explanation": "Los agentes de prompta son el camino más rápido: definir instrucciones, un modelo y herramientas, y Foundry dirige el agente. Los agentes anfitriones ejecutan su propio código en un contenedor."
+   "explanation": "Los agentes de instrucciones son la vía más rápida: defines instrucciones, un modelo y herramientas, y Foundry ejecuta el agente. Los agentes hospedados ejecutan tu propio código en un contenedor."
   },
   "AI901-T1-013": {
-   "stem": "Una herramienta de contratación rechaza a un candidato, y el candidato pregunta qué factores impulsaron la decisión. ¿Cuál principio responsable de AI cubre dar una explicación útil?",
+   "stem": "Una herramienta de contratación rechaza a un candidato y este pregunta qué factores determinaron la decisión. ¿Qué principio de IA responsable abarca proporcionar una explicación útil?",
    "options": [
-    "Rendición de cuentas",
+    "Responsabilidad",
     "Transparencia",
     "Privacidad y seguridad",
     "Equidad"
    ],
-   "explanation": "La transparencia incluye la interpretación: explicar cómo y por qué un sistema de inteligencia artificial llegó a una decisión para que la gente pueda entenderlo y detectar problemas. La rendición de cuentas es sobre quién es responsable del sistema."
+   "explanation": "La transparencia incluye la interpretabilidad: explicar cómo y por qué un sistema de IA tomó una decisión para que las personas puedan entenderla e identificar problemas. La responsabilidad se refiere a quién responde por el sistema."
   },
   "AI901-T1-014": {
-   "stem": "Un centro de llamadas tiene una carpeta nocturna de miles de grabaciones para transcribe de forma asincrónica. ¿Qué opción de texto encaja?",
+   "stem": "Un centro de llamadas tiene una carpeta nocturna con miles de grabaciones que deben transcribirse de forma asincrónica. ¿Qué opción de conversión de voz a texto encaja?",
    "options": [
-    "Texto para el discurso avatar",
-    "Evaluación de la denuncia",
-    "transcripción en tiempo real",
-    "Trascripción de lotes"
+    "Avatar de texto a voz",
+    "Evaluación de pronunciación",
+    "Transcripción en tiempo real",
+    "Transcripción por lotes"
    ],
-   "explanation": "La transcripción de lotes procesa grandes volúmenes de audio asincrónicamente. La transcripción en tiempo real es para streaming de audio como sucede."
+   "explanation": "La transcripción por lotes procesa grandes volúmenes de audio de forma asincrónica. La transcripción en tiempo real se utiliza para flujos de audio a medida que se producen."
   },
   "AI901-T1-015": {
-   "stem": "Coincide cada campo con el método Content Understanding que lo produce.",
+   "stem": "Relaciona cada campo con el método de Content Understanding que lo genera.",
    "rows": [
-    "Si el sentimiento de una llamada de apoyo es positivo, neutral o negativo",
-    "Un breve resumen de lo que se dijo en una llamada grabada",
-    "La fecha de facturación exactamente igual que impreso en un documento"
+    "Si el sentimiento de una llamada de soporte es positivo, neutro o negativo",
+    "Un resumen breve de lo que se dijo en una llamada grabada",
+    "La fecha de una factura exactamente como está impresa en un documento"
    ],
    "columns": [
-    "Extraer",
-    "Clasificar",
-    "Generar"
+    "Extract (Extraer)",
+    "Classify (Clasificar)",
+    "Generate (Generar)"
    ],
-   "explanation": "Extracto tira valores como aparecen (sólo documentos). Clasificar las selecciones de un conjunto predefinido de categorías. Generar produce valores libremente, como resúmenes o descripciones de escena."
+   "explanation": "Extract extrae valores tal como aparecen (solo documentos). Classify selecciona una categoría predefinida. Generate produce valores libremente, como resúmenes o descripciones de escenas."
   },
   "AI901-T1-016": {
-   "stem": "Una aplicación de noticias necesita a las personas, organizaciones y lugares mencionados en cada artículo etiquetado con su categoría. ¿Qué técnica encaja?",
+   "stem": "Una aplicación de noticias necesita etiquetar las personas, organizaciones y lugares mencionados en cada artículo según su categoría. ¿Qué técnica encaja?",
    "options": [
-    "Comprensión del idioma conversacional",
+    "Comprensión del lenguaje conversacional",
     "Resumen",
-    "Nombre de entidad",
-    "Análisis de las tensiones"
+    "Reconocimiento de entidades con nombre",
+    "Análisis de sentimiento"
    ],
-   "explanation": "El reconocimiento de entidad nombrada (NER) encuentra entidades en texto y las clasifica en tipos como persona, organización, ubicación y fecha."
+   "explanation": "El reconocimiento de entidades con nombre (NER) detecta entidades en el texto y las clasifica por tipos como persona, organización, ubicación y fecha."
   },
   "AI901-T1-017": {
-   "stem": "En el portal Foundry, ¿dónde puedes intentar obtener indicaciones contra un modelo implementado y ajustar sus configuraciones antes de escribir cualquier código?",
+   "stem": "En el portal Foundry, ¿dónde puedes probar instrucciones en un modelo implementado y ajustar su configuración antes de escribir código?",
    "options": [
-    "Referencia de REST API del modelo",
-    "Azure Cost Management hoja",
-    "El parque infantil",
-    "Galería de voz de Speech Studio"
+    "Referencia de la API REST del modelo",
+    "Panel de Azure Cost Management",
+    "Entorno de pruebas (playground)",
+    "Galería de voces de Speech Studio"
    ],
-   "explanation": "Los parques de juegos de Foundry le permiten explorar modelos, sugerencias de prototipos y cambiar la configuración en el portal sin código. Luego puede mover la misma configuración en una aplicación."
+   "explanation": "Los entornos de pruebas de Foundry permiten explorar modelos, probar instrucciones y cambiar la configuración en el portal sin código. Después puedes trasladar la misma configuración a una aplicación."
   },
   "AI901-T1-018": {
-   "stem": "Una start-up quiere los modelos más nuevos al precio más bajo sin necesidad de residencia de datos. ¿Qué tipo de implementación recomienda Microsoft empezar con?",
+   "stem": "Una empresa emergente quiere los modelos más recientes al precio más bajo y no tiene requisitos de residencia de datos. ¿Con qué tipo de implementación recomienda Microsoft empezar?",
    "options": [
     "Developer",
     "Data Zone Batch",
     "Global Standard",
     "Regional Provisioned"
    ],
-   "explanation": "Microsoft dice que comience la mayoría de las cargas de trabajo en Global Standard: se consiguen nuevos modelos primero, tiene el precio más bajo y la cobertura más amplia de la región. Muévete a otro tipo sólo para las necesidades de residencia, rendimiento reservado o lote."
+   "explanation": "Microsoft recomienda comenzar con Global Standard para la mayoría de las cargas de trabajo: recibe primero los modelos nuevos, tiene el precio más bajo y la cobertura regional más amplia. Pasa a otro tipo solo si necesitas residencia de datos, rendimiento reservado o procesamiento por lotes."
   },
   "AI901-T1-019": {
-   "stem": "Un agente debe responder preguntas de un conjunto de PDFs de política subidos. ¿Qué herramienta integrada debe utilizar?",
+   "stem": "Un agente debe responder preguntas basadas en un conjunto de documentos PDF de directivas que se han cargado. ¿Qué herramienta integrada debe usar?",
    "options": [
-    "Intérprete en el Código",
+    "Intérprete de código",
     "Búsqueda de archivos",
-    "Búsqueda en la Web",
+    "Búsqueda web",
     "Generación de imágenes"
    ],
-   "explanation": "La búsqueda de archivos permite a un agente recuperar contenido relevante de los archivos que proporciona. El intérprete de código ejecuta código, y la búsqueda web mira la web pública."
+   "explanation": "La búsqueda de archivos permite al agente recuperar contenido pertinente de los archivos que proporcionas. El intérprete de código ejecuta código y la búsqueda web consulta la web pública."
   },
   "AI901-T1-020": {
-   "stem": "Un equipo quiere respuestas de imagen más rápidas y más baratas donde no importan detalles. ¿Qué configuración de detalle debería usar la parte de la imagen?",
+   "stem": "Un equipo quiere respuestas sobre imágenes más rápidas y económicas, sin que importen los detalles finos. ¿Qué valor de detail debe utilizar la parte de imagen?",
    "options": [
-    "bajo",
-    "máxima",
-    "Autos",
-    "alto"
+    "low",
+    "max",
+    "auto",
+    "high"
    ],
-   "explanation": "Con detalles fijados a bajo, el modelo procesa una versión de resolución 512x512 baja, dando respuestas más rápidas y menos tokens. Alta activa el modo de alta resolución, y auto permite que el modelo decida."
+   "explanation": "Con detail establecido en low, el modelo procesa una versión de menor resolución (512 × 512), lo que permite respuestas más rápidas y menos tokens. High activa el modo de alta resolución y auto deja que el modelo decida."
   },
   "AI901-T1-021": {
    "stem": "Para cada declaración sobre los principios de IA responsables de Microsoft, seleccione Sí si es verdad o No si es falso.",

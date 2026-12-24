@@ -24,13 +24,13 @@
   "categories": {
     "rebProperty": [
       "REBRAL-PROP-044",
+      "REBRCA-PROP-010",
       "REBRCA-PROP-017",
       "REBRCA-PROP-019",
       "REBRCA-PRP-015",
       "REBRFL-MKT-003",
       "REBRLA-PROP-044",
       "REBRLA-PROP-045",
-      "REBRMI-PROP-042",
       "REBRMN-PROP-020",
       "REBRMN-PROP-044",
       "REBRPA-PROP-044"
@@ -38,20 +38,20 @@
     "rebTitle": [
       "REBRAL-TITLE-001",
       "REBRAL-TITLE-007",
+      "REBRCA-TITLE-017",
       "REBRCA-TTL-008",
-      "REBRDE-TITLE-042",
       "REBRLA-TITLE-041",
       "REBRMI-TITLE-045",
       "REBROH-TITLE-001",
       "REBRSC-TITLE-104"
     ],
     "rebValue": [
-      "REBRAL-VALUE-015",
       "REBRCA-MATH-003",
       "REBRCA-VAL-006",
       "REBRCA-VAL-013",
       "REBRCT-VALUE-020",
       "REBRDE-VALUE-041",
+      "REBRID-VALUE-041",
       "REBRLA-VALUE-046"
     ],
     "rebAgency": [
@@ -69,15 +69,15 @@
       "REBRMI-AGENCY-011",
       "REBRMN-AGENCY-028",
       "REBRMN-AGENCY-043",
+      "REBRMN-AGENCY-045",
       "REBRMN-AGENCY-053",
       "REBRMN-AGENCY-054",
       "REBRMN-AGENCY-055",
       "REBRNE-AGENCY-020",
-      "REBRNE-AGENCY-047",
       "REBROH-AGENCY-003",
       "REBROH-AGENCY-018",
+      "REBRSC-AGENCY-104",
       "REBRSC-AGENCY-108",
-      "REBRTX-AGENCY-025",
       "REBRTX-AGENCY-030",
       "REBRVA-AGENCY-025"
     ],
@@ -122,6 +122,23 @@
       "REBRID-MATH-041",
       "REBRLA-MATH-047",
       "REBRNY-MTH-001"
+    ]
+  },
+  "left_out": {
+    "Its explanation (land is not depreciated, its value is added afterward) hands over own REBRMD-VALUE-041, whose explanation in turn shows cost new as the base": [
+      "REBRAL-VALUE-015"
+    ],
+    "Added REBRSC-AGENCY-108 opens \"A tenant sublets a store for one year of a five-year lease\", the same facts with the answer named": [
+      "REBRDE-TITLE-042"
+    ],
+    "Added REBRAL-TITLE-001 says the seller \"may retake it if park use stops\", which gives this key on the same park facts": [
+      "REBRMI-PROP-042"
+    ],
+    "Repeats own REBRMD-AGENCY-023: same key, apparent authority from what a third party is led to believe, and each explanation states the other key": [
+      "REBRNE-AGENCY-047"
+    ],
+    "Added REBRVA-AGENCY-025 says \"an owner ratifies an unauthorized lease\", which names the answer": [
+      "REBRTX-AGENCY-025"
     ]
   },
   "review": null

@@ -12,7 +12,6 @@
     "data/realestatebroker-la-questions.json",
     "data/realestatebroker-md-questions.json",
     "data/realestatebroker-mn-questions.json",
-    "data/realestatebroker-ne-questions.json",
     "data/realestatebroker-ny-questions.json",
     "data/realestatebroker-oh-questions.json",
     "data/realestatebroker-pa-questions.json",
@@ -25,6 +24,7 @@
     "rebProperty": [
       "REBRAL-PROP-024",
       "REBRAL-PROP-044",
+      "REBRAL-PROP-048",
       "REBRCA-PROP-010",
       "REBRCA-PROP-019",
       "REBRCA-PRP-015",
@@ -39,7 +39,6 @@
       "REBRPA-PROP-044"
     ],
     "rebTitle": [
-      "REBRAL-TITLE-001",
       "REBRCA-TTL-008",
       "REBRLA-TITLE-041",
       "REBROH-TITLE-001",
@@ -64,19 +63,19 @@
       "REBRDE-AGENCY-046",
       "REBRHI-AGENCY-050",
       "REBRLA-AGENCY-018",
+      "REBRLA-AGENCY-046",
       "REBRLA-AGENCY-048",
+      "REBRMD-AGENCY-048",
+      "REBRMN-AGENCY-044",
       "REBRMN-AGENCY-047",
       "REBRMN-AGENCY-049",
       "REBRMN-AGENCY-053",
       "REBRMN-AGENCY-054",
       "REBRMN-AGENCY-055",
-      "REBRNE-AGENCY-047",
       "REBROH-AGENCY-003",
       "REBROH-AGENCY-018",
       "REBRSC-AGENCY-036",
       "REBRSC-AGENCY-104",
-      "REBRSC-AGENCY-108",
-      "REBRTX-AGENCY-025",
       "REBRTX-AGENCY-030",
       "REBRVA-AGENCY-024",
       "REBRVA-AGENCY-025"
@@ -101,7 +100,7 @@
     "rebEnvironment": [
       "REBRAL-ENV-008",
       "REBRAL-ENV-014",
-      "REBRAR-ENV-103",
+      "REBRAR-ENV-102",
       "REBRLA-ENV-045",
       "REBROH-ENV-012",
       "REBRSC-ENV-101"
@@ -122,6 +121,23 @@
       "REBRID-MATH-041",
       "REBRLA-MATH-047",
       "REBRNY-MTH-001"
+    ]
+  },
+  "left_out": {
+    "Giveaway: the stem says the seller may retake the land if park use stops, which is the key of own REBRMI-PROP-042 (end the owner's estate)": [
+      "REBRAL-TITLE-001"
+    ],
+    "Michigan runs the Clean Water Act section 404 program itself, so EGLE issues this permit for most covered wetlands. The Corps keeps only certain navigable waters and their adjacent wetlands": [
+      "REBRAR-ENV-103"
+    ],
+    "Repeats REBRMI-AGENCY-023: both turn on what the principal led a third party to believe, and its explanation states this key": [
+      "REBRNE-AGENCY-047"
+    ],
+    "Giveaway: its stem calls one year of a five-year lease subletting, which hands over the sublease question in this state": [
+      "REBRSC-AGENCY-108"
+    ],
+    "Giveaway: REBRVA-AGENCY-025 says an owner ratifies an unauthorized lease, which names this key": [
+      "REBRTX-AGENCY-025"
     ]
   },
   "review": null

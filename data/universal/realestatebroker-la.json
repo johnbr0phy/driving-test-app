@@ -12,7 +12,6 @@
     "data/realestatebroker-md-questions.json",
     "data/realestatebroker-mi-questions.json",
     "data/realestatebroker-mn-questions.json",
-    "data/realestatebroker-ne-questions.json",
     "data/realestatebroker-ny-questions.json",
     "data/realestatebroker-oh-questions.json",
     "data/realestatebroker-pa-questions.json",
@@ -24,26 +23,26 @@
   "categories": {
     "rebProperty": [
       "REBRAL-PROP-044",
+      "REBRCA-PROP-010",
       "REBRCA-PROP-017",
       "REBRCA-PROP-019",
       "REBRCA-PRP-015",
-      "REBRMI-PROP-042",
+      "REBRHI-PROP-046",
       "REBRMN-PROP-020",
       "REBRMN-PROP-044",
       "REBRPA-PROP-044"
     ],
     "rebTitle": [
-      "REBRAL-TITLE-001",
-      "REBRAL-TITLE-007",
+      "REBRCA-TITLE-017",
       "REBRCA-TTL-008",
       "REBRDE-TITLE-042",
       "REBRMD-TITLE-042",
-      "REBROH-TITLE-001",
+      "REBRMN-TITLE-043",
       "REBRSC-TITLE-104"
     ],
     "rebValue": [
-      "REBRAL-VALUE-015",
       "REBRAL-VALUE-041",
+      "REBRAL-VALUE-042",
       "REBRCA-MATH-003",
       "REBRCA-VAL-006",
       "REBRCA-VAL-013",
@@ -52,15 +51,15 @@
       "REBRID-VALUE-044"
     ],
     "rebAgency": [
+      "REBRAL-AGENCY-021",
       "REBRAR-AGENCY-007",
       "REBRCT-AGENCY-046",
       "REBRDE-AGENCY-028",
-      "REBRHI-AGENCY-052",
+      "REBRMD-AGENCY-048",
+      "REBRMN-AGENCY-044",
       "REBRMN-AGENCY-053",
-      "REBRNE-AGENCY-047",
+      "REBRMN-AGENCY-054",
       "REBROH-AGENCY-018",
-      "REBRSC-AGENCY-108",
-      "REBRTX-AGENCY-025",
       "REBRTX-AGENCY-030",
       "REBRVA-AGENCY-024",
       "REBRVA-AGENCY-025"
@@ -102,6 +101,35 @@
       "REBRNY-MTH-001",
       "REBRPA-MATH-047",
       "REBRTX-MATH-026"
+    ]
+  },
+  "left_out": {
+    "Louisiana has no fee simple estates; this would be ownership under a resolutory condition, and the stem has no common-law qualifier. It also gives away REBRMI-PROP-042": [
+      "REBRAL-TITLE-001"
+    ],
+    "A Louisiana fixed-term lease is a contract, not an estate for years, and the stem has no common-law qualifier like own REBRLA-TITLE-041": [
+      "REBRAL-TITLE-007"
+    ],
+    "Giveaway: another question in this state explains that depreciation comes off the building and land is added in full": [
+      "REBRAL-VALUE-015"
+    ],
+    "Not limited to general agency law, and not confirmed for Louisiana: Civil Code art. 3000 and R.S. 9:3897 require disclosure and written consent but do not state a no-injury right to rescind": [
+      "REBRHI-AGENCY-052"
+    ],
+    "Condition subsequent and power to end an estate are common law terms; Louisiana uses dissolution under a resolutory condition. No qualifier, and REBRAL-TITLE-001 states the key": [
+      "REBRMI-PROP-042"
+    ],
+    "Giveaway and near repeat: own REBRLA-AGENCY-047 explains apparent authority as third party reliance, which states this key": [
+      "REBRNE-AGENCY-047"
+    ],
+    "Louisiana uses usufruct, not life estates, and it ends at the usufructuary's death (art. 607), so Dana's death would matter, not Lee's. No common-law qualifier": [
+      "REBROH-TITLE-001"
+    ],
+    "Giveaway: its stem calls one year of a five-year lease subletting, which hands over the sublease question in this state": [
+      "REBRSC-AGENCY-108"
+    ],
+    "Giveaway: REBRVA-AGENCY-025 says an owner ratifies an unauthorized lease, which names this key": [
+      "REBRTX-AGENCY-025"
     ]
   },
   "review": null

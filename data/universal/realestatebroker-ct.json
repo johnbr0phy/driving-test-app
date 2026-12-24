@@ -45,12 +45,12 @@
       "REBRSC-TITLE-104"
     ],
     "rebValue": [
-      "REBRAL-VALUE-015",
       "REBRCA-MATH-003",
       "REBRCA-VAL-006",
       "REBRCA-VAL-013",
       "REBRDE-VALUE-041",
-      "REBRLA-VALUE-046"
+      "REBRLA-VALUE-046",
+      "REBRMD-VALUE-043"
     ],
     "rebAgency": [
       "REBRAL-AGENCY-009",
@@ -63,18 +63,18 @@
       "REBRHI-AGENCY-051",
       "REBRHI-AGENCY-052",
       "REBRLA-AGENCY-018",
+      "REBRLA-AGENCY-046",
       "REBRLA-AGENCY-048",
-      "REBRMN-AGENCY-047",
+      "REBRMN-AGENCY-045",
       "REBRMN-AGENCY-049",
       "REBRMN-AGENCY-053",
-      "REBRMN-AGENCY-055",
+      "REBRMN-PRACT-001",
       "REBRNE-AGENCY-020",
       "REBRNE-AGENCY-041",
-      "REBRNE-AGENCY-047",
       "REBROH-AGENCY-018",
       "REBRSC-AGENCY-036",
+      "REBRSC-AGENCY-104",
       "REBRSC-AGENCY-108",
-      "REBRTX-AGENCY-025",
       "REBRTX-AGENCY-030",
       "REBRVA-AGENCY-024",
       "REBRVA-AGENCY-025"
@@ -117,6 +117,23 @@
       "REBRID-MATH-041",
       "REBRLA-MATH-047",
       "REBRNY-MTH-001"
+    ]
+  },
+  "left_out": {
+    "Giveaway: own REBRCT-VALUE-042 gives the cost new less depreciation and explains that depreciation comes off the building, not the land": [
+      "REBRAL-VALUE-015"
+    ],
+    "Giveaway: added REBRSC-AGENCY-108 describes one year of a five-year lease as subletting, which settles assignment against sublease": [
+      "REBRMN-AGENCY-047"
+    ],
+    "Giveaway: the explanation of own REBRCT-AGENCY-031 says a principal can still revoke, though the principal may owe damages, which is this key": [
+      "REBRMN-AGENCY-055"
+    ],
+    "Repeat: own REBRCT-AGENCY-023 already asks which authority arises when the principal leads a third party to believe, with the same key": [
+      "REBRNE-AGENCY-047"
+    ],
+    "Giveaway: own REBRCT-AGENCY-025 explains that an owner may ratify an agent's unauthorized act, and added REBRVA-AGENCY-025 says the owner ratifies an unauthorized lease": [
+      "REBRTX-AGENCY-025"
     ]
   },
   "review": null

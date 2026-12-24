@@ -59,7 +59,7 @@ item. Rebuild with `python3 -I tools/statefamily/build.py realestatebroker`.
 
 ## Questions added from sibling state banks
 
-`data/universal/realestatebroker-mi.json` lists 85 general questions of 19 other broker state banks by ID, which
+`data/universal/realestatebroker-mi.json` lists 85 general questions of 18 other broker state banks by ID, which
 brings the practice bank to 200. The counts above are for the 115 questions of the full-length
 practice exam, which stays as it was: the added questions (IDs `REBRMI-X...`) are in the training
 sets and in the three short tests, which split all 200. Each one keeps the evidence and

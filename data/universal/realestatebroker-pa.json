@@ -36,23 +36,23 @@
       "REBRMN-PROP-044"
     ],
     "rebTitle": [
-      "REBRAL-TITLE-001",
+      "REBRCA-TITLE-017",
       "REBRCA-TTL-008",
-      "REBRDE-TITLE-042",
       "REBRLA-TITLE-041",
+      "REBRLA-TITLE-044",
       "REBRMD-TITLE-042",
       "REBRMI-TITLE-045",
       "REBROH-TITLE-001",
       "REBRSC-TITLE-104"
     ],
     "rebValue": [
-      "REBRAL-VALUE-015",
       "REBRAL-VALUE-041",
       "REBRCA-MATH-003",
       "REBRCA-VAL-006",
       "REBRCA-VAL-013",
       "REBRCT-VALUE-020",
       "REBRDE-VALUE-041",
+      "REBRID-VALUE-041",
       "REBRID-VALUE-044",
       "REBRLA-VALUE-046",
       "REBRMD-VALUE-043"
@@ -65,12 +65,12 @@
       "REBRHI-AGENCY-051",
       "REBRHI-AGENCY-052",
       "REBRLA-AGENCY-048",
+      "REBRMN-AGENCY-045",
       "REBRMN-AGENCY-053",
       "REBRMN-AGENCY-055",
       "REBRNE-AGENCY-047",
       "REBROH-AGENCY-018",
       "REBRSC-AGENCY-108",
-      "REBRTX-AGENCY-025",
       "REBRTX-AGENCY-030",
       "REBRVA-AGENCY-024"
     ],
@@ -78,7 +78,7 @@
       "REBRCT-PRACT-041",
       "REBRDE-PRACT-046",
       "REBRHI-PRACT-049",
-      "REBRHI-PRACT-051",
+      "REBRID-PRACT-051",
       "REBRLA-PRACT-005",
       "REBRMD-PRACT-018",
       "REBRMI-PRAC-001",
@@ -118,6 +118,23 @@
       "REBRMI-MATH-004",
       "REBRNY-MTH-001",
       "REBRTX-MATH-026"
+    ]
+  },
+  "left_out": {
+    "Its stem says the seller \"may retake it if park use stops\" and its explanation that the fee can be defeated, which hands over own REBRPA-PROP-045": [
+      "REBRAL-TITLE-001"
+    ],
+    "Its explanation (land is not depreciated, its value is added afterward) hands over own REBRPA-VALUE-049, whose explanation in turn shows cost new as the base": [
+      "REBRAL-VALUE-015"
+    ],
+    "Added REBRSC-AGENCY-108 opens \"A tenant sublets a store for one year of a five-year lease\", the same facts with the answer named": [
+      "REBRDE-TITLE-042"
+    ],
+    "Own REBRPA-PRACT-049 describes the exemption for houses the owner \"never lived in, without a broker\", which gives this key and rules out option A": [
+      "REBRHI-PRACT-051"
+    ],
+    "Own REBRPA-AGENCY-053 says \"an owner, knowing all the terms, ratifies a lease her agent signed without authority\", which names the answer": [
+      "REBRTX-AGENCY-025"
     ]
   },
   "review": null

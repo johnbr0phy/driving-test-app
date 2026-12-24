@@ -24,12 +24,12 @@
   "categories": {
     "rebProperty": [
       "REBRAL-PROP-044",
+      "REBRAL-PROP-048",
       "REBRCA-PROP-019",
       "REBRCA-PRP-015",
       "REBRFL-MKT-003",
       "REBRLA-PROP-044",
       "REBRLA-PROP-045",
-      "REBRMI-PROP-042",
       "REBRMN-PROP-020",
       "REBRMN-PROP-044"
     ],
@@ -43,8 +43,8 @@
       "REBRSC-TITLE-104"
     ],
     "rebValue": [
-      "REBRAL-VALUE-015",
       "REBRAL-VALUE-041",
+      "REBRAL-VALUE-042",
       "REBRCA-MATH-003",
       "REBRCA-VAL-006",
       "REBRCT-VALUE-020",
@@ -63,10 +63,10 @@
       "REBRMN-AGENCY-053",
       "REBRMN-AGENCY-055",
       "REBRNE-AGENCY-047",
+      "REBROH-AGENCY-003",
       "REBROH-AGENCY-018",
-      "REBRSC-AGENCY-108",
-      "REBRVA-AGENCY-024",
-      "REBRVA-AGENCY-025"
+      "REBRSC-AGENCY-036",
+      "REBRVA-AGENCY-024"
     ],
     "rebPractice": [
       "REBRCT-PRACT-041",
@@ -107,6 +107,20 @@
       "REBRLA-MATH-047",
       "REBRNY-MTH-001",
       "REBRPA-MATH-047"
+    ]
+  },
+  "left_out": {
+    "Giveaway: another question in this state explains that depreciation comes off the building and land is added in full": [
+      "REBRAL-VALUE-015"
+    ],
+    "Same park condition as REBRAL-TITLE-001, whose stem says the seller may retake the land, which is this key": [
+      "REBRMI-PROP-042"
+    ],
+    "Its stem calls one year of a five-year lease a sublet, which hands over the key of REBRDE-TITLE-042": [
+      "REBRSC-AGENCY-108"
+    ],
+    "Its stem says an owner \"ratifies an unauthorized lease\", which hands over the key of own REBRTX-AGENCY-025": [
+      "REBRVA-AGENCY-025"
     ]
   },
   "review": null

@@ -60,7 +60,7 @@ Pearson VUE posts a new outline.
 
 ## Questions added from sibling state banks
 
-`data/universal/realestatebroker-al.json` lists 80 general questions of 21 other broker state banks by ID, which
+`data/universal/realestatebroker-al.json` lists 80 general questions of 20 other broker state banks by ID, which
 brings the practice bank to 200. The counts above are for the 120 questions of the full-length
 practice exam, which stays as it was: the added questions (IDs `REBRAL-X...`) are in the training
 sets and in the three short tests, which split all 200. Each one keeps the evidence and

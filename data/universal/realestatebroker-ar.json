@@ -29,12 +29,12 @@
       "REBRHI-AGENCY-051",
       "REBRHI-AGENCY-052",
       "REBRLA-AGENCY-048",
+      "REBRMD-AGENCY-048",
+      "REBRMN-AGENCY-044",
       "REBRMN-AGENCY-053",
       "REBRMN-AGENCY-055",
       "REBRNE-AGENCY-047",
       "REBROH-AGENCY-018",
-      "REBRSC-AGENCY-108",
-      "REBRTX-AGENCY-025",
       "REBRTX-AGENCY-030",
       "REBRVA-AGENCY-024",
       "REBRVA-AGENCY-025"
@@ -51,8 +51,8 @@
       "REBRMN-PROP-044"
     ],
     "rebTitle": [
-      "REBRAL-TITLE-001",
       "REBRAL-TITLE-007",
+      "REBRCA-TITLE-017",
       "REBRCA-TTL-008",
       "REBRDE-TITLE-042",
       "REBRLA-TITLE-041",
@@ -62,8 +62,8 @@
       "REBRSC-TITLE-104"
     ],
     "rebValue": [
-      "REBRAL-VALUE-015",
       "REBRAL-VALUE-041",
+      "REBRAL-VALUE-042",
       "REBRCA-MATH-003",
       "REBRCA-VAL-006",
       "REBRCA-VAL-013",
@@ -117,6 +117,20 @@
       "REBRLA-MATH-047",
       "REBRNY-MTH-001",
       "REBRTX-MATH-026"
+    ]
+  },
+  "left_out": {
+    "Clash with own REBRAR-TITLE-103: same park condition, and this stem says the seller may retake the land, which is that item's key (end the owner's title)": [
+      "REBRAL-TITLE-001"
+    ],
+    "Giveaway: another question in this state explains that depreciation comes off the building and land is added in full": [
+      "REBRAL-VALUE-015"
+    ],
+    "Giveaway: its stem calls one year of a five-year lease subletting, which hands over the sublease question in this state": [
+      "REBRSC-AGENCY-108"
+    ],
+    "Giveaway: REBRVA-AGENCY-025 says an owner ratifies an unauthorized lease, which names this key": [
+      "REBRTX-AGENCY-025"
     ]
   },
   "review": null

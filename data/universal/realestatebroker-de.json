@@ -25,13 +25,13 @@
   "categories": {
     "rebProperty": [
       "REBRAL-PROP-044",
+      "REBRAL-PROP-048",
       "REBRCA-PROP-017",
       "REBRCA-PROP-019",
       "REBRCA-PRP-015",
       "REBRFL-MKT-003",
       "REBRIA-PROP-018",
       "REBRLA-PROP-044",
-      "REBRMI-PROP-042",
       "REBRMN-PROP-044"
     ],
     "rebTitle": [
@@ -44,27 +44,27 @@
       "REBRSC-TITLE-104"
     ],
     "rebValue": [
-      "REBRAL-VALUE-015",
       "REBRAL-VALUE-041",
       "REBRCA-MATH-003",
       "REBRCA-VAL-006",
       "REBRCA-VAL-013",
+      "REBRCA-VALUE-016",
       "REBRCT-VALUE-020",
       "REBRID-VALUE-044",
       "REBRLA-VALUE-046",
       "REBRMD-VALUE-043"
     ],
     "rebAgency": [
+      "REBRAL-AGENCY-021",
       "REBRCT-AGENCY-046",
-      "REBRHI-AGENCY-052",
+      "REBRLA-AGENCY-046",
       "REBRLA-AGENCY-048",
+      "REBRMI-AGENCY-011",
+      "REBRMN-AGENCY-043",
       "REBRMN-AGENCY-054",
       "REBRMN-AGENCY-055",
       "REBRNE-AGENCY-041",
-      "REBRNE-AGENCY-047",
-      "REBROH-AGENCY-018",
-      "REBRSC-AGENCY-108",
-      "REBRTX-AGENCY-025",
+      "REBRSC-AGENCY-036",
       "REBRTX-AGENCY-030",
       "REBRVA-AGENCY-024",
       "REBRVA-AGENCY-025"
@@ -108,6 +108,29 @@
       "REBRPA-MATH-047",
       "REBRTX-MATH-026",
       "REBRWA-MATH-005"
+    ]
+  },
+  "left_out": {
+    "Giveaway: another question in this state explains that depreciation comes off the building and land is added in full": [
+      "REBRAL-VALUE-015"
+    ],
+    "Law: 24 Del. C. 2933 abrogates common-law agency for statutory agents and presumes a licensee working for both sides is a dual agent, so automatic rescission is not a safe Delaware answer": [
+      "REBRHI-AGENCY-052"
+    ],
+    "Giveaway: added REBRAL-TITLE-001 says the seller may retake the land if park use stops, which is this answer on the same park facts": [
+      "REBRMI-PROP-042"
+    ],
+    "Law: 24 Del. C. 2936(b)(11) says a licensee's statements without the party's consent may not be relied on as binding the party, and 2933 abrogates common-law agency for statutory agents": [
+      "REBRNE-AGENCY-047"
+    ],
+    "Law: the secret profit rule is a common-law fiduciary duty, and 24 Del. C. 2933 and 2936 replace those duties for the usual Delaware statutory agent with a list that does not contain it": [
+      "REBROH-AGENCY-018"
+    ],
+    "Giveaway: its stem calls one year of a five-year lease subletting, which hands over own REBRDE-TITLE-042 (sublease, not assignment)": [
+      "REBRSC-AGENCY-108"
+    ],
+    "Giveaway: added REBRVA-AGENCY-025 says an owner ratifies an unauthorized lease her manager signed, which names this key on the same facts": [
+      "REBRTX-AGENCY-025"
     ]
   },
   "review": null

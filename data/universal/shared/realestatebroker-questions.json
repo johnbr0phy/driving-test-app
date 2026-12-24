@@ -2,6 +2,21 @@
  {
   "type": "REBROKER",
   "state": "AL",
+  "questionId": "REBRAL-AGENCY-005",
+  "category": "rebAgency",
+  "question": "A buyer promises to buy but may back out at pleasure, without notice. What is wrong with that promise?",
+  "optionA": "It is executory",
+  "optionB": "It is implied",
+  "optionC": "It is illusory",
+  "optionD": "It is conditional",
+  "correctAnswer": "C",
+  "correctIndex": 2,
+  "explanation": "If the person making an offer can cancel or withdraw at pleasure without reasonable notice, the offer is illusory.",
+  "sourceQuestionId": "REBR-AGENCY-005"
+ },
+ {
+  "type": "REBROKER",
+  "state": "AL",
   "questionId": "REBRAL-AGENCY-009",
   "category": "rebAgency",
   "question": "A seller's broker finds a buyer who pays for a 90-day option. When is the commission usually earned?",
@@ -152,6 +167,21 @@
  {
   "type": "REBROKER",
   "state": "AL",
+  "questionId": "REBRAL-PROP-048",
+  "category": "rebProperty",
+  "question": "What usually leads to land passing to the state by escheat?",
+  "optionA": "The owner stops paying property tax",
+  "optionB": "The owner dies without heirs",
+  "optionC": "The owner dies without a will",
+  "optionD": "The owner leaves the land vacant for years",
+  "correctAnswer": "B",
+  "correctIndex": 1,
+  "explanation": "Escheat is the process by which title vests in the state, usually for lack of heirs.",
+  "sourceQuestionId": "REBRAL-PROP-048"
+ },
+ {
+  "type": "REBROKER",
+  "state": "AL",
   "questionId": "REBRAL-TITLE-001",
   "category": "rebTitle",
   "question": "A deed gives a town land, but the seller may retake it if park use stops. What does the town hold?",
@@ -223,6 +253,21 @@
   "correctIndex": 2,
   "explanation": "Under regression, association with many lesser-valued objects of the same type reduces the worth of a greater-valued one.",
   "sourceQuestionId": "REBRAL-VALUE-041"
+ },
+ {
+  "type": "REBROKER",
+  "state": "AL",
+  "questionId": "REBRAL-VALUE-042",
+  "category": "rebValue",
+  "question": "Which principle of value is the basis of the income approach?",
+  "optionA": "Conformity",
+  "optionB": "Contribution",
+  "optionC": "Balance",
+  "optionD": "Anticipation",
+  "correctAnswer": "D",
+  "correctIndex": 3,
+  "explanation": "Under anticipation, value is created by expected future benefits. The income approach looks at the present worth of future net income.",
+  "sourceQuestionId": "REBRAL-VALUE-042"
  },
  {
   "type": "REBROKER",
@@ -482,6 +527,21 @@
  {
   "type": "REBROKER",
   "state": "CA",
+  "questionId": "REBRCA-VAL-010",
+  "category": "rebValue",
+  "question": "In yield capitalization, what name is given to the investor's required rate of return?",
+  "optionA": "Overall rate",
+  "optionB": "Recapture rate",
+  "optionC": "Discount rate",
+  "optionD": "Safe rate",
+  "correctAnswer": "C",
+  "correctIndex": 2,
+  "explanation": "The required rate of return, or yield rate, used to convert future benefits to present value is called the discount rate. The safe rate is only one part of it.",
+  "sourceQuestionId": "REBRCA-VAL-010"
+ },
+ {
+  "type": "REBROKER",
+  "state": "CA",
   "questionId": "REBRCA-VAL-013",
   "category": "rebValue",
   "question": "Twenty units rent for $1,500 a month, laundry adds $1,000 a month, and 5% of all income is lost. What is annual effective gross income?",
@@ -493,6 +553,21 @@
   "correctIndex": 0,
   "explanation": "Potential income is ($30,000 + $1,000) x 12 = $372,000. Less 5% for vacancy and collection loss, effective gross income is $353,400.",
   "sourceQuestionId": "REBRCA-VAL-013"
+ },
+ {
+  "type": "REBROKER",
+  "state": "CA",
+  "questionId": "REBRCA-VALUE-016",
+  "category": "rebValue",
+  "question": "What does an appraiser determine right after defining the appraisal problem?",
+  "optionA": "Highest and best use",
+  "optionB": "The reconciled value",
+  "optionC": "The accrued depreciation",
+  "optionD": "The scope of work",
+  "correctAnswer": "D",
+  "correctIndex": 3,
+  "explanation": "After defining the appraisal problem, the appraiser determines the scope of work needed to solve it, then collects and analyzes data.",
+  "sourceQuestionId": "REBR-VALUE-016"
  },
  {
   "type": "REBROKER",
@@ -1637,6 +1712,21 @@
  {
   "type": "REBROKER",
   "state": "MD",
+  "questionId": "REBRMD-AGENCY-048",
+  "category": "rebAgency",
+  "question": "All four contracts are silent on assignment. Which one ordinarily cannot be assigned?",
+  "optionA": "An architect's contract to design a house",
+  "optionB": "A buyer's contract for a home",
+  "optionC": "A paid option to buy land",
+  "optionD": "A builder's contract to sell a lot",
+  "correctAnswer": "A",
+  "correctIndex": 0,
+  "explanation": "Contracts are ordinarily assignable unless they call for some personal quality of the promisor or restrict assignment.",
+  "sourceQuestionId": "REBRMD-AGENCY-048"
+ },
+ {
+  "type": "REBROKER",
+  "state": "MD",
   "questionId": "REBRMD-PRACT-018",
   "category": "rebPractice",
   "question": "Under the federal Fair Housing Act, when may a city deny a group home's zoning accommodation request?",
@@ -1798,6 +1888,21 @@
   "correctIndex": 0,
   "explanation": "Acceptance by a reasonable method takes effect when it is sent, even if the letter never arrives.",
   "sourceQuestionId": "REBRMN-AGENCY-043"
+ },
+ {
+  "type": "REBROKER",
+  "state": "MN",
+  "questionId": "REBRMN-AGENCY-044",
+  "category": "rebAgency",
+  "question": "By mistake, a contract gives the wrong lot number. Which court remedy keeps the deal alive?",
+  "optionA": "Rescission",
+  "optionB": "Novation",
+  "optionC": "Reformation",
+  "optionD": "Partition",
+  "correctAnswer": "C",
+  "correctIndex": 2,
+  "explanation": "A court may reform a writing that does not express the agreement correctly because of a mistake.",
+  "sourceQuestionId": "REBRMN-AGENCY-044"
  },
  {
   "type": "REBROKER",
@@ -2518,21 +2623,6 @@
   "correctIndex": 0,
   "explanation": "A buyer who will live there may end the lease early but must give 90 days' notice. Otherwise the tenant may stay for the rest of the lease.",
   "sourceQuestionId": "REBRSC-TITLE-104"
- },
- {
-  "type": "REBROKER",
-  "state": "TX",
-  "questionId": "REBRTX-AGENCY-025",
-  "category": "rebAgency",
-  "question": "After learning all material terms, an owner adopts an unauthorized deal. Which agency concept applies?",
-  "optionA": "Ratification of the act",
-  "optionB": "Delegation before the act",
-  "optionC": "Revocation of the agency",
-  "optionD": "Rescission of the bargain",
-  "correctAnswer": "A",
-  "correctIndex": 0,
-  "explanation": "Ratification is adopting an agent's unauthorized act as the principal's own, with knowledge of all the material facts.",
-  "sourceQuestionId": "REBR-AGENCY-025"
  },
  {
   "type": "REBROKER",

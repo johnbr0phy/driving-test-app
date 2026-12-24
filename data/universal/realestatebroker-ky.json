@@ -25,8 +25,8 @@
   "categories": {
     "rebProperty": [
       "REBRAL-PROP-044",
+      "REBRCA-PROP-010",
       "REBRCA-PROP-019",
-      "REBRCA-PRP-015",
       "REBRFL-MKT-003",
       "REBRLA-PROP-044",
       "REBRLA-PROP-045",
@@ -35,8 +35,8 @@
       "REBRPA-PROP-044"
     ],
     "rebTitle": [
+      "REBRCA-TITLE-017",
       "REBRCA-TTL-008",
-      "REBRDE-TITLE-042",
       "REBRLA-TITLE-041",
       "REBRMD-TITLE-042",
       "REBRMI-TITLE-045",
@@ -64,15 +64,15 @@
       "REBRHI-AGENCY-052",
       "REBRLA-AGENCY-048",
       "REBRMI-AGENCY-011",
+      "REBRMN-AGENCY-045",
       "REBRMN-AGENCY-053",
       "REBRMN-AGENCY-054",
       "REBRMN-AGENCY-055",
       "REBRNE-AGENCY-041",
-      "REBRNE-AGENCY-047",
       "REBROH-AGENCY-003",
       "REBROH-AGENCY-018",
+      "REBRSC-AGENCY-104",
       "REBRSC-AGENCY-108",
-      "REBRTX-AGENCY-025",
       "REBRTX-AGENCY-030",
       "REBRVA-AGENCY-024",
       "REBRVA-AGENCY-025"
@@ -113,6 +113,20 @@
       "REBRID-MATH-041",
       "REBRLA-MATH-047",
       "REBRNY-MTH-001"
+    ]
+  },
+  "left_out": {
+    "Repeats own REBRKY-PROP-041: price of a fraction of a 640-acre section at a price per acre; its explanation gives the only fact needed": [
+      "REBRCA-PRP-015"
+    ],
+    "Added REBRSC-AGENCY-108 opens \"A tenant sublets a store for one year of a five-year lease\", the same facts with the answer named": [
+      "REBRDE-TITLE-042"
+    ],
+    "Repeats own REBRKY-AGENCY-023: same key, apparent authority from what a third party is led to believe, and each explanation states the other key": [
+      "REBRNE-AGENCY-047"
+    ],
+    "Added REBRVA-AGENCY-025 says \"an owner ratifies an unauthorized lease\", which names the answer": [
+      "REBRTX-AGENCY-025"
     ]
   },
   "review": null

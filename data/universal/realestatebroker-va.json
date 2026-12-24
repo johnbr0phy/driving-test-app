@@ -23,11 +23,11 @@
   "categories": {
     "rebProperty": [
       "REBRAL-PROP-044",
+      "REBRAL-PROP-048",
       "REBRCA-PRP-015",
       "REBRFL-MKT-003",
       "REBRLA-PROP-044",
       "REBRLA-PROP-045",
-      "REBRMI-PROP-042",
       "REBRMN-PROP-020",
       "REBRMN-PROP-044",
       "REBRPA-PROP-044"
@@ -58,21 +58,21 @@
       "REBRHI-AGENCY-050",
       "REBRHI-AGENCY-051",
       "REBRHI-AGENCY-052",
+      "REBRLA-AGENCY-046",
       "REBRLA-AGENCY-048",
       "REBRMN-AGENCY-028",
-      "REBRMN-AGENCY-047",
+      "REBRMN-AGENCY-045",
       "REBRMN-AGENCY-049",
       "REBRMN-AGENCY-053",
       "REBRMN-AGENCY-054",
       "REBRMN-AGENCY-055",
       "REBRNE-AGENCY-041",
-      "REBRNE-AGENCY-047",
       "REBROH-AGENCY-003",
       "REBROH-AGENCY-018",
       "REBRPA-AGENCY-044",
       "REBRSC-AGENCY-036",
+      "REBRSC-AGENCY-104",
       "REBRSC-AGENCY-108",
-      "REBRTX-AGENCY-025",
       "REBRTX-AGENCY-030"
     ],
     "rebPractice": [
@@ -81,8 +81,8 @@
       "REBRDE-PRACT-046",
       "REBRDE-PRACT-050",
       "REBRHI-PRACT-049",
-      "REBRHI-PRACT-051",
       "REBRLA-PRACT-005",
+      "REBRLA-PRACT-045",
       "REBRMD-PRACT-018",
       "REBRMI-PRAC-001",
       "REBRMN-PRACT-042",
@@ -111,6 +111,23 @@
       "REBRID-MATH-041",
       "REBRLA-MATH-047",
       "REBRNY-MTH-001"
+    ]
+  },
+  "left_out": {
+    "Giveaway: own VA-PRACT-049 explains that the owner must sell without a broker to keep the same exemption, which is this key": [
+      "REBRHI-PRACT-051"
+    ],
+    "Giveaway: added AL-TITLE-001 says in its stem that the seller may retake the land if park use stops, the same park condition and this key": [
+      "REBRMI-PROP-042"
+    ],
+    "Giveaway: SC-AGENCY-108, also added, says a tenant sublets a store for one year of a five year lease, which names this same partial term transfer and hands over the key, a sublease": [
+      "REBRMN-AGENCY-047"
+    ],
+    "Repeat: own VA-AGENCY-023 also asks which authority a third party misled by the principal can rely on, with the same key, and its explanation states the rule": [
+      "REBRNE-AGENCY-047"
+    ],
+    "Giveaway: VA-AGENCY-025, the state's own question, says an owner ratifies an unauthorized lease and explains that ratifying gives it full authority, which hands over this key, Ratification of the act": [
+      "REBRTX-AGENCY-025"
     ]
   },
   "review": null

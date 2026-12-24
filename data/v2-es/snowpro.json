@@ -8,47 +8,47 @@
     "1 a 10 MB comprimidos",
     "50 a 500 MB sin comprimir"
    ],
-   "explanation": "Archivos de aproximadamente 100 a 250 MB de balance comprimido carga paralela contra sobrecarga por fichero. 50 a 500 MB sin comprimir es el tamaño de la micropartición, no un objetivo de archivo."
+   "explanation": "Los archivos de aproximadamente 100 a 250 MB comprimidos equilibran la carga en paralelo con la sobrecarga por archivo. Entre 50 y 500 MB sin comprimir es el tamaño de una micropartición, no el tamaño objetivo de un archivo."
   },
   "SNOWPRO-T1-002": {
-   "stem": "¿Cuál capa de copo de nieve autentica cada conexión antes de que se haga una consulta?",
+   "stem": "¿Qué capa de Snowflake autentica cada conexión antes de ejecutar una consulta?",
    "options": [
-    "Conductor cliente",
+    "Controlador del cliente",
     "Servicios en la nube",
     "Procesamiento de consultas",
     "Almacenamiento de bases de datos"
    ],
-   "explanation": "Autenticación, gestión de metadatos, control de acceso y optimización de consultas, todo se encuentra en la capa de servicios en la nube. Procesamiento de consultas es donde los almacenes virtuales ejecutan el trabajo."
+   "explanation": "La autenticación, la gestión de metadatos, el control de acceso y la optimización de consultas residen en la capa de servicios en la nube. En el procesamiento de consultas, los almacenes virtuales ejecutan el trabajo."
   },
   "SNOWPRO-T1-003": {
-   "stem": "¿Cuál es la retención de tiempo predeterminada para una nueva tabla permanente?",
+   "stem": "¿Cuál es el período de retención predeterminado de Time Travel para una tabla permanente nueva?",
    "options": [
     "0 días",
     "90 días",
     "1 día",
     "7 días"
    ],
-   "explanation": "El tiempo Travel se realiza por defecto con un período de retención de 1 día. Enterprise Edition puede elevarlo a 90 días para objetos permanentes."
+   "explanation": "Time Travel está activado de forma predeterminada con un período de retención de 1 día. Enterprise Edition permite aumentarlo a 90 días para objetos permanentes."
   },
   "SNOWPRO-T1-004": {
-   "stem": "¿Qué papel del sistema se entiende sólo para crear y gestionar usuarios y roles?",
+   "stem": "¿Qué rol del sistema está destinado únicamente a crear y gestionar usuarios y roles?",
    "options": [
     "ORGADMIN",
     "SECURITYADMIN",
     "SYSADMIN",
     "USERADMIN"
    ],
-   "explanation": "USERADMIN administra usuarios y roles y nada más. SEGURIDADADMIN lo hereda y añade GRANTES DE MANAGE para el control global de las donaciones."
+   "explanation": "USERADMIN administra usuarios y roles, y nada más. SECURITYADMIN lo hereda y añade el privilegio MANAGE GRANTS para gestionar las concesiones de privilegios de forma global."
   },
   "SNOWPRO-T1-005": {
-   "stem": "¿Cuál es la edición más baja que soporta el enmascaramiento dinámico de datos?",
+   "stem": "¿Cuál es la edición mínima compatible con el enmascaramiento dinámico de datos?",
    "options": [
-    "Empresa",
-    "Estándar",
-    "Virtual Private Snowflake sólo",
-    "Crítica de negocios"
+    "Enterprise",
+    "Standard",
+    "Solo Virtual Private Snowflake",
+    "Business Critical"
    ],
-   "explanation": "Seguridad de nivel de columna, que incluye enmascaramiento dinámico de datos y tokenización externa, necesita Enterprise Edition o superior."
+   "explanation": "La seguridad a nivel de columna, que incluye el enmascaramiento dinámico de datos y la tokenización externa, requiere Enterprise Edition o superior."
   },
   "SNOWPRO-T1-006": {
    "stem": "Si nadie lo reutiliza, ¿cuánto tiempo se mantiene un resultado de consulta persistente?",
@@ -58,7 +58,7 @@
     "7 días",
     "48 horas"
    ],
-   "explanation": "Los resultados obtenidos caducan 24 horas después de la consulta se ejecuta. Cada reutilización se reinicia ese reloj, hasta 31 días desde la primera carrera."
+   "explanation": "Los resultados persistentes caducan 24 horas después de ejecutar la consulta. Cada reutilización reinicia ese plazo hasta un máximo de 31 días desde la primera ejecución."
   },
   "SNOWPRO-T1-007": {
    "stem": "¿Qué función convierte cada elemento de un array JSON en su propia fila de salida?",
@@ -73,22 +73,22 @@
   "SNOWPRO-T1-008": {
    "stem": "Un proveedor comparte una tabla con otra cuenta. ¿Qué datos se copian al consumidor?",
    "options": [
-    "Sólo microparticiones cambiadas",
-    "instantánea nocturna de la mesa",
-    "Mesa completa al consumidor",
-    "Nada es copiado"
+    "Solo las microparticiones modificadas",
+    "Una instantánea nocturna de la tabla",
+    "La tabla completa al consumidor",
+    "No se copia nada"
    ],
-   "explanation": "Datos seguros Compartir no copia nada. El consumidor lee los datos del proveedor a través de la capa de servicios de Snowflake y la tienda de metadatos."
+   "explanation": "Secure Data Sharing no copia nada. El consumidor lee los datos del proveedor mediante la capa de servicios y el almacén de metadatos de Snowflake."
   },
   "SNOWPRO-T1-009": {
-   "stem": "¿Cuál es el ajuste predeterminado ON_ERROR para un COPY de gran tamaño INTO ■table?",
+   "stem": "¿Cuál es la configuración predeterminada de ON_ERROR en una carga masiva COPY INTO <table>?",
    "options": [
     "ABORT_STATEMENT",
     "CONTINUE",
     "SKIP_FILE",
     "'SKIP_FILE_10%'"
    ],
-   "explanation": "Bulk COPY aborta toda la declaración sobre el primer error por defecto. Snowpipe predetermina a SKIP_FILE en lugar."
+   "explanation": "De forma predeterminada, COPY masivo cancela toda la instrucción al primer error. Snowpipe usa SKIP_FILE de forma predeterminada."
   },
   "SNOWPRO-T1-010": {
    "stem": "¿Cuántos datos no comprimidos tiene una micropartición única?",
@@ -101,54 +101,54 @@
    "explanation": "Cada micropartición tiene entre 50 y 500 MB de datos no comprimidos, almacenados comprimidos y por columna. 100 a 250 MB comprimido es el consejo para los archivos que carga, no el tamaño de la partición."
   },
   "SNOWPRO-T1-011": {
-   "stem": "¿Cuánto tiempo dura el período de seguridad de Fail para una mesa permanente?",
+   "stem": "¿Cuánto dura el período de Fail-safe de una tabla permanente?",
    "options": [
-    "Igualdad de viajes en el tiempo",
+    "Igual que Time Travel",
     "Hasta 90 días",
     "7 días, no configurable",
     "1 día, configurable"
    ],
-   "explanation": "Fail-safe es un período fijo de 7 días que comienza cuando el tiempo de retención termina. No puede ser cambiado."
+   "explanation": "Fail-safe es un período fijo de 7 días que comienza cuando termina la retención de Time Travel. No se puede modificar."
   },
   "SNOWPRO-T1-012": {
-   "stem": "¿Por cuánto tiempo COPY INTO mantiene cargas metadatos sobre qué archivos se carga en una tabla?",
+   "stem": "¿Durante cuánto tiempo conserva COPY INTO los metadatos de carga que indican qué archivos se cargaron en una tabla?",
    "options": [
     "14 días",
     "90 días",
     "24 horas",
     "64 días"
    ],
-   "explanation": "Los metadatos de carga de mesa duran 64 días, y así es como COPY salta los archivos que ya carga. Snowpipe mantiene sus propios metadatos durante 14 días por tubería."
+   "explanation": "Los metadatos de carga de una tabla se conservan durante 64 días, lo que permite a COPY omitir archivos que ya cargó. Snowpipe conserva sus propios metadatos durante 14 días por pipe."
   },
   "SNOWPRO-T1-013": {
-   "stem": "¿Snowflake recomienda que las jerarquías de rol personalizadas terminen en qué papel del sistema?",
+   "stem": "¿En qué rol del sistema recomienda Snowflake que terminen las jerarquías de roles personalizados?",
    "options": [
     "SYSADMIN",
     "ACCOUNTADMIN",
     "USERADMIN",
     "PUBLIC"
    ],
-   "explanation": "La implantación de roles personalizados hasta SYSADMIN permite a los administradores del sistema gestionar cada objeto que crean esos roles. Los roles fuera de esa cadena sólo pueden ser gestionados por un papel con GRANTS de GESTIÓN."
+   "explanation": "Agrupar los roles personalizados bajo SYSADMIN permite a los administradores del sistema gestionar los objetos que crean esos roles. Los roles ajenos a esa jerarquía solo pueden ser gestionados por un rol con MANAGE GRANTS."
   },
   "SNOWPRO-T1-014": {
-   "stem": "¿Qué aplica una política de enmascaramiento a una columna de cambio en el almacenamiento?",
+   "stem": "¿Qué cambia en el almacenamiento al aplicar una política de enmascaramiento a una columna?",
    "options": [
-    "Se mantiene una copia enmascarada",
-    "que no es nada",
-    "Los valores están cifrados de nuevo",
-    "Los valores se reescriben en carga"
+    "Se conserva una copia enmascarada",
+    "No cambia nada",
+    "Los valores se vuelven a cifrar",
+    "Los valores se reescriben durante la carga"
    ],
-   "explanation": "Las políticas de enmascaramiento dejan los datos almacenados como es. En el momento de la consulta, las condiciones de política deciden si cada usuario ve el valor real o una enmascarada."
+   "explanation": "Las políticas de enmascaramiento dejan los datos almacenados tal como están. Al consultar, las condiciones de la política determinan si cada usuario ve el valor real o uno enmascarado."
   },
   "SNOWPRO-T1-015": {
-   "stem": "En los tiempos pico muchos usuarios se colan para un almacén mientras cada consulta es pequeña. ¿Qué ayuda más?",
+   "stem": "En horas punta muchos usuarios esperan en la cola de un almacén, aunque cada consulta es pequeña. ¿Qué ayuda más?",
    "options": [
-    "Auto-suspendientes más largos",
-    "Una clave de agrupación",
-    "Multi-cluster autoescala",
-    "Un tamaño de almacén más grande"
+    "Un período de suspensión automática más largo",
+    "Una clave de agrupamiento",
+    "Escalado automático multiclúster",
+    "Un almacén de mayor tamaño"
    ],
-   "explanation": "La relación de muchos usuarios concurrentes es un problema de escalada, resuelto por un almacén de varios grupos. Un tamaño más grande acelera principalmente las grandes consultas individuales."
+   "explanation": "Las colas causadas por muchos usuarios concurrentes son un problema de escalado horizontal, que se resuelve con un almacén multiclúster. Un tamaño mayor acelera principalmente las consultas individuales grandes."
   },
   "SNOWPRO-T1-016": {
    "stem": "¿Cuándo se mueve un flujo de compensación hacia adelante?",

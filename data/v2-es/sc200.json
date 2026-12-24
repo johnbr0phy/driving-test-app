@@ -330,7 +330,7 @@
   "SC200-T1-033": {
    "stem": "Un especialista en búsqueda de amenazas ejecuta la siguiente consulta.\n\n$$\\begin{array}{l}\\texttt{let Seen = DeviceNetworkEvents}\\\\\\texttt{\\ \\ | where Timestamp between (ago(30d) .. ago(1d))}\\\\\\texttt{\\ \\ | distinct RemoteIP;}\\\\\\texttt{DeviceNetworkEvents}\\\\\\texttt{| where Timestamp > ago(1d)}\\\\\\texttt{| join kind=leftanti Seen on RemoteIP}\\\\\\texttt{| distinct RemoteIP}\\end{array}$$\n\n¿Qué direcciones devuelve?",
    "options": [
-    "IPs vistas sólo antes de ayer",
+    "IPs vistas únicamente antes del último día",
     "IPs vistos por primera vez en el último día",
     "IPs contactados todos los días de este mes",
     "IPs vistas en ambas ventanas"
@@ -838,7 +838,7 @@
     "Los trabajos agotan el tiempo de espera a los 15 minutos",
     "El lago solo conserva 15 minutos"
    ],
-   "explanation": "Los datos del nivel Data lake suelen poder consultarse hasta 15 minutos después de la ingesta. Por tanto, cerrar el intervalo antes evita perder filas que aún no están disponibles. El momento de inicio del trabajo y los límites de tiempo de espera son reglas distintas."
+   "explanation": "Los datos del nivel Data lake pueden tardar hasta 15 minutos desde la ingesta en estar disponibles para consultas. Por tanto, cerrar el intervalo antes evita perder filas que aún no están disponibles. El momento de inicio del trabajo y los límites de tiempo de espera son reglas distintas."
   },
   "SC200-T2-032": {
    "stem": "Un administrador quiere configurar todas las reglas ASR en modo Warn para que los usuarios puedan omitir un bloqueo cuando sea necesario. ¿Qué regla no admite Warn?",
@@ -1143,7 +1143,7 @@
    "explanation": "Set as behavior convierte las señales coincidentes en comportamientos conservados en BehaviorInfo y BehaviorEntities, fuera de la cola de alertas. Hide alert se aplica solo a alertas de Defender for Endpoint."
   },
   "SC200-D-012": {
-   "stem": "Un usuario puede haber descargado cientos de archivos de SharePoint Online y los compartió con una dirección externa. ¿Qué tabla mantiene estas actividades de aplicaciones de la nube?",
+   "stem": "Un usuario puede haber descargado cientos de archivos de SharePoint Online y haberlos compartido con una dirección externa. ¿Qué tabla mantiene estas actividades de aplicaciones de la nube?",
    "options": [
     "$\\texttt{CloudAppEvents}$",
     "$\\texttt{DeviceFileEvents}$",
@@ -1477,7 +1477,7 @@
    "explanation": "Un reenviador que no sea una VM de Azure debe tener el agente Azure Arc Connected Machine para aparecer como recurso de la regla de recopilación de datos. De lo contrario, no aparece en la lista de recursos."
   },
   "SC200-D-046": {
-   "stem": "Una regla programada para detectar ataques de difusión de contraseñas abre un incidente en cada ejecución y genera 30 incidentes diarios para la misma cuenta. El equipo quiere un solo incidente por cuenta atacada. ¿Qué debe cambiar el ingeniero?",
+   "stem": "Una regla programada para detectar ataques de pulverización de contraseñas (password spraying) abre un incidente en cada ejecución y genera 30 incidentes diarios para la misma cuenta. El equipo quiere un solo incidente por cuenta atacada. ¿Qué debe cambiar el ingeniero?",
    "options": [
     "Agrupar alertas por entidades coincidentes",
     "Agrupar todas las alertas en un solo incidente",
@@ -2109,7 +2109,7 @@
   "SC200-D-109": {
    "stem": "La interrupción automática de ataques contuvo un dispositivo crítico para el negocio durante un incidente de ransomware. El analista ha confirmado que se ha aplicado la corrección. ¿Qué debe hacer a continuación?",
    "options": [
-    "Retirarlo del servicio y volver a incorporarlo",
+    "Desincorporarlo de Defender for Endpoint y volver a incorporarlo",
     "Excluirlo de la interrupción de ataques",
     "Restringir la ejecución de aplicaciones en él",
     "Liberar el dispositivo"

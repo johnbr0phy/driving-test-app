@@ -18,7 +18,7 @@ const rows = families.flatMap((family) => specFile[family].map((row) => ({ famil
 const rowFor = (id) => rows.find((r) => r.id === id).row;
 
 // Every field the template reads. A misspelt field would be ignored silently, so it is refused here.
-const NATIONAL_PLUS_STATE_FIELDS = ['code', 'name', 'idBase', 'examLabel', 'fullName', 'total', 'general', 'passPct', 'passIsTarget', 'blueprint', 'statePapers', 'categoryLabels', 'vendor', 'sourceLine', 'passLine', 'trainingCovers', 'setNames', 'partNames', 'setCategories', 'generalWord', 'heroLead', 'testsHeading', 'note'];
+const NATIONAL_PLUS_STATE_FIELDS = ['code', 'name', 'idBase', 'examLabel', 'fullName', 'total', 'general', 'passPct', 'passIsTarget', 'blueprint', 'bank', 'statePapers', 'categoryLabels', 'vendor', 'sourceLine', 'passLine', 'trainingCovers', 'setNames', 'partNames', 'setCategories', 'generalWord', 'heroLead', 'testsHeading', 'note'];
 const STATE_ONLY_FIELDS = ['code', 'name', 'idBase', 'examLabel', 'fullName', 'questionIdPrefix', 'testCount', 'questionsPerTest', 'passPct', 'passIsTarget', 'blueprint', 'categoryLabels', 'sets', 'trainingSub', 'testsHeading', 'heroLead', 'heroDone', 'sourceLine', 'stateQuestions', 'note'];
 const STATE_ONLY = new Set(['notary']);
 
@@ -72,6 +72,17 @@ test('a state-only row must cover its blueprint with its sets', () => {
 test('a row whose blueprint does not add up to its total is refused', () => {
   const row = rowFor('insurance-va');
   assert.throws(() => stateVariantFromSpec('insurance', { ...row, total: row.total + 1 }), /blueprint sums/);
+});
+
+test('a bank larger than the form covers the same categories and never fewer questions', () => {
+  const row = rowFor('titleagent-nc');
+  const exam = stateVariantFromSpec('titleagent', row);
+  assert.equal(exam.questionsPerTest, row.total);
+  assert.equal(exam.trainingSets.reduce((n, set) => n + set.size, 0), Object.values(row.bank).reduce((a, b) => a + b, 0));
+  const [first] = Object.keys(row.blueprint);
+  assert.throws(() => stateVariantFromSpec('titleagent', { ...row, bank: { ...row.bank, [first]: row.blueprint[first] - 1 } }), /bank must hold/);
+  const { [first]: _, ...missing } = row.bank;
+  assert.throws(() => stateVariantFromSpec('titleagent', { ...row, bank: missing }), /bank must hold/);
 });
 
 test('spec rows are unique per state and their ID blocks are free', () => {

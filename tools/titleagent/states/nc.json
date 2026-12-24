@@ -813,5 +813,1009 @@
       "explanation": "If the general notice to creditors is not first published or posted within two years after the death, sales by the heirs are valid as to creditors. If it is, a sale made before the notice is void as to them.",
       "sourceQuestionId": "TIANC-TRF-007"
     }
+  },
+  {
+    "item": {
+      "type": "TITLEAGENT",
+      "state": "NC",
+      "questionId": "TIANC-XCLR-415",
+      "category": "taNCRights",
+      "question": "How long after a Chapter 7 petition can land the debtor inherits still become property of the estate?",
+      "optionA": "180 days",
+      "optionB": "30 days",
+      "optionC": "60 days",
+      "optionD": "1 year",
+      "correctAnswer": "A",
+      "correctIndex": 0,
+      "explanation": "In a Chapter 7 case, land the debtor becomes entitled to by will or inheritance within 180 days after the petition date joins the bankruptcy estate, so an examiner checks that date.",
+      "sourceQuestionId": "TIASC-CLR-015"
+    }
+  },
+  {
+    "nationalId": "TA-DES-001",
+    "overrides": {
+      "state": "NC",
+      "questionId": "TIANC-XDES-001",
+      "category": "taNCDescriptions",
+      "question": "What must a metes and bounds description do to be complete?",
+      "optionA": "Close at its point of beginning",
+      "optionB": "Name each adjoining owner",
+      "optionC": "State the total acreage",
+      "optionD": "Tie to a section corner",
+      "explanation": "The description starts at a point of beginning and traces the boundary lines, with a bearing and distance for each course, until it closes.",
+      "sourceQuestionId": "TA-DES-001"
+    }
+  },
+  {
+    "nationalId": "TA-DES-003",
+    "overrides": {
+      "state": "NC",
+      "questionId": "TIANC-XDES-003",
+      "category": "taNCDescriptions",
+      "sourceQuestionId": "TA-DES-003"
+    }
+  },
+  {
+    "nationalId": "TA-DES-004",
+    "overrides": {
+      "state": "NC",
+      "questionId": "TIANC-XDES-004",
+      "category": "taNCDescriptions",
+      "sourceQuestionId": "TA-DES-004"
+    }
+  },
+  {
+    "nationalId": "TA-DES-006",
+    "overrides": {
+      "state": "NC",
+      "questionId": "TIANC-XDES-006",
+      "category": "taNCDescriptions",
+      "question": "What are the columns of townships numbered east or west of a principal meridian called?",
+      "optionA": "Sections",
+      "optionB": "Baselines",
+      "optionC": "Ranges",
+      "optionD": "Tiers",
+      "correctAnswer": "C",
+      "correctIndex": 2,
+      "explanation": "Ranges are columns of townships numbered east or west of a principal meridian. Tiers are numbered north or south of a base line.",
+      "sourceQuestionId": "TA-DES-006"
+    }
+  },
+  {
+    "nationalId": "TA-DES-012",
+    "overrides": {
+      "state": "NC",
+      "questionId": "TIANC-XDES-012",
+      "category": "taNCTransfers",
+      "optionA": "Validity between the parties",
+      "optionB": "Notice to later buyers",
+      "optionC": "Proof that the price was paid",
+      "optionD": "Assurance of good title",
+      "correctAnswer": "B",
+      "correctIndex": 1,
+      "explanation": "Recording puts later buyers on notice of the deed. A deed is valid between the parties without recording, but an unrecorded deed may lose to a later buyer.",
+      "sourceQuestionId": "TA-DES-012"
+    }
+  },
+  {
+    "nationalId": "TA-DES-019",
+    "overrides": {
+      "state": "NC",
+      "questionId": "TIANC-XDES-019",
+      "category": "taNCPolicies",
+      "question": "A deed in the insured's chain was improperly notarized online. How does the 2021 ALTA owner's policy treat the title defect?",
+      "optionA": "Excluded unless the buyer was present",
+      "optionB": "Covered only by endorsement",
+      "optionC": "Covered, like any faulty notarization",
+      "optionD": "Excluded, since it was done online",
+      "explanation": "Covered Risk 2.a.iii. insures against a document that was not properly notarized, and it expressly includes remote online notarization.",
+      "sourceQuestionId": "TA-DES-019"
+    }
+  },
+  {
+    "nationalId": "TA-POL-003",
+    "overrides": {
+      "state": "NC",
+      "questionId": "TIANC-XPOL-003",
+      "category": "taNCTerms",
+      "sourceQuestionId": "TA-POL-003"
+    }
+  },
+  {
+    "nationalId": "TA-POL-006",
+    "overrides": {
+      "state": "NC",
+      "questionId": "TIANC-XPOL-006",
+      "category": "taNCTerms",
+      "question": "The gap exception in the 2021 ALTA commitment covers matters arising between the Commitment Date and:",
+      "optionA": "When the claim period ends",
+      "optionB": "When the contract is signed",
+      "optionC": "When the policy premium is paid",
+      "optionD": "When the Requirements are met",
+      "correctAnswer": "D",
+      "correctIndex": 3,
+      "explanation": "The bracketed first exception in Schedule B, Part II covers matters that first appear or attach after the Commitment Date and before the Requirements are met.",
+      "sourceQuestionId": "TA-POL-006"
+    }
+  },
+  {
+    "nationalId": "TA-POL-008",
+    "overrides": {
+      "state": "NC",
+      "questionId": "TIANC-XPOL-008",
+      "category": "taNCTerms",
+      "sourceQuestionId": "TA-POL-008"
+    }
+  },
+  {
+    "nationalId": "TA-POL-010",
+    "overrides": {
+      "state": "NC",
+      "questionId": "TIANC-XPOL-010",
+      "category": "taNCPolicies",
+      "question": "For which list does the 2021 ALTA owner's policy form supply no model items?",
+      "optionA": "Covered Risks",
+      "optionB": "Conditions",
+      "optionC": "Exclusions",
+      "optionD": "Exceptions",
+      "correctAnswer": "D",
+      "correctIndex": 3,
+      "explanation": "The 2021 ALTA policies contain no model exceptions, so Schedule B is filled in for each property. The exclusions are printed in the form.",
+      "sourceQuestionId": "TA-POL-010"
+    }
+  },
+  {
+    "nationalId": "TA-POL-011",
+    "overrides": {
+      "state": "NC",
+      "questionId": "TIANC-XPOL-011",
+      "category": "taNCPolicies",
+      "sourceQuestionId": "TA-POL-011"
+    }
+  },
+  {
+    "nationalId": "TA-POL-012",
+    "overrides": {
+      "state": "NC",
+      "questionId": "TIANC-XPOL-012",
+      "category": "taNCPolicies",
+      "question": "An insured house already broke a zoning rule at closing. When does the 2021 ALTA owner's policy cover it?",
+      "optionA": "When the violation lowers the value",
+      "optionB": "When a survey showed the violation",
+      "optionC": "When a notice of violation was recorded",
+      "optionD": "When the seller hid the violation",
+      "correctAnswer": "C",
+      "correctIndex": 2,
+      "explanation": "Exclusion 1 removes building and zoning laws, but Covered Risk 5 still applies to the extent the authority described the violation in an Enforcement Notice, a recorded document.",
+      "sourceQuestionId": "TA-POL-012"
+    }
+  },
+  {
+    "nationalId": "TA-POL-013",
+    "overrides": {
+      "state": "NC",
+      "questionId": "TIANC-XPOL-013",
+      "category": "taNCPolicies",
+      "question": "A 1940 deed listed in Schedule B holds a racial covenant and a driveway easement. What does the 2021 ALTA policy except?",
+      "optionA": "Both terms",
+      "optionB": "Covenant only",
+      "optionC": "Neither term",
+      "optionD": "Easement only",
+      "correctAnswer": "D",
+      "correctIndex": 3,
+      "explanation": "Schedule B treats an illegal discriminatory covenant as if it were redacted. Only the remaining provisions of the document are excepted from coverage.",
+      "sourceQuestionId": "TA-POL-013"
+    }
+  },
+  {
+    "nationalId": "TA-POL-014",
+    "overrides": {
+      "state": "NC",
+      "questionId": "TIANC-XPOL-014",
+      "category": "taNCPolicies",
+      "question": "Before closing, a buyer agreed that a neighbor's shed could stay on the lot. How does the 2021 ALTA owner's policy treat a later dispute?",
+      "optionA": "Excluded, whether or not it was recorded",
+      "optionB": "Covered, as an encroachment",
+      "optionC": "Covered, unless a survey showed it",
+      "optionD": "Excluded only if it was recorded",
+      "correctAnswer": "A",
+      "correctIndex": 0,
+      "explanation": "Exclusion 3.a. removes matters created, suffered, assumed or agreed to by the Insured Claimant. It has no condition about recording.",
+      "sourceQuestionId": "TA-POL-014"
+    }
+  },
+  {
+    "nationalId": "TA-POL-015",
+    "overrides": {
+      "state": "NC",
+      "questionId": "TIANC-XPOL-015",
+      "category": "taNCPolicies",
+      "question": "A buyer stays silent about a recorded lien that the insurer's search missed. Does the 2021 ALTA known-matters exclusion apply?",
+      "optionA": "No, because liens are never excluded",
+      "optionB": "Yes, because she knew of the lien",
+      "optionC": "No, because the lien was recorded",
+      "optionD": "Yes, because she stayed silent",
+      "explanation": "Exclusion 3.b. applies only to a matter that was not known to the insurer and not recorded in the Public Records, but was known to the insured and not disclosed in writing.",
+      "sourceQuestionId": "TA-POL-015"
+    }
+  },
+  {
+    "nationalId": "TA-POL-017",
+    "overrides": {
+      "state": "NC",
+      "questionId": "TIANC-XPOL-017",
+      "category": "taNCPolicies",
+      "question": "On a $300,000 2021 ALTA owner's policy, the insurer pays a $40,000 loss and $15,000 in attorneys' fees. How much insurance remains?",
+      "optionA": "$245,000",
+      "optionB": "$260,000",
+      "optionC": "$285,000",
+      "optionD": "$300,000",
+      "correctAnswer": "B",
+      "correctIndex": 1,
+      "explanation": "Condition 10 reduces the Amount of Insurance by payments under the policy, except costs, attorneys' fees and expenses. $300,000 - $40,000 = $260,000.",
+      "sourceQuestionId": "TA-POL-017"
+    }
+  },
+  {
+    "nationalId": "TA-POL-020",
+    "overrides": {
+      "state": "NC",
+      "questionId": "TIANC-XPOL-020",
+      "category": "taNCPolicies",
+      "question": "An insured owner sells the land. In which case does her 2021 ALTA owner's policy stay in force for her?",
+      "optionA": "The buyer takes an assignment of the policy",
+      "optionB": "The sale closes within two years of the policy",
+      "optionC": "She holds the buyer's purchase money mortgage",
+      "optionD": "The buyer orders no new owner's policy",
+      "correctAnswer": "C",
+      "correctIndex": 2,
+      "explanation": "Coverage continues for a seller who owns an obligation secured by a purchase money mortgage from the buyer. The policy does not continue in favor of someone who acquires the Title and is not the Insured.",
+      "sourceQuestionId": "TA-POL-020"
+    }
+  },
+  {
+    "nationalId": "TA-POL-021",
+    "overrides": {
+      "state": "NC",
+      "questionId": "TIANC-XPOL-021",
+      "category": "taNCPolicies",
+      "sourceQuestionId": "TA-POL-021"
+    }
+  },
+  {
+    "nationalId": "TA-POL-024",
+    "overrides": {
+      "state": "NC",
+      "questionId": "TIANC-XPOL-024",
+      "category": "taNCPolicies",
+      "question": "Construction starts after the Date of Policy. When does the 2021 ALTA loan policy insure the mortgage's priority over the resulting contractor liens?",
+      "optionA": "When the borrower is also the builder",
+      "optionB": "When the owner signs a lien waiver",
+      "optionC": "When the insured loan helps pay for the work",
+      "optionD": "When the liens are filed after 90 days",
+      "correctAnswer": "C",
+      "correctIndex": 2,
+      "explanation": "Covered Risk 11.a. protects each loan advance against statutory liens for labor or materials. One covered case is construction financed, in whole or in part, by the insured loan.",
+      "sourceQuestionId": "TA-POL-024"
+    }
+  },
+  {
+    "nationalId": "TA-POL-025",
+    "overrides": {
+      "state": "NC",
+      "questionId": "TIANC-XPOL-025",
+      "category": "taNCPolicies",
+      "question": "A 2021 ALTA loan policy insures $200,000. The lender is owed $150,000, and a covered defect cuts the title's value by $170,000. What is the most owed?",
+      "optionA": "$150,000",
+      "optionB": "$170,000",
+      "optionC": "$200,000",
+      "optionD": "$320,000",
+      "explanation": "Condition 8.a. limits liability to the least of several amounts. The Indebtedness, $150,000 here, is one of them and falls as the loan is repaid.",
+      "sourceQuestionId": "TA-POL-025"
+    }
+  },
+  {
+    "nationalId": "TA-POL-026",
+    "overrides": {
+      "state": "NC",
+      "questionId": "TIANC-XPOL-026",
+      "category": "taNCPolicies",
+      "question": "A lender voluntarily releases its insured mortgage and takes a new one. What happens to its 2021 ALTA loan policy?",
+      "optionA": "It stays, at half the amount",
+      "optionB": "It moves to the new mortgage",
+      "optionC": "Its coverage ends with the release",
+      "optionD": "It runs until the note matures",
+      "correctAnswer": "C",
+      "correctIndex": 2,
+      "explanation": "Condition 10 says the voluntary satisfaction or release of the Insured Mortgage ends the insurer's liability, except as Condition 2 provides.",
+      "sourceQuestionId": "TA-POL-026"
+    }
+  },
+  {
+    "nationalId": "TA-POL-027",
+    "overrides": {
+      "state": "NC",
+      "questionId": "TIANC-XPOL-027",
+      "category": "taNCPolicies",
+      "question": "A court voids an insured mortgage because the loan was usurious. How does the 2021 ALTA loan policy treat the lender's loss?",
+      "optionA": "Excluded from coverage",
+      "optionB": "Covered up to the legal rate",
+      "optionC": "Excluded only if the lender knew",
+      "optionD": "Covered as an invalid lien",
+      "correctAnswer": "A",
+      "correctIndex": 0,
+      "explanation": "Exclusion 5 removes the mortgage's invalidity or unenforceability when it is based on usury law or Consumer Protection Law. It does not depend on what the lender knew.",
+      "sourceQuestionId": "TA-POL-027"
+    }
+  },
+  {
+    "nationalId": "TA-POL-028",
+    "overrides": {
+      "state": "NC",
+      "questionId": "TIANC-XPOL-028",
+      "category": "taNCPolicies",
+      "question": "Besides paying the policy amount, how may the insurer end its liability on a 2021 ALTA loan policy claim?",
+      "optionA": "Return the premium",
+      "optionB": "Buy the insured debt",
+      "optionC": "Make the borrower's payments",
+      "optionD": "Name a new insured lender",
+      "correctAnswer": "B",
+      "correctIndex": 1,
+      "explanation": "Condition 7.a. lets the insurer purchase the Indebtedness for its amount on the purchase date. The lender then assigns the debt and mortgage to it.",
+      "sourceQuestionId": "TA-POL-028"
+    }
+  },
+  {
+    "nationalId": "TA-POL-029",
+    "overrides": {
+      "state": "NC",
+      "questionId": "TIANC-XPOL-029",
+      "category": "taNCPolicies",
+      "question": "An investor holds an insured mortgage by an assignment shown in Schedule A. The assignment proves void. What does the 2021 ALTA loan policy do?",
+      "optionA": "Covers only the original lender",
+      "optionB": "Covers it once the borrower defaults",
+      "optionC": "Excludes assignment defects",
+      "optionD": "Covers the investor's loss",
+      "correctAnswer": "D",
+      "correctIndex": 3,
+      "explanation": "Covered Risk 12 insures against the invalidity of an assignment shown in Schedule A, and its failure to vest title to the mortgage in the named assignee.",
+      "sourceQuestionId": "TA-POL-029"
+    }
+  },
+  {
+    "nationalId": "TA-POL-030",
+    "overrides": {
+      "state": "NC",
+      "questionId": "TIANC-XPOL-030",
+      "category": "taNCPolicies",
+      "question": "An endorsement conflicts with a printed condition of a 2021 ALTA policy. Which one controls?",
+      "optionA": "Commitment",
+      "optionB": "Endorsement",
+      "optionC": "Earlier of the two",
+      "optionD": "Printed condition",
+      "explanation": "Condition 14.b. says that if an endorsement conflicts with a policy term, the endorsement controls. Any amendment must be by a written endorsement issued by the Company.",
+      "sourceQuestionId": "TA-POL-030"
+    }
+  },
+  {
+    "nationalId": "TA-POL-037",
+    "overrides": {
+      "state": "NC",
+      "questionId": "TIANC-XPOL-037",
+      "category": "taNCPolicies",
+      "question": "A past deed was signed under an expired power of attorney. How does the 2021 ALTA owner's policy treat a resulting title defect?",
+      "optionA": "Standard exception",
+      "optionB": "Matter needing an endorsement",
+      "optionC": "Exclusion for known matters",
+      "optionD": "Covered risk",
+      "correctAnswer": "D",
+      "correctIndex": 3,
+      "sourceQuestionId": "TA-POL-037"
+    }
+  },
+  {
+    "nationalId": "TA-POL-039",
+    "overrides": {
+      "state": "NC",
+      "questionId": "TIANC-XPOL-039",
+      "category": "taNCPolicies",
+      "question": "An insured settles a claim for $10,000 after the insurer agrees by phone. What does the 2021 ALTA owner's policy owe for the settlement?",
+      "optionA": "$10,000, as the insurer consented",
+      "optionB": "Nothing, as consent must be written",
+      "optionC": "$5,000, as the consent was oral",
+      "optionD": "$10,000, if paid within 30 days",
+      "correctAnswer": "B",
+      "correctIndex": 1,
+      "explanation": "Condition 9.c. says the Company is not liable for liability the Insured voluntarily assumes in settling a claim without the Company's prior written consent.",
+      "sourceQuestionId": "TA-POL-039"
+    }
+  },
+  {
+    "nationalId": "TA-POL-040",
+    "overrides": {
+      "state": "NC",
+      "questionId": "TIANC-XPOL-040",
+      "category": "taNCPolicies",
+      "sourceQuestionId": "TA-POL-040"
+    }
+  },
+  {
+    "item": {
+      "type": "TITLEAGENT",
+      "state": "NC",
+      "questionId": "TIANC-XPOL-327",
+      "category": "taNCPolicies",
+      "question": "Which loss is subject to a deductible under the 2021 ALTA Homeowner's Policy?",
+      "optionA": "A shed removed because it sits on an easement",
+      "optionB": "A garage damaged by an easement holder's work",
+      "optionC": "A lawn damaged by a new oil or gas well",
+      "optionD": "A deck ordered removed for lack of a permit",
+      "correctAnswer": "D",
+      "correctIndex": 3,
+      "explanation": "Covered Risk 18, removal of a structure built without a permit, carries a deductible and a maximum dollar limit. So do Covered Risks 16 and 19, and Covered Risk 21 when the encroaching structure is a boundary wall or fence, but not the easement and mineral risks.",
+      "sourceQuestionId": "TIAPA-POL-027"
+    }
+  },
+  {
+    "item": {
+      "type": "TITLEAGENT",
+      "state": "NC",
+      "questionId": "TIANC-XPOL-409",
+      "category": "taNCPolicies",
+      "question": "A title insurer removes a covered lien by reasonable litigation. What does it owe the owner for a sale lost meanwhile?",
+      "optionA": "Nothing, if it had offered to settle",
+      "optionB": "Nothing, once the lien is removed",
+      "optionC": "The profit lost on that sale",
+      "optionD": "The land's drop in value meanwhile",
+      "correctAnswer": "B",
+      "correctIndex": 1,
+      "explanation": "Under the 2021 ALTA owner's policy, an insurer that removes the insured matter in a reasonable manner has fully performed. It is not liable for loss the matter caused.",
+      "sourceQuestionId": "TIASC-POL-009"
+    }
+  },
+  {
+    "item": {
+      "type": "TITLEAGENT",
+      "state": "NC",
+      "questionId": "TIANC-XPOL-410",
+      "category": "taNCPolicies",
+      "question": "An insured owner sells by general warranty deed. What happens to coverage under her 2021 ALTA owner's policy?",
+      "optionA": "It passes from her to the buyer",
+      "optionB": "It goes on for both her and the buyer",
+      "optionC": "It goes on for her, but not the buyer",
+      "optionD": "It ends for both her and the buyer",
+      "correctAnswer": "C",
+      "correctIndex": 2,
+      "explanation": "Coverage continues while the Insured is liable on warranties given when conveying the title. It does not pass to the buyer.",
+      "sourceQuestionId": "TIASC-POL-010"
+    }
+  },
+  {
+    "item": {
+      "type": "TITLEAGENT",
+      "state": "NC",
+      "questionId": "TIANC-XPOL-411",
+      "category": "taNCPolicies",
+      "question": "How does the 2021 ALTA owner's policy treat a lien on the seller recorded after the Date of Policy, before the deed?",
+      "optionA": "Covered, with no endorsement needed",
+      "optionB": "Covered, if a gap endorsement was bought",
+      "optionC": "Excluded, as it arose after the policy date",
+      "optionD": "Excluded, unless the seller hid it",
+      "correctAnswer": "A",
+      "correctIndex": 0,
+      "explanation": "Covered Risk 10 covers a lien recorded after the Date of Policy and before the deed is recorded. The exclusion for later matters does not limit that coverage.",
+      "sourceQuestionId": "TIASC-POL-011"
+    }
+  },
+  {
+    "item": {
+      "type": "TITLEAGENT",
+      "state": "NC",
+      "questionId": "TIANC-XPOL-412",
+      "category": "taNCTerms",
+      "question": "An insurer quietly ends an agency but leaves its sign up. How may the agent still bind it to a customer?",
+      "optionA": "By apparent authority",
+      "optionB": "By implied authority",
+      "optionC": "By express authority",
+      "optionD": "By ratified authority",
+      "correctAnswer": "A",
+      "correctIndex": 0,
+      "explanation": "Apparent authority arises when the principal leads a third party to believe the agent can bind it, even though the agent has no actual authority.",
+      "sourceQuestionId": "TIASC-POL-012"
+    }
+  },
+  {
+    "item": {
+      "type": "TITLEAGENT",
+      "state": "NC",
+      "questionId": "TIANC-XPOL-413",
+      "category": "taNCTerms",
+      "question": "An insurer learns of a misstatement but keeps the policy in force. What defeats a later denial?",
+      "optionA": "Rescission",
+      "optionB": "Subrogation",
+      "optionC": "Concealment",
+      "optionD": "Waiver",
+      "correctAnswer": "D",
+      "correctIndex": 3,
+      "explanation": "An insurer that could have cancelled when it learned of the misrepresentation, but did not, may be held to have waived its right to object.",
+      "sourceQuestionId": "TIASC-POL-013"
+    }
+  },
+  {
+    "nationalId": "TA-PRI-003",
+    "overrides": {
+      "state": "NC",
+      "questionId": "TIANC-XPRI-003",
+      "category": "taNCTerms",
+      "sourceQuestionId": "TA-PRI-003"
+    }
+  },
+  {
+    "nationalId": "TA-PRI-004",
+    "overrides": {
+      "state": "NC",
+      "questionId": "TIANC-XPRI-004",
+      "category": "taNCTerms",
+      "question": "What does the 2021 ALTA owner's policy call itself?",
+      "optionA": "Warranty of marketability",
+      "optionB": "Certificate of ownership",
+      "optionC": "Contract of indemnity",
+      "optionD": "Guarantee of title",
+      "correctAnswer": "C",
+      "correctIndex": 2,
+      "explanation": "Condition 8 says the policy is a contract of indemnity against actual monetary loss or damage. The insured must have suffered loss from a matter insured against.",
+      "sourceQuestionId": "TA-PRI-004"
+    }
+  },
+  {
+    "nationalId": "TA-PRI-006",
+    "overrides": {
+      "state": "NC",
+      "questionId": "TIANC-XPRI-006",
+      "category": "taNCTerms",
+      "sourceQuestionId": "TA-PRI-006"
+    }
+  },
+  {
+    "nationalId": "TA-PRI-007",
+    "overrides": {
+      "state": "NC",
+      "questionId": "TIANC-XPRI-007",
+      "category": "taNCTerms",
+      "question": "The premium and the insurer's promise to pay losses together satisfy which contract element?",
+      "optionA": "Consideration",
+      "optionB": "Capacity",
+      "optionC": "Mutual assent",
+      "optionD": "Legality",
+      "correctAnswer": "A",
+      "correctIndex": 0,
+      "explanation": "Consideration is the bargained-for exchange: the insured pays premiums and the insurer promises to compensate losses. Offer and acceptance, legality and capacity are the other elements.",
+      "sourceQuestionId": "TA-PRI-007"
+    }
+  },
+  {
+    "nationalId": "TA-PRI-008",
+    "overrides": {
+      "state": "NC",
+      "questionId": "TIANC-XPRI-008",
+      "category": "taNCTerms",
+      "sourceQuestionId": "TA-PRI-008"
+    }
+  },
+  {
+    "nationalId": "TA-PRI-010",
+    "overrides": {
+      "state": "NC",
+      "questionId": "TIANC-XPRI-010",
+      "category": "taNCTerms",
+      "sourceQuestionId": "TA-PRI-010"
+    }
+  },
+  {
+    "nationalId": "TA-PRI-014",
+    "overrides": {
+      "state": "NC",
+      "questionId": "TIANC-XPRI-014",
+      "category": "taNCTerms",
+      "question": "An issuing agent loses a buyer's escrow deposit. Under the 2021 ALTA commitment, was it then acting for the insurer?",
+      "optionA": "No, unless the buyer had a commitment",
+      "optionB": "No, as escrow is outside that agency",
+      "optionC": "Yes, as it also issues the policy",
+      "optionD": "Yes, if the premium was in the deposit",
+      "sourceQuestionId": "TA-PRI-014"
+    }
+  },
+  {
+    "nationalId": "TA-PRI-016",
+    "overrides": {
+      "state": "NC",
+      "questionId": "TIANC-XPRI-016",
+      "category": "taNCTerms",
+      "sourceQuestionId": "TA-PRI-016"
+    }
+  },
+  {
+    "nationalId": "TA-PRI-019",
+    "overrides": {
+      "state": "NC",
+      "questionId": "TIANC-XPRI-019",
+      "category": "taNCTerms",
+      "sourceQuestionId": "TA-PRI-019"
+    }
+  },
+  {
+    "nationalId": "TA-PRO-001",
+    "overrides": {
+      "state": "NC",
+      "questionId": "TIANC-XPRO-001",
+      "category": "taNCRights",
+      "question": "Which term names annual crops, which the law treats as personal property rather than land?",
+      "optionA": "Emblements",
+      "optionB": "Fixtures",
+      "optionC": "Accretions",
+      "optionD": "Appurtenances",
+      "explanation": "Emblements are annual crops and are considered personal property. A fixture is an object so affixed to the land that it counts as part of the real property.",
+      "sourceQuestionId": "TA-PRO-001"
+    }
+  },
+  {
+    "nationalId": "TA-PRO-003",
+    "overrides": {
+      "state": "NC",
+      "questionId": "TIANC-XPRO-003",
+      "category": "taNCOwnership",
+      "sourceQuestionId": "TA-PRO-003"
+    }
+  },
+  {
+    "nationalId": "TA-PRO-004",
+    "overrides": {
+      "state": "NC",
+      "questionId": "TIANC-XPRO-004",
+      "category": "taNCOwnership",
+      "optionA": "Life estate pur autre vie",
+      "optionB": "Fee simple determinable",
+      "optionC": "Fee simple absolute",
+      "optionD": "Remainder in fee",
+      "correctAnswer": "B",
+      "correctIndex": 1,
+      "explanation": "Words such as 'so long as' create a fee simple determinable, which ends automatically when the use stops. The examiner must note that ownership may end.",
+      "sourceQuestionId": "TA-PRO-004"
+    }
+  },
+  {
+    "nationalId": "TA-PRO-005",
+    "overrides": {
+      "state": "NC",
+      "questionId": "TIANC-XPRO-005",
+      "category": "taNCOwnership",
+      "optionA": "Life tenants",
+      "optionB": "Tenants by the entirety",
+      "optionC": "Tenants in common",
+      "optionD": "Joint tenants with survivorship",
+      "correctAnswer": "C",
+      "correctIndex": 2,
+      "explanation": "Tenants in common have no right of survivorship, so each share passes by will or inheritance. With a right of survivorship, a joint tenant's share passes to the survivors.",
+      "sourceQuestionId": "TA-PRO-005"
+    }
+  },
+  {
+    "nationalId": "TA-PRO-009",
+    "overrides": {
+      "state": "NC",
+      "questionId": "TIANC-XPRO-009",
+      "category": "taNCTransfers",
+      "question": "Which deed's covenants protect a buyer against claims that arose before the seller owned the land?",
+      "optionA": "Quitclaim deed",
+      "optionB": "General warranty deed",
+      "optionC": "Special warranty deed",
+      "optionD": "Deed without covenants",
+      "correctAnswer": "B",
+      "correctIndex": 1,
+      "explanation": "A general warranty deed has express covenants of good title and right to possession. A special warranty deed protects only against claims arising during the grantor's ownership.",
+      "sourceQuestionId": "TA-PRO-009"
+    }
+  },
+  {
+    "nationalId": "TA-PRO-010",
+    "overrides": {
+      "state": "NC",
+      "questionId": "TIANC-XPRO-010",
+      "category": "taNCTransfers",
+      "sourceQuestionId": "TA-PRO-010"
+    }
+  },
+  {
+    "nationalId": "TA-PRO-012",
+    "overrides": {
+      "state": "NC",
+      "questionId": "TIANC-XPRO-012",
+      "category": "taNCTransfers",
+      "sourceQuestionId": "TA-PRO-012"
+    }
+  },
+  {
+    "nationalId": "TA-PRO-016",
+    "overrides": {
+      "state": "NC",
+      "questionId": "TIANC-XPRO-016",
+      "category": "taNCTransfers",
+      "sourceQuestionId": "TA-PRO-016"
+    }
+  },
+  {
+    "nationalId": "TA-PRO-017",
+    "overrides": {
+      "state": "NC",
+      "questionId": "TIANC-XPRO-017",
+      "category": "taNCTransfers",
+      "sourceQuestionId": "TA-PRO-017"
+    }
+  },
+  {
+    "nationalId": "TA-PRO-019",
+    "overrides": {
+      "state": "NC",
+      "questionId": "TIANC-XPRO-019",
+      "category": "taNCTransfers",
+      "question": "Which document shows that a probate court gave an executor authority to act for the estate?",
+      "optionA": "Affidavit of heirship",
+      "optionB": "Letters testamentary",
+      "optionC": "Final account of the estate",
+      "optionD": "Certified copy of the will",
+      "correctAnswer": "B",
+      "correctIndex": 1,
+      "explanation": "Letters testamentary are legal proof of the executor's authority over the estate's property. An examiner needs the fiduciary's authority to act shown before relying on an executor's deed.",
+      "sourceQuestionId": "TA-PRO-019"
+    }
+  },
+  {
+    "nationalId": "TA-PRO-020",
+    "overrides": {
+      "state": "NC",
+      "questionId": "TIANC-XPRO-020",
+      "category": "taNCTransfers",
+      "sourceQuestionId": "TA-PRO-020"
+    }
+  },
+  {
+    "nationalId": "TA-PRO-025",
+    "overrides": {
+      "state": "NC",
+      "questionId": "TIANC-XPRO-025",
+      "category": "taNCOwnership",
+      "sourceQuestionId": "TA-PRO-025"
+    }
+  },
+  {
+    "nationalId": "TA-PRO-031",
+    "overrides": {
+      "state": "NC",
+      "questionId": "TIANC-XPRO-031",
+      "category": "taNCTransfers",
+      "sourceQuestionId": "TA-PRO-031"
+    }
+  },
+  {
+    "item": {
+      "type": "TITLEAGENT",
+      "state": "NC",
+      "questionId": "TIANC-XPROP-417",
+      "category": "taNCDescriptions",
+      "question": "An old deed gives a boundary line as 10 chains. How long is it?",
+      "optionA": "165 feet",
+      "optionB": "330 feet",
+      "optionC": "660 feet",
+      "optionD": "1,000 feet",
+      "correctAnswer": "C",
+      "correctIndex": 2,
+      "explanation": "A surveyor's chain is 66 feet, so 10 x 66 = 660 feet. A rod is 16.5 feet, a quarter of a chain.",
+      "sourceQuestionId": "TIASC-PROP-017"
+    }
+  },
+  {
+    "item": {
+      "type": "TITLEAGENT",
+      "state": "NC",
+      "questionId": "TIANC-XPROP-418",
+      "category": "taNCDescriptions",
+      "question": "Measured clockwise from north, what is the direction of the call S 30° E?",
+      "optionA": "150 degrees",
+      "optionB": "120 degrees",
+      "optionC": "210 degrees",
+      "optionD": "330 degrees",
+      "correctAnswer": "A",
+      "correctIndex": 0,
+      "explanation": "The call starts at south, which is 180 degrees, and turns 30 degrees toward east: 180 - 30 = 150 degrees.",
+      "sourceQuestionId": "TIASC-PROP-018"
+    }
+  },
+  {
+    "nationalId": "TA-SRC-011",
+    "overrides": {
+      "state": "NC",
+      "questionId": "TIANC-XSRC-011",
+      "category": "taNCRights",
+      "question": "A buyer closes while a lis pendens is on record, and the seller then loses the suit. How does the buyer take the land?",
+      "optionA": "Free of the suit, as a nonparty",
+      "optionB": "Bound by the outcome of the suit",
+      "optionC": "Free of the suit, if full price was paid",
+      "optionD": "Bound only with actual knowledge",
+      "correctAnswer": "B",
+      "correctIndex": 1,
+      "explanation": "A lis pendens gives notice of pending litigation affecting title. It warns everyone that interests acquired during the suit are subject to its outcome.",
+      "sourceQuestionId": "TA-SRC-011"
+    }
+  },
+  {
+    "nationalId": "TA-SRC-013",
+    "overrides": {
+      "state": "NC",
+      "questionId": "TIANC-XSRC-013",
+      "category": "taNCRights",
+      "sourceQuestionId": "TA-SRC-013"
+    }
+  },
+  {
+    "nationalId": "TA-SRC-017",
+    "overrides": {
+      "state": "NC",
+      "questionId": "TIANC-XSRC-017",
+      "category": "taNCRights",
+      "sourceQuestionId": "TA-SRC-017"
+    }
+  },
+  {
+    "nationalId": "TA-SRC-023",
+    "overrides": {
+      "state": "NC",
+      "questionId": "TIANC-XSRC-023",
+      "category": "taNCTransfers",
+      "question": "An heir and a buyer each claim to own the same parcel. Which court action settles who owns it?",
+      "optionA": "Quiet title action",
+      "optionB": "Partition action",
+      "optionC": "Foreclosure action",
+      "optionD": "Interpleader action",
+      "correctAnswer": "A",
+      "correctIndex": 0,
+      "explanation": "A quiet title action is a special proceeding to determine who owns real property. Partition divides land that co-owners already hold.",
+      "sourceQuestionId": "TA-SRC-023"
+    }
+  },
+  {
+    "nationalId": "TA-SRC-026",
+    "overrides": {
+      "state": "NC",
+      "questionId": "TIANC-XSRC-026",
+      "category": "taNCTerms",
+      "question": "Which deed is usually used to remove a cloud on title, such as a possible claim by a former owner?",
+      "optionA": "Special warranty deed",
+      "optionB": "Deed of trust",
+      "optionC": "General warranty deed",
+      "optionD": "Quitclaim deed",
+      "correctAnswer": "D",
+      "correctIndex": 3,
+      "explanation": "A cloud is an outstanding claim that would impair the owner's title if valid. A quitclaim deed is usually reserved for removing one; a quiet title action can also lift it.",
+      "sourceQuestionId": "TA-SRC-026"
+    }
+  },
+  {
+    "item": {
+      "type": "TITLEAGENT",
+      "state": "NC",
+      "questionId": "TIANC-XSRC-205",
+      "category": "taNCDescriptions",
+      "question": "A deed conveys the NW 1/4 of the SE 1/4 of a standard section. About how many acres is that?",
+      "optionA": "40",
+      "optionB": "20",
+      "optionC": "80",
+      "optionD": "160",
+      "correctAnswer": "A",
+      "correctIndex": 0,
+      "explanation": "A section holds about 640 acres, so a quarter section is 160 acres and a quarter of that is 40 acres.",
+      "sourceQuestionId": "TIAFL-SRC-005"
+    }
+  },
+  {
+    "item": {
+      "type": "TITLEAGENT",
+      "state": "NC",
+      "questionId": "TIANC-XSRC-206",
+      "category": "taNCDescriptions",
+      "question": "In the federal rectangular survey, section 1 lies in which corner of a township?",
+      "optionA": "Northwest",
+      "optionB": "Southeast",
+      "optionC": "Northeast",
+      "optionD": "Southwest",
+      "correctAnswer": "C",
+      "correctIndex": 2,
+      "explanation": "Federal law numbers the sections from the northeast section, then west and east alternately until all 36 are numbered.",
+      "sourceQuestionId": "TIAFL-SRC-006"
+    }
+  },
+  {
+    "item": {
+      "type": "TITLEAGENT",
+      "state": "NC",
+      "questionId": "TIANC-XSRC-207",
+      "category": "taNCDescriptions",
+      "question": "A legal description uses \"Government Lot 3.\" What does that tell the examiner about the lot?",
+      "optionA": "It is exactly 40 acres",
+      "optionB": "It is not an aliquot part",
+      "optionC": "The government still owns it",
+      "optionD": "It lies inside a city plat",
+      "correctAnswer": "B",
+      "correctIndex": 1,
+      "explanation": "A government lot is a numbered part of a section that is not described as an aliquot part. Its acreage varies from that of regular subdivisions.",
+      "sourceQuestionId": "TIAFL-SRC-007"
+    }
+  },
+  {
+    "item": {
+      "type": "TITLEAGENT",
+      "state": "NC",
+      "questionId": "TIANC-XSRC-320",
+      "category": "taNCRights",
+      "question": "Which IRS certificate frees one parcel from a tax lien that stays on the owner's other property?",
+      "optionA": "Discharge",
+      "optionB": "Release",
+      "optionC": "Nonattachment",
+      "optionD": "Subordination",
+      "correctAnswer": "A",
+      "correctIndex": 0,
+      "explanation": "A certificate of discharge removes part of the property from a federal tax lien. A release ends the whole lien once the tax is paid, unenforceable or bonded, and subordination only changes its rank.",
+      "sourceQuestionId": "TIAPA-SRC-020"
+    }
+  },
+  {
+    "item": {
+      "type": "TITLEAGENT",
+      "state": "NC",
+      "questionId": "TIANC-XSRC-341",
+      "category": "taNCRights",
+      "question": "A senior mortgage foreclosure removes a junior federal tax lien. If local law gives no redemption period, how long may the IRS redeem?",
+      "optionA": "30 days",
+      "optionB": "120 days",
+      "optionC": "180 days",
+      "optionD": "1 year",
+      "correctAnswer": "B",
+      "correctIndex": 1,
+      "explanation": "The government may redeem within 120 days from the sale or within the period local law allows for redemption, whichever is longer.",
+      "sourceQuestionId": "TIAPA-SRC-041"
+    }
+  },
+  {
+    "item": {
+      "type": "TITLEAGENT",
+      "state": "NC",
+      "questionId": "TIANC-XSRC-342",
+      "category": "taNCRights",
+      "question": "Federal estate tax remains unpaid but enforceable. How long does its special lien stay on a decedent's gross estate?",
+      "optionA": "5 years from death",
+      "optionB": "10 years from assessment",
+      "optionC": "10 years from death",
+      "optionD": "5 years from assessment",
+      "correctAnswer": "C",
+      "correctIndex": 2,
+      "explanation": "Unless the tax is paid sooner or becomes unenforceable, the lien stays on the gross estate for 10 years from the date of death.",
+      "sourceQuestionId": "TIAPA-SRC-042"
+    }
+  },
+  {
+    "item": {
+      "type": "TITLEAGENT",
+      "state": "NC",
+      "questionId": "TIANC-XSRC-343",
+      "category": "taNCRights",
+      "question": "An unaware buyer pays full value for land its owner sold after filing bankruptcy. When is her title safe from the trustee?",
+      "optionA": "Her deed is signed before the petition is recorded",
+      "optionB": "She records within 90 days of the petition",
+      "optionC": "She learned of the case only after paying",
+      "optionD": "Her deed is recorded before the petition is",
+      "correctAnswer": "D",
+      "correctIndex": 3,
+      "explanation": "The trustee may not avoid the transfer to such a buyer unless a copy or notice of the petition was filed in the land records before her transfer was perfected there.",
+      "sourceQuestionId": "TIAPA-SRC-043"
+    }
   }
 ]

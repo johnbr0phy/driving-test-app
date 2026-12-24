@@ -653,6 +653,929 @@
       "rule": "Must know the NC two-year period that applies when no notice to creditors is published; the other periods are equally plausible.",
       "pick": 2,
       "why": "G"
+    },
+    "TIANC-XCLR-415": {
+      "mistakes": {
+        "1": "Confuses it with the 30-day limit for objecting to the debtor's exemptions.",
+        "2": "Confuses it with the 60-day window for objecting to discharge of a debt after the creditors' meeting.",
+        "3": "Uses the one-year reach-back for insider transfers."
+      },
+      "defence": "The learner must know a specific bankruptcy period, and most would think land inherited after filing is safe.",
+      "revision": "b80f4687ffba1013bb0e575f0466309a06039c0b0c3ee75110bde6e34c156539",
+      "novice": "knowledge",
+      "rule": "Must know the 180-day rule for inheritances entering the bankruptcy estate",
+      "pick": 1,
+      "why": "G"
+    },
+    "TIANC-XDES-001": {
+      "mistakes": {
+        "1": "Thinks calls to neighbors, often seen in old deeds, are required for the description to be complete.",
+        "2": "Thinks the acreage figure is what fixes the parcel, not the boundary lines.",
+        "3": "Confuses metes and bounds with the rectangular survey, where land is tied to section corners."
+      },
+      "defence": "The learner must know the closure test; adjoiners, acreage and corner ties all appear in real descriptions but are not required.",
+      "revision": "61a63b8cdd55d274d2a1348bd7c06c1f461bf1f2bedf850765ad810ad8204f36",
+      "novice": "knowledge",
+      "rule": "Must know the closure requirement: metes and bounds must return to the point of beginning",
+      "pick": 0,
+      "why": "K"
+    },
+    "TIANC-XDES-003": {
+      "mistakes": {
+        "0": "Confuses a township with one section, which is a mile on each side.",
+        "1": "Confuses a township with the 24-mile check between guide meridians and standard parallels.",
+        "3": "Gives the acreage of one section as the size of the whole township."
+      },
+      "defence": "Each wrong figure measures another unit of the same system, so a guess without the hierarchy is likely to miss.",
+      "revision": "cf19b680ef7b49fa8c00ac5baed230f1f4f70a6730251be7a18d908dead2e949",
+      "novice": "knowledge",
+      "rule": "Must know a township is 6 miles square, as against the 24-mile quadrangle",
+      "pick": 2,
+      "why": "K"
+    },
+    "TIANC-XDES-004": {
+      "mistakes": {
+        "0": "Confuses a section with a quarter section.",
+        "1": "Confuses a section with a half section.",
+        "2": "Confuses the number of sections in a township with the acres in a section."
+      },
+      "defence": "Each wrong figure is a real number in the survey system, so the learner must know which unit it belongs to.",
+      "revision": "711ce06daa91155103a92de20dee48de0d1c282ef9b2b3257798d04bb2e7f4c6",
+      "novice": "knowledge",
+      "rule": "Must know a survey section is one square mile, 640 acres",
+      "pick": 3,
+      "why": "K"
+    },
+    "TIANC-XDES-006": {
+      "mistakes": {
+        "0": "Confuses the strips of townships with the one-mile squares inside each township.",
+        "1": "Confuses the strips with the east-west survey line from which tiers are counted.",
+        "3": "Reverses the two terms; tiers are the east-west rows counted north or south of the base line."
+      },
+      "defence": "Tiers and ranges are easily swapped, so the learner must know which one runs north and south.",
+      "revision": "496d8afbada426e6ea42fe50c03841ece125f42736969c722f163fc712d8573b",
+      "novice": "knowledge",
+      "rule": "Must know east-west township columns are ranges and north-south rows are tiers",
+      "pick": 2,
+      "why": "G"
+    },
+    "TIANC-XDES-012": {
+      "mistakes": {
+        "0": "The learner believes a deed does not transfer title from grantor to grantee until it is recorded, rather than on delivery and acceptance.",
+        "2": "The learner believes the recorder's office works like a receipt system that certifies the consideration was actually paid.",
+        "3": "The learner believes the recording office checks ownership before accepting a deed, so a recorded deed guarantees the title it describes."
+      },
+      "defence": "Each option names something people commonly credit to recording, so the learner must know that delivery passes title and that recording works only as constructive notice and priority against later takers.",
+      "revision": "909e0574c5bcea5d8807c55146d48ea07074862f4beedfa766d4cada50c62439",
+      "novice": "knowledge",
+      "rule": "Must know recording gives constructive notice and does not itself validate or guarantee title",
+      "pick": 1,
+      "why": "K"
+    },
+    "TIANC-XDES-019": {
+      "mistakes": {
+        "0": "Thinks the insured's own presence at a past signing decides cover.",
+        "1": "Thinks remote notarization is new enough to need special cover.",
+        "3": "Thinks the policy leaves out electronic or remote signing."
+      },
+      "defence": "The learner must know that the 2021 form names remote online notarization within the covered risk, since novelty suggests exclusion.",
+      "revision": "9f7c16bff3368b4a0e0b455eceda53dc75b83baff889aff91ad4e8a6040310aa",
+      "novice": "knowledge",
+      "rule": "Must know faulty notarization, including remote online, is inside the forgery and execution covered risk",
+      "pick": 2,
+      "why": "K"
+    },
+    "TIANC-XPOL-003": {
+      "mistakes": {
+        "0": "Confuses Requirements, which must be met, with Exceptions, which will not be covered.",
+        "1": "Thinks exceptions sit with the basic facts such as amount, insured and land.",
+        "3": "Thinks the opening promise to issue the policy lists the matters left out."
+      },
+      "defence": "Part I and Part II are easily swapped, so the learner must know which one holds the exceptions.",
+      "revision": "286558f4220b24c526df1ab1db84ed5224c8a31d1181e223feb1b86de8879dde",
+      "novice": "knowledge",
+      "rule": "Must know Part II of commitment Schedule B is exceptions while Part I is requirements",
+      "pick": 0,
+      "why": "G"
+    },
+    "TIANC-XPOL-006": {
+      "mistakes": {
+        "0": "The learner believes the gap runs on past closing until the time for making claims under the policy or commitment is over.",
+        "1": "The learner believes the gap is the period around the sale contract, not the period that follows the title search date.",
+        "2": "The learner believes paying the premium by itself starts coverage and closes the gap, although payment is only one of several Requirements."
+      },
+      "defence": "The end point is set by the wording of Schedule B, Part II and its link to the Schedule B, Part I Requirements, and the premium and contract dates look equally sensible to someone who does not know that form.",
+      "revision": "5d6f64557aa28d51743cabfce06c53568b2b55f2da5b675a5bdf0b60df7514df",
+      "novice": "knowledge",
+      "rule": "Must know the commitment's gap wording ends when all Schedule B Part I Requirements are met",
+      "pick": 3,
+      "why": "S"
+    },
+    "TIANC-XPOL-008": {
+      "mistakes": {
+        "0": "Thinks a policy form filled in with the deal's details binds the insurer.",
+        "1": "Thinks pro-forma means the real policy issued early.",
+        "2": "Confuses a sample policy with a document that transfers title."
+      },
+      "defence": "A pro-forma looks like a finished policy, so the learner must know it binds no one and shows no title status.",
+      "revision": "bacf72f9d813df83ef3147f645633bb86ebea0e63755357342c02365daab8760",
+      "novice": "knowledge",
+      "rule": "Must know a pro-forma only illustrates coverage and is neither a commitment nor a policy",
+      "pick": 3,
+      "why": "K"
+    },
+    "TIANC-XPOL-010": {
+      "mistakes": {
+        "0": "The learner believes insured risks are chosen and typed in for each property, when they are a standard numbered list printed in the form.",
+        "1": "The learner believes the contract terms are negotiated separately for each policy, so the form leaves them blank.",
+        "2": "The learner treats exclusions and exceptions as the same thing and believes the exclusions are the property-specific items added by the agent."
+      },
+      "defence": "The learner must know that exclusions are printed in every policy and exceptions are written into Schedule B for the parcel, a distinction that the similar everyday words hide.",
+      "revision": "48245395254e341454c9ad2027bcc0d5d0bd68da392e4809d059b11bbe65d5ba",
+      "novice": "knowledge",
+      "rule": "Must know that Schedule B exceptions are left blank in the form while risks, exclusions and conditions are preprinted",
+      "pick": 2,
+      "why": "G"
+    },
+    "TIANC-XPOL-011": {
+      "mistakes": {
+        "0": "Thinks the insurer covers a known easement because it is a title matter.",
+        "1": "Treats a matter found in the search as an exclusion, when exclusions are general and preprinted.",
+        "3": "Thinks the easement is part of the land description, so it is shown with the basic facts."
+      },
+      "defence": "The learner must know that a known recorded matter becomes a specific exception, not an exclusion or a covered risk.",
+      "revision": "387722b0579d2e86bbb4c1d9e68e3ed0e4d3d08c9be86b5eddd66ec7730c20b2",
+      "novice": "knowledge",
+      "rule": "Must know recorded easements found in the search are listed as Schedule B exceptions",
+      "pick": 0,
+      "why": "G"
+    },
+    "TIANC-XPOL-012": {
+      "mistakes": {
+        "0": "Thinks a fall in value is what brings a zoning breach within the policy.",
+        "1": "Thinks a survey triggers zoning cover as it does for encroachments.",
+        "3": "Thinks the seller's concealment makes the insurer liable."
+      },
+      "defence": "The learner must know the recorded Enforcement Notice carve-back; the simple rule that zoning is excluded does not answer it.",
+      "revision": "f1ca69884c5fe7279b428a6d397b4807ad4be73f8d875910f111eaf2226fa166",
+      "novice": "knowledge",
+      "rule": "Must know zoning violations are covered only to the extent of a recorded enforcement notice",
+      "pick": 2,
+      "why": "K"
+    },
+    "TIANC-XPOL-013": {
+      "mistakes": {
+        "0": "Thinks listing a document excepts every term in it.",
+        "1": "Thinks the illegal term is excepted because it is the harmful one.",
+        "2": "Thinks one illegal term removes the whole document from Schedule B."
+      },
+      "defence": "The learner must know that the 2021 form treats the illegal covenant as redacted while the rest stays excepted.",
+      "revision": "773e67135bd048551462c524e2765e8e180e75438937c018369f14c125f23ddf",
+      "novice": "knowledge",
+      "rule": "Must know the policy treats discriminatory covenants as not excepted while other terms of the deed stay excepted",
+      "pick": 0,
+      "why": "S"
+    },
+    "TIANC-XPOL-014": {
+      "mistakes": {
+        "1": "Thinks every encroachment is a covered survey matter, even one the buyer accepted.",
+        "2": "Thinks the survey decides cover and ignores the buyer's own agreement.",
+        "3": "Thinks exclusions reach only matters found in the public records."
+      },
+      "defence": "The learner must spot that the buyer's agreement, not the encroachment or recording, decides the result.",
+      "revision": "b4619d440ece8b569fcf9f467d296888a36622b61d57b431db06d6286782e00c",
+      "novice": "knowledge",
+      "rule": "Must know matters the insured agreed to are excluded regardless of recording",
+      "pick": 0,
+      "why": "G"
+    },
+    "TIANC-XPOL-015": {
+      "mistakes": {
+        "0": "The learner believes title insurance always covers monetary liens, so no exclusion in the policy can ever remove one.",
+        "1": "The learner believes the insured's knowledge alone triggers the exclusion, whatever the public records show.",
+        "3": "The learner believes a buyer has a general duty to tell the insurer about every defect, so any failure to disclose forfeits coverage."
+      },
+      "defence": "Ordinary fairness points to the silent buyer losing coverage, so the learner must know that Exclusion 3.b. also requires the matter to be unrecorded and unknown to the insurer.",
+      "revision": "2d4a8cf9cfa4e9b9e12cf27c95adbdb6fce881961329d81d95affdc94ab16ee2",
+      "novice": "knowledge",
+      "rule": "Must know the known-matters exclusion applies only to matters not recorded in the Public Records",
+      "pick": 2,
+      "why": "K"
+    },
+    "TIANC-XPOL-017": {
+      "mistakes": {
+        "0": "Subtracts both the loss and the attorneys' fees.",
+        "2": "Subtracts only the attorneys' fees and leaves out the loss.",
+        "3": "Thinks claim payments never reduce the Amount of Insurance."
+      },
+      "defence": "The arithmetic is easy, but only a learner who knows fees do not reduce the amount will choose the right figure.",
+      "revision": "1b30cca1c6b281101ce04501b03fba0d7de71d336c785d746378e9aeac2d4fb8",
+      "novice": "knowledge",
+      "rule": "Must know loss payments reduce the amount of insurance but attorneys' fees do not",
+      "pick": 0,
+      "why": "S"
+    },
+    "TIANC-XPOL-020": {
+      "mistakes": {
+        "0": "Thinks a title policy can be transferred to the buyer like a warranty.",
+        "1": "Thinks cover has a set tail period after the policy date.",
+        "3": "Thinks the old policy fills in when the buyer has none."
+      },
+      "defence": "The learner must know the listed ways cover continues after a sale, since the general rule is that it ends.",
+      "revision": "f007836ccd7032b60a09a182b87a978a7b9afe94a1042c640d31f17291e1652e",
+      "novice": "knowledge",
+      "rule": "One has to know that coverage continues for a seller who holds the buyer's purchase money mortgage; a two-year limit, an assignment or no new policy all sound plausible to a beginner. 'For her' is a mild hint only.",
+      "pick": 2,
+      "why": "K"
+    },
+    "TIANC-XPOL-021": {
+      "mistakes": {
+        "1": "Thinks a trust is always a new owner that needs its own policy.",
+        "2": "Thinks the policy allows a short grace period after a transfer.",
+        "3": "Thinks any recorded transfer ends the owner's cover."
+      },
+      "defence": "Most transfers do end cover for the new holder, so the learner must know the estate-planning trust exception.",
+      "revision": "47c655e70073506b976e7c84cb8aa419a9c504776c702df6ff3741e1f94da19b",
+      "novice": "knowledge",
+      "rule": "Must know the policy's Insured definition extends to the trustee of an insured's estate-planning trust",
+      "pick": 0,
+      "why": "K"
+    },
+    "TIANC-XPOL-024": {
+      "mistakes": {
+        "0": "The learner believes contractor lien priority turns on who does the building, so an owner-builder removes the risk of liens from others.",
+        "1": "The learner believes the owner can waive lien rights that actually belong to the contractors and suppliers.",
+        "3": "The learner believes the policy itself sets a filing cut-off, confusing state lien-filing deadlines with the policy's test for coverage."
+      },
+      "defence": "The learner must know that Covered Risk 11.a. ties cover for post-policy work to financing by the insured loan, because the waiver and deadline options reflect real lien practice but are not the policy's test.",
+      "revision": "25d36c0a7b2d049380c049b6ad01df3648a4896f46c823f63e4810f9fa89aba1",
+      "novice": "knowledge",
+      "rule": "Must know the loan policy's mechanic's lien priority coverage turns on loan proceeds funding the work",
+      "pick": 2,
+      "why": "K"
+    },
+    "TIANC-XPOL-025": {
+      "mistakes": {
+        "1": "The learner believes a loan policy pays the full drop in title value, as if the lender owned the land, whatever the debt still is.",
+        "2": "The learner believes the Amount of Insurance is an agreed payout that is due in full whenever a covered defect causes loss.",
+        "3": "The learner believes the unpaid debt and the loss in title value are separate losses that are added together, with no overall cap."
+      },
+      "defence": "The figures alone do not show which one governs, so the learner must know that a loan policy pays the least of several measures and that the unpaid Indebtedness is one of them.",
+      "revision": "f5c8e6fa66d693582190a56cf0e5106315036dfbcdcc25f7ae25a2e47e4b8111",
+      "novice": "knowledge",
+      "rule": "Must know the loan policy pays the least of policy amount, debt owed and loss in title value",
+      "pick": 1,
+      "why": "S"
+    },
+    "TIANC-XPOL-026": {
+      "mistakes": {
+        "0": "Thinks a release only reduces the cover.",
+        "1": "Thinks the policy follows the lender and not the insured mortgage.",
+        "3": "Thinks cover lasts as long as the debt was due to run."
+      },
+      "defence": "A lender still has a loan here, so the learner must know that cover hangs on the insured mortgage itself.",
+      "revision": "fca0eeb420960e140773f566796646c33d78ac42358c99574126607431f21deb",
+      "novice": "knowledge",
+      "rule": "Must know the loan policy terminates on voluntary release of the insured mortgage and does not follow a new loan",
+      "pick": 2,
+      "why": "K"
+    },
+    "TIANC-XPOL-027": {
+      "mistakes": {
+        "1": "Thinks the policy pays the part of the loan that was lawful.",
+        "2": "Mixes up this exclusion with the one for known matters.",
+        "3": "Sees the invalid lien cover and misses the usury exclusion that overrides it."
+      },
+      "defence": "Invalidity of the mortgage is a covered risk in general, so the learner must know that usury is carved out.",
+      "revision": "e44b2b838a523750387b1c8fa0b45d4c744cd69849b12833e7bb8c4d37f0689c",
+      "novice": "knowledge",
+      "rule": "Must know usury invalidity is an exclusion in the ALTA loan policy",
+      "pick": 0,
+      "why": "K"
+    },
+    "TIANC-XPOL-028": {
+      "mistakes": {
+        "0": "Thinks giving back the premium cancels the duty to pay a claim.",
+        "2": "Thinks the insurer may cure the loss by keeping the loan current.",
+        "3": "Thinks the insurer may pass its duty on by naming another insured."
+      },
+      "defence": "The learner must know the loan policy's special option, which the owner's policy does not have.",
+      "revision": "8a5db46413d687cfc0b3bb16988ea97c2139ec4913034908b842e87edb78bf25",
+      "novice": "knowledge",
+      "rule": "Must know the insurer's loan policy option to purchase the Indebtedness",
+      "pick": 1,
+      "why": "K"
+    },
+    "TIANC-XPOL-029": {
+      "mistakes": {
+        "0": "Thinks cover stays with the lender first named and never reaches an assignee.",
+        "1": "Thinks a lien defect is insured only after the borrower stops paying.",
+        "2": "Thinks assignment is a private deal between lenders outside title cover."
+      },
+      "defence": "The learner must know that a listed assignment has its own covered risk, as the void document is not the mortgage itself.",
+      "revision": "ebb001dc2676f1f07afccf3fec101504a5623ac8f13e6e0fa702a2919fe6ed0c",
+      "novice": "knowledge",
+      "rule": "Must know the loan policy insures validity of an assignment shown in Schedule A",
+      "pick": 3,
+      "why": "K"
+    },
+    "TIANC-XPOL-030": {
+      "mistakes": {
+        "0": "The learner believes the commitment stays the governing agreement after the policy issues and settles conflicts between policy parts.",
+        "2": "The learner believes the first-dated term prevails and cannot be changed by a later document, as if an endorsement could not amend the policy.",
+        "3": "The learner believes the standard printed form is fixed and outranks any added page, so an endorsement can only supplement it."
+      },
+      "defence": "The learner must know that an endorsement is the policy's own amending instrument under Condition 14.b., since the standard printed terms could easily seem to be the superior text.",
+      "revision": "3fba6e79f380df9a33361979b8fec624d6b0d7b258f1cd2614886d06ade7ea33",
+      "novice": "knowledge",
+      "rule": "Must know an endorsement overrides inconsistent printed policy terms",
+      "pick": 1,
+      "why": "S"
+    },
+    "TIANC-XPOL-037": {
+      "mistakes": {
+        "0": "Thinks defects in signing authority are routinely excepted.",
+        "1": "Thinks invalid powers of attorney need extra cover beyond the basic policy.",
+        "2": "Thinks a problem in an old document is treated as known to the insured."
+      },
+      "defence": "The learner must know that an expired power of attorney is named within the covered risk for defective documents.",
+      "revision": "e3276193d3b0574b6ed6adab54c4d4914e3c41b9dc634550f802abe8aa82f5a9",
+      "novice": "knowledge",
+      "rule": "Must know a defective power of attorney is among the listed covered risks",
+      "pick": 3,
+      "why": "S"
+    },
+    "TIANC-XPOL-039": {
+      "mistakes": {
+        "0": "The learner believes any form of agreement by the insurer satisfies the policy, so a phone approval is as good as a written one.",
+        "2": "The learner believes informal consent reduces the insurer's share to a compromise amount instead of failing the condition altogether.",
+        "3": "The learner believes the condition is about prompt payment, confusing a time limit for paying a loss with the consent requirement."
+      },
+      "defence": "Common sense says a phone approval should bind the insurer, so the learner must know that Condition 9.c. requires prior written consent before a voluntary settlement counts as a loss.",
+      "revision": "2732cb5b76d81d00e35d5909e559f281d277672ceb3aeeae2ebcbfe5bc9b5b37",
+      "novice": "knowledge",
+      "rule": "Must know the policy condition requiring the insurer's prior written consent to a settlement",
+      "pick": 1,
+      "why": "K"
+    },
+    "TIANC-XPOL-040": {
+      "mistakes": {
+        "0": "Thinks agreement on the loss makes payment due almost at once, like a settled invoice.",
+        "1": "Assumes the period matches the proof-of-loss style periods in other insurance.",
+        "2": "Confuses the payment deadline with a longer claim investigation period."
+      },
+      "defence": "All four are common insurance time limits, so the learner must know the one in Condition 12.",
+      "revision": "fdf1ae6cd726725dc902c3e5307b7824f3ba1a2210df0ed4d56ee2ba1377dcbf",
+      "novice": "knowledge",
+      "rule": "Must know the 30-day payment term in the ALTA policy conditions",
+      "pick": 3,
+      "why": "G"
+    },
+    "TIANC-XPOL-327": {
+      "mistakes": {
+        "0": "Thinks removal always carries a deductible, even for an easement.",
+        "1": "Thinks every damage claim to a structure carries a deductible.",
+        "2": "Thinks mineral damage carries a deductible because it is unusual."
+      },
+      "defence": "All four are covered losses, so the learner must know which covered risks carry the deductible.",
+      "revision": "7d12d99f128b2aa7efc21d0c74efdd1c0c9f9a833520f47231ff60166a338611",
+      "novice": "knowledge",
+      "rule": "Must know which Homeowner's Policy covered risks carry deductibles, such as missing building permits",
+      "pick": 3,
+      "why": "K"
+    },
+    "TIANC-XPOL-409": {
+      "mistakes": {
+        "0": "Thinks a settlement offer is what ends the insurer's duty.",
+        "2": "Thinks the insurer pays all knock-on losses, such as lost profit.",
+        "3": "Thinks the insurer owes for market changes while it cures the title."
+      },
+      "defence": "A lost sale is a real loss, so the learner must know that a reasonable cure counts as full performance.",
+      "revision": "d05378dce1e3206921e19d63f1b9c3692af22a93245226afbdd2859ab001877c",
+      "novice": "knowledge",
+      "rule": "Must know the policy condition that curing the defect by litigation ends liability for delay losses",
+      "pick": 1,
+      "why": "K"
+    },
+    "TIANC-XPOL-410": {
+      "mistakes": {
+        "0": "Thinks the policy is handed over with the deed.",
+        "1": "Thinks the policy runs with the land as well as staying with the seller.",
+        "3": "Thinks a sale always ends cover for everyone."
+      },
+      "defence": "The learner must know that warranty liability keeps the seller's cover alive while the buyer gets none.",
+      "revision": "2ef3ed717aa15881302138257d0688adfecec0a3969d309bad59099035259efd",
+      "novice": "knowledge",
+      "rule": "Must know continuation of insurance protects a seller on her warranties but does not run to the buyer",
+      "pick": 2,
+      "why": "K"
+    },
+    "TIANC-XPOL-411": {
+      "mistakes": {
+        "1": "The learner believes the basic policy stops at the Date of Policy and that gap protection exists only as a paid extra.",
+        "2": "The learner believes the exclusion for post-policy matters is absolute and does not know that it leaves Covered Risk 10 untouched.",
+        "3": "The learner believes coverage for a late lien depends on the seller's fraud or concealment, not on when the lien and the deed were recorded."
+      },
+      "defence": "The usual rule that title insurance looks backward from its date points to exclusion, so the learner must know that Covered Risk 10 carves out the period until the deed is recorded.",
+      "revision": "e7112b91a2af6cf68f35958aa0ed5628a1a981e9beacd6873d4a30a48b18a75f",
+      "novice": "knowledge",
+      "rule": "Must know the owner's policy has built-in gap coverage from Date of Policy to recording of the deed",
+      "pick": 0,
+      "why": "S"
+    },
+    "TIANC-XPOL-412": {
+      "mistakes": {
+        "1": "Thinks powers implied from the old job go on after it ends.",
+        "2": "Thinks the ended appointment still gives express power.",
+        "3": "Thinks the insurer approved the act, although ratification needs later approval."
+      },
+      "defence": "All four are real kinds of authority, and only the customer's view of the sign separates them.",
+      "revision": "8bb0976aa54929304f9077588e71a461ceccb73f1000b2fee20c90652697f1fe",
+      "novice": "knowledge",
+      "rule": "Must know that authority arising from the insurer's outward signs is apparent, as against implied, authority",
+      "pick": 0,
+      "why": "S"
+    },
+    "TIANC-XPOL-413": {
+      "mistakes": {
+        "0": "Thinks the insurer's right to cancel is what stops it from denying the claim.",
+        "1": "Confuses giving up a right with taking over another's right to sue.",
+        "2": "Names the insured's fault, not the rule that stops the insurer."
+      },
+      "defence": "All four are insurance terms, so the learner must link keeping the policy in force to giving up a known right.",
+      "revision": "082f66a583f9a604cd9415401571ca179794010d4c1a34ecc49347bffd39e669",
+      "novice": "knowledge",
+      "rule": "Must know waiver as the doctrine for giving up a known defense, as against rescission or concealment",
+      "pick": 1,
+      "why": "G"
+    },
+    "TIANC-XPRI-003": {
+      "mistakes": {
+        "0": "Confuses the title premium with hazard or mortgage insurance paid through the monthly loan payment.",
+        "1": "Assumes title cover is renewed each year like a homeowners policy.",
+        "3": "Links title insurance to property tax bills because both concern the land's title."
+      },
+      "defence": "Learners who carry over how homeowners or mortgage insurance is billed will miss it; the single premium is specific to title insurance.",
+      "revision": "11967315f8ec03f3373529df031f72bcc0dd4bcdc5fd10e6dcbba4074a02452a",
+      "novice": "knowledge",
+      "rule": "Must know title insurance is a one-time premium at closing, unlike renewable insurance",
+      "pick": 2,
+      "why": "K"
+    },
+    "TIANC-XPRI-004": {
+      "mistakes": {
+        "0": "Confuses the covered risk of Unmarketable Title with a warranty by the insurer that the title can be sold.",
+        "1": "Thinks the policy proves or certifies who owns the land, as a government title certificate would.",
+        "3": "Assumes the insurer guarantees the title itself is good, not that it will pay for a loss."
+      },
+      "defence": "All four phrases sound like title assurance; only someone who knows the policy pays actual loss, and does not vouch for title, can choose indemnity.",
+      "revision": "f6e6d5129e7ddbc2f9c225a44d14ee15c931945ff8ecff92fc4d0b53a670f78a",
+      "novice": "knowledge",
+      "rule": "Must know the title policy is indemnity and not a guarantee or warranty of title",
+      "pick": 2,
+      "why": "K"
+    },
+    "TIANC-XPRI-006": {
+      "mistakes": {
+        "0": "Assumes the agent who issued the form gets the benefit of the doubt because the agent dealt with the customer.",
+        "2": "Thinks the party who accepted the policy without questioning it bears the risk of unclear wording.",
+        "3": "Thinks the public official who records land documents also interprets insurance contracts."
+      },
+      "defence": "The learner must link 'adhesion' to the drafter and then to the rule that ambiguity is read against the drafter, not just recognize the word.",
+      "revision": "b54dff068c084ee50e22c85049d934e8d8f86f80ab12403f3f6cda8a04fb64fb",
+      "novice": "knowledge",
+      "rule": "Must know ambiguity in an adhesion contract is construed against the drafter",
+      "pick": 1,
+      "why": "K"
+    },
+    "TIANC-XPRI-007": {
+      "mistakes": {
+        "1": "Thinks being able to pay the premium shows that a party is legally able to contract.",
+        "2": "Confuses the exchange of value with the meeting of minds reached through offer and acceptance.",
+        "3": "Thinks payment of a premium is what makes the contract's purpose lawful."
+      },
+      "defence": "All four options are genuine contract elements, so the learner must know which one is the bargained-for exchange.",
+      "revision": "76ebf25c21f56ac6cbdd948ccb6e07059bc7cfb9abe0418c65f8886173d0fc67",
+      "novice": "knowledge",
+      "rule": "Must know consideration is the exchange of value, as against mutual assent",
+      "pick": 2,
+      "why": "G"
+    },
+    "TIANC-XPRI-008": {
+      "mistakes": {
+        "0": "Confuses an aleatory contract with one whose promises are performed at the same moment.",
+        "1": "Mixes up aleatory with adhesion, where one party writes all the terms.",
+        "2": "Thinks the term refers to the statute of frauds rule that some contracts must be written."
+      },
+      "defence": "The term cannot be worked out from its everyday sense, and the other options describe other real contract features.",
+      "revision": "111fb1b7c432b3e333486601633b3d0c67b41ae2e414e1ab1496b710a3c66a0c",
+      "novice": "knowledge",
+      "rule": "Must know the insurance term aleatory means unequal exchange depending on chance",
+      "pick": 3,
+      "why": "K"
+    },
+    "TIANC-XPRI-010": {
+      "mistakes": {
+        "0": "Thinks the insurer's claim arises from ending the policy after a loss.",
+        "2": "Thinks sharing a loss with others means recovering it from the wrongdoer.",
+        "3": "Thinks recovering a paid loss from anyone is done through the insurer's reinsurance."
+      },
+      "defence": "All the options are real insurance terms; the learner must know that subrogation means stepping into the insured's rights after payment.",
+      "revision": "339c8036f5d1802a1cd813dec6ca28eeb8d5ffa78ef27cc74a218fcc2626a738",
+      "novice": "knowledge",
+      "rule": "Must know the term subrogation for the insurer taking over the insured's claim",
+      "pick": 1,
+      "why": "S"
+    },
+    "TIANC-XPRI-014": {
+      "mistakes": {
+        "0": "Reaches 'no' for the wrong reason, thinking a commitment would extend the agency to escrow.",
+        "2": "Thinks an agent authorized to issue the policy acts for the insurer in everything it does at the closing.",
+        "3": "Thinks holding premium money turns the whole escrow account into the insurer's business."
+      },
+      "defence": "The learner must know the limited-agency condition, since most people assume a title agent always acts for the insurer.",
+      "revision": "8fe00ffa4979bf73aa19c738e43bab44c0d2c1869113013d7fbcdd4b7ba495bf",
+      "novice": "knowledge",
+      "rule": "One has to know the commitment says the issuing agent is not the insurer's agent for closing or escrow services; 'yes, as it also issues the policy' is an equally natural beginner guess.",
+      "pick": 1,
+      "why": "S"
+    },
+    "TIANC-XPRI-016": {
+      "mistakes": {
+        "0": "Reverses the terms and treats the person who acts as the principal.",
+        "1": "Thinks the customer who pays the premium is the one the agent represents.",
+        "2": "Thinks the lender is in charge because it requires the policy and gives closing instructions."
+      },
+      "defence": "The learner must see through who pays and who is served to the party that authorizes the agent.",
+      "revision": "eb48753b3cfd9530a8bdee4fecee518863ebd0ab0cb1113cd927d60b93cd0aa9",
+      "novice": "knowledge",
+      "rule": "Must know a title agent represents the insurer as principal, not the buyer or lender",
+      "pick": 3,
+      "why": "G"
+    },
+    "TIANC-XPRI-019": {
+      "mistakes": {
+        "0": "Thinks being named in Schedule A gives a right to rely on the search itself.",
+        "1": "Thinks the search is done for the lender because it demanded the insurance.",
+        "3": "Thinks the search is done for the parties to the sale because they pay for it."
+      },
+      "defence": "The answer runs against intuition; it needs knowledge of the commitment notice that disclaims any duty to the customer from the search.",
+      "revision": "54f35af07a4535b5124551a8acebf2ee2951b5e0456849abb0d3acd0a4454661",
+      "novice": "knowledge",
+      "rule": "Must know the commitment's disclaimer that the search is done for the insurer itself, not the customer",
+      "pick": 0,
+      "why": "K"
+    },
+    "TIANC-XPRO-001": {
+      "mistakes": {
+        "1": "Thinks things rooted in the soil are fixtures and so part of the land.",
+        "2": "Thinks what grows on land is an addition to it, as soil deposited by water is.",
+        "3": "Thinks anything that goes with the use of land is an appurtenance, including crops."
+      },
+      "defence": "'Emblements' is a technical word, and the crop's link to the soil pushes an untrained reader to 'fixtures'.",
+      "revision": "6fa45dd4c026a544331fc3a5bf3c821721a50d80bb9d9c5b2e9199dc70d799d8",
+      "novice": "knowledge",
+      "rule": "Must know the legal term emblements for annual crops, as against fixtures",
+      "pick": 1,
+      "why": "G"
+    },
+    "TIANC-XPRO-003": {
+      "mistakes": {
+        "0": "Thinks any future interest after a life estate is a reversion, even when it goes to a third person.",
+        "1": "Thinks the niece's interest is measured by the son's life, when that would describe someone holding during his life.",
+        "3": "Thinks a right to possession that starts later is a lease."
+      },
+      "defence": "The learner must separate a remainder in a third party from a reversion in the grantor.",
+      "revision": "6a3af1969d94cebc4c947e3b6479f4c9edf20cc75f35170c37cabe53cba8f745",
+      "novice": "knowledge",
+      "rule": "Must know the third-party interest following a life estate is a remainder, not a reversion",
+      "pick": 2,
+      "why": "G"
+    },
+    "TIANC-XPRO-004": {
+      "mistakes": {
+        "0": "Thinks a limited estate must be measured by someone's life.",
+        "2": "Ignores the limiting words and treats every deed to an organization as full ownership.",
+        "3": "Confuses the holder of the present estate with the person who takes afterwards."
+      },
+      "defence": "The learner must recognize 'so long as' as durational language that ends the estate automatically.",
+      "revision": "e38ca2412f2ac9e92ed54a891dd44d7274db9059b0b2a07f1fbf32665b3ad9d7",
+      "novice": "knowledge",
+      "rule": "Must know 'so long as' wording creates a fee simple determinable",
+      "pick": 2,
+      "why": "G"
+    },
+    "TIANC-XPRO-005": {
+      "mistakes": {
+        "0": "The learner believes a life tenant owns a share that can be left by will, when a life estate measured by the tenant's own life ends at death.",
+        "1": "The learner believes each spouse owns a separate half that can be willed away, instead of the couple holding one estate that goes to the survivor.",
+        "3": "The learner believes a will overrides the right of survivorship, so a joint tenant's share can go to a named beneficiary."
+      },
+      "defence": "The options are all recognised ways to hold an interest in land, and only knowing which one has no survivorship feature shows whose share is devisable.",
+      "revision": "f745f12b9721e70678070f2b206f391da5c97c8478c600e18630f5cca6789ab3",
+      "novice": "knowledge",
+      "rule": "Must know tenants in common have no survivorship and can devise their shares",
+      "pick": 2,
+      "why": "K"
+    },
+    "TIANC-XPRO-009": {
+      "mistakes": {
+        "0": "Thinks a quitclaim clears all old claims because it gives up every interest.",
+        "2": "Thinks 'special' means stronger protection than 'general'.",
+        "3": "Thinks a deed's lack of promises still leaves the buyer protected by law against old claims."
+      },
+      "defence": "The word 'special' misleads an untrained reader; the learner must know that only the general form reaches back before the grantor.",
+      "revision": "e27b2231130d8a98bdc062cccb8dfd2e454ebefa1be1759708b021422acdcabb",
+      "novice": "knowledge",
+      "rule": "Must know a general warranty reaches back before the seller's ownership and a special warranty does not",
+      "pick": 2,
+      "why": "G"
+    },
+    "TIANC-XPRO-010": {
+      "mistakes": {
+        "0": "Thinks a quitclaim carries a warranty that runs out after a set period.",
+        "2": "Thinks the grantor of a quitclaim still promises there are no liens.",
+        "3": "Thinks a weak form of deed takes effect only once it is on record."
+      },
+      "defence": "The learner must know what a quitclaim leaves out while still knowing that it is a valid conveyance.",
+      "revision": "cb6430b9868852d7be40438f14fa3178dd99962a4cda03a9da9ed5955dd023d7",
+      "novice": "knowledge",
+      "rule": "Must know a quitclaim deed carries no title warranty of any kind",
+      "pick": 1,
+      "why": "K"
+    },
+    "TIANC-XPRO-012": {
+      "mistakes": {
+        "0": "Thinks a notary's act on the buyer's side completes the transfer.",
+        "1": "Thinks a deed is a two-party contract that the grantee must sign.",
+        "2": "Thinks the mortgage lender's approval is part of the conveyance itself."
+      },
+      "defence": "Many learners think the grantee must sign or that recording passes title; delivery and acceptance is the legal test.",
+      "revision": "d8b83752a8c4e495b4d919f41e234683e93582fd5248953f3a71f2ebaa4e6cb9",
+      "novice": "knowledge",
+      "rule": "Must know delivery and acceptance are deed essentials and the grantee's signature is not",
+      "pick": 3,
+      "why": "K"
+    },
+    "TIANC-XPRO-016": {
+      "mistakes": {
+        "0": "Reverses the prefix and thinks 'testate' means without a will.",
+        "1": "Confuses the owner's status at death with the state's right to land left without heirs.",
+        "2": "Confuses it with the label for someone appointed to act in one lawsuit."
+      },
+      "defence": "The pair testate and intestate is easily reversed, and the learner must know which one means no valid will.",
+      "revision": "c95e4d4b919988406be90fc5782aa190e715cf03a751f14bb89ad161425a30eb",
+      "novice": "knowledge",
+      "rule": "Must know the term intestate as against testate and escheat",
+      "pick": 3,
+      "why": "S"
+    },
+    "TIANC-XPRO-017": {
+      "mistakes": {
+        "1": "Thinks every passage of land to the state is a taking for public use.",
+        "2": "Thinks the state gains ownerless land by occupying it over time.",
+        "3": "Thinks dividing an estate's land with the state is how ownerless land is handled."
+      },
+      "defence": "The other options include another way the state acquires land, so the learner must know the term for land with no heirs.",
+      "revision": "21f2ea4e9b5b7d9c04dd7618674059a10f2ce213aedb9915cee8f9cd37bef939",
+      "novice": "knowledge",
+      "rule": "Must know the legal term escheat for property passing to the state without heirs",
+      "pick": 1,
+      "why": "S"
+    },
+    "TIANC-XPRO-019": {
+      "mistakes": {
+        "0": "The learner believes a sworn statement naming the family heirs also gives someone power to act for the estate.",
+        "2": "The learner believes the closing report of receipts and distributions is the document that appoints the executor, when it is filed after the work is done.",
+        "3": "The learner believes being named in the will is enough by itself, so a certified copy proves the executor's authority without any appointment."
+      },
+      "defence": "The will is the obvious choice because it names the executor, so the learner must know that nomination is not appointment and that authority is proved by the letters issued in probate.",
+      "revision": "4ea4d15b57488249fc85ef71735fc6fe444a5eee5c345b735c08d11bf9279135",
+      "novice": "knowledge",
+      "rule": "Must know letters testamentary are the court proof of an executor's authority, not the will copy",
+      "pick": 1,
+      "why": "K"
+    },
+    "TIANC-XPRO-020": {
+      "mistakes": {
+        "0": "Thinks long use always gives title, when a prescriptive easement gives only a right of use.",
+        "1": "Confuses gaining land by possession with gaining it by water deposits.",
+        "2": "Thinks open use by one person hands land over as a public dedication would."
+      },
+      "defence": "The learner must separate gaining title from gaining a right of use, since both arise from long hostile use.",
+      "revision": "e462d04712f7d906b7fddd2070cb5ed1e9eabfb79d4e9f5a57058a7a4c1d7dc1",
+      "novice": "knowledge",
+      "rule": "Must know adverse possession gives title while a prescriptive easement gives only use",
+      "pick": 0,
+      "why": "G"
+    },
+    "TIANC-XPRO-025": {
+      "mistakes": {
+        "1": "Thinks every estate that is less than full ownership is a lease.",
+        "2": "Thinks an uncertain length means the landlord or grantor may end it at any time.",
+        "3": "Confuses holding for life with staying on after a right to possession has ended."
+      },
+      "defence": "The learner must know that uncertain duration marks a freehold, although uncertain length also suggests a tenancy at will.",
+      "revision": "56e07c7d4700559371d8c941137fbd44b933ab210dc14da27863c604c59d4993",
+      "novice": "knowledge",
+      "rule": "Must know life estates are classed as freehold, as against leasehold tenancies",
+      "pick": 0,
+      "why": "S"
+    },
+    "TIANC-XPRO-031": {
+      "mistakes": {
+        "0": "Confuses gradual deposit with sudden change, which leaves the boundary in place.",
+        "1": "Thinks soil left behind when water draws back is the same as soil deposited.",
+        "3": "Thinks the river gives the land to the owner as a developer dedicates a street."
+      },
+      "defence": "Three of the four options are real water or land-transfer terms, and only the slow deposit test picks accretion.",
+      "revision": "0b68c3e2d927b402768a8b063c15c00895ee215a2790d2d7b7b5cb47cbf66b4e",
+      "novice": "knowledge",
+      "rule": "Must know accretion, as against avulsion and reliction, for gradual soil deposits",
+      "pick": 2,
+      "why": "G"
+    },
+    "TIANC-XPROP-417": {
+      "mistakes": {
+        "0": "Confuses a chain with a rod and works out 10 x 16.5.",
+        "1": "Uses half the true length of a chain.",
+        "3": "Uses a 100-foot chain, the engineer's chain, in place of the 66-foot surveyor's chain."
+      },
+      "defence": "The learner must know that the surveyor's chain is 66 feet, not a rod and not 100 feet.",
+      "revision": "524816a59ec5532246998589aba0e600dfd49bb98beffa999c93327d34199ea4",
+      "novice": "knowledge",
+      "rule": "Must know one chain is 66 feet, giving 660 feet",
+      "pick": 2,
+      "why": "G"
+    },
+    "TIANC-XPROP-418": {
+      "mistakes": {
+        "1": "Starts at east and adds 30 degrees, in place of turning from south.",
+        "2": "Turns from south toward west and not toward east.",
+        "3": "Starts at north and turns 30 degrees west."
+      },
+      "defence": "The learner must know that a bearing starts at north or south and turns toward the second letter, then convert it.",
+      "revision": "d803b10f9c57ceb0642c70fadbbb1637ca1dccd42c30e144f22f1afb8a0947db",
+      "novice": "knowledge",
+      "rule": "Must read a quadrant bearing and convert it: 180 minus 30 gives azimuth 150",
+      "pick": 0,
+      "why": "G"
+    },
+    "TIANC-XSRC-011": {
+      "mistakes": {
+        "0": "Thinks a judgment can never bind someone who was not a party.",
+        "2": "Thinks paying full value protects a buyer even against matters of record.",
+        "3": "Thinks only actual knowledge binds a buyer and ignores notice from the record."
+      },
+      "defence": "The general rule that judgments bind only parties points the wrong way, so the learner must know the effect of a lis pendens.",
+      "revision": "e38a288ad9da7b71b132388415bbdeda84f4815a50d14d190261c6c16eed9713",
+      "novice": "knowledge",
+      "rule": "Must know a recorded lis pendens binds a later buyer to the judgment even if a nonparty",
+      "pick": 1,
+      "why": "K"
+    },
+    "TIANC-XSRC-013": {
+      "mistakes": {
+        "1": "Reverses the two classes and thinks 'in gross' means tied to the land.",
+        "2": "Confuses how some easements arise with whether they attach to land.",
+        "3": "Confuses a right that runs with land with permission that can be withdrawn."
+      },
+      "defence": "'In gross' and 'appurtenant' are technical words that do not explain themselves, so the learner must know which runs with land.",
+      "revision": "cb4d38196978ac03236e9fe58eb174c6816357bbc88cd93f7e58e9a7ad932b9b",
+      "novice": "knowledge",
+      "rule": "Must know the term appurtenant for an easement that runs with a benefited parcel",
+      "pick": 0,
+      "why": "S"
+    },
+    "TIANC-XSRC-017": {
+      "mistakes": {
+        "1": "Thinks the insurer covers the surface owner for the loss of minerals already severed.",
+        "2": "Thinks mineral rights are left out by the printed exclusions.",
+        "3": "Confuses a matter that stays on title with a Requirement to be met before closing."
+      },
+      "defence": "The learner must know where a known outstanding interest goes, choosing between exception, exclusion and requirement.",
+      "revision": "f3baab36ea062ba1f2f660bcaf623efeda894925e4dde44484054cca24d06088",
+      "novice": "knowledge",
+      "rule": "Must know severed minerals go in Schedule B as an exception, not a requirement or printed exclusion",
+      "pick": 0,
+      "why": "G"
+    },
+    "TIANC-XSRC-023": {
+      "mistakes": {
+        "1": "Thinks any dispute between two claimants is solved by dividing the land.",
+        "2": "Confuses enforcing a lien with deciding who owns the land.",
+        "3": "Confuses a stakeholder's suit over held property with a suit over land ownership."
+      },
+      "defence": "Partition also involves rival interests, so the learner must know that it assumes co-ownership and quiet title decides it.",
+      "revision": "5aaf3ed10a631baf9c1de361bbaa0fb15ebaf3a5bcf4ffefb2c5d931df33b11d",
+      "novice": "knowledge",
+      "rule": "Must know the function of a quiet title suit as against partition and interpleader (title/own echo helps a little)",
+      "pick": 0,
+      "why": "S"
+    },
+    "TIANC-XSRC-026": {
+      "mistakes": {
+        "0": "Thinks the former owner should promise title for the time of ownership, when only the claim need be given up.",
+        "1": "Confuses a deed that secures a loan with one that gives up a claim.",
+        "2": "Thinks curing a title problem needs the deed with the strongest promises."
+      },
+      "defence": "The strongest deed seems the best cure, so the learner must see that a release of any claim is all that is needed.",
+      "revision": "65b9074b7614c52c870afb088a4ab123cb324c4e1406232056c6371d54993869",
+      "novice": "knowledge",
+      "rule": "Must know a quitclaim deed releases a possible claim and so is used to clear clouds",
+      "pick": 2,
+      "why": "S"
+    },
+    "TIANC-XSRC-205": {
+      "mistakes": {
+        "1": "Divides the quarter-quarter section once too often, by half.",
+        "2": "Takes half of the quarter section in place of a quarter.",
+        "3": "Stops at the quarter section and ignores the second fraction."
+      },
+      "defence": "The learner must know the acreage of a section and apply both fractions in turn.",
+      "revision": "83cbeb3c74da862fe56ec80dc35d2ca01636c226841d982f2460a16fddc81812",
+      "novice": "knowledge",
+      "rule": "Must know a section is 640 acres and take a quarter of a quarter to get 40",
+      "pick": 0,
+      "why": "G"
+    },
+    "TIANC-XSRC-206": {
+      "mistakes": {
+        "0": "Thinks numbering starts at the top left like reading a page.",
+        "1": "Thinks numbering starts where it actually ends, at section 36.",
+        "3": "Thinks numbering starts at the bottom left like a graph."
+      },
+      "defence": "Numbering starts where most readers do not expect, so the reading-order guess fails.",
+      "revision": "f18764eca1064700aaad938fb642490ef73be27e344556c375965feec98d1f3a",
+      "novice": "knowledge",
+      "rule": "Must know township section numbering starts in the northeast corner",
+      "pick": 2,
+      "why": "G"
+    },
+    "TIANC-XSRC-207": {
+      "mistakes": {
+        "0": "Thinks every numbered unit is a standard quarter-quarter.",
+        "2": "Takes the word 'government' to mean present ownership.",
+        "3": "Confuses a survey lot in a section with a lot on a subdivision plat."
+      },
+      "defence": "The name misleads, so the learner must know that a government lot is a numbered part outside the regular fractions.",
+      "revision": "727779054fde9c0bf6ca41f2b8db991bbfd92a6b745d8e38251c0419e306634f",
+      "novice": "knowledge",
+      "rule": "Must know government lots are irregular tracts not described as aliquot fractions",
+      "pick": 1,
+      "why": "K"
+    },
+    "TIANC-XSRC-320": {
+      "mistakes": {
+        "1": "Thinks one parcel is freed by the certificate that ends the whole lien.",
+        "2": "Confuses freeing land under the lien with a statement that the lien never attached.",
+        "3": "Thinks lower rank means the land is free of the lien."
+      },
+      "defence": "'Release' is the everyday word, so the learner must know that the IRS term for one parcel is discharge.",
+      "revision": "c8778534c33bf44303fce887e53d98086ec9e01505bbccef50ed832bbea0153c",
+      "novice": "knowledge",
+      "rule": "Must know the IRS certificate of discharge frees specific property, as against release or subordination",
+      "pick": 3,
+      "why": "G"
+    },
+    "TIANC-XSRC-341": {
+      "mistakes": {
+        "0": "Thinks a short sale-notice style period applies.",
+        "2": "Confuses the redemption period with other 180-day federal limits.",
+        "3": "Confuses a tax lien with other federal liens, which have a one-year period."
+      },
+      "defence": "One year is right for other federal liens, so the learner must know the special period for tax liens.",
+      "revision": "2b5e9ba07824ea7f090affbe55db7bca6a17c700f549991d8f29e3a6394402b4",
+      "novice": "knowledge",
+      "rule": "Must know the IRS redemption period is 120 days after a nonjudicial sale of senior mortgage",
+      "pick": 2,
+      "why": "K"
+    },
+    "TIANC-XSRC-342": {
+      "mistakes": {
+        "0": "Starts from the right event but thinks the lien lasts only five years.",
+        "1": "Confuses it with the general tax lien, which is tied to assessment and a ten-year collection period.",
+        "3": "Thinks a five-year period starts when the tax is assessed."
+      },
+      "defence": "The learner must know both the length and the starting event, and the general tax lien rule is a strong trap.",
+      "revision": "a68c87aacb47c684bef84973ad7646abd5f8105ff01b7027b21a9d65103ef486",
+      "novice": "knowledge",
+      "rule": "Must know the estate tax lien lasts 10 years measured from death, not assessment",
+      "pick": 2,
+      "why": "K"
+    },
+    "TIANC-XSRC-343": {
+      "mistakes": {
+        "0": "Thinks signing the deed is enough without recording it first.",
+        "1": "Confuses this rule with the 90-day period for preferences.",
+        "2": "Thinks good faith and payment protect her whatever the records show."
+      },
+      "defence": "The learner must know that the race between the two filings decides it, not good faith alone.",
+      "revision": "248b38ae500265bec5408208b0b33d8c7abaec4e98819ce0bf72ce982390d08c",
+      "novice": "knowledge",
+      "rule": "Must know the bankruptcy rule protecting a purchaser whose deed is recorded before notice of the petition",
+      "pick": 3,
+      "why": "K"
     }
   }
 }

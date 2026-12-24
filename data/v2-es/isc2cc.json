@@ -1058,22 +1058,22 @@
    "explanation": "Las direcciones MAC y las tramas pertenecen a la capa de enlace de datos (capa 2). La capa de red (capa 3) utiliza direcciones IP."
   },
   "ISC2CC-T2-006": {
-   "stem": "¿Qué arreglo mejor protege una base de datos interna de Internet?",
+   "stem": "¿Qué configuración protege mejor una base de datos interna de Internet?",
    "options": [
-    "Una red plana sin cortafuegos internos",
-    "Base de datos directamente en el borde de Internet",
-    "Internet, laminado web DMZ, luego una zona interna",
-    "Base de datos sentada en la misma zona que el tier web"
+    "Una red plana sin firewalls internos",
+    "Base de datos directamente en el perímetro de Internet",
+    "Internet, capa web en la DMZ y después una zona interna",
+    "Base de datos en la misma zona que la capa web"
    ],
-   "explanation": "Las zonas a capas permiten que cada nivel acepte tráfico sólo desde el nivel delante de él. La base de datos entonces acepta conexiones sólo desde la aplicación, nunca desde el Internet."
+   "explanation": "Las zonas en capas permiten que cada nivel acepte tráfico solo del nivel anterior. La base de datos acepta conexiones únicamente desde la aplicación, nunca desde Internet."
   },
   "ISC2CC-T2-007": {
    "stem": "¿Por qué los servidores de registro deben mantener tiempo preciso y sincronizado?",
    "options": [
-    "Así que los eventos se alinean correctamente",
-    "Así que los registros no pueden ser alterados",
-    "Así que almacenamiento de troncos es más barato",
-    "Así que cada registro está encriptado"
+    "Para alinear correctamente los eventos",
+    "Para impedir que se alteren los registros",
+    "Para abaratar el almacenamiento de registros",
+    "Para cifrar cada registro"
    ],
    "explanation": "Sin relojes sincronizados, los eventos de diferentes sistemas no pueden ser puestos en un orden confiable, lo que arruina la correlación y debilita la evidencia."
   },
@@ -1088,14 +1088,14 @@
    "explanation": "El propietario de los datos es responsable de los datos y decide su clasificación. Los custodios como IT aplican y ejecutan los controles que el propietario requiere."
   },
   "ISC2CC-T2-009": {
-   "stem": "Antes de que una empresa pueda automatizar la provisión de cuentas por trabajo, ¿qué debe hacer primero?",
+   "stem": "Antes de automatizar el aprovisionamiento de cuentas según el puesto, ¿qué debe hacer primero una empresa?",
    "options": [
     "Ejecute una revisión de acceso para cada usuario",
     "Definir el acceso que cada función necesita",
     "Comprar una herramienta de gobernanza de identidad",
     "Dar a cada usuario el mismo acceso base"
    ],
-   "explanation": "La definición de papel enumera el acceso que cada trabajo necesita. Aprovisionamiento automatizado entonces asigna el conjunto cuando alguien se coloca en el papel."
+   "explanation": "La definición de roles enumera el acceso necesario para cada puesto. El aprovisionamiento automatizado asigna ese conjunto de permisos cuando alguien ocupa el rol."
   },
   "ISC2CC-T2-010": {
    "stem": "Una empresa mantiene sus riesgos, controles, políticas y resultados de auditoría en un sistema con flujos de trabajo e informes. ¿Qué es este tipo de sistema?",
@@ -1110,32 +1110,32 @@
   "ISC2CC-T2-011": {
    "stem": "¿Qué medida más apoya directamente la disponibilidad?",
    "options": [
-    "Redundant fuentes de alimentación en servidores",
-    "Cifrar toda la base de datos del cliente",
-    "Reglas de contraseña sólidas",
+    "Fuentes de alimentación redundantes en servidores",
+    "Cifrar toda la base de datos de clientes",
+    "Reglas de contraseñas sólidas",
     "Firmas digitales en contratos"
    ],
    "explanation": "La redundancia mantiene sistemas funcionando cuando una parte falla, que es disponibilidad. Las firmas admiten no-repudiación, y el cifrado y contraseñas principalmente apoyan la confidencialidad."
   },
   "ISC2CC-T2-012": {
-   "stem": "Los gerentes revisan un riesgo de bajo impacto y deciden el costo de arreglarlo supera el daño. Se firman y no toman ninguna acción. ¿Qué hicieron?",
+   "stem": "Los gerentes revisan un riesgo de bajo impacto y deciden que el costo de corregirlo supera el daño. Aprueban formalmente la decisión y no toman medidas. ¿Qué hicieron?",
    "options": [
-    "Transfirió el riesgo",
-    "Evitar el riesgo",
-    "Mitigó el riesgo",
-    "Aceptado el riesgo"
+    "Transfirieron el riesgo",
+    "Evitaron el riesgo",
+    "Mitigaron el riesgo",
+    "Aceptaron el riesgo"
    ],
    "explanation": "La aceptación es una decisión consciente y documentada de vivir con un riesgo. Ignorar un riesgo que nadie miró no es aceptación."
   },
   "ISC2CC-T2-013": {
-   "stem": "Un contador se traslada al equipo de marketing. ¿Qué debe pasar con su sistema financiero?",
+   "stem": "Una contable pasa al equipo de marketing. ¿Qué debe ocurrir con su acceso al sistema financiero?",
    "options": [
-    "Déjalo hasta su próxima revisión",
-    "Retirelo mientras se mueve",
-    "Mantenlo en caso de que regrese",
-    "Convertirlo en sólo lectura por un año"
+    "Dejarlo hasta su próxima revisión",
+    "Retirarlo cuando cambia de puesto",
+    "Conservarlo por si vuelve",
+    "Convertirlo en acceso de solo lectura durante un año"
    ],
-   "explanation": "Cuando la gente cambia de roles, el acceso antiguo debe ser eliminado como nuevo acceso es concedido. Mantenerlo 'justo en caso' es cómo comienza el privilegio de arrastrar."
+   "explanation": "Cuando las personas cambian de rol, se debe retirar el acceso anterior al conceder el nuevo. Conservarlo «por si acaso» da lugar a la acumulación de privilegios."
   },
   "ISC2CC-T2-014": {
    "stem": "¿En qué capa OSI funciona HTTP, DNS y SMTP?",
@@ -1148,7 +1148,7 @@
    "explanation": "Estos son protocolos de capa de aplicación (capa 7). Ellos viajan en protocolos de transporte como TCP y UDP."
   },
   "ISC2CC-T2-015": {
-   "stem": "¿Qué valor indica cuán rápido debe estar un sistema de vuelta en servicio después de una salida?",
+   "stem": "¿Qué valor indica con qué rapidez un sistema debe volver a funcionar tras una interrupción?",
    "options": [
     "Objetivo de tiempo de recuperación",
     "Tiempo medio entre fallas",
@@ -1161,31 +1161,31 @@
    "stem": "Un atacante pasa del filtro de correo electrónico, pero la protección de endpoint detiene el malware. ¿Cuál principio funcionó?",
    "options": [
     "Mínimo privilegio",
-    "Necesita saber",
+    "Necesidad de saber",
     "Defensa en profundidad",
-    "Seguridad mediante la oscuridad"
+    "Seguridad por oscuridad"
    ],
-   "explanation": "Con defensas estratificadas, un fallo en un control (el filtro de correo electrónico) es atrapado por otro (protección de extremo)."
+   "explanation": "Con defensas en capas, un fallo de un control (el filtro de correo) es interceptado por otro (la protección de endpoints)."
   },
   "ISC2CC-T2-017": {
-   "stem": "Un SIEM marca a un usuario que se registra desde dos países en diez minutos. ¿Qué clase de regla produjo esta alerta?",
+   "stem": "Un SIEM detecta a un usuario que inicia sesión desde dos países en diez minutos. ¿Qué tipo de regla produjo esta alerta?",
    "options": [
     "Un programa de respaldo",
     "Un caso de uso de correlación",
     "Una regla de NAT de cortafuegos",
     "Política de retención de datos"
    ],
-   "explanation": "Los casos de uso definen patrones que valen la pena alerta; éste correlaciona los inicios de sesión por lugar y tiempo para detectar ' viajes imposibles', un signo de credenciales robadas."
+   "explanation": "Los casos de uso definen patrones que ameritan alertas; este correlaciona los inicios de sesión por lugar y tiempo para detectar «viajes imposibles», un indicio de robo de credenciales."
   },
   "ISC2CC-T2-018": {
    "stem": "Seis meses después de que un contratista se fuera, su cuenta VPN todavía funciona. ¿Qué paso de vida de la identidad falló?",
    "options": [
     "Identificación",
-    "Deprovisionamiento",
+    "Desaprovisionamiento",
     "Aprovisionamiento",
-    "Definición de la función"
+    "Definición de roles"
    ],
-   "explanation": "Deprovisionar elimina o desactiva el acceso cuando alguien sale. Cuentas orfanas como esta son una forma común en las redes."
+   "explanation": "Desaprovisionar elimina o desactiva el acceso cuando alguien deja la organización. Las cuentas huérfanas como esta son una vía frecuente de acceso a redes."
   },
   "ISC2CC-T2-019": {
    "stem": "¿Qué sitio de recuperación está totalmente equipado con datos actuales y puede hacerse cargo casi a la vez?",
@@ -1195,7 +1195,7 @@
     "Un sitio cálido",
     "Un sitio caliente"
    ],
-   "explanation": "Un sitio caliente refleja el primario con equipo listo y datos cercanos a la corriente, por lo que la conmutación es rápida. También es la opción más cara."
+   "explanation": "Un sitio caliente replica el sitio principal con equipos preparados y datos casi actualizados, por lo que la conmutación es rápida. También es la opción más cara."
   },
   "ISC2CC-T2-020": {
    "stem": "Un banco quiere asegurarse de que nadie puede editar silenciosamente los registros de transacciones una vez que estén escritos. ¿Cuál es el objetivo de proteger?",
@@ -1218,34 +1218,34 @@
    "explanation": "La mitigación reduce la probabilidad o el impacto de un riesgo con controles. El sitio sigue funcionando, por lo que el riesgo no se evitó."
   },
   "ISC2CC-T2-022": {
-   "stem": "¿Qué capas OSI cubren la capa de aplicación del modelo TCP/IP?",
+   "stem": "¿Qué capas del modelo OSI abarca la capa de aplicación del modelo TCP/IP?",
    "options": [
     "Capas 1 a 3",
     "Capas 3 a 5",
     "Capas 5 a 7",
     "Capas 2 a 4"
    ],
-   "explanation": "El modelo TCP/IP dobla las capas OSI 5, 6 y 7 en su capa de aplicación única. Su capa de acceso a la red cubre las capas 1 y 2."
+   "explanation": "El modelo TCP/IP agrupa las capas OSI 5, 6 y 7 en una sola capa de aplicación. Su capa de acceso a la red abarca las capas OSI 1 y 2."
   },
   "ISC2CC-T2-023": {
-   "stem": "Una empresa planea reutilizar las unidades de auto-encriptación dentro de su propio centro de datos. ¿Qué enfoque de la sanitización destruye los datos almacenados rápidamente mientras mantiene las unidades utilizables?",
+   "stem": "Una empresa quiere reutilizar unidades con autocifrado dentro de su propio centro de datos. ¿Qué método de saneamiento elimina rápidamente los datos almacenados sin inutilizar las unidades?",
    "options": [
     "Eliminar los archivos",
-    "Rematar las unidades",
-    "Formato una vez",
-    "Eras crioptográficas"
+    "Triturar las unidades",
+    "Formatear una vez",
+    "Borrado criptográfico"
    ],
-   "explanation": "La erada críptográfica destruye la clave que encriptó los datos, dejando sólo un cifertexto inleable, y NIST SP 800-88 la cuenta como purga. Eliminar o un formato rápido deja los datos recuperables."
+   "explanation": "El borrado criptográfico destruye la clave que cifró los datos y deja solamente texto cifrado ilegible; NIST SP 800-88 lo considera una purga. Borrar archivos o realizar un formateo rápido deja datos recuperables."
   },
   "ISC2CC-T2-024": {
    "stem": "Una revisión de acceso lista a todos los que pueden utilizar el sistema de reclamaciones. ¿Quién mejor muestra que cada persona necesita ese acceso?",
    "options": [
-    "El administrador del usuario o el propietario de los datos",
-    "Cualquier miembro del mostrador de ayuda",
+    "El gerente del usuario o el propietario de los datos",
+    "Cualquier miembro de la mesa de ayuda",
     "El proveedor que vendió el software de aplicación",
-    "La propia usuaria, por autoaprobación"
+    "La propia usuaria por autoaprobación"
    ],
-   "explanation": "Los gerentes y propietarios de datos saben lo que el trabajo y los datos requieren. La autoaprobación derrota el propósito, y el mostrador de ayuda carece del contexto de negocio."
+   "explanation": "Los gerentes y propietarios de datos saben qué requieren el puesto y los datos. La autoaprobación contradice el propósito de la revisión y la mesa de ayuda carece del contexto empresarial."
   },
   "ISC2CC-T2-025": {
    "stem": "En un diseño Zero Trust, un portátil en la red de oficinas pide una aplicación interna. ¿Qué debe pasar?",
@@ -1255,17 +1255,17 @@
     "Bloquearlo porque todo acceso interno está prohibido",
     "Permitirlo porque está en la red de oficinas"
    ],
-   "explanation": "Zero Trust no da confianza implícita por estar en la red interna. Cada solicitud se verifica contra la identidad, la salud y la política de los dispositivos."
+   "explanation": "La confianza cero no concede confianza implícita por estar en la red interna. Cada solicitud se verifica según la identidad, el estado del dispositivo y las políticas."
   },
   "ISC2CC-T2-026": {
    "stem": "Un grupo filtra los correos electrónicos internos de una empresa minera para avergonzarlo sobre un escándalo de contaminación. ¿Qué tipo de agente de amenazas es este?",
    "options": [
     "Hacktivistas",
-    "Delitos organizados",
-    "Niños de script",
-    "Organismos estatales"
+    "Delincuentes organizados",
+    "Atacantes inexpertos (script kiddies)",
+    "Actores estatales"
    ],
-   "explanation": "Los hacktivistas atacan para promover una causa política o social, a menudo por desfavoramiento, fugas o negación del servicio."
+   "explanation": "Los hacktivistas atacan para promover una causa política o social, a menudo mediante desfiguración de sitios web, filtraciones o denegación de servicio."
   },
   "ISC2CC-T2-027": {
    "stem": "La RTO de una firma es de tres días y su presupuesto es ajustado. ¿Cuál es el sitio de recuperación más probable que sea el adecuado?",
@@ -1281,14 +1281,14 @@
    "stem": "¿Qué añade una herramienta de gobernanza de identidad principalmente a un directorio de cuentas de usuario?",
    "options": [
     "Consultas más rápidas de las cuentas de usuario",
-    "Un lugar para almacenar contraseñas de usuario",
-    "Solicitud, examen y eliminación de los flujos de trabajo",
-    "Un solo signo en aplicaciones de nube"
+    "Un lugar para almacenar contraseñas de usuarios",
+    "Flujos de trabajo de solicitud, revisión y retirada de acceso",
+    "Inicio de sesión único en aplicaciones de nube"
    ],
-   "explanation": "Las herramientas de gobernanza de identidad automatizan las solicitudes y aprobaciones de acceso, revisiones periódicas y desprovisionamiento en sistemas. El directorio sólo almacena las cuentas."
+   "explanation": "Las herramientas de gobernanza de identidad automatizan solicitudes y aprobaciones de acceso, revisiones periódicas y desaprovisionamiento entre sistemas. El directorio solo almacena las cuentas."
   },
   "ISC2CC-T2-029": {
-   "stem": "Después de firmar, una enfermera puede abrir los diagramas de pacientes pero no puede cambiar la lista de medicamentos. ¿Qué función AAA establece ese límite?",
+   "stem": "Después de iniciar sesión, una enfermera puede abrir expedientes clínicos, pero no cambiar la lista de medicamentos. ¿Qué función de AAA establece ese límite?",
    "options": [
     "Identificación",
     "Autenticación",
@@ -1310,32 +1310,32 @@
   "ISC2CC-T2-031": {
    "stem": "¿Qué tipo de tráfico utiliza generalmente UDP?",
    "options": [
-    "Entrega por correo electrónico",
+    "Entrega de correo electrónico",
     "Transferencias de archivos por SFTP",
-    "Inicias de sesión de página web",
-    "Voz en vivo"
+    "Inicios de sesión en páginas web",
+    "Llamadas de voz en directo"
    ],
-   "explanation": "Voz y videollamadas favor UDP porque un paquete tardío es inútil y el reenviamiento añadiría retraso. Los accesos, correo electrónico y transferencia de archivos necesitan la entrega confiable de TCP."
+   "explanation": "Las llamadas de voz y video favorecen UDP porque un paquete tardío no sirve y reenviarlo añadiría retraso. Los inicios de sesión, el correo y la transferencia de archivos requieren la entrega fiable de TCP."
   },
   "ISC2CC-T2-032": {
-   "stem": "¿Qué tipo de copia de seguridad copias sólo los archivos cambiaron desde la última copia de seguridad de cualquier tipo?",
+   "stem": "¿Qué tipo de copia de seguridad copia solo los archivos modificados desde la última copia de cualquier tipo?",
    "options": [
-    "Incrementable",
-    "Total",
+    "Incremental",
+    "Completa",
     "Diferencial",
     "Espejo"
    ],
-   "explanation": "Un backup incremental copias de cambios desde la copia de seguridad más reciente, completa o incremental, por lo que cada carrera es pequeña. A restaurar entonces necesita el total más cada incremental desde."
+   "explanation": "Una copia incremental copia cambios desde la última copia de seguridad, completa o incremental, por lo que cada ejecución es pequeña. Restaurar requiere la copia completa más todas las incrementales realizadas desde entonces."
   },
   "ISC2CC-T2-033": {
    "stem": "¿Qué opción sigue mejor el principio de menos privilegio para un usuario que sólo necesita ver los informes?",
    "options": [
-    "Editar el acceso a los archivos del informe",
-    "Acceso de los administradores al servidor de informes",
-    "Acceso solo lectura a los informes",
-    "Acceso completo a la base de datos del informe"
+    "Acceso de edición a archivos de informes",
+    "Acceso de administrador al servidor de informes",
+    "Acceso de solo lectura a los informes",
+    "Acceso completo a la base de datos de informes"
    ],
-   "explanation": "El mínimo privilegio significa los derechos mínimos necesarios para hacer el trabajo. Ver los informes necesita acceso leído y nada más."
+   "explanation": "El mínimo privilegio concede los permisos mínimos necesarios para realizar el trabajo. Consultar informes requiere solo acceso de lectura."
   },
   "ISC2CC-T2-034": {
    "stem": "¿Qué suposición es parte de una mentalidad Zero Trust?",
@@ -1345,17 +1345,17 @@
     "Encriptación sólo es necesaria en Internet",
     "Los usuarios internos siempre son confiables"
    ],
-   "explanation": "Zero Trust asume la brecha, por lo que limita y verifica cada acceso y encripta el tráfico incluso dentro de la red."
+   "explanation": "La confianza cero presupone que puede haber una intrusión, por lo que limita y verifica cada acceso y cifra el tráfico incluso dentro de la red."
   },
   "ISC2CC-T2-035": {
-   "stem": "¿Qué tipo de actor de amenaza está más asociado con campañas largas, bien financiadas y robadas para robar secretos?",
+   "stem": "¿Qué tipo de actor de amenazas se asocia más con campañas prolongadas, bien financiadas y sigilosas para robar secretos?",
    "options": [
-    "Organismos estatales",
-    "Inquietos sin cuidado",
-    "Ataques no calificados",
+    "Actores estatales",
+    "Personas internas descuidadas",
+    "Atacantes inexpertos",
     "Hacktivistas"
    ],
-   "explanation": "Los actores estatales nacionales tienen recursos para amenazas persistentes avanzadas: intrusiones largas y paciente orientadas al espionaje o la perturbación."
+   "explanation": "Los actores estatales tienen recursos para amenazas persistentes avanzadas: intrusiones prolongadas y pacientes orientadas al espionaje o la interrupción."
   },
   "ISC2CC-T2-036": {
    "stem": "Los desarrolladores necesitan datos realistas de clientes para probar pero no deben ver detalles personales reales. ¿Qué técnica encaja?",

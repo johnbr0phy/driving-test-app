@@ -670,9 +670,9 @@
    "options": [
     "Regla central que inicia un runbook que solicita aprobación antes de reparar",
     "Runbook multicuenta con aprobación en cada cuenta de destino",
-    "StackSet administrado por el servicio para reenviar reglas y roles",
+    "StackSet administrado por el servicio para desplegar reglas de reenvío y roles",
     "Enlaces de observabilidad para compartir métricas centralmente",
-    "StackSet autoadministrado para reenviar reglas y roles",
+    "StackSet autoadministrado para desplegar reglas de reenvío y roles",
     "Bus central de eventos que acepta eventos de la organización"
    ]
   },
@@ -764,7 +764,7 @@
   },
   "SAP-T2-001": {
    "stem": "Un equipo de CDK quiere que falle la síntesis si algún bucket de S3 de la aplicación carece de control de versiones. ¿Qué debe añadir?",
-   "explanation": "Durante la síntesis, un aspecto de CDK recorre cada construcción dentro de su ámbito. La llamada Annotations.of(node).addError interrumpe la síntesis e impide la implementación. Agregar una etiqueta deja que la síntesis continúe. Un enlace de CloudFormation comprueba la pila cuando se implementa y la corrección de Config actúa en recursos ya implementados.",
+   "explanation": "Durante la síntesis, un aspecto de CDK recorre cada construcción dentro de su ámbito. La llamada Annotations.of(node).addError interrumpe la síntesis e impide la implementación. Agregar una etiqueta deja que la síntesis continúe. Un hook de CloudFormation comprueba la pila cuando se implementa y la corrección de Config actúa en recursos ya implementados.",
    "options": [
     "Aspecto que añade una etiqueta a cada bucket",
     "Aspecto que añade una anotación de error",

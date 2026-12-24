@@ -586,195 +586,195 @@
    "explanation": "La creación masiva permite cargar un CSV de nuevos usuarios internos en una sola operación. La invitación masiva se utiliza para invitados externos y las licencias basadas en grupos asignan licencias a cuentas que ya existen."
   },
   "AZ104-T2-011": {
-   "stem": "¿Qué grupo de operadores de KQL rema por una columna y los cuenta?",
+   "stem": "¿Qué operador de KQL agrupa filas por una columna y las cuenta?",
    "options": [
-    "Donde",
-    "proyecto",
-    "Ampliación",
-    "sin resumir"
+    "where",
+    "project",
+    "extend",
+    "summarize"
    ],
-   "explanation": "El operador summarize agrupa filas, como en summarize count() by Computer. El operador project selecciona columnas, extend las añade y where filtra las filas."
+   "explanation": "summarize agrega filas, por ejemplo summarize count() by Computer. project selecciona columnas, extend agrega columnas y where filtra."
   },
   "AZ104-T2-012": {
-   "stem": "Un administrador quiere una plantilla que describe los recursos ya desplegados en un grupo de recursos. ¿Cuál es la manera más rápida?",
+   "stem": "Un administrador quiere una plantilla que describa los recursos ya implementados en un grupo de recursos. ¿Cuál es el método más rápido?",
    "options": [
     "Abrir el registro de actividad",
-    "Escribe una plantilla a mano",
-    "Ejecutar la sincronización de azcopia en el grupo",
-    "Plantilla de exportación del grupo"
+    "Escribir la plantilla a mano",
+    "Ejecutar azcopy sync en el grupo",
+    "Exportar plantilla en el grupo"
    ],
-   "explanation": "La plantilla de exportación genera una plantilla de los recursos actuales de un grupo de recursos, que puede ser editada o convertida a Bicep."
+   "explanation": "Exportar plantilla genera una plantilla a partir de los recursos actuales de un grupo de recursos. Después puede editarse o convertirse a Bicep."
   },
   "AZ104-T2-013": {
-   "stem": "Cuando una escala se establece escalas, la VM más creada recientemente debe ser eliminada primero. ¿Qué política de escala en encaja?",
+   "stem": "Cuando un conjunto de escalado reduce horizontalmente su capacidad, debe eliminarse primero la máquina virtual creada más recientemente. ¿Qué directiva de reducción de escala encaja?",
    "options": [
-    "Saldo",
-    "Fallo",
+    "Balanced",
+    "Default",
     "NewestVM",
     "OldestVM"
    ],
-   "explanation": "NewestVM elimina primero el nuevo caso. Equilibros predeterminados en zonas y dominios de falla, luego elimina el ID de instancia más alta."
+   "explanation": "NewestVM elimina primero la instancia más nueva. Default equilibra entre zonas y dominios de error y luego elimina la instancia con el ID más alto."
   },
   "AZ104-T2-014": {
-   "stem": "Una VM tiene NSGs en su subnet y en su NIC. ¿Dónde puede un administrador ver las reglas combinadas que se aplican a él?",
+   "stem": "Una máquina virtual tiene NSG en su subred y en su NIC. ¿Dónde puede ver un administrador las reglas combinadas que se le aplican?",
    "options": [
-    "Ajustes de pares de VNet",
-    "El registro de actividad",
-    "Normas de seguridad eficaces",
-    "La tabla de ruta de la subred"
+    "Configuración de emparejamiento de la VNet",
+    "Registro de actividad",
+    "Reglas de seguridad efectivas",
+    "Tabla de rutas de la subred"
    ],
-   "explanation": "Las reglas de seguridad efectivas muestran las reglas fusionadas de cada NSG que se aplica a una interfaz de red."
+   "explanation": "Las reglas de seguridad efectivas muestran las reglas combinadas de todos los NSG que se aplican a una interfaz de red."
   },
   "AZ104-T2-015": {
-   "stem": "La tarea de rehabilitación de una política deployIfNotExists falla con un error de autorización. ¿Qué necesita la asignación de la política?",
+   "stem": "La tarea de corrección de una directiva deployIfNotExists falla con un error de autorización. ¿Qué necesita la asignación de directiva?",
    "options": [
-    "Una identidad gestionada",
-    "Una cerradura de recursos en el alcance",
-    "Modo de ejecución establecido para discapacitados",
-    "Una exclusión del alcance"
+    "Una identidad administrada",
+    "Un bloqueo de recursos en el ámbito",
+    "Modo de cumplimiento establecido en deshabilitado",
+    "Una exclusión del ámbito"
    ],
-   "explanation": "La rehabilitación para deployIfNotExists y Modificar funciona como identidad gestionada de la asignación, que necesita un papel que permita el despliegue. Sin ella la tarea no puede actuar."
+   "explanation": "La corrección de deployIfNotExists y Modify se ejecuta como la identidad administrada de la asignación, que necesita un rol que permita la implementación. Sin él, la tarea no puede actuar."
   },
   "AZ104-T2-016": {
-   "stem": "Con prioridad estándar, ¿hasta cuántas horas puede rehidratar un bloque de la toma del nivel del Archivo? Introduzca el número sólo.",
-   "explanation": "La rehidratación del archivo puede tardar hasta 15 horas en la prioridad estándar. La alta prioridad puede terminar más rápido para los bloques más pequeños a un costo más alto."
+   "stem": "Con prioridad estándar, ¿hasta cuántas horas puede tardar la rehidratación de un blob del nivel Archivo (Archive)? Escribe solo el número.",
+   "explanation": "La rehidratación desde Archivo puede tardar hasta 15 horas con prioridad estándar. Con prioridad alta puede terminar más rápido para blobs pequeños, a mayor costo."
   },
   "AZ104-T2-017": {
-   "stem": "Bajo la política predeterminada de SSPR para funciones de administrador, ¿qué método puede un Global Administrator no utilizar para restablecer una contraseña?",
+   "stem": "Según la directiva SSPR predeterminada para roles de administrador, ¿qué método no puede usar un administrador global para restablecer una contraseña?",
    "options": [
     "Teléfono móvil",
-    "Cuestiones de seguridad",
-    "Código de aplicación de autenticador",
-    "Dirección de correo electrónico supletoria"
+    "Preguntas de seguridad",
+    "Código de la aplicación Authenticator",
+    "Dirección de correo electrónico alternativa"
    ],
-   "explanation": "La política de reajuste del administrador requiere dos métodos y nunca permite preguntas de seguridad. Se puede permitir a los usuarios ordinarios utilizarlos."
+   "explanation": "La directiva de restablecimiento para administradores exige dos métodos y nunca permite las preguntas de seguridad. Los usuarios ordinarios pueden tener permiso para usarlas."
   },
   "AZ104-T2-018": {
-   "stem": "Se está encendiendo la información de VM para 50 VMs. ¿Qué recopila sus datos de rendimiento?",
+   "stem": "Se está habilitando VM Insights en 50 máquinas virtuales. ¿Qué recopila sus datos de rendimiento?",
    "options": [
-    "Azure Monitor Agent y DCR",
-    "El agente Log Analytics",
+    "Azure Monitor Agent y una DCR",
+    "El agente heredado de Log Analytics",
     "Diagnósticos de arranque",
     "Network Watcher"
    ],
-   "explanation": "VM insights utiliza Azure Monitor Agent con una regla de recopilación de datos, además del agente de dependencia si se desea la característica de mapa. El agente Log Analytics más antiguo está retirado."
+   "explanation": "VM Insights utiliza Azure Monitor Agent con una regla de recopilación de datos, además del agente Dependency si se quiere utilizar la función Map. El agente anterior de Log Analytics se ha retirado."
   },
   "AZ104-T2-019": {
-   "stem": "Una regla IP de firewall de almacenamiento permite la IP pública de una VM, pero la misma región VM está bloqueada. ¿Por qué?",
+   "stem": "Una regla de IP del firewall de una cuenta de almacenamiento permite la IP pública de una máquina virtual. Aun así, la máquina virtual de la misma región está bloqueada. ¿Por qué?",
    "options": [
-    "Las reglas IP necesitan un rango de al menos /16",
-    "Las reglas IP funcionan sólo para las acciones de archivos",
-    "Tráfico de la misma región salta las reglas IP",
-    "Las reglas IP tardan un día en aplicar"
+    "Las reglas de IP necesitan un intervalo de al menos /16",
+    "Las reglas de IP solo funcionan con recursos compartidos de archivos",
+    "El tráfico de la misma región no pasa por reglas de IP",
+    "Las reglas de IP tardan un día en aplicarse"
    ],
-   "explanation": "Las solicitudes de servicios de Azure en la misma región utilizan direcciones de Azure privadas, por lo que las reglas de red IP no tienen ningún efecto en ellos."
+   "explanation": "Las solicitudes de servicios de Azure de la misma región utilizan direcciones privadas de Azure, por lo que las reglas de red IP no tienen efecto. Usa en su lugar una regla de red virtual o un punto de conexión privado."
   },
   "AZ104-T2-020": {
-   "stem": "VNets de esponja debe utilizar la puerta de entrada VPN en un centro de VNet de pares. ¿Qué ajuste de pareado se activa en cada uno de los discursos?",
+   "stem": "Las redes virtuales radiales deben usar la puerta de enlace VPN de una red virtual central con la que están emparejadas. ¿Qué configuración de emparejamiento se activa en cada red radial?",
    "options": [
-    "Use gateways remotos",
-    "Permitir el tráfico de pasajeros",
-    "Utilice servidores DNS remotos",
-    "Permitir el tránsito por las puertas"
+    "Usar puertas de enlace remotas",
+    "Permitir tráfico reenviado",
+    "Usar servidores DNS remotos",
+    "Permitir tránsito de puerta de enlace"
    ],
-   "explanation": "El avistamiento del centro permite el tránsito por la puerta de entrada, y cada uno de los audidos utiliza la puerta de entrada remota."
+   "explanation": "El emparejamiento de la red central permite el tránsito de puerta de enlace y el de cada red radial usa la puerta de enlace remota. Las redes radiales no necesitan una puerta de enlace propia."
   },
   "AZ104-T2-021": {
-   "stem": "Un trabajo de una sola vez funciona en Azure Container Instances y no debe reiniciarse, incluso si falla. ¿Qué política de reiniciar encaja?",
+   "stem": "Un trabajo de ejecución única en Azure Container Instances no debe reiniciarse, aunque falle. ¿Qué directiva de reinicio encaja?",
    "options": [
     "OnFailure",
     "UnlessStopped",
-    "Siempre",
-    "Nunca"
+    "Always",
+    "Never"
    ],
-   "explanation": "Nunca corre los contenedores una vez. OnFailure los reinicia después de una salida no cero, y siempre, el predeterminado, los reinicia cuando se detienen."
+   "explanation": "Never ejecuta los contenedores una sola vez. OnFailure los reinicia tras un código de salida distinto de cero y Always, la opción predeterminada, los reinicia cada vez que se detienen."
   },
   "AZ104-T2-022": {
-   "stem": "¿Es verdad cada declaración sobre discos VM?",
+   "stem": "¿Es verdadera cada afirmación sobre discos de máquinas virtuales?",
    "rows": [
-    "Se puede adjuntar un disco de datos mientras se ejecuta el VM.",
-    "Un disco gestionado puede ser arrugado a un tamaño más pequeño.",
-    "Ultra Disk se puede utilizar como un disco OS."
+    "Se puede conectar un disco de datos mientras la máquina virtual está en ejecución.",
+    "Se puede reducir el tamaño de un disco administrado.",
+    "Ultra Disk se puede utilizar como disco del sistema operativo."
    ],
    "columns": [
     "Sí",
     "No"
    ],
-   "explanation": "Los discos de datos pueden ser conectados y desprendidos mientras se ejecuta un VM. Los discos gestionados pueden crecer pero no reducirse, y Ultra Disk es sólo para discos de datos."
+   "explanation": "Los discos de datos pueden conectarse y desconectarse mientras se ejecuta una máquina virtual. Los discos administrados pueden crecer, pero no reducirse, y Ultra Disk solo se utiliza para discos de datos."
   },
   "AZ104-T2-023": {
-   "stem": "Una cuenta de almacenamiento debe ser alcanzada en una dirección IP privada desde dentro de una red virtual. ¿Qué debe crearse?",
+   "stem": "Se debe acceder a una cuenta de almacenamiento mediante una dirección IP privada desde una red virtual. ¿Qué debe crearse?",
    "options": [
-    "Un punto de final privado",
-    "Una red virtual de búsqueda",
-    "Un punto final de servicio",
-    "Una puerta de entrada NAT"
+    "Un punto de conexión privado",
+    "Un emparejamiento de redes virtuales",
+    "Un punto de conexión de servicio",
+    "Una puerta de enlace NAT"
    ],
-   "explanation": "Un endpoint privado pone un NIC con IP privada de la VNet delante del servicio. Un endpoint de servicio mantiene la dirección pública del servicio."
+   "explanation": "Un punto de conexión privado coloca una NIC con IP privada de la red virtual delante del servicio. Un punto de conexión de servicio conserva la dirección pública del servicio."
   },
   "AZ104-T2-024": {
-   "stem": "Un nuevo Global Administrator no puede ver ninguna de las suscripciones de la empresa en el portal. ¿Qué les da acceso a todos ellos?",
+   "stem": "Un nuevo administrador global no puede ver ninguna suscripción de la empresa en el portal. ¿Qué le da acceso a todas?",
    "options": [
-    "Asignar el papel del lector global a ellos",
-    "Añádalos como Propietarios en cada grupo de recursos",
-    "Crear un nuevo grupo de gestión",
-    "Acceso elevado en propiedades de Entra"
+    "Asignarle el rol Global Reader",
+    "Agregarlo como Owner en cada grupo de recursos",
+    "Crear un nuevo grupo de administración",
+    "Elevar el acceso en las propiedades de Entra"
    ],
-   "explanation": "Un Global Administrator no tiene acceso por defecto a los recursos Azure. El interruptor de gestión de acceso en las propiedades de Microsoft Entra los eleva al Administrador de Accesos al Usuario en el ámbito de la raíz, desde el cual pueden otorgarse funciones."
+   "explanation": "Un administrador global no tiene acceso predeterminado a los recursos de Azure. La opción de administración de acceso en las propiedades de Microsoft Entra eleva sus permisos a User Access Administrator en el ámbito raíz, desde donde puede asignarse roles."
   },
   "AZ104-T2-025": {
-   "stem": "Después de que un bloqueo de ReadOnly se pone en una cuenta de almacenamiento, una aplicación ya no puede recuperar sus claves de acceso. ¿Por qué?",
+   "stem": "Después de aplicar un bloqueo ReadOnly a una cuenta de almacenamiento, una aplicación ya no puede recuperar sus claves de acceso. ¿Por qué?",
    "options": [
-    "Las claves de lista es una operación POST",
-    "El firewall de almacenamiento encendido",
-    "La cerradura bloquea cada lectura",
-    "La cerradura gira ambas teclas"
+    "Enumerar claves es una operación POST",
+    "El firewall de almacenamiento se activó",
+    "El bloqueo impide todas las lecturas",
+    "El bloqueo rota ambas claves"
    ],
-   "explanation": "A ReadOnly bloquea las operaciones que no sean lecturas, y las claves de la cuenta de almacenamiento de la lista es una solicitud POST, por lo que está bloqueado."
+   "explanation": "Un bloqueo ReadOnly impide operaciones distintas de lecturas. Enumerar las claves de una cuenta de almacenamiento es una solicitud POST, por lo que se bloquea. Las lecturas ordinarias siguen funcionando."
   },
   "AZ104-T2-026": {
-   "stem": "¿Dónde deben guardarse las claves gestionadas por el cliente para el encriptado de Azure Storage?",
+   "stem": "¿Dónde deben conservarse las claves administradas por el cliente para el cifrado de Azure Storage?",
    "options": [
-    "Key Vault o HSM administrado",
-    "En la configuración Azure App Configuration",
+    "Key Vault o Managed HSM",
+    "En la configuración de Azure App Configuration",
     "En la propia cuenta de almacenamiento",
-    "En una cuota de archivo Azure"
+    "En un recurso compartido de archivos de Azure"
    ],
-   "explanation": "Las claves gestionadas por el cliente para Azure Storage deben almacenarse en Azure Key Vault o Azure Key Vault Managed HSM. Sin ellas, los datos se cifran con las claves administradas por Microsoft."
+   "explanation": "Las claves administradas por el cliente para Azure Storage deben almacenarse en Azure Key Vault o Azure Key Vault Managed HSM. Sin ellas, los datos se cifran con claves administradas por Microsoft."
   },
   "AZ104-T2-027": {
-   "stem": "Los administradores deben seguir la latencia y la pérdida de paquetes entre una VM y un servidor en el local, verificado continuamente con el tiempo. ¿Qué herramienta encaja?",
+   "stem": "Los administradores deben controlar de forma continua y a lo largo del tiempo la latencia y pérdida de paquetes entre una máquina virtual y un servidor local. ¿Qué herramienta encaja?",
    "options": [
-    "Control de flujo IP",
-    "Siguiente hop",
-    "Monitor de conexión",
-    "Captura de paquete en el VM"
+    "IP flow verify",
+    "Next hop",
+    "Connection monitor",
+    "Captura de paquetes en la máquina virtual"
    ],
-   "explanation": "El monitor de conexión realiza pruebas continuas entre los puntos finales e informa de latencia, pérdida y topología. Control de flujo IP y el siguiente tubo son cheques de una sola vez."
+   "explanation": "Connection monitor ejecuta pruebas continuas entre puntos de conexión e informa sobre latencia, pérdida y topología. IP flow verify y Next hop son comprobaciones puntuales."
   },
   "AZ104-T2-028": {
-   "stem": "¿A qué se puede escalar un App Service plan Básico? Introduzca el número solamente.",
-   "explanation": "Los planes básicos se escalan manualmente a la mayoría de tres casos. Standard permite hasta diez y añade autoescala."
+   "stem": "¿A cuántas instancias como máximo puede escalar horizontalmente un plan Basic de App Service? Escribe solo el número.",
+   "explanation": "Los planes Basic pueden escalarse manualmente hasta un máximo de tres instancias. Standard permite hasta diez y agrega escalado automático."
   },
   "AZ104-T2-029": {
-   "stem": "Un conjunto de escala debe agregar instancias cuando la CPU promedio permanece por encima del 70% durante 10 minutos. ¿Qué debe configurarse?",
+   "stem": "Un conjunto de escalado debe agregar instancias cuando el promedio de CPU supera el 70 % durante 10 minutos. ¿Qué debe configurarse?",
    "options": [
-    "Una política de escala",
-    "Perfil de escala programada recurrente",
-    "Una regla de autoescala basada en métricas",
-    "Un tamaño VM más grande"
+    "Una directiva de reducción de escala",
+    "Un perfil de escalado programado recurrente",
+    "Una regla de escalado automático basada en métricas",
+    "Un tamaño de máquina virtual mayor"
    ],
-   "explanation": "Las reglas de autoescala actúan sobre métricas como la CPU porcentual en una ventana temporal. Las políticas de escala sólo deciden qué instancia se elimina."
+   "explanation": "Las reglas de escalado automático actúan sobre métricas como Percentage CPU durante un intervalo de tiempo. Las directivas de reducción de escala solo deciden qué instancia se elimina."
   },
   "AZ104-T2-030": {
-   "stem": "Las solicitudes de un dispositivo del usuario deben seguir yendo al mismo backend VM. ¿Qué configuración de persistencia de la sesión del balanceador se ajusta?",
+   "stem": "Las solicitudes del dispositivo de un usuario deben seguir llegando a la misma máquina virtual de back-end. ¿Qué configuración de persistencia de sesión del equilibrador de carga encaja?",
    "options": [
-    "Cliente IP",
-    "Probeta de salud",
-    "Ninguno",
+    "IP del cliente",
+    "Sondeo de estado",
+    "Ninguna",
     "IP flotante"
    ],
-   "explanation": "La persistencia de IP de cliente envía el tráfico de un cliente al mismo backend. Ninguno, el predeterminado, se extiende por un hash de cinco puntos."
+   "explanation": "La persistencia de IP del cliente envía el tráfico de un cliente al mismo back-end. None, la opción predeterminada, distribuye flujos mediante un hash de cinco elementos."
   },
   "AZ104-T2-031": {
    "stem": "Azure Backup debe llegar a una cuenta de almacenamiento cuyo firewall permite las redes seleccionadas solamente. ¿Qué excepción ayuda?",

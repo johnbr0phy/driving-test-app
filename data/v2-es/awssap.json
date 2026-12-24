@@ -919,15 +919,15 @@
    "stem": "Una aplicación de enriquecimiento nocturno llama a Bedrock bajo demanda y puede aceptar respuestas más lentas. ¿Cuál cambio de un parámetro reduce el costo?",
    "explanation": "El parámetro service_tier permite elegir Flex, que reduce el precio a cambio de un tiempo de procesamiento mayor. Priority cuesta más y responde más rápido. Provisioned Throughput implica contratar capacidad, sin que se configure en cada solicitud.",
    "options": [
-    "Registro de invocación a S3",
-    "Titular de servicios prioritarios",
+    "Registro de invocaciones en S3",
+    "Nivel de servicio Priority",
     "Provisioned Throughput",
-    "Titular de servicio flexible"
+    "Nivel de servicio Flex"
    ]
   },
   "SAP-T2-017": {
-   "stem": "Un banco quiere que los agentes de AI analicen COBOL, lo dividan en dominios de negocios y lo vuelvan a hacer a Java. ¿Qué servicio?",
-   "explanation": "AWS Transform analiza z/OS COBOL y PL/I código, genera documentación, lo descompone en dominios, planifica olas y refactores COBOL a Java. MGN rehúne servidores y Refactor Spaces ya no está abierto a nuevos clientes.",
+   "stem": "Un banco quiere que agentes de IA analicen COBOL, lo dividan en dominios empresariales y lo refactoricen a Java. ¿Qué servicio es adecuado?",
+   "explanation": "AWS Transform analiza código COBOL y PL/I de z/OS, genera documentación, lo descompone en dominios, planifica oleadas y refactoriza COBOL a Java. MGN realoja servidores, y Refactor Spaces ya no está abierto a clientes nuevos.",
    "options": [
     "AWS Transform MGN",
     "AWS Transform para mainframe",
@@ -939,125 +939,125 @@
    "stem": "Un despliegue azul/verde ECS a través de CodeDeploy se encuentra detrás de un Network Load Balancer. ¿Qué cambio de tráfico puede utilizar?",
    "explanation": "Con Network Load Balancer, CodeDeploy solo admite CodeDeployDefault.ECSAllAtOnce para ECS. Las implementaciones canary y lineales de CodeDeploy requieren Application Load Balancer. Las estrategias integradas en ECS también las permiten con Network Load Balancer.",
    "options": [
-    "Canario durante 15 minutos",
+    "Despliegue canario durante 15 minutos",
     "Configuración lineal personalizada",
-    "Línea cada 3 minutos",
-    "De inmediato, en un paso"
+    "Despliegue lineal cada 3 minutos",
+    "Todo a la vez, en un solo paso"
    ]
   },
   "SAP-T2-019": {
-   "stem": "Millones de descripciones de productos necesitan resúmenes de roca durante la noche, y nadie espera en los resultados. ¿Qué enfoque se ajusta?",
-   "explanation": "La inferencia de lotes toma los instrucciones de los archivos en S3, los ejecuta asincrónicamente en un trabajo, y escribe resultados de vuelta a S3, que se adapta a los conjuntos de datos fuera de línea grandes. Un bucle de llamadas a pedido puede funcionar, pero añade código cliente para ejecutar, ritmo y seguimiento millones de solicitudes.",
+   "stem": "Millones de descripciones de productos necesitan resúmenes de Bedrock durante la noche, y nadie espera los resultados de forma síncrona. ¿Qué estrategia es adecuada?",
+   "explanation": "La inferencia por lotes toma instrucciones de archivos en S3, las ejecuta de forma asíncrona en un trabajo y escribe los resultados en S3, lo que es adecuado para conjuntos grandes de datos sin procesamiento interactivo. Un bucle de llamadas bajo demanda puede funcionar, pero añade código de cliente para ejecutar, regular y seguir millones de solicitudes.",
    "options": [
-    "Trabajo de inferencia de lotes de S3",
-    "Agente que llama al modelo por artículo",
-    "Llamadas inversas en un bucle",
-    "Base de conocimientos con RetrieveAndGenerate"
+    "Trabajo de inferencia por lotes que lee desde S3",
+    "Agente que llama al modelo por elemento",
+    "Llamadas bajo demanda a Converse en un bucle",
+    "Base de conocimiento con RetrieveAndGenerate"
    ]
   },
   "SAP-T2-020": {
-   "stem": "El tráfico de 40 cuentas de carga de trabajo debe pasar un filtro central que sólo permite nombres de dominio aprobados. ¿Qué cabe?",
-   "explanation": "AWS Network Firewall es un firewall que puede permitir dominios confiables y filtra cualquier tráfico que se enrutó hasta sus puntos finales, incluyendo el tráfico que llega a través de una puerta de tránsito. Grupos de seguridad y red ACLs filtran tráfico para casos y subredes, no por nombre de dominio de destino.",
+   "stem": "El tráfico saliente de 40 cuentas de carga de trabajo debe pasar por un filtro central que solo permita nombres de dominio aprobados. ¿Qué opción es adecuada?",
+   "explanation": "AWS Network Firewall es un firewall con estado que permite incluir dominios de confianza en una lista de permitidos y filtra todo el tráfico enrutado a sus puntos de conexión, incluido el que llega por una Transit Gateway. Los grupos de seguridad y las ACL de red filtran tráfico de instancias y subredes, no por nombre del dominio de destino.",
    "options": [
     "ACL de red en cada subred privada",
-    "AWS WAF en cada puerta de entrada NAT",
+    "AWS WAF en cada puerta de enlace NAT",
     "Grupos de seguridad con reglas de dominio",
-    "Network Firewall en una inspección VPC"
+    "Network Firewall en una VPC de inspección"
    ]
   },
   "SAP-T2-021": {
-   "stem": "Un corredor asume un papel amplio para muchos inquilinos. ¿Cómo pueden las credenciales de cada inquilino limitarse a su prefijo S3?",
+   "stem": "Un intermediario asume un rol con permisos amplios para muchos clientes (tenants). ¿Cómo puede limitar las credenciales de cada cliente a su prefijo de S3?",
    "explanation": "Una política de sesión que se pasa a AssumeRole limita los permisos de esa sesión a la intersección de las políticas del rol y de la sesión. Así se puede limitar a cada inquilino a su propio prefijo. Un límite de permisos asociado al rol se aplicaría a todos los inquilinos.",
    "options": [
-    "Política de papel editada por solicitud",
-    "Política de sesión aprobada en AssumeRole",
-    "Permisos límite para cada inquilino",
-    "Negar declaración en la política de confianza"
+    "Política del rol modificada por solicitud",
+    "Política de sesión pasada a AssumeRole",
+    "Límite de permisos por cliente",
+    "Declaración de denegación en la política de confianza"
    ]
   },
   "SAP-T2-022": {
    "stem": "Una cuenta nueva utiliza Security Hub CSPM pero no ha encendido el nuevo Security Hub. La mayoría de los controles no producen hallazgos. ¿Qué falta?",
-   "explanation": "Security Hub CSPM ejecuta la mayoría de controles mediante reglas AWS Config conectadas con el servicio, por lo que Config debe ser habilitado y recursos de grabación; el grabador se crea para usted sólo cuando Security Hub está encendida también. GuardDuty y Inspector envían sus propios hallazgos pero no control de la unidad de control.",
+   "explanation": "Security Hub CSPM ejecuta la mayoría de las comprobaciones de controles mediante reglas de AWS Config vinculadas al servicio, por lo que Config debe estar habilitado y registrar recursos; el registrador se crea automáticamente solo cuando también está activado Security Hub. GuardDuty e Inspector envían sus propios hallazgos, pero no ejecutan las comprobaciones de los controles.",
    "options": [
     "GuardDuty en la cuenta",
-    "Ruta de CloudTrail en toda la región",
-    "Inspección EC2",
-    "AWS Config resource recording"
+    "Registro de seguimiento de CloudTrail para toda la organización",
+    "Análisis de EC2 de Inspector",
+    "Registro de recursos de AWS Config"
    ]
   },
   "SAP-T2-023": {
-   "stem": "Un equipo ha configurado ECR gestionado firma con Signer. ¿En qué punto se genera una firma para una imagen?",
-   "explanation": "La firma administrada genera una firma cuando se empuja una imagen. La firma del cliente requiere una operación separada. La configuración de la exploración y la etiqueta no crea firmas.",
+   "stem": "Un equipo ha configurado la firma administrada de ECR con Signer. ¿En qué momento se genera la firma de una imagen?",
+   "explanation": "La firma administrada genera una firma cuando se sube una imagen. La firma del cliente requiere una operación independiente. Los ajustes de análisis y etiquetas no crean firmas.",
    "options": [
-    "Cuando la imagen se tira primero",
-    "Cuando una etiqueta se hace inmutable",
-    "Cuando el análisis de vulnerabilidad se completa",
-    "Cuando la imagen es empujada"
+    "Cuando se descarga por primera vez la imagen",
+    "Cuando se hace inmutable una etiqueta",
+    "Cuando termina el análisis de vulnerabilidades",
+    "Cuando se sube la imagen"
    ]
   },
   "SAP-T2-024": {
    "stem": "Tres equipos llaman al mismo modelo Bedrock. Finanzas necesita el gasto de cada equipo en informes de facturación. ¿Qué cabe?",
-   "explanation": "Un perfil de inferencia de aplicaciones puede llevar etiquetas de asignación de costos, por lo que las llamadas hechas a través del perfil de cada equipo aparecen por etiqueta en herramientas de facturación. Registros de invocación y métricas de token muestran uso en lugar de facturar costo por equipo, y una anomalía monitore las banderas gasto inusual.",
+   "explanation": "Un perfil de inferencia de aplicación puede tener etiquetas de asignación de costos, de modo que las llamadas que hace cada equipo mediante su perfil aparecen por etiqueta en las herramientas de facturación. Los registros de invocaciones y las métricas de tokens muestran uso, no costos facturados por equipo, y un monitor de anomalías señala gastos inusuales.",
    "options": [
-    "Monitor de anomalías de coste por equipo",
-    "Metrómetros de token CloudWatch por modelo",
-    "Etiquetas de perfil de inferencia de aplicación",
-    "Registro de invocación modelo a S3"
+    "Monitor de anomalías de costos por equipo",
+    "Métricas de tokens de CloudWatch por modelo",
+    "Etiquetas de perfiles de inferencia de aplicación",
+    "Registro de invocaciones de modelos en S3"
    ]
   },
   "SAP-T2-025": {
    "stem": "Las instancias de EC2 sin estado y Aurora MySQL deben recuperarse de una interrupción regional en dos horas y perder como máximo un minuto de datos. ¿Qué tipo de entorno de reserva en una segunda región cuesta menos?",
-   "explanation": "Un grupo secundario sin cabeza no tiene instancia DB, por lo que paga por almacenamiento pero no compute, mientras que Aurora mantiene su volumen en sincronización con un lag normalmente medido en segundos. En un desastre debe añadir una instancia de DB antes de fallar y luego comenzar los servidores, que el objetivo de dos horas deja tiempo. Mantener una instancia de DB o servidores en la segunda Región cuesta más de lo que estos objetivos necesitan, y instantáneas por hora pueden perder mucho más de un minuto de datos.",
+   "explanation": "Un clúster secundario sin instancias de base de datos no tiene costo de cómputo, solo de almacenamiento, mientras Aurora mantiene sincronizado su volumen con un retraso generalmente de segundos. Ante un desastre se debe añadir una instancia de base de datos antes de realizar la conmutación por error y luego iniciar los servidores, para lo que el objetivo de dos horas deja tiempo. Mantener en ejecución una instancia de base de datos o servidores en la segunda región cuesta más de lo necesario para estos objetivos, y las instantáneas por hora pueden perder mucho más de un minuto de datos.",
    "options": [
-    "Base de datos mundial Aurora, una instancia de la Junta de Comercio, no EC2",
-    "Base de datos global Aurora, una instancia DB, pequeña flota EC2",
-    "Copias instantáneas de Aurora, no EC2",
-    "Base de datos mundial Aurora, sin instancia DB o EC2"
+    "Aurora Global Database, una instancia de base de datos, sin EC2",
+    "Aurora Global Database, una instancia de base de datos, una flota EC2 pequeña",
+    "Copias de instantáneas de Aurora cada hora, sin EC2",
+    "Aurora Global Database, sin instancia de base de datos ni EC2"
    ]
   },
   "SAP-T2-026": {
-   "stem": "La seguridad debe enumerar cada bucket, clave KMS y papel IAM que otorga acceso a los directores fuera de la organización. ¿Qué cabe?",
-   "explanation": "Un analizador de acceso externo IAM Access Analyzer con la organización como zona de confianza lee las políticas de recursos sobre buckets, roles, claves KMS y más, e informa cada uno compartido fuera de ella. CloudTrail registra llamadas que se hicieron, no accede a esa subvención de políticas.",
+   "stem": "Seguridad debe enumerar cada bucket, clave de KMS y rol de IAM que conceda acceso a entidades principales externas a la organización. ¿Qué opción es adecuada?",
+   "explanation": "Un analizador de acceso externo de IAM Access Analyzer con la organización como zona de confianza lee las políticas de recursos de buckets, roles, claves KMS y otros recursos, e informa de cada uno que se comparte fuera de ella. CloudTrail registra llamadas realizadas, no los accesos concedidos por políticas.",
    "options": [
-    "Access Analyzer, org como zona de confianza",
-    "Informe del inventario del bucket de Amazon Macie",
-    "CloudTrail Lake consultas de acceso",
-    "AWS Config gestiona reglas para S3"
+    "Access Analyzer, organización como zona de confianza",
+    "Informe de inventario de buckets de Amazon Macie",
+    "Consultas de acceso de CloudTrail Lake",
+    "Reglas administradas de AWS Config para S3"
    ]
   },
   "SAP-T2-027": {
-   "stem": "Los servicios del ECS en grupos de una región necesitan descubrimiento de nombres cortos y métricas per-call sin cargo adicional. ¿Qué cabe?",
-   "explanation": "Service Connect añade un proxy gestionado a cada tarea, da nombres cortos dentro de un espacio de nombres Cloud Map que puede abarcar los clusters en una Región, e informa métricas estándar, sin cargo adicional más allá del compute de tarea. VPC Lattice también funciona pero facturas por servicio, solicitud y datos.",
+   "stem": "Los servicios de ECS repartidos entre clústeres de una región necesitan descubrimiento mediante nombres cortos y métricas por llamada sin costo adicional. ¿Qué opción es adecuada?",
+   "explanation": "Service Connect añade un proxy administrado a cada tarea, proporciona nombres cortos dentro de un espacio de nombres de Cloud Map que puede abarcar clústeres en una región y comunica métricas estándar, sin costo adicional al cómputo de la tarea. VPC Lattice también funciona, pero factura por servicio, solicitud y datos.",
    "options": [
     "ALB interno para cada servicio",
-    "VPC Lattice service network",
-    "Cloud Map DNS descubrimiento sólo",
-    "ECS Service Connect namespace"
+    "Red de servicios de VPC Lattice",
+    "Solo descubrimiento DNS de Cloud Map",
+    "Espacio de nombres de ECS Service Connect"
    ]
   },
   "SAP-T2-028": {
-   "stem": "CodePipeline se despliega a cuatro Regiones en secuencia. Una alarma puede viajar 20 minutos después del despliegue. ¿Cómo puede el proceso detener y revolver la Región automáticamente?",
-   "explanation": "Una condición de éxito se ejecuta después de que el escenario tenga éxito y antes de que el proceso proceda, su regla CloudWatchAlarm puede incluir un tiempo de espera, y su resultado puede ser un retroceso. Una condición de entrada sólo puede fallar o saltar la siguiente etapa, por lo que la región defectuosa permanece como es. La vuelta en el fracaso del escenario no actúa aquí porque el escenario tuvo éxito, y una aprobación manual necesita una persona.",
+   "stem": "CodePipeline despliega en cuatro regiones de forma secuencial. Una alarma puede activarse 20 minutos después del despliegue. ¿Cómo puede la canalización detenerse y revertir automáticamente esa región?",
+   "explanation": "Una condición tras éxito se ejecuta cuando una etapa termina correctamente y antes de que la canalización siga; su regla CloudWatchAlarm puede incluir un tiempo de espera y su resultado puede ser una reversión. Una condición de entrada solo puede hacer fallar u omitir la siguiente etapa, por lo que la región defectuosa no cambia. La reversión al fallar una etapa no actúa aquí porque la etapa tuvo éxito; una aprobación manual requiere una persona.",
    "options": [
-    "Aprobación manual después de comprobar alarmas",
-    "Control de alarma de éxito con una espera y vuelta",
-    "Regreso automático en el fracaso del escenario",
-    "Control de alarma que falla la entrada a la siguiente etapa"
+    "Aprobación manual tras comprobar las alarmas",
+    "Comprobación de alarma tras éxito con espera y reversión",
+    "Reversión automática al fallar una etapa",
+    "Comprobación de alarma que impide entrar en la siguiente etapa"
    ]
   },
   "SAP-T2-029": {
-   "stem": "Un administrador delegado de GuardDuty se estableció sólo en nosotros-este-1. Cuentas en eu-west-1 no muestran ningún hallazgo allí. ¿Por qué?",
+   "stem": "Se designó un administrador delegado de GuardDuty solo en us-east-1. Las cuentas de eu-west-1 no muestran hallazgos allí. ¿Por qué?",
    "explanation": "GuardDuty es regional: el administrador delegado administra a los miembros sólo en las Regiones donde fue designado, y la misma cuenta debe ser utilizada en cada Región. Los miembros de la organización se añaden a través de AWS Organizations, no invitaciones.",
    "options": [
-    "Las cuentas de los miembros deben aceptar invitaciones",
-    "SCPs bloquean a GuardDuty fuera de nosotros-este-1",
-    "Los hallazgos se guardan en Security Hub solamente",
-    "Cada Región necesita su propia designación"
+    "Las cuentas miembro deben aceptar invitaciones",
+    "Las SCP bloquean GuardDuty fuera de us-east-1",
+    "Los hallazgos se conservan solo en Security Hub",
+    "Cada región necesita su propia designación"
    ]
   },
   "SAP-T2-030": {
-   "stem": "Un equipo añade una segunda región a una tabla global de DynamoDB ocupada. ¿Qué carga continua añade?",
-   "explanation": "La factura de tablas globales replicadas escribe en cada Región que tiene una réplica, y cada réplica paga por su propio almacenamiento. Almacenamiento en la primera Región no duplica, no hay punto final o cuota de licencia para una réplica, y DynamoDB no cobra ninguna cuota de transferencia de la región cruzada para la replicación.",
+   "stem": "Un equipo añade una segunda región a una tabla global de DynamoDB con mucha actividad. ¿Qué cargo continuo añade?",
+   "explanation": "Las tablas globales facturan las escrituras replicadas en cada región con una réplica y cada réplica paga su propio almacenamiento. El almacenamiento de la primera región no se duplica, no hay tarifa de punto de conexión ni de licencia por réplica y DynamoDB no cobra transferencia entre regiones por la replicación.",
    "options": [
     "Unidades de escritura replicadas por Región",
     "Almacenamiento doble en la primera Región",
@@ -1066,88 +1066,88 @@
    ]
   },
   "SAP-T2-031": {
-   "stem": "Justo antes de una transferencia de base global de Aurora, la Región primaria se desconecta. ¿Qué acción promueve una secundaria ahora y automáticamente se reincorpora a la Región recuperada?",
-   "explanation": "La insuficiencia administrada promueve un secundario durante una salida y reingresa a la Región recuperada como secundaria. La transferencia necesita grupos saludables. La separación o restauración requiere reconstruir los enlaces.",
+   "stem": "Justo antes de un cambio de región planificado de Aurora Global Database, la región primaria queda desconectada. ¿Qué acción promueve ahora una secundaria y reincorpora automáticamente la región recuperada?",
+   "explanation": "La conmutación por error administrada promueve una región secundaria durante una interrupción y reincorpora la región recuperada como secundaria. Un cambio planificado necesita clústeres en buen estado. Desvincular o restaurar requiere reconstruir los enlaces.",
    "options": [
-    "Cambio a la agrupación secundaria",
-    "Restaurar una instantánea en la Región secundaria",
-    "Desvincular y promover el grupo secundario",
-    "Realizar una falla administrada a la secundaria"
+    "Realizar un cambio planificado al clúster secundario (switchover)",
+    "Restaurar una instantánea en la región secundaria",
+    "Desvincular y promover el clúster secundario",
+    "Realizar una conmutación por error administrada a la secundaria"
    ]
   },
   "SAP-T2-032": {
-   "stem": "Una firma SaaS sirve miles de modelos de personas raramente llamados por cada contenedor en un marco, con respuestas en tiempo real. ¿Qué recortes cuestan?",
-   "explanation": "Un endpoint multimodelo carga modelos de S3 bajo demanda en un contenedor compartido, sirviendo a muchos modelos de uso frecuente de una flota. Inferencia sin servidor no admite puntos finales multimodelo, y endpoints asinc no responden en la misma llamada.",
+   "stem": "Una firma SaaS sirve miles de modelos por cliente (tenant) que se invocan poco, con un mismo framework y respuestas en tiempo real. ¿Qué reduce el costo?",
+   "explanation": "Un punto de conexión multimodelo carga los modelos de S3 bajo demanda en un contenedor compartido, atendiendo muchos modelos de uso poco frecuente desde una flota. Serverless Inference no admite puntos de conexión multimodelo y los asíncronos no responden en la misma llamada.",
    "options": [
-    "Punto final asincrónico por inquilino",
-    "Punto final en tiempo real para cada inquilino",
-    "Punto final multimodelo sin servidor",
-    "Punto final multimodelo en una flota"
+    "Punto de conexión asíncrono por cliente",
+    "Punto de conexión en tiempo real por cliente",
+    "Punto de conexión multimodelo sin servidor",
+    "Punto de conexión multimodelo en una única flota"
    ]
   },
   "SAP-T2-033": {
-   "stem": "Una tabla líder DynamoDB de alta calidad necesita microsegundo lecturas con mínimo cambio de código. Eventualmente lecturas consistentes son buenas. ¿Qué cabe?",
-   "explanation": "DAX es un caché en memoria que es compatible con API con DynamoDB y cortes eventualmente lecturas consistentes de milisegundos a microsegundos con cambios mínimos de código. ElastiCache también puede caché, pero la aplicación debe agregar su propia lógica de caché, y más capacidad de lectura no alcanza la latencia de microsegundo.",
+   "stem": "Una clasificación de DynamoDB con muchas lecturas necesita lecturas en microsegundos con cambios mínimos de código. Se aceptan lecturas con coherencia eventual. ¿Qué opción es adecuada?",
+   "explanation": "DAX es una caché en memoria compatible con la API de DynamoDB y reduce las lecturas con coherencia eventual de milisegundos a microsegundos con cambios mínimos de código. ElastiCache también puede almacenar en caché, pero la aplicación debe añadir su propia lógica de caché; una mayor capacidad de lectura no alcanza una latencia de microsegundos.",
    "options": [
-    "ElastiCache con código de caché-aside",
-    "réplica de tabla global de DynamoDB",
-    "Capacidad de lectura superior sobre el cuadro",
+    "ElastiCache con código cache-aside",
+    "Réplica de tabla global de DynamoDB",
+    "Mayor capacidad de lectura en la tabla",
     "DynamoDB Accelerator (DAX)"
    ]
   },
   "SAP-T2-034": {
-   "stem": "Las cuentas de estadificación y producción deben desplegar únicamente modelos aprobados de una cuenta de capacitación y conservar el linaje sin volver a registrar modelos. ¿Qué configuración del Registro Modelo cabe?",
-   "explanation": "SageMaker Model Registry mantiene versiones, lineage y estado de aprobación en un grupo modelo, las políticas de recursos permiten que otras cuentas despleguen de él, y un cambio a Aprobado puede comenzar el proceso de implementación. Un grupo en cada cuenta significa registrar versiones de nuevo.",
+   "stem": "Las cuentas de preproducción y producción deben desplegar solo modelos aprobados de una cuenta de entrenamiento y conservar la trazabilidad sin volver a registrarlos. ¿Qué configuración de Model Registry es adecuada?",
+   "explanation": "SageMaker Model Registry mantiene versiones, trazabilidad y estado de aprobación en un grupo de modelos; las políticas de recursos permiten a otras cuentas desplegar desde él y un cambio a Approved puede iniciar la canalización de despliegue. Desplegar al registrar omite la aprobación. Un grupo en cada cuenta implica registrar las versiones de nuevo.",
    "options": [
-    "Grupo modelo compartido, despliegue en aprobación",
-    "Grupos separados, despliegue en el registro",
-    "Grupo modelo compartido, despliegue en el registro",
-    "Grupos separados, desplieguen a la aprobación"
+    "Grupo de modelos compartido, desplegar al aprobar",
+    "Grupos separados, desplegar al registrar",
+    "Grupo de modelos compartido, desplegar al registrar",
+    "Grupos separados, desplegar al aprobar"
    ]
   },
   "SAP-T2-035": {
-   "stem": "Un proceso debe fallar cualquier cambio de política de IAM que otorga más acceso que la versión aprobada. ¿Qué cabe?",
-   "explanation": "Las comprobaciones de políticas personalizadas de IAM Access Analyzer comparan una política actualizada con las declaraciones de la versión y la bandera existentes que otorgan un nuevo acceso, de modo que un proceso puede detener el cambio. La generación de políticas construye una política de actividad CloudTrail, y una regla de Config sólo reacciona después del despliegue.",
+   "stem": "Una canalización debe rechazar cualquier cambio de política de IAM que conceda más acceso que la versión aprobada. ¿Qué opción es adecuada?",
+   "explanation": "Las comprobaciones personalizadas de IAM Access Analyzer comparan una política actualizada con la versión existente y señalan declaraciones que conceden nuevos accesos, permitiendo detener el cambio en una canalización. La generación de políticas crea una política a partir de la actividad de CloudTrail y una regla de Config solo reacciona después del despliegue.",
    "options": [
-    "Access Analyzer policy generation",
-    "Verificación de políticas personalizadas Access Analyzer",
-    "Regla de Config sobre los cambios de política de la IAM",
-    "Simulador de políticas IAM se ejecuta en la construcción"
+    "Generación de políticas de Access Analyzer",
+    "Comprobación de políticas personalizada de Access Analyzer",
+    "Regla de Config para cambios de políticas de IAM",
+    "Simulador de políticas de IAM ejecutado durante la compilación"
    ]
   },
   "SAP-T2-036": {
-   "stem": "EC2, Lambda y EKS servicios en muchas cuentas con CIDRs superpuestos deben llamarse mutuamente bajo reglas de IAM. ¿Qué cabe?",
-   "explanation": "VPC Lattice conecta servicios en EC2, Lambda, ECS y EKS en cuentas, soporta la superposición CIDRs, y aplica políticas de auth IAM por servicio o red de servicio. Service Connect sólo enlaces ECS servicios, y VPC la búsqueda no puede unirse a VPCs con bloques CIDR superpuestos.",
+   "stem": "Los servicios de EC2, Lambda y EKS de muchas cuentas con CIDR solapados deben llamarse entre sí según reglas de IAM. ¿Qué opción es adecuada?",
+   "explanation": "VPC Lattice conecta servicios en EC2, Lambda, ECS y EKS entre cuentas, admite CIDR solapados y aplica políticas de autorización de IAM por servicio o red de servicios. Service Connect solo conecta servicios de ECS y el emparejamiento no puede conectar VPC con bloques CIDR solapados.",
    "options": [
-    "ECS Service Connect namespace",
-    "Espacio de nombre de Cloud Map compartido por RAM",
-    "VPC mirando en una malla completa",
-    "VPC Lattice service network"
+    "Espacio de nombres de ECS Service Connect",
+    "Espacio de nombres de Cloud Map compartido mediante RAM",
+    "Emparejamiento de VPC en malla completa",
+    "Red de servicios de VPC Lattice"
    ]
   },
   "SAP-T2-037": {
-   "stem": "Control Tower debe bloquear las pilas CloudFormation cuyos recursos rompen una regla, antes de que se proporcione algo. ¿Qué tipo de control?",
-   "explanation": "Los controles proactivos utilizan ganchos CloudFormation para comprobar los recursos antes de que se proporcionen, y no se crean recursos no compatibles. Los controles de detective son reglas de Config que informan después del hecho, y los controles preventivos son SCPs, RCPs y políticas declarativas que niegan las acciones de API.",
+   "stem": "Control Tower debe bloquear pilas de CloudFormation cuyos recursos incumplen una regla antes de aprovisionar nada. ¿Qué tipo de control se debe usar?",
+   "explanation": "Los controles proactivos usan hooks de CloudFormation para comprobar los recursos antes de aprovisionarlos, y no se crean los recursos que incumplen. Los controles de detección son reglas de Config que informan después de los hechos; los controles preventivos son SCP, RCP y políticas declarativas que deniegan acciones de API.",
    "options": [
-    "Control de detectives",
+    "Control de detección",
     "Control preventivo",
     "Control obligatorio",
     "Control proactivo"
    ]
   },
   "SAP-T2-038": {
-   "stem": "Los objetos S3 son copiados a otra Región sólo para la recuperación de desastres y rara vez se leen. ¿Qué recortes de réplica cuesta?",
+   "stem": "Los objetos de S3 se copian a otra región solo para recuperación ante desastres y rara vez se leen. ¿Qué reduce el costo de las réplicas?",
    "explanation": "Una regla de replicación puede escribir réplicas directamente en una clase más barata, como S3 Glacier Flexible Retrieval o Deep Archive. Replication Time Control añade un SLA de 15 minutos a un coste adicional, y Batch Replication sólo copia los objetos existentes.",
    "options": [
-    "Replicar en una clase de glaciares",
-    "Enciende el control del tiempo de replicación",
-    "La misma clase de almacenamiento que la fuente",
-    "Replicación de objetos antiguos"
+    "Replicar en una clase Glacier",
+    "Activar Replication Time Control",
+    "La misma clase de almacenamiento que el origen",
+    "Batch Replication de objetos antiguos"
    ]
   },
   "SAP-T2-039": {
-   "stem": "¿Puede cada aplicación cumplir con sus objetivos de RTO y RPO para los outages de zona y Región? ¿Qué servicio comprueba esto?",
-   "explanation": "Resilience Hub evalúa una aplicación contra una política de resiliencia que establece RTO y RPO por tipo de perturbación, incluyendo AZ y Region, e informa sobre deriva y recomendaciones. FIS inyecta fallas pero no marca una aplicación contra una política.",
+   "stem": "¿Puede cada aplicación cumplir sus objetivos de RTO y RPO en caso de interrupciones de zona y región? ¿Qué servicio lo comprueba?",
+   "explanation": "Resilience Hub evalúa una aplicación según una política de resiliencia que establece RTO y RPO por tipo de interrupción, incluidas las de zona y región, y señala desviaciones y recomendaciones. FIS inyecta fallos, pero no evalúa una aplicación respecto de una política.",
    "options": [
     "AWS Fault Injection Service",
     "CloudWatch Application Signals",
@@ -1156,12 +1156,12 @@
    ]
   },
   "SAP-T2-040": {
-   "stem": "Los registros de muchas cuentas deben entrar en el flujo Kinesis de una cuenta de seguridad. ¿Qué crea cada cuenta de envío?",
-   "explanation": "La cuenta receptora envuelve su flujo Kinesis en un destino CloudWatch Logs, y cada remitente crea un filtro de suscripción que apunta a él. Un enlace OAM comparte la telemetría para ver; no hace streaming de registros.",
+   "stem": "Los registros de muchas cuentas deben transmitirse a un flujo de Kinesis de una cuenta de seguridad. ¿Qué crea cada cuenta emisora?",
+   "explanation": "La cuenta receptora envuelve su flujo de Kinesis en un destino de CloudWatch Logs y cada emisor crea un filtro de suscripción que apunta a él. Un enlace de OAM comparte telemetría para su consulta, pero no transmite registros.",
    "options": [
-    "Grupo de registro nocturno exporta a Amazon S3",
-    "Enlace de OAM a un destino de supervisión",
-    "Filtro métrico en cada grupo de registro",
+    "Exportación nocturna del grupo de registros a Amazon S3",
+    "Enlace de OAM a un receptor de supervisión",
+    "Filtro de métricas en cada grupo de registros",
     "Filtro de suscripción a un destino"
    ]
   },

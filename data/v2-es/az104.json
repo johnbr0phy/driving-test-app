@@ -383,207 +383,207 @@
    "explanation": "Las asignaciones de roles de Azure se suman: los permisos efectivos son la unión de todas las asignaciones aplicables. Contributor en RG1 más Reader heredado de la suscripción permite a Ana administrar las máquinas virtuales de RG1."
   },
   "AZ104-T1-041": {
-   "stem": "¿Qué tipo de bóveda se utiliza para respaldar a Azure Blobs y Azure Disks?",
+   "stem": "¿Qué tipo de almacén se utiliza para realizar copias de seguridad de Azure Blobs y Azure Disks?",
    "options": [
     "Cuenta de almacenamiento",
-    "Recuperación de servicios bóveda",
-    "Bóveda de respaldo",
-    "Bóveda clave"
+    "Almacén de Recovery Services",
+    "Almacén de Backup",
+    "Almacén de claves"
    ],
-   "explanation": "Las bóvedas de copia de seguridad cubren nuevas cargas de trabajo como Azure Blobs, Azure Disks, Azure Database for PostgreSQL y AKS. Las bóvedas de los servicios de recuperación cubren Azure VMs, SQL en VMs y Azure Files."
+   "explanation": "Los almacenes de Backup cubren cargas de trabajo más modernas, como Azure Blobs, Azure Disks, Azure Database for PostgreSQL y AKS. Los almacenes de Recovery Services cubren máquinas virtuales de Azure, SQL en máquinas virtuales y Azure Files."
   },
   "AZ104-T1-042": {
-   "stem": "Los usuarios de AD DS deben leer y escribir archivos en una cuota de archivo Azure. ¿Qué papel de nivel de acciones se ajusta al menor privilegio?",
+   "stem": "Los usuarios de AD DS deben leer y escribir archivos en un recurso compartido de archivos de Azure. ¿Qué rol a nivel del recurso compartido se ajusta al principio de privilegios mínimos?",
    "options": [
     "Storage File Data Privileged Contributor",
     "Storage File Data SMB Share Contributor",
     "Storage Blob Data Contributor",
-    "Datos de almacenamiento SMB Compartir Distribuidor elevado"
+    "Storage File Data SMB Share Elevated Contributor"
    ],
-   "explanation": "SMB Share Contributor permite leer, escribir y eliminar sobre SMB. Elevated Contributor también permite a los usuarios cambiar Windows ACLs, que no necesitan, y Reader no puede escribir."
+   "explanation": "SMB Share Contributor permite leer, escribir y eliminar mediante SMB. Elevated Contributor también permite a los usuarios cambiar las ACL de Windows, lo cual no necesitan, y Reader no permite escribir."
   },
   "AZ104-T1-043": {
-   "stem": "Falla el Peering VNet1 (10.1.0.0/16) con VNet2 (10.1.0.0/24)?",
+   "stem": "Falla el emparejamiento de VNet1 (10.1.0.0/16) con VNet2 (10.1.0.0/24). ¿Por qué?",
    "options": [
-    "Están en una región",
+    "Están en la misma región",
     "/24 es demasiado pequeño",
-    "Los espacios de dirección se superponen",
-    "Necesitan una puerta de entrada VPN entre ellos"
+    "Los espacios de direcciones se superponen",
+    "Necesitan una puerta de enlace VPN entre ellas"
    ],
-   "explanation": "Las redes virtuales encaminadas deben tener espacios de dirección no superpuestos. El manejo funciona dentro o por todas las regiones sin pasarela."
+   "explanation": "Las redes virtuales emparejadas deben tener espacios de direcciones que no se superpongan. El emparejamiento funciona dentro de una región o entre regiones sin puerta de enlace."
   },
   "AZ104-T1-044": {
-   "stem": "Cuando el gasto previsto alcanza el 100% de un presupuesto, un libro de cálculo debe detener las VM de dev. ¿Cómo se inicia el libro de cálculo?",
+   "stem": "Cuando la previsión de gasto alcanza el 100 % de un presupuesto, un runbook debe detener las máquinas virtuales de desarrollo. ¿Cómo se inicia el runbook?",
    "options": [
-    "El presupuesto detiene a los propios VM",
-    "Recomendación dAzure Advisor",
-    "Un grupo de acción sobre la alerta presupuestaria",
+    "El presupuesto detiene las máquinas virtuales por sí solo",
+    "Una recomendación de Azure Advisor",
+    "Un grupo de acciones en la alerta del presupuesto",
     "Un límite de gasto en la suscripción"
    ],
-   "explanation": "Las alertas presupuestarias pueden llamar a un grupo de acción, que puede ejecutar un corredor de automatización o una función. Un presupuesto por sí solo notifica; nunca detiene los recursos."
+   "explanation": "Las alertas de presupuesto pueden llamar a un grupo de acciones, que a su vez puede ejecutar un runbook de Automation o una función. Un presupuesto por sí solo únicamente notifica, nunca detiene recursos."
   },
   "AZ104-T1-045": {
-   "stem": "Una regla de cumplimiento necesita una infraestructura (doble) encriptación en una cuenta de almacenamiento. ¿Cuándo se puede activar?",
+   "stem": "Una regla de cumplimiento exige cifrado de infraestructura (doble cifrado) en una cuenta de almacenamiento. ¿Cuándo se puede activar?",
    "options": [
-    "En cualquier momento en la página de Encriptación",
-    "Después de que las teclas de acceso se rotan",
-    "Sólo cuando se crea la cuenta",
-    "Una vez que se establezcan las llaves gestionadas por el cliente"
+    "En cualquier momento en la página Cifrado",
+    "Después de rotar las claves de acceso",
+    "Solo durante la creación de la cuenta",
+    "Una vez configuradas las claves administradas por el cliente"
    ],
-   "explanation": "El cifrado de infraestructura añade una segunda capa de cifrado y debe ser elegido cuando se crea la cuenta. No puede ser habilitado en una cuenta existente."
+   "explanation": "El cifrado de infraestructura agrega una segunda capa de cifrado y debe seleccionarse durante la creación de la cuenta. No se puede habilitar en una cuenta existente."
   },
   "AZ104-T1-046": {
-   "stem": "www.contoso.com está siendo mapeado a una aplicación web con un CNAME. ¿Qué otro registro DNS prueba la propiedad de dominio?",
+   "stem": "Se está asignando www.contoso.com a una aplicación web mediante un CNAME. ¿Qué otro registro DNS demuestra la propiedad del dominio?",
    "options": [
     "Un registro TXT llamado asuid.www",
     "Un registro MX para www",
-    "Un registro de PTR para la aplicación",
-    "Un registro SRV apuntando a la aplicación"
+    "Un registro PTR para la aplicación",
+    "Un registro SRV que apunta a la aplicación"
    ],
-   "explanation": "App Service verifica un dominio personalizado con un registro TXT llamado asuid. Seleccionsubdomain confidencial que contiene el ID de verificación de la aplicación."
+   "explanation": "App Service verifica un dominio personalizado mediante un registro TXT llamado asuid.<subdominio> que contiene el identificador de verificación de la aplicación."
   },
   "AZ104-T1-047": {
-   "stem": "Encriptación en el host se activa para una VM que ya está funcionando. ¿Qué debe pasar antes de que sus datos estén cifrados en el host?",
+   "stem": "Se habilita el cifrado en el host de una máquina virtual que ya está en ejecución. ¿Qué debe suceder antes de que sus datos se cifren en el host?",
    "options": [
-    "Traicionar el VM, y luego empezar de nuevo",
-    "Mueva el VM a un nuevo grupo de recursos",
-    "Instalar una extensión de cifrado de invitados",
-    "Reinicie Windows desde dentro del invitado"
+    "Desasignar la máquina virtual y volver a iniciarla",
+    "Mover la máquina virtual a otro grupo de recursos",
+    "Instalar una extensión de cifrado en el sistema invitado",
+    "Reiniciar Windows desde el sistema invitado"
    ],
-   "explanation": "Una VM existente debe ser desalentado y reasignado para ser cifrado en host. El host hace la cifración, por lo que no hay extensión de invitados y la CPU de VM no se utiliza."
+   "explanation": "Una máquina virtual existente debe desasignarse y volver a asignarse para que se cifre en el host. El host realiza el cifrado, por lo que no se utiliza ninguna extensión del sistema invitado ni la CPU de la máquina virtual."
   },
   "AZ104-T1-048": {
-   "stem": "Un backend VM detrás de un Azure Load Balancer comienza a fallar su sonda de salud. ¿Qué hace el balanceador de carga?",
+   "stem": "Una máquina virtual de back-end detrás de Azure Load Balancer empieza a fallar en las comprobaciones de estado. ¿Qué hace el equilibrador de carga?",
    "options": [
-    "Lo envía todo nuevo flujo",
-    "Lo quita del grupo de servidores de destino",
-    "Restaura el VM",
-    "Deja de enviar nuevos flujos"
+    "Le envía todo el flujo nuevo",
+    "La elimina del grupo de back-end",
+    "Reinicia la máquina virtual",
+    "Deja de enviarle flujos nuevos"
    ],
-   "explanation": "Un backend que falla su sonda deja de recibir nuevas conexiones hasta que pasa de nuevo. El balanceador de carga no cambia el VM o el grupo."
+   "explanation": "Un back-end que no supera la comprobación de estado deja de recibir conexiones nuevas hasta que vuelva a superarla. El equilibrador de carga no modifica la máquina virtual ni el grupo."
   },
   "AZ104-T1-049": {
-   "stem": "¿Es verdad cada declaración sobre los roles incorporados de Azure?",
+   "stem": "¿Es verdadera cada afirmación sobre los roles integrados de Azure?",
    "rows": [
-    "Un Distribuidor puede asignar roles a otros usuarios.",
-    "Un Administrador de Acceso a Usuarios puede conceder acceso sin gestionar los recursos.",
-    "El lector asignado en un grupo de gestión se aplica a sus suscripciones."
+    "Un Contributor puede asignar roles a otros usuarios.",
+    "Un User Access Administrator puede conceder acceso sin administrar los recursos.",
+    "El rol Reader asignado en un grupo de administración se aplica a sus suscripciones."
    ],
    "columns": [
     "Sí",
     "No"
    ],
-   "explanation": "El administrador de acceso a usuarios gestiona el acceso sólo. Las asignaciones en un grupo de gestión son heredadas por las suscripciones, grupos de recursos y recursos que se le asignan."
+   "explanation": "Contributor puede administrar recursos, pero no conceder acceso. User Access Administrator solo administra el acceso. Las asignaciones en un grupo de administración se heredan a las suscripciones, grupos de recursos y recursos que contiene."
   },
   "AZ104-T1-050": {
-   "stem": "Un administrador quiere probar que la recuperación del sitio funciona sin afectar la producción o la replicación. ¿Qué debe ser ejecutada?",
+   "stem": "Un administrador quiere demostrar que la conmutación por error de Site Recovery funciona sin afectar a producción ni a la replicación. ¿Qué debe ejecutar?",
    "options": [
-    "Un compromiso en el último punto",
-    "Una prueba de fallo",
-    "Una falla no planificada",
-    "Una falla prevista"
+    "Una confirmación en el punto más reciente",
+    "Una conmutación por error de prueba",
+    "Una conmutación por error no planificada",
+    "Una conmutación por error planificada"
    ],
-   "explanation": "Una falla de prueba trae a las VM en la región de destino en una red que usted elige, mientras que la replicación sigue funcionando."
+   "explanation": "Una conmutación por error de prueba inicia máquinas virtuales en la región de destino, en la red que elijas, mientras sigue ejecutándose la replicación. Las conmutaciones por error planificadas y no planificadas cambian el entorno de producción."
   },
   "AZ104-T2-001": {
-   "stem": "Contoso invita a un socio por correo electrónico para que el socio pueda abrir un recurso Azure. ¿Cuál es el userType de la nueva cuenta?",
+   "stem": "Contoso invita a un socio por correo electrónico para que pueda acceder a un recurso de Azure. ¿Cuál es el userType de la cuenta nueva?",
    "options": [
-    "Pareja",
-    "Miembro",
-    "Externo",
-    "Invitado"
+    "Partner",
+    "Member",
+    "External",
+    "Guest"
    ],
-   "explanation": "La colaboración B2B invita a crear cuentas con el userType Guest por defecto. El miembro es el tipo habitual para las personas en la organización."
+   "explanation": "Las invitaciones de colaboración B2B crean cuentas con userType Guest de forma predeterminada. Member es el tipo habitual para personas de la organización."
   },
   "AZ104-T2-002": {
-   "stem": "Un administrador debe averiguar quién borró una red virtual ayer. ¿Dónde está registrado?",
+   "stem": "Un administrador necesita averiguar quién eliminó ayer una red virtual. ¿Dónde queda registrado?",
    "options": [
-    "Metrices de la plataforma",
-    "El registro de actividad",
-    "Información de máquinas virtuales",
+    "Métricas de plataforma",
+    "Registro de actividad",
+    "VM Insights",
     "Diagnósticos de arranque"
    ],
-   "explanation": "Las operaciones de control de planos de registro de actividad, como crear y eliminar, con el callador y el tiempo."
+   "explanation": "El registro de actividad registra operaciones del plano de control como creación y eliminación, con quién hizo la llamada y la hora."
   },
   "AZ104-T2-003": {
-   "stem": "El SKU de una plantilla debe ser elegido por quien ejecute el despliegue, de manera diferente para la prueba y producción. ¿Qué sección lo sostiene?",
+   "stem": "Quien ejecute la implementación debe poder elegir el SKU de una plantilla, con un valor diferente para pruebas y producción. ¿Qué sección lo contiene?",
    "options": [
-    "productos",
-    "parámetros",
-    "recursos",
+    "outputs",
+    "parameters",
+    "resources",
     "variables"
    ],
-   "explanation": "Los parámetros toman valores en el tiempo de implementación. Las variables se calculan dentro de la plantilla, y los resultados devuelven valores después de que se ejecuta."
+   "explanation": "Los parámetros reciben valores en el momento de implementar. Las variables se calculan dentro de la plantilla y las salidas devuelven valores después de ejecutarla."
   },
   "AZ104-T2-004": {
-   "stem": "Los VM de una aplicación deben mantenerse al día si un centro de datos completo en la región falla. ¿Qué debe ser utilizado?",
+   "stem": "Las máquinas virtuales de una aplicación deben seguir funcionando si falla un centro de datos completo de la región. ¿Qué se debe utilizar?",
    "options": [
-    "VMs en un grupo de colocación de proximidad",
-    "VMs en zonas de disponibilidad",
-    "Un conjunto de disponibilidad con 3 dominios de falla",
-    "Un anfitrión dedicado"
+    "Máquinas virtuales en un grupo de ubicación por proximidad",
+    "Máquinas virtuales en varias zonas de disponibilidad",
+    "Un conjunto de disponibilidad con 3 dominios de error",
+    "Un host dedicado"
    ],
-   "explanation": "Las zonas de disponibilidad son centros de datos separados en una región, por lo que la difusión de VMs a través de ellos sobrevive a una pérdida de centro de datos."
+   "explanation": "Las zonas de disponibilidad son centros de datos separados de una región, por lo que distribuir entre ellas las máquinas virtuales permite resistir la pérdida de un centro de datos. Un conjunto de disponibilidad distribuye máquinas virtuales dentro de un solo centro de datos."
   },
   "AZ104-T2-005": {
-   "stem": "SQL VMs debe aceptar TCP 1433 sólo desde VMs de nivel web, sin incluir direcciones IP en las reglas de NSG. ¿Qué debe ser usado?",
+   "stem": "Las máquinas virtuales SQL deben aceptar TCP 1433 solo desde máquinas virtuales de la capa web, sin enumerar direcciones IP en las reglas de NSG. ¿Qué debe utilizarse?",
    "options": [
-    "Grupos de seguridad de las aplicaciones",
+    "Grupos de seguridad de aplicaciones",
     "Etiquetas de servicio",
     "Network Watcher",
-    "Rutas definidas por el usuario en la subnet"
+    "Rutas definidas por el usuario en la subred"
    ],
-   "explanation": "Los grupos de seguridad de aplicaciones permiten que las reglas NSG se refieran a grupos de NIC, como los tigres web y SQL, en lugar de direcciones IP."
+   "explanation": "Los grupos de seguridad de aplicaciones permiten que las reglas de NSG se refieran a grupos de NIC, como las capas web y SQL, en lugar de direcciones IP. Las etiquetas de servicio representan servicios de Azure."
   },
   "AZ104-T2-006": {
-   "stem": "Una etiqueta requerida del propietario debe ser agregada a los recursos existentes que la falta, no sólo a los nuevos. ¿Qué lo logra?",
+   "stem": "Se debe agregar una etiqueta Owner obligatoria a los recursos existentes que no la tienen, no solo a los nuevos. ¿Qué logra esto?",
    "options": [
-    "Negar efecto con una tarea de rehabilitación",
-    "Efecto del apéndice con una tarea de rehabilitación",
-    "Efecto de auditoría con exención",
-    "Modificar el efecto con una tarea de rehabilitación"
+    "Efecto Deny con una tarea de corrección",
+    "Efecto Append con una tarea de corrección",
+    "Efecto Audit con una exención",
+    "Efecto Modify con una tarea de corrección"
    ],
-   "explanation": "Modificar puede agregar o cambiar etiquetas, y una tarea de remediación se aplica a los recursos que ya existen. Negar y Auditoría nunca cambian un recurso."
+   "explanation": "Modify puede agregar o cambiar etiquetas y una tarea de corrección lo aplica a recursos que ya existen. Deny y Audit nunca modifican un recurso."
   },
   "AZ104-T2-007": {
-   "stem": "Se debe replicar una carpeta local en un contenedor de blobs y copiar solo los cambios desde la última ejecución. ¿Qué comando de AzCopy es adecuado?",
+   "stem": "Una carpeta local debe reflejarse en un contenedor de blobs, copiando solo los cambios desde la última ejecución. ¿Qué comando de AzCopy encaja?",
    "options": [
-    "azcopy quitar",
-    "copia azcopy",
-    "sincronía de azcopy",
-    "hacer azcopy"
+    "azcopy remove",
+    "azcopy copy",
+    "azcopy sync",
+    "azcopy make"
    ],
-   "explanation": "azcopy sync compara fuente y destino y copias sólo archivos nuevos o cambiados. azcopy copy transfiere todo lo que se da."
+   "explanation": "azcopy sync compara el origen y el destino y solo copia archivos nuevos o modificados. azcopy copy transfiere todo lo que recibe como entrada."
   },
   "AZ104-T2-008": {
-   "stem": "¿Por qué cada cuenta de almacenamiento tiene dos claves de acceso?",
+   "stem": "¿Por qué tiene cada cuenta de almacenamiento dos claves de acceso?",
    "options": [
     "Una clave por región de una cuenta GRS",
-    "Una llave para lecturas, una para escribir",
-    "Uno para los bloques, uno para las acciones de archivos",
-    "Para rotación sin tiempo de inactividad"
+    "Una clave para lecturas y otra para escrituras",
+    "Una para blobs y otra para recursos compartidos de archivos",
+    "Para rotarlas sin tiempo de inactividad"
    ],
-   "explanation": "Dos teclas te permiten mover aplicaciones a la segunda clave, regenerar la primera y evitar el tiempo de inactividad. Ambas teclas dan acceso completo a toda la cuenta."
+   "explanation": "Dos claves permiten cambiar las aplicaciones a la segunda clave y regenerar la primera sin tiempo de inactividad. Las dos claves otorgan acceso completo a toda la cuenta."
   },
   "AZ104-T2-009": {
-   "stem": "¿Cómo se asigna la dirección de una IP pública estándar SKU?",
+   "stem": "¿Cómo se asigna la dirección de una IP pública con SKU Standard?",
    "options": [
-    "Dinámica solamente",
-    "Sólo estática",
-    "Por el DHCP de la VM",
-    "Estatica o dinámica"
+    "Solo dinámica",
+    "Solo estática",
+    "Mediante el DHCP de la máquina virtual",
+    "Estática o dinámica"
    ],
-   "explanation": "El IPs público estándar siempre utiliza la asignación estática. El IPs público básico, que permitió la asignación dinámica, se retiró el 30 de septiembre de 2025."
+   "explanation": "Las direcciones IP públicas Standard siempre utilizan asignación estática. Las direcciones IP públicas Basic, que permitían asignación dinámica, se retiraron el 30 de septiembre de 2025."
   },
   "AZ104-T2-010": {
-   "stem": "HR envía una hoja de cálculo de 300 nuevos empleados solo en la nube. ¿Cuál función de Microsoft Entra establece sus cuentas más rápido?",
+   "stem": "Recursos humanos envía una hoja de cálculo con 300 empleados nuevos que solo usan la nube. ¿Qué función de Microsoft Entra crea sus cuentas más rápido?",
    "options": [
     "Licencias basadas en grupos",
-    "Bulk crear desde una plantilla CSV",
-    "Nuevo usuario, uno a la vez",
-    "Invitación a granel de una plantilla CSV"
+    "Creación masiva con una plantilla CSV",
+    "Nuevo usuario, uno a uno",
+    "Invitación masiva con una plantilla CSV"
    ],
-   "explanation": "Bulk crea cargas un CSV de nuevos usuarios internos en una operación. Bulk invite es para invitados externos, y licencias basadas en grupos asigna licencias a cuentas que ya existen."
+   "explanation": "La creación masiva permite cargar un CSV de nuevos usuarios internos en una sola operación. La invitación masiva se utiliza para invitados externos y las licencias basadas en grupos asignan licencias a cuentas que ya existen."
   },
   "AZ104-T2-011": {
    "stem": "¿Qué grupo de operadores de KQL rema por una columna y los cuenta?",

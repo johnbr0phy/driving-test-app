@@ -1472,204 +1472,204 @@
    "explanation": "Los compromisos de Microsoft abarcan el control de tus datos, saber dónde se encuentran, protegerlos en reposo y en tránsito y defenderlos. Microsoft no los analiza para publicidad ni proporciona a los gobiernos acceso directo."
   },
   "SC900-D-041": {
-   "stem": "En la gobernanza, el riesgo y el cumplimiento (GRC), ¿qué significa la gobernanza?",
+   "stem": "En gobernanza, riesgo y cumplimiento (GRC), ¿qué significa gobernanza?",
    "options": [
     "Reglas y procesos que dirigen el negocio",
-    "Manchar y reducir las amenazas a ella",
-    "Encriptar datos para que sólo sus propietarios puedan leerlo",
-    "Reunir leyes y reglamentos"
+    "Detectar y reducir amenazas contra el negocio",
+    "Cifrar datos para que solo los propietarios puedan leerlos",
+    "Cumplir leyes y regulaciones"
    ],
-   "explanation": "La gobernanza es el conjunto de reglas, prácticas y procesos que una organización utiliza para dirigir y controlar sus actividades. La identificación y reducción de amenazas es la gestión de riesgos, y cumplir las leyes es el cumplimiento."
+   "explanation": "La gobernanza es el conjunto de reglas, prácticas y procesos que utiliza una organización para dirigir y controlar sus actividades. Identificar y reducir amenazas es gestión de riesgos, y cumplir las leyes es cumplimiento."
   },
   "SC900-D-042": {
-   "stem": "Una empresa quiere acceso al equipo de Respuesta Rápida de DDoS durante un ataque. ¿Qué nivel debería elegir?",
+   "stem": "Una empresa quiere acceso al equipo DDoS Rapid Response durante un ataque. ¿Qué nivel debe elegir?",
    "options": [
     "Azure Firewall Standard",
-    "DDoS Protección IP",
+    "DDoS IP Protection",
     "DDoS Network Protection",
-    "Protección de la infraestructura por defecto"
+    "Protección predeterminada de infraestructura"
    ],
-   "explanation": "DDoS IP Protection tiene la misma mitigación básica que la Protección de Redes, pero deja fuera de la respuesta rápida, protección de costes y descuentos de WAF. La Protección de Red incluye los tres."
+   "explanation": "DDoS IP Protection tiene las mismas capacidades básicas de mitigación que Network Protection, pero no incluye asistencia de respuesta rápida, protección de costos ni descuentos de WAF. Network Protection incluye las tres."
   },
   "SC900-D-043": {
-   "stem": "¿Qué Defender for Cloud plan plantea alertas de amenazas para actividades sospechosas en máquinas virtuales?",
+   "stem": "¿Qué plan de Defender for Cloud genera alertas de amenazas ante actividad sospechosa en máquinas virtuales?",
    "options": [
     "Defender CSPM",
     "Defender for Key Vault",
     "Defender for Servers",
     "Defender for Storage"
    ],
-   "explanation": "Defender for Servers es el plan de protección de la carga de trabajo para máquinas en Azure, otras nubes y en locales. Defender CSPM es un plan de postura en lugar de un plan de protección de amenazas."
+   "explanation": "Defender for Servers es el plan de protección de cargas de trabajo para equipos de Azure, otras nubes y entornos locales. Defender CSPM es un plan de administración de la postura, no de protección frente a amenazas."
   },
   "SC900-D-044": {
-   "stem": "Antes de que el contenido se suprima al final de su período de retención, un administrador de registros debe aprobarlo. ¿Qué es esto?",
+   "stem": "Antes de eliminar contenido al finalizar su período de retención, un administrador de registros debe aprobar la operación. ¿Qué es esto?",
    "options": [
     "Explorador de actividades",
-    "Un consejo de política de DLP",
-    "Examen de la exposición",
-    "Examen de acceso"
+    "Una sugerencia de directiva DLP",
+    "Revisión de disposición",
+    "Revisión de acceso"
    ],
-   "explanation": "Una revisión de la disposición permite a los evaluadores elegidos confirmar la eliminación del contenido al final de su período de retención. Una revisión de acceso verifica quién tiene acceso, no lo que se elimina."
+   "explanation": "Una revisión de disposición permite a revisores seleccionados confirmar la eliminación de contenido tras finalizar el período de retención. Una revisión de acceso comprueba quién tiene acceso, no lo que se elimina."
   },
   "SC900-D-045": {
-   "stem": "¿Qué método muestra a un usuario con una aplicación telefónica y un número de coincidencia, sin contraseña?",
+   "stem": "¿Qué método autentica a un usuario mediante una aplicación de teléfono y coincidencia de números, sin contraseña?",
    "options": [
-    "Un código de un día de SMS",
+    "Un código SMS de un solo uso",
     "Windows Hello for Business",
-    "Un token de hardware OATH",
-    "Authenticator teléfono de inicio"
+    "Un token OATH de hardware",
+    "Inicio de sesión con teléfono de Authenticator"
    ],
-   "explanation": "Microsoft Authenticator admite el registro de teléfono sin contraseña: el usuario coincide con un número y confirma con un código biométrico o PIN. Un código SMS y un token OATH se utilizan generalmente junto con una contraseña."
+   "explanation": "Microsoft Authenticator admite inicio de sesión con teléfono sin contraseña: el usuario hace coincidir un número y confirma mediante biometría o PIN. Los códigos SMS y tokens OATH normalmente se usan junto a una contraseña."
   },
   "SC900-D-046": {
-   "stem": "Muchas cuentas cada una consigue unos pocos intentos con contraseñas muy comunes. ¿Qué detección de protección de identificación describe este ataque?",
+   "stem": "Se realizan unos pocos intentos con contraseñas muy comunes en muchas cuentas. ¿Qué detección de ID Protection describe este ataque?",
    "options": [
-    "Viajes atípicos",
-    "Token anómala",
-    "pulverizador de contraseña",
-    "C. credenciales principales"
+    "Atypical travel",
+    "Anomalous token",
+    "Password spray",
+    "Leaked credentials"
    ],
-   "explanation": "Un pulverizador de contraseña intenta unas contraseñas comunes contra muchas identidades para evitar bloqueos. La protección de ID eleva la detección cuando un atacante valida con éxito la contraseña de un usuario de esta manera."
+   "explanation": "Un ataque de difusión de contraseñas (password spray) prueba unas pocas contraseñas comunes en numerosas identidades para evitar bloqueos. ID Protection genera la detección cuando un atacante consigue validar así la contraseña de un usuario."
   },
   "SC900-D-047": {
-   "stem": "Un mensaje se envía y luego se encuentra para contener malware. ¿Qué característica lo elimina de buzones de correo después de la entrega?",
+   "stem": "Se entrega un mensaje y más tarde se descubre que contiene malware. ¿Qué función lo elimina de los buzones después de la entrega?",
    "options": [
-    "Filtro de conexión",
+    "Filtrado de conexiones",
     "Safe Links",
-    "Purga de auto de cero horas",
-    "Capacitación de simulación de ataque"
+    "Zero-hour auto purge",
+    "Simulación de ataques para formación"
    ],
-   "explanation": "Purge automático de cero horas (ZAP) actúa en mensajes ya entregados cuando se encuentran más tarde como malware, phishing o spam, moviéndolos fuera de la bandeja de entrada."
+   "explanation": "Zero-hour auto purge (ZAP) actúa sobre mensajes ya entregados cuando más tarde se identifican como malware, phishing o correo no deseado, retirándolos de la bandeja de entrada."
   },
   "SC900-D-048": {
-   "stem": "Bajo los compromisos de privacidad de Microsoft, ¿cómo se protegen los datos de los clientes a medida que se mueve entre centros de datos y usuarios?",
+   "stem": "Según los compromisos de privacidad de Microsoft, ¿cómo se protegen los datos de clientes cuando se desplazan entre centros de datos y usuarios?",
    "options": [
     "Con cifrado como TLS",
     "Con etiquetas de retención",
-    "Con la piratería como SHA-256",
-    "Con segmentación de red solamente"
+    "Con hashing como SHA-256",
+    "Solo con segmentación de red"
    ],
-   "explanation": "Microsoft protege datos en reposo y tránsito con cifrado, utilizando protocolos de transporte estándar de la industria como TLS y IPsec para datos en tránsito."
+   "explanation": "Microsoft protege los datos en reposo y en tránsito mediante cifrado, utilizando protocolos de transporte estándar de la industria, como TLS e IPsec, para los datos en tránsito."
   },
   "SC900-D-049": {
-   "stem": "¿Qué concepto de cumplimiento cubre cómo se recopilan, utilizan y comparten datos personales, y los derechos que tienen las personas sobre él?",
+   "stem": "¿Qué concepto de cumplimiento abarca cómo se recopilan, utilizan y comparten datos personales, y los derechos que tienen las personas respecto de ellos?",
    "options": [
     "Residencia de datos",
     "Retención de datos",
     "Soberanía de datos",
     "Privacidad de datos"
    ],
-   "explanation": "La privacidad de los datos se trata de manejar los datos personales de manera adecuada y abierta, incluyendo decirles a la gente qué se recoge y honran sus derechos sobre él. La residencia de datos y la soberanía de los datos son sobre dónde se almacenan los datos y cuyas leyes se aplican."
+   "explanation": "La privacidad de datos se refiere a gestionar datos personales apropiada y abiertamente, incluyendo informar a las personas de qué se recopila y respetar sus derechos. La residencia y la soberanía de datos se refieren a dónde se almacenan y qué leyes se aplican."
   },
   "SC900-D-050": {
-   "stem": "¿Qué intenta hacer un ataque de denegación distribuida del servicio (DDoS)?",
+   "stem": "¿Qué intenta hacer un ataque de denegación de servicio distribuida (DDoS)?",
    "options": [
-    "Recursos agotados para que el servicio se desplome",
-    "Contraseñas de Steal de una base de datos",
+    "Agotar recursos para que el servicio deje de funcionar",
+    "Robar contraseñas de una base de datos",
     "Leer tráfico cifrado en tránsito",
-    "Cambiar datos sin ser notado"
+    "Cambiar datos sin que se detecte"
    ],
-   "explanation": "Un ataque DDoS inunda un punto final con tráfico para utilizar sus recursos, por lo que los usuarios legítimos no pueden llegar a la aplicación."
+   "explanation": "Un ataque DDoS satura un punto de conexión con tráfico para agotar sus recursos, de modo que usuarios legítimos no puedan acceder a la aplicación."
   },
   "SC900-D-051": {
-   "stem": "¿Qué Defender for Cloud plan detecta acceso inusual a almacenamiento de bloques y escanea archivos cargados para malware?",
+   "stem": "¿Qué plan de Defender for Cloud detecta acceso inusual al almacenamiento de blobs y analiza archivos cargados en busca de malware?",
    "options": [
     "Defender for Storage",
     "Defender for Servers",
     "Defender for Containers",
     "Foundational CSPM"
    ],
-   "explanation": "Defender for Storage protege las cuentas de almacenamiento, alertando sobre acceso sospechoso y cargas de escaneado para malware."
+   "explanation": "Defender for Storage protege cuentas de almacenamiento, genera alertas de acceso sospechoso y analiza las cargas en busca de malware."
   },
   "SC900-D-052": {
-   "stem": "¿Qué hace una política de DLP?",
+   "stem": "¿Qué hace una sugerencia de directiva DLP?",
    "options": [
-    "Cifra el archivo automáticamente",
-    "Advierte al usuario como comparten",
+    "Cifra automáticamente el archivo",
+    "Advierte al usuario mientras comparte contenido",
     "Elimina el mensaje",
-    "Añade una etiqueta de retención"
+    "Agrega una etiqueta de retención"
    ],
-   "explanation": "Una punta de política es un aviso en aplicaciones como Outlook que le dice al usuario que su contenido conflictos con una política DLP, antes o como lo comparten."
+   "explanation": "Una sugerencia de directiva es una notificación en aplicaciones como Outlook que informa al usuario de que su contenido entra en conflicto con una directiva DLP, antes de compartirlo o al hacerlo."
   },
   "SC900-D-053": {
-   "stem": "Con la autenticación moderna, ¿qué partido emite las señales de seguridad que las aplicaciones confían después de que un usuario se inscriba?",
+   "stem": "En la autenticación moderna, ¿qué entidad emite los tokens de seguridad en los que confían las aplicaciones después de que un usuario inicia sesión?",
    "options": [
     "El dispositivo del usuario",
     "El proveedor de identidad",
-    "El cortafuegos de la red",
+    "El firewall de red",
     "El servidor de aplicaciones"
    ],
-   "explanation": "En la autenticación moderna el proveedor de identidad autentica al usuario y las tokens de problemas, y las aplicaciones confían en esas tokens en lugar de manejar contraseñas. Microsoft Entra ID es un ejemplo de un proveedor de identidad."
+   "explanation": "En la autenticación moderna, el proveedor de identidad autentica al usuario y emite tokens, y las aplicaciones confían en esos tokens en lugar de manejar contraseñas por sí mismas. Microsoft Entra ID es un ejemplo de proveedor de identidad."
   },
   "SC900-D-054": {
-   "stem": "¿Qué método sin contraseña utiliza un dispositivo biométrico o un PIN vinculado al propio dispositivo Windows del usuario?",
+   "stem": "¿Qué método sin contraseña utiliza biometría o un PIN vinculado al propio dispositivo Windows del usuario?",
    "options": [
-    "A Temporary Access Pass",
-    "Un token de hardware OATH",
-    "Verificación de llamadas de voz",
+    "Un pase de acceso temporal",
+    "Un token OATH de hardware",
+    "Verificación mediante llamada de voz",
     "Windows Hello for Business"
    ],
-   "explanation": "Windows Hello for Business reemplaza la contraseña con una fuerte autenticación de dos factores ligada al dispositivo, desbloqueada por una cara, huella dactilar o PIN."
+   "explanation": "Windows Hello for Business sustituye la contraseña por autenticación sólida de dos factores vinculada al dispositivo, que se desbloquea mediante el rostro, la huella digital o un PIN."
   },
   "SC900-D-055": {
-   "stem": "Una empresa permite a los usuarios leer el correo electrónico en un navegador en dispositivos no gestionados pero bloquea las descargas. ¿Qué parte de Conditional Access hace esto?",
+   "stem": "Una empresa permite a los usuarios leer correos en un navegador de dispositivos no administrados, pero bloquea descargas. ¿Qué parte de acceso condicional lo permite?",
    "options": [
-    "Políticas de riesgo de usuario",
-    "Controles de período de sesiones",
-    "Controles de subvenciones",
-    "Lugares designados"
+    "Directivas de riesgo de usuario",
+    "Controles de sesión",
+    "Controles de concesión",
+    "Ubicaciones con nombre"
    ],
-   "explanation": "Los controles de sesión limitan lo que un usuario puede hacer dentro de una aplicación después de que se conceda el acceso, por ejemplo mediante restricciones aplicadas o controles de subvenciones Conditional Access App Control."
+   "explanation": "Los controles de sesión limitan lo que puede hacer un usuario dentro de una aplicación después de concederle acceso, por ejemplo mediante restricciones aplicadas por la aplicación o Conditional Access App Control. Los controles de concesión deciden si se otorga acceso."
   },
   "SC900-D-056": {
-   "stem": "Una empresa quiere enviar correos electrónicos falsos realistas para entrenar a su personal. ¿Qué debe utilizar?",
+   "stem": "Una empresa quiere enviar correos de phishing simulados y realistas para capacitar a su personal. ¿Qué debe utilizar?",
    "options": [
-    "Protección de la personalidad",
+    "Protección contra suplantación",
     "Safe Links",
-    "Capacitación de simulación de ataque",
+    "Simulación de ataques para formación",
     "Threat Explorer"
    ],
-   "explanation": "Capacitación de simulación de ataque, en Defender for Office 365 Plan 2, ejecuta simulaciones benignes de phishing y asigna capacitación a los usuarios que caen para ellos."
+   "explanation": "La simulación de ataques para formación de Defender for Office 365 Plan 2 ejecuta simulaciones de phishing benignas y asigna capacitación a los usuarios que caen en ellas."
   },
   "SC900-D-057": {
-   "stem": "La gestión del riesgo interior comienza con plantillas de política incorporadas. ¿Cuál es una de ellas?",
+   "stem": "La administración de riesgos internos parte de plantillas de directivas integradas. ¿Cuál es una de ellas?",
    "options": [
-    "Robo de datos por usuarios que se separan",
-    "Contraseñas encontradas en infracciones conocidas",
-    "Texto inapropiado en los chats de Teams",
-    "Mailboxes se mantuvo para una demanda"
+    "Robo de datos por usuarios que abandonan la organización",
+    "Contraseñas encontradas en filtraciones conocidas",
+    "Texto inapropiado en chats de Teams",
+    "Buzones conservados durante una demanda judicial"
    ],
-   "explanation": "El robo de datos por parte de los usuarios es una plantilla de política de riesgo de internado. Encontrar texto inapropiado en los mensajes es el cumplimiento de la comunicación, mantener buzones de correo para una demanda es un soporte de eDiscovery, y las contraseñas encontradas en infracciones son una detección de credenciales filtradas por ID Protection."
+   "explanation": "El robo de datos por usuarios que abandonan la organización es una plantilla de directiva de riesgos internos. Encontrar texto inapropiado en mensajes corresponde a cumplimiento de comunicaciones, conservar buzones para una demanda corresponde a una retención de eDiscovery y encontrar contraseñas en filtraciones es una detección Leaked credentials de ID Protection."
   },
   "SC900-D-058": {
-   "stem": "¿En qué servicio Azure se puede desplegar Azure Web Application Firewall?",
+   "stem": "¿En qué servicio de Azure se puede implementar Azure Web Application Firewall?",
    "options": [
     "Azure Key Vault",
     "Azure DNS",
     "Azure Bastion",
     "Azure Application Gateway"
    ],
-   "explanation": "Azure WAF se ejecuta en Azure Application Gateway y Azure Front Door, donde puede inspeccionar las solicitudes HTTP y HTTPS a aplicaciones web."
+   "explanation": "Azure WAF se ejecuta en Azure Application Gateway y Azure Front Door, donde puede inspeccionar solicitudes HTTP y HTTPS dirigidas a aplicaciones web."
   },
   "SC900-D-059": {
-   "stem": "Una empresa quiere que Defender for Cloud rastree su postura contra PCI DSS e ISO 27001. ¿Qué plan incluye evaluaciones de cumplimiento regulatorio?",
+   "stem": "Una empresa quiere que Defender for Cloud supervise su postura según PCI DSS e ISO 27001. ¿Qué plan incluye evaluaciones de cumplimiento normativo?",
    "options": [
     "Defender CSPM",
     "Defender for Servers",
     "Foundational CSPM",
     "Defender for Storage"
    ],
-   "explanation": "Las evaluaciones de cumplimiento de la normativa contra estándares más allá del parámetro de referencia predeterminado son una función Defender CSPM. La CSPM Foundational proporciona el parámetro de referencia de seguridad de la nube de Microsoft y la puntuación segura."
+   "explanation": "Las evaluaciones de cumplimiento normativo de estándares adicionales al punto de referencia predeterminado son una función de Defender CSPM. Foundational CSPM ofrece Microsoft Cloud Security Benchmark y la puntuación de seguridad."
   },
   "SC900-D-060": {
-   "stem": "Un usuario cambia la etiqueta de un documento de alta confidencial a general, y la política de etiqueta les hace dar una razón primero. ¿Qué es esta configuración?",
+   "stem": "Un usuario cambia la etiqueta de un documento de Highly Confidential a General, y la directiva de etiquetas le exige justificarlo antes. ¿Qué configuración es esta?",
    "options": [
-    "Etiquetas predeterminadas",
-    "Auto-etiquetado",
-    "Justificación para una reducción de la categoría",
-    "Etiqueta obligatoria"
+    "Etiquetado predeterminado",
+    "Etiquetado automático",
+    "Justificación al reducir la clasificación",
+    "Etiquetado obligatorio"
    ],
-   "explanation": "Las políticas de etiqueta pueden requerir que los usuarios justifiquen la eliminación de una etiqueta o la sustituyan por una menor, y la razón es registrada. La etiquetación obligatoria obliga a una etiqueta en el contenido que no tiene ninguno."
+   "explanation": "Las directivas de etiquetas pueden exigir a los usuarios justificar la eliminación de una etiqueta o su sustitución por otra de nivel inferior. Se registra el motivo. El etiquetado obligatorio exige etiquetar contenido que no tiene etiqueta."
   },
   "SC900-D-061": {
    "stem": "Dominio A confía en Dominio B a través de la federación. ¿Qué dice eso sobre Dominio B confiando en Dominio A?",

@@ -1227,84 +1227,84 @@
    "explanation": "Redirigir a Fin de conversación, Éxito confirmado, Error confirmado, Despedida, Escalar o Empezar de nuevo termina la conversación."
   },
   "PL900-D-016": {
-   "stem": "¿Qué vista del agente 365 muestra a agentes en un mapa visual agrupado por la plataforma en la que fueron construidos?",
+   "stem": "¿Qué vista de Agent 365 muestra los agentes en un mapa visual agrupados por la plataforma en que se crearon?",
    "options": [
-    "Explorador de la solución",
-    "Página de monitores",
-    "Agente Map",
+    "Explorador de soluciones",
+    "Página Monitor",
+    "Agent Map",
     "Espacio de trabajo de datos"
    ],
-   "explanation": "El agente Map muestra a los agentes de la organización en un mapa visual, agrupado por plataforma, para detectar los que necesitan atención."
+   "explanation": "Agent Map muestra los agentes de la organización en un mapa visual agrupados por plataforma para identificar los que necesitan atención."
   },
   "PL900-D-017": {
    "stem": "¿Qué capacidad permite a la gente utilizar una aplicación basada en modelos en un teléfono mientras no tiene conexión de red?",
    "options": [
-    "Controlador de aplicaciones",
-    "Móviles fuera de línea",
-    "Despliegues delegados",
-    "Encontrar"
+    "Comprobador de aplicaciones",
+    "Modo móvil sin conexión",
+    "Implementaciones delegadas",
+    "Búsqueda rápida (Quick Find)"
    ],
    "explanation": "Las aplicaciones basadas en modelos funcionan en dispositivos móviles y soportan el modo móvil sin conexión."
   },
   "PL900-D-018": {
-   "stem": "La aplicación de Tailspin debe llamar a una API interna REST que no tiene un conector preconstruido. ¿Qué debe construir un desarrollador?",
+   "stem": "La aplicación de Tailspin debe llamar a una API REST interna sin conector preconfigurado. ¿Qué debe construir un desarrollador?",
    "options": [
-    "Un grupo de medio ambiente",
+    "Un grupo de entornos",
     "Un conector certificado",
     "Un conector personalizado",
     "Un conector virtual"
    ],
-   "explanation": "Los conectores personalizados permiten a los fabricantes envolver sus propias APIs. Los conectores certificados son preconstruidos que Microsoft ha probado, y los conectores virtuales sólo aparecen en las políticas de datos."
+   "explanation": "Los conectores personalizados permiten a los creadores encapsular sus propias API. Los conectores certificados son conectores preconfigurados que Microsoft ha probado y los conectores virtuales solo aparecen en políticas de datos."
   },
   "PL900-D-019": {
    "stem": "Después de que se guarda una tabla personalizada, ¿qué configuración ya no puede cambiarse?",
    "options": [
     "Su tipo de propiedad",
-    "Su nombre de pantalla plural",
-    "Su nombre de pantalla",
+    "Su nombre para mostrar en plural",
+    "Su nombre para mostrar",
     "Su descripción"
    ],
-   "explanation": "La propiedad no puede cambiarse después de que se crea una tabla; para cambiarla usted elimina y re-crea la tabla. Los nombres de la pantalla y la descripción se pueden editar más adelante."
+   "explanation": "La propiedad no se puede cambiar después de crear una tabla; para hacerlo hay que eliminarla y volver a crearla. Los nombres para mostrar y la descripción pueden editarse después."
   },
   "PL900-D-020": {
    "stem": "¿Cómo se comparten las aplicaciones basadas en modelos con los usuarios?",
    "options": [
     "Mediante referencias de conexión",
-    "A través de funciones de seguridad Dataverse",
-    "A través de grupos de medio ambiente",
+    "Mediante roles de seguridad de Dataverse",
+    "Mediante grupos de entornos",
     "Mediante políticas de datos"
    ],
-   "explanation": "Las aplicaciones basadas en modelos se comparten a través de funciones de seguridad. Las aplicaciones de canvas se comparten directamente con usuarios o grupos de Microsoft Entra, aunque los roles Dataverse todavía se aplican."
+   "explanation": "Las aplicaciones basadas en modelos se comparten mediante roles de seguridad. Las aplicaciones de lienzo se comparten directamente con usuarios o grupos de Microsoft Entra, aunque siguen aplicándose los roles de Dataverse."
   },
   "PL900-D-021": {
-   "stem": "Cuando se asigna una aprobación a un usuario fuera del entorno, ¿qué papel de seguridad Dataverse obtiene automáticamente?",
+   "stem": "Al asignar una aprobación a un usuario externo al entorno, ¿qué rol de seguridad de Dataverse obtiene automáticamente?",
    "options": [
     "Environment Maker",
     "System Customizer",
-    "Aprobaciones Usuario",
+    "Approvals User (Usuario de aprobaciones)",
     "Basic User"
    ],
-   "explanation": "Los usuarios fuera del entorno obtienen el rol de Usuario de las Aprobaciónes para que sus respuestas se guarden en la historia de las aprobaciones."
+   "explanation": "Los usuarios externos al entorno reciben el rol Approvals User para que sus respuestas se guarden en el historial de aprobaciones."
   },
   "PL900-D-022": {
-   "stem": "Un fabricante quiere un flujo para trabajar a mano a otro flujo que llama. ¿Cuál característica incorporada es esta?",
+   "stem": "Un creador quiere que un flujo delegue trabajo a otro flujo al que llama. ¿Qué característica integrada permite hacerlo?",
    "options": [
-    "Corrientes de procesos institucionales",
-    "Acciones generadoras",
-    "Corrientes de niños",
-    "Corrientes de escritorio"
+    "Flujos de proceso de negocio",
+    "Acciones generativas",
+    "Flujos secundarios",
+    "Flujos de escritorio"
    ],
-   "explanation": "Un flujo de nube puede llamar a un flujo infantil. Los flujos de niños dependen del conector HTTP, por lo que la agrupación de políticas de datos de conectores HTTP puede afectarlos."
+   "explanation": "Un flujo de nube puede llamar a un flujo secundario. Los flujos secundarios dependen del conector HTTP, por lo que la agrupación de conectores HTTP en las políticas de datos puede afectarlos."
   },
   "PL900-D-023": {
-   "stem": "¿Por qué un fabricante debe evitar períodos en nombres de temas?",
+   "stem": "¿Por qué debe evitar un creador los puntos en los nombres de temas?",
    "options": [
-    "Los temas con períodos no pueden ser redirigidos a",
-    "Los períodos ocultan el tema del panel de prueba",
-    "Una solución con tal agente no puede ser exportada",
-    "Los períodos convierten el tema en un tema de sistema"
+    "No se puede redirigir a temas con puntos",
+    "Los puntos ocultan el tema del panel de prueba",
+    "No se puede exportar una solución que contenga ese agente",
+    "Los puntos convierten el tema en uno del sistema"
    ],
-   "explanation": "Microsoft señala que no puede exportar una solución que contenga un agente cuyos nombres de temas incluyen períodos."
+   "explanation": "Microsoft indica que no se puede exportar una solución que contenga un agente cuyos nombres de temas incluyan puntos."
   },
   "PL900-D-024": {
    "stem": "¿Qué servicio de Microsoft mantiene un registro de actividad de agente en el Agente 365, así que la organización está lista para auditorías?",
@@ -1314,20 +1314,20 @@
     "Microsoft Defender",
     "Microsoft Entra"
    ],
-   "explanation": "Purview registra actividad agente para auditorías y ayuda a detener la distribución. Entra controla el acceso y Defender relojes para amenazas."
+   "explanation": "Purview registra la actividad de agentes para auditorías y ayuda a impedir el uso compartido excesivo. Entra controla el acceso y Defender vigila las amenazas."
   },
   "PL900-D-025": {
-   "stem": "Los planes en Power Apps están disponibles generalmente y por defecto. ¿Cómo puede una organización apagarlo?",
+   "stem": "Plans de Power Apps está disponible de forma general y habilitado de manera predeterminada. ¿Cómo puede desactivarlo una organización?",
    "options": [
-    "Un administrador apaga Copilot en la configuración del entorno",
-    "Un fabricante apaga una palanca en Power Apps Studio",
-    "Un administrador inquilino contactos Microsoft Support",
-    "Un administrador elimina el papel del usuario básico"
+    "Un administrador desactiva Copilot en la configuración del entorno",
+    "Un creador desactiva un interruptor en Power Apps Studio",
+    "Un administrador del inquilino contacta con Microsoft Support",
+    "Un administrador elimina el rol Basic User"
    ],
-   "explanation": "Los planes no pueden ser apagados excepto a través de Microsoft Support; un administrador inquilino tiene que solicitarlo."
+   "explanation": "Plans solo puede desactivarse mediante Microsoft Support; un administrador del inquilino debe solicitarlo."
   },
   "PL900-D-026": {
-   "stem": "Riverton ayuntamiento quiere que los residentes soliciten permisos en línea y revisen el estado de sus solicitudes. ¿Qué producto se ajusta mejor?",
+   "stem": "El ayuntamiento de Riverton quiere que los residentes soliciten permisos en línea y consulten el estado de sus solicitudes. ¿Qué producto es el más adecuado?",
    "options": [
     "Power Apps",
     "Copilot Studio",
@@ -1344,27 +1344,27 @@
     "Asunto",
     "Título"
    ],
-   "explanation": "Las tablas de actividad no toman una columna primaria que elija: su campo primario es siempre Tema, por lo que todas las actividades pueden compartir puntos de vista comunes."
+   "explanation": "Las tablas de actividad no permiten elegir una columna principal: su campo principal siempre es Asunto (Subject), de modo que todas las actividades pueden compartir vistas comunes."
   },
   "PL900-D-028": {
-   "stem": "Un representante de ventas debe leer sólo las filas que poseen o que son compartidas con ellos. ¿Qué nivel de acceso se ajusta al privilegio de lectura?",
+   "stem": "Un representante de ventas solo debe leer las filas de las que es propietario o que se han compartido con él. ¿Qué nivel de acceso es adecuado para el privilegio Leer?",
    "options": [
     "Organización",
     "Unidad de negocio",
-    "Párido: Unidades de Negocios Infantiles",
+    "Unidad de negocio principal y secundarias (Parent: Child Business Units)",
     "Usuario"
    ],
-   "explanation": "El acceso al usuario cubre filas que el usuario posee y renglones compartidos con ellos o sus equipos. Unidad de negocios y niveles más amplios alcanzan las filas de otras personas."
+   "explanation": "El acceso de usuario abarca filas que posee el usuario y filas compartidas con él o sus equipos. El nivel Unidad de negocio y los niveles superiores abarcan filas de otras personas."
   },
   "PL900-D-029": {
    "stem": "¿Qué debe registrarse antes de que un flujo de nube pueda ejecutar un flujo de escritorio?",
    "options": [
-    "Un anfitrión de canalizaciones",
-    "Un grupo de máquinas o máquinas",
-    "Un grupo de medio ambiente",
+    "Un host de canalizaciones",
+    "Una máquina o grupo de máquinas",
+    "Un grupo de entornos",
     "Un sitio de Power Pages"
    ],
-   "explanation": "Flujos de escritorio funcionan en máquinas registradas, físicas o virtuales. Los grupos de máquinas administran varias máquinas como una y comparten la carga de trabajo."
+   "explanation": "Los flujos de escritorio se ejecutan en máquinas registradas, físicas o virtuales. Los grupos de máquinas administran varias máquinas como una y distribuyen la carga de trabajo."
   },
   "PL900-D-030": {
    "stem": "¿Qué diseñador debe ser utilizado para editar un flujo de nubes con Copilot?",
@@ -1377,37 +1377,37 @@
    "explanation": "Copilot está disponible sólo en el nuevo diseñador de flujos de nubes, no en el diseñador clásico."
   },
   "PL900-D-031": {
-   "stem": "¿Qué tema del sistema crea Copilot Studio con un nodo de respuestas generativas, por lo que las fuentes de conocimiento funcionan de inmediato?",
+   "stem": "¿Qué tema del sistema crea Copilot Studio con un nodo de respuestas generativas, para que los orígenes de conocimiento funcionen de inmediato?",
    "options": [
-    "Aumento conversacional",
-    "Fin de la Conversación",
-    "Escalada",
-    "Comienzan las conversaciones"
+    "Mejora conversacional (Conversational boosting)",
+    "Fin de conversación",
+    "Escalar",
+    "Inicio de conversación"
    ],
-   "explanation": "Los nuevos agentes obtienen un tema del sistema de impulso conversacional que contiene un nodo de respuestas generativas utilizando el conocimiento a nivel de agente."
+   "explanation": "Los agentes nuevos incluyen un tema del sistema llamado Conversational boosting, que contiene un nodo de respuestas generativas que usa el conocimiento a nivel de agente."
   },
   "PL900-D-032": {
-   "stem": "¿En qué unidad la gestión de costos del Agente 365 muestra el uso de AI que las organizaciones están facturadas?",
+   "stem": "¿En qué unidad muestra la administración de costos de Agent 365 el uso de IA que se factura a las organizaciones?",
    "options": [
-    "Capacidad Dataverse",
+    "Capacidad de Dataverse",
     "Solicitudes de Power Automate",
-    "Azure DevOps minutos",
-    "Créditos Copiloto"
+    "Minutos de Azure DevOps",
+    "Copilot Credits"
    ],
-   "explanation": "La gestión de costos muestra el uso de Copilot Credit por usuario, grupo, agente y servicio, y permite a los administradores establecer límites de gasto."
+   "explanation": "La administración de costos muestra el uso de Copilot Credits por usuario, grupo, agente y servicio, y permite que los administradores establezcan límites de gasto."
   },
   "PL900-D-033": {
-   "stem": "Además de una descripción de lenguaje natural, ¿qué puede añadir un fabricante a un plan para guiar a Copilot?",
+   "stem": "Además de una descripción en lenguaje natural, ¿qué puede agregar un creador a un plan para guiar a Copilot?",
    "options": [
-    "Una plantilAzure Resource Manager",
-    "Un flujo de escritorio en funcionamiento grabado en la propia estación de trabajo del fabricante",
-    "Imágenes como diagramas de proceso o capturas de pantalla de aplicaciones heredadas",
-    "Un modelo semántico Power BI"
+    "Una plantilla de Azure Resource Manager",
+    "Un flujo de escritorio en ejecución grabado en la estación de trabajo del creador",
+    "Imágenes como diagramas de procesos o capturas de aplicaciones heredadas",
+    "Un modelo semántico de Power BI"
    ],
    "explanation": "Los planes aceptan imágenes relevantes, como flujos de procesos de negocios o capturas de pantalla de aplicaciones heredadas, junto con la descripción."
   },
   "PL900-D-034": {
-   "stem": "Litware quiere un agente que comienza por sí mismo cuando un correo electrónico llega, lo lee y crea un ticket. ¿Qué producto construye agentes con los disparadores del evento?",
+   "stem": "Litware quiere un agente que se inicie por sí solo cuando llega un correo electrónico, lo lea y cree un ticket. ¿Qué producto permite crear agentes con desencadenadores de eventos?",
    "options": [
     "Power Pages",
     "Copilot Studio",
@@ -1417,12 +1417,12 @@
    "explanation": "Los agentes Copilot Studio pueden ser conversacionales o autónomos. Los agentes autónomos responden a los desencadenantes de eventos como un correo electrónico que llega."
   },
   "PL900-D-035": {
-   "stem": "Para cada declaración sobre Dataverse, seleccione Sí si es verdad o No si es falso.",
+   "stem": "Para cada afirmación sobre Dataverse, selecciona Sí si es verdadera o No si es falsa.",
    "rows": [
-    "Dataverse almacena tanto los metadatos como los datos en la nube.",
-    "Las reglas de negocio en Dataverse aplican sólo dentro de la aplicación que las creó.",
-    "La seguridad basada en el papel se incorpora en Dataverse.",
-    "Los fabricantes deben gestionar los servidores de bases de datos y los archivos de almacenamiento para Dataverse."
+    "Dataverse almacena los metadatos y los datos en la nube.",
+    "Las reglas de negocio de Dataverse se aplican solo dentro de la aplicación que las creó.",
+    "Dataverse incorpora seguridad basada en roles.",
+    "Los creadores deben administrar servidores de bases de datos y archivos de almacenamiento de Dataverse."
    ],
    "columns": [
     "Sí",

@@ -977,124 +977,124 @@
    "explanation": "Después de conmutar por error, confirma la operación para completar el cambio. Luego vuelve a proteger la máquina virtual para que se replique a la región primaria y conmuta de nuevo a la primaria cuando se recupere."
   },
   "AZ104-D-001": {
-   "stem": "¿Cuántos días tiene el registro de actividad guardado en Azure Monitor antes de que se exporte? Introduzca el número solamente.",
-   "explanation": "Los eventos de registro de actividad se mantienen durante 90 días. Un entorno de diagnóstico puede enviarlos a un espacio de trabajo o almacenamiento para mantenerlos más largos."
+   "stem": "¿Durante cuántos días se conserva el registro de actividad en Azure Monitor antes de que deba exportarse? Escribe solo el número.",
+   "explanation": "Los eventos del registro de actividad se conservan durante 90 días. Una configuración de diagnóstico puede enviarlos a un área de trabajo o a almacenamiento para conservarlos durante más tiempo."
   },
   "AZ104-D-002": {
-   "stem": "Se asigna una licencia a un grupo y un miembro no tiene un conjunto de ubicación de uso. ¿Qué pasa para ese miembro?",
+   "stem": "Se asigna una licencia a un grupo y uno de sus miembros no tiene configurada la ubicación de uso. ¿Qué sucede con ese miembro?",
    "options": [
-    "El miembro es eliminado del grupo",
+    "Se elimina al miembro del grupo",
     "La asignación falla para todos",
-    "La ubicación se desfavorece a los EE.UU",
-    "Se usa la ubicación del inquilino"
+    "La ubicación predeterminada es Estados Unidos",
+    "Se utiliza la ubicación del inquilino"
    ],
-   "explanation": "Con licencia de base en grupo, un miembro que no tiene ubicación de uso hereda la ubicación del directorio. La asignación directa, por contraste, falla sin uno."
+   "explanation": "Con las licencias basadas en grupos, un miembro sin ubicación de uso hereda la ubicación del directorio. Por el contrario, la asignación directa falla si no se especifica una."
   },
   "AZ104-D-003": {
-   "stem": "Una cuenta de almacenamiento tiene una cerradura CanNotDelete. ¿Puede un usuario con un papel de datos bloque todavía eliminar bloques en ella?",
+   "stem": "Una cuenta de almacenamiento tiene un bloqueo CanNotDelete. ¿Puede un usuario con un rol de datos de blobs seguir eliminando blobs?",
    "options": [
-    "Sólo con la clave de la cuenta",
-    "Sólo si la versión está apagada",
-    "No, la cerradura cubre cada bloque",
-    "Sí, las cerraduras no cubren los datos del bloque"
+    "Solo con la clave de cuenta",
+    "Solo si el control de versiones está desactivado",
+    "No, el bloqueo abarca cada blob",
+    "Sí, los bloqueos no abarcan los datos de blobs"
    ],
-   "explanation": "Las cerraduras se aplican a las operaciones de gestión a través de Azure Resource Manager, no a las operaciones de datos. Eliminar los bloques es una operación de datos, por lo que el bloqueo no lo detiene."
+   "explanation": "Los bloqueos se aplican a operaciones de administración a través de Azure Resource Manager, no a operaciones de datos. Eliminar blobs es una operación de datos, por lo que el bloqueo no la impide."
   },
   "AZ104-D-004": {
-   "stem": "Un bloque GPv2 se mueve a Cool y se elimina después de 21 días. ¿Cuántos días extras de almacenamiento fresco se cargan? Introduzca el número sólo.",
-   "explanation": "Cool tiene un mínimo de 30 días, y la eliminación temprana está prorrateada: 30 menos 21 es 9 días más de almacenamiento fresco."
+   "stem": "Un blob de GPv2 se traslada al nivel Cool y se elimina después de 21 días. ¿Cuántos días adicionales de almacenamiento Cool se cobran? Escribe solo el número.",
+   "explanation": "Cool tiene un mínimo de 30 días, y la eliminación anticipada se cobra de forma prorrateada: 30 menos 21 son 9 días adicionales de almacenamiento Cool."
   },
   "AZ104-D-005": {
-   "stem": "¿Qué sección de una plantilla ARM devuelve valores, como una dirección IP pública, después de que termine el despliegue?",
+   "stem": "¿Qué sección de una plantilla ARM devuelve valores, como una dirección IP pública, después de finalizar la implementación?",
    "options": [
     "variables",
-    "parámetros",
-    "funciones",
-    "productos"
+    "parameters",
+    "functions",
+    "outputs"
    ],
-   "explanation": "los resultados devuelven valores del despliegue. los parámetros toman entrada y las variables y funciones se utilizan dentro de la plantilla."
+   "explanation": "outputs devuelve valores de la implementación. parameters recibe valores de entrada, y variables y functions se utilizan dentro de la plantilla."
   },
   "AZ104-D-006": {
-   "stem": "Si no se cambia, ¿cuántos dominios de actualización utiliza un nuevo sistema de disponibilidad? Introduzca el número sólo.",
-   "explanation": "Un conjunto de disponibilidad tiene cinco dominios de actualización por defecto, y hasta 20 pueden configurarse."
+   "stem": "Si no se cambia la configuración, ¿cuántos dominios de actualización utiliza un conjunto de disponibilidad nuevo? Escribe solo el número.",
+   "explanation": "Un conjunto de disponibilidad tiene cinco dominios de actualización de forma predeterminada y se pueden configurar hasta 20."
   },
   "AZ104-D-007": {
-   "stem": "¿Cuál es el número de prioridad más bajo que una regla personalizada NSG puede tener? Introduzca el número sólo.",
-   "explanation": "Las reglas de aduanas toman prioridades de 100 a 4096, y primero se procesan números más bajos. Las reglas por defecto se sitúan en 65000 y más."
+   "stem": "¿Cuál es el número de prioridad más bajo que puede tener una regla personalizada de NSG? Escribe solo el número.",
+   "explanation": "Las reglas personalizadas tienen prioridades de 100 a 4096. Los números más bajos se procesan primero. Las reglas predeterminadas tienen prioridades de 65000 o superiores."
   },
   "AZ104-D-008": {
-   "stem": "¿Cuántas políticas de acceso almacenado puede tener un contenedor de bloque al mismo tiempo? Introduzca el número sólo.",
-   "explanation": "Un contenedor, tabla, cola o cuota de archivo pueden tener hasta cinco políticas de acceso almacenados."
+   "stem": "¿Cuántas directivas de acceso almacenadas puede tener un contenedor de blobs al mismo tiempo? Escribe solo el número.",
+   "explanation": "Un contenedor, tabla, cola o recurso compartido de archivos puede tener hasta cinco directivas de acceso almacenadas."
   },
   "AZ104-D-009": {
-   "stem": "¿Cuál es la longitud de prefijo IPv4 más larga, dando el subnet más pequeño, que una red virtual de Azure permite? Introduzca el número sólo.",
-   "explanation": "El subnet IPv4 más pequeño es un /29, que deja tres direcciones utilizables después de los cinco reservados de Azure."
+   "stem": "¿Cuál es la longitud máxima de prefijo IPv4, que determina la subred más pequeña, que permite una red virtual de Azure? Escribe solo el número.",
+   "explanation": "La subred IPv4 más pequeña es una /29, que deja tres direcciones utilizables después de descontar las cinco reservadas por Azure."
   },
   "AZ104-D-010": {
-   "stem": "Una alerta debe disparar cuando un error específico aparece en los registros de una VM en un espacio de trabajo. ¿Qué tipo de alerta se ajusta?",
+   "stem": "Debe activarse una alerta cuando aparezca un error específico en los registros de una máquina virtual de un área de trabajo. ¿Qué tipo de alerta encaja?",
    "options": [
-    "Alerta de salud de servicio",
-    "Alerta métrica",
-    "Alerta de registro de actividad",
-    "Alerta de búsqueda de datos"
+    "Alerta de estado de servicio",
+    "Alerta de métricas",
+    "Alerta del registro de actividad",
+    "Alerta de búsqueda de registros"
    ],
-   "explanation": "Alertas de búsqueda de registros ejecutan una consulta KQL en un horario y fuego en los resultados. Alertas métricas ver métricas numéricas."
+   "explanation": "Las alertas de búsqueda de registros ejecutan una consulta KQL según una programación y se activan según los resultados. Las alertas de métricas supervisan métricas numéricas."
   },
   "AZ104-D-011": {
-   "stem": "La regla de un grupo dinámico es (user.department -eq \"Sales\"). HR cambia el departamento de un usuario a Sales. ¿Qué sucede?",
+   "stem": "La regla de un grupo dinámico es (user.department -eq \"Sales\"). Recursos humanos cambia el departamento de un usuario a Sales. ¿Qué sucede?",
    "options": [
-    "Un propietario debe aprobar el usuario",
-    "El administrador añade el usuario a mano",
-    "Se unen automáticamente",
-    "La regla debe ser salvada de nuevo"
+    "Un propietario debe aprobar al usuario",
+    "El administrador agrega al usuario manualmente",
+    "Se une automáticamente",
+    "Se debe volver a guardar la regla"
    ],
-   "explanation": "La composición dinámica se reevalua cuando cambian los atributos del usuario, por lo que el usuario se añade sin que nadie actúe."
+   "explanation": "La pertenencia dinámica se vuelve a evaluar cuando cambian los atributos de los usuarios, por lo que el usuario se agrega sin que intervenga nadie. Los miembros de un grupo dinámico no pueden agregarse manualmente."
   },
   "AZ104-D-012": {
-   "stem": "Un Contributor no puede agregar una cerradura a un grupo de recursos. ¿Qué papel incorporado puede manejar las cerraduras?",
+   "stem": "Un Contributor no puede agregar un bloqueo a un grupo de recursos. ¿Qué rol integrado puede administrar bloqueos?",
    "options": [
     "Virtual Machine Contributor",
     "Reader",
     "User Access Administrator",
     "Network Contributor"
    ],
-   "explanation": "Crear y eliminar bloqueos exige permisos de Microsoft.Authorization/locks. Los roles integrados Owner y User Access Administrator los incluyen. Contributor carece de esos permisos."
+   "explanation": "Crear y eliminar bloqueos requiere los permisos Microsoft.Authorization/locks, que poseen Owner y User Access Administrator entre los roles integrados. Contributor no tiene esos permisos."
   },
   "AZ104-D-013": {
-   "stem": "Un usuario necesita leer un bloque almacenado en el nivel del Archivo. ¿Qué debe suceder primero?",
+   "stem": "Un usuario necesita leer un blob almacenado en el nivel Archivo (Archive). ¿Qué debe ocurrir primero?",
    "options": [
-    "Debe ser versionado",
-    "Debe ser rehidratado primero",
-    "Debe ser instantánea",
-    "Debe ser alquilado"
+    "Se debe habilitar su control de versiones",
+    "Debe rehidratarse primero",
+    "Se debe crear una instantánea",
+    "Debe tener una concesión"
    ],
-   "explanation": "Los bloques archivados están fuera de línea y no se pueden leer hasta que se rehidratan a Hot, Cool o Cold. Sus metadatos todavía pueden ser listados."
+   "explanation": "Los blobs archivados están fuera de línea y no se pueden leer hasta que se rehidratan al nivel Hot, Cool o Cold. Todavía se pueden enumerar sus metadatos."
   },
   "AZ104-D-014": {
-   "stem": "Los recursos de una plantilla deben ir a la misma región a la que se está desplegando el grupo de recursos. ¿Qué expresión la da?",
+   "stem": "Los recursos de una plantilla deben ir a la misma región que el grupo de recursos en el que se implementan. ¿Qué expresión devuelve esa región?",
    "options": [
     "$\\texttt{uniqueString()}$",
     "$\\texttt{resourceGroup().location}$",
     "$\\texttt{subscription().id}$",
     "$\\texttt{deployment().name}$"
    ],
-   "explanation": "resourceGroup().location devuelve la región del grupo objetivo y es un defecto común para un parámetro de ubicación."
+   "explanation": "resourceGroup().location devuelve la región del grupo de destino y es un valor predeterminado habitual de un parámetro de ubicación."
   },
   "AZ104-D-015": {
-   "stem": "¿Es verdad cada declaración sobre disponibilidad?",
+   "stem": "¿Es verdadera cada afirmación sobre los conjuntos de disponibilidad?",
    "rows": [
-    "Durante el mantenimiento planificado, los dominios de actualización reinician uno a la vez.",
+    "Durante el mantenimiento planificado, los dominios de actualización se reinician uno a uno.",
     "Un conjunto de disponibilidad abarca varias zonas de disponibilidad.",
-    "Resistir a una VM en marcha lo reinicia."
+    "Cambiar el tamaño de una máquina virtual en ejecución la reinicia."
    ],
    "columns": [
     "Sí",
     "No"
    ],
-   "explanation": "Los dominios de actualización se reinician uno a la vez durante el mantenimiento planificado. Un conjunto de disponibilidad se encuentra en un centro de datos, no en las zonas. Un tamaño reinicia el VM."
+   "explanation": "Los dominios de actualización se reinician uno a uno durante el mantenimiento planificado. Un conjunto de disponibilidad está en un solo centro de datos, no en varias zonas. Cambiar el tamaño reinicia la máquina virtual."
   },
   "AZ104-D-016": {
-   "stem": "¿Qué regla de NSG inbound predeterminada permite que las sondas de salud de Azure Load Balancer lleguen a VMs?",
+   "stem": "¿Qué regla entrante predeterminada de NSG permite que los sondeos de estado de Azure Load Balancer lleguen a las máquinas virtuales?",
    "options": [
     "DenyAllInBound",
     "AllowVnetInBound",
@@ -1104,44 +1104,44 @@
    "explanation": "AllowAzureLoadBalancerInBound, con prioridad 65001, permite el tráfico de la etiqueta de servicio AzureLoadBalancer."
   },
   "AZ104-D-017": {
-   "stem": "Una herramienta debe llamar operaciones de nivel de servicio como Obtener propiedades de servicio con un SAS. ¿Qué tipo funciona?",
+   "stem": "Una herramienta debe llamar a operaciones a nivel de servicio, como Get Service Properties, mediante una SAS. ¿Qué tipo funciona?",
    "options": [
-    "delegación de usuarios SAS",
-    "Account SAS",
-    "Servicio especial SAS",
-    "Service SAS"
+    "SAS de delegación de usuario",
+    "SAS de cuenta",
+    "SAS de servicio ad hoc",
+    "SAS de servicio"
    ],
-   "explanation": "Sólo una cuenta SAS puede delegar operaciones de nivel de servicio. Servicio y delegación de usuarios SAS tokens trabajan en recursos dentro de un servicio."
+   "explanation": "Solo una SAS de cuenta puede delegar operaciones a nivel de servicio. Las SAS de servicio y delegación de usuario funcionan con recursos dentro de un servicio."
   },
   "AZ104-D-018": {
-   "stem": "Un UDR envía 10.0.0.0/16 a un cortafuegos; una ruta del sistema envía 10.0.1.0/24 a la VNet. ¿Dónde va 10.0.1.5?",
+   "stem": "Una ruta definida por el usuario (UDR) envía 10.0.0.0/16 a un firewall y una ruta del sistema envía 10.0.1.0/24 a la red virtual. ¿Adónde va 10.0.1.5?",
    "options": [
-    "A Internet",
-    "Dentro de la VNet",
-    "Al cortafuegos",
-    "Se cayó"
+    "A internet",
+    "Dentro de la red virtual",
+    "Al firewall",
+    "Se descarta"
    ],
-   "explanation": "Azure elige la ruta con el prefijo más largo que coincide. El /24 es más específico que el /16, por lo que gana."
+   "explanation": "Azure elige la ruta con el prefijo coincidente más largo. /24 es más específico que /16, por lo que prevalece."
   },
   "AZ104-D-019": {
-   "stem": "Un ingeniero de guardias solo recibió un SMS en cinco minutos, aunque varias alertas dispararon. ¿Por qué?",
+   "stem": "Un ingeniero de guardia solo recibió un SMS en cinco minutos, aunque se activaron varias alertas. ¿Por qué?",
    "options": [
-    "El grupo de acción está roto",
-    "Sólo los primeros incendios de alerta",
-    "SMS es tarifa limitada",
-    "SMS necesita un plan Premium"
+    "El grupo de acciones está averiado",
+    "Solo se activa la primera alerta",
+    "Los SMS tienen una limitación de frecuencia",
+    "Los SMS necesitan un plan Premium"
    ],
-   "explanation": "Azure Monitor envía no más de un SMS cada cinco minutos a un número de teléfono, y las llamadas de voz son limitadas de la misma manera."
+   "explanation": "Azure Monitor envía como máximo un SMS cada cinco minutos a un número de teléfono y las llamadas de voz tienen la misma limitación. Los webhooks no tienen esa limitación."
   },
   "AZ104-D-020": {
-   "stem": "Un administrador intenta añadir Ben a grupo G1 a mano, pero la opción no está disponible. ¿Cuál es la razón probable?",
+   "stem": "Un administrador intenta agregar manualmente a Ben al grupo G1, pero la opción no está disponible. ¿Cuál es la causa probable?",
    "options": [
-    "G1 utiliza la membresía dinámica",
-    "G1 es un grupo Microsoft 365",
+    "G1 utiliza pertenencia dinámica",
+    "G1 es un grupo de Microsoft 365",
     "Ben es un invitado de otro inquilino",
     "Ben no tiene licencia"
    ],
-   "explanation": "Los miembros de un grupo dinámico vienen sólo de su regla, por lo que se apaga manualmente. Los huéspedes y los usuarios sin licencia pueden ser añadidos a grupos asignados."
+   "explanation": "Los miembros de un grupo dinámico proceden solo de su regla, por lo que la adición manual está deshabilitada. Los invitados y los usuarios sin licencia pueden agregarse a grupos de pertenencia asignada."
   },
   "AZ104-D-021": {
    "stem": "¿Cuántos nombres de etiquetas y pares de valor pueden tener un recurso Azure? Introduzca el número sólo.",

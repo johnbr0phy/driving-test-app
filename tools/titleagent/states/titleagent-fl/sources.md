@@ -203,17 +203,15 @@ were read again 2026-12-24 with every citation below.
 - 43 U.S.C. 751, 2024 edition. <https://www.govinfo.gov/content/pkg/USCODE-2024-title43/pdf/USCODE-2024-title43-chap18-sec751.pdf> , fetched 2026-12-22.
   TIAFL-XDES-004.
 - 7 CFR part 1927, January 1, 2026 edition. <https://www.govinfo.gov/content/pkg/CFR-2026-title7-vol12/pdf/CFR-2026-title7-vol12-part1927.pdf> , fetched 2026-12-22.
-  TIAFL-XCLO-013, TIAFL-XCLO-026, TIAFL-XPRO-009, TIAFL-XSRC-011, TIAFL-XSRC-017, TIAFL-XTRF-101.
+  TIAFL-XCLO-026, TIAFL-XPRO-009, TIAFL-XSRC-011, TIAFL-XSRC-017, TIAFL-XTRF-101.
 - ALTA Best Practices, version 5.0. <https://www.alta.org/policies-and-standards/policy-forms/download?formID=725&type=pdf> , fetched 2026-12-22.
   TIAFL-XCLO-005, TIAFL-XCLO-026.
 - ALTA Commitment for Title Insurance 2021 v. 01.00 (07-01-2021), ALTA redline. <https://www.alta.org/policies-and-standards/policy-forms/downloadSub?formSubID=2159&type=pdf> , fetched 2026-12-22.
-  TIAFL-XPOL-003, TIAFL-XPOL-006, TIAFL-XPOL-008, TIAFL-XPOL-013.
+  TIAFL-XPOL-003, TIAFL-XPOL-006, TIAFL-XPOL-008, TIAFL-XPOL-013, TIAFL-XSRC-017.
 - ALTA Loan Policy comparison chart, 2021 v. 01.00 (07-01-2021) column. <https://www.alta.org/policies-and-standards/policy-forms/downloadSub?formSubID=2156&type=pdf> , fetched 2026-12-22.
   TIAFL-XPOL-024, TIAFL-XPOL-026, TIAFL-XPOL-027, TIAFL-XPOL-028, TIAFL-XPOL-029.
 - ALTA Owner's Policy comparison chart, 2021 v. 01.00 (07-01-2021) column. <https://www.alta.org/policies-and-standards/policy-forms/downloadSub?formSubID=2157&type=pdf> , fetched 2026-12-22.
   TIAFL-XDES-009, TIAFL-XPOL-006, TIAFL-XPOL-012, TIAFL-XPOL-013, TIAFL-XPOL-014, TIAFL-XPOL-015, TIAFL-XPOL-017, TIAFL-XPOL-019, TIAFL-XPOL-021, TIAFL-XPOL-027, TIAFL-XPOL-030, TIAFL-XPOL-037, TIAFL-XPOL-039, TIAFL-XPOL-040, TIAFL-XPOL-409, TIAFL-XPRI-010, TIAFL-XSRC-014, TIAFL-XSRC-024.
-- ALTA endorsement chart, 2006 and 2021 forms. <https://www.alta.org/policies-and-standards/policy-forms/download?formID=716&type=pdf> , fetched 2026-12-22.
-  TIAFL-XSRC-017.
 - BLM Specifications for Descriptions of Land. <https://www.blm.gov/sites/default/files/SpecificationsForDescriptionsOfLand.pdf> , fetched 2026-12-22.
   TIAFL-XDES-001, TIAFL-XDES-004, TIAFL-XDES-006.
 - Business Law and the Legal Environment, v. 1.0, open textbook. <https://saylordotorg.github.io/text_business-law-and-the-legal-environment-v1.0-a/s16-03-interpretation-of-agreements-p.html> , fetched 2026-12-22.
@@ -238,6 +236,8 @@ were read again 2026-12-24 with every citation below.
   TIAFL-XPRO-005.
 - Official interpretation of 12 CFR 1026.37. <https://www.law.cornell.edu/cfr/text/12/appendix-Supplement_I_to_part_1026> , fetched 2026-12-24.
   TIAFL-XCLO-010, TIAFL-XCLO-011.
+- 12 CFR 1026.38, January 1, 2026 edition. <https://www.govinfo.gov/content/pkg/CFR-2026-title12-vol9/pdf/CFR-2026-title12-vol9-sec1026-38.pdf> , fetched 2026-12-24.
+  TIAFL-XCLO-013.
 - Regulations of the Attorney General Governing the Review and Approval of Title for Federal Land Acquisitions (2016). <https://www.justice.gov/enrd/page/file/922431/dl> , fetched 2026-12-22.
   TIAFL-XDES-009, TIAFL-XSRC-011, TIAFL-XSRC-017, TIAFL-XSRC-024.
 - United States Code, 2024 edition, 11 U.S.C. 549. <https://www.govinfo.gov/content/pkg/USCODE-2024-title11/pdf/USCODE-2024-title11-chap5-subchapIII-sec549.pdf> , fetched 2026-12-22.
@@ -296,3 +296,5 @@ were read again 2026-12-24 with every citation below.
   TIAFL-XCLO-003.
 - Wex legal encyclopedia, Cornell Legal Information Institute. <https://www.law.cornell.edu/wex/interpleader> , fetched 2026-12-22.
   TIAFL-XCLO-003.
+- ALTA Endorsement 9 (2021 v. 01.00, 08-01-2025), ALTA redline. <https://www.alta.org/policies-and-standards/policy-forms/downloadSub?formSubID=2266&type=pdf> , fetched 2026-12-24.
+  TIAFL-XSRC-017.

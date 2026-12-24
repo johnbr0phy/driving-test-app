@@ -552,10 +552,11 @@
   }
  },
  {
-  "nationalId": "PESTICIDE-PPE-004",
-  "overrides": {
+  "item": {
+   "type": "PESTICIDE",
    "state": "PA",
    "questionId": "PESTPA-PPE-004",
+   "category": "pestPpe",
    "question": "When spraying above your head, how should gloves and sleeves be worn?",
    "optionA": "Gloves over sleeves, glove cuffs folded up",
    "optionB": "Gloves over sleeves, glove cuffs left flat",
@@ -602,10 +603,11 @@
   }
  },
  {
-  "nationalId": "PESTICIDE-PPE-007",
-  "overrides": {
+  "item": {
+   "type": "PESTICIDE",
    "state": "PA",
    "questionId": "PESTPA-PPE-007",
+   "category": "pestPpe",
    "question": "What mainly decides which glove material a pesticide label requires?",
    "optionA": "The signal word on the label",
    "optionB": "The solvent in the product",
@@ -626,7 +628,9 @@
    "optionA": "Cooler than the air above",
    "optionB": "Warmer than the air above",
    "explanation": "In an inversion, ground-level air is cooler than the air above it. Air moves mostly sideways, and small droplets stay suspended near the ground.",
-   "sourceQuestionId": "PESTICIDE-ENV-005"
+   "sourceQuestionId": "PESTICIDE-ENV-005",
+   "optionC": "Rising quickly upward",
+   "optionD": "Very turbulent"
   }
  },
  {
@@ -680,14 +684,18 @@
   }
  },
  {
-  "nationalId": "PESTICIDE-STO-011",
-  "overrides": {
+  "item": {
+   "type": "PESTICIDE",
    "state": "PA",
    "questionId": "PESTPA-STO-011",
+   "category": "pestStore",
    "question": "In what order do the three Cs of pesticide spill response go?",
    "optionA": "Contain, control, clean up",
    "optionB": "Control, clean up, contain",
    "optionC": "Contain, clean up, control",
+   "optionD": "Control, contain, clean up",
+   "correctAnswer": "D",
+   "correctIndex": 3,
    "explanation": "Control the spill first, such as by plugging a leak. Then contain it so it does not spread, and clean it up last.",
    "sourceQuestionId": "PESTICIDE-STO-011"
   }

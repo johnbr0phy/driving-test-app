@@ -952,12 +952,11 @@
     }
   },
   {
-    "nationalId": "PESTICIDE-FRM-012",
-    "overrides": {
+    "item": {
+      "type": "PESTICIDE",
       "state": "VA",
       "questionId": "PESTVA-FRM-001",
       "category": "pestForm",
-      "sourceQuestionId": "PESTICIDE-FRM-012",
       "question": "Which formulation needs constant agitation because its spray mix quickly settles out?",
       "optionA": "Wettable powder",
       "optionB": "Emulsifiable concentrate",
@@ -965,7 +964,8 @@
       "optionD": "Concentrate solution",
       "correctAnswer": "A",
       "correctIndex": 0,
-      "explanation": "Wettable powder particles do not dissolve. They form a suspension that settles out if agitation stops, while soluble powders form a true solution."
+      "explanation": "Wettable powder particles do not dissolve. They form a suspension that settles out if agitation stops, while soluble powders form a true solution.",
+      "sourceQuestionId": "PESTICIDE-FRM-012"
     }
   },
   {
@@ -1054,12 +1054,11 @@
     }
   },
   {
-    "nationalId": "PESTICIDE-HAZ-015",
-    "overrides": {
+    "item": {
+      "type": "PESTICIDE",
       "state": "VA",
       "questionId": "PESTVA-HAZ-002",
       "category": "pestHazard",
-      "sourceQuestionId": "PESTICIDE-HAZ-015",
       "question": "For how long does the National Core Manual say to rinse a pesticide-splashed eye?",
       "optionA": "2 minutes",
       "optionB": "5 minutes",
@@ -1067,7 +1066,8 @@
       "optionD": "30 minutes",
       "correctAnswer": "C",
       "correctIndex": 2,
-      "explanation": "The manual says to rinse the eye continuously for 15 minutes, using clean water."
+      "explanation": "The manual says to rinse the eye continuously for 15 minutes, using clean water.",
+      "sourceQuestionId": "PESTICIDE-HAZ-015"
     }
   },
   {
@@ -1190,12 +1190,11 @@
     }
   },
   {
-    "nationalId": "PESTICIDE-PPE-008",
-    "overrides": {
+    "item": {
+      "type": "PESTICIDE",
       "state": "VA",
       "questionId": "PESTVA-PPE-001",
       "category": "pestPpe",
-      "sourceQuestionId": "PESTICIDE-PPE-008",
       "question": "How far down should a chemical-resistant mixing apron reach, by the National Core Manual?",
       "optionA": "To the waist",
       "optionB": "To mid-thigh",
@@ -1203,16 +1202,16 @@
       "optionD": "To the ankles",
       "correctAnswer": "C",
       "correctIndex": 2,
-      "explanation": "The apron should cover the front of the body from the middle of the chest to the knees."
+      "explanation": "The apron should cover the front of the body from the middle of the chest to the knees.",
+      "sourceQuestionId": "PESTICIDE-PPE-008"
     }
   },
   {
-    "nationalId": "PESTICIDE-PPE-004",
-    "overrides": {
+    "item": {
+      "type": "PESTICIDE",
       "state": "VA",
       "questionId": "PESTVA-PPE-002",
       "category": "pestPpe",
-      "sourceQuestionId": "PESTICIDE-PPE-004",
       "question": "How should gloves be worn when spraying above your head?",
       "optionA": "Inside the sleeves, cuff folded up",
       "optionB": "Outside the sleeves, cuff left flat",
@@ -1220,7 +1219,8 @@
       "optionD": "Outside the sleeves, cuff folded up",
       "correctAnswer": "D",
       "correctIndex": 3,
-      "explanation": "Overhead, gloves go outside the sleeves with the cuff folded up. Sleeves go over the gloves when hands are mostly lowered."
+      "explanation": "Overhead, gloves go outside the sleeves with the cuff folded up. Sleeves go over the gloves when hands are mostly lowered.",
+      "sourceQuestionId": "PESTICIDE-PPE-004"
     }
   },
   {
@@ -1564,12 +1564,11 @@
     }
   },
   {
-    "nationalId": "PESTICIDE-STO-015",
-    "overrides": {
+    "item": {
+      "type": "PESTICIDE",
       "state": "VA",
       "questionId": "PESTVA-STO-005",
       "category": "pestStore",
-      "sourceQuestionId": "PESTICIDE-STO-015",
       "question": "Which federal law makes sites storing extremely hazardous pesticides above a set amount help with emergency planning?",
       "optionA": "EPCRA",
       "optionB": "FIFRA",
@@ -1577,7 +1576,8 @@
       "optionD": "TSCA",
       "correctAnswer": "A",
       "correctIndex": 0,
-      "explanation": "EPCRA is also known as SARA Title III. Sites above the threshold planning quantity must cooperate in preparing emergency plans."
+      "explanation": "EPCRA is also known as SARA Title III. Sites above the threshold planning quantity must cooperate in preparing emergency plans.",
+      "sourceQuestionId": "PESTICIDE-STO-015"
     }
   },
   {

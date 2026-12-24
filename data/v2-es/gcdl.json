@@ -1261,64 +1261,64 @@
    "explanation": "Las configuraciones incorrectas, como buckets públicos o permisos demasiado amplios, son una de las causas más comunes de exposición de datos en la nube. Herramientas como Security Command Center las detectan."
   },
   "GCDL-D-006": {
-   "stem": "¿Por qué controlar los costos de la nube necesita gente y procesar, no sólo herramientas?",
+   "stem": "¿Por qué controlar los costos de la nube requiere personas y procesos, no solo herramientas?",
    "options": [
-    "Los costos se controlan una vez que una empresa se ha movido a la nube completamente",
-    "Las personas y el proceso sólo importan en locales y nunca en la nube pública",
-    "Las herramientas muestran el gasto, pero las personas deben tener costos y procesos deben actuar en ellos",
-    "Las herramientas no están disponibles en Google Cloud, por lo que la gente debe seguir cada costo en papel"
+    "Los costos se controlan por sí solos cuando una empresa migra por completo a la nube",
+    "Las personas y los procesos solo importan en instalaciones locales, nunca en la nube pública",
+    "Las herramientas muestran el gasto, pero las personas deben ser responsables de los costos y los procesos deben actuar sobre ellos",
+    "No hay herramientas en Google Cloud, por lo que las personas deben registrar cada costo en papel"
    ],
-   "explanation": "Los informes y recomendaciones de facturación revelan desechos, pero alguien debe ser responsable y regular procesos, como revisiones y reglas de aprobación, deben convertir la perspectiva en ahorros."
+   "explanation": "Los informes de facturación y las recomendaciones revelan gastos innecesarios, pero alguien debe asumir la responsabilidad y los procesos habituales, como las revisiones y reglas de aprobación, deben convertir esa información en ahorros."
   },
   "GCDL-D-007": {
    "stem": "¿Qué es el software de código abierto?",
    "options": [
-    "Software libre de cada plazo de licencia y obligación",
-    "Software cuyo código fuente está disponible públicamente para usar, estudiar y cambiar",
-    "Software que solo funciona en la nube pública y nunca en los servidores locales",
-    "Software que un solo proveedor mantiene secreto y vende bajo licencia"
+    "Software libre de cualquier condición u obligación de licencia",
+    "Software cuyo código fuente está disponible públicamente para usar, estudiar y modificar",
+    "Software que solo funciona en la nube pública y nunca en servidores locales",
+    "Software que un solo proveedor mantiene en secreto y vende bajo licencia"
    ],
-   "explanation": "El código de código de código abierto se publica bajo licencias que permiten a cualquiera utilizar, estudiar, modificar y compartirlo, con sujeción a los términos de licencia. Kubernetes y TensorFlow ambos comenzaron en Google y fueron liberados como fuente abierta."
+   "explanation": "El código abierto se publica bajo licencias que permiten a cualquiera usarlo, estudiarlo, modificarlo y compartirlo, sujeto a sus condiciones. Tanto Kubernetes como TensorFlow surgieron en Google y se publicaron como código abierto."
   },
   "GCDL-D-008": {
    "stem": "¿Qué es un ejemplo de datos estructurados?",
    "options": [
-    "Una carpeta de fotos tomadas en el picnic anual del personal de verano de la compañía",
-    "Reseñas de texto gratuito que los clientes publican en una página de producto",
-    "Registros de las llamadas de apoyo de los últimos seis meses",
+    "Una carpeta de fotos del pícnic anual de verano del personal de la empresa",
+    "Reseñas de texto libre que los clientes publican en una página de producto",
+    "Grabaciones de llamadas de soporte de los últimos seis meses",
     "Una hoja de cálculo de empleados con columnas de nombre, identificación y fecha de inicio"
    ],
    "explanation": "Los datos estructurados se ajustan a un esquema definido de filas y columnas, por lo que es fácil de buscar y analizar con SQL. Fotos, audio y texto libre no están estructurados."
   },
   "GCDL-D-009": {
-   "stem": "Una compañía logística despliega un agente de AI que vela por los envíos retrasados, los redirige y notifica a los clientes. ¿Qué hace este agente en lugar de un simple chatbot?",
+   "stem": "Una empresa logística despliega un agente de IA que detecta envíos retrasados, cambia sus rutas y notifica a los clientes. ¿Qué lo convierte en IA agéntica en lugar de un simple chatbot?",
    "options": [
     "Almacena los registros de envíos en una base de datos relacional para un análisis posterior",
     "Sólo responde preguntas cuando una persona escribe un mensaje cada vez",
     "Muestra un dashboard fijo de los envíos que alguien debe leer y actuar en",
     "Actúa por sí misma hacia una meta, utilizando herramientas y sistemas para completar tareas"
    ],
-   "explanation": "Un agente va más allá de responder: planea y toma acciones a través de sistemas para alcanzar un objetivo, dentro de los velos establecidos por la gente."
+   "explanation": "Un agente va más allá de responder: planifica y actúa en distintos sistemas para lograr un objetivo, dentro de los límites establecidos por las personas."
   },
   "GCDL-D-010": {
-   "stem": "Una empresa mantiene una aplicación en locales porque compró un nuevo hardware para él el año pasado y volverá a examinar la decisión en tres años. ¿Qué enfoque es este?",
+   "stem": "Una empresa mantiene una aplicación en sus instalaciones porque compró hardware nuevo para ella el año pasado y revisará la decisión dentro de tres años. ¿Qué enfoque es este?",
    "options": [
     "Refactorizar",
-    "Cambiar de alojamiento",
-    "Retener",
+    "Realojar",
+    "Conservar",
     "Retirar"
    ],
-   "explanation": "Retener medios para dejar una carga de trabajo donde está por ahora, por razones como la inversión reciente, la concesión de licencias o dependencias, y volver a examinarla más adelante."
+   "explanation": "Conservar significa dejar una carga de trabajo donde está por el momento, por motivos como una inversión reciente, licencias o dependencias, y revisar la decisión más adelante."
   },
   "GCDL-D-011": {
-   "stem": "Una empresa ve un repentino pico de factura de muchos nuevos VM corriendo en la CPU completa que nadie en el equipo creó. ¿Cuál es la causa probable?",
+   "stem": "Una empresa observa un aumento repentino en su factura por muchas máquinas virtuales nuevas con la CPU al máximo que nadie del equipo creó. ¿Cuál es la causa probable?",
    "options": [
-    "Criptomining by an attacker using stolen credenciales",
+    "Criptominería por parte de un atacante que usa credenciales robadas",
     "Daño físico a un disco en un centro de datos de Google",
-    "Un correo electrónico de phishing enviado a un empleado el año pasado",
-    "Ataque DDoS contra el sitio web de la empresa"
+    "Un correo de phishing enviado a un empleado el año pasado",
+    "Un ataque DDoS contra el sitio web de la empresa"
    ],
-   "explanation": "Los atacantes que roban las credenciales de la nube a menudo crean recursos para mi criptomoneda, dejando a la víctima con la factura. La autenticación fuerte, menos privilegio y detección de amenazas reducen el riesgo."
+   "explanation": "Los atacantes que roban credenciales de la nube suelen crear recursos para minar criptomonedas y dejan a la víctima con la factura. La autenticación sólida, el mínimo privilegio y la detección de amenazas reducen el riesgo."
   },
   "GCDL-D-012": {
    "stem": "Un equipo financiero quiere ver los costos de nube descompuestos por el departamento y la aplicación. ¿Qué ayuda más?",
@@ -1328,37 +1328,37 @@
     "Pedir a cada equipo que estima su gasto de memoria cada mes",
     "Apague las exportaciones de facturación para que la consola muestre sólo un total"
    ],
-   "explanation": "Las etiquetas son etiquetas de valor clave sobre recursos que fluyen en datos de facturación, por lo que los informes de Cloud Billing y las exportaciones a BigQuery pueden descomponer los costos por equipo, aplicación o medio ambiente."
+   "explanation": "Las etiquetas son pares clave-valor de los recursos que se incluyen en los datos de facturación. Los informes de Cloud Billing y las exportaciones a BigQuery permiten desglosar los costos por equipo, aplicación o entorno."
   },
   "GCDL-D-013": {
-   "stem": "¿Cómo difiere un estándar abierto de código abierto?",
+   "stem": "¿Cómo se diferencia un estándar abierto del código abierto?",
    "options": [
-    "Un estándar abierto es una región de la nube; la fuente abierta es una zona dentro de esa misma región",
-    "Son lo mismo, y ambos términos se refieren al software que no tiene licencia en absoluto",
-    "Un estándar abierto es una especificación publicada que cualquiera puede implementar; código abierto es publicado",
-    "Un estándar abierto es el código que sólo un proveedor puede cambiar; código abierto es un plan de soporte pagado"
+    "Un estándar abierto es una región de la nube; el código abierto es una zona dentro de esa región",
+    "Son lo mismo y ambos se refieren a software sin licencia",
+    "Un estándar abierto es una especificación publicada que cualquiera puede implementar; el código abierto es código publicado",
+    "Un estándar abierto es código que solo un proveedor puede modificar; el código abierto es un plan de soporte de pago"
    ],
-   "explanation": "Un estándar abierto, como una especificación de formato API o archivo, está documentado públicamente por lo que muchos proveedores pueden construir productos compatibles. Fuente abierta se refiere al código que está disponible públicamente. Ambos reducen el bloqueo."
+   "explanation": "Un estándar abierto, como una especificación de API o formato de archivo, está documentado públicamente para que muchos proveedores puedan construir productos compatibles. El código abierto es código disponible públicamente. Ambos reducen la dependencia de proveedores."
   },
   "GCDL-D-014": {
    "stem": "Un equipo de marketing compra datos demográficos compilados por una empresa externa de muchas fuentes públicas y comerciales. ¿Qué tipo de datos es este?",
    "options": [
     "Datos internos",
     "Datos de terceros",
-    "Datos de segundas partes",
-    "Datos de primera instancia"
+    "Datos de segunda parte",
+    "Datos de primera parte"
    ],
-   "explanation": "Los datos de terceros son recopilados y agregados por una organización sin relación directa con las personas que describe, luego vendidos o licenciados. Es menos preciso que los datos de primera persona y plantea preguntas de privacidad."
+   "explanation": "Los datos de terceros son recopilados y agregados por una organización sin relación directa con las personas a las que describen y luego se venden o licencian. Son menos precisos que los datos de primera parte y plantean cuestiones de privacidad."
   },
   "GCDL-D-015": {
    "stem": "Un conjunto de datos de entrenamiento contiene la misma transacción de clientes registrada cinco veces. ¿Qué dimensión de calidad de datos se ve afectada?",
    "options": [
-    "Carácter único",
-    "Oportunidad",
-    "Completación",
+    "Unicidad",
+    "Actualidad",
+    "Completitud",
     "Validez"
    ],
-   "explanation": "La unicidad significa que cada entidad o evento del mundo real aparece una vez. Duplicas skew modelos y cuenta, por lo que la deduplicación es parte de la preparación de datos."
+   "explanation": "La unicidad significa que cada entidad o evento real aparece una sola vez. Los duplicados distorsionan los modelos y los recuentos, por lo que eliminar duplicados es parte de la preparación de datos."
   },
   "GCDL-D-016": {
    "stem": "¿Qué es una máquina virtual (VM)?",
@@ -1368,17 +1368,17 @@
     "Una tabla de bases de datos que almacena los nombres y tamaños de los servidores de una empresa",
     "Un contenedor que comparte el núcleo del host y sólo tiene una aplicación"
    ],
-   "explanation": "Un VM emula un ordenador completo, incluyendo su propio sistema operativo invitado, en la parte superior de un hipervisor que comparte hardware físico entre muchos VMs."
+   "explanation": "Una máquina virtual emula una computadora completa, incluido su propio sistema operativo invitado, sobre un hipervisor que comparte hardware físico entre muchas máquinas virtuales."
   },
   "GCDL-D-017": {
    "stem": "Un usuario escribe instrucciones en un chatbot diseñado para hacer que el modelo ignore sus reglas y revelar datos internos. ¿Cómo se llama esto?",
    "options": [
-    "Phishing, un tipo de falso correo electrónico lure",
+    "Phishing, un tipo de engaño mediante un correo falso",
     "Ransomware, un tipo de ataque de cifrado de archivos",
-    "DDoS, un tipo de ataque a las inundaciones de tráfico",
-    "Inyección de prompto, un tipo de ataque LLM"
+    "DDoS, un tipo de ataque por saturación de tráfico",
+    "Inyección de instrucciones, un tipo de ataque contra un modelo de lenguaje de gran tamaño (LLM)"
    ],
-   "explanation": "La inyección de prompt manipula un modelo de lenguaje grande con entrada artesanal para evitar sus instrucciones. Armadura modelo y diseño cuidadoso de lo que el modelo puede acceder ayudan a defender contra él."
+   "explanation": "La inyección de instrucciones manipula un modelo de lenguaje de gran tamaño mediante entradas diseñadas para eludir sus instrucciones. Model Armor y un diseño cuidadoso de los datos a los que puede acceder el modelo ayudan a protegerlo."
   },
   "GCDL-D-018": {
    "stem": "¿Por qué la nube es a menudo más rentable para las cargas de trabajo con grandes picos estacionales?",
@@ -1388,24 +1388,24 @@
     "Usted paga por la capacidad extra sólo durante el pico, no todo el año",
     "El proveedor paga por el hardware que el cliente mantiene en casa"
    ],
-   "explanation": "En el local, una empresa debe comprar suficiente hardware para el pico y dejar que se siente ocioso el resto del año. En la nube, la capacidad aumenta para el pico y retroceder después, por lo que la compañía paga por lo que realmente utiliza."
+   "explanation": "En instalaciones locales, una empresa debe comprar suficiente hardware para el pico y mantenerlo inactivo el resto del año. En la nube, la capacidad aumenta durante el pico y se reduce después, por lo que la empresa paga por lo que realmente usa."
   },
   "GCDL-D-019": {
    "stem": "¿Qué orden coincide con la cadena de suministro de datos?",
    "options": [
-    "Activación, análisis, almacenamiento, procesamiento, colección, génesis",
-    "Génesis, colección, procesamiento, almacenamiento, análisis, activación",
-    "Almacenamiento, génesis, análisis, colección, activación, procesamiento",
-    "Colección, activación, génesis, almacenamiento, análisis, procesamiento"
+    "Activación, análisis, almacenamiento, procesamiento, recopilación, génesis",
+    "Génesis, recopilación, procesamiento, almacenamiento, análisis, activación",
+    "Almacenamiento, génesis, análisis, recopilación, activación, procesamiento",
+    "Recopilación, activación, génesis, almacenamiento, análisis, procesamiento"
    ],
-   "explanation": "Se crean datos (genesis), recopilados, procesados, almacenados, analizados y finalmente activados como acción en el negocio."
+   "explanation": "Los datos se crean (génesis), recopilan, procesan, almacenan, analizan y finalmente se activan para impulsar acciones empresariales."
   },
   "GCDL-D-020": {
    "stem": "La dirección de un cliente es diferente en el sistema de facturación y el sistema de envío. ¿Qué dimensión de calidad de datos es esta?",
    "options": [
-    "Oportunidad",
+    "Actualidad",
     "Validez",
-    "Carácter único",
+    "Unicidad",
     "Consistencia"
    ],
    "explanation": "La coherencia significa que los mismos datos coinciden en sistemas y conjuntos de datos. La precisión pregunta si un valor coincide con el mundo real; cuando dos sistemas discrepan, al menos uno es inexacto y son inconsistentes."
@@ -1418,7 +1418,7 @@
     "Una API pre-entrenada que traduce texto entre muchos idiomas",
     "Un sistema de código abierto para el despliegue, escalado y manejo de contenedores"
    ],
-   "explanation": "Kubernetes orquesta contenedores: los programa, reinicia los fracasos y los escala. Google lo creó y lo lanzó como fuente abierta; GKE es la versión gestionada de Google."
+   "explanation": "Kubernetes orquesta contenedores: los programa, reinicia los que fallan y los escala. Google lo creó y publicó como código abierto; GKE es la versión administrada por Google."
   },
   "GCDL-D-022": {
    "stem": "¿Qué principio es mantener los datos ocultos de personas que no están autorizadas a verlo?",
@@ -1433,32 +1433,32 @@
   "GCDL-D-023": {
    "stem": "Un equipo de investigación necesita un lote de GPU para un trabajo de entrenamiento y quiere obtenerlos rentablemente cuando la capacidad está disponible. ¿Cuál es la capacidad de Google Cloud?",
    "options": [
-    "Administrador de certificados",
-    "Programador dinámico de carga de trabajo",
-    "Alertas presupuestarias de Cloud Billing",
-    "Identidad-Aware Proxy"
+    "Certificate Manager",
+    "Dynamic Workload Scheduler",
+    "Alertas de presupuesto de Cloud Billing",
+    "Identity-Aware Proxy"
    ],
-   "explanation": "Dynamic Workload Scheduler ayuda a obtener GPU y capacidad TPU para trabajos de IA y de lotes, por ejemplo, iniciar un trabajo cuando todos los aceleradores solicitados están disponibles, lo que mejora el acceso y la eficiencia de costes."
+   "explanation": "Dynamic Workload Scheduler ayuda a obtener capacidad de GPU y TPU para trabajos de IA y por lotes, por ejemplo, iniciando un trabajo cuando todos los aceleradores solicitados están disponibles, lo que mejora el acceso y la eficiencia de costos."
   },
   "GCDL-D-024": {
-   "stem": "¿Qué beneficio de la tecnología de la nube es una empresa que utiliza cuando combina ventas, datos web y suministros en una plataforma para detectar las tendencias rápidamente?",
+   "stem": "¿Qué beneficio de la tecnología de la nube aprovecha una empresa cuando combina datos de ventas, web y suministros en una sola plataforma para detectar tendencias rápidamente?",
    "options": [
     "Controles de seguridad física",
-    "Menores de latencia",
+    "Menor latencia",
     "Información basada en datos",
-    "Tenancy individual"
+    "Infraestructura de inquilino único"
    ],
-   "explanation": "Las plataformas de datos de Cloud reúnen datos de muchas fuentes a escala, por lo que los equipos pueden analizarlo y actuar en tendencias más rápidas, que la guía enumera como información basada en datos."
+   "explanation": "Las plataformas de datos en la nube reúnen datos de muchas fuentes a gran escala para que los equipos los analicen y actúen más rápidamente ante las tendencias, lo que la guía denomina información basada en datos."
   },
   "GCDL-D-025": {
    "stem": "¿Qué producto de Google Cloud es almacenamiento de objetos para archivos como imágenes, copias de seguridad y videos?",
    "options": [
-    "Almacenamiento en la nube",
-    "Igual grande",
-    "SQL Cloud para MySQL",
-    "Espantáneo"
+    "Cloud Storage",
+    "Bigtable",
+    "Cloud SQL para MySQL",
+    "Spanner"
    ],
-   "explanation": "Cloud Storage almacena objetos no estructurados de cualquier tamaño en cubos, con clases de Standard a Archive. Cloud SQL, Spanner y Bigtable son bases de datos."
+   "explanation": "Cloud Storage almacena objetos no estructurados de cualquier tamaño en buckets, con clases desde Standard hasta Archive. Cloud SQL, Spanner y Bigtable son bases de datos."
   },
   "GCDL-D-026": {
    "stem": "¿Por qué es esencial datos de alta calidad para un modelo de IA exitoso?",
@@ -1478,77 +1478,77 @@
     "Un centro de datos compuesto por servidores físicos muy pequeños en un solo rack",
     "Una aplicación construida como una unidad grande que debe ser implementada al mismo tiempo"
    ],
-   "explanation": "Los microservicios rompen una aplicación en servicios acoplados, cada uno posee una función. Los equipos pueden construir, desplegar y escalar de forma independiente, a menudo en contenedores."
+   "explanation": "Los microservicios dividen una aplicación en servicios débilmente acoplados, cada uno responsable de una función. Los equipos pueden construirlos, desplegarlos y escalarlos de manera independiente, a menudo en contenedores."
   },
   "GCDL-D-028": {
    "stem": "¿Por qué debería controlarse estrictamente el acceso privilegiado, como los derechos de administrador?",
    "options": [
-    "Los administradores no pueden firmar con verificación de dos pasos en absoluto",
-    "Una cuenta de administración comprometida puede cambiar o eliminar casi cualquier cosa",
-    "Acceso privilegiado hace que las aplicaciones funcionen más lentamente",
-    "Las cuentas de los administradores son libres, por lo que deben darse a todo el personal"
+    "Los administradores no pueden iniciar sesión con verificación en dos pasos",
+    "Una cuenta de administrador comprometida puede cambiar o eliminar casi cualquier cosa",
+    "El acceso privilegiado ralentiza las aplicaciones",
+    "Las cuentas de administrador son gratuitas, por lo que deben concederse a todo el personal"
    ],
-   "explanation": "Las cuentas privilegiadas tienen un poder amplio, por lo que los atacantes los apuntan. Limitar quién las tiene, requieren una fuerte autenticación y registrar su uso."
+   "explanation": "Las cuentas privilegiadas tienen amplias facultades, por lo que los atacantes las buscan. Hay que limitar quién las tiene, exigir autenticación sólida y registrar su uso."
   },
   "GCDL-D-029": {
-   "stem": "Un equipo mueve un trabajo de renderización nocturna a Spot VMs para controlar sus costos de consumo de nubes. ¿Qué comercio debería esperar?",
+   "stem": "Un equipo traslada un trabajo de renderizado nocturno a máquinas virtuales Spot para controlar los costos de consumo de nube. ¿Qué desventaja debe tener en cuenta?",
    "options": [
-    "Los VM cuestan más por hora que los VM estándar, a cambio de acceso prioritario a la capacidad",
-    "Los VM deben ser comprados en frente con un compromiso de un año",
-    "Google puede detener los VMs a corto plazo cuando necesita la capacidad de vuelta",
-    "El trabajo puede usar sólo un VM a la vez en cada región"
+    "Las máquinas virtuales cuestan más por hora que las estándar a cambio de acceso prioritario a capacidad",
+    "Las máquinas virtuales deben comprarse por adelantado con un compromiso de un año",
+    "Google puede detener las máquinas virtuales con poca antelación cuando necesita recuperar la capacidad",
+    "El trabajo solo puede utilizar una máquina virtual a la vez en cada región"
    ],
-   "explanation": "Spot VMs se ejecutan en la capacidad de Compute Engine de repuesto con un descuento pronunciado, pero Google puede predefinirlos con unos 30 segundos de aviso. Trabajos que pueden reiniciar, como el procesamiento de renderizado o lote, cabe; los servicios críticos siempre en línea no. Los compromisos son un descuento separado, descuentos de uso comprometido."
+   "explanation": "Las máquinas virtuales Spot se ejecutan en capacidad sobrante de Compute Engine con un gran descuento, pero Google puede interrumpirlas con unos 30 segundos de aviso. Son adecuadas para trabajos reiniciables, como renderizado o procesamiento por lotes, no para servicios críticos siempre activos. Los descuentos por uso comprometido son un descuento independiente."
   },
   "GCDL-D-030": {
-   "stem": "El personal de TI de una empresa pasa la mayor parte de su tiempo reparando servidores. Después de mudarse a servicios de nube gestionados, pasan ese tiempo construyendo características para los clientes. ¿Qué beneficio es esto?",
+   "stem": "El personal de TI de una empresa dedica la mayor parte de su tiempo a aplicar parches a servidores. Después de migrar a servicios administrados en la nube, dedica ese tiempo a crear funciones para los clientes. ¿Qué beneficio es este?",
    "options": [
-    "Residencia de datos: el personal ahora elige qué país están ubicados los servidores",
-    "Seguridad física: el personal ya no necesita placas para llegar a la sala de servidores",
-    "Enfoque estratégico: el personal pasa de trabajos no diferenciados a trabajos de amortización",
-    "Gastos de capital: el personal ahora compra más servidores muy por delante de cada nuevo proyecto"
+    "Residencia de datos: el personal ahora elige el país donde están los servidores",
+    "Seguridad física: el personal ya no necesita credenciales para entrar a la sala de servidores",
+    "Enfoque estratégico: el personal pasa de tareas no diferenciadoras a tareas que aportan valor",
+    "Gastos de capital: el personal compra más servidores con mucha antelación a cada proyecto"
    ],
-   "explanation": "Los servicios gestionados se ocupan de operaciones rutinarias como parche y respaldos, liberando a las personas para centrarse en el trabajo que diferencia el negocio."
+   "explanation": "Los servicios administrados se encargan de operaciones rutinarias, como la aplicación de parches y las copias de seguridad, lo que permite a las personas centrarse en trabajo que diferencia a la empresa."
   },
   "GCDL-D-031": {
    "stem": "Una empresa mantiene copias de seguridad mensuales que puede necesitar para restaurar una vez al mes. ¿Qué clase de almacenamiento en la nube mejor se adapta?",
    "options": [
-    "Estándar",
+    "Standard",
     "Coldline",
-    "Archivo",
-    "Directline"
+    "Archive",
+    "Nearline"
    ],
-   "explanation": "El diseño de línea está diseñado para los datos accedidos una vez al mes o menos, con una duración mínima de almacenamiento de 30 días y una carga de recuperación. Coldline se adapta aproximadamente trimestralmente al acceso y al archivo anual; Los trajes estándar utilizados con frecuencia."
+   "explanation": "Nearline se diseñó para datos a los que se accede aproximadamente una vez al mes o menos, con una duración mínima de almacenamiento de 30 días y un cargo de recuperación. Coldline es adecuado para accesos aproximadamente trimestrales, Archive para anuales y Standard para datos de uso frecuente."
   },
   "GCDL-D-032": {
    "stem": "¿Qué API pre-entrenada detecta objetos, texto y caras en fotos?",
    "options": [
-    "API de traducción de cloud",
-    "API de lenguaje natural",
-    "API de discurso-de Texto",
-    "API de visión"
+    "Cloud Translation API",
+    "Natural Language API",
+    "Speech-to-Text API",
+    "Vision API"
    ],
-   "explanation": "La API de Vision analiza imágenes para detectar etiquetas, objetos, texto impreso y manuscrito, hitos y caras. No necesita formación de modelo."
+   "explanation": "Vision API analiza imágenes para detectar etiquetas, objetos, texto impreso y manuscrito, lugares de interés y rostros. No requiere entrenar un modelo."
   },
   "GCDL-D-033": {
    "stem": "¿Qué significa un servicio gestionado para el equipo de TI de una organización?",
    "options": [
-    "El equipo de TI debe gestionar cada capa, incluyendo el hardware físico",
-    "El servicio solo funciona en locales y nunca en una región de Google Cloud",
-    "El proveedor maneja parchear, respaldos y escalado",
-    "El servicio es dirigido por un tercero fuera de Google Cloud"
+    "El equipo de TI debe administrar todas las capas, incluido el hardware físico",
+    "El servicio solo se ejecuta en instalaciones propias y nunca en una región de Google Cloud",
+    "El proveedor se encarga de los parches, las copias de seguridad y el escalado",
+    "Un tercero fuera de Google Cloud administra el servicio"
    ],
    "explanation": "Con servicios gestionados, como Cloud SQL o GKE Autopilot, Google ejecuta operaciones rutinarias, por lo que el equipo pasa menos tiempo en mantenimiento y más en sus aplicaciones."
   },
   "GCDL-D-034": {
-   "stem": "Una empresa quiere encontrar y enmascarar la tarjeta de crédito y los números de identificación nacional en sus datos almacenados. ¿Qué oferta encaja?",
+   "stem": "Una empresa quiere localizar y enmascarar números de tarjetas de crédito y de identificación nacional en sus datos almacenados. ¿Qué servicio encaja?",
    "options": [
-    "Interconexión en la nube",
-    "Administrador de certificados para TLS",
-    "Protección de datos sensibles",
-    "Funciones de funcionamiento de cloud"
+    "Cloud Interconnect",
+    "Certificate Manager para TLS",
+    "Sensitive Data Protection",
+    "Cloud Run functions"
    ],
-   "explanation": "La protección de datos sensibles (que incluye la API de prevención de la pérdida de datos de la nube) descubre, clasifica y desidentifica datos sensibles, como por ejemplo enmascarándolo o tokenizándolo."
+   "explanation": "Sensitive Data Protection (que incluye Cloud Data Loss Prevention API) descubre, clasifica y desidentifica datos sensibles, por ejemplo, enmascarándolos o tokenizándolos."
   },
   "GCDL-D-035": {
    "stem": "En Google Cloud, ¿qué es un proyecto?",

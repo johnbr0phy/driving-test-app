@@ -1,42 +1,42 @@
 {
  "questions": {
   "PMIACP-T1-001": {
-   "stem": "Un artículo atrasado es demasiado grande para terminar dentro de una iteración. ¿Qué debe hacer el equipo?",
+   "stem": "Un elemento del backlog es demasiado grande para completarlo en una iteración. ¿Qué debe hacer el equipo?",
    "options": [
-    "Carízalo sobre varias iteraciones",
-    "Dividirlo en pequeñas rebanadas de valor",
+    "Arrastrarlo a lo largo de varias iteraciones",
+    "Dividirlo en partes más pequeñas que aporten valor",
     "Dividirlo en tareas de diseño, construcción y prueba",
-    "Alargar la iteración para que se ajuste"
+    "Alargar la iteración para que quepa"
    ],
-   "explanation": "La refinamiento descompone los elementos atrasados según sea necesario para que cada uno pueda ser terminado y entregar valor dentro de una iteración. La división por diseño, construcción y prueba da piezas sin valor por su cuenta."
+   "explanation": "El refinamiento descompone los elementos del backlog cuando es necesario para que cada uno pueda completarse y aportar valor dentro de una iteración. Separar diseño, construcción y pruebas produce partes que no aportan valor por sí solas."
   },
   "PMIACP-T1-002": {
    "stem": "¿Por qué construir un producto mínimo viable antes de la solución completa?",
    "options": [
-    "Para probar el mercado necesita barato",
-    "Para demostrar un enfoque técnico",
-    "Para reunir los requisitos en el frente",
-    "Para liberar la menor rodaja comercializable"
+    "Comprobar la necesidad del mercado a bajo costo",
+    "Demostrar un enfoque técnico",
+    "Recopilar todos los requisitos por adelantado",
+    "Lanzar la funcionalidad comercializable más pequeña"
    ],
-   "explanation": "Un MVP es la construcción más pequeña que permite al equipo saber si la solución satisface una necesidad real, antes de una inversión más grande. Probar un enfoque técnico es un pico, y la menor rodaja comercializable es un MMF."
+   "explanation": "Un MVP es la versión mínima que permite al equipo aprender si la solución satisface una necesidad real antes de invertir más. Un spike permite demostrar un enfoque técnico, y la funcionalidad comercializable más pequeña es una MMF."
   },
   "PMIACP-T1-003": {
    "stem": "Un equipo no está seguro de si una nueva base de datos puede manejar la carga esperada. ¿Qué debe hacer?",
    "options": [
-    "Añadir una prueba de carga a la definición de hecho",
-    "Añádalo al atraso ajustado por riesgo",
-    "Ejecutar un pico de tiempo",
-    "Pregunte a la comunidad de la práctica"
+    "Añadir una prueba de carga a la definición de terminado",
+    "Añadirlo al backlog ajustado por riesgo",
+    "Realizar un spike con tiempo limitado",
+    "Consultar a la comunidad de práctica"
    ],
-   "explanation": "Un pico arquitectónico o basado en el riesgo es un experimento corto, con tiempo de caja que responde a un técnico desconocido antes de que el equipo se comprometa a ello. Un tema o consejo atrasado no responde a la pregunta ahora."
+   "explanation": "Un spike arquitectónico o basado en el riesgo es un experimento breve y de duración limitada que resuelve una incógnita técnica antes de comprometerse con ella. Un elemento del backlog o un consejo no resuelve la duda en ese momento."
   },
   "PMIACP-T1-004": {
    "stem": "¿Qué herramienta hace visibles los avances y obstáculos de un equipo para alguien que pase?",
    "options": [
-    "Mapa de ruta del producto",
+    "Hoja de ruta del producto",
     "Acuerdo de trabajo",
-    "Mapa de la historia",
-    "radiador de información"
+    "Mapa de historias",
+    "Radiador de información"
    ],
    "explanation": "Un radiador de información es una gran muestra visible de estado, progreso e impedimentos."
   },
@@ -48,117 +48,117 @@
     "Capacitación",
     "Coaching"
    ],
-   "explanation": "Entrenamiento transfiere una habilidad definida o un cuerpo de conocimiento. Entrenamiento ayuda a las personas a encontrar sus propias respuestas, y mentoría es una guía a largo plazo de alguien experimentado."
+   "explanation": "La capacitación transmite una habilidad definida o un conjunto de conocimientos. El coaching ayuda a las personas a encontrar sus propias respuestas y la mentoría es una orientación a largo plazo de alguien con experiencia."
   },
   "PMIACP-T1-006": {
    "stem": "¿Qué práctica da la primera señal de si los clientes están satisfechos?",
    "options": [
-    "Entregar pequeños incrementos a menudo",
+    "Entregar pequeños incrementos con frecuencia",
     "Informes semanales de progreso a los clientes",
     "Encuestas mensuales de satisfacción",
-    "Una junta asesora al cliente"
+    "Un consejo asesor de clientes"
    ],
-   "explanation": "Entregar trabajo en pequeños incrementos pone el producto de trabajo delante de los clientes temprano, por lo que la satisfacción puede ser verificada en uso real. Encuestas, tableros e informes reúnen opiniones sobre los planes."
+   "explanation": "Entregar trabajo en pequeños incrementos pone pronto un producto funcional en manos de los clientes, de modo que se puede comprobar su satisfacción con el uso real. Las encuestas, los consejos y los informes recopilan opiniones sobre planes."
   },
   "PMIACP-T1-007": {
-   "stem": "Una construcción sigue fallando. ¿Por qué la técnica pide \"por qué\" repetidamente para alcanzar la causa subyacente?",
+   "stem": "Una compilación sigue fallando. ¿Qué técnica pregunta repetidamente «por qué» para llegar a la causa subyacente?",
    "options": [
-    "Estimación de la afinidad",
-    "Cinco por qué",
+    "Estimación por afinidad",
+    "Cinco porqués",
     "MoSCoW",
-    "Planificación de póquer"
+    "Planning poker"
    ],
-   "explanation": "Las cinco razones siguen preguntando por qué la respuesta anterior sucedió hasta que alcanza una causa raíz. Las otras son técnicas de estimación y priorización."
+   "explanation": "Los cinco porqués preguntan por qué ocurrió cada respuesta anterior hasta llegar a la causa raíz. Las otras técnicas son de estimación o priorización."
   },
   "PMIACP-T1-008": {
-   "stem": "¿Qué técnica ha revelado todos sus tarjetas de cálculo en el mismo momento?",
+   "stem": "¿Qué técnica hace que todos revelen sus tarjetas de estimación al mismo tiempo?",
    "options": [
-    "Estimación de la base",
-    "Estimación de la afinidad",
+    "Estimación ascendente",
+    "Estimación por afinidad",
     "Tiempo ideal",
-    "Planificación de póquer"
+    "Planning poker"
    ],
-   "explanation": "En la planificación del póquer cada estimador elige una tarjeta privadamente y todo revela a la vez, que limita el anclaje, entonces el equipo discute diferencias."
+   "explanation": "En planning poker, cada persona elige una tarjeta en privado y todos la revelan a la vez, lo que limita el efecto de anclaje. Después, el equipo comenta las diferencias."
   },
   "PMIACP-T1-009": {
-   "stem": "Un equipo reforma el plan del mes que viene después de una demostración del cliente. ¿Qué valor manifiesto hace este show?",
+   "stem": "Un equipo modifica el plan del mes siguiente tras una demostración al cliente. ¿Qué valor del Manifiesto Ágil demuestra?",
    "options": [
-    "Programa de trabajo",
+    "Software funcionando",
     "Colaboración con el cliente",
-    "Respondiendo a cambios",
+    "Respuesta ante el cambio",
     "Individuos e interacciones"
    ],
-   "explanation": "El Manifiesto Agil valora responder a cambios después de un plan. La demo proporcionó retroalimentación y el equipo adaptado, que es ese valor en acción."
+   "explanation": "El Manifiesto Ágil valora responder al cambio por encima de seguir un plan. La demostración proporcionó comentarios y el equipo se adaptó, aplicando ese valor."
   },
   "PMIACP-T1-010": {
-   "stem": "¿Qué es un atraso ajustado por riesgo?",
+   "stem": "¿Qué es un backlog ajustado por riesgo?",
    "options": [
-    "Backlog ordenados por valor por esfuerzo",
-    "Backlog tamaño en los puntos de historia",
-    "Rebanadas de reinicio divididas en rebanadas de liberación",
-    "Backlog con respuestas a riesgos clasificadas"
+    "Backlog ordenado por valor en relación con el esfuerzo",
+    "Backlog estimado en puntos de historia",
+    "Backlog dividido en partes para lanzamientos",
+    "Backlog que incluye respuestas al riesgo priorizadas"
    ],
-   "explanation": "Un atraso ajustado por riesgo añade trabajo de respuesta al riesgo como elementos atrasados y los ordena junto con características, por lo que la reducción del riesgo ocurre pronto."
+   "explanation": "Un backlog ajustado por riesgo incorpora el trabajo de respuesta al riesgo como elementos del backlog y los ordena junto a las funcionalidades, para reducir el riesgo pronto."
   },
   "PMIACP-T1-011": {
-   "stem": "Un equipo se divide en tres zonas horarias. ¿Qué mejor es la transparencia?",
+   "stem": "Un equipo está distribuido en tres zonas horarias. ¿Qué favorece más la transparencia?",
    "options": [
-    "Una tabla en línea compartida",
-    "Una tabla en cada sitio",
-    "Un correo electrónico de estado diario",
-    "Una llamada de video semanal"
+    "Un tablero compartido en línea",
+    "Un tablero en cada sede",
+    "Un correo diario de estado",
+    "Una videollamada semanal"
    ],
-   "explanation": "Los equipos distribuidos necesitan una estrategia de comunicación que ponga a disposición de todos la misma información actualizada, como una junta digital compartida."
+   "explanation": "Los equipos distribuidos necesitan una estrategia de comunicación que permita a todos acceder a la misma información actualizada en cualquier momento, como un tablero digital compartido."
   },
   "PMIACP-T1-012": {
-   "stem": "Un miembro del equipo se ve tenso y silencioso cuando se anuncia un plan. ¿Qué debe hacer el practicante?",
+   "stem": "Un miembro del equipo parece tenso y callado cuando se anuncia un plan. ¿Qué debería hacer el profesional?",
    "options": [
-    "Note para la siguiente retrospectiva",
-    "Entrada privada después",
-    "Pide al equipo que te oponga ahora",
-    "Explique nuevamente el plan en detalle"
+    "Anotarlo para la próxima retrospectiva",
+    "Hablar con esa persona en privado después",
+    "Pedir objeciones al equipo en ese momento",
+    "Volver a explicar el plan en detalle"
    ],
-   "explanation": "Leer las indicaciones no verbales y seguir de forma privada es parte de la aplicación de la inteligencia emocional. Pedir objeciones frente a todos o esperar la retrospectiva puede no obtener una respuesta honesta."
+   "explanation": "Interpretar las señales no verbales y hablar después en privado forma parte de aplicar la inteligencia emocional. Pedir objeciones delante de todos o esperar a la retrospectiva puede impedir recibir una respuesta sincera."
   },
   "PMIACP-T1-013": {
    "stem": "¿Qué evento ofrece a los interesados una oportunidad regular de dar retroalimentación sobre el producto?",
    "options": [
     "Retrospectiva",
-    "Refinación de la acumulación de retraso",
-    "Presión diaria",
-    "Examen de la cuestión"
+    "Refinamiento del backlog",
+    "Reunión diaria",
+    "Revisión de la iteración"
    ],
-   "explanation": "El examen de la iteración demuestra el aumento a los interesados cada iteración, por lo que su opinión se recoge periódicamente."
+   "explanation": "En la revisión de cada iteración se demuestra el incremento a las partes interesadas, lo que permite recoger sus comentarios periódicamente."
   },
   "PMIACP-T1-014": {
-   "stem": "¿Para qué se utiliza un diagrama de pómulo principalmente?",
+   "stem": "¿Para qué se utiliza principalmente un diagrama de espina de pescado?",
    "options": [
     "Agrupar posibles causas de un problema",
-    "Clasificación de los artículos atrasados por valor de negocio",
-    "Pronunció una fecha de lanzamiento",
-    "Seguimiento de la labor en curso"
+    "Ordenar elementos del backlog por valor de negocio",
+    "Prever una fecha de lanzamiento",
+    "Seguir el trabajo en curso"
    ],
-   "explanation": "Un diagrama de columna de pescado (Ishikawa) establece posibles causas por categoría para que un equipo pueda investigar la causa raíz de un problema."
+   "explanation": "Un diagrama de espina de pescado (Ishikawa) organiza las posibles causas por categorías para que el equipo investigue la causa raíz de un problema."
   },
   "PMIACP-T1-015": {
    "stem": "¿Qué estiman los puntos de historia?",
    "options": [
-    "Orden de valor comercial",
-    "Tamaño relativo de la labor",
-    "Tiempo transcurrido para terminar",
-    "Moda sin interrupciones"
+    "Orden de valor de negocio",
+    "Tamaño relativo del trabajo",
+    "Tiempo transcurrido hasta terminar",
+    "Esfuerzo sin interrupciones"
    ],
-   "explanation": "Los puntos de historia son una unidad de tamaño relativa que compara los artículos entre sí. El esfuerzo sin interrupciones es el tiempo ideal, y el tiempo transcurrido se mide después del trabajo, no estimado en relación con otros artículos."
+   "explanation": "Los puntos de historia son una unidad de tamaño relativo que compara los elementos entre sí. El esfuerzo sin interrupciones es el tiempo ideal, y el tiempo transcurrido se mide después del trabajo, en lugar de estimarlo en relación con otros elementos."
   },
   "PMIACP-T1-016": {
-   "stem": "En un nuevo mercado, la causa y el efecto se vuelven claros sólo en la vista trasera. ¿Qué enfoque encaja?",
+   "stem": "En un mercado nuevo, la causa y el efecto solo se entienden en retrospectiva. ¿Qué enfoque encaja?",
    "options": [
-    "Actúa inmediatamente para estabilizarlo",
+    "Actuar de inmediato para estabilizarlo",
     "Aplicar la mejor práctica documentada",
-    "Ejecutar pequeñas sondas seguras para la cara",
-    "Traiga expertos para analizarlo"
+    "Realizar pequeños experimentos en los que fallar sea seguro",
+    "Traer expertos para analizarlo"
    ],
-   "explanation": "En un sistema complejo la única manera de entender que es interactuar con él, por lo que el equipo ejecuta pequeños experimentos y amplifica qué funciona. Análisis de expertos se adapta a problemas ordenados; acción inmediata se adapta al caos."
+   "explanation": "En un sistema complejo, solo se puede entender lo que ocurre al interactuar con él, por lo que el equipo realiza pequeños experimentos y amplía lo que funciona. El análisis de expertos sirve para problemas ordenados; la acción inmediata, para el caos."
   },
   "PMIACP-T1-017": {
    "stem": "Un riesgo tiene un 20% de probabilidad de ocurrir y costaría 15 días. ¿Cuál es su impacto esperado en días?",
@@ -168,17 +168,17 @@
     "15",
     "35"
    ],
-   "explanation": "El impacto esperado es el impacto de los tiempos de probabilidad: 0,2 veces 15 es 3 días. 15 ignora la probabilidad."
+   "explanation": "El impacto esperado es la probabilidad multiplicada por el impacto: 0,2 por 15 son 3 días. El valor 15 ignora la probabilidad."
   },
   "PMIACP-T1-018": {
-   "stem": "En una retrospectiva, un miembro culpa a un colega por una liberación fallida. ¿Qué debe hacer el facilitador?",
+   "stem": "En una retrospectiva, un miembro culpa a un colega de un lanzamiento fallido. ¿Qué debe hacer el facilitador?",
    "options": [
-    "Refocus en el proceso, no la persona",
-    "Tomar la discusión fuera de línea",
-    "Deje que el colega explique lo que pasó",
-    "Pida al equipo que vote por la causa"
+    "Centrar de nuevo la discusión en el proceso, no en la persona",
+    "Tratar la discusión fuera de la reunión",
+    "Dejar que el colega explique lo ocurrido",
+    "Pedir al equipo que vote sobre la causa"
    ],
-   "explanation": "Una cultura no blanca mantiene el objetivo de discusión y el sistema que permitió el fracaso. Pedir al colega que responda al cargo lo convierte en un juicio."
+   "explanation": "Una cultura sin culpabilización mantiene la discusión objetiva y centrada en el sistema que permitió el fallo. Pedir al colega que responda a la acusación convierte la discusión en un juicio."
   },
   "PMIACP-T1-019": {
    "stem": "¿Qué construye un ambiente de confianza en un equipo ágil?",
@@ -191,7 +191,7 @@
    "explanation": "El esquema proporciona una comunicación transparente como ejemplo de establecer confianza. Los objetivos, roles y eventos tienen otros propósitos."
   },
   "PMIACP-T1-020": {
-   "stem": "Las tres últimas iteraciones de un equipo entregaron 20, 24 y 22 puntos. Quedan 132 puntos. ¿Sobre cuántas iteraciones quedan?",
+   "stem": "Las últimas tres iteraciones del equipo entregaron 20, 24 y 22 puntos. Quedan 132 puntos. ¿Cuántas iteraciones quedan aproximadamente?",
    "options": [
     "5",
     "6",

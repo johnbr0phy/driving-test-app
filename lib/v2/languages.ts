@@ -1,10 +1,16 @@
 import type { Language } from "@/i18n";
 import spanishIds from "./spanishIds.json";
+import { isSpanishHidden } from "../hiddenSpanish";
 import type { ExamV2Config, SpanishV2Copy } from "./types";
 
-/** Generated from complete pairs of bank and exam copy. No question data here. */
-export function hasSpanishV2(id: string): boolean {
+/** A complete Spanish bank and exam copy are in the repo, offered or not. Generated list, no question data here. */
+export function installedSpanishV2(id: string): boolean {
   return (spanishIds as string[]).includes(id);
+}
+
+/** Spanish is offered: installed and not switched off in lib/hiddenSpanish.json. */
+export function hasSpanishV2(id: string): boolean {
+  return installedSpanishV2(id) && !isSpanishHidden(id);
 }
 
 export function v2Languages(exam: Pick<ExamV2Config, "id" | "language">): Language[] {

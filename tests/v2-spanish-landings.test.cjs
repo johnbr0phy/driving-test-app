@@ -1,5 +1,6 @@
 require("tsx/cjs");
 require("tsx/esm/api").register();
+require("./fixtures/spanish-switch.cjs").showAllSpanish(); // hidden translations keep being checked
 const { test, after } = require("node:test");
 const assert = require("node:assert/strict");
 const { renderToStaticMarkup } = require("react-dom/server");

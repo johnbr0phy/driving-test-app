@@ -21,6 +21,7 @@ import TRAINING_PARTS from "./trainingParts.json";
 import STATE_VARIANT_SPECS from "./stateVariantSpecs.json";
 import stateSpanishIds from "./stateSpanishIds.json";
 import { stateLabelEs, stateSpanishTranslation } from "./stateSpanish";
+import { withoutHiddenSpanish } from "./hiddenSpanish";
 import type { Language, TestLanguage } from "@/i18n";
 import cdlEs from "./examTranslations/cdl.es.json";
 import dp700Es from "./examTranslations/dp700.es.json";
@@ -45528,6 +45529,33 @@ export const EXAMS: ExamConfig[] = [cfer, huvadasz, careco, praxis5165, mpje, pe
   ukwolvph,
   nyctlc, fllifeonly, cslblaw, mtlptv, flhealth, sgm8, nocarb,schoolbus, txlifeonly, ccht, txpersonal, faaama, hklesfi8, hklesfi7, ukif1, ukr01, carstruck, nscacpt, dispatcher, corrections, esccse, deeinb, frcivique, epa609, realestatebroker, frvtc, cdm, zafirearm, appraiser, nccco, cdl, cdlx, moto, civics, part107, ham, hamgeneral, hamextra, grol, epa608, waterop, wastewaterop, r410a, backflow, pesticide, natecore, hvacjourney, plumberjourney, jelec, masterelec, contractorlaw, ase, aseg1, nhie, cna, ptcb, excpt, phleb, ccma, cma, rma, cen, cet, cct, crat, cnor, danb, danbrhs, danbice, nbdhe, foodmgr, realestate, insurance, notary, sie, series6, series24, series7, series63, series65, series66, nmls, cpafar, cpareg, cpaaud, accafa, aatl2, cemap, ukcemap2, cfal1, frm1, foodhandler, boating, pcoc, hunter, bowhunter, trapper, atvsafety, cpr, ffi, osha, osha30, forklift, alcohol, security, police, lifeguard, pnc, txadjuster, fladjuster, llqp, cosmetology, barber, vtne, nasm, acecpt, rbt, cpc, coc, cca, ccs, rhit, rhia, ccaf, sfadmin, phr, shrmcp, aphr, cisa, fortigate, cssgb, cssyb, aswb, titleagent, fpc, aswbbach, aswbclin, ncmhce, eppp, nce, arrt, arrtct, arrtmri, lmrt, nptepta, nptept, rdexam, ccrn, ukcar, ukmoto, uklgv, ukpcv, ukadi, iedtt, iedttcv, iesafepass, iespsv, ieqfa, iepsa, ieplumbt2, cpb, cbcs, hha, crc, caon, caqc, cabc, cabc4, caab, camb, cask, cans, aunsw, auvic, auqld, auwa, ausa, uksia, uk18ed, ukgas, ukbregs, ukrbi, ukplumb, ukg3, ukwater, cscs, ukseru, ukfood, ukfood3, ukaplh, ukfaw, ukcare, capal, caelec, capsw, casfa, cawhmis, caguard, caauto, caplumb, cacarp, caweld, auwhite, aursa, aurcg, aufss, aufirstaid, ausecurity, auforklift, auwah, nzroad, nzmoto, nzheavy, nzfirearms, nzboat, nzlcq, nzsfe, nzfirstaid, nzforklift, phlto, zak53, zak53c3, zak53moto, zare5, zasaps, zapsira, sgbtt, sgftt, sgrtt, sgres, sgm5, sgm9, sgm9a, sgvl, aerta, samuroor, aesira, ngfrsc, kentsa, kenck, mykpp, mypce, hkdrive, hkiiqe1, hklesfi1, pkdrive, ppsc, punjabpolice, pakarmy, pkpaf, pknle, pkpnmc, esdgt, ptimt, ptmoto, ptcam, pttvde, ptvigil, bedriving, bemoto, bevracht, dkteori, dkmoto, dktruck, setrafik, semoto, fitheory, fimoto, fitruck, fihygiene, fihunt, grdriving, grmoto, rodrpciv, rocpi, rotaxi, roadmed, rorezid, hukresz, hukreszmoto, hugki, huelsoseg, hubizt, mttheory, mtmoto, mtcpc, mttaxi, mtguard, detheorie, demotorrad, deaevo, de34a, deheilpr, dejagd, betoelating, befsmavz, sejakt, dkjagt, escapcond, espolicia, esguardia, esvigilante, phlet, phnle, phmedtech, phpharm, phmidwife, phpsychom, phnat, phnapolcom, afpsat, phcle, phinsurance, phrebroker, texesppr, praxisplt, praxis5001, aafcs, ngpolice, cdcfib, ngarmy, ngcustoms, trcnpqe, uklitu, cacit, aucit, grcitizen, grinsure, grsecurity, semedb, dkindfoed, dkmedborger, itpatente, itnautica, frcode, frmoto, frcaces, plteoria, plcpc, plaplik, pllek, plbron, nltheorie, nlbrom, nlmoto, nlvca, nlwft, gulfrn, aedhapharm, gulfmd, inrto, mblex, aufirearmsqld, bcba, bcaba, hspacer, hspachl, rpt, ascppbt, crfsc, ukdrone, uksqe1, nzdrone, cadc, nzham, auham, aufirearmsnsw, ascpmlt, ascpmls, ascpht, cbspd, cmaa, aufirearmsvic, ncma, mace, hspacis, aufirearmswa, aufatas, aufasa, cpatcp, pance, cpcta, cehrs, cpabar, cpaisc, ea1, cfp, sgsnb, oacp, acls, pals, cagas3, htl, cst, crcst, iehcap, ukdsc1, hknurse, bcrealestate, aerera, nzrealestate, cacore, chtheory, qabaabat, nzsecurity, ncpt, smartserve, proserve, cahunteron, inbde, cabcguard, caabguard, caairbrake, nailtech, esthetician, carscook, carshair, carsrefrig, cadronebasic, cadroneadv, cahambasic, ea2, ea3, afsp, ctec, cafsc, servingitright, ukhs2];
 
+// Spanish versions switched off for repair (lib/hiddenSpanish.json) leave here,
+// before anything is derived from `translations`. The removed copy is kept only
+// so the Spanish URL can redirect and saved Spanish attempts can be shown in
+// the exam's own language.
+const hiddenSpanish = new Map<string, ExamTranslation>();
+function switchOffHiddenSpanish(exams: ExamConfig[]) {
+  for (const [i, exam] of exams.entries()) {
+    const live = withoutHiddenSpanish(exam);
+    if (live === exam) continue;
+    hiddenSpanish.set(exam.id, exam.translations!.es!);
+    exams[i] = live;
+  }
+}
+switchOffHiddenSpanish(EXAMS);
+
+/** The Spanish landing path of an exam, also while its Spanish version is hidden. */
+export function installedSpanishPath(exam: ExamConfig): string | undefined {
+  return (exam.translations?.es ?? hiddenSpanish.get(exam.id))?.landingPath;
+}
+
+/** True when saved questions can be in another language than the page: the exam
+ *  has a language choice now, or had Spanish before it was hidden. */
+export function savedTextMayDiffer(exam: ExamConfig): boolean {
+  return examPracticeLanguages(exam).length > 1 || hiddenSpanish.has(exam.id);
+}
+
+
 
 /**
  * Every state version is built from data: one row per state in
@@ -46062,6 +46090,7 @@ const variantRank = new Map(VARIANT_ORDER.map((id, i) => [id, i] as const));
 export const EXAM_VARIANTS: ExamConfig[] = SPEC_VARIANTS.map((exam, i) => ({ exam, rank: variantRank.get(exam.id) ?? VARIANT_ORDER.length + i }))
   .sort((a, b) => a.rank - b.rank)
   .map(({ exam }) => exam);
+switchOffHiddenSpanish(EXAM_VARIANTS);
 /** Every exam the store and app routes resolve, variants first. */
 export const ALL_EXAMS: ExamConfig[] = [...EXAM_VARIANTS, ...EXAMS];
 

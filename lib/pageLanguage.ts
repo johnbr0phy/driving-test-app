@@ -6,7 +6,7 @@
 // have their own language (hooks/useTestLanguage.ts).
 // contexts/LanguageContext.tsx applies this.
 
-import { spanishV2Exam, spanishV2Path } from "@/lib/v2/spanishLandings";
+import { installedSpanishV2Path, spanishV2Exam } from "@/lib/v2/spanishLandings";
 import { getExamV2ByPath } from "@/lib/v2/registry";
 import { v2Language } from "@/lib/v2/languages";
 import { DMV_LANGUAGES, type Language, type TestLanguage } from "@/i18n";
@@ -67,7 +67,7 @@ export function pageLanguage(pathname: string | null | undefined, preferred: Lan
   // A native-language v2 exam (Högskoleprovet, the Italian A2 test) runs in
   // its own language on its landing and app pages, like a v1 exam's.
   const v2 = getExamV2ByPath(pathname);
-  if (v2?.landingPath === pathname && spanishV2Path(v2)) return "en";
+  if (v2?.landingPath === pathname && installedSpanishV2Path(v2)) return "en";
   if (v2?.language) return v2.language;
   // The DMV landing and state pages have one URL per DMV language.
   if (isDmvLandingPath(pathname)) return DMV_LANGUAGES.includes(preferred) ? preferred : "en";

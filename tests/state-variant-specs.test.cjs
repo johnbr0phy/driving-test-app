@@ -9,6 +9,7 @@ const { join } = require('node:path');
 require('tsx/cjs');
 
 const { ALL_EXAMS, EXAM_VARIANTS, stateVariantFromSpec } = require('../lib/exams.ts');
+const { withoutHiddenSpanish } = require('../lib/hiddenSpanish.ts');
 const root = join(__dirname, '..');
 const plain = (value) => JSON.parse(JSON.stringify(value));
 
@@ -27,7 +28,7 @@ test('every state version is built from one row, and every row is a state versio
   for (const { family, row, id } of rows) {
     const exam = EXAM_VARIANTS.find((e) => e.id === id);
     assert.equal(exam.variantOf, family, id);
-    assert.deepEqual(plain(stateVariantFromSpec(family, row)), plain(exam), id);
+    assert.deepEqual(plain(withoutHiddenSpanish(stateVariantFromSpec(family, row))), plain(exam), id);
   }
 });
 

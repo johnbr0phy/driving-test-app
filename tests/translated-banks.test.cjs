@@ -1,6 +1,7 @@
 const test = require("node:test");
 const assert = require("node:assert/strict");
 require("tsx/cjs");
+require("./fixtures/spanish-switch.cjs").showAllSpanish(); // hidden translations keep being checked
 const { EXAMS, examPracticeLanguages } = require("../lib/exams.ts");
 const { getExamQuestions, translateAttempt, registerExamBanks } = require("../lib/examData.ts");
 const { translatedQuestions } = require("../lib/translatedQuestions.ts");

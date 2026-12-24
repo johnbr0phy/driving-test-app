@@ -142,16 +142,16 @@
   {
     "type": "PESTICIDE",
     "state": "ALL",
-    "questionId": "PESTICIDE-MGT-025",
+    "questionId": "PESTICIDE-MGT-053",
     "category": "pestMgmt",
-    "question": "Besides area-wide spraying and monitoring, what does the core manual say a program to eradicate an introduced insect may use?",
-    "optionA": "Adding fertilizer to crops",
-    "optionB": "Setting action thresholds",
-    "optionC": "Rotating the host crop",
-    "optionD": "Releasing sterile insects",
+    "question": "Treating only the infested part of a field can slow pesticide resistance. Why?",
+    "optionA": "The pesticide breaks down sooner there",
+    "optionB": "Natural enemies eat the resistant pests",
+    "optionC": "Resistant pests move out of the field",
+    "optionD": "Untreated pests breed with resistant ones",
     "correctAnswer": "D",
     "correctIndex": 3,
-    "explanation": "Eradication tries to remove the pest from a defined area completely. Besides spraying and close monitoring, the core manual names releasing sterile insects as one of the procedures."
+    "explanation": "Pests outside the treated part never meet the pesticide, so most stay easy to kill. When they mate with resistant survivors, the resistance is diluted in the population."
   },
   {
     "type": "PESTICIDE",
@@ -1374,16 +1374,16 @@
   {
     "type": "PESTICIDE",
     "state": "ALL",
-    "questionId": "PESTICIDE-HAZ-003",
+    "questionId": "PESTICIDE-HAZ-056",
     "category": "pestHazard",
-    "question": "Effects that develop after repeated exposures over months or years are:",
-    "optionA": "Acute effects",
-    "optionB": "Irritant effects",
-    "optionC": "Systemic effects",
-    "optionD": "Chronic effects",
+    "question": "Which type of pesticide does the core manual say can cause severe blisters where it touches skin?",
+    "optionA": "Fungicides",
+    "optionB": "Herbicides",
+    "optionC": "Rodent baits",
+    "optionD": "Fumigants",
     "correctAnswer": "D",
     "correctIndex": 3,
-    "explanation": "Chronic toxicity results from long-term, repeated exposure and may include effects such as cancer or nerve damage."
+    "explanation": "The core manual says fumigants can cause severe blisters. It says many herbicides and fungicides cause dermatitis, which is skin irritation such as itching, redness or rashes."
   },
   {
     "type": "PESTICIDE",
@@ -1724,16 +1724,16 @@
   {
     "type": "PESTICIDE",
     "state": "ALL",
-    "questionId": "PESTICIDE-PPE-040",
+    "questionId": "PESTICIDE-PPE-052",
     "category": "pestPpe",
-    "question": "Which type of pesticide is more difficult to wash out of cotton work clothes?",
-    "optionA": "Wettable powder",
-    "optionB": "Water-dispersible granules",
-    "optionC": "Water-soluble liquid",
-    "optionD": "Emulsifiable concentrate",
+    "question": "A hired farm handler bags coveralls drenched with a DANGER pesticide for disposal. Which gloves must the handler wear?",
+    "optionA": "Any waterproof gloves",
+    "optionB": "The label's gloves for early entry",
+    "optionC": "The label's gloves for applicators",
+    "optionD": "The label's gloves for mixing and loading",
     "correctAnswer": "D",
     "correctIndex": 3,
-    "explanation": "Emulsifiable concentrates are harder to remove than diluted, water-soluble products. Tell whoever does the laundry what formulation was used."
+    "explanation": "The Worker Protection Standard ties gloves for this job to the label's mixing and loading list. If the clothes carry more than one pesticide, the gloves must meet that list for each of them."
   },
   {
     "type": "PESTICIDE",
@@ -1864,16 +1864,16 @@
   {
     "type": "PESTICIDE",
     "state": "ALL",
-    "questionId": "PESTICIDE-PPE-046",
+    "questionId": "PESTICIDE-PPE-055",
     "category": "pestPpe",
-    "question": "On a farm, you wear a chemical-resistant suit in place of coveralls. The label also lists clothes under the coveralls. Are they required?",
-    "optionA": "Yes, all of them",
-    "optionB": "Yes, but only the pants",
-    "optionC": "No, the suit is enough",
-    "optionD": "Yes, and waterproof ones",
+    "question": "A farm label requires chemical-resistant footwear. Are chemical-resistant covers over canvas shoes enough?",
+    "optionA": "No, only boots will do",
+    "optionB": "No, unless worn over boots",
+    "optionC": "Yes, over any shoes or boots",
+    "optionD": "Yes, but only for dry products",
     "correctAnswer": "C",
     "correctIndex": 2,
-    "explanation": "Under the Worker Protection Standard, a chemical-resistant suit may replace coveralls. The extra layer the label asks for under the coveralls is then waived."
+    "explanation": "The Worker Protection Standard accepts chemical-resistant shoes, boots, or covers worn over other shoes or boots."
   },
   {
     "type": "PESTICIDE",
@@ -2188,14 +2188,14 @@
     "state": "ALL",
     "questionId": "PESTICIDE-ENV-045",
     "category": "pestEnv",
-    "question": "For land uses, outdoor pesticide labels bar applying the product to intertidal areas below which line?",
+    "question": "For land uses, outdoor pesticide labels bar applying the product to the seashore below which line?",
     "optionA": "Mean high water mark",
     "optionB": "Mean low water mark",
-    "optionC": "Mean sea level",
-    "optionD": "Highest storm tide line",
+    "optionC": "Edge of the dry sand",
+    "optionD": "Storm surge line",
     "correctAnswer": "A",
     "correctIndex": 0,
-    "explanation": "The standard statement says not to apply directly to water, where surface water is present, or to intertidal areas below the mean high water mark."
+    "explanation": "The standard statement says not to apply directly to water, where surface water is present, or to intertidal areas (shore the tide covers and uncovers) below the mean high water mark."
   },
   {
     "type": "PESTICIDE",
@@ -2438,16 +2438,16 @@
   {
     "type": "PESTICIDE",
     "state": "ALL",
-    "questionId": "PESTICIDE-STO-053",
+    "questionId": "PESTICIDE-STO-051",
     "category": "pestStore",
-    "question": "Which type of pesticide is stored apart because its vapors can get into other products and later injure crops?",
-    "optionA": "Insecticides",
-    "optionB": "Herbicides",
-    "optionC": "Fungicides",
-    "optionD": "Rodenticides",
+    "question": "A clean sprayer must spend the winter outdoors. Which part does the core manual say to remove and keep indoors?",
+    "optionA": "The pressure gauge",
+    "optionB": "The hoses",
+    "optionC": "The pump",
+    "optionD": "The boom",
     "correctAnswer": "B",
     "correctIndex": 1,
-    "explanation": "Some herbicides are volatile and can get into other stored products, and nobody may notice until a crop is damaged. Always follow the storage directions on each label."
+    "explanation": "Take the hoses off, wipe them clean of oil and keep them inside, where they will not be damaged. The pump, boom and gauge can stay on the sprayer once the water is out."
   },
   {
     "type": "PESTICIDE",
@@ -2525,8 +2525,8 @@
     "questionId": "PESTICIDE-APP-035",
     "category": "pestApply",
     "question": "Granules go on at 4 pounds per 1,000 square feet. How much should fall on a 5-by-60-foot test strip?",
-    "optionA": "0.12 pound",
-    "optionB": "0.3 pound",
+    "optionA": "3.3 pounds",
+    "optionB": "2.4 pounds",
     "optionC": "13.3 pounds",
     "optionD": "1.2 pounds",
     "correctAnswer": "D",
@@ -2625,7 +2625,7 @@
     "question": "A label calls for 2 ounces per 1,000 square feet. How much product treats a 5,000-square-foot lawn?",
     "optionA": "2.5 ounces",
     "optionB": "7 ounces",
-    "optionC": "100 ounces",
+    "optionC": "5 ounces",
     "optionD": "10 ounces",
     "correctAnswer": "D",
     "correctIndex": 3,

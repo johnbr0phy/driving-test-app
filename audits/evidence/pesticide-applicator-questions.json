@@ -189,22 +189,22 @@
       ],
       "calculations": []
     },
-    "PESTICIDE-MGT-025": {
-      "author": "collector-pesticide-7",
+    "PESTICIDE-MGT-053": {
+      "author": "collector-pesticide-8",
       "citations": [
         {
-          "claim": "Eradication procedures may include releasing sterile insects.",
+          "claim": "Interbreeding with untreated pests is what slows resistance.",
           "url": "https://www.epa.gov/system/files/documents/2022-09/national-pesticide-applicator-cert-core-manual-2014.pdf",
           "edition": "National Pesticide Applicator Certification Core Manual, 2nd edition, 2014",
-          "locator": "Chapter 1, PDF page 24",
-          "quote": "Procedures may include an area-wide spraying program, releasing sterile insects, and intensive monitoring for pests within and around the borders of the infested area."
+          "locator": "Chapter 1, Pesticide Resistance, PDF page 30",
+          "quote": "pesticide-susceptible individuals continue to interbreed with resistant ones, thus diluting the resistance in the population."
         },
         {
-          "claim": "Regulatory eradication is aimed at introduced pests.",
+          "claim": "Treating less area leaves more pests unexposed.",
           "url": "https://www.epa.gov/system/files/documents/2022-09/national-pesticide-applicator-cert-core-manual-2014.pdf",
           "edition": "National Pesticide Applicator Certification Core Manual, 2nd edition, 2014",
-          "locator": "Chapter 1, PDF page 27",
-          "quote": "Regulatory eradication programs are usually directed at exotic or introduced pests posing an area-wide public health or economic threat."
+          "locator": "Chapter 1, Pesticide Resistance, PDF page 30",
+          "quote": "Applying pesticides over limited areas reduces the proportion of the total pest population exposed to the chemical."
         }
       ],
       "calculations": []
@@ -2025,36 +2025,29 @@
       ],
       "calculations": []
     },
-    "PESTICIDE-HAZ-003": {
-      "author": "collector-pesticide-7",
+    "PESTICIDE-HAZ-056": {
+      "author": "collector-pesticide-8",
       "citations": [
         {
-          "claim": "Chronic effects come from small repeated doses over time.",
+          "claim": "Fumigants are the type named for severe blisters.",
           "url": "https://www.epa.gov/system/files/documents/2022-09/national-pesticide-applicator-cert-core-manual-2014.pdf",
           "edition": "National Pesticide Applicator Certification Core Manual, 2nd edition, 2014",
-          "locator": "Chapter 5, PDF page 93",
-          "quote": "The harmful effects that occur from small, repeated doses over time are termed chronic effects."
+          "locator": "Chapter 5, Potential Harmful Effects of Pesticides, PDF page 86",
+          "quote": "Fumigants can cause severe blisters."
         },
         {
-          "claim": "They may include tumors and nerve disorders.",
+          "claim": "Herbicides and fungicides are named for dermatitis, not severe blisters.",
           "url": "https://www.epa.gov/system/files/documents/2022-09/national-pesticide-applicator-cert-core-manual-2014.pdf",
           "edition": "National Pesticide Applicator Certification Core Manual, 2nd edition, 2014",
-          "locator": "Chapter 5, PDF page 93",
-          "quote": "The general range of suspected chronic effects from pesticide exposure includes genetic changes, noncancerous or cancerous tumors, reproductive effects, infertility, fetal toxicity, miscarriages, birth defects, blood disorders, nerve disorders,"
+          "locator": "Chapter 5, Potential Harmful Effects of Pesticides, PDF page 86 (the PDF text layer splits the word dermatitis)",
+          "quote": "Many herbicides and fungicides cause dermat it is."
         },
         {
-          "claim": "Acute, immediate effects show within a day.",
+          "claim": "What dermatitis looks like.",
           "url": "https://www.epa.gov/system/files/documents/2022-09/national-pesticide-applicator-cert-core-manual-2014.pdf",
           "edition": "National Pesticide Applicator Certification Core Manual, 2nd edition, 2014",
-          "locator": "Chapter 5, PDF page 90",
-          "quote": "Acute effects occur shortly after exposure, usually within 24 hours."
-        },
-        {
-          "claim": "Irritation is a local effect at the point of contact.",
-          "url": "https://www.epa.gov/system/files/documents/2022-09/national-pesticide-applicator-cert-core-manual-2014.pdf",
-          "edition": "National Pesticide Applicator Certification Core Manual, 2nd edition, 2014",
-          "locator": "Chapter 5, PDF page 86",
-          "quote": "Local effects are those that occur to the area of contact with skin, eyes, or respiratory tract."
+          "locator": "Chapter 5, Potential Harmful Effects of Pesticides, PDF page 86",
+          "quote": "Injury at the point of contact, including skin discoloration and irritation (dermatitis) such as itching, redness, rashes, blisters, and burns."
         }
       ],
       "calculations": []
@@ -2416,15 +2409,29 @@
       ],
       "calculations": []
     },
-    "PESTICIDE-PPE-040": {
-      "author": "collector-pesticide-7",
+    "PESTICIDE-PPE-052": {
+      "author": "collector-pesticide-8",
       "citations": [
         {
-          "claim": "Emulsifiable concentrates are named as more difficult to remove.",
-          "url": "https://bookstore.ksre.ksu.edu/pubs/pesticide-application-training-general-manual_S12.pdf",
-          "edition": "Kansas State University Extension, Pesticide Application Training General Manual (S12), May 2026",
-          "locator": "Laundering Clothing Contaminated with Pesticides, PDF page 85",
-          "quote": "One machine washing may be sufficient to remove some diluted, water-soluble, less toxic pesticides. Certain formulations like emulsifiable concentrates are more difficult to remove."
+          "claim": "The gloves for this job are the mixing and loading gloves.",
+          "url": "https://www.govinfo.gov/content/pkg/CFR-2025-title40-vol26/pdf/CFR-2025-title40-vol26-part170.pdf",
+          "edition": "40 CFR part 170, revised as of July 1, 2025",
+          "locator": "40 CFR 170.507(d)(2)",
+          "quote": "wears the gloves specified on the pesticide product labeling for mixing and loading the product(s) comprising the contaminant(s) on the equipment."
+        },
+        {
+          "claim": "Drenched coveralls from a DANGER product are thrown away.",
+          "url": "https://www.govinfo.gov/content/pkg/CFR-2025-title40-vol26/pdf/CFR-2025-title40-vol26-part170.pdf",
+          "edition": "40 CFR part 170, revised as of July 1, 2025",
+          "locator": "40 CFR 170.507(d)(2)",
+          "quote": "have been drenched or heavily contaminated with a pesticide that has the signal word ‘‘DANGER’’ or ‘‘WARNING’’ on the label must not be reused and must be disposed of as specified in this paragraph."
+        },
+        {
+          "claim": "With more than one pesticide the gloves must meet the list for each.",
+          "url": "https://www.govinfo.gov/content/pkg/CFR-2025-title40-vol26/pdf/CFR-2025-title40-vol26-part170.pdf",
+          "edition": "40 CFR part 170, revised as of July 1, 2025",
+          "locator": "40 CFR 170.507(d)(2)",
+          "quote": "If two or more pesticides are included in the contaminants, the gloves worn must meet the requirements for mixing and loading all of the pesticide products."
         }
       ],
       "calculations": []
@@ -2616,15 +2623,15 @@
       ],
       "calculations": []
     },
-    "PESTICIDE-PPE-046": {
-      "author": "collector-pesticide-7",
+    "PESTICIDE-PPE-055": {
+      "author": "collector-pesticide-8",
       "citations": [
         {
-          "claim": "The layer under the coveralls is waived with the suit.",
+          "claim": "Covers over shoes meet the requirement.",
           "url": "https://www.govinfo.gov/content/pkg/CFR-2025-title40-vol26/pdf/CFR-2025-title40-vol26-part170.pdf",
           "edition": "40 CFR part 170, revised as of July 1, 2025",
-          "locator": "40 CFR 170.607(a)(1), PDF page 57",
-          "quote": "A chemical-resistant suit may be substituted for coveralls. If a chemical-resistant suit is substituted for coveralls, any labeling requirement for an additional layer of clothing beneath the coveralls is waived."
+          "locator": "40 CFR 170.507(b)(6)",
+          "quote": "one of the following types of footwear must be worn: (i) Chemical-resistant shoes. (ii) Chemical-resistant boots. (iii) Chemical-resistant shoe coverings worn over shoes or boots."
         }
       ],
       "calculations": []
@@ -3080,7 +3087,7 @@
       "calculations": []
     },
     "PESTICIDE-ENV-045": {
-      "author": "collector-pesticide-7",
+      "author": "collector-pesticide-8",
       "citations": [
         {
           "claim": "The wording of the standard label statement.",
@@ -3397,29 +3404,29 @@
       ],
       "calculations": []
     },
-    "PESTICIDE-STO-053": {
-      "author": "collector-pesticide-7",
+    "PESTICIDE-STO-051": {
+      "author": "collector-pesticide-8",
       "citations": [
         {
-          "claim": "Herbicides are kept apart from the other types.",
-          "url": "https://extension.psu.edu/pesticide-storage-and-security",
-          "edition": "Updated June 30, 2022",
-          "locator": "Storage guidelines list",
-          "quote": "Separate insecticides, fungicides, and so on from herbicides"
+          "claim": "The hoses are the part taken off.",
+          "url": "https://www.epa.gov/system/files/documents/2022-09/national-pesticide-applicator-cert-core-manual-2014.pdf",
+          "edition": "National Pesticide Applicator Certification Core Manual, 2nd edition, 2014",
+          "locator": "Chapter 10, Equipment Cleanup, PDF pages 167 to 168",
+          "quote": "If you store the sprayer outside, remove the hoses, wipe them clean of oil, and store"
         },
         {
-          "claim": "Typical label wording says the same.",
-          "url": "https://bookstore.ksre.ksu.edu/pubs/pesticide-application-training-general-manual_S12.pdf",
-          "edition": "Kansas State University Extension, Pesticide Application Training General Manual (S12), May 2026",
-          "locator": "Labels and Labeling Comprehension, Storage and Disposal, page 44",
-          "quote": "Store herbicides away from fertilizers, insecticides, fungicides, and seeds."
+          "claim": "The hoses go inside.",
+          "url": "https://www.epa.gov/system/files/documents/2022-09/national-pesticide-applicator-cert-core-manual-2014.pdf",
+          "edition": "National Pesticide Applicator Certification Core Manual, 2nd edition, 2014",
+          "locator": "Chapter 10, Equipment Cleanup, PDF page 168",
+          "quote": "them inside where they will not become damaged."
         },
         {
-          "claim": "Volatile herbicides contaminate other products unnoticed until crops are damaged.",
-          "url": "https://pesticidestewardship.org/wp-content/uploads/sites/4/2016/06/Rutgers-Storage-Fact-seet.pdf",
-          "edition": "Rutgers Cooperative Extension fact sheet FS603, Pesticide Storage Facilities",
-          "locator": "Contamination",
-          "quote": "Do NOT store herbicides with other pesticides (especially wettable powders) since some herbicides are volatile and readily contaminate other chemicals, often going undetected until crop damage is observed."
+          "claim": "The pump is protected in place by draining it or using antifreeze.",
+          "url": "https://www.epa.gov/system/files/documents/2022-09/national-pesticide-applicator-cert-core-manual-2014.pdf",
+          "edition": "National Pesticide Applicator Certification Core Manual, 2nd edition, 2014",
+          "locator": "Chapter 10, Equipment Cleanup, PDF page 167",
+          "quote": "Be sure to either drain all water from the spray system or replace the water in the pump and other critical parts with an antifreeze material"
         }
       ],
       "calculations": []
@@ -3519,7 +3526,7 @@
       "calculations": []
     },
     "PESTICIDE-APP-035": {
-      "author": "collector-pesticide-7",
+      "author": "collector-pesticide-8",
       "citations": [
         {
           "claim": "Area of the strip.",
@@ -3749,7 +3756,7 @@
       "calculations": []
     },
     "PESTICIDE-APP-012": {
-      "author": "collector-pesticide-7",
+      "author": "collector-pesticide-8",
       "citations": [
         {
           "claim": "Multiply the number of 1,000-square-foot sections by the rate per 1,000 square feet.",

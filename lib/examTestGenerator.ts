@@ -55,7 +55,8 @@ export function examTestQuestions(exam: ExamConfig, testNumber: number, language
     throw new Error(`Test number must be between 1 and ${examTestTotal(exam)}`);
   }
   const paper = statePaperAt(exam, testNumber);
-  if (paper) return paper.categories.flatMap(category => getCategoryQuestions(exam, category, language));
+  // A paper holds its part of the full-length form, not the questions a larger bank adds.
+  if (paper) return paper.categories.flatMap(category => getCategoryQuestions(exam, category, language).slice(0, exam.blueprint[category]));
   if (exam.statePracticeCount && testNumber > exam.testCount) {
     return statePracticeQuestions(exam, testNumber - exam.testCount - 1, exam.statePracticeCount, language);
   }

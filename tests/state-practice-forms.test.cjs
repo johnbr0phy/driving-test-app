@@ -4,7 +4,7 @@ require('tsx/cjs');
 
 const { STATE_FAMILY_REGISTRY } = require('../lib/stateFamilies.ts');
 for (const family of STATE_FAMILY_REGISTRY) require(`../lib/banks/${family.bankModule}.ts`);
-const { EXAM_VARIANTS, examTestLength } = require('../lib/exams.ts');
+const { EXAM_VARIANTS, examTestLength, statePaperAt, stateBankTotal } = require('../lib/exams.ts');
 const { getExamQuestions } = require('../lib/examData.ts');
 const { examTestQuestions } = require('../lib/examTestGenerator.ts');
 
@@ -36,6 +36,12 @@ test('short state tests cover the state bank exactly once, with a mix of general
       assert.deepEqual(ids(full).sort(), ids(bank).sort(), `${exam.id}: full-length test 1`);
     }
     assert.equal(examTestLength(exam, 1), full.length, exam.id);
+    // Separate papers split the full-length form, never the questions a larger bank adds.
+    if (exam.statePapers) {
+      const papers = exam.statePapers.map((_, i) => 5 + i);
+      assert.ok(papers.every((n) => statePaperAt(exam, n) && examTestQuestions(exam, n).length === examTestLength(exam, n)), exam.id);
+      assert.deepEqual(ids(papers.flatMap((n) => examTestQuestions(exam, n))).sort(), ids(full).sort(), `${exam.id}: papers`);
+    }
 
     const forms = [2, 3, 4].map((n) => {
       const questions = examTestQuestions(exam, n);
@@ -65,7 +71,7 @@ test('Texas PSI written exams keep the same answer when options are shuffled', (
   for (const family of ['cosmetology', 'barber', 'nailtech', 'esthetician']) {
     const tx = getExamVariant(family, 'TX');
     const questions = getExamQuestions(tx.id);
-    assert.equal(questions.length, tx.questionsPerTest, tx.id);
+    assert.equal(questions.length, stateBankTotal(tx), tx.id);
     for (const q of questions) {
       assert.equal(hasPositionDependentAnswers(q), false, q.questionId);
       const shuffled = shuffleQuestionOptions(q);

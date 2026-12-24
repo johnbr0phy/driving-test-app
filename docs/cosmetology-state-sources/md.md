@@ -146,3 +146,12 @@ Questions appear in bank order. Each row lists the IDs covered by the cited sect
 | COSMOMD-MDNAIL-005 | COMAR 09.22.02.06B(11)(b). COMAR 09.22.02.06B(11)(a). COMAR 09.22.02.06B(11)(c). |
 | COSMOMD-MDNAIL-006 | Nail technician exposure study, South Africa (PMC10193029). The Safety of Nail Products (PMC12256712). New York Department of State nail chemicals page. |
 | COSMOMD-MDNAIL-007 | Nail health in women (PMC7105659). Hair Cosmetics: An Overview (PMC4387693). The Safety of Nail Products (PMC12256712). 16 CFR 1700.14(a)(18). |
+
+## Questions added from other state banks
+
+`data/universal/cosmetology-md.json` lists 100 general questions of 40 other state banks (barber, cosmetology, esthetician and nail technician) by ID, which
+brings the practice bank to 200. The counts above are for the 100 questions of the full-length
+practice exam, which stays as it was: the added questions (IDs `COSMOMD-X...`) are in the training
+sets and in the three short tests, which split all 200. Each one keeps the evidence and
+difficulty record of the bank it comes from. The independent state-fit review of the list is
+recorded in its `review` field; while that is null the list is unreviewed.

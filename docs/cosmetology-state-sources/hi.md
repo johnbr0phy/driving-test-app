@@ -162,3 +162,12 @@ Questions appear in bank order.
 | COSMOHI-HINAIL-004 | The Safety of Nail Products (PMC12256712), Section 2, toxic ingredients. |
 | COSMOHI-HINAIL-005 | Nail health in women (PMC7105659), Nail disorders in women, Onychomycosis. |
 | COSMOHI-HINAIL-006 | V-TECS Guide for Cosmetology (ERIC ED264398), V-TECS 92, written question 3, p. 133; V-TECS 92, answer 3, p. 133. |
+
+## Questions added from other state banks
+
+`data/universal/cosmetology-hi.json` lists 100 general questions of 40 other state banks (barber, cosmetology, esthetician and nail technician) by ID, which
+brings the practice bank to 200. The counts above are for the 100 questions of the full-length
+practice exam, which stays as it was: the added questions (IDs `COSMOHI-X...`) are in the training
+sets and in the three short tests, which split all 200. Each one keeps the evidence and
+difficulty record of the bank it comes from. The independent state-fit review of the list is
+recorded in its `review` field; while that is null the list is unreviewed.

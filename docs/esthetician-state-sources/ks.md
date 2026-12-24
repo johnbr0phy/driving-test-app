@@ -57,3 +57,12 @@ The [source list](../../tools/esthetician/states/esthetician-ks/sources.md) name
 - The separate Written Practical Exam.
 - The bulletin's sample questions, which were not used.
 - Paraffin wax machines, tweezers as a tool subject, skin cancer, microcurrent and removal of product from containers, which the outline names without counts. No question covers them.
+
+## Questions added from other state banks
+
+`data/universal/esthetician-ks.json` lists 100 general questions of 32 other state banks (barber, cosmetology, esthetician and nail technician) by ID, which
+brings the practice bank to 200. The counts above are for the 100 questions of the full-length
+practice exam, which stays as it was: the added questions (IDs `ESTHKS-X...`) are in the training
+sets and in the three short tests, which split all 200. Each one keeps the evidence and
+difficulty record of the bank it comes from. The independent state-fit review of the list is
+recorded in its `review` field; while that is null the list is unreviewed.

@@ -34,3 +34,12 @@ The packet cites Ohio Administrative Code Chapter 4709, whose addresses no longe
 ## Sources and state mapping
 
 The [item references](../../tools/barber/states/barber-oh/sources.md) document the source of each question. Of 100 practice questions, 20 use national sources with state-specific overrides and 80 are new. The [editable rows](../../tools/barber/states/oh.json) identify the original items. Rebuild with `python3 -I tools/statefamily/build.py barber`.
+
+## Questions added from other state banks
+
+`data/universal/barber-oh.json` lists 100 general questions of 33 other state banks (barber, cosmetology, esthetician and nail technician) by ID, which
+brings the practice bank to 200. The counts above are for the 100 questions of the full-length
+practice exam, which stays as it was: the added questions (IDs `BARBEROH-X...`) are in the training
+sets and in the three short tests, which split all 200. Each one keeps the evidence and
+difficulty record of the bank it comes from. The independent state-fit review of the list is
+recorded in its `review` field; while that is null the list is unreviewed.

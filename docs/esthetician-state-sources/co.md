@@ -126,3 +126,12 @@ Questions appear in bank order.
 | ESTHCO-COREMO-005 | California Board of Barbering and Cosmetology, Waxing Safety Tips, revised 04/25, You may want to skip a waxing service; Do not wax. |
 | ESTHCO-COREMO-006 | New York Department of State, Division of Licensing Services, Esthetics Practical Task List for Examination Procedures (10/27/25), Part II, Removal of Superfluous Hair, tweezing; Part II, Removal of Superfluous Hair, waxing. |
 | ESTHCO-COREMO-007 | American Academy of Dermatology, 6 ways to remove unwanted hair, last updated 9/7/23, Threading, fast facts. |
+
+## Questions added from other state banks
+
+`data/universal/esthetician-co.json` lists 125 general questions of 33 other state banks (barber, cosmetology, esthetician and nail technician) by ID, which
+brings the practice bank to 200. The counts above are for the 75 questions of the full-length
+practice exam, which stays as it was: the added questions (IDs `ESTHCO-X...`) are in the training
+sets and in the three short tests, which split all 200. Each one keeps the evidence and
+difficulty record of the bank it comes from. The independent state-fit review of the list is
+recorded in its `review` field; while that is null the list is unreviewed.

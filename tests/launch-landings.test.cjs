@@ -78,9 +78,10 @@ test("a state landing counts the whole practice bank, and the main practice test
     assert.equal([...page.matchAll(/\d+ questions (?:covering|based on)/g)].length, 2, `${variant.id}: hero and closing line`);
     if (!variant.stateBank) continue;
     assert.ok(total > variant.questionsPerTest, variant.id);
-    assert.ok(page.includes(`Main practice test: ${variant.questionsPerTest} questions`), variant.id);
+    assert.ok(page.includes(`${variant.statePapers ? "Combined practice" : "Main practice test"}: ${variant.questionsPerTest} questions`), variant.id);
     const answer = landing(variant.id).faqs.find(f => f.name.endsWith("practice exam?") && f.name.startsWith("How many")).acceptedAnswer.text;
-    assert.ok(answer.startsWith(`The main practice test has ${variant.questionsPerTest} questions.`), variant.id);
+    if (variant.statePapers) assert.ok(answer.includes(`Combined practice uses the same ${variant.questionsPerTest} questions.`), variant.id);
+    else assert.ok(answer.startsWith(`The main practice test has ${variant.questionsPerTest} questions.`), variant.id);
     assert.ok(answer.includes(`our full bank of ${total} questions`), variant.id);
   }
 });

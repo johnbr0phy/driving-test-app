@@ -164,3 +164,12 @@ Questions appear in bank order. K.S.A. references are to the board's law book. K
 | NAILKS-SVC-018 | Reinecke JK, Hinshaw MA, Nail health in women, Int J Womens Dermatol 2020;6(2):73-79, PMC7105659 version 1: Onycholysis; Onychomycosis. |
 | NAILKS-SVC-019 | Reinecke JK, Hinshaw MA, Nail health in women, Int J Womens Dermatol 2020;6(2):73-79, PMC7105659 version 1: Onycholysis. |
 | NAILKS-CON-011 | American Academy of Dermatology, Artificial nails: dermatologists' tips for reducing nail damage: Introduction. |
+
+## Questions added from other state banks
+
+`data/universal/nailtech-ks.json` lists 100 general questions of 35 other state banks (barber, cosmetology, esthetician and nail technician) by ID, which
+brings the practice bank to 200. The counts above are for the 100 questions of the full-length
+practice exam, which stays as it was: the added questions (IDs `NAILKS-X...`) are in the training
+sets and in the three short tests, which split all 200. Each one keeps the evidence and
+difficulty record of the bank it comes from. The independent state-fit review of the list is
+recorded in its `review` field; while that is null the list is unreviewed.

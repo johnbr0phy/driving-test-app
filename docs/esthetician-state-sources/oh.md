@@ -27,3 +27,12 @@ Use the 100 questions to practice the board's five published subject areas at th
 ## Sources and state mapping
 
 The [item references](../../tools/esthetician/states/esthetician-oh/sources.md) document the source of each question. Of 100 practice questions, 36 reuse national questions that hold under Ohio rules (14 of them reworded for this form, 8 more with a new explanation) and 64 are new, 32 of them from the Ohio Revised Code Chapter 4713 and Ohio Administrative Code 4713. The [editable rows](../../tools/esthetician/states/oh.json) identify the original items. Rebuild with `python3 -I tools/statefamily/build.py esthetician`.
+
+## Questions added from other state banks
+
+`data/universal/esthetician-oh.json` lists 100 general questions of 30 other state banks (barber, cosmetology, esthetician and nail technician) by ID, which
+brings the practice bank to 200. The counts above are for the 100 questions of the full-length
+practice exam, which stays as it was: the added questions (IDs `ESTHOH-X...`) are in the training
+sets and in the three short tests, which split all 200. Each one keeps the evidence and
+difficulty record of the bank it comes from. The independent state-fit review of the list is
+recorded in its `review` field; while that is null the list is unreviewed.

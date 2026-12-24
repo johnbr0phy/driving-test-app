@@ -32,3 +32,12 @@ The board publishes no topic counts inside its 10 state questions. They come fro
 ## Sources and state mapping
 
 The [item references](../../tools/barber/states/barber-nc/sources.md) document the source material. Of 110 practice questions, 7 use national sources with state-specific overrides and 103 are new. The [editable rows](../../tools/barber/states/nc.json) identify the original items. Rebuild with `python3 -I tools/statefamily/build.py barber`.
+
+## Questions added from other state banks
+
+`data/universal/barber-nc.json` lists 90 general questions of 31 other state banks (barber, cosmetology, esthetician and nail technician) by ID, which
+brings the practice bank to 200. The counts above are for the 110 questions of the full-length
+practice exam, which stays as it was: the added questions (IDs `BARBERNC-X...`) are in the training
+sets and in the three short tests, which split all 200. Each one keeps the evidence and
+difficulty record of the bank it comes from. The independent state-fit review of the list is
+recorded in its `review` field; while that is null the list is unreviewed.

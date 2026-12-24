@@ -1,18 +1,18 @@
 {
  "questions": {
   "AWSDVA-T1-001": {
-   "stem": "Un servicio de pedidos llama directamente a un servicio de envío y falla cuando el envío se haya reducido. ¿Qué cambio los desacopla?",
-   "explanation": "Una cola permite que el servicio de pedido deje de trabajar y continúe mientras el envío está abajo; los mensajes esperan hasta que el envío los lea. Los plazos más largos y las retries todavía fallan mientras el otro lado está fuera de línea.",
+   "stem": "Un servicio de pedidos llama directamente a un servicio de envíos y falla siempre que este no está disponible. ¿Qué cambio los desacopla?",
+   "explanation": "Una cola permite que el servicio de pedidos delegue trabajo y continúe mientras el de envíos está inactivo; los mensajes esperan hasta que el servicio de envíos los lea. Los tiempos de espera más largos y los reintentos siguen fallando mientras el otro servicio está fuera de línea.",
    "options": [
-    "Ponga una cola SQS entre ellos",
-    "Retrocede la llamada de envío dos veces",
+    "Poner una cola SQS entre ellos",
+    "Reintentar la llamada al servicio de envíos dos veces",
     "Combinar ambos en una función",
-    "Aumente el tiempo de tiempo del cliente HTTP"
+    "Aumentar el tiempo de espera del cliente HTTP"
    ]
   },
   "AWSDVA-T1-002": {
    "stem": "Un equipo quiere el 10% de tráfico en una nueva versión de Lambda, luego el resto 15 minutos después. ¿Qué configuración encaja?",
-   "explanation": "Una configuración canaria cambia una rebanada de tráfico y luego el resto después de la espera. Las configuraciones lineales mueven un 10% a cada intervalo.",
+   "explanation": "Una configuración canary desvía una parte del tráfico y luego el resto tras la espera. Las configuraciones lineales trasladan un 10 % en cada intervalo.",
    "options": [
     "LambdaLinear10PercentEvery10Minutes",
     "LambdaCanary10Percent15Minutes",
@@ -22,7 +22,7 @@
   },
   "AWSDVA-T1-003": {
    "stem": "Un desarrollador debe encontrar las 20 solicitudes más lentas en un grupo de registro en la última hora. ¿Qué cabe?",
-   "explanation": "CloudWatch Logs Insights puede filtrar, clasificar y limitar eventos de registro con una consulta. Un filtro métrico cuenta con cerillas pero no lista solicitudes.",
+   "explanation": "CloudWatch Logs Insights puede filtrar, ordenar y limitar eventos de registro mediante una consulta. Un filtro de métricas cuenta coincidencias, pero no enumera solicitudes.",
    "options": [
     "Registros de acceso al servidor S3",
     "Una búsqueda de Logs Insights",
@@ -32,7 +32,7 @@
   },
   "AWSDVA-T1-004": {
    "stem": "El código SDK en una instancia EC2 con un rol adjunto no establece claves en ningún lugar. ¿Dónde obtiene la cadena credencial predeterminada sus credenciales?",
-   "explanation": "Sin claves en el entorno o archivos de configuración, la cadena credencial predeterminada del SDK lee las credenciales temporales del papel del servicio de metadatos de instancia y las actualiza antes de que caducan. Los datos del usuario son un script de inicio, no una fuente creíble.",
+   "explanation": "Sin claves en variables de entorno ni archivos de configuración, la cadena de credenciales predeterminada del SDK lee las credenciales temporales del rol del servicio de metadatos de instancia y las actualiza antes de que caduquen. Los datos de usuario son un script de inicio, no una fuente de credenciales.",
    "options": [
     "Servicio de metadatos de instancia",
     "La política de bucket del bucket objetivo",
@@ -41,78 +41,78 @@
    ]
   },
   "AWSDVA-T1-005": {
-   "stem": "Una función de Lambda debe consultar una base de datos RDS en subredes privados. ¿Qué debe darse la función?",
-   "explanation": "Adjuntar la función a los subredes de VPC con un grupo de seguridad permite que llegue a recursos privados. Las funciones de Lambda en un VPC nunca obtienen direcciones IP públicas.",
+   "stem": "Una función Lambda debe consultar una base de datos RDS en subredes privadas. ¿Qué se debe proporcionar a la función?",
+   "explanation": "Conectar la función a las subredes de la VPC con un grupo de seguridad le permite acceder a recursos privados. Las funciones Lambda en una VPC nunca obtienen direcciones IP públicas.",
    "options": [
     "Una dirección IP pública",
     "Subredes y un grupo de seguridad",
-    "Una ruta de entrada de internet",
-    "Una memoria más grande y un ajuste de tiempo"
+    "Una ruta a un Internet Gateway",
+    "Una configuración de memoria y tiempo de espera mayor"
    ]
   },
   "AWSDVA-T1-006": {
    "stem": "Una aplicación debe cifrar archivos de 50 MB bajo una clave KMS. ¿Cuál es el patrón recomendado?",
-   "explanation": "La aplicación pide KMS para una clave de datos, encripta el archivo localmente con él, y almacena la clave de datos cifrada junto. La operación KMS Encrypt está destinada para datos pequeños, y las claves KMS nunca salen de KMS.",
+   "explanation": "La aplicación solicita a KMS una clave de datos, cifra el archivo localmente con ella y almacena la clave de datos cifrada junto con el archivo. La operación KMS Encrypt está pensada para datos pequeños y las claves KMS nunca salen de KMS.",
    "options": [
-    "Miles de llamadas de cifrado de 4 KB",
-    "Envelope encryption",
-    "Mantenga la tecla KMS en el disco",
-    "Encrypt API en cada archivo"
+    "Miles de llamadas Encrypt de 4 KB",
+    "Cifrado de sobre (envelope encryption)",
+    "Guardar la clave KMS en disco",
+    "Usar la API Encrypt en cada archivo"
    ]
   },
   "AWSDVA-T1-007": {
    "stem": "Un repositorio ECR mantiene llenado con imágenes antiguas sin etiquetar. ¿Qué las elimina automáticamente?",
-   "explanation": "Las políticas de ciclo de vida de ECR expiran imágenes por reglas como sin etiquetar o más que una edad determinada. La inmutabilidad de la etiqueta sólo impide que las etiquetas estén sobrescritas.",
+   "explanation": "Las políticas de ciclo de vida de ECR caducan imágenes mediante reglas, como no tener etiqueta o superar una antigüedad determinada. La inmutabilidad de etiquetas solo impide sobrescribirlas.",
    "options": [
     "Política de ciclo de vida de ECR",
-    "Escáner en el empujón",
-    "Imutabilidad de la etiqueta en el repositorio",
-    "Una regla S3 Lifecycle sobre el registro"
+    "Análisis al subir imágenes (scan on push)",
+    "Inmutabilidad de etiquetas en el repositorio",
+    "Una regla S3 Lifecycle en el registro"
    ]
   },
   "AWSDVA-T1-008": {
-   "stem": "Una API de latencia crítica en Lambda sufre el frío comienza en su pico diario. ¿Qué los elimina?",
-   "explanation": "La concurrencia prevista mantiene los entornos inicializados y listos para responder. La concurrencia reservada sólo gorros o garantiza el escalado y no calienta nada.",
+   "stem": "Una API en Lambda sensible a la latencia sufre arranques en frío durante su pico diario. ¿Qué los elimina?",
+   "explanation": "La concurrencia aprovisionada mantiene entornos inicializados y listos para responder. La concurrencia reservada solo limita o garantiza la capacidad de escalado y no precalienta los entornos.",
    "options": [
-    "capas extra",
-    "Coincidencia reservada en la función",
-    "Disposición de un acuerdo sobre un alias",
-    "Más /tmp almacenamiento para cada entorno"
+    "Capas adicionales",
+    "Concurrencia reservada en la función",
+    "Concurrencia aprovisionada en un alias",
+    "Más almacenamiento /tmp por entorno"
    ]
   },
   "AWSDVA-T1-009": {
    "stem": "Los registros de sesión en DynamoDB deben desaparecer 24 horas después de la creación sin gastar capacidad de escritura. ¿Qué debe ser utilizado?",
-   "explanation": "DynamoDB Time to Live elimina los elementos después de la época en un atributo elegido, sin costo de escritura. Un trabajo de exploración y eliminación consume capacidad de lectura y escritura.",
+   "explanation": "DynamoDB Time to Live elimina elementos después del tiempo expresado como marca temporal Unix en el atributo elegido, sin costo de escritura. Un trabajo de Scan y eliminación consume capacidad de lectura y escritura.",
    "options": [
     "TTL en un atributo de caducidad",
     "Una regla S3 Lifecycle",
-    "A GSI en la fecha de creación",
-    "Escáner nocturno después eliminar"
+    "Un GSI sobre la fecha de creación",
+    "Scan nocturno seguido de eliminación"
    ]
   },
   "AWSDVA-T1-010": {
-   "stem": "La seguridad debe detener a cada desarrollador de invocar un modelo Bedrock. ¿Qué bloquea de forma fiable?",
-   "explanation": "Un negar las acciones de Bedrock para el ARN del modelo en IAM o un bloque SCP utilizan. Negar la suscripción de Marketplace por sí solo no para la primera invocación, y un acuerdo borrado se recrea en uso.",
+   "stem": "El equipo de seguridad debe impedir que todos los desarrolladores invoquen un modelo de Bedrock. ¿Qué lo bloquea de forma fiable?",
+   "explanation": "Una denegación (Deny) de acciones de Bedrock para el ARN del modelo en IAM o una SCP bloquea su uso. Denegar la suscripción de Marketplace por sí sola no impide la primera invocación y un acuerdo eliminado se vuelve a crear al usarlo.",
    "options": [
-    "Negar aws-marketplace:Subscribe sólo",
-    "Escóndelo del catálogo modelo de la consola",
-    "Negar acciones de rock en su ARN",
-    "Suprimir el acuerdo modelo"
+    "Denegar solo aws-marketplace:Subscribe",
+    "Ocultarlo del catálogo de modelos de la consola",
+    "Denegar acciones de Bedrock sobre su ARN",
+    "Eliminar el acuerdo del modelo"
    ]
   },
   "AWSDVA-T1-011": {
    "stem": "Una página web debe mostrar un resultado de búsqueda de precios antes de que se renderice. ¿Qué patrón cabe?",
-   "explanation": "La página necesita la respuesta antes de que pueda continuar, por lo que una petición y respuesta sincronizadas encaja. Las colas y eventos son para el trabajo que el llamandor no espera.",
+   "explanation": "La página necesita la respuesta antes de poder continuar, así que encaja una solicitud y respuesta síncrona. Las colas y los eventos sirven para trabajo cuya finalización no espera el llamador.",
    "options": [
-    "Llamada API Gateway sincrónica",
-    "Mensaje SQS a un trabajador de antecedentes",
-    "Regla de EventBridge con un set de programación",
-    "S3 event notification"
+    "Llamada síncrona a API Gateway",
+    "Mensaje SQS a un proceso en segundo plano",
+    "Regla de EventBridge con una programación definida",
+    "Notificación de eventos de S3"
    ]
   },
   "AWSDVA-T1-012": {
    "stem": "En una plantilla SAM, ¿qué propiedad hace que las actualizaciones de Lambda cambien el tráfico gradualmente a través de CodeDeploy?",
-   "explanation": "DeploymentPreference, utilizado con AutoPublishAlias, ha SAM crear una aplicación CodeDeploy que cambia el tráfico entre versiones. Globals sólo establece predeterminaciones compartidas.",
+   "explanation": "DeploymentPreference, usado con AutoPublishAlias, hace que SAM cree una aplicación de CodeDeploy que distribuye el tráfico entre versiones. Globals solo establece valores predeterminados compartidos.",
    "options": [
     "Globals",
     "AutoPublishCodeSha256",
@@ -122,27 +122,27 @@
   },
   "AWSDVA-T1-013": {
    "stem": "Una solicitud lenta pasa por API Gateway, Lambda y DynamoDB. ¿Qué herramienta muestra dónde va el tiempo?",
-   "explanation": "Los rastros de X-Ray muestran el tiempo que se pasa en cada servicio y llamada de abajo a lo largo de una solicitud. Los registros de CloudTrail que llamaron qué API, no latencia.",
+   "explanation": "Las trazas de X-Ray muestran el tiempo dedicado a cada servicio y llamada a servicios dependientes durante una solicitud. CloudTrail registra quién llamó a qué API, no la latencia.",
    "options": [
     "Eventos de CloudTrail",
     "VPC Flow Logs",
-    "Reglas AWS Config",
-    "Raídos AWS X-Ray"
+    "Reglas de AWS Config",
+    "Trazas de AWS X-Ray"
    ]
   },
   "AWSDVA-T1-014": {
-   "stem": "Una API verifica que OAuth alcance un usuario firmado en Cognito fue concedido. ¿Qué token los lleva?",
-   "explanation": "El acceso al grupo de usuario tiene la reclamación de alcance y está destinado a autorizar llamadas API. El token ID describe la identidad del usuario, y el token refrescante sólo obtiene nuevas tokens.",
+   "stem": "Una API comprueba qué ámbitos de OAuth se concedieron a un usuario de Cognito que inició sesión. ¿Qué token los contiene?",
+   "explanation": "El token de acceso del grupo de usuarios contiene la declaración scope y está destinado a autorizar llamadas a API. El token de ID describe la identidad del usuario y el token de actualización solo obtiene tokens nuevos.",
    "options": [
-    "Token de identificador",
-    "Token refrescante",
-    "cookie de sesión",
-    "Acceso a la token"
+    "Token de ID",
+    "Token de actualización",
+    "Cookie de sesión",
+    "Token de acceso"
    ]
   },
   "AWSDVA-T1-015": {
    "stem": "Una función en subredes privados debe ahora llamar a una API SaaS pública. ¿Qué le da acceso a Internet de salida?",
-   "explanation": "Los subredes privados llegan a internet a través de una puerta de entrada NAT. Una función en una subred pública todavía no tiene IP pública, y los puntos de entrada de la puerta de entrada sólo llegan a S3 y DynamoDB.",
+   "explanation": "Las subredes privadas acceden a Internet mediante una NAT Gateway. Una función en una subred pública sigue sin tener IP pública, y los endpoints de gateway solo acceden a S3 y DynamoDB.",
    "options": [
     "Moviéndolo a subredes públicos",
     "Una ruta a una puerta de entrada NAT",

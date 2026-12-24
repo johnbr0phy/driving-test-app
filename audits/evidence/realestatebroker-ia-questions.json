@@ -998,9 +998,9 @@
         }
       ],
       "review": {
-        "revision": "a5647ed7c6301a35cd61e187c165ea04c9c0afab86478e75555b3e858c2acf83",
-        "reviewer": "reader-realestatebroker-ia",
-        "reason": "The CFPB page gives index plus margin subject to any rate caps. 5.5 + 2.25 is 7.75%, but a 2 point periodic cap on a 5% rate stops it at 7%. 7.75% ignores the cap, and the other two leave out part of the formula.",
+        "revision": "a35080cb0298647826c291ee4efaab9cdcf3e55233973b2e27875b7ce0e1b0c4",
+        "reviewer": "reader-broker-republished",
+        "reason": "The page equates the fully indexed rate with margin plus index and makes the new rate subject to any caps. 5.5 + 2.25 = 7.75%, a rise of 2.75 points from 5%. The stated periodic cap is 2 points, which CFPB's companion page on rate caps measures from the previous rate, so the rate is 7%. 7.75% ignores the cap, 7.25% adds the margin to the old rate and 5.5% is the index alone.",
         "math": "checked",
         "official": true,
         "question": true,
@@ -1008,9 +1008,9 @@
         "alternatives": true,
         "explanation": true
       },
-      "verified_on": "2026-12-22",
+      "verified_on": "2026-12-24",
       "documents": {
-        "https://www.consumerfinance.gov/ask-cfpb/for-an-adjustable-rate-mortgage-arm-what-are-the-index-and-margin-and-how-do-they-work-en-1949/": "220efff82fe451dfcaad7a9427e75e3e2954f6294c8bdbc3089d2f7486e32bc9"
+        "https://www.consumerfinance.gov/ask-cfpb/for-an-adjustable-rate-mortgage-arm-what-are-the-index-and-margin-and-how-do-they-work-en-1949/": "5515c56578718c27fe184e0e7655777608d6c8c52e25285cd2a893c92f627ec0"
       }
     },
     "REBRIA-FIN-046": {

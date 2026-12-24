@@ -452,17 +452,17 @@
    "explanation": "MITRE ATT&CK cataloga tácticas y técnicas reales de adversarios. SP 800-88 trata sobre el saneamiento de medios de almacenamiento e ISO 9001 sobre gestión de calidad."
   },
   "ISC2CC-T1-046": {
-   "stem": "Un comprador afirma que nunca aprobó un pedido grande. ¿Qué propiedad, proporcionado por su firma digital en el orden, hace que esa reclamación sea difícil de sostener?",
+   "stem": "Una compradora afirma más tarde que nunca aprobó un pedido grande. ¿Qué propiedad, que aporta su firma digital en el pedido, hace difícil sostener esa afirmación?",
    "options": [
     "No repudiación",
     "Confidencialidad",
     "Disponibilidad",
     "Mínimo privilegio"
    ],
-   "explanation": "La no repetición significa que una persona no puede negar creíblemente una acción que tomaron. Una firma digital hecha con una clave privada sólo tiene vínculos con la aprobación de ella."
+   "explanation": "El no repudio significa que una persona no puede negar de forma creíble una acción que realizó. Una firma digital realizada con una clave privada que solo ella posee vincula la aprobación a dicha persona."
   },
   "ISC2CC-T1-047": {
-   "stem": "Un consejo declara que aceptará un riesgo moderado para lanzar productos rápidamente pero sin riesgo para la seguridad del paciente. ¿Qué es la junta que describe?",
+   "stem": "Un consejo de administración afirma que aceptará un riesgo moderado para lanzar productos rápidamente, pero ninguno para la seguridad de los pacientes. ¿Qué está describiendo?",
    "options": [
     "Su registro de riesgos",
     "Su apetito de riesgo",
@@ -492,24 +492,24 @@
    "explanation": "En DAC, el propietario establece permisos en objetos que poseen, como en la mayoría de los sistemas de archivos de escritorio. MAC utiliza etiquetas establecidas por el sistema, que los propietarios no pueden anular."
   },
   "ISC2CC-T1-050": {
-   "stem": "Un equipo ejecuta una copia de seguridad completa el domingo y una copia de seguridad diferencial el otro día. Para restaurar el jueves, ¿qué respaldos se necesitan?",
+   "stem": "Un equipo realiza una copia de seguridad completa el domingo y una diferencial cada día restante. Para restaurar el jueves, ¿qué copias necesita?",
    "options": [
-    "Cada respaldo de domingo a jueves",
-    "Domingo lleno y diferencial del jueves",
-    "Sólo el diferencial del jueves",
-    "Domingo lleno y diferencial del miércoles"
+    "Todas las copias desde el domingo hasta el jueves",
+    "La copia completa del domingo y la diferencial del jueves",
+    "Solo la diferencial del jueves",
+    "La copia completa del domingo y la diferencial del miércoles"
    ],
-   "explanation": "Una copia de seguridad diferencial mantiene todos los cambios desde la última copia de seguridad completa, por lo que sólo se necesita todo y la última diferencia."
+   "explanation": "Una copia diferencial contiene todos los cambios desde la última copia completa, por lo que solo se necesitan la completa y la diferencial más reciente. Las copias incrementales requerirían todas las realizadas desde la última completa."
   },
   "ISC2CC-T1-051": {
-   "stem": "Los viejos discos que guardan datos secretos se recortan en piezas pequeñas antes de la eliminación. ¿Cuál categoría de sanitización NIST es esta?",
+   "stem": "Los discos antiguos que contenían datos secretos se trituran en trozos pequeños antes de desecharlos. ¿Qué categoría de saneamiento de NIST es esta?",
    "options": [
-    "Purga",
-    "Despejado",
-    "Destrucción",
-    "Archivo"
+    "Purgar (Purge)",
+    "Limpiar (Clear)",
+    "Destruir (Destroy)",
+    "Archivar (Archive)"
    ],
-   "explanation": "NIST SP 800-88 define clara, purga y destruya. La destrucción hace que los medios físicamente inutilizables, como por trituración, derretido o incineración."
+   "explanation": "NIST SP 800-88 define limpiar, purgar y destruir. Destruir vuelve el medio físicamente inutilizable, por ejemplo, mediante trituración, fundición o incineración."
   },
   "ISC2CC-T1-052": {
    "stem": "Un sistema militar compara la autorización de cada usuario con la etiqueta de clasificación de cada archivo, y los usuarios no pueden cambiar las etiquetas. ¿Qué modelo es este?",
@@ -524,12 +524,12 @@
   "ISC2CC-T1-053": {
    "stem": "¿Cómo difiere la privacidad de la confidencialidad?",
    "options": [
-    "Privacidad cubre cualquier información de negocios secreto",
-    "La privacidad es sobre los datos propios de una persona",
-    "La privacidad sólo se aplica una vez que se roban los datos",
-    "La privacidad es sólo otra palabra para el secreto"
+    "La privacidad abarca cualquier dato empresarial secreto",
+    "La privacidad se refiere a los datos personales de un individuo",
+    "La privacidad solo se aplica una vez que se roban los datos",
+    "La privacidad es simplemente otra palabra para el secreto"
    ],
-   "explanation": "La privacidad es sobre el derecho de un individuo a controlar cómo se recopila y utiliza la información sobre ellos. La confidencialidad es el deber más amplio de mantener cualquier información sensible de ojos no autorizados."
+   "explanation": "La privacidad se refiere al derecho de una persona a controlar cómo se recopila y utiliza la información sobre ella. La confidencialidad es el deber más amplio de impedir el acceso de personas no autorizadas a cualquier información sensible."
   },
   "ISC2CC-T1-054": {
    "stem": "Un mapa de calor coloca cada riesgo en una escala de 1 a 5 para la probabilidad y para el impacto, sin cifras de dinero. ¿Qué tipo de análisis es este?",
@@ -554,42 +554,42 @@
   "ISC2CC-T1-056": {
    "stem": "¿Cuál es la idea central de Zero Trust?",
    "options": [
-    "Ver la identidad sólo una vez por día de trabajo",
-    "Confianza en cualquier dispositivo dentro de la red de oficinas",
-    "No hay solicitud basada en la ubicación sola",
-    "Dispositivos de confianza una vez que se unen a la VPN"
+    "Verificar la identidad solo una vez por día laboral",
+    "Confiar en cualquier dispositivo dentro de la red de la oficina",
+    "No confiar en ninguna solicitud basándose solo en su ubicación",
+    "Confiar en los dispositivos cuando se conectan a la VPN"
    ],
-   "explanation": "Zero Trust trata cada solicitud como no confiada hasta que se autentique y autorice, basada en identidad, dispositivo y contexto, dondequiera que venga (NIST SP 800-207)."
+   "explanation": "La confianza cero trata cada solicitud como no fiable hasta autenticarla y autorizarla en función de la identidad, el dispositivo y el contexto, sea cual sea su origen (NIST SP 800-207)."
   },
   "ISC2CC-T1-057": {
-   "stem": "Una infección de malware se confirma en varios PCs. Poner estos pasos de respuesta en orden.",
+   "stem": "Se confirma una infección de malware en varios PC. Ordena estos pasos de respuesta.",
    "options": [
-    "Quitar el malware",
-    "Restaurar y ver los sistemas",
+    "Eliminar el malware",
+    "Restaurar y monitorizar los sistemas",
     "Aislar los PC infectados",
-    "Realizar una revisión con resultados obtenidos"
+    "Celebrar una revisión de lecciones aprendidas"
    ],
-   "explanation": "La retención viene primero para detener la propagación, luego la erradicación elimina la causa, luego los sistemas de recuperación devuelve el servicio bajo vigilancia, y una revisión después mejora el plan."
+   "explanation": "Primero se contiene el incidente para detener la propagación, después la erradicación elimina la causa y la recuperación devuelve los sistemas al servicio bajo monitorización. Una revisión posterior mejora el plan."
   },
   "ISC2CC-T1-058": {
-   "stem": "Un correo electrónico que parece que es de un banco le pide al lector que confirme los detalles de la cuenta en un sitio conectado. ¿Qué tipo de ataque es este?",
+   "stem": "Un correo que parece provenir de un banco pide al lector confirmar los datos de su cuenta en un sitio enlazado. ¿Qué tipo de ataque es?",
    "options": [
-    "Tailgating",
-    "Buceo de buceador",
-    "Surfismo de hombro",
+    "Acceso físico siguiendo a otra persona (tailgating)",
+    "Búsqueda en basura (dumpster diving)",
+    "Observación por encima del hombro (shoulder surfing)",
     "Phishing"
    ],
-   "explanation": "Phishing usa mensajes falsos para engañar a la gente a renunciar a la información o hacer clic en enlaces maliciosos. Los otros son técnicas físicas o en persona."
+   "explanation": "El phishing usa mensajes falsos para engañar a las personas y hacer que revelen información o pulsen enlaces maliciosos. Las demás son técnicas físicas o presenciales."
   },
   "ISC2CC-T1-059": {
-   "stem": "Cuando se promueve un representante de ventas, un administrador mueve su cuenta del grupo de Reemplazamiento de Ventas al grupo Gerente de Ventas y sus permisos cambian con él. ¿Qué modelo es este?",
+   "stem": "Cuando asciende una representante de ventas, un administrador mueve su cuenta del grupo de representantes de ventas al de gerentes de ventas y sus permisos cambian con ello. ¿Qué modelo es este?",
    "options": [
     "Control de acceso basado en roles",
     "Control de acceso discrecional",
     "Control de acceso obligatorio",
     "Acceso basado en la identidad"
    ],
-   "explanation": "RBAC asigna permisos a los roles y a las personas a los roles. Cambiar el trabajo de alguien entonces sólo significa cambiar su papel."
+   "explanation": "RBAC asigna permisos a roles y asigna personas a esos roles. Cambiar el puesto de una persona solo requiere cambiar su rol."
   },
   "ISC2CC-T1-060": {
    "stem": "Una persona que llama afirma ser de soporte informático y pide a un empleado su contraseña para solucionar un problema de cuenta. ¿Qué técnica es la persona que llama?",
@@ -599,27 +599,27 @@
     "Watering hole",
     "Suplantación de identidad por SMS (smishing)"
    ],
-   "explanation": "El callador inventa una historia creíble (un pretexto) por teléfono, una forma de vishing. Smishing utiliza mensajes de texto, y cebo de hojas de medios infectados para alguien que encuentre."
+   "explanation": "Quien llama inventa una historia creíble (un pretexto) por teléfono, una forma de vishing. Smishing utiliza mensajes de texto y el baiting deja medios infectados para que alguien los encuentre."
   },
   "ISC2CC-T1-061": {
-   "stem": "Una empresa instala lectores de placas en cada puerta a su sala de servidores. ¿Qué tipo de control es este?",
+   "stem": "Una empresa instala lectores de credenciales en todas las puertas de su sala de servidores. ¿Qué tipo de control es este?",
    "options": [
     "Correctivo",
     "Técnico",
     "Físico",
     "Administrativos"
    ],
-   "explanation": "Los lectores de placas, cerraduras, cercas y guardias son controles físicos. Los controles técnicos funcionan en hardware o software en sistemas, como cortafuegos; los controles administrativos son políticas y procedimientos."
+   "explanation": "Los lectores de credenciales, cerraduras, vallas y guardias son controles físicos. Los controles técnicos funcionan mediante hardware o software en sistemas, como los firewalls; los administrativos son políticas y procedimientos."
   },
   "ISC2CC-T1-062": {
-   "stem": "Poner estos pasos de gestión de riesgos en un orden razonable.",
+   "stem": "Ordena estos pasos de gestión de riesgos de forma lógica.",
    "options": [
     "Identificar los riesgos",
-    "Supervisión y examen",
-    "Evaluar la probabilidad y el impacto",
-    "Elija un tratamiento"
+    "Monitorizar y revisar",
+    "Evaluar probabilidad e impacto",
+    "Elegir un tratamiento"
    ],
-   "explanation": "Los riesgos se identifican, luego se evalúan, luego se tratan (evitar, mitigar, transferir o aceptar), y se supervisan con el tiempo porque las amenazas y los activos cambian."
+   "explanation": "Los riesgos se identifican, evalúan, tratan (evitar, mitigar, transferir o aceptar) y monitorizan con el tiempo, porque las amenazas y activos cambian. Después se repite el ciclo."
   },
   "ISC2CC-T1-063": {
    "stem": "Una política permite el acceso a los datos de nóminas sólo para el personal financiero, en un portátil de la empresa, durante horas de negocio. ¿Qué modelo se ajusta mejor?",
@@ -629,17 +629,17 @@
     "Control de acceso discrecional",
     "Control de acceso basado en roles"
    ],
-   "explanation": "ABAC decide el acceso desde varios atributos del usuario, dispositivo, recurso y contexto, como departamento, tipo de dispositivo y tiempo. RBAC mira el papel solo."
+   "explanation": "ABAC decide el acceso según varios atributos del usuario, dispositivo, recurso y contexto, como departamento, tipo de dispositivo y hora. RBAC considera solamente el rol."
   },
   "ISC2CC-T1-064": {
-   "stem": "Un cortafuegos permite un paquete de entrada sólo porque pertenece a una sesión que un huésped interior comenzó. ¿Qué tipo de cortafuegos es este?",
+   "stem": "Un firewall permite pasar un paquete entrante solo porque pertenece a una sesión iniciada por un host interno. ¿Qué tipo de firewall es este?",
    "options": [
-    "Un interruptor de red",
-    "Filtro de paquete apátridas",
+    "Un switch de red",
+    "Un filtro de paquetes sin estado",
     "Un balanceador de carga",
-    "Un cortafuegos de estado"
+    "Un firewall con estado"
    ],
-   "explanation": "Un cortafuegos apasionado recuerda las conexiones que ha visto, por lo que puede permitir el tráfico de retorno para las sesiones iniciadas dentro. Un filtro de paquete básico juzga cada paquete por sí mismo."
+   "explanation": "Un firewall con estado recuerda las conexiones que ha observado, de modo que permite tráfico de retorno de sesiones iniciadas en el interior. Un filtro básico de paquetes evalúa cada paquete por separado."
   },
   "ISC2CC-T1-065": {
    "stem": "Un archivo está bloqueado con una llave secreta, y la persona que lo recibe necesita esa misma llave para abrirlo. ¿Qué tipo de criptografía es este?",
@@ -649,55 +649,55 @@
     "Cifrado asimétrico",
     "Firma digital"
    ],
-   "explanation": "Cifras simétricas como AES usan una clave secreta compartida. Son rápidas, pero la clave debe ser compartida de forma segura."
+   "explanation": "Los cifrados simétricos, como AES, utilizan una clave secreta compartida. Son rápidos, pero la clave debe compartirse de forma segura."
   },
   "ISC2CC-T1-066": {
    "stem": "Un equipo debe elegir el sistema operativo y cargar sus propios controladores en sus servidores de nube. ¿Qué modelo de servicio de nube le da ese control?",
    "options": [
     "PaaS",
     "FaaS",
-    "IaaaS",
+    "IaaS",
     "SaaS"
    ],
-   "explanation": "En IaaS el proveedor suministra compute, storage y networking, y el cliente administra el sistema operativo y todo lo que está por encima."
+   "explanation": "En IaaS el proveedor suministra cómputo, almacenamiento y red, y el cliente administra el sistema operativo y todas las capas superiores."
   },
   "ISC2CC-T1-067": {
-   "stem": "Durante un incidente, un manejador copia un archivo sospechoso para su análisis. ¿Qué debe garantizar la política de manejo de datos del plan de respuesta al incidente?",
+   "stem": "Durante un incidente, un responsable de respuesta copia un archivo sospechoso para analizarlo. ¿Qué debe garantizar la política de manejo de datos del plan de respuesta al incidente?",
    "options": [
-    "El archivo se abre en el propio PC del manejador",
-    "El original se elimina una vez copiado",
-    "La evidencia se mantiene intacta",
-    "Cualquiera en el equipo de TI puede verlo"
+    "El archivo se abre en el propio PC del responsable",
+    "El original se elimina después de copiarlo",
+    "Las pruebas se mantienen intactas",
+    "Cualquier persona del equipo de TI puede verlo"
    ],
-   "explanation": "Los planes IR establecen cómo se recopilan, almacenan, acceden y comparten datos de incidentes, por lo que se protegen datos intactos y sensibles."
+   "explanation": "Los planes de respuesta a incidentes establecen cómo recopilar, almacenar, consultar y compartir datos del incidente para conservar intactas las pruebas y proteger los datos sensibles. La cadena de custodia registra quién manipuló las pruebas."
   },
   "ISC2CC-T1-068": {
-   "stem": "Una enfermera se registra una vez cada mañana, luego abre las aplicaciones de la gráfica, el laboratorio y la farmacia sin volver a iniciar sesión. ¿Qué es esto?",
+   "stem": "Una enfermera inicia sesión una vez cada mañana y luego abre las aplicaciones de expedientes clínicos, laboratorio y farmacia sin volver a iniciar sesión. ¿Qué es esto?",
    "options": [
     "Separación de funciones",
-    "Rotación de contraseña",
-    "Acceso a tiempo parcial",
-    "Firma única"
+    "Rotación de contraseñas",
+    "Acceso justo a tiempo",
+    "Inicio de sesión único"
    ],
-   "explanation": "SSO permite que una autenticación permita el acceso a muchas aplicaciones conectadas. Reduce la fatiga de contraseña, pero la cuenta única entonces necesita una fuerte protección, como el MFA."
+   "explanation": "SSO permite que una sola autenticación conceda acceso a muchas aplicaciones conectadas. Reduce la fatiga por contraseñas, pero esa cuenta única necesita protección sólida, como MFA."
   },
   "ISC2CC-T1-069": {
-   "stem": "Un correo electrónico enviado sólo al personal en un laboratorio de investigación nombra su proyecto actual y el jefe de equipo, y les pide que se inscriban en una parte de archivo falsa. ¿Cómo se describe esto mejor?",
+   "stem": "Un correo enviado únicamente al personal de un laboratorio de investigación menciona su proyecto actual y al jefe de equipo, y les pide iniciar sesión en un sitio falso de intercambio de archivos. ¿Cómo se describe mejor?",
    "options": [
-    "Fraude de masas",
+    "Phishing masivo",
     "Spear phishing",
     "Whaling",
-    "Fase de clonación"
+    "Phishing por clonación"
    ],
-   "explanation": "El phishing de Spear apunta a una persona específica o grupo pequeño con detalles a medida. Whaling es la aparición de phishing dirigido a ejecutivos de alto nivel, que el personal de laboratorio no son."
+   "explanation": "El spear phishing se dirige a una persona o grupo pequeño con detalles personalizados. El whaling es spear phishing dirigido a ejecutivos de alto nivel, no al personal de laboratorio."
   },
   "ISC2CC-T1-070": {
    "stem": "¿Cuál de ellos es un control administrativo?",
    "options": [
-    "Capacitación anual necesaria para la seguridad",
-    "Una jaula cerrada alrededor de la red de engranajes",
-    "Un cortafuegos basado en hosts en todos los portátiles",
-    "Cifrado de cintas de respaldo"
+    "Capacitación anual obligatoria en seguridad",
+    "Una jaula cerrada alrededor de los equipos de red",
+    "Un firewall basado en host en todos los portátiles",
+    "Cifrado de cintas de copia de seguridad"
    ],
    "explanation": "Los controles administrativos (managerial) son políticas, procedimientos y entrenamiento que guían a la gente. Un cortafuegos y cifrado son controles técnicos, y una jaula es física."
   },
@@ -715,11 +715,11 @@
    "stem": "¿Qué firewall puede bloquear una solicitud web específica que lleva un intento de inyección SQL aunque llegue a un puerto permitido?",
    "options": [
     "Un firewall de aplicaciones web",
-    "Un filtro de puerto de estado",
+    "Un filtro de puertos con estado",
     "Un filtro básico de paquetes",
-    "Un traductor de dirección de red"
+    "Un traductor de direcciones de red"
    ],
-   "explanation": "Una aplicación web cortafuegos inspecciona el contenido HTTP en la capa de aplicación. Los filtros basados en puertos permiten cualquier cosa en el puerto 443 si el puerto está abierto."
+   "explanation": "Un firewall de aplicaciones web inspecciona el contenido HTTP en la capa de aplicación. Los filtros basados en puertos permiten cualquier contenido en el puerto 443 si está abierto."
   },
   "ISC2CC-T1-073": {
    "stem": "Empleados de una empresa asociada acceden al portal de un proveedor usando sus propias cuentas de la empresa. ¿Qué hace posible esto?",
@@ -729,7 +729,7 @@
     "Identidad federada",
     "Traducción de direcciones de red"
    ],
-   "explanation": "La Federación es una confianza entre las organizaciones para que se acepten identidades verificadas por el otro. El propio sistema de la pareja autentica a sus usuarios."
+   "explanation": "La federación es una relación de confianza entre organizaciones para que una acepte identidades verificadas por otra. El propio sistema de la empresa asociada autentica a sus usuarios."
   },
   "ISC2CC-T1-074": {
    "stem": "¿Cuál es el signo más fuerte de una cultura de seguridad saludable?",
@@ -744,12 +744,12 @@
   "ISC2CC-T1-075": {
    "stem": "Los usuarios pueden agregar almacenamiento a través de un portal web a cualquier hora sin llamar al proveedor. ¿Qué característica de la nube NIST es esta?",
    "options": [
-    "Servicio de medición",
-    "Reembolso de recursos",
-    "Servicio a pedido por cuenta propia",
-    "Acceso a la red"
+    "Servicio medido",
+    "Agrupación de recursos",
+    "Autoservicio bajo demanda",
+    "Acceso amplio a la red"
    ],
-   "explanation": "El autoservicio a pedido significa que los clientes pueden proporcionar recursos sin interacción humana con el proveedor (NIST SP 800-145)."
+   "explanation": "El autoservicio bajo demanda significa que los clientes pueden aprovisionar recursos por sí mismos sin interacción humana con el proveedor (NIST SP 800-145)."
   },
   "ISC2CC-T1-076": {
    "stem": "Una empresa todavía administra un sistema operativo que su proveedor dejó de apoyar el año pasado. ¿Cuál es el principal riesgo de seguridad?",

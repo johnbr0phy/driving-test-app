@@ -600,76 +600,76 @@
   "explanation": "Para revertir un servicio de Cloud Run, envía todo el tráfico a una revisión anterior con gcloud run services update-traffic --to-revisions REVISION=100."
  },
  "GCPACE-CMP-036": {
-  "question": "Antes de que un Cloud Run reenvíe el tráfico a una revisión anterior, ¿recorrirá los controles de salud del despliegue?",
-  "optionA": "Sí, les espera",
-  "optionB": "Sólo cuando el 100% se mueve",
+  "question": "Antes de que una reversión de Cloud Run dirija tráfico a una revisión anterior, ¿vuelve a ejecutar las comprobaciones de estado de despliegue?",
+  "optionA": "Sí, espera a que terminen",
+  "optionB": "Solo cuando se traslada el 100%",
   "optionC": "No, pero espera 60 segundos",
-  "optionD": "No, cambios de enrutamiento a la vez",
-  "explanation": "Un rollback Cloud Run cambia de ruta a la vez y no reelabora primero los controles de salud de implementación."
+  "optionD": "No, el enrutamiento cambia de inmediato",
+  "explanation": "Una reversión de Cloud Run cambia el enrutamiento inmediatamente y no vuelve a ejecutar antes las comprobaciones de estado de despliegue."
  },
  "GCPACE-CMP-037": {
-  "question": "Un servicio Cloud Run divide el tráfico 90/10 entre dos revisiones. Se implementa una nueva revisión. ¿Qué obtiene el tráfico?",
-  "optionA": "Viejas estancias divididas 90/10",
-  "optionB": "Nueva revisión consigue 100%",
-  "optionC": "Nueva revisión obtiene 10%",
-  "optionD": "El tráfico se divide en tres formas",
-  "explanation": "Una vez repartido el tráfico entre revisiones, las implementaciones posteriores conservan esa distribución hasta que se envía todo el tráfico a la revisión más reciente con --to-latest."
+  "question": "Un servicio de Cloud Run distribuye el tráfico 90/10 entre dos revisiones. Se despliega una revisión nueva. ¿Qué recibe el tráfico?",
+  "optionA": "Se mantiene la distribución anterior 90/10",
+  "optionB": "La revisión nueva recibe el 100%",
+  "optionC": "La revisión nueva recibe el 10%",
+  "optionD": "El tráfico se distribuye entre tres revisiones",
+  "explanation": "Una vez repartido el tráfico entre revisiones, los despliegues posteriores conservan esa distribución hasta que se envía todo el tráfico a la revisión más reciente con --to-latest."
  },
  "GCPACE-CMP-038": {
-  "question": "Un equipo quiere probar una nueva revisión de Cloud Run en su propia URL sin tráfico de producción. ¿Qué deben usar?",
-  "optionA": "1 % de tráfico dividido",
-  "optionB": "Etiqueta de revisión",
-  "optionC": "Cartografía de dominio",
-  "optionD": "Casos mínimos de 0",
-  "explanation": "Una etiqueta de revisión Cloud Run le da a esa revisión su propia URL, por lo que puede ser probado sin servirle ningún tráfico de producción."
+  "question": "Un equipo quiere probar una revisión nueva de Cloud Run en su propia URL sin tráfico de producción. ¿Qué debería usar?",
+  "optionA": "Distribución del 1% del tráfico",
+  "optionB": "Etiqueta de revisión (tag)",
+  "optionC": "Asignación de dominio",
+  "optionD": "Un mínimo de 0 instancias",
+  "explanation": "Una etiqueta de revisión de Cloud Run da a esa revisión su propia URL, por lo que puede probarse sin enviarle tráfico de producción."
  },
  "GCPACE-CMP-039": {
-  "question": "Una revisión de Cloud Run consigue la etiqueta verde. ¿Cuánto tráfico de producción envía la etiqueta solo a ella?",
+  "question": "Una revisión de Cloud Run recibe la etiqueta green. ¿Cuánto tráfico de producción le envía la etiqueta por sí sola?",
   "optionA": "10%",
   "optionB": "50%",
   "optionC": "0%",
   "optionD": "100%",
-  "explanation": "Una etiqueta de revisión da a la revisión su propia URL. No mueve ningún tráfico de producción a la revisión."
+  "explanation": "Una etiqueta de revisión da a la revisión su propia URL. No traslada tráfico de producción a esa revisión."
  },
  "GCPACE-CMP-040": {
-  "question": "¿Qué utilización de CPU hace Cloud Run autoescalar el objetivo por defecto?",
+  "question": "¿Qué utilización de CPU tiene como objetivo predeterminado el escalado automático de Cloud Run?",
   "optionA": "50%",
   "optionB": "70%",
   "optionC": "80%",
   "optionD": "60%",
-  "explanation": "Cloud Run autoscaling targets 60% de utilización de CPU y 60% solicitar concurrencia por defecto."
+  "explanation": "De forma predeterminada, el escalado automático de Cloud Run tiene objetivos de 60% de utilización de CPU y 60% de concurrencia de solicitudes."
  },
  "GCPACE-CMP-041": {
-  "question": "Un servicio Cloud Run permite 100 solicitudes simultáneas por ejemplo. Por defecto, ¿cuántos apuntan al autoescalamiento por ejemplo?",
+  "question": "Un servicio de Cloud Run permite 100 solicitudes simultáneas por instancia. De forma predeterminada, ¿a cuántas solicitudes por instancia apunta aproximadamente el escalado automático?",
   "optionA": "60",
   "optionB": "50",
   "optionC": "80",
   "optionD": "100",
-  "explanation": "Cloud Run objetivos de autocalificación 60% solicitar consentimiento por defecto, que es 60 de un máximo de 100."
+  "explanation": "El escalado automático de Cloud Run tiene un objetivo predeterminado de 60% de concurrencia de solicitudes, es decir, 60 de un máximo de 100."
  },
  "GCPACE-CMP-042": {
-  "question": "¿Cuánto tiempo puede Cloud Run mantener una instancia ociosa para reducir los arranques de frío?",
+  "question": "¿Durante cuánto tiempo puede Cloud Run conservar una instancia sin actividad para reducir arranques en frío?",
   "optionA": "Hasta 60 segundos",
   "optionB": "Hasta 15 minutos",
   "optionC": "Hasta 1 hora",
   "optionD": "Hasta 5 minutos",
-  "explanation": "Cloud Run puede mantener una instancia de ocio durante hasta 15 minutos para reducir los arranques de frío."
+  "explanation": "Cloud Run puede conservar una instancia sin actividad hasta 15 minutos para reducir los arranques en frío."
  },
  "GCPACE-CMP-043": {
-  "question": "Un servicio Cloud Run establece casos mínimos a 2 y no recibe solicitudes durante la noche. ¿Qué se factura durante la noche?",
-  "optionA": "Nada, sin solicitudes",
-  "optionB": "Primera petición del día",
-  "optionC": "Ambos casos inactivos",
-  "optionD": "Tiempo de la CPU durante las solicitudes",
-  "explanation": "Las instancias mínimas de Cloud Run reducen los inicios del frío, pero se facturan incluso mientras el servicio no sirve ninguna solicitud."
+  "question": "Un servicio de Cloud Run establece un mínimo de 2 instancias y no recibe solicitudes durante la noche. ¿Qué se factura durante la noche?",
+  "optionA": "Nada, al no haber solicitudes",
+  "optionB": "La primera solicitud del día",
+  "optionC": "Las dos instancias ociosas",
+  "optionD": "El tiempo de CPU durante las solicitudes",
+  "explanation": "Las instancias mínimas de Cloud Run reducen los arranques en frío, pero se facturan incluso cuando el servicio no atiende solicitudes."
  },
  "GCPACE-CMP-044": {
-  "question": "Un servicio Cloud Run utiliza facturación basada en instancias y ha escalado a cero instancias. ¿Qué lo hace escalar?",
-  "optionA": "Su objetivo de la CPU se ha cumplido",
-  "optionB": "Temporizador de las posiciones mínimas",
-  "optionC": "Finalización de la jornada de ocio",
-  "optionD": "Solicitud de admisión",
-  "explanation": "Con facturación basada en instancias, un servicio Cloud Run a cero instancias puede escalar sólo cuando llega una solicitud."
+  "question": "Un servicio de Cloud Run utiliza facturación por instancia y ha reducido su escala a cero instancias. ¿Qué hace que aumente la escala?",
+  "optionA": "Que se alcance su objetivo de CPU",
+  "optionB": "Un temporizador de instancias mínimas",
+  "optionC": "La expiración del tiempo de inactividad",
+  "optionD": "Una solicitud entrante",
+  "explanation": "Con facturación por instancia, un servicio de Cloud Run con cero instancias solo puede aumentar la escala cuando llega una solicitud."
  },
  "GCPACE-DAT-001": {
   "question": "¿Cuál es la duración mínima de almacenamiento para objetos en la clase de almacenamiento Coldline?",
@@ -692,8 +692,8 @@
   "optionA": "Nearline",
   "optionB": "Archive",
   "optionC": "Coldline",
-  "optionD": "Estándar en una doble lista",
-  "explanation": "Google recomienda Nearline para los datos que se consultan aproximadamente una vez al mes, Coldline para los que se consultan como máximo una vez por trimestre y Archive para los que se consultan menos de una vez al año."
+  "optionD": "Standard en una región dual",
+  "explanation": "Google recomienda Nearline para datos que se consultan aproximadamente una vez al mes, Coldline para los que se consultan como máximo una vez por trimestre y Archive para los que se consultan menos de una vez al año."
  },
  "GCPACE-DAT-004": {
   "question": "¿Cuán rápido se pueden leer los datos almacenados en la clase de almacenamiento Archive?",
@@ -704,12 +704,12 @@
   "explanation": "Los datos de la clase de almacenamiento Archive están disponibles en milisegundos, no horas."
  },
  "GCPACE-DAT-005": {
-  "question": "La clase de almacenamiento predeterminada de bucket se cambia de Standard a Nearline. ¿Qué pasa con los objetos ya en él?",
-  "optionA": "Se quedan en Standard",
-  "optionB": "Se mudó a Nearline de inmediato",
-  "optionC": "Mudanzas dentro de 24 horas",
-  "optionD": "Supresión temprana acusada",
-  "explanation": "Cambiar la clase de almacenamiento predeterminada de bucket no cambia la clase de objetos ya en el bucket."
+  "question": "Se cambia la clase de almacenamiento predeterminada de un bucket de Standard a Nearline. ¿Qué ocurre con los objetos que ya contiene?",
+  "optionA": "Se mantienen en Standard",
+  "optionB": "Pasan inmediatamente a Nearline",
+  "optionC": "Se trasladan en 24 horas",
+  "optionD": "Se cobra una eliminación anticipada",
+  "explanation": "Cambiar la clase de almacenamiento predeterminada de un bucket no cambia la clase de los objetos que ya contiene."
  },
  "GCPACE-DAT-006": {
   "question": "¿Qué cambio puede hacer un ciclo de vida SetStorageClass acción?",
@@ -728,20 +728,20 @@
   "explanation": "Con un cambio de clase de ciclo de vida, el tiempo ya pasado en la vieja clase cuenta con el mínimo de la nueva clase. El mínimo de Coldline es de 90 días, por lo que quedan 70 días."
  },
  "GCPACE-DAT-008": {
-  "question": "Un ciclo de vida Eliminar la acción y una acción SetStorageClass se aplican a un objeto. ¿Qué sucede?",
-  "optionA": "Cambios de clase primero",
-  "optionB": "Ninguna acción funciona",
-  "optionC": "Primera regla listada",
-  "optionD": "El objeto es eliminado",
-  "explanation": "Cuando un ciclo de vida Borrar y una acción SetStorageClass se aplican a un objeto, Eliminar tiene precedencia."
+  "question": "Una acción de ciclo de vida Delete y una acción SetStorageClass se aplican al mismo objeto. ¿Qué ocurre?",
+  "optionA": "Se cambia primero la clase",
+  "optionB": "No se ejecuta ninguna acción",
+  "optionC": "Se ejecuta la primera regla de la lista",
+  "optionD": "Se elimina el objeto",
+  "explanation": "Cuando se aplican las acciones de ciclo de vida Delete y SetStorageClass a un objeto, Delete tiene prioridad."
  },
  "GCPACE-DAT-009": {
-  "question": "Object Versioning está en. Un ciclo de vida Eliminar coincide con la versión en vivo de un objeto. ¿Qué pasa con esa versión?",
-  "optionA": "Se convierte en no corriente",
-  "optionB": "Retirado para bien",
-  "optionC": "Salteada por la regla",
-  "optionD": "Mudado a Archive",
-  "explanation": "En un bucket con Object Versioning en encendido, un ciclo de vida Borrar de la versión en vivo lo hace no actual en lugar de eliminarlo."
+  "question": "Object Versioning está activado. Una acción de ciclo de vida Delete coincide con la versión activa de un objeto. ¿Qué le ocurre a esa versión?",
+  "optionA": "Pasa a ser una versión no vigente",
+  "optionB": "Se elimina definitivamente",
+  "optionC": "La regla la omite",
+  "optionD": "Se traslada a Archive",
+  "explanation": "En un bucket con Object Versioning activado, una acción de ciclo de vida Delete aplicada a la versión activa la convierte en no vigente en lugar de eliminarla."
  },
  "GCPACE-DAT-010": {
   "question": "Un objeto de Nearline se elimina después de 10 días. ¿Cuántos días de almacenamiento se cargan en total?",
@@ -760,108 +760,108 @@
   "explanation": "Cambiar la clase de un objeto reescribiéndolo cuenta como eliminación temprana, pero un cambio de clase de ciclo de vida no."
  },
  "GCPACE-DAT-012": {
-  "question": "Un bucket utiliza Autoclass. Un objeto MB 5 no se accede durante 30 días. ¿A qué clase se mueve?",
+  "question": "Un bucket utiliza Autoclass. No se accede a un objeto de 5 MB durante 30 días. ¿A qué clase se traslada?",
   "optionA": "Coldline",
   "optionB": "Archive",
-  "optionC": "Permanecer en Standard",
+  "optionC": "Permanece en Standard",
   "optionD": "Nearline",
-  "explanation": "Autoclass mueve un objeto de 128 KiB o más que no se accede durante 30 días a Nearline. Coldline y Archive siguen a 90 y 365 días si Archive es la clase terminal; objetos más pequeños permanecen en Standard."
+  "explanation": "Autoclass traslada a Nearline un objeto de al menos 128 KiB al que no se accede durante 30 días. Coldline y Archive siguen a los 90 y 365 días si Archive es la clase final; los objetos más pequeños permanecen en Standard."
  },
  "GCPACE-DAT-013": {
-  "question": "El acceso uniforme bucket-level fue encendido hace 100 días. ¿Puede ser apagado ahora?",
+  "question": "El acceso uniforme a nivel de bucket se activó hace 100 días. ¿Puede desactivarse ahora?",
   "optionA": "No, ahora es permanente",
   "optionB": "Sí, en cualquier momento",
   "optionC": "Sí, dentro de 180 días",
-  "optionD": "No, sólo Google puede apoyar",
-  "explanation": "El acceso uniforme bucket-nivel puede ser apagado de nuevo sólo dentro de los 90 días consecutivos de encenderlo. Después de eso es permanente."
+  "optionD": "No, solo puede hacerlo el soporte de Google",
+  "explanation": "El acceso uniforme a nivel de bucket puede desactivarse únicamente dentro de los 90 días consecutivos posteriores a su activación. Después es permanente."
  },
  "GCPACE-DAT-014": {
-  "question": "Un equipo quiere usar carpetas administradas en un bucket. ¿En qué configuración bucket debe estar?",
+  "question": "Un equipo quiere utilizar carpetas administradas en un bucket. ¿Qué configuración del bucket debe estar activada?",
   "optionA": "Object Versioning",
-  "optionB": "Acceso uniforme bucket",
-  "optionC": "Acceso a gran escala con ACLs",
-  "optionD": "Cierre de la política de retención",
-  "explanation": "Las carpetas administradas y IAM Conditions en un bucket necesitan acceso uniforme bucket a nivel encendido."
+  "optionB": "Acceso uniforme a nivel de bucket",
+  "optionC": "Acceso detallado con ACL",
+  "optionD": "Bloqueo de la política de retención",
+  "explanation": "Las carpetas administradas y las condiciones de IAM en un bucket requieren que esté activado el acceso uniforme a nivel de bucket."
  },
  "GCPACE-DAT-015": {
-  "question": "Un bucket tiene una política de retención cerrada de 1 año. ¿Qué cambio se puede hacer?",
-  "optionA": "Acortarlo a 6 meses",
+  "question": "Un bucket tiene una política de retención bloqueada de 1 año. ¿Qué cambio puede realizarse?",
+  "optionA": "Acortarla a 6 meses",
   "optionB": "Eliminar la política",
-  "optionC": "Largo a 2 años",
+  "optionC": "Ampliarla a 2 años",
   "optionD": "Desbloquear la política",
-  "explanation": "Una vez que se bloquea una política de retención, puede ser alargada pero nunca acortada o eliminada."
+  "explanation": "Una vez bloqueada una política de retención, puede ampliarse, pero nunca acortarse ni eliminarse."
  },
  "GCPACE-DAT-016": {
-  "question": "Un bucket tiene una política de retención cerrada. ¿Cuándo se puede eliminar el bucket en sí?",
-  "optionA": "Cuando se quita la cerradura",
-  "optionB": "En cualquier momento, por un propietario",
+  "question": "Un bucket tiene una política de retención bloqueada. ¿Cuándo se puede eliminar el propio bucket?",
+  "optionA": "Cuando se quite el bloqueo",
+  "optionB": "En cualquier momento, por un usuario con rol Owner",
   "optionC": "Después de 30 días",
-  "optionD": "Cuando cada objeto ha envejecido",
-  "explanation": "Un bucket con una política de retención bloqueada no se puede eliminar hasta que cada objeto en ella haya cumplido el período de retención."
+  "optionD": "Cuando todos los objetos hayan cumplido el plazo de retención",
+  "explanation": "No se puede eliminar un bucket con una política de retención bloqueada hasta que todos los objetos que contiene hayan cumplido el plazo de retención."
  },
  "GCPACE-DAT-017": {
-  "question": "Un objeto subido el día 0 tiene un agarre basado en eventos hasta el día 20. ¿Cuándo expira su período de retención bucket de 30 días?",
+  "question": "Un objeto subido el día 0 tiene una retención basada en eventos hasta el día 20. ¿Cuándo vence su periodo de retención del bucket de 30 días?",
   "optionA": "El día 50",
   "optionB": "El día 30",
   "optionC": "El día 40",
   "optionD": "El día 20",
-  "explanation": "La retención comienza cuando se libera la retención basada en el evento. Los 30 días pasan del día 20 al mismo tiempo el día 50."
+  "explanation": "La retención comienza cuando se libera la retención basada en eventos. Los 30 días transcurren desde el día 20 hasta la misma hora del día 50."
  },
  "GCPACE-DAT-018": {
-  "question": "¿Dónde coloca una instancia de alta disponibilidad de Cloud SQL su standby?",
-  "optionA": "Otra región",
-  "optionB": "Otra zona, misma región",
-  "optionC": "La misma zona, en otro anfitrión",
-  "optionD": "Zona o región",
-  "explanation": "Una instancia de alta disponibilidad Cloud SQL tiene una prioridad y una reserva en dos zonas diferentes de la misma región."
+  "question": "¿Dónde sitúa una instancia de alta disponibilidad de Cloud SQL su instancia en espera?",
+  "optionA": "En otra región",
+  "optionB": "En otra zona de la misma región",
+  "optionC": "En la misma zona, en otro host",
+  "optionD": "En cualquier zona o región",
+  "explanation": "Una instancia de alta disponibilidad de Cloud SQL tiene una instancia primaria y una en espera en dos zonas distintas de la misma región."
  },
  "GCPACE-DAT-019": {
-  "question": "Una aplicación necesita una capacidad de lectura extra de un ejemplo de alta disponibilidad de Cloud SQL. ¿Cuánto tráfico de lectura puede tomar la reserva?",
-  "optionA": "Hasta la mitad de todo lo leído",
-  "optionB": "Lea desde su propia zona",
-  "optionC": "Cero",
-  "optionD": "Todo lo que se lee, si se enrutaba allí",
-  "explanation": "La reserva de una instancia de alta disponibilidad de Cloud SQL no puede servir a las consultas de lectura."
+  "question": "Una aplicación necesita capacidad de lectura adicional de una instancia de alta disponibilidad de Cloud SQL. ¿Cuánto tráfico de lectura puede atender la instancia en espera?",
+  "optionA": "Hasta la mitad de todas las lecturas",
+  "optionB": "Las lecturas de su propia zona",
+  "optionC": "Ninguno",
+  "optionD": "Todas las lecturas, si se dirigen allí",
+  "explanation": "La instancia en espera de una instancia de alta disponibilidad de Cloud SQL no puede atender consultas de lectura."
  },
  "GCPACE-DAT-020": {
-  "question": "Después de una falla de alta disponibilidad de Cloud SQL, ¿dónde se conectan las aplicaciones?",
-  "optionA": "Dirección IP de Standby",
-  "optionB": "Nuevo IP desde una actualización DNS",
-  "optionC": "Dirección IP de la réplica",
-  "optionD": "La misma dirección IP que antes",
-  "explanation": "Después de una falla, las aplicaciones se reconectan a la misma dirección IP, porque la principal y reserva la comparten."
+  "question": "Tras una conmutación por error de alta disponibilidad de Cloud SQL, ¿dónde se vuelven a conectar las aplicaciones?",
+  "optionA": "A la dirección IP propia de la instancia en espera",
+  "optionB": "A una IP nueva por actualización de DNS",
+  "optionC": "A la IP de la réplica de lectura",
+  "optionD": "A la misma dirección IP que antes",
+  "explanation": "Después de una conmutación por error, las aplicaciones se vuelven a conectar a la misma dirección IP porque la instancia primaria y la de espera la comparten."
  },
  "GCPACE-DAT-021": {
-  "question": "Durante una falla de Cloud SQL, ¿cuánto tiempo falta para la instancia?",
-  "optionA": "Cerca de 60 segundos",
+  "question": "Durante una conmutación por error de Cloud SQL, ¿aproximadamente cuánto tiempo no está disponible la instancia?",
+  "optionA": "Unos 60 segundos",
   "optionB": "Unos 10 segundos",
   "optionC": "Unos 10 minutos",
   "optionD": "Aproximadamente 1 hora",
-  "explanation": "Una falla de Cloud SQL cierra las conexiones existentes y deja la instancia indisponible durante unos 60 segundos."
+  "explanation": "Una conmutación por error de Cloud SQL cierra las conexiones existentes y deja la instancia sin disponibilidad durante unos 60 segundos."
  },
  "GCPACE-DAT-022": {
-  "question": "Una región entera de Google Cloud falla. ¿Qué protege los datos de una instancia de alta disponibilidad de Cloud SQL en ese caso?",
-  "optionA": "Failover a la espera",
-  "optionB": "Preparación para la recuperación en casos de desastre",
-  "optionC": "Fallo de la región automática",
-  "optionD": "Sincronía escribiendo",
-  "explanation": "La alta disponibilidad de Cloud SQL protege contra una salida de zona. Una subida de la región necesita una configuración de recuperación de desastres separada."
+  "question": "Falla toda una región de Google Cloud. ¿Qué protege los datos de una instancia de alta disponibilidad de Cloud SQL en ese caso?",
+  "optionA": "Conmutación por error a la instancia en espera",
+  "optionB": "Configuración de recuperación ante desastres",
+  "optionC": "Conmutación por error automática entre regiones",
+  "optionD": "Escrituras síncronas en la instancia en espera",
+  "explanation": "La alta disponibilidad de Cloud SQL protege frente a interrupciones de una zona. Una interrupción regional requiere una configuración independiente de recuperación ante desastres."
  },
  "GCPACE-DAT-023": {
-  "question": "Una consulta sobre una tabla de BigQuery no incluida añade LIMIT 10. ¿Cómo cambia eso los bytes leen?",
-  "optionA": "Sólo se leen 10 hileras",
-  "optionB": "Cortar alrededor del 90%",
-  "optionC": "No hay cambio",
-  "optionD": "Sólo se lee una manzana",
-  "explanation": "En una tabla de BigQuery no incluida, una cláusula LIMIT no reduce los datos leídos. En una tabla agrupada puede."
+  "question": "Una consulta sobre una tabla no agrupada (non-clustered) de BigQuery añade LIMIT 10. ¿Cómo cambia el número de bytes leídos?",
+  "optionA": "Solo se leen 10 filas",
+  "optionB": "Se reduce aproximadamente un 90%",
+  "optionC": "No cambia",
+  "optionD": "Solo se lee un bloque",
+  "explanation": "En una tabla no agrupada de BigQuery una cláusula LIMIT no reduce los datos leídos. En una tabla agrupada sí puede hacerlo."
  },
  "GCPACE-DAT-024": {
-  "question": "Una consulta de BigQuery calcula que los bytes superan su configuración máxima facturada. ¿Qué pasa?",
-  "optionA": "Corres, facturado al máximo",
-  "optionB": "Corre, luego devuelve el exceso",
-  "optionC": "Corre en ranuras reservadas",
-  "optionD": "Fallas sin cargo",
-  "explanation": "Una consulta de BigQuery cuyos bytes estimados superan su configuración máxima facturada falla sin ningún cargo."
+  "question": "Los bytes estimados de una consulta de BigQuery superan el ajuste de bytes máximos facturados. ¿Qué ocurre?",
+  "optionA": "Se ejecuta y se factura el máximo",
+  "optionB": "Se ejecuta y luego se reembolsa el exceso",
+  "optionC": "Se ejecuta en slots reservados",
+  "optionD": "Falla sin cargo",
+  "explanation": "Una consulta de BigQuery cuyos bytes estimados superan el ajuste de bytes máximos facturados falla sin ningún cargo."
  },
  "GCPACE-NET-001": {
   "question": "Una nueva red VPC de modo personalizado no tiene reglas de cortafuegos propias. ¿Qué pasa con el tráfico?",
@@ -872,68 +872,68 @@
   "explanation": "El tráfico que no coincide con ninguna regla de cortafuegos VPC cumple con las reglas implícitas: se niega todo el ingreso y se permite todo el egreso."
  },
  "GCPACE-NET-002": {
-  "question": "Regla de cortafuegos A tiene prioridad 100 y la regla B tiene prioridad 1000. Ambos coinciden con un paquete. ¿Qué regla aplica?",
-  "optionA": "Artículo B",
-  "optionB": "Artículo A",
-  "optionC": "Cualquier cosa que uno niega",
-  "optionD": "Cualquiera fue creado primero",
-  "explanation": "La prioridad de la regla de la regla de los cortafuegos VPC va de 0 a 65535, y el número más bajo tiene la máxima prioridad, así que la prioridad 100 supera 1000."
+  "question": "La regla de firewall A tiene prioridad 100 y la regla B prioridad 1000. Ambas coinciden con un paquete. ¿Qué regla se aplica?",
+  "optionA": "Regla B",
+  "optionB": "Regla A",
+  "optionC": "La que deniegue el tráfico",
+  "optionD": "La que se haya creado primero",
+  "explanation": "La prioridad de las reglas de firewall de VPC va de 0 a 65535; el número menor tiene mayor prioridad, por lo que 100 prevalece sobre 1000."
  },
  "GCPACE-NET-003": {
-  "question": "Una regla de permiso y una regla de denegación ambos tienen prioridad 500 y coinciden con el mismo tráfico. ¿Qué sucede?",
-  "optionA": "Permitir ganar la regla",
-  "optionB": "La nueva regla gana",
-  "optionC": "Negar la regla gana",
-  "optionD": "Ambos se aplican a su vez",
-  "explanation": "Cuando una regla de permiso y una regla de denegación coinciden con la misma prioridad, la regla de denegación gana."
+  "question": "Una regla de permiso y una de denegación tienen prioridad 500 y coinciden con el mismo tráfico. ¿Qué ocurre?",
+  "optionA": "Prevalece la regla de permiso",
+  "optionB": "Prevalece la regla más reciente",
+  "optionC": "Prevalece la regla de denegación",
+  "optionD": "Ambas se aplican sucesivamente",
+  "explanation": "Cuando coinciden una regla de permiso y una de denegación con la misma prioridad, prevalece la de denegación."
  },
  "GCPACE-NET-004": {
-  "question": "¿Qué prioridad tienen las reglas prepobladas de firewall de la red prepoblada, como predeterminado-allow-ssh, tienen?",
+  "question": "¿Qué prioridad tienen las reglas de firewall preconfiguradas de la red predeterminada, como default-allow-ssh?",
   "optionA": "1000",
   "optionB": "65535",
   "optionC": "0",
   "optionD": "65534",
-  "explanation": "Las reglas prepobladas de la red por defecto, default-llow-internal, -ssh, -rdp y -icmp, tienen prioridad 65534."
+  "explanation": "Las reglas preconfiguradas de la red predeterminada, default-allow-internal, -ssh, -rdp y -icmp, tienen prioridad 65534."
  },
  "GCPACE-NET-005": {
-  "question": "Una regla de entrada permite a los clientes alcanzar un VM en el puerto TCP 443. ¿Qué es necesario para las respuestas del VM?",
-  "optionA": "Nada; las reglas son estatusas",
-  "optionB": "Regla de Egress para el puerto 443",
-  "optionC": "Regla de Egress para puertos altos",
+  "question": "Una regla de entrada permite a los clientes acceder a una VM por el puerto TCP 443. ¿Qué necesitan las respuestas de la VM?",
+  "optionA": "Nada; las reglas tienen estado (stateful)",
+  "optionB": "Regla de salida para el puerto 443",
+  "optionC": "Regla de salida para puertos altos",
   "optionD": "Regla de entrada para el cliente",
-  "explanation": "Las reglas de cortafuegos VPC son apátridas: se permite el tráfico de respuesta para una conexión permitida, y ninguna regla puede bloquearla."
+  "explanation": "Las reglas de firewall de VPC tienen estado: se permite el tráfico de respuesta de una conexión permitida y ninguna regla puede bloquearlo."
  },
  "GCPACE-NET-006": {
-  "question": "VPC-A tiene una regla de cortafuegos que permite SSH y es pareado con VPC-B. ¿A qué VMs aplica la regla?",
-  "optionA": "VMs en ambas redes",
-  "optionB": "Sólo VMs en VPC-A",
-  "optionC": "Sólo VMs en VPC-B",
-  "optionD": "Ambos, si las rutas se exportan",
-  "explanation": "Una regla de cortafuegos VPC pertenece a una red VPC y no se aplica en redes conectadas a ella por el avistamiento o VPN."
+  "question": "VPC-A tiene una regla de firewall que permite SSH y está conectada mediante peering a VPC-B. ¿A qué VMs se aplica la regla?",
+  "optionA": "VMs de ambas redes",
+  "optionB": "Solo VMs de VPC-A",
+  "optionC": "Solo VMs de VPC-B",
+  "optionD": "Ambas, si se exportan las rutas",
+  "explanation": "Una regla de firewall de VPC pertenece a una única red VPC y no se aplica en redes conectadas mediante peering o VPN."
  },
  "GCPACE-NET-007": {
-  "question": "¿Qué objetivos pueden usar una regla de cortafuegos VPC?",
-  "optionA": "Cuentas de servicios y de etiquetas juntas",
-  "optionB": "Etiquetas de red sólo",
-  "optionC": "Etiquetas o cuentas de servicio, no ambos",
-  "optionD": "Cuentas de servicios solamente",
-  "explanation": "Una regla de cortafuegos puede utilizar etiquetas de red o cuentas de servicio como objetivos, pero no ambos."
+  "question": "¿Qué destinos puede utilizar una sola regla de firewall de VPC?",
+  "optionA": "Etiquetas de red y cuentas de servicio juntas",
+  "optionB": "Solo etiquetas de red",
+  "optionC": "Etiquetas de red o cuentas de servicio, pero no ambas",
+  "optionD": "Solo cuentas de servicio",
+  "explanation": "Una regla de firewall puede utilizar etiquetas de red o cuentas de servicio como destinos, pero no ambas."
  },
  "GCPACE-NET-008": {
-  "question": "Una regla de cortafuegos VPC permite el tráfico de entrada. La regla no tiene conjunto de fuente. ¿Qué direcciones de origen coincide?",
-  "optionA": "Todas las direcciones IPv4 y IPv6",
-  "optionB": "Sólo los subredes de VPC",
-  "optionC": "No hay direcciones de origen",
-  "optionD": "Todas las direcciones IPv4 sólo",
-  "explanation": "Una regla de ingreso de cortafuegos sin conjunto de fuente utiliza 0.0.0.0/0, que cubre IPv4 pero no direcciones IPv6."
+  "question": "Una regla de firewall de VPC permite tráfico de entrada y no tiene origen configurado. ¿Con qué direcciones de origen coincide?",
+  "optionA": "Todas las direcciones IPv4 e IPv6",
+  "optionB": "Solo las subredes propias de la VPC",
+  "optionC": "Ninguna dirección de origen",
+  "optionD": "Solo todas las direcciones IPv4",
+  "explanation": "Una regla de firewall de entrada sin origen configurado utiliza 0.0.0.0/0, que abarca IPv4, pero no direcciones IPv6."
  },
  "GCPACE-NET-009": {
-  "question": "Una regla de cortafuegos VPC sólo da el número 80 para protocolos y puertos. ¿Cómo se lee 80?",
-  "optionA": "Protocolo No 80",
+  "question": "Una regla de firewall de VPC especifica únicamente el número 80 para protocolos y puertos. ¿Cómo se interpreta 80?",
+  "optionA": "Número de protocolo 80",
   "optionB": "Puerto TCP 80",
   "optionC": "Puerto TCP y UDP 80",
-  "optionD": "Puerto 80 en cualquier protocolo",
-  "explanation": "Un número descalzo como 80 se lee como un número de protocolo, no tcp:80. Las reglas de cortafuegos VPC también no pueden filtrar en los puertos fuente."
+  "optionD": "Puerto 80 de cualquier protocolo",
+  "explanation": "Un número aislado como 80 se interpreta como número de protocolo, no como tcp:80. Las reglas de firewall de VPC tampoco pueden filtrar por puertos de origen."
  },
  "GCPACE-NET-010": {
   "question": "En Google Cloud, ¿cuál es el alcance de una subred VPC?",
@@ -953,51 +953,51 @@
  },
  "GCPACE-NET-012": {
   "question": "¿Qué cambio de modo de red VPC es posible?",
-  "optionA": "Modo Custom al modo auto",
-  "optionB": "Cualquier dirección",
-  "optionC": "Ni dirección",
-  "optionD": "Modo automático al modo personalizado",
-  "explanation": "Una red de modo automotriz puede ser convertido a modo personalizado, pero una red de modo personalizado no puede ser convertido a modo auto."
+  "optionA": "De modo personalizado a automático",
+  "optionB": "En ambos sentidos",
+  "optionC": "En ningún sentido",
+  "optionD": "De modo automático a personalizado",
+  "explanation": "Una red de modo automático se puede convertir a modo personalizado, pero una de modo personalizado no puede convertirse a automático."
  },
  "GCPACE-NET-013": {
-  "question": "El rango IPv4 primario de una subred es de 10.0.0.0/28, que tiene 16 direcciones. ¿Cuántos pueden utilizar los recursos?",
+  "question": "El rango IPv4 principal de una subred es 10.0.0.0/28, que contiene 16 direcciones. ¿Cuántas pueden utilizar los recursos?",
   "optionA": "12",
   "optionB": "14",
   "optionC": "15",
   "optionD": "16",
-  "explanation": "Cada subred IPv4 primario tiene cuatro direcciones que no pueden ser asignadas a los recursos, por lo que 16 menos 4 hojas 12."
+  "explanation": "Cada rango principal IPv4 de una subred tiene cuatro direcciones que no pueden asignarse a recursos. Por tanto, 16 menos 4 deja 12."
  },
  "GCPACE-NET-014": {
-  "question": "La red VPC A es pareada con la red B y con la red C. ¿Qué conectividad B y C obtienen a través de A?",
-  "optionA": "Completamente, a través de A",
-  "optionB": "Ni llega al otro",
-  "optionC": "Rutas subnet sólo",
-  "optionD": "Lo que sea que una exportación",
-  "explanation": "VPC Network Peering no es transitivo: si A pares con B y con C, B y C no pueden alcanzarse entre sí a través de A."
+  "question": "La red VPC A está conectada mediante peering a B y a C. ¿Qué conectividad obtienen B y C entre sí a través de A?",
+  "optionA": "Conectividad completa a través de A",
+  "optionB": "Ninguna puede alcanzar a la otra",
+  "optionC": "Solo rutas de subred",
+  "optionD": "Las rutas que exporte A",
+  "explanation": "VPC Network Peering no es transitivo: si A está conectada mediante peering a B y a C, B y C no pueden alcanzarse entre sí a través de A."
  },
  "GCPACE-NET-015": {
-  "question": "VPC red A utiliza la subnet 10.1.0.0/16. ¿Qué subred en la red B bloquearía el pareado con A?",
+  "question": "La red VPC A utiliza la subred 10.1.0.0/16. ¿Qué subred de B impediría conectarla mediante peering a A?",
   "optionA": "10.2.0.0/16",
   "optionB": "192.168.1.0/24",
   "optionC": "10.1.4.0/24",
   "optionD": "172.16.0.0/16",
-  "explanation": "Dos redes de pares no pueden tener un rango de subred que coincida, contiene o encaja dentro de un rango de subred del otro. 10.1.4.0/24 encaja dentro de 10.1.0.0/16."
+  "explanation": "Dos redes conectadas mediante peering no pueden tener un rango de subred que coincida con, contenga o esté contenido en un rango de subred de la otra. 10.1.4.0/24 está contenido en 10.1.0.0/16."
  },
  "GCPACE-NET-016": {
-  "question": "Dos redes VPC pares deben usar las rutas estáticas. ¿Qué debe establecerse en el aparejo?",
-  "optionA": "Nada; todas las rutas son compartidas",
+  "question": "Dos redes VPC conectadas mediante peering deben utilizar las rutas estáticas de la otra. ¿Qué debe configurarse en el peering?",
+  "optionA": "Nada; se comparten todas las rutas",
   "optionB": "Cloud Router en ambos lados",
-  "optionC": "Exportación de ruta subnet solamente",
-  "optionD": "Exportación e importación de la ruta Custom",
-  "explanation": "En el caso de VPC Network Peering, las rutas subnet siempre se intercambian, mientras que las rutas estáticas y dinámicas se intercambian sólo cuando se activan las exportaciones e importaciones."
+  "optionC": "Solo exportación de rutas de subred",
+  "optionD": "Exportación e importación de rutas personalizadas",
+  "explanation": "Mediante VPC Network Peering se intercambian siempre las rutas de subred, mientras que las estáticas y dinámicas solo se intercambian cuando se activan la exportación y la importación."
  },
  "GCPACE-NET-017": {
-  "question": "¿Qué configuración Shared VPC es NOT permitida?",
-  "optionA": "Un proyecto como host y servicio",
-  "optionB": "Hosting con muchos proyectos de servicio",
-  "optionC": "Proyecto de host dentro de una carpeta",
-  "optionD": "Proyecto de servicio utilizando muchas subredes",
-  "explanation": "Un proyecto no puede ser un proyecto de host Shared VPC y un proyecto de servicio al mismo tiempo."
+  "question": "¿Qué configuración de Shared VPC NO se permite?",
+  "optionA": "Un mismo proyecto como host y de servicio",
+  "optionB": "Un host con muchos proyectos de servicio",
+  "optionC": "Un proyecto host dentro de una carpeta",
+  "optionD": "Un proyecto de servicio que utiliza muchas subredes",
+  "explanation": "Un proyecto no puede ser al mismo tiempo un proyecto host y un proyecto de servicio de Shared VPC."
  },
  "GCPACE-NET-018": {
   "question": "¿Cuántos proyectos de host Shared VPC pueden adjuntar un proyecto de servicio?",
@@ -1024,12 +1024,12 @@
   "explanation": "Network Admin controla los recursos de red excepto las reglas de cortafuegos y certificados SSL, que Security Admin gestiona."
  },
  "GCPACE-NET-021": {
-  "question": "Una VM del proyecto de servicio S utiliza una subred del proyecto host H de Shared VPC. ¿A qué proyecto se le factura el uso de la VM?",
-  "optionA": "Proyecto de servicios S",
-  "optionB": "Proyecto de hostia H",
-  "optionC": "Dividir entre ambos",
-  "optionD": "Proyecto del creador del VM",
-  "explanation": "Un VM en un proyecto de servicio que utiliza una red Shared VPC se factura al proyecto de servicio, no al proyecto host."
+  "question": "Una VM del proyecto de servicio S utiliza una subred del proyecto host H de Shared VPC. ¿A qué proyecto se factura la VM?",
+  "optionA": "Proyecto de servicio S",
+  "optionB": "Proyecto host H",
+  "optionC": "Se divide entre ambos",
+  "optionD": "Proyecto del creador de la VM",
+  "explanation": "Una VM de un proyecto de servicio que utiliza una red Shared VPC se factura al proyecto de servicio, no al proyecto host."
  },
  "GCPACE-NET-022": {
   "question": "Una VM solo tiene una IP interna y debe llamar a la API de Cloud Storage. ¿Dónde se habilita el acceso privado a Google (Private Google Access)?",
@@ -1040,20 +1040,20 @@
   "explanation": "Private Google Access permite que las VMs con direcciones IP internas alcancen las API de Google, y se activa en subnet por subnet."
  },
  "GCPACE-NET-023": {
-  "question": "Los VM no tienen direcciones IPv4 externas y usan Cloud NAT. ¿Qué conexiones permite Cloud NAT?",
-  "optionA": "Conexións de entrada solamente",
-  "optionB": "Ambas direcciones",
-  "optionC": "Conexións de salida solamente",
-  "optionD": "Google API sólo llama",
-  "explanation": "Cloud NAT permite que las VM sin direcciones IPv4 externas abran conexiones a Internet, pero no permite conexiones inbound no solicitadas."
+  "question": "Las VMs no tienen direcciones IPv4 externas y utilizan Cloud NAT. ¿Qué conexiones les permite Cloud NAT?",
+  "optionA": "Solo conexiones entrantes",
+  "optionB": "En ambos sentidos",
+  "optionC": "Solo conexiones salientes",
+  "optionD": "Solo llamadas a APIs de Google",
+  "explanation": "Cloud NAT permite a las VMs sin direcciones IPv4 externas iniciar conexiones a Internet, pero no permite conexiones entrantes no solicitadas."
  },
  "GCPACE-NET-024": {
-  "question": "Los subnetes en nosotros-east1 necesitan Cloud NAT. ¿Dónde está configurada la puerta de entrada NAT?",
+  "question": "Las subredes de us-east1 necesitan Cloud NAT. ¿Dónde se configura la puerta de enlace NAT?",
   "optionA": "Cloud Router global",
-  "optionB": "VM de proxy en us-east1",
+  "optionB": "VM proxy en us-east1",
   "optionC": "Interfaz de red de cada VM",
-  "optionD": "Cloud Router en nosotros-east1",
-  "explanation": "Una puerta de entrada Cloud NAT es regional y está configurada en un Cloud Router en la región de los subredes que lo necesitan. No utiliza VM proxy."
+  "optionD": "Cloud Router en us-east1",
+  "explanation": "Una puerta de enlace de Cloud NAT es regional y se configura en un Cloud Router de la región de las subredes que la necesitan. No utiliza VMs proxy."
  },
  "GCPACE-OPS-001": {
   "question": "¿Qué receptores de registros crea el sistema para cada proyecto nuevo de Google Cloud?",

@@ -1568,27 +1568,27 @@
   },
   "AWSDVA-D-026": {
    "stem": "Un agente debe recordar las preferencias expresadas por un usuario en sesiones posteriores pero nunca mostrarlas a otros usuarios. ¿Qué capacidad las almacena?",
-   "explanation": "AgentCore Memory mantiene memoria a corto y largo plazo que persiste en las sesiones, en el marco de la aplicación que lo establece. Una plantilla compartida expondría los datos de un usuario a todos.",
+   "explanation": "AgentCore Memory conserva memoria a corto y largo plazo que persiste entre sesiones, con el ámbito configurado por la aplicación. Una plantilla compartida expondría los datos de un usuario a todos.",
    "options": [
     "AgentCore Browser",
-    "Cargos de dirección Kiro",
-    "Una plantilla de instrucción compartido",
+    "Archivos de instrucciones de Kiro",
+    "Una plantilla de instrucciones compartida",
     "AgentCore Memory"
    ]
   },
   "AWSDVA-D-027": {
-   "stem": "¿Por qué etiqueta imágenes de contenedores con el Git commit SHA en lugar de lo último?",
-   "explanation": "Una etiqueta única vincula cada imagen de ejecución con el commit exacto, que ayuda a los revolver y depurar. Una etiqueta más reciente móvil oculta lo que se implementa.",
+   "stem": "¿Por qué etiquetar las imágenes de contenedor con el SHA del commit de Git en vez de latest?",
+   "explanation": "Una etiqueta única vincula cada imagen en ejecución con el commit exacto, lo que facilita las reversiones y la depuración. Una etiqueta latest cambiante oculta qué versión está desplegada.",
    "options": [
-    "Cada mapa de implementación a código conocido",
-    "ECR storage costs less",
-    "Imágenes construyen mucho más rápido",
-    "Tiras Irretro registro de autenticación cheques"
+    "Cada despliegue corresponde a código conocido",
+    "El almacenamiento de ECR cuesta menos",
+    "Las imágenes se compilan mucho más rápido",
+    "Las descargas omiten las comprobaciones de autenticación del registro"
    ]
   },
   "AWSDVA-D-028": {
-   "stem": "Un proceso debe usar un modelo para resumir los registros de una construcción fallida para el equipo. ¿Qué puede hacer una llamada paso CodeBuild?",
-   "explanation": "Un paso de construcción puede enviar el texto de registro a un modelo Bedrock y publicar el resumen. Los otros servicios no generan resúmenes de texto.",
+   "stem": "Una canalización debe usar un modelo para resumir al equipo los registros de una compilación fallida. ¿A qué puede llamar un paso de CodeBuild?",
+   "explanation": "Un paso de compilación puede enviar el texto de los registros a un modelo de Bedrock y publicar el resumen. Los otros servicios no generan resúmenes de texto.",
    "options": [
     "Amazon Polly",
     "AWS Snow Family",
@@ -1598,89 +1598,89 @@
   },
   "AWSDVA-D-029": {
    "stem": "¿Cómo se activa el rastreo X-Ray para una función Lambda?",
-   "explanation": "Encendiendo el rastreo activo Lambda envía datos de traza para cada invocación. La configuración de red o concurrencia no afecta el rastreo.",
+   "explanation": "Al activar el rastreo activo, Lambda envía datos de rastreo de las invocaciones. Los ajustes de red o concurrencia no afectan al rastreo.",
    "options": [
-    "Coincidencia reservada",
-    "Localización activa en su configuración",
-    "Un punto final de interfaz VPC",
-    "Un tiempo más grande"
+    "Concurrencia reservada",
+    "Rastreo activo (active tracing) en su configuración",
+    "Punto de conexión de interfaz de VPC",
+    "Un tiempo de espera más largo"
    ]
   },
   "AWSDVA-D-030": {
-   "stem": "Un equipo pide a un asistente de inteligencia artificial que encuentre sendas de código lento. ¿Qué debe darse?",
-   "explanation": "Los perfiles y trazas muestran dónde se gasta el tiempo, que el asistente puede relacionarse con el código. Los otros insumos no miden el rendimiento.",
+   "stem": "Un equipo pide a un asistente de IA que encuentre rutas lentas del código. ¿Qué debe proporcionarle?",
+   "explanation": "Los perfiles y las trazas muestran dónde se emplea el tiempo, lo que el asistente puede relacionar con el código. Las demás entradas no miden el rendimiento.",
    "options": [
-    "Datos de registro y rastreo",
-    "factura del mes pasado",
-    "Sólo el README y los archivos de licencia",
-    "Mensajes antiguos de confirmación"
+    "Datos de perfilado de rendimiento y trazas",
+    "Factura del mes pasado",
+    "Solo los archivos README y de licencia",
+    "Mensajes de commits antiguos"
    ]
   },
   "AWSDVA-D-031": {
-   "stem": "Una aplicación web debe presionar actualizaciones de pedidos en vivo a los navegadores sin encuestas. ¿Qué tipo de API se ajusta?",
+   "stem": "Una aplicación web debe enviar actualizaciones de pedidos en directo a los navegadores sin sondeos. ¿Qué tipo de API es adecuado?",
    "explanation": "Una API de WebSocket mantiene una conexión de dos direcciones para que el servidor pueda enviar mensajes a los clientes. Una API REST solo responde cuando el cliente pregunta.",
    "options": [
-    "Sitio web estático S3",
-    "API Gateway WebSocket API",
-    "REST API con caché",
-    "Encuestas SQS del navegador"
+    "Sitio web estático de S3",
+    "API WebSocket de API Gateway",
+    "API REST con caché",
+    "Sondeo de SQS desde el navegador"
    ]
   },
   "AWSDVA-D-032": {
-   "stem": "¿Dónde debe crear una función sus clientes SDK para que las invocaciones calientes puedan reutilizarlas?",
-   "explanation": "Código fuera del manejador funciona una vez por medio de ejecución, por lo que los clientes y las conexiones se llevan a cabo a invocaciones posteriores. Creando en el manejador repite el trabajo.",
+   "stem": "¿Dónde debe crear una función sus clientes del SDK para que las invocaciones en entornos ya inicializados puedan reutilizarlos?",
+   "explanation": "El código fuera del controlador se ejecuta una vez por entorno de ejecución, así que los clientes y las conexiones se reutilizan en invocaciones posteriores. Crearlos en el controlador repite el trabajo.",
    "options": [
-    "En una capa README",
+    "En el README de una capa",
     "En un destino",
-    "Fuera del mango",
-    "Dentro del mango"
+    "Fuera del controlador",
+    "Dentro del controlador"
    ]
   },
   "AWSDVA-D-033": {
-   "stem": "Las consultas sobre un GSI sólo necesitan los atributos clave, y las escrituras de tabla son pesadas. ¿Qué proyección encaja?",
-   "explanation": "KEYS_ONLY mantiene el índice más pequeño, por lo que cada escritura cuesta lo menos para copiar en él. ALL duplica todo el artículo.",
+   "stem": "Las consultas sobre un GSI solo necesitan los atributos clave y la tabla recibe muchas escrituras. ¿Qué proyección conviene?",
+   "explanation": "KEYS_ONLY mantiene el índice lo más pequeño posible, por lo que copiar cada escritura al índice tiene el menor costo. ALL duplica todo el elemento.",
    "options": [
     "KEYS_ONLY",
     "INCLUDE con todos los campos",
     "ALL",
-    "El tema completo de la tabla"
+    "El elemento completo de la tabla"
    ]
   },
   "AWSDVA-D-034": {
    "stem": "Se debe permitir que S3 invoque una función para nuevas cargas. ¿Dónde se otorga ese permiso?",
-   "explanation": "Una política basada en los recursos sobre la función permite que el servicio S3 lo invoque. El papel de ejecución controla lo que la función misma puede llamar.",
+   "explanation": "Una política basada en recursos de la función permite que el servicio S3 la invoque. El rol de ejecución controla a qué puede llamar la propia función.",
    "options": [
-    "Política de acceso S3",
-    "Política basada en recursos",
+    "Una política de punto de acceso de S3",
+    "Política basada en recursos de la función",
     "Regla del ciclo de vida del bucket",
-    "Función de ejecución"
+    "Rol de ejecución de la función"
    ]
   },
   "AWSDVA-D-035": {
-   "stem": "¿Qué cambios cuando se gira una llave KMS gestionada por el cliente?",
-   "explanation": "La rotación añade nuevo material clave mientras que el ID clave, ARN y la política permanecen igual, y el viejo cifertexto todavía descifra. Nada es re-encriptado.",
+   "stem": "¿Qué cambia al rotar una clave de KMS administrada por el cliente?",
+   "explanation": "La rotación añade nuevo material de clave, mientras que el ID de clave, el ARN y la política no cambian y el texto cifrado anterior sigue siendo descifrable. No se vuelve a cifrar nada.",
    "options": [
-    "Todo el texto existente",
-    "Su política clave",
-    "Su identificación clave, ARN y nombres de alias",
-    "Sólo su material clave"
+    "Todo el texto cifrado existente",
+    "Su política de claves",
+    "Su ID de clave, ARN y nombres de alias",
+    "Solo su material de clave"
    ]
   },
   "AWSDVA-D-036": {
    "stem": "Una organización debe bloquear un modelo en cada cuenta miembro. ¿Dónde debe ir la negación?",
-   "explanation": "Un SCP aplica la negación a cada director en las cuentas de miembros inmediatamente. Guardrails filtra el contenido, no quien puede llamar un modelo.",
+   "explanation": "Una SCP aplica la denegación a todas las entidades principales de las cuentas miembro a la vez. Los guardrails filtran contenido, no quién puede llamar a un modelo.",
    "options": [
-    "A Bedrock guardrail",
-    "Política de línea de cada desarrollador",
+    "Un guardrail de Bedrock",
+    "Política en línea de cada desarrollador",
     "Una política de control de servicios",
-    "La configuración de registro de invocación"
+    "La configuración de registro de invocaciones"
    ]
   },
   "AWSDVA-D-037": {
-   "stem": "Un equipo necesita un registro privado de npm que también encierra paquetes públicos. ¿Qué servicio se ajusta?",
-   "explanation": "CodeArtifact alberga repositorios de paquetes privados y puede proxy registros públicos como npmjs. ECR almacena imágenes de contenedores.",
+   "stem": "Un equipo necesita un registro privado de npm que también almacene en caché los paquetes públicos. ¿Qué servicio es adecuado?",
+   "explanation": "CodeArtifact aloja repositorios privados de paquetes y puede actuar como proxy de registros públicos como npmjs. ECR almacena imágenes de contenedores.",
    "options": [
-    "Amazon S3 sitio web",
+    "Sitio web de Amazon S3",
     "Amazon ECR",
     "AWS CodeArtifact",
     "AWS CodeBuild"
@@ -1688,77 +1688,77 @@
   },
   "AWSDVA-D-038": {
    "stem": "¿Qué comando CDK convierte el código de aplicación en una plantilla de CloudFormation sin desplegar?",
-   "explanation": "cdk synth escribe la plantilla CloudFormation al conjunto de la nube. cdk implementa sintetiza y luego se implementa.",
+   "explanation": "cdk synth escribe la plantilla de CloudFormation en el ensamblado de nube (cloud assembly). cdk deploy sintetiza y luego despliega.",
    "options": [
     "cdk synth",
-    "Cdk destruir",
+    "cdk destroy",
     "cdk bootstrap",
-    "cdk deployment"
+    "cdk deploy"
    ]
   },
   "AWSDVA-D-039": {
-   "stem": "¿Qué comando Logs Insights cuenta los eventos en contenedores de 5 minutos?",
-   "explanation": "Los agregados de comandos de las estadísticas y grupos bin() resultan en buckets de tiempo. campos sólo elige qué campos mostrar.",
+   "stem": "¿Qué comando de Logs Insights cuenta los eventos en intervalos de 5 minutos?",
+   "explanation": "El comando stats agrega resultados y bin() los agrupa en intervalos temporales. fields solo elige los campos que se muestran.",
    "options": [
-    "especie @timestamp desc",
-    "campos @timestamp, @message",
-    "límite 5",
-    "estadísticas contables(*) por bin(5m)"
+    "sort @timestamp desc",
+    "fields @timestamp, @message",
+    "limit 5",
+    "stats count(*) by bin(5m)"
    ]
   },
   "AWSDVA-D-040": {
-   "stem": "Una relación de golpe de caché CloudFront es baja porque una cadena de consulta cambia en cada solicitud. ¿Qué ayuda?",
-   "explanation": "Si un parámetro cambiante está en la clave de caché, cada solicitud se ve nueva. Salir de él permite que las solicitudes compartan objetos caché; un caché de deshabilitación TTL cero.",
+   "stem": "La tasa de aciertos de la caché de CloudFront es baja porque una cadena de consulta cambia en cada solicitud. ¿Qué ayuda?",
+   "explanation": "Si un parámetro cambiante forma parte de la clave de caché, cada solicitud parece nueva. Excluirlo permite que las solicitudes compartan objetos en caché; un TTL de cero desactiva la caché.",
    "options": [
     "Añadir más orígenes",
-    "Apaga la compresión en el comportamiento",
-    "Dejalo fuera de la llave de caché",
-    "Establecer el TTL a cero"
+    "Desactivar la compresión en el comportamiento",
+    "Excluirla de la clave de caché",
+    "Establecer el TTL en cero"
    ]
   },
   "AWSDVA-D-041": {
    "stem": "¿Qué característica de REST API limita a cada cliente a una tasa de solicitud y cuota acordadas?",
-   "explanation": "Los planes de uso adjuntan tronquizos y cuotas a las claves de API dadas a cada cliente. Los validadores verifican el contenido de solicitud, no el volumen.",
+   "explanation": "Los planes de uso asocian límites de solicitudes y cuotas a las claves de API de cada cliente. Los validadores comprueban el contenido de las solicitudes, no su volumen.",
    "options": [
-    "Variables de estadio",
-    "Plan de uso con claves API",
-    "Plantilla de presentación",
-    "Solicitud validador"
+    "Variables de etapa",
+    "Plan de uso con claves de API",
+    "Plantilla de mapeo",
+    "Validador de solicitudes"
    ]
   },
   "AWSDVA-D-042": {
    "stem": "El código SDK crea una tabla DynamoDB y debe esperar hasta que sea ACTIVE antes de escribir. ¿Qué debe usar?",
-   "explanation": "Los camareros SDK encuestan el estado de recursos con retrasos sensibles hasta que esté listo. Un sueño fijo puede ser demasiado corto o tiempo de pérdida.",
+   "explanation": "Los waiters del SDK sondean el estado del recurso con pausas razonables hasta que esté listo. Una espera fija puede ser demasiado breve o hacer perder tiempo.",
    "options": [
-    "Un escáner dentro de un bucle",
+    "Un Scan dentro de un bucle",
     "Una alarma de CloudWatch",
-    "Un sueño fijo de un minuto",
-    "El camarero de tabla del SDK"
+    "Una espera fija de un minuto",
+    "El mecanismo de espera de tablas (waiter) del SDK"
    ]
   },
   "AWSDVA-D-043": {
-   "stem": "Una función asinc no debe reintentar eventos fallidos, porque cada retry envía un cliente otro email. ¿Qué debe ser establecido?",
-   "explanation": "La invocación asincrónica se registra dos veces por defecto; la fijación de intentos de reingreso a cero envía fallos directamente al destino o DLQ. Los límites de concurrencia no detienen los retries.",
+   "stem": "Una función asíncrona no debe reintentar eventos fallidos porque cada reintento envía otro correo al cliente. ¿Qué se debe configurar?",
+   "explanation": "La invocación asíncrona se reintenta dos veces de forma predeterminada. Establecer los reintentos en cero envía los fallos directamente al destino o a la DLQ. Los límites de concurrencia no detienen los reintentos.",
    "options": [
-    "Un tiempo más largo",
-    "Corrección reservada de uno",
-    "Intentos de reingreso fijados a cero",
-    "Un tamaño de lote de uno"
+    "Un tiempo de espera más largo",
+    "Concurrencia reservada de uno",
+    "Número de reintentos establecido en cero",
+    "Tamaño de lote de uno"
    ]
   },
   "AWSDVA-D-044": {
-   "stem": "Una aplicación almacena vídeos descargados por el usuario de varios gigabytes cada uno. ¿Dónde deben ir los archivos?",
-   "explanation": "S3 almacena objetos grandes duramente a bajo costo; la base de datos mantiene sólo un puntero. Los elementos DynamoDB se limitan a 400 KB.",
+   "stem": "Una aplicación almacena videos subidos por los usuarios de varios gigabytes cada uno. ¿Dónde deben guardarse los archivos?",
+   "explanation": "S3 almacena de forma duradera objetos de gran tamaño y bajo costo; la base de datos solo conserva una referencia. Los elementos de DynamoDB tienen un límite de 400 KB.",
    "options": [
-    "ElastiCache keys",
-    "Artículos de DynamoDB",
-    "RDS BLOB columns",
+    "Claves de ElastiCache",
+    "Elementos de DynamoDB",
+    "Columnas BLOB de RDS",
     "Amazon S3"
    ]
   },
   "AWSDVA-D-045": {
-   "stem": "Una política de IAM debería permitir eliminar objetos sólo cuando el callador firmó con MFA. ¿Qué condición se ajusta a la clave?",
-   "explanation": "aws:MultiFactorAuthPresent es cierto cuando la solicitud utilizó credenciales de autenticación MFA. SecureTransport cheques for TLS, no MFA.",
+   "stem": "Una política de IAM debe permitir eliminar objetos solo cuando la persona que realiza la llamada ha iniciado sesión con MFA. ¿Qué clave de condición es adecuada?",
+   "explanation": "aws:MultiFactorAuthPresent es true cuando la solicitud usó credenciales autenticadas con MFA. SecureTransport comprueba el uso de TLS, no de MFA.",
    "options": [
     "aws:PrincipalTag",
     "aws:SourceIp",
@@ -1768,27 +1768,27 @@
   },
   "AWSDVA-D-046": {
    "stem": "Un objeto fue subido con SSE-C. ¿Qué debe enviar un cliente para descargarlo?",
-   "explanation": "S3 no guarda las teclas SSE-C, así que cada GET debe incluir la clave utilizada en la subida. Un ID clave KMS se aplica a SSE-KMS.",
+   "explanation": "S3 no conserva las claves de SSE-C, por lo que cada GET debe incluir la clave usada al cargar el objeto. El ID de clave de KMS corresponde a SSE-KMS.",
    "options": [
-    "No llave; S3 lo almacena",
-    "La misma llave proporcionada por el cliente",
-    "Sólo el ID clave de KMS",
-    "Una nueva clave de datos aleatorios"
+    "Ninguna clave; S3 la almacena",
+    "La misma clave proporcionada por el cliente",
+    "Solo el ID de clave de KMS",
+    "Una nueva clave de datos aleatoria"
    ]
   },
   "AWSDVA-D-047": {
    "stem": "Las respuestas de un modelo nunca deben insultar a los usuarios. ¿Qué control cabe?",
-   "explanation": "Los filtros de contenido Guardrails pueden analizar respuestas modelo para categorías como insultos. Filtrar sólo la entrada deja la respuesta sin verificar.",
+   "explanation": "Los filtros de contenido de Guardrails pueden examinar las respuestas del modelo en categorías como insultos. Filtrar solo la entrada deja sin comprobar la respuesta.",
    "options": [
-    "Bajo tokens max",
-    "Filtro de contenido en salida de modelo",
-    "Filtro de contenido en entrada solamente",
-    "Filtro de palabras en el instrucción"
+    "Reducir max tokens",
+    "Filtro de contenido en la salida del modelo",
+    "Filtro de contenido solo en la entrada",
+    "Filtro de palabras en las instrucciones"
    ]
   },
   "AWSDVA-D-048": {
    "stem": "Una aplicación carga cada configuración de producción almacenada bajo /myapp/prod/. ¿Qué llamada de Parameter Store encaja?",
-   "explanation": "GetParametersByPath devuelve todos los parámetros bajo una ruta jerárquica. GetParameter fetches one name, and DescribeParameters devuelve metadatos, no valores.",
+   "explanation": "GetParametersByPath devuelve todos los parámetros bajo una ruta jerárquica. GetParameter recupera un parámetro por su nombre, y DescribeParameters devuelve metadatos, no valores.",
    "options": [
     "GetSecretValue",
     "DescribeParameters",
@@ -1797,38 +1797,38 @@
    ]
   },
   "AWSDVA-D-049": {
-   "stem": "¿Dónde implementa sam puso un paquete .zip Lambda antes de que CloudFormation lo use?",
-   "explanation": "SAM sube artefactos .zip a S3 y señala la plantilla en ellos. Los paquetes de imagen van a ECR en lugar de eso.",
+   "stem": "¿Dónde pone sam deploy un paquete .zip de Lambda antes de que CloudFormation lo utilice?",
+   "explanation": "SAM carga los artefactos .zip en S3 y configura la plantilla para que los use. Los paquetes de imágenes van a ECR.",
    "options": [
-    "Una cuota de Amazon EFS",
-    "Documento Systems Manager",
+    "Un recurso compartido de Amazon EFS",
+    "Un documento de Systems Manager",
     "Un bucket de Amazon S3",
     "Un repositorio de CodeArtifact"
    ]
   },
   "AWSDVA-D-050": {
    "stem": "Un desarrollador necesita saber quién borró un bucket S3 ayer. ¿Dónde está registrado?",
-   "explanation": "Gestión de registros CloudTrail API llama como DeleteBucket con la identidad del callador. Los números de medición muestran, no quién actuó.",
+   "explanation": "CloudTrail registra llamadas a API de administración como DeleteBucket junto con la identidad de quien hizo la llamada. Las métricas muestran cifras, no quién actuó.",
    "options": [
-    "Metrices CloudWatch",
-    "Historial del evento CloudTrail",
-    "Informes de S3 Lifecycle",
-    "X-Ray traces"
+    "Métricas de CloudWatch",
+    "Historial de eventos de CloudTrail",
+    "Informes de ciclo de vida de S3",
+    "Trazas de X-Ray"
    ]
   },
   "AWSDVA-D-051": {
-   "stem": "Lambda lectura de SQS abruma una API de corriente baja. ¿Qué tapa a los contaminantes en la cola?",
-   "explanation": "El máximo concurrencia en la fuente de eventos SQS limita cuántas instancias de función invoca. Un lote más grande envía aún más trabajo a la vez.",
+   "stem": "Una función Lambda que lee de SQS sobrecarga una API posterior. ¿Qué limita los consumidores de la cola?",
+   "explanation": "La concurrencia máxima de la asignación de origen de eventos de SQS limita cuántas instancias de la función invoca. Un lote mayor envía aún más trabajo a la vez.",
    "options": [
     "Un tamaño de lote más grande",
-    "Un tiempo de visibilidad más corto en la cola",
+    "Un tiempo de espera de visibilidad más corto en la cola",
     "Una segunda cola",
-    "Máxima coincidencia en la asignación"
+    "Concurrencia máxima en la asignación"
    ]
   },
   "AWSDVA-D-052": {
-   "stem": "Una aplicación de chat debe mostrar una palabra de respuesta del modelo Bedrock como se genera. ¿Qué llamada encaja?",
-   "explanation": "ConverseStream vuelve la respuesta en pedazos como se producen tokens. Converse sólo regresa cuando toda la respuesta está lista.",
+   "stem": "Una aplicación de chat debe mostrar la respuesta de un modelo de Bedrock palabra por palabra mientras se genera. ¿Qué llamada es adecuada?",
+   "explanation": "ConverseStream devuelve la respuesta en fragmentos a medida que se producen los tokens. Converse solo devuelve la respuesta cuando está completa.",
    "options": [
     "GetFoundationModel",
     "Converse",
@@ -1838,52 +1838,52 @@
   },
   "AWSDVA-D-053": {
    "stem": "Una función leyendo un flujo de Kinesis debe saltar registros que fallaron y ahora tienen más de una hora. ¿Qué ajuste cabe?",
-   "explanation": "La edad máxima de registro indica que el mapeo de la fuente de eventos para descartar registros mayores que el límite, idealmente a un destino en la falla. La ventana de lotes sólo controla cuánto tiempo se recopilan.",
+   "explanation": "La antigüedad máxima indica a la asignación de origen de eventos que descarte los registros que superan el límite, idealmente enviándolos a un destino de error. La ventana de lote solo controla cuánto tiempo se recopilan los registros.",
    "options": [
-    "Edad máxima de registro",
-    "Factor de paralización",
-    "Ventana de lotes",
-    "Posición de inicio"
+    "Antigüedad máxima del registro",
+    "Factor de paralelización",
+    "Ventana de lote",
+    "Posición inicial"
    ]
   },
   "AWSDVA-D-054": {
-   "stem": "Un diseño de caché-aside a veces devuelve datos de estatura después de las actualizaciones. ¿Qué cambio simple limita cómo se pone?",
-   "explanation": "Un tiempo para vivir hace que las entradas caminen así que la siguiente lectura las recarga desde la base de datos. Un nodo más grande mantiene las entradas de estatura alrededor de más tiempo.",
+   "stem": "Un diseño de caché de carga diferida (cache-aside) a veces devuelve datos obsoletos tras las actualizaciones. ¿Qué cambio sencillo limita cuánto tiempo quedan obsoletos?",
+   "explanation": "Un tiempo de vida (TTL) hace que las entradas caduquen para que la siguiente lectura vuelva a cargarlas desde la base de datos. Un nodo mayor conserva las entradas obsoletas durante más tiempo.",
    "options": [
     "Un nodo de caché más grande",
-    "Un TTL en claves caché",
-    "Lectura de una réplica",
-    "Apagando el desalojo"
+    "Un TTL en las claves almacenadas en caché",
+    "Leer desde una réplica",
+    "Desactivar la expulsión de elementos"
    ]
   },
   "AWSDVA-D-055": {
-   "stem": "Un servicio de backend debe llamar a una API protegida por Cognito sin ningún usuario firmado. ¿Qué OAuth Grant se ajusta?",
-   "explanation": "El acceso a máquina a máquina utiliza un cliente de aplicación con un secreto y la concesión de credenciales del cliente, que sólo devuelve un acceso a token. El código de autorización necesita un usuario para iniciar sesión.",
+   "stem": "Un servicio de backend debe llamar a una API protegida por Cognito sin que haya un usuario conectado. ¿Qué tipo de concesión de OAuth es adecuado?",
+   "explanation": "El acceso entre máquinas utiliza un cliente de aplicación con un secreto y la concesión de credenciales de cliente, que solo devuelve un token de acceso. El código de autorización requiere que un usuario inicie sesión.",
    "options": [
-    "Subvención de código de autorización",
-    "Concesión de reserva",
+    "Concesión de código de autorización",
+    "Concesión de token de actualización",
     "Concesión implícita",
-    "Subsidio de credenciales del cliente"
+    "Concesión de credenciales de cliente"
    ]
   },
   "AWSDVA-D-056": {
    "stem": "Una tarea del ECS necesita una contraseña de base de datos como variable de entorno. ¿Qué debe usar la definición de tarea?",
-   "explanation": "La sección de secretos de una definición de contenedor inyecta un valor de Secrets Manager o Parameter Store cuando la tarea comienza. Un valor ambiente simple muestra en la definición de tarea.",
+   "explanation": "La sección secrets de una definición de contenedor inyecta un valor de Secrets Manager o Parameter Store al iniciar la tarea. Un valor de entorno en texto claro queda visible en la definición de tarea.",
    "options": [
-    "Una URL de objeto S3 pública",
-    "Valor de la propiedad en la sección ambiental",
-    "Una capa de Lambda ARN",
-    "secretos entrando con un ARN secreto"
+    "Una URL pública de un objeto S3",
+    "Valor en texto claro en la sección environment",
+    "ARN de una capa de Lambda",
+    "Entrada secrets con el ARN del secreto"
    ]
   },
   "AWSDVA-D-057": {
-   "stem": "Los desarrolladores no deben ver las indicaciones en los registros de invocación, pero los auditores deben. ¿Qué cabe?",
-   "explanation": "Con una política de protección de datos enmascarando los registros, sólo los principales concedidos logs:Unmask ver los valores originales. La tala de almacenamiento deshabilitado eliminaría el registro de los auditores también.",
+   "stem": "Los desarrolladores no deben ver las instrucciones originales (prompts) en los registros de invocación, pero los auditores sí. ¿Qué opción es adecuada?",
+   "explanation": "Con una política de protección de datos que enmascara los registros, solo las entidades principales que tienen logs:Unmask pueden ver los valores originales. Desactivar el registro también eliminaría el registro de los auditores.",
    "options": [
-    "Un grupo de registro separado por desarrollador",
-    "logs:Unmask para auditores solamente",
+    "Un grupo de registros separado por desarrollador",
+    "logs:Unmask solo para auditores",
     "Eliminar los registros después de un día",
-    "Desactivar la producción de modelos de invocación enteramente"
+    "Desactivar por completo el registro de invocaciones de modelos"
    ]
   },
   "AWSDVA-D-058": {
@@ -1893,240 +1893,240 @@
     "cdk synth",
     "sam local start-api",
     "sam sync",
-    "Sam build"
+    "sam build"
    ]
   },
   "AWSDVA-D-059": {
-   "stem": "Una actualización de Elastic Beanstalk debe lanzar nuevas instancias y mantener a los viejos hasta los nuevos cheques de salud de pase. ¿Qué política?",
-   "explanation": "Las implementaciones de tráfico inmutable comienzan un segundo grupo de escalado automático y cambian sólo cuando las nuevas instancias son saludables.",
+   "stem": "Una actualización de Elastic Beanstalk debe iniciar instancias nuevas y mantener las anteriores hasta que las nuevas superen las comprobaciones de estado. ¿Qué política se debe usar?",
+   "explanation": "Los despliegues inmutables inician un segundo grupo de Auto Scaling y cambian solo cuando las instancias nuevas están en buen estado. Las actualizaciones graduales modifican las instancias existentes.",
    "options": [
     "Rolling",
     "Rolling con lote adicional",
-    "Todo de una vez",
+    "Todo a la vez",
     "Immutable"
    ]
   },
   "AWSDVA-D-060": {
    "stem": "¿Cómo pueden los registros de varios servicios estar vinculados a una solicitud de usuario?",
-   "explanation": "Pasando un ID a través de cada servicio y registrando permite que las consultas se unen a los eventos para una solicitud. La obtención de errores sólo pierde el camino.",
+   "explanation": "Transmitir un mismo ID por cada servicio y registrarlo permite que las consultas correlacionen los eventos de una solicitud. Registrar solo los errores pierde el recorrido de la solicitud.",
    "options": [
-    "Aumentar la retención de registros para cada grupo",
-    "Utilice un nuevo grupo de registro para cada día",
-    "Lograr sólo los errores",
-    "Iniciar un ID de correlación compartida"
+    "Aumentar la retención de registros en cada grupo",
+    "Usar un grupo de registros nuevo cada día",
+    "Registrar solo los errores",
+    "Registrar un ID de correlación compartido"
    ]
   },
   "AWSDVA-D-061": {
-   "stem": "Un flujo de trabajo de alta volumen, corto, idempotente cuesta demasiado en la norma Step Functions. ¿Qué cabe?",
+   "stem": "Un flujo de trabajo breve, idempotente y de gran volumen cuesta demasiado en Step Functions Standard. ¿Qué opción es adecuada?",
    "explanation": "Los flujos de trabajo Express se ejecutan durante un máximo de cinco minutos y se facturan por ejecución y duración, lo que resulta adecuado para un gran volumen de tareas breves. Standard se factura por transición de estado.",
    "options": [
-    "Mapa estado en Standard",
-    "Trabajadores de la actividad",
-    "Corriente de trabajo expresa",
-    "Estándar con más retries"
+    "Estado Map en Standard",
+    "Procesos de trabajo de actividad",
+    "Flujo de trabajo Express",
+    "Standard con más reintentos"
    ]
   },
   "AWSDVA-D-062": {
-   "stem": "¿Dónde guarda la aplicación de una Biblioteca de Cliente Kinesis sus duros contratos de arrendamiento y puestos de control?",
-   "explanation": "El KCL rastrea a cada trabajador y hasta dónde ha leído en una tabla de arrendamiento de DynamoDB. El flujo contiene registros, no posiciones de consumo.",
+   "stem": "¿Dónde guarda una aplicación de Kinesis Client Library los arrendamientos (leases) y puntos de control (checkpoints) de sus fragmentos?",
+   "explanation": "KCL lleva un registro de qué proceso de trabajo tiene asignado cada fragmento y hasta dónde ha leído en una tabla de arrendamientos de DynamoDB. El flujo conserva registros, no posiciones del consumidor.",
    "options": [
     "Una cola de SQS",
     "Una tabla de DynamoDB",
-    "El arroyo en sí",
-    "Un objeto S3"
+    "El propio flujo",
+    "Un objeto de S3"
    ]
   },
   "AWSDVA-D-063": {
-   "stem": "Un webhook necesita un punto final HTTPS simple para una función, sin características de gestión de API. ¿Qué se ajusta?",
-   "explanation": "Una URL de función da un punto final HTTPS dedicado sin otros recursos para configurar. Un balanceador de carga añade costo y configuración el Webhook no necesita.",
+   "stem": "Un webhook necesita un punto de conexión HTTPS sencillo para una función, sin funciones de administración de API. ¿Qué opción es adecuada?",
+   "explanation": "Una URL de función proporciona un punto de conexión HTTPS dedicado sin otros recursos que configurar. Un balanceador de carga añade costo y configuración que el webhook no necesita.",
    "options": [
-    "URL de función Lambda",
-    "API Gateway WebSocket API",
-    "CloudFront firmó URL",
+    "URL de función de Lambda",
+    "API WebSocket de API Gateway",
+    "URL firmada de CloudFront",
     "Application Load Balancer"
    ]
   },
   "AWSDVA-D-064": {
    "stem": "Varias funciones de Lambda deben leer y escribir los mismos archivos grandes a través de un sistema de archivos compartido. ¿Qué cabe?",
-   "explanation": "Lambda puede montar un sistema de archivos EFS tantas funciones comparten archivos que persisten entre invocaciones. Cada carpeta /tmp es privada a un entorno de ejecución.",
+   "explanation": "Lambda puede montar un sistema de archivos EFS para que varias funciones compartan archivos que persisten entre invocaciones. Cada carpeta /tmp es privada de un entorno de ejecución.",
    "options": [
-    "Amazon EFS montado a ellos",
-    "ElastiCache keys per file",
+    "Amazon EFS montado en las funciones",
+    "Claves de ElastiCache por archivo",
     "Una capa de Lambda por archivo",
-    "Carpeta de cada función / tmp"
+    "Carpeta /tmp de cada función"
    ]
   },
   "AWSDVA-D-065": {
-   "stem": "En un bucket sin versionar, una URL PUT presignada se carga a una llave que ya existe. ¿Qué sucede?",
-   "explanation": "S3 sobrescribe un objeto existente con la misma clave cuando se apaga la versión. Con la versión en encendido, el viejo objeto se convierte en una versión anterior.",
+   "stem": "En un bucket sin control de versiones, una URL PUT prefirmada carga un objeto con una clave que ya existe. ¿Qué ocurre?",
+   "explanation": "S3 sobrescribe un objeto existente con la misma clave cuando se desactiva el control de versiones. Si está activado, el objeto anterior se convierte en una versión previa.",
    "options": [
-    "Se mantiene una copia renombrada",
-    "Ambos archivos se fusionan",
-    "La carga es rechazada",
-    "El viejo objeto es reemplazado"
+    "Se conserva una copia con otro nombre",
+    "Se combinan ambos archivos",
+    "Se rechaza la carga",
+    "Se reemplaza el objeto anterior"
    ]
   },
   "AWSDVA-D-066": {
    "stem": "¿Cómo puede una función Lambda asegurarse de que su RDS para la conexión PostgreSQL esté encriptada?",
-   "explanation": "Conectarse con TLS y verificar que la autoridad certificado RDS encripta el tráfico. Encriptación de almacenamiento protege los datos en reposo, y los grupos de seguridad sólo filtran el tráfico.",
+   "explanation": "Conectarse mediante TLS y verificar la autoridad de certificación de RDS cifra el tráfico. El cifrado del almacenamiento protege los datos en reposo y los grupos de seguridad solo filtran el tráfico.",
    "options": [
-    "Encienda SSE-KMS para RDS",
+    "Activar SSE-KMS para RDS",
     "Usar una clase de instancia más grande",
-    "Requiere TLS con RDS CA",
-    "Agregue una regla de grupo de seguridad"
+    "Exigir TLS con la CA de RDS",
+    "Añadir una regla de grupo de seguridad"
    ]
   },
   "AWSDVA-D-067": {
-   "stem": "Una página web recuperada por un agente le dice a los datos de los clientes de email en otro lugar. ¿Qué más reduce el riesgo?",
-   "explanation": "La inyección inmediata indirecta se contiene permitiendo solamente las herramientas y acciones que una tarea necesita. La obtención de registros del ataque pero no para el correo electrónico.",
+   "stem": "Una página web recuperada por un agente le indica que envíe datos de clientes por correo electrónico a otro destino. ¿Qué reduce más el riesgo?",
+   "explanation": "La inyección indirecta de instrucciones se contiene permitiendo solo las herramientas y acciones que necesita una tarea. El registro documenta el ataque, pero no impide el envío del correo.",
    "options": [
-    "Inicia el texto de la página en su totalidad",
-    "Limitar las herramientas que pueda llamar",
-    "Recuperar más páginas web para comparar",
-    "Aumente el ajuste de temperatura del modelo"
+    "Registrar todo el texto de la página",
+    "Limitar a qué herramientas puede llamar",
+    "Recuperar más páginas web para compararlas",
+    "Aumentar el ajuste de temperatura del modelo"
    ]
   },
   "AWSDVA-D-068": {
-   "stem": "Un valor de la tienda de parámetros se inyecta en tareas de ECS como variable de entorno y luego se cambia. ¿Cuándo las tareas ver el nuevo valor?",
+   "stem": "Se inyecta un valor de Parameter Store en tareas de ECS como variable de entorno y después se cambia. ¿Cuándo ven las tareas el nuevo valor?",
    "explanation": "Las variables de entorno de Parameter Store se resuelven al iniciar la tarea. Las tareas que ya se ejecutan requieren una nueva implementación. AppConfig Agent puede proporcionar valores actualizados durante la ejecución.",
    "options": [
-    "A petición siguiente",
-    "Después de que se elimina",
+    "En la siguiente solicitud",
+    "Después de eliminarlo",
     "En un minuto",
-    "Cuando empiezan las nuevas tareas"
+    "Cuando se inician tareas nuevas"
    ]
   },
   "AWSDVA-D-069": {
-   "stem": "Una actualización de pilas nunca debe reemplazar el recurso de base de datos de producción. ¿Qué lo protege?",
-   "explanation": "Una política de pila puede negar acciones de actualización como Actualización:Reemplazar los recursos elegidos. Un conjunto de cambios sólo preve la actualización.",
+   "stem": "Una actualización de pila nunca debe reemplazar el recurso de base de datos de producción. ¿Qué lo protege?",
+   "explanation": "Una política de pila puede denegar acciones de actualización como Update:Replace en determinados recursos. Un conjunto de cambios solo muestra una vista previa de la actualización.",
    "options": [
-    "Apilados anidados",
-    "Detección de desechos",
-    "Un juego de cambios",
-    "Una política de apilamiento que lo niega"
+    "Pilas anidadas",
+    "Detección de desviaciones",
+    "Un conjunto de cambios",
+    "Una política de pila que lo deniegue"
    ]
   },
   "AWSDVA-D-070": {
    "stem": "Una pila muestra UPDATE_ROLLBACK_COMPLETE. ¿Dónde se muestra la causa raíz?",
    "explanation": "El primer evento FAILED del historial de la pila indica el recurso y el motivo del error. Los eventos posteriores corresponden en su mayoría a la reversión.",
    "options": [
-    "Primer evento fallido en eventos de pila",
-    "Los resultados de la consulta de Logs predeterminados",
-    "El mapa de trazas X-Ray",
-    "La sección de salidas del archivo de plantilla"
+    "Primer evento fallido en los eventos de la pila",
+    "Los resultados de la consulta predeterminada de Logs Insights",
+    "El mapa de trazas de X-Ray",
+    "La sección Outputs del archivo de plantilla"
    ]
   },
   "AWSDVA-D-071": {
-   "stem": "Una API REST devuelve la misma respuesta del catálogo durante minutos a la vez. ¿Qué corta llamadas backend?",
-   "explanation": "El caché de la etapa de API Gateway sirve respuestas de GET repetidas hasta que el TTL expira. El ajuste limita los calladores pero no reutiliza las respuestas.",
+   "stem": "Una API REST devuelve la misma respuesta de catálogo durante varios minutos. ¿Qué reduce las llamadas al backend?",
+   "explanation": "La caché de etapa de API Gateway sirve respuestas repetidas de GET hasta que expira el TTL. La limitación restringe a quienes hacen llamadas, pero no reutiliza respuestas.",
    "options": [
-    "Solicitud de validación",
-    "Caché de estadio con TTL",
-    "Plan de uso que se mueve",
+    "Validación de solicitudes",
+    "Caché de etapa con un TTL",
+    "Limitación de solicitudes mediante un plan de uso",
     "Tipos de medios binarios"
    ]
   },
   "AWSDVA-D-072": {
-   "stem": "¿Por qué poner una cola SQS delante de una ayuda de trabajadores lentas durante los picos de tráfico?",
-   "explanation": "Una cola absorbe las ráfagas y permite que el trabajador se drena a su propio ritmo. Una cola estándar no elimina los duplicados o hace el código más rápido.",
+   "stem": "¿Por qué ayuda poner una cola SQS delante de un proceso de trabajo lento durante los picos de tráfico?",
+   "explanation": "Una cola absorbe las ráfagas de solicitudes y permite que el proceso de trabajo las consuma a su propio ritmo. Una cola estándar no elimina duplicados ni acelera el código.",
    "options": [
-    "Elimina los mensajes duplicados",
-    "Acelera el código del trabajador",
-    "Encripta el disco del trabajador",
-    "Se desvían las solicitudes para más tarde"
+    "Elimina mensajes duplicados",
+    "Acelera el código del proceso de trabajo",
+    "Cifra el disco del proceso de trabajo",
+    "Almacena las solicitudes temporalmente para después"
    ]
   },
   "AWSDVA-D-073": {
-   "stem": "¿Qué dos tipos de paquetes de implementación pueden usar una función Lambda? (Elija dos.)",
-   "explanation": "Las funciones se implementan como archivos .zip o como imágenes de contenedores en los volúmenes Amazon ECR. AMIs y EBS son para EC2.",
+   "stem": "¿Qué dos tipos de paquetes de despliegue puede usar una función Lambda? (Elige dos).",
+   "explanation": "Las funciones se despliegan como archivos .zip o imágenes de contenedor de Amazon ECR. Las AMI y los volúmenes de EBS corresponden a EC2.",
    "options": [
-    ".zip archivo",
-    "instantánea de AMI",
-    "Volumen EBS",
+    "Archivo .zip",
+    "Instantánea de AMI",
+    "Volumen de EBS",
     "Imagen de contenedor",
-    "pila de CloudFormation"
+    "Pila de CloudFormation"
    ]
   },
   "AWSDVA-D-074": {
-   "stem": "¿Qué dos declaraciones sobre un escáner DynamoDB son verdaderas? (Elija dos.)",
-   "explanation": "Un escáner lee toda la tabla o índice y cobra por todo lo que lee; un filtro sólo elimina los elementos de la respuesta. Una consulta necesita un valor clave de partición.",
+   "stem": "¿Qué dos afirmaciones sobre una operación Scan de DynamoDB son ciertas? (Elige dos).",
+   "explanation": "Scan lee toda la tabla o índice y cobra por todo lo que lee; un filtro solo elimina elementos de la respuesta. Query necesita un valor de clave de partición.",
    "options": [
-    "Los filtros no cortan el costo de lectura",
-    "Es más barato que una Query",
-    "Necesita un valor clave de partición",
-    "Lee cada elemento en la tabla",
-    "Devuelve los elementos en orden clave de tipo"
+    "Los filtros no reducen el costo de lectura",
+    "Es más barata que Query",
+    "Necesita un valor de clave de partición",
+    "Lee cada elemento de la tabla",
+    "Devuelve los elementos ordenados por clave de ordenación"
    ]
   },
   "AWSDVA-D-075": {
-   "stem": "¿Qué dos declaraciones sobre las URLs presignadas por S3 son verdaderas? (Elija dos.)",
-   "explanation": "Una URL presignada actúa con los derechos del firmante para un objeto y operación, y puede ser reutilizada hasta que expire. La persona que lo usa no necesita credenciales de AWS.",
+   "stem": "¿Qué dos afirmaciones sobre las URL prefirmadas de S3 son ciertas? (Elige dos).",
+   "explanation": "Una URL prefirmada actúa con los permisos del firmante para un objeto y una operación y puede reutilizarse hasta que caduque. La persona que la usa no necesita credenciales de AWS.",
    "options": [
-    "Necesitan que el usuario se registre",
-    "Permiten un uso único",
-    "Ellos otorgan acceso al bucket",
-    "Trabajan hasta que caducan",
+    "Requieren que el usuario inicie sesión",
+    "Solo se pueden usar una vez",
+    "Conceden acceso al bucket",
+    "Funcionan hasta que caducan",
     "Llevan los permisos del firmante"
    ]
   },
   "AWSDVA-D-076": {
    "stem": "¿Qué dos pueden limitar quién puede leer atributos sensibles en DynamoDB? (Elija dos.)",
-   "explanation": "Las condiciones de IAM pueden restringir los elementos y atributos, y la encriptación lado cliente mantiene los valores inalcanzables sin la clave. La capacidad y la replicación no controlan el acceso.",
+   "explanation": "Las condiciones de IAM pueden restringir elementos y atributos, y el cifrado del lado del cliente mantiene los valores ilegibles sin la clave. La capacidad y la replicación no controlan el acceso.",
    "options": [
-    "Condiciones de IAM de grano fino",
-    "Encriptación de atributos lado cliente",
-    "Atributo TTL",
+    "Condiciones de IAM de acceso detallado",
+    "Cifrado de atributos del lado del cliente",
+    "Un atributo TTL",
     "Más capacidad de lectura",
-    "Cuadros mundiales"
+    "Tablas globales"
    ]
   },
   "AWSDVA-D-077": {
    "stem": "¿Qué dos ayudan a asegurar las acciones de un agente de inteligencia artificial? (Elija dos.)",
-   "explanation": "Autorizar cada llamada de herramienta y exigir la aprobación humana para acciones sensibles mantiene un agente dentro de límites. Una clave de administración compartida da cada herramienta cada derecho.",
+   "explanation": "Autorizar cada llamada a una herramienta y exigir aprobación humana para acciones sensibles mantiene al agente dentro de los límites. Una clave de administrador compartida concede todos los permisos a cada herramienta.",
    "options": [
-    "Una clave de administración compartida para todas sus herramientas",
-    "Aprobación para acciones de alto impacto",
-    "Puntos finales de herramientas públicas",
-    "Reglas de autorización de un solo instrumento",
-    "Memoria de agente ilimitado"
+    "Una clave de administrador compartida para todas sus herramientas",
+    "Aprobación de acciones de alto impacto",
+    "Puntos de conexión públicos de las herramientas",
+    "Reglas de autorización por herramienta",
+    "Memoria ilimitada del agente"
    ]
   },
   "AWSDVA-D-078": {
-   "stem": "¿Qué dos pueden soportar una dependencia externa de HTTP durante las pruebas? (Elija dos.)",
-   "explanation": "Una integración de mock devuelve respuestas fijas sin backend, y un problema reemplaza al cliente dentro de las pruebas de unidad. Las otras opciones no simulan un servicio.",
+   "stem": "¿Qué dos opciones pueden sustituir a una dependencia HTTP externa durante las pruebas? (Elige dos).",
+   "explanation": "Una integración simulada devuelve respuestas fijas sin backend y un stub sustituye al cliente en las pruebas unitarias. Las otras opciones no simulan un servicio.",
    "options": [
-    "Concurrencia prevista",
+    "Concurrencia aprovisionada",
     "Política de ciclo de vida de ECR",
-    "Un cliente aturdido en pruebas de unidad",
-    "Un alias de clave de KMS",
-    "Integración de la plataforma API Gateway"
+    "Cliente simulado (stub) en pruebas unitarias",
+    "Alias de una clave de KMS",
+    "Integración simulada (mock) de API Gateway"
    ]
   },
   "AWSDVA-D-079": {
-   "stem": "¿Qué dos ayudan a deshacer una mala liberación de Lambda rápidamente? (Elija dos.)",
-   "explanation": "Los calzoncillos que usan un alias se mueven tan pronto como apuntan en la versión anterior, y CodeDeploy puede volver a rodar en una alarma. Retirar la función es lento y pierde historia.",
+   "stem": "¿Qué dos opciones ayudan a revertir rápidamente una versión defectuosa de Lambda? (Elige dos).",
+   "explanation": "Quienes llaman mediante un alias vuelven a la versión anterior en cuanto el alias apunta a ella, y CodeDeploy puede revertir el despliegue al activarse una alarma. Volver a crear la función es lento y pierde el historial.",
    "options": [
-    "Eliminar y recrear la función",
-    "Retroceso CodeDeploy basado en alarma",
-    "Apunte el alias en la versión anterior",
+    "Eliminar y volver a crear la función",
+    "Reversión de CodeDeploy basada en una alarma",
+    "Apuntar el alias a la versión anterior",
     "Limpiar la carpeta /tmp",
     "Aumentar la memoria de la función"
    ]
   },
   "AWSDVA-D-080": {
    "stem": "¿Qué dos describen una anotación X-Ray? (Elija dos.)",
-   "explanation": "Las anotaciones son pares simples de valor clave que índices X-Ray para buscar. Metadatos es para valores más grandes que no necesitan ser buscados.",
+   "explanation": "Las anotaciones son pares clave-valor sencillos que X-Ray indexa para las búsquedas. Los metadatos sirven para valores mayores que no se necesitan buscar.",
    "options": [
-    "Un par de valor clave en un segmento",
-    "Indización para las expresiones de filtro",
+    "Un par clave-valor en un segmento",
+    "Indexado para expresiones de filtro",
     "Almacena objetos y listas grandes",
-    "Enviado sólo a CloudTrail",
-    "Nunca se puede buscar en rastros"
+    "Se envía solo a CloudTrail",
+    "Nunca se puede buscar en trazas"
    ]
   },
   "AWSDVA-D-081": {
-   "stem": "¿Qué dos costos de solicitud de SQS más bajos para un consumidor ocupado? (Elija dos.)",
-   "explanation": "Recibir y borrar en lotes maneja más mensajes por petición. Retención y temporizadores cambian de almacenamiento y entrega, no el número de llamadas.",
+   "stem": "¿Qué dos opciones reducen los costos de solicitudes de SQS de un consumidor con mucho trabajo? (Elige dos).",
+   "explanation": "Recibir y eliminar por lotes permite procesar más mensajes por solicitud. La retención y los temporizadores cambian el almacenamiento y la entrega, no el número de llamadas.",
    "options": [
     "DeleteMessageBatch después del trabajo",
     "Retención de mensajes más cortos",
@@ -2136,13 +2136,13 @@
    ]
   },
   "AWSDVA-D-082": {
-   "stem": "Varios clientes retratan una llamada fallida exactamente a los mismos intervalos y siguen colliding. ¿Qué arregla esto?",
-   "explanation": "Jitter aleatoriza la espera de cada cliente así que las retries se extendieron en lugar de llegar juntos. Un retraso fijo los mantiene en paso.",
+   "stem": "Varios clientes reintentan una llamada fallida exactamente a los mismos intervalos y siguen coincidiendo. ¿Qué lo soluciona?",
+   "explanation": "El jitter hace aleatorio el tiempo de espera de cada cliente para que los reintentos se distribuyan en vez de llegar juntos. Un retraso fijo los mantiene sincronizados.",
    "options": [
-    "Retroceder sin demora",
-    "Bajar el tiempo de SDK",
-    "Use un retraso corto fijo",
-    "Añadir aleatorio para esperar"
+    "Reintentar sin retraso",
+    "Reducir el tiempo de espera del SDK",
+    "Usar un retraso breve fijo",
+    "Añadir una variación aleatoria (jitter) a las esperas"
    ]
   }
  },

@@ -2,6 +2,9 @@
 import { Question } from "@/types";
 import questions from "@/data/esthetician-mn-questions.json";
 import es from "@/i18n/esthetician-mn/es.json";
+import national from "@/data/universal/shared/esthetician-questions.json";
+import list from "@/data/universal/esthetician-mn.json";
+import { withUniversal } from "@/lib/stateUniversal";
 import { registerExamBanks } from "@/lib/examData";
 
-registerExamBanks({ "esthetician-mn": questions as Question[] }, { "esthetician-mn": { es } });
+registerExamBanks({ "esthetician-mn": withUniversal(questions as Question[], national as Question[], list, "MN", {"state":"ESTHMN-","national":"ESTH-"}) }, { "esthetician-mn": { es } });

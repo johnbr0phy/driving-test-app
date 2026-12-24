@@ -29,3 +29,12 @@ The full barber licence has a different examination from the restricted licence.
 ## Sources and state mapping
 
 The [item references](../../tools/barber/states/barber-fl/sources.md) document the source material. Of 100 practice questions, 55 use national sources with state-specific overrides and 45 are new. The [editable rows](../../tools/barber/states/fl.json) identify the original items. Rebuild with `python3 -I tools/statefamily/build.py barber`.
+
+## Questions added from other state banks
+
+`data/universal/barber-fl.json` lists 100 general questions of 31 other state banks (barber, cosmetology, esthetician and nail technician) by ID, which
+brings the practice bank to 200. The counts above are for the 100 questions of the full-length
+practice exam, which stays as it was: the added questions (IDs `BARBERFL-X...`) are in the training
+sets and in the three short tests, which split all 200. Each one keeps the evidence and
+difficulty record of the bank it comes from. The independent state-fit review of the list is
+recorded in its `review` field; while that is null the list is unreviewed.

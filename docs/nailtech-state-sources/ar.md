@@ -38,3 +38,12 @@ The statute and the rules disagree on two points. The rules give a lifetime lice
 The rules are cited from the marked copy filed with the Legislative Council in August 2024 (in force from September 5, 2024), because the online Code of Arkansas Rules prints a changing date. That copy shows struck text beside new text. Each page quoted was viewed as an image to confirm the words are not struck, and the provisions were compared with 17 CAR Part 54 online on 2026-12-22.
 
 Review the [item references](../../tools/nailtech/states/nailtech-ar/sources.md) and [editable rows](../../tools/nailtech/states/ar.json). Rebuild with `python3 -I tools/statefamily/build.py nailtech`.
+
+## Questions added from other state banks
+
+`data/universal/nailtech-ar.json` lists 85 general questions of 35 other state banks (barber, cosmetology, esthetician and nail technician) by ID, which
+brings the practice bank to 200. The counts above are for the 115 questions of the full-length
+practice exam, which stays as it was: the added questions (IDs `NAILAR-X...`) are in the training
+sets and in the three short tests, which split all 200. Each one keeps the evidence and
+difficulty record of the bank it comes from. The independent state-fit review of the list is
+recorded in its `review` field; while that is null the list is unreviewed.

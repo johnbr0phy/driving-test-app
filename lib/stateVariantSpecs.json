@@ -7862,13 +7862,25 @@
         "psiRemove": 8,
         "psiNails": 8
       },
+      "bank": {
+        "psiSafety": 55,
+        "psiConsult": 39,
+        "psiStyle": 4,
+        "psiCut": 6,
+        "psiColor": 21,
+        "psiTexture": 25,
+        "psiSkin": 8,
+        "psiLash": 8,
+        "psiRemove": 17,
+        "psiNails": 17
+      },
       "vendor": "PSI",
       "sourceLine": "Based on the April 2026 PSI Cosmetologist outline and California Board of Barbering and Cosmetology guidance. Independent practice, unaffiliated with PSI or the Board.",
       "passLine": "PSI uses a competency standard and does not publish a fixed passing percentage.",
       "trainingCovers": "safety, client analysis, styling, cutting, haircolor, texture, skin care, lashes, hair removal and nails",
       "heroLead": "Study by topic or take a 100-question practice exam. The real exam allows 120 minutes and adds 10 unscored questions.",
       "testsHeading": "Full practice exam with 100 questions",
-      "note": "California Cosmetologist, PSI Candidate Information Bulletin, April 2026, 100 scored plus 10 unscored in 120 minutes. Practice matches the scored topic counts and omits pretest items. 87 shared items and 13 items written for this form. Practice reports raw scores because PSI publishes no fixed passing percentage."
+      "note": "California Cosmetologist, PSI Candidate Information Bulletin, April 2026, 100 scored plus 10 unscored in 120 minutes. Practice matches the scored topic counts and omits pretest items. 87 shared items and 13 items written for this form. Practice reports raw scores because PSI publishes no fixed passing percentage. The bank holds 200 questions since Dec 24 2026: the form plus 100 from other state banks of the beauty families, listed by ID in data/universal/cosmetology-ca.json. Dashboard: four training sets (55, 49, 46 and 50 questions), three short tests that split the bank and the full exam, 8 steps."
     },
     {
       "code": "TX",
@@ -7885,6 +7897,13 @@
         "txHair": 40,
         "txNails": 6,
         "txSkin": 6
+      },
+      "bank": {
+        "txLaw": 20,
+        "txInfection": 53,
+        "txHair": 65,
+        "txNails": 31,
+        "txSkin": 31
       },
       "vendor": "PSI",
       "sourceLine": "Based on the Texas Department of Licensing and Regulation rules and the PSI Cosmetology Operator written exam outline dated November 30, 2026. Independent practice, unaffiliated with TDLR or PSI.",
@@ -7912,7 +7931,7 @@
       },
       "heroLead": "The Texas written exam allows 120 minutes for 100 scored questions and 10 more minutes for 10 unscored questions. Practice covers the scored topics.",
       "testsHeading": "Full practice exam with 100 questions",
-      "note": "Texas Cosmetology Operator, PSI bulletin 703, November 30, 2026. 68 adapted national items and 32 new items. Written practice only, excluding the 10 unscored items."
+      "note": "Texas Cosmetology Operator, PSI bulletin 703, November 30, 2026. 68 adapted national items and 32 new items. Written practice only, excluding the 10 unscored items. The bank holds 200 questions since Dec 24 2026: the form plus 100 from other state banks of the beauty families, listed by ID in data/universal/cosmetology-tx.json. Dashboard: four training sets (20, 53, 65 and 62 questions, the third and fourth in two parts), three short tests that split the bank and the full exam, 10 steps."
     },
     {
       "code": "PA",
@@ -7935,6 +7954,19 @@
         "paRelaxing": 12,
         "paSkin": 5,
         "paNails": 6
+      },
+      "bank": {
+        "paLaw": 10,
+        "paSafety": 50,
+        "paTrichology": 10,
+        "paShampoo": 6,
+        "paStyling": 10,
+        "paCutting": 18,
+        "paColor": 29,
+        "paWaving": 20,
+        "paRelaxing": 25,
+        "paSkin": 10,
+        "paNails": 12
       },
       "vendor": "Pearson VUE",
       "sourceLine": "Based on the Pennsylvania State Board of Cosmetology exam materials and the November 2026 outline. Independent practice, unaffiliated with the board or Pearson VUE.",
@@ -7968,7 +8000,7 @@
       },
       "heroLead": "110 scored questions cover 100 general questions and 10 Pennsylvania law questions. The real exam also includes 25 unscored questions.",
       "testsHeading": "Full practice exam with 110 questions",
-      "note": "Pennsylvania Cosmetologist, November 2026. 72 adapted national items and 38 new items. Written practice only.",
+      "note": "Pennsylvania Cosmetologist, November 2026. 72 adapted national items and 38 new items. Written practice only. The bank holds 200 questions since Dec 24 2026: the form plus 90 from other state banks of the beauty families, listed by ID in data/universal/cosmetology-pa.json. Dashboard: four training sets (60, 44, 49 and 47 questions), three short tests that split the bank and the full exam, 8 steps.",
       "passLine": "Practice shows raw scores. The real exam requires a scaled score of 75."
     },
     {
@@ -7991,6 +8023,18 @@
         "flCare": 3,
         "flStyling": 8,
         "flCutting": 7
+      },
+      "bank": {
+        "flSafety": 34,
+        "flClients": 25,
+        "flFacials": 16,
+        "flNails": 16,
+        "flLaw": 7,
+        "flColor": 39,
+        "flTexture": 34,
+        "flCare": 5,
+        "flStyling": 13,
+        "flCutting": 11
       },
       "vendor": "Pearson VUE",
       "sourceLine": "Based on the Florida Department of Business and Professional Regulation exam materials and the February 2026 outline. Independent practice, unaffiliated with the board or Pearson VUE.",
@@ -8023,7 +8067,7 @@
       },
       "heroLead": "Practice Written Theory and Written Clinical separately. Each paper has 65 questions and a 90-minute timer.",
       "testsHeading": "Combined practice with 130 questions",
-      "note": "Florida Cosmetology, February 2026. 51 adapted national items and 79 new items. Written practice only.",
+      "note": "Florida Cosmetology, February 2026. 51 adapted national items and 79 new items. Written practice only. The bank holds 200 questions since Dec 24 2026: the form plus 70 from other state banks of the beauty families, listed by ID in data/universal/cosmetology-fl.json. Dashboard: four training sets (59, 39, 73 and 29 questions, the third in two parts), three short tests that split the bank, two papers and the combined test, 11 steps.",
       "passLine": "Practice shows raw scores. Each paper requires a scaled score of 75.",
       "statePapers": [
         {
@@ -8071,6 +8115,18 @@
         "psiRemove": 8,
         "psiNails": 8
       },
+      "bank": {
+        "psiSafety": 55,
+        "psiConsult": 39,
+        "psiStyle": 4,
+        "psiCut": 6,
+        "psiColor": 21,
+        "psiTexture": 25,
+        "psiSkin": 8,
+        "psiLash": 8,
+        "psiRemove": 17,
+        "psiNails": 17
+      },
       "vendor": "PSI",
       "sourceLine": "Based on the PSI Maryland Cosmetology Test Taker Guide (v1.1, effective July 8, 2026) and Maryland State Board of Cosmetologists rules. Independent practice, unaffiliated with PSI or the Board.",
       "trainingCovers": "safety, client analysis, styling, cutting, haircolor, texture, skin care, lashes, hair removal and nails",
@@ -8102,7 +8158,7 @@
       },
       "heroLead": "Study by topic or take a 100-question practice exam. The real theory test allows 120 minutes and adds 10 unscored questions.",
       "testsHeading": "Full practice exam with 100 questions",
-      "note": "Maryland Cosmetologist, PSI Test Taker Guide v1.1 effective July 8, 2026: 100 scored plus 10 unscored in 120 minutes, pass at 75%, no state law section. Practice matches the scored topic counts and omits unscored items and the practical test. 49 shared items and 51 items written for this form. Dashboard: four training sets, three short tests and the full exam (eight steps)."
+      "note": "Maryland Cosmetologist, PSI Test Taker Guide v1.1 effective July 8, 2026: 100 scored plus 10 unscored in 120 minutes, pass at 75%, no state law section. Practice matches the scored topic counts and omits unscored items and the practical test. 49 shared items and 51 items written for this form. The bank holds 200 questions since Dec 24 2026: the form plus 100 from other state banks of the beauty families, listed by ID in data/universal/cosmetology-md.json. Dashboard: four training sets (55, 49, 46 and 50 questions), three short tests that split the bank and the full exam, 8 steps."
     },
     {
       "code": "OH",
@@ -8121,6 +8177,15 @@
         "ohNails": 7,
         "ohSkin": 7,
         "ohHair": 22
+      },
+      "bank": {
+        "ohInfection": 48,
+        "ohChemistry": 10,
+        "ohTools": 16,
+        "ohAnatomy": 52,
+        "ohNails": 14,
+        "ohSkin": 15,
+        "ohHair": 45
       },
       "vendor": "Ohio State Cosmetology and Barber Board",
       "sourceLine": "Based on the Ohio State Cosmetology and Barber Board Cosmetology Theory Testing Information Packet (9/2025 revision), Ohio Revised Code Chapter 4713 and Ohio Administrative Code 4713. Independent practice, unaffiliated with the board.",
@@ -8151,7 +8216,7 @@
       },
       "heroLead": "Study by topic or take a 100-question practice exam. The real exam has 100 multiple choice questions in 90 minutes.",
       "testsHeading": "Full practice exam with 100 questions",
-      "note": "Ohio Cosmetology Theory, board Testing Information Packet, 9/2025 revision: 100 questions in 90 minutes, seven subject areas, no vendor. 37 reused national items (10 reworded) and 63 new items, 20 of them from ORC Chapter 4713 and OAC 4713. Written practice only. Raw scores because no numeric pass mark is published. Dashboard: four training sets, three short tests and the full exam (eight steps).",
+      "note": "Ohio Cosmetology Theory, board Testing Information Packet, 9/2025 revision: 100 questions in 90 minutes, seven subject areas, no vendor. 37 reused national items (10 reworded) and 63 new items, 20 of them from ORC Chapter 4713 and OAC 4713. Written practice only. Raw scores because no numeric pass mark is published. The bank holds 200 questions since Dec 24 2026: the form plus 100 from other state banks of the beauty families, listed by ID in data/universal/cosmetology-oh.json. Dashboard: four training sets (48, 26, 52 and 74 questions, the fourth in two parts), three short tests that split the bank and the full exam, 9 steps.",
       "categoryLabels": {
         "ohInfection": "Infection Control & Safety",
         "ohChemistry": "Product Knowledge & Chemistry",
@@ -8177,6 +8242,13 @@
         "vaHair": 45,
         "vaSkin": 10,
         "vaNails": 10
+      },
+      "bank": {
+        "vaLaw": 10,
+        "vaScience": 60,
+        "vaHair": 70,
+        "vaSkin": 30,
+        "vaNails": 30
       },
       "vendor": "Prov",
       "sourceLine": "Based on the Virginia Board for Barbers and Cosmetology regulations (18VAC41-20) and the Prov Candidate Information Bulletin revised December 21, 2026. Independent practice, unaffiliated with the Board, NIC or Prov.",
@@ -8204,7 +8276,7 @@
       },
       "heroLead": "110 scored questions cover 100 national theory questions and 10 Virginia law questions. The real exam allows 90 minutes and adds 10 unscored pilot questions.",
       "testsHeading": "Full practice exam with 110 questions",
-      "note": "Virginia Cosmetology written exam, Prov Candidate Information Bulletin VA CIB 2026.12.21 (effective October 31, 2026, revised December 21, 2026): 120 questions, 10 unscored pilot items, 90 minutes, passing score 75. Practice matches the 110 scored topic counts (Scientific Concepts 35, Hair 45, Skin 10, Nails 10, State Law 10). 22 national items and 88 items written for this form. Written practice only.",
+      "note": "Virginia Cosmetology written exam, Prov Candidate Information Bulletin VA CIB 2026.12.21 (effective October 31, 2026, revised December 21, 2026): 120 questions, 10 unscored pilot items, 90 minutes, passing score 75. Practice matches the 110 scored topic counts (Scientific Concepts 35, Hair 45, Skin 10, Nails 10, State Law 10). 22 national items and 88 items written for this form. Written practice only. The bank holds 200 questions since Dec 24 2026: the form plus 90 from other state banks of the beauty families, listed by ID in data/universal/cosmetology-va.json. Dashboard: four training sets (10, 60, 70 and 60 questions, the third in two parts), three short tests that split the bank and the full exam, 9 steps.",
       "passLine": "Practice shows raw scores. The real exam requires a passing score of 75.",
       "categoryLabels": {
         "vaLaw": "Virginia State Law",
@@ -8234,6 +8306,18 @@
         "psiLash": 4,
         "psiRemove": 8,
         "psiNails": 8
+      },
+      "bank": {
+        "psiSafety": 55,
+        "psiConsult": 39,
+        "psiStyle": 4,
+        "psiCut": 6,
+        "psiColor": 21,
+        "psiTexture": 25,
+        "psiSkin": 8,
+        "psiLash": 8,
+        "psiRemove": 17,
+        "psiNails": 17
       },
       "vendor": "PSI",
       "sourceLine": "Based on the PSI Michigan Cosmetology outline effective May 20, 2026 and the Michigan Cosmetology General Rules. Independent practice, unaffiliated with PSI or the Michigan Board of Cosmetology.",
@@ -8266,7 +8350,7 @@
       },
       "heroLead": "Study by topic or take a 100-question practice exam. The real exam allows 120 minutes and adds 10 unscored questions.",
       "testsHeading": "Full practice exam with 100 questions",
-      "note": "Michigan Cosmetology, PSI Test Taker Guide, COSMETOLOGY v1.2 effective 5/20/26, 100 scored plus 10 unscored in 120 minutes, pass 70 of 100. Practice matches the scored topic counts and omits unscored items and the practical test. 39 shared items and 61 items written for this form, most from the Michigan Cosmetology General Rules (R 338.2101 to R 338.2195). Dashboard: 4 training sets plus 3 short tests and the full exam, 8 steps."
+      "note": "Michigan Cosmetology, PSI Test Taker Guide, COSMETOLOGY v1.2 effective 5/20/26, 100 scored plus 10 unscored in 120 minutes, pass 70 of 100. Practice matches the scored topic counts and omits unscored items and the practical test. 39 shared items and 61 items written for this form, most from the Michigan Cosmetology General Rules (R 338.2101 to R 338.2195). The bank holds 200 questions since Dec 24 2026: the form plus 100 from other state banks of the beauty families, listed by ID in data/universal/cosmetology-mi.json. Dashboard: four training sets (55, 49, 46 and 50 questions), three short tests that split the bank and the full exam, 8 steps."
     },
     {
       "code": "CO",
@@ -8288,6 +8372,18 @@
         "psiLash": 4,
         "psiRemove": 8,
         "psiNails": 8
+      },
+      "bank": {
+        "psiSafety": 55,
+        "psiConsult": 39,
+        "psiStyle": 4,
+        "psiCut": 6,
+        "psiColor": 21,
+        "psiTexture": 25,
+        "psiSkin": 8,
+        "psiLash": 8,
+        "psiRemove": 17,
+        "psiNails": 17
       },
       "vendor": "PSI",
       "sourceLine": "Based on the June 2026 PSI Colorado Cosmetology Test Taker Guide and the Colorado Office of Barber and Cosmetology Licensure rules. Independent practice, unaffiliated with PSI or the Office.",
@@ -8320,7 +8416,7 @@
       },
       "heroLead": "Study by topic or take a 100-question practice exam. The real exam allows 120 minutes and adds 10 unscored questions.",
       "testsHeading": "Full practice exam with 100 questions",
-      "note": "Colorado Cosmetologist, PSI National Cosmetology Theory, Colorado Cosmetology Test Taker Guide v1.6 effective 6/23/2026, 100 scored plus 10 unscored in 120 minutes, 70% to pass. No Colorado law section. Practice matches the scored topic counts and omits unscored items. 53 shared items and 47 items written for this form, 19 of them on 4 CCR 731-1. Dashboard: four training sets (30, 24, 22 and 24 questions), three short tests and the full exam, eight steps."
+      "note": "Colorado Cosmetologist, PSI National Cosmetology Theory, Colorado Cosmetology Test Taker Guide v1.6 effective 6/23/2026, 100 scored plus 10 unscored in 120 minutes, 70% to pass. No Colorado law section. Practice matches the scored topic counts and omits unscored items. 53 shared items and 47 items written for this form, 19 of them on 4 CCR 731-1. The bank holds 200 questions since Dec 24 2026: the form plus 100 from other state banks of the beauty families, listed by ID in data/universal/cosmetology-co.json. Dashboard: four training sets (55, 49, 46 and 50 questions), three short tests that split the bank and the full exam, 8 steps."
     },
     {
       "code": "NJ",
@@ -8336,6 +8432,14 @@
         "njHair": 45,
         "njSkin": 10,
         "njNails": 10,
+        "njBarber": 5,
+        "njLaw": 5
+      },
+      "bank": {
+        "njScience": 55,
+        "njHair": 60,
+        "njSkin": 38,
+        "njNails": 37,
         "njBarber": 5,
         "njLaw": 5
       },
@@ -8374,7 +8478,7 @@
       },
       "heroLead": "Study by topic or take a 110-question practice exam. The real theory test allows 120 minutes and adds 10 unscored questions.",
       "testsHeading": "Full practice exam with 110 questions",
-      "note": "New Jersey Cosmetologist-Hair Stylist, NIC theory bulletin effective December 1, 2026: 110 scored plus 10 unscored in 120 minutes, pass at 75% (N.J.A.C. 13:28-1.2). Practice matches the scored topic counts and omits unscored items and the practical test. Not the beautician exam. 10 shared items and 100 items written for this form. Dashboard: four training sets, three short tests and the full exam (eight steps)."
+      "note": "New Jersey Cosmetologist-Hair Stylist, NIC theory bulletin effective December 1, 2026: 110 scored plus 10 unscored in 120 minutes, pass at 75% (N.J.A.C. 13:28-1.2). Practice matches the scored topic counts and omits unscored items and the practical test. Not the beautician exam. 10 shared items and 100 items written for this form. The bank holds 200 questions since Dec 24 2026: the form plus 90 from other state banks of the beauty families, listed by ID in data/universal/cosmetology-nj.json. Dashboard: four training sets (60, 60, 38 and 42 questions), three short tests that split the bank and the full exam, 8 steps."
     },
     {
       "code": "MN",
@@ -8396,6 +8500,33 @@
         "mnTexture": 11,
         "mnEsthetics": 8,
         "mnNails": 8,
+        "mnGeneral": 4,
+        "mnLicensing": 8,
+        "mnPractice": 14,
+        "mnEnforcement": 4,
+        "mnpSafety": 9,
+        "mnpShampoo": 7,
+        "mnpStyling": 6,
+        "mnpColor": 8,
+        "mnpWaving": 4,
+        "mnpRelaxing": 4,
+        "mnpCutting": 8,
+        "mnpSkin": 5,
+        "mnpRemoval": 3,
+        "mnpNails": 4,
+        "mnpEnhance": 2
+      },
+      "bank": {
+        "mnSafety": 27,
+        "mnClients": 4,
+        "mnAnatomy": 9,
+        "mnShampoo": 6,
+        "mnStyling": 8,
+        "mnCutting": 13,
+        "mnColor": 13,
+        "mnTexture": 12,
+        "mnEsthetics": 9,
+        "mnNails": 9,
         "mnGeneral": 4,
         "mnLicensing": 8,
         "mnPractice": 14,
@@ -8489,7 +8620,7 @@
       },
       "heroLead": "Practice General Theory, State and Written Practical separately, with 100, 30 and 60 questions, or take all three together.",
       "testsHeading": "Combined practice with 190 questions",
-      "note": "Minnesota Cosmetologist, PSI bulletin effective 12/15/2026. General Theory 100 scored in 2 hours, State 30 in 1 hour, Written Practical 60 in 2 hours, 75% on each. Practice omits the 20 unscored items. 20 adapted national items and 170 new items. Dashboard: five training sets (30, 46, 45, 39 and 30 questions), three short tests, three papers and the combined test, twelve steps.",
+      "note": "Minnesota Cosmetologist, PSI bulletin effective 12/15/2026. General Theory 100 scored in 2 hours, State 30 in 1 hour, Written Practical 60 in 2 hours, 75% on each. Practice omits the 20 unscored items. 20 adapted national items and 170 new items. The bank holds 200 questions since Dec 24 2026: the form plus 10 from other state banks of the beauty families, listed by ID in data/universal/cosmetology-mn.json. Dashboard: five training sets (30, 49, 48, 41 and 32 questions), three short tests that split the bank, three papers and the combined test, 12 steps.",
       "statePapers": [
         {
           "label": "General Theory",
@@ -8557,6 +8688,18 @@
         "psiRemove": 8,
         "psiNails": 8
       },
+      "bank": {
+        "psiSafety": 54,
+        "psiConsult": 39,
+        "psiStyle": 4,
+        "psiCut": 6,
+        "psiColor": 21,
+        "psiTexture": 25,
+        "psiSkin": 9,
+        "psiLash": 8,
+        "psiRemove": 17,
+        "psiNails": 17
+      },
       "vendor": "PSI",
       "sourceLine": "Based on the September 2026 PSI Kentucky Cosmetology Test Taker Guide and the Kentucky Board of Cosmetology rules. Independent practice, unaffiliated with PSI or the Board.",
       "trainingCovers": "safety, client analysis, styling, cutting, haircolor, texture, skin care, lashes, hair removal and nails",
@@ -8588,7 +8731,7 @@
       },
       "heroLead": "Study by topic or take a 100-question practice exam. The real exam allows 120 minutes and adds 10 unscored questions.",
       "testsHeading": "Full practice exam with 100 questions",
-      "note": "Kentucky Cosmetology, PSI National Master Cosmetology theory, Kentucky test taker guide V1.3 effective 9/8/2026, 100 scored plus 10 unscored in 120 minutes, 70% to pass. No Kentucky law section. Practice matches the scored topic counts and omits unscored items. 42 shared items and 58 items written for this form, 27 of them on Kentucky rules or statutes. Dashboard: four training sets (30, 24, 22 and 24 questions), three short tests and the full exam, eight steps."
+      "note": "Kentucky Cosmetology, PSI National Master Cosmetology theory, Kentucky test taker guide V1.3 effective 9/8/2026, 100 scored plus 10 unscored in 120 minutes, 70% to pass. No Kentucky law section. Practice matches the scored topic counts and omits unscored items. 42 shared items and 58 items written for this form, 27 of them on Kentucky rules or statutes. The bank holds 200 questions since Dec 24 2026: the form plus 100 from other state banks of the beauty families, listed by ID in data/universal/cosmetology-ky.json. Dashboard: four training sets (54, 49, 46 and 51 questions), three short tests that split the bank and the full exam, 8 steps."
     },
     {
       "code": "IN",
@@ -8610,6 +8753,19 @@
         "inRelaxing": 8,
         "inSkin": 5,
         "inNails": 5,
+        "inLaw": 10
+      },
+      "bank": {
+        "inSafety": 55,
+        "inTrichology": 8,
+        "inShampoo": 6,
+        "inStyling": 11,
+        "inCutting": 17,
+        "inColor": 41,
+        "inWaving": 14,
+        "inRelaxing": 17,
+        "inSkin": 11,
+        "inNails": 10,
         "inLaw": 10
       },
       "vendor": "PSI",
@@ -8644,7 +8800,7 @@
       },
       "heroLead": "Study by topic or take a 110-question practice exam: 100 general questions and 10 Indiana law questions. The real exam allows 120 minutes and adds 10 unscored questions.",
       "testsHeading": "Full practice exam with 110 questions",
-      "note": "Indiana Cosmetologist, PSI Candidate Information Bulletin, effective May 27, 2025: 100 general and 10 state scored items plus 10 experimental, 120 minutes, 75% to pass. Indiana's own outline, not NIC. 13 adapted national items and 97 new items. Recheck before release: on July 20, 2026 the board discussed replacing this exam with the PSI national exam; no adoption was found by December 22, 2026. The rules subcommittee for 820 IAC meets January 13, 2027. Category labels needed: inSafety Rules, regulations and safety, inTrichology Trichology, inShampoo Shampooing and scalp care, inStyling Hairstyling, inCutting Haircutting, inColor Haircoloring, bleaching and tinting, inWaving Permanent waving, inRelaxing Chemical straightening and relaxing, inSkin Esthetics, inNails Nail care, inLaw Indiana license law. Dashboard: four training sets, three short tests and the full exam (eight steps).",
+      "note": "Indiana Cosmetologist, PSI Candidate Information Bulletin, effective May 27, 2025: 100 general and 10 state scored items plus 10 experimental, 120 minutes, 75% to pass. Indiana's own outline, not NIC. 13 adapted national items and 97 new items. Recheck before release: on July 20, 2026 the board discussed replacing this exam with the PSI national exam; no adoption was found by December 22, 2026. The rules subcommittee for 820 IAC meets January 13, 2027. Category labels needed: inSafety Rules, regulations and safety, inTrichology Trichology, inShampoo Shampooing and scalp care, inStyling Hairstyling, inCutting Haircutting, inColor Haircoloring, bleaching and tinting, inWaving Permanent waving, inRelaxing Chemical straightening and relaxing, inSkin Esthetics, inNails Nail care, inLaw Indiana license law. The bank holds 200 questions since Dec 24 2026: the form plus 90 from other state banks of the beauty families, listed by ID in data/universal/cosmetology-in.json. Dashboard: four training sets (55, 49, 55 and 41 questions), three short tests that split the bank and the full exam, 8 steps.",
       "categoryLabels": {
         "inSafety": "Rules, Regulations & Safety",
         "inTrichology": "Trichology",
@@ -8680,6 +8836,18 @@
         "psiRemove": 8,
         "psiNails": 8
       },
+      "bank": {
+        "psiSafety": 55,
+        "psiConsult": 39,
+        "psiStyle": 4,
+        "psiCut": 6,
+        "psiColor": 21,
+        "psiTexture": 25,
+        "psiSkin": 8,
+        "psiLash": 8,
+        "psiRemove": 17,
+        "psiNails": 17
+      },
       "vendor": "PSI",
       "sourceLine": "Based on the May 2026 PSI Alabama Cosmetology Test Taker Guide and the Alabama Board of Cosmetology rules. Independent practice, unaffiliated with PSI or the Board.",
       "trainingCovers": "safety, client analysis, styling, cutting, haircolor, texture, skin care, lashes, hair removal and nails",
@@ -8711,7 +8879,7 @@
       },
       "heroLead": "Study by topic or take a 100-question practice exam. The real exam allows 120 minutes and adds 10 unscored questions.",
       "testsHeading": "Full practice exam with 100 questions",
-      "note": "Alabama Cosmetology, PSI National Cosmetology theory, Alabama test taker guide V1.0 effective 5/1/26, 100 scored plus 10 unscored in 120 minutes, 70% to pass. No Alabama law section. Practice matches the scored topic counts and omits unscored items. 33 shared items and 67 items written for this form, 13 of them on Alabama rules. Dashboard: four training sets (30, 24, 22 and 24 questions), three short tests and the full exam, eight steps."
+      "note": "Alabama Cosmetology, PSI National Cosmetology theory, Alabama test taker guide V1.0 effective 5/1/26, 100 scored plus 10 unscored in 120 minutes, 70% to pass. No Alabama law section. Practice matches the scored topic counts and omits unscored items. 33 shared items and 67 items written for this form, 13 of them on Alabama rules. The bank holds 200 questions since Dec 24 2026: the form plus 100 from other state banks of the beauty families, listed by ID in data/universal/cosmetology-al.json. Dashboard: four training sets (55, 49, 46 and 50 questions), three short tests that split the bank and the full exam, 8 steps."
     },
     {
       "code": "KS",
@@ -8731,6 +8899,16 @@
         "ksHair": 19,
         "ksNails": 4,
         "ksSkin": 4
+      },
+      "bank": {
+        "ksLaw": 25,
+        "ksSafety": 60,
+        "ksTools": 9,
+        "ksChem": 17,
+        "ksAnatomy": 9,
+        "ksHair": 44,
+        "ksNails": 18,
+        "ksSkin": 18
       },
       "vendor": "National Testing Network",
       "sourceLine": "Based on the National Testing Network Kansas content outline, Kansas statutes and rules, and open federal and textbook sources. Independent practice, unaffiliated with National Testing Network or the Kansas Board of Cosmetology.",
@@ -8761,7 +8939,7 @@
       },
       "heroLead": "Study by topic or take a 100-question practice exam. The real written theory exam allows 2 hours and adds 20 unscored questions.",
       "testsHeading": "Full practice exam with 100 questions",
-      "note": "Kansas Cosmetology Written Theory, National Testing Network bulletin revised September 2025: 100 scored plus 20 unscored in 2 hours, pass at 75%, 25 of the scored questions on Kansas law. Practice matches the scored topic counts and omits the unscored items and the separate Written Practical exam. 20 shared items and 80 items written for this form. Dashboard: four training sets, three short tests and the full exam (eight steps).",
+      "note": "Kansas Cosmetology Written Theory, National Testing Network bulletin revised September 2025: 100 scored plus 20 unscored in 2 hours, pass at 75%, 25 of the scored questions on Kansas law. Practice matches the scored topic counts and omits the unscored items and the separate Written Practical exam. 20 shared items and 80 items written for this form. The bank holds 200 questions since Dec 24 2026: the form plus 100 from other state banks of the beauty families, listed by ID in data/universal/cosmetology-ks.json. Dashboard: four training sets (25, 60, 53 and 62 questions, the fourth in two parts), three short tests that split the bank and the full exam, 9 steps.",
       "categoryLabels": {
         "ksLaw": "Kansas Laws & Regulations",
         "ksSafety": "Safety, Sanitation & Infection Control",
@@ -8789,6 +8967,13 @@
         "arSkin": 10,
         "arNails": 10
       },
+      "bank": {
+        "arLaw": 15,
+        "arScience": 60,
+        "arHair": 70,
+        "arSkin": 28,
+        "arNails": 27
+      },
       "vendor": "Prov",
       "sourceLine": "Based on the Arkansas cosmetology law (Ark. Code Title 17, Chapter 26), the Rules for Cosmetology and Body Art in Arkansas (17 CAR Part 54) and the Prov Candidate Information Bulletin revised December 21, 2026. Independent practice, unaffiliated with the Arkansas Department of Health, NIC or Prov.",
       "trainingCovers": "Arkansas law, scientific concepts, hair, skin and nails",
@@ -8815,7 +9000,7 @@
       },
       "heroLead": "115 scored questions cover 100 national theory questions and 15 Arkansas law questions. The real exam allows 100 minutes and adds 10 unscored pilot questions.",
       "testsHeading": "Full practice exam with 115 questions",
-      "note": "Arkansas Cosmetology written exam, Prov Candidate Information Bulletin AR CIB 2026.12.21 (effective October 31, 2026, revised December 21, 2026): 125 questions, 10 unscored pilot items, 100 minutes, passing score 70. Practice matches the 115 scored topic counts (Scientific Concepts 35, Hair 45, Skin 10, Nails 10, State Law 15). 7 national items and 108 items written for this form. Written practice only.",
+      "note": "Arkansas Cosmetology written exam, Prov Candidate Information Bulletin AR CIB 2026.12.21 (effective October 31, 2026, revised December 21, 2026): 125 questions, 10 unscored pilot items, 100 minutes, passing score 70. Practice matches the 115 scored topic counts (Scientific Concepts 35, Hair 45, Skin 10, Nails 10, State Law 15). 7 national items and 108 items written for this form. Written practice only. The bank holds 200 questions since Dec 24 2026: the form plus 85 from other state banks of the beauty families, listed by ID in data/universal/cosmetology-ar.json. Dashboard: four training sets (15, 60, 70 and 55 questions, the third in two parts), three short tests that split the bank and the full exam, 9 steps.",
       "passLine": "Practice shows raw scores. The real exam requires a passing score of 70.",
       "categoryLabels": {
         "arLaw": "Arkansas State Law",
@@ -8845,6 +9030,19 @@
         "nvRelaxing": 12,
         "nvSkin": 5,
         "nvNails": 6,
+        "nvLaw": 25
+      },
+      "bank": {
+        "nvSafety": 51,
+        "nvTrichology": 9,
+        "nvShampoo": 6,
+        "nvStyling": 9,
+        "nvCutting": 16,
+        "nvColor": 26,
+        "nvWaving": 16,
+        "nvRelaxing": 22,
+        "nvSkin": 9,
+        "nvNails": 11,
         "nvLaw": 25
       },
       "vendor": "Pearson VUE",
@@ -8905,7 +9103,7 @@
           ]
         }
       ],
-      "note": "Nevada Cosmetologist, Pearson VUE candidate handbook stamped rev 02/2026: theory test of 100 scored items plus 20 pretest, 2 hours, 75%; separate state law test of 25 scored items, 30 minutes, 75%. Nevada's own outline, not NIC. The outline gives ranges, and the counts are Tigertest's choice inside them. No outline is published for the law test. The practical exam is not modelled. 7 adapted national items and 118 new items. Category labels needed: nvSafety Rules, Regulations & Safety, nvTrichology Trichology, nvShampoo Shampoo & Scalp Analysis, nvStyling Styling, nvCutting Haircutting, nvColor Haircolor & Lightening, nvWaving Permanent Waving, nvRelaxing Chemical Straightening & Relaxing, nvSkin Esthetics, nvNails Nails, nvLaw Nevada State Law. Dashboard: four training sets, three short tests and the full exam (eight steps).",
+      "note": "Nevada Cosmetologist, Pearson VUE candidate handbook stamped rev 02/2026: theory test of 100 scored items plus 20 pretest, 2 hours, 75%; separate state law test of 25 scored items, 30 minutes, 75%. Nevada's own outline, not NIC. The outline gives ranges, and the counts are Tigertest's choice inside them. No outline is published for the law test. The practical exam is not modelled. 7 adapted national items and 118 new items. Category labels needed: nvSafety Rules, Regulations & Safety, nvTrichology Trichology, nvShampoo Shampoo & Scalp Analysis, nvStyling Styling, nvCutting Haircutting, nvColor Haircolor & Lightening, nvWaving Permanent Waving, nvRelaxing Chemical Straightening & Relaxing, nvSkin Esthetics, nvNails Nails, nvLaw Nevada State Law. The bank holds 200 questions since Dec 24 2026: the form plus 75 from other state banks of the beauty families, listed by ID in data/universal/cosmetology-nv.json. Dashboard: four training sets (25, 51, 66 and 58 questions, the third in two parts), three short tests that split the bank, two papers and the combined test, 11 steps.",
       "categoryLabels": {
         "nvSafety": "Rules, Regulations & Safety",
         "nvTrichology": "Trichology",
@@ -8941,6 +9139,18 @@
         "psiRemove": 8,
         "psiNails": 8
       },
+      "bank": {
+        "psiSafety": 54,
+        "psiConsult": 39,
+        "psiStyle": 4,
+        "psiCut": 6,
+        "psiColor": 21,
+        "psiTexture": 25,
+        "psiSkin": 9,
+        "psiLash": 8,
+        "psiRemove": 17,
+        "psiNails": 17
+      },
       "vendor": "PSI",
       "sourceLine": "Based on the January 2026 PSI Hawaii Cosmetology Test Taker Guide and Hawaii Revised Statutes chapter 439A. Independent practice, unaffiliated with PSI or the Board.",
       "trainingCovers": "safety, client analysis, styling, cutting, haircolor, texture, skin care, lashes, hair removal and nails",
@@ -8972,7 +9182,7 @@
       },
       "heroLead": "Study by topic or take a 100-question practice exam. The real exam allows 120 minutes and adds 10 unscored questions.",
       "testsHeading": "Full practice exam with 100 questions",
-      "note": "Hawaii Cosmetologist, PSI National Cosmetology Theory, Hawaii Cosmetology Test Taker Guide V1.0 effective 1/15/2026, 100 scored plus 10 unscored in 120 minutes, 75% to pass. No Hawaii law section. Practice matches the scored topic counts and omits unscored items. 23 shared items, all reworded, and 77 items written for this form. 10 items name Hawaii. Dashboard: four training sets (30, 24, 22 and 24 questions), three short tests and the full exam, eight steps.",
+      "note": "Hawaii Cosmetologist, PSI National Cosmetology Theory, Hawaii Cosmetology Test Taker Guide V1.0 effective 1/15/2026, 100 scored plus 10 unscored in 120 minutes, 75% to pass. No Hawaii law section. Practice matches the scored topic counts and omits unscored items. 23 shared items, all reworded, and 77 items written for this form. 10 items name Hawaii. The bank holds 200 questions since Dec 24 2026: the form plus 100 from other state banks of the beauty families, listed by ID in data/universal/cosmetology-hi.json. Dashboard: four training sets (54, 49, 46 and 51 questions), three short tests that split the bank and the full exam, 8 steps.",
       "categoryLabels": {
         "psiSafety": "Safety and Infection Control",
         "psiConsult": "Client Consultation and Hair, Skin, and Nail Analysis",
@@ -9005,13 +9215,21 @@
         "psiLash": 5,
         "psiRemove": 11
       },
+      "bank": {
+        "psiSafety": 60,
+        "psiConsult": 45,
+        "psiSkin": 42,
+        "psiMakeup": 13,
+        "psiLash": 12,
+        "psiRemove": 28
+      },
       "vendor": "PSI",
       "sourceLine": "Based on the April 2026 PSI Esthetician outline and California Board of Barbering and Cosmetology guidance. Independent practice, unaffiliated with PSI or the Board.",
       "passLine": "PSI uses a competency standard and does not publish a fixed passing percentage.",
       "trainingCovers": "safety, consultations, skin care, makeup, lashes, brows and hair removal",
       "heroLead": "Study by topic or take a 75-question practice exam. The real exam allows 90 minutes and adds 10 unscored questions.",
       "testsHeading": "Full practice exam with 75 questions",
-      "note": "California Esthetician, PSI Candidate Information Bulletin, April 2026, 75 scored plus 10 unscored in 90 minutes. Practice matches the scored topic counts and omits pretest items. 59 shared items and 16 items written for this form. Practice reports raw scores because PSI publishes no fixed passing percentage."
+      "note": "California Esthetician, PSI Candidate Information Bulletin, April 2026, 75 scored plus 10 unscored in 90 minutes. Practice matches the scored topic counts and omits pretest items. 59 shared items and 16 items written for this form. Practice reports raw scores because PSI publishes no fixed passing percentage. The bank holds 200 questions since Dec 24 2026: the form plus 125 from other state banks of the beauty families, listed by ID in data/universal/esthetician-ca.json. Dashboard: four training sets (60, 45, 55 and 40 questions), three short tests that split the bank and the full exam, 8 steps."
     },
     {
       "code": "TX",
@@ -9028,6 +9246,13 @@
         "txSkin": 12,
         "txFacials": 21,
         "txHairRemoval": 8
+      },
+      "bank": {
+        "txLaw": 15,
+        "txInfection": 56,
+        "txSkin": 48,
+        "txFacials": 58,
+        "txHairRemoval": 23
       },
       "vendor": "PSI",
       "sourceLine": "Based on the Texas Department of Licensing and Regulation rules and the PSI Esthetician written exam outline dated November 30, 2026. Independent practice, unaffiliated with TDLR or PSI.",
@@ -9055,7 +9280,7 @@
       },
       "heroLead": "The Texas written exam allows 105 minutes for 75 scored questions and 10 more minutes for 7 unscored questions. Practice covers the scored topics.",
       "testsHeading": "Full practice exam with 75 questions",
-      "note": "Texas Esthetician, PSI bulletin 715, November 30, 2026. 33 adapted national items and 42 new items. Written practice only, excluding the 7 unscored items."
+      "note": "Texas Esthetician, PSI bulletin 715, November 30, 2026. 33 adapted national items and 42 new items. Written practice only, excluding the 7 unscored items. The bank holds 200 questions since Dec 24 2026: the form plus 125 from other state banks of the beauty families, listed by ID in data/universal/esthetician-tx.json. Dashboard: four training sets (15, 56, 71 and 58 questions, the third in two parts), three short tests that split the bank and the full exam, 9 steps."
     },
     {
       "code": "PA",
@@ -9075,6 +9300,16 @@
         "paEstElectricity": 5,
         "paEstHairRemoval": 12,
         "paEstMakeup": 8
+      },
+      "bank": {
+        "paEstLaw": 10,
+        "paEstSafety": 40,
+        "paEstCare": 14,
+        "paEstSkin": 38,
+        "paEstFacials": 37,
+        "paEstElectricity": 13,
+        "paEstHairRemoval": 24,
+        "paEstMakeup": 24
       },
       "vendor": "Pearson VUE",
       "sourceLine": "Based on the Pennsylvania State Board of Cosmetology exam materials and the November 2026 outline. Independent practice, unaffiliated with the board or Pearson VUE.",
@@ -9105,7 +9340,7 @@
       },
       "heroLead": "85 scored questions cover 75 general questions and 10 Pennsylvania law questions. The real exam also includes 15 unscored questions.",
       "testsHeading": "Full practice exam with 85 questions",
-      "note": "Pennsylvania Esthetician, November 2026. 40 adapted national items and 45 new items. Written practice only.",
+      "note": "Pennsylvania Esthetician, November 2026. 40 adapted national items and 45 new items. Written practice only. The bank holds 200 questions since Dec 24 2026: the form plus 115 from other state banks of the beauty families, listed by ID in data/universal/esthetician-pa.json. Dashboard: four training sets (50, 52, 50 and 48 questions), three short tests that split the bank and the full exam, 8 steps.",
       "passLine": "Practice shows raw scores. The real exam requires a scaled score of 75."
     },
     {
@@ -9124,6 +9359,14 @@
         "psiMakeup": 2,
         "psiLash": 5,
         "psiRemove": 11
+      },
+      "bank": {
+        "psiSafety": 60,
+        "psiConsult": 55,
+        "psiSkin": 41,
+        "psiMakeup": 12,
+        "psiLash": 12,
+        "psiRemove": 20
       },
       "vendor": "PSI",
       "sourceLine": "Based on the PSI Maryland Esthetician Test Taker Guide (v1.1, effective July 8, 2026) and Maryland State Board of Cosmetologists rules. Independent practice, unaffiliated with PSI or the Board.",
@@ -9152,7 +9395,7 @@
       },
       "heroLead": "Study by topic or take a 75-question practice exam. The real theory test allows 90 minutes and adds 10 unscored questions.",
       "testsHeading": "Full practice exam with 75 questions",
-      "note": "Maryland Esthetician, PSI Test Taker Guide v1.1 effective July 8, 2026: 75 scored plus 10 unscored in 90 minutes, pass at 75%, no state law section. Practice matches the scored topic counts and omits unscored items and the practical test. 31 shared items and 44 items written for this form. Dashboard: four training sets, three short tests and the full exam (eight steps)."
+      "note": "Maryland Esthetician, PSI Test Taker Guide v1.1 effective July 8, 2026: 75 scored plus 10 unscored in 90 minutes, pass at 75%, no state law section. Practice matches the scored topic counts and omits unscored items and the practical test. 31 shared items and 44 items written for this form. The bank holds 200 questions since Dec 24 2026: the form plus 125 from other state banks of the beauty families, listed by ID in data/universal/esthetician-md.json. Dashboard: four training sets (60, 55, 53 and 32 questions), three short tests that split the bank and the full exam, 8 steps."
     },
     {
       "code": "MI",
@@ -9170,6 +9413,14 @@
         "psiMakeup": 2,
         "psiLash": 5,
         "psiRemove": 11
+      },
+      "bank": {
+        "psiSafety": 60,
+        "psiConsult": 53,
+        "psiSkin": 41,
+        "psiMakeup": 12,
+        "psiLash": 11,
+        "psiRemove": 23
       },
       "vendor": "PSI",
       "sourceLine": "Based on the PSI Michigan Esthetician outline effective May 20, 2026 and the Michigan Cosmetology General Rules. Independent practice, unaffiliated with PSI or the Michigan Board of Cosmetology.",
@@ -9199,7 +9450,7 @@
       },
       "heroLead": "Study by topic or take a 75-question practice exam. The real exam allows 90 minutes and adds 10 unscored questions.",
       "testsHeading": "Full practice exam with 75 questions",
-      "note": "Michigan Esthetician, PSI Test Taker Guide, ESTHETICIAN v1.2 effective 5/20/26, 75 scored plus 10 unscored in 90 minutes, pass 56 of 75. passPct 74 = ceil(0.74 x 75) = 56, the real line. Practice matches the scored topic counts (PSI percentages of 75 rounded as on the California form: 30, 14, 13, 2, 5, 11) and omits unscored items and the practical test. 29 shared items and 46 items written for this form, 22 of them from the Michigan Cosmetology General Rules (R 338.2101 to R 338.2195) and MCL 339.1210. Dashboard: 4 training sets plus 3 short tests and the full exam, 8 steps."
+      "note": "Michigan Esthetician, PSI Test Taker Guide, ESTHETICIAN v1.2 effective 5/20/26, 75 scored plus 10 unscored in 90 minutes, pass 56 of 75. passPct 74 = ceil(0.74 x 75) = 56, the real line. Practice matches the scored topic counts (PSI percentages of 75 rounded as on the California form: 30, 14, 13, 2, 5, 11) and omits unscored items and the practical test. 29 shared items and 46 items written for this form, 22 of them from the Michigan Cosmetology General Rules (R 338.2101 to R 338.2195) and MCL 339.1210. The bank holds 200 questions since Dec 24 2026: the form plus 125 from other state banks of the beauty families, listed by ID in data/universal/esthetician-mi.json. Dashboard: four training sets (60, 53, 53 and 34 questions), three short tests that split the bank and the full exam, 8 steps."
     },
     {
       "code": "CO",
@@ -9217,6 +9468,14 @@
         "psiMakeup": 2,
         "psiLash": 5,
         "psiRemove": 11
+      },
+      "bank": {
+        "psiSafety": 60,
+        "psiConsult": 47,
+        "psiSkin": 44,
+        "psiMakeup": 13,
+        "psiLash": 11,
+        "psiRemove": 25
       },
       "vendor": "PSI",
       "sourceLine": "Based on the August 2026 PSI Colorado Esthetician Test Taker Guide and the Colorado Office of Barber and Cosmetology Licensure rules. Independent practice, unaffiliated with PSI or the Office.",
@@ -9245,7 +9504,7 @@
       },
       "heroLead": "Study by topic or take a 75-question practice exam. The real exam allows 90 minutes and adds 10 unscored questions.",
       "testsHeading": "Full practice exam with 75 questions",
-      "note": "Colorado Esthetician, PSI National Esthetician Theory, Colorado Esthetician Test Taker Guide v1.6 effective 8/12/26, 75 scored plus 10 unscored in 90 minutes, 70% to pass. No Colorado law section. Practice matches the scored topic counts and omits unscored items. 31 shared items and 44 items written for this form, 35 of them on 4 CCR 731-1. Dashboard: four training sets (30, 14, 15 and 16 questions), three short tests and the full exam, eight steps."
+      "note": "Colorado Esthetician, PSI National Esthetician Theory, Colorado Esthetician Test Taker Guide v1.6 effective 8/12/26, 75 scored plus 10 unscored in 90 minutes, 70% to pass. No Colorado law section. Practice matches the scored topic counts and omits unscored items. 31 shared items and 44 items written for this form, 35 of them on 4 CCR 731-1. The bank holds 200 questions since Dec 24 2026: the form plus 125 from other state banks of the beauty families, listed by ID in data/universal/esthetician-co.json. Dashboard: four training sets (60, 47, 57 and 36 questions), three short tests that split the bank and the full exam, 8 steps."
     },
     {
       "code": "OH",
@@ -9262,6 +9521,13 @@
         "ohEstAnatomy": 15,
         "ohEstChemistry": 10,
         "ohEstTools": 10
+      },
+      "bank": {
+        "ohEstInfection": 60,
+        "ohEstSkin": 54,
+        "ohEstAnatomy": 47,
+        "ohEstChemistry": 24,
+        "ohEstTools": 15
       },
       "categoryLabels": {
         "ohEstInfection": "Infection Control",
@@ -9297,7 +9563,7 @@
       },
       "heroLead": "Study by topic or take a 100-question practice exam. The real exam has 100 multiple choice questions in 90 minutes.",
       "testsHeading": "Full practice exam with 100 questions",
-      "note": "Ohio Esthetics Theory, board Testing Information Packet, 9/2025 revision: 100 questions in 90 minutes, five subject areas, no vendor. 36 reused national items (14 reworded) and 64 new items, 32 of them from ORC Chapter 4713 and OAC 4713. Written practice only. Raw scores because no numeric pass mark is published. Dashboard: four training sets (45, 20, 15 and 20 questions), three short tests and the full exam (eight steps)."
+      "note": "Ohio Esthetics Theory, board Testing Information Packet, 9/2025 revision: 100 questions in 90 minutes, five subject areas, no vendor. 36 reused national items (14 reworded) and 64 new items, 32 of them from ORC Chapter 4713 and OAC 4713. Written practice only. Raw scores because no numeric pass mark is published. The bank holds 200 questions since Dec 24 2026: the form plus 100 from other state banks of the beauty families, listed by ID in data/universal/esthetician-oh.json. Dashboard: four training sets (60, 54, 47 and 39 questions), three short tests that split the bank and the full exam, 8 steps."
     },
     {
       "code": "VA",
@@ -9315,21 +9581,28 @@
         "vaEstFacials": 27,
         "vaEstServices": 18
       },
+      "bank": {
+        "vaEstLaw": 10,
+        "vaEstInfection": 36,
+        "vaEstScience": 60,
+        "vaEstFacials": 52,
+        "vaEstServices": 42
+      },
       "vendor": "Prov",
       "sourceLine": "Based on the Virginia Board for Barbers and Cosmetology esthetics regulations (18VAC41-70) and the Prov Candidate Information Bulletin revised December 21, 2026. Independent practice, unaffiliated with the Board, NIC or Prov.",
       "trainingCovers": "Virginia law, infection control, skin science, facials, makeup and hair removal",
       "setNames": {
-        "1": "Virginia State Law",
-        "2": "Scientific Concepts",
+        "1": "Virginia State Law & Infection Control",
+        "2": "Skin Science & Anatomy",
         "3": "Facials & Skin Analysis",
         "4": "Makeup & Hair Removal"
       },
       "setCategories": {
         "1": [
-          "vaEstLaw"
+          "vaEstLaw",
+          "vaEstInfection"
         ],
         "2": [
-          "vaEstInfection",
           "vaEstScience"
         ],
         "3": [
@@ -9341,7 +9614,7 @@
       },
       "heroLead": "110 scored questions cover 100 national theory questions and 10 Virginia law questions. The real exam allows 90 minutes and adds 10 unscored pilot questions.",
       "testsHeading": "Full practice exam with 110 questions",
-      "note": "Virginia Esthetician written exam, Prov Candidate Information Bulletin VA CIB 2026.12.21 (effective October 31, 2026, revised December 21, 2026), section 5.9: 120 questions, 10 unscored pilot items, 90 minutes, passing score 75. Practice matches the 110 scored topic counts (Scientific Concepts 55, Skin Care and Services 45, Virginia State Law 10); each national area is split into two practice categories. 56 national items and 54 items written for this form. Written practice only.",
+      "note": "Virginia Esthetician written exam, Prov Candidate Information Bulletin VA CIB 2026.12.21 (effective October 31, 2026, revised December 21, 2026), section 5.9: 120 questions, 10 unscored pilot items, 90 minutes, passing score 75. Practice matches the 110 scored topic counts (Scientific Concepts 55, Skin Care and Services 45, Virginia State Law 10); each national area is split into two practice categories. 56 national items and 54 items written for this form. Written practice only. Infection control sits with the short law set. The bank holds 200 questions since Dec 24 2026: the form plus 90 from other state banks of the beauty families, listed by ID in data/universal/esthetician-va.json. Dashboard: four training sets (46, 60, 52 and 42 questions), three short tests that split the bank and the full exam, 8 steps.",
       "passLine": "Practice shows raw scores. The real exam requires a passing score of 75.",
       "categoryLabels": {
         "vaEstLaw": "Virginia State Law",
@@ -9367,6 +9640,13 @@
         "njEstFacials": 27,
         "njEstServices": 18
       },
+      "bank": {
+        "njEstLaw": 5,
+        "njEstInfection": 46,
+        "njEstScience": 60,
+        "njEstFacials": 48,
+        "njEstServices": 41
+      },
       "categoryLabels": {
         "njEstLaw": "New Jersey State Law",
         "njEstInfection": "Infection Control and Safety",
@@ -9378,17 +9658,17 @@
       "sourceLine": "Based on the New Jersey State Board of Cosmetology and Hairstyling rules (N.J.A.C. 13:28) and the New Jersey Skin Care Theory Examination bulletin effective December 1, 2026. Independent practice, unaffiliated with the Board, NIC or Prometric.",
       "trainingCovers": "New Jersey law, infection control, skin science, facials, makeup and hair removal",
       "setNames": {
-        "1": "New Jersey State Law",
-        "2": "Scientific Concepts",
+        "1": "New Jersey State Law & Infection Control",
+        "2": "Skin Science & Anatomy",
         "3": "Facials & Skin Analysis",
         "4": "Makeup & Hair Removal"
       },
       "setCategories": {
         "1": [
-          "njEstLaw"
+          "njEstLaw",
+          "njEstInfection"
         ],
         "2": [
-          "njEstInfection",
           "njEstScience"
         ],
         "3": [
@@ -9400,7 +9680,7 @@
       },
       "heroLead": "105 scored questions cover scientific concepts, skin care services and New Jersey law. The real exam allows 120 minutes and adds 10 unscored questions.",
       "testsHeading": "Full practice exam with 105 questions",
-      "note": "New Jersey Skin Care Theory Examination for the skin care specialist license, Candidate Information Bulletin effective December 1, 2026: 115 items, 10 unscored, 120 minutes. N.J.A.C. 13:28-1.2 sets 75 percent on the theory portion. Practice matches the 105 scored section counts (Scientific Concepts 55, Skin Care and Services 45, New Jersey State Law 5); the split inside the first two sections is ours, as the bulletin prints none. 53 national items and 52 items written for this form. Written practice only. Dashboard: four training sets, three short tests and the full exam (eight steps)."
+      "note": "New Jersey Skin Care Theory Examination for the skin care specialist license, Candidate Information Bulletin effective December 1, 2026: 115 items, 10 unscored, 120 minutes. N.J.A.C. 13:28-1.2 sets 75 percent on the theory portion. Practice matches the 105 scored section counts (Scientific Concepts 55, Skin Care and Services 45, New Jersey State Law 5); the split inside the first two sections is ours, as the bulletin prints none. 53 national items and 52 items written for this form. Written practice only. Infection control sits with the short law set. The bank holds 200 questions since Dec 24 2026: the form plus 95 from other state banks of the beauty families, listed by ID in data/universal/esthetician-nj.json. Dashboard: four training sets (51, 60, 48 and 41 questions), three short tests that split the bank and the full exam, 8 steps."
     },
     {
       "code": "KY",
@@ -9418,6 +9698,14 @@
         "psiMakeup": 2,
         "psiLash": 5,
         "psiRemove": 11
+      },
+      "bank": {
+        "psiSafety": 60,
+        "psiConsult": 52,
+        "psiSkin": 41,
+        "psiMakeup": 12,
+        "psiLash": 12,
+        "psiRemove": 23
       },
       "vendor": "PSI",
       "sourceLine": "Based on the September 2026 PSI Kentucky Esthetician Test Taker Guide and the Kentucky Board of Cosmetology infection control regulation. Independent practice, unaffiliated with PSI or the Board.",
@@ -9446,7 +9734,7 @@
       },
       "heroLead": "Study by topic or take a 75-question practice exam. The real exam allows 90 minutes and adds 10 unscored questions.",
       "testsHeading": "Full practice exam with 75 questions",
-      "note": "Kentucky Esthetician, PSI National Esthetician Theory, Kentucky Esthetician Test Taker Guide V1.3 effective 9/8/2026, 75 scored plus 10 unscored in 90 minutes, 70% to pass. No Kentucky law section. Practice matches the scored topic counts (PSI percentages of 75 rounded as on the California form: 30, 14, 13, 2, 5, 11) and omits unscored items and the practical test. 25 shared items and 50 items written for this form, 24 of them on 201 KAR 12:100 or KRS 317A.130. Dashboard: four training sets (30, 14, 15 and 16 questions), three short tests and the full exam, eight steps."
+      "note": "Kentucky Esthetician, PSI National Esthetician Theory, Kentucky Esthetician Test Taker Guide V1.3 effective 9/8/2026, 75 scored plus 10 unscored in 90 minutes, 70% to pass. No Kentucky law section. Practice matches the scored topic counts (PSI percentages of 75 rounded as on the California form: 30, 14, 13, 2, 5, 11) and omits unscored items and the practical test. 25 shared items and 50 items written for this form, 24 of them on 201 KAR 12:100 or KRS 317A.130. The bank holds 200 questions since Dec 24 2026: the form plus 125 from other state banks of the beauty families, listed by ID in data/universal/esthetician-ky.json. Dashboard: four training sets (60, 52, 53 and 35 questions), three short tests that split the bank and the full exam, 8 steps."
     },
     {
       "code": "MN",
@@ -9473,6 +9761,23 @@
         "mnEstpFacial": 13,
         "mnEstpMakeup": 6,
         "mnEstpHairRemoval": 11
+      },
+      "bank": {
+        "mnEstSafety": 36,
+        "mnEstClient": 8,
+        "mnEstSkin": 16,
+        "mnEstFacials": 24,
+        "mnEstHairRemoval": 9,
+        "mnEstMakeup": 7,
+        "mnEstGeneral": 4,
+        "mnEstLicensing": 8,
+        "mnEstPractice": 14,
+        "mnEstEnforcement": 4,
+        "mnEstpSafety": 16,
+        "mnEstpAnalysis": 12,
+        "mnEstpFacial": 18,
+        "mnEstpMakeup": 10,
+        "mnEstpHairRemoval": 14
       },
       "categoryLabels": {
         "mnEstSafety": "Safety and Infection Control",
@@ -9528,7 +9833,7 @@
       },
       "heroLead": "Practice General Theory, State and Written Practical separately, with 75, 30 and 50 questions, or take all three together.",
       "testsHeading": "Combined practice with 155 questions",
-      "note": "Minnesota Esthetician, PSI bulletin effective 12/15/2026. General Theory 75 scored in 1.5 hours, State 30 in 1 hour, Written Practical 50 in 1.5 hours, 75% on each. Practice omits the 20 unscored items. 29 adapted national items and 126 new items. Advanced Practice Esthetician is a separate license and is not covered. Dashboard: four training sets (30, 45, 49 and 31 questions), three short tests, three papers and the combined test, eleven steps.",
+      "note": "Minnesota Esthetician, PSI bulletin effective 12/15/2026. General Theory 75 scored in 1.5 hours, State 30 in 1 hour, Written Practical 50 in 1.5 hours, 75% on each. Practice omits the 20 unscored items. 29 adapted national items and 126 new items. Advanced Practice Esthetician is a separate license and is not covered. The bank holds 200 questions since Dec 24 2026: the form plus 45 from other state banks of the beauty families, listed by ID in data/universal/esthetician-mn.json. Dashboard: four training sets (30, 60, 70 and 40 questions, the third in two parts), three short tests that split the bank, three papers and the combined test, 12 steps.",
       "statePapers": [
         {
           "label": "General Theory",
@@ -9582,6 +9887,14 @@
         "psiLash": 5,
         "psiRemove": 11
       },
+      "bank": {
+        "psiSafety": 60,
+        "psiConsult": 58,
+        "psiSkin": 38,
+        "psiMakeup": 11,
+        "psiLash": 11,
+        "psiRemove": 22
+      },
       "vendor": "PSI",
       "sourceLine": "Based on the June 2026 PSI Alabama Esthetician Test Taker Guide and the Alabama Board of Cosmetology and Barbering health and safety rules. Independent practice, unaffiliated with PSI or the Board.",
       "trainingCovers": "safety, consultations, skin care, makeup, lashes, brows and hair removal",
@@ -9609,7 +9922,7 @@
       },
       "heroLead": "Study by topic or take a 75-question practice exam. The real exam allows 90 minutes and adds 10 unscored questions.",
       "testsHeading": "Full practice exam with 75 questions",
-      "note": "Alabama Esthetician, PSI National Esthetician Theory, Alabama Esthetician Test Taker Guide V1.1 effective 6/18/26, 75 scored plus 10 unscored in 90 minutes, 70% to pass. No Alabama law section. Practice matches the scored topic counts (PSI percentages of 75 rounded as on the California form: 30, 14, 13, 2, 5, 11) and omits unscored items and the practical test. 27 shared items and 48 separate items, 15 of them on Ala. Admin. Code 250-X-3-.02 or 250-X-7-.05. Dashboard: four training sets (30, 14, 15 and 16 questions), three short tests and the full exam, eight steps."
+      "note": "Alabama Esthetician, PSI National Esthetician Theory, Alabama Esthetician Test Taker Guide V1.1 effective 6/18/26, 75 scored plus 10 unscored in 90 minutes, 70% to pass. No Alabama law section. Practice matches the scored topic counts (PSI percentages of 75 rounded as on the California form: 30, 14, 13, 2, 5, 11) and omits unscored items and the practical test. 27 shared items and 48 separate items, 15 of them on Ala. Admin. Code 250-X-3-.02 or 250-X-7-.05. The bank holds 200 questions since Dec 24 2026: the form plus 125 from other state banks of the beauty families, listed by ID in data/universal/esthetician-al.json. Dashboard: four training sets (60, 58, 49 and 33 questions), three short tests that split the bank and the full exam, 8 steps."
     },
     {
       "code": "AR",
@@ -9627,21 +9940,28 @@
         "arEstFacials": 27,
         "arEstServices": 18
       },
+      "bank": {
+        "arEstLaw": 15,
+        "arEstInfection": 38,
+        "arEstScience": 60,
+        "arEstFacials": 46,
+        "arEstServices": 41
+      },
       "vendor": "Prov",
       "sourceLine": "Based on the Arkansas cosmetology law (Ark. Code Title 17, Chapter 26), the Rules for Cosmetology and Body Art in Arkansas (17 CAR Part 54) and the Prov Candidate Information Bulletin revised December 21, 2026. Independent practice, unaffiliated with the Arkansas Department of Health, NIC or Prov.",
       "trainingCovers": "Arkansas law, infection control, skin science, facials, makeup and hair removal",
       "setNames": {
-        "1": "Arkansas State Law",
-        "2": "Scientific Concepts",
+        "1": "Arkansas State Law & Infection Control",
+        "2": "Skin Science & Anatomy",
         "3": "Facials & Skin Analysis",
         "4": "Makeup & Hair Removal"
       },
       "setCategories": {
         "1": [
-          "arEstLaw"
+          "arEstLaw",
+          "arEstInfection"
         ],
         "2": [
-          "arEstInfection",
           "arEstScience"
         ],
         "3": [
@@ -9653,7 +9973,7 @@
       },
       "heroLead": "115 scored questions cover 100 national theory questions and 15 Arkansas law questions. The real exam adds 10 unscored pilot questions.",
       "testsHeading": "Full practice exam with 115 questions",
-      "note": "Arkansas Esthetics and State Law written exam, Prov Candidate Information Bulletin AR CIB 2026.12.21 (effective October 31, 2026, revised December 21, 2026), section 5.4: 125 questions, 10 unscored pilot items, passing score 70. The bulletin states no time limit for this exam. Practice matches the 115 scored topic counts (Scientific Concepts 55, Skin Care and Services 45, State Law 15); each national area is split into two practice categories. 46 national items and 69 items written for this form. Written practice only.",
+      "note": "Arkansas Esthetics and State Law written exam, Prov Candidate Information Bulletin AR CIB 2026.12.21 (effective October 31, 2026, revised December 21, 2026), section 5.4: 125 questions, 10 unscored pilot items, passing score 70. The bulletin states no time limit for this exam. Practice matches the 115 scored topic counts (Scientific Concepts 55, Skin Care and Services 45, State Law 15); each national area is split into two practice categories. 46 national items and 69 items written for this form. Written practice only. Infection control sits with the short law set. The bank holds 200 questions since Dec 24 2026: the form plus 85 from other state banks of the beauty families, listed by ID in data/universal/esthetician-ar.json. Dashboard: four training sets (53, 60, 46 and 41 questions), three short tests that split the bank and the full exam, 8 steps.",
       "passLine": "Practice shows raw scores. The real exam requires a passing score of 70.",
       "categoryLabels": {
         "arEstLaw": "Arkansas State Law",
@@ -9679,6 +9999,15 @@
         "nvEstHairRemoval": 12,
         "nvEstMakeup": 8,
         "nvEstElectricity": 4,
+        "nvLaw": 25
+      },
+      "bank": {
+        "nvEstSafety": 49,
+        "nvEstScience": 38,
+        "nvEstFacials": 31,
+        "nvEstHairRemoval": 23,
+        "nvEstMakeup": 23,
+        "nvEstElectricity": 11,
         "nvLaw": 25
       },
       "vendor": "Pearson VUE",
@@ -9731,7 +10060,7 @@
           ]
         }
       ],
-      "note": "Nevada Esthetician, Pearson VUE candidate handbook stamped rev 02/2026: theory test of 75 scored items plus 10 pretest, 90 minutes, 75%; separate state law test of 25 scored items, 30 minutes, 75%. Nevada's own outline, not NIC. The outline gives ranges, and the counts are Tigertest's choice inside them. No outline is published for the law test. The practical exam is not modelled. 18 shared items and 82 separate items, 38 of them on Nevada law or Board regulations. Dashboard: four training sets (24, 31, 20 and 25 questions), three short tests and the full exam, eight steps.",
+      "note": "Nevada Esthetician, Pearson VUE candidate handbook stamped rev 02/2026: theory test of 75 scored items plus 10 pretest, 90 minutes, 75%; separate state law test of 25 scored items, 30 minutes, 75%. Nevada's own outline, not NIC. The outline gives ranges, and the counts are Tigertest's choice inside them. No outline is published for the law test. The practical exam is not modelled. 18 shared items and 82 separate items, 38 of them on Nevada law or Board regulations. The bank holds 200 questions since Dec 24 2026: the form plus 100 from other state banks of the beauty families, listed by ID in data/universal/esthetician-nv.json. Dashboard: four training sets (25, 49, 80 and 46 questions, the third in two parts), three short tests that split the bank, two papers and the combined test, 11 steps.",
       "categoryLabels": {
         "nvEstSafety": "Rules, Regulations & Safety",
         "nvEstScience": "Esthetic Science & Skin Analysis",
@@ -9758,6 +10087,14 @@
         "ksEstChemistry": 6,
         "ksEstAnatomy": 2,
         "ksEstServices": 21
+      },
+      "bank": {
+        "ksEstLaw": 25,
+        "ksEstSafety": 60,
+        "ksEstTools": 14,
+        "ksEstChemistry": 26,
+        "ksEstAnatomy": 28,
+        "ksEstServices": 47
       },
       "vendor": "National Testing Network",
       "sourceLine": "Based on the July 2026 Kansas esthetics bulletin from National Testing Network, Kansas statutes and rules, and open federal and textbook sources. Independent practice, unaffiliated with National Testing Network or the Kansas Board of Cosmetology.",
@@ -9786,7 +10123,7 @@
       },
       "heroLead": "Study by topic or take a 100-question practice exam. The real written theory exam has 100 questions and allows 2 hours.",
       "testsHeading": "Full practice exam with 100 questions",
-      "note": "Kansas Esthetics Written Theory, National Testing Network bulletin revised July 2026: 100 questions in 2 hours, pass at 75%, 25% on Kansas law. Kansas's own outline, not NIC. Practice matches the outline percentages. The separate Written Practical exam (125 questions) is not modelled. 12 shared items and 88 separate items, 48 of them on Kansas statutes or rules. Dashboard: four training sets (25, 40, 14 and 21 questions), three short tests and the full exam, eight steps.",
+      "note": "Kansas Esthetics Written Theory, National Testing Network bulletin revised July 2026: 100 questions in 2 hours, pass at 75%, 25% on Kansas law. Kansas's own outline, not NIC. Practice matches the outline percentages. The separate Written Practical exam (125 questions) is not modelled. 12 shared items and 88 separate items, 48 of them on Kansas statutes or rules. The bank holds 200 questions since Dec 24 2026: the form plus 100 from other state banks of the beauty families, listed by ID in data/universal/esthetician-ks.json. Dashboard: four training sets (25, 60, 68 and 47 questions, the third in two parts), three short tests that split the bank and the full exam, 9 steps.",
       "categoryLabels": {
         "ksEstLaw": "Kansas Laws & Regulations",
         "ksEstSafety": "Safety, Sanitation & Infection Control",
@@ -9813,6 +10150,15 @@
         "inEstHairRemoval": 11,
         "inEstMakeup": 8,
         "inEstElectricity": 4
+      },
+      "bank": {
+        "inEstLaw": 10,
+        "inEstSafety": 50,
+        "inEstScience": 56,
+        "inEstFacials": 34,
+        "inEstHairRemoval": 19,
+        "inEstMakeup": 20,
+        "inEstElectricity": 11
       },
       "categoryLabels": {
         "inEstLaw": "Indiana License Law",
@@ -9851,7 +10197,7 @@
       },
       "heroLead": "Study by topic or take an 85-question practice exam: 75 general questions and 10 Indiana law questions. The real exam allows 90 minutes and adds 10 unscored questions.",
       "testsHeading": "Full practice exam with 85 questions",
-      "note": "Indiana Esthetician, PSI Candidate Information Bulletin, effective May 27, 2025: 75 general and 10 state scored items plus 10 experimental, 90 minutes, 75% to pass. Indiana's own outline, not NIC. 7 adapted national items and 78 new items, 19 on Indiana law or rules. Recheck before release: on July 20, 2026 the board discussed replacing this exam with the PSI national exam; no adoption was found by December 22, 2026. The rules subcommittee for 820 IAC meets January 13, 2027. Dashboard: four training sets (36, 11, 19 and 19 questions), three short tests and the full exam (eight steps)."
+      "note": "Indiana Esthetician, PSI Candidate Information Bulletin, effective May 27, 2025: 75 general and 10 state scored items plus 10 experimental, 90 minutes, 75% to pass. Indiana's own outline, not NIC. 7 adapted national items and 78 new items, 19 on Indiana law or rules. Recheck before release: on July 20, 2026 the board discussed replacing this exam with the PSI national exam; no adoption was found by December 22, 2026. The rules subcommittee for 820 IAC meets January 13, 2027. The bank holds 200 questions since Dec 24 2026: the form plus 115 from other state banks of the beauty families, listed by ID in data/universal/esthetician-in.json. Dashboard: four training sets (60, 56, 45 and 39 questions), three short tests that split the bank and the full exam, 8 steps."
     }
   ],
   "barber": [
@@ -9874,13 +10220,23 @@
         "psiSkin": 4,
         "psiShave": 19
       },
+      "bank": {
+        "psiSafety": 51,
+        "psiConsult": 32,
+        "psiStyle": 10,
+        "psiCut": 18,
+        "psiColor": 19,
+        "psiTexture": 19,
+        "psiSkin": 13,
+        "psiShave": 38
+      },
       "vendor": "PSI",
       "sourceLine": "Based on the April 2026 PSI Barber outline and California Board of Barbering and Cosmetology guidance. Independent practice, unaffiliated with PSI or the Board.",
       "passLine": "PSI uses a competency standard and does not publish a fixed passing percentage.",
       "trainingCovers": "safety, client analysis, styling, cutting, haircolor, texture, skin care and shaving",
       "heroLead": "Study by topic or take an 85-question practice exam. The real exam allows 120 minutes and adds 10 unscored questions.",
       "testsHeading": "Full practice exam with 85 questions",
-      "note": "California Barber, PSI Candidate Information Bulletin, April 2026, 85 scored plus 10 unscored in 120 minutes. Practice matches the scored topic counts and omits pretest items. 77 shared items and 8 items written for this form. Practice reports raw scores because PSI publishes no fixed passing percentage."
+      "note": "California Barber, PSI Candidate Information Bulletin, April 2026, 85 scored plus 10 unscored in 120 minutes. Practice matches the scored topic counts and omits pretest items. 77 shared items and 8 items written for this form. Practice reports raw scores because PSI publishes no fixed passing percentage. The bank holds 200 questions since Dec 24 2026: the form plus 115 from other state banks of the beauty families, listed by ID in data/universal/barber-ca.json. Dashboard: four training sets (51, 60, 38 and 51 questions), three short tests that split the bank and the full exam, 8 steps."
     },
     {
       "code": "TX",
@@ -9900,6 +10256,16 @@
         "txTexture": 6,
         "txNailSkin": 4,
         "txShave": 15
+      },
+      "bank": {
+        "txLaw": 13,
+        "txInfection": 50,
+        "txHair": 13,
+        "txCut": 37,
+        "txColor": 19,
+        "txTexture": 19,
+        "txNailSkin": 14,
+        "txShave": 35
       },
       "vendor": "PSI",
       "sourceLine": "Based on the Texas Department of Licensing and Regulation rules and the PSI Class A Barber written exam outline dated November 30, 2026. Independent practice, unaffiliated with TDLR or PSI.",
@@ -9930,7 +10296,7 @@
       },
       "heroLead": "The Texas written exam allows 90 minutes for 85 scored questions and 10 more minutes for 8 unscored questions. Practice covers the scored topics.",
       "testsHeading": "Full practice exam with 85 questions",
-      "note": "Texas Class A Barber, PSI bulletin 701, November 30, 2026. 59 adapted national items and 26 new items. Written practice only, excluding the 8 unscored items."
+      "note": "Texas Class A Barber, PSI bulletin 701, November 30, 2026. 59 adapted national items and 26 new items. Written practice only, excluding the 8 unscored items. The bank holds 200 questions since Dec 24 2026: the form plus 115 from other state banks of the beauty families, listed by ID in data/universal/barber-tx.json. Dashboard: four training sets (27, 50, 51 and 72 questions, the fourth in two parts), three short tests that split the bank and the full exam, 9 steps."
     },
     {
       "code": "FL",
@@ -9949,6 +10315,15 @@
         "flBarHair": 10,
         "flBarShave": 5,
         "flBarShampoo": 5
+      },
+      "bank": {
+        "flBarSafety": 55,
+        "flBarLaw": 25,
+        "flBarCut": 40,
+        "flBarChemical": 29,
+        "flBarHair": 29,
+        "flBarShave": 14,
+        "flBarShampoo": 8
       },
       "vendor": "Pearson VUE",
       "sourceLine": "Based on the Florida Department of Business and Professional Regulation exam materials and the August 2024 outline. Independent practice, unaffiliated with the board or Pearson VUE.",
@@ -9978,7 +10353,7 @@
       },
       "heroLead": "Practice all 100 questions on the full Florida barber exam. The restricted barber exam has a different outline.",
       "testsHeading": "Full practice exam with 100 questions",
-      "note": "Florida Barber, August 2024. 55 adapted national items and 45 new items. Written practice only."
+      "note": "Florida Barber, August 2024. 55 adapted national items and 45 new items. Written practice only. The bank holds 200 questions since Dec 24 2026: the form plus 100 from other state banks of the beauty families, listed by ID in data/universal/barber-fl.json. Dashboard: four training sets (55, 25, 54 and 66 questions, the fourth in two parts), three short tests that split the bank and the full exam, 9 steps."
     },
     {
       "code": "PA",
@@ -9997,6 +10372,15 @@
         "paBarCut": 28,
         "paBarChemical": 22,
         "paBarSkin": 6
+      },
+      "bank": {
+        "paBarLaw": 10,
+        "paBarSafety": 53,
+        "paBarHair": 15,
+        "paBarShave": 15,
+        "paBarCut": 53,
+        "paBarChemical": 42,
+        "paBarSkin": 12
       },
       "vendor": "Pearson VUE",
       "sourceLine": "Based on the Pennsylvania State Board of Barber Examiners exam materials and the May 2026 outline. Independent practice, unaffiliated with the board or Pearson VUE.",
@@ -10026,7 +10410,7 @@
       },
       "heroLead": "110 scored questions cover 100 general questions and 10 Pennsylvania law questions. The real exam allows 2 hours 15 minutes and also includes unscored questions.",
       "testsHeading": "Full practice exam with 110 questions",
-      "note": "Pennsylvania Barber, Pearson VUE handbook and outline, May 2026. 25 adapted national items and 85 new items. Written practice only.",
+      "note": "Pennsylvania Barber, Pearson VUE handbook and outline, May 2026. 25 adapted national items and 85 new items. Written practice only. The bank holds 200 questions since Dec 24 2026: the form plus 90 from other state banks of the beauty families, listed by ID in data/universal/barber-pa.json. Dashboard: four training sets (22, 53, 68 and 57 questions, the third in two parts), three short tests that split the bank and the full exam, 9 steps.",
       "passLine": "Practice shows raw scores. The real exam requires a scaled score of 75.",
       "categoryLabels": {
         "paBarLaw": "Pennsylvania Law",
@@ -10054,6 +10438,15 @@
         "ohBarChem": 5,
         "ohBarTools": 15,
         "ohBarSkin": 5,
+        "ohBarLaw": 10
+      },
+      "bank": {
+        "ohBarSafety": 50,
+        "ohBarAnatomy": 35,
+        "ohBarHair": 57,
+        "ohBarChem": 15,
+        "ohBarTools": 21,
+        "ohBarSkin": 12,
         "ohBarLaw": 10
       },
       "vendor": "Ohio State Cosmetology and Barber Board",
@@ -10085,7 +10478,7 @@
       },
       "heroLead": "Study by topic or take a 100-question practice exam. The real exam has 100 multiple choice questions in 90 minutes.",
       "testsHeading": "Full practice exam with 100 questions",
-      "note": "Ohio Barber Theory, board Testing Information Packet, 9/2025 revision: 100 questions in 90 minutes, seven subject areas, no vendor. 20 reused national items, all reworded, and 80 new items; 27 rest on ORC Chapter 4709 or OAC 4713. Written practice only. Raw scores because no numeric pass mark is published. Dashboard: four training sets, three short tests and the full exam (eight steps).",
+      "note": "Ohio Barber Theory, board Testing Information Packet, 9/2025 revision: 100 questions in 90 minutes, seven subject areas, no vendor. 20 reused national items, all reworded, and 80 new items; 27 rest on ORC Chapter 4709 or OAC 4713. Written practice only. Raw scores because no numeric pass mark is published. The bank holds 200 questions since Dec 24 2026: the form plus 100 from other state banks of the beauty families, listed by ID in data/universal/barber-oh.json. Dashboard: four training sets (50, 57, 36 and 57 questions), three short tests that split the bank and the full exam, 8 steps.",
       "categoryLabels": {
         "ohBarSafety": "Infection Control & Safety",
         "ohBarAnatomy": "Anatomy & Physiology",
@@ -10114,6 +10507,16 @@
         "psiTexture": 6,
         "psiSkin": 4,
         "psiShave": 19
+      },
+      "bank": {
+        "psiSafety": 51,
+        "psiConsult": 38,
+        "psiStyle": 13,
+        "psiCut": 23,
+        "psiColor": 19,
+        "psiTexture": 20,
+        "psiSkin": 10,
+        "psiShave": 26
       },
       "vendor": "PSI",
       "sourceLine": "Based on the PSI Michigan Barber Test Taker Guide effective May 20, 2026. Independent practice, unaffiliated with PSI or the Michigan Board of Barber Examiners.",
@@ -10145,7 +10548,7 @@
       },
       "heroLead": "Study by topic or take an 85-question practice exam. The real theory exam allows 120 minutes, adds 10 unscored questions and needs 56 of 85 points to pass.",
       "testsHeading": "Full practice exam with 85 questions",
-      "note": "Michigan Barber, PSI Test Taker Guide V1.0, effective May 20, 2026, 85 scored plus 10 unscored in 120 minutes, 56 of 85 points to pass (passPct 65 = ceil(0.65 x 85) = 56). 47 shared items and 38 items written for this form. Theory only: the practical exam is separate."
+      "note": "Michigan Barber, PSI Test Taker Guide V1.0, effective May 20, 2026, 85 scored plus 10 unscored in 120 minutes, 56 of 85 points to pass (passPct 65 = ceil(0.65 x 85) = 56). 47 shared items and 38 items written for this form. Theory only: the practical exam is separate. The bank holds 200 questions since Dec 24 2026: the form plus 115 from other state banks of the beauty families, listed by ID in data/universal/barber-mi.json. Dashboard: four training sets (51, 26, 48 and 75 questions, the fourth in two parts), three short tests that split the bank and the full exam, 9 steps."
     },
     {
       "code": "VA",
@@ -10162,6 +10565,13 @@
         "vaBarTools": 5,
         "vaBarHair": 15,
         "vaBarFacial": 10
+      },
+      "bank": {
+        "vaBarLaw": 10,
+        "vaBarScience": 82,
+        "vaBarTools": 16,
+        "vaBarHair": 62,
+        "vaBarFacial": 30
       },
       "categoryLabels": {
         "vaBarLaw": "State Law",
@@ -10197,7 +10607,7 @@
       },
       "heroLead": "60 scored questions cover 50 national theory questions and 10 Virginia law questions. The real exam allows 90 minutes and adds 10 unscored pilot questions.",
       "testsHeading": "Full practice exam with 60 questions",
-      "note": "Virginia Barber, Prov Candidate Information Bulletin VA CIB 2026.12.21, section 5.2, 60 scored plus 10 unscored in 90 minutes. Practice matches the scored topic counts. 7 adapted national items and 53 new items. Eight dashboard steps: four training sets, three short tests and the full form. Written practice only."
+      "note": "Virginia Barber, Prov Candidate Information Bulletin VA CIB 2026.12.21, section 5.2, 60 scored plus 10 unscored in 90 minutes. Practice matches the scored topic counts. 7 adapted national items and 53 new items. Written practice only. The bank holds 200 questions since Dec 24 2026: the form plus 140 from other state banks of the beauty families, listed by ID in data/universal/barber-va.json. Dashboard: four training sets (10, 82, 78 and 30 questions, the second and third in two parts), three short tests that split the bank and the full exam, 10 steps."
     },
     {
       "code": "CO",
@@ -10217,6 +10627,16 @@
         "psiTexture": 6,
         "psiSkin": 4,
         "psiShave": 19
+      },
+      "bank": {
+        "psiSafety": 51,
+        "psiConsult": 38,
+        "psiStyle": 13,
+        "psiCut": 23,
+        "psiColor": 19,
+        "psiTexture": 20,
+        "psiSkin": 10,
+        "psiShave": 26
       },
       "vendor": "PSI",
       "sourceLine": "Based on the June 2026 PSI Barber outline and the rules of the Colorado Office of Barber and Cosmetology Licensure. Independent practice, unaffiliated with PSI or the Office.",
@@ -10247,7 +10667,7 @@
       },
       "heroLead": "Study by topic or take an 85-question practice exam. The real exam allows 120 minutes and adds 10 unscored questions.",
       "testsHeading": "Full practice exam with 85 questions",
-      "note": "Colorado Barber Test Taker Guide, PSI, v1.6 effective 6/23/26, 85 scored plus 10 unscored in 120 minutes, 70% to pass. Practice matches the scored topic counts and omits unscored items. 20 adapted national items and 65 new items. The practical exam is separate and comes first."
+      "note": "Colorado Barber Test Taker Guide, PSI, v1.6 effective 6/23/26, 85 scored plus 10 unscored in 120 minutes, 70% to pass. Practice matches the scored topic counts and omits unscored items. 20 adapted national items and 65 new items. The practical exam is separate and comes first. The bank holds 200 questions since Dec 24 2026: the form plus 115 from other state banks of the beauty families, listed by ID in data/universal/barber-co.json. Dashboard: four training sets (51, 48, 75 and 26 questions, the third in two parts), three short tests that split the bank and the full exam, 9 steps."
     },
     {
       "code": "MD",
@@ -10267,6 +10687,17 @@
         "mdBarCut": 15,
         "mdBarChemical": 15,
         "mdBarShave": 10,
+        "mdBarLaw": 10
+      },
+      "bank": {
+        "mdBarSafety": 47,
+        "mdBarConsult": 5,
+        "mdBarAnatomy": 27,
+        "mdBarShampoo": 8,
+        "mdBarStyle": 12,
+        "mdBarCut": 34,
+        "mdBarChemical": 34,
+        "mdBarShave": 23,
         "mdBarLaw": 10
       },
       "categoryLabels": {
@@ -10310,7 +10741,7 @@
       },
       "heroLead": "Study by topic or take a 100-question practice exam weighted like the official outline. The real exam allows 120 minutes and includes 10 unscored questions.",
       "testsHeading": "Full practice exam with 100 questions",
-      "note": "Maryland Barber Theory, PSI Candidate Information Bulletin updated 7/29/26: 120 minutes, 70 percent, 10 unscored items. The bulletin leaves out the scored count, so 100 is our practice length, chosen to match the outline percentages, never an official count. 10 adapted national items and 90 new items. Written practice only. Dashboard: four training sets, three short tests and the full exam (eight steps)."
+      "note": "Maryland Barber Theory, PSI Candidate Information Bulletin updated 7/29/26: 120 minutes, 70 percent, 10 unscored items. The bulletin leaves out the scored count, so 100 is our practice length, chosen to match the outline percentages, never an official count. 10 adapted national items and 90 new items. Written practice only. The bank holds 200 questions since Dec 24 2026: the form plus 100 from other state banks of the beauty families, listed by ID in data/universal/barber-md.json. Dashboard: four training sets (47, 42, 54 and 57 questions), three short tests that split the bank and the full exam, 8 steps."
     },
     {
       "code": "NC",
@@ -10327,6 +10758,13 @@
         "ncBarTools": 10,
         "ncBarHair": 40,
         "ncBarFacial": 15
+      },
+      "bank": {
+        "ncBarLaw": 10,
+        "ncBarScience": 60,
+        "ncBarTools": 17,
+        "ncBarHair": 79,
+        "ncBarFacial": 34
       },
       "categoryLabels": {
         "ncBarLaw": "NC Rules and Regulations",
@@ -10361,7 +10799,7 @@
       },
       "heroLead": "110 scored questions cover 10 on North Carolina rules and 100 on barbering. The real exam allows 90 minutes and also includes 10 unweighted questions.",
       "testsHeading": "Full practice exam with 110 questions",
-      "note": "North Carolina apprentice barber, board exam sheet and NIC bulletin revised March 2020. 7 adapted national items and 103 new items. Written practice only. 10 unweighted NIC items omitted. Dashboard: 4 training sets, 3 short tests and the full form, 8 steps.",
+      "note": "North Carolina apprentice barber, board exam sheet and NIC bulletin revised March 2020. 7 adapted national items and 103 new items. Written practice only. 10 unweighted NIC items omitted. The bank holds 200 questions since Dec 24 2026: the form plus 90 from other state banks of the beauty families, listed by ID in data/universal/barber-nc.json. Dashboard: four training sets (27, 60, 79 and 34 questions, the third in two parts), three short tests that split the bank and the full exam, 9 steps.",
       "passLine": "The real exam requires at least 70 on each of its two parts. Practice shows one overall score."
     },
     {
@@ -10381,6 +10819,15 @@
         "inBarCut": 25,
         "inBarChemical": 10,
         "inBarSkin": 10
+      },
+      "bank": {
+        "inBarLaw": 10,
+        "inBarSafety": 55,
+        "inBarHair": 20,
+        "inBarShave": 25,
+        "inBarCut": 50,
+        "inBarChemical": 20,
+        "inBarSkin": 20
       },
       "categoryLabels": {
         "inBarLaw": "Indiana License Law",
@@ -10419,7 +10866,7 @@
       },
       "heroLead": "Study by topic or take a 110-question practice exam: 100 general questions and 10 Indiana law questions. The real exam allows 120 minutes and adds 10 unscored questions.",
       "testsHeading": "Full practice exam with 110 questions",
-      "note": "Indiana Barber, PSI Candidate Information Bulletin, effective May 27, 2025: 100 general and 10 state scored items plus 10 experimental, 120 minutes, 75% to pass. Indiana's own outline, not NIC. 22 adapted national items and 88 new items. Recheck before release: on July 20, 2026 the board discussed replacing this exam with the PSI national exam; no adoption was found by December 22, 2026. Dashboard: four training sets, three short tests and the full exam (eight steps)."
+      "note": "Indiana Barber, PSI Candidate Information Bulletin, effective May 27, 2025: 100 general and 10 state scored items plus 10 experimental, 120 minutes, 75% to pass. Indiana's own outline, not NIC. 22 adapted national items and 88 new items. Recheck before release: on July 20, 2026 the board discussed replacing this exam with the PSI national exam; no adoption was found by December 22, 2026. The bank holds 200 questions since Dec 24 2026: the form plus 90 from other state banks of the beauty families, listed by ID in data/universal/barber-in.json. Dashboard: four training sets (35, 55, 50 and 60 questions), three short tests that split the bank and the full exam, 8 steps."
     },
     {
       "code": "NJ",
@@ -10436,6 +10883,13 @@
         "njBarTools": 10,
         "njBarHair": 40,
         "njBarFacial": 15
+      },
+      "bank": {
+        "njBarLaw": 5,
+        "njBarScience": 60,
+        "njBarTools": 18,
+        "njBarHair": 83,
+        "njBarFacial": 34
       },
       "categoryLabels": {
         "njBarLaw": "New Jersey State Law",
@@ -10470,7 +10924,7 @@
       },
       "heroLead": "105 scored questions cover 100 on barbering and 5 on New Jersey law. The real exam allows 120 minutes and adds 10 unscored questions.",
       "testsHeading": "Full practice exam with 105 questions",
-      "note": "New Jersey Barber Theory Examination, NIC bulletin delivered by Prometric, effective December 1, 2026: 105 scored and 10 unscored items in 120 minutes. The 75 percent pass mark comes from N.J.A.C. 13:28-1.2(b). 19 adapted national items and 86 new items. Written practice only. Dashboard: four training sets, three short tests and the full exam (eight steps)."
+      "note": "New Jersey Barber Theory Examination, NIC bulletin delivered by Prometric, effective December 1, 2026: 105 scored and 10 unscored items in 120 minutes. The 75 percent pass mark comes from N.J.A.C. 13:28-1.2(b). 19 adapted national items and 86 new items. Written practice only. The bank holds 200 questions since Dec 24 2026: the form plus 95 from other state banks of the beauty families, listed by ID in data/universal/barber-nj.json. Dashboard: four training sets (23, 60, 83 and 34 questions, the third in two parts), three short tests that split the bank and the full exam, 9 steps."
     },
     {
       "code": "AL",
@@ -10490,6 +10944,16 @@
         "psiTexture": 6,
         "psiSkin": 4,
         "psiShave": 19
+      },
+      "bank": {
+        "psiSafety": 51,
+        "psiConsult": 38,
+        "psiStyle": 13,
+        "psiCut": 23,
+        "psiColor": 19,
+        "psiTexture": 19,
+        "psiSkin": 12,
+        "psiShave": 25
       },
       "vendor": "PSI",
       "sourceLine": "Based on the May 2026 PSI Barber Styling outline and the rules of the Alabama Board of Cosmetology and Barbering. Independent practice, unaffiliated with PSI or the Board.",
@@ -10520,7 +10984,7 @@
       },
       "heroLead": "Study by topic or take an 85-question practice exam. The real exam allows 120 minutes and adds 10 unscored questions.",
       "testsHeading": "Full practice exam with 85 questions",
-      "note": "Alabama Barber Styling Test Taker Guide, PSI, V1.0 effective 5/1/26, 85 scored plus 10 unscored in 120 minutes. 70% to pass under rule 250-X-6-.01(6). Practice matches the scored topic counts and omits unscored items. 25 adapted national items and 60 new items. The practical exam is separate."
+      "note": "Alabama Barber Styling Test Taker Guide, PSI, V1.0 effective 5/1/26, 85 scored plus 10 unscored in 120 minutes. 70% to pass under rule 250-X-6-.01(6). Practice matches the scored topic counts and omits unscored items. 25 adapted national items and 60 new items. The practical exam is separate. The bank holds 200 questions since Dec 24 2026: the form plus 115 from other state banks of the beauty families, listed by ID in data/universal/barber-al.json. Dashboard: four training sets (51, 50, 74 and 25 questions, the third in two parts), three short tests that split the bank and the full exam, 9 steps."
     },
     {
       "code": "KS",
@@ -10537,6 +11001,13 @@
         "ksBarTools": 10,
         "ksBarHair": 40,
         "ksBarFacial": 15
+      },
+      "bank": {
+        "ksBarLaw": 25,
+        "ksBarScience": 60,
+        "ksBarTools": 18,
+        "ksBarHair": 68,
+        "ksBarFacial": 29
       },
       "categoryLabels": {
         "ksBarLaw": "Kansas Rules and Regulations",
@@ -10571,7 +11042,7 @@
       },
       "heroLead": "125 scored questions cover 25 on Kansas rules and 100 on barbering. The real exam is two tests: 90 minutes for barbering, with 10 more unscored questions, and 30 minutes for the rules.",
       "testsHeading": "Full practice exam with 125 questions",
-      "note": "Kansas barber, board bulletin v1.10 effective October 31, 2026 and the board's rules test sheet. 7 adapted national items and 118 new items. Written practice only. 10 unscored theory items omitted. Dashboard: 4 training sets, 3 short tests and the full form, 8 steps.",
+      "note": "Kansas barber, board bulletin v1.10 effective October 31, 2026 and the board's rules test sheet. 7 adapted national items and 118 new items. Written practice only. 10 unscored theory items omitted. The bank holds 200 questions since Dec 24 2026: the form plus 75 from other state banks of the beauty families, listed by ID in data/universal/barber-ks.json. Dashboard: four training sets (43, 60, 68 and 29 questions, the third in two parts), three short tests that split the bank and the full exam, 9 steps.",
       "passLine": "The real exam requires at least 80 percent on each of its two written tests. Practice shows one overall score."
     }
   ],
@@ -10591,13 +11062,19 @@
         "psiSkin": 6,
         "psiNails": 13
       },
+      "bank": {
+        "psiSafety": 71,
+        "psiConsult": 33,
+        "psiSkin": 35,
+        "psiNails": 61
+      },
       "vendor": "PSI",
       "sourceLine": "Based on the April 2026 PSI Manicurist outline and California Board of Barbering and Cosmetology guidance. Independent practice, unaffiliated with PSI or the Board.",
       "passLine": "PSI uses a competency standard and does not publish a fixed passing percentage.",
       "trainingCovers": "safety, client consultation, skin care and nail services",
       "heroLead": "Study by topic or take a 60-question practice exam. The real exam allows 90 minutes and adds 5 unscored questions.",
       "testsHeading": "Full practice exam with 60 questions",
-      "note": "California Manicurist, PSI Candidate Information Bulletin, April 2026, 60 scored plus 5 unscored in 90 minutes. Practice matches the scored topic counts and omits pretest items. 54 shared items and 6 items written for this form. Practice reports raw scores because PSI publishes no fixed passing percentage."
+      "note": "California Manicurist, PSI Candidate Information Bulletin, April 2026, 60 scored plus 5 unscored in 90 minutes. Practice matches the scored topic counts and omits pretest items. 54 shared items and 6 items written for this form. Practice reports raw scores because PSI publishes no fixed passing percentage. The bank holds 200 questions since Dec 24 2026: the form plus 140 from other state banks of the beauty families, listed by ID in data/universal/nailtech-ca.json. Dashboard: four training sets (71, 33, 35 and 61 questions, the first and fourth in two parts), three short tests that split the bank and the full exam, 10 steps."
     },
     {
       "code": "TX",
@@ -10614,6 +11091,13 @@
         "txStructure": 3,
         "txManicures": 12,
         "txNailEnhancements": 13
+      },
+      "bank": {
+        "txLaw": 12,
+        "txInfection": 60,
+        "txStructure": 47,
+        "txManicures": 35,
+        "txNailEnhancements": 46
       },
       "vendor": "PSI",
       "sourceLine": "Based on the Texas Department of Licensing and Regulation rules and the PSI Manicurist written exam outline dated November 30, 2026. Independent practice, unaffiliated with TDLR or PSI.",
@@ -10641,7 +11125,7 @@
       },
       "heroLead": "The Texas written exam allows 90 minutes for 60 scored questions and 10 more minutes for 6 unscored questions. Practice covers the scored topics.",
       "testsHeading": "Full practice exam with 60 questions",
-      "note": "Texas Manicurist, PSI bulletin 713, November 30, 2026. 35 adapted national items and 25 new items. Written practice only, excluding the 6 unscored items."
+      "note": "Texas Manicurist, PSI bulletin 713, November 30, 2026. 35 adapted national items and 25 new items. Written practice only, excluding the 6 unscored items. The bank holds 200 questions since Dec 24 2026: the form plus 140 from other state banks of the beauty families, listed by ID in data/universal/nailtech-tx.json. Dashboard: four training sets (12, 60, 82 and 46 questions, the third in two parts), three short tests that split the bank and the full exam, 9 steps."
     },
     {
       "code": "PA",
@@ -10660,6 +11144,15 @@
         "paNailMassage": 7,
         "paNailServices": 9,
         "paNailEnhancements": 8
+      },
+      "bank": {
+        "paNailLaw": 10,
+        "paNailSafety": 31,
+        "paNailCare": 33,
+        "paNailAnalysis": 27,
+        "paNailMassage": 19,
+        "paNailServices": 36,
+        "paNailEnhancements": 44
       },
       "categoryLabels": {
         "paNailLaw": "Pennsylvania Law",
@@ -10699,7 +11192,7 @@
       "testsHeading": "Full practice exam with 60 questions",
       "sourceLine": "Based on the Pennsylvania State Board of Cosmetology exam materials and the November 2026 Pearson VUE outline. Independent practice.",
       "heroLead": "Practice 50 general questions and 10 on Pennsylvania law. The real exam also has 15 unscored questions.",
-      "note": "The 50 general practice items cover safety (17), analysis (9), services (16) and enhancements (8). The remaining 10 cover Pennsylvania rules."
+      "note": "The 50 general practice items cover safety (17), analysis (9), services (16) and enhancements (8). The remaining 10 cover Pennsylvania rules. The bank holds 200 questions since Dec 24 2026: the form plus 140 from other state banks of the beauty families, listed by ID in data/universal/nailtech-pa.json. Dashboard: four training sets (41, 33, 46 and 80 questions, the fourth in two parts), three short tests that split the bank and the full exam, 9 steps."
     },
     {
       "code": "MD",
@@ -10715,6 +11208,12 @@
         "psiConsult": 11,
         "psiSkin": 6,
         "psiNails": 13
+      },
+      "bank": {
+        "psiSafety": 74,
+        "psiConsult": 29,
+        "psiSkin": 33,
+        "psiNails": 64
       },
       "vendor": "PSI",
       "sourceLine": "Based on the PSI Maryland Nail Technician Test Taker Guide (v1.1, effective July 8, 2026) and Maryland State Board of Cosmetologists rules. Independent practice, unaffiliated with PSI or the Board.",
@@ -10741,7 +11240,7 @@
       },
       "heroLead": "Study by topic or take a 60-question practice exam. The real theory test allows 90 minutes and adds 5 unscored questions.",
       "testsHeading": "Full practice exam with 60 questions",
-      "note": "Maryland Nail Technician, PSI Test Taker Guide v1.1 effective July 8, 2026: 60 scored plus 5 unscored in 90 minutes, pass at 75%, no state law section. Practice matches the scored topic counts and omits unscored items and the practical test. 18 shared items and 42 items written for this form. Dashboard: four training sets, three short tests and the full exam (eight steps)."
+      "note": "Maryland Nail Technician, PSI Test Taker Guide v1.1 effective July 8, 2026: 60 scored plus 5 unscored in 90 minutes, pass at 75%, no state law section. Practice matches the scored topic counts and omits unscored items and the practical test. 18 shared items and 42 items written for this form. The bank holds 200 questions since Dec 24 2026: the form plus 140 from other state banks of the beauty families, listed by ID in data/universal/nailtech-md.json. Dashboard: four training sets (74, 29, 33 and 64 questions, the first and fourth in two parts), three short tests that split the bank and the full exam, 10 steps."
     },
     {
       "code": "MI",
@@ -10757,6 +11256,12 @@
         "psiConsult": 11,
         "psiSkin": 6,
         "psiNails": 13
+      },
+      "bank": {
+        "psiSafety": 75,
+        "psiConsult": 29,
+        "psiSkin": 34,
+        "psiNails": 62
       },
       "vendor": "PSI",
       "sourceLine": "Based on the PSI Michigan Manicurist outline effective May 20, 2026 and the Michigan Cosmetology General Rules. Independent practice, unaffiliated with PSI or the Michigan Board of Cosmetology.",
@@ -10783,7 +11288,7 @@
       },
       "heroLead": "Study by topic or take a 60-question practice exam. The real exam allows 90 minutes and adds 5 unscored questions.",
       "testsHeading": "Full practice exam with 60 questions",
-      "note": "Michigan Manicurist, PSI Test Taker Guide, MANICURIST v1.2 effective 5/20/26, 60 scored plus 5 unscored in 90 minutes, pass 45 of 60. Practice matches the scored topic weights (50, 18, 10 and 22 percent as 30, 11, 6 and 13 items) and omits unscored items and the practical test. 15 shared items and 45 items written for this form, 24 of them from the Michigan Cosmetology General Rules (R 338.2101 to R 338.2195) and MCL 339.1201. Dashboard: 4 training sets plus 3 short tests and the full exam, 8 steps."
+      "note": "Michigan Manicurist, PSI Test Taker Guide, MANICURIST v1.2 effective 5/20/26, 60 scored plus 5 unscored in 90 minutes, pass 45 of 60. Practice matches the scored topic weights (50, 18, 10 and 22 percent as 30, 11, 6 and 13 items) and omits unscored items and the practical test. 15 shared items and 45 items written for this form, 24 of them from the Michigan Cosmetology General Rules (R 338.2101 to R 338.2195) and MCL 339.1201. The bank holds 200 questions since Dec 24 2026: the form plus 140 from other state banks of the beauty families, listed by ID in data/universal/nailtech-mi.json. Dashboard: four training sets (75, 29, 34 and 62 questions, the first and fourth in two parts), three short tests that split the bank and the full exam, 10 steps."
     },
     {
       "code": "CO",
@@ -10799,6 +11304,12 @@
         "psiConsult": 11,
         "psiSkin": 6,
         "psiNails": 13
+      },
+      "bank": {
+        "psiSafety": 71,
+        "psiConsult": 29,
+        "psiSkin": 34,
+        "psiNails": 66
       },
       "vendor": "PSI",
       "sourceLine": "Based on the June 2026 PSI Colorado Nail Technician Test Taker Guide and the Colorado Office of Barber and Cosmetology Licensure rules. Independent practice, unaffiliated with PSI or the Office.",
@@ -10825,7 +11336,7 @@
       },
       "heroLead": "Study by topic or take a 60-question practice exam. The real exam allows 90 minutes and adds 5 unscored questions.",
       "testsHeading": "Full practice exam with 60 questions",
-      "note": "Colorado Nail Technician, PSI National Nail Technician Theory, Colorado Nail Technician Test Taker Guide v1.6 effective 6/23/2026, 60 scored plus 5 unscored in 90 minutes, 70% to pass. No Colorado law section. Practice matches the scored topic counts and omits unscored items. 27 shared items and 33 items written for this form, 22 of them on 4 CCR 731-1. Dashboard: four training sets (30, 11, 6 and 13 questions), three short tests and the full exam, eight steps."
+      "note": "Colorado Nail Technician, PSI National Nail Technician Theory, Colorado Nail Technician Test Taker Guide v1.6 effective 6/23/2026, 60 scored plus 5 unscored in 90 minutes, 70% to pass. No Colorado law section. Practice matches the scored topic counts and omits unscored items. 27 shared items and 33 items written for this form, 22 of them on 4 CCR 731-1. The bank holds 200 questions since Dec 24 2026: the form plus 140 from other state banks of the beauty families, listed by ID in data/universal/nailtech-co.json. Dashboard: four training sets (71, 29, 34 and 66 questions, the first and fourth in two parts), three short tests that split the bank and the full exam, 10 steps."
     },
     {
       "code": "OH",
@@ -10842,6 +11353,13 @@
         "ohNailChemistry": 10,
         "ohNailTools": 5,
         "ohNailServices": 30
+      },
+      "bank": {
+        "ohNailInfection": 60,
+        "ohNailAnatomy": 48,
+        "ohNailChemistry": 18,
+        "ohNailTools": 13,
+        "ohNailServices": 61
       },
       "categoryLabels": {
         "ohNailInfection": "Infection Control",
@@ -10877,7 +11395,7 @@
       },
       "heroLead": "Study by topic or take a 100-question practice exam. The real exam has 100 multiple choice questions in 90 minutes.",
       "testsHeading": "Full practice exam with 100 questions",
-      "note": "Ohio Manicure Theory, board Testing Information Packet, 9/2025 revision: 100 questions in 90 minutes, five subject areas, no vendor (the board gives its own exam under ORC 4713.24). 44 reused national items (all with rewritten options, most reworded) and 56 new items, 22 of them from ORC Chapter 4713 and OAC 4713. Written practice only; the Manicuring Practical is not modelled. Raw scores because no numeric pass mark is published. Categories are ohNail* so they do not collide with the cosmetology Ohio row; categoryLabels in this row carry their names. Dashboard: four training sets (35, 20, 15 and 30 questions), three short tests and the full exam, eight steps."
+      "note": "Ohio Manicure Theory, board Testing Information Packet, 9/2025 revision: 100 questions in 90 minutes, five subject areas, no vendor (the board gives its own exam under ORC 4713.24). 44 reused national items (all with rewritten options, most reworded) and 56 new items, 22 of them from ORC Chapter 4713 and OAC 4713. Written practice only; the Manicuring Practical is not modelled. Raw scores because no numeric pass mark is published. Categories are ohNail* so they do not collide with the cosmetology Ohio row; categoryLabels in this row carry their names. The bank holds 200 questions since Dec 24 2026: the form plus 100 from other state banks of the beauty families, listed by ID in data/universal/nailtech-oh.json. Dashboard: four training sets (60, 48, 31 and 61 questions, the fourth in two parts), three short tests that split the bank and the full exam, 9 steps."
     },
     {
       "code": "VA",
@@ -10897,6 +11415,16 @@
         "vaNailTools": 13,
         "vaNailManiPedi": 18,
         "vaNailEnhance": 20
+      },
+      "bank": {
+        "vaNailLaw": 10,
+        "vaNailInfection": 42,
+        "vaNailAnatomy": 39,
+        "vaNailChemistry": 19,
+        "vaNailClientCare": 17,
+        "vaNailTools": 19,
+        "vaNailManiPedi": 29,
+        "vaNailEnhance": 25
       },
       "categoryLabels": {
         "vaNailLaw": "Virginia State Law",
@@ -10937,7 +11465,7 @@
       },
       "heroLead": "110 scored questions cover 100 national theory questions and 10 Virginia law questions. The real exam allows 90 minutes and adds 10 unscored pilot questions.",
       "testsHeading": "Full practice exam with 110 questions",
-      "note": "Virginia Nail Technician written exam, Prov Candidate Information Bulletin VA CIB 2026.12.21 (effective October 31, 2026, revised December 21, 2026): 120 questions, 10 unscored pilot items, 90 minutes, passing score 75. Practice matches the 110 scored topic counts (Scientific Concepts 40, Nail Technology Procedures 60, State Law 10), split by the NIC nail technology outline. 38 adapted national items and 72 items written for this form. Written practice only.",
+      "note": "Virginia Nail Technician written exam, Prov Candidate Information Bulletin VA CIB 2026.12.21 (effective October 31, 2026, revised December 21, 2026): 120 questions, 10 unscored pilot items, 90 minutes, passing score 75. Practice matches the 110 scored topic counts (Scientific Concepts 40, Nail Technology Procedures 60, State Law 10), split by the NIC nail technology outline. 38 adapted national items and 72 items written for this form. Written practice only. The bank holds 200 questions since Dec 24 2026: the form plus 90 from other state banks of the beauty families, listed by ID in data/universal/nailtech-va.json. Dashboard: four training sets (10, 100, 65 and 25 questions, the second and third in two parts), three short tests that split the bank and the full exam, 10 steps.",
       "passLine": "Practice shows raw scores. The real exam requires a passing score of 75."
     },
     {
@@ -10959,6 +11487,17 @@
         "njNailTools": 12,
         "njNailManiPedi": 18,
         "njNailEnhance": 19
+      },
+      "bank": {
+        "njNailLaw": 5,
+        "njNailHair": 5,
+        "njNailInfection": 43,
+        "njNailAnatomy": 38,
+        "njNailChemistry": 19,
+        "njNailClientCare": 18,
+        "njNailTools": 18,
+        "njNailManiPedi": 28,
+        "njNailEnhance": 26
       },
       "categoryLabels": {
         "njNailLaw": "New Jersey State Law",
@@ -11001,7 +11540,7 @@
       },
       "heroLead": "110 scored questions cover scientific concepts, nail procedures, hair removal and New Jersey law. The real exam allows 120 minutes and adds 10 unscored questions.",
       "testsHeading": "Full practice exam with 110 questions",
-      "note": "New Jersey Manicurist Theory Examination, Candidate Information Bulletin effective December 1, 2026: 120 items, 10 unscored, 120 minutes. N.J.A.C. 13:28-1.2 sets 75 percent on the theory portion. Practice matches the 110 scored section counts (Scientific Concepts 40, Nail Technology Procedures 60, Hair Removal 5, New Jersey State Law 5); the split inside the first two sections is ours, as the bulletin prints none. 29 adapted national items and 81 items written for this form. Written practice only. Dashboard: four training sets, three short tests and the full exam (eight steps)."
+      "note": "New Jersey Manicurist Theory Examination, Candidate Information Bulletin effective December 1, 2026: 120 items, 10 unscored, 120 minutes. N.J.A.C. 13:28-1.2 sets 75 percent on the theory portion. Practice matches the 110 scored section counts (Scientific Concepts 40, Nail Technology Procedures 60, Hair Removal 5, New Jersey State Law 5); the split inside the first two sections is ours, as the bulletin prints none. 29 adapted national items and 81 items written for this form. Written practice only. The bank holds 200 questions since Dec 24 2026: the form plus 90 from other state banks of the beauty families, listed by ID in data/universal/nailtech-nj.json. Dashboard: four training sets (10, 100, 64 and 26 questions, the second and third in two parts), three short tests that split the bank and the full exam, 10 steps."
     },
     {
       "code": "KY",
@@ -11017,6 +11556,12 @@
         "psiConsult": 11,
         "psiSkin": 6,
         "psiNails": 13
+      },
+      "bank": {
+        "psiSafety": 75,
+        "psiConsult": 30,
+        "psiSkin": 33,
+        "psiNails": 62
       },
       "vendor": "PSI",
       "sourceLine": "Based on the September 2026 PSI Kentucky Nail Technician Test Taker Guide and the Kentucky Board of Cosmetology rules. Independent practice, unaffiliated with PSI or the Board.",
@@ -11043,7 +11588,7 @@
       },
       "heroLead": "Study by topic or take a 60-question practice exam. The real exam allows 90 minutes and adds 5 unscored questions.",
       "testsHeading": "Full practice exam with 60 questions",
-      "note": "Kentucky Nail Technician, PSI National Manicurist (Nail Technician) theory test, Kentucky Nail Technician Test Taker Guide V1.3 effective 9/8/2026, 60 scored plus 5 unscored in 90 minutes, 70% to pass. No Kentucky law section. Practice matches the scored topic counts and omits unscored items and the practical test. 8 shared items and 52 items written for this form, with 21 items citing 201 KAR 12:100 or KRS 317A.020. Dashboard: four training sets (30, 11, 6 and 13 questions), three short tests and the full exam, eight steps."
+      "note": "Kentucky Nail Technician, PSI National Manicurist (Nail Technician) theory test, Kentucky Nail Technician Test Taker Guide V1.3 effective 9/8/2026, 60 scored plus 5 unscored in 90 minutes, 70% to pass. No Kentucky law section. Practice matches the scored topic counts and omits unscored items and the practical test. 8 shared items and 52 items written for this form, with 21 items citing 201 KAR 12:100 or KRS 317A.020. The bank holds 200 questions since Dec 24 2026: the form plus 140 from other state banks of the beauty families, listed by ID in data/universal/nailtech-ky.json. Dashboard: four training sets (75, 30, 33 and 62 questions, the first and fourth in two parts), three short tests that split the bank and the full exam, 10 steps."
     },
     {
       "code": "MN",
@@ -11068,6 +11613,21 @@
         "mnpNailAnalysis": 7,
         "mnpNailCare": 13,
         "mnpNailEnhance": 12
+      },
+      "bank": {
+        "mnNailSafety": 36,
+        "mnNailClient": 4,
+        "mnNailStructure": 16,
+        "mnNailCare": 23,
+        "mnNailArtificial": 22,
+        "mnNailGeneral": 4,
+        "mnNailLicensing": 8,
+        "mnNailPractice": 14,
+        "mnNailEnforcement": 4,
+        "mnpNailSafety": 22,
+        "mnpNailAnalysis": 12,
+        "mnpNailCare": 19,
+        "mnpNailEnhance": 16
       },
       "categoryLabels": {
         "mnNailSafety": "Safety and Infection Control",
@@ -11118,7 +11678,7 @@
       },
       "heroLead": "135 scored questions cover all three Minnesota written exams: General Theory, State and Written Practical. The real combo exam allows 4 hours and adds 20 unscored questions.",
       "testsHeading": "Full practice exam with 135 questions",
-      "note": "PSI Minnesota cosmetology bulletin effective December 15, 2026: nail technician combo exam, 135 scored and 20 unscored questions, 4 hours, 75 percent on each part. Parts: General Theory 60 scored (90 minutes), State 30 scored (60 minutes), Written Practical 45 scored (90 minutes). Practice follows the official topic percentages, rounded to whole questions. 6 adapted national items and 129 items written for this form. Dashboard: four training sets, three short tests, three papers and the combined test, eleven steps.",
+      "note": "PSI Minnesota cosmetology bulletin effective December 15, 2026: nail technician combo exam, 135 scored and 20 unscored questions, 4 hours, 75 percent on each part. Parts: General Theory 60 scored (90 minutes), State 30 scored (60 minutes), Written Practical 45 scored (90 minutes). Practice follows the official topic percentages, rounded to whole questions. 6 adapted national items and 129 items written for this form. The bank holds 200 questions since Dec 24 2026: the form plus 65 from other state banks of the beauty families, listed by ID in data/universal/nailtech-mn.json. Dashboard: four training sets (30, 58, 74 and 38 questions, the third in two parts), three short tests that split the bank, three papers and the combined test, 12 steps.",
       "statePapers": [
         {
           "label": "General Theory",
@@ -11173,6 +11733,16 @@
         "arNailManiPedi": 18,
         "arNailEnhance": 20
       },
+      "bank": {
+        "arNailLaw": 15,
+        "arNailInfection": 41,
+        "arNailAnatomy": 37,
+        "arNailChemistry": 18,
+        "arNailClientCare": 19,
+        "arNailTools": 17,
+        "arNailManiPedi": 27,
+        "arNailEnhance": 26
+      },
       "categoryLabels": {
         "arNailLaw": "Arkansas State Law",
         "arNailInfection": "Infection Control and Safety",
@@ -11212,7 +11782,7 @@
       },
       "heroLead": "115 scored questions cover 100 national theory questions and 15 Arkansas law questions. The real exam adds 10 unscored pilot questions.",
       "testsHeading": "Full practice exam with 115 questions",
-      "note": "Arkansas Nail Technology 2025 written exam, Prov Candidate Information Bulletin AR CIB 2026.12.21 (effective October 31, 2026, revised December 21, 2026): 125 questions, 10 unscored pilot items. The bulletin states no time limit or passing score for this exam. Practice matches the 115 scored topic counts (Scientific Concepts 40, Nail Technology Procedures 60, State Law 15), split by the NIC nail technology outline. 10 adapted national items and 105 items written for this form. Written practice only.",
+      "note": "Arkansas Nail Technology 2025 written exam, Prov Candidate Information Bulletin AR CIB 2026.12.21 (effective October 31, 2026, revised December 21, 2026): 125 questions, 10 unscored pilot items. The bulletin states no time limit or passing score for this exam. Practice matches the 115 scored topic counts (Scientific Concepts 40, Nail Technology Procedures 60, State Law 15), split by the NIC nail technology outline. 10 adapted national items and 105 items written for this form. Written practice only. The bank holds 200 questions since Dec 24 2026: the form plus 85 from other state banks of the beauty families, listed by ID in data/universal/nailtech-ar.json. Dashboard: four training sets (15, 96, 63 and 26 questions, the second and third in two parts), three short tests that split the bank and the full exam, 10 steps.",
       "passLine": "Practice shows raw scores. Arkansas rules require a grade of 70 on the written examination."
     },
     {
@@ -11229,6 +11799,13 @@
         "nvNailStructure": 9,
         "nvNailServices": 16,
         "nvNailEnhance": 7,
+        "nvLaw": 25
+      },
+      "bank": {
+        "nvNailSafety": 58,
+        "nvNailStructure": 36,
+        "nvNailServices": 48,
+        "nvNailEnhance": 33,
         "nvLaw": 25
       },
       "categoryLabels": {
@@ -11287,7 +11864,7 @@
           ]
         }
       ],
-      "note": "Nevada Nail Technologist, Pearson VUE handbook 202900 rev 02/2026: theory (NV-NT) 50 scored plus 10 unscored in 1 hour 30 minutes, and state law (NV-LAW) 25 scored in 30 minutes. 75% to pass each. Practice combines both, with theory counts chosen inside the outline ranges, and omits pretest items and the practical exam. 6 shared items and 69 items written for this form, 42 of the 75 on Nevada law or regulations. Dashboard: five training sets (18, 9, 16, 7 and 25 questions), three short tests and the full exam, nine steps."
+      "note": "Nevada Nail Technologist, Pearson VUE handbook 202900 rev 02/2026: theory (NV-NT) 50 scored plus 10 unscored in 1 hour 30 minutes, and state law (NV-LAW) 25 scored in 30 minutes. 75% to pass each. Practice combines both, with theory counts chosen inside the outline ranges, and omits pretest items and the practical exam. 6 shared items and 69 items written for this form, 42 of the 75 on Nevada law or regulations. The bank holds 200 questions since Dec 24 2026: the form plus 125 from other state banks of the beauty families, listed by ID in data/universal/nailtech-nv.json. Dashboard: five training sets (58, 36, 48, 33 and 25 questions), three short tests that split the bank, two papers and the combined test, 11 steps."
     },
     {
       "code": "AL",
@@ -11303,6 +11880,12 @@
         "psiConsult": 11,
         "psiSkin": 6,
         "psiNails": 13
+      },
+      "bank": {
+        "psiSafety": 72,
+        "psiConsult": 27,
+        "psiSkin": 35,
+        "psiNails": 66
       },
       "categoryLabels": {
         "psiSafety": "Safety and Infection Control",
@@ -11335,7 +11918,7 @@
       },
       "heroLead": "Study by topic or take a 60-question practice exam. The real exam allows 90 minutes and adds 5 unscored questions.",
       "testsHeading": "Full practice exam with 60 questions",
-      "note": "Alabama Manicurist, PSI National Manicurist / Nail Technician Theory, Alabama Manicurist test taker guide V1.0 effective 5/1/26, 60 scored plus 5 unscored in 90 minutes, 70% to pass. No Alabama law section. Practice matches the scored topic counts (PSI percentages of 60 rounded: 30, 11, 6, 13) and omits unscored items and the practical test. 16 shared items and 44 items written for this form, 16 of them on Ala. Admin. Code 250-X-3-.02 or Code of Alabama 34-7B-1. Dashboard: four training sets (30, 11, 6 and 13 questions), three short tests and the full exam, eight steps."
+      "note": "Alabama Manicurist, PSI National Manicurist / Nail Technician Theory, Alabama Manicurist test taker guide V1.0 effective 5/1/26, 60 scored plus 5 unscored in 90 minutes, 70% to pass. No Alabama law section. Practice matches the scored topic counts (PSI percentages of 60 rounded: 30, 11, 6, 13) and omits unscored items and the practical test. 16 shared items and 44 items written for this form, 16 of them on Ala. Admin. Code 250-X-3-.02 or Code of Alabama 34-7B-1. The bank holds 200 questions since Dec 24 2026: the form plus 140 from other state banks of the beauty families, listed by ID in data/universal/nailtech-al.json. Dashboard: four training sets (72, 27, 35 and 66 questions, the first and fourth in two parts), three short tests that split the bank and the full exam, 10 steps."
     },
     {
       "code": "IN",
@@ -11352,6 +11935,13 @@
         "inNailAnalysis": 8,
         "inNailServices": 17,
         "inNailEnhance": 7
+      },
+      "bank": {
+        "inNailLaw": 10,
+        "inNailSafety": 68,
+        "inNailAnalysis": 40,
+        "inNailServices": 47,
+        "inNailEnhance": 35
       },
       "categoryLabels": {
         "inNailLaw": "Indiana License Law",
@@ -11386,7 +11976,7 @@
       },
       "heroLead": "Study by topic or take a 60-question practice exam: 50 general questions and 10 Indiana law questions. The real exam allows 90 minutes and adds 10 unscored questions.",
       "testsHeading": "Full practice exam with 60 questions",
-      "note": "Indiana Nail Technician (Manicurist), PSI Candidate Information Bulletin, effective May 27, 2025: 50 general and 10 state scored items plus 10 experimental, 90 minutes, 75% to pass. Weights 35, 17, 33 and 15 percent on the 50 general items give 17.5, 8.5, 16.5 and 7.5, rounded to 18, 8, 17 and 7. The 10 state items keep their own category. 7 adapted national items and 53 new items. Recheck before release: on July 20, 2026 the board discussed replacing the Indiana cosmetology and barber exam with the PSI national exam; no adoption was found by December 22, 2026. The rules subcommittee for 820 IAC meets January 13, 2027. Dashboard: four training sets, three short tests and the full exam (eight steps)."
+      "note": "Indiana Nail Technician (Manicurist), PSI Candidate Information Bulletin, effective May 27, 2025: 50 general and 10 state scored items plus 10 experimental, 90 minutes, 75% to pass. Weights 35, 17, 33 and 15 percent on the 50 general items give 17.5, 8.5, 16.5 and 7.5, rounded to 18, 8, 17 and 7. The 10 state items keep their own category. 7 adapted national items and 53 new items. Recheck before release: on July 20, 2026 the board discussed replacing the Indiana cosmetology and barber exam with the PSI national exam; no adoption was found by December 22, 2026. The rules subcommittee for 820 IAC meets January 13, 2027. The bank holds 200 questions since Dec 24 2026: the form plus 140 from other state banks of the beauty families, listed by ID in data/universal/nailtech-in.json. Dashboard: four training sets (10, 68, 47 and 75 questions, the second and fourth in two parts), three short tests that split the bank and the full exam, 10 steps."
     },
     {
       "code": "KS",
@@ -11404,6 +11994,14 @@
         "ksNailChemistry": 6,
         "ksNailAnatomy": 2,
         "ksNailServices": 21
+      },
+      "bank": {
+        "ksNailLaw": 25,
+        "ksNailSafety": 60,
+        "ksNailTools": 13,
+        "ksNailChemistry": 17,
+        "ksNailAnatomy": 36,
+        "ksNailServices": 49
       },
       "categoryLabels": {
         "ksNailLaw": "Kansas Laws and Regulations",
@@ -11440,7 +12038,7 @@
       },
       "heroLead": "Study by topic or take a 100-question practice exam with 25 Kansas law questions. The real written theory exam allows 2 hours.",
       "testsHeading": "Full practice exam with 100 questions",
-      "note": "Kansas Written Theory Exam: Manicure, National Testing Network Candidate Information Bulletin, revision September 2025: 100 questions, no unscored items mentioned, 2 hours, 75 to pass. Practice matches the bulletin's percentages (law 25, safety 40, tools 6, chemistry 6, anatomy 2, services 21). 7 adapted national items and 93 items written for this form. The separate Written Practical Exam (125 questions) is not modelled. Dashboard: four training sets (25, 40, 14 and 21 questions), three short tests and the full exam, eight steps."
+      "note": "Kansas Written Theory Exam: Manicure, National Testing Network Candidate Information Bulletin, revision September 2025: 100 questions, no unscored items mentioned, 2 hours, 75 to pass. Practice matches the bulletin's percentages (law 25, safety 40, tools 6, chemistry 6, anatomy 2, services 21). 7 adapted national items and 93 items written for this form. The separate Written Practical Exam (125 questions) is not modelled. The bank holds 200 questions since Dec 24 2026: the form plus 100 from other state banks of the beauty families, listed by ID in data/universal/nailtech-ks.json. Dashboard: four training sets (25, 60, 66 and 49 questions, the third in two parts), three short tests that split the bank and the full exam, 9 steps."
     }
   ],
   "realestatebroker": [

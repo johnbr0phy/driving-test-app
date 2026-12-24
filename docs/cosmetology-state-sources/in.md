@@ -51,3 +51,12 @@ The rules subcommittee for 820 IAC [meets on January 13, 2027](https://www.in.go
 ## Sources and state mapping
 
 The [item references](../../tools/cosmetology/states/cosmetology-in/sources.md) document the source of each question. Of 110 practice questions, 13 use national sources with state-specific overrides and 97 are new. The [editable rows](../../tools/cosmetology/states/in.json) identify the original items. Rebuild with `python3 -I tools/statefamily/build.py cosmetology`.
+
+## Questions added from other state banks
+
+`data/universal/cosmetology-in.json` lists 90 general questions of 30 other state banks (barber, cosmetology, esthetician and nail technician) by ID, which
+brings the practice bank to 200. The counts above are for the 110 questions of the full-length
+practice exam, which stays as it was: the added questions (IDs `COSMOIN-X...`) are in the training
+sets and in the three short tests, which split all 200. Each one keeps the evidence and
+difficulty record of the bank it comes from. The independent state-fit review of the list is
+recorded in its `review` field; while that is null the list is unreviewed.

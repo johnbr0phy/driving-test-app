@@ -112,3 +112,12 @@ Questions appear in bank order. Each row lists all of the IDs covered by the cit
 | COSMOCA-NAL-013, COSMOCA-NAL-014 | FDA Nail Care Products, methacrylate monomers, polymer and primers. 16 CCR 989(b), MMA monomer ban. |
 | COSMOCA-NAL-016, COSMOCA-NAL-017 | AAD Artificial nails and Gel manicures, UV curing, gloves and sunscreen. |
 | COSMOCA-NAL-018 | PSI 930 X.B.2, closing multi-use containers during filing. 16 CCR 988(a), clean closed containers. |
+
+## Questions added from other state banks
+
+`data/universal/cosmetology-ca.json` lists 100 general questions of 36 other state banks (barber, cosmetology, esthetician and nail technician) by ID, which
+brings the practice bank to 200. The counts above are for the 100 questions of the full-length
+practice exam, which stays as it was: the added questions (IDs `COSMOCA-X...`) are in the training
+sets and in the three short tests, which split all 200. Each one keeps the evidence and
+difficulty record of the bank it comes from. The independent state-fit review of the list is
+recorded in its `review` field; while that is null the list is unreviewed.

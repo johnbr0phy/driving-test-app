@@ -130,3 +130,12 @@ Questions appear in bank order.
 | ESTHMD-MDREMO-008 | AAD, How to wax, Apply the cloth strip. |
 | ESTHMD-MDREMO-009 | AAD, How to wax, Warm the wax. |
 | ESTHMD-MDREMO-010 | AAD, How to wax, Reduce discomfort. |
+
+## Questions added from other state banks
+
+`data/universal/esthetician-md.json` lists 125 general questions of 33 other state banks (barber, cosmetology, esthetician and nail technician) by ID, which
+brings the practice bank to 200. The counts above are for the 75 questions of the full-length
+practice exam, which stays as it was: the added questions (IDs `ESTHMD-X...`) are in the training
+sets and in the three short tests, which split all 200. Each one keeps the evidence and
+difficulty record of the bank it comes from. The independent state-fit review of the list is
+recorded in its `review` field; while that is null the list is unreviewed.

@@ -2,6 +2,9 @@
 import { Question } from "@/types";
 import questions from "@/data/barber-pa-questions.json";
 import es from "@/i18n/barber-pa/es.json";
+import national from "@/data/universal/shared/barber-questions.json";
+import list from "@/data/universal/barber-pa.json";
+import { withUniversal } from "@/lib/stateUniversal";
 import { registerExamBanks } from "@/lib/examData";
 
-registerExamBanks({ "barber-pa": questions as Question[] }, { "barber-pa": { es } });
+registerExamBanks({ "barber-pa": withUniversal(questions as Question[], national as Question[], list, "PA", {"state":"BARBERPA-","national":"BARBER-"}) }, { "barber-pa": { es } });

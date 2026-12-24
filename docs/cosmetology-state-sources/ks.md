@@ -153,3 +153,12 @@ Questions appear in bank order. K.S.A. and K.A.R. references are to the board's 
 | COSMOKS-SKN-004 | MedlinePlus, Isotretinoin, special precautions. |
 | COSMOKS-SKIN-002 | American Academy of Dermatology, Apply the wax; Remove the cloth strip. |
 | COSMOKS-SKIN-003 | K.A.R. 28-24-14(a)(5); K.A.R. 28-24-1(l). |
+
+## Questions added from other state banks
+
+`data/universal/cosmetology-ks.json` lists 100 general questions of 39 other state banks (barber, cosmetology, esthetician and nail technician) by ID, which
+brings the practice bank to 200. The counts above are for the 100 questions of the full-length
+practice exam, which stays as it was: the added questions (IDs `COSMOKS-X...`) are in the training
+sets and in the three short tests, which split all 200. Each one keeps the evidence and
+difficulty record of the bank it comes from. The independent state-fit review of the list is
+recorded in its `review` field; while that is null the list is unreviewed.

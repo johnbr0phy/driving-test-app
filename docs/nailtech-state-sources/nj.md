@@ -38,3 +38,12 @@ The five law items rest on N.J.A.C. 13:28-1.3, 2.13 and 3.2. New Jersey safety r
 A rule proposal of January 20, 2026 (58 N.J.R. 209(a)) covers school curricula and lavatories. No adoption was found on 2026-12-22, and no question rests on it.
 
 Review the [item references](../../tools/nailtech/states/nailtech-nj/sources.md) and [editable rows](../../tools/nailtech/states/nj.json). Rebuild with `python3 -I tools/statefamily/build.py nailtech`.
+
+## Questions added from other state banks
+
+`data/universal/nailtech-nj.json` lists 90 general questions of 34 other state banks (barber, cosmetology, esthetician and nail technician) by ID, which
+brings the practice bank to 200. The counts above are for the 110 questions of the full-length
+practice exam, which stays as it was: the added questions (IDs `NAILNJ-X...`) are in the training
+sets and in the three short tests, which split all 200. Each one keeps the evidence and
+difficulty record of the bank it comes from. The independent state-fit review of the list is
+recorded in its `review` field; while that is null the list is unreviewed.

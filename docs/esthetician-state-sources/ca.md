@@ -90,3 +90,12 @@ The following ranges follow bank order. National IDs preserve the original mappi
 | ESTHCA-HRL-008 | ESTHCA-CAREMO-003 | California Board Waxing Safety Tips, avoiding repeat waxing within 24 hours, recent exfoliation, roller head hygiene and recent acid use. |
 | ESTHCA-CAREMO-004 | ESTHCA-CAREMO-005 | Board Waxing Safety Tips, 16 CCR 981(a) and AAD 6 ways to remove unwanted hair, disposable applicators, double dipping and threading. |
 | ESTHCA-CAREMO-006 | ESTHCA-CAREMO-006 | AAD How to wax, gentle cleansing and thorough drying. |
+
+## Questions added from other state banks
+
+`data/universal/esthetician-ca.json` lists 125 general questions of 36 other state banks (barber, cosmetology, esthetician and nail technician) by ID, which
+brings the practice bank to 200. The counts above are for the 75 questions of the full-length
+practice exam, which stays as it was: the added questions (IDs `ESTHCA-X...`) are in the training
+sets and in the three short tests, which split all 200. Each one keeps the evidence and
+difficulty record of the bank it comes from. The independent state-fit review of the list is
+recorded in its `review` field; while that is null the list is unreviewed.

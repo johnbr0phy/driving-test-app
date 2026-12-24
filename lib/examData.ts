@@ -1,6 +1,7 @@
 import { Question } from "@/types";
 import type { ExamId } from "./exams";
 import type { TestLanguage } from "@/i18n";
+import { isSpanishHidden } from "./hiddenSpanish";
 import { translatedQuestions, type TranslatedSource } from "./translatedQuestions";
 
 // The server registers source banks. The browser registers only its scoped response.
@@ -39,6 +40,8 @@ export function getTranslatedExamQuestions(id: ExamId, lang: TestLanguage): Ques
 
 export function getExamQuestions(examId: ExamId, language?: TestLanguage): Question[] {
   // No language means the exam's own bank (a native exam's English translation is never a default).
+  // A hidden Spanish bank stays registered, so its text keeps being checked, but is never served.
+  if (language === "es" && isSpanishHidden(examId)) language = undefined;
   const bank = (language ? TRANSLATED_BANKS[examId]?.[language] : undefined) ?? BANKS[examId];
   if (!bank) throw new Error(`No question bank registered for ${examId}: import "@/lib/banks/${examId}" in the page`);
   return bank;

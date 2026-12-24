@@ -1,4 +1,5 @@
 require("tsx/cjs");
+require("./fixtures/spanish-switch.cjs").showAllSpanish(); // hidden translations keep being checked
 const { test } = require("node:test");
 const assert = require("node:assert/strict");
 const { EXAMS, examPracticeLanguages, examLandingPath, getExamByPath, localizeExam } = require("../lib/exams.ts");

@@ -1,0 +1,129 @@
+{
+  "exam": "cosmetology-fl",
+  "bank": [
+    "data/barber-co-questions.json",
+    "data/barber-in-questions.json",
+    "data/barber-ks-questions.json",
+    "data/barber-md-questions.json",
+    "data/barber-mi-questions.json",
+    "data/barber-nc-questions.json",
+    "data/barber-nj-questions.json",
+    "data/barber-oh-questions.json",
+    "data/barber-pa-questions.json",
+    "data/cosmetology-ar-questions.json",
+    "data/cosmetology-co-questions.json",
+    "data/cosmetology-hi-questions.json",
+    "data/cosmetology-in-questions.json",
+    "data/cosmetology-mi-questions.json",
+    "data/cosmetology-mn-questions.json",
+    "data/cosmetology-nj-questions.json",
+    "data/cosmetology-nv-questions.json",
+    "data/cosmetology-oh-questions.json",
+    "data/cosmetology-va-questions.json",
+    "data/esthetician-in-questions.json",
+    "data/esthetician-mn-questions.json",
+    "data/esthetician-nj-questions.json",
+    "data/esthetician-oh-questions.json",
+    "data/esthetician-va-questions.json",
+    "data/nail-technician-co-questions.json",
+    "data/nail-technician-md-questions.json",
+    "data/nail-technician-mi-questions.json",
+    "data/nail-technician-nj-questions.json",
+    "data/nail-technician-oh-questions.json"
+  ],
+  "categories": {
+    "flSafety": [
+      "BARBERCO-COSAFE-018",
+      "BARBERIN-SKN-005",
+      "BARBERMI-INF-003",
+      "BARBERMI-INF-018",
+      "BARBERPA-SAFE-021",
+      "COSMONJ-SCI-006",
+      "COSMONJ-SCI-034",
+      "ESTHMN-MNSAF-020",
+      "ESTHOH-INF-003",
+      "ESTHVA-VAINF-007",
+      "NAILNJ-TOO-008",
+      "NAILOH-TLS-003"
+    ],
+    "flClients": [
+      "BARBERKS-SCI-024",
+      "BARBERKS-SCI-027",
+      "BARBERKS-SCI-030",
+      "BARBERNC-SCI-030",
+      "BARBEROH-N11",
+      "ESTHNJ-SKN-008",
+      "ESTHVA-ANA-006",
+      "NAILCO-DIS-012",
+      "NAILMD-DIS-001"
+    ],
+    "flFacials": [
+      "BARBERIN-SKN-004",
+      "ESTHIN-HAI-002",
+      "ESTHIN-MUP-003",
+      "ESTHMN-CHM-010",
+      "ESTHMN-MNPFA-002",
+      "ESTHNJ-NJSVC-005"
+    ],
+    "flNails": [
+      "NAILMI-ENH-029",
+      "NAILMI-MINAIL-003",
+      "NAILMI-MINAIL-007",
+      "NAILNJ-MAN-001",
+      "NAILNJ-MAN-002",
+      "NAILNJ-TOO-001"
+    ],
+    "flColor": [
+      "BARBERCO-COCOLOR-006",
+      "BARBERMD-MDCHM-001",
+      "BARBERMD-MDCHM-002",
+      "BARBERPA-CHEM-015",
+      "BARBERPA-CHEM-019",
+      "COSMOAR-HAIR-033",
+      "COSMOHI-HICOLOR-005",
+      "COSMOIN-COL-013",
+      "COSMOIN-COL-023",
+      "COSMOMI-MICOLOR-008",
+      "COSMOMN-COL-001",
+      "COSMONV-COL-008",
+      "COSMOOH-HAR-017",
+      "COSMOVA-HAIR-024"
+    ],
+    "flTexture": [
+      "BARBERIN-CHM-010",
+      "BARBERNC-CON-014",
+      "BARBERNJ-HAIR-032",
+      "COSMOHI-HITEX-008",
+      "COSMOIN-WAV-002",
+      "COSMOIN-WAV-008",
+      "COSMONV-REL-002",
+      "COSMONV-REL-005",
+      "COSMONV-REL-007",
+      "COSMONV-WAV-001",
+      "COSMONV-WAV-007",
+      "COSMONV-WAV-012"
+    ],
+    "flCare": [
+      "BARBERMD-MDSHA-006",
+      "COSMOIN-SHA-001"
+    ],
+    "flStyling": [
+      "BARBERCO-COSTYLE-003",
+      "COSMOAR-HAIR-018",
+      "COSMOAR-HAIR-019",
+      "COSMOCO-COSTYLE-001",
+      "COSMOIN-STY-004"
+    ],
+    "flCutting": [
+      "BARBERNJ-HAIR-003",
+      "BARBERNJ-HAIR-011",
+      "BARBEROH-BCB",
+      "COSMONJ-HAIR-019"
+    ]
+  },
+  "review": {
+    "reader": "statefit-reader-beauty-1",
+    "date": "2026-12-24",
+    "list": "f982e60772d89fe61173f2e70e8a10c97b176d0957d1893408095d85223f64b1"
+  }
+}

@@ -33,6 +33,6 @@ test("a state whose bank is larger than its full-length exam is listed with the 
   for (const exam of STATE_FAMILIES.flatMap(stateVariants).filter((e) => e.statePracticeCount && !e.statePapers && !e.theoryProvider && !isHeld(stateLandingPath(e)))) {
     const line = lines.find((l) => l.startsWith("- [") && l.includes(`](${SITE_URL}${stateLandingPath(exam)}): `));
     assert.ok(line.includes(`: ${stateBankTotal(exam)} questions checked against `), exam.id);
-    assert.equal(line.includes(`that cover them all and a main practice test of ${exam.questionsPerTest} `), !!exam.stateBank, exam.id);
+    assert.equal(line.includes(`that cover them all and ${exam.statePapers ? 'combined practice' : 'a main practice test'} of ${exam.questionsPerTest} `), !!exam.stateBank, exam.id);
   }
 });

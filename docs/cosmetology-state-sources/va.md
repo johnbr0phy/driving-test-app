@@ -36,3 +36,12 @@ Counts are from the [Prov exam page](https://provexam.com/test-information/virgi
 The [item references](../../tools/cosmetology/states/cosmetology-va/sources.md) document the source of each question. Of 110 practice questions, 22 reuse national questions and 88 are new: 10 from the [Virginia regulations](https://register.dls.virginia.gov/vol42/iss05/v42i05.pdf) and 78 general questions from public texts. The [editable rows](../../tools/cosmetology/states/va.json) identify the national items. The statute (Code of Virginia, Title 54.1, Chapter 7) defines the licensed scopes. Rebuild with `python3 -I tools/statefamily/build.py cosmetology`.
 
 Practice shows raw scores, because the bulletin gives the passing score of 75 without a scale.
+
+## Questions added from other state banks
+
+`data/universal/cosmetology-va.json` lists 90 general questions of 35 other state banks (barber, cosmetology, esthetician and nail technician) by ID, which
+brings the practice bank to 200. The counts above are for the 110 questions of the full-length
+practice exam, which stays as it was: the added questions (IDs `COSMOVA-X...`) are in the training
+sets and in the three short tests, which split all 200. Each one keeps the evidence and
+difficulty record of the bank it comes from. The independent state-fit review of the list is
+recorded in its `review` field; while that is null the list is unreviewed.

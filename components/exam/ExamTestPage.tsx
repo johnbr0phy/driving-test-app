@@ -20,7 +20,7 @@ import { Button } from "@/components/ui/button";
 import { Card, CardContent } from "@/components/ui/card";
 import { FocusBar } from "@/components/FocusBar";
 import { generateExamTest, shuffleQuestionOptions } from "@/lib/examTestGenerator";
-import { ExamConfig, examTestLength, isMockTest, statePaperAt } from "@/lib/exams";
+import { ExamConfig, examTestLength, isMockTest, savedTextMayDiffer, statePaperAt } from "@/lib/exams";
 import { Question } from "@/types";
 import { useStore } from "@/store/useStore";
 import { useHydration } from "@/hooks/useHydration";
@@ -128,9 +128,9 @@ export function ExamTestPage({ exam: source }: { exam: ExamConfig }) {
 
   // Keep the store's original question array for answer sync. Changing
   // language must not recreate the attempt or reshuffle its options.
-  const displayed = useMemo(() => testLanguages.length > 1 && questions.length
+  const displayed = useMemo(() => savedTextMayDiffer(source) && questions.length
     ? translateAttempt(source.id, questions, lang)
-    : questions, [source, questions, lang, testLanguages]);
+    : questions, [source, questions, lang]);
 
   const finish = (finalAnswers: { [key: number]: string }) => {
     if (finished.current) return;

@@ -3,6 +3,7 @@ const assert = require("node:assert/strict");
 const { existsSync } = require("node:fs");
 const { join } = require("node:path");
 require("tsx/cjs");
+require("./fixtures/spanish-switch.cjs").showAllSpanish(); // hidden translations keep being checked
 
 const {
   EXAM_VARIANTS, examLandingPath, examPracticeLanguages, examTestTotal,

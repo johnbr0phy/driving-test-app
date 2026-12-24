@@ -269,3 +269,12 @@ Questions appear in bank order.
 | COSMOMN-PNA-004 | Minn. R. 2105.0375, subp. 13. |
 | COSMOMN-PEN-001 | Reinecke JK, Hinshaw MA, Nail health in women, Int J Womens Dermatol 2020;6(2):73-79, PMC7105659 version 1, Onycholysis. |
 | COSMOMN-PEN-002 | OpenStax, Organic Chemistry (2023), Section 31.1, anionic polymerization and super glue. |
+
+## Questions added from other state banks
+
+`data/universal/cosmetology-mn.json` lists 10 general questions of 8 other state banks (barber, cosmetology, esthetician and nail technician) by ID, which
+brings the practice bank to 200. The counts above are for the 190 questions of the full-length
+practice exam, which stays as it was: the added questions (IDs `COSMOMN-X...`) are in the training
+sets and in the three short tests, which split all 200. Each one keeps the evidence and
+difficulty record of the bank it comes from. The independent state-fit review of the list is
+recorded in its `review` field; while that is null the list is unreviewed.

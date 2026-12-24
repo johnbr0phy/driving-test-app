@@ -55,7 +55,7 @@ export function stateSpanishLanding(variant: ExamConfig): TranslatedLandingConte
   const short = Array.from({ length: exam.statePracticeCount ?? 0 }, (_, i) => String(examTestLength(exam, i + 2)));
   const lengths = new Intl.ListFormat("es").format(short);
   const forms = exam.stateBank
-    ? `El simulacro completo reúne ${exam.questionsPerTest} preguntas. Los tres exámenes cortos, de ${lengths} preguntas, se reparten las ${total} de la práctica.`
+    ? `El simulacro ${exam.statePapers ? "combinado" : "completo"} reúne ${exam.questionsPerTest} preguntas. Los tres exámenes cortos, de ${lengths} preguntas, se reparten las ${total} de la práctica.`
     : short.length
     ? `El simulacro ${exam.statePapers ? "combinado" : "completo"} reúne ${total} preguntas. También puedes practicarlas en tres exámenes cortos de ${lengths} preguntas.`
     : `La práctica incluye ${exam.testCount} exámenes de ${exam.questionsPerTest} preguntas cada uno.`;

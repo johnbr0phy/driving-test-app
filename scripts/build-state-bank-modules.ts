@@ -7,8 +7,8 @@
  *   lib/banks/<family>States.ts       every state of a family, for the state
  *                                     landings, tests and lib/banks/all.ts
  *   data/universal/shared/<stem>-questions.json
- *                                     the rows a family's states list from each
- *                                     other's banks, so that one state's chunk
+ *                                     the rows a family's states list from other
+ *                                     state banks, so that one state's chunk
  *                                     does not hold every sibling's bank
  *
  *   npx tsx scripts/build-state-bank-modules.ts [--check]
@@ -32,12 +32,16 @@ export const STATE_BANK_FAMILIES: Record<string, { stem: string; module: string;
 );
 
 const root = join(__dirname, "..");
-const familyBanks = (stem: string) =>
-  EXAM_VARIANTS.filter((v) => STATE_BANK_FAMILIES[v.variantOf as string]?.stem === stem).map((v) => `data/${stem}-${v.jurisdiction!.code.toLowerCase()}-questions.json`);
+/** Families whose exams test the same general material, so a state may also list the others' questions. */
+const RELATED = ["cosmetology", "esthetician", "nailtech", "barber"];
+/** The state banks a family's lists may draw on: its own states', and those of related families. */
+const listableBanks = (family: string) =>
+  EXAM_VARIANTS.filter((v) => v.variantOf === family || (RELATED.includes(family) && RELATED.includes(v.variantOf as string)))
+    .map((v) => `data/${STATE_BANK_FAMILIES[v.variantOf as string].stem}-${v.jurisdiction!.code.toLowerCase()}-questions.json`);
 const check = process.argv.includes("--check");
 const files = new Map<string, string>();
 const spanishIds: string[] = [];
-/** Bank stem -> the sibling rows its states list, by ID. */
+/** Bank stem -> the state-bank rows its states list, by ID. */
 const shared = new Map<string, Map<string, Question>>();
 const readBank = (path: string) => JSON.parse(readFileSync(join(root, path), "utf8")) as Question[];
 
@@ -62,7 +66,7 @@ for (const v of EXAM_VARIANTS) {
     const listedIds = new Set(Object.values(list.categories).flat());
     const source: Question[] = [];
     for (const path of siblings ?? [national]) {
-      if (siblings && (path === bank || !familyBanks(fam.stem).includes(path))) throw new Error(`${listPath}: ${path} is not a sibling state's bank`);
+      if (siblings && (path === bank || !listableBanks(v.variantOf as string).includes(path))) throw new Error(`${listPath}: ${path} is not a state bank this family may list`);
       const rows = readBank(path);
       if (siblings && !rows.some((q) => listedIds.has(q.questionId))) throw new Error(`${listPath}: no listed question comes from ${path}`);
       source.push(...rows);

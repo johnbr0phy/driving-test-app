@@ -41,3 +41,12 @@ The bulletin splits the Maryland subject into licensing and sanitation requireme
 The [item references](../../tools/barber/states/barber-md/sources.md) document the source of each question. Of 100 practice questions, 10 adapt national questions and 90 are new. 12 rest on Maryland's own statute or rules: the ten law questions and two on disinfectant and blood waste. The [editable rows](../../tools/barber/states/md.json) identify the national items. Rebuild with `python3 -I tools/statefamily/build.py barber`.
 
 Maryland's rule sets an EPA-registered, hospital-grade tuberculocidal disinfectant, so no question says that another type is enough in a Maryland shop. Left out: fees and penalty amounts, the exam process, school rules, and the number of apprentices a master barber may have, because the statute and the regulation state it differently (section 4-507 and COMAR 09.16.01.02).
+
+## Questions added from other state banks
+
+`data/universal/barber-md.json` lists 100 general questions of 33 other state banks (barber, cosmetology, esthetician and nail technician) by ID, which
+brings the practice bank to 200. The counts above are for the 100 questions of the full-length
+practice exam, which stays as it was: the added questions (IDs `BARBERMD-X...`) are in the training
+sets and in the three short tests, which split all 200. Each one keeps the evidence and
+difficulty record of the bank it comes from. The independent state-fit review of the list is
+recorded in its `review` field; while that is null the list is unreviewed.

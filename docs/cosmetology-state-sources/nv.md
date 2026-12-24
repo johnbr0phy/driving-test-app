@@ -46,3 +46,12 @@ The handbook says there is no content outline for the state law test. The mix of
 ## Sources and state mapping
 
 The [item references](../../tools/cosmetology/states/cosmetology-nv/sources.md) document the source of each question. Of 125 practice questions, 6 use national sources with state-specific overrides and 119 are new. The [editable rows](../../tools/cosmetology/states/nv.json) identify the original items. Rebuild with `python3 -I tools/statefamily/build.py cosmetology`.
+
+## Questions added from other state banks
+
+`data/universal/cosmetology-nv.json` lists 75 general questions of 30 other state banks (barber, cosmetology, esthetician and nail technician) by ID, which
+brings the practice bank to 200. The counts above are for the 125 questions of the full-length
+practice exam, which stays as it was: the added questions (IDs `COSMONV-X...`) are in the training
+sets and in the three short tests, which split all 200. Each one keeps the evidence and
+difficulty record of the bank it comes from. The independent state-fit review of the list is
+recorded in its `review` field; while that is null the list is unreviewed.

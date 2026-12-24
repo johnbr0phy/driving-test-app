@@ -1,0 +1,152 @@
+{
+  "exam": "cosmetology-in",
+  "bank": [
+    "data/barber-co-questions.json",
+    "data/barber-in-questions.json",
+    "data/barber-ks-questions.json",
+    "data/barber-md-questions.json",
+    "data/barber-mi-questions.json",
+    "data/barber-nc-questions.json",
+    "data/barber-nj-questions.json",
+    "data/barber-oh-questions.json",
+    "data/barber-pa-questions.json",
+    "data/cosmetology-al-questions.json",
+    "data/cosmetology-ar-questions.json",
+    "data/cosmetology-co-questions.json",
+    "data/cosmetology-hi-questions.json",
+    "data/cosmetology-ks-questions.json",
+    "data/cosmetology-mi-questions.json",
+    "data/cosmetology-mn-questions.json",
+    "data/cosmetology-nj-questions.json",
+    "data/cosmetology-nv-questions.json",
+    "data/cosmetology-va-questions.json",
+    "data/esthetician-al-questions.json",
+    "data/esthetician-in-questions.json",
+    "data/esthetician-mn-questions.json",
+    "data/esthetician-nj-questions.json",
+    "data/esthetician-oh-questions.json",
+    "data/esthetician-va-questions.json",
+    "data/nail-technician-al-questions.json",
+    "data/nail-technician-md-questions.json",
+    "data/nail-technician-mi-questions.json",
+    "data/nail-technician-nj-questions.json",
+    "data/nail-technician-oh-questions.json"
+  ],
+  "categories": {
+    "inSafety": [
+      "BARBERCO-COSAFE-018",
+      "BARBERIN-SAF-011",
+      "BARBERIN-SKN-005",
+      "BARBERMD-MDSAF-003",
+      "BARBERMI-INF-003",
+      "BARBERMI-INF-018",
+      "BARBERPA-SAFE-021",
+      "COSMOHI-HISAFE-008",
+      "COSMOMI-CHM-013",
+      "COSMONJ-SCI-006",
+      "COSMONJ-SCI-034",
+      "ESTHAL-ALSAFE-015",
+      "ESTHIN-ELE-001",
+      "ESTHIN-ELE-002",
+      "ESTHIN-SAF-026",
+      "ESTHMN-MNSAF-020",
+      "ESTHOH-INF-003",
+      "ESTHVA-VAINF-007",
+      "NAILAL-ALSAFE-023",
+      "NAILAL-ALSAFE-025",
+      "NAILNJ-INF-003",
+      "NAILNJ-INF-013",
+      "NAILNJ-TOO-008",
+      "NAILOH-INF-021",
+      "NAILOH-TLS-003"
+    ],
+    "inTrichology": [
+      "BARBERKS-SCI-027",
+      "BARBERNC-SCI-030",
+      "BARBEROH-WAV",
+      "COSMONV-TRI-001"
+    ],
+    "inShampoo": [
+      "BARBERMD-MDSHA-006",
+      "COSMOVA-HAIR-042"
+    ],
+    "inStyling": [
+      "BARBERCO-COSTYLE-003",
+      "BARBERMD-MDSTY-003",
+      "BARBERPA-CUT-020",
+      "COSMOAR-HAIR-018",
+      "COSMOAR-HAIR-019",
+      "COSMOCO-COSTYLE-001"
+    ],
+    "inCutting": [
+      "BARBERIN-CUT-008",
+      "BARBERMD-MDCUT-008",
+      "BARBERNJ-HAIR-003",
+      "BARBERNJ-HAIR-011",
+      "BARBEROH-BCB",
+      "BARBEROH-SNG",
+      "COSMONJ-HAIR-011",
+      "COSMONJ-HAIR-019",
+      "COSMONJ-HAIR-024"
+    ],
+    "inColor": [
+      "BARBERCO-COCOLOR-006",
+      "BARBERKS-HAIR-031",
+      "BARBERKS-HAIR-033",
+      "BARBERMD-MDCHM-001",
+      "BARBERMD-MDCON-002",
+      "BARBERMI-COL-006",
+      "BARBERPA-CHEM-015",
+      "BARBERPA-CHEM-019",
+      "COSMOAL-COLOR-007",
+      "COSMOAR-HAIR-033",
+      "COSMOAR-HAIR-037",
+      "COSMOCO-COCOLOR-007",
+      "COSMOKS-HAIR-006",
+      "COSMOMI-MICOLOR-002",
+      "COSMOMI-MICOLOR-008",
+      "COSMOMN-COL-001",
+      "COSMOVA-HAIR-024",
+      "COSMOVA-SCI-034"
+    ],
+    "inWaving": [
+      "BARBERNC-CON-014",
+      "BARBERNC-HAIR-036",
+      "BARBERNJ-HAIR-030",
+      "COSMOMN-PWA-004",
+      "COSMONV-WAV-001",
+      "COSMONV-WAV-012"
+    ],
+    "inRelaxing": [
+      "BARBERIN-CHM-010",
+      "BARBERMD-CHM-013",
+      "BARBERMD-MDCHM-013",
+      "BARBERNJ-HAIR-032",
+      "COSMOAL-TEX-005",
+      "COSMOHI-HITEX-006",
+      "COSMOHI-HITEX-008",
+      "COSMONV-REL-002",
+      "COSMONV-REL-005"
+    ],
+    "inSkin": [
+      "BARBERKS-SCI-024",
+      "BARBERNC-FACE-014",
+      "ESTHIN-HAI-002",
+      "ESTHIN-MUP-003",
+      "ESTHMN-MNPFA-002",
+      "ESTHNJ-NJSVC-005"
+    ],
+    "inNails": [
+      "NAILMD-DIS-001",
+      "NAILMI-ENH-029",
+      "NAILMI-MINAIL-007",
+      "NAILNJ-MAN-002",
+      "NAILNJ-TOO-001"
+    ]
+  },
+  "review": {
+    "reader": "statefit-reader-beauty-2",
+    "date": "2026-12-24",
+    "list": "604daa5b83bc05b485ac83c9c66a35f7715abc15198d8cf14806fb7ac0db2037"
+  }
+}

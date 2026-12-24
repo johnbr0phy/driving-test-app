@@ -52,3 +52,12 @@ The [source list](../../tools/nailtech/states/nailtech-mi/sources.md) names the 
 - The PSI National Manicurist Practical test.
 - Michigan licensing law (hours, fees, renewal), because the theory outline does not test it.
 - Safe water temperature, hot towels and electrical safety: in the outline, but the sources read gave no settled rule to test.
+
+## Questions added from other state banks
+
+`data/universal/nailtech-mi.json` lists 140 general questions of 40 other state banks (barber, cosmetology, esthetician and nail technician) by ID, which
+brings the practice bank to 200. The counts above are for the 60 questions of the full-length
+practice exam, which stays as it was: the added questions (IDs `NAILMI-X...`) are in the training
+sets and in the three short tests, which split all 200. Each one keeps the evidence and
+difficulty record of the bank it comes from. The independent state-fit review of the list is
+recorded in its `review` field; while that is null the list is unreviewed.

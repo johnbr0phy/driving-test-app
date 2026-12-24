@@ -25,7 +25,11 @@ const prefixesOf = (exam) => ({ state: exam.questionIdPrefix, national: getExamB
 const isListed = (exam) => (q) => nationalQuestionId(q.questionId, prefixesOf(exam)) !== null;
 const ownRows = (exam) => json(`data/${STATE_FAMILY_REGISTRY.find((f) => f.id === exam.variantOf).bankStem}-${exam.jurisdiction.code.toLowerCase()}-questions.json`);
 /** A shared question with no other home lives in one state's own file as `<prefix>W<SEG>-NNN`, and its siblings list it from there. */
-const isShared = (exam) => (q) => q.questionId.startsWith(`${exam.questionIdPrefix}W`) && !q.questionId.startsWith(`${exam.questionIdPrefix}WC-`);
+const SHARED_HOMES = ['adjuster']; // Elsewhere a W segment is an original question (cosmetology's waving, WAV).
+const isShared = (exam) => (q) => SHARED_HOMES.includes(exam.variantOf) && q.questionId.startsWith(`${exam.questionIdPrefix}W`) && !q.questionId.startsWith(`${exam.questionIdPrefix}WC-`);
+
+const BEAUTY = ['cosmetology', 'esthetician', 'nailtech', 'barber'];
+const related = (a, b) => a === b || (BEAUTY.includes(a) && BEAUTY.includes(b));
 
 test('every list belongs to a state version with a larger bank, and brings it to 200', () => {
   assert.ok(filled.length > 0);
@@ -55,8 +59,11 @@ test('listed questions show the text of the bank they come from and never repeat
       assert.equal(nationalQuestionId(q.questionId, prefixesOf(exam)), q.sourceQuestionId);
     }
     // A sibling's question can adapt a national one too, so compare what each rests on.
-    const roots = bank.map((q) => (isListed(exam)(q) && source.get(q.sourceQuestionId).sourceQuestionId) || q.sourceQuestionId);
-    assert.equal(new Set(roots).size, bank.length, `${exam.id}: a question is used twice`);
+    const listed = bank.filter(isListed(exam)).map((q) => source.get(q.sourceQuestionId).sourceQuestionId || q.sourceQuestionId);
+    // Two of a state's own questions may name one national question they both came from.
+    const own = new Set(bank.filter((q) => !isListed(exam)(q)).map((q) => q.sourceQuestionId));
+    assert.equal(new Set(listed).size, listed.length, `${exam.id}: a question is listed twice`);
+    assert.deepEqual(listed.filter((id) => own.has(id)), [], `${exam.id}: a listed question is in the state's own bank`);
     assert.equal(new Set(bank.map((q) => q.question)).size, bank.length, `${exam.id}: two questions read the same`);
   }
 });
@@ -76,10 +83,11 @@ test('listed IDs sort after every original ID, so the full-length exam people to
       own.filter((q) => q.category === category).map((q) => q.questionId).sort((a, b) => a.localeCompare(b)));
     assert.deepEqual(examTestQuestions(exam, 1).map((q) => q.questionId), form, exam.id);
     assert.equal(examTestLength(exam, 1), exam.questionsPerTest);
-    // No test was added: the full-length exam and three short tests keep their store IDs and names.
-    assert.equal(examTestTotal(exam), 4, exam.id);
-    assert.deepEqual(examDashboardTestIds(exam), [2, 3, 4, 1].map((n) => exam.idBase + n), exam.id);
-    assert.equal(new Set(examDashboardTestIds(exam).map(routesForExam(exam).stateTestLabel)).size, 4, exam.id);
+    // No test was added: the full-length exam, three short tests and any separate papers keep their store IDs and names.
+    const papers = (exam.statePapers ?? []).map((_, i) => 5 + i);
+    assert.equal(examTestTotal(exam), 4 + papers.length, exam.id);
+    assert.deepEqual(examDashboardTestIds(exam), [2, 3, 4, ...papers, 1].map((n) => exam.idBase + n), exam.id);
+    assert.equal(new Set(examDashboardTestIds(exam).map(routesForExam(exam).stateTestLabel)).size, 4 + papers.length, exam.id);
   }
 });
 
@@ -89,7 +97,9 @@ test('every question is in one training set of the promised size, and the free t
     sets.forEach((questions, i) => assert.equal(questions.length, exam.trainingSets[i].size, `${exam.id} set ${i + 1}`));
     assert.deepEqual(ids(sets.flat()), ids(getExamQuestions(exam.id)));
     assert.ok(examSteps(exam).length >= 8, exam.id);
-    assert.deepEqual(lockedTestIds(exam), [exam.idBase + 3, exam.idBase + 4], exam.id);
+    // Papers lengthen the dashboard, so its last half starts a test later.
+    const papers = (exam.statePapers ?? []).map((_, i) => 5 + i);
+    assert.deepEqual(lockedTestIds(exam), (papers.length ? [4, ...papers] : [3, 4]).map((n) => exam.idBase + n), exam.id);
   }
 });
 
@@ -103,12 +113,14 @@ test('a list over sibling banks loads only the rows it needs, and its IDs lead b
     assert.deepEqual(ids(json(`data/universal/shared/${stem}-questions.json`)), [...used].sort(), family);
     for (const exam of states) {
       const listed = getExamQuestions(exam.id).filter(isListed(exam));
-      const siblings = EXAM_VARIANTS.filter((v) => v.variantOf === family && v.id !== exam.id);
+      const siblings = EXAM_VARIANTS.filter((v) => related(family, v.variantOf) && v.id !== exam.id);
       for (const q of listed) {
         const home = siblings.filter((v) => q.sourceQuestionId.startsWith(v.questionIdPrefix));
         assert.equal(home.length, 1, q.questionId);
         assert.ok(ownRows(home[0]).some((row) => row.questionId === q.sourceQuestionId), q.questionId);
-        assert.ok(q.questionId.startsWith(`${exam.questionIdPrefix}X${home[0].jurisdiction.code}-`), q.questionId);
+        // A sibling's ID keeps its state code, another family's its whole ID.
+        const kept = home[0].variantOf === family ? `${home[0].jurisdiction.code}-` : home[0].questionIdPrefix;
+        assert.ok(q.questionId.startsWith(`${exam.questionIdPrefix}X${kept}`), q.questionId);
       }
     }
   }
@@ -133,13 +145,18 @@ test('a bad list or row is refused', () => {
   assert.throws(() => from(['TGA-A-001', 'TVA-A-004']), /listed twice/);
   assert.throws(() => from(['TGA-A-001'], [q('TPA-A-009', 'NATIONAL-A-001')]), /already in the state bank/);
   assert.throws(() => from(['TGA-A-001'], [q('TPA-XZ-001', 'TPA-XZ-001')]), /must sort after/);
+  // From a related family's banks: the ID keeps the whole home ID.
+  const beauty = { state: 'NAILTX-', national: 'NAIL-' };
+  const mixed = withUniversal([], [q('NAILAL-INF-002', 'NAILAL-INF-002'), q('COSMOAL-INF-002', 'COSMOAL-INF-002')], { exam: 't', bank: ['a', 'b'], categories: { a: ['COSMOAL-INF-002', 'NAILAL-INF-002'] }, review: null }, 'TX', beauty);
+  assert.deepEqual(mixed.map((r) => r.questionId), ['NAILTX-XCOSMOAL-INF-002', 'NAILTX-XAL-INF-002']);
+  assert.deepEqual(mixed.map((r) => nationalQuestionId(r.questionId, beauty)), ['COSMOAL-INF-002', 'NAILAL-INF-002']);
   const row = json('lib/stateVariantSpecs.json').pesticide.find((r) => r.code === 'PA');
   assert.throws(() => stateVariantFromSpec('pesticide', { ...row, bank: { ...row.bank, nope: 3 } }), /bank must hold/);
 });
 
 test('a shared question has one home, and no sibling keeps a copy of it', () => {
   const homes = filled.filter((exam) => ownRows(exam).some(isShared(exam)));
-  assert.deepEqual([...new Set(homes.map((exam) => exam.variantOf))], ['adjuster']);
+  assert.deepEqual([...new Set(homes.map((exam) => exam.variantOf))], SHARED_HOMES);
   for (const family of new Set(homes.map((exam) => exam.variantOf))) {
     const states = filled.filter((exam) => exam.variantOf === family);
     const seen = states.flatMap((exam) => ownRows(exam)).map((q) => q.question);

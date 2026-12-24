@@ -32,3 +32,12 @@ Each of the two written papers has its own timer and raw result. The combined pr
 ## Sources and state mapping
 
 The [item references](../../tools/cosmetology/states/cosmetology-fl/sources.md) document the source material. Of 130 practice questions, 51 use national sources with state-specific overrides and 79 are new. The [editable rows](../../tools/cosmetology/states/fl.json) identify the original items. Rebuild with `python3 -I tools/statefamily/build.py cosmetology`.
+
+## Questions added from other state banks
+
+`data/universal/cosmetology-fl.json` lists 70 general questions of 29 other state banks (barber, cosmetology, esthetician and nail technician) by ID, which
+brings the practice bank to 200. The counts above are for the 130 questions of the full-length
+practice exam, which stays as it was: the added questions (IDs `COSMOFL-X...`) are in the training
+sets and in the three short tests, which split all 200. Each one keeps the evidence and
+difficulty record of the bank it comes from. The independent state-fit review of the list is
+recorded in its `review` field; while that is null the list is unreviewed.

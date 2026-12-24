@@ -29,3 +29,12 @@ PSI bulletin 715, November 30, 2026, p. 14. Use the printed counts where the per
 ## Sources and state mapping
 
 The [item references](../../tools/esthetician/states/esthetician-tx/sources.md) document the original material. Of 75 practice questions, 33 use national sources with state-specific overrides and 42 are new. The [editable rows](../../tools/esthetician/states/tx.json) identify the source of each inherited item. Rebuild with `python3 -I tools/statefamily/build.py esthetician`.
+
+## Questions added from other state banks
+
+`data/universal/esthetician-tx.json` lists 125 general questions of 34 other state banks (barber, cosmetology, esthetician and nail technician) by ID, which
+brings the practice bank to 200. The counts above are for the 75 questions of the full-length
+practice exam, which stays as it was: the added questions (IDs `ESTHTX-X...`) are in the training
+sets and in the three short tests, which split all 200. Each one keeps the evidence and
+difficulty record of the bank it comes from. The independent state-fit review of the list is
+recorded in its `review` field; while that is null the list is unreviewed.

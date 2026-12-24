@@ -33,3 +33,12 @@ The Virginia written exam has 110 scored and 10 unscored pilot items. Practice o
 The ten law items rest on 18VAC41-20-90, 160, 180, 270 and 280. Of the 100 general items, 38 adapt national questions and 62 were written for this form from public sources (US EPA, US Consumer Product Safety Commission, American Academy of Dermatology, OpenStax, open-access dermatology reviews from 2020 and 2025 and an open beauty therapy handbook). NIC lists commercial textbooks, which were not available. The NIC sample questions were not used.
 
 Review the [item references](../../tools/nailtech/states/nailtech-va/sources.md) and [editable rows](../../tools/nailtech/states/va.json). Rebuild with `python3 -I tools/statefamily/build.py nailtech`.
+
+## Questions added from other state banks
+
+`data/universal/nailtech-va.json` lists 90 general questions of 34 other state banks (barber, cosmetology, esthetician and nail technician) by ID, which
+brings the practice bank to 200. The counts above are for the 110 questions of the full-length
+practice exam, which stays as it was: the added questions (IDs `NAILVA-X...`) are in the training
+sets and in the three short tests, which split all 200. Each one keeps the evidence and
+difficulty record of the bank it comes from. The independent state-fit review of the list is
+recorded in its `review` field; while that is null the list is unreviewed.

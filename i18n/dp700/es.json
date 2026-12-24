@@ -125,7 +125,7 @@
   "optionB": "Espacios de trabajo no asignados únicamente",
   "optionC": "Todos los espacios de trabajo existentes y nuevos",
   "optionD": "Espacios de trabajo no asignados y nuevos",
-  "explanation": "Un espacio de trabajo que ya tiene un dominio lo mantiene. Los espacios de trabajo sin dominio se asignan al dominio predeterminado, y también son espacios de trabajo que el usuario crea más adelante."
+  "explanation": "Un área de trabajo que ya tiene dominio lo conserva. Las áreas de trabajo sin dominio se asignan al dominio predeterminado, al igual que las que el usuario cree más adelante."
  },
  "DP700-MGT-017": {
   "question": "¿Quién administra un subdominio en Fabric?",
@@ -176,7 +176,7 @@
   "explanation": "Un proceso de despliegue tiene de dos a 10 etapas."
  },
  "DP700-MGT-023": {
-  "question": "Se creó una canalización de implementación con cuatro etapas. Según la documentación de Microsoft, ¿qué se puede cambiar después de crearla?",
+  "question": "Se creó una canalización de implementación con cuatro etapas. Según la documentación de Microsoft, ¿qué se puede cambiar después de crearla: el número de etapas o sus nombres?",
   "optionA": "Solo los nombres de las etapas",
   "optionB": "Solo el número de etapas",
   "optionC": "Ninguno de los dos",
@@ -281,10 +281,10 @@
  },
  "DP700-SEC-008": {
   "question": "Un usuario está en varios grupos que tienen diferentes roles en un espacio de trabajo. ¿Qué nivel de permiso se aplica?",
-  "optionA": "El más bajo de esas funciones",
+  "optionA": "El menor nivel de esos roles",
   "optionB": "El papel del nuevo grupo",
   "optionC": "El papel del grupo más grande",
-  "optionD": "El más alto de esas funciones",
+  "optionD": "El mayor nivel de esos roles",
   "explanation": "Un usuario en varios grupos obtiene el nivel de permiso más alto que esos roles proporcionan."
  },
  "DP700-SEC-009": {
@@ -437,14 +437,14 @@
   "optionB": "Canalizaciones y cuadernos",
   "optionC": "Elementos de Power BI",
   "optionD": "Elementos de Fabric de cualquier tipo",
-  "explanation": "Se aplica el etiquetado obligatorio para los elementos Power BI. A lakehouse, canalización o almacén de datos todavía se puede guardar sin etiquetar."
+  "explanation": "El etiquetado obligatorio se aplica a los elementos de Power BI. Un lakehouse, una canalización o un almacén de datos aún se puede guardar sin etiqueta."
  },
  "DP700-SEC-028": {
   "question": "¿Qué dirección de herencia descendente de etiquetas de sensibilidad NO es compatible?",
-  "optionA": "Fabric artículo a Power BI artículo",
-  "optionB": "Fabric artículo a Fabric artículo",
-  "optionC": "Power BI elemento a Power BI elemento",
-  "optionD": "Power BI artículo a Fabric artículo",
+  "optionA": "De un elemento de Fabric a uno de Power BI",
+  "optionB": "De un elemento de Fabric a otro de Fabric",
+  "optionC": "De un elemento de Power BI a otro de Power BI",
+  "optionD": "De un elemento de Power BI a uno de Fabric",
   "explanation": "La herencia descendente funciona de un elemento Fabric a un elemento Power BI, pero no de Power BI a Fabric."
  },
  "DP700-ORC-001": {
@@ -453,7 +453,7 @@
   "optionB": "La ejecución falla al principio",
   "optionC": "El horario se apaga",
   "optionD": "Se crea un nuevo parámetro",
-  "explanation": "Los nombres de parámetros en un horario deben coincidir exactamente con los nombres de parámetro del proceso. Un nombre desajustado es ignorado en el tiempo de ejecución, por lo que la ejecución no falla en él."
+  "explanation": "Los nombres de parámetros de una programación deben coincidir exactamente con los de la canalización. Un nombre que no coincida se ignora durante la ejecución, por lo que no hace que esta falle."
  },
  "DP700-ORC-002": {
   "question": "En el contenido dinámico de una canalización de Fabric, ¿qué devuelve la cadena \"@@\"?",
@@ -624,12 +624,12 @@
   "explanation": "La actualización incremental reemplaza las filas de las particiones que cambiaron. Los datos del destino fuera del intervalo de las particiones no se ven afectados."
  },
  "DP700-ING-011": {
-  "question": "En la guía de decisión de Microsoft, la opción almacén de datos o lakehouse descansa en habilidades de equipo y ¿qué más?",
+  "question": "Según la guía de decisión de Microsoft, ¿en qué otro factor, además de las habilidades del equipo, se basa la elección entre un almacén de datos y un lakehouse?",
   "optionA": "Volumen de datos previsto",
   "optionB": "Necesidad de transmisión de la ingestión",
   "optionC": "Necesidad de transacciones multitabla",
   "optionD": "Costo de almacenamiento por terabyte",
-  "explanation": "El guía denomina el conjunto de habilidades del equipo y la necesidad de transacciones multi-tabla como los puntos principales al elegir entre un almacén de datos y un lakehouse."
+  "explanation": "La guía señala las habilidades del equipo y la necesidad de transacciones multitabla como los factores principales para elegir entre un almacén de datos y un lakehouse."
  },
  "DP700-ING-012": {
   "question": "Según la guía de decisión de Microsoft, un equipo domina PySpark y T-SQL y los usuarios de T-SQL solo leen datos. ¿Qué almacén es adecuado?",
@@ -841,8 +841,8 @@
  },
  "DP700-TRN-010": {
   "question": "¿Qué devuelve la función dcount() de KQL?",
-  "optionA": "Un número exacto distinto",
-  "optionB": "Un número estimado distinto",
+  "optionA": "Un recuento exacto de valores distintos",
+  "optionB": "Un recuento estimado de valores distintos",
   "optionC": "Un recuento de filas no nulas",
   "optionD": "Un recuento de filas duplicadas",
   "explanation": "dcount() devuelve una estimación del número de valores distintos, no un recuento exacto."
@@ -853,7 +853,7 @@
   "optionB": "30",
   "optionC": "15",
   "optionD": "null",
-  "explanation": "avg() ignora los valores de null, por lo que promedio 10 y 20 y devuelve 15."
+  "explanation": "avg() ignora los valores null, por lo que calcula el promedio de 10 y 20 y devuelve 15."
  },
  "DP700-TRN-012": {
   "question": "Una tabla KQL tiene cuatro filas con valores 7, 9, null y 12 en la columna Price. ¿Qué devuelve summarize count()?",
@@ -904,7 +904,7 @@
   "explanation": "El esquema de una tabla Delta nueva se crea a partir del primer registro. Las columnas posteriores que no existan en el esquema se omiten de los datos escritos."
  },
  "DP700-STR-002": {
-  "question": "¿Cuál es el período de retención más largo que se puede establecer un torrente de eventos para mantener sus eventos?",
+  "question": "¿Cuál es el período máximo de retención que se puede configurar para los eventos de un eventstream?",
   "optionA": "7 días",
   "optionB": "90 días",
   "optionC": "30 días",
@@ -1064,12 +1064,12 @@
   "explanation": "Una ventana con saltos cuyo intervalo de avance es igual a su tamaño se comporta como una ventana de saltos contiguos (tumbling)."
  },
  "DP700-STR-022": {
-  "question": "¿Cuándo da salida una ventana corredera?",
+  "question": "¿Cuándo genera resultados una ventana deslizante?",
   "optionA": "En cada intervalo fijo de avance",
   "optionB": "Cuando el contenido de la ventana cambia",
   "optionC": "Al final de cada período fijo",
   "optionD": "Cuando vence un tiempo de espera sin eventos",
-  "explanation": "Una ventana corredera da salida en momentos cuando el contenido de la ventana cambia en realidad."
+  "explanation": "Una ventana deslizante genera resultados cuando cambia su contenido."
  },
  "DP700-STR-023": {
   "question": "¿Qué tipo de ventana acepta un tiempo de espera, una duración máxima y una clave de partición opcional?",
@@ -1088,7 +1088,7 @@
   "explanation": "Una ventana de instantánea agrupa eventos que tienen la misma marca de tiempo."
  },
  "DP700-MON-001": {
-  "question": "Por defecto, ¿cuánto tiempo mantiene la vigilancia Fabric área de trabajo los datos que recopila?",
+  "question": "De forma predeterminada, ¿durante cuánto tiempo conserva los datos recopilados la supervisión de un área de trabajo de Fabric?",
   "optionA": "30 días",
   "optionB": "7 días",
   "optionC": "14 días",
@@ -1181,7 +1181,7 @@
   "optionB": "60 minutos",
   "optionC": "24 horas",
   "optionD": "15 minutos",
-  "explanation": "Una consulta completa puede tardar hasta 15 minutos para aparecer en las ideas de consulta."
+  "explanation": "Una consulta completada puede tardar hasta 15 minutos en aparecer en Query insights."
  },
  "DP700-MON-013": {
   "question": "¿Qué consultas omite Query insights de un almacén de Fabric?",
@@ -1344,7 +1344,7 @@
   "explanation": "La evaluación de una sola consulta está limitada a 8 horas. La cifra de 24 horas es el límite de una actualización completa del flujo de datos."
  },
  "DP700-ERR-017": {
-  "question": "¿Cuántas consultas y consultas escenificadas con un destino de salida puede un Dataflow Gen2 mantener, contados juntos?",
+  "question": "¿Cuántas consultas con almacenamiento provisional y consultas con un destino de salida puede contener en total un Dataflow Gen2?",
   "optionA": "50 consultas",
   "optionB": "20 consultas",
   "optionC": "100 consultas",
@@ -1456,7 +1456,7 @@
   "explanation": "En modo de alta concurrencia, la actividad de cuaderno o proceso que inicia la sesión compartida de Spark es la que se factura."
  },
  "DP700-OPT-007": {
-  "question": "Una capacidad Fabric tiene 64 unidades de capacidad. ¿Cuántos Spark VCores es eso antes de estallar?",
+  "question": "Una capacidad de Fabric tiene 64 unidades de capacidad. ¿A cuántos núcleos virtuales de Spark equivale antes de aplicar la capacidad de ráfaga?",
   "optionA": "32 VCores",
   "optionB": "64 VCores",
   "optionC": "128 VCores",
@@ -1473,7 +1473,7 @@
  },
  "DP700-OPT-009": {
   "question": "Autotune está apagado por defecto. ¿En qué ámbitos puede spark.ms.autotune.enabled=true encenderlo?",
-  "optionA": "Un entorno o un período de sesiones",
+  "optionA": "Un entorno o una sesión",
   "optionB": "Un espacio de trabajo o una capacidad",
   "optionC": "Una capacidad o un inquilino",
   "optionD": "Una tabla o una consulta",
@@ -1541,7 +1541,7 @@
   "optionB": "64 MB",
   "optionC": "256 MB",
   "optionD": "1 GB",
-  "explanation": "Fabric Spark apunta 128 MB de archivos para tablas Delta bajo 10 GB y escala hasta 1 GB para tablas de más de 10 TB."
+  "explanation": "Fabric Spark utiliza un tamaño de archivo objetivo de 128 MB para tablas Delta de menos de 10 GB y lo aumenta hasta 1 GB para tablas de más de 10 TB."
  },
  "DP700-OPT-018": {
   "question": "¿Para qué patrón de escritura de una tabla Delta indica Microsoft que Optimize write suele ser útil?",

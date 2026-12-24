@@ -1,18 +1,18 @@
 {
  "questions": {
   "AWSAIF-T1-001": {
-   "stem": "Un equipo de marketing quiere una amplia gama de ideas de lema cada vez que envía el mismo instrucción. ¿Qué ajuste de cambio ayuda?",
-   "explanation": "La temperatura más alta permite que el modelo seleccione menos señales de probabilidad, por lo que las salidas varían más, que se adapta a la neurotormentación. Una temperatura cercana a 0 hace que las respuestas sean consistentes y enfocadas.",
+   "stem": "Un equipo de marketing quiere obtener una gran variedad de ideas de eslóganes cada vez que envía la misma instrucción. ¿Qué cambio de configuración ayuda?",
+   "explanation": "Una temperatura más alta permite al modelo elegir tokens menos probables, por lo que los resultados varían más, algo útil para generar ideas. Una temperatura cercana a 0 hace que las respuestas sean más coherentes y enfocadas.",
    "options": [
-    "Enciende el caché rápido",
-    "Tokens de salida máxima más bajos",
-    "Aumente la temperatura",
-    "Temperatura de montaje cerca de 0"
+    "Activar el almacenamiento en caché de instrucciones",
+    "Reducir el máximo de tokens de salida",
+    "Aumentar la temperatura",
+    "Fijar la temperatura cerca de 0"
    ]
   },
   "AWSAIF-T1-002": {
-   "stem": "Un modelo de contratación puntua solicitantes igualmente calificados más bajo si fueron a ciertas escuelas atadas a un grupo étnico. ¿Cuál característica responsable de AI está fallando?",
-   "explanation": "La equidad significa que los resultados no difieren injustamente en grupos. Una característica proxy como la escuela puede llevar sesgo contra un grupo protegido.",
+   "stem": "Un modelo de contratación da puntuaciones más bajas a aspirantes igualmente cualificados si estudiaron en ciertas escuelas asociadas a un grupo étnico. ¿Qué característica de la IA responsable está fallando?",
+   "explanation": "La equidad significa que los resultados no difieren injustamente entre grupos. Una variable indirecta como la escuela puede introducir un sesgo contra un grupo protegido.",
    "options": [
     "Sostenibilidad",
     "Robustez",
@@ -22,12 +22,12 @@
   },
   "AWSAIF-T1-003": {
    "stem": "Una función de Lambda debe llamar sólo un modelo Bedrock y nada más. ¿Cómo se debe conceder acceso?",
-   "explanation": "Un papel de IAM otorga las credenciales temporales de la función, y una política en el marco de un modelo sigue menos privilegio. Las claves de raíz nunca deben ser utilizadas por las aplicaciones.",
+   "explanation": "Un rol de IAM da a la función credenciales temporales y una política limitada al único modelo cumple el principio de mínimo privilegio. Las aplicaciones nunca deben usar las claves del usuario raíz.",
    "options": [
-    "Papel de la IAM en las actividades menos favorecidas",
-    "Política pública de bucket S3",
-    "Claves de acceso de usuario",
-    "Contraseña de administración compartida"
+    "Rol de IAM con mínimo privilegio",
+    "Política de bucket S3 público",
+    "Claves de acceso del usuario raíz",
+    "Contraseña de administrador compartida"
    ]
   },
   "AWSAIF-T1-004": {
@@ -35,67 +35,67 @@
    "explanation": "Los correos electrónicos de entrenamiento llevan etiquetas (spam o no spam), por lo que el modelo aprende un mapeo de entrada a una respuesta conocida. Eso es aprendizaje supervisado. El aprendizaje no supervisado encuentra estructura en datos sin etiquetas.",
    "options": [
     "Aprendizaje no supervisado",
-    "Enseñanza supervisada",
-    "Reforzamiento del aprendizaje",
-    "Pre-entrenamiento autosupervisado"
+    "Aprendizaje supervisado",
+    "Aprendizaje por refuerzo",
+    "Preentrenamiento autosupervisado"
    ]
   },
   "AWSAIF-T1-005": {
-   "stem": "¿Qué es un símbolo para un modelo de lenguaje grande?",
-   "explanation": "Las LLMs dividen texto en tokens, que a menudo son partes de palabras. Longitud de entrada y salida, límites de contexto y precios se cuentan en tokens.",
+   "stem": "¿Qué es un token para un modelo de lenguaje de gran tamaño?",
+   "explanation": "Los LLM dividen el texto en tokens, que a menudo son partes de palabras. La longitud de entrada y salida, los límites de contexto y los precios se calculan en tokens.",
    "options": [
-    "Una frase completa del texto de entrada",
-    "Contraseña para llamar al modelo API",
-    "neurona única en la red",
-    "Unidad de texto de los procesos modelo"
+    "Una oración completa del texto de entrada",
+    "Contraseña para llamar a la API del modelo",
+    "Una sola neurona de la red",
+    "Unidad de texto que procesa el modelo"
    ]
   },
   "AWSAIF-T1-006": {
    "stem": "Un chatbot de viaje cita una regla de equipaje que la aerolínea no tiene. ¿Cómo se llama esto?",
-   "explanation": "Una alucinación es una salida fluida que es falsa o no soportada. La puesta en marcha de respuestas en documentos de la compañía con RAG ayuda a reducirla.",
+   "explanation": "Una alucinación es una respuesta fluida pero falsa o sin fundamento. Fundamentar las respuestas en documentos de la empresa mediante RAG ayuda a reducirlas.",
    "options": [
     "Alucinación",
-    "Olvidando catastrófico",
+    "Olvido catastrófico",
     "Subajuste",
     "Sobreajuste"
    ]
   },
   "AWSAIF-T1-007": {
-   "stem": "Un modelo se entrena más adelante en pares de respuesta rápida e ideal para que siga las instrucciones mejor. ¿Qué es esto?",
-   "explanation": "La formación continua utiliza el texto de dominio no etiquetado en lugar de hacerlo.",
+   "stem": "Un modelo se entrena adicionalmente con pares de instrucciones y respuestas ideales para seguir mejor las instrucciones. ¿Qué es esto?",
+   "explanation": "El ajuste de instrucciones es un ajuste fino con ejemplos etiquetados de instrucciones y respuestas. El preentrenamiento continuo utiliza en cambio texto del dominio sin etiquetar.",
    "options": [
-    "Tuning de la instrucción",
-    "agrupación no supervisada",
-    "Destilación modelo",
-    "Continuación de la formación previa"
+    "Ajuste de instrucciones (instruction tuning)",
+    "Agrupamiento no supervisado",
+    "Destilación de modelos",
+    "Preentrenamiento continuo"
    ]
   },
   "AWSAIF-T1-008": {
-   "stem": "En un proceso ML, ¿qué etapa convierte las columnas crudas en entradas que el modelo puede utilizar, como el día de semana de un timetamp?",
-   "explanation": "La ingeniería de características crea y transforma variables de entrada de datos brutos. Viene después de la recopilación de datos y antes de la formación.",
+   "stem": "En una canalización de aprendizaje automático, ¿qué etapa transforma columnas de datos brutos en entradas que el modelo puede usar, como el día de la semana a partir de una marca de tiempo?",
+   "explanation": "La ingeniería de características crea y transforma variables de entrada a partir de datos brutos. Ocurre después de la recopilación de datos y antes del entrenamiento.",
    "options": [
-    "Supervisión modelo",
-    "Despliegue modelo",
-    "Ingeniería de la función",
-    "Tuninging Hyperparameter"
+    "Monitorización del modelo",
+    "Despliegue del modelo",
+    "Ingeniería de características",
+    "Ajuste de hiperparámetros"
    ]
   },
   "AWSAIF-T1-009": {
-   "stem": "¿Qué agrega la Generación Aumentada de Retrieval a una respuesta FM?",
-   "explanation": "RAG recupera pasajes relacionados con la pregunta y los añade al instrucción, por lo que el modelo responde los datos actuales y privados sin reentrenamiento.",
+   "stem": "¿Qué añade la generación aumentada por recuperación (RAG) a la respuesta de un modelo fundacional (FM)?",
+   "explanation": "RAG recupera fragmentos relacionados con la pregunta y los añade a la instrucción, por lo que el modelo responde a partir de datos actuales y privados sin volver a entrenarse.",
    "options": [
-    "Pasos recuperados de datos de la empresa",
-    "Cifrado del instrucción",
-    "tokens más rápidas por segundo",
-    "Nuevos pesos entrenados en los documentos"
+    "Fragmentos recuperados de los datos de la empresa",
+    "Cifrado de la instrucción",
+    "Más tokens por segundo",
+    "Pesos nuevos entrenados con los documentos"
    ]
   },
   "AWSAIF-T1-010": {
    "stem": "Un chatbot bancario debe negarse a dar consejos de inversión. ¿Qué política Bedrock Guardrails encaja?",
-   "explanation": "Los temas denegados bloquean temas que define, como el asesoramiento de inversión, en los instrucciones o respuestas. Los filtros de palabras bloquean palabras o frases específicas.",
+   "explanation": "Los temas denegados bloquean asuntos definidos, como los consejos de inversión, en las instrucciones o respuestas. Los filtros de palabras bloquean palabras o frases específicas.",
    "options": [
     "Filtro de información sensible",
-    "Verificación de tierra contextual",
+    "Comprobación de fundamentación contextual",
     "Filtros de palabras",
     "Temas denegados"
    ]
@@ -112,7 +112,7 @@
   },
   "AWSAIF-T1-012": {
    "stem": "Un minorista quiere predecir el importe de ventas del mes próximo para cada tienda. ¿Qué técnica ML encaja?",
-   "explanation": "La regresión predice un número continuo, como una cantidad de ventas. La clasificación predice una categoría, y los registros de grupos de agrupación que no tienen etiquetas.",
+   "explanation": "La regresión predice un número continuo, como un importe de ventas. La clasificación predice una categoría y el agrupamiento reúne registros que no tienen etiquetas.",
    "options": [
     "Regresión",
     "Reducción de la dimensión",
@@ -121,7 +121,7 @@
    ]
   },
   "AWSAIF-T1-013": {
-   "stem": "¿Qué representa una incrustación?",
+   "stem": "¿Qué representa un embedding?",
    "explanation": "Un modelo de embedding convierte texto, imágenes u otro contenido en un vector de números. Los elementos con significado similar terminan juntos, lo que potencia la búsqueda semántica y RAG.",
    "options": [
     "Copia comprimida del archivo original de origen",
@@ -131,23 +131,23 @@
    ]
   },
   "AWSAIF-T1-014": {
-   "stem": "El mismo instrucción a un LLM vuelve a escribir cada vez. ¿Qué propiedad explica esto?",
-   "explanation": "Las LLMs muestra el siguiente token de una distribución de probabilidad, por lo que las salidas pueden variar entre llamadas. La temperatura de bajada las hace más consistentes.",
+   "stem": "La misma instrucción a un LLM produce una redacción distinta cada vez. ¿Qué propiedad explica esto?",
+   "explanation": "Los LLM muestrean el siguiente token de una distribución de probabilidad, de modo que las respuestas pueden variar entre llamadas. Reducir la temperatura aumenta la coherencia.",
    "options": [
     "Interpretabilidad",
-    "Bajo exhaustividad",
+    "Exhaustividad baja",
     "Sobreajuste",
     "No determinismo"
    ]
   },
   "AWSAIF-T1-015": {
    "stem": "Un banco tiene grandes cantidades de texto financiero sin etiquetar y quiere un modelo fluido en sus términos. ¿Qué enfoque encaja?",
-   "explanation": "El entrenamiento continuo mantiene un modelo de base sobre texto de dominio sin etiquetar, por lo que aprende el vocabulario. El ajuste de instrucciones necesita un sistema de respuesta y instrucción etiquetado.",
+   "explanation": "El preentrenamiento continuo sigue entrenando un modelo fundacional con texto del dominio sin etiquetar para que aprenda su vocabulario. El ajuste de instrucciones necesita pares etiquetados de instrucciones y respuestas.",
    "options": [
-    "Plantillas de prontitud con variables",
-    "Pocos disparos",
-    "Tuning de la instrucción",
-    "Continuación de la formación previa"
+    "Plantillas de instrucciones con variables",
+    "Instrucciones con pocos ejemplos (few-shot prompting)",
+    "Ajuste de instrucciones",
+    "Preentrenamiento continuo"
    ]
   },
   "AWSAIF-T1-016": {

@@ -191,15 +191,13 @@ were read again 2026-12-24 with every citation below.
 - ALTA Best Practices, version 5.0. <https://www.alta.org/policies-and-standards/policy-forms/download?formID=725&type=pdf> , fetched 2026-12-22.
   TIANC-XPRI-016.
 - ALTA Commitment for Title Insurance 2021 v. 01.00 (07-01-2021), ALTA redline. <https://www.alta.org/policies-and-standards/policy-forms/downloadSub?formSubID=2159&type=pdf> , fetched 2026-12-22.
-  TIANC-XPOL-003, TIANC-XPOL-006, TIANC-XPOL-008, TIANC-XPOL-013, TIANC-XPRI-014, TIANC-XPRI-016, TIANC-XPRI-019.
+  TIANC-XPOL-003, TIANC-XPOL-006, TIANC-XPOL-008, TIANC-XPOL-013, TIANC-XPRI-014, TIANC-XPRI-016, TIANC-XPRI-019, TIANC-XSRC-017.
 - ALTA Homeowner's Policy 2021 v. 01.01 (07-01-2021), ALTA redline. <https://www.alta.org/policies-and-standards/policy-forms/downloadSub?formSubID=2201&type=pdf> , fetched 2026-12-22.
   TIANC-XPOL-327.
 - ALTA Loan Policy comparison chart, 2021 v. 01.00 (07-01-2021) column. <https://www.alta.org/policies-and-standards/policy-forms/downloadSub?formSubID=2156&type=pdf> , fetched 2026-12-22.
   TIANC-XPOL-024, TIANC-XPOL-025, TIANC-XPOL-026, TIANC-XPOL-027, TIANC-XPOL-028, TIANC-XPOL-029.
 - ALTA Owner's Policy comparison chart, 2021 v. 01.00 (07-01-2021) column. <https://www.alta.org/policies-and-standards/policy-forms/downloadSub?formSubID=2157&type=pdf> , fetched 2026-12-22.
   TIANC-XDES-019, TIANC-XPOL-006, TIANC-XPOL-010, TIANC-XPOL-011, TIANC-XPOL-012, TIANC-XPOL-013, TIANC-XPOL-014, TIANC-XPOL-015, TIANC-XPOL-017, TIANC-XPOL-020, TIANC-XPOL-021, TIANC-XPOL-027, TIANC-XPOL-030, TIANC-XPOL-037, TIANC-XPOL-039, TIANC-XPOL-040, TIANC-XPOL-409, TIANC-XPOL-410, TIANC-XPOL-411, TIANC-XPRI-003, TIANC-XPRI-004, TIANC-XPRI-010.
-- ALTA endorsement chart, 2006 and 2021 forms. <https://www.alta.org/policies-and-standards/policy-forms/download?formID=716&type=pdf> , fetched 2026-12-22.
-  TIANC-XSRC-017.
 - BLM Specifications for Descriptions of Land. <https://www.blm.gov/sites/default/files/SpecificationsForDescriptionsOfLand.pdf> , fetched 2026-12-22.
   TIANC-XDES-001, TIANC-XDES-003, TIANC-XDES-004, TIANC-XDES-006, TIANC-XSRC-205.
 - Business Law and the Legal Environment, v. 1.0, open textbook. <https://saylordotorg.github.io/text_business-law-and-the-legal-environment-v1.0-a/s16-03-interpretation-of-agreements-p.html> , fetched 2026-12-22.
@@ -286,3 +284,5 @@ were read again 2026-12-24 with every citation below.
   TIANC-XSRC-023.
 - Wex legal encyclopedia, Cornell Legal Information Institute. <https://www.law.cornell.edu/wex/partition> , fetched 2026-12-22.
   TIANC-XSRC-023.
+- ALTA Endorsement 9 (2021 v. 01.00, 08-01-2025), ALTA redline. <https://www.alta.org/policies-and-standards/policy-forms/downloadSub?formSubID=2266&type=pdf> , fetched 2026-12-24.
+  TIANC-XSRC-017.

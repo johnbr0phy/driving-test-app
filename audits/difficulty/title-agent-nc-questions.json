@@ -1449,14 +1449,14 @@
     },
     "TIANC-XSRC-017": {
       "mistakes": {
-        "1": "Thinks the insurer covers the surface owner for the loss of minerals already severed.",
-        "2": "Thinks mineral rights are left out by the printed exclusions.",
-        "3": "Confuses a matter that stays on title with a Requirement to be met before closing."
+        "1": "The learner thinks a deed to the land always carries everything beneath it, so the minerals stay in the title being insured even though an earlier deed gave them to someone else.",
+        "2": "The learner confuses exclusions, which are printed in the policy form and apply to every property, with exceptions, which list matters the search found against this parcel.",
+        "3": "The learner thinks every recorded matter found in the search must be cleared before closing, so treats the severed minerals like a mortgage to be released instead of an interest that stays outstanding."
       },
-      "defence": "The learner must know where a known outstanding interest goes, choosing between exception, exclusion and requirement.",
-      "revision": "f3baab36ea062ba1f2f660bcaf623efeda894925e4dde44484054cca24d06088",
+      "defence": "The options are short, parallel and free of place names or stock form labels, so they do not mark the key. Exception and exclusion are both real title terms that sound alike, and separating them is the skill tested: the learner must know that a recorded interest found for this parcel is an exception while exclusions are standard printed terms. The options-only reader was left with a coin flip between those two, which shows that wording alone does not settle the choice.",
+      "revision": "8fcecb741efd3d8b7aafe9c60152877f963cf2315408a6632fd887dd3c33409c",
       "novice": "knowledge",
-      "rule": "Must know severed minerals go in Schedule B as an exception, not a requirement or printed exclusion",
+      "rule": "Must know that a title commitment lists a specific recorded matter affecting this property (such as an earlier mineral severance) as a Schedule B exception, whereas exclusions are the standard preprinted matters in the policy form. Common sense only drops C (severed minerals are not part of what is insured) and probably D, leaving exception and exclusion as a near coin flip.",
       "pick": 0,
       "why": "G"
     },

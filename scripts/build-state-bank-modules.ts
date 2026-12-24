@@ -34,10 +34,15 @@ export const STATE_BANK_FAMILIES: Record<string, { stem: string; module: string;
 
 const root = join(__dirname, "..");
 /** Families whose exams test the same general material, so a state may also list the others' questions. */
-const RELATED = ["cosmetology", "esthetician", "nailtech", "barber"];
+const BEAUTY = ["cosmetology", "esthetician", "nailtech", "barber"];
+const RELATED: Record<string, string[]> = {
+  ...Object.fromEntries(BEAUTY.map((family) => [family, BEAUTY])),
+  // Title agents are tested on the ownership, deed, lien and closing questions brokers are. Not the other way round.
+  titleagent: ["realestatebroker"],
+};
 /** The state banks a family's lists may draw on: its own states', and those of related families. */
 const listableBanks = (family: string) =>
-  EXAM_VARIANTS.filter((v) => v.variantOf === family || (RELATED.includes(family) && RELATED.includes(v.variantOf as string)))
+  EXAM_VARIANTS.filter((v) => v.variantOf === family || !!RELATED[family]?.includes(v.variantOf as string))
     .map((v) => `data/${STATE_BANK_FAMILIES[v.variantOf as string].stem}-${v.jurisdiction!.code.toLowerCase()}-questions.json`);
 const check = process.argv.includes("--check");
 const files = new Map<string, string>();

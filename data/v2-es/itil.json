@@ -1,12 +1,12 @@
 {
  "questions": {
   "ITIL-T1-001": {
-   "stem": "¿Cómo se priorizarán los incidentes?",
+   "stem": "¿Cómo deben priorizarse los incidentes?",
    "options": [
-    "Por el equipo de apoyo que los manejará, así que la cola de cada equipo está equilibrada",
-    "En el orden en que se les informa al mostrador de servicios, de modo que cada usuario sea tratado de manera justa e igual",
-    "Por la antigüedad de la persona que informó el incidente al mostrador de servicios",
-    "Basado en una clasificación acordada, para que aquellos con mayor impacto empresarial se resuelvan primero"
+    "Según el equipo de soporte que los atenderá, de modo que la cola de cada equipo esté equilibrada",
+    "En el orden en que se comunican a la mesa de servicio, para tratar a todos los usuarios de forma justa y equitativa",
+    "Según la antigüedad de la persona que comunicó el incidente a la mesa de servicio",
+    "Según una clasificación acordada, para que se resuelvan primero los de mayor impacto en el negocio"
    ],
    "explanation": "Los incidentes se priorizan según una clasificación acordada, normalmente basada en el impacto y la urgencia, de modo que los incidentes con mayor impacto empresarial se resuelvan primero."
   },
@@ -24,121 +24,121 @@
    "stem": "¿Cuál es el propósito de la práctica de gestión de la seguridad de la información?",
    "options": [
     "Planificar y gestionar el ciclo de vida completo de todos los activos de TI utilizados por la organización",
-    "Para hacer nuevos y modificados servicios y características disponibles para su uso por la organización",
-    "Para asegurar que los proveedores de la organización y su rendimiento se gestionan adecuadamente",
-    "Proteger la información necesaria por la organización para llevar a cabo su actividad"
+    "Poner servicios y características nuevos o modificados a disposición de la organización para su uso",
+    "Asegurar que los proveedores de la organización y su desempeño se gestionen adecuadamente",
+    "Proteger la información que la organización necesita para realizar su actividad empresarial"
    ],
-   "explanation": "La gestión de la seguridad de la información protege la información que la organización necesita para llevar a cabo su negocio, lo que incluye la gestión de riesgos a la confidencialidad, la integridad y la disponibilidad."
+   "explanation": "La gestión de la seguridad de la información protege la información necesaria para que la organización realice su actividad empresarial, incluida la gestión de riesgos para la confidencialidad, integridad y disponibilidad."
   },
   "ITIL-T1-004": {
    "stem": "¿Qué es un principio guía?",
    "options": [
-    "Una métrica utilizada para juzgar si un servicio ha cumplido los objetivos establecidos en su acuerdo",
-    "Una recomendación que guía a una organización en todas las circunstancias, independientemente de los cambios en sus objetivos, estrategias o estructura",
-    "Un proceso que describe los pasos necesarios para mover un servicio del diseño a la operación en vivo",
-    "Una norma obligatoria que debe seguirse exactamente como está escrita en cada iniciativa de gestión de servicios, sea cual sea el contexto de la organización"
+    "Una métrica utilizada para determinar si un servicio ha cumplido los objetivos establecidos en su acuerdo",
+    "Una recomendación que guía a una organización en todas las circunstancias, independientemente de cambios en objetivos, estrategias o estructura",
+    "Un proceso que describe los pasos necesarios para pasar un servicio del diseño a la operación en producción",
+    "Una norma obligatoria que debe seguirse exactamente como está escrita en toda iniciativa de gestión de servicios, con independencia del contexto de la organización"
    ],
-   "explanation": "Los principios rectores son universales, recomendaciones duraderas que pueden guiar a una organización en todas las circunstancias, no son reglas ni procesos, y son adoptados y adaptados a cada contexto."
+   "explanation": "Los principios guía son recomendaciones universales y duraderas que pueden guiar a una organización en todas las circunstancias. No son reglas ni procesos, y se adoptan y adaptan según cada contexto."
   },
   "ITIL-T1-005": {
-   "stem": "¿Cuál es la definición de servicio ITIL?",
+   "stem": "¿Cuál es la definición de servicio según ITIL?",
    "options": [
-    "Una descripción formal de uno o más productos y recursos, diseñados para atender las necesidades de un grupo determinado de consumidores",
-    "Una configuración de los recursos de una organización diseñada para ofrecer valor para un consumidor",
-    "Un medio de creación de valor favorable facilitando resultados que los clientes quieren, sin que ellos controlen costos y riesgos específicos",
-    "Cooperación entre un proveedor de servicios y un consumidor de servicios para ofrecer productos acordados"
+    "Una descripción formal de uno o más productos y recursos diseñados para atender las necesidades de un grupo objetivo de consumidores",
+    "Una configuración de recursos de una organización diseñada para ofrecer valor a un consumidor",
+    "Un medio para posibilitar la creación conjunta de valor facilitando los resultados que desean los clientes, sin que tengan que gestionar costos y riesgos específicos",
+    "Una cooperación entre un proveedor de servicios y un consumidor de servicios para entregar los resultados directos acordados"
    ],
-   "explanation": "Un servicio permite la co-creación de valor facilitando los resultados que los clientes quieren mientras el proveedor toma costos y riesgos específicos. Una oferta de servicio es la descripción formal, un producto es una configuración de recursos, y una relación de servicio es la cooperación."
+   "explanation": "Un servicio posibilita la creación conjunta de valor facilitando los resultados que desean los clientes, mientras el proveedor asume costos y riesgos específicos. Una oferta de servicio es la descripción formal, un producto es una configuración de recursos y una relación de servicio es la cooperación."
   },
   "ITIL-T1-006": {
    "stem": "¿Cuál es una de las cuatro dimensiones de la gestión de servicios?",
    "options": [
     "Productos y servicios",
-    "Flujos y procesos de valor",
+    "Flujos de valor y procesos",
     "Gobernanza, riesgo y cumplimiento",
-    "Planifica, haz, comprueba, actúa"
+    "Planificar, hacer, verificar, actuar"
    ],
-   "explanation": "Las cuatro dimensiones son organizaciones y personas; información y tecnología; socios y proveedores; y corrientes de valor y procesos; se aplican a todo el sistema de valor de servicio."
+   "explanation": "Las cuatro dimensiones son organizaciones y personas; información y tecnología; socios y proveedores; y flujos de valor y procesos. Se aplican a todo el sistema de valor del servicio."
   },
   "ITIL-T1-007": {
-   "stem": "Un incidente complejo no encaja en la experiencia de un equipo. Varios especialistas de diferentes equipos trabajan juntos hasta que está claro quién está mejor colocado para continuar. ¿Cómo se llama esta técnica?",
+   "stem": "Un incidente complejo no encaja en la especialización de un solo equipo. Varios especialistas de diferentes equipos colaboran hasta que queda claro quién está en mejor posición para continuar. ¿Cómo se llama esta técnica?",
    "options": [
-    "Escala",
+    "Escalamiento",
     "Control de errores",
-    "Enjambre",
+    "Trabajo colaborativo en enjambre (swarming)",
     "Triaje"
    ],
-   "explanation": "El intercambio reúne a muchos interesados para trabajar en un incidente al principio, hasta que se deje claro cuál de ellos está mejor colocado para continuar y que puede volver a otro trabajo."
+   "explanation": "Swarming reúne a diversas partes interesadas para trabajar en un incidente desde el principio hasta que queda claro quién está en mejor posición para continuar y quién puede volver a otras tareas."
   },
   "ITIL-T1-008": {
-   "stem": "Un equipo de mejora realiza una evaluación de base de los tiempos actuales de satisfacción del cliente y resolución de incidentes. ¿En qué etapa del modelo de mejora continua es en?",
+   "stem": "Un equipo de mejora realiza una evaluación de referencia de la satisfacción actual del cliente y los tiempos de resolución de incidentes. ¿En qué paso del modelo de mejora continua está?",
    "options": [
     "¿Dónde estamos ahora?",
     "¿Cuál es la visión?",
-    "¿Llegamos allí?",
-    "Adoptar medidas"
+    "¿Hemos llegado?",
+    "Actuar"
    ],
-   "explanation": "'¿Dónde estamos ahora?' evalúa el estado actual, a menudo con una evaluación de base, para que el progreso posterior pueda ser medido en contra de él."
+   "explanation": "«¿Dónde estamos ahora?» evalúa el estado actual, a menudo mediante una evaluación de referencia, para que los avances posteriores puedan medirse respecto a ella."
   },
   "ITIL-T1-009": {
    "stem": "¿Qué práctica establece y nutre los vínculos entre la organización y sus partes interesadas a nivel estratégico y táctico?",
    "options": [
-    "Gestión de las relaciones",
-    "Gestión de nivel de servicios",
+    "Gestión de relaciones",
+    "Gestión de niveles de servicio",
     "Gestión de proveedores",
-    "Servicio de recepción"
+    "Mesa de servicio"
    ],
-   "explanation": "La gestión de relaciones establece y fomenta vínculos con los interesados a nivel estratégico y táctico. La gestión de nivel de servicio establece objetivos basados en empresas; el servicio es el único punto de contacto para los usuarios."
+   "explanation": "La gestión de relaciones establece y fomenta vínculos con las partes interesadas en los niveles estratégico y táctico. La gestión de niveles de servicio establece objetivos basados en el negocio; la mesa de servicio es el punto único de contacto para los usuarios."
   },
   "ITIL-T1-010": {
-   "stem": "Una organización quiere sustituir su herramienta de escritorio de servicio. Antes de diseñar algo nuevo, el equipo observa cómo los agentes utilizan la herramienta actual y cuáles características dependen. ¿Qué principio guía aplica?",
+   "stem": "Una organización desea sustituir su herramienta de mesa de servicio. Antes de diseñar algo nuevo, el equipo observa cómo utilizan los agentes la herramienta actual y de qué funciones dependen. ¿Qué principio guía se aplica?",
    "options": [
     "Optimizar y automatizar",
     "Centrarse en el valor",
     "Mantenerlo sencillo y práctico",
-    "Comience donde está"
+    "Empezar donde se está"
    ],
-   "explanation": "Comience donde se dice que no se debe empezar desde cero: evalúe el estado actual directamente, observándolo, para encontrar lo que se puede reutilizar. Ver la herramienta existente en uso es observación directa."
+   "explanation": "Empezar donde se está indica que no hay que comenzar desde cero, sino evaluar el estado actual directamente, observándolo, para identificar lo que puede reutilizarse. Observar la herramienta existente en uso es una observación directa."
   },
   "ITIL-T1-011": {
-   "stem": "¿Qué declaración sobre los tiempos de resolución de incidentes es CORRECT?",
+   "stem": "¿Qué afirmación sobre los tiempos de resolución de incidentes es CORRECTA?",
    "options": [
-    "Cada incidente debe tener el mismo tiempo de destino, cualquiera sea su impacto",
-    "Los plazos de destino deben fijarse sólo después de que se haya resuelto el incidente",
-    "Los tiempos de resolución no deben compartirse con los usuarios, para evitar quejas cuando el equipo de apoyo no tenga un objetivo",
-    "Los plazos de solución de objetivos deben acordarse, documentarse y comunicarse para establecer expectativas realistas"
+    "Todos los incidentes deben tener el mismo tiempo objetivo, independientemente de su impacto",
+    "Los tiempos objetivo solo se deben establecer después de resolver el incidente",
+    "Los tiempos de resolución no se deben compartir con los usuarios para evitar quejas cuando el equipo de soporte no alcance un objetivo",
+    "Los tiempos objetivo de resolución deben acordarse, documentarse y comunicarse para establecer expectativas realistas"
    ],
-   "explanation": "El ITIL recomienda acordar, documentar y comunicar los plazos de resolución de objetivos para que los usuarios tengan expectativas realistas."
+   "explanation": "ITIL recomienda acordar, documentar y comunicar los tiempos objetivo de resolución para que los usuarios tengan expectativas realistas. Los objetivos varían según la prioridad."
   },
   "ITIL-T1-012": {
-   "stem": "En una empresa que compra un servicio de nómina, el director financiero acepta el presupuesto, el gerente de RRH define los requisitos y es responsable de los resultados, y los empleados de RRHH utilizan el servicio todos los días. ¿Qué papel juega el gerente de RRRHH?",
+   "stem": "En una empresa que compra un servicio de nómina, el director financiero aprueba el presupuesto, el gerente de RR. HH. define los requisitos y responde por los resultados, y los empleados de RR. HH. utilizan el servicio a diario. ¿Qué rol desempeña el gerente de RR. HH.?",
    "options": [
     "Usuario",
     "Proveedor",
     "Cliente",
-    "Patrocinadores"
+    "Patrocinador"
    ],
    "explanation": "El cliente define los requisitos para un servicio y se hace responsable de los resultados de su consumo. El patrocinador autoriza el presupuesto y los usuarios utilizan el servicio."
   },
   "ITIL-T1-013": {
-   "stem": "Una organización está decidiendo si se debe ejecutar su centro de datos en sí o utilizar un proveedor de nube, y considera costos, su enfoque estratégico y la experiencia disponible. ¿Qué dimensión de la gestión de servicios es MAINLY abordando?",
+   "stem": "Una organización decide si operar su propio centro de datos o usar un proveedor de nube, y considera el costo, su enfoque estratégico y los conocimientos especializados disponibles. ¿Qué dimensión de la gestión de servicios aborda PRINCIPALMENTE?",
    "options": [
     "Información y tecnología",
     "Organizaciones y personas",
     "Socios y proveedores",
-    "Flujos y procesos de valor"
+    "Flujos de valor y procesos"
    ],
-   "explanation": "La dimensión de los socios y proveedores abarca las relaciones con otras organizaciones y la estrategia de contratación. Entre los factores que se indican en esa elección figuran el enfoque estratégico, la cultura, la escasez de recursos, las preocupaciones en materia de costos, los conocimientos especializados, las limitaciones externas y las modalidades de demanda."
+   "explanation": "La dimensión de socios y proveedores abarca las relaciones con otras organizaciones y la estrategia de aprovisionamiento. Entre los factores de esa decisión se encuentran el enfoque estratégico, la cultura, la escasez de recursos, los costos, los conocimientos especializados, las restricciones externas y los patrones de demanda."
   },
   "ITIL-T1-014": {
-   "stem": "¿Qué declaración sobre el registro continuo de mejora (CIR) es CORRECT?",
+   "stem": "¿Qué afirmación sobre el registro de mejora continua (CIR) es CORRECTA?",
    "options": [
-    "Se utiliza para rastrear y gestionar ideas de mejora de la identificación a la acción final",
-    "Es una lista de todos los cambios que se han autorizado y programado para su aplicación",
-    "Se registran únicamente las mejoras sugeridas por el personal directivo superior, que se financiarán en el próximo ejercicio financiero",
-    "Es la base de datos de los elementos de configuración y las relaciones entre ellos"
+    "Se utiliza para realizar el seguimiento y gestionar ideas de mejora desde su identificación hasta la acción final",
+    "Es una lista de todos los cambios autorizados y programados para su implementación",
+    "Registra únicamente mejoras sugeridas por la alta dirección para financiar en el próximo ejercicio",
+    "Es la base de datos de elementos de configuración y de las relaciones entre ellos"
    ],
-   "explanation": "Un CIR rastrea y gestiona ideas de mejora de identificación a acción final, y ayuda a priorizarlas. Una organización puede tener varios CIRs a diferentes niveles."
+   "explanation": "Un CIR permite realizar el seguimiento y gestionar ideas de mejora desde su identificación hasta la acción final, y ayuda a priorizarlas. Una organización puede tener varios CIR en diferentes niveles."
   },
   "ITIL-T1-015": {
    "stem": "¿Cuál es la definición de ITIL de un evento?",

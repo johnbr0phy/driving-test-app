@@ -559,47 +559,47 @@
     "Aislamiento",
     "Atomicidad"
    ],
-   "explanation": "La solución impide que las transacciones concurrentes interfieran, por lo que otra consulta ve el estado antes de la transferencia o el estado después de ella, nunca una mezcla."
+   "explanation": "El aislamiento evita que las transacciones concurrentes interfieran entre sí, de modo que otra consulta ve el estado anterior a la transferencia o el posterior, nunca una mezcla de ambos."
   },
   "DP900-T2-004": {
    "stem": "Una fila LineItem es única sólo por OrderNo y ItemNo juntos. ¿Cómo se llama ese par?",
    "options": [
     "Una familia de columnas",
-    "Una llave extranjera",
-    "Una llave compuesta",
-    "Un índice de surrogativas"
+    "Una clave externa",
+    "Una clave compuesta",
+    "Un índice sustituto"
    ],
    "explanation": "Una clave compuesta es una combinación única de columnas. Las filas de LineItem se identifican por el número de pedido más el número de artículo juntos."
   },
   "DP900-T2-005": {
-   "stem": "Una base de datos está ocupada por unas horas al día y ocio de otra manera. ¿Qué opciones de computación facturas para el cálculo usado y puede pausar?",
+   "stem": "Una base de datos se utiliza durante unas horas al día y queda inactiva el resto del tiempo. ¿Qué opción de cómputo factura según el cómputo usado y puede ponerse en pausa?",
    "options": [
     "Serverless",
-    "Hiperescala",
+    "Hyperscale",
     "Business Critical",
-    "Grupo elástica"
+    "Grupo elástico"
    ],
-   "explanation": "Las escalas de nivel de computación sin servidor dentro de un rango, facturas para el cálculo que utiliza y puede auto-pausa cuando se encaje en el Propósito General."
+   "explanation": "El nivel de cómputo sin servidor escala dentro de un intervalo, factura según el cómputo utilizado y permite la pausa automática cuando está inactivo en General Purpose."
   },
   "DP900-T2-006": {
-   "stem": "Un gerente quiere un gran número mostrando ventas totales en un panel de control. ¿Qué ajuste visual?",
+   "stem": "Un gerente quiere mostrar las ventas totales como una cifra grande en un panel. ¿Qué objeto visual es adecuado?",
    "options": [
-    "Gráfico de línea",
+    "Gráfico de líneas",
     "Tarjeta",
-    "Parcela de ladrillo",
+    "Gráfico de dispersión",
     "Matriz"
    ],
-   "explanation": "Una tarjeta muestra una sola figura clave, como ventas totales. Los gráficos de línea y scatter muestran tendencias y relaciones."
+   "explanation": "Una tarjeta muestra una sola cifra clave, como las ventas totales. Los gráficos de líneas y de dispersión muestran tendencias y relaciones."
   },
   "DP900-T2-007": {
-   "stem": "Una aplicación escribe una nueva línea a un bloque de registro cada pocos segundos y nunca cambia líneas anteriores. ¿Qué tipo de bloque encaja?",
+   "stem": "Una aplicación escribe una nueva línea en un blob de registros cada pocos segundos y nunca cambia las líneas anteriores. ¿Qué tipo de blob es adecuado?",
    "options": [
-    "Blob de bloque",
+    "Blob en bloques",
     "Blob de almacenamiento en frío",
-    "Página blob",
-    "Apéndice blob"
+    "Blob en páginas",
+    "Blob en anexos"
    ],
-   "explanation": "Los bloques de apéndice son bloques optimizados para operaciones de apéndice: sólo se pueden añadir bloques al final, que se adapta a los registros."
+   "explanation": "Los blobs en anexos son blobs en bloques optimizados para operaciones de anexado: solo se pueden agregar bloques al final, lo que es adecuado para registros."
   },
   "DP900-T2-008": {
    "stem": "¿Cuál es el Cosmos DB API nativo que consulta documentos JSON con una sintaxis similar a SQL?",
@@ -612,17 +612,17 @@
    "explanation": "La API para NoSQL, una vez llamada SQL API, es la API nativa de Cosmos DB: almacena documentos JSON y los consulta con sintaxis similar a SQL."
   },
   "DP900-T2-009": {
-   "stem": "¿Qué característica de Fabric replica continuamente una Azure SQL Database en OneLake en tiempo real cercano sin un proceso?",
+   "stem": "¿Qué característica de Fabric replica continuamente una base de datos de Azure SQL Database en OneLake casi en tiempo real sin una canalización?",
    "options": [
-    "Activador",
-    "Espejo",
-    "Atajos",
+    "Activator",
+    "Creación de reflejos (mirroring)",
+    "Accesos directos",
     "Políticas de ciclo de vida"
    ],
-   "explanation": "El espejo de Fabric mantiene una copia casi real de fuentes como Azure SQL Database, Azure Cosmos DB y Snowflake en OneLake, sin canalización para construir."
+   "explanation": "La creación de reflejos de Fabric conserva en OneLake una copia casi en tiempo real de orígenes como Azure SQL Database, Azure Cosmos DB y Snowflake, sin que sea necesario crear una canalización."
   },
   "DP900-T2-010": {
-   "stem": "En un modelo de datos para clientes, ¿cuál es el número de teléfono de un cliente?",
+   "stem": "En un modelo de datos de clientes, ¿qué es el número de teléfono de un cliente?",
    "options": [
     "Un atributo",
     "Una transacción",
@@ -634,12 +634,12 @@
   "DP900-T2-011": {
    "stem": "¿Cuál es la diferencia entre ETL y ELT?",
    "options": [
-    "Cuantas veces se actualizan los datos",
-    "Cuando los datos se transforman",
-    "¿Qué herramienta funciona el trabajo?",
-    "Ya sea que los datos estén cifrados"
+    "Con qué frecuencia se actualizan los datos",
+    "Cuándo se transforman los datos",
+    "Qué herramienta ejecuta el trabajo",
+    "Si los datos están cifrados"
    ],
-   "explanation": "ETL transforma los datos antes de cargarlos en la tienda analítica; ELT lo carga primero y lo transforma después, un patrón común en los lagos."
+   "explanation": "ETL transforma los datos antes de cargarlos en el almacén analítico; ELT los carga primero y los transforma después, un patrón común en los lakehouses."
   },
   "DP900-T2-012": {
    "stem": "¿Qué objeto acelera las consultas que se filtran en una columna pero retrasa los insertos y actualizaciones?",
@@ -656,43 +656,43 @@
    "options": [
     "General Purpose",
     "Basic",
-    "Hiperescala",
-    "Grupo elástica"
+    "Hyperscale",
+    "Grupo elástico"
    ],
-   "explanation": "Hyperscale admite bases de datos de hasta 128 TB con escala rápida y respaldo rápido y restauración. Un grupo elástico es una forma de compartir recursos, no un nivel de tamaño."
+   "explanation": "Hyperscale admite bases de datos de hasta 128 TB con escalado rápido y copias de seguridad y restauraciones rápidas. Un grupo elástico es una forma de compartir recursos, no un nivel de tamaño."
   },
   "DP900-T2-014": {
-   "stem": "¿Qué visual compara las ventas en un puñado de categorías de productos con mayor claridad?",
+   "stem": "¿Qué objeto visual compara las ventas entre unas pocas categorías de productos con mayor claridad?",
    "options": [
     "Tarjeta",
     "Gráfico de barras o columnas",
-    "Parcela de ladrillo",
-    "Gráfico de línea con marcadores"
+    "Gráfico de dispersión",
+    "Gráfico de líneas con marcadores"
    ],
    "explanation": "Los gráficos de barras y columnas comparan valores entre categorías discretas. Los gráficos de líneas se adaptan a las tendencias en tiempo continuo."
   },
   "DP900-T2-015": {
-   "stem": "Un equipo SQL quiere una tienda relacional totalmente gestionada en Fabric con estrictos esfuerzos de schema y T-SQL. ¿Qué artículo cabe?",
+   "stem": "Un equipo de SQL quiere un almacén relacional completamente administrado en Fabric que aplique estrictamente el esquema y admita T-SQL. ¿Qué elemento es adecuado?",
    "options": [
     "Fabric Warehouse",
     "Fabric Lakehouse",
-    "Casa de eventos",
-    "Ataque OneLake"
+    "Eventhouse",
+    "Acceso directo de OneLake"
    ],
-   "explanation": "Un almacén de Fabric es un almacén relacional gestionado queried con T-SQL y con fuerte aplicación de esquemas. Un Lakehouse se adapta a datos mixtos y semiestructurados y trabajo de Spark."
+   "explanation": "Fabric Warehouse es un almacén relacional administrado que se consulta con T-SQL y aplica estrictamente el esquema. Un Lakehouse es adecuado para datos mixtos y semiestructurados y trabajos con Spark."
   },
   "DP900-T2-016": {
-   "stem": "¿Qué nivel online tiene un mínimo de 90 días y trajes rara vez leen datos que deben ser legibles de inmediato?",
+   "stem": "¿Qué nivel en línea tiene un mínimo de 90 días y es adecuado para datos que se leen rara vez pero deben estar disponibles de inmediato?",
    "options": [
     "Hot",
     "Cold",
     "Cool",
     "Premium"
    ],
-   "explanation": "El tier frío está en línea con un mínimo de 90 días. Cool tiene un mínimo de 30 días y un archivo, que está fuera de línea, 180 días."
+   "explanation": "Cold es un nivel en línea con un mínimo de 90 días. Cool tiene un mínimo de 30 días y Archive, que está sin conexión, de 180 días."
   },
   "DP900-T2-017": {
-   "stem": "¿Qué formato agrega un registro de transacción a los archivos de Parquet para dar transacciones y versionado de ACID en almacenamiento de archivos?",
+   "stem": "¿Qué formato agrega un registro de transacciones a archivos Parquet para proporcionar transacciones ACID y control de versiones en almacenamiento de archivos?",
    "options": [
     "Delta Lake",
     "Líneas JSON",
@@ -702,14 +702,14 @@
    "explanation": "Delta Lake es un formato de almacenamiento de código abierto construido en Parquet. Su registro de transacciones permite transacciones ACID, versionación de datos y actualizaciones confiables en archivos en un lago de datos."
   },
   "DP900-T2-018": {
-   "stem": "¿Cuál carga de trabajo es un mal ajuste para Cosmos DB, según la orientación DP-900 de Microsoft?",
+   "stem": "¿Qué carga de trabajo no es adecuada para Cosmos DB, según la guía DP-900 de Microsoft?",
    "options": [
-    "Perfiles de usuario para una gran aplicación móvil",
-    "Telemetría de IoT desde dispositivos",
-    "Carros de compra para una tienda web",
-    "Complejo se une a través de muchas tablas"
+    "Perfiles de usuario de una aplicación móvil grande",
+    "Telemetría de dispositivos de IoT",
+    "Carritos de compra de una tienda web",
+    "Combinaciones (joins) complejas entre muchas tablas"
    ],
-   "explanation": "Cosmos DB se adapta a IoT, juegos, minoristas y aplicaciones web o móviles. Los equipos de trabajo con complejas conexiones multi-tabla encajan en un servicio relacional como Azure SQL Database mejor."
+   "explanation": "Cosmos DB es adecuado para IoT, videojuegos, comercio minorista y aplicaciones web o móviles. Las cargas de trabajo con combinaciones complejas entre múltiples tablas se adaptan mejor a un servicio relacional como Azure SQL Database."
   },
   "DP900-T2-019": {
    "stem": "¿Qué componente Azure Databricks maneja la gobernanza, el control de acceso y el linaje para datos?",
@@ -717,22 +717,22 @@
     "Lakeflow",
     "Databricks SQL",
     "Unity Catalog",
-    "Genio"
+    "Genie"
    ],
-   "explanation": "El catálogo Unity proporciona gobernanza, control de acceso, linaje y descubrimiento en Azure Databricks. Los canalizaciones Lakeflow manejan la ingestión y transformación."
+   "explanation": "Unity Catalog proporciona gobernanza, control de acceso, linaje y descubrimiento de datos en Azure Databricks. Las canalizaciones de Lakeflow gestionan la ingesta y transformación."
   },
   "DP900-T2-020": {
-   "stem": "Los científicos de datos deben ejecutar Spark en las mismas tablas que los analistas consultan con SQL, en una tienda. ¿Qué tipo de tienda encaja?",
+   "stem": "Los científicos de datos deben ejecutar Spark sobre las mismas tablas que consultan los analistas con SQL, en un único almacén. ¿Qué tipo de almacén es adecuado?",
    "options": [
-    "Tienda de valor clave",
-    "Casa del lago de datos",
-    "Mart de datos",
+    "Almacén de clave-valor",
+    "Data lakehouse",
+    "Data mart",
     "Base de datos OLTP"
    ],
-   "explanation": "Un lagos de datos almacena archivos en un lago de datos pero expone tablas que puede consultar con SQL, combinando las fortalezas de ambos."
+   "explanation": "Un data lakehouse almacena archivos en un lago de datos, pero expone tablas que pueden consultarse con SQL, combinando las ventajas de ambos."
   },
   "DP900-T2-021": {
-   "stem": "¿Qué declaración elimina un permiso que se dio antes?",
+   "stem": "¿Qué instrucción elimina un permiso concedido anteriormente?",
    "options": [
     "REVOKE",
     "DENY",
@@ -742,14 +742,14 @@
    "explanation": "REVOKE elimina un permiso otorgado previamente. DENY rechaza explícitamente un permiso, DROP elimina un objeto y DELETE elimina las filas."
   },
   "DP900-T2-022": {
-   "stem": "Una aplicación almacena datos geométricos como polígonos y utiliza una base de datos de relación con objetos. ¿Qué servicio Azure cabe?",
+   "stem": "Una aplicación almacena datos geométricos, como polígonos, y utiliza una base de datos relacional de objetos. ¿Qué servicio de Azure es adecuado?",
    "options": [
     "Azure Database for PostgreSQL",
     "Azure Database for MySQL",
     "Azure Table Storage",
     "Azure SQL Managed Instance"
    ],
-   "explanation": "PostgreSQL es una base de datos de objetos relacionales híbridos que admite tipos de datos personalizados y geométricos como líneas, círculos y polígonos."
+   "explanation": "PostgreSQL es una base de datos híbrida relacional de objetos que admite tipos de datos personalizados y geométricos, como líneas, círculos y polígonos."
   },
   "DP900-T2-023": {
    "stem": "¿La mayoría de los modelos semánticos incluyen una tabla de dimensión para qué atributo común?",

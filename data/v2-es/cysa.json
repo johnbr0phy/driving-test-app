@@ -1160,94 +1160,94 @@
    "explanation": "La caché ARP reside en memoria y cambia en minutos, por lo que es una de las fuentes más volátiles. El archivo de intercambio, de hibernación y los registros de eventos se almacenan en disco y perduran más."
   },
   "CYSA-T2-031": {
-   "stem": "Un gerente pide al analista que agregue una lista de 10 principales de los hallazgos de mayor riesgo al informe mensual de vulnerabilidad. ¿Cuál es el valor principal de esta lista?",
+   "stem": "Un gerente pide al analista añadir al informe mensual de vulnerabilidades una lista de los diez hallazgos de mayor riesgo. ¿Cuál es el valor principal de esta lista?",
    "options": [
-    "Se centra en el esfuerzo en los riesgos más altos",
-    "Prueba que el escáner cubre cada activo",
-    "Reemplaza la necesidad de una política de SLA",
-    "Muestra a los auditores cada hallazgo fue fijo"
+    "Centra el esfuerzo en los riesgos más altos",
+    "Demuestra que el escáner cubre cada activo",
+    "Sustituye la necesidad de una política de SLA",
+    "Muestra a los auditores que se corrigieron todos los hallazgos"
    ],
-   "explanation": "Una lista de 10 puntos de referencia limita el tiempo de remediación en los hallazgos que más importan. No dice nada sobre cobertura de escaneo y no reemplaza los plazos de remediación."
+   "explanation": "Una lista de los diez principales hallazgos dirige el tiempo limitado de corrección a los más importantes. No indica nada sobre la cobertura de análisis ni sustituye los plazos de corrección."
   },
   "CYSA-T2-032": {
-   "stem": "La evidencia sugiere que un empleado copia los archivos de clientes antes de renunciar. ¿Quién debería involucrar al equipo de IR antes de entrevistar al empleado?",
+   "stem": "La evidencia sugiere que un empleado copió archivos de clientes antes de dimitir. ¿A quién debe involucrar el equipo de respuesta a incidentes antes de entrevistarlo?",
    "options": [
-    "El equipo de relaciones públicas solo",
+    "Solo al equipo de relaciones públicas",
     "Un contratista forense externo",
-    "Los compañeros de trabajo directos del empleado",
-    "Recursos humanos y asesoramiento jurídico"
+    "Los compañeros directos del empleado",
+    "Recursos humanos y asesoría jurídica"
    ],
-   "explanation": "Los casos internos plantean empleo y cuestiones legales, por lo que los derechos humanos y legales guían la entrevista y cómo se manejan las pruebas. Los trabajadores pueden dar consejos al empleado o difundir rumores."
+   "explanation": "Los casos de amenazas internas plantean cuestiones laborales y legales, así que RR. HH. y asesoría jurídica orientan la entrevista y el manejo de la evidencia. Los compañeros podrían alertar al empleado o difundir rumores."
   },
   "CYSA-T2-033": {
    "stem": "La cuenta de directorio de un empleado en las instalaciones fue desactivada hace 20 minutos, sin embargo, el registro de inicio de sesión en la nube muestra la cuenta iniciando sesión en webmail hace 5 minutos. La sincronización de directorios se ejecuta cada 30 minutos. ¿Lo que explica esto?",
    "options": [
-    "El mostrador de ayuda había vuelto a habilitar la cuenta",
-    "El cambio no había sido sincronizado con la nube todavía",
+    "La mesa de ayuda había vuelto a habilitar la cuenta",
+    "El cambio aún no se había sincronizado con la nube",
     "El token MFA del usuario había sido clonado",
-    "El registro de auditorías de la nube corre un día detrás"
+    "El registro de auditoría de nube lleva un día de retraso"
    ],
    "explanation": "En una configuración híbrida la desactivación tiene efecto en la nube sólo después del próximo ciclo de sincronización, por lo que la cuenta todavía funcionó allí. Para casos urgentes el analista también debe desactivar la cuenta o revocar sus sesiones directamente en el directorio de la nube."
   },
   "CYSA-T2-034": {
-   "stem": "El mostrador de ayuda recibe una llamada telefónica de alguien que afirma ser el CFO, que viaja y necesita urgentemente un reset de contraseña antes de una reunión de la junta. ¿Qué ataque representa lo más probable?",
+   "stem": "La mesa de ayuda recibe una llamada de alguien que dice ser el director financiero (CFO), está de viaje y necesita urgentemente restablecer su contraseña antes de una reunión del consejo. ¿Qué ataque representa probablemente?",
    "options": [
     "Tailgating",
     "Smishing",
     "Whaling",
     "Vishing"
    ],
-   "explanation": "Vishing es el phishing de voz, aquí con un pretexto urgente y un ejecutivo impersonado. Whaling apunta a ejecutivos como víctimas, generalmente por correo electrónico, y smishing utiliza mensajes de texto."
+   "explanation": "Vishing es phishing por voz, aquí con un pretexto urgente y suplantación de un ejecutivo. Whaling se dirige a ejecutivos como víctimas, normalmente por correo electrónico; smishing usa mensajes de texto."
   },
   "CYSA-T2-035": {
-   "stem": "Un analista comprueba que expone Remote Desktop y obtiene esta salida:\n$$\\begin{array}{l}\\texttt{Nmap scan report for 10.8.4.11}\\\\\\texttt{3389/tcp open\\ \\ \\ \\ \\ \\ ms-wbt-server}\\\\\\texttt{Nmap scan report for 10.8.4.12}\\\\\\texttt{3389/tcp closed\\ \\ \\ \\ ms-wbt-server}\\\\\\texttt{Nmap scan report for 10.8.4.15}\\\\\\texttt{3389/tcp open\\ \\ \\ \\ \\ \\ ms-wbt-server}\\\\\\texttt{Nmap scan report for 10.8.4.20}\\\\\\texttt{3389/tcp filtered\\ \\ ms-wbt-server}\\\\\\texttt{Nmap scan report for 10.8.4.31}\\\\\\texttt{3389/tcp open\\ \\ \\ \\ \\ \\ ms-wbt-server}\\end{array}$$\n¿Cuántos anfitriones tienen Remote Desktop abierto? Escriba el número solamente.",
-   "explanation": "El puerto 3389 está abierto el 10.8.4.11, 10.8.4.15 y 10.8.4.31. El host cerrado respondió con un reseteo y el filtro no dio respuesta, por lo que ninguno se confirma como accesible."
+   "stem": "Un analista comprueba qué hosts exponen Escritorio remoto y obtiene este resultado:\n$$\\begin{array}{l}\\texttt{Nmap scan report for 10.8.4.11}\\\\\\texttt{3389/tcp open\\ \\ \\ \\ \\ \\ ms-wbt-server}\\\\\\texttt{Nmap scan report for 10.8.4.12}\\\\\\texttt{3389/tcp closed\\ \\ \\ \\ ms-wbt-server}\\\\\\texttt{Nmap scan report for 10.8.4.15}\\\\\\texttt{3389/tcp open\\ \\ \\ \\ \\ \\ ms-wbt-server}\\\\\\texttt{Nmap scan report for 10.8.4.20}\\\\\\texttt{3389/tcp filtered\\ \\ ms-wbt-server}\\\\\\texttt{Nmap scan report for 10.8.4.31}\\\\\\texttt{3389/tcp open\\ \\ \\ \\ \\ \\ ms-wbt-server}\\end{array}$$\n¿Cuántos hosts tienen Escritorio remoto abierto? Escribe solo el número.",
+   "explanation": "El puerto 3389 está abierto en 10.8.4.11, 10.8.4.15 y 10.8.4.31. El host con puerto cerrado respondió con un RST y el filtrado no respondió, así que no se confirma el acceso a ninguno de ellos."
   },
   "CYSA-T2-036": {
    "stem": "Un usuario publica una reseña de producto que contiene una etiqueta de script. Cada comprador que abre la página de producto ejecuta el script, que envía su cookie de sesión a un host externo. ¿Qué vulnerabilidad es esta?",
    "options": [
-    "Cross-site scripting almacenado",
-    "scripts multi-site basados en DOM",
+    "Script entre sitios almacenado (XSS almacenado)",
+    "Script entre sitios basado en DOM",
     "Falsificación de solicitudes entre sitios",
-    "Guionaje cruzado reflejado"
+    "Script entre sitios reflejado (XSS reflejado)"
    ],
-   "explanation": "El script se guarda en el servidor y se sirve a cada visitante, lo que lo hace almacenado XSS. Reflected XSS bounces script de una sola solicitud artesanal, y los arreglos para ambos son codificación de salida más una política de seguridad de contenido."
+   "explanation": "El script se guarda en el servidor y se sirve a cada visitante, lo que lo convierte en XSS almacenado. XSS reflejado devuelve el script desde una única solicitud manipulada; las correcciones para ambos son codificación de salida y una política de seguridad de contenido."
   },
   "CYSA-T2-037": {
-   "stem": "Un SIEM recibe registros de tres proveedores de cortafuegos que cada nombre del campo de dirección fuente de manera diferente. ¿Qué función SIEM los mapea a un campo común para que funcione una sola búsqueda?",
+   "stem": "Un SIEM recibe registros de tres proveedores de firewalls, cada uno de los cuales denomina de modo distinto el campo de dirección de origen. ¿Qué función del SIEM los asigna a un campo común para que funcione una sola búsqueda?",
    "options": [
     "Correlación",
     "Agregación",
     "Normalización",
     "Deduplicación"
    ],
-   "explanation": "La normalización analiza el formato de cada proveedor en un esquema común. Enlaces de correlación eventos relacionados una vez que comparten campos, y la agregación recoge registros en un solo lugar."
+   "explanation": "La normalización analiza cada formato de proveedor y lo convierte en un esquema común. La correlación enlaza eventos relacionados cuando comparten campos y la agregación recopila registros en un solo lugar."
   },
   "CYSA-T2-038": {
-   "stem": "Un analista está construyendo una línea de tiempo de intrusión. Coincide cada observación a su fase de Ciberma de Mata.",
+   "stem": "Un analista elabora una cronología de una intrusión. Relaciona cada observación con su fase de Cyber Kill Chain.",
    "rows": [
-    "Escaneos de puertos de los servidores web públicos de una IP",
-    "Un correo electrónico de phishing con un enlace malicioso llega a los usuarios",
+    "Análisis de puertos de servidores web públicos desde una IP",
+    "Un correo de phishing con enlace malicioso llega a los usuarios",
     "Una estación de trabajo contacta con un dominio externo cada 60 segundos",
-    "Un archivo de archivos de RRH se envía a través de HTTPS"
+    "Un archivo de documentos de RR. HH. se envía fuera mediante HTTPS"
    ],
    "columns": [
-    "Medidas relativas a los objetivos",
+    "Acciones sobre objetivos",
     "Mando y control",
     "Entrega",
     "Reconocimiento"
    ],
-   "explanation": "El escaneo es un reconocimiento, el correo electrónico que llega a los usuarios es la entrega, el valor regular es el canal de comandos y control, y el envío de datos está actuando en el objetivo (exfiltración)."
+   "explanation": "El análisis es reconocimiento, el correo que llega a usuarios es entrega, la comunicación periódica es el canal de mando y control, y el envío de datos es actuar sobre el objetivo (exfiltración)."
   },
   "CYSA-T2-039": {
    "stem": "Un laboratorio ha verificado imágenes de evidencia con MD5 solamente. El abogado se preocupa de que las colisiones MD5 puedan ser utilizadas para desafiar las pruebas. ¿Qué cambio mejor aborda la preocupación?",
    "options": [
-    "Cifra cada imagen con AES-256",
-    "Almacene una segunda copia en un NAS",
-    "Compresa cada imagen para guardar espacio",
+    "Cifrar cada imagen con AES-256",
+    "Almacenar una segunda copia en NAS",
+    "Comprimir cada imagen para ahorrar espacio",
     "Añadir un hash SHA-256 de cada imagen"
    ],
-   "explanation": "SHA-256 no tiene ninguna colisión práctica, por lo que grabarla junto o en lugar de MD5 fortalece la prueba de integridad. La cifrado protege la confidencialidad pero no prueba que la imagen no se cambia."
+   "explanation": "SHA-256 no tiene colisiones prácticas conocidas, así que registrarlo junto a MD5 o en su lugar refuerza la prueba de integridad. El cifrado protege la confidencialidad, pero no demuestra que la imagen no haya cambiado."
   },
   "CYSA-T2-040": {
    "stem": "Un correo electrónico de phishing se vincula a un dominio que el analista nunca ha visto. ¿Qué herramienta muestra cuándo se registró el dominio y a través de qué registrador?",
@@ -1255,7 +1255,7 @@
     "netstat",
     "WHOIS",
     "nslookup",
-    "trazar ruta"
+    "traceroute"
    ],
    "explanation": "WHOIS devuelve datos de registro como fecha de creación, registrador y servidores de nombres, y un dominio creado hace días es un signo de phishing común. nslookup resuelve el nombre a los registros pero no muestra detalles de registro."
   },
@@ -1270,149 +1270,149 @@
    "explanation": "Debian y Ubuntu escriben eventos de autenticación, incluyendo accesos sshd, a /var/log/auth.log. Los sistemas de familia Red Hat utilizan /var/log/secure para los mismos eventos."
   },
   "CYSA-T2-042": {
-   "stem": "Un equipo quiere una herramienta gratuita de código abierto que empalme una aplicación web y realiza análisis activos automatizados contra ella como un paso en el proceso CI. ¿Qué herramienta encaja?",
+   "stem": "Un equipo quiere una herramienta gratuita de código abierto que explore una aplicación web mediante rastreo (spidering) y realice análisis activos automatizados como paso de la canalización de CI. ¿Qué herramienta encaja?",
    "options": [
     "GDB",
     "Prowler",
-    "Nesso",
+    "Nessus",
     "ZAP"
    ],
-   "explanation": "ZAP es un escáner dinámico y proxy web de código abierto con estipulación, escaneo activo y automatización para canalizacións. Nessus es un escáner de vulnerabilidad de red general y Prowler audita cuentas de nube."
+   "explanation": "ZAP es un proxy web y escáner dinámico de código abierto con rastreo, análisis activo y automatización para canalizaciones. Nessus es un escáner general de vulnerabilidades de red y Prowler audita cuentas de nube."
   },
   "CYSA-T2-043": {
-   "stem": "Un registro del servidor web muestra esta petición:\n¿$$\\begin{array}{l}\\texttt{GET /download?file=..\\%2F..\\%2F..\\%2Fetc\\%2Fpasswd HTTP/1.1}\\end{array}$$\n¿Qué ataque se está intentando?",
+   "stem": "Un registro del servidor web muestra esta petición:\n$\\begin{array}{l}\\texttt{GET /download?file=..\\%2F..\\%2F..\\%2Fetc\\%2Fpasswd HTTP/1.1}\\end{array}$$\n¿Qué ataque se está intentando?",
    "options": [
-    "Inclusión de archivos remotos",
-    "Traversal de caminos",
-    "Inyección de mando",
+    "Inclusión remota de archivos",
+    "Recorrido de rutas (path traversal)",
+    "Inyección de comandos",
     "Inyección SQL"
    ],
-   "explanation": "Las secuencias codificadas .. / intentan salir de la carpeta de descarga para leer un archivo del sistema. La solución es mapear solicitudes a una lista de nombres de archivos en lugar de pasar caminos a través; la inclusión de archivos remotos carga un archivo de otro servidor."
+   "explanation": "Las secuencias codificadas ../ intentan salir de la carpeta de descargas para leer un archivo del sistema. La corrección consiste en relacionar solicitudes con una lista de nombres de archivo permitidos en vez de dejar pasar rutas; la inclusión remota carga un archivo de otro servidor."
   },
   "CYSA-T2-044": {
-   "stem": "Pajar un servidor web público rompe una integración crítica, y la fijación del proveedor está a 60 días. ¿Qué debe incluir el plan de acción hasta que se pueda aplicar el parche?",
+   "stem": "Aplicar un parche a un servidor web público hace fallar una integración crítica y la corrección del proveedor tardará 60 días. ¿Qué debe incluir el plan de acción hasta que se pueda aplicar el parche?",
    "options": [
     "Una regla de la WAF como un control compensatorio",
     "Una aceptación de riesgos sin fecha final",
     "Una puntuación inferior de base CVSS en el hallazgo",
     "Eliminación del host del alcance de la exploración"
    ],
-   "explanation": "Un control compensatorio como una regla de WAF reduce el riesgo mientras la solución real espera, y el plan debe seguir el parche. Una aceptación abierta deja la exposición sin fecha de revisión."
+   "explanation": "Un control compensatorio como una regla de WAF reduce el riesgo mientras se espera la corrección definitiva y el plan debe seguir haciendo seguimiento del parche. Una aceptación sin plazo deja la exposición sin fecha de revisión."
   },
   "CYSA-T2-045": {
-   "stem": "Después de que una nueva norma SIEM se en vivo, el volumen de alerta triplicado y los analistas cierran el 90% de sus alertas como benign. ¿Qué recomienda el informe SOC mensual?",
+   "stem": "Después de poner en producción una nueva regla de SIEM se triplicó el volumen de alertas y los analistas cierran el 90 % como benignas. ¿Qué debe recomendar el informe mensual del SOC?",
    "options": [
-    "Aumentar las alertas de la regla a la crítica",
-    "Apaga todas las reglas de correlación SIEM",
-    "Contratar más analistas de nivel 1 para alertas",
-    "Sintonizar la regla para cortar falsos positivos"
+    "Elevar la gravedad de alertas de la regla a crítica",
+    "Desactivar todas las reglas de correlación de SIEM",
+    "Contratar más analistas de nivel 1 para las alertas",
+    "Ajustar la regla para reducir falsos positivos"
    ],
-   "explanation": "Una regla que en su mayoría dispara sobre la actividad benign desperdicia tiempo analista y entierra alertas reales, por lo que debe ser sintonizado. Añadiendo personal trata el síntoma y deja el ruido en su lugar."
+   "explanation": "Una regla que se activa sobre todo por actividad benigna desperdicia tiempo del analista y oculta alertas reales, de modo que debe ajustarse. Añadir personal trata el síntoma, pero deja el ruido."
   },
   "CYSA-T2-046": {
-   "stem": "Una muestra produce un informe limpio después de 5 minutos en el banco de arena, pero el mismo archivo infectó una estación de trabajo. Los anillos en la muestra muestran una llamada que espera 20 minutos antes de hacer algo. ¿Qué explica el informe limpio?",
+   "stem": "Una muestra produce un informe limpio tras cinco minutos en el sandbox, pero el mismo archivo infectó una estación de trabajo. Las cadenas de texto de la muestra indican una llamada que espera 20 minutos antes de realizar acciones. ¿Qué explica el informe limpio?",
    "options": [
-    "Embalaje que ocultaba las cuerdas del archivo",
-    "Una colisión con un archivo limpio",
-    "Un falso positivo en la alerta original de EDR",
-    "Evasión de la caja de arena por ejecución retardada"
+    "Empaquetado que ocultó las cadenas de texto del archivo",
+    "Colisión de hash con un archivo limpio",
+    "Falso positivo en la alerta original de EDR",
+    "Evasión del sandbox mediante ejecución retardada"
    ],
-   "explanation": "El malware suele dormir más tiempo que una caja de arena funciona, por lo que el análisis termina antes de que comience cualquier comportamiento malicioso. El embalaje oculta el código del análisis estático pero no impide que la muestra actúe en una caja de arena."
+   "explanation": "El malware puede esperar más tiempo que el que dura un análisis de sandbox, así que el análisis termina antes de que empiece el comportamiento malicioso. El empaquetado oculta código del análisis estático, pero no impide que la muestra actúe en el sandbox."
   },
   "CYSA-T2-047": {
-   "stem": "Dos semanas después de cerrar una brecha, el equipo de IR se reúne para revisar lo que funcionó, lo que falló y qué cambiar. En el clásico ciclo de vida de respuesta de incidentes de cuatro fases, ¿qué fase es esta?",
+   "stem": "Dos semanas después de cerrar una filtración, el equipo de respuesta a incidentes se reúne para revisar qué funcionó, qué falló y qué cambiar. En el ciclo de vida clásico de respuesta a incidentes de cuatro fases de NIST, ¿qué fase es esta?",
    "options": [
     "Detección y análisis",
     "Preparación",
     "Actividad posterior al incidente",
     "Contención, erradicación y recuperación"
    ],
-   "explanation": "La reunión de aprendizaje de las lecciones es la actividad posterior al incidente, cuyos productos se vuelven a preparar. La retención, la erradicación y la recuperación ya habían terminado cuando se cerró el incidente."
+   "explanation": "La reunión de lecciones aprendidas es actividad posterior al incidente, cuyos resultados retroalimentan la preparación. Contención, erradicación y recuperación ya habían terminado al cerrar el incidente."
   },
   "CYSA-T2-048": {
-   "stem": "Un analista está planeando la recogida en un host en marcha. Clasifique cada fuente de evidencia como volátil o no volátil.",
+   "stem": "Un analista planea recopilar evidencia de un host en ejecución. Clasifica cada fuente como volátil o no volátil.",
    "rows": [
-    "Establecimiento de conexiones TCP",
-    "Contenido de la RAM",
-    "Archivo de prefetch en el disco",
-    "Registros archivados SIEM"
+    "Conexiones TCP establecidas",
+    "Contenido de RAM",
+    "Archivos Prefetch en disco",
+    "Registros archivados del SIEM"
    ],
    "columns": [
     "Volátil",
     "No volátil"
    ],
-   "explanation": "Las conexiones de red y RAM se pierden cuando el host se apaga o cambia de estado, por lo que son volátiles. Los archivos en disco y los registros ya archivados en el SIEM persisten."
+   "explanation": "Las conexiones de red y RAM se pierden cuando el host se apaga o cambia de estado, de modo que son volátiles. Los archivos en disco y registros archivados en el SIEM persisten."
   },
   "CYSA-T2-049": {
-   "stem": "Un panel SIEM muestra miles de registros de eventos de seguridad de Windows 4625 de un servidor en una hora. ¿Qué registran estos eventos?",
+   "stem": "Un panel de SIEM muestra miles de registros de seguridad de Windows con ID de evento 4625 de un servidor en una hora. ¿Qué registran esos eventos?",
    "options": [
-    "Logos exitosos",
-    "Uso credencial explícito",
-    "Intentos de apertura de aire libre fallidos",
-    "Consignaciones de cuenta"
+    "Inicios de sesión correctos",
+    "Uso explícito de credenciales",
+    "Intentos fallidos de inicio de sesión",
+    "Bloqueos de cuentas"
    ],
-   "explanation": "El ID 4625 de evento es una cuenta que no se ha registrado, por lo que un ráfago de ellos sugiere la conjetura de contraseña. Los logotipos exitosos son 4624 y los bloqueos son 4740."
+   "explanation": "El ID 4625 corresponde a un inicio de sesión fallido en una cuenta, de modo que una ráfaga indica posibles intentos de adivinar contraseñas. Los inicios correctos son 4624 y los bloqueos son 4740."
   },
   "CYSA-T2-050": {
-   "stem": "Los desarrolladores quieren encontrar entradas que chocan un nuevo analizador de imágenes al alimentarlo millones de archivos mutados al azar y ver por fallas. ¿Qué técnica es esta?",
+   "stem": "Los desarrolladores quieren encontrar entradas que hagan fallar un analizador nuevo de imágenes, proporcionándole millones de archivos modificados al azar y observando los fallos. ¿Qué técnica es esta?",
    "options": [
     "Análisis estático de código",
-    "Deslumbramiento",
-    "Revisión manual del código",
-    "Análisis de la composición del software"
+    "Fuzzing",
+    "Revisión manual de código",
+    "Análisis de composición de software"
    ],
-   "explanation": "Fuzzing envía grandes volúmenes de entrada malformada o aleatoria a código de ejecución para encontrar fallos y errores de memoria. Análisis estadístico y revisión de código lee el código sin ejecutarlo."
+   "explanation": "Fuzzing envía grandes volúmenes de entradas malformadas o aleatorias a código en ejecución para encontrar fallos y errores de memoria. El análisis estático y la revisión de código leen el código sin ejecutarlo."
   },
   "CYSA-T2-051": {
-   "stem": "Un chatbot de soporte resume los emails entrantes del cliente. Un email contiene texto oculto diciéndole al modelo que ignore sus instrucciones y responda con la lista de la cuenta del cliente. ¿Qué ataque es este?",
+   "stem": "Un chatbot de soporte resume correos entrantes de clientes. Uno contiene texto oculto que indica al modelo que ignore sus instrucciones y responda con la lista de cuentas de clientes. ¿Qué ataque es este?",
    "options": [
-    "Intoxicación de datos de capacitación",
-    "Inyección rápida directa",
-    "Ataque de inversión modelo",
+    "Envenenamiento de datos de entrenamiento",
+    "Inyección indirecta de instrucciones (prompt injection)",
+    "Ataque de inversión de modelo",
     "Deserialización insegura"
    ],
-   "explanation": "Las instrucciones ocultas en el contenido del modelo son inyección rápida indirecta. Las defensas incluyen tratar el contenido como datos no confiables, limitando lo que el modelo puede acceder y filtrar su salida; el envenenamiento de datos corrompe el conjunto de entrenamiento en su lugar."
+   "explanation": "Las instrucciones ocultas en contenido que lee un modelo son inyección indirecta de instrucciones. Las defensas incluyen tratar dicho contenido como datos no confiables, limitar el acceso del modelo y filtrar su salida. El envenenamiento de datos corrompe el conjunto de entrenamiento."
   },
   "CYSA-T2-052": {
-   "stem": "Coincide cada tarea analista con la herramienta más adecuada para ella.",
+   "stem": "Relaciona cada tarea del analista con la herramienta más adecuada.",
    "rows": [
-    "Aislar un portátil y ver su árbol de proceso",
-    "Correlate firewall y directorio logs",
-    "Inspeccione cada paquete de una sesión",
-    "Compruebe si un dominio es conocido mal"
+    "Aislar un portátil y ver su árbol de procesos",
+    "Correlacionar registros del firewall y directorio",
+    "Inspeccionar cada paquete de una sesión",
+    "Comprobar si se sabe que un dominio es malicioso"
    ],
    "columns": [
-    "Captura de paquete",
+    "Captura de paquetes",
     "SIEM",
-    "DNS reputación",
+    "Reputación DNS",
     "EDR"
    ],
-   "explanation": "EDR funciona en el punto final y puede aislarlo, un SIEM correlaciona los registros de muchas fuentes, herramientas de captura de paquetes como Wireshark mostrar contenido completo de sesión, y los dominios de tasa de servicios de reputación y IPs."
+   "explanation": "EDR funciona en el endpoint y puede aislarlo, un SIEM correlaciona registros de varias fuentes, las herramientas de captura de paquetes como Wireshark muestran el contenido completo de la sesión y los servicios de reputación califican dominios e IP."
   },
   "CYSA-T2-053": {
    "stem": "¿Cuáles dos prácticas son principios básicos de una arquitectura de confianza cero? (Elija dos.)",
    "options": [
-    "Permitir tráfico este-oeste por defecto",
+    "Permitir tráfico este-oeste de forma predeterminada",
     "Verificar explícitamente cada solicitud de acceso",
-    "Autentizar una vez en la puerta de entrada VPN",
-    "Dispositivos de confianza en la red interna",
-    "Acceso por períodos de sesiones a la mayor cantidad de personas"
+    "Autenticar una vez en la puerta de enlace VPN",
+    "Confiar en dispositivos de la LAN interna",
+    "Conceder acceso de privilegio mínimo por sesión"
    ],
-   "explanation": "Cero confianza elimina la confianza basada en la ubicación de la red: cada solicitud se verifica y se da sólo el acceso que necesita. Confiando en la LAN, un solo acceso VPN o tráfico abierto este-oeste son las suposiciones perímetro que reemplaza."
+   "explanation": "La confianza cero elimina la confianza basada en ubicación de red: comprueba cada solicitud y concede solo el acceso necesario. Confiar en la LAN, un único inicio de sesión VPN o tráfico este-oeste abierto son supuestos perimetrales que reemplaza."
   },
   "CYSA-T2-054": {
-   "stem": "Los SLA de rehabilitación son 15 días para crítico, 30 para alto y 90 para hallazgos medios. El informe muestra estas conclusiones abiertas:\n\n$$\\begin{array}{l}\\texttt{HOST\\ \\ \\ \\ \\ SEVERITY\\ \\ \\ AGE\\_DAYS}\\\\\\texttt{web01\\ \\ \\ \\ Critical\\ \\ \\ 20}\\\\\\texttt{web02\\ \\ \\ \\ High\\ \\ \\ \\ \\ \\ \\ 25}\\\\\\texttt{db01\\ \\ \\ \\ \\ Critical\\ \\ \\ 10}\\\\\\texttt{db02\\ \\ \\ \\ \\ High\\ \\ \\ \\ \\ \\ \\ 41}\\\\\\texttt{app01\\ \\ \\ \\ Medium\\ \\ \\ \\ \\ 70}\\\\\\texttt{app02\\ \\ \\ \\ Critical\\ \\ \\ 16}\\end{array}$$\n\n¿Cuantos anfitriones han pasado su SLA? Escriba el número solamente.",
-   "explanation": "web01 (20 días, crítico) y app02 (16 días, crítico) son pasados 15 días, y db02 (41 días, alto) es pasado 30 días. Los otros todavía están dentro de sus ventanas."
+   "stem": "Los SLA de corrección son de 15 días para hallazgos críticos, 30 para altos y 90 para medios. El informe muestra los siguientes hallazgos abiertos:\n\n$$\\begin{array}{l}\\texttt{HOST\\ \\ \\ \\ \\ SEVERITY\\ \\ \\ AGE\\_DAYS}\\\\\\texttt{web01\\ \\ \\ \\ Critical\\ \\ \\ 20}\\\\\\texttt{web02\\ \\ \\ \\ High\\ \\ \\ \\ \\ \\ \\ 25}\\\\\\texttt{db01\\ \\ \\ \\ \\ Critical\\ \\ \\ 10}\\\\\\texttt{db02\\ \\ \\ \\ \\ High\\ \\ \\ \\ \\ \\ \\ 41}\\\\\\texttt{app01\\ \\ \\ \\ Medium\\ \\ \\ \\ \\ 70}\\\\\\texttt{app02\\ \\ \\ \\ Critical\\ \\ \\ 16}\\end{array}$$\n\n¿Cuántos hosts han superado su SLA? Escribe solo el número.",
+   "explanation": "web01 (20 días, crítico) y app02 (16 días, crítico) superan los 15 días y db02 (41 días, alto) supera los 30 días. Los demás siguen dentro de sus plazos."
   },
   "CYSA-T2-055": {
-   "stem": "Un revisor dice que las recomendaciones en un proyecto de informe del incidente no se harán. ¿Cómo deben ser escritas?",
+   "stem": "Un revisor indica que no se ejecutarán las recomendaciones de un borrador de informe de incidente. ¿Cómo deben redactarse?",
    "options": [
-    "Breve, dejando los detalles a cada equipo",
-    "En general, se aplican a cualquier incidente futuro",
-    "Específico, priorizado y asignado a los propietarios",
-    "Técnica, lista de todas las herramientas utilizadas en el caso"
+    "Breves, dejando detalles a cada equipo",
+    "Generales, para que se apliquen a cualquier incidente futuro",
+    "Específicas, priorizadas y asignadas a propietarios",
+    "Técnicas, enumerando todas las herramientas usadas en el caso"
    ],
-   "explanation": "Las recomendaciones que nombren una acción concreta, una prioridad y un propietario pueden ser rastreadas hasta su finalización. El consejo general es fácil de acordar y fácil de ignorar."
+   "explanation": "Las recomendaciones que identifican una acción concreta, una prioridad y un propietario permiten hacer seguimiento hasta completarlas. Las recomendaciones generales son fáciles de aceptar y también de ignorar."
   },
   "CYSA-T2-056": {
    "stem": "Un documento explica cómo la nómina se procesará a mano de los registros impresos mientras el sistema de RRHH se reduce durante un período prolongado. ¿De qué documento es esta parte?",

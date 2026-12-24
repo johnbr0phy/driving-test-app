@@ -90,10 +90,10 @@
  "GAL-FUN-012": {
   "question": "Un modelo de regresión logística produce 0,78 antes de que elija una clase. ¿Qué es 0,78?",
   "optionA": "Cantidad en las unidades de destino",
-  "optionB": "La precisión general del modelo",
+  "optionB": "La exactitud general del modelo",
   "optionC": "Número de clases en los datos de capacitación",
   "optionD": "Probabilidad utilizada para elegir la clase",
-  "explanation": "La regresión logística produce una probabilidad entre 0 y 1, que el sistema luego mapea a una clase. La probabilidad de una predicción no es la precisión general del modelo."
+  "explanation": "La regresión logística produce una probabilidad entre 0 y 1, que el sistema luego mapea a una clase. La probabilidad de una predicción no es la exactitud general del modelo."
  },
  "GAL-FUN-013": {
   "question": "Un modelo de soporte clasifica solicitudes en facturación, entrega o devoluciones. ¿Qué tipo de salida predice?",
@@ -408,7 +408,7 @@
   "explanation": "La capa de plataforma proporciona APIs, herramientas de gestión de datos y despliegue. Conecta modelos con aplicaciones y agentes y oculta la complejidad de la infraestructura."
  },
  "GAL-FUN-052": {
-  "question": "Una aplicación envía avisos a un algoritmo entrenado que escribe respuestas. ¿Cuál capa de la pila de IA es ese algoritmo?",
+  "question": "Una aplicación envía prompts a un algoritmo entrenado que redacta respuestas. ¿A qué capa de la pila de IA pertenece ese algoritmo?",
   "optionA": "Capa de aplicación",
   "optionB": "Capa de infraestructura",
   "optionC": "Plataforma de capa",
@@ -572,7 +572,7 @@
   "optionA": "Que archivos pueden abrir sus compañeros de equipo",
   "optionB": "Que archivos muestran en la biblioteca de cuadernos",
   "optionC": "Que archivos sincronizan con Drive",
-  "optionD": "Que archivos de la siguiente respuesta utiliza",
+  "optionD": "Qué archivos utiliza la siguiente respuesta",
   "explanation": "La selección de fuentes elige el material que el modelo utiliza para responder a su pregunta. No cambia el compartir, contenido de biblioteca o sincronización de Drive."
  },
  "GAL-APP-013": {
@@ -779,7 +779,7 @@
   "question": "Un equipo ha etiquetado datos pero poca experiencia escribiendo código de entrenamiento. ¿Cuál opción toma el menor esfuerzo de construcción de modelos?",
   "optionA": "Formación personalizada en un marco elegido",
   "optionB": "Entrenamiento con AutoML",
-  "optionC": "Pesos modelo de diseño manual",
+  "optionC": "Modificar manualmente los pesos del modelo",
   "optionD": "Funcionando sus propios servidores de entrenamiento",
   "explanation": "AutoML permite a los equipos construir y entrenar modelos con menos trabajo técnico. La formación personalizada es más flexible, pero el equipo debe escribir más del código de entrenamiento."
  },
@@ -821,7 +821,7 @@
   "optionB": "Cloud SQL",
   "optionC": "Google AI Studio",
   "optionD": "Cloud Storage",
-  "explanation": "Google AI Studio es para el prototipado rápido con el Gemini API. Model Registry gestiona versiones, y los servicios de almacenamiento no ofrecen instrucción área de trabajo."
+  "explanation": "Google AI Studio sirve para crear prototipos rápidamente con la API de Gemini. Model Registry administra versiones y los servicios de almacenamiento no ofrecen un espacio de trabajo para prompts."
  },
  "GAL-PLT-012": {
   "question": "¿Qué estudio recomienda la guía de estudio para crear y desplegar aplicaciones de IA de producción a escala?",
@@ -981,7 +981,7 @@
   "optionB": "Imagen",
   "optionC": "Gemini Nano",
   "optionD": "Veo",
-  "explanation": "Gemini Nano funciona en el dispositivo a través de AICore. Imagen, Veo y Gemini Pro son imágenes de nube, vídeo y ofertas de modelos más grandes."
+  "explanation": "Gemini Nano se ejecuta en el dispositivo mediante AICore. Imagen y Veo son ofertas en la nube para generar imágenes y vídeos, respectivamente, y Gemini Pro es una familia de modelos de mayor tamaño."
  },
  "GAL-PLT-032": {
   "question": "Un equipo tiene un modelo compatible y necesita un entorno de ejecución rápido en dispositivos móviles y de borde. ¿Qué herramienta corresponde?",
@@ -1261,7 +1261,7 @@
   "optionB": "Como contexto con la consulta",
   "optionC": "Como etiquetas para la reentrenamiento rápido",
   "optionD": "Sólo como un conjunto de evaluación",
-  "explanation": "Los pasajes recuperados se añaden al impulso como contexto junto a la consulta. RAG suministra información en tiempo de ejecución en lugar de reentrenarse el modelo."
+  "explanation": "Los pasajes recuperados se añaden al prompt como contexto junto con la consulta. RAG aporta información durante la ejecución en lugar de reentrenar el modelo."
  },
  "GAL-QUA-007": {
   "question": "Al preparar datos para RAG, ¿qué hace la fragmentación (chunking) de un documento?",
@@ -1285,7 +1285,7 @@
   "optionB": "Limite de edad en los documentos recuperados",
   "optionC": "¿Cuánto tiempo se mantiene la historia de chat",
   "optionD": "Datos más antiguos permitidos en un aviso",
-  "explanation": "El corte marca lo reciente que es la información de entrenamiento del modelo. Los hechos más recientes pueden llegar a través de los avisos o la puesta en tierra."
+  "explanation": "La fecha de corte indica hasta qué punto está actualizada la información de entrenamiento del modelo. Los datos más recientes pueden incorporarse mediante prompts o fundamentación en fuentes."
  },
  "GAL-QUA-010": {
   "question": "¿Qué métrica de evaluación de agentes comprueba si las llamadas a funciones del agente atienden correctamente la solicitud?",
@@ -1304,7 +1304,7 @@
   "explanation": "Los casos extremos son entradas inusuales o poco frecuentes que pueden poner de manifiesto debilidades del modelo. Los promedios de solicitudes habituales y las pruebas de carga miden otras cosas."
  },
  "GAL-QUA-012": {
-  "question": "En el aprendizaje activo, ¿quién selecciona los datos que se enviarán para etiquetar a los humanos?",
+  "question": "En el aprendizaje activo, ¿quién selecciona los datos que se enviarán a personas para que los etiqueten?",
   "optionA": "El anotador",
   "optionB": "El proveedor de datos",
   "optionC": "El director del proyecto",
@@ -1393,9 +1393,9 @@
  },
  "GAL-BUS-003": {
   "question": "¿Qué hace Security Command Center y qué hace IAM?",
-  "optionA": "Teclas rotativas; inspección del tráfico",
-  "optionB": "Acceso; búsqueda de riesgos",
-  "optionC": "Tráfico de filtración; claves de almacenamiento",
+  "optionA": "Rotar claves; inspeccionar tráfico",
+  "optionB": "Conceder acceso; detectar riesgos",
+  "optionC": "Filtrar tráfico; almacenar claves",
   "optionD": "Encontrar riesgos; gestionar el acceso",
   "explanation": "Security Command Center informa de los hallazgos sobre los riesgos de seguridad en la nube, y IAM controla el acceso mediante la concesión de roles. Cloud KMS gestiona las claves de cifrado, y Cloud Armor protege el tráfico de aplicaciones."
  },
@@ -1512,7 +1512,7 @@
   "explanation": "La explicabilidad ayuda a comprender las decisiones de un modelo y qué influyó en ellas. Escalabilidad, disponibilidad y seudonimización se refieren a otros aspectos."
  },
  "GAL-BUS-018": {
-  "question": "Una empresa nombra a quién posee cada sistema AI y sus resultados. ¿Cuál es el principio de gobernanza?",
+  "question": "Una empresa designa a los responsables de cada sistema de IA y de sus resultados. ¿Qué principio de gobernanza refleja?",
   "optionA": "Equidad",
   "optionB": "Rendición de cuentas",
   "optionC": "Transparencia",

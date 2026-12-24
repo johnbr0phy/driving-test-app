@@ -1109,58 +1109,58 @@
    ]
   },
   "SAA-T2-046": {
-   "stem": "Una API REST de API Gateway devuelve los detalles de producto que cambian una vez al día, y el backend Lambda se invoca para cada solicitud idéntica. ¿Qué cambio corta latencia y las llamadas backend con el trabajo más mínimo?",
-   "explanation": "API Gateway escenografía las respuestas de las tiendas para el TTL (hasta una hora), por lo que las solicitudes repetidas se sirven sin invocar Lambda. Una cola haría una API sincrónica asincrónica.",
+   "stem": "Una API REST en API Gateway devuelve detalles de productos que cambian una vez al día y el backend de Lambda se invoca por cada solicitud idéntica. ¿Qué cambio reduce la latencia y las llamadas al backend con el menor esfuerzo?",
+   "explanation": "La caché de etapa de API Gateway almacena las respuestas durante el TTL (hasta una hora), por lo que las solicitudes repetidas se atienden sin invocar Lambda. Una cola convertiría una API síncrona en asíncrona.",
    "options": [
-    "Mueva el backend de Lambda en un VPC con una puerta de entrada NAT",
-    "Aumente la memoria de Lambda al máximo de 10.240 MB",
-    "Activar el caché API Gateway para el escenario con un TTL adecuado",
-    "Añada una cola SQS entre API Gateway y el backend de Lambda"
+    "Mover el backend de Lambda a una VPC con una puerta de enlace NAT",
+    "Aumentar la memoria de Lambda al máximo de 10 240 MB",
+    "Habilitar el almacenamiento en caché de API Gateway para la etapa con un TTL adecuado",
+    "Agregar una cola SQS entre API Gateway y el backend de Lambda"
    ]
   },
   "SAA-T2-047": {
-   "stem": "Una función Lambda escribe a una base de datos relacional. Durante los picos abre miles de conexiones y la base de datos se agota de conexiones. ¿Qué cambio lo fija con el menor cambio de código?",
-   "explanation": "RDS Proxy agrupa y comparte conexiones de base de datos, por lo que muchas invocaciones Lambda concurrentes reutilizan un pequeño número de conexiones. Multi-AZ añade una reserva para la disponibilidad, pero no añade capacidad de conexión.",
+   "stem": "Una función de Lambda escribe en una base de datos relacional. Durante los picos abre miles de conexiones y la base de datos agota sus conexiones. ¿Qué cambio soluciona esto con la menor modificación de código?",
+   "explanation": "RDS Proxy agrupa y comparte conexiones de base de datos, por lo que numerosas invocaciones concurrentes de Lambda reutilizan un pequeño número de conexiones. Multi-AZ agrega una instancia en espera para la disponibilidad, pero no aumenta la capacidad de conexiones.",
    "options": [
-    "Activa Multi-AZ para la instancia de base de datos RDS",
-    "Ponga Amazon RDS Proxy entre Lambda y la base de datos",
-    "Elevar el tiempo de Lambda hasta el máximo de 15 minutos",
-    "Mover las funciones de Lambda en una subred pública"
+    "Activar Multi-AZ para la instancia de base de datos de RDS",
+    "Colocar Amazon RDS Proxy entre Lambda y la base de datos",
+    "Aumentar el tiempo de espera de Lambda al máximo de 15 minutos",
+    "Mover las funciones de Lambda a una subred pública"
    ]
   },
   "SAA-T2-048": {
-   "stem": "Una aplicación chatty envía terabytes al día entre servidores de aplicaciones en un AZ y un clúster de caché en otro AZ en la misma Región. ¿Qué cambio de diseño reduce los cargos de transferencia de datos al mantener alta disponibilidad?",
-   "explanation": "La transferencia de datos entre AZs se carga en cada dirección, mientras que el tráfico dentro de la misma AZ sobre IPs privadas es gratuito. Mantener réplicas en cada AZ y leer localmente mantiene HA y corta los cargos cross-AZ. Una puerta NAT añade cargos de procesamiento.",
+   "stem": "Una aplicación con tráfico intenso envía terabytes al día entre servidores de aplicaciones en una AZ y un clúster de caché en otra AZ de la misma región. ¿Qué cambio de diseño reduce los cargos de transferencia de datos manteniendo la alta disponibilidad?",
+   "explanation": "La transferencia de datos entre AZ tiene cargos en cada dirección, mientras que el tráfico entre direcciones IP privadas dentro de una misma AZ es gratuito. Mantener réplicas en cada AZ y realizar lecturas locales conserva la alta disponibilidad y reduce cargos entre AZ. Una puerta de enlace NAT añade cargos de procesamiento.",
    "options": [
-    "Mueva el grupo de caché en un AWS Region diferente en su lugar",
-    "Recorra el tráfico a través de una puerta de entrada NAT en cada uno de los AZs",
-    "Lea desde un nodo de caché en el mismo AZ que cada servidor de aplicaciones",
-    "Envia todo el tráfico de caché sobre el Internet público en su lugar"
+    "Mover el clúster de caché a una región diferente de AWS",
+    "Enrutar el tráfico a través de una puerta de enlace NAT en cada AZ",
+    "Leer desde un nodo de caché en la misma AZ que cada servidor de aplicaciones",
+    "Enviar todo el tráfico de caché a través de Internet público"
    ]
   },
   "SAA-T2-049": {
    "stem": "Una empresa ejecuta un sitio web de alto perfil en CloudFront y Application Load Balancer. Quiere protección avanzada DDoS, acceso 24/7 al AWS Shield Response Team, y protección contra los cargos de escalado causados por un ataque. ¿A qué se debe suscribir?",
-   "explanation": "Shield Advanced añade detección mejorada, el equipo de respuesta Shield y protección de costes para escalar durante un ataque DDoS. Shield Standard es automático y gratuito pero no tiene ninguno de ellos.",
+   "explanation": "Shield Advanced agrega detección mejorada, acceso al equipo de respuesta de Shield y protección contra costos de escalado durante un ataque DDoS. Shield Standard es automático y gratuito, pero carece de esas características.",
    "options": [
     "Amazon GuardDuty Extended Threat Detection",
     "AWS Shield Advanced",
     "AWS Shield Standard",
-    "AWS Firewall Manager alone"
+    "Solo AWS Firewall Manager"
    ]
   },
   "SAA-T2-050": {
-   "stem": "Un lago de datos utiliza SSE-KMS en un bucket con millones de objetos pequeños, y KMS solicita costos y el acelerador están aumentando. ¿Qué cambio reduce las llamadas KMS sin disminuir la seguridad?",
-   "explanation": "Un S3 Bucket Key es una clave de nivel de bucket derivada de la tecla KMS, que permite que S3 cree claves de datos localmente y reduce las solicitudes KMS hasta un 99 por ciento.",
+   "stem": "Un lago de datos usa SSE-KMS en un bucket con millones de objetos pequeños, y aumentan los costos por solicitudes a KMS y la limitación de solicitudes. ¿Qué cambio reduce las llamadas a KMS sin reducir la seguridad?",
+   "explanation": "Una S3 Bucket Key es una clave a nivel de bucket derivada de la clave KMS, lo que permite que S3 cree claves de datos localmente y reduce las solicitudes a KMS hasta un 99 %. Desactivar el cifrado reduce la seguridad.",
    "options": [
     "Habilitar S3 Bucket Keys en el bucket",
-    "Utilice el encriptamiento lado cliente sin llave",
-    "Cambiar cada objeto a SSE-C",
-    "Apaga el cifrado predeterminado"
+    "Usar cifrado del lado del cliente sin clave",
+    "Cambiar todos los objetos a SSE-C",
+    "Desactivar el cifrado predeterminado"
    ]
   },
   "SAA-T2-051": {
-   "stem": "Una empresa está estableciendo un nuevo entorno multicuenta y quiere una zona de aterrizaje preconstruida con guardias, registro centralizado y una fábrica de cuentas para nuevas cuentas. ¿Qué servicio ofrece esto?",
-   "explanation": "Control Tower establece una zona de aterrizaje en AWS Organizations con controles preventivos y detectives, una cuenta de archivo de registros, una cuenta de auditoría y una fábrica de cuentas. El Administrador de Acceso a Recursos sólo comparte recursos como subreds entre cuentas.",
+   "stem": "Una empresa está configurando un nuevo entorno de múltiples cuentas y quiere una zona de aterrizaje preconfigurada con controles de protección, registros centralizados y una fábrica de cuentas para cuentas nuevas. ¿Qué servicio ofrece esto?",
+   "explanation": "Control Tower configura una zona de aterrizaje en AWS Organizations con controles preventivos y de detección, una cuenta de archivo de registros, una cuenta de auditoría y Account Factory. Resource Access Manager solo comparte recursos, como subredes, entre cuentas.",
    "options": [
     "AWS Control Tower",
     "AWS Service Catalog AppRegistry",
@@ -1170,17 +1170,17 @@
   },
   "SAA-T2-052": {
    "stem": "Un sistema de archivos Amazon EFS tiene 20 TB, pero sólo alrededor del 10 por ciento de los archivos se accede en un mes dado. ¿Cómo puede bajar el costo de almacenamiento sin cambio de aplicación?",
-   "explanation": "Las políticas de ciclo de vida de EFS trasladan archivos no accedidos durante un período establecido a la clase de almacenamiento de acceso (o archivo) poco frecuente a un precio mucho menor, y de nuevo en el acceso si está configurado. Los modos de rendimiento y rendimiento no cambian el precio de almacenamiento por GB.",
+   "explanation": "Las políticas de ciclo de vida de EFS mueven archivos a los que no se ha accedido durante un período definido a las clases Infrequent Access (o Archive), a un precio mucho menor, y pueden devolverlos al accederlos si se configura esa opción. Los modos de rendimiento de transferencia y de rendimiento no cambian el precio de almacenamiento por GB.",
    "options": [
-    "Cambiar el modo de entrada a disposición con un ajuste inferior",
-    "Permitir la gestión del ciclo de vida de EFS para mover archivos a acceso infrecuente",
-    "Copia los archivos a los volúmenes de EBS gp3 y adjuntelos a cada instancia",
-    "Mueva el sistema de archivos al modo de rendimiento Max I/O para un menor costo"
+    "Cambiar el modo de rendimiento de transferencia a aprovisionado con un ajuste menor",
+    "Habilitar la gestión del ciclo de vida de EFS para mover archivos a Infrequent Access",
+    "Copiar los archivos a volúmenes gp3 de EBS y asociarlos a cada instancia",
+    "Mover el sistema de archivos al modo de rendimiento Max I/O para reducir el costo"
    ]
   },
   "SAA-T2-053": {
-   "stem": "Una empresa ejecuta 200 servidores locales y quiere DR en AWS con réplica continua de nivel de bloques, recursos de estadificación de bajo costo y recuperación en minutos con una RPO de segundos. ¿Qué servicio es adecuado?",
-   "explanation": "Elastic Disaster Recovery reproduce continuamente servidores en un área de estadificación de bajo costo y lanza casos de recuperación en minutos. Application Migration Service utiliza replicación similar pero está destinado a las migraciones de una sola vez, y DataSync copia archivos en lugar de servidores enteros.",
+   "stem": "Una empresa ejecuta 200 servidores locales y quiere recuperación ante desastres en AWS con replicación continua a nivel de bloques, recursos de preparación económicos y recuperación en minutos con un RPO de segundos. ¿Qué servicio es adecuado?",
+   "explanation": "Elastic Disaster Recovery replica continuamente servidores en un área de preparación de bajo costo y lanza instancias de recuperación en minutos. Application Migration Service usa replicación similar, pero está destinado a migraciones únicas, y DataSync copia archivos en lugar de servidores completos.",
    "options": [
     "AWS Backup con planes diarios",
     "Tareas programadas AWS DataSync",
@@ -1189,27 +1189,27 @@
    ]
   },
   "SAA-T2-054": {
-   "stem": "Un equipo ejecuta cargas de trabajo de contenedores cortas e impredecibles y quiere pagar sólo por el vCPU y memoria cada tarea utiliza, sin capacidad EC2 para gestionar. ¿Qué opción cabe?",
-   "explanation": "Fargate ejecuta contenedores sin servidores y facturas por segundo para el vCPU y memoria cada petición de tarea. Reserved Instances y Dedicated Hosts se comprometen a la capacidad de ejecutar o no tareas.",
+   "stem": "Un equipo ejecuta cargas de trabajo breves e impredecibles en contenedores y quiere pagar solo por la vCPU y memoria que usa cada tarea, sin capacidad EC2 que administrar. ¿Qué opción es adecuada?",
+   "explanation": "Fargate ejecuta contenedores sin servidores que administrar y factura por segundo la vCPU y la memoria solicitadas por cada tarea. Las instancias reservadas y Dedicated Hosts comprometen capacidad, se ejecuten tareas o no.",
    "options": [
-    "Amazon ECS tareas en AWS Fargate",
-    "Amazon ECS en EC2 Reserved Instances",
-    "Docker en un host dedicado EC2",
-    "Amazon EKS en los nodos EC2 autogestionados"
+    "Tareas de Amazon ECS en AWS Fargate",
+    "Amazon ECS en instancias reservadas de EC2",
+    "Docker en un EC2 Dedicated Host",
+    "Amazon EKS en nodos EC2 autoadministrados"
    ]
   },
   "SAA-T2-055": {
-   "stem": "Una empresa quiere ejecutar aplicaciones SQL o Apache Flink que compute laminado de métricas de un minuto sobre un flujo de datos Kinesis en tiempo real. ¿Qué servicio es adecuado?",
-   "explanation": "Amazon Managed Service for Apache Flink (antes Kinesis Data Analytics) ejecuta aplicaciones Flink en la transmisión de datos con agregaciones en tiempo real. Cargas y rastreadores nocturnos son lotes, no en tiempo real.",
+   "stem": "Una empresa quiere ejecutar aplicaciones SQL o Apache Flink que calculan métricas en ventanas móviles de un minuto sobre un flujo de datos de Kinesis en tiempo real. ¿Qué servicio es adecuado?",
+   "explanation": "Amazon Managed Service for Apache Flink (antes Kinesis Data Analytics) ejecuta aplicaciones Flink en flujos de datos con agregaciones por ventanas en tiempo real. Las cargas nocturnas y los rastreadores trabajan por lotes, no en tiempo real.",
    "options": [
     "Amazon Managed Service for Apache Flink",
     "Amazon Athena con consultas federadas",
-    "AWS Glue gateers on a schedule",
-    "Amazon Redshift con cargas nocturnas COPY"
+    "Rastreadores de AWS Glue según una programación",
+    "Amazon Redshift con cargas nocturnas mediante COPY"
    ]
   },
   "SAA-T2-056": {
-   "stem": "Una empresa está moviendo una aplicación on-premises que utiliza Apache ActiveMQ con la API de JMS y MQTT a AWS. Quiere un corredor gestionado sin reescribir el código de mensajería. ¿Qué servicio se ajusta?",
+   "stem": "Una empresa está migrando a AWS una aplicación local que usa Apache ActiveMQ con la API JMS y MQTT. Quiere un agente de mensajes administrado sin reescribir el código de mensajería. ¿Qué servicio es adecuado?",
    "explanation": "Amazon MQ es un broker de mensajes gestionado para Apache ActiveMQ y RabbitMQ que soporta las API y protocolos estándar (JMS, AMQP, MQTT, STOMP), así que el código existente sigue funcionando. SQS y SNS necesitarían el código de mensajería reescrito.",
    "options": [
     "Amazon MQ",
@@ -1219,46 +1219,46 @@
    ]
   },
   "SAA-T2-057": {
-   "stem": "Una empresa ejecuta contenedores de lotes tolerantes a fallas en ECS con Fargate y quiere reducir el costo de computación sin gestionar instancias EC2. ¿Qué opción cabe?",
-   "explanation": "Fargate Spot ejecuta tareas de tolerancia a la interrupción en capacidad de repuesto con un descuento pronunciado, aún sin casos para gestionar. EC2 Instance Savings Plans no cubre Fargate (Compute Savings Plans do).",
+   "stem": "Una empresa ejecuta contenedores de procesamiento por lotes tolerantes a fallos en ECS con Fargate y quiere reducir el costo de cómputo sin administrar instancias EC2. ¿Qué opción es adecuada?",
+   "explanation": "Fargate Spot ejecuta tareas tolerantes a interrupciones en capacidad sobrante con un descuento considerable y sigue sin requerir instancias que administrar. EC2 Instance Savings Plans no cubre Fargate (Compute Savings Plans sí).",
    "options": [
     "Comprar EC2 Instance Savings Plans para las tareas",
-    "Aumentar la asignación de memoria vCPU de cada tarea",
-    "Mover las tareas a los Dedicated Hosts en un solo AZ",
-    "Ejecute las tareas con el proveedor de capacidad Fargate Spot"
+    "Aumentar la asignación de vCPU y memoria de cada tarea",
+    "Mover las tareas a Dedicated Hosts en una sola AZ",
+    "Ejecutar las tareas con el proveedor de capacidad Fargate Spot"
    ]
   },
   "SAA-T2-058": {
-   "stem": "Una aplicación tiene instancias web detrás de un ALB de Internet y instancias de aplicación detrás de un ALB interno. ¿Qué reglas del grupo de seguridad siguen menos privilegio? (Elija dos.)",
-   "explanation": "La referencia a un grupo de seguridad como fuente permite que sólo los miembros de ese grupo se conecten, por lo que cada nivel acepta el tráfico sólo desde el nivel delante de él. Abrir SSH y abrir reglas de entrada ensancha la superficie de ataque.",
+   "stem": "Una aplicación tiene instancias web detrás de un ALB orientado a Internet e instancias de aplicación detrás de un ALB interno. ¿Qué reglas de grupo de seguridad siguen el principio de mínimo privilegio? (Elige dos).",
+   "explanation": "Hacer referencia a un grupo de seguridad como origen permite que solo los miembros de ese grupo se conecten, por lo que cada capa acepta tráfico únicamente de la capa que tiene delante. Abrir SSH y permitir todo el tráfico entrante amplía la superficie de ataque.",
    "options": [
-    "Las instancias web permiten HTTPS sólo desde el grupo de seguridad de ALB que se enfrenta a Internet",
-    "Las instancias web permiten SSH desde 0.0.0.0/0 para que los administradores puedan llegar a ellos desde cualquier lugar",
-    "Las instancias de aplicación permiten todo el tráfico desde 0.0.0.0/0 para una solución de problemas más fácil",
-    "Cada grupo de seguridad permite todo fuera y todo el tráfico en",
-    "Las instancias de aplicación permiten el tráfico sólo del grupo de seguridad interno de ALB"
+    "Las instancias web permiten HTTPS solo desde el grupo de seguridad del ALB orientado a Internet",
+    "Las instancias web permiten SSH desde 0.0.0.0/0 para que los administradores puedan acceder desde cualquier lugar",
+    "Las instancias de aplicación permiten todo el tráfico desde 0.0.0.0/0 para facilitar la resolución de problemas",
+    "Cada grupo de seguridad permite todo el tráfico saliente y entrante",
+    "Las instancias de aplicación permiten tráfico solo desde el grupo de seguridad del ALB interno"
    ]
   },
   "SAA-T2-059": {
-   "stem": "Una compañía archivos legales en Amazon S3 Glacier Flexible Retrieval durante diez años y debe ser capaz de probar que los registros nunca fueron cambiados o eliminados. ¿Qué pasos se dan a esto? (Elija dos.)",
-   "explanation": "S3 Object Lock funciona sólo en buckets versionados, y la retención de modo de cumplimiento impide que nadie elimine o sobreescriba las versiones bloqueadas, cualquiera que sea su clase de almacenamiento. Las políticas IAM pueden ser cambiadas por los administradores, por lo que no demuestran inmutabilidad.",
+   "stem": "Una empresa archiva registros legales en Amazon S3 Glacier Flexible Retrieval durante diez años y debe poder demostrar que nunca fueron modificados ni eliminados. ¿Qué pasos cumplen estos requisitos? (Elige dos).",
+   "explanation": "S3 Object Lock solo funciona en buckets con control de versiones, y la retención en modo de cumplimiento impide que cualquiera elimine o sobrescriba versiones bloqueadas, independientemente de su clase de almacenamiento. Los administradores pueden cambiar las políticas de IAM, por lo que no demuestran inmutabilidad.",
    "options": [
-    "Confiar en políticas de IAM que deniegan las acciones de eliminación a los usuarios comunes",
-    "Almacene una segunda copia en S3 One Zone-IA para restaurar más rápido",
-    "Activar S3 Versioning, que la cerradura de objetos requiere en el bucket",
-    "Aplicar la retención S3 Object Lock en modo de cumplimiento a los objetos",
-    "En lugar de ello, en S3 Intelligent-Tiering"
+    "Confiar en políticas de IAM que deniegan acciones de eliminación a usuarios normales",
+    "Almacenar una segunda copia en S3 One Zone-IA para restauraciones más rápidas",
+    "Activar S3 Versioning en el bucket, que Object Lock necesita",
+    "Aplicar la retención de S3 Object Lock en modo de cumplimiento a los objetos",
+    "Activar en su lugar los niveles de acceso de archivo de S3 Intelligent-Tiering"
    ]
   },
   "SAA-T2-060": {
-   "stem": "Una revisión de CloudTrail muestra un servidor de CI en las llamadas locales API AWS con claves de acceso creadas hace tres años para el usuario IAM del desarrollador. ¿Qué acciones mejoran la seguridad? (Elija dos.)",
-   "explanation": "IAM Roles Anywhere permite que las cargas de trabajo fuera de AWS usen certificados X.509 para obtener credenciales temporales para un papel IAM, que elimina las teclas a largo plazo del servidor. Después de cambiar, las teclas antiguas deben desactivarse y eliminarse. Copiar o enviar las teclas de correo electrónico difunde la exposición.",
+   "stem": "Una revisión de CloudTrail muestra que un servidor CI local llama a las API de AWS con claves de acceso creadas hace tres años para un usuario de IAM de un desarrollador. ¿Qué acciones mejoran la seguridad? (Elige dos).",
+   "explanation": "IAM Roles Anywhere permite que las cargas de trabajo fuera de AWS usen certificados X.509 para obtener credenciales temporales de un rol de IAM, lo que elimina las claves a largo plazo del servidor. Tras el cambio, se deben desactivar y eliminar las claves antiguas. Copiar las claves o enviarlas por correo amplía la exposición.",
    "options": [
-    "Utilice IAM Roles Anywhere para que el servidor obtenga credenciales temporales",
-    "Desactivar y eliminar las teclas de acceso antiguas una vez que el servidor se mueve",
-    "Adjuntar las claves del desarrollador a un segundo usuario de IAM como respaldo",
-    "Envíe las llaves del equipo de seguridad para que tengan una copia en el archivo",
-    "Aumentar la duración de la sesión de las sesiones de consola del desarrollador"
+    "Usar IAM Roles Anywhere para que el servidor obtenga credenciales temporales",
+    "Desactivar y eliminar las claves de acceso antiguas una vez migrado el servidor",
+    "Asociar las claves del desarrollador a un segundo usuario de IAM como respaldo",
+    "Enviar por correo las claves al equipo de seguridad para que tenga una copia archivada",
+    "Aumentar la duración de las sesiones de consola del desarrollador"
    ]
   },
   "SAA-T2-061": {

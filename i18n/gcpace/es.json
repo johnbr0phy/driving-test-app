@@ -1121,7 +1121,7 @@
  },
  "GCPACE-OPS-009": {
   "question": "Una herramienta externa como Splunk debe recibir entradas de Cloud Logging. ¿Qué destino se debe configurar en el receptor?",
-  "optionA": "Tema de Pub/Sub",
+  "optionA": "Tema (topic) de Pub/Sub",
   "optionB": "Conjunto de datos de BigQuery",
   "optionC": "Bucket de Cloud Storage",
   "optionD": "Bucket de registros",
@@ -1232,20 +1232,20 @@
   "explanation": "Registros de auditoría de System Event registran cambios de configuración hechos por sistemas de Google, como el autoscaling agregando VMs a un grupo de instancias gestionadas."
  },
  "GCPACE-OPS-023": {
-  "question": "¿Cómo puede Policy Denied registros de auditoría mantenerse fuera de Cloud Logging?",
-  "optionA": "Discapacidades",
-  "optionB": "Edición _Required",
+  "question": "¿Cómo pueden mantenerse los registros de auditoría de Policy Denied fuera de Cloud Logging?",
+  "optionA": "Desactivándolos",
+  "optionB": "Editando _Required",
   "optionC": "Filtros de exclusión",
   "optionD": "Política de organización",
-  "explanation": "Policy Denied registros de auditoría no puede desactivarse, pero los filtros de exclusión pueden mantenerlos fuera de Cloud Logging."
+  "explanation": "Los registros de auditoría de Policy Denied no pueden desactivarse, pero los filtros de exclusión pueden mantenerlos fuera de Cloud Logging."
  },
  "GCPACE-OPS-024": {
-  "question": "¿Cómo se maneja Policy Denied registros de auditoría por defecto?",
-  "optionA": "Escrito, pero no acusado",
-  "optionB": "No escrito hasta que se encienda",
-  "optionC": "Escrito a _Required sólo",
-  "optionD": "Escrito y acusado",
-  "explanation": "Policy Denied registros de auditoría se escribe por defecto y se carga para el almacenamiento."
+  "question": "¿Cómo se gestionan de forma predeterminada los registros de auditoría de Policy Denied?",
+  "optionA": "Se generan, pero no se facturan",
+  "optionB": "No se generan hasta activarlos",
+  "optionC": "Se generan solo en _Required",
+  "optionD": "Se generan y se facturan",
+  "explanation": "Los registros de auditoría de Policy Denied se generan de forma predeterminada y se cobra su almacenamiento."
  },
  "GCPACE-OPS-025": {
   "question": "Ningún agente está instalado en un VM de Motor de Computación. ¿Qué métrica puede Compute Engine todavía mostrar para él?",
@@ -1256,12 +1256,12 @@
   "explanation": "Sin un agente, Compute Engine muestra el uso de CPU y el tráfico de red de una VM. Para ver el uso de memoria y de espacio en disco hace falta Ops Agent. Las métricas de Apache requieren además su integración de terceros."
  },
  "GCPACE-OPS-026": {
-  "question": "Un equipo necesita la utilización de la memoria para su Compute Engine VM. ¿Qué debe instalarse?",
-  "optionA": "Que no hay nada; está incorporado",
+  "question": "Un equipo necesita métricas de utilización de memoria para sus VMs de Compute Engine. ¿Qué debe instalarse?",
+  "optionA": "Nada; está integrado",
   "optionB": "Ops Agent",
   "optionC": "Agente de OS Config",
   "optionD": "Cloud SQL Auth Proxy",
-  "explanation": "La memoria y la utilización del espacio disco necesitan el Ops Agent. Sin un agente, sólo se muestran métricas como CPU y tráfico de red."
+  "explanation": "Las métricas de utilización de memoria y espacio en disco necesitan Ops Agent. Sin un agente, solo se muestran métricas como CPU y tráfico de red."
  },
  "GCPACE-OPS-027": {
   "question": "Una aplicación en un Compute Engine VM expone métricas Prometheus. ¿Qué herramienta en el VM puede recogerlos?",
@@ -1272,12 +1272,12 @@
   "explanation": "El Ops Agent puede recoger métricas Prometheus de aplicaciones que se ejecutan en Compute Engine VM."
  },
  "GCPACE-OPS-028": {
-  "question": "¿Dónde está el Ops Agent apoyado?",
-  "optionA": "Amazon EC2 casos",
-  "optionB": "Servidores en locales",
-  "optionC": "EC2 y locales",
-  "optionD": "Compute Engine VM",
-  "explanation": "El Ops Agent funciona en Compute Engine VM. No está soportado en las instancias de Amazon EC2 o en las máquinas locales."
+  "question": "¿Dónde es compatible Ops Agent?",
+  "optionA": "Instancias de Amazon EC2",
+  "optionB": "Servidores locales",
+  "optionC": "EC2 y servidores locales",
+  "optionD": "VMs de Compute Engine",
+  "explanation": "Ops Agent se ejecuta en VMs de Compute Engine. No es compatible con instancias de Amazon EC2 ni equipos locales."
  },
  "GCPACE-IAM-001": {
   "question": "¿Qué papel básico puede otorgar a otros usuarios roles en un proyecto?",
@@ -1288,12 +1288,12 @@
   "explanation": "De los papeles básicos, sólo el propietario puede gestionar roles y permisos en un proyecto y establecer su facturación."
  },
  "GCPACE-IAM-002": {
-  "question": "Entre los papeles básicos, ¿qué añade Editor a Viewer?",
-  "optionA": "Gestión de funciones y permisos",
+  "question": "Entre los roles básicos, ¿qué añade Editor a Viewer?",
+  "optionA": "Gestión de roles y permisos",
   "optionB": "Acciones que cambian el estado",
   "optionC": "Configuración de la facturación de proyectos",
-  "optionD": "Lea el acceso a todos los datos",
-  "explanation": "Editor añade acciones de cambio de estado a Viewer. Gestionar roles y permisos y establecer la necesidad de facturación Propietario."
+  "optionD": "Acceso de lectura a todos los datos",
+  "explanation": "Editor añade a Viewer acciones que cambian el estado. Gestionar roles y permisos y configurar facturación requieren Owner."
  },
  "GCPACE-IAM-003": {
   "question": "¿Dónde se puede crear un rol personalizado de IAM?",
@@ -1312,108 +1312,108 @@
   "explanation": "Los roles Custom no pueden crearse en una carpeta. Un papel creado en la organización puede ser otorgado en cualquiera de sus proyectos."
  },
  "GCPACE-IAM-005": {
-  "question": "Un papel personalizado se crea en un proyecto. ¿Qué permisos no puede incluir?",
-  "optionA": "Carpetas- o solos org",
-  "optionB": "Compute Engine permisos",
-  "optionC": "Cloud Storage permisos",
-  "optionD": "Permisos en TESTING",
-  "explanation": "Un papel personalizado creado en un proyecto no puede contener permisos que se aplican sólo a nivel de carpeta o organización."
+  "question": "Se crea un rol personalizado en un proyecto. ¿Qué permisos no puede incluir?",
+  "optionA": "Los exclusivos del nivel de carpeta u organización",
+  "optionB": "Permisos de Compute Engine",
+  "optionC": "Permisos de Cloud Storage",
+  "optionD": "Permisos en fase TESTING",
+  "explanation": "Un rol personalizado creado en un proyecto no puede contener permisos que únicamente se aplican a nivel de carpeta u organización."
  },
  "GCPACE-IAM-006": {
-  "question": "Una etapa de lanzamiento personalizada está en DISABLED. ¿Qué pasa con el papel?",
-  "optionA": "Nada; el escenario es una etiqueta",
-  "optionB": "Detiene el efecto",
-  "optionC": "Suprimidos después de 7 días",
-  "optionD": "Sólo se bloquean nuevas subvenciones",
-  "explanation": "Una etapa de lanzamiento personalizada es informativo, excepto DISABLED, que detiene el papel que está teniendo efecto."
+  "question": "La etapa de lanzamiento de un rol personalizado se establece en DISABLED. ¿Qué ocurre con el rol?",
+  "optionA": "Nada; la etapa es una etiqueta",
+  "optionB": "Deja de surtir efecto",
+  "optionC": "Se elimina después de 7 días",
+  "optionD": "Solo se bloquean nuevas concesiones",
+  "explanation": "La etapa de lanzamiento de un rol personalizado es informativa, salvo DISABLED, que impide que el rol surta efecto."
  },
  "GCPACE-IAM-007": {
-  "question": "Un usuario tiene Viewer en una carpeta y Editor en un proyecto en esa carpeta. ¿Cuál es su acceso en el proyecto?",
-  "optionA": "Sólo Editor, el papel del proyecto",
-  "optionB": "Sólo el Visor, desde la carpeta",
-  "optionC": "Ambos roles se aplican",
-  "optionD": "Cualquier cosa que se haya concedido el último",
-  "explanation": "La política de un recurso que permite es la unión de su propia política de permitir y las políticas que hereda de sus antepasados."
+  "question": "Un usuario tiene Viewer en una carpeta y Editor en un proyecto de esa carpeta. ¿Qué acceso tiene al proyecto?",
+  "optionA": "Solo Editor, el rol del proyecto",
+  "optionB": "Solo Viewer, heredado de la carpeta",
+  "optionC": "Se aplican ambos roles",
+  "optionD": "El rol que se concedió por último",
+  "explanation": "La política de permisos efectiva de un recurso es la unión de su propia política de permisos y las políticas que hereda de sus recursos superiores."
  },
  "GCPACE-IAM-008": {
-  "question": "Storage Admin se otorga a un usuario en la organización. La propia política de un proyecto permite no nombrar a ese usuario. ¿Qué acceso tiene el usuario allí?",
+  "question": "Se concede Storage Admin a un usuario en la organización. La política de permisos de un proyecto no menciona a ese usuario. ¿Qué acceso tiene allí?",
   "optionA": "Ninguno en ese proyecto",
-  "optionB": "Visor por defecto",
+  "optionB": "Viewer de forma predeterminada",
   "optionC": "Storage Admin, si está habilitado",
   "optionD": "Storage Admin, heredado",
-  "explanation": "La política de un proyecto que permite incluye las políticas que hereda de sus antepasados, por lo que la subvención de organización se aplica en el proyecto."
+  "explanation": "La política de permisos efectiva de un proyecto incluye las políticas que hereda de sus recursos superiores, por lo que la concesión a nivel de organización se aplica al proyecto."
  },
  "GCPACE-IAM-009": {
-  "question": "Dos administradores leen una política de permiso, luego ambos escriben cambios. El etag de la segunda escritura ya no coincide. ¿Qué pasa?",
-  "optionA": "Segundo escrito falla",
-  "optionB": "Segunda escritura sobreescrituras",
-  "optionC": "Los cambios se fusionan",
-  "optionD": "Primero escribir es deshacer",
-  "explanation": "Una política de protección de etiquetas permite actualizaciones de lectura-modificar-escritura: si el etag ya no coincide, la actualización falla."
+  "question": "Dos administradores leen una política de permisos y luego ambos escriben cambios. El etag de la segunda escritura ya no coincide. ¿Qué ocurre?",
+  "optionA": "Falla la segunda escritura",
+  "optionB": "La segunda escritura sobrescribe la primera",
+  "optionC": "Se fusionan los cambios",
+  "optionD": "Se deshace la primera escritura",
+  "explanation": "El etag de una política de permisos protege las actualizaciones de lectura, modificación y escritura: si el etag deja de coincidir, falla la actualización."
  },
  "GCPACE-IAM-010": {
-  "question": "Un script permite que la actualización de políticas falla porque el etag cambió. ¿Qué debe hacer el script después?",
+  "question": "Falla la actualización de una política de permisos mediante un script porque cambió el etag. ¿Qué debería hacer después el script?",
   "optionA": "Reenviar la misma solicitud",
-  "optionB": "Redoble el texto-modificar-escritura",
-  "optionC": "Aumentar la versión de política",
-  "optionD": "Espera 7 minutos, y luego vuelve a enviar",
-  "explanation": "Cuando el etag ya no coincida, todo el texto debe repetirse con una copia nueva de la política."
+  "optionB": "Repetir la lectura, modificación y escritura",
+  "optionC": "Aumentar la versión de la política",
+  "optionD": "Esperar 7 minutos y reenviar",
+  "explanation": "Cuando el etag deja de coincidir, debe repetirse todo el proceso de lectura, modificación y escritura con una copia actualizada de la política."
  },
  "GCPACE-IAM-011": {
-  "question": "Un papel vinculante utiliza una condición IAM. ¿Qué permite la versión de política necesita la política?",
+  "question": "Una vinculación de rol utiliza una condición de IAM. ¿Qué versión de política de permisos necesita?",
   "optionA": "1",
   "optionB": "2",
   "optionC": "3",
   "optionD": "4",
-  "explanation": "Un papel vinculante con las necesidades de IAM Condition permite la versión de política 3."
+  "explanation": "Una vinculación de rol con una condición de IAM requiere la versión 3 de la política de permisos."
  },
  "GCPACE-IAM-012": {
-  "question": "¿Qué característica hace que una versión 3 de la política permita la necesidad de política?",
-  "optionA": "Negar reglas en la política",
-  "optionB": "Más de 100 enlaces",
-  "optionC": "Miembros de la cuenta de servicio",
+  "question": "¿Qué función requiere que una política de permisos utilice la versión 3?",
+  "optionA": "Reglas de denegación en la política",
+  "optionB": "Más de 100 vinculaciones",
+  "optionC": "Miembros que son cuentas de servicio",
   "optionD": "IAM Conditions",
-  "explanation": "Un papel vinculante con las necesidades de IAM Condition permite la versión de política 3."
+  "explanation": "Una vinculación de rol con una condición de IAM requiere la versión 3 de la política de permisos."
  },
  "GCPACE-IAM-013": {
-  "question": "Se elimina un usuario, pero un papel vinculante todavía los nombres. ¿Cómo aparece ese miembro en la unión?",
-  "optionA": "Prefijado con deleted:",
-  "optionB": "Retirada de la unión",
-  "optionC": "Se sustituye por allUsers",
-  "optionD": "Se muestra como un numérico ID",
-  "explanation": "Un principal eliminado se queda en los enlaces con el prefijo deleted:."
+  "question": "Se elimina un usuario, pero una vinculación de rol todavía lo menciona. ¿Cómo aparece ese miembro en la vinculación?",
+  "optionA": "Con el prefijo deleted:",
+  "optionB": "Eliminado de la vinculación",
+  "optionC": "Sustituido por allUsers",
+  "optionD": "Como un ID numérico",
+  "explanation": "Un principal eliminado permanece en las vinculaciones con el prefijo deleted:."
  },
  "GCPACE-IAM-014": {
-  "question": "Un usuario se elimina, entonces un nuevo usuario se crea con el mismo email. ¿Qué enlaces antiguos obtiene el nuevo usuario?",
-  "optionA": "Todos ellos",
-  "optionB": "Ninguno de ellos",
-  "optionC": "Únicamente las de nivel de proyecto",
-  "optionD": "Los menores de 30 días",
-  "explanation": "Un nuevo director creado con el mismo nombre no consigue las ligaduras de la eliminada."
+  "question": "Se elimina un usuario y se crea uno nuevo con el mismo correo electrónico. ¿Qué vinculaciones antiguas obtiene el usuario nuevo?",
+  "optionA": "Todas",
+  "optionB": "Ninguna",
+  "optionC": "Solo las de nivel de proyecto",
+  "optionD": "Las de menos de 30 días",
+  "explanation": "Un nuevo principal creado con el mismo nombre no obtiene las vinculaciones del principal eliminado."
  },
  "GCPACE-IAM-015": {
-  "question": "Un usuario tiene Propietario en un proyecto, pero una deniega política bloquea un permiso para ellos. ¿Pueden utilizarlo?",
-  "optionA": "Sí, el dueño anula",
-  "optionB": "Sí, a través de la subvención del proyecto",
-  "optionC": "No, negar victorias",
-  "optionD": "No, a menos que el dueño esté en la org",
-  "explanation": "Un permiso bloqueado por una política de denegación se mantiene bloqueado cualquier papel que le conceda, a menos que el principal sea listado como un principio de excepción."
+  "question": "Un usuario tiene Owner en un proyecto, pero una política de denegación le bloquea un permiso. ¿Puede usarlo?",
+  "optionA": "Sí, Owner prevalece",
+  "optionB": "Sí, mediante la concesión a nivel de proyecto",
+  "optionC": "No, prevalece la denegación",
+  "optionD": "No, salvo que Owner se haya concedido a nivel de organización",
+  "explanation": "Un permiso bloqueado por una política de denegación permanece bloqueado independientemente de los roles que lo concedan, salvo que el principal figure como principal exceptuado."
  },
  "GCPACE-IAM-016": {
-  "question": "Una política de denegación bloquea un permiso para todos los usuarios en un proyecto. ¿Quién puede todavía utilizar el permiso?",
-  "optionA": "Administradores de la organización (Organization Administrators)",
+  "question": "Una política de denegación bloquea un permiso para todos los usuarios de un proyecto. ¿Quién todavía puede utilizar el permiso?",
+  "optionA": "Organization Administrators",
   "optionB": "Project Owners",
   "optionC": "Usuarios con roles personalizados",
-  "optionD": "Principales excepciones enumeradas",
-  "explanation": "Un permiso bloqueado por una política de denegación se mantiene bloqueado cualquier papel que le conceda, a menos que el principal sea listado como un principio de excepción."
+  "optionD": "Principales incluidos como excepciones",
+  "explanation": "Un permiso bloqueado por una política de denegación permanece bloqueado independientemente de los roles que lo concedan, salvo que el principal figure como principal exceptuado."
  },
  "GCPACE-IAM-017": {
-  "question": "¿Dónde puede adjuntarse una política de denegación de IAM?",
+  "question": "¿Dónde se puede adjuntar una política de denegación de IAM?",
   "optionA": "Organización, carpeta o proyecto",
-  "optionB": "Todo recurso individual",
-  "optionC": "Proyecto únicamente",
-  "optionD": "Organización únicamente",
-  "explanation": "Negar políticas se adhieren a una organización, carpeta o proyecto y son heredadas por los recursos que se encuentran debajo de ella."
+  "optionB": "Cualquier recurso individual",
+  "optionC": "Solo proyecto",
+  "optionD": "Solo organización",
+  "explanation": "Las políticas de denegación se adjuntan a una organización, carpeta o proyecto y las heredan los recursos descendientes."
  },
  "GCPACE-IAM-018": {
   "question": "Una política de denegación de IAM se adjunta a una carpeta. ¿Qué recursos cubre?",
@@ -1424,12 +1424,12 @@
   "explanation": "Negar políticas son heredadas por los recursos que están por debajo de la organización, carpeta o proyecto a los que están apegados."
  },
  "GCPACE-IAM-019": {
-  "question": "Una VM del proyecto B debe usar una cuenta de servicio del proyecto A. ¿Dónde se debe desactivar disableCrossProjectServiceAccountUsage?",
-  "optionA": "Sobre el proyecto B",
+  "question": "Una VM del proyecto B debe utilizar una cuenta de servicio del proyecto A. ¿Dónde se debe desactivar disableCrossProjectServiceAccountUsage?",
+  "optionA": "En el proyecto B",
   "optionB": "En la organización",
-  "optionC": "Sobre el proyecto A",
+  "optionC": "En el proyecto A",
   "optionD": "En ambos proyectos",
-  "explanation": "El iam.disableCrossProjectServiceAccountUsage limitt se establece sólo a nivel de proyecto y debe ser apagado en el proyecto que tiene la cuenta de servicio."
+  "explanation": "La restricción iam.disableCrossProjectServiceAccountUsage se configura únicamente a nivel de proyecto y debe desactivarse en el proyecto que contiene la cuenta de servicio."
  },
  "GCPACE-IAM-020": {
   "question": "Un administrador cambia la identidad asociada a una VM de Compute Engine ya existente. ¿Qué par de valores se incluye en el cuerpo de la solicitud instances.setServiceAccount?",
@@ -1440,12 +1440,12 @@
   "explanation": "El VM existente puede utilizar una cuenta de servicio diferente. El cuerpo de solicitud especifica la cuenta por correo electrónico y enumera sus alcances de acceso."
  },
  "GCPACE-IAM-021": {
-  "question": "Una organización fue creada en junio de 2024. ¿Qué bloquea la creación clave de la cuenta de servicio en ella por defecto?",
-  "optionA": "Limitaciones de referencia",
-  "optionB": "IAM deniega política de Google",
-  "optionC": "Función de propietario desaparecida",
-  "optionD": "Cantidad clave de cero",
-  "explanation": "En una organización creada el 3 de mayo de 2024, las restricciones de política de la organización de referencia bloquean la creación y subiendo las claves de la cuenta de servicio por defecto."
+  "question": "Se creó una organización en junio de 2024. ¿Qué bloquea de forma predeterminada la creación de claves de cuentas de servicio?",
+  "optionA": "Restricciones de referencia (baseline constraints)",
+  "optionB": "Una política de denegación de IAM de Google",
+  "optionC": "La ausencia del rol Owner",
+  "optionD": "Una cuota de claves de cero",
+  "explanation": "En una organización creada el 3 de mayo de 2024 o posteriormente, las restricciones de referencia de políticas de organización bloquean de forma predeterminada la creación y subida de claves de cuentas de servicio."
  },
  "GCPACE-IAM-022": {
   "question": "¿Qué dirección de correo electrónico pertenece a la cuenta de servicio predeterminada del Compute Engine?",
@@ -1472,12 +1472,12 @@
   "explanation": "El correo electrónico de una cuenta de servicio gestionada por el usuario es NAME@PROJECT_ID.iam.gserviceaccount.com."
  },
  "GCPACE-IAM-025": {
-  "question": "¿Qué recomienda Google para que el Editor automático conceda a cuentas de servicio predeterminadas?",
-  "optionA": "Apaga la subvención",
-  "optionB": "Mantenerlo así que APIs funcionan",
-  "optionC": "Muévete a la organización",
-  "optionD": "Déjalo; el editor solo es leído",
-  "explanation": "El Compute Engine y App Engine cuentas de servicio predeterminados pueden ser concedidos editor automáticamente, y Google recomienda que se desactive esa subvención automática."
+  "question": "¿Qué recomienda Google respecto a la concesión automática de Editor a cuentas de servicio predeterminadas?",
+  "optionA": "Desactivar la concesión",
+  "optionB": "Mantenerla para que funcionen las APIs",
+  "optionC": "Trasladarla a la organización",
+  "optionD": "Dejarla; Editor es de solo lectura",
+  "explanation": "Las cuentas de servicio predeterminadas de Compute Engine y App Engine pueden recibir Editor automáticamente, y Google recomienda desactivar esa concesión automática."
  },
  "GCPACE-IAM-026": {
   "question": "¿Qué cuentas de servicio se pueden otorgar automáticamente el papel del Editor?",
@@ -1496,20 +1496,20 @@
   "explanation": "El papel Service Account User permite que un usuario adjunte una cuenta de servicio a recursos como VM."
  },
  "GCPACE-IAM-028": {
-  "question": "Un auditor llama a getIamPolicy en la cuenta de servicio de desplegadores. ¿Qué información proporciona el resultado?",
-  "optionA": "Projects otorgando funciones al desplegador",
-  "optionB": "El despliegue de cuentas de servicio puede utilizar",
-  "optionC": "El implementador de Buckets puede leer",
-  "optionD": "Los directores otorgaron funciones al desembolso",
-  "explanation": "La política de devolución muestra subvenciones en la cuenta de servicio misma. Para inspeccionar subvenciones para el despliegue de otro recurso, solicite la política de recursos."
+  "question": "Un auditor llama a getIamPolicy sobre la cuenta de servicio deployer. ¿Qué información devuelve?",
+  "optionA": "Proyectos que conceden roles a deployer",
+  "optionB": "Cuentas de servicio que deployer puede utilizar",
+  "optionC": "Buckets que deployer puede leer",
+  "optionD": "Principales a los que se concedieron roles sobre deployer",
+  "explanation": "La política devuelta muestra concesiones sobre la cuenta de servicio misma. Para examinar concesiones a deployer sobre otro recurso, solicita la política de ese recurso."
  },
  "GCPACE-IAM-029": {
-  "question": "¿La guía de la cuenta de servicio de Google dice que los administradores no deben revocar los roles concedidos a un agente de servicio, excepto en qué caso?",
-  "optionA": "Una recomendación sobre la función lo sugiere",
-  "optionB": "Un Propietario del Proyecto lo aprueba",
-  "optionC": "El proyecto se mueve a una nueva carpeta",
-  "optionD": "Un presupuesto de facturación alerta incendios",
-  "explanation": "La página de Google tipos de cuenta de servicio advierte no revocar los roles concedidos a los agentes de servicio a menos que una recomendación de rol lo sugiera, porque algunos servicios de Google Cloud pueden dejar de funcionar."
+  "question": "La guía de cuentas de servicio de Google indica que los administradores no deben revocar los roles concedidos a un agente de servicio, ¿salvo en qué caso?",
+  "optionA": "Una recomendación de roles lo sugiere",
+  "optionB": "Un Project Owner lo aprueba",
+  "optionC": "El proyecto se traslada a una carpeta nueva",
+  "optionD": "Se activa una alerta de presupuesto de facturación",
+  "explanation": "La página de Google sobre tipos de cuentas de servicio advierte que no deben revocarse roles concedidos a agentes de servicio salvo que lo sugiera una recomendación de roles, ya que algunos servicios de Google Cloud pueden dejar de funcionar."
  },
  "GCPACE-IAM-030": {
   "question": "¿Quién crea y administra agentes de servicio?",
@@ -1520,12 +1520,12 @@
   "explanation": "Los agentes de servicio son creados y gestionados por Google, y no aparecen en la lista de cuentas de servicio del proyecto."
  },
  "GCPACE-IAM-031": {
-  "question": "Cuenta de servicio Delegados a B, que impersona C. ¿Qué papel debe tener B en C para la cadena de delegación de credenciales de la IAM?",
-  "optionA": "Usuario de cuentas de servicio (Service Account User)",
-  "optionB": "Administrador de cuentas de servicio (Service Account Admin)",
-  "optionC": "Creador de tokens de cuentas de servicio (Service Account Token Creator)",
-  "optionD": "Administrador de claves de cuentas de servicio (Service Account Key Admin)",
-  "explanation": "Cada delegado necesita Service Account Token Creator en la siguiente cuenta en la cadena. B es el último delegado y necesita ese papel en C."
+  "question": "La cuenta de servicio A delega en B, que actúa como C mediante impersonación. ¿Qué rol debe tener B sobre C para la cadena de delegación de IAM Credentials?",
+  "optionA": "Service Account User",
+  "optionB": "Service Account Admin",
+  "optionC": "Service Account Token Creator",
+  "optionD": "Service Account Key Admin",
+  "explanation": "Cada delegado necesita Service Account Token Creator sobre la siguiente cuenta de la cadena. B es el último delegado y necesita ese rol sobre C."
  },
  "GCPACE-IAM-032": {
   "question": "Por defecto, ¿cuál es la vida más larga de una cuenta de servicio OAuth acceso token?",
@@ -1536,12 +1536,12 @@
   "explanation": "De forma predeterminada, un token de acceso OAuth de una cuenta de servicio tiene una vigencia máxima de 1 hora."
  },
  "GCPACE-IAM-033": {
-  "question": "Un lote trabajo necesita acceso de 8 horas tokens para una cuenta de servicio. ¿Qué deja que su tokens dure tanto tiempo?",
-  "optionA": "Lista de limitaciones en una política de org",
-  "optionB": "Conceder al Creador Token en la org",
-  "optionC": "Crear una clave gestionada por el usuario para ella",
-  "optionD": "Dar Service Account User en él",
-  "explanation": "El acceso tokens puede durar hasta 12 horas sólo para cuentas de servicio enumerados en el límite de la política de la organización iam.allowServiceAccountCredentialLifetimeExtension. El acceso de Token Creator y Service Account User no es una vida más larga."
+  "question": "Un trabajo por lotes necesita tokens de acceso de 8 horas para una cuenta de servicio. ¿Qué permite que sus tokens duren ese tiempo?",
+  "optionA": "Incluirla en una restricción de política de organización",
+  "optionB": "Conceder Token Creator a nivel de organización",
+  "optionC": "Crear una clave administrada por el usuario para ella",
+  "optionD": "Conceder Service Account User sobre ella",
+  "explanation": "Los tokens de acceso pueden durar hasta 12 horas únicamente para cuentas de servicio incluidas en la restricción de política de organización iam.allowServiceAccountCredentialLifetimeExtension. Token Creator y Service Account User conceden acceso, no una mayor duración."
  },
  "GCPACE-IAM-034": {
   "question": "Sin Workload Identity Federation for GKE, ¿qué identidad comparten todos los pods de un nodo?",
@@ -1560,20 +1560,20 @@
   "explanation": "Workload Identity Federation for GKE asigna una identidad propia a cada ServiceAccount de Kubernetes."
  },
  "GCPACE-IAM-036": {
-  "question": "El proyecto acme-prod utiliza Workload Identity Federation para GKE. ¿Cuál es su grupo de identidad carga de trabajo?",
+  "question": "El proyecto acme-prod utiliza Workload Identity Federation for GKE. ¿Cuál es su grupo de identidades de cargas de trabajo?",
   "optionA": "acme-prod.iam.gserviceaccount.com",
   "optionB": "acme-prod.svc.cluster.local",
   "optionC": "acme-prod.id.goog",
   "optionD": "acme-prod.svc.id.goog",
-  "explanation": "Workload Identity Federation for GKE utiliza un grupo de identidad de carga fija por proyecto, llamado PROJECT_ID.svc.id.goog."
+  "explanation": "Workload Identity Federation for GKE utiliza un único grupo fijo de identidades de cargas de trabajo por proyecto, denominado PROJECT_ID.svc.id.goog."
  },
  "GCPACE-IAM-037": {
-  "question": "¿Cuántos grupos de identidad carga de trabajo utiliza Workload Identity Federation para GKE en un proyecto?",
+  "question": "¿Cuántos grupos de identidades de cargas de trabajo utiliza Workload Identity Federation for GKE en un proyecto?",
   "optionA": "Un único grupo fijo",
-  "optionB": "Uno por grupo",
-  "optionC": "Uno por espacio de nombre",
+  "optionB": "Uno por clúster",
+  "optionC": "Uno por espacio de nombres",
   "optionD": "Uno por grupo de nodos",
-  "explanation": "Workload Identity Federation for GKE utiliza un grupo de identidad de carga fija por proyecto."
+  "explanation": "Workload Identity Federation for GKE utiliza un único grupo fijo de identidades de cargas de trabajo por proyecto."
  },
  "GCPACE-IAM-038": {
   "question": "Con Workload Identity Federation for GKE, ¿qué componente responde cuando un pod solicita credenciales?",

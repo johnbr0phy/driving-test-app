@@ -54,3 +54,12 @@ item. Rebuild with `python3 -I tools/statefamily/build.py realestatebroker`.
 Recheck in 2027: 24 Del. C. § 2902 gains a new text on February 26, 2027 that brings
 wholesaling into real estate services, and parts of the landlord-tenant code change on
 March 9, 2027.
+
+## Questions added from sibling state banks
+
+`data/universal/realestatebroker-de.json` lists 70 general questions of 20 other broker state banks by ID, which
+brings the practice bank to 200. The counts above are for the 130 questions of the full-length
+practice exam, which stays as it was: the added questions (IDs `REBRDE-X...`) are in the training
+sets and in the three short tests, which split all 200. Each one keeps the evidence and
+difficulty record of the bank it comes from. The independent state-fit review of the list is
+recorded in its `review` field; while that is null the list is unreviewed.

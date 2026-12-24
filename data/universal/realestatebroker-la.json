@@ -1,0 +1,143 @@
+{
+  "exam": "realestatebroker-la",
+  "bank": [
+    "data/realestatebroker-al-questions.json",
+    "data/realestatebroker-ar-questions.json",
+    "data/realestatebroker-ca-questions.json",
+    "data/realestatebroker-ct-questions.json",
+    "data/realestatebroker-de-questions.json",
+    "data/realestatebroker-hi-questions.json",
+    "data/realestatebroker-id-questions.json",
+    "data/realestatebroker-ky-questions.json",
+    "data/realestatebroker-md-questions.json",
+    "data/realestatebroker-mi-questions.json",
+    "data/realestatebroker-mn-questions.json",
+    "data/realestatebroker-ny-questions.json",
+    "data/realestatebroker-oh-questions.json",
+    "data/realestatebroker-pa-questions.json",
+    "data/realestatebroker-sc-questions.json",
+    "data/realestatebroker-tx-questions.json",
+    "data/realestatebroker-va-questions.json",
+    "data/realestatebroker-wa-questions.json"
+  ],
+  "categories": {
+    "rebProperty": [
+      "REBRAL-PROP-044",
+      "REBRCA-PROP-010",
+      "REBRCA-PROP-017",
+      "REBRCA-PROP-019",
+      "REBRCA-PRP-015",
+      "REBRHI-PROP-046",
+      "REBRMN-PROP-020",
+      "REBRMN-PROP-044",
+      "REBRPA-PROP-044"
+    ],
+    "rebTitle": [
+      "REBRCA-TITLE-017",
+      "REBRCA-TTL-008",
+      "REBRDE-TITLE-042",
+      "REBRMD-TITLE-042",
+      "REBRSC-TITLE-104"
+    ],
+    "rebValue": [
+      "REBRAL-VALUE-041",
+      "REBRAL-VALUE-042",
+      "REBRCA-MATH-003",
+      "REBRCA-VAL-006",
+      "REBRCA-VAL-013",
+      "REBRCT-VALUE-020",
+      "REBRDE-VALUE-041",
+      "REBRID-VALUE-044"
+    ],
+    "rebAgency": [
+      "REBRAL-AGENCY-021",
+      "REBRAR-AGENCY-007",
+      "REBRCT-AGENCY-046",
+      "REBRDE-AGENCY-028",
+      "REBRMD-AGENCY-048",
+      "REBRMN-AGENCY-044",
+      "REBRMN-AGENCY-053",
+      "REBRMN-AGENCY-054",
+      "REBROH-AGENCY-018",
+      "REBRTX-AGENCY-030",
+      "REBRVA-AGENCY-024",
+      "REBRVA-AGENCY-025"
+    ],
+    "rebPractice": [
+      "REBRCT-PRACT-041",
+      "REBRDE-PRACT-046",
+      "REBRDE-PRACT-050",
+      "REBRHI-PRACT-049",
+      "REBRHI-PRACT-051",
+      "REBRID-PRACT-051",
+      "REBRMD-PRACT-018",
+      "REBRMI-PRAC-001",
+      "REBRMN-PRACT-050",
+      "REBRVA-PRACT-050",
+      "REBRWA-PRAC-002"
+    ],
+    "rebEnvironment": [
+      "REBRAL-ENV-008",
+      "REBRAL-ENV-014",
+      "REBRAR-ENV-102",
+      "REBRHI-ENV-041",
+      "REBROH-ENV-012",
+      "REBRPA-ENV-042",
+      "REBRSC-ENV-101"
+    ],
+    "rebFinance": [
+      "REBRAR-FIN-101",
+      "REBRDE-FIN-041",
+      "REBRID-FIN-041",
+      "REBRID-FIN-042",
+      "REBRID-FIN-046",
+      "REBRVA-FIN-042"
+    ],
+    "rebMath": [
+      "REBRDE-MATH-045",
+      "REBRID-MATH-041",
+      "REBRKY-MATH-042",
+      "REBRMI-MATH-004",
+      "REBRNY-MTH-001",
+      "REBRPA-MATH-047",
+      "REBRTX-MATH-026"
+    ]
+  },
+  "left_out": {
+    "Louisiana has no fee simple estates; this would be ownership under a resolutory condition, and the stem has no common-law qualifier. It also gives away REBRMI-PROP-042": [
+      "REBRAL-TITLE-001"
+    ],
+    "A Louisiana fixed-term lease is a contract, not an estate for years, and the stem has no common-law qualifier like own REBRLA-TITLE-041": [
+      "REBRAL-TITLE-007"
+    ],
+    "Giveaway: another question in this state explains that depreciation comes off the building and land is added in full": [
+      "REBRAL-VALUE-015"
+    ],
+    "Not limited to general agency law, and not confirmed for Louisiana: Civil Code art. 3000 and R.S. 9:3897 require disclosure and written consent but do not state a no-injury right to rescind": [
+      "REBRHI-AGENCY-052"
+    ],
+    "Condition subsequent and power to end an estate are common law terms; Louisiana uses dissolution under a resolutory condition. No qualifier, and REBRAL-TITLE-001 states the key": [
+      "REBRMI-PROP-042"
+    ],
+    "Giveaway: own REBRLA-FIN-047 gives the $300,000 FIRPTA residence threshold": [
+      "REBRMN-TITLE-043"
+    ],
+    "Giveaway and near repeat: own REBRLA-AGENCY-047 explains apparent authority as third party reliance, which states this key": [
+      "REBRNE-AGENCY-047"
+    ],
+    "Louisiana uses usufruct, not life estates, and it ends at the usufructuary's death (art. 607), so Dana's death would matter, not Lee's. No common-law qualifier": [
+      "REBROH-TITLE-001"
+    ],
+    "Giveaway: its stem calls one year of a five-year lease subletting, which hands over the sublease question in this state": [
+      "REBRSC-AGENCY-108"
+    ],
+    "Giveaway: REBRVA-AGENCY-025 says an owner ratifies an unauthorized lease, which names this key": [
+      "REBRTX-AGENCY-025"
+    ]
+  },
+  "review": {
+    "reader": "statefit-reader-broker-1",
+    "date": "2026-12-24",
+    "list": "a4f62daebef58cc501ca8d1cfe5b289a3e31c81b506414b083c426012d7e2ec9"
+  }
+}

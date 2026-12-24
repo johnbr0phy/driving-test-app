@@ -11,7 +11,7 @@ import { landingUpdatedAt, stateLandingUpdatedAt } from "@/lib/landingDates";
 import { pickLandingTryQuestion } from "@/lib/landingTryQuestion";
 import { stateNameEs } from "@/lib/stateSpanish";
 import { ORGANIZATION_ID } from "@/lib/siteSchema";
-import { examBaseLanguage, getExamById, localizeExam, type ExamId } from "@/lib/exams";
+import { examBaseLanguage, getExamById, localizeExam, stateBankTotal, type ExamId } from "@/lib/exams";
 import { examLandingAlternates, examLandingLocale, examOffers, landingExam } from "@/lib/examSeo";
 import { SampleQuestionsV2 } from "@/components/v2/SampleQuestionsV2";
 import { premiumPriceFor } from "@/lib/pricing";
@@ -149,7 +149,7 @@ export function TranslatedExamLanding({
   const statePage = tryFrom ? {
     shortName: localized.shortName,
     name: localized.name,
-    questions: exam.questionsPerTest * exam.testCount,
+    questions: stateBankTotal(exam),
     path: exam.translations![lang]!.landingPath,
     tryId: pickLandingTryQuestion(dashboardHref, lang, tryFrom)?.questionId,
   } : undefined;

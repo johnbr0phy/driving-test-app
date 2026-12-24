@@ -1,0 +1,160 @@
+{
+  "exam": "realestatebroker-ny",
+  "bank": [
+    "data/realestatebroker-al-questions.json",
+    "data/realestatebroker-ar-questions.json",
+    "data/realestatebroker-ca-questions.json",
+    "data/realestatebroker-ct-questions.json",
+    "data/realestatebroker-de-questions.json",
+    "data/realestatebroker-hi-questions.json",
+    "data/realestatebroker-ia-questions.json",
+    "data/realestatebroker-id-questions.json",
+    "data/realestatebroker-ky-questions.json",
+    "data/realestatebroker-la-questions.json",
+    "data/realestatebroker-md-questions.json",
+    "data/realestatebroker-mi-questions.json",
+    "data/realestatebroker-mn-questions.json",
+    "data/realestatebroker-ne-questions.json",
+    "data/realestatebroker-oh-questions.json",
+    "data/realestatebroker-pa-questions.json",
+    "data/realestatebroker-sc-questions.json",
+    "data/realestatebroker-tx-questions.json",
+    "data/realestatebroker-va-questions.json",
+    "data/realestatebroker-wa-questions.json"
+  ],
+  "categories": {
+    "rebAgency": [
+      "REBRAR-AGENCY-007",
+      "REBRCT-AGENCY-046",
+      "REBRDE-AGENCY-028",
+      "REBRHI-AGENCY-052",
+      "REBRLA-AGENCY-048",
+      "REBRMN-AGENCY-053",
+      "REBRMN-AGENCY-055",
+      "REBRNE-AGENCY-047",
+      "REBROH-AGENCY-018",
+      "REBRTX-AGENCY-030",
+      "REBRVA-AGENCY-025"
+    ],
+    "rebTitle": [
+      "REBRCA-TITLE-017",
+      "REBRCA-TTL-008",
+      "REBRDE-TITLE-004",
+      "REBRDE-TITLE-017",
+      "REBRDE-TITLE-042",
+      "REBRLA-TITLE-041",
+      "REBRLA-TITLE-042",
+      "REBRLA-TITLE-044",
+      "REBRMD-TITLE-042",
+      "REBRMI-TITLE-045",
+      "REBROH-TITLE-001",
+      "REBRSC-TITLE-016",
+      "REBRSC-TITLE-104"
+    ],
+    "rebFinance": [
+      "REBRAR-FIN-101",
+      "REBRCA-FIN-020",
+      "REBRCA-MATH-016",
+      "REBRCT-FIN-042",
+      "REBRCT-FIN-044",
+      "REBRCT-FIN-046",
+      "REBRDE-FIN-041",
+      "REBRDE-FIN-045",
+      "REBRHI-FIN-014",
+      "REBRHI-FIN-046",
+      "REBRIA-FIN-042",
+      "REBRID-FIN-041",
+      "REBRID-FIN-045",
+      "REBRLA-FIN-041",
+      "REBRLA-FIN-044",
+      "REBRLA-FIN-047",
+      "REBROH-FIN-007",
+      "REBRSC-FIN-106",
+      "REBRTX-FIN-020",
+      "REBRVA-FIN-002",
+      "REBRVA-FIN-042",
+      "REBRWA-FIN-045"
+    ],
+    "rebValue": [
+      "REBRAL-VALUE-021",
+      "REBRAL-VALUE-041",
+      "REBRCA-MATH-005",
+      "REBRCA-VAL-001",
+      "REBRCA-VAL-003",
+      "REBRCA-VAL-006",
+      "REBRCA-VAL-010",
+      "REBRCA-VAL-013",
+      "REBRDE-VALUE-041",
+      "REBRHI-VALUE-042",
+      "REBRIA-VALUE-042",
+      "REBRIA-VALUE-044",
+      "REBRID-VALUE-041",
+      "REBRID-VALUE-044",
+      "REBRLA-VALUE-041",
+      "REBRLA-VALUE-046",
+      "REBRMD-VALUE-043",
+      "REBRMI-VALUE-041",
+      "REBRMN-VALUE-006",
+      "REBRNE-VALUE-001",
+      "REBRPA-VALUE-043",
+      "REBRWA-VALUE-043"
+    ],
+    "rebMath": [
+      "REBRAL-MATH-042",
+      "REBRDE-MATH-043",
+      "REBRDE-MATH-045",
+      "REBRID-MATH-041",
+      "REBRKY-MATH-042",
+      "REBRLA-MATH-041",
+      "REBRLA-MATH-047",
+      "REBRPA-MATH-042",
+      "REBRSC-MATH-104",
+      "REBRTX-MATH-026",
+      "REBRVA-MATH-043"
+    ],
+    "rebProperty": [
+      "REBRAL-PROP-024",
+      "REBRAL-PROP-044",
+      "REBRCA-PROP-017",
+      "REBRCA-PROP-019",
+      "REBRCA-PRP-015",
+      "REBRHI-PROP-042",
+      "REBRLA-PROP-044",
+      "REBRLA-PROP-045",
+      "REBRMN-PROP-020",
+      "REBRMN-PROP-044"
+    ],
+    "rebEnvironment": [
+      "REBRAL-ENV-008",
+      "REBRAR-ENV-102",
+      "REBRAR-ENV-103",
+      "REBRHI-ENV-041",
+      "REBRLA-ENV-045",
+      "REBRLA-ENV-046",
+      "REBRMN-ENV-004",
+      "REBROH-ENV-012",
+      "REBRPA-ENV-042",
+      "REBRPA-ENV-045",
+      "REBRSC-ENV-101"
+    ]
+  },
+  "left_out": {
+    "Giveaway: its stem says the seller may retake the land if the condition is broken, which hands over own REBRNY-PROP-024 (return of the title)": [
+      "REBRAL-TITLE-001"
+    ],
+    "Giveaway: own REBRNY-VALUE-015 explains that depreciation comes off the improvements only, taken from the replacement cost": [
+      "REBRAL-VALUE-015"
+    ],
+    "Giveaway: own REBRNY-VAL-001 describes a 40-year-old building with an effective age of 15, the same figures and the key itself": [
+      "REBRCT-VALUE-020"
+    ],
+    "Giveaway: its stem calls one year of a five-year lease subletting, which hands over added REBRDE-TITLE-042 (sublease, not assignment)": [
+      "REBRSC-AGENCY-108"
+    ]
+  },
+  "review": {
+    "reader": "statefit-reader-broker-2",
+    "date": "2026-12-24",
+    "list": "1f45dbf41513f13097e6eedc6f8ec5dcd81aef313ca3dccb04fd76c9cfe11e26"
+  }
+}

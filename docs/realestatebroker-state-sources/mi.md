@@ -56,3 +56,12 @@ source of each question. Of 115 practice questions, 22 use national questions wi
 Michigan overrides and 93 are new. The [editable
 rows](../../tools/realestatebroker/states/mi.json) identify the source of each inherited
 item. Rebuild with `python3 -I tools/statefamily/build.py realestatebroker`.
+
+## Questions added from sibling state banks
+
+`data/universal/realestatebroker-mi.json` lists 85 general questions of 18 other broker state banks by ID, which
+brings the practice bank to 200. The counts above are for the 115 questions of the full-length
+practice exam, which stays as it was: the added questions (IDs `REBRMI-X...`) are in the training
+sets and in the three short tests, which split all 200. Each one keeps the evidence and
+difficulty record of the bank it comes from. The independent state-fit review of the list is
+recorded in its `review` field; while that is null the list is unreviewed.

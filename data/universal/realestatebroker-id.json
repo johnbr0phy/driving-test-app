@@ -1,0 +1,138 @@
+{
+  "exam": "realestatebroker-id",
+  "bank": [
+    "data/realestatebroker-al-questions.json",
+    "data/realestatebroker-ar-questions.json",
+    "data/realestatebroker-ca-questions.json",
+    "data/realestatebroker-ct-questions.json",
+    "data/realestatebroker-de-questions.json",
+    "data/realestatebroker-fl-questions.json",
+    "data/realestatebroker-hi-questions.json",
+    "data/realestatebroker-ky-questions.json",
+    "data/realestatebroker-la-questions.json",
+    "data/realestatebroker-md-questions.json",
+    "data/realestatebroker-mi-questions.json",
+    "data/realestatebroker-mn-questions.json",
+    "data/realestatebroker-ne-questions.json",
+    "data/realestatebroker-ny-questions.json",
+    "data/realestatebroker-oh-questions.json",
+    "data/realestatebroker-pa-questions.json",
+    "data/realestatebroker-sc-questions.json",
+    "data/realestatebroker-tx-questions.json",
+    "data/realestatebroker-va-questions.json",
+    "data/realestatebroker-wa-questions.json"
+  ],
+  "categories": {
+    "rebProperty": [
+      "REBRAL-PROP-044",
+      "REBRCA-PROP-017",
+      "REBRCA-PROP-019",
+      "REBRCA-PRP-015",
+      "REBRFL-MKT-003",
+      "REBRLA-PROP-044",
+      "REBRLA-PROP-045",
+      "REBRMN-PROP-020",
+      "REBRMN-PROP-044"
+    ],
+    "rebTitle": [
+      "REBRAL-TITLE-001",
+      "REBRCA-TTL-008",
+      "REBRLA-TITLE-041",
+      "REBRMD-TITLE-042",
+      "REBRMI-TITLE-045",
+      "REBROH-TITLE-001",
+      "REBRSC-TITLE-104"
+    ],
+    "rebValue": [
+      "REBRAL-VALUE-041",
+      "REBRAL-VALUE-042",
+      "REBRCA-MATH-003",
+      "REBRCA-VAL-006",
+      "REBRCA-VAL-013",
+      "REBRCT-VALUE-020",
+      "REBRDE-VALUE-041",
+      "REBRLA-VALUE-046",
+      "REBRMD-VALUE-043"
+    ],
+    "rebAgency": [
+      "REBRAR-AGENCY-007",
+      "REBRCT-AGENCY-046",
+      "REBRDE-AGENCY-046",
+      "REBRHI-AGENCY-007",
+      "REBRHI-AGENCY-044",
+      "REBRLA-AGENCY-048",
+      "REBRMI-AGENCY-011",
+      "REBRMN-AGENCY-043",
+      "REBRNE-AGENCY-047",
+      "REBROH-AGENCY-003",
+      "REBRSC-AGENCY-108",
+      "REBRTX-AGENCY-030",
+      "REBRVA-AGENCY-024"
+    ],
+    "rebPractice": [
+      "REBRCT-PRACT-041",
+      "REBRDE-PRACT-046",
+      "REBRDE-PRACT-050",
+      "REBRHI-PRACT-049",
+      "REBRLA-PRACT-005",
+      "REBRMD-PRACT-018",
+      "REBRMI-PRAC-001",
+      "REBRMN-PRACT-042",
+      "REBRVA-PRACT-050",
+      "REBRWA-PRAC-002"
+    ],
+    "rebEnvironment": [
+      "REBRAR-ENV-102",
+      "REBRAR-ENV-103",
+      "REBRLA-ENV-045",
+      "REBRLA-ENV-046",
+      "REBRMN-ENV-004",
+      "REBROH-ENV-012",
+      "REBRPA-ENV-042",
+      "REBRSC-ENV-101"
+    ],
+    "rebFinance": [
+      "REBRAR-FIN-101",
+      "REBRCA-MATH-016",
+      "REBRDE-FIN-041",
+      "REBRLA-FIN-041",
+      "REBRLA-FIN-047",
+      "REBRSC-FIN-106",
+      "REBRVA-FIN-042"
+    ],
+    "rebMath": [
+      "REBRDE-MATH-043",
+      "REBRDE-MATH-045",
+      "REBRKY-MATH-042",
+      "REBRLA-MATH-047",
+      "REBRNY-MTH-001",
+      "REBRPA-MATH-047",
+      "REBRTX-MATH-026"
+    ]
+  },
+  "left_out": {
+    "Giveaway: another question in this state explains that depreciation comes off the building and land is added in full": [
+      "REBRAL-VALUE-015"
+    ],
+    "Repeat and giveaway: own REBRID-AGY-010 and its explanation say an agreement only to pay compensation creates no agency": [
+      "REBRDE-AGENCY-028"
+    ],
+    "Law: Idaho Code 54-2094 abrogates common law agency and bars equitable remedies for breach of fiduciary duty unless greater duties are agreed in writing, so rescission without injury is not supported": [
+      "REBRHI-AGENCY-052"
+    ],
+    "Law: Idaho Code 54-2091 ends representation only on completion, agreement of the parties or expiration, so option D (runs to the end of the term) can be defended": [
+      "REBRMN-AGENCY-055"
+    ],
+    "Law: giving up a secret profit is an equitable fiduciary remedy, which Idaho Code 54-2094 excludes unless greater duties are agreed in writing": [
+      "REBROH-AGENCY-018"
+    ],
+    "Giveaway: stem says an owner ratifies an unauthorized lease, which names the key of own REBRID-AGENCY-025 (Ratified the act)": [
+      "REBRVA-AGENCY-025"
+    ]
+  },
+  "review": {
+    "reader": "statefit-reader-broker-6",
+    "date": "2026-12-24",
+    "list": "1631c8cb4a3e6d7a89534a568f9ad638889fd36fc51290df6fa54399019a5272"
+  }
+}

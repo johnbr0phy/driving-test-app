@@ -58,3 +58,12 @@ item. Rebuild with `python3 -I tools/statefamily/build.py realestatebroker`.
 Recheck the PSI bulletin for a corrected state count, and the common interest community
 law (chapter 515B), which changes in part on January 1, 2027. The cited passages do not
 change.
+
+## Questions added from sibling state banks
+
+`data/universal/realestatebroker-mn.json` lists 65 general questions of 19 other broker state banks by ID, which
+brings the practice bank to 200. The counts above are for the 135 questions of the full-length
+practice exam, which stays as it was: the added questions (IDs `REBRMN-X...`) are in the training
+sets and in the three short tests, which split all 200. Each one keeps the evidence and
+difficulty record of the bank it comes from. The independent state-fit review of the list is
+recorded in its `review` field; while that is null the list is unreviewed.

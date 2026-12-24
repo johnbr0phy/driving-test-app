@@ -6,10 +6,14 @@
  *                                     demand (lib/stateBankLoader.ts)
  *   lib/banks/<family>States.ts       every state of a family, for the state
  *                                     landings, tests and lib/banks/all.ts
+ *   data/universal/shared/<stem>-questions.json
+ *                                     the rows a family's states list from each
+ *                                     other's banks, so that one state's chunk
+ *                                     does not hold every sibling's bank
  *
  *   npx tsx scripts/build-state-bank-modules.ts [--check]
  *
- * Run it after adding a state version.
+ * Run it after adding a state version or changing a question another state lists.
  * --check fails when a file is missing or stale; tests/state-variant-specs.test.cjs runs it.
  */
 import { existsSync, mkdirSync, readFileSync, readdirSync, unlinkSync, writeFileSync } from "node:fs";
@@ -28,9 +32,14 @@ export const STATE_BANK_FAMILIES: Record<string, { stem: string; module: string;
 );
 
 const root = join(__dirname, "..");
+const familyBanks = (stem: string) =>
+  EXAM_VARIANTS.filter((v) => STATE_BANK_FAMILIES[v.variantOf as string]?.stem === stem).map((v) => `data/${stem}-${v.jurisdiction!.code.toLowerCase()}-questions.json`);
 const check = process.argv.includes("--check");
 const files = new Map<string, string>();
 const spanishIds: string[] = [];
+/** Bank stem -> the sibling rows its states list, by ID. */
+const shared = new Map<string, Map<string, Question>>();
+const readBank = (path: string) => JSON.parse(readFileSync(join(root, path), "utf8")) as Question[];
 
 for (const v of EXAM_VARIANTS) {
   const fam = STATE_BANK_FAMILIES[v.variantOf as string];
@@ -38,7 +47,7 @@ for (const v of EXAM_VARIANTS) {
   const bank = `data/${fam.stem}-${v.jurisdiction!.code.toLowerCase()}-questions.json`;
   if (!existsSync(join(root, bank))) throw new Error(`${v.id}: ${bank} is missing`);
   // The row's `bank` counts the whole bank; what the state's own file lacks comes from data/universal/<id>.json.
-  const own = JSON.parse(readFileSync(join(root, bank), "utf8")) as Question[];
+  const own = readBank(bank);
   const listPath = `data/universal/${v.id}.json`;
   const listed = existsSync(join(root, listPath));
   if (listed && !v.stateBank) throw new Error(`${v.id}: ${listPath} needs "bank" counts on the row in lib/stateVariantSpecs.json`);
@@ -48,11 +57,27 @@ for (const v of EXAM_VARIANTS) {
   if (listed) {
     const list = JSON.parse(readFileSync(join(root, listPath), "utf8")) as UniversalList;
     const national = `data/${fam.stem}-questions.json`;
-    if (list.exam !== v.id || list.bank !== national) throw new Error(`${listPath}: expected ${v.id} and ${national}`);
+    const siblings = Array.isArray(list.bank) ? list.bank : null;
+    if (list.exam !== v.id || (!siblings && list.bank !== national)) throw new Error(`${listPath}: expected ${v.id} and ${national}`);
+    const listedIds = new Set(Object.values(list.categories).flat());
+    const source: Question[] = [];
+    for (const path of siblings ?? [national]) {
+      if (siblings && (path === bank || !familyBanks(fam.stem).includes(path))) throw new Error(`${listPath}: ${path} is not a sibling state's bank`);
+      const rows = readBank(path);
+      if (siblings && !rows.some((q) => listedIds.has(q.questionId))) throw new Error(`${listPath}: no listed question comes from ${path}`);
+      source.push(...rows);
+    }
     const prefixes = { state: v.questionIdPrefix, national: getExamById(v.variantOf!)!.questionIdPrefix };
     // Fails here, before anything is written, on an unknown or repeated question or an ID that would change the form.
-    questions = withUniversal(own, JSON.parse(readFileSync(join(root, national), "utf8")), list, v.jurisdiction!.code, prefixes);
-    listImports = `import national from "@/${national}";\nimport list from "@/${listPath}";\nimport { withUniversal } from "@/lib/stateUniversal";\n`;
+    questions = withUniversal(own, source, list, v.jurisdiction!.code, prefixes);
+    let sourcePath = national;
+    if (siblings) {
+      sourcePath = `data/universal/shared/${fam.stem}-questions.json`;
+      const rows = shared.get(fam.stem) ?? new Map<string, Question>();
+      for (const q of source) if (listedIds.has(q.questionId)) rows.set(q.questionId, q);
+      shared.set(fam.stem, rows);
+    }
+    listImports = `import national from "@/${sourcePath}";\nimport list from "@/${listPath}";\nimport { withUniversal } from "@/lib/stateUniversal";\n`;
     bankText = `withUniversal(questions as Question[], national as Question[], list, ${JSON.stringify(v.jurisdiction!.code)}, ${JSON.stringify(prefixes)})`;
   }
   if (v.stateBank && questions.length !== stateBankTotal(v)) throw new Error(`${v.id}: ${questions.length} questions, "bank" in lib/stateVariantSpecs.json adds up to ${stateBankTotal(v)}`);
@@ -62,11 +87,9 @@ for (const v of EXAM_VARIANTS) {
   }
   const overlay = `i18n/${v.id}/es.json`;
   const spanish = existsSync(join(root, overlay));
-  // A Spanish state version needs its listed questions in Spanish too, and no national bank has them yet.
-  if (spanish && listed) throw new Error(`${v.id}: the questions in ${listPath} have no Spanish text`);
   if (spanish) {
-    // The picker and landing must never advertise an unfinished bank.
-    translatedQuestions(JSON.parse(readFileSync(join(root, bank), "utf8")),
+    // The picker and landing must never advertise an unfinished bank: the overlay needs every listed question too, under its ID here.
+    translatedQuestions(questions,
       JSON.parse(readFileSync(join(root, overlay), "utf8")), `${v.id}/es`);
     stateSpanishLanding({ ...v, translations: { es: stateSpanishTranslation(v) } });
     spanishIds.push(v.id);
@@ -97,18 +120,26 @@ for (const [familyId, fam] of Object.entries(STATE_BANK_FAMILIES)) {
   );
 }
 
+for (const [stem, rows] of shared) {
+  const sorted = [...rows.values()].sort((a, b) => (a.questionId < b.questionId ? -1 : 1));
+  files.set(`data/universal/shared/${stem}-questions.json`, JSON.stringify(sorted, null, 1) + "\n");
+}
+
 const stale: string[] = [];
+const generatedDirs = ["lib/banks/states", "data/universal/shared"];
+for (const dir of generatedDirs) mkdirSync(join(root, dir), { recursive: true });
 for (const [path, text] of files) {
   const full = join(root, path);
   if (existsSync(full) && readFileSync(full, "utf8") === text) continue;
   stale.push(path);
   if (!check) writeFileSync(full, text);
 }
-mkdirSync(join(root, "lib/banks/states"), { recursive: true });
-for (const name of readdirSync(join(root, "lib/banks/states"))) {
-  if (files.has(`lib/banks/states/${name}`)) continue;
-  stale.push(`lib/banks/states/${name} (no such state version)`);
-  if (!check) unlinkSync(join(root, "lib/banks/states", name));
+for (const dir of generatedDirs) {
+  for (const name of readdirSync(join(root, dir))) {
+    if (files.has(`${dir}/${name}`)) continue;
+    stale.push(`${dir}/${name} (no state version uses it)`);
+    if (!check) unlinkSync(join(root, dir, name));
+  }
 }
 if (check && stale.length) {
   console.error(`State bank modules are stale: run npx tsx scripts/build-state-bank-modules.ts\n  ${stale.join("\n  ")}`);

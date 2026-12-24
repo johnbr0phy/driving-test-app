@@ -46,3 +46,12 @@ give the source of each question. Of 130 practice questions, 31 use national que
 with Texas overrides and 99 are new. The
 [editable rows](../../tools/realestatebroker/states/tx.json) identify the source of each
 inherited item. Rebuild with `python3 -I tools/statefamily/build.py realestatebroker`.
+
+## Questions added from sibling state banks
+
+`data/universal/realestatebroker-tx.json` lists 70 general questions of 19 other broker state banks by ID, which
+brings the practice bank to 200. The counts above are for the 130 questions of the full-length
+practice exam, which stays as it was: the added questions (IDs `REBRTX-X...`) are in the training
+sets and in the three short tests, which split all 200. Each one keeps the evidence and
+difficulty record of the bank it comes from. The independent state-fit review of the list is
+recorded in its `review` field; while that is null the list is unreviewed.

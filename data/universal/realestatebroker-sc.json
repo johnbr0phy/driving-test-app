@@ -1,0 +1,133 @@
+{
+  "exam": "realestatebroker-sc",
+  "bank": [
+    "data/realestatebroker-al-questions.json",
+    "data/realestatebroker-ar-questions.json",
+    "data/realestatebroker-ca-questions.json",
+    "data/realestatebroker-ct-questions.json",
+    "data/realestatebroker-de-questions.json",
+    "data/realestatebroker-fl-questions.json",
+    "data/realestatebroker-hi-questions.json",
+    "data/realestatebroker-id-questions.json",
+    "data/realestatebroker-la-questions.json",
+    "data/realestatebroker-md-questions.json",
+    "data/realestatebroker-mi-questions.json",
+    "data/realestatebroker-mn-questions.json",
+    "data/realestatebroker-ne-questions.json",
+    "data/realestatebroker-ny-questions.json",
+    "data/realestatebroker-oh-questions.json",
+    "data/realestatebroker-pa-questions.json",
+    "data/realestatebroker-tx-questions.json",
+    "data/realestatebroker-va-questions.json",
+    "data/realestatebroker-wa-questions.json"
+  ],
+  "categories": {
+    "rebProperty": [
+      "REBRAL-PROP-044",
+      "REBRCA-PROP-017",
+      "REBRCA-PROP-019",
+      "REBRCA-PRP-015",
+      "REBRFL-MKT-003",
+      "REBRLA-PROP-044",
+      "REBRLA-PROP-045",
+      "REBRMN-PROP-020",
+      "REBRMN-PROP-044",
+      "REBRPA-PROP-044"
+    ],
+    "rebTitle": [
+      "REBRAL-TITLE-001",
+      "REBRCA-TTL-008",
+      "REBRLA-TITLE-041",
+      "REBRMD-TITLE-042",
+      "REBRMI-TITLE-045",
+      "REBROH-TITLE-001"
+    ],
+    "rebValue": [
+      "REBRAL-VALUE-042",
+      "REBRCA-MATH-003",
+      "REBRCA-VAL-006",
+      "REBRCA-VAL-013",
+      "REBRCT-VALUE-020",
+      "REBRDE-VALUE-041"
+    ],
+    "rebAgency": [
+      "REBRAL-AGENCY-021",
+      "REBRAR-AGENCY-007",
+      "REBRCT-AGENCY-046",
+      "REBRDE-AGENCY-028",
+      "REBRDE-AGENCY-041",
+      "REBRDE-AGENCY-046",
+      "REBRHI-AGENCY-007",
+      "REBRHI-AGENCY-044",
+      "REBRHI-AGENCY-047",
+      "REBRHI-AGENCY-050",
+      "REBRHI-AGENCY-051",
+      "REBRHI-AGENCY-052",
+      "REBRLA-AGENCY-048",
+      "REBRMN-AGENCY-028",
+      "REBRMN-AGENCY-045",
+      "REBRMN-AGENCY-049",
+      "REBRMN-AGENCY-054",
+      "REBRMN-AGENCY-055",
+      "REBRNE-AGENCY-041",
+      "REBROH-AGENCY-003",
+      "REBROH-AGENCY-018",
+      "REBRTX-AGENCY-030",
+      "REBRVA-AGENCY-024",
+      "REBRVA-AGENCY-025"
+    ],
+    "rebPractice": [
+      "REBRAL-PRACT-023",
+      "REBRCT-PRACT-041",
+      "REBRDE-PRACT-046",
+      "REBRDE-PRACT-050",
+      "REBRHI-PRACT-049",
+      "REBRHI-PRACT-051",
+      "REBRLA-PRACT-005",
+      "REBRMD-PRACT-018",
+      "REBRMI-PRAC-001",
+      "REBRMN-PRACT-042",
+      "REBRMN-PRACT-050",
+      "REBRNE-PRACT-047",
+      "REBRWA-PRAC-002"
+    ],
+    "rebEnvironment": [
+      "REBRAL-ENV-008",
+      "REBRAL-ENV-014",
+      "REBRAR-ENV-103",
+      "REBRHI-ENV-041",
+      "REBROH-ENV-012"
+    ],
+    "rebFinance": [
+      "REBRCA-MATH-016",
+      "REBRDE-FIN-041",
+      "REBRID-FIN-041",
+      "REBRID-FIN-042",
+      "REBRID-FIN-046",
+      "REBRLA-FIN-041",
+      "REBRVA-FIN-042"
+    ],
+    "rebMath": [
+      "REBRDE-MATH-045",
+      "REBRID-MATH-041",
+      "REBRLA-MATH-047",
+      "REBRNY-MTH-001"
+    ]
+  },
+  "left_out": {
+    "Giveaway: another question in this state explains that depreciation comes off the building and land is added in full": [
+      "REBRAL-VALUE-015"
+    ],
+    "Giveaway: its option 'Voidable contract for fraud' states that fraud makes a contract voidable, which hands over added HI-AGENCY-044": [
+      "REBRLA-AGENCY-018"
+    ],
+    "Giveaway: VA-AGENCY-025, also added, says an owner ratifies an unauthorized lease and explains that ratifying gives it full authority, which hands over this key, Ratification of the act": [
+      "REBRTX-AGENCY-025"
+    ]
+  },
+  "review": {
+    "reader": "statefit-reader-broker-3",
+    "date": "2026-12-24",
+    "list": "69728bb41ea48e61f152c64dee8e99dcb3ba460cb5d2811b175cff6c92054e54"
+  }
+}

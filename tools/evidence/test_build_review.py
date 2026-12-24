@@ -1,5 +1,6 @@
 """Exercise both change checks against the same base used by a PR."""
 from pathlib import Path
+import re
 import subprocess
 import tempfile
 import unittest
@@ -113,6 +114,57 @@ class InitialReviewTests(unittest.TestCase):
         categories["rules"][1] = "EX-404"
         with self.assertRaisesRegex(ValueError, "missing from"):
             passes(reviewed, "verified")
+
+    def test_a_list_over_sibling_banks_checks_each_question_in_its_own_bank(self):
+        siblings = {st: f"data/example-{st}-questions.json" for st in ("al", "tx")}
+        rows = {st: [dict(questionId=f"EX{st.upper()}-{n}", question=f"Question {n}?", optionA="One", optionB="Two",
+                          optionC="Three", optionD="Four", correctAnswer="A", explanation="Because.") for n in (1, 2)]
+                for st in siblings}
+        for st, path in siblings.items():
+            write(self.root / path, rows[st])
+            write(ledger(self.root, path), dict(bank=path, sources="docs/sources.md", items={f"EX{st.upper()}-1": {}}))
+        self.git("add", ".")
+        self.git("commit", "-qm", "sibling banks already live")
+        book = dict(exam="example-pa", bank=list(siblings.values()),
+                    categories={"rules": ["EXAL-1", "EXTX-2"]}, review=None)
+
+        def gate(status="verified"):
+            write(self.root / "data/universal/example-pa.json", book)
+            self.git("add", ".")
+            checked = {}
+
+            def check(root, path, asked, **_):
+                checked[path] = set(asked)
+                return dict.fromkeys(asked, status)
+
+            with patch.object(changes, "check", side_effect=check), patch("builtins.print") as printed:
+                result = changes.gate(self.root, "HEAD")
+            digests = [found[1] for call in printed.call_args_list
+                       if (found := re.search(r"current list \((\w+)\)", str(call.args[0])))]
+            return result, checked, digests
+
+        passed, checked, digests = gate()
+        self.assertFalse(passed)  # nobody has read the list for the state yet
+        # Only the listed questions, each against the ledger of the bank that holds it.
+        self.assertEqual(checked, {siblings["al"]: {"EXAL-1"}, siblings["tx"]: {"EXTX-2"}})
+        book["review"] = dict(reader="fresh reader", date="2026-12-24", list=digests[0])
+        self.assertTrue(gate()[0])
+        self.assertFalse(gate("missing")[0])
+        self.git("commit", "-qm", "list live")
+
+        # The list itself does not change from here on: an edit to a bank it uses is enough.
+        rows["al"][1]["question"] = "A question no state lists?"
+        write(self.root / siblings["al"], rows["al"])
+        self.assertTrue(gate()[0])
+        rows["al"][0]["optionB"] = "Two or more"
+        write(self.root / siblings["al"], rows["al"])
+        passed, _, digests = gate()
+        self.assertFalse(passed)
+        self.assertNotEqual(digests[0], book["review"]["list"])
+        write(self.root / siblings["al"], rows["al"][1:])
+        write(ledger(self.root, siblings["al"]), dict(bank=siblings["al"], sources="docs/sources.md", items={}))
+        with self.assertRaisesRegex(ValueError, "EXAL-1|no listed question"):
+            gate()
 
     def test_detailed_records_still_require_full_verification(self):
         write(ledger(self.root, self.bank), {})

@@ -123,8 +123,12 @@ Questions appear in bank order.
 
 ## The bank behind the form
 
-The full-length exam is the 50 questions above. The bank adds 150 general questions (ids `ADJKY-X...`), so it holds
-200. They come from the national bank, or are general questions first written for another state's adjuster
-bank. Some national questions a beginner could guess were reworded first, on the same source passage. They
+The full-length exam is the 50 questions above. The bank adds 150 general questions, so it holds 200. They
 feed the three short tests and the training sets, and never the full-length exam. `bank` in
 `lib/stateVariantSpecs.json` holds the count of each section, and `blueprint` stays the exam's own count.
+
+57 of them are kept in this state's own file (ids `ADJKY-W...`). The other 93 belong to the
+other adjuster state banks: `data/universal/adjuster-ky.json` lists them by ID, and they show here as
+`ADJKY-X...`. Each keeps the evidence and difficulty record of the bank it comes from. An independent reader
+compared every added question with this state's law, forms, outline and own questions. The result is in the
+list's `review` field.

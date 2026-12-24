@@ -6,7 +6,7 @@ require("tsx/cjs");
 
 const {
   EXAM_VARIANTS, examLandingPath, examPracticeLanguages, examTestTotal,
-  getExamById, getExamByPath, localizeExam,
+  getExamById, getExamByPath, localizeExam, stateBankTotal,
 } = require("../lib/exams.ts");
 const { getExamRoutes } = require("../lib/examRoutes.ts");
 const { examTestQuestions, getExamTrainingSetQuestions } = require("../lib/examTestGenerator.ts");
@@ -128,7 +128,7 @@ for (const exam of active) {
     const paid = v1BankForAccess(exam, true);
     const free = v1BankForAccess(exam, false);
     const spanish = getExamQuestions(exam.id, "es");
-    assert.equal(spanish.length, exam.questionsPerTest * exam.testCount);
+    assert.equal(spanish.length, stateBankTotal(exam));
     assert.deepEqual(ids(spanish), ids(paid.questions));
     for (const [i, row] of spanish.entries()) {
       assert.equal(row.sourceQuestionId, paid.questions[i].sourceQuestionId);

@@ -1,0 +1,2608 @@
+{
+  "author": "writer-pesticide-national",
+  "novice": "novice-reader-pesticide",
+  "choices": "choices-reader-pesticide",
+  "reviewer": "source-reader-pesticide-final",
+  "items": {
+    "PESTICIDE-MGT-037": {
+      "mistakes": {
+        "0": "Thinks the youngest larvae are toughest because they are small and easy for a spray to miss.",
+        "1": "Thinks flight lets adults escape treatment, making them the hardest stage.",
+        "3": "Knows bigger larvae need more pesticide and takes that as the hardest stage overall."
+      },
+      "defence": "",
+      "revision": "ab32f51d2acd963530d48782555b629f8e7f1ed9952d7ddcc92afa00995f891b",
+      "novice": "knowledge",
+      "rule": "Must know the pupa neither feeds nor moves and is enclosed, so it escapes most pesticides.",
+      "pick": 0,
+      "why": "K"
+    },
+    "PESTICIDE-MGT-002": {
+      "mistakes": {
+        "0": "Confuses the economic threshold with the economic injury level.",
+        "1": "Thinks 'economic' refers to the point where the crop has no value left.",
+        "3": "Confuses a density that triggers action with a genetic change in the pests."
+      },
+      "defence": "",
+      "revision": "a0acb600f3628be18b4f300312cad5dd4aad166c1cf9e8c326b4a15fc50616dd",
+      "novice": "knowledge",
+      "rule": "Must know the threshold is where control starts, not where losses equal costs.",
+      "pick": 0,
+      "why": "K"
+    },
+    "PESTICIDE-MGT-003": {
+      "mistakes": {
+        "1": "Confuses the point at which to act with the point at which losses equal cost.",
+        "2": "Treats the non-crop action threshold as the break-even level.",
+        "3": "Thinks the break-even point is how much feeding the plant can stand."
+      },
+      "defence": "Economic threshold sits beside the answer as a close, commonly confused term, so the choice needs knowing which of the two is the break-even density and which is the earlier point for action.",
+      "revision": "0245644f6185927f2ec8bc6f74fcf04d5474bb8e0de518076e879b63bb28a6c6",
+      "novice": "knowledge",
+      "rule": "Must know the economic injury level from the economic and action thresholds.",
+      "pick": 0,
+      "why": "G"
+    },
+    "PESTICIDE-MGT-038": {
+      "mistakes": {
+        "1": "Knows Bt as the caterpillar product and does not know the type matters.",
+        "2": "Thinks Bt is a general insecticide that also kills sap feeders.",
+        "3": "Sees sawfly larvae as caterpillars and assumes any Bt controls them."
+      },
+      "defence": "",
+      "revision": "99425abca872ab702b1cbd83d9c43f4a13e047f401b9768d19986925694049a2",
+      "novice": "knowledge",
+      "rule": "Must know the israelensis strain targets mosquitoes, not the caterpillars associated with Bt generally.",
+      "pick": 3,
+      "why": "K"
+    },
+    "PESTICIDE-MGT-039": {
+      "mistakes": {
+        "1": "Thinks released predators always settle in and keep breeding for years.",
+        "2": "Mixes up mass release with imported enemies that establish across a region.",
+        "3": "Applies the import controls on foreign organisms to releasing commercially reared mites."
+      },
+      "defence": "",
+      "revision": "164580fc8aa12a0418f9c258abb87d0369c7f518afd097b2939d03f3a6c48aa3",
+      "novice": "knowledge",
+      "rule": "Must know that augmentative mass releases do not persist and have to be repeated.",
+      "pick": 1,
+      "why": "S"
+    },
+    "PESTICIDE-MGT-040": {
+      "mistakes": {
+        "0": "Sees leaves lengthen and assumes they grow from the tip.",
+        "2": "Applies the broadleaf pattern, with the growing point at the stem tip, to a grass.",
+        "3": "Applies the broadleaf pattern of buds in the leaf joints to a grass."
+      },
+      "defence": "",
+      "revision": "6fb2efed1aaf97eee11df79a6a033793c287fcd4c7faf88506504cc320cfe66e",
+      "novice": "knowledge",
+      "rule": "Must know the growing point of a young grass is below the soil surface.",
+      "pick": 3,
+      "why": "G"
+    },
+    "PESTICIDE-MGT-041": {
+      "mistakes": {
+        "0": "Sees foxtail return every year from seed and takes it for a perennial.",
+        "1": "Takes cocklebur's large, tough plant for one that lives several years.",
+        "3": "Sees lambsquarters return in the same spot from seed and thinks the plant survived."
+      },
+      "defence": "The options are four common weed names, and the 'grass' in johnsongrass says nothing about how long it lives, since foxtail is also a grass; the reader must know the life cycle of each weed.",
+      "revision": "0c91a1ba4d62101c1d31da871b568b5a484e5126db2a957800d0e4d2980ce4f1",
+      "novice": "knowledge",
+      "rule": "Must know johnsongrass is a perennial and the other three are annuals.",
+      "pick": 2,
+      "why": "G"
+    },
+    "PESTICIDE-MGT-042": {
+      "mistakes": {
+        "0": "Thinks physically hauling trash away makes it a mechanical control.",
+        "1": "Thinks acting on a pest's living conditions counts as biological control.",
+        "2": "Links sanitation with health codes and government rules."
+      },
+      "defence": "The options are four parallel control methods and the stem's trash clearing sounds more mechanical than cultural, so its wording leads away from the key; the reader must know that the core manual files sanitation under cultural control.",
+      "revision": "7da69b96166c3c8f284e91436032e80be218680a6f3a8bce9bfb29cb11bb6e61",
+      "novice": "knowledge",
+      "rule": "Must know the core manual files sanitation under cultural control, with mechanical control a tempting alternative.",
+      "pick": 3,
+      "why": "G"
+    },
+    "PESTICIDE-MGT-043": {
+      "mistakes": {
+        "0": "Thinks crabgrass's spreading stems are triangular because it looks coarse.",
+        "1": "Goes by the grasslike look and picks a familiar grass without using the stem shape.",
+        "2": "Thinks a three-row leaf pattern is normal for grasses such as brome."
+      },
+      "defence": "",
+      "revision": "9e3dbb74e8892b0d1e53d43a7d1474ca17dd1cb7ce08bcddbd2666fbbb0a4b39",
+      "novice": "knowledge",
+      "rule": "Must know sedges have triangular stems and three-ranked leaves.",
+      "pick": 3,
+      "why": "K"
+    },
+    "PESTICIDE-MGT-044": {
+      "mistakes": {
+        "0": "Thinks fast summer growth makes summer annuals the main target for a product that moves in the plant.",
+        "2": "Thinks weeds that live through winter need a systemic product to be killed.",
+        "3": "Thinks a biennial's taproot makes it the main group needing a systemic product."
+      },
+      "defence": "The options are the standard weed life-cycle groups, and the stem does not mention roots or lifespan, so it gives no hint; the reader must know that surviving roots are what make a herbicide that moves through the plant most useful on perennials.",
+      "revision": "c1bbf3411677cd371c825bda262b5dfe37da80722f2a062901a576f7739bae37",
+      "novice": "knowledge",
+      "rule": "Must know systemics move to roots and storage organs, which is what perennials regrow from.",
+      "pick": 1,
+      "why": "G"
+    },
+    "PESTICIDE-MGT-053": {
+      "mistakes": {
+        "0": "Thinks resistance is slowed by shorter residue life and that a small treated area makes the product break down faster.",
+        "1": "Thinks the benefit comes from saving natural enemies, which then pick off the resistant pests.",
+        "2": "Thinks resistant pests leave treated ground, so they are lost from the field's population."
+      },
+      "defence": "",
+      "revision": "f65871e7a63526176f4875f856c378999a89281db1ebd3fa4921eb7f40a87d5c",
+      "novice": "knowledge",
+      "rule": "One has to know that pests left untreated keep susceptible genes in the population and dilute resistance by interbreeding with resistant survivors; A is a believable alternative because leaving areas unsprayed also spares natural enemies, although B's word 'Untreated' does echo the stem's partial treatment as a mild cue.",
+      "pick": 3,
+      "why": "K"
+    },
+    "PESTICIDE-MGT-026": {
+      "mistakes": {
+        "0": "Thinks long-lived adults pass resistance on for longer.",
+        "1": "Confuses spreading to new places with resistance building up in a population.",
+        "3": "Thinks feeding on many plants gives more tolerance to pesticides."
+      },
+      "defence": "",
+      "revision": "c2a553db75cbc21d1b1bb22b2a566cf688da55d5c0770e84c6e9da7e7e645764",
+      "novice": "knowledge",
+      "rule": "Must know resistance builds with each generation, so generation turnover outweighs host range or flight.",
+      "pick": 2,
+      "why": "K"
+    },
+    "PESTICIDE-MGT-048": {
+      "mistakes": {
+        "1": "Swaps the two types and gives systemics the wash-off problem of surface residues.",
+        "2": "Thinks a product taken into the plant is used up sooner than a surface film.",
+        "3": "Thinks every fungicide is only a protectant, so systemics cannot act after infection."
+      },
+      "defence": "",
+      "revision": "4d4c93744611ac777ad23c85586729715c4594cca35b1a6a58e6e11eca898dbc",
+      "novice": "knowledge",
+      "rule": "Must know systemics usually act at a single site, so fungi develop resistance more readily than to contact fungicides.",
+      "pick": 2,
+      "why": "G"
+    },
+    "PESTICIDE-MGT-028": {
+      "mistakes": {
+        "0": "Takes the egg case or molting nymph for a pupal stage.",
+        "2": "Assumes a winged aphid must have come out of a pupa.",
+        "3": "Thinks termites develop like ants, which do have pupae."
+      },
+      "defence": "",
+      "revision": "3a2af420bb85e5254457c3b70ce57185fa4d88e7c8d82d007bccab9d55b820e4",
+      "novice": "knowledge",
+      "rule": "Must know which of these insects has complete metamorphosis.",
+      "pick": 2,
+      "why": "G"
+    },
+    "PESTICIDE-MGT-045": {
+      "mistakes": {
+        "1": "Mixes up a perennial that returns each year with a plant that lives two years.",
+        "2": "Sees downy brome sprout in fall and seed in spring, and counts two calendar years as a biennial life.",
+        "3": "Thinks a large weed such as pigweed needs two seasons to flower."
+      },
+      "defence": "",
+      "revision": "1922d1413cae7425f4250bc378b99aa3ecc61e47144bf3c134589ea0c8822819",
+      "novice": "knowledge",
+      "rule": "Must know musk thistle is a biennial.",
+      "pick": 1,
+      "why": "G"
+    },
+    "PESTICIDE-MGT-034": {
+      "mistakes": {
+        "0": "Assumes any soil-borne disease product targets fungi.",
+        "1": "Links nematodes to root problems and takes them for bacteria.",
+        "3": "Thinks a nematicide kills the virus because some nematodes carry viruses."
+      },
+      "defence": "",
+      "revision": "75a43db8941b2de4513e1be0f85e34b2b5d7f701dce260fb576b137254b6c9cb",
+      "novice": "knowledge",
+      "rule": "Must know nematodes are microscopic worms.",
+      "pick": 2,
+      "why": "K"
+    },
+    "PESTICIDE-MGT-035": {
+      "mistakes": {
+        "0": "Has seen crabgrass root from stem joints and takes that for regrowth from root pieces.",
+        "1": "Thinks pigweed's deep taproot can regrow.",
+        "2": "Thinks henbit's spreading mat comes from roots that resprout."
+      },
+      "defence": "",
+      "revision": "4785e9ef4af33972c21cd45764bdf046fa1143b65eb1266fdda2d5c212c5fa05",
+      "novice": "knowledge",
+      "rule": "Must know which weed is a perennial that regrows from root pieces.",
+      "pick": 0,
+      "why": "G"
+    },
+    "PESTICIDE-MGT-036": {
+      "mistakes": {
+        "0": "Thinks a health risk makes a pest legally regulated.",
+        "1": "Thinks cockroaches appear only after another pest is controlled.",
+        "2": "Thinks cockroaches are an on-and-off nuisance."
+      },
+      "defence": "All four are pest classes in the same two-word form, and occasional pest fits how many people see cockroaches, so the choice needs the manual's definition of a key pest.",
+      "revision": "5795c1f0a1e6790f4616230f4bb13ca2908545978c0e05c8a2f1c6fd281c1342",
+      "novice": "knowledge",
+      "rule": "Must know the manual's pest category for cockroaches.",
+      "pick": 3,
+      "why": "G"
+    },
+    "PESTICIDE-MGT-019": {
+      "mistakes": {
+        "0": "Thinks touching the plant and entering it are the same action.",
+        "2": "Thinks a gas that penetrates everywhere is what moves within the plant.",
+        "3": "Thinks protecting the whole plant means being carried through it."
+      },
+      "defence": "All four are single-word pesticide types and none repeats a word from the stem, so a correct options-only pick is a guess at a familiar term; the item needs the meaning of systemic, as against contact, fumigant and protectant.",
+      "revision": "6b6ab8a04bb2381cf73a3bc0dc9d9e09950edb41d982e9bb6fc3efb0c8a41acf",
+      "novice": "knowledge",
+      "rule": "Must know the term \"systemic\" for uptake and movement inside the organism.",
+      "pick": 1,
+      "why": "G"
+    },
+    "PESTICIDE-MGT-051": {
+      "mistakes": {
+        "0": "Thinks caterpillars feed inside the leaf and avoid the surface residue.",
+        "1": "Thinks a beetle's hard shell protects it, forgetting that this product is eaten.",
+        "2": "Thinks grasshoppers move too much to eat enough treated leaf."
+      },
+      "defence": "",
+      "revision": "6cec46bce8713c884483a36cf02ab75ed8f4e5252e15f4b8fcf48d4f84c1163e",
+      "novice": "knowledge",
+      "rule": "Must know aphids suck sap through the surface while the other three chew leaf tissue.",
+      "pick": 0,
+      "why": "G"
+    },
+    "PESTICIDE-MGT-049": {
+      "mistakes": {
+        "0": "Thinks a hatchling starts with half of the adult's eight legs.",
+        "2": "Knows mites are arachnids and assumes they have eight legs from hatching.",
+        "3": "Counts the front mouthpart appendages as a further pair on top of eight."
+      },
+      "defence": "",
+      "revision": "f239c4958aa4518f12f123f25fc7fe60210e8b1b3b2e03cc8f326c8dd941a342",
+      "novice": "knowledge",
+      "rule": "One has to know that mite larvae hatch with six legs, although mites are known for having eight.",
+      "pick": 0,
+      "why": "G"
+    },
+    "PESTICIDE-MGT-030": {
+      "mistakes": {
+        "0": "Confuses drying leaves with making them drop.",
+        "2": "Thinks changing water loss is a growth effect.",
+        "3": "Thinks a coating that protects the surface works by drying it."
+      },
+      "defence": "Defoliant is a close rival used for the same harvest-aid purpose, and all options are plain class names, so the choice needs knowing that a desiccant dries tissue while a defoliant drops leaves.",
+      "revision": "2cbf203cfa0c07eceb527f8286c00ebfc45f2ae609a6cd2e9496e77c0875b84f",
+      "novice": "knowledge",
+      "rule": "Must know the term \"desiccant\" against defoliant.",
+      "pick": 1,
+      "why": "G"
+    },
+    "PESTICIDE-MGT-033": {
+      "mistakes": {
+        "0": "Applies the summer annual cycle to every weed.",
+        "1": "Counts back from winter growth and picks the season before fall.",
+        "3": "Takes 'winter' to mean the season the seeds sprout."
+      },
+      "defence": "The word winter in the stem points toward late winter, not fall, and all options are seasons, so the answer needs knowing that winter annuals sprout before the winter they live through.",
+      "revision": "bbff9b89c8e546bc5045870dbdeff460a9e283b8a3fbe1acc43ad1b207356a4d",
+      "novice": "knowledge",
+      "rule": "Must know winter annuals germinate in fall despite the name.",
+      "pick": 2,
+      "why": "G"
+    },
+    "PESTICIDE-MGT-050": {
+      "mistakes": {
+        "1": "Takes a gall for a growth of the pathogen instead of swollen plant tissue.",
+        "2": "Takes a canker for the fungus itself instead of dead bark.",
+        "3": "Uses sign for any visible change, so a leaf pattern seems to qualify."
+      },
+      "defence": "",
+      "revision": "582d6a0d2a5df8bebd0dcf2b5b0eabec871260d9a67b2f9ddd38de0b0c337049",
+      "novice": "knowledge",
+      "rule": "Need to know a sign is the pathogen or its structures (rust pustules), while cankers, galls and mosaic are plant responses.",
+      "pick": 2,
+      "why": "G"
+    },
+    "PESTICIDE-LAW-001": {
+      "mistakes": {
+        "0": "Knows FFDCA covers pesticide residues and thinks it covers registration too.",
+        "1": "Thinks pesticides are regulated mainly as a workplace hazard.",
+        "2": "Thinks spray drift puts pesticides under the air quality law."
+      },
+      "defence": "FFDCA is also a real pesticide law, for residue tolerances, and all four options are federal statutes, so the choice needs knowing that registration, sale and use fall under FIFRA.",
+      "revision": "4e3fb7db3f3d23da6d6b1d42f0f52b71a0aa8f494fc957e9a061e90eaa78ee6e",
+      "novice": "knowledge",
+      "rule": "Must know FIFRA governs registration, sale and use.",
+      "pick": 3,
+      "why": "G"
+    },
+    "PESTICIDE-LAW-002": {
+      "mistakes": {
+        "0": "Confuses the commercial minimum with the age 16 exception for noncertified applicators supervised by an immediate family member.",
+        "1": "Thinks a 17-year-old who can hold other jobs or licenses can also certify.",
+        "3": "Thinks restricted products carry the same age limit as alcohol."
+      },
+      "defence": "",
+      "revision": "84250c69fe6bf1a79efb5e72fb0b547466c6af2055baa6e872afdf64ee04f1fb",
+      "novice": "knowledge",
+      "rule": "Must know the federal minimum is 18 (16, 17 and 21 are believable).",
+      "pick": 2,
+      "why": "K"
+    },
+    "PESTICIDE-LAW-003": {
+      "mistakes": {
+        "0": "Mixes up yearly license renewal or fees with the certification period.",
+        "2": "Takes a state's three-year cycle for the federal maximum.",
+        "3": "Thinks the federal limit is only a loose outer bound because states set shorter periods."
+      },
+      "defence": "",
+      "revision": "a5ad09d6f552ea46f4a3da338c60e98c1f1ca6567a087852cca58b355162774c",
+      "novice": "knowledge",
+      "rule": "Must know the federal maximum certification period is 5 years.",
+      "pick": 2,
+      "why": "G"
+    },
+    "PESTICIDE-LAW-044": {
+      "mistakes": {
+        "1": "Takes the common 12-hour restricted-entry interval for the posting trigger.",
+        "2": "Mixes up the trigger with the 24-hour limit on posting signs early.",
+        "3": "Uses the outdoor posting trigger for a greenhouse."
+      },
+      "defence": "",
+      "revision": "72dc882a91d8f643f8cf13f60898d646f463a77dde81578cd8cdd38e418c84b3",
+      "novice": "knowledge",
+      "rule": "Need the WPS enclosed-space posting threshold of more than 4 hours (outdoors it is 48 hours).",
+      "pick": 1,
+      "why": "G"
+    },
+    "PESTICIDE-LAW-005": {
+      "mistakes": {
+        "0": "Thinks training must be renewed each season or quarter.",
+        "1": "Thinks noncertified applicator training lasts two years.",
+        "2": "Uses the maximum certification period for certified applicators, or the old five-year training interval for farm workers."
+      },
+      "defence": "All four options are plain time limits used in real training or certification rules, and 12 months is neither the shortest nor the longest nor worded differently, so the choice needs the 12-month limit in 40 CFR 171.201(c).",
+      "revision": "f63a97d6c2fbd05c876511b3f624c6685a14e49576114a5630bafb154a83049c",
+      "novice": "knowledge",
+      "rule": "Must know the look-back period is 12 months.",
+      "pick": 3,
+      "why": "G"
+    },
+    "PESTICIDE-LAW-006": {
+      "mistakes": {
+        "0": "Applies a general farm work age to RUP use.",
+        "1": "Takes the narrow family exception for the general rule.",
+        "2": "Assumes restricted products carry the same age limit as alcohol."
+      },
+      "defence": "",
+      "revision": "7c1c4a27aedc316b3c1d0811b5fb1742307242df35725c0eddc412b9702b4fc1",
+      "novice": "knowledge",
+      "rule": "Must know the federal minimum age is 18 (16 is a believable alternative).",
+      "pick": 3,
+      "why": "K"
+    },
+    "PESTICIDE-LAW-033": {
+      "mistakes": {
+        "0": "Thinks a safety request must be met within one working week.",
+        "2": "Assumes the common 30-day records deadline applies.",
+        "3": "Thinks old stored records get a longer, two-month period."
+      },
+      "defence": "",
+      "revision": "2489d071a99bbd196edcbc81a50ba988f865b5d5ac47b48d0f4ff7ddcdade926",
+      "novice": "knowledge",
+      "rule": "Must know the WPS response time is 15 days.",
+      "pick": 2,
+      "why": "G"
+    },
+    "PESTICIDE-LAW-008": {
+      "mistakes": {
+        "1": "Thinks records are needed only for the current season.",
+        "2": "Thinks one yearly inspection cycle is enough.",
+        "3": "Confuses the record period with a multi-year certification period."
+      },
+      "defence": "",
+      "revision": "b7c8bbc2df1a80178d1fd983d743e738b58f2c9a5f4a120edf4b21a4199835f2",
+      "novice": "knowledge",
+      "rule": "Must know the record retention period is two years.",
+      "pick": 0,
+      "why": "K"
+    },
+    "PESTICIDE-LAW-036": {
+      "mistakes": {
+        "1": "Thinks fumigants are so hazardous that they must be the exception to every rate rule.",
+        "2": "Thinks water uses are controlled so tightly that the rate can never be lowered.",
+        "3": "Thinks residue limits in meat and milk fix the livestock rate."
+      },
+      "defence": "",
+      "revision": "d82ae450ffc02aedd707c2fc7de23e6fde879e9248cec8bf4ddf3bbc5de6ff3b",
+      "novice": "knowledge",
+      "rule": "Must know preconstruction termiticides are excluded from the FIFRA lower-rate allowance.",
+      "pick": 1,
+      "why": "G"
+    },
+    "PESTICIDE-LAW-037": {
+      "mistakes": {
+        "0": "Thinks crop sharing between farmers is not pay since no cash changes hands.",
+        "2": "Thinks covering costs without profit is not compensation.",
+        "3": "Thinks only a full commercial rate makes the work commercial."
+      },
+      "defence": "",
+      "revision": "1449cf3cbaa20e2fa450440a439a0d00575451b761d4fd2c5d45aed7fd0ea05b",
+      "novice": "knowledge",
+      "rule": "One has to know that FIFRA allows only an exchange of personal services between producers as compensation; a crop share or fuel money looks just as reasonable.",
+      "pick": 1,
+      "why": "K"
+    },
+    "PESTICIDE-LAW-011": {
+      "mistakes": {
+        "0": "Thinks the law that registers pesticides also contains the food tolerance authority.",
+        "1": "Thinks the law protecting species from pesticides also sets residue limits.",
+        "2": "Confuses residue limits in food with limits on pollutants in water."
+      },
+      "defence": "",
+      "revision": "fde327bc5cbf69b540d8f9eea52c5ca6bf6cb5820aed18e3eae2a61ea46ed756",
+      "novice": "knowledge",
+      "rule": "Must know tolerances come from FFDCA rather than FIFRA.",
+      "pick": 0,
+      "why": "K"
+    },
+    "PESTICIDE-LAW-027": {
+      "mistakes": {
+        "0": "Thinks children are simply given twice the adult margin.",
+        "1": "Remembers an extra factor but takes it as five.",
+        "3": "Confuses the extra child factor with the usual 100-fold margin."
+      },
+      "defence": "All four are one-word multiples, and hundredfold is the familiar general safety margin, so tenfold needs knowledge of the separate statutory factor for children.",
+      "revision": "1c92c1e2c52152af196e73468663a86d8ae59db549e69f2cd61ba9a1ce955bcf",
+      "novice": "knowledge",
+      "rule": "Must know the default extra children's safety factor is tenfold.",
+      "pick": 2,
+      "why": "G"
+    },
+    "PESTICIDE-LAW-013": {
+      "mistakes": {
+        "1": "Confuses a special local need with an emergency exemption.",
+        "2": "Thinks a state use is exempt from federal registration.",
+        "3": "Thinks every added use must go through full federal registration."
+      },
+      "defence": "All four are real FIFRA sections in the same format, and 18 is a close rival, so the choice needs knowing that special local need is 24(c) and an emergency is 18.",
+      "revision": "4a8f60902908e91778b096d9b7c072e24b4369e1e4f5d6e891d596fdb832f0b4",
+      "novice": "knowledge",
+      "rule": "Must know special local need registrations are Section 24(c).",
+      "pick": 0,
+      "why": "G"
+    },
+    "PESTICIDE-LAW-014": {
+      "mistakes": {
+        "0": "Thinks EPA simply speeds up a standard registration in an emergency.",
+        "1": "Mixes up the exemption for minimum-risk products with the emergency exemption.",
+        "3": "Thinks the residue limit is what blocks the use, so waiving it solves the emergency."
+      },
+      "defence": "Each option is a real FIFRA or tolerance term of similar length and any of them could follow 'grant a', so the wording does not settle it; the reader must know that section 18 covers emergencies, section 3 ordinary registration and section 25(b) minimum-risk products.",
+      "revision": "a1140129ab0f093cfb768d373d6818a2941017bbcdea2b84f1f74145ce14fde0",
+      "novice": "knowledge",
+      "rule": "Must know emergency exemptions are Section 18.",
+      "pick": 2,
+      "why": "G"
+    },
+    "PESTICIDE-LAW-038": {
+      "mistakes": {
+        "1": "Mixes up the supply period with the 24-hour sign posting limit.",
+        "2": "Takes two weeks as a cautious middle figure without knowing the two set periods.",
+        "3": "Uses the period for intervals longer than four hours."
+      },
+      "defence": "",
+      "revision": "b69db99b15b4c630e964d5e9548ef12a8102745d83f93d116739eb59a860b0cb",
+      "novice": "knowledge",
+      "rule": "Must know the WPS shortens the decontamination supply period to 7 days when every REI was 4 hours or less.",
+      "pick": 3,
+      "why": "G"
+    },
+    "PESTICIDE-LAW-028": {
+      "mistakes": {
+        "0": "Thinks 'minimum risk' means natural or plant-based.",
+        "2": "Thinks the exemption rests on ingredients being edible, since several listed ones are kitchen items.",
+        "3": "Thinks EPA grants the exemption by a low acute toxicity score."
+      },
+      "defence": "All four options share the same opening and similar length, and plant origin, food use and low toxicity are the usual beliefs about natural products. Picking the list needs knowledge that EPA fixes the ingredients by name.",
+      "revision": "e33be28950f02091cf7951adb7cc3e34a01b08aa9e878a751a8f5ace380f44da",
+      "novice": "knowledge",
+      "rule": "One has to know that 25(b) actives are restricted to a published EPA list, since plant origin or food status are believable alternatives.",
+      "pick": 1,
+      "why": "S"
+    },
+    "PESTICIDE-LAW-029": {
+      "mistakes": {
+        "1": "Thinks the agency that sets tolerances also enforces them.",
+        "2": "Applies FDA's role for most foods to meat.",
+        "3": "Thinks of slaughterhouse worker safety as residue control."
+      },
+      "defence": "",
+      "revision": "a350bc87a6f2d1562064b4eaa5f6ea4d444757734e2db7c349462ff5642939d0",
+      "novice": "knowledge",
+      "rule": "Must know USDA, not FDA or EPA, enforces residues in meat and poultry.",
+      "pick": 1,
+      "why": "K"
+    },
+    "PESTICIDE-LAW-030": {
+      "mistakes": {
+        "0": "Uses the pint of eye-flush water a handler carries.",
+        "1": "Uses the hourly drinking water figure for heat safety.",
+        "2": "Uses the 3-gallon amount for handlers."
+      },
+      "defence": "The pint and 3-gallon options are true Worker Protection Standard amounts for handlers, so 1 gallon needs knowing which amount applies to field workers.",
+      "revision": "15c637827621888c0aa4769acd8d23d7933dd7733bc4e3937c69ac2977c3ae6e",
+      "novice": "knowledge",
+      "rule": "Must know the WPS amount is 1 gallon per worker (3 gallons is the handler figure).",
+      "pick": 3,
+      "why": "G"
+    },
+    "PESTICIDE-LAW-019": {
+      "mistakes": {
+        "0": "Thinks training must be repeated each half-year season.",
+        "1": "Remembers a three-year certification cycle.",
+        "3": "Uses the five-year interval in the old rule."
+      },
+      "defence": "",
+      "revision": "bf27e0b540252f66d279cc8b398dcae5ed8fcf514cbb7dd38e6b5af8d265bb3d",
+      "novice": "knowledge",
+      "rule": "Must know WPS training is annual, unlike the multi-year certification cycle.",
+      "pick": 1,
+      "why": "G"
+    },
+    "PESTICIDE-LAW-045": {
+      "mistakes": {
+        "0": "Thinks three days of warning is allowed, mixing it up with the three-day removal limit.",
+        "2": "Thinks signs may go up only on the day of the spray, about half a day ahead.",
+        "3": "Mixes up the limit with the 48-hour outdoor posting trigger."
+      },
+      "defence": "All four options are plain hour counts and the key is neither the longest nor the shortest, so a correct guess rests on 24 hours being a familiar figure; the item needs the posting rule, kept apart from the 48-hour outdoor trigger and the three-day removal limit.",
+      "revision": "41f35cf37931aa193b4c3c7b8106bf2a2c7c9c50230a092e54ee722093da3292",
+      "novice": "knowledge",
+      "rule": "Need the WPS rule that signs go up no more than 24 hours before the application; 12, 48 and 72 hours are all believable.",
+      "pick": 1,
+      "why": "G"
+    },
+    "PESTICIDE-LAW-035": {
+      "mistakes": {
+        "0": "Thinks supplies must be within a few steps.",
+        "1": "Thinks the limit is a short walk measured in hundreds of feet.",
+        "3": "Thinks a short drive counts as reasonably accessible."
+      },
+      "defence": "The distances rise evenly from 100 feet to 1 mile with no odd one out in style, and shorter limits look safer, so the choice needs the 1/4 mile limit in 170.411(d).",
+      "revision": "17d81233cce514bcdebd88c41cbee20f47814a4b74a0ea4eb583cf0ffba6d958",
+      "novice": "knowledge",
+      "rule": "Must know the WPS distance is a quarter mile.",
+      "pick": 2,
+      "why": "G"
+    },
+    "PESTICIDE-LAW-040": {
+      "mistakes": {
+        "0": "Thinks EPA registration alone settles who may use a product.",
+        "1": "Thinks federal registration replaces any state registration.",
+        "2": "Thinks states may not set use limits stricter than the federal label."
+      },
+      "defence": "",
+      "revision": "5a10e4060f44133a54399a44c208a1ecf1e9eb45c42ce4adfea32b87643dc1e4",
+      "novice": "knowledge",
+      "rule": "Need to know FIFRA bars states from imposing their own labeling requirements while allowing registration, permits and stricter use limits such as buffers.",
+      "pick": 1,
+      "why": "G"
+    },
+    "PESTICIDE-LAW-043": {
+      "mistakes": {
+        "0": "Uses the one-hour limit for short tasks.",
+        "2": "Mixes up the four-hour wait after application with the daily time limit.",
+        "3": "Thinks an irrigation worker may stay a full daylight shift."
+      },
+      "defence": "",
+      "revision": "6fd3a55cd78fc96e8ebd8cd741c91f7a923983a359e5faf08913e1161c3891fd",
+      "novice": "knowledge",
+      "rule": "Must know the irrigator early-entry limit is 8 hours in 24.",
+      "pick": 2,
+      "why": "G"
+    },
+    "PESTICIDE-LAW-046": {
+      "mistakes": {
+        "0": "Mixes up the removal limit with the 24-hour limit on early posting.",
+        "1": "Mixes up sign removal with the seven-day washing supply period.",
+        "3": "Thinks signs stay up two weeks as an added safety margin."
+      },
+      "defence": "",
+      "revision": "9cfe0f43d90a0ccfffbb8745a6815367b389a73adaf4c5f059de1ee6a3001ca7",
+      "novice": "knowledge",
+      "rule": "Must recall the 3-day limit for removing or covering warning signs after the restricted-entry interval.",
+      "pick": 0,
+      "why": "G"
+    },
+    "PESTICIDE-LBL-041": {
+      "mistakes": {
+        "0": "Knows this section lists handler gear and assumes it covers early entry too.",
+        "1": "Thinks entry after treatment is separate from farm use and so sits in the nonagricultural box.",
+        "2": "Thinks gear against chemical exposure belongs under chemical hazards."
+      },
+      "defence": "All four are real label headings and the stem never says the site is agricultural, so the opposite pair of use boxes does not reveal the key; the reader must know that early-entry gear is listed apart from the handler gear in the hazards to humans section.",
+      "revision": "e5414d8deecebadd844c621088bca3fac9cec4c863885d02144ae09cec1c754d",
+      "novice": "knowledge",
+      "rule": "Must know early-entry PPE is in the Agricultural Use Requirements box, not in Hazards to Humans.",
+      "pick": 3,
+      "why": "G"
+    },
+    "PESTICIDE-LBL-038": {
+      "mistakes": {
+        "1": "Uses the everyday or transport sense in which a 100 F flash point counts as flammable.",
+        "2": "Thinks catching fire near a hot day's temperature must earn the strongest word.",
+        "3": "Thinks the hazard word for a dangerous liquid concerns damage to skin and metal, not flash point."
+      },
+      "defence": "",
+      "revision": "5fd211a85b1385ca38beb6b239731f3d06ac507cb00763b782bf23b285eb6c04",
+      "novice": "knowledge",
+      "rule": "One has to know EPA's flash point bands and that 100 F falls in the combustible range, not the flammable one.",
+      "pick": 3,
+      "why": "G"
+    },
+    "PESTICIDE-LBL-042": {
+      "mistakes": {
+        "1": "Thinks any product sold without restriction has been judged minimum risk.",
+        "2": "Thinks not being restricted means EPA rated the product reduced risk.",
+        "3": "Mixes up a type of registration with a use classification."
+      },
+      "defence": "",
+      "revision": "68c7fecb608f1a44495535c6304c2c9b20e9549799fa268408d4e70fdb1ac437",
+      "novice": "knowledge",
+      "rule": "Need to know EPA calls non-RUP products 'unclassified'. The word 'actually' hints a little that 'general use' is not a real label, but Minimum risk and Reduced risk still sound plausible to a novice.",
+      "pick": 1,
+      "why": "G"
+    },
+    "PESTICIDE-LBL-058": {
+      "mistakes": {
+        "0": "Thinks a federal regulation always outranks a product label.",
+        "2": "Uses the common safety habit of following the stricter rule.",
+        "3": "Thinks the most recent document replaces the older one."
+      },
+      "defence": "",
+      "revision": "d8bb1f34fce1e75b26e899730f5242472614f85d390c0e3e27edcdfc7e5378e4",
+      "novice": "knowledge",
+      "rule": "Must know the label governs when it differs from the WPS; a beginner is drawn to 'whichever is stricter'.",
+      "pick": 2,
+      "why": "G"
+    },
+    "PESTICIDE-LBL-005": {
+      "mistakes": {
+        "0": "Thinks WARNING is the strongest signal word and matches the highest category.",
+        "1": "Confuses WARNING with CAUTION, the word for Category III.",
+        "3": "Numbers the categories upward in danger, or thinks WARNING goes with the least toxic group."
+      },
+      "defence": "",
+      "revision": "b454f3b67e5393bac340385eecf6ecb57b961ba7ad8d2970ef7c2051580ea6d8",
+      "novice": "knowledge",
+      "rule": "Must know WARNING maps to Category II.",
+      "pick": 0,
+      "why": "G"
+    },
+    "PESTICIDE-LBL-044": {
+      "mistakes": {
+        "0": "Knows EPA regulates pesticide labels and assumes it covers the data sheet.",
+        "2": "Links the sheet with shipping hazardous materials.",
+        "3": "Thinks USDA oversees paperwork for farm chemicals."
+      },
+      "defence": "",
+      "revision": "2e147b19419e42379ab0fbe3fd5bc014e43ab5525f2d1f4da47d1b2a66d3bad7",
+      "novice": "knowledge",
+      "rule": "Must know safety data sheets fall under OSHA's Hazard Communication Standard, not EPA.",
+      "pick": 0,
+      "why": "G"
+    },
+    "PESTICIDE-LBL-007": {
+      "mistakes": {
+        "0": "Uses the category of the diluted spray instead of the product as sold.",
+        "1": "Thinks any fairly toxic concentrate must say DANGER.",
+        "2": "Thinks a hazard by mouth always calls for the POISON wording."
+      },
+      "defence": "",
+      "revision": "7ae644e4dfc3eda49578a67958899581e9149eb2183573075b5ac9f61a2de848",
+      "novice": "knowledge",
+      "rule": "Must know the signal word follows the concentrate's highest category and that Category II is WARNING.",
+      "pick": 0,
+      "why": "G"
+    },
+    "PESTICIDE-LBL-008": {
+      "mistakes": {
+        "0": "Puts the first cutoff below 30, so 30 falls in the next class.",
+        "1": "Reads a low number as low toxicity, but not the lowest class.",
+        "3": "Thinks the smallest LD50 values mean the least toxic category."
+      },
+      "defence": "The options are the four category names in identical form, and the stem gives only a number, so the choice needs the 50 mg/kg cutoff and the fact that a low LD50 means high toxicity.",
+      "revision": "32fc47927e4e55b946bde08d4be2623bff0739a67c64e6152a6d9ac462e04975",
+      "novice": "knowledge",
+      "rule": "Must know oral LD50 up to 50 mg/kg is Category I.",
+      "pick": 2,
+      "why": "G"
+    },
+    "PESTICIDE-LBL-009": {
+      "mistakes": {
+        "1": "Reads a lower number as lower toxicity.",
+        "2": "Thinks LD50 describes how long the product lasts.",
+        "3": "Thinks LD50 covers every kind of harm, including long-term cancer risk."
+      },
+      "defence": "",
+      "revision": "a29aa41271ea701c33eda3600cb6e2bd9594c2381f7c44d4a164edd78576c71d",
+      "novice": "knowledge",
+      "rule": "One has to know that LD50 is the lethal dose, so a smaller number means greater acute toxicity; intuition can easily run the other way.",
+      "pick": 1,
+      "why": "G"
+    },
+    "PESTICIDE-LBL-063": {
+      "mistakes": {
+        "0": "Knows a single interval is shown there and does not know several are listed by crop.",
+        "1": "Thinks entry limits are a safety precaution listed with the hazards.",
+        "2": "Thinks limits on treated areas are environmental statements."
+      },
+      "defence": "",
+      "revision": "8aad109c59745ba26a071728c9741bee3a6d99163d27b0bf446189edfbf420d8",
+      "novice": "knowledge",
+      "rule": "Must know crop-specific intervals sit under Directions for Use; a beginner is drawn to Agricultural Use Requirements.",
+      "pick": 0,
+      "why": "G"
+    },
+    "PESTICIDE-LBL-046": {
+      "mistakes": {
+        "1": "Thinks the label matters most where the tank is filled.",
+        "2": "Thinks a posted notice at the room entrance covers what is inside.",
+        "3": "Uses the rule for a bulk container in transit."
+      },
+      "defence": "",
+      "revision": "1fba2ffc620f25b308fa594d6b7f0a1ca062df8958b5439f98a7b8269d3e8995",
+      "novice": "knowledge",
+      "rule": "Must know the bulk container label goes by the discharge valve rather than the fill opening.",
+      "pick": 1,
+      "why": "G"
+    },
+    "PESTICIDE-LBL-050": {
+      "mistakes": {
+        "0": "Thinks an ordinary hot day is already the stated burst point.",
+        "1": "Thinks the limit is just above the hottest usual weather.",
+        "3": "Thinks only heat close to boiling can burst a can."
+      },
+      "defence": "The four temperatures share one format and the key is not at either end, so nothing in the wording points to it; the reader must know the 130°F figure in EPA's required statement for pressurized products.",
+      "revision": "4415dc1e3068bec1da9e3da7a4ed76c03eeaa0d030fcec3784f133c9c3410436",
+      "novice": "knowledge",
+      "rule": "Must know the label statement uses 130 F.",
+      "pick": 2,
+      "why": "G"
+    },
+    "PESTICIDE-LBL-066": {
+      "mistakes": {
+        "0": "Thinks a newer label cancels the one on stored product at once.",
+        "1": "Uses the stricter-rule habit for two versions of a label.",
+        "3": "Thinks both are approved, so having a copy of either is enough."
+      },
+      "defence": "",
+      "revision": "11399aeff7b0c40dcb845362c7d812bf3b8e3202f48fbc459b1c005a0f040906",
+      "novice": "knowledge",
+      "rule": "Must know the label on the container in hand governs; stricter or newer are attractive wrong guesses.",
+      "pick": 2,
+      "why": "K"
+    },
+    "PESTICIDE-LBL-060": {
+      "mistakes": {
+        "0": "Thinks each user needs personal approval because the state issued the registration.",
+        "1": "Thinks local need means the county office must permit the use.",
+        "2": "Thinks the maker must agree to each use outside the main label."
+      },
+      "defence": "",
+      "revision": "634324409c640dab2114f55471f3c6b0bbf13da67c845123b82955a555814e95",
+      "novice": "knowledge",
+      "rule": "Must know that a special local need use requires the supplemental labeling in the user's possession, not a permit or approval letter.",
+      "pick": 3,
+      "why": "K"
+    },
+    "PESTICIDE-LBL-068": {
+      "mistakes": {
+        "0": "Uses the rate inside the band as the amount for the whole field acre.",
+        "2": "Uses the untreated two thirds of the row instead of the treated third.",
+        "3": "Multiplies by row spacing over band width instead of dividing."
+      },
+      "defence": "",
+      "revision": "468d2ab939b53e0748c59a927b86553905663f84796d292d49248f0e34e659a7",
+      "novice": "knowledge",
+      "rule": "Calculation: banded amount = broadcast rate x band width / row spacing = 3 x 10/30 = 1 pint.",
+      "pick": 0,
+      "why": "G"
+    },
+    "PESTICIDE-LBL-052": {
+      "mistakes": {
+        "0": "Thinks the seller is the one to interpret the product's label.",
+        "2": "Thinks the company that wrote the label settles what it legally requires.",
+        "3": "Takes any label question to the emergency number shown on the label."
+      },
+      "defence": "",
+      "revision": "04fa356b58391ccaae47c8dea4df7f5c4184040566210aa4a807b679709fbce2",
+      "novice": "knowledge",
+      "rule": "Must know the manual sends label interpretation conflicts to the state pesticide agency rather than the manufacturer.",
+      "pick": 2,
+      "why": "G"
+    },
+    "PESTICIDE-LBL-017": {
+      "mistakes": {
+        "0": "Confuses the preharvest interval with the restricted-entry interval.",
+        "2": "Thinks the wait lets the pesticide finish killing pests.",
+        "3": "Thinks the wait guards against spray burn on the crop."
+      },
+      "defence": "All four options are parallel purpose phrases and protecting pickers is a true reason for a different interval, so the reader must tell the preharvest interval from the restricted-entry interval.",
+      "revision": "fe52ab1635cad02c1aced33ce48816fb6846d2e7149f2d1edbd17408168ad28a",
+      "novice": "knowledge",
+      "rule": "Must know the preharvest interval is tied to legal residue tolerances, not efficacy, picker safety or crop injury.",
+      "pick": 1,
+      "why": "G"
+    },
+    "PESTICIDE-LBL-039": {
+      "mistakes": {
+        "0": "Thinks 'severe' always means the most toxic category.",
+        "1": "Confuses severe with moderate irritation at 72 hours.",
+        "2": "Thinks irritation that does not corrode skin is only a minor hazard."
+      },
+      "defence": "",
+      "revision": "33e218c0968e29b1ecb102651a2ed61069f4b5b541124421083138b3a04e3595",
+      "novice": "knowledge",
+      "rule": "Must know the skin irritation criteria for each category.",
+      "pick": 0,
+      "why": "G"
+    },
+    "PESTICIDE-LBL-019": {
+      "mistakes": {
+        "1": "Mixes up the interval with the four-hour wait before early entry.",
+        "2": "Uses the interval for Categories III and IV.",
+        "3": "Uses the interval for Category I."
+      },
+      "defence": "",
+      "revision": "09171c43d0eec87dda768e68b8d735bd963dd05a5d19c3c83152a60d268d894f",
+      "novice": "knowledge",
+      "rule": "Must know the Category II REI is 24 hours, between 48 for Category I and 12 for III or IV.",
+      "pick": 2,
+      "why": "G"
+    },
+    "PESTICIDE-LBL-020": {
+      "mistakes": {
+        "0": "Thinks the short interval allowed for some reduced-risk products applies to the whole low-toxicity end of the scale.",
+        "1": "Moves the Category II interval down one step to Category III.",
+        "3": "Takes the arid-area interval for Category I organophosphates as the general interval."
+      },
+      "defence": "4, 12, 24 and 72 hours are all intervals an applicator may meet on labels, and none stands out in form. The learner must match toxicity category to interval under 156.208 and know that 24 hours belongs to Category II and 12 hours to Category III.",
+      "revision": "f718e399850f500c497f1b7803b62fbd0c73c85dd6dbb3c6f74c6f8925a8207f",
+      "novice": "knowledge",
+      "rule": "Must know the federal default REI for Category III is 12 hours.",
+      "pick": 2,
+      "why": "G"
+    },
+    "PESTICIDE-LBL-021": {
+      "mistakes": {
+        "0": "Thinks the longer interval is only for true desert, using the common 10-inch desert figure.",
+        "1": "Thinks the dry-area rule reaches into moderately rainy farm regions, not just arid ones.",
+        "3": "Thinks the rule is aimed at wet regions, so picks a cutoff that takes in nearly everywhere."
+      },
+      "defence": "",
+      "revision": "4e35769a4c3588363360c5be75ebcb0e898370c43080462a613ea783d7bb6751",
+      "novice": "knowledge",
+      "rule": "Must know the 25-inch rainfall figure.",
+      "pick": 0,
+      "why": "G"
+    },
+    "PESTICIDE-LBL-062": {
+      "mistakes": {
+        "0": "Uses the time limit from the short-term task exception.",
+        "1": "Thinks protective gear is enough, as for early entry that involves contact.",
+        "3": "Uses the four-hour wait from the other early-entry exceptions."
+      },
+      "defence": "",
+      "revision": "9f883dca2ade8d564351ff457bce6efec82a89e0a73bc3de90023a835c2f34d3",
+      "novice": "knowledge",
+      "rule": "Must know this exception is the no-contact condition, not the four-hour, one-hour or protective-gear conditions of other early-entry exceptions.",
+      "pick": 2,
+      "why": "K"
+    },
+    "PESTICIDE-LBL-031": {
+      "mistakes": {
+        "1": "Thinks Category II still counts as the fatal class and gives it the Category I wording.",
+        "2": "Confuses the Category II phrase with the milder Category III phrase.",
+        "3": "Thinks 'poisonous' is a step below 'fatal', when the table uses it as the Category I alternative."
+      },
+      "defence": "",
+      "revision": "0c5fb92b5ccabd71dd5db4ee5ebd325d7ca30f764eea5ff9e4c481d9644b796a",
+      "novice": "knowledge",
+      "rule": "Must know EPA's exact wording for Category II among the graded phrases.",
+      "pick": 2,
+      "why": "G"
+    },
+    "PESTICIDE-LBL-032": {
+      "mistakes": {
+        "0": "Uses the WARNING amount, thinking CAUTION is the middle signal word.",
+        "2": "Uses the DANGER-POISON amount, thinking any signal word means a tiny dose can kill.",
+        "3": "Thinks slightly toxic means a very large amount is needed, which is the range for the class below."
+      },
+      "defence": "",
+      "revision": "cda0ea6527b394748eec1ed421b62580638ef5b3a99b9f010d6e4eaee9c04914",
+      "novice": "knowledge",
+      "rule": "Must know the Category III oral lethal range is an ounce to a pint.",
+      "pick": 2,
+      "why": "K"
+    },
+    "PESTICIDE-LBL-061": {
+      "mistakes": {
+        "1": "Thinks fruit trees are always an agricultural crop, even in a home garden.",
+        "2": "Thinks any spraying on farm land falls under the Worker Protection Standard, including grazed pasture.",
+        "3": "Thinks a farm crop stays covered after harvest."
+      },
+      "defence": "",
+      "revision": "29e6b110edafd3dddf607aa9e1a82e883720a74f7cae9bf3b16bd678b38bfbc7",
+      "novice": "knowledge",
+      "rule": "Must know the WPS covers commercial plant production but not stored grain, home gardens or grazing pasture.",
+      "pick": 0,
+      "why": "K"
+    },
+    "PESTICIDE-LBL-040": {
+      "mistakes": {
+        "0": "Reads S as slow-release and P as pellet.",
+        "1": "Confuses SP with SC, the suspension concentrate code.",
+        "2": "Reads S as spray or solution and ignores that P marks a powder."
+      },
+      "defence": "",
+      "revision": "6db3e7802538f3a46791239eb8fb30632f926c2aad12dd35e630106d439b1eb2",
+      "novice": "knowledge",
+      "rule": "Must know the code SP means soluble powder.",
+      "pick": 2,
+      "why": "G"
+    },
+    "PESTICIDE-LBL-065": {
+      "mistakes": {
+        "0": "Reads drench in its everyday sense of soaking the whole plant, so wets the leaves.",
+        "1": "Confuses a drench with a dip, where the plant goes into the mix.",
+        "2": "Knows a drench is a soil treatment but confuses it with soil incorporation."
+      },
+      "defence": "All four options are parallel instructions of similar length for applying a mix, and two of them treat the soil, so the choice needs the label meaning of drench: the everyday sense of soaking points as easily to wetting the leaves.",
+      "revision": "217c39122a64795d399c743d334720dd303a8be75191459f81638b07f6f2d942",
+      "novice": "knowledge",
+      "rule": "Must know that a drench on potted plants means wetting the growing medium, not dipping or spraying the plant.",
+      "pick": 3,
+      "why": "G"
+    },
+    "PESTICIDE-LBL-034": {
+      "mistakes": {
+        "0": "Thinks any LD50 under 1,000 mg/kg is in the most toxic class.",
+        "2": "Uses the oral scale, where 900 mg/kg is Category III.",
+        "3": "Thinks skin exposure is always the least serious route, so a dermal-only concern gets the lowest category."
+      },
+      "defence": "",
+      "revision": "fc048ca96ff8f327bf46cd7eff139d0afa5dfeccd87f2262501970bfe0922536",
+      "novice": "knowledge",
+      "rule": "Must know the dermal LD50 category cutoffs.",
+      "pick": 0,
+      "why": "G"
+    },
+    "PESTICIDE-FRM-021": {
+      "mistakes": {
+        "0": "Thinks an EC is mostly solvent with only a trace of active ingredient, as in a ready-to-use product.",
+        "1": "Uses the weight of a gallon of liquid, about 8 pounds, as the amount of active ingredient.",
+        "3": "Thinks 'concentrate' means nearly pure active ingredient, so more than a gallon of water weighs."
+      },
+      "defence": "All four choices are pound amounts, and a novice who knows that a gallon of liquid weighs about 8 pounds is drawn to 7 to 9. Choosing 2 to 6 takes knowledge of the usual strength of EC products, which nothing in the stem hints at.",
+      "revision": "8d22a742ffc0e4887bb8f3f02e33552aa4b08c61c5e7eb6dd797558618241cbd",
+      "novice": "knowledge",
+      "rule": "Must know the typical 2 to 6 pounds per gallon of an EC.",
+      "pick": 2,
+      "why": "G"
+    },
+    "PESTICIDE-FRM-022": {
+      "mistakes": {
+        "0": "Mixes up abrasion of nozzles and pumps by powders with chemical attack on rubber.",
+        "1": "Thinks any thick liquid concentrate contains the same harsh solvent.",
+        "2": "Thinks a product that dissolves fully makes a chemically aggressive solution."
+      },
+      "defence": "",
+      "revision": "dcff3a5e427bc85687439bdc407095d6d034eb703a67642dfe3584ef64161964",
+      "novice": "knowledge",
+      "rule": "One has to know that the solvents in emulsifiable concentrates deteriorate rubber and plastic parts.",
+      "pick": 0,
+      "why": "G"
+    },
+    "PESTICIDE-FRM-003": {
+      "mistakes": {
+        "0": "Thinks granules rub against the skin and so get in most easily.",
+        "2": "Thinks fine powder enters the pores most easily.",
+        "3": "Thinks any liquid that dissolves in water soaks straight through skin."
+      },
+      "defence": "",
+      "revision": "a8d5f7d03b01b2937af48e4fd1f870920ab7fd1d66eb90e520c157ed2a58ec27",
+      "novice": "knowledge",
+      "rule": "One has to know that the solvents in emulsifiable concentrates speed skin absorption more than a water-soluble liquid does.",
+      "pick": 2,
+      "why": "G"
+    },
+    "PESTICIDE-FRM-004": {
+      "mistakes": {
+        "0": "Reads W as water and P as paste.",
+        "1": "Reads W as weed and P as preventer, a use instead of a formulation.",
+        "2": "Reads P as pellet and guesses a waxy bait block for W."
+      },
+      "defence": "",
+      "revision": "c953ab87b97df39ffc19eebb1598d1d29ce66c64cdfb4331e359796711110348",
+      "novice": "knowledge",
+      "rule": "Must know WP means wettable powder; other choices share the initials.",
+      "pick": 3,
+      "why": "K"
+    },
+    "PESTICIDE-FRM-031": {
+      "mistakes": {
+        "1": "Assumes every powder leaves particles behind, forgetting that a soluble powder dissolves.",
+        "2": "Thinks the oil in the concentrate keeps it sitting on top of the concrete.",
+        "3": "Thinks a concentrated product must leave the most behind."
+      },
+      "defence": "",
+      "revision": "375305eef9efb8fcc7a6ea5ff3ea0a3e7db2a58b4d05c8f0c13a1ce4d6dff6c3",
+      "novice": "knowledge",
+      "rule": "Must know wettable powder particles stay on porous surfaces while the carrier soaks in.",
+      "pick": 2,
+      "why": "K"
+    },
+    "PESTICIDE-FRM-039": {
+      "mistakes": {
+        "0": "Takes the F in DF to mean the same as F, a liquid flowable.",
+        "1": "Thinks any dry product mixed in water to a suspension is the same type as a wettable powder.",
+        "2": "Thinks dry flowables dissolve, so matches them with a soluble powder."
+      },
+      "defence": "",
+      "revision": "f7f49a7e2d27fe05c7242b73e57d2b2324b0565e113c9c6f4b1cea4b73fb247b",
+      "novice": "knowledge",
+      "rule": "Must know DF (dry flowable) and WDG (water-dispersible granule) are the same type; F is a trap.",
+      "pick": 1,
+      "why": "G"
+    },
+    "PESTICIDE-FRM-032": {
+      "mistakes": {
+        "0": "Thinks the oily solvent in an emulsifiable concentrate makes it cling to the container.",
+        "2": "Thinks a product used straight from the container with no water is the hard one to rinse.",
+        "3": "Thinks a high concentration of active ingredient makes the residue hard to rinse."
+      },
+      "defence": "",
+      "revision": "a47772ad9471826a192bbd9dddca08033de695beedfad0d33121e3d681fd78b0",
+      "novice": "knowledge",
+      "rule": "Must know flowables are suspensions that can be hard to rinse from containers.",
+      "pick": 0,
+      "why": "G"
+    },
+    "PESTICIDE-FRM-033": {
+      "mistakes": {
+        "0": "Thinks granules work by the pest walking over them and touching them.",
+        "1": "Thinks a layer of granules shields the plant surface as a protectant does.",
+        "3": "Knows some fumigants come as pellets and thinks this is the usual use of granules."
+      },
+      "defence": "The options are four one-word pesticide types with no link in wording to granules. A reader must reason from soil use and root uptake, and contact is a common wrong guess.",
+      "revision": "6e3cf1fc8fa2440cc2cf8bdeb0965be6d1223339e97ece64350b94c4d48cee59",
+      "novice": "knowledge",
+      "rule": "One has to know that the core manual says most granular products deliver systemic pesticides; contact and protectant are equally believable for a beginner.",
+      "pick": 2,
+      "why": "G"
+    },
+    "PESTICIDE-FRM-025": {
+      "mistakes": {
+        "0": "Thinks dust is spread over water to reach floating weeds, a job granules do.",
+        "2": "Thinks a fine dry product suits covering large open areas, overlooking drift.",
+        "3": "Confuses fine airborne dust with a gas that moves through soil."
+      },
+      "defence": "",
+      "revision": "33071f8cfb8bcbfa9a6fce333a73158a5d3f6484bf7e1dfa660f5d5c758b1306",
+      "novice": "knowledge",
+      "rule": "Must know dusts are commonly made as seed treatments (borderline: 'fumigation' can be ruled out as a gas use).",
+      "pick": 3,
+      "why": "G"
+    },
+    "PESTICIDE-FRM-040": {
+      "mistakes": {
+        "0": "Thinks a wettable powder can be scooped by volume, when it has to be weighed.",
+        "1": "Confuses measuring devices with the premeasured packets some soluble powders come in.",
+        "3": "Thinks a dust is measured out before use, when most are ready to use."
+      },
+      "defence": "",
+      "revision": "1591c4b19daf72995cb0f36359cbde8a2ac8a6829e3e5ec288a6bcb7516712a1",
+      "novice": "knowledge",
+      "rule": "Must know water-dispersible granules usually come with their own measuring device.",
+      "pick": 3,
+      "why": "K"
+    },
+    "PESTICIDE-FRM-011": {
+      "mistakes": {
+        "0": "Thinks the harm is lost feeding because bees avoid treated flowers.",
+        "2": "Thinks the capsules release everything at once on the bee, when they release slowly.",
+        "3": "Thinks bees seek the capsules out as a food source."
+      },
+      "defence": "",
+      "revision": "8df9d5ff5851a7667087db5cbee5a3405410275d54131edb99b593d7ebeaebd1",
+      "novice": "knowledge",
+      "rule": "Must know the capsules are pollen-sized and get collected.",
+      "pick": 1,
+      "why": "K"
+    },
+    "PESTICIDE-FRM-037": {
+      "mistakes": {
+        "1": "Thinks anything that works by vapor is a fumigant.",
+        "2": "Knows microencapsulated products release slowly and assumes any slow release is that type.",
+        "3": "Thinks insecticide in the air must come from an aerosol."
+      },
+      "defence": "",
+      "revision": "6063bfa6590fe8896ab3efcbf82a2e08e00c5af6555ebe6ddae2bbf4635dfc85",
+      "novice": "knowledge",
+      "rule": "Must know pest strips are classed as impregnates, not fumigants or microencapsulates.",
+      "pick": 2,
+      "why": "G"
+    },
+    "PESTICIDE-FRM-013": {
+      "mistakes": {
+        "0": "Thinks a very concentrated product must be a dry one.",
+        "1": "Thinks a near-pure concentrate has to be diluted heavily in water.",
+        "3": "Thinks low-volume products are poured at the base of the plant."
+      },
+      "defence": "The stem gives only the abbreviation ULV, so the key does not echo it. A reader who does not know what the letters stand for sees four short application styles of the same form.",
+      "revision": "698bbfebad047de2d391da8daa235d82cec43f6d00020d5d0be216331dd2ed95",
+      "novice": "knowledge",
+      "rule": "One has to know that ULV stands for ultra-low volume, which the stem does not spell out.",
+      "pick": 2,
+      "why": "G"
+    },
+    "PESTICIDE-FRM-026": {
+      "mistakes": {
+        "1": "Applies the strength of many granules and dusts to baits.",
+        "2": "Thinks a bait must be fairly strong because a pest eats only a little.",
+        "3": "Thinks a bait is mainly pesticide with a little attractant added."
+      },
+      "defence": "",
+      "revision": "d4933dd48fa68dbbed7267226c0bd8bb5106d6fd6c7b8ef3074adcd1b21ba614",
+      "novice": "knowledge",
+      "rule": "Must know baits are usually under 5 percent active ingredient.",
+      "pick": 3,
+      "why": "G"
+    },
+    "PESTICIDE-FRM-036": {
+      "mistakes": {
+        "0": "Goes by the spray cans sold to homeowners for roaches.",
+        "1": "Knows dust is blown into roach hiding places and assumes it is the main type.",
+        "3": "Goes by older practice of spraying surfaces with a long-lasting residue."
+      },
+      "defence": "",
+      "revision": "261d90ae15addfffb93be3f270d2a99f461fa0407404fb6e61969169ab06cddb",
+      "novice": "knowledge",
+      "rule": "Must know paste and gel baits are now the main cockroach formulation.",
+      "pick": 2,
+      "why": "K"
+    },
+    "PESTICIDE-FRM-028": {
+      "mistakes": {
+        "0": "Thinks the sticker should be spread through the water before anything needs to stick.",
+        "1": "Thinks foam must be prevented before filling and stirring begin.",
+        "2": "Thinks the water must reach its final thickness before products are added."
+      },
+      "defence": "Four one-word adjuvants appear with no wording shared with the stem, and a defoamer is a reasonable early addition. The reader must know that pH is corrected before the pesticide goes in.",
+      "revision": "cb08f520e575244746aa38643dcd07659b311e28253dbc9fd9f14856f9169623",
+      "novice": "knowledge",
+      "rule": "One has to know that a buffer is added first so the water pH is corrected before anything else goes in.",
+      "pick": 3,
+      "why": "G"
+    },
+    "PESTICIDE-FRM-034": {
+      "mistakes": {
+        "0": "Thinks sunlight breaks the solid down or heats it into gas.",
+        "2": "Thinks soil organisms digest the solid and give off the gas.",
+        "3": "Recalls that phosphine corrodes some metals and thinks metal starts the reaction."
+      },
+      "defence": "",
+      "revision": "c34ee5093c1ab4cab743fec7a9f21c5f867a8ae1d00383fb81e09536f2f3056f",
+      "novice": "knowledge",
+      "rule": "One has to know that solid fumigants react with moisture to give off gas; sunlight and soil microbes are also plausible triggers.",
+      "pick": 0,
+      "why": "G"
+    },
+    "PESTICIDE-FRM-018": {
+      "mistakes": {
+        "1": "Swaps the terms and thinks antagonism names the stronger combined effect.",
+        "2": "Confuses a mixture's effect with a pest population's inherited ability to survive.",
+        "3": "Confuses greater pest control with injury to the treated plant."
+      },
+      "defence": "",
+      "revision": "c130320524011e6ec3a2c1deb35202f7a73904c83c7492f499a7624d371e3d72",
+      "novice": "knowledge",
+      "rule": "Must know the term \"synergism\" against antagonism.",
+      "pick": 1,
+      "why": "G"
+    },
+    "PESTICIDE-FRM-030": {
+      "mistakes": {
+        "0": "Confuses a sticker with a plant penetrant.",
+        "1": "Confuses a sticker with a buffer or pH modifier.",
+        "2": "Confuses a sticker with a safener."
+      },
+      "defence": "",
+      "revision": "597a4a0ea043a0d285a4545337d815fc5851cb2e7dbb5b1877b96999fc92b383",
+      "novice": "knowledge",
+      "rule": "One has to know that some stickers also slow ultraviolet breakdown; carrying spray into the leaf is a strong distractor.",
+      "pick": 2,
+      "why": "G"
+    },
+    "PESTICIDE-FRM-041": {
+      "mistakes": {
+        "1": "Thinks a state agency has to approve any mix not on a label.",
+        "2": "Thinks mixing needs the consent of the companies that registered the products.",
+        "3": "Thinks anything the label does not mention is prohibited."
+      },
+      "defence": "",
+      "revision": "d8b50dc0b9f621e206bc4ac5d2f71e9958f2649a03e17395ff9b24950e619f11",
+      "novice": "knowledge",
+      "rule": "Must know federal law permits a tank mix of labeled products unless a label prohibits it.",
+      "pick": 0,
+      "why": "K"
+    },
+    "PESTICIDE-HAZ-038": {
+      "mistakes": {
+        "0": "Thinks how toxic the product is tells the doctor how to treat it.",
+        "1": "Thinks the brand name identifies the ingredients, though similar names can have different ones.",
+        "2": "Thinks the lot number identifies the product, when it identifies a production batch."
+      },
+      "defence": "",
+      "revision": "ac4a648ec239046c7a7c98d6667b5466c205bbe0ddf5713c52f4c3afa6f6f924",
+      "novice": "knowledge",
+      "rule": "Must know the EPA registration number is the minimum identifier; brand name is very tempting.",
+      "pick": 3,
+      "why": "K"
+    },
+    "PESTICIDE-HAZ-049": {
+      "mistakes": {
+        "0": "Thinks dirty water is worse than the delay in rinsing.",
+        "1": "Thinks first aid may be done only with clean water.",
+        "3": "Thinks reaching a hospital comes before getting the pesticide off the skin."
+      },
+      "defence": "",
+      "revision": "54270c25cedf38b84fcd85dc1fe6a1e94b57c4efb1039f96e0debb8a517bc7d0",
+      "novice": "knowledge",
+      "rule": "Must know that immediate rinsing outweighs water cleanliness and concern about the livestock trough; wiping and driving to clean water is tempting.",
+      "pick": 2,
+      "why": "K"
+    },
+    "PESTICIDE-HAZ-056": {
+      "mistakes": {
+        "0": "Assumes fungicides, known for skin rashes, also cause the most severe skin damage.",
+        "1": "Has heard of burns from weed killers and takes herbicides to be the worst group for skin.",
+        "2": "Assumes the products deadliest when swallowed are also the harshest on skin."
+      },
+      "defence": "All four options are plain names of pesticide types, and nothing in the stem describes a gas or a fumigant. A reader must know that the manual ties severe blisters to fumigants and only dermatitis to herbicides and fungicides.",
+      "revision": "8d23caf1b61c9003d9d97a009de23bc7d3b6bd549890c210d8f62ca737512d97",
+      "novice": "knowledge",
+      "rule": "One has to know which pesticide group the core manual links to severe skin blisters; fumigants, herbicides and fungicides are all believable to a beginner.",
+      "pick": 3,
+      "why": "G"
+    },
+    "PESTICIDE-HAZ-044": {
+      "mistakes": {
+        "1": "Thinks only the highest signal word triggers disposal.",
+        "2": "Thinks drenched coveralls must always be thrown out, whatever the product.",
+        "3": "Thinks the rule is limited to products that are poisonous enough for the skull symbol."
+      },
+      "defence": "",
+      "revision": "6e9f9194477ed750466535856ba86a0293c8a360fe33bfe19700d5be2d4b73a3",
+      "novice": "knowledge",
+      "rule": "Must know the discard rule covers both DANGER and WARNING labels.",
+      "pick": 1,
+      "why": "K"
+    },
+    "PESTICIDE-HAZ-005": {
+      "mistakes": {
+        "0": "Thinks poisoning mostly comes from swallowing.",
+        "1": "Thinks breathing spray mist is the main route because it is the most noticeable.",
+        "2": "Thinks splashes to the eyes are the most common because eye protection is stressed so much."
+      },
+      "defence": "",
+      "revision": "c4178f631fb5e6292f575fcbb9b3a26f54c8f3cc715cfe8232764b1e302d5909",
+      "novice": "knowledge",
+      "rule": "Must know skin, not the lungs, is the usual route.",
+      "pick": 2,
+      "why": "G"
+    },
+    "PESTICIDE-HAZ-006": {
+      "mistakes": {
+        "0": "Assumes the hand, which touches pesticide most, also absorbs it fastest.",
+        "1": "Assumes thin-looking arm skin absorbs fastest, when it is the low baseline.",
+        "3": "Assumes sweaty feet in boots absorb fastest despite the thick skin."
+      },
+      "defence": "",
+      "revision": "2632b5a47da538d244d1bfc1a4f9653f159404c5106ada3ba887e483bba9dfb0",
+      "novice": "knowledge",
+      "rule": "Must know the genital area absorbs fastest.",
+      "pick": 2,
+      "why": "K"
+    },
+    "PESTICIDE-HAZ-035": {
+      "mistakes": {
+        "0": "Thinks lenses trap pesticide and must come out before water is used.",
+        "1": "Thinks rinsing should not be interrupted at all.",
+        "3": "Thinks removing a lens from an injured eye is a job for medical staff."
+      },
+      "defence": "",
+      "revision": "1e3c4abf8894f73e5c5f2dfb00eeff602c8f28639754b2534360a85e929b27a1",
+      "novice": "knowledge",
+      "rule": "Must know EPA wording removes lenses after the first 5 minutes; the instinct is to remove them first.",
+      "pick": 0,
+      "why": "K"
+    },
+    "PESTICIDE-HAZ-008": {
+      "mistakes": {
+        "1": "Confuses enzyme inhibition with a disease that destroys the nerve covering.",
+        "2": "Gives insecticides the effect of anticoagulant rodenticides.",
+        "3": "Confuses the breathing trouble with poisons such as carbon monoxide that stop blood carrying oxygen."
+      },
+      "defence": "",
+      "revision": "38e3c98b6738055df5437d4526d3fa8b8b450ac11fe910b478e9ec19ae29f90a",
+      "novice": "knowledge",
+      "rule": "Must know organophosphates inhibit cholinesterase rather than affect blood.",
+      "pick": 0,
+      "why": "K"
+    },
+    "PESTICIDE-HAZ-009": {
+      "mistakes": {
+        "0": "Reverses the pupil sign or thinks of stimulant poisoning.",
+        "2": "Thinks poisoning dries the mouth, as atropine does, rather than causing drooling.",
+        "3": "Confuses poisoning with heatstroke."
+      },
+      "defence": "",
+      "revision": "e00ca511c1ebc293fb94d730e2322e8f4fa7b58c2b799598ef7afa1af6253161",
+      "novice": "knowledge",
+      "rule": "Must know organophosphates constrict the pupils; the dry and dilated options are believable to a beginner.",
+      "pick": 1,
+      "why": "K"
+    },
+    "PESTICIDE-HAZ-025": {
+      "mistakes": {
+        "0": "Thinks a morning and an evening sample on the same day are enough.",
+        "1": "Thinks a next-day repeat is enough to confirm a blood value.",
+        "2": "Thinks two days is the minimum, stopping one day short of the 72-hour rule."
+      },
+      "defence": "",
+      "revision": "11bed3ecf5180e37d986344bb8d1488e78be596c87ac3c149825b7747e442e3e",
+      "novice": "knowledge",
+      "rule": "Must know the minimum spacing between baseline tests.",
+      "pick": 1,
+      "why": "G"
+    },
+    "PESTICIDE-HAZ-037": {
+      "mistakes": {
+        "0": "Confuses carbamates with pesticides whose effects are delayed.",
+        "2": "Confuses carbamates with anticoagulant rodenticides.",
+        "3": "Thinks only organophosphates act on the nervous system."
+      },
+      "defence": "The options are four short claims of matching form, and the timing pair points both ways (later start or shorter course), so the hit still needs the knowledge that the body quickly reverses a carbamate's hold on cholinesterase.",
+      "revision": "41b7f448ced71b20e1b2a5a1f7a0053c44cf2a793a0653ba32e1274d1172c700",
+      "novice": "knowledge",
+      "rule": "Must know carbamate cholinesterase inhibition reverses faster than organophosphate inhibition.",
+      "pick": 1,
+      "why": "G"
+    },
+    "PESTICIDE-HAZ-034": {
+      "mistakes": {
+        "0": "Knows 2,4-D irritates the skin and assumes the nervous signs go with it.",
+        "1": "Assumes any poison that can harm people causes dizziness, overlooking bleeding as the main sign.",
+        "2": "Knows borates irritate the skin and overlooks that nervousness is not listed for them."
+      },
+      "defence": "",
+      "revision": "7b1a494d88e113b2d17736b2b755d7f35df655bd1d31f6f4f5581088127536ff",
+      "novice": "knowledge",
+      "rule": "Must know the manual's symptom profile for pyrethroids as opposed to chlorophenoxy herbicides.",
+      "pick": 1,
+      "why": "G"
+    },
+    "PESTICIDE-HAZ-026": {
+      "mistakes": {
+        "0": "Thinks a person is back to normal once cooled down.",
+        "2": "Thinks heatstroke clears after a day or two of rest, like heat exhaustion.",
+        "3": "Confuses recovery with the week or so it takes to get used to hot work."
+      },
+      "defence": "",
+      "revision": "93510c2634471a23af0e14796c2f022ff29dc86be1ad099ce63cb8012b4394fe",
+      "novice": "knowledge",
+      "rule": "Must know heat sensitivity can last months after severe heatstroke.",
+      "pick": 0,
+      "why": "G"
+    },
+    "PESTICIDE-HAZ-048": {
+      "mistakes": {
+        "1": "Thinks 2,4-D, a well-known herbicide with health warnings, is the one that scars the lungs.",
+        "2": "Knows atrazine as a groundwater concern and assumes it is the most dangerous when swallowed.",
+        "3": "Goes by news about glyphosate and cancer and assumes it also destroys the lungs."
+      },
+      "defence": "",
+      "revision": "c01810b5689ed743e8e895da9b746931dfcfc24499094e4f8a3bb3c82da62a2b",
+      "novice": "knowledge",
+      "rule": "Need to know paraquat (a bipyridyl) causes irreversible lung damage when swallowed.",
+      "pick": 1,
+      "why": "G"
+    },
+    "PESTICIDE-HAZ-043": {
+      "mistakes": {
+        "0": "Carries over the 12-hour restricted-entry interval for lower-toxicity products.",
+        "1": "Uses the idea that acute effects usually show within 24 hours as the legal limit.",
+        "3": "Recalls the 96-hour period used in fish toxicity tests, or assumes the law allows four days."
+      },
+      "defence": "",
+      "revision": "0713ee8edf9160c74caa283b7bf2e351aa8d775ecdce8159418a4c0057dffee2",
+      "novice": "knowledge",
+      "rule": "One has to know the Worker Protection Standard window of 72 hours; the four periods are all believable.",
+      "pick": 1,
+      "why": "G"
+    },
+    "PESTICIDE-HAZ-033": {
+      "mistakes": {
+        "1": "Thinks charcoal reacts with the pesticide and makes it harmless, as an antidote would.",
+        "2": "Confuses charcoal with an emetic such as syrup of ipecac.",
+        "3": "Thinks charcoal lines the stomach the way milk is believed to."
+      },
+      "defence": "",
+      "revision": "8d1d794aeb434e93913b9c4b2ee649256f698759c7c3a7148805540dfbdc7597",
+      "novice": "knowledge",
+      "rule": "Must know charcoal adsorbs the chemical rather than neutralizing it or causing vomiting.",
+      "pick": 0,
+      "why": "K"
+    },
+    "PESTICIDE-HAZ-028": {
+      "mistakes": {
+        "0": "Applies the warning about vomiting corrosives to the syrup itself.",
+        "2": "Thinks the danger is a chemical reaction between the syrup and the pesticide.",
+        "3": "Thinks it was dropped because old bottles kept at home no longer worked."
+      },
+      "defence": "",
+      "revision": "9c591cfdec67489008cee510178add485143665aa837dbb898345fa909e82d11",
+      "novice": "knowledge",
+      "rule": "Must know why ipecac was dropped (delayed action); storage loss and throat burn are believable alternatives.",
+      "pick": 2,
+      "why": "G"
+    },
+    "PESTICIDE-HAZ-051": {
+      "mistakes": {
+        "0": "Thinks direct flow gets the pesticide out fastest.",
+        "1": "Thinks force is needed to dislodge the pesticide.",
+        "2": "Thinks the closed lid protects the eye while the water cleans it."
+      },
+      "defence": "",
+      "revision": "674b1e017886ebd8087208794763c0dc03a363612226b6902efee6d30e1ab8aa",
+      "novice": "knowledge",
+      "rule": "Must know the flush should run across the eye and not straight into it.",
+      "pick": 3,
+      "why": "K"
+    },
+    "PESTICIDE-HAZ-019": {
+      "mistakes": {
+        "0": "Confuses poison control with CHEMTREC, the spill and transport emergency line.",
+        "1": "Confuses poison control with the National Pesticide Information Center.",
+        "3": "Confuses the human poison line with the Animal Poison Control Center."
+      },
+      "defence": "",
+      "revision": "00b1b0cc5f6af7bb165a18f421c42572aa527cf6ab5f1f989c6fe54c51409850",
+      "novice": "knowledge",
+      "rule": "Must have memorized the Poison Help number among real hotline numbers.",
+      "pick": 0,
+      "why": "K"
+    },
+    "PESTICIDE-HAZ-029": {
+      "mistakes": {
+        "0": "Attributes organophosphate signs to 2,4-D.",
+        "1": "Attributes anticoagulant rodenticide signs to 2,4-D.",
+        "3": "Thinks all pesticides cause the nerve signs of severe organophosphate poisoning."
+      },
+      "defence": "",
+      "revision": "00b4e1474cf94a2576a0592fbcb55280d2a27bd60f8d24eec032b98f22a313eb",
+      "novice": "knowledge",
+      "rule": "Must know phenoxy herbicides irritate and cause vomiting, and that the other sets belong to other chemicals.",
+      "pick": 1,
+      "why": "S"
+    },
+    "PESTICIDE-HAZ-030": {
+      "mistakes": {
+        "1": "Thinks signs affecting the head are already past the mild stage.",
+        "2": "Thinks stomach upset marks a more serious stage than it does.",
+        "3": "Thinks visible signs such as sweating and blurred vision mean moderate poisoning."
+      },
+      "defence": "",
+      "revision": "d8717f2049512e83990788d230ca0aef4855cb5e0f34c17e8a712336e68a9974",
+      "novice": "knowledge",
+      "rule": "Must know the manual's mild versus moderate symptom lists; blurred vision and sweating also sound serious.",
+      "pick": 1,
+      "why": "K"
+    },
+    "PESTICIDE-HAZ-040": {
+      "mistakes": {
+        "0": "Uses the 1 gallon per worker figure for routine washing.",
+        "2": "Uses the 3 gallons per handler figure for routine washing.",
+        "3": "Reckons that a gallon for each eye is enough."
+      },
+      "defence": "",
+      "revision": "24547963b4486adce8ef6beafe908cc15aeb3cf07572c1f871ba819b630b3d67",
+      "novice": "knowledge",
+      "rule": "Must know the 6 gallon eyeflush quantity.",
+      "pick": 3,
+      "why": "G"
+    },
+    "PESTICIDE-HAZ-054": {
+      "mistakes": {
+        "0": "Thinks a sudden strong reaction after repeated contact must be an allergy.",
+        "2": "Thinks organophosphates build up in the body like DDT.",
+        "3": "Thinks earlier exposures had harmed the liver so it could no longer break the pesticide down."
+      },
+      "defence": "",
+      "revision": "a0acca7a692e97c4e4516d5b73befd5fa525f6ca649a2822fd26ccd460f157a4",
+      "novice": "knowledge",
+      "rule": "Must know organophosphates lower cholinesterase cumulatively over repeated small doses; fat build-up and allergy are tempting to a beginner.",
+      "pick": 1,
+      "why": "K"
+    },
+    "PESTICIDE-HAZ-046": {
+      "mistakes": {
+        "1": "Thinks an allergy means the body is more sensitive to every effect of the pesticide.",
+        "2": "Thinks an early allergic warning keeps exposure low and so shows lower risk.",
+        "3": "Thinks an allergic reaction is itself the first stage of chronic poisoning."
+      },
+      "defence": "",
+      "revision": "b8048be907dbdb28a4f9526ecdd80ec227597becbe1020099e28fa5461ebe792",
+      "novice": "knowledge",
+      "rule": "Must know allergy and chronic toxicity are unrelated; 'higher risk' is the natural guess.",
+      "pick": 1,
+      "why": "K"
+    },
+    "PESTICIDE-PPE-036": {
+      "mistakes": {
+        "0": "Thinks a disposable mask is too simple to need a fit test.",
+        "2": "Thinks adjustable straps on a half-mask replace a fit test.",
+        "3": "Thinks a mask covering the whole face seals on anyone."
+      },
+      "defence": "",
+      "revision": "739e871222e82dc346e0953e70e8be20d5b5654a6cbe368eebfe78a6c287b5ab",
+      "novice": "knowledge",
+      "rule": "Must know loose-fitting powered hoods need no fit test; disposable N95 is a strong lure.",
+      "pick": 0,
+      "why": "G"
+    },
+    "PESTICIDE-PPE-029": {
+      "mistakes": {
+        "0": "Thinks liners are changed at the half-shift break.",
+        "1": "Thinks the limit is one normal work shift.",
+        "3": "Thinks liners last for two full shifts."
+      },
+      "defence": "",
+      "revision": "2fea4aee32a129fd53fd8697b576339b27d8bfe7799fc65ecc90d2bd1fc55970",
+      "novice": "knowledge",
+      "rule": "Must know the 10 hour limit on separable liners; 8 hours is a strong lure.",
+      "pick": 1,
+      "why": "G"
+    },
+    "PESTICIDE-PPE-050": {
+      "mistakes": {
+        "0": "Thinks a face shield is only secondary protection, as in general shop safety, and needs goggles beneath.",
+        "1": "Thinks a shield needs safety glasses beneath, as in grinding work.",
+        "2": "Thinks liquids can splash under the shield, so it counts only for dry products."
+      },
+      "defence": "",
+      "revision": "6e66f4bbabe8cba917df5b9e554f56540ceed8c986c0e2a7e142107f83c8e2f1",
+      "novice": "knowledge",
+      "rule": "Must know unspecified 'protective eyewear' may be goggles, face shield or safety glasses with brow and side protection.",
+      "pick": 0,
+      "why": "S"
+    },
+    "PESTICIDE-PPE-052": {
+      "mistakes": {
+        "0": "Thinks keeping liquid off the hands is enough, so any waterproof material will do.",
+        "1": "Treats touching contaminated clothes like touching treated plants, which is what early-entry gear is for.",
+        "2": "Assumes the gloves worn while spraying are also the set required for handling the soiled gear afterwards."
+      },
+      "defence": "Three options share the wording 'the label's gloves for', so the form does not single out D, and 'drenched' or 'bags' does not point to mixing and loading. The reader must know that the rule borrows the mixing and loading list for this job. HAZ-044, in the same four state lists, never mentions gloves, and this stem's DANGER fits every option there without settling whether WARNING or CAUTION counts.",
+      "revision": "17a22aee4a70ae511b453f2a0b88fa0539debd52e11052482ecde700b1d47ce4",
+      "novice": "knowledge",
+      "rule": "One has to know which label glove requirement applies to discarding drenched clothing, because mixing and loading, applicator, early-entry and any-waterproof gloves all sound plausible; guessing A from the idea that it is the most protective set is only a weak hunch.",
+      "pick": 3,
+      "why": "G"
+    },
+    "PESTICIDE-PPE-018": {
+      "mistakes": {
+        "0": "Thinks looking for light through the glove is the manual's method, as when checking fabric.",
+        "1": "Uses the air-inflation test known from electrical gloves.",
+        "3": "Uses the bicycle-tube method of watching for bubbles under water."
+      },
+      "defence": "Holding gloves to light, inflating them and watching for bubbles under water are all believable leak tests, and two options mention water. The stem gives no hint, so choosing fill and squeeze takes knowledge of the manual's own glove check.",
+      "revision": "1d088c6ecc8bf473c78bc351a4533ebb70be3c078205ac5c5dfcd24558db1977",
+      "novice": "knowledge",
+      "rule": "Must know the manual's water-fill-and-squeeze method over the other believable tests.",
+      "pick": 2,
+      "why": "G"
+    },
+    "PESTICIDE-PPE-042": {
+      "mistakes": {
+        "0": "Thinks gloves are always the one item no exception can remove, as they are for DANGER and WARNING products.",
+        "2": "Carries over the apron duty that applies only to DANGER and WARNING products.",
+        "3": "Believes any concentrate loading job needs a respirator even when the system is closed."
+      },
+      "defence": "",
+      "revision": "ae9b7dff8e0ba495d47d0a69835805cce3ee88e961c7a601d7d24c6fb0d6fee7",
+      "novice": "knowledge",
+      "rule": "Need the WPS closed-system exception for CAUTION products: protective eyewear plus basic work clothes; a beginner would likely pick gloves.",
+      "pick": 0,
+      "why": "K"
+    },
+    "PESTICIDE-PPE-039": {
+      "mistakes": {
+        "0": "Thinks tucking pants in, as for ticks or mud, seals out pesticide.",
+        "1": "Thinks a taped joint is the required seal for ordinary boots and pants.",
+        "2": "Thinks the main aim is to keep the cloth clean and dry, so it should be lifted clear of the boot."
+      },
+      "defence": "",
+      "revision": "11f32daa86b31b7d09e8999f3aaa1a0b79d3b00082c538a2dc042ed39749bf4b",
+      "novice": "knowledge",
+      "rule": "Must know pant legs go over the boots so liquid cannot run in; tucking in is the natural beginner habit.",
+      "pick": 3,
+      "why": "K"
+    },
+    "PESTICIDE-PPE-035": {
+      "mistakes": {
+        "0": "Assumes short exposure makes leather acceptable.",
+        "2": "Assumes heat stress relief extends to swapping boot material.",
+        "3": "Assumes dry, short grass means no pesticide will reach the boots."
+      },
+      "defence": "",
+      "revision": "fc77c5980789530e7e5abdbf2e1b237a6b2e24fce9ed48b4dd3e778cbc2463ba",
+      "novice": "knowledge",
+      "rule": "Must know the rough-terrain exception; hot weather and dry mowed ground are believable rivals.",
+      "pick": 3,
+      "why": "S"
+    },
+    "PESTICIDE-PPE-024": {
+      "mistakes": {
+        "0": "Confuses the positive check with the negative check, where the intakes are covered.",
+        "2": "Thinks blocking one cartridge tests the seal on that side.",
+        "3": "Thinks the palm should press on the edge where a leak would occur."
+      },
+      "defence": "",
+      "revision": "9560a5353c907d1c4c163a45bbf9d19cfe84cae06d0fc59189506f20f31940ba",
+      "novice": "knowledge",
+      "rule": "Must know positive-pressure checks block the exhalation valve and negative-pressure checks block the intakes.",
+      "pick": 0,
+      "why": "K"
+    },
+    "PESTICIDE-PPE-028": {
+      "mistakes": {
+        "0": "Assumes the TC-84A code means a mask with a canister.",
+        "1": "Assumes a special approval prefix must point to the highest level of protection.",
+        "2": "Thinks powered units share the particulate filter prefix because they also filter particles."
+      },
+      "defence": "",
+      "revision": "60fa597e8a40b9546d01784ba140ac9396f8fca792b26dd06e65b2ddf4799422",
+      "novice": "knowledge",
+      "rule": "Must know TC-84A is the particulate filter approval class that includes N95s.",
+      "pick": 1,
+      "why": "K"
+    },
+    "PESTICIDE-PPE-034": {
+      "mistakes": {
+        "1": "Swaps qualitative with quantitative testing.",
+        "2": "Mistakes the negative-pressure seal check for a fit test.",
+        "3": "Mistakes the positive-pressure seal check for a fit test."
+      },
+      "defence": "",
+      "revision": "18901948478999105245dc7b862c7c528e063b98f33954a34f17926a9a39f78f",
+      "novice": "knowledge",
+      "rule": "Must know a qualitative test relies on the wearer sensing a test agent; A and D resemble seal checks.",
+      "pick": 0,
+      "why": "K"
+    },
+    "PESTICIDE-PPE-045": {
+      "mistakes": {
+        "1": "Thinks the cab replaces only skin and eye gear and never breathing protection.",
+        "2": "Thinks filtered cab air replaces the mask but eye gear always stays on.",
+        "3": "Applies the general rule that all label gear is worn at all times, missing the cab exception."
+      },
+      "defence": "",
+      "revision": "c5cecc605f0c8f9a4faf489fc35784fb6295f595efb49c648383f9b2c0742c55",
+      "novice": "knowledge",
+      "rule": "Must know that an enclosed cab excuses eyewear but that ventilation alone does not excuse the required N95.",
+      "pick": 3,
+      "why": "G"
+    },
+    "PESTICIDE-PPE-025": {
+      "mistakes": {
+        "1": "Thinks light contamination needs only an ordinary single wash.",
+        "2": "Carries over the three rinses used for pesticide containers.",
+        "3": "Thinks more cycles are always required and counts the prewash and empty cleaning cycle as coverall washes."
+      },
+      "defence": "The options are four bare numbers with no cue in length or wording. A novice can reasonably expect one ordinary cycle for light contamination, or three by analogy with triple rinsing, so choosing two takes knowledge of the manual's laundry steps.",
+      "revision": "3dff531124ba717546466e19e5a8ea15a30fa35c9e0ef28e9359cdcef968f0f4",
+      "novice": "knowledge",
+      "rule": "Must know the manual's number of wash cycles; the four counts look alike.",
+      "pick": 0,
+      "why": "G"
+    },
+    "PESTICIDE-PPE-055": {
+      "mistakes": {
+        "0": "Thinks chemical-resistant footwear means boots and nothing else.",
+        "1": "Thinks covers are only an extra layer and that canvas shoes underneath make them unacceptable.",
+        "3": "Thinks covers keep out dust but are not accepted for liquids."
+      },
+      "defence": "",
+      "revision": "e89ceffa8886314d2b060765f8678bec2b3113c7dff015ba777d2c9338f1b56f",
+      "novice": "knowledge",
+      "rule": "One has to know that label-required chemical-resistant footwear can be met by chemical-resistant shoe covers as well as by boots or shoes; nothing in the wording points to A, and caution would push a beginner toward a 'No' choice.",
+      "pick": 3,
+      "why": "S"
+    },
+    "PESTICIDE-PPE-044": {
+      "mistakes": {
+        "0": "Thinks covering the shoe and ankle is enough because spray sits on low leaves.",
+        "1": "Knows boots must pass the ankle but underestimates how far.",
+        "3": "Assumes only full knee boots count as protection in wet plants."
+      },
+      "defence": "The options are four rising heights on the same leg in like wording, and 'at least' fits any of them, so the choice needs the manual's halfway minimum; knee height is a sensible wrong guess.",
+      "revision": "74b7713df7fc3fad3fea6cbd0d6aad4d5a669fc92e9332b010dfcaca0708d144",
+      "novice": "knowledge",
+      "rule": "Need the recalled minimum boot height (halfway up to the knee); a cautious guesser would likely pick all the way to the knee.",
+      "pick": 2,
+      "why": "G"
+    },
+    "PESTICIDE-PPE-032": {
+      "mistakes": {
+        "1": "Thinks a closed system removes any splash risk to the eyes.",
+        "2": "Thinks hands cannot be exposed once the system is closed.",
+        "3": "Thinks the apron is only for open pouring, so it can go."
+      },
+      "defence": "",
+      "revision": "29702925182f860351134ba4d180567e754ea6db93b798e6109418f551bf9794",
+      "novice": "knowledge",
+      "rule": "Must know the closed-system exception waives the respirator; apron, gloves and eyewear are the rivals, though a guess of respirator is tempting.",
+      "pick": 2,
+      "why": "K"
+    },
+    "PESTICIDE-ENV-046": {
+      "mistakes": {
+        "0": "Thinks products that dissolve in soil water soak into and stay with the soil.",
+        "1": "Reverses the charge rule and thinks negative particles attract negative molecules.",
+        "3": "Thinks vapors are trapped by clay and organic matter."
+      },
+      "defence": "",
+      "revision": "716b0106924c9c2ce4a27b799b7bdd30ab88c598cb3ae56de55e5fd4d5fbe6e1",
+      "novice": "knowledge",
+      "rule": "Must know oil-soluble (and positively charged) pesticides adsorb to clay and organic matter.",
+      "pick": 0,
+      "why": "K"
+    },
+    "PESTICIDE-ENV-051": {
+      "mistakes": {
+        "0": "Reads 'low volatile' as meaning no vapor drift, even in heat.",
+        "2": "Thinks adding amine to an ester cancels the ester's volatility.",
+        "3": "Thinks a volatile product leaves too fast to do harm."
+      },
+      "defence": "",
+      "revision": "08c01f4a8d6f734b28158c8f3aab5bb4e0892de7f7419edea650fe7c79dbb6bd",
+      "novice": "knowledge",
+      "rule": "Must know amines are far less volatile than any ester; 'Low volatile ester' is a strong wording lure.",
+      "pick": 1,
+      "why": "K"
+    },
+    "PESTICIDE-ENV-037": {
+      "mistakes": {
+        "0": "Thinks the calmest air is safest and reads a south wind as blowing toward the south.",
+        "2": "Gets the direction right but believes almost no wind is always best.",
+        "3": "Reads 'from the south' as blowing toward the south, away from the school."
+      },
+      "defence": "",
+      "revision": "dbacee2478026063fbf7d6eaa0b37a3cfdeadc03a39a9dcb6f449df613d4c427",
+      "novice": "knowledge",
+      "rule": "Must know wind is named for where it comes from and that near-calm air is also unsuitable.",
+      "pick": 3,
+      "why": "S"
+    },
+    "PESTICIDE-ENV-004": {
+      "mistakes": {
+        "1": "Thinks the calmest air gives the least drift and does not know about inversions.",
+        "2": "Thinks a stronger breeze is still fine if it is steady.",
+        "3": "Thinks strong wind helps spread the spray evenly."
+      },
+      "defence": "",
+      "revision": "f4d1a35a307b8a61530be91fc884c0027e35def73233c5651de3fd20b26af5ff",
+      "novice": "knowledge",
+      "rule": "Must know the manual's range and that near-calm air is not ideal.",
+      "pick": 0,
+      "why": "K"
+    },
+    "PESTICIDE-ENV-005": {
+      "mistakes": {
+        "1": "Thinks an inversion is warm ground under cool air, which is the normal pattern.",
+        "2": "Thinks an inversion means still air with one even, cool temperature.",
+        "3": "Thinks an inversion means warm air at every height."
+      },
+      "defence": "",
+      "revision": "52f9cc11b84fc0a3e626dbbf4794a9093bb1ba888e68f96a36de13bb8a0e380a",
+      "novice": "knowledge",
+      "rule": "Must know an inversion means warmer air above cooler air, against the normal cooling with height (borderline: the word 'inversion' hints at a reversal).",
+      "pick": 1,
+      "why": "K"
+    },
+    "PESTICIDE-ENV-006": {
+      "mistakes": {
+        "1": "Thinks inversions wait for the middle of the night, when it is fully dark.",
+        "2": "Confuses the time an inversion is strongest with the time it starts.",
+        "3": "Confuses the time an inversion breaks up with the time it starts."
+      },
+      "defence": "",
+      "revision": "ab2ecc3c6616f71bfda57260a7510762ce1daf2c75bec5128bb2a73b87192f7a",
+      "novice": "knowledge",
+      "rule": "Must know inversions start forming around early evening, not at night or dawn.",
+      "pick": 2,
+      "why": "G"
+    },
+    "PESTICIDE-ENV-050": {
+      "mistakes": {
+        "0": "Thinks acid soil dissolves and frees all pesticides.",
+        "1": "Thinks wet, heavy clay carries more pesticide down.",
+        "3": "Thinks organic matter loosens soil so more pesticide washes through."
+      },
+      "defence": "",
+      "revision": "9336f6ecef7584c2cc1796c809db04a00d6b7ebf5afc6b5afb794d062814aa21",
+      "novice": "knowledge",
+      "rule": "Must know that certain herbicides are more mobile at high soil pH.",
+      "pick": 2,
+      "why": "K"
+    },
+    "PESTICIDE-ENV-044": {
+      "mistakes": {
+        "0": "Confuses the arrangement of particles with the mix of sizes.",
+        "1": "Confuses how fast water passes with the particle mix that affects it.",
+        "3": "Confuses the amount of pore space with the particle mix."
+      },
+      "defence": "All four options are real soil properties in the same two-word form, so the choice needs the difference between texture (particle mix) and structure, permeability or porosity.",
+      "revision": "b4a0fd020492641f4a6dac37b32d6eacb9bf5407a9e617a7dbd8f436eda989d6",
+      "novice": "knowledge",
+      "rule": "Must know the term texture, as distinct from structure.",
+      "pick": 2,
+      "why": "G"
+    },
+    "PESTICIDE-ENV-009": {
+      "mistakes": {
+        "0": "Confuses movement down through soil with movement across its surface.",
+        "1": "Confuses movement in soil water with movement of droplets in the air.",
+        "2": "Confuses movement in soil water with a pesticide turning to vapor."
+      },
+      "defence": "",
+      "revision": "589eabcb9faa33e5353a18e450c511d3ffc94d8dd7d0afb454b7b4889473a81b",
+      "novice": "knowledge",
+      "rule": "Must know the term \"leaching\" for downward movement.",
+      "pick": 1,
+      "why": "G"
+    },
+    "PESTICIDE-ENV-038": {
+      "mistakes": {
+        "0": "Thinks poor, sandy soil loses product and so needs more.",
+        "1": "Counts organic matter but thinks sand also raises the rate because it drains.",
+        "2": "Counts clay but thinks low organic matter raises the need."
+      },
+      "defence": "",
+      "revision": "3f1c2205632a7304aa18c5669d1f4d7135f9471abf7231af78312770fbc5ad82",
+      "novice": "knowledge",
+      "rule": "Must know both clay and organic matter bind herbicide and so raise the rate.",
+      "pick": 0,
+      "why": "K"
+    },
+    "PESTICIDE-ENV-028": {
+      "mistakes": {
+        "0": "Uses aquifer, the whole water-bearing formation, for its top surface.",
+        "1": "Thinks the root zone marks where water-filled soil starts.",
+        "2": "Thinks groundwater sits on or begins at the bedrock surface."
+      },
+      "defence": "All four are underground terms, and aquifer is a common wrong name for the same thing. The stem uses 'saturated zone' without a word from the key, so the reader must know the term for its top surface.",
+      "revision": "001bb84ae20c22150bc64233141d2af55bcecf751c8eca1725bc967b4176df62",
+      "novice": "knowledge",
+      "rule": "One has to know the term water table for the top of the saturated zone and not confuse it with aquifer, which is a tempting choice.",
+      "pick": 3,
+      "why": "G"
+    },
+    "PESTICIDE-ENV-012": {
+      "mistakes": {
+        "0": "Mixes up the look-alike words and thinks soil particles soak the pesticide in.",
+        "1": "Thinks volatility describes how a pesticide behaves in soil instead of its turning to vapor.",
+        "3": "Mixes up dissolving in soil water with holding to soil particles."
+      },
+      "defence": "Absorption and adsorption look alike on purpose, since that is the real confusion, so the pair narrows the choice without settling it; the reader must know that adsorption means holding to a particle's surface and absorption means being taken in.",
+      "revision": "7f8022d545eba43a3b105b5941678906ff19f47061be3ebb5c218a292b4978be",
+      "novice": "knowledge",
+      "rule": "Must know adsorption differs from absorption.",
+      "pick": 2,
+      "why": "G"
+    },
+    "PESTICIDE-ENV-047": {
+      "mistakes": {
+        "0": "Expects a warning icon to sit on the front with the signal word.",
+        "1": "Files any hazard symbol with the warnings to people and animals.",
+        "2": "Reasons that bees are nontarget wildlife, so the icon belongs with environmental hazards."
+      },
+      "defence": "All four are real parts of a pesticide label, and Environmental Hazards looks the most likely home for a bee warning, so the choice needs to know the icon marks site-by-site use directions.",
+      "revision": "2db333d55492863135d796559a0488f77949b5197b187ead1d1ff7be7f098aeb",
+      "novice": "knowledge",
+      "rule": "Must know the icon sits under Directions for Use; Environmental Hazards is the tempting guess.",
+      "pick": 3,
+      "why": "G"
+    },
+    "PESTICIDE-ENV-052": {
+      "mistakes": {
+        "0": "Thinks only mist too fine to see at all is drift-prone.",
+        "2": "Takes a coarse droplet size as the point where drift becomes serious.",
+        "3": "Thinks 1,000 microns is still tiny because a micron is so small."
+      },
+      "defence": "The options are four plain numbers on one rising scale and nothing in the stem hints at a size, so the choice needs the extension service's 100 micron limit for drift-prone droplets.",
+      "revision": "cf808fa59e0bc0e4d0270763523f20710faf0a5b60dff1353dfe6c87274ca49c",
+      "novice": "knowledge",
+      "rule": "Must know the drift-prone droplet size cutoff; 100 and 400 microns both look possible.",
+      "pick": 1,
+      "why": "G"
+    },
+    "PESTICIDE-ENV-036": {
+      "mistakes": {
+        "0": "Thinks droplets settle within minutes in calm air.",
+        "1": "Thinks the drift lasts until the next day's weather.",
+        "2": "Thinks half an hour is enough for all fine spray to land."
+      },
+      "defence": "",
+      "revision": "d9a9b451da4044c992a42fb4000a7f4283c9670b82b47670aff8e93e1b203488",
+      "novice": "knowledge",
+      "rule": "Must know the manual's figure for how long inversion drift can keep moving.",
+      "pick": 2,
+      "why": "G"
+    },
+    "PESTICIDE-ENV-031": {
+      "mistakes": {
+        "0": "Thinks a product inside the plant cannot reach bees, missing nectar and pollen.",
+        "1": "Assumes a disease control product has no effect on any insect stage.",
+        "2": "Thinks a coating buried with the seed can never expose bees."
+      },
+      "defence": "The four options are all real pesticide types in similar short phrases, so the choice needs the manual's point that herbicides are the group unlikely to harm bees directly while fungicides can affect larvae.",
+      "revision": "7f1713d9ade5de056fecad710d7aff2c7fb44b8c694ed6a2c82978f64b8bb9fa",
+      "novice": "knowledge",
+      "rule": "Must know herbicides carry less direct bee toxicity than fungicides as well as insecticides.",
+      "pick": 3,
+      "why": "G"
+    },
+    "PESTICIDE-ENV-049": {
+      "mistakes": {
+        "0": "Does not know green is Very Coarse and takes it for a finer class.",
+        "2": "Thinks blue is one step below Coarse when it is Coarse itself.",
+        "3": "Assumes white stands for a fine mist when it marks Extra Coarse."
+      },
+      "defence": "The options are four single color names with no difference in form, so the hit on yellow needs the droplet-size code, where yellow is Medium and the other three are Coarse or larger.",
+      "revision": "ac3e07a363f7ae6c2a70b7becdadbfce8981c746bb3eef03dcafe7772954f169",
+      "novice": "knowledge",
+      "rule": "Must know the color code: yellow is Medium; blue, green and white are Coarse or larger.",
+      "pick": 1,
+      "why": "G"
+    },
+    "PESTICIDE-ENV-048": {
+      "mistakes": {
+        "1": "Thinks the slow, wide seepage from fields outweighs one local spill.",
+        "2": "Confuses the main surface water problem with the main groundwater one.",
+        "3": "Assumes ponds feed wells directly, so drift is the top risk."
+      },
+      "defence": "",
+      "revision": "d47e3a3babd8743c371b2dc7da2e20434353f1df618c54d8822b8f5742b6e3ac",
+      "novice": "knowledge",
+      "rule": "Must know the manual ranks mixing-site spills above field leaching, which is the tempting guess.",
+      "pick": 1,
+      "why": "G"
+    },
+    "PESTICIDE-ENV-039": {
+      "mistakes": {
+        "0": "Thinks fertilizer salts boost whatever they are mixed with.",
+        "1": "Assumes any second product added to an insecticide raises bee harm, with the herbicide as the usual partner.",
+        "3": "Thinks two products that each seem safe for bees become harmful once mixed."
+      },
+      "defence": "Every option is a two-product pair built from the same few terms, and the key's words are not the most repeated, so the choice needs the specific warning about insecticide with fungicide.",
+      "revision": "c04f9192e5445073755770fae162eba336887be03333d7025b25656b5402c3b1",
+      "novice": "knowledge",
+      "rule": "Must know certain insecticide plus fungicide mixes raise bee toxicity.",
+      "pick": 2,
+      "why": "G"
+    },
+    "PESTICIDE-ENV-033": {
+      "mistakes": {
+        "0": "Thinks herbicides are the main culprit because they are used on pond weeds and nearby land.",
+        "1": "Thinks fungicides rank first because some, such as copper products, are toxic to fish.",
+        "3": "Thinks products made to kill vertebrates are the usual cause of deaths in fish."
+      },
+      "defence": "",
+      "revision": "0b4690c314bf5353fb1b2046189ec87a0c8a3bb5502178c8b11fc939666dc795",
+      "novice": "knowledge",
+      "rule": "Must know insecticides are generally the most toxic to fish.",
+      "pick": 0,
+      "why": "G"
+    },
+    "PESTICIDE-ENV-045": {
+      "mistakes": {
+        "1": "Thinks shore that is bare at low tide counts as land, so the limit is the low tide line.",
+        "2": "Uses the visible wet and dry line on the beach as the legal limit.",
+        "3": "Thinks the limit is set by the farthest point storm water reaches."
+      },
+      "defence": "",
+      "revision": "093515fda04a656cb542357f0d74229d13c3a5df98fe0e2c349d2877f15155e0",
+      "novice": "knowledge",
+      "rule": "One has to know the standard label wording that draws the line at the mean high water mark; the low and high water pair narrows attention to two choices, but nothing in the stem settles which of them it is.",
+      "pick": 0,
+      "why": "K"
+    },
+    "PESTICIDE-ENV-034": {
+      "mistakes": {
+        "0": "Thinks the most visible route, drift onto grazing land, is also the most common.",
+        "2": "Thinks direct treatment of animals is the main source because the pesticide is put on them.",
+        "3": "Gives livestock the secondary poisoning risk of predators and scavengers."
+      },
+      "defence": "",
+      "revision": "ec28b0244ee0deed1f9c955f69a2db1c3b5fa7194c9163787034c958b42f494f",
+      "novice": "knowledge",
+      "rule": "Must know the historically main source of livestock poisoning.",
+      "pick": 3,
+      "why": "G"
+    },
+    "PESTICIDE-ENV-041": {
+      "mistakes": {
+        "0": "Links high acute toxicity with build-up in the body.",
+        "2": "Groups carbamates with old, long-lasting insecticides.",
+        "3": "Assumes synthetic products do not break down and so build up."
+      },
+      "defence": "",
+      "revision": "69fe1751c9cee379bb768fe096ddd7f61e9bfcf4b1ae3ce23c5fe98c6e539102",
+      "novice": "knowledge",
+      "rule": "Must know chlorinated hydrocarbons are the persistent group that accumulates in animals.",
+      "pick": 3,
+      "why": "S"
+    },
+    "PESTICIDE-ENV-035": {
+      "mistakes": {
+        "1": "Thinks sunrise starts the wind at once, before the ground has warmed.",
+        "2": "Thinks evening cooling stirs up wind, when it usually settles the air.",
+        "3": "Thinks cool night air moves more, when it is usually more stable."
+      },
+      "defence": "",
+      "revision": "9e14447a3ad90cb55d33b42f4ac280acd0fdd3e9041adc74ffdc26006fe52189",
+      "novice": "knowledge",
+      "rule": "Must know surface wind usually peaks around midday.",
+      "pick": 2,
+      "why": "G"
+    },
+    "PESTICIDE-STO-049": {
+      "mistakes": {
+        "1": "Thinks any sound, clean container is fine for pesticide.",
+        "2": "Thinks a cracked container turns the product into hazardous waste at once.",
+        "3": "Thinks the bucket is a lasting fix because it stops the leak."
+      },
+      "defence": "",
+      "revision": "5d67fc79c57fd8f92009eb8a8fae8678ed1e09784c2a2e501104d1b158640d16",
+      "novice": "knowledge",
+      "rule": "Must know that using the product promptly on a labeled site is preferred over declaring it hazardous waste, which also looks safe to a beginner.",
+      "pick": 0,
+      "why": "K"
+    },
+    "PESTICIDE-STO-017": {
+      "mistakes": {
+        "1": "Thinks papers should be ranked by hazard, with DANGER products first.",
+        "2": "Thinks papers should follow the route, like delivery paperwork.",
+        "3": "Thinks papers should match how the load is stacked, by container size."
+      },
+      "defence": "",
+      "revision": "77a12d572494dc5c42a9e424811360d4e27bcb954e9e4d0881d6b418d111b13a",
+      "novice": "knowledge",
+      "rule": "Must know the manual's delivery-stop-order advice.",
+      "pick": 1,
+      "why": "S"
+    },
+    "PESTICIDE-STO-026": {
+      "mistakes": {
+        "1": "Confuses the high personal exposure risk of handling concentrate with the stage named for serious accidents.",
+        "2": "Thinks the long time products sit in storage makes that the likeliest stage.",
+        "3": "Thinks leftover and waste pesticide causes the most serious accidents."
+      },
+      "defence": "",
+      "revision": "63cac164f989ab63b95b439949da23a890574c0339f60fb0bbde07779159cdfc",
+      "novice": "knowledge",
+      "rule": "Must know which stage the manual singles out.",
+      "pick": 1,
+      "why": "G"
+    },
+    "PESTICIDE-STO-042": {
+      "mistakes": {
+        "0": "Thinks shaking works only for the common 1 gallon jug.",
+        "1": "Thinks a container much over 2 gallons is too heavy to shake.",
+        "2": "Takes a middle size as the lifting limit, not the manual's 5 gallons."
+      },
+      "defence": "",
+      "revision": "a18a2d41ee2513898216f3f31583a03afb7a4e66458538580157fcfc6ad5f94f",
+      "novice": "knowledge",
+      "rule": "Need the core manual's size cutoff for shaking during triple rinse (5 gallons).",
+      "pick": 2,
+      "why": "G"
+    },
+    "PESTICIDE-STO-060": {
+      "mistakes": {
+        "0": "Confuses Class 3 with Class 8, corrosives.",
+        "1": "Assumes a pesticide's box must carry the poison class, which is 6.1.",
+        "3": "Confuses Class 3 with Division 5.1, oxidizers."
+      },
+      "defence": "All four options have the same form, and a pesticide box points most readers toward poison. Only knowing the DOT class numbers separates 3 from 5, 6 and 8.",
+      "revision": "c9494cb5ee9fa437820cb272688d1cda491315cfe1c8e4d2b321626fcca9ebab",
+      "novice": "knowledge",
+      "rule": "One has to know that DOT hazard class 3 designates flammable liquids.",
+      "pick": 2,
+      "why": "G"
+    },
+    "PESTICIDE-STO-055": {
+      "mistakes": {
+        "0": "Reads the crossed-out W as an environmental warning about waterways.",
+        "1": "Reads it as saying the product is insoluble or will not mix with water.",
+        "3": "Reads it as a drinking water contamination warning."
+      },
+      "defence": "Every option mentions water and three of them are natural readings of a crossed-out W on a pesticide. Choosing C needs knowledge that the fire diamond speaks to firefighters.",
+      "revision": "29c9aa1d777f4ac59261cf7fc43f2e5c0ace4ba025cbfa2ec66434c6b1fdbc9f",
+      "novice": "knowledge",
+      "rule": "One has to know that the struck-through W means water-reactive; keeping the product out of waterways is an equally natural reading of the symbol.",
+      "pick": 2,
+      "why": "G"
+    },
+    "PESTICIDE-STO-027": {
+      "mistakes": {
+        "0": "Gives a 1 the meaning of a 0.",
+        "1": "Gives a 1 the meaning of a 2.",
+        "2": "Reads the scale backward, taking a low number as easy ignition, the meaning of a 3."
+      },
+      "defence": "",
+      "revision": "6c000dd335e83df7768b69f1a2974acdb65f9c50a5d1f0ddf6525e37f76f46d0",
+      "novice": "knowledge",
+      "rule": "Must know the 0 to 4 flammability ratings, in particular what 1 means.",
+      "pick": 1,
+      "why": "G"
+    },
+    "PESTICIDE-STO-058": {
+      "mistakes": {
+        "0": "Thinks engine coolant is the normal choice for any pump.",
+        "1": "Remembers the advice to store nozzle tips in light oil and applies it to the pump.",
+        "2": "Knows salt lowers the freezing point but forgets that it corrodes metal."
+      },
+      "defence": "",
+      "revision": "54bfba013fde757658dab1cce600bd37c545e9e3f843b25c64e73566115d76f5",
+      "novice": "knowledge",
+      "rule": "Must know RV (not automotive) antifreeze is the usual winterizing fluid. Borderline: salt water and diesel drop out easily and camper owners know the rest.",
+      "pick": 3,
+      "why": "K"
+    },
+    "PESTICIDE-STO-032": {
+      "mistakes": {
+        "0": "Thinks the hazard identification section also gives the spill steps.",
+        "1": "Thinks emergency spill action sits with firefighting measures.",
+        "3": "Thinks stability and reactivity covers what to do when product escapes."
+      },
+      "defence": "",
+      "revision": "6e74c1c09b4eb9898bf619212788dce4f7f88a4b25105292f4f71b71fe45f237",
+      "novice": "knowledge",
+      "rule": "Must know SDS numbering: Section 6 is accidental release measures; the four section numbers give no clue.",
+      "pick": 2,
+      "why": "K"
+    },
+    "PESTICIDE-STO-045": {
+      "mistakes": {
+        "0": "Carries over the user's duty to rinse one-way jugs.",
+        "2": "Thinks the company that made or registered the product handles all tank cleaning.",
+        "3": "Thinks whoever hauls the tank must bring it back clean."
+      },
+      "defence": "All four options are short names of parties who handle the tank, and users do have to rinse one-way jugs, so the choice needs the federal split between cleaning before refilling and cleaning before disposal.",
+      "revision": "c65ce84e9cd061fb16be388c4243e35e72913cee9c0157a18e2d913d0d95ea5a",
+      "novice": "knowledge",
+      "rule": "Need the federal refillable-container label wording that cleaning before refilling is the refiller's responsibility; 'the last user' is a plausible rival.",
+      "pick": 1,
+      "why": "G"
+    },
+    "PESTICIDE-STO-031": {
+      "mistakes": {
+        "0": "Thinks equipment outside the dike stays cleaner and easier to reach.",
+        "1": "Puts theft protection ahead of catching drips.",
+        "2": "Thinks transfer gear belongs with the truck that delivers the product."
+      },
+      "defence": "",
+      "revision": "007c24bca95efbd214ec79482bb47f7f7e3e81db69244bbbc4f7f2d75f3915ae",
+      "novice": "knowledge",
+      "rule": "Must know transfer hardware stays within containment; a rack outside the dike is believable.",
+      "pick": 3,
+      "why": "K"
+    },
+    "PESTICIDE-STO-038": {
+      "mistakes": {
+        "0": "Applies the triple-rinse rule for small one-way jugs to a refillable tank.",
+        "2": "Applies the rinse, puncture and landfill route for non-refillable containers.",
+        "3": "Thinks a well-rinsed pesticide tank is safe to reuse for water."
+      },
+      "defence": "The options are full parallel sentences, the longest is wrong, and rinse-and-recycle is the usual rule for pesticide containers. The reader must know that minibulks are refillable dealer tanks.",
+      "revision": "afb7084d602e307f9dad06696f7127adaf3c7614cbaa5c335237654d40ab02df",
+      "novice": "knowledge",
+      "rule": "One has to know that minibulk tanks are returnable, refillable containers, since rinsing and disposal are what a beginner expects for empties.",
+      "pick": 1,
+      "why": "G"
+    },
+    "PESTICIDE-STO-030": {
+      "mistakes": {
+        "1": "Thinks rinsing with water is the normal last step and removes the residue.",
+        "2": "Thinks sealing residue into the concrete makes it safe.",
+        "3": "Thinks the remaining pesticide will simply evaporate."
+      },
+      "defence": "Hosing down is what many people would do to concrete and reads just as naturally, so the choice needs knowing that residue must be neutralized rather than washed off.",
+      "revision": "1fd309ef2a8c96fcd509337e32587f340e3f0d1a6130bb3d9a36bbabb373c617",
+      "novice": "knowledge",
+      "rule": "Must know the manual calls for neutralizing or decontaminating concrete after sweeping rather than hosing it.",
+      "pick": 0,
+      "why": "G"
+    },
+    "PESTICIDE-STO-023": {
+      "mistakes": {
+        "0": "Thinks the pesticide stays right at the surface, so a skim is enough.",
+        "2": "Thinks the whole plow layer must go.",
+        "3": "Pictures the deep excavation used for leaking buried tanks."
+      },
+      "defence": "The options run from shallow to deep, and 10 to 12 inches has the same range form as the answer, so the depth has to be known from the manual's soil spill example.",
+      "revision": "6814366546436a39f09834841a214a82e9ba1a328e5cd101f58613426bb5277b",
+      "novice": "knowledge",
+      "rule": "Must know the manual's soil removal depth of 2 to 3 inches.",
+      "pick": 1,
+      "why": "G"
+    },
+    "PESTICIDE-STO-051": {
+      "mistakes": {
+        "0": "Thinks the gauge, as the delicate instrument, is the part the manual says to bring in.",
+        "2": "Knows freezing water cracks pumps and assumes the pump must come off, not just be drained or protected.",
+        "3": "Thinks the long, exposed boom is the part most likely to be damaged outdoors."
+      },
+      "defence": "All four options are real sprayer parts of similar length, and the stem describes none of them. Freeze damage and fragility point toward the pump or the gauge, so choosing hoses needs the manual's own instruction for outdoor storage. STO-058 asks about antifreeze for the pump and never mentions hoses, so it does not give this answer away.",
+      "revision": "6e30792e34f31ada22a8a1954e440c1107d6462a112e6221e4b8a82a8db5933c",
+      "novice": "knowledge",
+      "rule": "Must know the manual names hoses; pump and gauge are also sensible freeze worries, though a garden-hose analogy helps a little.",
+      "pick": 1,
+      "why": "G"
+    },
+    "PESTICIDE-STO-024": {
+      "mistakes": {
+        "0": "Assumes hauling needs the heavy drum used to overpack damaged or leaking containers.",
+        "1": "Thinks any lidded bucket is adequate secondary containment on the road.",
+        "3": "Thinks airflow to clear fumes matters most in transport."
+      },
+      "defence": "",
+      "revision": "7730494557ac0a40cabdd232b4516a2fc8a0e1eeb3ea6615c35732443b0f8531",
+      "novice": "knowledge",
+      "rule": "Must know which outer container the core manual names for hauling; box, bucket and drum can all be argued by a beginner.",
+      "pick": 0,
+      "why": "S"
+    },
+    "PESTICIDE-APP-001": {
+      "mistakes": {
+        "1": "Thinks a product may be used only on pests named on the label.",
+        "2": "Thinks equipment not named on the label is not allowed.",
+        "3": "Thinks any method the label does not mention is illegal, when federal law bars only prohibited ones."
+      },
+      "defence": "The options are four parallel label items of similar length, and many applicators believe the pest must be listed. Choosing the site needs the federal rule that treats unlisted pests and methods differently from unlisted sites.",
+      "revision": "e491897fe34eb395afc1706583f33a0b59e0aed13f402db1c11984cf28168fd1",
+      "novice": "knowledge",
+      "rule": "One has to know that federal law requires the site to be on the label while an unlisted target pest is allowed; a beginner is likely to pick the pest.",
+      "pick": 0,
+      "why": "G"
+    },
+    "PESTICIDE-APP-028": {
+      "mistakes": {
+        "0": "Thinks a dishwashing-size squirt is enough for a whole sprayer tank.",
+        "1": "Uses roughly an ounce per 10 gallons, a wetting-agent strength and not a cleaning strength.",
+        "3": "Uses 1 ounce or more per gallon, thinking stronger solution cleans better."
+      },
+      "defence": "Four ounce ranges in rising order give no clue to the manual's strength, and the key is neither the largest nor the smallest. The learner must know that a strong cleaning solution for 30 to 40 gallons takes 8 to 16 ounces, not a wetting-agent dose or an ounce or more per gallon.",
+      "revision": "ce3b2e3cae39ab70e5ae5a727ef2050203538b241e4a9292f1269863fa1678f2",
+      "novice": "knowledge",
+      "rule": "Must know the manual's detergent quantity.",
+      "pick": 2,
+      "why": "G"
+    },
+    "PESTICIDE-APP-003": {
+      "mistakes": {
+        "1": "Thinks output per acre rises in step with speed.",
+        "2": "Thinks a steady nozzle flow means a steady rate per acre at any speed.",
+        "3": "Knows faster travel lowers the rate but thinks the drop is smaller than the speed change."
+      },
+      "defence": "The options hold an increase, two decreases and no change, and nothing in their form marks one; choosing halving requires knowing that a fixed nozzle flow spread over twice the ground gives half the volume per acre.",
+      "revision": "ea0ffdadd7d495281c43436406a393ec11cabec49178098c9f08232306fc5b85",
+      "novice": "knowledge",
+      "rule": "Must know application rate varies inversely with speed.",
+      "pick": 0,
+      "why": "G"
+    },
+    "PESTICIDE-APP-004": {
+      "mistakes": {
+        "0": "Thinks rate rises in proportion to spacing, not inversely.",
+        "1": "Thinks unchanged flow and speed mean an unchanged rate and ignores the width covered.",
+        "2": "Thinks spacing has a squared effect, as if both dimensions of the area doubled."
+      },
+      "defence": "",
+      "revision": "0c0ba7d87aa7b5ab25e5d13cabedec3cc1dfc3fd2bc4456dcc0a2bb757eb92c2",
+      "novice": "knowledge",
+      "rule": "Must know rate per area varies inversely with nozzle spacing.",
+      "pick": 1,
+      "why": "G"
+    },
+    "PESTICIDE-APP-035": {
+      "mistakes": {
+        "0": "Divides 1,000 by the 300-square-foot strip and takes the result as pounds, never using the rate.",
+        "1": "Doubles the strip to 600 square feet, for example by counting a pass out and a pass back.",
+        "2": "Divides the 4-pound rate by 0.3 when it should be multiplied."
+      },
+      "defence": "",
+      "revision": "e0f9c77cf75f87f5d034386e16cdd85768d7aad16f30237b7661002a5a90e3e5",
+      "novice": "knowledge",
+      "rule": "One has to compute the strip area of 300 square feet and apply 0.3 of the 4-pound rate to get 1.2 pounds.",
+      "pick": 0,
+      "why": "G"
+    },
+    "PESTICIDE-APP-006": {
+      "mistakes": {
+        "0": "Thinks a worn tip is weak and delivers less.",
+        "2": "Thinks wear spoils only the pattern and leaves output at the rated value.",
+        "3": "Confuses a worn nozzle with a plugged one."
+      },
+      "defence": "",
+      "revision": "6b6e2a20c0360a450cefcce15865d799226a7abc474d52083577e47b7fb088ec",
+      "novice": "knowledge",
+      "rule": "Must know wear enlarges the orifice and raises output, which is not the intuitive guess.",
+      "pick": 0,
+      "why": "G"
+    },
+    "PESTICIDE-APP-007": {
+      "mistakes": {
+        "1": "Uses the rate for 100 gallons as the amount for the whole tank.",
+        "2": "Finds 350 / 100 and forgets to multiply by the 4-pound rate.",
+        "3": "Divides the tank size by the rate, 350 / 4."
+      },
+      "defence": "",
+      "revision": "9d0dbb94bb233294412b61b7cec11364d7cc46d537bad6c5c7a747b07c422a16",
+      "novice": "knowledge",
+      "rule": "Calculation: 3.5 hundreds of gallons times 4 pounds is 14.",
+      "pick": 1,
+      "why": "G"
+    },
+    "PESTICIDE-APP-008": {
+      "mistakes": {
+        "0": "Adds the rate and the acres, 12 + 4.5.",
+        "1": "Divides the rate by the acres, 12 / 4.5.",
+        "2": "Turns 4.5 into nine halves and multiplies by 9 without halving the result."
+      },
+      "defence": "All four values are ordinary gallon figures and none is singled out by its form; 108 is larger and 16.5 and 2.7 look just as exact. To choose 54 a person must know that total spray mix is the per-acre output multiplied by the acres, not added or divided, and then work out 12 x 4.5.",
+      "revision": "285ecfd1f885bdad270ca69255133f8e164fedce3668f7de926c2461609e5fe4",
+      "novice": "knowledge",
+      "rule": "Calculation: 12 gallons per acre times 4.5 acres is 54.",
+      "pick": 3,
+      "why": "G"
+    },
+    "PESTICIDE-APP-009": {
+      "mistakes": {
+        "0": "Adds the rate and the acres, 4 + 6.5.",
+        "1": "Divides the acres by the rate, 6.5 / 4.",
+        "3": "Rounds the area up to 7 acres before multiplying by 4."
+      },
+      "defence": "The key sits beside 28, a close value from rounding the acres up, so the options alone do not separate them. The learner must know that a per-acre product rate is multiplied by the area and must compute 6.5 x 4 without rounding.",
+      "revision": "38a31f658610ca79bc569d63bf770dbb1183a87062598778085b312f00c1bd25",
+      "novice": "knowledge",
+      "rule": "Calculation: 4 times 6.5 is 26 pounds.",
+      "pick": 2,
+      "why": "G"
+    },
+    "PESTICIDE-APP-010": {
+      "mistakes": {
+        "1": "Misplaces the decimal point when dividing 400 by 20.",
+        "2": "Multiplies 400 by 20 when the rate should divide the tank volume.",
+        "3": "Subtracts the rate from the tank volume."
+      },
+      "defence": "",
+      "revision": "4a2aad722874012d63f5373d10cc5e1b5f2d1290e7c4457b8889f7e5502ed82d",
+      "novice": "knowledge",
+      "rule": "It takes the calculation of tank volume divided by application rate, 400 / 20 = 20 acres.",
+      "pick": 1,
+      "why": "S"
+    },
+    "PESTICIDE-APP-011": {
+      "mistakes": {
+        "0": "Remembers the digits of the figure but puts 3 and 4 in the wrong order.",
+        "2": "Remembers the digits but swaps the 3 and the 5.",
+        "3": "Remembers the digits but starts with the 5."
+      },
+      "defence": "",
+      "revision": "554f95ef91d7fb1c8e93ef1348d2193447e71810556f368f009cee1ef09a4515",
+      "novice": "knowledge",
+      "rule": "Must know an acre is 43,560 square feet.",
+      "pick": 1,
+      "why": "K"
+    },
+    "PESTICIDE-APP-012": {
+      "mistakes": {
+        "0": "Divides the 5 sections by the 2-ounce rate when they should be multiplied.",
+        "1": "Adds the 5 sections and the 2 ounces.",
+        "2": "Counts five 1,000-square-foot sections and stops, as if the rate were 1 ounce."
+      },
+      "defence": "",
+      "revision": "d7e05c17e3664bbf9e1b544824f6aeffdadb677ee49ba603f9d1f18fd1e723da",
+      "novice": "knowledge",
+      "rule": "One has to scale 2 ounces per 1,000 square feet by five to get 10 ounces.",
+      "pick": 2,
+      "why": "S"
+    },
+    "PESTICIDE-APP-013": {
+      "mistakes": {
+        "1": "Takes 8 thousand square feet as 8 gallons, using 1 gallon per 1,000 instead of 0.5.",
+        "2": "Halves the 4-gallon result again, or uses 0.25 gallon per 1,000 square feet.",
+        "3": "Divides 8 by 0.5 instead of multiplying."
+      },
+      "defence": "",
+      "revision": "05216b4a0a60c7b09378b8b403144bf4ce1ccba00822c4f9d5d487927453b759",
+      "novice": "knowledge",
+      "rule": "Calculation: 0.5 gallon times 8 is 4 gallons.",
+      "pick": 1,
+      "why": "G"
+    },
+    "PESTICIDE-APP-014": {
+      "mistakes": {
+        "0": "Multiplies the pound of active ingredient by 0.50 and does not divide.",
+        "1": "Treats the product as pure active ingredient.",
+        "3": "Reads the 50 in 50WP as pounds of product per acre."
+      },
+      "defence": "",
+      "revision": "d33f9b0ae88cc40dcb89c3757b570fc8d5269d3032458066387d73d69b6abfde",
+      "novice": "knowledge",
+      "rule": "Calculation: 1 pound divided by 0.50 is 2 pounds.",
+      "pick": 1,
+      "why": "G"
+    },
+    "PESTICIDE-APP-015": {
+      "mistakes": {
+        "0": "Takes a quarter of a gallon to be a pint, mixing up pints and quarts.",
+        "1": "Thinks one pound of active ingredient equals one gallon of product.",
+        "3": "Multiplies by 4 when the step is to divide."
+      },
+      "defence": "",
+      "revision": "5d008e66eaf3b280ed3db429b70eb4b736b2438cb342ea0cb9d070e2d47f5cb0",
+      "novice": "knowledge",
+      "rule": "Calculation: one quarter gallon is 1 quart.",
+      "pick": 0,
+      "why": "G"
+    },
+    "PESTICIDE-APP-016": {
+      "mistakes": {
+        "0": "Thinks forcing more liquid out makes bigger drops.",
+        "1": "Thinks pressure squeezes the fan into a tighter jet.",
+        "3": "Thinks faster droplets go straight to the target and drift less."
+      },
+      "defence": "Finer and coarser droplets are offered as a matched pair in the same words, so form does not show which way pressure works. The learner must know that raising pressure breaks spray into smaller droplets, and that this widens the fan and raises drift.",
+      "revision": "4390fa25993b89a1acc83d95c67b79a8ae54bb0c098eaade19cdbd700128cf96",
+      "novice": "knowledge",
+      "rule": "Must know higher pressure breaks spray into finer droplets.",
+      "pick": 2,
+      "why": "G"
+    },
+    "PESTICIDE-APP-017": {
+      "mistakes": {
+        "1": "Thinks shaking needs half water and half air, not a quarter fill.",
+        "2": "Thinks nearly full is needed to wet every wall and leaves little room to shake.",
+        "3": "Thinks the container must be filled to the top to rinse all surfaces."
+      },
+      "defence": "",
+      "revision": "64b4199fabdaaac14ffaae997a8c505674294d7b85082a19ed0c6ce3d563c3be",
+      "novice": "knowledge",
+      "rule": "Must know the one-quarter fill for triple rinsing.",
+      "pick": 1,
+      "why": "G"
+    },
+    "PESTICIDE-APP-029": {
+      "mistakes": {
+        "0": "Thinks a quick shake-out removes what matters once the flow has stopped.",
+        "2": "Confuses the drain time with the 30-second minimum for pressure rinsing.",
+        "3": "Thinks a full minute is the rule because longer draining is safer."
+      },
+      "defence": "",
+      "revision": "e35cc6348326f41a7b4d58c2750cdd3aab5b9d353d0703935816f2f343f08466",
+      "novice": "knowledge",
+      "rule": "Must know the 30-second drain time.",
+      "pick": 2,
+      "why": "G"
+    },
+    "PESTICIDE-APP-027": {
+      "mistakes": {
+        "0": "Thinks only a little water is needed to wet the first product.",
+        "2": "Thinks the tank should be mostly full so the product is dilute from the start.",
+        "3": "Thinks product is added to a full tank and stirred in."
+      },
+      "defence": "",
+      "revision": "0e2a6118529b964cc49f9e04e78df696a0f9d9cd9429206e44fd6b63fb640f13",
+      "novice": "knowledge",
+      "rule": "Must know the manual's fill level before the first product (one-fifth to one-half).",
+      "pick": 2,
+      "why": "G"
+    },
+    "PESTICIDE-APP-031": {
+      "mistakes": {
+        "0": "Divides 264 feet by 88 and ignores that the run took 45 seconds, not 60.",
+        "2": "Divides 264 by 45 and reads the 5.9 feet per second as mph.",
+        "3": "Doubles the distance, as if the 45 seconds covered a run each way."
+      },
+      "defence": "",
+      "revision": "e0a4c3713dc22b52a1b839cef9bf6d1dc146e6f52cb72caedf4f18f4e9a646a1",
+      "novice": "knowledge",
+      "rule": "Calculation: 264/45 ft per s x 60/88 = 4 mph.",
+      "pick": 2,
+      "why": "G"
+    },
+    "PESTICIDE-APP-034": {
+      "mistakes": {
+        "0": "Reaches 20 pints and labels it gallons.",
+        "1": "Converts 20 pints with four pints to the gallon, mixing up pints and quarts.",
+        "3": "Uses 3 gallons as the per-acre rate and ignores the 0.2 acre: 150 / 3 x 2 / 8 = 12.5."
+      },
+      "defence": "",
+      "revision": "7e87f8803f70fd0dc87a965fcbccd39a032bf8e2b1a79aed954a6283a7faffc4",
+      "novice": "knowledge",
+      "rule": "It takes the calculation of 15 gallons per acre, 10 acres per tank, 20 pints of product, which is 2.5 gallons.",
+      "pick": 1,
+      "why": "K"
+    },
+    "PESTICIDE-APP-036": {
+      "mistakes": {
+        "0": "Thinks gallons per acre rises with speed, so scales 6 mph down by 12/18.",
+        "2": "Adds the 6-gallon difference to the 6 mph speed.",
+        "3": "Sees a one-third cut in rate and raises the speed by one-third."
+      },
+      "defence": "No option is singled out by form; 4 mph is the direct-proportion answer and 8 and 12 come from two other real errors, so 9 needs the knowledge that rate falls as speed rises and the product 6 x 18 stays fixed.",
+      "revision": "d6627f7d7d1eda59780af289940db43dee950ab671c356872e6d88dc2c13d64c",
+      "novice": "knowledge",
+      "rule": "Calculation: rate varies inversely with speed, 6 x 18/12 = 9 mph.",
+      "pick": 1,
+      "why": "G"
+    },
+    "PESTICIDE-APP-033": {
+      "mistakes": {
+        "0": "Takes 2 percent to mean 2 fluid ounces per gallon, 2 x 25 = 50.",
+        "1": "Divides 25 by 2 and reads the result as fluid ounces.",
+        "2": "Finds half a gallon but converts it as a quart, 32 fluid ounces."
+      },
+      "defence": "",
+      "revision": "4d8b5b316ae8444045e58103c48510c2e02074f50babcce8c29b49a2ec2673ab",
+      "novice": "knowledge",
+      "rule": "It takes the calculation 25 gallons x 0.02 x 128 fluid ounces per gallon, which gives 64.",
+      "pick": 2,
+      "why": "S"
+    },
+    "PESTICIDE-APP-032": {
+      "mistakes": {
+        "0": "Uses the shaking time for small containers.",
+        "1": "Thinks 30 seconds is needed in each direction.",
+        "2": "Thinks a large drum needs minutes of rolling because of its size."
+      },
+      "defence": "",
+      "revision": "e9370830f7352b725dd670f5d4b00beafa64e4d54923a3065210190d41c1f7d6",
+      "novice": "knowledge",
+      "rule": "Must know the 30-second rolling time.",
+      "pick": 3,
+      "why": "K"
+    }
+  }
+}

@@ -68,7 +68,7 @@ function pageCopy(variant: ExamConfig) {
     : `covering general topics and ${state} rules`;
   const description = stateOnly
     ? `${bankSize} ${state} ${terms.exam} practice questions with explanations, ${mixed ? `on general notary practice and ${state}'s own notary law` : `written from ${state}'s own notary law`}. Free to start, no account needed.`
-    : `${variant.questionsPerTest} ${state} ${terms.exam} practice questions with explanations, ${coverage}. Free to start, no account needed.`;
+    : `${bankSize} ${state} ${terms.exam} practice questions with explanations, ${coverage}. Free to start, no account needed.`;
   const familyName = getExamById(family)!.name;
   const faqs = stateOnly
     ? [
@@ -271,7 +271,7 @@ export function StateExamLanding({ variant, shots }: { variant: ExamConfig; shot
             subtitle={
               stateOnly
                 ? `${bankSize} questions ${lawPhrase}. Free to start, no account needed.`
-                : `${variant.questionsPerTest} questions ${coverage}. Free to start, no account needed.`
+                : `${bankSize} questions ${coverage}. Free to start, no account needed.`
             }
             shots={shots}
             // A question on this state's own law, from the state version's free sets.
@@ -418,7 +418,7 @@ export function StateExamLanding({ variant, shots }: { variant: ExamConfig; shot
             Ready for the {state} {terms.exam}?
           </h2>
           <p className="text-lg text-gray-600 dark:text-gray-300 mb-10">
-            Start for free. No account required. {stateOnly ? bankSize : variant.questionsPerTest} questions{" "}
+            Start for free. No account required. {bankSize} questions{" "}
             {stateOnly ? lawPhrase : coverage}.
           </p>
           <ExamLandingCTA dashboardHref={dashboardHref} />

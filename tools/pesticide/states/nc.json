@@ -561,12 +561,11 @@
     }
   },
   {
-    "nationalId": "PESTICIDE-LAW-009",
-    "overrides": {
+    "item": {
+      "type": "PESTICIDE",
       "state": "NC",
       "questionId": "PESTNC-LAW-004",
       "category": "pestLaws",
-      "sourceQuestionId": "PESTICIDE-LAW-009",
       "question": "Under the federal rule, which two application types require additional certification?",
       "optionA": "Fumigation and chemigation",
       "optionB": "Fumigation and aerial",
@@ -574,7 +573,8 @@
       "optionD": "Chemigation and granular",
       "correctAnswer": "B",
       "correctIndex": 1,
-      "explanation": "The federal rule asks for additional certification for use of a fumigant and for aerial application."
+      "explanation": "The federal rule asks for additional certification for use of a fumigant and for aerial application.",
+      "sourceQuestionId": "PESTICIDE-LAW-009"
     }
   },
   {
@@ -646,12 +646,11 @@
     }
   },
   {
-    "nationalId": "PESTICIDE-LBL-004",
-    "overrides": {
+    "item": {
+      "type": "PESTICIDE",
       "state": "NC",
       "questionId": "PESTNC-LBL-004",
       "category": "pestLabel",
-      "sourceQuestionId": "PESTICIDE-LBL-004",
       "question": "A label says DANGER but has no POISON and no skull symbol. What hazard put it in Category I?",
       "optionA": "Toxicity when swallowed",
       "optionB": "Toxicity when inhaled",
@@ -659,7 +658,8 @@
       "optionD": "Long-term cancer risk",
       "correctAnswer": "C",
       "correctIndex": 2,
-      "explanation": "POISON and the skull mark Category I products rated on oral, inhalation or dermal toxicity. Skin and eye irritation alone calls for DANGER only."
+      "explanation": "POISON and the skull mark Category I products rated on oral, inhalation or dermal toxicity. Skin and eye irritation alone calls for DANGER only.",
+      "sourceQuestionId": "PESTICIDE-LBL-004"
     }
   },
   {
@@ -680,12 +680,11 @@
     }
   },
   {
-    "nationalId": "PESTICIDE-LBL-006",
-    "overrides": {
+    "item": {
+      "type": "PESTICIDE",
       "state": "NC",
       "questionId": "PESTNC-LBL-006",
       "category": "pestLabel",
-      "sourceQuestionId": "PESTICIDE-LBL-006",
       "question": "A Toxicity Category IV product carries a signal word. Which word must it be?",
       "optionA": "CAUTION",
       "optionB": "NOTICE",
@@ -693,7 +692,8 @@
       "optionD": "ATTENTION",
       "correctAnswer": "A",
       "correctIndex": 0,
-      "explanation": "A Category IV product does not need a signal word. If one is used, it must be CAUTION."
+      "explanation": "A Category IV product does not need a signal word. If one is used, it must be CAUTION.",
+      "sourceQuestionId": "PESTICIDE-LBL-006"
     }
   },
   {
@@ -884,12 +884,11 @@
     }
   },
   {
-    "nationalId": "PESTICIDE-MGT-010",
-    "overrides": {
+    "item": {
+      "type": "PESTICIDE",
       "state": "NC",
       "questionId": "PESTNC-MGT-008",
       "category": "pestMgmt",
-      "sourceQuestionId": "PESTICIDE-MGT-010",
       "question": "Which pest management goal do most pesticide applications have?",
       "optionA": "Suppression",
       "optionB": "Eradication",
@@ -897,7 +896,8 @@
       "optionD": "Exclusion",
       "correctAnswer": "A",
       "correctIndex": 0,
-      "explanation": "Most applications aim at suppression. It lowers the population to a tolerable level and usually does not remove every pest."
+      "explanation": "Most applications aim at suppression. It lowers the population to a tolerable level and usually does not remove every pest.",
+      "sourceQuestionId": "PESTICIDE-MGT-010"
     }
   },
   {
@@ -1088,12 +1088,11 @@
     }
   },
   {
-    "nationalId": "PESTICIDE-HAZ-011",
-    "overrides": {
+    "item": {
+      "type": "PESTICIDE",
       "state": "NC",
       "questionId": "PESTNC-HAZ-004",
       "category": "pestHazard",
-      "sourceQuestionId": "PESTICIDE-HAZ-011",
       "question": "During spray season, how long after the last exposure can a baseline cholinesterase test be done?",
       "optionA": "At least 30 days",
       "optionB": "At least 3 days",
@@ -1101,16 +1100,16 @@
       "optionD": "At least 14 days",
       "correctAnswer": "A",
       "correctIndex": 0,
-      "explanation": "Baseline testing is done when insecticides are not in use or at least 30 days after the latest exposure."
+      "explanation": "Baseline testing is done when insecticides are not in use or at least 30 days after the latest exposure.",
+      "sourceQuestionId": "PESTICIDE-HAZ-011"
     }
   },
   {
-    "nationalId": "PESTICIDE-HAZ-015",
-    "overrides": {
+    "item": {
+      "type": "PESTICIDE",
       "state": "NC",
       "questionId": "PESTNC-HAZ-005",
       "category": "pestHazard",
-      "sourceQuestionId": "PESTICIDE-HAZ-015",
       "question": "Pesticide splashes into an eye. For how long does the national core manual say to rinse it?",
       "optionA": "5 minutes",
       "optionB": "15 minutes",
@@ -1118,7 +1117,8 @@
       "optionD": "30 minutes",
       "correctAnswer": "B",
       "correctIndex": 1,
-      "explanation": "Rinse the eye continuously for 15 minutes, washing it gently with clean water."
+      "explanation": "Rinse the eye continuously for 15 minutes, washing it gently with clean water.",
+      "sourceQuestionId": "PESTICIDE-HAZ-015"
     }
   },
   {
@@ -1156,12 +1156,11 @@
     }
   },
   {
-    "nationalId": "PESTICIDE-HAZ-002",
-    "overrides": {
+    "item": {
+      "type": "PESTICIDE",
       "state": "NC",
       "questionId": "PESTNC-HAZ-008",
       "category": "pestHazard",
-      "sourceQuestionId": "PESTICIDE-HAZ-002",
       "question": "Acute effects of a pesticide usually appear within what time after exposure?",
       "optionA": "24 hours",
       "optionB": "72 hours",
@@ -1169,7 +1168,8 @@
       "optionD": "30 days",
       "correctAnswer": "A",
       "correctIndex": 0,
-      "explanation": "Acute effects occur shortly after exposure, usually within 24 hours. Chronic effects come from small, repeated doses over time."
+      "explanation": "Acute effects occur shortly after exposure, usually within 24 hours. Chronic effects come from small, repeated doses over time.",
+      "sourceQuestionId": "PESTICIDE-HAZ-002"
     }
   },
   {
@@ -1207,12 +1207,11 @@
     }
   },
   {
-    "nationalId": "PESTICIDE-PPE-007",
-    "overrides": {
+    "item": {
+      "type": "PESTICIDE",
       "state": "NC",
       "questionId": "PESTNC-PPE-001",
       "category": "pestPpe",
-      "sourceQuestionId": "PESTICIDE-PPE-007",
       "question": "What decides which chemical-resistant glove material a pesticide label calls for?",
       "optionA": "The signal word on the label",
       "optionB": "The active ingredient's toxicity",
@@ -1220,7 +1219,8 @@
       "optionD": "The solvent in the product",
       "correctAnswer": "D",
       "correctIndex": 3,
-      "explanation": "The solvent in the formulation determines the glove type. With the wrong type, the glove may degrade quickly."
+      "explanation": "The solvent in the formulation determines the glove type. With the wrong type, the glove may degrade quickly.",
+      "sourceQuestionId": "PESTICIDE-PPE-007"
     }
   },
   {
@@ -1258,12 +1258,11 @@
     }
   },
   {
-    "nationalId": "PESTICIDE-PPE-004",
-    "overrides": {
+    "item": {
+      "type": "PESTICIDE",
       "state": "NC",
       "questionId": "PESTNC-PPE-004",
       "category": "pestPpe",
-      "sourceQuestionId": "PESTICIDE-PPE-004",
       "question": "You are spraying above your head. How should gloves and sleeves be worn?",
       "optionA": "Gloves outside sleeves, cuffs folded down",
       "optionB": "Gloves inside sleeves, sleeves taped shut",
@@ -1271,7 +1270,8 @@
       "optionD": "Gloves inside sleeves, sleeves left loose",
       "correctAnswer": "C",
       "correctIndex": 2,
-      "explanation": "Overhead, gloves go outside the sleeves with the cuff folded up 1 or 2 inches. When hands are mostly lowered, sleeves go over the gloves."
+      "explanation": "Overhead, gloves go outside the sleeves with the cuff folded up 1 or 2 inches. When hands are mostly lowered, sleeves go over the gloves.",
+      "sourceQuestionId": "PESTICIDE-PPE-004"
     }
   },
   {
@@ -1411,12 +1411,11 @@
     }
   },
   {
-    "nationalId": "PESTICIDE-ENV-013",
-    "overrides": {
+    "item": {
+      "type": "PESTICIDE",
       "state": "NC",
       "questionId": "PESTNC-ENV-006",
       "category": "pestEnv",
-      "sourceQuestionId": "PESTICIDE-ENV-013",
       "question": "A pesticide has a half-life of 20 days. How much of it is left after 60 days?",
       "optionA": "25%",
       "optionB": "33.3%",
@@ -1424,7 +1423,8 @@
       "optionD": "12.5%",
       "correctAnswer": "D",
       "correctIndex": 3,
-      "explanation": "The amount falls by half every 20 days. After three half-lives, 12.5% is left."
+      "explanation": "The amount falls by half every 20 days. After three half-lives, 12.5% is left.",
+      "sourceQuestionId": "PESTICIDE-ENV-013"
     }
   },
   {
@@ -1496,12 +1496,11 @@
     }
   },
   {
-    "nationalId": "PESTICIDE-STO-011",
-    "overrides": {
+    "item": {
+      "type": "PESTICIDE",
       "state": "NC",
       "questionId": "PESTNC-STO-002",
       "category": "pestStore",
-      "sourceQuestionId": "PESTICIDE-STO-011",
       "question": "What is the correct order of the three steps for a pesticide spill?",
       "optionA": "Control, contain, clean up",
       "optionB": "Contain, control, clean up",
@@ -1509,7 +1508,8 @@
       "optionD": "Contain, clean up, control",
       "correctAnswer": "A",
       "correctIndex": 0,
-      "explanation": "Control the leak at its source, keep the spill from spreading, then clean it up."
+      "explanation": "Control the leak at its source, keep the spill from spreading, then clean it up.",
+      "sourceQuestionId": "PESTICIDE-STO-011"
     }
   },
   {

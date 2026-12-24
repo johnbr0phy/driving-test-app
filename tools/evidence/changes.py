@@ -16,33 +16,46 @@ UNIVERSAL = "data/universal/"
 READ = ("question", "optionA", "optionB", "optionC", "optionD", "correctAnswer", "explanation")
 
 
-def universal_ids(root, name, banks_known):
-    """Questions a state version's bank adds by reference (lib/stateUniversal.ts), by the bank
-    that holds them. Adding one to a state needs the same evidence as copying its text would.
-    A list over several sibling banks is reviewed with their text: a reworded question makes
-    its review stale, and a removed one fails here."""
-    book = json.loads((root / name).read_text(encoding="utf-8"))
+def universal_selection(book, name, banks_known, read_bank):
+    """Resolve every listed ID and fingerprint the exact text reviewed for the state."""
     ids = [qid for group in book["categories"].values() for qid in group]
     require(ids and len(set(ids)) == len(ids), f"{name}: empty list or repeated question")
-    several = isinstance(book["bank"], list)
-    sources = book["bank"] if several else [book["bank"]]
+    sources = book["bank"] if isinstance(book["bank"], list) else [book["bank"]]
+    by_bank = {}
+    text = {}
     for bank in sources:
         require(bank in banks_known, f"{name}: unknown bank {bank}")
-    by_bank = {book["bank"]: set(ids)} if not several else {}
-    current = digest(book["categories"])
-    if several:
-        text = {}
-        for bank in sources:
-            rows = {q["questionId"]: q for q in json.loads((root / bank).read_text(encoding="utf-8"))}
-            by_bank[bank] = rows.keys() & set(ids)
-            require(by_bank[bank], f"{name}: no listed question comes from {bank}")
-            text.update((qid, [rows[qid].get(field) for field in READ]) for qid in by_bank[bank])
-        require(len(text) == len(ids) == sum(map(len, by_bank.values())),
-                f"{name}: a state's list names questions missing from its banks: {sorted(set(ids) - text.keys())}")
-        current = digest(dict(categories=book["categories"], questions=text))
+        rows = {q["questionId"]: q for q in read_bank(bank)}
+        by_bank[bank] = rows.keys() & set(ids)
+        require(by_bank[bank], f"{name}: no listed question comes from {bank}")
+        text.update((qid, [rows[qid].get(field) for field in READ]) for qid in by_bank[bank])
+    require(len(text) == len(ids) == sum(map(len, by_bank.values())),
+            f"{name}: a state's list names questions missing from its banks: {sorted(set(ids) - text.keys())}")
+    return by_bank, digest(dict(categories=book["categories"], questions=text))
+
+
+def universal_ids(root, name, banks_known, legacy_base=None):
+    """Adding a question by reference requires the evidence of its source bank.
+    Every state-fit review now covers the listed text, even for one national
+    bank. An old category-only review is accepted only for the same review and
+    selection in the trusted base, with exactly the same listed text.
+    """
+    book = json.loads((root / name).read_text(encoding="utf-8"))
+    by_bank, current = universal_selection(
+        book, name, banks_known, lambda bank: json.loads((root / bank).read_text(encoding="utf-8")))
     review = book.get("review")
-    reviewed = (isinstance(review, dict) and review.get("reader") and review.get("date")
-                and review.get("list") == current)
+    has_review = isinstance(review, dict) and review.get("reader") and review.get("date")
+    reviewed = has_review and review.get("list") == current
+    if (not reviewed and has_review and legacy_base and isinstance(book["bank"], str)
+            and review.get("list") == digest(book["categories"])):
+        # The old review did not bind question text. Never grant it to a new list
+        # or changed review, and never rewrite an existing review to claim a new read.
+        base_paths, read_base = legacy_base
+        if name in base_paths and book["bank"] in base_paths:
+            previous = read_base(name)
+            if all(book.get(key) == previous.get(key) for key in ("exam", "bank", "categories", "review")):
+                _, prior_digest = universal_selection(previous, name, base_paths, read_base)
+                reviewed = current == prior_digest
     if not reviewed:
         print(f"{name}: no independent state-fit review of the current list ({current})")
     return by_bank, bool(reviewed)
@@ -77,9 +90,11 @@ def gate(root, base, allow_unreachable=False):
     for file in sorted((root / UNIVERSAL).glob("*.json")):
         name = file.relative_to(root).as_posix()
         bank = json.loads(file.read_text(encoding="utf-8"))["bank"]
-        if name not in changed and not (isinstance(bank, list) and changed & set(bank)):
+        sources = bank if isinstance(bank, list) else [bank]
+        if name not in changed and not changed.intersection(sources):
             continue
-        by_bank, reviewed = universal_ids(root, name, paths)
+        by_bank, reviewed = universal_ids(
+            root, name, paths, legacy_base=(prior, lambda path: json.loads(git("cat-file", "blob", f"{base}:{path}"))))
         lists_reviewed &= reviewed
         if name not in changed:
             continue  # its banks changed, and their own changed questions are checked below

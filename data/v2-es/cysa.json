@@ -411,7 +411,7 @@
    "explanation": "Burp Suite es un proxy de interceptación que permite pausar, editar y volver a enviar solicitudes HTTP. Nikto analiza servidores web para buscar archivos conocidos y configuraciones incorrectas, pero no actúa como proxy de tráfico."
   },
   "CYSA-T1-043": {
-   "stem": "Un registro del servidor web muestra esta petición:\n$\\begin{array}{l}\\texttt{GET /products?id=12\\%27\\%20OR\\%20\\%271\\%27\\%3D\\%271 HTTP/1.1}\\end{array}$$\n¿Qué ataque es este, y cuál es la mejor solución?",
+   "stem": "Un registro del servidor web muestra esta petición:\n$$\\begin{array}{l}\\texttt{GET /products?id=12\\%27\\%20OR\\%20\\%271\\%27\\%3D\\%271 HTTP/1.1}\\end{array}$$\n¿Qué ataque es este, y cuál es la mejor solución?",
    "options": [
     "Script entre sitios (XSS); codificación de salida",
     "Falsificación de solicitudes entre sitios; tokens antifalsificación",
@@ -1280,7 +1280,7 @@
    "explanation": "ZAP es un proxy web y escáner dinámico de código abierto con rastreo, análisis activo y automatización para canalizaciones. Nessus es un escáner general de vulnerabilidades de red y Prowler audita cuentas de nube."
   },
   "CYSA-T2-043": {
-   "stem": "Un registro del servidor web muestra esta petición:\n$\\begin{array}{l}\\texttt{GET /download?file=..\\%2F..\\%2F..\\%2Fetc\\%2Fpasswd HTTP/1.1}\\end{array}$$\n¿Qué ataque se está intentando?",
+   "stem": "Un registro del servidor web muestra esta petición:\n$$\\begin{array}{l}\\texttt{GET /download?file=..\\%2F..\\%2F..\\%2Fetc\\%2Fpasswd HTTP/1.1}\\end{array}$$\n¿Qué ataque se está intentando?",
    "options": [
     "Inclusión remota de archivos",
     "Recorrido de rutas (path traversal)",

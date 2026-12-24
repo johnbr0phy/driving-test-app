@@ -329,197 +329,197 @@
    "explanation": "Azure Event Hubs ingiere grandes secuencias de eventos, entregando eventos en orden dentro de una partición con entrega al menos una vez."
   },
   "DP900-T1-033": {
-   "stem": "En Cosmos DB, ¿a qué nivel se encuentra la clave de partición y el conjunto de rendimiento?",
+   "stem": "En Cosmos DB, ¿en qué nivel se configuran la clave de partición y la capacidad de procesamiento?",
    "options": [
     "Cuenta",
-    "Tema",
+    "Elemento",
     "Región",
     "Contenedor"
    ],
-   "explanation": "El contenedor es la unidad de almacenamiento y escalado, donde se establece la clave de la partición, la póliza de rendimiento e indexación."
+   "explanation": "El contenedor es la unidad de almacenamiento y escalado, donde se configuran la clave de partición, la capacidad de procesamiento y la política de indexación. Los elementos residen dentro de los contenedores."
   },
   "DP900-T1-034": {
    "stem": "¿Qué dos categorías amplias de almacén de datos son de uso común?",
    "options": [
-    "Caliente y fresco",
+    "Niveles de acceso Hot y Cool",
     "Almacenes de archivos y bases de datos",
-    "Mensajes y colas",
-    "Cuadros y opiniones"
+    "Colas de mensajes y cachés",
+    "Tablas y vistas"
    ],
-   "explanation": "Los datos se guardan generalmente como archivos en una tienda de archivos o como registros en una base de datos. Las tablas y las vistas son objetos dentro de una base de datos relacional, no categorías de almacén."
+   "explanation": "Los datos suelen conservarse como archivos en un almacén de archivos o como registros en una base de datos. Las tablas y vistas son objetos dentro de una base de datos relacional, no categorías de almacenes."
   },
   "DP900-T1-035": {
    "stem": "En Azure Table Storage, ¿cuáles dos valores juntos identifican una fila única?",
    "options": [
-    "Llavero de la marca y la fila",
-    "llave de partición y llave de fila",
-    "Clave primaria y clave exterior",
-    "Nombre de contenedor y bloque"
+    "Marca de tiempo y clave de fila",
+    "Clave de partición y clave de fila",
+    "Clave primaria y clave externa",
+    "Contenedor y nombre de blob"
    ],
-   "explanation": "Cada fila de almacenamiento de tablas se identifica por su clave de partición más su tecla de fila. Una columna de timetamp registra el último cambio pero no es parte de la clave."
+   "explanation": "Cada fila de Table Storage se identifica mediante la combinación de su clave de partición y su clave de fila. Una columna de marca de tiempo registra el último cambio, pero no forma parte de la clave."
   },
   "DP900-T1-036": {
-   "stem": "Para cada declaración sobre las tiendas de datos analíticos, seleccione Sí si es verdad o No si es falso:",
+   "stem": "Para cada afirmación sobre almacenes de datos analíticos, selecciona Sí si es verdadera o No si es falsa:",
    "rows": [
-    "Un lago de datos aplica el esquema cuando se leen los datos.",
-    "Un almacén de datos es principalmente una tienda de archivos no estructurados.",
-    "Un Lakehouse Fabric obtiene un endpoint de analítica SQL automáticamente."
+    "Un lago de datos aplica el esquema al leer los datos.",
+    "Un almacén de datos es principalmente un almacén de archivos sin estructura.",
+    "Un Lakehouse de Fabric obtiene automáticamente un punto de conexión de análisis SQL."
    ],
    "columns": [
     "Sí",
     "No"
    ],
-   "explanation": "Un lago de datos es una tienda de archivos con esquema-on-read. Un almacén de datos es relacional. Un Lakehouse Fabric crea automáticamente un punto final de análisis SQL sobre sus tablas Delta."
+   "explanation": "Un lago de datos es un almacén de archivos con esquema en lectura. Un almacén de datos es relacional. Un Lakehouse de Fabric crea automáticamente un punto de conexión de análisis SQL para sus tablas Delta."
   },
   "DP900-T1-037": {
-   "stem": "Coincide cada tarea con el papel que normalmente lo hace:",
+   "stem": "Relaciona cada tarea con el rol que habitualmente la realiza:",
    "rows": [
-    "Restaurar una base de datos después de un fracaso",
-    "Construir un proceso que limpie los datos de origen",
-    "Diseño de un panel de tendencias de ventas"
+    "Restaurar una base de datos tras un fallo",
+    "Crear una canalización que limpie los datos de origen",
+    "Diseñar un panel de tendencias de ventas"
    ],
    "columns": [
     "Ingeniero de datos",
     "Analista de datos",
     "Administrador de bases de datos"
    ],
-   "explanation": "Los administradores de bases de datos manejan copias de seguridad, recuperación, disponibilidad y permisos. Los ingenieros de datos construyen canalizaciones de ingestión y transformación."
+   "explanation": "Los administradores de bases de datos gestionan las copias de seguridad, la recuperación, la disponibilidad y los permisos. Los ingenieros de datos construyen canalizaciones de ingesta y transformación. Los analistas de datos exploran los datos y crean informes y visualizaciones."
   },
   "DP900-T1-038": {
-   "stem": "Una tabla de pedidos sostiene un CustomerID que apunta a la tabla de clientes. ¿Qué es CustomerID en pedidos?",
+   "stem": "Una tabla Pedidos contiene un CustomerID que apunta a la tabla Clientes. ¿Qué es CustomerID en Pedidos?",
    "options": [
-    "Una llave compuesta",
-    "Una llave extranjera",
+    "Una clave compuesta",
+    "Una clave externa",
     "Una vista",
     "Una clave primaria"
    ],
-   "explanation": "Una llave extranjera en una tabla hace referencia a la clave principal de una tabla relacionada, que vincula una orden al cliente que la puso."
+   "explanation": "Una clave externa de una tabla hace referencia a la clave primaria de una tabla relacionada, lo que vincula un pedido al cliente que lo realizó."
   },
   "DP900-T1-039": {
-   "stem": "Para cada declaración sobre la familia Azure SQL, seleccione Sí si es verdad o No si es falso:",
+   "stem": "Para cada afirmación sobre la familia Azure SQL, selecciona Sí si es verdadera o No si es falsa:",
    "rows": [
-    "Azure SQL Database es plataforma como servicio.",
-    "En Azure SQL Managed Instance usted mismo remplaza el sistema operativo.",
-    "Las tres opciones Azure SQL utilizan el motor SQL Server."
+    "Azure SQL Database es una plataforma como servicio.",
+    "En Azure SQL Managed Instance el cliente aplica los parches del sistema operativo.",
+    "Las tres opciones de Azure SQL utilizan el motor SQL Server."
    ],
    "columns": [
     "Sí",
     "No"
    ],
-   "explanation": "SQL Database y Gestioned Instance son PaaS, por lo que Microsoft parche el OS y SQL Server. Toda la familia está construida en el motor de base de datos SQL Server."
+   "explanation": "SQL Database y Managed Instance son PaaS, por lo que Microsoft aplica los parches del sistema operativo y SQL Server. Toda la familia se basa en el motor de bases de datos SQL Server."
   },
   "DP900-T1-040": {
    "stem": "¿Qué visual muestra si dos medidas, como el gasto de anuncios y las ventas, están relacionadas?",
    "options": [
-    "Cuadro",
-    "Gráfico de piezas",
+    "Tabla",
+    "Gráfico circular",
     "Gráfico de columnas",
-    "Parcela de ladrillo"
+    "Gráfico de dispersión"
    ],
-   "explanation": "Una trama de dispersión compara dos medidas numéricas y muestra una relación o correlación entre ellas."
+   "explanation": "Un gráfico de dispersión compara dos medidas numéricas y muestra una relación o correlación entre ellas."
   },
   "DP900-T1-041": {
-   "stem": "Un equipo necesita una tienda para millones de fotos de productos que las aplicaciones buscan sobre HTTP. ¿Qué servicio Azure encaja?",
+   "stem": "Un equipo necesita un almacén para millones de fotos de productos que las aplicaciones recuperan mediante HTTP. ¿Qué servicio de Azure es adecuado?",
    "options": [
     "Azure Cosmos DB for Gremlin",
     "Azure Table Storage",
     "Azure Blob Storage",
     "Azure SQL Database"
    ],
-   "explanation": "Blob Storage contiene objetos binarios no estructurados como imágenes, vídeos y documentos. Table Storage mantiene entidades de valor clave, no archivos binarios grandes."
+   "explanation": "Blob Storage almacena objetos binarios no estructurados, como imágenes, videos y documentos. Table Storage conserva entidades de clave-valor, no archivos binarios grandes."
   },
   "DP900-T1-042": {
-   "stem": "En Fabric Real-Time Intelligence, ¿qué artículo almacena datos de transmisión en bases de datos KQL para consultas rápidas?",
+   "stem": "En Fabric Real-Time Intelligence, ¿qué elemento almacena datos de streaming en bases de datos KQL para consultas rápidas?",
    "options": [
-    "Flujo de datos Gen2",
+    "Dataflow Gen2",
     "Eventstream",
-    "Activador",
-    "Casa de eventos"
+    "Activator",
+    "Eventhouse"
    ],
-   "explanation": "Un hostal de eventos alberga bases de datos KQL para consultas de datos de secuencias de secuencias y de tiempo. Un eventostream captura y recorre los eventos, y Activator activa acciones."
+   "explanation": "Un Eventhouse aloja bases de datos KQL para consultar flujos de datos y series temporales. Un Eventstream captura y enruta eventos y Activator desencadena acciones."
   },
   "DP900-T1-043": {
-   "stem": "Coincide cada modelo de datos con la API de Cosmos DB construida para ella:",
+   "stem": "Relaciona cada modelo de datos con la API de Cosmos DB diseñada para él:",
    "rows": [
-    "Nodos y bordes",
-    "Familias de columna",
-    "Documentos de JSON"
+    "Nodos y aristas",
+    "Familias de columnas",
+    "Documentos JSON"
    ],
    "columns": [
     "Apache Gremlin",
     "NoSQL",
     "Apache Cassandra"
    ],
-   "explanation": "La API de Gremlin almacena gráficos de vertices y bordes, los datos de columnas de Cassandra API y las tiendas nativas de API de NoSQL JSON."
+   "explanation": "La API de Gremlin almacena grafos de vértices y aristas, la API de Cassandra almacena datos organizados en familias de columnas y la API nativa de NoSQL almacena documentos JSON."
   },
   "DP900-T1-044": {
-   "stem": "Para cada declaración sobre Azure Data Lake Storage Gen2, seleccione Sí si es verdad o No si es falso:",
+   "stem": "Para cada afirmación sobre Azure Data Lake Storage Gen2, selecciona Sí si es verdadera o No si es falsa:",
    "rows": [
-    "Está habilitado girando en el espacio jerárquico de nombres.",
-    "Soporta listas de control de acceso al estilo POSIX en carpetas.",
-    "Una vez habilitado, el espacio jerárquico de nombres puede ser apagado de nuevo."
+    "Se habilita mediante la activación del espacio de nombres jerárquico.",
+    "Admite listas de control de acceso de tipo POSIX en carpetas.",
+    "Una vez habilitado, el espacio de nombres jerárquico puede volver a desactivarse."
    ],
    "columns": [
     "Sí",
     "No"
    ],
-   "explanation": "Data Lake Storage Gen2 es Blob Storage con un espacio de nombres jerárquico, que añade carpetas y POSIX ACLs. Actualizar una cuenta a ella es de una sola dirección."
+   "explanation": "Data Lake Storage Gen2 es Blob Storage con un espacio de nombres jerárquico, que agrega carpetas y ACL de POSIX. La actualización de una cuenta para habilitarlo es irreversible."
   },
   "DP900-T1-045": {
-   "stem": "En una arquitectura medallón, ¿qué capa contiene datos brutos exactamente como llegó de sistemas de origen?",
+   "stem": "En una arquitectura de medallón, ¿qué capa conserva los datos sin procesar exactamente como llegaron de los sistemas de origen?",
    "options": [
     "Oro",
     "Bronce",
     "Plata",
     "Platino"
    ],
-   "explanation": "El bronce mantiene los datos ingeridos sin cambios para que pueda ser reprocesado. Silver mantiene datos limpios, conformados y oro contiene datos agregados, listos para el negocio."
+   "explanation": "La capa de bronce conserva los datos ingeridos sin procesar ni modificar para que puedan reprocesarse. La de plata contiene datos limpios y normalizados, y la de oro contiene datos agregados preparados para el negocio."
   },
   "DP900-T1-046": {
-   "stem": "Un administrador maneja un UPDATE sin cláusula WHERE. ¿Qué pasa?",
+   "stem": "Un administrador ejecuta un UPDATE sin cláusula WHERE. ¿Qué ocurre?",
    "options": [
-    "Sólo cambia la primera fila",
-    "La base de datos le pide que confirme",
-    "La declaración es rechazada",
-    "Cada fila en la tabla cambia"
+    "Solo cambia la primera fila",
+    "La base de datos solicita confirmación",
+    "Se rechaza la instrucción",
+    "Cambian todas las filas de la tabla"
    ],
-   "explanation": "UPDATE, DELETE y SELECT se aplican a cada fila a menos que una cláusula WHERE los filtra, y SQL no pide confirmación."
+   "explanation": "UPDATE, DELETE y SELECT se aplican a todas las filas a menos que una cláusula WHERE las filtre, y SQL no solicita confirmación."
   },
   "DP900-T1-047": {
-   "stem": "¿Dónde administra reglas de firewall, logins y auditorías para un grupo de bases de datos Azure SQL?",
+   "stem": "¿Dónde se administran las reglas de firewall, los inicios de sesión y la auditoría de un grupo de bases de datos Azure SQL?",
    "options": [
     "El bloqueo de recursos",
     "Cada tabla",
     "El servidor lógico",
     "La cuenta de almacenamiento"
    ],
-   "explanation": "Un servidor lógico de Azure SQL Database es el punto central de administración de sus bases de datos, logins, reglas de cortafuegos, reglas de auditoría y grupos de failover."
+   "explanation": "Un servidor lógico de Azure SQL Database es el punto de administración central de sus bases de datos, inicios de sesión, reglas de firewall y auditoría, y grupos de conmutación por error."
   },
   "DP900-T1-048": {
-   "stem": "Para cada declaración sobre Power BI, seleccione Sí si es verdad o No si es falso:",
+   "stem": "Para cada afirmación sobre Power BI, selecciona Sí si es verdadera o No si es falsa:",
    "rows": [
-    "Los informes se publican desde el Escritorio hasta el servicio Power BI para compartir.",
+    "Los informes se publican desde Power BI Desktop en el servicio Power BI para compartirlos.",
     "El servicio Power BI puede programar actualizaciones de datos.",
-    "Los informes sólo pueden ser vistos en Power BI Desktop."
+    "Los informes solo se pueden ver en Power BI Desktop."
    ],
    "columns": [
     "Sí",
     "No"
    ],
-   "explanation": "Los autores publican desde el Escritorio al servicio Power BI, que programa actualizaciones y comparte informes, paneles y aplicaciones. La gente los ve en un navegador o en la aplicación del teléfono también."
+   "explanation": "Los autores publican desde Power BI Desktop en el servicio Power BI, que programa actualizaciones y permite compartir informes, paneles y aplicaciones. Los usuarios también pueden verlos en un navegador o en la aplicación móvil."
   },
   "DP900-T1-049": {
-   "stem": "Para cada declaración sobre formatos de archivo, seleccione Sí si es verdad o No si es falso:",
+   "stem": "Para cada afirmación sobre formatos de archivo, selecciona Sí si es verdadera o No si es falsa:",
    "rows": [
-    "CSV es legible por personas sin software especial.",
+    "El formato CSV es legible por personas sin software especial.",
     "Avro es un formato basado en columnas.",
-    "XML utiliza etiquetas en los soportes de ángulo para marcar elementos."
+    "XML utiliza etiquetas entre corchetes angulares para marcar elementos."
    ],
    "columns": [
     "Sí",
     "No"
    ],
-   "explanation": "CSV es texto claro que las personas y muchas herramientas pueden leer. Avro está basado en fila, con un encabezado JSON que describe los registros binarios. Marcas XML elementos y atributos con etiquetas en los soportes de ángulo."
+   "explanation": "CSV es texto sin formato que pueden leer personas y muchas herramientas. Avro se basa en filas y tiene un encabezado JSON que describe los registros binarios. XML marca elementos y atributos mediante etiquetas entre corchetes angulares."
   },
   "DP900-T1-050": {
    "stem": "¿Qué dos elementos de Fabric almacenan datos que puede consultar con SQL? (Elija dos.)",
@@ -529,17 +529,17 @@
     "Fabric Lakehouse",
     "Fabric Warehouse"
    ],
-   "explanation": "Un almacén de Fabric es un almacén relacional que se ha buscado con T-SQL, y un Lakehouse expone sus tablas Delta a través de un endpoint de analítica SQL. Eventstreams y procesos mueven datos en lugar de almacenarlo."
+   "explanation": "Un Fabric Warehouse es un almacén relacional que se consulta con T-SQL, y un Lakehouse expone sus tablas Delta mediante un punto de conexión de análisis SQL. Los Eventstreams y las canalizaciones mueven datos en lugar de almacenarlos."
   },
   "DP900-T2-001": {
-   "stem": "Un equipo de Fabric quiere una transformación de datos de código bajo con Power Query. ¿Qué artículo encaja?",
+   "stem": "Un equipo de Fabric quiere realizar transformaciones de datos con poco código mediante Power Query. ¿Qué elemento es adecuado?",
    "options": [
-    "Flujo de datos Gen2",
-    "Cuaderno",
-    "Casa de eventos",
-    "Fin de endpoint de análisis SQL"
+    "Dataflow Gen2",
+    "Cuaderno (Notebook)",
+    "Eventhouse",
+    "Punto de conexión de análisis SQL"
    ],
-   "explanation": "Los flujos de datos Gen2 son transformaciones de código bajo construidas con Power Query. Los cuadernos proporcionan el primer control de código con Spark."
+   "explanation": "Los Dataflows Gen2 son transformaciones con poco código creadas mediante Power Query. Los cuadernos proporcionan control basado principalmente en código mediante Spark."
   },
   "DP900-T2-002": {
    "stem": "Una firma mantiene miles de contratos PDF escaneados. ¿Cómo se clasifican estos datos generalmente?",
@@ -547,7 +547,7 @@
     "No estructurados",
     "Estructurados",
     "Semiestructurados",
-    "Relación"
+    "Relacionales"
    ],
    "explanation": "Documentos, imágenes, audio, vídeo y otros archivos binarios no tienen estructura específica de campo, por lo que no están estructurados. CSV y tablas están estructuradas, y JSON está semiestructurado."
   },

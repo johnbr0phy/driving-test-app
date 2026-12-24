@@ -53,3 +53,7 @@ The agency's copy of the Pesticide Use and Application Act (O.C.G.A. 2-7-90 onwa
 ## Sources and state mapping
 
 The [item references](../../tools/pesticide/states/pesticide-ga/sources.md) list the source of each question. Of 100 practice questions, 13 use national sources with state-specific overrides and 87 are new. The [editable rows](../../tools/pesticide/states/ga.json) identify the original items. Rebuild with `python3 -I tools/statefamily/build.py pesticide`.
+
+## Questions added from the national bank
+
+`data/universal/pesticide-ga.json` lists 100 questions of `data/pesticide-applicator-questions.json` by ID, which brings the practice bank to 200. The full-length practice exam keeps its 100 questions: the added ones are in the training sets and in two extra tests of 50. They are spread over the nine shared topics in proportion to this form's own split, as far as the questions that fit Georgia allow. The file also names the 100 national questions left out and why (13 already adapted here, 10 that repeat a Georgia question, 6 close to one, 1 corrected after the read, 27 of the easiest, 43 not read for this state). The independent state-fit review of the list is recorded in its `review` field; while that is null the list is unreviewed.

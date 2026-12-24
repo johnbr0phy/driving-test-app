@@ -51,3 +51,7 @@ of each question. Of 100 practice questions, 18 use national questions with Virg
 overrides and 82 are new. The [editable rows](../../tools/pesticide/states/va.json) identify
 the source of each inherited item. Rebuild with `python3 -I tools/statefamily/build.py
 pesticide`.
+
+## Questions added from the national bank
+
+`data/universal/pesticide-va.json` lists 100 questions of `data/pesticide-applicator-questions.json` by ID, which brings the practice bank to 200. The full-length practice exam keeps its 100 questions: the added ones are in the training sets and in two extra tests of 50. They are spread over the nine shared topics in proportion to this form's own split, as far as the questions that fit Virginia allow. The file also names the 100 national questions left out and why (18 already adapted here, 13 that repeat a Virginia question, 2 corrected after the read, 22 of the easiest, 45 not read for this state). The independent state-fit review of the list is recorded in its `review` field; while that is null the list is unreviewed.

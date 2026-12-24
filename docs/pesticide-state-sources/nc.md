@@ -51,3 +51,7 @@ No question rests on a proposed rule or on a law that changes on January 1, 2027
 ## Sources and state mapping
 
 The [item references](../../tools/pesticide/states/pesticide-nc/sources.md) document the source of each question. Of 100 practice questions, 31 use national sources with state-specific overrides and 69 are new. The [editable rows](../../tools/pesticide/states/nc.json) identify the original items. Rebuild with `python3 -I tools/statefamily/build.py pesticide`.
+
+## Questions added from the national bank
+
+`data/universal/pesticide-nc.json` lists 100 questions of `data/pesticide-applicator-questions.json` by ID, which brings the practice bank to 200. The full-length practice exam keeps its 100 questions: the added ones are in the training sets and in two extra tests of 50. They are spread over the nine shared topics in proportion to this form's own split, as far as the questions that fit North Carolina allow. The file also names the 100 national questions left out and why (31 already adapted here, 12 that repeat a North Carolina question or miss its rules, 2 corrected after the read, 16 of the easiest, 39 not read for this state). The independent state-fit review of the list is recorded in its `review` field; while that is null the list is unreviewed.

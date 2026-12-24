@@ -124,7 +124,7 @@
    "stem": "¿Qué lista da los cinco elementos integrados de PRINCE2?",
    "options": [
     "Principios, prácticas, procesos, productos, tolerancias",
-    "Personas, planes, procesos, productos, tablero de proyectos",
+    "Personas, planes, procesos, productos, junta de proyecto",
     "Principios, personas, prácticas, procesos, contexto de proyecto",
     "Principios, prácticas, procesos, etapas y la junta de proyectos"
    ],
@@ -508,7 +508,7 @@
     "2 y 4",
     "3 y 4"
    ],
-   "explanation": "Los principios son las obligaciones de orientación y buenas prácticas que deciden si un proyecto es realmente gestionado con PRINCE2, por lo que deben aplicarse los siete. Las actividades pertenecen a los procesos, y la adaptación del método sin abandonar los principios."
+   "explanation": "Los principios son las obligaciones de orientación y buenas prácticas que deciden si un proyecto es realmente gestionado con PRINCE2, por lo que deben aplicarse los siete. Las actividades pertenecen a los procesos, y adaptar el método no implica abandonar principios."
   },
   "PRINCE2-T1-052": {
    "stem": "¿Qué producto de gestión define las acciones para confirmar que los beneficios del proyecto se realizan, incluso después de que el proyecto se cierre?",
@@ -584,7 +584,7 @@
    "stem": "¿Cómo describe PRINCE2 la cultura?",
    "options": [
     "Políticas y estándares escritos de la Organización para proyectos",
-    "Actitudes, valores, metas y formas de trabajo de un grupo",
+    "Actitudes, valores, metas y formas de trabajo compartidos por un grupo",
     "Reglas para la frecuencia de los informes que se presentan a la junta de proyectos",
     "Habilidades y experiencia del director del proyecto"
    ],
@@ -643,7 +643,7 @@
   "PRINCE2-T2-005": {
    "stem": "¿Qué documenta el caso de negocio?",
    "options": [
-    "Roles y líneas de comunicación del equipo de gestión del proyecto",
+    "Roles y líneas jerárquicas del equipo de gestión del proyecto",
     "La forma en que el proyecto se adaptará a su entorno",
     "Los productos que se entregarán y sus especificaciones de calidad y criterios de aceptación",
     "Justificación del proyecto, sopesando costos, beneficios y riesgos"
@@ -1101,7 +1101,7 @@
    "explanation": "En un cierre prematuro, el cierre de un proyecto garantiza que termine de forma ordenada en vez de abandonarse sin más, recuperando el valor creado y planteando al negocio las carencias resultantes de la cancelación."
   },
   "PRINCE2-T2-051": {
-   "stem": "Considere estas declaraciones sobre la adaptación de PRINCE2:\n\n1. Las funciones ejecutivas y de gestión de proyectos se pueden combinar en un pequeño proyecto.\n\n2. Los términos utilizados en el método pueden cambiarse para que coincidan con los propios de la organización.\n\n3. Uno de los siete principios puede ser eliminado para un proyecto de bajo riesgo.\n\n4. Adaptar el método al entorno y la complejidad del proyecto.\n\n¿Qué dos declaraciones son correctas?",
+   "stem": "Considere estas declaraciones sobre la adaptación de PRINCE2:\n\n1. Los roles de ejecutivo y director del proyecto se pueden combinar en un pequeño proyecto.\n\n2. Los términos utilizados en el método pueden cambiarse para que coincidan con los propios de la organización.\n\n3. Uno de los siete principios puede ser eliminado para un proyecto de bajo riesgo.\n\n4. Adaptar el método al entorno y la complejidad del proyecto.\n\n¿Qué dos declaraciones son correctas?",
    "options": [
     "1 y 2",
     "1 y 3",
@@ -1111,7 +1111,7 @@
    "explanation": "Adaptar significa ajustar el método, incluida su terminología, al entorno, tamaño y complejidad del proyecto. Los principios nunca se eliminan y el rol ejecutivo no puede combinarse con el de director del proyecto."
   },
   "PRINCE2-T2-052": {
-   "stem": "Considere estas declaraciones sobre el caso de negocios:\n\n1. Se escribe una vez al inicio y luego no se cambia.\n\n2. Se revisa en puntos de decisión, como los límites de fase.\n\n3. Sólo se necesita para proyectos financiados por clientes externos.\n\n4. Se mantiene y actualiza a medida que avanza el proyecto.\n\n¿Qué dos declaraciones son correctas?",
+   "stem": "Considere estas declaraciones sobre el caso de negocios:\n\n1. Se escribe una vez durante la puesta en marcha y luego no se cambia.\n\n2. Se revisa en puntos de decisión, como los límites de fase.\n\n3. Sólo se necesita para proyectos financiados por clientes externos.\n\n4. Se mantiene y actualiza a medida que avanza el proyecto.\n\n¿Qué dos declaraciones son correctas?",
    "options": [
     "1 y 2",
     "1 y 3",
@@ -1248,7 +1248,7 @@
     "Cuando un jefe de equipo acepta un paquete de trabajo",
     "Cuando el proyecto se cierra prematuramente y necesita planificar el cierre"
    ],
-   "explanation": "Un plan de excepción sigue un informe de excepción y explica cómo el proyecto responderá a la excepción. Una vez aprobado, reemplaza el plan que fue en excepción."
+   "explanation": "Un plan de excepción sigue un informe de excepción y explica cómo el proyecto responderá a la excepción. Una vez aprobado, sustituye el plan que estaba en situación de excepción."
   },
   "PRINCE2-D-006": {
    "stem": "¿Cómo define PRINCE2 la calidad?",
@@ -1695,7 +1695,7 @@
    "options": [
     "La lista de usuarios que recibirán los productos de cada plan de fase",
     "El dinero reservado en un plan para cubrir los cambios",
-    "Actividades de producción, entrega y gestión en un plan aprobado",
+    "Actividades relacionadas con los productos, entrega y gestión en un plan aprobado",
     "El período sobre el cual se obtienen los beneficios"
    ],
    "explanation": "El alcance es la suma de las actividades de productos, entrega y gestión representadas por un plan aprobado y su descripción de paquetes de productos y de trabajo. El dinero reservado para cambios es el presupuesto de cambio."
@@ -1935,7 +1935,7 @@
    "options": [
     "Ya sea que un producto esté completo, cumple con los estándares y sus especificaciones",
     "Ya sea que el equipo esté trabajando para formas acordadas de trabajar",
-    "Ya sea que el escenario termine dentro de sus tolerancias",
+    "Si la fase termina dentro de sus tolerancias",
     "Si el proyecto sigue estando plenamente justificado por su caso de negocio"
    ],
    "explanation": "Las revisiones de calidad evalúan si un producto está completo, se ajusta a los estándares y cumple con sus especificaciones de calidad. Pueden ocurrir en varios puntos en el desarrollo de un producto complejo."

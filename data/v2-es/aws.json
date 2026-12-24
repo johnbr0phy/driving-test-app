@@ -1,8 +1,8 @@
 {
  "questions": {
   "AWS-T1-001": {
-   "stem": "Un desarrollador quiere gestionar los recursos de AWS ejecutando comandos repetibles y scripts de shell de una terminal portátil. ¿Qué herramienta debe usar el desarrollador?",
-   "explanation": "El AWS CLI emite AWS API como comandos terminales que pueden ser scripted y repetidos. La Consola de Gestión es una interfaz de punto y clic basada en el navegador, por lo que no es adecuado para scripting.",
+   "stem": "Un desarrollador quiere administrar recursos de AWS mediante comandos repetibles y scripts de shell desde el terminal de su portátil. ¿Qué herramienta debe usar?",
+   "explanation": "La CLI de AWS realiza llamadas a la API de AWS mediante comandos de terminal que se pueden automatizar con scripts y repetir. La consola de administración es una interfaz gráfica en el navegador, por lo que no es adecuada para automatizar tareas mediante scripts.",
    "options": [
     "AWS Command Line Interface (AWS CLI)",
     "AWS Management Console",
@@ -11,38 +11,38 @@
    ]
   },
   "AWS-T1-002": {
-   "stem": "Una empresa ejecuta una aplicación web en las instancias de Amazon EC2. Bajo el modelo de responsabilidad compartida AWS, ¿cuál tarea es la responsabilidad de la empresa?",
-   "explanation": "EC2 es la infraestructura como servicio, por lo que el cliente remplaza y asegura el sistema operativo invitado y todo lo que hay encima. El hipervisor, el hardware anfitrión y las instalaciones son seguridad de la nube, que AWS posee.",
+   "stem": "Una empresa ejecuta una aplicación web en instancias de Amazon EC2. Según el modelo de responsabilidad compartida de AWS, ¿qué tarea es responsabilidad de la empresa?",
+   "explanation": "EC2 es infraestructura como servicio. El cliente aplica parches y protege el sistema operativo invitado y todas las capas superiores. El hipervisor, el hardware de los hosts y las instalaciones forman parte de la seguridad de la nube, responsabilidad de AWS.",
    "options": [
-    "Mantener los anfitriones físicos en el centro de datos",
-    "Patching el sistema operativo invitado",
-    "Patching el hipervisor que dirige las instancias",
-    "Reemplazando hardware de almacenamiento fallido en la Región"
+    "Mantener los hosts físicos del centro de datos",
+    "Aplicar parches al sistema operativo invitado",
+    "Aplicar parches al hipervisor que ejecuta las instancias",
+    "Sustituir hardware de almacenamiento averiado en la región"
    ]
   },
   "AWS-T1-003": {
-   "stem": "Una empresa quiere dejar de adivinar cuántos servidores necesitará para un lanzamiento de producto el próximo trimestre. ¿Qué ventaja de la informática en la nube describe esto?",
-   "explanation": "En la nube una empresa dispone lo que necesita y escala con demanda, por lo que ya no tiene que prever la capacidad de antemano. Economías de precios más bajos de escala, pero no eliminan la necesidad de prever los recuentos de servidores.",
+   "stem": "Una empresa quiere dejar de estimar cuántos servidores necesitará para lanzar un producto el próximo trimestre. ¿Qué ventaja de la computación en la nube describe esto?",
+   "explanation": "En la nube, una empresa aprovisiona lo que necesita y aumenta o reduce su capacidad según la demanda, de modo que ya no necesita calcularla de antemano. Las economías de escala reducen precios, pero no eliminan la necesidad de prever el número de servidores.",
    "options": [
-    "Ir global en minutos",
-    "Deja de adivinar la capacidad",
-    "Beneficios de economías masivas de escala",
-    "Gastos fijos de comercio para gastos variables"
+    "Expandirse globalmente en minutos",
+    "Dejar de adivinar la capacidad necesaria",
+    "Aprovechar las grandes economías de escala",
+    "Cambiar gastos fijos por gastos variables"
    ]
   },
   "AWS-T1-004": {
-   "stem": "Una empresa ejecuta un servidor de bases de datos en EC2 alrededor del reloj con una carga estable y predecible durante los próximos tres años. No cambiará a las familias de instancia. ¿Qué opción de compra da el menor costo?",
-   "explanation": "Una instalación reservada estándar de 3 años da el descuento RI más profundo (hasta 72%) para un uso estable y predecible. RIs convertible y los términos más cortos menos descuento, y Spot Instances puede ser interrumpido, que una base de datos no puede tolerar.",
+   "stem": "Una empresa ejecuta un servidor de base de datos en EC2 las 24 horas con una carga estable y predecible durante los próximos tres años. No cambiará de familia de instancias. ¿Qué opción de compra ofrece el menor costo?",
+   "explanation": "Una instancia reservada estándar de 3 años ofrece el mayor descuento de las instancias reservadas (hasta el 72 %) para un uso estable y predecible. Las instancias reservadas convertibles y los plazos más cortos ofrecen descuentos menores, y las instancias de spot pueden interrumpirse, algo que una base de datos no puede tolerar.",
    "options": [
-    "3 años Standard Reserved Instances",
-    "On-Demand Instances",
-    "Spot Instances",
-    "Reserved Instances convertible de 1 año"
+    "Instancias reservadas estándar de 3 años",
+    "Instancias bajo demanda",
+    "Instancias de spot",
+    "Instancias reservadas convertibles de 1 año"
    ]
   },
   "AWS-T1-005": {
-   "stem": "Una empresa quiere proporcionar entornos de desarrollo, prueba y producción idénticos repetidamente de las plantillas JSON o YAML controladas por versiones. ¿Qué servicio AWS cumple con esta necesidad?",
-   "explanation": "CloudFormation es infraestructura como código: una plantilla en JSON o YAML define recursos que se crean de la misma manera cada vez que se trata de una pila. AWS Config registra y evalúa las configuraciones de recursos pero no las proporciona.",
+   "stem": "Una empresa quiere aprovisionar repetidamente entornos idénticos de desarrollo, pruebas y producción a partir de plantillas JSON o YAML bajo control de versiones. ¿Qué servicio satisface esta necesidad?",
+   "explanation": "CloudFormation es infraestructura como código: una plantilla JSON o YAML define recursos que se crean de la misma manera cada vez como una pila. AWS Config registra y evalúa la configuración de los recursos, pero no los aprovisiona.",
    "options": [
     "AWS Config",
     "AWS Systems Manager",
@@ -51,58 +51,58 @@
    ]
   },
   "AWS-T1-006": {
-   "stem": "Una empresa mueve su base de datos relacional a Amazon RDS. ¿Cuál tarea sigue siendo la responsabilidad de la empresa bajo el modelo de responsabilidad compartida?",
-   "explanation": "En RDS, AWS remplaza el motor de base de datos y el sistema operativo host y mantiene el hardware. El cliente todavía controla quién puede acceder a la base de datos, incluyendo usuarios de bases de datos, acceso IAM y reglas de red.",
+   "stem": "Una empresa traslada su base de datos relacional a Amazon RDS. ¿Qué tarea sigue siendo responsabilidad de la empresa según el modelo de responsabilidad compartida?",
+   "explanation": "En RDS, AWS aplica parches al motor de base de datos y al sistema operativo del host, y mantiene el hardware. El cliente sigue controlando quién puede acceder a la base de datos mediante usuarios de la base de datos, acceso de IAM y reglas de red.",
    "options": [
-    "Pasear el software del motor de base",
-    "Gestión de cuentas y permisos de usuario de la base de datos",
-    "Mantener el hardware de host subyacente",
-    "Aplicar parches del sistema operativo al host de la base de datos"
+    "Aplicar parches al software del motor de base de datos",
+    "Administrar las cuentas y los permisos de usuarios de la base de datos",
+    "Mantener el hardware físico del host subyacente",
+    "Aplicar parches al sistema operativo del host de la base de datos"
    ]
   },
   "AWS-T1-007": {
-   "stem": "Una empresa quiere sustituir grandes compras de hardware por pagos mensuales basados sólo en lo que realmente utiliza. ¿Qué ventaja de la informática en la nube se aplica?",
-   "explanation": "Pagar sólo por recursos consumidos convierte el gasto de capital en hardware en gastos operativos variables. Dejar de gastar en centros de datos es una ventaja relacionada, pero describe la liberación del personal del trabajo de instalaciones, no el cambio de precios de CapEx-to-OpEx.",
+   "stem": "Una empresa quiere sustituir grandes compras iniciales de hardware por pagos mensuales basados únicamente en lo que utiliza. ¿Qué ventaja de la computación en la nube se aplica?",
+   "explanation": "Pagar solo por los recursos consumidos convierte la inversión de capital en hardware en gastos operativos variables. Dejar de gastar en centros de datos es una ventaja relacionada, pero describe liberar al personal de las tareas de mantenimiento de instalaciones, no el cambio de CapEx a OpEx.",
    "options": [
     "Aumentar la velocidad y la agilidad",
-    "Ir global en minutos",
-    "Gastos fijos de comercio para gastos variables",
-    "Deja de gastar dinero en funcionamiento y manteniendo centros de datos"
+    "Expandirse globalmente en minutos",
+    "Cambiar gastos fijos por gastos variables",
+    "Dejar de gastar dinero en administrar y mantener centros de datos"
    ]
   },
   "AWS-T1-008": {
-   "stem": "Los desarrolladores en un equipo prefieren definir la infraestructura de la nube en lenguajes de programación conocidos como TypeScript y Python en lugar de plantillas. ¿Qué oferta AWS soporta esto?",
-   "explanation": "El CDK permite a los desarrolladores modelar la infraestructura como código en lenguajes de uso general y sintetiza en plantillas CloudFormation. Un AWS SDK llama APIs de servicio desde el código de aplicación pero no es un marco de infraestructura como código.",
+   "stem": "Los desarrolladores de un equipo prefieren definir infraestructura de nube en lenguajes de programación conocidos, como TypeScript y Python, en lugar de plantillas. ¿Qué oferta de AWS permite hacerlo?",
+   "explanation": "El CDK permite modelar infraestructura como código en lenguajes de programación de propósito general y genera plantillas de CloudFormation. Un SDK de AWS realiza llamadas a las API de servicios desde el código de una aplicación, pero no es un marco de infraestructura como código.",
    "options": [
-    "AWS SDK for Python (Boto3)",
+    "AWS SDK para Python (Boto3)",
     "AWS Cloud Development Kit",
     "AWS Command Line Interface",
     "AWS Elastic Beanstalk"
    ]
   },
   "AWS-T1-009": {
-   "stem": "¿Qué declaración resume mejor el modelo de responsabilidad compartida de AWS?",
-   "explanation": "AWS es responsable de seguridad OF la nube (infraestructura, hardware, instalaciones), mientras que los clientes son responsables de la seguridad EN la nube (datos, identidades, configuración). Ningún plan de soporte transfiere protección de datos a AWS.",
+   "stem": "¿Qué afirmación resume mejor el modelo de responsabilidad compartida de AWS?",
+   "explanation": "AWS es responsable de la seguridad DE la nube (infraestructura, hardware e instalaciones), mientras que los clientes se encargan de la seguridad EN la nube (datos, identidades y configuración). Ningún plan de soporte transfiere la protección de los datos a AWS.",
    "options": [
-    "AWS asegura todos los datos del cliente una vez que se haya comprado cualquier plan de soporte",
-    "Los clientes aseguran hardware; AWS asegura datos de los clientes",
-    "AWS y clientes dividieron todos los controles de seguridad por igual",
-    "AWS asegura la nube; los clientes aseguran lo que ponen en ella"
+    "AWS protege todos los datos del cliente una vez adquirido cualquier plan de soporte",
+    "Los clientes protegen el hardware y AWS protege los datos del cliente",
+    "AWS y sus clientes se reparten todos los controles de seguridad por igual",
+    "AWS protege la nube y los clientes protegen lo que colocan en ella"
    ]
   },
   "AWS-T1-010": {
-   "stem": "¿Por qué AWS puede ofrecer precios de pago más bajos que la mayoría de las empresas podrían lograr al ejecutar sus propios centros de datos?",
-   "explanation": "Debido a que AWS agrega el uso de cientos de miles de clientes, logra economías de escala más altas y pasa los ahorros en precios más bajos. Los clientes nunca mantienen instalaciones de AWS; la seguridad física y el mantenimiento son responsabilidad de AWS.",
+   "stem": "¿Por qué AWS puede ofrecer precios de pago por uso inferiores a los que podría conseguir la mayoría de las empresas con sus propios centros de datos?",
+   "explanation": "Como AWS agrega el uso de cientos de miles de clientes, consigue mayores economías de escala y traslada esos ahorros a precios más bajos. Los clientes nunca mantienen las instalaciones de AWS; la seguridad física y el mantenimiento son responsabilidad de AWS.",
    "options": [
-    "El uso agregado de muchos clientes crea economías de escala",
+    "El uso combinado de muchos clientes genera economías de escala",
     "Cada cliente recibe hardware físico dedicado",
-    "Los clientes pagan por la capacidad reservada en lugar de uso",
-    "Los clientes son responsables de mantener las instalaciones del centro de datos físicos"
+    "Los clientes pagan por capacidad reservada en lugar de por uso",
+    "Los clientes se encargan de mantener las instalaciones físicas del centro de datos"
    ]
   },
   "AWS-T1-011": {
-   "stem": "Un equipo quiere subir su código de aplicación web Java y permitir que AWS maneje automáticamente la provisión de capacidad, el equilibrio de carga, el escalado y el monitoreo de salud. ¿Qué servicio debe utilizar el equipo?",
-   "explanation": "Elastic Beanstalk es un servicio de plataforma: se suben código y se implementa y administra el EC2 subyacente, balance de carga y escala automática para usted. CloudFormation puede construir los mismos recursos pero debe definir y gestionar cada uno mismo.",
+   "stem": "Un equipo quiere cargar el código de su aplicación web Java y dejar que AWS gestione automáticamente el aprovisionamiento de capacidad, el equilibrio de carga, el escalado y las comprobaciones de estado. ¿Qué servicio debe usar?",
+   "explanation": "Elastic Beanstalk es un servicio de plataforma: cargas el código y el servicio implementa y administra las instancias EC2 subyacentes, el equilibrio de carga y Auto Scaling por ti. CloudFormation puede crear esos mismos recursos, pero debes definir y administrar cada uno.",
    "options": [
     "Amazon EC2 con instancias configuradas manualmente",
     "AWS CloudFormation",
@@ -111,58 +111,58 @@
    ]
   },
   "AWS-T1-012": {
-   "stem": "Un desarrollador implementa código de aplicación a AWS Lambda. ¿Cuál es la responsabilidad con el desarrollador en lugar de con AWS?",
-   "explanation": "Con Lambda, AWS gestiona los servidores, sistema operativo, parcheo y escalado de tiempo de ejecución. El cliente sigue siendo responsable de su propio código, los datos que maneja y los permisos IAM concedidos a la función.",
+   "stem": "Un desarrollador implementa código de una aplicación en AWS Lambda. ¿Qué responsabilidad corresponde al desarrollador y no a AWS?",
+   "explanation": "En Lambda, AWS administra los servidores, el sistema operativo, los parches del entorno de ejecución y el escalado. El cliente sigue siendo responsable de su código, de los datos que maneja y de los permisos de IAM que concede a la función.",
    "options": [
-    "Pasear el sistema operativo que funciona",
-    "Escalando la flota de computación física detrás de Lambda",
-    "Mantener los hosts de tiempo de ejecución en cada Zona de Disponibilidad",
-    "Asegurar el código de función y sus permisos IAM"
+    "Aplicar parches al sistema operativo que ejecuta las funciones",
+    "Escalar el conjunto de recursos físicos de cómputo de Lambda",
+    "Mantener los hosts del entorno de ejecución en cada zona de disponibilidad",
+    "Proteger el código de la función y sus permisos de IAM"
    ]
   },
   "AWS-T1-013": {
-   "stem": "Una empresa quiere un descuento de Instance Reservado pero espera cambiar las familias de instancia y los sistemas operativos durante el término. ¿Qué opción debería comprar?",
-   "explanation": "Reserved Instances convertible se puede cambiar para RIs con una familia de instancia diferente, sistema operativo o tenancy. Standard RIs ofrece un descuento más grande pero no se puede cambiar para una familia de instancia diferente.",
+   "stem": "Una empresa quiere obtener un descuento con instancias reservadas, pero prevé cambiar de familias de instancias y sistemas operativos durante el plazo. ¿Qué opción debe comprar?",
+   "explanation": "Las instancias reservadas convertibles se pueden intercambiar por otras con una familia de instancias, sistema operativo o modalidad de tenencia diferente. Las instancias reservadas estándar ofrecen un descuento mayor, pero no se pueden intercambiar por otras de una familia diferente.",
    "options": [
-    "Standard Reserved Instances",
-    "Convertible Reserved Instances",
-    "Spot Instances",
-    "On-Demand Capacity Reservations"
+    "Instancias reservadas estándar",
+    "Instancias reservadas convertibles",
+    "Instancias de spot",
+    "Reservas de capacidad bajo demanda"
    ]
   },
   "AWS-T1-014": {
-   "stem": "¿Qué declaración describe mejor un modelo híbrido de implementación de nubes?",
-   "explanation": "Un despliegue híbrido vincula la infraestructura existente en locales con recursos en la nube, a menudo sobre VPN o Direct Connect. Ejecutar todo en AWS, incluso en varias Zonas de Disponibilidad, es una nube (denominada).",
+   "stem": "¿Qué afirmación describe mejor un modelo de implementación de nube híbrida?",
+   "explanation": "Una implementación híbrida conecta infraestructura local existente con recursos de la nube, a menudo mediante VPN o Direct Connect. Ejecutar todo en AWS, incluso en varias zonas de disponibilidad, es una implementación en la nube (nativa de la nube).",
    "options": [
-    "Todas las cargas de trabajo que se ejecutan por completo en las regiones de la AWS",
+    "Todas las cargas de trabajo se ejecutan íntegramente en regiones de AWS",
     "Infraestructura local conectada a recursos que se ejecutan en AWS",
-    "Todas las cargas de trabajo que se ejecutan en un centro de datos privado en locales",
-    "Los volúmenes de trabajo se extienden a través de múltiples Zonas de Disponibilidad en una Región"
+    "Todas las cargas de trabajo se ejecutan en un centro de datos privado local",
+    "Cargas de trabajo distribuidas entre varias zonas de disponibilidad de una región"
    ]
   },
   "AWS-T1-015": {
-   "stem": "Una empresa quiere que sus desarrolladores experimenten con nuevas ideas lanzando entornos de prueba en minutos y desechándolos barato. ¿Qué beneficio de la nube representa esto?",
-   "explanation": "La agilidad significa que los recursos están disponibles en minutos, por lo que el costo y el tiempo de experimentar disminuyen considerablemente. La alta disponibilidad consiste en mantener las cargas de trabajo funcionando durante los fracasos, no sobre lo rápido que los equipos pueden probar nuevas ideas.",
+   "stem": "Una empresa quiere que sus desarrolladores experimenten con nuevas ideas creando entornos de pruebas en minutos y eliminándolos con un costo bajo. ¿Qué ventaja de la nube representa?",
+   "explanation": "La agilidad significa que los recursos están disponibles en minutos, lo que reduce considerablemente el costo y el tiempo de experimentar. La alta disponibilidad mantiene las cargas de trabajo en funcionamiento durante fallos; no se refiere a la velocidad con que los equipos prueban ideas.",
    "options": [
-    "Alta disponibilidad en todas las Zonas de Disponibilidad",
+    "Alta disponibilidad entre zonas de disponibilidad",
     "Economías de escala",
     "Mayor velocidad y agilidad",
-    "Tolerancia por defecto"
+    "Tolerancia a fallos"
    ]
   },
   "AWS-T1-016": {
-   "stem": "Una empresa almacena documentos confidenciales en Amazon S3. ¿Cuál tarea de seguridad es la empresa responsable?",
-   "explanation": "El control de acceso en buckets y objetos es seguridad en la nube, por lo que el cliente configura las políticas de bucket y Bloque Acceso Público. Durabilidad, almacenamiento hardware y destrucción de medios son manejados por AWS.",
+   "stem": "Una empresa almacena documentos confidenciales en Amazon S3. ¿Qué tarea de seguridad es responsabilidad de la empresa?",
+   "explanation": "El control de acceso a buckets y objetos forma parte de la seguridad en la nube, por lo que el cliente configura las políticas de buckets y Block Public Access. AWS se encarga de la durabilidad, el hardware de almacenamiento y la destrucción de soportes.",
    "options": [
-    "Replicar objetos a través de múltiples dispositivos para durabilidad",
-    "Almacenamiento de hardware dentro de las instalaciones de AWS",
-    "Configuración de políticas de bucket y Acceso Público Bloqueo",
-    "Destruir discos que una vez guardaban datos de clientes"
+    "Replicar objetos en varios dispositivos para garantizar durabilidad",
+    "Proteger el hardware de almacenamiento dentro de las instalaciones de AWS",
+    "Configurar políticas de buckets y Block Public Access",
+    "Destruir discos que hayan contenido datos de clientes"
    ]
   },
   "AWS-T1-017": {
-   "stem": "Una empresa financiera necesita una conexión privada dedicada de red desde su centro de datos a AWS con un ancho de banda consistente que no viaja por Internet público. ¿Qué servicio debe utilizar?",
-   "explanation": "Direct Connect ofrece un enlace privado dedicado entre un centro de datos y AWS con un rendimiento más consistente que el Internet. Un sitio a sitio VPN está cifrado pero todavía viaja por Internet público.",
+   "stem": "Una entidad financiera necesita una conexión de red privada y dedicada entre su centro de datos y AWS, con ancho de banda uniforme y sin pasar por internet público. ¿Qué servicio debe usar?",
+   "explanation": "Direct Connect ofrece un enlace privado dedicado entre un centro de datos y AWS, con un rendimiento más uniforme que internet. Site-to-Site VPN está cifrada, pero sigue pasando por internet público.",
    "options": [
     "AWS Site-to-Site VPN",
     "Amazon CloudFront",
@@ -171,34 +171,34 @@
    ]
   },
   "AWS-T1-018": {
-   "stem": "Una empresa quiere que su sitio web de tickets agregue servidores automáticamente durante los picos de demanda repentinos y los retire cuando la demanda baja. ¿Qué concepto de nube es este?",
-   "explanation": "La elasticidad es la capacidad de adquirir recursos a medida que aumenta la demanda y los libera a medida que cae, típicamente con Amazon EC2 Auto Scaling. La tolerancia por defecto mantiene un sistema funcionando cuando los componentes fallan, que es un objetivo diferente.",
+   "stem": "Una empresa quiere que su sitio de venta de entradas agregue servidores automáticamente durante picos repentinos de demanda y los retire cuando esta disminuya. ¿Qué concepto de nube describe esto?",
+   "explanation": "La elasticidad es la capacidad de adquirir recursos cuando aumenta la demanda y liberarlos cuando disminuye, normalmente con Amazon EC2 Auto Scaling. La tolerancia a fallos mantiene un sistema en funcionamiento cuando fallan componentes, lo que constituye un objetivo diferente.",
    "options": [
     "Elasticidad",
-    "Tolerancia por defecto",
+    "Tolerancia a fallos",
     "Durabilidad",
-    "Recuperación de desastres"
+    "Recuperación ante desastres"
    ]
   },
   "AWS-T1-019": {
-   "stem": "El modelo de responsabilidad compartida AWS enumera algunos controles como compartidos, aplicados por AWS a su capa y por el cliente a su propio. ¿Qué controles se comparten? (Elija tres.)",
-   "explanation": "AWS denomina gestión de parches, gestión de configuraciones y sensibilización y capacitación como controles compartidos: AWS maneja su infraestructura y personal, y los clientes manejan sus propios sistemas y personas. La seguridad física y ambiental es tentadora porque protege toda carga de trabajo, pero es un control heredado que AWS proporciona, al igual que los centros de datos de acceso registro y eliminación de medios.",
+   "stem": "El modelo de responsabilidad compartida de AWS clasifica algunos controles como compartidos: AWS los aplica a su capa y el cliente a la suya. ¿Qué controles son compartidos? (Elige tres opciones).",
+   "explanation": "AWS identifica como controles compartidos la gestión de parches, la gestión de la configuración y la concienciación y capacitación: AWS se encarga de su infraestructura y su personal, y los clientes de sus propios sistemas y personas. La seguridad física y ambiental resulta atractiva porque protege todas las cargas de trabajo, pero es un control heredado que solo proporciona AWS, al igual que el registro de accesos a los centros de datos y la eliminación de soportes.",
    "options": [
     "Gestión de parches",
     "Seguridad física y ambiental",
-    "Gestión de configuración",
-    "Conciencia y capacitación",
-    "Registro de acceso al centro de datos",
-    "Eliminación de los medios de almacenamiento"
+    "Gestión de la configuración",
+    "Concienciación y capacitación",
+    "Registro de accesos al centro de datos",
+    "Eliminación de soportes de almacenamiento"
    ]
   },
   "AWS-T1-020": {
-   "stem": "Una oficina de rama necesita una conexión cifrada a su Amazon VPC que se puede configurar dentro de horas utilizando su enlace de Internet existente. ¿Cuál opción es más apropiada?",
-   "explanation": "Un VPN de sitio a sitio crea túneles cifrados por IPsec sobre la conexión existente de Internet y se puede configurar rápidamente a bajo costo. Direct Connect requiere un circuito físico que normalmente lleva semanas a disposición.",
+   "stem": "Una sucursal necesita una conexión cifrada a su Amazon VPC que pueda establecerse en cuestión de horas mediante su enlace a internet existente. ¿Qué opción es más apropiada?",
+   "explanation": "Site-to-Site VPN crea túneles cifrados con IPsec a través de la conexión a internet existente y puede establecerse rápidamente con un costo bajo. Direct Connect requiere un circuito físico que habitualmente tarda semanas en aprovisionarse.",
    "options": [
     "AWS Site-to-Site VPN",
-    "AWS Direct Connect conexión dedicada",
-    "VPC peering",
+    "Conexión dedicada de AWS Direct Connect",
+    "Emparejamiento de VPC",
     "Amazon Route 53"
    ]
   },

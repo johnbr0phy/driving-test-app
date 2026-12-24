@@ -1475,13 +1475,13 @@
     "questionId": "U-107",
     "category": "safeDriving",
     "question": "¿Por qué es peligroso seguir muy de cerca?",
-    "optionA": "Reduce el tiempo de reacción",
+    "optionA": "Deja menos tiempo para reaccionar",
     "optionB": "Bloquea su visión",
     "optionC": "Molesta a otros conductores",
     "optionD": "A y B",
     "correctAnswer": "D",
     "correctIndex": 3,
-    "explanation": "Seguir muy de cerca reduce el tiempo de reacción y limita su visión de la carretera adelante."
+    "explanation": "Seguir muy de cerca le deja menos tiempo para reaccionar y limita su visión de la carretera adelante."
   },
   {
     "type": "Universal",
@@ -5303,7 +5303,7 @@
     "optionD": "Hasta los 9 años",
     "correctAnswer": "D",
     "correctIndex": 3,
-    "explanation": "La ley de Colorado exige que los niños menores de 9 años que pesen al menos 40 libras viajen en un asiento elevado o sistema de retención infantil, preferiblemente en el asiento trasero."
+    "explanation": "Colorado exige que los niños menores de 9 años viajen en un sistema de retención infantil, en el asiento trasero si lo hay. A partir de los 4 años y 40 libras, puede ser un asiento elevado."
   },
   {
     "type": "State-Specific",
@@ -5800,11 +5800,11 @@
     "state": "CT",
     "questionId": "CT-015",
     "category": "cellPhone",
-    "question": "¿Cuándo se aplica la ley de manos libres de Connecticut a los conductores?",
-    "optionA": "Solo cuando el vehículo está en movimiento",
-    "optionB": "Solo en autopistas y carreteras interestatales",
-    "optionC": "Cuando está detenido en semáforos o en tráfico",
-    "optionD": "Solo durante el horario escolar designado",
+    "question": "¿Se aplica la ley de manos libres de Connecticut mientras está detenido en un semáforo en rojo?",
+    "optionA": "No, solo en movimiento",
+    "optionB": "No, solo en autopistas interestatales",
+    "optionC": "Sí, en semáforos y en el tráfico",
+    "optionD": "Sí, pero solo en zonas escolares",
     "correctAnswer": "C",
     "correctIndex": 2,
     "explanation": "La ley de conducción distraída de Connecticut se aplica incluso cuando está detenido temporalmente en el tráfico, en semáforos o señales de alto."
@@ -15897,7 +15897,7 @@
     "question": "Según la ley de mensajes de texto de Mississippi, ¿qué mensaje no se considera un mensaje de texto?",
     "optionA": "Un correo electrónico",
     "optionB": "Un mensaje instantáneo",
-    "optionC": "Una publicación en redes sociales",
+    "optionC": "Un mensaje de texto grupal",
     "optionD": "Una alerta del clima o del tráfico",
     "correctAnswer": "D",
     "correctIndex": 3,
@@ -15909,13 +15909,13 @@
     "questionId": "MS-017",
     "category": "cellPhone",
     "question": "¿Qué actividades cuentan como envío de mensajes de texto bajo la ley de Mississippi?",
-    "optionA": "Textos, correos, redes sociales",
+    "optionA": "Textos, mensajes instantáneos y correos",
     "optionB": "Solo mensajes de texto SMS",
     "optionC": "Solo mensajes instantáneos",
     "optionD": "Solo publicaciones en redes sociales",
     "correctAnswer": "A",
     "correctIndex": 0,
-    "explanation": "Enviar mensajes de texto bajo la ley incluye mensajes de texto, correos electrónicos y actividad en redes sociales."
+    "explanation": "Según la ley, los mensajes de texto incluyen textos, mensajes instantáneos y correos electrónicos. Leer o publicar en redes sociales con un teléfono en la mano se prohíbe por separado."
   },
   {
     "type": "State-Specific",
@@ -16090,14 +16090,14 @@
     "state": "MS",
     "questionId": "MS-030",
     "category": "stateUnique",
-    "question": "¿Cuál es la velocidad mínima en las autopistas estadounidenses de cuatro carriles en Mississippi?",
+    "question": "Según el manual del conductor de Mississippi, ¿cuál es la velocidad mínima en las carreteras federales (U.S.) de cuatro carriles?",
     "optionA": "25 mph",
-    "optionB": "30 mph",
+    "optionB": "45 mph",
     "optionC": "40 mph",
     "optionD": "35 mph",
-    "correctAnswer": "B",
-    "correctIndex": 1,
-    "explanation": "Mississippi tiene una velocidad mínima de 30 mph en las carreteras estadounidenses de cuatro carriles cuando no existe ningún peligro, aparte del mínimo de 40 mph en las interestatales."
+    "correctAnswer": "C",
+    "correctIndex": 2,
+    "explanation": "El manual del conductor de Mississippi indica una velocidad mínima de 40 mph en las carreteras estatales y federales (U.S.) de cuatro carriles, la misma que en las interestatales."
   },
   {
     "type": "State-Specific",
@@ -21501,7 +21501,7 @@
     "optionD": "Sí, mientras está detenido en rojo",
     "correctAnswer": "D",
     "correctIndex": 3,
-    "explanation": "La ley de conducción distraída de Ohio permite a los conductores de 18 años o más usar el teléfono mientras están detenidos en un semáforo en rojo. Los menores de 18 años no pueden usar el teléfono en absoluto, salvo emergencias."
+    "explanation": "La ley de conducción distraída de Ohio permite a los conductores de 18 años o más usar el teléfono mientras están detenidos en un semáforo en rojo. Los menores de 18 años no pueden usar el teléfono, salvo en emergencias o para navegación con manos libres."
   },
   {
     "type": "State-Specific",
@@ -24323,13 +24323,13 @@
     "questionId": "SC-018",
     "category": "cellPhone",
     "question": "¿Qué actividades están prohibidas mientras se conduce bajo la ley de manos libres de South Carolina?",
-    "optionA": "Solo llamadas telefónicas mientras se conduce",
-    "optionB": "Leer textos/videos o usar dispositivo",
-    "optionC": "Solo uso de redes sociales mientras se conduce",
-    "optionD": "Solo grabación de video mientras se conduce",
+    "optionA": "Hacer llamadas con manos libres",
+    "optionB": "Leer textos o sostener un teléfono",
+    "optionC": "Seguir el GPS con manos libres",
+    "optionD": "Escuchar audio con manos libres",
     "correctAnswer": "B",
     "correctIndex": 1,
-    "explanation": "Leer textos o videos y usar un dispositivo de mano están prohibidos mientras se conduce."
+    "explanation": "Mientras conduce no puede sostener un teléfono, leer, escribir o enviar textos, ni ver videos. Las llamadas, la navegación y el audio se permiten con manos libres."
   },
   {
     "type": "State-Specific",
@@ -24504,14 +24504,14 @@
     "state": "SC",
     "questionId": "SC-031",
     "category": "stateUnique",
-    "question": "¿Cuándo debe usar las luces delanteras en South Carolina?",
-    "optionA": "Solo de noche",
-    "optionB": "Solo con lluvia intensa",
+    "question": "Además de la noche, ¿cuándo exige la ley de South Carolina usar las luces delanteras?",
+    "optionA": "Solo en zonas de obras viales",
+    "optionB": "Solo en túneles",
     "optionC": "Al usar los limpiaparabrisas",
     "optionD": "Solo en autopistas",
     "correctAnswer": "C",
     "correctIndex": 2,
-    "explanation": "Las luces delanteras deben usarse siempre que los limpiaparabrisas estén en uso."
+    "explanation": "South Carolina exige las luces delanteras desde media hora después del atardecer hasta media hora antes del amanecer, y cuando los limpiaparabrisas están en uso por lluvia, aguanieve o nieve."
   },
   {
     "type": "State-Specific",
@@ -28046,14 +28046,14 @@
     "state": "WA",
     "questionId": "WA-004",
     "category": "gdlLicensing",
-    "question": "Durante los primeros seis meses de una Licencia Intermedia de Conductor, ¿quién puede ser pasajero en el vehículo?",
+    "question": "Durante los primeros seis meses de una Licencia Intermedia de Conductor, ¿qué pasajeros menores de 20 años pueden viajar en el vehículo?",
     "optionA": "Cualquier amigo de la escuela",
     "optionB": "Solo un pasajero no familiar",
     "optionC": "Hasta dos pasajeros no familiares",
     "optionD": "Solo miembros de la familia inmediata",
     "correctAnswer": "D",
     "correctIndex": 3,
-    "explanation": "Durante los primeros seis meses de una Licencia de Conductor Intermedio, solo los miembros de la familia inmediata pueden ser pasajeros en el vehículo."
+    "explanation": "Durante los primeros seis meses de una Licencia Intermedia de Conductor, los pasajeros menores de 20 años solo pueden viajar en el vehículo si son miembros de la familia inmediata."
   },
   {
     "type": "State-Specific",

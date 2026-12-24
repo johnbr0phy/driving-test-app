@@ -1383,7 +1383,7 @@
     "optionD": "All of these",
     "correctAnswer": "D",
     "correctIndex": 3,
-    "explanation": "Fatigue impairs all aspects of driving including reaction time judgment and awareness."
+    "explanation": "Fatigue slows your reactions, impairs your judgment, and makes you less alert."
   },
   {
     "type": "Universal",
@@ -1475,13 +1475,13 @@
     "questionId": "U-107",
     "category": "safeDriving",
     "question": "Why is tailgating dangerous?",
-    "optionA": "Reduces reaction time",
+    "optionA": "Leaves less time to react",
     "optionB": "Blocks your view",
     "optionC": "Annoys other drivers",
     "optionD": "A and B",
     "correctAnswer": "D",
     "correctIndex": 3,
-    "explanation": "Tailgating reduces reaction time and limits your view of the road ahead."
+    "explanation": "Tailgating leaves you less time to react and limits your view of the road ahead."
   },
   {
     "type": "Universal",
@@ -4288,14 +4288,14 @@
     "state": "CA",
     "questionId": "CA-027",
     "category": "stateTrafficLaws",
-    "question": "In California, when must you turn on your headlights?",
-    "optionA": "When visibility drops below 500 ft or fog is present",
+    "question": "Which of these matches California's rule for when headlights must be on?",
+    "optionA": "When visibility is under 500 ft or wipers are on high speed",
     "optionB": "When visibility is under 1,000 ft or wipers are on continuously",
-    "optionC": "When driving after sunset until one hour before sunrise",
-    "optionD": "When rain or snow reduces road visibility",
+    "optionC": "From sunset until one hour before sunrise",
+    "optionD": "When visibility is under 300 ft or the road is wet",
     "correctAnswer": "B",
     "correctIndex": 1,
-    "explanation": "California law requires headlights when you cannot see from 1,000 feet away, from 30 minutes after sunset to 30 minutes before sunrise, and whenever windshield wipers are in continuous use."
+    "explanation": "California requires headlights when you cannot see from 1,000 feet away, from 30 minutes after sunset until 30 minutes before sunrise, and whenever fog, rain, or snow makes you use your windshield wipers."
   },
   {
     "type": "State-Specific",
@@ -4547,7 +4547,7 @@
     "optionD": "90 days after turning 18",
     "correctAnswer": "A",
     "correctIndex": 0,
-    "explanation": "Colorado minor licenses remain valid until 20 days after the driver turns 21, at which point they must visit the DMV for an adult license."
+    "explanation": "A Colorado minor driver's license expires 20 days after the driver's 21st birthday."
   },
   {
     "type": "State-Specific",
@@ -4596,14 +4596,14 @@
     "state": "CO",
     "questionId": "CO-009",
     "category": "gdlLicensing",
-    "question": "Can Colorado minor license holders use cell phones while driving?",
-    "optionA": "No cell phone use allowed",
-    "optionB": "No restrictions on hands-free use",
-    "optionC": "No restriction for drivers over 16",
-    "optionD": "No restriction for navigation apps",
+    "question": "Can a Colorado driver under 18 hold a cell phone to talk while driving?",
+    "optionA": "No, except in an emergency",
+    "optionB": "No, unless traffic is light",
+    "optionC": "Yes, once the driver is 17",
+    "optionD": "Yes, for calls under one minute",
     "correctAnswer": "A",
     "correctIndex": 0,
-    "explanation": "Colorado drivers under 18 are completely prohibited from using cell phones while driving, with exceptions only for emergency situations."
+    "explanation": "Colorado bars drivers from holding a phone to talk while driving, whatever their age. Exceptions include emergencies and contacting a public safety entity."
   },
   {
     "type": "State-Specific",
@@ -4680,14 +4680,14 @@
     "state": "CO",
     "questionId": "CO-015",
     "category": "cellPhone",
-    "question": "Is holding a phone to your ear while stopped at a red light legal in Colorado?",
+    "question": "Except in an emergency, is it legal in Colorado to hold a phone to your ear while stopped at a red light?",
     "optionA": "Yes, when stopped it's allowed for calls",
     "optionB": "Yes, but only briefly for quick calls",
     "optionC": "No, holding phones at signals is prohibited",
-    "optionD": "Only if the call is urgent or emergency",
+    "optionD": "Yes, but only with the speaker on",
     "correctAnswer": "C",
     "correctIndex": 2,
-    "explanation": "Colorado's hands-free law prohibits holding a phone while driving, including when stopped at traffic signals or in traffic."
+    "explanation": "Colorado's hands-free law bars holding a phone to talk while driving, including when stopped at a signal or in traffic. Exceptions include emergencies and contacting a public safety entity."
   },
   {
     "type": "State-Specific",
@@ -4743,7 +4743,7 @@
     "optionD": "Until age 9",
     "correctAnswer": "D",
     "correctIndex": 3,
-    "explanation": "Colorado law requires children under 9 years old who weigh at least 40 pounds to ride in a booster seat or child restraint system, preferably in the back seat."
+    "explanation": "Colorado requires children under 9 to ride in a child restraint system, in the rear seat if one is available. From age 4 and 40 pounds, it may be a booster seat."
   },
   {
     "type": "State-Specific",
@@ -5226,25 +5226,25 @@
     "state": "CT",
     "questionId": "CT-014",
     "category": "cellPhone",
-    "question": "Can Connecticut drivers under 18 use hands-free cell phones while driving?",
+    "question": "Except in an emergency, can Connecticut drivers under 18 use hands-free cell phones while driving?",
     "optionA": "No, unless a parent is in the vehicle",
-    "optionB": "No, all phone use is prohibited",
-    "optionC": "No, except in emergency situations",
+    "optionB": "No, hands-free use is also banned",
+    "optionC": "No, except when stopped in traffic",
     "optionD": "No, unless the device is mounted",
     "correctAnswer": "B",
     "correctIndex": 1,
-    "explanation": "Connecticut prohibits all cell phone use, including hands-free devices, for drivers under 18."
+    "explanation": "Connecticut bars drivers under 18 from using a cell phone while driving, including with a hands-free device. The exception is contacting emergency services in an emergency."
   },
   {
     "type": "State-Specific",
     "state": "CT",
     "questionId": "CT-015",
     "category": "cellPhone",
-    "question": "When does Connecticut's hands-free law apply to drivers?",
-    "optionA": "When the vehicle is actively moving",
-    "optionB": "When driving on highways and interstates",
-    "optionC": "When stopped at lights or in traffic",
-    "optionD": "When driving during school hours",
+    "question": "Does Connecticut's hands-free law apply while you are stopped at a red light?",
+    "optionA": "No, only while moving",
+    "optionB": "No, only on interstates",
+    "optionC": "Yes, at lights and in traffic",
+    "optionD": "Yes, but only in school zones",
     "correctAnswer": "C",
     "correctIndex": 2,
     "explanation": "Connecticut's distracted driving law applies even when temporarily stopped in traffic, at lights, or stop signs."
@@ -5884,42 +5884,42 @@
     "state": "DE",
     "questionId": "DE-021",
     "category": "duiStateLaws",
-    "question": "What device must all Delaware first-time DUI offenders install after their revocation period?",
+    "question": "What device must first-time DUI offenders in Delaware have installed before they can drive during their revocation period?",
     "optionA": "Ignition interlock device",
     "optionB": "Breath monitoring bracelet",
     "optionC": "GPS tracking system",
     "optionD": "Speed limiting device",
     "correctAnswer": "A",
     "correctIndex": 0,
-    "explanation": "All first-time DUI offenders must install an ignition interlock device after their revocation period."
+    "explanation": "To drive during the revocation period, first-time DUI offenders in Delaware need an ignition interlock license and an ignition interlock device on each vehicle they drive."
   },
   {
     "type": "State-Specific",
     "state": "DE",
     "questionId": "DE-022",
     "category": "duiStateLaws",
-    "question": "What is the BAC limit for Delaware commercial drivers?",
+    "question": "What is the lowest BAC that brings disqualification for driving a commercial vehicle in Delaware?",
     "optionA": "0.02%",
     "optionB": "0.04%",
     "optionC": "0.06%",
     "optionD": "0.08%",
     "correctAnswer": "B",
     "correctIndex": 1,
-    "explanation": "The BAC limit for commercial drivers is 0.04%."
+    "explanation": "Driving a commercial vehicle with a BAC of 0.04% or more brings disqualification from driving commercial vehicles. From 0.02%, the driver is already put out of service for 24 hours."
   },
   {
     "type": "State-Specific",
     "state": "DE",
     "questionId": "DE-023",
     "category": "duiStateLaws",
-    "question": "What happens if a Delaware driver under 17 is arrested with a BAC of 0.08% or higher?",
-    "optionA": "License suspended for one year",
-    "optionB": "License suspended until age 18",
-    "optionC": "No license until reaching age 21",
-    "optionD": "Mandatory DUI school only",
+    "question": "What must a Delaware court order for a minor's license after finding the minor delinquent for DUI?",
+    "optionA": "Revocation or suspension for one year",
+    "optionB": "Revocation or suspension until age 18",
+    "optionC": "Revocation or suspension until age 21",
+    "optionD": "A DUI course, with no loss of license",
     "correctAnswer": "C",
     "correctIndex": 2,
-    "explanation": "A driver under 17 arrested with a BAC of 0.08% or higher will not receive a license until reaching age 21."
+    "explanation": "When a minor is found delinquent for DUI, the court must order the license revoked or suspended until age 21. After at least 6 months, a minor who completes a required course and shows a critical need may get restricted driving privileges."
   },
   {
     "type": "State-Specific",
@@ -5954,14 +5954,14 @@
     "state": "DE",
     "questionId": "DE-026",
     "category": "duiStateLaws",
-    "question": "What is the BAC limit for Delaware school bus and daycare drivers?",
+    "question": "What is the lowest BAC that puts a Delaware school bus driver out of service for 24 hours?",
     "optionA": "0.00%",
     "optionB": "0.02%",
     "optionC": "0.04%",
     "optionD": "0.08%",
     "correctAnswer": "B",
     "correctIndex": 1,
-    "explanation": "The BAC limit for school bus and daycare drivers is 0.02%."
+    "explanation": "School bus drivers need a commercial license. Driving a commercial vehicle with a measurable amount of alcohol, which starts at 0.02%, puts the driver out of service for 24 hours. A BAC of 0.04% or more also brings disqualification."
   },
   {
     "type": "State-Specific",
@@ -6052,14 +6052,14 @@
     "state": "DE",
     "questionId": "DE-033",
     "category": "stateUnique",
-    "question": "How many points accumulated within 24 months triggers mandatory action in Delaware?",
+    "question": "How many calculated points within 24 months bring mandatory action against a driver in Delaware?",
     "optionA": "Twelve points",
     "optionB": "Ten points",
     "optionC": "Fifteen points",
     "optionD": "Eight points",
     "correctAnswer": "A",
     "correctIndex": 0,
-    "explanation": "Accumulating twelve points within 24 months triggers mandatory action on a driver's record."
+    "explanation": "At 12 calculated points within 24 months, a driver must complete a behavior modification driving course or face a mandatory 2-month suspension. Points count in full for the first 12 months after the violation and at half value for the next 12."
   },
   {
     "type": "State-Specific",
@@ -6080,14 +6080,14 @@
     "state": "DE",
     "questionId": "DE-035",
     "category": "stateUnique",
-    "question": "How long do violation points count at their full value on your Delaware driving record?",
+    "question": "When Delaware calculates points to decide on action against a driver, how long does a violation count at full value?",
     "optionA": "Six months",
     "optionB": "Twenty-four months",
     "optionC": "Twelve months",
     "optionD": "Eighteen months",
     "correctAnswer": "C",
     "correctIndex": 2,
-    "explanation": "Violation points count at their full value for twelve months on a driving record."
+    "explanation": "In this calculation, points count at full value for the first 12 months from the violation date and at half value for the second 12 months."
   },
   {
     "type": "State-Specific",
@@ -8236,14 +8236,14 @@
     "state": "IA",
     "questionId": "IA-029",
     "category": "stateUnique",
-    "question": "On an undivided highway in Iowa, when must you stop for a school bus with flashing red lights?",
+    "question": "On a two-lane road in Iowa, who must stop for a school bus with its red lights flashing and stop arm out?",
     "optionA": "Only vehicles behind the bus must stop",
     "optionB": "Only the lane nearest the bus must stop",
     "optionC": "Traffic from both directions must stop",
     "optionD": "Only vehicles in a school zone must stop",
     "correctAnswer": "C",
     "correctIndex": 2,
-    "explanation": "On undivided highways in Iowa, vehicles traveling in both directions must stop when a school bus displays flashing red lights and the stop arm is extended."
+    "explanation": "On Iowa roads with three lanes or fewer, traffic in both directions must stop when a school bus stops with its stop arm out. On a highway with two or more lanes in each direction, drivers meeting the bus need not stop."
   },
   {
     "type": "State-Specific",
@@ -8264,11 +8264,11 @@
     "state": "IA",
     "questionId": "IA-031",
     "category": "stateUnique",
-    "question": "When are you exempt from requiring an Iowa driver's license for farm equipment?",
-    "optionA": "Between home and farm within 50 miles",
-    "optionB": "Between home and farm during daylight only",
-    "optionC": "Between home and farm within 2 miles",
-    "optionD": "Between two parcels of private farmland",
+    "question": "When can you drive farm equipment in Iowa without a driver's license?",
+    "optionA": "Between your home farm and farmland within 50 miles",
+    "optionB": "Between your home farm and any town, by day",
+    "optionC": "Between your home farm and farmland within 2 miles",
+    "optionD": "Between your home farm and a store within 10 miles",
     "correctAnswer": "C",
     "correctIndex": 2,
     "explanation": "You don't need an Iowa driver's license when driving farm equipment between your home farm and nearby farmland within 2 miles."
@@ -9762,14 +9762,14 @@
     "state": "IN",
     "questionId": "IN-018",
     "category": "cellPhone",
-    "question": "When must you turn on your headlights in Indiana?",
+    "question": "Which nighttime period does Indiana law set for headlights?",
     "optionA": "From sunset to sunrise",
-    "optionB": "From dusk to midnight only",
-    "optionC": "From 10 PM to 6 AM only",
-    "optionD": "From dark to dawn on highways",
+    "optionB": "From dusk to midnight",
+    "optionC": "From 10 PM to 6 AM",
+    "optionD": "From one hour after sunset to sunrise",
     "correctAnswer": "A",
     "correctIndex": 0,
-    "explanation": "Headlights must be on from sunset to sunrise and during conditions of reduced visibility."
+    "explanation": "Headlights must be on from sunset to sunrise and at any other time when visibility is less than 500 feet."
   },
   {
     "type": "State-Specific",
@@ -11162,28 +11162,28 @@
     "state": "KY",
     "questionId": "KY-038",
     "category": "stateUnique",
-    "question": "What is the rule for right turns on red when approaching a stopped school bus in Kentucky?",
-    "optionA": "Not allowed unless bus has moved",
+    "question": "What is the rule for right turns on red when approaching a school bus stopped with its stop arm and lights on in Kentucky?",
+    "optionA": "Not allowed unless you stop first",
     "optionB": "Not allowed, wait for bus",
     "optionC": "Not allowed unless no children present",
     "optionD": "Not allowed unless traffic is clear",
     "correctAnswer": "B",
     "correctIndex": 1,
-    "explanation": "A right turn on red is not allowed when a school bus with its stop arm extended is stopped at the intersection — drivers must wait for the bus."
+    "explanation": "You must stop and stay stopped until the bus has finished loading or unloading and is moving again, so you may not turn right on red past it. Only traffic from the opposite direction on a highway of four or more lanes divided by a raised barrier or unpaved median is exempt."
   },
   {
     "type": "State-Specific",
     "state": "KY",
     "questionId": "KY-039",
     "category": "stateUnique",
-    "question": "On a four-lane highway, who must stop for a school bus with flashing red lights in Kentucky?",
+    "question": "On a four-lane highway divided by a raised barrier or unpaved median, who must stop for a school bus with its stop arm and lights on in Kentucky?",
     "optionA": "All traffic from both directions",
     "optionB": "No one needs to stop",
     "optionC": "Same direction traffic only",
-    "optionD": "Only traffic behind the bus",
+    "optionD": "Only traffic in the lane beside the bus",
     "correctAnswer": "C",
     "correctIndex": 2,
-    "explanation": "On a four-lane highway, only traffic traveling in the same direction as the school bus must stop for its flashing red lights."
+    "explanation": "On a highway of four or more lanes divided by a raised barrier or unpaved median, traffic coming from the opposite direction need not stop. Without that divider, traffic in both directions must stop."
   },
   {
     "type": "State-Specific",
@@ -11617,7 +11617,7 @@
     "optionD": "Passengers may have open containers at any time",
     "correctAnswer": "C",
     "correctIndex": 2,
-    "explanation": "Both drivers and passengers are prohibited from possessing open alcoholic beverage containers while the vehicle is on a public highway."
+    "explanation": "In Louisiana, neither the driver nor a passenger may possess an open alcoholic beverage container in the passenger area while the vehicle is on a public highway. An open container in the trunk is allowed."
   },
   {
     "type": "State-Specific",
@@ -11736,14 +11736,14 @@
     "state": "LA",
     "questionId": "LA-039",
     "category": "stateUnique",
-    "question": "What is required when a highway has a dedicated center turn lane in Louisiana?",
-    "optionA": "Must yield to left-turn vehicles only",
-    "optionB": "Must treat it as a divided highway",
-    "optionC": "Must stop for school buses from both directions",
-    "optionD": "Must keep it clear for emergency vehicles",
+    "question": "On a Louisiana road with one lane each way and a center turn lane, a school bus stops with its signals on. What must drivers do?",
+    "optionA": "Stop only if they are behind the bus",
+    "optionB": "Stop only if they are facing the bus",
+    "optionC": "Stop in both directions",
+    "optionD": "Pass slowly in the center lane",
     "correctAnswer": "C",
     "correctIndex": 2,
-    "explanation": "When a highway has a dedicated center turn lane, drivers from both directions must stop for school buses."
+    "explanation": "A road with one lane in each direction and a two-way left-turn lane does not count as a divided highway. Drivers in both directions must stop for a school bus that has stopped for children with its signals on."
   },
   {
     "type": "State-Specific",
@@ -12856,11 +12856,11 @@
     "state": "MD",
     "questionId": "MD-039",
     "category": "stateUnique",
-    "question": "When do pedestrians have the right of way at crosswalks in Maryland?",
-    "optionA": "At marked crosswalks when signals show walk",
-    "optionB": "At marked crosswalks when obeying signals",
-    "optionC": "At marked and unmarked crosswalks when obeying signals",
-    "optionD": "At marked crosswalks during daylight hours",
+    "question": "At which crosswalks do pedestrians have the right of way in Maryland?",
+    "optionA": "Marked ones, but not unmarked ones",
+    "optionB": "Those with a walk signal, but no others",
+    "optionC": "Marked and unmarked ones, when obeying signals",
+    "optionD": "Marked ones by day, but none at night",
     "correctAnswer": "C",
     "correctIndex": 2,
     "explanation": "Pedestrians have the right of way at both marked and unmarked crosswalks when obeying traffic signals."
@@ -13360,14 +13360,14 @@
     "state": "ME",
     "questionId": "ME-035",
     "category": "stateUnique",
-    "question": "Can a motorist cross the center line in a no-passing zone to pass a bicyclist in Maine?",
+    "question": "May a motorist pass a bicyclist in a no-passing zone in Maine?",
     "optionA": "Yes, if done safely",
     "optionB": "No, never allowed",
     "optionC": "Only on rural roads",
     "optionD": "Only at speeds under 25 mph",
     "correctAnswer": "A",
     "correctIndex": 0,
-    "explanation": "Motorists may cross the center line in a no-passing zone to pass a bicyclist, provided it can be done safely."
+    "explanation": "Maine law lets a motorist pass a bicyclist going the same direction in a no-passing zone only when it is safe to do so."
   },
   {
     "type": "State-Specific",
@@ -13871,7 +13871,7 @@
     "optionD": "Merge right, then left at signal",
     "correctAnswer": "C",
     "correctIndex": 2,
-    "explanation": "A Left turn of this type requires the driver to go straight through the intersection and then make a U-turn at a designated median opening instead of turning left directly."
+    "explanation": "Instead of turning left directly, the driver goes straight through the intersection, or turns right, and then makes a U-turn at a median crossover."
   },
   {
     "type": "State-Specific",
@@ -14466,14 +14466,14 @@
     "state": "MN",
     "questionId": "MN-034",
     "category": "stateUnique",
-    "question": "What does Minnesota's expanded Move Over Law now include?",
+    "question": "What did the 2023 expansion of Minnesota's Move Over Law add?",
     "optionA": "Vehicles with emergency lights on",
     "optionB": "Vehicles with hazard lights on",
     "optionC": "Vehicles with flashing amber lights",
     "optionD": "Vehicles with roof lights on",
     "correctAnswer": "B",
     "correctIndex": 1,
-    "explanation": "The expanded Move Over Law now requires drivers to move over or slow down for any vehicle displaying hazard lights, not just emergency vehicles."
+    "explanation": "The 2023 expansion requires drivers to move over, or slow down if they cannot, for a stalled vehicle that has its hazard lights on or people visible outside it, not just for emergency and service vehicles."
   },
   {
     "type": "State-Specific",
@@ -15337,7 +15337,7 @@
     "question": "Under Mississippi's texting law, which message is not counted as a text message?",
     "optionA": "An email",
     "optionB": "An instant message",
-    "optionC": "A social media post",
+    "optionC": "A group text message",
     "optionD": "A weather or traffic alert",
     "correctAnswer": "D",
     "correctIndex": 3,
@@ -15349,13 +15349,13 @@
     "questionId": "MS-017",
     "category": "cellPhone",
     "question": "What activities count as texting under Mississippi law?",
-    "optionA": "Texts, emails, social",
+    "optionA": "Texts, instant messages, emails",
     "optionB": "Texts only",
     "optionC": "Instant messages only",
     "optionD": "Social media only",
     "correctAnswer": "A",
     "correctIndex": 0,
-    "explanation": "Texting under the law includes text messages, emails, and social media activity."
+    "explanation": "Text messages under the law include texts, instant messages and email. Reading or posting to social media on a handheld phone is a separate ban."
   },
   {
     "type": "State-Specific",
@@ -15509,7 +15509,7 @@
     "optionD": "40 mph",
     "correctAnswer": "D",
     "correctIndex": 3,
-    "explanation": "The minimum speed on interstate highways is 40 mph when no hazard exists."
+    "explanation": "The minimum speed on Mississippi interstate highways is 40 mph."
   },
   {
     "type": "State-Specific",
@@ -15530,28 +15530,28 @@
     "state": "MS",
     "questionId": "MS-030",
     "category": "stateUnique",
-    "question": "What is the minimum speed on four-lane U.S. highways in Mississippi?",
+    "question": "According to the Mississippi driver's manual, what is the minimum speed on four-lane U.S. highways?",
     "optionA": "25 mph",
-    "optionB": "30 mph",
+    "optionB": "45 mph",
     "optionC": "40 mph",
     "optionD": "35 mph",
-    "correctAnswer": "B",
-    "correctIndex": 1,
-    "explanation": "The minimum speed on four-lane U.S. highways is 30 mph when no hazard exists."
+    "correctAnswer": "C",
+    "correctIndex": 2,
+    "explanation": "The Mississippi driver's manual lists a minimum speed of 40 mph on four-lane state and U.S. highways, the same as on interstates."
   },
   {
     "type": "State-Specific",
     "state": "MS",
     "questionId": "MS-031",
     "category": "stateUnique",
-    "question": "When must headlights be used in Mississippi?",
-    "optionA": "30 min after dark to dawn",
-    "optionB": "30 min before rain to clearing",
-    "optionC": "30 min after sunset to sunrise",
-    "optionD": "30 min before highway entry",
+    "question": "During what nightly period should headlights be on in Mississippi?",
+    "optionA": "From 30 min after sunset to sunrise",
+    "optionB": "From sunset to 30 min before sunrise",
+    "optionC": "From sunset to sunrise",
+    "optionD": "From 30 min after dark to dawn",
     "correctAnswer": "C",
     "correctIndex": 2,
-    "explanation": "Headlights must be used from 30 minutes after sunset to 30 minutes before sunrise."
+    "explanation": "Use your headlights from sunset to sunrise, and at any other time when you cannot see clearly 500 feet ahead."
   },
   {
     "type": "State-Specific",
@@ -16216,14 +16216,14 @@
     "state": "MT",
     "questionId": "MT-039",
     "category": "stateUnique",
-    "question": "What vehicles are now included under Montana's Move Over Law?",
-    "optionA": "Emergency vehicles only",
-    "optionB": "Ambulance and fire vehicles only",
-    "optionC": "Emergency & utility work",
-    "optionD": "Police and tow vehicles only",
+    "question": "Which stopped vehicles does Montana's Move Over Law cover when their emergency lights are on?",
+    "optionA": "Emergency vehicles, but not tow trucks",
+    "optionB": "Police vehicles, but not snow plows",
+    "optionC": "Emergency and highway worker vehicles",
+    "optionD": "Highway worker vehicles, but not police",
     "correctAnswer": "C",
     "correctIndex": 2,
-    "explanation": "The Move Over Law covers both emergency vehicles and utility work vehicles."
+    "explanation": "The Move Over Law covers stopped law enforcement, emergency, and highway worker vehicles with their emergency lights on. Highway worker vehicles include tow trucks and snow plows."
   },
   {
     "type": "State-Specific",
@@ -17196,14 +17196,14 @@
     "state": "ND",
     "questionId": "ND-029",
     "category": "stateUnique",
-    "question": "What must slow-moving vehicles display on the rear in North Dakota?",
+    "question": "Which of these may slow-moving farm equipment display on the rear to meet North Dakota law?",
     "optionA": "A triangular orange emblem",
     "optionB": "A red flag on the left side",
-    "optionC": "Yellow reflective tape only",
-    "optionD": "A flashing blue light only",
+    "optionC": "Yellow reflective tape",
+    "optionD": "A flashing blue light",
     "correctAnswer": "A",
     "correctIndex": 0,
-    "explanation": "Slow-moving vehicles designed for 25 mph or less must display a triangular orange slow-moving vehicle emblem on the rear."
+    "explanation": "Farm equipment and machinery designed for 25 mph or less must display either a triangular orange slow-moving vehicle emblem or a rotating or flashing amber light on the road."
   },
   {
     "type": "State-Specific",
@@ -17280,7 +17280,7 @@
     "state": "ND",
     "questionId": "ND-035",
     "category": "stateUnique",
-    "question": "When must headlights be used during adverse weather in North Dakota?",
+    "question": "In adverse weather, at what visibility threshold does North Dakota begin to require headlights?",
     "optionA": "Cannot see clearly past 500 ft",
     "optionB": "Cannot see the road ahead at all",
     "optionC": "Cannot see vehicles clearly at 1,000 ft",
@@ -17350,14 +17350,14 @@
     "state": "ND",
     "questionId": "ND-040",
     "category": "stateUnique",
-    "question": "At what maximum speed are vehicles required to display a slow-moving vehicle emblem in North Dakota?",
-    "optionA": "15 mph or less designed speed",
-    "optionB": "20 mph or less designed speed",
-    "optionC": "25 mph or less designed speed",
-    "optionD": "30 mph or less designed speed",
+    "question": "In North Dakota, farm equipment up to what design speed must display a slow-moving vehicle emblem or an amber light?",
+    "optionA": "15 mph or less",
+    "optionB": "20 mph or less",
+    "optionC": "25 mph or less",
+    "optionD": "30 mph or less",
     "correctAnswer": "C",
     "correctIndex": 2,
-    "explanation": "Vehicles designed for operation at 25 mph or less must display a slow-moving vehicle emblem."
+    "explanation": "Farm equipment and machinery designed for 25 mph or less must display either a triangular slow-moving vehicle emblem or a rotating or flashing amber light on the road."
   },
   {
     "type": "State-Specific",
@@ -18834,14 +18834,14 @@
     "state": "NJ",
     "questionId": "NJ-026",
     "category": "seatbeltChild",
-    "question": "Until what age or height must a child ride in a booster seat in New Jersey?",
+    "question": "Until what age or height must a child ride in a child safety seat or booster seat in New Jersey?",
     "optionA": "Until age 6 or 50 inches tall",
     "optionB": "Until age 8 or 57 inches tall",
     "optionC": "Until age 10 or 60 inches tall",
     "optionD": "Until age 5 or 48 inches tall",
     "correctAnswer": "B",
     "correctIndex": 1,
-    "explanation": "A child must ride in a booster seat until reaching age 8 or 57 inches tall, whichever comes first. After that, the seat belt must fit properly."
+    "explanation": "A child must ride in a child safety seat or booster seat until reaching age 8 or 57 inches tall, whichever comes first. After that, the seat belt must fit properly."
   },
   {
     "type": "State-Specific",
@@ -19241,10 +19241,10 @@
     "questionId": "NM-015",
     "category": "cellPhone",
     "question": "What phone use is prohibited for learner's permit and provisional license holders in New Mexico?",
-    "optionA": "All handheld phone calls",
-    "optionB": "All text messaging",
+    "optionA": "Only handheld phone calls",
+    "optionB": "Only text messaging",
     "optionC": "All phone use while driving",
-    "optionD": "All video streaming",
+    "optionD": "Only video streaming",
     "correctAnswer": "C",
     "correctIndex": 2,
     "explanation": "Learner's permit and provisional license holders are prohibited from all phone use while driving."
@@ -20024,11 +20024,11 @@
     "state": "NV",
     "questionId": "NV-031",
     "category": "stateUnique",
-    "question": "When are headlights required in Nevada?",
-    "optionA": "From dusk to dawn only",
-    "optionB": "During rain or snow only",
-    "optionC": "Half hour after sunset to before sunrise",
-    "optionD": "On highways only",
+    "question": "Which nighttime period does Nevada law set for required headlights?",
+    "optionA": "Half hour before sunset to half hour after sunrise",
+    "optionB": "One hour after sunset to one hour before sunrise",
+    "optionC": "Half hour after sunset to half hour before sunrise",
+    "optionD": "Two hours after sunset to two hours before sunrise",
     "correctAnswer": "C",
     "correctIndex": 2,
     "explanation": "Nevada requires headlights from a half hour after sunset until a half hour before sunrise, and whenever light is poor or people and vehicles cannot be seen at 1,000 feet."
@@ -20402,10 +20402,10 @@
     "state": "NY",
     "questionId": "NY-018",
     "category": "cellPhone",
-    "question": "What restriction applies to commercial drivers stopped in traffic in New York?",
-    "optionA": "Cannot use unless fully parked",
+    "question": "What rule on handheld phones applies to commercial drivers stopped in traffic in New York?",
+    "optionA": "Can use until traffic moves",
     "optionB": "Cannot use even when stopped",
-    "optionC": "Cannot use without a headset",
+    "optionC": "Can use for brief calls",
     "optionD": "Cannot text but can call",
     "correctAnswer": "B",
     "correctIndex": 1,
@@ -20850,14 +20850,14 @@
     "state": "OH",
     "questionId": "OH-010",
     "category": "gdlLicensing",
-    "question": "Can probationary license holders use hands-free cell phone features in Ohio?",
-    "optionA": "No, hands-free is the only exception",
-    "optionB": "No, all device use prohibited",
-    "optionC": "No, unless the driver is over 17",
-    "optionD": "No, except for emergency calls",
+    "question": "Except in an emergency, can probationary license holders make hands-free phone calls while driving in Ohio?",
+    "optionA": "Yes, hands-free calls are allowed",
+    "optionB": "No, hands-free calls are banned too",
+    "optionC": "No, unless the driver is 17 or older",
+    "optionD": "Yes, if the calls are short",
     "correctAnswer": "B",
     "correctIndex": 1,
-    "explanation": "Probationary license holders are prohibited from all device use, including hands-free features, while driving."
+    "explanation": "Ohio bars probationary license holders from using a phone in any way while driving, including hands-free calls. Exceptions cover emergencies and a navigation device used by voice or hands-free."
   },
   {
     "type": "State-Specific",
@@ -20941,7 +20941,7 @@
     "optionD": "Yes, while stopped at the red light",
     "correctAnswer": "D",
     "correctIndex": 3,
-    "explanation": "Ohio's distracted driving law lets drivers 18 and older use a phone while stopped at a traffic signal showing red. Drivers under 18 may not use a phone at all except for emergencies."
+    "explanation": "Ohio's distracted driving law lets drivers 18 and older use a phone while stopped at a traffic signal showing red. Drivers under 18 may not use a phone except for emergencies or hands-free navigation."
   },
   {
     "type": "State-Specific",
@@ -21666,10 +21666,10 @@
     "optionA": "Any amount of damage",
     "optionB": "$500 or more",
     "optionC": "$1,000 or more",
-    "optionD": "$300 or more",
+    "optionD": "$3,000 or more",
     "correctAnswer": "D",
     "correctIndex": 3,
-    "explanation": "A written accident report must be filed with DPS when property damage is $300 or more."
+    "explanation": "Since November 1, 2026, the property damage threshold for a written report to DPS is $3,000, up from $300. The report is due if the collision has not been settled within six months. No report is needed when everyone agrees to exchange information and only vehicles were damaged, with no injury or death."
   },
   {
     "type": "State-Specific",
@@ -22362,14 +22362,14 @@
     "state": "OR",
     "questionId": "OR-038",
     "category": "stateUnique",
-    "question": "What child restraint is required for children under 8 years old in Oregon?",
+    "question": "What child restraint is required in Oregon for children under 8 who are shorter than 4 feet 9 inches?",
     "optionA": "Regular seatbelt only",
     "optionB": "An approved child safety seat or booster seat",
     "optionC": "Lap belt only",
     "optionD": "No specific requirement",
     "correctAnswer": "B",
     "correctIndex": 1,
-    "explanation": "Oregon requires all children under age 8 to be secured in an appropriate child safety seat or booster seat — a seatbelt alone is not sufficient until they meet the age and size requirements."
+    "explanation": "Oregon requires a child safety seat or booster seat until a child is 8 years old or at least 4 feet 9 inches tall and the adult belt fits correctly."
   },
   {
     "type": "State-Specific",
@@ -23517,7 +23517,7 @@
     "optionD": "Yes, after full stop and yielding",
     "correctAnswer": "D",
     "correctIndex": 3,
-    "explanation": "Drivers may turn right on red after coming to a full stop and yielding to all oncoming traffic and pedestrians, unless a 'no turn on red' sign is posted."
+    "explanation": "Drivers may turn right on red after a full stop, unless a 'no turn on red' sign is posted or the signal is a red arrow. They must yield to pedestrians and to vehicles in the intersection or close enough to be a hazard."
   },
   {
     "type": "State-Specific",
@@ -23748,14 +23748,14 @@
     "state": "SC",
     "questionId": "SC-017",
     "category": "stateUnique",
-    "question": "In South Carolina, who is responsible for ensuring passengers 17 and younger wear a seat belt?",
+    "question": "In South Carolina, who is responsible for making sure passengers 17 and younger without a license or permit wear a seat belt?",
     "optionA": "The driver of the vehicle",
     "optionB": "The passenger themselves",
     "optionC": "The vehicle owner",
     "optionD": "The front-seat passenger only",
     "correctAnswer": "A",
     "correctIndex": 0,
-    "explanation": "The driver is responsible for ensuring every occupant 17 years of age or younger wears a safety belt or is secured in a child restraint system."
+    "explanation": "The driver must require each occupant 17 or younger to wear a safety belt or be secured in a child restraint system. An occupant that age who has a driver's license or permit is responsible for their own belt."
   },
   {
     "type": "State-Specific",
@@ -23763,13 +23763,13 @@
     "questionId": "SC-018",
     "category": "cellPhone",
     "question": "What activities are prohibited while driving under South Carolina's hands-free law?",
-    "optionA": "Making phone calls while driving",
-    "optionB": "Reading texts/videos or using device",
-    "optionC": "Browsing social media while driving",
-    "optionD": "Recording video while driving",
+    "optionA": "Making hands-free phone calls",
+    "optionB": "Reading texts or holding a phone",
+    "optionC": "Following hands-free GPS directions",
+    "optionD": "Listening to audio hands-free",
     "correctAnswer": "B",
     "correctIndex": 1,
-    "explanation": "Reading texts or videos and using a handheld device are prohibited while driving."
+    "explanation": "While driving you may not hold a phone, read, write or send texts, or watch videos. Calls, navigation and audio are allowed hands-free."
   },
   {
     "type": "State-Specific",
@@ -23944,14 +23944,14 @@
     "state": "SC",
     "questionId": "SC-031",
     "category": "stateUnique",
-    "question": "When must you use headlights in South Carolina?",
-    "optionA": "When driving at night",
-    "optionB": "When driving in heavy rain",
+    "question": "Besides at night, when does South Carolina law require headlights?",
+    "optionA": "Only in highway work zones",
+    "optionB": "Only in tunnels",
     "optionC": "When using wipers",
     "optionD": "When driving on highways",
     "correctAnswer": "C",
     "correctIndex": 2,
-    "explanation": "Headlights must be used whenever windshield wipers are in use."
+    "explanation": "South Carolina requires headlights from a half hour after sunset to a half hour before sunrise, and when wipers are in use because of rain, sleet or snow."
   },
   {
     "type": "State-Specific",
@@ -24059,11 +24059,11 @@
     "question": "Where must open containers of alcohol be stored in a vehicle in South Carolina?",
     "optionA": "Under the driver's seat",
     "optionB": "In the glove compartment",
-    "optionC": "Behind the back seat",
+    "optionC": "On the back seat floor",
     "optionD": "In the trunk or luggage compartment",
     "correctAnswer": "D",
     "correctIndex": 3,
-    "explanation": "Open containers of alcohol must be stored in the trunk or luggage compartment of a vehicle."
+    "explanation": "Open containers of beer or wine must be kept in the trunk or luggage compartment. Opened liquor may also be in a cargo area separate from the driver's and passengers' compartments."
   },
   {
     "type": "State-Specific",
@@ -24497,7 +24497,7 @@
     "optionD": "Primary enforcement",
     "correctAnswer": "D",
     "correctIndex": 3,
-    "explanation": "All occupants 17 years old and under must wear a seat belt under primary enforcement, meaning officers can stop a vehicle solely for this violation."
+    "explanation": "Passengers aged 14 to 17 must wear a seat belt under primary enforcement, meaning officers can stop a vehicle solely for this violation. The secondary enforcement rule belongs to the separate law on drivers and front seat passengers."
   },
   {
     "type": "State-Specific",
@@ -25652,14 +25652,14 @@
     "state": "TX",
     "questionId": "TX-033",
     "category": "stateUnique",
-    "question": "What must you do if involved in a crash with property damage over $1,000 in Texas?",
-    "optionA": "No report is necessary",
-    "optionB": "Only notify your insurer",
-    "optionC": "File a crash report with DPS",
-    "optionD": "Report it within 30 days",
+    "question": "Police investigate a Texas crash that caused over $1,000 in property damage. Who must file the written crash report?",
+    "optionA": "No one, no report is needed",
+    "optionB": "The drivers' insurance companies",
+    "optionC": "The investigating officer",
+    "optionD": "Each driver, within 10 days",
     "correctAnswer": "C",
     "correctIndex": 2,
-    "explanation": "Crashes involving injury, death, or property damage of $1,000 or more must be reported to the Department of Public Safety within 10 days using the CR-2 crash report form."
+    "explanation": "An officer who investigates a crash with injury, death, or property damage of $1,000 or more must send a written report to the Texas Department of Transportation within 10 days. The old driver's crash report, Form CR-2, is no longer used."
   },
   {
     "type": "State-Specific",
@@ -26646,14 +26646,14 @@
     "state": "VA",
     "questionId": "VA-024",
     "category": "seatbeltLaws",
-    "question": "As of 2025, who is required to wear a seatbelt in Virginia?",
+    "question": "Who must be secured by a seat belt or child restraint in a vehicle in Virginia?",
     "optionA": "Only front seat occupants",
     "optionB": "Only occupants under 18",
     "optionC": "All occupants regardless of seating position",
     "optionD": "Only the driver and front passenger",
     "correctAnswer": "C",
     "correctIndex": 2,
-    "explanation": "All occupants of motor vehicles must be restrained by a seatbelt regardless of age or seating position."
+    "explanation": "With few exceptions, everyone in a motor vehicle must be secured, whatever their seat. Adults and older children wear a seat belt, and children under 8 ride in a child restraint device."
   },
   {
     "type": "State-Specific",
@@ -27472,28 +27472,28 @@
     "state": "WA",
     "questionId": "WA-003",
     "category": "gdlLicensing",
-    "question": "During the learner's permit phase in Washington, who must accompany the permit holder in the vehicle?",
-    "optionA": "Licensed adult 21+ w/ 1 yr",
-    "optionB": "Licensed adult 18+ w/ 3 yrs",
-    "optionC": "Licensed adult 21+ w/ 5 yrs",
-    "optionD": "Licensed adult 25+ w/ 5 yrs",
+    "question": "During the learner's permit phase in Washington, what is the least driving experience a licensed driver needs to accompany the permit holder?",
+    "optionA": "At least 1 year",
+    "optionB": "At least 3 years",
+    "optionC": "At least 5 years",
+    "optionD": "At least 10 years",
     "correctAnswer": "C",
     "correctIndex": 2,
-    "explanation": "During the learner's permit phase, a licensed adult 21 or older with at least 5 years of driving experience must accompany the permit holder."
+    "explanation": "A licensed driver with at least 5 years of driving experience, or a driver training course instructor, must sit beside the permit holder."
   },
   {
     "type": "State-Specific",
     "state": "WA",
     "questionId": "WA-004",
     "category": "gdlLicensing",
-    "question": "For the first six months of an Intermediate Driver's License, who can be passengers in the vehicle?",
+    "question": "For the first six months of an Intermediate Driver's License, which passengers under age 20 may ride in the vehicle?",
     "optionA": "Any friends from school",
     "optionB": "One non-family passenger only",
     "optionC": "Up to two non-family passengers",
     "optionD": "Immediate family members only",
     "correctAnswer": "D",
     "correctIndex": 3,
-    "explanation": "For the first six months of an Intermediate Driver's License, only immediate family members may be passengers in the vehicle."
+    "explanation": "For the first six months of an Intermediate Driver's License, passengers under age 20 may ride in the vehicle only if they are immediate family members."
   },
   {
     "type": "State-Specific",
@@ -27584,14 +27584,14 @@
     "state": "WA",
     "questionId": "WA-011",
     "category": "gdlLicensing",
-    "question": "Who can certify that a teen has completed the required supervised driving hours for an Intermediate License?",
-    "optionA": "Parent, guardian, or licensed instructor",
-    "optionB": "Parent or guardian only",
-    "optionC": "Parent, guardian, or employer",
-    "optionD": "Parent or licensed driving instructor only",
+    "question": "Which list does Washington law give of people who can certify a teen's supervised driving hours for an Intermediate License?",
+    "optionA": "Parent, guardian, licensed instructor, or employer",
+    "optionB": "Parent, guardian, school counselor, or doctor",
+    "optionC": "Parent, guardian, employer, or responsible adult",
+    "optionD": "Parent, guardian, or licensed instructor",
     "correctAnswer": "C",
     "correctIndex": 2,
-    "explanation": "A parent, guardian, or employer can certify that a teen has completed the required supervised driving hours for an Intermediate License."
+    "explanation": "A parent, guardian, employer, or responsible adult can certify that a teen has completed the required supervised driving hours for an Intermediate License."
   },
   {
     "type": "State-Specific",
@@ -27852,12 +27852,12 @@
     "category": "stateUnique",
     "question": "On a multi-lane highway in Washington, when should you use the left lane?",
     "optionA": "Anytime you prefer",
-    "optionB": "For passing or turning left only",
-    "optionC": "Only during rush hour",
+    "optionB": "For passing or turning left",
+    "optionC": "During rush hour",
     "optionD": "When driving the speed limit",
     "correctAnswer": "B",
     "correctIndex": 1,
-    "explanation": "Drivers must keep right on multi-lane highways and use the left lane for passing or turning left only."
+    "explanation": "Drivers must keep right on multi-lane highways. The left lane is for passing, traveling faster than the traffic flow, letting traffic merge, or preparing for a left turn."
   },
   {
     "type": "State-Specific",
@@ -28396,14 +28396,14 @@
     "state": "WI",
     "questionId": "WI-029",
     "category": "stateUnique",
-    "question": "How far before a turn must you signal in Wisconsin?",
-    "optionA": "At least 50 feet",
-    "optionB": "At least 100 feet",
-    "optionC": "At least 200 feet",
-    "optionD": "At least 150 feet",
+    "question": "If you are turning at an intersection in Wisconsin, about how far before the turn should you start signaling?",
+    "optionA": "About 50 feet",
+    "optionB": "About 100 feet",
+    "optionC": "About 200 feet",
+    "optionD": "About 150 feet",
     "correctAnswer": "B",
     "correctIndex": 1,
-    "explanation": "Drivers must signal continuously for at least 100 feet before making a turn."
+    "explanation": "Wisconsin's handbook says to start signaling about three seconds, or about 100 feet, before a turn at an intersection."
   },
   {
     "type": "State-Specific",
@@ -28424,7 +28424,7 @@
     "state": "WI",
     "questionId": "WI-031",
     "category": "stateUnique",
-    "question": "When must you use headlights in Wisconsin?",
+    "question": "How soon after sunset must you start using headlights in Wisconsin?",
     "optionA": "30 min after sunset",
     "optionB": "60 min after sunset",
     "optionC": "15 min after sunset",
@@ -29503,13 +29503,13 @@
     "questionId": "WY-028",
     "category": "stateUnique",
     "question": "What can WYDOT restrict highway travel to during hazardous winter conditions in Wyoming?",
-    "optionA": "Vehicles with chains or snow tires",
-    "optionB": "Only commercial vehicles",
-    "optionC": "Four-door vehicles only",
+    "optionA": "Vehicles with chains, snow tires, or all-wheel drive",
+    "optionB": "Vehicles with front-wheel drive or four doors",
+    "optionC": "Vehicles with Wyoming plates or commercial permits",
     "optionD": "No restrictions are allowed",
     "correctAnswer": "A",
     "correctIndex": 0,
-    "explanation": "During hazardous winter conditions, highway travel can be restricted to vehicles with chains or snow tires."
+    "explanation": "During hazardous winter conditions, highway travel can be restricted to vehicles with tire chains or adequate snow tires, all-wheel drive vehicles, and emergency vehicles, including snow plows."
   },
   {
     "type": "State-Specific",
@@ -29573,13 +29573,13 @@
     "questionId": "WY-033",
     "category": "stateUnique",
     "question": "Under extremely hazardous winter conditions, what vehicles may Wyoming restrict travel to?",
-    "optionA": "All-wheel drive only",
-    "optionB": "Emergency vehicles and snow plows",
-    "optionC": "Commercial trucks only",
-    "optionD": "No vehicles allowed",
+    "optionA": "Emergency vehicles, and all-wheel drive with any tires",
+    "optionB": "Emergency vehicles, and those with chains or all-wheel drive with snow tires",
+    "optionC": "Emergency vehicles, and commercial trucks with any tires",
+    "optionD": "Emergency vehicles, and two-wheel drive with snow tires",
     "correctAnswer": "B",
     "correctIndex": 1,
-    "explanation": "Under extremely hazardous winter conditions, travel may be restricted to emergency vehicles and snow plows."
+    "explanation": "Under extremely hazardous winter conditions, travel may be restricted to emergency vehicles, including snow plows, vehicles with tire chains, and all-wheel drive vehicles with adequate snow tires."
   },
   {
     "type": "State-Specific",
@@ -29642,11 +29642,11 @@
     "state": "WY",
     "questionId": "WY-038",
     "category": "stateUnique",
-    "question": "When are headlights required due to weather conditions in Wyoming?",
-    "optionA": "Visibility <1500 ft",
-    "optionB": "Visibility <1000 ft",
-    "optionC": "Visibility <500 ft",
-    "optionD": "Visibility <2000 ft",
+    "question": "Below what visibility do headlights become required due to weather in Wyoming?",
+    "optionA": "1,500 feet",
+    "optionB": "1,000 feet",
+    "optionC": "500 feet",
+    "optionD": "2,000 feet",
     "correctAnswer": "B",
     "correctIndex": 1,
     "explanation": "Headlights are required whenever visibility drops below 1,000 feet due to weather conditions."
@@ -30265,7 +30265,7 @@
     "optionD": "Nine months minimum",
     "correctAnswer": "B",
     "correctIndex": 1,
-    "explanation": "Arizona requires teens to hold a valid instruction permit for at least six months before applying for a Class G license. This holding period ensures new drivers gain experience before taking the road test."
+    "explanation": "Arizona requires teens to hold a valid instruction permit for at least six months before applying for a Class G license."
   },
   {
     "type": "State-Specific",
@@ -30335,21 +30335,21 @@
     "optionD": "Nine months after the license is issued",
     "correctAnswer": "C",
     "correctIndex": 2,
-    "explanation": "Class G restrictions, including the midnight curfew and passenger limits, apply only for the first six months after the license is issued. When a driver turns 18, the Class G automatically converts to a standard Class D license."
+    "explanation": "Class G restrictions, including the midnight curfew and passenger limit, apply for the first six months after the license is issued and end sooner if the driver turns 18. From age 18, a Class G holder may apply for a standard Class D license."
   },
   {
     "type": "State-Specific",
     "state": "AZ",
     "questionId": "AZ-008",
     "category": "gdlLicensing",
-    "question": "A Class G driver can transport multiple passengers under 18 if which condition is met?",
+    "question": "During the first six months of a Class G license, which condition lets the driver carry several passengers under 18?",
     "optionA": "The driver has had their license for 3 months",
     "optionB": "All passengers wear seatbelts",
     "optionC": "It's during daytime hours only",
     "optionD": "A licensed parent or guardian is seated beside the driver",
     "correctAnswer": "D",
     "correctIndex": 3,
-    "explanation": "The passenger restriction for Class G drivers is waived when a licensed parent or legal guardian occupies the seat directly beside the teen driver, providing immediate supervision over all occupants."
+    "explanation": "For the first six months, a Class G driver may carry only one passenger under 18. The limit does not apply when a licensed parent or legal guardian sits beside the driver, or when the passengers are the driver's siblings."
   },
   {
     "type": "State-Specific",
@@ -30370,14 +30370,14 @@
     "state": "AZ",
     "questionId": "AZ-010",
     "category": "gdlLicensing",
-    "question": "At what age does a Class G license automatically become a Class D license?",
+    "question": "At what age can the holder of an Arizona Class G license first apply for a Class D license?",
     "optionA": "17 years old",
     "optionB": "18 years old",
     "optionC": "19 years old",
     "optionD": "21 years old",
     "correctAnswer": "B",
     "correctIndex": 1,
-    "explanation": "Class G licenses are exclusively for drivers under 18. When a teen with a Class G license turns 18, the license automatically upgrades to a standard Class D license, removing all graduated licensing restrictions."
+    "explanation": "A Class G holder may apply for a Class D license on or after their 18th birthday. The Class G curfew and passenger limits also stop applying at 18."
   },
   {
     "type": "State-Specific",
@@ -30783,7 +30783,7 @@
     "optionD": "Emergency flares only",
     "correctAnswer": "C",
     "correctIndex": 2,
-    "explanation": "Arizona's extreme heat can turn a minor breakdown into a life-threatening emergency within minutes. Always carry water to stay hydrated and a charged cell phone to call for help if your vehicle becomes disabled in the desert heat."
+    "explanation": "In Arizona's summer heat, always carry water to avoid dehydration, and keep your cell phone charged so you can call for help if your vehicle breaks down."
   },
   {
     "type": "State-Specific",

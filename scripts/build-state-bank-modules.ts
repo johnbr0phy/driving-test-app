@@ -8,8 +8,9 @@
  *                                     landings, tests and lib/banks/all.ts
  *   data/universal/shared/<stem>-questions.json
  *                                     the rows a family's states list from other
- *                                     state banks, so that one state's chunk
- *                                     does not hold every sibling's bank
+ *                                     state banks (and, in the same list, from the
+ *                                     national bank), so that one state's chunk
+ *                                     does not hold every bank it draws on
  *
  *   npx tsx scripts/build-state-bank-modules.ts [--check]
  *
@@ -66,7 +67,7 @@ for (const v of EXAM_VARIANTS) {
     const listedIds = new Set(Object.values(list.categories).flat());
     const source: Question[] = [];
     for (const path of siblings ?? [national]) {
-      if (siblings && (path === bank || !listableBanks(v.variantOf as string).includes(path))) throw new Error(`${listPath}: ${path} is not a state bank this family may list`);
+      if (siblings && path !== national && (path === bank || !listableBanks(v.variantOf as string).includes(path))) throw new Error(`${listPath}: ${path} is not a bank this family may list`);
       const rows = readBank(path);
       if (siblings && !rows.some((q) => listedIds.has(q.questionId))) throw new Error(`${listPath}: no listed question comes from ${path}`);
       source.push(...rows);

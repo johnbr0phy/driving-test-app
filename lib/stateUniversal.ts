@@ -17,7 +17,7 @@ import type { Question } from "@/types";
 export interface UniversalList {
   /** The state version, e.g. "pesticide-pa". */
   exam: string;
-  /** The bank file the IDs come from: the national one, or a list of state banks (siblings, or a related family's). */
+  /** The bank file the IDs come from: the national one, or a list of state banks (siblings, or a related family's), which may name the national one too. */
   bank: string | string[];
   /** Question IDs of those banks under the state's category keys. */
   categories: Record<string, string[]>;

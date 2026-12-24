@@ -1,8 +1,8 @@
 {
-  "author": "builder-contractorlaw-ga",
-  "novice": "novice-contractorlaw-ga",
-  "choices": "choices-contractorlaw-ga",
-  "reviewer": "reader-contractorlaw-ga",
+  "author": "builder-contractorlaw-ga, writer-contractor-va-ga",
+  "novice": "novice-contractorlaw-ga, novice-contractor-r1, novice-contractor-r2",
+  "choices": "choices-contractorlaw-ga, choices-contractor-r1, choices-contractor-r2",
+  "reviewer": "reader-contractorlaw-ga, subject-contractor-va-ga, subject-contractor-ms-sc-ut",
   "items": {
     "CBLGA-GALIC-001": {
       "mistakes": {
@@ -653,6 +653,240 @@
       "rule": "Must know the lead pamphlet cannot be given more than 60 days ahead.",
       "pick": 0,
       "why": "S"
+    },
+    "CBLGA-GALIC-006": {
+      "mistakes": {
+        "0": "Assumes a change of officers must be reported almost at once.",
+        "1": "Assumes a two-week reporting window like many employer notices.",
+        "2": "Uses the 30 days that apply to the individual licensee or qualifying agent."
+      },
+      "defence": "",
+      "revision": "fe0692e20322b3100987b4dd2030965a111aea917ecd0d907e929dc58315102d",
+      "novice": "knowledge",
+      "rule": "The deadline for a company to report an officer change.",
+      "pick": 2,
+      "why": "S"
+    },
+    "CBLGA-GALIC-007": {
+      "mistakes": {
+        "0": "Thinks the entry-level license needs only one year on the job.",
+        "2": "Assumes three years, a common trade experience period elsewhere.",
+        "3": "Uses the four years that apply to residential-light commercial and commercial licenses."
+      },
+      "defence": "All four options are whole years in the range states use for entry licenses, and nothing in the stem favors one. The word basic pulls a beginner toward 1 year as much as 2. The 4-year option is the real Georgia total for the higher license classes, so the learner must know which class carries two years.",
+      "revision": "46bb2b752e47a0c040ddeab3536a36c73f878389d12a42eff9a2a6a8be03f833",
+      "novice": "knowledge",
+      "rule": "The experience years for residential-basic through work under a licensee; one and two years both fit a 'basic' license.",
+      "pick": 1,
+      "why": "G"
+    },
+    "CBLGA-GALIC-008": {
+      "mistakes": {
+        "0": "Uses the $300,000 minimum for a residential-basic license.",
+        "2": "Uses the common $1 million per-occurrence policy limit that owners ask for in contracts.",
+        "3": "Uses the common $2 million aggregate limit of a commercial policy."
+      },
+      "defence": "",
+      "revision": "7e4e6b3548a5178c3070928aaed2300b16d1bccf869d219a18a96e99484f987a",
+      "novice": "knowledge",
+      "rule": "Needs Georgia's liability insurance minimum for general contractor applicants; the familiar $1 million figure competes with $300,000, $500,000 and $2 million.",
+      "pick": 2,
+      "why": "K"
+    },
+    "CBLGA-GALIC-009": {
+      "mistakes": {
+        "0": "Confuses the contract limit with a $500,000 insurance figure.",
+        "2": "Expects the tier to reach mid-size commercial jobs.",
+        "3": "Thinks the tier shuts out only very large projects."
+      },
+      "defence": "",
+      "revision": "b0290dd2b11237970fc07d7777eee1e83ccab1a10eff480ef6df9932faf8d525",
+      "novice": "knowledge",
+      "rule": "The limited tier single-contract ceiling; 'limited' alone would push a guesser to the smallest figure without settling it.",
+      "pick": 0,
+      "why": "G"
+    },
+    "CBLGA-GALIC-010": {
+      "mistakes": {
+        "0": "Assumes contractor licenses renew every year.",
+        "1": "Assumes the license runs to the end of the following calendar year.",
+        "3": "Takes the end of the penalty period for the due date."
+      },
+      "defence": "",
+      "revision": "417f21ec30ae8dd952761074febc8448683ad10c21b4440dfd3a5ccf91822546",
+      "novice": "knowledge",
+      "rule": "The renewal cycle length and fixed expiry date; matching June narrows it to two options but not one year against two.",
+      "pick": 2,
+      "why": "K"
+    },
+    "CBLGA-GALIC-011": {
+      "mistakes": {
+        "0": "Assumes a short grace period of about 60 days.",
+        "1": "Assumes the state allows one quarter to catch up.",
+        "3": "Assumes a lapsed license can be renewed for a full year."
+      },
+      "defence": "The stem says only that a late fee is payable, which fits a grace period of any of these lengths. A full year is the natural guess for a two-year license and 2 or 3 months for a short grace period. Choosing 6 months needs the statute's late window, or the board's June 30 to December 31 penalty period.",
+      "revision": "89d4e7fe2fdf5425fc0fe1ece3bbb1d92037f191f00e6799f918a9994eabcbbb",
+      "novice": "knowledge",
+      "rule": "The late renewal window after expiry.",
+      "pick": 2,
+      "why": "G"
+    },
+    "CBLGA-GALIC-012": {
+      "mistakes": {
+        "0": "Thinks two months without work is enough to treat a job as abandoned.",
+        "2": "Uses the 120 days the board rules give to replace a qualifying agent.",
+        "3": "Uses the 180 days the statute gives to replace a qualifying agent, or a typical permit lapse period."
+      },
+      "defence": "Each option is a plausible length of silence on a job site and the stem gives no duration. Two competitors are live figures from Georgia contractor law: 120 days in the board rules and 180 days in the statute for replacing a qualifying agent. A learner who half remembers the chapter can pick those; only the abandonment rule gives 90.",
+      "revision": "13741295a0851fd4d836adef7471bd36a7b2aaccecc07f2d474aca80fd4563f8",
+      "novice": "knowledge",
+      "rule": "The inactivity period that raises the presumption of abandonment.",
+      "pick": 1,
+      "why": "G"
+    },
+    "CBLGA-GALIC-013": {
+      "mistakes": {
+        "0": "Recalls the $500 figure that was the criminal minimum before 2024.",
+        "1": "Confuses it with the $1,000 criminal minimum for unlicensed contracting.",
+        "2": "Confuses it with the $2,500 job value known from the licensing exemption."
+      },
+      "defence": "",
+      "revision": "24acacf287cfce96c78f6bb9e9995a11202ed40d68533ae7cc1ba8c19cd1d6a4",
+      "novice": "knowledge",
+      "rule": "The ceiling on the division's administrative fine per violation; 'top' does not show which figure is the legal cap.",
+      "pick": 2,
+      "why": "G"
+    },
+    "CBLGA-GALIC-014": {
+      "mistakes": {
+        "0": "Uses the six-hour cap for residential-light commercial contractors.",
+        "2": "Assumes ten hours, one more step up from the residential classes.",
+        "3": "Assumes one hour a month, or twelve a year."
+      },
+      "defence": "",
+      "revision": "d8555a97fa31b6fe7c71c6cc4758820e5ad230b8237d248c33eea3aad72b4208",
+      "novice": "knowledge",
+      "rule": "Needs the statutory cap on yearly CE hours for commercial general contractors; 6, 8, 10 and 12 are equally ordinary.",
+      "pick": 0,
+      "why": "G"
+    },
+    "CBLGA-GALIC-015": {
+      "mistakes": {
+        "0": "Thinks a short six-month wait shows the first house was not built for sale.",
+        "1": "Believes an owner may build one house a year without a license.",
+        "2": "Remembers a wait of more than a year but not the full two years."
+      },
+      "defence": "",
+      "revision": "1b8094d3382e3077b4362e7f72cc8593536ff986b8b00896c99a4aeab8f41daa",
+      "novice": "knowledge",
+      "rule": "The waiting period after a certificate of occupancy before an owner may build again without a license.",
+      "pick": 1,
+      "why": "G"
+    },
+    "CBLGA-GALIC-016": {
+      "mistakes": {
+        "1": "Uses the 45 days a company has to report changed application details.",
+        "2": "Assumes a family gets two months to settle affairs first.",
+        "3": "Assumes notice can wait 90 days, like a short estate deadline."
+      },
+      "defence": "",
+      "revision": "d5c8a46dad85d517478c8e77baab99040dcf90c38939212f468e3eeecceb239a",
+      "novice": "knowledge",
+      "rule": "The notice deadline for a relative finishing a deceased individual licensee's contract.",
+      "pick": 3,
+      "why": "G"
+    },
+    "CBLGA-GALIC-017": {
+      "mistakes": {
+        "0": "Uses the two years that must be with a commercial general contractor as the whole requirement.",
+        "1": "Thinks the commercial license asks for three years of work in the field.",
+        "3": "Adds the two contractor years on top of the four instead of counting them inside."
+      },
+      "defence": "The reader marked this pick as a guess, and the options carry no cue to four years: they are bare, evenly worded figures and the key is neither the lowest nor the highest. Two years is the strongest rival, because the same rule separately asks for two years with a commercial general contractor, and six years is what a learner gets by adding those two to the four. Choosing four needs the knowledge that the two years count inside a four-year total.",
+      "revision": "7981f079e0ca95fb80f974de6ce513c87f8df0f3a68450f5d538ffcce857cb46",
+      "novice": "knowledge",
+      "rule": "The experience years required for a commercial general contractor without college credit.",
+      "pick": 2,
+      "why": "G"
+    },
+    "CBLGA-GALIC-018": {
+      "mistakes": {
+        "0": "Assumes a misdemeanor can end in a small token fine.",
+        "1": "Remembers the $500 minimum that applied before July 1, 2024.",
+        "3": "Confuses the fine with the $2,500 job value used in the licensing exemption."
+      },
+      "defence": "Asking for the smallest fine draws a beginner to the low figures, not to the third of four amounts. $500 was the actual Georgia minimum until July 1, 2024, so older study notes lead there, and $2,500 is a contract value from the same chapter. The key needs the present minimum of $1,000.",
+      "revision": "a2e983705044839ab60d43e120054f59bbf0ab22f8c89bfb5ff2d88d2a61401c",
+      "novice": "knowledge",
+      "rule": "The statutory minimum fine for unlicensed contracting; the smallest option is not offered by logic as the legal floor.",
+      "pick": 2,
+      "why": "G"
+    },
+    "CBLGA-GALIC-019": {
+      "mistakes": {
+        "1": "Thinks a price set by the licensed agent keeps the job covered after the agent leaves.",
+        "2": "Thinks an existing customer relationship counts as work in progress.",
+        "3": "Thinks any job is allowed if it ends before the temporary license does."
+      },
+      "defence": "",
+      "revision": "8c1ecea30f41ec401a1b8bc10e4f6904da69eccc4e9a5548ffe7aef1b5f83c61",
+      "novice": "knowledge",
+      "rule": "Georgia's rule on what a temporary license allows beyond work in progress; finishing within the term sounds as sensible as having been low bidder.",
+      "pick": 3,
+      "why": "S"
+    },
+    "CBLGA-PRL-001": {
+      "mistakes": {
+        "1": "Assumes one working week is allowed for mailing.",
+        "2": "Uses the seven days the lien law allows for notice of a discharge bond.",
+        "3": "Assumes two working weeks are allowed for service."
+      },
+      "defence": "",
+      "revision": "1295453fec26f8956b9f488d1bfddeb084784c48261a1e7eb6ee1c5585aea02e",
+      "novice": "knowledge",
+      "rule": "The business-day deadline for sending the owner a copy of the lien.",
+      "pick": 1,
+      "why": "G"
+    },
+    "CBLGA-PRL-002": {
+      "mistakes": {
+        "0": "Applies the equal-amount bond allowed only for the owner's home.",
+        "1": "Uses the 150 percent bond required in some other states.",
+        "3": "Expects the bond to cover triple the claim, as with treble damages."
+      },
+      "defence": "",
+      "revision": "8323f86a8445988806cc3f378b8f4a011c886cc5e2b3af801e2c4be668541b7a",
+      "novice": "knowledge",
+      "rule": "Georgia's multiple of the lien amount for a discharge bond; face amount, 150 percent, double and triple are all on offer.",
+      "pick": 0,
+      "why": "G"
+    },
+    "CBLGA-PRL-003": {
+      "mistakes": {
+        "0": "Counts from the filing of the notice of commencement and misses the whichever-is-later rule.",
+        "1": "Counts 15 days, the period for filing the notice of commencement itself.",
+        "3": "Counts 90 days, the period for filing a claim of lien."
+      },
+      "defence": "The dates come from two starting events and three periods, so the option list does not show which rule applies. June 11 is a correct 30-day count from the wrong event. To reach July 1 the learner must know the 30-day period, know that the later event controls, and count it from the first delivery.",
+      "revision": "67f9a517cf37d2723d384ab9ce367b162141e1788127fb1d83d00c2670ab1100",
+      "novice": "knowledge",
+      "rule": "The notice to contractor period and whether it runs from the commencement filing or the first delivery, whichever is later.",
+      "pick": 2,
+      "why": "G"
+    },
+    "CBLGA-PRL-004": {
+      "mistakes": {
+        "0": "Assumes a two-week court filing deadline.",
+        "2": "Uses the 60 days that follow a notice of contest of lien.",
+        "3": "Uses the 90 days allowed for filing the claim of lien."
+      },
+      "defence": "The stem gives no hint of the period, and 30 days is only a familiar number, not a clue. Two rivals are true periods in the same Georgia lien law: 60 days to sue after a notice of contest and 90 days to file the lien. The learner must separate the notice of suit from those two deadlines.",
+      "revision": "770f42cf4d101a00ca241e0b0d61f443c22c4e350223bdeb8b4b70b5f4702b9c",
+      "novice": "knowledge",
+      "rule": "The deadline for filing notice of a lien suit with the clerk.",
+      "pick": 1,
+      "why": "G"
     }
   }
 }

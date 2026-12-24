@@ -27,3 +27,204 @@ own sources.
   [Bicycle guide signs, chapter 9D](https://dot.ca.gov/-/media/dot-media/programs/safety-programs/documents/ca-mutcd/2026/2026-camutcd-2026-9d-a11y.pdf),
   sections 9D.02, 9D.09 and 9D.11, figure 9D-1. The bicycle route guide sign
   in U-028 can also be used on shared-use paths.
+
+## State rules
+
+Official texts read on 2026-12-24 for the corrections of December 2026, with the questions each supports.
+
+- Arizona Revised Statutes, current online text (AZ-002, AZ-006, AZ-007, AZ-008, AZ-010).
+  https://www.azleg.gov/ars/28/03174.htm
+- Arizona Revised Statutes, current online text (AZ-017).
+  https://www.azleg.gov/ars/28/00914.htm
+- Arizona Revised Statutes, current online text (AZ-024).
+  https://www.azleg.gov/ars/28/01321.htm
+- 2025 (AZ-039).
+  https://www.azdhs.gov/documents/preparedness/epidemiology-disease-control/extreme-weather/heat-safety/no-follow/heat-safety-traveling-2025.pdf
+- Web edition read 2026-12-24 (CA-027).
+  https://www.dmv.ca.gov/portal/handbook/california-driver-handbook/introduction-to-driving/
+- Web edition read 2026-12-24 (CA-031).
+  https://www.dmv.ca.gov/portal/handbook/california-driver-handbook/laws-and-rules-of-the-road/
+- Web edition read 2026-12-24 (CA-031).
+  https://www.dmv.ca.gov/portal/handbook/california-driver-handbook/navigating-the-roads/
+- C.R.S. 2024 (uncertified printout) (CO-005, CO-009, CO-015).
+  https://content.leg.colorado.gov/sites/default/files/images/olls/crs2024-title-42.pdf
+- Web page read 2026-12-24 (CO-009).
+  https://www.codot.gov/safety/colorado-teen-drivers/faqs-resources
+- Rev. March 2023 (CT-014, U-100).
+  https://portal.ct.gov/dmv/-/media/dmv/dmv-pdfs/drivers-manual-english.pdf
+- Delaware Code Online, current text read 2026-12-24 (DE-021, DE-022).
+  https://delcode.delaware.gov/title21/c041/sc09/index.html
+- July 2026 (DE-022, DE-023, DE-027, DE-033, DE-034, DE-035, U-100, U-151).
+  https://dmv.de.gov/forms/driver_serv_forms/pdfs/dr_frm_manual.pdf
+- Delaware Code Online, current text read 2026-12-24 (DE-023).
+  https://delcode.delaware.gov/title10/c009/sc03/index.html
+- Delaware Code Online, current text read 2026-12-24 (DE-026).
+  https://delcode.delaware.gov/title21/c026/index.html
+- Delaware Code Online, current text read 2026-12-24 (DE-026).
+  https://delcode.delaware.gov/title21/c027/sc01/index.html
+- Delaware Code Online, current text read 2026-12-24 (DE-027).
+  https://delcode.delaware.gov/title21/c043/sc02/index.html
+- Delaware Code Online, current text read 2026-12-24 (DE-032).
+  https://delcode.delaware.gov/title21/c041/sc01/index.html
+- Delaware Code Online, current text read 2026-12-24 (DE-034).
+  https://delcode.delaware.gov/title21/c048/index.html
+- 2026 Florida Statutes (FL-004).
+  https://www.flsenate.gov/Laws/Statutes/2026/322.1615
+- Legislature's 2017 session copy (the current section page refuses programs) (HI-016, HI-023).
+  https://data.capitol.hawaii.gov/sessions/session2017/HRS-Chapter-PDF%27s/HRS_0291C.pdf
+- Web page read 2026-12-24 (HI-016).
+  https://www.honolulupd.org/information/motor-vehicle-safety/
+- 2023 edition (HI-023).
+  https://hidot.hawaii.gov/highways/files/2024/11/2023-Hawaii-Drivers-Manual_5.375x8.375_Final-r3-Digital-071924web.pdf
+- Current edition on iowadot.gov, read 2026-12-24 (IA-029, IA-031).
+  https://iowadot.gov/media/7308/download?inline=
+- Iowa Code 2027 (IA-029).
+  https://www.legis.iowa.gov/docs/code/321.372.pdf
+- Web page read 2026-12-24 (IA-031).
+  https://iowadot.gov/drivers-licenses-ids/commercial-drivers/farmer-guidance
+- Current Iowa Code, read 2026-12-24 (IA-031).
+  https://www.legis.iowa.gov/docs/code/321.176.pdf
+- Indiana Code 2026 (IN-018).
+  https://iga.in.gov/ic/2026/Title_9/Article_21/Chapter_7.pdf
+- July 2026 (IN-018, IN-025).
+  https://www.in.gov/bmv/licenses-permits-ids/files/drivers-manual.pdf
+- Indiana Code 2026 (IN-025).
+  https://iga.in.gov/ic/2026/Title_9.pdf
+- Kansas Statutes, online text read 2026-12-24 (KS-031).
+  https://www.kslegislature.gov/li/b2025_26/statute/008_000_0000_chapter/008_017_0000_article/008_017_0003_section/008_017_0003_k/
+- Revised February 2022 (KS-034).
+  https://www.ksrevenue.gov/pdf/dlhb.pdf
+- Updated July 23, 2026 (KY-004).
+  https://wp.kentuckystatepolice.ky.gov/wp-content/uploads/2026/07/Kentucky-Driver-Manual_Updated_7-23-26.pdf
+- Current online text read 2026-12-24 (KY-038).
+  https://apps.legislature.ky.gov/law/statutes/statute.aspx?id=44640
+- Effective July 15, 2026 (KY-038, KY-039).
+  https://apps.legislature.ky.gov/law/statutes/statute.aspx?id=57416
+- Current online text read 2026-12-24 (LA-030).
+  https://legis.la.gov/legis/Law.aspx?d=410591
+- Current online text read 2026-12-24 (LA-039).
+  https://www.legis.la.gov/legis/Law.aspx?d=88593
+- Current online text read 2026-12-24 (MA-017).
+  https://malegislature.gov/Laws/GeneralLaws/PartI/TitleXIV/Chapter90/Section13B
+- Current online text read 2026-12-24 (MD-039).
+  https://mgaleg.maryland.gov/mgawebsite/Laws/StatuteText?article=gtr&section=21-502&enactments=false
+- October 20, 2026 (MD-039).
+  https://mva.maryland.gov/media/148
+- Current online text read 2026-12-24 (ME-035).
+  https://legislature.maine.gov/statutes/29-A/title29-Asec2070.html
+- Web page read 2026-12-24 (MI-031).
+  https://www.michigan.gov/mdot/travel/safety/road-users/michigan-lefts
+- 2026 Minnesota Statutes (MN-034).
+  https://www.revisor.mn.gov/statutes/cite/169.18
+- Revised August 2026 (MO-027).
+  https://dor.mo.gov/forms/Driver%20Guide.pdf
+- Revised December 2024 (MS-028, MS-031).
+  https://www.driverservicebureau.dps.ms.gov/sites/default/files/2025-02/1.15.2025%20Revised%20MDPS%20Driver%27s%20Manual.pdf
+- Montana Code Annotated 2025 (MT-029).
+  https://mca.legmt.gov/bills/mca/title_0610/chapter_0080/part_0100/section_0260/0610-0080-0100-0260.html
+- Montana Code Annotated 2025 (MT-039).
+  https://mca.legmt.gov/bills/mca/title_0610/chapter_0080/part_0030/section_0860/0610-0080-0030-0860.html
+- Montana Code Annotated 2025 (MT-039).
+  https://mca.legmt.gov/bills/mca/title_0610/chapter_0080/part_0030/section_0880/0610-0080-0030-0880.html
+- Current online text read 2026-12-24 (NC-015).
+  https://www.ncleg.gov/EnactedLegislation/Statutes/HTML/BySection/Chapter_20/GS_20-137.4A.html
+- North Dakota Century Code, online text read 2026-12-24 (ND-029, ND-035, ND-040).
+  https://ndlegis.gov/cencode/t39c21.pdf
+- 2025-2027 (ND-029, ND-035).
+  https://www.dot.nd.gov/sites/www/files/documents/Drivers%20-%20documents/noncommercial-manual.pdf
+- P.L.2015, chapter 50, approved law (NJ-026).
+  https://pub.njleg.gov/bills/2014/PL15/50_.PDF
+- Current web page, read 2026-12-24 (NJ-026).
+  https://www.njoag.gov/about/divisions-and-offices/division-of-highway-traffic-safety-home/division-of-highway-traffic-safety-child-passenger-safety/
+- Current web page, read 2026-12-24 (NM-015).
+  https://www.mvd.newmexico.gov/nm-drivers-licenses-ids/drivers-license/apply-for-a-learners-permit/
+- 2011 Regular Session, final (NM-015).
+  https://www.nmlegis.gov/Sessions/11%20Regular/final/SB0009.pdf
+- Current handbook PDF, read 2026-12-24 (NV-031).
+  https://dmv.nv.gov/pdfforms/dlbook.pdf
+- Current web page, read 2026-12-24 (NY-018).
+  https://dmv.ny.gov/tickets/cell-phone-use-and-texting
+- April 2023 (OH-010).
+  https://content.govdelivery.com/attachments/OHIOGOVERNOR/2023/04/03/file_attachments/2455443/Phones-Down-Fact-Sheet%20%281%29.pdf
+- As enrolled, effective October 29, 2018 (OH-010).
+  https://search-prod.lis.state.oh.us/api/v2/general_assembly_132/legislation/hb95/05_EN/pdf
+- October 20, 2026 (OK-028).
+  https://content.govdelivery.com/accounts/OKOID/bulletins/42fb9cf
+- May 14, 2026 (OK-028).
+  https://www.okhouse.gov/posts/news-20260514_7
+- 2026-2027 (OR-038, OR-040).
+  https://www.oregon.gov/odot/forms/dmv/37.pdf
+- Current web page, read 2026-12-24 (OR-038).
+  https://www.oregon.gov/odot/safety/pages/belts-seats.aspx
+- Consolidated statutes, read 2026-12-24 (PA-037).
+  https://www.legis.state.pa.us/WU01/LI/LI/CT/HTM/75/00.033.045.000..HTM
+- Online manual, read 2026-12-24 (PA-037, PA-039).
+  https://www.pa.gov/agencies/dmv/driver-services/pennsylvania-drivers-manual/online-drivers-manual/special-circumstances-and-emergencies
+- Current code, read 2026-12-24 (RI-040).
+  https://webserver.rilegislature.gov/Statutes/TITLE31/31-13/31-13-6.htm
+- Current code, read 2026-12-24 (RI-040).
+  https://webserver.rilegislature.gov/Statutes/TITLE31/31-17/31-17-4.htm
+- Current code, read 2026-12-24 (SC-017).
+  https://www.scstatehouse.gov/code/t56c005.php
+- Current code, read 2026-12-24 (SC-039).
+  https://www.scstatehouse.gov/code/t61c004.php
+- Current code, read 2026-12-24 (SC-039).
+  https://www.scstatehouse.gov/code/t61c006.php
+- Current code, read 2026-12-24 (SD-030).
+  https://sdlegislature.gov/api/Statutes/32-37-1.3.html
+- Current code, read 2026-12-24 (SD-030).
+  https://sdlegislature.gov/api/Statutes/32-37-1.html
+- Current code, read 2026-12-24 (SD-030).
+  https://sdlegislature.gov/api/Statutes/32-38-1.html
+- Current code, read 2026-12-24 (SD-030).
+  https://sdlegislature.gov/api/Statutes/32-38-5.html
+- Current code, read 2026-12-24 (TX-029, TX-032).
+  https://tcss.legis.texas.gov/resources/TN/htm/TN.545.htm
+- January 2026 (TX-029).
+  https://www.dps.texas.gov/internetforms/getForm.ashx?id=DL-7.pdf
+- Current code, read 2026-12-24 (TX-033).
+  https://tcss.legis.texas.gov/resources/TN/htm/TN.550.htm
+- Current web page, read 2026-12-24 (TX-033).
+  https://www.txdot.gov/data-maps/crash-reports-records.html
+- DR 2337, 12/05/24 (U-151).
+  https://dmv.colorado.gov/sites/dmv/files/documents/DR_2337_Jan2025.pdf
+- Current version, effective May 12, 2015 (UT-016).
+  https://le.utah.gov/xcode/Title41/Chapter6A/C41-6a-S305_2015051220150512.html
+- Current version, effective May 1, 2024 (UT-027).
+  https://le.utah.gov/xcode/Title41/Chapter6A/C41-6a-S1302_2024050120240501.html
+- Current code, read 2026-12-24 (VA-024).
+  https://law.lis.virginia.gov/vacode/title46.2/chapter10/section46.2-1094/
+- Current code, read 2026-12-24 (VA-024).
+  https://law.lis.virginia.gov/vacode/title46.2/chapter10/section46.2-1095/
+- Current code, read 2026-12-24 (VA-030).
+  https://law.lis.virginia.gov/vacode/title46.2/chapter8/section46.2-835/
+- Current statute, read 2026-12-24 (VT-012).
+  https://legislature.vermont.gov/statutes/section/23/009/00614
+- Vermont Statutes Online, including the 2026 session (VT-024).
+  https://legislature.vermont.gov/statutes/section/23/013/01134
+- Vermont Statutes Online, including the 2026 session (VT-024).
+  https://legislature.vermont.gov/statutes/section/23/013/01134a
+- RCW, as amended by 2025 c 299 (WA-003).
+  https://app.leg.wa.gov/RCW/default.aspx?cite=46.20.055
+- Current page, read 2026-12-24 (WA-003).
+  https://dol.wa.gov/driver-licenses-and-permits/get-your-first-license-or-permit/get-your-learner-permit
+- RCW, current online text (WA-011).
+  https://app.leg.wa.gov/RCW/default.aspx?cite=46.20.075
+- RCW, as amended by 2025 c 58 (WA-030).
+  https://app.leg.wa.gov/RCW/default.aspx?cite=46.61.100
+- Current page, read 2026-12-24 (WA-030).
+  https://dol.wa.gov/driver-licenses-and-permits/driver-training-and-testing/driver-guides/washington-state-driver-guide-text-only
+- 2026 (WI-012, WI-016, WI-029, WI-031).
+  https://wisconsindot.gov/documents/dmv/shared/bds126-motorists-handbook.pdf
+- Current page, read 2026-12-24 (WI-016).
+  https://wisconsindot.gov/Pages/dmv/teen-driver/teen-sfty/cell.aspx
+- West Virginia Code online, bill history through 2025 HB 2871 (WV-014).
+  https://code.wvlegislature.gov/17C-14-15/
+- West Virginia Code online, bill history through 2026 SB 558 (WV-029).
+  https://code.wvlegislature.gov/17C-12-7/
+- Current page, read 2026-12-24 (WY-028, WY-033).
+  https://dot.state.wy.us/home/travel/winter/chain_law.html
+- Current page, read 2026-12-24 (WY-028, WY-033).
+  https://www.dot.state.wy.us/chainlaw
+- Wyoming Legislature current compilation, read 2026-12-24 (WY-038).
+  https://wyoleg.gov/statutes/compress/title31.pdf

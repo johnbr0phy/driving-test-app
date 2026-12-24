@@ -1383,7 +1383,7 @@
   "optionD": "Tất cả các câu trên",
   "correctAnswer": "D",
   "correctIndex": 3,
-  "explanation": "Sự mệt mỏi làm suy giảm mọi mặt của việc lái xe, bao gồm thời gian phản ứng, khả năng phán đoán và sự cảnh giác."
+  "explanation": "Sự mệt mỏi làm chậm phản ứng, làm suy giảm khả năng phán đoán và khiến bạn kém cảnh giác hơn."
  },
  {
   "type": "Universal",
@@ -1475,13 +1475,13 @@
   "questionId": "U-107",
   "category": "safeDriving",
   "question": "Tại sao bám đuôi lại nguy hiểm?",
-  "optionA": "Làm giảm thời gian phản ứng",
+  "optionA": "Để lại ít thời gian phản ứng hơn",
   "optionB": "Che khuất tầm nhìn của bạn",
   "optionC": "Làm phiền các tài xế khác",
   "optionD": "Cả A và B",
   "correctAnswer": "D",
   "correctIndex": 3,
-  "explanation": "Bám đuôi làm giảm thời gian phản ứng và hạn chế tầm nhìn của bạn về phía trước."
+  "explanation": "Bám đuôi khiến bạn có ít thời gian để phản ứng hơn và hạn chế tầm nhìn của bạn về phía trước."
  },
  {
   "type": "Universal",
@@ -4288,14 +4288,14 @@
   "state": "CA",
   "questionId": "CA-027",
   "category": "stateTrafficLaws",
-  "question": "Ở California, khi nào bạn phải bật đèn pha?",
-  "optionA": "Khi tầm nhìn giảm dưới 500 feet hoặc có sương mù",
+  "question": "Lựa chọn nào đúng với quy định của California về thời điểm phải bật đèn pha?",
+  "optionA": "Khi tầm nhìn dưới 500 feet hoặc cần gạt nước chạy ở tốc độ cao",
   "optionB": "Khi tầm nhìn dưới 1.000 feet hoặc cần gạt nước hoạt động liên tục",
-  "optionC": "Khi lái xe sau khi mặt trời lặn cho đến một giờ trước khi mặt trời mọc",
-  "optionD": "Khi mưa hoặc tuyết làm giảm tầm nhìn trên đường",
+  "optionC": "Từ lúc mặt trời lặn đến một giờ trước khi mặt trời mọc",
+  "optionD": "Khi tầm nhìn dưới 300 feet hoặc mặt đường ướt",
   "correctAnswer": "B",
   "correctIndex": 1,
-  "explanation": "Luật California yêu cầu bật đèn pha khi bạn không thể nhìn thấy từ khoảng cách 1.000 feet (khoảng 300 mét), từ 30 phút sau khi mặt trời lặn đến 30 phút trước khi mặt trời mọc, và bất cứ khi nào cần gạt nước hoạt động liên tục."
+  "explanation": "California yêu cầu bật đèn pha khi bạn không thể nhìn thấy từ khoảng cách 1.000 feet, từ 30 phút sau khi mặt trời lặn đến 30 phút trước khi mặt trời mọc, và bất cứ khi nào sương mù, mưa hoặc tuyết khiến bạn phải dùng cần gạt nước."
  },
  {
   "type": "State-Specific",
@@ -4547,7 +4547,7 @@
   "optionD": "90 ngày sau khi đủ 18 tuổi",
   "correctAnswer": "A",
   "correctIndex": 0,
-  "explanation": "Bằng lái vị thành niên ở Colorado vẫn có hiệu lực đến 20 ngày sau khi tài xế đủ 21 tuổi; sau đó họ phải đến DMV để đổi sang bằng lái người lớn."
+  "explanation": "Bằng lái vị thành niên ở Colorado hết hạn 20 ngày sau sinh nhật thứ 21 của người lái."
  },
  {
   "type": "State-Specific",
@@ -4596,14 +4596,14 @@
   "state": "CO",
   "questionId": "CO-009",
   "category": "gdlLicensing",
-  "question": "Người giữ bằng lái vị thành niên ở Colorado có được dùng điện thoại di động khi lái xe không?",
-  "optionA": "Không được phép dùng điện thoại",
-  "optionB": "Không hạn chế khi dùng chế độ rảnh tay",
-  "optionC": "Không hạn chế đối với tài xế trên 16 tuổi",
-  "optionD": "Không hạn chế đối với ứng dụng điều hướng",
+  "question": "Tài xế dưới 18 tuổi ở Colorado có được cầm điện thoại di động để nói chuyện khi đang lái xe không?",
+  "optionA": "Không, trừ trường hợp khẩn cấp",
+  "optionB": "Không, trừ khi đường vắng xe",
+  "optionC": "Có, khi tài xế đã 17 tuổi",
+  "optionD": "Có, với cuộc gọi dưới một phút",
   "correctAnswer": "A",
   "correctIndex": 0,
-  "explanation": "Tài xế dưới 18 tuổi ở Colorado bị cấm hoàn toàn sử dụng điện thoại di động khi lái xe, chỉ ngoại trừ các tình huống khẩn cấp."
+  "explanation": "Colorado cấm tài xế cầm điện thoại để nói chuyện khi đang lái xe, bất kể độ tuổi. Các ngoại lệ gồm trường hợp khẩn cấp và việc liên lạc với cơ quan an toàn công cộng."
  },
  {
   "type": "State-Specific",
@@ -4680,14 +4680,14 @@
   "state": "CO",
   "questionId": "CO-015",
   "category": "cellPhone",
-  "question": "Cầm điện thoại sát tai khi dừng đèn đỏ ở Colorado có hợp pháp không?",
+  "question": "Trừ trường hợp khẩn cấp, cầm điện thoại sát tai khi dừng đèn đỏ ở Colorado có hợp pháp không?",
   "optionA": "Có, khi dừng thì được phép gọi",
   "optionB": "Có, nhưng chỉ trong thời gian ngắn cho cuộc gọi nhanh",
   "optionC": "Không, cầm điện thoại tại đèn tín hiệu bị cấm",
-  "optionD": "Chỉ nếu cuộc gọi khẩn cấp hoặc khẩn yếu",
+  "optionD": "Có, nhưng chỉ khi bật loa ngoài",
   "correctAnswer": "C",
   "correctIndex": 2,
-  "explanation": "Luật rảnh tay của Colorado cấm cầm điện thoại khi lái xe, kể cả khi dừng tại đèn tín hiệu hoặc trong dòng xe."
+  "explanation": "Luật rảnh tay của Colorado cấm cầm điện thoại để nói chuyện khi đang lái xe, kể cả khi dừng tại đèn tín hiệu hoặc trong dòng xe. Các ngoại lệ gồm trường hợp khẩn cấp và việc liên lạc với cơ quan an toàn công cộng."
  },
  {
   "type": "State-Specific",
@@ -4743,7 +4743,7 @@
   "optionD": "Đến 9 tuổi",
   "correctAnswer": "D",
   "correctIndex": 3,
-  "explanation": "Luật Colorado yêu cầu trẻ em dưới 9 tuổi nặng ít nhất 40 pounds phải ngồi ghế nâng hoặc hệ thống ghế an toàn trẻ em, tốt nhất ở ghế sau."
+  "explanation": "Colorado yêu cầu trẻ em dưới 9 tuổi ngồi trong hệ thống ghế an toàn trẻ em, ở ghế sau nếu xe có ghế sau. Từ 4 tuổi và 40 pound trở lên, có thể dùng ghế nâng."
  },
  {
   "type": "State-Specific",
@@ -5226,25 +5226,25 @@
   "state": "CT",
   "questionId": "CT-014",
   "category": "cellPhone",
-  "question": "Tài xế Connecticut dưới 18 tuổi có được dùng điện thoại rảnh tay khi lái xe không?",
+  "question": "Trừ trường hợp khẩn cấp, tài xế Connecticut dưới 18 tuổi có được dùng điện thoại rảnh tay khi lái xe không?",
   "optionA": "Không, trừ khi có cha mẹ trong xe",
-  "optionB": "Không, mọi việc dùng điện thoại đều bị cấm",
-  "optionC": "Không, trừ các tình huống khẩn cấp",
+  "optionB": "Không, dùng rảnh tay cũng bị cấm",
+  "optionC": "Không, trừ khi đang dừng trong dòng xe",
   "optionD": "Không, trừ khi thiết bị được gắn cố định",
   "correctAnswer": "B",
   "correctIndex": 1,
-  "explanation": "Connecticut cấm mọi việc dùng điện thoại, kể cả thiết bị rảnh tay, đối với tài xế dưới 18 tuổi."
+  "explanation": "Connecticut cấm tài xế dưới 18 tuổi dùng điện thoại di động khi lái xe, kể cả bằng thiết bị rảnh tay. Ngoại lệ là liên lạc với dịch vụ khẩn cấp trong trường hợp khẩn cấp."
  },
  {
   "type": "State-Specific",
   "state": "CT",
   "questionId": "CT-015",
   "category": "cellPhone",
-  "question": "Luật rảnh tay của Connecticut áp dụng cho tài xế khi nào?",
-  "optionA": "Khi xe đang chuyển động",
-  "optionB": "Khi lái trên đường cao tốc và interstate",
-  "optionC": "Khi dừng đèn tín hiệu hoặc trong dòng xe",
-  "optionD": "Khi lái trong giờ học",
+  "question": "Luật rảnh tay của Connecticut có áp dụng khi bạn đang dừng ở đèn đỏ không?",
+  "optionA": "Không, chỉ khi xe đang chạy",
+  "optionB": "Không, chỉ trên đường interstate",
+  "optionC": "Có, cả ở đèn đỏ và khi kẹt xe",
+  "optionD": "Có, nhưng chỉ ở khu vực trường học",
   "correctAnswer": "C",
   "correctIndex": 2,
   "explanation": "Luật chống sao nhãng khi lái xe của Connecticut áp dụng ngay cả khi tạm dừng trong dòng xe, tại đèn tín hiệu, hoặc biển STOP."
@@ -5884,42 +5884,42 @@
   "state": "DE",
   "questionId": "DE-021",
   "category": "duiStateLaws",
-  "question": "Thiết bị nào mà tất cả người vi phạm DUI lần đầu ở Delaware phải lắp sau thời gian thu hồi bằng?",
+  "question": "Người vi phạm DUI lần đầu ở Delaware phải lắp thiết bị nào trước khi được lái xe trong thời gian bị thu hồi bằng?",
   "optionA": "Thiết bị khóa khởi động bằng hơi thở",
   "optionB": "Vòng đeo tay theo dõi hơi thở",
   "optionC": "Hệ thống theo dõi GPS",
   "optionD": "Thiết bị giới hạn tốc độ",
   "correctAnswer": "A",
   "correctIndex": 0,
-  "explanation": "Tất cả người vi phạm DUI lần đầu phải lắp thiết bị khóa khởi động bằng hơi thở sau thời gian thu hồi bằng."
+  "explanation": "Để lái xe trong thời gian bị thu hồi bằng, người vi phạm DUI lần đầu ở Delaware cần có bằng lái dùng khóa khởi động và phải lắp thiết bị khóa khởi động bằng hơi thở trên mỗi chiếc xe họ lái."
  },
  {
   "type": "State-Specific",
   "state": "DE",
   "questionId": "DE-022",
   "category": "duiStateLaws",
-  "question": "Giới hạn BAC đối với tài xế thương mại Delaware là bao nhiêu?",
+  "question": "Ở Delaware, mức BAC thấp nhất nào khiến người lái xe thương mại bị truất quyền lái xe thương mại?",
   "optionA": "0,02%",
   "optionB": "0,04%",
   "optionC": "0,06%",
   "optionD": "0,08%",
   "correctAnswer": "B",
   "correctIndex": 1,
-  "explanation": "Giới hạn BAC đối với người lái xe thương mại là 0,04%."
+  "explanation": "Lái xe thương mại với BAC từ 0,04% trở lên sẽ bị truất quyền lái xe thương mại. Từ 0,02%, người lái đã bị cấm vận hành xe trong 24 giờ."
  },
  {
   "type": "State-Specific",
   "state": "DE",
   "questionId": "DE-023",
   "category": "duiStateLaws",
-  "question": "Điều gì xảy ra nếu tài xế Delaware dưới 17 tuổi bị bắt với BAC từ 0.08% trở lên?",
-  "optionA": "Bằng lái bị đình chỉ một năm",
-  "optionB": "Bằng lái bị đình chỉ đến khi đủ 18 tuổi",
-  "optionC": "Không được cấp bằng cho đến khi đủ 21 tuổi",
-  "optionD": "Chỉ phải học trường DUI bắt buộc",
+  "question": "Tòa án Delaware phải ra lệnh gì đối với bằng lái của trẻ vị thành niên bị tòa xác định là phạm lỗi DUI?",
+  "optionA": "Thu hồi hoặc đình chỉ trong một năm",
+  "optionB": "Thu hồi hoặc đình chỉ đến khi đủ 18 tuổi",
+  "optionC": "Thu hồi hoặc đình chỉ đến khi đủ 21 tuổi",
+  "optionD": "Học khóa DUI, không bị mất bằng lái",
   "correctAnswer": "C",
   "correctIndex": 2,
-  "explanation": "Tài xế dưới 17 tuổi bị bắt với BAC từ 0.08% trở lên sẽ không được cấp bằng lái cho đến khi đủ 21 tuổi."
+  "explanation": "Khi trẻ vị thành niên bị xác định là phạm lỗi DUI, tòa án phải ra lệnh thu hồi hoặc đình chỉ bằng lái đến khi đủ 21 tuổi. Sau ít nhất 6 tháng, người đã hoàn thành khóa học bắt buộc và chứng minh được nhu cầu cấp thiết có thể được lái xe có giới hạn."
  },
  {
   "type": "State-Specific",
@@ -5954,14 +5954,14 @@
   "state": "DE",
   "questionId": "DE-026",
   "category": "duiStateLaws",
-  "question": "Giới hạn BAC đối với tài xế xe buýt trường học và nhà trẻ Delaware là bao nhiêu?",
-  "optionA": "0.00%",
+  "question": "Mức BAC thấp nhất khiến tài xế xe buýt trường học ở Delaware bị đình chỉ lái xe trong 24 giờ là bao nhiêu?",
+  "optionA": "0,00%",
   "optionB": "0,02%",
   "optionC": "0,04%",
   "optionD": "0,08%",
   "correctAnswer": "B",
   "correctIndex": 1,
-  "explanation": "Giới hạn BAC đối với tài xế xe buýt trường học và nhà trẻ là 0,02%."
+  "explanation": "Tài xế xe buýt trường học cần có bằng lái thương mại. Lái xe thương mại với lượng cồn đo được, bắt đầu từ 0,02%, khiến tài xế bị đình chỉ lái xe trong 24 giờ. BAC từ 0,04% trở lên còn bị truất quyền lái xe thương mại."
  },
  {
   "type": "State-Specific",
@@ -6052,14 +6052,14 @@
   "state": "DE",
   "questionId": "DE-033",
   "category": "stateUnique",
-  "question": "Tích lũy bao nhiêu điểm trong vòng 24 tháng sẽ kích hoạt hành động bắt buộc ở Delaware?",
+  "question": "Ở Delaware, bao nhiêu điểm quy đổi trong vòng 24 tháng sẽ dẫn đến biện pháp bắt buộc đối với tài xế?",
   "optionA": "Mười hai điểm",
   "optionB": "Mười điểm",
   "optionC": "Mười lăm điểm",
   "optionD": "Tám điểm",
   "correctAnswer": "A",
   "correctIndex": 0,
-  "explanation": "Tích lũy mười hai điểm trong vòng 24 tháng sẽ kích hoạt hành động bắt buộc trên hồ sơ lái xe."
+  "explanation": "Khi có 12 điểm quy đổi trong vòng 24 tháng, tài xế phải hoàn thành khóa học lái xe điều chỉnh hành vi, nếu không sẽ bị đình chỉ bắt buộc 2 tháng. Điểm được tính đủ trong 12 tháng đầu sau vi phạm và tính một nửa trong 12 tháng tiếp theo."
  },
  {
   "type": "State-Specific",
@@ -6080,14 +6080,14 @@
   "state": "DE",
   "questionId": "DE-035",
   "category": "stateUnique",
-  "question": "Điểm vi phạm được tính đầy đủ giá trị trên hồ sơ lái xe Delaware của bạn trong bao lâu?",
+  "question": "Khi Delaware tính điểm để quyết định biện pháp đối với tài xế, một vi phạm được tính đủ giá trị trong bao lâu?",
   "optionA": "Sáu tháng",
   "optionB": "Hai mươi bốn tháng",
   "optionC": "Mười hai tháng",
   "optionD": "Mười tám tháng",
   "correctAnswer": "C",
   "correctIndex": 2,
-  "explanation": "Điểm vi phạm được tính đầy đủ giá trị trong mười hai tháng trên hồ sơ lái xe."
+  "explanation": "Trong cách tính này, điểm được tính đủ giá trị trong 12 tháng đầu kể từ ngày vi phạm và tính một nửa giá trị trong 12 tháng tiếp theo."
  },
  {
   "type": "State-Specific",
@@ -8236,14 +8236,14 @@
   "state": "IA",
   "questionId": "IA-029",
   "category": "stateUnique",
-  "question": "Trên đường cao tốc không có dải phân cách ở Iowa, khi nào bạn phải dừng cho xe buýt trường học đang bật đèn đỏ nhấp nháy?",
+  "question": "Trên đường hai làn ở Iowa, ai phải dừng cho xe buýt trường học đang nhấp nháy đèn đỏ và đưa cần STOP ra?",
   "optionA": "Chỉ xe phía sau xe buýt phải dừng",
   "optionB": "Chỉ làn gần xe buýt nhất phải dừng",
   "optionC": "Xe từ cả hai hướng phải dừng",
   "optionD": "Chỉ xe trong khu vực trường học phải dừng",
   "correctAnswer": "C",
   "correctIndex": 2,
-  "explanation": "Trên đường cao tốc không có dải phân cách ở Iowa, xe đi cả hai hướng phải dừng khi xe buýt trường học bật đèn đỏ nhấp nháy và cần STOP được đưa ra."
+  "explanation": "Trên đường có từ ba làn trở xuống ở Iowa, xe ở cả hai hướng phải dừng khi xe buýt trường học dừng và đưa cần STOP ra. Trên đường có từ hai làn trở lên ở mỗi hướng, tài xế đi ngược chiều với xe buýt không cần dừng."
  },
  {
   "type": "State-Specific",
@@ -8264,14 +8264,14 @@
   "state": "IA",
   "questionId": "IA-031",
   "category": "stateUnique",
-  "question": "Khi nào bạn được miễn yêu cầu bằng lái Iowa đối với thiết bị nông nghiệp?",
-  "optionA": "Giữa nhà và nông trại trong phạm vi 50 dặm",
-  "optionB": "Giữa nhà và nông trại chỉ vào ban ngày",
-  "optionC": "Giữa nhà và nông trại trong phạm vi 2 dặm",
-  "optionD": "Giữa hai thửa đất nông trại tư nhân",
+  "question": "Khi nào bạn được lái thiết bị nông nghiệp ở Iowa mà không cần bằng lái?",
+  "optionA": "Giữa nông trại nhà và đất canh tác trong phạm vi 50 dặm",
+  "optionB": "Giữa nông trại nhà và bất kỳ thị trấn nào, vào ban ngày",
+  "optionC": "Giữa nông trại nhà và đất canh tác trong phạm vi 2 dặm",
+  "optionD": "Giữa nông trại nhà và cửa hàng trong phạm vi 10 dặm",
   "correctAnswer": "C",
   "correctIndex": 2,
-  "explanation": "Bạn không cần bằng lái Iowa khi lái thiết bị nông nghiệp giữa nông trại nhà và đất nông nghiệp gần đó trong phạm vi 2 dặm."
+  "explanation": "Bạn không cần bằng lái Iowa khi lái thiết bị nông nghiệp giữa nông trại nhà và đất canh tác gần đó trong phạm vi 2 dặm."
  },
  {
   "type": "State-Specific",
@@ -9762,14 +9762,14 @@
   "state": "IN",
   "questionId": "IN-018",
   "category": "cellPhone",
-  "question": "Khi nào bạn phải bật đèn pha ở Indiana?",
+  "question": "Luật Indiana quy định phải bật đèn pha trong khoảng thời gian ban đêm nào?",
   "optionA": "Từ lúc mặt trời lặn đến mặt trời mọc",
-  "optionB": "Chỉ từ lúc chập tối đến nửa đêm",
-  "optionC": "Chỉ từ 10 giờ tối đến 6 giờ sáng",
-  "optionD": "Từ lúc trời tối đến bình minh trên đường cao tốc",
+  "optionB": "Từ lúc chập tối đến nửa đêm",
+  "optionC": "Từ 10 giờ tối đến 6 giờ sáng",
+  "optionD": "Từ một giờ sau khi mặt trời lặn đến khi mặt trời mọc",
   "correctAnswer": "A",
   "correctIndex": 0,
-  "explanation": "Phải bật đèn pha từ lúc mặt trời lặn đến mặt trời mọc và khi tầm nhìn giảm."
+  "explanation": "Phải bật đèn pha từ lúc mặt trời lặn đến khi mặt trời mọc và vào bất kỳ lúc nào khác khi tầm nhìn dưới 500 feet."
  },
  {
   "type": "State-Specific",
@@ -10548,12 +10548,12 @@
   "category": "stateUnique",
   "question": "Khi nào bạn phải dừng cho xe buýt trường học đang nhấp đèn đỏ ở Kansas?",
   "optionA": "Chỉ phía sau xe buýt, không phải chiều ngược lại",
-  "optionB": "Cả hai chiều, trừ đường cao tốc chia làn",
+  "optionB": "Cả hai chiều, trừ đường có dải phân cách",
   "optionC": "Chỉ cùng chiều, không phải chiều ngược lại",
   "optionD": "Cả hai chiều, chỉ trong giờ học",
   "correctAnswer": "B",
   "correctIndex": 1,
-  "explanation": "Tài xế phải dừng cho xe buýt trường học đang nhấp đèn đỏ ở cả hai chiều trên đường không phải đường cao tốc chia làn."
+  "explanation": "Tài xế ở cả hai chiều phải dừng cho xe buýt trường học đang nhấp đèn đỏ trên những đường không có dải phân cách."
  },
  {
   "type": "State-Specific",
@@ -11162,28 +11162,28 @@
   "state": "KY",
   "questionId": "KY-038",
   "category": "stateUnique",
-  "question": "Quy tắc rẽ phải khi đèn đỏ khi tiến đến xe buýt trường học đang dừng ở Kentucky là gì?",
-  "optionA": "Không được phép trừ khi xe buýt đã đi",
+  "question": "Ở Kentucky, quy tắc rẽ phải khi đèn đỏ là gì khi bạn đến gần xe buýt trường học đang dừng với cần STOP và đèn đang hoạt động?",
+  "optionA": "Không được phép trừ khi bạn dừng lại trước",
   "optionB": "Không được phép, phải chờ xe buýt",
   "optionC": "Không được phép trừ khi không có trẻ em",
   "optionD": "Không được phép trừ khi giao thông thông thoáng",
   "correctAnswer": "B",
   "correctIndex": 1,
-  "explanation": "Không được rẽ phải khi đèn đỏ khi xe buýt trường học đang giơ cần STOP dừng tại ngã tư — tài xế phải chờ xe buýt."
+  "explanation": "Bạn phải dừng và đứng yên cho đến khi xe buýt đón hoặc trả khách xong và chạy tiếp, vì vậy bạn không được rẽ phải khi đèn đỏ để vượt qua xe. Chỉ xe đi từ chiều ngược lại trên đường có từ bốn làn trở lên, được chia bằng rào chắn cao hoặc dải phân cách không lát mặt, mới được miễn."
  },
  {
   "type": "State-Specific",
   "state": "KY",
   "questionId": "KY-039",
   "category": "stateUnique",
-  "question": "Trên đường cao tốc bốn làn, ai phải dừng cho xe buýt trường học đang nhấp đèn đỏ ở Kentucky?",
+  "question": "Trên đường bốn làn được chia bằng rào chắn cao hoặc dải phân cách không lát mặt ở Kentucky, ai phải dừng cho xe buýt trường học đang bật đèn và đưa cần STOP ra?",
   "optionA": "Mọi xe từ cả hai chiều",
   "optionB": "Không ai cần dừng lại",
   "optionC": "Chỉ xe cùng chiều",
-  "optionD": "Chỉ xe đi phía sau xe buýt",
+  "optionD": "Chỉ xe ở làn bên cạnh xe buýt",
   "correctAnswer": "C",
   "correctIndex": 2,
-  "explanation": "Trên đường cao tốc bốn làn, chỉ xe đi cùng chiều với xe buýt trường học phải dừng vì đèn đỏ nhấp nháy."
+  "explanation": "Trên đường có từ bốn làn trở lên được chia bằng rào chắn cao hoặc dải phân cách không lát mặt, xe đi từ chiều ngược lại không cần dừng. Nếu không có phần phân cách đó, xe ở cả hai chiều phải dừng."
  },
  {
   "type": "State-Specific",
@@ -11617,7 +11617,7 @@
   "optionD": "Hành khách được có đồ uống mở bất cứ lúc nào",
   "correctAnswer": "C",
   "correctIndex": 2,
-  "explanation": "Cả tài xế và hành khách đều bị cấm cầm đồ uống có cồn đã mở khi xe đang trên đường công cộng."
+  "explanation": "Ở Louisiana, cả tài xế và hành khách đều không được có đồ uống có cồn đã mở trong khu vực ngồi khi xe đang chạy trên đường công cộng. Đồ uống đã mở để trong cốp xe thì được phép."
  },
  {
   "type": "State-Specific",
@@ -11736,14 +11736,14 @@
   "state": "LA",
   "questionId": "LA-039",
   "category": "stateUnique",
-  "question": "Điều gì được yêu cầu khi đường cao tốc có làn rẽ giữa dành riêng ở Louisiana?",
-  "optionA": "Chỉ phải nhường cho xe rẽ trái",
-  "optionB": "Phải coi đó là đường cao tốc chia làn",
-  "optionC": "Phải dừng cho xe buýt trường học từ cả hai chiều",
-  "optionD": "Phải để trống cho xe khẩn cấp",
+  "question": "Trên một con đường ở Louisiana có một làn mỗi chiều và một làn rẽ ở giữa, xe buýt trường học dừng lại và bật tín hiệu. Tài xế phải làm gì?",
+  "optionA": "Chỉ dừng nếu đang ở phía sau xe buýt",
+  "optionB": "Chỉ dừng nếu đang đối diện xe buýt",
+  "optionC": "Dừng ở cả hai chiều",
+  "optionD": "Đi chậm qua bằng làn giữa",
   "correctAnswer": "C",
   "correctIndex": 2,
-  "explanation": "Khi đường cao tốc có làn rẽ giữa dành riêng, tài xế cả hai chiều phải dừng cho xe buýt trường học."
+  "explanation": "Đường có một làn mỗi chiều và một làn rẽ trái hai chiều ở giữa không được coi là đường có dải phân cách. Tài xế ở cả hai chiều phải dừng cho xe buýt trường học đã dừng để đón hoặc trả trẻ và đang bật tín hiệu."
  },
  {
   "type": "State-Specific",
@@ -12856,11 +12856,11 @@
   "state": "MD",
   "questionId": "MD-039",
   "category": "stateUnique",
-  "question": "Tại Maryland, khi nào người đi bộ có quyền ưu tiên tại các lối băng qua đường (crosswalk)?",
-  "optionA": "Tại lối băng qua có vạch kẻ khi tín hiệu báo được đi (walk)",
-  "optionB": "Tại lối băng qua có vạch kẻ khi tuân theo tín hiệu",
-  "optionC": "Tại lối băng qua có vạch kẻ và không có vạch kẻ khi tuân theo tín hiệu",
-  "optionD": "Tại lối băng qua có vạch kẻ trong giờ ban ngày",
+  "question": "Tại Maryland, người đi bộ có quyền ưu tiên ở những lối băng qua đường (crosswalk) nào?",
+  "optionA": "Lối có vạch kẻ, nhưng không gồm lối không có vạch kẻ",
+  "optionB": "Lối có tín hiệu cho người đi bộ, nhưng không gồm lối khác",
+  "optionC": "Lối có vạch kẻ và không có vạch kẻ, khi tuân theo tín hiệu",
+  "optionD": "Lối có vạch kẻ vào ban ngày, nhưng ban đêm thì không",
   "correctAnswer": "C",
   "correctIndex": 2,
   "explanation": "Người đi bộ có quyền ưu tiên tại cả lối băng qua có vạch kẻ và không có vạch kẻ khi tuân theo tín hiệu giao thông."
@@ -13360,14 +13360,14 @@
   "state": "ME",
   "questionId": "ME-035",
   "category": "stateUnique",
-  "question": "Bạn có được vượt qua vạch giữa trong khu vực cấm vượt để vượt người đi xe đạp ở Maine không?",
+  "question": "Ở Maine, tài xế có được vượt người đi xe đạp trong khu vực cấm vượt không?",
   "optionA": "Có, nếu thực hiện an toàn",
   "optionB": "Không, không bao giờ được phép",
   "optionC": "Chỉ trên đường nông thôn",
   "optionD": "Chỉ ở tốc độ dưới 25 mph",
   "correctAnswer": "A",
   "correctIndex": 0,
-  "explanation": "Tài xế có thể vượt qua vạch giữa trong khu vực cấm vượt để vượt người đi xe đạp, miễn là thực hiện được một cách an toàn."
+  "explanation": "Luật Maine chỉ cho phép tài xế vượt người đi xe đạp cùng chiều trong khu vực cấm vượt khi việc đó an toàn."
  },
  {
   "type": "State-Specific",
@@ -13871,7 +13871,7 @@
   "optionD": "Nhập làn phải, rồi rẽ trái ở tín hiệu",
   "correctAnswer": "C",
   "correctIndex": 2,
-  "explanation": "Kiểu rẽ trái này yêu cầu tài xế đi thẳng qua giao lộ rồi quay đầu tại khe hở dải phân cách được chỉ định, thay vì rẽ trái trực tiếp."
+  "explanation": "Thay vì rẽ trái trực tiếp, tài xế đi thẳng qua giao lộ hoặc rẽ phải, rồi quay đầu tại chỗ mở của dải phân cách."
  },
  {
   "type": "State-Specific",
@@ -14466,14 +14466,14 @@
   "state": "MN",
   "questionId": "MN-034",
   "category": "stateUnique",
-  "question": "Luật Chuyển Làn (Move Over Law) mở rộng của Minnesota hiện nay bao gồm những gì?",
+  "question": "Phần mở rộng năm 2023 của Luật Chuyển Làn (Move Over Law) ở Minnesota đã bổ sung điều gì?",
   "optionA": "Xe đang bật đèn khẩn cấp cứu hộ",
   "optionB": "Xe đang bật đèn báo nguy (hazard)",
   "optionC": "Xe đang bật đèn hổ phách nhấp nháy",
   "optionD": "Xe đang bật đèn trên nóc",
   "correctAnswer": "B",
   "correctIndex": 1,
-  "explanation": "Luật Chuyển Làn mở rộng hiện nay yêu cầu người lái chuyển làn hoặc giảm tốc độ đối với bất kỳ xe nào đang bật đèn báo nguy (hazard), không chỉ riêng xe cứu hộ khẩn cấp."
+  "explanation": "Phần mở rộng năm 2023 yêu cầu người lái chuyển làn, hoặc giảm tốc độ nếu không thể chuyển làn, khi gặp xe bị dừng đang bật đèn báo nguy (hazard) hoặc có người đứng bên ngoài xe, chứ không chỉ với xe khẩn cấp và xe dịch vụ."
  },
  {
   "type": "State-Specific",
@@ -15337,7 +15337,7 @@
   "question": "Theo luật nhắn tin của Mississippi, tin nhắn nào không được tính là tin nhắn văn bản?",
   "optionA": "Một email",
   "optionB": "Một tin nhắn tức thời",
-  "optionC": "Một bài đăng mạng xã hội",
+  "optionC": "Một tin nhắn văn bản nhóm",
   "optionD": "Một cảnh báo thời tiết hoặc giao thông",
   "correctAnswer": "D",
   "correctIndex": 3,
@@ -15349,13 +15349,13 @@
   "questionId": "MS-017",
   "category": "cellPhone",
   "question": "Những hoạt động nào được tính là nhắn tin theo luật Mississippi?",
-  "optionA": "Tin nhắn, email, mạng xã hội",
+  "optionA": "Tin nhắn, tin nhắn tức thời, email",
   "optionB": "Chỉ tin nhắn",
   "optionC": "Chỉ tin nhắn tức thời",
   "optionD": "Chỉ mạng xã hội",
   "correctAnswer": "A",
   "correctIndex": 0,
-  "explanation": "Nhắn tin theo luật bao gồm tin nhắn văn bản, email và hoạt động trên mạng xã hội."
+  "explanation": "Theo luật, tin nhắn văn bản gồm tin nhắn, tin nhắn tức thời và email. Đọc hoặc đăng bài lên mạng xã hội bằng điện thoại cầm tay là một lệnh cấm riêng."
  },
  {
   "type": "State-Specific",
@@ -15509,7 +15509,7 @@
   "optionD": "40 mph",
   "correctAnswer": "D",
   "correctIndex": 3,
-  "explanation": "Tốc độ tối thiểu trên đường Interstate là 40 mph khi không có nguy hiểm."
+  "explanation": "Tốc độ tối thiểu trên đường Interstate ở Mississippi là 40 mph."
  },
  {
   "type": "State-Specific",
@@ -15530,28 +15530,28 @@
   "state": "MS",
   "questionId": "MS-030",
   "category": "stateUnique",
-  "question": "Tốc độ tối thiểu trên đường cao tốc liên bang bốn làn ở Mississippi là bao nhiêu?",
+  "question": "Theo sổ tay lái xe Mississippi, tốc độ tối thiểu trên đường cao tốc liên bang (U.S.) bốn làn là bao nhiêu?",
   "optionA": "25 mph",
-  "optionB": "30 mph",
+  "optionB": "45 mph",
   "optionC": "40 mph",
   "optionD": "35 mph",
-  "correctAnswer": "B",
-  "correctIndex": 1,
-  "explanation": "Tốc độ tối thiểu trên đường cao tốc liên bang bốn làn là 30 mph khi không có nguy hiểm."
+  "correctAnswer": "C",
+  "correctIndex": 2,
+  "explanation": "Sổ tay lái xe Mississippi ghi tốc độ tối thiểu là 40 mph trên đường cao tốc tiểu bang và liên bang (U.S.) bốn làn, bằng với đường interstate."
  },
  {
   "type": "State-Specific",
   "state": "MS",
   "questionId": "MS-031",
   "category": "stateUnique",
-  "question": "Khi nào phải bật đèn pha ở Mississippi?",
-  "optionA": "từ 30 phút sau khi trời tối đến rạng sáng",
-  "optionB": "từ 30 phút trước khi mưa đến khi tạnh",
-  "optionC": "từ 30 phút sau khi mặt trời lặn đến khi mặt trời mọc",
-  "optionD": "30 phút trước khi vào đường cao tốc",
+  "question": "Ở Mississippi, đèn pha phải được bật trong khoảng thời gian nào của ban đêm?",
+  "optionA": "Từ 30 phút sau khi mặt trời lặn đến khi mặt trời mọc",
+  "optionB": "Từ khi mặt trời lặn đến 30 phút trước khi mặt trời mọc",
+  "optionC": "Từ khi mặt trời lặn đến khi mặt trời mọc",
+  "optionD": "Từ 30 phút sau khi trời tối đến rạng sáng",
   "correctAnswer": "C",
   "correctIndex": 2,
-  "explanation": "Phải bật đèn pha từ 30 phút sau khi mặt trời lặn đến 30 phút trước khi mặt trời mọc."
+  "explanation": "Hãy bật đèn pha từ khi mặt trời lặn đến khi mặt trời mọc, và vào bất kỳ lúc nào khác mà bạn không nhìn rõ phía trước 500 feet."
  },
  {
   "type": "State-Specific",
@@ -16216,14 +16216,14 @@
   "state": "MT",
   "questionId": "MT-039",
   "category": "stateUnique",
-  "question": "Những loại xe nào hiện được bao gồm trong luật Move Over của Montana?",
-  "optionA": "Chỉ xe khẩn cấp",
-  "optionB": "Chỉ xe cứu thương và xe cứu hỏa",
-  "optionC": "Xe khẩn cấp và xe công trình tiện ích",
-  "optionD": "Chỉ xe cảnh sát và xe kéo",
+  "question": "Luật Move Over của Montana áp dụng cho những xe nào đang dừng và bật đèn khẩn cấp?",
+  "optionA": "Xe khẩn cấp, nhưng không gồm xe kéo",
+  "optionB": "Xe cảnh sát, nhưng không gồm xe cào tuyết",
+  "optionC": "Xe khẩn cấp và xe làm việc trên đường",
+  "optionD": "Xe làm việc trên đường, nhưng không gồm xe cảnh sát",
   "correctAnswer": "C",
   "correctIndex": 2,
-  "explanation": "Luật Move Over áp dụng cho cả xe khẩn cấp và xe công trình tiện ích."
+  "explanation": "Luật Move Over áp dụng cho xe cảnh sát, xe khẩn cấp và xe làm việc trên đường đang dừng và bật đèn khẩn cấp. Xe làm việc trên đường bao gồm xe kéo và xe cào tuyết."
  },
  {
   "type": "State-Specific",
@@ -17196,14 +17196,14 @@
   "state": "ND",
   "questionId": "ND-029",
   "category": "stateUnique",
-  "question": "Xe chạy chậm phải trưng gì ở phía sau ở North Dakota?",
+  "question": "Máy móc nông nghiệp chạy chậm có thể trưng thứ nào sau đây ở phía sau để đáp ứng luật North Dakota?",
   "optionA": "Biểu tượng tam giác màu cam",
   "optionB": "Cờ đỏ ở bên trái",
-  "optionC": "Chỉ băng phản quang vàng",
-  "optionD": "Chỉ đèn xanh nhấp nháy",
+  "optionC": "Băng phản quang vàng",
+  "optionD": "Đèn xanh dương nhấp nháy",
   "correctAnswer": "A",
   "correctIndex": 0,
-  "explanation": "Xe chạy chậm được thiết kế cho 25 mph trở xuống phải trưng biểu tượng xe chạy chậm hình tam giác màu cam ở phía sau."
+  "explanation": "Khi chạy trên đường, thiết bị nông nghiệp và máy móc được thiết kế cho tốc độ 25 mph trở xuống phải trưng biểu tượng xe chạy chậm hình tam giác màu cam hoặc đèn hổ phách xoay hay nhấp nháy."
  },
  {
   "type": "State-Specific",
@@ -17280,7 +17280,7 @@
   "state": "ND",
   "questionId": "ND-035",
   "category": "stateUnique",
-  "question": "Khi nào phải bật đèn pha trong thời tiết xấu ở North Dakota?",
+  "question": "Trong thời tiết xấu, North Dakota bắt đầu yêu cầu bật đèn pha từ ngưỡng tầm nhìn nào?",
   "optionA": "Không nhìn rõ quá 500 feet",
   "optionB": "Không nhìn thấy đường phía trước chút nào",
   "optionC": "Không nhìn rõ xe ở 1.000 feet",
@@ -17350,14 +17350,14 @@
   "state": "ND",
   "questionId": "ND-040",
   "category": "stateUnique",
-  "question": "Xe được thiết kế ở tốc độ tối đa nào phải trưng biểu tượng xe chạy chậm ở North Dakota?",
-  "optionA": "tốc độ thiết kế từ 15 mph trở xuống",
-  "optionB": "tốc độ thiết kế từ 20 mph trở xuống",
-  "optionC": "tốc độ thiết kế từ 25 mph trở xuống",
-  "optionD": "tốc độ thiết kế từ 30 mph trở xuống",
+  "question": "Ở North Dakota, thiết bị nông nghiệp có tốc độ thiết kế tối đa bao nhiêu phải trưng biểu tượng xe chạy chậm hoặc đèn hổ phách?",
+  "optionA": "15 mph trở xuống",
+  "optionB": "20 mph trở xuống",
+  "optionC": "25 mph trở xuống",
+  "optionD": "30 mph trở xuống",
   "correctAnswer": "C",
   "correctIndex": 2,
-  "explanation": "Xe được thiết kế để vận hành ở 25 mph trở xuống phải trưng biểu tượng xe chạy chậm."
+  "explanation": "Khi chạy trên đường, thiết bị nông nghiệp và máy móc được thiết kế cho tốc độ 25 mph trở xuống phải trưng biểu tượng xe chạy chậm hình tam giác hoặc đèn hổ phách xoay hay nhấp nháy."
  },
  {
   "type": "State-Specific",
@@ -18834,14 +18834,14 @@
   "state": "NJ",
   "questionId": "NJ-026",
   "category": "seatbeltChild",
-  "question": "Trẻ em phải ngồi ghế nâng đến độ tuổi hoặc chiều cao nào ở New Jersey?",
+  "question": "Trẻ em phải ngồi ghế an toàn trẻ em hoặc ghế nâng đến độ tuổi hoặc chiều cao nào ở New Jersey?",
   "optionA": "Đến 6 tuổi hoặc cao 50 inches",
   "optionB": "Đến 8 tuổi hoặc cao 57 inches",
   "optionC": "Đến 10 tuổi hoặc cao 60 inches",
   "optionD": "Đến 5 tuổi hoặc cao 48 inches",
   "correctAnswer": "B",
   "correctIndex": 1,
-  "explanation": "Trẻ em phải ngồi ghế nâng đến khi 8 tuổi hoặc cao 57 inches, tùy điều kiện nào đến trước. Sau đó, dây an toàn phải vừa vặn đúng cách."
+  "explanation": "Trẻ em phải ngồi ghế an toàn trẻ em hoặc ghế nâng đến khi 8 tuổi hoặc cao 57 inches, tùy điều kiện nào đến trước. Sau đó, dây an toàn phải vừa vặn đúng cách."
  },
  {
   "type": "State-Specific",
@@ -19241,10 +19241,10 @@
   "questionId": "NM-015",
   "category": "cellPhone",
   "question": "Việc dùng điện thoại nào bị cấm đối với người có giấy phép tập lái và bằng lái tạm thời ở New Mexico?",
-  "optionA": "Mọi cuộc gọi điện thoại cầm tay",
-  "optionB": "Mọi việc nhắn tin",
+  "optionA": "Chỉ cuộc gọi điện thoại cầm tay",
+  "optionB": "Chỉ việc nhắn tin",
   "optionC": "Mọi việc dùng điện thoại khi lái xe",
-  "optionD": "Mọi việc phát video",
+  "optionD": "Chỉ việc phát video",
   "correctAnswer": "C",
   "correctIndex": 2,
   "explanation": "Người có giấy phép tập lái và bằng lái tạm thời bị cấm mọi việc dùng điện thoại khi lái xe."
@@ -20024,11 +20024,11 @@
   "state": "NV",
   "questionId": "NV-031",
   "category": "stateUnique",
-  "question": "Khi nào bắt buộc bật đèn pha ở Nevada?",
-  "optionA": "Chỉ từ lúc chạng vạng đến bình minh",
-  "optionB": "Chỉ khi mưa hoặc tuyết",
-  "optionC": "Nửa giờ sau khi mặt trời lặn đến trước khi mặt trời mọc",
-  "optionD": "Chỉ trên đường cao tốc",
+  "question": "Luật Nevada quy định bắt buộc bật đèn pha trong khoảng thời gian ban đêm nào?",
+  "optionA": "Nửa giờ trước khi mặt trời lặn đến nửa giờ sau khi mặt trời mọc",
+  "optionB": "Một giờ sau khi mặt trời lặn đến một giờ trước khi mặt trời mọc",
+  "optionC": "Nửa giờ sau khi mặt trời lặn đến nửa giờ trước khi mặt trời mọc",
+  "optionD": "Hai giờ sau khi mặt trời lặn đến hai giờ trước khi mặt trời mọc",
   "correctAnswer": "C",
   "correctIndex": 2,
   "explanation": "Nevada yêu cầu bật đèn pha từ nửa giờ sau khi mặt trời lặn đến nửa giờ trước khi mặt trời mọc, và bất cứ khi nào ánh sáng kém hoặc không nhìn thấy người và xe ở khoảng cách 1.000 feet."
@@ -20402,10 +20402,10 @@
   "state": "NY",
   "questionId": "NY-018",
   "category": "cellPhone",
-  "question": "Hạn chế nào áp dụng cho tài xế thương mại khi dừng trong giao thông ở New York?",
-  "optionA": "Không được dùng trừ khi đã đỗ hẳn",
+  "question": "Quy định nào về điện thoại cầm tay áp dụng cho tài xế thương mại đang dừng trong dòng xe ở New York?",
+  "optionA": "Được dùng cho đến khi dòng xe di chuyển",
   "optionB": "Không được dùng ngay cả khi đã dừng",
-  "optionC": "Không được dùng nếu không có tai nghe",
+  "optionC": "Được dùng cho cuộc gọi ngắn",
   "optionD": "Không được nhắn tin nhưng được gọi",
   "correctAnswer": "B",
   "correctIndex": 1,
@@ -20850,14 +20850,14 @@
   "state": "OH",
   "questionId": "OH-010",
   "category": "gdlLicensing",
-  "question": "Người có bằng lái tập sự có được dùng tính năng điện thoại rảnh tay ở Ohio không?",
-  "optionA": "Không, rảnh tay là ngoại lệ duy nhất",
-  "optionB": "Không, cấm mọi việc dùng thiết bị",
-  "optionC": "Không, trừ khi tài xế trên 17 tuổi",
-  "optionD": "Không, trừ cuộc gọi khẩn cấp",
+  "question": "Trừ trường hợp khẩn cấp, người có bằng lái tập sự có được gọi điện thoại rảnh tay khi lái xe ở Ohio không?",
+  "optionA": "Có, được phép gọi rảnh tay",
+  "optionB": "Không, gọi rảnh tay cũng bị cấm",
+  "optionC": "Không, trừ khi tài xế từ 17 tuổi trở lên",
+  "optionD": "Có, nếu cuộc gọi ngắn",
   "correctAnswer": "B",
   "correctIndex": 1,
-  "explanation": "Người có bằng lái tập sự bị cấm mọi việc dùng thiết bị, kể cả tính năng rảnh tay, khi đang lái xe."
+  "explanation": "Ohio cấm người có bằng lái tập sự dùng điện thoại dưới bất kỳ hình thức nào khi lái xe, kể cả gọi rảnh tay. Ngoại lệ gồm trường hợp khẩn cấp và thiết bị dẫn đường được dùng bằng giọng nói hoặc rảnh tay."
  },
  {
   "type": "State-Specific",
@@ -20937,11 +20937,11 @@
   "question": "Ở Ohio, tài xế từ 18 tuổi trở lên có được cầm điện thoại khi dừng đèn đỏ không?",
   "optionA": "Chỉ để dùng ứng dụng dẫn đường",
   "optionB": "Chỉ để gọi khẩn cấp",
-  "optionC": "Không, chỉ khi đã đỗ ngoài đường",
+  "optionC": "Không, chỉ khi đã đỗ xe bên ngoài lòng đường",
   "optionD": "Có, khi đang dừng ở đèn đỏ",
   "correctAnswer": "D",
   "correctIndex": 3,
-  "explanation": "Luật lái xe mất tập trung của Ohio cho phép tài xế từ 18 tuổi dùng điện thoại khi đang dừng ở đèn tín hiệu màu đỏ. Tài xế dưới 18 tuổi hoàn toàn không được dùng điện thoại trừ khi khẩn cấp."
+  "explanation": "Luật lái xe mất tập trung của Ohio cho phép tài xế từ 18 tuổi dùng điện thoại khi đang dừng ở đèn tín hiệu màu đỏ. Tài xế dưới 18 tuổi không được dùng điện thoại trừ khi khẩn cấp hoặc dùng dẫn đường rảnh tay."
  },
  {
   "type": "State-Specific",
@@ -21666,10 +21666,10 @@
   "optionA": "Bất kỳ mức thiệt hại nào",
   "optionB": "$500 trở lên",
   "optionC": "Từ $1,000 trở lên",
-  "optionD": "$300 trở lên",
+  "optionD": "$3,000 trở lên",
   "correctAnswer": "D",
   "correctIndex": 3,
-  "explanation": "Phải nộp báo cáo tai nạn bằng văn bản cho DPS khi thiệt hại tài sản từ $300 trở lên."
+  "explanation": "Từ ngày 1 tháng 11 năm 2026, ngưỡng thiệt hại tài sản phải nộp báo cáo bằng văn bản cho DPS là $3,000, tăng từ $300. Phải nộp báo cáo nếu vụ va chạm chưa được giải quyết trong vòng sáu tháng. Không cần báo cáo khi mọi bên đồng ý trao đổi thông tin và chỉ có xe bị hư hại, không ai bị thương hay tử vong."
  },
  {
   "type": "State-Specific",
@@ -22362,14 +22362,14 @@
   "state": "OR",
   "questionId": "OR-038",
   "category": "stateUnique",
-  "question": "Thiết bị an toàn trẻ em nào là bắt buộc cho trẻ dưới 8 tuổi ở Oregon?",
+  "question": "Ở Oregon, thiết bị an toàn trẻ em nào là bắt buộc cho trẻ dưới 8 tuổi và cao dưới 4 feet 9 inch?",
   "optionA": "Chỉ dây an toàn thông thường",
   "optionB": "Ghế an toàn trẻ em hoặc ghế nâng được phê duyệt",
   "optionC": "Chỉ dây đai ngang bụng (lap belt)",
   "optionD": "Không có yêu cầu cụ thể",
   "correctAnswer": "B",
   "correctIndex": 1,
-  "explanation": "Oregon yêu cầu tất cả trẻ em dưới 8 tuổi phải được cố định trong một ghế an toàn trẻ em hoặc ghế nâng phù hợp — chỉ dùng dây an toàn là chưa đủ cho đến khi trẻ đáp ứng các yêu cầu về tuổi và kích cỡ."
+  "explanation": "Oregon yêu cầu dùng ghế an toàn trẻ em hoặc ghế nâng cho đến khi trẻ đủ 8 tuổi hoặc cao ít nhất 4 feet 9 inch và dây an toàn người lớn vừa vặn với trẻ."
  },
  {
   "type": "State-Specific",
@@ -23517,7 +23517,7 @@
   "optionD": "Có, sau khi dừng hẳn và nhường đường",
   "correctAnswer": "D",
   "correctIndex": 3,
-  "explanation": "Tài xế được rẽ phải khi đèn đỏ sau khi đã dừng hẳn và nhường đường cho mọi xe đang đến và người đi bộ, trừ khi có biển cấm rẽ khi đèn đỏ."
+  "explanation": "Tài xế được rẽ phải khi đèn đỏ sau khi đã dừng hẳn, trừ khi có biển cấm rẽ khi đèn đỏ hoặc đèn mũi tên đỏ. Họ phải nhường đường cho người đi bộ và cho xe đang ở trong giao lộ hoặc đến gần tới mức gây nguy hiểm."
  },
  {
   "type": "State-Specific",
@@ -23748,14 +23748,14 @@
   "state": "SC",
   "questionId": "SC-017",
   "category": "stateUnique",
-  "question": "Ở South Carolina, ai chịu trách nhiệm bảo đảm hành khách từ 17 tuổi trở xuống thắt dây an toàn?",
+  "question": "Ở South Carolina, ai chịu trách nhiệm bảo đảm hành khách từ 17 tuổi trở xuống, không có bằng lái hoặc giấy phép, thắt dây an toàn?",
   "optionA": "Người lái xe",
   "optionB": "Chính hành khách đó",
   "optionC": "Chủ xe",
   "optionD": "Chỉ hành khách ghế trước",
   "correctAnswer": "A",
   "correctIndex": 0,
-  "explanation": "Người lái chịu trách nhiệm bảo đảm mọi người trên xe từ 17 tuổi trở xuống thắt dây an toàn hoặc được cố định trong hệ thống ghế trẻ em."
+  "explanation": "Người lái phải yêu cầu mọi người trên xe từ 17 tuổi trở xuống thắt dây an toàn hoặc được cố định trong hệ thống ghế trẻ em. Người ở độ tuổi đó đã có bằng lái hoặc giấy phép thì tự chịu trách nhiệm về dây an toàn của mình."
  },
  {
   "type": "State-Specific",
@@ -23763,13 +23763,13 @@
   "questionId": "SC-018",
   "category": "cellPhone",
   "question": "Những hoạt động nào bị cấm khi lái xe theo luật rảnh tay của South Carolina?",
-  "optionA": "Gọi điện khi đang lái xe",
-  "optionB": "Đọc tin nhắn/video hoặc dùng thiết bị",
-  "optionC": "Lướt mạng xã hội khi đang lái xe",
-  "optionD": "Quay video khi đang lái xe",
+  "optionA": "Gọi điện rảnh tay",
+  "optionB": "Đọc tin nhắn hoặc cầm điện thoại",
+  "optionC": "Đi theo chỉ dẫn GPS rảnh tay",
+  "optionD": "Nghe âm thanh rảnh tay",
   "correctAnswer": "B",
   "correctIndex": 1,
-  "explanation": "Đọc tin nhắn hoặc video và dùng thiết bị cầm tay bị cấm khi lái xe."
+  "explanation": "Khi lái xe, bạn không được cầm điện thoại, đọc, viết hoặc gửi tin nhắn, hay xem video. Gọi điện, dẫn đường và nghe âm thanh được phép khi rảnh tay."
  },
  {
   "type": "State-Specific",
@@ -23944,14 +23944,14 @@
   "state": "SC",
   "questionId": "SC-031",
   "category": "stateUnique",
-  "question": "Khi nào bạn phải dùng đèn pha ở South Carolina?",
-  "optionA": "Khi lái vào ban đêm",
-  "optionB": "Khi lái trong mưa lớn",
+  "question": "Ngoài ban đêm, luật South Carolina yêu cầu bật đèn pha khi nào?",
+  "optionA": "Chỉ trong khu vực thi công đường",
+  "optionB": "Chỉ trong đường hầm",
   "optionC": "Khi đang dùng gạt nước",
   "optionD": "Khi lái trên đường cao tốc",
   "correctAnswer": "C",
   "correctIndex": 2,
-  "explanation": "Phải dùng đèn pha bất cứ khi nào gạt nước kính chắn gió đang hoạt động."
+  "explanation": "South Carolina yêu cầu bật đèn pha từ nửa giờ sau khi mặt trời lặn đến nửa giờ trước khi mặt trời mọc, và khi dùng gạt nước vì mưa, mưa tuyết hoặc tuyết."
  },
  {
   "type": "State-Specific",
@@ -24059,11 +24059,11 @@
   "question": "Đồ uống có cồn đã mở phải được để ở đâu trong xe ở South Carolina?",
   "optionA": "Dưới ghế người lái",
   "optionB": "Trong ngăn đựng găng tay",
-  "optionC": "Phía sau ghế sau",
+  "optionC": "Trên sàn ghế sau",
   "optionD": "Trong cốp hoặc khoang hành lý",
   "correctAnswer": "D",
   "correctIndex": 3,
-  "explanation": "Đồ uống có cồn đã mở phải được để trong cốp hoặc khoang hành lý của xe."
+  "explanation": "Bia hoặc rượu vang đã mở phải được để trong cốp hoặc khoang hành lý. Rượu mạnh đã mở cũng có thể để ở khu vực chở hàng tách biệt với khoang người lái và hành khách."
  },
  {
   "type": "State-Specific",
@@ -24497,7 +24497,7 @@
   "optionD": "Thực thi sơ cấp",
   "correctAnswer": "D",
   "correctIndex": 3,
-  "explanation": "Mọi người từ 17 tuổi trở xuống phải thắt dây an toàn theo thực thi sơ cấp, nghĩa là sĩ quan có thể dừng xe chỉ vì vi phạm này."
+  "explanation": "Hành khách từ 14 đến 17 tuổi phải thắt dây an toàn theo hình thức thực thi sơ cấp, nghĩa là sĩ quan có thể dừng xe chỉ vì vi phạm này. Quy định thực thi thứ cấp thuộc về luật riêng dành cho tài xế và hành khách ghế trước."
  },
  {
   "type": "State-Specific",
@@ -25652,14 +25652,14 @@
   "state": "TX",
   "questionId": "TX-033",
   "category": "stateUnique",
-  "question": "Bạn phải làm gì nếu liên quan đến vụ tai nạn với thiệt hại tài sản trên $1,000 ở Texas?",
-  "optionA": "Không cần báo cáo",
-  "optionB": "Chỉ thông báo cho công ty bảo hiểm",
-  "optionC": "Nộp báo cáo tai nạn cho DPS",
-  "optionD": "Báo cáo trong vòng 30 ngày",
+  "question": "Cảnh sát điều tra một vụ tai nạn ở Texas gây thiệt hại tài sản trên $1,000. Ai phải nộp báo cáo tai nạn bằng văn bản?",
+  "optionA": "Không ai, không cần báo cáo",
+  "optionB": "Công ty bảo hiểm của các tài xế",
+  "optionC": "Cảnh sát điều tra vụ tai nạn",
+  "optionD": "Từng tài xế, trong vòng 10 ngày",
   "correctAnswer": "C",
   "correctIndex": 2,
-  "explanation": "Tai nạn liên quan đến thương tích, tử vong hoặc thiệt hại tài sản từ $1,000 trở lên phải được báo cáo cho Department of Public Safety trong vòng 10 ngày bằng mẫu báo cáo tai nạn CR-2."
+  "explanation": "Cảnh sát điều tra vụ tai nạn có người bị thương, tử vong hoặc thiệt hại tài sản từ $1,000 trở lên phải gửi báo cáo bằng văn bản cho Sở Giao thông Vận tải Texas trong vòng 10 ngày. Mẫu CR-2, báo cáo tai nạn cũ của tài xế, không còn được sử dụng."
  },
  {
   "type": "State-Specific",
@@ -26646,14 +26646,14 @@
   "state": "VA",
   "questionId": "VA-024",
   "category": "seatbeltLaws",
-  "question": "Kể từ năm 2025, ai bắt buộc phải thắt dây an toàn ở Virginia?",
+  "question": "Ai phải được giữ bằng dây an toàn hoặc thiết bị an toàn trẻ em khi ngồi trong xe ở Virginia?",
   "optionA": "Chỉ người ngồi ghế trước",
   "optionB": "Chỉ người dưới 18 tuổi",
   "optionC": "Mọi người trong xe bất kể vị trí ngồi",
   "optionD": "Chỉ tài xế và hành khách ghế trước",
   "correctAnswer": "C",
   "correctIndex": 2,
-  "explanation": "Mọi người trong xe cơ giới đều phải thắt dây an toàn bất kể độ tuổi hay vị trí ngồi."
+  "explanation": "Trừ một số ít ngoại lệ, mọi người trong xe cơ giới đều phải được giữ an toàn, bất kể ngồi ở đâu. Người lớn và trẻ lớn thắt dây an toàn, còn trẻ dưới 8 tuổi ngồi trong thiết bị an toàn trẻ em."
  },
  {
   "type": "State-Specific",
@@ -27472,28 +27472,28 @@
   "state": "WA",
   "questionId": "WA-003",
   "category": "gdlLicensing",
-  "question": "Trong giai đoạn giấy phép tập lái ở Washington, ai phải đi kèm người giữ giấy phép trong xe?",
-  "optionA": "Người lớn có bằng 21+ tuổi, có 1 năm kinh nghiệm",
-  "optionB": "Người lớn có bằng 18+ tuổi, có 3 năm kinh nghiệm",
-  "optionC": "Người lớn có bằng 21+ tuổi, có 5 năm kinh nghiệm",
-  "optionD": "Người lớn có bằng 25+ tuổi, có 5 năm kinh nghiệm",
+  "question": "Trong giai đoạn giấy phép tập lái ở Washington, tài xế có bằng lái cần ít nhất bao nhiêu kinh nghiệm lái xe để đi kèm người giữ giấy phép?",
+  "optionA": "Ít nhất 1 năm",
+  "optionB": "Ít nhất 3 năm",
+  "optionC": "Ít nhất 5 năm",
+  "optionD": "Ít nhất 10 năm",
   "correctAnswer": "C",
   "correctIndex": 2,
-  "explanation": "Trong giai đoạn giấy phép tập lái, một người lớn có bằng lái từ 21 tuổi trở lên với ít nhất 5 năm kinh nghiệm lái xe phải đi kèm người giữ giấy phép."
+  "explanation": "Một tài xế có bằng lái với ít nhất 5 năm kinh nghiệm lái xe, hoặc giáo viên của khóa đào tạo lái xe, phải ngồi bên cạnh người giữ giấy phép."
  },
  {
   "type": "State-Specific",
   "state": "WA",
   "questionId": "WA-004",
   "category": "gdlLicensing",
-  "question": "Trong sáu tháng đầu của bằng lái Trung cấp, ai có thể là hành khách trong xe?",
+  "question": "Trong sáu tháng đầu của bằng lái Trung cấp, hành khách dưới 20 tuổi nào được đi trong xe?",
   "optionA": "Bất kỳ bạn bè nào ở trường",
   "optionB": "Chỉ một hành khách không phải người thân",
   "optionC": "Tối đa hai hành khách không phải người thân",
-  "optionD": "Chỉ các thành viên gia đình ruột thịt",
+  "optionD": "Chỉ các thành viên gia đình trực hệ",
   "correctAnswer": "D",
   "correctIndex": 3,
-  "explanation": "Trong sáu tháng đầu của bằng lái Trung cấp, chỉ các thành viên gia đình ruột thịt mới được làm hành khách trong xe."
+  "explanation": "Trong sáu tháng đầu của bằng lái Trung cấp, hành khách dưới 20 tuổi chỉ được đi trong xe nếu là thành viên gia đình trực hệ."
  },
  {
   "type": "State-Specific",
@@ -27584,14 +27584,14 @@
   "state": "WA",
   "questionId": "WA-011",
   "category": "gdlLicensing",
-  "question": "Ai có thể xác nhận rằng một thiếu niên đã hoàn thành số giờ lái xe có giám sát bắt buộc để xin bằng lái Trung cấp?",
-  "optionA": "Cha mẹ, người giám hộ, hoặc giáo viên có giấy phép",
-  "optionB": "Chỉ cha mẹ hoặc người giám hộ",
-  "optionC": "Cha mẹ, người giám hộ, hoặc chủ lao động",
-  "optionD": "Chỉ cha mẹ hoặc giáo viên dạy lái xe có giấy phép",
+  "question": "Luật Washington liệt kê những ai có thể xác nhận số giờ lái xe có giám sát của thiếu niên để xin bằng lái Trung cấp?",
+  "optionA": "Cha mẹ, người giám hộ, giáo viên có giấy phép hoặc chủ lao động",
+  "optionB": "Cha mẹ, người giám hộ, cố vấn học đường hoặc bác sĩ",
+  "optionC": "Cha mẹ, người giám hộ, chủ lao động hoặc người lớn có trách nhiệm",
+  "optionD": "Cha mẹ, người giám hộ hoặc giáo viên có giấy phép",
   "correctAnswer": "C",
   "correctIndex": 2,
-  "explanation": "Cha mẹ, người giám hộ, hoặc chủ lao động có thể xác nhận rằng một thiếu niên đã hoàn thành số giờ lái xe có giám sát bắt buộc để xin bằng lái Trung cấp."
+  "explanation": "Cha mẹ, người giám hộ, chủ lao động hoặc người lớn có trách nhiệm có thể xác nhận rằng một thiếu niên đã hoàn thành số giờ lái xe có giám sát bắt buộc để xin bằng lái Trung cấp."
  },
  {
   "type": "State-Specific",
@@ -27852,12 +27852,12 @@
   "category": "stateUnique",
   "question": "Trên xa lộ nhiều làn ở Washington, khi nào bạn nên sử dụng làn bên trái?",
   "optionA": "Bất cứ lúc nào bạn muốn",
-  "optionB": "Chỉ để vượt hoặc rẽ trái",
-  "optionC": "Chỉ trong giờ cao điểm",
+  "optionB": "Để vượt hoặc rẽ trái",
+  "optionC": "Trong giờ cao điểm",
   "optionD": "Khi chạy đúng giới hạn tốc độ",
   "correctAnswer": "B",
   "correctIndex": 1,
-  "explanation": "Người lái phải đi bên phải trên các xa lộ nhiều làn và chỉ sử dụng làn bên trái để vượt hoặc rẽ trái."
+  "explanation": "Người lái phải đi bên phải trên các xa lộ nhiều làn. Làn bên trái dành để vượt, chạy nhanh hơn dòng xe, nhường chỗ cho xe nhập làn hoặc chuẩn bị rẽ trái."
  },
  {
   "type": "State-Specific",
@@ -28396,14 +28396,14 @@
   "state": "WI",
   "questionId": "WI-029",
   "category": "stateUnique",
-  "question": "Bạn phải ra hiệu trước khi rẽ bao xa ở Wisconsin?",
-  "optionA": "Ít nhất 50 feet",
-  "optionB": "Ít nhất 100 feet",
-  "optionC": "Ít nhất 200 feet",
-  "optionD": "Ít nhất 150 feet",
+  "question": "Nếu bạn rẽ tại giao lộ ở Wisconsin, bạn nên bắt đầu bật tín hiệu cách chỗ rẽ khoảng bao xa?",
+  "optionA": "Khoảng 50 feet",
+  "optionB": "Khoảng 100 feet",
+  "optionC": "Khoảng 200 feet",
+  "optionD": "Khoảng 150 feet",
   "correctAnswer": "B",
   "correctIndex": 1,
-  "explanation": "Tài xế phải ra hiệu liên tục ít nhất 100 feet trước khi rẽ."
+  "explanation": "Sổ tay lái xe Wisconsin hướng dẫn bắt đầu bật tín hiệu khoảng ba giây, tức khoảng 100 feet, trước khi rẽ tại giao lộ."
  },
  {
   "type": "State-Specific",
@@ -28424,7 +28424,7 @@
   "state": "WI",
   "questionId": "WI-031",
   "category": "stateUnique",
-  "question": "Khi nào bạn phải dùng đèn pha ở Wisconsin?",
+  "question": "Ở Wisconsin, bạn phải bắt đầu dùng đèn pha từ bao lâu sau khi mặt trời lặn?",
   "optionA": "30 phút sau khi mặt trời lặn",
   "optionB": "60 phút sau khi mặt trời lặn",
   "optionC": "15 phút sau khi mặt trời lặn",
@@ -29503,13 +29503,13 @@
   "questionId": "WY-028",
   "category": "stateUnique",
   "question": "WYDOT có thể hạn chế lưu thông trên đường cao tốc đối với loại xe nào trong điều kiện mùa đông nguy hiểm ở Wyoming?",
-  "optionA": "Xe có xích hoặc lốp tuyết",
-  "optionB": "Chỉ xe thương mại",
-  "optionC": "Chỉ xe bốn cửa",
+  "optionA": "Xe có xích, lốp tuyết hoặc dẫn động tất cả bánh",
+  "optionB": "Xe dẫn động cầu trước hoặc có bốn cửa",
+  "optionC": "Xe có biển số Wyoming hoặc giấy phép thương mại",
   "optionD": "Không được áp dụng hạn chế",
   "correctAnswer": "A",
   "correctIndex": 0,
-  "explanation": "Trong điều kiện mùa đông nguy hiểm, lưu thông trên đường cao tốc có thể bị hạn chế chỉ dành cho xe có xích hoặc lốp tuyết."
+  "explanation": "Trong điều kiện mùa đông nguy hiểm, lưu thông trên đường cao tốc có thể bị hạn chế chỉ dành cho xe có xích lốp hoặc lốp tuyết phù hợp, xe dẫn động tất cả bánh và xe khẩn cấp, bao gồm xe cào tuyết."
  },
  {
   "type": "State-Specific",
@@ -29573,13 +29573,13 @@
   "questionId": "WY-033",
   "category": "stateUnique",
   "question": "Trong điều kiện mùa đông cực kỳ nguy hiểm, Wyoming có thể hạn chế lưu thông chỉ dành cho loại xe nào?",
-  "optionA": "Chỉ xe dẫn động tất cả bánh",
-  "optionB": "Xe khẩn cấp và xe cào tuyết",
-  "optionC": "Chỉ xe tải thương mại",
-  "optionD": "Không xe nào được phép",
+  "optionA": "Xe khẩn cấp, và xe dẫn động tất cả bánh với bất kỳ loại lốp nào",
+  "optionB": "Xe khẩn cấp, và xe có xích lốp hoặc dẫn động tất cả bánh với lốp tuyết",
+  "optionC": "Xe khẩn cấp, và xe tải thương mại với bất kỳ loại lốp nào",
+  "optionD": "Xe khẩn cấp, và xe dẫn động hai bánh với lốp tuyết",
   "correctAnswer": "B",
   "correctIndex": 1,
-  "explanation": "Trong điều kiện mùa đông cực kỳ nguy hiểm, lưu thông có thể bị hạn chế chỉ dành cho xe khẩn cấp và xe cào tuyết."
+  "explanation": "Trong điều kiện mùa đông cực kỳ nguy hiểm, lưu thông có thể bị hạn chế chỉ dành cho xe khẩn cấp, bao gồm xe cào tuyết, xe có xích lốp và xe dẫn động tất cả bánh có lốp tuyết phù hợp."
  },
  {
   "type": "State-Specific",
@@ -29642,11 +29642,11 @@
   "state": "WY",
   "questionId": "WY-038",
   "category": "stateUnique",
-  "question": "Khi nào đèn pha bắt buộc do điều kiện thời tiết ở Wyoming?",
-  "optionA": "Tầm nhìn <1500 ft",
-  "optionB": "Tầm nhìn <1000 ft",
-  "optionC": "Tầm nhìn <500 ft",
-  "optionD": "Tầm nhìn <2000 ft",
+  "question": "Ở Wyoming, tầm nhìn giảm xuống dưới mức nào do thời tiết thì bắt buộc phải bật đèn pha?",
+  "optionA": "1,500 feet",
+  "optionB": "1,000 feet",
+  "optionC": "500 feet",
+  "optionD": "2,000 feet",
   "correctAnswer": "B",
   "correctIndex": 1,
   "explanation": "Đèn pha bắt buộc bất cứ khi nào tầm nhìn giảm xuống dưới 1,000 feet do điều kiện thời tiết."
@@ -30265,7 +30265,7 @@
   "optionD": "Tối thiểu chín tháng",
   "correctAnswer": "B",
   "correctIndex": 1,
-  "explanation": "Arizona yêu cầu thanh thiếu niên phải giữ giấy phép tập lái hợp lệ ít nhất sáu tháng trước khi nộp đơn xin bằng Class G. Khoảng thời gian giữ giấy phép này bảo đảm người mới lái tích lũy được kinh nghiệm trước khi thi lái xe thực hành."
+  "explanation": "Arizona yêu cầu thanh thiếu niên phải giữ giấy phép tập lái hợp lệ ít nhất sáu tháng trước khi nộp đơn xin bằng Class G."
  },
  {
   "type": "State-Specific",
@@ -30335,21 +30335,21 @@
   "optionD": "Chín tháng sau khi bằng lái được cấp",
   "correctAnswer": "C",
   "correctIndex": 2,
-  "explanation": "Các hạn chế của Class G, bao gồm giờ giới nghiêm nửa đêm và giới hạn hành khách, chỉ áp dụng trong sáu tháng đầu tiên sau khi bằng lái được cấp. Khi người lái tròn 18 tuổi, bằng Class G tự động chuyển thành bằng Class D tiêu chuẩn."
+  "explanation": "Các hạn chế của Class G, bao gồm giờ giới nghiêm nửa đêm và giới hạn hành khách, áp dụng trong sáu tháng đầu tiên sau khi bằng lái được cấp và kết thúc sớm hơn nếu người lái đủ 18 tuổi. Từ 18 tuổi, người có bằng Class G có thể nộp đơn xin bằng Class D tiêu chuẩn."
  },
  {
   "type": "State-Specific",
   "state": "AZ",
   "questionId": "AZ-008",
   "category": "gdlLicensing",
-  "question": "Người lái có bằng Class G có thể chở nhiều hành khách dưới 18 tuổi nếu đáp ứng điều kiện nào?",
+  "question": "Trong sáu tháng đầu có bằng Class G, điều kiện nào cho phép người lái chở nhiều hành khách dưới 18 tuổi?",
   "optionA": "Người lái đã có bằng lái được 3 tháng",
   "optionB": "Tất cả hành khách đều thắt dây an toàn",
   "optionC": "Chỉ trong giờ ban ngày",
   "optionD": "Có cha mẹ hoặc người giám hộ có bằng lái ngồi bên cạnh người lái",
   "correctAnswer": "D",
   "correctIndex": 3,
-  "explanation": "Hạn chế về hành khách đối với người lái có bằng Class G được miễn khi có cha mẹ hoặc người giám hộ hợp pháp có bằng lái ngồi ở ghế ngay bên cạnh người lái thanh thiếu niên, trực tiếp giám sát tất cả người trên xe."
+  "explanation": "Trong sáu tháng đầu, người lái có bằng Class G chỉ được chở một hành khách dưới 18 tuổi. Giới hạn này không áp dụng khi có cha mẹ hoặc người giám hộ hợp pháp có bằng lái ngồi bên cạnh người lái, hoặc khi hành khách là anh chị em của người lái."
  },
  {
   "type": "State-Specific",
@@ -30370,14 +30370,14 @@
   "state": "AZ",
   "questionId": "AZ-010",
   "category": "gdlLicensing",
-  "question": "Ở độ tuổi nào thì bằng Class G tự động trở thành bằng Class D?",
+  "question": "Người có bằng Class G ở Arizona được nộp đơn xin bằng Class D sớm nhất ở độ tuổi nào?",
   "optionA": "17 tuổi",
   "optionB": "18 tuổi",
   "optionC": "19 tuổi",
   "optionD": "21 tuổi",
   "correctAnswer": "B",
   "correctIndex": 1,
-  "explanation": "Bằng Class G chỉ dành cho người lái dưới 18 tuổi. Khi một thanh thiếu niên có bằng Class G tròn 18 tuổi, bằng lái tự động nâng cấp thành bằng Class D tiêu chuẩn, gỡ bỏ tất cả các hạn chế của diện cấp phép phân cấp."
+  "explanation": "Người có bằng Class G có thể nộp đơn xin bằng Class D từ ngày sinh nhật thứ 18. Giờ giới nghiêm và giới hạn hành khách của Class G cũng hết áp dụng khi đủ 18 tuổi."
  },
  {
   "type": "State-Specific",
@@ -30783,7 +30783,7 @@
   "optionD": "Chỉ pháo sáng khẩn cấp",
   "correctAnswer": "C",
   "correctIndex": 2,
-  "explanation": "Sức nóng khắc nghiệt của Arizona có thể biến một sự cố hư hỏng nhỏ thành tình huống nguy hiểm đến tính mạng chỉ trong vài phút. Luôn mang theo nước để giữ đủ nước cho cơ thể và một chiếc điện thoại đã sạc đầy để gọi trợ giúp nếu xe của bạn bị hỏng giữa sa mạc nóng bức."
+  "explanation": "Trong cái nóng mùa hè ở Arizona, hãy luôn mang theo nước để tránh mất nước và giữ điện thoại được sạc để có thể gọi trợ giúp nếu xe bị hỏng."
  },
  {
   "type": "State-Specific",

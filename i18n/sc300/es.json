@@ -18,9 +18,9 @@
  "SC300-USR-003": {
   "question": "Un administrador regional ve otras sucursales en Entra. ¿Qué queda fuera de la restricción de ámbito de la unidad?",
   "optionA": "Restablecimientos de contraseña delegados",
-  "optionB": "Gestión de grupos delegados",
+  "optionB": "Administración delegada de grupos",
   "optionC": "Exploración predeterminada del directorio",
-  "optionD": "Cambios en la cuenta",
+  "optionD": "Cambios de cuenta limitados al ámbito",
   "explanation": "Las unidades administrativas restringen la administración, pero no impiden la exploración habitual del directorio."
  },
  "SC300-USR-004": {
@@ -34,7 +34,7 @@
  "SC300-USR-005": {
   "question": "Un grupo de seguridad existente no admite asignación de roles. ¿Cómo pueden los administradores utilizar un grupo para roles de Entra?",
   "optionA": "Crear un grupo al que se puedan asignar roles",
-  "optionB": "Convertir en Microsoft 365 membresía",
+  "optionB": "Convertirlo en un grupo de Microsoft 365",
   "optionC": "Actualizar el indicador del grupo existente",
   "optionD": "Añadir un propietario elegible en PIM",
   "explanation": "Un grupo existente no puede ser convertido. Cree un nuevo grupo con isAssignableToRole habilitado."
@@ -162,14 +162,14 @@
  "SC300-USR-021": {
   "question": "Un administrador global no tiene roles adicionales. ¿Qué acceso tiene de forma predeterminada a los atributos de seguridad personalizados?",
   "optionA": "No hay permisos",
-  "optionB": "Valores de lectura",
+  "optionB": "Leer valores",
   "optionC": "Modificar las definiciones",
-  "optionD": "Valores de la asignación",
+  "optionD": "Asignar valores",
   "explanation": "El rol Global Administrator no concede permisos implícitos de lectura ni de escritura sobre estos campos. El acceso se controla con roles específicos."
  },
  "SC300-USR-022": {
   "question": "Un nuevo empleado no tiene una ubicación de uso. ¿Qué ubicación usa la asignación de licencias por grupo?",
-  "optionA": "País del administrador",
+  "optionA": "País del responsable del empleado",
   "optionB": "Ubicación del inquilino",
   "optionC": "Ubicación de inicio de sesión",
   "optionD": "Dirección de contacto de facturación",
@@ -320,7 +320,7 @@
   "explanation": "El informe de credenciales filtradas depende de los hashes sincronizados incluso cuando AD FS valida el inicio de sesión."
  },
  "SC300-USR-041": {
-  "question": "Un agente de paso alcanza los controladores de dominio. ¿Qué ruta de red adicional debe estar disponible?",
+  "question": "Un agente de autenticación de paso a través puede comunicarse con los controladores de dominio. ¿Qué ruta de red adicional debe estar disponible?",
   "optionA": "Acceso a Internet de salida",
   "optionB": "HTTPS público entrante",
   "optionC": "Tráfico de federación entrante",
@@ -328,23 +328,23 @@
   "explanation": "Los agentes de autenticación de paso a través necesitan acceso saliente a Internet y acceso a los controladores de dominio."
  },
  "SC300-USR-042": {
-  "question": "Un agente de paso se ejecuta en Connect. ¿Cuántos más recomienda Microsoft para la disponibilidad?",
+  "question": "Un agente de autenticación de paso a través se ejecuta en Connect. ¿Cuántos más recomienda Microsoft para garantizar la disponibilidad?",
   "optionA": "Uno",
   "optionB": "Dos",
   "optionC": "Tres",
   "optionD": "Cuatro",
-  "explanation": "Microsoft recomienda dos agentes adicionales de paso más allá de la primera para la disponibilidad."
+  "explanation": "Microsoft recomienda dos agentes adicionales de autenticación de paso a través además del primero para garantizar la disponibilidad."
  },
  "SC300-USR-043": {
   "question": "Todos los agentes de autenticación de paso a través fallan. Hay un respaldo de hashes de contraseñas preparado. ¿Qué restaura el inicio de sesión en la nube?",
   "optionA": "Esperar la conmutación automática por error",
   "optionB": "Iniciar una sincronización completa del directorio",
-  "optionC": "Métodos de conmutación manualmente",
+  "optionC": "Cambiar de método manualmente",
   "optionD": "Habilitar la escritura diferida de contraseñas",
   "explanation": "Cambiar de agentes de autenticación de paso a través que fallaron a un respaldo configurado de hashes de contraseñas requiere intervención manual."
  },
  "SC300-USR-044": {
-  "question": "Un cambio de contraseña sincroniza mientras un usuario trabaja en línea. ¿Qué sucede con la sesión actual de la nube de sincronización?",
+  "question": "Un cambio de contraseña se sincroniza mientras un usuario trabaja en línea. ¿Qué sucede con su sesión actual en la nube por efecto de la sincronización por sí sola?",
   "optionA": "Termina de inmediato",
   "optionB": "Se pide que el MFA",
   "optionC": "Se cambia a la federación",
@@ -365,7 +365,7 @@
   "optionB": "Agente de aprovisionamiento de Entra",
   "optionC": "Agente de autenticación",
   "optionD": "Cliente de Acceso global seguro",
-  "explanation": "Cloud Sync utiliza un agente de provisión para sincronizar los datos del directorio. Un agente de paso valida contraseñas."
+  "explanation": "Cloud Sync utiliza un agente de aprovisionamiento para sincronizar los datos del directorio. Un agente de autenticación de paso a través valida las contraseñas."
  },
  "SC300-USR-047": {
   "question": "La cuenta de un trabajador está bloqueada en AD local. ¿Qué método en la nube comprueba ese estado al validar su contraseña?",
@@ -389,7 +389,7 @@
   "optionB": "Código de acceso por correo electrónico",
   "optionC": "Token de identificación",
   "optionD": "B2B código de redención de invitación",
-  "explanation": "Un TAP le da al usuario una ventana limitada para iniciar y registrar un método sin contraseña."
+  "explanation": "Un TAP concede al usuario un período limitado para iniciar sesión y registrar un método sin contraseña."
  },
  "SC300-AUT-002": {
   "question": "TI excluyó a un trabajador del inicio de sesión con TAP. ¿Dónde debe ajustar el administrador la asignación?",
@@ -672,12 +672,12 @@
   "explanation": "El riesgo de inicio de sesión sin resolver contribuye al riesgo de usuario."
  },
  "SC300-AUT-037": {
-  "question": "Una credencial de sesión dura más de lo habitual y parece reproducida. ¿Qué alerta es adecuada?",
+  "question": "Una credencial de sesión dura más de lo habitual y parece haberse reutilizado indebidamente. ¿Qué alerta es adecuada?",
   "optionA": "Token anómalo",
   "optionB": "Viajes imposibles",
   "optionC": "Dirección IP anónima",
   "optionD": "Dirección IP maliciosa",
-  "explanation": "Entra examina los tokens de sesión y actualización en busca de características inusuales, como su período de validez. Los detalles inesperados pueden indicar reproducción incluso sin viajes."
+  "explanation": "Entra examina los tokens de sesión y actualización en busca de características inusuales, como su período de validez. Los detalles inesperados pueden indicar la reutilización de un token (replay), incluso sin viajes."
  },
  "SC300-AUT-038": {
   "question": "Los detalles de cuenta válidas se encuentran en una brecha conocida. ¿Qué detección debe investigar el analista?",
@@ -688,7 +688,7 @@
   "explanation": "La detección depende de encontrar credenciales válidas en datos de una filtración. Un inicio de sesión sospechoso por sí solo no proporciona esa evidencia."
  },
  "SC300-AUT-039": {
-  "question": "Un login difiere del dispositivo anterior y de la historia de la red de un usuario. ¿Qué detección compara esos patrones?",
+  "question": "Un inicio de sesión difiere del historial de dispositivos y redes de un usuario. ¿Qué detección compara esos patrones?",
   "optionA": "Credenciales filtradas",
   "optionB": "Difusión de contraseñas (password spray)",
   "optionC": "Propiedades de inicio de sesión desconocidas",
@@ -696,12 +696,12 @@
   "explanation": "Entra compara el dispositivo, el navegador y la red con los inicios de sesión anteriores. Un cambio puede ser inusual para ese usuario incluso si la IP no es maliciosa."
  },
  "SC300-AUT-040": {
-  "question": "Según la tabla de Microsoft Entra ID Protection de diciembre de 2026, ¿qué riesgo de inicio de sesión se detecta sin conexión?",
+  "question": "Según la tabla de Microsoft Entra ID Protection de diciembre de 2026, ¿qué detección de riesgo de inicio de sesión se calcula de forma diferida (offline)?",
   "optionA": "Viajes atípicos",
   "optionB": "Dirección IP anónima",
   "optionC": "Aprobación de autenticación de MFA sospechosa",
   "optionD": "Viajes imposibles",
-  "explanation": "A diferencia de los viajes atípicos, el viaje imposible es una detección offline."
+  "explanation": "A diferencia del viaje atípico, el viaje imposible es una detección diferida (offline)."
  },
  "SC300-AUT-041": {
   "question": "Un proxy inverso malicioso interceptó una sesión de inicio de sesión. ¿Qué detección de riesgo describe específicamente esto?",
@@ -733,7 +733,7 @@
   "optionB": "Nuevo país",
   "optionC": "Dirección IP maliciosa",
   "optionD": "Viajes atípicos",
-  "explanation": "Microsoft clasifica el viaje atípico como detección en tiempo real y el viaje imposible como detección sin conexión."
+  "explanation": "Microsoft clasifica el viaje atípico como detección en tiempo real y el viaje imposible como detección diferida (offline)."
  },
  "SC300-AUT-045": {
   "question": "Un cliente coincide con los tres tipos de tráfico de Global Secure Access. ¿Qué perfil tiene primera consideración?",
@@ -957,7 +957,7 @@
   "optionB": "Perfil de tráfico de reenvío",
   "optionC": "Ubicación de red con nombre",
   "optionD": "Grupo de conectores",
-  "explanation": "Un grupo de conectores recorre aplicaciones específicas a través de conectores seleccionados para equilibrar carga y disponibilidad."
+  "explanation": "Un grupo de conectores dirige el tráfico de aplicaciones concretas a través de conectores seleccionados para equilibrar la carga y mantener la disponibilidad."
  },
  "SC300-APP-017": {
   "question": "¿Cuál es el recuento mínimo de conectores Microsoft recomienda por grupo Application Proxy para alta disponibilidad?",
@@ -992,7 +992,7 @@
   "explanation": "La página Aplicaciones empresariales administra las entidades de servicio y sus permisos en el inquilino."
  },
  "SC300-APP-021": {
-  "question": "Un cliente otorga consentimiento al administrador a una aplicación multiteniente. ¿Qué aparece en el directorio del cliente?",
+  "question": "Un cliente concede consentimiento administrativo a una aplicación multiinquilino. ¿Qué aparece en el directorio del cliente?",
   "optionA": "Entidad de servicio",
   "optionB": "Copia del registro",
   "optionC": "Identidad administrada",
@@ -1099,7 +1099,7 @@
   "question": "El código espera Invoice.Read en un token. ¿Qué propiedad de papel de aplicación debe coincidir con esa cadena?",
   "optionA": "Descripción",
   "optionB": "Valor",
-  "optionC": "Nombre de la pantalla",
+  "optionC": "Nombre para mostrar",
   "optionD": "Identificador",
   "explanation": "El campo Value del rol de aplicación debe coincidir con la cadena de la notificación roles que espera el código."
  },
@@ -1131,7 +1131,7 @@
   "question": "Un desarrollador escribe un espacio en un campo de función de aplicación utilizado por código. ¿Qué campo lo rechaza?",
   "optionA": "Descripción",
   "optionB": "Valor",
-  "optionC": "Nombre de la pantalla",
+  "optionC": "Nombre para mostrar",
   "optionD": "Nombre del editor",
   "explanation": "El valor del rol aparece en la notificación roles y no puede contener espacios."
  },
@@ -1152,7 +1152,7 @@
   "explanation": "Una instantánea analiza una carga de registro de una sola vez. El descubrimiento continuo recibe un flujo de registros de reenvío."
  },
  "SC300-APP-041": {
-  "question": "Una puerta de entrada de red desvía registros todos los días. ¿Qué informe rastrea el uso de la aplicación cambiando con el tiempo?",
+  "question": "Una puerta de enlace de red reenvía registros todos los días. ¿Qué informe permite seguir cómo cambia el uso de las aplicaciones con el tiempo?",
   "optionA": "Un descubrimiento continuo",
   "optionB": "Descubrimiento de instantáneas",
   "optionC": "Análisis de riesgos de una sola vez",
@@ -1274,7 +1274,7 @@
  "SC300-GOV-008": {
   "question": "Finanzas quiere paquetes de acceso relacionados y recursos bajo un propietario. ¿Qué contenedor se ajusta?",
   "optionA": "Examen de acceso",
-  "optionB": "Dependencia administrativa",
+  "optionB": "Unidad administrativa",
   "optionC": "Colección de grupos",
   "optionD": "Catálogo",
   "explanation": "Los catálogos organizan recursos y paquetes relacionados."
@@ -1357,7 +1357,7 @@
   "optionB": "AD local",
   "optionC": "Aplicaciones de la empresa",
   "optionD": "Catálogo de paquete de acceso",
-  "explanation": "Los cambios de la composición de los grupos en los locales deben aplicarse en la fuente."
+  "explanation": "Los cambios de pertenencia a grupos de AD local deben aplicarse en el origen."
  },
  "SC300-GOV-019": {
   "question": "Una revisión muestra que un responsable denegó acceso a alguien que pertenece mediante un subgrupo. ¿Qué sucede al aplicar los resultados de la revisión del grupo principal?",
@@ -1456,7 +1456,7 @@
   "explanation": "PIM conserva el ticket como información sin comprobarlo contra el sistema de soporte."
  },
  "SC300-GOV-031": {
-  "question": "Un empleado debe aprobar la activación de un compañero de PIM. ¿Qué papel administrativo debe tener el aprobador?",
+  "question": "Un empleado debe aprobar la activación de PIM de un compañero. ¿Qué rol administrativo debe tener el aprobador?",
   "optionA": "Global Reader",
   "optionB": "Administrador de roles con privilegios (Privileged Role Administrator)",
   "optionC": "Ninguna necesaria",
@@ -1509,7 +1509,7 @@
   "optionB": "Agregue un propietario elegible",
   "optionC": "Añadir un miembro activo",
   "optionD": "Añádase un miembro elegible",
-  "explanation": "Entra conserva el último propietario activo. Añadiendo un segundo propietario activo permite el primero a salir."
+  "explanation": "Entra conserva el último propietario activo. Añadir un segundo propietario activo permite que el primero deje de serlo."
  },
  "SC300-GOV-038": {
   "question": "Una organización tiene una cuenta de emergencia solo en la nube. ¿Qué total mínimo recomienda Microsoft?",
@@ -1581,7 +1581,7 @@
   "optionB": "ID de correlación",
   "optionC": "ID de aplicación",
   "optionD": "ID de usuario",
-  "explanation": "Múltiples solicitudes de un registro interactivo pueden compartir un ID de correlación."
+  "explanation": "Varias solicitudes de un mismo inicio de sesión interactivo pueden compartir un ID de correlación."
  },
  "SC300-GOV-047": {
   "question": "Un dashboard muestra un porcentaje que refleja la alineación con las recomendaciones de identidad de Microsoft. ¿Qué métrica es esta?",

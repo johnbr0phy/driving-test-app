@@ -12,19 +12,40 @@ from verify import LEDGERS, check, digest, ledger, load, require, summary
 UNIVERSAL = "data/universal/"
 
 
+# What a learner reads of a listed question, and what its state-fit review read.
+READ = ("question", "optionA", "optionB", "optionC", "optionD", "correctAnswer", "explanation")
+
+
 def universal_ids(root, name, banks_known):
-    """National questions a state version's bank adds by reference (lib/stateUniversal.ts).
-    Adding one to a state needs the same evidence as copying its text would."""
+    """Questions a state version's bank adds by reference (lib/stateUniversal.ts), by the bank
+    that holds them. Adding one to a state needs the same evidence as copying its text would.
+    A list over several sibling banks is reviewed with their text: a reworded question makes
+    its review stale, and a removed one fails here."""
     book = json.loads((root / name).read_text(encoding="utf-8"))
-    require(book["bank"] in banks_known, f"{name}: unknown bank {book['bank']}")
     ids = [qid for group in book["categories"].values() for qid in group]
     require(ids and len(set(ids)) == len(ids), f"{name}: empty list or repeated question")
+    several = isinstance(book["bank"], list)
+    sources = book["bank"] if several else [book["bank"]]
+    for bank in sources:
+        require(bank in banks_known, f"{name}: unknown bank {bank}")
+    by_bank = {book["bank"]: set(ids)} if not several else {}
+    current = digest(book["categories"])
+    if several:
+        text = {}
+        for bank in sources:
+            rows = {q["questionId"]: q for q in json.loads((root / bank).read_text(encoding="utf-8"))}
+            by_bank[bank] = rows.keys() & set(ids)
+            require(by_bank[bank], f"{name}: no listed question comes from {bank}")
+            text.update((qid, [rows[qid].get(field) for field in READ]) for qid in by_bank[bank])
+        require(len(text) == len(ids) == sum(map(len, by_bank.values())),
+                f"{name}: a state's list names questions missing from its banks: {sorted(set(ids) - text.keys())}")
+        current = digest(dict(categories=book["categories"], questions=text))
     review = book.get("review")
-    if not (isinstance(review, dict) and review.get("reader") and review.get("date")
-            and review.get("list") == digest(book["categories"])):
-        print(f"{name}: no independent state-fit review of the current list ({digest(book['categories'])})")
-        return book["bank"], set(ids), False
-    return book["bank"], set(ids), True
+    reviewed = (isinstance(review, dict) and review.get("reader") and review.get("date")
+                and review.get("list") == current)
+    if not reviewed:
+        print(f"{name}: no independent state-fit review of the current list ({current})")
+    return by_bank, bool(reviewed)
 
 
 def gate(root, base, allow_unreachable=False):
@@ -52,12 +73,22 @@ def gate(root, base, allow_unreachable=False):
 
     listed = {}
     lists_reviewed = True
-    for name in sorted(changed):
-        if name.startswith(UNIVERSAL) and (root / name).is_file():
-            bank, ids, reviewed = universal_ids(root, name, paths)
-            listed.setdefault(bank, set()).update(ids)
-            lists_reviewed &= reviewed
-            affected.add(bank)
+    listed_only = set()
+    for file in sorted((root / UNIVERSAL).glob("*.json")):
+        name = file.relative_to(root).as_posix()
+        bank = json.loads(file.read_text(encoding="utf-8"))["bank"]
+        if name not in changed and not (isinstance(bank, list) and changed & set(bank)):
+            continue
+        by_bank, reviewed = universal_ids(root, name, paths)
+        lists_reviewed &= reviewed
+        if name not in changed:
+            continue  # its banks changed, and their own changed questions are checked below
+        for source, ids in by_bank.items():
+            listed.setdefault(source, set()).update(ids)
+            if isinstance(bank, list):
+                listed_only.add(source)
+            else:
+                affected.add(source)
 
     # An unchanged question may depend on an edited list, fact sheet or fact link.
     source_dirs = {Path(p).parent for p in changed if Path(p).name in
@@ -67,11 +98,13 @@ def gate(root, base, allow_unreachable=False):
             if ledger(root, path).is_file() and Path(load(root, path)["sources"]).parent in source_dirs:
                 affected.add(path)
 
+    # A sibling state's bank reached only through a list is checked for the listed questions.
+    listed_only -= affected
     passed = lists_reviewed
     live = Sources()
-    for path in sorted(paths if images_changed else affected):
+    for path in sorted(paths if images_changed else affected | listed_only):
         rows = dict(banks.items(root, path))
-        if build_review.accepted(root, path, prior):
+        if path not in listed_only and build_review.accepted(root, path, prior):
             continue
         existed = path in prior
         if existed and path == "data/v2/basics/gcse.json":
@@ -83,17 +116,18 @@ def gate(root, base, allow_unreachable=False):
         # A shared image edit requires comparing every bank, including the
         # resolved image paths, descriptions and file hashes. Only unchanged,
         # unrelated banks can skip the live source downloads.
-        if path not in affected and not needed:
+        if path not in affected and path not in listed_only and not needed:
             continue
         log = ledger(root, path)
         rel = log.relative_to(root).as_posix()
-        if rel in prior:
+        if rel in prior and path not in listed_only:
             old = json.loads(git("cat-file", "blob", f"{base}:{rel}"))
             needed.update(rows.keys() & old["items"].keys())
         if log.exists():
             entries = load(root, path)["items"]
             require(not entries.keys() - rows.keys(), f"obsolete evidence in {rel}")
-            needed.update(entries)
+            if path not in listed_only:
+                needed.update(entries)
         if needed:
             results = check(root, path, {i: rows[i] for i in sorted(needed)}, full=False, live=live,
                             unreachable=True)

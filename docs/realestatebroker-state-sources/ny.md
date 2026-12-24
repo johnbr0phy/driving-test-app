@@ -71,3 +71,12 @@ give the source of each question. Of 100 practice questions, 10 use national que
 New York overrides and 90 are new. The
 [editable rows](../../tools/realestatebroker/states/ny.json) identify the source of each
 inherited item. Rebuild with `python3 -I tools/statefamily/build.py realestatebroker`.
+
+## Questions added from sibling state banks
+
+`data/universal/realestatebroker-ny.json` lists 100 general questions of 20 other broker state banks by ID, which
+brings the practice bank to 200. The counts above are for the 100 questions of the full-length
+practice exam, which stays as it was: the added questions (IDs `REBRNY-X...`) are in the training
+sets and in the three short tests, which split all 200. Each one keeps the evidence and
+difficulty record of the bank it comes from. The independent state-fit review of the list is
+recorded in its `review` field; while that is null the list is unreviewed.

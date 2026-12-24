@@ -1,0 +1,149 @@
+{
+  "exam": "realestatebroker-md",
+  "bank": [
+    "data/realestatebroker-al-questions.json",
+    "data/realestatebroker-ar-questions.json",
+    "data/realestatebroker-ca-questions.json",
+    "data/realestatebroker-ct-questions.json",
+    "data/realestatebroker-de-questions.json",
+    "data/realestatebroker-fl-questions.json",
+    "data/realestatebroker-hi-questions.json",
+    "data/realestatebroker-id-questions.json",
+    "data/realestatebroker-la-questions.json",
+    "data/realestatebroker-mi-questions.json",
+    "data/realestatebroker-mn-questions.json",
+    "data/realestatebroker-ne-questions.json",
+    "data/realestatebroker-ny-questions.json",
+    "data/realestatebroker-oh-questions.json",
+    "data/realestatebroker-pa-questions.json",
+    "data/realestatebroker-sc-questions.json",
+    "data/realestatebroker-tx-questions.json",
+    "data/realestatebroker-va-questions.json",
+    "data/realestatebroker-wa-questions.json"
+  ],
+  "categories": {
+    "rebProperty": [
+      "REBRAL-PROP-044",
+      "REBRCA-PROP-010",
+      "REBRCA-PROP-017",
+      "REBRCA-PROP-019",
+      "REBRCA-PRP-015",
+      "REBRFL-MKT-003",
+      "REBRLA-PROP-044",
+      "REBRLA-PROP-045",
+      "REBRMN-PROP-020",
+      "REBRMN-PROP-044",
+      "REBRPA-PROP-044"
+    ],
+    "rebTitle": [
+      "REBRAL-TITLE-001",
+      "REBRAL-TITLE-007",
+      "REBRCA-TITLE-017",
+      "REBRCA-TTL-008",
+      "REBRLA-TITLE-041",
+      "REBRMI-TITLE-045",
+      "REBROH-TITLE-001",
+      "REBRSC-TITLE-104"
+    ],
+    "rebValue": [
+      "REBRCA-MATH-003",
+      "REBRCA-VAL-006",
+      "REBRCA-VAL-013",
+      "REBRCT-VALUE-020",
+      "REBRDE-VALUE-041",
+      "REBRID-VALUE-041",
+      "REBRLA-VALUE-046"
+    ],
+    "rebAgency": [
+      "REBRAL-AGENCY-021",
+      "REBRAR-AGENCY-007",
+      "REBRCT-AGENCY-046",
+      "REBRDE-AGENCY-028",
+      "REBRDE-AGENCY-046",
+      "REBRHI-AGENCY-007",
+      "REBRHI-AGENCY-044",
+      "REBRHI-AGENCY-047",
+      "REBRHI-AGENCY-051",
+      "REBRHI-AGENCY-052",
+      "REBRLA-AGENCY-048",
+      "REBRMI-AGENCY-011",
+      "REBRMN-AGENCY-028",
+      "REBRMN-AGENCY-043",
+      "REBRMN-AGENCY-045",
+      "REBRMN-AGENCY-053",
+      "REBRMN-AGENCY-054",
+      "REBRMN-AGENCY-055",
+      "REBRNE-AGENCY-020",
+      "REBROH-AGENCY-003",
+      "REBROH-AGENCY-018",
+      "REBRSC-AGENCY-104",
+      "REBRSC-AGENCY-108",
+      "REBRTX-AGENCY-030",
+      "REBRVA-AGENCY-025"
+    ],
+    "rebPractice": [
+      "REBRAL-PRACT-023",
+      "REBRAL-PRACT-032",
+      "REBRDE-PRACT-046",
+      "REBRDE-PRACT-050",
+      "REBRHI-PRACT-023",
+      "REBRHI-PRACT-049",
+      "REBRHI-PRACT-051",
+      "REBRID-PRACT-042",
+      "REBRLA-PRACT-005",
+      "REBRMI-PRAC-001",
+      "REBRMN-PRACT-042",
+      "REBRMN-PRACT-048",
+      "REBRMN-PRACT-050",
+      "REBRWA-PRAC-001",
+      "REBRWA-PRAC-002"
+    ],
+    "rebEnvironment": [
+      "REBRAL-ENV-008",
+      "REBRAL-ENV-014",
+      "REBRAR-ENV-103",
+      "REBRLA-ENV-045",
+      "REBROH-ENV-012",
+      "REBRSC-ENV-101"
+    ],
+    "rebFinance": [
+      "REBRAL-FIN-002",
+      "REBRCA-MATH-016",
+      "REBRDE-FIN-041",
+      "REBRID-FIN-042",
+      "REBRID-FIN-046",
+      "REBRLA-FIN-041",
+      "REBRLA-FIN-047",
+      "REBRVA-FIN-042"
+    ],
+    "rebMath": [
+      "REBRDE-MATH-043",
+      "REBRDE-MATH-045",
+      "REBRID-MATH-041",
+      "REBRLA-MATH-047",
+      "REBRNY-MTH-001"
+    ]
+  },
+  "left_out": {
+    "Its explanation (land is not depreciated, its value is added afterward) hands over own REBRMD-VALUE-041, whose explanation in turn shows cost new as the base": [
+      "REBRAL-VALUE-015"
+    ],
+    "Added REBRSC-AGENCY-108 opens \"A tenant sublets a store for one year of a five-year lease\", the same facts with the answer named": [
+      "REBRDE-TITLE-042"
+    ],
+    "Added REBRAL-TITLE-001 says the seller \"may retake it if park use stops\", which gives this key on the same park facts": [
+      "REBRMI-PROP-042"
+    ],
+    "Repeats own REBRMD-AGENCY-023: same key, apparent authority from what a third party is led to believe, and each explanation states the other key": [
+      "REBRNE-AGENCY-047"
+    ],
+    "Added REBRVA-AGENCY-025 says \"an owner ratifies an unauthorized lease\", which names the answer": [
+      "REBRTX-AGENCY-025"
+    ]
+  },
+  "review": {
+    "reader": "statefit-reader-broker-4",
+    "date": "2026-12-24",
+    "list": "a7a3db2bc7b465e90cf04f4a0ee0b414ee39289bf2be0a5462edc80745700bf5"
+  }
+}

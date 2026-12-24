@@ -89,7 +89,7 @@
  },
  "SMSV-LAW-012": {
   "question": "¿Dónde se debe mostrar una licencia de venta de licores?",
-  "optionA": "En la oficina del gerente cerrada",
+  "optionA": "En la oficina del gerente cerrada con llave",
   "optionB": "En la puerta exterior sólo",
   "optionC": "En la sala de personal",
   "optionD": "En algún lugar fácilmente visto dentro",
@@ -136,7 +136,7 @@
   "explanation": "Las violaciones pueden dar lugar a advertencias, sanciones monetarias o a una notificación de propuesta para suspender o revocar la licencia."
  },
  "SMSV-LAW-018": {
-  "question": "Bajo la licencia de riesgo de la AGCO, ¿por qué una licencia de bar podría tener condiciones extras?",
+  "question": "Según el sistema de licencias basado en el riesgo de la AGCO, ¿por qué podría la licencia de un bar incluir condiciones adicionales?",
   "optionA": "Un cambio en los precios del menú",
   "optionB": "Pasados incidentes en el bar",
   "optionC": "Contratando un nuevo chef jefe",
@@ -236,7 +236,7 @@
   "optionA": "Pídeles que vuelvan más tarde",
   "optionB": "Cooperar y responder con sinceridad",
   "optionC": "Responder preguntas sólo por escrito",
-  "optionD": "Que el dueño haga el discurso",
+  "optionD": "Dejar que solo hable el propietario",
   "explanation": "El personal debe dar la bienvenida al inspector, responder todas las preguntas con veracidad, proporcionar registros solicitados y nunca bloquear o interferir con la inspección."
  },
  "SMSV-LAW-031": {
@@ -411,17 +411,17 @@
   "question": "Al negarse a servir alcohol a un cliente sin identificación válida, ¿qué debe decir el camarero?",
   "optionA": "La ley prohíbe servir alcohol a menores",
   "optionB": "El cliente parece muy joven",
-  "optionC": "El gerente no le gusta",
+  "optionC": "El gerente siente antipatía por el cliente",
   "optionD": "El bar está demasiado ocupado para comprobar",
   "explanation": "Rechace la venta cortésmente e indique que la ley prohíbe vender o servir alcohol a menores. Señale los letreros y pida ayuda a un supervisor si es necesario."
  },
  "SMSV-AGE-022": {
   "question": "Un cliente se enoja cuando se le pide identificación. ¿Qué debe hacer el servidor?",
   "optionA": "Ceder para evitar un altercado",
-  "optionB": "Mantente tranquilo y mantén firme",
+  "optionB": "Mantener la calma y mantenerse firme",
   "optionC": "Discutir hasta que se vaya",
   "optionD": "Pedir a otros clientes que respondan por él",
-  "explanation": "Mantenga la calma, profesional y cortés, y mantenga su terreno: por ley debe verificar la identificación si alguien aparece bajo edad. Obtenga un supervisor si es necesario."
+  "explanation": "Mantenga la calma y actúe con profesionalidad y cortesía, sin ceder: por ley debe comprobar la identificación si alguien parece menor de edad. Pida ayuda a un supervisor si es necesario."
  },
  "SMSV-AGE-023": {
   "question": "Un cliente al que se ha negado el servicio sigue amenazando a un camarero por la comprobación de su identificación. ¿Cuál es un paso razonable?",
@@ -458,7 +458,7 @@
  "SMSV-AGE-027": {
   "question": "¿Quién puede acceder al contenido de un mini bar de hotel bajo una licencia Mini Bar?",
   "optionA": "Cualquier huésped registrado",
-  "optionB": "Personas mayores de 18 años",
+  "optionB": "Huéspedes de 18 años o más",
   "optionC": "Solo huéspedes de 19 años o más",
   "optionD": "Huéspedes que viajan con un niño",
   "explanation": "El acceso a la mini bar debe ser controlado por el licenciatario o un dispositivo de bloqueo y restringido a personas de 19 años o más."
@@ -528,7 +528,7 @@
   "explanation": "Las recomendaciones de la AGCO para las políticas internas incluyen proporcionar iluminación adecuada en la entrada para que el personal pueda comprobar correctamente las identificaciones."
  },
  "SMSV-AGE-036": {
-  "question": "Un cliente muestra un ID válido con una foto que no parece que ellos. ¿Qué debe hacer el servidor?",
+  "question": "Un cliente muestra una identificación válida con una fotografía que no se parece a él. ¿Qué debe hacer el camarero?",
   "optionA": "Aceptarlo, ya que es válido",
   "optionB": "Mantenga la identificación detrás de la barra",
   "optionC": "Vierta después de una advertencia",
@@ -768,7 +768,7 @@
   "explanation": "Beber más rápido aumenta el BAC más rápido, porque el hígado no puede mantener el ritmo con el alcohol que viene rápidamente."
  },
  "SMSV-ALC-030": {
-  "question": "¿Qué bebida tiene el alcohol más puro?",
+  "question": "¿Qué bebida contiene la mayor cantidad de alcohol puro?",
   "optionA": "341 mL de cerveza 5%",
   "optionB": "57 mL de bebidas destiladas al 40 %",
   "optionC": "142 mL de vino 12%",
@@ -904,7 +904,7 @@
   "explanation": "La AGCO indica que los signos pueden aparecer en cualquier orden o de forma agrupada, según la persona, por lo que se debe vigilar a los clientes en todo momento."
  },
  "SMSV-INT-017": {
-  "question": "Un invitado que vino sobrio rápidamente muestra fuertes signos de intoxicación después de una bebida. ¿Qué podría ser este punto?",
+  "question": "Un cliente que llegó sobrio muestra rápidamente signos intensos de intoxicación tras una bebida. ¿A qué podría deberse?",
   "optionA": "Una bebida adulterada",
   "optionB": "Buena tolerancia al alcohol",
   "optionC": "Comportamiento normal",
@@ -981,7 +981,7 @@
   "optionB": "Chatear con ellos primero",
   "optionC": "Mira su foto de identificación",
   "optionD": "Mira la cámara de la puerta",
-  "explanation": "El AGCO sugiere entrevistar y evaluar: charlar antes de tomar la orden de ver si han comido o han estado bebiendo en otro lugar."
+  "explanation": "La AGCO sugiere entrevistar y evaluar al cliente: conversar antes de tomar el pedido para saber si ha comido o ha estado bebiendo en otro lugar."
  },
  "SMSV-INT-027": {
   "question": "Un bar de karaoke tiene varias habitaciones, cada una con su propia capacidad de licencia. Una habitación está llena y otra está vacía. ¿Qué dice el AGCO?",
@@ -1156,7 +1156,7 @@
   "optionA": "Dirección de la calle del proveedor",
   "optionB": "Edades del personal",
   "optionC": "El margen de ganancia de la barra",
-  "optionD": "La cantidad de alcohol en cada bebida",
+  "optionD": "La cantidad de bebida alcohólica que lleva cada trago",
   "explanation": "Las listas deben describir las variedades de licor, la cantidad de licor en cada bebida, las bebidas no alcohólicas disponibles, y todos los precios."
  },
  "SMSV-SRV-013": {
@@ -1256,7 +1256,7 @@
   "explanation": "La AGCO aconseja intervenir pronto si es seguro y separar a las personas o grupos, o llamar al 911 si no se puede hacer con seguridad."
  },
  "SMSV-SRV-025": {
-  "question": "Después de separar dos grupos en una disputa, ¿por qué el personal no debería enviar a ambos grupos de inmediato?",
+  "question": "Después de separar dos grupos que discuten, ¿por qué no debe el personal hacer que ambos salgan al mismo tiempo?",
   "optionA": "La lucha puede reiniciarse fuera",
   "optionB": "La cuenta podría quedar sin pagar",
   "optionC": "Las puertas delanteras pueden atascar",
@@ -1349,7 +1349,7 @@
   "optionB": "El proveedor de cada bebida",
   "optionC": "El tiempo de última llamada",
   "optionD": "Las bebidas no alcohólicas",
-  "explanation": "La norma 5.1 del Registrador indica que las listas de bebidas deben mostrar las variedades de bebidas alcohólicas, la cantidad de alcohol de cada bebida, las bebidas sin alcohol disponibles y los precios."
+  "explanation": "La norma 5.1 del registrador indica que las listas deben mostrar las variedades de bebidas alcohólicas, la cantidad de bebida alcohólica que lleva cada trago, las bebidas sin alcohol disponibles y los precios."
  },
  "SMSV-HRS-001": {
   "question": "¿Cuáles son las horas regulares para vender y servir licor en un establecimiento con licencia en Ontario?",
@@ -1381,7 +1381,7 @@
   "optionB": "2:45 a. m.",
   "optionC": "1:15 a. m.",
   "optionD": "1:45 a. m.",
-  "explanation": "Los indicios de servicio de alcohol deben retirarse 45 minutos después de la hora de cierre que figure en la licencia. Una condición de la licencia puede establecer una hora anterior a las 2 a. m."
+  "explanation": "Los indicios de servicio de alcohol deben retirarse 45 minutos después de la hora de finalización del servicio que figure en la licencia. Una condición de la licencia puede establecer una hora anterior a las 2 a. m."
  },
  "SMSV-HRS-005": {
   "question": "A la 1:58 a. m. un servidor toma un pedido para una ronda. ¿Cuándo se debe servir la ronda?",

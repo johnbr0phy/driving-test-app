@@ -1491,220 +1491,220 @@
    "explanation": "Content Understanding Studio ofrece una experiencia optimizada para mejorar analizadores, incluido el etiquetado de datos, y facilita la migración desde Document Intelligence."
   },
   "AI901-D-041": {
-   "stem": "Respuestas de un modelo implementado mantienen la interrupción de la media-sentencia. ¿Qué configuración debe ser verificada primero?",
+   "stem": "Las respuestas de un modelo implementado siguen interrumpiéndose a mitad de una oración. ¿Qué configuración debe comprobarse primero?",
    "options": [
     "El número máximo de tokens de salida",
-    "El número de ejemplos de poca monta en el instrucción",
-    "La región de despliegue",
+    "El número de ejemplos few-shot en la instrucción",
+    "La región de la implementación",
     "La temperatura"
    ],
-   "explanation": "Si el límite en las tokens de salida es demasiado bajo, la respuesta se corta. La guía de visión de Microsoft, por ejemplo, advierte para establecer un valor máximo de tokens o la salida será cortada."
+   "explanation": "Si el límite de tokens de salida es demasiado bajo, la respuesta se corta. La guía de visión de Microsoft, por ejemplo, advierte que debe establecerse un valor máximo de tokens o la salida se interrumpirá."
   },
   "AI901-D-042": {
-   "stem": "¿Qué conecta un agente rápido basado en la voz para sus sesiones habladas en tiempo real?",
+   "stem": "¿A través de qué se conecta un agente de instrucciones basado en voz para sus sesiones habladas en tiempo real?",
    "options": [
-    "Azure Storage queue",
-    "Voz en vivo, sobre un WebSocket",
-    "La transcripción de lotes REST API",
-    "El punto final de las generaciones de imagen"
+    "Una cola de Azure Storage",
+    "Voice Live, mediante WebSocket",
+    "La API REST de transcripción por lotes",
+    "El punto de conexión de generación de imágenes"
    ],
-   "explanation": "Los agentes de instrucción basados en voz se conectan a través de Voice Live a través de un WebSocket en tiempo real en lugar de enviar solicitudes de texto individuales."
+   "explanation": "Los agentes de instrucciones basados en voz se conectan mediante Voice Live sobre un WebSocket en tiempo real, en lugar de enviar solicitudes de texto individuales."
   },
   "AI901-D-043": {
-   "stem": "Un asistente de voz es rediseñado así que también funciona para las personas que tropiezan. ¿Qué principio apoya esto?",
+   "stem": "Se rediseña un asistente de voz para que también funcione con personas que tartamudean. ¿Qué principio respalda esto?",
    "options": [
     "Transparencia",
     "Inclusión",
     "Privacidad y seguridad",
-    "Rendición de cuentas"
+    "Responsabilidad"
    ],
-   "explanation": "La inclusión significa diseñar la IA que faculta y compromete a todos, incluyendo personas cuyo discurso, vista, audición o movilidad difieren de la mayoría."
+   "explanation": "La inclusión implica diseñar IA que permita participar y empodere a todos, incluidas personas cuya habla, vista, audición o movilidad difieren de la mayoría."
   },
   "AI901-D-044": {
-   "stem": "Un modelo etiqueta cada foto como \"cat\", \"perro\" o \"pito\" sin decir dónde está el animal. ¿Qué tarea de visión informática es esta?",
+   "stem": "Un modelo etiqueta cada fotografía como «gato», «perro» o «pájaro» sin indicar dónde está el animal. ¿Qué tarea de visión por computadora es esta?",
    "options": [
     "Generación de imágenes",
-    "Reconocimiento de caracteres ópticos",
+    "Reconocimiento óptico de caracteres",
     "Clasificación de imágenes",
     "Detección de objetos"
    ],
-   "explanation": "Clasificación de imágenes asigna una etiqueta a la imagen en su conjunto. La detección de objetos también regresa donde está cada objeto."
+   "explanation": "La clasificación de imágenes asigna una etiqueta a la imagen completa. La detección de objetos también devuelve la ubicación de cada objeto."
   },
   "AI901-D-045": {
-   "stem": "¿Cuál es el formato de un proyecto de Foundry endpoint?",
+   "stem": "¿Cuál es el formato de un punto de conexión de proyecto Foundry?",
    "options": [
     "https://portal.azure.com/<resource-name>/<project-name>",
     "https://<project-name>.azurewebsites.net/api/chat",
     "https://<resource-name>.services.ai.azure.com/api/projects/<project-name>",
     "https://<resource-name>.openai.azure.com/openai/deployments/<project-name>"
    ],
-   "explanation": "El punto final del proyecto es https://<resource-name>.services.ai.azure.com/api/projects/<project-name>. Los otros son App Service, portal y Blob Storage direcciones."
+   "explanation": "El punto de conexión del proyecto es https://<resource-name>.services.ai.azure.com/api/projects/<project-name>. Las otras son direcciones de App Service, del portal y de Blob Storage."
   },
   "AI901-D-046": {
-   "stem": "¿Qué publica un agente para una aplicación cliente?",
+   "stem": "¿Qué proporciona la publicación de un agente a una aplicación cliente?",
    "options": [
-    "Una cuota de tokens por minuto más alta",
-    "Un nuevo proyecto de Foundry",
-    "Una copia bien tomada del modelo",
-    "Un punto final estable que puede llamar"
+    "Una cuota mayor de tokens por minuto",
+    "Un proyecto Foundry nuevo",
+    "Una copia ajustada del modelo",
+    "Un punto de conexión estable al que puede llamar"
    ],
-   "explanation": "La publicación promueve un agente a un recurso gestionado con un punto final estable que hereda la identidad y los controles de acceso del proyecto."
+   "explanation": "Publicar promociona un agente a un recurso administrado con un punto de conexión estable que hereda los controles de identidad y acceso del proyecto."
   },
   "AI901-D-047": {
-   "stem": "Una solicitud de imagen se rechaza con un error content_policy_violation. ¿Qué causó esto?",
+   "stem": "Se rechaza una solicitud de imagen con el error content_policy_violation. ¿Qué lo causó?",
    "options": [
-    "El tamaño solicitado no está soportado por el modelo",
-    "El sistema de seguridad filtra el instrucción o la imagen",
-    "La máscara no coincidió con las dimensiones de la imagen",
-    "El despliegue alcanzó su límite de velocidad predeterminado de cinco imágenes por minuto"
+    "El tamaño solicitado no es compatible con el modelo",
+    "El sistema de seguridad filtró la instrucción o la imagen",
+    "La máscara no coincidía con las dimensiones de la imagen",
+    "La implementación alcanzó su límite predeterminado de cinco imágenes por minuto"
    ],
-   "explanation": "Los imprevistos y las imágenes generadas pasan por moderación de contenido, y una solicitud bloqueada devuelve content_policy_violation o un error contentFilter."
+   "explanation": "Las instrucciones y las imágenes generadas pasan por moderación de contenido, y una solicitud bloqueada devuelve el error content_policy_violation o un error contentFilter."
   },
   "AI901-D-048": {
-   "stem": "Un análisis tiene éxito pero algunos valores generados de campo están desaparecidos, con advertencias en la respuesta. ¿Qué es una causa probable?",
+   "stem": "Un análisis se realiza correctamente, pero faltan algunos valores de campos generados y aparecen advertencias en la respuesta. ¿Cuál es una causa probable?",
    "options": [
-    "Guardrails en la generación de campo restringida de despliegue modelo",
+    "Las barreras de protección de la implementación del modelo restringieron la generación de campos",
     "El analizador no tenía nombre",
-    "Se dieron cuenta de confianza, que esconde campos de puntuación bajos",
-    "El archivo era demasiado pequeño para leer"
+    "Se habilitaron puntuaciones de confianza, lo que oculta campos con puntuación baja",
+    "El archivo era demasiado pequeño para leerlo"
    ],
-   "explanation": "Content Understanding hereda salvaguardas del modelo de implementación de Foundry. Los Guardrails pueden restringir la generación de campo manteniendo el contenido extraído, por lo que el análisis puede tener éxito con advertencias."
+   "explanation": "Content Understanding hereda las barreras de protección de la implementación del modelo de Foundry. Estas pueden restringir la generación de campos y conservar el contenido extraído, por lo que el análisis puede completarse con advertencias."
   },
   "AI901-D-049": {
-   "stem": "¿Microsoft dice que algunas técnicas clásicas de instrucción, como pedir al modelo que piense paso a paso, no son recomendables para qué tipo de modelo?",
+   "stem": "Microsoft señala que algunas técnicas clásicas de instrucciones, como pedir al modelo que piense paso a paso, no se recomiendan para ¿qué tipo de modelo?",
    "options": [
-    "Modelos de integración",
-    "Discurso a los modelos de texto",
-    "Modelos de resonancia como el gpt-5 y la serie o",
-    "Modelos de generación de imágenes como la serie de imágenes gpt"
+    "Modelos de representación vectorial",
+    "Modelos de voz a texto",
+    "Modelos de razonamiento como gpt-5 y la serie o",
+    "Modelos de generación de imágenes como la serie gpt-image"
    ],
-   "explanation": "La guía de ingeniería rápida de Microsoft señala que sus técnicas no son recomendadas para razonar modelos como los modelos gpt-5 y o-series, que razonan internamente."
+   "explanation": "La guía de ingeniería de instrucciones de Microsoft indica que sus técnicas no se recomiendan para modelos de razonamiento como gpt-5 o los de la serie o, que razonan internamente."
   },
   "AI901-D-050": {
-   "stem": "¿Por qué un equipo podría elegir el diseño de voz cascada sobre el discurso nativo a la voz?",
+   "stem": "¿Por qué un equipo podría elegir el diseño de voz en cascada en lugar de voz a voz nativa?",
    "options": [
-    "Ofrece más modelos de texto y opciones de voz y más control",
-    "Mantiene el tono y la emoción del altavoz en la entrada del modelo",
-    "Necesita un solo modelo de despliegue",
-    "Siempre tiene una latencia inferior a la de un modelo nativo en tiempo real"
+    "Ofrece más opciones de modelos de texto y voces, y un mayor control",
+    "Conserva el tono y la emoción del hablante en la entrada del modelo",
+    "Solo necesita una implementación de modelo",
+    "Siempre tiene menor latencia de extremo a extremo que un modelo nativo en tiempo real"
    ],
-   "explanation": "El diseño cascada ofrece opciones de voz más amplias de modelo de texto y Azure y control explícito sobre la transcripción y la detección de turnos, pero cada etapa añade latencia."
+   "explanation": "El diseño en cascada ofrece más opciones de modelos de texto y voces de Azure, y control explícito sobre transcripción y detección de turnos, pero cada etapa agrega latencia."
   },
   "AI901-D-051": {
-   "stem": "¿Qué dos medidas apoyan el principio de privacidad y seguridad para una solución de IA? (Elija dos.)",
+   "stem": "¿Qué dos medidas respaldan el principio de privacidad y seguridad de una solución de IA? (Elige dos opciones).",
    "options": [
-    "Pruebas del modelo con muchos acentos",
-    "Explicando cada predicción al usuario que la recibió",
-    "Restringir el acceso a los datos de entrenamiento",
-    "Cifrado de datos en tránsito y en reposo"
+    "Probar el modelo con muchos acentos",
+    "Explicar cada predicción al usuario que la recibe",
+    "Restringir quién puede acceder a los datos de entrenamiento",
+    "Cifrar los datos en tránsito y en reposo"
    ],
-   "explanation": "Controlar el acceso a los datos y cifrarlo en tránsito y en reposo protegen la información personal y empresarial. Explicar las predicciones es transparencia, y probar muchos acentos es la inclusión."
+   "explanation": "Controlar el acceso a los datos y cifrarlos en tránsito y en reposo protege información personal y empresarial. Explicar predicciones corresponde a transparencia y realizar pruebas con muchos acentos corresponde a inclusión."
   },
   "AI901-D-052": {
-   "stem": "¿De qué fuente puede entender contenido extraer información?",
+   "stem": "¿De qué fuentes puede extraer información Content Understanding?",
    "options": [
-    "Documentos, imágenes, audio y vídeo",
-    "Audio y video solamente",
-    "Documentos e imágenes solamente",
+    "Documentos, imágenes, audio y video",
+    "Solo audio y video",
+    "Solo documentos e imágenes",
     "Documentos, imágenes y audio, pero no video"
    ],
-   "explanation": "Azure Content Understanding en Foundry Tools procesa documentos, imágenes, video y audio y los convierte al formato de salida definido por el usuario."
+   "explanation": "Azure Content Understanding en Foundry Tools procesa documentos, imágenes, video y audio en un formato de salida definido por el usuario."
   },
   "AI901-D-053": {
-   "stem": "¿Qué dos prácticas rápidas ayudan a reducir las respuestas de maquillaje? (Elija dos.)",
+   "stem": "¿Qué dos prácticas de redacción de instrucciones ayudan a reducir las respuestas inventadas? (Elige dos opciones).",
    "options": [
-    "Permitir que el modelo diga que no lo sabe",
-    "Datos de tierra de suministro para el modelo a responder desde",
-    "Deje fuera el mensaje del sistema",
-    "Elevar la temperatura hacia 2 para que el modelo explore más respuestas"
+    "Permitir que el modelo diga que no sabe",
+    "Proporcionar datos de fundamentación de los cuales responder",
+    "Omitir el mensaje del sistema",
+    "Aumentar la temperatura hacia 2 para que explore más respuestas"
    ],
-   "explanation": "Los datos de puesta en tierra y el dar al modelo una salida, como la respuesta 'no encontrada', ambos cortan la fabricación. Una temperatura más alta añade aleatoriedad, y dejar caer el mensaje del sistema elimina la guía."
+   "explanation": "Proporcionar datos de fundamentación y dar al modelo una salida, como responder «no encontrado», reducen las invenciones. Una temperatura mayor agrega aleatoriedad, y eliminar el mensaje del sistema retira instrucciones."
   },
   "AI901-D-054": {
-   "stem": "¿Qué dos pasos toma un cliente de Python ligero para charlar con un agente existente? (Elija dos.)",
+   "stem": "¿Qué dos pasos sigue un cliente ligero de Python para conversar con un agente existente? (Elige dos opciones).",
    "options": [
-    "Crear un nuevo recurso de Foundry para cada usuario",
-    "Consigue un cliente de OpenAI vinculado al agente",
-    "Llame a responses.create con la entrada del usuario",
-    "Reentren el modelo del agente en la pregunta"
+    "Crear un nuevo recurso Foundry por cada usuario",
+    "Obtener un cliente OpenAI vinculado al agente",
+    "Llamar a responses.create con la entrada del usuario",
+    "Volver a entrenar el modelo del agente con la pregunta"
    ],
-   "explanation": "El ejemplo obtiene un cliente con get_openai_client(agent_name=...) y envía los datos con responses.create, opcionalmente dentro de una conversación. No se vuelve a entrenar ni a crear el modelo para cada usuario."
+   "explanation": "El ejemplo obtiene un cliente con get_openai_client(agent_name=...) y envía la entrada con responses.create, opcionalmente en una conversación. No se vuelve a entrenar ni crear nada por usuario."
   },
   "AI901-D-055": {
-   "stem": "¿Qué dos operaciones puede realizar un modelo de imagen gpt? (Elija dos.)",
+   "stem": "¿Qué dos operaciones puede realizar un modelo gpt-image? (Elige dos opciones).",
    "options": [
-    "Extraer datos de tabla de un PDF",
-    "Editar una imagen existente usando un instrucción",
-    "Generar una imagen nueva de un mensaje de texto",
-    "Transcribe el discurso en un vídeo y añade leyendas"
+    "Extraer datos de tablas de un PDF",
+    "Editar una imagen existente mediante una instrucción",
+    "Generar una imagen nueva a partir de una instrucción textual",
+    "Transcribir el habla de un video y añadir subtítulos"
    ],
-   "explanation": "Los modelos de imagen GPT generan imágenes de instrucciones y editan imágenes existentes, opcionalmente con máscara. La transcripción y extracción de tabla son tareas de extracción de textos e información."
+   "explanation": "Los modelos GPT-image generan imágenes a partir de instrucciones y editan imágenes existentes, opcionalmente con una máscara. La transcripción y la extracción de tablas son tareas de voz y extracción de información."
   },
   "AI901-D-056": {
-   "stem": "Para cada declaración sobre puntajes de confianza y puesta en tierra, seleccione Sí si es verdad o No si es falso.",
+   "stem": "Por cada afirmación sobre puntuaciones de confianza y fundamentación, selecciona Sí si es verdadera o No si es falsa.",
    "rows": [
-    "La puesta en tierra muestra de dónde vino un valor en la fuente.",
-    "Los campos de baja confianza pueden ser enrutados a una persona para su revisión.",
-    "Una puntuación de confianza de 0.98 significa que el valor fue ciertamente correcto.",
-    "El suelo solo está disponible para la generación de imágenes."
+    "La fundamentación muestra de dónde provino un valor en la fuente.",
+    "Los campos de confianza baja pueden enviarse a una persona para revisión.",
+    "Una puntuación de confianza de 0,98 significa que el valor es definitivamente correcto.",
+    "La fundamentación solo está disponible para generación de imágenes."
    ],
    "columns": [
     "Sí",
     "No"
    ],
-   "explanation": "Las puntuaciones de confianza estiman la fiabilidad de 0 a 1, así que las bajas van a revisar y las altas no son una garantía."
+   "explanation": "Las puntuaciones de confianza estiman la confiabilidad de 0 a 1, por lo que las bajas se envían a revisión y las altas no son una garantía. La fundamentación permite rastrear valores hasta el contenido de origen."
   },
   "AI901-D-057": {
-   "stem": "¿Cuántos modelos ofrece el catálogo Foundry Models, de proveedores como Microsoft, OpenAI, Antropopic y Meta?",
+   "stem": "Aproximadamente, ¿cuántos modelos ofrece el catálogo Foundry Models de proveedores como Microsoft, OpenAI, Anthropic y Meta?",
    "options": [
-    "Entre 500 y 1.000",
-    "Más de 10.000",
-    "Cerca de 50",
-    "Exactamente 1.000"
+    "Entre 500 y 1000",
+    "Más de 10 000",
+    "Alrededor de 50",
+    "Exactamente 1000"
    ],
-   "explanation": "Microsoft describe Foundry como dar acceso a más de 10.000 modelos de Microsoft, OpenAI, Antrópico, Meta y otros a través del catálogo Foundry Models."
+   "explanation": "Microsoft describe Foundry Models como un catálogo que proporciona acceso a más de 10 000 modelos de Microsoft, OpenAI, Anthropic, Meta y otros proveedores."
   },
   "AI901-D-058": {
-   "stem": "Para cada declaración sobre Azure Language, seleccione Sí si es verdad o No si es falso.",
+   "stem": "Por cada afirmación sobre Azure Language, selecciona Sí si es verdadera o No si es falsa.",
    "rows": [
-    "Análisis de texto para la salud es una característica preconstruida que no necesita un modelo personalizado.",
-    "La clasificación de texto personalizada le permite formar un modelo en sus propias categorías.",
-    "La detección de idiomas necesita una grabación de discurso como su entrada.",
-    "La extracción de frases clave debe ser entrenada en los ejemplos etiquetados primero."
+    "El análisis de texto para salud es una función preconfigurada que no necesita un modelo personalizado.",
+    "La clasificación de texto personalizada permite entrenar un modelo con tus propias categorías.",
+    "La detección de idioma necesita una grabación de voz como entrada.",
+    "La extracción de frases clave debe entrenarse primero con ejemplos etiquetados."
    ],
    "columns": [
     "Sí",
     "No"
    ],
-   "explanation": "Los análisis de texto para la extracción de frases clave y de salud son preconfigurados. La clasificación de texto personalizado está entrenada en sus clases."
+   "explanation": "El análisis de texto para salud y la extracción de frases clave están preconfigurados. La clasificación de texto personalizada se entrena con tus propias clases. La detección de idioma funciona con texto."
   },
   "AI901-D-059": {
-   "stem": "Coincide cada preocupación con el principio responsable de AI que se encuentra bajo.",
+   "stem": "Relaciona cada problema con el principio de IA responsable al que pertenece.",
    "rows": [
-    "Nadie en la empresa tiene la decisión de lanzar el modelo",
-    "Los síntomas enviados al modelo incluyen los registros de salud de los clientes",
-    "Los clientes no pueden decir por qué el sistema rechazó su aplicación"
+    "Nadie en la empresa es responsable de la decisión de lanzar el modelo",
+    "Las instrucciones enviadas al modelo incluyen historiales médicos de clientes",
+    "Los clientes no saben por qué el sistema rechazó su solicitud"
    ],
    "columns": [
     "Transparencia",
-    "Rendición de cuentas",
+    "Responsabilidad",
     "Privacidad y seguridad"
    ],
-   "explanation": "No entender una decisión es una cuestión de transparencia. Ningún propietario del lanzamiento es una brecha de rendición de cuentas. Los datos personales sensibles en los plazos son una preocupación de privacidad y seguridad."
+   "explanation": "No entender una decisión es un problema de transparencia. No tener responsable del lanzamiento es una brecha de responsabilidad. Incluir datos personales sensibles en instrucciones plantea una cuestión de privacidad y seguridad."
   },
   "AI901-D-060": {
-   "stem": "Coincide cada escenario con la técnica de análisis de texto que necesita.",
+   "stem": "Relaciona cada situación con la técnica de análisis de texto que necesita.",
    "rows": [
-    "Recorra cada correo electrónico al equipo de soporte que lee su idioma",
-    "Tarjeta de crédito de redact y números de teléfono de los registros de chat",
-    "Recapte una transcripción de dos horas de reunión en algunos párrafos"
+    "Dirigir cada correo electrónico al equipo de soporte que lee su idioma",
+    "Ocultar números de tarjetas de crédito y de teléfono en registros de chat",
+    "Resumir la transcripción de una reunión de dos horas en unos pocos párrafos"
    ],
    "columns": [
-    "Detección de la PII",
-    "Detección de idiomas",
+    "Detección de PII",
+    "Detección de idioma",
     "Resumen"
    ],
-   "explanation": "Encontrar y redactar detalles personales es la detección de PII. Rotar por el lenguaje necesita la detección de idiomas. Condenar una transcripción larga es la sumamarización."
+   "explanation": "Localizar y ocultar datos personales es detección de PII. El enrutamiento según idioma requiere detección de idioma. Condensar una transcripción larga es resumen."
   },
   "AI901-D-061": {
    "stem": "¿Microsoft Foundry fue conocido anteriormente por qué nombres?",

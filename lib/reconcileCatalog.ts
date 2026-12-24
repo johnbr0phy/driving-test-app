@@ -41,7 +41,7 @@ function mergeMap(uid: string, base: DocumentData, local: DocumentData, remote: 
   return merged;
 }
 
-const maps = new Set(['currentTests', 'trainingSets', 'testLanguages', 'examStates', 'superAmazingUnlocks']);
+const maps = new Set(['currentTests', 'trainingSets', 'testLanguages', 'examStates', 'superAmazingUnlocks', 'firstQuestions']);
 
 interface CatalogData extends DocumentData {
   completedTests?: unknown[];

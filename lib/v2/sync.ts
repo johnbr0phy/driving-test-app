@@ -2,7 +2,7 @@ import { doc, runTransaction } from "firebase/firestore";
 import { getAccountDoc } from "@/lib/accountLoad";
 import { db } from "@/lib/firebase";
 import { EMPTY_V2, V2Data, useV2Store } from "@/store/useV2Store";
-import { mergeV2, withoutExamV2 } from "./merge";
+import { mergeV2, preserveRemoteFirstAnswers, withoutExamV2 } from "./merge";
 import { assertMcpProgressRevision, captureMcpProgressRevision, throwIfMcpProgressConflict } from "@/lib/mcpProgressGuard";
 
 export { mergeV2 } from "./merge";
@@ -21,6 +21,21 @@ function clean<T>(value: T): T {
 /** Keep the newest results so the document stays far below Firestore's 1 MB cap. */
 const MAX_RESULTS = 40;
 
+// A logout can follow the first answer before its debounced save. Let the
+// active V2 page flush and finish its writes before Firebase signs out.
+let flushPage: (() => Promise<void>) | undefined;
+export function registerV2Flush(flush: () => Promise<void>) {
+  flushPage = flush;
+  return () => { if (flushPage === flush) flushPage = undefined; };
+}
+export async function flushV2Progress() {
+  if (!flushPage) return;
+  let timer: ReturnType<typeof setTimeout> | undefined;
+  try {
+    await Promise.race([flushPage(), new Promise<void>((resolve) => { timer = setTimeout(resolve, 8000); })]);
+  } finally { clearTimeout(timer); }
+}
+
 export async function loadV2(uid: string): Promise<V2Data | null> {
   throwIfMcpProgressConflict(uid, 'v2');
   const snap = await getAccountDoc(uid);
@@ -30,7 +45,7 @@ export async function loadV2(uid: string): Promise<V2Data | null> {
   return { ...EMPTY_V2, ...v2 };
 }
 
-export async function saveV2(uid: string, data: V2Data): Promise<void> {
+export async function saveV2(uid: string, data: V2Data, deletingExam?: string): Promise<void> {
   throwIfMcpProgressConflict(uid, 'v2');
   const payload = clean({
     ...data,
@@ -41,8 +56,9 @@ export async function saveV2(uid: string, data: V2Data): Promise<void> {
   await runTransaction(db, async (tx) => {
     const snap = await tx.get(ref);
     assertMcpProgressRevision(uid, 'v2', snap.data());
-    if (snap.exists()) tx.update(ref, { v2: payload });
-    else tx.set(ref, { v2: payload }, { merge: true });
+    const v2 = preserveRemoteFirstAnswers(payload, snap.data()?.v2, deletingExam);
+    if (snap.exists()) tx.update(ref, { v2 });
+    else tx.set(ref, { v2 }, { merge: true });
   });
 }
 
@@ -56,7 +72,6 @@ export async function deleteV2Exam(uid: string, examId: string): Promise<void> {
   const local: V2Data = state.syncedUid && state.syncedUid !== uid ? EMPTY_V2 : state;
   const remote = await loadV2(uid);
   const merged = withoutExamV2(remote ? mergeV2(local, remote) : local, examId);
-  const { sessions, results, drills, basics, goals, questionStats } = merged;
-  useV2Store.getState().replaceData({ sessions, results, drills, basics, goals, questionStats }, uid);
-  await saveV2(uid, { sessions, results, drills, basics, goals, questionStats });
+  useV2Store.getState().replaceData(merged, uid);
+  await saveV2(uid, merged, examId);
 }

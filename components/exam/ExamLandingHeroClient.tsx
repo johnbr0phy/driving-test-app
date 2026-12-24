@@ -5,7 +5,6 @@ import Link from "next/link";
 import { ChevronDown } from "lucide-react";
 import { useStartDashboard } from "@/hooks/useDashboardNavigation";
 import { useLandingLayoutTest } from "@/hooks/useLandingLayoutTest";
-import { rememberFirstQuestion } from "./FirstQuestionStep";
 import { LANDING_LAYOUT_SCRIPT } from "@/lib/landingLayoutTest";
 import { answerFirstCopy, landingCopyLanguage } from "@/lib/landingAnswerFirstCopy";
 import "./landingAnswerFirst.css";
@@ -296,13 +295,12 @@ export function ExamLandingHeroClient({
   const recordAnswer = useLandingLayoutTest(layoutMarker, !!tryQuestion && !returning && !state.pending, loading);
   const hold = () => {
     state.remember();
-    if (recordAnswer() && tryQuestion) {
-      rememberFirstQuestion(tryQuestion);
-      setContinueToDashboard(true);
-    }
+    const earnsFirstQuestion = recordAnswer() && !!tryQuestion;
+    if (earnsFirstQuestion) setContinueToDashboard(true);
     setHeldLabel((h) => h ?? label);
     const id = tryQuestion?.examId ?? getExamByPath(dashboardHref)?.id;
     if (id) markExamStarted(id);
+    return earnsFirstQuestion ? "first-question" as const : undefined;
   };
   const startPill = (offerResume = false) => (
     <Button asChild className="bg-gray-900 dark:bg-white text-white dark:text-gray-900 hover:bg-gray-800 dark:hover:bg-gray-200 px-8 py-6 text-lg rounded-full">

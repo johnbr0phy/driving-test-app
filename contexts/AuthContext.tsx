@@ -22,6 +22,9 @@ import {
 import { auth } from "@/lib/firebase";
 import { firebaseEmailLanguage, interfaceLanguageChoice } from "@/lib/language";
 import { flushPendingSaves, useStore } from "@/store/useStore";
+import { EMPTY_V2, useV2Store } from "@/store/useV2Store";
+import { flushV2Progress } from "@/lib/v2/sync";
+import { clearLegacyFirstQuestions } from "@/lib/firstQuestionCredit";
 import { AccountConflictDialog } from "@/components/AccountConflictDialog";
 import { isInternalEmail, markInternalBrowser } from "@/lib/internal";
 import { flushRank, mergeRankOnSignIn, resetRankOnSignOut } from '@/lib/dailyRankClient';
@@ -235,6 +238,8 @@ export function AuthProvider({ children }: { children: React.ReactNode }) {
           // than hand it to the next guest on this browser.
           if (useStore.getState().userId) {
             useStore.getState().clearAllDataOnLogout();
+            useV2Store.getState().replaceData(EMPTY_V2, null);
+            clearLegacyFirstQuestions();
             localStorage.removeItem('driving-test-storage');
             resetRankOnSignOut();
           }
@@ -308,11 +313,14 @@ export function AuthProvider({ children }: { children: React.ReactNode }) {
   const logout = async () => {
     // Let saves still on their way reach the account before it is signed out.
     await flushPendingSaves();
+    await flushV2Progress();
     // Today's Tiger Time answers reach the account, then the chip resets.
     await flushRank();
     resetRankOnSignOut();
     // Clear all store data (in-memory state)
     useStore.getState().clearAllDataOnLogout();
+    useV2Store.getState().replaceData(EMPTY_V2, null);
+    clearLegacyFirstQuestions();
     // Clear localStorage to remove persisted data
     if (typeof window !== 'undefined') {
       localStorage.removeItem('driving-test-storage');

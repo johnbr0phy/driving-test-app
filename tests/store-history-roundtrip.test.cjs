@@ -376,3 +376,51 @@ test('overlapping training saves retain each independent set and append history 
   assert.deepEqual(result.trainingAnswerHistory.map(h => h.questionId), ['q1', 'q2', 'q3']);
   assert.equal(result._stats.trainingQuestionsAnswered, 3);
 });
+
+test('D first-question credit is saved on the account, restored on another device and deleted with its exam', async () => {
+  const { getExamById } = require('../lib/exams.ts');
+  const exam = getExamById('cdl');
+  const setId = exam.trainingSets[0].id;
+  const questionId = cdl.find(q => exam.trainingSets[0].categories.includes(q.category)).questionId;
+  for (const correct of [true, false]) {
+    docs.clear();
+    let { useStore, flushPendingSaves } = await signIn();
+    useStore.getState().answerTrainingSetQuestion(setId, questionId, correct, exam.id);
+    assert.deepEqual(useStore.getState().firstQuestions[exam.id], { step: setId, question: questionId });
+    await flushPendingSaves(10000);
+    assert.deepEqual(docs.get(PATH).firstQuestions[exam.id], { step: setId, question: questionId });
+    useStore.getState().clearAllDataOnLogout();
+    assert.deepEqual(useStore.getState().firstQuestions, {});
+    ({ useStore, flushPendingSaves } = await signIn());
+    assert.deepEqual(useStore.getState().firstQuestions[exam.id], { step: setId, question: questionId });
+    useStore.getState().resetExamData(exam.id);
+    await flushPendingSaves(10000);
+    assert.equal(docs.get(PATH).firstQuestions[exam.id], undefined);
+  }
+});
+
+test('V2 account roundtrip preserves D first credit and the real answer without local browser data', async () => {
+  const { useV2Store, EMPTY_V2 } = require('../store/useV2Store.ts');
+  const { loadV2, saveV2, deleteV2Exam } = require('../lib/v2/sync.ts');
+  const { dashboardProgress } = require('../lib/firstQuestionCredit.ts');
+  const key = 'wasscemath:number';
+  const exam = 'wasscemath';
+  for (const correct of [true, false]) {
+    docs.clear();
+    docs.set(PATH, { v2: EMPTY_V2 });
+    useV2Store.getState().replaceData(EMPTY_V2, UID);
+    useV2Store.getState().answerDrill(key, 'first', correct, undefined, { uid: UID });
+    const { sessions, results, drills, basics, goals, questionStats, firstQuestions } = useV2Store.getState();
+    await loadV2(UID);
+    await saveV2(UID, { sessions, results, drills, basics, goals, questionStats, firstQuestions });
+    useV2Store.getState().replaceData(EMPTY_V2, null);
+    assert.equal(useV2Store.getState().firstQuestions[exam], undefined);
+    const account = await loadV2(UID);
+    useV2Store.getState().replaceData(account, UID);
+    assert.deepEqual(dashboardProgress(0, 16, !!useV2Store.getState().firstQuestions[exam]), { first: 1, done: 1, total: 17 });
+    assert.deepEqual(useV2Store.getState().drills[key][correct ? 'masteredIds' : 'wrongQueue'], ['first']);
+    assert.deepEqual(useV2Store.getState().questionStats[exam].first, { n: 1, w: correct ? 0 : 1 });
+    await deleteV2Exam(UID, exam);
+    assert.equal((await loadV2(UID)).firstQuestions[exam], undefined);
+  }
+});

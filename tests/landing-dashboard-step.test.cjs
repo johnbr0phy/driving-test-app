@@ -4,18 +4,18 @@ const assert = require("node:assert/strict");
 const React = require("react");
 const { renderToStaticMarkup } = require("react-dom/server");
 global.React = React;
-const { dashboardSteps, FirstQuestionStep, rememberFirstQuestion } = require("../components/exam/FirstQuestionStep.tsx");
+const { dashboardSteps, FirstQuestionStep } = require("../components/exam/FirstQuestionStep.tsx");
 
 test("a saved opening answer adds exactly one free step on both engines, including a miss", () => {
-  const storage = new Map();
-  global.localStorage = { setItem: (key, value) => storage.set(key, value) };
-  const q = { examId: "cdl", setId: 12, questionId: "cdl_1" };
-  const v2 = { examId: "ged", v2: { drillKey: "ged:social" }, questionId: "ged_1" };
-  rememberFirstQuestion(q);
-  rememberFirstQuestion(q);
-  rememberFirstQuestion(v2);
-  assert.equal(storage.size, 2);
-  for (const ref of Array.from(storage.values(), value => JSON.parse(value))) {
+  const { creditFirstQuestion, dashboardProgress } = require("../lib/firstQuestionCredit.ts");
+  const refs = [{ step: 12, question: "cdl_1" }, { step: "ged:social", question: "ged_1" }];
+  let saved = {};
+  saved = creditFirstQuestion(saved, "cdl", refs[0]);
+  saved = creditFirstQuestion(saved, "cdl", refs[0]);
+  saved = creditFirstQuestion(saved, "ged", refs[1]);
+  assert.equal(Object.keys(saved).length, 2);
+  for (const ref of Object.values(saved)) {
+    assert.deepEqual(dashboardProgress(0, 19, !!ref), { first: 1, done: 1, total: 20 });
     const answer = { masteredIds: [], wrongQueue: [ref.question] };
     const steps = { [ref.step]: answer };
     assert.deepEqual(dashboardSteps(0, 19, steps, ref), { first: 1, done: 1, total: 20 });

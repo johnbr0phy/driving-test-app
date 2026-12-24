@@ -1,3 +1,4 @@
+import { creditFirstQuestion, type FirstQuestionCredit, type FirstQuestionCredits } from "@/lib/firstQuestionCredit";
 import { isMcpProgressConflict, pauseCatalogWrites, captureMcpProgressRevision, assertMcpProgressRevision, throwIfMcpProgressConflict, mcpProgressRevisionChanged, rebaseMcpProgress } from '@/lib/mcpProgressGuard';
 import { create } from 'zustand';
 import { persist, createJSONStorage } from 'zustand/middleware';
@@ -172,7 +173,9 @@ interface AppState {
       wrongQueue: string[];  // Questions answered wrong, to be asked later
     };
   };
-  answerTrainingSetQuestion: (setId: number, questionId: string, isCorrect: boolean) => void;
+  answerTrainingSetQuestion: (setId: number, questionId: string, isCorrect: boolean, firstQuestionExamId?: string) => void;
+  firstQuestions: FirstQuestionCredits;
+  restoreFirstQuestion: (examId: string, opener: FirstQuestionCredit) => void;
   getTrainingSetProgress: (setId: number) => { correct: number; total: number; complete: boolean };
   /** Clears a set, or only the given question IDs (one part of a split set). */
   resetTrainingSet: (setId: number, onlyIds?: string[]) => void;
@@ -454,6 +457,7 @@ export const useStore = create<AppState>()(
       },
       trainingSets: {},
       trainingAnswerHistory: [],
+      firstQuestions: {},
       activeDates: [],
       userId: null,
       photoURL: null,
@@ -869,7 +873,12 @@ export const useStore = create<AppState>()(
       },
 
       // Training sets functions
-      answerTrainingSetQuestion: (setId: number, questionId: string, isCorrect: boolean) => {
+      restoreFirstQuestion: (examId, opener) => {
+        if (get().firstQuestions[examId]) return;
+        set((s) => ({ firstQuestions: creditFirstQuestion(s.firstQuestions, examId, opener) }));
+        get().saveToFirestore();
+      },
+      answerTrainingSetQuestion: (setId: number, questionId: string, isCorrect: boolean, firstQuestionExamId?: string) => {
         set((state) => {
           const currentSet = state.trainingSets[setId] || { masteredIds: [], wrongQueue: [] };
           let newMasteredIds = [...currentSet.masteredIds];
@@ -896,6 +905,7 @@ export const useStore = create<AppState>()(
               ...state.trainingSets,
               [setId]: { masteredIds: newMasteredIds, wrongQueue: newWrongQueue },
             },
+            ...(firstQuestionExamId ? { firstQuestions: creditFirstQuestion(state.firstQuestions, firstQuestionExamId, { step: setId, question: questionId }) } : {}),
             // Track answer in history for question performance
             trainingAnswerHistory: [...state.trainingAnswerHistory, { questionId, isCorrect, answeredAt: new Date().toISOString() }],
           };
@@ -1184,6 +1194,7 @@ export const useStore = create<AppState>()(
               },
               trainingSets: splitLegacySets(data.trainingSets || {}),
               trainingAnswerHistory: data.trainingAnswerHistory || [],
+              firstQuestions: data.firstQuestions || {},
               activeDates: data.activeDates || [],
               photoURL: data.photoURL || null,
               // The newer dashboard visit wins, this device's or the account's.
@@ -1309,7 +1320,7 @@ export const useStore = create<AppState>()(
       },
 
       writeSnapshot: async (snapshot: AppState, seq: number) => {
-        const { userId, selectedState, currentTests, completedTests, testAttempts, training, trainingSets, trainingAnswerHistory, activeDates, photoURL, language, languageChosen, testLanguages, emailConsent, superAmazing, superAmazingUnlockedAt, superAmazingUnlocks, primaryExam, primaryExamAt, region, regionAt, examStates, startedExams } = snapshot;
+        const { userId, selectedState, currentTests, completedTests, testAttempts, training, trainingSets, trainingAnswerHistory, activeDates, photoURL, language, languageChosen, testLanguages, emailConsent, superAmazing, superAmazingUnlockedAt, superAmazingUnlocks, primaryExam, primaryExamAt, region, regionAt, examStates, startedExams, firstQuestions } = snapshot;
         if (!userId || seq < writingSeq) return;
         writingSeq = seq;
         const superseded = () => seq < writingSeq || get().userId !== userId;
@@ -1363,6 +1374,7 @@ export const useStore = create<AppState>()(
             ...(region ? { region, regionAt } : {}),
             examStates,
             startedExams,
+            firstQuestions,
             currentTests: currentTestsForFirestore,
             // Older attempts of a test point at its latest one instead of
             // repeating its 50 questions (lib/testHistoryCompact.ts): nothing
@@ -1489,6 +1501,7 @@ export const useStore = create<AppState>()(
           },
           trainingSets: {},
           trainingAnswerHistory: [],
+          firstQuestions: {},
           activeDates: [],
         });
         get().saveToFirestore();
@@ -1509,6 +1522,7 @@ export const useStore = create<AppState>()(
           testAttempts: state.testAttempts.filter((a) => keepTest(a.testNumber)),
           trainingSets: Object.fromEntries(Object.entries(state.trainingSets).filter(([id]) => keepSet(Number(id)))),
           trainingAnswerHistory: state.trainingAnswerHistory.filter((h) => keepQuestion(h.questionId)),
+          firstQuestions: Object.fromEntries(Object.entries(state.firstQuestions).filter(([id]) => family(getExamById(id)) !== examId)),
           examStates,
           startedExams: state.startedExams.filter((id) => id !== examId),
           ...(examId === 'dmv'
@@ -1574,6 +1588,7 @@ export const useStore = create<AppState>()(
           },
           trainingSets: {},
           trainingAnswerHistory: [],
+          firstQuestions: {},
           activeDates: [],
           userId: null,
           loadedUid: null,

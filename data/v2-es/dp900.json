@@ -1,14 +1,14 @@
 {
  "questions": {
   "DP900-T1-001": {
-   "stem": "¿Qué Microsoft ofrece es una plataforma de análisis SaaS unificada con ingeniería de datos, almacenamiento y Power BI en un espacio de trabajo?",
+   "stem": "¿Qué oferta de Microsoft es una plataforma SaaS de análisis unificada con ingeniería de datos, almacenamiento de datos analíticos y Power BI en un único espacio de trabajo?",
    "options": [
     "Microsoft Fabric",
     "Azure Stream Analytics",
     "Azure SQL Database",
     "Azure Databricks"
    ],
-   "explanation": "Microsoft Fabric reúne almacenamiento, ingeniería de datos, almacenamiento de datos, análisis en tiempo real y Power BI juntos como una plataforma SaaS en OneLake. Azure Databricks es una plataforma Spark que ejecuta en su propia suscripción."
+   "explanation": "Microsoft Fabric reúne almacenamiento, ingeniería de datos, almacenamiento de datos analíticos, análisis en tiempo real y Power BI en una sola plataforma SaaS sobre OneLake. Azure Databricks es una plataforma Spark que se ejecuta en la propia suscripción."
   },
   "DP900-T1-002": {
    "stem": "Una tabla almacena a cada cliente con exactamente las mismas columnas. ¿Qué tipo de datos es este?",
@@ -18,77 +18,77 @@
     "Semiestructurados",
     "Estructurados"
    ],
-   "explanation": "Los datos estructurados siguen un esquema fijo, por lo que cada registro tiene los mismos campos, generalmente como filas y columnas. Los datos semiestructurados permiten que los campos varían de un registro a otro."
+   "explanation": "Los datos estructurados siguen un esquema fijo, por lo que cada registro tiene los mismos campos, normalmente organizados en filas y columnas. En los datos semiestructurados, los campos pueden variar de un registro al siguiente."
   },
   "DP900-T1-003": {
-   "stem": "El sistema de checkout de una tienda registra miles de ventas por minuto. ¿Qué tipo de carga es esta?",
+   "stem": "El sistema de caja de una tienda registra miles de ventas por minuto. ¿Qué tipo de carga de trabajo es esta?",
    "options": [
     "Procesamiento analítico en línea",
-    "Extracto, transformación y procesamiento de carga",
+    "Procesamiento de extracción, transformación y carga",
     "Visualización de datos",
     "Procesamiento de transacciones en línea"
    ],
-   "explanation": "Registrar muchas unidades de trabajo pequeñas y discretas rápidamente es OLTP. OLAP sirve consultas agregadas y leídas sobre datos históricos."
+   "explanation": "Registrar rápidamente muchas unidades de trabajo pequeñas e independientes es OLTP. OLAP atiende consultas agregadas, principalmente de lectura, sobre datos históricos."
   },
   "DP900-T1-004": {
    "stem": "En una tabla relacional, ¿qué representa cada fila?",
    "options": [
     "Una consulta",
     "Un tipo de datos",
-    "Un caso de una entidad",
+    "Una instancia de una entidad",
     "Un atributo de una entidad"
    ],
    "explanation": "Una tabla modela un tipo de entidad, cada fila es una instancia (un cliente, un pedido) y cada columna es un atributo."
   },
   "DP900-T1-005": {
-   "stem": "Una empresa debe mantener el acceso a nivel de OS a su motor de base de datos y levantarlo y cambiarlo sin cambios. ¿Qué opción cabe?",
+   "stem": "Una empresa debe conservar el acceso al sistema operativo de su motor de base de datos y migrarlo sin modificaciones (lift and shift). ¿Qué opción es adecuada?",
    "options": [
     "Azure SQL Managed Instance",
     "Azure SQL Database",
     "Azure Cosmos DB",
-    "SQL Server en Azure VMs"
+    "SQL Server en máquinas virtuales de Azure"
    ],
-   "explanation": "SQL Server en Azure Virtual Machines es IaaS: compatibilidad completa y control completo del OS, pero usted administra parchear y copias de seguridad usted mismo."
+   "explanation": "SQL Server en Azure Virtual Machines es IaaS: ofrece plena compatibilidad y control total del sistema operativo, pero el cliente administra los parches y las copias de seguridad."
   },
   "DP900-T1-006": {
-   "stem": "¿En qué herramienta Power BI hace un autor de informe generalmente importa datos, construye un modelo y un diseño reportes?",
+   "stem": "¿En qué herramienta de Power BI suele importar datos, crear un modelo y diseñar informes un autor de informes?",
    "options": [
     "Power BI Desktop",
-    "Power BI aplicación de teléfono",
+    "Aplicación móvil de Power BI",
     "Servicio de Power BI",
     "Azure Data Studio"
    ],
-   "explanation": "Power BI Desktop, una aplicación Windows, es donde los autores importan datos, modelan y construyen informes, que luego publican al servicio Power BI para compartir."
+   "explanation": "Power BI Desktop, una aplicación de Windows, permite que los autores importen datos, los modelen y creen informes que luego publican en el servicio Power BI para compartirlos."
   },
   "DP900-T1-007": {
-   "stem": "¿Qué tipo de bloque se utiliza para los discos virtuales de Azure VMs?",
+   "stem": "¿Qué tipo de blob se utiliza para los discos virtuales de las máquinas virtuales de Azure?",
    "options": [
-    "Página blob",
-    "Apéndice blob",
-    "Archivo bloque",
-    "Blob de bloque"
+    "Blob en páginas",
+    "Blob en anexos",
+    "Blob de archivo",
+    "Blob en bloques"
    ],
-   "explanation": "Los bloques de página están hechos de páginas de 512 bytes para lecturas y escrituras aleatorias, que se adapta a discos virtuales. Blobs bloque se adaptan a archivos grandes que cambian de forma infrecuente."
+   "explanation": "Los blobs en páginas se componen de páginas de 512 bytes para lecturas y escrituras aleatorias, lo que resulta adecuado para discos virtuales. Los blobs en bloques son adecuados para archivos grandes que cambian con poca frecuencia."
   },
   "DP900-T1-008": {
-   "stem": "Los controladores de base de documentos existentes de una aplicación y las consultas MQL deben seguir trabajando en Cosmos DB. ¿Qué API encaja?",
+   "stem": "Los controladores de bases de datos de documentos y las consultas MQL existentes de una aplicación deben seguir funcionando con Cosmos DB. ¿Qué API es adecuada?",
    "options": [
     "Azure Cosmos DB for MongoDB",
     "Azure Cosmos DB for Table",
     "Azure Cosmos DB for NoSQL",
     "Azure Cosmos DB for Apache Gremlin"
    ],
-   "explanation": "Cada Cosmos DB API es compatible con el protocolo cable con su motor, por lo que la API para MongoDB permite que los controladores y consultas existentes de MongoDB sigan funcionando."
+   "explanation": "Cada API de Cosmos DB es compatible con el protocolo de comunicación de su motor, por lo que la API para MongoDB permite que los controladores y consultas existentes de MongoDB sigan funcionando."
   },
   "DP900-T1-009": {
    "stem": "Un almacén de datos tiene una tabla central de cantidades de ventas vinculadas a tablas de productos, fechas y tiendas. ¿Cómo se llama este diseño?",
    "options": [
-    "Un esquema estrella",
-    "Un modelo gráfico",
+    "Un esquema en estrella",
+    "Un modelo de grafos",
     "Un esquema de copo de nieve",
-    "Un modelo de valor clave"
+    "Un modelo de clave-valor"
    ],
-   "explanation": "Un esquema estrella tiene una tabla de hechos de medidas numéricas unidas a tablas de dimensión. Un esquema de copo de nieve añade tablas adicionales para jerarquías de dimensión."
+   "explanation": "Un esquema en estrella tiene una tabla de hechos con medidas numéricas unida a tablas de dimensiones. Un esquema de copo de nieve incorpora tablas adicionales para las jerarquías de dimensiones."
   },
   "DP900-T1-010": {
    "stem": "Algunos registros de clientes tienen dos direcciones de correo electrónico y otros no tienen ninguno. ¿Qué formato se adapta mejor?",
@@ -101,24 +101,24 @@
    "explanation": "JSON permite que cada documento lleve su propio conjunto de campos y colecciones anidadas, que se ajusta a datos semiestructurados. CSV y archivos de ancho fijo esperan que cada fila comparta los mismos campos."
   },
   "DP900-T1-011": {
-   "stem": "Una transferencia debita una cuenta, entonces falla antes de acreditar el otro, y el débito es deshecho. ¿Cuál propiedad ACID es esta?",
+   "stem": "Una transferencia debita una cuenta, falla antes de acreditar la otra y se revierte el débito. ¿Qué propiedad ACID se demuestra?",
    "options": [
     "Durabilidad",
     "Aislamiento",
     "Atomicidad",
     "Consistencia"
    ],
-   "explanation": "La atómicotica trata una transacción como una unidad única que tiene éxito o falla por completo, por lo que una transferencia de medio acabado se reenrolla."
+   "explanation": "La atomicidad trata una transacción como una sola unidad que tiene éxito o falla por completo, de modo que se revierte una transferencia incompleta."
   },
   "DP900-T1-012": {
    "stem": "Los detalles del cliente se repiten en cada fila de pedidos. ¿Qué hace la normalización al respecto?",
    "options": [
     "Los guarda como JSON",
     "Los mueve a su propia tabla",
-    "Añade un índice a las órdenes",
-    "Comprende el texto duplicado"
+    "Agrega un índice a los pedidos",
+    "Comprime el texto duplicado"
    ],
-   "explanation": "La normalización pone a cada entidad en su propia tabla y vincula tablas con llaves, por lo que los detalles del cliente se almacenan una vez más que en cada pedido."
+   "explanation": "La normalización coloca cada entidad en su propia tabla y vincula las tablas mediante claves, de modo que los datos de un cliente se almacenan una sola vez en lugar de repetirse en cada pedido."
   },
   "DP900-T1-013": {
    "stem": "¿Qué opción PaaS ofrece una compatibilidad cercana al 100 % con SQL Server local para realizar una migración con pocos cambios de código?",

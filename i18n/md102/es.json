@@ -13,29 +13,29 @@
   "optionB": "Solicitud pendiente de esa aplicación",
   "optionC": "Solicitud pendiente de otra aplicación",
   "optionD": "Solicitud rechazada de esa aplicación",
-  "explanation": "Una solicitud pendiente de aprobación de varios aminas bloquea otra solicitud para el mismo objeto."
+  "explanation": "Una solicitud pendiente de aprobación por varios administradores bloquea otra solicitud para el mismo objeto."
  },
  "MD102-INF-003": {
-  "question": "Group Policy ya no controla el intervalo de rotación LAPS. ¿Qué fuente debe verificar TI por un valor de sobrevalor?",
-  "optionA": "Ajustes de los LAPS de Legacy",
+  "question": "La directiva de grupo ya no controla el intervalo de rotación de LAPS. ¿Qué origen debe comprobar TI para buscar un valor que tenga prioridad?",
+  "optionA": "Configuración de LAPS heredado",
   "optionB": "Política de bloqueo de AD",
   "optionC": "CSP de Windows LAPS",
   "optionD": "GPO local",
-  "explanation": "Intune puede administrar Windows LAPS a través de la CSP, que supera los ajustes existentes de GPO."
+  "explanation": "Intune puede administrar Windows LAPS mediante el CSP, que tiene prioridad sobre la configuración de GPO existente."
  },
  "MD102-INF-004": {
   "question": "Un empleado recibe un iPhone y quiere instalar aplicaciones a través de Company Portal. ¿Qué ajuste ADE encaja?",
-  "optionA": "Inscríbete sin Afinidad de Usuario",
+  "optionA": "Inscribir sin afinidad de usuario",
   "optionB": "Habilitación Shared iPad for Business",
-  "optionC": "Imprensión bloqueada",
-  "optionD": "Inscríbete con Afinidad de Usuario",
+  "optionC": "Desactivar la inscripción bloqueada",
+  "optionD": "Inscribir con afinidad de usuario",
   "explanation": "Elija la afinidad de usuario para los empleados que instalan sus propias aplicaciones a través de Company Portal en dispositivos ADE asignados."
  },
  "MD102-INF-005": {
   "question": "Los empleados traen sus propios teléfonos Android a trabajar. ¿Qué inscripción Intune encaja en sus dispositivos?",
-  "optionA": "Perfil de trabajo personal",
-  "optionB": "Perfil de trabajo corporativo",
-  "optionC": "Dispositivo completo gestionado",
+  "optionA": "Perfil de trabajo de propiedad personal",
+  "optionB": "Perfil de trabajo de propiedad corporativa",
+  "optionC": "Dispositivo totalmente administrado",
   "optionD": "Dispositivo de quiosco dedicado",
   "explanation": "Un perfil de trabajo de propiedad personal soporta la inscripción de Android BYOD."
  },
@@ -48,28 +48,28 @@
   "explanation": "El alcance de algunos usuarios de MDM limita la inscripción automática a los usuarios seleccionados."
  },
  "MD102-INF-007": {
-  "question": "Un nuevo inquilino necesita Windows PCs para inscribirse como usuarios se unen a Entra. ¿Qué configuración Intune debe configurar TI?",
+  "question": "Un nuevo inquilino necesita que los equipos Windows se inscriban cuando los usuarios los unan a Entra. ¿Qué configuración de Intune debe configurar TI?",
   "optionA": "WIP alcance del usuario",
-  "optionB": "Fecha de inscripción",
-  "optionC": "MDM alcance de usuario",
+  "optionB": "Tiempo de espera de estado de inscripción",
+  "optionC": "Ámbito de usuario de MDM",
   "optionD": "Intervalo de limpieza de dispositivos",
   "explanation": "El alcance de los usuarios MDM permite la inscripción automática para los usuarios seleccionados cuando sus ordenadores se unen a Entra."
  },
  "MD102-INF-008": {
-  "question": "Los escáneres Warehouse funcionan AOSP sin servicios Google. ¿Qué opción Intune admite operación sin personal asignado?",
+  "question": "Los escáneres del almacén usan AOSP sin servicios de Google. ¿Qué opción de Intune admite el funcionamiento sin personal asignado?",
   "optionA": "AOSP asociado a un usuario",
   "optionB": "Perfil corporativo de Android Enterprise",
   "optionC": "Android Enterprise totalmente gestionado",
   "optionD": "AOSP sin usuarios",
-  "explanation": "El perfil AOSP desuso cubre hardware corporativo sin servicios de Google ni propietarios individuales."
+  "explanation": "El perfil de AOSP sin usuario admite hardware corporativo sin servicios de Google ni propietarios individuales."
  },
  "MD102-INF-009": {
-  "question": "Cada empleado obtiene una empresa Android Enterprise teléfono para uso de negocios solo. ¿Qué inscripción encaja?",
+  "question": "Cada empleado recibe un teléfono Android Enterprise de la empresa exclusivamente para el trabajo. ¿Qué tipo de inscripción es adecuado?",
   "optionA": "Totalmente gestionado",
   "optionB": "Kiosco dedicado",
   "optionC": "Perfil de trabajo corporativo",
   "optionD": "Perfil de trabajo personal",
-  "explanation": "Android Enterprise gestionado totalmente trajes de inscripción teléfonos de la empresa para el trabajo solo."
+  "explanation": "La inscripción totalmente administrada de Android Enterprise es adecuada para teléfonos de empresa de uso exclusivo para el trabajo."
  },
  "MD102-INF-010": {
   "question": "Un administrador regional no puede excluir a un grupo no relacionado de una asignación de aplicaciones. ¿Dónde debe añadirlo IT?",
@@ -77,10 +77,10 @@
   "optionB": "Grupos de alcance de la asignación de funciones",
   "optionC": "Filtros de asignación de aplicaciones",
   "optionD": "Lista de la propiedad de la aplicación",
-  "explanation": "Un grupo excluido debe ser anidado dentro de un grupo de alcance asignado o incluido por separado en el ámbito del papel."
+  "explanation": "Un grupo excluido debe estar anidado en un grupo de ámbito asignado o incluido por separado en el ámbito del rol."
  },
  "MD102-INF-011": {
-  "question": "Un portátil tiene tres administradores locales. ¿Cuántos pueden administrar Windows LAPS simultáneamente en ese portátil?",
+  "question": "Un portátil tiene tres cuentas de administrador local. ¿Cuántas puede administrar Windows LAPS simultáneamente en ese portátil?",
   "optionA": "Dos",
   "optionB": "Tres",
   "optionC": "Uno",
@@ -88,87 +88,87 @@
   "explanation": "Windows LAPS administra una cuenta de administrador local por dispositivo."
  },
  "MD102-INF-012": {
-  "question": "Un técnico quiere que Windows LAPS rastree al administrador incorporado a través de renombres. ¿Cómo debe configurar el nombre de cuenta Administrador?",
+  "question": "Un técnico quiere que Windows LAPS siga identificando la cuenta de administrador integrada cuando cambia de nombre. ¿Cómo debe configurar Administrator Account Name?",
   "optionA": "Introduzca el nombre original",
   "optionB": "Utilice el nombre de PC",
-  "optionC": "Tipo de Admin",
+  "optionC": "Escribir Admin",
   "optionD": "Déjalo en blanco",
-  "explanation": "Sin nombre explícito, LAPS resuelve la cuenta incorporada por su identificador pariente fijo."
+  "explanation": "Sin un nombre explícito, LAPS identifica la cuenta integrada mediante su identificador relativo fijo."
  },
  "MD102-INF-013": {
   "question": "Un cambio protegido Intune espera aprobación multiadmin. ¿Quién puede autorizarlo?",
-  "optionA": "Otra cuenta de aprobación",
+  "optionA": "Otra cuenta de aprobador",
   "optionB": "Solicitante en una nueva sesión",
   "optionC": "Solicitante después del MFA",
-  "optionD": "La misma cuenta en un segundo papel",
+  "optionD": "La misma cuenta con un segundo rol",
   "explanation": "Una cuenta diferente debe aprobar un cambio a un objeto protegido por la aprobación multiadmin."
  },
  "MD102-INF-014": {
-  "question": "¿Qué edición Windows 11 bloquea una Entra directa en portátiles empleados?",
+  "question": "¿Qué edición de Windows 11 impide la unión directa a Entra de los portátiles de los empleados?",
   "optionA": "Pro",
   "optionB": "Home",
   "optionC": "Education",
   "optionD": "Enterprise",
-  "explanation": "Windows Home ediciones no pueden unirse a Microsoft Entra ID."
+  "explanation": "Las ediciones Windows Home no pueden unirse a Microsoft Entra ID."
  },
  "MD102-INF-015": {
   "question": "Un iPhone comprado a través de Apple Business utiliza ADE. ¿Qué configuración esconde Remove Management en Ajustes?",
   "optionA": "Afinidad de usuario",
   "optionB": "Modo supervisado",
-  "optionC": "Matrícula cerrada",
-  "optionD": "Estadificación de dispositivos",
+  "optionC": "Inscripción bloqueada",
+  "optionD": "Preparación de dispositivos",
   "explanation": "La inscripción bloqueada oculta el control de eliminación de perfiles de gestión en iOS Settings."
  },
  "MD102-INF-016": {
   "question": "Un nuevo iPad se inscribió sin supervisión. ¿Qué herramienta de Apple puede utilizar para prepararlo para la supervisión?",
   "optionA": "Apple Business Manager",
-  "optionB": "Gerente de escuela de Apple",
+  "optionB": "Apple School Manager",
   "optionC": "Portal de certificados de Apple Push",
   "optionD": "Configurador de Apple",
   "explanation": "Configurador de Apple puede supervisar un dispositivo iOS que se inscribió sin supervisión."
  },
  "MD102-INF-017": {
-  "question": "Un rol enumera al Norte como su grupo de alcance. ¿Qué grupo puede excluir su administración sin ampliar ese alcance?",
-  "optionA": "Contratistas del Norte anidados",
-  "optionB": "Empleados occidentales no relacionados",
-  "optionC": "Grupo de parientes del norte",
-  "optionD": "Grupo de hermanos del norte",
-  "explanation": "Una exclusión puede ser anidada en un grupo de alcance existente. Otros grupos deben estar separados en su alcance."
+  "question": "Un rol tiene North como grupo de ámbito. ¿Qué grupo puede excluir su administrador sin ampliar ese ámbito?",
+  "optionA": "Contratistas anidados en North",
+  "optionB": "Empleados no relacionados de West",
+  "optionC": "Grupo principal de North",
+  "optionD": "Grupo del mismo nivel que North",
+  "explanation": "Una exclusión puede estar anidada en un grupo de ámbito existente. Los otros grupos deben incluirse por separado en el ámbito."
  },
  "MD102-INF-018": {
-  "question": "Un contratista mantiene un registro personal de Windows pero necesita una identidad de dispositivo en Entra. ¿Qué estado encaja?",
-  "optionA": "Entradas",
-  "optionB": "Entrada registrada",
+  "question": "Un contratista mantiene su inicio de sesión personal de Windows, pero necesita una identidad de dispositivo en Entra. ¿Qué estado es adecuado?",
+  "optionA": "Unido a Entra",
+  "optionB": "Registrado en Entra",
   "optionC": "Con unión híbrida a Entra",
-  "optionD": "El dominio se unió solamente",
-  "explanation": "El registro Entra admite dispositivos personales mientras preserva el registro local."
+  "optionD": "Unido solo al dominio",
+  "explanation": "El registro en Entra admite dispositivos personales sin modificar el inicio de sesión local."
  },
  "MD102-INF-019": {
-  "question": "Un grupo piloto debe expandirse a todo el inquilino. ¿Qué alcance de usuario MDM cubre los futuros alquileres automáticamente?",
+  "question": "Un grupo piloto debe ampliarse a todo el inquilino. ¿Qué ámbito de usuario de MDM incluye automáticamente las futuras contrataciones?",
   "optionA": "Algunos",
   "optionB": "Ninguno",
   "optionC": "Todos",
   "optionD": "Usuarios seleccionados",
-  "explanation": "Todos cubren a cada usuario. Algunos continuarían limitando la inscripción a usuarios seleccionados."
+  "explanation": "All incluye a todos los usuarios. Some seguiría limitando la inscripción a usuarios seleccionados."
  },
  "MD102-INF-020": {
   "question": "Dos asignaciones de funciones Intune otorgan diferentes permisos de Aplicaciones Móviles bajo diferentes etiquetas. ¿Qué sucede por defecto?",
-  "optionA": "Intune limita los permisos al nuevo papel",
+  "optionA": "Intune limita los permisos al rol más reciente",
   "optionB": "Los permisos comunes sobreviven",
   "optionC": "Cada etiqueta conserva derechos independientes",
   "optionD": "Intune fusiona los permisos",
-  "explanation": "Por defecto Intune fusiona permisos en la misma categoría a través de asignaciones de roles con diferentes etiquetas."
+  "explanation": "De forma predeterminada, Intune combina los permisos de la misma categoría entre asignaciones de roles con distintas etiquetas."
  },
  "MD102-INF-021": {
   "question": "Dos equipos tienen permisos idénticos de Intune. ¿Qué separa los objetos visibles para cada equipo?",
-  "optionA": "Etiquetas de la aplicación",
+  "optionA": "Etiquetas de ámbito",
   "optionB": "Categorías de dispositivos",
   "optionC": "Restricciones de inscripción",
   "optionD": "Filtros de asignación",
-  "explanation": "Las etiquetas de la forma determinan qué objetos Intune puede ver un administrador."
+  "explanation": "Las etiquetas de ámbito determinan qué objetos de Intune puede ver el administrador."
  },
  "MD102-INF-022": {
-  "question": "Una rama recibe a dos técnicos nuevos. ¿Qué parte de una asignación de funciones intune les otorga deberes existentes?",
+  "question": "Una sucursal recibe dos técnicos nuevos. ¿Qué parte de una asignación de rol de Intune les concede las funciones existentes?",
   "optionA": "Grupos de alcance",
   "optionB": "Grupos de administradores",
   "optionC": "Etiquetas de ámbito",
@@ -177,22 +177,22 @@
  },
  "MD102-INF-023": {
   "question": "Un perfil ADE ya no establece ninguna afinidad de usuario. ¿Qué más requiere Shared iPad for Business?",
-  "optionA": "Matrícula cerrada",
+  "optionA": "Inscripción bloqueada",
   "optionB": "Modo perdido",
   "optionC": "Supervisión",
   "optionD": "Autenticación Company Portal",
   "explanation": "Apple Shared iPad for Business necesita supervisión y inscripción sin afinidad de usuario."
  },
  "MD102-INF-024": {
-  "question": "¿Qué control de la subvención Conditional Access verifica la evaluación del dispositivo de Intune antes de permitir el correo electrónico?",
-  "optionA": "Requiere un dispositivo híbrido unido",
+  "question": "¿Qué control de concesión de Conditional Access comprueba la evaluación del dispositivo de Intune antes de permitir el acceso al correo electrónico?",
+  "optionA": "Requerir un dispositivo unido de forma híbrida",
   "optionB": "Exigir la autenticación multifactor (MFA)",
   "optionC": "Requiere una política de protección de aplicaciones",
-  "optionD": "Requiere un dispositivo compatible",
+  "optionD": "Requerir un dispositivo conforme",
   "explanation": "Conditional Access puede comprobar el cumplimiento del dispositivo antes de conceder acceso a los recursos."
  },
  "MD102-INF-025": {
-  "question": "Los portátiles de la empresa carecen de Google Mobile Services y han nombrado operadores. ¿Qué inscripción maneja esta combinación?",
+  "question": "Los dispositivos móviles de mano de la empresa carecen de servicios móviles de Google y tienen operadores asignados. ¿Qué inscripción admite esta combinación?",
   "optionA": "AOSP asociado con el usuario",
   "optionB": "AOSP sin usuarios",
   "optionC": "Android Enterprise dedicado",
@@ -205,15 +205,15 @@
   "optionB": "Conforme",
   "optionC": "En el período de gracia",
   "optionD": "No aplicable",
-  "explanation": "Por defecto Intune considera dispositivos sin cumplir la política de cumplimiento asignada."
+  "explanation": "De forma predeterminada, Intune considera conformes los dispositivos que no tienen asignada una directiva de cumplimiento."
  },
  "MD102-INF-027": {
-  "question": "Un portátil de otra manera compatible deja de presentar el estado de la política. ¿Cuánto tiempo es el período de validez predeterminado?",
+  "question": "Un portátil que de otro modo sería conforme deja de informar del estado de la directiva. ¿Cuánto dura el período de validez predeterminado?",
   "optionA": "14 días",
   "optionB": "60 días",
   "optionC": "30 días",
   "optionD": "90 días",
-  "explanation": "Un dispositivo que supere el período de presentación de informes por incumplimiento de 30 días se considera no compatible."
+  "explanation": "Un dispositivo que supera el período predeterminado de 30 días sin informar del cumplimiento se considera no conforme."
  },
  "MD102-INF-028": {
   "question": "La configuración del iPad compartido falla en dispositivos supervisados inscritos con afinidad del usuario. ¿Qué cambio de perfil fija ese desajuste?",
@@ -224,15 +224,15 @@
   "explanation": "El iPad compartido combina supervisión con la inscripción sin usuarios. La asignación actual del usuario evita esa combinación."
  },
  "MD102-INF-029": {
-  "question": "Quiere inscribir un iPhone antes de identificar a su eventual propietario. ¿Qué secuencia utiliza el estadificación de dispositivos?",
+  "question": "TI quiere inscribir un iPhone antes de identificar a su futuro propietario. ¿Qué secuencia utiliza la preparación de dispositivos?",
   "optionA": "Inicie sin usuarios, luego agregue afinidad",
   "optionB": "Comience con afinidad, luego retírela",
   "optionC": "Asignar un usuario primario antes de la inscripción",
   "optionD": "Asignar el dispositivo a un quiosco permanentemente",
-  "explanation": "Staging permite que IT se inscriba sin un usuario y asocia uno después de la configuración inicial."
+  "explanation": "La preparación permite que TI inscriba el dispositivo sin usuario y asocie uno después de la configuración inicial."
  },
  "MD102-INF-030": {
-  "question": "Intune banderas un portátil como no compatible. ¿Qué servicio puede negar las solicitudes de recursos de la nube basado en ese resultado?",
+  "question": "Intune marca un portátil como no conforme. ¿Qué servicio puede denegar las solicitudes de recursos en la nube basándose en ese resultado?",
   "optionA": "Página de estado de inscripción de Intune",
   "optionB": "Acceso condicional de Entra",
   "optionC": "Defender Antivirus",
@@ -240,23 +240,23 @@
   "explanation": "Conditional Access utiliza el estado de cumplimiento informado para tomar decisiones de acceso."
  },
  "MD102-INF-031": {
-  "question": "La inscripción automática de Windows es activa para todos los empleados. ¿Qué eventos de Entra puede desencadenarlo?",
+  "question": "La inscripción automática de Windows está activa para todos los empleados. ¿Qué eventos de Entra pueden desencadenarla?",
   "optionA": "Incorporación o renombramiento",
   "optionB": "Registro o desactivación",
   "optionC": "Incorporación o registro",
-  "optionD": "Renacimiento o desactivación",
+  "optionD": "Cambio de nombre o desactivación",
   "explanation": "La inscripción automática MDM puede desencadenar cuando los usuarios Windows se unen o registran dispositivos con Entra ID."
  },
  "MD102-INF-032": {
-  "question": "Después de que un PC de Windows se une Entrar y se inscribe por separado, Intune muestra dos registros. ¿Qué configuración explica esto?",
+  "question": "Después de que un equipo Windows se une a Entra y se inscribe por separado, Intune muestra dos registros. ¿Qué configuración explica esto?",
   "optionA": "Actualizaciones automáticas de Windows pausadas",
-  "optionB": "Enrollment Status Page discapacitados",
-  "optionC": "Plantilla de nominación de dispositivos omitida",
+  "optionB": "Página de estado de inscripción deshabilitada",
+  "optionC": "Plantilla de nombres de dispositivos omitida",
   "optionD": "Inscripción automática MDM deshabilitada",
-  "explanation": "Unirse a un dispositivo Windows a Entra ID con inscripciones MDM automáticas puede producir dos registros en Intune después de la inscripción."
+  "explanation": "Unir un dispositivo Windows a Entra ID con la inscripción automática de MDM deshabilitada puede producir dos registros en Intune después de la inscripción."
  },
  "MD102-INF-033": {
-  "question": "Las asignaciones de grupos dan un PC tanto de París como de Finanzas. ¿Qué etiquetas aplican?",
+  "question": "Las asignaciones de grupos asignan a un equipo las etiquetas de ámbito París y Finanzas. ¿Qué etiquetas se aplican?",
   "optionA": "París y Finanzas",
   "optionB": "París sólo",
   "optionC": "Finanzas solamente",
@@ -269,15 +269,15 @@
   "optionB": "Windows Autopilot",
   "optionC": "Windows Update for Business",
   "optionD": "Microsoft Cloud PKI",
-  "explanation": "Windows Autopilot puede unirse a dispositivos a Entra ID durante el suministro."
+  "explanation": "Windows Autopilot puede unir dispositivos a Entra ID durante el aprovisionamiento."
  },
  "MD102-INF-035": {
-  "question": "Un nuevo PC se une a Entrar directamente. ¿Qué credenciales debe utilizar su empleado asignado en el registro de Windows?",
+  "question": "Un nuevo equipo se une directamente a Entra. ¿Qué credenciales debe utilizar el empleado asignado para iniciar sesión en Windows?",
   "optionA": "Cuenta personal de Microsoft",
   "optionB": "Cuenta local",
   "optionC": "Cuenta de organización",
-  "optionD": "Cuenta de administrador de inscripción inmunitaria",
-  "explanation": "Los usuarios se registran en Entrar se unieron a PCs con una cuenta de organización."
+  "optionD": "Cuenta de administrador de inscripción de Intune",
+  "explanation": "Los usuarios inician sesión en equipos unidos a Entra con una cuenta organizativa."
  },
  "MD102-INF-036": {
   "question": "El personal puede utilizar los teléfonos Android de la empresa en privado. ¿Qué inscripción le da a las aplicaciones de trabajo un espacio separado?",
@@ -306,21 +306,21 @@
  "MD102-INF-039": {
   "question": "Una asignación de funciones Intune carece de etiquetas de alcance. ¿Qué puede ver el administrador?",
   "optionA": "Objetos con una etiqueta predeterminada",
-  "optionB": "Objetos del administrador creado",
-  "optionC": "Todos los objetos sus permisos permiten",
+  "optionB": "Objetos que el administrador creó",
+  "optionC": "Todos los objetos que permiten sus permisos",
   "optionD": "Dispositivos sin grupo",
   "explanation": "Sin una etiqueta de alcance en la asignación, los permisos de función determinan la visibilidad en todos los objetos."
  },
  "MD102-INF-040": {
-  "question": "Windows LAPS establece conflicto entre un Intune CSP y Group Policy. ¿Qué fuente tiene precedencia?",
+  "question": "Los parámetros de Windows LAPS entran en conflicto entre un CSP de Intune y la directiva de grupo. ¿Qué origen tiene prioridad?",
   "optionA": "GPO de dominio",
-  "optionB": "Refrigerio más reciente",
+  "optionB": "Actualización más reciente",
   "optionC": "LAPS heredado",
   "optionD": "CSP de Intune",
   "explanation": "Los ajustes Windows LAPS CSP tienen precedencia sobre los ajustes LAPS Group Policy."
  },
  "MD102-INF-041": {
-  "question": "Una solicitud pendiente Intune bloquea una edición de la aplicación. ¿Qué acción evita esta restricción?",
+  "question": "Una solicitud pendiente de Intune bloquea la edición de una aplicación. ¿Qué acción no está sujeta a esa restricción?",
   "optionA": "Editar otra aplicación protegida",
   "optionB": "Edita su nombre en su lugar",
   "optionC": "Editar su descripción en su lugar",
@@ -328,39 +328,39 @@
   "explanation": "Intune aplica la restricción de la solicitud pendiente por objeto, por lo que una aplicación diferente puede tener su propia solicitud."
  },
  "MD102-INF-042": {
-  "question": "Un equipo de apoyo administra solo computadoras portátiles de Dublín. ¿Dónde pertenece el grupo portátil en Intune RBAC?",
+  "question": "Un equipo de soporte administra únicamente los portátiles de Dublín. ¿Dónde debe incluirse el grupo de portátiles en RBAC de Intune?",
   "optionA": "Grupos de administradores",
   "optionB": "Grupos de alcance",
-  "optionC": "Autorizaciones para el papel",
+  "optionC": "Permisos del rol",
   "optionD": "Categorías de la inscripción",
   "explanation": "Los grupos de administradores identifican a los administradores mientras que los grupos de alcance identifican a los usuarios y dispositivos gestionados."
  },
  "MD102-INF-043": {
-  "question": "Soporte rota manualmente una contraseña de Windows LAPS en el medio. ¿Qué pasa con su próxima rotación programada?",
-  "optionA": "Fecha límite original",
+  "question": "Soporte rota manualmente una contraseña de Windows LAPS a mitad del ciclo. ¿Qué ocurre con la siguiente rotación programada?",
+  "optionA": "Se conserva el plazo original",
   "optionB": "El próximo ciclo se salta",
-  "optionC": "La Interval comienza de nuevo",
+  "optionC": "El intervalo comienza de nuevo",
   "optionD": "Parada de cambios programados",
-  "explanation": "La rotación manual reajusta el intervalo a la siguiente rotación de contraseña local de administración programada."
+  "explanation": "La rotación manual reinicia el intervalo hasta la siguiente rotación programada de la contraseña del administrador local."
  },
  "MD102-INF-044": {
-  "question": "Se cambió el nombre del administrador incorporado y dejó en blanco el nombre de la cuenta de LAPS. ¿Qué identifica el objetivo?",
+  "question": "TI cambió el nombre del administrador integrado y dejó en blanco el nombre de cuenta de LAPS. ¿Qué identifica la cuenta de destino?",
   "optionA": "Nombre original",
-  "optionB": "Nombre de registro",
+  "optionB": "Nombre de inicio de sesión",
   "optionC": "Fecha de creación de cuentas",
   "optionD": "RID conocido",
   "explanation": "Dejando el nombre de cuenta LAPS en blanco selecciona el administrador incorporado por su identificador relativo."
  },
  "MD102-INF-045": {
   "question": "Un iPhone ADE comienza sin afinidad de usuario. ¿Qué proceso puede asociar a un usuario más tarde?",
-  "optionA": "Estadificación de dispositivos",
+  "optionA": "Preparación de dispositivos",
   "optionB": "Renovación del perfil",
   "optionC": "Rotación de token",
   "optionD": "Reasignación de la aplicación",
-  "explanation": "El estadificación de dispositivos puede pasar un dispositivo ADE de ninguna afinidad de usuario a la afinidad de usuario."
+  "explanation": "La preparación de dispositivos puede pasar un dispositivo ADE de inscripción sin afinidad de usuario a inscripción con afinidad de usuario."
  },
  "MD102-INF-046": {
-  "question": "Un empleado cae bajo ambos ámbitos heredados de la WIP y MDM. ¿Qué tiene precedencia en la empresa Windows PCs?",
+  "question": "Un empleado está incluido en los ámbitos heredados de WIP y MDM. ¿Cuál tiene prioridad en los equipos Windows de la empresa?",
   "optionA": "WIP alcance del usuario",
   "optionB": "MDM alcance de usuario",
   "optionC": "Último alcance asignado",
@@ -376,10 +376,10 @@
   "explanation": "Un estado vencido pierde su posición conforme incluso sin un nuevo resultado negativo."
  },
  "MD102-INF-048": {
-  "question": "Una aplicación móvil otorga acceso a la lectura en el este y escribe acceso en el oeste. ¿Qué comportamiento predeterminado podría ampliar esos derechos?",
+  "question": "Un rol concede acceso de lectura a aplicaciones móviles en East y de escritura en West. ¿Qué comportamiento predeterminado podría ampliar esos derechos?",
   "optionA": "Utilizando el papel menos privilegiado",
   "optionB": "Priorizar una nueva asignación",
-  "optionC": "Restringir escribe a la etiqueta original",
+  "optionC": "Restringir las escrituras a la etiqueta original",
   "optionD": "Combinar permisos a través de etiquetas",
   "explanation": "Intune fusiona permisos a través de diferentes etiquetas de alcance por defecto cuando las asignaciones comparten la categoría de permiso de Aplicaciones Móviles."
  },
@@ -389,10 +389,10 @@
   "optionB": "Nueva imagen conserva datos de usuario",
   "optionC": "Imágenes antiguas devuelven con datos de usuario",
   "optionD": "Imágenes antiguas devuelve sin datos de usuario",
-  "explanation": "La revisión de un PC Cloud elimina los datos de los usuarios y adopta la imagen actual de la política."
+  "explanation": "Volver a aprovisionar un Cloud PC elimina los datos del usuario y adopta la imagen actual de la directiva."
  },
  "MD102-DEV-002": {
-  "question": "Windows 11 bloques de configuración de escritorio utilizan en una red sinmeter. ¿Cuándo se habilitan actualizaciones de seguridad mensual ESP instalar?",
+  "question": "La configuración de Windows 11 bloquea el uso del escritorio en una red de uso no medido. ¿Cuándo se instalan las actualizaciones de seguridad mensuales habilitadas en ESP?",
   "optionA": "Antes de que ESP comience",
   "optionB": "Después de ESP durante OOBE",
   "optionC": "Durante la configuración del dispositivo ESP",
@@ -401,11 +401,11 @@
  },
  "MD102-DEV-003": {
   "question": "¿Qué par de perfiles de red de dispositivos puede rastrear Windows ESP durante la configuración?",
-  "optionA": "Wi-Fi y bypass proxy",
+  "optionA": "Wi-Fi y omisión de proxy",
   "optionB": "VPN y sufijo DNS",
   "optionC": "VPN y Wi-Fi",
-  "optionD": "DNS sufijo y derivación proxy",
-  "explanation": "ESP monitorea la instalación de perfiles inalámbricos y VPN enfocados por dispositivos."
+  "optionD": "Sufijo DNS y omisión de proxy",
+  "explanation": "ESP supervisa la instalación de perfiles inalámbricos y VPN dirigidos a dispositivos."
  },
  "MD102-DEV-004": {
   "question": "IT renombra una política de provisión de Windows 365. ¿Qué identificadores existentes cambia?",
@@ -418,7 +418,7 @@
  "MD102-DEV-005": {
   "question": "¿Qué normalmente mantiene un proceso elevado por EPM separado del perfil de un usuario?",
   "optionA": "Una cuenta virtual aislada",
-  "optionB": "El registro del usuario firmado",
+  "optionB": "Token del usuario que inició sesión",
   "optionC": "Una contraseña de administrador local",
   "optionD": "Una cuenta de servicio gestionada",
   "explanation": "EPM normalmente aísla acciones elevadas del perfil del usuario a través de una cuenta virtual."
@@ -432,68 +432,68 @@
   "explanation": "El modo Include estrecha el grupo a los dispositivos que cumplen con la condición de tableta."
  },
  "MD102-DEV-007": {
-  "question": "Un invitado Hyper-V falla auto-desplegamiento de Autopilot. ¿Qué limitación explica esto?",
+  "question": "Una máquina invitada de Hyper-V no completa el modo de implementación automática de Autopilot. ¿Qué limitación lo explica?",
   "optionA": "TPM 2.0 no está soportado",
   "optionB": "Entra unión no está soportada",
   "optionC": "Un TPM virtual no está soportado",
   "optionD": "La provisión de cloud no está respaldada",
-  "explanation": "El auto-desploma de Windows Autopilot no acepta un TPM virtual, incluyendo el ofrecido por Hyper-V."
+  "explanation": "El modo de implementación automática de Windows Autopilot no admite TPM virtuales, incluido el de Hyper-V."
  },
  "MD102-DEV-008": {
-  "question": "Un PC Autopilot registrado no tiene asociación inquilina. ¿Qué permite que la preparación del dispositivo funcione sin desregistración?",
+  "question": "Un equipo registrado en Autopilot no está asociado al inquilino. ¿Qué permite ejecutar la preparación del dispositivo sin quitar su registro?",
   "optionA": "Renombrar su perfil de despliegue",
-  "optionB": "Asignar el PC un usuario primario",
-  "optionC": "Asignar el PC un nuevo perfil ESP",
+  "optionB": "Asignar un usuario principal al equipo",
+  "optionC": "Asignar un perfil ESP nuevo al equipo",
   "optionD": "Asociar el PC con el inquilino",
   "explanation": "Para un dispositivo registrado, la asociación con el inquilino da prioridad a la preparación del dispositivo sobre el perfil clásico de Autopilot."
  },
  "MD102-DEV-009": {
   "question": "¿Qué evento activa una actualización de la lista de revocación de certificados de Cloud PKI?",
-  "optionA": "Revoque un certificado",
+  "optionA": "Revocación de un certificado",
   "optionB": "Renovar un perfil",
   "optionC": "Etiqueta de CA emisor",
   "optionD": "Descarga de un certificado de raíz",
   "explanation": "La lista de revocación de Cloud PKI actualiza después de cada revocación de certificados."
  },
  "MD102-DEV-010": {
-  "question": "Un PC compartido termina auto-distribuir Autopilot. ¿Quién Intune lista automáticamente como usuario primario?",
+  "question": "Un equipo compartido termina la implementación automática de Autopilot. ¿A quién asigna Intune automáticamente como usuario principal?",
   "optionA": "Primer usuario",
   "optionB": "Nadie por defecto",
   "optionC": "Propietario del perfil",
   "optionD": "Registrador de dispositivos",
-  "explanation": "Intune no establece automáticamente un usuario primario después de auto-desplegar la provisión de Autopilot."
+  "explanation": "Intune no establece automáticamente un usuario principal tras el aprovisionamiento de Autopilot en modo de implementación automática."
  },
  "MD102-DEV-011": {
-  "question": "Una utilidad de confianza debe elevarse en el lanzamiento sin incitar al personal. ¿Qué tipo de regla de EPM encaja?",
-  "optionA": "Apoyo aprobado",
+  "question": "Una utilidad de confianza necesita elevar privilegios al iniciarse sin pedir confirmación al personal. ¿Qué tipo de regla de EPM es adecuado?",
+  "optionA": "Aprobada por soporte",
   "optionB": "Usuario confirmado",
-  "optionC": "Altura automática",
+  "optionC": "Elevación automática",
   "optionD": "Negación por defecto",
-  "explanation": "Reglas automáticas EPM elevan aplicaciones de coincidencia sin entrada del usuario."
+  "explanation": "Las reglas automáticas de EPM elevan los privilegios de las aplicaciones que coinciden sin intervención del usuario."
  },
  "MD102-DEV-012": {
   "question": "Una organización elige BYOCA para Cloud PKI. ¿Qué puede mantener en la parte superior de su cadena de confianza?",
   "optionA": "Un punto final intune SCEP",
   "optionB": "Un certificado de dispositivo",
-  "optionC": "Una Intune emitiendo CA",
-  "optionD": "Su raíz privada CA",
+  "optionC": "Una CA emisora de Intune",
+  "optionD": "Su propia CA raíz privada",
   "explanation": "La nueva autoridad emisora puede encadenar a la raíz existente de la organización."
  },
  "MD102-DEV-013": {
-  "question": "La escuela quiere auto-desplegar Autopilot para quioscos compartidos. ¿Qué requisito descartaría este modo?",
+  "question": "La escuela quiere usar el modo de implementación automática de Autopilot para quioscos compartidos. ¿Qué requisito descartaría este modo?",
   "optionA": "Unión híbrida",
-  "optionB": "Cloud Únase",
+  "optionB": "Unión a la nube",
   "optionC": "Uso de Kiosk",
   "optionD": "Uso compartido",
-  "explanation": "El modo de auto-desplegamiento admite dispositivos compartidos y quioscos con Entra."
+  "explanation": "El modo de implementación automática admite dispositivos compartidos y quioscos unidos a Entra."
  },
  "MD102-DEV-014": {
-  "question": "Un técnico autorizado admite dispositivos Android inscritos sin que los usuarios acepten cada conexión. ¿Qué modo Remote Help se ajusta?",
-  "optionA": "Control completo previsto",
-  "optionB": "Control no utilizado",
+  "question": "Un técnico autorizado presta soporte a dispositivos Android inscritos sin que los usuarios acepten cada conexión. ¿Qué modo de Remote Help es adecuado?",
+  "optionA": "Control completo asistido",
+  "optionB": "Control desatendido",
   "optionC": "Vista de pantalla",
   "optionD": "Elevación",
-  "explanation": "El control Android no deseado permite que el ayudante se conecte sin que el accionista acepte cada sesión."
+  "explanation": "El control desatendido de Android permite que el técnico se conecte sin que la persona que comparte el dispositivo acepte cada sesión."
  },
  "MD102-DEV-015": {
   "question": "Un filtro coincide con los quioscos dentro de la flota dirigida. ¿Qué modo implementa una política a los dispositivos restantes?",
@@ -501,47 +501,47 @@
   "optionB": "Ignora el filtro",
   "optionC": "Exclusión de dispositivos filtrados",
   "optionD": "Excluir el grupo destinatario",
-  "explanation": "Un filtro incluye estrecha una asignación a dispositivos de coincidencia mientras que un filtro excluye elimina los partidos."
+  "explanation": "Un filtro de inclusión reduce la asignación a los dispositivos que coinciden con el filtro, mientras que un filtro de exclusión elimina los que coinciden."
  },
  "MD102-DEV-016": {
   "question": "Una propiedad de dispositivo utilizada en un filtro de asignación cambia. ¿Cuándo Intune lo evalúa de nuevo?",
   "optionA": "Cuando el dispositivo se reinicia",
-  "optionB": "Cuando el usuario se registra en el siguiente registro",
+  "optionB": "Cuando el usuario vuelve a iniciar sesión",
   "optionC": "Cuando la membresía de grupo expira",
-  "optionD": "Cuando el dispositivo se comprueba",
-  "explanation": "Intune evalúa los filtros de asignación contra las propiedades del dispositivo en el check-in."
+  "optionD": "Cuando el dispositivo se comunica con Intune",
+  "explanation": "Intune evalúa los filtros de asignación según las propiedades del dispositivo cuando este se comunica con el servicio."
  },
  "MD102-DEV-017": {
-  "question": "¿Qué componente debe esperar hasta después de que el sistema híbrido Autopilot impulsado por el usuario se implemente en un nuevo equipo?",
-  "optionA": "Cliente Administrador de configuración",
+  "question": "¿Qué componente debe esperar hasta después del aprovisionamiento de Autopilot híbrido iniciado por el usuario para implementarse en un nuevo equipo?",
+  "optionA": "Cliente de Configuration Manager",
   "optionB": "Perfil de red inalámbrica",
   "optionC": "Perfil de conexión VPN",
   "optionD": "Perfil de certificado de dispositivo",
-  "explanation": "El cliente Administrador de Configuración no puede desplegarse durante el suministro híbrido de Autopilot impulsado por el usuario."
+  "explanation": "El cliente de Configuration Manager no puede implementarse durante el aprovisionamiento de Autopilot híbrido iniciado por el usuario."
  },
  "MD102-DEV-018": {
   "question": "Un PC remoto necesita VPN antes de que pueda llegar a la red corporativa. ¿Qué opción híbrido Autopilot permite la configuración?",
   "optionA": "Ocultar opciones de cambio de cuenta",
-  "optionB": "Control de conectividad de dominios",
-  "optionC": "Configuración de bloques hasta que las aplicaciones se instalan",
+  "optionB": "Omitir la comprobación de conectividad con el dominio",
+  "optionC": "Bloquear la configuración hasta instalar las aplicaciones",
   "optionD": "Saltar página de estado de usuario",
-  "explanation": "Hybrid Autopilot con VPN puede saltar el control de conectividad del controlador de dominio."
+  "explanation": "Autopilot híbrido con VPN puede omitir la comprobación de conectividad con el controlador de dominio."
  },
  "MD102-DEV-019": {
   "question": "IT reprovisiona un PC Cloud bajo una política inalterada. ¿Qué cambios locales sobreviven?",
-  "optionA": "Sólo aplicaciones de instalación de usuario",
+  "optionA": "Solo las aplicaciones instaladas por el usuario",
   "optionB": "Sólo personalizaciones de escritorio",
   "optionC": "Ni aplicaciones ni personalizaciones",
   "optionD": "Tanto las aplicaciones como las personalizaciones",
-  "explanation": "La revisión elimina las aplicaciones instaladas y las personalizaciones locales incluso si se utiliza la misma imagen."
+  "explanation": "Volver a aprovisionar elimina las aplicaciones instaladas y las personalizaciones locales, incluso si se utiliza la misma imagen."
  },
  "MD102-DEV-020": {
-  "question": "Un ordenador portátil Windows perdido puede apagarse durante el reinicio. ¿Qué opción de la toallita también sobrescribe el espacio libre?",
+  "question": "Un portátil Windows extraviado puede apagarse durante el restablecimiento. ¿Qué opción de borrado también sobrescribe el espacio libre?",
   "optionA": "Retener datos de inscripción y usuario",
   "optionB": "Reinicio de fábrica estándar",
   "optionC": "Eliminar los perfiles de usuario",
-  "optionD": "Continuar el cableado después de la pérdida de energía",
-  "explanation": "Protegido Windows limpia sobreescribir espacio libre para prevenir la recuperación de datos."
+  "optionD": "Continuar el borrado tras perder la alimentación",
+  "explanation": "El borrado protegido de Windows sobrescribe el espacio libre para evitar la recuperación de datos."
  },
  "MD102-DEV-021": {
   "question": "Los usuarios necesitan derechos de administrador temporales para scripts aprobados sin cambios de grupo local. ¿Qué función Intune se ajusta?",
@@ -549,7 +549,7 @@
   "optionB": "Windows LAPS",
   "optionC": "Remote Help",
   "optionD": "Control de aplicaciones para empresas",
-  "explanation": "Endpoint Privilege Management permite a los usuarios estándar elevar temporalmente los programas aprobados."
+  "explanation": "Endpoint Privilege Management permite a usuarios estándar elevar temporalmente los privilegios de programas aprobados."
  },
  "MD102-DEV-022": {
   "question": "¿Qué le pasa a una cuenta de usuario de Windows cuando Intune invoca doWipePersistUserData?",
@@ -560,16 +560,16 @@
   "explanation": "La opción de datos de usuario persistente mantiene la cuenta asociada y la inscripción Intune a través del reseteo."
  },
  "MD102-DEV-023": {
-  "question": "Durante la preparación del dispositivo Autopilot, ¿qué configuraciones pueden ofrecer OOBE?",
+  "question": "Durante la preparación de dispositivos de Autopilot, ¿qué configuraciones puede entregar OOBE?",
   "optionA": "Ajustes basados en el usuario",
-  "optionB": "Tanto el dispositivo como la configuración del usuario",
+  "optionB": "Configuración basada en dispositivos y usuarios",
   "optionC": "Ajustes basados en dispositivos",
   "optionD": "Configuración del operador de inscripción",
   "explanation": "La preparación de dispositivos Autopilot ofrece configuraciones basadas en dispositivos durante OOBE."
  },
  "MD102-DEV-024": {
   "question": "Un equipo quiere eliminar una política de provisión asignada de Windows 365. ¿Qué condición permite la eliminación?",
-  "optionA": "No quedan períodos de sesiones",
+  "optionA": "No queda ninguna sesión",
   "optionB": "No hay actualizaciones de imagen pendientes",
   "optionC": "No hay alertas activas",
   "optionD": "No quedan asignaciones",
@@ -586,18 +586,18 @@
  "MD102-DEV-026": {
   "question": "Un PC de Windows recibe su perfil SCEP. ¿Qué componente crea la solicitud de firma de certificados?",
   "optionA": "Issuing CA",
-  "optionB": "Punto final inscrito",
+  "optionB": "Dispositivo inscrito",
   "optionC": "Servicio de validación SCEP",
   "optionD": "Autoridad de registro",
-  "explanation": "El dispositivo crea una solicitud de firma y el servicio de validación de Cloud PKI la comprueba contra el desafío SCEP."
+  "explanation": "El dispositivo crea una solicitud de firma y el servicio de validación de Cloud PKI la comprueba mediante el desafío SCEP."
  },
  "MD102-DEV-027": {
-  "question": "Un quiosco compartido se convierte en un PC de empleado después de auto-desplegamiento. ¿Cómo debe configurar el usuario primario desaparecido?",
-  "optionA": "Iniciar un sincronización Company Portal",
+  "question": "Un quiosco compartido se convierte en el equipo de un empleado tras la implementación automática. ¿Cómo debe asignar TI el usuario principal que falta?",
+  "optionA": "Iniciar una sincronización de Company Portal",
   "optionB": "Refrescar el grupo de dispositivo",
   "optionC": "Asignar el usuario en Intune",
-  "optionD": "Que el empleado firme dos veces",
-  "explanation": "El modo de auto-desplegamiento no selecciona automáticamente al usuario. Un administrador puede asignar uno después de la provisión."
+  "optionD": "Hacer que el empleado inicie sesión dos veces",
+  "explanation": "El modo de implementación automática no selecciona un usuario de forma automática. Un administrador puede asignar uno tras el aprovisionamiento."
  },
  "MD102-DEV-028": {
   "question": "Una tableta inscrita en Intune necesita Cloud PKI. ¿Qué tipo de perfil debe soportar?",
@@ -612,24 +612,24 @@
   "optionA": "Elevación",
   "optionB": "Chat",
   "optionC": "Ver pantalla",
-  "optionD": "Registro remoto",
-  "explanation": "Los impulsos administrativos requieren el permiso de elevación, incluso cuando el intercambio de pantalla ya está activo."
+  "optionD": "Inicio de sesión remoto",
+  "explanation": "Las solicitudes de credenciales administrativas requieren el permiso de elevación, incluso cuando ya se comparte la pantalla."
  },
  "MD102-DEV-030": {
-  "question": "Un técnico deshabilita Sólo falla aplicaciones seleccionadas de bloqueo durante la pre-provisionación. ¿Cuándo se intentan aplicaciones de bloqueo?",
-  "optionA": "Durante la instalación de técnicos",
-  "optionB": "Al principio inscribirse después de la resealización",
-  "optionC": "Antes de resealizar después de la configuración",
-  "optionD": "Durante la primera actualización de la exploración",
-  "explanation": "Con el bloqueo seleccionado de aplicaciones deshabilitadas, el flujo técnico pre-provisionante deja aplicaciones de bloqueo hasta el inicio del usuario."
+  "question": "Un técnico desactiva Only fail selected blocking apps durante el aprovisionamiento previo. ¿Cuándo se intenta instalar las aplicaciones que no bloquean la configuración?",
+  "optionA": "Durante la configuración del técnico",
+  "optionB": "En el primer inicio de sesión después de volver a sellar el dispositivo",
+  "optionC": "Antes de volver a sellar el dispositivo, después de configurar",
+  "optionD": "Durante la primera búsqueda de actualizaciones",
+  "explanation": "Con Only fail selected blocking apps desactivado, el flujo del técnico de aprovisionamiento previo deja las aplicaciones que no bloquean hasta que el usuario inicia sesión."
  },
  "MD102-DEV-031": {
-  "question": "Una utilidad aprobada necesita acceso a caminos específicos para perfiles. ¿Qué regla EPM debería usar la TI?",
+  "question": "Una utilidad aprobada necesita acceso a rutas específicas del perfil del usuario. ¿Qué regla de EPM debe usar TI?",
   "optionA": "Elevar automáticamente",
   "optionB": "Consultar confirmación del usuario",
   "optionC": "Elevar como Usuario actual",
-  "optionD": "Consultar la aprobación de apoyo",
-  "explanation": "Elevar como Usuario actual se ejecuta en el propio contexto del empleado para que la utilidad pueda leer caminos específicos del perfil."
+  "optionD": "Requerir aprobación de soporte",
+  "explanation": "Elevate as Current User se ejecuta en el contexto del propio empleado, de modo que la utilidad pueda leer rutas específicas de su perfil."
  },
  "MD102-DEV-032": {
   "question": "Un teléfono personal utiliza MAM sin inscripciones. ¿Qué tipo de filtro de asignación intune encaja?",
@@ -637,7 +637,7 @@
   "optionB": "Restricciones de la plataforma de inscripción",
   "optionC": "Identificadores de dispositivo corporativo",
   "optionD": "Aplicaciones administradas",
-  "explanation": "Utilice un filtro de aplicaciones gestionadas para apuntar dispositivos personales no gestionados sin inscripciones inmunes."
+  "explanation": "Usa un filtro de aplicaciones administradas para dirigirte a dispositivos personales no administrados que no están inscritos en Intune."
  },
  "MD102-DEV-033": {
   "question": "Ambos métodos Autopilot están configurados. ¿Qué funciona en un PC registrado ya asociado con el inquilino?",
@@ -650,18 +650,18 @@
  "MD102-DEV-034": {
   "question": "Los usuarios deben solicitar la aprobación de la mesa de ayuda antes de elevar una aplicación. ¿Qué regla de EPM se ajusta?",
   "optionA": "Usuario confirmado",
-  "optionB": "Apoyo aprobado",
+  "optionB": "Aprobada por soporte",
   "optionC": "Automático",
   "optionD": "Elevar como Usuario actual",
-  "explanation": "Las reglas de soporte aprobadas de EPM requieren una solicitud del usuario final."
+  "explanation": "Las reglas de EPM aprobadas por soporte requieren una solicitud del usuario final."
  },
  "MD102-DEV-035": {
   "question": "Un técnico añade una herramienta a la lista de bloqueo ESP sin asignarla. ¿Qué más lo hace un requisito de configuración?",
   "optionA": "Asignarlo como esté disponible",
   "optionB": "Establecer un tiempo ESP más largo",
-  "optionC": "Asignarlo según sea necesario",
+  "optionC": "Asignarla como obligatoria",
   "optionD": "Hacer que el técnico su propietario",
-  "explanation": "Los bloques de lista seleccionados en las aplicaciones necesarias asignadas al usuario o dispositivo. La selección por sí sola es insuficiente."
+  "explanation": "La lista seleccionada bloquea la configuración hasta que se instalan las aplicaciones obligatorias asignadas al usuario o dispositivo. Seleccionarlas no es suficiente."
  },
  "MD102-DEV-036": {
   "question": "Utiliza el Autopilot clásico para quioscos. ¿Qué alcance también puede usar la preparación del dispositivo?",
@@ -669,11 +669,11 @@
   "optionB": "Inquilinos separados exclusivamente",
   "optionC": "Ediciónes separadas de Windows exclusivamente",
   "optionD": "Otros PCs en el mismo inquilino",
-  "explanation": "Las dos soluciones Autopilot pueden coexistir en una organización pero un dispositivo funciona sólo una."
+  "explanation": "Las dos soluciones Autopilot pueden coexistir en una misma organización, pero un dispositivo solo ejecuta una."
  },
  "MD102-DEV-037": {
   "question": "¿Qué identidad debe ser el dueño del grupo de seguridad del dispositivo para una política de preparación del dispositivo Autopilot?",
-  "optionA": "Cliente de provisión intune",
+  "optionA": "Intune Provisioning Client",
   "optionB": "Administrador de inscripción de dispositivos",
   "optionC": "Operador de despliegue Autopilot",
   "optionD": "Extensión de administración de Intune",
@@ -683,28 +683,28 @@
   "question": "Una empresa quiere una autoridad emisora de nube bajo su raíz privada existente. ¿Qué opción de Cloud PKI encaja?",
   "optionA": "Nueva raíz de la nube",
   "optionB": "Trae tu propia CA",
-  "optionC": "Expediente independiente",
+  "optionC": "Emisor independiente",
   "optionD": "Conector de certificados",
-  "explanation": "Traiga sus propias cadenas de CA a Cloud PKI emitiendo CA a una raíz privada existente."
+  "explanation": "Bring your own CA encadena una CA emisora de Cloud PKI a una raíz privada existente."
  },
  "MD102-DEV-039": {
   "question": "Un nuevo inquilino tiene una raíz y emisor Cloud PKI. ¿Qué perfiles deben preceder a los perfiles del dispositivo SCEP?",
   "optionA": "Confianza para el emisor solo",
   "optionB": "Confianza por la raíz sola",
-  "optionC": "Perfiles de confianza para CAs",
+  "optionC": "Perfiles de confianza para ambas CA",
   "optionD": "Perfiles VPN para ambos CAs",
   "explanation": "Después de crear las autoridades de la nube, asigne perfiles de confianza antes de perfiles de SCEP específicos para plataformas."
  },
  "MD102-DEV-040": {
-  "question": "IT limpia un iPad corporativo con un eSIM usando defectos. ¿Qué pasa con su plan celular?",
+  "question": "TI borra un iPad corporativo con una eSIM usando los valores predeterminados. ¿Qué ocurre con su plan de datos móviles?",
   "optionA": "Se transfiere al usuario",
   "optionB": "Se elimina",
   "optionC": "Se detiene hasta la inscripción",
   "optionD": "Se mantiene en el dispositivo",
-  "explanation": "Por defecto una toallita Intune conserva el plan de datos celulares en dispositivos iOS y iPadOS eSIM."
+  "explanation": "De forma predeterminada, el borrado de Intune conserva el plan de datos móviles en dispositivos iOS y iPadOS con eSIM."
  },
  "MD102-DEV-041": {
-  "question": "Un quiosco físico tiene TPM 2.0. ¿Qué más debe el soporte de chip para auto-desplegamiento Autopilot?",
+  "question": "Un quiosco físico tiene TPM 2.0. ¿Qué más debe admitir el chip para la implementación automática de Autopilot?",
   "optionA": "Atestiguación de dispositivos",
   "optionB": "Entrada de inicio PIN",
   "optionC": "Almacenamiento clave de inicio",
@@ -717,46 +717,46 @@
   "optionB": "Perfil SCEP de dispositivo",
   "optionC": "Creación de certificados locales",
   "optionD": "Inscripción manual de certificados",
-  "explanation": "Enrollment Status Page rastrea la instalación de perfiles SCEP con dispositivo."
+  "explanation": "La página de estado de inscripción supervisa la instalación de perfiles SCEP dirigidos a dispositivos."
  },
  "MD102-DEV-043": {
-  "question": "Una revisión de seguridad encuentra EPM usando una cuenta virtual. ¿De qué se trata este aislato de acciones elevadas?",
-  "optionA": "El dispositivo es TPM",
+  "question": "Una revisión de seguridad detecta que EPM utiliza una cuenta virtual. ¿De qué aísla las acciones con privilegios elevados?",
+  "optionA": "Del TPM del dispositivo",
   "optionB": "La red gestionada",
   "optionC": "Perfil del usuario",
   "optionD": "El editor del ejecutable",
-  "explanation": "La mayoría de los tipos de elevación de EPM separan el proceso del perfil del usuario firmado utilizando una identidad virtual."
+  "explanation": "La mayoría de los tipos de elevación de EPM separan el proceso del perfil del usuario que ha iniciado sesión utilizando una identidad virtual."
  },
  "MD102-DEV-044": {
-  "question": "Un técnico de Remote Help debe introducir credenciales en un Windows UAC instrucción. ¿Qué permiso permite eso?",
+  "question": "Un técnico de Remote Help debe introducir credenciales en una solicitud de UAC de Windows. ¿Qué permiso lo permite?",
   "optionA": "Ver pantalla",
   "optionB": "Tome el control completo",
-  "optionC": "Control no utilizado",
+  "optionC": "Control desatendido",
   "optionD": "Elevación",
-  "explanation": "La elevación Remote Help permite a los ayudantes introducir credenciales UAC en el dispositivo del accionador."
+  "explanation": "La elevación de Remote Help permite que el técnico introduzca credenciales de UAC en el dispositivo de la persona que lo comparte."
  },
  "MD102-DEV-045": {
-  "question": "Dos políticas de provisión apuntan a un usuario de Windows 365 Enterprise. ¿Cuál es el honor del servicio?",
+  "question": "Dos directivas de aprovisionamiento se aplican a un usuario de Windows 365 Enterprise. ¿Cuál utiliza el servicio?",
   "optionA": "Primera política asignada",
   "optionB": "Política más reciente asignada",
   "optionC": "Política con la imagen más nueva",
   "optionD": "Política editada recientemente",
-  "explanation": "Windows 365 Enterprise honra la primera política de provisión asignada cuando varios apuntan a un usuario."
+  "explanation": "Windows 365 Enterprise utiliza la primera directiva de aprovisionamiento asignada cuando varias se aplican a un usuario."
  },
  "MD102-DEV-046": {
   "question": "Un instalador de confianza lanza programas adicionales. ¿Qué control EPM rige lo que sus subprocesos pueden hacer?",
   "optionA": "Verificación de editores",
-  "optionB": "Comportamiento del proceso infantil",
+  "optionB": "Comportamiento de los procesos secundarios",
   "optionC": "Alcance de presentación de informes sobre la elevación",
-  "optionD": "Camino de archivo que coincide",
-  "explanation": "Los controles del proceso infantil EPM rigen los procesos iniciados por aplicaciones elevadas."
+  "optionD": "Coincidencia de ruta de acceso al archivo",
+  "explanation": "Los controles de procesos secundarios de EPM rigen los procesos iniciados por aplicaciones con privilegios elevados."
  },
  "MD102-DEV-047": {
-  "question": "IT limpia un PC pero mantiene la inscripción y el usuario asociado. ¿Qué pasa con las políticas MDM existentes?",
-  "optionA": "Retenido junto con la inscripción",
-  "optionB": "Retirado junto con la inscripción",
-  "optionC": "Retirada mientras se mantiene la inscripción",
-  "optionD": "Retenido después de los fines de inscripción",
+  "question": "TI borra un equipo pero conserva la inscripción y el usuario asociado. ¿Qué ocurre con las directivas de MDM existentes?",
+  "optionA": "Se conservan junto con la inscripción",
+  "optionB": "Se eliminan junto con la inscripción",
+  "optionC": "Se eliminan mientras se mantiene la inscripción",
+  "optionD": "Se conservan después de finalizar la inscripción",
   "explanation": "La opción de borrado de Windows que conserva la inscripción elimina las políticas MDM pero mantiene la inscripción Intune."
  },
  "MD102-DEV-048": {
@@ -764,8 +764,8 @@
   "optionA": "Cuenta de usuario local",
   "optionB": "Cuenta de usuario Entra",
   "optionC": "Usuario de dominio asignado",
-  "optionD": "Logos Auto",
-  "explanation": "El logo Auto permite a los clientes utilizar un kiosco de Windows de aplicación única pública sin iniciar sesión."
+  "optionD": "Inicio de sesión automático",
+  "explanation": "El inicio de sesión automático permite utilizar un quiosco público de Windows de una sola aplicación sin iniciar sesión."
  },
  "MD102-DEV-049": {
   "question": "Una política de EPM especifica el Usuario confirmado. ¿Qué comando debe seleccionar el personal para iniciar el programa?",
@@ -773,47 +773,47 @@
   "optionB": "Corre como administrador",
   "optionC": "Corre como usuario diferente",
   "optionD": "Abierto con PowerShell",
-  "explanation": "El usuario confirmó la elevación EPM comienza con Ejecutar con acceso elevado en el menú contextual."
+  "explanation": "La elevación de EPM con confirmación del usuario comienza al elegir Ejecutar con privilegios elevados en el menú contextual."
  },
  "MD102-DEV-050": {
   "question": "Sólo una aplicación necesaria debe terminar antes de que los usuarios lleguen al escritorio. ¿Qué opción de bloqueo ESP encaja?",
-  "optionA": "Todas las solicitudes asignadas",
+  "optionA": "Todas las aplicaciones asignadas",
   "optionB": "Seleccionado, listando esa aplicación",
   "optionC": "Seleccionado, listando otras aplicaciones",
   "optionD": "No bloquee usuarios",
   "explanation": "Una lista de bloqueo seleccionada limita las aplicaciones necesarias para terminar el ESP a las aplicaciones asignadas en esa lista."
  },
  "MD102-DEV-051": {
-  "question": "Un técnico se muestra en forma remota a una empresa Windows PC a través de Remote Help sin asistencia. ¿Qué se abre?",
+  "question": "Un técnico inicia sesión de forma remota en un equipo Windows corporativo mediante Remote Help desatendido. ¿Qué se abre?",
   "optionA": "Una vista del escritorio activo",
   "optionB": "Una sesión de control compartida",
   "optionC": "Una sesión independiente autenticada",
   "optionD": "Un aviso de inicio de sesión de consola local",
-  "explanation": "El registro remoto no deseado abre una sesión separada en un dispositivo de Windows corporativo."
+  "explanation": "El inicio de sesión remoto desatendido abre una sesión independiente en un dispositivo Windows corporativo."
  },
  "MD102-DEV-052": {
-  "question": "El personal necesita ser miembro de dominio local y la identidad Entra durante Autopilot. ¿Qué tipo de unión encaja?",
-  "optionA": "Microsoft Entrar",
+  "question": "El personal necesita pertenecer a un dominio local y tener identidad de Entra durante Autopilot iniciado por el usuario. ¿Qué tipo de unión es adecuado?",
+  "optionA": "Unión a Microsoft Entra",
   "optionB": "Registro del dispositivo Entra",
   "optionC": "Unión únicamente a un dominio de AD",
-  "optionD": "Microsoft Entra híbrido",
-  "explanation": "Autopilot impulsado por el usuario es compatible con unir un dominio AD en el local y Entra ID juntos."
+  "optionD": "Unión híbrida a Microsoft Entra",
+  "explanation": "Autopilot iniciado por el usuario admite la unión simultánea a un dominio AD local y Microsoft Entra ID."
  },
  "MD102-DEV-053": {
-  "question": "¿Qué host hace el híbrido impulsado por el usuario Autopilot normalmente ping para comprobar la conectividad de dominio?",
+  "question": "¿A qué host envía normalmente un ping Autopilot híbrido iniciado por el usuario para comprobar la conectividad con el dominio?",
   "optionA": "Un controlador de dominio en locales",
   "optionB": "El servidor Intune Connector",
   "optionC": "Un proxy de federación",
   "optionD": "La puerta de inscripción",
-  "explanation": "El control de conectividad se fija en un controlador de dominio. Un despliegue VPN puede saltarse ese cheque."
+  "explanation": "La comprobación de conectividad envía un ping a un controlador de dominio. Una implementación con VPN puede omitir esa comprobación."
  },
  "MD102-DEV-054": {
-  "question": "Debe borrar un plan de datos de eSIM durante una toallita de iPhone. ¿Qué debe hacer el administrador?",
+  "question": "TI debe eliminar el plan de datos eSIM durante el borrado de un iPhone. ¿Qué debe hacer el administrador?",
   "optionA": "Seleccione la eliminación del perfil de usuario",
   "optionB": "Seleccione la eliminación del plan de datos",
   "optionC": "Mantenga las opciones de borrado predeterminado",
   "optionD": "Eliminar el perfil de inscripción",
-  "explanation": "La toallita estándar preserva el plan eSIM del iPhone. La opción de eliminación separada lo elimina."
+  "explanation": "El borrado estándar conserva el plan eSIM del iPhone. La opción de eliminación independiente lo borra."
  },
  "MD102-DEV-055": {
   "question": "Un cliente de Cloud PKI presenta su CSR y desafío. ¿Qué los verifica uno contra otro?",
@@ -821,7 +821,7 @@
   "optionB": "Autoridad de certificación de raíz",
   "optionC": "Servicio de validación SCEP",
   "optionD": "Extensión de administración de Intune",
-  "explanation": "El cliente genera la solicitud. Cloud PKI valida el desafío a través de su servicio de validación SCEP."
+  "explanation": "El cliente genera la solicitud. Cloud PKI la valida frente al desafío mediante su servicio de validación SCEP."
  },
  "MD102-DEV-056": {
   "question": "Intune evita la eliminación de una política de provisión de Windows 365. ¿Qué debe eliminar la TI primero?",
@@ -848,68 +848,68 @@
   "explanation": "Las reglas intunes de cortafuegos con rangos de puertos requieren TCP o UDP."
  },
  "MD102-SEC-003": {
-  "question": "Dos políticas de ASR entran en conflicto en un entorno y cada una añade ajustes únicos. ¿Qué llega al dispositivo después de fusionarse?",
+  "question": "Dos directivas de ASR entran en conflicto en un parámetro y cada una añade parámetros exclusivos. ¿Qué llega al dispositivo después de combinarlas?",
   "optionA": "Sólo los ajustes comunes a ambos",
   "optionB": "Todo en la nueva política",
-  "optionC": "Todos los entornos que no son conflictivos",
+  "optionC": "Toda la configuración que no esté en conflicto",
   "optionD": "Nada de ninguna política",
-  "explanation": "Los conflictos entre las políticas de ASR sólo retienen los entornos conflictivos durante la fusión de políticas."
+  "explanation": "Los conflictos entre directivas de ASR impiden aplicar únicamente los parámetros en conflicto durante la combinación de las directivas."
  },
  "MD102-SEC-004": {
-  "question": "Dos políticas aplicables Defender excluyen diferentes caminos de archivo. ¿Qué exclusiones impone Intune?",
-  "optionA": "Camino más nuevo",
-  "optionB": "Camino más específico",
-  "optionC": "Senderos comunes sólo",
-  "optionD": "Ambos caminos",
-  "explanation": "Intune fusiona la ruta de archivo Defender excluye de las políticas aplicables."
+  "question": "Dos directivas de Defender aplicables excluyen rutas de archivo diferentes. ¿Qué exclusiones aplica Intune?",
+  "optionA": "Ruta más reciente",
+  "optionB": "Ruta más específica",
+  "optionC": "Solo rutas comunes",
+  "optionD": "Ambas rutas",
+  "explanation": "Intune combina las exclusiones de rutas de archivo de Defender de las directivas aplicables."
  },
  "MD102-SEC-005": {
   "question": "Un administrador necesita los últimos controles de base manteniendo un perfil existente. ¿Qué acción encaja?",
   "optionA": "Cambiar la versión de perfil",
-  "optionB": "Rehabilitación de las asignaciones de políticas",
-  "optionC": "Cierra el perfil antiguo",
+  "optionB": "Actualizar las asignaciones de directivas",
+  "optionC": "Clonar el perfil anterior",
   "optionD": "Renombrar la base de referencia",
   "explanation": "Actualizar un perfil existente a una versión de referencia de seguridad más nueva no requiere crear otro perfil."
  },
  "MD102-SEC-006": {
-  "question": "Una actualización de funciones de rebote falla a través de un anillo de actualización. ¿Qué método de instalación lo explica?",
-  "optionA": "Evolución gradual",
+  "question": "Falla la reversión de una actualización de características mediante un anillo de actualización. ¿Qué método de instalación lo explica?",
+  "optionA": "Implementación gradual",
   "optionB": "Paquete de habilitación",
-  "optionC": "Descarga de fondos",
+  "optionC": "Descarga en segundo plano",
   "optionD": "Entrega de pares locales",
-  "explanation": "El desinstalamiento de anillo falla para una actualización de características aplicada a través de un paquete de habilitación."
+  "explanation": "La desinstalación mediante un anillo falla para una actualización de características aplicada mediante un paquete de habilitación."
  },
  "MD102-SEC-007": {
-  "question": "Quiere vincular una guía interna de actualización de una política de actualización declarativa de iOS. ¿Qué ajuste cabe?",
+  "question": "TI quiere enlazar una guía interna de actualización desde una directiva declarativa de actualizaciones de iOS. ¿Qué parámetro es adecuado?",
   "optionA": "Soporte de perfil de inscripción URL",
   "optionB": "Company Portal privacidad URL",
   "optionC": "URL de detalles de la actualización de software",
-  "optionD": "Actualizar la dirección del servidor",
+  "optionD": "Dirección del servidor de actualizaciones",
   "explanation": "En una política de actualización declarativa Apple, Software Update Details URL vincula a los usuarios a una página con información sobre la publicación."
  },
  "MD102-SEC-008": {
   "question": "Una flota de Windows tiene habilitado la rotación BitLocker impulsada por el cliente. ¿Dónde debe Intune respaldar la información de recuperación para la rotación remota?",
   "optionA": "Una unidad de recuperación local",
   "optionB": "Administrador de credenciales de Windows",
-  "optionC": "Una cuota de archivo de red",
+  "optionC": "Un recurso compartido de archivos de red",
   "optionD": "Microsoft Entra ID",
   "explanation": "La rotación remota necesita información de recuperación guardada en Entra ID y la política de rotación."
  },
  "MD102-SEC-009": {
-  "question": "Una línea de referencia requiere un PIN al inicio. ¿Qué impide que BitLocker pueda permitir silenciosamente?",
+  "question": "Una línea base exige un PIN al inicio. ¿Qué impide que BitLocker se habilite de forma silenciosa?",
   "optionA": "Interacción del usuario",
-  "optionB": "Recuperación clave escrow",
-  "optionC": "Apoyo TPM",
+  "optionB": "Custodia de claves de recuperación",
+  "optionC": "Compatibilidad con TPM",
   "optionD": "Rotación de contraseña",
   "explanation": "Un PIN de arranque requerido bloquea la encriptación silenciosa de BitLocker."
  },
  "MD102-SEC-010": {
   "question": "Un cliente debe limitar el acceso al almacenamiento USB a través de Intune. ¿Qué perfil de reducción de superficie de ataque encaja?",
-  "optionA": "Protección de los explosivos",
+  "optionA": "Protección contra vulnerabilidades (Exploit Protection)",
   "optionB": "Control de dispositivos",
   "optionC": "Aislamiento de aplicaciones y navegadores",
   "optionD": "Reglas de reducción de la superficie expuesta a ataques",
-  "explanation": "El perfil Control de Dispositivos restringe el uso extraíble de los medios."
+  "explanation": "El perfil Control de dispositivos restringe el uso de medios extraíbles."
  },
  "MD102-SEC-011": {
   "question": "Un teléfono no matriculado necesita acceso de Outlook basado en el riesgo Defender. ¿Qué política Intune puede hacer cumplir esto?",
@@ -922,18 +922,18 @@
  "MD102-SEC-012": {
   "question": "¿Qué modo firmware requiere un PC Windows 11 para el despliegue silencioso de BitLocker?",
   "optionA": "BIOS heredado",
-  "optionB": "UEFI con bota heredada",
+  "optionB": "UEFI con arranque heredado",
   "optionC": "Modo de compatibilidad",
   "optionD": "UEFI nativo",
-  "explanation": "El cifrado silencioso requiere UEFI nativo además de un TPM compatible y un entorno de recuperación de trabajo."
+  "explanation": "El cifrado silencioso requiere UEFI nativo, además de un TPM compatible y un entorno de recuperación operativo."
  },
  "MD102-SEC-013": {
   "question": "Intune asigna la actualización declarativa a un iPhone. ¿Cómo afecta esa asignación a las acciones de actualización automática?",
-  "optionA": "Sobrevalora las acciones automáticas",
+  "optionA": "Anula las acciones automáticas",
   "optionB": "Conserva las acciones automáticas",
   "optionC": "Espera el consentimiento del usuario",
   "optionD": "Sigue lo que fue editado por última vez",
-  "explanation": "La actualización de Apple anula las acciones de actualización automática del software."
+  "explanation": "La aplicación obligatoria de actualizaciones de Apple anula las acciones automáticas de actualización de software."
  },
  "MD102-SEC-014": {
   "question": "Una política de actualización de características determina el momento de la puesta en marcha. ¿Qué aplazamiento del anillo evita agregar otro retraso?",
@@ -944,36 +944,36 @@
   "explanation": "Un aplazamiento de anillo de cero días evita retrasar las liberaciones controladas por una política de actualización de características."
  },
  "MD102-SEC-015": {
-  "question": "Esto permite el traversal de borde en una regla de cortafuegos Intune. ¿Qué dirección debe especificar la regla?",
-  "optionA": "Tráfico fuera de fronteras",
+  "question": "TI habilita el tránsito perimetral (edge traversal) en una regla de firewall de Intune. ¿Qué dirección debe especificar la regla?",
+  "optionA": "Tráfico saliente",
   "optionB": "Ambas direcciones",
-  "optionC": "Tráfico abundante",
+  "optionC": "Tráfico entrante",
   "optionD": "Dirección heredada del perfil",
-  "explanation": "Una regla de cortafuegos con traversal de borde habilitado debe apuntar el tráfico de entrada."
+  "explanation": "Una regla de firewall con tránsito perimetral habilitado debe aplicarse al tráfico entrante."
  },
  "MD102-SEC-016": {
-  "question": "Una flota Entra se unió a Windows 11 respalda las claves de recuperación BitLocker a Entra. ¿Qué política adicional permite la rotación remota?",
+  "question": "Una flota de Windows 11 unida a Entra hace copias de las claves de recuperación de BitLocker en Entra. ¿Qué directiva adicional habilita la rotación remota?",
   "optionA": "Rotación de contraseñas de administración local programada",
   "optionB": "Autenticación de inicios utilizando TPM",
   "optionC": "Cambios de PIN impulsados por el usuario",
   "optionD": "Rotación de contraseña de recuperación impulsada por el cliente",
-  "explanation": "La rotación de teclas BitLocker remota requiere la rotación de contraseña de recuperación y guardar información de recuperación a Entra ID."
+  "explanation": "La rotación remota de claves de BitLocker requiere habilitar la rotación de contraseña de recuperación y guardar la información de recuperación en Entra ID."
  },
  "MD102-SEC-017": {
-  "question": "TI necesita a bordo puntos finales a través de Intune. ¿Qué paso de integración Defender viene primero?",
+  "question": "TI necesita incorporar dispositivos a Defender mediante Intune. ¿Qué paso de integración de Defender se realiza primero?",
   "optionA": "Conectar los dos servicios",
-  "optionB": "Dispositivos no compatibles con bloques",
+  "optionB": "Bloquear dispositivos no conformes",
   "optionC": "Establecer el corte de riesgo",
   "optionD": "Resultado de cumplimiento del dispositivo de revisión",
-  "explanation": "Establecer la conexión de servicio Intune y Defender antes de la entrada de dispositivos y la aplicación de riesgos."
+  "explanation": "Establece la conexión entre los servicios de Intune y Defender antes de incorporar dispositivos y aplicar requisitos de riesgo."
  },
  "MD102-SEC-018": {
-  "question": "Un PC moderno Standby permite a BitLocker silenciosamente con ajustes predeterminados de cifrado. ¿Qué se cifra inicialmente?",
+  "question": "Un equipo compatible con Modern Standby habilita BitLocker silenciosamente con la configuración de cifrado predeterminada. ¿Qué se cifra al principio?",
   "optionA": "Todo el volumen del sistema operativo",
   "optionB": "Espacio de disco usado",
   "optionC": "Archivos de sistema solo",
   "optionD": "Espacio libre solo",
-  "explanation": "Silent BitLocker predetermina el cifrado del espacio usado en dispositivos de soporte moderno y el cifrado completo del disco en otros dispositivos."
+  "explanation": "BitLocker silencioso cifra de forma predeterminada el espacio utilizado en dispositivos Modern Standby y todo el disco en los demás dispositivos."
  },
  "MD102-SEC-019": {
   "question": "IT designa la extensión de gestión como instalador gestionado. ¿Qué software recibe su etiqueta de confianza?",
@@ -981,15 +981,15 @@
   "optionB": "Descargas del navegador más adelante",
   "optionC": "Despliegues posteriores Intune",
   "optionD": "Instalaciones existentes de tiendas",
-  "explanation": "Configuración Intune Management Extension como aplicaciones de etiquetas de instalación gestionadas posteriormente implementadas a través de Intune."
+  "explanation": "Configurar Intune Management Extension como instalador administrado etiqueta las aplicaciones implementadas posteriormente mediante Intune."
  },
  "MD102-SEC-020": {
-  "question": "Un anillo desinstala una fijación de calidad. ¿Cuándo Windows lo reinstala si todavía se aplica?",
-  "optionA": "Una vez que empieza el rodback",
+  "question": "Un anillo desinstala una actualización de calidad. ¿Cuándo vuelve a instalarla Windows si sigue siendo aplicable?",
+  "optionA": "En cuanto comienza la reversión",
   "optionB": "Después del siguiente reinicio",
-  "optionC": "En el siguiente registro de usuario",
+  "optionC": "En el siguiente inicio de sesión",
   "optionD": "Una vez que la pausa expira",
-  "explanation": "Windows reinstala una actualización de reverso redondeado después de que la pausa expira si el dispositivo todavía lo necesita."
+  "explanation": "Windows vuelve a instalar una actualización revertida después de que expire la pausa si el dispositivo todavía la necesita."
  },
  "MD102-SEC-021": {
   "question": "Una versión de referencia de seguridad está superada. ¿Qué cambios siguen disponibles en su perfil antiguo?",
@@ -1005,7 +1005,7 @@
   "optionB": "35 días",
   "optionC": "42 días",
   "optionD": "21 días",
-  "explanation": "Actualizar las pausas del anillo caducan automáticamente después de un máximo de 35 días."
+  "explanation": "Las pausas del anillo de actualización caducan automáticamente después de un máximo de 35 días."
  },
  "MD102-SEC-023": {
   "question": "Dos perfiles de firewall intune permiten diferentes aplicaciones sin reglas conflictivas. ¿Qué tráfico pasa bajo estas reglas?",
@@ -1032,20 +1032,20 @@
   "explanation": "Descargas de modo simple sin servicios de nube Delivery Optimization o caché de pares."
  },
  "MD102-SEC-026": {
-  "question": "IT quiere controlar lo que Windows libera una flota recibe. ¿Qué política Intune selecciona directamente?",
+  "question": "TI quiere controlar qué versión de Windows recibe una flota de dispositivos. ¿Qué directiva de Intune la selecciona directamente?",
   "optionA": "Actualizaciones de calidad",
-  "optionB": "Actualizaciones de la función",
-  "optionC": "Actualizaciones del conductor",
+  "optionB": "Actualizaciones de características",
+  "optionC": "Actualizaciones de controladores",
   "optionD": "Optimización de distribución",
-  "explanation": "Una política de actualización de características controla la versión de Windows ofrecida mientras que la configuración de anillo influencia reinicia."
+  "explanation": "Una directiva de actualización de características controla qué versión de Windows se ofrece, mientras que los parámetros de anillo influyen en los reinicios."
  },
  "MD102-SEC-027": {
-  "question": "Un piloto de despliegue se mantiene después de aplicar una base de seguridad. ¿Qué requisito de arranque bloquea BitLocker silencioso?",
+  "question": "Una implementación piloto se detiene tras aplicar una línea base de seguridad. ¿Qué requisito de inicio bloquea el cifrado silencioso de BitLocker?",
   "optionA": "TPM sin PIN",
-  "optionB": "Bota de la UEFI nativa",
+  "optionB": "Arranque UEFI nativo",
   "optionC": "TPM con PIN obligatorio",
   "optionD": "Preparación del dispositivo TPM",
-  "explanation": "Un preboot requerido PIN necesita entrada de usuario. Microsoft identifica los requisitos de base PIN como bloqueador para BitLocker silencioso."
+  "explanation": "Un PIN obligatorio previo al arranque requiere intervención del usuario. Microsoft identifica los requisitos de PIN de la línea base como un impedimento para cifrar BitLocker silenciosamente."
  },
  "MD102-SEC-028": {
   "question": "El equipo de TI elimina de Intune un equipo unido a Entra y protegido con BitLocker. ¿Qué ocurre con la protección del sistema operativo después de la sincronización?",
@@ -1057,19 +1057,19 @@
  },
  "MD102-SEC-029": {
   "question": "Un administrador debe aplicar una mitigación a un programa vulnerable. ¿Qué perfil de ASR apunta a ese nivel?",
-  "optionA": "Protección de los explosivos",
+  "optionA": "Protección contra vulnerabilidades (Exploit Protection)",
   "optionB": "Control de dispositivos",
   "optionC": "Protección web",
   "optionD": "Aislamiento de aplicaciones y navegadores",
-  "explanation": "La protección de los gastos puede aplicar las atenuaciones a una aplicación individual o al sistema operativo."
+  "explanation": "Exploit Protection puede aplicar mitigaciones a una aplicación individual o al sistema operativo."
  },
  "MD102-SEC-030": {
-  "question": "Desinstala una actualización de calidad a través de un anillo. ¿Qué más hace Intune inmediatamente?",
-  "optionA": "Actualizaciones de las funciones de pausas",
-  "optionB": "Actualizaciones de calidad de pausas",
-  "optionC": "Reiniciar los aplazamientos de actualización de calidad",
-  "optionD": "Reiniciar la actualización de los aplazamientos",
-  "explanation": "Revolviendo una actualización pausa su tipo en ese anillo hasta que la pausa expira."
+  "question": "TI desinstala una actualización de calidad mediante un anillo. ¿Qué más hace Intune de inmediato?",
+  "optionA": "Pausa las actualizaciones de características",
+  "optionB": "Pausa las actualizaciones de calidad",
+  "optionC": "Restablece los aplazamientos de actualizaciones de calidad",
+  "optionD": "Restablece los aplazamientos de actualizaciones de características",
+  "explanation": "Revertir una actualización pausa ese tipo de actualización en el anillo hasta que expire la pausa."
  },
  "MD102-SEC-031": {
   "question": "Un iPhone estaba apagado en su fecha límite de actualización forzada. ¿Cuánto tiempo tiene el usuario después de encendido?",
@@ -1077,15 +1077,15 @@
   "optionB": "Cuatro horas",
   "optionC": "Una hora",
   "optionD": "Un día",
-  "explanation": "Los dispositivos de Apple se apagaron en un plazo de actualización forzado obtienen una hora de gracia después de encender."
+  "explanation": "Los dispositivos Apple que estaban apagados al llegar el plazo obligatorio de actualización reciben una hora de gracia al encenderse."
  },
  "MD102-SEC-032": {
-  "question": "Defender a bordo es completo. ¿Dónde debe TI establecer el máximo riesgo aceptable para PCs inscrito antes de ejecutar Conditional Access?",
+  "question": "La incorporación a Defender ha finalizado. ¿Dónde debe TI establecer el riesgo máximo aceptable de los equipos inscritos antes de aplicar Conditional Access?",
   "optionA": "Perfil de detección de puntos finales",
   "optionB": "Control de la sesión de Conditional Access",
   "optionC": "Política de exclusión de antivirus",
-  "optionD": "Política de cumplimiento de dispositivos intunes",
-  "explanation": "Conecta Intune a Defender for Endpoint y dispositivos a bordo antes de hacer cumplir el riesgo de cumplimiento a través de Conditional Access."
+  "optionD": "Directiva de cumplimiento de dispositivos de Intune",
+  "explanation": "Conecta Intune a Defender for Endpoint e incorpora los dispositivos antes de exigir el cumplimiento de los requisitos de riesgo mediante Conditional Access."
  },
  "MD102-SEC-033": {
   "question": "¿Qué componente actúa como instalador gestionado para etiquetar las implementaciones de Windows para la confianza de Control de aplicaciones?",
@@ -1096,15 +1096,15 @@
   "explanation": "El instalador gestionado marca aplicaciones desplegadas a través de Intune después de que se designe la extensión."
  },
  "MD102-SEC-034": {
-  "question": "Una solución de seguridad debe llegar a los portátiles selectos antes del horario regular. ¿Qué despliegue se ajusta?",
-  "optionA": "Actualización de la liberación de valores",
-  "optionB": "Actualización de calidad expedida",
-  "optionC": "Aprobación de la salida del conductor",
+  "question": "Una corrección de seguridad debe llegar a determinados portátiles antes del calendario habitual. ¿Qué implementación es adecuada?",
+  "optionA": "Actualización de versión de características",
+  "optionB": "Actualización de calidad acelerada",
+  "optionC": "Aprobación de implementación de controladores",
   "optionD": "Aplazamiento adicional del anillo",
-  "explanation": "Las políticas de expansión aceleran una actualización crítica específica o de seguridad para dispositivos específicos."
+  "explanation": "Las directivas de aceleración adelantan una actualización crítica o de seguridad concreta para los dispositivos seleccionados."
  },
  "MD102-SEC-035": {
-  "question": "Las oficinas carecen de un dominio AD común. ¿Qué valor Delivery Optimization vincula explícitamente a sus compañeros elegidos en modo de grupo?",
+  "question": "Las oficinas no comparten un dominio de AD. ¿Qué valor de Delivery Optimization vincula explícitamente a los pares seleccionados en modo de grupo?",
   "optionA": "DownloadMode",
   "optionB": "CacheHost",
   "optionC": "GroupID",
@@ -1112,12 +1112,12 @@
   "explanation": "Los administradores pueden especificar un GroupID personalizado independientemente de los dominios o sitios de AD."
  },
  "MD102-SEC-036": {
-  "question": "Un PC compartido de Windows ejecuta Control de aplicaciones para negocios. ¿En qué ámbito aplica esa política?",
+  "question": "Un equipo Windows compartido ejecuta App Control for Business. ¿En qué ámbito se aplica esa directiva?",
   "optionA": "Usuario",
   "optionB": "Sesión",
   "optionC": "Perfil de usuario",
   "optionD": "Dispositivo",
-  "explanation": "Control de aplicaciones para negocios se aplica en el alcance del dispositivo."
+  "explanation": "App Control for Business se aplica en el ámbito del dispositivo."
  },
  "MD102-APP-001": {
   "question": "Intune asigna configuración y protección de aplicaciones. ¿Con qué frecuencia las aplicaciones administradas normalmente verifican el estado de configuración?",
@@ -1128,20 +1128,20 @@
   "explanation": "Las aplicaciones administradas verifican el estado de configuración de la aplicación cada 30 minutos con protección de la aplicación y cada 720 minutos sin ella."
  },
  "MD102-APP-002": {
-  "question": "Un empleado elimina un portátil de la administración Intune. ¿Qué le pasa a las aplicaciones Win32 sin una acción de eliminación separada?",
+  "question": "Un empleado retira un portátil de la administración de Intune. ¿Qué sucede con las aplicaciones Win32 si no se ejecuta una acción de eliminación independiente?",
   "optionA": "Se desinstalan en reiniciar",
   "optionB": "Quedan instalados",
-  "optionC": "Están discapacitados",
-  "optionD": "Ellos se vuelven",
-  "explanation": "Intune no elimina automáticamente las aplicaciones instaladas de Win32 en la desinscribción."
+  "optionC": "Se deshabilitan",
+  "optionD": "Se revierten",
+  "explanation": "Intune no elimina automáticamente las aplicaciones Win32 instaladas al cancelar la inscripción."
  },
  "MD102-APP-003": {
   "question": "Una aplicación está disponible para el personal en dispositivos no inscritos. ¿Qué derecho requiere Intune para estos usuarios?",
   "optionA": "Una licencia Intune solo para dispositivos",
   "optionB": "Una licencia de Windows 365",
   "optionC": "Una licencia de usuario Intune",
-  "optionD": "An Entra asignación de rol",
-  "explanation": "Los usuarios ofrecen aplicaciones sin necesidad de inscripción deben tener licencias Intune."
+  "optionD": "Una asignación de rol de Entra",
+  "explanation": "Los usuarios a los que se ofrecen aplicaciones sin exigir inscripción deben tener licencias de Intune."
  },
  "MD102-APP-004": {
   "question": "¿Qué par de plataformas móviles no inscritas pueden utilizar Microsoft Tunnel para MAM para el acceso en locales?",
@@ -1156,19 +1156,19 @@
   "optionA": "Dispositivos matriculados solamente",
   "optionB": "Dispositivos inscritos y no inscritos",
   "optionC": "Dispositivos no inscritos solamente",
-  "optionD": "No hay dispositivos para esta intención",
-  "explanation": "Android aplicación reporte estado para Disponible con o sin inscripción requiere inscripción."
+  "optionD": "Ningún dispositivo con esta intención",
+  "explanation": "Los informes de estado de aplicaciones Android con la intención Disponible con o sin inscripción requieren inscripción."
  },
  "MD102-APP-006": {
   "question": "Un dispositivo Android necesita configuración de aplicaciones a través de su perfil de gestión. ¿Qué par de implementación califica?",
   "optionA": "Managed Google Play o web pública",
   "optionB": "Managed Google Play o LOB directa",
-  "optionC": "LOB directo o juego personal",
-  "optionD": "Reproducción personal o web pública",
-  "explanation": "Configuración de aplicaciones de dispositivo gestionada para Android utiliza Managed Google Play o una aplicación de línea de negocio desplegada directamente."
+  "optionC": "LOB directa o Play personal",
+  "optionD": "Play personal o web pública",
+  "explanation": "La configuración de aplicaciones de dispositivos Android administrados usa Managed Google Play o una aplicación de línea de negocio implementada directamente."
  },
  "MD102-APP-007": {
-  "question": "El personal debe verificar una aplicación Intune PIN más a menudo. ¿Qué debe cambiar el administrador?",
+  "question": "El personal debe verificar el PIN de una aplicación de Intune con mayor frecuencia. ¿Qué debe cambiar el administrador?",
   "optionA": "Extender el intervalo de control de acceso",
   "optionB": "Aumentar la longitud de PIN",
   "optionC": "Reducir el intervalo de control de acceso",
@@ -1185,14 +1185,14 @@
  },
  "MD102-APP-009": {
   "question": "Un paquete Win32 admite x64 Windows 11 PCs. ¿Dónde debe especificar las condiciones de elegibilidad?",
-  "optionA": "Necesidades de aplicación",
+  "optionA": "Requisitos de la aplicación",
   "optionB": "Normas de detección",
   "optionC": "Normas de dependencia",
-  "optionD": "Ajustes de la superedencia",
+  "optionD": "Configuración de sustitución (supersedence)",
   "explanation": "Los requisitos de aplicación Win32 pueden limitar la instalación por arquitectura OS y sistema operativo mínimo."
  },
  "MD102-APP-010": {
-  "question": "Una aplicación Win32 pasa la detección del registro pero no detecta archivos. ¿Cómo evalúa Intune las dos reglas configuradas?",
+  "question": "Una aplicación Win32 supera la detección del Registro, pero no supera la detección de archivos. ¿Cómo evalúa Intune las dos reglas configuradas?",
   "optionA": "Aplicación detectada",
   "optionB": "Aplicación no detectada",
   "optionC": "Resultado del registro gana",
@@ -1200,15 +1200,15 @@
   "explanation": "La detección de aplicaciones Win32 requiere que todas las reglas de detección configuradas coincidan."
  },
  "MD102-APP-011": {
-  "question": "Un contratista declive la gestión de dispositivos. ¿Qué asignación todavía puede ofrecer una aplicación móvil compatible?",
+  "question": "Un contratista rechaza la administración del dispositivo. ¿Qué asignación puede ofrecerle aún una aplicación móvil compatible?",
   "optionA": "Necesario para un grupo de usuarios",
   "optionB": "Disponible para dispositivos inscritos",
   "optionC": "Disponible con o sin inscripción",
   "optionD": "Requerido para un grupo de dispositivo",
-  "explanation": "Las asignaciones necesarias y desinstalaciones necesitan inscripción. Disponible con o sin inscripción soporta los usuarios no matriculados elegibles."
+  "explanation": "Las asignaciones Obligatoria (Required) y Desinstalar (Uninstall) requieren inscripción. Disponible con o sin inscripción admite usuarios elegibles sin inscripción."
  },
  "MD102-APP-012": {
-  "question": "¿Qué infraestructura existente se extiende Tunnel para MAM para servir dispositivos móviles no inscritos?",
+  "question": "¿Qué infraestructura existente amplía Tunnel para MAM para atender a dispositivos móviles no inscritos?",
   "optionA": "Proxy de aplicación de Entra",
   "optionB": "Puerta de acceso remoto",
   "optionC": "Conector de certificados de Intune",
@@ -1216,12 +1216,12 @@
   "explanation": "El túnel para MAM requiere una pasarela de Microsoft Tunnel desplegada para servir dispositivos Android e iOS sin inscribir."
  },
  "MD102-APP-013": {
-  "question": "¿Cómo puede limpiar los datos de la empresa de una aplicación protegida sin borrar contenido personal en el teléfono?",
-  "optionA": "MAM limpiador selectivo",
-  "optionB": "Toalladora completa del dispositivo",
-  "optionC": "Revoke su perfil VPN",
-  "optionD": "Reiniciar la aplicación del usuario PIN",
-  "explanation": "Un limpiaparabrisas selectivas MAM elimina los datos de la aplicación de la empresa."
+  "question": "¿Cómo puede TI borrar los datos de la empresa de una aplicación protegida sin borrar contenido personal del teléfono?",
+  "optionA": "Borrado selectivo de MAM",
+  "optionB": "Borrado completo del dispositivo",
+  "optionC": "Revocar su perfil VPN",
+  "optionD": "Restablecer el PIN de aplicación del usuario",
+  "explanation": "Un borrado selectivo de MAM elimina los datos empresariales de la aplicación."
  },
  "MD102-APP-014": {
   "question": "Los usuarios reportan trabajos no guardados perdidos durante una instalación de Microsoft 365 Apps. ¿Qué condición se ajusta?",
@@ -1229,7 +1229,7 @@
   "optionB": "Los programas Office estaban abiertos",
   "optionC": "Se ha seleccionado un canal de actualización",
   "optionD": "Los usuarios habían compartido la activación",
-  "explanation": "Abrir aplicaciones Microsoft 365 puede causar fallo de instalación Intune suite y pérdida de cambios no guardados."
+  "explanation": "Tener aplicaciones de Microsoft 365 abiertas puede provocar un error de instalación del conjunto mediante Intune y la pérdida de cambios sin guardar."
  },
  "MD102-APP-015": {
   "question": "Un usuario elimina una aplicación Win32 instalada como Disponible. ¿Cómo responde Intune sin una nueva solicitud?",
@@ -1240,7 +1240,7 @@
   "explanation": "Intune no reinstala automáticamente una aplicación Win32 disponible que un usuario elimina."
  },
  "MD102-APP-016": {
-  "question": "Un script de detección sale cero, escribe una versión a STDOUT y advierte sobre STDERR. ¿Qué informa Intune?",
+  "question": "Un script de detección termina con código cero, escribe una versión en STDOUT y emite una advertencia en STDERR. ¿Qué informa Intune?",
   "optionA": "Instalado",
   "optionB": "Instalado con advertencias",
   "optionC": "Pendiente de reiniciar",
@@ -1249,7 +1249,7 @@
  },
  "MD102-APP-017": {
   "question": "Un empleado necesita una aplicación que se instala sin una solicitud. ¿Qué asignación hace obligatoria la instalación?",
-  "optionA": "Necesidad",
+  "optionA": "Obligatoria (Required)",
   "optionB": "Disponible para dispositivos inscritos",
   "optionC": "Disponible con o sin inscripción",
   "optionD": "Desinstalación",
@@ -1264,12 +1264,12 @@
   "explanation": "Sin una política de protección de aplicaciones, el intervalo de configuración documentado es de 720 minutos en lugar de 30."
  },
  "MD102-APP-019": {
-  "question": "Una oficina necesita silencio de fin de semana recurrente para los equipos y Outlook móviles. ¿Qué política encaja?",
-  "optionA": "Tiempo de silencio para una fecha de rango",
-  "optionB": "Equipos de mutación basados en cambios",
+  "question": "Una oficina necesita silenciar las notificaciones de Outlook y Teams móviles todos los fines de semana. ¿Qué directiva es adecuada?",
+  "optionA": "Tiempo de silencio para un intervalo de fechas",
+  "optionB": "Silenciamiento de Teams según turnos",
   "optionC": "Tiempo de silencio en días seleccionados",
   "optionD": "Ajustes de notificación de Outlook",
-  "explanation": "Las políticas de tiempo silencioso móvil pueden mutar las notificaciones de Outlook y Teams en días seleccionados o más de una fecha."
+  "explanation": "Las directivas de tiempo de silencio móvil pueden silenciar las notificaciones de Outlook y Teams en días seleccionados de la semana o durante un intervalo de fechas."
  },
  "MD102-APP-020": {
   "question": "Los desarrolladores no pueden integrar el SDK Intune directamente. ¿Qué alternativa puede preparar software compatible para la configuración MAM?",
@@ -1280,27 +1280,27 @@
   "explanation": "Wrapping es una alternativa para la integración directa de SDK para aplicaciones compatibles que soportan la protección y configuración de aplicaciones."
  },
  "MD102-APP-021": {
-  "question": "Un usuario abre una aplicación iOS asignada un perfil VPN por aplicación. ¿Qué debe seguir?",
+  "question": "Un usuario abre una aplicación iOS a la que se asignó un perfil VPN por aplicación. ¿Qué debe suceder?",
   "optionA": "El VPN se conecta automáticamente",
   "optionB": "Intune inscribe el teléfono",
   "optionC": "El perfil VPN se elimina",
-  "optionD": "Company Portal instrucciones para instalación",
-  "explanation": "Asignar un perfil de VPN de iOS por aplicación hace que la VPN abra cuando la aplicación se ejecuta."
+  "optionD": "Company Portal solicita la instalación",
+  "explanation": "Asignar un perfil de VPN por aplicación de iOS hace que la VPN se conecte cuando se ejecuta la aplicación."
  },
  "MD102-APP-022": {
-  "question": "Un equipo de despliegue quiere que Office se publique en un horario de servicio diferente. ¿Qué Microsoft 365 Apps controla esto?",
+  "question": "Un equipo de implementación quiere que las versiones de Office sigan un calendario de mantenimiento diferente. ¿Qué parámetro de Microsoft 365 Apps lo controla?",
   "optionA": "Nombre de la suite App",
-  "optionB": "Actualización del Canal",
+  "optionB": "Canal de actualización",
   "optionC": "Arquitectura de despliegue",
   "optionD": "Idioma Office",
   "explanation": "El Canal de Actualización controla cómo Office recibe actualizaciones."
  },
  "MD102-APP-023": {
   "question": "¿Qué modos de descarga Win32 pueden usar Intune con Delivery Optimization?",
-  "optionA": "Antecedentes y corrientes",
-  "optionB": "Transmisión en continuo y a petición",
-  "optionC": "Antecedentes y antecedentes",
-  "optionD": "Antecedentes y en fase",
+  "optionA": "Segundo plano y transmisión continua",
+  "optionB": "Transmisión continua y bajo demanda",
+  "optionC": "Primer plano y segundo plano",
+  "optionD": "Primer plano y por fases",
   "explanation": "Delivery Optimization puede descargar aplicaciones Win32 en primer plano o fondo."
  },
  "MD102-APP-024": {
@@ -1314,13 +1314,13 @@
  "MD102-APP-025": {
   "question": "Una aplicación contiene cuentas personales y de trabajo. ¿Qué capacidad permite que las políticas de protección separen sus datos?",
   "optionA": "Apoyo a la multiidentidad",
-  "optionB": "Firma única",
+  "optionB": "Inicio de sesión único",
   "optionC": "Inscripción de dispositivo gestionado",
   "optionD": "VPN de aplicación",
-  "explanation": "Las aplicaciones de multiidentidad pueden restringir las transferencias entre el trabajo y las cuentas personales dentro de una aplicación."
+  "explanation": "Las aplicaciones con varias identidades pueden restringir las transferencias entre cuentas laborales y personales dentro de una sola aplicación."
  },
  "MD102-APP-026": {
-  "question": "Legacy Windows Installer versiones de Office block Microsoft 365 Apps deployment. ¿Qué opción aborda ese conflicto?",
+  "question": "Las versiones heredadas de Office instaladas mediante Windows Installer impiden implementar Microsoft 365 Apps. ¿Qué opción resuelve ese conflicto?",
   "optionA": "Activación de computadora compartida",
   "optionB": "Quitar MSI",
   "optionC": "Actualización del Canal",
@@ -1333,7 +1333,7 @@
   "optionB": "Memoria física",
   "optionC": "Arquitectura de sistema operativo",
   "optionD": "Conteo de procesadores lógicos",
-  "explanation": "El requisito de arquitectura permite al editor encontrar plataformas de procesador compatibles antes de la instalación."
+  "explanation": "El requisito de arquitectura permite al editor seleccionar las plataformas de procesador compatibles antes de la instalación."
  },
  "MD102-APP-028": {
   "question": "¿Qué componente maneja las implementaciones Win32 en un PC Windows gestionado después de que un administrador asigne un paquete?",
@@ -1346,26 +1346,26 @@
  "MD102-APP-029": {
   "question": "¿Qué asignación elimina una aplicación que Intune previamente implementó a un grupo objetivo?",
   "optionA": "Desinstalación",
-  "optionB": "Necesidad",
+  "optionB": "Obligatoria (Required)",
   "optionC": "Disponible",
   "optionD": "Exclusión del grupo",
   "explanation": "Una asignación de desinstalación elimina una aplicación instalada previamente por Intune."
  },
  "MD102-APP-030": {
-  "question": "Una aplicación envuelta en un teléfono personal soporta protección y configuración Intune. ¿Qué canal funciona sin inscripción?",
+  "question": "Una aplicación encapsulada en un teléfono personal admite protección y configuración de Intune. ¿Qué canal funciona sin inscripción?",
   "optionA": "Dispositivos gestionados",
   "optionB": "Aplicaciones administradas",
   "optionC": "Android Enterprise política de dispositivo",
   "optionD": "Perfil de restricción de dispositivos",
-  "explanation": "La configuración de aplicaciones administrada funciona sin inscribirse para aplicaciones compatibles integradas o envueltas por SDK."
+  "explanation": "La configuración de aplicaciones administradas funciona sin inscripción en aplicaciones compatibles integradas con el SDK o encapsuladas."
  },
  "MD102-APP-031": {
   "question": "Outlook mobile e Intune ambos solicitan PINs al mismo instante. ¿Cuál tiene precedencia?",
-  "optionA": "Aplicación de Outlook PIN",
+  "optionA": "PIN de la aplicación Outlook",
   "optionB": "Primer PIN configurado",
-  "optionC": "Protección de aplicaciones intunes PIN",
+  "optionC": "PIN de protección de aplicaciones de Intune",
   "optionD": "PIN más reciente configurado",
-  "explanation": "El Intune PIN tiene precedencia cuando aparece junto con la aplicación de Outlook PIN."
+  "explanation": "El PIN de Intune tiene prioridad cuando aparece junto con el PIN de la aplicación Outlook."
  },
  "MD102-APP-032": {
   "question": "El personal matriculado debe elegir si instalar una aplicación a través de Company Portal. ¿Qué asignación se ajusta?",
@@ -1373,18 +1373,18 @@
   "optionB": "Requerido para un grupo de dispositivo",
   "optionC": "Desinstalación para dispositivos inscritos",
   "optionD": "Disponible para dispositivos inscritos",
-  "explanation": "Disponible para dispositivos inscritos permite a los usuarios elegir la instalación en Company Portal mientras que se requiere instalar en dispositivos específicos."
+  "explanation": "Disponible para dispositivos inscritos permite que los usuarios elijan instalar en Company Portal, mientras que Required instala en los dispositivos seleccionados."
  },
  "MD102-APP-033": {
-  "question": "Un script de detección Win32 sale cero con ambas secuencias vacías. ¿Qué debe añadir para indicar el éxito?",
-  "optionA": "Una cuerda sobre STDOUT",
+  "question": "Un script de detección Win32 termina con código cero y ambos flujos vacíos. ¿Qué debe añadir para indicar éxito?",
+  "optionA": "Una cadena en STDOUT",
   "optionB": "Una advertencia sobre STDERR",
   "optionC": "Un código de devolución no cero",
-  "optionD": "Un diagnóstico en ambas corrientes",
-  "explanation": "La salida cero debe ir acompañada de salida estándar. El error estándar derrotaría un resultado exitoso."
+  "optionD": "Un diagnóstico en ambos flujos",
+  "explanation": "El código de salida cero debe ir acompañado de salida estándar. Una salida de error estándar impediría que el resultado fuera exitoso."
  },
  "MD102-APP-034": {
-  "question": "Outlook mobile muestra una opción de entrada enfocada diferente de la configuración de administración. ¿Qué puede explicar eso?",
+  "question": "Outlook móvil muestra una opción de Bandeja de entrada Prioritarios (Focused Inbox) distinta de la configuración del administrador. ¿Qué puede explicarlo?",
   "optionA": "La propiedad del dispositivo bloquea el ajuste",
   "optionB": "La preferencia del usuario anula el ajuste",
   "optionC": "El buzón de correo requiere la inscripción del dispositivo",
@@ -1392,39 +1392,39 @@
   "explanation": "Outlook mobile permite a los usuarios anular la preferencia de configuración de la aplicación Focused Inbox."
  },
  "MD102-APP-035": {
-  "question": "Las notificaciones móviles deben parar para una empresa cerrada con una fecha de final fijo. ¿Qué horario de tiempo tranquilo se ajusta?",
-  "optionA": "Tiempo de descanso de fin de semana tranquilo",
+  "question": "Las notificaciones móviles deben detenerse durante un cierre único de la empresa con fecha de finalización fija. ¿Qué calendario de tiempo de silencio es adecuado?",
+  "optionA": "Tiempo de silencio recurrente de fin de semana",
   "optionB": "Horas de trabajo de la cuenta",
-  "optionC": "Una fecha y un rango de tiempo",
+  "optionC": "Un intervalo de fechas y horas",
   "optionD": "Horas diarias sin fecha final",
-  "explanation": "Un rango especificado cubre un cierre. Los días de semana recurrentes también se muda semanas después."
+  "explanation": "Un intervalo especificado cubre un único cierre. Los días recurrentes también silenciarían las notificaciones en semanas posteriores."
  },
  "MD102-APP-036": {
-  "question": "Las alertas de los equipos deben seguir el horario de turno de cada empleado. ¿Qué integración debe existir antes de usar esta opción de tiempo silencioso?",
-  "optionA": "Informes de Gráficos",
+  "question": "Las alertas de Teams deben seguir el horario de turnos de cada empleado. ¿Qué integración debe existir antes de utilizar esta opción de tiempo de silencio?",
+  "optionA": "Informes de Graph",
   "optionB": "Sincronización del calendario",
   "optionC": "Exchange ActiveSync",
   "optionD": "API de tiempo de trabajo",
-  "explanation": "Las notificaciones de Equipos de Mutación basadas en el tiempo no funcional de una cuenta gestionada requiere la integración de la API en tiempo de trabajo."
+  "explanation": "Silenciar notificaciones de Teams según el tiempo no laborable de una cuenta administrada requiere la integración con Working Time API."
  },
  "MD102-OPS-001": {
-  "question": "Un script de plataforma de Windows falla. ¿Cuándo la extensión de gestión lo retrata?",
-  "optionA": "A check-ins consecutivos",
-  "optionB": "En reposo consecutivo",
-  "optionC": "A los inscritos consecutivos",
+  "question": "Un script de plataforma de Windows falla. ¿Cuándo vuelve a intentarlo Intune Management Extension?",
+  "optionA": "En comunicaciones consecutivas con Intune",
+  "optionB": "En reinicios consecutivos",
+  "optionC": "En inicios de sesión consecutivos",
   "optionD": "A ediciones de políticas consecutivas",
-  "explanation": "La extensión se reinicia en sus tres próximos check-ins después del fallo inicial."
+  "explanation": "La extensión reintenta la ejecución en sus tres comunicaciones siguientes con Intune tras el fallo inicial."
  },
  "MD102-OPS-002": {
   "question": "¿Qué dos puntajes alimentan la puntuación de inicio de análisis de Endpoint?",
   "optionA": "Fiabilidad de arranque y aplicaciones",
-  "optionB": "Bota y registro",
-  "optionC": "Fiabilidad de aplicación y registro",
+  "optionB": "Arranque e inicio de sesión",
+  "optionC": "Fiabilidad de aplicaciones e inicio de sesión",
   "optionD": "Fiabilidad de aplicaciones y salud de baterías",
-  "explanation": "Endpoint analytics ponds de arranque y puntajes de inicio para calcular la puntuación de inicio."
+  "explanation": "Endpoint analytics pondera las puntuaciones de arranque e inicio de sesión para calcular la puntuación de inicio."
  },
  "MD102-OPS-003": {
-  "question": "Un paquete de Intune Remediations detecta una falla. ¿Qué código de salida del script de detección activa la fijación?",
+  "question": "Un paquete de Intune Remediations detecta una falla. ¿Qué código de salida del script de detección activa la corrección?",
   "optionA": "0",
   "optionB": "2",
   "optionC": "1",
@@ -1444,7 +1444,7 @@
   "optionA": "Los que afectan a este inquilino",
   "optionB": "Todos los incidentes mundiales",
   "optionC": "Todos los incidentes en su región",
-  "optionD": "Todos los outages confirmados",
+  "optionD": "Todas las interrupciones confirmadas",
   "explanation": "El centro de administración Intune muestra sólo incidentes que afectan al inquilino."
  },
  "MD102-OPS-006": {
@@ -1452,24 +1452,24 @@
   "optionA": "Inventario de aplicaciones de Intune",
   "optionB": "Microsoft Defender",
   "optionC": "Reenvío de eventos de Windows",
-  "optionD": "Entra sign-in registros",
-  "explanation": "El agente utiliza datos de vulnerabilidad de Defender para priorizar el trabajo de rehabilitación."
+  "optionD": "Registros de inicio de sesión de Entra",
+  "explanation": "El agente utiliza datos de vulnerabilidades de Defender para priorizar el trabajo de corrección."
  },
  "MD102-OPS-007": {
-  "question": "Un script de detección reporta un problema en texto pero sale cero. ¿Por qué el script de remediación permanece ocioso?",
-  "optionA": "La detección debe dejar sin STDOUT vacío",
-  "optionB": "El paquete necesita un login de usuario",
+  "question": "Un script de detección informa de un problema mediante texto, pero termina con código cero. ¿Por qué no se ejecuta el script de corrección?",
+  "optionA": "La detección debe dejar STDOUT vacío",
+  "optionB": "El paquete requiere que un usuario inicie sesión",
   "optionC": "La detección debe salir con el código 1",
   "optionD": "El dispositivo necesita otro reinicio",
-  "explanation": "Las soluciones utilizan el código de salida para decidir si ejecutar la solución. La salida descriptiva por sí sola no puede desencadenarla."
+  "explanation": "Remediations utiliza el código de salida para decidir si debe ejecutar la corrección. La salida descriptiva por sí sola no puede desencadenarla."
  },
  "MD102-OPS-008": {
   "question": "Un administrador bloquea WNS pero permite el tráfico Intune. ¿Qué pasa con una consulta de dispositivos en tiempo real?",
-  "optionA": "Se cambia a la encuesta de Gráficos",
+  "optionA": "Cambia al sondeo de Graph",
   "optionB": "Utiliza la última instantánea del inventario",
   "optionC": "Retorna en la próxima sincronización de políticas",
   "optionD": "No puede devolver un resultado",
-  "explanation": "Windows Push Notification Services lleva la notificación y respuesta, por lo que Intune no puede pasar el bloque."
+  "explanation": "Windows Push Notification Services transporta la notificación y la respuesta, por lo que Intune no puede eludir el bloqueo."
  },
  "MD102-OPS-009": {
   "question": "¿Dónde debe configurar las preferencias de comunicación para los mensajes del centro de mensajes Intune?",
@@ -1483,49 +1483,49 @@
   "question": "Un inquilino autorizado planea automatizar Intune a través de Microsoft Graph. ¿Qué debe especificar el desarrollador para el acceso a recursos?",
   "optionA": "Límites de la plataforma de inscripción",
   "optionB": "Autorizaciones de API requeridas",
-  "optionC": "Miembros de la categoría de dispositivos",
+  "optionC": "Pertenencia a categorías de dispositivos",
   "optionD": "Políticas de cumplimiento seleccionadas",
   "explanation": "El acceso de Microsoft Graph a Intune requiere permisos de API y licencias Intune."
  },
  "MD102-OPS-011": {
-  "question": "Un portátil de Windows pasa varios minutos actualizando durante la bota. ¿Cómo funciona la manija métrica de arranque inquilino esa fase?",
+  "question": "Un portátil Windows tarda varios minutos en actualizarse durante el arranque. ¿Cómo trata esa fase la métrica de arranque del inquilino?",
   "optionA": "Promedio tiempo de actualización por separado",
   "optionB": "Cuenta el retraso total",
-  "optionC": "Exhibiendo el tiempo de actualización",
+  "optionC": "Excluye el tiempo de actualización",
   "optionD": "Transfiere el retraso para iniciar sesión",
-  "explanation": "La puntaje de arranque de inquilino utiliza la última bota de cada dispositivo y excluye las fases de actualización."
+  "explanation": "La puntuación de arranque del inquilino utiliza el último arranque de cada dispositivo y excluye las fases de actualización."
  },
  "MD102-OPS-012": {
   "question": "¿Dónde define un administrador los valores aceptables para una regla de cumplimiento personalizado Intune?",
   "optionA": "Script de detección",
   "optionB": "Filtro de asignación",
-  "optionC": "Script de rehabilitación",
+  "optionC": "Script de corrección",
   "optionD": "Archivo de JSON",
   "explanation": "Un script de descubrimiento de cumplimiento personalizado devuelve los valores de dispositivo y un archivo JSON define valores aceptables."
  },
  "MD102-OPS-013": {
-  "question": "Un script de la plataforma Intune Windows cuelga durante la ejecución. ¿Cuándo es el tiempo fuera?",
+  "question": "Un script de plataforma de Windows de Intune queda bloqueado durante la ejecución. ¿Cuándo se agota el tiempo de espera?",
   "optionA": "Después de 30 minutos",
   "optionB": "Después de 15 minutos",
   "optionC": "Después de 60 minutos",
   "optionD": "Después de 120 minutos",
-  "explanation": "Intune Windows plataforma PowerShell scripts tiempo fuera después de 30 minutos."
+  "explanation": "Los scripts de plataforma PowerShell de Windows de Intune tienen un tiempo de espera de 30 minutos."
  },
  "MD102-OPS-014": {
   "question": "TI tiene ambos archivos de cumplimiento personalizados listos. ¿Qué debe subir antes de crear la política?",
   "optionA": "Ajustes JSON",
   "optionB": "Script de detección",
   "optionC": "Exportación de inventario de dispositivos",
-  "optionD": "Paquete de rehabilitación",
+  "optionD": "Paquete de corrección",
   "explanation": "Sube el script de descubrimiento de cumplimiento personalizado antes de crear la política y agregar su archivo JSON."
  },
  "MD102-OPS-015": {
-  "question": "IT asigna un script PowerShell plataforma a un dispositivo Windows compartido. ¿Qué firmas activan la ejecución?",
-  "optionA": "Cada registro por cualquier usuario",
-  "optionB": "El primer registro del usuario principal",
-  "optionC": "El primer registro de cada nuevo usuario",
-  "optionD": "Administrador únicamente firmas",
-  "explanation": "Un script Intune PowerShell asignado a dispositivos funciona para cada nueva firma de usuario."
+  "question": "TI asigna un script de plataforma PowerShell a un dispositivo Windows compartido. ¿Qué inicios de sesión activan la ejecución?",
+  "optionA": "Cada inicio de sesión de cualquier usuario",
+  "optionB": "Primer inicio de sesión del usuario principal",
+  "optionC": "Primer inicio de sesión de cada nuevo usuario",
+  "optionD": "Solo los inicios de sesión de administradores",
+  "explanation": "Un script PowerShell de Intune asignado a un dispositivo se ejecuta con cada nuevo usuario que inicia sesión."
  },
  "MD102-OPS-016": {
   "question": "Las consultas de dispositivo intune fallan después de un cambio de firewall. ¿Qué servicio de notificación debe permanecer accesible?",
@@ -1536,19 +1536,19 @@
   "explanation": "Las consultas del dispositivo en tiempo real fallan cuando Windows Push Notification Services está bloqueado."
  },
  "MD102-OPS-017": {
-  "question": "Un script de plataforma de Windows falla en la primera ejecución. ¿Cuántas entradas hace la extensión de administración Intune?",
+  "question": "Un script de plataforma de Windows falla en la primera ejecución. ¿Cuántos reintentos realiza Intune Management Extension?",
   "optionA": "Tres",
   "optionB": "Dos",
   "optionC": "Cuatro",
   "optionD": "Cinco",
-  "explanation": "Un script de PowerShell de la plataforma Intune fallido obtiene tres retries en los controles de extensión de gestión consecutivos."
+  "explanation": "Un script de plataforma PowerShell de Intune que falla recibe tres reintentos en las comunicaciones consecutivas de la extensión de administración con Intune."
  },
  "MD102-OPS-018": {
   "question": "Un analista revisa la frecuencia de fallo para una aplicación de escritorio en Endpoint analytics. ¿Qué ventana de tiempo se aplica?",
-  "optionA": "Rodando 30 días",
-  "optionB": "Rodando 14 días",
+  "optionA": "Últimos 30 días (período móvil)",
+  "optionB": "Últimos 14 días (período móvil)",
   "optionC": "Semana anterior",
-  "optionD": "Meses de calendario actual",
+  "optionD": "Mes calendario actual",
   "explanation": "El cálculo de fiabilidad utiliza los recuentos de fallos y la duración del uso de los últimos 14 días."
  },
  "MD102-OPS-019": {
@@ -1565,7 +1565,7 @@
   "optionB": "join",
   "optionC": "sort",
   "optionD": "distinct",
-  "explanation": "En la consulta de dispositivos Intune, el operador diferenciado KQL devuelve combinaciones únicas de las columnas especificadas."
+  "explanation": "En las consultas de dispositivos de Intune, el operador KQL distinct devuelve combinaciones únicas de las columnas especificadas."
  },
  "MD102-OPS-021": {
   "question": "Un paquete de Remediaciones desactiva la aplicación de firmas. ¿Qué política de ejecución de PowerShell aplica?",
@@ -1577,11 +1577,11 @@
  },
  "MD102-OPS-022": {
   "question": "Un script de plataforma de Windows debe funcionar como Sistema. ¿Qué configuración de contexto encaja?",
-  "optionA": "Habilitar credenciales registradas",
-  "optionB": "Desactivar las credenciales registradas",
+  "optionA": "Habilitar las credenciales del usuario que inició sesión",
+  "optionB": "Deshabilitar las credenciales del usuario que inició sesión",
   "optionC": "Requiere un usuario interactivo",
   "optionD": "Utilice el perfil del usuario primario",
-  "explanation": "Configuración Ejecute este script usando las credenciales registradas en No selecciona el contexto del sistema."
+  "explanation": "Establecer en No la opción Ejecutar este script con las credenciales del usuario que inició sesión selecciona el contexto System."
  },
  "MD102-OPS-023": {
   "question": "Un equipo necesita Security Copilot para priorizar las correcciones usando los hallazgos de Defender. ¿Qué agente Intune encaja?",
@@ -1593,10 +1593,10 @@
  },
  "MD102-OPS-024": {
   "question": "Una aplicación se bloquea con frecuencia pero funciona todo el día. ¿Qué métrica se ajusta para su uso al comparar la confiabilidad?",
-  "optionA": "Total de eventos de choque",
-  "optionB": "Dispositivos con un accidente",
+  "optionA": "Total de eventos de bloqueo",
+  "optionB": "Dispositivos con un fallo",
   "optionC": "Total de dispositivos activos",
-  "optionD": "Es tiempo de fracaso",
-  "explanation": "La fiabilidad de la aplicación utiliza fallos y duración del uso sobre una ventana de 14 días para calcular el tiempo medio al fracaso."
+  "optionD": "Tiempo medio hasta el fallo",
+  "explanation": "La fiabilidad de las aplicaciones utiliza los fallos y la duración de uso de los últimos 14 días para calcular el tiempo medio hasta el fallo."
  }
 }

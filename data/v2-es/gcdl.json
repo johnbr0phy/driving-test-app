@@ -453,72 +453,72 @@
   "GCDL-T1-046": {
    "stem": "Un equipo quiere implementar su código sin gestionar sistemas operativos o servidores, pero aún escribir y poseer su aplicación. ¿Qué modelo de servicio se ajusta?",
    "options": [
-    "Plataforma como Servicio (PaaS)",
-    "Infraestructura como Servicio (IaaS)",
-    "Alojamiento en locales",
-    "Software como Servicio (SaaS)"
+    "Plataforma como servicio (PaaS)",
+    "Infraestructura como servicio (IaaS)",
+    "Alojamiento en instalaciones de colocación locales",
+    "Software como servicio (SaaS)"
    ],
-   "explanation": "PaaS gestiona el tiempo de funcionamiento, el sistema operativo y la infraestructura para que los desarrolladores se centren en el código. IaaS da el mayor control, pero el equipo todavía administra el sistema operativo. SaaS es software terminado, por lo que no hay código propio para desplegar."
+   "explanation": "PaaS administra el entorno de ejecución, el sistema operativo y la infraestructura para que los desarrolladores se concentren en el código. IaaS ofrece el máximo control, pero el equipo sigue administrando el sistema operativo. SaaS es software terminado, por lo que no hay código propio que implementar."
   },
   "GCDL-T1-047": {
    "stem": "¿Por qué es importante la gobernanza de los datos para una organización basada en datos?",
    "options": [
-    "Se establece quién es el dueño, puede acceder y debe proteger cada conjunto de datos, por lo que los datos son confiables y compatibles",
-    "Sólo es necesario por las empresas que mantienen sus datos en locales y nunca en la nube",
-    "Elimina todos los datos históricos después de cada trimestre para que los costos de almacenamiento permanezcan lo más bajos posible",
-    "Permite a cada empleado copiar cualquier dato establecido en cualquier sistema sin preguntar o dejar un registro"
+    "Establece quién es propietario de cada conjunto de datos, quién puede acceder a él y quién debe protegerlo, para que los datos sean fiables y cumplan las normas",
+    "Solo la necesitan las empresas que mantienen sus datos en instalaciones propias y nunca en la nube",
+    "Elimina todos los datos históricos después de cada trimestre para reducir al mínimo el costo de almacenamiento",
+    "Permite a cada empleado copiar cualquier conjunto de datos a cualquier sistema sin pedir permiso ni dejar registro"
    ],
-   "explanation": "La gobernanza de los datos es el conjunto de políticas, roles y procesos que mantienen los datos exactos, seguros, privados y compatibles: quién es el dueño, quién puede utilizarlo y cómo. La buena gobernanza construye confianza en los datos que alimentan la analítica y la IA."
+   "explanation": "La gobernanza de datos es el conjunto de políticas, roles y procesos que mantiene los datos precisos, seguros, privados y conformes a las normas: quién es su propietario, quién puede utilizarlos y cómo. Una buena gobernanza genera confianza en los datos que alimentan el análisis y la IA."
   },
   "GCDL-T1-048": {
    "stem": "Los analistas de datos que conocen SQL pero no Python quieren construir un modelo que pronostica las ventas de datos ya en BigQuery. ¿Qué opción cabe?",
    "options": [
-    "Almacenamiento de bomberos",
+    "Firestore",
     "BigQuery ML",
-    "API de traducción de cloud",
-    "Armadura de nube"
+    "Cloud Translation API",
+    "Cloud Armor"
    ],
    "explanation": "BigQuery ML permite a los usuarios crear, entrenar y ejecutar modelos ML con SQL estándar dentro de BigQuery, por lo que los datos no tienen que moverse y los analistas pueden utilizar habilidades que ya tienen."
   },
   "GCDL-T1-049": {
-   "stem": "¿Qué producto protege las aplicaciones de Internet de ataques DDoS y ataques web comunes como la inyección SQL?",
+   "stem": "¿Qué producto protege las aplicaciones expuestas a Internet de ataques DDoS y ataques web comunes, como la inyección SQL?",
    "options": [
-    "Armadura Google Cloud",
-    "Interconexión en la nube",
-    "Administrador de certificados",
-    "Identidad-Aware Proxy"
+    "Google Cloud Armor",
+    "Cloud Interconnect",
+    "Certificate Manager",
+    "Identity-Aware Proxy"
    ],
-   "explanation": "Cloud Armor proporciona protección DDoS y un firewall de aplicaciones web en el borde de red de Google, frente a aplicaciones de equilibrio de carga."
+   "explanation": "Cloud Armor proporciona protección contra DDoS y un firewall de aplicaciones web en el perímetro de la red de Google, delante de aplicaciones con balanceo de carga."
   },
   "GCDL-T1-050": {
    "stem": "Una empresa quiere consultar datos almacenados en el almacenamiento de otro proveedor de cloud usando BigQuery, sin mover los datos. ¿Qué oferta encaja?",
    "options": [
-    "VMs de punto de motor de alta velocidad",
+    "VM Spot de Compute Engine",
     "BigQuery Omni",
-    "Funciones de funcionamiento de cloud",
-    "Almacenamiento en la nube Autoclass"
+    "Cloud Run functions",
+    "Cloud Storage Autoclass"
    ],
-   "explanation": "BigQuery Omni ejecuta BigQuery analítica en datos en otras nubes, como AWS y Azure, por lo que no necesita ser copiado. Es una de las ofertas multicloud de Google Cloud."
+   "explanation": "BigQuery Omni ejecuta análisis de BigQuery sobre datos de otras nubes, como AWS y Azure, sin necesidad de copiar los datos. Es uno de los servicios multinube de Google Cloud."
   },
   "GCDL-T1-051": {
-   "stem": "¿Qué hace el Sistema de Nombre de Dominio (DNS)?",
+   "stem": "¿Qué hace el sistema de nombres de dominio (DNS)?",
    "options": [
     "Cifra el tráfico entre un navegador y un servidor web",
     "Asigna cada centro de datos a una región y a una zona",
-    "Traduce nombres como ejemplo.com a direcciones IP",
-    "Almacena copias de páginas web cercanas a los usuarios finales"
+    "Traduce nombres como example.com a direcciones IP",
+    "Almacena copias de páginas web cerca de los usuarios finales"
    ],
-   "explanation": "DNS es el directorio de Internet: resuelve nombres de dominio legibles por humanos al uso de las direcciones IP numéricas. La cifrado es manejado por TLS, y el caché cerca de los usuarios es el trabajo de un CDN."
+   "explanation": "DNS es el directorio de Internet: resuelve nombres de dominio legibles por personas en las direcciones IP numéricas que utilizan las computadoras. TLS se encarga del cifrado y una CDN del almacenamiento en caché cerca de los usuarios."
   },
   "GCDL-T1-052": {
-   "stem": "Una empresa quiere mover su base de datos MySQL en el local a Google Cloud con el menor cambio a la aplicación como sea posible. ¿Cuál objetivo se ajusta mejor?",
+   "stem": "Una empresa quiere trasladar su base de datos MySQL local a Google Cloud con el menor cambio posible en la aplicación. ¿Qué destino encaja mejor?",
    "options": [
-    "Gran tienda de gran alcance",
+    "Bigtable, almacén de columnas anchas",
     "Almacén de datos BigQuery",
-    "Clase de archivos de almacenamiento en la nube",
-    "SQL Cloud para MySQL"
+    "Clase Archive de Cloud Storage",
+    "Cloud SQL para MySQL"
    ],
-   "explanation": "Cloud SQL ofrece MySQL gestionado, PostgreSQL y SQL Server, por lo que una aplicación MySQL puede moverse con un cambio mínimo, por ejemplo con el Servicio de Migración de Bases de Datos. BigQuery y Bigtable necesitarían la aplicación rediseñado."
+   "explanation": "Cloud SQL ofrece MySQL, PostgreSQL y SQL Server administrados, por lo que una aplicación MySQL puede migrar con cambios mínimos, por ejemplo, mediante Database Migration Service. BigQuery y Bigtable exigirían rediseñar la aplicación."
   },
   "GCDL-T1-053": {
    "stem": "¿Cuáles son las Unidades de Procesamiento de Tensor (TPUs)?",
@@ -528,7 +528,7 @@
     "Licencias de software para bases de datos SQL Server en la nube",
     "Cables de red que vinculan dos regiones de Google Cloud"
    ],
-   "explanation": "Las TPU son aceleradores personalizados Google diseñado para entrenar y servir modelos ML. Junto con GPUs son parte de la capa de hardware de la IA Hypercomputer."
+   "explanation": "Las TPU son aceleradores personalizados que Google diseñó para entrenar y servir modelos de aprendizaje automático. Junto con las GPU, forman parte de la capa de hardware de AI Hypercomputer."
   },
   "GCDL-T1-054": {
    "stem": "Una empresa europea debe mantener los datos de los clientes almacenados dentro de la UE. ¿Cómo ayuda Google Cloud?",
@@ -541,25 +541,25 @@
    "explanation": "La residencia de datos significa controlar dónde se almacenan los datos. Los clientes eligen regiones para sus recursos, y Google Cloud ofrece controles para la soberanía de datos, como limitar los recursos a lugares aprobados."
   },
   "GCDL-T1-055": {
-   "stem": "Un equipo de operaciones quiere tableros de mandos de uso de CPU y solicitar latencia, con alertas cuando cruzan umbrales. ¿Qué producto encaja?",
+   "stem": "Un equipo de operaciones quiere paneles de uso de CPU y latencia de solicitudes, con alertas cuando superen ciertos umbrales. ¿Qué producto encaja?",
    "options": [
-    "Interconexión en la nube",
-    "Traducción en la nube",
-    "Perfiles en la nube",
-    "Vigilancia de la nube"
+    "Cloud Interconnect",
+    "Cloud Translation",
+    "Cloud Profiler",
+    "Cloud Monitoring"
    ],
-   "explanation": "Cloud Monitoring recopila métricas, construye tableros de control y envía alertas. Cloud Logging almacena registros, Cloud Trace muestra la solicitud de latencia a través de los servicios y Cloud Profiler muestra qué código utiliza la mayor CPU y memoria."
+   "explanation": "Cloud Monitoring recopila métricas, crea paneles y envía alertas. Cloud Logging almacena registros, Cloud Trace muestra la latencia de las solicitudes entre servicios y Cloud Profiler muestra qué código usa más CPU y memoria."
   },
   "GCDL-T1-056": {
-   "stem": "¿Cuáles son los beneficios empresariales del desarrollo de aplicaciones modernas con microservicios y servicios gestionados? (Elija dos.)",
+   "stem": "¿Cuáles son dos beneficios empresariales del desarrollo moderno de aplicaciones con microservicios y servicios administrados? (Elige dos opciones).",
    "options": [
-    "Los lanzamientos se aceleran porque los servicios gestionados manejan operaciones rutinarias",
-    "Los equipos pueden actualizar un servicio sin redistribuir toda la aplicación",
-    "Los servicios gestionados requieren que el equipo parche todos los servidores a mano",
-    "Toda la aplicación debe dejar de funcionar cuando se actualiza cualquier servicio único",
-    "Cada servicio debe ser escrito en el mismo idioma que todos los demás"
+    "Los lanzamientos se aceleran porque los servicios administrados se encargan de las operaciones rutinarias",
+    "Los equipos pueden actualizar un servicio sin volver a desplegar toda la aplicación",
+    "Los servicios administrados exigen que el equipo aplique parches manualmente a todos los servidores",
+    "Toda la aplicación debe detenerse cada vez que se actualiza un servicio",
+    "Todos los servicios deben escribirse en el mismo lenguaje de programación"
    ],
-   "explanation": "Los microservicios permiten a los equipos desplegar, escalar y fijar partes de una aplicación de forma independiente, y los servicios gestionados eliminan las tareas operacionales, lo que acelera las liberaciones y mejora la resiliencia."
+   "explanation": "Los microservicios permiten que los equipos desplieguen, escalen y corrijan partes de una aplicación de manera independiente, y los servicios administrados eliminan tareas operativas, lo que acelera los lanzamientos y mejora la resiliencia. Los servicios pueden utilizar distintos lenguajes de programación."
   },
   "GCDL-T1-057": {
    "stem": "Un fabricante está moviendo su plataforma analítica a la nube. ¿Cuáles dos resultados son beneficios comerciales típicos de ese movimiento? (Elija dos.)",
@@ -570,10 +570,10 @@
     "No es necesario planificar ningún control de seguridad o acceso en absoluto",
     "Pagar por la capacidad como se utiliza, no comprar para la carga máxima"
    ],
-   "explanation": "La agilidad (acelerar los entornos rápidamente) y la eficacia en función de los costos (pago para uso en lugar de comprar para el pico) son beneficios básicos de la nube. Cloud mejora la disponibilidad pero no puede prometer cero tiempo de inactividad, y el cliente sigue siendo dueño de control de acceso y habilidades de datos."
+   "explanation": "La agilidad (crear entornos rápidamente) y la rentabilidad (pagar por uso en vez de comprar capacidad para picos) son beneficios centrales de la nube. La nube mejora la disponibilidad pero no puede prometer cero tiempo de inactividad, y el cliente sigue siendo responsable del control de acceso y de las competencias en datos."
   },
   "GCDL-T1-058": {
-   "stem": "¿Cuáles son dos razones para la transmisión en tiempo real de análisis es valioso para un negocio moderno? (Elija dos.)",
+   "stem": "¿Cuáles son dos razones por las que el análisis de datos en streaming en tiempo real es valioso para una empresa moderna? (Elige dos opciones).",
    "options": [
     "Significa que los informes de lotes nunca pueden ser utilizados de nuevo por nadie",
     "Los niveles de stock y los precios pueden reaccionar a la demanda en segundos",
@@ -581,39 +581,39 @@
     "Elimina cualquier necesidad de almacenar datos una vez que el evento haya pasado",
     "El fraude puede ser marcado mientras una transacción sigue ocurriendo"
    ],
-   "explanation": "Streaming análisis de datos de procesos al llegar, por lo que el negocio puede actuar en el momento: bloquear el fraude, personalizar ofertas, ajustar stock o precios. Análisis de lotes y almacenamiento todavía tienen su lugar, y la calidad de los datos todavía tiene que ser gestionado."
+   "explanation": "El análisis en streaming procesa los datos a medida que llegan, de modo que la empresa puede actuar en el momento: bloquear fraude, personalizar ofertas o ajustar existencias o precios. El análisis por lotes y el almacenamiento siguen teniendo su lugar y todavía hay que gestionar la calidad de los datos."
   },
   "GCDL-T1-059": {
-   "stem": "¿Cuáles son dos ejemplos de AI agente que redefine cómo funcionan las personas? (Elija dos.)",
+   "stem": "¿Cuáles son dos ejemplos de cómo la IA agéntica transforma la forma de trabajar de las personas? (Elige dos opciones).",
    "options": [
-    "Un manual impreso que lista cada paso de la política de retorno de la empresa",
-    "Un agente de ventas que investiga una perspectiva y elabora una propuesta personalizada",
-    "Un informe estático enviado por correo electrónico a los administradores al final de cada mes",
-    "Un agente de soporte que busca un pedido y procesa el reembolso en sí mismo",
-    "Un índice de base de datos que hace que las búsquedas de clientes por ID funcionen más rápidamente"
+    "Un manual impreso que enumera todos los pasos de la política de devoluciones de la empresa",
+    "Un agente de ventas que investiga a un posible cliente y redacta una propuesta personalizada",
+    "Un informe estático enviado por correo a los gerentes al final de cada mes",
+    "Un agente de soporte que consulta un pedido y procesa el reembolso por sí mismo",
+    "Un índice de base de datos que acelera las consultas de clientes por ID"
    ],
-   "explanation": "Los agentes de IA actúan hacia un objetivo: razonan, utilizan herramientas y tareas completas en varios pasos, como resolver un caso de apoyo o preparar material de venta, con la supervisión de la gente. Los informes, manuales e índices no actúan por sí solos."
+   "explanation": "Los agentes de IA actúan para alcanzar un objetivo: razonan, usan herramientas y completan tareas de varios pasos, como resolver un caso de soporte o preparar material de ventas, bajo supervisión humana. Los informes, manuales e índices no actúan por sí solos."
   },
   "GCDL-T1-060": {
-   "stem": "¿Qué dos declaraciones describen un modelo de seguridad de cero-verdad? (Elija dos.)",
+   "stem": "¿Qué dos afirmaciones describen un modelo de seguridad de confianza cero? (Elige dos opciones).",
    "options": [
-    "Una vez que un usuario se inscribe, todos los sistemas confían en ellos durante el año",
-    "Un firewall perímetro fuerte elimina la necesidad de cualquier señal-en",
-    "Los usuarios en lugares de confianza, como la red de oficinas, se permiten automáticamente",
-    "El acceso depende de la identidad y el contexto, como la salud de los dispositivos",
-    "Cada solicitud de acceso es verificada, incluso desde dentro de la red"
+    "Una vez que un usuario inicia sesión, todos los sistemas confían en él durante un año",
+    "Un firewall perimetral sólido elimina la necesidad de iniciar sesión",
+    "Los usuarios en lugares de confianza, como la red de la oficina, obtienen acceso automáticamente",
+    "El acceso depende de la identidad y del contexto, como el estado del dispositivo",
+    "Se verifica cada solicitud de acceso, incluso desde dentro de la red"
    ],
-   "explanation": "Cero confianza no supone una confianza implícita basada en la ubicación de la red. Cada solicitud se verifica contra la identidad y el contexto, como el usuario, dispositivo y ubicación. Enfoque de Google BeyondCorp y Identidad-Aware Proxy lo aplican."
+   "explanation": "La confianza cero no presupone confianza implícita basada en la ubicación de red. Cada solicitud se verifica según la identidad y el contexto, como el usuario, dispositivo y ubicación. El enfoque BeyondCorp de Google e Identity-Aware Proxy lo aplican."
   },
   "GCDL-T2-001": {
-   "stem": "¿Cuál es la mejor definición de la informática de la nube?",
+   "stem": "¿Cuál es la mejor definición de computación en la nube?",
    "options": [
-    "Acceso a la energía de computación y almacenamiento a través de una red, pagado como utilizado",
-    "Un solo gran ordenador que cada cliente comparte al mismo tiempo en un sistema operativo",
-    "Los propios servidores de una empresa en un armario cerrado que sólo su personal puede llegar",
-    "Software que se instala desde un disco y se ejecuta sólo en el propio portátil del usuario"
+    "Acceso bajo demanda a capacidad de cómputo y almacenamiento a través de una red, pagando según el uso",
+    "Una sola computadora grande que todos los clientes comparten al mismo tiempo en un único sistema operativo",
+    "Los servidores propios de una empresa en un cuarto cerrado al que solo accede su personal",
+    "Software instalado desde un disco que solo se ejecuta en el portátil del usuario"
    ],
-   "explanation": "Cloud computing ofrece compute, almacenamiento, bases de datos y otros servicios bajo demanda en una red, generalmente Internet, con precios de pago medidos como-go. Los servidores autogestionados son infraestructura en locales."
+   "explanation": "La computación en la nube proporciona cómputo, almacenamiento, bases de datos y otros servicios bajo demanda a través de una red, normalmente Internet, con precios de pago por uso medido. Los servidores autoadministrados son infraestructura local."
   },
   "GCDL-T2-002": {
    "stem": "¿Qué declaración explica mejor por qué los datos son centrales para la transformación digital?",
@@ -623,20 +623,20 @@
     "Revela tendencias, informa decisiones y alimenta AI",
     "Reemplaza la necesidad de cualquier estrategia de la empresa en absoluto"
    ],
-   "explanation": "Los datos generan información en tiempo real, muestran tendencias, guían decisiones estratégicas y son la materia prima para AI y ML. Su valor proviene de ser recogido, gobernado y activado, no de ser impreso o vendido."
+   "explanation": "Los datos generan información en tiempo real, muestran tendencias, guían decisiones estratégicas y son la materia prima para IA y aprendizaje automático. Su valor proviene de recopilarse, gestionarse bajo normas de gobernanza y aprovecharse, no de imprimirse ni venderse."
   },
   "GCDL-T2-003": {
    "stem": "¿Qué mejor describe la inteligencia empresarial (BI)?",
    "options": [
-    "Herramientas y prácticas para analizar datos de negocios y mostrarlo en informes y paneles de control",
-    "Un modelo que escribe una nueva copia de marketing en respuesta a un aviso de un usuario de negocios",
-    "Un chip diseñado por Google para entrenar modelos muy grandes mucho más rápido que los procesadores generales",
-    "Una regla que debe tomar cada decisión de negocio por un agente automatizado de inteligencia artificial solo"
+    "Herramientas y prácticas para analizar datos empresariales y mostrarlos en informes y paneles",
+    "Un modelo que redacta nuevo contenido de marketing a partir de una instrucción de un usuario de negocio",
+    "Un chip diseñado por Google para entrenar modelos muy grandes mucho más rápido que los procesadores de uso general",
+    "Una regla según la cual todas las decisiones empresariales deben ser tomadas exclusivamente por un agente de IA automatizado"
    ],
-   "explanation": "La inteligencia empresarial convierte los datos de negocios en informes, paneles y análisis que ayudan a las personas a tomar decisiones. Describe lo que pasó; ML y generación de inteligencia artificial predicen o crean."
+   "explanation": "La inteligencia empresarial convierte los datos de negocio en informes, paneles y análisis que ayudan a las personas a tomar decisiones. Describe lo que ocurrió; el aprendizaje automático y la IA generativa predicen o crean."
   },
   "GCDL-T2-004": {
-   "stem": "Malware encripta los archivos de una empresa y exige el pago de la llave. ¿Qué defensa mejor limita el impacto del negocio?",
+   "stem": "Un programa malicioso cifra los archivos de una empresa y exige un pago a cambio de la clave. ¿Qué defensa limita mejor el impacto empresarial?",
    "options": [
     "Respaldos regulares y protegidos que pueden ser restaurados",
     "Guardar cada archivo en una carpeta compartida",
@@ -646,14 +646,14 @@
    "explanation": "Ransomware es malware que cifra datos y exige pago. Respaldos aislados y probados regularmente permiten a una organización restaurar sin pagar; la resistencia cibernética también incluye detección y respuesta."
   },
   "GCDL-T2-005": {
-   "stem": "Durante la evaluación, una empresa encuentra una vieja herramienta de reportaje que nadie ha utilizado en dos años. ¿Cuál es la decisión de migración correcta para ella?",
+   "stem": "Durante la evaluación, una empresa descubre una antigua herramienta de informes que nadie ha utilizado en dos años. ¿Cuál es la decisión de migración adecuada?",
    "options": [
-    "Retire",
-    "Rehénalo",
-    "Reimaginarlo",
-    "Refactorlo"
+    "Retirarla",
+    "Realojarla",
+    "Rediseñarla",
+    "Refactorizarla"
    ],
-   "explanation": "La jubilación apaga las aplicaciones que ya no son necesarias, lo que reduce el esfuerzo y el coste de la migración. Mantener una aplicación donde es por ahora, por ejemplo debido a una compra reciente de hardware o una dependencia."
+   "explanation": "Retirar consiste en apagar aplicaciones que ya no se necesitan, lo que reduce el esfuerzo y el costo de migración. Conservar mantiene una aplicación donde está por el momento, por ejemplo, por una compra reciente de hardware o una dependencia."
   },
   "GCDL-T2-006": {
    "stem": "Al comparar los costos locales y de nube, ¿por qué una empresa debería considerar el costo total de la propiedad (TCO)?",
@@ -666,24 +666,24 @@
    "explanation": "TCO añade cada costo de ejecutar un sistema a lo largo de su vida: hardware, licencias de software, instalaciones, energía, refrigeración, mantenimiento y personas. Comparando sólo los precios del servidor subestima el costo en el local."
   },
   "GCDL-T2-007": {
-   "stem": "¿Cuál de estos motiva a una organización para buscar la transformación digital?",
+   "stem": "¿Qué suele motivar más a una organización a buscar la transformación digital?",
    "options": [
     "Deseo de mantener los mismos procesos para la próxima década",
     "Clientes que esperan experiencias digitales más rápidas y personales",
     "Una regla que cada empresa debe moverse a la nube por ley pronto",
     "Una necesidad de comprar más hardware en el local cada año"
    ],
-   "explanation": "Cambiar las expectativas de los clientes y la presión competitiva son los conductores más comunes. Ninguna ley general requiere adopción de la nube, y mantener los procesos sin cambios es lo opuesto a la transformación."
+   "explanation": "Los cambios en las expectativas de los clientes y la presión competitiva son los motivadores más comunes. Ninguna ley general exige adoptar la nube, y mantener los procesos sin cambios es lo contrario de la transformación."
   },
   "GCDL-T2-008": {
-   "stem": "Una aerolínea comparte sus datos de viaje con un socio del hotel bajo un acuerdo. Al hotel, ¿qué tipo de datos es este?",
+   "stem": "Una aerolínea comparte los datos de viaje de sus clientes con un hotel asociado mediante un acuerdo. Para el hotel, ¿de qué tipo de datos se trata?",
    "options": [
     "Datos públicos abiertos",
-    "Datos de segundas partes",
-    "Datos de primera instancia",
+    "Datos de segunda parte",
+    "Datos de primera parte",
     "Datos de terceros"
    ],
-   "explanation": "Los datos de segundas partes son los datos de primera parte de otra organización que comparte directamente con usted, generalmente a través de una asociación. Los datos de terceros se compran a los agregadores que no lo recopilaron de sus propios clientes."
+   "explanation": "Los datos de segunda parte son datos de primera parte de otra organización que comparte directamente contigo, normalmente mediante una alianza. Los datos de terceros se compran a agregadores que no los recopilaron de sus propios clientes."
   },
   "GCDL-T2-009": {
    "stem": "¿Cuál es la diferencia entre análisis de datos y aprendizaje automático?",
@@ -693,17 +693,17 @@
     "Análisis examina los datos para encontrar información; ML construye modelos que aprenden de datos para hacer predicciones",
     "Análisis no necesita datos, mientras que ML trabaja sólo en datos que se han impreso primero en papel"
    ],
-   "explanation": "Los datos de análisis de datos estudian datos para responder preguntas y encontrar patrones. ML utiliza datos para formar modelos que luego hacen predicciones o decisiones sobre nuevos datos."
+   "explanation": "El análisis de datos estudia datos para responder preguntas y detectar patrones. El aprendizaje automático usa datos para entrenar modelos que después hacen predicciones o toman decisiones sobre datos nuevos. A menudo trabajan en conjunto."
   },
   "GCDL-T2-010": {
-   "stem": "Un empleado recibe un email que parece que es de IT, pidiéndoles que firmen a través de un enlace para mantener su cuenta. ¿Qué amenaza es esta, y qué protege mejor?",
+   "stem": "Un empleado recibe un correo que parece provenir de TI y le pide iniciar sesión mediante un enlace para conservar su cuenta. ¿Qué amenaza es y qué ofrece la mejor protección?",
    "options": [
     "Phishing; claves de seguridad u otra verificación de dos pasos resistente al phishing",
     "DDoS; un servidor web más grande que puede manejar más tráfico en tiempos pico",
     "Daño físico; traslado de la oficina a un edificio con paredes más fuertes",
     "Criptominización; apagar cada VM al final de cada día"
    ],
-   "explanation": "Phishing engaña a la gente para que le dé credenciales. Verificación de 2 pasos fuerte, especialmente las claves de seguridad resistentes al phishing, significa que una contraseña robada por sí sola no es suficiente para tener en cuenta."
+   "explanation": "El phishing engaña a las personas para obtener sus credenciales. Una verificación sólida en dos pasos, especialmente con claves de seguridad resistentes al phishing, significa que una contraseña robada por sí sola no basta para tomar control de la cuenta."
   },
   "GCDL-T2-011": {
    "stem": "Una empresa reescribe su sistema de pedidos monolíticos en microservicios containerizzatos para utilizar servicios autocalificados y gestionados. ¿Qué enfoque es este?",

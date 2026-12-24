@@ -1369,44 +1369,44 @@
    "explanation": "SSO concentra el acceso en una credencial, convirtiéndola en un objetivo de gran valor. La MFA sólida en el inicio de sesión SSO es la contramedida habitual."
   },
   "CISSP-T2-036": {
-   "stem": "¿Qué control BEST evita que el malware desconocido se ejecute en un ordenador de quiosco?",
+   "stem": "¿Qué control evita MEJOR que el malware desconocido se ejecute en un ordenador de quiosco?",
    "options": [
     "Lista de aplicaciones permitidas",
     "Antivirus basado en firmas",
     "Un IDS basado en host en modo de alerta",
     "Análisis semanal de vulnerabilidad"
    ],
-   "explanation": "Permitir que la lista de permisos sólo los programas aprobados, que bloquea el nuevo malware que las firmas no saben. Se adapta a los sistemas de propósito fijo, como los quioscos."
+   "explanation": "La lista de aplicaciones permitidas solo autoriza los programas aprobados, lo que bloquea el malware nuevo que las firmas no reconocen. Es adecuada para sistemas de finalidad fija, como los quioscos."
   },
   "CISSP-T2-037": {
-   "stem": "Un disco duro fallido tenía datos secretos y no se puede encender. ¿Cuál es el método de sanitización apropiado MOST?",
+   "stem": "Un disco duro averiado contenía datos de nivel Alto Secreto y no se puede encender. ¿Cuál es el método de eliminación segura MÁS apropiado?",
    "options": [
-    "Destrucción física, como la trituración o la desintegración",
-    "Reformando el disco en un laboratorio de recuperación",
-    "Un sobreescritura de tres pasos con datos aleatorios",
-    "Borrar críptográfico usando los comandos del controlador y firmware propios del disco"
+    "Destrucción física, como trituración o desintegración",
+    "Reformatear el disco en un laboratorio de recuperación",
+    "Sobrescribirlo en tres pasadas con datos aleatorios",
+    "Borrado criptográfico mediante el controlador y los comandos de firmware propios de la unidad"
    ],
-   "explanation": "Una unidad que no se puede encender el poder no puede ser sobrescrito o cripto-esed fiablemente. Para datos altamente sensibles, la destrucción es el método asegurado."
+   "explanation": "Una unidad que no se puede encender no se puede sobrescribir ni someter a borrado criptográfico de forma fiable. Para datos altamente sensibles, la destrucción es el método garantizado."
   },
   "CISSP-T2-038": {
-   "stem": "¿Qué control defiende contra la falsificación de pedido cruzado?",
+   "stem": "¿Qué control protege contra la falsificación de solicitudes entre sitios (CSRF)?",
    "options": [
     "Cifrar la contraseña del usuario en la base de datos",
-    "Permitir cualquier origen a través de la configuración de CORS",
-    "Tokens anti-CSRF atados a la sesión del usuario",
-    "Tiempos de duración para la comodidad"
+    "Permitir cualquier origen mediante la configuración de CORS",
+    "Tokens anti-CSRF vinculados a la sesión del usuario",
+    "Tiempos de espera de sesión largos por comodidad"
    ],
-   "explanation": "CSRF engaña a un navegador conectado para enviar una solicitud no deseada. Un token al azar por sesión o forma, además de las cookies de SameSite, permite que el servidor rechace solicitudes falsificadas."
+   "explanation": "CSRF engaña al navegador de un usuario que ha iniciado sesión para que envíe una solicitud no deseada. Un token aleatorio por sesión o formulario, junto con cookies SameSite, permite que el servidor rechace solicitudes falsificadas."
   },
   "CISSP-T2-039": {
-   "stem": "Un equipo informa que sus casos de prueba ejercen el 60% de las vías de código de la aplicación. ¿Qué es esta métrica?",
+   "stem": "Un equipo informa que sus casos de prueba ejercitan el 60% de las rutas de código de la aplicación. ¿Qué métrica es esta?",
    "options": [
     "Análisis de la cobertura de los ensayos",
     "Densidad de defectos",
     "Tiempo medio para detectar",
     "Objetivo de tiempo de recuperación"
    ],
-   "explanation": "La cobertura del código mide cuánto del código que se ejercen las pruebas. La baja cobertura significa que los defectos pueden ocultarse en caminos sin probar."
+   "explanation": "La cobertura de código mide qué parte del código ejercitan las pruebas. Una cobertura baja significa que puede haber defectos ocultos en rutas no probadas."
   },
   "CISSP-T2-040": {
    "stem": "Un equipo de marketing quiere recopilar datos biométricos de los clientes para una característica menor. La exposición legal es alta y el beneficio es pequeño. ¿Cuál respuesta es MOST apropiado?",
@@ -1416,57 +1416,57 @@
     "Mitigar el riesgo encriptando los datos biométricos en reposo",
     "Transferir el riesgo comprando una póliza de seguro más grande"
    ],
-   "explanation": "Cuando el costo y la exposición de una actividad superan su beneficio, la respuesta más limpia es la evitación: no emprendan la actividad. La mitigación todavía deja la exposición legal de la retención de biometría."
+   "explanation": "Si el costo y la exposición de una actividad superan su beneficio, la respuesta más clara es la evitación: no realizar esa actividad. La mitigación sigue dejando la exposición legal asociada a conservar datos biométricos."
   },
   "CISSP-T2-041": {
-   "stem": "¿Qué debilidad de Diffie-Hellman, sin precedentes, permite que un atacante lea el tráfico?",
+   "stem": "¿Qué debilidad de Diffie-Hellman básico sin autenticación permite a un atacante en ruta leer el tráfico?",
    "options": [
     "Envía el secreto compartido a través de la red",
-    "No autentica ninguna fiesta",
-    "Funciona sólo con llaves simétricas de 56 bits o menos",
-    "Un eavesdrop pasivo puede computar el secreto compartido"
+    "No autentica a ninguna de las partes",
+    "Funciona solo con claves simétricas de 56 bits o menos",
+    "Un observador pasivo puede calcular el secreto compartido"
    ],
-   "explanation": "Diffie-Hellman da a dos partes un secreto compartido que un eavesdropper pasivo no puede computar, y el secreto en sí nunca es enviado. Pero ninguno sabe con quién está hablando, por lo que un atacante en el medio puede hacer un intercambio separado con cada uno. Firmar los valores intercambiados, por ejemplo con certificados como en TLS, añade la autenticación perdida."
+   "explanation": "Diffie-Hellman proporciona a dos partes un secreto compartido que un observador pasivo no puede calcular; el secreto nunca se envía. Sin embargo, ninguna parte sabe con quién se comunica, por lo que un atacante intermediario puede realizar un intercambio independiente con cada una. Firmar los valores intercambiados, por ejemplo con certificados como en TLS, añade la autenticación que falta."
   },
   "CISSP-T2-042": {
-   "stem": "Los contratistas necesitan acceso del navegador a un portal interno desde dispositivos no gestionados. ¿Qué método de acceso remoto expone el LEAST?",
+   "stem": "Los contratistas necesitan acceso desde el navegador a un portal interno mediante dispositivos no administrados. ¿Qué método de acceso remoto proporciona la MENOR exposición?",
    "options": [
-    "Un portal sin cliente TLS que publica solamente esa aplicación",
-    "Un cliente IPsec de un canal completo en cada dispositivo contratista",
-    "Un túnel de sitio a sitio IPsec para cada contratista",
-    "RDP directo desde Internet a un servidor de salto endurecido dentro de la red"
+    "Portal TLS sin cliente que publica únicamente esa aplicación",
+    "Cliente IPsec de túnel completo en cada dispositivo del contratista",
+    "Túnel IPsec de sitio a sitio con cada contratista",
+    "RDP directo desde Internet a un servidor de salto reforzado dentro de la red"
    ],
-   "explanation": "Un portal TLS sin cliente da acceso a la aplicación publicada solo, y nada tiene que instalarse en el dispositivo no gestionado. Los túneles completos exponen la red a ella."
+   "explanation": "El portal TLS sin cliente permite acceder únicamente a la aplicación publicada, sin instalar nada en el dispositivo no administrado. Los túneles completos exponen la red al dispositivo."
   },
   "CISSP-T2-043": {
-   "stem": "Los ingenieros de red necesitan autorización por encargo en los routers, con toda la carga útil AAA cifrada en tránsito. ¿Qué protocolo se ajusta?",
+   "stem": "Los ingenieros de red necesitan autorización por comando en los routers, con toda la carga útil AAA cifrada en tránsito. ¿Qué protocolo corresponde?",
    "options": [
     "SNMPv1",
     "RADIUS",
     "TACACS+",
     "LDAP"
    ],
-   "explanation": "TACACS+ se ejecuta sobre TCP, cifra toda la carga útil y separa las funciones de AAA, permitiendo la autorización por encargo. RADIUS utiliza UDP, encripta únicamente la contraseña y combina autenticación y autorización."
+   "explanation": "TACACS+ opera sobre TCP, cifra toda la carga útil y separa las funciones AAA, permitiendo autorización por comando. RADIUS utiliza UDP, cifra solo la contraseña y combina autenticación y autorización."
   },
   "CISSP-T2-044": {
-   "stem": "Una amenaza reporta una nueva campaña dirigida a la industria de la empresa con indicadores específicos. ¿Qué debe hacer el SOC?",
+   "stem": "Una fuente de inteligencia de amenazas informa de una nueva campaña dirigida al sector de la empresa con indicadores específicos. ¿Qué debe hacer PRIMERO el SOC?",
    "options": [
-    "Bloquear todo tráfico de todos los países nombrados en el informe",
-    "Espera hasta que la campaña aparezca en las noticias",
-    "Recompilado todos los servidores como precaución",
-    "Busque sus registros y sistemas para esos indicadores"
+    "Bloquear todo el tráfico de todos los países mencionados en el informe",
+    "Esperar hasta que la campaña aparezca en las noticias",
+    "Reconstruir todos los servidores como precaución",
+    "Buscar esos indicadores en sus registros y sistemas"
    ],
-   "explanation": "La caza de amenazas con los indicadores muestra si la organización ya está afectada. Detección y bloques pueden ser ajustados a los indicadores específicos."
+   "explanation": "La búsqueda proactiva de amenazas con los indicadores revela si la organización ya está afectada. Después se pueden ajustar las detecciones y los bloqueos a esos indicadores específicos."
   },
   "CISSP-T2-045": {
-   "stem": "¿En qué fase del ciclo de vida de datos se debería clasificar el IINST?",
+   "stem": "¿En qué fase del ciclo de vida de los datos se debe asignar PRIMERO la clasificación?",
    "options": [
     "Uso",
-    "Crear",
-    "Archivo",
-    "Tienda"
+    "Creación",
+    "Archivado",
+    "Almacenamiento"
    ],
-   "explanation": "Los datos deben ser clasificados cuando se crea o recoge, por lo que cada fase posterior aplica los controles adecuados. Esperar hasta que el almacenamiento o el uso deja desprotegido por un tiempo."
+   "explanation": "Los datos deben clasificarse cuando se crean o recopilan para que cada fase posterior aplique los controles correctos. Esperar hasta el almacenamiento o el uso los deja desprotegidos durante un tiempo."
   },
   "CISSP-T2-046": {
    "stem": "La API de una aplicación móvil devuelve el registro de cualquier cliente cuando se cambia el número de registro en la URL. ¿Cuál es la causa raíz?",
@@ -1476,7 +1476,7 @@
     "Falta de controles de autorización de nivel de objeto en el servidor",
     "Los números de registro son demasiado cortos"
    ],
-   "explanation": "Esta es una autorización de nivel de objeto roto: el servidor debe confirmar que el callador puede acceder a cada objeto solicitado, no depender de la aplicación para ocultar IDs."
+   "explanation": "Se trata de una autorización a nivel de objeto defectuosa: el servidor debe confirmar que quien realiza la solicitud puede acceder a cada objeto solicitado, en vez de depender de que la aplicación oculte los identificadores."
   },
   "CISSP-T2-047": {
    "stem": "¿Qué prueba comprueba que dos componentes intercambian datos correctamente a través de su API, incluyendo el manejo de errores?",
@@ -1491,105 +1491,105 @@
   "CISSP-T2-048": {
    "stem": "Se hacen copias de seguridad de la base de datos de pedidos cada 4 horas. Según el análisis de impacto en el negocio (BIA), se pueden perder como máximo 15 minutos de transacciones. ¿Qué requisito incumple el diseño actual?",
    "options": [
-    "El tiempo máximo tolerable",
-    "Objetivo del punto de recuperación",
-    "Objetivo del tiempo de recuperación",
-    "El tiempo medio entre fallas"
+    "Tiempo máximo tolerable de inactividad",
+    "Objetivo de punto de recuperación",
+    "Objetivo de tiempo de recuperación",
+    "Tiempo medio entre fallos"
    ],
-   "explanation": "La RPO es la pérdida de datos máxima aceptable medida en el tiempo. Un intervalo de respaldo de 4 horas puede perder hasta 4 horas de datos, por lo que el encuentro de un RPO de 15 minutos necesita copias de seguridad más frecuentes, la publicación o la replicación. La RTO y MTD se refieren a cuánto dura el outage, no cuántos datos se pierden."
+   "explanation": "El RPO es la pérdida de datos máxima aceptable medida en tiempo. Un intervalo de copia de seguridad de 4 horas puede causar la pérdida de hasta 4 horas de datos; cumplir un RPO de 15 minutos requiere copias más frecuentes, registro de transacciones o replicación. El RTO y el MTD se refieren a cuánto dura la interrupción, no a cuántos datos se pierden."
   },
   "CISSP-T2-049": {
-   "stem": "¿Cuál es el factor importante de la MOST en la seguridad de un sistema de cifrado bien diseñado?",
+   "stem": "¿Cuál es el factor MÁS importante en la seguridad de un sistema de cifrado bien diseñado?",
    "options": [
-    "El secreto del algoritmo",
+    "Secreto del algoritmo",
     "Velocidad del procesador",
-    "Longitud del cifertexto",
-    "Protección de las llaves"
+    "Longitud del texto cifrado",
+    "Protección de las claves"
    ],
-   "explanation": "Bajo el principio de Kerckhoffs, un sistema debe permanecer seguro incluso si todo excepto la clave es pública. Generación clave, almacenamiento, rotación y destrucción son donde los sistemas generalmente fallan."
+   "explanation": "Según el principio de Kerckhoffs, un sistema debería permanecer seguro aunque todo excepto la clave sea público. La generación, el almacenamiento, la rotación y la destrucción de las claves son los puntos en los que suelen fallar los sistemas."
   },
   "CISSP-T2-050": {
    "stem": "Un atacante establece un punto de acceso con el mismo nombre que la red corporativa para capturar los logins de usuario. ¿Cómo se llama esto?",
    "options": [
-    "Evil twin",
+    "Evil twin (gemelo malicioso)",
     "Bluejacking",
-    "MAC flooding",
-    "Timbre de guerra"
+    "Saturación de la tabla MAC (MAC flooding)",
+    "War chalking"
    ],
    "explanation": "Un gemelo maligno imita a un SSID legítimo. 802.1X con validación de certificados de servidor ayuda a los clientes a rechazar un punto de acceso que no puede demostrar su identidad."
   },
   "CISSP-T2-051": {
-   "stem": "RRHHH notifica IT de renuncias una semana después de que la gente se vaya. ¿Cuál es la mejor mejora?",
+   "stem": "RR. HH. notifica a TI las renuncias una semana después de que las personas se marchen. ¿Cuál es la MEJOR mejora?",
    "options": [
-    "Ejecutar un informe mensual de cuentas que no han iniciado sesión y deshabilitarlos después de su revisión",
-    "Pedir a los administradores que digan a los usuarios que no entren después de salir",
-    "Automatizar la desprovisión del sistema de registro de RRHH en la fecha de terminación",
-    "Cortar la contraseña expiar a 7 días para todos"
+    "Ejecutar un informe mensual de cuentas que no han iniciado sesión y desactivarlas después de revisarlas",
+    "Pedir a los responsables que indiquen a los usuarios que no inicien sesión después de marcharse",
+    "Automatizar el desaprovisionamiento desde el sistema oficial de RR. HH. en la fecha de desvinculación",
+    "Reducir la caducidad de las contraseñas a 7 días para todos"
    ],
-   "explanation": "Vincular la gestión de identidad a eventos de RRH elimina el acceso a tiempo y consistentemente. Los informes de cuenta de Dormant encuentran lagunas tardías, después de la ventana de riesgo."
+   "explanation": "Vincular la gestión de identidades a los eventos de RR. HH. elimina el acceso a tiempo y de manera coherente. Los informes de cuentas inactivas detectan las deficiencias tarde, después de la ventana de riesgo."
   },
   "CISSP-T2-052": {
-   "stem": "Qué herramienta construye una línea de base del comportamiento normal de cada usuario y alertas sobre desviaciones, como un inicio de sesión en 3 a. m. ¿desde un nuevo país?",
+   "stem": "¿Qué herramienta crea una línea de referencia del comportamiento normal de cada usuario y alerta sobre desviaciones, como un inicio de sesión a las 3 a. m. desde un país nuevo?",
    "options": [
     "Traducción de direcciones de red",
-    "Análisis de comportamiento de usuario y entidad",
-    "Un caché de proxy web",
-    "SIG basados en la firma"
+    "Análisis del comportamiento de usuarios y entidades",
+    "Caché de proxy web",
+    "IDS basado en firmas"
    ],
-   "explanation": "La UEBA utiliza estadísticas y aprendizaje automático para detectar anomalías que las reglas y firmas pierden, como cuentas comprometidas y amenazas internas."
+   "explanation": "UEBA utiliza estadísticas y aprendizaje automático para detectar anomalías que las reglas y firmas no detectan, como cuentas comprometidas y amenazas internas."
   },
   "CISSP-T2-053": {
-   "stem": "¿Cuál es la salida PRIMARY de un análisis de impacto empresarial?",
+   "stem": "¿Cuál es el resultado PRINCIPAL de un análisis de impacto empresarial?",
    "options": [
-    "Una lista de vulnerabilidades en cada sistema crítico",
+    "Lista de vulnerabilidades de cada sistema crítico",
     "Procesos críticos clasificados con sus requisitos de tiempo de recuperación",
     "Procedimientos técnicos detallados para restaurar servidores",
-    "El costo de un sitio caliente en comparación con el costo de un sitio caliente o frío"
+    "Costo de un sitio caliente comparado con el de uno templado o frío"
    ],
-   "explanation": "El BIA identifica funciones empresariales críticas, el impacto de perderlas con el tiempo, y su MTD, RTO y RPO. Las estrategias y procedimientos vienen más adelante en el proceso de planificación."
+   "explanation": "El BIA identifica funciones empresariales críticas, el impacto de su pérdida con el tiempo y sus MTD, RTO y RPO. Las estrategias y procedimientos vienen más adelante en la planificación."
   },
   "CISSP-T2-054": {
    "stem": "¿Qué métrica es un indicador clave de riesgo en lugar de un indicador clave de rendimiento?",
    "options": [
-    "El porcentaje de entradas de asistencia privada dentro de un día",
-    "Número de sesiones de sensibilización sobre seguridad que se imparten a empleados y contratistas en este trimestre",
-    "El número de vulnerabilidades críticas mayores de 30 días en sistemas de Internet",
-    "El presupuesto gastado en herramientas de seguridad este año"
+    "Porcentaje de tickets de la mesa de ayuda cerrados en un día",
+    "Número de sesiones de concienciación sobre seguridad impartidas a empleados y contratistas durante el trimestre",
+    "Número de vulnerabilidades críticas con más de 30 días en sistemas expuestos a Internet",
+    "Presupuesto gastado en herramientas de seguridad este año"
    ],
-   "explanation": "Un KRI indica una creciente exposición, como el envejecimiento de vulnerabilidades críticas en sistemas expuestos. Los KPI miden lo bien que están realizando los procesos."
+   "explanation": "Un KRI indica una exposición creciente, como vulnerabilidades críticas antiguas en sistemas expuestos. Los KPI miden el rendimiento de los procesos."
   },
   "CISSP-T2-055": {
    "stem": "Un formulario web recopila las fechas de nacimiento de los clientes, pero ningún proceso de negocios los utiliza. ¿Qué debe recomendar el gestor de privacidad?",
    "options": [
-    "Dejar de recoger las fechas de nacimiento y eliminar las ya tenidas",
-    "Máscara las fechas de nacimiento en cada pantalla",
-    "Limitar el acceso a las fechas de nacimiento almacenadas al equipo de marketing",
+    "Dejar de recopilar fechas de nacimiento y eliminar las ya conservadas",
+    "Enmascarar las fechas de nacimiento en todas las pantallas",
+    "Limitar al equipo de marketing el acceso a las fechas de nacimiento almacenadas",
     "Cifrar las fechas de nacimiento en la base de datos"
    ],
-   "explanation": "La minimización de datos significa recoger sólo lo que se necesita para un propósito declarado. Los datos que no se recogen no pueden ser violados, lo que supera la protección."
+   "explanation": "La minimización de datos consiste en recopilar solo lo necesario para una finalidad declarada. Los datos no recopilados no pueden sufrir una brecha, lo que es preferible a protegerlos."
   },
   "CISSP-T2-056": {
-   "stem": "Una base de datos contiene dos versiones de un registro en diferentes niveles de clasificación, por lo que los usuarios de menor limpieza no pueden inferir que los datos secretos existen. ¿Qué es esta técnica?",
+   "stem": "Una base de datos contiene dos versiones de un registro en distintos niveles de clasificación, de modo que los usuarios con menor autorización de seguridad no puedan inferir que existen datos secretos. ¿Qué técnica es esta?",
    "options": [
     "Normalización",
     "Minería de datos",
-    "Poliinstantiation",
+    "Poliinstanciación",
     "Agregación"
    ],
-   "explanation": "La poliinstantiación crea múltiples instancias de un registro en diferentes niveles, lo que evita la inferencia sobre información de mayor calidad."
+   "explanation": "La poliinstanciación crea varias instancias de un registro en distintos niveles, lo que impide inferir información de mayor clasificación."
   },
   "CISSP-T2-057": {
-   "stem": "Un atacante tiene muchos mensajes de texto claro y sus criptografías coincidentes, y los utiliza para resolver la clave. ¿Qué tipo de ataque es este?",
+   "stem": "Un atacante tiene muchos mensajes de texto plano y sus correspondientes textos cifrados, y los utiliza para averiguar la clave. ¿Qué tipo de ataque es este?",
    "options": [
-    "Cifratexto elegido",
+    "Texto cifrado elegido",
     "Ataque de cumpleaños",
-    "Conocido texto",
-    "Sólo texto cifrado"
+    "Texto plano conocido",
+    "Solo texto cifrado"
    ],
-   "explanation": "En un ataque de texto conocido, el atacante tiene pares de texto y criptografía. En un ataque de texto elegido el atacante puede elegir los flexículos para ser cifrado."
+   "explanation": "En un ataque de texto plano conocido, el atacante tiene pares de texto plano y texto cifrado. En un ataque de texto plano elegido, puede escoger los textos planos que se cifrarán."
   },
   "CISSP-T2-058": {
-   "stem": "Una compañía quiere detectar ataques que pasan su cortafutistas perimetral hacia servidores internos. ¿Dónde debería ir un sensor de red IDS primero?",
+   "stem": "Una empresa quiere detectar ataques que superan su firewall perimetral y se dirigen a servidores internos. ¿Dónde debe situar PRIMERO un sensor IDS de red?",
    "options": [
     "En cada portátil empleado",
     "En la red de almacenamiento de copia de seguridad, donde se guardan copias de todos los datos del servidor",
@@ -1599,32 +1599,32 @@
    "explanation": "Un sensor dentro del cortafuegos ve el tráfico que pasó el perímetro, por lo que sus alertas se refieren a amenazas reales a servidores internos. En el exterior, ve mayormente el ruido bloqueado."
   },
   "CISSP-T2-059": {
-   "stem": "¿Qué control reduce el riesgo de que alguien use una estación de trabajo registrada quede sin respuesta?",
+   "stem": "¿Qué control reduce el riesgo de que alguien utilice una estación de trabajo desatendida con una sesión iniciada?",
    "options": [
     "Una contraseña más larga y compleja para la cuenta del usuario",
-    "Una cerradura automática de pantalla después de un corto período de ocio",
+    "Bloqueo automático de pantalla tras un periodo breve de inactividad",
     "Antivirus con actualizaciones diarias",
     "Cifrado de disco completo"
    ],
-   "explanation": "Los plazos de sesión y las cerraduras de pantalla dejan de usar una sesión sin supervisión. El cifrado de discos protege los datos cuando el dispositivo está apagado, no mientras se abre una sesión."
+   "explanation": "Los tiempos de espera de sesión y los bloqueos de pantalla impiden usar una sesión desatendida. El cifrado de disco protege los datos cuando el dispositivo está apagado, no mientras hay una sesión abierta."
   },
   "CISSP-T2-060": {
-   "stem": "Un gerente senior con Top Secret desbloqueo pide leer un archivo de proyecto Secreto sin relación con el trabajo del gerente. ¿Qué debe pasar?",
+   "stem": "Un alto directivo con autorización de nivel Alto Secreto pide leer un archivo de proyecto de nivel Secreto no relacionado con su trabajo. ¿Qué debe ocurrir?",
    "options": [
-    "El acceso debe ser negado porque el gerente no tiene necesidad de saber",
-    "El acceso debe concederse una vez que el administrador firma un acuerdo de no divulgación",
-    "El acceso debe concederse porque la autorización es mayor",
-    "El acceso debe concederse por un tiempo limitado"
+    "Denegar el acceso porque el directivo no tiene necesidad de conocer esa información",
+    "Conceder acceso una vez que el directivo firme un acuerdo de confidencialidad",
+    "Conceder acceso porque la autorización es superior",
+    "Conceder acceso solo durante un tiempo limitado"
    ],
-   "explanation": "La limpieza muestra que una persona puede confiar en un nivel. Necesidad de conocer los límites de acceso a la información necesaria para el trabajo, sea cual sea la autorización."
+   "explanation": "La autorización de seguridad indica que se puede confiar en una persona para un nivel determinado. La necesidad de conocer limita el acceso a la información necesaria para su trabajo, independientemente de su nivel de autorización."
   },
   "CISSP-T2-061": {
    "stem": "¿Qué protección cubre automáticamente la expresión específica del código fuente del programa de software cuando se crea?",
    "options": [
     "Secreto comercial",
-    "Derechos",
-    "Patentes",
-    "Marca"
+    "Derechos de autor",
+    "Patente",
+    "Marca comercial"
    ],
    "explanation": "El derecho de autor protege las obras originales de autoría, incluido el código fuente, desde el momento en que se fijan en forma tangible. Cubre la expresión, no la idea subyacente."
   },
@@ -1632,71 +1632,71 @@
    "stem": "¿Qué prueba de continuidad de las operaciones verifica la recuperación en el sitio alternativo sin interrumpir la producción?",
    "options": [
     "Prueba de interrupción completa",
-    "Examen de la lista de verificación",
+    "Revisión con lista de comprobación",
     "Ejercicio de mesa (tabletop)",
-    "Prueba de paralelo"
+    "Prueba en paralelo"
    ],
-   "explanation": "Una prueba paralela trae sistemas en el sitio de recuperación mientras que la primaria sigue funcionando. Una prueba de interrupción completa cierra la primaria hacia abajo, que es la prueba más arriesgada."
+   "explanation": "Una prueba en paralelo pone en marcha sistemas en el sitio de recuperación mientras el principal sigue funcionando. Una prueba de interrupción completa detiene el sitio principal y es la prueba más arriesgada."
   },
   "CISSP-T2-063": {
-   "stem": "¿Por qué un inventario de hardware y software es una base de seguridad de activos?",
+   "stem": "¿Por qué un inventario exacto de hardware y software es fundamental para la seguridad de los activos?",
    "options": [
     "No puede proteger los activos que no sabe que tiene",
     "Es necesario calcular la depreciación con fines fiscales",
     "Permite a los usuarios instalar cualquier software que necesitan",
     "Sustituye la necesidad de escanear la vulnerabilidad"
    ],
-   "explanation": "Los dispositivos de inventarios de parche, licencias, monitoreo y clasificación. Los activos desconocidos no son gestionados y no son pareados, lo que los hace objetivos fáciles."
+   "explanation": "El inventario sustenta la gestión de parches, licencias, supervisión y clasificación. Los activos desconocidos no se administran ni reciben parches, lo que los convierte en objetivos fáciles."
   },
   "CISSP-T2-064": {
    "stem": "Los desarrolladores han comenzado a usar un asistente de inteligencia artificial para escribir código. ¿Cuál es el mejor control?",
    "options": [
-    "Prohibir todo el código de revisión para código generado por AI para ahorrar tiempo",
-    "Permitir al asistente comprometerse directamente a la rama principal",
-    "Trate el código generado como cualquier otro código, con revisión y pruebas de seguridad automatizadas",
-    "Confiar en el código, porque el asistente fue entrenado en millones de líneas de código público revisado"
+    "Suprimir toda revisión del código generado por IA para ahorrar tiempo",
+    "Permitir que el asistente haga commits directamente en la rama principal",
+    "Tratar el código generado como cualquier otro código, con revisión y pruebas de seguridad automatizadas",
+    "Confiar en el código porque el asistente se entrenó con millones de líneas de código público revisado"
    ],
-   "explanation": "El código generado por la IA puede contener vulnerabilidades, bibliotecas obsoletas o cuestiones de licencias. Se aplica a las mismas normas de codificación seguras, revisión y prueba que el código escrito por el ser humano."
+   "explanation": "El código generado por IA puede contener vulnerabilidades, bibliotecas obsoletas o problemas de licencias. Se somete a las mismas normas de codificación segura, revisión y pruebas que el código escrito por personas."
   },
   "CISSP-T2-065": {
    "stem": "Una agencia gubernamental debe proteger datos que tienen que mantenerse en secreto durante 25 años. ¿Para qué debe planear el arquitecto?",
    "options": [
-    "Duplicando la longitud de todos los hashes SHA-256 ahora",
-    "Migración a algoritmos resistentes al cuántico, como ML-KEM",
-    "Reemplazando AES-256 con RSA-2048 para todos los datos almacenados, ya que las teclas RSA son más largas",
-    "Eliminación de la encriptación de datos que ya está archivado"
+    "Duplicar ahora la longitud de todos los hashes SHA-256",
+    "Migrar a algoritmos resistentes a la computación cuántica, como ML-KEM",
+    "Sustituir AES-256 por RSA-2048 para todos los datos almacenados, porque las claves RSA son más largas",
+    "Eliminación del cifrado de los datos ya archivados"
    ],
-   "explanation": "Los datos capturados hoy podrían ser descifrados más adelante por un equipo cuántico que rompe RSA y la criptografía de curvas elípticas. NIST publicó sus primeros estándares post-quantum (ML-KEM, ML-DSA, SLH-DSA) en 2024."
+   "explanation": "Los datos capturados hoy podrían descifrarse más adelante con un ordenador cuántico capaz de romper RSA y la criptografía de curva elíptica. NIST publicó sus primeros estándares poscuánticos (ML-KEM, ML-DSA, SLH-DSA) en 2024."
   },
   "CISSP-T2-066": {
-   "stem": "¿Qué control protege el contenido de las llamadas VoIP de escuchar?",
+   "stem": "¿Qué control protege el contenido de las llamadas VoIP contra escuchas no autorizadas?",
    "options": [
     "Desactivación de la calidad del servicio",
     "SRTP para los medios y TLS para señalización SIP",
     "Utilizando un número de extensión más largo",
     "Colocando los teléfonos en el mismo VLAN que los PCs para simplificar la enrutación"
    ],
-   "explanation": "Secure RTP encripta el flujo de voz, y SIP sobre TLS protege la configuración de llamadas. La separación de voz en su propio VLAN también ayuda, en lugar de fusionarlo con datos."
+   "explanation": "Secure RTP cifra el flujo de voz, y SIP sobre TLS protege el establecimiento de llamadas. Separar la voz en su propia VLAN también ayuda, en vez de combinarla con datos."
   },
   "CISSP-T2-067": {
-   "stem": "Una auditoría encuentra cuentas de servicio con contraseñas que nunca cambian y que no se permiten logotipos interactivos. ¿Qué debe hacer el gerente PRIMER?",
+   "stem": "Una auditoría encuentra cuentas de servicio con contraseñas que nunca cambian y que permiten inicio de sesión interactivo. ¿Qué debe hacer PRIMERO el responsable?",
    "options": [
-    "Suprimir todas las cuentas de servicio inmediatamente",
-    "Compartir las contraseñas de la cuenta de servicio con el mostrador de ayuda",
-    "Dar a las cuentas de servicio derechos de administración de dominio para evitar fallos",
-    "Inventario de las cuentas de servicio y asignar a cada uno un propietario"
+    "Eliminar inmediatamente todas las cuentas de servicio",
+    "Compartir las contraseñas de las cuentas de servicio con la mesa de ayuda",
+    "Conceder a las cuentas de servicio permisos de administrador de dominio para evitar fallos",
+    "Inventariar las cuentas de servicio y asignar un responsable a cada una"
    ],
-   "explanation": "Sin saber qué cuentas de servicio existen y quién las posee, los cambios pueden romper sistemas. Luego viene la rotación gestionada, negando el logo interactivo y menos privilegios."
+   "explanation": "Sin saber qué cuentas de servicio existen y quién es su responsable, los cambios pueden romper los sistemas. Después se aplica rotación administrada, se deniega el inicio de sesión interactivo y se aplica el mínimo privilegio."
   },
   "CISSP-T2-068": {
-   "stem": "¿Qué nivel RAID tira datos con paridad distribuida y sobrevive la pérdida de un disco?",
+   "stem": "¿Qué nivel de RAID distribuye los datos en bandas con paridad distribuida y soporta la pérdida de un disco?",
    "options": [
     "RAID 1",
     "RAID 5",
     "JBOD",
     "RAID 0"
    ],
-   "explanation": "RAID 5 difunde paridad en todos los discos, por lo que cualquier disco único puede fallar sin pérdida de datos. RAID 0 no tiene redundancia, y los espejos RAID 1 sin paridad."
+   "explanation": "RAID 5 reparte la paridad entre todos los discos, de modo que puede fallar cualquiera de ellos sin perder datos. RAID 0 no tiene redundancia y RAID 1 utiliza réplicas espejo sin paridad."
   },
   "CISSP-T2-069": {
    "stem": "Una empresa confirma que se robaron datos personales de clientes. Se aplican varias leyes con plazos de notificación. ¿Quién debe determinar las obligaciones de notificación de la empresa?",
@@ -1706,7 +1706,7 @@
     "El analista de seguridad que detectó por primera vez la brecha",
     "El director de TI, basado en el número de registros robados"
    ],
-   "explanation": "Los derechos de notificación dependen de la jurisdicción, el tipo de datos y los plazos, que es una determinación legal. El abogado asesora a la dirección superior, y el equipo de incidentes proporciona los hechos."
+   "explanation": "Las obligaciones de notificación dependen de la jurisdicción, el tipo de datos y los plazos; se trata de una determinación jurídica. El asesor jurídico asesora a la alta dirección y el equipo de respuesta proporciona los hechos."
   },
   "CISSP-T2-070": {
    "stem": "Un auditor encuentra que un control no funciona. El propietario del sistema discrepa y quiere que se elimine el hallazgo. ¿Qué debe hacer el auditor?",
@@ -1716,67 +1716,67 @@
     "Quitar el hallazgo para mantener una buena relación",
     "Arreglar el control personalmente y cerrar el hallazgo"
    ],
-   "explanation": "Los auditores informan de lo que muestran las pruebas. La opinión de la administración puede ser incluida, pero la independencia requiere que los resultados no se dejen bajo presión o fijados por el auditor."
+   "explanation": "Los auditores informan de lo que muestran las pruebas. Puede incluirse la opinión de la dirección, pero la independencia exige que los hallazgos no se eliminen por presión ni los corrija personalmente el auditor."
   },
   "CISSP-T2-071": {
-   "stem": "Una empresa planea enviar productos que contienen una fuerte cifrado a varios países. ¿Cuál es la consideración de MOST relevante?",
+   "stem": "Una empresa planea enviar productos que contienen cifrado robusto a varios países. ¿Qué consideración es MÁS pertinente?",
    "options": [
     "Controles de exportación de criptografía, como el Acuerdo de Wassenaar",
     "Los requisitos de PCI DSS para cifrar los datos de tarjetas almacenadas",
     "Reglas del RGPD sobre transferencias de datos personales de la UE a otros países",
     "Registro de derechos de autor en cada país de destino"
    ],
-   "explanation": "La cripografía es una tecnología controlada de doble uso. El Acuerdo de Wassenaar y las normas nacionales de exportación, como el US EAR, gobiernan donde se puede enviar."
+   "explanation": "La criptografía es una tecnología de doble uso controlada. El Acuerdo de Wassenaar y las normas nacionales de exportación, como las EAR estadounidenses, rigen adónde puede enviarse."
   },
   "CISSP-T2-072": {
-   "stem": "¿Cuál es el riesgo GREATEST si un atacante logra una escape de máquina virtual?",
+   "stem": "¿Cuál es el MAYOR riesgo si un atacante logra escapar de una máquina virtual?",
    "options": [
-    "Corrupción de las instantáneas almacenadas para ese invitado",
-    "Pérdida de la clave de licencia para el sistema operativo invitado",
-    "Rendimiento más lento en la máquina virtual comprometida hasta que se reinicia",
-    "Acceso al hipervisor y a cualquier otro invitado en el host"
+    "Daño a las instantáneas almacenadas de ese único sistema invitado",
+    "Pérdida de la clave de licencia del sistema operativo invitado",
+    "Rendimiento más lento de la máquina virtual comprometida hasta reiniciarla",
+    "Acceso al hipervisor y a todos los demás sistemas invitados del host"
    ],
-   "explanation": "Escaping a VM rompe el aislamiento que proporciona el hipervisor. El atacante puede controlar el host y cada huésped en él, por lo que los hipervisores se remuevan y endurecen primero."
+   "explanation": "Escapar de una VM rompe el aislamiento proporcionado por el hipervisor. El atacante podría controlar el host y todos sus sistemas invitados, por lo que los hipervisores se actualizan con parches y se refuerzan primero."
   },
   "CISSP-T2-073": {
-   "stem": "Una empresa ha publicado SPF y DKIM registros pero los atacantes aún se apoderan de su dominio en phishing. ¿Qué debe añadir?",
+   "stem": "Una empresa ha publicado registros SPF y DKIM, pero los atacantes aún suplantan su dominio en campañas de phishing. ¿Qué debe añadir?",
    "options": [
-    "Una longitud de tecla DKIM más grande solamente",
+    "Solo aumentar la longitud de la clave DKIM",
     "Un segundo registro SPF para el mismo dominio",
-    "POP3 en lugar de IMAP para correo del personal",
+    "POP3 en lugar de IMAP para el correo del personal",
     "Una política DMARC de cuarentena o rechazo"
    ],
-   "explanation": "DMARC le dice a los receptores cómo tratar el correo que falla la alineación SPF y DKIM, y envía informes. Sin una política de ejecución, los receptores pueden todavía entregar correos espontáneos."
+   "explanation": "DMARC indica a los receptores cómo tratar el correo que falla en la alineación SPF y DKIM, y envía informes. Sin una política de cumplimiento efectivo, los receptores aún podrían entregar correo suplantado."
   },
   "CISSP-T2-074": {
-   "stem": "Varios administradores comparten una cuenta de raíz en un servidor Linux. ¿Cuál objetivo de seguridad es MOST debilitado?",
+   "stem": "Varios administradores comparten una cuenta root en un servidor Linux. ¿Qué objetivo de seguridad se debilita MÁS?",
    "options": [
     "Disponibilidad",
     "Rendición de cuentas",
     "Integridad de la red",
     "Confidencialidad de los datos del servidor"
    ],
-   "explanation": "Con una cuenta compartida, los registros no pueden vincular acciones a una persona. Cuentas individuales con sudo, o una herramienta PAM, restaurar la rendición de cuentas."
+   "explanation": "Con una cuenta compartida, los registros no pueden vincular las acciones a una persona. Las cuentas individuales con sudo o una herramienta PAM restauran la rendición de cuentas."
   },
   "CISSP-T2-075": {
-   "stem": "Una empresa nunca ha probado su plan de recuperación ante desastres. ¿Qué prueba debe ejecutarse primero?",
+   "stem": "Una empresa nunca ha probado su plan de recuperación ante desastres. ¿Qué prueba debe realizar PRIMERO?",
    "options": [
-    "Una prueba paralela en el sitio de recuperación",
-    "Una prueba de interrupción completa que cierra la producción",
-    "Una falla sin previo aviso durante las horas pico",
-    "Un paseo en la mesa con el equipo de recuperación"
+    "Prueba en paralelo en el sitio de recuperación",
+    "Prueba de interrupción completa que detiene producción",
+    "Conmutación por error sin aviso durante las horas de mayor actividad",
+    "Recorrido de mesa del plan con el equipo de recuperación"
    ],
-   "explanation": "Comience con pruebas de bajo riesgo, como una lista de verificación o una guía de mesa, para encontrar lagunas en el plan. Las pruebas más arriesgadas siguen una vez que el plan es sólido."
+   "explanation": "Comienza con pruebas de bajo riesgo, como una lista de comprobación o un recorrido de mesa, para detectar lagunas en el plan. Las pruebas más arriesgadas se realizan una vez que el plan es sólido."
   },
   "CISSP-T2-076": {
-   "stem": "Un proveedor ha anunciado el fin del apoyo a un sistema operativo que maneja un sistema de planta crítico. ¿Qué debe hacer el gerente?",
+   "stem": "Un proveedor ha anunciado el fin del soporte de un sistema operativo que ejecuta un sistema crítico de una planta. ¿Qué debe hacer PRIMERO el responsable?",
    "options": [
-    "Evaluar el riesgo y planificar la migración o compensar los controles antes de que termine el apoyo",
-    "Continúa ejecutando el sistema, ya que funciona hoy",
-    "Pida al proveedor que extienda el soporte sin costo, ya que el sistema es crítico para la planta",
+    "Evaluar el riesgo y planificar una migración o controles compensatorios antes de que termine el soporte",
+    "Seguir ejecutando el sistema porque funciona hoy",
+    "Pedir al proveedor que amplíe el soporte sin costo porque es crítico para la planta",
     "Retirar el sistema de la red inmediatamente"
    ],
-   "explanation": "El fin del soporte no significa más parches de seguridad. El gerente debe evaluar el riesgo y planificar un control de migración o compensatorio, como el aislamiento, con el propietario del activo, antes de la fecha."
+   "explanation": "El fin del soporte significa que no habrá más parches de seguridad. El responsable debe evaluar el riesgo y planificar una migración o controles compensatorios, como el aislamiento, con el propietario del activo antes de esa fecha."
   },
   "CISSP-T2-077": {
    "stem": "¿Por qué un equipo de desarrollo debería adoptar un estándar de codificación seguro?",
@@ -1789,104 +1789,104 @@
    "explanation": "Las normas de codificación SEI CERT codifican lecciones sobre fallas comunes, reducen defectos pero no reemplazan las pruebas."
   },
   "CISSP-T2-078": {
-   "stem": "Un administrador del sistema está siendo despedido por causa esta tarde. ¿Cuál es el paso importante de seguridad MOST?",
+   "stem": "Un administrador de sistemas va a ser despedido por causa justificada esta tarde. ¿Cuál es el paso de seguridad MÁS importante?",
    "options": [
-    "Realizar una entrevista de salida para recordar al administrador de la NDA",
-    "Pida al administrador que documente todas las contraseñas y deje el trabajo abierto antes de salir",
-    "Desactivar el acceso del administrador en el momento en que se comunica el despido",
-    "Revisa los registros de actividad del administrador del año pasado"
+    "Realizar una entrevista de salida para recordarle el acuerdo de confidencialidad",
+    "Pedir al administrador que documente todas las contraseñas y entregue las tareas pendientes antes de marcharse",
+    "Desactivar su acceso cuando se le comunique el despido",
+    "Revisar los registros de actividad del administrador del último año"
    ],
-   "explanation": "Para una terminación hostil o por causa, el acceso debe ser revocado en el momento de la notificación para que la persona no pueda tomar represalias. Las entrevistas de salida y las revisiones de registro importan, pero después de que el acceso se corta."
+   "explanation": "En una desvinculación hostil o por causa justificada, el acceso debe revocarse al comunicarla para impedir represalias. Las entrevistas de salida y revisiones de registros son importantes, pero vienen después de cortar el acceso."
   },
   "CISSP-T2-079": {
-   "stem": "Durante una auditoría de cuentas de usuario, ¿qué muestra es útil para comprobar el proceso de terminación?",
+   "stem": "Durante una auditoría de cuentas, ¿qué muestra es MÁS útil para comprobar el proceso de desvinculación?",
    "options": [
     "Cuentas creadas en la última semana",
     "Cuentas de personas que se fueron en los últimos seis meses",
     "Cuentas de todos los directivos superiores actuales",
     "Cuentas que tienen las contraseñas más largas y complejas"
    ],
-   "explanation": "Comparando los recientes licenciadores con cuentas activas muestra si el acceso se elimina a tiempo, lo que es lo que el proceso de terminación está destinado a hacer."
+   "explanation": "Comparar las personas que han dejado la organización recientemente con las cuentas activas permite determinar si el acceso se retira a tiempo, que es la finalidad del proceso de desvinculación."
   },
   "CISSP-T2-080": {
-   "stem": "Un atacante mide cuánto tiempo tarda una tarjeta inteligente en realizar operaciones y recupera su llave. ¿Qué tipo de ataque es este?",
+   "stem": "Un atacante mide cuánto tarda una tarjeta inteligente en realizar operaciones y recupera su clave. ¿Qué tipo de ataque es este?",
    "options": [
     "Ataque de repetición",
-    "Búsqueda de clave de fuerza bruta",
-    "Ataque de canal lateral de la instalación",
+    "Búsqueda de clave por fuerza bruta",
+    "Ataque de canal lateral basado en tiempos",
     "Ataque de diccionario"
    ],
-   "explanation": "Los ataques de canal lateral utilizan fugas físicas, como el tiempo, el uso de energía o las emanaciones, en lugar de debilidades en el algoritmo. Las implementaciones de tiempo constante defienden contra ataques de tiempo."
+   "explanation": "Los ataques de canal lateral aprovechan fugas físicas, como los tiempos, el consumo de energía o las emanaciones, en lugar de debilidades del algoritmo. Las implementaciones de tiempo constante protegen contra los ataques basados en tiempos."
   },
   "CISSP-T2-081": {
-   "stem": "¿Qué dispositivo separa los dominios de colisión en cada puerto pero mantiene un solo dominio de transmisión a menos que se configuran VLANs?",
+   "stem": "¿Qué dispositivo separa los dominios de colisión en cada puerto, pero mantiene un único dominio de difusión a menos que se configuren VLAN?",
    "options": [
-    "Interruptor",
-    "Rutero",
+    "Switch",
+    "Router",
     "Repetidor",
     "Hub"
    ],
-   "explanation": "Un interruptor le da a cada puerto su propio dominio de colisión. Las transmisiones llegan a todos los puertos del mismo VLAN; los routers separan los dominios de transmisión."
+   "explanation": "Un switch proporciona a cada puerto su propio dominio de colisión. Las difusiones llegan a todos los puertos de la misma VLAN; los routers separan los dominios de difusión."
   },
   "CISSP-T2-082": {
    "stem": "¿Qué control impide que una persona autorizada permita que una persona no autorizada siga por una puerta segura?",
    "options": [
-    "Una hoja de registro de visitantes",
-    "Una cámara de circuito cerrado que graba la puerta",
-    "Un mantrap o un vestíbulo de control de acceso",
-    "Un lector de placas de proximidad solo"
+    "Hoja de registro de visitantes",
+    "Cámara de circuito cerrado que graba la puerta",
+    "Esclusa de seguridad o vestíbulo de control de acceso (mantrap)",
+    "Solo un lector de credenciales de proximidad"
    ],
-   "explanation": "Un vestíbulo permite que una persona pase por autenticación, que deja de seguir y retroceder. Las cámaras sólo lo registran después del hecho."
+   "explanation": "Un vestíbulo permite pasar a una única persona por autenticación, impidiendo el acceso de personas que siguen o acompañan a alguien autorizado (tailgating y piggybacking). Las cámaras solo lo registran después."
   },
   "CISSP-T2-083": {
-   "stem": "Las cintas de respaldo que contienen datos del cliente se envían a una bóveda in situ. ¿Qué control es importante MOST?",
+   "stem": "Se envían cintas de copia de seguridad que contienen datos de clientes a una bóveda fuera de las instalaciones. ¿Qué control es MÁS importante?",
    "options": [
-    "Cifrar las cintas y rastrearlos a través del transporte y almacenamiento",
-    "Etiqueta cada cinta con los nombres de los clientes cuyos datos contiene",
-    "Almacene las cintas en el mismo edificio que los servidores",
-    "Utilice el correo más barato disponible"
+    "Cifrar las cintas y rastrearlas durante el transporte y almacenamiento",
+    "Etiquetar cada cinta con los nombres de los clientes cuyos datos contiene",
+    "Guardar las cintas en el mismo edificio que los servidores",
+    "Utilizar el servicio de mensajería más barato disponible"
    ],
-   "explanation": "Las cintas perdidas o robadas son una causa común de las infracciones. La encriptación protege su contenido y el seguimiento confirma su ubicación en todo."
+   "explanation": "Las cintas perdidas o robadas son una causa común de brechas de datos. El cifrado protege su contenido y el seguimiento confirma su ubicación en todo momento."
   },
   "CISSP-T2-084": {
-   "stem": "¿Qué medida BEST muestra si un programa de sensibilización de phishing está funcionando?",
+   "stem": "¿Qué medida demuestra MEJOR si funciona un programa de concienciación sobre phishing?",
    "options": [
-    "Una encuesta preguntando a los empleados si disfrutaban de la formación",
-    "La tendencia en los índices de clic e informe de campañas simuladas de phishing",
-    "El número de diapositivas cubiertas en la presentación de entrenamiento",
-    "Número de empleados que completaron el módulo anual de capacitación a tiempo"
+    "Encuesta a los empleados sobre si disfrutaron de la formación",
+    "Tendencia de las tasas de clics y notificaciones de campañas simuladas de phishing",
+    "Número de diapositivas incluidas en la presentación de formación",
+    "Número de empleados que finalizaron a tiempo el módulo de formación anual"
    ],
-   "explanation": "La eficacia se mide por el cambio de comportamiento, como menos clics y más informes en simulaciones de phishing. Los recuentos de compleción muestran el cumplimiento, no la eficacia."
+   "explanation": "La eficacia se mide por cambios de comportamiento, como menos clics y más notificaciones en las simulaciones de phishing. Las cifras de finalización muestran el cumplimiento, no la eficacia."
   },
   "CISSP-T2-085": {
-   "stem": "Una empresa quiere dejar que los socios vean un documento de diseño al tiempo que les impide imprimirlo o enviarlo, incluso después de que salga de la red de la empresa. ¿Qué control se ajusta a BEST?",
+   "stem": "Una empresa quiere permitir que los socios vean un documento de diseño, pero impedir que lo impriman o reenvíen incluso después de que salga de su red. ¿Qué control corresponde MEJOR?",
    "options": [
     "Gestión de los derechos digitales",
     "Una red privada virtual",
     "Monitoreo de integridad de archivos",
     "Cifrado de disco completo"
    ],
-   "explanation": "DRM (o gestión de derechos de información) viaja con el documento y hace cumplir los derechos de uso, como no imprimir o no hacia adelante, dondequiera que vaya el archivo."
+   "explanation": "DRM (o gestión de derechos de la información) acompaña al documento y aplica derechos de uso, como impedir la impresión o el reenvío, adondequiera que vaya el archivo."
   },
   "CISSP-T2-086": {
-   "stem": "Un escaneo encuentra las claves de acceso a la nube comprometidas con un repositorio de código público. ¿Qué debe hacer el equipo PRIMER?",
+   "stem": "Un análisis encuentra claves de acceso a la nube incluidas en un commit de un repositorio de código público. ¿Qué debe hacer PRIMERO el equipo?",
    "options": [
-    "Eliminar el compromiso de la historia del repositorio",
-    "Revoque y gire las teclas expuestas",
-    "Hacer el repositorio privado",
-    "Añadir el archivo a la lista de ignorar"
+    "Eliminar el commit del historial del repositorio",
+    "Revocar y rotar las claves expuestas",
+    "Hacer privado el repositorio",
+    "Añadir el archivo a la lista de exclusión"
    ],
-   "explanation": "Una vez que un secreto es público, debe ser tratado como comprometido. Revocando termina la exposición; la historia de la limpieza y la adición de la exploración secreta vienen después."
+   "explanation": "Una vez que un secreto se hace público, debe tratarse como comprometido. Revocarlo pone fin a la exposición; después se limpia el historial y se añade detección de secretos."
   },
   "CISSP-T2-087": {
-   "stem": "Una empresa quiere comprobar continuamente si sus controles de detección captan técnicas comunes de atacante. ¿Qué enfoque se adapta mejor?",
+   "stem": "Una empresa quiere comprobar continuamente si sus controles de detección detectan técnicas habituales de los atacantes. ¿Qué enfoque corresponde MEJOR?",
    "options": [
-    "Una lista anual de verificación de cumplimiento revisada y firmada por los directores de departamento",
-    "Una prueba de penetración externa única",
-    "Simulación de ataque y violación automatizada mapeado para MITRE ATT PulCK",
-    "Leyendo los libros blancos sobre sus herramientas"
+    "Lista anual de comprobación de cumplimiento revisada y firmada por los responsables de departamentos",
+    "Una sola prueba de penetración externa",
+    "Simulación automatizada de brechas y ataques vinculada a MITRE ATT&CK",
+    "Leer los documentos técnicos de los proveedores sobre sus herramientas"
    ],
-   "explanation": "Herramientas de simulación de captura y ataque repetidas técnicas en un horario y muestre cuáles son los controles detectados o bloqueados."
+   "explanation": "Las herramientas de simulación de brechas y ataques reproducen de forma segura técnicas conocidas según un calendario y muestran cuáles detectaron o bloquearon los controles."
   },
   "CISSP-T2-088": {
    "stem": "Un nuevo diseño del sitio utiliza líneas de visión claras, iluminación y paisaje para que los intrusos se sientan observados. ¿Qué enfoque es este?",
@@ -1899,34 +1899,34 @@
    "explanation": "El CPTED utiliza vigilancia natural, control de acceso natural y refuerzo territorial para desalentar la delincuencia mediante el diseño del medio ambiente."
   },
   "CISSP-T2-089": {
-   "stem": "Una empresa conecta sensores remotos sobre 5G y procesa datos en el borde de red. ¿Cuál es la consideración de seguridad importante MOST?",
+   "stem": "Una empresa conecta sensores remotos mediante 5G y procesa datos en el borde de la red. ¿Cuál es la consideración de seguridad MÁS importante?",
    "options": [
-    "Confiando en el cifrado de la compañía de la vía de radio como único control necesario",
+    "Confiar únicamente en el cifrado del enlace de radio proporcionado por el operador",
     "Desactivar todas las actualizaciones de los sensores para mantenerlos estables",
-    "Autenticar cada dispositivo y asegurar los nodos de borde, así como el núcleo",
-    "Enviando cada lectura sin cifrar para ahorrar batería"
+    "Autenticar cada dispositivo y proteger los nodos del borde además del núcleo",
+    "Enviar todas las lecturas sin cifrar para ahorrar batería"
    ],
-   "explanation": "El computador de bordes se extiende el procesamiento a muchos lugares, lo que amplía la superficie de ataque. Cada dispositivo y filo necesita identidad, endurecimiento y monitoreo, no sólo seguridad de enlace de portador."
+   "explanation": "La computación en el borde distribuye el procesamiento entre muchas ubicaciones, lo que amplía la superficie de ataque. Cada dispositivo y nodo del borde necesitan identidad, fortalecimiento y supervisión, no solo protección del enlace del operador."
   },
   "CISSP-T2-090": {
-   "stem": "Ayuda personal de escritorio restablecer contraseñas después de que los calladores dan su número de empleado, que se imprime en placas. ¿Qué debe cambiar el administrador PRIMER?",
+   "stem": "El personal de la mesa de ayuda restablece contraseñas cuando quien llama proporciona su número de empleado, impreso en las credenciales. ¿Qué debe cambiar PRIMERO el responsable?",
    "options": [
-    "Imprimir números de empleados en el tipo más pequeño en las placas",
-    "Requiere una verificación más fuerte de la identidad del callador antes de cualquier reinicio",
-    "Deje que los usuarios elijan cualquier contraseña nueva que les guste por teléfono",
-    "Pregúntele al mostrador de ayuda para restablecer contraseñas más rápido para cortar tiempos de cola"
+    "Imprimir los números de empleado con letra más pequeña en las credenciales",
+    "Exigir una verificación más sólida de la identidad de quien llama antes de restablecer la contraseña",
+    "Permitir que quien llama elija por teléfono cualquier contraseña nueva",
+    "Pedir que se restablezcan las contraseñas más rápido para reducir los tiempos de espera"
    ],
-   "explanation": "Un reseteo es tan fuerte como el control de identidad detrás de él. Usando un valor ampliamente conocido permite a los atacantes tomar cuentas a través de la ingeniería social, por lo que la verificación debe utilizar algo sólo el usuario real tiene o sabe."
+   "explanation": "Un restablecimiento es tan sólido como la comprobación de identidad en que se basa. Usar un valor conocido ampliamente permite apropiarse de cuentas mediante ingeniería social; la verificación debe utilizar algo que solo el usuario auténtico tenga o sepa."
   },
   "CISSP-T2-091": {
    "stem": "Un ejecutivo viajará a un país con un alto riesgo de inspección y espionaje de dispositivos. ¿Cuál es el mejor consejo?",
    "options": [
-    "Llevar un dispositivo de préstamo con datos mínimos y limpiarlo a cambio",
-    "Carízate con el portátil habitual, que tiene encriptación de disco completo",
-    "Almacene todas las contraseñas en un cuaderno de papel guardado en la bolsa de portátiles en todo momento",
-    "Desactivar el firewall de la computadora portátil para evitar problemas en las aduanas"
+    "Llevar un dispositivo de préstamo con datos mínimos y borrarlo al regresar",
+    "Llevar el portátil habitual, que tiene cifrado de disco completo",
+    "Guardar todas las contraseñas en un cuaderno de papel que permanezca siempre en la bolsa del portátil",
+    "Desactivar el firewall del portátil para evitar problemas en aduanas"
    ],
-   "explanation": "Un prestamista limpio limita lo que puede ser incautado o comprometido, y el uso después elimina cualquier implante. La cifración no ayuda si la persona se ve obligada a desbloquear el dispositivo."
+   "explanation": "Un dispositivo de préstamo limpio limita lo que puede incautarse o comprometerse, y borrarlo posteriormente elimina cualquier implante. El cifrado no ayuda si se obliga a la persona a desbloquear el dispositivo."
   },
   "CISSP-T2-092": {
    "stem": "¿Qué enfoque de modelado de amenazas es un método de siete etapas y centrado en el riesgo que alinea las amenazas técnicas con los objetivos empresariales?",
@@ -1942,19 +1942,19 @@
    "stem": "Un propietario de datos establece un requisito de que los registros de clientes se respalden diariamente y se mantengan encriptados. ¿Quién es responsable de llevar a cabo esto?",
    "options": [
     "El custodio de datos",
-    "El sujeto de datos",
-    "El oficial de privacidad jefe",
-    "El propietario de datos personalmente"
+    "El interesado (titular de los datos)",
+    "El responsable de privacidad",
+    "El propietario de los datos personalmente"
    ],
-   "explanation": "El custodio, normalmente IT, implementa y opera los controles que el propietario especifica. El propietario sigue siendo responsable, pero los delegados el trabajo cotidiano."
+   "explanation": "El custodio, normalmente TI, implementa y opera los controles especificados por el propietario. El propietario sigue siendo responsable, pero delega el trabajo cotidiano."
   },
   "CISSP-T2-094": {
    "stem": "Para cada descripción, especifique el método de prueba.",
    "rows": [
     "Analiza código fuente sin ejecutarlo",
-    "Ataque la aplicación de funcionamiento desde fuera",
-    "Instrumentos la aplicación de funcionamiento desde dentro mientras se prueba",
-    "Inventarios bibliotecas de terceros y sus defectos conocidos"
+    "Ataca la aplicación en funcionamiento desde fuera",
+    "Instrumenta la aplicación en funcionamiento desde dentro mientras se prueba",
+    "Crea un inventario de las bibliotecas de terceros y sus defectos conocidos"
    ],
    "columns": [
     "SAST",
@@ -1965,62 +1965,62 @@
    "explanation": "SAST lee el código, DAST prueba la aplicación en ejecución como caja negra, IAST utiliza agentes dentro de la aplicación en ejecución, y SCA verifica componentes contra bases de datos de vulnerabilidad."
   },
   "CISSP-T2-095": {
-   "stem": "Para cada necesidad, especifique el informe que se ajuste a BEST.",
+   "stem": "Para cada necesidad, indica el informe MÁS apropiado.",
    "rows": [
-    "Controles de comprobación de auditores relevantes para los estados financieros de un cliente",
-    "Un cliente necesita evidencia detallada de los controles de seguridad de un proveedor",
-    "Una página de marketing que muestra un sello general de seguridad"
+    "Un auditor comprueba los controles pertinentes para los estados financieros de un cliente",
+    "Un cliente necesita pruebas detalladas de los controles de seguridad de un proveedor",
+    "Una página comercial muestra un sello general de aseguramiento"
    ],
    "columns": [
     "SOC 1",
     "SOC 2",
     "SOC 3"
    ],
-   "explanation": "SOC 1 cubre los controles pertinentes a la presentación de informes financieros. SOC 2 da resultados detallados en relación con los criterios de servicios fiduciarios para uso restringido. SOC 3 es un resumen de uso general sin los detalles."
+   "explanation": "SOC 1 cubre los controles pertinentes para la información financiera. SOC 2 proporciona resultados detallados respecto a los criterios de servicios de confianza para uso restringido. SOC 3 es un resumen de uso general sin esos detalles."
   },
   "CISSP-T2-096": {
-   "stem": "Coloque las etapas de una bota medida y segura en el orden que corren.",
+   "stem": "Ordena las etapas de un arranque medido y seguro según se ejecutan.",
    "options": [
-    "Carga de kernel solo los conductores firmados",
-    "Cargador de arranque verifica el núcleo del sistema operativo",
-    "Firmware verifica la firma del cargador de arranque",
-    "Botín de tráfico ROM verifica el firmware"
+    "El núcleo solo carga controladores firmados",
+    "El cargador de arranque verifica el núcleo del sistema operativo",
+    "El firmware verifica la firma del cargador de arranque",
+    "La ROM de arranque inmutable verifica el firmware"
    ],
-   "explanation": "Una cadena de confianza comienza en una raíz inmutable en hardware. Cada etapa verifica la siguiente antes de entregar el control, por lo que el manipular en cualquier lugar detiene la bota o se registra."
+   "explanation": "Una cadena de confianza comienza en una raíz inmutable del hardware. Cada etapa verifica la siguiente antes de cederle el control, de modo que cualquier manipulación detiene el arranque o queda registrada."
   },
   "CISSP-T2-097": {
-   "stem": "Coloque los pasos de la encapsulación para que los datos viajen por la pila de una aplicación en el host de envío.",
+   "stem": "Ordena los pasos de la encapsulación a medida que los datos descienden por la pila desde una aplicación del host emisor.",
    "options": [
-    "capa de transporte añade un encabezado TCP para formar un segmento",
-    "La capa física envía los bits en el medio",
-    "La capa de enlace de datos añade un encabezado y un remolque para formar un marco",
-    "La capa de red añade un encabezado IP para formar un paquete",
-    "Los datos de aplicación se crean"
+    "La capa de transporte añade una cabecera TCP para formar un segmento",
+    "La capa física envía los bits por el medio",
+    "La capa de enlace de datos añade una cabecera y un campo final para formar una trama",
+    "La capa de red añade una cabecera IP para formar un paquete",
+    "Se crean los datos de aplicación"
    ],
-   "explanation": "Cada capa añade su propio encabezado a medida que los datos se mueven hacia abajo: segmento en la capa 4, paquete en la capa 3, marco a la capa 2, luego bits. El receptor los elimina en orden inverso."
+   "explanation": "Cada capa añade su propia cabecera a medida que los datos descienden: segmento en capa 4, paquete en capa 3, trama en capa 2 y, por último, bits. El receptor los elimina en orden inverso."
   },
   "CISSP-T2-098": {
    "stem": "Para cada autenticador, especifique el tipo de factor.",
    "rows": [
-    "A PIN",
+    "Un PIN",
     "Una tarjeta inteligente",
-    "Un escaneo retina",
-    "Un código de una sola vez de una aplicación de autenticador"
+    "Un escaneo de retina",
+    "Un código de un solo uso de una aplicación de autenticación"
    ],
    "columns": [
     "Algo que sabes",
     "Algo que tienes",
     "Algo que eres"
    ],
-   "explanation": "Un PIN es conocimiento. Una tarjeta inteligente es posesión, y también la aplicación del teléfono que genera el código. Un escáner retina es la inherencia."
+   "explanation": "Un PIN es conocimiento. Una tarjeta inteligente es posesión, al igual que la aplicación del teléfono que genera el código. Un escaneo de retina es inherencia."
   },
   "CISSP-T2-099": {
    "stem": "Para cada sitio de recuperación, especifique su tiempo de recuperación típico.",
    "rows": [
-    "Sitio espejo con réplica en tiempo real",
-    "Sitio caliente con datos actuales y sistemas de funcionamiento",
-    "Sitio de alarma con equipo pero datos más antiguos",
-    "Sitio frío con espacio y energía solamente"
+    "Sitio espejo con replicación en tiempo real",
+    "Sitio caliente con datos actuales y sistemas en funcionamiento",
+    "Sitio templado con equipos, pero datos antiguos",
+    "Sitio frío con solo espacio y energía"
    ],
    "columns": [
     "Cerca de cero",
@@ -2028,15 +2028,15 @@
     "Horas a días",
     "Una semana o más"
    ],
-   "explanation": "Un sitio con espejo es efectivo en vivo. Un sitio caliente puede tomarse en minutos a horas, un sitio cálido necesita datos restaurados y toma horas a días, y un sitio frío necesita equipo instalado y configurado, que normalmente toma una semana o más."
+   "explanation": "Un sitio espejo está prácticamente operativo. Un sitio caliente puede asumir el servicio en minutos u horas; un sitio templado necesita restaurar datos y tarda de horas a días; un sitio frío necesita instalar y configurar equipos, lo que suele tardar una semana o más."
   },
   "CISSP-T2-100": {
-   "stem": "Para cada control, especifique su función PRIMARY.",
+   "stem": "Para cada control, indica su función PRINCIPAL.",
    "rows": [
-    "Una cerradura controlada por la placa en la puerta del servidor",
-    "Revisando los registros de cortafuegos cada mañana",
-    "Restaurar un servidor de copia de seguridad después de malware",
-    "Una bandera de advertencia en la pantalla de inicio de sesión"
+    "Cerradura controlada por credencial en la puerta de la sala de servidores",
+    "Revisión diaria de los registros del firewall",
+    "Restauración de un servidor desde una copia de seguridad después de un ataque de malware",
+    "Aviso de advertencia en la pantalla de inicio de sesión"
    ],
    "columns": [
     "Preventivo",
@@ -2044,34 +2044,34 @@
     "Correctivo",
     "Disuasorio"
    ],
-   "explanation": "Una cerradura controlada por la placa detiene la entrada no autorizada, por lo que es preventiva. La revisión de la bitácora descubre eventos después de que ocurran, por lo que es detective. Restaurar la copia de seguridad fija el daño, por lo que es correctivo."
+   "explanation": "Una cerradura controlada por credencial impide entradas no autorizadas, por lo que es preventiva. Revisar registros descubre eventos después de que ocurran, por lo que es un control de detección. Restaurar desde una copia repara el daño, por lo que es correctivo. Un aviso desalienta el uso indebido, por lo que es disuasorio."
   },
   "CISSP-D-001": {
-   "stem": "Una empresa instala una política de parche, cortafuegos y entrenamiento de personal porque una empresa razonable en su industria lo haría. ¿Qué concepto ilustra este BEST?",
+   "stem": "Una empresa aplica una política de parches, firewalls y formación del personal porque una empresa razonable de su sector lo haría. ¿Qué concepto ilustra MEJOR?",
    "options": [
     "Transferencia de riesgos",
     "Debido cuidado",
     "Debida diligencia",
     "Defensa en profundidad"
    ],
-   "explanation": "La debida atención está tomando las medidas razonables que una organización prudente tomaría. La debida diligencia es la labor en curso de verificar que esas medidas son eficaces."
+   "explanation": "El debido cuidado consiste en tomar las medidas razonables que tomaría una organización prudente. La debida diligencia es la labor continua de verificar que dichas medidas sean eficaces."
   },
   "CISSP-D-002": {
-   "stem": "¿En el plan del gobierno de Estados Unidos, la divulgación no autorizada de qué nivel podría causar graves daños a la seguridad nacional?",
+   "stem": "Según el esquema del gobierno de Estados Unidos, ¿la divulgación no autorizada de qué nivel podría causar daños graves a la seguridad nacional?",
    "options": [
     "Secreto",
     "Confidencial",
     "Alto secreto",
     "No clasificado"
    ],
-   "explanation": "Confidencial es daño, Secreto es un daño grave, y Top Secret es un daño excepcionalmente grave a la seguridad nacional."
+   "explanation": "Confidencial implica daños; Secreto, daños graves; y Alto Secreto, daños excepcionalmente graves a la seguridad nacional."
   },
   "CISSP-D-003": {
-   "stem": "Se da acceso a una cuenta de servicio web a una tabla de bases de datos en lugar de derechos de los propietarios de bases de datos. ¿Qué principio aplica?",
+   "stem": "Una cuenta de servicio web recibe acceso de lectura a una tabla de base de datos en lugar de permisos de propietario de la base de datos. ¿Qué principio se aplica?",
    "options": [
     "Mínimo privilegio",
     "Defensa en profundidad",
-    "Fail seguro",
+    "Fallo seguro",
     "Separación de funciones"
    ],
    "explanation": "El privilegio mínimo sólo otorga el acceso necesario para la tarea, lo que limita los daños si la cuenta está comprometida."
@@ -2099,22 +2099,22 @@
   "CISSP-D-006": {
    "stem": "¿Qué técnica registra pasivamente la experiencia real de las personas usando un sitio web?",
    "options": [
-    "Monitorización de usuarios reales",
-    "Revisión del código estadístico",
+    "Supervisión de usuarios reales",
+    "Revisión estática de código",
     "Ejercicios de equipo rojo",
-    "Operaciones sintéticas"
+    "Transacciones sintéticas"
    ],
-   "explanation": "RUM captura el rendimiento y los errores de sesiones reales. Monitorización sintética utiliza transacciones con scripts."
+   "explanation": "RUM captura el rendimiento y los errores de sesiones reales. La supervisión sintética utiliza transacciones automatizadas mediante scripts."
   },
   "CISSP-D-007": {
-   "stem": "Una base de datos recibe un respaldo completo en el 1 del mes y una copia de seguridad diferencial cada noche después de eso. Falla en la mañana del 5.¿Qué respaldos son necesarios para restaurarlo?",
+   "stem": "Una base de datos recibe una copia de seguridad completa el día 1 del mes y una diferencial cada noche posterior. Falla la mañana del día 5. ¿Qué copias se necesitan para restaurarla?",
    "options": [
-    "El diferencial de la noche del 4o por sí solo",
-    "El respaldo completo más el diferencial de la noche del 4o",
-    "La copia de seguridad completa del 1o por sí sola",
-    "La copia de seguridad completa más cada diferencial de la 2a a la 4a"
+    "Solo la diferencial de la noche del día 4",
+    "La copia completa más la diferencial de la noche del día 4",
+    "Solo la copia completa del día 1",
+    "La copia completa más todas las diferenciales del día 2 al 4"
    ],
-   "explanation": "Cada diferencial tiene cada cambio desde la última copia de seguridad completa, por lo que sólo se necesita la copia de seguridad completa y la diferencia más reciente."
+   "explanation": "Cada diferencial contiene todos los cambios desde la última copia completa, por lo que solo se necesitan la copia completa y la diferencial más reciente."
   },
   "CISSP-D-008": {
    "stem": "¿Dónde debe aplicarse la validación de entrada para que sea eficaz?",
@@ -2124,60 +2124,60 @@
     "Sólo en la base de datos",
     "Sólo en el JavaScript del navegador"
    ],
-   "explanation": "Los cheques del lado del cliente son fáciles de pasar, por lo que el servidor debe validar cada entrada. Los cheques del cliente son sólo para la usabilidad."
+   "explanation": "Las comprobaciones del cliente son fáciles de eludir, por lo que el servidor debe validar todas las entradas. Las comprobaciones del cliente solo ayudan a la facilidad de uso."
   },
   "CISSP-D-009": {
    "stem": "¿Quién es el responsable de establecer el apetito de riesgo de una organización?",
    "options": [
-    "Dirección superior y Junta",
-    "Cada propietario de sistemas para sus propios sistemas",
-    "El equipo de gestión de riesgos dentro de la seguridad informática",
+    "Alta dirección y consejo de administración",
+    "Cada propietario de sistema para sus propios sistemas",
+    "El equipo de gestión de riesgos de seguridad de TI",
     "Departamento de auditoría interna"
    ],
-   "explanation": "El apetito por el riesgo es una decisión de gobernanza tomada en la parte superior de la organización."
+   "explanation": "El apetito de riesgo es una decisión de gobernanza tomada al máximo nivel de la organización. El CISO asesora y los propietarios de sistemas actúan dentro de sus límites."
   },
   "CISSP-D-010": {
-   "stem": "Bajo NIST SP 800-88, ¿qué distingue a los medios de comunicación de limpiarlo?",
+   "stem": "Según NIST SP 800-88, ¿qué distingue la purga (purge) de soportes de la limpieza (clear)?",
    "options": [
-    "Probar utiliza software, mientras que limpiar siempre utiliza destrucción física",
-    "La limpieza se aplica únicamente al papel, mientras que la purga se aplica a los discos",
-    "Probar derrotas de recuperación de laboratorio, mientras que limpiar derrota herramientas de recuperación simple",
-    "La limpieza hace que los medios sean inutilizables, mientras que la purificación lo mantiene reutilizable"
+    "La purga utiliza software, mientras que la limpieza siempre utiliza destrucción física",
+    "La limpieza solo se aplica al papel, mientras que la purga se aplica a discos",
+    "La purga impide la recuperación en laboratorio, mientras que la limpieza impide la recuperación mediante herramientas sencillas",
+    "La limpieza inutiliza los soportes, mientras que la purga los mantiene reutilizables"
    ],
-   "explanation": "El Purge protege contra las técnicas de laboratorio de última generación. La destrucción hace que los medios sean inutilizables."
+   "explanation": "La limpieza (clear) protege contra la recuperación sencilla y no invasiva. La purga (purge) protege contra las técnicas de laboratorio más avanzadas. La destrucción (destroy) inutiliza el soporte."
   },
   "CISSP-D-011": {
-   "stem": "¿Qué control aborda el riesgo de los atacantes leyendo datos de las señales electromagnéticas que un monitor despacha?",
+   "stem": "¿Qué control aborda el riesgo de que atacantes lean datos de las señales electromagnéticas que emite un monitor?",
    "options": [
-    "Un sistema de detección de intrusiones basado en el host",
-    "Encriptación de disco completo en la estación de trabajo",
-    "EMPRESAS EMPRESAS blindaje y zonas controladas",
-    "autenticación multifactorial en el inicio de sesión"
+    "Sistema de detección de intrusiones basado en host",
+    "Cifrado de disco completo en la estación de trabajo",
+    "Blindaje TEMPEST y zonas controladas",
+    "Autenticación multifactor al iniciar sesión"
    ],
-   "explanation": "TEMPEST se refiere al estudio y control de las emanaciones comprometidas. Las jaulas de escudo, Faraday y las zonas controladas limitan lo que puede ser recogido desde fuera."
+   "explanation": "TEMPEST se refiere al estudio y control de emanaciones que pueden revelar información. El blindaje, las jaulas de Faraday y las zonas controladas limitan lo que puede captarse desde fuera."
   },
   "CISSP-D-012": {
    "stem": "¿Cuál debería ser la última regla en una base de reglas de cortafuegos normalmente?",
    "options": [
-    "Una norma que permite a la CP/RP desde cualquier lugar",
-    "Una autorización de todo tráfico de salida",
-    "Una negación explícita de todo tráfico, con registro",
-    "Una regla de permiso para todo tráfico de direcciones internas"
+    "Regla que permite ICMP desde cualquier lugar",
+    "Autorización de todo el tráfico saliente",
+    "Denegación explícita de todo el tráfico, con registro",
+    "Regla que permite todo el tráfico de direcciones internas"
    ],
-   "explanation": "Negación por defecto significa que cualquier cosa no permitida explícitamente está bloqueada. Lograr la regla final muestra lo que se cayó, lo que ayuda tanto a sintonizar y detectar."
+   "explanation": "La denegación predeterminada significa que todo lo que no esté explícitamente permitido se bloquea. Registrar la regla final permite ver lo que se descartó, lo que facilita el ajuste y la detección."
   },
   "CISSP-D-013": {
-   "stem": "Una aplicación SaaS crea una cuenta de usuario la primera vez que un usuario federado se registra, utilizando atributos en la afirmación. ¿Cómo se llama esto?",
+   "stem": "Una aplicación SaaS crea una cuenta de usuario la primera vez que un usuario federado inicia sesión, mediante atributos de la aserción. ¿Cómo se llama esto?",
    "options": [
-    "Escalada de privilegios",
-    "A tiempo justo aprovisionamiento",
-    "Cosas de material credencial",
-    "Requisitos de la cuenta"
+    "Elevación de privilegios",
+    "Aprovisionamiento justo a tiempo",
+    "Relleno de credenciales (credential stuffing)",
+    "Recopilación de cuentas"
    ],
-   "explanation": "El suministro de JIT crea la cuenta de los atributos de federación al inicio de sesión, por lo que las cuentas no tienen que ser creadas por adelantado."
+   "explanation": "El aprovisionamiento JIT crea la cuenta a partir de atributos de federación en el primer inicio de sesión, por lo que no es necesario crear cuentas previamente."
   },
   "CISSP-D-014": {
-   "stem": "Un investigador encuentra un defecto serio en el producto de un proveedor utilizado por muchos clientes. ¿Cuál es la acción responsable MOST?",
+   "stem": "Un investigador descubre un defecto grave en el producto de un proveedor utilizado por muchos clientes. ¿Cuál es la acción MÁS responsable?",
    "options": [
     "Ignoralo, ya que es el problema del vendedor",
     "Vender los detalles al mejor postor",
@@ -2201,90 +2201,90 @@
    "options": [
     "Agregación",
     "Normalización",
-    "Poliinstantiation",
+    "Poliinstanciación",
     "Encapsulación"
    ],
-   "explanation": "La agregación es cuando la combinación de datos de menor sensibilidad crea información de mayor sensibilidad. La inferencia está deduciendo hechos ocultos de lo que es visible."
+   "explanation": "La agregación ocurre cuando combinar datos de menor sensibilidad genera información de mayor sensibilidad. La inferencia consiste en deducir hechos ocultos a partir de lo visible."
   },
   "CISSP-D-017": {
-   "stem": "Una empresa requiere que un empleado cree un proveedor y un empleado diferente para aprobar pagos a él. ¿Cuál es el principio?",
+   "stem": "Una empresa requiere que un empleado cree un proveedor y otro empleado apruebe sus pagos. ¿Qué principio es este?",
    "options": [
-    "Necesita saber",
-    "Rotación de empleo",
+    "Necesidad de conocer",
+    "Rotación de puestos",
     "Separación de funciones",
     "Control dual"
    ],
-   "explanation": "La separación de funciones divide una tarea sensible para que el fraude necesite colusión. El doble control requiere dos personas juntas para una acción, como dos claves para abrir una bóveda."
+   "explanation": "La separación de funciones divide una tarea sensible, de modo que el fraude requeriría colusión. El control dual exige que dos personas realicen juntas una acción, como usar dos llaves para abrir una bóveda."
   },
   "CISSP-D-018": {
-   "stem": "Una empresa quiere visibilidad en la que los empleados de aplicaciones de nube no autorizadas utilizan y para hacer cumplir la política sobre las sancionadas. ¿Qué control encaja mejor?",
+   "stem": "Una empresa quiere identificar qué aplicaciones de nube no autorizadas utilizan los empleados y aplicar su política a las autorizadas. ¿Qué control corresponde MEJOR?",
    "options": [
-    "Un cortafuegos basado en un host",
-    "Un módulo de seguridad de hardware",
-    "Sistema de prevención de intrusiones en red",
-    "Un corredor de seguridad de acceso a la nube"
+    "Firewall basado en host",
+    "Módulo de seguridad de hardware",
+    "Sistema de prevención de intrusiones de red",
+    "Agente de seguridad de acceso a la nube (CASB)"
    ],
-   "explanation": "Un CASB se sienta entre usuarios y servicios en la nube para descubrir TI sombra y aplicar datos y políticas de acceso para aplicaciones sancionadas."
+   "explanation": "Un CASB se sitúa entre los usuarios y los servicios de nube para descubrir TI no autorizada (shadow IT) y aplicar políticas de datos y acceso a las aplicaciones autorizadas."
   },
   "CISSP-D-019": {
-   "stem": "Una empresa planea desplegar cientos de cámaras IP. ¿Qué medida reduce el riesgo del MOST?",
+   "stem": "Una empresa planea desplegar cientos de cámaras IP. ¿Qué medida reduce MÁS el riesgo?",
    "options": [
-    "Coloca las cámaras en un segmento de red aislado y cambia las credenciales predeterminadas",
-    "Dar a cada cámara una dirección IP pública para que el personal de seguridad pueda verlas desde cualquier lugar",
+    "Colocar las cámaras en un segmento aislado de la red y cambiar las credenciales predeterminadas",
+    "Asignar una IP pública a cada cámara para que el personal de seguridad pueda verlas desde cualquier lugar",
     "Permitir que las cámaras se actualicen desde cualquier fuente de Internet",
-    "Desactivar la grabación en las cámaras para guardar el almacenamiento"
+    "Desactivar el registro de eventos de las cámaras para ahorrar almacenamiento"
    ],
-   "explanation": "Los dispositivos IoT a menudo están desactivados. La segmentación contiene un dispositivo comprometido, y la eliminación de credenciales predeterminadas cierra la ruta de ataque más común."
+   "explanation": "Los dispositivos IoT suelen tener una protección débil. La segmentación contiene los efectos de un dispositivo comprometido, y eliminar las credenciales predeterminadas cierra la ruta de ataque más habitual."
   },
   "CISSP-D-020": {
-   "stem": "En la autenticación portuaria 802.1X, ¿qué componente revisa las credenciales del usuario?",
+   "stem": "En la autenticación 802.1X basada en puertos, ¿qué componente comprueba las credenciales del usuario?",
    "options": [
-    "El autenticador, que es el interruptor o punto de acceso",
-    "El súplica en el dispositivo del usuario",
+    "El autenticador, que es el switch o punto de acceso",
+    "El suplicante (supplicant) en el dispositivo del usuario",
     "El servidor DHCP",
-    "El servidor de autenticación, generalmente RADIUS"
+    "El servidor de autenticación, normalmente RADIUS"
    ],
-   "explanation": "El acceso de las solicitudes suplicantes, el autenticador transmite el intercambio, y el servidor de autenticación, generalmente RADIUS, toma la decisión."
+   "explanation": "El suplicante solicita acceso, el autenticador retransmite el intercambio y el servidor de autenticación, normalmente RADIUS, toma la decisión."
   },
   "CISSP-D-021": {
-   "stem": "¿La guía NIST actual sobre contraseñas (SP 800-63B) favorece qué práctica?",
+   "stem": "¿Qué práctica favorecen las directrices actuales de NIST sobre contraseñas (SP 800-63B)?",
    "options": [
-    "Usando sugerencias de contraseña almacenadas con la cuenta",
-    "Hacer que una contraseña cambie cada 30 días",
-    "Comprobando nuevas contraseñas contra listas de contraseñas incumplidas",
-    "Requiere una mezcla de mayúscula, caja inferior, dígitos y símbolos en cada contraseña"
+    "Utilizar pistas de contraseñas almacenadas con la cuenta",
+    "Forzar un cambio de contraseña cada 30 días",
+    "Comprobar las contraseñas nuevas respecto a listas de contraseñas comprometidas",
+    "Exigir mayúsculas, minúsculas, dígitos y símbolos en todas las contraseñas"
    ],
-   "explanation": "NIST SP 800-63B (Rev. 4, 2025) requiere la detección de nuevas contraseñas contra los bloqueistas de valores comprometidos, y prohíbe cambios periódicos forzados sin evidencia de compromiso, reglas de composición y sugerencias almacenadas."
+   "explanation": "NIST SP 800-63B (Rev. 4, 2025) exige contrastar las contraseñas nuevas con listas de bloqueo de valores comprometidos, y prohíbe los cambios periódicos forzados sin indicios de compromiso, las reglas de composición y las pistas almacenadas."
   },
   "CISSP-D-022": {
    "stem": "¿Por qué una empresa utilizaría un evaluador de terceros en lugar de personal interno para una evaluación del cumplimiento?",
    "options": [
-    "Porque los asesores de terceros no necesitan acceso a las pruebas de la empresa",
-    "Debido a que el personal interno no está autorizado a revisar los controles",
-    "Para evitar tener que corregir cualquier hallazgo",
-    "Para obtener una opinión independiente de que las partes externas se basarán en"
+    "Porque los evaluadores externos no necesitan acceder a las pruebas de la empresa",
+    "Porque el personal interno no está autorizado a revisar controles",
+    "Para evitar tener que corregir hallazgos",
+    "Para obtener una opinión independiente en la que puedan confiar las partes externas"
    ],
    "explanation": "Los reguladores, clientes y socios a menudo requieren una evaluación independiente, ya que los revisores internos no son independientes de los controles."
   },
   "CISSP-D-023": {
-   "stem": "¿Qué control permite que un empleado que se vea obligado a abrir una señal de puerta para ayuda sin que el atacante lo sepa?",
+   "stem": "¿Qué control permite a un empleado obligado a abrir una puerta pedir ayuda sin que el atacante lo sepa?",
    "options": [
-    "Una cámara de seguridad visible sobre la puerta",
-    "Registro en recepción",
-    "Un código de duresa o alarma silenciosa",
-    "Un torntil en la entrada"
+    "Cámara de seguridad visible sobre la puerta",
+    "Registro de entrada en recepción",
+    "Código de coacción o alarma silenciosa",
+    "Torno en la entrada"
    ],
-   "explanation": "Un código de duress abre la puerta normalmente pero activa una alerta silenciosa, protegiendo al empleado mientras llama ayuda."
+   "explanation": "Un código de coacción abre la puerta normalmente, pero activa una alerta silenciosa, protegiendo al empleado mientras solicita ayuda."
   },
   "CISSP-D-024": {
-   "stem": "En un equipo ágil, ¿cómo se manejan mejor los requisitos de seguridad?",
+   "stem": "¿Cómo se gestionan MEJOR los requisitos de seguridad en un equipo ágil?",
    "options": [
-    "Por el equipo de operaciones una vez que el producto navegue",
-    "Como historias de usuario y criterios de aceptación en el atraso",
-    "Sólo por un auditor externo al final del proyecto",
-    "En un solo documento escrito después de la sprint final"
+    "Por el equipo de operaciones una vez publicado el producto",
+    "Como historias de usuario y criterios de aceptación en el backlog",
+    "Solo por un auditor externo al final de todo el proyecto",
+    "En un único documento redactado después del último sprint"
    ],
-   "explanation": "Escribir seguridad como historias, abusos y definiciones de hecho lo mantiene en cada sprint en lugar de atornillarlo al final."
+   "explanation": "Redactar la seguridad como historias, casos de abuso y definiciones de terminado la mantiene presente en cada sprint, en lugar de añadirla al final."
   }
  },
  "stimuli": {}

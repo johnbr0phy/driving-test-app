@@ -1008,29 +1008,29 @@
   "GCDL-T2-041": {
    "stem": "Un equipo almacena millones de objetos en Cloud Storage y no puede predecir qué se leerá a menudo. ¿Qué hace Autoclass por ellos?",
    "options": [
-    "Mueva cada objeto a una clase más fría o más caliente automáticamente basado en su acceso",
-    "Cifra cada objeto con una nueva clave cada vez que se lee de nuevo",
-    "Elimina cualquier objeto que no haya sido leído por nadie en los últimos treinta días",
-    "Copia cada objeto en BigQuery para que pueda ser consultado con SQL"
+    "Mueve automáticamente cada objeto a una clase de almacenamiento más fría o más caliente según su acceso",
+    "Cifra cada objeto con una nueva clave cada vez que se vuelve a leer",
+    "Elimina cualquier objeto que nadie haya leído en los últimos treinta días",
+    "Copia cada objeto en BigQuery para poder consultarlo con SQL"
    ],
    "explanation": "Autoclass transfiere automáticamente objetos entre clases de almacenamiento basados en la frecuencia a la que se accede cada uno, lo que ahorra dinero cuando se desconocen patrones de acceso o cambian con el tiempo."
   },
   "GCDL-T2-042": {
-   "stem": "¿Cómo ayuda la empresa Hypercomputer a una organización a controlar el costo de las cargas de trabajo de IA?",
+   "stem": "¿Cómo ayuda AI Hypercomputer a una organización a controlar el costo de las cargas de trabajo de IA?",
    "options": [
-    "Ofrece modelos de consumo flexibles, como capacidad comprometida, a pedido y Spot",
-    "Hace que cada carga de trabajo de AI libre una vez que una empresa firma cualquier tipo de contrato de Google Cloud",
-    "Elimina las opciones de hardware, como GPUs o TPU, ya que todas las IA se ejecutan en CPU estándar",
-    "Limita a cada cliente a un modelo pequeño para que las facturas nunca crezcan en absoluto"
+    "Ofrece modelos de consumo flexibles, como capacidad comprometida, bajo demanda y Spot",
+    "Hace que todas las cargas de trabajo de IA sean gratuitas una vez que una empresa firma cualquier contrato de Google Cloud",
+    "Elimina las opciones de hardware, como GPU o TPU, porque toda la IA se ejecuta en CPU estándar",
+    "Limita a cada cliente a un modelo pequeño para que las facturas nunca aumenten"
    ],
-   "explanation": "AI Hypercomputer combina hardware optimizado para el rendimiento (TPUs, GPUs), software abierto y modelos de consumo flexibles, como descuentos de uso comprometido, capacidad Spot y el programador dinámico de carga de trabajo, por lo que las organizaciones pueden igualar el costo a necesidad."
+   "explanation": "AI Hypercomputer combina hardware optimizado para el rendimiento (TPU, GPU), software abierto y modelos de consumo flexibles, como descuentos por uso comprometido, capacidad Spot y Dynamic Workload Scheduler, para que las organizaciones ajusten el costo a sus necesidades."
   },
   "GCDL-T2-043": {
    "stem": "Una empresa quiere que los empleados lleguen a una aplicación web interna desde cualquier lugar sin VPN, con acceso basado en identidad y dispositivo. ¿Qué producto encaja?",
    "options": [
-    "Igual grande",
-    "Identidad-Aware Proxy (IAP)",
-    "Interconexión en la nube (Partner)",
+    "Bigtable",
+    "Identity-Aware Proxy (IAP)",
+    "Cloud Interconnect (Partner)",
     "Cloud CDN"
    ],
    "explanation": "Identity-Aware Proxy verifica la identidad y el contexto de cada usuario antes de permitirles llegar a una aplicación, una aplicación de confianza cero que reemplaza el acceso amplio de la red a través de una VPN."
@@ -1040,123 +1040,123 @@
    "options": [
     "GKE Enterprise",
     "BigQuery ML",
-    "Funciones de funcionamiento de cloud",
-    "Almacenamiento en la nube"
+    "Cloud Run functions",
+    "Cloud Storage"
    ],
-   "explanation": "GKE Enterprise extiende GKE con la gestión de flotas, configuración y política coherentes y seguridad en grupos que se ejecutan en Google Cloud, en locales y en otras nubes."
+   "explanation": "GKE Enterprise amplía GKE con administración de flotas, configuración y políticas coherentes, y seguridad de clústeres que se ejecutan en Google Cloud, en instalaciones propias y en otras nubes."
   },
   "GCDL-T2-045": {
    "stem": "¿Qué opción de diseño más mejora la resiliencia de una base de datos crítica?",
    "options": [
-    "Apago la vigilancia para que la base de datos utilice menos recursos",
-    "Replicarlo a través de zonas o regiones y mantener copias de seguridad probadas",
-    "Ejecutarlo en un VM grande en una sola zona para mantenerlo simple",
-    "Robando su única copia en el portátil de un empleado para un acceso rápido"
+    "Desactivar la monitorización para que la base de datos use menos recursos",
+    "Replicarla entre zonas o regiones y mantener copias de seguridad probadas",
+    "Ejecutarla en una máquina virtual grande de una sola zona para mantener la simplicidad",
+    "Guardar su única copia en el portátil de un empleado para acceder rápidamente"
    ],
-   "explanation": "Los sistemas resistentes eliminan puntos de fracaso únicos mediante la redundancia y la replicación, escala para exigir y mantener copias de seguridad que se prueban restaurando."
+   "explanation": "Los sistemas resilientes eliminan puntos únicos de fallo mediante redundancia y replicación, escalan según la demanda y mantienen copias de seguridad cuya restauración se prueba."
   },
   "GCDL-T2-046": {
    "stem": "Una empresa adopta Google Workspace para correo electrónico y documentos. ¿Qué declaración sobre este modelo de servicio es verdad?",
    "options": [
-    "Es IaaS: la empresa instala y remplaza los sistemas operativos en servidores",
-    "Es SaaS: el proveedor ejecuta toda la aplicación y la empresa sólo la utiliza",
-    "Está en el local: la empresa compra los servidores y los coloca en sus oficinas",
-    "Es PaaS: la empresa escribe y implementa el código de aplicación de correo electrónico en sí"
+    "Es IaaS: la empresa instala sistemas operativos en servidores y les aplica parches",
+    "Es SaaS: el proveedor ejecuta toda la aplicación y la empresa solo la utiliza",
+    "Es local: la empresa compra los servidores y los instala en sus oficinas",
+    "Es PaaS: la empresa escribe y despliega el código de la aplicación de correo"
    ],
    "explanation": "Google Workspace es Software como Servicio: aplicaciones completas entregadas en Internet, con el proveedor gestionando infraestructura, plataforma y software. El cliente gestiona sus usuarios, datos y configuraciones."
   },
   "GCDL-T2-047": {
    "stem": "¿Qué diferencia clave hay entre las bases de datos relacionales y NoSQL?",
    "options": [
-    "Las bases de datos relacionales utilizan tablas con un esquema fijo y SQL; las bases de datos NoSQL utilizan modelos de datos flexibles",
-    "Las bases de datos relacionales sólo pueden almacenar imágenes y vídeo, mientras que las bases de datos NoSQL sólo pueden almacenar números",
-    "Las bases de datos NoSQL siempre deben funcionar en locales; las relaciones deben siempre funcionar en la nube",
-    "Las bases de datos de relación no tienen estructura alguna, mientras que las bases de datos NoSQL siempre requieren un esquema fijo"
+    "Las bases de datos relacionales usan tablas con esquema fijo y SQL; las NoSQL usan modelos de datos flexibles",
+    "Las bases de datos relacionales solo pueden almacenar imágenes y videos, y las NoSQL solo números",
+    "Las bases de datos NoSQL siempre deben ejecutarse en instalaciones propias y las relacionales siempre en la nube",
+    "Las bases de datos relacionales no tienen estructura, mientras que las NoSQL siempre requieren un esquema fijo"
    ],
-   "explanation": "Las bases de datos relacionales organizan datos en tablas relacionadas con un esquema definido y se preguntan con SQL. Las bases de datos NoSQL (documento, valor clave, amplio columna) utilizan esquemas flexibles adaptados a diferentes patrones de acceso y escala."
+   "explanation": "Las bases de datos relacionales organizan datos en tablas relacionadas con un esquema definido y se consultan mediante SQL. Las bases de datos NoSQL (documentos, clave-valor, columnas anchas) usan esquemas flexibles apropiados para diferentes patrones de acceso y escalas."
   },
   "GCDL-T2-048": {
    "stem": "¿Cuál es un beneficio clave de las ofertas de IA de Google Cloud según Google?",
    "options": [
-    "Una plataforma con un único modelo fijo que no puede ser ajustada o basada en datos de la empresa",
-    "Una regla que los modelos se entrenan sólo en los datos almacenados fuera de Google Cloud",
-    "Un entorno único para los desarrolladores de IA con acceso a modelos de primera y otra parte",
-    "Garantía de que los proyectos de IA no necesitan preparación de datos ni trabajo de gobernanza"
+    "Una plataforma con un único modelo fijo que no se puede ajustar ni fundamentar en datos de la empresa",
+    "Una regla que obliga a entrenar modelos solo con datos almacenados fuera de Google Cloud",
+    "Un entorno integral para desarrolladores de IA con acceso a modelos propios y de otros proveedores",
+    "Una garantía de que los proyectos de IA no necesitan preparar datos ni gestionar su gobernanza"
    ],
-   "explanation": "Google apunta a su infraestructura AI, nube de datos lista con IA, sus propios modelos Gemini (más modelos de pareja y abiertos), una plataforma de desarrolladores todo en uno, y agentes y aplicaciones preconstruidos."
+   "explanation": "Google destaca su infraestructura de IA, su nube de datos preparada para IA, sus modelos Gemini propios (además de modelos de socios y abiertos), una plataforma integral para desarrolladores y agentes y aplicaciones preconstruidos."
   },
   "GCDL-T2-049": {
    "stem": "Una empresa comercial mueve grandes conjuntos de datos entre su propio centro de datos y Google Cloud cada hora y quiere un enlace físico privado con ancho de banda alto, no túneles cifrados en Internet. ¿Qué producto cabe?",
    "options": [
-    "VPN en la nube",
-    "Interconexión en la nube",
+    "Cloud VPN",
+    "Cloud Interconnect",
     "Cloud Run",
-    "Políticas de seguridad de Armadura en la nube"
+    "Políticas de seguridad de Cloud Armor"
    ],
    "explanation": "Cloud Interconnect proporciona conexiones físicas privadas, directamente o a través de un socio, con un ancho de banda alto. Cloud VPN crea túneles cifrados en Internet público, que es más rápido para configurar pero tiene menor rendimiento."
   },
   "GCDL-T2-050": {
-   "stem": "Un banco quiere exponer las APIs de cuenta para los partners de fintech de forma segura, rastrear cómo cada socio las utiliza y cargar por uso. ¿Qué producto encaja?",
+   "stem": "Un banco quiere ofrecer API de cuentas a socios fintech de forma segura, registrar cómo las utiliza cada socio y cobrar por el uso. ¿Qué producto encaja?",
    "options": [
-    "VMs de motor de alta velocidad",
-    "Gestión de la API de Apigee",
-    "Almacenamiento en la nube Cercanía",
-    "Funciones de funcionamiento de cloud"
+    "VM de Compute Engine",
+    "Apigee API Management",
+    "Cloud Storage Nearline",
+    "Cloud Run functions"
    ],
-   "explanation": "Apigee es la plataforma de gestión de API de Google Cloud: asegura APIs, aplica límites de tarifas y control de acceso, da análisis sobre el uso, ofrece un portal de desarrolladores y admite monetización."
+   "explanation": "Apigee es la plataforma de administración de API de Google Cloud: protege las API, aplica límites de frecuencia de solicitudes y controles de acceso, aporta análisis de uso, ofrece un portal para desarrolladores y admite monetización."
   },
   "GCDL-T2-051": {
-   "stem": "Una tienda de apertura de tiendas en Europa y Asia quiere que su tienda online responda rápidamente para los compradores allí, sin leasing ninguna instalación. ¿En qué beneficio de la nube se basa?",
+   "stem": "Una empresa minorista abre tiendas en Europa y Asia y quiere que su tienda en línea responda rápidamente a los compradores de allí, sin arrendar instalaciones. ¿En qué beneficio de la nube se basa?",
    "options": [
     "Una nube privada que se dedica al uso propio del minorista",
     "Alcance global a través de las regiones del proveedor alrededor del mundo",
     "Gasto de capital en nuevos servidores locales en cada una de esas ciudades",
     "Normas abiertas que ejecutan el mismo código en cualquier portátil en casa"
    ],
-   "explanation": "Los proveedores de cloud operan regiones en varios continentes, por lo que una empresa puede desplegar cerca de nuevos clientes en minutos en lugar de construir o arrendamiento de instalaciones, que serían el gasto de capital."
+   "explanation": "Los proveedores de nube operan regiones en varios continentes, por lo que una empresa puede desplegar sus servicios cerca de nuevos clientes en minutos en vez de construir o arrendar instalaciones, lo que supondría gasto de capital."
   },
   "GCDL-T2-052": {
-   "stem": "Una empresa quiere un único servicio gestionado para transformar datos en canalizacións de transmisión y de lotes sin gestionar grupos. ¿Qué producto se ajusta?",
+   "stem": "Una empresa quiere un único servicio administrado para transformar datos tanto en canalizaciones de streaming como por lotes sin administrar clústeres. ¿Qué producto encaja?",
    "options": [
     "Pub/Sub",
-    "Almacenamiento de bomberos",
-    "Mirador",
-    "Corrientes de datos"
+    "Firestore",
+    "Looker",
+    "Dataflow"
    ],
-   "explanation": "Dataflow es un servicio totalmente gestionado para el procesamiento de datos de flujo unificado y lotes, basado en Apache Beam. Pub/Sub mueve mensajes pero no los transforma; Servicio gestionado para los equipos de trajes Apache Spark que quieren Spark."
+   "explanation": "Dataflow es un servicio totalmente administrado para procesamiento unificado de datos en streaming y por lotes, basado en Apache Beam. Pub/Sub transporta mensajes pero no los transforma; Managed Service for Apache Spark es apropiado para equipos que quieren usar Spark."
   },
   "GCDL-T2-053": {
    "stem": "¿Cuándo debería una organización invertir en la construcción de un modelo de AI personalizado en lugar de utilizar una solución preconstruida?",
    "options": [
-    "Cuando el caso de uso da un borde competitivo y tiene los datos y habilidades para construirlo",
-    "Cuando necesita una capacidad común, como traducción que funciona la semana próxima",
-    "Cuando no tiene datos relevantes y nadie en su personal que entiende el aprendizaje automático",
-    "Cuando quiere el menor esfuerzo posible de desarrollo y la fecha de lanzamiento más rápida"
+    "Cuando el caso de uso ofrece una ventaja competitiva y la organización tiene los datos y las habilidades para construir el modelo",
+    "Cuando necesita una capacidad común, como traducción, que funcione la próxima semana",
+    "Cuando no tiene datos relevantes ni personal que entienda el aprendizaje automático",
+    "Cuando quiere el menor esfuerzo de desarrollo posible y el lanzamiento más rápido"
    ],
-   "explanation": "APIs y agentes de preconstrucción ofrecen velocidad y bajo esfuerzo; los modelos personalizados necesitan más datos, experiencia y tiempo, pero pueden ofrecer diferenciación. La elección pesa la velocidad de implementación, esfuerzo, diferenciación, habilidades y flexibilidad."
+   "explanation": "Las API y agentes preconstruidos ofrecen rapidez y poco esfuerzo; los modelos personalizados requieren más datos, conocimientos y tiempo, pero pueden ofrecer diferenciación. La elección sopesa velocidad de implementación, esfuerzo, diferenciación, habilidades y flexibilidad."
   },
   "GCDL-T2-054": {
    "stem": "¿Qué es parte de la infraestructura segura de Google por diseño?",
    "options": [
-    "Dejar que cada empleado de Google acceda a los datos de cualquier cliente cuando quiera",
-    "Servidores construidos con propósito con chips de seguridad personalizados que verifican el proceso de arranque",
-    "Realización de todas las cargas de trabajo de los clientes en hardware comprados en una subasta en línea",
-    "Relying sólo en un muro de fuego perímetro alrededor de cada uno de los edificios de oficinas de Google"
+    "Permitir que cada empleado de Google acceda a los datos de cualquier cliente cuando quiera",
+    "Servidores diseñados específicamente con chips de seguridad personalizados que verifican el proceso de arranque",
+    "Ejecutar todas las cargas de trabajo de los clientes en hardware comprado en una subasta en línea",
+    "Depender exclusivamente de un firewall perimetral alrededor de cada edificio de oficinas de Google"
    ],
-   "explanation": "Google diseña sus propios servidores, redes y centros de datos y añade hardware personalizado como el chip de seguridad Titan, que establece una raíz de hardware de la confianza para que las máquinas arranquen sólo software verificado."
+   "explanation": "Google diseña sus propios servidores, redes y centros de datos, y añade hardware personalizado como el chip de seguridad Titan, que establece una raíz de confianza de hardware para que las máquinas solo arranquen software verificado."
   },
   "GCDL-T2-055": {
    "stem": "Una solicitud pasa a través de diez microservicios y a veces es lenta. ¿Qué herramienta muestra dónde se gasta el tiempo?",
    "options": [
-    "Perfiles en la nube",
-    "Facturación de nubes",
-    "Reportaje de error",
-    "Traz de nubes"
+    "Cloud Profiler",
+    "Cloud Billing",
+    "Error Reporting",
+    "Cloud Trace"
    ],
-   "explanation": "Cloud Trace sigue solicitudes a través de servicios y muestra cuánto tiempo tarda cada paso. Errores de aplicación de grupos de reportaje de errores, y Cloud Profiler muestra el uso de recursos dentro del código."
+   "explanation": "Cloud Trace sigue las solicitudes entre servicios y muestra cuánto tarda cada paso. Error Reporting agrupa errores de aplicaciones y Cloud Profiler muestra el uso de recursos dentro del código."
   },
   "GCDL-T2-056": {
-   "stem": "¿Cómo puede exponer las APIs de cara pública crear nuevas oportunidades de negocio? (Elija dos.)",
+   "stem": "¿Cómo puede ofrecer API de acceso público crear nuevas oportunidades de negocio? (Elige dos opciones).",
    "options": [
     "API significa que las propias aplicaciones de la compañía ya no necesitan ser mantenidas",
     "Los socios pueden construir nuevos productos en los datos y capacidades de la empresa",
@@ -1164,21 +1164,21 @@
     "API elimina cualquier necesidad de asegurar los datos que exponen a otros",
     "La empresa puede cobrar por el acceso, creando una nueva corriente de ingresos"
    ],
-   "explanation": "Las API públicas convierten las capacidades de una empresa en una plataforma que los socios y desarrolladores pueden construir, ampliar el alcance y puede ser monetizado directamente. Todavía necesitan seguridad, que la administración de API proporciona."
+   "explanation": "Las API públicas convierten las capacidades de una empresa en una plataforma sobre la que socios y desarrolladores pueden crear productos, ampliando el alcance. También se pueden monetizar directamente. Siguen necesitando seguridad, que proporciona la administración de API."
   },
   "GCDL-T2-057": {
    "stem": "¿Qué dos declaraciones sobre IaaS son verdaderas? (Elija dos.)",
    "options": [
-    "El cliente gestiona el sistema operativo y las aplicaciones",
-    "Es una aplicación terminada usada a través de un navegador web solamente",
-    "El cliente debe comprar y enganchar los servidores físicos en sí mismo",
+    "El cliente administra el sistema operativo y las aplicaciones",
+    "Es una aplicación terminada que solo se utiliza mediante un navegador web",
+    "El cliente debe comprar y montar los servidores físicos en racks por su cuenta",
     "Ofrece el mayor control de los tres modelos de servicio principales",
-    "El proveedor administra el código de aplicación del cliente para él"
+    "El proveedor administra el código de la aplicación del cliente"
    ],
-   "explanation": "Con IaaS, como Compute Engine, el proveedor ejecuta el hardware físico y la virtualización, mientras que el cliente administra el sistema operativo, el middleware y las aplicaciones. Eso da el mayor control y el trabajo más de gestión."
+   "explanation": "Con IaaS, como Compute Engine, el proveedor opera el hardware físico y la virtualización, mientras el cliente administra el sistema operativo, middleware y aplicaciones. Ofrece el mayor control y exige más trabajo de administración. Las aplicaciones terminadas son SaaS."
   },
   "GCDL-T2-058": {
-   "stem": "¿Por qué las plataformas de datos interoperables le importan a una organización? (Elija dos.)",
+   "stem": "¿Por qué son importantes para una organización las plataformas de datos abiertas e interoperables? (Elige dos opciones).",
    "options": [
     "Quieren decir que no se necesitan controles de acceso en los datos",
     "Garantizan que todos los datos son exactos tan pronto como aterriza",
@@ -1186,26 +1186,26 @@
     "Impeden que los datos se compartan con los socios",
     "Reducen el riesgo de ser encerrados en un proveedor"
    ],
-   "explanation": "Los formatos abiertos y las plataformas interoperables permiten el flujo de datos entre herramientas, equipos e incluso nubes, que elimina silos y mantiene libre a la organización para cambiar a los proveedores."
+   "explanation": "Los formatos abiertos y las plataformas interoperables permiten que los datos fluyan entre herramientas, equipos e incluso nubes, lo que elimina silos y permite cambiar de proveedor. La gobernanza y el trabajo de calidad de datos siguen siendo necesarios."
   },
   "GCDL-T2-059": {
    "stem": "¿Qué dos prácticas apoyan la AI responsable? (Elija dos.)",
    "options": [
-    "Mantener a los humanos responsables de decisiones automatizadas de alto impacto",
-    "Escondiendo cómo se entrenó un modelo de todos los que se basan en él",
-    "Utilizar cualquier dato personal disponible sin consultar el consentimiento",
-    "Modelos de prueba para parciales injustos en diferentes grupos de personas",
-    "Implementar modelos sin monitoreo una vez que se han lanzado"
+    "Mantener la responsabilidad humana en decisiones automatizadas de alto impacto",
+    "Ocultar cómo se entrenó un modelo a todas las personas que dependen de él",
+    "Usar cualquier dato personal disponible sin verificar el consentimiento",
+    "Probar si los modelos muestran sesgos injustos entre distintos grupos de personas",
+    "Implementar modelos sin monitorizarlos después del lanzamiento"
    ],
-   "explanation": "AI responsable incluye pruebas de equidad, transparencia, privacidad, seguridad y responsabilidad humana, además de monitoreo después del lanzamiento. Google publica Principios AI que guían su propio desarrollo."
+   "explanation": "La IA responsable incluye pruebas de equidad, transparencia, privacidad, seguridad y responsabilidad humana, además de monitorización después del lanzamiento. Google publica principios de IA que guían su propio desarrollo."
   },
   "GCDL-T2-060": {
    "stem": "¿Qué dos ayudan a Google Cloud a ganar y mantener la confianza del cliente? (Elija dos.)",
    "options": [
-    "Contratando qué ubicaciones almacenan los datos de un cliente de ellos",
-    "Vender datos de clientes a los anunciantes para mantener los precios bajos",
-    "Transparencia reporta sobre solicitudes de datos de clientes",
-    "Dejar que el personal acceda a los datos de los clientes sin ningún registro",
+    "Ocultar a los clientes en qué ubicaciones se almacenan sus datos",
+    "Vender datos de clientes a anunciantes para mantener precios bajos",
+    "Informes de transparencia sobre solicitudes de datos de clientes",
+    "Permitir al personal acceder a datos de clientes sin dejar registros",
     "Auditorías independientes de terceros y certificaciones de cumplimiento"
    ],
    "explanation": "Google Cloud publica informes de transparencia, somete a auditorías de terceros para estándares como ISO 27001 y SOC 2, da control a los clientes sobre la ubicación de datos, y afirma que no utiliza datos de clientes para la publicidad."
@@ -1218,17 +1218,17 @@
     "Los recursos físicos y virtuales, como servidores, almacenamiento y redes, que ejecutan aplicaciones",
     "El plan de negocios que describe cómo una empresa ganará ingresos el próximo año"
    ],
-   "explanation": "La infraestructura es la base de computación, almacenamiento y redes que funcionan las aplicaciones. En la nube, se entrega como servicio y se paga como se utiliza."
+   "explanation": "La infraestructura es la base de cómputo, almacenamiento y redes sobre la que se ejecutan las aplicaciones. En la nube se entrega como servicio y se paga según el uso."
   },
   "GCDL-D-002": {
    "stem": "¿Cuál es el trabajo principal de una base de datos operacional (transaccional)?",
    "options": [
-    "Registro de transacciones diarias, como pedidos y pagos, como suceden",
-    "Sostener archivos crudos de cada formato antes de que alguien haya decidido cómo utilizarlos",
-    "Mostrando paneles y gráficos a los gerentes que toman decisiones de negocios",
-    "Historias de años para consultas analíticas, como tendencias en todo el negocio"
+    "Registrar las transacciones cotidianas, como pedidos y pagos, cuando ocurren",
+    "Conservar archivos sin procesar de cualquier formato antes de decidir cómo usarlos",
+    "Mostrar paneles y gráficos a los responsables de las decisiones empresariales",
+    "Almacenar años de datos históricos para consultas analíticas, como tendencias de toda la empresa"
    ],
-   "explanation": "Las bases de datos operativas apoyan las aplicaciones que dirigen el negocio, manejando muchas pequeñas lecturas y escriben de forma rápida y fiable. Los almacenes manejan el análisis, los lagos poseen datos brutos y las herramientas de IB muestran tableros de control."
+   "explanation": "Las bases de datos operativas respaldan las aplicaciones que hacen funcionar la empresa, gestionando muchas lecturas y escrituras pequeñas con rapidez y fiabilidad. Los almacenes de datos sirven para análisis, los lagos de datos conservan datos brutos y las herramientas de BI muestran paneles."
   },
   "GCDL-D-003": {
    "stem": "¿Qué es la IA generativa?",
@@ -1238,27 +1238,27 @@
     "AI que crea nuevo texto, imágenes o código de lo que ha aprendido",
     "Un producto de seguridad que bloquea los ataques en sitios web al borde de la red"
    ],
-   "explanation": "Los modelos de IA generativos aprenden patrones de grandes cantidades de datos y los utilizan para producir nuevos contenidos en respuesta a los impulsos. Es un subconjunto de aprendizaje automático."
+   "explanation": "Los modelos de IA generativa aprenden patrones a partir de grandes cantidades de datos y los usan para producir contenido nuevo en respuesta a instrucciones. Es un subconjunto del aprendizaje automático."
   },
   "GCDL-D-004": {
    "stem": "Una compañía de taxis reemplaza su sistema de despacho telefónico con un servicio completamente nuevo basado en aplicaciones construido sobre servicios nativos de la nube y AI. ¿Qué enfoque de migración es este?",
    "options": [
-    "Retener",
-    "Replataforma",
-    "Reimagina",
-    "Cambiar de alojamiento"
+    "Conservar",
+    "Cambiar de plataforma",
+    "Rediseñar",
+    "Realojar"
    ],
-   "explanation": "Reimagining repensa el proceso de negocio en sí mismo y construye una nueva solución, en lugar de mover o reescribir el viejo."
+   "explanation": "Rediseñar consiste en replantear el propio proceso empresarial y crear una solución nueva, en vez de trasladar o reescribir la anterior."
   },
   "GCDL-D-005": {
-   "stem": "Un cubo de almacenamiento que contiene registros de clientes fue accidentalmente establecido para permitir el acceso público. ¿Qué tipo de riesgo de seguridad es este?",
+   "stem": "Un bucket de almacenamiento que contiene registros de clientes se configuró accidentalmente para permitir acceso público. ¿Qué tipo de riesgo de seguridad es?",
    "options": [
     "Ataque DDoS",
-    "Misconfiguración",
+    "Configuración incorrecta",
     "Daño físico",
-    "Criptominas"
+    "Criptominería"
    ],
-   "explanation": "La malconfiguración, como cubos públicos o permisos demasiado amplios, es una de las causas más comunes de la exposición de datos en la nube."
+   "explanation": "Las configuraciones incorrectas, como buckets públicos o permisos demasiado amplios, son una de las causas más comunes de exposición de datos en la nube. Herramientas como Security Command Center las detectan."
   },
   "GCDL-D-006": {
    "stem": "¿Por qué controlar los costos de la nube necesita gente y procesar, no sólo herramientas?",

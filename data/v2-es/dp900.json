@@ -1177,7 +1177,7 @@
    "explanation": "CRUD significa crear, recuperar (leer), actualizar y eliminar, las operaciones que aplica un sistema OLTP de forma transaccional."
   },
   "DP900-D-013": {
-   "stem": "Un cliente no tiene nombre medio. ¿Qué valor tiene esa columna en la fila?",
+   "stem": "Un cliente no tiene segundo nombre. ¿Qué valor contiene esa columna en la fila?",
    "options": [
     "Una tabla vacía",
     "Cero",
@@ -1187,54 +1187,54 @@
    "explanation": "Cada fila tiene las mismas columnas, pero puede faltar un valor, que una base de datos relacional registra como NULL."
   },
   "DP900-D-014": {
-   "stem": "Un equipo de prueba necesita una función de base de datos que solo funciona con el acceso del sistema operativo. ¿Qué opción encaja?",
+   "stem": "Un equipo de pruebas necesita una característica de base de datos que solo funciona con acceso al sistema operativo. ¿Qué opción es adecuada?",
    "options": [
-    "SQL Server en Azure VMs",
+    "SQL Server en máquinas virtuales de Azure",
     "Azure SQL Database",
     "Azure SQL Managed Instance",
-    "Grupo elástica"
+    "Grupo elástico"
    ],
-   "explanation": "Sólo la opción de máquina virtual proporciona acceso a nivel de OS, que se adapta al trabajo de devoto y prueba y características que dependen del sistema operativo."
+   "explanation": "Solo la opción de máquina virtual proporciona acceso a nivel de sistema operativo, adecuado para desarrollo y pruebas y para características que dependen del sistema operativo."
   },
   "DP900-D-015": {
-   "stem": "¿Qué debe pasar antes de que pueda leer un bloque en el tier de archivo?",
+   "stem": "¿Qué debe ocurrir antes de poder leer un blob en el nivel Archive?",
    "options": [
-    "Debe ser copiado a los archivos",
-    "Debe ser descifrado",
-    "Debe ser reindexado",
-    "Debe ser rehidratado"
+    "Debe copiarse a Azure Files",
+    "Debe descifrarse",
+    "Debe volver a indexarse",
+    "Debe rehidratarse"
    ],
-   "explanation": "El archivo está fuera de línea. Rehidrata el bloque cambiando su nivel a caliente, fresco o frío, que puede tomar horas."
+   "explanation": "Archive está sin conexión. El blob se rehidrata cambiándolo al nivel Hot, Cool o Cold, lo que puede tardar horas."
   },
   "DP900-D-016": {
    "stem": "En modo de importación, ¿qué motor columnar en memoria contiene los datos de un modelo semántico?",
    "options": [
     "Kusto",
     "Delta Lake",
-    "Chispa",
+    "Spark",
     "VertiPaq"
    ],
-   "explanation": "El modo de importación carga los datos en la tienda de columnas de VertiPaq y las agregaciones se computan en el momento de la consulta."
+   "explanation": "El modo Import carga los datos en el almacén columnar en memoria VertiPaq, y las agregaciones se calculan al realizar las consultas."
   },
   "DP900-D-017": {
-   "stem": "Un ingeniero de datos debe limpiar datos de una manera que no se admite conector incorporado. ¿Qué elemento de Fabric da el control de código primero?",
+   "stem": "Un ingeniero de datos debe limpiar datos de una forma que ningún conector incorporado admite. ¿Qué elemento de Fabric permite controlar la transformación mediante código?",
    "options": [
-    "Un flujo de datos Gen2",
+    "Un Dataflow Gen2",
     "Un cuaderno",
-    "Espejo",
-    "Ataque OneLake"
+    "Creación de reflejos (mirroring)",
+    "Un acceso directo de OneLake"
    ],
-   "explanation": "Los cuadernos de Fabric ejecutan código Spark en PySpark, Python, Scala, R o SQL, que se adapta a la labor de herramientas de código bajo y conectores no pueden manejar."
+   "explanation": "Los cuadernos de Fabric ejecutan código de Spark en PySpark, Python, Scala, R o SQL, lo que es adecuado para trabajos que las herramientas de poco código y los conectores no pueden realizar."
   },
   "DP900-D-018": {
    "stem": "Una consulta lee 3 de 200 columnas a través de miles de millones de filas. ¿Qué diseño de archivos se adapta mejor?",
    "options": [
-    "Columna, como Parquet",
+    "Columnar, como Parquet",
     "Texto delimitado, como CSV",
-    "Basado en fila, como Avro",
+    "Basado en filas, como Avro",
     "Marcado, como XML"
    ],
-   "explanation": "Un formato columnar lee sólo las columnas una consulta necesita y comprime bien cada columna, así que las consultas analíticas sobre algunas columnas funcionan rápidamente. Los formatos de fila deben leer registros enteros."
+   "explanation": "Un formato columnar lee solo las columnas que necesita una consulta y comprime bien cada columna, por lo que las consultas analíticas sobre unas pocas columnas son rápidas. Los formatos basados en filas deben leer los registros completos."
   },
   "DP900-D-019": {
    "stem": "¿Qué idioma de consulta utiliza la API de Cosmos DB para Apache Cassandra?",
@@ -1247,84 +1247,84 @@
    "explanation": "La API de Cassandra utiliza el lenguaje de consulta de Cassandra (CQL), que tiene una sintaxis similar a SQL. MQL es el lenguaje de consulta de MongoDB."
   },
   "DP900-D-020": {
-   "stem": "¿Cuáles son las aplicaciones en vivo que los sistemas OLTP suelen soportar llamadas a menudo?",
+   "stem": "¿Cómo suelen denominarse las aplicaciones operativas a las que dan soporte los sistemas OLTP?",
    "options": [
     "Lagos de datos",
-    "Trabajos de pila",
+    "Trabajos por lotes",
     "Aplicaciones de línea de negocio",
     "Modelos semánticos"
    ],
-   "explanation": "Los sistemas OLTP suelen volver a las aplicaciones de línea de negocio (LOB) que procesan los datos de negocios diarios."
+   "explanation": "Los sistemas OLTP suelen dar soporte a aplicaciones de línea de negocio (LOB) que procesan los datos de la actividad empresarial diaria."
   },
   "DP900-D-021": {
    "stem": "¿Qué impide que la base de datos acepte un pedido para un cliente que no existe?",
    "options": [
     "Una vista",
-    "Denormalización",
-    "Integridad de la religión",
+    "Desnormalización",
+    "Integridad referencial",
     "Un índice"
    ],
-   "explanation": "A través de claves extranjeras, una base de datos relacional impone integridad referencial, por lo que un pedido sólo puede hacer referencia a un cliente que existe."
+   "explanation": "Mediante claves externas, una base de datos relacional garantiza la integridad referencial, de modo que un pedido solo puede hacer referencia a un cliente existente."
   },
   "DP900-D-022": {
-   "stem": "¿Qué herramienta ayuda a mover bases de datos SQL Server en el local a Azure SQL Managed Instance?",
+   "stem": "¿Qué herramienta ayuda a migrar bases de datos SQL Server locales a Azure SQL Managed Instance?",
    "options": [
     "Azure Stream Analytics",
     "Azure Data Explorer",
     "Azure File Sync",
     "Azure Database Migration Service"
    ],
-   "explanation": "Azure Database Migration Service migra bases de datos para administrar la instalación con mínimos cambios en el código."
+   "explanation": "Azure Database Migration Service migra bases de datos a Managed Instance con cambios mínimos en el código."
   },
   "DP900-D-023": {
-   "stem": "¿Cuál es el período mínimo de almacenamiento para el nivel de refrigeración?",
+   "stem": "¿Cuál es el período mínimo de almacenamiento para el nivel Cool?",
    "options": [
     "7 días",
     "30 días",
     "90 días",
     "180 días"
    ],
-   "explanation": "Cool tiene un mínimo de 30 días, frío 90 días y archivo 180 días. Mover o eliminar un bloque antes trae un cargo prorrateado de eliminación temprana."
+   "explanation": "Cool tiene un mínimo de 30 días, Cold de 90 días y Archive de 180 días. Mover o eliminar un blob antes de ese plazo genera un cargo prorrateado por eliminación anticipada."
   },
   "DP900-D-024": {
    "stem": "En un modelo de ventas, ¿qué tipo de tabla es Producto, con una clave única y atributos descriptivos?",
    "options": [
-    "Medida",
+    "Una medida",
     "Una tabla de dimensiones",
     "Una tabla de hechos",
-    "Una imagen"
+    "Un objeto visual"
    ],
    "explanation": "Las tablas de dimensión tienen una clave única y atributos descriptivos para una entidad, como el nombre y la categoría de un producto."
   },
   "DP900-D-025": {
-   "stem": "En un esquema de copos de nieve, ¿qué se añade más allá de un esquema estrella?",
+   "stem": "¿Qué se agrega a un esquema en estrella para formar un esquema de copo de nieve?",
    "options": [
     "Una segunda clave primaria",
     "Tablas de hechos adicionales por día",
-    "Tablas para jerarquías de dimensión",
-    "Columnas adicionales para cada medida en el hecho"
+    "Tablas para jerarquías de dimensiones",
+    "Columnas adicionales para cada medida de la tabla de hechos"
    ],
-   "explanation": "Un esquema de copo de nieve divide dimensiones en tablas extra para jerarquías, como el producto vinculado a la categoría. Un esquema estrella mantiene cada dimensión en una tabla."
+   "explanation": "Un esquema de copo de nieve divide las dimensiones en tablas adicionales para jerarquías, por ejemplo, un producto vinculado a su categoría. Un esquema en estrella conserva cada dimensión en una tabla."
   },
   "DP900-D-026": {
-   "stem": "¿Qué llaman los profesionales de datos archivos binarios crudos como imágenes y audio?",
+   "stem": "¿Cómo llaman los profesionales de datos a los archivos binarios sin procesar, como las imágenes y el audio?",
    "options": [
     "Esquemas",
     "Delimitadores",
     "Particiones",
     "BLOBs"
    ],
-   "explanation": "Los objetos binarios grandes (BLOBs) son archivos almacenados como binarios brutos que las aplicaciones deben interpretar, típicos de imágenes, vídeo, audio y documentos de aplicación."
+   "explanation": "Los objetos binarios grandes (BLOB) son archivos almacenados como datos binarios sin procesar que las aplicaciones deben interpretar, habituales para imágenes, videos, audio y documentos de aplicaciones."
   },
   "DP900-D-027": {
    "stem": "¿Cuándo es elegida la API para una cuenta de Cosmos DB?",
    "options": [
     "Cuando se agrega una región",
     "Cuando se crea la cuenta",
-    "Cuando una consulta corre",
+    "Cuando se ejecuta una consulta",
     "Cuando se crea el primer contenedor"
    ],
-   "explanation": "Usted elige la API cuando crea la cuenta, y se fija cómo las aplicaciones hablan con esa cuenta."
+   "explanation": "La API se elige al crear la cuenta y determina cómo se comunican las aplicaciones con ella."
   },
   "DP900-D-028": {
    "stem": "¿Quién suele trabajar directamente con archivos en un lago de datos para explorar y modelar datos?",
@@ -1334,10 +1334,10 @@
     "Científicos de datos",
     "Usuarios de negocios"
    ],
-   "explanation": "Los científicos de datos a menudo trabajan con archivos crudos en un lago de datos, mientras que los analistas querían tablas de almacén y usuarios de negocios leyeron los informes construidos sobre modelos."
+   "explanation": "Los científicos de datos suelen trabajar con archivos sin procesar en un lago de datos, mientras los analistas consultan tablas de almacenes de datos y los usuarios de negocio leen informes creados sobre modelos."
   },
   "DP900-D-029": {
-   "stem": "¿Qué declaración elimina permanentemente una tabla y sus filas de una base de datos?",
+   "stem": "¿Qué instrucción elimina permanentemente una tabla y sus filas de una base de datos?",
    "options": [
     "REVOKE",
     "DROP TABLE",
@@ -1347,34 +1347,34 @@
    "explanation": "DROP elimina el objeto en sí, y sus filas se pierden a menos que haya una copia de seguridad. DELETE elimina las filas pero mantiene la tabla."
   },
   "DP900-D-030": {
-   "stem": "Muchas pequeñas instancias administradas deben compartir recursos para reducir el costo. ¿Qué característica hace esto?",
+   "stem": "Varias instancias administradas pequeñas deben compartir recursos para reducir el costo. ¿Qué característica lo permite?",
    "options": [
-    "Grupos de instalación",
-    "trabajos elásticos",
-    "Grupos de failover",
-    "Leer escala-out"
+    "Grupos de instancias",
+    "Trabajos elásticos",
+    "Grupos de conmutación por error",
+    "Escalado horizontal de lectura"
    ],
-   "explanation": "Los grupos de instalación permiten que varios SQL Managed Instances más pequeños compartan recursos preprovisionados. Los grupos elásticos hacen lo mismo para bases de datos individuales en SQL Database."
+   "explanation": "Los grupos de instancias permiten que varias SQL Managed Instances pequeñas compartan recursos aprovisionados previamente. Los grupos elásticos hacen lo mismo para bases de datos individuales en SQL Database."
   },
   "DP900-D-031": {
-   "stem": "¿Qué característica mueve los bloques a las planchas más frías automáticamente basado en días desde que fueron modificados por última vez?",
+   "stem": "¿Qué característica mueve automáticamente los blobs a niveles de acceso menos frecuente según los días transcurridos desde la última modificación?",
    "options": [
     "Eliminación temporal",
     "Políticas de gestión del ciclo de vida",
-    "Replicación de objetos entre las cuentas",
+    "Replicación de objetos entre cuentas",
     "Azure File Sync"
    ],
-   "explanation": "Las reglas de gestión del ciclo de vida pueden mover los bloques de caliente a frío, frío y archivo por edad, y eliminar los bloques anticuados."
+   "explanation": "Las reglas de gestión del ciclo de vida pueden mover blobs de Hot a Cool, Cold y Archive según su antigüedad, y eliminar blobs obsoletos."
   },
   "DP900-D-032": {
-   "stem": "En un modelo semántico, ¿cuáles son valores como los ingresos totales que se agregan en dimensiones llamadas?",
+   "stem": "En un modelo semántico, ¿cómo se llaman valores como los ingresos totales que se agregan según dimensiones?",
    "options": [
     "Medidas",
     "Jerarquías",
-    "Llaves",
+    "Claves",
     "Dimensiones"
    ],
-   "explanation": "Las medidas son los valores numéricos a agregado. Las dimensiones son las entidades, como el cliente o la fecha, las agregas."
+   "explanation": "Las medidas son los valores numéricos que se agregan. Las dimensiones son las entidades, como cliente o fecha, según las cuales se agregan esos valores."
   },
   "DP900-D-033": {
    "stem": "¿Qué tienda se adapta a archivos estructurados, semiestructurados y no estructurados analizados con Apache Spark?",

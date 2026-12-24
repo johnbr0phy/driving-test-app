@@ -1475,13 +1475,13 @@
     "questionId": "U-107",
     "category": "safeDriving",
     "question": "Why is tailgating dangerous?",
-    "optionA": "Reduces reaction time",
+    "optionA": "Leaves less time to react",
     "optionB": "Blocks your view",
     "optionC": "Annoys other drivers",
     "optionD": "A and B",
     "correctAnswer": "D",
     "correctIndex": 3,
-    "explanation": "Tailgating reduces reaction time and limits your view of the road ahead."
+    "explanation": "Tailgating leaves you less time to react and limits your view of the road ahead."
   },
   {
     "type": "Universal",
@@ -4743,7 +4743,7 @@
     "optionD": "Until age 9",
     "correctAnswer": "D",
     "correctIndex": 3,
-    "explanation": "Colorado law requires children under 9 years old who weigh at least 40 pounds to ride in a booster seat or child restraint system, preferably in the back seat."
+    "explanation": "Colorado requires children under 9 to ride in a child restraint system, in the rear seat if one is available. From age 4 and 40 pounds, it may be a booster seat."
   },
   {
     "type": "State-Specific",
@@ -5240,11 +5240,11 @@
     "state": "CT",
     "questionId": "CT-015",
     "category": "cellPhone",
-    "question": "When does Connecticut's hands-free law apply to drivers?",
-    "optionA": "When the vehicle is actively moving",
-    "optionB": "When driving on highways and interstates",
-    "optionC": "When stopped at lights or in traffic",
-    "optionD": "When driving during school hours",
+    "question": "Does Connecticut's hands-free law apply while you are stopped at a red light?",
+    "optionA": "No, only while moving",
+    "optionB": "No, only on interstates",
+    "optionC": "Yes, at lights and in traffic",
+    "optionD": "Yes, but only in school zones",
     "correctAnswer": "C",
     "correctIndex": 2,
     "explanation": "Connecticut's distracted driving law applies even when temporarily stopped in traffic, at lights, or stop signs."
@@ -15337,7 +15337,7 @@
     "question": "Under Mississippi's texting law, which message is not counted as a text message?",
     "optionA": "An email",
     "optionB": "An instant message",
-    "optionC": "A social media post",
+    "optionC": "A group text message",
     "optionD": "A weather or traffic alert",
     "correctAnswer": "D",
     "correctIndex": 3,
@@ -15349,13 +15349,13 @@
     "questionId": "MS-017",
     "category": "cellPhone",
     "question": "What activities count as texting under Mississippi law?",
-    "optionA": "Texts, emails, social",
+    "optionA": "Texts, instant messages, emails",
     "optionB": "Texts only",
     "optionC": "Instant messages only",
     "optionD": "Social media only",
     "correctAnswer": "A",
     "correctIndex": 0,
-    "explanation": "Texting under the law includes text messages, emails, and social media activity."
+    "explanation": "Text messages under the law include texts, instant messages and email. Reading or posting to social media on a handheld phone is a separate ban."
   },
   {
     "type": "State-Specific",
@@ -15530,14 +15530,14 @@
     "state": "MS",
     "questionId": "MS-030",
     "category": "stateUnique",
-    "question": "What is the minimum speed on four-lane U.S. highways in Mississippi?",
+    "question": "According to the Mississippi driver's manual, what is the minimum speed on four-lane U.S. highways?",
     "optionA": "25 mph",
-    "optionB": "30 mph",
+    "optionB": "45 mph",
     "optionC": "40 mph",
     "optionD": "35 mph",
-    "correctAnswer": "B",
-    "correctIndex": 1,
-    "explanation": "The minimum speed on four-lane U.S. highways is 30 mph when no hazard exists."
+    "correctAnswer": "C",
+    "correctIndex": 2,
+    "explanation": "The Mississippi driver's manual lists a minimum speed of 40 mph on four-lane state and U.S. highways, the same as on interstates."
   },
   {
     "type": "State-Specific",
@@ -20941,7 +20941,7 @@
     "optionD": "Yes, while stopped at the red light",
     "correctAnswer": "D",
     "correctIndex": 3,
-    "explanation": "Ohio's distracted driving law lets drivers 18 and older use a phone while stopped at a traffic signal showing red. Drivers under 18 may not use a phone at all except for emergencies."
+    "explanation": "Ohio's distracted driving law lets drivers 18 and older use a phone while stopped at a traffic signal showing red. Drivers under 18 may not use a phone except for emergencies or hands-free navigation."
   },
   {
     "type": "State-Specific",
@@ -23763,13 +23763,13 @@
     "questionId": "SC-018",
     "category": "cellPhone",
     "question": "What activities are prohibited while driving under South Carolina's hands-free law?",
-    "optionA": "Making phone calls while driving",
-    "optionB": "Reading texts/videos or using device",
-    "optionC": "Browsing social media while driving",
-    "optionD": "Recording video while driving",
+    "optionA": "Making hands-free phone calls",
+    "optionB": "Reading texts or holding a phone",
+    "optionC": "Following hands-free GPS directions",
+    "optionD": "Listening to audio hands-free",
     "correctAnswer": "B",
     "correctIndex": 1,
-    "explanation": "Reading texts or videos and using a handheld device are prohibited while driving."
+    "explanation": "While driving you may not hold a phone, read, write or send texts, or watch videos. Calls, navigation and audio are allowed hands-free."
   },
   {
     "type": "State-Specific",
@@ -23944,14 +23944,14 @@
     "state": "SC",
     "questionId": "SC-031",
     "category": "stateUnique",
-    "question": "When must you use headlights in South Carolina?",
-    "optionA": "When driving at night",
-    "optionB": "When driving in heavy rain",
+    "question": "Besides at night, when does South Carolina law require headlights?",
+    "optionA": "Only in highway work zones",
+    "optionB": "Only in tunnels",
     "optionC": "When using wipers",
     "optionD": "When driving on highways",
     "correctAnswer": "C",
     "correctIndex": 2,
-    "explanation": "Headlights must be used whenever windshield wipers are in use."
+    "explanation": "South Carolina requires headlights from a half hour after sunset to a half hour before sunrise, and when wipers are in use because of rain, sleet or snow."
   },
   {
     "type": "State-Specific",
@@ -27486,14 +27486,14 @@
     "state": "WA",
     "questionId": "WA-004",
     "category": "gdlLicensing",
-    "question": "For the first six months of an Intermediate Driver's License, who can be passengers in the vehicle?",
+    "question": "For the first six months of an Intermediate Driver's License, which passengers under age 20 may ride in the vehicle?",
     "optionA": "Any friends from school",
     "optionB": "One non-family passenger only",
     "optionC": "Up to two non-family passengers",
     "optionD": "Immediate family members only",
     "correctAnswer": "D",
     "correctIndex": 3,
-    "explanation": "For the first six months of an Intermediate Driver's License, only immediate family members may be passengers in the vehicle."
+    "explanation": "For the first six months of an Intermediate Driver's License, passengers under age 20 may ride in the vehicle only if they are immediate family members."
   },
   {
     "type": "State-Specific",

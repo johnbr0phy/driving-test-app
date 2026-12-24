@@ -404,75 +404,75 @@
    "stem": "Un proceso de aprobación de préstamos consta de varios pasos. Algunos los ejecutan funciones de Lambda y otro espera hasta cinco días la aprobación de una persona. Entre los pasos hay reintentos y gestión de errores. ¿Qué servicio debe coordinar el proceso?",
    "explanation": "Los flujos de trabajo Standard de Step Functions duran hasta un año, pueden esperar un token de devolución de llamada de una tarea humana y permiten definir reintentos y bloques de captura de errores en cada estado. Una invocación de Lambda se detiene a los 15 minutos.",
    "options": [
-    "AWS Lambda con un tiempo de 15 minutos",
+    "AWS Lambda con un tiempo de espera de 15 minutos",
     "AWS Step Functions",
     "Amazon EventBridge Scheduler",
-    "Amazon SQS línea estándar"
+    "Cola estándar de Amazon SQS"
    ]
   },
   "SAA-T1-042": {
-   "stem": "Se acaba de crear una nueva cuenta de AWS. ¿Qué acción mejor protege al usuario raíz?",
-   "explanation": "AWS recomienda MFA en el usuario raíz, sin claves de acceso a raíz y trabajo diario realizado con otras identidades. El usuario raíz no puede ser renombrado, y mantener sus claves de acceso en cualquier lugar deja sin restricciones credenciales de largo plazo en existencia.",
+   "stem": "Se acaba de crear una cuenta de AWS. ¿Qué acción protege mejor al usuario raíz?",
+   "explanation": "AWS recomienda MFA para el usuario raíz, no crear claves de acceso del usuario raíz y realizar el trabajo diario con otras identidades. El usuario raíz no se puede renombrar, y guardar sus claves de acceso en cualquier lugar mantiene credenciales a largo plazo sin restricciones.",
    "options": [
-    "Renombrar el usuario raíz para que los atacantes no puedan adivinar el nombre de registro",
-    "Compartir la contraseña de raíz con dos administradores para la redundancia",
+    "Cambiar el nombre del usuario raíz para que los atacantes no puedan adivinar su nombre de inicio de sesión",
+    "Compartir la contraseña del usuario raíz con dos administradores para tener redundancia",
     "Habilitar MFA en el usuario raíz y no crear claves de acceso raíz",
-    "Cree claves de acceso raíz y guárdalas en AWS Secrets Manager"
+    "Crear claves de acceso del usuario raíz y guardarlas en AWS Secrets Manager"
    ]
   },
   "SAA-T1-043": {
-   "stem": "Una aplicación web sirve descargas grandes directamente desde casos EC2 a usuarios de Internet, y la transferencia de datos es la línea más grande la factura. ¿Qué cambio normalmente disminuye este costo?",
-   "explanation": "CloudFront caches content at the edge, y la transferencia de datos desde el origen a CloudFront es gratuita, mientras que CloudFront es normalmente menor que la carga de origen de EC2 y cortes. Una segunda Región añade costo.",
+   "stem": "Una aplicación web sirve grandes descargas directamente desde instancias EC2 a usuarios de Internet, y la transferencia de datos salientes es el mayor concepto de la factura. ¿Qué cambio suele reducir este costo?",
+   "explanation": "CloudFront almacena contenido en caché en las ubicaciones de borde. La transferencia desde el origen a CloudFront es gratuita, mientras que la transferencia saliente de CloudFront suele costar menos que la de EC2 y reduce la carga del origen. Una segunda región agrega costos.",
    "options": [
-    "Mover las instancias en una segunda AWS Region",
+    "Mover las instancias a una segunda región de AWS",
     "Reemplazar el ALB con un Network Load Balancer",
     "Servir las descargas a través de CloudFront",
     "Adjuntar volúmenes EBS más grandes a cada instancia"
    ]
   },
   "SAA-T1-044": {
-   "stem": "Un VPC tiene subredes privados en tres AZs que todo el tráfico de Internet por una puerta de entrada NAT zonal en AZ A. ¿Cuál es el riesgo y la solución?",
-   "explanation": "Una puerta de entrada NAT zonal es redundante dentro de su propia AZ solamente. AWS recomienda una puerta de entrada NAT zonal por AZ, con cada tabla de ruta de AZ apuntando a su puerta de entrada local, por lo que el fracaso de AZ no corta el egreso para los otros. (Una puerta de entrada NAT creada en el nuevo modo de disponibilidad regional se extiende por AZs por sí sola; una zonal nunca lo hace.)",
+   "stem": "Una VPC tiene subredes privadas en tres AZ que enrutan todo el tráfico de Internet a través de una única puerta de enlace NAT zonal en la AZ A. ¿Cuál es el riesgo y cómo se soluciona?",
+   "explanation": "Una puerta de enlace NAT zonal es redundante solo dentro de su propia AZ. AWS recomienda una puerta de enlace NAT zonal por AZ, con la tabla de rutas de cada AZ apuntando hacia la puerta de enlace local, para que el fallo de una AZ no interrumpa las conexiones salientes de las demás. (Una puerta de enlace NAT creada en el nuevo modo de disponibilidad regional se extiende por varias AZ automáticamente; una zonal nunca lo hace.)",
    "options": [
-    "La puerta de entrada NAT se agitará; remplazarlo con una puerta de entrada de internet",
-    "El tráfico no está encriptado; agregue una conexión VPN a la puerta de entrada NAT",
-    "Una puerta de entrada NAT zonal falla por sí misma a otra AZ, por lo que no se necesita ningún cambio",
-    "Si AZ A falla todos los subreds pierden el egreso; agregue una puerta de entrada NAT en cada AZ"
+    "La puerta de enlace NAT limitará el tráfico; reemplazarla por una puerta de enlace de Internet",
+    "El tráfico no está cifrado; agregar una conexión VPN a la puerta de enlace NAT",
+    "Una puerta de enlace NAT zonal realiza la conmutación por error a otra AZ automáticamente, por lo que no es necesario cambiar nada",
+    "Si falla la AZ A, todas las subredes pierden la salida; agregar una puerta de enlace NAT en cada AZ"
    ]
   },
   "SAA-T1-045": {
    "stem": "Una aplicación de dinámica de fluidos computacionales se extiende a través de muchas instancias EC2 que intercambian datos constantemente y necesitan la menor latencia de red posible entre los nodos. ¿Qué configuración encaja?",
-   "explanation": "Un grupo de colocación de grupos de agrupaciones de casos se acerca en un AZ para la baja latencia y alta rentabilidad, y EFA añade redes de bypass OS para cargas de trabajo MPI. La difusión en AZs o Regiones añade latencia.",
+   "explanation": "Un grupo de ubicación de clúster agrupa instancias próximas entre sí en una AZ para obtener baja latencia y alto rendimiento de transferencia. EFA agrega redes que evitan pasar por el sistema operativo para cargas de trabajo MPI. Distribuir las instancias en distintas AZ o regiones aumenta la latencia.",
    "options": [
-    "Un grupo de colocación de propagación en tres Zonas de Disponibilidad",
-    "Un grupo de colocación de particiones con configuración de redes predeterminada",
-    "Grupo de colocación en clúster con adaptador de Fabric elástico (EFA)",
-    "Instancias en diferentes regiones unidas por enlaces de pares VPC"
+    "Un grupo de ubicación dispersa en tres zonas de disponibilidad",
+    "Un grupo de ubicación de partición con la configuración de red predeterminada",
+    "Un grupo de ubicación de clúster con Elastic Fabric Adapter (EFA)",
+    "Instancias en diferentes regiones conectadas mediante emparejamientos de VPC"
    ]
   },
   "SAA-T1-046": {
-   "stem": "Una empresa tiene 60 VPCs en varias cuentas más un enlace Direct Connect a su centro de datos. Producción y desarrollo VPCs deben permanecer aislados entre sí, sin embargo todos deben llegar a un VPC de servicios compartidos y en locales, sin una malla de conexiones de par. ¿Qué servicio es adecuado?",
-   "explanation": "Transit Gateway es un centro regional que VPCs, VPNs y Direct Connect se unen a las tablas de rutas de puerta de tránsito separadas que permiten la producción y desarrollo cada uno alcanzar servicios compartidos y en locales pero no uno al otro. VPC no es transitivo, por lo que 60 VPCs necesitarían hasta 1.770 conexiones.",
+   "stem": "Una empresa tiene 60 VPC en varias cuentas y un enlace Direct Connect a su centro de datos. Las VPC de producción y desarrollo deben permanecer aisladas entre sí, pero todas deben poder acceder a una VPC de servicios compartidos y al entorno local, sin una malla de conexiones de emparejamiento. ¿Qué servicio es adecuado?",
+   "explanation": "Transit Gateway es un concentrador regional al que se conectan las VPC, las VPN y Direct Connect. Las tablas de rutas separadas de Transit Gateway permiten que producción y desarrollo accedan a los servicios compartidos y al entorno local, pero no entre sí. El emparejamiento de VPC no es transitivo, por lo que 60 VPC necesitarían hasta 1770 conexiones.",
    "options": [
-    "Una puerta de entrada NAT en cada uno de los VPCs",
-    "VPC entre todos los pares de VPCs",
-    "Puntos de entrada VPC en cada VPC",
+    "Una puerta de enlace NAT en cada VPC",
+    "Emparejamiento de VPC entre todos los pares de VPC",
+    "Puntos de conexión de VPC de tipo gateway en cada VPC",
     "AWS Transit Gateway con tablas de ruta separadas"
    ]
   },
   "SAA-T1-047": {
-   "stem": "Cada imagen subida a un bucket S3 debe ser redimensionada en una miniatura en segundos. Las descargas van desde cero a miles por minuto. ¿Qué escalas de diseño con el menor esfuerzo operativo?",
-   "explanation": "Las notificaciones de eventos S3 invocan Lambda para cada nuevo objeto, y escalas Lambda con el número de subidas sin servidores para gestionar. Un trabajo de cron por hora pierde el requisito de los segundos.",
+   "stem": "Cada imagen cargada en un bucket de S3 debe redimensionarse en una miniatura en segundos. Las cargas varían entre cero y miles por minuto. ¿Qué diseño escala con el menor esfuerzo operativo?",
+   "explanation": "Las notificaciones de eventos de S3 invocan Lambda por cada objeto nuevo, y Lambda escala según el número de cargas, sin servidores que administrar. Un trabajo cron ejecutado cada hora no cumple el requisito de procesar en segundos.",
    "options": [
-    "Una notificación de sucesos S3 que invoca una función Lambda",
+    "Una notificación de eventos de S3 que invoca una función de Lambda",
     "Un trabajo de cron en una instancia EC2 que lista el bucket cada hora",
     "Un grupo EC2 Auto Scaling con un tamaño fijo de diez instancias",
-    "Una cola de trabajo AWS Batch que se presenta manualmente todos los días"
+    "Una cola de trabajos de AWS Batch con envíos manuales todos los días"
    ]
   },
   "SAA-T1-048": {
-   "stem": "Una empresa está moviendo SQL Server Enterprise a EC2. Sus licencias existentes se cuentan por núcleo físico, y los auditores requieren pruebas de qué servidor físico cada instancia corrió con el tiempo. ¿Qué opción satisface ambas necesidades?",
-   "explanation": "Los Dedicated Hosts dan visibilidad a las tomas y núcleos físicos de un servidor dedicado al cliente, lo que requieren las licencias de núcleo, y el afinidad de host y el seguimiento de AWS Config que albergan una instancia ejecutada. Instancias dedicadas funcionan en hardware de un solo soporte pero no expongan las tomas y núcleos del host.",
+   "stem": "Una empresa está migrando SQL Server Enterprise a EC2. Sus licencias existentes se cuentan por núcleo físico, y los auditores exigen pruebas de en qué servidor físico se ejecutó cada instancia a lo largo del tiempo. ¿Qué opción cumple ambas necesidades?",
+   "explanation": "Dedicated Hosts permite conocer los sockets y núcleos físicos de un servidor dedicado al cliente, tal como requieren las licencias por núcleo. La afinidad de host y el seguimiento de AWS Config muestran en qué host se ejecutó una instancia. Dedicated Instances se ejecuta en hardware de inquilino único, pero no expone los sockets ni los núcleos del host.",
    "options": [
     "EC2 Spot Instances",
     "Compute Savings Plans",
@@ -481,23 +481,23 @@
    ]
   },
   "SAA-T1-049": {
-   "stem": "Una aplicación se conecta a una base de datos Amazon RDS for PostgreSQL con una contraseña almacenada en su archivo de configuración. ¿La empresa necesita la contraseña almacenada de forma segura y rotada automáticamente cada 30 días?",
-   "explanation": "Secrets Manager almacena credenciales cifradas con KMS y tiene rotación integrada para bases de datos Amazon RDS en un horario. Parameter Store puede mantener cadenas seguras pero no tiene rotación nativa.",
+   "stem": "Una aplicación se conecta a una base de datos Amazon RDS for PostgreSQL con una contraseña almacenada en su archivo de configuración. La empresa necesita almacenar la contraseña de forma segura y rotarla automáticamente cada 30 días. ¿Qué debe utilizar?",
+   "explanation": "Secrets Manager almacena credenciales cifradas con KMS y tiene rotación programada integrada para las bases de datos Amazon RDS. Parameter Store puede almacenar cadenas seguras, pero no tiene rotación nativa.",
    "options": [
-    "Una variable de entorno cifrado en la instancia EC2",
-    "AWS Systems Manager Parameter Store estándar de nivel",
+    "Una variable de entorno cifrada en la instancia EC2",
+    "Nivel estándar de AWS Systems Manager Parameter Store",
     "AWS Secrets Manager con rotación automática",
     "Un objeto Amazon S3 encriptado con SSE-S3"
    ]
   },
   "SAA-T1-050": {
    "stem": "Una auditoría de seguridad requiere que todas las solicitudes a un bucket S3 usen conexiones cifradas. ¿Cómo se puede hacer esto?",
-   "explanation": "La clave de condición aws:SecureTransport es falsa para las solicitudes HTTP simples, por lo que una declaración de denegación los rechaza. Encriptación predeterminada protege los datos en reposo, no la conexión.",
+   "explanation": "La clave de condición aws:SecureTransport es falsa para las solicitudes HTTP sin cifrar, por lo que una instrucción de denegación las rechaza. El cifrado predeterminado protege los datos en reposo, no la conexión.",
    "options": [
-    "Permite encriptación predeterminada con SSE-S3 en el bucket y sus objetos",
+    "Habilitar el cifrado predeterminado con SSE-S3 en el bucket y sus objetos",
     "Negar solicitudes en la política de bucket cuando aws:SecureTransport es falso",
-    "Enciende S3 Versioning y MFA Eliminar por cada objeto en el bucket",
-    "Activar la S3 Transfer Acceleration para que el tráfico utiliza ubicaciones de borde en lugar de"
+    "Activar S3 Versioning y MFA Delete para cada objeto del bucket",
+    "Habilitar S3 Transfer Acceleration para que el tráfico use ubicaciones de borde en su lugar"
    ]
   },
   "SAA-T1-051": {

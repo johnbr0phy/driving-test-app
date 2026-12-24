@@ -1707,294 +1707,294 @@
    "explanation": "Localizar y ocultar datos personales es detección de PII. El enrutamiento según idioma requiere detección de idioma. Condensar una transcripción larga es resumen."
   },
   "AI901-D-061": {
-   "stem": "¿Microsoft Foundry fue conocido anteriormente por qué nombres?",
+   "stem": "¿Con qué nombres se conocía anteriormente Microsoft Foundry?",
    "options": [
     "Azure AI Hub y Foundry Studio",
     "Azure Machine Learning Studio y Power Apps",
     "Azure Cognitive Search y Synapse",
     "Azure AI Studio y Azure AI Foundry"
    ],
-   "explanation": "Según Microsoft, Azure AI Studio y Azure AI Foundry son los nombres anteriores de Microsoft Foundry. Azure AI Services pasó a llamarse Foundry Tools."
+   "explanation": "Microsoft enumera Azure AI Studio y Azure AI Foundry como nombres de marca anteriores de Microsoft Foundry. Azure AI Services pasó a llamarse Foundry Tools."
   },
   "AI901-D-062": {
-   "stem": "Coincide con cada equipo en el camino de la construcción que se adapte a ella.",
+   "stem": "Relaciona cada equipo con la forma de desarrollo que le conviene.",
    "rows": [
-    "Tiene un marco multiagente personalizado para funcionar en un contenedor",
-    "Quiere un agente interno de FAQ rápido sin nada que alojar",
-    "Mantiene la definición de agente dentro de su propio código de aplicación"
+    "Tiene un marco multiagente personalizado para ejecutar en un contenedor",
+    "Quiere un agente interno de preguntas frecuentes rápido de crear, sin alojar nada",
+    "Conserva la definición del agente dentro del código de su propia aplicación"
    ],
    "columns": [
-    "Agente de la prontitud",
-    "Agente anfitrión",
-    "Respuestas API desde código propio"
+    "Agente de instrucciones",
+    "Agente hospedado",
+    "API Responses desde código propio"
    ],
-   "explanation": "Los agentes de prompta no necesitan código ni infraestructura. Los agentes anfitriones ejecutan su propio código como contenedor. Llamar a la API de respuestas construye directamente un agente efímero definido en su aplicación."
+   "explanation": "Los agentes de instrucciones no necesitan código ni infraestructura. Los agentes hospedados ejecutan tu propio código como un contenedor. Llamar a Responses directamente crea un agente efímero definido en tu aplicación."
   },
   "AI901-D-063": {
-   "stem": "Para cada declaración sobre el envío de imágenes a un modelo multimodal, seleccione Sí si es verdad o No si es falso.",
+   "stem": "Por cada afirmación sobre enviar imágenes a un modelo multimodal, selecciona Sí si es verdadera o No si es falsa.",
    "rows": [
-    "Procesos de alto detalle extra 512x512 segmentos y utiliza más tokens.",
-    "Un mensaje único puede combinar texto y una imagen.",
-    "La entrada de imagen requiere un modelo de generación de imagen.",
-    "El bajo detalle siempre da una lectura de texto más precisa que alta."
+    "High detail procesa segmentos adicionales de 512 × 512 y utiliza más tokens.",
+    "Un solo mensaje puede combinar texto y una imagen.",
+    "La entrada de imágenes requiere un modelo de generación de imágenes.",
+    "Low detail siempre proporciona una lectura de texto pequeño más precisa que high."
    ],
    "columns": [
     "Sí",
     "No"
    ],
-   "explanation": "Contenido del mensaje puede mezclar texto e imágenes. Detalle completo añade 512x512 segmentos detallados, cada uno cuesta más tokens. La entrada de imagen necesita un modelo habilitado para la visión, no un generador, y la precisión de los intercambios de bajo detalle para la velocidad."
+   "explanation": "El contenido de los mensajes puede combinar texto e imágenes. High detail agrega segmentos detallados de 512 × 512, con mayor costo en tokens por cada uno. La entrada de imágenes necesita un modelo con capacidades de visión, no un generador, y low intercambia precisión por velocidad."
   },
   "AI901-D-064": {
-   "stem": "Coincide cada campo en un analizador de vídeo al método que lo produce.",
+   "stem": "Relaciona cada campo de un analizador de video con el método que lo genera.",
    "rows": [
-    "Una lista de momentos clave en las propias palabras del presentador",
-    "Si el altavoz suena calmado o molesto",
-    "El tipo de tabla muestra: bar, línea o tarta",
+    "Una lista de momentos clave en las palabras del propio presentador",
+    "Si el hablante parece tranquilo o molesto",
+    "El tipo de gráfico mostrado: barras, líneas o circular",
     "Una descripción de un párrafo de cada escena"
    ],
    "columns": [
-    "Clasificar",
-    "Generar"
+    "Classify (Clasificar)",
+    "Generate (Generar)"
    ],
-   "explanation": "Clasificar elige de un conjunto fijo de categorías, como tipo de gráfico o estado de ánimo. Generar escribe valores libres como descripciones y resúmenes. El extracto no está disponible para vídeo."
+   "explanation": "Classify elige dentro de un conjunto fijo de categorías, como tipo de gráfico o estado de ánimo. Generate redacta valores libres, como descripciones y resúmenes. Extract no está disponible para video."
   },
   "AI901-D-065": {
-   "stem": "Para cada declaración sobre la configuración de modelos, seleccione Sí si es verdad o No si es falso.",
+   "stem": "Por cada afirmación sobre configuración de modelos, selecciona Sí si es verdadera o No si es falsa.",
    "rows": [
-    "La temperatura se puede establecer entre 0 y 2.",
-    "Una temperatura más alta hace que la salida sea más enfocada.",
-    "El mensaje del sistema establece el comportamiento del modelo para la conversación.",
-    "Top_p no tiene efecto sobre cómo es aleatoria la salida."
+    "Temperature puede establecerse entre 0 y 2.",
+    "Una temperatura más alta hace que la salida sea más precisa.",
+    "El mensaje del sistema determina el comportamiento del modelo durante la conversación.",
+    "Top_p no afecta a la aleatoriedad de la salida."
    ],
    "columns": [
     "Sí",
     "No"
    ],
-   "explanation": "La temperatura varía de 0 a 2, y los valores superiores hacen que la salida sea más aleatoria. El mensaje del sistema contiene instrucciones que dan forma al comportamiento. Top_p es otra manera de controlar la aleatoriedad."
+   "explanation": "Temperature va de 0 a 2 y los valores mayores hacen más aleatoria la salida. El mensaje del sistema contiene instrucciones que determinan el comportamiento. Top_p es otra forma de controlar la aleatoriedad."
   },
   "AI901-D-066": {
-   "stem": "¿Cuáles son dos formas de que una aplicación puede usar Azure Speech? (Elija dos.)",
+   "stem": "¿Cuáles son dos maneras en que una aplicación puede utilizar Azure Speech? (Elige dos opciones).",
    "options": [
-    "Analizador de contenido",
-    "API de REST",
-    "Discurso SDK",
-    "Catálogo de Foundry Models"
+    "Analizador de Content Understanding",
+    "API REST",
+    "SDK de Speech",
+    "Catálogo Foundry Models"
    ],
-   "explanation": "Las aplicaciones utilizan Azure Speech a través del Speech SDK, el Speech CLI o API REST. Content Understanding y el catálogo modelo son otras características de Foundry."
+   "explanation": "Las aplicaciones utilizan Azure Speech mediante el SDK de Speech, la CLI de Speech o API REST. Content Understanding y el catálogo de modelos son otras funciones de Foundry."
   },
   "AI901-D-067": {
-   "stem": "Un equipo quiere comprobar un modelo de contratación para la equidad antes de la liberación. ¿Qué deben comparar?",
+   "stem": "Un equipo quiere comprobar la equidad de un modelo de contratación antes de publicarlo. ¿Qué debe comparar?",
    "options": [
-    "El costo total del modelo por mil predicciones",
-    "La velocidad del modelo en diferentes hardware",
-    "Número de funciones de entrada utilizadas en cada versión de los datos de entrenamiento",
-    "Resultados modelo y tasas de error en grupos como género y edad"
+    "El costo total del modelo por cada mil predicciones",
+    "La velocidad del modelo en distintos tipos de hardware",
+    "El número de características de entrada utilizadas en cada versión de los datos de entrenamiento",
+    "Los resultados y las tasas de error del modelo entre grupos como género y edad"
    ],
-   "explanation": "Una evaluación de la equidad compara cómo un modelo realiza y decide a través de grupos sensibles. La velocidad, el costo y la característica cuenta no dicen nada sobre si personas similares son tratadas por igual."
+   "explanation": "Una evaluación de equidad compara el rendimiento y las decisiones de un modelo entre grupos sensibles. La velocidad, el costo y el número de características no indican si se trata por igual a personas en situaciones similares."
   },
   "AI901-D-068": {
-   "stem": "Un asistente de viaje busca vuelos, revisa el calendario del usuario y luego tiene una reserva. ¿Qué hace que este agente sea más que sólo generativo?",
+   "stem": "Un asistente de viajes busca vuelos, revisa el calendario del usuario y luego retiene una reserva. ¿Qué lo hace agéntico y no solo generativo?",
    "options": [
-    "Escribe sus respuestas en lenguaje fluido y sonoro natural",
-    "Regresa respuestas en menos de un segundo",
-    "Planifica pasos y llama herramientas para actuar para el usuario",
-    "Fue entrenado en sitios web de viajes"
+    "Redacta sus respuestas en un lenguaje fluido y natural",
+    "Devuelve respuestas en menos de un segundo",
+    "Planifica pasos y llama a herramientas para actuar en nombre del usuario",
+    "Se entrenó con sitios web de viajes"
    ],
-   "explanation": "Generar lenguaje natural es compartido por todos los modelos de chat. Agentic AI añade razonamiento sobre un objetivo y toma acciones a través de herramientas como búsqueda, calendarios y API de reserva."
+   "explanation": "Generar lenguaje natural es una capacidad compartida por todos los modelos de chat. La IA agéntica añade razonamiento sobre un objetivo y acciones mediante herramientas como búsquedas, calendarios y API de reservas."
   },
   "AI901-D-069": {
-   "stem": "Para cada declaración sobre los instrucciones de escritura, seleccione Sí si es verdad o No si es falso.",
+   "stem": "Por cada afirmación sobre redactar instrucciones, selecciona Sí si es verdadera o No si es falsa.",
    "rows": [
-    "Marcar o XML en un rápido confuso modelos formados en contenido web.",
-    "El orden de información en un instrucción puede cambiar la respuesta.",
-    "Un instrucción inteligente elimina la necesidad de comprobar las respuestas del modelo.",
-    "Pocos ejemplos de disparo en un instrucción de chat se escriben a menudo como usuario de muestra y turnos auxiliares."
+    "Markdown o XML en una instrucción confunde a los modelos entrenados con contenido web.",
+    "El orden de la información en una instrucción puede cambiar la respuesta.",
+    "Una instrucción ingeniosa elimina la necesidad de comprobar las respuestas del modelo.",
+    "Los ejemplos few-shot en una instrucción de chat suelen redactarse como turnos de usuario y asistente de muestra."
    ],
    "columns": [
     "Sí",
     "No"
    ],
-   "explanation": "Pocos ejemplos de disparos se dan comúnmente como giros de muestra después del mensaje del sistema, y los asuntos de pedido. Incluso buenos instrucciones necesitan respuestas verificadas. Microsoft sugiere Markdown o XML porque los modelos vieron mucho de él."
+   "explanation": "Los ejemplos few-shot suelen proporcionarse como turnos de muestra después del mensaje del sistema, y el orden importa. Incluso las buenas instrucciones requieren comprobar las respuestas. Microsoft sugiere Markdown o XML porque los modelos vieron muchos ejemplos de esos formatos."
   },
   "AI901-D-070": {
-   "stem": "¿Por qué harías evaluaciones sobre un agente?",
+   "stem": "¿Por qué ejecutarías evaluaciones de un agente?",
    "options": [
-    "Para volver a rodar el agente a una versión anterior",
-    "Para bloquear contenido dañino en las respuestas del agente",
-    "Para ver cada llamada a una herramienta que hizo el agente durante una ejecución",
-    "Medir la calidad de respuesta y capturar regresiones entre versiones"
+    "Para volver a una versión anterior del agente",
+    "Para bloquear contenido perjudicial en las respuestas del agente",
+    "Para ver cada llamada a una herramienta que realizó el agente en una ejecución",
+    "Para medir la calidad de las respuestas y detectar regresiones entre versiones"
    ],
-   "explanation": "Las evaluaciones miden la calidad de un agente y capturan regresiones, un paso en la construcción, prueba, traza, evaluación, publicación y monitorización del ciclo de vida."
+   "explanation": "Las evaluaciones miden la calidad del agente y detectan regresiones, una etapa del ciclo de vida de desarrollo, pruebas, seguimiento, evaluación, publicación y supervisión."
   },
   "AI901-D-071": {
-   "stem": "Una aplicación de tienda permite al personal fotografiar un estante y pregunta el modelo que productos están fuera de stock. ¿Qué tipo de implementación modelo necesita?",
+   "stem": "Una aplicación de una tienda permite al personal fotografiar un estante y preguntar al modelo qué productos están agotados. ¿Qué tipo de implementación del modelo necesita?",
    "options": [
-    "Un modelo de chat multimodal habilitado para la visión",
-    "Una voz de síntesis de discursos",
+    "Un modelo de chat multimodal con capacidades de visión",
+    "Una voz de síntesis de voz",
     "Un modelo de generación de imágenes como GPT-Image-2",
-    "Un modelo de texto que incrusta"
+    "Un modelo de representación vectorial de texto"
    ],
-   "explanation": "Responder preguntas sobre una foto necesita un modelo que interpreta la entrada visual. Un generador de imagen crea imágenes, y los modelos de incrustación producen vectores."
+   "explanation": "Responder preguntas sobre una fotografía requiere un modelo que interprete entradas visuales. Un generador de imágenes crea imágenes y los modelos de representación vectorial producen vectores."
   },
   "AI901-D-072": {
-   "stem": "Una firma de impuestos quiere una visión unificada de los datos del cliente que se diseminan a través de muchas formas para preparar las devoluciones. ¿Qué característica de Entendimiento de Contenidos ayuda sin construir un modelo desde cero?",
+   "stem": "Una empresa fiscal quiere una vista unificada de los datos de clientes distribuidos en muchos formularios para preparar declaraciones. ¿Qué función de Content Understanding ayuda sin crear un modelo desde cero?",
    "options": [
-    "Un analizador preconstruido específico de la industria",
-    "Una voz neural personalizada",
-    "Detección de idiomas",
-    "Un contenedor de agente anfitrión"
+    "Un analizador preconfigurado específico del sector",
+    "Una voz neuronal personalizada",
+    "Detección de idioma",
+    "Un contenedor de agente hospedado"
    ],
-   "explanation": "Content Understanding incluye analizadores preconstruidos para escenarios industriales como preparación de impuestos, documentos de compras y análisis de contratos."
+   "explanation": "Content Understanding incluye analizadores preconfigurados para situaciones de diversos sectores, como preparación de declaraciones fiscales, documentos de adquisición y análisis de contratos."
   },
   "AI901-D-073": {
-   "stem": "Coincide cada requisito con el tipo de implementación que se ajuste a él.",
+   "stem": "Relaciona cada requisito con el tipo de implementación que encaja.",
    "rows": [
-    "Trabajos de noche extra reducidos procesados dentro de la zona de datos de la UE",
-    "Reservado con procesamiento dentro de una geografía Azure",
-    "Precio más bajo y modelos más nuevos, sin regla de residencia"
+    "Trabajos nocturnos con descuento procesados en la zona de datos de la UE",
+    "Rendimiento reservado con procesamiento en una geografía de Azure",
+    "El menor precio y los modelos más nuevos, sin reglas de residencia"
    ],
    "columns": [
     "Global Standard",
     "Regional Provisioned",
     "Data Zone Batch"
    ],
-   "explanation": "Global Standard es el punto de partida predeterminado. Reservas regionales PTUs dentro de una geografía Azure. Data Zone Batch da ahorros de lote con procesamiento dentro de una zona de datos."
+   "explanation": "Global Standard es el punto de partida predeterminado. Regional Provisioned reserva PTU dentro de una geografía de Azure. Data Zone Batch ofrece ahorro por procesamiento por lotes dentro de una zona de datos."
   },
   "AI901-D-074": {
-   "stem": "Coincide cada escenario con la característica de Azure Speech que necesita.",
+   "stem": "Relaciona cada situación con la función de Azure Speech que necesita.",
    "rows": [
-    "Mostrar cauciones en directo durante una reunión",
-    "Puntuar un estudiante leyendo un párrafo en voz alta",
-    "Deja que un turista escuche el inglés de un guía en francés"
+    "Mostrar subtítulos en directo durante una reunión",
+    "Puntuar a un estudiante al leer un párrafo en voz alta",
+    "Permitir que un turista escuche en francés las explicaciones en inglés de un guía"
    ],
    "columns": [
-    "transcripción en tiempo real",
+    "Transcripción en tiempo real",
     "Traducción de voz",
-    "Evaluación de la denuncia"
+    "Evaluación de pronunciación"
    ],
-   "explanation": "Las subtítulos en vivo usan transcripción en tiempo real. El discurso de oído en otro idioma es la traducción del discurso. La precisión de la cuerda y la fluidez es la evaluación de la pronunciación."
+   "explanation": "Los subtítulos en directo utilizan transcripción en tiempo real. Escuchar voz en otro idioma es traducción de voz. Puntuar precisión y fluidez es evaluación de pronunciación."
   },
   "AI901-D-075": {
-   "stem": "Una aplicación de IA generativa escribe descripciones de productos. ¿Qué práctica mejor soporta la transparencia para los compradores?",
+   "stem": "Una aplicación de IA generativa redacta descripciones de productos. ¿Qué práctica respalda mejor la transparencia para los compradores?",
    "options": [
-    "Cuidar las descripciones en una base de datos cifrada con registros de acceso",
-    "Esconder el nombre modelo para proteger secretos comerciales",
-    "Aumentar la temperatura para un texto más variado",
-    "Etiquetar las descripciones escritas con asistencia de AI"
+    "Almacenar las descripciones en una base de datos cifrada con registros de acceso",
+    "Ocultar el nombre del modelo para proteger secretos comerciales",
+    "Aumentar la temperatura para lograr texto más variado",
+    "Etiquetar las descripciones como redactadas con ayuda de IA"
    ],
-   "explanation": "Estar abierto que el contenido se produjo con AI ayuda a las personas a entender lo que están leyendo. Las otras opciones son sobre secretos comerciales, estilo de salida y protección de datos."
+   "explanation": "Comunicar abiertamente que un contenido ha sido producido mediante IA ayuda a que las personas comprendan lo que leen. Las otras opciones se refieren a secretos comerciales, estilo de salida y protección de datos."
   },
   "AI901-D-076": {
-   "stem": "Para cada declaración sobre cargas de trabajo de AI, seleccione Sí si es verdad o No si es falso.",
+   "stem": "Por cada afirmación sobre cargas de trabajo de IA, selecciona Sí si es verdadera o No si es falsa.",
    "rows": [
-    "La traducción del discurso puede producir discurso traducido, así como texto traducido.",
-    "La lectura de facturas totales de archivos escaneados es una tarea de extracción de información.",
-    "La detección de objetos es un volumen de trabajo de habla.",
-    "La extracción de frases clave escribe un nuevo resumen en sus propias palabras."
+    "La traducción de voz puede producir tanto voz traducida como texto traducido.",
+    "Leer totales de facturas en archivos escaneados es una tarea de extracción de información.",
+    "La detección de objetos es una carga de trabajo de voz.",
+    "La extracción de frases clave redacta un resumen nuevo con sus propias palabras."
    ],
    "columns": [
     "Sí",
     "No"
    ],
-   "explanation": "Traducción de discursos es compatible con la traducción de palabras a palabras y discurso a texto. Extracción de campos de facturas es la extracción de información. Frases claves de extracción de frases existentes."
+   "explanation": "La traducción de voz admite traducción de voz a voz y de voz a texto. Extraer campos de facturas es extracción de información. La extracción de frases clave enumera frases existentes. La detección de objetos es visión por computadora."
   },
   "AI901-D-077": {
-   "stem": "¿Qué nuevo modelo de recurso sustituyó el hub más Azure OpenAI más Azure AI Services setup en Microsoft Foundry?",
+   "stem": "¿Qué modelo nuevo de recursos sustituyó la configuración de hub, Azure OpenAI y Azure AI Services en Microsoft Foundry?",
    "options": [
-    "Un recurso de centro que posee varios recursos de Foundry",
-    "Un recurso independiente Azure OpenAI para cada modelo",
-    "Un recurso Foundry único con proyectos",
-    "Azure Machine Learning espacio de trabajo por proyecto"
+    "Un recurso de hub que contiene varios recursos Foundry",
+    "Un recurso Azure OpenAI independiente para cada modelo",
+    "Un solo recurso Foundry con proyectos",
+    "Un área de trabajo de Azure Machine Learning por proyecto"
    ],
-   "explanation": "Microsoft describe el modelo de recursos actual como un único recurso de Foundry con proyectos, que sustituyó el centro anterior más Azure OpenAI más Azure AI Services combinación."
+   "explanation": "Microsoft describe el modelo actual como un único recurso Foundry con proyectos, que sustituyó la combinación anterior de hub, Azure OpenAI y Azure AI Services."
   },
   "AI901-D-078": {
-   "stem": "Para cada declaración sobre herramientas de agente, seleccione Sí si es verdad o No si es falso.",
+   "stem": "Por cada afirmación acerca de herramientas de agentes, selecciona Sí si es verdadera o No si es falsa.",
    "rows": [
-    "Un agente puede usar sólo una herramienta en su vida.",
-    "Las funciones personalizadas pueden ser agregadas como herramientas de agente.",
-    "La búsqueda web permite a un agente utilizar la información pública actual.",
-    "La búsqueda de archivos funciona Código de Python en archivos cargados."
+    "Un agente solo puede utilizar una herramienta durante toda su existencia.",
+    "Las funciones personalizadas se pueden agregar como herramientas de agente.",
+    "La búsqueda web permite que un agente utilice información pública actual.",
+    "La búsqueda de archivos ejecuta código Python en archivos cargados."
    ],
    "columns": [
     "Sí",
     "No"
    ],
-   "explanation": "La búsqueda web trae información pública actual y funciones, las especificaciones OpenAPI y los servidores MCP añaden herramientas personalizadas. Código de ejecución es el trabajo de un intérprete de código. Un agente puede tener muchas herramientas."
+   "explanation": "La búsqueda web aporta información pública actual, y las funciones, especificaciones OpenAPI y servidores MCP agregan herramientas personalizadas. Ejecutar código es función del intérprete de código. Un agente puede tener muchas herramientas."
   },
   "AI901-D-079": {
-   "stem": "Coincide cada solicitud de imagen al parámetro que lo controla.",
+   "stem": "Relaciona cada solicitud de imagen con el parámetro que la controla.",
    "rows": [
-    "Haga la imagen 1536x1024",
-    "Regrese un JPEG en lugar de un PNG",
-    "Utilice el ajuste alto para un resultado más agudo"
+    "Hacer la imagen de 1536 × 1024",
+    "Devolver un JPEG en lugar de un PNG",
+    "Usar la configuración high para obtener un resultado más nítido"
    ],
    "columns": [
-    "tamaño",
-    "calidad",
+    "size",
+    "quality",
     "output_format"
    ],
-   "explanation": "tamaño establece las dimensiones, la calidad establece bajo, medio o alto, y output_format elige PNG o JPEG."
+   "explanation": "size establece las dimensiones, quality establece low, medium o high, y output_format elige PNG o JPEG."
   },
   "AI901-D-080": {
-   "stem": "Una aplicación necesita valores extraídos más una forma de decidir automáticamente cuáles necesitan un cheque humano. ¿Qué configuración del analizador se activa tanto en puntajes de confianza como en base para documentos?",
+   "stem": "Una aplicación necesita valores extraídos y una forma de decidir automáticamente cuáles requieren comprobación humana. ¿Qué configuración del analizador activa tanto las puntuaciones de confianza como la fundamentación para documentos?",
    "options": [
     "estimateFieldSourceAndConfidence",
-    "detalle",
+    "detail",
     "enableSegment",
     "output_format"
    ],
-   "explanation": "Las puntuaciones de confianza y las bases de datos están habilitadas con el ajuste estimateFieldSourceAndConfidence en analizadores de documentos. enableSegment se activa en segmentación."
+   "explanation": "Las puntuaciones de confianza y la fundamentación se habilitan con la configuración estimateFieldSourceAndConfidence en los analizadores de documentos. enableSegment activa la segmentación."
   },
   "AI901-D-081": {
-   "stem": "¿Dónde puede un proceso de implementación de Global Standard un rápido?",
+   "stem": "¿Dónde puede procesar una instrucción una implementación Global Standard?",
    "options": [
-    "Sólo en la región donde se creó el recurso",
-    "Sólo dentro de la zona de datos del cliente",
-    "Sólo en servidores del propio centro de datos del cliente",
-    "En cualquier región de Azure donde se implemente el modelo"
+    "Solo en la región donde se creó el recurso",
+    "Solo dentro de la zona de datos del cliente",
+    "Solo en servidores del propio centro de datos del cliente",
+    "En cualquier región de Azure donde esté implementado el modelo"
    ],
-   "explanation": "Los tipos de despliegue global recorren el tráfico de la infraestructura global de Azure, por lo que los datos de inferencia pueden ser procesados en cualquier región de Azure."
+   "explanation": "Los tipos de implementación Global enrutan tráfico a través de infraestructura global de Azure, por lo que los datos de inferencia pueden procesarse en cualquier región de Azure. Los datos almacenados en reposo permanecen en la geografía elegida."
   },
   "AI901-D-082": {
-   "stem": "Una aplicación debe ordenar correos electrónicos entrantes en las propias categorías de la empresa, como Billing, Returns y Shipping. ¿Qué característica de Azure Language se ajusta?",
+   "stem": "Una aplicación debe clasificar correos electrónicos entrantes según las categorías propias de la empresa, como Facturación, Devoluciones y Envíos. ¿Qué función de Azure Language encaja?",
    "options": [
-    "Clasificación de textos personalizados",
-    "Detección de idiomas",
-    "Entidades que vinculan",
-    "Reconocimiento de entidad nombrado previamente"
+    "Clasificación de texto personalizada",
+    "Detección de idioma",
+    "Vinculación de entidades",
+    "Reconocimiento de entidades con nombre preconfigurado"
    ],
-   "explanation": "La clasificación de textos personalizados forma un modelo para clasificar documentos en clases que define. El NER preconstruido encuentra entidades en lugar de clasificar mensajes enteros."
+   "explanation": "La clasificación de texto personalizada entrena un modelo para clasificar documentos según las clases que definas. El NER preconfigurado encuentra entidades en lugar de clasificar mensajes completos."
   },
   "AI901-D-083": {
-   "stem": "Para cada declaración sobre prácticas de inteligencia artificial responsables, seleccione Sí si es verdad o No si es falso.",
+   "stem": "Por cada afirmación sobre prácticas de IA responsable, selecciona Sí si es verdadera o No si es falsa.",
    "rows": [
-    "Recopilar datos personales más de lo necesario es compatible con la privacidad.",
-    "La eliminación de un paso de examen humano siempre mejora la rendición de cuentas.",
-    "Explicar por qué se rechazó un préstamo es transparente.",
-    "Guardrails que bloquean la fiabilidad y seguridad de los contenidos dañinos."
+    "Recopilar más datos personales de los necesarios favorece la privacidad.",
+    "Eliminar un paso de revisión humana siempre mejora la responsabilidad.",
+    "Explicar por qué se rechazó un préstamo favorece la transparencia.",
+    "Las barreras de protección que bloquean contenido perjudicial favorecen la confiabilidad y seguridad."
    ],
    "columns": [
     "Sí",
     "No"
    ],
-   "explanation": "El bloqueo de la producción dañina mantiene un sistema seguro. La revisión humana mantiene a la gente contestable, así que eliminarla debilita la rendición de cuentas. Explicar decisiones es transparencia. La privacidad favorece la recopilación de los datos que una tarea necesita."
+   "explanation": "Bloquear salidas perjudiciales protege el sistema. La revisión humana mantiene a personas responsables, por lo que eliminarla debilita la responsabilidad. Explicar decisiones es transparencia. La privacidad favorece recopilar únicamente los datos que requiere una tarea."
   },
   "AI901-D-084": {
-   "stem": "Una herramienta debe resolver qué idioma hablado se utiliza en cada llamada antes de transcribirla. ¿Qué característica de Azure Speech ayuda?",
+   "stem": "Una herramienta debe determinar qué idioma hablado se usa en cada llamada antes de transcribirla. ¿Qué función de Azure Speech ayuda?",
    "options": [
-    "Identificación de idiomas",
-    "Marca de síntesis de discursos",
-    "Evaluación de la denuncia",
+    "Identificación de idioma",
+    "Lenguaje de marcado de síntesis de voz",
+    "Evaluación de pronunciación",
     "Voz personalizada"
    ],
-   "explanation": "La identificación del idioma compara el audio hablado con una lista de idiomas compatibles para encontrar que se habla, por sí mismo o junto con el reconocimiento y la traducción."
+   "explanation": "La identificación de idioma compara audio hablado con una lista de idiomas compatibles para determinar cuál se habla, de forma independiente o junto al reconocimiento y la traducción."
   },
   "AI901-D-085": {
-   "stem": "Coincide cada pedazo del Python rápido comienza a lo que hace.",
+   "stem": "Relaciona cada elemento del inicio rápido de Python con su función.",
    "rows": [
-    "Se conecta al proyecto Foundry en su punto final",
-    "Firma la aplicación con la identidad de az login",
+    "Se conecta al proyecto Foundry en su punto de conexión",
+    "Autentica la aplicación con la identidad de az login",
     "Envía la entrada al modelo y devuelve una respuesta"
    ],
    "columns": [
@@ -2002,137 +2002,137 @@
     "DefaultAzureCredential",
     "responses.create"
    ],
-   "explanation": "DefaultAzureCredential suministra la identidad, AIProjectClient se conecta al punto final del proyecto, y responses.create en el cliente OpenAI envía el instrucción al modelo."
+   "explanation": "DefaultAzureCredential proporciona la identidad, AIProjectClient se conecta al punto de conexión del proyecto y responses.create en el cliente OpenAI envía la instrucción al modelo."
   },
   "AI901-D-086": {
-   "stem": "¿Qué característica permite que cada agente alcance otros recursos de forma segura sin compartir credenciales?",
+   "stem": "¿Qué función permite que cada agente acceda de manera segura a otros recursos sin compartir credenciales?",
    "options": [
-    "A Data Zone Standard deployment",
+    "Una implementación Data Zone Standard",
     "Una identidad de agente de Microsoft Entra",
-    "Una caja de herramientas compartida por los agentes",
-    "Una clave API guardada en una conexión de proyecto"
+    "Un conjunto de herramientas compartido por los agentes",
+    "Una clave de API guardada en una conexión del proyecto"
    ],
-   "explanation": "Cada agente puede tener una identidad dedicada de Microsoft Entra para el acceso a los recursos y APIs sin compartir credenciales."
+   "explanation": "Cada agente puede tener una identidad de Microsoft Entra dedicada para acceder a recursos y API en un ámbito limitado sin compartir credenciales."
   },
   "AI901-D-087": {
-   "stem": "¿Qué enfoque de autenticación recomienda Microsoft para una aplicación de imagen llamando a Foundry, en lugar de las claves de API?",
+   "stem": "¿Qué método de autenticación recomienda Microsoft para que una aplicación de imágenes llame a Foundry, en lugar de claves de API?",
    "options": [
-    "Un símbolo de acceso compartido",
-    "Microsoft Entra ID, por ejemplo una identidad gestionada",
-    "Una cadena de conexión con la clave de la cuenta",
+    "Un token de firma de acceso compartido",
+    "Microsoft Entra ID, por ejemplo una identidad administrada",
+    "Una cadena de conexión con la clave de cuenta",
     "Una clave de API almacenada en una variable de entorno"
    ],
-   "explanation": "Microsoft recomienda Entra ID con identidades administradas o auth sin llave. Si se utilizan las llaves, guárdelas en Azure Key Vault y nunca las codificas duramente."
+   "explanation": "Microsoft recomienda Entra ID con identidades administradas o autenticación sin claves. Si utilizas claves, guárdalas en Azure Key Vault y nunca las incluyas directamente en el código."
   },
   "AI901-D-088": {
-   "stem": "¿Cuáles son los dos usos comunes de la comprensión de contenidos? (Elija dos.)",
+   "stem": "¿Cuáles son dos usos comunes de Content Understanding? (Elige dos opciones).",
    "options": [
-    "Generando música de fondo para videos",
-    "Automatización de facturas y procesamiento de reclamaciones",
-    "Entrenar una voz neural personalizada para un asistente de marca",
-    "Ingerir contenido en un índice de búsqueda de RAG"
+    "Generar música de fondo para videos",
+    "Automatizar el procesamiento de facturas y reclamaciones",
+    "Entrenar una voz neuronal personalizada para un asistente de marca",
+    "Incorporar contenido a un índice de búsqueda para RAG"
    ],
-   "explanation": "Microsoft lista procesamiento de documentos inteligente, aplicaciones de agente, búsqueda y ingestión RAG, RPA y análisis como usos. La música y las voces personalizadas no son tareas de comprensión de contenidos."
+   "explanation": "Microsoft enumera el procesamiento inteligente de documentos, las aplicaciones agénticas, la incorporación a búsquedas y RAG, la automatización robótica de procesos (RPA) y el análisis como usos. La música y las voces personalizadas no son tareas de Content Understanding."
   },
   "AI901-D-089": {
-   "stem": "¿Por qué el mismo instrucción puede dar una respuesta ligeramente diferente cada vez?",
+   "stem": "¿Por qué la misma instrucción puede dar una respuesta ligeramente diferente cada vez?",
    "options": [
-    "Las muestras modelo de probablemente de los próximos tokens, por lo que el azar se construye en",
-    "Cada solicitud se enrutará a una versión diferente del modelo",
-    "El despliegue encaje respuestas antiguas y las mezcla en",
-    "El modelo aprende cada solicitud y cambia sus pesos"
+    "El modelo realiza un muestreo entre los siguientes tokens probables, por lo que la aleatoriedad es inherente",
+    "Cada solicitud se enruta a una versión diferente del modelo",
+    "La implementación almacena respuestas antiguas en caché y las mezcla",
+    "El modelo aprende de cada solicitud y modifica sus pesos"
    ],
-   "explanation": "Muestras de generación de probables próximos tokens, y ajustes como control de temperatura cuánto aleatoriedad se utiliza. El modelo en sí no se entrena entre llamadas."
+   "explanation": "La generación toma muestras de los siguientes tokens más probables y los parámetros como temperature controlan cuánta aleatoriedad se usa. El modelo no vuelve a entrenarse entre llamadas."
   },
   "AI901-D-090": {
-   "stem": "Un usuario habla una pregunta en una aplicación móvil que envía el audio a un modelo multimodal implementado. ¿Qué debe ese soporte de modelo?",
+   "stem": "Un usuario hace una pregunta oral a una aplicación móvil que envía el audio a un modelo multimodal implementado. ¿Qué debe admitir ese modelo?",
    "options": [
     "Audio como tipo de entrada",
     "Generación de imágenes",
-    "Despliegue de lotes únicamente",
-    "Incrustaciones de texto solamente"
+    "Solo implementación Batch",
+    "Solo representaciones vectoriales de texto"
    ],
-   "explanation": "Para responder directamente a los instrucciones hablados, el modelo implementado debe aceptar la entrada de audio. De lo contrario, la aplicación tiene que transcribir el discurso al texto primero."
+   "explanation": "Para responder directamente a instrucciones habladas, el modelo implementado debe aceptar entrada de audio. De lo contrario, la aplicación debe transcribir primero la voz a texto."
   },
   "AI901-D-091": {
-   "stem": "¿Qué práctica apoya más directamente el principio de fiabilidad y seguridad?",
+   "stem": "¿Qué práctica respalda más directamente el principio de confiabilidad y seguridad?",
    "options": [
-    "Dejar que los usuarios opten por compartir sus datos con el modelo",
-    "Ofreciendo la aplicación en más idiomas",
-    "Publicación de los nombres de los desarrolladores",
-    "Pruebas del sistema en casos de borde antes de la liberación"
+    "Permitir a los usuarios elegir no compartir sus datos con el modelo",
+    "Ofrecer la aplicación en más idiomas",
+    "Publicar los nombres de los desarrolladores",
+    "Probar el sistema con casos extremos antes de publicarlo"
    ],
-   "explanation": "La fiabilidad y la seguridad son sobre el sistema que funciona como diseñado y que fallan de forma segura. La prueba de caso Edge encuentra dónde se rompe. Los desarrolladores de Naming, la adición de idiomas y los datos opt-outs sirven otros principios."
+   "explanation": "La confiabilidad y seguridad se refiere a que el sistema funcione según su diseño y falle de forma segura. Probar casos extremos permite encontrar dónde falla. Nombrar desarrolladores, agregar idiomas y permitir excluirse del uso de datos sirven a otros principios."
   },
   "AI901-D-092": {
-   "stem": "Una clínica necesita extraer medicamentos, dosis y diagnósticos de notas de doctores sin entrenamiento de su propio modelo. ¿Qué característica de Azure Language encaja?",
+   "stem": "Una clínica necesita extraer medicamentos, dosis y diagnósticos de notas médicas sin entrenar su propio modelo. ¿Qué función de Azure Language encaja?",
    "options": [
-    "Entidades que vinculan",
-    "Comprensión del idioma conversacional",
-    "Clasificación de textos personalizados",
-    "Analítica de texto para la salud"
+    "Vinculación de entidades",
+    "Comprensión del lenguaje conversacional",
+    "Clasificación de texto personalizada",
+    "Análisis de texto para salud"
    ],
-   "explanation": "Analítica de texto para extractos de salud y etiquetas Información médica de texto clínico no estructurado con un modelo preconstruido. Las otras características, ya sea necesitan entrenamiento o no se orientan a términos médicos."
+   "explanation": "El análisis de texto para salud extrae y etiqueta información médica de texto clínico no estructurado mediante un modelo preconfigurado. Las otras funciones requieren entrenamiento o no se centran en términos médicos."
   },
   "AI901-D-093": {
-   "stem": "¿Qué suele contener el mensaje del sistema en un mensaje de chat?",
+   "stem": "¿Qué suele contener el mensaje del sistema en una instrucción de chat?",
    "options": [
-    "Punto final del proyecto, clave de API y nombre de implementación",
-    "La última pregunta del usuario",
+    "El punto de conexión del proyecto, la clave de API y el nombre de implementación",
+    "La pregunta más reciente del usuario",
     "Instrucciones sobre cómo debe comportarse el asistente",
-    "Respuesta anterior del modelo"
+    "La respuesta anterior del modelo"
    ],
-   "explanation": "El mensaje del sistema establece el papel, reglas y tono del asistente para la conversación. Los mensajes de usuario y asistente llevan los turnos ellos mismos."
+   "explanation": "El mensaje del sistema establece el rol, las reglas y el tono del asistente durante la conversación. Los mensajes de usuario y asistente contienen los turnos."
   },
   "AI901-D-094": {
-   "stem": "¿Qué tipo de agente sugiere Microsoft para construir su primer agente?",
+   "stem": "¿Qué tipo de agente sugiere Microsoft para crear tu primer agente?",
    "options": [
-    "Un agente de telefonía con voz",
-    "Un agente anfitrión",
-    "Un agente rápido",
+    "Un agente telefónico basado en voz",
+    "Un agente hospedado",
+    "Un agente de instrucciones",
     "Un flujo de trabajo multiagente"
    ],
-   "explanation": "La punta de Microsoft para un primer agente es comenzar con un agente rápido, en el portal o con código, y pasar a los agentes anfitriones cuando necesite su propio código."
+   "explanation": "Microsoft recomienda comenzar con un agente de instrucciones, en el portal o mediante código, y pasar a agentes hospedados cuando necesites tu propio código."
   },
   "AI901-D-095": {
-   "stem": "La respuesta de un modelo de visión sobre una imagen se detiene a mitad de camino. ¿Qué debe establecer el desarrollador?",
+   "stem": "La respuesta de un modelo con capacidades de visión sobre una imagen se detiene a mitad. ¿Qué debe configurar el desarrollador?",
    "options": [
-    "Un número más alto de imágenes",
+    "Un número mayor de imágenes",
     "Un formato de imagen diferente",
-    "Un valor máximo de tokens para la respuesta",
-    "Un nivel de detalle de imagen inferior para que la respuesta sea más corta"
+    "Un valor mayor del máximo de tokens de respuesta",
+    "Un nivel de detalle de imagen menor para acortar la respuesta"
    ],
-   "explanation": "La guía de visión de Microsoft advierte que se establecerá max_tokens o max_completion_tokens, o la salida se cortará."
+   "explanation": "La guía de visión de Microsoft advierte que se debe establecer max_tokens o max_completion_tokens; de lo contrario, se cortará la salida."
   },
   "AI901-D-096": {
-   "stem": "¿De dónde provienen los modelos generativos que alimentan la extracción de campo de Content Understanding?",
+   "stem": "¿De dónde proceden los modelos generativos que impulsan la extracción de campos de Content Understanding?",
    "options": [
-    "Un modelo fijo incorporado que no puedes cambiar",
-    "Los modelos preconstruidos de Azure Language",
-    "Su propio modelo de Foundry implementa",
-    "Un modelo que debe ajustar para cada analizador"
+    "Un modelo integrado fijo que no puedes modificar",
+    "Los modelos preconfigurados de Azure Language",
+    "Tus propias implementaciones de modelos en Foundry",
+    "Un modelo que debes ajustar para cada analizador"
    ],
-   "explanation": "Usted trae sus propias implementaciones de modelos generadores y de embedding apoyados en Foundry, y Content Understanding los utiliza para la extracción de campo y análisis de figuras."
+   "explanation": "Aportas tus propias implementaciones de modelos generativos y de representación vectorial compatibles en Foundry, y Content Understanding los utiliza para extraer campos y analizar figuras."
   },
   "AI901-D-097": {
-   "stem": "¿Qué declaración sobre las incrustaciones es verdad?",
+   "stem": "¿Qué afirmación sobre representaciones vectoriales (embeddings) es verdadera?",
    "options": [
-    "Las inscripciones almacenan una copia comprimida del texto original para que pueda ser leída de nuevo",
-    "Las incrustaciones son un tipo de archivo de imagen",
-    "Las inscripciones funcionan sólo para texto inglés",
-    "Los textos con significado similar tienen vectores que están unidos"
+    "Las representaciones vectoriales guardan una copia comprimida del texto original para poder leerla de nuevo",
+    "Las representaciones vectoriales son un tipo de archivo de imagen",
+    "Las representaciones vectoriales solo funcionan con texto en inglés",
+    "Los textos con significado similar tienen vectores próximos entre sí"
    ],
-   "explanation": "Una incrustación es una lista de números que captura significado. Textos similares aterrizan cerca uno del otro, que potencia la búsqueda y recuperación semántica. El texto original no puede ser leído de nuevo del vector."
+   "explanation": "Una representación vectorial es una lista de números que captura significado. Los textos similares se sitúan cerca entre sí, lo que permite búsqueda y recuperación semánticas. No se puede leer el texto original a partir del vector."
   },
   "AI901-D-098": {
-   "stem": "¿Qué características del producto de Microsoft utilizan Azure Speech, según Microsoft?",
+   "stem": "¿Qué funciones de productos de Microsoft utilizan Azure Speech, según Microsoft?",
    "options": [
-    "Windows Update, Defender escanea y BitLocker",
-    "Equipos de captura, dictado de oficina y Edge Read Aloud",
-    "Sugerencias de fórmula de Excel, reglas de correo de Outlook y etiquetas OneNote",
+    "Windows Update, análisis de Defender y BitLocker",
+    "Subtítulos de Teams, dictado de Office y Leer en voz alta de Edge",
+    "Sugerencias de fórmulas de Excel, reglas de correo de Outlook y etiquetas de OneNote",
     "Logros de Xbox, Bing Maps y Paint"
    ],
-   "explanation": "Microsoft dice que usa Azure Speech para capturar en Microsoft Teams, dictado en Office 365 y Lea Aloud en el navegador Microsoft Edge."
+   "explanation": "Microsoft afirma que utiliza Azure Speech para subtítulos de Microsoft Teams, dictado de Office 365 y Leer en voz alta del navegador Microsoft Edge."
   }
  },
  "stimuli": {}

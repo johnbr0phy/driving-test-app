@@ -1361,9 +1361,9 @@
    "stem": "Los desarrolladores necesitan datos realistas de clientes para probar pero no deben ver detalles personales reales. ¿Qué técnica encaja?",
    "options": [
     "Archivar los datos de prueba",
-    "Compresibilidad de los datos de prueba",
-    "Más información sobre los datos de prueba",
-    "Etiqueta de los datos de prueba"
+    "Comprimir los datos de prueba",
+    "Enmascarar los datos de prueba",
+    "Etiquetar los datos de prueba"
    ],
    "explanation": "El enmascaramiento reemplaza o oculta valores sensibles manteniendo los datos realistas en forma. El etiquetado solo marca los datos; no lo oculta."
   },
@@ -1375,7 +1375,7 @@
     "Tres",
     "Uno"
    ],
-   "explanation": "Una contraseña y un PIN son algo que usted sabe, por lo que este es un tipo de factor utilizado dos veces. La autenticación multifactor necesita factores de diferentes tipos, tales como saber, tienen y son."
+   "explanation": "Una contraseña y un PIN son algo que se sabe, así que se trata de un tipo de factor usado dos veces. La autenticación multifactor requiere factores de distintos tipos, como algo que se sabe, se posee o se es."
   },
   "ISC2CC-T2-038": {
    "stem": "Un solo robo de portátil cuesta unos 2.000 dólares, y la compañía espera 5 robos al año. ¿Cuál es la pérdida anual esperada?",
@@ -1388,54 +1388,54 @@
    "explanation": "La pérdida anual esperada es el costo de un evento veces cuán a menudo sucede en un año: 2.000 veces 5 es 10.000 dólares. Análisis cuantitativo pone el riesgo en términos monetarios como este."
   },
   "ISC2CC-T2-039": {
-   "stem": "En un pequeño equipo, un desarrollador escribe código y también lo empuja a la producción sin nadie más involucrado. ¿Qué principio falta?",
+   "stem": "En un equipo pequeño, un desarrollador escribe código y también lo despliega en producción sin que intervenga nadie más. ¿Qué principio falta?",
    "options": [
-    "No repudiación",
-    "Principio de menor funcionalidad",
-    "Necesita saber",
+    "No repudio",
+    "Principio de funcionalidad mínima",
+    "Necesidad de saber",
     "Segregación de funciones"
    ],
-   "explanation": "Falta la separación de funciones. La separación del desarrollo de la liberación a la producción significa que una persona no puede deslizarse en un cambio no revisado. Revisión del código o un aprólogo separado restaura la división."
+   "explanation": "Falta la segregación (separación) de funciones. Separar el desarrollo del despliegue en producción evita que una persona introduzca un cambio sin revisión. Una revisión de código o un aprobador independiente restablece la separación."
   },
   "ISC2CC-T2-040": {
-   "stem": "¿Cuánto tiempo tiene una dirección IPv6?",
+   "stem": "¿Cuál es la longitud de una dirección IPv6?",
    "options": [
-    "de 32 bits",
-    "de 64 bits",
-    "de 128 bits",
-    "de 256 bits"
+    "32 bits",
+    "64 bits",
+    "128 bits",
+    "256 bits"
    ],
    "explanation": "Las direcciones IPv6 son 128 bits, escritas como ocho grupos de cuatro dígitos hexadecimales. El espacio más grande elimina la necesidad de NAT para estirar direcciones."
   },
   "ISC2CC-T2-041": {
    "stem": "Un equipo de continuidad quiere probar su plan sin perturbar las operaciones en vivo o mover a cualquier personal. ¿Qué prueba mejor se ajusta?",
    "options": [
-    "Un paseo en la azotea",
+    "Un ejercicio de mesa (tabletop)",
     "Una prueba de procesamiento paralelo",
-    "Un simulacro de failover en vivo",
+    "Un simulacro de conmutación por error en vivo",
     "Una prueba de interrupción completa"
    ],
-   "explanation": "En un paseo en la mesa, el equipo habla a través de un escenario paso a paso sin impacto en la producción. Una prueba de interrupción completa cierra el sitio principal."
+   "explanation": "En un ejercicio de mesa, el equipo analiza verbalmente un escenario paso a paso sin afectar la producción. Una prueba de interrupción completa cierra el sitio principal."
   },
   "ISC2CC-T2-042": {
-   "stem": "¿Por qué la separación de funciones controla el riesgo de fraude?",
+   "stem": "¿Por qué los controles de separación de funciones reducen el riesgo de fraude?",
    "options": [
     "Cada usuario puede aprobar su propio trabajo",
-    "Cada usuario vería más de los datos",
-    "Fraude entonces necesita dos personas para colisionar",
+    "Cada usuario vería más datos",
+    "El fraude requeriría que dos personas se pusieran de acuerdo",
     "Cada usuario necesitaría una contraseña más larga"
    ],
-   "explanation": "Cuando nadie controla un proceso sensible, el fraude requiere una colusión, que es más difícil y más probable que se vea atrapado."
+   "explanation": "Cuando ninguna persona controla todo un proceso delicado, el fraude requiere colusión, que es más difícil y más fácil de detectar."
   },
   "ISC2CC-T2-043": {
-   "stem": "Alguien sigue a un empleado a través de una puerta segura sin inculpar. ¿Cómo se llama esto?",
+   "stem": "Alguien sigue a un empleado por una puerta segura sin presentar una credencial. ¿Cómo se llama esto?",
    "options": [
-    "Surfismo de hombro",
+    "Observación por encima del hombro",
     "Tailgating",
     "Vishing",
     "Phishing"
    ],
-   "explanation": "El acoplamiento (retrocedimiento de perros) está entrando en un área segura siguiendo a una persona autorizada. Mantraps y el personal dispuesto a desafiar a extraños ayudan a prevenirlo."
+   "explanation": "El tailgating (piggybacking) consiste en entrar en una zona protegida siguiendo a una persona autorizada. Los vestíbulos de seguridad de doble puerta y el personal dispuesto a cuestionar a desconocidos ayudan a prevenirlo."
   },
   "ISC2CC-T2-044": {
    "stem": "Un equipo se registra para una aplicación de contabilidad en línea. Nunca ve un servidor y sólo añade sus usuarios y datos. ¿Qué modelo de servicio es este?",
@@ -1448,25 +1448,25 @@
    "explanation": "Con SaaS el proveedor ofrece una aplicación completa. El cliente la configura y gestiona sus usuarios y datos."
   },
   "ISC2CC-T2-045": {
-   "stem": "Una amenaza de alimentación lista direcciones IP y archivos hashes vinculados a una campaña de malware. ¿Cómo puede el equipo utilizarlos mejor?",
+   "stem": "Una fuente de inteligencia de amenazas enumera direcciones IP y hashes de archivos vinculados a una campaña de malware. ¿Cómo puede aprovecharlos mejor el equipo?",
    "options": [
-    "Compártelos sólo después de una violación",
-    "Bloquear sólo el indicador más nuevo",
-    "Caza y bloquea esos indicadores",
-    "Añádalos al inventario de activos"
+    "Compartirlos solo después de una intrusión",
+    "Bloquear solo el indicador más reciente",
+    "Buscar y bloquear esos indicadores",
+    "Añadirlos al inventario de activos"
    ],
-   "explanation": "Los indicadores de compromiso pueden ser introducidos en herramientas de detección y bloqueistas y utilizados para buscar actividades pasadas en los registros."
+   "explanation": "Los indicadores de compromiso pueden incorporarse a herramientas de detección y listas de bloqueo y utilizarse para buscar actividad anterior en los registros."
   },
   "ISC2CC-T2-046": {
-   "stem": "¿Qué TWO son ejemplos de 'algo que tienes'? (Elija dos.)",
+   "stem": "¿Cuáles son dos ejemplos de «algo que tienes»? (Elige dos opciones).",
    "options": [
-    "Una llave de seguridad de hardware",
-    "Un escaneo de huellas dactilares",
-    "Una impresión de voz",
+    "Una llave de seguridad física",
+    "Un escaneo de huella dactilar",
+    "Una huella de voz",
     "Una tarjeta inteligente",
-    "Una larga contraseña memorizada"
+    "Una frase de contraseña larga memorizada"
    ],
-   "explanation": "Los factores de posesión son elementos físicos o digitales que el usuario tiene, como una llave de seguridad o una tarjeta inteligente. Las huellas digitales y las impresiones de voz son algo que usted es; una contraseña es algo que usted sabe."
+   "explanation": "Los factores de posesión son elementos físicos o digitales que el usuario tiene, como una llave de seguridad o una tarjeta inteligente. Las huellas dactilares y de voz son algo que se es; una frase de contraseña es algo que se sabe."
   },
   "ISC2CC-T2-047": {
    "stem": "¿Dónde suele registrar cada riesgo identificado con su propietario, calificación y tratamiento?",
@@ -1489,34 +1489,34 @@
    "explanation": "IPv6 fue diseñado con soporte IPsec, aunque el uso de ella es todavía opcional en la práctica. Firewalls debe filtrar IPv6 así como IPv4, o puede convertirse en un punto ciego."
   },
   "ISC2CC-T2-049": {
-   "stem": "El traslado de personal a través de diferentes tareas en un horario ayuda a la seguridad principalmente porque:",
+   "stem": "La rotación programada del personal entre distintas funciones mejora la seguridad principalmente porque:",
    "options": [
-    "Un sucesor puede detectar faltas ocultas",
-    "Los gastos de capacitación disminuyen cada año",
-    "Hay que crear cuentas menores",
-    "Cada persona mantiene menos derechos de acceso"
+    "Una persona que asume el puesto puede detectar conductas indebidas ocultas",
+    "Los costos de capacitación disminuyen cada año",
+    "Hay que crear menos cuentas",
+    "Cada persona conserva menos permisos de acceso"
    ],
-   "explanation": "Cuando una nueva persona toma un rol, las irregularidades que deja el último tienden a salir a la superficie. La rotación también construye habilidades de respaldo, pero la detección es su principal valor de seguridad."
+   "explanation": "Cuando una persona asume un rol, las irregularidades dejadas por su predecesor tienden a salir a la luz. La rotación también desarrolla habilidades de sustitución, pero la detección es su principal valor de seguridad."
   },
   "ISC2CC-T2-050": {
-   "stem": "Un correo electrónico falso dirigido al CEO le pide que apruebe una transferencia urgente de alambre. ¿Qué tipo de ataque es este?",
+   "stem": "Un correo electrónico falso dirigido a la directora ejecutiva le pide que apruebe una transferencia bancaria urgente. ¿Qué tipo de ataque es este?",
    "options": [
     "Smishing",
     "Vishing",
     "Engaño mediante un señuelo",
     "Whaling"
    ],
-   "explanation": "Whaling es un ataque de phishing dirigido a ejecutivos de alto nivel, que puede aprobar grandes pagos. Smishing utiliza textos y utiliza llamadas de voz."
+   "explanation": "Whaling es phishing dirigido a ejecutivos de alto nivel, que pueden aprobar grandes pagos. Smishing utiliza mensajes de texto y vishing utiliza llamadas de voz."
   },
   "ISC2CC-T2-051": {
    "stem": "¿Por qué las sesiones web seguras utilizan encriptación asimétrica al principio y encriptación simétrica para el resto?",
    "options": [
-    "Las teclas simétricas nunca necesitan ser compartidas",
-    "Las acciones asimétricas de una llave; simétrica es más rápida",
-    "Asymmetric es más rápido en la cifra de datos de vracs",
-    "Simétrico es más seguro; asimétrico es más nuevo"
+    "Las claves simétricas nunca necesitan compartirse",
+    "La criptografía asimétrica comparte una clave; la simétrica es más rápida",
+    "La asimétrica cifra grandes volúmenes de datos más rápidamente",
+    "La simétrica es más segura; la asimétrica es más reciente"
    ],
-   "explanation": "La criptografía asimétrica establece una clave de sesión compartida, y luego la encriptación simétrica rápida protege los datos de la cúrcuma."
+   "explanation": "La criptografía asimétrica establece de forma segura una clave de sesión compartida; luego el cifrado simétrico rápido protege grandes volúmenes de datos."
   },
   "ISC2CC-T2-052": {
    "stem": "¿Qué característica es típica del control de acceso obligatorio?",
@@ -1526,7 +1526,7 @@
     "Los usuarios no pueden cambiar las etiquetas de seguridad",
     "El acceso es establecido por el desarrollador de cada aplicación"
    ],
-   "explanation": "En el MAC, el sistema aplica etiquetas y autorizaciones y los usuarios no pueden alterarlos. Los derechos reconocidos por los propietarios son DAC; los derechos basados en el empleo son RBAC."
+   "explanation": "En MAC, el sistema aplica etiquetas y autorizaciones de seguridad que los usuarios no pueden alterar. Los permisos otorgados por propietarios corresponden a DAC; los permisos basados en puestos corresponden a RBAC."
   },
   "ISC2CC-T2-053": {
    "stem": "Dos empleados comparten una cuenta de administración. Después de un mal cambio, tampoco se puede demostrar que lo haya hecho. ¿Qué propiedad se pierde?",
@@ -1541,9 +1541,9 @@
   "ISC2CC-T2-054": {
    "stem": "¿Cómo difieren las regulaciones de las propias políticas de una organización?",
    "options": [
-    "Están escritos por el equipo de TI",
-    "Se aplican sólo a un departamento",
-    "Un cuerpo exterior los impone",
+    "Las redacta el equipo de TI",
+    "Solo se aplican a un departamento",
+    "Un organismo externo las impone",
     "Siempre son consejos opcionales"
    ],
    "explanation": "Las leyes y reglamentos proceden de gobiernos o reguladores y llevan sanciones legales. La organización misma establece políticas, a menudo para cumplir con esas leyes."
@@ -1559,24 +1559,24 @@
    "explanation": "SSH utiliza TCP 22. Port 23 es Telnet, 25 es SMTP y 53 es DNS."
   },
   "ISC2CC-T2-056": {
-   "stem": "Una startup ejecuta su aplicación en una Plataforma como una oferta de Servicio. ¿Qué tarea se mantiene con la startup?",
+   "stem": "Una empresa emergente ejecuta su aplicación en una oferta de plataforma como servicio. ¿Qué tarea sigue siendo responsabilidad de la empresa?",
    "options": [
-    "Actualización del tiempo de ejecución del idioma",
-    "Replacing fallidos discos de servidor",
-    "Patching el sistema operativo",
-    "Securing su propio código de aplicación"
+    "Actualizar el entorno de ejecución del lenguaje",
+    "Sustituir discos de servidor averiados",
+    "Aplicar parches al sistema operativo",
+    "Proteger el código de su propia aplicación"
    ],
-   "explanation": "En PaaS el proveedor corre y remplaza el sistema operativo, el tiempo de funcionamiento y el hardware. El cliente sigue siendo responsable de su propio código, sus datos y quién puede utilizarlos."
+   "explanation": "En PaaS el proveedor opera y actualiza el sistema operativo, el entorno de ejecución y el hardware. El cliente sigue siendo responsable de su propio código, sus datos y quién puede utilizarlos."
   },
   "ISC2CC-T2-057": {
    "stem": "¿Cuál es el valor principal de ejecutar ejercicios de respuesta a incidentes antes de un incidente real?",
    "options": [
-    "Gaps en la superficie del plan temprano",
-    "Los incidentes son menos probables",
+    "Las deficiencias del plan salen a la luz pronto",
+    "Los incidentes se vuelven menos probables",
     "Los registros ya no necesitan revisión",
     "El plan ya no necesita actualizaciones"
    ],
-   "explanation": "Los ejercicios, desde discusiones de mesa hasta pruebas completas, muestran roles poco claros, contactos perdidos y pasos débiles mientras hay tiempo para corregirlos. No previenen incidentes."
+   "explanation": "Los ejercicios, desde conversaciones de mesa hasta pruebas completas, revelan roles poco claros, contactos que faltan y pasos débiles mientras hay tiempo para corregirlos. No previenen incidentes."
   },
   "ISC2CC-T2-058": {
    "stem": "Un texto afirma que la cuenta bancaria del lector está congelada y da un enlace para 'verificar' su identidad. ¿Qué es esto?",
@@ -1589,24 +1589,24 @@
    "explanation": "Smishing es phishing por SMS mensaje de texto. El enlace conduce a una página de banco falsa que captura sus credenciales."
   },
   "ISC2CC-T2-059": {
-   "stem": "Un usuario comparte un documento de su carpeta de trabajo personal con dos colegas de su elección. ¿Qué modelo de control de acceso hace este show?",
+   "stem": "Una usuaria comparte un documento de su carpeta personal de trabajo con dos compañeros elegidos por ella. ¿Qué modelo de control de acceso demuestra?",
    "options": [
-    "Base de celos",
-    "Función basada en el papel",
+    "Basado en retículas",
+    "Basado en roles",
     "Obligatorio",
     "Discrecional"
    ],
    "explanation": "DAC permite al propietario de un recurso decidir quién puede acceder a él. Es flexible pero depende de los propietarios para tomar buenas decisiones."
   },
   "ISC2CC-T2-060": {
-   "stem": "Un archivo de 'gapa del juego' gratis compartido en un grupo de chat de personal instala malware cuando alguien lo ejecuta. ¿Qué técnica de ingeniería social es esta?",
+   "stem": "Un archivo gratuito de trucos para un videojuego, compartido en un chat del personal, instala malware cuando alguien lo ejecuta. ¿Qué técnica de ingeniería social es esta?",
    "options": [
-    "Surfismo de hombro",
-    "Engaño mediante un señuelo",
+    "Observación por encima del hombro",
+    "Engaño mediante señuelo (baiting)",
     "Spear phishing",
     "Pretexting"
    ],
-   "explanation": "Baiting teme algo tentador, como software libre o una unidad USB encontrada, por lo que la víctima ejecuta el malware ella misma. El pretexto depende de una historia de maquillaje en su lugar."
+   "explanation": "El baiting ofrece algo tentador, como software gratuito o una unidad USB encontrada, para que la propia víctima ejecute el malware. El pretexting se basa, en cambio, en una historia inventada."
   },
   "ISC2CC-T2-061": {
    "stem": "El manual del personal dice que los visitantes deben ser escoltados en todo momento. ¿Qué tipo de control es esta regla?",
@@ -1623,10 +1623,10 @@
    "options": [
     "Proteger",
     "Identificar",
-    "Govern",
+    "Gobernar (Govern)",
     "Responder"
    ],
-   "explanation": "CSF 2.0 añadió Govern, que cubre la estrategia de riesgo, expectativas, políticas, roles y supervisión. Identificar es sobre entender los riesgos actuales a los activos."
+   "explanation": "CSF 2.0 añadió Gobernar, que abarca la estrategia de riesgos, expectativas, políticas, roles y supervisión. Identificar consiste en comprender los riesgos actuales para los activos."
   },
   "ISC2CC-T2-063": {
    "stem": "Un sistema impide a cada usuario entrar en la aplicación de nóminas entre la medianoche y 5 a. m. ¿Qué modelo de control de acceso es este?",
@@ -1636,10 +1636,10 @@
     "Control de acceso discrecional",
     "Control de acceso basado en roles"
    ],
-   "explanation": "El control de acceso basado en reglas aplica el mismo conjunto de reglas a todos los sujetos, como reglas de cortafuegos o límites de tiempo de día. No depende de quién es el usuario."
+   "explanation": "El control de acceso basado en reglas aplica las mismas reglas a todos los sujetos, como reglas de firewall o límites según la hora del día. No depende de quién sea el usuario."
   },
   "ISC2CC-T2-064": {
-   "stem": "Un administrador todavía administra los interruptores sobre Telnet. ¿Qué cambio mejor protege esas sesiones?",
+   "stem": "Un administrador sigue administrando switches mediante Telnet. ¿Qué cambio protege mejor esas sesiones?",
    "options": [
     "Reemplazar Telnet con SSH",
     "Mueva Telnet a un puerto superior",
@@ -1651,12 +1651,12 @@
   "ISC2CC-T2-065": {
    "stem": "Un lector quiere comprobar la firma digital que Bob puso en un contrato. ¿Qué clave utiliza para verificarlo?",
    "options": [
-    "Su propia llave privada",
-    "La llave privada de Bob",
-    "Una sesión compartida clave",
+    "Su propia clave privada",
+    "La clave privada de Bob",
+    "Una clave de sesión compartida",
     "La clave pública de Bob"
    ],
-   "explanation": "Bob firma con su llave privada, y cualquiera puede verificar la firma con su llave pública. Un cheque válido muestra que Bob firmó y el contrato no fue cambiado."
+   "explanation": "Bob firma con su clave privada y cualquiera puede verificar la firma con su clave pública. Una verificación válida demuestra que Bob firmó y que el contrato no se modificó."
   },
   "ISC2CC-T2-066": {
    "stem": "Un servicio de streaming agrega servidores automáticamente cuando un gran partido comienza y los libera cuando termina. ¿Qué característica es esta?",

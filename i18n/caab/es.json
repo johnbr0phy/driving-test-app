@@ -484,7 +484,7 @@
   "optionA": "Tenga cuidado; los niños pueden cruzar",
   "optionB": "Reducir la velocidad a 30 km/h los días de clase",
   "optionC": "Para antes de entrar en el área",
-  "optionD": "No pasa por el área",
+  "optionD": "Prohibido adelantar dentro del área",
   "explanation": "Una señal de escuela sin placa de velocidad indica un área escolar, no una zona escolar con restricciones: puede haber niños caminando o cruzando, así que conduzca con precaución. El límite de 30 km/h y la prohibición de adelantar se aplican a las zonas escolares."
  },
  "CAAB-SGN-018": {
@@ -492,7 +492,7 @@
   "optionA": "Sí, si es seguro",
   "optionB": "No",
   "optionC": "Sólo menos de 30 km/h",
-  "optionD": "Sólo en un camino de dos vías",
+  "optionD": "Solo en una carretera de dos carriles",
   "explanation": "No puede adelantar ni intentar adelantar a un vehículo que circula en el mismo sentido en una zona escolar o de juegos infantiles mientras está vigente."
  },
  "CAAB-SGN-019": {
@@ -533,7 +533,7 @@
   "optionB": "Sólo durante horas de luz del día",
   "optionC": "En todo momento, trabajadores o no",
   "optionD": "Solo cuando está presente un señalista",
-  "explanation": "El límite de zona de obras se aplica en todo momento porque puede haber baches, asfalto fresco y grava suelta aunque nadie esté trabajando. Las multas se duplican cuando hay trabajadores presentes."
+  "explanation": "El límite de zona de obras se aplica en todo momento porque puede haber baches, aceite o ligante asfáltico recién aplicado y grava suelta aunque nadie esté trabajando. Las multas se duplican cuando hay trabajadores presentes."
  },
  "CAAB-SGN-024": {
   "question": "En una curva hay una señal amarilla con chevrones negros (puntas de flecha) hacia un lado. ¿Qué significa?",
@@ -602,9 +602,9 @@
  "CAAB-ROW-004": {
   "question": "Ante una señal de STOP sin línea de detención ni paso peatonal marcado, ¿a qué distancia máxima de la calzada transversal debe detenerse?",
   "optionA": "Dentro de 1 metro",
-  "optionB": "A 5 metros",
-  "optionC": "A 10 metros",
-  "optionD": "A 3 metros",
+  "optionB": "A no más de 5 metros",
+  "optionC": "A no más de 10 metros",
+  "optionD": "A no más de 3 metros",
   "explanation": "Si no hay línea de detención ni paso peatonal marcado, deténgase a un máximo de tres metros (10 pies) de la calzada transversal, sin interferir con los peatones."
  },
  "CAAB-ROW-005": {
@@ -628,7 +628,7 @@
   "optionA": "Tráfico entrando desde su derecha",
   "optionB": "Tráfico esperando en la siguiente entrada",
   "optionC": "Al tráfico que ya circula por la rotonda",
-  "optionD": "Vehículos más grandes sobre el enfoque",
+  "optionD": "Vehículos más grandes que se aproximan",
   "explanation": "Los vehículos que entran en una glorieta o rotonda deben ceder el paso al tráfico que ya circula por ella. Esté atento a los peatones en los pasos peatonales al acercarse."
  },
  "CAAB-ROW-008": {
@@ -691,9 +691,9 @@
   "question": "Al girar a la izquierda desde una vía de doble sentido hacia otra de doble sentido, ¿a qué carril debe entrar?",
   "optionA": "El carril junto al bordillo, más a la derecha",
   "optionB": "El carril que esté más despejado",
-  "optionC": "El carril más cercano a la derecha de la línea amarilla",
-  "optionD": "El carril más cercano a la izquierda de la línea amarilla",
-  "explanation": "Gire desde el carril más cercano y a la derecha de la línea amarilla hacia el carril más cercano y a la derecha de la línea amarilla de la nueva vía. No se abra ni ocupe dos carriles."
+  "optionC": "El carril contiguo a la línea amarilla, a su derecha",
+  "optionD": "El carril contiguo a la línea amarilla, a su izquierda",
+  "explanation": "Gire desde el carril contiguo a la línea amarilla, a su derecha, hacia el carril contiguo a la línea amarilla de la nueva vía, también a su derecha. No se abra ni ocupe dos carriles."
  },
  "CAAB-ROW-016": {
   "question": "Debe detenerse en la intersección mientras espera para girar a la izquierda. ¿Cómo deben estar orientadas las ruedas delanteras?",
@@ -888,7 +888,7 @@
   "explanation": "Ajuste el centro del reposacabezas a la altura de la parte superior de las orejas y, si se inclina, a menos de 10 cm detrás de la cabeza. Si está demasiado bajo, puede provocar lesiones en el cuello en una colisión."
  },
  "CAAB-DRV-004": {
-  "question": "¿Dónde recomienda el guía poner las manos en el volante?",
+  "question": "¿Dónde recomienda el manual colocar las manos en el volante?",
   "optionA": "A las 12 y a las 6 en punto",
   "optionB": "Aproximadamente a las 7 y las 5",
   "optionC": "Alrededor de las 11 y 1 en punto",
@@ -962,7 +962,7 @@
  "CAAB-DRV-013": {
   "question": "Estaciona en el lado derecho de la calzada cuesta arriba sin bordillo. ¿Hacia dónde debe girar las ruedas delanteras?",
   "optionA": "A la derecha, hacia el borde de la calzada",
-  "optionB": "Izquierda, hacia el centro de carreteras",
+  "optionB": "A la izquierda, hacia el centro de la calzada",
   "optionC": "Rectas hacia delante",
   "optionD": "Izquierda, luego retrocedan",
   "explanation": "Sin bordillo, gire las ruedas a la derecha, hacia el borde de la calzada, de modo que si el vehículo se mueve salga de la vía en lugar de entrar en el tráfico."
@@ -993,7 +993,7 @@
  },
  "CAAB-DRV-017": {
   "question": "Al incorporarte al tráfico desde el lado derecho de la vía, ¿qué direccional debes usar?",
-  "optionA": "La señal izquierda",
+  "optionA": "El intermitente izquierdo",
   "optionB": "El intermitente derecho",
   "optionC": "No hay señal en absoluto",
   "optionD": "Las luces de emergencia",
@@ -1012,7 +1012,7 @@
   "optionA": "Para ver el tráfico lejos detrás",
   "optionB": "Para comprobar la ventana trasera",
   "optionC": "Para comprobar los puntos ciegos",
-  "optionD": "Para indicar a otros conductores",
+  "optionD": "Para señalizar a los demás conductores",
   "explanation": "Los espejos no muestran las zonas situadas a su lado y ligeramente detrás. Una mirada breve por encima del hombro a través de la ventanilla lateral permite comprobar esos puntos ciegos."
  },
  "CAAB-DRV-020": {
@@ -1026,7 +1026,7 @@
  "CAAB-DRV-021": {
   "question": "En una carretera de varios carriles, ¿cuál debe usar el tráfico más lento?",
   "optionA": "El carril más a la derecha",
-  "optionB": "El más lejano de la izquierda",
+  "optionB": "El carril situado más a la izquierda",
   "optionC": "El carril central",
   "optionD": "Cualquier carril en absoluto",
   "explanation": "El tráfico más lento debe circular por el carril más a la derecha, dejando libre el izquierdo para adelantar, salvo si necesita el carril izquierdo para girar en esa dirección."
@@ -1036,7 +1036,7 @@
   "optionA": "Acelerar para que los otros se incorporen detrás",
   "optionB": "Cooperar para permitirles incorporarse",
   "optionC": "Mantener su velocidad y posición",
-  "optionD": "Para dejar entrar el tráfico",
+  "optionD": "Detenerse para dejar que se incorporen los otros vehículos",
   "explanation": "Los conductores del carril derecho deben incorporarse de forma segura al final del carril de adelantamiento y los del izquierdo deben cooperar para permitirles entrar."
  },
  "CAAB-DRV-023": {
@@ -1091,8 +1091,8 @@
   "question": "¿Qué es una zona de entrecruzamiento de tráfico (weave zone)?",
   "optionA": "Donde la entrada y salida comparten un carril",
   "optionB": "Donde dos carriles se unen en uno",
-  "optionC": "Donde la carretera curva afiladamente",
-  "optionD": "Donde el paso se permite en turnos",
+  "optionC": "Donde la carretera describe una curva pronunciada",
+  "optionD": "Donde se permite adelantar en las curvas",
   "explanation": "En una zona de entrecruzamiento, la entrada y la salida de la carretera comparten carril; los vehículos que entran aceleran mientras los que salen reducen la velocidad y sus trayectorias se cruzan. Extreme las precauciones y coopere."
  },
  "CAAB-DRV-030": {
@@ -1132,7 +1132,7 @@
   "optionA": "Libera el pedal de una vez",
   "optionB": "Mantener presión constante y dirigir el vehículo",
   "optionC": "Bombar el pedal para detenerlo",
-  "optionD": "Cambio en neutral de inmediato",
+  "optionD": "Poner la transmisión en punto muerto de inmediato",
   "explanation": "La vibración se debe a que el ABS aplica y libera los frenos repetidamente y es normal. Mantenga presión firme y constante sobre el pedal y dirija el vehículo hacia donde quiere ir."
  },
  "CAAB-EMG-003": {
@@ -1189,7 +1189,7 @@
   "optionB": "El indicador del nivel de aceite del motor",
   "optionC": "La presión en cada neumático",
   "optionD": "El nivel de combustible y el medidor",
-  "explanation": "Si se enciende la luz de advertencia de los frenos, compruebe que el freno de estacionamiento esté suelto. Si lo está, apártese de la vía tan pronto como sea seguro y haga revisar los frenos."
+  "explanation": "Si se enciende la luz de advertencia de los frenos, compruebe que el freno de estacionamiento esté desactivado. Si lo está, apártese de la vía tan pronto como sea seguro y haga revisar los frenos."
  },
  "CAAB-EMG-010": {
   "question": "Se desinfla un neumático mientras conduce. ¿Qué debe hacer primero?",
@@ -1200,7 +1200,7 @@
   "explanation": "Evite frenar de inmediato. Retire el pie del acelerador, sujete el volante firmemente y mantenga la trayectoria recta; frene suavemente solo después de reducir la velocidad y recuperar el control del vehículo."
  },
  "CAAB-EMG-011": {
-  "question": "Debe usar los faros de noche o siempre que no pueda ver claramente a qué distancia por delante?",
+  "question": "Debe usar los faros de noche o siempre que no pueda ver con claridad al menos ¿a qué distancia por delante?",
   "optionA": "50 metros",
   "optionB": "100 metros",
   "optionC": "150 metros",
@@ -1329,8 +1329,8 @@
  },
  "CAAB-SHR-003": {
   "question": "En una carretera dividida por una mediana, se cruza con un autobús escolar que viene de frente con luces rojas intermitentes. ¿Qué debe hacer?",
-  "optionA": "Para 20 metros",
-  "optionB": "Pare hasta que se despejen las luces",
+  "optionA": "Detenerse a 20 metros del autobús",
+  "optionB": "Detenerse hasta que se apaguen las luces",
   "optionC": "Proceded con precaución",
   "optionD": "Para durante 10 segundos",
   "explanation": "En una carretera dividida por una mediana, solo el tráfico que va detrás del autobús debe detenerse. El que se aproxima de frente puede continuar con precaución, atento a los peatones."
@@ -1339,15 +1339,15 @@
   "question": "En una carretera de cuatro carriles sin separación, ¿qué tráfico debe detenerse ante un autobús escolar con luces rojas intermitentes?",
   "optionA": "Solo los dos carriles que van detrás",
   "optionB": "Sólo el carril junto al autobús",
-  "optionC": "Sólo el tráfico que se está acercando",
+  "optionC": "Solo el tráfico que viene de frente",
   "optionD": "El tráfico de los cuatro carriles",
   "explanation": "En cualquier carretera no dividida, todos los carriles de ambos sentidos deben detenerse ante un autobús escolar con luces rojas intermitentes y señal de STOP desplegada."
  },
  "CAAB-SHR-005": {
   "question": "Un autobús escolar delante tiene las luces ámbar alternas intermitentes. ¿Qué significa?",
   "optionA": "Está a punto de parar",
-  "optionB": "Está a punto de salir",
-  "optionC": "Ha terminado de cargar",
+  "optionB": "Está a punto de incorporarse al tráfico",
+  "optionC": "Ha terminado de recoger a los pasajeros",
   "optionD": "Se gira a la izquierda pronto",
   "explanation": "Las luces ámbar intermitentes advierten de que las luces rojas están a punto de encenderse y el autobús va a detenerse. Prepárese para detenerse; adelantarlo ahora no es la opción segura."
  },
@@ -1456,7 +1456,7 @@
   "explanation": "Por su peso y velocidad, un tren LRT puede necesitar hasta 100 metros para detenerse. Estos trenes son silenciosos, así que respete todas las señales, campanas y barreras."
  },
  "CAAB-SHR-019": {
-  "question": "En un cruce ferroviario con luces rojas intermitentes y campanas, ¿a qué distancia mínima del riel más cercano debe detenerse el vehículo que llega primero al cruce?",
+  "question": "En un cruce ferroviario con luces rojas intermitentes y campanas, ¿a qué distancia mínima del riel más cercano debe detenerse el vehículo más próximo al cruce?",
   "optionA": "1 metro",
   "optionB": "2 metros",
   "optionC": "5 metros",
@@ -1464,7 +1464,7 @@
   "explanation": "Deténgase al menos cinco metros antes del riel más cercano cuando las luces parpadeen y suenen las campanas, y espere hasta que haya pasado el tren y cesen las señales."
  },
  "CAAB-SHR-020": {
-  "question": "¿A qué distancia de un cruce ferroviario debe detenerse si ve u oye las señales de un tren que se aproxima?",
+  "question": "¿A qué distancia del cruce debe estar un tren visible o que emita una señal sonora y se esté aproximando para que sea obligatorio detenerse?",
   "optionA": "100 metros",
   "optionB": "250 metros",
   "optionC": "1 kilómetro",
@@ -1597,6 +1597,6 @@
   "optionB": "5 años",
   "optionC": "20 años",
   "optionD": "10 años",
-  "explanation": "Las condenas y suspensiones por conducir bajo los efectos de alcohol o drogas permanecen diez años en su historial y aparecen en su extracto de conductor. Los puntos de demérito ordinarios se eliminan después de dos años."
+  "explanation": "Las condenas y suspensiones por conducir bajo los efectos de alcohol o drogas permanecen diez años en su historial y aparecen en su informe del historial de conducción. Los puntos de demérito ordinarios se eliminan después de dos años."
  }
 }

@@ -1431,34 +1431,34 @@
    "explanation": "Dataverse gestiona el almacenamiento para usted e incluye seguridad basada en roles. Sus reglas de negocio se aplican a los datos sin importar qué aplicación se utilice."
   },
   "PL900-D-036": {
-   "stem": "¿Qué característica ambiental gestionada verifica soluciones para problemas y puede bloquear las importaciones que fallan?",
+   "stem": "¿Qué característica de los entornos administrados comprueba problemas en las soluciones y puede bloquear las importaciones que no superan la comprobación?",
    "options": [
-    "Compartimento de límites",
+    "Limitar el uso compartido",
     "Lockbox",
-    "Customer Managed Key",
-    "Controlador de la solución"
+    "Clave administrada por el cliente (Customer Managed Key)",
+    "Comprobador de soluciones"
    ],
-   "explanation": "La aplicación de control de la solución en entornos gestionados lleva a cabo análisis estáticos sobre soluciones y puede advertir o bloquear la importación."
+   "explanation": "La aplicación obligatoria del Comprobador de soluciones en entornos administrados ejecuta análisis estáticos sobre las soluciones y puede emitir advertencias o bloquearlas durante la importación."
   },
   "PL900-D-037": {
-   "stem": "¿Qué acción de flujo de nube comienza un flujo de escritorio?",
+   "stem": "¿Qué acción de un flujo de nube inicia un flujo de escritorio?",
    "options": [
-    "Corre un instrucción",
+    "Ejecutar una instrucción (Run a prompt)",
     "Enviar un correo electrónico (V2)",
-    "Comienza y espera una aprobación",
-    "Ejecutar un flujo construido con Power Automate para el escritorio"
+    "Iniciar y esperar una aprobación",
+    "Ejecutar un flujo creado con Power Automate para escritorio"
    ],
-   "explanation": "El flujo de funcionamiento construido con Power Automate para acción de escritorio comienza un flujo de escritorio en modo asistido o no deseado y pasa variables de entrada."
+   "explanation": "La acción Ejecutar un flujo creado con Power Automate para escritorio inicia un flujo de escritorio en modo atendido o desatendido y pasa variables de entrada."
   },
   "PL900-D-038": {
    "stem": "Un flujo falla durante las pruebas. ¿Qué característica Copilot ayuda a encontrar y corregir el error?",
    "options": [
     "Crear con Copilot",
-    "Solución de problemas en Copilot",
-    "Propuestas de fórmula",
-    "Mejorar la rapidez"
+    "Solucionar problemas en Copilot",
+    "Sugerencias de fórmulas",
+    "Mejorar instrucción"
    ],
-   "explanation": "La solución de problemas en Copilot ayuda a identificar y resolver errores de pruebas o ejecutar historia en el nuevo diseñador."
+   "explanation": "Solucionar problemas en Copilot ayuda a identificar y resolver errores de pruebas o del historial de ejecución en el nuevo diseñador."
   },
   "PL900-D-039": {
    "stem": "¿Qué característica del conocimiento no puede ser usada mientras se activa la orquestación generativa?",
@@ -1468,7 +1468,7 @@
     "Conocimientos de sitios web públicos",
     "Fuentes oficiales"
    ],
-   "explanation": "Marcar una fuente de conocimiento como oficial no es compatible con orquestación generativa; apagar la orquestación generativa para utilizarla."
+   "explanation": "Marcar un origen de conocimiento como oficial no es compatible con la orquestación generativa; hay que desactivar la orquestación generativa para usar esta característica."
   },
   "PL900-D-040": {
    "stem": "¿Cuánto tiempo mantiene Copilot Studio los datos de Monitor para un agente?",
@@ -1481,101 +1481,101 @@
    "explanation": "Los datos de monitor están disponibles hasta 360 días; los detalles de sesión y las transcripciones están disponibles para los últimos 28 días."
   },
   "PL900-D-041": {
-   "stem": "¿Qué tipo de marco puede utilizar los desarrolladores para construir una aplicación de código Power Apps?",
+   "stem": "¿Qué tipo de framework pueden usar los desarrolladores para construir una aplicación de código de Power Apps?",
    "options": [
-    "Sólo C# con .NET MAUI",
-    "Sólo controles del marco de componentes de Power Apps",
-    "Sólo Power Fx",
-    "Marcos web como React y Vue"
+    "Solo C# con .NET MAUI",
+    "Solo controles de Power Apps component framework",
+    "Solo Power Fx",
+    "Frameworks web como React y Vue"
    ],
-   "explanation": "Las aplicaciones de código son aplicaciones web personalizadas construidas con marcos populares como React y Vue, con el control completo de UI y lógica."
+   "explanation": "Las aplicaciones de código son aplicaciones web personalizadas creadas con frameworks populares como React y Vue, con control total de la interfaz de usuario y de la lógica."
   },
   "PL900-D-042": {
-   "stem": "Titular 'Cuando se agrega un archivo a SharePoint, pon su nombre en Teams' da a un fabricante un borrador con un disparador y una acción. ¿Qué característica lo construyó?",
+   "stem": "Escribir «Cuando se agrega un archivo a SharePoint, publicar su nombre en Teams» proporciona al creador un borrador con un desencadenador y una acción. ¿Qué característica lo creó?",
    "options": [
-    "Formula sugerencias en Dataverse",
-    "Comprobador de accesibilidad en Power Apps",
+    "Sugerencias de fórmulas de Dataverse",
+    "Comprobador de accesibilidad de Power Apps",
     "Copilot en Power Automate",
     "Copilot en Power Pages"
    ],
-   "explanation": "Copiloto en flujos de nubes convierte una descripción en un flujo con un desencadenante y acciones sugeridos, y establece las conexiones."
+   "explanation": "Copilot en flujos de nube convierte una descripción en un flujo con un desencadenador y acciones sugeridos y configura las conexiones."
   },
   "PL900-D-043": {
    "stem": "¿Qué herramienta importa datos de muchas fuentes en línea en tablas Dataverse y lo transforma en el camino?",
    "options": [
-    "Controlador de la solución",
+    "Comprobador de soluciones",
     "Power Pages",
     "Power Query",
     "Copilot Studio"
    ],
-   "explanation": "Power Query, también utilizado en Excel y Power BI, puede transformar datos ya que se importa en Dataverse."
+   "explanation": "Power Query, que también se usa en Excel y Power BI, puede transformar los datos durante su importación a Dataverse."
   },
   "PL900-D-044": {
-   "stem": "En Power Apps Studio, ¿qué herramienta reporta problemas como una etiqueta accesible que falta o una frontera de enfoque fijada a cero?",
+   "stem": "En Power Apps Studio, ¿qué herramienta informa de problemas como una etiqueta accesible ausente o un borde de foco establecido en cero?",
    "options": [
-    "Verificación de accesibilidad",
-    "Controlador de la solución",
-    "Vista a los árboles",
-    "Fórmula bar"
+    "Comprobador de accesibilidad",
+    "Comprobador de soluciones",
+    "Vista de árbol",
+    "Barra de fórmulas"
    ],
-   "explanation": "El control de accesibilidad, abierto desde el checker de App, lista los temas de teclado y teclado con sugerencias para corregirlos."
+   "explanation": "El Comprobador de accesibilidad, abierto desde el comprobador de aplicaciones, enumera problemas relacionados con lectores de pantalla y teclado, y propone soluciones."
   },
   "PL900-D-045": {
-   "stem": "Coincide cada requisito con el tipo de aprobación.",
+   "stem": "Relaciona cada requisito con el tipo de aprobación.",
    "rows": [
-    "Cualquiera de los administradores de derechos puede firmar un reembolso",
-    "Un único rechazo de cualquiera de los auditores debe terminar la solicitud",
-    "Revisar un contrato primero, luego el director financiero",
-    "Cada miembro de la junta tiene que aprobar un cambio de política"
+    "Cualquiera de los gerentes de turno puede aprobar un reembolso",
+    "Un solo rechazo de cualquiera de los auditores debe finalizar la solicitud",
+    "El equipo jurídico revisa primero un contrato y luego el director financiero",
+    "Todos los miembros de la junta deben aprobar un cambio de política"
    ],
    "columns": [
     "Aprobar/Rechazar - Todos deben aprobar",
-    "Aprobar/Rechazar - Primero para responder",
+    "Aprobar/Rechazar - El primero en responder",
     "Aprobación secuencial"
    ],
-   "explanation": "Todos deben aprobar esperas para todos los aprobadores o paradas en el primer rechazo, Primero para responder termina en cualquier respuesta, y la aprobación secuencial va en orden."
+   "explanation": "Todos deben aprobar espera a todos los aprobadores o se detiene ante el primer rechazo. El primero en responder finaliza con cualquier respuesta, y la aprobación secuencial sigue un orden."
   },
   "PL900-D-046": {
-   "stem": "Para cada declaración sobre Copilot en Power Automate, seleccione Sí si es verdad o No si es falso.",
+   "stem": "Para cada afirmación sobre Copilot en Power Automate, selecciona Sí si es verdadera o No si es falsa.",
    "rows": [
-    "Copiloto debe ser dado cada conexión antes de que redacte un flujo.",
-    "Copiloto en flujos de nube necesita una máquina de escritorio para redactar un flujo.",
-    "Copilot puede sugerir una descripción para un flujo.",
-    "Copilot en flujos de nubes es alimentado por Azure OpenAI."
+    "Se debe proporcionar cada conexión a Copilot antes de que genere el borrador de un flujo.",
+    "Copilot en flujos de nube necesita una máquina de escritorio para generar un borrador.",
+    "Copilot puede sugerir una descripción de un flujo.",
+    "Copilot en flujos de nube utiliza Azure OpenAI."
    ],
    "columns": [
     "Sí",
     "No"
    ],
-   "explanation": "Copiloto en flujos de nubes corre en Azure OpenAI en la nube, sugiere descripciones de flujo y establece conexiones para usted; ninguna máquina de escritorio está involucrado."
+   "explanation": "Copilot en flujos de nube se ejecuta sobre Azure OpenAI en la nube, sugiere descripciones de flujos y configura las conexiones. No interviene ninguna máquina de escritorio."
   },
   "PL900-D-047": {
    "stem": "¿Cuál es el nivel de moderación de contenido predeterminado para las respuestas generativas de un agente?",
    "options": [
-    "Alto",
-    "Mediana",
-    "Lo más bajo",
-    "Más alto"
+    "Alto (High)",
+    "Medio (Medium)",
+    "Mínimo (Lowest)",
+    "Máximo (Highest)"
    ],
-   "explanation": "La moderación se ejecuta desde Lowest a Highest; High es el predeterminado. Los niveles inferiores dan más respuestas pero pueden permitir un contenido más dañino."
+   "explanation": "La moderación va desde Lowest hasta Highest; High es el valor predeterminado. Los niveles inferiores ofrecen más respuestas, pero pueden permitir más contenido dañino."
   },
   "PL900-D-048": {
-   "stem": "¿Cuánto tiempo puede una conversación sentarse ocioso antes de que se despierte en la analítica de Copilot Studio?",
+   "stem": "¿Cuánto tiempo puede permanecer inactiva una conversación antes de que caduque en los análisis de Copilot Studio?",
    "options": [
     "24 horas",
     "30 minutos",
     "5 minutos",
     "60 minutos"
    ],
-   "explanation": "Una conversación se repite después de 30 minutos de inactividad, y una conversación puede tener varias sesiones de análisis."
+   "explanation": "Una conversación caduca tras 30 minutos de inactividad y una conversación puede incluir varias sesiones de análisis."
   },
   "PL900-D-049": {
-   "stem": "¿Qué límites de compartir se aplican a las aplicaciones de código Power Apps en un entorno gestionado?",
+   "stem": "¿Qué límites de uso compartido se aplican a las aplicaciones de código de Power Apps en un entorno administrado?",
    "options": [
-    "Límites de uso compartido de aplicaciones",
-    "Reglas del grupo de flujo de escritorio",
-    "Funciones web de las Power Pages",
-    "Configuración de los canales Copilot Studio"
+    "Límites de uso compartido de aplicaciones de lienzo",
+    "Reglas de grupos de máquinas de flujos de escritorio",
+    "Roles web de Power Pages",
+    "Configuración de canales de Copilot Studio"
    ],
    "explanation": "Las aplicaciones de código siguen los límites de uso compartido de las aplicaciones de lienzo y otros controles administrados de la plataforma, como las directivas de datos y la cuarentena de aplicaciones."
   },
@@ -1587,54 +1587,54 @@
     "make.powerautomate.com",
     "vibe.powerapps.com"
    ],
-   "explanation": "Los fabricantes pueden ir a vibe.powerapps.com o seleccionar Prueba nueva experiencia (Preview) en Power Apps."
+   "explanation": "Los creadores pueden visitar vibe.powerapps.com o seleccionar Probar nueva experiencia (versión preliminar) en Power Apps."
   },
   "PL900-D-051": {
-   "stem": "Coincide cada necesidad con el producto Power Platform que se adapte a él.",
+   "stem": "Relaciona cada necesidad con el producto de Power Platform adecuado.",
    "rows": [
-    "Mover las facturas aprobadas de Outlook en un sistema de contabilidad cada hora",
-    "Deje que los proveedores se inscriban en un sitio y actualice sus datos de contacto",
-    "Mantenga una definición segura de los datos de los clientes para cada aplicación",
-    "Publicar un sitio público donde los visitantes buscan un catálogo de eventos"
+    "Trasladar facturas aprobadas de Outlook a un sistema contable cada hora",
+    "Permitir que los proveedores inicien sesión en un sitio y actualicen sus datos de contacto",
+    "Conservar una definición segura y compartida de los datos de clientes para todas las aplicaciones",
+    "Publicar un sitio público donde los visitantes buscan en un catálogo de eventos"
    ],
    "columns": [
     "Power Pages",
     "Microsoft Dataverse",
     "Power Automate"
    ],
-   "explanation": "Power Pages sirve sitios web externos, Dataverse es la tienda de datos compartida, y Power Automate mueve datos entre servicios en eventos o horarios."
+   "explanation": "Power Pages proporciona sitios web externos, Dataverse es el almacén de datos compartido y Power Automate traslada datos entre servicios según eventos o programaciones."
   },
   "PL900-D-052": {
    "stem": "¿Agregar una columna de búsqueda a una tabla crea qué tipo de relación?",
    "options": [
     "Una conexión",
-    "Una llave alternativa",
-    "Uno a otro (1:N)",
-    "Muchas a muchas (N:N)"
+    "Una clave alternativa",
+    "Uno a muchos (1:N)",
+    "Muchos a muchos (N:N)"
    ],
-   "explanation": "Una columna de búsqueda en la tabla infantil crea una relación 1:N con la tabla de padres."
+   "explanation": "Una columna de búsqueda en la tabla secundaria crea una relación 1:N con la tabla principal."
   },
   "PL900-D-053": {
-   "stem": "Coincide cada comprobación de Accesibilidad encontrando su severidad.",
+   "stem": "Relaciona cada hallazgo del Comprobador de accesibilidad con su gravedad.",
    "rows": [
-    "Faltando leyendas en un vídeo",
-    "Focus no está mostrando",
-    "Falta de etiqueta accesible",
-    "Pantalla todavía tiene un nombre predeterminado"
+    "Faltan subtítulos en un video",
+    "No se muestra el foco",
+    "Falta una etiqueta accesible",
+    "Una pantalla todavía tiene su nombre predeterminado"
    ],
    "columns": [
     "Error",
     "Advertencia",
     "Consejo"
    ],
-   "explanation": "Los errores hacen que una aplicación sea difícil o imposible de usar, las advertencias lo hacen difícil para la mayoría de los usuarios con discapacidad, y consejos mejorar la experiencia."
+   "explanation": "Los errores dificultan o imposibilitan el uso de una aplicación, las advertencias dificultan su uso para la mayoría de las personas con discapacidad y los consejos mejoran la experiencia."
   },
   "PL900-D-054": {
-   "stem": "¿Qué valor vuelve el modelo de procesamiento de facturas junto a cada campo, como el total de facturas?",
+   "stem": "¿Qué valor devuelve el modelo de procesamiento de facturas junto con cada campo, por ejemplo, el importe total de la factura?",
    "options": [
     "Una puntuación de confianza de 0 a 1",
     "Un nivel de riesgo del centro de administración",
-    "Una etiqueta sentimental",
+    "Una etiqueta de sentimiento",
     "Un código de idioma"
    ],
    "explanation": "Cada campo de factura extraída viene con una puntuación de confianza entre 0 (bajo) y 1 (alto)."
@@ -1642,12 +1642,12 @@
   "PL900-D-055": {
    "stem": "Copilot dejó una acción de Excel vacía y la marcó con un error. ¿Cuál es la solución probable?",
    "options": [
-    "Dar un instrucción más completo que incluye la ruta del archivo",
+    "Dar una instrucción más completa que incluya la ruta del archivo",
     "Activar acciones generativas",
-    "Mueva el flujo a un entorno de caja de arena",
-    "Cambiar el modo de ejecución del flujo de escritorio a no deseado"
+    "Mover el flujo a un entorno de espacio aislado",
+    "Cambiar el modo de ejecución del flujo de escritorio a desatendido"
    ],
-   "explanation": "Si un instrucción deja fuera un parámetro requerido, como la ruta del archivo Excel, Copilot genera la acción vacía y muestra un error de tiempo de diseño."
+   "explanation": "Si una instrucción omite un parámetro obligatorio, como la ruta del archivo Excel, Copilot genera una acción vacía que muestra un error en tiempo de diseño."
   },
   "PL900-D-056": {
    "stem": "Coincide cada necesidad con el tipo de herramienta para añadir.",

@@ -1784,34 +1784,34 @@
    "explanation": "Table Storage es un almacén NoSQL de clave-valor: las columnas pueden variar de una fila a otra y los datos suelen estar desnormalizados. No tiene claves externas, relaciones, vistas ni procedimientos almacenados."
   },
   "DP900-D-073": {
-   "stem": "¿Qué visual de AI muestra los factores que más afectan a un resultado, como el cliente churn?",
+   "stem": "¿Qué objeto visual de IA muestra los factores que más afectan a un resultado, como el abandono de clientes?",
    "options": [
-    "Divulgación inteligente",
+    "Narración inteligente",
     "Tarjeta",
     "Árbol de descomposición",
-    "Principales influencers"
+    "Factores influyentes clave"
    ],
-   "explanation": "Los influencers visuales claves clasifican los factores que conducen una métrica. Un árbol de descomposición rompe una medida en las dimensiones."
+   "explanation": "El objeto visual de factores influyentes clave clasifica los factores que determinan una métrica. Un árbol de descomposición desglosa una medida según dimensiones."
   },
   "DP900-D-074": {
    "stem": "¿Qué dos factores guían la elección del formato de archivo para los datos almacenados? (Elija dos.)",
    "options": [
     "Región de la cuenta de almacenamiento",
-    "¿Cuántos usuarios se registran en",
-    "Si la gente debe leerlo",
+    "Cuántos usuarios inician sesión",
+    "Si las personas deben poder leerlo",
     "Aplicaciones que deben leer los datos"
    ],
-   "explanation": "La elección de formato depende del tipo de datos, las aplicaciones y servicios que lo lean y lo escriben, y si debe ser legible por el ser humano o optimizado para el almacenamiento y procesamiento."
+   "explanation": "La elección del formato depende del tipo de datos, las aplicaciones y servicios que los leen y escriben, y de si deben ser legibles por personas o estar optimizados para almacenamiento y procesamiento."
   },
   "DP900-D-075": {
-   "stem": "Ordena estos recursos del Cosmos DB desde lo más externo hasta lo más interior:",
+   "stem": "Ordena estos recursos de Cosmos DB del más externo al más interno:",
    "options": [
     "Cuenta",
     "Base de datos",
     "Contenedor",
-    "Tema"
+    "Elemento"
    ],
-   "explanation": "Una cuenta tiene bases de datos, una base de datos es un espacio de nombres para contenedores, y un contenedor contiene elementos como documentos, filas o nodos de gráficos."
+   "explanation": "Una cuenta contiene bases de datos, una base de datos es un espacio de nombres para contenedores y un contenedor contiene elementos, como documentos, filas o nodos de grafos."
   },
   "DP900-D-076": {
    "stem": "¿Qué servicio está optimizado para la ingestión de datos de dispositivos IoT?",
@@ -1826,169 +1826,169 @@
   "DP900-D-077": {
    "stem": "¿Por qué se desnormalizarían las tablas analíticas en comparación con la fuente OLTP?",
    "options": [
-    "Para permitir más escritos",
+    "Para permitir más escrituras",
     "Para que las consultas se ejecuten más rápido",
-    "Para guardar espacio de almacenamiento",
-    "Para hacer cumplir las llaves extranjeras"
+    "Para ahorrar espacio de almacenamiento",
+    "Para imponer claves externas"
    ],
-   "explanation": "Los esquemas analíticos a menudo añaden una cierta duplicación para que las consultas necesitan menos ensamblas y se ejecutan más rápido. La normalización, por contraste, se adapta a las escrituras de OLTP."
+   "explanation": "Los esquemas analíticos suelen añadir cierta duplicación para que las consultas necesiten menos combinaciones (joins) y se ejecuten más rápido. En cambio, la normalización es adecuada para escrituras OLTP."
   },
   "DP900-D-078": {
    "stem": "Una tabla tiene 30 filas. ¿Por qué el optimizador de la consulta puede ignorar un índice en ella?",
    "options": [
-    "El índice ha sido reducido",
-    "Los índices sólo funcionan con vistas",
-    "Escaneando la tabla es tan rápido",
-    "Las pequeñas tablas no pueden ser indexadas"
+    "Se ha eliminado el índice",
+    "Los índices solo funcionan con vistas",
+    "Examinar toda la tabla es igual de rápido",
+    "Las tablas pequeñas no pueden tener índices"
    ],
-   "explanation": "Un índice da poco beneficio en una tabla pequeña, por lo que el optimizador puede simplemente escanearlo. Un índice ayuda la mayoría cuando las tablas son grandes y las consultas son selectivas."
+   "explanation": "Un índice aporta poco beneficio en una tabla pequeña, por lo que el optimizador puede examinarla directamente. Un índice ayuda más cuando las tablas son grandes y las consultas son selectivas."
   },
   "DP900-D-079": {
-   "stem": "¿Cuál opción de implementación es la opción actual para Azure Database for PostgreSQL?",
+   "stem": "¿Qué opción de implementación es la opción actual de Azure Database for PostgreSQL?",
    "options": [
-    "servidor único",
-    "Grupo elástica",
+    "Servidor único",
+    "Grupo elástico",
     "Servidor flexible",
-    "Grupo de instalación"
+    "Grupo de instancias"
    ],
    "explanation": "El servidor flexible Azure Database for PostgreSQL está totalmente gestionado y ofrece más control sobre la configuración y el costo."
   },
   "DP900-D-080": {
    "stem": "¿Por qué incluir la clave de partición en una consulta de almacenamiento de tablas?",
    "options": [
-    "Permite unirse",
-    "Se clasifican las filas de resultado por su timetamp",
-    "Se reduce la búsqueda a una partición",
-    "Cierra la tabla"
+    "Permite realizar combinaciones (joins)",
+    "Ordena las filas del resultado por su marca de tiempo",
+    "Limita la búsqueda a una partición",
+    "Bloquea la tabla"
    ],
-   "explanation": "Particiones filas relacionadas grupo. Una consulta que nombre la clave de partición lee sólo esa partición, que reduce I/O."
+   "explanation": "Las particiones agrupan filas relacionadas. Una consulta que especifica la clave de partición lee solo esa partición, lo que reduce las operaciones de E/S."
   },
   "DP900-D-081": {
-   "stem": "Un usuario quiere romper las ventas totales por región, luego almacenar, luego el producto, elegir cada nivel a medida que van. ¿Qué ajuste visual?",
+   "stem": "Un usuario quiere desglosar las ventas totales por región, luego por tienda y después por producto, eligiendo cada nivel sobre la marcha. ¿Qué objeto visual es adecuado?",
    "options": [
-    "Principales influencers",
+    "Factores influyentes clave",
     "Tarjeta",
     "Árbol de descomposición",
-    "Gráfico de piezas"
+    "Gráfico circular"
    ],
-   "explanation": "Un árbol de descomposición permite a los usuarios dividir una medida a través de dimensiones un nivel a la vez, eligiendo el siguiente desglose interactivo."
+   "explanation": "Un árbol de descomposición permite a los usuarios dividir una medida según dimensiones, nivel por nivel, eligiendo de forma interactiva el siguiente desglose."
   },
   "DP900-D-082": {
    "stem": "En un archivo CSV típico, ¿qué contiene la primera línea a menudo?",
    "options": [
-    "Una cuenta de fila",
+    "Un recuento de filas",
     "Un encabezado JSON",
-    "Nombres de campo",
+    "Nombres de campos",
     "Una suma de comprobación"
    ],
-   "explanation": "Un archivo CSV puede comenzar opcionalmente con una fila de encabezados de nombres de campo. Un encabezado JSON describiendo los datos es una característica de Avro, no CSV."
+   "explanation": "Un archivo CSV puede comenzar opcionalmente con una fila de encabezado con nombres de campos. Un encabezado JSON que describe los datos es una característica de Avro, no de CSV."
   },
   "DP900-D-083": {
-   "stem": "¿Qué carga de trabajo es un clásico adecuado para Azure Cosmos DB?",
+   "stem": "¿Qué carga de trabajo es un caso de uso típico de Azure Cosmos DB?",
    "options": [
-    "Una cuota de archivo de Windows",
-    "Informes mensuales sobre la nómina de sueldos",
+    "Un recurso compartido de archivos Windows",
+    "Informes mensuales de nómina",
     "Telemetría de IoT a escala mundial",
-    "Un almacén de esquema estrella para los informes BI"
+    "Un almacén con esquema en estrella para informes de BI"
    ],
-   "explanation": "IoT y telemetría, juegos, tiendas y aplicaciones web o móviles son los casos de uso típico de Cosmos DB. La presentación de informes a gran escala pertenece a una plataforma de análisis."
+   "explanation": "IoT y telemetría, videojuegos, comercio minorista y aplicaciones web o móviles son casos de uso típicos de Cosmos DB. Los informes a gran escala corresponden a plataformas analíticas."
   },
   "DP900-D-084": {
    "stem": "En Fabric, ¿cuál es el catálogo central para encontrar y compartir datos de streaming?",
    "options": [
-    "Centro en tiempo real",
+    "Real-Time hub",
     "Unity Catalog",
     "Mapa de datos de Purview",
     "Lakeflow"
    ],
-   "explanation": "El centro en tiempo real de la Inteligencia en tiempo real de Fabric es un catálogo centralizado para descubrir y compartir datos de transmisión."
+   "explanation": "Real-Time hub de Fabric Real-Time Intelligence es un catálogo centralizado para descubrir y compartir flujos de datos."
   },
   "DP900-D-085": {
-   "stem": "Poner estos pasos de un flujo de análisis de empresas comunes en orden:",
+   "stem": "Ordena estas etapas de un flujo habitual de análisis empresarial:",
    "options": [
-    "Extracto de los datos operacionales de los sistemas de fuentes",
-    "Carga y forma en las tablas de almacén",
-    "Aggreguelo en un modelo semántico",
-    "Quererlo en reportajes y salpicaderos"
+    "Extraer datos operativos de los sistemas de origen",
+    "Cargarlos y transformarlos en tablas del almacén",
+    "Agregarlos en un modelo semántico",
+    "Consultarlos en informes y paneles"
    ],
-   "explanation": "Los datos operativos se extraen y se cargan en el lago o almacén, configurados en tablas, agregados en un modelo semántico, y luego se preguntan para los informes."
+   "explanation": "Los datos operativos se extraen y cargan en el lago o almacén, se transforman en tablas, se agregan en un modelo semántico y luego se consultan para generar informes."
   },
   "DP900-D-086": {
-   "stem": "¿Qué dos declaraciones sobre tablas relacionales son verdaderas? (Elija dos.)",
+   "stem": "¿Qué dos afirmaciones sobre las tablas relacionales son verdaderas? (Elige dos).",
    "options": [
     "Cada columna tiene un tipo de datos",
     "Cada fila tiene las mismas columnas",
-    "Las tablas no pueden referirse a las otras",
-    "Las filas pueden tener cada una de las columnas diferentes"
+    "Las tablas no pueden hacer referencia unas a otras",
+    "Cada fila puede tener columnas diferentes"
    ],
-   "explanation": "Todas las filas de una tabla comparten las mismas columnas, y cada columna tiene valores de un tipo de datos. Las tablas se refieren entre sí a través de las teclas."
+   "explanation": "Todas las filas de una tabla comparten las mismas columnas y cada columna contiene valores de un tipo de datos. Las tablas hacen referencia unas a otras mediante claves."
   },
   "DP900-D-087": {
-   "stem": "Microsoft retiró Azure Database for MariaDB en septiembre de 2025. ¿Qué servicio apunta a los usuarios de MariaDB?",
+   "stem": "Microsoft retiró Azure Database for MariaDB en septiembre de 2025. ¿Qué servicio recomienda a los usuarios de MariaDB?",
    "options": [
     "Azure SQL Managed Instance",
     "Azure Database for PostgreSQL",
     "Azure Database for MySQL",
     "SQL Server en Azure VMs"
    ],
-   "explanation": "Azure Database for MariaDB fue retirado el 19 de septiembre de 2025, y Microsoft dirige sus usuarios al servidor flexible Azure Database for MySQL, el motor más compatible."
+   "explanation": "Azure Database for MariaDB fue retirado el 19 de septiembre de 2025 y Microsoft dirige a los usuarios al servidor flexible de Azure Database for MySQL, el motor compatible más próximo."
   },
   "DP900-D-088": {
-   "stem": "Dentro de una partición de una tabla de almacenamiento de tabla, ¿en qué orden se guardan las filas?",
+   "stem": "Dentro de una partición de una tabla de Table Storage, ¿en qué orden se conservan las filas?",
    "options": [
-    "Orden aleatoria",
-    "Orden de llave de fila",
-    "Orden de Timestamp",
-    "Introducir orden"
+    "Orden aleatorio",
+    "Orden de clave de fila",
+    "Orden de marca de tiempo",
+    "Orden de inserción"
    ],
-   "explanation": "Las filas se almacenan en orden de clave de fila dentro de una partición, lo que hace que las consultas de puntos y las consultas de rango eficiente."
+   "explanation": "Las filas se almacenan por orden de clave de fila dentro de una partición, lo que permite consultas puntuales y por intervalos eficientes."
   },
   "DP900-D-089": {
-   "stem": "¿Qué visual añade un resumen escrito de los datos en oraciones simples a un informe?",
+   "stem": "¿Qué objeto visual añade a un informe un resumen escrito de los datos en frases sencillas?",
    "options": [
     "Mapa",
-    "Divulgación inteligente",
-    "Parcela de ladrillo",
-    "Slicer"
+    "Narración inteligente",
+    "Gráfico de dispersión",
+    "Segmentación de datos"
    ],
-   "explanation": "La narrativa inteligente (Narrativa) visual escribe un resumen de texto de los datos que se muestran en el informe."
+   "explanation": "El objeto visual de narración inteligente (Narrative) genera un resumen de texto de los datos mostrados en el informe."
   },
   "DP900-D-090": {
-   "stem": "¿Los datos estructurados se guardan a menudo en tablas que se refieren entre sí a través de qué?",
+   "stem": "¿Mediante qué suelen relacionarse entre sí las tablas que almacenan datos estructurados?",
    "options": [
-    "Valores clave",
-    "Carriles de archivo",
-    "Inserción",
+    "Valores de clave",
+    "Rutas de archivos",
+    "Representaciones vectoriales (embeddings)",
     "Etiquetas"
    ],
-   "explanation": "Tablas en un modelo relacional se unen entre sí a través de valores clave, por lo que una fila de pedidos puede apuntar a la fila del cliente que pertenece."
+   "explanation": "Las tablas de un modelo relacional se vinculan mediante valores de clave, por lo que una fila de pedidos puede apuntar a la fila del cliente al que pertenece."
   },
   "DP900-D-091": {
-   "stem": "¿Qué disponibilidad SLA ofrece Microsoft una cuenta de Cosmos DB con escritos de multiregión?",
+   "stem": "¿Qué SLA de disponibilidad ofrece Microsoft para una cuenta de Cosmos DB con escrituras en múltiples regiones?",
    "options": [
     "99.999%",
     "99.95%",
     "99.99%",
     "99.9%"
    ],
-   "explanation": "Con multiregión escribe Cosmos DB ofrece una disponibilidad de 99,999% SLA, junto con lecturas y escritos bajo 10 ms en el percentil 99."
+   "explanation": "Con escrituras en múltiples regiones, Cosmos DB ofrece un SLA de disponibilidad del 99,999 %, junto con lecturas y escrituras de menos de 10 ms en el percentil 99."
   },
   "DP900-D-092": {
-   "stem": "¿Por qué es útil Delta Lake para la transmisión en Spark?",
+   "stem": "¿Por qué es útil Delta Lake para el procesamiento de flujos en Spark?",
    "options": [
-    "Elimina la necesidad de cualquier esquema de tabla en absoluto",
-    "Sustituye a Event Hubs",
-    "Almacena datos sólo en memoria",
+    "Elimina por completo la necesidad de un esquema de tabla",
+    "Reemplaza Event Hubs",
+    "Almacena datos solo en memoria",
     "Una tabla puede ser destino de un flujo y origen de un proceso por lotes"
    ],
-   "explanation": "Delta Lake unifica el lote y la transmisión: la misma tabla puede recibir escrituras de streaming y servir lecturas de lote, con la aplicación del esquema y los escritos confiables."
+   "explanation": "Delta Lake unifica el procesamiento por lotes y de flujos: una misma tabla puede recibir escrituras de flujos y atender lecturas por lotes con aplicación del esquema y escrituras fiables."
   },
   "DP900-D-093": {
-   "stem": "Para cada declaración sobre el procesamiento analítico, seleccione Sí si es verdad o No si es falso:",
+   "stem": "Para cada afirmación sobre procesamiento analítico, selecciona Sí si es verdadera o No si es falsa:",
    "rows": [
-    "Antes se llamaba cubo a un modelo OLAP.",
-    "El análisis puede basarse en una instantánea de datos en un momento en el tiempo.",
-    "Los modelos OLAP están optimizados para actualizaciones frecuentes de una sola hoja."
+    "Históricamente, un modelo OLAP se denominaba cubo.",
+    "El análisis puede basarse en una instantánea de los datos en un momento dado.",
+    "Los modelos OLAP están optimizados para actualizaciones frecuentes de una sola fila."
    ],
    "columns": [
     "Sí",
@@ -1997,77 +1997,77 @@
    "explanation": "Los modelos OLAP, antes llamados cubos y ahora generalmente modelos semánticos, agregan los datos de antemano para agilizar las consultas. El análisis se puede realizar sobre una o varias instantáneas. Las actualizaciones frecuentes de una sola fila son características de OLTP."
   },
   "DP900-D-094": {
-   "stem": "¿Qué grupo de estados SQL hacen los administradores de bases de datos principalmente para gestionar permisos?",
+   "stem": "¿Qué grupo de instrucciones SQL usan principalmente los administradores de bases de datos para gestionar permisos?",
    "options": [
-    "Extensiones de las consultas de datos",
-    "Idioma de control de datos",
-    "Idioma de manipulación de datos",
-    "Definición de datos"
+    "Extensiones de consultas de datos",
+    "Lenguaje de control de datos",
+    "Lenguaje de manipulación de datos",
+    "Lenguaje de definición de datos"
    ],
    "explanation": "El lenguaje de control de datos (GRANT, DENY, REVOKE) administra quién puede hacer qué y generalmente es utilizado por los administradores de bases de datos."
   },
   "DP900-D-095": {
-   "stem": "Para cada declaración sobre los servicios de base de datos de código abierto de Azure, seleccione Sí si es verdad o No si es falso:",
+   "stem": "Para cada afirmación sobre los servicios de bases de datos de código abierto de Azure, selecciona Sí si es verdadera o No si es falsa:",
    "rows": [
-    "Azure Database for MySQL puede fallar automáticamente para obtener una alta disponibilidad.",
-    "Azure Database for PostgreSQL admite cada extensión PostgreSQL.",
-    "Ambos servicios te permiten establecer reglas de cortafuegos."
+    "Azure Database for MySQL puede realizar una conmutación por error automática para alta disponibilidad.",
+    "Azure Database for PostgreSQL admite todas las extensiones de PostgreSQL.",
+    "Ambos servicios permiten configurar reglas de firewall."
    ],
    "columns": [
     "Sí",
     "No"
    ],
-   "explanation": "Los servicios ofrecen una alta disponibilidad con reglas automáticas de failover y firewall, pero sólo hay disponible un conjunto de extensiones PostgreSQL compatibles."
+   "explanation": "Los servicios ofrecen alta disponibilidad con conmutación por error automática y reglas de firewall, pero solo está disponible un conjunto de extensiones de PostgreSQL compatibles."
   },
   "DP900-D-096": {
-   "stem": "¿Qué método de inicio de sesión recomienda Microsoft para acceder a datos de bloque?",
+   "stem": "¿Qué método de inicio de sesión recomienda Microsoft para acceder a datos de blobs?",
    "options": [
     "Claves de cuenta compartidas",
-    "Un archivo de contraseña compartido",
-    "Acceso anónimo público leído para contenedores",
+    "Un archivo de contraseñas compartido",
+    "Acceso público anónimo de lectura para contenedores",
     "Microsoft Entra ID con Azure RBAC"
    ],
-   "explanation": "Microsoft Entra ID con control de acceso basado en el rol Azure es la forma recomendada para autorizar el acceso a datos bloqueados."
+   "explanation": "Microsoft Entra ID con control de acceso basado en roles de Azure es la forma recomendada de autorizar el acceso a datos de blobs."
   },
   "DP900-D-097": {
    "stem": "¿Qué dos cosas puedes hacer en el servicio Power BI? (Elija dos.)",
    "options": [
-    "Compartir tableros de datos y aplicaciones",
-    "Actualizaciones de datos programados",
-    "Patch el motor SQL Server",
-    "Editar los niveles de almacenamiento OneLake"
+    "Compartir paneles y aplicaciones",
+    "Programar actualizaciones de datos",
+    "Aplicar parches al motor de SQL Server",
+    "Editar niveles de almacenamiento de OneLake"
    ],
    "explanation": "El servicio Power BI es el lado de la nube de Power BI: comparte informes, paneles y aplicaciones y programa actualizaciones de datos."
   },
   "DP900-D-098": {
-   "stem": "Un ingeniero de datos necesita una tienda escalable para archivos de análisis con carpetas y permisos de archivo. ¿Qué servicio se ajusta?",
+   "stem": "Un ingeniero de datos necesita un almacén escalable para archivos analíticos con carpetas y permisos de archivos. ¿Qué servicio es adecuado?",
    "options": [
     "Azure Files en HDD",
     "Data Lake Storage Gen2",
     "Azure Table Storage",
     "Azure SQL Database"
    ],
-   "explanation": "Azure Data Lake Storage Gen2 añade un espacio de nombres jerárquicos con operaciones de carpetas y ACLs de estilo POSIX a Blob Storage, que se adapta a los lagos de datos."
+   "explanation": "Azure Data Lake Storage Gen2 agrega a Blob Storage un espacio de nombres jerárquico con operaciones sobre carpetas y ACL de tipo POSIX, lo que resulta adecuado para lagos de datos."
   },
   "DP900-D-099": {
    "stem": "¿Qué dos ajustes se definen en un contenedor de Cosmos DB? (Elija dos.)",
    "options": [
-    "Cuenta API",
-    "Indización de la política",
-    "Regiones contables",
+    "API de la cuenta",
+    "Política de indexación",
+    "Regiones de la cuenta",
     "Clave de partición"
    ],
-   "explanation": "La clave de partición, rendimiento, política de indexación y tiempo opcional para vivir se establecen en el contenedor. La API y las regiones pertenecen a la cuenta."
+   "explanation": "La clave de partición, la capacidad de procesamiento, la política de indexación y el tiempo de vida opcional se configuran en el contenedor. La API y las regiones corresponden a la cuenta."
   },
   "DP900-D-100": {
-   "stem": "¿Qué servicio Azure es un servicio de análisis de datos de gran tamaño independiente para datos de registro y telemetría con un timetamp?",
+   "stem": "¿Qué servicio independiente de Azure analiza macrodatos de registros y telemetría con marca de tiempo?",
    "options": [
     "Azure SQL Database",
     "Azure Data Factory",
     "Azure Table Storage",
     "Azure Data Explorer"
    ],
-   "explanation": "Azure Data Explorer ofrece consultas de alto rendimiento sobre datos de registro y telemetría, donde los registros tienen un atributo de timetamp."
+   "explanation": "Azure Data Explorer ofrece consultas de alto rendimiento sobre datos de registros y telemetría, cuyos registros tienen un atributo de marca de tiempo."
   }
  },
  "stimuli": {}

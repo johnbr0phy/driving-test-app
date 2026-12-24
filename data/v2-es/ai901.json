@@ -1091,204 +1091,204 @@
    "explanation": "En instrucciones de chat, el mensaje del sistema contiene instrucciones, el mensaje del usuario contiene lo que pregunta la persona y los mensajes del asistente contienen respuestas del modelo."
   },
   "AI901-D-001": {
-   "stem": "¿Qué hace que la IA generativa sea diferente de un modelo que sólo clasifica la entrada?",
+   "stem": "¿Qué diferencia a la IA generativa de un modelo que solo clasifica entradas?",
    "options": [
-    "Sólo puede responder preguntas sobre sus datos de entrenamiento",
-    "Necesita ejemplos etiquetados en cada momento",
-    "Etiqueta la entrada con categorías que aprendió en la formación",
-    "Crea nuevo contenido: texto, imágenes o código"
+    "Solo puede responder preguntas sobre sus datos de entrenamiento",
+    "Necesita ejemplos etiquetados en cada instrucción",
+    "Etiqueta entradas con categorías aprendidas durante el entrenamiento",
+    "Crea contenido nuevo: texto, imágenes o código"
    ],
-   "explanation": "Generative AI produce nuevo contenido en respuesta a un instrucción. Un modelo de clasificación asigna entrada a uno de un conjunto de etiquetas conocidas."
+   "explanation": "La IA generativa produce contenido nuevo en respuesta a una instrucción. Un modelo de clasificación asigna entradas a una etiqueta de un conjunto de etiquetas conocidas."
   },
   "AI901-D-002": {
-   "stem": "Un equipo que construye un agente quiere que llame a las características de Azure Language como herramientas. ¿Qué ofrece Azure Language para esto?",
+   "stem": "Un equipo que crea un agente quiere que este llame a funciones de Azure Language como herramientas. ¿Qué ofrece Azure Language para ello?",
    "options": [
     "Proyecto de voz de Speech Studio",
-    "Contenido Entender el analizador preconstruido",
-    "Despliegue global de lotes",
-    "Azure Language Servidor MCP"
+    "Analizador preconfigurado de Content Understanding",
+    "Implementación Global Batch",
+    "Servidor MCP de Azure Language"
    ],
-   "explanation": "Las funciones de Azure Language están disponibles como herramientas en el servidor MCP de Azure Language, de forma remota mediante Foundry Tool Catalog o mediante un servidor local."
+   "explanation": "Las capacidades de Azure Language están disponibles como herramientas en el servidor MCP de Azure Language, de manera remota mediante Foundry Tool Catalog o como servidor local."
   },
   "AI901-D-003": {
-   "stem": "¿Cuál de estos es uno de los seis principios de IA responsables de Microsoft?",
+   "stem": "¿Cuál de estos es uno de los seis principios de IA responsable de Microsoft?",
    "options": [
     "Rentabilidad",
     "Confiabilidad y seguridad",
     "Escalabilidad",
-    "Explicabilidad a la demanda"
+    "Explicabilidad a petición"
    ],
-   "explanation": "Los seis principios son la equidad, la fiabilidad y la seguridad, la privacidad y la seguridad, la inclusión, la transparencia y la rendición de cuentas. La ganancia y la escala son objetivos empresariales, no responsables principios de IA."
+   "explanation": "Los seis principios son equidad, confiabilidad y seguridad, privacidad y seguridad, inclusión, transparencia y responsabilidad. La rentabilidad y la escala son objetivos empresariales, no principios de IA responsable."
   },
   "AI901-D-004": {
-   "stem": "Una ciudad quiere una aplicación que advierte a los conductores cuando una cámara ve a un peatón en el cruce. ¿Cuál es la carga de trabajo de AI?",
+   "stem": "Una ciudad quiere una aplicación que advierta a los conductores cuando una cámara detecte a un peatón en el paso de peatones. ¿Qué carga de trabajo de IA es esta?",
    "options": [
-    "Visión artificial",
-    "SUMEN DE SUMEN DE SUS",
+    "Visión por computadora",
+    "Síntesis de voz",
     "Análisis de texto",
-    "Reconocimiento de discursos"
+    "Reconocimiento de voz"
    ],
-   "explanation": "Detectar personas en imágenes de cámara es una tarea de visión de ordenador, específicamente de detección de objetos."
+   "explanation": "Detectar personas en imágenes de cámara es una tarea de visión por computadora, concretamente de detección de objetos."
   },
   "AI901-D-005": {
-   "stem": "Un instrucción pide al modelo que clasificar una revisión sin ejemplos dados. ¿Cómo se llama esto?",
+   "stem": "Una instrucción pide al modelo clasificar una reseña sin proporcionar ejemplos. ¿Cómo se denomina esto?",
    "options": [
     "Generación aumentada por recuperación",
-    "Instrucciones sin ejemplos (zero-shot)",
+    "Instrucción sin ejemplos (zero-shot)",
     "Ajuste fino",
-    "Pocos disparos"
+    "Instrucción con pocos ejemplos (few-shot)"
    ],
-   "explanation": "Un instrucción sin ejemplos es cero-shot. Añadiendo uno o más ejemplos de entrada y salida lo hace una-shot o unas pocas-shot."
+   "explanation": "Una instrucción sin ejemplos es zero-shot. Agregar uno o varios ejemplos de entrada y salida la convierte en one-shot o few-shot."
   },
   "AI901-D-006": {
    "stem": "¿Qué es un agente en Microsoft Foundry?",
    "options": [
-    "Una plantilla de instrucción guardada que llena las variables de usuario",
-    "Un modelo de despliegue con un mensaje de sistema fijo y sin herramientas",
-    "Un flujo de trabajo con pasos fijos que siempre se ejecutan en el mismo orden",
-    "Un modelo emparejado con instrucciones y herramientas que pueden razonar y actuar"
+    "Una plantilla de instrucciones guardada que rellena variables de usuario",
+    "Una implementación de modelo con un mensaje del sistema fijo y sin herramientas",
+    "Un flujo de pasos fijos que siempre se ejecuta en el mismo orden",
+    "Un modelo combinado con instrucciones y herramientas capaz de razonar y actuar"
    ],
-   "explanation": "Microsoft describe a un agente como un modelo emparejado con instrucciones y herramientas que pueden razonar sobre una solicitud y tomar acción."
+   "explanation": "Microsoft describe un agente como un modelo combinado con instrucciones y herramientas que puede razonar sobre una solicitud y tomar medidas."
   },
   "AI901-D-007": {
-   "stem": "¿Qué formatos de imagen se pueden enviar a un modelo de chat habilitado para la visión?",
+   "stem": "¿Qué formatos de imagen pueden enviarse a un modelo de chat con capacidades de visión?",
    "options": [
-    "JPEG y PNG sólo",
-    "JPEG, PNG y GIF animado (todos los marcos)",
-    "JPEG, PNG, GIF (primer marco únicamente) y WEBP",
+    "Solo JPEG y PNG",
+    "JPEG, PNG y GIF animado (todos los fotogramas)",
+    "JPEG, PNG, GIF (solo primer fotograma) y WEBP",
     "JPEG, PNG, BMP y TIFF"
    ],
-   "explanation": "Los formatos de imagen soportados incluyen JPEG, PNG, GIF, de los cuales sólo se utiliza el primer marco, y WEBP."
+   "explanation": "Los formatos de imagen admitidos incluyen JPEG, PNG, GIF, del que solo se utiliza el primer fotograma, y WEBP."
   },
   "AI901-D-008": {
-   "stem": "¿En qué convierte Azure Content Understanding de Foundry Tools el contenido no estructurado?",
+   "stem": "¿En qué convierte el contenido no estructurado Azure Content Understanding en Foundry Tools?",
    "options": [
-    "Un modelo de estudio fino para cada tipo de documento",
+    "Un modelo ajustado para cada tipo de documento",
     "Una copia traducida de cada archivo",
-    "Salida en un formato definido por el usuario, como un esquema de campo",
-    "Un índice de vectores que el servicio te acoge"
+    "Una salida en un formato definido por el usuario, como un esquema de campos",
+    "Un índice vectorial de búsqueda que el servicio aloja por ti"
    ],
-   "explanation": "Content Understanding utiliza la IA generativa para procesar documentos, imágenes, vídeos y audio en un formato de salida definido por el usuario que puede utilizar en automatización y analítica."
+   "explanation": "Content Understanding utiliza IA generativa para procesar documentos, imágenes, videos y audio en un formato de salida definido por el usuario que puede utilizarse para automatización y análisis."
   },
   "AI901-D-009": {
-   "stem": "¿Por qué una aplicación puede convertir documentos en embeddings?",
+   "stem": "¿Por qué una aplicación convertiría documentos en representaciones vectoriales (embeddings)?",
    "options": [
     "Para comprimir los documentos en un archivo más pequeño",
-    "Para eliminar los datos personales de los documentos",
-    "Para encontrar documentos con significado similar a la pregunta de un usuario",
-    "Para traducir los documentos a otro idioma antes de que se almacenen"
+    "Para eliminar datos personales de los documentos",
+    "Para encontrar documentos con significado similar al de una pregunta del usuario",
+    "Para traducir los documentos a otro idioma antes de almacenarlos"
    ],
-   "explanation": "Las incrustaciones representan el texto como vectores de números para que el texto con significado similar se sitúe unido. Comparando vectores encuentra los pasajes más relevantes para una pregunta."
+   "explanation": "Las representaciones vectoriales representan texto como vectores de números, de modo que los textos con significados similares están próximos entre sí. Comparar vectores permite encontrar los fragmentos más relevantes para una pregunta."
   },
   "AI901-D-010": {
-   "stem": "Un bufete de abogados debe realizar análisis de idiomas y sentimientos en los locales para el cumplimiento. ¿Qué hace posible esto?",
+   "stem": "Un bufete de abogados debe ejecutar detección de idioma y análisis de sentimiento en sus propias instalaciones por motivos de cumplimiento. ¿Qué lo permite?",
    "options": [
-    "Foundry patio de juegos",
-    "Un texto para hablar avatar",
-    "Implementaciones de normas globales en una región de la UE",
-    "contenedores Azure Language Docker"
+    "Entorno de pruebas de Foundry",
+    "Un avatar de texto a voz",
+    "Implementaciones Global Standard en una región de la UE",
+    "Contenedores Docker de Azure Language"
    ],
-   "explanation": "Azure Language ofrece contenedores Docker para características tales como análisis de sentimientos, detección de idiomas, extracción de frases clave y resummarización, por lo que el procesamiento puede mantenerse cerca de los datos."
+   "explanation": "Azure Language ofrece contenedores Docker para funciones como análisis de sentimiento, detección de idioma, extracción de frases clave y resumen, de modo que el procesamiento puede permanecer cerca de los datos."
   },
   "AI901-D-011": {
-   "stem": "Un modelo de reconocimiento facial tiene una tasa de error mucho mayor para las personas con tonos de piel más oscuros. ¿Cuál principio es principalmente un fracaso?",
+   "stem": "Un modelo de reconocimiento facial tiene una tasa de errores mucho mayor en personas con tonos de piel más oscuros. ¿Qué principio se incumple principalmente?",
    "options": [
-    "Rendición de cuentas",
+    "Responsabilidad",
     "Transparencia",
     "Equidad",
     "Privacidad y seguridad"
    ],
-   "explanation": "Cuando la calidad del servicio de un sistema difiere en grupos demográficos, afecta de manera diferente a grupos similares, lo que es un daño de equidad. Medir las tasas de error por grupo es cómo los equipos lo encuentran."
+   "explanation": "Cuando la calidad del servicio de un sistema difiere entre grupos demográficos, afecta de forma diferente a grupos similares, lo cual es un perjuicio para la equidad. Medir las tasas de error por grupo permite a los equipos detectar ese problema."
   },
   "AI901-D-012": {
-   "stem": "Un hotel quiere detectar cuándo un huésped elogia la piscina pero se queja del desayuno en una misma reseña. ¿Qué función permite distinguir estos detalles más allá del sentimiento general?",
+   "stem": "Un hotel quiere saber que los huéspedes elogiaron la piscina pero se quejaron del desayuno en la misma reseña. ¿Qué función va más allá del sentimiento global para lograrlo?",
    "options": [
-    "Entidades que vinculan",
-    "Minería de opinión",
+    "Vinculación de entidades",
+    "Minería de opiniones",
     "Extracción de frases clave",
-    "Detección de idiomas"
+    "Detección de idioma"
    ],
-   "explanation": "La minería de opiniones forma parte del análisis de sentimientos y vincula opiniones positivas o negativas con aspectos concretos mencionados en el texto, como la piscina o el desayuno."
+   "explanation": "La minería de opiniones, parte del análisis de sentimiento, vincula opiniones positivas o negativas a aspectos específicos del texto, como la piscina o el desayuno."
   },
   "AI901-D-013": {
-   "stem": "¿Qué instrucciones sigue el consejo de Microsoft para ser específico en un instrucción?",
+   "stem": "¿Qué instrucción sigue el consejo de Microsoft de ser específico?",
    "options": [
-    "Escribe algo sobre este correo electrónico para un administrador",
-    "Dime lo que dice este email de una manera útil",
-    "Summarize este email",
-    "Resumir este correo electrónico en tres puntos de bala para un gerente"
+    "Escribe algo sobre este correo para un gerente",
+    "Dime de qué trata este correo de forma útil",
+    "Resume este correo",
+    "Resume este correo en tres viñetas para un gerente"
    ],
-   "explanation": "Las mejores prácticas de Microsoft comienzan siendo específicas y dejando poco a la interpretación. Nombrar el formato, la longitud y el público hace eso."
+   "explanation": "Las prácticas recomendadas de Microsoft comienzan por ser específico y dejar poco margen a la interpretación. Precisar el formato, la longitud y el público consigue esto."
   },
   "AI901-D-014": {
-   "stem": "En la muestra Python, ¿qué clase mantiene el modelo y las instrucciones transmitidas a create_version?",
+   "stem": "En el ejemplo de Python, ¿qué clase contiene el modelo y las instrucciones que se pasan a create_version?",
    "options": [
     "PromptAgentDefinition",
     "DefaultAzureCredential",
     "DeploymentSku",
     "ConversationClient"
    ],
-   "explanation": "El ejemplo usa la llamada project.agents.create_version(agent_name=..., definition=PromptAgentDefinition(model=..., instructions=...))."
+   "explanation": "El ejemplo llama a project.agents.create_version(agent_name=..., definition=PromptAgentDefinition(model=..., instructions=...))."
   },
   "AI901-D-015": {
-   "stem": "¿Qué hace el ajuste de detalle automático para una imagen en una solicitud de visión?",
+   "stem": "¿Qué hace la configuración auto de detail para una imagen en una solicitud de visión?",
    "options": [
-    "El modelo siempre procesa la imagen en la resolución más alta",
-    "La imagen se salta si es grande",
-    "La imagen se convierte en una capción primero",
-    "El modelo elige bajo o alto basado en el tamaño de la imagen"
+    "El modelo siempre procesa la imagen a la resolución más alta",
+    "La imagen se omite si es grande",
+    "Primero se convierte la imagen en una descripción textual",
+    "El modelo elige low o high según el tamaño de la imagen"
    ],
-   "explanation": "Auto es el predeterminado: el modelo decide entre bajo y alto basado en el tamaño de la imagen de entrada."
+   "explanation": "Auto es el valor predeterminado: el modelo decide entre low y high en función del tamaño de la imagen de entrada."
   },
   "AI901-D-016": {
-   "stem": "¿Para qué tipo de contenido contiene el Entendimiento de Contenidos el método Extract, que devuelve valores exactamente como aparecen?",
+   "stem": "¿Para qué tipo de contenido admite Content Understanding el método Extract, que devuelve los valores tal como aparecen?",
    "options": [
     "Documentos",
-    "Vídeo",
-    "Cada tipo de contenido igual",
+    "Video",
+    "Todos los tipos de contenido por igual",
     "Audio"
    ],
-   "explanation": "El método Extract es compatible únicamente para documentos. Para audio y vídeo, los campos se producen con Classify o Generate."
+   "explanation": "El método Extract solo es compatible con documentos. Para audio y video, los campos se generan mediante Classify o Generate."
   },
   "AI901-D-017": {
-   "stem": "Una empresa tiene tráfico estable y de alto volumen y necesita baja varianza de latencia. ¿Qué tipo de implementación encaja?",
+   "stem": "Una empresa tiene tráfico constante de gran volumen y necesita baja variación de latencia. ¿Qué tipo de implementación encaja?",
    "options": [
-    "Disposición, con unidades de computación reservadas",
-    "Desarrollador, con una vida de 24 horas",
-    "Estándar, con facturación por pago y servicio de la mejor calidad",
-    "Batch, con un objetivo de 24 horas"
+    "Provisioned, con unidades de rendimiento reservadas",
+    "Developer, con una duración de 24 horas",
+    "Standard, con facturación por token y servicio de mejor esfuerzo",
+    "Batch, con objetivo de 24 horas"
    ],
-   "explanation": "Capacidad de procesamiento de reservas para despliegues previstos en unidades de rendimiento suministradas (PTU), lo que da una velocidad predecible y una menor diferencia de latencia. Los tipos estándar son el mejor esfuerzo y el tráfico de la explosión."
+   "explanation": "Las implementaciones Provisioned reservan capacidad de procesamiento en unidades de rendimiento aprovisionadas (PTU), lo que ofrece rendimiento predecible y menor variación de latencia. Los tipos Standard son de mejor esfuerzo y convienen al tráfico con picos."
   },
   "AI901-D-018": {
-   "stem": "Un archivo de correo de voz grabado debe ser transcrito rápidamente, no en un trabajo nocturno. ¿Qué opción se ajusta mejor al audio pregrabado?",
+   "stem": "Se debe transcribir rápidamente un archivo grabado de buzón de voz, no en un trabajo nocturno. ¿Qué opción encaja mejor con audio pregrabado?",
    "options": [
     "Voz personalizada",
-    "transcripción rápida",
-    "SUMEN DE SUMEN DE SUS",
-    "transcripción en tiempo real de un flujo"
+    "Transcripción rápida",
+    "Síntesis de voz",
+    "Transcripción en tiempo real de un flujo de audio"
    ],
-   "explanation": "La transcripción rápida es para archivos de audio pregrabados y devuelve los resultados rápidamente. Batch se adapta a grandes volúmenes asincrónicos, y trajes en tiempo real streaming audio."
+   "explanation": "La transcripción rápida sirve para archivos de audio pregrabado y devuelve resultados rápidamente. La transcripción por lotes es adecuada para grandes volúmenes asincrónicos y la transcripción en tiempo real para flujos de audio."
   },
   "AI901-D-019": {
-   "stem": "Los propietarios de un modelo de crédito quieren ver qué características de entrada más afectan sus decisiones en general y para un solicitante. ¿Qué principio apoya este tipo de interpretación modelo?",
+   "stem": "Los propietarios de un modelo de crédito quieren ver qué características de entrada tienen mayor influencia en las decisiones en general y para un solicitante particular. ¿Qué principio respalda esta interpretabilidad del modelo?",
    "options": [
     "Confiabilidad y seguridad",
     "Equidad",
     "Inclusión",
     "Transparencia"
    ],
-   "explanation": "La interpretabilidad, la explicación de las predicciones globales e individuales, es una parte clave de la transparencia. Ayuda a la gente a entender cómo y por qué el sistema se comporta como lo hace."
+   "explanation": "La interpretabilidad, que consiste en explicar predicciones globales e individuales, es un componente clave de la transparencia. Ayuda a comprender cómo y por qué el sistema se comporta como lo hace."
   },
   "AI901-D-020": {
-   "stem": "Una aplicación ve la palabra \"Mercury\" y necesita saber si significa el planeta o el elemento, con un enlace a una página de referencia. ¿Qué característica hace esto?",
+   "stem": "Una aplicación encuentra la palabra «Mercury» y necesita saber si se refiere al planeta o al elemento químico, con un enlace a una página de referencia. ¿Qué función realiza esto?",
    "options": [
     "Extracción de frases clave",
-    "Detección de idiomas",
-    "Análisis de las tensiones",
-    "Entidades que vinculan"
+    "Detección de idioma",
+    "Análisis de sentimiento",
+    "Vinculación de entidades"
    ],
-   "explanation": "La Entidad que vincula desambigua una entidad encontrada en texto y la vincula a una referencia conocida, que en Azure Language es una página de Wikipedia."
+   "explanation": "La vinculación de entidades desambigua una entidad localizada en el texto y la vincula a una referencia conocida, que en Azure Language es una página de Wikipedia."
   },
   "AI901-D-021": {
    "stem": "¿Por qué un instrucción podría pedir al modelo que cite qué pasaje fuente soporta cada declaración?",

@@ -288,7 +288,7 @@
   },
   "AWS-T1-029": {
    "stem": "Una empresa quiere reducir los costos de Amazon EC2 mediante instancias de spot. ¿Qué cargas de trabajo son adecuadas? (Elige dos opciones).",
-   "explanation": "Las instancias de spot se pueden recuperar con un aviso de dos minutos. Son adecuadas para tareas flexibles que toleran interrupciones, como renderizados por lotes y procesos de compilación sin estado. Un trabajo largo que no guarda puntos de control parece un trabajo por lotes económico, pero una interrupción descarta todo su progreso. Las bases de datos y los servicios de pagos necesitan capacidad estable.",
+   "explanation": "AWS puede recuperar las instancias de spot con un aviso de dos minutos. Son adecuadas para tareas flexibles que toleran interrupciones, como renderizados por lotes y procesos de compilación sin estado. Un trabajo largo que no guarda puntos de control parece un trabajo por lotes económico, pero una interrupción descarta todo su progreso. Las bases de datos y los servicios de pagos necesitan capacidad estable.",
    "options": [
     "Trabajos por lotes de renderizado de imágenes",
     "Base de datos principal de producción",
@@ -380,8 +380,8 @@
    ]
   },
   "AWS-T1-038": {
-   "stem": "Una empresa de videojuegos en línea ejecuta una aplicación basada en UDP y quiere direcciones IP estáticas que dirijan a sus jugadores por la red global de AWS hasta el punto de conexión regional con mejor estado. ¿Qué servicio encaja mejor?",
-   "explanation": "Global Accelerator proporciona dos direcciones IP estáticas anycast y envía el tráfico TCP o UDP por la red troncal de AWS hasta el punto de conexión saludable óptimo. CloudFront está diseñado para almacenar contenido HTTP en caché, no para tráfico de videojuegos no HTTP con direcciones IP estáticas.",
+   "stem": "Una empresa de videojuegos en línea ejecuta una aplicación basada en UDP y quiere direcciones IP estáticas que dirijan a sus jugadores por la red global de AWS hasta el punto de conexión regional en buen estado más adecuado. ¿Qué servicio encaja mejor?",
+   "explanation": "Global Accelerator proporciona dos direcciones IP estáticas anycast y envía el tráfico TCP o UDP por la red troncal de AWS hasta el punto de conexión óptimo que esté en buen estado. CloudFront está diseñado para almacenar contenido HTTP en caché, no para tráfico de videojuegos no HTTP con direcciones IP estáticas.",
    "options": [
     "Amazon CloudFront",
     "Network Load Balancer en una región",
@@ -978,7 +978,7 @@
   },
   "AWS-T2-032": {
    "stem": "La base de datos relacional de una aplicación está sobrecargada por consultas de lectura idénticas que se repiten. La empresa quiere conservar en memoria los resultados de acceso frecuente para responder en microsegundos. ¿Qué servicio debe agregar?",
-   "explanation": "ElastiCache proporciona almacenamiento en caché administrado en memoria con Redis OSS, Valkey o Memcached, lo que descarga las lecturas repetidas de la base de datos. CloudFront almacena contenido web en caché en ubicaciones de borde, no resultados de consultas a bases de datos dentro de la capa de aplicación.",
+   "explanation": "ElastiCache proporciona almacenamiento en caché administrado en memoria con Redis OSS, Valkey o Memcached, lo que reduce la carga de la base de datos al evitar lecturas repetidas. CloudFront almacena contenido web en caché en ubicaciones de borde, no resultados de consultas a bases de datos dentro de la capa de aplicación.",
    "options": [
     "Amazon ElastiCache",
     "Amazon Redshift",
@@ -1128,7 +1128,7 @@
   },
   "AWS-T2-047": {
    "stem": "Una empresa planea realizar una prueba de penetración en sus propias instancias EC2. ¿Qué exige la política de pruebas de penetración de AWS?",
-   "explanation": "AWS permite a sus clientes efectuar pruebas de penetración en una lista de servicios autorizados, que incluye EC2, sin aprobación previa. Las actividades prohibidas, como la saturación de denegación de servicio, siguen sin estar permitidas.",
+   "explanation": "AWS permite a sus clientes efectuar pruebas de penetración en una lista de servicios autorizados, que incluye EC2, sin aprobación previa. Las actividades prohibidas, como la inundación de tráfico para provocar una denegación de servicio, siguen sin estar permitidas.",
    "options": [
     "No se requiere aprobación previa para los servicios permitidos",
     "Obtener antes una aprobación por escrito de AWS Support",
@@ -1209,7 +1209,7 @@
    ]
   },
   "AWS-T2-055": {
-   "stem": "Una empresa de medios de transmisión quiere almacenar videos e imágenes en caché en ubicaciones de borde de todo el mundo para entregarlos a espectadores con baja latencia. ¿Qué servicio satisface esta necesidad?",
+   "stem": "Una empresa de contenido multimedia en streaming quiere almacenar videos e imágenes en caché en ubicaciones de borde de todo el mundo para entregarlos a espectadores con baja latencia. ¿Qué servicio satisface esta necesidad?",
    "explanation": "CloudFront es una red de entrega de contenido que almacena contenido en caché en ubicaciones de borde próximas a los espectadores. Global Accelerator también utiliza la red de borde de AWS, pero enruta tráfico TCP y UDP hacia puntos de conexión y no guarda contenido en caché.",
    "options": [
     "AWS Global Accelerator",

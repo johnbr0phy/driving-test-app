@@ -109,7 +109,7 @@
   "optionB": "3 distintos, 2 únicos",
   "optionC": "2 distintos, 3 únicos",
   "optionD": "3 distintos, 1 único",
-  "explanation": "Distintos cuenta los diferentes valores (A, B, C hace 3). Único cuenta valores que aparecen sólo una vez (B y C hace 2)."
+  "explanation": "Distintos cuenta los valores diferentes (A, B y C son 3). Únicos cuenta los valores que aparecen una sola vez (B y C son 2)."
  },
  "PL300-GET-015": {
   "question": "En Power Query, ¿qué efecto tiene un error a nivel de paso?",
@@ -202,7 +202,7 @@
  "PL300-TRN-002": {
   "question": "¿Por qué una columna Power Query del tipo Número Decimal muestra diferencias de precisión menores?",
   "optionA": "Se han fijado cuatro dígitos después del punto",
-  "optionB": "Punto de flotación con 15 dígitos de precisión",
+  "optionB": "Punto flotante con 15 dígitos de precisión",
   "optionC": "Los valores se mantienen como cadenas de texto",
   "optionD": "Redondeo al número entero más cercano",
   "explanation": "El número decimal es un tipo de punto flotante con 15 dígitos de precisión, por lo que algunos decimales muestran diferencias de precisión menores. El número decimal fijo es el tipo preciso."
@@ -232,7 +232,7 @@
   "explanation": "Una columna Date/Time/Timezone se convierte a Date/Time cuando se carga en el modelo."
  },
  "PL300-TRN-006": {
-  "question": "Una columna de Power Query tipo Duración carga en el modelo Power BI. ¿Qué tipo se convierte?",
+  "question": "Una columna de Power Query de tipo Duración se carga en el modelo de Power BI. ¿En qué tipo se convierte?",
   "optionA": "Texto",
   "optionB": "Número decimal",
   "optionC": "Número entero",
@@ -389,7 +389,7 @@
   "optionB": "Columnas de nombre y valor",
   "optionC": "Columnas clave y datos",
   "optionD": "Column1 y Column2",
-  "explanation": "Las columnas unpivot convierten las columnas seleccionadas en dos columnas llamadas Attribute y Value."
+  "explanation": "Anular dinamización de columnas convierte las columnas seleccionadas en dos columnas denominadas Attribute y Value."
  },
  "PL300-TRN-026": {
   "question": "Un origen añade una nueva columna de mes cada mes. ¿Qué comando de Power Query sigue anulando la dinamización de las nuevas columnas en cada actualización?",
@@ -436,7 +436,7 @@
   "optionA": "Tabla de dimensión separada para cada",
   "optionB": "Anular su dinamización en una columna",
   "optionC": "Una dimensión de indicadores (junk dimension) para los tres",
-  "optionD": "Retire de ellos del modelo",
+  "optionD": "Quitarlos del modelo",
   "explanation": "Una dimensión de indicadores (junk dimension) combina muchos atributos de cardinalidad baja, como el estado del pedido y de la entrega, en una sola tabla de dimensión."
  },
  "PL300-TRN-032": {
@@ -452,7 +452,7 @@
   "optionA": "Falla toda la actualización de datos",
   "optionB": "Se descartan los duplicados sin aviso",
   "optionC": "La relación se convierte en muchos a muchos",
-  "optionD": "Sólo que tabla no se puede refrescar",
+  "optionD": "Solo esa tabla no se actualiza",
   "explanation": "Si una actualización carga valores duplicados en la columna del lado uno de una relación, falla toda la actualización de datos, no solo esa tabla."
  },
  "PL300-MOD-002": {
@@ -584,7 +584,7 @@
   "explanation": "Una columna Date/Time puede marcar una tabla de fechas, pero solo cuando todas las filas tienen la misma hora, además de fechas únicas, contiguas y sin valores en blanco."
  },
  "PL300-MOD-018": {
-  "question": "Marcas una tabla como tabla de fecha. ¿Qué pasa con las imágenes construidas en la jerarquía de fecha/hora de la columna de fecha de esa tabla?",
+  "question": "Marcas una tabla como tabla de fechas. ¿Qué ocurre con las visualizaciones creadas a partir de la jerarquía de fecha/hora automática de la columna de fecha de esa tabla?",
   "optionA": "Se cambian a la tabla marcada",
   "optionB": "Ya no funcionan correctamente",
   "optionC": "Ellos siguen trabajando sin cambios",
@@ -645,7 +645,7 @@
   "optionB": "Ejecución de su consulta DAX en el motor",
   "optionC": "Dibujo de la imagen en la pantalla",
   "optionD": "Esperando a SQL desde una fuente DirectQuery",
-  "explanation": "La otra duración es tiempo que un visual gasta preparando consultas o esperando que otros visuales terminen."
+  "explanation": "La duración Otros (Other) es el tiempo que una visualización pasa preparando consultas o esperando a que terminen otras visualizaciones."
  },
  "PL300-MOD-026": {
   "question": "Varios visuales se cargan a la vez, y uno espera que los otros terminen. ¿Qué duración Performance Analyzer crece?",
@@ -797,7 +797,7 @@
   "optionB": "\"6/1\"",
   "optionC": "\"12/31\"",
   "optionD": "\"6/30\"",
-  "explanation": "El ejercicio económico termina el 30 de junio. TOTALYTD acepta una cadena de fecha en el cliente locale, por lo que \"6/30\" trabaja para US Inglés."
+  "explanation": "El año fiscal termina el 30 de junio. TOTALYTD acepta una cadena de fecha en la configuración regional del cliente, por lo que \"6/30\" funciona en inglés de EE. UU."
  },
  "PL300-DAX-017": {
   "question": "¿Qué expresión DAX desplaza las fechas del contexto un año hacia atrás?",
@@ -828,8 +828,8 @@
   "optionA": "Diálogo de medida rápida solamente",
   "optionB": "Performance Analyzer",
   "optionC": "Editor de Power Query",
-  "optionD": "Fórmula bar",
-  "explanation": "Una medida rápida generada DAX aparece en la barra de fórmulas, donde se puede editar."
+  "optionD": "Barra de fórmulas",
+  "explanation": "El DAX generado por una medida rápida aparece en la barra de fórmulas, donde se puede editar."
  },
  "PL300-DAX-021": {
   "question": "Un modelo tiene un grupo de cálculo. ¿Qué configuración del modelo debe estar activada?",
@@ -947,7 +947,7 @@
   "question": "¿Qué visuales Power BI ofrecen barras de datos e iconos como opciones de formato condicional?",
   "optionA": "Gráficos de línea y área",
   "optionB": "Tarjetas y medidores",
-  "optionC": "Cuadros y matrices",
+  "optionC": "Tablas y matrices",
   "optionD": "Mapas y gráficos de dispersión",
   "explanation": "Los barras de datos y los iconos son opciones de formato condicional para tablas y matrices."
  },
@@ -960,7 +960,7 @@
   "explanation": "El formato de valor de campo utiliza una medida de texto que devuelve un nombre de color o código de hex, como SWITCH en una columna de estado."
  },
  "PL300-RPT-009": {
-  "question": "En Editar interacciones, ¿qué ajustes puede dar un efecto visual en otro?",
+  "question": "En Editar interacciones, ¿qué opciones puedes establecer para el efecto de una visualización sobre otra?",
   "optionA": "Filtrar, Resaltar o Ninguno",
   "optionB": "Filtrar, Profundizar o Ninguno",
   "optionC": "Resaltar, Ordenar o Ninguno",
@@ -1072,12 +1072,12 @@
   "explanation": "Cuando se analiza una medida o un campo resumido en factores influyentes clave, el análisis siempre es continuo y no puede cambiarse."
  },
  "PL300-RPT-023": {
-  "question": "Un modelo de ventas utiliza DirectQuery to SQL Server. ¿Puede agregar un influencers clave visual a su informe?",
+  "question": "Un modelo de ventas utiliza DirectQuery a SQL Server. ¿Puedes añadir una visualización de factores influyentes clave a su informe?",
   "optionA": "Sí, funciona con cualquier modo de almacenamiento",
   "optionB": "Sí, una vez que se asume la integridad referential",
   "optionC": "No, no admite DirectQuery",
   "optionD": "No, solo las conexiones en vivo pueden usarla",
-  "explanation": "Los influencers visuales clave no son compatibles con DirectQuery o una conexión en vivo con Analysis Services."
+  "explanation": "La visualización de factores influyentes clave no es compatible con DirectQuery ni con una conexión en vivo a Analysis Services."
  },
  "PL300-RPT-024": {
   "question": "¿Qué muestra la pestaña Segmentos principales (Top segments) de factores influyentes clave?",
@@ -1256,12 +1256,12 @@
   "explanation": "Las segmentaciones separadas se mantienen sincronizadas cuando comparten el mismo nombre de grupo en Opciones avanzadas."
  },
  "PL300-USE-014": {
-  "question": "¿Cuál es la longitud máxima del texto alt en una pantalla de Power BI?",
+  "question": "¿Cuál es la longitud máxima del texto alternativo de una visualización de Power BI?",
   "optionA": "100 caracteres",
   "optionB": "250 caracteres",
   "optionC": "500 caracteres",
   "optionD": "1.000 caracteres",
-  "explanation": "Texto de Alt sobre un Power BI visual se limita a 250 caracteres."
+  "explanation": "El texto alternativo de una visualización de Power BI se limita a 250 caracteres."
  },
  "PL300-USE-015": {
   "question": "¿Dónde se establece el orden de tabulación de las visualizaciones y se excluyen de él las formas decorativas?",
@@ -1365,7 +1365,7 @@
   "optionB": "Administrador, miembro y colaborador",
   "optionC": "Admin y Member",
   "optionD": "Member y Contributor",
-  "explanation": "Admins y Miembros pueden publicar, despublicar y cambiar los permisos para la aplicación del espacio de trabajo. Los contribuyentes no pueden."
+  "explanation": "Admin y Member pueden publicar, anular la publicación y cambiar los permisos de la aplicación del área de trabajo. Contributor no puede."
  },
  "PL300-MNG-004": {
   "question": "¿Cuál es el rol de área de trabajo mínimo que puede anular la publicación de una aplicación del área de trabajo?",
@@ -1409,7 +1409,7 @@
  },
  "PL300-MNG-009": {
   "question": "Cambias un informe en un espacio de trabajo que tiene una aplicación publicada del espacio de trabajo. ¿Cuándo los usuarios de la aplicación del espacio de trabajo ven el cambio?",
-  "optionA": "Después de que alguien seleccione la aplicación Actualizar",
+  "optionA": "Después de que alguien seleccione Actualizar aplicación (Update app)",
   "optionB": "Tan pronto como se guarde el informe",
   "optionC": "Después de la próxima actualización programada",
   "optionD": "Dentro de 24 horas automáticamente",
@@ -1520,7 +1520,7 @@
   "explanation": "Un refresco sobre la capacidad compartida debe terminar dentro de 2 horas, y en Premium dentro de 5 horas."
  },
  "PL300-MNG-023": {
-  "question": "¿Qué usuarios del espacio de trabajo restringen la seguridad de nivel de fila?",
+  "question": "¿A qué usuarios del área de trabajo restringe la seguridad de nivel de fila?",
   "optionA": "Contributors",
   "optionB": "Members",
   "optionC": "Viewers",
@@ -1573,7 +1573,7 @@
   "optionB": "Cada receptor",
   "optionC": "La del administrador del área de trabajo",
   "optionD": "Propietario del modelo semántico",
-  "explanation": "La imagen en un email de suscripción muestra datos como el RLS del propietario de la suscripción permite, no el del destinatario."
+  "explanation": "La imagen de un correo electrónico de suscripción muestra los datos que permite la RLS del propietario de la suscripción, no la del destinatario."
  },
  "PL300-MNG-030": {
   "question": "Una suscripción debe adjuntar el informe completo como un PDF. ¿Qué es lo que necesita?",

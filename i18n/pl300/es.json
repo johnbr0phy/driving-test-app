@@ -568,20 +568,20 @@
   "explanation": "Un tipo 2 de dimensión que cambia lentamente mantiene una fila para cada versión, por lo que la clave del negocio repite y una llave surrogada es necesaria para distinguir versiones."
  },
  "PL300-MOD-016": {
-  "question": "Marcas una tabla como una tabla de fecha en Power BI. ¿Qué columna califica?",
-  "optionA": "Fechas de texto en el formulario YYYY-MM-DD",
-  "optionB": "Fechas que saltan los fines de semana",
-  "optionC": "Claves de fecha de número entero como 20241231",
-  "optionD": "Fechas únicas, contiguas, no negras",
-  "explanation": "Marcar una fecha tabla necesita un Date o Date/Time columna con valores únicos, no bloqueados, contiguos."
+  "question": "Usted marca una tabla como tabla de fechas en Power BI. ¿Qué columna cumple los requisitos?",
+  "optionA": "Fechas de texto en formato YYYY-MM-DD",
+  "optionB": "Fechas que omiten los fines de semana",
+  "optionC": "Claves de fecha de número entero, como 20241231",
+  "optionD": "Fechas únicas, contiguas y sin valores en blanco",
+  "explanation": "Para marcar una tabla de fechas se necesita una columna de tipo Date o Date/Time con valores únicos, contiguos y sin valores en blanco."
  },
  "PL300-MOD-017": {
-  "question": "Un Date/Time columna en una fecha tabla tiene la medianoche en la mayoría de filas y 6:00 AM en unos pocos. ¿Puede marcar la tabla con él?",
-  "optionA": "No, cada fila necesita el mismo tiempo",
+  "question": "Una columna Date/Time de una tabla de fechas contiene medianoche en la mayoría de las filas y 6:00 AM en unas pocas. ¿Puede marcar la tabla con ella?",
+  "optionA": "No, todas las filas necesitan la misma hora",
   "optionB": "Sí, si las fechas son contiguas",
-  "optionC": "Sí, la parte del tiempo es ignorada",
+  "optionC": "Sí, la parte de la hora se ignora",
   "optionD": "No, Date/Time nunca se permite",
-  "explanation": "Una columna Date/Time puede marcar una tabla de fechas, pero sólo cuando cada fila tiene el mismo tiempo, junto con fechas únicas, no negras y contiguas."
+  "explanation": "Una columna Date/Time puede marcar una tabla de fechas, pero solo cuando todas las filas tienen la misma hora, además de fechas únicas, contiguas y sin valores en blanco."
  },
  "PL300-MOD-018": {
   "question": "Marcas una tabla como tabla de fecha. ¿Qué pasa con las imágenes construidas en la jerarquía de fecha/hora de la columna de fecha de esa tabla?",
@@ -1016,12 +1016,12 @@
   "explanation": "Un diagrama de cascada muestra un total de funcionamiento, ya que los valores se agregan o suben, como contribuciones a los ingresos netos."
  },
  "PL300-RPT-016": {
-  "question": "Las facturas deben imprimir píxel-perfect, con tablas detalladas que se ejecutan sobre muchas páginas. ¿Qué debe construir?",
+  "question": "Las facturas deben imprimirse con precisión de píxel, con tablas detalladas que ocupan muchas páginas. ¿Qué debe crear?",
   "optionA": "Panel",
-  "optionB": "Página de diseño móvil",
+  "optionB": "Página con diseño para móvil",
   "optionC": "Matriz en una página de informe",
-  "optionD": "Informe sobre la vagina",
-  "explanation": "Informes de paginado se adaptan a diseños de píxeles, de impresión y tablas detalladas que se ejecutan en muchas páginas."
+  "optionD": "Informe paginado",
+  "explanation": "Los informes paginados son adecuados para diseños con precisión de píxel listos para imprimir y para tablas detalladas que ocupan muchas páginas."
  },
  "PL300-RPT-017": {
   "question": "En el panel de análisis, ¿qué visual ofrece un pronóstico?",

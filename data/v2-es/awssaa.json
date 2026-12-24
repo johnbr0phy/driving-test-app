@@ -201,78 +201,78 @@
    ]
   },
   "SAA-T1-021": {
-   "stem": "Una compañía de genómicas gestiona un clúster de computación que necesita un sistema de archivos con cientos de GB/s de rendimiento y submillisecond latencia, leyendo datos de entrada que vive en un bucket S3. ¿Qué servicio es adecuado?",
-   "explanation": "FSx para Lustre es un sistema de archivos paralelos de alto rendimiento para HPC y machine learning, y puede conectarse a un bucket S3 para presentar objetos como archivos y escribir resultados de vuelta. EFS es NFS de uso general sin la potencia de escala de Lustre.",
+   "stem": "Una empresa de genómica ejecuta un clúster de cómputo que necesita un sistema de archivos con cientos de GB/s de rendimiento y latencia inferior a un milisegundo, y lee datos de entrada almacenados en un bucket de S3. ¿Qué servicio es adecuado?",
+   "explanation": "FSx for Lustre es un sistema de archivos paralelo de alto rendimiento para HPC y aprendizaje automático. Se puede vincular a un bucket de S3 para presentar los objetos como archivos y escribir los resultados de vuelta en él. EFS utiliza NFS de uso general y no tiene el rendimiento de escalado horizontal de Lustre.",
    "options": [
     "AWS Storage Gateway S3 File Gateway en EC2",
     "Amazon FSx for Windows File Server con SMB",
-    "Amazon EFS usando la clase de almacenamiento de una zona",
-    "Amazon FSx for Lustre ligado a S3"
+    "Amazon EFS con la clase de almacenamiento One Zone",
+    "Amazon FSx for Lustre vinculado a S3"
    ]
   },
   "SAA-T1-022": {
-   "stem": "Una empresa de medios sirve archivos de vídeo e imágenes de S3 a los espectadores de todo el mundo. Los espectadores lejos de la región del bucket ven tiempos de carga lentos. ¿Qué debe añadir el arquitecto?",
-   "explanation": "CloudFront se bloquea el contenido en los puntos de borde cerca de los espectadores, que corta latencia y descarga el origen. Replicar a una región más ayuda sólo a los espectadores cerca de esa Región.",
+   "stem": "Una empresa de medios distribuye archivos de video e imágenes desde S3 a espectadores de todo el mundo. Quienes están lejos de la región del bucket experimentan tiempos de carga lentos. ¿Qué debe agregar el arquitecto?",
+   "explanation": "CloudFront almacena contenido en caché en ubicaciones de borde cercanas a los espectadores, lo que reduce la latencia y la carga del origen. Replicar en una región más solo beneficia a los espectadores que están cerca de ella.",
    "options": [
-    "S3 Cross-Region Replication en otra AWS Region",
-    "Un Network Load Balancer delante del bucket S3",
-    "Distribución CloudFront con origen S3",
-    "Principales instancias EC2 en la misma Región que el bucket"
+    "Replicación entre regiones de S3 hacia otra región de AWS",
+    "Un Network Load Balancer delante del bucket de S3",
+    "Una distribución de CloudFront con S3 como origen",
+    "Instancias EC2 más grandes en la misma región que el bucket"
    ]
   },
   "SAA-T1-023": {
-   "stem": "Las instancias privadas transfieren cientos de TB al mes a Amazon S3 en la misma Región a través de una puerta de entrada NAT, y los cargos de puerta de entrada NAT son altos. ¿Qué cambio reduce este costo?",
-   "explanation": "Los puntos de entrada para S3 y DynamoDB no tienen ningún cargo, y el tráfico a través de ellos salta la entrada de NAT por la cuota de procesamiento por GB. Las instancias públicas expondrían la carga de trabajo, y Transferencia Aceleración añade costo.",
+   "stem": "Las instancias privadas transfieren cientos de TB al mes hacia Amazon S3 en la misma región a través de una puerta de enlace NAT, cuyos cargos son elevados. ¿Qué cambio reduce este costo?",
+   "explanation": "Los puntos de conexión de tipo gateway para S3 y DynamoDB no tienen cargos. El tráfico que pasa por ellos evita el cargo de procesamiento por GB de la puerta de enlace NAT. Las instancias públicas expondrían la carga de trabajo y Transfer Acceleration agrega costos.",
    "options": [
-    "Añadir un punto final de la puerta de entrada VPC para S3",
-    "Añadir una segunda puerta de entrada NAT en otra AZ",
-    "Activa la S3 Transfer Acceleration",
-    "Mover las instancias en un subred público"
+    "Agregar un punto de conexión de VPC de tipo gateway para S3",
+    "Agregar una segunda puerta de enlace NAT en otra AZ",
+    "Activar S3 Transfer Acceleration",
+    "Mover las instancias a una subred pública"
    ]
   },
   "SAA-T1-024": {
-   "stem": "Una empresa debe asegurarse de que nadie en sus cuentas de desarrollo, incluyendo administradores de cuentas, pueda lanzar recursos fuera de las regiones de nosotros-este-1 y nosotros-oeste-2. ¿Qué deben usar las soluciones de arquitecto?",
-   "explanation": "Una política de control de servicios en AWS Organizations caps lo que todos los principales de las cuentas miembros pueden hacer, administradores y el usuario raíz incluido, por lo que una denegación de Región se aplica a todos. Los límites de las emisiones pueden ser eliminados por un administrador con derechos IAM y Config sólo reacciona después de que el recurso exista.",
+   "stem": "Una empresa debe garantizar que nadie en sus cuentas de desarrollo, incluidos los administradores de cuenta, pueda lanzar recursos fuera de las regiones us-east-1 y us-west-2. ¿Qué debe utilizar el arquitecto de soluciones?",
+   "explanation": "Una política de control de servicios de AWS Organizations limita lo que todas las entidades principales de las cuentas miembro pueden hacer, incluidos los administradores y el usuario raíz, por lo que una denegación de región se aplica a todos. Un administrador con permisos de IAM puede quitar los límites de permisos, y Config solo reacciona después de que exista el recurso.",
    "options": [
-    "Una política de grupo IAM que permite sólo las dos regiones aprobadas",
-    "Un SCP que niega acciones cuando aws:RequestedRegion es cualquier otra Región",
-    "AWS Config reglas que eliminan los recursos encontrados en otras regiones",
-    "Un límite de permisos IAM apegado a cada administrador en las cuentas"
+    "Una política de grupo de IAM que permita solo las dos regiones aprobadas",
+    "Una SCP que deniegue acciones cuando aws:RequestedRegion sea cualquier otra región",
+    "Reglas de AWS Config que eliminen los recursos encontrados en otras regiones",
+    "Un límite de permisos de IAM asociado a cada administrador de las cuentas"
    ]
   },
   "SAA-T1-025": {
-   "stem": "Los trabajadores de EC2 en un grupo de escalado automático procesan mensajes de una cola SQS. La compañía quiere que el grupo escala con la cantidad de espera de trabajo. ¿Qué métrica debe conducir escalando?",
-   "explanation": "AWS recomienda realizar el seguimiento de la cantidad de mensajes pendientes por instancia. Se calcula dividiendo ApproximateNumberOfMessagesVisible entre la capacidad en ejecución del grupo. Así la capacidad se adapta a la cola. El uso de CPU puede seguir bajo mientras se acumulan mensajes y en este diseño no hay balanceador de carga.",
+   "stem": "Los procesos de trabajo de EC2 en un grupo de Auto Scaling procesan mensajes de una cola de SQS. La empresa quiere que el grupo ajuste su capacidad según la cantidad de trabajo pendiente. ¿Qué métrica debe controlar el escalado?",
+   "explanation": "AWS recomienda el seguimiento de objetivo según el trabajo pendiente por instancia (ApproximateNumberOfMessagesVisible dividido entre la capacidad del grupo en ejecución), para que la capacidad se adapte a la cola. El uso de CPU puede seguir siendo bajo mientras se acumulan mensajes, y este diseño no tiene balanceador de carga.",
    "options": [
-    "Backlog por ejemplo: mensajes visibles divididos por instancias de ejecución",
-    "La métrica SQS de la cola NumberOfMessagesDeleted promediado durante un día",
-    "Utilización media de la CPU de las instancias EC2 en el grupo de escalado automático",
+    "Trabajo pendiente por instancia: mensajes visibles divididos entre las instancias en ejecución",
+    "Métrica NumberOfMessagesDeleted de la cola de SQS promediada durante un día",
+    "Uso medio de CPU de las instancias EC2 del grupo de Auto Scaling",
     "Número de solicitudes HTTP que llegan al balanceador de carga de la aplicación"
    ]
   },
   "SAA-T1-026": {
-   "stem": "Un sitio web público detrás de un Application Load Balancer está recibiendo intentos de inyección SQL y las ráfagas de solicitudes de algunas direcciones IP. ¿Qué servicio mitiga tanto con reglas administradas como límites de tarifas?",
-   "explanation": "AWS WAF inspecciona las solicitudes HTTP en el ALB, CloudFront o API Gateway, con grupos de reglas gestionados para la inyección SQL y reglas basadas en tarifas que bloquean IPs ruidosas. GuardDuty detecta amenazas pero no filtra solicitudes, y Shield Standard cubre la red y la capa de transporte DDoS.",
+   "stem": "Un sitio web público detrás de un Application Load Balancer recibe intentos de inyección SQL y ráfagas de solicitudes procedentes de unas pocas direcciones IP. ¿Qué servicio mitiga ambos problemas mediante reglas administradas y límites de frecuencia?",
+   "explanation": "AWS WAF inspecciona las solicitudes HTTP en el ALB, CloudFront o API Gateway, con grupos de reglas administradas para la inyección SQL y reglas basadas en frecuencia que bloquean direcciones IP que envían demasiadas solicitudes. GuardDuty detecta amenazas pero no filtra solicitudes; Shield Standard cubre DDoS en las capas de red y transporte.",
    "options": [
-    "AWS WAF asociado con el Application Load Balancer",
-    "Amazon Inspector escaneando las instancias detrás del ALB",
+    "AWS WAF asociado al Application Load Balancer",
+    "Amazon Inspector analizando las instancias detrás del ALB",
     "AWS Shield Standard habilitado en el Application Load Balancer",
-    "Amazon GuardDuty con remediación automática encendida"
+    "Amazon GuardDuty con corrección automática activada"
    ]
   },
   "SAA-T1-027": {
-   "stem": "Una empresa quiere cifrar objetos S3 con claves que controlan, con el uso clave conectado en AWS CloudTrail y la capacidad de desactivar una clave inmediatamente. ¿Qué opción encaja?",
-   "explanation": "Con una clave KMS gestionada por el cliente, la empresa controla la política clave, puede desactivar o programar la eliminación de la clave, y cada uso se ha conectado en CloudTrail. Las teclas SSE-S3 son gestionadas por S3 sin control de teclas.",
+   "stem": "Una empresa quiere cifrar objetos de S3 con claves que ella controla, registrar el uso de las claves en AWS CloudTrail y poder deshabilitar una clave de inmediato. ¿Qué opción es adecuada?",
+   "explanation": "Con una clave de KMS administrada por el cliente, la empresa controla la política de clave, puede deshabilitarla o programar su eliminación, y cada uso se registra en CloudTrail. Las claves SSE-S3 están totalmente administradas por S3 sin control individual sobre las claves.",
    "options": [
-    "SSE-KMS con una clave gestionada por el cliente",
-    "SSE-C con las claves almacenadas en el bucket junto a los datos",
-    "Cifrado lado cliente con una llave guardada en el código",
-    "SSE-S3 con las teclas administradas de Amazon S3"
+    "SSE-KMS con una clave administrada por el cliente",
+    "SSE-C con claves almacenadas en el bucket junto con los datos",
+    "Cifrado del lado del cliente con una clave guardada en el código",
+    "SSE-S3 con claves administradas por Amazon S3"
    ]
   },
   "SAA-T1-028": {
-   "stem": "Una empresa sospecha que muchas instancias EC2 son sobredimensionadas. ¿Qué servicio analiza las métricas de utilización y recomienda mejores tipos de instancia y tamaños?",
-   "explanation": "Optimizador de Compute utiliza el aprendizaje automático en las métricas CloudWatch para recomendar tipos de instancia y tamaños para EC2, grupos de escalado automático, EBS, Lambda, ECS en Fargate y RDS.",
+   "stem": "Una empresa sospecha que muchas instancias EC2 son demasiado grandes. ¿Qué servicio analiza métricas de utilización y recomienda tipos y tamaños de instancia más adecuados?",
+   "explanation": "Compute Optimizer aplica aprendizaje automático a métricas de CloudWatch para recomendar tipos y tamaños de instancias de EC2, grupos de Auto Scaling, EBS, Lambda, ECS en Fargate y RDS. Budgets alerta sobre el gasto, pero no aconseja cómo dimensionar los recursos.",
    "options": [
     "Alertas de AWS Budgets",
     "AWS Cost and Usage Report",
@@ -281,28 +281,28 @@
    ]
   },
   "SAA-T1-029": {
-   "stem": "Una empresa ejecuta su aplicación en dos Regiones en una configuración de pasividad activa. El tráfico debe ir a la Región secundaria automáticamente si el cheque de salud de la primaria falla. ¿Qué configuración Route 53 hace esto?",
-   "explanation": "Failover reencamina respuestas con el registro primario mientras su cheque de salud pasa y se cambia a la secundaria cuando falla. La routa ponderada a 50/50 enviaría tráfico a ambas regiones todo el tiempo.",
+   "stem": "Una empresa ejecuta su aplicación en dos regiones en una configuración activa-pasiva. El tráfico debe dirigirse automáticamente a la región secundaria si falla la comprobación de estado de la primaria. ¿Qué configuración de Route 53 lo permite?",
+   "explanation": "El enrutamiento por conmutación por error responde con el registro primario mientras supere su comprobación de estado y cambia al secundario cuando falla. El enrutamiento ponderado 50/50 enviaría tráfico a ambas regiones todo el tiempo.",
    "options": [
-    "Montaje de pesos con igual peso para las dos regiones",
-    "Enrutamiento sencillo con las direcciones IP de ambas regiones en un solo registro",
-    "Geolocalización enrutamiento con un registro predeterminado para la primaria",
-    "Registros de enrutamiento de failover con cheques de salud en la primaria"
+    "Enrutamiento ponderado con pesos iguales para las dos regiones",
+    "Enrutamiento simple con las direcciones IP de ambas regiones en un registro",
+    "Enrutamiento por geolocalización con un registro predeterminado para la primaria",
+    "Registros de enrutamiento por conmutación por error con comprobaciones de estado en la primaria"
    ]
   },
   "SAA-T1-030": {
-   "stem": "Un trabajo de lote hace el modelado matemático pesado, está limitado por la CPU, y necesita poca memoria. ¿Qué familia de instancia EC2 encaja mejor?",
-   "explanation": "Las instancias familiares de C tienen una alta relación de vCPU a la memoria para trabajos con un compute-bound como modelado, procesamiento de lotes y codificación de medios. Las instancias Burstable T no pueden sostener alta CPU sin cargos adicionales o tropezar.",
+   "stem": "Un trabajo por lotes realiza modelado matemático intensivo, está limitado por la CPU y requiere poca memoria. ¿Qué familia de instancias EC2 es la más adecuada?",
+   "explanation": "Las instancias de la familia C tienen una proporción alta de vCPU respecto a memoria para trabajos limitados por el cómputo, como modelado, procesamiento por lotes y codificación multimedia. Las instancias de rendimiento ampliable T no pueden mantener un uso alto de CPU sin cargos adicionales o limitación del rendimiento.",
    "options": [
-    "Memoria optimizada (R familia)",
-    "Compute optimizado (C familia)",
-    "propósito general burstable (familia T)",
-    "Almacenamiento optimizado (I familia)"
+    "Optimizada para memoria (familia R)",
+    "Optimizada para cómputo (familia C)",
+    "De uso general con rendimiento ampliable (familia T)",
+    "Optimizada para almacenamiento (familia I)"
    ]
   },
   "SAA-T1-031": {
-   "stem": "Una empresa transfiere varios terabytes al día entre su centro de datos y AWS y necesita un rendimiento de red consistente con un ancho de banda dedicado, no el Internet público. ¿Qué servicio es adecuado?",
-   "explanation": "Direct Connect es una conexión privada dedicada desde el centro de datos a AWS con el ancho de banda y latencia consistentes. El sitio a la red VPN está encriptado pero viaja por Internet, por lo que su rendimiento varía.",
+   "stem": "Una empresa transfiere varios terabytes al día entre su centro de datos y AWS y necesita rendimiento de red constante con ancho de banda dedicado, sin utilizar Internet público. ¿Qué servicio es adecuado?",
+   "explanation": "Direct Connect es una conexión privada dedicada desde el centro de datos hacia AWS, con ancho de banda y latencia constantes. Site-to-Site VPN está cifrado, pero usa Internet, por lo que su rendimiento varía.",
    "options": [
     "S3 Transfer Acceleration",
     "AWS Client VPN",
@@ -311,58 +311,58 @@
    ]
   },
   "SAA-T1-032": {
-   "stem": "Un equipo de auditoría en la Cuenta A necesita acceso solo lectura a los recursos en la Cuenta B. La empresa no quiere crear usuarios de IAM en la Cuenta B. ¿Cuál es el enfoque más seguro?",
-   "explanation": "Un papel en la Cuenta B con una cuenta de nominación de política de confianza A permite a los auditores utilizar AWS STS para obtener credenciales temporales allí, con permisos de lectura únicos adjuntos al papel. Los grupos IAM sólo pueden contener usuarios de su propia cuenta, y una contraseña compartida elimina la responsabilidad individual.",
+   "stem": "Un equipo de auditoría de la cuenta A necesita acceso de solo lectura a recursos de la cuenta B. La empresa no desea crear usuarios de IAM en la cuenta B. ¿Cuál es el enfoque más seguro?",
+   "explanation": "Un rol en la cuenta B con una política de confianza que identifica la cuenta A permite a los auditores obtener credenciales temporales mediante AWS STS, con permisos de solo lectura asociados al rol. Los grupos de IAM solo pueden contener usuarios de su propia cuenta y una contraseña compartida elimina la responsabilidad individual.",
    "options": [
-    "Agrega a los usuarios de IAM de los auditores de la Cuenta A a un grupo en la Cuenta B",
-    "Crear un papel en la Cuenta B que confía en la Cuenta A y que los auditores lo asuma",
-    "Copiar los recursos de la Cuenta B a la Cuenta A en un horario nocturno",
-    "Crear un usuario de IAM en la Cuenta B y compartir su contraseña con los auditores"
+    "Agregar los usuarios de IAM de los auditores de la cuenta A a un grupo en la cuenta B",
+    "Crear un rol en la cuenta B que confíe en la cuenta A y permitir que los auditores asuman el rol",
+    "Copiar los recursos de la cuenta B a la cuenta A todas las noches",
+    "Crear un único usuario de IAM en la cuenta B y compartir la contraseña con los auditores"
    ]
   },
   "SAA-T1-033": {
-   "stem": "Una aplicación web almacena datos de sesión de usuario en memoria en cada instancia EC2. Los usuarios se registran cuando Auto Scaling elimina una instancia. ¿Cómo debe el arquitecto fijar esto para que el tier puede escalar libremente?",
-   "explanation": "Guardar el estado de la sesión en un almacén compartido como ElastiCache o DynamoDB permite que cualquier instancia atienda una solicitud y que al reducir el número de instancias se conserve el estado. Con sesiones persistentes, la sesión se pierde cuando desaparece la instancia.",
+   "stem": "Una aplicación web almacena los datos de sesión de los usuarios en la memoria de cada instancia EC2. Las sesiones se cierran cuando Auto Scaling elimina una instancia. ¿Cómo debe solucionar esto el arquitecto para que la capa pueda escalar libremente?",
+   "explanation": "Mover el estado de las sesiones a un almacenamiento compartido, como ElastiCache o DynamoDB, hace que las instancias no tengan estado. Cualquier instancia puede atender cualquier solicitud y la reducción de capacidad no pierde sesiones. Con sesiones persistentes, la sesión se sigue perdiendo cuando desaparece la instancia.",
    "options": [
-    "Permitir sesiones pegajosas y detener todos los eventos escala-en",
-    "Sesiones de almacén en el volumen EBS raíz de cada instancia",
-    "Use instancias más grandes para que menos de ellas sean necesarias",
-    "Sesiones de tiendas en Amazon ElastiCache o DynamoDB"
+    "Habilitar sesiones persistentes y detener todos los eventos de reducción de capacidad",
+    "Almacenar las sesiones en el volumen EBS raíz de cada instancia",
+    "Usar instancias más grandes para necesitar menos instancias",
+    "Almacenar las sesiones en Amazon ElastiCache o DynamoDB"
    ]
   },
   "SAA-T1-034": {
-   "stem": "Un equipo financiero quiere un email cuando el gasto mensual previsto de un proyecto está a punto de superar los 5.000 USD, y quiere detener los nuevos lanzamientos de recursos automáticamente en ese momento. ¿Qué servicio es adecuado?",
-   "explanation": "AWS Budgets alerta sobre coste real o pronóstico, y acciones presupuestarias pueden aplicar una política IAM o SCP, o detener casos, cuando se cruza un umbral. Cost Explorer visualiza gastar pero no envía alertas ni acciones.",
+   "stem": "Un equipo de finanzas quiere recibir un correo electrónico cuando se prevea que el gasto mensual de un proyecto superará los 5000 USD, y quiere detener automáticamente el lanzamiento de nuevos recursos al llegar a ese punto. ¿Qué servicio es adecuado?",
+   "explanation": "AWS Budgets alerta sobre costos reales o previstos. Las acciones de presupuesto pueden aplicar una política de IAM o una SCP, o detener instancias, cuando se supera un umbral. Cost Explorer visualiza el gasto, pero no envía alertas ni ejecuta acciones.",
    "options": [
     "AWS Pricing Calculator",
-    "AWS Cost Explorer guarda informes",
-    "AWS Trusted Advisor checks",
-    "AWS Budgets con medidas presupuestarias"
+    "Informes guardados de AWS Cost Explorer",
+    "Comprobaciones de AWS Trusted Advisor",
+    "AWS Budgets con acciones de presupuesto"
    ]
   },
   "SAA-T1-035": {
-   "stem": "Una aplicación global de comercio electrónico utiliza Amazon Aurora MySQL. Necesita lecturas con baja latencia en tres regiones y recuperación en otra Región en un minuto, con un RPO de segundos, si la Región primaria falla. ¿Qué debe usar el arquitecto?",
-   "explanation": "Aurora Global Database replica almacenamiento a regiones secundarias con retraso típico en un segundo, sirve lecturas locales allí, y puede promover un secundario en aproximadamente un minuto. instantáneas de tiempo dan un RPO de hasta una hora.",
+   "stem": "Una aplicación global de comercio electrónico utiliza Amazon Aurora MySQL. Necesita lecturas de baja latencia en tres regiones y recuperación en otra región en aproximadamente un minuto, con un RPO de segundos, si falla la región primaria. ¿Qué debe utilizar el arquitecto?",
+   "explanation": "Aurora Global Database replica el almacenamiento en regiones secundarias con un retraso típico inferior a un segundo, atiende lecturas locales allí y puede promover una secundaria en aproximadamente un minuto. Las instantáneas por hora proporcionan un RPO de hasta una hora.",
    "options": [
-    "Un despliegue de grupos de RDS Multi-AZ DB en cada región",
-    "Aurora Replicas extendidas a través de AZs de la Región primaria",
-    "Copias de instantánea automatizadas de la región cruzada cada hora",
-    "Base de datos mundial Aurora con regiones secundarias"
+    "Una implementación de clúster de base de datos RDS Multi-AZ en cada región",
+    "Réplicas de Aurora repartidas entre las AZ de la región primaria",
+    "Copias automatizadas de instantáneas entre regiones cada hora",
+    "Aurora Global Database con regiones secundarias"
    ]
   },
   "SAA-T1-036": {
-   "stem": "Los usuarios de todo el mundo cargan archivos de varios GB a un bucket S3 en nosotros-este-1, y las subidas de países distantes son lentas y a veces fallan. ¿Qué combinación mejora esto?",
-   "explanation": "Las rutas de aceleración de transferencia se suben a través de la ubicación de borde CloudFront más cercana y sobre la columna vertebral AWS, y carga multiparte envía partes en paralelo y sólo retrata partes fallidas. AWS recomienda multiparte para objetos de más de 100 MB.",
+   "stem": "Usuarios de todo el mundo cargan archivos de varios GB en un bucket de S3 en us-east-1. Las cargas desde países lejanos son lentas y a veces fallan. ¿Qué combinación mejora esto?",
+   "explanation": "Transfer Acceleration dirige las cargas a través de la ubicación de borde de CloudFront más cercana y de la red troncal de AWS. La carga multiparte envía las partes en paralelo y reintenta solo las que fallan. AWS recomienda la carga multiparte para objetos de más de 100 MB.",
    "options": [
     "S3 Standard-IA con una política de ciclo de vida",
-    "S3 Object Lock con versión activada",
-    "Transferencia Aceleración y carga multiparta",
-    "S3 Same-Region Replication a un segundo bucket"
+    "S3 Object Lock con control de versiones habilitado",
+    "Transfer Acceleration y carga multiparte",
+    "Replicación en la misma región de S3 hacia un segundo bucket"
    ]
   },
   "SAA-T1-037": {
-   "stem": "Los analistas necesitan ejecutar consultas SQL ad hoc contra archivos CSV y Parquet en Amazon S3 sin cargarlas en una base de datos o servidores de gestión. ¿Qué servicio se ajusta?",
-   "explanation": "Athena ejecuta SQL estándar directamente en datos en S3, es sin servidor y cargas por datos escaneados. Guardar datos como comprimidos, particiones Parquet corta los datos escaneados. RDS requeriría cargar los datos primero.",
+   "stem": "Un grupo de analistas necesita ejecutar consultas SQL ad hoc sobre archivos CSV y Parquet en Amazon S3 sin cargarlos en una base de datos ni administrar servidores. ¿Qué servicio es adecuado?",
+   "explanation": "Athena ejecuta SQL estándar directamente sobre los datos de S3, no requiere servidores y cobra según los datos examinados. Guardar datos en formato Parquet comprimido y particionado reduce la cantidad de datos examinados. RDS exigiría cargar primero los datos.",
    "options": [
     "Amazon ElastiCache",
     "Amazon Athena",
@@ -371,30 +371,30 @@
    ]
   },
   "SAA-T1-038": {
-   "stem": "La tabla de DynamoDB de una nueva aplicación tiene tráfico impredecible con largos períodos de ocio y picos repentinos. El equipo quiere pagar sólo por las solicitudes que hace. ¿Qué modo de capacidad cabe?",
-   "explanation": "Facturas de modo bajo demanda por solicitud y escalas instantáneamente, que se adapta al tráfico desconocido o arañado. La capacidad reservada es un compromiso que sólo paga por la rentabilidad estable y predecible.",
+   "stem": "La tabla de DynamoDB de una nueva aplicación tiene tráfico impredecible, con largos períodos de inactividad y picos repentinos. El equipo quiere pagar solo por las solicitudes que realiza. ¿Qué modo de capacidad es adecuado?",
+   "explanation": "El modo bajo demanda cobra por solicitud y escala de inmediato, lo que se adapta al tráfico desconocido o con picos. La capacidad reservada es un compromiso que solo resulta rentable para un rendimiento de transferencia estable y predecible.",
    "options": [
-    "Modo previsto con capacidad fija",
-    "Modo previsto con capacidad reservada",
-    "Modo previsto para la carga máxima",
-    "Modo de capacidad a demanda"
+    "Modo aprovisionado con capacidad fija",
+    "Modo aprovisionado con capacidad reservada",
+    "Modo aprovisionado configurado para la carga máxima",
+    "Modo de capacidad bajo demanda"
    ]
   },
   "SAA-T1-039": {
-   "stem": "Las instalaciones en subnetes privados llaman Amazon S3 y AWS Systems Manager. La empresa quiere que este tráfico se mantenga fuera de Internet y para eliminar la puerta de entrada NAT. ¿Qué debe añadir el arquitecto?",
-   "explanation": "Gateway endpoints route S3 (y DynamoDB) tráfico privado, y terminales de interfaz alimentados por AWS PrivateLink ofrecen IPs privadas para servicios como Systems Manager. Una puerta de entrada de Internet sólo para egress es para IPv6 de salida y todavía utiliza Internet.",
+   "stem": "Las instancias en subredes privadas llaman a Amazon S3 y AWS Systems Manager. La empresa desea que este tráfico no pase por Internet y eliminar la puerta de enlace NAT. ¿Qué debe agregar el arquitecto?",
+   "explanation": "Los puntos de conexión de tipo gateway enrutan de forma privada el tráfico de S3 (y DynamoDB). Los puntos de conexión de interfaz basados en AWS PrivateLink proporcionan IP privadas para servicios como Systems Manager. Una puerta de enlace de Internet de solo salida es para tráfico IPv6 saliente y sigue utilizando Internet.",
    "options": [
-    "Una conexión de VPC a la red de servicio público de la AWS Region",
-    "Una puerta de entrada de Internet y direcciones IP públicas en cada una de las instancias",
-    "Un punto final de la puerta de entrada S3 y puntos finales de interfaz para Systems Manager",
-    "Una entrada de internet de egress-sólo adosada a los subredes privados"
+    "Una conexión de emparejamiento de VPC a la red de servicios públicos de la región de AWS",
+    "Una puerta de enlace de Internet y direcciones IP públicas en todas las instancias",
+    "Un punto de conexión de tipo gateway para S3 y puntos de conexión de interfaz para Systems Manager",
+    "Una puerta de enlace de Internet de solo salida asociada a las subredes privadas"
    ]
   },
   "SAA-T1-040": {
-   "stem": "Una regulación requiere que las claves de cifrado vivan en módulos de seguridad de hardware de un solo soporte validados en FIPS 140-3 Nivel 3 que la compañía controla solo, con AWS no tener acceso a las llaves. ¿Qué servicio cumple con esto?",
-   "explanation": "CloudHSM proporciona HSMs dedicados en el VPC del cliente, y el cliente administra los usuarios y las llaves. AWS KMS HSMs también son validados FIPS, pero son multi-tenant y operados por AWS, por lo que KMS no cumple con un requisito de un solo-tenant.",
+   "stem": "Una norma exige que las claves de cifrado residan en módulos de seguridad de hardware de inquilino único, validados según FIPS 140-3 nivel 3, que controle exclusivamente la empresa sin que AWS tenga acceso a las claves. ¿Qué servicio cumple este requisito?",
+   "explanation": "CloudHSM proporciona HSM dedicados en la VPC del cliente, y el cliente administra los usuarios y las claves. Los HSM de AWS KMS también están validados según FIPS, pero son multiinquilino y los opera AWS, por lo que KMS no cumple el requisito de inquilino único.",
    "options": [
-    "AWS KMS con teclas de gestión AWS",
+    "AWS KMS con claves administradas por AWS",
     "AWS CloudHSM",
     "Cifrado SSE-S3 de Amazon S3",
     "AWS Secrets Manager"

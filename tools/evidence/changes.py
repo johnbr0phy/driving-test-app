@@ -13,7 +13,7 @@ UNIVERSAL = "data/universal/"
 
 
 def universal_ids(root, name, banks_known):
-    """National questions a state version adds by reference (lib/stateUniversal.ts).
+    """National questions a state version's bank adds by reference (lib/stateUniversal.ts).
     Adding one to a state needs the same evidence as copying its text would."""
     book = json.loads((root / name).read_text(encoding="utf-8"))
     require(book["bank"] in banks_known, f"{name}: unknown bank {book['bank']}")
@@ -78,7 +78,7 @@ def gate(root, base, allow_unreachable=False):
             existed = git("cat-file", "blob", f"{base}:{path}").strip() != "[]"
         before = dict(banks.items(root, path, base)) if existed else {}
         needed = {qid for qid, row in rows.items() if digest(row) != digest(before.get(qid))}
-        require(listed.get(path, set()) <= rows.keys(), f"a universal list names questions missing from {path}")
+        require(listed.get(path, set()) <= rows.keys(), f"a state's list names questions missing from {path}")
         needed |= listed.get(path, set())
         # A shared image edit requires comparing every bank, including the
         # resolved image paths, descriptions and file hashes. Only unchanged,

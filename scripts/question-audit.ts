@@ -115,9 +115,9 @@ for (const q of index) byKey.set(`${examOf(q)}|${q.id}`, { ...q, examId: examOf(
 // v1 ids are unique across banks; reports from a state version name the family or the variant.
 const byId = new Map<string, IndexQuestion & { examId: string }>();
 for (const q of byKey.values()) if (!byId.has(q.id)) byId.set(q.id, q);
-/** A state version's universal question lives in its family's national bank (lib/stateUniversal.ts). */
+/** A question a state version lists by ID lives in its family's national bank (lib/stateUniversal.ts). */
 function nationalId(id: string): string | null {
-  const exam = ALL_EXAMS.find((e) => e.universal && id.startsWith(e.questionIdPrefix));
+  const exam = ALL_EXAMS.find((e) => e.stateBank && id.startsWith(e.questionIdPrefix));
   const family = exam && ALL_EXAMS.find((e) => e.id === exam.variantOf);
   return family ? nationalQuestionId(id, { state: exam.questionIdPrefix, national: family.questionIdPrefix }) : null;
 }

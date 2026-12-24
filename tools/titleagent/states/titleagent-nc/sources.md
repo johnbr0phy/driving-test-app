@@ -174,3 +174,115 @@ Read these before adding a citation:
 | TIANC-TRF-005 | G.S. 29-14(a)(2); G.S. 29-14(a)(1) |
 | TIANC-TRF-006 | G.S. 31-39(c) |
 | TIANC-TRF-007 | G.S. 28A-17-12(b); G.S. 28A-17-12(a)(1) |
+
+## General questions added 2026-12-24
+
+The bank adds 71 general questions to the North Carolina form (ids with an X segment). Each one is a question of the
+national bank, or a general question of another state's title agent bank, worded for this bank where needed. None rests on
+North Carolina law. The passages were read 2026-12-22 for the [shared sources](../../sources.md) and the other state lists, and
+were read again 2026-12-24 with every citation below.
+
+- 11 U.S.C. 541, 2024 edition. <https://www.govinfo.gov/content/pkg/USCODE-2024-title11/pdf/USCODE-2024-title11-chap5-subchapIII-sec541.pdf> , fetched 2026-12-22.
+  TIANC-XCLR-415.
+- 43 U.S.C. 751, 2024 edition. <https://www.govinfo.gov/content/pkg/USCODE-2024-title43/pdf/USCODE-2024-title43-chap18-sec751.pdf> , fetched 2026-12-22.
+  TIANC-XDES-003, TIANC-XDES-004, TIANC-XSRC-205, TIANC-XSRC-206.
+- 7 CFR part 1927, January 1, 2026 edition. <https://www.govinfo.gov/content/pkg/CFR-2026-title7-vol12/pdf/CFR-2026-title7-vol12-part1927.pdf> , fetched 2026-12-22.
+  TIANC-XPOL-011, TIANC-XPRO-009, TIANC-XPRO-010, TIANC-XSRC-011, TIANC-XSRC-017.
+- ALTA Best Practices, version 5.0. <https://www.alta.org/policies-and-standards/policy-forms/download?formID=725&type=pdf> , fetched 2026-12-22.
+  TIANC-XPRI-016.
+- ALTA Commitment for Title Insurance 2021 v. 01.00 (07-01-2021), ALTA redline. <https://www.alta.org/policies-and-standards/policy-forms/downloadSub?formSubID=2159&type=pdf> , fetched 2026-12-22.
+  TIANC-XPOL-003, TIANC-XPOL-006, TIANC-XPOL-008, TIANC-XPOL-013, TIANC-XPRI-014, TIANC-XPRI-016, TIANC-XPRI-019, TIANC-XSRC-017.
+- ALTA Homeowner's Policy 2021 v. 01.01 (07-01-2021), ALTA redline. <https://www.alta.org/policies-and-standards/policy-forms/downloadSub?formSubID=2201&type=pdf> , fetched 2026-12-22.
+  TIANC-XPOL-327.
+- ALTA Loan Policy comparison chart, 2021 v. 01.00 (07-01-2021) column. <https://www.alta.org/policies-and-standards/policy-forms/downloadSub?formSubID=2156&type=pdf> , fetched 2026-12-22.
+  TIANC-XPOL-024, TIANC-XPOL-025, TIANC-XPOL-026, TIANC-XPOL-027, TIANC-XPOL-028, TIANC-XPOL-029.
+- ALTA Owner's Policy comparison chart, 2021 v. 01.00 (07-01-2021) column. <https://www.alta.org/policies-and-standards/policy-forms/downloadSub?formSubID=2157&type=pdf> , fetched 2026-12-22.
+  TIANC-XDES-019, TIANC-XPOL-006, TIANC-XPOL-010, TIANC-XPOL-011, TIANC-XPOL-012, TIANC-XPOL-013, TIANC-XPOL-014, TIANC-XPOL-015, TIANC-XPOL-017, TIANC-XPOL-020, TIANC-XPOL-021, TIANC-XPOL-027, TIANC-XPOL-030, TIANC-XPOL-037, TIANC-XPOL-039, TIANC-XPOL-040, TIANC-XPOL-409, TIANC-XPOL-410, TIANC-XPOL-411, TIANC-XPRI-003, TIANC-XPRI-004, TIANC-XPRI-010.
+- BLM Specifications for Descriptions of Land. <https://www.blm.gov/sites/default/files/SpecificationsForDescriptionsOfLand.pdf> , fetched 2026-12-22.
+  TIANC-XDES-001, TIANC-XDES-003, TIANC-XDES-004, TIANC-XDES-006, TIANC-XSRC-205.
+- Business Law and the Legal Environment, v. 1.0, open textbook. <https://saylordotorg.github.io/text_business-law-and-the-legal-environment-v1.0-a/s16-03-interpretation-of-agreements-p.html> , fetched 2026-12-22.
+  TIANC-XPRI-006.
+- Business Law and the Legal Environment, v. 1.0, open textbook. <https://saylordotorg.github.io/text_business-law-and-the-legal-environment-v1.0-a/s14-01-general-perspectives-on-consid.html> , fetched 2026-12-22.
+  TIANC-XPRI-007.
+- Business Law and the Legal Environment, v. 1.0, open textbook. <https://saylordotorg.github.io/text_business-law-and-the-legal-environment-v1.0-a/s56-02-contract-formation.html> , fetched 2026-12-22.
+  TIANC-XPRI-007.
+- Business Law and the Legal Environment, v. 1.0, open textbook. <https://saylordotorg.github.io/text_business-law-and-the-legal-environment-v1.0-a/s37-01-forms-of-ownership.html> , fetched 2026-12-22.
+  TIANC-XPRO-005.
+- Business Law and the Legal Environment, v. 1.0, open textbook. <https://saylordotorg.github.io/text_business-law-and-the-legal-environment-v1.0-a/s36-01-estates.html> , fetched 2026-12-22.
+  TIANC-XPRO-025.
+- Business Law and the Legal Environment, v. 1.0, open textbook. <https://saylordotorg.github.io/text_business-law-and-the-legal-environment-v1.0-a/s34-03-fixtures.html> , fetched 2026-12-22.
+  TIANC-XPRO-001.
+- Business Law and the Legal Environment, v. 1.0, open textbook. <https://saylordotorg.github.io/text_business-law-and-the-legal-environment-v1.0-a/s37-02-brokers-contracts-proof-of-tit.html> , fetched 2026-12-22.
+  TIANC-XDES-012, TIANC-XPRO-010, TIANC-XPRO-012, TIANC-XSRC-026.
+- Business Law and the Legal Environment, v. 1.0, open textbook. <https://saylordotorg.github.io/text_business-law-and-the-legal-environment-v1.0-a/s39-01-wills-and-estate-administratio.html> , fetched 2026-12-22.
+  TIANC-XPRO-016.
+- Business Law and the Legal Environment, v. 1.0, open textbook. <https://saylordotorg.github.io/text_business-law-and-the-legal-environment-v1.0-a/s36-03-easements-rights-in-the-lands-.html> , fetched 2026-12-22.
+  TIANC-XSRC-013.
+- Business Law and the Legal Environment, v. 1.0, open textbook. <https://saylordotorg.github.io/text_business-law-and-the-legal-environment-v1.0-a/s42-01-principal-s-contract-liability.html> , fetched 2026-12-22.
+  TIANC-XPOL-412.
+- Business Law and the Legal Environment, v. 1.0, open textbook. <https://saylordotorg.github.io/text_business-law-and-the-legal-environment-v1.0-a/s40-03-insurer-s-defenses.html> , fetched 2026-12-22.
+  TIANC-XPOL-413.
+- GAO-07-401, April 2007. <https://www.govinfo.gov/content/pkg/GAOREPORTS-GAO-07-401/pdf/GAOREPORTS-GAO-07-401.pdf> , fetched 2026-12-22.
+  TIANC-XPRI-003.
+- Glossaries of BLM Surveying and Mapping Terms, PDF version. <https://www.ntc.blm.gov/krc/system/files?file=legacy%2Fuploads%2F14265%2FBLM_Glossary.pdf> , fetched 2026-12-22.
+  TIANC-XDES-001, TIANC-XDES-003, TIANC-XDES-004, TIANC-XDES-006, TIANC-XPRO-016, TIANC-XPRO-020, TIANC-XPRO-031, TIANC-XPROP-417, TIANC-XPROP-418, TIANC-XSRC-026, TIANC-XSRC-205, TIANC-XSRC-207.
+- Internal Revenue Manual 5.17.2, Federal Tax Liens. <https://www.irs.gov/irm/part5/irm_05-017-002> , fetched 2026-12-22.
+  TIANC-XPRO-005.
+- Regulations of the Attorney General Governing the Review and Approval of Title for Federal Land Acquisitions (2016). <https://www.justice.gov/enrd/page/file/922431/dl> , fetched 2026-12-22.
+  TIANC-XPRO-016, TIANC-XPRO-019, TIANC-XSRC-011, TIANC-XSRC-017.
+- United States Code, 2024 edition, 11 U.S.C. 549. <https://www.govinfo.gov/content/pkg/USCODE-2024-title11/pdf/USCODE-2024-title11-chap5-subchapIII-sec549.pdf> , fetched 2026-12-22.
+  TIANC-XSRC-343.
+- United States Code, 2024 edition, 26 U.S.C. 6324. <https://www.govinfo.gov/content/pkg/USCODE-2024-title26/pdf/USCODE-2024-title26-subtitleF-chap64-subchapC-partII-sec6324.pdf> , fetched 2026-12-22.
+  TIANC-XSRC-342.
+- United States Code, 2024 edition, 26 U.S.C. 7425. <https://www.govinfo.gov/content/pkg/USCODE-2024-title26/pdf/USCODE-2024-title26-subtitleF-chap76-subchapB-sec7425.pdf> , fetched 2026-12-22.
+  TIANC-XSRC-341.
+- United States Code, 2024 edition, Title 26, section 6325. <https://www.govinfo.gov/content/pkg/USCODE-2024-title26/pdf/USCODE-2024-title26-subtitleF-chap64-subchapC-partII-sec6325.pdf> , fetched 2026-12-22.
+  TIANC-XSRC-320.
+- Wex legal encyclopedia, Cornell Legal Information Institute. <https://www.law.cornell.edu/wex/adhesion_contract> , fetched 2026-12-22.
+  TIANC-XPRI-006, TIANC-XPRI-008.
+- Wex legal encyclopedia, Cornell Legal Information Institute. <https://www.law.cornell.edu/wex/indemnity> , fetched 2026-12-22.
+  TIANC-XPRI-007.
+- Wex legal encyclopedia, Cornell Legal Information Institute. <https://www.law.cornell.edu/wex/principal> , fetched 2026-12-22.
+  TIANC-XPRI-016.
+- Wex legal encyclopedia, Cornell Legal Information Institute. <https://www.law.cornell.edu/wex/aleatory> , fetched 2026-12-22.
+  TIANC-XPRI-008.
+- Wex legal encyclopedia, Cornell Legal Information Institute. <https://www.law.cornell.edu/wex/subrogation> , fetched 2026-12-22.
+  TIANC-XPRI-010.
+- Wex legal encyclopedia, Cornell Legal Information Institute. <https://www.law.cornell.edu/wex/fee_simple_determinable> , fetched 2026-12-22.
+  TIANC-XPRO-004.
+- Wex legal encyclopedia, Cornell Legal Information Institute. <https://www.law.cornell.edu/wex/tenancy_in_common> , fetched 2026-12-22.
+  TIANC-XPRO-005.
+- Wex legal encyclopedia, Cornell Legal Information Institute. <https://www.law.cornell.edu/wex/freehold> , fetched 2026-12-22.
+  TIANC-XPRO-025.
+- Wex legal encyclopedia, Cornell Legal Information Institute. <https://www.law.cornell.edu/wex/remainder> , fetched 2026-12-22.
+  TIANC-XPRO-003.
+- Wex legal encyclopedia, Cornell Legal Information Institute. <https://www.law.cornell.edu/wex/emblements> , fetched 2026-12-22.
+  TIANC-XPRO-001.
+- Wex legal encyclopedia, Cornell Legal Information Institute. <https://www.law.cornell.edu/wex/quitclaim_deed> , fetched 2026-12-22.
+  TIANC-XPRO-009, TIANC-XPRO-010.
+- Wex legal encyclopedia, Cornell Legal Information Institute. <https://www.law.cornell.edu/wex/escheat> , fetched 2026-12-22.
+  TIANC-XPRO-017.
+- Wex legal encyclopedia, Cornell Legal Information Institute. <https://www.law.cornell.edu/wex/eminent_domain> , fetched 2026-12-22.
+  TIANC-XPRO-017.
+- Wex legal encyclopedia, Cornell Legal Information Institute. <https://www.law.cornell.edu/wex/letters_testamentary> , fetched 2026-12-22.
+  TIANC-XPRO-019.
+- Wex legal encyclopedia, Cornell Legal Information Institute. <https://www.law.cornell.edu/wex/adverse_possession> , fetched 2026-12-22.
+  TIANC-XPRO-020.
+- Wex legal encyclopedia, Cornell Legal Information Institute. <https://www.law.cornell.edu/wex/easement_by_prescription> , fetched 2026-12-22.
+  TIANC-XPRO-020.
+- Wex legal encyclopedia, Cornell Legal Information Institute. <https://www.law.cornell.edu/wex/accretion> , fetched 2026-12-22.
+  TIANC-XPRO-031.
+- Wex legal encyclopedia, Cornell Legal Information Institute. <https://www.law.cornell.edu/wex/metes_and_bounds> , fetched 2026-12-22.
+  TIANC-XDES-001.
+- Wex legal encyclopedia, Cornell Legal Information Institute. <https://www.law.cornell.edu/wex/deed> , fetched 2026-12-22.
+  TIANC-XDES-012.
+- Wex legal encyclopedia, Cornell Legal Information Institute. <https://www.law.cornell.edu/wex/cloud_on_title> , fetched 2026-12-22.
+  TIANC-XSRC-026.
+- Wex legal encyclopedia, Cornell Legal Information Institute. <https://www.law.cornell.edu/wex/lis_pendens> , fetched 2026-12-22.
+  TIANC-XSRC-011.
+- Wex legal encyclopedia, Cornell Legal Information Institute. <https://www.law.cornell.edu/wex/quiet_title_action> , fetched 2026-12-22.
+  TIANC-XSRC-023.
+- Wex legal encyclopedia, Cornell Legal Information Institute. <https://www.law.cornell.edu/wex/partition> , fetched 2026-12-22.
+  TIANC-XSRC-023.
+- ALTA Endorsement 9 (2021 v. 01.00, 08-01-2025), ALTA redline. <https://www.alta.org/policies-and-standards/policy-forms/downloadSub?formSubID=2266&type=pdf> , fetched 2026-12-24.
+  TIANC-XSRC-017.

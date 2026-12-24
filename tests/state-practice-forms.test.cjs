@@ -8,8 +8,6 @@ const { EXAM_VARIANTS, examTestLength } = require('../lib/exams.ts');
 const { getExamQuestions } = require('../lib/examData.ts');
 const { examTestQuestions } = require('../lib/examTestGenerator.ts');
 
-const { isUniversalQuestion } = require('../lib/stateUniversal.ts');
-
 const ids = (questions) => questions.map((q) => q.questionId);
 const spread = (counts) => Math.max(...counts) - Math.min(...counts);
 
@@ -19,14 +17,24 @@ function stateItem(q, state) {
   return q.sourceQuestionId === q.questionId || q.sourceQuestionId.startsWith(`RE-${state}-`);
 }
 
-test('short state tests cover the approved full-length form exactly once, with a mix of general and local questions', () => {
+test('short state tests cover the state bank exactly once, with a mix of general and local questions', () => {
   for (const exam of EXAM_VARIANTS) {
     if (STATE_FAMILY_REGISTRY.find((f) => f.id === exam.variantOf).stateOnly) continue;
     assert.equal(exam.statePracticeCount, 3, exam.id);
-    // Universal questions have their own tests (tests/state-universal.test.cjs).
-    const bank = getExamQuestions(exam.id).filter((q) => !isUniversalQuestion(q, exam.questionIdPrefix));
+    const bank = getExamQuestions(exam.id);
     const full = examTestQuestions(exam, 1);
-    assert.deepEqual(ids(full).sort(), ids(bank).sort(), `${exam.id}: full-length test 1`);
+    if (exam.stateBank) {
+      // A bank larger than its form: the form keeps the exam's own length and category counts,
+      // and is made of the first questions of each category by ID, so saved attempts still match.
+      assert.ok(bank.length > full.length, `${exam.id}: larger bank`);
+      for (const [category, n] of Object.entries(exam.stateBank)) {
+        const pool = ids(bank.filter((q) => q.category === category)).sort((a, b) => a.localeCompare(b));
+        assert.equal(pool.length, n, `${exam.id}: ${category} bank count`);
+        assert.deepEqual(ids(full.filter((q) => q.category === category)), pool.slice(0, exam.blueprint[category]), `${exam.id}: ${category} form`);
+      }
+    } else {
+      assert.deepEqual(ids(full).sort(), ids(bank).sort(), `${exam.id}: full-length test 1`);
+    }
     assert.equal(examTestLength(exam, 1), full.length, exam.id);
 
     const forms = [2, 3, 4].map((n) => {
@@ -35,7 +43,7 @@ test('short state tests cover the approved full-length form exactly once, with a
       assert.deepEqual(ids(questions), ids(examTestQuestions(exam, n)), `${exam.id} test ${n} fixed membership`);
       return questions;
     });
-    assert.deepEqual(ids(forms.flat()).sort(), ids(full).sort(), `${exam.id}: short tests partition the full form`);
+    assert.deepEqual(ids(forms.flat()).sort(), ids(bank).sort(), `${exam.id}: short tests partition the bank`);
     assert.ok(spread(forms.map((form) => form.length)) <= 1, `${exam.id}: short test lengths`);
 
     const stateCounts = forms.map((form) => form.filter((q) => stateItem(q, exam.jurisdiction.code)).length);
@@ -130,4 +138,22 @@ test('Pennsylvania Manicurist uses its own outline and 10 law questions', () => 
   assert.equal(bank.length, 60);
   assert.equal(bank.filter(q => q.category === 'paNailLaw').length, 10);
   assert.ok(bank.every(q => exam.categoryLabels[q.category]?.trim()));
+});
+
+test('a title agent state bank is larger than its full exam, so Premium steps add questions the free full exam lacks', () => {
+  const { getExamVariants, examDashboardTestIds } = require('../lib/exams.ts');
+  const { lockedTestIds } = require('../lib/examLocks.ts');
+  for (const exam of getExamVariants('titleagent')) {
+    const full = new Set(ids(examTestQuestions(exam, 1)));
+    assert.equal(full.size, exam.questionsPerTest, exam.id);
+    // The full-length form keeps the questions it launched with; added ones have an X segment.
+    assert.ok([...full].every((id) => !/-X[A-Z]+-/.test(id)), exam.id);
+    const locked = lockedTestIds(exam);
+    assert.equal(locked.length, 2, exam.id);
+    assert.ok(locked.every((id) => examDashboardTestIds(exam).includes(id)));
+    for (const id of locked) {
+      const added = examTestQuestions(exam, id - exam.idBase).filter((q) => !full.has(q.questionId));
+      assert.ok(added.length >= 20, `${exam.id} test ${id - exam.idBase}: ${added.length} questions outside the full exam`);
+    }
+  }
 });

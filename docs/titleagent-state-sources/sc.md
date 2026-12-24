@@ -101,3 +101,10 @@ Rebuild with `python3 -I tools/statefamily/build.py titleagent`.
 The General Assembly now serves each chapter at an address without `.php`; the older address
 redirects. Recheck these chapters after each session, and the outline when Pearson VUE posts a new
 edition of publication 125010.
+
+## The bank behind the form
+
+The full-length exam is the 60 questions above. The bank adds 72 general questions (ids `TIASC-X...`), so it holds
+132. They come from the national bank, or are general questions first written for another state's title agent
+bank. They feed the three short tests and the training sets, and never the full-length exam. `bank` in
+`lib/stateVariantSpecs.json` holds the count of each section, and `blueprint` stays the exam's own count.

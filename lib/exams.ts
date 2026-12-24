@@ -164,10 +164,9 @@ export interface ExamConfig {
   testCount: number;
   /** Short mixed forms sharing the reviewed state bank with its original full-length test. */
   statePracticeCount?: number;
-  /** Questions a state version adds from its family's national bank (lib/stateUniversal.ts), by
-   *  category, and the extra practice tests that deal them out once each. They are in the
-   *  training sets too, never in the full-length or first short tests. */
-  universal?: { questions: number; tests: number; categories: Record<string, number> };
+  /** Category counts of a state bank larger than its full-length form ("bank" on the row).
+   *  Unset: the bank is the form. The form is the first questions of each category by ID. */
+  stateBank?: Record<string, number>;
   /** Separate papers share one bank. A null duration explicitly selects untimed practice. */
   statePapers?: { label: string; minutes: number | null; categories: string[] }[];
   /** State boards that use a different written theory outline from the national bank. */
@@ -45552,8 +45551,12 @@ export interface StateVariantSpec {
   passPct: number | null;
   /** Set when the state publishes no single numeric pass mark (stateExamFacts.json says so): passPct is a practice target. */
   passIsTarget?: boolean;
-  /** Category counts of the built bank (the category counts of data/<stem>-<st>-questions.json). */
+  /** Category counts of the full-length form, and of the built bank (data/<stem>-<st>-questions.json) unless `bank` is set. */
   blueprint: Record<string, number>;
+  /** Category counts of the built bank when it holds more questions than the full-length form. The
+   *  three short tests and the training sets then cover the whole bank, and the full-length form
+   *  stays the first `blueprint` questions of each category by question ID. */
+  bank?: Record<string, number>;
   /** Each category belongs to exactly one separately scored paper. */
   statePapers?: ExamConfig["statePapers"];
   /** Labels for a jurisdiction using different subject groupings from the national form. */
@@ -45577,9 +45580,6 @@ export interface StateVariantSpec {
   heroLead?: string;
   /** Heading of the full-length exam when it is not "<total> questions, <general> <word> and <state items> <State>". */
   testsHeading?: string;
-  /** National questions added on top of `total`, by category: the counts of
-   *  data/universal/<id>.json, which holds their IDs (lib/stateUniversal.ts). */
-  universal?: Record<string, number>;
   /** Source notes for people (official counts, dates checked). The template ignores it. */
   note?: string;
 }
@@ -45931,19 +45931,18 @@ function nationalPlusStateVariantFromSpec(familyId: string, spec: StateVariantSp
   }
   const blueprintTotal = Object.values(spec.blueprint).reduce((a, b) => a + b, 0);
   if (blueprintTotal !== spec.total) throw new Error(`${familyId}-${lower}: blueprint sums to ${blueprintTotal}, total is ${spec.total}`);
-  for (const key of Object.keys(spec.universal ?? {})) {
-    if (!spec.blueprint[key]) throw new Error(`${familyId}-${lower}: universal category ${key} is not in the blueprint`);
+  const bank = spec.bank ?? spec.blueprint;
+  if (Object.keys(bank).sort().join() !== Object.keys(spec.blueprint).sort().join() ||
+    Object.entries(bank).some(([category, n]) => n < spec.blueprint[category])) {
+    throw new Error(`${familyId}-${lower}: bank must hold at least the blueprint of each category`);
   }
-  const universalCount = Object.values(spec.universal ?? {}).reduce((a, b) => a + b, 0);
+  if (spec.bank && spec.statePapers) throw new Error(`${familyId}-${lower}: a state with separate papers cannot have a larger bank`);
+  const bankTotal = Object.values(bank).reduce((a, b) => a + b, 0);
   return {
     id: `${t.idPrefix}-${lower}` as ExamId,
     variantOf: t.family.id,
     statePracticeCount: 3,
-    ...(universalCount ? { universal: {
-      questions: universalCount,
-      tests: Math.max(1, Math.round(universalCount / 50)),
-      categories: spec.universal!,
-    } } : {}),
+    ...(spec.bank ? { stateBank: spec.bank } : {}),
     ...(spec.statePapers ? { statePapers: spec.statePapers } : {}),
     jurisdiction: { code: spec.code, name: spec.name },
     stateCode: `${t.stateCodePrefix}_${spec.code}`,
@@ -45963,8 +45962,8 @@ function nationalPlusStateVariantFromSpec(familyId: string, spec: StateVariantSp
     blueprint: spec.blueprint,
     trainingSets: t.sets.map((set, i) => {
       const categories = spec.setCategories?.[String(i + 1)] ?? set.categories;
-      const onExam = categories.reduce((n, c) => n + (spec.blueprint[c] ?? 0), 0);
-      const size = onExam + categories.reduce((n, c) => n + (spec.universal?.[c] ?? 0), 0);
+      const size = categories.reduce((n, c) => n + (bank[c] ?? 0), 0);
+      const onForm = categories.reduce((n, c) => n + (spec.blueprint[c] ?? 0), 0);
       const partNames = spec.partNames?.[String(i + 1)];
       return {
         setNumber: i + 1,
@@ -45972,7 +45971,7 @@ function nationalPlusStateVariantFromSpec(familyId: string, spec: StateVariantSp
         name: spec.setNames?.[String(i + 1)] ?? set.name,
         categories,
         size,
-        weightLabel: `${Math.round((onExam / spec.total) * 100)}% of the practice exam`,
+        weightLabel: `${Math.round((onForm / spec.total) * 100)}% of the practice exam`,
         ...(partNames ? { partNames } : {}),
       };
     }),
@@ -45983,7 +45982,7 @@ function nationalPlusStateVariantFromSpec(familyId: string, spec: StateVariantSp
     copy: {
       guestPrompt: `to save your ${spec.name} ${t.progress} progress and track every question you miss`,
       trainingHeading: "Train by content area",
-      trainingSub: `Four sets with ${spec.total + universalCount} ${universalCount ? "" : "source-checked "}questions for ${spec.name}, ${spec.trainingCovers ?? `${general} topics and ${spec.name} law`}. Missed questions come back until you master them.`,
+      trainingSub: `Four sets with ${bankTotal} source-checked questions for ${spec.name}, ${spec.trainingCovers ?? `${general} topics and ${spec.name} law`}. Missed questions come back until you master them.`,
       testsHeading: spec.testsHeading ?? `Full-length practice exam · ${spec.total} questions, ${spec.general} ${general} and ${stateItems} ${spec.name}`,
       heroSubs: [
         spec.heroLead ?? `${generalWord} topics plus ${spec.name} rules.`,
@@ -46084,20 +46083,13 @@ export const examLandingPath = (exam: ExamConfig) =>
     ? `${exam.landingPath}/${exam.jurisdiction.name.toLowerCase().replace(/[^a-z]+/g, "-")}`
     : exam.landingPath ?? exam.slug;
 
-/** Every question a person can practice: the tests' own forms plus a state version's universal questions. */
-export const examQuestionTotal = (exam: ExamConfig) =>
-  exam.testCount * exam.questionsPerTest + (exam.universal?.questions ?? 0);
-
 /** Practice tests plus any full-length mocks. */
 export const examTestTotal = (exam: ExamConfig) =>
-  exam.testCount + (exam.statePracticeCount ?? 0) + (exam.mockExams?.count ?? 0) + (exam.statePapers?.length ?? 0) + (exam.universal?.tests ?? 0);
+  exam.testCount + (exam.statePracticeCount ?? 0) + (exam.mockExams?.count ?? 0) + (exam.statePapers?.length ?? 0);
 
-/** Which of a state version's universal tests this is (1-based), or 0. They come after every
- *  other test, so the numbers and store IDs people already have stay the same. */
-export function universalTestAt(exam: ExamConfig, testNumber: number): number {
-  const before = examTestTotal(exam) - (exam.universal?.tests ?? 0);
-  return exam.universal && testNumber > before && testNumber <= examTestTotal(exam) ? testNumber - before : 0;
-}
+/** Questions in the bank a state version's short tests and training sets cover. */
+export const stateBankTotal = (exam: ExamConfig) =>
+  exam.stateBank ? Object.values(exam.stateBank).reduce((a, b) => a + b, 0) : exam.testCount * exam.questionsPerTest;
 
 /** Append separate papers after the existing combined and short practice URLs. */
 export function statePaperAt(exam: ExamConfig, testNumber: number) {
@@ -46120,16 +46112,11 @@ export const isMockTest = (exam: ExamConfig, testNumber: number) =>
 
 /** Questions in the full-length form, short state form, or mock at this URL. */
 export function examTestLength(exam: ExamConfig, testNumber: number): number {
-  const universal = universalTestAt(exam, testNumber);
-  if (universal) {
-    const { questions, tests } = exam.universal!;
-    return Math.floor((questions + tests - universal) / tests);
-  }
   const paper = statePaperAt(exam, testNumber);
   if (paper) return paper.categories.reduce((n, category) => n + exam.blueprint[category], 0);
   if (exam.statePracticeCount && testNumber > exam.testCount) {
     const index = testNumber - exam.testCount - 1;
-    return Math.floor((exam.questionsPerTest + exam.statePracticeCount - 1 - index) / exam.statePracticeCount);
+    return Math.floor((stateBankTotal(exam) + exam.statePracticeCount - 1 - index) / exam.statePracticeCount);
   }
   if (isMockTest(exam, testNumber)) return Object.values(exam.mockExams!.blueprint).reduce((a, b) => a + b, 0);
   return exam.questionsPerTest;

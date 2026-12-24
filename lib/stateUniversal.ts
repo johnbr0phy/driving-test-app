@@ -1,13 +1,14 @@
 /**
- * Universal questions in a state version. A state exam can be short (Pennsylvania's
- * pesticide core has 50 questions), so its bank is topped up to 200 with questions
- * from the family's national bank. They are never copied: data/universal/<id>.json
- * lists national question IDs under the state's own categories, and the state's bank
- * module (scripts/build-state-bank-modules.ts) adds them here when it loads. A fix to
- * a national question reaches every state that lists it.
+ * State banks filled by reference. A state version's bank can hold more questions than its
+ * full-length form (`bank` on its row in lib/stateVariantSpecs.json). The extra ones are either
+ * copied into the state's own bank file or, as here, listed by ID: data/universal/<id>.json
+ * names questions of the family's national bank under the state's own categories, and the
+ * state's bank module (scripts/build-state-bank-modules.ts) adds them when it loads. A fix to
+ * a national question then reaches every state that lists it.
  *
- * A universal question's ID is the state's prefix, "UNI-" and the rest of the national
- * ID (PESTPA-UNI-MGT-003), so progress stays with the state version.
+ * A listed question's ID is the state's prefix, "X" and the rest of the national ID
+ * (PESTPA-XMGT-003). The X sorts it after the state's original questions in every category,
+ * which keeps the full-length form as it was: the form takes the first IDs of each category.
  */
 import type { Question } from "@/types";
 
@@ -24,15 +25,12 @@ export interface UniversalList {
   review: { reader: string; date: string; list: string } | null;
 }
 
-const MARK = "UNI-";
+const MARK = "X";
 
-export function isUniversalQuestion(q: Pick<Question, "questionId">, statePrefix: string): boolean {
-  return q.questionId.startsWith(statePrefix + MARK);
-}
-
-/** The national question behind a universal one ("PESTPA-UNI-MGT-003" -> "PESTICIDE-MGT-003"), so a report on it reaches the bank that holds its text. */
+/** The national question behind a listed one ("PESTPA-XMGT-003" -> "PESTICIDE-MGT-003"), so a report on it reaches the bank that holds its text. */
 export function nationalQuestionId(questionId: string, prefixes: { state: string; national: string }): string | null {
-  return isUniversalQuestion({ questionId }, prefixes.state) ? prefixes.national + questionId.slice(prefixes.state.length + MARK.length) : null;
+  const mark = prefixes.state + MARK;
+  return questionId.startsWith(mark) ? prefixes.national + questionId.slice(mark.length) : null;
 }
 
 /** The state's own questions first, then the listed national ones under the state's IDs. */
@@ -54,5 +52,10 @@ export function withUniversal(own: Question[], national: Question[], list: Unive
       };
     })
   );
+  // The full-length form takes the first question IDs of each category: an added one must never be among them.
+  for (const q of added) {
+    const late = own.find((o) => o.category === q.category && o.questionId.localeCompare(q.questionId) >= 0);
+    if (late) throw new Error(`${list.exam}: ${q.questionId} must sort after ${late.questionId}, or the full-length form changes`);
+  }
   return [...own, ...added];
 }

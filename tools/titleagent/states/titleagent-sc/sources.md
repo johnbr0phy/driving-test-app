@@ -168,3 +168,107 @@ were used. Everything below was read 2026-12-22.
 - Fees, continuing education and the insurer-only duties of the title insurance article: they change, bind the insurer, or do not cover title producers in the text read.
 - The effect of a false statement in an application: the general textbook rule was read, not a South Carolina rule for title insurance, so no question rests on it.
 - Regulations 69-18, 69-33 and 69-58: listed in the outline, not used for a question.
+
+## General questions added 2026-12-24
+
+The bank adds 72 general questions to the South Carolina form (ids with an X segment). Each one is a question of the
+national bank, or a general question of another state's title agent bank, worded for this bank where needed. None rests on
+South Carolina law. The passages were read 2026-12-22 for the [shared sources](../../sources.md) and the other state lists, and
+were read again 2026-12-24 with every citation below.
+
+- 2026 Minimum Standard Detail Requirements for ALTA/NSPS Land Title Surveys, effective February 23, 2026. <https://www.alta.org/policies-and-standards/policy-forms/download?formID=721&type=pdf> , fetched 2026-12-22.
+  TIASC-XDES-102, TIASC-XDES-104.
+- 43 U.S.C. 751, 2024 edition. <https://www.govinfo.gov/content/pkg/USCODE-2024-title43/pdf/USCODE-2024-title43-chap18-sec751.pdf> , fetched 2026-12-22.
+  TIASC-XDES-003, TIASC-XDES-004, TIASC-XSRC-205, TIASC-XSRC-206.
+- 7 CFR part 1927, January 1, 2026 edition. <https://www.govinfo.gov/content/pkg/CFR-2026-title7-vol12/pdf/CFR-2026-title7-vol12-part1927.pdf> , fetched 2026-12-22.
+  TIASC-XPOL-011, TIASC-XPRO-009, TIASC-XPRO-010, TIASC-XSRC-011, TIASC-XSRC-017, TIASC-XTRF-101.
+- ALTA Best Practices, version 5.0. <https://www.alta.org/policies-and-standards/policy-forms/download?formID=725&type=pdf> , fetched 2026-12-22.
+  TIASC-XPRI-016.
+- ALTA Closing Protection Letter, Single Transaction, v. 02.00 (04-02-2021), ALTA redline. <https://www.alta.org/policies-and-standards/policy-forms/downloadSub?formSubID=2135&type=pdf> , fetched 2026-12-22.
+  TIASC-XTRM-105, TIASC-XTRM-106.
+- ALTA Commitment for Title Insurance 2021 v. 01.00 (07-01-2021), ALTA redline. <https://www.alta.org/policies-and-standards/policy-forms/downloadSub?formSubID=2159&type=pdf> , fetched 2026-12-22.
+  TIASC-XPOL-003, TIASC-XPOL-006, TIASC-XPOL-008, TIASC-XPOL-013, TIASC-XPRI-016, TIASC-XPRI-019, TIASC-XSRC-017.
+- ALTA Endorsement 9 (2021 v. 01.00, 08-01-2025), ALTA redline. <https://www.alta.org/policies-and-standards/policy-forms/downloadSub?formSubID=2266&type=pdf> , fetched 2026-12-22.
+  TIASC-XPOL-109, TIASC-XSRC-017.
+- ALTA Homeowner's Policy 2021 v. 01.01 (07-01-2021), ALTA redline. <https://www.alta.org/policies-and-standards/policy-forms/downloadSub?formSubID=2201&type=pdf> , fetched 2026-12-22.
+  TIASC-XPOL-034, TIASC-XPOL-105, TIASC-XPOL-106, TIASC-XPOL-327, TIASC-XTRM-107.
+- ALTA Loan Policy comparison chart, 2021 v. 01.00 (07-01-2021) column. <https://www.alta.org/policies-and-standards/policy-forms/downloadSub?formSubID=2156&type=pdf> , fetched 2026-12-22.
+  TIASC-XPOL-024, TIASC-XPOL-025, TIASC-XPOL-026, TIASC-XPOL-027, TIASC-XPOL-028, TIASC-XPOL-029, TIASC-XPOL-107, TIASC-XTRM-107.
+- ALTA Owner's Policy comparison chart, 2021 v. 01.00 (07-01-2021) column. <https://www.alta.org/policies-and-standards/policy-forms/downloadSub?formSubID=2157&type=pdf> , fetched 2026-12-22.
+  TIASC-XDES-009, TIASC-XDES-019, TIASC-XPOL-006, TIASC-XPOL-010, TIASC-XPOL-011, TIASC-XPOL-012, TIASC-XPOL-013, TIASC-XPOL-014, TIASC-XPOL-015, TIASC-XPOL-017, TIASC-XPOL-019, TIASC-XPOL-021, TIASC-XPOL-027, TIASC-XPOL-030, TIASC-XPOL-037, TIASC-XPOL-039, TIASC-XPRI-003, TIASC-XPRI-004, TIASC-XSRC-014, TIASC-XSRC-024, TIASC-XTRM-103, TIASC-XTRM-107.
+- ALTA Short Form Commitment 2021 v. 01.00 (07-01-2021), ALTA redline. <https://www.alta.org/policies-and-standards/policy-forms/downloadSub?formSubID=2160&type=pdf> , fetched 2026-12-22.
+  TIASC-XPOL-107.
+- BLM Specifications for Descriptions of Land. <https://www.blm.gov/sites/default/files/SpecificationsForDescriptionsOfLand.pdf> , fetched 2026-12-22.
+  TIASC-XDES-001, TIASC-XDES-003, TIASC-XDES-004, TIASC-XDES-006, TIASC-XSRC-205.
+- Business Law and the Legal Environment, v. 1.0, open textbook. <https://saylordotorg.github.io/text_business-law-and-the-legal-environment-v1.0-a/s16-03-interpretation-of-agreements-p.html> , fetched 2026-12-22.
+  TIASC-XPRI-006.
+- Business Law and the Legal Environment, v. 1.0, open textbook. <https://saylordotorg.github.io/text_business-law-and-the-legal-environment-v1.0-a/s14-01-general-perspectives-on-consid.html> , fetched 2026-12-22.
+  TIASC-XPRI-007.
+- Business Law and the Legal Environment, v. 1.0, open textbook. <https://saylordotorg.github.io/text_business-law-and-the-legal-environment-v1.0-a/s56-02-contract-formation.html> , fetched 2026-12-22.
+  TIASC-XPRI-007.
+- Business Law and the Legal Environment, v. 1.0, open textbook. <https://saylordotorg.github.io/text_business-law-and-the-legal-environment-v1.0-a/s37-01-forms-of-ownership.html> , fetched 2026-12-22.
+  TIASC-XPRO-005, TIASC-XPRO-007.
+- Business Law and the Legal Environment, v. 1.0, open textbook. <https://saylordotorg.github.io/text_business-law-and-the-legal-environment-v1.0-a/s36-01-estates.html> , fetched 2026-12-22.
+  TIASC-XPRO-025.
+- Business Law and the Legal Environment, v. 1.0, open textbook. <https://saylordotorg.github.io/text_business-law-and-the-legal-environment-v1.0-a/s34-03-fixtures.html> , fetched 2026-12-22.
+  TIASC-XPRO-001.
+- Business Law and the Legal Environment, v. 1.0, open textbook. <https://saylordotorg.github.io/text_business-law-and-the-legal-environment-v1.0-a/s37-02-brokers-contracts-proof-of-tit.html> , fetched 2026-12-22.
+  TIASC-XDES-012, TIASC-XPRO-010, TIASC-XPRO-012, TIASC-XSRC-026.
+- Business Law and the Legal Environment, v. 1.0, open textbook. <https://saylordotorg.github.io/text_business-law-and-the-legal-environment-v1.0-a/s39-01-wills-and-estate-administratio.html> , fetched 2026-12-22.
+  TIASC-XPRO-016.
+- Business Law and the Legal Environment, v. 1.0, open textbook. <https://saylordotorg.github.io/text_business-law-and-the-legal-environment-v1.0-a/s36-03-easements-rights-in-the-lands-.html> , fetched 2026-12-22.
+  TIASC-XSRC-013, TIASC-XSRC-014.
+- GAO-07-401, April 2007. <https://www.govinfo.gov/content/pkg/GAOREPORTS-GAO-07-401/pdf/GAOREPORTS-GAO-07-401.pdf> , fetched 2026-12-22.
+  TIASC-XPRI-003.
+- Glossaries of BLM Surveying and Mapping Terms, PDF version. <https://www.ntc.blm.gov/krc/system/files?file=legacy%2Fuploads%2F14265%2FBLM_Glossary.pdf> , fetched 2026-12-22.
+  TIASC-XDES-001, TIASC-XDES-003, TIASC-XDES-004, TIASC-XDES-006, TIASC-XPRO-016, TIASC-XPRO-020, TIASC-XPRO-031, TIASC-XSRC-026, TIASC-XSRC-205, TIASC-XSRC-207.
+- Internal Revenue Manual 5.17.2, Federal Tax Liens. <https://www.irs.gov/irm/part5/irm_05-017-002> , fetched 2026-12-22.
+  TIASC-XPRO-005.
+- Regulations of the Attorney General Governing the Review and Approval of Title for Federal Land Acquisitions (2016). <https://www.justice.gov/enrd/page/file/922431/dl> , fetched 2026-12-22.
+  TIASC-XDES-009, TIASC-XPRO-016, TIASC-XSRC-011, TIASC-XSRC-017, TIASC-XSRC-024.
+- United States Code, 2024 edition, 11 U.S.C. 549. <https://www.govinfo.gov/content/pkg/USCODE-2024-title11/pdf/USCODE-2024-title11-chap5-subchapIII-sec549.pdf> , fetched 2026-12-22.
+  TIASC-XSRC-343.
+- United States Code, 2024 edition, 26 U.S.C. 6324. <https://www.govinfo.gov/content/pkg/USCODE-2024-title26/pdf/USCODE-2024-title26-subtitleF-chap64-subchapC-partII-sec6324.pdf> , fetched 2026-12-22.
+  TIASC-XSRC-342.
+- United States Code, 2024 edition, Title 26, section 6325. <https://www.govinfo.gov/content/pkg/USCODE-2024-title26/pdf/USCODE-2024-title26-subtitleF-chap64-subchapC-partII-sec6325.pdf> , fetched 2026-12-22.
+  TIASC-XSRC-320.
+- Wex legal encyclopedia, Cornell Legal Information Institute. <https://www.law.cornell.edu/wex/adhesion_contract> , fetched 2026-12-22.
+  TIASC-XPRI-006.
+- Wex legal encyclopedia, Cornell Legal Information Institute. <https://www.law.cornell.edu/wex/indemnity> , fetched 2026-12-22.
+  TIASC-XPRI-007.
+- Wex legal encyclopedia, Cornell Legal Information Institute. <https://www.law.cornell.edu/wex/principal> , fetched 2026-12-22.
+  TIASC-XPRI-016.
+- Wex legal encyclopedia, Cornell Legal Information Institute. <https://www.law.cornell.edu/wex/fee_simple_determinable> , fetched 2026-12-22.
+  TIASC-XPRO-004.
+- Wex legal encyclopedia, Cornell Legal Information Institute. <https://www.law.cornell.edu/wex/tenancy_in_common> , fetched 2026-12-22.
+  TIASC-XPRO-005.
+- Wex legal encyclopedia, Cornell Legal Information Institute. <https://www.law.cornell.edu/wex/freehold> , fetched 2026-12-22.
+  TIASC-XPRO-025.
+- Wex legal encyclopedia, Cornell Legal Information Institute. <https://www.law.cornell.edu/wex/emblements> , fetched 2026-12-22.
+  TIASC-XPRO-001.
+- Wex legal encyclopedia, Cornell Legal Information Institute. <https://www.law.cornell.edu/wex/quitclaim_deed> , fetched 2026-12-22.
+  TIASC-XPRO-009, TIASC-XPRO-010.
+- Wex legal encyclopedia, Cornell Legal Information Institute. <https://www.law.cornell.edu/wex/escheat> , fetched 2026-12-22.
+  TIASC-XPRO-017.
+- Wex legal encyclopedia, Cornell Legal Information Institute. <https://www.law.cornell.edu/wex/eminent_domain> , fetched 2026-12-22.
+  TIASC-XPRO-017.
+- Wex legal encyclopedia, Cornell Legal Information Institute. <https://www.law.cornell.edu/wex/adverse_possession> , fetched 2026-12-22.
+  TIASC-XPRO-020.
+- Wex legal encyclopedia, Cornell Legal Information Institute. <https://www.law.cornell.edu/wex/easement_by_prescription> , fetched 2026-12-22.
+  TIASC-XPRO-020.
+- Wex legal encyclopedia, Cornell Legal Information Institute. <https://www.law.cornell.edu/wex/accretion> , fetched 2026-12-22.
+  TIASC-XPRO-031.
+- Wex legal encyclopedia, Cornell Legal Information Institute. <https://www.law.cornell.edu/wex/metes_and_bounds> , fetched 2026-12-22.
+  TIASC-XDES-001.
+- Wex legal encyclopedia, Cornell Legal Information Institute. <https://www.law.cornell.edu/wex/deed> , fetched 2026-12-22.
+  TIASC-XDES-012.
+- Wex legal encyclopedia, Cornell Legal Information Institute. <https://www.law.cornell.edu/wex/cloud_on_title> , fetched 2026-12-22.
+  TIASC-XSRC-026.
+- Wex legal encyclopedia, Cornell Legal Information Institute. <https://www.law.cornell.edu/wex/lis_pendens> , fetched 2026-12-22.
+  TIASC-XSRC-011.
+- Wex legal encyclopedia, Cornell Legal Information Institute. <https://www.law.cornell.edu/wex/quiet_title_action> , fetched 2026-12-22.
+  TIASC-XSRC-023.
+- Wex legal encyclopedia, Cornell Legal Information Institute. <https://www.law.cornell.edu/wex/partition> , fetched 2026-12-22.
+  TIASC-XSRC-023.
+- Wex legal encyclopedia, Cornell Legal Information Institute. <https://www.law.cornell.edu/wex/junior_lien> , fetched 2026-12-22.
+  TIASC-XSRC-024.

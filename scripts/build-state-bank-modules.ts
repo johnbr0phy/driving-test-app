@@ -14,8 +14,9 @@
  */
 import { existsSync, mkdirSync, readFileSync, readdirSync, unlinkSync, writeFileSync } from "node:fs";
 import { join } from "node:path";
-import { EXAM_VARIANTS, getExamById } from "@/lib/exams";
+import { EXAM_VARIANTS, getExamById, stateBankTotal } from "@/lib/exams";
 import { withUniversal, type UniversalList } from "@/lib/stateUniversal";
+import type { Question } from "@/types";
 import { STATE_FAMILY_REGISTRY } from "@/lib/stateFamilies";
 import { translatedQuestions } from "@/lib/translatedQuestions";
 import { stateSpanishTranslation } from "@/lib/stateSpanish";
@@ -36,28 +37,33 @@ for (const v of EXAM_VARIANTS) {
   if (!fam) throw new Error(`${v.id}: family ${v.variantOf} has no entry in STATE_BANK_FAMILIES`);
   const bank = `data/${fam.stem}-${v.jurisdiction!.code.toLowerCase()}-questions.json`;
   if (!existsSync(join(root, bank))) throw new Error(`${v.id}: ${bank} is missing`);
+  // The row's `bank` counts the whole bank; what the state's own file lacks comes from data/universal/<id>.json.
+  const own = JSON.parse(readFileSync(join(root, bank), "utf8")) as Question[];
   const listPath = `data/universal/${v.id}.json`;
-  if (existsSync(join(root, listPath)) !== !!v.universal) throw new Error(`${v.id}: ${listPath} and the row's universal counts must come together`);
+  const listed = existsSync(join(root, listPath));
+  if (listed && !v.stateBank) throw new Error(`${v.id}: ${listPath} needs "bank" counts on the row in lib/stateVariantSpecs.json`);
+  let questions = own;
   let bankText = `questions as Question[]`;
-  let universalImports = "";
-  if (v.universal) {
+  let listImports = "";
+  if (listed) {
     const list = JSON.parse(readFileSync(join(root, listPath), "utf8")) as UniversalList;
     const national = `data/${fam.stem}-questions.json`;
     if (list.exam !== v.id || list.bank !== national) throw new Error(`${listPath}: expected ${v.id} and ${national}`);
-    const counts = Object.fromEntries(Object.entries(list.categories).map(([c, ids]) => [c, ids.length]));
-    if (JSON.stringify(Object.entries(counts).sort()) !== JSON.stringify(Object.entries(v.universal.categories).sort())) {
-      throw new Error(`${listPath}: counts ${JSON.stringify(counts)} differ from the row in lib/stateVariantSpecs.json`);
-    }
     const prefixes = { state: v.questionIdPrefix, national: getExamById(v.variantOf!)!.questionIdPrefix };
-    // Fails here, before anything is written, on an unknown or repeated question.
-    withUniversal(JSON.parse(readFileSync(join(root, bank), "utf8")), JSON.parse(readFileSync(join(root, national), "utf8")), list, v.jurisdiction!.code, prefixes);
-    universalImports = `import national from "@/${national}";\nimport list from "@/${listPath}";\nimport { withUniversal } from "@/lib/stateUniversal";\n`;
+    // Fails here, before anything is written, on an unknown or repeated question or an ID that would change the form.
+    questions = withUniversal(own, JSON.parse(readFileSync(join(root, national), "utf8")), list, v.jurisdiction!.code, prefixes);
+    listImports = `import national from "@/${national}";\nimport list from "@/${listPath}";\nimport { withUniversal } from "@/lib/stateUniversal";\n`;
     bankText = `withUniversal(questions as Question[], national as Question[], list, ${JSON.stringify(v.jurisdiction!.code)}, ${JSON.stringify(prefixes)})`;
+  }
+  if (v.stateBank && questions.length !== stateBankTotal(v)) throw new Error(`${v.id}: ${questions.length} questions, "bank" in lib/stateVariantSpecs.json adds up to ${stateBankTotal(v)}`);
+  for (const [category, n] of Object.entries(v.stateBank ?? {})) {
+    const have = questions.filter((q) => q.category === category).length;
+    if (have !== n) throw new Error(`${v.id}: ${category} has ${have} questions, "bank" in lib/stateVariantSpecs.json says ${n}`);
   }
   const overlay = `i18n/${v.id}/es.json`;
   const spanish = existsSync(join(root, overlay));
-  // A Spanish state version needs its universal questions in Spanish too, and no national bank has them yet.
-  if (spanish && v.universal) throw new Error(`${v.id}: universal questions have no Spanish text`);
+  // A Spanish state version needs its listed questions in Spanish too, and no national bank has them yet.
+  if (spanish && listed) throw new Error(`${v.id}: the questions in ${listPath} have no Spanish text`);
   if (spanish) {
     // The picker and landing must never advertise an unfinished bank.
     translatedQuestions(JSON.parse(readFileSync(join(root, bank), "utf8")),
@@ -71,7 +77,7 @@ for (const v of EXAM_VARIANTS) {
       `import { Question } from "@/types";\n` +
       `import questions from "@/${bank}";\n` +
       (spanish ? `import es from "@/${overlay}";\n` : "") +
-      universalImports +
+      listImports +
       `import { registerExamBanks } from "@/lib/examData";\n\n` +
       `registerExamBanks({ ${JSON.stringify(v.id)}: ${bankText} }` +
       (spanish ? `, { ${JSON.stringify(v.id)}: { es } }` : "") +

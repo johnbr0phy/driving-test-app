@@ -44,7 +44,7 @@ Left out: fees, exam booking, insurance amounts, and the 16-year minimum ages in
 
 ## Questions added from the national bank
 
-`data/universal/pesticide-pa.json` lists 150 questions of `data/pesticide-applicator-questions.json` by ID, which brings the practice bank to 200. The real exam stays at 50 questions, and so does the full-length practice exam: the added questions are in the training sets and in three extra tests of 50. The file also names the 50 national questions left out and why (7 already adapted here, 4 that Pennsylvania rules make risky, 4 near repeats of a state question, 1 of the easiest, 8 read for this state and judged not to fit, 15 too close to another question in the list, 11 dropped to reach exactly 200). The independent state-fit review of the list is recorded in its `review` field; while that is null the list is unreviewed.
+`data/universal/pesticide-pa.json` lists 150 questions of `data/pesticide-applicator-questions.json` by ID, which brings the practice bank to 200. The real exam stays at 50 questions, and so does the full-length practice exam: the added questions (ids `PESTPA-X...`) are in the training sets and in the three short tests, which split all 200. The file also names the 50 national questions left out and why (7 already adapted here, 4 that Pennsylvania rules make risky, 4 near repeats of a state question, 1 of the easiest, 8 read for this state and judged not to fit, 15 too close to another question in the list, 11 dropped to reach exactly 200). The independent state-fit review of the list is recorded in its `review` field; while that is null the list is unreviewed.
 
 ## References by question
 

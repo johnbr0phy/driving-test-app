@@ -145,7 +145,7 @@ function voiceForExam(exam: ExamConfig): EmailVoice {
     testName: examTestName(exam),
     fullName: exam.fullName,
     questionsPerTest: exam.questionsPerTest,
-    testCount: exam.testCount + (exam.statePracticeCount ?? 0) + (exam.statePapers?.length ?? 0) + (exam.universal?.tests ?? 0),
+    testCount: exam.testCount + (exam.statePracticeCount ?? 0) + (exam.statePapers?.length ?? 0),
     stepCount: examTrainingParts(exam).length + examTestTotal(exam),
     passPct: exam.passPct,
     dashboardPath: `${exam.slug}/dashboard`,

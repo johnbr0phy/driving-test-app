@@ -19,7 +19,7 @@ general and state parts.
 ## Exam outline
 
 [Content outlines #121003](https://www.pearsonvue.com/content/dam/VUE/vue/en/documents/publications/121003.pdf),
-edition effective January 1, 2027, page S22. The three short tests divide up the full form.
+edition effective January 1, 2027, page S22. The three short tests divide up the whole bank.
 
 | Topic | Outline | Practice items |
 |---|---:|---:|
@@ -47,3 +47,10 @@ nonresident licensing and tenancies between co-owners.
 
 Premium rates sit in Rule 69O-186.003, unchanged since 2002. Recheck it, the documentary stamp and
 intangible tax rates and the statutes each summer, when the new Florida Statutes are published.
+
+## The bank behind the form
+
+The full-length exam is the 70 questions above. The bank adds 80 general questions (ids `TIAFL-X...`), so it holds
+150. They come from the national bank, or are general questions first written for another state's title agent
+bank. They feed the three short tests and the training sets, and never the full-length exam. `bank` in
+`lib/stateVariantSpecs.json` holds the count of each section, and `blueprint` stays the exam's own count.

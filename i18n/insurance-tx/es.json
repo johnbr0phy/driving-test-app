@@ -5,7 +5,7 @@
   "optionB": "Aseguradora de otro país (alien insurer)",
   "optionC": "Aseguradora domiciliada en Texas (domestic insurer)",
   "optionD": "Aseguradora fraternal",
-  "explanation": "El Código de Seguros de Texas define a una aseguradora de otro país (alien) como aquella constituida bajo las leyes de un país extranjero. Una aseguradora de otro estado (foreign) es la constituida en un estado distinto de Estados Unidos: esa clasificación solo se aplica a compañías constituidas dentro del país."
+  "explanation": "El Código de Seguros de Texas define a una aseguradora de otro país (alien) como aquella constituida bajo las leyes de un país extranjero. Una aseguradora de otro estado (foreign) es la constituida en otro estado de Estados Unidos: esa clasificación solo se aplica a compañías constituidas dentro del país."
  },
  "LHTX-REG-003": {
   "question": "Una aseguradora constituida en Ohio tiene un certificado de autorización de Texas y vende seguros allí. ¿Cómo se clasifica en Texas?",
@@ -597,7 +597,7 @@
   "optionB": "Seguro de gastos médicos mayores",
   "optionC": "Seguro de muerte accidental y desmembramiento",
   "optionD": "Seguro de indemnización hospitalaria",
-  "explanation": "El seguro de ingresos por incapacidad sustituye parte de los ingresos perdidos por accidente o enfermedad. El seguro de gastos médicos mayores cubre las facturas médicas."
+  "explanation": "El seguro de ingresos por incapacidad sustituye parte de los ingresos perdidos por accidente o enfermedad. El seguro de gastos médicos mayores cubre las facturas médicas, pero no los ingresos perdidos."
  },
  "LHTX-HLTH-003": {
   "question": "Un afiliado de una HMO quiere consultar a un dermatólogo. ¿Qué debe hacer primero en una HMO típica?",
@@ -605,7 +605,7 @@
   "optionB": "Cubrir un deducible separado para la consulta con el especialista",
   "optionC": "Elegir a cualquier dermatólogo, dentro o fuera de la red",
   "optionD": "Obtener una remisión de su médico de atención primaria",
-  "explanation": "En una HMO, el médico de atención primaria coordina la atención y remite al paciente al especialista. Lo habitual es cobrar un copago sin exigir que el afiliado pague la consulta completa y luego presente una reclamación."
+  "explanation": "En una HMO, el médico de atención primaria coordina el acceso a la atención y se exige una remisión para consultar a un especialista. Lo habitual es cobrar un copago sin exigir que el afiliado pague la consulta completa y luego presente una reclamación."
  },
  "LHTX-HLTH-005": {
   "question": "Un afiliado de una PPO consulta a un especialista fuera de la red sin remisión médica. ¿Cómo suele tramitar el plan la reclamación?",
@@ -661,7 +661,7 @@
   "optionB": "El plan del padre",
   "optionC": "Ambos planes se reparten los gastos por igual",
   "optionD": "El plan con el deducible inferior",
-  "explanation": "Según la regla del cumpleaños, el plan primario es el del progenitor cuyo cumpleaños llega antes en el año calendario. Solo cuentan el mes y el día. El padre es mayor, pero el año de nacimiento no influye."
+  "explanation": "Según la regla del cumpleaños en la coordinación de prestaciones, el plan primario es el del progenitor cuyo cumpleaños llega antes en el año calendario. Solo cuentan el mes y el día. El padre es mayor, pero el año de nacimiento no influye."
  },
  "LHTX-HLTH-018": {
   "question": "Después de pagar los gastos médicos por un accidente causado por otro conductor, la aseguradora demanda a ese conductor. ¿Cómo se llama ese derecho?",
@@ -778,7 +778,7 @@
  "LHTX-HPRV-009": {
   "question": "Un oficinista asegurado empieza a trabajar como techador sin avisar a la aseguradora y se lesiona en un techo. ¿Qué debe hacer la aseguradora de incapacidad?",
   "optionA": "Pagar la prestación que corresponde a la prima según la tarifa para techadores",
-  "optionB": "Negar la reclamación por no notificarla",
+  "optionB": "Rechazar la reclamación por no haber avisado a la aseguradora",
   "optionC": "Pagar el beneficio completo, luego aumentar las primas futuras",
   "optionD": "Rescindir la póliza y devolver todas las primas",
   "explanation": "Al cambiar a una ocupación de mayor riesgo, las prestaciones se reducen a lo que la prima pagada compraría en la nueva categoría. Una ocupación menos peligrosa daría lugar a una tarifa menor y al reembolso del exceso de prima."
@@ -864,7 +864,7 @@
   "explanation": "El 60% de $6,000 es $3,600. Las aseguradoras limitan las prestaciones a una cantidad inferior a los ingresos completos para que el asegurado conserve un incentivo para volver al trabajo. $4,800 sería el 80% de los ingresos."
  },
  "LHTX-HTYP-003": {
-  "question": "Después de una enfermedad, un gerente trabaja a tiempo completo de nuevo pero gana 40% menos. ¿Qué beneficio se aplica?",
+  "question": "Después de una enfermedad, una gerente trabaja a tiempo completo de nuevo pero gana 40% menos. ¿Qué beneficio se aplica?",
   "optionA": "Prestación por discapacidad residual",
   "optionB": "Prestación por incapacidad presunta",
   "optionC": "Beneficio de exención del pago de primas",
@@ -874,7 +874,7 @@
  "LHTX-HTYP-004": {
   "question": "Un contador perdió el uso de ambas manos y vuelve a trabajar utilizando software de reconocimiento de voz. Según la cláusula de incapacidad presunta, ¿qué ocurre?",
   "optionA": "No recibe nada, porque regresó al trabajo",
-  "optionB": "Recibe las prestaciones totales por discapacidad",
+  "optionB": "Recibe todas las prestaciones por incapacidad total",
   "optionC": "Recibe únicamente beneficios residuales para los ingresos perdidos",
   "optionD": "Debe cumplir primero un nuevo período de eliminación",
   "explanation": "La incapacidad presunta considera ciertas pérdidas, como la vista, el habla, la audición o el uso de dos extremidades, como incapacidad total aunque el asegurado siga trabajando. Se pagan las prestaciones completas y a menudo se exime el período de eliminación."
@@ -1024,7 +1024,7 @@
   "explanation": "Cuando un agente ofrece el seguro, debe entregar el resumen de cobertura antes de presentar el formulario de solicitud o de inscripción. En una venta de respuesta directa, el resumen acompaña la solicitud."
  },
  "LHTX-TXHPT-003": {
-  "question": "Una póliza de cuidados a largo plazo de Texas solo puede denegar una reclamación por una condición preexistente si la pérdida ocurre dentro de qué plazo desde la fecha de entrada en vigor de la cobertura?",
+  "question": "¿Dentro de qué plazo desde la entrada en vigor de la cobertura debe producirse una pérdida para que una póliza de cuidados a largo plazo de Texas pueda denegar la reclamación por una condición preexistente?",
   "optionA": "6 meses",
   "optionB": "12 meses",
   "optionC": "2 años",

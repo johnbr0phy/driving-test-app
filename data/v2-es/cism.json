@@ -1,57 +1,57 @@
 {
  "questions": {
   "CISM-T1-001": {
-   "stem": "¿Qué documento establece reglas obligatorias y específicas como la duración mínima de la contraseña?",
+   "stem": "¿Qué documento establece reglas obligatorias y específicas, como la longitud mínima de una contraseña?",
    "options": [
     "Política",
     "Estándar",
     "Procedimiento",
     "Directriz"
    ],
-   "explanation": "Las normas hacen que la política sea mesurable con los específicos obligatorios. Las políticas estatales, los procedimientos dan pasos y las directrices son consejos."
+   "explanation": "Los estándares convierten las políticas en requisitos específicos, obligatorios y medibles. Las políticas declaran la intención, los procedimientos indican pasos y las directrices ofrecen recomendaciones."
   },
   "CISM-T1-002": {
-   "stem": "Un nuevo control cambiará cómo funciona el equipo financiero. ¿Qué MOST le ayuda a tener éxito?",
+   "stem": "Un control nuevo cambiará cómo trabaja el equipo de finanzas. ¿Qué es lo que más contribuye a su éxito?",
    "options": [
-    "Involucrando la financiación en su diseño",
-    "Desplojándolo durante un fin de semana de vacaciones tranquilo",
-    "Anunciándolo en un correo electrónico de toda la empresa",
-    "Hacerlo opcional para el primer año"
+    "Involucrar a finanzas en su diseño",
+    "Desplegarlo durante un fin de semana festivo tranquilo",
+    "Anunciarlo en un correo electrónico a toda la empresa",
+    "Hacerlo opcional durante el primer año"
    ],
-   "explanation": "Los controles construidos con las personas que los utilizan encajan en el proceso y obtienen aceptación."
+   "explanation": "Los controles creados con quienes los utilizarán encajan en el proceso y se aceptan mejor. Los controles impuestos tienden a eludirse."
   },
   "CISM-T1-003": {
-   "stem": "¿Cuál es el propósito MAIN de un plan de respuesta a incidentes?",
+   "stem": "¿Cuál es el propósito principal de un plan de respuesta a incidentes?",
    "options": [
-    "Daños limitados mediante la acción organizada",
-    "Cumplir los requisitos del formulario de reclamación del asegurador",
-    "Asignar la culpa de cada incumplimiento a una persona",
-    "Sustitúyase el plan de continuidad de las operaciones"
+    "Limitar el daño mediante acciones organizadas",
+    "Cumplir los requisitos del formulario de reclamaciones del asegurador",
+    "Atribuir la culpa de cada filtración a una persona",
+    "Sustituir el plan de continuidad del negocio"
    ],
-   "explanation": "El plan da funciones, medidas y derechos de decisión, de manera que los incidentes se contengan de forma rápida y sistemática, reduciendo el impacto."
+   "explanation": "El plan asigna roles, pasos y derechos de decisión para contener incidentes rápidamente y de forma coherente, reduciendo el impacto."
   },
   "CISM-T1-004": {
    "stem": "Durante un brote de ransomware, un gestor de TI quiere restaurar servidores de archivos de la copia de seguridad de inmediato. ¿Qué debe venir primero?",
    "options": [
-    "Para la propagación",
+    "Detener la propagación",
     "Reconstruir el dominio desde cero",
-    "Comprar nuevo hardware de almacenamiento",
+    "Comprar hardware de almacenamiento nuevo",
     "Notificar a cada cliente"
    ],
-   "explanation": "Restaurar mientras el malware todavía se está extendiendo permite que encripte los datos restaurados también. El mantenimiento viene antes de la recuperación; la reconstrucción puede seguir más adelante."
+   "explanation": "Restaurar datos mientras el malware sigue propagándose permite que también cifre los datos restaurados. La contención precede a la recuperación; la reconstrucción puede venir después."
   },
   "CISM-T1-005": {
-   "stem": "¿Qué debe identificarse PRIMER en una evaluación del riesgo de información?",
+   "stem": "¿Qué se debe identificar en primer lugar en una evaluación de riesgos de la información?",
    "options": [
     "Opciones de seguro y primas",
     "Conclusiones de auditoría del año pasado",
     "Activos y su valor",
     "Controles ya existentes"
    ],
-   "explanation": "El riesgo se juzga contra lo que podría perderse, por lo que los activos en alcance y su valor para el negocio son los primeros. Amenazas, vulnerabilidades y controles se evalúan contra ellos."
+   "explanation": "El riesgo se evalúa respecto de lo que podría perderse, así que los activos incluidos y su valor para el negocio se identifican primero. Después se evalúan las amenazas, vulnerabilidades y controles en relación con esos activos."
   },
   "CISM-T1-006": {
-   "stem": "¿Cuál es la contribución importante del MOST al desarrollar una estrategia de seguridad de la información?",
+   "stem": "¿Cuál es la aportación más importante al desarrollar una estrategia de seguridad de la información?",
    "options": [
     "Inventario de herramientas actuales",
     "Objetivos institucionales",
@@ -61,12 +61,12 @@
    "explanation": "La estrategia existe para apoyar a dónde va el negocio, por lo que sus objetivos son los primeros. Amenazas, herramientas y resultados de auditoría informan al plan pero no establecen su dirección."
   },
   "CISM-T1-007": {
-   "stem": "Una empresa deja de ofrecer un servicio en línea porque su riesgo no puede ser llevado dentro del apetito. ¿Cuál es la respuesta?",
+   "stem": "Una empresa deja de ofrecer un servicio en línea porque su riesgo no se puede reducir hasta situarlo dentro del apetito de riesgo. ¿Qué respuesta al riesgo es esta?",
    "options": [
     "Evitación",
     "Mitigación",
     "Aceptación",
-    "Transferir"
+    "Transferencia"
    ],
    "explanation": "Eliminar la actividad que crea el riesgo es la evitación. La mitigación reduciría el riesgo manteniendo el servicio."
   },
@@ -81,124 +81,124 @@
    "explanation": "La gobernanza, incluida la rendición de cuentas por el riesgo de información, recae en la junta directiva y la dirección ejecutiva. La CISO dirige el programa pero actúa sobre la autoridad delegada por ellos."
   },
   "CISM-T1-009": {
-   "stem": "La empresa reemplaza su herramienta de gestión de identidad. ¿Qué documento es probable que necesite reescritura?",
+   "stem": "La empresa reemplaza su herramienta de gestión de identidades. ¿Qué documento es más probable que deba reescribirse?",
    "options": [
-    "Carta de programa",
+    "Acta constitutiva del programa",
     "Declaración de política",
     "Procedimiento",
     "Estándar"
    ],
-   "explanation": "Los procedimientos dan pasos específicos para herramientas, por lo que cambian con la herramienta. La intención de la política y los requisitos de la norma, como la eliminación del acceso de los levadores rápidamente, generalmente permanecen iguales."
+   "explanation": "Los procedimientos indican pasos específicos de las herramientas, por lo que cambian cuando cambia la herramienta. La intención de la política y los requisitos del estándar, como revocar rápidamente el acceso de quienes dejan la empresa, suelen mantenerse."
   },
   "CISM-T1-010": {
-   "stem": "¿Dónde deben construirse controles de seguridad en un proceso de liberación de software?",
+   "stem": "¿Dónde deben incorporarse las comprobaciones de seguridad en un proceso de publicación de software?",
    "options": [
-    "Sólo después de la liberación de producción",
-    "En un examen anual separado",
-    "En las etapas de canalizacións existentes",
+    "Solo tras la publicación en producción",
+    "En una revisión anual separada",
+    "En las etapas existentes de la canalización",
     "A petición de los desarrolladores"
    ],
-   "explanation": "Integrar los cheques en las etapas los equipos ya utilizan fallas de capturas temprano sin añadir una puerta separada que la gente salta."
+   "explanation": "Integrar comprobaciones en las etapas que los equipos ya usan detecta deficiencias pronto, sin añadir un control separado que la gente pueda omitir."
   },
   "CISM-T1-011": {
    "stem": "¿Qué pregunta responde un análisis de impacto empresarial?",
    "options": [
-    "Que procesos importan más, y qué tan rápido",
-    "Que los proveedores cuestan más",
-    "Que atacantes están activos",
-    "Que controles fallaron en la última auditoría"
+    "Qué procesos son más importantes y con qué rapidez deben recuperarse",
+    "Qué proveedores cuestan más",
+    "Qué atacantes están activos",
+    "Qué controles fallaron en la última auditoría"
    ],
-   "explanation": "A BIA identifica procesos críticos, el impacto de su pérdida con el tiempo y las prioridades y objetivos de recuperación que siguen."
+   "explanation": "Un análisis de impacto en el negocio (BIA) identifica procesos críticos, el impacto de su pérdida a lo largo del tiempo y las prioridades y objetivos de recuperación correspondientes."
   },
   "CISM-T1-012": {
-   "stem": "Un portátil puede tener evidencia de acción legal. ¿Qué acción protege esa evidencia mejor?",
+   "stem": "Un portátil puede contener evidencia para una acción legal. ¿Qué acción protege mejor esa evidencia?",
    "options": [
-    "Copiar archivos clave a un palo USB",
-    "Cadena de documentos de custodia",
-    "Pregúntele al usuario que le explique",
-    "Deja que la TI reinstale el sistema"
+    "Copiar archivos clave a una memoria USB",
+    "Documentar la cadena de custodia",
+    "Pedir al usuario que explique lo ocurrido",
+    "Dejar que TI reinstale el sistema"
    ],
-   "explanation": "Cadena de registros de custodia que manejaban la evidencia y cuándo, por lo que permanece admisible. Reinstalar o copiar archivos altera o pierde evidencia."
+   "explanation": "La cadena de custodia registra quién manejó la evidencia y cuándo, para que siga siendo admisible. Reinstalar o copiar archivos altera o pierde evidencia."
   },
   "CISM-T1-013": {
-   "stem": "Cada incumplimiento cuesta a \\$240,000, y se espera una cada cuatro años. ¿Cuál es la pérdida anual esperada en dólares?",
+   "stem": "Cada filtración cuesta 240 000 dólares y se espera aproximadamente una cada cuatro años. ¿Cuál es la pérdida anual esperada en dólares?",
    "options": [
     "20000",
     "30000",
     "48000",
     "60000"
    ],
-   "explanation": "ALE = esperanza de pérdida única x tasa anual de ocurrencia = 240.000 x 0,25 = 60.000 dólares al año. Dividir en cinco o ocho en lugar de cuatro da 48.000 o 30.000."
+   "explanation": "ALE = pérdida esperada por incidente × tasa anual de ocurrencia = 240 000 × 0,25 = 60 000 dólares al año. Dividir entre cinco u ocho en vez de cuatro da 48 000 o 30 000."
   },
   "CISM-T1-014": {
    "stem": "¿Qué debería impulsar el nivel de clasificación dado a un activo de información?",
    "options": [
-    "Costo de compra del hardware que se sienta",
-    "Edad o marca del sistema que lo sostiene",
+    "Costo de compra del hardware donde reside",
+    "Edad o marca del sistema que lo contiene",
     "Número de personas que lo usan",
-    "Impacto si se revela o se pierde"
+    "Impacto si se divulga o se pierde"
    ],
    "explanation": "La clasificación refleja el daño a la empresa por la pérdida de confidencialidad, integridad o disponibilidad. El costo de hardware y los recuentos de usuario no miden ese daño."
   },
   "CISM-T1-015": {
    "stem": "¿Por qué se deben probar los controles después de que se implementen?",
    "options": [
-    "Para confirmar que funcionan como se pretendía",
-    "Para cumplir con las condiciones de licencia",
-    "Reemplazar la evaluación del riesgo",
-    "Para bajar lo que cuestan correr"
+    "Confirmar que funcionan según lo previsto",
+    "Cumplir las condiciones de licencia",
+    "Reemplazar la evaluación de riesgos",
+    "Reducir su costo operativo"
    ],
-   "explanation": "Un control que está diseñado bien puede ser malconfigurado o pasado. Pruebas da evidencia de que opera de manera efectiva."
+   "explanation": "Un control bien diseñado puede estar mal configurado o ser eludido. Las pruebas proporcionan evidencia de su funcionamiento eficaz."
   },
   "CISM-T1-016": {
-   "stem": "¿Un análisis de brecha compara qué dos estados al construir una estrategia de seguridad?",
+   "stem": "¿Qué dos estados compara un análisis de brechas al crear una estrategia de seguridad?",
    "options": [
     "Política y sus procedimientos",
-    "Presupuesto aprobado y gastos efectivos",
-    "Riesgos herederos y residuales",
+    "Presupuesto aprobado y gasto real",
+    "Riesgo inherente y residual",
     "Estado actual y deseado"
    ],
-   "explanation": "Estrategia define un estado deseado, evalúa el estado actual y planea el trabajo para cerrar la brecha entre ellos. El NIST CSF llama a estos Perfiles Actuales y de Destino."
+   "explanation": "Una estrategia define un estado deseado, evalúa el actual y planifica el trabajo para cerrar la brecha. El NIST CSF los denomina perfil actual y perfil objetivo."
   },
   "CISM-T1-017": {
-   "stem": "¿Quién debe tener un riesgo derivado de un sistema de ventas?",
+   "stem": "¿Quién debe ser el propietario de un riesgo derivado de un sistema de ventas?",
    "options": [
     "Jefe de ventas",
     "Administrador de bases de datos de ventas",
     "Jefe ejecutivo de auditoría",
     "Gerente de protección de la información"
    ],
-   "explanation": "El riesgo es propiedad del gerente responsable del proceso de negocios, que puede aceptarlo o financiar el tratamiento."
+   "explanation": "El propietario del riesgo es el responsable del proceso de negocio, que puede aceptarlo o financiar su tratamiento. Seguridad asesora y supervisa."
   },
   "CISM-T1-018": {
-   "stem": "Perder más de dos horas de datos de orden es inaceptable. ¿Qué objetivo es este conjunto?",
+   "stem": "Perder más de dos horas de datos de pedidos es inaceptable. ¿Qué objetivo establece esto?",
    "options": [
-    "Tiempo máximo tolerable",
+    "Tiempo máximo tolerable de inactividad",
     "Objetivo de tiempo de recuperación",
     "Objetivo de punto de recuperación",
     "Objetivo de prestación de servicios"
    ],
-   "explanation": "La RPO es la pérdida de datos máxima aceptable medida en el tiempo, que impulsa la frecuencia de copia de seguridad o replicación. La RTO es cómo el servicio rápido debe regresar."
+   "explanation": "El RPO es la pérdida máxima aceptable de datos medida en tiempo y determina la frecuencia de copia de seguridad o replicación. El RTO indica con qué rapidez debe volver a funcionar el servicio."
   },
   "CISM-T1-019": {
-   "stem": "Un analista confirma que se tomaron los datos de los clientes. ¿Quién debería ser informado en el marco del plan?",
+   "stem": "Un analista confirma que se han sustraído datos de clientes. ¿A quién se debe informar primero según el plan?",
    "options": [
-    "Diario local",
-    "Designado gerente de incidentes",
-    "Cada cliente afectado a la vez",
-    "Cada empleado, por correo electrónico"
+    "Periódico local",
+    "Responsable de incidentes designado",
+    "Cada cliente afectado de inmediato",
+    "Todos los empleados por correo electrónico"
    ],
-   "explanation": "Las rutas del plan confirmaron incidentes al director de incidentes, que trae a cabo actividades legales, ejecutivas y comunicaciones para decidir sobre notificaciones."
+   "explanation": "El plan dirige los incidentes confirmados al responsable de incidentes, quien involucra al área legal, a los directivos y a comunicaciones para decidir las notificaciones."
   },
   "CISM-T1-020": {
-   "stem": "Un nuevo CISO informará al jefe de operaciones de TI. ¿Cuál es la preocupación MAIN con esta línea?",
+   "stem": "Un nuevo CISO dependerá del jefe de operaciones de TI. ¿Cuál es la principal preocupación con esta línea jerárquica?",
    "options": [
-    "Ciclos de parche más lentos",
+    "Ciclos de aplicación de parches más lentos",
     "Conflicto de intereses",
-    "Técnicas de uso",
-    "Presupuesto del programa más pequeño"
+    "Menor competencia técnica",
+    "Presupuesto del programa más reducido"
    ],
-   "explanation": "Las operaciones de TI se juzgan en tiempo de inactividad y costo, por lo que se pueden realizar resultados de seguridad sobre sus propios sistemas."
+   "explanation": "Las operaciones de TI se evalúan por disponibilidad y costos, por lo que podrían minimizarse los hallazgos de seguridad sobre sus propios sistemas. Depender de un área fuera de TI da independencia a la función."
   },
   "CISM-T1-021": {
    "stem": "¿Por qué debe existir un inventario de activos antes de seleccionar los controles?",

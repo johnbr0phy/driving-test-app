@@ -153,72 +153,72 @@
   "ITIL-T1-016": {
    "stem": "¿Qué actividad es parte de la identificación de problemas?",
    "options": [
-    "Reevaluar el estado de errores conocidos que no se resuelven",
-    "Documentando un recorrido en el registro de errores conocido",
-    "Cómo hacer un cambio de solicitud para implementar una solución permanente",
-    "Análisis de tendencias de los registros de incidentes"
+    "Reevaluar el estado de los errores conocidos sin resolver",
+    "Documentar una solución provisional en el registro de errores conocidos",
+    "Presentar una solicitud de cambio para implementar una solución permanente",
+    "Realizar un análisis de tendencias de los registros de incidentes"
    ],
-   "explanation": "La identificación de problemas incluye el análisis de tendencias de registros de incidentes, la detección de problemas duplicados y recurrentes, y el uso de información de incidentes importantes, proveedores, desarrolladores y testers. Documentar soluciones de trabajo es el control de problemas; los otros son el control de errores."
+   "explanation": "La identificación de problemas incluye el análisis de tendencias de incidentes, la detección de problemas duplicados y recurrentes y el uso de información de incidentes graves, proveedores, desarrolladores y encargados de pruebas. Documentar soluciones provisionales corresponde al control de problemas; las otras actividades corresponden al control de errores."
   },
   "ITIL-T1-017": {
-   "stem": "¿Qué declaración BEST describe el principio 'progresa iterativamente con la retroalimentación'?",
+   "stem": "¿Qué afirmación describe MEJOR el principio «progresar iterativamente con retroalimentación»?",
    "options": [
-    "Sólo se obtienen mejoras cuando cada parte interesada haya aprobado oficialmente el alcance completo por adelantado",
-    "Espera hasta que una solución completa esté diseñada y probada antes de entregar cualquier cosa, de modo que los clientes vean sólo un resultado terminado en una fecha de lanzamiento única",
-    "Organizar el trabajo en secciones más pequeñas y manejables que puedan completarse de manera oportuna, con comentarios antes, durante y después de cada una",
-    "Recoger la retroalimentación de los clientes una vez al año y utilizarla para establecer el plan de mejora del año siguiente"
+    "Entregar mejoras únicamente cuando todas las partes interesadas hayan aprobado formalmente el alcance completo de antemano",
+    "Esperar hasta diseñar y probar una solución completa antes de entregar nada, de modo que los clientes vean solo un resultado terminado en una única fecha de lanzamiento",
+    "Organizar el trabajo en partes más pequeñas y manejables que puedan completarse oportunamente, con retroalimentación antes, durante y después de cada una",
+    "Recopilar retroalimentación de los clientes una vez al año y usarla para establecer el plan de mejora del año siguiente"
    ],
-   "explanation": "Este principio resiste hacer todo de inmediato. Incluso una gran iniciativa se hace iterativamente, en pequeñas secciones, con bucles de retroalimentación que permiten que el trabajo sea re-evaluado y cambiado como las circunstancias cambian."
+   "explanation": "Este principio evita hacer todo de una vez. Incluso una iniciativa grande se realiza iterativamente, en partes pequeñas, con ciclos de retroalimentación que permiten reevaluar y modificar el trabajo a medida que cambian las circunstancias."
   },
   "ITIL-T1-018": {
    "stem": "¿Qué tipo de cambio es de bajo riesgo, preautorizado, bien entendido y documentado, y puede ser implementado sin más autorización?",
    "options": [
     "Cambio normal",
     "Cambio estándar",
-    "Cambio de menores",
+    "Cambio menor",
     "Cambio de emergencia"
    ],
    "explanation": "Los cambios estándar son cambios de bajo riesgo, preautorizados que son bien entendidos y documentados. A menudo se inician como solicitudes de servicio. Su riesgo se evalúa cuando se crea el procedimiento, no cada vez."
   },
   "ITIL-T1-019": {
-   "stem": "Un equipo de formación ofrece un conjunto de lecciones de vídeo. Como resultado, el nuevo personal puede procesar órdenes sin ayuda de un supervisor. ¿Cuál es la capacidad de procesar pedidos sin necesidad de evitar?",
+   "stem": "Un equipo de formación entrega un conjunto de lecciones en video. Como resultado, el personal nuevo puede procesar pedidos sin ayuda de un supervisor. ¿Qué representa la capacidad de procesar pedidos sin ayuda?",
    "options": [
     "Una oferta de servicio",
-    "Resultado",
+    "Un resultado",
     "Una utilidad",
-    "Un producto"
+    "Una salida (output)"
    ],
-   "explanation": "Un producto es un material o intangible entregable de una actividad (los vídeos). Un resultado es un resultado para un interesado habilitado por uno o más productos (staff que funciona sin necesidad de ayuda)."
+   "explanation": "Una salida es un entregable tangible o intangible de una actividad (los videos). Un resultado (outcome) es un efecto para una parte interesada que posibilitan una o más salidas (el personal trabaja sin ayuda)."
   },
   "ITIL-T1-020": {
-   "stem": "¿Cuáles son las entradas al sistema de valor de servicio ITIL?",
+   "stem": "¿Cuáles son las entradas al sistema de valor del servicio de ITIL?",
    "options": [
     "Oportunidad y demanda",
     "Utilidad y garantía",
-    "Productos y resultados",
+    "Salidas y resultados",
     "Costos y riesgos"
    ],
-   "explanation": "La oportunidad y las actividades de activación de la demanda en el sistema de valor de servicio, y la producción del sistema es valor. La oportunidad es una oportunidad para añadir valor o mejorar; la demanda es la necesidad de productos y servicios."
+   "explanation": "La oportunidad y la demanda desencadenan actividades en el sistema de valor del servicio, y la salida del sistema es el valor. La oportunidad es una posibilidad de añadir valor o mejorar; la demanda es la necesidad de productos y servicios."
   },
   "ITIL-T1-021": {
-   "stem": "¿Qué práctica mueve hardware, software, documentación, procesos o cualquier otro componente a entornos vivos?",
+   "stem": "¿Qué práctica traslada hardware, software, documentación, procesos u otros componentes nuevos o modificados a entornos de producción?",
    "options": [
-    "Cambio de habilitación",
-    "Gestión del despliegue",
-    "Gestión de la configuración de los servicios",
-    "Gestión de la liberación"
+    "Habilitación de cambios",
+    "Gestión de despliegues",
+    "Gestión de la configuración del servicio",
+    "Gestión de liberaciones"
    ],
-   "explanation": "La gestión del despliegue mueve componentes nuevos o cambiados a entornos vivos, y también puede desplegarse en pruebas o estadificación. La gestión de la liberación hace disponibles servicios y características para su uso."
+   "explanation": "La gestión de despliegues traslada componentes nuevos o modificados a entornos de producción y también puede desplegarlos a entornos de prueba o preproducción. La gestión de liberaciones pone servicios y características a disposición para su uso."
   },
   "ITIL-T1-022": {
-   "stem": "Los usuarios no pueden imprimir a una impresora de red. Mientras se investiga la causa, el mostrador de servicios le dice a los usuarios que envíen documentos a una segunda impresora en el mismo piso. ¿Qué es esto?",
+   "stem": "Los usuarios no pueden imprimir en una impresora de red. Mientras se investiga la causa, la mesa de servicio les indica que envíen los documentos a otra impresora de la misma planta. ¿Qué es esto?",
    "options": [
     "Un cambio estándar",
-    "Solicitud de servicio",
-    "Un trabajo",
+    "Una solicitud de servicio",
+    "Una solución provisional",
     "Un error conocido"
    ],
-   "explanation": "Un recorrido de trabajo es una solución que reduce o elimina el impacto de un incidente o problema para el cual no se dispone de una resolución completa. Se puede documentar en un registro de errores conocido."
+   "explanation": "Una solución provisional (workaround) reduce o elimina el impacto de un incidente o problema para el que aún no hay solución completa. Puede documentarse en un registro de errores conocidos."
   },
   "ITIL-T1-023": {
    "stem": "Se está explotando activamente una vulnerabilidad crítica de seguridad y se debe aplicar un parche inmediatamente. ¿Qué declaración sobre este cambio es CORRECT?",
@@ -231,124 +231,124 @@
    "explanation": "Los cambios de emergencia deben implementarse lo antes posible, por ejemplo para resolver un incidente o aplicar un parche de seguridad. La evaluación y autorización se agilizan, a veces con una autoridad de cambio separada, pero el cambio sigue siendo gestionado."
   },
   "ITIL-T1-024": {
-   "stem": "Un equipo planea automatizar un proceso de aprobación manual que tiene once pasos, cuatro de los cuales no añaden valor. ¿Qué debe hacer PRIMER, según los principios rectores?",
+   "stem": "Un equipo planea automatizar un proceso de aprobación manual de once pasos, cuatro de los cuales no aportan valor. ¿Qué debe hacer PRIMERO según los principios guía?",
    "options": [
-    "Simplifique y optimice el proceso, y luego automatice lo que queda",
-    "Deja el manual del proceso, porque la automatización reduce la visibilidad",
-    "Automatizar todos los once pasos para que el proceso funcione más rápido inmediatamente",
-    "Automatizar los cuatro pasos que no añaden valor, ya que son los más fáciles"
+    "Simplificar y optimizar el proceso, y después automatizar lo que queda",
+    "Dejar el proceso manual porque la automatización reduce la visibilidad",
+    "Automatizar los once pasos para que el proceso funcione inmediatamente con mayor rapidez",
+    "Automatizar los cuatro pasos que no aportan valor, por ser los más fáciles"
    ],
-   "explanation": "Optimizar y automatizar dice optimizar el trabajo lo más posible antes de automatizarlo; automatizar un proceso pobre sólo hace que falle más rápido. Mantenerlo sencillo y práctico también apunta a eliminar pasos que no añaden valor."
+   "explanation": "Optimizar y automatizar indica optimizar el trabajo tanto como sea posible antes de automatizarlo; automatizar un proceso deficiente solo hace que falle más rápido. Mantenerlo sencillo y práctico también indica eliminar pasos que no aportan valor."
   },
   "ITIL-T1-025": {
-   "stem": "¿Qué declaración sobre el control de errores es CORRECT?",
+   "stem": "¿Qué afirmación sobre el control de errores es CORRECTA?",
    "options": [
-    "Es la primera fase de gestión de problemas, en la que se detectan nuevos problemas a partir de las tendencias de los registros de incidentes",
-    "Restaura la operación de servicio normal lo más rápido posible después de una interrupción",
-    "Se realiza sólo por el mostrador de servicio cuando los usuarios reportan una falla",
-    "Gestiona errores conocidos e identifica posibles soluciones permanentes, lo que puede llevar a una solicitud de cambio"
+    "Es la primera fase de la gestión de problemas, en la que se detectan nuevos problemas a partir de tendencias de los registros de incidentes",
+    "Restaura el funcionamiento normal del servicio lo más rápido posible tras una interrupción",
+    "Solo la mesa de servicio lo realiza cuando los usuarios informan de una falla",
+    "Gestiona errores conocidos e identifica posibles soluciones permanentes, lo que puede dar lugar a una solicitud de cambio"
    ],
-   "explanation": "El control de errores gestiona errores conocidos, identifica posibles soluciones permanentes (que pueden resultar en una solicitud de cambio) y re-evalua regularmente errores conocidos que no se resuelven, incluyendo mejorar sus soluciones de trabajo."
+   "explanation": "El control de errores gestiona errores conocidos, identifica posibles soluciones permanentes (que pueden dar lugar a una solicitud de cambio) y reevalúa periódicamente los errores conocidos sin resolver, incluida la mejora de sus soluciones provisionales."
   },
   "ITIL-T1-026": {
-   "stem": "¿Cuál es el propósito de la práctica de gestión de la configuración de servicio?",
+   "stem": "¿Cuál es el propósito de la práctica de gestión de la configuración del servicio?",
    "options": [
-    "Para observar sistemáticamente los servicios y registrar determinados cambios de estado como eventos",
-    "Para maximizar el número de cambios exitosos evaluando los riesgos y autorizandolos",
-    "Planificar y gestionar el ciclo de vida financiero y contractual de cada activo informático que la organización posee, desde la compra hasta la eliminación",
-    "Para garantizar información precisa y fiable sobre los servicios y las CI que los apoyan están disponibles cuando y donde sea necesario"
+    "Observar los servicios sistemáticamente y registrar determinados cambios de estado como eventos",
+    "Maximizar el número de cambios exitosos evaluando sus riesgos y autorizándolos",
+    "Planificar y gestionar el ciclo de vida financiero y contractual de cada activo de TI que posee la organización, desde la compra hasta la retirada",
+    "Garantizar que la información precisa y fiable sobre los servicios y los elementos de configuración que les dan soporte esté disponible cuando y donde se necesite"
    ],
-   "explanation": "La gestión de la configuración de servicio mantiene información precisa y fiable sobre la configuración de los servicios y los elementos de configuración que los apoyan, incluyendo cómo se relacionan.El ciclo de vida financiero es la gestión de activos de TI."
+   "explanation": "La gestión de la configuración del servicio mantiene información precisa y fiable sobre la configuración de los servicios y los elementos de configuración (CI) que les dan soporte, incluyendo sus relaciones. El ciclo de vida financiero corresponde a la gestión de activos de TI."
   },
   "ITIL-T1-027": {
-   "stem": "¿Qué declaración sobre el horario de cambio es CORRECT?",
+   "stem": "¿Qué afirmación sobre el calendario de cambios es CORRECTA?",
    "options": [
-    "Enumera cada cambio estándar preautorizado y cómo implementarlo paso a paso",
-    "Contiene sólo cambios de emergencia, porque se planean cambios normales en otros lugares",
-    "Es utilizado sólo por la autoridad del cambio y no es compartido con otras prácticas",
-    "Ayuda a planificar cambios, ayudar a la comunicación, evitar conflictos y asignar recursos"
+    "Enumera todos los cambios estándar preautorizados y cómo implementarlos paso a paso",
+    "Solo contiene cambios de emergencia, porque los normales se planifican en otro lugar",
+    "Solo lo utiliza la autoridad de cambios y no se comparte con otras prácticas",
+    "Ayuda a planificar cambios, facilitar la comunicación, evitar conflictos y asignar recursos"
    ],
-   "explanation": "El calendario de cambio se utiliza para ayudar a planificar cambios, ayudar a la comunicación, evitar conflictos y asignar recursos. También proporciona información para la gestión de incidentes, la gestión de problemas y la planificación de mejoras."
+   "explanation": "El calendario de cambios ayuda a planificar cambios, facilitar la comunicación, evitar conflictos y asignar recursos. También proporciona información para gestionar incidentes y problemas y planificar mejoras."
   },
   "ITIL-T1-028": {
-   "stem": "Identificar la palabra que falta en la siguiente frase. Garantía es el [?] que un producto o servicio cumplirá los requisitos acordados.",
+   "stem": "Identifica la palabra que falta en la siguiente frase. La garantía es la [?] de que un producto o servicio cumplirá los requisitos acordados.",
    "options": [
-    "Garantía",
+    "seguridad",
     "funcionalidad",
-    "resultados",
+    "resultado",
     "valor"
    ],
-   "explanation": "Garantía es la garantía de que un producto o servicio cumplirá los requisitos acordados, a menudo descritos como 'cómo funciona el servicio'. Funcionalidad ofrecida para satisfacer una necesidad es utilidad."
+   "explanation": "La garantía es la seguridad de que un producto o servicio cumplirá los requisitos acordados, a menudo descrita como «cómo funciona el servicio». La funcionalidad ofrecida para satisfacer una necesidad es la utilidad."
   },
   "ITIL-T1-029": {
-   "stem": "¿Qué actividad de cadena de valor proporciona una buena comprensión de las necesidades de los interesados, transparencia, compromiso continuo y buenas relaciones con todos los interesados?",
+   "stem": "¿Qué actividad de la cadena de valor proporciona una buena comprensión de las necesidades de las partes interesadas, transparencia, compromiso continuo y buenas relaciones con todas ellas?",
    "options": [
     "Diseño y transición",
-    "Prestación y apoyo",
-    "Plan del Plan",
-    "Participación"
+    "Entregar y dar soporte",
+    "Planificar",
+    "Involucrar"
    ],
-   "explanation": "El objetivo de la participación es proporcionar una buena comprensión de las necesidades de los interesados, transparencia, compromiso continuo y buenas relaciones con todos los interesados. Es el punto principal de contacto con los clientes, usuarios y proveedores."
+   "explanation": "El propósito de involucrar es comprender las necesidades de las partes interesadas, proporcionar transparencia y mantener un compromiso continuo y buenas relaciones con todas ellas. Es el principal punto de contacto con clientes, usuarios y proveedores."
   },
   "ITIL-T1-030": {
    "stem": "¿Qué es un ejemplo de una solicitud de servicio?",
    "options": [
-    "Una herramienta de monitoreo muestra un llenado de disco",
-    "Un servidor falla y el sistema de nóminas detiene",
-    "Un usuario pide un reinicio de contraseña",
-    "Una falla de red recurrente necesita análisis de causa raíz"
+    "Una herramienta de monitoreo muestra que un disco se está llenando",
+    "Un servidor falla y el sistema de nóminas se detiene",
+    "Un usuario solicita restablecer su contraseña",
+    "Una falla de red recurrente requiere un análisis de causa raíz"
    ],
-   "explanation": "Las solicitudes de servicio son solicitudes iniciadas por el usuario, predefinidas que son una parte normal de la prestación de servicios, como un reset de contraseña, un ordenador portátil, información o acceso. Un fracaso es un incidente; una investigación de causa es la gestión de problemas."
+   "explanation": "Las solicitudes de servicio son solicitudes predefinidas iniciadas por usuarios que forman parte habitual de la prestación del servicio, como restablecer una contraseña o solicitar una computadora portátil, información o acceso. Una falla es un incidente; investigar su causa corresponde a la gestión de problemas."
   },
   "ITIL-T1-031": {
-   "stem": "Un equipo de cambio trabaja en una habitación cerrada y no comparte sus planes. Otros equipos comienzan a resistir el cambio y propagan rumores sobre ello. ¿Qué principio guía podría ayudar MOST?",
+   "stem": "Un equipo de cambios trabaja a puerta cerrada y no comparte sus planes. Otros equipos empiezan a resistirse al cambio y difunden rumores sobre él. ¿Qué principio guía ayudaría MÁS?",
    "options": [
-    "Piensa y trabaja holísticamente",
-    "Comience donde está",
+    "Pensar y trabajar de manera holística",
+    "Empezar donde se está",
     "Colaborar y promover la visibilidad",
     "Optimizar y automatizar"
    ],
-   "explanation": "Colaborar y promover la visibilidad dice que cuando el trabajo está oculto, la gente toma suposiciones y resiste. Hacer visible el trabajo y las decisiones, y involucrar a la gente adecuada, construye confianza y apoyo."
+   "explanation": "Colaborar y promover la visibilidad indica que, cuando el trabajo está oculto, las personas hacen suposiciones y se resisten. Hacer visibles el trabajo y las decisiones e involucrar a las personas adecuadas genera confianza y apoyo."
   },
   "ITIL-T1-032": {
    "stem": "¿Cuál es la definición ITIL de un error conocido?",
    "options": [
-    "Un trabajo que se ha documentado en la base de conocimientos",
-    "Un incidente cuya causa se ha encontrado y se ha fijado permanentemente",
-    "Un evento que muestra un elemento de configuración está operando fuera de sus límites",
+    "Una solución provisional documentada en la base de conocimiento",
+    "Un incidente cuya causa se ha identificado y solucionado permanentemente",
+    "Un evento que muestra que un elemento de configuración funciona fuera de sus límites",
     "Un problema que se ha analizado pero no se ha resuelto"
    ],
-   "explanation": "Un error conocido es un problema que se ha analizado pero no se ha resuelto. Se registra con frecuencia con un trabajo en la solución mientras se busca una solución permanente."
+   "explanation": "Un error conocido es un problema que se ha analizado pero no se ha resuelto. Suele registrarse junto con una solución provisional mientras se busca una solución permanente."
   },
   "ITIL-T1-033": {
    "stem": "¿Cuál es un requisito clave para un acuerdo de nivel de servicio exitoso?",
    "options": [
-    "Debe incluir cada métrica que las herramientas de monitoreo puedan recoger",
-    "Debe referirse a los resultados definidos y no a las métricas operacionales",
-    "Debe ser decidido por el proveedor solo, basado en su propia capacidad",
-    "Debe estar escrito en un lenguaje técnico detallado para que los ingenieros puedan medirlo"
+    "Debe incluir todas las métricas que pueden recopilar las herramientas de monitoreo",
+    "Debe referirse a resultados definidos y no solo a métricas operativas",
+    "Debe decidirlo únicamente el proveedor, según su propia capacidad",
+    "Debe redactarse en lenguaje técnico detallado para que los ingenieros puedan medirlo"
    ],
-   "explanation": "Los SLA exitosos se refieren a un servicio definido en el catálogo de servicios, se refieren a resultados definidos en lugar de sólo métricas operativas, reflejan un acuerdo entre proveedor y consumidor, y son simplemente escritos y fáciles de entender."
+   "explanation": "Los SLA exitosos se refieren a un servicio definido en el catálogo de servicios y a resultados definidos, no solo a métricas operativas. Reflejan un acuerdo entre proveedor y consumidor y se redactan con sencillez para que sean fáciles de entender."
   },
   "ITIL-T1-034": {
    "stem": "¿Qué recomendación se aplica a la gestión de solicitudes de servicio?",
    "options": [
-    "Cada solicitud de servicio debe ser autorizada por el gerente de línea del solicitante antes de que cualquier trabajo comience en él",
-    "Las solicitudes de servicios y su cumplimiento deben ser estandarizadas y automatizadas en la medida de lo posible",
+    "Cada solicitud de servicio debe ser autorizada por el superior directo del solicitante antes de empezar a atenderla",
+    "Las solicitudes de servicio y su cumplimiento deben estandarizarse y automatizarse tanto como sea posible",
     "Cada solicitud de servicio debe diseñarse individualmente cuando se reciba",
-    "Las solicitudes de servicios deben tratarse como incidentes, por lo que se fijan rápidamente"
+    "Las solicitudes de servicio deben tratarse como incidentes para resolverlas rápidamente"
    ],
    "explanation": "Las solicitudes de servicios son predefinidas y previsibles, por lo que su cumplimiento debe ser estandarizado y automatizado en la medida de lo posible. Las políticas deben indicar qué solicitudes necesitan poca o ninguna aprobación adicional."
   },
   "ITIL-T1-035": {
-   "stem": "Una empresa mueve su correo electrónico al servicio de acogida de un proveedor. ¿Qué es un ejemplo de un costo REMOVED del consumidor?",
+   "stem": "Una empresa migra su correo electrónico al servicio alojado de un proveedor. ¿Cuál es un ejemplo de un costo ELIMINADO para el consumidor?",
    "options": [
-    "La actualización de ancho de banda necesaria para llegar al centro de datos del proveedor",
-    "El cargo mensual de suscripción pagado al proveedor por el buzón de correo de cada usuario",
-    "Los sueldos del personal que solía mantener los servidores de correo interno",
-    "El tiempo que el personal pasa en entrenamiento en el nuevo cliente de correo electrónico del proveedor"
+    "La ampliación de ancho de banda necesaria para conectarse al centro de datos del proveedor",
+    "La cuota de suscripción mensual pagada al proveedor por el buzón de cada usuario",
+    "Los salarios del personal que antes mantenía los servidores de correo internos",
+    "El tiempo que el personal dedica a capacitarse en el nuevo cliente de correo electrónico del proveedor"
    ],
-   "explanation": "Los costos eliminados del consumidor son parte de la propuesta de valor, como el personal y el hardware ya no son necesarios. La suscripción, el tiempo de entrenamiento y el ancho de banda adicional son costos impuestos al consumidor mediante el uso del servicio."
+   "explanation": "Los costos eliminados para el consumidor forman parte de la propuesta de valor, como el personal y el hardware que ya no se necesitan. La suscripción, el tiempo de formación y el ancho de banda adicional son costos que el uso del servicio impone al consumidor."
   },
   "ITIL-T1-036": {
    "stem": "¿Qué declaración sobre la cadena de valor de servicio es CORRECT?",

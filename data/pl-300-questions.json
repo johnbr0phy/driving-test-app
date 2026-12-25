@@ -1069,13 +1069,13 @@
     "questionId": "PL300-MOD-021",
     "category": "pl300Model",
     "question": "What does the DAX function CALENDARAUTO return?",
-    "optionA": "Full years covering every date in the model",
+    "optionA": "Full years spanning non-calculated dates",
     "optionB": "Only dates found in fact tables",
     "optionC": "Dates from today back one year",
     "optionD": "Each date between a start and end date you give",
     "correctAnswer": "A",
     "correctIndex": 0,
-    "explanation": "CALENDARAUTO returns full years covering every date in the model and takes an optional fiscal year-end month. Dates between two given dates is what CALENDAR does."
+    "explanation": "CALENDARAUTO finds the earliest and latest model dates, excluding calculated columns and calculated tables. It returns all dates spanning the corresponding full fiscal years."
   },
   {
     "type": "PL300",

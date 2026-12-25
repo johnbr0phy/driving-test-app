@@ -39,9 +39,11 @@ Use further four-exam batches as needed. In cloud do not run
    question id prefix. Then move and rebuild.
    The final command below runs `npm run verify:exams` for the supplied IDs. It opens
    each new exam's pages and answers test 1 through to results.
-6. **Sources:** only the exam owner's official outline, handbook or primary law, fetched in this
-   run and recorded in the bank's `sources.md`. If it cannot be read, mark the pick failed with the
-   reason and go to the next. Never write from prep sites, sample questions or memory.
+6. **Check [current exam sources](current-exam-sources.md)** for every pick, including resumed
+   builds. Open the owner's index, outline, bulletin, change notices and applicable primary
+   texts during this run. Record the `source-review` block in `sources.md` and run
+   `python3 -I tools/check_sources.py <id> --new` before drafting. If a required source cannot
+   be read, mark the pick failed with the reason. Never write from prep sites or memory.
 7. **Stop means stop.** Commit what is complete, push, and report done / half built / not started.
 
 ## Codex fast-build for v1
@@ -57,7 +59,8 @@ Use further four-exam batches as needed. In cloud do not run
    without `--evidence`. The saved passages and repeated live quote checks in the
    shared guide apply only to the full protocol. Drop unsupported facts.
    Run `python3 -I tools/fastbuild/build_bank.py tools/next100/<id>` and validate with
-   `python3 -I tools/fastbuild/check_bank.py tools/next100/<id> --require-facts`.
+   `python3 -I tools/fastbuild/check_bank.py tools/next100/<id> --require-facts` (add `--new`
+   for a new bank).
    For state forms, edit the family sources and rebuild with
    `python3 -I tools/statefamily/build.py <family>`. Keep jurisdiction-specific edits in
    state overrides. Check the full rendered form, including inherited rows.
@@ -127,8 +130,9 @@ The independent source reader needs the full items and references but never an a
    `python3 -I tools/codex/review_bank.py check-options "$bank" "$work/run"`
    before handing out the blind packet.
 2. **Sources and difficulty.** Have an independent reader check `items.json` against the
-   approved facts and official references. Open the underlying page for changing rules,
-   ambiguous cases and disagreements. Check for beginner shortcuts in the same pass.
+   approved facts and official references. Independently search for superseding versions,
+   check the effective dates in the controlling text, and verify the source review covers
+   all changing topics. Resolve conflicts or drop the claims. Check for beginner shortcuts.
    Run this alongside the keyless read, keeping the readers separate. Use
    `audit.json` to locate inherited content, key echoes, repeated tasks, missing time limits
    and shifts in certainty. These signals cannot establish correctness. For **every** row,
@@ -229,7 +233,7 @@ Run the [blind difficulty review](difficulty.md) for new questions. Require a fr
 
 ## Before the PR
 
-Run `tools/check_sources.py` for each bank with a source file and the appropriate
+Run `python3 -I tools/check_sources.py <id> --new` for each new exam and the appropriate
 `validate_bank.py` (v1) or `validate_v2_bank.py` (v2) per test. Verify state source maps
 and run `python3 -I tools/statefamily/build.py <family> --check` for state versions.
 

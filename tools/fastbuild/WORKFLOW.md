@@ -65,8 +65,14 @@ licences share one official paper. The builder checks that in step 2. The same s
 search per exam for a retirement notice on the owner's own pages and drops retired exams.
 
 ### 2. Research and the fact sheet
-The builder reads the exam owner's own documents and records each one, dated, in `sources.md`.
-It then writes `facts.py`: one plain sentence per fact, with a type and a source tag. It writes
+Follow [Current exam sources](../../docs/current-exam-sources.md) on every run, including cached,
+resumed and prebuilt banks. Reopen the exam owner's outline, format and notices and each
+controlling official text and change history for the target sitting. In the fenced `source-review`
+block in `sources.md`, record an exam row and one row per distinct changing authority or topic
+with both URLs, date checked, edition, applicable effective dates and any conflict decision.
+Require `python3 -I tools/check_sources.py <id> --new` to pass before any questions, including samples.
+
+The builder writes `facts.py`: one plain sentence per fact, with a type and a source tag. It writes
 no questions yet.
 
 - `EVIDENCE` in `facts.py` holds the passage behind each fact: URL, edition, locator and quote,
@@ -92,7 +98,9 @@ when it is:
 4. One study's result.
 5. Unstable, or source-dependent with no source named.
 
-A fact its saved passage does not state is cut too.
+The reader starts at the official index and independently checks the texts and change notices.
+Cut facts missing from the cited passage, superseded for this sitting, disputed without
+resolution or dependent on unread amendments. A narrower stem cannot cure a missing source.
 
 The builder drops the cut facts and adds one only where a category would fall under its count. A
 second round reads only the facts the builder added; when the fix only removed facts, there is no
@@ -169,13 +177,16 @@ results:
 
 Follow [the verification guide](../evidence/README.md) on the **finished bank**, including every
 `prebuilt` bank (it gets step 5 and the novice read first). `tools/fastbuild/review.py` does the
-mechanical work.
+mechanical work. Rerun `python3 -I tools/check_sources.py <id> --new` on final sources and
+after any source edit.
 
 1. **Collect.** `review.py seed` copies each fact's saved passage to its questions. The collector adds
    passages for conditions, wrong options and explanations the fact's passage does not cover, and
    the calculations. `review.py subject` checks every quote and calculation and writes one file per
    100 questions, with the text around each quote.
-2. **Read.** One fresh subject reader per question. It checks the authority, the conditions in the stem,
+2. **Read.** One fresh subject reader per question. Starting at the official index, the reader
+   independently verifies the edition and changes, including the legal provision and effective date
+   for any penalty. It checks the authority, the conditions in the stem,
    the key, why each other option fails and every claim in the explanation, and recomputes the
    numbers. In the same read it names the mistake behind each wrong option and defends each question
    a reader got right from the options alone. Until Dec 21 2026 this took a source check by two readers and
@@ -217,15 +228,17 @@ It adds one line to the run log at the end of this file.
 ## Resuming a deferred exam
 
 An exam that passed the fact gate and was deferred with its questions written goes in both `ids`
-and `resume`. Research adds only what DEFERRED.md names, the fact gate reads only the facts added
-or changed, and the writer keeps the existing questions, except the giveaways DEFERRED.md lists.
-When a gate on the questions stopped it, list it in `factsReady` too and research is skipped. Every later gate runs in full. Do not
+and `resume`. Recheck current sources in step 2 before reuse, even with `factsReady`. If a source
+change affects the bank, send the affected facts back through the fact gate and revise their
+questions. Otherwise address only the gaps and giveaways in DEFERRED.md. Use `factsReady`
+only when a question gate stopped the exam and the facts still hold. Every later gate runs in full. Do not
 resume an exam deferred by the fact gate itself: its sheet was never approved.
 
 ## Gates
 
 | Gate | Pass | Rounds before deferral | Where it is set |
 |---|---|---|---|
+| Current sources | `check_sources.py <id> --new` passes before writing and on final sources | resolve or omit unsupported claims, defer if required coverage is lost | `tools/check_sources.py` |
 | Fact sheet format | `check_facts.py` PASS | builder fixes | `check_facts.py` |
 | Fact level | no fact fails the level test; the last round drops what still fails | 2, then deferred only if a category is short | `GATE.factRounds` |
 | Bank checks | `check_bank.py --require-facts` ALL PASS | builder fixes | `check_bank.py` |
@@ -289,7 +302,7 @@ was deferred. Each row is a failure from that run and the step that now prevents
 Without the Workflow tool, run the same prompts from `fast-build-tests.js` in the same order,
 with the same models. Three rules hold:
 
-1. Never write questions before the fact gate passes.
+1. Require the current source check and the fact gate to pass before writing questions.
 2. Never run the blind review before the options-only gate passes.
 3. Run step 6b after the last edit and before integration, even for prebuilt banks.
 

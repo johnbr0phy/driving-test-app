@@ -302,7 +302,8 @@ def new_build(bank, exam, rows, scores):
     root = TOOLS.parent
     path = bank.resolve().relative_to(root).as_posix()
     require(path not in build_review.base_banks(root, path), "Use the full review for an existing bank")
-    run_tool("check_sources.py", exam)
+    require(re.fullmatch(r"[a-z0-9]+", exam), "Expected a standalone v1 exam")
+    run_tool("check_sources.py", "--file", TOOLS / "next100" / exam / "sources.md", "--new")
     build_review.record(root, path, exam, rows, scores)
 
 

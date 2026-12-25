@@ -17,10 +17,21 @@ bottom of this file and in `tools/next100/QUEUE.md`.
 Load web search with ToolSearch (`select:WebSearch`, and `select:WebFetch` if listed) and confirm
 the real exam's current format before writing anything: who runs it, number of questions, time,
 sections and their weights, marking (negative marking, pass or qualifying marks), languages, and the
-latest notification or syllabus. Prefer the exam body's own site, notification PDF or syllabus.
-Record every source with its URL and the date you checked it in `tools/next100/<id>/sources.md`.
-If a figure cannot be confirmed, leave it out or label it ("guides say", "Tigertest's target").
-Never assert one state's or one year's rule as permanent; date-stamp anything that changes yearly.
+latest notification or syllabus. Follow [Current exam sources](../../docs/current-exam-sources.md).
+On every build, including cached and resumed work, reopen the exam owner's outline, handbook
+and change notices. Read the latest controlling official texts in force for the target sitting
+and check amendments, errata and release notes. For penalties, cite the law itself, provision
+and effective date. These checks take precedence over dates and guide references in older batch
+notes. An outdated handbook cannot establish current law. Resolve conflicting claims or omit
+them. Never work around unread amendments. Defer if required coverage is lost.
+
+In `tools/next100/<id>/sources.md`, date each URL and include a fenced `source-review` block.
+Its JSON array needs one exam row for outline and format and one per distinct changing
+authority or topic (law, standard, guidance or product). Record the authority URL, a separate
+official URL checked for changes, verification date, edition, applicable effective dates and
+any conflict decision.
+Require `python3 -I tools/check_sources.py <id> --new` to pass before writing questions.
+
 These format facts go in `sources.md`, the landing, the FAQ and `lib/examFacts.ts`, never into the
 bank. No question may ask about the test itself (question count, pass mark, wrong answers allowed,
 time, languages, booking, test centre, retakes, how long a pass is valid, who writes the questions,
@@ -74,6 +85,7 @@ files by reading them.
   the real exam matches `sources.md`; say "not affiliated with <body>".
 
 ## Finish
+Rerun `python3 -I tools/check_sources.py <id> --new` on final sources and resolve any failures.
 Print the validator output, the key-longest share, the list of files you wrote, and any decision
 the integrator should check (a hue clash, a fact you could not confirm, a region question). Keep it
 short.

@@ -1,4 +1,6 @@
 """Exercise both change checks against the same base used by a PR."""
+from datetime import datetime, timezone
+import json
 from pathlib import Path
 import re
 import subprocess
@@ -11,6 +13,16 @@ import changes
 import difficulty
 import verify
 from verify import ledger, read, write
+
+
+def current_manifest():
+    entry = dict(kind="exam", topic="Example scope and format", authority="https://example.org/outline",
+                 crossCheck="https://example.org/updates", edition="Example 2025",
+                 checked=datetime.now(timezone.utc).date().isoformat(),
+                 effective="2025-01-01", outcome="confirmed",
+                 finding="The owner lists the 2025 outline for current sittings.")
+    return (f"{entry['authority']}\n{entry['crossCheck']}\n"
+            f"```source-review\n{json.dumps([entry])}\n```\n")
 
 
 class InitialReviewTests(unittest.TestCase):
@@ -28,7 +40,7 @@ class InitialReviewTests(unittest.TestCase):
         write(self.src / "spec.json", dict(id="example", stateCode="EX", questionIdPrefix="EX-",
                                            bankFile=self.bank, sourcesDir="tools/next100/example"))
         write(self.src / "keysources.json", {q["questionId"]: "F001 Rule 1" for q in self.rows})
-        (self.src / "sources.md").write_text("https://example.org/rules")
+        (self.src / "sources.md").write_text("https://example.org/rules\n" + current_manifest())
         (self.src / "facts.py").write_text("# F001 Rule 1")
         review.record(self.root, self.bank, "example", self.rows, dict(blind=9, options=8))
         self.git("add", ".")
@@ -63,10 +75,31 @@ class InitialReviewTests(unittest.TestCase):
             self.assertFalse(verify.main())
 
     def test_changed_sources_and_missing_question_tag(self):
-        (self.src / "sources.md").write_text("https://example.org/revised")
+        (self.src / "sources.md").write_text("https://example.org/revised\n" + current_manifest())
         self.rejected("stale")
         write(self.src / "keysources.json", {})
         self.rejected("fact reference")
+
+    def test_new_build_requires_review_on_its_own_source_list_even_with_valid_digest(self):
+        other = self.root / "tools/other/example/sources.md"
+        other.parent.mkdir(parents=True)
+        other.write_text(current_manifest())
+        (self.src / "sources.md").write_text("https://example.org/rules")
+        scores = dict(blind=9, options=8)
+        with self.assertRaisesRegex(ValueError, "sources.md"):
+            review.record(self.root, self.bank, "example", self.rows, scores)
+        # Simulate an old summary that bound the correct files but lacked the check.
+        with patch.object(verify.check_sources, "require_current"):
+            review.record(self.root, self.bank, "example", self.rows, scores)
+        with patch("passages._download") as download:
+            self.rejected("sources.md")
+            download.assert_not_called()
+
+    def test_new_build_cannot_cover_a_statutory_penalty_with_only_the_exam_outline(self):
+        self.rows[4]["question"] = "Which violation results in a licence suspension?"
+        write(self.root / self.bank, self.rows)
+        with self.assertRaisesRegex(ValueError, "EX-4"):
+            review.record(self.root, self.bank, "example", self.rows, dict(blind=9, options=8))
 
     def test_new_state_copy_and_wrong_bank(self):
         self.rows[0].update(state="CA", sourceQuestionId="BASE-1")

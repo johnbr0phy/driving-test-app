@@ -9,7 +9,9 @@ A sibling of `/build-tests` with the same quality bar and fewer tokens. Nothing 
 flow changes; the two can be used side by side. Fast build is the default (John, 2026-12-03). v1 exams only: a pick that needs v2 or a translated bank goes to `/build-tests`.
 
 The whole flow, its gates and why each step exists: `tools/fastbuild/WORKFLOW.md`. Read it
-before running or changing the pipeline.
+before running or changing the pipeline. Apply [Current exam sources](../../../docs/current-exam-sources.md)
+on every run, including cached research, resumed and prebuilt exams. The builder and independent
+source reader must check the applicable edition and changes before relying on saved work.
 
 What is different:
 - **Facts first** (Dec 2026). Research ends in a fact sheet (`facts.py`), a fresh reader cuts

@@ -13,9 +13,11 @@ research, the fact sheet, then (after the fact gate) questions, only from approv
 Never edit shared files or run git, npm install, next build or the scaffolder.
 
 ## 1. Research (stop rule)
-- Fetch the exam owner's own documents: current outline or blueprint with weights and revision
-  date, candidate handbook (questions, time, pass mark), the law, standard or manual it points to.
-  Check the owner's news page for a newer outline.
+- On every build, including cached and resumed work, reopen the exam owner's outline (weights
+  and revision date), handbook (questions, time, pass mark) and change notices. For each topic,
+  read the latest controlling official text in force for the target sitting and check amendments,
+  errata or release notes. For penalties, cite the law itself, the provision and its effective
+  date. A handbook cannot override the law.
 - **Searches are shared**: keep to your cap; follow links from pages you open. After the outline,
   find one source for every paper and large topic, hardest first, before a second for any
   (hutruck, nodrosje: deferred, part of the outline had no source).
@@ -26,10 +28,17 @@ Never edit shared files or run git, npm install, next build or the scaffolder.
 - `sources.md`: a line that every question is original; sections for outline, format, law or
   standards; each source as title, full https URL, "fetched YYYY-MM-DD", what it gave; what could
   not be confirmed; what was left out.
+- Follow [Current exam sources](../../docs/current-exam-sources.md). Add a fenced `source-review`
+  block to `sources.md`. Its JSON array needs one exam row for outline and format and one row
+  per distinct changing authority or topic (law, standard, guidance or product). Record the
+  authority URL, a separate official URL checked for changes, verification date, edition,
+  applicable effective dates and how you resolved any conflict.
+  Require `python3 -I tools/check_sources.py <id> --new` to pass
+  before writing any questions, including the sample, and rerun it after source changes.
 - For the [evidence gate](../evidence/README.md), cite the final public HTTPS document,
   its edition and the precise page or section for each fact. Use passages whose text can
   be retrieved and matched. If a fact cannot be supported, replace it before writing.
-  Save that passage in `EVIDENCE` (section 2) while the page is open; nobody looks for it again.
+  Save that passage in `EVIDENCE` (section 2) while the page is open so another reader can verify it.
 - **A source must open on GitHub too** (Dec 22 2026: 16 state versions and cfer re-reviewed). Never
   cite www.fda.gov, www.cdc.gov, www.osha.gov or www.hhs.gov: they refuse GitHub's servers. Use the
   regulation on www.govinfo.gov. Fetch a law page several times: section 54.1-700 on
@@ -45,12 +54,12 @@ Never edit shared files or run git, npm install, next build or the scaffolder.
 - **Copies of official documents** (on a training provider's site) count only when word for word
   the owner's; record owner, issue and date beside the URL.
 - **A new outline already announced** (Dec 13 2026, ardmsabd: v26.1 takes effect May 13 2027).
-  Build to the outline in force today, and write the new outline's date and what would change
+  Build to the outline in force for the sitting, and write the new outline's date and what would change
   (categories, weights) in `sources.md`, so the next run can re-weight on time.
 - **A recent amendment you cannot read** (Dec 13 2026, fltlsae: flsenate.gov refused, and a 2025
-  law may have added a prior-conviction route to a higher DUI degree). Keep the key true under
-  both texts by putting the condition in the stem ("with no prior conviction"), and say in
-  `sources.md` what was not verified.
+  law may have added a prior-conviction route to a higher DUI degree). Omit affected facts and
+  record the gap in `sources.md`. Never narrow a stem to work around an unread amendment.
+  Defer the exam if the missing facts are needed for coverage.
 - **One jurisdiction at a time.** A national course with state rules tests the national content.
   A state figure goes in only with the state named in the stem, and only when that state's
   course teaches it.
@@ -145,15 +154,15 @@ what words mean. Mix the types.
    checked against the current official page and dated. A feature with an announced retirement
    date, and the migration steps away from it, stay off the sheet (Dec 22 2026, sc401: 5 cuts). Facts that vary by maker, state or
    source are left out or carry the source in the fact ("NHTSA: up to 5 minutes"); the tag field
-   alone does not count. When two official sources disagree, leave it out, unless one is the
-   manual the exam is set from: then fact and stem name that manual ("S-12 guide: ..."), also
-   where a national code or agency may differ (NFPA 25, USDA).
+   alone does not count. Resolve conflicts against the controlling authority or omit the fact.
+   For a manual-specific practice tested by the exam, name the applicable manual in the fact
+   and stem ("S-12 guide: ..."). Never present outdated manual guidance as law.
    Never a universal rule: a maker's limit, one insurer's policy figure or class label (sgcomgi:
    naming the insurer in the stem does not make it exam content), one manual's label, classification, rule of thumb or preferred technique (a knot, a riding or braking style: nobat, nomc), even with the manual named unless the exam is set from it (Dec 10 2026, cosmoinstructor: BLM, NHI, Idaho POST; coa), another service's practice, orders or gear (Dec 22 2026, uscgab, uscgoiler: Navy-manual names, limits and intervals cut from Coast Guard exams), one contract's specification, or
    another country's glossary term or authority. A threshold, cut-off, age band or time range that
    standard texts give differently (cold shock, night vision, a historical period) fails unless the
-   fact names its source (9 exams; last huvadasz). A rule or figure from an edition over five years old is checked against
-   the current page (coa: 1997 E/M history counts, replaced 2021). Could a candidate taught from another standard text dispute it?
+   fact names its source (9 exams; last huvadasz). Check every edition for superseded rules or
+   figures (coa: 1997 E/M history counts, replaced 2021). Could a candidate taught from another standard text dispute it?
 
 Then read the sheet once with each fact's subject covered: any fact you could guess goes. Run
 `python3 -I tools/fastbuild/check_facts.py tools/next100/<id>` until it passes, and stop.
@@ -409,6 +418,7 @@ python3 -I tools/fastbuild/check_bank.py tools/next100/<id> --category <key>
 ```
 WARN lines are noisy on one category: fix if cheap. When all categories are written:
 ```bash
+python3 -I tools/check_sources.py <id> --new
 python3 -I tools/fastbuild/check_bank.py tools/next100/<id> --require-facts
 ```
 Fix until it prints `ALL PASS`. Fix keys by shortening, never by padding distractors.

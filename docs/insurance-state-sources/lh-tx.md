@@ -58,7 +58,7 @@ Texas Insurance Code chapters from the Legislature's statute file server behind 
 - 4.611 (reinstatement within three years, for LH-PROV-005 override)
 - 11.506 (HMO evidence of coverage: (b)(3) cancellation notice 15 days for fraud, 30 days nonpayment; (b)(12) grace at least 30 days)
 - 19.1003 (CE 24 hours; 10 for certain limited licenses)
-- 21.704, 21.705 (HIV testing: two ELISAs confirmed by Western Blot; no sexual orientation underwriting)
+- 21.704 (nondiscrimination); §21.705 amended effective December 9, 2026, replacing the old ELISA/Western Blot prescription with the current CDC laboratory HIV testing algorithm for serum/plasma and FDA-approved tests and procedures. See [Texas Register July 31, 2026 proposal, 51 TexReg 4995](https://www.sos.texas.gov/sites/default/files/register/issue-75c99111-2026-07-31/html/July312026/Proposed%20Rules/28.INSURANCE.html) and [December 4 adoption without changes, TRD-202605013](https://txsos-prod.sos.texas.gov/sites/default/files/register/issue-2ae5b18d-2026-12-04/html/December42026/Adopted%20Rules/28.INSURANCE.html), both read December 24, 2026.
 
 HMO PCP assignment: TIC 843.315(d), (e), (h) (in `src/IN.843.htm`).
 
@@ -85,7 +85,7 @@ HMO PCP assignment: TIC 843.315(d), (e), (h) (in `src/IN.843.htm`).
 | LHTX-TXLIF-002 | TIC 1101.009(a), (b) |
 | LHTX-TXLIF-003 | TIC 1101.011(a) |
 | LHTX-TXANN-001 | 28 TAC 4.2311(a), (c) |
-| LHTX-TXUND-001 | 28 TAC 21.705; 21.704(a) |
+| LHTX-TXUND-001 | Amended 28 TAC 21.705(1), (2)(A)-(B), (3), effective December 9, 2026 |
 | LHTX-TXHMO-001 | 28 TAC 11.506(b)(12) |
 | LHTX-TXHMO-002 | 28 TAC 11.506(b)(3)(A)(i)-(iii) |
 | LHTX-TXHMO-003 | TIC 843.315(d), (e), (h) |

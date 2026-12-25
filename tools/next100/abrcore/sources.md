@@ -53,9 +53,10 @@ Each fact and question maps to an entry below or to the named guides above throu
 - [F026, F039] ACR Lung-RADS v2026 assessment categories https://edge.sitecorecloud.io/americancoldf5f-acrorgf92a-productioncb02-3650/media/ACR/Files/RADS/Lung-RADS/Lung-RADS-2026-Assessment-Categories.pdf
 - [F027, F034] Interstitial lung diseases https://pmc.ncbi.nlm.nih.gov/articles/PMC7121385/
 - [F028] Imaging the prevascular mediastinum https://pmc.ncbi.nlm.nih.gov/articles/PMC8794420/
-- [F029, F032, F035, F036, F037, F040] Classical signs in thoracic radiology https://pmc.ncbi.nlm.nih.gov/articles/PMC4541161/
+- [F029] Imaging the Chest https://pmc.ncbi.nlm.nih.gov/articles/PMC8139021/
+- [F032, F035, F036, F037, F040] Classical signs in thoracic radiology https://pmc.ncbi.nlm.nih.gov/articles/PMC4541161/
 - [F030] Congenital lung diseases in adults https://pmc.ncbi.nlm.nih.gov/articles/PMC8557233/pdf/
-- [F031] Emergency chest radiographs https://pmc.ncbi.nlm.nih.gov/articles/PMC2937850/
+- [F031] Chest Roentgenography for Pulmonary Evaluation https://www.ncbi.nlm.nih.gov/books/NBK370/
 - [F033] ATS/ERS/JRS/ALAT pulmonary fibrosis guideline https://pmc.ncbi.nlm.nih.gov/articles/PMC9851481/
 - [F038] MRI of locally advanced lung cancer https://pmc.ncbi.nlm.nih.gov/articles/PMC13019103/
 - [F041] Liver Imaging Reporting and Data System (LI-RADS) Version 2018 - Imaging of Hepatocellular Carcinoma in At-Risk Patients https://pmc.ncbi.nlm.nih.gov/articles/PMC6677371/
@@ -175,3 +176,9 @@ Each fact and question maps to an entry below or to the named guides above throu
 - [F157] 10 CFR 20.1906 https://www.law.cornell.edu/cfr/text/10/20.1906
 - [F158] 10 CFR 35.204 https://www.law.cornell.edu/cfr/text/10/35.204
 - [F159] 10 CFR 35.63 https://www.law.cornell.edu/cfr/text/10/35.63
+
+## Image archive
+
+All 22 images ship with the site under `public/figures/abrcore`. No build or browser request to an external host is needed. `figures.json` lists each question, file, SHA-256 digest, source page, attribution, rights and size. The 20 WebP files are lossless display copies of pinned public-domain and CC0 images archived in LayeredHuman and Sports Medicine X-Ray Academy. They retain the image content without EXIF or other source metadata. For the two CC0 MRI slices see `mri-sources.txt`.
+
+The cases are fictional. A scan illustrates a finding or anatomy. A normal comparison is a separate example, and the supplemental hip view is a lateral view of the condition described in the question. The patient's history, technical settings and procedural details are supplied by the question.

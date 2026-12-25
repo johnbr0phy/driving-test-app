@@ -1,190 +1,182 @@
-// Illustrative examples. The clinical vignettes supply the findings independently.
-// File pages document the public-domain releases. See tools/next100/abrcore/mri-sources.txt
-// for the anonymized DICOM sources of the local images.
+// Clinical vignettes supply the findings independently. The browser loads only
+// these local copies. Attribution, archive URLs and image checksums are in
+// tools/next100/abrcore/figures.json. MRI acquisition details are in mri-sources.txt.
 export interface RadiologyImage {
-  src: string;
+  src: `/figures/abrcore/${string}`;
   label: string;
   alt: string;
   author: string;
   license: "CC0" | "Public domain";
-  page: string;
+  kind?: "Normal comparison" | "Anatomy reference" | "Supplemental view";
 }
 
 export const RADIOLOGY_IMAGES: Partial<Record<string, RadiologyImage>> = {
-  "ABRCORE-BRE-004": {
-    "src": "https://upload.wikimedia.org/wikipedia/commons/e/e6/Histopathology_of_a_radial_scar_of_the_breast.jpg",
-    "label": "Breast biopsy",
-    "alt": "Stained tissue section with ducts radiating from a fibrous center.",
-    "author": "Mikael Häggström",
-    "license": "CC0",
-    "page": "https://commons.wikimedia.org/wiki/File:Histopathology_of_a_radial_scar_of_the_breast.jpg"
+  "ABRCORE-BRE-003": {
+    "src": "/figures/abrcore/bre-003.webp",
+    "label": "Mammogram",
+    "alt": "Arrow indicating a small lesion near the posterior edge of the image.",
+    "author": "National Cancer Institute, photographer unknown",
+    "license": "Public domain"
   },
-  "ABRCORE-CVS-002": {
-    "src": "https://upload.wikimedia.org/wikipedia/commons/6/60/MR_CoA_maal.png",
-    "label": "Aortic MRI",
-    "alt": "MR view of the thoracic aorta with focal narrowing near the arch.",
-    "author": "Ekko (assumed per Wikimedia Commons)",
+  "ABRCORE-GIT-009": {
+    "src": "/figures/abrcore/git-009.webp",
+    "label": "Upper abdominal CT",
+    "alt": "Axial CT showing the smooth outer contour of the liver with a coronal locator.",
+    "author": "Mikael Häggström, M.D.",
+    "license": "CC0",
+    "kind": "Normal comparison"
+  },
+  "ABRCORE-INT-006": {
+    "src": "/figures/abrcore/int-006.webp",
+    "label": "AP pelvis",
+    "alt": "Frontal radiograph showing both femoral heads and the pubic symphysis.",
+    "author": "Staff at the Department of Radiology, UC San Diego Health",
     "license": "Public domain",
-    "page": "https://commons.wikimedia.org/wiki/File:MR_CoA_maal.png"
+    "kind": "Anatomy reference"
   },
-  "ABRCORE-GIT-003": {
-    "src": "https://upload.wikimedia.org/wikipedia/commons/3/3a/CT_of_small_bowel_volvulus.jpg",
-    "label": "Abdominal CT",
-    "alt": "Small bowel loop with two adjacent points of narrowing.",
+  "ABRCORE-MSK-004": {
+    "src": "/figures/abrcore/msk-004.webp",
+    "label": "Lateral wrist",
+    "alt": "Normal alignment of the radius, lunate and capitate in profile.",
     "author": "Mikael Häggström",
     "license": "CC0",
-    "page": "https://commons.wikimedia.org/wiki/File:CT_of_small_bowel_volvulus.jpg"
-  },
-  "ABRCORE-GIT-013": {
-    "src": "https://upload.wikimedia.org/wikipedia/commons/4/44/CT_scan_of_an_accessory_spleen.jpg",
-    "label": "Abdominal CT",
-    "alt": "Coronal CT with a round soft tissue nodule near the pancreatic tail.",
-    "author": "Mikael Häggström, with Hellerhoff credited on Commons",
-    "license": "CC0",
-    "page": "https://commons.wikimedia.org/wiki/File:CT_scan_of_an_accessory_spleen.jpg"
-  },
-  "ABRCORE-GIT-016": {
-    "src": "https://upload.wikimedia.org/wikipedia/commons/9/94/Sigmoidvolvulus.jpg",
-    "label": "Abdominal radiograph",
-    "alt": "Markedly distended loop of colon extending up from the pelvis.",
-    "author": "Mont4nha",
-    "license": "CC0",
-    "page": "https://commons.wikimedia.org/wiki/File:Sigmoidvolvulus.jpg"
-  },
-  "ABRCORE-GUT-003": {
-    "src": "https://upload.wikimedia.org/wikipedia/commons/2/24/Endometrioma.jpg",
-    "label": "Pelvic ultrasound",
-    "alt": "Transvaginal view of an ovarian cyst with low-level internal echoes.",
-    "author": "Mikael Häggström",
-    "license": "CC0",
-    "page": "https://commons.wikimedia.org/wiki/File:Endometrioma.jpg"
-  },
-  "ABRCORE-THX-007": {
-    "src": "https://upload.wikimedia.org/wikipedia/commons/5/51/X-ray_of_lobar_pneumonia.jpg",
-    "label": "Chest radiograph",
-    "alt": "Airspace opacity obscuring the right heart border.",
-    "author": "Mikael Häggström",
-    "license": "CC0",
-    "page": "https://commons.wikimedia.org/wiki/File:X-ray_of_lobar_pneumonia.jpg"
-  },
-  "ABRCORE-THX-010": {
-    "src": "https://upload.wikimedia.org/wikipedia/commons/e/e6/Chest_X-ray_of_sarcoidosis_nodules.png",
-    "label": "Chest radiograph",
-    "alt": "Frontal view of both lungs with multiple small nodular opacities.",
-    "author": "Mikael Häggström",
-    "license": "CC0",
-    "page": "https://commons.wikimedia.org/wiki/File:Chest_X-ray_of_sarcoidosis_nodules.png"
-  },
-  "ABRCORE-THX-014": {
-    "src": "https://upload.wikimedia.org/wikipedia/commons/1/10/Guz_Pancoasta.jpg",
-    "label": "Chest radiograph",
-    "alt": "Frontal view of the chest with a right apical mass.",
-    "author": "Jojo (Polish Wikipedia)",
-    "license": "Public domain",
-    "page": "https://commons.wikimedia.org/wiki/File:Guz_Pancoasta.jpg"
-  },
-  "ABRCORE-ULT-007": {
-    "src": "https://upload.wikimedia.org/wikipedia/commons/4/40/Hemorrhagic_ovarian_cyst.jpg",
-    "label": "Pelvic ultrasound",
-    "alt": "Ovarian lesion with fine internal strands.",
-    "author": "Mikael Häggström",
-    "license": "CC0",
-    "page": "https://commons.wikimedia.org/wiki/File:Hemorrhagic_ovarian_cyst.jpg"
-  },
-  "ABRCORE-ULT-009": {
-    "src": "https://upload.wikimedia.org/wikipedia/commons/5/5d/Ultrasonography_of_deep_vein_thrombosis_of_the_femoral_vein.jpg",
-    "label": "Venous ultrasound",
-    "alt": "Doppler study of the femoral vessels with absent flow in part of the view.",
-    "author": "Mikael Häggström",
-    "license": "CC0",
-    "page": "https://commons.wikimedia.org/wiki/File:Ultrasonography_of_deep_vein_thrombosis_of_the_femoral_vein.jpg"
-  },
-  "ABRCORE-NUC-009": {
-    "src": "https://upload.wikimedia.org/wikipedia/commons/archive/6/69/20101123074659!Brownfat_PETCT.jpg",
-    "label": "FDG PET/CT",
-    "alt": "FDG uptake in fat in the neck and upper chest.",
-    "author": "Hg6996",
-    "license": "Public domain",
-    "page": "https://commons.wikimedia.org/wiki/File:Brownfat_PETCT.jpg"
-  },
-  "ABRCORE-MSK-001": {
-    "src": "https://upload.wikimedia.org/wikipedia/commons/d/dd/X-ray_of_patellar_subluxation.jpg",
-    "label": "Knee radiograph",
-    "alt": "Skyline view with mild lateral displacement of the patella.",
-    "author": "Mikael Häggström",
-    "license": "CC0",
-    "page": "https://commons.wikimedia.org/wiki/File:X-ray_of_patellar_subluxation.jpg"
+    "kind": "Normal comparison"
   },
   "ABRCORE-MSK-005": {
-    "src": "https://upload.wikimedia.org/wikipedia/commons/b/b9/SegondFracture.JPG",
+    "src": "/figures/abrcore/msk-005.webp",
     "label": "Knee radiograph",
     "alt": "Small avulsed fragment at the lateral tibial rim.",
     "author": "Ellisbjohns",
-    "license": "Public domain",
-    "page": "https://commons.wikimedia.org/wiki/File:SegondFracture.JPG"
+    "license": "Public domain"
   },
-  "ABRCORE-MSK-011": {
-    "src": "https://upload.wikimedia.org/wikipedia/commons/3/39/Chondrocalcinosis.jpg",
-    "label": "Knee radiograph",
-    "alt": "Linear calcification at the knee joint line.",
-    "author": "Taokinesis",
-    "license": "CC0",
-    "page": "https://commons.wikimedia.org/wiki/File:Chondrocalcinosis.jpg"
-  },
-  "ABRCORE-MSK-012": {
-    "src": "https://upload.wikimedia.org/wikipedia/commons/9/9b/Erosive_osteoarthritis_with_gull-wing_appearance.jpg",
-    "label": "Hand radiograph",
-    "alt": "Interphalangeal joints with central erosions.",
+  "ABRCORE-MSK-006": {
+    "src": "/figures/abrcore/msk-006.webp",
+    "label": "Frontal ankle",
+    "alt": "Normal spacing between the distal tibia and fibula.",
     "author": "Mikael Häggström",
     "license": "CC0",
-    "page": "https://commons.wikimedia.org/wiki/File:Erosive_osteoarthritis_with_gull-wing_appearance.jpg"
+    "kind": "Normal comparison"
+  },
+  "ABRCORE-MSK-008": {
+    "src": "/figures/abrcore/msk-008.webp",
+    "label": "Lateral foot",
+    "alt": "Lateral view showing the plantar contour of the calcaneus and the heel pad.",
+    "author": "Mikael Häggström, M.D.",
+    "license": "CC0",
+    "kind": "Anatomy reference"
+  },
+  "ABRCORE-MSK-013": {
+    "src": "/figures/abrcore/msk-013.webp",
+    "label": "PA hand",
+    "alt": "Normal cortical margins of the middle phalanges.",
+    "author": "Mikael Häggström, M.D.",
+    "license": "CC0",
+    "kind": "Normal comparison"
   },
   "ABRCORE-MSK-015": {
-    "src": "https://upload.wikimedia.org/wikipedia/commons/8/85/Shoulder_dislocation,_anteroposterior_after_reduction,_with_Bankart_and_Hill-Sachs_lesions,_without_labels.jpg",
+    "src": "/figures/abrcore/msk-015.webp",
     "label": "Shoulder radiograph",
     "alt": "Post-reduction AP view with a humeral head defect and a glenoid rim fragment.",
     "author": "Mikael Häggström",
-    "license": "CC0",
-    "page": "https://commons.wikimedia.org/wiki/File:Shoulder_dislocation,_anteroposterior_after_reduction,_with_Bankart_and_Hill-Sachs_lesions,_without_labels.jpg"
+    "license": "CC0"
   },
-  "ABRCORE-NEU-005": {
-    "src": "https://upload.wikimedia.org/wikipedia/commons/e/e6/WallenbergInfarct001.jpg",
-    "label": "Brain MRI",
-    "alt": "Axial diffusion-weighted image with a bright focus in the lateral medulla.",
-    "author": "John S. To, MD",
+  "ABRCORE-NEU-006": {
+    "src": "/figures/abrcore/neu-006.webp",
+    "label": "Head CT",
+    "alt": "Normal axial head CT at the level of the deep gray nuclei, with sagittal locator.",
+    "author": "Mikael Häggström, M.D.",
+    "license": "CC0",
+    "kind": "Normal comparison"
+  },
+  "ABRCORE-NEU-016": {
+    "src": "/figures/abrcore/neu-016.webp",
+    "label": "Lateral cervical spine",
+    "alt": "Normal alignment of C2 and C3 on a lateral radiograph.",
+    "author": "Staff at the Department of Radiology, UC San Diego Health",
     "license": "Public domain",
-    "page": "https://commons.wikimedia.org/wiki/File:WallenbergInfarct001.jpg"
+    "kind": "Normal comparison"
   },
-  "ABRCORE-PED-008": {
-    "src": "https://upload.wikimedia.org/wikipedia/commons/7/7f/Necrotising_enterocolitis.jpg",
-    "label": "Abdominal radiograph",
-    "alt": "Abdominal film of a newborn with abnormal bowel gas.",
-    "author": "Adityagupta95",
+  "ABRCORE-PED-011": {
+    "src": "/figures/abrcore/ped-011.webp",
+    "label": "Adult elbow",
+    "alt": "Frontal radiograph showing normal adult radiocapitellar alignment.",
+    "author": "Mikael Häggström, M.D.",
     "license": "CC0",
-    "page": "https://commons.wikimedia.org/wiki/File:Necrotising_enterocolitis.jpg"
+    "kind": "Anatomy reference"
   },
   "ABRCORE-PED-012": {
-    "src": "https://upload.wikimedia.org/wikipedia/commons/8/83/Trethowan%27s_sign_seen_in_SCFE.jpg",
-    "label": "Pelvic radiograph",
-    "alt": "Frontal view of the hips with abnormal alignment of the femoral head and neck.",
-    "author": "Dr. Vijaya Chandar",
-    "license": "CC0",
-    "page": "https://commons.wikimedia.org/wiki/File:Trethowan%27s_sign_seen_in_SCFE.jpg"
+    "src": "/figures/abrcore/ped-012.webp",
+    "label": "Frog-leg lateral hip",
+    "alt": "Lateral view showing displacement of the femoral head relative to the neck.",
+    "author": "Mikir (English Wikipedia)",
+    "license": "Public domain",
+    "kind": "Supplemental view"
+  },
+  "ABRCORE-PHY-002": {
+    "src": "/figures/abrcore/phy-002.webp",
+    "label": "Mammogram",
+    "alt": "Craniocaudal view of the right breast with chest wall on the right side of the image.",
+    "author": "National Cancer Institute, photographer unknown",
+    "license": "Public domain",
+    "kind": "Anatomy reference"
   },
   "ABRCORE-PHY-003": {
     "src": "/figures/abrcore/brain-1.png",
     "label": "Brain MRI",
     "alt": "Parasagittal brain image with dark fluid in the sulci.",
     "author": "dfsp-spirit",
-    "license": "CC0",
-    "page": "https://github.com/dfsp-spirit/sub-01/tree/165428dea0eae88536063894af68686bea686c1c"
+    "license": "CC0"
   },
   "ABRCORE-PHY-015": {
     "src": "/figures/abrcore/brain-2.png",
     "label": "Brain MRI",
     "alt": "Parasagittal brain image with bright fluid in the sulci.",
     "author": "dfsp-spirit",
+    "license": "CC0"
+  },
+  "ABRCORE-PHY-016": {
+    "src": "/figures/abrcore/phy-016.webp",
+    "label": "Axial CT",
+    "alt": "Transverse section at the diaphragm showing a wider side-to-side than front-to-back dimension.",
+    "author": "Mikael Häggström, M.D.",
     "license": "CC0",
-    "page": "https://github.com/dfsp-spirit/sub-01/tree/165428dea0eae88536063894af68686bea686c1c"
+    "kind": "Anatomy reference"
+  },
+  "ABRCORE-THX-005": {
+    "src": "/figures/abrcore/thx-005.webp",
+    "label": "Expiratory chest film",
+    "alt": "Left chest port and a fine line with no vascular markings between the line and the left chest wall.",
+    "author": "Mikael Häggström, M.D.",
+    "license": "CC0"
+  },
+  "ABRCORE-THX-007": {
+    "src": "/figures/abrcore/thx-007.webp",
+    "label": "Chest CT",
+    "alt": "Axial, coronal and sagittal images show right-sided consolidation between two fissures.",
+    "author": "Mikael Häggström, M.D.",
+    "license": "CC0"
+  },
+  "ABRCORE-THX-013": {
+    "src": "/figures/abrcore/thx-013.webp",
+    "label": "PA chest film",
+    "alt": "Single right cardiac contour on a normal frontal chest radiograph.",
+    "author": "Mikael Häggström",
+    "license": "CC0",
+    "kind": "Normal comparison"
+  },
+  "ABRCORE-ULT-004": {
+    "src": "/figures/abrcore/ult-004.webp",
+    "label": "Liver ultrasound",
+    "alt": "Normal hepatic vessels and bright curved interface at the diaphragm.",
+    "author": "Mikael Häggström",
+    "license": "CC0",
+    "kind": "Normal comparison"
+  },
+  "ABRCORE-ULT-009": {
+    "src": "/figures/abrcore/ult-009.webp",
+    "label": "Venous Doppler",
+    "alt": "Color Doppler showing femoral vessels and a region without color flow.",
+    "author": "Mikael Häggström, M.D.",
+    "license": "CC0"
   }
 };

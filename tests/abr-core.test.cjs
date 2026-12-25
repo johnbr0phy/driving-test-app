@@ -2,6 +2,8 @@ require("tsx/cjs");
 const test = require("node:test");
 const assert = require("node:assert/strict");
 const fs = require("node:fs");
+const { createHash } = require("node:crypto");
+const credits = require("../tools/next100/abrcore/figures.json");
 const path = require("node:path");
 const { getExamById } = require("../lib/exams");
 const { getSignIdForQuestion, signImagePath } = require("../lib/signImages");
@@ -26,17 +28,20 @@ test("ABR Core uses every question once across four mixed forms and preserves th
     }
   }
   assert.equal(ids.size, 200);
+  assert.equal(Object.keys(RADIOLOGY_IMAGES).length, 22);
+  assert.deepEqual(Object.keys(credits).sort(), Object.keys(RADIOLOGY_IMAGES).sort());
   for (const [id, image] of Object.entries(RADIOLOGY_IMAGES)) {
     assert.ok(ids.has(id), id);
     assert.ok(image.alt && image.author && image.label);
     assert.ok(["CC0", "Public domain"].includes(image.license));
     assert.equal(signImagePath(getSignIdForQuestion(id)), image.src);
-    if (image.src.startsWith("/")) {
-      assert.ok(fs.existsSync(path.join(__dirname, "../public", image.src)));
-      assert.match(image.page, /^https:\/\/github\.com\/dfsp-spirit\/sub-01\//);
-    } else {
-      assert.match(image.src, /^https:\/\/upload\.wikimedia\.org\/wikipedia\/commons\//);
-      assert.match(image.page, /^https:\/\/commons\.wikimedia\.org\/wiki\/File:/);
-    }
+    assert.match(image.src, /^\/figures\/abrcore\/[a-z0-9-]+\.(png|webp)$/);
+    const contents = fs.readFileSync(path.join(__dirname, "../public", image.src));
+    const record = credits[id];
+    assert.equal(record.license, image.license);
+    assert.equal(record.author, image.author);
+    assert.equal(record.file, image.src);
+    assert.match(record.page, /^https:\/\/(commons\.wikimedia\.org\/wiki\/File:|github\.com\/dfsp-spirit\/sub-01\/)/);
+    assert.equal(createHash("sha256").update(contents).digest("hex"), record.sha256, id);
   }
 });

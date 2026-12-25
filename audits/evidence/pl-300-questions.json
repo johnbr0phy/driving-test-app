@@ -15,9 +15,9 @@
       ],
       "calculations": [],
       "review": {
-        "revision": "62ed0ebc4cd423ef9ae89ca5ebe67619bbc4e8259b8dc5ce3829dcfc3029b86a",
-        "reviewer": "independent-g3-review",
-        "reason": "Price and Cost are same-table columns. Each competing predicate references Margin, violating the explicit Boolean filter prohibition on measures.",
+        "revision": "7c0fabc5125f9e871f9c0ac3f37707f3fef2653822cd7145e5f85cef61526f4a",
+        "reviewer": "/root/spanish_review_v2",
+        "reason": "Same-table comparison, measures forbidden.",
         "math": "none",
         "official": true,
         "question": true,
@@ -25,7 +25,7 @@
         "alternatives": true,
         "explanation": true
       },
-      "verified_on": "2026-12-21",
+      "verified_on": "2026-12-24",
       "documents": {
         "https://learn.microsoft.com/en-us/dax/calculate-function-dax": "b728a30debd9ed379e906173b2a53958193ba832fd377478c69091b3300d79d5"
       }
@@ -50,9 +50,9 @@
       ],
       "calculations": [],
       "review": {
-        "revision": "a6738772d31d77131c616fd085107ced1b1acf5f487b0a9b44defb258c5299e8",
-        "reviewer": "independent-g3-review",
-        "reason": "REMOVEFILTERS only clears filters. ALL, ALLEXCEPT and ALLNOBLANKROW belong to the ALL family that can also produce tables.",
+        "revision": "53c5eac23657b74d754ab7632ef4bc3435845d9be22b091e597532be65c98571",
+        "reviewer": "/root/spanish_review_v2",
+        "reason": "REMOVEFILTERS with no table versus ALL variants.",
         "math": "none",
         "official": true,
         "question": true,
@@ -60,7 +60,7 @@
         "alternatives": true,
         "explanation": true
       },
-      "verified_on": "2026-12-21",
+      "verified_on": "2026-12-24",
       "documents": {
         "https://learn.microsoft.com/en-us/dax/calculate-function-dax": "b728a30debd9ed379e906173b2a53958193ba832fd377478c69091b3300d79d5",
         "https://learn.microsoft.com/en-us/dax/removefilters-function-dax": "8969525ca54208c5fc499d1801aa5adb64bfe9d718053dde4c9aa569539df4a8"
@@ -79,9 +79,9 @@
       ],
       "calculations": [],
       "review": {
-        "revision": "b3046dfbb377b763d9d4546fbbbe6558f385ae824f57ade9f2f786bca1dfd585",
-        "reviewer": "independent-g3-review",
-        "reason": "ALLEXCEPT retains the named Country filter and clears City from that table. Reversing them, keeping both or clearing both contradicts the exception list.",
+        "revision": "5d453f814aee7586cc7bffcb5a83074c2dd484a5b31282e3566d4b2a928c6f98",
+        "reviewer": "/root/spanish_review_v2",
+        "reason": "ALLEXCEPT preserves Country.",
         "math": "none",
         "official": true,
         "question": true,
@@ -89,7 +89,7 @@
         "alternatives": true,
         "explanation": true
       },
-      "verified_on": "2026-12-21",
+      "verified_on": "2026-12-24",
       "documents": {
         "https://learn.microsoft.com/en-us/dax/allexcept-function-dax": "570bb8f2887266e5142cb4c682e29bcdb00062f27b76f23cff527fd4b4794a5a"
       }
@@ -121,9 +121,9 @@
       ],
       "calculations": [],
       "review": {
-        "revision": "e3cdd9674959491939acfd9b220a79aaa3271acbd4c04a6cdc768f558ffb93c4",
-        "reviewer": "independent-g3-review",
-        "reason": "Private sources cannot share the folding partition while privacy rules apply. Folding plus ignored privacy permits inlining the CSV in SQL, while disabling folding removes that optimization.",
+        "revision": "572e5506044d46c3dfcb3066c88c690017b7a876de407160364ee9fbadec5ae9",
+        "reviewer": "/root/spanish_review_v2",
+        "reason": "Query folding and privacy firewall exact.",
         "math": "none",
         "official": true,
         "question": true,
@@ -131,7 +131,7 @@
         "alternatives": true,
         "explanation": true
       },
-      "verified_on": "2026-12-21",
+      "verified_on": "2026-12-24",
       "documents": {
         "https://learn.microsoft.com/en-us/power-query/data-privacy-firewall": "5ad605e6f40180167877bec8ce305ea297dfef4d4640bdc6e1353bcb74d79a3a"
       }
@@ -149,9 +149,9 @@
       ],
       "calculations": [],
       "review": {
-        "revision": "506841e891008c0478911748f446fdff5f669ce7eb45017d5f9862311972b3f2",
-        "reviewer": "independent-g3-review",
-        "reason": "The Query option expressly consumes a list query. Single-column tables, records and comma-separated scalar text retain incompatible output types.",
+        "revision": "757cc672426f6046f3a147c40cdfcfab2b089c76ecf390d44a1504af4d4ee48f",
+        "reviewer": "/root/spanish_review_v2",
+        "reason": "Suggested query List.",
         "math": "none",
         "official": true,
         "question": true,
@@ -159,7 +159,7 @@
         "alternatives": true,
         "explanation": true
       },
-      "verified_on": "2026-12-21",
+      "verified_on": "2026-12-24",
       "documents": {
         "https://learn.microsoft.com/en-us/power-query/power-query-query-parameters": "133005ad2c7a1ae9b08b8e01d4595e07e3b787f7eabde29371dd06a92be6b9e5"
       }
@@ -177,9 +177,9 @@
       ],
       "calculations": [],
       "review": {
-        "revision": "ecf863c95cb6695e6b2c031a2500d0cb3a5d22a701151a33924d24ef37fd3caf",
-        "reviewer": "independent-g3-review",
-        "reason": "Microsoft specifies Build as the additional model grant for a Viewer using Analyze in Excel. Read, Write and Reshare are not this named permission.",
+        "revision": "d6d6f192ebdb21895ce12efcfdae5cf017c402f03a4999ad3de379848ee010e6",
+        "reviewer": "/root/spanish_review_v2",
+        "reason": "Viewer needs added Build for Analyze in Excel.",
         "math": "none",
         "official": true,
         "question": true,
@@ -187,7 +187,7 @@
         "alternatives": true,
         "explanation": true
       },
-      "verified_on": "2026-12-21",
+      "verified_on": "2026-12-24",
       "documents": {
         "https://learn.microsoft.com/en-us/power-bi/collaborate-share/service-roles-new-workspaces": "1f298e69cad19b93be19371599a3c849ef2c1410416ecc43982ca59f42ef2b21"
       }
@@ -205,9 +205,9 @@
       ],
       "calculations": [],
       "review": {
-        "revision": "452caf21c40f881780bb5c713e72aa42295d551b94ef323023154b1ee12feb16",
-        "reviewer": "independent-g3-review",
-        "reason": "RLS defaults to one-way propagation even on a bidirectional relationship. Dual security flow requires its own setting, and no visual choice governs this propagation.",
+        "revision": "5a229befdaf5557f78f2d57a28d3967b7a95aca5e694edaad9dda9afb39b9382",
+        "reviewer": "/root/spanish_review_v2",
+        "reason": "Default single-direction RLS even with crossfilter both.",
         "math": "none",
         "official": true,
         "question": true,
@@ -215,7 +215,7 @@
         "alternatives": true,
         "explanation": true
       },
-      "verified_on": "2026-12-21",
+      "verified_on": "2026-12-24",
       "documents": {
         "https://learn.microsoft.com/en-us/fabric/security/service-admin-row-level-security": "8e967c30bcb689e64c6a5f1136a7896e0abbdd0a9a0d7c1f0ad02265430cdfd1"
       }
@@ -240,9 +240,9 @@
       ],
       "calculations": [],
       "review": {
-        "revision": "7f78faa0c7d17ac18191b758cd0bd9d0837bbed6bc4073f6295b7f15386fcb85",
-        "reviewer": "independent-g3-review",
-        "reason": "Current Microsoft guidance identifies Design > Import theme for an existing JSON file. Download exports, Home is the wrong tab and data import does not apply a theme.",
+        "revision": "2d389bb12682f79e80c85d91a6840ec96cbd3311906a148a42322dacd472ca73",
+        "reviewer": "/root/spanish_review_v2",
+        "reason": "Design Import theme.",
         "math": "none",
         "official": true,
         "question": true,
@@ -250,7 +250,7 @@
         "alternatives": true,
         "explanation": true
       },
-      "verified_on": "2026-12-21",
+      "verified_on": "2026-12-24",
       "documents": {
         "https://learn.microsoft.com/en-us/power-bi/create-reports/desktop-report-themes": "b0cbd55040cbc83917e34ee19f98fc4d9d4fba4b4a45b2eb72818a82b06ae85a"
       }
@@ -275,9 +275,9 @@
       ],
       "calculations": [],
       "review": {
-        "revision": "b96d483afc2bad59730a44bd322e8f9eb25a09d0519f0ce2c2e15669357b7add",
-        "reviewer": "independent-g3-review",
-        "reason": "The target page needs the matching source field in its dedicated drillthrough well. Summary filters and ordinary page filters do not register the destination.",
+        "revision": "2aaea20013ab0dd0509dd5361483dbda7cd1d77229f7cdacbc87dfcfa8d65116",
+        "reviewer": "/root/spanish_review_v2",
+        "reason": "Target Drillthrough matching field.",
         "math": "none",
         "official": true,
         "question": true,
@@ -285,7 +285,7 @@
         "alternatives": true,
         "explanation": true
       },
-      "verified_on": "2026-12-21",
+      "verified_on": "2026-12-24",
       "documents": {
         "https://learn.microsoft.com/en-us/power-bi/create-reports/desktop-drillthrough": "f08a8511b8e2262ed7b44ed6bbcdb82bdef31f0e13aa74382ef7571cf8789dc2"
       }
@@ -310,9 +310,9 @@
       ],
       "calculations": [],
       "review": {
-        "revision": "1433df6a7d150563f1c6fd8fb62227b4bb9cc4285856c1b96692af69a3ce46d7",
-        "reviewer": "independent-g3-review",
-        "reason": "Page Information activates the tooltip. The template only changes dimensions and other sizes work, excluding template-only, both-required and neither-required choices.",
+        "revision": "a7c8ddaf58bf628821b3364ed14545e3508b41ff84f31384578c9dce3c394944",
+        "reviewer": "/root/spanish_review_v2",
+        "reason": "Tooltip on.",
         "math": "none",
         "official": true,
         "question": true,
@@ -320,7 +320,7 @@
         "alternatives": true,
         "explanation": true
       },
-      "verified_on": "2026-12-21",
+      "verified_on": "2026-12-24",
       "documents": {
         "https://learn.microsoft.com/en-us/power-bi/create-reports/desktop-tooltips": "6a8026e8750bb91841abec5b27964053d244fc933deb30dd1958adcd982ca8cd"
       }
@@ -338,9 +338,9 @@
       ],
       "calculations": [],
       "review": {
-        "revision": "8a7d4e43f6d79d095c4e767cb52f1a6a374e243076a54b4f882bc064bce75500",
-        "reviewer": "independent-g3-review",
-        "reason": "The synchronization setting still applies selections when the slicer is hidden. West therefore filters page 3 and the slicer stays unseen, unlike the visible or unchanged alternatives.",
+        "revision": "ecdceb410f9c3947f98ca703ec3e390fe2545a2da0106832939f64a55528074d",
+        "reviewer": "/root/spanish_review_v2",
+        "reason": "Sync selection hidden slicer.",
         "math": "none",
         "official": true,
         "question": true,
@@ -348,7 +348,7 @@
         "alternatives": true,
         "explanation": true
       },
-      "verified_on": "2026-12-21",
+      "verified_on": "2026-12-24",
       "documents": {
         "https://learn.microsoft.com/en-us/power-bi/visuals/power-bi-visualization-slicers": "9f6b90fe9ba25fb1b52c7bc4f85561b3b80421ec4ca94a8491528c76daa5981c"
       }
@@ -373,9 +373,9 @@
       ],
       "calculations": [],
       "review": {
-        "revision": "2597b082c2954d4f10b248b9128e64f0d0dedb6b2b8e8b5bd0bbdc56628da181",
-        "reviewer": "independent-g3-review",
-        "reason": "Five hundred of eight thousand is a sample, requiring STDEV.S. The .P function uses a full population and the VAR family gives variance.",
+        "revision": "dbc8aa99fa545d29d176b1068987d8ea1aeb30b4ddfddf59f2719b2844ce9111",
+        "reviewer": "/root/spanish_review_v2",
+        "reason": "STDEV.S sample, not population or variance.",
         "math": "none",
         "official": true,
         "question": true,
@@ -383,7 +383,7 @@
         "alternatives": true,
         "explanation": true
       },
-      "verified_on": "2026-12-21",
+      "verified_on": "2026-12-24",
       "documents": {
         "https://learn.microsoft.com/en-us/dax/statistical-functions-dax": "ea2380e92ee9675ab3db11125ec1bdac1677c0776200d31f18f655dab1af9dfc"
       }
@@ -401,9 +401,9 @@
       ],
       "calculations": [],
       "review": {
-        "revision": "c9cff7106bc98678954be14368bb93d5a40e817af3cb6a843425a351b05d7734",
-        "reviewer": "independent-g3-review",
-        "reason": "The last day before July 1 is June 30. The documented US locale argument supplies that month and day as a date string, excluding the opening date and other month ends.",
+        "revision": "ebebbf04d864a35df28c1452bae1a311e6b0b56c429e13e4fecd346c3d456023",
+        "reviewer": "/root/spanish_review_v2",
+        "reason": "June 30 closing year.",
         "math": "none",
         "official": true,
         "question": true,
@@ -411,7 +411,7 @@
         "alternatives": true,
         "explanation": true
       },
-      "verified_on": "2026-12-21",
+      "verified_on": "2026-12-24",
       "documents": {
         "https://learn.microsoft.com/en-us/dax/totalytd-function-dax": "f86a756d03402238badc594be5e87a4c7b29d2fed5394cd45c89cedb3efb0858"
       }
@@ -429,9 +429,9 @@
       ],
       "calculations": [],
       "review": {
-        "revision": "3012d40cab01dd9c5c99f53d22e582227ab51fce504aeb6f2589a9696d137ec3",
-        "reviewer": "independent-g3-review",
-        "reason": "COUNTROWS propagates the filter through active OrderDate only. An April shipment date neither includes a March order nor excludes an April order shipped later.",
+        "revision": "0b626ba428e7713db5f483c0b969a2f934ae62a67c3e8874de589e8eb0ac5942",
+        "reviewer": "/root/spanish_review_v2",
+        "reason": "Active April order date.",
         "math": "none",
         "official": true,
         "question": true,
@@ -439,7 +439,7 @@
         "alternatives": true,
         "explanation": true
       },
-      "verified_on": "2026-12-21",
+      "verified_on": "2026-12-24",
       "documents": {
         "https://learn.microsoft.com/en-us/power-bi/guidance/relationships-active-inactive": "1196181bf30698623b58562173a4cd9ef39070e4fca68061c85424df7c4ddfb8"
       }
@@ -471,9 +471,9 @@
       ],
       "calculations": [],
       "review": {
-        "revision": "7f23eb04ff7ef42c44e342aa9cbd71d799dc018e25022bfe10664d98686c7460",
-        "reviewer": "independent-g3-review",
-        "reason": "Drillthrough passes the selected product to a filterable details page by right-click. Tooltips lack slicer interaction, and bookmark or page navigation alone does not pass this selected value.",
+        "revision": "2e20189a015a8e73e550b258007652a81992b8e5f81839464a321f8ddf15b5a9",
+        "reviewer": "/root/spanish_review_v2",
+        "reason": "Drillthrough detail navigation.",
         "math": "none",
         "official": true,
         "question": true,
@@ -481,7 +481,7 @@
         "alternatives": true,
         "explanation": true
       },
-      "verified_on": "2026-12-21",
+      "verified_on": "2026-12-24",
       "documents": {
         "https://learn.microsoft.com/en-us/power-bi/create-reports/desktop-drillthrough": "f08a8511b8e2262ed7b44ed6bbcdb82bdef31f0e13aa74382ef7571cf8789dc2",
         "https://learn.microsoft.com/en-us/power-bi/guidance/report-page-tooltips": "35222ddb46d004cb6a1488b2f9afcae0ddfef5a26a6370d6c7b49b5d38ebcd0e"
@@ -500,9 +500,9 @@
       ],
       "calculations": [],
       "review": {
-        "revision": "23ba9dcfb5be109c07d2c6fdd8306bc35a26723b3b8b07819ce91eaa796d9103",
-        "reviewer": "independent-g3-review",
-        "reason": "Microsoft explicitly includes upward and downward drilling for Entire page interactions. Both single direction choices and neither are excluded.",
+        "revision": "ef2ca6f5f84279868f995119a07d6b5d4e8b29a5971ae34cfb5ce7a52ff591ec",
+        "reviewer": "/root/spanish_review_v2",
+        "reason": "Entire page both up and down.",
         "math": "none",
         "official": true,
         "question": true,
@@ -510,9 +510,51 @@
         "alternatives": true,
         "explanation": true
       },
-      "verified_on": "2026-12-21",
+      "verified_on": "2026-12-24",
       "documents": {
         "https://learn.microsoft.com/en-us/power-bi/create-reports/service-reports-visual-interactions": "c574c88b2a0bf5a45301d9efebbdd3aa33170aa93623f260c0264186ccb1dab7"
+      }
+    },
+    "PL300-MOD-021": {
+      "author": "/root/spanish_repair_v1",
+      "citations": [
+        {
+          "claim": "CALENDARAUTO uses the earliest non-calculated model date.",
+          "url": "https://learn.microsoft.com/en-us/dax/calendarauto-function-dax/",
+          "edition": "Microsoft Learn CALENDARAUTO function, read 2026-12-24",
+          "locator": "Remarks",
+          "quote": "The earliest date in the model which is not in a calculated column or calculated table is taken as the MinDate."
+        },
+        {
+          "claim": "CALENDARAUTO uses the latest non-calculated model date.",
+          "url": "https://learn.microsoft.com/en-us/dax/calendarauto-function-dax/",
+          "edition": "Microsoft Learn CALENDARAUTO function, read 2026-12-24",
+          "locator": "Remarks",
+          "quote": "The latest date in the model which is not in a calculated column or calculated table is taken as the MaxDate."
+        },
+        {
+          "claim": "The range expands to full fiscal years rather than just existing fact table dates, start/end inputs or a rolling year.",
+          "url": "https://learn.microsoft.com/en-us/dax/calendarauto-function-dax/",
+          "edition": "Microsoft Learn CALENDARAUTO function, read 2026-12-24",
+          "locator": "Remarks",
+          "quote": "The date range returned is dates between the beginning of the fiscal year associated with MinDate and the end of the fiscal year associated with MaxDate."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "6031b287c4ade02b3c9f0e76570bfa7e8939290bcf44037bb4766cc92776ed09",
+        "reviewer": "/root/spanish_review_v2",
+        "reason": "Non-calculated min/max and full fiscal years.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-24",
+      "documents": {
+        "https://learn.microsoft.com/en-us/dax/calendarauto-function-dax/": "a0f23b7e80f9c06463846229caeb23a10076a9a35eca60c3c0dce1933da43431"
       }
     }
   }

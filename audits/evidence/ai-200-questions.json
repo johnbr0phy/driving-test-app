@@ -15,9 +15,9 @@
       ],
       "calculations": [],
       "review": {
-        "revision": "24cc9db308714db491900b602a0a20e58c5fe1e22f08943f7da8d2653e414530",
-        "reviewer": "independent-g3-review",
-        "reason": "The classic custom-container default is 80. Its documented override is WEBSITES_PORT with 8080, excluding the unchanged port or either differently named variable.",
+        "revision": "f14175a8e071022ede86fcecf098adbf21c92096b503fcc62dd966cc2168ba2e",
+        "reviewer": "/root/spanish_review_v2",
+        "reason": "A classic App Service assumes 80 and WEBSITES_PORT=8080 needed, not PORT/singular name/80.",
         "math": "none",
         "official": true,
         "question": true,
@@ -25,7 +25,7 @@
         "alternatives": true,
         "explanation": true
       },
-      "verified_on": "2026-12-21",
+      "verified_on": "2026-12-24",
       "documents": {
         "https://learn.microsoft.com/azure/app-service/configure-custom-container": "f65972d3c579361dd2c35a8bd2465944a9180f3b348e379ed28cdde8bfa4483d"
       }
@@ -57,9 +57,9 @@
       ],
       "calculations": [],
       "review": {
-        "revision": "872ad2a1dc7e6023c95ecca07ae8774cf991f27c69575be60c0779c93b851659",
-        "reviewer": "independent-g3-review",
-        "reason": "AcrPull provides the read-only image grant and the managed credentials setting must be true. AcrPush would allow uploads and false would disable this authentication path.",
+        "revision": "f0bdde116e0745453e31aeecc527e3433c73011a833cbf308588e99cca7a57a1",
+        "reviewer": "/root/spanish_review_v2",
+        "reason": "C AcrPull read-only vs AcrPush upload; managed-identity config true, false excludes B/D.",
         "math": "none",
         "official": true,
         "question": true,
@@ -67,7 +67,7 @@
         "alternatives": true,
         "explanation": true
       },
-      "verified_on": "2026-12-21",
+      "verified_on": "2026-12-24",
       "documents": {
         "https://learn.microsoft.com/azure/app-service/configure-custom-container": "f65972d3c579361dd2c35a8bd2465944a9180f3b348e379ed28cdde8bfa4483d",
         "https://learn.microsoft.com/en-us/azure/container-registry/container-registry-rbac-built-in-roles-overview": "7101c315c5b574e197b02fd4c682ac4ec5ffd3e229e1760a3aaad021f63fd91b"
@@ -86,9 +86,9 @@
       ],
       "calculations": [],
       "review": {
-        "revision": "fbe190b611c6992c42f4ee8b2c50bfcab7670b6a2e59fe0cd2772c3aabba9c36",
-        "reviewer": "independent-g3-review",
-        "reason": "App Service normally refreshes its versionless Key Vault reference every 24 hours. No shorter alternative or two-day period matches that cache cycle.",
+        "revision": "af3f4aa34ff7b4e6b51d7eec344bbe0ca266c875342d50f8e32993a7d6365d10",
+        "reviewer": "/root/spanish_review_v2",
+        "reason": "A versionless reference caches/refetches every24h, other intervals wrong; app restart/force refresh additional exception not asked.",
         "math": "none",
         "official": true,
         "question": true,
@@ -96,7 +96,7 @@
         "alternatives": true,
         "explanation": true
       },
-      "verified_on": "2026-12-21",
+      "verified_on": "2026-12-24",
       "documents": {
         "https://learn.microsoft.com/en-in/azure/app-service/app-service-key-vault-references": "817d2d330e558313fa8c9631432675147d46e31441039fb576637f73df67f329"
       }
@@ -114,9 +114,9 @@
       ],
       "calculations": [],
       "review": {
-        "revision": "403ec7ec6604b3ccefe4997e6893ec718cb028a5bf1abf1f49dde2191ff611c2",
-        "reviewer": "independent-g3-review",
-        "reason": "The route parameter dictionary uses the placeholder name id. Query parameters would access 7 and looking up the literal 42 as a key cannot retrieve the captured segment.",
+        "revision": "d9aa7fec7d1e8ef129f2c2d9c6010f6f55afd652d15dd18c21921a3beb7cc3b7",
+        "reviewer": "/root/spanish_review_v2",
+        "reason": "D route_params reads placeholder id=42, req.params gets query?id=7 and wrong keys fail.",
         "math": "none",
         "official": true,
         "question": true,
@@ -124,7 +124,7 @@
         "alternatives": true,
         "explanation": true
       },
-      "verified_on": "2026-12-21",
+      "verified_on": "2026-12-24",
       "documents": {
         "https://learn.microsoft.com/en-us/azure/azure-functions/functions-reference-python": "630f8f8b96c467566a054f80603b9ad581f25a9895312bf26802318e3882efbf"
       }
@@ -142,9 +142,9 @@
       ],
       "calculations": [],
       "review": {
-        "revision": "5c9451191dcd44611c7fdf8874b21fe0fd48620bc57f43463fe2551a41a7e357",
-        "reviewer": "independent-g3-review",
-        "reason": "The no-argument fallback explicitly reads APPLICATIONINSIGHTS_CONNECTION_STRING. Neither the abbreviation, OTLP endpoint nor instrumentation key is that variable.",
+        "revision": "823181a4ccf48fd1a9274bce946d8c6760e3d578ad0213d525b73c5ae8d27920",
+        "reviewer": "/root/spanish_review_v2",
+        "reason": "B dedicated distro connection_string fallback exactly APPLICATIONINSIGHTS_CONNECTION_STRING, other env names are not specified.",
         "math": "none",
         "official": true,
         "question": true,
@@ -152,7 +152,7 @@
         "alternatives": true,
         "explanation": true
       },
-      "verified_on": "2026-12-21",
+      "verified_on": "2026-12-24",
       "documents": {
         "https://learn.microsoft.com/de-de/python/api/overview/azure/monitor-opentelemetry-readme": "49b8952b2491f5231decab088d633eb9daf6ba913e9445a125d3102593b5d2c4"
       }
@@ -170,9 +170,9 @@
       ],
       "calculations": [],
       "review": {
-        "revision": "7bfbae88dd420715dd57544b20b7f9a7860bc26c47dd3d2e6bc74ffe83332aa8",
-        "reviewer": "independent-g3-review",
-        "reason": "The documented nesting is library name then enabled. Setting only Flask false keeps default Django tracing, whereas a scalar, disabled list or inverted nesting violates the option schema.",
+        "revision": "eb1874b361681f95a5a6831521ab15f1c58fc98a1c91c3f2bc042f1d9004bbfd",
+        "reviewer": "/root/spanish_review_v2",
+        "reason": "A nested library dictionary with flask enabled false, Django defaults retained; other shapes do not match option schema.",
         "math": "none",
         "official": true,
         "question": true,
@@ -180,7 +180,7 @@
         "alternatives": true,
         "explanation": true
       },
-      "verified_on": "2026-12-21",
+      "verified_on": "2026-12-24",
       "documents": {
         "https://learn.microsoft.com/de-de/python/api/overview/azure/monitor-opentelemetry-readme": "49b8952b2491f5231decab088d633eb9daf6ba913e9445a125d3102593b5d2c4"
       }
@@ -219,9 +219,9 @@
       ],
       "calculations": [],
       "review": {
-        "revision": "ca494d84898eef1d5dc4b11fd290205b9cad17ee7f3d487ca8355e3501209f96",
-        "reviewer": "independent-g3-review",
-        "reason": "Top sorts descending by default, so the largest DurationMs values lead. Ascending yields the fastest, and taking rows before sorting limits the candidate set prematurely.",
+        "revision": "535355e8a15c078253844d9199f277c840cd6727246e318cbc51bd44f3995e8f",
+        "reviewer": "/root/spanish_review_v2",
+        "reason": "C top defaults descending; DurationMs request elapsed milliseconds, ascending returns smallest, taking first before sorting may miss extremes.",
         "math": "none",
         "official": true,
         "question": true,
@@ -229,7 +229,7 @@
         "alternatives": true,
         "explanation": true
       },
-      "verified_on": "2026-12-21",
+      "verified_on": "2026-12-24",
       "documents": {
         "https://learn.microsoft.com/en-us/kusto/query/kql-quick-reference": "d61945371cfcbf94bd5c07626b699957f4422fab75d9cb99c1747d3524ffed84",
         "https://learn.microsoft.com/en-us/kusto/query/top-operator?view=microsoft-fabric": "938036d837adb64d27a1d9826f8c444b4fc21ff23f1b8019f048eeafa93451a7",
@@ -249,9 +249,9 @@
       ],
       "calculations": [],
       "review": {
-        "revision": "0fec8a0cbff496d84cb3e2cb0384f73af4ab9d3be00f85c969a1669588491e8f",
-        "reviewer": "independent-g3-review",
-        "reason": "Enabled expiration dead-lettering moves the active message. Deferred messages are explicitly exempt, excluding both, neither and deferred-only.",
+        "revision": "690ffa8316183072fcd79c717d28afcd4f63f8c8a978f6164f4ca51034112452",
+        "reviewer": "/root/spanish_review_v2",
+        "reason": "D active expiry DLQ and deferred exempt by design, excluding other combinations.",
         "math": "none",
         "official": true,
         "question": true,
@@ -259,7 +259,7 @@
         "alternatives": true,
         "explanation": true
       },
-      "verified_on": "2026-12-21",
+      "verified_on": "2026-12-24",
       "documents": {
         "https://learn.microsoft.com/azure/service-bus-messaging/service-bus-dead-letter-queues": "afe8dd360ad69640dcc464debd5082df57ca976ddfbab746f731897c64865480"
       }
@@ -284,9 +284,9 @@
       ],
       "calculations": [],
       "review": {
-        "revision": "ae54a7d66859e7363fb92d519557cf4ddc8c72e8d027df99cd915ec4b2fbd2ea",
-        "reviewer": "independent-g3-review",
-        "reason": "The check-acr CLI reference requires a registry FQDN. A bare name, resource ID and image reference do not meet this host requirement.",
+        "revision": "606aed1e653628b1413cb5969abd46469f823e82131671e609c2fb95604beab9",
+        "reviewer": "/root/spanish_review_v2",
+        "reason": "D --acr requires FQDN of registry from cluster validation; ID/name/tag not FQDN.",
         "math": "none",
         "official": true,
         "question": true,
@@ -294,7 +294,7 @@
         "alternatives": true,
         "explanation": true
       },
-      "verified_on": "2026-12-21",
+      "verified_on": "2026-12-24",
       "documents": {
         "https://learn.microsoft.com/en-us/cli/azure/aks?view=azure-cli-latest": "02d9737337551dba1dcd96320403f7dc83cb5b5a1ce8918d49441056f74e6f2f",
         "https://learn.microsoft.com/en-us/azure/aks/cluster-container-registry-integration": "ef0ba4d32721b95a711623c218054e690969a1e7ea8de6fc3b2b88e021fa6860"
@@ -313,9 +313,9 @@
       ],
       "calculations": [],
       "review": {
-        "revision": "038b51a86898867b77cd48febad766ad478641cd46f0997fbc4782d44abd9dd4",
-        "reviewer": "independent-g3-review",
-        "reason": "The documented allocation is per operation per connection. A global increase multiplies concurrent memory exposure, unlike a shared cache, stored-vector allocation or index setting.",
+        "revision": "d52e19165bf549485afa2ac558200f275eefb03bfa9b7591a18faafc7423fd12",
+        "reviewer": "/root/spanish_review_v2",
+        "reason": "B per-operation per-connection sorts/hash joins, session setting avoids global concurrent memory amplification, not shared cache/vector dimensions/reservations.",
         "math": "none",
         "official": true,
         "question": true,
@@ -323,7 +323,7 @@
         "alternatives": true,
         "explanation": true
       },
-      "verified_on": "2026-12-21",
+      "verified_on": "2026-12-24",
       "documents": {
         "https://learn.microsoft.com/en-us/training/modules/optimize-vector-search-azure-database-postgresql/2-tune-postgresql-pgvector": "55dfdca2d43b579b721d6612bddecee29ddb838e1d890678e2ecccced90e65c9"
       }
@@ -341,9 +341,9 @@
       ],
       "calculations": [],
       "review": {
-        "revision": "ccf19ba15025a9c9bc8b3a5ca36366801244129bfb2e1795e1132c66d15d24a4",
-        "reviewer": "independent-g3-review",
-        "reason": "The Python SETEX example places seconds before the value. PSETEX uses milliseconds and either reversed argument order fails the requested lifetime.",
+        "revision": "06d43e818f80c2e43733172262a3da415cbb6ebcb2a1eaa92f16e8a29727122b",
+        "reviewer": "/root/spanish_review_v2",
+        "reason": "D Redis Python setex(key,seconds,value); psetex milliseconds and reordered argument wrong.",
         "math": "none",
         "official": true,
         "question": true,
@@ -351,7 +351,7 @@
         "alternatives": true,
         "explanation": true
       },
-      "verified_on": "2026-12-21",
+      "verified_on": "2026-12-24",
       "documents": {
         "https://learn.microsoft.com/en-us/training/modules/implement-data-operations-azure-managed-redis/4-implement-data-operations": "b5ef8227a5c1a84d0ba614d9717f6655412e9a996772dd57f7f93c41f521e00a"
       }
@@ -390,9 +390,9 @@
       ],
       "calculations": [],
       "review": {
-        "revision": "c6354484013415627de9cbb77bbfc35c09f278b28299a0b8a4e4bc9f339879bd",
-        "reviewer": "independent-g3-review",
-        "reason": "The documented 30-day trigger for a secret is SecretNearExpiry. A key event has the wrong object and neither creation nor actual expiration supplies that advance warning.",
+        "revision": "552d9abd024ea729508312de1a211b699ad6d0043fc11c03be2d9c66371160e7",
+        "reviewer": "/root/spanish_review_v2",
+        "reason": "D SecretNearExpiry 30d, KeyNearExpiry keys, Expired too late, NewVersionCreated not impending expiration.",
         "math": "none",
         "official": true,
         "question": true,
@@ -400,7 +400,7 @@
         "alternatives": true,
         "explanation": true
       },
-      "verified_on": "2026-12-21",
+      "verified_on": "2026-12-24",
       "documents": {
         "https://learn.microsoft.com/en-us/azure/event-grid/event-schema-key-vault": "5e78a652be2d7ba55099d26675e7374824738a0cd9e7a24729f9985c50325c6c",
         "https://learn.microsoft.com/azure/key-vault/secrets/tutorial-rotation": "a94c88baa95b6936f758c0737dda13b1e546b78994269653e2b58a8513805a37"
@@ -419,9 +419,9 @@
       ],
       "calculations": [],
       "review": {
-        "revision": "6a71535927fb99cc042c00f81eaf6cf73436f7c1698fd9a5187071c6718ed57b",
-        "reviewer": "independent-g3-review",
-        "reason": "With selectors omitted the provider loads unlabelled feature flags. A production filter needs explicit selection, and enabling the feature does not select all labels or just active flags.",
+        "revision": "8443ea9d47410a68530769aabf7ea5168b208c104c134dfacb521903445830b5",
+        "reviewer": "/root/spanish_review_v2",
+        "reason": "A feature_flag_enabled loads all unlabelled, selector needed for labels; enable flag concerns loading not true status.",
         "math": "none",
         "official": true,
         "question": true,
@@ -429,7 +429,7 @@
         "alternatives": true,
         "explanation": true
       },
-      "verified_on": "2026-12-21",
+      "verified_on": "2026-12-24",
       "documents": {
         "https://learn.microsoft.com/en-us/azure/azure-app-configuration/reference-python-provider": "16641e5b252d8bb8fd926dd35361ed1d77b2f5f203992de77dcb3c57289a88b6"
       }
@@ -447,9 +447,9 @@
       ],
       "calculations": [],
       "review": {
-        "revision": "271c061f97d016cffb730fc8e411e1117c0bcc16830bf94723f11587452faa9e",
-        "reviewer": "independent-g3-review",
-        "reason": "Literal prefix trimming must remove MyApp and its separator. The wildcard, omission of the colon and extra Db component all leave a different key.",
+        "revision": "ad4258b00a1755cbbf2b8d12bc1e4ee1f3cf85dd0b2c7a07e0cb9751df3d3ed9",
+        "reviewer": "/root/spanish_review_v2",
+        "reason": "D exact prefix MyApp: strips delimiter leaving Db:Host, wildcard/smaller/larger literal prefixes fail.",
         "math": "none",
         "official": true,
         "question": true,
@@ -457,7 +457,7 @@
         "alternatives": true,
         "explanation": true
       },
-      "verified_on": "2026-12-21",
+      "verified_on": "2026-12-24",
       "documents": {
         "https://learn.microsoft.com/en-us/azure/azure-app-configuration/reference-python-provider": "16641e5b252d8bb8fd926dd35361ed1d77b2f5f203992de77dcb3c57289a88b6"
       }
@@ -482,9 +482,9 @@
       ],
       "calculations": [],
       "review": {
-        "revision": "596cbdb143039cd0a8a8811f9203805502e08884ba6a3c55a5678638ef98a630",
-        "reviewer": "independent-g3-review",
-        "reason": "The documented five aggregates include Sum and Count in addition to the three in the stem. Neither median nor variance is returned by this Azure Monitor histogram mapping.",
+        "revision": "508d2df5b98d71f9bf7fd96f6f4cce9c4124f21464038a732582ca6eeeeca2d5",
+        "reviewer": "/root/spanish_review_v2",
+        "reason": "B histogram min/max/average/sum/count, median/variance not supported aggregates.",
         "math": "none",
         "official": true,
         "question": true,
@@ -492,9 +492,79 @@
         "alternatives": true,
         "explanation": true
       },
-      "verified_on": "2026-12-21",
+      "verified_on": "2026-12-24",
       "documents": {
         "https://learn.microsoft.com/en-us/azure/azure-monitor/app/opentelemetry-add-modify": "04b30ebcea704c9e4a6270bd840899b48a84095bc33354396d81d0acb98fcd0f"
+      }
+    },
+    "AI200-MON-005": {
+      "author": "/root/spanish_repair_v1",
+      "citations": [
+        {
+          "url": "https://learn.microsoft.com/de-de/python/api/overview/azure/monitor-opentelemetry-readme",
+          "edition": "Microsoft Learn Python Azure Monitor OpenTelemetry Distro, read 2026-12-25",
+          "locator": "Configuration and sampling environment variables",
+          "quote": "The default sampler is Rate Limited Sampler with the default value of 5.0 traces per second",
+          "claim": "Default sampler and default rate; fixed percentage and off are not defaults."
+        },
+        {
+          "url": "https://learn.microsoft.com/de-de/python/api/overview/azure/monitor-opentelemetry-readme",
+          "edition": "Microsoft Learn Python Azure Monitor OpenTelemetry Distro, read 2026-12-25",
+          "locator": "Configuration and sampling environment variables",
+          "quote": "Configures the Application Insights Sampler specifying the percentage of traces to be sampled. Has to be a value between 0 and 1.",
+          "claim": "Fixed-percentage sampling is configured by a ratio from 0 to 1."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "b30f966971e79844ee6978480c5126cfe12cd1396f6021552bbf29f2d859e2e3",
+        "reviewer": "/root/spanish_review_v2",
+        "reason": "A actual Azure Monitor Python distro docs explicitly name 5 traces/sec rate-limited default with no sampling overrides; fixed-percentage ratio parameter 0–1 is distinct (ratio default1.0 refers to that configuration, not default sampler), off not default.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-24",
+      "documents": {
+        "https://learn.microsoft.com/de-de/python/api/overview/azure/monitor-opentelemetry-readme": "49b8952b2491f5231decab088d633eb9daf6ba913e9445a125d3102593b5d2c4"
+      }
+    },
+    "AI200-MON-006": {
+      "author": "/root/spanish_repair_v1",
+      "citations": [
+        {
+          "url": "https://learn.microsoft.com/de-de/python/api/overview/azure/monitor-opentelemetry-readme",
+          "edition": "Microsoft Learn Python Azure Monitor OpenTelemetry Distro, read 2026-12-25",
+          "locator": "Configuration and sampling environment variables",
+          "quote": "traces_per_second Configures the Rate Limited Sampler by specifying the maximum number of traces to sample per second.",
+          "claim": "traces_per_second configures the maximum trace rate."
+        },
+        {
+          "url": "https://learn.microsoft.com/de-de/python/api/overview/azure/monitor-opentelemetry-readme",
+          "edition": "Microsoft Learn Python Azure Monitor OpenTelemetry Distro, read 2026-12-25",
+          "locator": "Configuration and sampling environment variables",
+          "quote": "To switch back to fixed percentage sampler, set the sampling_ratio to the desired value, ex. 1.0.",
+          "claim": "sampling_ratio selects fixed percentage instead."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "fb98a89e592f80f15c01d80a149ba59193685b1ba00c22eba664b49edd367cae",
+        "reviewer": "/root/spanish_review_v2",
+        "reason": "B traces_per_second sets maximum and automatically enables rate limiter, sampling_ratio switches fixed proportion; logger_name/OTEL_SERVICE_NAME unrelated.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-24",
+      "documents": {
+        "https://learn.microsoft.com/de-de/python/api/overview/azure/monitor-opentelemetry-readme": "49b8952b2491f5231decab088d633eb9daf6ba913e9445a125d3102593b5d2c4"
       }
     }
   }

@@ -1,0 +1,31 @@
+Source and license
+
+dfsp-spirit/sub-01, MR scans of a human, adult brain at 3T (DICOM, BIDS).
+Images acquired on a Siemens Magnetom Prisma. The source README states the raw DICOM files were anonymized, identifies the scan series, and expressly dedicates the neuroimaging data to the public domain under CC0 1.0 Universal.
+https://github.com/dfsp-spirit/sub-01/blob/165428dea0eae88536063894af68686bea686c1c/README.md
+https://github.com/dfsp-spirit/sub-01/blob/165428dea0eae88536063894af68686bea686c1c/LICENSE
+https://creativecommons.org/publicdomain/zero/1.0/
+Dataset DOI listed in the source README: https://doi.org/10.5281/zenodo.22697454
+
+The two source DICOM slices are from the same acquisition plane, 1 mm spacing, 1 mm thickness, slice location 49.19 mm. These are parasagittal slices of the lateral cerebral hemisphere. The far lateral soft tissues are included. Neither image shows a recognizable facial profile. No annotations or overlays are visible.
+
+T1.png
+T1-weighted MPRAGE, series 0002, 1 mm isotropic. Scanner window center 186, width 433.
+https://github.com/dfsp-spirit/sub-01/blob/165428dea0eae88536063894af68686bea686c1c/raw/sub-01/0002_MR000149.dcm
+https://raw.githubusercontent.com/dfsp-spirit/sub-01/165428dea0eae88536063894af68686bea686c1c/raw/sub-01/0002_MR000149.dcm
+DICOM SHA256 34fc490091b226c7dc4e551c5b278978bd01a54c745b6b14d6c3baa203d680b1
+PNG SHA256 54c0682fc2666af5bf4ed909e5d6cd03926bb7abd593cc575935bfef7262acd3
+
+T2.png
+T2-weighted turbo spin echo, series 0003, 1 mm isotropic. Scanner window center 162, width 398.
+https://github.com/dfsp-spirit/sub-01/blob/165428dea0eae88536063894af68686bea686c1c/raw/sub-01/0003_MR000341.dcm
+https://raw.githubusercontent.com/dfsp-spirit/sub-01/165428dea0eae88536063894af68686bea686c1c/raw/sub-01/0003_MR000341.dcm
+DICOM SHA256 83f72530b90943a91a3a08def7ecb16af64c3c7981a027c19041e097b218a4ec
+PNG SHA256 e5743c7aa0046922b401ab87cfa36b9d2e6d6bac1e5726e389ef4250d4306d7f
+
+Display export
+
+ImageMagick 7.1.1-43 DICOM reader used scanner-defined display values. The resulting 256 x 256 grayscale images were saved as lossless 16-bit PNGs. They are display exports, not the underlying quantitative MR values. There was no resizing, cropping, retouching, or generated image content. Inspection of the PNG structure showed only IHDR, IDAT and IEND chunks. No DICOM metadata, EXIF or text chunks are present.
+
+magick -define dcm:rescale=true T1.dcm -strip T1.png
+magick -define dcm:rescale=true T2.dcm -strip T2.png

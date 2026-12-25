@@ -45,6 +45,18 @@ export function examCostRows(examId: string): (ExamFactRow & { url: string })[] 
 }
 
 export const EXAM_FACTS: Record<string, ExamFacts> = {
+  abrcore: {
+    answer:
+      "The American Board of Radiology (ABR) Qualifying (Core) Exam tests clinical judgment in diagnostic and interventional radiology. It covers imaging findings, procedures, physics and safety. Residents typically take it after 36 months of training.",
+    rows: [
+      { label: "Delivery", value: "Remote, computer-based" },
+      { label: "Duration", value: "3 days, about 5.5 hours per day" },
+      { label: "Physics", value: "Integrated throughout the exam" },
+      { label: "Result", value: "Overall pass or fail" },
+    ],
+    basedOn: "the ABR diagnostic radiology certification page and Core Exam guides, checked December 2026",
+    source: { name: "ABR diagnostic radiology certification", url: "https://www.theabr.org/get-certified/diagnostic-radiology/" },
+  },
   cfer: {
     answer:
       "The CFER (Certified Flexible Endoscope Reprocessor) exam is the GI Scope certification of the Certification Board for Sterile Processing and Distribution (CBSPD). It is taken by computer at PSI test centers: 100 scored multiple-choice questions plus 20 unscored pretest questions in 2 hours, with a passing scaled score of 70.",

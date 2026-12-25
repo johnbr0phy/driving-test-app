@@ -2,6 +2,8 @@
 
 import { useState } from "react";
 import Image from "next/image";
+import { RADIOLOGY_IMAGES } from "@/lib/radiologyImages";
+import { RadiologyFigure } from "@/components/RadiologyFigure";
 import { getSignIdForQuestion, isFishPicture, signImagePath, SIGN_CREDITS, SIGN_DESCRIPTIONS } from "@/lib/signImages";
 
 interface QuestionImageProps {
@@ -10,6 +12,8 @@ interface QuestionImageProps {
 
 export function QuestionImage({ questionId }: QuestionImageProps) {
   const [failedImage, setFailedImage] = useState<string>();
+  const scan = RADIOLOGY_IMAGES[questionId];
+  if (scan) return <RadiologyFigure key={questionId} image={scan} />;
   const signId = getSignIdForQuestion(questionId);
   if (!signId) return null;
 

@@ -7,3 +7,5 @@ Japanese practice at `/jp/capm` shares English question IDs, grading and access.
 German practice at `/de/capm-uebungstest` preserves English IDs, scoring and access. [PMI](https://www.pmi.org/certifications/certified-associate-capm) offers CAPM in German. The landing remains on index hold with guest samples only.
 
 [PMI lists Simplified Chinese for CAPM](https://www.pmi.org/-/media/pmi/documents/public/pdf/certifications/generic-certification-handbook.pdf#page=7). The noindex landing at `/zh/moni-kaoshi/capm` starts `?lang=zh` practice. Only guest questions outside Test 2 appear in samples.
+
+French practice at `/fr/examen-blanc/capm` shares the English IDs, scoring and access rules. [PMI](https://www.pmi.org/fr-fr/certifications/certified-associate-capm) lists French for CAPM. The landing remains on index hold.

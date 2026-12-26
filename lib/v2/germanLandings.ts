@@ -4,6 +4,8 @@ const paths: Record<string, string> = {
   sc900: "/de/sc-900-uebungstest",
   ai901: "/de/ai-901-uebungstest",
   az900: "/de/az-900-uebungstest",
+  safe: "/de/safe-agilist-uebungstest",
+  pmp: "/de/pmp-uebungstest",
   cism: "/de/cism-uebungstest",
   pmiacp: "/de/pmi-acp-uebungstest",
   prince2: "/de/prince2-foundation-uebungstest",

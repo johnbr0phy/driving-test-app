@@ -68,6 +68,8 @@ export const HELD_FROM_INDEX: readonly string[] = [
   "/zh/moni-kaoshi/aws-cloud-practitioner",
   "/zh/moni-kaoshi/sc-900",
   "/de/az-900-uebungstest",
+  "/de/safe-agilist-uebungstest",
+  "/de/pmp-uebungstest",
   "/de/cism-uebungstest",
   "/de/pmi-acp-uebungstest",
   "/de/prince2-foundation-uebungstest",

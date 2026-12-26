@@ -1,0 +1,54 @@
+{
+  "landingPath": "/de/dp-700-uebungstest",
+  "name": "Microsoft DP-700 Übungstest auf Deutsch",
+  "shortName": "DP-700",
+  "examLabel": "Microsoft-Prüfung DP-700",
+  "fullName": "Microsoft DP-700 · Data Engineering mit Microsoft Fabric",
+  "trainingSets": {
+    "1": {
+      "name": "Arbeitsbereiche, Lebenszyklus und Sicherheit",
+      "weightLabel": "14 von 50 Fragen"
+    },
+    "2": {
+      "name": "Orchestrierung und Batchaufnahme",
+      "weightLabel": "10 von 50 Fragen"
+    },
+    "3": {
+      "name": "Transformation und Streamverarbeitung",
+      "weightLabel": "10 von 50 Fragen"
+    },
+    "4": {
+      "name": "Überwachung und Fehlerbehebung",
+      "weightLabel": "10 von 50 Fragen"
+    },
+    "5": {
+      "name": "Leistungsoptimierung",
+      "weightLabel": "6 von 50 Fragen"
+    }
+  },
+  "categoryLabels": {
+    "dp700Manage": "Arbeitsbereiche und Lebenszyklus",
+    "dp700Security": "Sicherheit und Governance",
+    "dp700Orchestrate": "Orchestrierung",
+    "dp700Ingest": "Daten in Batches erfassen und laden",
+    "dp700Transform": "Batchtransformation",
+    "dp700Streaming": "Streamverarbeitung",
+    "dp700Monitor": "Überwachung und Warnungen",
+    "dp700Errors": "Fehlerdiagnose und Fehlerbehebung",
+    "dp700Optimize": "Leistungsoptimierung"
+  },
+  "copy": {
+    "guestPrompt": "um deinen Lernfortschritt für DP-700 zu speichern und falsch beantwortete Fragen zu wiederholen",
+    "trainingHeading": "Nach Themen üben",
+    "trainingSub": "Übe den Umgang mit Microsoft Fabric in fünf Themenbereichen. Falsch beantwortete Fragen kommen wieder.",
+    "testsHeading": "DP-700 · 50 Fragen pro Übungstest · Übungsziel 70 %",
+    "heroSubs": [
+      "Beginne mit den Rollen in Arbeitsbereichen und den Zugriffsrechten auf Daten.",
+      "Unterscheide zwischen dem ersten Laden und späteren inkrementellen Kopiervorgängen.",
+      "Vergleiche, welche Zeilen die einzelnen KQL-Abfragen zurückgeben.",
+      "Sieh dir die Fehler aus dem letzten Übungstest noch einmal an.",
+      "Alle fünf Themen und Tests abgeschlossen. Prüfe deine Ergebnisse."
+    ],
+    "sourceLine": "Eigene Fragen von Tigertest auf Grundlage des DP-700-Studienleitfadens auf Microsoft Learn. Das Übungsziel gilt für Tigertest."
+  }
+}

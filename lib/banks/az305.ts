@@ -1,3 +1,4 @@
+import de from "@/i18n/az305/de.json";
 import ja from "@/i18n/az305/ja.json";
 import ko from "@/i18n/az305/ko.json";
 import fr from "@/i18n/az305/fr.json";
@@ -8,4 +9,4 @@ import { registerExamBanks } from "@/lib/examData";
 
 // The AZ-305 bank. Imported for its side effect by this exam's app pages only,
 // so no other exam's pages bundle it.
-registerExamBanks({ az305: az305Questions as Question[] }, { az305: { es, fr, ja, ko } });
+registerExamBanks({ az305: az305Questions as Question[] }, { az305: { es, fr, ja, de, ko } });

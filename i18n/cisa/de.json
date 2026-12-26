@@ -1,0 +1,1602 @@
+{
+  "CISA-AUD-001": {
+    "question": "Was ist der Hauptzweck der Geschäftsordnung der IS-Revision (Audit Charter)?",
+    "optionA": "Befugnisse und Umfang der Revision festlegen",
+    "optionB": "Die für das Jahr geplanten Prüfungsaufträge auflisten",
+    "optionC": "Die Prüfschritte jeder Prüfung beschreiben",
+    "optionD": "Die Stellungnahme des Managements zu Feststellungen dokumentieren",
+    "explanation": "Die Geschäftsordnung erteilt der Revision ihr Mandat und nennt Zweck, Befugnisse, Verantwortung und Rechenschaftspflicht. Die Aufträge stehen im Jahresplan."
+  },
+  "CISA-AUD-002": {
+    "question": "Wer sollte die Geschäftsordnung der internen IS-Revision genehmigen?",
+    "optionA": "Chief Information Officer",
+    "optionB": "Das Aufsichtsorgan oder sein Prüfungsausschuss",
+    "optionC": "Die Leitung der IS-Revision",
+    "optionD": "Der externe Prüfer",
+    "explanation": "Die Genehmigung durch das Aufsichtsorgan oder den Prüfungsausschuss verleiht der Revision ihre Befugnisse und schützt ihre Unabhängigkeit vom geprüften Management."
+  },
+  "CISA-AUD-003": {
+    "question": "Was sollte die Auswahl der Bereiche für den Jahresprüfungsplan der IS-Revision bestimmen?",
+    "optionA": "Die Reihenfolge im Vorjahresplan",
+    "optionB": "Anfragen der Beschäftigten im IT-Betrieb",
+    "optionC": "Die Risikobewertung der prüfbaren Bereiche",
+    "optionD": "Die niedrigsten Prüfungskosten",
+    "explanation": "Eine risikoorientierte Planung setzt die begrenzte Prüfungszeit dort ein, wo die Geschäftsziele am stärksten gefährdet sind, und überprüft die Prioritäten bei veränderten Risiken."
+  },
+  "CISA-AUD-004": {
+    "question": "Ein IS-Prüfer hat letztes Jahr Kontrollen eines Lohnabrechnungssystems mitgestaltet und soll es nun prüfen. Wie geht er am besten vor?",
+    "optionA": "Das System prüfen, da er den Entwurf gut kennt",
+    "optionB": "Das System unter Auslassung der Abrechnungskontrollen prüfen",
+    "optionC": "Die Entwickler um Überprüfung der Arbeit bitten",
+    "optionD": "Den Konflikt offenlegen und die Prüfung abgeben",
+    "explanation": "Die Prüfung des eigenen Entwurfs beeinträchtigt die tatsächliche und die wahrgenommene Unabhängigkeit. Der Prüfer sollte den Konflikt offenlegen, damit die Prüfung neu zugewiesen werden kann."
+  },
+  "CISA-AUD-005": {
+    "question": "Ein IS-Prüfer stößt bei der Prüfungsdurchführung auf Hinweise auf möglichen Betrug durch eine Führungskraft. Was sollte er zuerst tun?",
+    "optionA": "Den Verdacht der zuständigen Führungsebene melden",
+    "optionB": "Die Führungskraft zu den verdächtigen Buchungen befragen",
+    "optionC": "Die Prüfung ausweiten, um den Betrug nachzuweisen",
+    "optionD": "Sofort die Polizei verständigen",
+    "explanation": "Die Standards verlangen eine zeitnahe Meldung an eine geeignete Führungsebene oder die mit der Überwachung betrauten Personen, meist oberhalb der verdächtigten Person. Eigene Ermittlungen können diese warnen und Beweise gefährden."
+  },
+  "CISA-AUD-006": {
+    "question": "Ein IS-Prüfer braucht Nachweise, dass ein Server die Regeln zur Passwortlänge durchsetzt. Welche Quelle ist am zuverlässigsten?",
+    "optionA": "Ein vom Administrator gesendeter Screenshot",
+    "optionB": "Die vom Prüfer direkt auf dem Server eingesehenen Einstellungen",
+    "optionC": "Die mündliche Aussage des Administrators",
+    "optionD": "Die Passwortrichtlinie selbst",
+    "explanation": "Direkt erhobene Prüfungsnachweise sind zuverlässiger als von der geprüften Stelle übermittelte. Eine Richtlinie beschreibt nur den Sollzustand und belegt die tatsächliche Konfiguration nicht."
+  },
+  "CISA-AUD-007": {
+    "question": "Welche Kontrollart liegt vor, wenn ein Monatsendabgleich nach der Buchung Differenzen zwischen zwei Rechnungsbüchern anzeigt?",
+    "optionA": "Präventiv",
+    "optionB": "Abschreckend",
+    "optionC": "Aufdeckend",
+    "optionD": "Anweisend",
+    "explanation": "Der Abgleich deckt Fehler nach ihrem Auftreten auf. Eine präventive Kontrolle wie eine Eingabeprüfung würde die fehlerhafte Buchung verhindern."
+  },
+  "CISA-AUD-008": {
+    "question": "In einer kleinen IT-Abteilung entwickelt eine Person Code und spielt ihn auch ein. Welche kompensierende Kontrolle ist am wirksamsten?",
+    "optionA": "Jährliche Schulung in sicherer Programmierung für die Person",
+    "optionB": "Ein stärkeres Passwort für die Person",
+    "optionC": "Unterschriebene Richtlinie zur zulässigen Nutzung",
+    "optionD": "Prüfung der Bereitstellungsprotokolle durch einen Vorgesetzten",
+    "explanation": "Ist keine Funktionstrennung möglich, reduziert eine aufdeckende Kontrolle durch eine andere Person das Risiko unbefugter Änderungen. Beispielsweise prüft ein Vorgesetzter, was in den Produktivbetrieb übernommen wurde."
+  },
+  "CISA-AUD-009": {
+    "question": "Ein IS-Prüfer erwartet fast keine Abweichungen, möchte aber wie bei einer Betrugsprüfung mindestens eine finden, falls es welche gibt. Welches Stichprobenverfahren eignet sich am besten?",
+    "optionA": "Entdeckungsstichprobe",
+    "optionB": "Geschichtete Variablenstichprobe",
+    "optionC": "Auswahl aufs Geratewohl",
+    "optionD": "Stichprobe nach Geldeinheiten",
+    "explanation": "Die Entdeckungsstichprobe ist eine Attributstichprobe für sehr geringe erwartete Abweichungsraten. Ihr Umfang wird so bestimmt, dass mit einer festgelegten Wahrscheinlichkeit ein Fall entdeckt wird."
+  },
+  "CISA-AUD-010": {
+    "question": "Welches Stichprobenverfahren erlaubt einen vorzeitigen Prüfungsabschluss, wenn die ersten Ergebnisse sehr wenige Abweichungen zeigen?",
+    "optionA": "Auswahl nach Ermessen",
+    "optionB": "Stop-or-Go-Verfahren",
+    "optionC": "Klumpenstichprobe",
+    "optionD": "Systematische Auswahl",
+    "explanation": "Beim sequenziellen Stop-or-Go-Verfahren erfolgt die Prüfung stufenweise und kann enden, sobald die Ergebnisse einen Schluss zulassen. Bei wenigen Fehlern vermeidet dies unnötig große Stichproben."
+  },
+  "CISA-AUD-011": {
+    "question": "Was ist der Hauptvorteil statistischer Stichproben gegenüber einer Auswahl nach Ermessen?",
+    "optionA": "Sie benötigen immer weniger Elemente",
+    "optionB": "Sie machen das Prüferurteil überflüssig",
+    "optionC": "Das Stichprobenrisiko lässt sich quantifizieren",
+    "optionD": "Sie untersuchen jedes Element der Grundgesamtheit",
+    "explanation": "Statistische Verfahren quantifizieren die Wahrscheinlichkeit, dass die Stichprobe die Grundgesamtheit falsch abbildet. Für Konfidenzniveau und tolerierbaren Fehler bleibt das Prüferurteil nötig."
+  },
+  "CISA-AUD-012": {
+    "question": "Ein IS-Prüfer setzt Prüfsoftware direkt auf einer Produktivdatenbank ein. Welche Zugriffsrechte sollte er erhalten?",
+    "optionA": "Volle Änderungsrechte für alle Tabellen",
+    "optionB": "Das persönliche Konto des Datenbankadministrators",
+    "optionC": "Ein gemeinsames Konto des IT-Teams",
+    "optionD": "Nur Leserechte für die benötigten Daten",
+    "explanation": "Prüfungsarbeiten dürfen Produktivdaten nicht verändern. Auf das Nötige beschränkter und unter dem Namen des Prüfers protokollierter Lesezugriff schützt Daten und Nachweise."
+  },
+  "CISA-AUD-013": {
+    "question": "Welche Prüftechnik verarbeitet fiktive Transaktionen einer Testeinheit zusammen mit Echtdaten im Produktivsystem?",
+    "optionA": "Integrierte Testeinrichtung (ITF)",
+    "optionB": "Parallelsimulation",
+    "optionC": "Momentaufnahmetechnik",
+    "optionD": "Universelle Prüfsoftware (GAS)",
+    "explanation": "Eine integrierte Testeinrichtung legt in den Produktivdateien eine fiktive Einheit an und führt dafür Testtransaktionen aus, um Ergebnisse mit Sollwerten zu vergleichen. Testbuchungen müssen storniert werden, damit sie echte Berichte nicht beeinflussen."
+  },
+  "CISA-AUD-014": {
+    "question": "Welche Technik der kontinuierlichen Prüfung bettet Routinen in eine Anwendung ein, um Transaktionen nach Prüfkriterien zu erfassen?",
+    "optionA": "Integrierte Testeinrichtung (ITF)",
+    "optionB": "Eingebettetes Prüfmodul",
+    "optionC": "Parallelsimulation",
+    "optionD": "Systembewertung anhand eines Basisfalls",
+    "explanation": "Ein eingebettetes Prüfmodul, teils als Systems Control Audit Review File bezeichnet, schreibt innerhalb der Anwendung ausgewählte Transaktionen zur späteren Prüfung in eine Prüfdatei."
+  },
+  "CISA-AUD-015": {
+    "question": "In welchem Umfeld sind kontinuierliche Prüftechniken am nützlichsten?",
+    "optionA": "Systeme mit wenigen hochwertigen Transaktionen",
+    "optionB": "Vierteljährlich betriebene Offline-Systeme",
+    "optionC": "Papierlose Systeme mit hohem Transaktionsvolumen",
+    "optionD": "Manuelle Prozesse mit vollständigen Papierbelegen",
+    "explanation": "Bei vielen Transaktionen und rein elektronischen Nachweisen ermöglichen kontinuierliche Techniken eine Prüfung während der Verarbeitung, bevor die Prüfspur verloren geht."
+  },
+  "CISA-AUD-016": {
+    "question": "Ein IS-Prüfer schreibt ein Programm, das Provisionen anhand echter Verkaufsdaten neu berechnet und mit den Produktivergebnissen vergleicht. Wie heißt diese Technik?",
+    "optionA": "Testdatenverfahren",
+    "optionB": "Markieren und Nachverfolgen",
+    "optionC": "Codevergleich",
+    "optionD": "Parallelsimulation",
+    "explanation": "Bei der Parallelsimulation verarbeitet das eigene Programm des Prüfers Echtdaten und die Ergebnisse werden verglichen. Beim Testdatenverfahren verarbeitet umgekehrt das Produktivprogramm die Daten des Prüfers."
+  },
+  "CISA-AUD-017": {
+    "question": "Das Management widerspricht bei der Schlussbesprechung einer Prüfungsfeststellung. Was sollte der IS-Prüfer tun?",
+    "optionA": "Die Feststellung mit der Stellungnahme des Managements berichten",
+    "optionB": "Die Feststellung aus dem Bericht entfernen",
+    "optionC": "Den Bericht bis zur Einigung aufschieben",
+    "optionD": "Die Feststellung für eine Einigung abschwächen",
+    "explanation": "Der Prüfer bleibt objektiv und berichtet die belegte Feststellung samt Sicht des Managements, damit Leser beide Positionen kennen. Entscheidend ist die Beweislage, unabhängig von einer Einigung."
+  },
+  "CISA-AUD-018": {
+    "question": "Was ist der Hauptzweck einer Schlussbesprechung nach Abschluss der Prüfungsarbeiten vor Ort?",
+    "optionA": "Prüfungsumfang und Plan für das Folgejahr vereinbaren",
+    "optionB": "Die Tatsachengrundlage der Feststellungen bestätigen",
+    "optionC": "Übrige Prüfungsnachweise sammeln",
+    "optionD": "Das endgültige Prüfungsbudget genehmigen",
+    "explanation": "Die Besprechung der Feststellungen vor Veröffentlichung ermöglicht der geprüften Stelle, sachliche Fehler zu korrigieren und Korrekturmaßnahmen zu planen. Das verbessert die Genauigkeit des Abschlussberichts."
+  },
+  "CISA-AUD-019": {
+    "question": "Wer ist für die Umsetzung der aufgrund eines IS-Prüfberichts vereinbarten Korrekturmaßnahmen verantwortlich?",
+    "optionA": "Das IS-Prüfungsteam",
+    "optionB": "Der externe Prüfer",
+    "optionC": "Das Management der geprüften Stelle",
+    "optionD": "Der Prüfungsausschuss",
+    "explanation": "Das Management verantwortet seine Kontrollen und deren Korrektur. Der Prüfer verfolgt die Umsetzung vereinbarter Maßnahmen nach und berichtet darüber. So bleibt er unabhängig."
+  },
+  "CISA-AUD-020": {
+    "question": "Das Management beschließt, eine Feststellung mit hohem Risiko nicht zu beheben und das Risiko zu akzeptieren. Was sollte der IS-Prüfer tun?",
+    "optionA": "Die Kontrolle für das Management korrigieren",
+    "optionB": "Die Feststellung ohne weitere Schritte abschließen",
+    "optionC": "Die Prüfung bis zur Behebung wiederholen",
+    "optionD": "Die Entscheidung von der oberen Führungsebene bestätigen lassen",
+    "explanation": "Das Management darf Risiken akzeptieren, doch eine befugte Person sollte die Entscheidung dokumentieren. Übersteigt das Risiko die Risikobereitschaft, eskaliert der Prüfer an den Prüfungsausschuss."
+  },
+  "CISA-AUD-021": {
+    "question": "Die geprüfte Stelle verweigert einem IS-Prüfer Zugriff auf die Konfigurationsdateien eines kritischen Servers. Was sollte er tun?",
+    "optionA": "Die Einschränkung des Prüfungsumfangs melden",
+    "optionB": "Den Server kommentarlos auslassen",
+    "optionC": "Sich auf die Aussage des Administrators verlassen",
+    "optionD": "Die Dateien ohne Erlaubnis beschaffen",
+    "explanation": "Eine Einschränkung des Prüfungsumfangs kann das Prüfungsurteil beeinflussen. Sie wird mit Management und Prüfungsausschuss besprochen und im Bericht offengelegt."
+  },
+  "CISA-AUD-022": {
+    "question": "Was ist der Hauptnutzen eines Programms zur Selbstbewertung von Kontrollen?",
+    "optionA": "Es ersetzt die interne Revision",
+    "optionB": "Die Verantwortlichen übernehmen die Verantwortung für ihre Kontrollen",
+    "optionC": "Es macht externe Prüfungen überflüssig",
+    "optionD": "Es verlagert Kontrollaufgaben auf Prüfer",
+    "explanation": "Bei der Selbstbewertung beurteilen Prozessverantwortliche ihre eigenen Kontrollen. Das schärft das Bewusstsein und lässt Probleme früh erkennen. Es unterstützt die Revision, ohne sie zu ersetzen."
+  },
+  "CISA-AUD-023": {
+    "question": "Welcher Nachweis ist für sich genommen am schwächsten?",
+    "optionA": "Systemgeneriertes Prüfprotokoll",
+    "optionB": "Ergebnis der erneuten Durchführung durch den Prüfer",
+    "optionC": "Mündliche Beschreibung durch einen Mitarbeiter",
+    "optionD": "Unterschriebene Bestätigung eines Dritten",
+    "explanation": "Eine Befragung allein liefert schwache Nachweise, weil Aussagen von der Praxis abweichen können. Beobachtung, Einsichtnahme oder erneute Durchführung sollten sie bestätigen."
+  },
+  "CISA-AUD-024": {
+    "question": "Was ist die wichtigste Einschränkung bei der Beobachtung einer Kontrolldurchführung?",
+    "optionA": "Sie lässt sich nicht in Arbeitspapieren dokumentieren",
+    "optionB": "Der Prüfer muss die Kontrolle immer wiederholen",
+    "optionC": "Sie liefert keine verwertbaren Nachweise",
+    "optionD": "Sie zeigt die Kontrolle nur in diesem Moment",
+    "explanation": "Menschen können sich unter Beobachtung anders verhalten. Die Beobachtung erfasst nur den jeweiligen Zeitpunkt. Für den übrigen Zeitraum sind weitere Prüfungen nötig."
+  },
+  "CISA-AUD-025": {
+    "question": "Ein IS-Prüfer ohne Erfahrung mit Cloudtechnik soll eine Cloudplattform prüfen. Was verlangen die IS-Prüfungsstandards von ISACA?",
+    "optionA": "Die Kompetenzen erwerben oder einen Experten hinzuziehen",
+    "optionB": "Fortfahren und die Lücke im Bericht erwähnen",
+    "optionC": "Die geprüfte Stelle die Tests durchführen lassen",
+    "optionD": "Alle künftigen Cloudprüfungen ablehnen",
+    "explanation": "Der ISACA-Standard zur Fachkompetenz verlangt die für den Auftrag erforderlichen Kenntnisse und Fähigkeiten oder deren Erwerb. Schulung oder Unterstützung durch einen qualifizierten Experten, dessen Arbeit der Prüfer anschließend bewertet, schließt die Lücke."
+  },
+  "CISA-AUD-026": {
+    "question": "Welche Prüfungsart liegt vor, wenn stichprobenartig kontrolliert wird, ob Benutzerzugriffsanträge die Unterschrift eines Genehmigers tragen?",
+    "optionA": "Aussagebezogene Prüfung",
+    "optionB": "Einhaltungsprüfung",
+    "optionC": "Lasttest",
+    "optionD": "Wiederherstellungstest",
+    "explanation": "Eine Einhaltungsprüfung untersucht, ob eine Kontrolle wie vorgesehen angewendet wird. Eine aussagebezogene Prüfung untersucht die Daten selbst, etwa die Richtigkeit von Salden."
+  },
+  "CISA-AUD-027": {
+    "question": "Eine Einhaltungsprüfung zeigt häufige Ausfälle der Eingabekontrollen eines Abrechnungssystems. Wie sollte der IS-Prüfer reagieren?",
+    "optionA": "Aussagebezogene Prüfungen reduzieren",
+    "optionB": "Trotzdem auf die Kontrollen vertrauen",
+    "optionC": "Aussagebezogene Prüfungen ausweiten",
+    "optionD": "Die Prüfung an dieser Stelle beenden",
+    "explanation": "Bei unzuverlässigen Kontrollen steigt das Risiko fehlerhafter Daten. Daher erhebt der Prüfer mehr direkte Nachweise zu den Daten selbst."
+  },
+  "CISA-AUD-028": {
+    "question": "Was ist die wichtigste Eigenschaft der Arbeitspapiere einer IS-Prüfung?",
+    "optionA": "Sie werden nur auf Papier aufbewahrt",
+    "optionB": "Sie werden der geprüften Stelle vollständig überlassen",
+    "optionC": "Sie folgen dem Vorjahresformat",
+    "optionD": "Sie stützen die Prüfungsschlussfolgerungen",
+    "explanation": "Die Arbeitspapiere sollten ausreichend Nachweise enthalten, damit ein anderer qualifizierter Prüfer zum selben Schluss kommen kann. Format und Aufbewahrung sind demgegenüber nachrangig."
+  },
+  "CISA-AUD-029": {
+    "question": "Ein IS-Prüfer möchte den Penetrationstestbericht eines externen Unternehmens nutzen. Was sollte er zuerst tun?",
+    "optionA": "Fachkompetenz und Unabhängigkeit des Unternehmens beurteilen",
+    "optionB": "Die Feststellungen direkt in den Bericht übernehmen",
+    "optionC": "Den gesamten Penetrationstest wiederholen",
+    "optionD": "Das Unternehmen um Unterzeichnung des Prüfberichts bitten",
+    "explanation": "Bevor der Prüfer die Arbeit Dritter nutzt, beurteilt er deren Kompetenz und Objektivität sowie den Arbeitsumfang und entscheidet, wie viel davon verwertbar ist."
+  },
+  "CISA-AUD-030": {
+    "question": "Was ist der Hauptzweck der Qualitätssicherung bei abgeschlossenen IS-Prüfungsaufträgen?",
+    "optionA": "Die Kontrollen der geprüften Stelle erneut testen",
+    "optionB": "Die Einhaltung der Standards bestätigen",
+    "optionC": "Die Maßnahmenpläne der geprüften Stelle genehmigen",
+    "optionD": "Nur die Zeiterfassung der Prüfer auswerten",
+    "explanation": "Die Qualitätssicherung prüft die Einhaltung der Berufsstandards und der Revisionsmethodik und führt Verbesserungen in den Prüfungsprozess zurück."
+  },
+  "CISA-AUD-031": {
+    "question": "Wann ist eine Schwäche einer IS-Kontrolle wesentlich?",
+    "optionA": "Wenn sie mehr als einen festgelegten Betrag kostet",
+    "optionB": "Wenn die geprüfte Stelle ihrer Einstufung als schwerwiegend zustimmt",
+    "optionC": "Wenn sie das Erreichen eines Kontrollziels verhindern könnte",
+    "optionD": "Wenn sie bei einer früheren Prüfung auffiel",
+    "explanation": "Für die Wesentlichkeit in der IS-Prüfung zählen die Auswirkungen auf Kontrollziele, oft aus dem Zusammenwirken mehrerer Schwächen. Ein Geldbetrag allein reicht zur Beurteilung nicht aus."
+  },
+  "CISA-AUD-032": {
+    "question": "Ein IS-Prüfer erhält bei einer Prüfung personenbezogene Kundendaten. Was verlangt der ISACA-Kodex für Berufsethik?",
+    "optionA": "Sofort nach Abschluss der Arbeiten vor Ort löschen",
+    "optionB": "Jeder anfragenden Führungskraft weitergeben",
+    "optionC": "Eine Zusammenfassung im Bericht veröffentlichen",
+    "optionD": "Nur für den Prüfungszweck verwenden",
+    "explanation": "Der Kodex verlangt vertraulichen Umgang mit Informationen, sofern keine gesetzliche Offenlegungspflicht besteht, und untersagt ihre Nutzung zum persönlichen Vorteil."
+  },
+  "CISA-AUD-033": {
+    "question": "Eine Analyse zeigt 40 Lieferantendatensätze mit denselben Bankverbindungen wie in der Lohnabrechnung von Mitarbeitern. Was sollte der IS-Prüfer als Nächstes tun?",
+    "optionA": "Die Treffer vor der Berichterstattung überprüfen",
+    "optionB": "Alle 40 als bestätigte Betrugsfälle melden",
+    "optionC": "Die ermittelten Lieferantendatensätze löschen",
+    "optionD": "Die Lohnbuchhaltung um Stopp aller Zahlungen bitten",
+    "explanation": "Die Analyse zeigt Auffälligkeiten, aus denen sich noch keine abschließenden Schlüsse ziehen lassen. Manche Treffer können legitim sein. Deshalb überprüft der Prüfer sie vor der Meldung."
+  },
+  "CISA-AUD-034": {
+    "question": "Das Management behebt eine bei der Prüfungsdurchführung entdeckte Kontrollschwäche vor Veröffentlichung des Berichts. Wie sollte der IS-Prüfer damit umgehen?",
+    "optionA": "Sie im Bericht weglassen",
+    "optionB": "Sie berichten und die Behebung vermerken",
+    "optionC": "Den Bericht bis zur erneuten Prüfung zurückstellen",
+    "optionD": "Sie als weiterhin offen melden",
+    "explanation": "Die Schwäche bestand im Prüfungszeitraum und wird daher berichtet. Der Hinweis auf die Behebung vermittelt ein vollständiges Bild."
+  },
+  "CISA-AUD-035": {
+    "question": "Mitten im Planungszeitraum wird die Prüfungszeit um ein Drittel gekürzt. Was sollte der IS-Prüfer tun?",
+    "optionA": "Die letzten Prüfungen der Liste streichen",
+    "optionB": "Jede Prüfung um ein Drittel kürzen",
+    "optionC": "Die risikoreichsten Bereiche zuerst abdecken",
+    "optionD": "Im Vorjahr geprüfte Bereiche auslassen",
+    "explanation": "Beim risikoorientierten Ansatz fließen die verbleibenden Stunden in die Bereiche mit dem größten Risiko. Die geringere Abdeckung wird dem Prüfungsausschuss gemeldet."
+  },
+  "CISA-AUD-036": {
+    "question": "Womit sollte ein IS-Prüfbericht jede Feststellung verknüpfen?",
+    "optionA": "Dem Prüfer, der sie getroffen hat",
+    "optionB": "Den Prüfungskosten",
+    "optionC": "Der eingesetzten Prüfsoftware",
+    "optionD": "Dem daraus entstehenden Geschäftsrisiko",
+    "explanation": "Feststellungen regen zum Handeln an, wenn sie Auswirkungen auf Geschäftsziele, Ursache und Kriterien erklären und eine Empfehlung enthalten."
+  },
+  "CISA-GOV-001": {
+    "question": "Wer ist letztlich für die Governance der Unternehmens-IT verantwortlich?",
+    "optionA": "Das oberste Leitungs- und Aufsichtsorgan",
+    "optionB": "Der Chief Information Officer",
+    "optionC": "Die Mitglieder des IT-Lenkungsausschusses",
+    "optionD": "Die Leitung der internen Revision",
+    "explanation": "Governance liegt beim obersten Leitungs- und Aufsichtsorgan. Es gibt die Richtung vor und überwacht die Leistung. Die Geschäftsleitung führt das IT-Tagesgeschäft."
+  },
+  "CISA-GOV-002": {
+    "question": "Was ist die Hauptaufgabe eines IT-Strategieausschusses?",
+    "optionA": "Jeden Projektänderungsantrag genehmigen",
+    "optionB": "Das Aufsichtsorgan zur IT-Strategie beraten",
+    "optionC": "Den täglichen IT-Servicebetrieb führen",
+    "optionD": "Einzelne Firewallregeln prüfen",
+    "explanation": "Der IT-Strategieausschuss behandelt strategische IT-Fragen auf Ebene des Aufsichtsorgans. Der IT-Lenkungsausschuss priorisiert und überwacht auf Managementebene Projekte und Ressourcen."
+  },
+  "CISA-GOV-003": {
+    "question": "Was belegt am besten die Ausrichtung der IT auf das Geschäft?",
+    "optionA": "Die IT-Ausgaben stiegen schneller als im Vorjahr",
+    "optionB": "Der Helpdesk schließt die meisten Tickets schnell",
+    "optionC": "Die IT-Pläne leiten sich aus den Geschäftsplänen ab",
+    "optionD": "Die IT-Mitarbeiter haben viele Zertifizierungen",
+    "explanation": "Ausrichtung bedeutet, dass sich IT-Ziele aus Geschäftszielen ergeben. Effizienter Betrieb oder qualifiziertes Personal allein belegen nicht, dass die IT am Geschäftsbedarf arbeitet."
+  },
+  "CISA-GOV-004": {
+    "question": "Was ergänzt eine IT-Balanced-Scorecard über rein finanzielle Kennzahlen hinaus?",
+    "optionA": "Rangliste der IT-Gehälter",
+    "optionB": "Vollständige Liste aller Softwarelizenzen",
+    "optionC": "Detaillierte Projektkostencodes",
+    "optionD": "Kunden-, Prozess- und Wachstumsperspektive",
+    "explanation": "Die Balanced Scorecard misst die IT neben den Kosten aus mehreren Perspektiven, etwa Geschäftsbeitrag, Benutzer, interne Prozesse und Zukunftsfähigkeit."
+  },
+  "CISA-GOV-005": {
+    "question": "Welche Aktivitäten gehören in COBIT 2019 zur Governance statt zum Management?",
+    "optionA": "Evaluieren, Ausrichten und Überwachen",
+    "optionB": "Planen, Erstellen und Betreiben",
+    "optionC": "Bereitstellen, Betreuen und Unterstützen",
+    "optionD": "Ausrichten, Planen und Organisieren",
+    "explanation": "COBIT trennt die Governance-Domäne Evaluate, Direct and Monitor unter Verantwortung des Aufsichtsorgans von den Managementdomänen zur Planung, Erstellung, zum Betrieb und zur Überwachung der IT."
+  },
+  "CISA-GOV-006": {
+    "question": "Welches Dokument muss bei Einführung eines neuen Sicherungswerkzeugs im Team am ehesten aktualisiert werden?",
+    "optionA": "Informationssicherheitsrichtlinie",
+    "optionB": "Verfahrensanweisung zur Datensicherung",
+    "optionC": "IT-Strategieplan",
+    "optionD": "Geschäftsordnung des Prüfungsausschusses",
+    "explanation": "Verfahrensanweisungen beschreiben die Aufgabenerledigung mit konkreten Werkzeugen und ändern sich daher am häufigsten. Richtlinien beschreiben die Absichten des Managements und erfordern bei einem Werkzeugwechsel selten Anpassungen."
+  },
+  "CISA-GOV-007": {
+    "question": "Was sollte ein IS-Prüfer bei IT-Richtlinien zuerst prüfen?",
+    "optionA": "Ob jede auf eine Seite passt",
+    "optionB": "Ob IT-Mitarbeiter alle verfasst haben",
+    "optionC": "Ob sie genehmigt und bekannt gegeben wurden",
+    "optionD": "Ob sie bestimmte Produkte nennen",
+    "explanation": "Eine Richtlinie wirkt erst, wenn die obere Führungsebene sie genehmigt hat und die Beschäftigten sie kennen. Danach werden Inhalt und Format geprüft."
+  },
+  "CISA-GOV-008": {
+    "question": "Was ist der Hauptvorteil einer Richtlinienentwicklung von oben nach unten gegenüber dem umgekehrten Vorgehen?",
+    "optionA": "Die Erstellung geht immer schneller",
+    "optionB": "Eine Managementprüfung entfällt",
+    "optionC": "Sie deckt nur operative Alltagsdetails ab",
+    "optionD": "Die Richtlinien bleiben mit der Strategie vereinbar",
+    "explanation": "Top-down-Richtlinien gehen von Organisationszielen aus und sind daher unternehmensweit konsistent. Bottom-up-Richtlinien können praxisnah sein, aber einander widersprechen oder Lücken lassen."
+  },
+  "CISA-GOV-009": {
+    "question": "Wo bestehen die größten Bedenken hinsichtlich der Funktionstrennung?",
+    "optionA": "Ein Entwickler überführt eigenen Code in die Produktion",
+    "optionB": "Ein Helpdesk-Mitarbeiter setzt Passwörter zurück",
+    "optionC": "Ein Operator plant Stapelverarbeitungen ein",
+    "optionD": "Ein Tester schreibt Testskripte",
+    "explanation": "Wer Code schreibt und selbst in die Produktion überführt, kann unbefugte oder ungeprüfte Änderungen in Betrieb nehmen, ohne dass jemand anderes sie sieht."
+  },
+  "CISA-GOV-010": {
+    "question": "Was beschreiben die Stufen (Partial, Risk Informed, Repeatable, Adaptive) im NIST Cybersecurity Framework 2.0?",
+    "optionA": "Welche Kontrollen ein Anbieter kaufen muss",
+    "optionB": "Wie konsequent die Risiko-Governance ist",
+    "optionC": "Wie sensibel jeder Datensatz ist",
+    "optionD": "Die Reihenfolge der Schritte bei der Vorfallreaktion",
+    "explanation": "Die Stufen des CSF 2.0 beschreiben, wie konsequent eine Organisation Governance und Management von Cybersicherheitsrisiken praktiziert. Die Profile beschreiben Ist- und Zielergebnisse."
+  },
+  "CISA-GOV-011": {
+    "question": "Eine Bank lagert ihr Rechenzentrum an einen Anbieter aus. Wer bleibt für die Sicherheit der Kundendaten rechenschaftspflichtig?",
+    "optionA": "Der Anbieter",
+    "optionB": "Der Prüfer des Anbieters",
+    "optionC": "Die Bank",
+    "optionD": "Die Aufsichtsbehörde",
+    "explanation": "Die Betriebsverantwortung lässt sich auslagern, die Rechenschaftspflicht bleibt bei der Bank. Sie muss den Anbieter durch vertragliche Vorgaben und laufende Kontrolle beaufsichtigen."
+  },
+  "CISA-GOV-012": {
+    "question": "Welche Klausel ist für einen IS-Prüfer bei einem neuen Cloudservicevertrag am wichtigsten?",
+    "optionA": "Rabatt bei Vorauszahlung für drei Jahre",
+    "optionB": "Angabe des Anbietersitzes",
+    "optionC": "Vermarktungsrechte des Anbieters",
+    "optionD": "Recht auf Prüfung oder Erhalt von Prüfungsnachweisen",
+    "explanation": "Ohne ein Prüfungsrecht oder Anspruch auf unabhängige Prüfberichte kann die Organisation nicht prüfen, ob die Kontrollen des Anbieters ihre Anforderungen erfüllen."
+  },
+  "CISA-GOV-013": {
+    "question": "Ein Anbieter verfehlt wiederholt vertragliche Service Levels. Welche Vertragsregelung gibt dem Kunden einen unmittelbaren Ausgleich?",
+    "optionA": "Servicegutschriften oder Vertragsstrafen",
+    "optionB": "Benennung des Kundenbetreuers",
+    "optionC": "Liste weiterer Kunden des Anbieters",
+    "optionD": "Beschreibung der Unternehmensgeschichte des Anbieters",
+    "explanation": "An einzelne Service Levels gekoppelte Gutschriften oder Vertragsstrafen schaffen einen finanziellen Leistungsanreiz und bieten dem Kunden Ausgleich ohne Kündigung. Wiederholte Verstöße können auch Kündigungsrechte auslösen."
+  },
+  "CISA-GOV-014": {
+    "question": "Was sollte vor Vertragsabschluss mit einem neuen kritischen IT-Lieferanten zuerst beurteilt werden?",
+    "optionA": "Werbematerial und Markenlogo",
+    "optionB": "Finanzielle Stabilität und Kontrollen",
+    "optionC": "Anzahl der Niederlassungen",
+    "optionD": "Größe des Vertriebsteams",
+    "explanation": "Die Due-Diligence-Prüfung beurteilt, ob der Lieferant dauerhaft liefern kann und die Daten schützen wird. Insolvenz oder schwache Kontrollen des Lieferanten werden zum Problem des Kunden."
+  },
+  "CISA-GOV-015": {
+    "question": "IT-Mitarbeiter gewähren auf Anfrage Zugriff auf Kundendaten ohne fachliche Freigabe. Was ist das Hauptproblem?",
+    "optionA": "Der Zugriff wird zu langsam gewährt",
+    "optionB": "Anfragen kommen per E-Mail statt per Ticket",
+    "optionC": "Der Dateneigentümer genehmigt den Zugriff nie",
+    "optionD": "IT-Mitarbeiter arbeiten zu viel",
+    "explanation": "Der fachliche Dateneigentümer sollte entscheiden, wer die Daten nutzen darf. Vergibt die IT eigenständig Zugriffe, ist deren Übereinstimmung mit dem Geschäftsbedarf nicht gewährleistet."
+  },
+  "CISA-GOV-016": {
+    "question": "Was ist der Hauptzweck der Unternehmensarchitektur?",
+    "optionA": "Die Netzwerkverkabelung dokumentieren",
+    "optionB": "Die günstigste Hardware wählen",
+    "optionC": "Gehaltsstufen des IT-Personals festlegen",
+    "optionD": "Die IT an Geschäftszielen ausrichten",
+    "explanation": "Die Unternehmensarchitektur beschreibt Geschäfts-, Daten-, Anwendungs- und Technologieebene sowie ihr Zusammenspiel, damit IT-Investitionen die Strategie unterstützen und Doppelarbeit vermeiden."
+  },
+  "CISA-GOV-017": {
+    "question": "Das Aufsichtsorgan hat nie eine Risikobereitschaft festgelegt. Was ist die wichtigste Folge für das IT-Risikomanagement?",
+    "optionA": "Es fehlt ein Maßstab für die Risikoakzeptanz",
+    "optionB": "Risikoregister können überhaupt nicht geführt werden",
+    "optionC": "Die IT muss jedes erkannte Risiko übertragen",
+    "optionD": "Stattdessen müssen Prüfer Risikostufen festlegen",
+    "explanation": "Ohne vereinbarte Risikobereitschaft fehlt Führungskräften eine einheitliche Grundlage für die Entscheidung, welche Risiken sie akzeptieren oder behandeln. Entscheidungen variieren daher je nach Person."
+  },
+  "CISA-GOV-018": {
+    "question": "Ein Risiko übersteigt trotz bestehender Kontrollen die Risikobereitschaft. Was sollte das Management tun?",
+    "optionA": "Es standardmäßig als akzeptiert erfassen",
+    "optionB": "Es weiter behandeln oder eskalieren",
+    "optionC": "Es aus dem Risikoregister entfernen",
+    "optionD": "Die Revision um Risikoakzeptanz bitten",
+    "explanation": "Ein Restrisiko oberhalb der Risikobereitschaft erfordert weitere Behandlung, etwa neue Kontrollen oder Übertragung, oder eine formelle Entscheidung einer befugten Person. Prüfer akzeptieren nie Risiken für das Management."
+  },
+  "CISA-GOV-019": {
+    "question": "Warum sollte jeder Eintrag im Risikoregister einen Risikoeigentümer nennen?",
+    "optionA": "Damit der Prüfer den Anbieter kontaktieren kann",
+    "optionB": "Damit das Risiko später gelöscht werden kann",
+    "optionC": "Damit jemand für die Reaktion einsteht",
+    "optionD": "Damit Kosten der IT berechnet werden können",
+    "explanation": "Ein benannter Eigentümer mit Befugnissen sorgt für die Überwachung des Risikos und die vereinbarte Behandlung. Risiken ohne Eigentümer geraten leicht in Vergessenheit."
+  },
+  "CISA-GOV-020": {
+    "question": "Wann sollte für ein neues System eine Datenschutz-Folgenabschätzung erfolgen?",
+    "optionA": "Nach dem ersten Betriebsjahr",
+    "optionB": "Erst nach einer Datenschutzverletzung",
+    "optionC": "Bei Außerbetriebnahme",
+    "optionD": "Vor der Verarbeitung personenbezogener Daten",
+    "explanation": "Frühe Bewertung der Datenschutzrisiken ermöglicht Kontrollen schon im Entwurf. Nach Inbetriebnahme drohen teure Nacharbeiten oder die Hinnahme vermeidbarer Risiken."
+  },
+  "CISA-GOV-021": {
+    "question": "Ein Webformular fragt Kunden nach ihrem Geburtsdatum, das der Dienst nie nutzt. Welcher Datenschutzgrundsatz wird verletzt?",
+    "optionA": "Datenminimierung",
+    "optionB": "Datenübertragbarkeit",
+    "optionC": "Rechenschaftspflicht",
+    "optionD": "Speicherbegrenzung",
+    "explanation": "Datenminimierung bedeutet, nur für den angegebenen Zweck benötigte personenbezogene Daten zu erheben. Ungenutzte Felder erhöhen ohne Nutzen das Risiko."
+  },
+  "CISA-GOV-022": {
+    "question": "Wie lässt sich die Datenqualität langfristig am wirksamsten organisationsweit verbessern?",
+    "optionA": "Einmalig Daten bereinigen",
+    "optionB": "Dateneigentümer und Data Stewards benennen",
+    "optionC": "Einen größeren Datenbankserver kaufen",
+    "optionD": "Berichte auf IT-Personal beschränken",
+    "explanation": "Data Governance überträgt benannten Personen die Verantwortung für Definition und Erhalt der Datenqualität. Einmalige Bereinigungen beheben aktuelle Fehler, lassen deren Ursachen aber bestehen."
+  },
+  "CISA-GOV-023": {
+    "question": "Welche Kennzahl zeigt nachträglich, ob ein IT-Ziel erreicht wurde?",
+    "optionA": "Leistungskennzahl (KPI)",
+    "optionB": "Risikoindikator (KRI)",
+    "optionC": "Zielerreichungsindikator (KGI)",
+    "optionD": "Selbstbewertung der Kontrollen",
+    "explanation": "KGIs sind nachlaufende Ergebniskennzahlen. KPIs zeigen als Frühindikatoren, wie gut Prozesse auf das Ziel hinarbeiten."
+  },
+  "CISA-GOV-024": {
+    "question": "Was ist der Hauptzweck eines IT-Leistungsvergleichs mit ähnlichen Organisationen?",
+    "optionA": "Das jährliche externe Prüfungshonorar festlegen",
+    "optionB": "Eine aufsichtsrechtliche Meldepflicht erfüllen",
+    "optionC": "Mitglieder des Aufsichtsorgans auswählen",
+    "optionD": "Verbesserungspotenzial in Prozessen ermitteln",
+    "explanation": "Benchmarking vergleicht Prozesse und Kosten der Organisation mit denen anderer, um Lücken und übernehmenswerte gute Praktiken zu finden."
+  },
+  "CISA-GOV-025": {
+    "question": "Eine Organisation berechnet jeder Geschäftseinheit die genutzten IT-Dienste. Was ist der Hauptnutzen?",
+    "optionA": "Die Einheiten stehen für ihre IT-Nutzung ein",
+    "optionB": "Die IT braucht kein Budget mehr",
+    "optionC": "Sicherheitskosten sinken auf null",
+    "optionD": "Projekte brauchen keinen Business Case",
+    "explanation": "Interne Verrechnung verknüpft Verbrauch und Kosten. Das fördert eine sinnvolle Nutzung der IT-Ressourcen durch die Geschäftseinheiten und hilft, Investitionen zu rechtfertigen."
+  },
+  "CISA-GOV-026": {
+    "question": "Wo ist die IT-Qualitätssicherung organisatorisch am wirksamsten angesiedelt?",
+    "optionA": "Im geprüften Entwicklungsteam",
+    "optionB": "Unabhängig vom Entwicklungsteam",
+    "optionC": "Unter dem Projektmanager",
+    "optionD": "Beim Personal des Anbieters",
+    "explanation": "Die Qualitätssicherung muss Arbeiten objektiv beurteilen. Berichtet sie denjenigen, deren Arbeit sie prüft, könnten Probleme heruntergespielt werden."
+  },
+  "CISA-GOV-027": {
+    "question": "Ein IS-Prüfer stellt fest, dass Konten ausgeschiedener Mitarbeiter wegen verspäteter E-Mails der Personalabteilung an die IT oft wochenlang aktiv bleiben. Was hilft am besten?",
+    "optionA": "Erinnerungsplakat im Personalbüro",
+    "optionB": "Jährliche Prüfung aller Benutzerkonten",
+    "optionC": "Automatische Übermittlung von Personaldaten an den Prozess zum Zugriffsentzug",
+    "optionD": "Längere Passwörter für alle Konten",
+    "explanation": "Die direkte Kopplung des Austrittseintrags der Personalabteilung an die Kontoentfernung erspart die manuelle Übergabe. Der Zugriff endet am Austrittstag. Eine jährliche Prüfung würde die Konten viel zu spät entdecken."
+  },
+  "CISA-GOV-028": {
+    "question": "Was ist der Hauptzweck einer bei Eintritt unterzeichneten Geheimhaltungsvereinbarung?",
+    "optionA": "Aufgaben auflisten",
+    "optionB": "Gehalt, Sozialleistungen und Urlaub festlegen",
+    "optionC": "Schulungen dokumentieren",
+    "optionD": "Zur Vertraulichkeit verpflichten",
+    "explanation": "Eine Geheimhaltungsvereinbarung verpflichtet rechtlich dazu, während und nach der Beschäftigung keine vertraulichen Informationen preiszugeben."
+  },
+  "CISA-GOV-029": {
+    "question": "Wie belegt eine Organisation am besten, dass sie die für ihre IT geltenden Gesetze und Vorschriften systematisch berücksichtigt?",
+    "optionA": "Aktuelles Register mit benannten Verantwortlichen",
+    "optionB": "Je ein Gesetzesexemplar in der Bibliothek",
+    "optionC": "Jährliche Erinnerung per E-Mail an alle Beschäftigten",
+    "optionD": "Klausel in jedem Lieferantenvertrag",
+    "explanation": "Ein aktuelles Register der geltenden Anforderungen mit jeweils benannten Verantwortlichen zeigt, dass die Organisation ihre Pflichten kennt und die Einhaltung überwacht."
+  },
+  "CISA-GOV-030": {
+    "question": "Wie lässt sich nicht lizenzierte Software im gesamten IT-Bestand am wirksamsten erkennen?",
+    "optionA": "Benutzer um Angabe ihrer gesamten eigenen Software bitten",
+    "optionB": "Installationen mit Lizenznachweisen abgleichen",
+    "optionC": "Lizenzbedingungen jedes Anbieters lesen",
+    "optionD": "IT-Einkaufsbudget prüfen",
+    "explanation": "Der Abgleich eines automatisierten Inventars installierter Software mit Kauf- und Lizenznachweisen deckt Installationen ohne Lizenz auf."
+  },
+  "CISA-GOV-031": {
+    "question": "Externe Mitarbeiter erhalten Netzwerkkonten für ein sechsmonatiges Projekt. Welche Kontrolle ist am wichtigsten?",
+    "optionA": "Konten ohne festgelegtes Passwort",
+    "optionB": "Gemeinsame Konten für das gesamte Projektteam",
+    "optionC": "Mit Vertragsende ablaufende Konten",
+    "optionD": "Alle fünf Jahre überprüfte Konten",
+    "explanation": "Ein an den Vertrag gekoppeltes Ablaufdatum beendet den Zugriff mit dem Arbeitsende, auch wenn niemand die Entfernung beantragt."
+  },
+  "CISA-GOV-032": {
+    "question": "Was ist der Hauptnutzen des IT-Portfoliomanagements?",
+    "optionA": "Es macht Budgets überflüssig",
+    "optionB": "Es genehmigt jeden eingehenden Projektantrag",
+    "optionC": "Es ersetzt das Projektmanagement",
+    "optionD": "Es priorisiert Investitionen nach Wert und Risiko",
+    "explanation": "Portfoliomanagement betrachtet alle vorgeschlagenen und laufenden Investitionen gemeinsam, damit begrenzte Mittel den höchsten Nutzen bei akzeptablem Risiko erzielen."
+  },
+  "CISA-GOV-033": {
+    "question": "Geschäftseinheiten haben ohne Wissen der IT Cloudwerkzeuge gekauft. Was ist das wichtigste Governance-Problem?",
+    "optionA": "Daten liegen außerhalb bekannter Kontrollen",
+    "optionB": "IT-Mitarbeiter haben weniger zu tun",
+    "optionC": "Die Werkzeuge sehen möglicherweise anders aus",
+    "optionD": "Benutzer benötigen womöglich neue Passwörter",
+    "explanation": "Schatten-IT bringt Organisationsdaten in ungeprüfte Dienste. Dadurch bleiben Risiken für Sicherheit, Datenschutz und Kontinuität unbehandelt."
+  },
+  "CISA-GOV-034": {
+    "question": "Warum berichtet der CISO in vielen Organisationen außerhalb der Berichtslinie des IT-Betriebs?",
+    "optionA": "Um das Budget des Sicherheitsteams zu kürzen",
+    "optionB": "Um die Unabhängigkeit der Sicherheitsaufsicht zu wahren",
+    "optionC": "Um Sicherheitsrichtlinien ganz zu vermeiden",
+    "optionD": "Damit die Sicherheitsabteilung den Helpdesk betreibt",
+    "explanation": "Berichtet die Sicherheitsfunktion der Leitung des überwachten Bereichs, könnten Feststellungen zugunsten von Lieferzielen zurückgestellt werden. Eine eigene Berichtslinie verringert diesen Konflikt."
+  },
+  "CISA-GOV-035": {
+    "question": "Was ist der wichtigste Erfolgsfaktor für ein IT-Governance-Programm?",
+    "optionA": "Neueste Governance-Software",
+    "optionB": "Großer IT-Budgetüberschuss",
+    "optionC": "Sichtbare Unterstützung durch die oberste Leitung",
+    "optionD": "Lange Liste neuer Richtlinien",
+    "explanation": "Governance erfordert eine Führung, die die Richtung vorgibt und Menschen zur Verantwortung zieht. Werkzeuge und Richtlinien helfen, bleiben ohne Unterstützung von oben aber unbeachtet."
+  },
+  "CISA-GOV-036": {
+    "question": "Ein wichtiger Lieferant lässt die Daten der Organisation von einem Subunternehmer hosten. Was sollte die Organisation tun?",
+    "optionA": "Den Subunternehmer ganz außerhalb des Geltungsbereichs sehen",
+    "optionB": "Kunden des Subunternehmers kontaktieren",
+    "optionC": "Den Lieferanten um Trennung vom Subunternehmer bitten",
+    "optionD": "Die Überwachung des Subunternehmers verlangen",
+    "explanation": "Risiken setzen sich entlang der Lieferkette fort. Verträge sollten den Lieferanten verpflichten, Subunternehmer nach denselben Standards zu steuern und darüber zu berichten."
+  },
+  "CISA-ACQ-001": {
+    "question": "Was ist der Hauptzweck einer Machbarkeitsstudie zu Beginn einer Systembeschaffung?",
+    "optionA": "Beurteilen, ob eine Lösung gerechtfertigt ist",
+    "optionB": "Detaillierte Programmspezifikationen schreiben",
+    "optionC": "Benutzer am neuen System schulen",
+    "optionD": "Antwortzeiten des Systems testen",
+    "explanation": "Eine Machbarkeitsstudie wägt technische, wirtschaftliche und betriebliche Faktoren sowie Alternativen wie Eigenentwicklung, Kauf oder Beibehaltung des Istzustands ab. So kann das Management über die Durchführung entscheiden."
+  },
+  "CISA-ACQ-002": {
+    "question": "Ein IS-Prüfer soll in einem Entwicklungsprojektteam mitarbeiten. Wie kann er seine Unabhängigkeit wahren?",
+    "optionA": "Das System für den Produktivbetrieb freigeben",
+    "optionB": "Zu Kontrollen beraten, ohne sie zu entwerfen",
+    "optionC": "Den Code für die Zugriffskontrolle schreiben",
+    "optionD": "Die Ergebnisse der Benutzerabnahme abzeichnen",
+    "explanation": "Der Prüfer darf Arbeiten prüfen und Empfehlungen geben. Würde er Kontrollen entwerfen oder genehmigen, müsste er später seine eigene Arbeit prüfen."
+  },
+  "CISA-ACQ-003": {
+    "question": "Mitten im Projekt sinkt der erwartete Nutzen weit unter die Fertigstellungskosten. Was sollte geschehen?",
+    "optionA": "Das Projekt wie ursprünglich geplant abschließen",
+    "optionB": "Zur Budgetschonung Tests kürzen",
+    "optionC": "Vor der Fortsetzung den Business Case überprüfen",
+    "optionD": "Dem Sponsor die Änderung verschweigen",
+    "explanation": "Der Business Case sollte an jedem Phasenentscheidungspunkt überprüft werden. Trägt er nicht mehr, entscheiden Sponsor und Governance-Gremium über Kurswechsel oder Abbruch."
+  },
+  "CISA-ACQ-004": {
+    "question": "Wer ist für Business Case und Nutzen eines IT-Projekts rechenschaftspflichtig?",
+    "optionA": "Leitender Softwareentwickler",
+    "optionB": "IS-Prüfer",
+    "optionC": "Testmanager",
+    "optionD": "Projektsponsor",
+    "explanation": "Der Sponsor ist meist eine leitende Führungskraft des Fachbereichs. Er verantwortet den Business Case, stellt die Finanzierung bereit und steht für die Nutzenrealisierung ein."
+  },
+  "CISA-ACQ-005": {
+    "question": "Die Fertigstellungswertanalyse zeigt, dass der Fertigstellungswert der geleisteten Arbeit unter deren Istkosten liegt. Was bedeutet das?",
+    "optionA": "Das Projekt überschreitet das Budget",
+    "optionB": "Das Projekt unterschreitet das Budget",
+    "optionC": "Das Projekt ist dem Zeitplan voraus",
+    "optionD": "Der Umfang wurde reduziert",
+    "explanation": "Ein Kostenleistungsindex unter 1 bedeutet, dass die erbrachte Arbeit mehr als dafür geplant gekostet hat. Der Index ist der Fertigstellungswert geteilt durch die Istkosten."
+  },
+  "CISA-ACQ-006": {
+    "question": "Benutzer ergänzen nach Vereinbarung der Anforderungen laufend weitere Projektfunktionen. Welche Kontrolle hilft dagegen?",
+    "optionA": "Mehr Entwickler im Team",
+    "optionB": "Formelle Änderungssteuerung für den Umfang",
+    "optionC": "Längere Arbeitstage für Tester",
+    "optionD": "Verzicht auf die Entwurfsprüfung",
+    "explanation": "Änderungen des Umfangs sollten ein Genehmigungsverfahren durchlaufen, das Kosten, Termine und Risiken abwägt. So verändert sich das Projekt nicht schleichend ohne Entscheidung."
+  },
+  "CISA-ACQ-007": {
+    "question": "Ein Team arbeitet mit agilen Sprints und wenig schriftlicher Dokumentation. Was sollte ein IS-Prüfer besonders genau prüfen?",
+    "optionA": "Jeder Sprint hat ein eigenes schriftliches Mandat",
+    "optionB": "Entwickler führen Stundenzettel",
+    "optionC": "Kontrollen sind Teil der Definition of Done",
+    "optionD": "Das Team verwendet das Wasserfallmodell",
+    "explanation": "Agiles Arbeiten ist geeignet, wenn Kontrollanforderungen wie Sicherheit und Prüfspuren zu den Fertigstellungskriterien gehören. Andernfalls fallen sie unter Zeitdruck weg."
+  },
+  "CISA-ACQ-008": {
+    "question": "Was ist ein wesentliches Risiko der Systementwicklung mittels Prototypen?",
+    "optionA": "Benutzer sehen das System nie frühzeitig",
+    "optionB": "Anforderungen werden zu formal",
+    "optionC": "Das Projekt gerät immer weit in Verzug",
+    "optionD": "Kontrollen fehlen in der endgültigen Version",
+    "explanation": "Prototypen konzentrieren sich auf das für Benutzer Sichtbare. Wird ein Prototyp produktiv eingesetzt, können nie implementierte Kontrollen und nie erstellte Dokumentation fehlen."
+  },
+  "CISA-ACQ-009": {
+    "question": "Was wird mit der Function-Point-Analyse geschätzt?",
+    "optionA": "Größe eines Softwaresystems",
+    "optionB": "Geschwindigkeit der Netzwerkverbindungen",
+    "optionC": "Benutzerzahl",
+    "optionD": "Hardwarekosten",
+    "explanation": "Function Points messen die Softwaregröße anhand von Eingaben, Ausgaben, Abfragen, Dateien und Schnittstellen. Das Ergebnis fließt in Aufwands- und Kostenschätzungen ein."
+  },
+  "CISA-ACQ-010": {
+    "question": "Wer sollte den Benutzerabnahmetest einer neuen Anwendung durchführen?",
+    "optionA": "Entwickler im Produktivbetrieb",
+    "optionB": "Fachanwender in einer Testumgebung",
+    "optionC": "Ein Prüfer mit Echtdaten",
+    "optionD": "Allein der Anbieter an seinem Teststandort",
+    "explanation": "Der Benutzerabnahmetest bestätigt, dass das System die Geschäftsanforderungen erfüllt. Daher testen es die künftigen Benutzer anhand vereinbarter Kriterien außerhalb der Produktion."
+  },
+  "CISA-ACQ-011": {
+    "question": "Entwickler möchten produktive Kundendaten in die Testumgebung kopieren. Was sollte verlangt werden?",
+    "optionA": "Die Daten unverändert kopieren",
+    "optionB": "Testern Administratorrechte geben",
+    "optionC": "Zuerst personenbezogene Daten maskieren",
+    "optionD": "Nach jedem Lauf die Testprotokolle löschen",
+    "explanation": "Testumgebungen sind weniger geschützt. Daher sollten personenbezogene Daten vor der dortigen Nutzung maskiert oder durch synthetische Daten ersetzt werden."
+  },
+  "CISA-ACQ-012": {
+    "question": "Welche Umstellungsart hat das geringste Risiko, aber die höchsten Kosten?",
+    "optionA": "Direktumstellung",
+    "optionB": "Schrittweise Umstellung",
+    "optionC": "Umstellung an einem Pilotstandort",
+    "optionD": "Parallelbetrieb",
+    "explanation": "Beim Parallelbetrieb lassen sich Ergebnisse vergleichen und das Altsystem als Rückfalloption beibehalten. Dafür entstehen Kosten durch doppelte Verarbeitung."
+  },
+  "CISA-ACQ-013": {
+    "question": "Welche Konvertierungskontrolle belegt am besten die vollständige und unveränderte Übernahme aller Datensätze ins neue System?",
+    "optionA": "Abgleich von Anzahlen und Kontrollsummen",
+    "optionB": "Prüfung der neuen Bildschirmmasken",
+    "optionC": "Benutzer nach der Plausibilität der Daten fragen",
+    "optionD": "Konvertierungsdauer messen",
+    "explanation": "Der Vergleich von Datensatzanzahlen, Hashsummen und wichtigen Salden in Alt- und Neusystem zeigt, ob Daten verloren gingen, hinzukamen oder verändert wurden."
+  },
+  "CISA-ACQ-014": {
+    "question": "Was muss vor dem Produktivstart eines bedeutenden Systems vorliegen?",
+    "optionA": "Neue Marketingkampagne",
+    "optionB": "Getesteter Rückfallplan",
+    "optionC": "Größeres Helpdesk-Team",
+    "optionD": "Reduzierter Sicherungsplan",
+    "explanation": "Scheitert der Produktivstart, muss die Organisation schnell und sicher zum vorherigen System zurückkehren können. Eine ungetestete Rückfalllösung könnte im Bedarfsfall versagen."
+  },
+  "CISA-ACQ-015": {
+    "question": "Wann sollte eine Überprüfung nach der Einführung normalerweise erfolgen?",
+    "optionA": "Am Tag des Produktivstarts",
+    "optionB": "Vor Beginn der Benutzerabnahmetests",
+    "optionC": "Sobald sich die Nutzung eingespielt hat",
+    "optionD": "Nur wenn das Projekt gescheitert ist",
+    "explanation": "Nach Stabilisierung des Betriebs lässt sich beurteilen, ob Nutzen realisiert und Anforderungen erfüllt wurden. Eine frühere Prüfung würde vor allem Anlaufprobleme messen."
+  },
+  "CISA-ACQ-016": {
+    "question": "Ein Feld akzeptiert jeden Wert, doch die wöchentlichen Überstunden dürfen eine feste Obergrenze nie überschreiten. Welche Eingabekontrolle passt?",
+    "optionA": "Reihenfolgeprüfung",
+    "optionB": "Vollständigkeitsprüfung",
+    "optionC": "Dublettenprüfung",
+    "optionD": "Grenzwertprüfung",
+    "explanation": "Eine Grenzwertprüfung weist Werte oberhalb oder unterhalb einer festgelegten Grenze zurück oder markiert sie. Eine Reihenfolgeprüfung erkennt Lücken oder Wiederholungen bei nummerierten Elementen."
+  },
+  "CISA-ACQ-017": {
+    "question": "Ein Zahlungssystem weist eine zweite Rechnung mit demselben Lieferanten und derselben Rechnungsnummer zurück. Welche Kontrolle ist das?",
+    "optionA": "Dublettenprüfung",
+    "optionB": "Plausibilitätsprüfung",
+    "optionC": "Bereichsprüfung",
+    "optionD": "Formatprüfung",
+    "explanation": "Eine Dublettenprüfung vergleicht neue Eingaben mit vorhandenen Datensätzen, um die doppelte Erfassung oder Bezahlung desselben Vorgangs zu verhindern."
+  },
+  "CISA-ACQ-018": {
+    "question": "Welche Verarbeitungskontrolle bestätigt, dass die Ausgabe eines Stapellaufs der Eingabe des nächsten entspricht?",
+    "optionA": "Feldformatprüfungen",
+    "optionB": "Laufübergreifende Kontrollsummen",
+    "optionC": "Berichtsverteiler",
+    "optionD": "Eingabeaufforderungen am Bildschirm",
+    "explanation": "Laufübergreifende Kontrollsummen übertragen Kontrollwerte von einem Verarbeitungsschritt zum nächsten und zeigen, ob dazwischen Daten verloren gingen oder verändert wurden."
+  },
+  "CISA-ACQ-019": {
+    "question": "Was ist der Hauptzweck eines Verteilprotokolls für gedruckte Lohnabrechnungsberichte?",
+    "optionA": "Druckgeschwindigkeit prüfen",
+    "optionB": "Eine Berichtskopie dauerhaft speichern",
+    "optionC": "Die Empfänger jedes Berichts nachweisen",
+    "optionD": "Das Berichtsformat ändern",
+    "explanation": "Die Protokollierung der Verteilung unterstützt Vertraulichkeit und Rechenschaftspflicht. Sie dokumentiert, dass sensible Berichte nur befugte Empfänger erreichten."
+  },
+  "CISA-ACQ-020": {
+    "question": "Ein Release-Team überführt Code in die Produktion. Was sollte es für jedes Release bestätigen?",
+    "optionA": "Es wurde in einer einzigen Sprache geschrieben",
+    "optionB": "Es wurde nur vom jeweiligen Entwickler getestet",
+    "optionC": "Es wurde von einem Entwicklerlaptop kopiert",
+    "optionD": "Es wurde aus genehmigtem Quellcode erstellt",
+    "explanation": "Das Release-Management erstellt das Release aus der kontrollierten, genehmigten Quellcodeversion. Dadurch entspricht der Produktivcode genau dem geprüften und getesteten Code."
+  },
+  "CISA-ACQ-021": {
+    "question": "Ein Unternehmen kauft Standardsoftware eines kleinen Anbieters. Welche Vereinbarung schützt es bei Geschäftsaufgabe des Anbieters?",
+    "optionA": "Treuhänderische Quellcodehinterlegung",
+    "optionB": "Längere Laufzeit der Benutzerlizenz",
+    "optionC": "Größerer Mengenrabatt",
+    "optionD": "Anbieterlogo auf dem Vertragsdeckblatt",
+    "explanation": "Beim Escrow wird der Quellcode bei einem Dritten hinterlegt. Fällt der Anbieter aus, erhält der Kunde den Code, damit die Software weiter gewartet werden kann."
+  },
+  "CISA-ACQ-022": {
+    "question": "Wer sollte das Restrisiko eines neuen Systems vor dem Produktivstart formell akzeptieren?",
+    "optionA": "Der Entwickler des Systems",
+    "optionB": "Der fachliche Systemeigentümer",
+    "optionC": "Der IS-Prüfer, der es geprüft hat",
+    "optionD": "Der Testleiter, der die Skripte abgezeichnet hat",
+    "explanation": "Die Akkreditierung ist eine Managemententscheidung. Der Systemeigentümer akzeptiert das Restrisiko auf Grundlage der Test- und Sicherheitsergebnisse."
+  },
+  "CISA-ACQ-023": {
+    "question": "Ein Team stellt mehrmals täglich über eine automatisierte CI/CD-Pipeline bereit. Welche Kontrolle wahrt die Funktionstrennung am besten?",
+    "optionA": "Monatliche manuelle Freigabe aller Releases",
+    "optionB": "Weniger Bereitstellungen pro Woche",
+    "optionC": "Verpflichtende Freigabe durch einen Kollegen in der Pipeline",
+    "optionD": "Produktivzugriff für Entwickler",
+    "explanation": "Bei kontinuierlicher Auslieferung setzt die Pipeline selbst die Funktionstrennung durch, etwa mit obligatorischer unabhängiger Codeprüfung und Freigabestufen vor der Bereitstellung."
+  },
+  "CISA-ACQ-024": {
+    "question": "Eine Organisation entwickelt ein Modell für maschinelles Lernen zur Kreditgenehmigung. Was sollte ein IS-Prüfer an den Trainingsdaten prüfen?",
+    "optionA": "Dateinamen und Ordner",
+    "optionB": "Format der Ausgabeberichte",
+    "optionC": "Geschwindigkeit des Trainingsservers",
+    "optionD": "Qualität und mögliche Verzerrungen",
+    "explanation": "Ein Modell lernt aus seinen Daten. Unvollständige oder verzerrte Trainingsdaten können zu unfairen oder falschen Entscheidungen führen. Daher brauchen Datenqualitäts- und Verzerrungsprüfungen Kontrollen und Nachweise."
+  },
+  "CISA-OPS-001": {
+    "question": "Was steht beim Aufbau eines IT-Asset-Managements an erster Stelle?",
+    "optionA": "Vollständiges Asset-Inventar",
+    "optionB": "Plan zum Ersatz aller Laptops",
+    "optionC": "Neue Ticketkategorie im Helpdesk",
+    "optionD": "Rabattvereinbarung mit einem Anbieter",
+    "explanation": "Unbekannte Assets lassen sich nicht ordnungsgemäß schützen, patchen, lizenzieren oder ausmustern. Das Inventar mit einem Eigentümer je Asset bildet die Grundlage aller weiteren Schritte."
+  },
+  "CISA-OPS-002": {
+    "question": "Alte Server gehen an einen Recyclingbetrieb. Welche Nachweise sollte ein IS-Prüfer erwarten?",
+    "optionA": "Nur ein unterschriebenes Übergabeformular",
+    "optionB": "Bescheinigungen über die Datenvernichtung",
+    "optionC": "Allgemeine Datenschutzrichtlinie des Recyclingbetriebs",
+    "optionD": "Eine E-Mail über den Versand der Server",
+    "explanation": "Die Organisation braucht mit dem Asset-Inventar abgeglichene Nachweise über Löschung oder Vernichtung der Datenträger, damit keine Daten auf ausgemusterten Geräten nach außen gelangen."
+  },
+  "CISA-OPS-003": {
+    "question": "Operatoren können im Stapelplaner Auftragsparameter ohne Genehmigung ändern. Was sollte der IS-Prüfer untersuchen?",
+    "optionA": "Urlaubsunterlagen der Operatoren",
+    "optionB": "Grundriss des Rechenzentrums",
+    "optionC": "Änderungsprotokolle des Stapelplaners",
+    "optionD": "Bestellungen von Druckerzubehör",
+    "explanation": "Ungenehmigte Änderungen von Zeitplänen oder Parametern können falsche Programme starten oder falsche Daten verarbeiten lassen. Der Abgleich der Änderungsprotokolle mit genehmigten Anträgen zeigt, ob dies geschieht."
+  },
+  "CISA-OPS-004": {
+    "question": "Ein Operator startet einen fehlgeschlagenen Nachtlauf neu und übergeht dabei einen Kontrollschritt. Welche Kontrolle ist am wichtigsten?",
+    "optionA": "Den Lauf sicherheitshalber zweimal wiederholen",
+    "optionB": "Den Schritt aus dem Auftrag entfernen",
+    "optionC": "Benutzern nach dem Neustart eine E-Mail senden",
+    "optionD": "Das Übergehen protokollieren und überprüfen",
+    "explanation": "Kontrollen müssen gelegentlich übergangen werden. Jeder solche Vorgang sollte dokumentiert und unabhängig überprüft werden, damit Missbrauch oder Fehler auffallen."
+  },
+  "CISA-OPS-005": {
+    "question": "Bestellungen gelangen über eine Schnittstelle vom Webshop ins Lagersystem. Welche Kontrolle zeigt am besten, dass keine verloren ging?",
+    "optionA": "Anzahlen auf beiden Seiten abgleichen",
+    "optionB": "Schnittstellenspezifikation prüfen",
+    "optionC": "Verfügbarkeitsbericht der Schnittstelle prüfen",
+    "optionD": "Entwurfsnotizen zur Schnittstelle lesen",
+    "explanation": "Der Vergleich gesendeter und empfangener Anzahlen und Summen bestätigt die vollständige Übertragung. Abgewiesene Datensätze gehören in eine Fehlerwarteschlange, die abgearbeitet und geleert wird."
+  },
+  "CISA-OPS-006": {
+    "question": "Von einer Schnittstelle abgewiesene Datensätze gelangen in eine Fehlerwarteschlange. Worauf kommt es aus Kontrollsicht am meisten an?",
+    "optionA": "Die Warteschlange läuft auf einer unterstützten Datenbank",
+    "optionB": "Die Warteschlange wird überwacht und abgearbeitet",
+    "optionC": "Die Warteschlange wird jede Nacht gesichert",
+    "optionD": "Die Warteschlange bewahrt Einträge ein ganzes Jahr auf",
+    "explanation": "Bei unbeaufsichtigten Fehlerwarteschlangen fallen Transaktionen unbemerkt aus der Verarbeitung. Eine verantwortliche Person sollte Einträge korrigieren, erneut einreichen und ihr Alter überwachen."
+  },
+  "CISA-OPS-007": {
+    "question": "Eine von einem einzigen Analysten gepflegte Tabelle berechnet Zahlen für den Jahresabschluss. Was ist das Hauptrisiko?",
+    "optionA": "Die Datei liegt auf einem Netzlaufwerk",
+    "optionB": "Andere Mitarbeiter können die Datei nicht öffnen",
+    "optionC": "Ohne Kontrollen bleiben Fehler unentdeckt",
+    "optionD": "Die Tabelle lässt sich nicht vollständig drucken",
+    "explanation": "Bei Anwendungen der individuellen Datenverarbeitung fehlen oft Änderungssteuerung, Tests und Zugriffsschutz. Kritische Tabellen sollten inventarisiert, geschützt und unabhängig geprüft werden."
+  },
+  "CISA-OPS-008": {
+    "question": "Finanzteams nutzen mehrere nicht genehmigte Cloudwerkzeuge. Was sollte die IT zuerst tun?",
+    "optionA": "Alle Cloudwerkzeuge für Finanzmitarbeiter sperren",
+    "optionB": "Die unveränderte Weiternutzung erlauben",
+    "optionC": "Die Anbieter um Unterzeichnung neuer Verträge bitten",
+    "optionD": "Die Werkzeuge ermitteln und ihre Risiken beurteilen",
+    "explanation": "Zuerst braucht es Transparenz über genutzte Werkzeuge und gespeicherte Daten. Danach wird jedes Werkzeug gemäß regulärer Governance genehmigt, ersetzt oder stillgelegt."
+  },
+  "CISA-OPS-009": {
+    "question": "Was hilft der IT am besten bei der künftigen Kapazitätsplanung?",
+    "optionA": "Trendanalyse der Auslastungsdaten",
+    "optionB": "Den größten verfügbaren Server kaufen",
+    "optionC": "Auf Beschwerden über langsame Systeme warten",
+    "optionD": "Die Anzahl der Sicherungen reduzieren",
+    "explanation": "Die Beobachtung und Fortschreibung der Auslastung zeigt, wann Rechen-, Speicher- oder Netzwerkgrenzen erreicht werden. So lassen sich Erweiterungen vor Leistungseinbußen planen."
+  },
+  "CISA-OPS-010": {
+    "question": "Ein Datenbankserver hat weder redundante Stromversorgung noch redundante Netzwerkanbindung. Welches Problem ergibt sich daraus?",
+    "optionA": "Überhöhte Lizenzkosten",
+    "optionB": "Einzelner Ausfallpunkt (Single Point of Failure)",
+    "optionC": "Zu geringe Passwortkomplexität",
+    "optionD": "Zu viele Prüfprotokolleinträge",
+    "explanation": "Der Ausfall einer Komponente würde den Dienst lahmlegen. Das Verfügbarkeitsmanagement sucht solche Stellen und schafft Redundanz, wenn die geschäftlichen Auswirkungen dies rechtfertigen."
+  },
+  "CISA-OPS-011": {
+    "question": "Störungstickets werden oft ohne Angabe von Ursache oder Lösungscode geschlossen. Was ist das Hauptproblem?",
+    "optionA": "Das Schließen dauert länger",
+    "optionB": "Benutzer melden weniger Störungen",
+    "optionC": "Wiederkehrende Ursachen lassen sich nicht analysieren",
+    "optionD": "Der Service Desk braucht mehr Personal",
+    "explanation": "Ohne Angaben zu Ursache und Lösung kann das Problemmanagement weder Trends erkennen noch die Grundursache wiederkehrender Störungen ermitteln."
+  },
+  "CISA-OPS-012": {
+    "question": "Wie sollte ein IT-Service-Desk die Priorität einer Störung festlegen?",
+    "optionA": "Nach Eingangsreihenfolge der Tickets",
+    "optionB": "Nach Position des Anrufers",
+    "optionC": "Nach Ticketlänge",
+    "optionD": "Nach Auswirkung und Dringlichkeit",
+    "explanation": "Die Priorität kombiniert das Ausmaß der geschäftlichen Betroffenheit mit der Geschwindigkeit der Schadenszunahme. So werden die schädlichsten Störungen zuerst bearbeitet."
+  },
+  "CISA-OPS-013": {
+    "question": "Wozu dient ein Eintrag für einen bekannten Fehler (Known Error Record)?",
+    "optionA": "Dokumentation der Ursache samt Übergangslösung",
+    "optionB": "Liste der für Ausfälle verantwortlichen Mitarbeiter",
+    "optionC": "Aufzeichnung fehlgeschlagener Änderungen und ihrer Verantwortlichen",
+    "optionD": "Monatliche Störungszählung",
+    "explanation": "Ist die Problemursache bekannt, aber noch nicht behoben, kann der Service Desk dank des Eintrags bei erneutem Auftreten schnell die Übergangslösung anwenden."
+  },
+  "CISA-OPS-014": {
+    "question": "Aus welcher Grundgesamtheit sollte ein IS-Prüfer zur Prüfung des Änderungsmanagements eine Stichprobe ziehen?",
+    "optionA": "Als genehmigt markierte Änderungstickets",
+    "optionB": "Im Produktivsystem festgestellte Änderungen",
+    "optionC": "Vom Änderungsmanager ausgewählte Änderungen",
+    "optionD": "Änderungen am Testsystem",
+    "explanation": "Stichproben tatsächlicher Produktivänderungen mit Rückverfolgung zu den Genehmigungen decken unbefugte Änderungen auf. Bei Auswahl aus genehmigten Tickets blieben Änderungen ohne Ticket unentdeckt."
+  },
+  "CISA-OPS-015": {
+    "question": "Entwickler haben dauerhaft Schreibzugriff auf die Produktivumgebung. Was ist das Hauptrisiko?",
+    "optionA": "Die Produktion wird insgesamt langsamer",
+    "optionB": "Das Schließen von Änderungstickets dauert länger",
+    "optionC": "Ungenehmigte Änderungen gelangen in die Produktion",
+    "optionD": "Testdaten veralten",
+    "explanation": "Schreibzugriff ermöglicht Änderungen ohne Test und Genehmigung. Produktivzugriff sollte Betriebspersonal vorbehalten sein. Entwicklerzugriffe sollten befristet, protokolliert und überprüft werden."
+  },
+  "CISA-OPS-016": {
+    "question": "Ein Herstellerpatch lässt sich auf einem älteren Steuerungssystem nicht installieren. Was sollte die Organisation tun?",
+    "optionA": "Das Risiko ohne weitere Maßnahmen akzeptieren",
+    "optionB": "Den Patch ungetestet produktiv einspielen",
+    "optionC": "Das System binnen einer Woche ersetzen",
+    "optionD": "Das System isolieren und weitere Kontrollen ergänzen",
+    "explanation": "Ist eine Behebung unmöglich, wird das Risiko etwa durch Netzwerksegmentierung, strenge Zugriffsregeln und Überwachung reduziert. Das Restrisiko wird formell akzeptiert."
+  },
+  "CISA-OPS-017": {
+    "question": "Was ist der Hauptnutzen einer korrekten Konfigurationsmanagement-Datenbank?",
+    "optionA": "Sie zeigt Komponenten und Abhängigkeiten",
+    "optionB": "Sie erfasst die Rechte jedes Benutzers",
+    "optionC": "Sie ersetzt Änderungsgenehmigungen",
+    "optionD": "Sie plant alle produktiven Stapelaufträge",
+    "explanation": "Die CMDB dokumentiert Konfigurationselemente und ihre Beziehungen. So lassen sich Auswirkungen einer Änderung oder eines Ausfalls vorab beurteilen."
+  },
+  "CISA-OPS-018": {
+    "question": "Welche Kontrolle schützt Systemprotokolle am besten vor Änderungen durch die darin erfassten Administratoren?",
+    "optionA": "Lokale Speicherung auf jedem Server",
+    "optionB": "Weiterleitung an einen separaten Server",
+    "optionC": "Archivierung eigener Protokolle durch die Administratoren",
+    "optionD": "Längere Aufbewahrung",
+    "explanation": "Die Echtzeitübertragung auf ein System, das die Administratoren nicht verändern können, erhält die Protokolle als verlässliche Nachweise ihrer Tätigkeiten."
+  },
+  "CISA-OPS-019": {
+    "question": "Wer sollte die Aktivitätsprotokolle der Datenbankadministratoren prüfen?",
+    "optionA": "Die Administratoren, die sie erzeugt haben",
+    "optionB": "Die Fachanwender der Anwendung",
+    "optionC": "Eine von den Datenbankadministratoren unabhängige Person",
+    "optionD": "Der Datenbanksoftwareanbieter",
+    "explanation": "Privilegierte Benutzer könnten bei Eigenprüfung Missbrauch verschleiern. Die Prüfung durch die Sicherheitsabteilung oder eine andere unabhängige Stelle schafft Gewissheit."
+  },
+  "CISA-OPS-020": {
+    "question": "Eine Bestelltabelle enthält Kundennummern, die in der Kundentabelle fehlen. Welche Datenbankkontrolle hätte dies verhindert?",
+    "optionA": "Verschlüsselung auf Feldebene",
+    "optionB": "Indexneuaufbau",
+    "optionC": "Eingabemaskierung",
+    "optionD": "Referenzielle Integrität",
+    "explanation": "Referenzielle Integrität verlangt, dass ein Fremdschlüssel einem vorhandenen Primärschlüssel entspricht. So entstehen keine verwaisten Datensätze."
+  },
+  "CISA-OPS-021": {
+    "question": "Zwei Benutzer ändern gleichzeitig denselben Kontodatensatz und eine Änderung geht verloren. Welche Kontrolle verhindert das?",
+    "optionA": "Datensatzsperre",
+    "optionB": "Datenspiegelung",
+    "optionC": "Tägliche Sicherungen",
+    "optionD": "Prüfprotokollierung",
+    "explanation": "Nebenläufigkeitskontrollen wie Sperren lassen eine Aktualisierung bis zum Abschluss der anderen warten. So überschreiben die Änderungen einander nicht."
+  },
+  "CISA-OPS-022": {
+    "question": "Eine Transaktion aktualisiert Datenbanken in zwei Städten. Welcher Mechanismus stellt sicher, dass sie entweder an beiden Standorten oder an keinem festgeschrieben wird?",
+    "optionA": "Round-Robin-Scheduling",
+    "optionB": "Zwei-Phasen-Commit",
+    "optionC": "Lastverteilung",
+    "optionD": "Datenpartitionierung",
+    "explanation": "Beim Zwei-Phasen-Commit bestätigt jeder Standort zunächst seine Bereitschaft. Dann schreiben alle gemeinsam fest. Kann ein Standort dies nicht, setzen alle zurück und die Daten bleiben konsistent."
+  },
+  "CISA-OPS-023": {
+    "question": "Ein langer Nachtlauf scheitert kurz vor Ende und muss von vorn beginnen, wodurch die Morgenfrist verstreicht. Welche Kontrolle hätte den vollständigen Neustart vermieden?",
+    "optionA": "Größerer Drucker für Stapelberichte",
+    "optionB": "Häufigere Passwortänderungen",
+    "optionC": "Prüfpunkt- und Wiederanlaufverfahren",
+    "optionD": "Zweite Kopie des Ablaufplans",
+    "explanation": "Prüfpunkte speichern den Auftragszustand zu festgelegten Zeitpunkten. Nach einem Ausfall kann die Verarbeitung am letzten Prüfpunkt wiederaufgenommen werden, ohne von vorn zu beginnen."
+  },
+  "CISA-OPS-024": {
+    "question": "Eine Datenbank wird für schnellere Berichte denormalisiert. Welches Risiko steigt?",
+    "optionA": "Schwächere Zugriffskontrolle je Tabelle",
+    "optionB": "Langsamere Sicherung der gesamten Datenbank",
+    "optionC": "Verlust der Indexdateien",
+    "optionD": "Widersprüchliche Kopien derselben Information",
+    "explanation": "Wird dieselbe Information mehrfach gespeichert, kann eine Aktualisierung eine Kopie ändern und eine andere übergehen. Zusätzliche Kontrollen müssen die Kopien synchron halten."
+  },
+  "CISA-OPS-025": {
+    "question": "Wozu dient ein Datenwörterbuch hauptsächlich?",
+    "optionA": "Die Bedeutung jedes Datenelements definieren",
+    "optionB": "Den Sicherungsplan der Datenbank verwalten",
+    "optionC": "Benutzerpasswörter sicher speichern",
+    "optionD": "Jede Benutzerabfrage protokollieren",
+    "explanation": "Ein Datenwörterbuch dokumentiert Name, Definition, Format und Eigentümer jedes Elements. So interpretieren Systeme und Benutzer Daten einheitlich."
+  },
+  "CISA-OPS-026": {
+    "question": "Eine Business-Impact-Analyse legt für einen Prozess eine maximal tolerierbare Ausfallzeit von 24 Stunden fest. Was muss für die Wiederanlaufzeit (RTO) gelten?",
+    "optionA": "Sie muss länger als 24 Stunden sein",
+    "optionB": "Sie muss kürzer als 24 Stunden sein",
+    "optionC": "Sie muss dem Wiederherstellungspunkt (RPO) entsprechen",
+    "optionD": "Sie kann unabhängig von der maximal tolerierbaren Ausfallzeit (MTD) festgelegt werden",
+    "explanation": "Die MTD ist der längste Ausfall, den das Unternehmen verkraftet. Die Systeme müssen innerhalb der RTO wiederhergestellt sein, sodass vor Ablauf der MTD noch Zeit zum Prüfen und Aufholen bleibt."
+  },
+  "CISA-OPS-027": {
+    "question": "Auf einem Host laufen viele virtuelle Maschinen, von denen einige niemand kennt. Was ist das Hauptproblem?",
+    "optionA": "Der Host braucht eine umfangreichere Lizenz",
+    "optionB": "Hostsicherungen dauern länger",
+    "optionC": "Unverwaltete VMs ohne Patches",
+    "optionD": "Benutzer bemerken längere Antwortzeiten",
+    "explanation": "Unkontrollierte VM-Vermehrung hinterlässt Maschinen ohne Eigentümer, Patches oder Überwachung. Jede ist eine Schwachstelle und teilt den Host zudem mit kritischen Systemen."
+  },
+  "CISA-OPS-028": {
+    "question": "Welche Kontrolle ist für einen Hypervisor mit Produktivservern am wichtigsten?",
+    "optionA": "Einordnung ins gleiche VLAN wie die Benutzer",
+    "optionB": "Betrieb ausschließlich auf neuester Hardware",
+    "optionC": "Gemeinsame Nutzung des Administratorkontos im Team",
+    "optionD": "Härtung und strikt beschränkter Administratorzugriff",
+    "explanation": "Ein kompromittierter Hypervisor gefährdet alle Gastsysteme. Daher sind eine gehärtete Konfiguration, zeitnahe Patches und eng begrenzter Administratorzugriff nötig."
+  },
+  "CISA-OPS-029": {
+    "question": "Laut Monatsbericht eines Anbieters entsprach die Verfügbarkeit dem Service Level, doch Benutzer melden viele Ausfälle. Was sollte der IS-Prüfer tun?",
+    "optionA": "Den Bericht mit internen Ausfalldaten vergleichen",
+    "optionB": "Den Anbieterbericht ungeprüft akzeptieren",
+    "optionC": "Den Anbieter um Neudarstellung seiner Zahlen bitten",
+    "optionD": "Das Service-Level-Ziel senken",
+    "explanation": "Die Anbieterzahlen können etwas anderes messen oder falsch sein. Unabhängige Daten aus eigener Überwachung und eigenen Tickets ermöglichen eine Überprüfung."
+  },
+  "CISA-OPS-030": {
+    "question": "Ein Unternehmen hat nach einer Fusion mehrere Prozesse verlagert. Welches Dokument zur Geschäftskontinuität muss am dringendsten zuerst aktualisiert werden?",
+    "optionA": "Ausmusterungsprotokoll",
+    "optionB": "Business-Impact-Analyse",
+    "optionC": "Gesprächsleitfäden des Helpdesks",
+    "optionD": "Softwarelizenzregister",
+    "explanation": "Wiederherstellungsprioritäten und -ziele ergeben sich aus der Business-Impact-Analyse. Nach größeren Prozessänderungen muss sie vor den davon abhängigen Plänen erneuert werden."
+  },
+  "CISA-OPS-031": {
+    "question": "Wer kann bei einer Business-Impact-Analyse die Kritikalität eines Geschäftsprozesses am besten beurteilen?",
+    "optionA": "Leitung der IT-Infrastruktur",
+    "optionB": "Leitung der IS-Revision",
+    "optionC": "Geschäftsprozessverantwortliche",
+    "optionD": "Softwareanbieter",
+    "explanation": "Prozessverantwortliche kennen die finanziellen, rechtlichen und kundenbezogenen Folgen eines Prozessausfalls. Die IT beurteilt die technische Machbarkeit, der Fachbereich den Geschäftsbedarf."
+  },
+  "CISA-OPS-032": {
+    "question": "Ein Unternehmen benötigt für sein Handelssystem einen RPO nahe null. Welcher Ansatz ist nötig?",
+    "optionA": "Wöchentliche extern gelagerte Vollsicherung",
+    "optionB": "Nächtliche inkrementelle Sicherung",
+    "optionC": "Ein Jahr lang aufbewahrte monatliche Snapshots",
+    "optionD": "Synchrone Replikation an einen externen Standort",
+    "explanation": "Für nahezu verlustfreie Speicherung muss jeder Schreibvorgang vor Bestätigung den zweiten Standort erreichen. Bei periodischen Sicherungen gehen Änderungen seit der letzten Kopie verloren."
+  },
+  "CISA-OPS-033": {
+    "question": "Wie wirkt sich eine kürzere angestrebte Wiederanlaufzeit (RTO) normalerweise auf die Kosten aus?",
+    "optionA": "Wiederherstellungskosten steigen",
+    "optionB": "Wiederherstellungskosten sinken",
+    "optionC": "Kosten bleiben gleich",
+    "optionD": "Sicherungen benötigen weniger Speicher",
+    "explanation": "Schnellere Wiederherstellung verlangt mehr sofort verfügbare Kapazität, etwa Reservegeräte und replizierte Daten. Dadurch verteuert sich die Wiederherstellungslösung."
+  },
+  "CISA-OPS-034": {
+    "question": "Was ist am wichtigsten, damit ein Geschäftskontinuitätsplan dauerhaft wirksam bleibt?",
+    "optionA": "Aufbewahrung im Büro der IT-Leitung",
+    "optionB": "Regelmäßige Tests und Aktualisierungen",
+    "optionC": "Beschränkung auf IT-Personal",
+    "optionD": "Einmalige sehr ausführliche Ausarbeitung",
+    "explanation": "Systeme, Personal und Lieferanten ändern sich. Regelmäßige Tests und Überprüfungen nach Änderungen halten den Plan einsatzfähig."
+  },
+  "CISA-OPS-035": {
+    "question": "Ein Notfallwiederherstellungstest ist gerade beendet. Was ist das wichtigste Ergebnis?",
+    "optionA": "Teilnehmerliste",
+    "optionB": "Liste der am Standort eingesetzten Hardware",
+    "optionC": "Vergleich der Ergebnisse mit den Zielen",
+    "optionD": "Budgetentwurf für den nächsten Test",
+    "explanation": "Testergebnisse sollten mit den Zielen für Wiederanlaufzeit und Wiederherstellungspunkt verglichen, Lücken dokumentiert und Korrekturen zugewiesen werden. So gelingt die nächste echte Wiederherstellung besser."
+  },
+  "CISA-OPS-036": {
+    "question": "Was gehört in den Kommunikationsteil eines Geschäftskontinuitätsplans?",
+    "optionA": "Vollständiges Asset-Register",
+    "optionB": "Datenaufbewahrungsplan",
+    "optionC": "Ticketrückstand des Helpdesks",
+    "optionD": "Aktuelle Telefonkette",
+    "explanation": "Eine aktuelle Telefonkette und Kontaktliste ermöglichen bei Störungen der üblichen Kanäle schnellen Kontakt zu Mitarbeitern, Lieferanten und Kunden."
+  },
+  "CISA-OPS-037": {
+    "question": "Wofür stehen beim Großvater-Vater-Sohn-Prinzip üblicherweise die Großvater-Sicherungen?",
+    "optionA": "Ältester aufbewahrter Zyklus, oft monatlich",
+    "optionB": "Neueste nächtliche inkrementelle Kopie",
+    "optionC": "Kopien auf demselben Server",
+    "optionD": "Kopien nach jeder Änderung",
+    "explanation": "Das Schema bewahrt tägliche (Sohn), wöchentliche (Vater) und monatliche (Großvater) Sicherungssätze auf. So bleiben ältere Wiederherstellungspunkte trotz Wiederverwendung der Medien verfügbar."
+  },
+  "CISA-OPS-038": {
+    "question": "Sicherungen werden vor der externen Lagerung verschlüsselt. Welches Wiederherstellungsrisiko muss eingeplant werden?",
+    "optionA": "Längere Schreibzeiten auf Bändern",
+    "optionB": "Fehlende Schlüssel bei der Wiederherstellung",
+    "optionC": "Wegfall der Kennzeichnungspflicht für Sicherungen",
+    "optionD": "Gelegentlich langsamere Wiederherstellung für Benutzer",
+    "explanation": "Gehen die Schlüssel mit dem Hauptstandort verloren, sind die Sicherungen unlesbar. Schlüssel müssen sicher aufbewahrt und am Wiederherstellungsstandort verfügbar sein."
+  },
+  "CISA-OPS-039": {
+    "question": "Welche Sicherungsmaßnahme schützt am besten vor Ransomware, die auch Sicherungen angreift?",
+    "optionA": "Häufigere Online-Vollsicherungen",
+    "optionB": "Sicherungen auf demselben Dateiserver",
+    "optionC": "Unveränderliche oder offline gehaltene Kopien",
+    "optionD": "Längere Aufbewahrung der Sicherungen",
+    "explanation": "Ransomware sucht oft nach erreichbaren Sicherungen. Unveränderliche oder vom Netzwerk getrennte Kopien überstehen den Angriff."
+  },
+  "CISA-OPS-040": {
+    "question": "Zwei Unternehmen vereinbaren, nach einer Katastrophe die Systeme des jeweils anderen zu hosten. Was ist die Hauptschwäche?",
+    "optionA": "Es kostet immer mehr als ein Hot Site",
+    "optionB": "Es lässt sich nicht schriftlich vereinbaren",
+    "optionC": "Es braucht einen Dritten für den Betrieb",
+    "optionD": "Die Kapazität könnte fehlen",
+    "explanation": "Systeme und Arbeitslasten beider Partner ändern sich. Bei einer regionalen Katastrophe könnten beide Hilfe brauchen. Kompatibilität und freie Kapazitäten lassen sich schwer garantieren."
+  },
+  "CISA-OPS-041": {
+    "question": "Eine Organisation nutzt vertraglich einen kommerziellen, von vielen Kunden geteilten Ausweichstandort (Hot Site). Was sollte der IS-Prüfer prüfen?",
+    "optionA": "Wie viele Kunden ihn gleichzeitig beanspruchen könnten",
+    "optionB": "Ob der Standort eigenes Wachpersonal hat",
+    "optionC": "Die Anzahl der Vertriebsmitarbeiter des Anbieters",
+    "optionD": "Das Alter der Gebäude",
+    "explanation": "Melden zu viele Kunden einer Region gleichzeitig einen Katastrophenfall, könnte der Standort überbucht sein. Verträge und Anbieterdaten zeigen den Umgang damit."
+  },
+  "CISA-OPS-042": {
+    "question": "Welches RAID-Level spiegelt Daten, sodass jede Platte eine identische Kopie hat?",
+    "optionA": "RAID 0",
+    "optionB": "RAID 1",
+    "optionC": "RAID 5",
+    "optionD": "RAID 6",
+    "explanation": "RAID 1 schreibt dieselben Daten auf zwei Platten. Jede kann ohne Datenverlust ausfallen. RAID 0 verteilt Daten streifenweise ohne Redundanz."
+  },
+  "CISA-OPS-043": {
+    "question": "Was bietet ein Cluster aus zwei Anwendungsservern hauptsächlich?",
+    "optionA": "Schutz vor Datenbeschädigung",
+    "optionB": "Weniger Softwarelizenzen",
+    "optionC": "Automatische Übernahme beim Ausfall eines Servers",
+    "optionD": "Ersatz für externe Sicherungen",
+    "explanation": "Im Cluster übernimmt ein verbleibender Knoten die Arbeitslast und erhöht so die Verfügbarkeit. Da Cluster nicht vor Datenbeschädigung schützen, bleiben Sicherungen nötig."
+  },
+  "CISA-OPS-044": {
+    "question": "Welche Versicherung deckt Ertragsausfälle bei einem Betriebsstillstand nach einer Katastrophe?",
+    "optionA": "Maschinenbruchversicherung",
+    "optionB": "Vertrauensschadenversicherung gegen Mitarbeiterdiebstahl",
+    "optionC": "Versicherung für Medien- und Datenrekonstruktion",
+    "optionD": "Betriebsunterbrechungsversicherung",
+    "explanation": "Die Betriebsunterbrechungsversicherung deckt entgangene Erträge und Mehrkosten während des Ausfalls. Versicherungsschutz unterstützt die Kontinuitätsplanung, stellt aber den Dienst nicht wieder her."
+  },
+  "CISA-OPS-045": {
+    "question": "Wer sollte das Programm zur Geschäftskontinuität verantworten?",
+    "optionA": "Obere Führungsebene",
+    "optionB": "IT-Helpdesk",
+    "optionC": "IS-Prüfer",
+    "optionD": "Gebäudemanagement",
+    "explanation": "Die Geschäftskontinuität ist ein Geschäftsrisiko. Daher setzt die obere Führungsebene Prioritäten, genehmigt Ressourcen und ist für das Programm rechenschaftspflichtig."
+  },
+  "CISA-OPS-046": {
+    "question": "Nur ein Techniker weiß, wie ein kritisches System wiederhergestellt wird. Was sollte der Kontinuitätsplan vorsehen?",
+    "optionA": "Höheres Gehalt für den Techniker",
+    "optionB": "Schulung von Vertretungen und Dokumentation",
+    "optionC": "Bereitschaftsplan für den Techniker",
+    "optionD": "Streichung des Systems aus dem Plan",
+    "explanation": "Die Abhängigkeit von einer Schlüsselperson gefährdet die Kontinuität. Dokumentierte Verfahren und geschulte Vertretungen machen die Wiederherstellung von der Verfügbarkeit einer Einzelperson unabhängig."
+  },
+  "CISA-OPS-047": {
+    "question": "Eine Kernanwendung läuft auf einer Cloudplattform. Wie sollte sich die Organisation von der Wiederherstellbarkeit überzeugen?",
+    "optionA": "Annehmen, dass das SLA des Anbieters alles abdeckt",
+    "optionB": "Den Kundenbetreuer des Anbieters fragen",
+    "optionC": "Nachweise über Wiederherstellungstests des Anbieters prüfen",
+    "optionD": "Auf die vertragliche Verfügbarkeitskennzahl vertrauen",
+    "explanation": "Resilienz ist eine gemeinsame Aufgabe. Die Organisation prüft unabhängige Nachweise zur Wiederherstellungsfähigkeit des Anbieters und plant weiterhin für ihre eigenen Daten und Konfigurationen."
+  },
+  "CISA-OPS-048": {
+    "question": "Wo sollten Kopien des Notfallwiederherstellungsplans aufbewahrt werden?",
+    "optionA": "Nur auf dem Dateiserver des Hauptstandorts",
+    "optionB": "Im Serverraum des Rechenzentrums",
+    "optionC": "Nur bei der Wiederherstellungsleitung",
+    "optionD": "Außerhalb des Standorts und bei Ausfall erreichbar",
+    "explanation": "Ein nur am betroffenen Standort aufbewahrter Plan kann mit diesem verloren gehen. Externe Kopien oder Kopien in einem vom Hauptstandort unabhängigen System bleiben im Katastrophenfall nutzbar."
+  },
+  "CISA-OPS-049": {
+    "question": "Was sollte bestimmen, wann der Katastrophenfall formell ausgerufen wird?",
+    "optionA": "Festgelegte Kriterien und eine benannte Entscheidungsinstanz",
+    "optionB": "Die erste am Standort eintreffende Führungskraft",
+    "optionC": "Eine Abstimmung des gesamten IT-Teams",
+    "optionD": "Der Betreiber des Ausweichstandorts",
+    "explanation": "Klare Schwellenwerte und benannte, zur Ausrufung befugte Personen vermeiden Verzögerungen und Unklarheit über die Aktivierung des Wiederherstellungsplans."
+  },
+  "CISA-OPS-050": {
+    "question": "Warum sollten wichtige Lieferanten in die Geschäftskontinuitätsplanung einbezogen werden?",
+    "optionA": "Lieferanten müssen den Plan genehmigen",
+    "optionB": "Die Wiederherstellung kann von ihnen abhängen",
+    "optionC": "Es senkt den Preis ihrer Leistungen",
+    "optionD": "Es verlagert Wiederherstellungskosten auf Lieferanten",
+    "explanation": "Ein Prozess kann nur wieder anlaufen, wenn die benötigten Dienste und Teile verfügbar sind. Daher gehören Wiederherstellungsregelungen und Kontakte der Lieferanten in den Plan."
+  },
+  "CISA-OPS-051": {
+    "question": "Bei welchem Test besprechen Teammitglieder ihre Wiederherstellungsrollen Schritt für Schritt, ohne Systeme zu verlagern?",
+    "optionA": "Test mit vollständiger Betriebsunterbrechung am Standort",
+    "optionB": "Paralleltest",
+    "optionC": "Strukturierter Durchgang (Walk-through)",
+    "optionD": "Echte Umschaltung auf das Ersatzsystem",
+    "explanation": "Beim Walk-through geht das Team gemeinsam den Plan durch, um Lücken zu erkennen und Rollen zu überprüfen. Das ist kostengünstig und stört den Betrieb nicht."
+  },
+  "CISA-OPS-052": {
+    "question": "Was ist das Hauptrisiko, wenn Hardware abweichend vom empfohlenen Herstellerzeitplan gewartet wird?",
+    "optionA": "Höhere Lizenzkosten",
+    "optionB": "Geringere Verarbeitungsgeschwindigkeit",
+    "optionC": "Kürzere Sicherungsfenster",
+    "optionD": "Mehr ungeplante Ausfälle",
+    "explanation": "Ausgelassene vorbeugende Wartung erhöht die Ausfallwahrscheinlichkeit und kann Supportverträge ungültig machen. Das beeinträchtigt die Verfügbarkeit."
+  },
+  "CISA-PRO-001": {
+    "question": "Wie prüft man am besten, ob ausgeschiedenen Mitarbeitern der Systemzugriff entzogen wird?",
+    "optionA": "Austrittslisten der Personalabteilung mit aktiven Konten abgleichen",
+    "optionB": "Die IT nach zeitnahem Zugriffsentzug fragen",
+    "optionC": "Die Richtlinie zur Zugriffsverwaltung lesen",
+    "optionD": "Die dieses Jahr erstellten Konten zählen",
+    "explanation": "Der Vergleich ausgetretener Personen mit noch aktiven Konten liefert direkte Nachweise. Befragung oder Richtlinienlektüre zeigt nur den Sollzustand."
+  },
+  "CISA-PRO-002": {
+    "question": "Führungskräfte bestätigen Jahr für Jahr bei jeder Zugriffsprüfung alle Benutzer ohne eine einzige Änderung. Was sollte der IS-Prüfer vermuten?",
+    "optionA": "Die Zugriffsverwaltung ist fehlerfrei",
+    "optionB": "Die Prüfungen werden nur abgenickt",
+    "optionC": "Das Prüfwerkzeug läuft zu langsam",
+    "optionD": "Benutzer haben zu wenige Berechtigungen",
+    "explanation": "Bei Personalveränderungen sollten in jedem Zyklus einige Rechte entfallen. Bleiben Änderungen aus, deutet das auf fehlende Prüfung hin. Daher testet der Prüfer stichprobenartig Genehmigungen."
+  },
+  "CISA-PRO-003": {
+    "question": "Administratoren teilen auf kritischen Servern ein Notfallkonto („Firecall“). Welche Kontrolle gewährleistet die beste persönliche Zuordnung?",
+    "optionA": "Jährlicher Passwortwechsel",
+    "optionB": "Liste aller Personen mit Passwortkenntnis",
+    "optionC": "Entnahme aus einem Passworttresor mit protokollierter Begründung",
+    "optionD": "Nutzung ausschließlich durch erfahrene Mitarbeiter",
+    "explanation": "Ein Tresor für privilegierte Zugriffe gibt das Passwort jeweils nur einer namentlich bekannten Person, dokumentiert Grund und Zeitpunkt und kann es nach Gebrauch ändern. So ist jede Nutzung nachvollziehbar."
+  },
+  "CISA-PRO-004": {
+    "question": "Neue Netzwerkswitches werden installiert. Was sollte der IS-Prüfer zuerst prüfen?",
+    "optionA": "Alle Switches stammen von einem Lieferanten",
+    "optionB": "Die Switches sind das neueste Modell",
+    "optionC": "Ersatzgeräte sind vorrätig",
+    "optionD": "Die Standardpasswörter wurden geändert",
+    "explanation": "Herstellerseitige Standardzugangsdaten sind veröffentlicht und weithin bekannt. Bleiben sie unverändert, ermöglichen sie einen einfachen Zugang."
+  },
+  "CISA-PRO-005": {
+    "question": "Welche Kontrolle ist bei der Registrierung von Mitarbeitern in einem biometrischen Zugangssystem am wichtigsten?",
+    "optionA": "Identität vor der Registrierung prüfen",
+    "optionB": "Lesegerät mit der geringsten Fehlerquote verwenden",
+    "optionC": "Alle am gleichen Tag registrieren",
+    "optionD": "Selbstregistrierung erlauben",
+    "explanation": "Biometrie belegt nur die Übereinstimmung mit der Vorlage. Wird eine falsche Person unter einem Namen registriert, ist auch jede spätere Zuordnung falsch."
+  },
+  "CISA-PRO-006": {
+    "question": "Konten werden nach wenigen fehlgeschlagenen Anmeldungen gesperrt. Welcher Angriff wird dadurch hauptsächlich gebremst?",
+    "optionA": "Phishing nach Zugangsdaten",
+    "optionB": "Online-Erraten von Passwörtern",
+    "optionC": "Diebstahl von Passwort-Hashes",
+    "optionD": "Übernahme von Sitzungscookies",
+    "explanation": "Die Sperre begrenzt die Zahl der Rateversuche an einer aktiven Anmeldung. Gegen offline geknackte gestohlene Hashes oder auf einer Phishingseite eingegebene Zugangsdaten hilft sie nicht."
+  },
+  "CISA-PRO-007": {
+    "question": "Ein IS-Prüfer sucht Benutzer, die im ERP-System sowohl Lieferanten anlegen als auch Zahlungen freigeben können. Was ist der beste Ansatz?",
+    "optionA": "Einige Führungskräfte der Finanzabteilung befragen",
+    "optionB": "Hinterlegte Stellenbeschreibungen lesen",
+    "optionC": "Eine regelbasierte Konfliktanalyse durchführen",
+    "optionD": "Den Vorjahresprüfbericht prüfen",
+    "explanation": "Der Abgleich der tatsächlichen Rechte aller Benutzer mit einer Matrix unvereinbarer Aufgaben erfasst alle Konflikte, auch solche, an die sich niemand erinnert."
+  },
+  "CISA-PRO-008": {
+    "question": "Ausweisprotokolle zeigen, wer das Rechenzentrum betreten hat. Wie sollten sie als Kontrolle genutzt werden?",
+    "optionA": "Bis zu einem Diebstahl ungelesen aufbewahren",
+    "optionB": "Am Ende jeder Woche löschen",
+    "optionC": "Monatlich mit allen Mitarbeitern teilen",
+    "optionD": "Zutritte mit der Berechtigtenliste vergleichen",
+    "explanation": "Der regelmäßige Abgleich der Zutritte mit den erteilten Berechtigungen deckt Ausweisweitergabe, unbefugten Zutritt und zu entziehende Berechtigungen auf."
+  },
+  "CISA-PRO-009": {
+    "question": "Die Kühlung eines Serverraums fiel nachts aus. Geräte überhitzten, bevor jemand es bemerkte. Welche Kontrolle fehlte?",
+    "optionA": "Temperaturalarme an den Bereitschaftsdienst",
+    "optionB": "Größeres Kühlgerät im Raum",
+    "optionC": "Wöchentliche Prüfung des Thermostats",
+    "optionD": "Hinweisschild zum Schließen der Tür",
+    "explanation": "Umweltsensoren mit Alarmierung rund um die Uhr ermöglichen ein Eingreifen vor Schadenseintritt. Auch ein größeres Gerät kann ausfallen. Wöchentliche Prüfungen würden eine nächtliche Störung nicht rechtzeitig erkennen."
+  },
+  "CISA-PRO-010": {
+    "question": "Wo sind Wassermelder in einem Rechenzentrum mit Doppelboden am nützlichsten?",
+    "optionA": "An den Deckenplatten",
+    "optionB": "Unter dem Doppelboden",
+    "optionC": "Im Empfangsbereich",
+    "optionD": "An der Front jedes Servers",
+    "explanation": "Wasser aus undichten Kühlleitungen oder von außen sammelt sich unbemerkt unter dem Boden nahe Kabeln und Stromversorgung. Sensoren dort warnen frühzeitig."
+  },
+  "CISA-PRO-011": {
+    "question": "Warum werden für Rechnerräume häufig Gaslöschanlagen mit sogenannten Clean Agents gewählt?",
+    "optionA": "Sie sind günstiger als jede Sprinkleranlage",
+    "optionB": "Sie benötigen keinerlei Wartung",
+    "optionC": "Sie hinterlassen keine Rückstände auf Geräten",
+    "optionD": "Sie kühlen zusätzlich die Raumluft",
+    "explanation": "Diese Löschmittel löschen ohne Wasser oder Pulver und vermeiden so Schäden an der Elektronik durch das Löschmittel. Evakuierungsverfahren bleiben erforderlich."
+  },
+  "CISA-PRO-012": {
+    "question": "Wo sollte ein Not-Aus-Schalter für die Stromversorgung im Rechenzentrum angebracht sein?",
+    "optionA": "Neben dem Hauptserverrack",
+    "optionB": "Im verschlossenen Büro der Gebäudeverwaltung",
+    "optionC": "Vor der Haupteingangstür des Gebäudes",
+    "optionD": "Nahe den Ausgängen hinter einer Schutzabdeckung",
+    "explanation": "Beschäftigte müssen ihn beim Verlassen schnell erreichen. Eine Abdeckung verhindert eine versehentliche Betätigung und damit das Abschalten aller Systeme."
+  },
+  "CISA-PRO-013": {
+    "question": "Was ist der Hauptzweck einer unterbrechungsfreien Stromversorgung im Rechenzentrum?",
+    "optionA": "Die Zeit bis zum Anlaufen des Generators überbrücken",
+    "optionB": "Den Notstromgenerator vollständig ersetzen",
+    "optionC": "Die monatliche Stromrechnung des Gebäudes senken",
+    "optionD": "Server bei einem Brand kühlen",
+    "explanation": "Eine USV liefert für einige Minuten stabilen Strom und überbrückt kurze Ausfälle sowie die Anlaufzeit des Generators. Bei längeren Ausfällen ist der Generator nötig."
+  },
+  "CISA-PRO-014": {
+    "question": "Wo liegt ein Rechenzentrum in einem mehrstöckigen Gebäude im Allgemeinen am günstigsten?",
+    "optionA": "Im Keller",
+    "optionB": "In einem mittleren Stockwerk",
+    "optionC": "Im obersten Stockwerk",
+    "optionD": "Im Erdgeschoss an der Straße",
+    "explanation": "Mittlere Stockwerke vermeiden Überschwemmungsrisiken im Keller sowie Dachlecks und leichteren Zugang von oben. Von der Straße aus sind sie schwerer erreichbar."
+  },
+  "CISA-PRO-015": {
+    "question": "Worauf sollte ein IS-Prüfer bei der Prüfung eines Firewall-Regelwerks zuerst achten?",
+    "optionA": "Neueste Firmwareversion des Herstellers",
+    "optionB": "Anzahl der Administratoren",
+    "optionC": "Zu weit gefasste oder ungenutzte Regeln",
+    "optionD": "Alter der Firewallhardware",
+    "explanation": "Regeln, die jede Quelle oder jeden Dienst zulassen oder keinen Zweck mehr erfüllen, eröffnen Angriffswege. Jede Regel sollte auf einen genehmigten Bedarf zurückführbar sein."
+  },
+  "CISA-PRO-016": {
+    "question": "Ein Händler trennt seine Kartenzahlungssysteme vom übrigen Netzwerk. Was ist der Hauptnutzen?",
+    "optionA": "Die Verschlüsselung von Kartendaten entfällt",
+    "optionB": "Alle Kartenzahlungen werden schneller",
+    "optionC": "Mitarbeiter können gemeinsame Anmeldedaten nutzen",
+    "optionD": "Exposition und Geltungsbereich der Compliance-Vorgaben werden begrenzt",
+    "explanation": "Segmentierung hält Kartendaten in einer kleineren, gut kontrollierten Zone. Dadurch sind weniger Systeme für Angreifer erreichbar und weniger Systeme müssen die Vorgaben der Kartenbranche erfüllen."
+  },
+  "CISA-PRO-017": {
+    "question": "Ein Intrusion-Prevention-System wird vor der Feinabstimmung in den Blockiermodus geschaltet. Was ist das Hauptrisiko?",
+    "optionA": "Legitimer Datenverkehr wird blockiert",
+    "optionB": "Angriffe werden doppelt protokolliert",
+    "optionC": "Das IPS protokolliert erkannte Angriffe nicht mehr",
+    "optionD": "Protokolldateien werden zu klein",
+    "explanation": "Ein nicht abgestimmtes IPS erzeugt Fehlalarme, die im Blockiermodus legitimen Geschäftsverkehr stoppen. Vorherige Feinabstimmung im Erkennungsmodus verringert dieses Risiko."
+  },
+  "CISA-PRO-018": {
+    "question": "Mitarbeiter im Fernzugriff verwenden ein VPN mit aktiviertem Split-Tunneling. Was ist das Hauptproblem?",
+    "optionA": "Das VPN wird für alle Benutzer langsamer",
+    "optionB": "Internetverkehr umgeht Unternehmenskontrollen",
+    "optionC": "Benutzer erreichen interne Systeme überhaupt nicht",
+    "optionD": "Das VPN verschlüsselt keinen Verkehr mehr",
+    "explanation": "Beim Split-Tunneling kommuniziert ein Gerät während der Verbindung zum Unternehmensnetz direkt mit dem Internet und umgeht dabei Webfilter und Überwachung."
+  },
+  "CISA-PRO-019": {
+    "question": "Wie findet eine Organisation unbefugte WLAN-Zugangspunkte auf ihrem Gelände am besten?",
+    "optionA": "Beschäftigte um Meldung bitten",
+    "optionB": "Den WLAN-Namen ändern",
+    "optionC": "Regelmäßige Funkscans",
+    "optionD": "Das Gäste-WLAN abschalten",
+    "explanation": "Mitarbeiter oder Angreifer können unbefugte Zugangspunkte einrichten, die Netzwerkkontrollen umgehen. Geplante oder kontinuierliche Funkscans erkennen sie."
+  },
+  "CISA-PRO-020": {
+    "question": "Laptops mit Kundendaten gehen häufig verloren. Welche Kontrolle schützt die Daten am besten?",
+    "optionA": "Kabelschloss für jeden Laptop",
+    "optionB": "Inventaretikett am Gehäuse",
+    "optionC": "Starkes BIOS-Passwort",
+    "optionD": "Vollständige Datenträgerverschlüsselung",
+    "explanation": "Die Verschlüsselung hält Daten auf einem verlorenen Gerät unlesbar. Ein BIOS-Passwort lässt sich durch Ausbau des Laufwerks umgehen."
+  },
+  "CISA-PRO-021": {
+    "question": "Mitarbeiter lesen geschäftliche E-Mails auf privaten Smartphones. Welche Funktion ist bei Verlust am wichtigsten?",
+    "optionA": "Fernlöschung der Geschäftsdaten",
+    "optionB": "Größerer Bildschirm",
+    "optionC": "Schnellere Mobilfunktarife",
+    "optionD": "Handyhülle mit Logo",
+    "explanation": "Über die Mobilgeräteverwaltung kann die Organisation den geschäftlichen Container oder das gesamte Gerät aus der Ferne löschen, damit verlorene Telefone keine Unternehmensdaten offenlegen."
+  },
+  "CISA-PRO-022": {
+    "question": "Router und Switches werden über Telnet verwaltet. Was ist das Hauptproblem?",
+    "optionA": "Telnet-Sitzungen laufen zu schnell ab",
+    "optionB": "Passwörter werden im Klartext übertragen",
+    "optionC": "Telnet erreicht entfernte Standorte nicht",
+    "optionD": "Telnet verbraucht zu viel Bandbreite",
+    "explanation": "Telnet sendet alles einschließlich der Anmeldedaten unverschlüsselt. Wer den Verkehr mitschneiden kann, erhält die Administratorzugangsdaten. Telnet sollte durch SSH ersetzt werden."
+  },
+  "CISA-PRO-023": {
+    "question": "Ein neues Werkzeug zur Verhinderung von Datenabfluss wird eingeführt. Wie sollte man üblicherweise beginnen?",
+    "optionA": "Sofort alle E-Mail-Anhänge blockieren",
+    "optionB": "Nur auf den eigenen Geräten des IT-Teams",
+    "optionC": "Im reinen Überwachungsmodus zur Regelabstimmung",
+    "optionD": "Mit allen Regeln deaktiviert",
+    "explanation": "Die anfängliche Beobachtung des Verkehrs zeigt tatsächliche Datenflüsse und Regeln mit Fehlalarmen. Danach lässt sich die Blockierung ohne Störung des Betriebs aktivieren."
+  },
+  "CISA-PRO-024": {
+    "question": "Wo sollten die Schlüssel zur Verschlüsselung einer Kundendatenbank aufbewahrt werden?",
+    "optionA": "In derselben Tabelle wie die Daten",
+    "optionB": "In der Konfigurationsdatei der Anwendung",
+    "optionC": "Auf dem Desktop des Datenbankservers",
+    "optionD": "Getrennt von den verschlüsselten Daten",
+    "explanation": "Liegen Schlüssel bei den Daten, erhält ein Datendieb auch die Schlüssel. Ein Schlüsselverwaltungssystem oder Hardware-Sicherheitsmodul hält sie getrennt."
+  },
+  "CISA-PRO-025": {
+    "question": "Ein Webserver prüft den Widerrufsstatus von Zertifikaten nicht. Was ist das Hauptrisiko?",
+    "optionA": "Widerrufenen Zertifikaten könnte vertraut werden",
+    "optionB": "Zertifikate laufen zu schnell ab",
+    "optionC": "Die Verschlüsselung fällt vollständig aus",
+    "optionD": "Der Server lehnt alle Zertifikate ab",
+    "explanation": "Ein nach einer Kompromittierung widerrufenes Zertifikat erscheint ohne Widerrufsprüfung gültig. Dadurch könnte ein Angreifer mit dem zugehörigen Schlüssel als vertrauenswürdig gelten."
+  },
+  "CISA-PRO-026": {
+    "question": "Welchen Sicherheitsdienst bietet eine digitale Signatur im Gegensatz zu einem Nachrichtenauthentifizierungscode mit gemeinsamem Schlüssel?",
+    "optionA": "Vertraulichkeit",
+    "optionB": "Nichtabstreitbarkeit",
+    "optionC": "Verfügbarkeit",
+    "optionD": "Komprimierung",
+    "explanation": "Nur der Unterzeichner besitzt den privaten Schlüssel und kann die Signatur daher nicht glaubhaft abstreiten. Bei einem gemeinsamen Schlüssel könnte jede der beiden Parteien den Code erzeugt haben."
+  },
+  "CISA-PRO-027": {
+    "question": "Wie können Mitarbeiter bestätigen, dass eine heruntergeladene Softwaredatei unverändert ist?",
+    "optionA": "Dateinamen und Größe auf Übereinstimmung prüfen",
+    "optionB": "Die Datei öffnen und die Ausführung prüfen",
+    "optionC": "Ihren Hashwert mit dem veröffentlichten vergleichen",
+    "optionD": "Einen Kollegen fragen, ob sie richtig aussieht",
+    "explanation": "Ein kryptografischer Hashwert ändert sich schon bei Änderung eines Bits. Die Übereinstimmung mit dem über einen vertrauenswürdigen Kanal veröffentlichten Herstellerwert belegt die Integrität."
+  },
+  "CISA-PRO-028": {
+    "question": "Welche Aufgabe bleibt bei SaaS normalerweise beim Kunden?",
+    "optionA": "Anwendungscode patchen",
+    "optionB": "Physische Serverhardware warten",
+    "optionC": "Stromversorgung des Rechenzentrums betreiben",
+    "optionD": "Benutzerzugriff gewähren und entziehen",
+    "explanation": "Im Modell der geteilten Verantwortung betreibt der Anbieter Plattform und Anwendung. Der Kunde entscheidet, wer den Dienst nutzen darf und welche Daten eingebracht werden."
+  },
+  "CISA-PRO-029": {
+    "question": "Eine Organisation betreibt Server auf einer Infrastructure-as-a-Service-Plattform. Wer patcht die Gastbetriebssysteme?",
+    "optionA": "Kunde",
+    "optionB": "Cloudanbieter",
+    "optionC": "Hardwarehersteller",
+    "optionD": "Internetanbieter",
+    "explanation": "Bei IaaS schützt der Anbieter die physische Ebene und die Virtualisierungsebene. Ab dem Betriebssystem aufwärts ist der Kunde zuständig."
+  },
+  "CISA-PRO-030": {
+    "question": "Was sollte in einem Programm zum Schutz sensibler Daten zuerst geschehen?",
+    "optionA": "Ein Verschlüsselungsprodukt kaufen und einführen",
+    "optionB": "Daten auffinden und klassifizieren",
+    "optionC": "Alle Wechselmedien sperren",
+    "optionD": "Einen Reaktionsplan für Datenschutzverletzungen schreiben",
+    "explanation": "Erst wenn die Organisation Speicherorte und Sensibilität der Daten kennt, kann sie die Daten ihrem Wert entsprechend schützen."
+  },
+  "CISA-PRO-031": {
+    "question": "Die Aufbewahrungsfrist für Unterlagen endet, doch ein Gerichtsverfahren ist zu erwarten. Was sollte geschehen?",
+    "optionA": "Planmäßig löschen",
+    "optionB": "Auf Mitarbeiterlaptops verschieben",
+    "optionC": "Mit einer rechtlichen Löschsperre aufbewahren",
+    "optionD": "Ausdrucken und die Dateien vernichten",
+    "explanation": "Eine rechtliche Löschsperre (Legal Hold) setzt die reguläre Löschung zur Beweissicherung aus. Die Vernichtung relevanter Unterlagen bei absehbarem Rechtsstreit kann schwere Sanktionen nach sich ziehen."
+  },
+  "CISA-PRO-032": {
+    "question": "Welcher Ansatz zur Sensibilisierung für Sicherheit ist am wirksamsten?",
+    "optionA": "Ein langer Kurs bei Eintritt",
+    "optionB": "Ein Plakat in jedem Pausenraum",
+    "optionC": "Jährliche E-Mail mit der vollständigen Richtlinie",
+    "optionD": "Fortlaufende rollenspezifische Schulung",
+    "explanation": "Regelmäßige rollenbezogene Schulungen halten relevante Risiken im Bewusstsein. Eine einmalige Schulung bei der Einstellung gerät schnell in Vergessenheit."
+  },
+  "CISA-PRO-033": {
+    "question": "Ein Programmierer ergänzt Code, der Bruchteile eines Cents von vielen Konten auf ein einziges Konto überträgt. Wie heißt dieser Angriff?",
+    "optionA": "Salamitechnik",
+    "optionB": "Logikbombe",
+    "optionC": "Data Diddling",
+    "optionD": "Hintertür",
+    "explanation": "Bei der Salamitechnik werden aus vielen Transaktionen winzige Beträge abgezweigt, die einzeln kaum auffallen."
+  },
+  "CISA-PRO-034": {
+    "question": "Ein Sachbearbeiter ändert Zahlen auf Originalbelegen vor der Eingabe ins System. Wie heißt das?",
+    "optionA": "Piggybacking",
+    "optionB": "Data Diddling",
+    "optionC": "Sitzungsübernahme",
+    "optionD": "IP-Spoofing",
+    "explanation": "Beim Data Diddling werden Daten vor oder während der Eingabe verändert. Eingabekontrollen und unabhängige Prüfungen der Originalbelege helfen bei der Erkennung."
+  },
+  "CISA-PRO-035": {
+    "question": "Ein Programm soll Lohnabrechnungsdateien löschen, sobald der Name seines Autors aus der Lohnliste entfernt wird. Was ist das?",
+    "optionA": "Selbstreplizierender Wurm",
+    "optionB": "Spyware",
+    "optionC": "Logikbombe",
+    "optionD": "Rootkit",
+    "explanation": "Eine Logikbombe bleibt inaktiv, bis eine festgelegte Bedingung eintritt. Codeprüfungen und Änderungssteuerung sind die wichtigsten Schutzmaßnahmen."
+  },
+  "CISA-PRO-036": {
+    "question": "Jemand fährt durch einen Büropark und sucht per Scan nach Funknetzen, um in sie einzudringen. Wie heißt das?",
+    "optionA": "Shoulder Surfing",
+    "optionB": "Dumpster Diving",
+    "optionC": "Vishing",
+    "optionD": "War Driving",
+    "explanation": "Beim War Driving wird aus einem fahrenden Fahrzeug nach Funknetzen gesucht, häufig nach schlecht gesicherten."
+  },
+  "CISA-PRO-037": {
+    "question": "Ein Anrufer gibt sich als IT-Helpdesk-Mitarbeiter aus und fragt eine Benutzerin nach ihrem Passwort, um ein dringendes Problem zu lösen. Was ist das?",
+    "optionA": "Pretexting",
+    "optionB": "Tailgating",
+    "optionC": "Baiting",
+    "optionD": "Typosquatting",
+    "explanation": "Pretexting nutzt eine erfundene Geschichte, um Vertrauen zu gewinnen und Informationen zu erhalten. Benutzer sollten wissen, dass IT-Mitarbeiter nie nach Passwörtern fragen."
+  },
+  "CISA-PRO-038": {
+    "question": "Ein Mitarbeiter der Finanzabteilung erhält einen Anruf mit der Stimme des CEO und der Bitte um eine dringende Überweisung. Was ist die beste Kontrolle?",
+    "optionA": "Bei passender Stimme sofort überweisen",
+    "optionB": "Zur Bestätigung unter einer bekannten Nummer zurückrufen",
+    "optionC": "Den Anrufer nach seiner Personalnummer fragen",
+    "optionD": "An die E-Mail-Adresse des Anrufers antworten",
+    "explanation": "Stimmen lassen sich mit KI nachahmen. Die Bestätigung über einen separaten, bekannten Kanal vor der Zahlung schützt vor Identitätsvortäuschung."
+  },
+  "CISA-PRO-039": {
+    "question": "Welche Kontrolle wirkt am besten gegen Cross-Site-Scripting?",
+    "optionA": "Längere Sitzungszeitlimits",
+    "optionB": "Stärkere TLS-Verschlüsselungsverfahren",
+    "optionC": "Ausgaben vor der Anzeige kodieren",
+    "optionD": "Stärkere Datenträgerverschlüsselung auf Servern",
+    "explanation": "Das Kodieren von Benutzerdaten vor ihrer Anzeige auf einer Webseite verhindert zusammen mit Eingabevalidierung, dass der Browser sie als Skript ausführt."
+  },
+  "CISA-PRO-040": {
+    "question": "Ein Unternehmen startet ein öffentliches Bug-Bounty-Programm. Was muss es zuerst festlegen?",
+    "optionA": "Höhe des Marketingbudgets",
+    "optionB": "Welche Mitarbeiter Fehler melden dürfen",
+    "optionC": "Länge der Datenschutzerklärung",
+    "optionD": "Geltungsbereich und Schutzregeln für gutgläubige Tests (Safe Harbor)",
+    "explanation": "Forschende müssen wissen, welche Systeme sie testen dürfen und dass gutgläubige Tests nicht verfolgt werden. Das Unternehmen setzt dabei Grenzen zum Schutz des Produktivbetriebs."
+  },
+  "CISA-PRO-041": {
+    "question": "Ein SIEM erzeugt täglich Tausende Meldungen, fast ausschließlich Fehlalarme. Was ist zu tun?",
+    "optionA": "Korrelationsregeln abstimmen",
+    "optionB": "Das SIEM abschalten",
+    "optionC": "Personal zum Lesen jeder Meldung einstellen",
+    "optionD": "Die Protokollsammlung beenden",
+    "explanation": "Alarmmüdigkeit führt dazu, dass echte Angriffe übersehen werden. Auf die Umgebung abgestimmte Regeln reduzieren störende Meldungen, damit Analysten auf Wichtiges reagieren können."
+  },
+  "CISA-PRO-042": {
+    "question": "Auf zwei Arbeitsplatzrechnern verschlüsselt Ransomware Dateien. Was sollte das Reaktionsteam zuerst tun?",
+    "optionA": "Das Lösegeld sofort zahlen",
+    "optionB": "Die betroffenen Rechner isolieren",
+    "optionC": "Alle Server aus Sicherungen wiederherstellen",
+    "optionD": "Die Lösegeldforderung an alle Mitarbeiter mailen",
+    "explanation": "Eindämmung stoppt die Ausbreitung auf weitere Systeme. Sobald das Ausmaß bekannt ist, folgen Beseitigung und Wiederherstellung."
+  },
+  "CISA-PRO-043": {
+    "question": "Wann sollte der Reaktionsplan einer Organisation für Sicherheitsvorfälle getestet werden?",
+    "optionA": "Erst nach einer Sicherheitsverletzung",
+    "optionB": "Einmalig bei der Erstellung",
+    "optionC": "Regelmäßig vor einem echten Vorfall",
+    "optionD": "Wenn Prüfer Einsicht verlangen",
+    "explanation": "Übungen zeigen Lücken bei Rollen, Kontakten und Werkzeugen, solange noch Zeit zur Behebung bleibt. So funktioniert der Plan auch unter Druck."
+  },
+  "CISA-PRO-044": {
+    "question": "Was ist der Hauptzweck einer Nachbesprechung nach einem Sicherheitsvorfall?",
+    "optionA": "Beteiligten die Schuld zuweisen",
+    "optionB": "Das Vorfallticket schnell schließen",
+    "optionC": "Eine Pressemitteilung veröffentlichen",
+    "optionD": "Kontrollen und Reaktion verbessern",
+    "explanation": "Die Nachbesprechung untersucht den Ablauf sowie erfolgreiche und erfolglose Maßnahmen. Die Erkenntnisse fließen in Änderungen an Kontrollen und Reaktionsplan ein."
+  },
+  "CISA-PRO-045": {
+    "question": "Wie sollte ein Ermittler die Festplatte eines Verdächtigen zur forensischen Analyse kopieren?",
+    "optionA": "Bitgenaues Abbild über einen Schreibblocker erstellen",
+    "optionB": "Alle Dateien auf einen USB-Stick kopieren",
+    "optionC": "Von der Platte starten und eine normale Sicherung durchführen",
+    "optionD": "Die Dateien per E-Mail an den Analysten senden",
+    "explanation": "Ein bitgenaues Abbild erfasst alles einschließlich gelöschter Daten. Ein Schreibblocker verhindert Änderungen am Original."
+  },
+  "CISA-PRO-046": {
+    "question": "Wie weist ein Ermittler nach Erstellung eines Festplattenabbilds nach, dass die Kopie exakt ist?",
+    "optionA": "Dateianzahlen beider Laufwerke vergleichen",
+    "optionB": "Hashwerte von Abbild und Original abgleichen",
+    "optionC": "Erstellungsdatum der Abbilddatei prüfen",
+    "optionD": "Den Eigentümer um Bestätigung bitten",
+    "explanation": "Identische Hashwerte belegen die Übereinstimmung von Abbild und Original. Anschließend wird die Kopie analysiert, während das Original als Beweis erhalten bleibt."
+  },
+  "CISA-PRO-047": {
+    "question": "Bei einer Datenschutzverletzung wurden personenbezogene Kundendaten offengelegt. Wer sollte früh in die Entscheidung über Benachrichtigungen einbezogen werden?",
+    "optionA": "Marketingteam",
+    "optionB": "Externer Prüfer",
+    "optionC": "Rechtsberatung",
+    "optionD": "Helpdesk-Mitarbeiter",
+    "explanation": "Benachrichtigungspflichten und Fristen hängen von den geltenden Gesetzen ab. Um sie einzuhalten, ist frühzeitige Rechtsberatung nötig."
+  },
+  "CISA-PRO-048": {
+    "question": "Das Management meint, wegen seines ISO/IEC-27001-Zertifikats müsse der IS-Prüfer die Kontrollen eines neuen Zahlungssystems nicht testen. Was sollte er zuerst tun?",
+    "optionA": "Das Zertifikat akzeptieren und die Prüfung auslassen",
+    "optionB": "Die Zertifizierungsstelle nach ihren Gebühren fragen",
+    "optionC": "Die ganze Zertifizierungsprüfung wiederholen",
+    "optionD": "Den Geltungsbereich des Zertifikats prüfen",
+    "explanation": "Ein Zertifikat deckt nur den zum Prüfzeitpunkt bewerteten Geltungsbereich des Managementsystems ab. Der Prüfer klärt, ob das neue System darunter fällt, bevor er über die Verlässlichkeit des Zertifikats für diese Prüfung entscheidet."
+  },
+  "CISA-PRO-049": {
+    "question": "Welches Dokument führt nach ISO/IEC 27001 die ausgewählten Maßnahmen und die Gründe dafür auf?",
+    "optionA": "Erklärung zur Anwendbarkeit (Statement of Applicability)",
+    "optionB": "Zusammenfassung des Risikobehandlungsplans",
+    "optionC": "Geschäftsordnung des Prüfungsausschusses",
+    "optionD": "Geschäftskontinuitätsplan",
+    "explanation": "Die Erklärung zur Anwendbarkeit dokumentiert, welche Referenzmaßnahmen gelten, ob sie umgesetzt sind und warum einzelne Maßnahmen ausgeschlossen wurden."
+  },
+  "CISA-PRO-050": {
+    "question": "Wer sollte die Informationssicherheitsrichtlinie der Organisation genehmigen?",
+    "optionA": "Teamleitung des Sicherheitsbetriebs",
+    "optionB": "Obere Führungsebene oder Aufsichtsorgan",
+    "optionC": "Allein der Chief Information Officer",
+    "optionD": "Softwareanbieter",
+    "explanation": "Die Genehmigung auf höchster Ebene zeigt, dass die Richtlinie dem Willen des Managements entspricht, und verleiht ihr organisationsweite Geltung."
+  },
+  "CISA-PRO-051": {
+    "question": "Wie sollte eine Anwendung Benutzerpasswörter speichern?",
+    "optionA": "Im Klartext",
+    "optionB": "Als Base64-Text",
+    "optionC": "Als Hashwerte mit Salt",
+    "optionD": "Als umkehrbare Codes",
+    "explanation": "Ein Hashwert mit Salt ist nicht umkehrbar. Unterschiedliche Salt-Werte verhindern, dass identische Passwörter identische Hashwerte ergeben, und machen vorberechnete Tabellen unwirksam."
+  },
+  "CISA-PRO-052": {
+    "question": "Mitarbeiter fügen Kundendatensätze in ein öffentliches generatives KI-Werkzeug ein, um Schreiben zu entwerfen. Was ist die beste erste Kontrolle?",
+    "optionA": "Schulung nur für das IT-Team",
+    "optionB": "Überwachung des Browserverlaufs der Mitarbeiter",
+    "optionC": "Größeres E-Mail-Speicherkontingent",
+    "optionD": "Richtlinie mit einem zugelassenen KI-Werkzeug",
+    "explanation": "Menschen nutzen KI-Werkzeuge, weil sie ihnen helfen. Ein zugelassenes Werkzeug mit Datenschutzvorkehrungen und eine klare Richtlinie zu erlaubten Eingaben verringern den Datenabfluss."
+  }
+}

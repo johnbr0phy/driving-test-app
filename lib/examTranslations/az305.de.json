@@ -1,0 +1,57 @@
+{
+  "landingPath": "/de/az-305-uebungstest",
+  "name": "Microsoft AZ-305 Übungstest auf Deutsch",
+  "shortName": "AZ-305",
+  "examLabel": "Microsoft-Prüfung AZ-305",
+  "fullName": "Microsoft AZ-305 · Entwurf von Infrastrukturlösungen für Microsoft Azure",
+  "trainingSets": {
+    "1": {
+      "name": "Identität, Governance und Überwachung",
+      "weightLabel": "14 von 50 Fragen"
+    },
+    "2": {
+      "name": "Datenspeicherung und Integration",
+      "weightLabel": "11 von 50 Fragen"
+    },
+    "3": {
+      "name": "Geschäftskontinuität",
+      "weightLabel": "9 von 50 Fragen"
+    },
+    "4": {
+      "name": "Computeressourcen und Anwendungsarchitektur",
+      "weightLabel": "9 von 50 Fragen"
+    },
+    "5": {
+      "name": "Netzwerke und Migrationen",
+      "weightLabel": "7 von 50 Fragen"
+    }
+  },
+  "categoryLabels": {
+    "az305Identity": "Authentifizierung und Autorisierung",
+    "az305Governance": "Governance",
+    "az305Monitor": "Protokollierung und Überwachung",
+    "az305Relational": "Relationale Daten",
+    "az305NonRelational": "Teilstrukturierte und unstrukturierte Daten",
+    "az305Integration": "Datenintegration und Analyse",
+    "az305Backup": "Sicherung und Notfallwiederherstellung",
+    "az305HighAvail": "Hochverfügbarkeit",
+    "az305Compute": "Computeressourcen",
+    "az305AppArch": "Anwendungsarchitektur",
+    "az305Migration": "Migrationen",
+    "az305Network": "Netzwerklösungen"
+  },
+  "copy": {
+    "guestPrompt": "um deinen Lernfortschritt für AZ-305 zu speichern und falsch beantwortete Fragen zu wiederholen",
+    "trainingHeading": "Nach Themen üben",
+    "trainingSub": "Übe Architekturentscheidungen in fünf Bereichen. Sieh dir nach jeder Aufgabe an, welche Anforderung für die Lösung ausschlaggebend ist.",
+    "testsHeading": "AZ-305 · 50 Fragen pro Übungstest · Übungsziel 70 %",
+    "heroSubs": [
+      "Beginne mit Identitäten, Governance und Überwachung.",
+      "Prüfe vor der Speicherwahl, wie die Anwendung Daten liest und schreibt.",
+      "Vergleiche die Vorgaben zu Ausfallzeiten und Datenverlust.",
+      "Wiederhole vor dem nächsten Test die Aufgaben, die dir schwergefallen sind.",
+      "Alle Themen und Tests abgeschlossen. Schau dir deine Ergebnisse an."
+    ],
+    "sourceLine": "Eigene Fragen von Tigertest auf Grundlage des AZ-305-Studienleitfadens auf Microsoft Learn. Das Übungsziel gilt für Tigertest."
+  }
+}

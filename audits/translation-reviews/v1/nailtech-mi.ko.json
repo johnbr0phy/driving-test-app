@@ -4,10 +4,10 @@
   "exam": "nailtech-mi",
   "baseLanguage": "en",
   "language": "ko",
-  "bankSha256": "f69de3fccdff6e860fd9a12325343b21776d403904d9508bc278ea1418853004",
+  "bankSha256": "ae0066546d934a70a4c433d2776c0ba7144baf7e1ca44fe05c1473267c607f79",
   "verdict": "approved",
   "author": "/root, /root/barca, /root/barmi, /root/cosca, /root/costx, /root/estca, /root/nailca, /root/nailmi",
-  "reviewer": "/root/mipairst",
+  "reviewer": "/root/mipairst, /root/paread",
   "reviewedAt": "2026-12-26",
   "questionIds": [
     "NAILMI-INF-009",
@@ -212,5 +212,5 @@
     "NAILMI-XVA-ENH-018"
   ],
   "stimulusIds": [],
-  "notes": "Checked all 200 served pairs, including 63 new translations, 1 Michigan reuse and 136 exact prior pairs. Verified choices, keys, explanations, Michigan context, exam and landing copy."
+  "notes": "Checked all 200 served pairs, including 63 new translations, 1 Michigan reuse and 136 exact prior pairs. Verified choices, keys, explanations, Michigan context, exam and landing copy. /root/paread verified the neutral autoclave stem in NAILMI-XBARBERPA-SAFE-024 against the updated loader digest."
 }

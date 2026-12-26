@@ -4,10 +4,10 @@
   "exam": "esthetician-tx",
   "baseLanguage": "en",
   "language": "ko",
-  "bankSha256": "12435f60797f6050f95a6009976059b6c97eedc6a02241f4f2791411017a6bcd",
+  "bankSha256": "7f0bad97179d09164aa4fe041c0a6ca0ab0bc0845427c43e792ee026507cefd2",
   "verdict": "approved",
   "author": "/root, /root/cosca, /root/barca, /root/nailca, /root/estca",
-  "reviewer": "/root/esttx_read",
+  "reviewer": "/root/esttx_read, /root/paread",
   "reviewedAt": "2026-12-26",
   "questionIds": [
     "ESTHTX-TXLAW-001",
@@ -212,5 +212,5 @@
     "ESTHTX-XVA-VASVC-007"
   ],
   "stimulusIds": [],
-  "notes": "Read 89 new rows fully and verified 111 exact bilingual reuses and Texas fit, including the corrected color theory option. Checked all copy and verified the regenerated loader packet."
+  "notes": "Read 89 new rows fully and verified 111 exact bilingual reuses and Texas fit, including the corrected color theory option. Checked all copy and verified the regenerated loader packet. /root/paread verified the neutral autoclave stem in ESTHTX-XBARBERPA-SAFE-024 against the updated loader digest."
 }

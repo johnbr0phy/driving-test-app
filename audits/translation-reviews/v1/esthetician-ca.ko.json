@@ -4,10 +4,10 @@
   "exam": "esthetician-ca",
   "baseLanguage": "en",
   "language": "ko",
-  "bankSha256": "676ba47c208ff5f1afd5c8634e3552d5a93bd37c3dde38c8c194ef089d61f8c4",
+  "bankSha256": "73d68d832d8df5f691468b92bb6454448caafe825c84c11a8f68aeef929a0903",
   "verdict": "approved",
   "author": "/root, /root/estca, /root/cosca, /root/barca, /root/nailca",
-  "reviewer": "/root/estca_read",
+  "reviewer": "/root/estca_read, /root/paread",
   "reviewedAt": "2026-12-26",
   "questionIds": [
     "ESTHCA-INF-001",
@@ -212,5 +212,5 @@
     "ESTHCA-XNAILNJ-HAR-002"
   ],
   "stimulusIds": [],
-  "notes": "All 200 pairs and localized copy checked, including 56 exact reuses. Clarified the triadic color distractor in ESTHCA-XIN-MUP-003. Reviewer confirmed the corrected choice and updated loader packet."
+  "notes": "All 200 pairs and localized copy checked, including 56 exact reuses. Clarified the triadic color distractor in ESTHCA-XIN-MUP-003. Reviewer confirmed the corrected choice and updated loader packet. /root/paread verified the neutral autoclave stem in ESTHCA-XBARBERPA-SAFE-024 against the updated loader digest."
 }

@@ -55,3 +55,5 @@ The [California board](https://www.barbercosmo.ca.gov/applicants/national.shtml)
 [Michigan written exam language options](https://test-takers.psiexams.com/api/content/bulletin/645) include Korean. The 200-question Korean state bank uses the same state IDs, forms, scoring and access. Its landing at `/ko/moui-gosa/nailtech-mi` uses guest samples and is held from search.
 
 [Virginia written exam language options](https://provexam.com/test-information/virginia-barbers-and-cosmetology-board) include Korean. Virginia law questions remain in English on the official test, so Korean explanations include the original practice stem for these items. The 200-question Korean state bank uses the same state IDs, forms, scoring and access. Its landing at `/ko/moui-gosa/nailtech-va` uses guest samples and is held from search.
+
+[Pennsylvania written exam language options](https://www.pearsonvue.com/content/dam/VUE/vue/en/documents/clients/pa-cosmetology-and-barber/203900.pdf#page=11) include Korean. The 200-question Korean state bank uses the same state IDs, forms, scoring and access. Its landing at `/ko/moui-gosa/nailtech-pa` uses guest samples and is held from search.

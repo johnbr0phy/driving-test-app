@@ -4,10 +4,10 @@
   "exam": "nailtech-tx",
   "baseLanguage": "en",
   "language": "ko",
-  "bankSha256": "7a360a5f5243df6d70d730f002edbb1db745050bcc8d862c27bb089e14e25d03",
+  "bankSha256": "81a453ef920fe8deeaf3fa506cc21009e067c180c98efdfd6554d5b234d607f8",
   "verdict": "approved",
   "author": "/root, /root/costx, /root/cosca, /root/barca, /root/nailca, /root/estca",
-  "reviewer": "/root/nailtx_read",
+  "reviewer": "/root/nailtx_read, /root/paread",
   "reviewedAt": "2026-12-26",
   "questionIds": [
     "NAILTX-TXLAW-001",
@@ -212,5 +212,5 @@
     "NAILTX-XVA-ENH-018"
   ],
   "stimulusIds": [],
-  "notes": "Read all 72 new rows and 128 reuses, 800 options, keys, explanations, exam and landing copy. Verified the full loader packet including the 20 samples."
+  "notes": "Read all 72 new rows and 128 reuses, 800 options, keys, explanations, exam and landing copy. Verified the full loader packet including the 20 samples. /root/paread verified the neutral autoclave stem in NAILTX-XBARBERPA-SAFE-024 against the updated loader digest."
 }

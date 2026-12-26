@@ -4,10 +4,10 @@
   "exam": "nailtech-va",
   "baseLanguage": "en",
   "language": "ko",
-  "bankSha256": "ea9834a2e59e8f0960fdd2857ea2920f19aad2542b247bbbac68175c7b6cbf9f",
+  "bankSha256": "90a027c1d46fea47f1862a94a6ffff0820dee655a73fec2d094ccce35cb283a9",
   "verdict": "approved",
   "author": "/root, /root/barca, /root/barmi, /root/cosca, /root/cosmi, /root/costx, /root/nailca, /root/nailmi, /root/nailva",
-  "reviewer": "/root/vapair2",
+  "reviewer": "/root/vapair2, /root/paread",
   "reviewedAt": "2026-12-26",
   "questionIds": [
     "NAILVA-LAW-001",
@@ -212,5 +212,5 @@
     "NAILVA-XOH-SVC-026"
   ],
   "stimulusIds": [],
-  "notes": "Checked 100 new bilingual pairs, 100 exact reuses, English law stems, keys, state fit, exam and landing copy. Verified the NAILVA-MAN-018 correction against the updated loader."
+  "notes": "Checked 100 new bilingual pairs, 100 exact reuses, English law stems, keys, state fit, exam and landing copy. Verified the NAILVA-MAN-018 correction against the updated loader. /root/paread verified the neutral autoclave stem in NAILVA-XBARBERPA-SAFE-024 against the updated loader digest."
 }

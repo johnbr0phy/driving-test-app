@@ -1,0 +1,1602 @@
+{
+  "KCNA-FUN-001": {
+    "question": "新しく作成されたPodを適切なワーカーノードに割り当てるコントロールプレーンのコンポーネントはどれですか。",
+    "optionA": "kube-scheduler",
+    "optionB": "kube-apiserver",
+    "optionC": "kube-controller-manager",
+    "optionD": "cloud-controller-manager",
+    "explanation": "スケジューラーは未割り当てのPodに適切なノードを選びます。APIサーバーはAPIを公開し、コントローラーはリソースの状態を調整します。"
+  },
+  "KCNA-FUN-002": {
+    "question": "KubernetesのコントロールプレーンはAPIオブジェクトのデータをどこに永続化しますか。",
+    "optionA": "CoreDNS",
+    "optionB": "etcd",
+    "optionC": "containerd",
+    "optionD": "kube-proxy",
+    "explanation": "etcdはAPIサーバーのデータを保持する整合性のあるキーバリューストアです。DNS、コンテナランタイム、Serviceのネットワーク機能はそれぞれ役割が異なります。"
+  },
+  "KCNA-FUN-003": {
+    "question": "担当Podに指定されたコンテナが稼働するように管理するノードエージェントはどれですか。",
+    "optionA": "kube-scheduler",
+    "optionB": "kube-proxy",
+    "optionC": "kubelet",
+    "optionD": "CoreDNS",
+    "explanation": "kubeletは自ノード上のPodとコンテナを管理します。スケジューリングはノードを選び、ネットワークとDNSは通信を支えます。"
+  },
+  "KCNA-FUN-004": {
+    "question": "同じKubernetes Pod内の通常のコンテナがデフォルトで共有するリソースはどれですか。",
+    "optionA": "ルートファイルシステム",
+    "optionB": "イメージレイヤー",
+    "optionC": "プロセス名前空間",
+    "optionD": "PodのIPアドレス",
+    "explanation": "同一Pod内のコンテナはPodのIPアドレスなどのネットワーク環境を共有します。ルートファイルシステムは個別で、プロセス名前空間の共有には追加設定が必要です。"
+  },
+  "KCNA-FUN-005": {
+    "question": "既存のKubernetes Deploymentで新しいロールアウトを引き起こす変更はどれですか。",
+    "optionA": "Podテンプレートの更新",
+    "optionB": "レプリカ数の変更",
+    "optionC": "最上位のアノテーションの編集",
+    "optionD": "リビジョン履歴の削減",
+    "explanation": "DeploymentはPodテンプレートの変更でロールアウトされます。レプリカ数、その他のメタデータ、保持設定だけを変更してもPodテンプレートの新しいリビジョンは作られません。"
+  },
+  "KCNA-FUN-006": {
+    "question": "Kubernetesのワークロードコントローラーでアプリを水平スケールする一般的な方法はどれですか。",
+    "optionA": "CPU上限を上げる",
+    "optionB": "Podのレプリカ数を増やす",
+    "optionC": "ストレージ容量を増やす",
+    "optionD": "メモリ上限を上げる",
+    "explanation": "水平スケーリングでは別々のPodでアプリのインスタンス数を増やします。既存インスタンスのリソース増加は垂直スケーリングで、ストレージ拡張は別の目的に使います。"
+  },
+  "KCNA-FUN-007": {
+    "question": "表示言語の設定など機密性のないアプリ設定向けのKubernetesオブジェクトはどれですか。",
+    "optionA": "Secret",
+    "optionB": "Service",
+    "optionC": "ConfigMap",
+    "optionD": "ResourceQuota",
+    "explanation": "ConfigMapは非機密設定をコンテナイメージと分けて保持します。Secretは機密値用、Serviceはネットワークアクセス用、ResourceQuotaはリソース消費の制限用です。"
+  },
+  "KCNA-FUN-008": {
+    "question": "2チームが同じクラスターでapiという名前のDeploymentを必要としています。名前の範囲を分けるのはどれですか。",
+    "optionA": "異なるラベル値",
+    "optionB": "別々のイメージ",
+    "optionC": "別々のサービスアカウント",
+    "optionD": "異なる名前空間",
+    "explanation": "名前空間に属するリソースの名前はその名前空間内で一意ならよく、クラスター全体で一意である必要はありません。ラベル、イメージ、サービスアカウントは名前の範囲を分けません。"
+  },
+  "KCNA-FUN-009": {
+    "question": "クライアントや他のクラスターコンポーネントからKubernetes HTTP APIリクエストを受けるのはどれですか。",
+    "optionA": "kube-apiserver",
+    "optionB": "kubelet",
+    "optionC": "kube-proxy",
+    "optionD": "CoreDNS",
+    "explanation": "APIサーバーがKubernetes HTTP APIを公開します。ノードエージェント、Serviceのネットワーク機能、DNSは別の役割を担います。"
+  },
+  "KCNA-FUN-010": {
+    "question": "Kubernetesリソースの状態を調整する組み込みコントローラーを実行するコンポーネントはどれですか。",
+    "optionA": "kube-scheduler",
+    "optionB": "kube-controller-manager",
+    "optionC": "containerd",
+    "optionD": "etcd",
+    "explanation": "コントローラーマネージャーがKubernetes APIの動作を実装するコントローラーを実行します。スケジューラーはノードを選び、etcdはデータを格納し、ランタイムはコンテナを実行します。"
+  },
+  "KCNA-FUN-011": {
+    "question": "Kubernetesの制御ロジックと基盤インフラのプロバイダーをつなぐコンポーネントはどれですか。",
+    "optionA": "kube-controller-manager",
+    "optionB": "kube-proxy",
+    "optionC": "cloud-controller-manager",
+    "optionD": "kubelet",
+    "explanation": "オプションのクラウドコントローラーマネージャーはKubernetesとクラウドプロバイダーのインフラを統合し、プロバイダー固有の連携を他のクラスター機能から分離します。"
+  },
+  "KCNA-FUN-012": {
+    "question": "kube-proxyを使うクラスターで、このコンポーネントが主に維持するものはどれですか。",
+    "optionA": "Podの配置決定",
+    "optionB": "アプリのイメージレイヤー",
+    "optionC": "APIオブジェクトのリビジョン",
+    "optionD": "Serviceのネットワークルール",
+    "explanation": "kube-proxyはノード上でServiceのネットワークルールを実装します。スケジューリング、イメージ処理、APIデータの永続化は他のコンポーネントが担当します。"
+  },
+  "KCNA-FUN-013": {
+    "question": "Kubernetesクラスター全体の望ましい状態を管理する部分はどれですか。",
+    "optionA": "コントロールプレーン",
+    "optionB": "コンテナレジストリ",
+    "optionC": "ワーカーのランタイム",
+    "optionD": "アプリの名前空間",
+    "explanation": "コントロールプレーンはクラスター全体の状態を管理します。ワーカーノードは割り当てられたアプリのPodを実行する環境を提供します。"
+  },
+  "KCNA-FUN-014": {
+    "question": "Kubernetesのワーカーノードにできるインフラはどれですか。",
+    "optionA": "物理マシンのみ",
+    "optionB": "物理マシンまたは仮想マシン",
+    "optionC": "仮想マシンのみ",
+    "optionD": "個々のコンテナイメージ",
+    "explanation": "ノードには物理マシンも仮想マシンも使えます。コンテナ自体はノードではなく、ノード上で動くPodに配置されます。"
+  },
+  "KCNA-FUN-015": {
+    "question": "ユーザーが要求した構成ではなく観測された状態を報告するオブジェクトフィールドはどれですか。",
+    "optionA": "spec",
+    "optionB": "metadata",
+    "optionC": "status",
+    "optionD": "apiVersion",
+    "explanation": "statusは現在観測されている状態を表します。specはコントローラーが実現を目指す望ましい構成を記録します。"
+  },
+  "KCNA-FUN-016": {
+    "question": "Kubernetesのリソースマニフェストを表現できる形式の組み合わせはどれですか。",
+    "optionA": "TOMLとINI",
+    "optionB": "CSVとXML",
+    "optionC": "HTMLとMarkdown",
+    "optionD": "YAMLとJSON",
+    "explanation": "Kubernetesのマニフェストには通常YAMLを使い、JSONもサポートされます。kubectlはマニフェストのデータをAPIリクエストに変換します。"
+  },
+  "KCNA-FUN-017": {
+    "question": "KubernetesマニフェストでオブジェクトがDeploymentかServiceかを示すフィールドはどれですか。",
+    "optionA": "kind",
+    "optionB": "name",
+    "optionC": "namespace",
+    "optionD": "uid",
+    "explanation": "kindはリソースの種類を示します。名前やUIDは個別のオブジェクトを識別し、名前空間はスコープを定めます。"
+  },
+  "KCNA-FUN-018": {
+    "question": "KubernetesリソースマニフェストのapiVersionが示すものはどれですか。",
+    "optionA": "コンテナのリリースタグ",
+    "optionB": "APIグループとバージョン",
+    "optionC": "クラスター作成日",
+    "optionD": "マニフェストの改訂番号",
+    "explanation": "apiVersionはapps/v1などリソースに用いるAPI表現を示します。アプリのイメージバージョンや文書の改訂番号とは別です。"
+  },
+  "KCNA-FUN-019": {
+    "question": "削除したオブジェクトを同じ名前で再作成しました。新しいオブジェクトを区別する識別子はどれですか。",
+    "optionA": "名前空間",
+    "optionB": "種類",
+    "optionC": "UID",
+    "optionD": "APIグループ",
+    "explanation": "新規作成されたKubernetesオブジェクトにはそれぞれ固有のUIDが与えられます。同名でも削除したオブジェクトと同一にはなりません。"
+  },
+  "KCNA-FUN-020": {
+    "question": "kubectlは通常どのようにKubernetesクラスターにリソース操作を要求しますか。",
+    "optionA": "etcdに直接オブジェクトを書き込む",
+    "optionB": "ノードのランタイムを直接呼び出す",
+    "optionC": "スケジューラーにリクエストを送る",
+    "optionD": "Kubernetes APIを呼び出す",
+    "explanation": "kubectlはユーザーに代わりKubernetes APIにリクエストするクライアントです。通常、ユーザーは裏側のストアを直接編集してAPIリソースを管理することはありません。"
+  },
+  "KCNA-FUN-021": {
+    "question": "セレクターでアプリの階層別にPodをグループ化できるメタデータの仕組みはどれですか。",
+    "optionA": "ラベル",
+    "optionB": "アノテーション",
+    "optionC": "オーナー参照",
+    "optionD": "作成タイムスタンプ",
+    "explanation": "ラベルはセレクターが照合できる識別用のキーと値を提供します。アノテーションは識別用でないメタデータを保持し、ラベルセレクターのグループ化には使いません。"
+  },
+  "KCNA-FUN-022": {
+    "question": "ツールが識別に使わないビルドURLをKubernetesオブジェクトに保存する場所はどれですか。",
+    "optionA": "オブジェクトUID",
+    "optionB": "アノテーションの値",
+    "optionC": "リソースバージョン",
+    "optionD": "セレクター式",
+    "explanation": "アノテーションはビルド情報や参照先など識別用でないメタデータ向けです。UIDとリソースバージョンにはシステムが定めた意味があります。"
+  },
+  "KCNA-FUN-023": {
+    "question": "セレクターにenvironment=staging,tier=apiを指定しました。一致するPodはどれですか。",
+    "optionA": "どちらかのラベル条件を満たすPod",
+    "optionB": "tierだけに一致するPod",
+    "optionC": "両方のラベル条件を満たすPod",
+    "optionD": "両ラベルがないPod",
+    "explanation": "カンマ区切りのセレクター条件は論理ANDで結ばれます。両条件を満たす必要がありますが、他のラベルがあっても構いません。"
+  },
+  "KCNA-FUN-024": {
+    "question": "releaseラベルがstableまたはpreviewのPodに一致するセレクターはどれですか。",
+    "optionA": "release notin (stable,preview)",
+    "optionB": "release=stable,release=preview",
+    "optionC": "!release",
+    "optionD": "release in (stable,preview)",
+    "explanation": "集合ベースのin条件は列挙した値のいずれかを受け入れます。別々の等価条件はANDで結ばれ、1つのラベルが同時に異なる2値を持つことはできません。"
+  },
+  "KCNA-FUN-025": {
+    "question": "Kubernetesが作成・管理するデプロイ可能な最小のコンピューティング単位はどれですか。",
+    "optionA": "Pod",
+    "optionB": "コンテナレイヤー",
+    "optionC": "ReplicaSet",
+    "optionD": "Deployment",
+    "explanation": "PodはKubernetesでデプロイできる最小のコンピューティング単位で、1つ以上のコンテナを含みます。上位リソースがPodを管理します。"
+  },
+  "KCNA-FUN-026": {
+    "question": "1つのPodに属するコンテナはどこにスケジュールされますか。",
+    "optionA": "コンテナごとに1ノード",
+    "optionB": "同じノードにまとめて配置",
+    "optionC": "サイドカーは別ノード",
+    "optionD": "同じゾーンの異なるノード",
+    "explanation": "Pod内のコンテナは同一ノードに一緒にスケジュール・配置されます。異なるPodは別のノードで実行できます。"
+  },
+  "KCNA-FUN-027": {
+    "question": "ワーカー障害で失われたアプリのPodをコントローラーが別の場所で置き換える方法はどれですか。",
+    "optionA": "既存のPodのUIDを移す",
+    "optionB": "故障したマシンを再起動する",
+    "optionC": "新しいUIDでPodを作成する",
+    "optionD": "旧Podの名前空間を変更する",
+    "explanation": "個々のPodのスケジューリングは1回だけです。コントローラーは別ノードに代替Podを作れますが、新しいUIDを持つ別のPodになります。"
+  },
+  "KCNA-FUN-028": {
+    "question": "ReplicaSetを管理してレプリカ構成のアプリを宣言的に更新するリソースはどれですか。",
+    "optionA": "DaemonSet",
+    "optionB": "Service",
+    "optionC": "ReplicationController",
+    "optionD": "Deployment",
+    "explanation": "DeploymentはReplicaSetを管理し、アプリの宣言的な更新を提供します。ReplicaSet自体は指定されたPod数の維持に重点を置きます。"
+  },
+  "KCNA-FUN-029": {
+    "question": "アプリコンテナの開始前にセットアップが成功する必要があります。適したPod機能はどれですか。",
+    "optionA": "通常のinitコンテナ",
+    "optionB": "Readinessプローブ",
+    "optionC": "PostStartフック",
+    "optionD": "水平オートスケーラー",
+    "explanation": "通常のinitコンテナはアプリコンテナ開始前に処理を完了します。Readinessはトラフィックを受けられるかを制御し、プロセスの起動自体は妨げません。"
+  },
+  "KCNA-FUN-030": {
+    "question": "1つのPodに通常のinitコンテナを複数宣言するとKubernetesはどう実行しますか。",
+    "optionA": "1つが成功するまで並行実行",
+    "optionB": "各コンテナの成功後に次を順次実行",
+    "optionC": "宣言の逆順で実行",
+    "optionD": "アプリがReadyになった後に実行",
+    "explanation": "通常のinitコンテナは前のものが正常終了してから次が始まります。すべての初期化が成功するとアプリコンテナが起動します。"
+  },
+  "KCNA-FUN-031": {
+    "question": "アプリと並行して動き続け、継続的に運用を補助するパターンはどれですか。",
+    "optionA": "通常のinitコンテナ",
+    "optionB": "単発のJob",
+    "optionC": "サイドカーコンテナ",
+    "optionD": "PreStopフック",
+    "explanation": "サイドカーは動作し続けてアプリを補助します。通常のinitコンテナはアプリ開始前にセットアップを終えます。"
+  },
+  "KCNA-FUN-032": {
+    "question": "ReplicaSetコントローラーが主に維持するものはどれですか。",
+    "optionA": "変更したPodテンプレートのロールアウト",
+    "optionB": "対象ノードあたり1つのエージェントPod",
+    "optionC": "バッチの正常完了数",
+    "optionD": "条件に一致するPodの希望数",
+    "explanation": "ReplicaSetはセレクターと希望レプリカ数に基づきPod群を維持します。必要に応じてPodを作成・削除して数を合わせます。"
+  },
+  "KCNA-FUN-033": {
+    "question": "Podを所有するワークロードコントローラーを示すメタデータフィールドはどれですか。",
+    "optionA": "ownerReferences",
+    "optionB": "managedFields",
+    "optionC": "annotations",
+    "optionD": "resourceVersion",
+    "explanation": "ReplicaSetが所有するPodではmetadata.ownerReferencesに所有リソースが記録されます。この関連付けはオブジェクト群の選択に使うラベルとは異なります。"
+  },
+  "KCNA-FUN-034": {
+    "question": "レプリカごとに安定した固有IDと対応する永続ストレージが必要な場合、適したワークロードはどれですか。",
+    "optionA": "Deployment",
+    "optionB": "StatefulSet",
+    "optionC": "DaemonSet",
+    "optionD": "CronJob",
+    "explanation": "StatefulSetは各レプリカの安定したIDを維持し、永続ストレージを関連付けられます。Deploymentのレプリカは通常、相互に置き換え可能です。"
+  },
+  "KCNA-FUN-035": {
+    "question": "各対象ノードで監視エージェントを実行する一般的なワークロードはどれですか。",
+    "optionA": "ReplicaSet",
+    "optionB": "StatefulSet",
+    "optionC": "DaemonSet",
+    "optionD": "Job",
+    "explanation": "DaemonSetは対象ノードのすべてまたは選択したノードにPodを1つずつ維持します。その数は一般的なレプリカ数設定ではなく対象ノード数に従います。"
+  },
+  "KCNA-FUN-036": {
+    "question": "終了点のあるデータ処理タスクの正常完了を追跡するワークロードはどれですか。",
+    "optionA": "Deployment",
+    "optionB": "DaemonSet",
+    "optionC": "HorizontalPodAutoscaler",
+    "optionD": "Job",
+    "explanation": "Jobは完了まで実行する作業を表し、Podの正常終了を追跡します。長時間動作するワークロードのコントローラーではライフサイクルの目的が異なります。"
+  },
+  "KCNA-FUN-037": {
+    "question": "指定時刻に定期的なレポート生成タスクを開始するKubernetesワークロードはどれですか。",
+    "optionA": "CronJob",
+    "optionB": "ReplicaSet",
+    "optionC": "StatefulSet",
+    "optionD": "ReplicationController",
+    "explanation": "CronJobは繰り返しスケジュールに従ってJobを作成します。各Jobが個々の処理を完了まで管理します。"
+  },
+  "KCNA-FUN-038": {
+    "question": "Podのスケジューリング時にノード容量と比較する宣言済みの計算リソース量はどれですか。",
+    "optionA": "CPUとメモリの上限",
+    "optionB": "CPUとメモリのリクエスト",
+    "optionC": "現在のCPUとメモリの使用量",
+    "optionD": "CPUとメモリのクォータ",
+    "explanation": "スケジューラーは要求された計算リソースで配置を評価します。観測時点の使用量で宣言されたリクエストを置き換えることはありません。"
+  },
+  "KCNA-FUN-039": {
+    "question": "Linuxワーカーでは通常コンテナのCPU上限をどう適用しますか。",
+    "optionA": "Podの即時削除",
+    "optionB": "自動ノード移行",
+    "optionC": "CPUスロットリング",
+    "optionD": "メモリ圧縮",
+    "explanation": "カーネルはCPU時間を制限して上限を適用します。メモリ不足による終了を伴うことがあるメモリ制限とは異なります。"
+  },
+  "KCNA-FUN-040": {
+    "question": "Linuxコンテナが設定上限を超えてメモリを使うと何が起こり得ますか。",
+    "optionA": "上限の自動拡張",
+    "optionB": "CPUクォータの削減",
+    "optionC": "より大きなノードへの移行",
+    "optionD": "メモリ不足による終了",
+    "explanation": "カーネルはメモリ制限の適用時にコンテナを終了させることがあります。事後的な制御なので必ずしも超過した瞬間に終了するわけではありません。"
+  },
+  "KCNA-FUN-041": {
+    "question": "コンテナのリクエストは100Mi、上限は500Miです。空き容量があれば200Miの使用は許可されますか。",
+    "optionA": "はい、上限未満のため",
+    "optionB": "いいえ、リクエストを超えるため",
+    "optionC": "Podを再スケジュールした後のみ",
+    "optionD": "リクエストを上げた後のみ",
+    "explanation": "リクエストはスケジューリングとリソース割り当てに影響しますが使用上限ではありません。容量と適用される上限が許せばそれ以上使えます。"
+  },
+  "KCNA-FUN-042": {
+    "question": "コンテナが750mのCPUを要求します。何CPU単位ですか。",
+    "optionA": "7.5",
+    "optionB": "0.75",
+    "optionC": "0.075",
+    "optionD": "750",
+    "explanation": "接尾辞mは1 CPU単位の1000分の1を示すミリCPUです。750を1000で割ると0.75 CPUです。"
+  },
+  "KCNA-FUN-043": {
+    "question": "コンテナのメモリリクエストの256Miは何を指定しますか。",
+    "optionA": "256ミリコア",
+    "optionB": "2億5600万バイト",
+    "optionC": "256メビバイト",
+    "optionD": "256メガビット",
+    "explanation": "メモリ量の単位はバイトで、Miは2進のメビバイトを使います。CPUのミリコアにはmを使い、10進のメモリ量には別の接尾辞を使います。"
+  },
+  "KCNA-FUN-044": {
+    "question": "配置先ノードに指定したラベル値を要求するPodフィールドはどれですか。",
+    "optionA": "serviceAccountName",
+    "optionB": "schedulerName",
+    "optionC": "hostname",
+    "optionD": "nodeSelector",
+    "explanation": "nodeSelectorは必須ラベルに一致するノードに配置を限定します。アプリのIDを割り当てるのではなくノード属性で選びます。"
+  },
+  "KCNA-FUN-045": {
+    "question": "Pod配置でノードラベルの式を必須条件にするルールはどれですか。",
+    "optionA": "必須ノードアフィニティ",
+    "optionB": "優先ノードアフィニティ",
+    "optionC": "必須Podアフィニティ",
+    "optionD": "優先Podアンチアフィニティ",
+    "explanation": "ノード選択では必須ノードアフィニティを満たす必要があります。優先ノードアフィニティは希望条件で、Pod間のルールは他のPodとの相対的な配置を評価します。"
+  },
+  "KCNA-FUN-046": {
+    "question": "他のPodのラベルで関連レプリカを離して配置するルールはどれですか。",
+    "optionA": "ノードアフィニティ",
+    "optionB": "Pod間アンチアフィニティ",
+    "optionC": "リソースクォータ",
+    "optionD": "Serviceアフィニティ",
+    "explanation": "Pod間アンチアフィニティはトポロジードメイン内の他のPodに基づいて分離を制御します。ノードアフィニティはノードのラベルを評価します。"
+  },
+  "KCNA-FUN-047": {
+    "question": "ラベル付きのゾーンなどの障害ドメイン間でレプリカ分布の偏りを制御する仕組みはどれですか。",
+    "optionA": "PodDisruptionBudget",
+    "optionB": "HorizontalPodAutoscaler",
+    "optionC": "Podトポロジー分散制約",
+    "optionD": "Serviceセッションアフィニティ",
+    "explanation": "トポロジー分散制約はラベル付きのトポロジードメイン間でPod分布を制御します。中断予算は自発的な退避を制限し、レプリカのスケーリングやServiceアフィニティは別の目的に使います。"
+  },
+  "KCNA-FUN-048": {
+    "question": "対応する例外設定のないPodを遠ざけるノード側の仕組みはどれですか。",
+    "optionA": "アノテーション",
+    "optionB": "リソースリクエスト",
+    "optionC": "ラベルセレクター",
+    "optionD": "テイント",
+    "explanation": "テイントはノードに印を付け、適切なトレレーションのないPodを設定した効果に応じて制限します。トレレーションは対応するPod側の例外設定です。"
+  },
+  "KCNA-FUN-049": {
+    "question": "Podにノードのテイントに対応するトレレーションがあります。配置について何が言えますか。",
+    "optionA": "そのテイントの条件では配置可能",
+    "optionB": "そのノードへの割り当てが保証される",
+    "optionC": "既存ワークロードより優先される",
+    "optionD": "リソースリクエストが免除される",
+    "explanation": "対応するトレレーションでそのテイントによるスケジューリングの障害はなくなります。他の制約やリソースチェックは残るため配置は保証されません。"
+  },
+  "KCNA-FUN-050": {
+    "question": "対応するトレレーションがない既存Podを退避させ得るテイントの効果はどれですか。",
+    "optionA": "NoSchedule",
+    "optionB": "NoExecute",
+    "optionC": "PreferNoSchedule",
+    "optionD": "Unschedulable",
+    "explanation": "NoExecuteは新しい配置に加え、対応するトレレーションのない既存Podにも作用します。NoScheduleは新しいスケジューリングを阻止しますが、稼働中のPodをそれ自体で退避させません。"
+  },
+  "KCNA-FUN-051": {
+    "question": "既存Podを動かしたまま通常の新規スケジューリングを禁止する保守操作はどれですか。",
+    "optionA": "ノードをdrainする",
+    "optionB": "Deploymentを削除する",
+    "optionC": "ノードをcordonする",
+    "optionD": "コンテナを再起動する",
+    "explanation": "cordonは既存Podを退避させずノードをスケジュール不可にします。drainは保守の準備として対象ワークロードの退避も行います。"
+  },
+  "KCNA-FUN-052": {
+    "question": "Nodeの状態更新とともに軽量なハートビートとして使うKubernetesオブジェクトはどれですか。",
+    "optionA": "Event",
+    "optionB": "EndpointSlice",
+    "optionC": "ControllerRevision",
+    "optionD": "Lease",
+    "explanation": "各ノードにはkube-node-lease名前空間にLeaseがあります。コントロールプレーンはLeaseとNodeの状態の更新からノードの可用性を把握します。"
+  },
+  "KCNA-FUN-053": {
+    "question": "コンテナイメージがアプリ用にパッケージ化するものはどれですか。",
+    "optionA": "コードと実行時の依存関係",
+    "optionB": "稼働中のメモリとプロセスID",
+    "optionC": "ホストカーネルとハードウェアドライバー",
+    "optionD": "ワーカー一覧とクラスター状態",
+    "explanation": "イメージはアプリコード、実行時の依存関係、関連するデフォルト設定をまとめます。実行中のプロセスのスナップショットとは異なる、再利用可能なソフトウェア成果物です。"
+  },
+  "KCNA-FUN-054": {
+    "question": "不変性を保つコンテナ化アプリでコードをどう更新しますか。",
+    "optionA": "稼働中の各コンテナのファイルにパッチを適用",
+    "optionB": "新しいイメージをビルドしてデプロイ",
+    "optionC": "実行中のプロセスのメモリを編集",
+    "optionD": "Serviceのセレクターだけ変更",
+    "explanation": "不変性を保つには新しくビルドしたイメージと代替コンテナを使います。稼働中の各コンテナを編集すると再現可能なイメージの外で変更が発生します。"
+  },
+  "KCNA-FUN-055": {
+    "question": "他のマシンが取得できるよう通常コンテナイメージをどこに公開しますか。",
+    "optionA": "ランタイムソケット",
+    "optionB": "Podの名前空間",
+    "optionC": "イメージレジストリ",
+    "optionD": "Serviceエンドポイント",
+    "explanation": "レジストリはコンテナイメージを保存・配布します。ノードはコンテナ実行の準備時に参照されたイメージを取得します。"
+  },
+  "KCNA-FUN-056": {
+    "question": "公開者がバージョンタグの参照先を変えても固定の内容を識別できるイメージ参照はどれですか。",
+    "optionA": "latestタグ",
+    "optionB": "リポジトリ名",
+    "optionC": "レジストリのホスト名",
+    "optionD": "コンテンツダイジェスト",
+    "explanation": "イメージのダイジェストは内容から生成され特定のバージョンを識別します。タグは別の内容に付け替えられます。"
+  },
+  "KCNA-FUN-057": {
+    "question": "イメージがなければ取得し、ローカルにあればレジストリへの接続を省くポリシーはどれですか。",
+    "optionA": "IfNotPresent",
+    "optionB": "Always",
+    "optionC": "Never",
+    "optionD": "OnFailure",
+    "explanation": "IfNotPresentはローカルにイメージがあれば取得を省きます。Alwaysはキャッシュ済みレイヤーを再利用できますが、ランタイムにレジストリ経由での解決と取得を求めます。Neverはイメージがなくても取得しません。"
+  },
+  "KCNA-FUN-058": {
+    "question": "1つのイメージ参照からARMとx86のマシンに別々のマニフェストを提供できる仕組みはどれですか。",
+    "optionA": "イメージ構成",
+    "optionB": "イメージインデックス",
+    "optionC": "ファイルシステムレイヤー",
+    "optionD": "レジストリタグ",
+    "explanation": "イメージインデックスはプラットフォーム別のイメージマニフェストを参照でき、マシンのアーキテクチャに適したものを選択できます。"
+  },
+  "KCNA-FUN-059": {
+    "question": "kubeletと互換性のあるコンテナランタイムをつなぐインターフェースはどれですか。",
+    "optionA": "CNI",
+    "optionB": "CSI",
+    "optionC": "CRI",
+    "optionD": "OCIイメージ形式",
+    "explanation": "Container Runtime Interfaceはkubeletとコンテナランタイムの通信を定義します。ネットワークやストレージのプラグインインターフェースは別の連携用です。"
+  },
+  "KCNA-FUN-060": {
+    "question": "Kubernetes対応のコンテナランタイム実装の組み合わせはどれですか。",
+    "optionA": "CoreDNSとetcd",
+    "optionB": "HelmとKustomize",
+    "optionC": "PrometheusとGrafana",
+    "optionD": "containerdとCRI-O",
+    "explanation": "Kubernetesはcontainerd、CRI-OなどのCRI実装に対応します。他の組はDNS、ストレージ、パッケージング、可観測性の機能を提供します。"
+  },
+  "KCNA-FUN-061": {
+    "question": "Open Container Initiativeが主に標準化するものはどれですか。",
+    "optionA": "イメージ、ランタイム、配布の形式",
+    "optionB": "Podネットワークプラグインのインターフェース",
+    "optionC": "外部ストレージドライバーのインターフェース",
+    "optionD": "クラスターリソースのスケジューリングAPI",
+    "explanation": "OCIはランタイム、イメージ、配布の仕様を公開します。標準化の対象はコンテナの相互運用性で、アプリのレプリカ配置は担当しません。"
+  },
+  "KCNA-FUN-062": {
+    "question": "OCIイメージで構成オブジェクトとファイルシステムレイヤーのBLOBを直接参照するものはどれですか。",
+    "optionA": "イメージ構成",
+    "optionB": "イメージマニフェスト",
+    "optionC": "イメージインデックス",
+    "optionD": "ファイルシステムレイヤーアーカイブ",
+    "explanation": "イメージマニフェストには構成オブジェクトとレイヤーのBLOBを参照する記述子があります。イメージ構成は実行時設定と非圧縮レイヤーの識別情報を記録しますが、自身を別の構成オブジェクトとして参照しません。"
+  },
+  "KCNA-FUN-063": {
+    "question": "別々の仮想マシンと比べ、同じホスト上の通常のコンテナが共有するものはどれですか。",
+    "optionA": "アプリプロセスのメモリ",
+    "optionB": "書き込み可能なルートファイルシステム",
+    "optionC": "ホストOS",
+    "optionD": "個別の環境変数値",
+    "explanation": "通常のコンテナはプロセスとリソースを隔離しつつホストOSを共有します。仮想マシンは通常それぞれゲストOSを持ちます。"
+  },
+  "KCNA-FUN-064": {
+    "question": "名前付きのkubeconfigコンテキストで選ぶ組み合わせはどれですか。",
+    "optionA": "イメージ、レジストリ、ダイジェスト",
+    "optionB": "ノード、ボリューム、マウントパス",
+    "optionC": "Service、ポート、プロトコル",
+    "optionD": "クラスター、ユーザー、名前空間",
+    "explanation": "kubeconfigコンテキストはクラスター、ユーザー、名前空間のアクセス設定をまとめます。コンテキストを切り替えるとAPI操作に使う組み合わせが変わります。"
+  },
+  "KCNA-FUN-065": {
+    "question": "指定を上書きしない場合、kubectlはユーザー設定をどこで探しますか。",
+    "optionA": "$HOME/.kube/config",
+    "optionB": "$HOME/.kube/cache",
+    "optionC": "/var/lib/kubelet/config",
+    "optionD": "/etc/containerd/config.toml",
+    "explanation": "ユーザーのkubeconfigのデフォルトパスは$HOME/.kube/configです。KUBECONFIGまたは--kubeconfigフラグで別のファイルを選べます。"
+  },
+  "KCNA-FUN-066": {
+    "question": "名前空間を使うリクエストの宛先をfinance名前空間にするkubectlフラグはどれですか。",
+    "optionA": "--context=finance",
+    "optionB": "--namespace=finance",
+    "optionC": "--cluster=finance",
+    "optionD": "--selector=finance",
+    "explanation": "--namespaceはリクエストの名前空間を設定します。コンテキストやクラスターのオプションはより広いアクセス設定を選び、セレクターはオブジェクトのラベルで絞り込みます。"
+  },
+  "KCNA-FUN-067": {
+    "question": "ユーザーが名前空間を追加する前に一般のリソースを作成できる初期名前空間はどれですか。",
+    "optionA": "kube-system",
+    "optionB": "kube-public",
+    "optionC": "default",
+    "optionD": "kube-node-lease",
+    "explanation": "Kubernetesにはdefaultがあり、先に名前空間を作らず新しいクラスターを使えます。他の初期名前空間はシステムや共有インフラ用です。"
+  },
+  "KCNA-FUN-068": {
+    "question": "Kubernetesシステムが作成するオブジェクトに慣例的に使われる名前空間はどれですか。",
+    "optionA": "default",
+    "optionB": "kube-services",
+    "optionC": "cluster-system",
+    "optionD": "kube-system",
+    "explanation": "初期名前空間kube-systemはKubernetesのシステムオブジェクト用です。クラスターをスコープとする全オブジェクトがこの名前空間に属するわけではありません。"
+  },
+  "KCNA-FUN-069": {
+    "question": "名前空間に属さずクラスター全体をスコープとするリソースはどれですか。",
+    "optionA": "PersistentVolume",
+    "optionB": "PersistentVolumeClaim",
+    "optionC": "ConfigMap",
+    "optionD": "Deployment",
+    "explanation": "PersistentVolumeはクラスター全体が対象です。PersistentVolumeClaimやConfigMap、Deploymentなど通常のアプリリソースは名前空間に属します。"
+  },
+  "KCNA-FUN-070": {
+    "question": "チームの名前空間で要求された計算リソースの合計に上限を設けるオブジェクトはどれですか。",
+    "optionA": "LimitRange",
+    "optionB": "ResourceQuota",
+    "optionC": "PodDisruptionBudget",
+    "optionD": "HorizontalPodAutoscaler",
+    "explanation": "ResourceQuotaは名前空間内のリソース消費の合計を制限します。LimitRangeは個別のリソース要件を補ったり制限したりします。"
+  },
+  "KCNA-FUN-071": {
+    "question": "計算リソースのリクエストを省略したコンテナにデフォルト値を設定できるリソースはどれですか。",
+    "optionA": "ResourceQuota",
+    "optionB": "PriorityClass",
+    "optionC": "LimitRange",
+    "optionD": "RuntimeClass",
+    "explanation": "LimitRangeは未指定のリソース要件にデフォルト値を適用できます。ResourceQuotaはその後名前空間の合計を制限できますが、デフォルト値を補う機能はありません。"
+  },
+  "KCNA-FUN-072": {
+    "question": "変更可能なConfigMapが更新されました。Podの再起動まで古い値が残る利用方法はどれですか。",
+    "optionA": "通常のディレクトリマウント",
+    "optionB": "APIの直接監視",
+    "optionC": "APIへの再リクエスト",
+    "optionD": "環境変数",
+    "explanation": "ConfigMap由来の環境変数は自動更新されません。通常の投影ディレクトリ内のファイルはやがて更新され、アプリはAPI経由でも変更を監視できます。subPathマウントは別の例外です。"
+  },
+  "KCNA-FUN-073": {
+    "question": "itemsのマッピングがない場合、投影されたConfigMapボリュームのファイル名を決めるのはどれですか。",
+    "optionA": "データのキー名",
+    "optionB": "データの値",
+    "optionC": "ConfigMapオブジェクト名",
+    "optionD": "Podのボリューム名",
+    "explanation": "デフォルトでは投影するConfigMapの各キーが同名のファイルになります。itemsを明示すればキーを選び、別のパスを指定できます。"
+  },
+  "KCNA-FUN-074": {
+    "question": "ConfigMapのキーと値の組をまとめてコンテナ環境変数として取り込むフィールドはどれですか。",
+    "optionA": "valueFrom",
+    "optionB": "envFrom",
+    "optionC": "volumeMounts",
+    "optionD": "command",
+    "explanation": "envFromとconfigMapRefを組み合わせてConfigMapのエントリを取り込みます。個別のenvエントリでvalueFromを使えば1つのキーを選べます。"
+  },
+  "KCNA-FUN-075": {
+    "question": "Podが名前を指定してConfigMapを直接マウントします。そのConfigMapはどこに必要ですか。",
+    "optionA": "同じワーカーのディスク上",
+    "optionB": "default名前空間",
+    "optionC": "同じ名前空間",
+    "optionD": "コンテナイメージ内",
+    "explanation": "通常のPod仕様から参照するConfigMapはPodと同じ名前空間に必要です。APIを使うアプリコードなら適切な認可のもと別のアクセス方法を使えます。"
+  },
+  "KCNA-FUN-076": {
+    "question": "現在の名前空間のServiceオブジェクトを一覧表示するコマンドはどれですか。",
+    "optionA": "kubectl explain services",
+    "optionB": "kubectl api-resources",
+    "optionC": "kubectl config view",
+    "optionD": "kubectl get services",
+    "explanation": "kubectl getはリソースのインスタンスを一覧表示します。explainはスキーマを説明し、api-resourcesは対応するリソースの種類を列挙します。"
+  },
+  "KCNA-FUN-077": {
+    "question": "Podマニフェストのフィールドの説明を表示するコマンドはどれですか。",
+    "optionA": "kubectl explain pods",
+    "optionB": "kubectl describe pods",
+    "optionC": "kubectl get pods",
+    "optionD": "kubectl logs pod-name",
+    "explanation": "kubectl explainはリソースのフィールドの説明を表示します。describeとgetは実際のリソースインスタンスを調べます。"
+  },
+  "KCNA-FUN-078": {
+    "question": "service.yamlに保存した望ましいリソース構成を送信するコマンドはどれですか。",
+    "optionA": "kubectl diff -f service.yaml",
+    "optionB": "kubectl apply -f service.yaml",
+    "optionC": "kubectl get -f service.yaml",
+    "optionD": "kubectl describe -f service.yaml",
+    "explanation": "kubectl applyはリソースの作成や更新のためマニフェストの構成を送信します。diffは適用せずに差分を表示します。"
+  },
+  "KCNA-FUN-079": {
+    "question": "変更を適用せずdeployment.yamlとクラスターの差分を確認するコマンドはどれですか。",
+    "optionA": "kubectl apply -f deployment.yaml",
+    "optionB": "kubectl create -f deployment.yaml",
+    "optionC": "kubectl diff -f deployment.yaml",
+    "optionD": "kubectl replace -f deployment.yaml",
+    "explanation": "kubectl diffは稼働中のリソースとマニフェスト適用後に想定される状態を比較します。他の操作ではリソースが作成・変更されることがあります。"
+  },
+  "KCNA-FUN-080": {
+    "question": "サポートされるAPIリソースの種類と名前空間に属するかどうかを一覧表示するコマンドはどれですか。",
+    "optionA": "kubectl get namespaces",
+    "optionB": "kubectl config get-contexts",
+    "optionC": "kubectl version",
+    "optionD": "kubectl api-resources",
+    "explanation": "api-resourcesはリソースの種類、APIグループ、スコープ情報を表示します。名前空間の一覧は利用可能な種類ではなく1種類のインスタンスを示します。"
+  },
+  "KCNA-FUN-081": {
+    "question": "通常のkubectl get podsの表に配置先ノードを追加する出力オプションはどれですか。",
+    "optionA": "-o wide",
+    "optionB": "--watch",
+    "optionC": "--show-kind",
+    "optionD": "--no-headers",
+    "explanation": "wide出力はPodの配置先ノードなど詳細を表に加えます。watchは変化を監視し、他のフラグは別の表示項目を変えます。"
+  },
+  "KCNA-FUN-082": {
+    "question": "観測した使用率やカスタム指標に応じてワークロードのレプリカ数を調整するコントローラーはどれですか。",
+    "optionA": "VerticalPodAutoscaler",
+    "optionB": "HorizontalPodAutoscaler",
+    "optionC": "Cluster Autoscaler",
+    "optionD": "ResourceQuotaコントローラー",
+    "explanation": "HorizontalPodAutoscalerは指標に基づきスケーリング可能なワークロードの希望レプリカ数を調整します。Podごとのリソース量やクラスターノード数の変更は別のスケーリング要件に応えます。"
+  },
+  "KCNA-FUN-083": {
+    "question": "レプリカ構成のアプリで同時に発生する自発的な中断を制限するオブジェクトはどれですか。",
+    "optionA": "ResourceQuota",
+    "optionB": "PriorityClass",
+    "optionC": "PodDisruptionBudget",
+    "optionD": "NetworkPolicy",
+    "explanation": "PodDisruptionBudgetは予算を尊重する自発的な退避で利用不能になるレプリカ数を制限します。意図しないインフラ障害は防げません。"
+  },
+  "KCNA-FUN-084": {
+    "question": "保守の準備としてノードから対象のアプリPodを退避させる操作はどれですか。",
+    "optionA": "kubectl cordon",
+    "optionB": "kubectl uncordon",
+    "optionC": "kubectl describe node",
+    "optionD": "kubectl drain",
+    "explanation": "drainはノードを使用対象から外し、適用される中断予算を守ってワークロードの退避を試みます。cordonだけなら通常の新規スケジューリングを防ぎますが既存ワークロードは退避させません。"
+  },
+  "KCNA-FUN-085": {
+    "question": "Linuxで通常のPod終了処理中、猶予期間が過ぎた後の残存プロセスに対して何が使われますか。",
+    "optionA": "KILLシグナル",
+    "optionB": "TERMシグナル",
+    "optionC": "Readinessプローブ",
+    "optionD": "コンテナのチェックポイント",
+    "explanation": "通常の正常終了処理ではランタイムがまずTERMを送って後処理の時間を与えます。猶予期間後も残るプロセスはKILLで強制停止されます。"
+  },
+  "KCNA-FUN-086": {
+    "question": "必要なPodの正常実行回数を指定するJob設定はどれですか。",
+    "optionA": "parallelism",
+    "optionB": "completions",
+    "optionC": "backoffLimit",
+    "optionD": "activeDeadlineSeconds",
+    "explanation": "完了数が固定のJobでcompletionsは必要な成功回数を設定します。parallelismは同時実行数を制限します。"
+  },
+  "KCNA-FUN-087": {
+    "question": "CronJobコントローラーがある予定時刻のJobを作成するときに起こり得る動作はどれですか。",
+    "optionA": "全ノードで必ず1つずつJobが動く",
+    "optionB": "初回の予定だけJobを作成する",
+    "optionC": "複数のJobが作成される",
+    "optionD": "レプリカごとに1つJobを作る",
+    "explanation": "CronJobのスケジューリングは厳密ではなく同じ予定時刻のJobが重複する場合があります。正確に1回の呼び出しに依存せず処理を冪等にします。"
+  },
+  "KCNA-FUN-088": {
+    "question": "Deploymentは存在しますが、そのPodが名前空間のクォータを超えます。コントロールプレーンが拒否できる操作はどれですか。",
+    "optionA": "既存Podの状態の読み取り",
+    "optionB": "稼働中のPodへの通信",
+    "optionC": "許可済みPodの配置",
+    "optionD": "新しいPodの作成",
+    "explanation": "ワークロードコントローラー自体は作成できても、作ろうとするPodがクォータ違反になる場合があります。Podのアドミッション失敗はワークロードの状態とイベントで調べます。"
+  },
+  "KCNA-ORC-001": {
+    "question": "選択されたアプリPodへのアクセス用に内部仮想IPを提供するデフォルトのServiceタイプはどれですか。",
+    "optionA": "ClusterIP",
+    "optionB": "ExternalName",
+    "optionC": "LoadBalancer",
+    "optionD": "NodePort",
+    "explanation": "デフォルトのClusterIPはクラスター内部のIPを割り当てます。NodePortとLoadBalancerは追加の公開手段を提供し、ExternalNameはDNSの別名を提供します。"
+  },
+  "KCNA-ORC-002": {
+    "question": "アプリ利用者の永続ストレージ要求を表すKubernetesオブジェクトはどれですか。",
+    "optionA": "PersistentVolume",
+    "optionB": "PersistentVolumeClaim",
+    "optionC": "StorageClass",
+    "optionD": "VolumeAttachment",
+    "explanation": "PersistentVolumeClaimは容量やアクセス要件を含むストレージを要求します。PersistentVolumeは利用可能なストレージを表し、StorageClassはプロビジョニングの特性を記述します。"
+  },
+  "KCNA-ORC-003": {
+    "question": "Serviceがデフォルト設定のときReadinessプローブの失敗でPodが準備未完了になるとどうなりますか。",
+    "optionA": "コンテナの再起動",
+    "optionB": "Podオブジェクトの削除",
+    "optionC": "準備完了エンドポイントからの除外",
+    "optionD": "新しいノードへの再割り当て",
+    "explanation": "ReadinessはPodが通常のServiceトラフィックを受信するかを制御します。準備未完了になると準備完了エンドポイントから外れますが、それだけで再起動、削除、再スケジュールはされません。"
+  },
+  "KCNA-ORC-004": {
+    "question": "既存のRoleをその名前空間内でユーザーに付与するRBACオブジェクトはどれですか。",
+    "optionA": "ServiceAccount",
+    "optionB": "ClusterRole",
+    "optionC": "ClusterRoleBinding",
+    "optionD": "RoleBinding",
+    "explanation": "RoleBindingは名前空間内で主体とRoleを結びます。ClusterRoleは権限を定義し、ServiceAccountはIDを提供し、ClusterRoleBindingはクラスター全体でClusterRoleを付与します。"
+  },
+  "KCNA-ORC-005": {
+    "question": "クラスターはNetworkPolicyオブジェクトを受け付けますが通信が制限されません。確認する実装はどれですか。",
+    "optionA": "クラスターのネットワークプラグイン",
+    "optionB": "Serviceルーティングプロキシ",
+    "optionC": "クラスターのDNSサーバー",
+    "optionD": "HTTP Ingressコントローラー",
+    "explanation": "NetworkPolicyの適用には対応ネットワークプラグインが必要です。DNS解決、Serviceルーティング、HTTP受信処理は別のネットワーク機能です。"
+  },
+  "KCNA-ORC-006": {
+    "question": "ExternalName Serviceは設定された外部ホスト名にクライアントをどう誘導しますか。",
+    "optionA": "HTTPリダイレクト",
+    "optionB": "DNSのCNAME応答",
+    "optionC": "NodePort転送",
+    "optionD": "ロードバランサー登録",
+    "explanation": "ExternalNameはDNSを介してService名を別のホスト名に対応付けます。このタイプではKubernetesはプロキシ処理やパケット転送を設定しません。"
+  },
+  "KCNA-ORC-007": {
+    "question": "バックエンドPodの入れ替え中もクライアントに安定したアプリのエンドポイントを提供するものはどれですか。",
+    "optionA": "Kubernetes Service",
+    "optionB": "個々のPodのIP",
+    "optionC": "コンテナイメージタグ",
+    "optionD": "ReplicaSetのリビジョン",
+    "explanation": "ServiceはバックエンドPodが変わっても安定したアクセス手段を提供します。一時的なPodアドレスに直接依存するとクライアントはそのインスタンスに縛られます。"
+  },
+  "KCNA-ORC-008": {
+    "question": "Serviceがポート443で受け付け、8443で待ち受けるコンテナに転送します。targetPortはどれですか。",
+    "optionA": "443",
+    "optionB": "8443",
+    "optionC": "8080",
+    "optionD": "80",
+    "explanation": "targetPortは選択されたPodが使うバックエンドポートを示します。Serviceのポートはクライアントに公開するもので、両者が一致する必要はありません。"
+  },
+  "KCNA-ORC-009": {
+    "question": "ノードのIPアドレス上の固定ポートでアプリを公開するServiceタイプはどれですか。",
+    "optionA": "ClusterIP",
+    "optionB": "ExternalName",
+    "optionC": "NodePort",
+    "optionD": "Headless Service",
+    "explanation": "NodePortは割り当てられた固定ポートを使い、ノードのアドレスでServiceを利用可能にします。ClusterIP単独では内部仮想IPを提供します。"
+  },
+  "KCNA-ORC-010": {
+    "question": "デフォルトのLoadBalancer Serviceの外部アドレスとともに通常用意される内部エンドポイントはどれですか。",
+    "optionA": "クラスターIPのみでノードポートなし",
+    "optionB": "ノードポートのみでクラスターIPなし",
+    "optionC": "クラスターIPもノードポートもなし",
+    "optionD": "クラスターIPとノードポート",
+    "explanation": "LoadBalancer Serviceは通常NodePortの動作を基にし、クラスターIPも保持します。一部の実装はPodに直接ルーティングでき、ノードポートの割り当てを明示的に無効化できます。"
+  },
+  "KCNA-ORC-011": {
+    "question": "セレクター付きヘッドレスServiceでPodが準備完了のとき、DNSアドレスレコードは何を示しますか。",
+    "optionA": "バックエンドPodのアドレス",
+    "optionB": "割り当てられた単一のクラスターIP",
+    "optionC": "APIサーバーのアドレス",
+    "optionD": "レジストリミラーのアドレス",
+    "explanation": "ヘッドレスServiceにクラスターIPは割り当てられません。選択された準備完了PodのバックエンドアドレスをDNSレコードで公開し、クライアントが接続先を選べます。"
+  },
+  "KCNA-ORC-012": {
+    "question": "別の名前空間からbilling名前空間のService invoicesを指定する短いDNS名はどれですか。",
+    "optionA": "billing.invoices",
+    "optionB": "invoices.billing",
+    "optionC": "invoices.default",
+    "optionD": "billing.svc",
+    "explanation": "service.namespace形式は宛先の名前空間を含みます。修飾しないService名は通常、要求元Pod自身の名前空間で検索されます。"
+  },
+  "KCNA-ORC-013": {
+    "question": "Serviceへの受信HTTP通信のホスト名とパスのルールを表すリソースはどれですか。",
+    "optionA": "NetworkPolicy",
+    "optionB": "EndpointSlice",
+    "optionC": "Ingress",
+    "optionD": "ExternalName Service",
+    "explanation": "IngressはバックエンドServiceへのHTTPまたはHTTPSルーティングルールを定義します。NetworkPolicyは許可する通信を制御し、Webのホスト名やパスによる振り分けは行いません。"
+  },
+  "KCNA-ORC-014": {
+    "question": "外部HTTPリクエストをServiceへ振り分けるホスト名とパスのルールを実装するのはどれですか。",
+    "optionA": "kube-proxy",
+    "optionB": "CoreDNS",
+    "optionC": "kubelet",
+    "optionD": "Ingressコントローラー",
+    "explanation": "Ingressコントローラーはホスト名とパスによるWebルーティングルールを実装します。Serviceのプロキシ、名前解決、ノード上のコンテナ管理は別の役割です。"
+  },
+  "KCNA-ORC-015": {
+    "question": "同じPodを選択する複数のNetworkPolicyの通信許可はどう組み合わされますか。",
+    "optionA": "許可された接続の和集合",
+    "optionB": "最初に一致するルールが優先",
+    "optionC": "最後に作成されたポリシーが優先",
+    "optionD": "全許可の共通部分",
+    "explanation": "NetworkPolicyの許可は加算的に組み合わされます。ある方向に適用されるポリシーが許可する接続の和集合は評価順で変わりません。"
+  },
+  "KCNA-ORC-016": {
+    "question": "ポリシーで隔離された2つのPod間で送信元から受信先へ接続するには、どの方向で許可が必要ですか。",
+    "optionA": "送信元の受信と受信先の送信",
+    "optionB": "送信元の送信と受信先の受信",
+    "optionC": "送信元の受信と送信",
+    "optionD": "受信先の受信と送信",
+    "explanation": "送信元のegressポリシーと宛先のingressポリシーが接続を許可する必要があります。適用対象の片側だけの許可では足りません。"
+  },
+  "KCNA-ORC-017": {
+    "question": "NetworkPolicyの1つのピアにnamespaceSelectorのteam=blueとpodSelectorのrole=clientを指定します。一致するPodはどれですか。",
+    "optionA": "blueチームの名前空間の全Pod",
+    "optionB": "任意の名前空間のクライアントPod",
+    "optionC": "blueチームの名前空間のクライアントPod",
+    "optionD": "ポリシーと同じ名前空間のクライアントPod",
+    "explanation": "同じピア項目のセレクターは共通部分を選ぶため、名前空間とPodの両方のラベルが一致する必要があります。別々のピア項目ならいずれかに一致する送信元を許可します。"
+  },
+  "KCNA-ORC-018": {
+    "question": "Podを選択する受信用NetworkPolicyがありません。NetworkPolicyだけで受信通信にかかる制限はどれですか。",
+    "optionA": "同じ名前空間のみ",
+    "optionB": "TCP接続のみ",
+    "optionC": "DNS通信のみ",
+    "optionD": "受信方向の隔離なし",
+    "explanation": "その方向について適用されるポリシーに選択されない限りPodの受信は隔離されません。他のネットワーク制御による制限はあり得ます。"
+  },
+  "KCNA-ORC-019": {
+    "question": "NetworkPolicyのピアで許可アドレス範囲をCIDR表記で示すフィールドはどれですか。",
+    "optionA": "ipBlock",
+    "optionB": "podSelector",
+    "optionC": "namespaceSelector",
+    "optionD": "policyTypes",
+    "explanation": "ipBlockはIP範囲を指定し、除外範囲も含められます。セレクターはラベルでKubernetesオブジェクトを識別します。"
+  },
+  "KCNA-ORC-020": {
+    "question": "新しいPodがスケジュールされない原因を示す最近のイベントが含まれるkubectlの出力はどれですか。",
+    "optionA": "logs",
+    "optionB": "describe pod",
+    "optionC": "top pod",
+    "optionD": "get deployment",
+    "explanation": "describe podには配置失敗の理由を示すFailedSchedulingなどのイベントが含まれます。アプリログとリソース指標は別の診断目的に使います。"
+  },
+  "KCNA-ORC-021": {
+    "question": "ServiceのIPでは接続できますが完全修飾名では失敗します。クラスターの名前解決を提供するのはどれですか。",
+    "optionA": "kube-proxy",
+    "optionB": "kube-scheduler",
+    "optionC": "CoreDNS",
+    "optionD": "kubelet",
+    "explanation": "通常CoreDNSが担うクラスターDNSサービスがService名を解決します。ServiceのIPで接続できても名前解決の正常動作は確認できません。"
+  },
+  "KCNA-ORC-022": {
+    "question": "Kubernetesのコンテナネットワーク実装に使うプラグインインターフェースはどれですか。",
+    "optionA": "CSI",
+    "optionB": "CRI",
+    "optionC": "コンテナイメージ形式",
+    "optionD": "CNI",
+    "explanation": "Container Network Interfaceプラグインがクラスターネットワークモデルを実装します。CSIはストレージ用で、CRIはkubeletとコンテナランタイムをつなぎます。"
+  },
+  "KCNA-ORC-023": {
+    "question": "バインド済みPersistentVolumeを使うPodが置き換わるとボリュームはどうなりますか。",
+    "optionA": "独立したライフサイクルを維持する",
+    "optionB": "Podとともに削除される",
+    "optionC": "要求が自動解除される",
+    "optionD": "Podイメージから再作成される",
+    "explanation": "PersistentVolumeのライフサイクルは個別のPodから独立しています。利用Podの置き換えだけでボリュームが削除されたり要求が解除されたりはしません。"
+  },
+  "KCNA-ORC-024": {
+    "question": "Pod削除時に消えてよい作業用ファイルに適したボリュームはどれですか。",
+    "optionA": "PersistentVolumeClaim",
+    "optionB": "emptyDir",
+    "optionC": "NFS共有",
+    "optionD": "読み取り専用ConfigMap",
+    "explanation": "emptyDirはPodの存続期間中の作業領域を提供します。同じPod内のコンテナ再起動では残り、Podがノードから取り除かれると消えます。"
+  },
+  "KCNA-ORC-025": {
+    "question": "同じPod内でコンテナを再起動します。emptyDirのファイルはどうなりますか。",
+    "optionA": "空のディレクトリに戻る",
+    "optionB": "イメージ内の状態に戻る",
+    "optionC": "既存の内容を引き続き使える",
+    "optionD": "最新スナップショットから復元される",
+    "explanation": "emptyDirデータは同じPod内のコンテナ再起動後も残ります。この一時領域が消えるのはPodがノードから取り除かれたときです。"
+  },
+  "KCNA-ORC-026": {
+    "question": "2つのコンテナが異なるファイルシステムパスでPodのボリュームを共有します。パスはどこで設定しますか。",
+    "optionA": "Podのvolumes宣言",
+    "optionB": "要求のvolumeNameフィールド",
+    "optionC": "StorageClassのパラメーター",
+    "optionD": "各コンテナのvolumeMounts",
+    "explanation": "Podがボリュームを宣言し、各コンテナが自身のvolumeMountsを定義します。コンテナのパスは要求やストレージクラスには設定しません。"
+  },
+  "KCNA-ORC-027": {
+    "question": "性能やバックアップポリシーなど管理者が提供するストレージの特性を記述するリソースはどれですか。",
+    "optionA": "StorageClass",
+    "optionB": "PersistentVolumeClaim",
+    "optionC": "ResourceQuota",
+    "optionD": "VolumeAttachment",
+    "explanation": "StorageClassはプロビジョナーやパラメーターを含め、管理者が提供するストレージの種類を記述します。要求はストレージの利用を求めるもので、提供内容を定義しません。"
+  },
+  "KCNA-ORC-028": {
+    "question": "新規PersistentVolumeClaimに対する動的プロビジョニングの特徴はどれですか。",
+    "optionA": "管理者がバインド用のボリュームを事前作成する",
+    "optionB": "プロビジョナーが要求に応じてストレージを作成する",
+    "optionC": "kubeletがPod内の一時領域で代用する",
+    "optionD": "ユーザーが合うスナップショットを手動復元する",
+    "explanation": "動的プロビジョニングは適切なStorageClassを使い要求に応じてストレージを作成します。管理者が用意したボリュームのバインドは静的プロビジョニングです。"
+  },
+  "KCNA-ORC-029": {
+    "question": "PersistentVolumeClaimとPersistentVolumeのバインド関係はどれですか。",
+    "optionA": "1つの要求に複数ボリューム",
+    "optionB": "複数の要求に1ボリューム",
+    "optionC": "排他的な1対1の対応",
+    "optionD": "コンテナ再起動ごとに1つ",
+    "explanation": "バインド済みの要求とボリュームは1対1です。アクセスモードや複数Podによる要求の利用で、1ボリュームに複数の要求が結び付くわけではありません。"
+  },
+  "KCNA-ORC-030": {
+    "question": "一致するボリュームがなく動的プロビジョニングも使えません。新規ストレージ要求はどうなりますか。",
+    "optionA": "より小さな任意のボリュームにバインド",
+    "optionB": "emptyDirボリュームになる",
+    "optionC": "ノードのルートファイルシステムを使う",
+    "optionD": "未バインドのまま",
+    "explanation": "適切なボリュームが利用可能になるまで要求は未バインドのままです。Kubernetesが小さいストレージや無関係なストレージを無断で代用することはありません。"
+  },
+  "KCNA-ORC-031": {
+    "question": "回収ポリシーRetainでバインド済みの要求を削除しました。ボリュームはどうなりますか。",
+    "optionA": "データを保持してReleased",
+    "optionB": "データを保持してAvailable",
+    "optionC": "データを消去してReleased",
+    "optionD": "基盤ストレージとともに削除",
+    "explanation": "Retainは手動で回収できるよう解放済みのボリュームとデータを残します。別の要求用に自動でAvailableにはなりません。"
+  },
+  "KCNA-ORC-032": {
+    "question": "複数ノードからボリュームを読み書き可能でマウントできるアクセスモードはどれですか。",
+    "optionA": "ReadWriteOnce",
+    "optionB": "ReadWriteMany",
+    "optionC": "ReadOnlyMany",
+    "optionD": "ReadWriteOncePod",
+    "explanation": "ストレージが対応していればReadWriteManyで複数ノードから読み書き可能にマウントできます。ReadWriteOnceは単一ノードに制限し、必ずしも単一Podに限定しません。"
+  },
+  "KCNA-ORC-033": {
+    "question": "外部ストレージドライバーでボリュームをKubernetesに統合するインターフェースはどれですか。",
+    "optionA": "CNI",
+    "optionB": "CRI",
+    "optionC": "CSI",
+    "optionD": "DNS",
+    "explanation": "Container Storage Interfaceは外部ストレージドライバーとの統合を可能にします。他はネットワーク、ランタイム、名前解決用です。"
+  },
+  "KCNA-ORC-034": {
+    "question": "即時バインドでは見落とし得る要素のうちWaitForFirstConsumerが考慮できるものはどれですか。",
+    "optionA": "要求したストレージ容量",
+    "optionB": "要求したアクセスモード",
+    "optionC": "選択クラスの回収ポリシー",
+    "optionD": "利用するPodの配置制約",
+    "explanation": "遅延バインドではプロビジョニングやボリューム選択時に利用Podのスケジューリング要件とストレージトポロジーを考慮できます。容量とアクセスモードの照合は即時バインドでも行います。"
+  },
+  "KCNA-ORC-035": {
+    "question": "実行中のPodが参照する要求がTerminatingのままです。削除を遅らせる原因はどれですか。",
+    "optionA": "使用中ストレージ保護のファイナライザー",
+    "optionB": "ボリュームのRetain回収ポリシー",
+    "optionC": "Pod再起動ポリシー",
+    "optionD": "ReadWriteOnceアクセスモード",
+    "explanation": "PVC保護ファイナライザーは既存Podが要求を使用中は削除を延期します。回収ポリシーは解放後のボリュームを扱い、再起動ポリシーやアクセスモードは目的が異なります。"
+  },
+  "KCNA-ORC-036": {
+    "question": "hostPathボリュームはコンテナ内に何を公開しますか。",
+    "optionA": "別Podのイメージ内のパス",
+    "optionB": "ワーカーノード上のパス",
+    "optionC": "APIサーバー内のディレクトリ",
+    "optionD": "レジストリのメタデータのファイル",
+    "explanation": "hostPathはノードのファイルシステムのファイルやディレクトリをマウントします。ノードに依存するため、移植可能な共有ストレージとみなさず慎重に使います。"
+  },
+  "KCNA-ORC-037": {
+    "question": "コンテナ内のファイルでmetadata.labelsを公開するdownward APIのソースはどれですか。",
+    "optionA": "resourceFieldRef",
+    "optionB": "configMapKeyRef",
+    "optionC": "fieldRef",
+    "optionD": "secretKeyRef",
+    "explanation": "downward APIのfieldRefはラベルなどのPodメタデータをファイル用に選択できます。resourceFieldRefはコンテナリソースを対象とし、ConfigMapやSecretの参照は他のオブジェクトを読みます。"
+  },
+  "KCNA-ORC-038": {
+    "question": "機密性のある認証情報をアプリイメージから分離して提供するためのリソースはどれですか。",
+    "optionA": "ConfigMap",
+    "optionB": "ServiceAccountのラベル",
+    "optionC": "Podのアノテーション",
+    "optionD": "Secret",
+    "explanation": "Secretは認証情報などの機密値用です。適切なアクセス制御やストレージ保護も必要で、リソース名だけで暗号化が保証されるわけではありません。"
+  },
+  "KCNA-ORC-039": {
+    "question": "ネットワーク転送時だけでなくクラスターのデータストア内でSecretの内容を保護する対策はどれですか。",
+    "optionA": "保存時の暗号化",
+    "optionB": "API通信のTLSのみ",
+    "optionC": "Base64表現",
+    "optionD": "プライベートなServiceアドレス",
+    "explanation": "データストア内のSecretの保護には保存時の暗号化を有効にする必要があります。転送時の暗号化はデータのライフサイクルの別の段階を保護します。"
+  },
+  "KCNA-ORC-040": {
+    "question": "Secret値のbase64エンコードだけではどんな保護が得られますか。",
+    "optionA": "秘密鍵が必要な暗号化",
+    "optionB": "表現形式の変換のみで機密性はない",
+    "optionC": "送信ユーザーの検証",
+    "optionD": "選択したPodへの認可",
+    "explanation": "Base64は秘密鍵なしでデコードできる符号化です。暗号化ではなく、アクセス制御や保存時の暗号化の代わりにはなりません。"
+  },
+  "KCNA-ORC-041": {
+    "question": "クライアントにJobの変更通知を継続的に受け取ることを許可するRBACの動詞はどれですか。",
+    "optionA": "get",
+    "optionB": "list",
+    "optionC": "watch",
+    "optionD": "proxy",
+    "explanation": "watchはリソースの変更追跡を許可します。getは個別オブジェクト、listは集合を取得しますが、それぞれ単独ではwatchストリームを許可しません。"
+  },
+  "KCNA-ORC-042": {
+    "question": "通常、人間の運用担当者ではなくアプリのワークロードに割り当てるKubernetesのIDはどれですか。",
+    "optionA": "ユーザーグループ",
+    "optionB": "ノードラベル",
+    "optionC": "RoleBinding",
+    "optionD": "ServiceAccount",
+    "explanation": "ServiceAccountはワークロードやコンポーネントが使う非人間用のIDです。RoleBindingは主体に権限を付与しますが、それ自体はIDではありません。"
+  },
+  "KCNA-ORC-043": {
+    "question": "PodがserviceAccountNameを省略しました。通常割り当てられるアカウントはどれですか。",
+    "optionA": "その名前空間のdefaultアカウント",
+    "optionB": "クラスター管理者アカウント",
+    "optionC": "ノードの個人ユーザーアカウント",
+    "optionD": "イメージ公開者のアカウント",
+    "explanation": "各名前空間にdefaultのServiceAccountがあり、Podが別のものを選ばない場合に使われます。この割り当てで広範な管理権限が与えられるわけではありません。"
+  },
+  "KCNA-ORC-044": {
+    "question": "Kubernetes RBACは複数の適用ロールから付与された権限をどう組み合わせますか。",
+    "optionA": "最新ロールだけを使う",
+    "optionB": "拒否ルールなしで加算する",
+    "optionC": "最小の権限集合を使う",
+    "optionD": "明示的な拒否を優先する",
+    "explanation": "Kubernetes RBACの権限は加算式で拒否ルールを含みません。追加の付与で他の適用対象の権限が取り消されることはありません。"
+  },
+  "KCNA-ORC-045": {
+    "question": "クラスターをスコープとするNodeオブジェクトの読み取り権限を定義できるRBACリソースはどれですか。",
+    "optionA": "Role",
+    "optionB": "ServiceAccount",
+    "optionC": "ClusterRole",
+    "optionD": "RoleBinding",
+    "explanation": "ClusterRoleはNodeなどクラスターをスコープとするリソースの権限を定義できます。Roleは1つの名前空間内の権限を定義します。"
+  },
+  "KCNA-ORC-046": {
+    "question": "RoleBindingのsubjectsリストは何を示しますか。",
+    "optionA": "許可対象のリソース名と動詞",
+    "optionB": "選択されたノードとイメージバージョン",
+    "optionC": "許可されたネットワークポートとピア",
+    "optionD": "ユーザー、グループ、サービスアカウント",
+    "explanation": "subjectsは参照先ロールの権限を受ける主体を示します。許可された操作を記述するルールはロールに含まれます。"
+  },
+  "KCNA-ORC-047": {
+    "question": "識別されたユーザーに要求した操作を許可するか決めるAPIアクセスの段階はどれですか。",
+    "optionA": "認可",
+    "optionB": "認証",
+    "optionC": "シリアライズ",
+    "optionD": "サービスディスカバリー",
+    "explanation": "認証はIDを確認し、認可はそのIDに要求した操作が許されるかを確認します。別々の判断です。"
+  },
+  "KCNA-ORC-048": {
+    "question": "オブジェクトのデフォルト値を設定したり認可済みの作成要求を拒否したりできるAPIの仕組みはどれですか。",
+    "optionA": "クライアント認証",
+    "optionB": "アドミッション制御",
+    "optionC": "DNS解決",
+    "optionD": "レプリカのスケジューリング",
+    "explanation": "アドミッションコントローラーは認証・認可後にオブジェクトの内容を検査し、デフォルト値の設定や対象の変更要求の拒否ができます。通常の読み取り要求には作用しません。"
+  },
+  "KCNA-ORC-049": {
+    "question": "Kubernetes APIに削除要求を送った人を記録する証跡はどれですか。",
+    "optionA": "Podのアプリログ",
+    "optionB": "クラスターイベントストリーム",
+    "optionC": "API監査ログ",
+    "optionD": "ノードのリソース指標",
+    "explanation": "Kubernetesの監査はユーザーやコンポーネントのAPI操作を記録します。アプリログ、ライフサイクルイベント、リソース測定値はAPI要求の監査証跡の代用にはなりません。"
+  },
+  "KCNA-ORC-050": {
+    "question": "コンテナのOS上の権限やユーザーIDを制御する設定はどれですか。",
+    "optionA": "serviceAccountName",
+    "optionB": "imagePullPolicy",
+    "optionC": "schedulerName",
+    "optionD": "securityContext",
+    "explanation": "securityContextはPodやコンテナのプロセスとアクセス制御を設定します。ServiceAccountはKubernetes APIのIDに関わり、プロセスのOSユーザーとは別です。"
+  },
+  "KCNA-ORC-051": {
+    "question": "readOnlyRootFilesystemは既存の書き込み可能なemptyDirマウントにどう影響しますか。",
+    "optionA": "アクセスモードを変更しない",
+    "optionB": "読み取り専用で再マウントする",
+    "optionC": "アドミッション時にPodを拒否する",
+    "optionD": "初期化時だけ書き込みを許可する",
+    "explanation": "readOnlyRootFilesystemはコンテナのルートファイルシステムに適用されます。別途マウントされた書き込み可能なemptyDirは独自のアクセス設定を保持します。"
+  },
+  "KCNA-ORC-052": {
+    "question": "Pod Security Standardsで組み込みのセキュリティ強化制限が最も厳しいプロファイルはどれですか。",
+    "optionA": "Baseline",
+    "optionB": "Restricted",
+    "optionC": "Privileged",
+    "optionD": "Default",
+    "explanation": "RestrictedはPodのセキュリティ強化策に沿って厳しく制限します。Baselineはより緩やかで、Privilegedは意図的に制限を設けません。"
+  },
+  "KCNA-ORC-053": {
+    "question": "準備完了のPodにはapp=webがあり、Serviceはapp=apiを選択しています。どの変更でバックエンドを再検出できますか。",
+    "optionA": "Service名をwebにする",
+    "optionB": "Podのアノテーションをapp=apiにする",
+    "optionC": "Serviceセレクターをapp=webにする",
+    "optionD": "Serviceのポート名をwebにする",
+    "explanation": "ServiceセレクターはPodのラベルに一致させます。Service名、ポート名、Podのアノテーションはその代わりになりません。"
+  },
+  "KCNA-ORC-054": {
+    "question": "バックエンドアプリの応答確認でServiceの転送を経由しない接続はどれですか。",
+    "optionA": "ClusterIPのServiceポート",
+    "optionB": "ノードIPのNodePort",
+    "optionC": "ServiceのDNS名とServiceポート",
+    "optionD": "PodのIPとアプリのポート",
+    "explanation": "バックエンドPodのアプリポートに直接接続すればServiceの転送とは独立にアプリをテストできます。他の経路はServiceの動作に依存します。"
+  },
+  "KCNA-ORC-055": {
+    "question": "稼働中のプロセスが応答不能で再起動が必要なとき、復旧の契機にすべきプローブはどれですか。",
+    "optionA": "Livenessプローブ",
+    "optionB": "Readinessプローブ",
+    "optionC": "Startupプローブ",
+    "optionD": "ノードの準備完了条件",
+    "explanation": "Livenessプローブは失敗しきい値に達するとコンテナ再起動が必要な状態を検出します。Readinessは通信の受け入れ可否を制御し、それ自体では再起動しません。"
+  },
+  "KCNA-ORC-056": {
+    "question": "初期化が遅いアプリで他のヘルスプローブの開始を遅らせるにはどれを使いますか。",
+    "optionA": "Livenessプローブ",
+    "optionB": "Startupプローブ",
+    "optionC": "Readinessプローブ",
+    "optionD": "Serviceエンドポイントのチェック",
+    "explanation": "Startupプローブを設定すると初期化が成功するまでLivenessとReadinessは動きません。継続的な通信の受け入れ可否ではなく起動時間に対応する機能です。"
+  },
+  "KCNA-DEL-001": {
+    "question": "OpenGitOpsの原則ではソフトウェアエージェントは望ましい状態をどう取得しますか。",
+    "optionA": "CIがプッシュするコマンドを受信",
+    "optionB": "稼働中のオブジェクトから推定",
+    "optionC": "望ましい状態の宣言をプル",
+    "optionD": "運用担当者の指示を受領",
+    "explanation": "OpenGitOpsは望ましい状態の宣言の自動プルを定めます。宣言はバージョン管理され不変です。観測された実行状態は宣言に代えるのではなく宣言と比較します。"
+  },
+  "KCNA-DEL-002": {
+    "question": "エージェントが実行中のリソースを保存済みの宣言に繰り返し合わせることを表すOpenGitOpsの原則はどれですか。",
+    "optionA": "バージョン管理され不変である",
+    "optionB": "自動的にプルされる",
+    "optionC": "宣言的である",
+    "optionD": "継続的に調整される",
+    "explanation": "継続的な調整ではシステムを観測し望ましい状態の適用を試みます。宣言的な状態、バージョン管理された保存、自動プルは関連する別のGitOps原則です。"
+  },
+  "KCNA-DEL-003": {
+    "question": "コンテナ再起動後に以前のインスタンスの出力を取得するkubectl logsフラグはどれですか。",
+    "optionA": "--previous",
+    "optionB": "--follow",
+    "optionC": "--timestamps",
+    "optionD": "--since=1h",
+    "explanation": "--previous（短縮形-p）は直前に終了したインスタンスがあれば選択します。followは出力をストリーミングし、timestampsとsinceは表示や対象期間を変えます。"
+  },
+  "KCNA-DEL-004": {
+    "question": "継続的インテグレーションが通常、後続のデリバリープロセスに作業を引き渡すのはいつですか。",
+    "optionA": "ステージング環境へのデプロイ成功後",
+    "optionB": "本番承認後",
+    "optionC": "テスト済み成果物の生成後",
+    "optionD": "ソース変更のコミット後",
+    "explanation": "典型的なCIはデリバリーで使えるテスト済み成果物を生成して終わります。候補のデプロイや本番通信の切り替えは後のデリバリー段階です。"
+  },
+  "KCNA-DEL-005": {
+    "question": "開発者が共有リポジトリにコミットしました。継続的インテグレーションが通常次に行うことはどれですか。",
+    "optionA": "本番にリリースを昇格する",
+    "optionB": "稼働中のワークロードの状態を調整する",
+    "optionC": "新リリースに通信を切り替える",
+    "optionD": "自動チェックで統合を検証する",
+    "explanation": "CIでは新しい変更が正しく統合されることを確認し、自動品質チェックとテストを行います。本番昇格や状態調整はデリバリーや運用の別の役割です。"
+  },
+  "KCNA-DEL-006": {
+    "question": "チェックに合格したソフトウェア変更を個別の手動リリース判断なしで本番に自動リリースする手法はどれですか。",
+    "optionA": "継続的デプロイメント",
+    "optionB": "継続的インテグレーション",
+    "optionC": "手動リリース管理",
+    "optionD": "受け入れテストのみ",
+    "explanation": "継続的デプロイメントはデリバリーの自動化を本番まで広げます。継続的インテグレーションは候補を作成・検証しますが、本番リリース自体は必須ではありません。"
+  },
+  "KCNA-DEL-007": {
+    "question": "新しいアプリバージョンに送る本番トラフィックを徐々に増やすリリース戦略はどれですか。",
+    "optionA": "ブルーグリーン切り替え",
+    "optionB": "カナリアデプロイメント",
+    "optionC": "再作成デプロイメント",
+    "optionD": "インプレースのパッチ適用",
+    "explanation": "カナリアリリースでは本番通信の一部だけを新バージョンに流してから割合を増やします。広範囲に展開する前に動作を観察できます。"
+  },
+  "KCNA-DEL-008": {
+    "question": "用意した2つのアプリ環境のうち非稼働側を検証してから通信を切り替える戦略はどれですか。",
+    "optionA": "Podのローリング置換",
+    "optionB": "シャドートラフィックテスト",
+    "optionC": "ブルーグリーンデプロイメント",
+    "optionD": "インプレースでのバイナリ更新",
+    "explanation": "ブルーグリーン方式は稼働環境と待機環境を維持して本番通信を切り替えます。ローリングアップデートはワークロードのインスタンスを段階的に置き換えます。"
+  },
+  "KCNA-DEL-009": {
+    "question": "GitOpsエージェントが削除されたアプリのレプリカを復元します。保存する宣言には何を指定しますか。",
+    "optionA": "直近に測定した準備完了Pod数",
+    "optionB": "以前のPod作成イベントの順序",
+    "optionC": "現在のコントローラーの実行状態",
+    "optionD": "ワークロードの目標レプリカ数",
+    "explanation": "望ましい状態の宣言にはレプリカ数など目標の結果を記述します。観測値や実行履歴が示すのは起こったことであり、エージェントが維持すべき状態とは異なります。"
+  },
+  "KCNA-DEL-010": {
+    "question": "GitOpsの宣言でレプリカ数を3から5に変更しました。以前のバージョンはどうなりますか。",
+    "optionA": "変更せず保持される",
+    "optionB": "観測された数で書き換えられる",
+    "optionC": "調整成功後に削除される",
+    "optionD": "エージェントの次のポーリングで置き換わる",
+    "explanation": "OpenGitOpsでは望ましい状態の保存先に不変のバージョン履歴を保持する必要があります。新しい宣言を記録しても以前の版は書き換えたり破棄したりしません。"
+  },
+  "KCNA-DEL-011": {
+    "question": "Helmチャートとは何ですか。",
+    "optionA": "単一コンテナの実行中インスタンス",
+    "optionB": "関連するKubernetesリソースのパッケージ",
+    "optionC": "Podのリソース使用記録",
+    "optionD": "名前空間間のネットワーク経路",
+    "explanation": "チャートは関連するKubernetesリソースを記述するファイル群です。単純なワークロードから大きなアプリスタックまでまとめられます。"
+  },
+  "KCNA-DEL-012": {
+    "question": "両ファイルでreplicasを定義しています。Helmインストール時に-f base.yaml -f prod.yamlを指定するとどの値が優先されますか。",
+    "optionA": "base.yamlの上書き値",
+    "optionB": "チャート同梱のデフォルト",
+    "optionC": "prod.yamlの上書き値",
+    "optionD": "インストールが拒否される",
+    "explanation": "複数の値ファイルを渡すと重複する値は一番右のファイルが優先されます。ここではprod.yamlがbase.yamlとチャートのデフォルトを上書きします。"
+  },
+  "KCNA-DEL-013": {
+    "question": "Helmリリースが表すものはどれですか。",
+    "optionA": "未インストールのパッケージアーカイブ",
+    "optionB": "コンテナイメージレイヤー",
+    "optionC": "Kubernetes APIグループ",
+    "optionD": "インストールされたチャートのインスタンス",
+    "explanation": "チャートをインストールすると固有の名前と構成を持つリリースが作成されます。同じチャートから複数のリリースを作れます。"
+  },
+  "KCNA-DEL-014": {
+    "question": "Helmアップグレード失敗後、helm rollbackで以前の状態を指定する識別子はどれですか。",
+    "optionA": "リリースのリビジョン番号",
+    "optionB": "チャートのアプリバージョン",
+    "optionC": "コンテナイメージのダイジェスト",
+    "optionD": "ソースリポジトリのコミット",
+    "explanation": "helm rollbackにはリリース名とリビジョン番号を指定します。以前のリリース構成を識別するのはリビジョンで、アプリバージョンやソースコミットとは異なります。"
+  },
+  "KCNA-DEL-015": {
+    "question": "既存リリースに新しいチャート設定を適用するHelm操作はどれですか。",
+    "optionA": "Search",
+    "optionB": "Upgrade",
+    "optionC": "Show",
+    "optionD": "Pull",
+    "explanation": "Helmのupgradeは指定したチャートと構成で既存リリースを更新します。search、show、pullはリリースを更新せずにチャート情報を調べたり取得したりします。"
+  },
+  "KCNA-DEL-016": {
+    "question": "Helmテンプレートと設定値を組み合わせて生成するものはどれですか。",
+    "optionA": "コンテナのファイルシステムレイヤー",
+    "optionB": "コンパイル済みアプリバイナリ",
+    "optionC": "Kubernetesマニフェスト",
+    "optionD": "クラスター監査イベント",
+    "explanation": "Helmは値を用いてチャートテンプレートからKubernetesマニフェストを生成します。このパッケージングとアプリのコンテナイメージのビルドは別の処理です。"
+  },
+  "KCNA-DEL-017": {
+    "question": "Deploymentの更新が完了したか監視するコマンドはどれですか。",
+    "optionA": "kubectl rollout restart",
+    "optionB": "kubectl rollout history",
+    "optionC": "kubectl scale",
+    "optionD": "kubectl rollout status",
+    "explanation": "rollout statusは完了までの進捗を監視します。historyはリビジョンを表示し、restartは再起動のロールアウトを開始し、scaleはレプリカ数を変えます。"
+  },
+  "KCNA-DEL-018": {
+    "question": "Kubernetes Deploymentのロールバックが保持されたリビジョンから復元するものはどれですか。",
+    "optionA": "以前のPodテンプレート",
+    "optionB": "以前のデータベースの内容",
+    "optionC": "以前のノードファイルシステム",
+    "optionD": "以前のAPIサーバーバージョン",
+    "explanation": "Deploymentのロールバックは以前のPodテンプレートのリビジョンを復元します。アプリデータの変更やインフラのアップグレードは元に戻しません。"
+  },
+  "KCNA-DEL-019": {
+    "question": "ライブラリ変更のため3つのサービスを一緒に再デプロイしなければなりません。欠けている設計特性はどれですか。",
+    "optionA": "インフラの不変性",
+    "optionB": "疎結合",
+    "optionC": "実行時の可観測性",
+    "optionD": "水平方向の伸縮性",
+    "explanation": "疎結合ならコンポーネントを独立して開発・デプロイできます。協調したデプロイを強制する依存関係は各サービスのリリースを結び付けます。"
+  },
+  "KCNA-DEL-020": {
+    "question": "Recreate方式のDeployment更新で置き換え用Podを作成できる最初の時点はいつですか。",
+    "optionA": "旧Podが準備未完了になった後",
+    "optionB": "最初の旧Podが終了した後",
+    "optionC": "すべての旧Podが終了した後",
+    "optionD": "終了シグナルの送信後",
+    "explanation": "Recreate方式ではKubernetesは旧リビジョンのPodがすべて取り除かれてから新リビジョンを作ります。準備未完了になったり1台だけ終了したりしても条件を満たしません。"
+  },
+  "KCNA-DEL-021": {
+    "question": "DeploymentのローリングアップデートでmaxSurgeが制御する上限はどれですか。",
+    "optionA": "置き換え中に利用不能なPod数",
+    "optionB": "完了後に保持するリビジョン数",
+    "optionC": "Pod終了に許される秒数",
+    "optionD": "希望数を超えて追加できるPod数",
+    "explanation": "ローリングアップデート中に希望レプリカ数を超えて追加するPod数はmaxSurgeが制御します。利用不能なレプリカの許容数はmaxUnavailableが制御します。"
+  },
+  "KCNA-DEL-022": {
+    "question": "既存のアプリコンテナ内で調査コマンドを実行するkubectl操作はどれですか。",
+    "optionA": "exec",
+    "optionB": "attach",
+    "optionC": "logs",
+    "optionD": "describe",
+    "explanation": "execは実行中のコンテナ内でコマンドを開始します。attachは既存プロセスに接続し、logsとdescribeは出力やリソース情報を表示します。"
+  },
+  "KCNA-DEL-023": {
+    "question": "トラブルシューティング用にPodにつながる一時的なローカルポートを提供する操作はどれですか。",
+    "optionA": "kubectl expose",
+    "optionB": "kubectl port-forward",
+    "optionC": "kubectl proxy",
+    "optionD": "kubectl get endpointslices",
+    "explanation": "port-forwardはローカルポートを選択したPodのポートに接続します。恒久的な外部Serviceを作らず一時的にアクセスするのに役立ちます。"
+  },
+  "KCNA-DEL-024": {
+    "question": "単一コンテナのPodで現在のコンテナインスタンスの出力を取得するコマンドはどれですか。",
+    "optionA": "kubectl describe pod pod-name",
+    "optionB": "kubectl get pod pod-name",
+    "optionC": "kubectl logs pod-name",
+    "optionD": "kubectl top pod pod-name",
+    "explanation": "kubectl logsでコンテナの出力を取得します。リソースの説明、APIオブジェクト一覧、指標はアプリログ出力の代用になりません。"
+  },
+  "KCNA-DEL-025": {
+    "question": "Podにappとhelperのコンテナがあります。helperだけを選ぶlogsオプションはどれですか。",
+    "optionA": "--selector=helper",
+    "optionB": "--namespace=helper",
+    "optionC": "--context=helper",
+    "optionD": "-c helper",
+    "explanation": "コンテナオプション-cはPod内で指定した名前のコンテナを選びます。セレクター、名前空間、コンテキストは異なる範囲を指定します。"
+  },
+  "KCNA-DEL-026": {
+    "question": "既存Podに対話型デバッグコンテナを追加できるkubectl操作はどれですか。",
+    "optionA": "debug",
+    "optionB": "attach",
+    "optionC": "rollout",
+    "optionD": "explain",
+    "explanation": "kubectl debugは追加デバッグコンテナの利用を含め、既存Podでの対話型デバッグに対応します。既存のアプリプロセスへの接続とは異なります。"
+  },
+  "KCNA-DEL-027": {
+    "question": "ローカルマニフェストと比較するため保存済みのPod仕様を取得するコマンドはどれですか。",
+    "optionA": "kubectl describe pod api",
+    "optionB": "kubectl get pod api -o yaml",
+    "optionC": "kubectl logs api --previous",
+    "optionD": "kubectl get pod api -o wide",
+    "explanation": "PodをYAMLで取得するとAPIサーバーが保存したオブジェクトをローカルマニフェストと比較できます。describeは要約を示し、ログやイベントは別の診断材料を提供します。"
+  },
+  "KCNA-DEL-028": {
+    "question": "CrashLoopBackOffはコンテナのどんな状況を示しますか。",
+    "optionA": "ノード飽和後のスケジューリング遅延",
+    "optionB": "レジストリ障害後のイメージ取得遅延",
+    "optionC": "終了の繰り返しによる再起動の遅延",
+    "optionD": "Pod終了中の削除遅延",
+    "explanation": "CrashLoopBackOffは待ち時間を挟んで再起動を繰り返す状態です。restartPolicyがAlwaysなら正常終了でもループするため、この表示だけで終了コードが非ゼロとは断定できず、Podのフェーズ名でもありません。"
+  },
+  "KCNA-DEL-029": {
+    "question": "単発コンテナが正常終了しました。直後のコンテナの状態はどれですか。",
+    "optionA": "Running",
+    "optionB": "Waiting",
+    "optionC": "Succeeded",
+    "optionD": "Terminated",
+    "explanation": "コンテナは完了または失敗後にTerminatedとなり、終了コードと実行時刻が記録されます。Succeededはコンテナ状態ではなくPodのフェーズです。"
+  },
+  "KCNA-DEL-030": {
+    "question": "ImagePullBackOffが示すものはどれですか。",
+    "optionA": "イメージ取得に失敗し再試行を待っている",
+    "optionB": "起動後にアプリが終了した",
+    "optionC": "ボリュームがストレージクォータを超えた",
+    "optionD": "Serviceに一致するセレクターがない",
+    "explanation": "ImagePullBackOffはKubernetesがイメージを取得できず再試行まで待機していることを示します。イメージ参照やレジストリへのアクセスが原因の可能性があります。"
+  },
+  "KCNA-DEL-031": {
+    "question": "通常のinitコンテナがアプリ起動前に終了しました。その結果を含むPodの状態フィールドはどれですか。",
+    "optionA": "status.containerStatuses",
+    "optionB": "status.initContainerStatuses",
+    "optionC": "status.conditions",
+    "optionD": "status.phase",
+    "explanation": "通常のinitコンテナはアプリコンテナ開始前に準備を行います。個々の状態や終了の詳細はアプリコンテナの状態やPod全体の状態条件と別にinitContainerStatusesに表示されます。"
+  },
+  "KCNA-DEL-032": {
+    "question": "アプリがコンテナ内の/var/log/app.logに書き込みます。kubectl logsがデフォルトで収集するものはどれですか。",
+    "optionA": "/var/log配下の全ファイル",
+    "optionB": "コンテナ起動後に変わったファイル",
+    "optionC": "プロセスの標準出力と標準エラー出力",
+    "optionD": "拡張子.logのファイル",
+    "explanation": "ランタイムはkubectl logs用に標準出力と標準エラー出力を取得します。アプリのファイルにはコレクターや、これらの出力に内容を流すプロセスなど別の仕組みが必要です。"
+  },
+  "KCNA-ARC-001": {
+    "question": "現在のキューの長さを単一の値として直接記録するPrometheusの計測タイプはどれですか。",
+    "optionA": "Counter",
+    "optionB": "Gauge",
+    "optionC": "Histogram",
+    "optionD": "Summary",
+    "explanation": "Gaugeは上下する現在の数値を記録します。Counterはイベントを累積し、HistogramとSummaryは観測値の分布を表します。"
+  },
+  "KCNA-ARC-002": {
+    "question": "複数サービスを通る1つのリクエストの因果関係を示すテレメトリー信号はどれですか。",
+    "optionA": "アプリログ",
+    "optionB": "CPU指標",
+    "optionC": "分散トレース",
+    "optionD": "スタックプロファイル",
+    "explanation": "分散トレースはリクエスト経路の処理を表すスパンをつなぎます。ログはイベント、指標は測定値を記録し、プロファイルは実行動作をサンプリングしますが、それ自体でつながった経路を示すものではありません。"
+  },
+  "KCNA-ARC-003": {
+    "question": "モノリスを個別管理のマイクロサービスに分割すると一般に増す負担はどれですか。",
+    "optionA": "共有メモリへの依存",
+    "optionB": "アプリ全体のリリース",
+    "optionC": "機能間のコード結合",
+    "optionD": "運用上の調整",
+    "explanation": "サービスを分けると独立した開発やスケーリングが可能になりますが、運用・監視するコンポーネントが増えます。管理負担との兼ね合いがあり、常にシステムが改善するとは限りません。"
+  },
+  "KCNA-ARC-004": {
+    "question": "スクレイプの間にPrometheusのカウンターが410から7に下がりました。説明できる出来事はどれですか。",
+    "optionA": "リクエストの減少",
+    "optionB": "スクレイプ間隔の延長",
+    "optionC": "応答サイズの縮小",
+    "optionD": "計測対象プロセスの再起動",
+    "explanation": "プロセスの再起動でカウンターがリセットされる場合があります。通常、通信量の減少やリクエストサイズの変化で累積カウンターは減りません。"
+  },
+  "KCNA-ARC-005": {
+    "question": "リクエスト所要時間のヒストグラムは総件数以外に観測値の何を保持しますか。",
+    "optionA": "遅延時間のバケット別分布",
+    "optionB": "個々のリクエスト識別子",
+    "optionC": "下流スパンの順序",
+    "optionD": "全リクエストの正確な時刻",
+    "explanation": "ヒストグラムは観測値をバケットにまとめて分布情報を保持します。元の全イベントやトレースが示す因果構造は保持しません。"
+  },
+  "KCNA-ARC-006": {
+    "question": "Prometheusのサンプルで指標名は同じですがラベル値が異なります。どう表現されますか。",
+    "optionA": "サンプルが交互に並ぶ単一系列",
+    "optionB": "別々の時系列",
+    "optionC": "上書きされた最新の1サンプル",
+    "optionD": "自動集計した単一値",
+    "explanation": "Prometheusは指標名とラベルの集合で時系列を識別します。ラベル値が変わると測定値が自動統合されず別系列になります。"
+  },
+  "KCNA-ARC-007": {
+    "question": "Prometheusが設定済みの対象から指標を取得する主な方法はどれですか。",
+    "optionA": "エージェントからの定期プッシュ",
+    "optionB": "メッセージブローカーの購読",
+    "optionC": "HTTPエンドポイントのスクレイピング",
+    "optionD": "ログファイル末尾の追跡",
+    "explanation": "Prometheusは主にHTTPエンドポイントをスクレイプして指標をプルします。プッシュゲートウェイなど他の取り込み経路もありますが、対象のスクレイピングが基本です。"
+  },
+  "KCNA-ARC-008": {
+    "question": "DevOpsではコンポーネントの開発完了後、その本番での動作に責任を持つのは誰ですか。",
+    "optionA": "専任の運用部門",
+    "optionB": "リリース調整委員会",
+    "optionC": "ホスティング事業者のサポートチーム",
+    "optionD": "そのコンポーネントの担当チーム",
+    "explanation": "DevOpsチームは開発から本番運用まで担当コンポーネントに責任を持ちます。リリース時に別部門に責任を移すと、DevOpsが減らそうとする引き継ぎが残ります。"
+  },
+  "KCNA-ARC-009": {
+    "question": "障害でPrometheusのアラートが数百件発生しました。担当者を呼び出す前にまとめるコンポーネントはどれですか。",
+    "optionA": "Alertmanager",
+    "optionB": "Prometheusサーバー",
+    "optionC": "Pushgateway",
+    "optionD": "Node exporter",
+    "explanation": "Alertmanagerはアラートをグループ化して重複を除き、通知を受信先へ振り分けます。指標の収集やアラートルールの評価と通知処理は別の役割です。"
+  },
+  "KCNA-ARC-010": {
+    "question": "OpenTelemetry自体が提供せず意図的に他のシステムに任せている作業はどれですか。",
+    "optionA": "アプリ計装APIの提供",
+    "optionB": "テレメトリーの長期保存と表示",
+    "optionC": "テレメトリー信号の収集",
+    "optionD": "可観測性バックエンドへのエクスポート",
+    "explanation": "OpenTelemetryはテレメトリーの生成、収集、エクスポートをサポートします。保存と可視化は可観測性バックエンドが扱う設計です。"
+  },
+  "KCNA-ARC-011": {
+    "question": "OpenTelemetry Collectorの主な役割はどれですか。",
+    "optionA": "信号の永続化、索引付け、照会",
+    "optionB": "アプリのスパン命名規則の定義",
+    "optionC": "信号の受信、処理、エクスポート",
+    "optionD": "相関付けた信号のダッシュボード表示",
+    "explanation": "Collectorはデータの受信、処理、エクスポートなどテレメトリーパイプラインを扱います。長期データの照会やダッシュボードはバックエンドが担当し、命名規則は別途定義されます。"
+  },
+  "KCNA-ARC-012": {
+    "question": "サーバー、ロードバランサー、ネットワークを再現可能な構成ファイルで表す手法はどれですか。",
+    "optionA": "手動の資産管理",
+    "optionB": "アプリイベントのログ記録",
+    "optionC": "対話的なサーバー管理",
+    "optionD": "インフラストラクチャのコード化",
+    "explanation": "インフラストラクチャのコード化ではインフラ定義をバージョン管理や自動化ができるファイルに保存します。資産一覧はリソースを記述しますが、それ自体で再現可能なプロビジョニングを定義しません。"
+  },
+  "KCNA-ARC-013": {
+    "question": "トランザクション失敗など個別のアプリイベントを記録するテレメトリー信号はどれですか。",
+    "optionA": "ログレコード",
+    "optionB": "CPUゲージ",
+    "optionC": "遅延ヒストグラム",
+    "optionD": "Deploymentマニフェスト",
+    "explanation": "ログはイベントを記録します。指標は測定値を要約し、マニフェストは実行時の出来事ではなく望ましい構成を記述します。"
+  },
+  "KCNA-ARC-014": {
+    "question": "出力されたテレメトリーからチームがシステム内部の遅延を説明できました。これを可能にした特性はどれですか。",
+    "optionA": "移植性",
+    "optionB": "可観測性",
+    "optionC": "弾力性",
+    "optionD": "不変性",
+    "explanation": "可観測性により運用担当者は外部出力から内部状態を把握できます。ワークロードの移動、拡縮、置き換えとは異なる診断能力を指します。"
+  },
+  "KCNA-ARC-015": {
+    "question": "コンテナ化アプリをパブリックインフラからプライベートインフラに移しました。クラウドネイティブかどうかを決めるものはどれですか。",
+    "optionA": "物理サーバーの所有者",
+    "optionB": "プロバイダーのマネージドサービス一覧",
+    "optionC": "アーキテクチャと運用手法",
+    "optionD": "インターネットからワークロードへの到達性",
+    "explanation": "CNCFが示すクラウドネイティブな設計・運用技術はパブリック、プライベート、ハイブリッド環境で使えます。サーバー所有者や外部からの到達性で技術の採用は決まりません。"
+  },
+  "KCNA-ARC-016": {
+    "question": "個々のコンポーネントが故障しても有用なサービスを提供し続ける特性はどれですか。",
+    "optionA": "移植性",
+    "optionB": "弾力性",
+    "optionC": "可観測性",
+    "optionD": "信頼性",
+    "explanation": "信頼性は障害やインフラ変更があってもシステムがどれだけ動作を続けられるかを表します。他の特性は別の運用能力を表します。"
+  },
+  "KCNA-ARC-017": {
+    "question": "サーバーレスコンピューティングに特徴的な課金モデルはどれですか。",
+    "optionA": "使用量に応じた課金",
+    "optionB": "予約VM時間",
+    "optionC": "ライセンス対象のサーバーコア数",
+    "optionD": "プロビジョニング済みホスト数",
+    "explanation": "サーバーレスでは通常プロバイダーが需要に合わせリソースを調整し、測定された使用量で課金します。常時予約するサーバー容量への支払いとは異なります。"
+  },
+  "KCNA-ARC-018": {
+    "question": "アプリのマイクロサービス間で暗号化とリクエストのテレメトリーを一律に適用できる層はどれですか。",
+    "optionA": "Ingressコントローラー",
+    "optionB": "サービスメッシュ",
+    "optionC": "NetworkPolicyコントローラー",
+    "optionD": "クラスターDNSサービス",
+    "explanation": "サービスメッシュはサービス間通信に共通のセキュリティと可観測性の機能を提供します。HTTP受信ルーティング、通信許可ルール、名前解決は別の役割です。"
+  },
+  "KCNA-ARC-019": {
+    "question": "負荷の高い検索コンポーネントのレプリカだけを増やし、決済処理は変えません。マイクロサービスのどの能力を示しますか。",
+    "optionA": "垂直スケーリング",
+    "optionB": "不変なデプロイメント",
+    "optionC": "独立したスケーリング",
+    "optionD": "分散トレーシング",
+    "explanation": "別々のサービスは需要に応じて個別に容量を増やせます。高負荷サービスのレプリカ追加に無関係なコンポーネントの拡大は不要です。"
+  },
+  "KCNA-ARC-020": {
+    "question": "オープンソースプロジェクトのエコシステムでKubernetesとPrometheusをホストする組織はどれですか。",
+    "optionA": "Open Container Initiative",
+    "optionB": "Kubernetes Steering Committee",
+    "optionC": "OpenGitOps Working Group",
+    "optionD": "Cloud Native Computing Foundation",
+    "explanation": "CNCFはベンダー中立のオープンソースエコシステムの一環としてKubernetesとPrometheusをホストしています。プロジェクトのホストと利用者の本番クラスター運用は別です。"
+  },
+  "KCNA-ARC-021": {
+    "question": "フォークでKubernetesのドキュメントを修正しました。上流でのレビューに提出する方法はどれですか。",
+    "optionA": "プルリクエストを作成する",
+    "optionB": "フォークのmainブランチにマージする",
+    "optionC": "フォークにリリースタグを作る",
+    "optionD": "フォークを別サイトとして公開する",
+    "explanation": "Kubernetesのドキュメント修正は貢献者のフォークからkubernetes/websiteへプルリクエストで提案します。フォークの変更や公開だけでは上流のレビューに提出されません。"
+  },
+  "KCNA-ARC-022": {
+    "question": "貢献者がKubernetesの会合でハラスメントを受けました。秘密を守って報告を受け付ける組織はどれですか。",
+    "optionA": "運営委員会",
+    "optionB": "行動規範委員会",
+    "optionC": "セキュリティ対応委員会",
+    "optionD": "リリース調整チーム",
+    "explanation": "Kubernetesはコミュニティの行動規範違反の報告先を行動規範委員会とし、報告の秘密を守ります。技術的なセキュリティ対応やプロジェクト統治は別の役割です。"
+  },
+  "KCNA-ARC-023": {
+    "question": "Kubernetesのコード貢献とプロジェクトの課題管理に使われるプラットフォームはどれですか。",
+    "optionA": "Artifact Hub",
+    "optionB": "Docker Hub",
+    "optionC": "GitHub",
+    "optionD": "Prometheus",
+    "explanation": "Kubernetesコミュニティはコード、課題、プルリクエストにGitHubリポジトリを使います。成果物やイメージのハブはパッケージ配布が目的で、ソース共同作業の中心ではありません。"
+  },
+  "KCNA-ARC-024": {
+    "question": "終了予定日のあるKubernetesの共同作業に通常適したコミュニティ組織はどれですか。",
+    "optionA": "特別関心グループ（SIG）",
+    "optionB": "運営委員会",
+    "optionC": "セキュリティ対応委員会",
+    "optionD": "ワーキンググループ（WG）",
+    "explanation": "コミュニティは期間限定のワーキンググループと継続的な特別関心グループを区別します。委員会には特定の統治・監督責任があり、期限付き共同作業の通常の組織形態ではありません。"
+  }
+}

@@ -10,6 +10,14 @@ const paths: Record<string, string> = {
   awssap: "/jp/aws-solutions-architect-professional",
   gcdl: "/jp/google-cloud-digital-leader",
   gcppde: "/jp/google-cloud-professional-data-engineer",
+  cism: "/jp/cism",
+  crisc: "/jp/crisc",
+  sscp: "/jp/isc2-sscp",
+  ccnpencor: "/jp/ccnp-encor-350-401",
+  pmiacp: "/jp/pmi-acp",
+  pmp: "/jp/pmp",
+  capm: "/jp/capm",
+  snowpro: "/jp/snowpro-core",
 };
 
 export function japaneseV2Path(id: string): string | undefined {

@@ -1,0 +1,21 @@
+# 2027 review checkpoint, 26 December 2026
+
+[Per-exam queue](2027-review.csv) at fe3465dc9. This is an incomplete review, separate from the practice-year change.
+
+The union of ALL_EXAMS, EXAMS_V2 and 51 DMV jurisdictions matches the 1,239 records from `npx tsx scripts/exam-changes.ts status --season 2027`. CAFSC is excluded from this work by request. Of the other 1,238, the [December 9 scan](2027.json) covered 790 (205 change leads, 538 none found, 47 unclear). It predates 448 records. Do not count those older verdicts as current verification.
+
+## How to resume
+
+- Filter `review` for unknown (1,210) and source blocked (2). Of 28 checked here, 19 have a confirmed change and 7 are unchanged on the specified comparison. Each result covers only its stated scope. A changed notice does not establish a changed question. No row certifies every item, fee or translation.
+- First finish dates through January, including open follow-ups in checked rows. In queue 1 filter `tracker_dates_unverified` for 2027-01 and check older overdue notices too. Then check major and licensing exams in queue 2, other missing or unclear scans in 3 and remaining prior negatives in 4. Queue 2 is a subject-based priority estimate, not traffic data.
+- For unknown rows, the URL is a starting point only, drawn from the old scan, [freshness events](../../lib/examFreshness.json), handbook, state rows or source registry. The two generic US families have no single exam owner. Look up every event by exam ID in both trackers, including entries with more than one date. Tracker dates may be reminders, estimates or superseded. Do not publish them as effective dates.
+- Use the owner's live directory, controlling outline and change notices. Replace the lead with the checked URL, record the exact date or only the published precision, what changed and which surfaces need work. Add a review date for subsequent batches. A blocked source holds that specific claim only. Cross-check new facts independently before repair. Keep question, translation, access and indexing changes out of this file.
+- Reconcile new IDs against the registries on each refresh. Use the scan tool's normal next and record commands for missing full scans. This narrower tracker deliberately does not overwrite its seasonal database, suppress outstanding tasks or mark freshness events done.
+
+## Comparison details
+
+[Florida Pearson 121003](https://www.pearsonvue.com/content/dam/VUE/vue/en/documents/publications/121003.pdf), published November 2026, separates pre-January and January 1 onward forms. Compared both halves line by line, ignoring effective-year headers. Personal Lines reflows a line. The changed Bail Bonds and Public Adjuster sections do not describe any of these seven offerings. A second reader independently matched the result.
+
+CII IF1 [2026](https://media.umbraco.io/ciigroup-dxp/hk0akzjb/if1_insurance_legal_and_regulatory_examination_syllabus.pdf) and [2027](https://media.umbraco.io/ciigroup-dxp/5xxl5x44/if1_insurance_legal_and_regulatory_examination_syllabus.pdf) retain the tested outcomes and question allocations. This does not establish that every legal example is current.
+
+HSPA's [outline](https://myhspa.org/wp-content/uploads/2026/03/HSPA_CHL_Content_Outline_2026.pdf) returned a challenge. The owner page confirms the restart only. For Series 26, also review the [December 21 amendment](https://www.finra.org/rules-guidance/rulebooks/finra-rules/3130) and locate the controlling version of [Rule 1240](https://www.finra.org/rules-guidance/rulebooks/finra-rules/1240) before relying on the January 1 tracker entry.

@@ -66,7 +66,7 @@ for (const [id, langs] of Object.entries(require("../lib/v2/translationIds.json"
     const quiz = JSON.parse(nodes.find(e => e.type === "script").props.dangerouslySetInnerHTML.__html);
     assert.equal(quiz.inLanguage, "ja-JP");
     assert.equal(quiz.hasPart.length, samples.length);
-    const plain = s => s.replace(/[$*_]/g, "").replace(/\s+/g, " ").trim();
+    const plain = s => s.replace(/[$*]|__/g, "").replace(/\s+/g, " ").trim();
     for (const [i, item] of samples.entries()) {
       assert.notEqual(item.id, first.questionId);
       assert.deepEqual(item, guest.get(item.id));

@@ -9,7 +9,7 @@ test("static practice labels cross January 1 without a cache refresh", t => {
   t.after(() => { delete global.React; });
   require.extensions[".css"] = () => {};
   t.after(() => { delete require.extensions[".css"]; });
-  for (const route of ["sat-practice-test", "florida-health-agent-practice-test", "es/nyc-food-protection-practice-test", "fr/examen-citoyennete-canadienne"]) {
+  for (const route of ["sat-practice-test", "citizenship-test", "florida-health-agent-practice-test", "es/nyc-food-protection-practice-test", "fr/examen-citoyennete-canadienne"]) {
     const page = require("../app/" + route + "/page.tsx");
     const meta = page.metadata;
     assert.match(meta.title.absolute ?? meta.title, /2027/);
@@ -23,6 +23,7 @@ test("static practice labels cross January 1 without a cache refresh", t => {
 
 test("the practice year leaves citations and exam references intact", () => {
   for (const [file, text] of [
+    ["app/citizenship-test/page.tsx", "2025 Civics Test Questions"],
     ["app/pmp-practice-test/page.tsx", "July 2026"],
     ["lib/landings/pttvde.pt.json", "Lei 59/2026"],
     ["app/florida-health-agent-practice-test/page.tsx", "November 2026"],

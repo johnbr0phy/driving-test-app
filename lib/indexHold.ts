@@ -43,6 +43,8 @@ export const HELD_FROM_INDEX: readonly string[] = [
   "/de/dp-700-uebungstest",
   "/fr/examen-blanc/az-900",
   "/de/az-900-uebungstest",
+  "/de/dp-900-uebungstest",
+  "/de/az-104-uebungstest",
   "/de/sc-900-uebungstest",
   "/de/ai-901-uebungstest",
   "/fr/examen-citoyennete-canadienne",

@@ -1,0 +1,103 @@
+{
+  "metaTitle": "Examen blanc Microsoft PL-300 en français",
+  "metaDescription": "Préparez PL-300 avec 200 questions expliquées sur l’analyse de données avec Power BI. Entraînez-vous par thème ou passez un examen blanc de 50 questions.",
+  "keywords": "Microsoft PL-300, l’analyse de données avec Power BI, examen blanc",
+  "breadcrumb": {
+    "home": "Accueil",
+    "allTests": "Tous les examens",
+    "current": "Microsoft PL-300"
+  },
+  "h1": "Examen blanc Microsoft PL-300 en français",
+  "subtitle": "Entraînez-vous sur l’analyse de données avec Power BI. Gratuit pour commencer, sans compte.",
+  "facts": {
+    "h2": "Que faut-il savoir pour PL-300 ?",
+    "answer": "Les exercices PL-300 portent sur la préparation des données dans Power Query, la conception du modèle, les mesures DAX, les interactions entre visuels et la sécurité dans Power BI.",
+    "tigertest": "Tigertest propose quatre examens blancs de 50 questions et des séries par thème. Les premiers exercices sont gratuits, les suivants nécessitent Premium.",
+    "rows": [
+      {
+        "label": "Préparation des données",
+        "value": "14 questions sur 50"
+      },
+      {
+        "label": "Modélisation et DAX",
+        "value": "14 questions sur 50"
+      },
+      {
+        "label": "Rapports et visualisation",
+        "value": "14 questions sur 50"
+      },
+      {
+        "label": "Administration et sécurité de Power BI",
+        "value": "8 questions sur 50"
+      }
+    ],
+    "footnote": "Cette répartition concerne les examens blancs de Tigertest. Le nombre de bonnes réponses ne donne pas le score officiel de Microsoft.",
+    "source": {
+      "name": "Microsoft Learn · PL-300",
+      "url": "https://learn.microsoft.com/en-us/credentials/certifications/power-bi-data-analyst-associate/"
+    }
+  },
+  "howItWorks": {
+    "h2": "Comment utiliser les exercices",
+    "cards": [
+      {
+        "h3": "Révisez un thème",
+        "p": "Commencez par la préparation des données dans Power Query."
+      },
+      {
+        "h3": "Passez un examen blanc",
+        "p": "Répondez aux 50 questions, puis repérez les thèmes qui vous ont coûté des points."
+      },
+      {
+        "h3": "Reprenez vos erreurs",
+        "p": "Reprenez les questions manquées et identifiez les filtres actifs dans chaque exemple."
+      }
+    ]
+  },
+  "topics": {
+    "h2": "Thèmes de révision",
+    "p": "Chaque examen blanc combine les thèmes suivants.",
+    "items": [
+      "Préparation des données",
+      "Modélisation et DAX",
+      "Rapports et visualisation",
+      "Administration et sécurité de Power BI"
+    ]
+  },
+  "howToPass": {
+    "h2": "Comment départager les réponses",
+    "steps": [
+      {
+        "h3": "Vérifiez les clés",
+        "p": "Des doublons du côté « un » d’une relation font échouer toute l’actualisation."
+      },
+      {
+        "h3": "Repérez la colonne filtrée",
+        "p": "Dans CALCULATE, un nouveau filtre sur la même colonne remplace le filtre existant par défaut."
+      },
+      {
+        "h3": "Comparez les rôles",
+        "p": "Dans un espace de travail, la sécurité au niveau des lignes s’applique aux lecteurs. Les contributeurs voient toutes les lignes."
+      }
+    ]
+  },
+  "faqTitle": "Questions fréquentes",
+  "faqs": [
+    {
+      "q": "Pourquoi un segment synchronisé masqué peut-il encore modifier le total ?",
+      "a": "La synchronisation détermine où le filtre s’applique. Un segment masqué peut donc encore filtrer une page."
+    },
+    {
+      "q": "Comment distinguer une colonne calculée d’une mesure dans un modèle importé ?",
+      "a": "Une colonne calculée est évaluée à l’actualisation et stockée dans le modèle. Une mesure est évaluée au moment de la requête."
+    },
+    {
+      "q": "Puis-je changer la langue du test ?",
+      "a": "Oui. Dans les réglages de ce test, choisissez le français, l’anglais ou l’espagnol. Le pays et la langue du site restent inchangés."
+    }
+  ],
+  "finalCta": {
+    "h2": "Essayez un examen blanc en français",
+    "p": "Répondez à 50 questions, puis consultez vos résultats."
+  }
+}

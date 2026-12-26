@@ -39,12 +39,15 @@ import flcamEs from "./examTranslations/flcam.es.json";
 import gcpaceEs from "./examTranslations/gcpace.es.json";
 import cam1Es from "./examTranslations/cam1.es.json";
 import auhrEs from "./examTranslations/auhr.es.json";
+import az305Fr from "./examTranslations/az305.fr.json";
 import az305Es from "./examTranslations/az305.es.json";
 import calrbsEs from "./examTranslations/calrbs.es.json";
+import pl300Fr from "./examTranslations/pl300.fr.json";
 import pl300Es from "./examTranslations/pl300.es.json";
 import nosamfunnEs from "./examTranslations/nosamfunn.es.json";
 import ncleEs from "./examTranslations/ncle.es.json";
 import aboEs from "./examTranslations/abo.es.json";
+import ai200Fr from "./examTranslations/ai200.fr.json";
 import ai200Es from "./examTranslations/ai200.es.json";
 import wset3Es from "./examTranslations/wset3.es.json";
 import nscacscsEs from "./examTranslations/nscacscs.es.json";
@@ -16120,8 +16123,9 @@ const ai200: ExamConfig = {
   id: "ai200",
   translations: {
     es: examTranslation(ai200Es),
+    fr: examTranslation(ai200Fr),
   },
-  review: { es: "machine" },
+  review: { es: "machine", fr: "machine" },
   stateCode: "AI200",
   idBase: 64000,
   slug: "/ai-200",
@@ -18398,8 +18402,9 @@ const pl300: ExamConfig = {
   id: "pl300",
   translations: {
     es: examTranslation(pl300Es),
+    fr: examTranslation(pl300Fr),
   },
-  review: { es: "machine" },
+  review: { es: "machine", fr: "machine" },
   stateCode: "PL300",
   idBase: 67300,
   slug: "/pl-300",
@@ -19212,8 +19217,9 @@ const az305: ExamConfig = {
   id: "az305",
   translations: {
     es: examTranslation(az305Es),
+    fr: examTranslation(az305Fr),
   },
-  review: { es: "machine" },
+  review: { es: "machine", fr: "machine" },
   stateCode: "AZ305",
   idBase: 68100,
   slug: "/az-305",

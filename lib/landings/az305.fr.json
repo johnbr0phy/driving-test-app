@@ -1,0 +1,108 @@
+{
+  "metaTitle": "Examen blanc Microsoft AZ-305 en français",
+  "metaDescription": "Préparez AZ-305 avec 200 questions expliquées sur la conception de solutions d’infrastructure Azure. Entraînez-vous par thème ou passez un examen blanc de 50 questions.",
+  "keywords": "Microsoft AZ-305, la conception de solutions d’infrastructure Azure, examen blanc",
+  "breadcrumb": {
+    "home": "Accueil",
+    "allTests": "Tous les examens",
+    "current": "Microsoft AZ-305"
+  },
+  "h1": "Examen blanc Microsoft AZ-305 en français",
+  "subtitle": "Entraînez-vous sur la conception de solutions d’infrastructure Azure. Gratuit pour commencer, sans compte.",
+  "facts": {
+    "h2": "Que faut-il savoir pour AZ-305 ?",
+    "answer": "Les scénarios AZ-305 demandent de choisir des services Azure selon les contraintes de chaque application, de la gestion des accès à la reprise après sinistre en passant par les données, le calcul et le réseau.",
+    "tigertest": "Tigertest propose quatre examens blancs de 50 questions et des séries par thème. Les premiers exercices sont gratuits, les suivants nécessitent Premium.",
+    "rows": [
+      {
+        "label": "Identité, gouvernance et surveillance",
+        "value": "14 questions sur 50"
+      },
+      {
+        "label": "Stockage et intégration des données",
+        "value": "11 questions sur 50"
+      },
+      {
+        "label": "Continuité d’activité",
+        "value": "9 questions sur 50"
+      },
+      {
+        "label": "Calcul et architecture des applications",
+        "value": "9 questions sur 50"
+      },
+      {
+        "label": "Réseaux et migrations",
+        "value": "7 questions sur 50"
+      }
+    ],
+    "footnote": "Cette répartition concerne les examens blancs de Tigertest. Le nombre de bonnes réponses ne donne pas le score officiel de Microsoft.",
+    "source": {
+      "name": "Microsoft Learn · AZ-305",
+      "url": "https://learn.microsoft.com/en-us/credentials/certifications/azure-solutions-architect/"
+    }
+  },
+  "howItWorks": {
+    "h2": "Comment utiliser les exercices",
+    "cards": [
+      {
+        "h3": "Révisez un thème",
+        "p": "Commencez par les identités et la portée des autorisations Azure."
+      },
+      {
+        "h3": "Passez un examen blanc",
+        "p": "Répondez aux 50 questions, puis repérez les thèmes qui vous ont coûté des points."
+      },
+      {
+        "h3": "Reprenez vos erreurs",
+        "p": "Reprenez les scénarios manqués et vérifiez la contrainte qui départage les services."
+      }
+    ]
+  },
+  "topics": {
+    "h2": "Thèmes de révision",
+    "p": "Chaque examen blanc combine les thèmes suivants.",
+    "items": [
+      "Identité, gouvernance et surveillance",
+      "Stockage et intégration des données",
+      "Continuité d’activité",
+      "Calcul et architecture des applications",
+      "Réseaux et migrations"
+    ]
+  },
+  "howToPass": {
+    "h2": "Comment départager les réponses",
+    "steps": [
+      {
+        "h3": "Vérifiez la portée",
+        "p": "Azure RBAC détermine les actions permises. Azure Policy évalue l’état des ressources."
+      },
+      {
+        "h3": "Distinguez les objectifs de reprise",
+        "p": "Le RTO concerne la durée de l’interruption. Le RPO concerne la perte de données acceptable exprimée en temps."
+      },
+      {
+        "h3": "Identifiez le protocole",
+        "p": "Azure Load Balancer répartit le trafic TCP ou UDP en couche 4. Application Gateway traite le trafic web régional en couche 7."
+      }
+    ]
+  },
+  "faqTitle": "Questions fréquentes",
+  "faqs": [
+    {
+      "q": "Pourquoi choisir une identité managée affectée par l’utilisateur avant de déployer les applications ?",
+      "a": "Elle existe indépendamment des applications. Vous pouvez autoriser l’accès au stockage en amont et réutiliser cette identité."
+    },
+    {
+      "q": "Un appairage au même réseau central relie-t-il automatiquement les réseaux satellites ?",
+      "a": "Non. L’appairage n’est pas transitif. Pour inspecter le trafic entre satellites, utilisez des routes définies par l’utilisateur vers un pare-feu central."
+    },
+    {
+      "q": "Puis-je changer la langue du test ?",
+      "a": "Oui. Dans les réglages de ce test, choisissez le français, l’anglais ou l’espagnol. Le pays et la langue du site restent inchangés."
+    }
+  ],
+  "finalCta": {
+    "h2": "Essayez un examen blanc en français",
+    "p": "Répondez à 50 questions, puis consultez vos résultats."
+  }
+}

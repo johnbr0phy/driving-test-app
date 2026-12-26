@@ -108,6 +108,8 @@ import ai200Ja from "./examTranslations/ai200.ja.json";
 import ai200Es from "./examTranslations/ai200.es.json";
 import nzroadKo from "./examTranslations/nzroad.ko.json";
 import aumotonswKo from "./examTranslations/aumotonsw.ko.json";
+import nzheavyKo from "./examTranslations/nzheavy.ko.json";
+import aunswKo from "./examTranslations/aunsw.ko.json";
 import wset3Es from "./examTranslations/wset3.es.json";
 import nscacscsEs from "./examTranslations/nscacscs.es.json";
 import cia1Es from "./examTranslations/cia1.es.json";
@@ -3063,8 +3065,9 @@ const aunsw: ExamConfig = {
   translations: {
     es: examTranslation(aunswEs),
     ar: examTranslation(aunswAr),
+    ko: examTranslation(aunswKo),
   },
-  review: { ar: "machine", es: "machine" },
+  review: { ar: "machine", es: "machine", ko: "machine" },
   stateCode: "AUNSW",
   idBase: 7200,
   slug: "/nsw-dkt",
@@ -42047,6 +42050,8 @@ const nzmoto: ExamConfig = {
 
 const nzheavy: ExamConfig = {
   id: "nzheavy",
+  translations: { ko: examTranslation(nzheavyKo) },
+  review: { ko: "machine" },
   stateCode: "NZHEAVY",
   idBase: 21400,
   slug: "/nz-heavy-vehicle-licence",

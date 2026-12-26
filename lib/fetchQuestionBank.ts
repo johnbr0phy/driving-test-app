@@ -2,12 +2,12 @@ import { createBankWindow, type BankReply } from "./bankWindow";
 import { auth } from "@/lib/firebase";
 import { getMemberships } from "@/lib/classProgress";
 import { CLASS_PROOF_HEADER } from "@/lib/quizzes";
-import type { Language } from "@/i18n";
+import type { TestLanguage } from "@/i18n";
 import { v2Translations } from "./v2/languages";
 
 export type BankRequest =
   | { kind: "v1"; id: string; family?: string }
-  | { kind: "v2"; id: string; language?: Language }
+  | { kind: "v2"; id: string; language?: TestLanguage }
   | { kind: "dmv"; id: "dmv"; state: string; language: string };
 
 /** Keep the original cache key for English and for single-language exams. */

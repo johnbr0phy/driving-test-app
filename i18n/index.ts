@@ -24,10 +24,10 @@ import { el } from './el';
 
 export type Language = 'en' | 'es' | 'vi' | 'ko' | 'zh' | 'de' | 'fr' | 'it' | 'pl' | 'nl' | 'pt' | 'sv' | 'da' | 'ja' | 'nb' | 'fi' | 'hu' | 'ro' | 'el';
 
-/** Russian and Bengali are available within specific exams, not as site preferences. */
-export type TestLanguage = Language | "ru" | "bn";
+/** Russian, Bengali and Arabic are available within specific exams, not as site preferences. */
+export type TestLanguage = Language | "ru" | "bn" | "ar";
 export function interfaceForTest(lang: TestLanguage): Language {
-  return lang === "ru" || lang === "bn" ? "en" : lang;
+  return lang === "ru" || lang === "bn" || lang === "ar" ? "en" : lang;
 }
 
 const translations: Record<Language, TranslationKeys> = { en, es, vi, ko, zh, de, fr, it, pl, nl, pt, sv, da, ja, nb, fi, hu, ro, el };
@@ -65,6 +65,7 @@ export const DMV_LANGUAGES: Language[] = ['en', 'es', 'vi', 'ko', 'zh'];
 export const TEST_LANGUAGES: { code: TestLanguage; flag: string; label: string; englishName: string }[] = [
   ...LANGUAGES,
   { code: "ru", flag: "🇷🇺", label: "Русский", englishName: "Russian" },
+  { code: "ar", flag: "🇸🇦", label: "العربية", englishName: "Arabic" },
   { code: "bn", flag: "🇧🇩", label: "বাংলা", englishName: "Bengali" },
 ];
 

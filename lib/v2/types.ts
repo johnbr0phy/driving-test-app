@@ -1,4 +1,4 @@
-import type { Language } from "@/i18n";
+import type { TestLanguage } from "@/i18n";
 import type { StudyLanguage, TranslationMap } from "./studyTranslations";
 /**
  * Tigertest v2: question model and exam configuration for sectioned, timed,
@@ -88,7 +88,7 @@ export interface QuestionBank {
   stimuli: Record<string, Stimulus>;
   /** Only for a full Spanish version, separate from bilingual drill hints. */
   spanishCopy?: SpanishV2Copy;
-  localizedCopy?: { language: Language; copy: SpanishV2Copy };
+  localizedCopy?: { language: TestLanguage; copy: SpanishV2Copy };
   translations?: Partial<Record<StudyLanguage, TranslationMap>>;
   /** Set by the browser loader from the server's decision for this request. */
   fullAccess?: boolean;
@@ -194,11 +194,11 @@ export interface ExamV2Config {
   /** Header and catalog icon key (see TestIcon). */
   icon: string;
   /** The exam's own language when it is not English (base bank and copy), as on ExamConfig. */
-  language?: Language;
+  language?: TestLanguage;
   locale?: string;
   /** English names for English surfaces (catalog, /tests, llms.txt, admin) when `language` is set. */
   english?: { name: string; shortName: string; fullName: string };
-  review?: Partial<Record<Language, "machine" | "model" | "native">>;
+  review?: Partial<Record<TestLanguage, "machine" | "model" | "native">>;
   /** Theme brand colour tokens (HSL triplets like the v1 themes). */
   theme: { brand: string; brandDark: string; brandLight: string };
   sections: SectionDef[];
@@ -276,7 +276,7 @@ export type SessionLength = "full" | "half" | "blocks";
 /** One in-progress or finished practice test. */
 export interface TestSessionV2 {
   /** Missing on older sessions, which used the exam's original language. */
-  language?: Language;
+  language?: TestLanguage;
   /** Untimed practice is chosen before the first module starts. */
   timing?: "standard" | "untimed";
   /** A saved session without a length uses the original full-length format. */
@@ -323,7 +323,7 @@ export interface SectionResult {
 }
 
 export interface TestResultV2 {
-  language?: Language;
+  language?: TestLanguage;
   timing?: "standard" | "untimed";
   /** Only half-length sittings estimate section scores from a subset of the form. */
   length?: SessionLength;

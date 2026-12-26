@@ -4,7 +4,7 @@ import { v2Translations } from "./languages";
 import { loadTranslation } from "./loadTranslation";
 import { studyLanguages, type TranslationMap } from "./studyTranslations";
 import { drillQuestions } from "./training";
-import type { Language } from "@/i18n";
+import type { TestLanguage } from "@/i18n";
 import type { ExamV2Config, QuestionBank, QuestionV2 } from "./types";
 
 /**
@@ -43,7 +43,7 @@ function freeBank(exam: ExamV2Config, bank: QuestionBank): QuestionBank {
   return { questions, stimuli };
 }
 
-export async function getV2BankForAccess(exam: ExamV2Config, fullAccess: boolean, language?: Language): Promise<QuestionBank> {
+export async function getV2BankForAccess(exam: ExamV2Config, fullAccess: boolean, language?: TestLanguage): Promise<QuestionBank> {
   await import(`./banks/${exam.id}`);
   const original = getBank(exam.id);
   const bank = fullAccess ? original : freeBank(exam, original);

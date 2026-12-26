@@ -7,6 +7,7 @@
 // contexts/LanguageContext.tsx applies this.
 
 import { isJapaneseV2Landing } from "@/lib/v2/japaneseLandings";
+import { isArabicV2Landing } from "./v2/arabicLandings";
 import { isFrenchV2Landing } from "@/lib/v2/frenchLandings";
 import { isChineseV2Landing } from "@/lib/v2/chineseLandings";
 import { isGermanV2Landing } from "@/lib/v2/germanLandings";
@@ -70,6 +71,7 @@ export function pageLanguage(pathname: string | null | undefined, preferred: Lan
   if (pathname.startsWith("/zh/moni-kaoshi/") && isChineseV2Landing(pathname)) return "zh";
   if (pathname.startsWith("/jp/") && isJapaneseV2Landing(pathname)) return "ja";
   if (pathname.startsWith("/de/") && isGermanV2Landing(pathname)) return "de";
+  if (pathname.startsWith("/ar/") && isArabicV2Landing(pathname)) return "ar";
   if (pathname.startsWith("/fr/examen-blanc/") && isFrenchV2Landing(pathname)) return "fr";
   if (pathname.startsWith("/es/practica/") && spanishV2Exam(pathname)) return "es";
   const exam = getExamByPath(pathname);

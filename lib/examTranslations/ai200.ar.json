@@ -1,0 +1,51 @@
+{
+  "locale": "ar-SA",
+  "landingPath": "/ar/ai-200-practice-test",
+  "name": "اختبار Microsoft AI-200 التجريبي بالعربية",
+  "shortName": "Microsoft AI-200",
+  "examLabel": "اختبار AI-200",
+  "fullName": "تطوير حلول الذكاء الاصطناعي السحابية على Azure ‏(Microsoft AI-200)",
+  "trainingSets": {
+    "1": {
+      "name": "الحاويات وACR وContainer Apps وAKS",
+      "weightLabel": "12 سؤالا من أصل 50"
+    },
+    "2": {
+      "name": "قواعد البيانات والتخزين المؤقت مع Cosmos DB وPostgreSQL وRedis",
+      "weightLabel": "14 سؤالا من أصل 50"
+    },
+    "3": {
+      "name": "المراسلة وAzure Functions",
+      "weightLabel": "12 سؤالا من أصل 50"
+    },
+    "4": {
+      "name": "الأمان والتكوين والمراقبة",
+      "weightLabel": "12 سؤالا من أصل 50"
+    }
+  },
+  "categoryLabels": {
+    "ai200Registry": "سجل الحاويات وApp Service",
+    "ai200Orchestration": "تنسيق الحاويات مع Container Apps وAKS",
+    "ai200Cosmos": "قواعد بيانات Cosmos DB for NoSQL",
+    "ai200Postgres": "البحث المتجهي في PostgreSQL باستخدام pgvector",
+    "ai200Redis": "التخزين المؤقت في Azure Managed Redis",
+    "ai200Messaging": "المراسلة عبر Service Bus وEvent Grid",
+    "ai200Functions": "الدوال في Azure Functions",
+    "ai200Secure": "إدارة الأسرار والإعدادات عبر Key Vault وApp Configuration",
+    "ai200Monitor": "التتبع والاستعلامات باستخدام OpenTelemetry وKQL"
+  },
+  "copy": {
+    "guestPrompt": "لحفظ تقدمك ومراجعة الأسئلة التي أخطأت فيها",
+    "trainingHeading": "تدرب حسب الموضوع",
+    "trainingSub": "اختر مجموعة واقرأ الشرح بعد كل إجابة. تتكرر الأسئلة التي أخطأت فيها حتى تتقنها.",
+    "testsHeading": "اختبارات تجريبية · 50 سؤالا في كل اختبار",
+    "heroSubs": [
+      "ابدأ بصور الحاويات ونشرها في Azure.",
+      "ميز بين القراءة بمفتاح محدد والاستعلام عبر الأقسام.",
+      "راجع حالات إعادة تسليم الرسائل.",
+      "راجع أخطاءك وتحقق من القيم الافتراضية لإعدادات كل خدمة.",
+      "أكملت المجموعات والاختبارات. راجع نتائجك."
+    ],
+    "sourceLine": "أسئلة تدريبية أصلية من Tigertest تستند إلى دليل اختبار AI-200 ووثائق Microsoft Learn. راجع الوثائق الحالية لمعرفة حدود خدمات Azure وإعداداتها الافتراضية."
+  }
+}

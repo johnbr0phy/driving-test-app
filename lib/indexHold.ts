@@ -49,6 +49,7 @@ export const HELD_FROM_INDEX: readonly string[] = [
   "/fr/examen-icbc-colombie-britannique",
   "/fr/examen-classe-7-alberta",
   "/fr/examen-blanc/az-104",
+  "/fr/examen-blanc/pmi-acp",
   "/fr/examen-blanc/az-900",
   "/ko/moui-gosa/az-900",
   "/ko/moui-gosa/ai-901",

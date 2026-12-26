@@ -26,6 +26,7 @@ import type { Language, TestLanguage } from "@/i18n";
 import cdlEs from "./examTranslations/cdl.es.json";
 import dp700Fr from "./examTranslations/dp700.fr.json";
 import dp700Es from "./examTranslations/dp700.es.json";
+import sc300Ko from "./examTranslations/sc300.ko.json";
 import sc300Fr from "./examTranslations/sc300.fr.json";
 import sc300Es from "./examTranslations/sc300.es.json";
 import md102Fr from "./examTranslations/md102.fr.json";
@@ -39,6 +40,7 @@ import flcamEs from "./examTranslations/flcam.es.json";
 import gcpaceEs from "./examTranslations/gcpace.es.json";
 import cam1Es from "./examTranslations/cam1.es.json";
 import auhrEs from "./examTranslations/auhr.es.json";
+import az305Ko from "./examTranslations/az305.ko.json";
 import az305Fr from "./examTranslations/az305.fr.json";
 import az305Es from "./examTranslations/az305.es.json";
 import calrbsEs from "./examTranslations/calrbs.es.json";
@@ -19220,8 +19222,9 @@ const az305: ExamConfig = {
   translations: {
     es: examTranslation(az305Es),
     fr: examTranslation(az305Fr),
+    ko: examTranslation(az305Ko),
   },
-  review: { es: "machine", fr: "machine" },
+  review: { es: "machine", fr: "machine", ko: "machine" },
   stateCode: "AZ305",
   idBase: 68100,
   slug: "/az-305",
@@ -26935,8 +26938,9 @@ const sc300: ExamConfig = {
   translations: {
     es: examTranslation(sc300Es),
     fr: examTranslation(sc300Fr),
+    ko: examTranslation(sc300Ko),
   },
-  review: { es: "machine", fr: "machine" },
+  review: { es: "machine", fr: "machine", ko: "machine" },
   stateCode: "SC300",
   idBase: 2601600,
   slug: "/microsoft-sc-300",

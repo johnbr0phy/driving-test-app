@@ -172,14 +172,14 @@ export function formatPrice(price: PremiumPrice): string {
 }
 
 export type ReportPayment = {
-  amount?: unknown; currency?: unknown; amountUsdCents?: unknown;
+  amount?: unknown; currency?: unknown; amountUsdCents?: unknown; settlementMismatch?: unknown;
   refundedCents?: unknown; refundedUsdCents?: unknown; status?: unknown;
 };
 
 const valid = (n: unknown): n is number => typeof n === "number" && Number.isSafeInteger(n) && n >= 0;
 
 export function paymentGrossUsdCents(p: ReportPayment): number | null {
-  if (typeof p.currency !== "string" || !p.currency) return null;
+  if (p.settlementMismatch || typeof p.currency !== "string" || !p.currency) return null;
   const gross = p.currency.toLowerCase() === "usd" ? p.amount : p.amountUsdCents;
   return valid(gross) ? gross : null;
 }

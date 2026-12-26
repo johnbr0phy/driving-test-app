@@ -174,7 +174,7 @@ export function ConversionView({ data, onRefresh, refreshing, updating }: {
       {/* Latest payers */}
       <div className={`${CARD} mb-3 sm:mb-4`}>
         <h2 className={H2}>The last {data.recentPayers.length} payers</h2>
-        <p className={SUB}>Newest first: what they paid, where they first came from, and what they had done before paying.</p>
+        <p className={SUB}>Newest first. Languages reflect current account settings for the site and the listed test.</p>
         {data.recentPayers.length === 0 ? (
           <p className="mt-4 text-sm text-gray-500 dark:text-gray-400">No purchases yet.</p>
         ) : (
@@ -185,6 +185,8 @@ export function ConversionView({ data, onRefresh, refreshing, updating }: {
                   <th className={`text-left font-medium pb-2 ${STICKY_COL} ${ROW}`}>Buyer</th>
                   <th className={THL}>When</th>
                   <th className={TH}>Paid</th>
+                  <th className={THL}>Site language</th>
+                  <th className={THL}>Test language</th>
                   <th className={THL} title="Signed in when paying, or bought as a guest without an account">Account</th>
                   <th className={THL}>Country</th>
                   <th className={THL}>Test</th>
@@ -206,6 +208,8 @@ export function ConversionView({ data, onRefresh, refreshing, updating }: {
                       {p.currency !== "usd" && <span className="block text-[11px] text-gray-500 dark:text-gray-400">{p.usdCents == null ? "USD unavailable" : fmtUsd(p.usdCents)}</span>}
                       {STATUS_NOTE[p.status] && <span className="block text-[11px]" style={{ color: DOWN }}>{STATUS_NOTE[p.status]}</span>}
                     </td>
+                    <td className={TDL}>{p.siteLanguage ?? "Unknown"}</td>
+                    <td className={TDL}>{p.testLanguage ?? "Unknown"}</td>
                     <td className={TDL}>
                       {p.account === "guest_new" || p.account === "guest_existing" ? "Guest" : "Had account"}
                       {(p.account === "guest_new" || p.account === "guest_existing") && (

@@ -51,14 +51,24 @@ let cache: { stripe: Stripe; until: number; ledger: ReturnType<typeof readLedger
 export async function reportPayments(docs: QueryDocumentSnapshot[], stripe = process.env.STRIPE_SECRET_KEY ? getStripe() : null) {
   let ledger: Map<string, Settlement> | undefined;
   const sessions = new Map<string, string>();
+  // The same checkout can appear under a legacy session key and an intent key.
+  for (const doc of docs) {
+    const p = doc.data();
+    const pi = idOf(p.stripePaymentIntentId) ?? (doc.id?.startsWith("pi_") ? doc.id : null);
+    if (pi && p.stripeSessionId) sessions.set(p.stripeSessionId, pi);
+  }
   if (stripe && docs.length) {
     try {
       if (cache?.stripe !== stripe || cache.until <= Date.now()) {
         cache = { stripe, until: Date.now() + 60_000, ledger: readLedger(stripe) };
       }
       ledger = await cache.ledger;
-      if (docs.some(d => !d.id.startsWith("pi_") && !d.get("stripePaymentIntentId") && (d.id.startsWith("cs_") || d.get("stripeSessionId")))) {
-        for await (const s of stripe.checkout.sessions.list({ status: "complete", limit: 100 })) {
+      const unresolved = docs.some(d => {
+        const session = d.get("stripeSessionId") ?? d.id;
+        return session.startsWith("cs_") && !sessions.has(session) && !d.get("stripePaymentIntentId");
+      });
+      if (unresolved) {
+        for await (const s of stripe.checkout.sessions.list({ status: "complete", limit: 100 }, { timeout: 8000, maxNetworkRetries: 0 })) {
           const pi = idOf(s.payment_intent);
           if (pi) sessions.set(s.id, pi);
         }
@@ -76,7 +86,11 @@ export async function reportPayments(docs: QueryDocumentSnapshot[], stripe = pro
     if (seen.has(pi)) return [];
     seen.add(pi);
     const c = ledger?.get(pi);
-    if (c && (p.amount == null || c.amount === p.amount) && (!p.currency || c.currency === String(p.currency).toLowerCase())) {
+    if (c) {
+      // A mismatched local amount or currency cannot be reconciled safely.
+      if ((p.amount != null && c.amount !== p.amount) || (p.currency && c.currency !== String(p.currency).toLowerCase())) {
+        return [{ ...p, id: pi, settlementMismatch: true } as DocumentData];
+      }
       p.amount ??= c.amount;
       p.currency ||= c.currency;
       p.amountUsdCents = c.amountUsdCents ?? p.amountUsdCents ?? null;

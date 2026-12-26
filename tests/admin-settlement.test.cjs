@@ -15,7 +15,7 @@ const now = new Date().toISOString();
 const day = now.slice(0, 10);
 const doc = (id, fields) => ({ id, data: () => ({ createdAt: now, status: "succeeded", ...fields }), get: k => fields[k] });
 const docs = [
-  doc("pi_a", { amount: 750000, currency: "ngn", country: "NG", amountUsdCents: null }),
+  doc("pi_a", { userId: "first", exam: "dmv", amount: 750000, currency: "ngn", country: "NG", amountUsdCents: null }),
   doc("cs_b", { amount: 9900, currency: "zar", country: "ZA", gift: true }),
   doc("pi_c", { amount: 3999, currency: "pln", country: "PL", amountUsdCents: 972 }),
   doc("pi_d", { amount: 1000, currency: "usd", refundedCents: 50 }),
@@ -26,7 +26,9 @@ const docs = [
   doc("pi_b", { amount: 9900, currency: "zar", country: "ZA" }),
 ];
 const db = {
+  getAll: async () => [doc("first", { language: "pl", testLanguages: { dmv: "es" } })],
   collection: name => ({
+    doc: id => ({ id }),
     select() { return this; },
     where() { this.range = true; return this; },
     async get() { return { docs: name === "payments" ? docs.filter(d => !this.range || d.id !== "pi_h") : [] }; },
@@ -54,7 +56,7 @@ const stripe = {
 };
 process.env.STRIPE_SECRET_KEY = "mock";
 stub("../lib/stripe.ts", { getStripe: () => stripe });
-stub("../lib/firebase-admin.ts", { getAdminDb: () => db });
+stub("../lib/firebase-admin.ts", { getAdminDb: () => db, getAdminAuth: () => ({ getUsers: async () => ({ users: [] }) }) });
 stub("../lib/server/internalUsers.ts", { getInternalUids: async () => new Set(["internal"]) });
 stub("../lib/server/adminAuth.ts", { requireAdmin: async () => null });
 stub("../lib/server/adminCache.ts", {
@@ -73,10 +75,15 @@ test("Admin Money and Conversion read historical settlements, show local gross a
   assert.equal(conversion.overview.purchases7d, 5);
   assert.equal(conversion.countries.reduce((sum, c) => sum + c.revenueAllCents, 0), revenue + 999);
   assert.equal(conversion.missingPayments, 1);
+  const payer = conversion.recentPayers.find(row => row.currency === "ngn");
+  assert.equal(payer.siteLanguage, "Polish");
+  assert.equal(payer.testLanguage, "Spanish");
+  assert.equal(conversion.recentPayers.find(row => row.currency === "pln").siteLanguage, null);
   const html = renderToStaticMarkup(React.createElement(require("../components/admin/ConversionTab.tsx").ConversionTab));
-  for (const value of ["₦7,500", "$4.97", "$5.61", "$9.72", "$10.00", "USD unavailable", "$27.04"]) {
+  for (const value of ["Site language", "Test language", "Polish", "Spanish", "₦7,500", "$4.97", "$5.61", "$9.72", "$10.00", "USD unavailable", "$27.04"]) {
     assert.ok(html.includes(value), value);
   }
+  assert.equal(html.match(/Site language/g).length, 1);
   assert.match(html, /R\s*99/);
   assert.match(html, /zł\s*39\.99/);
   const money = payload["/api/admin/money"] = await require("../app/api/admin/money/route.ts").GET({});
@@ -100,4 +107,29 @@ test("missing FX and incomplete refund data stay unknown even with a USD list pr
   assert.equal(net({ ...p, amountUsdCents: 511, status: "refunded", refundedUsdCents: 513 }), -2);
   const rows = await reportPayments(docs.slice(0, 3), null);
   assert.deepEqual(rows.map(net), [null, null, 972]);
+});
+
+test("a non-USD balance, unmatched partial refund or mismatched charge cannot supply USD revenue", async () => {
+  const { paymentNetUsdCents: net } = require("../lib/pricing.ts");
+  const { reportPayments } = require("../lib/server/paymentReports.ts");
+  const rows = await reportPayments(docs.slice(0, 3), {
+    ...stripe,
+    charges: list([
+      { ...charge("a", "ngn", 750000, 497), balance_transaction: { currency: "eur", amount: 453 } },
+      charge("b", "zar", 9900, 561, 6000),
+      charge("c", "pln", 1234, 321),
+    ]),
+  });
+  assert.deepEqual(rows.map(net), [null, null, null]);
+});
+
+test("test language follows the paid exam, its own defaults and supported translations", () => {
+  const { payerLanguages } = require("../lib/server/conversion.ts");
+  const account = { language: "fr", testLanguages: { dmv: "ko", az900: "ar" } };
+  assert.deepEqual(payerLanguages(account, "az900"), { siteLanguage: "French", testLanguage: "Arabic" });
+  assert.equal(payerLanguages({ language: "fr" }, "az900").testLanguage, "English");
+  assert.equal(payerLanguages(account, "dmv").testLanguage, "English");
+  assert.equal(payerLanguages({ language: "es" }, "dmv").testLanguage, "Spanish");
+  assert.equal(payerLanguages(account, "unknown").testLanguage, null);
+  assert.deepEqual(payerLanguages(undefined, "dmv"), { siteLanguage: null, testLanguage: null });
 });

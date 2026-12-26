@@ -1,3 +1,8 @@
+import { isLanguage, TEST_LANGUAGES } from '@/i18n';
+import { examBaseLanguage, examPracticeLanguages, getExamById } from '@/lib/exams';
+import { dmvLanguagesFor, testLanguageFor } from '@/lib/testLanguage';
+import { EXAMS_V2 } from '@/lib/v2/registry';
+import { v2Language } from '@/lib/v2/languages';
 import { reportPayments } from "@/lib/server/paymentReports";
 import { getAdminAuth, getAdminDb } from '@/lib/firebase-admin';
 import { isInternalEmail } from '@/lib/internal';
@@ -63,6 +68,8 @@ export interface ConversionPayload {
     market: string;
     country: string | null;
     paid: string;
+    siteLanguage: string | null;
+    testLanguage: string | null;
     usdCents: number | null;
     currency: string;
     /** Signed in when paying, or a guest checkout (new account made, or matched an existing one). */
@@ -255,6 +262,23 @@ const EMAIL_LABELS: Record<string, string> = {
   inactiveShareRequest: 'Share request',
 };
 const emailLabel = (key: string) => EMAIL_LABELS[key] ?? key;
+
+// Current account settings only. Checkout locale and billing country do not
+// establish which language the learner uses for questions.
+export function payerLanguages(user: FirebaseFirestore.DocumentData | undefined, examId: string) {
+  const name = (code: unknown) => TEST_LANGUAGES.find(l => l.code === code)?.englishName ?? null;
+  const site = user && isLanguage(user.language) ? user.language : null;
+  const siteLanguage = name(site);
+  if (!user || !examId) return { siteLanguage, testLanguage: null };
+  const pick = user.testLanguages?.[examId];
+  const v2 = EXAMS_V2.find(e => e.id === examId);
+  if (v2) return { siteLanguage, testLanguage: name(v2Language(v2, pick)) };
+  const exam = getExamById(examId);
+  const offered = examId === 'dmv' ? dmvLanguagesFor(user.selectedState) : exam ? examPracticeLanguages(exam) : [];
+  const base = exam ? examBaseLanguage(exam) : 'en';
+  const lang = site ? testLanguageFor(pick, offered, site, base) : offered.find(l => l === pick);
+  return { siteLanguage, testLanguage: offered.length ? name(lang) : null };
+}
 
 export async function buildConversion(): Promise<ConversionPayload> {
   const db = getAdminDb();
@@ -635,6 +659,10 @@ export async function buildConversion(): Promise<ConversionPayload> {
       nextEmail: nextEmailFor(a).label,
     };
   });
+  const payerIds = [...new Set(latest.flatMap(x => x.uid ? [x.uid] : []))];
+  const settings = payerIds.length ? await db.getAll(...payerIds.map(id => db.collection('users').doc(id)),
+    { fieldMask: ['language', 'testLanguages', 'selectedState'] }) : [];
+  const settingsByUid = new Map(settings.map(doc => [doc.id, doc.data()]));
   const recentPayers = latest.map(({ at, p, uid }) => {
     const a = uid ? byUid.get(uid) : undefined;
     const origin = uid ? originSource.get(uid) : undefined;
@@ -651,6 +679,7 @@ export async function buildConversion(): Promise<ConversionPayload> {
       paid: amount !== null && currency ? formatPrice(priceFromStripe(currency, amount)) : '',
       currency,
       usdCents: paymentGrossUsdCents(p),
+      ...payerLanguages(uid ? settingsByUid.get(uid) : undefined, p.gift ? '' : exam),
       account: p.guestCheckout === 'new_account' ? 'guest_new' as const : p.guestCheckout === 'existing_account' ? 'guest_existing' as const : 'signed_in' as const,
       status: typeof p.status === 'string' ? p.status : '',
       exam: exam ? examName(exam) : '',

@@ -52,6 +52,7 @@ import calrbsEs from "./examTranslations/calrbs.es.json";
 import awssoaKo from "./examTranslations/awssoa.ko.json";
 import awsdeaKo from "./examTranslations/awsdea.ko.json";
 import cisaKo from "./examTranslations/cisa.ko.json";
+import awsscsKo from "./examTranslations/awsscs.ko.json";
 import pl300Ko from "./examTranslations/pl300.ko.json";
 import pl300Fr from "./examTranslations/pl300.fr.json";
 import pl300Ja from "./examTranslations/pl300.ja.json";
@@ -27203,6 +27204,8 @@ const sfservice: ExamConfig = {
 
 const awsscs: ExamConfig = {
   id: "awsscs",
+  translations: { ko: examTranslation(awsscsKo) },
+  review: { ko: "machine" },
   stateCode: "AWSSCS",
   idBase: 5910900,
   slug: "/aws-security-specialty",

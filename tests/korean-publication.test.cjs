@@ -12,7 +12,7 @@ function elements(node) {
   return [node, ...React.Children.toArray(node.props.children).flatMap(elements)];
 }
 
-for (const examId of ["cisa", "awsdea", "awssoa", "pl300", "sc300", "az305", "dp700", "ai200"]) {
+for (const examId of ["awsscs", "cisa", "awsdea", "awssoa", "pl300", "sc300", "az305", "dp700", "ai200"]) {
   test(examId + " Korean landing sends guests to Korean practice and exposes only free samples", async t => {
     const exam = getExamById(examId);
     const path = exam.translations.ko.landingPath;

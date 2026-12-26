@@ -1,6 +1,9 @@
 import { v2Translations } from "./languages";
 
-const paths: Record<string, string> = { az900: "/fr/examen-blanc/az-900" };
+const paths: Record<string, string> = {
+  sc900: "/fr/examen-blanc/sc-900",
+  az900: "/fr/examen-blanc/az-900",
+};
 
 export function frenchV2Path(id: string): string | undefined {
   return v2Translations(id).includes("fr") ? paths[id] : undefined;

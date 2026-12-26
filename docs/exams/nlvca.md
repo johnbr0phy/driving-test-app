@@ -10,3 +10,5 @@ Route `/vca-basic-safety/*`, landing `/vca-basic-safety-practice-test`. v1 regis
 - **Build:** `python3 -I tools/next100/nlvca/build.py`, then `validate_bank.py` with the pools above.
 - **Theme:** `[data-theme="nlvca"]` deep olive gold `62 100% 16%`, `hardhat` icon, borrows the CSCS tiger. Teacher-led (VCA course providers).
 - **Not modelled:** multiple response, matrix and matching item forms; the read-aloud exam; VOL-VCA (60 questions, 60 minutes from 2026) and VIL-VCU; a Dutch translation (worthwhile later); sling angles (left the VCA exams in 2026). Kept clear of `iesafepass`, `cscs`, `auwhite`, `osha` and `auwah` stems.
+
+German practice at `/de/b-vca-uebungstest` preserves all 200 English IDs, scoring and access. [PBNA](https://www.pbna.com/en/examens/vca/vca-in-andere-talen/) lists German as an exam language. The landing stays on index hold.

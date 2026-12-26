@@ -1,0 +1,1850 @@
+{
+  "overlay": {
+    "questions": {
+      "ITIL-T1-001": {
+        "stem": "Wie sollten Incidents priorisiert werden?",
+        "explanation": "Incidents werden nach einer vereinbarten Klassifizierung priorisiert, meist anhand von Auswirkung und Dringlichkeit. So werden Incidents mit den größten geschäftlichen Auswirkungen zuerst behoben.",
+        "options": [
+          "Nach dem zuständigen Supportteam, damit alle Teams gleichmäßig ausgelastet sind",
+          "In der Reihenfolge der Meldung beim Service Desk, damit alle Anwender fair und gleich behandelt werden",
+          "Nach dem Rang der Person, die den Incident beim Service Desk gemeldet hat",
+          "Nach einer vereinbarten Klassifizierung, damit Incidents mit den größten geschäftlichen Auswirkungen zuerst behoben werden"
+        ],
+        "skillLabel": "Priorisierung von Incidents"
+      },
+      "ITIL-T1-002": {
+        "stem": "Was ist der ERSTE Schritt im Modell zur kontinuierlichen Verbesserung?",
+        "explanation": "Die Schritte des Modells lauten „Was ist die Vision?“, „Wo stehen wir jetzt?“, „Wo wollen wir hin?“, „Wie kommen wir dorthin?“, „Maßnahmen ergreifen“, „Sind wir dort angekommen?“ und „Wie halten wir die Dynamik aufrecht?“.",
+        "options": [
+          "Wie kommen wir dorthin?",
+          "Wo stehen wir jetzt?",
+          "Was ist die Vision?",
+          "Wo wollen wir hin?"
+        ],
+        "skillLabel": "Erster Schritt im Modell zur kontinuierlichen Verbesserung"
+      },
+      "ITIL-T1-003": {
+        "stem": "Welchen Zweck hat die Practice Information Security Management?",
+        "explanation": "Information Security Management schützt die für den Geschäftsbetrieb erforderlichen Informationen. Dazu gehört der Umgang mit Risiken für Vertraulichkeit, Integrität und Verfügbarkeit.",
+        "options": [
+          "Den gesamten Lebenszyklus aller von der Organisation genutzten IT-Assets planen und steuern",
+          "Neue und geänderte Services und Funktionen für die Organisation nutzbar machen",
+          "Den angemessenen Umgang mit den Lieferanten der Organisation und die Steuerung ihrer Leistung sicherstellen",
+          "Die Informationen schützen, die die Organisation für ihre Geschäftstätigkeit benötigt"
+        ],
+        "skillLabel": "Information Security Management"
+      },
+      "ITIL-T1-004": {
+        "stem": "Was ist ein Grundprinzip?",
+        "explanation": "Grundprinzipien sind allgemeingültige, dauerhafte Empfehlungen, die Organisationen unter allen Umständen Orientierung geben können. Sie sind weder Regeln noch Prozesse und werden übernommen und an den jeweiligen Kontext angepasst.",
+        "options": [
+          "Eine Kennzahl zur Prüfung, ob ein Service die vereinbarten Ziele erreicht hat",
+          "Eine Empfehlung, die einer Organisation unter allen Umständen Orientierung gibt, unabhängig von Änderungen ihrer Ziele, Strategien oder Struktur",
+          "Ein Prozess, der die nötigen Schritte vom Service Design bis zum Live-Betrieb beschreibt",
+          "Eine verbindliche Regel, die bei jeder Initiative im Service Management ungeachtet des Organisationskontexts wortgetreu zu befolgen ist"
+        ],
+        "skillLabel": "Wesen eines Grundprinzips"
+      },
+      "ITIL-T1-005": {
+        "stem": "Wie definiert ITIL einen Service?",
+        "explanation": "Ein Service ermöglicht gemeinsame Wertschöpfung, indem er gewünschte Kundenergebnisse erleichtert und der Provider bestimmte Kosten und Risiken übernimmt. Ein Serviceangebot ist eine formelle Beschreibung, ein Produkt eine Ressourcenkonfiguration und eine Servicebeziehung die Zusammenarbeit.",
+        "options": [
+          "Formelle Beschreibung eines oder mehrerer Produkte und Ressourcen, die auf die Bedürfnisse einer bestimmten Konsumentengruppe zugeschnitten ist",
+          "Konfiguration der Ressourcen einer Organisation, die einem Konsumenten Wert bieten soll",
+          "Mittel zur gemeinsamen Wertschöpfung, das gewünschte Kundenergebnisse erleichtert, ohne dass Kunden bestimmte Kosten und Risiken selbst steuern müssen",
+          "Zusammenarbeit zwischen Service Provider und Servicekonsument zur Lieferung vereinbarter Outputs"
+        ],
+        "skillLabel": "Service"
+      },
+      "ITIL-T1-006": {
+        "stem": "Was ist eine der vier Dimensionen des Service Managements?",
+        "explanation": "Die vier Dimensionen sind Organisationen und Menschen, Informationen und Technologie, Partner und Lieferanten sowie Wertströme und Prozesse. Sie gelten für das gesamte Service Value System.",
+        "options": [
+          "Produkte und Services",
+          "Wertströme und Prozesse",
+          "Governance, Risiko und Compliance",
+          "Planen, Umsetzen, Prüfen, Handeln"
+        ],
+        "skillLabel": "Vier Dimensionen"
+      },
+      "ITIL-T1-007": {
+        "stem": "Ein komplexer Incident übersteigt das Fachwissen jedes einzelnen Teams. Mehrere Fachleute verschiedener Teams bearbeiten ihn gemeinsam, bis klar ist, wer am besten weitermachen kann. Wie heißt diese Technik?",
+        "explanation": "Beim Swarming arbeiten anfangs viele Stakeholder gemeinsam an einem Incident, bis sich zeigt, wer ihn am besten weiterbearbeitet und wer zu anderen Aufgaben zurückkehren kann.",
+        "options": [
+          "Eskalation",
+          "Fehlersteuerung",
+          "Swarming",
+          "Triage"
+        ],
+        "skillLabel": "Swarming"
+      },
+      "ITIL-T1-008": {
+        "stem": "Ein Verbesserungsteam erhebt als Ausgangsbasis die aktuelle Kundenzufriedenheit und die Lösungszeiten für Incidents. In welchem Schritt des Modells zur kontinuierlichen Verbesserung befindet es sich?",
+        "explanation": "Bei „Wo stehen wir jetzt?“ wird der Istzustand ermittelt, oft durch eine Erhebung von Ausgangswerten, an denen sich spätere Fortschritte messen lassen.",
+        "options": [
+          "Wo stehen wir jetzt?",
+          "Was ist die Vision?",
+          "Sind wir dort angekommen?",
+          "Maßnahmen ergreifen"
+        ],
+        "skillLabel": "Wo stehen wir jetzt?"
+      },
+      "ITIL-T1-009": {
+        "stem": "Welche Practice baut auf strategischer und taktischer Ebene Verbindungen zwischen der Organisation und ihren Stakeholdern auf und pflegt sie?",
+        "explanation": "Relationship Management knüpft und pflegt Beziehungen zu Stakeholdern auf strategischer und taktischer Ebene. Service Level Management legt geschäftsbezogene Ziele fest. Der Service Desk ist die zentrale Anlaufstelle für Anwender.",
+        "options": [
+          "Relationship Management",
+          "Service Level Management",
+          "Supplier Management",
+          "Service Desk"
+        ],
+        "skillLabel": "Relationship Management"
+      },
+      "ITIL-T1-010": {
+        "stem": "Eine Organisation will ihr Service-Desk-Tool ersetzen. Vor dem Neuentwurf beobachtet das Team, wie die Mitarbeiter das bisherige Tool nutzen und auf welche Funktionen sie angewiesen sind. Welches Grundprinzip wendet es an?",
+        "explanation": "„Dort beginnen, wo man steht“ empfiehlt, den Istzustand direkt zu beobachten und auf Wiederverwendbares zu prüfen, statt bei null anzufangen. Das bisherige Tool im Einsatz anzusehen ist eine direkte Beobachtung.",
+        "options": [
+          "Optimieren und automatisieren",
+          "Wertorientierung",
+          "Auf Einfachheit und Praktikabilität achten",
+          "Dort beginnen, wo man steht"
+        ],
+        "skillLabel": "Dort beginnen, wo man steht"
+      },
+      "ITIL-T1-011": {
+        "stem": "Welche Aussage zu Lösungszeiten für Incidents ist RICHTIG?",
+        "explanation": "ITIL empfiehlt, Zielzeiten für die Lösung zu vereinbaren, zu dokumentieren und zu kommunizieren, damit Anwender realistische Erwartungen haben. Die Zielzeiten variieren je nach Priorität.",
+        "options": [
+          "Für jeden Incident sollte unabhängig von den Auswirkungen die gleiche Zielzeit gelten",
+          "Zielzeiten sollten erst nach Behebung des Incidents festgelegt werden",
+          "Anwender sollten die Lösungszeiten nicht erfahren, um Beschwerden zu vermeiden, wenn der Support ein Ziel verfehlt",
+          "Zielzeiten für die Lösung sollten vereinbart, dokumentiert und kommuniziert werden, um realistische Erwartungen zu schaffen"
+        ],
+        "skillLabel": "Zielzeiten für Incidents"
+      },
+      "ITIL-T1-012": {
+        "stem": "Ein Unternehmen kauft einen Lohnabrechnungsservice ein. Der Finanzdirektor genehmigt das Budget, die Personalleiterin definiert die Anforderungen und trägt die Ergebnisverantwortung. Personalsachbearbeiter nutzen den Service täglich. Welche Rolle hat die Personalleiterin?",
+        "explanation": "Der Kunde definiert die Anforderungen an einen Service und verantwortet die Ergebnisse der Servicenutzung. Der Sponsor genehmigt das Budget und die Anwender nutzen den Service.",
+        "options": [
+          "Anwender",
+          "Lieferant",
+          "Kunde",
+          "Sponsor"
+        ],
+        "skillLabel": "Rollen der Servicekonsumenten"
+      },
+      "ITIL-T1-013": {
+        "stem": "Eine Organisation entscheidet zwischen Eigenbetrieb ihres Rechenzentrums und einem Cloud-Anbieter. Sie berücksichtigt Kosten, strategische Ausrichtung und verfügbares Fachwissen. Um welche Dimension des Service Managements geht es HAUPTSÄCHLICH?",
+        "explanation": "Die Dimension „Partner und Lieferanten“ umfasst Beziehungen zu anderen Organisationen und die Beschaffungsstrategie. Einflussfaktoren sind strategische Ausrichtung, Kultur, Ressourcenknappheit, Kosten, Fachwissen, externe Beschränkungen und Nachfragemuster.",
+        "options": [
+          "Informationen und Technologie",
+          "Organisationen und Menschen",
+          "Partner und Lieferanten",
+          "Wertströme und Prozesse"
+        ],
+        "skillLabel": "Partner und Lieferanten"
+      },
+      "ITIL-T1-014": {
+        "stem": "Welche Aussage zum Register für kontinuierliche Verbesserung (CIR) ist RICHTIG?",
+        "explanation": "Ein CIR erfasst und verwaltet Verbesserungsideen bis zur abschließenden Maßnahme und hilft bei der Priorisierung. Eine Organisation kann mehrere CIRs auf unterschiedlichen Ebenen führen.",
+        "options": [
+          "Es dient zur Nachverfolgung und Verwaltung von Verbesserungsideen von der Erfassung bis zur abschließenden Maßnahme",
+          "Es listet alle autorisierten und zur Umsetzung eingeplanten Changes auf",
+          "Es erfasst nur Verbesserungsvorschläge der obersten Leitung, die im nächsten Geschäftsjahr finanziert werden sollen",
+          "Es ist die Datenbank der Configuration Items und ihrer Beziehungen"
+        ],
+        "skillLabel": "Register für kontinuierliche Verbesserung"
+      },
+      "ITIL-T1-015": {
+        "stem": "Wie definiert ITIL ein Event?",
+        "explanation": "Ein Event ist jede für das Management eines Service oder anderen Configuration Item bedeutsame Zustandsänderung. Meist wird sie durch Meldungen von Überwachungstools erkannt. Die übrigen Antworten beschreiben Incident, Known Error und Change.",
+        "options": [
+          "Ein analysiertes Problem, das noch nicht dauerhaft behoben wurde",
+          "Jede Zustandsänderung, die für das Management eines Service oder eines anderen Configuration Item von Bedeutung ist",
+          "Eine ungeplante Serviceunterbrechung oder eine von Anwendern gemeldete Minderung der Servicequalität",
+          "Hinzufügen, Ändern oder Entfernen von etwas, das Services beeinflussen könnte"
+        ],
+        "skillLabel": "Definition eines Events"
+      },
+      "ITIL-T1-016": {
+        "stem": "Welche Aktivität gehört zur Problemidentifizierung?",
+        "explanation": "Zur Problemidentifizierung gehören Trendanalysen von Incident-Datensätzen, das Erkennen doppelter und wiederkehrender Fälle sowie Informationen aus Major Incidents und von Lieferanten, Entwicklern und Testern. Workarounds zu dokumentieren gehört zur Problemsteuerung, die übrigen Aktivitäten zur Fehlersteuerung.",
+        "options": [
+          "Status ungelöster Known Errors erneut bewerten",
+          "Einen Workaround im Datensatz eines Known Error dokumentieren",
+          "Einen Change zur Umsetzung einer dauerhaften Lösung beantragen",
+          "Incident-Datensätze auf Trends untersuchen"
+        ],
+        "skillLabel": "Problemidentifizierung"
+      },
+      "ITIL-T1-017": {
+        "stem": "Welche Aussage beschreibt das Grundprinzip „Iterative Weiterentwicklung mit Feedback“ AM BESTEN?",
+        "explanation": "Das Prinzip rät davon ab, alles gleichzeitig anzugehen. Auch große Initiativen erfolgen iterativ in kleinen Abschnitten. Feedbackschleifen ermöglichen Neubewertungen und Anpassungen bei veränderten Umständen.",
+        "options": [
+          "Verbesserungen nur liefern, wenn alle Stakeholder vorab den gesamten Umfang formell genehmigt haben",
+          "Erst nach Entwurf und Test der Gesamtlösung etwas liefern, damit Kunden zu einem einzigen Einführungstermin nur das fertige Ergebnis sehen",
+          "Die Arbeit in kleine, überschaubare Abschnitte gliedern, die zeitnah abschließbar sind, mit Feedback vor, während und nach jedem Abschnitt",
+          "Einmal jährlich Kundenfeedback einholen und daraus den Verbesserungsplan für das Folgejahr ableiten"
+        ],
+        "skillLabel": "Iterative Weiterentwicklung mit Feedback"
+      },
+      "ITIL-T1-018": {
+        "stem": "Welche Art von Change ist risikoarm, vorab autorisiert, gut verstanden und vollständig dokumentiert und kann ohne weitere Autorisierung umgesetzt werden?",
+        "explanation": "Standard-Changes sind risikoarm, vorab autorisiert, gut verstanden und vollständig dokumentiert. Sie werden oft als Service Requests angestoßen. Ihr Risiko wird bei Erstellung des Verfahrens bewertet und nicht bei jeder Durchführung.",
+        "options": [
+          "Normaler Change",
+          "Standard-Change",
+          "Geringfügiger Change",
+          "Notfall-Change"
+        ],
+        "skillLabel": "Standard-Change"
+      },
+      "ITIL-T1-019": {
+        "stem": "Ein Schulungsteam stellt Videolektionen bereit. Dadurch können neue Mitarbeiter Aufträge ohne Hilfe einer Führungskraft bearbeiten. Was ist die Fähigkeit zur selbstständigen Auftragsbearbeitung?",
+        "explanation": "Ein Output ist ein materieller oder immaterieller Liefergegenstand einer Aktivität, hier die Videos. Ein Ergebnis ist ein durch einen oder mehrere Outputs ermöglichtes Resultat für einen Stakeholder, hier das selbstständige Arbeiten.",
+        "options": [
+          "Ein Serviceangebot",
+          "Ein Ergebnis",
+          "Eine Utility",
+          "Ein Output"
+        ],
+        "skillLabel": "Outputs und Ergebnisse"
+      },
+      "ITIL-T1-020": {
+        "stem": "Was sind die Inputs des ITIL Service Value Systems?",
+        "explanation": "Chancen und Nachfrage lösen Aktivitäten im Service Value System aus. Sein Output ist Wert. Eine Chance bietet die Möglichkeit zur Wertsteigerung oder Verbesserung. Nachfrage ist der Bedarf an Produkten und Services.",
+        "options": [
+          "Chancen und Nachfrage",
+          "Utility und Warranty",
+          "Outputs und Ergebnisse",
+          "Kosten und Risiken"
+        ],
+        "skillLabel": "Inputs des SVS"
+      },
+      "ITIL-T1-021": {
+        "stem": "Welche Practice überführt neue oder geänderte Hardware, Software, Dokumentation, Prozesse oder andere Komponenten in Live-Umgebungen?",
+        "explanation": "Deployment Management überführt neue oder geänderte Komponenten in Live-Umgebungen und gegebenenfalls auch in Test- oder Staging-Umgebungen. Release Management macht Services und Funktionen zur Nutzung verfügbar.",
+        "options": [
+          "Change Enablement",
+          "Deployment Management",
+          "Service Configuration Management",
+          "Release Management"
+        ],
+        "skillLabel": "Deployment Management"
+      },
+      "ITIL-T1-022": {
+        "stem": "Anwender können einen Netzwerkdrucker nicht nutzen. Während der Ursachenklärung empfiehlt der Service Desk, Dokumente an einen zweiten Drucker auf derselben Etage zu senden. Was ist das?",
+        "explanation": "Ein Workaround verringert oder beseitigt die Auswirkungen eines Incidents oder Problems, für das noch keine vollständige Lösung vorliegt. Er kann im Datensatz eines Known Error dokumentiert werden.",
+        "options": [
+          "Ein Standard-Change",
+          "Ein Service Request",
+          "Ein Workaround",
+          "Ein Known Error"
+        ],
+        "skillLabel": "Workaround"
+      },
+      "ITIL-T1-023": {
+        "stem": "Eine kritische Sicherheitslücke wird aktiv ausgenutzt. Ein Patch muss sofort eingespielt werden. Welche Aussage zu diesem Change ist RICHTIG?",
+        "explanation": "Notfall-Changes müssen schnellstmöglich umgesetzt werden, etwa zur Behebung eines Incidents oder zum Einspielen eines Sicherheitspatches. Bewertung und Autorisierung erfolgen beschleunigt, teils mit eigener Change-Autorität. Der Change wird trotzdem gesteuert.",
+        "options": [
+          "Als Standard-Change erfordert er weder Bewertung noch Autorisierung",
+          "Mangels Zeit zur Dokumentation muss er nicht erfasst werden",
+          "Als Notfall-Change wird er beschleunigt bewertet und autorisiert",
+          "Als normaler Change muss er bis zur nächsten regulären Prüfungssitzung warten"
+        ],
+        "skillLabel": "Notfall-Change"
+      },
+      "ITIL-T1-024": {
+        "stem": "Ein Team plant die Automatisierung eines manuellen Genehmigungsprozesses mit elf Schritten, von denen vier keinen Wert schaffen. Was sollte es gemäß den Grundprinzipien ZUERST tun?",
+        "explanation": "„Optimieren und automatisieren“ empfiehlt, die Arbeit vor der Automatisierung möglichst weit zu optimieren. Ein schlechter Prozess scheitert automatisiert nur schneller. Auch „Auf Einfachheit und Praktikabilität achten“ spricht dafür, Schritte ohne Wertbeitrag zu entfernen.",
+        "options": [
+          "Den Prozess vereinfachen und optimieren, dann den Rest automatisieren",
+          "Den manuellen Prozess beibehalten, weil Automatisierung die Sichtbarkeit verringert",
+          "Alle elf Schritte automatisieren, damit der Prozess sofort schneller läuft",
+          "Die vier Schritte ohne Wertbeitrag automatisieren, da sie am einfachsten sind"
+        ],
+        "skillLabel": "Vor der Automatisierung optimieren"
+      },
+      "ITIL-T1-025": {
+        "stem": "Welche Aussage zur Fehlersteuerung ist RICHTIG?",
+        "explanation": "Die Fehlersteuerung verwaltet Known Errors, ermittelt mögliche dauerhafte Lösungen, die einen Change-Antrag auslösen können, und bewertet ungelöste Known Errors regelmäßig neu. Dazu gehört die Verbesserung ihrer Workarounds.",
+        "options": [
+          "Sie ist die erste Phase des Problem Managements, in der anhand von Trends in Incident-Datensätzen neue Probleme erkannt werden",
+          "Sie stellt nach einer Unterbrechung den normalen Servicebetrieb schnellstmöglich wieder her",
+          "Nur der Service Desk führt sie bei Fehlermeldungen von Anwendern durch",
+          "Sie verwaltet Known Errors und ermittelt mögliche dauerhafte Lösungen, die zu einem Change-Antrag führen können"
+        ],
+        "skillLabel": "Fehlersteuerung"
+      },
+      "ITIL-T1-026": {
+        "stem": "Welchen Zweck hat die Practice Service Configuration Management?",
+        "explanation": "Service Configuration Management pflegt genaue und verlässliche Informationen zur Konfiguration der Services und ihrer unterstützenden Configuration Items (CIs) einschließlich der Beziehungen. Für den finanziellen Lebenszyklus ist IT Asset Management zuständig.",
+        "options": [
+          "Services systematisch beobachten und ausgewählte Zustandsänderungen als Events erfassen",
+          "Durch Risikobewertung und Autorisierung die Zahl erfolgreicher Changes maximieren",
+          "Den finanziellen und vertraglichen Lebenszyklus aller eigenen IT-Assets vom Kauf bis zur Entsorgung planen und steuern",
+          "Genaue und verlässliche Informationen über Services und unterstützende CIs bei Bedarf zur richtigen Zeit am richtigen Ort verfügbar machen"
+        ],
+        "skillLabel": "Service Configuration Management"
+      },
+      "ITIL-T1-027": {
+        "stem": "Welche Aussage zum Change-Zeitplan ist RICHTIG?",
+        "explanation": "Der Change-Zeitplan hilft, Changes zu planen, die Kommunikation zu unterstützen, Konflikte zu vermeiden und Ressourcen zuzuweisen. Er liefert auch Informationen für Incident Management, Problem Management und Verbesserungsplanung.",
+        "options": [
+          "Er enthält jeden vorab autorisierten Standard-Change samt schrittweiser Anleitung",
+          "Er enthält nur Notfall-Changes, da normale Changes separat geplant werden",
+          "Nur die Change-Autorität nutzt ihn, andere Practices erhalten ihn nicht",
+          "Er hilft bei der Planung von Changes, der Kommunikation, der Konfliktvermeidung und der Ressourcenzuweisung"
+        ],
+        "skillLabel": "Change-Zeitplan"
+      },
+      "ITIL-T1-028": {
+        "stem": "Welcher Begriff fehlt? Warranty bezeichnet [?], dass ein Produkt oder Service die vereinbarten Anforderungen erfüllen wird.",
+        "explanation": "Warranty ist die Zusicherung, dass ein Produkt oder Service vereinbarte Anforderungen erfüllen wird. Sie beschreibt, wie der Service seine Leistung erbringt. Die zur Bedarfsdeckung angebotene Funktionalität ist die Utility.",
+        "options": [
+          "die Zusicherung",
+          "die Funktionalität",
+          "das Ergebnis",
+          "den Wert"
+        ],
+        "skillLabel": "Utility und Warranty"
+      },
+      "ITIL-T1-029": {
+        "stem": "Welche Aktivität der Wertschöpfungskette sorgt für ein gutes Verständnis der Stakeholderbedürfnisse, Transparenz, kontinuierliche Beteiligung und gute Beziehungen zu allen Stakeholdern?",
+        "explanation": "„Einbinden“ soll ein gutes Verständnis der Stakeholderbedürfnisse, Transparenz, kontinuierliche Beteiligung und gute Beziehungen zu allen Stakeholdern gewährleisten. Hier findet der wesentliche Kontakt zu Kunden, Anwendern und Lieferanten statt.",
+        "options": [
+          "Design und Transition",
+          "Bereitstellen und unterstützen",
+          "Planen",
+          "Einbinden"
+        ],
+        "skillLabel": "Einbinden"
+      },
+      "ITIL-T1-030": {
+        "stem": "Was ist ein Beispiel für einen Service Request?",
+        "explanation": "Service Requests sind von Anwendern ausgelöste, vordefinierte Anfragen, die zur normalen Servicebereitstellung gehören, etwa nach Passwortzurücksetzung, Laptop, Auskunft oder Zugriff. Ein Ausfall ist ein Incident. Die Ursachenklärung gehört zum Problem Management.",
+        "options": [
+          "Ein Überwachungstool zeigt an, dass eine Festplatte vollläuft",
+          "Ein Server fällt aus und das Lohnabrechnungssystem steht still",
+          "Ein Anwender bittet um Zurücksetzen seines Passworts",
+          "Ein wiederkehrender Netzwerkfehler erfordert eine Ursachenanalyse"
+        ],
+        "skillLabel": "Beispiele für Service Requests"
+      },
+      "ITIL-T1-031": {
+        "stem": "Ein Change-Team arbeitet hinter verschlossenen Türen und teilt seine Pläne nicht mit. Andere Teams beginnen, sich gegen den Change zu wehren und Gerüchte zu verbreiten. Welches Grundprinzip würde AM MEISTEN helfen?",
+        "explanation": "Nach „Zusammenarbeiten und Sichtbarkeit fördern“ führen verborgene Arbeiten zu Vermutungen und Widerstand. Wer Arbeit und Entscheidungen sichtbar macht und die richtigen Personen einbezieht, schafft Vertrauen und Unterstützung.",
+        "options": [
+          "Ganzheitlich denken und arbeiten",
+          "Dort beginnen, wo man steht",
+          "Zusammenarbeiten und Sichtbarkeit fördern",
+          "Optimieren und automatisieren"
+        ],
+        "skillLabel": "Zusammenarbeiten und Sichtbarkeit fördern"
+      },
+      "ITIL-T1-032": {
+        "stem": "Wie definiert ITIL einen Known Error?",
+        "explanation": "Ein Known Error ist ein analysiertes, aber ungelöstes Problem. Oft wird es mit einem Workaround erfasst, während nach einer dauerhaften Lösung gesucht wird.",
+        "options": [
+          "Ein in der Wissensdatenbank dokumentierter Workaround",
+          "Ein Incident, dessen Ursache gefunden und dauerhaft behoben wurde",
+          "Ein Event, das auf den Betrieb eines Configuration Item außerhalb seiner Grenzwerte hinweist",
+          "Ein analysiertes, aber noch nicht gelöstes Problem"
+        ],
+        "skillLabel": "Known Error"
+      },
+      "ITIL-T1-033": {
+        "stem": "Was ist eine wesentliche Voraussetzung für ein erfolgreiches Service Level Agreement?",
+        "explanation": "Erfolgreiche SLAs beziehen sich auf einen definierten Service im Servicekatalog und auf festgelegte Ergebnisse, nicht nur auf Betriebskennzahlen. Sie spiegeln eine Vereinbarung zwischen Provider und Konsument wider und sind einfach und verständlich formuliert.",
+        "options": [
+          "Es sollte alle durch Überwachungstools erfassbaren Kennzahlen enthalten",
+          "Es sollte sich auf definierte Ergebnisse beziehen und nicht nur auf Betriebskennzahlen",
+          "Der Provider sollte es allein anhand seiner eigenen Kapazitäten festlegen",
+          "Es sollte technisch detailliert formuliert sein, damit Ingenieure es messen können"
+        ],
+        "skillLabel": "Anforderungen an SLAs"
+      },
+      "ITIL-T1-034": {
+        "stem": "Welche Empfehlung gilt für das Service Request Management?",
+        "explanation": "Service Requests sind vordefiniert und vorhersehbar. Daher sollte ihre Erfüllung möglichst standardisiert und automatisiert werden. Richtlinien sollten festlegen, welche Anfragen kaum oder keine zusätzliche Genehmigung erfordern.",
+        "options": [
+          "Jeden Service Request sollte vor Bearbeitungsbeginn der direkte Vorgesetzte des Antragstellers autorisieren",
+          "Service Requests und ihre Erfüllung sollten möglichst standardisiert und automatisiert werden",
+          "Jeder Service Request sollte bei Eingang individuell gestaltet werden",
+          "Service Requests sollten zur schnellen Behebung als Incidents behandelt werden"
+        ],
+        "skillLabel": "Standardisierung von Service Requests"
+      },
+      "ITIL-T1-035": {
+        "stem": "Ein Unternehmen wechselt zu einem extern gehosteten E-Mail-Service. Welche Kosten ENTFALLEN für den Konsumenten beispielsweise?",
+        "explanation": "Entfallende Kosten für den Konsumenten gehören zum Wertversprechen, etwa für nicht mehr benötigtes Personal und Hardware. Abonnement, Schulungszeit und zusätzliche Bandbreite sind Kosten, die dem Konsumenten durch die Nutzung entstehen.",
+        "options": [
+          "Die für den Zugang zum Rechenzentrum des Providers nötige Bandbreitenerhöhung",
+          "Die monatliche Abogebühr an den Provider für jedes Benutzerpostfach",
+          "Die Gehälter der zuvor für die Wartung interner Mailserver zuständigen Mitarbeiter",
+          "Die Schulungszeit der Mitarbeiter für den neuen E-Mail-Client des Providers"
+        ],
+        "skillLabel": "Kosten und Risiken"
+      },
+      "ITIL-T1-036": {
+        "stem": "Welche Aussage zur Service-Wertschöpfungskette ist RICHTIG?",
+        "explanation": "Die sechs Aktivitäten sind miteinander verbunden und in vielen Reihenfolgen zu Wertströmen für bestimmte Szenarien kombinierbar. Jede Aktivität nutzt mehrere Practices und jede Practice kann zu mehreren Aktivitäten beitragen.",
+        "options": [
+          "Ihre Aktivitäten lassen sich je nach Situation in unterschiedlicher Reihenfolge zu Wertströmen kombinieren",
+          "Jede Aktivität wird von genau einer ihr zugeordneten Practice ausgeführt",
+          "Sie gilt nur für neue Services, nicht für Änderungen bestehender Services",
+          "Ihre Aktivitäten müssen stets in derselben festen Reihenfolge von „Planen“ bis „Bereitstellen und unterstützen“ ablaufen"
+        ],
+        "skillLabel": "Wertschöpfungskette und Wertströme"
+      },
+      "ITIL-T1-037": {
+        "stem": "Ein Team beschleunigt die Incident-Erfassung. Dadurch entsteht ein Rückstau bei den bearbeitenden Second-Level-Teams. Welches Grundprinzip wurde NICHT angewandt?",
+        "explanation": "„Ganzheitlich denken und arbeiten“ betont die Zusammenhänge aller Services und Elemente. Ergebnisse leiden, wenn die Organisation nur einzelne Teile statt des Ganzen betrachtet. Die Optimierung eines Schritts schuf anderswo im Wertstrom ein Problem.",
+        "options": [
+          "Dort beginnen, wo man steht",
+          "Iterative Weiterentwicklung mit Feedback",
+          "Ganzheitlich denken und arbeiten",
+          "Auf Einfachheit und Praktikabilität achten"
+        ],
+        "skillLabel": "Ganzheitlich denken und arbeiten"
+      },
+      "ITIL-T1-038": {
+        "stem": "Ein Softwarelieferant verfehlt wiederholt vereinbarte Liefertermine, was mehrere Services beeinträchtigt. Welche Practice ist VORRANGIG für den Umgang damit zuständig?",
+        "explanation": "Supplier Management sorgt für angemessene Steuerung der Lieferanten und ihrer Leistung, um hochwertige Produkte und Services reibungslos bereitzustellen. Relationship Management befasst sich umfassender mit Stakeholdern.",
+        "options": [
+          "Relationship Management",
+          "Service Level Management",
+          "Supplier Management",
+          "Release Management"
+        ],
+        "skillLabel": "Supplier Management"
+      },
+      "ITIL-T1-039": {
+        "stem": "Ein Provider erreicht jeden Monat sämtliche SLA-Ziele, doch die Kunden sind mit dem Service unzufrieden. Wie wird diese Situation häufig genannt?",
+        "explanation": "Beim Wassermeloneneffekt wirken SLAs außen grün (Ziele erreicht), sind aber innen rot (Kunden unzufrieden). Das passiert, wenn SLAs Betriebskennzahlen statt der für Kunden wertvollen Ergebnisse messen.",
+        "options": [
+          "Ermüdung durch Service Requests",
+          "Ein Known Error",
+          "Der Wassermeloneneffekt bei SLAs",
+          "Ein Verstoß gegen die Service-Warranty"
+        ],
+        "skillLabel": "Wassermeloneneffekt"
+      },
+      "ITIL-T1-040": {
+        "stem": "Welche Fähigkeit ist laut ITIL für Mitarbeiter am Service Desk AM WICHTIGSTEN?",
+        "explanation": "Mitarbeiter am Service Desk brauchen keine tiefen technischen Kenntnisse. Wichtig sind Kundenservice, Empathie, Analyse und Priorisierung von Incidents, wirksame Kommunikation und emotionale Intelligenz.",
+        "options": [
+          "Fundierte Kenntnis des Quellcodes der Anwendungen",
+          "Fähigkeit zum Entwurf von Netzwerkarchitekturen",
+          "Einfühlungsvermögen und guter Kundenservice",
+          "Erfahrung mit Lieferantenvertragsverhandlungen"
+        ],
+        "skillLabel": "Kompetenzen am Service Desk"
+      },
+      "ITIL-T2-001": {
+        "stem": "Welchen Zweck hat die Practice Incident Management?",
+        "explanation": "Incident Management minimiert negative Auswirkungen von Incidents durch schnellstmögliche Wiederherstellung des normalen Servicebetriebs. Ursachen zu ermitteln, um künftige Incidents zu verringern, gehört zum Problem Management.",
+        "options": [
+          "Negative Auswirkungen von Incidents durch schnellstmögliche Wiederherstellung des normalen Servicebetriebs minimieren",
+          "Sicherstellen, dass der Service Desk jeden Incident beim Erstkontakt behebt",
+          "Jeden Incident genau erfassen, damit Konfigurationsdatensätze aktuell bleiben",
+          "Wahrscheinlichkeit und Auswirkungen künftiger Incidents durch Erkennen und Beseitigen tatsächlicher und möglicher Ursachen verringern"
+        ],
+        "skillLabel": "Zweck des Incident Managements"
+      },
+      "ITIL-T2-002": {
+        "stem": "Welche Aussage zur kontinuierlichen Verbesserung ist RICHTIG?",
+        "explanation": "Kontinuierliche Verbesserung findet in allen Bereichen und auf allen Ebenen der Organisation statt und liegt in der Verantwortung aller. Ein kleines, eigens dafür zuständiges Team kann sie leiten, vorantreiben und Aktivitäten koordinieren.",
+        "options": [
+          "Sie betrifft nur die Wertschöpfungskettenaktivität „Bereitstellen und unterstützen“",
+          "Alle in der Organisation tragen Verantwortung dafür, auch wenn ein kleines Team die Führung übernehmen kann",
+          "Sie sollte erst beginnen, wenn ein Service ein ganzes Jahr ohne Incidents lief",
+          "Ein spezielles Verbesserungsteam ist allein verantwortlich, andere Mitarbeiter sollten nicht beteiligt sein"
+        ],
+        "skillLabel": "Verantwortung für kontinuierliche Verbesserung"
+      },
+      "ITIL-T2-003": {
+        "stem": "Wie definiert ITIL ein IT-Asset?",
+        "explanation": "Ein IT-Asset ist jede Komponente von finanziellem Wert, die zur Bereitstellung eines IT-Produkts oder IT-Service beitragen kann. Eine Komponente, die zur Servicebereitstellung verwaltet werden muss, ist ein Configuration Item.",
+        "options": [
+          "Eine Ressourcenkonfiguration, die einem Konsumenten Wert bieten soll",
+          "Jede Komponente, die zur Bereitstellung eines IT-Service verwaltet werden muss",
+          "Eine Version eines Service oder eines anderen Configuration Item, die Konsumenten zur Nutzung bereitsteht",
+          "Jede Komponente von finanziellem Wert, die zur Bereitstellung eines IT-Produkts oder IT-Service beitragen kann"
+        ],
+        "skillLabel": "Definition eines IT-Assets"
+      },
+      "ITIL-T2-004": {
+        "stem": "Nach welchem Grundprinzip sollte alles, was eine Organisation tut, direkt oder indirekt mit Wert für sie selbst, ihre Kunden und andere Stakeholder verbunden sein?",
+        "explanation": "Gemäß „Wertorientierung“ sollten alle Aktivitäten direkt oder indirekt zum Wert für Stakeholder beitragen. Zuerst muss klar sein, wer der Servicekonsument ist und wie er Wert wahrnimmt.",
+        "options": [
+          "Auf Einfachheit und Praktikabilität achten",
+          "Wertorientierung",
+          "Zusammenarbeiten und Sichtbarkeit fördern",
+          "Ganzheitlich denken und arbeiten"
+        ],
+        "skillLabel": "Wertorientierung"
+      },
+      "ITIL-T2-005": {
+        "stem": "Wie definiert ITIL Wert?",
+        "explanation": "Wert umfasst die wahrgenommenen Vorteile, die Nützlichkeit und die Bedeutung einer Sache. Er ist subjektiv und hängt vom Stakeholder ab. Funktionalität ist Utility, ein durch Outputs ermöglichtes Resultat ist ein Ergebnis.",
+        "options": [
+          "Geldbetrag, den ein Konsument für ein Produkt oder einen Service bezahlt",
+          "Funktionalität eines Produkts oder Service zur Erfüllung eines Bedarfs",
+          "Durch einen oder mehrere Outputs ermöglichtes Resultat für einen Stakeholder",
+          "Die wahrgenommenen Vorteile, die Nützlichkeit und die Bedeutung einer Sache"
+        ],
+        "skillLabel": "Wert"
+      },
+      "ITIL-T2-006": {
+        "stem": "Welches Thema gehört zur Dimension „Organisationen und Menschen“?",
+        "explanation": "„Organisationen und Menschen“ umfasst formelle Strukturen, Rollen, Verantwortlichkeiten, Kultur sowie Kompetenzen und Fähigkeiten der Mitarbeiter. Tools gehören zu „Informationen und Technologie“, Verträge zu „Partner und Lieferanten“ und Arbeitsabläufe zu „Wertströme und Prozesse“.",
+        "options": [
+          "Rollen, Verantwortlichkeiten, Kultur und Kompetenzen der Mitarbeiter",
+          "Workflow-Tools und Wissensdatenbanken des Service Desk",
+          "Verträge und Vereinbarungen mit dem Cloud-Anbieter der Organisation",
+          "Schrittfolge zur Erfüllung einer Anfrage nach einem neuen Laptop"
+        ],
+        "skillLabel": "Organisationen und Menschen"
+      },
+      "ITIL-T2-007": {
+        "stem": "Was sollte ein Incident-Datensatz enthalten, um künftige Diagnosen und Lösungen zu unterstützen?",
+        "explanation": "Incident-Datensätze sollten Symptome, geschäftliche Auswirkungen, betroffene CIs sowie abgeschlossene und geplante Maßnahmen mit Zeitstempeln und Angaben zu Beteiligten enthalten.",
+        "options": [
+          "Den vollständigen Change-Zeitplan für den Monat des Incidents",
+          "Nur den Namen des meldenden Anwenders und das Abschlussdatum beim Service Desk",
+          "Symptome, geschäftliche Auswirkungen, betroffene Configuration Items, ergriffene Maßnahmen und Lösung",
+          "Die Kosten des Incidents zur Abrechnung mit der meldenden Abteilung"
+        ],
+        "skillLabel": "Incident-Datensätze"
+      },
+      "ITIL-T2-008": {
+        "stem": "In welchem Schritt des Modells zur kontinuierlichen Verbesserung wird geprüft, ob die geplante Verbesserung erreicht wurde?",
+        "explanation": "„Sind wir dort angekommen?“ prüft den Fortschritt anhand der messbaren Ziele aus „Wo wollen wir hin?“ und der Ausgangswerte aus „Wo stehen wir jetzt?“.",
+        "options": [
+          "Wie halten wir die Dynamik aufrecht?",
+          "Sind wir dort angekommen?",
+          "Wo stehen wir jetzt?",
+          "Wo wollen wir hin?"
+        ],
+        "skillLabel": "Sind wir dort angekommen?"
+      },
+      "ITIL-T2-009": {
+        "stem": "Welchen Zweck hat die Practice Monitoring and Event Management?",
+        "explanation": "Monitoring and Event Management beobachtet Services und ihre Komponenten systematisch, erfasst ausgewählte, als Events erkannte Zustandsänderungen und meldet sie, damit angemessen reagiert werden kann.",
+        "options": [
+          "Services und Servicekomponenten systematisch beobachten und ausgewählte, als Events erkannte Zustandsänderungen erfassen und melden",
+          "Sicherstellen, dass bei Bedarf genaue Informationen zur Konfiguration von Services verfügbar sind",
+          "Den Bedarf aller Anwender an der Behebung von Incidents und ihre Service Requests erfassen",
+          "Nach einer ungeplanten Unterbrechung eines Service oder einer Servicekomponente den Normalbetrieb schnellstmöglich wiederherstellen"
+        ],
+        "skillLabel": "Monitoring and Event Management"
+      },
+      "ITIL-T2-010": {
+        "stem": "Bei einer Prozessprüfung entdeckt ein Team einen Bericht, der wöchentlich zwei Stunden Arbeit kostet und den niemand liest. Was empfiehlt „Auf Einfachheit und Praktikabilität achten“?",
+        "explanation": "„Auf Einfachheit und Praktikabilität achten“ empfiehlt, mit möglichst wenigen Schritten auszukommen und Prozesse, Services, Maßnahmen oder Kennzahlen ohne Wertbeitrag zu entfernen. Auch die Automatisierung eines ungelesenen Berichts verschwendet Aufwand.",
+        "options": [
+          "Den Bericht weiter wöchentlich erstellen, falls ein Prüfer ihn künftig sehen möchte",
+          "Den Bericht abschaffen, da Schritte ohne Wertbeitrag entfallen sollten",
+          "Den Bericht automatisieren, damit die Erstellung weniger Zeit braucht",
+          "Einen externen Berater das Layout neu gestalten lassen"
+        ],
+        "skillLabel": "Auf Einfachheit und Praktikabilität achten"
+      },
+      "ITIL-T2-011": {
+        "stem": "Welche Aussage zu Major Incidents ist RICHTIG?",
+        "explanation": "ITIL empfiehlt für Major Incidents einen eigenen Prozess. Komplexe Incidents können ein temporäres Team aus mehreren Stakeholdergruppen erfordern. In Extremfällen können Notfallwiederherstellungspläne aktiviert werden.",
+        "options": [
+          "Ein Major Incident wird wie jeder andere Incident hoher Dringlichkeit bearbeitet",
+          "Nur leitende Führungskräfte können Major Incidents melden",
+          "Major Incidents werden direkt vom Problem Management statt vom Incident Management bearbeitet",
+          "Für Major Incidents sollte es einen eigenen Prozess geben, manchmal wird ein temporäres Team gebildet"
+        ],
+        "skillLabel": "Major Incidents"
+      },
+      "ITIL-T2-012": {
+        "stem": "Ein Mobilfunkanbieter bietet einen Tarif mit Mobiltelefon, monatlich 20 GB Datenvolumen und telefonischem technischem Support an. Was ist das Mobiltelefon in diesem Serviceangebot?",
+        "explanation": "Ein Serviceangebot kann Waren umfassen, deren Eigentum wie beim Mobiltelefon auf den Konsumenten übergeht, außerdem Ressourcenzugang (Datenvolumen) und Serviceaktionen (Telefonsupport).",
+        "options": [
+          "Eine Ware",
+          "Eine Serviceaktion",
+          "Zugang zu einer Ressource",
+          "Eine Servicebeziehung"
+        ],
+        "skillLabel": "Serviceangebot"
+      },
+      "ITIL-T2-013": {
+        "stem": "Welche Aussage zu externen Einflussfaktoren auf die vier Dimensionen ist RICHTIG?",
+        "explanation": "Service Provider agieren in einem veränderlichen Umfeld. Externe Faktoren beeinflussen die vier Dimensionen. Unter PESTLE fasst man häufig politische, wirtschaftliche, soziale, technologische, rechtliche und ökologische Faktoren zusammen.",
+        "options": [
+          "Externe Faktoren beeinflussen ausschließlich die Dimension „Partner und Lieferanten“",
+          "Nur technologische Faktoren wirken auf die vier Dimensionen, da diese die praktische Funktionsweise von IT-Services beschreiben",
+          "Externe Faktoren fallen nicht unter Service Management und sollten ignoriert werden",
+          "Politische, wirtschaftliche, soziale, technologische, rechtliche und ökologische Faktoren schränken sie ein oder beeinflussen sie"
+        ],
+        "skillLabel": "PESTLE"
+      },
+      "ITIL-T2-014": {
+        "stem": "Eine Verbesserung hat ihre Ziele erreicht. Das Team teilt nun die Ergebnisse in der Organisation und sucht nach der nächsten Verbesserung. Welcher Modellschritt ist das?",
+        "explanation": "Bei „Wie halten wir die Dynamik aufrecht?“ werden neue Verhaltensweisen gefestigt, Erfolge kommuniziert und weitere Verbesserungsmöglichkeiten gesucht, um die Verbesserung zu erhalten.",
+        "options": [
+          "Wie halten wir die Dynamik aufrecht?",
+          "Was ist die Vision?",
+          "Sind wir dort angekommen?",
+          "Maßnahmen ergreifen"
+        ],
+        "skillLabel": "Dynamik aufrechterhalten"
+      },
+      "ITIL-T2-015": {
+        "stem": "Welchen Zweck hat die Practice Release Management?",
+        "explanation": "Release Management macht neue und geänderte Services und Funktionen nutzbar. Deployment kann getrennt vom Release erfolgen, etwa wenn Funktionen installiert, aber erst später aktiviert werden.",
+        "options": [
+          "Die Informationen der Organisation schützen",
+          "Neue und geänderte Services und Funktionen zur Nutzung verfügbar machen",
+          "Neue oder geänderte Hard- und Software in Live-Umgebungen überführen",
+          "Changes autorisieren und den Change-Zeitplan verwalten"
+        ],
+        "skillLabel": "Release Management"
+      },
+      "ITIL-T2-016": {
+        "stem": "Welchen Zweck hat die Practice Problem Management?",
+        "explanation": "Problem Management verringert Wahrscheinlichkeit und Auswirkungen von Incidents, indem es tatsächliche und mögliche Ursachen ermittelt und Workarounds und Known Errors verwaltet.",
+        "options": [
+          "Geschäftsbezogene Ziele für die Serviceleistung festlegen und die Bereitstellung daran messen und steuern",
+          "Wahrscheinlichkeit und Auswirkungen von Incidents durch Erkennen tatsächlicher und möglicher Ursachen sowie Verwalten von Workarounds und Known Errors verringern",
+          "Negative Auswirkungen von Incidents durch schnellstmögliche Wiederherstellung des normalen Servicebetriebs minimieren",
+          "Bedarf an der Behebung von Incidents und Service Requests erfassen und als erste und zentrale Anlaufstelle aller Anwender dienen"
+        ],
+        "skillLabel": "Zweck des Problem Managements"
+      },
+      "ITIL-T2-017": {
+        "stem": "Welches bekannte Risiko besteht bei „Dort beginnen, wo man steht“, wenn man sich allein auf Messungen verlässt?",
+        "explanation": "Nach „Dort beginnen, wo man steht“ unterstützen Messungen die Analyse, sollten die Beobachtung aber nicht ersetzen, denn das Messen kann Ergebnisse beeinflussen. Daten sollten am Ort der Arbeit überprüft werden.",
+        "options": [
+          "Messungen sind stets genau und vollständig, sodass eine direkte Beobachtung der aktuellen Arbeit unnötig ist",
+          "Messungen können das gemessene Verhalten verändern, daher sollten Daten mit direkten Beobachtungen abgeglichen werden",
+          "Messen dauert so lange, dass man darauf verzichten und lieber eine neue Lösung entwerfen sollte",
+          "Die Messung des Istzustands macht die Beteiligung der Ausführenden überflüssig"
+        ],
+        "skillLabel": "Messung des Istzustands"
+      },
+      "ITIL-T2-018": {
+        "stem": "Welche Aussage zu normalen Changes ist RICHTIG?",
+        "explanation": "Normale Changes werden nach einem Prozess eingeplant, bewertet und autorisiert. Je nach Art legen Change-Modelle die Bewertungs- und Autorisierungsrollen fest. Bei geringem Risiko kann etwa eine Person mit schneller Entscheidungsbefugnis autorisieren.",
+        "options": [
+          "Sie werden sofort ohne Eintrag in den Change-Zeitplan umgesetzt",
+          "Sie müssen nach einem Prozess eingeplant, bewertet und autorisiert werden",
+          "Sie sind vorab autorisiert und können ohne weitere Genehmigung umgesetzt werden",
+          "Sie müssen stets von der höchsten Führungskraft der Organisation autorisiert werden"
+        ],
+        "skillLabel": "Normaler Change"
+      },
+      "ITIL-T2-019": {
+        "stem": "Welche Aktivitäten bilden eine Servicebeziehung?",
+        "explanation": "ITIL beschreibt eine Servicebeziehung als Zusammenarbeit zwischen Provider und Konsument, die Servicebereitstellung, Servicekonsum und Management der Servicebeziehung umfasst.",
+        "options": [
+          "Servicebereitstellung, Servicekonsum und Management der Servicebeziehung",
+          "Planen, Verbessern, Einbinden, Design und Transition, Beschaffen oder Erstellen, Bereitstellen und Unterstützen",
+          "Service Design, Service Transition und Servicebetrieb",
+          "Nachfrage, Chance und Wert"
+        ],
+        "skillLabel": "Servicebeziehung"
+      },
+      "ITIL-T2-020": {
+        "stem": "Welchen Zweck hat das ITIL Service Value System?",
+        "explanation": "Das Service Value System beschreibt, wie alle Komponenten und Aktivitäten der Organisation als System zusammenwirken, um Wertschöpfung zu ermöglichen und kontinuierliche gemeinsame Wertschöpfung mit Stakeholdern sicherzustellen.",
+        "options": [
+          "Die Schritte beschreiben, mit denen der Service Desk alle Incidents und Service Requests seiner Anwender erfasst, klassifiziert, priorisiert und abschließt",
+          "Die mit jedem Kunden vereinbarten Ziele für die Serviceleistung festlegen",
+          "Sicherstellen, dass die Organisation durch Nutzung und Management von Produkten und Services laufend gemeinsam mit allen Stakeholdern Wert schafft",
+          "Sicherstellen, dass ein Change Advisory Board jeden Change vor dem Deployment autorisiert"
+        ],
+        "skillLabel": "Zweck des SVS"
+      },
+      "ITIL-T2-021": {
+        "stem": "Wie definiert ITIL ein Configuration Item?",
+        "explanation": "Ein Configuration Item (CI) ist jede Komponente, die zur Bereitstellung eines IT-Service verwaltet werden muss. Eine Komponente von finanziellem Wert ist ein IT-Asset.",
+        "options": [
+          "Jede für das Management eines Service bedeutsame Zustandsänderung",
+          "Jede Serviceversion, die Konsumenten zur Nutzung zur Verfügung steht",
+          "Jede Komponente von finanziellem Wert, die zu einem IT-Produkt oder IT-Service beiträgt",
+          "Jede Komponente, die zur Bereitstellung eines IT-Service verwaltet werden muss"
+        ],
+        "skillLabel": "Configuration Item"
+      },
+      "ITIL-T2-022": {
+        "stem": "Welche Aktivität gehört zur Problemsteuerung?",
+        "explanation": "Die Problemsteuerung umfasst Problemanalyse und Dokumentation von Workarounds und Known Errors. Probleme werden nach ihrem Risiko priorisiert. Wiederkehrende Fälle zu erkennen gehört zur Problemidentifizierung.",
+        "options": [
+          "Doppelte und wiederkehrende Fälle anhand von Trends in Incident-Datensätzen erkennen",
+          "Eine dauerhafte Lösung in der Live-Umgebung umsetzen",
+          "Einen neu gemeldeten Incident eines Anwenders erfassen und klassifizieren",
+          "Probleme analysieren und Workarounds sowie Known Errors dokumentieren"
+        ],
+        "skillLabel": "Problemsteuerung"
+      },
+      "ITIL-T2-023": {
+        "stem": "Ein DevOps-Team führt mehrmals täglich Deployments kleiner Changes durch. Welche Regelung der Change-Autorität ist nach ITIL AM BESTEN geeignet?",
+        "explanation": "Die Change-Autorität sollte zu Art und Modell des Change passen. In schnell agierenden Organisationen werden Genehmigungen oft dezentral erteilt, etwa durch Prüfung im Kollegenkreis, statt jeden Change einem zentralen Gremium vorzulegen.",
+        "options": [
+          "Auf Erfassung verzichten, da die Deployments zu häufig für die Nachverfolgung und Erfassung jedes Change sind",
+          "Jedes Deployment zur schnellen Genehmigung als Notfall-Change behandeln",
+          "Für gut verstandene Changes die Autorisierung dezentralisieren, etwa durch Prüfung im Kollegenkreis",
+          "Jeden Change an ein zentrales Gremium weiterleiten, das einmal wöchentlich tagt"
+        ],
+        "skillLabel": "Change-Autorität"
+      },
+      "ITIL-T2-024": {
+        "stem": "Welche Aussage zu den Grundprinzipien ist RICHTIG?",
+        "explanation": "Die Prinzipien wirken zusammen und hängen voneinander ab. Iterative Weiterentwicklung erfordert etwa ganzheitliches Denken. Eine Organisation sollte sich nicht auf ein oder zwei Prinzipien beschränken, sondern Relevanz und gemeinsame Anwendung prüfen.",
+        "options": [
+          "Sie wirken zusammen und hängen voneinander ab. Eine Organisation sollte je nach Situation ihre Relevanz prüfen",
+          "Um Verwirrung zu vermeiden, sollte pro Initiative nur ein Grundprinzip angewandt werden",
+          "Sie sind stets in fester Reihenfolge von „Wertorientierung“ bis „Optimieren und automatisieren“ anzuwenden",
+          "Sie gelten nur für IT-Abteilungen, nicht für die übrige Organisation oder deren Partner"
+        ],
+        "skillLabel": "Zusammenspiel der Grundprinzipien"
+      },
+      "ITIL-T2-025": {
+        "stem": "Problem Management hat eine dauerhafte Lösung für einen Known Error gefunden. Was sollte als Nächstes geschehen?",
+        "explanation": "Problem Management setzt Lösungen nicht selbst um. Die Fehlersteuerung kann eine dauerhafte Lösung ermitteln, aus der ein von Change Enablement betreuter Change-Antrag hervorgeht.",
+        "options": [
+          "Einen Change beantragen, damit Change Enablement die Lösung bewertet und autorisiert",
+          "Incident-Datensätze schließen und die Lösung undokumentiert lassen",
+          "Den Service Desk bei neuen zugehörigen Incidents die Lösung auf den Geräten der betroffenen Anwender anwenden lassen",
+          "Den Problemanalysten die Lösung sofort in der Produktion umsetzen lassen"
+        ],
+        "skillLabel": "Problem und Change"
+      },
+      "ITIL-T2-026": {
+        "stem": "Eine Organisation will wissen, wie viele Softwarelizenzen sie besitzt, welche genutzt werden und wann Hardware außer Betrieb genommen und entsorgt werden sollte. Welche Practice sollte sie nutzen?",
+        "explanation": "IT Asset Management plant und steuert den gesamten Lebenszyklus von IT-Assets. Es hilft, Wert zu maximieren, Kosten zu kontrollieren, Risiken zu managen, über Kauf, Wiederverwendung und Außerbetriebnahme zu entscheiden sowie regulatorische und vertragliche Anforderungen wie Lizenzauflagen zu erfüllen.",
+        "options": [
+          "Service Configuration Management",
+          "Monitoring and Event Management",
+          "Deployment Management",
+          "IT Asset Management"
+        ],
+        "skillLabel": "IT Asset Management"
+      },
+      "ITIL-T2-027": {
+        "stem": "Welche Aussage zu Standard-Changes ist RICHTIG?",
+        "explanation": "Die vollständige Risikobewertung erfolgt einmalig bei Erstellung des Standard-Change-Verfahrens. Danach werden Standard-Changes häufig als Service Requests angestoßen und können ohne weitere Autorisierung durchgeführt werden.",
+        "options": [
+          "Sie werden häufig als Service Requests angestoßen",
+          "Sie dienen nur der Behebung von Major Incidents",
+          "Sie erfordern bei jeder Durchführung eine vollständige Risikobewertung",
+          "Sie müssen jedes Mal von der Change-Autorität autorisiert werden"
+        ],
+        "skillLabel": "Standard-Change als Service Request"
+      },
+      "ITIL-T2-028": {
+        "stem": "Mit einer neuen Spesen-App können Mitarbeiter wie gewünscht Belege fotografieren und Erstattungen beantragen. Allerdings ist sie an den meisten Vormittagen nicht verfügbar und wird zum Monatsende langsam. Welche Aussage ist RICHTIG?",
+        "explanation": "Utility beschreibt, was der Service tut (Zweckmäßigkeit). Die App bietet die benötigten Funktionen. Warranty beschreibt, wie der Service seine Leistung erbringt (Gebrauchstauglichkeit), einschließlich Verfügbarkeit und Kapazität. Daran fehlt es hier.",
+        "options": [
+          "Die App bietet Warranty, aber keine Utility",
+          "Der App fehlen sowohl Utility als auch Warranty",
+          "Die App bietet Utility und Warranty",
+          "Die App bietet Utility, aber keine Warranty"
+        ],
+        "skillLabel": "Utility"
+      },
+      "ITIL-T2-029": {
+        "stem": "Welche Aktivität der Wertschöpfungskette stellt sicher, dass Servicekomponenten bei Bedarf zur richtigen Zeit am richtigen Ort verfügbar sind und vereinbarten Spezifikationen entsprechen?",
+        "explanation": "„Beschaffen oder erstellen“ sichert die zeit- und ortsgerechte Verfügbarkeit von Servicekomponenten gemäß vereinbarten Spezifikationen. „Design und Transition“ stellt sicher, dass Produkte und Services Erwartungen an Qualität, Kosten und Zeit bis zur Markteinführung erfüllen.",
+        "options": [
+          "Verbessern",
+          "Beschaffen oder erstellen",
+          "Design und Transition",
+          "Bereitstellen und unterstützen"
+        ],
+        "skillLabel": "Beschaffen oder erstellen"
+      },
+      "ITIL-T2-030": {
+        "stem": "Welchen Zweck hat die Practice Service Request Management?",
+        "explanation": "Service Request Management unterstützt die vereinbarte Servicequalität durch wirksame und anwenderfreundliche Bearbeitung aller vordefinierten, von Anwendern ausgelösten Service Requests.",
+        "options": [
+          "Neue und geänderte Services und Funktionen nach dem Deployment zur Nutzung verfügbar machen",
+          "Nach der Unterbrechungsmeldung eines Anwenders den normalen Servicebetrieb schnellstmöglich wiederherstellen",
+          "Die vereinbarte Servicequalität durch wirksame, anwenderfreundliche Bearbeitung aller vordefinierten, von Anwendern ausgelösten Service Requests unterstützen",
+          "Bedarf an der Behebung von Incidents und Service Requests erfassen und als erste und zentrale Anlaufstelle aller Anwender des Service Providers dienen"
+        ],
+        "skillLabel": "Zweck des Service Request Managements"
+      },
+      "ITIL-T2-031": {
+        "stem": "Warum sollte eine Organisation bei „Wertorientierung“ das Kundenerlebnis beachten?",
+        "explanation": "Das Kundenerlebnis (CX) umfasst alle Interaktionen eines Kunden mit einer Organisation und ihren Produkten. Es kann die Einstellung des Konsumenten zum Provider und seine Wertwahrnehmung bestimmen und gehört damit zur Wertorientierung.",
+        "options": [
+          "Weil die gesamte Erfahrung des Konsumenten im Umgang mit dem Provider den wahrgenommenen Wert prägt",
+          "Weil das Kundenerlebnis nur für externe Kunden zählt und bei internen vernachlässigt werden kann",
+          "Weil das Kundenerlebnis der einzige zulässige Wertmaßstab des Providers ist",
+          "Weil ein gutes Kundenerlebnis das Erreichen der Warranty-Ziele des Service garantiert"
+        ],
+        "skillLabel": "Wertorientierung und Kundenerlebnis"
+      },
+      "ITIL-T2-032": {
+        "stem": "Wie definiert ITIL ein Problem?",
+        "explanation": "Ein Problem ist eine tatsächliche oder mögliche Ursache eines oder mehrerer Incidents. Ein Known Error ist ein analysiertes, aber ungelöstes Problem.",
+        "options": [
+          "Ein mögliches Ereignis, das der Organisation Schaden oder Verlust zufügen könnte",
+          "Eine ungeplante Unterbrechung eines Service oder eine Minderung seiner Qualität",
+          "Ein analysiertes, aber noch nicht gelöstes Problem",
+          "Eine tatsächliche oder mögliche Ursache eines oder mehrerer Incidents"
+        ],
+        "skillLabel": "Definition eines Problems"
+      },
+      "ITIL-T2-033": {
+        "stem": "Welche Aktivität liefert dem Service Level Management Informationen über Betriebskennzahlen hinaus?",
+        "explanation": "Service Level Management nutzt Kundeneinbindung (anfängliches Zuhören, Erkundung, Fortschrittsmessung und -besprechung), Kundenfeedback (Umfragen, wichtige Geschäftskennzahlen), Betriebs- und Geschäftskennzahlen.",
+        "options": [
+          "Die Anzahl der von der Practice Release Management ausgerollten Changes",
+          "Automatische Event-Protokolle der Überwachungstools auf jedem Server",
+          "Die Gesamtzahl der im Konfigurationsmanagementsystem erfassten Configuration Items",
+          "Kundeneinbindung, etwa anfängliches Zuhören und Besprechen der Fortschritte mit Kunden"
+        ],
+        "skillLabel": "Informationsquellen des SLM"
+      },
+      "ITIL-T2-034": {
+        "stem": "Welche Aussage zur Genehmigung von Service Requests ist RICHTIG?",
+        "explanation": "Die Erfüllung von Service Requests kann Changes an Services oder Komponenten einschließen, meist Standard-Changes. Manche Anfragen müssen gemäß Finanz- oder anderen Richtlinien autorisiert werden, andere nicht.",
+        "options": [
+          "Die Change-Autorität muss jeden Service Request ungeachtet seines Inhalts vor der Erfüllung genehmigen",
+          "Da Service Requests vordefiniert sind, benötigen sie nie eine Genehmigung",
+          "Einige Anfragen erfordern nach Finanz-, Sicherheits- oder anderen Richtlinien eine Autorisierung, andere keine",
+          "Service Requests sind eine Art von Incident und folgen demselben Arbeitsablauf"
+        ],
+        "skillLabel": "Autorisierung von Service Requests"
+      },
+      "ITIL-T2-035": {
+        "stem": "Welche Aussage über eine Organisation ist nach ITIL RICHTIG?",
+        "explanation": "ITIL definiert eine Organisation als Person oder Personengruppe mit eigenen Funktionen, Verantwortlichkeiten, Befugnissen und Beziehungen zur Erreichung ihrer Ziele. Sie reicht von einer Einzelperson bis zum komplexen Netzwerk und kann Provider, Konsument oder beides sein.",
+        "options": [
+          "Sie ist stets Service Provider, nie Servicekonsument",
+          "Sie muss eine juristische Person mit eingetragener Geschäftsadresse sein",
+          "Sie ist ein unternehmensinternes Team, das der IT-Abteilung untersteht",
+          "Sie kann eine Einzelperson oder ein komplexer Verbund juristischer Personen sein"
+        ],
+        "skillLabel": "Organisation"
+      },
+      "ITIL-T2-036": {
+        "stem": "Welche Aktivität der Wertschöpfungskette gewährleistet organisationsweit ein gemeinsames Verständnis von Vision, Istzustand und Verbesserungsrichtung für alle vier Dimensionen sowie sämtliche Produkte und Services?",
+        "explanation": "„Planen“ schafft ein gemeinsames Verständnis von Vision, Istzustand und Verbesserungsrichtung für alle vier Dimensionen und alle Produkte und Services. „Verbessern“ konzentriert sich auf kontinuierliche Verbesserung von Produkten, Services und Practices.",
+        "options": [
+          "Einbinden",
+          "Planen",
+          "Design und Transition",
+          "Verbessern"
+        ],
+        "skillLabel": "Aktivität Planen"
+      },
+      "ITIL-T2-037": {
+        "stem": "Ein Team entwickelt ein Self-Service-Portal in kleinen Releases. Nach dem zweiten Release widerlegt Anwenderfeedback eine zentrale Annahme. Was sollte das Team tun?",
+        "explanation": "Iterative Weiterentwicklung mit Feedback heißt, vor, während und nach jeder Iteration Feedback einzuholen und zu nutzen. Widerlegt es eine Annahme, sollte die Arbeit neu bewertet und bei Bedarf geändert werden.",
+        "options": [
+          "Feedback bis zum Abschluss aller geplanten Releases ignorieren und erst am Ende prüfen",
+          "Arbeit neu bewerten und die Richtung ändern, da Feedbackschleifen ermöglichen, Iterationen an neue Erkenntnisse anzupassen",
+          "Die Initiative stoppen und nach Abstimmung eines vollständigen Entwurfs mit allen Stakeholdern neu beginnen",
+          "Am ursprünglichen Plan festhalten, da ein Richtungswechsel jetzt die bereits investierte Arbeit und das Geld verschwenden würde"
+        ],
+        "skillLabel": "Feedback bei iterativem Vorgehen"
+      },
+      "ITIL-T2-038": {
+        "stem": "Welche Wörter fehlen? Ein Change ist das Hinzufügen, Ändern oder Entfernen von etwas, das für Services [?] haben könnte.",
+        "explanation": "Ein Change ist das Hinzufügen, Ändern oder Entfernen von etwas, das Services direkt oder indirekt beeinflussen könnte. Die Definition ist bewusst weit gefasst und nicht auf Infrastruktur oder vereinbarte Service Levels beschränkt.",
+        "options": [
+          "direkte oder indirekte Auswirkungen",
+          "negative finanzielle Auswirkungen",
+          "Auswirkungen auf mit dem Kunden vereinbarte Service Levels",
+          "erhebliche Auswirkungen auf die IT-Infrastruktur"
+        ],
+        "skillLabel": "Definition eines Change"
+      },
+      "ITIL-T2-039": {
+        "stem": "Welchen Zweck hat die Practice Service Level Management?",
+        "explanation": "Service Level Management setzt klare geschäftsbezogene Ziele für die Serviceleistung, anhand derer sich die Servicebereitstellung angemessen bewerten, überwachen und steuern lässt.",
+        "options": [
+          "Durch Risikobewertung, Autorisierung und Terminsteuerung die Zahl erfolgreicher Service- und Produktänderungen maximieren",
+          "Den angemessenen Umgang mit den Lieferanten der Organisation und die Steuerung ihrer Leistung sicherstellen",
+          "Auf strategischer Ebene Verbindungen zwischen der Organisation und ihren Stakeholdern aufbauen und pflegen",
+          "Klare geschäftsbezogene Ziele für die Serviceleistung festlegen, um die Bereitstellung daran zu bewerten, zu überwachen und zu steuern"
+        ],
+        "skillLabel": "Zweck des SLM"
+      },
+      "ITIL-T2-040": {
+        "stem": "Welche Aussage zum Service Desk ist RICHTIG?",
+        "explanation": "Der Service Desk ist die zentrale Anlaufstelle für Anwender und bietet viele Kanäle wie Telefon, Serviceportale, Chat, E-Mail, persönliche Vorsprache, SMS und soziale Medien. Er kann virtuell mit Mitarbeitern an mehreren Standorten arbeiten.",
+        "options": [
+          "Er dient nur technischen Meldungen von IT-Mitarbeitern",
+          "Er bearbeitet nur Incidents, andere Teams übernehmen Anfragen und Fragen",
+          "Er bietet Anwendern einen klaren Weg, über verschiedene Kanäle Schwierigkeiten, Fragen und Anfragen zu melden",
+          "Sein Team muss im selben Gebäude wie die Anwender sitzen, damit diese persönlich Hilfe erhalten können"
+        ],
+        "skillLabel": "Kanäle des Service Desk"
+      },
+      "ITIL-D-001": {
+        "stem": "In welchem Schritt des Modells zur kontinuierlichen Verbesserung werden messbare Ziele für die Verbesserung festgelegt?",
+        "explanation": "„Wo wollen wir hin?“ legt anhand der Vision und der bei „Wo stehen wir jetzt?“ ermittelten Lücke den Zielzustand mit messbaren Zielen fest.",
+        "options": [
+          "Was ist die Vision?",
+          "Wo stehen wir jetzt?",
+          "Wo wollen wir hin?",
+          "Maßnahmen ergreifen"
+        ],
+        "skillLabel": "Wo wollen wir hin?"
+      },
+      "ITIL-D-002": {
+        "stem": "Welche Aussage zur Zuständigkeit für die Behebung von Incidents ist RICHTIG?",
+        "explanation": "Viele Gruppen können Incidents diagnostizieren und beheben, darunter Anwender per Selbsthilfe, Service Desk, Supportteams, Lieferanten oder Partner und bei komplexen Fällen temporäre Teams.",
+        "options": [
+          "Nur der Service Desk darf Incidents beheben",
+          "Incidents müssen stets gemäß Vertrag vom Lieferanten oder Anbieter der ausgefallenen Komponente behoben werden",
+          "Anwender selbst, Service Desk, Supportteams oder Lieferanten können Incidents beheben",
+          "Nur das Problem-Management-Team kann Incidents beheben"
+        ],
+        "skillLabel": "Zuständigkeit für die Incident-Behebung"
+      },
+      "ITIL-D-003": {
+        "stem": "Welche Rolle genehmigt das Budget für den Servicekonsum?",
+        "explanation": "Der Sponsor genehmigt das Budget für den Servicekonsum. Der Kunde legt Anforderungen fest und verantwortet die Ergebnisse. Der Anwender nutzt den Service.",
+        "options": [
+          "Anwender",
+          "Service Owner",
+          "Sponsor",
+          "Kunde"
+        ],
+        "skillLabel": "Sponsor"
+      },
+      "ITIL-D-004": {
+        "stem": "Was ist eines der sieben ITIL-Grundprinzipien?",
+        "explanation": "Die sieben Grundprinzipien sind „Wertorientierung“, „Dort beginnen, wo man steht“, „Iterative Weiterentwicklung mit Feedback“, „Zusammenarbeiten und Sichtbarkeit fördern“, „Ganzheitlich denken und arbeiten“, „Auf Einfachheit und Praktikabilität achten“ und „Optimieren und automatisieren“.",
+        "options": [
+          "Pünktlich liefern",
+          "Optimieren und automatisieren",
+          "Für Skalierbarkeit entwerfen",
+          "Alles messen"
+        ],
+        "skillLabel": "Sieben Grundprinzipien"
+      },
+      "ITIL-D-005": {
+        "stem": "Eine Organisation prüft, welche Informationen ihre Services verwalten, wie diese geschützt sind und welche Technologien den Service Desk unterstützen. Um welche Dimension geht es?",
+        "explanation": "„Informationen und Technologie“ umfasst für das Management von Services nötige Informationen und Kenntnisse sowie unterstützende Technologien für das Service Management. Dazu gehören Sicherheit und Compliance der Informationen.",
+        "options": [
+          "Informationen und Technologie",
+          "Partner und Lieferanten",
+          "Organisationen und Menschen",
+          "Wertströme und Prozesse"
+        ],
+        "skillLabel": "Informationen und Technologie"
+      },
+      "ITIL-D-006": {
+        "stem": "Wie definiert ITIL einen Incident?",
+        "explanation": "Ein Incident ist eine ungeplante Serviceunterbrechung oder eine Minderung der Servicequalität. Die Ursache von Incidents ist ein Problem, eine Anwenderanfrage ein Service Request und eine relevante Zustandsänderung ein Event.",
+        "options": [
+          "Jede für das Management eines Service oder CI bedeutsame Zustandsänderung",
+          "Eine tatsächliche oder mögliche Ursache einer oder mehrerer Serviceunterbrechungen",
+          "Eine ungeplante Unterbrechung eines Service oder eine Minderung der Servicequalität",
+          "Eine Anfrage eines Anwenders nach Informationen, Beratung oder Zugang zu einem Service"
+        ],
+        "skillLabel": "Definition eines Incidents"
+      },
+      "ITIL-D-007": {
+        "stem": "Ein Team hat den Zielzustand definiert und erstellt nun einen Plan. Es will die Verbesserung in mehreren kleinen Iterationen erreichen. Welcher Schritt des Modells zur kontinuierlichen Verbesserung ist das?",
+        "explanation": "Bei „Wie kommen wir dorthin?“ wird geplant, wie die Lücke zwischen Ist- und Zielzustand zu schließen ist. Der Plan kann einen einfachen direkten Weg oder eine Reihe von Iterationen vorsehen.",
+        "options": [
+          "Sind wir dort angekommen?",
+          "Wie kommen wir dorthin?",
+          "Maßnahmen ergreifen",
+          "Wo wollen wir hin?"
+        ],
+        "skillLabel": "Wie kommen wir dorthin?"
+      },
+      "ITIL-D-008": {
+        "stem": "Ein Webserver stürzt ab. Der Service Desk startet ihn neu und stellt den Service wieder her. Diesen Monat kam es schon dreimal zum Absturz. Welche Aussage ist RICHTIG?",
+        "explanation": "Die schnelle Wiederherstellung gehört zum Incident Management. Wiederkehrende Incidents deuten auf eine zugrunde liegende Ursache hin, die Problem Management untersucht, um künftige Incidents zu reduzieren.",
+        "options": [
+          "Incident Management stellte den Service wieder her. Problem Management sollte die Ursache der wiederholten Abstürze untersuchen",
+          "Die wiederholten Abstürze sollten als Standard-Change behandelt werden",
+          "Der Neustart gehörte zum Problem Management und Incident Management sollte nun die Absturzursache untersuchen",
+          "Nach Wiederherstellung des Service braucht keine Practice mehr tätig zu werden"
+        ],
+        "skillLabel": "Incident und Problem"
+      },
+      "ITIL-D-009": {
+        "stem": "Welche Rolle des Servicekonsumenten bezeichnet eine Person, die den Service nutzt?",
+        "explanation": "Der Anwender nutzt Services. Eine Person kann alle drei Konsumentenrollen (Kunde, Anwender und Sponsor) zugleich übernehmen, etwa ein Freiberufler beim Softwarekauf.",
+        "options": [
+          "Stakeholder",
+          "Kunde",
+          "Anwender",
+          "Sponsor"
+        ],
+        "skillLabel": "Anwender"
+      },
+      "ITIL-D-010": {
+        "stem": "Was sollte eine Organisation bei der Anwendung von „Wertorientierung“ zuerst feststellen?",
+        "explanation": "Wertorientierung beginnt mit der Frage, wem der Service dient. Dazu gehören der Servicekonsument und gegebenenfalls weitere Stakeholder. Erst dann kann die Organisation verstehen, was ihnen wichtig ist.",
+        "options": [
+          "Wer der Servicekonsument ist",
+          "Welche Tools das Team automatisieren sollte",
+          "Wie viele Changes letzten Monat durchgeführt wurden",
+          "Welche Lieferanten die niedrigsten Preise bieten"
+        ],
+        "skillLabel": "Wertorientierung und Servicekonsument"
+      },
+      "ITIL-D-011": {
+        "stem": "Wie definiert ITIL einen Wertstrom?",
+        "explanation": "Ein Wertstrom ist eine Schrittfolge zur Erstellung und Bereitstellung von Produkten und Services für Konsumenten. Zusammenhängende Aktivitäten, die Inputs in Outputs umwandeln, bilden einen Prozess.",
+        "options": [
+          "Eine Reihe von Schritten einer Organisation zur Erstellung und Bereitstellung von Produkten und Services für Konsumenten",
+          "Eine formelle Vereinbarung über den Wert, den ein Service Provider einem Kunden in einem festgelegten Zeitraum liefern wird",
+          "Zusammenhängende Aktivitäten, die Inputs für ein einzelnes Team in Outputs umwandeln",
+          "Eine Liste aller erfassten Verbesserungsideen für deren Priorisierung und Verwaltung"
+        ],
+        "skillLabel": "Definition eines Wertstroms"
+      },
+      "ITIL-D-012": {
+        "stem": "Was soll Information Security Management HAUPTSÄCHLICH schützen?",
+        "explanation": "Information Security Management stimmt Prävention, Erkennung und Korrektur aufeinander ab, um Vertraulichkeit, Integrität und Verfügbarkeit sowie Aspekte wie Authentifizierung und Nichtabstreitbarkeit sicherzustellen.",
+        "options": [
+          "Utility, Warranty und Wert der Services der Organisation",
+          "Genauigkeit der Konfigurationsdatensätze zu jedem CI",
+          "Geschwindigkeit, Kosten und Qualität von Changes an den Services der Organisation",
+          "Vertraulichkeit, Integrität und Verfügbarkeit von Informationen"
+        ],
+        "skillLabel": "Aspekte der Informationssicherheit"
+      },
+      "ITIL-D-013": {
+        "stem": "Was bezweckt der Schritt „Was ist die Vision?“ im Modell zur kontinuierlichen Verbesserung?",
+        "explanation": "Im ersten Schritt wird die Vision der Verbesserung im Kontext der Vision und Ziele der Organisation festgelegt, damit die Initiative übergeordnete Ziele unterstützt.",
+        "options": [
+          "Die aktuelle Leistung des Service und seiner Practices durch Erhebung der Ausgangswerte messen",
+          "Die Verbesserungsinitiative an Vision und Zielen der Organisation ausrichten",
+          "Prüfen, ob die vereinbarten Ziele erreicht wurden",
+          "Die geplanten Verbesserungsarbeiten iterativ durchführen"
+        ],
+        "skillLabel": "Schritt zur Vision"
+      },
+      "ITIL-D-014": {
+        "stem": "Ein Anwender löst eine häufige E-Mail-Störung mithilfe eines Artikels im Serviceportal. Welche Aussage ist RICHTIG?",
+        "explanation": "Manche Incidents beheben Anwender selbst mit Hilfsmitteln wie Wissensartikeln. Für Messung und Verbesserung ist es dennoch wertvoll, die Nutzung der Selbsthilfe zu erfassen.",
+        "options": [
+          "Der Anwender hat Problemsteuerung durchgeführt",
+          "Der Anwender hat einen normalen Change durchgeführt",
+          "Der Anwender hat einen Service Request nach Informationen gestellt",
+          "Der Anwender hat einen Incident durch Selbsthilfe behoben"
+        ],
+        "skillLabel": "Selbsthilfe bei Incidents"
+      },
+      "ITIL-D-015": {
+        "stem": "Wie definiert ITIL ein Produkt?",
+        "explanation": "Ein Produkt ist eine Konfiguration der Ressourcen einer Organisation, die einem Konsumenten Wert bieten soll. Serviceangebote beruhen auf Produkten. Ein materieller Liefergegenstand ist ein Output, eine verwaltete Komponente ein Configuration Item.",
+        "options": [
+          "Jede Komponente, die zur Bereitstellung eines IT-Service verwaltet werden muss",
+          "Konfiguration der Ressourcen einer Organisation, die einem Konsumenten Wert bieten soll",
+          "Eine formelle Beschreibung von Services für eine bestimmte Konsumentengruppe",
+          "Ein materieller oder immaterieller Liefergegenstand einer Aktivität für einen internen Stakeholder"
+        ],
+        "skillLabel": "Produkt"
+      },
+      "ITIL-D-016": {
+        "stem": "Welche Aussage zu „Dort beginnen, wo man steht“ ist RICHTIG?",
+        "explanation": "Ein Neustart ohne Berücksichtigung des Bestehenden verschwendet Arbeit. Vieles lässt sich oft wiederverwenden, anpassen oder als Grundlage nutzen. Der Istzustand sollte durch direkte Beobachtung bewertet werden.",
+        "options": [
+          "Vor einer Neuentwicklung sollten bestehende Services, Prozesse und Tools auf Wiederverwendbarkeit geprüft werden",
+          "Der Istzustand sollte nur anhand von Berichten und nie durch Beobachtung der Arbeit bewertet werden",
+          "Alles Bestehende sollte zuerst entfernt werden, damit frühere Fehler die neue Lösung nicht beeinflussen",
+          "Bei null anzufangen ist stets der zuverlässigste Weg zu einem verbesserten Service"
+        ],
+        "skillLabel": "Wiederverwendung des Bestehenden"
+      },
+      "ITIL-D-017": {
+        "stem": "Wie definiert ITIL einen Prozess?",
+        "explanation": "Ein Prozess umfasst zusammenhängende oder zusammenwirkende Aktivitäten, die Inputs in Outputs umwandeln. Ein Wertstrom ist die durchgängige Schrittfolge, eine Practice eine Gesamtheit von Ressourcen für die Arbeit und ein Grundprinzip eine Empfehlung.",
+        "options": [
+          "Eine Gesamtheit organisatorischer Ressourcen zur Durchführung von Arbeiten oder Erreichung eines Ziels",
+          "Eine Schrittfolge zur Erstellung und Bereitstellung von Produkten und Services für Konsumenten",
+          "Eine Reihe zusammenhängender oder zusammenwirkender Aktivitäten, die Inputs in Outputs umwandeln",
+          "Eine Empfehlung, die einer Organisation unter allen Umständen Orientierung gibt"
+        ],
+        "skillLabel": "Definition eines Prozesses"
+      },
+      "ITIL-D-018": {
+        "stem": "Eine neue Geschäftsbereichsleiterin wird ernannt. Die IT-Organisation vereinbart Gespräche, um ihre Prioritäten zu verstehen und den möglichen Beitrag ihrer Services zu erläutern. Welche Practice ist das?",
+        "explanation": "Relationship Management knüpft und pflegt auf strategischer und taktischer Ebene Verbindungen zwischen Organisation und Stakeholdern. Dazu gehört, Stakeholder zu ermitteln und zu analysieren sowie ihre Prioritäten zu verstehen.",
+        "options": [
+          "Service Request Management",
+          "Relationship Management",
+          "Supplier Management",
+          "Service Desk"
+        ],
+        "skillLabel": "Zweck des Relationship Managements"
+      },
+      "ITIL-D-019": {
+        "stem": "Welche Aussage zum Modell zur kontinuierlichen Verbesserung ist RICHTIG?",
+        "explanation": "Das Modell zur kontinuierlichen Verbesserung ist ein übergeordneter Leitfaden für das gesamte Service Value System und einzelne Produkte, Services, Practices und Komponenten jeder Größenordnung. Es spiegelt Grundprinzipien wie iterative Weiterentwicklung wider.",
+        "options": [
+          "Es sollte nur bei großen strategischen Initiativen mit Genehmigungspflicht durch den Vorstand eingesetzt werden",
+          "Seine Schritte müssen nacheinander vollständig und ohne Iterationen abgeschlossen werden",
+          "Es gilt nur für die IT-Infrastruktur der Organisation",
+          "Es eignet sich für Verbesserungen jeder Größenordnung von kleinen Korrekturen bis zur gesamten Organisation"
+        ],
+        "skillLabel": "Verbesserungsmodell und Grundprinzipien"
+      },
+      "ITIL-D-020": {
+        "stem": "Welche Aussage zu Incident Management und Problem Management ist RICHTIG?",
+        "explanation": "Incident Management stellt den Service wieder her, Problem Management ermittelt und bearbeitet Ursachen. Ein Problem kann noch lange nach Incident-Behebung untersucht werden. Workarounds aus dem Problem Management unterstützen das Incident Management.",
+        "options": [
+          "Problem Management muss abgeschlossen sein, bevor ein Incident behoben werden kann",
+          "Sie sind dieselbe Practice mit Problem Management als letztem Schritt",
+          "Sie sind eng verbunden, aber eigenständige Practices mit unterschiedlichen Zwecken",
+          "Incident Management ermittelt die Ursachen und Problem Management stellt den Service wieder her"
+        ],
+        "skillLabel": "Zusammenhang von Incidents und Problemen"
+      },
+      "ITIL-D-021": {
+        "stem": "Was ist ein Serviceangebot?",
+        "explanation": "Ein Serviceangebot ist eine formelle Beschreibung eines oder mehrerer Services für eine bestimmte Konsumentengruppe und kann Waren, Ressourcenzugang und Serviceaktionen umfassen. Die Vereinbarung zu Service Levels ist ein SLA.",
+        "options": [
+          "Eine schriftliche Vereinbarung zwischen Service Provider und Kunde über erwartete Service Levels",
+          "Eine Anwenderanfrage, die eine als normaler Teil der Bereitstellung vereinbarte Serviceaktion auslöst",
+          "Eine formelle Beschreibung eines oder mehrerer Services für die Bedürfnisse einer bestimmten Konsumentengruppe",
+          "Eine Liste aller von einer Organisation erstellten Produkte und ihrer jeweiligen Ressourcen"
+        ],
+        "skillLabel": "Definition eines Serviceangebots"
+      },
+      "ITIL-D-022": {
+        "stem": "Wer sollte gemäß „Zusammenarbeiten und Sichtbarkeit fördern“ an einer Verbesserungsinitiative beteiligt werden?",
+        "explanation": "Zusammenarbeit beteiligt die richtigen Personen in den richtigen Rollen, darunter gegebenenfalls Kunden, Lieferanten, Entwickler und Anwender. Alle in jeder Phase einzubinden ist unpraktisch. Zu wenig Beteiligung erzeugt Silos.",
+        "options": [
+          "Die richtigen Personen in den richtigen Rollen, auch Betroffene außerhalb des unmittelbaren Teams",
+          "Alle in der Organisation in jeder Phase, unabhängig von ihrer Betroffenheit",
+          "Nur die obersten Führungskräfte, da sie alle Entscheidungen zu Umfang und Ergebnis der Initiative treffen",
+          "Nur IT-Mitarbeiter, da geschäftliche Stakeholder technische Fragen nicht verstehen"
+        ],
+        "skillLabel": "Zusammenarbeit mit Stakeholdern"
+      },
+      "ITIL-D-023": {
+        "stem": "Was ist eine Komponente des ITIL Service Value Systems?",
+        "explanation": "Das Service Value System besteht aus Grundprinzipien, Governance, Service-Wertschöpfungskette, Practices und kontinuierlicher Verbesserung. Die übrigen Antworten betreffen einzelne Practices.",
+        "options": [
+          "Service Level Agreements",
+          "Governance",
+          "Service Desk",
+          "Change-Zeitplan"
+        ],
+        "skillLabel": "Komponenten des SVS"
+      },
+      "ITIL-D-024": {
+        "stem": "Welchen Zweck hat die Practice Supplier Management?",
+        "explanation": "Supplier Management sorgt für angemessene Steuerung der Lieferanten und ihrer Leistung zur reibungslosen Bereitstellung hochwertiger Produkte und Services. Dazu gehören engere Beziehungen zu wichtigen Lieferanten.",
+        "options": [
+          "Klare geschäftsbezogene Ziele für die Serviceleistung setzen und die Bereitstellung daran messen",
+          "Neue und geänderte Services und Funktionen für Konsumenten der Organisation nutzbar machen",
+          "Verbindungen zwischen der Organisation und ihren Kunden auf strategischer und taktischer Ebene aufbauen und pflegen",
+          "Lieferanten der Organisation und ihre Leistung angemessen steuern, um die Bereitstellung hochwertiger Produkte und Services zu unterstützen"
+        ],
+        "skillLabel": "Zweck des Supplier Managements"
+      },
+      "ITIL-D-025": {
+        "stem": "Eine Organisation hat viele Verbesserungsideen, aber begrenzte Ressourcen. Wie sollte sie auswählen, welche Ideen sie bearbeitet?",
+        "explanation": "Ideen werden im CIR erfasst und beim Eingang neuer Ideen nach Faktoren wie Wert, Kosten und Dringlichkeit priorisiert. Bei geänderten Umständen werden sie neu bewertet.",
+        "options": [
+          "Alle gleichzeitig umsetzen, damit keine Idee verloren geht",
+          "Strikt nach Eingangsreihenfolge umsetzen, um alle Beteiligten fair zu behandeln",
+          "Nur kostenfreie Ideen umsetzen",
+          "Ideen in einem Register für kontinuierliche Verbesserung erfassen und nach ihrem möglichen Wert priorisieren"
+        ],
+        "skillLabel": "Priorisierung im CIR"
+      },
+      "ITIL-D-026": {
+        "stem": "Welche Quelle nutzt Problem Management zur Problemidentifizierung?",
+        "explanation": "Die Problemidentifizierung nutzt Trendanalysen von Incidents, wiederkehrende Fälle, Nachbesprechungen von Major Incidents und Informationen von Lieferanten, Partnern, Entwicklern und Testern zu möglichen Ursachen.",
+        "options": [
+          "Kundenzufriedenheitswerte für den Service Desk",
+          "Das Budget des nächsten Geschäftsjahrs",
+          "Die Liste genehmigter und für das nächste Quartal eingeplanter Standard-Changes",
+          "Informationen von Lieferanten, Partnern, Entwicklern und Testern über bekannte Schwierigkeiten"
+        ],
+        "skillLabel": "Quellen der Problemidentifizierung"
+      },
+      "ITIL-D-027": {
+        "stem": "Wie definiert ITIL ein Ergebnis (Outcome)?",
+        "explanation": "Ein Ergebnis ist ein durch einen oder mehrere Outputs ermöglichtes Resultat für einen Stakeholder. Ein Output ist ein Liefergegenstand, Wert ist wahrgenommener Nutzen und Kosten sind ausgegebenes Geld.",
+        "options": [
+          "Der für eine bestimmte Aktivität oder Ressource ausgegebene Geldbetrag",
+          "Die wahrgenommenen Vorteile, die Nützlichkeit und die Bedeutung einer Sache",
+          "Durch einen oder mehrere Outputs ermöglichtes Resultat für einen Stakeholder",
+          "Ein materieller oder immaterieller Liefergegenstand einer Aktivität"
+        ],
+        "skillLabel": "Ergebnis"
+      },
+      "ITIL-D-028": {
+        "stem": "Welches Ergebnis strebt „Zusammenarbeiten und Sichtbarkeit fördern“ an?",
+        "explanation": "Grenzüberschreitende Zusammenarbeit schafft Ergebnisse mit höherer Akzeptanz, größerer Zielrelevanz und besseren langfristigen Erfolgsaussichten. Zurückgehaltene Informationen und isolierte Teams fördern Vermutungen und Silos.",
+        "options": [
+          "Weniger Beteiligte für schnellere Entscheidungen",
+          "Höhere Akzeptanz, mehr Relevanz und bessere langfristige Erfolgsaussichten",
+          "Unabhängig arbeitende Teams, die jeweils ihren eigenen Arbeitsanteil optimieren",
+          "Informationsweitergabe nur bei Bedarf, um Verwirrung zu vermeiden"
+        ],
+        "skillLabel": "Kooperation und Zusammenarbeit"
+      },
+      "ITIL-D-029": {
+        "stem": "Welche Aussage zu Governance im Service Value System ist RICHTIG?",
+        "explanation": "Governance dient der Leitung und Kontrolle einer Organisation. Das Leitungsgremium bewertet, lenkt und überwacht ihre Aktivitäten.",
+        "options": [
+          "Sie ist die Practice zur Autorisierung von Changes vor dem Deployment",
+          "Sie ist das Mittel, mit dem eine Organisation geleitet und kontrolliert wird",
+          "Sie ist die Aktivität der Wertschöpfungskette zur Einbindung externer Lieferanten",
+          "Sie ist die Gesamtheit der Ziele zur Messung der Leistung jedes Service"
+        ],
+        "skillLabel": "Governance"
+      },
+      "ITIL-D-030": {
+        "stem": "Ein Überwachungstool meldet, dass eine Serverfestplatte zu über 75 % belegt ist. Noch ist kein Service betroffen, doch sofortiges Handeln würde das Volllaufen und einen Ausfall verhindern. Wie ist dieses Event AM BESTEN einzustufen?",
+        "explanation": "Monitoring and Event Management unterscheidet informative Events ohne Handlungsbedarf, warnende Events für Maßnahmen vor negativen Folgen und Ausnahme-Events bei Abweichungen von einer Norm, die Maßnahmen erfordern.",
+        "options": [
+          "Warnendes Event",
+          "Informatives Event",
+          "Ausnahme-Event",
+          "Incident"
+        ],
+        "skillLabel": "Event-Arten"
+      },
+      "ITIL-D-031": {
+        "stem": "Welcher Begriff fehlt? Die für die Autorisierung eines Change zuständige Person oder Gruppe bezeichnet man als [?].",
+        "explanation": "ITIL nennt die Person oder Gruppe, die einen Change autorisiert, Change-Autorität. Sie sollte zur Art des Change passen. Verschiedene Change-Arten können unterschiedliche Change-Autoritäten haben.",
+        "options": [
+          "Service Owner",
+          "Change Manager",
+          "Change-Autorität",
+          "Change-Antragsteller"
+        ],
+        "skillLabel": "Definition der Change-Autorität"
+      },
+      "ITIL-D-032": {
+        "stem": "Wie priorisiert die Problemsteuerung Probleme?",
+        "explanation": "Die Problemsteuerung priorisiert Probleme für Untersuchung und Analyse nach ihrem Risiko. Dabei zählen Wahrscheinlichkeit und Auswirkung.",
+        "options": [
+          "Nach dem Risiko für die Organisation",
+          "Nach der Verfügbarkeit eines Teams für die Analyse",
+          "Nach dem Erfassungsdatum des ersten zugehörigen Incidents",
+          "Nach der Anzahl der Anwender, die deswegen an einem Tag beim Service Desk anrufen"
+        ],
+        "skillLabel": "Priorisierung von Problemen"
+      },
+      "ITIL-D-033": {
+        "stem": "Wie definiert ITIL ein Risiko?",
+        "explanation": "Ein Risiko ist ein mögliches Ereignis, das Schaden oder Verlust verursachen oder die Zielerreichung erschweren könnte. Es kann auch als Unsicherheit über das Ergebnis betrachtet werden. Die übrigen Antworten definieren Incident, Problem und Event.",
+        "options": [
+          "Eine ungeplante Unterbrechung eines Service oder eine Minderung der Servicequalität",
+          "Jede für das Management eines Service bedeutsame Zustandsänderung",
+          "Die tatsächliche oder mögliche Ursache eines oder mehrerer Incidents, die einen Service und die davon abhängigen Anwender beeinträchtigen",
+          "Ein mögliches Ereignis, das Schaden oder Verlust verursachen oder die Zielerreichung erschweren könnte"
+        ],
+        "skillLabel": "Risiko"
+      },
+      "ITIL-D-034": {
+        "stem": "Eine Organisation entwirft einen neuen Service und berücksichtigt Mitarbeiterkompetenzen, benötigte Technologie, Lieferantenverträge und beteiligte Wertströme. Welches Grundprinzip wendet sie an?",
+        "explanation": "Ganzheitliches Denken betrachtet den Service durchgängig und berücksichtigt das Zusammenspiel seiner Teile einschließlich aller vier Dimensionen des Service Managements.",
+        "options": [
+          "Ganzheitlich denken und arbeiten",
+          "Auf Einfachheit und Praktikabilität achten",
+          "Dort beginnen, wo man steht",
+          "Iterative Weiterentwicklung mit Feedback"
+        ],
+        "skillLabel": "Ganzheitliche Betrachtung der vier Dimensionen"
+      },
+      "ITIL-D-035": {
+        "stem": "Warum ist das Service Value System als einheitliches System konzipiert?",
+        "explanation": "Silos erschweren die Reaktion auf Veränderungen und verlangsamen teamübergreifende Arbeit. Das Service Value System soll organisationsweite Integration und Koordination ermöglichen.",
+        "options": [
+          "Um organisatorische Silos zu vermeiden, die Flexibilität und Agilität mindern",
+          "Um Governance in der gesamten Organisation überflüssig zu machen",
+          "Damit jede Abteilung ihre Arbeit unabhängig optimieren kann",
+          "Damit jedes Team dieselbe feste Aktivitätenfolge einhält"
+        ],
+        "skillLabel": "Silos"
+      },
+      "ITIL-D-036": {
+        "stem": "Welche Practice beobachtet Servicekomponenten systematisch und erfasst beachtenswerte Zustandsänderungen?",
+        "explanation": "Monitoring and Event Management beobachtet Services und Komponenten und erfasst und meldet ausgewählte Zustandsänderungen als Events. Manche Events können anschließend Incident Management auslösen.",
+        "options": [
+          "Monitoring and Event Management",
+          "Problem Management",
+          "Incident Management",
+          "Service Configuration Management"
+        ],
+        "skillLabel": "Zweck der Überwachung in der Praxis"
+      },
+      "ITIL-D-037": {
+        "stem": "Welche Aussage zu Notfall-Changes ist RICHTIG?",
+        "explanation": "Notfall-Changes werden beschleunigt bearbeitet. Dokumentation kann teils nachgeholt werden. Gilt ein sofortiges Deployment als notwendiges Risiko, können Tests reduziert oder im Extremfall ausgelassen werden. Eine geeignete Change-Autorität bleibt erforderlich.",
+        "options": [
+          "Sie brauchen wegen der sofortigen Durchführung nie eine Autorisierung",
+          "Sie müssen bis zur nächsten regulären Sitzung der Change-Autorität warten",
+          "Tests können reduziert oder im Extremfall ausgelassen werden, wenn das sofortige Deployment als notwendiges Risiko gilt",
+          "Sie sind als Standardverfahren vorab autorisiert und dokumentiert, sodass erneute Bewertungen oder Tests nie nötig sind"
+        ],
+        "skillLabel": "Tests bei Notfall-Changes"
+      },
+      "ITIL-D-038": {
+        "stem": "Welche Aussage zur Problemanalyse ist RICHTIG?",
+        "explanation": "Probleme können aus jeder Kombination der vier Dimensionen entstehen, etwa durch Schwierigkeiten mit Lieferanten oder Prozesslücken. Die Problemanalyse sollte deshalb alle vier berücksichtigen.",
+        "options": [
+          "Sie endet, sobald ein Workaround gefunden wurde",
+          "Sie sollte nur die beteiligte Technologie berücksichtigen, da Probleme immer durch technische Hard- oder Softwarefehler entstehen",
+          "Sie sollte alle vier Dimensionen des Service Managements berücksichtigen, da Ursachen bei Menschen, Prozessen, Lieferanten oder Technologie liegen können",
+          "Sie sollte von der Person durchgeführt werden, die den Incident zuerst gemeldet hat"
+        ],
+        "skillLabel": "Vier Dimensionen der Problemanalyse"
+      },
+      "ITIL-D-039": {
+        "stem": "Eine kleine Firma verlagert ihre Dateiablage in einen Cloud-Service. Welches Risiko ENTSTEHT für sie durch die Nutzung des Service?",
+        "explanation": "Die Nutzung eines Service nimmt dem Konsumenten bestimmte Risiken wie lokale Festplattenausfälle, Hardwarediebstahl und Kapazitätsengpässe ab. Andere entstehen, etwa die Abhängigkeit von der Verfügbarkeit des Providers.",
+        "options": [
+          "Erschöpfung des Speicherplatzes auf dem Dateiserver im Büro",
+          "Diebstahl des Büroservers und aller Sicherungsbänder bei einem Einbruch",
+          "Dateiverlust durch Festplattenausfall eines alternden Büroservers",
+          "Verlust des Dateizugriffs bei einer Störung des Cloud-Anbieters"
+        ],
+        "skillLabel": "Entfallende und entstehende Risiken"
+      },
+      "ITIL-D-040": {
+        "stem": "Welchen Ansatz empfiehlt „Auf Einfachheit und Praktikabilität achten“ beim Prozessentwurf?",
+        "explanation": "„Auf Einfachheit und Praktikabilität achten“ fördert ergebnisorientiertes Denken und möglichst wenige Schritte. Der Versuch, jede Ausnahme gesondert zu lösen, schafft übermäßige Komplexität.",
+        "options": [
+          "Für ständige Risikokontrolle jedem Prozess weitere Genehmigungsschritte hinzufügen",
+          "Für jede denkbare Ausnahme ein eigenes Verfahren schreiben, damit nichts dem Ermessen der Mitarbeiter überlassen bleibt",
+          "Für den Normalfall entwerfen und Ausnahmen allgemein behandeln, statt für jede Ausnahme eine Regel zu schreiben",
+          "Den detailliertesten verfügbaren Prozess einer anderen Organisation unverändert übernehmen"
+        ],
+        "skillLabel": "Einfachheit und Ergebnisorientierung"
+      },
+      "ITIL-D-041": {
+        "stem": "Wie viele Aktivitäten umfasst die ITIL-Service-Wertschöpfungskette?",
+        "explanation": "Die sechs Aktivitäten der Wertschöpfungskette sind „Planen“, „Verbessern“, „Einbinden“, „Design und Transition“, „Beschaffen oder erstellen“ und „Bereitstellen und unterstützen“.",
+        "options": [
+          "Sieben",
+          "Fünf",
+          "Vier",
+          "Sechs"
+        ],
+        "skillLabel": "Anzahl der Aktivitäten der Wertschöpfungskette"
+      },
+      "ITIL-D-042": {
+        "stem": "Ein Team kopiert am Montag eine neue App-Version auf die Produktionsserver, schaltet die neuen Funktionen für Anwender aber erst nach der Schulung am Freitag frei. Welche Aussage ist RICHTIG?",
+        "explanation": "Deployment Management überführt Komponenten in Live-Umgebungen. Release Management macht neue oder geänderte Funktionen nutzbar. Beides kann getrennt erfolgen, etwa mit Feature Flags.",
+        "options": [
+          "Deployment und Release fanden beide am Montag statt",
+          "Deployment und Release fanden beide am Freitag statt",
+          "Das Release erfolgte am Montag und das Deployment am Freitag",
+          "Das Deployment erfolgte am Montag und das Release am Freitag"
+        ],
+        "skillLabel": "Release und Deployment"
+      },
+      "ITIL-D-043": {
+        "stem": "Eine routinemäßige monatliche Aktualisierung der Passwortrichtlinie verlief schon oft problemlos, folgt einem dokumentierten Verfahren und wurde als Modell genehmigt. Welche Art von Change ist das?",
+        "explanation": "Ein gut verstandener, risikoarmer Change mit vollständig dokumentiertem und vorab autorisiertem Verfahren ist ein Standard-Change.",
+        "options": [
+          "Notfall-Change",
+          "Umfangreicher Change",
+          "Standard-Change",
+          "Normaler Change"
+        ],
+        "skillLabel": "Beispiele für Changes"
+      },
+      "ITIL-D-044": {
+        "stem": "Welche Aussage zu Workarounds ist RICHTIG?",
+        "explanation": "Ein Workaround verringert oder beseitigt Auswirkungen eines Incidents oder Problems, für das noch keine vollständige Lösung vorliegt. Workarounds werden in Datensätzen zu Problemen oder Known Errors dokumentiert und laufend verbessert.",
+        "options": [
+          "Sie sind dauerhafte Lösungen, die eine Problemursache beseitigen",
+          "Sie sind erst zulässig, wenn die Change-Autorität einen entsprechenden Change-Antrag bewertet und autorisiert hat",
+          "Sie verringern oder beseitigen die Auswirkungen eines Incidents oder Problems, bis eine vollständige Lösung vorliegt",
+          "Sie sollten wegen ihres vorübergehenden Charakters nicht dokumentiert werden"
+        ],
+        "skillLabel": "Wert von Workarounds"
+      },
+      "ITIL-D-045": {
+        "stem": "Welches Wort fehlt? Utility ist die [?], die ein Produkt oder Service zur Deckung eines bestimmten Bedarfs bietet.",
+        "explanation": "Utility ist die Funktionalität, die ein Produkt oder Service zur Deckung eines bestimmten Bedarfs bietet. Sie beschreibt, was der Service tut. Verfügbarkeit und Kapazität gehören zur Warranty.",
+        "options": [
+          "Zusicherung",
+          "Kapazität",
+          "Verfügbarkeit",
+          "Funktionalität"
+        ],
+        "skillLabel": "Definition von Utility"
+      },
+      "ITIL-D-046": {
+        "stem": "Welche Aussage zu „Optimieren und automatisieren“ ist RICHTIG?",
+        "explanation": "Das Prinzip zielt auf maximalen Wert der von Menschen und Technologie geleisteten Arbeit. Technologie hilft bei häufigen, wiederkehrenden Aufgaben und schafft Freiraum für komplexe Entscheidungen. Vor der Automatisierung sollte die Arbeit optimiert werden.",
+        "options": [
+          "Jede manuelle Aktivität sollte unabhängig von ihrem Wertbeitrag schnellstmöglich automatisiert werden, um Personalkosten zu senken",
+          "Bei geplanter Automatisierung eines Prozesses ist Optimierung unnötig",
+          "Automatisierung sollte jedes menschliche Urteil ersetzen, auch bei komplexen Entscheidungen",
+          "Menschen nur dort eingreifen lassen, wo dies wirklich Wert schafft, und sie durch Automatisierung dafür entlasten"
+        ],
+        "skillLabel": "Grenzen der Automatisierung"
+      },
+      "ITIL-D-047": {
+        "stem": "Welche Aktivität der Wertschöpfungskette sichert Bereitstellung und Support von Services gemäß vereinbarten Spezifikationen und Erwartungen der Stakeholder?",
+        "explanation": "„Bereitstellen und unterstützen“ sorgt für Servicebereitstellung und Support gemäß vereinbarten Spezifikationen und Erwartungen der Stakeholder. Hier finden die meisten Incident-Bearbeitungen und Erfüllungen von Service Requests statt.",
+        "options": [
+          "Beschaffen oder erstellen",
+          "Planen",
+          "Einbinden",
+          "Bereitstellen und unterstützen"
+        ],
+        "skillLabel": "Bereitstellen und unterstützen"
+      },
+      "ITIL-D-048": {
+        "stem": "Wie definiert ITIL ein Release?",
+        "explanation": "Ein Release ist eine zur Nutzung verfügbare Version eines Service oder eines anderen Configuration Item oder eine zur Nutzung verfügbare Sammlung von Configuration Items. Die Überführung in die Live-Umgebung ist das Deployment.",
+        "options": [
+          "Die erstmalige Überführung neuer oder geänderter Hard- oder Software in eine Live-Umgebung",
+          "Eine formelle Autorisierung zur Aufnahme eines Change in den Change-Zeitplan",
+          "Eine zur Nutzung verfügbare Version eines Service oder anderen Configuration Item oder eine Sammlung solcher Elemente",
+          "Eine geplante Serviceunterbrechung zur Installation einer neuen Komponente"
+        ],
+        "skillLabel": "Definition eines Release"
+      },
+      "ITIL-D-049": {
+        "stem": "Was wägt Change Enablement beim Steuern von Changes gegeneinander ab?",
+        "explanation": "Change Enablement bringt den Bedarf an vorteilhaften Changes mit zusätzlichem Wert und den nötigen Schutz von Kunden und Anwendern vor negativen Auswirkungen von Changes in Einklang.",
+        "options": [
+          "Die Anzahl der von Anwendern beantragten Changes und die Anzahl der für Entwicklung und Deployment verfügbaren Fachkräfte",
+          "Die Kosten jedes Change und das Budget der antragstellenden Abteilung",
+          "Den Bedarf an vorteilhaften Changes und den Schutz von Kunden und Anwendern vor deren negativen Folgen",
+          "Die Geschwindigkeit des Service Desk und die des Deployment-Teams"
+        ],
+        "skillLabel": "Change und Wert"
+      },
+      "ITIL-D-050": {
+        "stem": "Was ist ein Service Request?",
+        "explanation": "Anfragen nach Zugang zu Ressourcen oder Services sind Service Requests. Langsame Datenbanken und Ausfälle sind Incidents und möglicherweise Probleme. Angriffswarnungen werden über Sicherheits- und Incident-Prozesse bearbeitet.",
+        "options": [
+          "Auf eine Firewall-Warnung vor einem Angriff reagieren",
+          "Untersuchen, warum eine Datenbank wiederholt so langsam läuft",
+          "Einem neuen Anwender Zugang zu einem gemeinsamen Laufwerk bereitstellen",
+          "Eine nicht mehr reagierende Website wiederherstellen"
+        ],
+        "skillLabel": "Arten von Service Requests"
+      },
+      "ITIL-D-051": {
+        "stem": "Ein Provider garantiert für sein Buchungssystem 99,9 % Verfügbarkeit, die gleichzeitige Bedienung von 5.000 Anwendern und die Wiederherstellung binnen vier Stunden nach einer Katastrophe. Worauf beziehen sich diese Garantien?",
+        "explanation": "Warranty bezieht sich meist auf Service Levels für Verfügbarkeit, Kapazität, Sicherheit und Kontinuität. Diese Garantien beschreiben, wie der Service seine Leistung erbringt, nicht was er tut.",
+        "options": [
+          "Warranty",
+          "Utility",
+          "Outputs",
+          "Servicekonsum"
+        ],
+        "skillLabel": "Aspekte der Warranty"
+      },
+      "ITIL-D-052": {
+        "stem": "Eine Organisation plant eine zweijährige Transformation ihres Service Managements. Wie sollte sie „Iterative Weiterentwicklung mit Feedback“ anwenden?",
+        "explanation": "Auch große Initiativen sollten iterativ durchgeführt werden. Kleinere, überschaubare Arbeitspakete mit jeweils eigenem Feedback erhalten den Fokus und ermöglichen Anpassungen an veränderte Umstände.",
+        "options": [
+          "Den gesamten Zweijahresplan abschließen und erst danach Stakeholderfeedback einholen",
+          "Die Initiative als zu groß für Iterationen betrachten und in einer einzigen Projektphase durchführen",
+          "Die Transformation in kleinere Iterationen unterteilen, die jeweils etwas Bewertbares liefern",
+          "Alle Änderungen an einem Termin am Ende einführen, damit Anwender sich nur einmal umstellen müssen"
+        ],
+        "skillLabel": "Iterationen bei großen Initiativen"
+      },
+      "ITIL-D-053": {
+        "stem": "Welche Aktivität der Wertschöpfungskette stellt sicher, dass Produkte und Services die Erwartungen der Stakeholder an Qualität, Kosten und Zeit bis zur Markteinführung laufend erfüllen?",
+        "explanation": "„Design und Transition“ stellt sicher, dass Produkte und Services die Erwartungen der Stakeholder an Qualität, Kosten und Zeit bis zur Markteinführung laufend erfüllen.",
+        "options": [
+          "Beschaffen oder erstellen",
+          "Design und Transition",
+          "Bereitstellen und unterstützen",
+          "Verbessern"
+        ],
+        "skillLabel": "Design und Transition"
+      },
+      "ITIL-D-054": {
+        "stem": "Bei einem Ausfall müssen Techniker wissen, welche Services von einem ausgefallenen Datenbankserver abhängen. Welche Practice liefert diese Information?",
+        "explanation": "Service Configuration Management pflegt Informationen zu CIs und ihren Beziehungen, oft in einem Konfigurationsmanagementsystem. So lassen sich die Auswirkungen eines Komponentenausfalls nachvollziehen.",
+        "options": [
+          "Deployment Management",
+          "Information Security Management",
+          "Service Configuration Management",
+          "IT Asset Management"
+        ],
+        "skillLabel": "Beziehungen zwischen Configuration Items"
+      },
+      "ITIL-D-055": {
+        "stem": "Was ist ein Service Level Agreement?",
+        "explanation": "Ein SLA ist eine dokumentierte Vereinbarung zwischen Service Provider und Kunde über benötigte Services und das erwartete Leistungsniveau. Eine Liste aller Services ist ein Servicekatalog.",
+        "options": [
+          "Eine dokumentierte Vereinbarung zwischen Service Provider und Kunde über benötigte Services und das erwartete Leistungsniveau",
+          "Ein Vertrag zwischen Service Provider und externem Lieferanten über Strafen für verspätete oder unvollständige Lieferung von Waren und Services",
+          "Eine Liste aller angebotenen Services des Providers mit Preisen und Beschreibungen",
+          "Eine Aufzeichnung aller Incidents, bei denen im Vormonat ein Ziel verfehlt wurde"
+        ],
+        "skillLabel": "Definition eines SLA"
+      },
+      "ITIL-D-056": {
+        "stem": "Welche Aussage zu Service Requests ist RICHTIG?",
+        "explanation": "Jeder Service Request ist ein vorab vereinbarter, von einem Anwender ausgelöster normaler Teil der Servicebereitstellung. Ein Ausfall oder eine Qualitätsminderung wäre ein Incident.",
+        "options": [
+          "Nur der zahlende Kunde kann sie stellen",
+          "Sie entstehen immer durch Serviceausfälle und sollten daher als Incidents behandelt werden",
+          "Sie sind ungeplant und lassen sich vorab nicht beschreiben",
+          "Sie sind normaler Teil der Servicebereitstellung und weder Ausfall noch Qualitätsminderung"
+        ],
+        "skillLabel": "Service Requests im Normalbetrieb"
+      },
+      "ITIL-D-057": {
+        "stem": "Welche Aussage zu Wert ist nach ITIL RICHTIG?",
+        "explanation": "ITIL 4 wechselte vom Modell der Wertlieferung durch Provider zur gemeinsamen Wertschöpfung durch aktive Zusammenarbeit von Providern und Konsumenten unter Einbindung weiterer Stakeholder.",
+        "options": [
+          "Nach Entwurf und Vereinbarung des Service steht sein Wert fest",
+          "Nur der Provider schafft Wert und liefert ihn anschließend dem Konsumenten",
+          "Wert bemisst sich allein am Preis, den der Konsument zahlen will",
+          "Provider und Konsument schaffen Wert durch ihre Zusammenarbeit gemeinsam"
+        ],
+        "skillLabel": "Wert für Stakeholder"
+      },
+      "ITIL-D-058": {
+        "stem": "Welches Grundprinzip empfiehlt, ein Ziel mit möglichst wenigen Schritten zu erreichen?",
+        "explanation": "„Auf Einfachheit und Praktikabilität achten“ empfiehlt möglichst wenige Schritte und das Entfernen aller Bestandteile ohne Wertbeitrag. „Optimieren und automatisieren“ soll den Wert der Arbeit maximieren, oft nach einer Vereinfachung.",
+        "options": [
+          "Auf Einfachheit und Praktikabilität achten",
+          "Optimieren und automatisieren",
+          "Ganzheitlich denken und arbeiten",
+          "Wertorientierung"
+        ],
+        "skillLabel": "Prinzip der Einfachheit"
+      },
+      "ITIL-D-059": {
+        "stem": "Welche Aktivität der Wertschöpfungskette sorgt über alle Aktivitäten der Wertschöpfungskette und alle vier Dimensionen hinweg für kontinuierliche Verbesserung von Produkten, Services und Practices?",
+        "explanation": "„Verbessern“ soll die kontinuierliche Verbesserung von Produkten, Services und Practices über alle Aktivitäten der Wertschöpfungskette und alle vier Dimensionen des Service Managements hinweg gewährleisten.",
+        "options": [
+          "Verbessern",
+          "Einbinden",
+          "Planen",
+          "Design und Transition"
+        ],
+        "skillLabel": "Aktivität Verbessern"
+      },
+      "ITIL-D-060": {
+        "stem": "Welchen Zweck hat die Practice IT Asset Management?",
+        "explanation": "IT Asset Management plant und steuert den gesamten Lebenszyklus aller IT-Assets, um Wert zu maximieren, Kosten zu kontrollieren, Risiken zu managen und Entscheidungen über Kauf, Wiederverwendung, Außerbetriebnahme und Entsorgung zu unterstützen.",
+        "options": [
+          "Den gesamten Lebenszyklus aller IT-Assets planen und steuern",
+          "Die Informationswerte der Organisation schützen",
+          "Konfiguration und Beziehungen jedes CI verwalten",
+          "Neue oder geänderte Software in Live-Umgebungen überführen"
+        ],
+        "skillLabel": "Zweck des IT Asset Managements"
+      },
+      "ITIL-D-061": {
+        "stem": "Welche Kompetenzen sind für Mitarbeiter im Service Level Management AM WICHTIGSTEN?",
+        "explanation": "Service Level Management erfordert Kompetenzen im Beziehungsmanagement, in der Abstimmung mit Fachbereichen, in der Geschäftsanalyse sowie im kaufmännischen Bereich oder Lieferantenmanagement, damit die Ziele den Geschäftsbedarf widerspiegeln.",
+        "options": [
+          "Hardwarebeschaffung und Entsorgung von Assets",
+          "Beziehungsmanagement, Abstimmung mit den Fachbereichen und Geschäftsanalyse",
+          "Tiefes technisches Wissen über Netzwerke, Server, Speicher und Datenbanken",
+          "Softwareentwicklung und automatisiertes Testen"
+        ],
+        "skillLabel": "Kompetenzen im SLM"
+      },
+      "ITIL-D-062": {
+        "stem": "Wie sollte Service Request Management mit Erfüllungszeiten umgehen?",
+        "explanation": "Erwartungen an Erfüllungszeiten sollten anhand der realistischen Leistungsfähigkeit der Organisation klar festgelegt werden. Für Anfragen sollten Workflow-Modelle mit Standardschritten genutzt werden.",
+        "options": [
+          "Klare Erwartungen an die Erfüllungszeiten auf Grundlage dessen schaffen, was die Organisation realistisch leisten kann",
+          "Für jede Anfrage unabhängig von ihrer Komplexität dieselbe Erfüllungszeit ansetzen",
+          "Anwendern keine Dauer nennen, um bei Verzögerungen Beschwerden beim Service Desk zu vermeiden",
+          "Jeden Techniker selbst über die angemessene Bearbeitungsdauer entscheiden lassen"
+        ],
+        "skillLabel": "Erfüllungszeiten von Service Requests"
+      },
+      "ITIL-D-063": {
+        "stem": "Welche Aktivität gehört zur SERVICEBEREITSTELLUNG und nicht zum Servicekonsum?",
+        "explanation": "Servicebereitstellung umfasst Tätigkeiten des Providers wie Ressourcenverwaltung, Zugangsgewährung und Ausführung vereinbarter Serviceaktionen. Die Verwaltung eigener Ressourcen des Konsumenten, die Servicenutzung und der Warenempfang gehören zum Servicekonsum.",
+        "options": [
+          "Die zur Nutzung nötigen eigenen Ressourcen des Konsumenten verwalten",
+          "Als Anwender Aktionen zur Servicenutzung durchführen",
+          "Als Konsument Waren entgegennehmen und den Empfang bestätigen",
+          "Die zur Bereitstellung nötigen Ressourcen des Providers verwalten"
+        ],
+        "skillLabel": "Servicebereitstellung"
+      },
+      "ITIL-D-064": {
+        "stem": "Ein Serviceteam zeigt auf einem Board alle laufenden Arbeiten, ihre Verantwortlichen und vorhandene Blockaden. Welches Grundprinzip unterstützt das AM DIREKTESTEN?",
+        "explanation": "Sichtbare Arbeit, etwa auf einem Board oder in einem Workflow-Tool, hilft, Engpässe, Verschwendung und blockierte Aufgaben zu erkennen, und unterstützt bessere Entscheidungen. Dies ist der Sichtbarkeitsaspekt des Grundprinzips.",
+        "options": [
+          "Zusammenarbeiten und Sichtbarkeit fördern",
+          "Wertorientierung",
+          "Dort beginnen, wo man steht",
+          "Optimieren und automatisieren"
+        ],
+        "skillLabel": "Sichtbarkeit der Arbeit"
+      },
+      "ITIL-D-065": {
+        "stem": "Ein Anwender bittet den Service Desk um Zugriff auf ein neues Berichtstool. Was stellt die Anfrage aus Sicht des Service Value Systems dar?",
+        "explanation": "Nachfrage ist der Bedarf oder Wunsch interner und externer Konsumenten nach Produkten und Services. Eine Chance ist eine Möglichkeit, Wert zu steigern oder die Organisation anderweitig zu verbessern.",
+        "options": [
+          "Chance",
+          "Wert",
+          "Governance",
+          "Nachfrage"
+        ],
+        "skillLabel": "Chance und Nachfrage"
+      },
+      "ITIL-D-066": {
+        "stem": "Welche Practice richtet Practices und Services der Organisation durch laufende Verbesserung von Produkten, Services und Practices am sich wandelnden Geschäftsbedarf aus?",
+        "explanation": "Continual Improvement soll Practices und Services der Organisation am sich wandelnden Geschäftsbedarf ausrichten. Dazu werden Produkte, Services, Practices und alle an ihrem Management beteiligten Elemente fortlaufend verbessert.",
+        "options": [
+          "Continual Improvement",
+          "Change Enablement",
+          "Relationship Management",
+          "Service Level Management"
+        ],
+        "skillLabel": "Zweck der kontinuierlichen Verbesserung"
+      },
+      "ITIL-D-067": {
+        "stem": "Welche Aussage zum Service Level Management ist RICHTIG?",
+        "explanation": "Service Level Management schafft durchgängige Transparenz über die Services der Organisation und sollte das gesamte Kundenerlebnis über einzelne Komponentenkennzahlen hinaus erfassen. Es begleitet den gesamten Lebenszyklus des Service.",
+        "options": [
+          "Es sollte die Verfügbarkeit jedes Servers einzeln messen und die geschäftliche Sicht auf den Service ignorieren",
+          "Es ist für die Behebung von Incidents verantwortlich, die zu Zielverletzungen führen",
+          "Es braucht eine durchgängige, ergebnisorientierte Sicht auf Services über die Leistung einzelner Komponenten hinaus",
+          "Es kommt nur beim ersten Entwurf eines Service zum Einsatz und nach der Inbetriebnahme nicht mehr"
+        ],
+        "skillLabel": "Durchgängige Sicht im SLM"
+      },
+      "ITIL-D-068": {
+        "stem": "Welche Aussage zu einem virtuellen Service Desk ist RICHTIG?",
+        "explanation": "Bei einem virtuellen Service Desk können Mitarbeiter geografisch verteilt an mehreren Standorten arbeiten. Durch technische Unterstützung bleibt der Service Desk eine zentrale Anlaufstelle.",
+        "options": [
+          "ITIL lässt ihn nicht zu, weil Anwender eine physische Anlaufstelle brauchen",
+          "Seine Mitarbeiter können an mehreren Orten arbeiten und gegenüber Anwendern als ein Team auftreten",
+          "Er besteht ausschließlich aus Chatbots und automatisierten Tools ohne menschliches Personal",
+          "Er ist nur per E-Mail erreichbar"
+        ],
+        "skillLabel": "Virtueller Service Desk"
+      },
+      "ITIL-D-069": {
+        "stem": "Ein Projektteam erstellt für ein Betriebsteam neue Netzwerkdiagramme. Was sind die Diagramme?",
+        "explanation": "Ein Output ist ein materieller oder immaterieller Liefergegenstand einer Aktivität. Das Ergebnis wäre das, was das Betriebsteam mithilfe der Diagramme erreicht, etwa eine schnellere Fehlerdiagnose.",
+        "options": [
+          "Ein Service",
+          "Ein Wertstrom",
+          "Ein Ergebnis",
+          "Ein Output"
+        ],
+        "skillLabel": "Output"
+      },
+      "ITIL-D-070": {
+        "stem": "Welche Aussage zur Anwendung der Grundprinzipien ist RICHTIG?",
+        "explanation": "Die Grundprinzipien gelten für nahezu jede Initiative und Beziehung auf jeder Organisationsebene. Sie sind eine Komponente des Service Value Systems und wirken mit Governance, Practices und Wertschöpfungskette zusammen.",
+        "options": [
+          "Sie dienen nur dem Entwurf völlig neuer Services und nie der Verbesserung bestehender Services oder Practices",
+          "Sie lassen sich als Entscheidungshilfe für jede Initiative und alle Stakeholderbeziehungen übernehmen und anpassen",
+          "Sie machen Governance, Practices und die Service-Wertschöpfungskette überflüssig",
+          "Nur der Service Desk nutzt sie im direkten Kontakt mit Anwendern"
+        ],
+        "skillLabel": "Grundprinzipien in Initiativen"
+      },
+      "ITIL-D-071": {
+        "stem": "Welche Aussage zu den vier Dimensionen des Service Managements ist RICHTIG?",
+        "explanation": "Die vier Dimensionen sollten für das gesamte Service Value System und jedes Produkt und jeden Service berücksichtigt werden. Werden einzelne Dimensionen vernachlässigt, liefern Services möglicherweise nicht den vorgesehenen Wert.",
+        "options": [
+          "Ein separates Team verwaltet jede Dimension und muss nicht mit den anderen zusammenarbeiten",
+          "Sie machen Grundprinzipien im Service Value System überflüssig",
+          "Sie gelten für das gesamte Service Value System und jedes einzelne Produkt und jeden Service",
+          "Sie gelten nur für den Entwurf neuer Services, nicht für deren Betrieb"
+        ],
+        "skillLabel": "Geltungsbereich der Dimensionen"
+      },
+      "ITIL-D-072": {
+        "stem": "Welche Practice erfasst den Bedarf an der Behebung von Incidents sowie Service Requests und ist die erste und zentrale Anlaufstelle für Anwender?",
+        "explanation": "Der Service Desk erfasst den Bedarf an der Behebung von Incidents sowie Service Requests und ist die erste und zentrale Anlaufstelle des Service Providers für alle seine Anwender.",
+        "options": [
+          "Relationship Management",
+          "Service Request Management",
+          "Incident Management",
+          "Service Desk"
+        ],
+        "skillLabel": "Zweck des Service Desk"
+      },
+      "ITIL-D-073": {
+        "stem": "Ein Provider sendet Anwendern nach jedem Supportkontakt eine kurze Umfrage und wertet die Ergebnisse vierteljährlich mit dem Kunden aus. Welche Practice nutzt diese Informationen zur Steuerung der Serviceziele?",
+        "explanation": "Kundenfeedback aus Umfragen und wichtigen Geschäftskennzahlen gehört neben Kundeneinbindung, Betriebskennzahlen und Geschäftskennzahlen zu den Informationsquellen des Service Level Managements.",
+        "options": [
+          "Service Level Management",
+          "Deployment Management",
+          "Monitoring and Event Management",
+          "Change Enablement"
+        ],
+        "skillLabel": "Kundenfeedback"
+      },
+      "ITIL-D-074": {
+        "stem": "Warum sollten Mitarbeiter am Service Desk die gesamte Organisation und deren Geschäftsprozesse verstehen?",
+        "explanation": "Ein guter Service Desk braucht praktisches Verständnis für die gesamte Organisation, ihre Geschäftsprozesse und Anwender, damit er Auswirkungen versteht, Prioritäten setzt und gut kommuniziert.",
+        "options": [
+          "Um die Situation des Anwenders und die geschäftlichen Auswirkungen einer Störung zu verstehen",
+          "Um jeden technischen Fehler ohne Beteiligung der Supportteams selbst zu beheben",
+          "Um die Ziele in Service Level Agreements festzulegen",
+          "Um von Fachanwendern beantragte Changes zu autorisieren"
+        ],
+        "skillLabel": "Organisationsverständnis am Service Desk"
+      },
+      "ITIL-D-075": {
+        "stem": "Welche Aussage zu Kosten in einer Servicebeziehung ist RICHTIG?",
+        "explanation": "Aus Konsumentensicht gibt es entfallende Kosten als Teil des Wertversprechens und entstehende Kosten wie Gebühren, Schulungen und Infrastruktur. Bei der Wertbewertung eines Service wägt der Konsument beides ab.",
+        "options": [
+          "Dem Konsumenten auferlegte Kosten fließen nicht in seine Wertbewertung ein",
+          "Ein Service nimmt dem Konsumenten stets alle Kosten ab",
+          "Ein Service kann den Konsumenten von manchen Kosten entlasten und ihm andere auferlegen",
+          "Nur der Provider muss die Kosten eines Service verstehen"
+        ],
+        "skillLabel": "Kosten"
+      },
+      "ITIL-D-076": {
+        "stem": "Ein IT-Team entwickelt Berichtstools für die Finanzabteilung des eigenen Unternehmens. Welche Aussage zur „Wertorientierung“ ist RICHTIG?",
+        "explanation": "Servicekonsumenten können intern oder extern sein. Wertorientierung bedeutet, unabhängig von einer direkten Zahlung zu verstehen, was jeder Konsument als wertvoll ansieht.",
+        "options": [
+          "Die Finanzabteilung ist Servicekonsument, daher sollte das Team verstehen, was ihr wichtig ist",
+          "Wertorientierung gilt nur für externe zahlende Kunden des Unternehmens und nicht für interne Teams",
+          "Wert ist unerheblich, da innerhalb des Unternehmens kein Geld fließt",
+          "Das Team sollte ohne Rücksprache mit der Finanzabteilung entscheiden, was wertvoll ist"
+        ],
+        "skillLabel": "Interne Wertorientierung"
+      },
+      "ITIL-D-077": {
+        "stem": "Welche Aussage zu Practices und Aktivitäten der Wertschöpfungskette ist RICHTIG?",
+        "explanation": "Aktivitäten der Wertschöpfungskette nutzen verschiedene Kombinationen von Practices. Eine Practice wie Service Desk oder Relationship Management kann zu mehreren Aktivitäten beitragen, etwa „Einbinden“ und „Bereitstellen und unterstützen“.",
+        "options": [
+          "Aktivitäten der Wertschöpfungskette kommen ohne Practices aus",
+          "Practices werden nur in der Aktivität „Bereitstellen und unterstützen“ genutzt",
+          "Jede Practice trägt zu genau einer Aktivität der Wertschöpfungskette bei",
+          "Eine Practice kann zu vielen Aktivitäten der Wertschöpfungskette beitragen"
+        ],
+        "skillLabel": "Practices in verschiedenen Aktivitäten"
+      },
+      "ITIL-D-078": {
+        "stem": "Welchen Zweck hat die Practice Change Enablement?",
+        "explanation": "Change Enablement maximiert die Zahl erfolgreicher Service- und Produktänderungen, indem es eine angemessene Risikobewertung sicherstellt, Changes zur Durchführung autorisiert und den Change-Zeitplan verwaltet.",
+        "options": [
+          "Die Zahl erfolgreicher Changes durch Risikobewertung, Autorisierung von Changes und Verwaltung des Change-Zeitplans maximieren",
+          "Wahrscheinlichkeit und Auswirkungen von Incidents durch Ermittlung ihrer Ursachen verringern",
+          "Neue oder geänderte Hardware, Software, Dokumentation und Prozesse in die Live-Umgebungen der Organisation überführen",
+          "Neue und geänderte Services und Funktionen zur Nutzung verfügbar machen"
+        ],
+        "skillLabel": "Zweck von Change Enablement"
+      },
+      "ITIL-D-079": {
+        "stem": "In welchem Schritt des Modells zur kontinuierlichen Verbesserung wird der Verbesserungsplan umgesetzt?",
+        "explanation": "Bei „Maßnahmen ergreifen“ wird der Verbesserungsplan umgesetzt. Das kann nach dem Wasserfallmodell oder agil geschehen. Dabei bleibt man offen für Feedback und veränderte Umstände.",
+        "options": [
+          "Wo wollen wir hin?",
+          "Wie kommen wir dorthin?",
+          "Maßnahmen ergreifen",
+          "Sind wir dort angekommen?"
+        ],
+        "skillLabel": "Maßnahmen ergreifen"
+      },
+      "ITIL-D-080": {
+        "stem": "Welche Aussage zur Automatisierung am Service Desk ist RICHTIG?",
+        "explanation": "Durch mehr Automatisierung, Chatbots und Self-Service-Portale können Service Desks sich auf die Unterstützung von Menschen und Geschäftsbetrieb konzentrieren. Komplexe Fälle und Situationen, die Empathie erfordern, brauchen weiterhin Menschen.",
+        "options": [
+          "Dank Automatisierung braucht ein Service Desk keine menschlichen Mitarbeiter mehr",
+          "Automatisierung und Self-Service helfen, doch komplexe Fälle und Einfühlungsvermögen erfordern weiterhin Menschen",
+          "Automatisierung dient nur der Incident-Erfassung, nie der Erfüllung von Anfragen",
+          "Automatisierung sollte am Service Desk vermieden werden, weil Anwender immer lieber mit einem Menschen sprechen"
+        ],
+        "skillLabel": "Automatisierung am Service Desk"
+      }
+    },
+    "stimuli": {}
+  },
+  "copy": {
+    "name": "ITIL 4 Foundation – Übungsprüfung",
+    "shortName": "ITIL 4",
+    "fullName": "ITIL 4 Foundation-Prüfung",
+    "tagline": "Wie in der echten ITIL 4 Foundation-Prüfung hast du 60 Minuten für 40 Fragen und bestehst mit 65 %.",
+    "domainLabels": {
+      "itilConcepts": "Schlüsselkonzepte des Service Managements",
+      "itilPrinciples": "Grundprinzipien",
+      "itilSystem": "Vier Dimensionen und Service Value System",
+      "itilPracticePurpose": "Zweck der ITIL-Practices",
+      "itilChangeImprove": "Verbesserung, Changes und Service Levels",
+      "itilSupport": "Incidents, Probleme, Service Requests und Service Desk"
+    },
+    "goalNotes": {
+      "65": "Bestehensgrenze bei 26 von 40",
+      "70": "Bestanden mit etwas Spielraum",
+      "75": "Sicherer Abstand zu 65 %",
+      "80": "Starkes Ergebnis, bereit zur Anmeldung",
+      "90": "Spitzenbereich"
+    },
+    "testLength": "1 Std.",
+    "copy": {
+      "heroSubs": [
+        "Übe jeden Bereich des Lehrplans und absolviere dann eine vollständige Übungsprüfung.",
+        "Beherrsche zuerst jede Übungsreihe.",
+        "Absolviere Übungsprüfung 1, um dein Ergebnis zu sehen.",
+        "Erreiche dein Ziel in beiden Übungsprüfungen.",
+        "Ziel erreicht. Buche deine ITIL 4 Foundation-Prüfung."
+      ],
+      "sourceLine": "Eigene Übungsfragen auf Grundlage des Prüfungslehrplans für ITIL 4 Foundation. ITIL ist eine eingetragene Marke von AXELOS Limited. Tigertest ist weder mit PeopleCert noch mit AXELOS verbunden und wird von keiner der beiden Organisationen empfohlen.",
+      "scoreNote": "Dein Ergebnis ist der Anteil richtiger Antworten in Prozent. In der echten Prüfung bestehst du mit 65 % oder 26 von 40 richtigen Antworten. Für falsche Antworten gibt es keinen Punktabzug. Strebe hier 75 % an, damit du am Prüfungstag Spielraum für einige ungewohnte Fragen hast."
+    },
+    "compositeName": "Anteil richtiger Antworten in Prozent",
+    "sections": [
+      {
+        "name": "ITIL 4 Foundation",
+        "shortName": "ITIL 4",
+        "directions": "Wie in der echten Prüfung hast du 60 Minuten für 40 Multiple-Choice-Fragen ohne Hilfsmittel. Jede Frage hat genau eine richtige Antwort. Zum Bestehen brauchst du 26 richtige Antworten (65 %). Du kannst Fragen markieren und später zu ihnen zurückkehren."
+      }
+    ],
+    "drills": [
+      {
+        "name": "Schlüsselkonzepte",
+        "blurb": "Service, Wert, Ergebnisse, Utility und Warranty sowie die Rollen der Servicekonsumenten."
+      },
+      {
+        "name": "Grundprinzipien",
+        "blurb": "Die sieben Grundprinzipien und ihre gemeinsame Anwendung."
+      },
+      {
+        "name": "Dimensionen und Wertschöpfungskette",
+        "blurb": "Die vier Dimensionen, das Service Value System und die sechs Aktivitäten der Wertschöpfungskette."
+      },
+      {
+        "name": "Zweck der Practices",
+        "blurb": "Der Zweck von 15 Practices sowie IT-Asset, Event, CI, Change, Incident, Problem und Known Error."
+      },
+      {
+        "name": "Verbesserung, Changes und SLM",
+        "blurb": "Das Modell zur kontinuierlichen Verbesserung, Standard-Changes, normale Changes und Notfall-Changes sowie SLAs."
+      },
+      {
+        "name": "Incidents, Probleme und Service Requests",
+        "blurb": "Incident Management, Problem Management, Service Requests und Service Desk."
+      }
+    ],
+    "tests": [
+      {
+        "name": "Übungsprüfung 1"
+      },
+      {
+        "name": "Übungsprüfung 2"
+      }
+    ],
+    "benefits": [
+      "ITIL 4-Übungsprüfung 2 mit Fragen, die in den Übungsreihen nicht vorkommen",
+      "Übungen zum Zweck der Practices",
+      "Übungen zu Verbesserung, Changes und Service Levels",
+      "Übungen zu Incidents, Problemen und Service Requests",
+      "Weitere Übungsreihen und Tests aller anderen Tigertest-Prüfungen",
+      "Einmalzahlung ohne Abo"
+    ]
+  }
+}

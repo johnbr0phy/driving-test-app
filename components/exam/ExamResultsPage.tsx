@@ -49,7 +49,7 @@ export function ExamResultsPage({ exam }: { exam: ExamConfig }) {
         {attemptNumber === 1 ? t("results.firstAttempt") : `${t("results.attempt")} ${attemptNumber}`}
       </p>
       <ResultsHeroDebrief results={results} onDrill={scrollToDrill} categoryLabels={localized.categoryLabels} />
-      <ResultsDebriefBody results={review} upgrade={upgrade} />
+      <ResultsDebriefBody testLanguage={lang} results={review} upgrade={upgrade} />
     </div>
   );
 }

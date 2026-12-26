@@ -28,7 +28,6 @@ export const metadata: Metadata = {
   keywords:
     "AWS Security Specialty practice test, SCS-C03 practice questions, AWS Certified Security Specialty test, AWS security certification exam",
   alternates: {
-    languages: examLandingAlternates("awsscs"),
     canonical: `${siteUrl}${path}`,
     languages: examLandingAlternates("awsscs"),
   },

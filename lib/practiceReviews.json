@@ -9121,5 +9121,57 @@
       "data/real-estate-ks-questions.json": "4c71877ca747305488217b5fd76ed70231689701d1f034fe0b347d9a05cc7c33",
       "lib/stateExamFacts.json": "1b54d0d90d8adbbe8fdd94cf437e1b40bc4a4915e8f7b8d560cf1769fd9dd8ce"
     }
+  },
+  {
+    "exam": "cna-ca",
+    "lang": "en",
+    "path": "/cna-practice-test/california",
+    "reviewed": "2026-12-26",
+    "effective": "",
+    "source": "https://www.goldenwestcollege.edu/rtc/cna-testing.html",
+    "outcome": "verified unchanged",
+    "checkedFiles": {
+      "data/cna-ca-questions.json": "52796c126637076f4edc1f3f3988b5fb5e5bed77d32be324f24f0aca9fda60e6",
+      "lib/stateExamFacts.json": "1b54d0d90d8adbbe8fdd94cf437e1b40bc4a4915e8f7b8d560cf1769fd9dd8ce"
+    }
+  },
+  {
+    "exam": "dmv-nv",
+    "lang": "en",
+    "path": "/nevada-dmv-practice-test",
+    "reviewed": "2026-12-26",
+    "effective": "",
+    "source": "https://www.leg.state.nv.us/Division/Legal/LawLibrary/NRS/NRS-484B.html",
+    "outcome": "verified unchanged",
+    "checkedFiles": {
+      "data/questions.json": "f0197d478a173052ac3522fe1dd235ef3977d0c474e3895656da60973b7d743f",
+      "data/stateLandingData.ts": "2fc0105675eb82c9a26584e1fa77aea5e9ecdb7d9c0eb254db2b50fc68f602c0"
+    }
+  },
+  {
+    "exam": "bcspchst",
+    "lang": "en",
+    "path": "/construction-health-safety-technician-practice-test",
+    "reviewed": "2026-12-26",
+    "effective": "",
+    "source": "https://www.bcsp.org/hubfs/Website/Blueprints-References/CHST-Blueprint.pdf?hsLang=en",
+    "outcome": "verified unchanged",
+    "checkedFiles": {
+      "data/construction-health-safety-technician-questions.json": "a5bb1fee250e9553ac690d2f817e215ddaf3b4428d85c4c94f31c197b93ea825",
+      "app/construction-health-safety-technician-practice-test/page.tsx": "c9635b376d5b8c4f3a2c6fb65af57d776ba69e5170412c72f60346fe734a9690"
+    }
+  },
+  {
+    "exam": "comlex2ce",
+    "lang": "en",
+    "path": "/osteopathic-clinical-knowledge-practice-test",
+    "reviewed": "2026-12-26",
+    "effective": "",
+    "source": "https://www.nbome.org/assessments/comlex-usa/comlex-usa-blueprint/",
+    "outcome": "verified unchanged",
+    "checkedFiles": {
+      "data/osteopathic-clinical-knowledge-questions.json": "1e21ac616dfa22cfe06d92e0b6778280694e1c14919c951a867b8c0223d67052",
+      "app/osteopathic-clinical-knowledge-practice-test/page.tsx": "1495359e686d50670db799598c8bde4bffec4a48f2c3718b863bb7126b14245f"
+    }
   }
 ]

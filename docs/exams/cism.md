@@ -3,3 +3,5 @@
 German practice at `/de/cism-uebungstest` preserves English IDs, scoring and access. [ISACA](https://www.isaca.org/credentialing/cism) offers CISM in German. The landing remains on index hold with guest samples only.
 
 Japanese practice at `/jp/cism` shares English question IDs, grading and access. [ISACA](https://www.isaca.org/credentialing/cism) lists Japanese for CISM. The landing remains on index hold.
+
+[ISACA lists Simplified Chinese for CISM](https://www.isaca.org/en/credentialing/-/media/fa494652c5f149289af38cef18328650.ashx#page=6). The noindex landing at `/zh/moni-kaoshi/cism` starts `?lang=zh` practice. Only guest questions outside Test 2 appear in samples.

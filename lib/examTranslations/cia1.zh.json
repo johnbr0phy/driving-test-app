@@ -1,0 +1,54 @@
+{
+  "landingPath": "/zh/moni-kaoshi/cia-part-1",
+  "name": "CIA 第 1 部分模拟考试",
+  "shortName": "CIA 第 1 部分",
+  "examLabel": "CIA 第 1 部分考试",
+  "fullName": "国际注册内部审计师（CIA）考试第 1 部分：内部审计基础",
+  "trainingSets": {
+    "1": {
+      "name": "宗旨、授权与章程",
+      "weightLabel": "每套 50 题中占 9 题"
+    },
+    "2": {
+      "name": "服务、独立性与三线模型",
+      "weightLabel": "每套 50 题中占 9 题"
+    },
+    "3": {
+      "name": "道德与职业素养",
+      "weightLabel": "每套 50 题中占 10 题"
+    },
+    "4": {
+      "name": "治理与风险管理",
+      "weightLabel": "每套 50 题中占 10 题"
+    },
+    "5": {
+      "name": "内部控制与舞弊风险",
+      "weightLabel": "每套 50 题中占 12 题"
+    }
+  },
+  "categoryLabels": {
+    "cia1Foundations": "宗旨、授权与章程",
+    "cia1Services": "服务、独立性与三线模型",
+    "cia1Integrity": "诚信与客观性",
+    "cia1Proficiency": "胜任能力、应有的职业审慎与保密",
+    "cia1Governance": "治理、文化与道德",
+    "cia1Risk": "风险管理",
+    "cia1Control": "内部控制",
+    "cia1Fraud": "舞弊风险"
+  },
+  "copy": {
+    "guestPrompt": "以保存 CIA 第 1 部分的练习进度并记录每道错题",
+    "trainingHeading": "分主题练习",
+    "trainingSub": "5 组练习涵盖国际内部审计师协会（IIA）第 1 部分考试大纲的四个板块，从内部审计的宗旨、授权与章程，到道德、治理、风险、控制和舞弊。错题会反复出现，直至掌握。",
+    "testsHeading": "模拟考试 · 每套 50 题，按第 1 部分考试大纲比例组卷，练习达标线为 70%",
+    "heroSubs": [
+      "5 组练习，4 套模拟试卷。先练习“宗旨、授权与章程”。",
+      "逐个掌握各主题，再做模拟试卷。",
+      "继续练习。学过的每个主题都会在模拟考试中出现。",
+      "复习错题，再重做尚未达标的试卷。",
+      "所有练习已完成。祝你顺利通过 CIA 第 1 部分考试！"
+    ],
+    "sourceLine": "Tigertest 根据 IIA 的 CIA 第 1 部分考试大纲、《全球内部审计准则》、三线模型和 COSO 框架原创编题。Tigertest 与 IIA 无隶属关系。"
+  },
+  "locale": "zh-Hans"
+}

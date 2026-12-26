@@ -5,3 +5,5 @@ German practice at `/de/pmi-acp-uebungstest` preserves English IDs, scoring and 
 Japanese practice at `/jp/pmi-acp` shares English question IDs, grading and access. [PMI](https://www.pmi.org/certifications/agile-acp) lists Japanese for PMI-ACP. The landing remains on index hold.
 
 - Arabic practice at `/ar/pmi-acp` uses the full English bank with an Arabic overlay, the original grading and access rules, and guest-only samples. [PMI lists Arabic for PMI-ACP](https://www.pmi.org/certifications/agile-acp). The landing stays noindex.
+
+[PMI lists Simplified Chinese for PMI-ACP](https://www.pmi.org/-/media/pmi/documents/public/pdf/certifications/generic-certification-handbook.pdf#page=7). The noindex landing at `/zh/moni-kaoshi/pmi-acp` starts `?lang=zh` practice. Only guest questions outside Test 2 appear in samples.

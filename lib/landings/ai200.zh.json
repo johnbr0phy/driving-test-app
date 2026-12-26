@@ -1,0 +1,103 @@
+{
+  "metaTitle": "2027 Microsoft AI-200 简体中文模拟考试",
+  "metaDescription": "用 200 道附解析的简体中文练习题备考 Microsoft AI-200，学习在 Azure 上开发 AI 云解决方案。可以分主题练习，也可以完成一套 50 题的模拟考试。",
+  "keywords": "Microsoft AI-200, 在 Azure 上开发 AI 云解决方案, 简体中文模拟考试",
+  "breadcrumb": {
+    "home": "首页",
+    "allTests": "全部考试",
+    "current": "Microsoft AI-200"
+  },
+  "h1": "2027 Microsoft AI-200 简体中文模拟考试",
+  "subtitle": "练习在 Azure 上开发 AI 云解决方案。无需注册即可免费开始。",
+  "facts": {
+    "h2": "备考 AI-200 需要掌握哪些内容？",
+    "answer": "AI-200 模拟考试围绕 AI 云应用使用的 Azure 服务展开，涵盖容器部署、向量搜索、消息传递、配置和遥测。",
+    "tigertest": "Tigertest 提供四套模拟试卷，每套 50 题，另有分主题练习。部分题目可免费试做，后续练习需要 Premium 会员资格。",
+    "rows": [
+      {
+        "label": "容器、ACR、Container Apps 和 AKS",
+        "value": "每套 50 题中占 12 题"
+      },
+      {
+        "label": "Cosmos DB、PostgreSQL 和 Redis",
+        "value": "每套 50 题中占 14 题"
+      },
+      {
+        "label": "消息传递与 Azure Functions",
+        "value": "每套 50 题中占 12 题"
+      },
+      {
+        "label": "安全、配置与监视",
+        "value": "每套 50 题中占 12 题"
+      }
+    ],
+    "footnote": "以上题量分配适用于 Tigertest 模拟考试。答对的题数不能直接换算为 Microsoft 官方考试分数。",
+    "source": {
+      "name": "Microsoft Learn · AI-200",
+      "url": "https://learn.microsoft.com/en-us/credentials/certifications/azure-ai-cloud-developer-associate/"
+    }
+  },
+  "howItWorks": {
+    "h2": "如何使用练习题",
+    "cards": [
+      {
+        "h3": "选择一个主题",
+        "p": "从容器映像和 Azure 部署开始练习。"
+      },
+      {
+        "h3": "完成一套模拟考试",
+        "p": "答完 50 道题后，找出自己在哪些主题上失分。"
+      },
+      {
+        "h3": "回顾错题",
+        "p": "复习错题时，核对题目涉及的服务和相关参数的默认值。"
+      }
+    ]
+  },
+  "topics": {
+    "h2": "复习主题",
+    "p": "每套模拟试卷都涵盖以下主题。",
+    "items": [
+      "容器、ACR、Container Apps 和 AKS",
+      "Cosmos DB、PostgreSQL 和 Redis",
+      "消息传递与 Azure Functions",
+      "安全、配置与监视"
+    ]
+  },
+  "howToPass": {
+    "h2": "如何辨别相似选项",
+    "steps": [
+      {
+        "h3": "判断更改的影响范围",
+        "p": "在 Container Apps 中，更换映像会创建新修订版。入口设置的更改则适用于现有修订版。"
+      },
+      {
+        "h3": "比较索引的构建条件",
+        "p": "IVFFlat 需要用已有数据进行训练。HNSW 可以在空表上创建。"
+      },
+      {
+        "h3": "确认消息接收模式",
+        "p": "在服务总线中，要区分暂时锁定消息和将消息发送给接收方后立即删除这两种行为。"
+      }
+    ]
+  },
+  "faqTitle": "常见问题",
+  "faqs": [
+    {
+      "q": "Container Apps 的 HTTP 规则与自定义 KEDA 规则使用相同的轮询间隔吗？",
+      "a": "不相同。自定义 KEDA 规则的 30 秒轮询间隔不适用于 HTTP 或 TCP 规则。"
+    },
+    {
+      "q": "为什么要保留 KQL 示例中的大小写？",
+      "a": "KQL 的表名和列名区分大小写。还要确认查询使用的是经典表还是工作区表。"
+    },
+    {
+      "q": "可以更改考试语言吗？",
+      "a": "可以。在本考试的设置中选择简体中文或其他可用语言即可。国家或地区和网站语言不会随之改变。"
+    }
+  ],
+  "finalCta": {
+    "h2": "试做一套简体中文模拟试卷",
+    "p": "答完 50 道题后即可查看成绩。"
+  }
+}

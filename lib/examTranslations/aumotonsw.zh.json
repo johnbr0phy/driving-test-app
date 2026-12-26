@@ -1,0 +1,47 @@
+{
+  "landingPath": "/zh/moni-kaoshi/nsw-rider-knowledge",
+  "name": "新州摩托车驾驶知识模拟考试",
+  "shortName": "新州摩托车驾驶知识",
+  "examLabel": "新州摩托车驾驶知识考试",
+  "fullName": "新南威尔士州摩托车驾驶知识考试（RKT）",
+  "trainingSets": {
+    "1": {
+      "name": "骑手须知与车辆规定",
+      "weightLabel": "每卷 45 题中占 15 题"
+    },
+    "2": {
+      "name": "交通标志与交叉路口",
+      "weightLabel": "每卷 45 题中占 10 题"
+    },
+    "3": {
+      "name": "骑行技巧与防护装备",
+      "weightLabel": "每卷 45 题中占 10 题"
+    },
+    "4": {
+      "name": "与他人共用道路",
+      "weightLabel": "每卷 45 题中占 10 题"
+    }
+  },
+  "categoryLabels": {
+    "aumotonswLicence": "常识 · 骑手须知",
+    "aumotonswVehicle": "常识 · 摩托车与停车规定",
+    "aumotonswSigns": "道路安全 · 交通标志与交叉路口",
+    "aumotonswSkills": "道路安全 · 骑行技巧与防护装备",
+    "aumotonswSharing": "道路安全 · 与他人共用道路"
+  },
+  "copy": {
+    "guestPrompt": "即可保存新州摩托车驾驶知识练习成绩并复习错题",
+    "trainingHeading": "分主题练习",
+    "trainingSub": "先了解驾照限制和车辆检查，再练习识别交通标志、发现危险以及与他人共用道路。答错的题会再次出现，供你重做。",
+    "testsHeading": "模拟考试 · 每卷 45 道混合题，只显示答对的总题数",
+    "heroSubs": [
+      "共 4 组练习和 4 套模拟试卷。先从“骑手须知与车辆规定”开始。",
+      "按主题练习，读解析了解答题依据。",
+      "每卷抽取 15 道常识题和 30 道道路安全题。",
+      "复习错题，尤其要留意道路安全题。",
+      "已完成全部练习和模拟考试。回顾一下答错过的知识点。"
+    ],
+    "sourceLine": "题目依据新州交通局的两本手册及现行骑行规定编写。正式考试的常识题须答对至少 12 题（共 15 题），道路安全题须答对至少 29 题（共 30 题）。模拟考试只显示答对的总题数。"
+  },
+  "locale": "zh-Hans"
+}

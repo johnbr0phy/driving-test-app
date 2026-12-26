@@ -1,3 +1,4 @@
+import zh from "@/i18n/aunsw/zh.json";
 import ar from "@/i18n/aunsw/ar.json";
 import es from "@/i18n/aunsw/es.json";
 import { Question } from "@/types";
@@ -6,4 +7,4 @@ import { registerExamBanks } from "@/lib/examData";
 
 // The NSW DKT bank. Imported for its side effect by this exam's app pages only,
 // so no other exam's pages bundle it.
-registerExamBanks({ aunsw: aunswQuestions as Question[] }, { aunsw: { es, ar } });
+registerExamBanks({ aunsw: aunswQuestions as Question[] }, { aunsw: { es, ar, zh } });

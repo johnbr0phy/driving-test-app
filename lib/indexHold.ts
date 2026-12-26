@@ -29,6 +29,9 @@ export const publishedBatches = spanishReleaseDates.length || (spanishRelease.pa
 export const HELD_FROM_INDEX: readonly string[] = [
   "/ko/moui-gosa/ai-200",
   "/fr/examen-blanc/ai-200",
+  "/ko/moui-gosa/soa-c03",
+  "/ko/moui-gosa/dea-c01",
+  "/ko/moui-gosa/cisa",
   "/ko/moui-gosa/pl-300",
   "/fr/examen-blanc/pl-300",
   "/jp/pl-300",

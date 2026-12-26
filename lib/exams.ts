@@ -49,6 +49,9 @@ import az305Fr from "./examTranslations/az305.fr.json";
 import az305Ja from "./examTranslations/az305.ja.json";
 import az305Es from "./examTranslations/az305.es.json";
 import calrbsEs from "./examTranslations/calrbs.es.json";
+import awssoaKo from "./examTranslations/awssoa.ko.json";
+import awsdeaKo from "./examTranslations/awsdea.ko.json";
+import cisaKo from "./examTranslations/cisa.ko.json";
 import pl300Ko from "./examTranslations/pl300.ko.json";
 import pl300Fr from "./examTranslations/pl300.fr.json";
 import pl300Ja from "./examTranslations/pl300.ja.json";
@@ -15664,8 +15667,8 @@ const desbf: ExamConfig = {
 
 const awssoa: ExamConfig = {
   id: "awssoa",
-  translations: { ja: examTranslation(awssoaJa) },
-  review: { ja: "machine" },
+  translations: { ja: examTranslation(awssoaJa), ko: examTranslation(awssoaKo) },
+  review: { ja: "machine", ko: "machine" },
   stateCode: "AWSSOA",
   idBase: 63200,
   slug: "/aws-cloudops-engineer",
@@ -19940,6 +19943,8 @@ const auhr: ExamConfig = {
 
 const awsdea: ExamConfig = {
   id: "awsdea",
+  translations: { ko: examTranslation(awsdeaKo) },
+  review: { ko: "machine" },
   stateCode: "AWSDEA",
   idBase: 68600,
   slug: "/aws-data-engineer",
@@ -38476,8 +38481,9 @@ const cisa: ExamConfig = {
   id: "cisa",
   translations: {
     es: examTranslation(cisaEs),
+    ko: examTranslation(cisaKo),
   },
-  review: { es: "machine" },
+  review: { es: "machine", ko: "machine" },
   stateCode: "CISA",
   idBase: 17100,
   slug: "/cisa",

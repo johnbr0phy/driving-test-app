@@ -78,6 +78,7 @@ import txadjusterEs from "./examTranslations/txadjuster.es.json";
 import cisaEs from "./examTranslations/cisa.es.json";
 import caonEs from "./examTranslations/caon.es.json";
 import caqcEs from "./examTranslations/caqc.es.json";
+import cabcFr from "./examTranslations/cabc.fr.json";
 import cabcEs from "./examTranslations/cabc.es.json";
 import caabEs from "./examTranslations/caab.es.json";
 import cambEs from "./examTranslations/camb.es.json";
@@ -3072,8 +3073,9 @@ const cabc: ExamConfig = {
   id: "cabc",
   translations: {
     es: examTranslation(cabcEs),
+    fr: examTranslation(cabcFr),
   },
-  review: { es: "machine" },
+  review: { es: "machine", fr: "machine" },
   stateCode: "CABC",
   idBase: 6300,
   slug: "/icbc",

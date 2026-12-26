@@ -1,0 +1,48 @@
+{
+  "landingPath": "/ko/moui-gosa/pl-300",
+  "name": "Microsoft PL-300 한국어 모의고사",
+  "shortName": "Microsoft PL-300",
+  "examLabel": "PL-300 시험",
+  "fullName": "Microsoft PL-300 Power BI 데이터 분석가",
+  "trainingSets": {
+    "1": {
+      "name": "데이터 준비",
+      "weightLabel": "50문항 중 14문항"
+    },
+    "2": {
+      "name": "데이터 모델링과 DAX",
+      "weightLabel": "50문항 중 14문항"
+    },
+    "3": {
+      "name": "보고서와 시각화",
+      "weightLabel": "50문항 중 14문항"
+    },
+    "4": {
+      "name": "Power BI 관리와 보안",
+      "weightLabel": "50문항 중 8문항"
+    }
+  },
+  "categoryLabels": {
+    "pl300Prepare": "데이터 가져오기, 프로파일링 및 정리",
+    "pl300Transform": "데이터 변환과 로드",
+    "pl300Model": "모델 설계와 성능",
+    "pl300Dax": "DAX 계산",
+    "pl300Reports": "보고서, 시각적 개체와 분석",
+    "pl300Storytelling": "보고서 구성과 사용 편의성",
+    "pl300Manage": "작업 영역, 새로 고침과 보안"
+  },
+  "copy": {
+    "guestPrompt": "진행 상황을 저장하고 틀린 문제를 복습하려면",
+    "trainingHeading": "영역별 연습",
+    "trainingSub": "연습 세트를 선택하고 문제를 풀 때마다 해설을 읽어 보세요.",
+    "testsHeading": "모의고사 · 회당 50문항",
+    "heroSubs": [
+      "관계에서 일 쪽의 키 값이 중복되면 새로 고침이 실패할 수 있습니다.",
+      "CALCULATE에서는 기본적으로 같은 열에 새 필터를 지정하면 기존 필터를 대체합니다.",
+      "모의고사 50문항을 풀어 보세요.",
+      "작업 영역에서는 뷰어에게 행 수준 보안이 적용되지만 기여자는 모든 행을 볼 수 있습니다.",
+      "모든 영역과 모의고사를 마쳤습니다. 결과를 확인하세요."
+    ],
+    "sourceLine": "Tigertest가 직접 만든 PL-300 연습 문제입니다. 성적은 맞힌 문항 수로 표시됩니다."
+  }
+}

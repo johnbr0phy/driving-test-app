@@ -1,0 +1,50 @@
+{
+  "landingPath": "/fr/examen-blanc/ai-200",
+  "name": "Examen blanc Microsoft AI-200 en français",
+  "shortName": "Microsoft AI-200",
+  "examLabel": "Examen AI-200",
+  "fullName": "Microsoft AI-200 · Le développement de solutions cloud Azure pour l’IA",
+  "trainingSets": {
+    "1": {
+      "name": "Conteneurs, ACR, Container Apps et AKS",
+      "weightLabel": "12 questions sur 50"
+    },
+    "2": {
+      "name": "Cosmos DB, PostgreSQL et Redis",
+      "weightLabel": "14 questions sur 50"
+    },
+    "3": {
+      "name": "Messagerie et Azure Functions",
+      "weightLabel": "12 questions sur 50"
+    },
+    "4": {
+      "name": "Sécurité, configuration et surveillance",
+      "weightLabel": "12 questions sur 50"
+    }
+  },
+  "categoryLabels": {
+    "ai200Registry": "Registre de conteneurs et App Service",
+    "ai200Orchestration": "Container Apps et AKS",
+    "ai200Cosmos": "Cosmos DB pour NoSQL",
+    "ai200Postgres": "PostgreSQL et pgvector",
+    "ai200Redis": "Azure Managed Redis",
+    "ai200Messaging": "Service Bus et Event Grid",
+    "ai200Functions": "Azure Functions",
+    "ai200Secure": "Key Vault et App Configuration",
+    "ai200Monitor": "OpenTelemetry et KQL"
+  },
+  "copy": {
+    "guestPrompt": "pour enregistrer votre progression et revoir vos erreurs",
+    "trainingHeading": "Révision par thème",
+    "trainingSub": "Choisissez une série et lisez l’explication après chaque réponse.",
+    "testsHeading": "Examens blancs · 50 questions par examen",
+    "heroSubs": [
+      "Commencez par les images de conteneurs et le déploiement dans Azure.",
+      "Distinguez les lectures ponctuelles des requêtes entre partitions.",
+      "Vérifiez les conditions de nouvelle livraison des messages.",
+      "Reprenez les erreurs en vérifiant le service et la valeur par défaut du paramètre concerné.",
+      "Les quatre thèmes et les examens sont terminés. Consultez vos résultats."
+    ],
+    "sourceLine": "Questions originales de Tigertest sur le développement de solutions cloud Azure pour l’IA. Le résultat indique le nombre de bonnes réponses."
+  }
+}

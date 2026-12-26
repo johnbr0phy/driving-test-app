@@ -1,6 +1,6 @@
 import { createT, interfaceForTest, type Language, type TestLanguage } from "@/i18n";
 import type { ExamUi } from "@/lib/examUi";
-import { ar, arUi } from "./ar";
+import { ar, arUi } from "./testOnly/ar";
 import { bn, bnUi } from "./nycfood/bn";
 import { ru, ruUi } from "./nycfood/ru";
 

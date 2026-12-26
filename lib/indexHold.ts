@@ -27,6 +27,12 @@ export const publishedBatches = spanishReleaseDates.length || (spanishRelease.pa
  * each entry.
  */
 export const HELD_FROM_INDEX: readonly string[] = [
+  "/ar/icbc-practice-test",
+  "/ar/nsw-dkt-practice-test",
+  "/ar/alberta-class-7-practice-test",
+  "/ar/vic-learner-permit-practice-test",
+  "/ar/nyc-tlc-practice-test",
+  "/ar/nz-learner-licence-practice-test",
   "/ar/ai-200-practice-test",
   "/fr/examen-blanc/ai-200",
   "/fr/examen-blanc/pl-300",

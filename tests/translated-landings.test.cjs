@@ -114,7 +114,7 @@ test("DMV has a localized landing for exactly the languages available in each st
   }
 });
 
-test("Canadian citizenship and Arabic AI-200 samples and Quiz answers use guest rows", t => {
+test("Canadian citizenship and Arabic practice samples and Quiz answers use guest rows", t => {
   setupLandingRender(t);
   const { ExamSampleQuestions } = require("../components/exam/ExamSampleQuestions.tsx");
   const { v1BankForAccess } = require("../lib/server/v1BankAccess.ts");
@@ -127,7 +127,7 @@ test("Canadian citizenship and Arabic AI-200 samples and Quiz answers use guest 
       if (found) return found;
     }
   };
-  for (const [id, lang] of [["cacit", "en"], ["cacit", "fr"], ["ai200", "ar"]]) {
+  for (const [id, lang] of [["cacit", "en"], ["cacit", "fr"], ["cabc", "ar"], ["aunsw", "ar"], ["caab", "ar"], ["auvic", "ar"], ["nyctlc", "ar"], ["nzroad", "en"], ["nzroad", "ar"], ["ai200", "ar"]]) {
     const exam = EXAMS.find(e => e.id === id);
     const path = landingIn(getCatalogEntry(exam.id), lang);
     const page = require("../app" + path + "/page.tsx").default();

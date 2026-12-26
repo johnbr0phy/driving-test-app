@@ -42,6 +42,7 @@ import flcamEs from "./examTranslations/flcam.es.json";
 import gcpaceEs from "./examTranslations/gcpace.es.json";
 import cam1Es from "./examTranslations/cam1.es.json";
 import auhrEs from "./examTranslations/auhr.es.json";
+import az305De from "./examTranslations/az305.de.json";
 import az305Fr from "./examTranslations/az305.fr.json";
 import az305Es from "./examTranslations/az305.es.json";
 import calrbsEs from "./examTranslations/calrbs.es.json";
@@ -51,6 +52,7 @@ import pl300Es from "./examTranslations/pl300.es.json";
 import nosamfunnEs from "./examTranslations/nosamfunn.es.json";
 import ncleEs from "./examTranslations/ncle.es.json";
 import aboEs from "./examTranslations/abo.es.json";
+import ai200De from "./examTranslations/ai200.de.json";
 import ai200Fr from "./examTranslations/ai200.fr.json";
 import ai200Es from "./examTranslations/ai200.es.json";
 import wset3Es from "./examTranslations/wset3.es.json";
@@ -16128,8 +16130,9 @@ const ai200: ExamConfig = {
   translations: {
     es: examTranslation(ai200Es),
     fr: examTranslation(ai200Fr),
+    de: examTranslation(ai200De),
   },
-  review: { es: "machine", fr: "machine" },
+  review: { es: "machine", fr: "machine", de: "machine" },
   stateCode: "AI200",
   idBase: 64000,
   slug: "/ai-200",
@@ -19223,8 +19226,9 @@ const az305: ExamConfig = {
   translations: {
     es: examTranslation(az305Es),
     fr: examTranslation(az305Fr),
+    de: examTranslation(az305De),
   },
-  review: { es: "machine", fr: "machine" },
+  review: { es: "machine", fr: "machine", de: "machine" },
   stateCode: "AZ305",
   idBase: 68100,
   slug: "/az-305",

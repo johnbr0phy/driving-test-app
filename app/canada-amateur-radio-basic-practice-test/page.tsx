@@ -11,7 +11,7 @@ import { ExamRelatedTests } from "@/components/exam/ExamRelatedTests";
 import { ExamClassFaq, classFaqJsonLd } from "@/components/exam/ExamClassFaq";
 import { SITE_URL } from "@/lib/siteUrl";
 import { ExamSampleQuestions } from "@/components/exam/ExamSampleQuestions";
-import { examOffers } from "@/lib/examSeo";
+import { examLandingAlternates, examOffers } from "@/lib/examSeo";
 
 const siteUrl = SITE_URL;
 
@@ -50,6 +50,7 @@ export const metadata: Metadata = {
   keywords:
     "canadian amateur radio basic exam, ham radio licence canada, amateur radio operator certificate basic qualification, ised amateur radio exam, basic with honours, ham radio practice test canada, ve call sign, amateur radio exam canada",
   alternates: {
+    languages: examLandingAlternates("cahambasic"),
     canonical: `${siteUrl}/canada-amateur-radio-basic-practice-test`,
   },
   openGraph: {

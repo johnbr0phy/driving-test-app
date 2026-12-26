@@ -140,6 +140,7 @@ export const HELD_FROM_INDEX: readonly string[] = [
   "/fr/examen-blanc/itil-4-foundation",
   "/fr/examen-blanc/capm",
   "/fr/examen-blanc-eacmc",
+  "/fr/examen-radioamateur-canada",
   "/fr/examen-blanc/az-900",
   "/ko/moui-gosa/az-900",
   "/ko/moui-gosa/sap-c03",

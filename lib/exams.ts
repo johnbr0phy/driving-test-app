@@ -211,6 +211,7 @@ import carsmillFr from "./examTranslations/carsmill.fr.json";
 import carshdetFr from "./examTranslations/carshdet.fr.json";
 import caairbrakeFr from "./examTranslations/caairbrake.fr.json";
 import camccqeFr from "./examTranslations/camccqe.fr.json";
+import cahambasicFr from "./examTranslations/cahambasic.fr.json";
 import cacitFr from "./examTranslations/cacit.fr.json";
 import bedrivingFr from "./examTranslations/bedriving.fr.json";
 import plcpcPl from "./examTranslations/plcpc.pl.json";
@@ -43460,6 +43461,8 @@ const ea3: ExamConfig = {
 
 const cahambasic: ExamConfig = {
   id: "cahambasic",
+  translations: { fr: examTranslation(cahambasicFr) },
+  review: { fr: "machine" },
   stateCode: "CAHAM",
   idBase: 34800,
   slug: "/canada-amateur-radio-basic",

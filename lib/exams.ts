@@ -72,6 +72,7 @@ import caonEs from "./examTranslations/caon.es.json";
 import caqcEs from "./examTranslations/caqc.es.json";
 import cabcEs from "./examTranslations/cabc.es.json";
 import caabEs from "./examTranslations/caab.es.json";
+import cambFr from "./examTranslations/camb.fr.json";
 import cambEs from "./examTranslations/camb.es.json";
 import aunswEs from "./examTranslations/aunsw.es.json";
 import auvicEs from "./examTranslations/auvic.es.json";
@@ -2720,8 +2721,9 @@ const camb: ExamConfig = {
   id: "camb",
   translations: {
     es: examTranslation(cambEs),
+    fr: examTranslation(cambFr),
   },
-  review: { es: "machine" },
+  review: { es: "machine", fr: "machine" },
   stateCode: "CAMB",
   idBase: 6600,
   slug: "/manitoba-class-5",

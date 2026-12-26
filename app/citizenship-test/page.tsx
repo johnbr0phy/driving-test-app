@@ -14,7 +14,7 @@ import { examOffers } from "@/lib/examSeo";
 
 const siteUrl = SITE_URL;
 
-const title = "US Citizenship Test Questions - Free 2025 Civics Test Practice";
+const title = "US Citizenship Practice 2027 - 2025 Civics Test Questions";
 const metaDescription =
   "Free US citizenship test questions for the 2025 USCIS civics test: 200 multiple-choice practice items with answers explained, by topic. Review the official 128 before your interview.";
 const description =

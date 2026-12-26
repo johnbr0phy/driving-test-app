@@ -745,10 +745,10 @@
   },
   "SOA-DEP-006": {
     "question": "드리프트 감지를 지원하는 리소스가 CloudFormation 외부에서 삭제되었습니다. 드리프트 감지 후 리소스와 스택의 상태는 각각 무엇인가요?",
-    "optionA": "MODIFIED 및 DRIFTED",
-    "optionB": "DELETED 및 DRIFTED",
-    "optionC": "DELETED 및 IN_SYNC",
-    "optionD": "NOT_CHECKED 및 IN_SYNC",
+    "optionA": "MODIFIED / DRIFTED",
+    "optionB": "DELETED / DRIFTED",
+    "optionC": "DELETED / IN_SYNC",
+    "optionD": "NOT_CHECKED / IN_SYNC",
     "explanation": "CloudFormation은 사라진 리소스의 상태를 DELETED로 보고합니다. 리소스 하나에만 드리프트가 있어도 전체 스택 상태는 DRIFTED로 보고됩니다."
   },
   "SOA-DEP-007": {

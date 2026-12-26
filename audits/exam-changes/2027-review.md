@@ -6,7 +6,7 @@ The union of ALL_EXAMS, EXAMS_V2 and 51 DMV jurisdictions matches the 1,239 reco
 
 ## How to resume
 
-- Filter `review` for unknown (305) and source blocked (146). Across the catalog, 202 have a confirmed change and 585 are unchanged on the specified comparison. Two German driving exams remain unknown after a partial check. Each result covers only its stated scope. A changed notice does not establish a changed question. For JAIIB the date is a recurring cutoff. No row certifies every item, fee or translation.
+- Filter `review` for unknown (259) and source blocked (123). Across the catalog, 206 have a confirmed change and 650 are unchanged on the specified comparison. Two German driving exams remain unknown after a partial check. Each result covers only its stated scope. A changed notice does not establish a changed question. For JAIIB the date is a recurring cutoff. No row certifies every item, fee or translation.
 - First finish dates through January, including open follow-ups in checked rows. In queue 1 filter `tracker_dates_unverified` for 2027-01 and check older overdue notices too. Then check major and licensing exams in queue 2, other missing or unclear scans in 3 and remaining prior negatives in 4. Queue 2 is a subject-based priority estimate, not traffic data.
 - For unknown rows, the URL is a starting point only, drawn from the old scan, [freshness events](../../lib/examFreshness.json), handbook, state rows or source registry. The two generic US families have no single exam owner. Look up every event by exam ID in both trackers, including entries with more than one date. Tracker dates may be reminders, estimates or superseded. Do not publish them as effective dates.
 - Use the owner's live directory, controlling outline and change notices. Replace the lead with the checked URL, record the exact date or only the published precision, what changed and which surfaces need work. Add a review date for subsequent batches. A blocked source holds that specific claim only. Cross-check new facts independently before repair. Keep question, translation, access and indexing changes out of this file.
@@ -47,3 +47,21 @@ Every included row has a disposition. This does not mean all requirements are ve
 The NTA JEE Main 2027 bulletin section 2.4, ADA 2027 DAT guide timing table and JCNDE 2027 INBDE guide page 26 were compared directly to their individual practice formats. No scores, questions, translations, release settings or search holds were edited in this batch.
 
 [Microsoft’s transition guide](https://learn.microsoft.com/en-us/defender-xdr/threat-intelligence-transition) distinguishes the new Threat intelligence experience from legacy Threat analytics. The [English SC-200 objectives](https://learn.microsoft.com/en-us/credentials/certifications/resources/study-guides/sc-200#change-log) include notification scope and interpretation from January 19. Preserve earlier product references where applicable. The five rows identified in the CSV require a coverage decision and the normal independent evidence check before editing. The guide was readable through web search but the direct retrieval path returned HTTP 403.
+
+## Second pass on December 26
+
+Filter the start of `finding_or_action` in the [queue](2027-review.csv) for the primary impact. Keep the separate effective date when choosing which edition applies. A future date alone does not authorize replacing current answers.
+
+| Impact | Original changes | New changes | Next check |
+|---|---:|---:|---|
+| Item repair | 8 | 0 | Verify the listed items or coverage gaps against primary evidence and review each translation |
+| Outline | 57 | 4 | Compare the affected objectives, edition or retirement window |
+| Rules | 19 | 0 | Check jurisdiction, exceptions and whether the rule occurs in the bank |
+| Mixed | 8 | 0 | Separate the content and administrative or format changes |
+| Format | 15 | 0 | Check timing, response types and whether this practice mode models them |
+| Administration | 67 | 0 | Check booking, delivery, eligibility or fees |
+| Schedule | 28 | 0 | Keep sitting dates distinct from syllabus editions |
+
+The 65 new scoped reviews include separate producer lines, licensing theory exams and real estate outlines. Each comparison is recorded by exam. Four additional Iowa and Missouri producer outlines have dated changes and remain on hold. The 650 unchanged comparisons support 648 approved pages. CPA TCP and JAIIB still require separate checks. No changed, unknown or blocked record receives a badge in this pass.
+
+The [California public health notice](https://www.cdph.ca.gov/Programs/CCDPHP/DCDIC/SACB/CDPH%20Document%20Library/Child%20Passenger%20Safety%20Program%20%28VOSP%29/CA_Carseat_Law_Change_Poster-English.pdf) supports a warning about belt fit. It does not settle all exceptions in CA-036. For California notary fees use the [2027 workbook, page 54](https://notary.cdn.sos.ca.gov/forms/notary-education-sample-workbook-2027.pdf#page=54). Remove the DMV and notary warnings only after the corresponding bank and translation repairs clear the source checks. The SC-200 English notice remains in place pending verification of the two affected objectives.

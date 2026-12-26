@@ -22,6 +22,15 @@ const paths: Record<string, string> = {
   pspo: "/jp/pspo-1",
   fmgadmin: "/jp/fortimanager-administrator",
   prince2: "/jp/prince2-foundation",
+  aws: "/jp/aws-cloud-practitioner",
+  itil: "/jp/itil-4-foundation",
+  ccna: "/jp/ccna",
+  cobit: "/jp/cobit-2019-foundation",
+  ccst: "/jp/ccst-networking",
+  techplus: "/jp/comptia-tech-plus",
+  cloudplus: "/jp/comptia-cloud-plus",
+  projectplus: "/jp/comptia-project-plus",
+  dataplus: "/jp/comptia-data-plus",
 };
 
 export function japaneseV2Path(id: string): string | undefined {

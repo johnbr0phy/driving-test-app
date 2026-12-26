@@ -1,4 +1,4 @@
-import de from "@/i18n/dp700/de.json";
+import ja from "@/i18n/dp700/ja.json";
 import fr from "@/i18n/dp700/fr.json";
 import es from "@/i18n/dp700/es.json";
 import { Question } from "@/types";
@@ -7,4 +7,4 @@ import { registerExamBanks } from "@/lib/examData";
 
 // The DP-700 bank. Imported for its side effect by this exam's app pages only,
 // so no other exam's pages bundle it.
-registerExamBanks({ dp700: dp700Questions as Question[] }, { dp700: { es, fr, de } });
+registerExamBanks({ dp700: dp700Questions as Question[] }, { dp700: { es, fr, ja, de } });

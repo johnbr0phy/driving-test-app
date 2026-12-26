@@ -1,0 +1,50 @@
+{
+  "landingPath": "/jp/ai-200",
+  "name": "Microsoft AI-200 日本語模擬試験",
+  "shortName": "Microsoft AI-200",
+  "examLabel": "AI-200 試験",
+  "fullName": "Microsoft AI-200 試験（AI 向け Azure クラウド ソリューションの開発）",
+  "trainingSets": {
+    "1": {
+      "name": "コンテナー、ACR、Container Apps、AKS",
+      "weightLabel": "50問中12問"
+    },
+    "2": {
+      "name": "Cosmos DB、PostgreSQL、Redis",
+      "weightLabel": "50問中14問"
+    },
+    "3": {
+      "name": "メッセージングとAzure Functions",
+      "weightLabel": "50問中12問"
+    },
+    "4": {
+      "name": "セキュリティ、構成、監視",
+      "weightLabel": "50問中12問"
+    }
+  },
+  "categoryLabels": {
+    "ai200Registry": "コンテナーレジストリとApp Service",
+    "ai200Orchestration": "Container AppsとAKS",
+    "ai200Cosmos": "Cosmos DB for NoSQL",
+    "ai200Postgres": "PostgreSQLとpgvector",
+    "ai200Redis": "Azure Managed Redis",
+    "ai200Messaging": "Service BusとEvent Grid",
+    "ai200Functions": "Azure Functions",
+    "ai200Secure": "Key VaultとApp Configuration",
+    "ai200Monitor": "OpenTelemetryとKQL"
+  },
+  "copy": {
+    "guestPrompt": "してAI-200の進捗を保存し、間違えた問題を復習しましょう。",
+    "trainingHeading": "分野別練習",
+    "trainingSub": "練習する分野を選び、1問解くごとに解説を確認しましょう。",
+    "testsHeading": "模擬試験（各50問）",
+    "heroSubs": [
+      "まずはコンテナーイメージとAzureへのデプロイから始めましょう。",
+      "ポイント読み取りとパーティション間クエリの違いを確認しましょう。",
+      "メッセージが再配信される条件を確認しましょう。",
+      "間違えた問題を解き直し、対象のサービスと設定の既定値を確認しましょう。",
+      "4分野の練習と模擬試験がすべて完了しました。結果を確認しましょう。"
+    ],
+    "sourceLine": "AI向けAzureクラウドソリューションの開発を扱うTigertest独自の問題です。結果は正答数で表示されます。"
+  }
+}

@@ -26,12 +26,15 @@ import type { Language, TestLanguage } from "@/i18n";
 import cdlEs from "./examTranslations/cdl.es.json";
 import dp700De from "./examTranslations/dp700.de.json";
 import dp700Fr from "./examTranslations/dp700.fr.json";
+import dp700Ja from "./examTranslations/dp700.ja.json";
 import dp700Es from "./examTranslations/dp700.es.json";
 import sc300De from "./examTranslations/sc300.de.json";
 import sc300Fr from "./examTranslations/sc300.fr.json";
+import sc300Ja from "./examTranslations/sc300.ja.json";
 import sc300Es from "./examTranslations/sc300.es.json";
 import md102De from "./examTranslations/md102.de.json";
 import md102Fr from "./examTranslations/md102.fr.json";
+import md102Ja from "./examTranslations/md102.ja.json";
 import md102Es from "./examTranslations/md102.es.json";
 import txmassageEs from "./examTranslations/txmassage.es.json";
 import txlimitedEs from "./examTranslations/txlimited.es.json";
@@ -44,16 +47,21 @@ import cam1Es from "./examTranslations/cam1.es.json";
 import auhrEs from "./examTranslations/auhr.es.json";
 import az305De from "./examTranslations/az305.de.json";
 import az305Fr from "./examTranslations/az305.fr.json";
+import az305Ja from "./examTranslations/az305.ja.json";
 import az305Es from "./examTranslations/az305.es.json";
 import calrbsEs from "./examTranslations/calrbs.es.json";
 import pl300De from "./examTranslations/pl300.de.json";
 import pl300Fr from "./examTranslations/pl300.fr.json";
+import pl300Ja from "./examTranslations/pl300.ja.json";
+import ccspJa from "./examTranslations/ccsp.ja.json";
+import awssoaJa from "./examTranslations/awssoa.ja.json";
 import pl300Es from "./examTranslations/pl300.es.json";
 import nosamfunnEs from "./examTranslations/nosamfunn.es.json";
 import ncleEs from "./examTranslations/ncle.es.json";
 import aboEs from "./examTranslations/abo.es.json";
 import ai200De from "./examTranslations/ai200.de.json";
 import ai200Fr from "./examTranslations/ai200.fr.json";
+import ai200Ja from "./examTranslations/ai200.ja.json";
 import ai200Es from "./examTranslations/ai200.es.json";
 import wset3Es from "./examTranslations/wset3.es.json";
 import nscacscsEs from "./examTranslations/nscacscs.es.json";
@@ -15657,6 +15665,8 @@ const desbf: ExamConfig = {
 
 const awssoa: ExamConfig = {
   id: "awssoa",
+  translations: { ja: examTranslation(awssoaJa) },
+  review: { ja: "machine" },
   stateCode: "AWSSOA",
   idBase: 63200,
   slug: "/aws-cloudops-engineer",
@@ -15720,6 +15730,8 @@ const awssoa: ExamConfig = {
 
 const ccsp: ExamConfig = {
   id: "ccsp",
+  translations: { ja: examTranslation(ccspJa) },
+  review: { ja: "machine" },
   stateCode: "CCSP",
   idBase: 63300,
   slug: "/ccsp",
@@ -16130,9 +16142,10 @@ const ai200: ExamConfig = {
   translations: {
     es: examTranslation(ai200Es),
     fr: examTranslation(ai200Fr),
+    ja: examTranslation(ai200Ja),
     de: examTranslation(ai200De),
   },
-  review: { es: "machine", fr: "machine", de: "machine" },
+  review: { es: "machine", fr: "machine", ja: "machine", de: "machine" },
   stateCode: "AI200",
   idBase: 64000,
   slug: "/ai-200",
@@ -18410,9 +18423,10 @@ const pl300: ExamConfig = {
   translations: {
     es: examTranslation(pl300Es),
     fr: examTranslation(pl300Fr),
+    ja: examTranslation(pl300Ja),
     de: examTranslation(pl300De),
   },
-  review: { es: "machine", fr: "machine", de: "machine" },
+  review: { es: "machine", fr: "machine", ja: "machine", de: "machine" },
   stateCode: "PL300",
   idBase: 67300,
   slug: "/pl-300",
@@ -19226,9 +19240,10 @@ const az305: ExamConfig = {
   translations: {
     es: examTranslation(az305Es),
     fr: examTranslation(az305Fr),
+    ja: examTranslation(az305Ja),
     de: examTranslation(az305De),
   },
-  review: { es: "machine", fr: "machine", de: "machine" },
+  review: { es: "machine", fr: "machine", ja: "machine", de: "machine" },
   stateCode: "AZ305",
   idBase: 68100,
   slug: "/az-305",
@@ -26879,9 +26894,10 @@ const md102: ExamConfig = {
   translations: {
     es: examTranslation(md102Es),
     fr: examTranslation(md102Fr),
+    ja: examTranslation(md102Ja),
     de: examTranslation(md102De),
   },
-  review: { es: "machine", fr: "machine", de: "machine" },
+  review: { es: "machine", fr: "machine", ja: "machine", de: "machine" },
   stateCode: "MD102",
   idBase: 8788500,
   slug: "/md-102",
@@ -26943,9 +26959,10 @@ const sc300: ExamConfig = {
   translations: {
     es: examTranslation(sc300Es),
     fr: examTranslation(sc300Fr),
+    ja: examTranslation(sc300Ja),
     de: examTranslation(sc300De),
   },
-  review: { es: "machine", fr: "machine", de: "machine" },
+  review: { es: "machine", fr: "machine", ja: "machine", de: "machine" },
   stateCode: "SC300",
   idBase: 2601600,
   slug: "/microsoft-sc-300",
@@ -27310,9 +27327,10 @@ const dp700: ExamConfig = {
   translations: {
     es: examTranslation(dp700Es),
     fr: examTranslation(dp700Fr),
+    ja: examTranslation(dp700Ja),
     de: examTranslation(dp700De),
   },
-  review: { es: "machine", fr: "machine", de: "machine" },
+  review: { es: "machine", fr: "machine", ja: "machine", de: "machine" },
   stateCode: "DP700",
   idBase: 8689000,
   slug: "/dp-700",

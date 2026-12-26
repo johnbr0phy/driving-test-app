@@ -1,0 +1,1602 @@
+{
+  "SOA-MON-001": {
+    "question": "CloudWatchアラームで欠損データの扱いを指定しない場合、どの設定が使われますか。",
+    "optionA": "missing",
+    "optionB": "notBreaching",
+    "optionC": "ignore",
+    "optionD": "breaching",
+    "explanation": "既定はmissingです。評価範囲内の全データポイントが欠損すると、アラームはINSUFFICIENT_DATAになります。notBreachingとbreachingは選択した場合のみ適用されます。"
+  },
+  "SOA-MON-002": {
+    "question": "アラームでメトリクスの欠損を正常値として扱う設定はどれですか。",
+    "optionA": "missing",
+    "optionB": "notBreaching",
+    "optionC": "ignore",
+    "optionD": "breaching",
+    "explanation": "notBreachingは欠損したデータポイントをしきい値の範囲内として扱います。ignoreは欠損を評価せず現在の状態を維持します。"
+  },
+  "SOA-MON-003": {
+    "question": "CloudWatchアラームの評価期間数は3、アラームを発生させるデータポイント数は2です。Xをしきい値違反、Oを正常とすると、古い順に並べたどの系列が最後にALARMになりますか。",
+    "optionA": "X O O X",
+    "optionB": "X O X O",
+    "optionC": "O X O X",
+    "optionD": "X X O O",
+    "explanation": "欠損がなければ直近3点だけが評価対象です。末尾のX O Xには違反が2回あり、連続している必要はありません。"
+  },
+  "SOA-MON-004": {
+    "question": "CloudWatchの複合アラームで実行できない操作はどれですか。",
+    "optionA": "SNSトピックに通知する",
+    "optionB": "Systems ManagerのOpsItemを開く",
+    "optionC": "Systems Managerのインシデントを作成する",
+    "optionD": "EC2インスタンスを停止する",
+    "explanation": "複合アラームはSNSへの通知やOpsItem、インシデント、調査の作成はできますが、EC2やAuto Scalingのアクションは実行できません。"
+  },
+  "SOA-MON-005": {
+    "question": "複合アラームはオンコール チームへの過剰な通知をどう減らしますか。",
+    "optionA": "ルールが成立したときだけ通知する",
+    "optionB": "メトリクスアラームを1時間ミュートする",
+    "optionC": "メトリクスを1つのグラフにまとめる",
+    "optionD": "全アラームのしきい値を上げる",
+    "explanation": "複合アラームは、複数のメトリクスアラームが同時に発生するなど、ルール式で要求される条件がすべて満たされたときだけALARMになります。"
+  },
+  "SOA-MON-006": {
+    "question": "アラームの復旧アクションはEC2のどのステータスチェックの失敗に対応するものですか。",
+    "optionA": "インスタンスステータスチェック",
+    "optionB": "システムステータスチェック",
+    "optionC": "アタッチされたEBSのステータスチェック",
+    "optionD": "ロードバランサーのターゲットチェック",
+    "explanation": "復旧アクションはStatusCheckFailed_System向けです。インスタンスステータスチェックの失敗にはAWSは再起動アクションを推奨しています。"
+  },
+  "SOA-MON-007": {
+    "question": "インスタンスステータスチェックが失敗したとき、AWSが推奨するアラームアクションはどれですか。",
+    "optionA": "インスタンスを復旧する",
+    "optionB": "インスタンスを停止する",
+    "optionC": "インスタンスを再起動する",
+    "optionD": "終了して再度起動する",
+    "explanation": "インスタンスステータスチェックの失敗には再起動が適しています。復旧はホスト自体に問題があるシステムステータスチェックの失敗向けです。"
+  },
+  "SOA-MON-008": {
+    "question": "CloudWatchアラームでEC2インスタンスを復旧すると何が失われますか。",
+    "optionA": "インスタンスID",
+    "optionB": "Elastic IPアドレス",
+    "optionC": "プライベートIPアドレス",
+    "optionD": "メモリ上のデータ",
+    "explanation": "復旧したインスタンスではインスタンスID、プライベートIP、Elastic IP、メタデータは維持されますが、メモリ上のデータは失われ、再起動したように見えます。"
+  },
+  "SOA-MON-009": {
+    "question": "EC2のルートデバイスがインスタンスストアで、保護機能はすべて無効です。どのCloudWatchアラームアクションに対応していますか。",
+    "optionA": "終了のみ",
+    "optionB": "停止のみ",
+    "optionC": "停止と終了の両方",
+    "optionD": "停止も終了も不可",
+    "explanation": "ルートがインスタンスストアなら終了はできますが停止はできません。EBSがルートなら停止も終了もできます。"
+  },
+  "SOA-MON-010": {
+    "question": "AWSは復旧アラームに1分間の期間を2つ使うよう推奨しています。同じインスタンスの再起動アラームにはいくつ使うべきですか。",
+    "optionA": "1分間を2期間",
+    "optionB": "1分間を3期間",
+    "optionC": "1分間を1期間",
+    "optionD": "1分間を5期間",
+    "explanation": "評価期間数を変えると再起動と復旧の競合を防げます。AWSの推奨は復旧が2期間、再起動が3期間です。"
+  },
+  "SOA-MON-011": {
+    "question": "実際のしきい値違反を待たずにアラームのSNS通知をテストするにはどうしますか。",
+    "optionA": "describe-alarmsを実行する",
+    "optionB": "disable-alarm-actionsを実行する",
+    "optionC": "set-alarm-stateを実行する",
+    "optionD": "get-metric-statisticsを実行する",
+    "explanation": "SetAlarmStateで次回の評価までアラーム状態を変更し、アクションを発生させてテストできます。"
+  },
+  "SOA-MON-012": {
+    "question": "EC2の基本モニタリングがCPU使用率をCloudWatchに送信する頻度はどれですか。",
+    "optionA": "1分ごと",
+    "optionB": "10秒ごと",
+    "optionC": "15分ごと",
+    "optionD": "5分ごと",
+    "explanation": "基本モニタリングは無料で、大半のインスタンスメトリクスを5分ごとに送信します。ステータスチェックは1分ごとです。詳細モニタリングでは各メトリクスを1分ごとに送信します。"
+  },
+  "SOA-MON-013": {
+    "question": "CloudWatchに1秒単位の高解像度で発行できるメトリクスはどれですか。",
+    "optionA": "カスタムメトリクスのみ",
+    "optionB": "AWSサービスのメトリクスのみ",
+    "optionC": "EC2詳細モニタリングのみ",
+    "optionD": "すべての名前空間の任意のメトリクス",
+    "explanation": "高解像度（1秒単位）が使えるのはカスタムメトリクスのみです。AWSサービスのメトリクスは1分単位の標準解像度です。"
+  },
+  "SOA-MON-014": {
+    "question": "CloudWatchは周期60秒のメトリクスのデータポイントを集約するまでどれだけ保持しますか。",
+    "optionA": "3時間",
+    "optionB": "15日間",
+    "optionC": "63日間",
+    "optionD": "455日間",
+    "explanation": "1分単位のデータを15日間保持し、その後5分単位（63日間保持）、1時間単位（455日間保持）に集約します。"
+  },
+  "SOA-MON-015": {
+    "question": "チームがカスタムメトリクスの送信をやめました。どうすればCloudWatchから消えますか。",
+    "optionA": "delete-metricを実行する",
+    "optionB": "名前空間を削除する",
+    "optionC": "15か月後に期限切れになる",
+    "optionD": "全ディメンションを削除する",
+    "explanation": "メトリクスは削除できません。新しいデータがないまま15か月経過すると期限切れになります。"
+  },
+  "SOA-MON-016": {
+    "question": "CloudWatchのカスタムメトリクスは常にInstanceIdとZoneを組み合わせて発行しています。統計を直接取得できるディメンションの指定はどれですか。",
+    "optionA": "InstanceIdのみ",
+    "optionB": "Zoneのみ",
+    "optionC": "ディメンションなし",
+    "optionD": "InstanceIdとZoneを併用",
+    "explanation": "CloudWatchはディメンションの組み合わせごとに別々に保存します。発行時の組み合わせに対して統計を提供し、カスタムメトリクスをディメンション間で集約しません。"
+  },
+  "SOA-MON-017": {
+    "question": "CloudWatchのグラフでp95レイテンシーは800ミリ秒です。800ミリ秒を超えたリクエストの割合はおよそどれですか。",
+    "optionA": "5%",
+    "optionB": "95%",
+    "optionC": "50%",
+    "optionD": "10%",
+    "explanation": "95パーセンタイルでは、観測値の約95%がその値を下回り、約5%が上回ります。"
+  },
+  "SOA-MON-018": {
+    "question": "今日、既存のロググループにメトリクスフィルターを追加しました。どのログイベントが集計されますか。",
+    "optionA": "グループ内の全イベント",
+    "optionB": "作成後のイベントのみ",
+    "optionC": "直近24時間のイベント",
+    "optionD": "保持期間内のイベント",
+    "explanation": "メトリクスフィルターは過去にさかのぼって適用されず、作成後に取り込まれたイベントに対してのみデータポイントを発行します。"
+  },
+  "SOA-MON-019": {
+    "question": "ログが届いても一致するものがない場合に0を報告するには、メトリクスフィルターのどの設定を使いますか。",
+    "optionA": "メトリクス値",
+    "optionB": "フィルターパターン",
+    "optionC": "デフォルト値",
+    "optionD": "メトリクスの単位",
+    "explanation": "ログを取り込んでも一致するイベントがなければデフォルト値が発行され、メトリクスの欠損を防げます。"
+  },
+  "SOA-MON-020": {
+    "question": "CloudWatch Logsで新しいロググループのデフォルトの保持期間はどれですか。",
+    "optionA": "30日間",
+    "optionB": "90日間",
+    "optionC": "1年間",
+    "optionD": "無期限",
+    "explanation": "デフォルトではログデータは無期限に保持されます。保持期間を設定すると古いイベントを削除してコストを抑えられます。"
+  },
+  "SOA-MON-021": {
+    "question": "CloudWatch Logsのサブスクリプションフィルターでログイベントをストリーミングできる宛先はどれですか。",
+    "optionA": "Amazon Data Firehose",
+    "optionB": "Amazon SQSキュー",
+    "optionC": "Amazon SNSトピック",
+    "optionD": "Amazon EBSボリューム",
+    "explanation": "配信先はKinesis Data Streams、Data Firehose、Lambda、OpenSearch Serviceです。SQSとSNSは対象外です。"
+  },
+  "SOA-MON-022": {
+    "question": "CloudWatch Logsのロググループ名を変える必要があります。どうしますか。",
+    "optionA": "設定で名前を編集する",
+    "optionB": "別のロググループを作る",
+    "optionC": "rename-log-groupを実行する",
+    "optionD": "ストリームのプレフィックスを変更する",
+    "explanation": "ロググループの名前は変更できず、古いイベントを新しいグループに再取り込みすることもできません。"
+  },
+  "SOA-MON-023": {
+    "question": "CloudTrailの新しい証跡が追加設定なしで記録するのはどのイベントですか。",
+    "optionA": "データイベント",
+    "optionB": "Insightsイベント",
+    "optionC": "管理イベント",
+    "optionD": "ネットワークアクティビティイベント",
+    "explanation": "証跡はデフォルトで管理イベントを記録します。データ、ネットワークアクティビティ、Insightsの各イベントは有効化が必要で追加料金がかかります。"
+  },
+  "SOA-MON-024": {
+    "question": "監査のためS3のGetObject呼び出しをすべて記録します。証跡に何を追加しますか。",
+    "optionA": "Insightsイベント",
+    "optionB": "イベント履歴",
+    "optionC": "管理イベント",
+    "optionD": "データイベント",
+    "explanation": "GetObjectはデータプレーン操作です。データイベントはデフォルトで無効なので、証跡またはイベントデータストアで有効にする必要があります。"
+  },
+  "SOA-MON-025": {
+    "question": "CloudTrailのイベント履歴で管理イベントをどこまでさかのぼって検索できますか。",
+    "optionA": "90日",
+    "optionB": "30日",
+    "optionC": "7日",
+    "optionD": "1年",
+    "explanation": "イベント履歴はリージョンごとに過去90日間の管理イベントを保持します。長期保持には証跡かCloudTrail Lakeを使います。"
+  },
+  "SOA-MON-026": {
+    "question": "担当者が証跡でログファイルの整合性検証を有効にしました。CloudTrailが自動で行うのはどれですか。",
+    "optionA": "配信後に各ログファイルを検証する",
+    "optionB": "署名済みダイジェストファイルをS3に配信する",
+    "optionC": "各ログファイルに個別に署名する",
+    "optionD": "検証失敗のレポートをS3に送る",
+    "explanation": "CloudTrailは1時間ごとに署名済みダイジェストを配信します。ログの検証はAWS CLIか独自の仕組みで別途実行します。"
+  },
+  "SOA-MON-027": {
+    "question": "cronスケジュールでターゲットを実行するためにAWSが現在推奨するサービスはどれですか。",
+    "optionA": "EventBridgeのスケジュールされたルール",
+    "optionB": "EventBridge Pipes",
+    "optionC": "EventBridge Scheduler",
+    "optionD": "Step Functions Express",
+    "explanation": "EventBridgeのスケジュールされたルールは従来の機能です。EventBridge Schedulerはcron式、rate式、1回限りの実行、再試行に対応します。"
+  },
+  "SOA-MON-028": {
+    "question": "Systems Managerドキュメントに順次実行するステップとスキーマバージョン0.3のランブックが定義されています。種類はどれですか。",
+    "optionA": "Command",
+    "optionB": "Policy",
+    "optionC": "Session",
+    "optionD": "Automation",
+    "explanation": "Systems ManagerのランブックはAutomationタイプとスキーマバージョン0.3を使います。Commandドキュメントは異なるスキーマバージョンを使います。"
+  },
+  "SOA-MON-029": {
+    "question": "ランブック内で独自のPythonまたはPowerShellコードを実行するアクションはどれですか。",
+    "optionA": "aws:executeScript",
+    "optionB": "aws:runCommand",
+    "optionC": "aws:executeAwsApi",
+    "optionD": "aws:invokeLambdaFunction",
+    "explanation": "aws:executeScriptはランブック内で直接PythonまたはPowerShellを実行し、必要に応じて出力をCloudWatch Logsに送信できます。"
+  },
+  "SOA-MON-030": {
+    "question": "ノード群にランブックを展開する方法を制御する2つの設定はどれですか。",
+    "optionA": "タイムアウトと再試行回数",
+    "optionB": "同時実行数とエラーしきい値",
+    "optionC": "優先順位と締め切りまでの時間",
+    "optionD": "バッチサイズとウォームアップ時間",
+    "explanation": "Automationのレート制御は同時実行数とエラーしきい値を使って展開速度を調整し、失敗時に停止します。"
+  },
+  "SOA-MON-031": {
+    "question": "ゴールデンイメージの作成時、AWS-UpdateLinuxAmiがカスタムスクリプトを実行できるのはいつですか。",
+    "optionA": "更新前のみ",
+    "optionB": "更新後のみ",
+    "optionC": "更新前と更新後",
+    "optionD": "新イメージの初回起動時のみ",
+    "explanation": "ランブックではソースイメージへのパッチ適用前にスクリプトを実行し、更新適用後に別のスクリプトを実行できます。"
+  },
+  "SOA-MON-032": {
+    "question": "クロスアカウントのCloudWatchダッシュボードを使うには、各共有元アカウントで何を設定しますか。",
+    "optionA": "各アカウントのダッシュボードのコピー",
+    "optionB": "モニタリングアカウントへの証跡",
+    "optionC": "各リージョンへのログサブスクリプション",
+    "optionD": "モニタリングアカウントを信頼するロール",
+    "explanation": "各ソースアカウントで、モニタリングアカウントまたはその組織を信頼するCloudWatch-CrossAccountSharingRoleを作成します。"
+  },
+  "SOA-MON-033": {
+    "question": "80,000 IOPSを超える性能が必要です。どのEBSボリュームタイプを選びますか。",
+    "optionA": "io2",
+    "optionB": "gp3",
+    "optionC": "gp2",
+    "optionD": "st1",
+    "explanation": "gp3の上限は80,000 IOPSです。それを超える持続的なIOPSにはio2が適し、Nitroインスタンスでは最大256,000 IOPSに対応します。"
+  },
+  "SOA-MON-034": {
+    "question": "次のEBSボリュームタイプでマルチアタッチに対応するのはどれですか。",
+    "optionA": "gp3",
+    "optionB": "io1",
+    "optionC": "gp2",
+    "optionD": "st1",
+    "explanation": "io1は複数インスタンスへのマルチアタッチに対応します。gp3、gp2、st1は対応していません。"
+  },
+  "SOA-MON-035": {
+    "question": "スループット当たりのコストを抑えながらログ処理やデータウェアハウスに使うのに適したEBSボリュームタイプはどれですか。",
+    "optionA": "gp3汎用SSD",
+    "optionB": "io1プロビジョンドIOPS SSD",
+    "optionC": "st1スループット最適化HDD",
+    "optionD": "gp2汎用SSD",
+    "explanation": "st1はビッグデータ、データウェアハウス、ログ処理向けのスループット最適化HDDです。ブートボリュームには使えません。"
+  },
+  "SOA-MON-036": {
+    "question": "アクセスが急増したS3プレフィックスでHTTP 503 Slow Downエラーが返されます。最も効果的な対策はどれですか。",
+    "optionA": "Transfer Accelerationを有効にする",
+    "optionB": "バケットのバージョニングを有効にする",
+    "optionC": "S3 One Zone-IAストレージを使う",
+    "optionD": "キーを複数のプレフィックスに分散する",
+    "explanation": "S3はプレフィックスごとにリクエストレートを拡張します。キーを複数のプレフィックスに分散すると全体の処理レートが上がり、スケーリングが完了すると503エラーは収まります。"
+  },
+  "SOA-MON-037": {
+    "question": "AWSが単一のPUTよりもマルチパートアップロードを推奨するオブジェクトサイズはどれ以上ですか。",
+    "optionA": "100 MB",
+    "optionB": "5 MB",
+    "optionC": "1 GB",
+    "optionD": "5 GB",
+    "explanation": "AWSは100 MB以上のオブジェクトにマルチパートアップロードを推奨しています。各パートを並列でアップロードし、失敗したパートだけを再試行できます。"
+  },
+  "SOA-MON-038": {
+    "question": "S3ライフサイクルルールが7日後に未完了のマルチパートアップロードを中止します。起算点はどれですか。",
+    "optionA": "最初のパートの送信",
+    "optionB": "アップロードの開始",
+    "optionC": "直近のパートの送信",
+    "optionD": "ルールの有効化",
+    "explanation": "期間はアップロード開始時から数えます。最後のパートの送信時期に関係なく、7日後も未完了なら中止できます。"
+  },
+  "SOA-MON-039": {
+    "question": "S3 Transfer Accelerationの要件を満たすバケット名とリクエスト形式の組み合わせはどれですか。",
+    "optionA": "my.app.logs、仮想ホスト形式",
+    "optionB": "my-app-logs、パス形式",
+    "optionC": "my-app-logs、仮想ホスト形式",
+    "optionD": "my.app.logs、パス形式",
+    "explanation": "Transfer Accelerationには仮想ホスト形式のリクエストと、ピリオドを含まないDNS準拠のバケット名が必要です。"
+  },
+  "SOA-MON-040": {
+    "question": "容量計画なしで、負荷が急増し予測しにくいワークロードを処理するのに適したEFSスループットモードはどれですか。",
+    "optionA": "プロビジョンド",
+    "optionB": "バースト",
+    "optionC": "最大I/O",
+    "optionD": "伸縮自在（Elastic）",
+    "explanation": "Elasticスループットは自動でスケールし、急増する負荷に推奨されます。最大I/Oはパフォーマンスモードであり、スループットモードではありません。"
+  },
+  "SOA-MON-041": {
+    "question": "バーストモードのEFSファイルシステムで繰り返しクレジットが枯渇します。まず何を変更しますか。",
+    "optionA": "Elasticスループットを使う",
+    "optionB": "最大I/Oモードに切り替える",
+    "optionC": "ファイルをEFS IAに移す",
+    "optionD": "マウントターゲットを増やす",
+    "explanation": "バーストモードでクレジットが枯渇するか上限近くで稼働する場合、AWSはElasticまたはプロビジョンドスループットへの移行を勧めています。"
+  },
+  "SOA-MON-042": {
+    "question": "ラックレベルのスプレッドプレイスメントグループでは、アベイラビリティーゾーンごとにインスタンスを最大何台実行できますか。",
+    "optionA": "5",
+    "optionB": "7",
+    "optionC": "10",
+    "optionD": "3",
+    "explanation": "ラックレベルのスプレッドグループでは1つのAZにつき最大7台実行できます。それを超える場合は複数のグループを使います。"
+  },
+  "SOA-MON-043": {
+    "question": "インスタンス間のネットワークレイテンシーが最も低くなるプレイスメントグループはどれですか。",
+    "optionA": "スプレッド",
+    "optionB": "パーティション",
+    "optionC": "クラスター",
+    "optionD": "ラックレベルのスプレッド",
+    "explanation": "クラスターは1つのAZ内にインスタンスを近接配置し、低レイテンシーと高スループットを実現します。スプレッドとパーティションは代わりに分離を重視します。"
+  },
+  "SOA-MON-044": {
+    "question": "数千件の短時間の接続でデータベースが停止します。接続をプールするサービスはどれですか。",
+    "optionA": "RDSリードレプリカ",
+    "optionB": "マルチAZスタンバイ",
+    "optionC": "Auroraリーダーエンドポイント",
+    "optionD": "RDS Proxy",
+    "explanation": "RDS Proxyはデータベース接続をプールして再利用し、過剰なリクエストを待機させるか破棄してデータベースを保護します。"
+  },
+  "SOA-REL-001": {
+    "question": "ターゲット追跡ポリシーが作成したCloudWatchアラームはどう扱いますか。",
+    "optionA": "そのままにする",
+    "optionB": "手動でしきい値を調整する",
+    "optionC": "独自のスケーリングアクションを追加する",
+    "optionD": "毎週削除して作り直す",
+    "explanation": "Auto Scalingがこれらのアラームを作成、管理し、変更することがあります。AWSは手動で作成、編集、削除しないよう案内しています。"
+  },
+  "SOA-REL-002": {
+    "question": "Auto Scalingグループにターゲット追跡ポリシーが2つあります。いつインスタンスを削減しますか。",
+    "optionA": "どちらかのポリシーが削減を求めたとき",
+    "optionB": "2つのポリシーがともに削減を求めたとき",
+    "optionC": "古いポリシーが削減を求めたとき",
+    "optionD": "2つが設定されている間は削減しない",
+    "explanation": "いずれかのポリシーが拡張可能ならスケールアウトし、スケールインを有効にした全ポリシーが縮小可能な場合にのみスケールインします。可用性を優先する動作です。"
+  },
+  "SOA-REL-003": {
+    "question": "ALBの背後のウェブ層でターゲット追跡ポリシーに適したメトリクスはどれですか。",
+    "optionA": "ALB RequestCount",
+    "optionB": "ALB TargetResponseTime",
+    "optionC": "ALBRequestCountPerTarget",
+    "optionD": "SQS ApproximateNumberOfMessagesVisible",
+    "explanation": "インスタンス数に応じて比例的に変わるメトリクスが必要です。ターゲット当たりのリクエスト数は適していますが、総リクエスト数、レイテンシー、キューの深さはそのままでは使えません。"
+  },
+  "SOA-REL-004": {
+    "question": "デプロイ中にAuto Scalingグループの縮小だけを防ぎ、拡張は許可するにはどうしますか。",
+    "optionA": "希望容量を0にする",
+    "optionB": "Launchプロセスを一時停止する",
+    "optionC": "スケーリングアラームを削除する",
+    "optionD": "ポリシーのスケールインを無効にする",
+    "explanation": "ターゲット追跡でスケールインを無効にすれば、デプロイ中に容量を維持しながらスケールアウトできます。"
+  },
+  "SOA-REL-005": {
+    "question": "CLIでグループを作成すると、アプリの起動前に新しいインスタンスが置き換えられます。なぜですか。",
+    "optionA": "猶予期間のデフォルトが0だから",
+    "optionB": "ウォームプールが無効だから",
+    "optionC": "詳細モニタリングが無効だから",
+    "optionD": "クールダウンが短すぎるから",
+    "explanation": "CLIやSDKではヘルスチェックの猶予期間のデフォルトは0秒（コンソールでは300秒）なので、新しいインスタンスが直ちに異常と判定されることがあります。"
+  },
+  "SOA-REL-006": {
+    "question": "Amazon EC2 Auto Scalingは異常と判定したInServiceインスタンスをどうしますか。",
+    "optionA": "再起動する",
+    "optionB": "置き換える",
+    "optionC": "Standbyに移す",
+    "optionD": "切り離して保持する",
+    "explanation": "異常なInServiceインスタンスは終了し、グループの現在の起動テンプレートを使って置き換えます。"
+  },
+  "SOA-REL-007": {
+    "question": "Auto Scalingライフサイクルフックのハートビートタイムアウトのデフォルト値はどれですか。",
+    "optionA": "5分",
+    "optionB": "15分",
+    "optionC": "1時間",
+    "optionD": "48時間",
+    "explanation": "デフォルトは1時間です。全体の上限は48時間とハートビートタイムアウトの100倍のうち短い方です。"
+  },
+  "SOA-REL-008": {
+    "question": "起動ライフサイクルフックがタイムアウトし、デフォルトの結果はABANDONです。インスタンスはどうなりますか。",
+    "optionA": "そのままサービスを開始する",
+    "optionB": "Pending:Waitで待機する",
+    "optionC": "ウォームプールに移る",
+    "optionD": "終了して置き換えられる",
+    "explanation": "起動時はCONTINUEならサービスを開始し、ABANDONならインスタンスを終了して置き換えます。"
+  },
+  "SOA-REL-009": {
+    "question": "スケールインで削除される前に、インスタンスからログをコピーする必要があります。何を追加しますか。",
+    "optionA": "終了ライフサイクルフック",
+    "optionB": "起動ライフサイクルフック",
+    "optionC": "より長い猶予期間",
+    "optionD": "スケジュールされたスケーリングアクション",
+    "explanation": "終了フックでインスタンスをTerminating:Waitに保ち、削除前にログやデータをアップロードできます。"
+  },
+  "SOA-REL-010": {
+    "question": "ウォームプールでEBSボリュームとElastic IPだけに課金され、最も低コストな状態はどれですか。",
+    "optionA": "Running",
+    "optionB": "Stopped",
+    "optionC": "Hibernated",
+    "optionD": "Pending",
+    "explanation": "StoppedではEBSボリュームとElastic IPの料金のみ発生します。HibernatedではRAMの内容もEBSに保存し、Runningでは通常料金が全額かかります。"
+  },
+  "SOA-REL-011": {
+    "question": "大規模なスケールアウトでウォームプールが空になりました。残りのインスタンスはどう起動しますか。",
+    "optionA": "プールが補充されるまで待つ",
+    "optionB": "別リージョンのプールから起動する",
+    "optionC": "コールドスタートで直接グループ内に起動する",
+    "optionD": "翌日まで起動を見送る",
+    "explanation": "ウォームプールを使い切ると、インスタンスはコールドスタートで直接グループ内に起動します。"
+  },
+  "SOA-REL-012": {
+    "question": "Auto Scalingグループの全インスタンスに新しいAMIを展開するにはどうしますか。",
+    "optionA": "各インスタンスのAMIを編集する",
+    "optionB": "各インスタンスを順に再起動する",
+    "optionC": "希望容量を2回増やす",
+    "optionD": "テンプレートの新バージョンを作りインスタンスを更新する",
+    "explanation": "新AMIを指定した起動テンプレートのバージョンを作り、インスタンスの更新を開始すると、順次インスタンスが置き換わります。"
+  },
+  "SOA-REL-013": {
+    "question": "指定の割合で展開を一時停止し、新しいインスタンスを確認できるインスタンス更新機能はどれですか。",
+    "optionA": "チェックポイント",
+    "optionB": "一致するものをスキップ",
+    "optionC": "スケールイン保護",
+    "optionD": "ライフサイクルフック",
+    "explanation": "チェックポイントは指定した割合で更新を一時停止します。一致するものをスキップする機能は、既に条件に一致するインスタンスの置き換えを防ぎます。"
+  },
+  "SOA-REL-014": {
+    "question": "スケジュールされたスケーリングアクションでタイムゾーンを指定しない場合、どの時刻で実行されますか。",
+    "optionA": "リージョンの現地時刻",
+    "optionB": "UTC",
+    "optionC": "米国東部時間",
+    "optionD": "コンソール利用者の現地時刻",
+    "explanation": "スケジュールされたアクションのデフォルトはUTCです。IANAタイムゾーンを指定すると夏時間も調整されます。"
+  },
+  "SOA-REL-015": {
+    "question": "スケジュールされたアクションで希望容量を6、下限を4、上限を10に設定しました。その後ポリシーで容量を8に増やせますか。",
+    "optionA": "はい。以前の上限と下限が適用される",
+    "optionB": "いいえ。容量は6に固定される",
+    "optionC": "はい。新しい上限と下限の範囲内である",
+    "optionD": "いいえ。スケールインだけが有効なままになる",
+    "explanation": "スケジュールされたアクションの後もスケーリングポリシーは有効です。8台は新しい下限と上限の範囲内です。"
+  },
+  "SOA-REL-016": {
+    "question": "Application Load Balancerのターゲットグループのデフォルトのヘルスチェック間隔はどれですか。",
+    "optionA": "5秒",
+    "optionB": "10秒",
+    "optionC": "60秒",
+    "optionD": "30秒",
+    "explanation": "デフォルトは間隔30秒、タイムアウト5秒で、正常判定には5回の成功、異常判定には2回の失敗が必要です。"
+  },
+  "SOA-REL-017": {
+    "question": "ALBターゲットがデフォルトのマッチャーを使うHTTP/1.1ヘルスチェックのたびに即座にHTTP 302を返します。理由コードはどれですか。",
+    "optionA": "Target.ResponseCodeMismatch",
+    "optionB": "Target.Timeout",
+    "optionC": "Target.NotInUse",
+    "optionD": "Elb.InitialHealthChecking",
+    "explanation": "デフォルトのHTTPマッチャーは200を期待します。時間内に302が返ってもチェックは失敗し、Target.ResponseCodeMismatchになります。"
+  },
+  "SOA-REL-018": {
+    "question": "ALBターゲットグループ内の全ターゲットがヘルスチェックに失敗しました。ロードバランサーはどこにリクエストを送りますか。",
+    "optionA": "どこにも送らず503を返す",
+    "optionB": "登録済みの全ターゲット",
+    "optionC": "最後に正常だったターゲット",
+    "optionD": "別リージョンのターゲット",
+    "explanation": "異常なターゲットしかない場合、ロードバランサーはフェイルオープンし、全ターゲットにリクエストを振り分けます。"
+  },
+  "SOA-REL-019": {
+    "question": "正常なウェブサーバーの台数が指定数を下回ったときだけ通知するRoute 53ヘルスチェックはどれですか。",
+    "optionA": "エンドポイントのヘルスチェック",
+    "optionB": "CloudWatchアラームのチェック",
+    "optionC": "計算済みヘルスチェック",
+    "optionD": "ルーティングコントロールのチェック",
+    "explanation": "計算済みヘルスチェックは他のヘルスチェックを監視し、例えば正常なサーバー数がしきい値を下回ると異常になります。"
+  },
+  "SOA-REL-020": {
+    "question": "Route 53のヘルスチェックでCloudWatchアラームを監視します。利用できないアラーム設定はどれですか。",
+    "optionA": "標準解像度のメトリクス",
+    "optionB": "平均統計",
+    "optionC": "同一アカウントのアラーム",
+    "optionD": "N個中M個のデータポイント",
+    "explanation": "アラームベースのヘルスチェックでは、N個のデータポイントのうちM個がしきい値に違反すると発報するアラーム、メトリクス数式、高解像度メトリクス、拡張統計は使えません。"
+  },
+  "SOA-REL-021": {
+    "question": "RDSマルチAZ DBインスタンスはどのようにスタンバイにデータをコピーしますか。",
+    "optionA": "同期レプリケーション",
+    "optionB": "非同期レプリケーション",
+    "optionC": "1時間ごとのスナップショット",
+    "optionD": "5分ごとのログ配布",
+    "explanation": "プライマリは別のAZのスタンバイに同期レプリケーションを行うため、書き込みレイテンシーが多少増える場合があります。"
+  },
+  "SOA-REL-022": {
+    "question": "レポート用クエリがRDSマルチAZ DBインスタンスを遅くしています。なぜスタンバイで処理できないのですか。",
+    "optionA": "スタンバイに1時間の遅延があるため",
+    "optionB": "スタンバイが読み取りを受け付けないため",
+    "optionC": "スタンバイが別リージョンにあるため",
+    "optionD": "読み取りにはまずRDS Proxyが必要なため",
+    "explanation": "マルチAZ DBインスタンスのスタンバイでは読み取りを処理できません。読み取りにはリードレプリカかマルチAZ DBクラスターを使います。"
+  },
+  "SOA-REL-023": {
+    "question": "RDSマルチAZフェイルオーバー後、アプリはどの仕組みで新しいプライマリに接続しますか。",
+    "optionA": "Elastic IPがスタンバイに移る",
+    "optionB": "クライアントが新しいエンドポイントに切り替える",
+    "optionC": "DNSレコードの参照先がスタンバイに変わる",
+    "optionD": "RDS Proxyを経由する",
+    "explanation": "フェイルオーバーではDBインスタンスのDNSレコードがスタンバイを指すようになるため、クライアントは再接続が必要で、古いIPをキャッシュしてはいけません。"
+  },
+  "SOA-REL-024": {
+    "question": "RDSマルチAZのフェイルオーバーに通常どれくらいかかりますか。",
+    "optionA": "5秒未満",
+    "optionB": "10～15分",
+    "optionC": "約1時間",
+    "optionD": "60～120秒",
+    "explanation": "通常60～120秒で完了しますが、大きなトランザクションがある場合や復旧に時間がかかる場合は長引きます。"
+  },
+  "SOA-REL-025": {
+    "question": "担当者がフェイルオーバーを選択してRDSマルチAZ DBインスタンスを再起動するとどうなりますか。",
+    "optionA": "別のAZのスタンバイが引き継ぐ",
+    "optionB": "同じプライマリがそのまま再起動する",
+    "optionC": "リードレプリカがプライマリになる",
+    "optionD": "スタンバイだけが再起動する",
+    "explanation": "フェイルオーバーを伴う再起動では、データベースサービスが中断され、別のアベイラビリティーゾーンのスタンバイレプリカに切り替わります。"
+  },
+  "SOA-REL-026": {
+    "question": "RDSマルチAZのフェイルオーバー後にJavaアプリで繰り返し障害が起きます。AWS推奨のDNSキャッシュTTLの上限はどれですか。",
+    "optionA": "5秒",
+    "optionB": "60秒",
+    "optionC": "300秒",
+    "optionD": "1時間",
+    "explanation": "フェイルオーバーでDNSが変更されるため、AWSはJVMのDNS TTLを60秒以下にするよう推奨しています。"
+  },
+  "SOA-REL-027": {
+    "question": "RDSリードレプリカはマルチAZスタンバイとどう違いますか。",
+    "optionA": "同期コピーしフェイルオーバーする",
+    "optionB": "ソースリージョン内に限定される",
+    "optionC": "非同期コピーし読み取りに対応する",
+    "optionD": "障害時には必ず自動昇格する",
+    "explanation": "リードレプリカは非同期で複製し、読み取りに対応します。別リージョンにも作成できますが、昇格には利用者の操作が必要です。"
+  },
+  "SOA-REL-028": {
+    "question": "Auroraプロビジョンドクラスター1つに作成できるAuroraレプリカは最大いくつですか。",
+    "optionA": "最大5個",
+    "optionB": "最大3個",
+    "optionC": "最大30個",
+    "optionD": "最大15個",
+    "explanation": "Auroraクラスターにはクラスターボリュームを共有するレプリカを最大15個作成でき、通常の遅延は100ミリ秒を大きく下回ります。"
+  },
+  "SOA-REL-029": {
+    "question": "Auroraクラスターにレプリカが3つあります。組み込みのリーダーエンドポイントがこれらに分散するのは何ですか。",
+    "optionA": "新規接続",
+    "optionB": "セッション内の個々のクエリ",
+    "optionC": "セッション内のトランザクション",
+    "optionD": "単一クエリが読み取るページ",
+    "explanation": "リーダーエンドポイントは利用可能なレプリカに接続を振り分けます。同じ接続で続けて実行するクエリは同じレプリカで処理されます。"
+  },
+  "SOA-REL-030": {
+    "question": "CLIでRDSインスタンスを作成し、自動バックアップ保持期間を省略すると何日に設定されますか。",
+    "optionA": "7日",
+    "optionB": "1日",
+    "optionC": "0日",
+    "optionD": "35日",
+    "explanation": "デフォルトはAPIとCLIで1日、コンソールで7日です。指定範囲は0～35日です。"
+  },
+  "SOA-REL-031": {
+    "question": "RDS DBインスタンスのバックアップ保持期間を0にするとどうなりますか。",
+    "optionA": "バックアップが無期限に保持される",
+    "optionB": "手動スナップショットだけが停止する",
+    "optionC": "自動バックアップが停止する",
+    "optionD": "ポイントインタイムリストアが高速化する",
+    "explanation": "保持期間0は自動バックアップを無効にします。0への変更でも0からの変更でもサービス停止が発生します。"
+  },
+  "SOA-REL-032": {
+    "question": "RDSのポイントインタイムリストアではデータがどこに復元されますか。",
+    "optionA": "元のDBインスタンス",
+    "optionB": "元のDBのリードレプリカ",
+    "optionC": "S3エクスポート用バケット",
+    "optionD": "別のDBインスタンス",
+    "explanation": "PITRは必ず新しいDBインスタンスを作成し、元のインスタンスは変更しません。"
+  },
+  "SOA-REL-033": {
+    "question": "RDSで復元できる最新時刻が通常、直近5分以内なのはなぜですか。",
+    "optionA": "ログが5分ごとにS3に送信されるため",
+    "optionB": "スナップショットを5分ごとに取得するため",
+    "optionC": "スタンバイが5分ごとに同期するため",
+    "optionD": "バックアップが5分間ロックされるため",
+    "explanation": "RDSは5分ごとにトランザクションログをS3にアップロードするため、復元可能な最新時刻は通常その範囲内です。"
+  },
+  "SOA-REL-034": {
+    "question": "RDSのポイントインタイムリストアで指定を省略すると、どのパラメータグループが使われますか。",
+    "optionA": "復元元のパラメータグループ",
+    "optionB": "デフォルトのパラメータグループ",
+    "optionC": "復元元グループのコピー",
+    "optionD": "パラメータグループは使われない",
+    "explanation": "復元したインスタンスはデフォルトのDBパラメータグループとオプショングループを使います。独自のものはCLIやAPIで指定するか、復元後に変更します。"
+  },
+  "SOA-REL-035": {
+    "question": "AWSがデフォルトとし、ほとんどのワークロードに推奨するDynamoDBのキャパシティモードはどれですか。",
+    "optionA": "プロビジョンド",
+    "optionB": "自動スケーリング付きプロビジョンド",
+    "optionC": "オンデマンド",
+    "optionD": "リザーブドキャパシティ",
+    "explanation": "オンデマンドがデフォルトの推奨モードです。プロビジョンドは安定して予測可能なトラフィックに適しています。"
+  },
+  "SOA-REL-036": {
+    "question": "DynamoDBのポイントインタイムリカバリではどこにデータを復元しますか。",
+    "optionA": "既存テーブルに上書き",
+    "optionB": "グローバルテーブルのレプリカ",
+    "optionC": "S3へのエクスポート",
+    "optionD": "別のテーブル",
+    "explanation": "PITRは必ず新しいテーブルに復元し、既存テーブルを上書きしません。復元期間は1～35日に設定できます。"
+  },
+  "SOA-REL-037": {
+    "question": "ノードベースのElastiCache for Memcachedが提供し、Valkeyが提供しない機能はどれですか。",
+    "optionA": "マルチスレッド処理",
+    "optionB": "レプリカへの複製",
+    "optionC": "バックアップと復元",
+    "optionD": "Pub/Subメッセージング",
+    "explanation": "Memcachedは大型のマルチコアノード向けにマルチスレッドで動作します。ValkeyとRedis OSSはレプリケーション、フェイルオーバー、バックアップ、Pub/Subを提供します。"
+  },
+  "SOA-REL-038": {
+    "question": "キャッシュポリシーもオリジンヘッダーもTTLを指定していない場合、CloudFrontはオブジェクトをどれだけキャッシュしますか。",
+    "optionA": "1時間",
+    "optionB": "24時間",
+    "optionC": "5分",
+    "optionD": "7日間",
+    "explanation": "キャッシュポリシーがなく、オリジンがCache-ControlもExpiresも送信しなければ、デフォルトTTLは24時間です。"
+  },
+  "SOA-REL-039": {
+    "question": "ブラウザーとは別にCloudFrontのエッジキャッシュ時間を設定するCache-Controlディレクティブはどれですか。",
+    "optionA": "max-age",
+    "optionB": "no-store",
+    "optionC": "s-maxage",
+    "optionD": "private",
+    "explanation": "s-maxageを使うと、ブラウザーも使うmax-ageとは別にCloudFrontのキャッシュ期間を設定できます。"
+  },
+  "SOA-REL-040": {
+    "question": "AWS Backup Vault Lockで猶予期間後はルートユーザーを含め誰も解除できないモードはどれですか。",
+    "optionA": "ガバナンスモード",
+    "optionB": "リーガルホールドモード",
+    "optionC": "保持モード",
+    "optionD": "コンプライアンスモード",
+    "explanation": "猶予期間終了後、コンプライアンスモードのロックとそのボールトは変更できません。ガバナンスモードはIAM権限のあるユーザーが変更できます。"
+  },
+  "SOA-REL-041": {
+    "question": "AWS Backupルールでバックアップをコールドストレージに移します。許可される最短の合計保持期間はどれですか。",
+    "optionA": "90日間",
+    "optionB": "30日間",
+    "optionC": "7日間",
+    "optionD": "365日間",
+    "explanation": "コールドストレージへの移行には合計90日以上の保持期間が必要です。"
+  },
+  "SOA-REL-042": {
+    "question": "バージョニングを有効にしたS3バケットでオブジェクトが削除されました。S3はどうしますか。",
+    "optionA": "全バージョンを消去する",
+    "optionB": "削除マーカーを追加する",
+    "optionC": "Glacierに移動する",
+    "optionD": "削除をブロックする",
+    "explanation": "削除マーカーが最新バージョンとして挿入されるので、以前のバージョンは引き続き復元できます。"
+  },
+  "SOA-REL-043": {
+    "question": "データの複製を維持しながら必要になるまでアプリサーバーを停止する災害復旧戦略はどれですか。",
+    "optionA": "ウォームスタンバイ",
+    "optionB": "バックアップと復元",
+    "optionC": "パイロットライト",
+    "optionD": "マルチサイトのアクティブ/アクティブ",
+    "explanation": "パイロットライトではデータストアを稼働させ、基幹インフラを維持しつつサーバーを停止します。ウォームスタンバイでは縮小版の環境を稼働させます。"
+  },
+  "SOA-REL-044": {
+    "question": "復旧時間が最短で費用が最も高いDR戦略はどれですか。",
+    "optionA": "ウォームスタンバイ",
+    "optionB": "パイロットライト",
+    "optionC": "バックアップと復元",
+    "optionD": "マルチサイトのアクティブ/アクティブ",
+    "explanation": "アクティブ/アクティブは複数リージョンでワークロード全体を稼働させ、ほぼゼロのRTOを実現しますが、費用と複雑さは最大です。"
+  },
+  "SOA-DEP-001": {
+    "question": "CloudFormationの変更セットを作成すると稼働中のスタックはどうなりますか。",
+    "optionA": "実行するまで変わらない",
+    "optionB": "テストモードで変更が適用される",
+    "optionC": "編集できないようロックされる",
+    "optionD": "保留中の更新がロールバックされる",
+    "explanation": "変更セットは追加、変更、置き換え、削除のプレビューを示すだけです。スタックが変わるのは実行時です。"
+  },
+  "SOA-DEP-002": {
+    "question": "変更セットを確認して問題は見当たりませんでした。スタック更新は確実に成功しますか。",
+    "optionA": "はい。検証ですべてのケースを網羅する",
+    "optionB": "いいえ。実行時に失敗する可能性がある",
+    "optionC": "はい。リソースの置き換えがなければ成功する",
+    "optionD": "いいえ。変更セットは検証を省略する",
+    "explanation": "デプロイ前の検証では構文、命名、クォータの問題を検出できますが、カスタムリソースのエラーなどで実行時に失敗することがあります。"
+  },
+  "SOA-DEP-003": {
+    "question": "スタックの変更セットを1つ実行すると、他の変更セットはどうなりますか。",
+    "optionA": "次の更新に統合される",
+    "optionB": "後で実行できる状態で残る",
+    "optionC": "CloudFormationが削除する",
+    "optionD": "スタックポリシーになる",
+    "explanation": "変更セットの実行後、同じスタックの他の変更セットは適用できなくなるためCloudFormationが削除します。"
+  },
+  "SOA-DEP-004": {
+    "question": "CloudFormationのドリフト検出でテンプレートと比較されるプロパティはどれですか。",
+    "optionA": "デフォルト値を含む全プロパティ",
+    "optionB": "タグとリソース名のみ",
+    "optionC": "セキュリティグループ規則のみ",
+    "optionD": "明示的に設定したプロパティのみ",
+    "explanation": "ドリフト検出ではテンプレート内かパラメータで設定したプロパティだけを調べます。デフォルト値も追跡するには明示的に指定します。"
+  },
+  "SOA-DEP-005": {
+    "question": "ドリフト検出でリソースがMODIFIEDと判定されました。CloudFormationはどうしますか。",
+    "optionA": "差異を報告するだけ",
+    "optionB": "テンプレートの状態に戻す",
+    "optionC": "削除して作り直す",
+    "optionD": "現状に合わせてテンプレートを更新する",
+    "explanation": "ドリフト検出はリソースを変更しません。利用者がリソースを修正するか、インポート操作でドリフトを解消します。"
+  },
+  "SOA-DEP-006": {
+    "question": "対応リソースがCloudFormationの外部で削除されました。ドリフト検出後、リソースとスタックの順にどの状態が表示されますか。",
+    "optionA": "MODIFIEDとDRIFTED",
+    "optionB": "DELETEDとDRIFTED",
+    "optionC": "DELETEDとIN_SYNC",
+    "optionD": "NOT_CHECKEDとIN_SYNC",
+    "explanation": "CloudFormationは消えたリソースをDELETEDと報告します。1つでもドリフトがあればスタック全体がDRIFTEDになります。"
+  },
+  "SOA-DEP-007": {
+    "question": "明示的な許可がないスタックポリシーを設定しました。どの更新を実行できますか。",
+    "optionA": "削除以外のすべて",
+    "optionB": "リソースの置き換えのみ",
+    "optionC": "すべて拒否され実行できない",
+    "optionD": "助言のみなので全更新を実行できる",
+    "explanation": "スタックポリシーを設定すると、明示的に許可されていない更新はデフォルトで拒否されます。"
+  },
+  "SOA-DEP-008": {
+    "question": "適用済みのスタックポリシーによるリソース保護をやめるにはどうしますか。",
+    "optionA": "スタックポリシーを削除する",
+    "optionB": "終了保護を無効にする",
+    "optionC": "IAMコンソールで切り離す",
+    "optionD": "すべて許可するポリシーに置き換える",
+    "explanation": "スタックポリシーは適用後に削除できません。すべての更新を許可するポリシーなどに置き換えることだけができます。"
+  },
+  "SOA-DEP-009": {
+    "question": "スタックポリシーで同一データベースにAllowとDenyの両ステートメントがあります。どちらが適用されますか。",
+    "optionA": "Deny",
+    "optionB": "Allow",
+    "optionC": "最後に記述された方",
+    "optionD": "どちらも適用されず更新に失敗する",
+    "explanation": "スタックポリシーのステートメントが重なる場合、常にDenyがAllowに優先します。"
+  },
+  "SOA-DEP-010": {
+    "question": "スタック削除時にリソースを残すDeletionPolicyはどれですか。",
+    "optionA": "Snapshot",
+    "optionB": "Retain",
+    "optionC": "Delete",
+    "optionD": "Preserve",
+    "explanation": "Retainではスタック削除後もリソースとデータが残り、リソースを削除するまで料金が発生します。"
+  },
+  "SOA-DEP-011": {
+    "question": "クラスター外のAWS::RDS::DBInstanceにDeletionPolicyを設定していません。スタックを削除するとどうなりますか。",
+    "optionA": "バックアップなしで削除される",
+    "optionB": "稼働したまま残る",
+    "optionC": "先にスナップショットが取得される",
+    "optionD": "スタックの削除に失敗する",
+    "explanation": "AWS::RDS::DBClusterとDBClusterIdentifierのないDBインスタンスのデフォルトはSnapshotです。他の多くのリソースはDeleteです。"
+  },
+  "SOA-DEP-012": {
+    "question": "スタック更新に失敗し、CloudFormationによる以前の状態への復元にも失敗しました。原因の修正後、復旧を再開するAWS CLIコマンドはどれですか。",
+    "optionA": "rollback-stack",
+    "optionB": "cancel-update-stack",
+    "optionC": "update-stack",
+    "optionD": "continue-update-rollback",
+    "explanation": "スタックはUPDATE_ROLLBACK_FAILED状態です。再度更新を試す前にcontinue-update-rollbackで正常な状態に戻します。"
+  },
+  "SOA-DEP-013": {
+    "question": "空でないS3バケットが原因でスタックがDELETE_FAILEDになりました。バケットを残すにはDeleteStackのRetainResourcesに何を指定しますか。",
+    "optionA": "バケットの論理ID",
+    "optionB": "バケットの物理名",
+    "optionC": "バケットのARN",
+    "optionD": "スタックの論理ID",
+    "explanation": "DELETE_FAILEDのスタックではRetainResourcesにリソースの論理IDを指定します。これでCloudFormationはバケットを残してスタックを削除できます。"
+  },
+  "SOA-DEP-014": {
+    "question": "プライベートサブネット内で待機条件にシグナルが届きません。まず何を確認しますか。",
+    "optionA": "インスタンスに対するスタックポリシー",
+    "optionB": "NATデバイスへのルート",
+    "optionC": "サブネットのドリフト",
+    "optionD": "終了保護",
+    "explanation": "シグナル送信にはインスタンスからCloudFormationへの接続が必要です。プライベートサブネットにはNATデバイスが必要で、ヘルパースクリプトも用意する必要があります。"
+  },
+  "SOA-DEP-015": {
+    "question": "スタック自体はサービスクォータ内なのに、リソースを置き換える更新で上限に達することがあるのはなぜですか。",
+    "optionA": "更新で使用中の全クォータの消費量が倍になるため",
+    "optionB": "変更セットが追加の枠を予約するため",
+    "optionC": "置き換え先が先に作成されるため",
+    "optionD": "ロールバックがクォータに算入されるため",
+    "explanation": "更新時、CloudFormationは古いリソースを削除する前に置き換え先を作成するので、一時的に使用量がクォータを超えることがあります。"
+  },
+  "SOA-DEP-016": {
+    "question": "CreationPolicyのResourceSignalでTimeoutのデフォルト値はどれですか。",
+    "optionA": "PT1H",
+    "optionB": "PT15M",
+    "optionC": "PT12H",
+    "optionD": "PT5M",
+    "explanation": "TimeoutのデフォルトはPT5M（5分）で、最長12時間です。Countのデフォルトは1です。"
+  },
+  "SOA-DEP-017": {
+    "question": "インスタンスがCreationPolicyに成功を報告する際に実行するヘルパースクリプトはどれですか。",
+    "optionA": "cfn-signal",
+    "optionB": "cfn-init",
+    "optionC": "cfn-hup",
+    "optionD": "cfn-get-metadata",
+    "explanation": "インスタンスはソフトウェア構成後、cfn-signalまたはSignalResource APIで成功シグナルを送ります。"
+  },
+  "SOA-DEP-018": {
+    "question": "組織内の新規アカウントにスタックを自動デプロイできるStackSetsのアクセス許可モデルはどれですか。",
+    "optionA": "セルフマネージド",
+    "optionB": "サービスマネージド",
+    "optionC": "委任セルフマネージド",
+    "optionD": "クロスアカウント管理",
+    "explanation": "サービスマネージドStackSetsはAWS Organizationsを使い、IAMロールを自動作成し、後から追加されたアカウントにも自動デプロイできます。"
+  },
+  "SOA-DEP-019": {
+    "question": "StackSetの許容障害数は1です。2リージョンでそれぞれ1アカウントずつ失敗しました。許容数を超えましたか。",
+    "optionA": "はい。合計2件の失敗になる",
+    "optionB": "はい。最初の失敗で上限を超える",
+    "optionC": "いいえ。各リージョンの失敗は1件である",
+    "optionD": "いいえ。上限はアカウントごとに適用される",
+    "explanation": "CloudFormationはリージョンごとに許容障害数を適用します。それぞれ1件なら上限に達しますが超えていません。"
+  },
+  "SOA-DEP-020": {
+    "question": "組織内の複数アカウントが1つの中央VPCのサブネット内でリソースを起動します。サブネットを共有するサービスはどれですか。",
+    "optionA": "VPCピアリング",
+    "optionB": "AWS Transit Gateway",
+    "optionC": "AWS Service Catalog",
+    "optionD": "AWS Resource Access Manager",
+    "explanation": "AWS RAMはサブネットなどをアカウント、OU、組織全体と共有し、利用側のアカウントで自分のリソースのように表示できるようにします。"
+  },
+  "SOA-DEP-021": {
+    "question": "AWS RAMで組織外のアカウントとリソースを共有します。何が必要ですか。",
+    "optionA": "相手が招待を承諾する",
+    "optionB": "相手をSCPに追加する",
+    "optionC": "相手が先に組織に参加する",
+    "optionD": "手続き不要で直ちにアクセスできる",
+    "explanation": "組織外への共有では招待が送られ、受信者の承諾が必要です。組織内では招待は不要です。"
+  },
+  "SOA-DEP-022": {
+    "question": "AMIを別リージョンにコピーします。新しいAMIに決してコピーされないものはどれですか。",
+    "optionA": "ルートボリュームのデータ",
+    "optionB": "起動許可",
+    "optionC": "ec2:SharedTag/タグ",
+    "optionD": "インストール済みソフトウェア",
+    "explanation": "AWSは起動許可もS3バケットのアクセス許可もコピーしないので新しいAMIに設定します。データ、ソフトウェア、ec2:SharedTag/タグはコピーされ、独自タグはタグのコピーを選ぶと引き継がれます。"
+  },
+  "SOA-DEP-023": {
+    "question": "暗号化されていないEBS-backed AMIのスナップショットを暗号化するにはどうしますか。",
+    "optionA": "AMIの属性を変更する",
+    "optionB": "AMIを再登録する",
+    "optionC": "暗号化を有効にしてコピーする",
+    "optionD": "自分のアカウントと共有する",
+    "explanation": "AMIのコピー時に暗号化を選択し、必要に応じてKMSキーを指定すると、コピー先のスナップショットが暗号化または再暗号化されます。"
+  },
+  "SOA-DEP-024": {
+    "question": "EC2 Image Builderで新しいイメージの配布先リージョンとアカウントを選ぶ設定はどれですか。",
+    "optionA": "インフラストラクチャ設定",
+    "optionB": "イメージレシピ",
+    "optionC": "ビルドコンポーネント",
+    "optionD": "ディストリビューション設定",
+    "explanation": "ディストリビューション設定には対象のリージョンとアカウントに加え、KMS、共有、起動テンプレートのオプションを指定します。"
+  },
+  "SOA-DEP-025": {
+    "question": "EC2 Image Builderが新しくビルドしたイメージを配布するのはいつですか。",
+    "optionA": "すべてのテストの合格後",
+    "optionB": "ビルドステージの直後",
+    "optionC": "次のパイプライン実行予定時刻",
+    "optionD": "手動の承認後",
+    "explanation": "Image Builderは新イメージから起動したインスタンスでテストコンポーネントを実行し、全テストが成功した場合のみ配布します。"
+  },
+  "SOA-DEP-026": {
+    "question": "新しいアカウントとリージョンでスタックが1つも作成されないうちにcdk deployが失敗しました。何が不足していますか。",
+    "optionA": "アプリが合成されていない",
+    "optionB": "ブートストラップスタックがない",
+    "optionC": "スタックに出力がない",
+    "optionD": "CLIにリージョン指定フラグがない",
+    "explanation": "各アカウントとリージョンでブートストラップが必要です。これによりS3バケット、ECRリポジトリ、IAMロールを含むCDKToolkitスタックが作成されます。"
+  },
+  "SOA-DEP-027": {
+    "question": "アプリをデプロイせずにCloudFormationテンプレートに変換するCDKコマンドはどれですか。",
+    "optionA": "cdk diff",
+    "optionB": "cdk bootstrap",
+    "optionC": "cdk synth",
+    "optionD": "cdk deploy",
+    "explanation": "cdk synthはテンプレートを合成し、cdk diffはデプロイ済みスタックと比較し、cdk deployはデプロイを行います。"
+  },
+  "SOA-DEP-028": {
+    "question": "/28サブネットでインスタンスに割り当てられるIPv4アドレスはいくつですか。",
+    "optionA": "16",
+    "optionB": "14",
+    "optionC": "12",
+    "optionD": "11",
+    "explanation": "/28には16個あり、AWSは各サブネットでネットワーク、ルーター、DNS、将来の利用、ブロードキャスト用に5個予約するので、11個残ります。"
+  },
+  "SOA-DEP-029": {
+    "question": "AWSが各サブネットでAmazon DNSサーバー用に予約するのはどのアドレスですか。",
+    "optionA": "ベースアドレスに2を加えたもの",
+    "optionB": "ベースアドレスに1を加えたもの",
+    "optionC": "ベースアドレスに3を加えたもの",
+    "optionD": "最後のアドレス",
+    "explanation": "10.0.0.0/24では.1がVPCルーター、.2がAmazon DNSサーバー、.3が将来用の予約、.255がブロードキャストアドレスです。"
+  },
+  "SOA-DEP-030": {
+    "question": "Patch ManagerのルールでApproveAfterDaysが7です。条件に一致しリリース日のあるパッチでは何が起算点ですか。",
+    "optionA": "初回の準拠スキャン",
+    "optionB": "パッチのリリース",
+    "optionC": "ベースラインの作成",
+    "optionD": "初回のインストール失敗",
+    "explanation": "Patch Managerは一致する各パッチのリリース日から7日を数えます。"
+  },
+  "SOA-DEP-031": {
+    "question": "AWS-RunPatchBaselineのScanで未適用の更新が見つかりました。マネージドノードはどうなりますか。",
+    "optionA": "再起動せず更新をインストールする",
+    "optionB": "次の再起動時に更新を予定する",
+    "optionC": "インストールせず準拠状態を報告する",
+    "optionD": "更新をインストールして再起動する",
+    "explanation": "Scanはパッチの準拠状態を報告し、更新のインストールも再起動も行いません。"
+  },
+  "SOA-DEP-032": {
+    "question": "組織内の複数アカウントとリージョンにまたがるパッチ適用のスケジュールにAWSが推奨する方法はどれですか。",
+    "optionA": "Quick Setupのホスト管理",
+    "optionB": "リージョンごとに1つのメンテナンスウィンドウ",
+    "optionC": "各アカウントで今すぐパッチを適用",
+    "optionD": "Quick Setupのパッチポリシー",
+    "explanation": "Quick Setupのパッチポリシーは1つの設定で組織、OU、アカウント、リージョンを対象にできます。ホスト管理はスキャンのみです。"
+  },
+  "SOA-DEP-033": {
+    "question": "受信ポートを開かずに管理者がインスタンスでシェルを開けるSystems Managerツールはどれですか。",
+    "optionA": "Session Manager",
+    "optionB": "Run Command",
+    "optionC": "State Manager",
+    "optionD": "Fleet Manager",
+    "explanation": "Session Managerなら受信ポートの開放、踏み台ホスト、SSHキーなしで、ブラウザーまたはCLIからシェルにアクセスできます。"
+  },
+  "SOA-DEP-034": {
+    "question": "Session ManagerのログをS3に送っていますが、あるセッションのログがありません。最も考えられるセッションの種類はどれですか。",
+    "optionA": "対話型シェルセッション",
+    "optionB": "ポート転送セッション",
+    "optionC": "ブラウザーベースのセッション",
+    "optionD": "Windows PowerShellセッション",
+    "explanation": "ポート転送やSSHセッションではSession Managerはトンネルを提供するだけなので、セッションログは利用できません。"
+  },
+  "SOA-DEP-035": {
+    "question": "State Managerの関連付けに毎週のスケジュールがあります。デフォルトで初回の実行はいつですか。",
+    "optionA": "最初の予定時刻",
+    "optionB": "次のメンテナンスウィンドウの後",
+    "optionC": "作成直後",
+    "optionD": "ノードがドリフトを報告したとき",
+    "explanation": "次のcron間隔でのみ適用する設定を選ばなければ、関連付けは作成直後に実行され、その後は予定に従います。"
+  },
+  "SOA-DEP-036": {
+    "question": "エージェントサービスの停止などの設定ドリフトをState Managerはどう修正しますか。",
+    "optionA": "Configの検出結果を出すだけ",
+    "optionB": "インスタンスのAMIを再構築する",
+    "optionC": "CloudFormationスタックをロールバックする",
+    "optionD": "予定に従って状態を再適用する",
+    "explanation": "定期実行のたびに望ましい状態を再適用するため、削除されたソフトウェアや停止したサービスが復元されます。"
+  },
+  "SOA-DEP-037": {
+    "question": "Parameter Storeに6 KBの値を保存します。パラメータに必要な階層はどれですか。",
+    "optionA": "Advanced",
+    "optionB": "Standard",
+    "optionC": "Intelligent-Tiering",
+    "optionD": "SecureString",
+    "explanation": "標準パラメータは最大4 KB、アドバンストは最大8 KBです。SecureStringはタイプであり、階層ではありません。"
+  },
+  "SOA-DEP-038": {
+    "question": "Parameter Storeでアドバンスト階層のパラメータを必要とする機能はどれですか。",
+    "optionA": "SecureStringの値",
+    "optionB": "有効期限ポリシー",
+    "optionC": "パスの階層構造",
+    "optionD": "バージョン履歴",
+    "explanation": "有効期限などのパラメータポリシー、大きな値、クロスアカウント共有にはアドバンスト階層が必要です。階層構造とバージョンは標準でも使えます。"
+  },
+  "SOA-DEP-039": {
+    "question": "Parameter Storeのデータベースパスワードを自動でローテーションする必要があります。何を使いますか。",
+    "optionA": "アドバンスト階層のパラメータ",
+    "optionB": "SecureStringパラメータ",
+    "optionC": "AWS Secrets Manager",
+    "optionD": "パラメータの有効期限ポリシー",
+    "explanation": "Parameter Storeは認証情報をローテーションしません。Secrets Managerが自動ローテーションを提供します。"
+  },
+  "SOA-DEP-040": {
+    "question": "メンテナンスウィンドウでタスクとして実行できるStep Functionsワークフローの種類はどれですか。",
+    "optionA": "Expressのみ",
+    "optionB": "StandardまたはExpress",
+    "optionC": "どちらも実行不可",
+    "optionD": "Standardのみ",
+    "explanation": "メンテナンスウィンドウで実行できるのはStandardステートマシンのみで、Expressワークフローには対応していません。"
+  },
+  "SOA-DEP-041": {
+    "question": "EC2インスタンスをマネージドノードにするためにインスタンスプロファイルに含めるIAMポリシーはどれですか。",
+    "optionA": "AmazonSSMManagedInstanceCore",
+    "optionB": "AmazonSSMFullAccess",
+    "optionC": "AmazonEC2RoleforSSM",
+    "optionD": "CloudWatchAgentServerPolicy",
+    "explanation": "インスタンスにはSSM Agent、接続性、AmazonSSMManagedInstanceCoreまたはデフォルトのホスト管理設定による権限が必要です。"
+  },
+  "SOA-DEP-042": {
+    "question": "Systems Managerのハイブリッドアクティベーションで登録したサーバーを示すIDプレフィックスはどれですか。",
+    "optionA": "i-",
+    "optionB": "mi-",
+    "optionC": "hy-",
+    "optionD": "ssm-",
+    "explanation": "ハイブリッドアクティベーションで設定したマシンのIDはmi-で始まります。EC2インスタンスはi-のIDを維持します。"
+  },
+  "SOA-DEP-043": {
+    "question": "S3イベント通知をSQS FIFOキューに届けます。どうルーティングしますか。",
+    "optionA": "バケットからキューを直接指定する",
+    "optionB": "SNS FIFOトピックを使う",
+    "optionC": "EventBridgeを経由して送る",
+    "optionD": "S3用のキューポリシーを追加する",
+    "explanation": "S3イベント通知はFIFOキューを直接宛先にできません。EventBridgeへの配信を有効化し、そこからイベントをルーティングします。"
+  },
+  "SOA-DEP-044": {
+    "question": "Lambda関数が自身をトリガーするバケットに書き込みます。どのようなリスクがありますか。",
+    "optionA": "通知の消失",
+    "optionB": "S3読み取りのスロットリング",
+    "optionC": "バージョニングの無効化",
+    "optionD": "呼び出しのループ",
+    "explanation": "トリガー元のバケットに書き戻すとループすることがあります。別のバケットを使うか、トリガーを受信用プレフィックスに限定します。"
+  },
+  "SOA-IAM-001": {
+    "question": "ユーザーがコンソールのサインイン画面で繰り返し失敗しています。IAMはいつユーザーをロックアウトしますか。",
+    "optionA": "IAMにロックアウト機能はなく、ロックされない",
+    "optionB": "5回失敗した後",
+    "optionC": "10回失敗した後",
+    "optionD": "MFAが設定されていないとき",
+    "explanation": "IAMではサインイン失敗に基づくロックアウトはできません。AWSは強力なパスワードポリシーとMFAの併用を勧めています。"
+  },
+  "SOA-IAM-002": {
+    "question": "IAMアカウントのパスワードポリシーが適用されないのは誰のパスワードですか。",
+    "optionA": "コンソールにアクセスできるIAMユーザー",
+    "optionB": "アカウントのルートユーザー",
+    "optionC": "管理者グループ内のIAMユーザー",
+    "optionD": "CloudFormationで作成したIAMユーザー",
+    "explanation": "パスワードポリシーはIAMユーザーのパスワードに適用されます。AWSアカウントのルートユーザーやアクセスキーには適用されません。"
+  },
+  "SOA-IAM-003": {
+    "question": "今日、パスワードの有効期間を90日に設定しました。120日前にパスワードを設定したユーザーはどうなりますか。",
+    "optionA": "180日目まで使える",
+    "optionB": "直ちにロックアウトされる",
+    "optionC": "サインイン時に再設定が必要になる",
+    "optionD": "30日間の猶予が与えられる",
+    "explanation": "有効期限の設定は直ちに反映されるため、期限を超えたパスワードは次のサインイン時に変更する必要があります。"
+  },
+  "SOA-IAM-004": {
+    "question": "アイデンティティポリシーがs3:*を許可し、別のステートメントがs3:DeleteBucketを拒否しています。ユーザーはバケットを削除できますか。",
+    "optionA": "はい。許可の範囲が広いため",
+    "optionB": "はい。MFAがある場合に限る",
+    "optionC": "自分が作成したバケットのみ削除できる",
+    "optionD": "いいえ。明示的な拒否が優先される",
+    "explanation": "適用されるポリシーのどれかに明示的な拒否があれば、すべての許可より優先されます。"
+  },
+  "SOA-IAM-005": {
+    "question": "アイデンティティベースのポリシーとアクセス許可の境界はどう組み合わされますか。",
+    "optionA": "双方が許可した操作だけが可能",
+    "optionB": "どちらかが許可した操作が可能",
+    "optionC": "境界がポリシーを置き換える",
+    "optionD": "新しいポリシーが優先される",
+    "explanation": "有効な権限はアイデンティティポリシーと境界の共通部分です。同一アカウントのアイデンティティポリシーとリソースポリシーの場合は和集合になります。"
+  },
+  "SOA-IAM-006": {
+    "question": "SCPでメンバーアカウントにec2:*を許可しました。IAMポリシーがない場合、そのユーザーはEC2で何ができますか。",
+    "optionA": "SCPが許可するすべての操作",
+    "optionB": "SCPは権限を付与しないので何もできない",
+    "optionC": "EC2リソースの読み取りのみ",
+    "optionD": "ルートユーザーができる操作のみ",
+    "explanation": "SCPはメンバーアカウントの権限の上限を定めますが、権限は付与しません。ユーザーにはアイデンティティポリシーかリソースポリシーが必要です。"
+  },
+  "SOA-IAM-007": {
+    "question": "サービスコントロールポリシーの制限を受けないプリンシパルはどれですか。",
+    "optionA": "メンバーアカウントのルートユーザー",
+    "optionB": "メンバーアカウント内のIAMロール",
+    "optionC": "管理アカウントのユーザー",
+    "optionD": "委任管理者アカウント",
+    "explanation": "SCPは管理アカウントとサービスにリンクされたロールには影響しません。メンバーアカウントのルートユーザーと委任管理者には影響します。"
+  },
+  "SOA-IAM-008": {
+    "question": "OUからFullAWSAccessをデタッチし、他の許可SCPはアタッチしませんでした。配下のアカウントはどうなりますか。",
+    "optionA": "ルートユーザーのみアクセスを維持する",
+    "optionB": "IAMユーザーはアクセスを維持する",
+    "optionC": "請求操作だけがブロックされる",
+    "optionD": "全API操作がブロックされる",
+    "explanation": "SCPはデフォルトで拒否するため、各階層で操作が許可されている必要があります。FullAWSAccessを外して代わりを設定しないと、OU配下ではルートユーザーも含め全操作がブロックされます。"
+  },
+  "SOA-IAM-009": {
+    "question": "us-east-1でIAM Access Analyzerの外部アクセスアナライザーを作成します。対象範囲はどれですか。",
+    "optionA": "us-east-1のポリシーのみ",
+    "optionB": "全リージョンのポリシー",
+    "optionC": "グローバルIAMロールのみ",
+    "optionD": "全リージョンのS3のみ",
+    "explanation": "外部アクセス分析はリージョン単位なので、使用する各リージョンにアナライザーを作成します。未使用アクセスの分析には1つあれば十分です。"
+  },
+  "SOA-IAM-010": {
+    "question": "IAM Access Analyzerが指定期間のロールの活動からポリシーを生成するために使うものはどれですか。",
+    "optionA": "Configのリソース履歴",
+    "optionB": "CloudTrailログ",
+    "optionC": "CloudWatchの使用状況メトリクス",
+    "optionD": "VPCフローログ",
+    "explanation": "Access Analyzerは対象期間のCloudTrailログで操作とサービスを特定し、観測された活動からポリシーを生成します。"
+  },
+  "SOA-IAM-011": {
+    "question": "ポリシーがaws:SourceIpを使っていますが、IAMポリシーシミュレーターですべてのテストが拒否されます。考えられる原因はどれですか。",
+    "optionA": "シミュレーターが条件を無視する",
+    "optionB": "実際のリクエストが制限された",
+    "optionC": "SourceIp値を指定していない",
+    "optionD": "シミュレーターにMFAが必要",
+    "explanation": "シミュレーターはプリンシパルと組織のキーを補いますが、他のコンテキストキーは自分で指定する必要があります。値がないと拒否されることがあります。"
+  },
+  "SOA-IAM-012": {
+    "question": "IAMポリシーシミュレーターでバケット削除などの破壊的な操作を安全にテストできるのはなぜですか。",
+    "optionA": "サンドボックスアカウントでのみ動くため",
+    "optionB": "テストごとに変更を元に戻すため",
+    "optionC": "読み取り専用操作だけを許可するため",
+    "optionD": "実際のリクエストを送らないため",
+    "explanation": "シミュレーターはAWSサービスにリクエストを送らずにポリシーを評価するので、変更は発生しません。"
+  },
+  "SOA-IAM-013": {
+    "question": "IAM Identity Centerはメンバーアカウントで許可セットの権限をどのように提供しますか。",
+    "optionA": "そのアカウントにIAMロールを作る",
+    "optionB": "そのアカウントにIAMユーザーを作る",
+    "optionC": "そのアカウントにSCPをアタッチする",
+    "optionD": "そのアカウントにキーペアを共有する",
+    "explanation": "許可セットを割り当てると、IAM Identity Centerが各対象アカウントに対応するIAMロールを作成し、ユーザーはアクセスポータルからそのロールを引き受けます。"
+  },
+  "SOA-IAM-014": {
+    "question": "Trusted Advisorがポート22と3389のインターネット公開を指摘しました。管理用アクセスには何を勧めていますか。",
+    "optionA": "NACLで各ポートをブロックする",
+    "optionB": "Session Managerで接続する",
+    "optionC": "ポート2222と3390に移す",
+    "optionD": "ポート443を全員に開放する",
+    "explanation": "このチェックではルールを特定のIP範囲に絞り、22と3389を開放する代わりにSSHやRDPにSession Managerを使うよう推奨しています。"
+  },
+  "SOA-IAM-015": {
+    "question": "Trusted Advisorのローテーションチェックでアクセスキーが黄色です。キーの経過期間はどれですか。",
+    "optionA": "30～90日",
+    "optionB": "2年超",
+    "optionC": "90日～2年",
+    "optionD": "30日未満",
+    "explanation": "緑は90日以内にローテーション済み、黄色は90日～2年、赤は2年間ローテーションされていないことを示します。"
+  },
+  "SOA-IAM-016": {
+    "question": "AWS Configが非準拠リソースを修復する手順を定義するSystems Managerドキュメントの種類はどれですか。",
+    "optionA": "Command",
+    "optionB": "Policy",
+    "optionC": "Session",
+    "optionD": "Automation",
+    "explanation": "AWS ConfigはマネージドまたはカスタムのSystems Manager Automationドキュメントに定義された修復アクションを実行します。"
+  },
+  "SOA-PRO-001": {
+    "question": "カスタマーマネージドKMSキーの自動ローテーションを有効にすると、デフォルトの周期は何日ですか。",
+    "optionA": "365日",
+    "optionB": "90日",
+    "optionC": "30日",
+    "optionD": "730日",
+    "explanation": "自動ローテーションのデフォルトは365日で、別の期間も設定できます。AWSマネージドキーは自動的にほぼ年1回ローテーションされます。"
+  },
+  "SOA-PRO-002": {
+    "question": "KMSキーのローテーション後、古いキーマテリアルで暗号化されたデータはどう復号しますか。",
+    "optionA": "先に再暗号化が必要",
+    "optionB": "KMSが復号用に古いキーマテリアルを保持する",
+    "optionC": "古いキーIDを使う",
+    "optionD": "復号できない",
+    "explanation": "ローテーションしてもキーIDは同じで、以前のキーマテリアルも保持されるため、コードを変えずに古い暗号文を復号できます。ローテーションではデータは再暗号化されません。"
+  },
+  "SOA-PRO-003": {
+    "question": "自動ローテーションに対応せず、手動でのローテーションが必要なKMSキーはどれですか。",
+    "optionA": "対称カスタマーマネージドキー",
+    "optionB": "AWSマネージドキー",
+    "optionC": "非対称キー",
+    "optionD": "マルチリージョンのプライマリキー",
+    "explanation": "非対称キー、HMACキー、カスタムキーストアのキーは、新しいキーを作成してエイリアスを移す方法で手動ローテーションする必要があります。"
+  },
+  "SOA-PRO-004": {
+    "question": "KMSキーの削除を予定するとき、待機期間を指定しないと何日になりますか。",
+    "optionA": "7日",
+    "optionB": "14日",
+    "optionC": "90日",
+    "optionD": "30日",
+    "explanation": "待機期間は7～30日で、デフォルトは30日です。期間終了まで削除を取り消せます。"
+  },
+  "SOA-PRO-005": {
+    "question": "KMSキーが未使用と思われますが確信がありません。最初に取るより安全な対応はどれですか。",
+    "optionA": "キーを無効にする",
+    "optionB": "7日後に削除を予定する",
+    "optionC": "キーマテリアルを削除する",
+    "optionD": "キーポリシーを削除する",
+    "explanation": "無効化は元に戻せるため、不確かな場合にAWSが勧めています。キーを削除するとそのキーで暗号化したデータは復元できなくなります。"
+  },
+  "SOA-PRO-006": {
+    "question": "既存の暗号化されていないEBSボリュームを暗号化するにはどうしますか。",
+    "optionA": "ボリュームを暗号化済みに変更する",
+    "optionB": "スナップショットを暗号化してコピーする",
+    "optionC": "デフォルトの暗号化だけを有効にする",
+    "optionD": "デタッチして再度アタッチする",
+    "explanation": "既存ボリュームをそのまま暗号化することはできません。スナップショットを作成し、暗号化してコピーし、そのコピーからボリュームを作ります。"
+  },
+  "SOA-PRO-007": {
+    "question": "EBSのデフォルトの暗号化を有効にすると何に影響しますか。",
+    "optionA": "全リージョンの全ボリューム",
+    "optionB": "そのリージョンの既存ボリューム",
+    "optionC": "そのリージョンで以後作成するボリューム",
+    "optionD": "新規AMIのルートボリュームのみ",
+    "explanation": "デフォルトの暗号化は新規ボリュームとスナップショットのコピーに適用するリージョン単位の設定です。既存ボリュームは変わりません。"
+  },
+  "SOA-PRO-008": {
+    "question": "RDS DBインスタンス自体に保存時の暗号化を設定できるのはいつですか。",
+    "optionA": "変更操作でいつでも",
+    "optionB": "バックアップウィンドウ中",
+    "optionC": "フェイルオーバーを伴う再起動後",
+    "optionD": "作成時のみ",
+    "explanation": "暗号化は作成時に有効にします。既存の場合はスナップショットを暗号化してコピーし、新しいインスタンスに復元します。"
+  },
+  "SOA-PRO-009": {
+    "question": "AWSマネージドのRDSキーで暗号化されたスナップショットを別のアカウントと共有できないのはなぜですか。",
+    "optionA": "AWSマネージドキーは共有できないため",
+    "optionB": "暗号化されたスナップショットは一切共有できないため",
+    "optionC": "相手のアカウントにRDSがないため",
+    "optionD": "先にスナップショットの公開が必要なため",
+    "explanation": "アカウントのAWSマネージドキーで暗号化したスナップショットは共有できません。共有する場合はカスタマーマネージドキーを使います。"
+  },
+  "SOA-PRO-010": {
+    "question": "AWS KMSの呼び出しを減らしてSSE-KMSのリクエスト費用を抑えるS3機能はどれですか。",
+    "optionA": "S3オブジェクトロック",
+    "optionB": "S3バケットキー",
+    "optionC": "SSE-S3暗号化",
+    "optionD": "S3インベントリ",
+    "explanation": "バケットキーは短期間有効なバケット単位のキーでデータキーを作成し、KMSリクエストを最大99%削減します。"
+  },
+  "SOA-PRO-011": {
+    "question": "バケットでデフォルトの暗号化を指定していない場合、S3が新しいアップロードに適用する暗号化はどれですか。",
+    "optionA": "SSE-KMS",
+    "optionB": "DSSE-KMS",
+    "optionC": "SSE-S3",
+    "optionD": "暗号化しない",
+    "explanation": "2023年1月以降、S3は新しいアップロードをすべてデフォルトでSSE-S3で暗号化します。保存済みのオブジェクトは再暗号化されません。"
+  },
+  "SOA-PRO-012": {
+    "question": "CloudFrontディストリビューション用のACM証明書はどのリージョンに置く必要がありますか。",
+    "optionA": "オリジンのリージョン",
+    "optionB": "任意のリージョン",
+    "optionC": "米国西部（オレゴン）",
+    "optionD": "米国東部（バージニア北部）",
+    "explanation": "CloudFrontはオリジンの場所にかかわらずus-east-1の証明書を使います。ロードバランサーには、そのロードバランサーが稼働するリージョンの証明書が必要です。"
+  },
+  "SOA-PRO-013": {
+    "question": "ACMのマネージド更新の対象にならない証明書はどれですか。",
+    "optionA": "インポートした証明書",
+    "optionB": "DNS検証済みのパブリック証明書",
+    "optionC": "ロードバランサーで使用中の証明書",
+    "optionD": "CloudFrontで使用中の証明書",
+    "explanation": "インポートした証明書、期限切れの証明書、Private CAのIssueCertificateで発行した証明書はACMでは更新されません。"
+  },
+  "SOA-PRO-014": {
+    "question": "Secrets Managerでアプリがデフォルトで取得するバージョンを示すステージングラベルはどれですか。",
+    "optionA": "AWSPENDING",
+    "optionB": "AWSCURRENT",
+    "optionC": "AWSPREVIOUS",
+    "optionD": "AWSLATEST",
+    "explanation": "AWSCURRENTがデフォルトです。AWSPENDINGはローテーション中の新バージョン、AWSPREVIOUSは直前の正常なバージョンです。"
+  },
+  "SOA-PRO-015": {
+    "question": "S3バケットのオブジェクトから個人を特定できる情報（PII）などの個人データを検出するサービスはどれですか。",
+    "optionA": "Amazon GuardDuty",
+    "optionB": "Amazon Inspector",
+    "optionC": "Amazon Macie",
+    "optionD": "AWS Config",
+    "explanation": "Macieは機械学習とパターン照合でS3の機密データを検出し、バケットのセキュリティリスクも指摘します。"
+  },
+  "SOA-PRO-016": {
+    "question": "Security Hub CSPMが大半のコントロールの検出結果を生成するには何を有効にしますか。",
+    "optionA": "Amazon Macieの検出",
+    "optionB": "CloudTrailデータイベント",
+    "optionC": "GuardDutyランタイムモニタリング",
+    "optionD": "AWS Configの記録",
+    "explanation": "Security Hub CSPMは大半のコントロールにAWS Configのサービスにリンクされたルールを使うため、Configでリソースを記録する必要があります。"
+  },
+  "SOA-NET-001": {
+    "question": "インスタンスが外部にリクエストを送りました。対応するセキュリティグループの受信ルールがなくても応答が届くのはなぜですか。",
+    "optionA": "セキュリティグループがステートフルだから",
+    "optionB": "応答は予約ポートを使うから",
+    "optionC": "送信ルールが応答を許可するから",
+    "optionD": "VPCルーターがルールを追加するから",
+    "explanation": "セキュリティグループは接続を追跡するため、許可された通信への応答は受信ルールにかかわらず通過します。"
+  },
+  "SOA-NET-002": {
+    "question": "カスタムネットワークACLで443番への受信を許可しましたが、HTTPSクライアントに応答が届きません。最も考えられる不足項目はどれですか。",
+    "optionA": "80番ポートの受信ルール",
+    "optionB": "エフェメラルポートへの送信許可",
+    "optionC": "セキュリティグループの送信ルール",
+    "optionD": "VPCルーターへのルート",
+    "explanation": "ネットワークACLはステートレスなので、戻りの通信には通常1024～65535番ポートを対象とする個別の送信ルールが必要です。"
+  },
+  "SOA-NET-003": {
+    "question": "ネットワークACLのルール100は22番ポートを許可し、ルール200は拒否します。SSH通信はどうなりますか。",
+    "optionA": "ルール200で拒否される",
+    "optionB": "常に拒否が優先されるので拒否される",
+    "optionC": "ルール100で許可される",
+    "optionD": "応答だけ許可される",
+    "explanation": "ネットワークACLのルールは番号が小さい順に評価し、最初に一致したものが適用されます。"
+  },
+  "SOA-NET-004": {
+    "question": "1つのサブネットに同時に関連付けられるネットワークACLはいくつですか。",
+    "optionA": "2つ",
+    "optionB": "5つ",
+    "optionC": "無制限",
+    "optionD": "1つ",
+    "explanation": "各サブネットのネットワークACLは必ず1つです。新たに関連付けると以前のものが置き換わりますが、1つのACLで複数サブネットを対象にできます。"
+  },
+  "SOA-NET-005": {
+    "question": "ネットワークACLでブロックできない通信はどれですか。",
+    "optionA": "Amazon DNSへのクエリ",
+    "optionB": "インターネットからのSSH",
+    "optionC": "ピア接続したVPCからの通信",
+    "optionD": "S3への送信HTTPS通信",
+    "explanation": "ネットワークACLはAmazon DNS、DHCP、インスタンスメタデータ、Time Syncの通信をフィルタリングしません。DNSの制御にはDNS Firewallを使います。"
+  },
+  "SOA-NET-006": {
+    "question": "ゾーン単位のパブリックNATゲートウェイの作成時に必要なものはどれですか。",
+    "optionA": "全通信を許可するセキュリティグループ",
+    "optionB": "パブリックサブネットでのElastic IPの割り当て",
+    "optionC": "ピア接続へのルート",
+    "optionD": "各AZのプライベートIP",
+    "explanation": "ゾーン単位のパブリックNATゲートウェイはパブリックサブネットに配置し、作成時にElastic IPを割り当てます。NATゲートウェイにセキュリティグループは付けられず、リージョン単位のNATゲートウェイにはパブリックサブネットは不要です。"
+  },
+  "SOA-NET-007": {
+    "question": "サブネットがIPv6インターネット通信をEgress-Onlyインターネットゲートウェイにルーティングします。インスタンスに届くパケットはどれですか。",
+    "optionA": "外部からの新規リクエストのみ",
+    "optionB": "応答と新規リクエスト",
+    "optionC": "外部へ送ったリクエストへの応答のみ",
+    "optionD": "応答も新規リクエストも届かない",
+    "explanation": "ゲートウェイは送信IPv6フローを追跡し、応答を転送します。インターネット上のホストから新しい接続は開始できません。"
+  },
+  "SOA-NET-008": {
+    "question": "VPCゲートウェイエンドポイント経由でアクセスできるAWSサービスはどれですか。",
+    "optionA": "S3とSystems Manager",
+    "optionB": "DynamoDBとSQS",
+    "optionC": "任意のPrivateLinkサービス",
+    "optionD": "S3とDynamoDB",
+    "explanation": "ゲートウェイエンドポイントがあるのはAmazon S3とDynamoDBだけです。他のサービスにはインターフェイスエンドポイントを使います。"
+  },
+  "SOA-NET-009": {
+    "question": "プライベートインスタンスがNATゲートウェイを通じてS3の大きなファイルを取得します。どうすれば費用を抑えられますか。",
+    "optionA": "S3ゲートウェイエンドポイントを追加する",
+    "optionB": "2つ目のNATゲートウェイを追加する",
+    "optionC": "Transfer Accelerationを有効にする",
+    "optionD": "バケットをGlacierに移す",
+    "explanation": "ゲートウェイエンドポイントは追加料金がなく、同じリージョンのS3通信がNATゲートウェイを経由せずに済みます。"
+  },
+  "SOA-NET-010": {
+    "question": "ゲートウェイエンドポイントは何を使ってサブネットの通信をS3へ誘導しますか。",
+    "optionA": "サービスのプライベートDNS名",
+    "optionB": "プレフィックスリストを使ったルート",
+    "optionC": "各サブネットのネットワークインターフェイス",
+    "optionD": "エンドポイントのセキュリティグループ",
+    "explanation": "AWSはサービスのプレフィックスリストを送信先、エンドポイントをターゲットとするルートを追加します。"
+  },
+  "SOA-NET-011": {
+    "question": "サブネットがゲートウェイエンドポイントでS3に接続します。ネットワークACLの送信ルールでS3通信の宛先に何を使いますか。",
+    "optionA": "サービスのプレフィックスリストID",
+    "optionB": "エンドポイントのネットワークインターフェイスのIP",
+    "optionC": "サービスのCIDRブロック",
+    "optionD": "リージョンのサービスDNS名",
+    "explanation": "ネットワークACLルールにはIPアドレス範囲を指定します。プレフィックスリストIDは参照できないので、サービスのリストにあるS3のCIDRブロックを使います。"
+  },
+  "SOA-NET-012": {
+    "question": "インターフェイスエンドポイントでプライベートDNSを使うには、VPCのどの属性を有効にしますか。",
+    "optionA": "DNSホスト名のみ",
+    "optionB": "DNS解決のみ",
+    "optionC": "DNS関連の属性はどちらも不要",
+    "optionD": "DNSホスト名とDNS解決",
+    "explanation": "インターフェイスエンドポイントのプライベートDNSにはVPCの両設定が必要で、片方だけでは不十分です。"
+  },
+  "SOA-NET-013": {
+    "question": "IPv4インターフェイスエンドポイントが異なるAZの2サブネットにまたがっています。プライベートアドレスはどう割り当てられますか。",
+    "optionA": "各サブネットから1つずつ",
+    "optionB": "最初のサブネットから2つ",
+    "optionC": "2サブネットで1つを共有",
+    "optionD": "各サブネットから2つずつ",
+    "explanation": "選択した各サブネットに、そのサブネットのプライベートアドレスを持つエンドポイント用ネットワークインターフェイスが作成されます。"
+  },
+  "SOA-NET-014": {
+    "question": "VPC AとB、AとCがピア接続されています。BはA経由でCに到達できますか。",
+    "optionA": "はい。Aのルートテーブルを使う",
+    "optionB": "いいえ。ピア接続に推移性はない",
+    "optionC": "はい。CがBも承諾すれば可能",
+    "optionD": "TCP通信だけ可能",
+    "explanation": "ピア接続は1対1です。BとCの間に別途ピア接続を作るか、トランジットゲートウェイを使います。"
+  },
+  "SOA-NET-015": {
+    "question": "10.0.0.0/16と10.0.128.0/17のピア接続リクエストが失敗するのはなぜですか。",
+    "optionA": "マスクが異なるため",
+    "optionB": "どちらもプライベート範囲のため",
+    "optionC": "CIDRブロックが重複するため",
+    "optionD": "同じアカウントにあるため",
+    "explanation": "CIDRブロックが同じか重複するVPC間にはピア接続を作れません。"
+  },
+  "SOA-NET-016": {
+    "question": "VPCがピア接続先のNATゲートウェイを使ってインターネットに接続しようとします。どうなりますか。",
+    "optionA": "ルートがあれば接続できる",
+    "optionB": "IPv6のみ接続できる",
+    "optionC": "承諾後は接続できる",
+    "optionD": "エッジ間ルーティングができず失敗する",
+    "explanation": "ピア接続は、相手側のインターネットゲートウェイ、NAT、VPN、ゲートウェイエンドポイントを介したエッジ間ルーティングに対応していません。"
+  },
+  "SOA-NET-017": {
+    "question": "VPCアタッチメントがあるのにサブネットからトランジットゲートウェイに到達できません。最も考えられる不足項目はどれですか。",
+    "optionA": "サブネットのルートテーブルのエントリ",
+    "optionB": "全VPCへのピア接続",
+    "optionC": "アタッチメントのアプライアンスモード",
+    "optionD": "各VPCのインターネットゲートウェイ",
+    "explanation": "トランジットゲートウェイに届くのはサブネットのルートテーブルが転送した通信だけなので、各サブネットにルートが必要です。"
+  },
+  "SOA-NET-018": {
+    "question": "トランジットゲートウェイのVPCアタッチメントでアプライアンスモードを使うと、フローの存続中に何が一定に保たれますか。",
+    "optionA": "NAT後の送信元ポート",
+    "optionB": "アベイラビリティーゾーン",
+    "optionC": "ルートテーブルの内容",
+    "optionD": "検査用ホスト数",
+    "explanation": "トランジットゲートウェイはそのVPCアタッチメントでフローを同一AZ内に保ちます。これによりステートフル検査が可能になります。"
+  },
+  "SOA-NET-019": {
+    "question": "リージョン間のトランジットゲートウェイのピアリングアタッチメントを介して通信をルーティングするにはどうしますか。",
+    "optionA": "ルート伝播を有効にする",
+    "optionB": "BGPにルートを交換させる",
+    "optionC": "アタッチメントへの静的ルートを追加する",
+    "optionD": "デフォルトの関連付けを使う",
+    "explanation": "各トランジットゲートウェイのルートテーブルにピアリングアタッチメントを指す静的ルートを追加します。ピアリングアタッチメントはルート伝播もBGPも行いません。"
+  },
+  "SOA-NET-020": {
+    "question": "各Site-to-Site VPN接続に2本のトンネルがあるのはなぜですか。",
+    "optionA": "通信方向ごとに1本使うため",
+    "optionB": "IPv4とIPv6に1本ずつ使うため",
+    "optionC": "データとルーティングに1本ずつ使うため",
+    "optionD": "片方の障害に備えて冗長化するため",
+    "explanation": "各トンネルは異なるAZで終端し、一方が使えなくなると通信はもう一方のトンネルに移ります。"
+  },
+  "SOA-NET-021": {
+    "question": "セキュリティグループとネットワークACLのどちらもフローを許可しています。それでもVPCフローログにREJECTが記録され得るのはどれですか。",
+    "optionA": "接続終了後にパケットが届く",
+    "optionB": "TCP受信ウィンドウが0になる",
+    "optionC": "サーバーがHTTP 403を返す",
+    "optionD": "アプリがTLS証明書を拒否する",
+    "explanation": "VPCフローログでは接続終了後に届いたパケットにREJECTが表示されることがあります。アクションだけではセキュリティグループやネットワークACLが通信を遮断したと断定できません。"
+  },
+  "SOA-NET-022": {
+    "question": "VPCフローログに記録されない通信はどれですか。",
+    "optionA": "ACLが拒否した通信",
+    "optionB": "インスタンスメタデータの通信",
+    "optionC": "NATゲートウェイへの通信",
+    "optionD": "2つのサブネット間の通信",
+    "explanation": "フローログはAmazon DNSサーバー、インスタンスメタデータ、DHCP、Windowsライセンス認証、Time Syncに関する通信を記録しません。"
+  },
+  "SOA-NET-023": {
+    "question": "VPC Reachability Analyzerは経路の到達可能性をどう判断しますか。",
+    "optionA": "テストパケットを送る",
+    "optionB": "フローログのレコードを読む",
+    "optionC": "構成をモデル化する",
+    "optionD": "各ホップに順にpingを送る",
+    "explanation": "Reachability Analyzerはネットワーク構成のモデルを作成します。パケットの送信や実際の通信の読み取りは行いません。"
+  },
+  "SOA-NET-024": {
+    "question": "正常なレコードを無作為に最大8件返すRoute 53ルーティングポリシーはどれですか。",
+    "optionA": "加重",
+    "optionB": "シンプル",
+    "optionC": "レイテンシー",
+    "optionD": "複数値回答",
+    "explanation": "複数値回答では正常なレコードから無作為に選んだ最大8件を返します。"
+  },
+  "SOA-NET-025": {
+    "question": "一部のクライアントでは、遠くのAWSリージョンの方がネットワークの往復時間が短くなります。そのクライアントに対して遠い方を優先するRoute 53ポリシーはどれですか。",
+    "optionA": "レイテンシー",
+    "optionB": "位置情報",
+    "optionC": "地理的近接性",
+    "optionD": "フェイルオーバー",
+    "explanation": "レイテンシールーティングは応答時間が最短のリージョンを優先します。地理的に最も近い場所とネットワーク上で最も速い経路は一致しない場合があります。"
+  },
+  "SOA-NET-026": {
+    "question": "ゾーン頂点のexample.comがALBを指すようにします。どのレコードを作成しますか。",
+    "optionA": "CNAMEレコード",
+    "optionB": "エイリアスレコード",
+    "optionC": "NSレコード",
+    "optionD": "PTRレコード",
+    "explanation": "ゾーン頂点にCNAMEは使えません。エイリアスレコードなら頂点からAWSリソースを指定でき、そのクエリは無料です。"
+  },
+  "SOA-NET-027": {
+    "question": "オンプレミスのDNSサーバーでRoute 53プライベートホストゾーンの名前を解決するには何を作成しますか。",
+    "optionA": "Resolverのアウトバウンドエンドポイント",
+    "optionB": "パブリックホストゾーン",
+    "optionC": "Resolverのインバウンドエンドポイント",
+    "optionD": "DNS Firewallルールグループ",
+    "explanation": "オンプレミスのリゾルバーはインバウンドエンドポイントにクエリを転送します。ルールを設定したアウトバウンドエンドポイントはVPCから自社ネットワークにクエリを送ります。"
+  },
+  "SOA-NET-028": {
+    "question": "インスタンスがオンプレミスのDNSサーバーでcorp.example.comを名前解決するには何を設定しますか。",
+    "optionA": "インバウンドエンドポイントとエイリアス",
+    "optionB": "プライベートホストゾーンのレコード",
+    "optionC": "インスタンスごとのDHCPオプション",
+    "optionD": "アウトバウンドエンドポイントとルール",
+    "explanation": "VPC Resolverは指定ドメインのクエリをアウトバウンドエンドポイント経由で自社ネットワークに条件付き転送します。"
+  },
+  "SOA-NET-029": {
+    "question": "DNS FirewallからVPC Resolverに応答がないとき、デフォルトでVPCはクエリをどうしますか。",
+    "optionA": "フェイルクローズでブロックする",
+    "optionB": "フェイルオープンで許可する",
+    "optionC": "応答があるまで再試行する",
+    "optionD": "インターネットに送信する",
+    "explanation": "DNS Firewallはデフォルトでフェイルクローズです。制限を緩めるにはVPCをフェイルオープンに変更できます。"
+  },
+  "SOA-NET-030": {
+    "question": "一定時間内の各IPアドレスからのリクエスト数を制限するAWS WAFルールの種類はどれですか。",
+    "optionA": "IPセットルール",
+    "optionB": "レートベースのルール",
+    "optionC": "地理的一致ルール",
+    "optionD": "サイズ制約ルール",
+    "explanation": "レートベースのルールはIPアドレスなどの集計キーごとにリクエストを数え、上限を超えたキーに対してアクションを実行します。"
+  },
+  "SOA-NET-031": {
+    "question": "Shield Response TeamとDDoSコスト保護が追加されるAWS Shieldのサービスはどれですか。",
+    "optionA": "Shield Standard",
+    "optionB": "AWS WAF Bot Control",
+    "optionC": "Shield Advanced",
+    "optionD": "AWS Network Firewall",
+    "explanation": "Shield Standardはレイヤー3と4で誰でも無料で利用できます。Shield Advancedは有料で、SRT、コスト保護、WAFが加わります。"
+  },
+  "SOA-NET-032": {
+    "question": "AWS Network Firewallでパケットを最初に検査するエンジンはどれですか。",
+    "optionA": "ステートフルエンジン",
+    "optionB": "Suricataエンジン",
+    "optionC": "ドメインリストエンジン",
+    "optionD": "ステートレスエンジン",
+    "explanation": "パケットにはまずステートレスルールが適用され、通過、破棄、またはSuricata互換のステートフルエンジンへの転送が行われます。"
+  },
+  "SOA-NET-033": {
+    "question": "CloudFrontからSSE-KMSを使う非公開のS3バケットを読み取ります。AWS推奨のアクセス方法はどれですか。",
+    "optionA": "オリジンアクセスコントロール",
+    "optionB": "オリジンアクセスアイデンティティ",
+    "optionC": "公開バケットポリシー",
+    "optionD": "S3ウェブサイトエンドポイント",
+    "explanation": "OACはSSE-KMS、全リージョン、動的リクエストに対応します。従来のOAIはこれらに対応していません。"
+  },
+  "SOA-NET-034": {
+    "question": "CloudFrontの背後にあるサイトのファイルを頻繁に更新します。キャッシュの無効化よりもAWSが推奨する方法はどれですか。",
+    "optionA": "オリジンのタイムアウトを短縮する",
+    "optionB": "ファイル名にバージョンを含める",
+    "optionC": "エッジロケーションを増やす",
+    "optionD": "2つ目のディストリビューションを使う",
+    "explanation": "バージョン付きの名前ならクライアントが新しいファイルを取得し、ログ分析がしやすくなり、無効化料金も避けられます。"
+  },
+  "SOA-NET-035": {
+    "question": "CloudFrontのキャッシュキーにUser-Agentを追加するとどんな問題が生じますか。",
+    "optionA": "オリジンのタイムアウトが増える",
+    "optionB": "閲覧者のHTTPSが機能しなくなる",
+    "optionC": "キャッシュヒット率が低下する",
+    "optionD": "OPTIONSリクエストがブロックされる",
+    "explanation": "種類の多い値をキャッシュキーに含めると、重複オブジェクトが増えてヒット率が低下します。その値をキーに含めず転送するにはオリジンリクエストポリシーを使います。"
+  },
+  "SOA-NET-036": {
+    "question": "UDPを使うゲームサービスに固定IPアドレス2つと高速なリージョン間フェイルオーバーが必要です。どのサービスが適していますか。",
+    "optionA": "Amazon CloudFront",
+    "optionB": "Route 53フェイルオーバー",
+    "optionC": "Elastic Load Balancing",
+    "optionD": "AWS Global Accelerator",
+    "explanation": "Global AcceleratorはTCPとUDP向けに静的なエニーキャストIPv4アドレスを2つ提供し、新規接続を正常なエンドポイントだけに送ります。"
+  }
+}

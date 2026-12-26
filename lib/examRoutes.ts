@@ -87,6 +87,9 @@ export function routesForExam(exam: ExamConfig, lang: TestLanguage = examBaseLan
     stateTestLabel: exam.statePracticeCount
       ? (id) => {
           const n = id - exam.idBase;
+          if (lang === "ko") {
+            return n === 1 ? "전체 모의고사" : `단축 모의고사 ${n - 1}회`;
+          }
           if (lang === "es") {
             if (n === 1) return exam.statePapers ? "Simulacro combinado" : "Examen completo";
             return statePaperAt(exam, n)?.label ?? `Examen de práctica ${n - 1}`;
@@ -112,6 +115,7 @@ export function routesForExam(exam: ExamConfig, lang: TestLanguage = examBaseLan
         label:
           lang === "ja"
             ? `練習セット「${set.name}」で復習する`
+            : lang === "ko" ? `‘${set.name}’ 연습 세트로 복습하기`
             : lang === "zh" ? `复习「${set.name}」`
             : lang === "ru" ? `Повторить тему «${set.name}»`
             : lang === "ar" ? `راجع ${set.name}`

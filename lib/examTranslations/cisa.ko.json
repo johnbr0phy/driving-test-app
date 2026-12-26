@@ -1,0 +1,51 @@
+{
+  "landingPath": "/ko/moui-gosa/cisa",
+  "locale": "ko-KR",
+  "name": "ISACA CISA 한국어 모의고사",
+  "shortName": "ISACA CISA",
+  "examLabel": "CISA 시험",
+  "fullName": "ISACA CISA 공인정보시스템감사사",
+  "trainingSets": {
+    "1": {
+      "name": "감사 절차",
+      "weightLabel": "50문항 중 9문항"
+    },
+    "2": {
+      "name": "IT 거버넌스와 관리",
+      "weightLabel": "50문항 중 9문항"
+    },
+    "3": {
+      "name": "정보시스템 도입과 개발",
+      "weightLabel": "50문항 중 6문항"
+    },
+    "4": {
+      "name": "운영과 복원력",
+      "weightLabel": "50문항 중 13문항"
+    },
+    "5": {
+      "name": "정보자산 보호",
+      "weightLabel": "50문항 중 13문항"
+    }
+  },
+  "categoryLabels": {
+    "cisaAudit": "정보시스템 감사 절차",
+    "cisaGovernance": "IT 거버넌스와 관리",
+    "cisaAcquisition": "정보시스템 도입, 개발과 구현",
+    "cisaOperations": "정보시스템 운영과 비즈니스 복원력",
+    "cisaProtection": "정보자산 보호"
+  },
+  "copy": {
+    "guestPrompt": "진행 상황을 저장하고 틀린 문제를 복습하려면",
+    "trainingHeading": "영역별 연습",
+    "trainingSub": "연습 세트를 선택하고 문제를 풀 때마다 해설을 읽어 보세요.",
+    "testsHeading": "모의고사 · 회당 50문항",
+    "heroSubs": [
+      "경영진의 책임과 감사인의 책임을 구분하세요.",
+      "가장 먼저 할 일과 가장 효과적인 조치를 구별하세요.",
+      "모의고사 50문항을 풀어 보세요.",
+      "증거의 출처와 신뢰성이 결론을 뒷받침하는지 확인하세요.",
+      "모든 영역과 모의고사를 마쳤습니다. 결과를 확인하세요."
+    ],
+    "sourceLine": "Tigertest가 직접 만든 CISA 연습 문제입니다. 성적은 맞힌 문항 수로 표시됩니다."
+  }
+}

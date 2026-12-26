@@ -1,0 +1,48 @@
+{
+  "landingPath": "/ko/moui-gosa/dea-c01",
+  "locale": "ko-KR",
+  "name": "AWS DEA-C01 한국어 모의고사",
+  "shortName": "AWS DEA-C01",
+  "examLabel": "DEA-C01 시험",
+  "fullName": "AWS DEA-C01 데이터 엔지니어 어소시에이트",
+  "trainingSets": {
+    "1": {
+      "name": "수집과 변환",
+      "weightLabel": "50문항 중 13문항"
+    },
+    "2": {
+      "name": "데이터 저장소와 카탈로그",
+      "weightLabel": "50문항 중 13문항"
+    },
+    "3": {
+      "name": "오케스트레이션과 운영",
+      "weightLabel": "50문항 중 15문항"
+    },
+    "4": {
+      "name": "보안과 거버넌스",
+      "weightLabel": "50문항 중 9문항"
+    }
+  },
+  "categoryLabels": {
+    "awsdeaIngest": "데이터 수집",
+    "awsdeaTransform": "변환과 처리",
+    "awsdeaStore": "데이터 저장소 관리",
+    "awsdeaOrchestrate": "오케스트레이션과 프로그래밍",
+    "awsdeaOps": "데이터 운영과 지원",
+    "awsdeaSecurity": "데이터 보안과 거버넌스"
+  },
+  "copy": {
+    "guestPrompt": "진행 상황을 저장하고 틀린 문제를 복습하려면",
+    "trainingHeading": "영역별 연습",
+    "trainingSub": "연습 세트를 선택하고 문제를 풀 때마다 해설을 읽어 보세요.",
+    "testsHeading": "모의고사 · 회당 50문항",
+    "heroSubs": [
+      "데이터가 도착한 뒤 언제까지 처리해야 하는지 확인하세요.",
+      "조회 패턴과 보관 기간을 함께 고려하세요.",
+      "모의고사 50문항을 풀어 보세요.",
+      "실패한 작업을 다시 실행할 때 중복이 생기는지 살펴보세요.",
+      "모든 영역과 모의고사를 마쳤습니다. 결과를 확인하세요."
+    ],
+    "sourceLine": "Tigertest가 직접 만든 DEA-C01 연습 문제입니다. 성적은 맞힌 문항 수로 표시됩니다."
+  }
+}

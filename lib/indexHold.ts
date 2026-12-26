@@ -54,6 +54,7 @@ export const HELD_FROM_INDEX: readonly string[] = [
   "/fr/examen-blanc/ai-901",
   "/fr/examen-blanc/az-900",
   "/ko/moui-gosa/az-900",
+  "/ko/moui-gosa/cof-c03",
   "/ko/moui-gosa/pmi-acp",
   "/ko/moui-gosa/capm",
   "/ko/moui-gosa/pmp",

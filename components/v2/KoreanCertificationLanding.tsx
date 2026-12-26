@@ -7,7 +7,7 @@ import { getTigerAsset } from "@/lib/tigerAssets";
 import { getExamV2, v2Routes } from "@/lib/v2/registry";
 import { translatedLandingQuestions } from "@/lib/v2/spanishLandingQuestions";
 
-export async function koreanCertificationLanding(id: string, topics: string, provider: "Microsoft" | "AWS" | "PMI", source: string, realExam?: string) {
+export async function koreanCertificationLanding(id: string, topics: string, provider: "Microsoft" | "AWS" | "PMI" | "Snowflake", source: string, realExam?: string) {
   const original = getExamV2(id);
   const { questionCount, timeLimit } = original.sections[0].modules[0];
   const { exam, first, sample } = await translatedLandingQuestions(original, "ko");

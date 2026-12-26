@@ -47,6 +47,10 @@ export const metadata: Metadata = {
 
 const faqs = [
   {
+    q: "Who can apply for the CCS exam from May 3, 2027?",
+    a: "AHIMA requires a high school diploma or equivalent plus one of four routes. You can complete the required courses, hold an active CCS-P, RHIT or RHIA, or have a year of full-time paid work directly applying codes (two years part-time). With an active CCA, the paid coding requirement drops to six months full-time or one year part-time.",
+  },
+  {
     q: "What is the CCS exam?",
     a: "The Certified Coding Specialist (CCS) is AHIMA's mastery-level coding credential for hospital and facility coders. It shows you can code inpatient, outpatient and emergency department records with ICD-10-CM, ICD-10-PCS and CPT, apply the official guidelines, and handle documentation, queries, compliance and coding software. AHIMA recommends, but does not require, experience such as two years of coding, a CCA plus one year, or a CCS-P, RHIT or RHIA credential.",
   },

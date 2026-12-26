@@ -50,7 +50,7 @@ export const metadata: Metadata = {
 const faqs = [
   {
     q: "What changed on the PL-900 exam in 2026?",
-    a: "Microsoft updated the skills measured on July 24, 2026. Power BI and the separate Power Pages area were removed, the Power Apps and Power Automate areas now ask how to build with AI (Plans, Copilot, the vibe experience, code apps), and a new area on agents in Microsoft Copilot Studio is worth 20 to 25 percent. Microsoft has also announced that the English exam will be updated again on December 18, 2026, so check the study guide before you book.",
+    a: "Microsoft updated the skills measured on July 24, 2026. Power BI and the separate Power Pages area were removed, the Power Apps and Power Automate areas now ask how to build with AI (Plans, Copilot, the vibe experience, code apps), and a new area on agents in Microsoft Copilot Studio is worth 20 to 25 percent. On December 18, 2026, Microsoft revised some skills for the English exam, including how to build apps and manage agents. The percentages for all five areas stayed the same.",
   },
   {
     q: "How many questions are on the PL-900 exam?",
@@ -178,7 +178,7 @@ export default function Pl900LandingPage() {
                 Built on the PL-900 Study Guide
               </h2>
               <p className="text-lg text-gray-600 dark:text-gray-300 mb-6">
-                Microsoft publishes the skills measured for PL-900, last updated July 24, 2026. Power BI is gone and Copilot Studio agents are now a fifth of the exam, so older notes miss a lot. Every practice test here follows the new weighting and uses current product names, such as Plans in Power Apps, code apps, the vibe experience, agent flows, MCP servers and Microsoft Agent 365. Microsoft has announced another update to the English exam on December 18, 2026.
+                These practice tests use the topic weights from the July 24, 2026 study guide. Microsoft kept those weights when it updated the English exam on December 18, 2026. For example, building and managing agents in Copilot Studio still accounts for 20 to 25 percent of the exam.
               </p>
               <div className="space-y-3">
                 {contentAreas.map((area) => (

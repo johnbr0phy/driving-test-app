@@ -141,7 +141,7 @@ function installedPair(engine, exam, language) {
   return { engine, exam, language, baseLanguage };
 }
 
-function main(args) {
+async function main(args) {
   const [engine, language, ...exams] = args;
   assert.ok(["v1", "v2"].includes(engine) && language && exams.length, "Usage: node scripts/translation-preflight.cjs <v1|v2> <language> <exam> [exam...]");
   const offered = catalog(ROOT);
@@ -158,13 +158,13 @@ function main(args) {
       const record = JSON.parse(git("show", memoryBase + ":" + file));
       const pair = offered.find(p => p.language === language &&
         file === `audits/translation-reviews/${p.engine}/${p.exam}.${p.language}.json`);
-      if (pair) entries.push({ inputs: bankInputs(pair), record });
+      if (pair) entries.push({ inputs: await bankInputs(pair), record });
     } catch (error) { errors.push({ bank: file, error: error.message }); }
   }
   const { memory, sourceMemory, rejected } = reviewedMemory(entries);
   const inputs = [];
   for (const exam of [...new Set(exams)]) {
-    try { const input = bankInputs(installedPair(engine, exam, language), { allowHidden: true }); packetFromBanks(...input); inputs.push(input); }
+    try { const input = await bankInputs(installedPair(engine, exam, language), { allowHidden: true }); packetFromBanks(...input); inputs.push(input); }
     catch (error) { errors.push({ bank: engine + "/" + exam, error: error.message, target: true }); }
   }
   console.log(JSON.stringify({ notice: "Repair triage only. Exact previous review matches and source-identical suggestions do not approve this bank. Alternatives contain prior-bank IDs/metadata for provenance; copy only reviewed display text while preserving target IDs, keys and metadata. Read context, localized copy and the fresh final gate sample independently.",
@@ -173,6 +173,6 @@ function main(args) {
 }
 
 if (require.main === module) {
-  try { main(process.argv.slice(2)); } catch (error) { console.error(error.message); process.exitCode = 1; }
+  main(process.argv.slice(2)).catch(error => { console.error(error.message); process.exitCode = 1; });
 }
 module.exports = { rows, rowFingerprint, flags, reviewedMemory, plan };

@@ -34,14 +34,16 @@ for (const examId of ["esthetician-ar", "nailtech-ar", "cosmetology-ar", "esthet
     const { ExamLandingHero, ExamLandingCTA } = require("../components/exam/ExamLandingHero.tsx");
     const { ExamSampleQuestions } = require("../components/exam/ExamSampleQuestions.tsx");
     const route = require("../app" + path + "/page.tsx");
-    if (exam.jurisdiction) {
-      const { stateDashboardHref } = require("../lib/stateForward.ts");
+    {
       const { examTestQuestions } = require("../lib/examTestGenerator.ts");
       const ids = rows => rows.map(row => row.questionId);
-      assert.equal(stateDashboardHref(exam, "ko"), exam.slug + "/dashboard?lang=ko");
+      if (exam.jurisdiction) {
+        const { stateDashboardHref } = require("../lib/stateForward.ts");
+        assert.equal(stateDashboardHref(exam, "ko"), exam.slug + "/dashboard?lang=ko");
+      }
       for (const id of routes.testIds) {
         const n = routes.displayTestNumber(id);
-        assert.match(routes.stateTestLabel(id), /모의고사/);
+        if (exam.jurisdiction) assert.match(routes.stateTestLabel(id), /모의고사/);
         assert.deepEqual(ids(examTestQuestions(exam, n, "ko")), ids(examTestQuestions(exam, n, "en")));
       }
     }

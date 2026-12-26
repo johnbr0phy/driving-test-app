@@ -151,6 +151,7 @@ export const HELD_FROM_INDEX: readonly string[] = [
   "/fr/examen-blanc-erci",
   "/fr/examen-blanc/eqao-grade-9-math",
   "/fr/examen-blanc-cia-partie-1",
+  "/fr/examen-blanc-cisa",
   "/fr/examen-blanc/az-900",
   "/ko/moui-gosa/az-900",
   "/ko/moui-gosa/sap-c03",

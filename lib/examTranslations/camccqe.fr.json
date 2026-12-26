@@ -1,0 +1,45 @@
+{
+  "landingPath": "/fr/examen-blanc-eacmc",
+  "name": "Examen blanc de l’EACMC en français",
+  "shortName": "EACMC (MCCQE)",
+  "examLabel": "EACMC",
+  "fullName": "Examen d’aptitude du Conseil médical du Canada",
+  "trainingSets": {
+    "1": {
+      "name": "Prévention et promotion de la santé",
+      "weightLabel": "10 questions sur 50"
+    },
+    "2": {
+      "name": "Soins aigus",
+      "weightLabel": "18 questions sur 50"
+    },
+    "3": {
+      "name": "Soins chroniques",
+      "weightLabel": "15 questions sur 50"
+    },
+    "4": {
+      "name": "Aspects psychosociaux",
+      "weightLabel": "7 questions sur 50"
+    }
+  },
+  "categoryLabels": {
+    "camccqePrv": "Prévention et promotion de la santé",
+    "camccqeAcu": "Soins aigus",
+    "camccqeChr": "Soins chroniques",
+    "camccqePsy": "Aspects psychosociaux"
+  },
+  "copy": {
+    "guestPrompt": "pour enregistrer votre progression et revoir vos erreurs",
+    "trainingHeading": "Révision par thème",
+    "trainingSub": "Choisissez une série et lisez l’explication après chaque réponse.",
+    "testsHeading": "Quatre examens blancs de 50 questions",
+    "heroSubs": [
+      "Commencez par la prévention et la promotion de la santé, puis travaillez les trois autres dimensions des soins.",
+      "Après une série thématique, essayez un examen blanc qui combine les quatre dimensions.",
+      "Lisez les explications des cas qui vous ont posé problème.",
+      "Reprenez les questions manquées en repérant les indices qui changent la décision clinique.",
+      "Parcours terminé. Révisez un thème ou refaites un examen blanc."
+    ],
+    "sourceLine": "Cas originaux fondés sur les objectifs du Conseil médical du Canada. Ces séries plus courtes offrent quatre choix. Le pourcentage brut ne se convertit pas en score de l’EACMC. Tigertest est indépendant du Conseil."
+  }
+}

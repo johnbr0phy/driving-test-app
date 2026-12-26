@@ -246,7 +246,7 @@ export function pickLandingTryQuestion(dashboardHref: string, lang?: TestLanguag
   const practice = routes.training(setNumber, part);
   // A learner can open the sample link in a new tab before the dashboard
   // saves the language. Keep a split training set's part parameter intact.
-  const explicit = (language === "ko" || language === "de") && base.translations?.[language];
+  const explicit = (language === "ko" || language === "de" || language === "zh") && base.translations?.[language];
   return {
     examId: base.id,
     setId: examSetId(base, setNumber),

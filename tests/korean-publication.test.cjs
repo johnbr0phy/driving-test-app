@@ -2,6 +2,7 @@ require("tsx/cjs");
 require("tsx/esm/api").register();
 const { test } = require("node:test");
 const assert = require("node:assert/strict");
+const { getExamRoutes } = require("../lib/examRoutes.ts");
 const { getExamById } = require("../lib/exams.ts");
 const { v1BankForAccess } = require("../lib/server/v1BankAccess.ts");
 const { isHeld } = require("../lib/indexHold.ts");
@@ -12,10 +13,14 @@ function elements(node) {
   return [node, ...React.Children.toArray(node.props.children).flatMap(elements)];
 }
 
-for (const examId of ["cisa", "awsdea", "awssoa", "pl300", "sc300", "az305", "dp700", "ai200"]) {
+for (const examId of ["awsscs", "cisa", "awsdea", "awssoa", "pl300", "sc300", "az305", "dp700", "ai200"]) {
   test(examId + " Korean landing sends guests to Korean practice and exposes only free samples", async t => {
     const exam = getExamById(examId);
     const path = exam.translations.ko.landingPath;
+    const routes = getExamRoutes(examId, "ko");
+    const plan = routes.planTrainingSet(exam.idBase + 1, []);
+    assert.ok(plan.label.includes(exam.translations.ko.trainingSets[plan.setNumber].name));
+    assert.match(plan.label, /복습하기/);
     assert.equal(pageLanguage(path, "en"), "ko");
     assert.ok(isHeld(path));
     const css = require.extensions[".css"];
@@ -44,7 +49,17 @@ for (const examId of ["cisa", "awsdea", "awssoa", "pl300", "sc300", "az305", "dp
     assert.ok(first.practiceHref.startsWith(exam.slug + "/practice/"));
     assert.equal(new URL(first.practiceHref, "https://example.test").searchParams.get("lang"), "ko");
     assert.match(first.stem, /[가-힣]/);
-    const rows = new Map(v1BankForAccess(exam, false).translations.ko.filter(q => q.question).map(q => [q.questionId, q]));
+    const guest = v1BankForAccess(exam, false);
+    const paid = v1BankForAccess(exam, true);
+    for (const [i, original] of paid.questions.entries()) {
+      const shown = paid.translations.ko[i];
+      assert.equal(shown.questionId, original.questionId);
+      assert.equal(shown.correctAnswer, original.correctAnswer);
+      assert.equal(shown.correctIndex, original.correctIndex);
+      assert.equal(shown.sourceQuestionId, original.sourceQuestionId);
+      assert.deepEqual(guest.translations.ko[i], guest.questions[i].question ? shown : guest.questions[i]);
+    }
+    const rows = new Map(guest.translations.ko.filter(q => q.question).map(q => [q.questionId, q]));
     const row = rows.get(first.questionId);
     assert.equal(first.stem, row?.question);
     assert.equal(first.explanation, row.explanation);

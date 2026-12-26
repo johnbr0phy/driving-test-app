@@ -45,13 +45,43 @@ const messages = {
 };
 type Language = keyof typeof messages;
 
+const guidance: Record<string, { url: string; text: Partial<Record<Language, string>> }> = {
+  WA: {
+    url: "https://dol.wa.gov/about/newsroom/2026/driver-education-required-18-year-olds-starting-jan-1-2027",
+    text: {
+      en: "From January 1, 2027, first-time applicants who are 18 when they get their Washington license must complete driver education. This does not affect people who already have a license.",
+      es: "Desde el 1 de enero de 2027, quienes tengan 18 años al obtener su primera licencia en Washington deberán completar un curso de educación vial. El requisito no afecta a quienes ya tienen licencia.",
+      ko: "2027년 1월 1일부터 워싱턴주에서 처음으로 운전면허를 받을 때 만 18세인 사람은 운전 교육을 이수해야 합니다. 이미 면허가 있는 사람에게는 적용되지 않습니다.",
+      zh: "自 2027 年 1 月 1 日起，在华盛顿州首次领取驾照时年满 18 岁且未满 19 岁的申请人须完成驾驶教育课程。已有驾照者不受影响。",
+      vi: "Từ ngày 1 tháng 1 năm 2027, người 18 tuổi khi nhận bằng lái xe lần đầu tại tiểu bang Washington phải hoàn thành khóa học lái xe. Quy định này không áp dụng cho người đã có bằng lái.",
+    },
+  },
+  MS: {
+    url: "https://www.driverservicebureau.dps.ms.gov/sites/default/files/2025-02/1.15.2025%20Revised%20MDPS%20Driver's%20Manual.pdf",
+    text: {
+      en: "For a first Mississippi Class R license, the state manual lists a new requirement from July 1, 2027. Bring signed proof that you completed a certified driver education course.",
+      es: "Para obtener la primera licencia de clase R en Misisipi, el manual estatal indica un nuevo requisito a partir del 1 de julio de 2027. Lleva un comprobante firmado de que completaste un curso certificado de educación vial.",
+    },
+  },
+  MN: {
+    url: "https://assets.dps.mn.gov/files/dvs/dvs-legislative-bulletin-2025.pdf",
+    text: {
+      en: "From January 1, 2027, work zone safety is a permanent topic on the Minnesota knowledge test. Review the work zone section of the driver’s manual.",
+      es: "Desde el 1 de enero de 2027, la seguridad en zonas de obras es un tema permanente del examen teórico de Minnesota. Repasa esa sección del manual del conductor.",
+      vi: "Từ ngày 1 tháng 1 năm 2027, an toàn khi đi qua khu vực thi công là chủ đề thường xuyên trong bài thi lý thuyết của Minnesota. Hãy ôn phần này trong sổ tay lái xe.",
+    },
+  },
+};
+
 export function DmvRuleChange({ code, lang }: { code: string; lang: Language }) {
   const change = changes[code];
   const topic = change?.topics[lang];
-  if (!topic) return null;
+  const info = guidance[code];
+  const text = topic ? messages[lang](topic) : info?.text[lang];
+  if (!text) return null;
   return (
     <p lang={lang} className="mb-3 text-sm text-gray-700 dark:text-gray-200">
-      <a href={change.url} className="underline underline-offset-2">{messages[lang](topic)}</a>
+      <a href={topic ? change.url : info.url} className="underline underline-offset-2">{text}</a>
     </p>
   );
 }

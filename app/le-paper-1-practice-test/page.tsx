@@ -50,7 +50,7 @@ const faqs = [
   },
   {
     q: "How many questions are on LE Paper 1 and what is the pass mark?",
-    a: "The HKSI Institute lists Paper 1 as 60 multiple-choice questions in 90 minutes, with a pass mark of 70%. It is a computer-based exam, taken at the Hong Kong Examination Centre or a global examination centre, with questions in English or Traditional Chinese. The current syllabus, Version 3.5, applies to exams from 30 June 2026.",
+    a: "The HKSI Institute lists Paper 1 as 60 multiple-choice questions in 90 minutes, with a pass mark of 70%. It is a computer-based exam, taken at the Hong Kong Examination Centre or a global examination centre, with questions in English or Traditional Chinese. Version 3.5 applies from 30 June 2026 through 14 February 2027. Use Version 3.6 for exams from 15 February 2027.",
   },
   {
     q: "Do I need Paper 1 for my licence?",
@@ -173,7 +173,7 @@ export default function LePaper1LandingPage() {
                 Built on the Paper 1 Syllabus
               </h2>
               <p className="text-lg text-gray-600 dark:text-gray-300 mb-6">
-                The real paper is 60 multiple-choice questions in 90 minutes with 70% to pass, on the nine topics of syllabus Version 3.5. The HKSI Institute publishes no topic weights, so each mock test here uses Tigertest&apos;s own split:
+                The real paper is 60 multiple-choice questions in 90 minutes with 70% to pass. These practice tests follow the nine topics of Version 3.5. The HKSI Institute publishes no topic weights, so each mock test here uses Tigertest&apos;s own split:
               </p>
               <div className="space-y-3">
                 {contentAreas.map((area) => (

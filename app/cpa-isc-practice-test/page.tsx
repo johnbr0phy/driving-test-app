@@ -46,7 +46,7 @@ export const metadata: Metadata = {
 const faqs = [
   {
     q: "What is on the CPA ISC section?",
-    a: "Information Systems and Controls (ISC) is one of the three Discipline sections of the Uniform CPA Examination, and you take one Discipline section along with the three Core sections. The AICPA's 2026 blueprint splits ISC into three content areas: information systems and data management (35 to 45%), security, confidentiality and privacy (35 to 45%) and considerations for SOC engagements (15 to 25%). The AICPA's summary of 2027 changes removes the COSO blockchain guidance and narrows one blockchain task, and says the changes are not meant to significantly change what is tested.",
+    a: "Information Systems and Controls (ISC) is one of the three Discipline sections of the Uniform CPA Examination, and you take one Discipline section along with the three Core sections. The AICPA's 2026 blueprint splits ISC into three content areas: information systems and data management (35 to 45%), security, confidentiality and privacy (35 to 45%) and considerations for SOC engagements (15 to 25%). From January 1, 2027, the AICPA removes the blockchain control design task and the related COSO reference. You should still recognize how accounting systems interact with blockchain.",
   },
   {
     q: "How many questions are on ISC and what score do I need?",

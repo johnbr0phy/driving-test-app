@@ -1,10 +1,11 @@
-# Wyoming Life and Health producer exam (combination): sources (all accessed 2026-12-13)
+# Wyoming Life and Health producer exam (combination): sources (original sources accessed 2026-12-13)
 
 ## Official exam facts
 
 | Fact | Value | Source |
 |---|---|---|
 | Regulator | Wyoming Insurance Department | https://doi.wyo.gov/ |
+| Resident applications | From January 1, 2027, Wyoming requires fingerprints and an FBI background check for all resident license applicants, including transfers from other states. Request a packet if you need one by mail. | https://doi.wyo.gov/ (resident update checked 2026-12-26) |
 | Vendor | Pearson VUE (test centers and OnVUE online proctoring) | [Pearson VUE Wyoming insurance page](https://www.pearsonvue.com/us/en/wy/insurance.html) |
 | Exam | Life and Accident and Health or Sickness Producer combination exam (05); fee $113 | [Wyoming Insurance Candidate Handbook #125100 (10/2026)](https://www.pearsonvue.com/content/dam/VUE/vue/en/documents/publications/125100.pdf) |
 | Questions | 150 questions: 135 scored (50 life, 50 health, 35 Wyoming) plus 15 unscored pretest items | [Wyoming Insurance Content Outlines #125101](https://www.pearsonvue.com/content/dam/VUE/vue/en/documents/publications/125101.pdf) |

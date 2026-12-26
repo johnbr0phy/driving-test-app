@@ -36,6 +36,7 @@ import flcamEs from "./examTranslations/flcam.es.json";
 import gcpaceEs from "./examTranslations/gcpace.es.json";
 import cam1Es from "./examTranslations/cam1.es.json";
 import auhrEs from "./examTranslations/auhr.es.json";
+import az305Fr from "./examTranslations/az305.fr.json";
 import az305Es from "./examTranslations/az305.es.json";
 import calrbsEs from "./examTranslations/calrbs.es.json";
 import pl300Fr from "./examTranslations/pl300.fr.json";
@@ -19213,8 +19214,9 @@ const az305: ExamConfig = {
   id: "az305",
   translations: {
     es: examTranslation(az305Es),
+    fr: examTranslation(az305Fr),
   },
-  review: { es: "machine" },
+  review: { es: "machine", fr: "machine" },
   stateCode: "AZ305",
   idBase: 68100,
   slug: "/az-305",

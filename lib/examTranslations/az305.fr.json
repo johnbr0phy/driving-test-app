@@ -1,0 +1,57 @@
+{
+  "landingPath": "/fr/examen-blanc/az-305",
+  "name": "Examen blanc Microsoft AZ-305 en français",
+  "shortName": "Microsoft AZ-305",
+  "examLabel": "Examen AZ-305",
+  "fullName": "Microsoft AZ-305 · La conception de solutions d’infrastructure Azure",
+  "trainingSets": {
+    "1": {
+      "name": "Identité, gouvernance et surveillance",
+      "weightLabel": "14 questions sur 50"
+    },
+    "2": {
+      "name": "Stockage et intégration des données",
+      "weightLabel": "11 questions sur 50"
+    },
+    "3": {
+      "name": "Continuité d’activité",
+      "weightLabel": "9 questions sur 50"
+    },
+    "4": {
+      "name": "Calcul et architecture des applications",
+      "weightLabel": "9 questions sur 50"
+    },
+    "5": {
+      "name": "Réseaux et migrations",
+      "weightLabel": "7 questions sur 50"
+    }
+  },
+  "categoryLabels": {
+    "az305Identity": "Authentification et autorisation",
+    "az305Governance": "Gouvernance",
+    "az305Monitor": "Journalisation et surveillance",
+    "az305Relational": "Données relationnelles",
+    "az305NonRelational": "Données semi-structurées et non structurées",
+    "az305Integration": "Intégration et analyse de données",
+    "az305Backup": "Sauvegarde et reprise après sinistre",
+    "az305HighAvail": "Haute disponibilité",
+    "az305Compute": "Solutions de calcul",
+    "az305AppArch": "Architecture des applications",
+    "az305Migration": "Migrations",
+    "az305Network": "Solutions réseau"
+  },
+  "copy": {
+    "guestPrompt": "pour enregistrer votre progression et revoir vos erreurs",
+    "trainingHeading": "Révision par thème",
+    "trainingSub": "Choisissez une série et lisez l’explication après chaque réponse.",
+    "testsHeading": "Examens blancs · 50 questions par examen",
+    "heroSubs": [
+      "Commencez par les identités et la portée des autorisations Azure.",
+      "Comparez les besoins de disponibilité et de reprise.",
+      "Testez vos choix d’architecture sur 50 questions.",
+      "Reprenez les scénarios manqués et vérifiez la contrainte qui départage les services.",
+      "Les cinq thèmes et les examens sont terminés. Consultez vos résultats."
+    ],
+    "sourceLine": "Questions originales de Tigertest sur la conception de solutions d’infrastructure Azure. Le résultat indique le nombre de bonnes réponses."
+  }
+}

@@ -27,6 +27,7 @@ import cdlEs from "./examTranslations/cdl.es.json";
 import dp700Es from "./examTranslations/dp700.es.json";
 import sc300Fr from "./examTranslations/sc300.fr.json";
 import sc300Es from "./examTranslations/sc300.es.json";
+import md102Fr from "./examTranslations/md102.fr.json";
 import md102Es from "./examTranslations/md102.es.json";
 import txmassageEs from "./examTranslations/txmassage.es.json";
 import txlimitedEs from "./examTranslations/txlimited.es.json";
@@ -26861,8 +26862,9 @@ const md102: ExamConfig = {
   id: "md102",
   translations: {
     es: examTranslation(md102Es),
+    fr: examTranslation(md102Fr),
   },
-  review: { es: "machine" },
+  review: { es: "machine", fr: "machine" },
   stateCode: "MD102",
   idBase: 8788500,
   slug: "/md-102",

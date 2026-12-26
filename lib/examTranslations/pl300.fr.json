@@ -1,0 +1,48 @@
+{
+  "landingPath": "/fr/examen-blanc/pl-300",
+  "name": "Examen blanc Microsoft PL-300 en français",
+  "shortName": "Microsoft PL-300",
+  "examLabel": "Examen PL-300",
+  "fullName": "Microsoft PL-300 · L’analyse de données avec Power BI",
+  "trainingSets": {
+    "1": {
+      "name": "Préparation des données",
+      "weightLabel": "14 questions sur 50"
+    },
+    "2": {
+      "name": "Modélisation et DAX",
+      "weightLabel": "14 questions sur 50"
+    },
+    "3": {
+      "name": "Rapports et visualisation",
+      "weightLabel": "14 questions sur 50"
+    },
+    "4": {
+      "name": "Administration et sécurité de Power BI",
+      "weightLabel": "8 questions sur 50"
+    }
+  },
+  "categoryLabels": {
+    "pl300Prepare": "Obtention, profilage et nettoyage des données",
+    "pl300Transform": "Transformation et chargement",
+    "pl300Model": "Conception et performances du modèle",
+    "pl300Dax": "Calculs DAX",
+    "pl300Reports": "Rapports, visuels et analyse",
+    "pl300Storytelling": "Présentation et ergonomie des rapports",
+    "pl300Manage": "Espaces de travail, actualisation et sécurité"
+  },
+  "copy": {
+    "guestPrompt": "pour enregistrer votre progression et revoir vos erreurs",
+    "trainingHeading": "Révision par thème",
+    "trainingSub": "Choisissez une série et lisez l’explication après chaque réponse.",
+    "testsHeading": "Examens blancs · 50 questions par examen",
+    "heroSubs": [
+      "Commencez par la préparation des données dans Power Query.",
+      "Vérifiez le sens des relations avant de calculer un total.",
+      "Essayez un examen blanc de 50 questions.",
+      "Reprenez les questions manquées et identifiez les filtres actifs dans chaque exemple.",
+      "Les quatre thèmes et les examens sont terminés. Consultez vos résultats."
+    ],
+    "sourceLine": "Questions originales de Tigertest sur l’analyse de données avec Power BI. Le résultat indique le nombre de bonnes réponses."
+  }
+}

@@ -1,3 +1,4 @@
+import fr from "@/i18n/pl300/fr.json";
 import es from "@/i18n/pl300/es.json";
 import { Question } from "@/types";
 import pl300Questions from "@/data/pl-300-questions.json";
@@ -5,4 +6,4 @@ import { registerExamBanks } from "@/lib/examData";
 
 // The PL-300 bank. Imported for its side effect by this exam's app pages only,
 // so no other exam's pages bundle it.
-registerExamBanks({ pl300: pl300Questions as Question[] }, { pl300: { es } });
+registerExamBanks({ pl300: pl300Questions as Question[] }, { pl300: { es, fr } });

@@ -8,10 +8,11 @@ reprints) or to a Secretary of State page listed here; the tag on each question 
 
 ## Official exam facts
 
-From the official pages below, read 2026-12-02. These rows feed the state landing (`/notary-practice-test/california`) through `tools/build_state_exam_facts.py`.
+From the official pages below, original source date 2026-12-02. These rows feed the state landing (`/notary-practice-test/california`) through `tools/build_state_exam_facts.py`.
 
 | Fact | Value | Source |
 |---|---|---|
+| Notary fees | Fee limits change on January 1, 2027. Some practice answers still use the 2026 limits. Check page 54 of the 2027 state workbook. | https://notary.cdn.sos.ca.gov/forms/notary-education-sample-workbook-2027.pdf#page=54 (fee notice checked 2026-12-26) |
 | Exam provider | CPS HR Consulting, the only organization contracted by the Secretary of State | CPS HR "Notary Exam Information", https://cpshr.us/services/california-notary-exam-2/notary-exam-information/ |
 | Format | 45 multiple-choice items (40 scored, 5 not scored), one hour, closed book, proctored | CPS HR "Notary Exam Information" and FAQ |
 | Content areas | Misconduct and fees 15, notarial acts and documentation 12, administrative procedures 5, identification and subscribing witnesses 4, immigration and foreign language 4 (scored items) | CPS HR "Notary Exam Information" |

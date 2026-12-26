@@ -227,6 +227,7 @@ import carshdetFr from "./examTranslations/carshdet.fr.json";
 import caairbrakeFr from "./examTranslations/caairbrake.fr.json";
 import camccqeFr from "./examTranslations/camccqe.fr.json";
 import cahambasicFr from "./examTranslations/cahambasic.fr.json";
+import cacireFr from "./examTranslations/cacire.fr.json";
 import cacitFr from "./examTranslations/cacit.fr.json";
 import bedrivingFr from "./examTranslations/bedriving.fr.json";
 import plcpcPl from "./examTranslations/plcpc.pl.json";
@@ -21369,6 +21370,8 @@ const cslbb: ExamConfig = {
 
 const cacire: ExamConfig = {
   id: "cacire",
+  translations: { fr: examTranslation(cacireFr) },
+  review: { fr: "machine" },
   stateCode: "CACIRE",
   idBase: 70500,
   slug: "/ciro-cire",

@@ -9,7 +9,7 @@ import { ExamRelatedTests } from "@/components/exam/ExamRelatedTests";
 import { ExamSampleQuestions } from "@/components/exam/ExamSampleQuestions";
 import "@/lib/banks/dktruck";
 import { SITE_URL } from "@/lib/siteUrl";
-import { examOffers } from "@/lib/examSeo";
+import { examLandingAlternates, examOffers } from "@/lib/examSeo";
 
 const siteUrl = SITE_URL;
 
@@ -26,6 +26,7 @@ export const metadata: Metadata = {
     "denmark truck theory test, danish truck theory test in english, teoriprøve lastbil, lastbil teori, lorry theory test denmark, kørekort lastbil, category c theory test denmark, ce theory test denmark, køre- og hviletid, færdselsstyrelsen lastbil, teoriprøve 2027",
   alternates: {
     canonical: `${siteUrl}/denmark-truck-theory-test`,
+    languages: examLandingAlternates("dktruck"),
   },
   openGraph: {
     title,

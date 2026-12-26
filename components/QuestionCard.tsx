@@ -1,5 +1,6 @@
 "use client";
 
+import type { TestLanguage } from "@/i18n";
 import { useId, useEffect, useRef } from "react";
 import { Question } from "@/types";
 import { Card, CardContent, CardHeader, CardTitle } from "@/components/ui/card";
@@ -9,6 +10,7 @@ import { QuestionImage } from "@/components/QuestionImage";
 import { ExplanationDiagram } from "@/components/ExplanationDiagram";
 
 interface QuestionCardProps {
+  testLanguage?: TestLanguage;
   question: Question;
   selectedAnswer?: string;
   onAnswerChange: (answer: string) => void;
@@ -17,6 +19,7 @@ interface QuestionCardProps {
 
 export function QuestionCard({
   question,
+  testLanguage,
   selectedAnswer,
   onAnswerChange,
   showResult = false,
@@ -56,7 +59,7 @@ export function QuestionCard({
       <CardHeader>
         <div className="flex flex-wrap md:flex-nowrap items-start gap-4">
           <CardTitle role="heading" aria-level={2} id={headingId} ref={heading} tabIndex={-1} className="text-xl flex-1">{question.question}</CardTitle>
-          <QuestionImage questionId={question.questionId} />
+          <QuestionImage testLanguage={testLanguage} questionId={question.questionId} />
         </div>
       </CardHeader>
       <CardContent>

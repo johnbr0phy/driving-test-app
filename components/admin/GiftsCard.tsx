@@ -42,6 +42,7 @@ export function GiftsCard() {
         Premium bought as a gift at /gift. Revenue is net of refunds, in US dollars, and is already in the revenue tiles above. Internal accounts are
         left out{data.internal > 0 ? ` (${data.internal} gifts)` : ""}.
       </p>
+      {data.missingPayments > 0 && <p>Revenue excludes {data.missingPayments} gifts missing USD details.</p>}
       {data.sold === 0 && data.abandoned === 0 && !data.visitsSince ? (
         <p className="mt-3 text-sm text-gray-500 dark:text-gray-400">No gift visits or sales yet.</p>
       ) : (
@@ -145,7 +146,7 @@ export function GiftsCard() {
                     <td className={TDL}>{g.sendNow ? "At once" : fmtDay(g.sendAt)}</td>
                     <td className={TDL}>{fmtDay(g.claimedAt)}</td>
                     <td className={TD}>{fmtPaid(g.amount, g.currency)}</td>
-                    <td className={TD}>{fmtUsd(g.netUsdCents)}</td>
+                    <td className={TD}>{g.netUsdCents == null ? "USD unavailable" : fmtUsd(g.netUsdCents)}</td>
                     <td className={TDL}>{g.country ?? ""}</td>
                     <td className={TDL}>{g.source}</td>
                   </tr>

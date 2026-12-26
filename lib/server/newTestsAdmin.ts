@@ -1,3 +1,5 @@
+import { isInternalEmail } from "@/lib/internal";
+import { reportPayments } from "@/lib/server/paymentReports";
 import { FieldPath, type Firestore } from "firebase-admin/firestore";
 import { translatedLandings, ALL_EXAMS, EXAMS, examEnglishName, examLandingPath } from "@/lib/exams";
 import { EXAMS_V2 } from "@/lib/v2/registry";
@@ -120,14 +122,16 @@ export async function buildNewTestsAdmin(db: Firestore, internalUids: Set<string
 
   const launchOf = new Map(launched.map((l) => [l.id, l.day]));
   const sales = new Map<string, number>();
+  const missing = new Map<string, number>();
   const revenue = new Map<string, number>();
-  for (const doc of paymentsSnap.docs) {
-    const p = doc.data();
-    if (internalUids.has(String(p.userId ?? "")) || p.status === "refunded" || typeof p.exam !== "string") continue;
+  for (const p of await reportPayments(paymentsSnap.docs)) {
+    if (isInternalEmail(p.email) || internalUids.has(String(p.userId ?? "")) || typeof p.exam !== "string") continue;
     const day = launchOf.get(p.exam);
     if (!day || String(p.createdAt ?? "").slice(0, 10) < day) continue;
-    bump(sales, p.exam, 1);
-    bump(revenue, p.exam, paymentNetUsdCents(p, typeof p.refundedCents === "number" ? p.refundedCents : 0));
+    if (p.status !== "refunded") bump(sales, p.exam, 1);
+    const cents = paymentNetUsdCents(p);
+    if (cents === null) bump(missing, p.exam, 1);
+    else bump(revenue, p.exam, cents);
   }
 
   const byExam = (questionsSnap.docs[0]?.get("byExam") ?? {}) as Record<string, { daily?: Record<string, number> }>;
@@ -145,6 +149,7 @@ export async function buildNewTestsAdmin(db: Firestore, internalUids: Set<string
       signups: signups.get(id) ?? 0,
       answered: sumSince(byExam[id]?.daily, day),
       sales: sales.get(id) ?? 0,
+      missingPayments: missing.get(id) ?? 0,
       revenueUsdCents: revenue.get(id) ?? 0,
       bing: bingSentFor(sent, pagesFor(id)!, mainLanding(id)),
     };

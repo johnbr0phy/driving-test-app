@@ -8,8 +8,8 @@ import { API_DAILY_SINCE, COST_SOURCES, COST_SOURCE_LABELS, fmtUsd, type CostDay
 // lib/server/ownerWatch.ts (readWeeklyMoney) and lib/server/costsAdmin.ts.
 //
 // A week is 7 full days in Eastern time, ending yesterday. Sales follow
-// lib/server/conversion.ts: payments with status succeeded or
-// partially_refunded, net of refunds, in US cents via paymentNetUsdCents(),
+// lib/server/conversion.ts for revenue, including FX differences on full refunds.
+// Use paymentNetUsdCents() and exclude fully refunded sales from counts,
 // internal accounts left out. Costs are the variable costs of the /admin
 // Costs tab (lib/costs.ts) for the same dates; those sources file spend by
 // UTC day (Vercel by its billing day), so a cost day and a sales day can be a
@@ -62,6 +62,7 @@ export interface PaymentDoc {
   currency?: unknown;
   amountUsdCents?: unknown;
   refundedCents?: unknown;
+  refundedUsdCents?: unknown;
 }
 
 export interface MissingCost {
@@ -72,6 +73,7 @@ export interface MissingCost {
 
 export interface WeekMoney extends WeekRange {
   purchases: number;
+  missingPayments: number;
   revenueCents: number;
   /** Null when the costs could not be read at all. */
   costCents: number | null;
@@ -115,22 +117,25 @@ function whyMissing(status: SourceStatus | undefined): string | null {
 }
 
 function week(range: WeekRange, input: WeeklyMoneyInput): WeekMoney {
+  let missingPayments = 0;
   let purchases = 0;
   let revenueCents = 0;
   for (const p of input.payments) {
-    if (p.status !== "succeeded" && p.status !== "partially_refunded") continue;
+    if (p.status !== "succeeded" && p.status !== "partially_refunded" && p.status !== "refunded") continue;
     const uid = typeof p.userId === "string" ? p.userId : null;
     if ((uid && input.internalUids?.has(uid)) || isInternalEmail(typeof p.email === "string" ? p.email : null)) continue;
     const at = createdMs(p.createdAt);
     if (at === null) continue;
     const day = easternDay(at);
     if (day < range.from || day > range.to) continue;
-    purchases++;
-    revenueCents += paymentNetUsdCents(p, typeof p.refundedCents === "number" ? p.refundedCents : 0);
+    if (p.status !== "refunded") purchases++;
+    const net = paymentNetUsdCents(p);
+    if (net === null) missingPayments++;
+    else revenueCents += net;
   }
 
   if (!input.costDays) {
-    return { ...range, purchases, revenueCents, costCents: null, profitCents: null, missingSources: COST_SOURCES.map((source) => ({ source, why: "could not be read" })) };
+    return { ...range, missingPayments, purchases, revenueCents, costCents: null, profitCents: null, missingSources: COST_SOURCES.map((source) => ({ source, why: "could not be read" })) };
   }
   const missingSources: MissingCost[] = [];
   for (const source of COST_SOURCES) {
@@ -147,7 +152,7 @@ function week(range: WeekRange, input: WeeklyMoneyInput): WeekMoney {
     if (row.day < range.from || row.day > range.to) continue;
     for (const source of COST_SOURCES) if (!missing.has(source)) costCents += row[source] ?? 0;
   }
-  return { ...range, purchases, revenueCents, costCents, profitCents: revenueCents - costCents, missingSources };
+  return { ...range, missingPayments, purchases, revenueCents, costCents, profitCents: missingPayments ? null : revenueCents - costCents, missingSources };
 }
 
 /** Sales, variable costs and profit for last week and the week before. */
@@ -193,6 +198,7 @@ export function lastWeekSection(money: WeeklyMoney | null, gsc: GscTotals | null
   } else {
     const { cur, prev } = money;
     lines.push(`Sales: ${sales(cur.purchases)}, ${fmtUsd(cur.revenueCents)} (week before: ${prev.purchases}, ${fmtUsd(prev.revenueCents)})`);
+    if (cur.missingPayments || prev.missingPayments) lines.push("Incomplete sales. Payments missing USD settlement details are excluded.");
     if (cur.costCents === null) {
       lines.push("Costs: could not be read, so profit is not worked out.");
     } else {
@@ -207,7 +213,7 @@ export function lastWeekSection(money: WeeklyMoney | null, gsc: GscTotals | null
       const anyMissing = cur.missingSources.length > 0 || prev.missingSources.length > 0;
       const prevProfit = prev.profitCents === null ? "not worked out" : fmtUsd(prev.profitCents);
       lines.push(
-        `Profit before fixed bills${anyMissing ? " and the costs not counted" : ""}: ${fmtUsd(cur.profitCents ?? 0)} (week before: ${prevProfit})`,
+        `Profit before fixed bills${anyMissing ? " and the costs not counted" : ""}: ${cur.profitCents === null ? "not worked out" : fmtUsd(cur.profitCents)} (week before: ${prevProfit})`,
       );
     }
   }

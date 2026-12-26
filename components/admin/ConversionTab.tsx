@@ -1,5 +1,7 @@
 "use client";
 
+import { fmtUsd } from "@/lib/costs";
+
 import { useEffect, useRef, useState } from "react";
 import {
   CARD, ROW, STICKY_COL, ShowAllButton, TabError, TabHeader, TabLoading, TableScroll, fmtUpdated, useAdminFetch, useTopN,
@@ -20,7 +22,6 @@ const DOWN = "#d03b3b";
 
 const fmtInt = (n: number) => Math.round(n).toLocaleString("en-US");
 const fmtPct = (n: number) => `${(n * 100).toFixed(n > 0 && n < 0.1 ? 1 : 0)}%`;
-const fmtUsd = (cents: number) => `$${Math.round(cents / 100).toLocaleString("en-US")}`;
 const fmtDay = (iso: string | null) =>
   iso ? new Date(iso.length === 10 ? `${iso}T12:00:00` : iso).toLocaleDateString("en-US", { month: "short", day: "numeric" }) : "";
 const fmtWhen = (iso: string | null) =>
@@ -66,7 +67,7 @@ function Tile({ label, value, sub }: { label: string; value: string; sub: React.
 export function ConversionTab() {
   const { data, error, loading, refreshing, updating, reload } = useAdminFetch<ConversionPayload>("/api/admin/conversion");
   // A copy cached before a deploy that changed the payload: rebuild it, once.
-  const stale = !!data && (!data.overview || !data.recentPayers);
+  const stale = !!data && (data.missingPayments === undefined || !data.overview || !data.recentPayers);
   const rebuilt = useRef(false);
   useEffect(() => {
     if (!stale || rebuilt.current) return;
@@ -97,6 +98,7 @@ export function ConversionView({ data, onRefresh, refreshing, updating }: {
         updating={updating}
       />
 
+      {data.missingPayments > 0 && <p>Incomplete revenue. {data.missingPayments} payments lack USD settlement or refund details and are excluded.</p>}
       {/* Headline numbers */}
       <div className="grid grid-cols-2 lg:grid-cols-3 gap-3 sm:gap-4 mb-3 sm:mb-4">
         <Tile label="Revenue, 30 days" value={fmtUsd(o.revenue30dCents)} sub={<>was {fmtUsd(o.revenuePrev30dCents)} <Change now={o.revenue30dCents} before={o.revenuePrev30dCents} /></>} />
@@ -154,8 +156,8 @@ export function ConversionView({ data, onRefresh, refreshing, updating }: {
                   <td className={`${TD} font-semibold`}>{c.asked > 0 ? fmtPct(c.buyers / c.asked) : DOT}</td>
                   <td className={TD}>{c.visitors30d ? ((c.purchases30d / c.visitors30d) * 1000).toFixed(1) : DOT}</td>
                   <td className={TD}>{c.purchases30d > 0 ? fmtInt(c.purchases30d) : DOT}</td>
-                  <td className={TD}>{c.revenue30dCents > 0 ? fmtUsd(c.revenue30dCents) : DOT}</td>
-                  <td className={TD}>{c.revenueAllCents > 0 ? fmtUsd(c.revenueAllCents) : DOT}</td>
+                  <td className={TD}>{c.revenue30dCents !== 0 ? fmtUsd(c.revenue30dCents) : DOT}</td>
+                  <td className={TD}>{c.revenueAllCents !== 0 ? fmtUsd(c.revenueAllCents) : DOT}</td>
                   <td className={TD}>{c.open > 0 ? fmtInt(c.open) : DOT}</td>
                 </tr>
               ))}
@@ -200,8 +202,8 @@ export function ConversionView({ data, onRefresh, refreshing, updating }: {
                     <td className={`py-2 pr-2 max-w-[200px] truncate ${STICKY_COL}`} title={p.email}>{p.email}</td>
                     <td className={TDL}>{fmtWhen(p.at)}</td>
                     <td className={TD}>
-                      {p.paid}
-                      {p.paid && !p.paid.startsWith("$") && <span className="block text-[11px] text-gray-500 dark:text-gray-400">{fmtUsd(p.usdCents)}</span>}
+                      {p.currency === "usd" && p.usdCents != null ? fmtUsd(p.usdCents) : p.paid}
+                      {p.currency !== "usd" && <span className="block text-[11px] text-gray-500 dark:text-gray-400">{p.usdCents == null ? "USD unavailable" : fmtUsd(p.usdCents)}</span>}
                       {STATUS_NOTE[p.status] && <span className="block text-[11px]" style={{ color: DOWN }}>{STATUS_NOTE[p.status]}</span>}
                     </td>
                     <td className={TDL}>

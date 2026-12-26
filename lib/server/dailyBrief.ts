@@ -261,12 +261,12 @@ export const RULES_MODEL = 'rules';
 
 const isNum = (v: unknown): v is number => typeof v === 'number' && Number.isFinite(v);
 const whole = (n: number) => Math.round(n).toLocaleString('en-US');
-const usd = (n: number) => `$${whole(n)}`;
+const usd = (n: number) => n.toLocaleString('en-US', { style: 'currency', currency: 'USD' });
 const count = (n: number, one: string, many = `${one}s`) => `${whole(n)} ${Math.round(n) === 1 ? one : many}`;
 /** "up from $80", "down from 12", "the same as the week before". */
 function versus(cur: number, prev: number | null | undefined, fmt: (n: number) => string, same: string) {
   if (!isNum(prev)) return '';
-  if (Math.round(cur) === Math.round(prev)) return `, ${same}`;
+  if (fmt(cur) === fmt(prev)) return `, ${same}`;
   return `, ${cur > prev ? 'up' : 'down'} from ${fmt(prev)}`;
 }
 
@@ -317,7 +317,7 @@ export function writeRuleBrief(numbers: BriefNumbers, previous: DailyBrief | nul
     bullets.push(line);
     if (!headline) {
       const prev = w.previous7DaysRevenueDollars;
-      headline = isNum(prev) && Math.round(prev) !== Math.round(w.revenueDollars)
+      headline = isNum(prev) && prev !== w.revenueDollars
         ? `Sales ${w.revenueDollars > prev ? 'up' : 'down'} this week: ${usd(w.revenueDollars)}, against ${usd(prev)}`
         : w.revenueDollars > 0 ? `${usd(w.revenueDollars)} in sales this week` : 'A quiet week for sales';
     }

@@ -1,5 +1,7 @@
 "use client";
 
+import { fmtUsd } from "@/lib/costs";
+
 import Link from "next/link";
 import {
   CARD, ROW, STICKY_COL, ShowAllButton, TableScroll, TabError, TabHeader, TabLoading, fmtUpdated, useAdminFetch, useTopN,
@@ -13,7 +15,6 @@ import type { BingSent } from "@/lib/newTests";
 // through IndexNow (lib/indexNowSent.mjs).
 
 const fmtInt = (n: number) => Math.round(n).toLocaleString("en-US");
-const fmtUsd = (cents: number) => `$${Math.round(cents / 100).toLocaleString("en-US")}`;
 const fmtDay = (day: string) => new Date(`${day}T12:00:00`).toLocaleDateString("en-US", { month: "short", day: "numeric" });
 
 const TH = "px-3 py-2 text-right font-medium whitespace-nowrap";
@@ -120,6 +121,7 @@ export function NewTestsTab() {
         refreshing={refreshing}
         updating={updating}
       />
+      {rows.some(r => r.missingPayments) && <p>Revenue excludes payments missing USD details.</p>}
       {data.indexNow && <BingStatus data={data.indexNow} notSent={notSent} total={rows.length} />}
       <TableScroll className={`${CARD} !p-0`}>
         <table className="w-full text-sm">
@@ -166,6 +168,7 @@ export function NewTestsTab() {
           </tfoot>
         </table>
       </TableScroll>
+      {rows.some(r => r.missingPayments) && <p>Revenue excludes payments missing USD details.</p>}
       {data.indexNow && <BingRuns runs={data.indexNow.runs} />}
       <p className="text-xs text-gray-500 dark:text-gray-400">
         Traffic and signups count new people whose first page was one of the test&apos;s pages (landing, app or topic pages).

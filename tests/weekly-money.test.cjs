@@ -57,12 +57,12 @@ test("refunds reduce revenue; full refunds, other statuses and internal accounts
       pay(at, { status: "pending" }),
       pay(at, { userId: "staff" }),
       pay(at, { userId: null, email: "tester@johnbrophy.net" }),
-      // A local price: the stored US cents, scaled by what was refunded.
-      pay(at, { currency: "gbp", amount: 800, amountUsdCents: 1000, status: "partially_refunded", refundedCents: 200 }),
+      // A local price: the stored US cents, less the independent USD refund.
+      pay(at, { currency: "gbp", amount: 800, amountUsdCents: 1000, status: "partially_refunded", refundedCents: 200, refundedUsdCents: 257 }),
     ],
   });
   assert.equal(m.cur.purchases, 3);
-  assert.equal(m.cur.revenueCents, 999 + 599 + 750);
+  assert.equal(m.cur.revenueCents, 999 + 599 + 743);
 });
 
 test("profit is revenue minus the costs of the same days", () => {

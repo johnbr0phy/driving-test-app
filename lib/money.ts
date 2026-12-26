@@ -118,6 +118,7 @@ export interface MoneyData {
   /** The oldest day read. */
   from: string;
   /** Net revenue after refunds, US cents, by UTC day (internal accounts left out). */
+  missingByDay?: Record<string, number>;
   revenueByDay: Record<string, number>;
   purchasesByDay: Record<string, number>;
   costByDay: Record<CostSource, Record<string, number>>;
@@ -205,6 +206,7 @@ export interface ProfitRow extends Period {
   /** revenue - variable - fixed. With no fixed bills entered it is profit before fixed bills. */
   profit: number;
   /** Paid sources with no figures for some of the period's days (or the period reaches before the data). */
+  missingPayments?: number;
   missing: CostSource[];
 }
 
@@ -217,8 +219,8 @@ export function parseTaxReserveRate(value: string): number | null {
 }
 
 /** Cash planning only. Never reserve against negative or incomplete tracked profit. */
-export function estimatedTaxReserve(row: Pick<ProfitRow, "profit" | "missing">, rateBps: number | null): number | null {
-  if (rateBps === null || row.missing.length > 0) return null;
+export function estimatedTaxReserve(row: Pick<ProfitRow, "profit" | "missing" | "missingPayments">, rateBps: number | null): number | null {
+  if (rateBps === null || row.missingPayments || row.missing.length > 0) return null;
   return Math.round(Math.max(0, row.profit) * rateBps / 10_000);
 }
 
@@ -258,6 +260,7 @@ export function profitRow(p: Period, data: MoneyData, fixedCosts: FixedCost[]): 
     variable,
     covered,
     fixed: fixedCents,
+    missingPayments: days.reduce((n, d) => n + (data.missingByDay?.[d] ?? 0), 0),
     profit: revenue - variable - fixedCents,
     missing: PAID_SOURCES.filter((s) => missing.has(s)),
   };

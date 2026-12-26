@@ -6300,5 +6300,693 @@
       "data/us-bar-legal-reasoning-questions.json": "bfd2ba1356ce2bdc706dc343e47f0e9af84fbda7f39fea9baa888b1dbeae7698",
       "app/us-bar-legal-reasoning-practice-test/page.tsx": "d84a810f100487495926d175c04006dba312a6a96efd7155c5dcd1cd49644e72"
     }
+  },
+  {
+    "exam": "part107",
+    "lang": "en",
+    "path": "/part-107-practice-test",
+    "reviewed": "2026-12-26",
+    "effective": "",
+    "source": "https://media.psiexams.com/faa/UAG_Information_Bulletin.pdf",
+    "outcome": "verified unchanged",
+    "checkedFiles": {
+      "data/part107-questions.json": "95237f64b94cecfd9bb3070ebc7dd92a0b570d175fbfb8378db570632fc5d060",
+      "app/part-107-practice-test/page.tsx": "4a6954a6782b793247e7d1ca2be2d868f105b7501c475e0bd5ac0584c5e90976"
+    }
+  },
+  {
+    "exam": "carstruck",
+    "lang": "en",
+    "path": "/red-seal-truck-transport-mechanic-practice-test",
+    "reviewed": "2026-12-26",
+    "effective": "",
+    "source": "https://red-seal.ca/eng/trades/trucktranspmech/exam-information.shtml",
+    "outcome": "verified unchanged",
+    "checkedFiles": {
+      "data/red-seal-truck-transport-questions.json": "a562e3a5e5832e2882750cd441ed7a7d8236c9b128205621a49ccc74f1f23b89",
+      "app/red-seal-truck-transport-mechanic-practice-test/page.tsx": "75d445d1d5a3b355ee7f8a043157ae5de22761752867f14ad0ca921f4bca78ad"
+    }
+  },
+  {
+    "exam": "carsrefrig",
+    "lang": "en",
+    "path": "/red-seal-refrigeration-air-conditioning-mechanic-practice-test",
+    "reviewed": "2026-12-26",
+    "effective": "",
+    "source": "https://red-seal.ca/eng/trades/refrig-ac-mech/exam-information.shtml",
+    "outcome": "verified unchanged",
+    "checkedFiles": {
+      "data/red-seal-refrigeration-questions.json": "6148b308445f545e1688a2d6e408ad33277264e21ae5fab1fc8a12ebef982a8d",
+      "app/red-seal-refrigeration-air-conditioning-mechanic-practice-test/page.tsx": "29abeb6fe934df342a31415e97893ed7c110cb2a666d9f3e2d324530ffcc2b4e"
+    }
+  },
+  {
+    "exam": "ncle",
+    "lang": "en",
+    "path": "/ncle-practice-test",
+    "reviewed": "2026-12-26",
+    "effective": "",
+    "source": "https://www.abo-ncle.org/common/Uploaded%20files/Documents/Exam%20Handbooks%20Feb%2025/ABO-NCLE%20Basic%20Exam%20Handbook%20February%202025.pdf",
+    "outcome": "verified unchanged",
+    "checkedFiles": {
+      "data/ncle-questions.json": "25f50b21e912a19fbe1896f0bbc29df87b61c360bea8bb4095630d95cc6da804",
+      "app/ncle-practice-test/page.tsx": "5930233eb21572e69246da91a551338780f4b9ca6b5283770cf602f2ab88c0bb"
+    }
+  },
+  {
+    "exam": "nbdhe",
+    "lang": "en",
+    "path": "/nbdhe-practice-test",
+    "reviewed": "2026-12-26",
+    "effective": "",
+    "source": "https://jcnde.ada.org/-/media/project/ada-organization/ada/jcnde/files/nbdhe_candidate_guide.pdf",
+    "outcome": "verified unchanged",
+    "checkedFiles": {
+      "data/nbdhe-questions.json": "285e47df6690d87679c2ca8cfd6d0427d4ead13dc644f5eef0e62289bff317f9",
+      "app/nbdhe-practice-test/page.tsx": "d85e2c99f67f9a9c84d23569486a6d0b009e68caac6c26aad4328b26e7cd876a"
+    }
+  },
+  {
+    "exam": "careco",
+    "lang": "en",
+    "path": "/ontario-real-estate-salesperson-exam-practice-test",
+    "reviewed": "2026-12-26",
+    "effective": "",
+    "source": "https://www.reco.on.ca/wp-content/uploads/RECO-Learner-Exam-Handbook.pdf",
+    "outcome": "verified unchanged",
+    "checkedFiles": {
+      "data/ontario-real-estate-questions.json": "21a91d12d27245a6f3eba4ac9a1b9a574ad06ffc755cf3d855cd5de3cb5a00a7",
+      "app/ontario-real-estate-salesperson-exam-practice-test/page.tsx": "24dcc059a7e4f9e55843cf433db4dd534c6f2deb188e8daff9bdd5d3c8b9f41c"
+    }
+  },
+  {
+    "exam": "csetms",
+    "lang": "en",
+    "path": "/cset-multiple-subjects-practice-test",
+    "reviewed": "2026-12-26",
+    "effective": "",
+    "source": "https://www.ctcexams.nesinc.com/content/docs/CSET_Prep/CS_101teststructure.pdf",
+    "outcome": "verified unchanged",
+    "checkedFiles": {
+      "data/cset-multiple-subjects-questions.json": "c554607b387d90984dadf9d0fab6f9dceddb6a7bbbc1d31307c7b2d94c7276b4",
+      "app/cset-multiple-subjects-practice-test/page.tsx": "1df3b7f04378cb685ecfdd9d767073d6b0280e68c6cc8979757888a5a71cd4c9"
+    }
+  },
+  {
+    "exam": "faaatp",
+    "lang": "en",
+    "path": "/faa-airline-transport-pilot-practice-test",
+    "reviewed": "2026-12-26",
+    "effective": "",
+    "source": "https://www.faa.gov/training_testing/testing/acs/acs_knowledge_test_table.pdf",
+    "outcome": "verified unchanged",
+    "checkedFiles": {
+      "data/faa-airline-transport-pilot-questions.json": "30cee97eb8640a495bfb2d4fad43cc5f9875bc3850bb798de1d707d146047853",
+      "app/faa-airline-transport-pilot-practice-test/page.tsx": "1bace4e3bb68f11412ce6c3759b956ed2ca694429d99b5ebc75dc44aa79274fa"
+    }
+  },
+  {
+    "exam": "faacax",
+    "lang": "en",
+    "path": "/commercial-pilot-written-test",
+    "reviewed": "2026-12-26",
+    "effective": "",
+    "source": "https://www.faa.gov/training_testing/testing/acs/acs_knowledge_test_table.pdf",
+    "outcome": "verified unchanged",
+    "checkedFiles": {
+      "data/v2/faacax/questions.json": "d651ecc62c242bec01b415aca4927efa82c1ab9aa3b7255550c6e521688a87f1",
+      "app/commercial-pilot-written-test/page.tsx": "4d5f7c7b6d1cc92ae93cf67449317b46560bb6da3e325544dc059c132ff3ba0f"
+    }
+  },
+  {
+    "exam": "faaifr",
+    "lang": "en",
+    "path": "/instrument-rating-written-test",
+    "reviewed": "2026-12-26",
+    "effective": "",
+    "source": "https://www.faa.gov/training_testing/testing/acs/acs_knowledge_test_table.pdf",
+    "outcome": "verified unchanged",
+    "checkedFiles": {
+      "data/v2/faaifr/questions.json": "b18971f467fbe84692b348b52e522f7a8e20f511864ca979228b164e020a1ab7",
+      "app/instrument-rating-written-test/page.tsx": "3a32af9116188db88f4d9c584bf5a311fc45075565c70d0e339c62bf18b97a64"
+    }
+  },
+  {
+    "exam": "nccco",
+    "lang": "en",
+    "path": "/nccco-mobile-crane-core-practice-test",
+    "reviewed": "2026-12-26",
+    "effective": "",
+    "source": "https://ccocert.org/wp-content/uploads/2026/06/mobile-crane-operator-candidate-handbook_111424-en.pdf",
+    "outcome": "verified unchanged",
+    "checkedFiles": {
+      "data/nccco-questions.json": "fd21876bbc082d0d986b790ce8973d72cef404187b4364e16ca12251e89138d2",
+      "app/nccco-mobile-crane-core-practice-test/page.tsx": "f162755f86d8847b5fe2f402a4c6e251be988fb411ba4c726cdd26afbec17f63"
+    }
+  },
+  {
+    "exam": "ncccolattice",
+    "lang": "en",
+    "path": "/nccco-lattice-boom-crane-practice-test",
+    "reviewed": "2026-12-26",
+    "effective": "",
+    "source": "https://ccocert.org/wp-content/uploads/2026/06/mobile-crane-operator-candidate-handbook_111424-en.pdf",
+    "outcome": "verified unchanged",
+    "checkedFiles": {
+      "data/nccco-lattice-boom-questions.json": "bb467fbc3b037277d8bfb80ab2233e198fd0b0951caaf3b7fe3fb9c6118fe3fa",
+      "app/nccco-lattice-boom-crane-practice-test/page.tsx": "9b9e26cdc112c06a4bcbeebe88235055d37422b0342946397ef27770974404e8"
+    }
+  },
+  {
+    "exam": "ncccotelescopic",
+    "lang": "en",
+    "path": "/nccco-telescopic-boom-crane-practice-test",
+    "reviewed": "2026-12-26",
+    "effective": "",
+    "source": "https://ccocert.org/wp-content/uploads/2026/06/mobile-crane-operator-candidate-handbook_111424-en.pdf",
+    "outcome": "verified unchanged",
+    "checkedFiles": {
+      "data/nccco-telescopic-boom-questions.json": "e89a631e7c642bba94bbffc30fb7bef6ca14bc86f3452f7d0cf1c9f36188f314",
+      "app/nccco-telescopic-boom-crane-practice-test/page.tsx": "a32f06a5ebfdd8eb7fd29eeb2c48ed520da4dab10bb7e1c51030d2ddedf8ed19"
+    }
+  },
+  {
+    "exam": "nccercore",
+    "lang": "en",
+    "path": "/nccer-core-practice-test",
+    "reviewed": "2026-12-26",
+    "effective": "",
+    "source": "https://www.nccer.org/media/2024/03/Core-6e_Level-1_Level-Test_Spec-Sheet.pdf",
+    "outcome": "verified unchanged",
+    "checkedFiles": {
+      "data/nccer-core-questions.json": "210e4f01c8da28d960a850ed9f9dee93f2c618b438dc7e2c6d5a976941f2644c",
+      "app/nccer-core-practice-test/page.tsx": "b443520ca986449fcf64c8cc8c07b1896aa4f980fc6f3a3d1c10118a91d241c5"
+    }
+  },
+  {
+    "exam": "pmhnp",
+    "lang": "en",
+    "path": "/pmhnp-practice-test",
+    "reviewed": "2026-12-26",
+    "effective": "",
+    "source": "https://www.nursingworld.org/globalassets/study-aids/exam-35-pmhnp-tco_2026-brand-update_final.pdf",
+    "outcome": "verified unchanged",
+    "checkedFiles": {
+      "data/pmhnp-questions.json": "b2887297a6c019d0e553551b582dae1cbf991935d54f91e884140bbfca42266a",
+      "app/pmhnp-practice-test/page.tsx": "c4cc2c580fd1a851de2057c41a0920cd201ab23d81ecc8f8c81395d86272515f"
+    }
+  },
+  {
+    "exam": "ukham",
+    "lang": "en",
+    "path": "/uk-amateur-radio-foundation-practice-test",
+    "reviewed": "2026-12-26",
+    "effective": "",
+    "source": "https://rsgb.services/public/exams/specifications/260305_Syllabus_2024_v1.6b.pdf",
+    "outcome": "verified unchanged",
+    "checkedFiles": {
+      "data/uk-amateur-radio-foundation-questions.json": "c9bc8440e6288e07f43dfca30282dbacf6161a29c8a2cdfbf037f3f031cb3a79",
+      "app/uk-amateur-radio-foundation-practice-test/page.tsx": "a06ec69e103dd64a54cb5797b4ba5c35b0d351958224dfe0992337c34c210f16"
+    }
+  },
+  {
+    "exam": "jnvst",
+    "lang": "en",
+    "path": "/jnvst-class-6-practice-test",
+    "reviewed": "2026-12-26",
+    "effective": "",
+    "source": "https://cbseitms.rcil.gov.in/nvs/assets/pdf/Final_Prospectus_2027.pdf",
+    "outcome": "verified unchanged",
+    "checkedFiles": {
+      "data/v2/jnvst/questions.json": "ff6d1646d87937cdcd57c4af44c06018decb366f9faa907701ea99ccc14096f0",
+      "app/jnvst-class-6-practice-test/page.tsx": "8decccb4d0cc8249d4c8a6327fbc9b5d91b6259303bdf297a2e8e76582cee60f"
+    }
+  },
+  {
+    "exam": "qabaabat",
+    "lang": "en",
+    "path": "/qaba-abat-practice-test",
+    "reviewed": "2026-12-26",
+    "effective": "",
+    "source": "https://qababoard.com/pages/?document=abat-candidate-handbook",
+    "outcome": "verified unchanged",
+    "checkedFiles": {
+      "data/qaba-abat-questions.json": "679b760b91bc4571728e83e8c63541408882029b5da41530a0eb518a8b490812",
+      "app/qaba-abat-practice-test/page.tsx": "583ccd2599eea1e0552e6a9d3d1ccd7216703c880e1c0a1745c0482c3b74802c"
+    }
+  },
+  {
+    "exam": "faacfii",
+    "lang": "en",
+    "path": "/faa-flight-instructor-instrument-practice-test",
+    "reviewed": "2026-12-26",
+    "effective": "",
+    "source": "https://www.faa.gov/training_testing/testing/testing_matrix#page=11",
+    "outcome": "verified unchanged",
+    "checkedFiles": {
+      "data/faa-flight-instructor-instrument-questions.json": "c4e28d8cece444e7525434872bd2e0c6344820da3d92d79191b2e2aab7650d60",
+      "app/faa-flight-instructor-instrument-practice-test/page.tsx": "9fabd11a83b2c765a4be0f902d61c6e2057da7f0cbaa642ca32571463c257e8d"
+    }
+  },
+  {
+    "exam": "faafoi",
+    "lang": "en",
+    "path": "/faa-fundamentals-of-instructing-practice-test",
+    "reviewed": "2026-12-26",
+    "effective": "",
+    "source": "https://www.faa.gov/training_testing/testing/testing_matrix",
+    "outcome": "verified unchanged",
+    "checkedFiles": {
+      "data/faa-foi-questions.json": "d2546a0e3c435d29d530351300e753c9643ac57cbab28fe25246ab1daed98c70",
+      "app/faa-fundamentals-of-instructing-practice-test/page.tsx": "1e9c8e3c67939761cd16f7a2edbd42211a263341fc5b070ae14f8fdb4c61eca1"
+    }
+  },
+  {
+    "exam": "faaiar",
+    "lang": "en",
+    "path": "/faa-inspection-authorization-practice-test",
+    "reviewed": "2026-12-26",
+    "effective": "",
+    "source": "https://www.faa.gov/training_testing/testing/testing_matrix",
+    "outcome": "verified unchanged",
+    "checkedFiles": {
+      "data/faa-inspection-authorization-questions.json": "9c7b991bd580f986263b6b7dde2d145df13a69304f4cdb9d8a798a1931fde7a4",
+      "app/faa-inspection-authorization-practice-test/page.tsx": "42dbc85d2a9a608ad5d87ab877074e694b9a5192da1ac0f375a08cc08f0f3484"
+    }
+  },
+  {
+    "exam": "faaadx",
+    "lang": "en",
+    "path": "/faa-aircraft-dispatcher-practice-test",
+    "reviewed": "2026-12-26",
+    "effective": "",
+    "source": "https://www.faa.gov/training_testing/testing/testing_matrix",
+    "outcome": "verified unchanged",
+    "checkedFiles": {
+      "data/faa-aircraft-dispatcher-questions.json": "f8f3c7fe26d8286d5a83f178a96b233f5f7f1312ce929280443e97fee43c9cf4",
+      "app/faa-aircraft-dispatcher-practice-test/page.tsx": "44a7fee6a052a1aa4ca198419b4b46e47f8ea4a8356d2923872a5cc4c231cdc1"
+    }
+  },
+  {
+    "exam": "arepcm",
+    "lang": "en",
+    "path": "/are-practice-management-practice-test",
+    "reviewed": "2026-12-26",
+    "effective": "",
+    "source": "https://www.ncarb.org/sites/default/files/ARE-5-Guidelines.pdf#page=72",
+    "outcome": "verified unchanged",
+    "checkedFiles": {
+      "data/are-practice-management-questions.json": "a3d287d2de20ec0e13dc89f688e10f1c5b48d2dea81256dbf4a3b7e41274de7e",
+      "app/are-practice-management-practice-test/page.tsx": "c228af4da59ffcf1df00f5fea00edab3dc854c6ec058418eb726eab101d38b28"
+    }
+  },
+  {
+    "exam": "capm",
+    "lang": "en",
+    "path": "/capm-practice-test",
+    "reviewed": "2026-12-26",
+    "effective": "",
+    "source": "https://www.pmi.org/-/media/pmi/documents/public/pdf/certifications/capm-exam-content-outline-english.pdf?rev=4d324f93941a41468edc94bddcb2e361#page=14",
+    "outcome": "verified unchanged",
+    "checkedFiles": {
+      "data/v2/capm/questions.json": "0bb08427f9a4146f167086905d1385d54e37895ddccc75dc8222264b3ef89b45",
+      "app/capm-practice-test/page.tsx": "691f34ea71bb4528541a18400bb1563cee1e6514de664295d5a512fedddffb93"
+    }
+  },
+  {
+    "exam": "ccma",
+    "lang": "en",
+    "path": "/ccma-practice-test",
+    "reviewed": "2026-12-26",
+    "effective": "",
+    "source": "https://info.nhanow.com/hubfs/Test%20Plans/NHA_CCMA_Test_Plan_2022.pdf#page=1",
+    "outcome": "verified unchanged",
+    "checkedFiles": {
+      "data/ccma-questions.json": "6b6bd71a97a9a634a237b9cc3f2db9a4a48c1035215f25acab06f0ba8a91268e",
+      "app/ccma-practice-test/page.tsx": "2700fdbebce4b4010945543d63518da36c5860255b6f20d3af6a4feb9a59b408"
+    }
+  },
+  {
+    "exam": "clepalg",
+    "lang": "en",
+    "path": "/clep-college-algebra-practice-test",
+    "reviewed": "2026-12-26",
+    "effective": "",
+    "source": "https://clep.collegeboard.org/clep-exams/college-algebra",
+    "outcome": "verified unchanged",
+    "checkedFiles": {
+      "data/clep-college-algebra-questions.json": "8f2f7c881f8a55ceccb9a52e9f1b0d93b77a69a0f2f7d1e9da1588d9cae355e3",
+      "app/clep-college-algebra-practice-test/page.tsx": "3fe25dea89af089e4777c30841d9f1ff9b9fc86a251c5d7972ff636d37ca89a1"
+    }
+  },
+  {
+    "exam": "fdnyf92",
+    "lang": "en",
+    "path": "/fdny-f92-practice-test",
+    "reviewed": "2026-12-26",
+    "effective": "",
+    "source": "https://home4.nyc.gov/assets/fdny/downloads/pdf/business/cof-f92-noe.pdf#page=3",
+    "outcome": "verified unchanged",
+    "checkedFiles": {
+      "data/fdny-f92-questions.json": "cc1b8151bb96a49d221a9b8857c2586596aea1c1738be9b5240658e36eca7b99",
+      "app/fdny-f92-practice-test/page.tsx": "5e261811bf041441cdd29e2cefe4bbbc2e618fa624812259efb219a74c318908"
+    }
+  },
+  {
+    "exam": "fdnyg23",
+    "lang": "en",
+    "path": "/fdny-g23-practice-test",
+    "reviewed": "2026-12-26",
+    "effective": "",
+    "source": "https://www.nyc.gov/assets/fdny/downloads/pdf/business/cof-g23-noe-study-materials.pdf#page=4",
+    "outcome": "verified unchanged",
+    "checkedFiles": {
+      "data/fdny-g23-questions.json": "1fd5f653c7b7512241807482cbe7037c8cd15067579d64aee250073bf61ab5dc",
+      "app/fdny-g23-practice-test/page.tsx": "fc33316824ece868b703038695bff696dea5cd2050ac298438a9656fda642b3a"
+    }
+  },
+  {
+    "exam": "fdnys78",
+    "lang": "en",
+    "path": "/fdny-s78-practice-test",
+    "reviewed": "2026-12-26",
+    "effective": "",
+    "source": "https://www.nyc.gov/assets/fdny/downloads/pdf/business/cof-f78-s78-noe-study-materials.pdf#page=4",
+    "outcome": "verified unchanged",
+    "checkedFiles": {
+      "data/fdny-s78-questions.json": "2cf2e20ca343aabc7029d2535421cbf0aac41de38a45c2dc1c684d9515498940",
+      "app/fdny-s78-practice-test/page.tsx": "a8fa34d3bb370caaec283b1b38a11eee4e2785e41c6c42eff5724cbce18b1da4"
+    }
+  },
+  {
+    "exam": "hkdrive",
+    "lang": "en",
+    "path": "/hong-kong-driving-theory-test",
+    "reviewed": "2026-12-26",
+    "effective": "",
+    "source": "https://www.td.gov.hk/en/public_services/licences_and_permits/driving_test/driving_test_of_noncommercial_vehicles/part_a_written_test/index_t.html",
+    "outcome": "verified unchanged",
+    "checkedFiles": {
+      "data/hong-kong-driving-questions.json": "154c29eb255291aed888f35171ba5d665ab99229d8d08ce4e36a3e2348fda30e",
+      "app/hong-kong-driving-theory-test/page.tsx": "d8a02a5426e627e28412a456865c753a0ef6b9b34d41825311f0adf2efa8540b"
+    }
+  },
+  {
+    "exam": "hkiiqe1",
+    "lang": "en",
+    "path": "/iiqe-paper-1-practice-test",
+    "reviewed": "2026-12-26",
+    "effective": "",
+    "source": "https://www.peak.edu.hk/exam/en/doc/IIQE_handbook_English_202609.pdf#page=2",
+    "outcome": "verified unchanged",
+    "checkedFiles": {
+      "data/hkiiqe1-questions.json": "de3c112f20979ce07cf0928fd8a42ea57df529d6c5dcb7bb42b07e8e2c589b20",
+      "app/iiqe-paper-1-practice-test/page.tsx": "d07a0858ca178ed8425169b137e69bc62d8b603e6ebeacd6fb9f265abab8b67e"
+    }
+  },
+  {
+    "exam": "hspacis",
+    "lang": "en",
+    "path": "/cis-instrument-specialist-practice-test",
+    "reviewed": "2026-12-26",
+    "effective": "",
+    "source": "https://myhspa.org/wp-content/uploads/2023/05/IAHCSMM-Certification-Handbook.pdf#page=8",
+    "outcome": "verified unchanged",
+    "checkedFiles": {
+      "data/hspa-cis-questions.json": "1447e383baa22419448c215db78f294aa610dc95d1336ed848a8f9709701654e",
+      "app/cis-instrument-specialist-practice-test/page.tsx": "a957e59bbc43162299e22b6869ecf7e9f569feb1f8b069dc1cb32ee3e150a9a0"
+    }
+  },
+  {
+    "exam": "medsurgbc",
+    "lang": "en",
+    "path": "/ancc-medsurg-bc-practice-test",
+    "reviewed": "2026-12-26",
+    "effective": "",
+    "source": "https://www.nursingworld.org/globalassets/certification/exam--04-medsurg-tco_07032025.pdf#page=1",
+    "outcome": "verified unchanged",
+    "checkedFiles": {
+      "data/medsurgbc-questions.json": "46ab25cf5acbc87068dd8e57c769b1e0c53155af451e1b1368cb0342bf88e582",
+      "app/ancc-medsurg-bc-practice-test/page.tsx": "94041395841f56800a1af8d2f0e44bc7bd5dce110c331d6721c933ee5da7108d"
+    }
+  },
+  {
+    "exam": "mtmoto",
+    "lang": "en",
+    "path": "/malta-motorcycle-theory-test",
+    "reviewed": "2026-12-26",
+    "effective": "",
+    "source": "https://www.transport.gov.mt/land/licence/obtaining-your-driving-licence-786",
+    "outcome": "verified unchanged",
+    "checkedFiles": {
+      "data/malta-motorcycle-theory-questions.json": "b89adce54133a4c37d9716c7ca194b5e2a769fa070f41f4603e6cdc0347a9bf2",
+      "app/malta-motorcycle-theory-test/page.tsx": "22a24f62109a8e65616dda135a7fa71fb33b66db86b4e353478f3f92b387c04f"
+    }
+  },
+  {
+    "exam": "mttheory",
+    "lang": "en",
+    "path": "/malta-driving-theory-test",
+    "reviewed": "2026-12-26",
+    "effective": "",
+    "source": "https://www.transport.gov.mt/land/licence/obtaining-your-driving-licence-786",
+    "outcome": "verified unchanged",
+    "checkedFiles": {
+      "data/malta-driving-theory-questions.json": "7a77133bd944b868a45feab17498b8d5b9937b614d07935d539a9f4d783b39b8",
+      "app/malta-driving-theory-test/page.tsx": "68d8dafc2d35069f93aeba867dd504f4aa93b66104c12755f2a2c27c977cb5d5"
+    }
+  },
+  {
+    "exam": "mttaxi",
+    "lang": "en",
+    "path": "/malta-taxi-driver-theory-test",
+    "reviewed": "2026-12-26",
+    "effective": "",
+    "source": "https://www.transport.gov.mt/Land/Professional-Transport-Services/Approved-Training-and-Tests/Taxi-Drivers-821",
+    "outcome": "verified unchanged",
+    "checkedFiles": {
+      "data/malta-taxi-driver-questions.json": "bf10f4efdbb561ec5c8ff1f445c9a2509417bf1c05026a3c0804b7c3b92a147e",
+      "app/malta-taxi-driver-theory-test/page.tsx": "0ce3c953a21c5aa1988ea0d65362fe492230bb03895dbfd372065f779b54b392"
+    }
+  },
+  {
+    "exam": "ncccorigger",
+    "lang": "en",
+    "path": "/nccco-rigger-signalperson-practice-test",
+    "reviewed": "2026-12-26",
+    "effective": "",
+    "source": "https://ccocert.org/en/certifications/rigger/",
+    "outcome": "verified unchanged",
+    "checkedFiles": {
+      "data/nccco-rigger-signalperson-questions.json": "2843691624c4a79e08c13458beaf404aa17de1ea3ee9e8e3e3d4007069c813ea",
+      "app/nccco-rigger-signalperson-practice-test/page.tsx": "64bfc0bd9585ef619ff497135ecc411fe93c0c34422464990093b6bb5ed6d05e"
+    }
+  },
+  {
+    "exam": "nosamfunn",
+    "lang": "nb",
+    "path": "/no/statsborgerproven-samfunnskunnskapsproven",
+    "reviewed": "2026-12-26",
+    "effective": "",
+    "source": "https://prove.hkdir.no/en/social-studies-test/read-about-the-test-social-studies",
+    "outcome": "verified unchanged",
+    "checkedFiles": {
+      "data/no-samfunnskunnskap-questions.json": "dee768b7e31010097990c5256e1d802e80525e8d5c9dbe7bd2d6d4fe8eadcd31",
+      "app/no/statsborgerproven-samfunnskunnskapsproven/page.tsx": "682b3630e3b1dbab71b35f8bd10ed22dc02727c1b7a41a20bab094e866a2b159",
+      "lib/landings/nosamfunn.nb.json": "c31588248dea416d7b70aa35aeecc1b642e71d8113c3ade2e785aa3782a0a8ec"
+    }
+  },
+  {
+    "exam": "pals",
+    "lang": "en",
+    "path": "/pals-practice-test",
+    "reviewed": "2026-12-26",
+    "effective": "",
+    "source": "https://cpr.heart.org/en/-/media/CPR-Files/2025-documents-for-cpr-heart-edits-posting/Courses-Kits/2025-Guidelines-PALS-ILT-FAQ.pdf?sc_lang=en#page=4",
+    "outcome": "verified unchanged",
+    "checkedFiles": {
+      "data/pals-questions.json": "1895a1dd387430efa0f25400b68ed4d3ee48dd512d9aef46f122c1ad00d0e6f5",
+      "app/pals-practice-test/page.tsx": "48ee72ad66f30c266710a2aae038f3af54f2e056988e1273a914c4ee4eea25b0"
+    }
+  },
+  {
+    "exam": "patentbar",
+    "lang": "en",
+    "path": "/patent-bar-practice-test",
+    "reviewed": "2026-12-26",
+    "effective": "",
+    "source": "https://www.uspto.gov/sites/default/files/documents/USPTOHour112025.pdf#page=8",
+    "outcome": "verified unchanged",
+    "checkedFiles": {
+      "data/patent-bar-questions.json": "ad0a3a1219dd43975fc1329fbb4d1bf609de4af9b8c00ada110d388c6afe52b2",
+      "app/patent-bar-practice-test/page.tsx": "a9f7f55c4bffc2f4187d6d31ea91ae1bf95932da7570c4c7f3c1cd1e47eaf47e"
+    }
+  },
+  {
+    "exam": "texescore",
+    "lang": "en",
+    "path": "/texes-core-subjects-ec-6-practice-test",
+    "reviewed": "2026-12-26",
+    "effective": "",
+    "source": "https://www.tx.nesinc.com/Content/StudyGuide/TX_SG_obj_391.htm",
+    "outcome": "verified unchanged",
+    "checkedFiles": {
+      "data/texes-core-subjects-questions.json": "53f8d003ac1f32241de4769273932b800c992172bc74eb147ef36e868d893203",
+      "app/texes-core-subjects-ec-6-practice-test/page.tsx": "feb10cdc1ea49da2b581ec2736a088899faa56035fbd6d311db2e315bda5b739"
+    }
+  },
+  {
+    "exam": "dmv-ia",
+    "lang": "en",
+    "path": "/iowa-dmv-practice-test",
+    "reviewed": "2026-12-26",
+    "effective": "",
+    "source": "https://iowadot.gov/dmv-services/frequently-asked-questions-dmv",
+    "outcome": "verified unchanged",
+    "checkedFiles": {
+      "data/questions.json": "f0197d478a173052ac3522fe1dd235ef3977d0c474e3895656da60973b7d743f",
+      "data/stateLandingData.ts": "2fc0105675eb82c9a26584e1fa77aea5e9ecdb7d9c0eb254db2b50fc68f602c0",
+      "data/states.ts": "369da22d52d33a688e9acd7a033d1efea1019bce283c7198aa95203b97c66a55"
+    }
+  },
+  {
+    "exam": "dmv-id",
+    "lang": "en",
+    "path": "/idaho-dmv-practice-test",
+    "reviewed": "2026-12-26",
+    "effective": "",
+    "source": "https://itd.idaho.gov/wp-content/uploads/2025/03/driver_manual.pdf#page=32",
+    "outcome": "verified unchanged",
+    "checkedFiles": {
+      "data/questions.json": "f0197d478a173052ac3522fe1dd235ef3977d0c474e3895656da60973b7d743f",
+      "data/stateLandingData.ts": "2fc0105675eb82c9a26584e1fa77aea5e9ecdb7d9c0eb254db2b50fc68f602c0",
+      "data/states.ts": "369da22d52d33a688e9acd7a033d1efea1019bce283c7198aa95203b97c66a55"
+    }
+  },
+  {
+    "exam": "dmv-ma",
+    "lang": "en",
+    "path": "/massachusetts-dmv-practice-test",
+    "reviewed": "2026-12-26",
+    "effective": "",
+    "source": "https://www.mass.gov/doc/learners-permit-knowledge-test-faqs/download#page=2",
+    "outcome": "verified unchanged",
+    "checkedFiles": {
+      "data/questions.json": "f0197d478a173052ac3522fe1dd235ef3977d0c474e3895656da60973b7d743f",
+      "data/stateLandingData.ts": "2fc0105675eb82c9a26584e1fa77aea5e9ecdb7d9c0eb254db2b50fc68f602c0",
+      "data/states.ts": "369da22d52d33a688e9acd7a033d1efea1019bce283c7198aa95203b97c66a55"
+    }
+  },
+  {
+    "exam": "dmv-pa",
+    "lang": "en",
+    "path": "/pennsylvania-dmv-practice-test",
+    "reviewed": "2026-12-26",
+    "effective": "",
+    "source": "https://www.pa.gov/content/dam/copapwp-pagov/en/penndot/documents/public/dvspubsforms/bdl/bdl-manuals/pa-drivers-manual-non-commercial/french/pub%2095f.pdf#page=9",
+    "outcome": "verified unchanged",
+    "checkedFiles": {
+      "data/questions.json": "f0197d478a173052ac3522fe1dd235ef3977d0c474e3895656da60973b7d743f",
+      "data/stateLandingData.ts": "2fc0105675eb82c9a26584e1fa77aea5e9ecdb7d9c0eb254db2b50fc68f602c0",
+      "data/states.ts": "369da22d52d33a688e9acd7a033d1efea1019bce283c7198aa95203b97c66a55"
+    }
+  },
+  {
+    "exam": "dmv-ak",
+    "lang": "en",
+    "path": "/alaska-dmv-practice-test",
+    "reviewed": "2026-12-26",
+    "effective": "",
+    "source": "https://dmv.alaska.gov/media/t5ef5vi2/dlman.pdf",
+    "outcome": "verified unchanged",
+    "checkedFiles": {
+      "data/questions.json": "f0197d478a173052ac3522fe1dd235ef3977d0c474e3895656da60973b7d743f",
+      "data/stateLandingData.ts": "2fc0105675eb82c9a26584e1fa77aea5e9ecdb7d9c0eb254db2b50fc68f602c0",
+      "data/states.ts": "369da22d52d33a688e9acd7a033d1efea1019bce283c7198aa95203b97c66a55"
+    }
+  },
+  {
+    "exam": "dmv-dc",
+    "lang": "en",
+    "path": "/district-of-columbia-dmv-practice-test",
+    "reviewed": "2026-12-26",
+    "effective": "",
+    "source": "https://dmv.dc.gov/service/knowledge-tests",
+    "outcome": "verified unchanged",
+    "checkedFiles": {
+      "data/questions.json": "f0197d478a173052ac3522fe1dd235ef3977d0c474e3895656da60973b7d743f",
+      "data/stateLandingData.ts": "2fc0105675eb82c9a26584e1fa77aea5e9ecdb7d9c0eb254db2b50fc68f602c0",
+      "data/states.ts": "369da22d52d33a688e9acd7a033d1efea1019bce283c7198aa95203b97c66a55"
+    }
+  },
+  {
+    "exam": "dmv-ky",
+    "lang": "en",
+    "path": "/kentucky-dmv-practice-test",
+    "reviewed": "2026-12-26",
+    "effective": "",
+    "source": "https://wp.kentuckystatepolice.ky.gov/wp-content/uploads/2026/07/Kentucky-Driver-Manual_Updated_7-23-26.pdf",
+    "outcome": "verified unchanged",
+    "checkedFiles": {
+      "data/questions.json": "f0197d478a173052ac3522fe1dd235ef3977d0c474e3895656da60973b7d743f",
+      "data/stateLandingData.ts": "2fc0105675eb82c9a26584e1fa77aea5e9ecdb7d9c0eb254db2b50fc68f602c0",
+      "data/states.ts": "369da22d52d33a688e9acd7a033d1efea1019bce283c7198aa95203b97c66a55"
+    }
+  },
+  {
+    "exam": "dmv-la",
+    "lang": "en",
+    "path": "/louisiana-dmv-practice-test",
+    "reviewed": "2026-12-26",
+    "effective": "",
+    "source": "https://expresslane.la.gov/omv/drivers/personal-driver-s-licenses/permits/",
+    "outcome": "verified unchanged",
+    "checkedFiles": {
+      "data/questions.json": "f0197d478a173052ac3522fe1dd235ef3977d0c474e3895656da60973b7d743f",
+      "data/stateLandingData.ts": "2fc0105675eb82c9a26584e1fa77aea5e9ecdb7d9c0eb254db2b50fc68f602c0",
+      "data/states.ts": "369da22d52d33a688e9acd7a033d1efea1019bce283c7198aa95203b97c66a55"
+    }
+  },
+  {
+    "exam": "dmv-nc",
+    "lang": "en",
+    "path": "/north-carolina-dmv-practice-test",
+    "reviewed": "2026-12-26",
+    "effective": "",
+    "source": "https://www.ncdot.gov/dmv/license-id/driver-licenses/new-drivers/Pages/driver-license-tests.aspx",
+    "outcome": "verified unchanged",
+    "checkedFiles": {
+      "data/questions.json": "f0197d478a173052ac3522fe1dd235ef3977d0c474e3895656da60973b7d743f",
+      "data/stateLandingData.ts": "2fc0105675eb82c9a26584e1fa77aea5e9ecdb7d9c0eb254db2b50fc68f602c0",
+      "data/states.ts": "369da22d52d33a688e9acd7a033d1efea1019bce283c7198aa95203b97c66a55"
+    }
+  },
+  {
+    "exam": "dmv-sc",
+    "lang": "en",
+    "path": "/south-carolina-dmv-practice-test",
+    "reviewed": "2026-12-26",
+    "effective": "",
+    "source": "https://dmv.sc.gov/sites/scdmv/files/2026-12/Class%20D%20Driver's%20Manual.pdf",
+    "outcome": "verified unchanged",
+    "checkedFiles": {
+      "data/questions.json": "f0197d478a173052ac3522fe1dd235ef3977d0c474e3895656da60973b7d743f",
+      "data/stateLandingData.ts": "2fc0105675eb82c9a26584e1fa77aea5e9ecdb7d9c0eb254db2b50fc68f602c0",
+      "data/states.ts": "369da22d52d33a688e9acd7a033d1efea1019bce283c7198aa95203b97c66a55"
+    }
+  },
+  {
+    "exam": "dmv-wv",
+    "lang": "en",
+    "path": "/west-virginia-dmv-practice-test",
+    "reviewed": "2026-12-26",
+    "effective": "",
+    "source": "https://dmv.wv.gov/driver-services/drivers/drivers-licensing-handbooks",
+    "outcome": "verified unchanged",
+    "checkedFiles": {
+      "data/questions.json": "f0197d478a173052ac3522fe1dd235ef3977d0c474e3895656da60973b7d743f",
+      "data/stateLandingData.ts": "2fc0105675eb82c9a26584e1fa77aea5e9ecdb7d9c0eb254db2b50fc68f602c0",
+      "data/states.ts": "369da22d52d33a688e9acd7a033d1efea1019bce283c7198aa95203b97c66a55"
+    }
   }
 ]

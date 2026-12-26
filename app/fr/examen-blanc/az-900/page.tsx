@@ -18,11 +18,11 @@ export default async function AzureFrenchLanding() {
   return (
     <div data-theme={exam.id} className="flex-1 bg-white text-gray-900 dark:bg-gray-900 dark:text-gray-50">
       <div className="bg-gradient-to-b from-brand-light to-white dark:to-transparent">
-        <LandingLanguageLink examId={exam.id} lang="fr" />
+        <LandingLanguageLink examId="az900" lang="fr" />
         <div className="mx-auto max-w-4xl px-6 py-12 text-center md:py-20">
           <h1 className="mb-6 text-4xl font-bold tracking-tight md:text-5xl">{exam.name}</h1>
           <ExamLandingHeroClient lang="fr" dashboardHref={dashboardHref} shortName="AZ-900"
-            subtitle="Entraînez-vous en français sur les notions de cloud, les services Azure et la gouvernance. Commencez gratuitement, sans compte."
+            subtitle="Entraînez-vous en français sur les notions de cloud, les services Azure et la gouvernance. Gratuit pour commencer, sans compte."
             shots={{ mobile: "/landing/az900-mobile.png", desktop: "/landing/az900-desktop.png" }}
             tryQuestion={first} tryRich={tryRichNodes(first)}
             first={{ mascot: getTigerAsset(exam.id, 3), topic: exam.domainLabels[first.category], facts: "#exam-facts" }}

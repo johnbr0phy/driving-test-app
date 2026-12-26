@@ -9,6 +9,11 @@ const paths: Record<string, string> = {
   awsaif: "/ko/moui-gosa/aif-c01",
   awsdva: "/ko/moui-gosa/dva-c03",
   ai901: "/ko/moui-gosa/ai-901",
+  pmp: "/ko/moui-gosa/pmp",
+  capm: "/ko/moui-gosa/capm",
+  pmiacp: "/ko/moui-gosa/pmi-acp",
+  snowpro: "/ko/moui-gosa/cof-c03",
+  awssap: "/ko/moui-gosa/sap-c03",
 };
 
 export function koreanV2Path(id: string): string | undefined {

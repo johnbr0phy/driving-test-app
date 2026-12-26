@@ -1,0 +1,103 @@
+{
+  "metaTitle": "Examen blanc Microsoft SC-300 en français",
+  "metaDescription": "Préparez SC-300 avec 200 questions expliquées sur la gestion des identités et des accès. Entraînez-vous par thème ou passez un examen blanc de 50 questions.",
+  "keywords": "Microsoft SC-300, la gestion des identités et des accès, examen blanc",
+  "breadcrumb": {
+    "home": "Accueil",
+    "allTests": "Tous les examens",
+    "current": "Microsoft SC-300"
+  },
+  "h1": "Examen blanc Microsoft SC-300 en français",
+  "subtitle": "Entraînez-vous sur la gestion des identités et des accès. Commencez gratuitement, sans compte.",
+  "facts": {
+    "h2": "Que faut-il savoir pour SC-300 ?",
+    "answer": "Le SC-300 porte sur la gestion des identités et des accès avec Microsoft Entra. Vous devez notamment savoir déléguer des rôles, définir les conditions de connexion et réviser les accès.",
+    "tigertest": "Tigertest propose quatre examens blancs de 50 questions et des séries par thème. Les premiers exercices sont gratuits, les suivants nécessitent Premium.",
+    "rows": [
+      {
+        "label": "Gestion des identités utilisateur",
+        "value": "12 questions sur 50"
+      },
+      {
+        "label": "Authentification et accès",
+        "value": "14 questions sur 50"
+      },
+      {
+        "label": "Identités de charge de travail",
+        "value": "12 questions sur 50"
+      },
+      {
+        "label": "Gouvernance des identités",
+        "value": "12 questions sur 50"
+      }
+    ],
+    "footnote": "Cette répartition concerne les examens blancs de Tigertest. Le nombre de bonnes réponses ne donne pas le score officiel de Microsoft.",
+    "source": {
+      "name": "Microsoft Learn · SC-300",
+      "url": "https://learn.microsoft.com/en-us/credentials/certifications/identity-and-access-administrator/"
+    }
+  },
+  "howItWorks": {
+    "h2": "Comment utiliser les exercices",
+    "cards": [
+      {
+        "h3": "Révisez un thème",
+        "p": "Commencez par les identités utilisateur, puis essayez un examen blanc."
+      },
+      {
+        "h3": "Passez un examen blanc",
+        "p": "Répondez aux 50 questions, puis repérez les thèmes qui vous ont coûté des points."
+      },
+      {
+        "h3": "Reprenez vos erreurs",
+        "p": "Relisez les scénarios manqués et expliquez pourquoi votre premier choix ne convient pas."
+      }
+    ]
+  },
+  "topics": {
+    "h2": "Thèmes de révision",
+    "p": "Chaque examen blanc combine les thèmes suivants.",
+    "items": [
+      "Gestion des identités utilisateur",
+      "Authentification et accès",
+      "Identités de charge de travail",
+      "Gouvernance des identités"
+    ]
+  },
+  "howToPass": {
+    "h2": "Comment départager les réponses",
+    "steps": [
+      {
+        "h3": "Délimitez le périmètre",
+        "p": "Pour déléguer la gestion d’une agence, identifiez les utilisateurs que doit contenir son unité administrative."
+      },
+      {
+        "h3": "Repérez qui se connecte",
+        "p": "Une tâche sans utilisateur connecté a besoin d’autorisations d’application. En mode délégué, les droits de l’utilisateur limitent l’accès."
+      },
+      {
+        "h3": "Vérifiez l’origine de l’accès",
+        "p": "Après une révision, vérifiez si l’accès vient d’une attribution directe ou d’un groupe imbriqué. Retirer un accès direct ne modifie pas le sous-groupe."
+      }
+    ]
+  },
+  "faqTitle": "Questions fréquentes",
+  "faqs": [
+    {
+      "q": "La révision d’un groupe parent retire-t-elle les membres d’un sous-groupe ?",
+      "a": "Non. Les décisions appliquées au groupe parent ne modifient pas les appartenances au sous-groupe."
+    },
+    {
+      "q": "Comment distinguer éligibilité et activation dans PIM ?",
+      "a": "Une personne éligible doit activer le rôle avant de pouvoir en utiliser les privilèges. Une attribution active les confère déjà."
+    },
+    {
+      "q": "Puis-je changer la langue du test ?",
+      "a": "Oui. Dans les réglages de ce test, choisissez le français, l’anglais ou l’espagnol. Le pays et la langue du site restent inchangés."
+    }
+  ],
+  "finalCta": {
+    "h2": "Essayez un examen blanc en français",
+    "p": "Répondez à 50 questions, puis consultez vos résultats."
+  }
+}

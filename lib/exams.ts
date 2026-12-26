@@ -25,6 +25,7 @@ import { withoutHiddenSpanish } from "./hiddenSpanish";
 import type { Language, TestLanguage } from "@/i18n";
 import cdlEs from "./examTranslations/cdl.es.json";
 import dp700Es from "./examTranslations/dp700.es.json";
+import sc300Fr from "./examTranslations/sc300.fr.json";
 import sc300Es from "./examTranslations/sc300.es.json";
 import md102Es from "./examTranslations/md102.es.json";
 import txmassageEs from "./examTranslations/txmassage.es.json";
@@ -26922,8 +26923,9 @@ const sc300: ExamConfig = {
   id: "sc300",
   translations: {
     es: examTranslation(sc300Es),
+    fr: examTranslation(sc300Fr),
   },
-  review: { es: "machine" },
+  review: { es: "machine", fr: "machine" },
   stateCode: "SC300",
   idBase: 2601600,
   slug: "/microsoft-sc-300",

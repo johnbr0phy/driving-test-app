@@ -161,7 +161,7 @@ test('an expired credential never reuses Premium and a fresh token recovers', as
 
 test('Chinese V2 requests cannot reuse a paid or English revision for guest practice', async () => {
   const { v2BankRequest } = require('../lib/fetchQuestionBank.ts');
-  for (const id of ['az900', 'sc900', 'awsaif', 'awssap', 'ai901', 'capm', 'pmiacp', 'pmp', 'cism', 'itil', 'aws']) {
+  for (const id of ['az900', 'sc900', 'awsaif', 'awssap', 'ai901', 'capm', 'pmiacp', 'pmp', 'cism', 'itil', 'prince2', 'aws']) {
     const request = v2BankRequest(id, 'zh');
     const original = await read(v2BankRequest(id, 'en'));
     const paid = await read(request, { authorization: 'Bearer valid' });

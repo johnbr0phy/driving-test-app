@@ -247,6 +247,7 @@ for (const [examId, language, expectedPath, landing] of [
   ["pmp", "zh", "/zh/moni-kaoshi/pmp", require("../app/zh/moni-kaoshi/pmp/page.tsx")],
   ["cism", "zh", "/zh/moni-kaoshi/cism", require("../app/zh/moni-kaoshi/cism/page.tsx")],
   ["itil", "zh", "/zh/moni-kaoshi/itil-4-foundation", require("../app/zh/moni-kaoshi/itil-4-foundation/page.tsx")],
+  ["prince2", "zh", "/zh/moni-kaoshi/prince2-7-foundation", require("../app/zh/moni-kaoshi/prince2-7-foundation/page.tsx")],
   ["aws", "zh", "/zh/moni-kaoshi/aws-cloud-practitioner", require("../app/zh/moni-kaoshi/aws-cloud-practitioner/page.tsx")],
   ["sc900", "zh", "/zh/moni-kaoshi/sc-900", require("../app/zh/moni-kaoshi/sc-900/page.tsx")],
 ]) test(`the ${examId} ${language} landing starts localized practice and uses only free questions`, async () => {

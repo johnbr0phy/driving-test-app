@@ -10,6 +10,7 @@ const paths: Record<string, string> = {
   pmp: "/zh/moni-kaoshi/pmp",
   cism: "/zh/moni-kaoshi/cism",
   itil: "/zh/moni-kaoshi/itil-4-foundation",
+  prince2: "/zh/moni-kaoshi/prince2-7-foundation",
   aws: "/zh/moni-kaoshi/aws-cloud-practitioner",
   sc900: "/zh/moni-kaoshi/sc-900",
 };

@@ -13,6 +13,7 @@ const providers = {
   capm: "PMI", pmp: "PMI", pmiacp: "PMI",
   cism: "ISACA",
   itil: "PeopleCert",
+  prince2: "PeopleCert",
 } as const;
 
 // Each of these banks keeps its second mock out of drills and reserves it for Premium.

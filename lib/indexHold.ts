@@ -71,6 +71,7 @@ export const HELD_FROM_INDEX: readonly string[] = [
   "/zh/moni-kaoshi/pmp",
   "/zh/moni-kaoshi/cism",
   "/zh/moni-kaoshi/itil-4-foundation",
+  "/zh/moni-kaoshi/prince2-7-foundation",
   "/zh/moni-kaoshi/aws-cloud-practitioner",
   "/zh/moni-kaoshi/sc-900",
   "/jp/az-900",

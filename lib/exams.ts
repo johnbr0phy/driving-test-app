@@ -139,6 +139,7 @@ import cambKo from "./examTranslations/camb.ko.json";
 import caabKo from "./examTranslations/caab.ko.json";
 import wset3Es from "./examTranslations/wset3.es.json";
 import nscacscsEs from "./examTranslations/nscacscs.es.json";
+import cia1De from "./examTranslations/cia1.de.json";
 import cia1Es from "./examTranslations/cia1.es.json";
 import genaileaderEs from "./examTranslations/genaileader.es.json";
 import nzroadAr from "./examTranslations/nzroad.ar.json";
@@ -167,6 +168,8 @@ import cabcFr from "./examTranslations/cabc.fr.json";
 import caabFr from "./examTranslations/caab.fr.json";
 import caabEs from "./examTranslations/caab.es.json";
 import cambFr from "./examTranslations/camb.fr.json";
+import caabDe from "./examTranslations/caab.de.json";
+import cambDe from "./examTranslations/camb.de.json";
 import cambEs from "./examTranslations/camb.es.json";
 import aunswAr from "./examTranslations/aunsw.ar.json";
 import aunswEs from "./examTranslations/aunsw.es.json";
@@ -2821,11 +2824,12 @@ const auwa: ExamConfig = {
 const camb: ExamConfig = {
   id: "camb",
   translations: {
+    de: examTranslation(cambDe),
     es: examTranslation(cambEs),
     fr: examTranslation(cambFr),
     ko: examTranslation(cambKo),
   },
-  review: { es: "machine", fr: "machine", ko: "machine" },
+  review: { de: "machine", es: "machine", fr: "machine", ko: "machine" },
   stateCode: "CAMB",
   idBase: 6600,
   slug: "/manitoba-class-5",
@@ -2959,12 +2963,13 @@ const caon: ExamConfig = {
 const caab: ExamConfig = {
   id: "caab",
   translations: {
+    de: examTranslation(caabDe),
     es: examTranslation(caabEs),
     fr: examTranslation(caabFr),
     ar: examTranslation(caabAr),
     ko: examTranslation(caabKo),
   },
-  review: { ar: "machine", es: "machine", fr: "machine", ko: "machine" },
+  review: { de: "machine", ar: "machine", es: "machine", fr: "machine", ko: "machine" },
   stateCode: "CAAB",
   idBase: 6400,
   slug: "/alberta-class-7",
@@ -13036,10 +13041,11 @@ const caribo: ExamConfig = {
 const cia1: ExamConfig = {
   id: "cia1",
   translations: {
+    de: examTranslation(cia1De),
     es: examTranslation(cia1Es),
     zh: examTranslation(cia1Zh),
   },
-  review: { es: "machine", zh: "machine" },
+  review: { de: "machine", es: "machine", zh: "machine" },
   stateCode: "CIA1",
   idBase: 58800,
   slug: "/cia-part-1",

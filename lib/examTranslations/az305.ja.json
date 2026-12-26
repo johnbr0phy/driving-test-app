@@ -1,0 +1,57 @@
+{
+  "landingPath": "/jp/az-305",
+  "name": "Microsoft AZ-305 日本語模擬試験",
+  "shortName": "Microsoft AZ-305",
+  "examLabel": "AZ-305 試験",
+  "fullName": "Microsoft AZ-305 試験（Microsoft Azure インフラストラクチャ ソリューションの設計）",
+  "trainingSets": {
+    "1": {
+      "name": "ID、ガバナンス、監視",
+      "weightLabel": "50問中14問"
+    },
+    "2": {
+      "name": "データのストレージと統合",
+      "weightLabel": "50問中11問"
+    },
+    "3": {
+      "name": "事業継続性",
+      "weightLabel": "50問中9問"
+    },
+    "4": {
+      "name": "コンピューティングとアプリ設計",
+      "weightLabel": "50問中9問"
+    },
+    "5": {
+      "name": "ネットワークと移行",
+      "weightLabel": "50問中7問"
+    }
+  },
+  "categoryLabels": {
+    "az305Identity": "認証と認可",
+    "az305Governance": "ガバナンス",
+    "az305Monitor": "ログ記録と監視",
+    "az305Relational": "リレーショナル データ",
+    "az305NonRelational": "半構造化データと非構造化データ",
+    "az305Integration": "データ統合と分析",
+    "az305Backup": "バックアップとディザスター リカバリー",
+    "az305HighAvail": "高可用性",
+    "az305Compute": "コンピューティング ソリューション",
+    "az305AppArch": "アプリケーション アーキテクチャ",
+    "az305Migration": "移行",
+    "az305Network": "ネットワーク ソリューション"
+  },
+  "copy": {
+    "guestPrompt": "してAZ-305の進捗を保存し、間違えた問題をすべて記録しましょう。",
+    "trainingHeading": "分野別練習",
+    "trainingSub": "AZ-305学習ガイドの4つのスキル領域に沿った5セットです。ハイブリッド サインイン、管理グループ、Log Analyticsから、Azure SQLのサービス レベル、Cosmos DBの整合性、バックアップ、フェールオーバー グループ、Functionsのプラン、メッセージング、Front Door、ExpressRouteまで扱います。間違えた問題は習得するまで繰り返し出題されます。",
+    "testsHeading": "模擬試験（AZ-305の分野別配分に沿った設計問題各50問、目標正答率70%）",
+    "heroSubs": [
+      "練習は5セット、模擬試験は4回分です。まずは「ID、ガバナンス、監視」から始めましょう。",
+      "各スキル領域を習得したら、模擬試験で力を試しましょう。",
+      "どのスキル領域も模擬試験に出ます。この調子で練習を続けましょう。",
+      "間違えた問題を復習し、目標に届かなかった模擬試験に再挑戦しましょう。",
+      "すべて完了しました。AZ-305の受験を予約しましょう。"
+    ],
+    "sourceLine": "MicrosoftのAZ-305学習ガイド、Microsoft Learnのトレーニング、Azure Architecture Centerの指針に基づくTigertest独自の問題です。Azureのサービス レベル、制限、SLAは変わる場合があるため、最新の資料をご確認ください。"
+  }
+}

@@ -1,0 +1,36 @@
+{
+  "landingPath": "/jp/pl-300",
+  "name": "Microsoft PL-300 日本語模擬試験",
+  "shortName": "Microsoft PL-300",
+  "examLabel": "PL-300 試験",
+  "fullName": "Microsoft PL-300 試験（Microsoft Power BI データ アナリスト）",
+  "trainingSets": {
+    "1": { "name": "データの準備", "weightLabel": "50問中14問" },
+    "2": { "name": "データのモデル化とDAX", "weightLabel": "50問中14問" },
+    "3": { "name": "レポートとデータの可視化", "weightLabel": "50問中14問" },
+    "4": { "name": "Power BIの管理とセキュリティ", "weightLabel": "50問中8問" }
+  },
+  "categoryLabels": {
+    "pl300Prepare": "データの取得、プロファイリング、クリーニング",
+    "pl300Transform": "データの変換と読み込み",
+    "pl300Model": "データモデルの設計とパフォーマンス",
+    "pl300Dax": "DAXによる計算",
+    "pl300Reports": "レポート、ビジュアル、分析",
+    "pl300Storytelling": "使いやすく、伝わりやすいレポートの作成",
+    "pl300Manage": "ワークスペース、更新、セキュリティ"
+  },
+  "copy": {
+    "guestPrompt": "してPL-300の進捗を保存し、間違えた問題を復習しましょう。",
+    "trainingHeading": "分野別練習",
+    "trainingSub": "PL-300の4分野を練習できます。Power Query、ストレージモード、クエリフォールディングから、リレーションシップ、DAX、レポート設計、AIビジュアル、ワークスペース、更新、行レベルのセキュリティまで扱います。間違えた問題は習得するまで繰り返し出題されます。",
+    "testsHeading": "模擬試験（各50問、目標正答率70%）",
+    "heroSubs": [
+      "練習は4セット、模擬試験は4回分です。まずは「データの準備」から始めましょう。",
+      "各分野を習得したら、模擬試験で力を試しましょう。",
+      "どの分野も模擬試験に出ます。この調子で練習を続けましょう。",
+      "間違えた問題を復習し、目標に届かなかった模擬試験に再挑戦しましょう。",
+      "すべて完了しました。PL-300の受験を予約しましょう。"
+    ],
+    "sourceLine": "MicrosoftのPL-300学習ガイドとMicrosoft Learnの資料に基づくTigertest独自の問題です。Power BIの機能や制限は変わる場合があるため、最新の資料をご確認ください。"
+  }
+}

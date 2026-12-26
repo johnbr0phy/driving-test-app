@@ -18,6 +18,10 @@ const paths: Record<string, string> = {
   pmp: "/jp/pmp",
   capm: "/jp/capm",
   snowpro: "/jp/snowpro-core",
+  psm: "/jp/psm-1",
+  pspo: "/jp/pspo-1",
+  fmgadmin: "/jp/fortimanager-administrator",
+  prince2: "/jp/prince2-foundation",
 };
 
 export function japaneseV2Path(id: string): string | undefined {

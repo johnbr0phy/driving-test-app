@@ -6,7 +6,7 @@ import { isHeld } from "./indexHold";
 
 type Review = {
   exam: string; lang: string; path: string; reviewed: string; effective: string;
-  source: string; outcome: string; repair?: string; checkedFiles: Record<string, string>;
+  source: string; outcome: string; repair?: string; checkedFiles: Partial<Record<string, string>>;
 };
 
 export function practiceReviews(rows: Review[] = reviews) {

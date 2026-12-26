@@ -1,0 +1,51 @@
+{
+  "landingPath": "/ko/moui-gosa/ai-200",
+  "locale": "ko-KR",
+  "name": "Microsoft AI-200 한국어 모의고사",
+  "shortName": "Microsoft AI-200",
+  "examLabel": "AI-200 시험",
+  "fullName": "Microsoft AI-200 Azure AI 클라우드 개발자",
+  "trainingSets": {
+    "1": {
+      "name": "컨테이너, ACR, Container Apps와 AKS",
+      "weightLabel": "50문항 중 12문항"
+    },
+    "2": {
+      "name": "Cosmos DB, PostgreSQL과 Redis",
+      "weightLabel": "50문항 중 14문항"
+    },
+    "3": {
+      "name": "메시징과 Azure Functions",
+      "weightLabel": "50문항 중 12문항"
+    },
+    "4": {
+      "name": "보안, 구성과 모니터링",
+      "weightLabel": "50문항 중 12문항"
+    }
+  },
+  "categoryLabels": {
+    "ai200Registry": "컨테이너 레지스트리와 App Service",
+    "ai200Orchestration": "Container Apps와 AKS",
+    "ai200Cosmos": "NoSQL용 Cosmos DB",
+    "ai200Postgres": "PostgreSQL과 pgvector",
+    "ai200Redis": "Azure Managed Redis",
+    "ai200Messaging": "Service Bus와 Event Grid",
+    "ai200Functions": "Azure Functions",
+    "ai200Secure": "Key Vault와 App Configuration",
+    "ai200Monitor": "OpenTelemetry와 KQL"
+  },
+  "copy": {
+    "guestPrompt": "진행 상황을 저장하고 틀린 문제를 복습하려면",
+    "trainingHeading": "영역별 연습",
+    "trainingSub": "연습 세트를 선택하고 문제를 풀 때마다 해설을 읽어 보세요.",
+    "testsHeading": "모의고사 · 회당 50문항",
+    "heroSubs": [
+      "Container Apps에서 새 이미지를 배포하면 새 수정 버전이 만들어집니다. 수신 설정은 기존 수정 버전에도 적용됩니다.",
+      "IVFFlat은 학습에 데이터가 필요합니다. HNSW는 빈 테이블에도 만들 수 있습니다.",
+      "모의고사 50문항을 풀어 보세요.",
+      "Service Bus에서 메시지를 일시적으로 잠그는 방식과 수신자에게 보내자마자 삭제하는 방식을 구분하세요.",
+      "모든 영역과 모의고사를 마쳤습니다. 결과를 확인하세요."
+    ],
+    "sourceLine": "Tigertest가 직접 만든 AI-200 연습 문제입니다. 성적은 맞힌 문항 수로 표시됩니다."
+  }
+}

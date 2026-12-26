@@ -58,6 +58,7 @@ import pl300Es from "./examTranslations/pl300.es.json";
 import nosamfunnEs from "./examTranslations/nosamfunn.es.json";
 import ncleEs from "./examTranslations/ncle.es.json";
 import aboEs from "./examTranslations/abo.es.json";
+import ai200Ko from "./examTranslations/ai200.ko.json";
 import ai200Fr from "./examTranslations/ai200.fr.json";
 import ai200Ja from "./examTranslations/ai200.ja.json";
 import ai200Es from "./examTranslations/ai200.es.json";
@@ -16141,8 +16142,9 @@ const ai200: ExamConfig = {
     es: examTranslation(ai200Es),
     fr: examTranslation(ai200Fr),
     ja: examTranslation(ai200Ja),
+    ko: examTranslation(ai200Ko),
   },
-  review: { es: "machine", fr: "machine", ja: "machine" },
+  review: { es: "machine", fr: "machine", ja: "machine", ko: "machine" },
   stateCode: "AI200",
   idBase: 64000,
   slug: "/ai-200",

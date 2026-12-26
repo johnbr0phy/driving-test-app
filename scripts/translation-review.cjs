@@ -96,7 +96,8 @@ function packetFromBanks(pair, base, translated, translatedIds, stimuli = {}, tr
   };
 }
 
-function bankInputs(pair, { allowHidden = false } = {}) {
+let esmRegistered = false;
+async function bankInputs(pair, { allowHidden = false } = {}) {
   require("tsx/cjs");
   if (pair.engine === "v1") {
     const { getExamQuestions, getTranslatedExamQuestions } = require("../lib/examData.ts");
@@ -107,25 +108,20 @@ function bankInputs(pair, { allowHidden = false } = {}) {
     const exam = ALL_EXAMS.find(exam => exam.id === pair.exam);
     return [pair, base, translated, new Set(base.map(q => q.questionId)), {}, {}, allowHidden ? exam.translations?.[pair.language] : exam.translations[pair.language]];
   }
+  if (!esmRegistered) { require("tsx/esm/api").register(); esmRegistered = true; }
   const { getBank } = require("../lib/v2/bank.ts");
-  const { spanishBank } = require("../lib/v2/spanishBank.ts");
-  // This is the exact full-bank overlay used by getV2BankForAccess. A future
-  // language must adapt this gate to its actual loader rather than approve a
-  // base-language fallback. Loading the bank directly avoids Next.js-only
-  // extensionless dynamic imports in the standalone Node CLI.
-  assert.equal(pair.language, "es", `${key(pair)}: unsupported V2 translation loader; extend review gate with it`);
+  const { loadTranslation } = require("../lib/v2/loadTranslation.ts");
+  const { EXAMS_V2 } = require("../lib/v2/registry.ts");
+  const config = EXAMS_V2.find(item => item.id === pair.exam);
   require(join(ROOT, "lib/v2/banks", pair.exam + ".ts"));
-  const overlay = readJson(join(ROOT, "data", "v2-es", pair.exam + ".json"));
-  const copy = readJson(join(ROOT, "lib/v2/spanishCopy.json"))[pair.exam];
-  assert.ok(copy, `${key(pair)}: missing exam copy`);
   const base = getBank(pair.exam);
-  const localized = spanishBank(pair.exam, base, overlay);
+  const { localized, overlay, copy } = await loadTranslation(config, base, pair.language);
   return [pair, base.questions, localized.questions,
     new Set(Object.keys(overlay.questions)), base.stimuli, localized.stimuli, copy];
 }
 
 async function packet(pair) {
-  return packetFromBanks(...bankInputs(pair));
+  return packetFromBanks(...await bankInputs(pair));
 }
 
 function verifyRecord(record, report, previousRecord) {

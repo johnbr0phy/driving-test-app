@@ -86,6 +86,7 @@ export interface QuestionBank {
   stimuli: Record<string, Stimulus>;
   /** Only for a full Spanish version, separate from bilingual drill hints. */
   spanishCopy?: SpanishV2Copy;
+  localizedCopy?: { language: Language; copy: SpanishV2Copy };
   translations?: Partial<Record<StudyLanguage, TranslationMap>>;
   /** Set by the browser loader from the server's decision for this request. */
   fullAccess?: boolean;

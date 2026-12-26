@@ -5,7 +5,7 @@ import { usePathname } from "next/navigation";
 import { QuestionProgress } from "@/components/QuestionProgress";
 import { useHydration } from "@/hooks/useHydration";
 import { useGuidedSpanish } from "@/hooks/useStudyTranslation";
-import { v2Language } from "@/lib/v2/languages";
+import { v2Language, v2Languages } from "@/lib/v2/languages";
 import { sessionKey } from "@/lib/v2/session";
 import { studyLanguages } from "@/lib/v2/studyTranslations";
 import { V2UiProvider } from "@/lib/v2/ui";
@@ -20,7 +20,7 @@ export function V2Language({ examId, children }: { examId: string; children: Rea
   const saved = useStore(s => s.testLanguages?.[examId]);
   const setLanguage = useStore(s => s.setTestLanguage);
   const requested = hydrated ? new URLSearchParams(window.location.search).get("lang") : null;
-  const choice = requested === "en" || requested === "es" ? requested : null;
+  const choice = v2Languages({ id: examId }).find(lang => lang === requested);
 
   // Consume only the language. Keep drill level, checkout and other parameters.
   useEffect(() => {

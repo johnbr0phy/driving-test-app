@@ -1,5 +1,6 @@
 // Server only. Overlay visible text on the bank *after* access filtering.
 // Keep original option positions, answer keys, skill filters and score rules.
+import type { Language } from "@/i18n";
 import type { QuestionBank, QuestionV2, Stimulus } from "./types";
 
 type QuestionText = Pick<QuestionV2,
@@ -12,12 +13,12 @@ export interface SpanishV2Bank {
 }
 
 function checkedText(value: string | undefined, id: string): string {
-  if (typeof value !== "string" || !value.trim()) throw new Error("Missing Spanish text for " + id);
+  if (typeof value !== "string" || !value.trim()) throw new Error("Missing translated text for " + id);
   return value;
 }
 
 function checkedList<T>(items: T[] | undefined, count: number, id: string): T[] {
-  if (!Array.isArray(items) || items.length !== count) throw new Error("Mismatched Spanish choices for " + id);
+  if (!Array.isArray(items) || items.length !== count) throw new Error("Mismatched translated choices for " + id);
   return items;
 }
 
@@ -49,12 +50,16 @@ function translateQuestion(source: QuestionV2, es: QuestionText): QuestionV2 {
 }
 
 export function spanishBank(examId: string, bank: QuestionBank, es: SpanishV2Bank): QuestionBank {
+  return translatedBank(examId, bank, es, "es");
+}
+
+export function translatedBank(examId: string, bank: QuestionBank, es: SpanishV2Bank, language: Language): QuestionBank {
   const englishPassages = new Set<string>();
   const questions = bank.questions.map(q => {
     if (q.redacted) return q;
     // MAP Growth offers Reading and Math in Spanish, but Language Usage
     // assesses English grammar and editing, including its shared passages.
-    if (examId === "mapgrowth" && q.section === "language") {
+    if (language === "es" && examId === "mapgrowth" && q.section === "language") {
       if (q.stimulusId) englishPassages.add(q.stimulusId);
       return q;
     }

@@ -60,12 +60,14 @@ import pl300Es from "./examTranslations/pl300.es.json";
 import nosamfunnEs from "./examTranslations/nosamfunn.es.json";
 import ncleEs from "./examTranslations/ncle.es.json";
 import aboEs from "./examTranslations/abo.es.json";
+import awsdeaZh from "./examTranslations/awsdea.zh.json";
 import ai200Zh from "./examTranslations/ai200.zh.json";
 import ai200Fr from "./examTranslations/ai200.fr.json";
 import ai200Ja from "./examTranslations/ai200.ja.json";
 import ai200Es from "./examTranslations/ai200.es.json";
 import wset3Es from "./examTranslations/wset3.es.json";
 import nscacscsEs from "./examTranslations/nscacscs.es.json";
+import cia1Zh from "./examTranslations/cia1.zh.json";
 import cia1Es from "./examTranslations/cia1.es.json";
 import genaileaderEs from "./examTranslations/genaileader.es.json";
 import nyctlcEs from "./examTranslations/nyctlc.es.json";
@@ -12933,8 +12935,9 @@ const cia1: ExamConfig = {
   id: "cia1",
   translations: {
     es: examTranslation(cia1Es),
+    zh: examTranslation(cia1Zh),
   },
-  review: { es: "machine" },
+  review: { es: "machine", zh: "machine" },
   stateCode: "CIA1",
   idBase: 58800,
   slug: "/cia-part-1",
@@ -19943,6 +19946,8 @@ const auhr: ExamConfig = {
 
 const awsdea: ExamConfig = {
   id: "awsdea",
+  translations: { zh: examTranslation(awsdeaZh) },
+  review: { zh: "machine" },
   stateCode: "AWSDEA",
   idBase: 68600,
   slug: "/aws-data-engineer",

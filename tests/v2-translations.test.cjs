@@ -80,7 +80,7 @@ test("Simplified Chinese practice retains progress, grading and access when retu
   const { createSession, scoreSession } = require("../lib/v2/session.ts");
   const { drillQuestions } = require("../lib/v2/training.ts");
   const index = bank => new Map(bank.questions.map(q => [q.id, q]));
-  for (const id of ["az900", "sc900", "awsaif", "awssap", "ai901", "capm", "pmiacp", "pmp", "cism", "aws"]) {
+  for (const id of ["az900", "sc900", "awsaif", "awssap", "ai901", "capm", "pmiacp", "pmp", "cism", "itil", "aws"]) {
     const exam = getExamV2(id);
     for (const paid of [false, true]) {
       const bank = await getV2BankForAccess(exam, paid, "zh");

@@ -1,0 +1,1602 @@
+{
+  "DEA-ING-001": {
+    "question": "Kinesis 数据流的保留期最长能设为多久？",
+    "optionA": "365 天",
+    "optionB": "35 天",
+    "optionC": "90 天",
+    "optionD": "180 天",
+    "explanation": "Kinesis 数据流默认保留记录 24 小时，最多可延长至 365 天（8,760 小时）。"
+  },
+  "DEA-ING-002": {
+    "question": "生产者每秒写入 3,000 条记录，每条 200 字节。至少需要多少个预置的 Kinesis 分片？",
+    "optionA": "1 个分片",
+    "optionB": "3 个分片",
+    "optionC": "2 个分片",
+    "optionD": "6 个分片",
+    "explanation": "每个预置分片每秒最多接收 1,000 条记录，因此 3,000 条记录需要 3 个分片。数据量每秒仅为 0.6 MB，所以每秒 1 MB 的上限在这里不起决定作用。"
+  },
+  "DEA-ING-003": {
+    "question": "Kinesis 每个预置分片的写入上限是多少？",
+    "optionA": "每秒 2 MB 或 2,000 条记录",
+    "optionB": "每秒 1 MB 或 500 条记录",
+    "optionC": "每秒 1 MB 或 1,000 条记录",
+    "optionD": "每秒 5 MB 或 5,000 条记录",
+    "explanation": "每个预置分片每秒最多写入 1 MB 或 1,000 条记录。2 MB 是每个分片的共享读取上限。"
+  },
+  "DEA-ING-004": {
+    "question": "三个使用者以共享吞吐量模式读取同一 Kinesis 分片。合计可获得多少读取吞吐量？",
+    "optionA": "1 MB/秒",
+    "optionB": "6 MB/秒",
+    "optionC": "4 MB/秒",
+    "optionD": "2 MB/秒",
+    "explanation": "读取同一分片的使用者共享每秒最多 2 MB 的吞吐量。使用增强型扇出时，每个使用者才有独享的每秒 2 MB 吞吐量。"
+  },
+  "DEA-ING-005": {
+    "question": "对于同一个 Kinesis 分片，共享吞吐量的使用者每秒能调用多少次 GetRecords？",
+    "optionA": "合计 5 次",
+    "optionB": "每个使用者 5 次",
+    "optionC": "合计 10 次",
+    "optionD": "合计 1,000 次",
+    "explanation": "共享某分片吞吐量的使用者每秒合计最多调用 5 次 GetRecords，因此每增加一个使用者，其他使用者可用的调用次数就会减少。"
+  },
+  "DEA-ING-006": {
+    "question": "向采用预置模式的 Kinesis 流添加第四个使用者后，其他三个使用者的读取速度下降。哪项功能可避免这种情况？",
+    "optionA": "按需容量模式",
+    "optionB": "增强型扇出",
+    "optionC": "提高并行化因子",
+    "optionD": "延长数据保留期",
+    "explanation": "增强型扇出让每个已注册的使用者与每个分片建立独立的连接，因此新增使用者不会减少其他使用者的读取吞吐量。"
+  },
+  "DEA-ING-007": {
+    "question": "一个采用预置模式的 Kinesis 流能注册多少个增强型扇出使用者？",
+    "optionA": "最多 5",
+    "optionB": "最多 10",
+    "optionC": "最多 20",
+    "optionD": "最多 100",
+    "explanation": "预置模式或标准模式的 Kinesis 流最多可注册 20 个增强型扇出使用者。"
+  },
+  "DEA-ING-008": {
+    "question": "调用一次 PutRecords 最多能向 Kinesis 流写入多少条记录？",
+    "optionA": "100 条记录",
+    "optionB": "1,000 条记录",
+    "optionC": "10,000 条记录",
+    "optionD": "500 条记录",
+    "explanation": "一次 PutRecords 调用最多可写入 500 条记录。1,000 条是每个分片每秒的写入上限。"
+  },
+  "DEA-ING-009": {
+    "question": "按需模式的 Kinesis 流在 10 分钟内写入流量增至原来的三倍。可能发生什么？",
+    "optionA": "写入受到限流",
+    "optionB": "记录被暂存一天",
+    "optionC": "流转为预置模式",
+    "optionD": "新分片立即启用",
+    "explanation": "按需模式的流可承受过去 30 天写入峰值的两倍。如果流量在 15 分钟内增至原来的两倍多，就可能受到限流。"
+  },
+  "DEA-ING-010": {
+    "question": "每位客户的事件必须按写入顺序读取。Kinesis 生产者必须怎么做？",
+    "optionA": "为每个事件指定随机分区键",
+    "optionB": "用客户 ID 作为分区键",
+    "optionC": "启用增强型扇出",
+    "optionD": "用 PutRecords 发送每个事件",
+    "explanation": "Kinesis 在分片内保持记录顺序，因此需按序处理的记录必须使用相同的分区键。随机键会将同一客户的记录分散到多个分片中。"
+  },
+  "DEA-ING-011": {
+    "question": "Firehose 需要将传入的 JSON 记录转换为 Parquet。它从哪里获取架构？",
+    "optionA": "首条记录的字段",
+    "optionB": "Kinesis 流元数据",
+    "optionC": "Glue Data Catalog 表",
+    "optionD": "S3 存储桶的标签",
+    "explanation": "Firehose 的记录格式转换功能使用 AWS Glue Data Catalog 表中的架构将 JSON 转换为 Parquet 或 ORC。"
+  },
+  "DEA-ING-012": {
+    "question": "Firehose 流需要将 JSON 记录转换为 Parquet。哪个目标支持此操作？",
+    "optionA": "Amazon Redshift",
+    "optionB": "Amazon OpenSearch Service",
+    "optionC": "HTTP 端点",
+    "optionD": "Amazon S3",
+    "explanation": "只有目标为 Amazon S3 时，Firehose 才支持记录格式转换。"
+  },
+  "DEA-ING-013": {
+    "question": "Firehose 将记录转换为 Parquet 时，允许的最小缓冲区大小是多少？",
+    "optionA": "64 MiB",
+    "optionB": "1 MiB",
+    "optionC": "5 MiB",
+    "optionD": "128 MiB",
+    "explanation": "Firehose 将记录转换为 Parquet 或 ORC 时，缓冲区至少要有 64 MiB。通常默认值为 5 MiB，最大值为 128 MiB。"
+  },
+  "DEA-ING-014": {
+    "question": "当目标为 Amazon S3 时，Firehose 的默认缓冲设置是什么？",
+    "optionA": "60 秒 和 1 MiB",
+    "optionB": "300 秒 和 5 MiB",
+    "optionC": "900 秒 和 128 MiB",
+    "optionD": "300 秒 和 64 MiB",
+    "explanation": "Firehose 的默认缓冲间隔为 300 秒，大小为 5 MiB。仅在启用记录格式转换时，最小值才是 64 MiB。"
+  },
+  "DEA-ING-015": {
+    "question": "Firehose 流的缓冲间隔最长可设为多久？",
+    "optionA": "300 秒",
+    "optionB": "600 秒",
+    "optionC": "900 秒",
+    "optionD": "3,600 秒",
+    "explanation": "Firehose 缓冲间隔可设为 0 至 900 秒，默认为 300 秒。"
+  },
+  "DEA-ING-016": {
+    "question": "Firehose 流的缓冲间隔为 300 秒，缓冲区大小为 5 MiB。缓冲区装满 5 MiB 用了 40 秒。Firehose 何时交付数据？",
+    "optionA": "第 300 秒",
+    "optionB": "第 340 秒",
+    "optionC": "第 80 秒",
+    "optionD": "第 40 秒",
+    "explanation": "Firehose 在达到大小或时间阈值时便交付数据，以先达到者为准。此处达到 5 MiB 的大小阈值用了 40 秒。"
+  },
+  "DEA-ING-017": {
+    "question": "Firehose 如何将记录加载到 Amazon Redshift？",
+    "optionA": "先写入 S3，再运行 COPY",
+    "optionB": "每批执行一次 INSERT",
+    "optionC": "先写入 S3，再运行 UNLOAD",
+    "optionD": "以流方式写入物化视图",
+    "explanation": "Firehose 先将数据写入用于中转的 S3 存储桶，然后执行 Redshift COPY 命令。UNLOAD 用于从 Redshift 导出数据。"
+  },
+  "DEA-ING-018": {
+    "question": "Firehose 需要根据每条记录的 customer_id 字段构建 S3 前缀，并将该记录写入相应前缀下。哪项功能可以实现？",
+    "optionA": "记录格式转换",
+    "optionB": "动态分区",
+    "optionC": "错误输出前缀",
+    "optionD": "源记录备份",
+    "explanation": "Firehose 动态分区使用 jq 表达式或 Lambda 函数从每条记录中提取键，据此构建 S3 前缀。"
+  },
+  "DEA-ING-019": {
+    "question": "Firehose 将无法处理或交付的记录写到哪里？",
+    "optionA": "该流的 SQS 死信队列",
+    "optionB": "该流的 CloudWatch Logs 日志组",
+    "optionC": "错误前缀下的 S3 备份",
+    "optionD": "写回源流",
+    "explanation": "Firehose 无法处理或交付的记录会写入 S3 备份存储桶的错误输出前缀下。"
+  },
+  "DEA-ING-020": {
+    "question": "针对 Kinesis 的 Lambda 事件源映射默认采用多大的批次？",
+    "optionA": "10 条记录",
+    "optionB": "500 条记录",
+    "optionC": "10,000 条记录",
+    "optionD": "100 条记录",
+    "explanation": "针对 Kinesis 的 Lambda 事件源映射默认每批读取 100 条记录，最多可提高到 10,000 条。"
+  },
+  "DEA-ING-021": {
+    "question": "使用默认设置时，Lambda 函数反复处理同一批 Kinesis 记录都失败了。Lambda 会如何处理这个分片？",
+    "optionA": "重试直至记录过期",
+    "optionB": "立即跳到下一批",
+    "optionC": "将该批记录发送至 SQS",
+    "optionD": "重试两次后丢弃该批记录",
+    "explanation": "默认情况下，Lambda 会暂停读取该分片，反复重试处理失败的批次，直至记录过期。"
+  },
+  "DEA-ING-022": {
+    "question": "哪些设置可让 Lambda 放弃处理出错的 Kinesis 批次，并继续读取该分片？",
+    "optionA": "增大批次和批处理窗口",
+    "optionB": "设置重试上限和失败目标",
+    "optionC": "为每个分片保留一个并发执行名额",
+    "optionD": "提高并行化因子",
+    "explanation": "配置记录最长存留时间或最大重试次数，并设置 SQS 或 SNS 失败目标，可让 Lambda 丢弃处理失败的 Kinesis 批次并继续读取。"
+  },
+  "DEA-ING-023": {
+    "question": "一批 100 条 Kinesis 记录中，第 40 和 70 条处理失败。启用 ReportBatchItemFailures 后，Lambda 从哪里开始重试？",
+    "optionA": "从第 70 条开始",
+    "optionB": "从第 1 条开始",
+    "optionC": "从第 40 条开始",
+    "optionD": "只重试第 40 和 70 条",
+    "explanation": "启用 ReportBatchItemFailures 后，Lambda 将函数返回的最小失败序列号设为检查点，从该条记录开始重试。"
+  },
+  "DEA-ING-024": {
+    "question": "针对 Kinesis 的 Lambda 事件源映射的并行化因子上限是多少？",
+    "optionA": "每个分片 5 批",
+    "optionB": "每个分片 20 批",
+    "optionC": "每个分片 100 批",
+    "optionD": "每个分片 10 批",
+    "explanation": "并行化因子让 Lambda 可同时处理每个分片的 1 至 10 个批次。"
+  },
+  "DEA-ING-025": {
+    "question": "针对 Kinesis 的 Lambda 映射将并行化因子设为 4。Lambda 会保持哪种顺序？",
+    "optionA": "每个分区键内的顺序",
+    "optionB": "每个分片内的顺序",
+    "optionC": "整个流中的顺序",
+    "optionD": "完全不保证顺序",
+    "explanation": "当并行化因子大于 1 时，Lambda 可同时处理每个分片的多个批次，但仍会保持同一分区键下的记录顺序。"
+  },
+  "DEA-ING-026": {
+    "question": "针对 Kinesis 的 Lambda 事件源映射的批处理窗口最长是多少？",
+    "optionA": "30 秒",
+    "optionB": "300 秒",
+    "optionC": "60 秒",
+    "optionD": "900 秒",
+    "explanation": "批处理窗口最长可达 300 秒。如果批次已满或达到 6 MB，Lambda 会提前调用函数。"
+  },
+  "DEA-ING-027": {
+    "question": "Lambda 针对 Kinesis 设置了 300 秒的批处理窗口。批次大小达到 6 MB 用了 20 秒。Lambda 何时调用函数？",
+    "optionA": "第 300 秒",
+    "optionB": "第 320 秒",
+    "optionC": "第 20 秒",
+    "optionD": "第 40 秒",
+    "explanation": "Lambda 最长等待一个批处理窗口，但若批次已满或达到 6 MB，就会提前调用函数。"
+  },
+  "DEA-ING-028": {
+    "question": "函数通过 Lambda 事件源映射读取 Kinesis，偶尔会收到同一条记录两次。原因是什么？",
+    "optionA": "分区键发生冲突",
+    "optionB": "增强型扇出会重发",
+    "optionC": "保留期设得过长",
+    "optionD": "采用至少一次交付语义",
+    "explanation": "Lambda 事件源映射至少交付每条 Kinesis 记录一次，因此函数可能收到重复记录。"
+  },
+  "DEA-TRN-001": {
+    "question": "通过 API 创建 Glue 作业时未设置书签选项。该作业每晚读取一个 S3 路径。每次运行会处理哪些文件？",
+    "optionA": "该路径下的全部文件",
+    "optionB": "仅上次运行后添加的文件",
+    "optionC": "仅上次运行后更改的文件",
+    "optionD": "过去 24 小时内的文件",
+    "explanation": "未设置书签选项时，Glue 作业采用默认值 Disable，每次运行都会重新处理整个数据集。只有 Enable 才会将处理范围限定为上次检查点之后的新增数据。"
+  },
+  "DEA-TRN-002": {
+    "question": "启用作业书签后，Glue 作业的 S3 源文件被新内容覆盖。下次运行会怎样？",
+    "optionA": "视为已读，跳过文件",
+    "optionB": "重新读取整个文件",
+    "optionC": "仅读取其中新增的行",
+    "optionD": "作业因文件更改而失败",
+    "explanation": "对于 Amazon S3 数据源，书签跟踪对象的最后修改时间，因此更改过的文件会被重新处理。"
+  },
+  "DEA-TRN-003": {
+    "question": "Glue 作业读取 JDBC 表，使用递增的 ID 键设置书签。哪些行会被漏掉？",
+    "optionA": "上次运行后插入的行",
+    "optionB": "ID 最大的行",
+    "optionC": "原地更新的行",
+    "optionD": "含有空值的行",
+    "explanation": "此处选择的 JDBC 书签键为 ID。如果更新已处理的行但不改变其 ID，该行就不会获得新键。"
+  },
+  "DEA-TRN-004": {
+    "question": "按插入顺序看，哪个主键序列符合 AWS Glue 默认 JDBC 书签键的条件？",
+    "optionA": "41, 42, 44, 45",
+    "optionB": "41, 40, 38, 37",
+    "optionC": "41, 43, 42, 44",
+    "optionD": "41, 40, 39, 38",
+    "explanation": "主键必须按顺序连续递增或递减，不能有间隔。从 41 递减到 38 的序列符合这两个条件。"
+  },
+  "DEA-TRN-005": {
+    "question": "已启用书签且每个数据源都有 transformation_ctx，但 Glue 作业每次运行仍会重读所有数据。最可能缺少什么？",
+    "optionA": "末尾的 job.commit",
+    "optionB": "下推谓词",
+    "optionC": "groupFiles 设置",
+    "optionD": "输出的分区键",
+    "explanation": "Glue 作业仅在脚本调用 job.commit 时保存书签状态，且每个数据源都需要 transformation_ctx。"
+  },
+  "DEA-TRN-006": {
+    "question": "哪个书签选项允许 Glue 作业处理上次书签之后的数据，同时保持书签不变？",
+    "optionA": "Disable",
+    "optionB": "Pause",
+    "optionC": "Enable",
+    "optionD": "Reset",
+    "explanation": "Pause 选项会处理上次书签之后的数据，但不更新书签状态。Enable 则会向前推进书签。"
+  },
+  "DEA-TRN-007": {
+    "question": "重置 Glue 作业书签对该作业已写入目标的文件有什么影响？",
+    "optionA": "运行前删除",
+    "optionB": "移至备份前缀下",
+    "optionC": "保留在原处",
+    "optionD": "运行时覆盖",
+    "explanation": "重置书签会使下次运行重新处理全部数据，但不会删除作业已写入目标的文件。"
+  },
+  "DEA-TRN-008": {
+    "question": "一个 AWS Glue DPU 提供多少计算资源？",
+    "optionA": "2 vCPU 和 8 GB",
+    "optionB": "8 vCPU 和 32 GB",
+    "optionC": "4 vCPU 和 32 GB",
+    "optionD": "4 vCPU 和 16 GB",
+    "explanation": "一个 AWS Glue DPU 提供 4 个 vCPU 和 16 GB 内存。"
+  },
+  "DEA-TRN-009": {
+    "question": "一个 Glue 作业分配了 10 个 DPU。它们共提供多少内存？",
+    "optionA": "160 GB",
+    "optionB": "40 GB",
+    "optionC": "80 GB",
+    "optionD": "320 GB",
+    "explanation": "每个 DPU 有 16 GB 内存，所以 10 个 DPU 共提供 160 GB 内存。"
+  },
+  "DEA-TRN-010": {
+    "question": "对于数据量较小的流式作业，AWS Glue 建议使用哪种工作节点？",
+    "optionA": "G.1X",
+    "optionB": "G.025X",
+    "optionC": "G.4X",
+    "optionD": "G.8X",
+    "explanation": "AWS 建议为低数据量的流式作业使用 G.025X。Glue 3.0 或更高版本的流式作业支持这种节点。"
+  },
+  "DEA-TRN-011": {
+    "question": "一个 AWS Glue G.025X 工作节点提供多少 CPU 和内存？",
+    "optionA": "1 vCPU 和 4 GB",
+    "optionB": "2 vCPUs 和 8 GB",
+    "optionC": "2 vCPUs 和 4 GB",
+    "optionD": "1 vCPU 和 8 GB",
+    "explanation": "每个 G.025X 工作节点提供两个虚拟 CPU 和 4 GB 内存。"
+  },
+  "DEA-TRN-012": {
+    "question": "哪种 Glue 作业适合使用 Flex 执行类？",
+    "optionA": "向实时仪表板供数",
+    "optionB": "按 SLA 要求在早上 6 点前完成的数据加载",
+    "optionC": "每小时刷新一次欺诈评分",
+    "optionD": "一次性回填历史数据",
+    "explanation": "Flex 可降低测试和一次性加载等非紧急作业的成本，不适合对时间敏感的作业。"
+  },
+  "DEA-TRN-013": {
+    "question": "哪种压缩格式允许 Glue 拆分大型 CSV 文件以并行读取？",
+    "optionA": "bzip2",
+    "optionB": "gzip",
+    "optionC": "zip",
+    "optionD": "deflate",
+    "explanation": "gzip 压缩文件不能拆分进行并行读取，bzip2 压缩文件则可以。"
+  },
+  "DEA-TRN-014": {
+    "question": "一个 20 GB 的 gzip 压缩 CSV 文件由单个 Glue 任务读取。原因是什么？",
+    "optionA": "文件需要分区索引",
+    "optionB": "gzip 文件无法拆分",
+    "optionC": "CSV 没有并行读取器",
+    "optionD": "书签持有文件锁",
+    "explanation": "gzip 压缩文件无法拆分进行并行读取，所以一个大型 gzip 文件由单个任务读取。bzip2 文件则可以拆分。"
+  },
+  "DEA-TRN-015": {
+    "question": "AWS Glue 建议将输出文件大小控制在什么范围？",
+    "optionA": "约 1 MB 至 10 MB",
+    "optionB": "约 5 GB 至 10 GB",
+    "optionC": "约 128 MB 至 1 GB",
+    "optionD": "约 16 MB 至 64 MB",
+    "explanation": "AWS Glue 建议每个输出文件的大小约为 128 MB 至 1 GB。"
+  },
+  "DEA-TRN-016": {
+    "question": "AWS Glue 默认对 Parquet 输出使用哪种压缩格式？",
+    "optionA": "GZIP",
+    "optionB": "ZLIB",
+    "optionC": "bzip2",
+    "optionD": "Snappy",
+    "explanation": "在 AWS Glue 中，Parquet 输出默认采用 Snappy 压缩，ORC 输出默认采用 ZLIB 压缩。"
+  },
+  "DEA-TRN-017": {
+    "question": "哪个 Glue 选项利用分区索引在服务器端执行分区裁剪？",
+    "optionA": "目录分区谓词",
+    "optionB": "下推谓词",
+    "optionC": "作业书签键",
+    "optionD": "groupFiles 选项",
+    "explanation": "目录分区谓词利用分区索引在服务器端裁剪分区。下推谓词则先从目录列出分区，再进行筛选。"
+  },
+  "DEA-TRN-018": {
+    "question": "Glue 作业写入数据时将 partitionKeys 设为 year 和 month。S3 中生成的文件夹结构是什么样的？",
+    "optionA": "2026/12/",
+    "optionB": "year=2026/month=12/",
+    "optionC": "year_2026/month_12/",
+    "optionD": "partition_0=2026/",
+    "explanation": "Glue 使用 partitionKeys 写入输出时，会在 Amazon S3 中创建 Hive 风格的 key=value 文件夹。"
+  },
+  "DEA-TRN-019": {
+    "question": "销售事件可能晚几天才到达 S3。报表通常查询某个销售日，偶尔查询某个小时。哪种 Glue 分区方式能兼顾裁剪效果和分区数量？",
+    "optionA": "按到达年、月、日",
+    "optionB": "按销售年、月、日、小时",
+    "optionC": "按销售年、月、日",
+    "optionD": "按销售年、月",
+    "explanation": "按销售日期分区，即使事件延迟到达也能单独读取所需日期的数据。偶尔按小时查询时，可在该分区内按时间戳筛选。"
+  },
+  "DEA-TRN-020": {
+    "question": "两个系统的客户记录没有共同的键。哪种 Glue 转换能识别重复记录？",
+    "optionA": "DropDuplicates",
+    "optionB": "Relationalize",
+    "optionC": "ResolveChoice",
+    "optionD": "FindMatches",
+    "explanation": "Glue 的 FindMatches 转换可识别重复或匹配的记录，即便它们没有共同的唯一键。"
+  },
+  "DEA-TRN-021": {
+    "question": "分析师需要在不编写代码的情况下清洗数据，并对新文件重复执行相同步骤。哪项服务合适？",
+    "optionA": "AWS Glue DataBrew",
+    "optionB": "Amazon Athena",
+    "optionC": "Glue Studio 笔记本",
+    "optionD": "Amazon EMR Studio",
+    "explanation": "AWS Glue DataBrew 无需编写代码即可清洗和规范化数据，还能将步骤保存为可用于新数据的配方。"
+  },
+  "DEA-TRN-022": {
+    "question": "在 AWS Glue DataBrew 中，用于处理新数据的清洗步骤保存在哪里？",
+    "optionA": "分析作业",
+    "optionB": "配方",
+    "optionC": "规则集",
+    "optionD": "数据集",
+    "explanation": "DataBrew 将清洗步骤保存为配方，可将其应用于新数据。"
+  },
+  "DEA-TRN-023": {
+    "question": "当 JSON 各条记录的字段不一致时，为什么适合使用 Glue DynamicFrame？",
+    "optionA": "预先固定一种架构",
+    "optionB": "丢弃目录中没有的字段",
+    "optionC": "每条记录都带有自己的架构",
+    "optionD": "先将 JSON 转换为 CSV",
+    "explanation": "DynamicFrame 存储自描述记录，因此能加载各条记录架构不同的半结构化数据。"
+  },
+  "DEA-TRN-024": {
+    "question": "Glue 作业要加载 JSON，其中 price 在某些记录中是字符串，在另一些记录中是数字。哪种结构无需固定架构即可加载这些数据？",
+    "optionA": "Spark DataFrame",
+    "optionB": "Athena 视图",
+    "optionC": "Redshift 表",
+    "optionD": "DynamicFrame",
+    "explanation": "Glue DynamicFrame 存储自描述记录，因此能加载各条记录架构不同的数据。"
+  },
+  "DEA-STO-001": {
+    "question": "两个大型 Redshift 表按 customer_id 联接。哪种布局能让匹配的记录位于同一位置，又不复制任何一张表？",
+    "optionA": "两表均按 customer_id 进行 KEY 分布",
+    "optionB": "两表均采用 EVEN 分布",
+    "optionC": "一表按 customer_id 进行 KEY 分布，另一表用 EVEN",
+    "optionD": "两表分别按 customer_id 和 order_id 进行 KEY 分布",
+    "explanation": "两边都以联接键作为分布键，可将匹配的值放在同一切片上。EVEN 忽略列值，ALL 则复制整张表。"
+  },
+  "DEA-STO-002": {
+    "question": "一个 5,000 行的 Redshift 维度表每月更新一次，并与多个事实表联接。哪种分布方式合适？",
+    "optionA": "EVEN",
+    "optionB": "ALL",
+    "optionC": "按加载日期进行 KEY 分布",
+    "optionD": "按状态列进行 KEY 分布",
+    "explanation": "ALL 分布会把整张表复制到每个节点，适合变化缓慢的小型维度表。"
+  },
+  "DEA-STO-003": {
+    "question": "为什么 ALL 分布不适合每小时更新一次的大型 Redshift 表？",
+    "optionA": "各行无法使用排序键",
+    "optionB": "联接必须移动数据",
+    "optionC": "每个节点都保留完整副本",
+    "optionD": "COPY 无法加载采用 ALL 分布的表",
+    "explanation": "ALL 分布会将整张表复制到每个节点，因此适合变化缓慢的小表，不适合频繁变化的大表。"
+  },
+  "DEA-STO-004": {
+    "question": "某 Redshift 暂存表从不与其他表联接。哪种分布方式合适？",
+    "optionA": "ALL",
+    "optionB": "按首列进行 KEY 分布",
+    "optionC": "按时间戳进行 KEY 分布",
+    "optionD": "EVEN",
+    "explanation": "EVEN 分布以轮询方式分配各行，适用于不参与联接的表。"
+  },
+  "DEA-STO-005": {
+    "question": "一个新建的小型 Redshift 表使用 DISTSTYLE AUTO。Redshift 最初会采用哪种分布方式？",
+    "optionA": "ALL",
+    "optionB": "EVEN",
+    "optionC": "KEY",
+    "optionD": "分析前不指定",
+    "explanation": "使用 DISTSTYLE AUTO 时，Redshift 最初为小表采用 ALL，随着表增大，可能改用 KEY 或 EVEN。"
+  },
+  "DEA-STO-006": {
+    "question": "Redshift 表的排序键是 sale_date。查询使用 DATE_TRUNC('month', sale_date) 进行筛选。结果如何？",
+    "optionA": "查询报错失败",
+    "optionB": "无法利用排序顺序跳过数据块",
+    "optionC": "Redshift 将其改写为范围条件",
+    "optionD": "仅读取月份的区域映射",
+    "explanation": "如果筛选条件对排序键列应用函数，就无法利用排序顺序跳过数据块。"
+  },
+  "DEA-STO-007": {
+    "question": "哪个筛选条件能利用 Redshift 的排序键 sale_date 跳过数据块？",
+    "optionA": "YEAR(sale_date) = 2026",
+    "optionB": "CAST(sale_date AS VARCHAR) LIKE '2026%'",
+    "optionC": "sale_date >= '2026-01-01'",
+    "optionD": "EXTRACT(month FROM sale_date) = 1",
+    "explanation": "直接对排序键列进行筛选可利用排序顺序。其余条件都在列上应用了函数，因此无法跳过数据块。"
+  },
+  "DEA-STO-008": {
+    "question": "哪个 Redshift 系统视图报告行数最多的切片与行数最少的切片之间的行数比？",
+    "optionA": "SVV_REDSHIFT_TABLES",
+    "optionB": "SVV_TABLE_PRIVILEGES",
+    "optionC": "SVV_COLUMNS",
+    "optionD": "SVV_TABLE_INFO",
+    "explanation": "SVV_TABLE_INFO 的 skew_rows 字段给出各切片中最大行数除以最小行数的结果。"
+  },
+  "DEA-STO-009": {
+    "question": "Redshift 表按 country 列进行 KEY 分布，大多数行的值为 'US'。会出现什么问题？",
+    "optionA": "数据行集中在少数切片上",
+    "optionB": "排序键无法跳过数据块",
+    "optionC": "COPY 拆分文件不均",
+    "optionD": "表改用 ALL 分布",
+    "explanation": "如果分布键只有少数几个值出现得特别频繁，就会造成数据倾斜，大多数行会落在相同的几个切片上。"
+  },
+  "DEA-STO-010": {
+    "question": "Redshift 集群有 16 个切片。哪个文件数量可将一次 COPY 的工作均匀分配到各切片？",
+    "optionA": "20 个",
+    "optionB": "32 个",
+    "optionC": "24 个",
+    "optionD": "40 个",
+    "explanation": "使用 COPY 加载多个文件时，文件数量应为切片数量的整数倍。32 是 16 的整数倍。"
+  },
+  "DEA-STO-011": {
+    "question": "用于加载到 Redshift 的每个文件压缩后应有多大？",
+    "optionA": "小于 100 KB",
+    "optionB": "约 2 GB 至 4 GB",
+    "optionC": "约 1 MB 至 1 GB",
+    "optionD": "约 5 GB 至 10 GB",
+    "explanation": "每个文件压缩后约为 1 MB 至 1 GB 时，Redshift 的加载效果最佳。"
+  },
+  "DEA-STO-012": {
+    "question": "以下单个文件大小均为 2 GB，Redshift COPY 会自动拆分哪种文件进行并行加载？",
+    "optionA": "gzip 压缩的 CSV",
+    "optionB": "JSON 文件",
+    "optionC": "gzip 压缩的 JSON",
+    "optionD": "未压缩的 CSV",
+    "explanation": "Redshift 会自动拆分大小至少为 128 MB 的未压缩 CSV 文件、Parquet 文件和 ORC 文件。加载 JSON 和 gzip 压缩的 CSV 时不会拆分文件。"
+  },
+  "DEA-STO-013": {
+    "question": "要将 5,000 万行数据从 S3 文件加载到 Redshift，哪种方法效率最高？",
+    "optionA": "COPY 命令",
+    "optionB": "批量 INSERT 语句",
+    "optionC": "循环执行单行 INSERT",
+    "optionD": "通过 Data API 调用 INSERT",
+    "explanation": "COPY 是向 Redshift 加载数据的最高效方法。大量加载时，逐行使用 INSERT 可能慢得难以接受。"
+  },
+  "DEA-STO-014": {
+    "question": "需要将一个 Redshift 表中已有的行复制到另一个 Redshift 表。AWS 建议怎么做？",
+    "optionA": "先 UNLOAD 到 S3，再用 COPY",
+    "optionB": "INSERT INTO ... SELECT",
+    "optionC": "从源表执行 COPY",
+    "optionD": "逐行调用 INSERT",
+    "explanation": "对于 Redshift 中已有的数据，最好使用 INSERT INTO ... SELECT 或 CREATE TABLE AS 复制，无需再执行 COPY。"
+  },
+  "DEA-STO-015": {
+    "question": "Redshift 的更新插入操作要用暂存表中的数据替换整行。应按什么步骤执行？",
+    "optionA": "先插入全部行，再删除重复行",
+    "optionB": "先清空目标表，再插入",
+    "optionC": "先删除匹配行，再插入",
+    "optionD": "先执行 VACUUM，再用 COPY 加载暂存表",
+    "explanation": "要替换整行，先通过与暂存表的内联接删除目标表中匹配的行，再从暂存表插入数据。"
+  },
+  "DEA-STO-016": {
+    "question": "哪一条 Redshift SQL 命令可以用暂存表中的行执行更新插入操作？",
+    "optionA": "UPSERT",
+    "optionB": "REPLACE INTO",
+    "optionC": "INSERT OR UPDATE",
+    "optionD": "MERGE",
+    "explanation": "Redshift 可使用 MERGE 执行更新插入，也可借助暂存表先删除再插入。UPSERT 和 REPLACE INTO 都不是 Redshift 命令。"
+  },
+  "DEA-STO-017": {
+    "question": "某个 S3 路径下每小时都有新文件到达。哪项 Redshift 功能无需调度器就能将每个新文件加载一次？",
+    "optionA": "COPY JOB（自动复制）",
+    "optionB": "流式摄取",
+    "optionC": "Spectrum 外部表",
+    "optionD": "定时执行 UNLOAD",
+    "explanation": "COPY JOB 会加载到达受监控 S3 路径的新文件，跳过已经加载过的文件。"
+  },
+  "DEA-STO-018": {
+    "question": "基于 Kinesis 的 Redshift 流式物化视图省略了 AUTO REFRESH。它何时会摄取更多记录？",
+    "optionA": "每条记录到达时",
+    "optionB": "手动刷新时",
+    "optionC": "写入后首次查询时",
+    "optionD": "按固定后台计划执行时",
+    "explanation": "流式摄取默认采用手动刷新。指定 AUTO REFRESH YES 可启用自动刷新。"
+  },
+  "DEA-STO-019": {
+    "question": "Redshift 流式摄取将来自 Kinesis Data Streams 的数据存到哪里？",
+    "optionA": "暂存表",
+    "optionB": "外部表",
+    "optionC": "物化视图",
+    "optionD": "临时表",
+    "explanation": "Redshift 流式摄取将 Kinesis Data Streams 或 Amazon MSK 中的数据读入物化视图。"
+  },
+  "DEA-STO-020": {
+    "question": "三个 Redshift 集群都需要查询同一批 S3 文件，且不能复制文件。哪项功能合适？",
+    "optionA": "COPY JOB",
+    "optionB": "流式摄取",
+    "optionC": "向各集群执行 UNLOAD",
+    "optionD": "Redshift Spectrum",
+    "explanation": "Redshift Spectrum 可直接查询 Amazon S3 中的文件，多个集群无需复制文件即可查询同一批数据。"
+  },
+  "DEA-STO-021": {
+    "question": "分析师对 Redshift Spectrum 外部表执行 UPDATE。会有什么结果？",
+    "optionA": "报错失败",
+    "optionB": "重写 S3 文件",
+    "optionC": "只更改目录",
+    "optionD": "写入增量文件",
+    "explanation": "Redshift 不能对 Spectrum 外部表执行 UPDATE 或 DELETE。只有 INSERT（外部表）可向其中写入数据，将 SELECT 结果添加到对应的 S3 位置。"
+  },
+  "DEA-STO-022": {
+    "question": "缺少外部表的统计信息导致 Spectrum 查询计划不佳。应设置什么？",
+    "optionA": "对表执行 ANALYZE",
+    "optionB": "表的 numRows 属性",
+    "optionC": "表的排序键",
+    "optionD": "DISTSTYLE ALL",
+    "explanation": "Redshift 不会对 Spectrum 外部表执行 ANALYZE，因此应设置表的 numRows 属性以获得良好的查询计划。"
+  },
+  "DEA-STO-023": {
+    "question": "Redshift Spectrum 查询中的哪部分不会下推到 Spectrum 层？",
+    "optionA": "GROUP BY",
+    "optionB": "LIKE 筛选",
+    "optionC": "ORDER BY",
+    "optionD": "SUM 聚合",
+    "explanation": "Spectrum 会将 GROUP BY、比较、LIKE 和聚合操作下推到 Spectrum 层，但不会下推 DISTINCT 或 ORDER BY。"
+  },
+  "DEA-STO-024": {
+    "question": "哪种文件布局能让 Redshift Spectrum 获得最佳性能？",
+    "optionA": "许多小于 1 MB 的文件",
+    "optionB": "大小从 1 KB 到 10 GB 不等的文件",
+    "optionC": "每天一个小文件",
+    "optionD": "大小相近且超过 64 MB 的文件",
+    "explanation": "文件大小超过 64 MB 且彼此相近时，Redshift Spectrum 的性能最佳。"
+  },
+  "DEA-STO-025": {
+    "question": "根据 AWS 对 Spectrum 的建议，应将 20 TB 的事实表及其小型维度表存放在哪里？",
+    "optionA": "事实表放在 S3，维度表放在 Redshift",
+    "optionB": "两者都放在 Redshift 本地存储中",
+    "optionC": "维度表放在 S3，事实表放在 Redshift",
+    "optionD": "两者都作为外部表放在 S3 中",
+    "explanation": "AWS 建议使用 Spectrum 时，将大型事实表存放在 Amazon S3 中，小型维度表存放在 Redshift 本地存储中。"
+  },
+  "DEA-STO-026": {
+    "question": "Redshift Spectrum 的外部架构指向什么？",
+    "optionA": "S3 存储桶前缀",
+    "optionB": "Glue Data Catalog 数据库",
+    "optionC": "其他集群的数据共享",
+    "optionD": "Lake Formation 标签",
+    "explanation": "Redshift Spectrum 外部架构指向 AWS Glue Data Catalog 或 Hive 元存储中的数据库，并指定 IAM 角色。"
+  },
+  "DEA-STO-027": {
+    "question": "为 Spectrum 执行 CREATE EXTERNAL SCHEMA 时，除目录数据库外还必须指定什么？",
+    "optionA": "KMS 密钥",
+    "optionB": "VPC 端点",
+    "optionC": "IAM 角色",
+    "optionD": "S3 存储桶",
+    "explanation": "Redshift Spectrum 外部架构指向目录数据库，并指定 IAM 角色。"
+  },
+  "DEA-STO-028": {
+    "question": "一个 AWS 账户在一个区域中有多少个 Glue Data Catalog？",
+    "optionA": "每个数据库一个",
+    "optionB": "每个爬网程序一个",
+    "optionC": "最多 10 个",
+    "optionD": "一个",
+    "explanation": "每个 AWS 账户在每个区域中有一个 Glue Data Catalog。其中的表只保存元数据，不保存数据本身。"
+  },
+  "DEA-STO-029": {
+    "question": "爬网程序读取 s3://logs/2026/12/11/，其中没有 key=value 形式的文件夹。它会如何命名分区列？",
+    "optionA": "partition_0, partition_1, ...",
+    "optionB": "year, month, day",
+    "optionC": "col0, col1, col2",
+    "optionD": "p_2026, p_12, p_11",
+    "explanation": "当 S3 文件夹不采用 key=value 形式时，Glue 爬网程序会将分区列依次命名为 partition_0、partition_1 等。"
+  },
+  "DEA-STO-030": {
+    "question": "如何为 Kinesis 流数据源创建 Glue Data Catalog 表？",
+    "optionA": "对流运行爬网程序",
+    "optionB": "手动定义",
+    "optionC": "由 Kinesis 自动创建",
+    "optionD": "由 Firehose 注册",
+    "explanation": "Glue 爬网程序不为流式数据源建表，因此要手动定义 Kinesis 或 Kafka 源表。"
+  },
+  "DEA-STO-031": {
+    "question": "爬网程序错误地解析了一种自定义文本日志格式。针对该格式的自定义分类器使用什么？",
+    "optionA": "jq 表达式",
+    "optionB": "SQL 视图",
+    "optionC": "Grok 模式",
+    "optionD": "Lambda 函数",
+    "explanation": "爬网程序按优先级顺序尝试分类器。自定义分类器可使用 grok 模式或 XML 行标签。"
+  },
+  "DEA-STO-032": {
+    "question": "Glue ETL 作业写入新的 S3 分区，架构没有改变。哪些设置可以添加分区而不覆盖目录架构？",
+    "optionA": "enableUpdateCatalog=true，默认行为",
+    "optionB": "enableUpdateCatalog=false, updateBehavior=LOG",
+    "optionC": "enableUpdateCatalog=false，默认行为",
+    "optionD": "enableUpdateCatalog=true, updateBehavior=LOG",
+    "explanation": "启用目录更新，并将 updateBehavior 设为 LOG。默认行为会覆盖架构，禁用目录更新则会阻止注册分区。"
+  },
+  "DEA-STO-033": {
+    "question": "Glue 作业使用 enableUpdateCatalog。它能为哪种输出更新目录？",
+    "optionA": "Amazon S3 上的 Parquet",
+    "optionB": "Amazon S3 上的 ORC",
+    "optionC": "Redshift 表",
+    "optionD": "DynamoDB 表",
+    "explanation": "从 Glue ETL 作业更新目录仅支持 S3 目标，且格式限于 JSON、CSV、Avro 或 Parquet，其中不包括 ORC。"
+  },
+  "DEA-STO-034": {
+    "question": "一个 Glue Data Catalog 表可以有多少个分区索引？",
+    "optionA": "只能有 1 个",
+    "optionB": "最多 3 个",
+    "optionC": "最多 5 个",
+    "optionD": "最多 10 个",
+    "explanation": "一个 Glue Data Catalog 表最多可有 3 个分区索引。"
+  },
+  "DEA-STO-035": {
+    "question": "一个 Glue 分区索引建在 (year, month) 上。哪个筛选条件可以使用它？",
+    "optionA": "year = '2026' OR month = '12'",
+    "optionB": "month = '12' AND region = 'eu'",
+    "optionC": "year = '2026' AND month = '12'",
+    "optionD": "month = '12' OR region = 'eu'",
+    "explanation": "筛选条件必须包含索引的第一个键（这里是 year），且各部分要用 AND 连接。缺少 year 或使用 OR 连接条件时，都不会使用这个分区索引。"
+  },
+  "DEA-STO-036": {
+    "question": "Athena 忽略了某表的 Glue 分区索引。缺少哪个表属性？",
+    "optionA": "projection.enabled",
+    "optionB": "numRows",
+    "optionC": "has_encrypted_data",
+    "optionD": "partition_filtering.enabled",
+    "explanation": "仅当 partition_filtering.enabled 设为 true 时，Athena 才会使用 Glue 分区索引。Redshift Spectrum、EMR 和 Glue 会自动使用这些索引。"
+  },
+  "DEA-STO-037": {
+    "question": "Athena CTAS 默认使用哪种格式和压缩方式写入数据？",
+    "optionA": "Parquet，GZIP 压缩",
+    "optionB": "Parquet，Snappy 压缩",
+    "optionC": "ORC，ZLIB 压缩",
+    "optionD": "CSV，GZIP 压缩",
+    "explanation": "Athena CTAS 默认写入 GZIP 压缩的 Parquet 文件。AWS Glue 写入 Parquet 时默认使用 Snappy。"
+  },
+  "DEA-STO-038": {
+    "question": "一条 Athena CTAS 或 INSERT INTO 语句最多能写入多少个分区？",
+    "optionA": "500",
+    "optionB": "100",
+    "optionC": "1,000",
+    "optionD": "10,000",
+    "explanation": "一条 Athena CTAS 或 INSERT INTO 语句最多能写入 100 个分区。"
+  },
+  "DEA-STO-039": {
+    "question": "查询会从数百万用户中查找单个 user_id 值。Athena 中的 user_id 适合采用哪种布局？",
+    "optionA": "按 user_id 分区",
+    "optionB": "分区投影",
+    "optionC": "按 user_id 分桶",
+    "optionD": "Glue 分区索引",
+    "explanation": "对于用户 ID 这类基数高且常按单个值查找的列，适合使用分桶。"
+  },
+  "DEA-STO-040": {
+    "question": "Athena 使用哪种分区键类型时，可以将分区筛选条件下推到 Glue Data Catalog？",
+    "optionA": "INT",
+    "optionB": "DATE",
+    "optionC": "TIMESTAMP",
+    "optionD": "STRING",
+    "explanation": "Athena 使用 STRING 类型的分区键时，可将分区筛选条件下推到 AWS Glue Data Catalog。"
+  },
+  "DEA-STO-041": {
+    "question": "S3 生命周期不允许以下哪种转换？",
+    "optionA": "Standard-IA 转为 Standard",
+    "optionB": "Standard 转为 Standard-IA",
+    "optionC": "Standard-IA 转为 Deep Archive",
+    "optionD": "Standard 转为 Glacier Flexible",
+    "explanation": "S3 生命周期转换只能将对象转到访问频率更低的存储类，不能转回 S3 Standard。"
+  },
+  "DEA-STO-042": {
+    "question": "需要将 S3 Glacier Deep Archive 中的对象转回 S3 Standard。应怎么做？",
+    "optionA": "应用生命周期转换规则",
+    "optionB": "先还原再复制",
+    "optionC": "更改存储类标签",
+    "optionD": "关闭存储桶版本控制",
+    "explanation": "没有 S3 生命周期规则可以将对象转出 Glacier Deep Archive。必须先还原对象，再复制。"
+  },
+  "DEA-STO-043": {
+    "question": "S3 Standard-IA 中的对象在 10 天后被删除。将收取多少天的存储费？",
+    "optionA": "10 天",
+    "optionB": "0 天",
+    "optionC": "30 天",
+    "optionD": "90 天",
+    "explanation": "S3 Standard-IA 和 One Zone-IA 至少收取 30 天的存储费，即使对象提前删除也一样。"
+  },
+  "DEA-STO-044": {
+    "question": "S3 Glacier Deep Archive 最少按多长时间收取存储费？",
+    "optionA": "30 天",
+    "optionB": "90 天",
+    "optionC": "365 天",
+    "optionD": "180 天",
+    "explanation": "S3 Glacier Deep Archive 至少收取 180 天的存储费。Glacier Flexible Retrieval 至少收取 90 天。"
+  },
+  "DEA-STO-045": {
+    "question": "自 2024 年九月起，S3 生命周期默认不会转换哪些对象？",
+    "optionA": "小于 128 KB 的对象",
+    "optionB": "大于 5 GB 的对象",
+    "optionC": "小于 1 MB 的对象",
+    "optionD": "非当前版本",
+    "explanation": "除非对象大小筛选条件或默认最小大小设置允许，否则 S3 生命周期不会转换小于 128 KB 的对象。"
+  },
+  "DEA-STO-046": {
+    "question": "启用版本控制的存储桶运行了过期规则，但存储用量并未下降。原因是什么？",
+    "optionA": "还需等待 30 天才过期",
+    "optionB": "非当前版本仍然保留",
+    "optionC": "存储桶策略阻止删除",
+    "optionD": "对象小于 128 KB",
+    "explanation": "在启用版本控制的存储桶中，过期操作会添加删除标记。非当前版本会一直保留，直到 NoncurrentVersionExpiration 操作将其删除。"
+  },
+  "DEA-STO-047": {
+    "question": "某条 NoncurrentVersionExpiration 规则保留每个对象较新的非当前版本。最多可保留多少个？",
+    "optionA": "10 个版本",
+    "optionB": "50 个版本",
+    "optionC": "100 个版本",
+    "optionD": "1,000 个版本",
+    "explanation": "NoncurrentVersionExpiration 规则可为每个对象保留 1 至 100 个较新的非当前版本。"
+  },
+  "DEA-STO-048": {
+    "question": "在未启用版本控制的存储桶中，一条生命周期规则让对象过期，另一条规则同一天将它转入 Glacier。结果如何？",
+    "optionA": "对象转入 Glacier",
+    "optionB": "两项操作都不执行",
+    "optionC": "较新的规则优先",
+    "optionD": "对象被删除",
+    "explanation": "生命周期规则冲突时，永久删除优先于转换。"
+  },
+  "DEA-STO-049": {
+    "question": "DynamoDB 的 TTL 属性以字符串形式保存 '2026-12-01'，项目始终不过期。原因是什么？",
+    "optionA": "TTL 要求用 Number 类型存储纪元秒数",
+    "optionB": "TTL 要求使用纪元毫秒数",
+    "optionC": "TTL 要求使用 ISO 8601 日期",
+    "optionD": "TTL 属性必须为排序键",
+    "explanation": "DynamoDB 的 TTL 属性必须是 Number 类型，值为从 Unix 纪元起算的秒数。使用其他类型的项目会被忽略。"
+  },
+  "DEA-STO-050": {
+    "question": "某个 DynamoDB 项目的 TTL 到期时间是中午。该项目何时会被删除？",
+    "optionA": "正午准时删除",
+    "optionB": "几天内",
+    "optionC": "一分钟内",
+    "optionD": "30 天后",
+    "explanation": "DynamoDB 会在 TTL 到期后的几天内删除项目，并非在到期的一刻立即删除。"
+  },
+  "DEA-STO-051": {
+    "question": "已过期的 DynamoDB 项目仍出现在 Query 结果中。应用程序应如何排除它们？",
+    "optionA": "使用强一致性读取",
+    "optionB": "查询二级索引",
+    "optionC": "按 TTL 属性筛选",
+    "optionD": "缩短 TTL",
+    "explanation": "在 TTL 删除过期项目之前，仍然可以读取它们。因此需要使用筛选表达式将它们从 Scan 和 Query 结果中排除。"
+  },
+  "DEA-STO-052": {
+    "question": "DynamoDB TTL 执行的删除在 DynamoDB Streams 中如何显示？",
+    "optionA": "用户删除",
+    "optionB": "不显示",
+    "optionC": "MODIFY 事件",
+    "optionD": "服务删除",
+    "explanation": "由 DynamoDB TTL 删除的项目在 DynamoDB Streams 中显示为服务删除，而非用户删除。"
+  },
+  "DEA-ORC-001": {
+    "question": "Step Functions 的 Express 工作流最长可运行多久？",
+    "optionA": "5 分钟",
+    "optionB": "15 分钟",
+    "optionC": "1 小时",
+    "optionD": "1 年",
+    "explanation": "Express 工作流最长可运行五分钟，Standard 工作流最长可运行一年。"
+  },
+  "DEA-ORC-002": {
+    "question": "异步 Express 工作流可以执行同一状态多少次？",
+    "optionA": "恰好一次",
+    "optionB": "至少一次",
+    "optionC": "至多一次",
+    "optionD": "仅在每次重试时执行一次",
+    "explanation": "Standard 工作流对每个状态恰好执行一次，异步 Express 至少执行一次，同步 Express 至多执行一次。"
+  },
+  "DEA-ORC-003": {
+    "question": "状态机使用 .sync 模式等待 Glue 作业完成，并通过 .waitForTaskToken 回调模式等待审批。哪些工作流类型分别支持这两种模式？",
+    "optionA": ".sync 仅 Standard，回调两种均支持",
+    "optionB": ".sync 两种均支持，回调仅 Standard",
+    "optionC": ".sync 仅 Standard，回调仅 Standard",
+    "optionD": ".sync 两种均支持，回调两种均支持",
+    "explanation": "只有 Standard 工作流支持 .sync 作业运行模式和 .waitForTaskToken 回调模式。Express 工作流两者都不支持。"
+  },
+  "DEA-ORC-004": {
+    "question": "在哪里可以查看 Step Functions 的 Express 工作流运行历史记录？",
+    "optionA": "Step Functions 控制台中保留 90 天",
+    "optionB": "账户的 CloudTrail 数据事件",
+    "optionC": "启用后在 S3 存储桶中",
+    "optionD": "启用后在 CloudWatch Logs 中",
+    "explanation": "Standard 的执行历史记录保留 90 天。Express 只有在启用日志记录时才会在 CloudWatch Logs 中保存历史记录。"
+  },
+  "DEA-ORC-005": {
+    "question": "Step Functions 的 Standard 工作流如何计费？",
+    "optionA": "按状态转换次数",
+    "optionB": "按执行次数和持续时间",
+    "optionC": "按有效负载的 GB 数",
+    "optionD": "按运行小时数",
+    "explanation": "Standard 工作流按状态转换次数计费。Express 工作流按执行次数、持续时间和内存计费。"
+  },
+  "DEA-ORC-006": {
+    "question": "团队想让现有的 Express 状态机以 Standard 方式运行。必须怎么做？",
+    "optionA": "编辑类型设置",
+    "optionB": "创建新的状态机",
+    "optionC": "发布新版本",
+    "optionD": "将别名指向 Standard",
+    "explanation": "状态机创建后，不能更改其类型（Standard 或 Express）。"
+  },
+  "DEA-ORC-007": {
+    "question": "一个 Step Functions 状态会启动 Amazon EMR 集群，重复执行将启动第二个集群。哪种工作流类型合适？为什么？",
+    "optionA": "Standard，至少执行一次",
+    "optionB": "Express，恰好执行一次",
+    "optionC": "Standard，恰好执行一次",
+    "optionD": "Express，至少执行一次",
+    "explanation": "启动 EMR 集群等非幂等步骤应使用 Standard 工作流，它对每个状态恰好执行一次。异步 Express 至少执行一次，同步 Express 至多执行一次，因此两种 Express 模式都不能保证恰好执行一次。"
+  },
+  "DEA-ORC-008": {
+    "question": "Glue 条件触发器能监视哪些作业状态？",
+    "optionA": "STARTING, RUNNING, SUCCEEDED, FAILED",
+    "optionB": "仅 SUCCEEDED 和 FAILED",
+    "optionC": "RUNNING, WAITING, STOPPED",
+    "optionD": "SUCCEEDED, STOPPED, FAILED, TIMEOUT",
+    "explanation": "Glue 条件触发器可在受监视的作业或爬网程序满足任一或全部指定状态时触发，状态包括 SUCCEEDED、STOPPED、FAILED 和 TIMEOUT。"
+  },
+  "DEA-ORC-009": {
+    "question": "Glue 条件触发器监视手动运行的作业 A。作业 A 成功后，作业 B 却未启动。为什么？",
+    "optionA": "作业 A 并非由触发器启动",
+    "optionB": "触发器需设置 ALL 逻辑",
+    "optionC": "作业 B 启用了作业书签",
+    "optionD": "触发器仅在 FAILED 时触发",
+    "explanation": "只有受监视的作业本身也是由触发器启动时，条件触发器才会启动依赖它的作业。"
+  },
+  "DEA-ORC-010": {
+    "question": "一个由 EventBridge 触发的 Glue 工作流将 BatchSize 设为 100，BatchWindow 设为 600。仅有 20 个事件到达。它何时启动？",
+    "optionA": "必须等到第 100 个事件到达",
+    "optionB": "首个事件到达 600 秒后",
+    "optionC": "最后一个事件到达 600 秒后",
+    "optionD": "下次按小时调度时",
+    "explanation": "EventBridge 触发的工作流在事件数达到 BatchSize 或首个事件到达后经过 BatchWindow 秒时启动，以先满足的条件为准。"
+  },
+  "DEA-ORC-011": {
+    "question": "由 EventBridge 触发的 Glue 工作流的 BatchWindow 最长是多少？",
+    "optionA": "300 秒",
+    "optionB": "3,600 秒",
+    "optionC": "900 秒",
+    "optionD": "86,400 秒",
+    "explanation": "从首个事件到达时算起，BatchWindow 最长为 900 秒。"
+  },
+  "DEA-ORC-012": {
+    "question": "默认情况下，一个账户在一个区域内可以同时执行多少个 Lambda 函数实例？",
+    "optionA": "100",
+    "optionB": "500",
+    "optionC": "10,000",
+    "optionD": "1,000",
+    "explanation": "Lambda 在每个区域默认允许 1,000 个并发执行，由该账户在当地的所有函数共享。"
+  },
+  "DEA-ORC-013": {
+    "question": "将 Lambda 函数的预留并发数设为 50 有什么作用？",
+    "optionA": "保证可用额度为 50，上限也是 50",
+    "optionB": "保持 50 个环境已初始化",
+    "optionC": "每小时按 50 次执行计费",
+    "optionD": "仅将下限设为 50",
+    "explanation": "预留并发为函数保证指定数量的并发额度，同时将其设为上限，无需额外付费。保持环境预热则属于预置并发的功能。"
+  },
+  "DEA-ORC-014": {
+    "question": "哪项 Lambda 设置可以通过额外付费避免冷启动？",
+    "optionA": "预留并发",
+    "optionB": "预置并发",
+    "optionC": "最大并发",
+    "optionD": "批处理窗口",
+    "explanation": "预置并发让执行环境保持已初始化状态以避免冷启动。它需要额外付费，且不能超过预留并发数。"
+  },
+  "DEA-ORC-015": {
+    "question": "某账户使用默认的 1,000 个 Lambda 并发额度。最多能为账户中的所有函数合计预留多少？",
+    "optionA": "1,000",
+    "optionB": "990",
+    "optionC": "900",
+    "optionD": "500",
+    "explanation": "Lambda 始终保留 100 个未预留并发额度，因此最多可预留 900 个，总额度为 1,000 个。"
+  },
+  "DEA-ORC-016": {
+    "question": "Lambda 函数每秒收到 200 个请求，每次运行 0.5 秒。需要多少并发额度？",
+    "optionA": "50",
+    "optionB": "200",
+    "optionC": "400",
+    "optionD": "100",
+    "explanation": "并发数等于平均每秒请求数乘以平均执行秒数。200 乘以 0.5 等于 100。"
+  },
+  "DEA-OPS-001": {
+    "question": "Athena 对一张 2 TB 的表和一张 5 MB 的表执行等值联接。5 MB 的表应放在哪里？",
+    "optionA": "联接右侧",
+    "optionB": "联接左侧",
+    "optionC": "先放入 WITH 子句",
+    "optionD": "任意一侧，速度相同",
+    "explanation": "Athena 执行等值联接时，应将较小的表放在右侧，用来构建哈希表。"
+  },
+  "DEA-OPS-002": {
+    "question": "为什么 Athena 同时使用 ORDER BY 和 LIMIT 比单独使用 ORDER BY 更快？",
+    "optionA": "复用缓存结果",
+    "optionB": "执行前 N 项排序",
+    "optionC": "先裁剪分区",
+    "optionD": "在单个工作节点上排序",
+    "explanation": "Athena 将带 LIMIT 的 ORDER BY 作为前 N 项排序执行，无需对全部结果排序。"
+  },
+  "DEA-OPS-003": {
+    "question": "某仪表板用 Athena 统计独立访客数，可接受少量误差。哪个函数最快？",
+    "optionA": "COUNT(DISTINCT)",
+    "optionB": "approx_percentile",
+    "optionC": "approx_distinct",
+    "optionD": "count_if",
+    "explanation": "approx_distinct 统计不同值的数量比 COUNT(DISTINCT) 快得多，但会有少量误差。"
+  },
+  "DEA-OPS-004": {
+    "question": "Athena 仪表板不要求精确计数。与 COUNT(DISTINCT) 相比，approx_distinct 通常表现如何？",
+    "optionA": "占用内存更多，执行更快",
+    "optionB": "占用内存更少，执行更慢",
+    "optionC": "占用内存更多，执行更慢",
+    "optionD": "占用内存更少，执行更快",
+    "explanation": "Athena 使用 approx_distinct 估算不同值的数量。无需精确结果时，该函数能节省内存并加快执行速度。"
+  },
+  "DEA-OPS-005": {
+    "question": "Athena 查询返回 500 GB 数据，要以 Parquet 格式写入 S3，且不能创建新表。哪条语句合适？",
+    "optionA": "UNLOAD",
+    "optionB": "CREATE TABLE AS SELECT",
+    "optionC": "用 SELECT 写入结果存储桶",
+    "optionD": "启用结果复用的 SELECT",
+    "explanation": "Athena 的 UNLOAD 可将大型查询结果以 Parquet 或 JSON 等格式并行写入 Amazon S3。CTAS 和 INSERT INTO 写入的是表数据。"
+  },
+  "DEA-OPS-006": {
+    "question": "为什么将 CSV 转换为压缩的 Parquet 能降低 Athena 查询费用？",
+    "optionA": "按查询次数计费",
+    "optionB": "按扫描的字节数计费",
+    "optionC": "Parquet 查询免费",
+    "optionD": "按返回的结果行数计费",
+    "explanation": "Athena 按实际存储形式下扫描的字节数收费，因此使用压缩文件和列式文件能降低查询费用。"
+  },
+  "DEA-OPS-007": {
+    "question": "Athena 扫描了 10 GB 的 gzip 文件，解压后大小为 40 GB。此次查询按多少数据量收费？",
+    "optionA": "30 GB",
+    "optionB": "40 GB",
+    "optionC": "10 GB",
+    "optionD": "50 GB",
+    "explanation": "Athena 按实际存储形式下扫描的字节数收费，因此按压缩后的 10 GB 计算。"
+  },
+  "DEA-OPS-008": {
+    "question": "Athena 查询的 Parquet 表有很多列。根据 Athena 的建议，如何调整默认的 128 MB 行组大小？",
+    "optionA": "减小到 128 MB 以下",
+    "optionB": "像 ORC 一样设为 64 MB",
+    "optionC": "设为与文件大小相同",
+    "optionD": "增大到 128 MB 以上",
+    "explanation": "Athena 指南给出的 Parquet 行组默认大小为 128 MB，ORC 条带默认大小为 64 MB。列多时，适当增大这些值可能提高性能。不建议将其调至默认值以下。"
+  },
+  "DEA-OPS-009": {
+    "question": "一个 Athena 表包含 200 万个文件，每个文件 10 KB。为什么生成查询计划很慢？",
+    "optionA": "S3 每次调用列出 1,000 个对象",
+    "optionB": "小文件跳过压缩",
+    "optionC": "目录存储每个文件",
+    "optionD": "每个文件都是一个目录分区",
+    "explanation": "Amazon S3 每次列出对象的调用最多返回 1,000 个对象，因此大量小文件会拖慢 Athena 生成查询计划的速度。"
+  },
+  "DEA-OPS-010": {
+    "question": "Athena 复用查询结果时，默认允许的最长有效期是多少？",
+    "optionA": "15 分钟",
+    "optionB": "60 分钟",
+    "optionC": "24 小时",
+    "optionD": "7 天",
+    "explanation": "Athena 查询结果复用的默认最长有效期为 60 分钟，最多可设为 7 天。"
+  },
+  "DEA-OPS-011": {
+    "question": "Athena 查询结果复用的最长有效期最大能设为多久？",
+    "optionA": "24 小时",
+    "optionB": "30 天",
+    "optionC": "7 天",
+    "optionD": "90 天",
+    "explanation": "结果复用的默认有效期为 60 分钟，最长可设为 7 天。"
+  },
+  "DEA-OPS-012": {
+    "question": "两个团队在不同工作组中运行相同的 Athena 查询，都启用了结果复用。第二次查询会怎样？",
+    "optionA": "复用第一次的结果",
+    "optionB": "报错失败",
+    "optionC": "复用部分结果",
+    "optionD": "重新执行，不复用",
+    "explanation": "Athena 只在同一工作组内复用查询结果。"
+  },
+  "DEA-OPS-013": {
+    "question": "Athena 缓存查询结果后，在缓存有效期内有新文件到达 S3。复用结果的查询会返回什么？",
+    "optionA": "不含新文件的旧结果",
+    "optionB": "包含新文件的最新结果",
+    "optionC": "查询报错，提示数据过期",
+    "optionD": "合并新旧结果",
+    "explanation": "在有效期内，Athena 复用结果时不会检查源数据是否发生变化。"
+  },
+  "DEA-OPS-014": {
+    "question": "CloudTrail 日志保存在 /2026/12/11/ 这类文件夹中。应用哪条 Athena 命令添加对应分区？",
+    "optionA": "MSCK REPAIR TABLE",
+    "optionB": "ALTER TABLE ADD PARTITION",
+    "optionC": "ANALYZE TABLE",
+    "optionD": "REFRESH TABLE",
+    "explanation": "MSCK REPAIR TABLE 只能添加 Hive 风格的 key=value 分区。CloudTrail 日志等其他布局需要使用 ALTER TABLE ADD PARTITION。"
+  },
+  "DEA-OPS-015": {
+    "question": "数据按 s3://bucket/2026/12/11/ 形式存储时，为什么 MSCK REPAIR TABLE 没有添加任何分区？",
+    "optionA": "Glue 从未对表运行爬网程序",
+    "optionB": "分区数超过上限",
+    "optionC": "文件夹不采用 key=value 形式",
+    "optionD": "未启用投影",
+    "explanation": "MSCK REPAIR TABLE 只能添加 Hive 风格的 key=value 分区。"
+  },
+  "DEA-OPS-016": {
+    "question": "一些分区文件夹已从 S3 中删除。哪条 Athena 命令能从表中移除对应分区？",
+    "optionA": "MSCK REPAIR TABLE",
+    "optionB": "VACUUM",
+    "optionC": "对表执行 DELETE FROM",
+    "optionD": "ALTER TABLE DROP PARTITION",
+    "explanation": "MSCK REPAIR TABLE 不会移除文件夹已被删除的分区。ALTER TABLE DROP PARTITION 可以移除这些分区。"
+  },
+  "DEA-OPS-017": {
+    "question": "对新增了 50,000 个分区的表执行 MSCK REPAIR TABLE 时发生超时。下一步应怎么做？",
+    "optionA": "再次运行该命令",
+    "optionB": "删除并重建表",
+    "optionC": "提高分区上限",
+    "optionD": "改用分桶",
+    "explanation": "分区很多时，MSCK REPAIR TABLE 可能超时。再次运行可继续添加剩余分区。"
+  },
+  "DEA-OPS-018": {
+    "question": "某 Athena 表已启用分区投影，目录中也有该表的分区。Athena 会使用哪一项？",
+    "optionA": "仅目录分区",
+    "optionB": "仅投影设置",
+    "optionC": "合并两个来源",
+    "optionD": "使用较新的一个",
+    "explanation": "启用分区投影后，Athena 会根据表属性计算分区，忽略目录中的分区条目。"
+  },
+  "DEA-OPS-019": {
+    "question": "一张表使用 Athena 分区投影，同时也通过 Redshift Spectrum 查询。Spectrum 从哪里获取分区？",
+    "optionA": "表的投影属性",
+    "optionB": "Athena 结果缓存",
+    "optionC": "Glue Data Catalog 条目",
+    "optionD": "工作组设置",
+    "explanation": "只有 Athena 使用分区投影。Redshift Spectrum 和 Amazon EMR 仍从目录读取分区。"
+  },
+  "DEA-OPS-020": {
+    "question": "在什么情况下，AWS 建议采用普通目录分区而放弃分区投影？",
+    "optionA": "分区总数超过 100 个",
+    "optionB": "分区键为 STRING 类型",
+    "optionC": "按日分区且跨度多年",
+    "optionD": "超过一半的分区为空",
+    "explanation": "如果预计超过半数的投影分区为空，AWS 建议使用普通目录分区。"
+  },
+  "DEA-OPS-021": {
+    "question": "投影的日期范围截止到 2025-12-31。查询请求 2026-03-01 的数据。Athena 返回什么？",
+    "optionA": "零行",
+    "optionB": "超出范围的错误",
+    "optionC": "扫描所有分区",
+    "optionD": "最接近的分区",
+    "explanation": "当查询的投影分区值超出配置范围时，Athena 返回零行，不会报错。"
+  },
+  "DEA-OPS-022": {
+    "question": "Glue Spark 作业在 G.1X 工作节点上因内存不足而失败。哪种工作节点合适？",
+    "optionA": "G.025X",
+    "optionB": "R.1X",
+    "optionC": "Standard",
+    "optionD": "G.1X Flex",
+    "explanation": "Glue 的 R 系列工作节点针对内存进行了优化，适合因内存不足而失败的作业。"
+  },
+  "DEA-OPS-023": {
+    "question": "Glue 作业设为重试 3 次，运行时发生超时。Glue 会重试多少次？",
+    "optionA": "一次",
+    "optionB": "3 次",
+    "optionC": "零次",
+    "optionD": "10 次",
+    "explanation": "Glue 作业可重试 0 至 10 次，但超时的作业不会重试。"
+  },
+  "DEA-OPS-024": {
+    "question": "Glue 作业最多可设置多少次重试？",
+    "optionA": "3",
+    "optionB": "5",
+    "optionC": "100",
+    "optionD": "10",
+    "explanation": "Glue 作业可重试 0 至 10 次。"
+  },
+  "DEA-OPS-025": {
+    "question": "Glue 作业的超时时间最长可设为多久？",
+    "optionA": "7 天",
+    "optionB": "24 小时",
+    "optionC": "48 小时",
+    "optionD": "30 天",
+    "explanation": "Glue 作业的超时时间最长可设为 7 天。"
+  },
+  "DEA-OPS-026": {
+    "question": "对设置了 Lake Formation 单元格级筛选条件的表，不能使用哪项 Glue 功能？",
+    "optionA": "DynamicFrames",
+    "optionB": "作业书签",
+    "optionC": "Flex 执行",
+    "optionD": "自动扩缩",
+    "explanation": "对于设置了 Lake Formation 单元格级筛选条件的表，Glue 作业无法使用作业书签或下推谓词。"
+  },
+  "DEA-OPS-027": {
+    "question": "Glue 作业首次运行尚未结束，第二次运行就无法启动。哪项设置会造成这种情况？",
+    "optionA": "重试次数为 0",
+    "optionB": "启用书签",
+    "optionC": "最大并发数为 1",
+    "optionD": "使用 Flex 执行类",
+    "explanation": "Glue 作业的最大并发数默认为 1，同一时间只允许该作业的一个实例运行。"
+  },
+  "DEA-OPS-028": {
+    "question": "从 Redshift 表中移除的行仍占用磁盘空间。哪项功能会自动回收这些空间？",
+    "optionA": "自动 ANALYZE",
+    "optionB": "并发扩展",
+    "optionC": "弹性调整大小",
+    "optionD": "自动 VACUUM DELETE",
+    "explanation": "Redshift 只给已删除的行做标记，不会立即移除它们。负载较低时，自动 VACUUM DELETE 会在后台回收空间。"
+  },
+  "DEA-OPS-029": {
+    "question": "在 Redshift 中删除行的那一刻，系统如何处理这些行？",
+    "optionA": "将其标记为已删除",
+    "optionB": "立即释放对应的数据块",
+    "optionC": "重写整张表",
+    "optionD": "将其移至 S3",
+    "explanation": "Redshift 会将行标记为已删除，不会立即移除它们。之后由 VACUUM 回收空间。"
+  },
+  "DEA-OPS-030": {
+    "question": "默认情况下，当 Redshift 表中已排序的行占比达到什么水平时，VACUUM 会跳过排序阶段？",
+    "optionA": "超过 50%",
+    "optionB": "超过 95%",
+    "optionC": "超过 80%",
+    "optionD": "超过 99%",
+    "explanation": "默认情况下，表中超过 95% 的行已经排好序时，VACUUM 会跳过排序阶段。可用 TO threshold PERCENT 修改阈值。"
+  },
+  "DEA-OPS-031": {
+    "question": "刚删除并重新加载了 Redshift 表中的大量数据。AWS 建议按什么顺序执行命令？",
+    "optionA": "先 ANALYZE，再 VACUUM",
+    "optionB": "仅 VACUUM",
+    "optionC": "先 VACUUM，再 ANALYZE",
+    "optionD": "仅 ANALYZE",
+    "explanation": "对 Redshift 表进行大量更改后，先运行 VACUUM，再运行 ANALYZE。"
+  },
+  "DEA-OPS-032": {
+    "question": "在 DQDL 的 ColumnValues 规则中，'with threshold > 0.9' 表示什么？",
+    "optionA": "规则权重为 0.9",
+    "optionB": "最多 0.9% 的行可不符合要求",
+    "optionC": "每行的匹配得分都高于 0.9",
+    "optionD": "必须有超过 90% 的行匹配",
+    "explanation": "在 DQDL 中，'with threshold' 指定必须符合 ColumnValues、ColumnDataType 或 CustomSql 规则的行所占的比例。"
+  },
+  "DEA-OPS-033": {
+    "question": "将带有 'with threshold >= 0.95' 的 ColumnValues 规则应用于 1,000 行数据。最多允许多少行不符合要求而整条规则仍能通过？",
+    "optionA": "最多 50 行",
+    "optionB": "最多 5 行",
+    "optionC": "最多 95 行",
+    "optionD": "最多 950 行",
+    "explanation": "阈值指定必须符合要求的行所占的比例。95% 乘以 1,000 等于 950，因此最多允许 50 行不符合要求。"
+  },
+  "DEA-OPS-034": {
+    "question": "默认情况下，(A) and (B) 这类 DQDL 组合规则如何评估子规则？",
+    "optionA": "逐行评估",
+    "optionB": "分别对整个数据集评估",
+    "optionC": "各自随机抽取 10% 的样本进行评估",
+    "optionD": "仅在 A 通过后检查 B",
+    "explanation": "默认情况下，DQDL 组合规则对整个数据集分别评估各条子规则。ROW 方法则逐行评估。"
+  },
+  "DEA-OPS-035": {
+    "question": "两项 DQDL 检查用 OR 连接。每条记录都通过其中一项，但没有哪一项检查能让所有记录都通过。采用哪种评估方法能通过？",
+    "optionA": "仅默认方法",
+    "optionB": "两种方法均可",
+    "optionC": "仅 ROW 方法",
+    "optionD": "两种方法均不可",
+    "explanation": "默认方法将整个数据集的两项失败结果组合起来。ROW 方法对每条记录分别执行 OR 运算，因此所有记录都能通过。"
+  },
+  "DEA-OPS-036": {
+    "question": "在 Glue ETL 规则 RowCount > avg(last(5)) 中，5 代表什么？",
+    "optionA": "可接受的最小行数",
+    "optionB": "窗口内的天数",
+    "optionC": "含本次在内的运行次数",
+    "optionD": "此前的行数统计次数",
+    "explanation": "该规则将当前行数与同一数据集此前五次行数的平均值比较。这里要求严格大于，因此相等时不通过。"
+  },
+  "DEA-OPS-037": {
+    "question": "哪个 DQDL 块只收集统计信息，不判定数据是否通过检查？",
+    "optionA": "Analyzers",
+    "optionB": "Rules",
+    "optionC": "动态规则",
+    "optionD": "组合规则",
+    "explanation": "DQDL 的 Analyzers 块收集统计信息，不判定数据是否通过检查。"
+  },
+  "DEA-OPS-038": {
+    "question": "某 Glue 作业含有 Evaluate Data Quality 转换，使用默认设置，有规则未通过。会发生什么？",
+    "optionA": "作业立即失败",
+    "optionB": "作业仍可完成",
+    "optionC": "丢弃未通过的行",
+    "optionD": "作业重试一次",
+    "explanation": "默认情况下，即使数据质量规则未通过，含有 Evaluate Data Quality 转换的 Glue 作业仍会完成。"
+  },
+  "DEA-OPS-039": {
+    "question": "在 Glue Studio 中选择了 Fail job without loading to target data，某条规则未通过。转换会写入什么？",
+    "optionA": "仅通过检查的记录",
+    "optionB": "仅质量检查结果",
+    "optionC": "记录和结果都不写入",
+    "optionD": "通过检查的记录和质量检查结果",
+    "explanation": "该操作会立即停止作业，不写入任何目标，也不写入数据质量转换的结果。"
+  },
+  "DEA-OPS-040": {
+    "question": "某 Glue 规则集只有 RowCount 检查未通过。对于满足全部单条记录检查条件的记录，DataQualityEvaluationResult 显示什么？",
+    "optionA": "Failed",
+    "optionB": "Skipped",
+    "optionC": "无结果",
+    "optionD": "Passed",
+    "explanation": "RowCount 衡量整个数据集。行数检查未通过会导致总体结果为失败，但通过单条记录检查的记录仍会得到 Passed。"
+  },
+  "DEA-OPS-041": {
+    "question": "哪种 DQDL 规则类型无法在行级结果中标记单条记录？",
+    "optionA": "RowCount",
+    "optionB": "ColumnValues",
+    "optionC": "IsComplete",
+    "optionD": "ColumnLength",
+    "explanation": "RowCount、CustomSql 和 Mean 等数据集级规则不能在行级结果中标记单条记录。"
+  },
+  "DEA-OPS-042": {
+    "question": "除 CloudWatch 外，还可将 Glue 数据质量指标发布到哪里以触发警报？",
+    "optionA": "AWS Config",
+    "optionB": "Amazon EventBridge",
+    "optionC": "Amazon Macie",
+    "optionD": "AWS CloudTrail",
+    "explanation": "Glue 数据质量指标可发布到 CloudWatch 和 EventBridge，在那里触发警报。"
+  },
+  "DEA-OPS-043": {
+    "question": "ReferentialIntegrity 规则要对照客户表检查订单中的客户 ID。转换需要什么？",
+    "optionA": "CustomSql 规则",
+    "optionB": "客户 ID 上的分区索引",
+    "optionC": "带别名的第二个输入",
+    "optionD": "对两张表都运行爬网程序",
+    "explanation": "使用 ReferentialIntegrity 规则时，需要为 Evaluate Data Quality 转换提供第二个输入并指定别名。"
+  },
+  "DEA-OPS-044": {
+    "question": "某 DQDL 规则带有 where 子句，Glue 作业未设置附加选项。被该子句排除的行在行级结果中标记为什么？",
+    "optionA": "Failed",
+    "optionB": "SKIPPED",
+    "optionC": "无标签",
+    "optionD": "Passed",
+    "explanation": "被 where 子句排除的行默认标记为 Passed。仅当作业在附加选项中将 rowLevelConfiguration.filteredRowLabel 设为 SKIPPED 时，才会将它们标记为 SKIPPED。"
+  },
+  "DEA-SEC-001": {
+    "question": "Lake Formation 可以配合数据筛选条件授予哪种权限？",
+    "optionA": "仅 SELECT",
+    "optionB": "SELECT 和 INSERT",
+    "optionC": "ALTER 和 DROP",
+    "optionD": "所有表权限",
+    "explanation": "Lake Formation 数据筛选条件仅适用于读取操作，因此只能配合筛选条件授予 SELECT 权限。"
+  },
+  "DEA-SEC-002": {
+    "question": "Lake Formation 允许分析师查看法国境内所下订单的全部字段。该筛选条件提供哪个级别的安全控制？",
+    "optionA": "单元格级",
+    "optionB": "行级",
+    "optionC": "列级",
+    "optionD": "数据库级",
+    "explanation": "国家条件限制了可见的记录。由于可以访问所有列，这属于行级安全控制。"
+  },
+  "DEA-SEC-003": {
+    "question": "某个 Lake Formation 筛选条件只允许访问欧盟交易的销售金额。Lake Formation 将其归为哪种安全控制？",
+    "optionA": "表级安全",
+    "optionB": "仅列级安全",
+    "optionC": "单元格级安全",
+    "optionD": "仅行级安全",
+    "explanation": "金额是选定的列，欧盟条件则限制了行。两者结合实现单元格级安全控制。"
+  },
+  "DEA-SEC-004": {
+    "question": "要为某张表创建 Lake Formation 数据筛选条件，主体必须拥有哪项权限？",
+    "optionA": "带转授选项的 DESCRIBE",
+    "optionB": "表的 ALTER 权限",
+    "optionC": "数据位置访问权限",
+    "optionD": "带转授选项的 SELECT",
+    "explanation": "创建 Lake Formation 数据筛选条件需要拥有该表的 SELECT 权限，并具备转授权限的选项。"
+  },
+  "DEA-SEC-005": {
+    "question": "某数据库带有 LF-Tag level=public，其中一张表标有 level=restricted。对这张表生效的是哪个值？",
+    "optionA": "level=restricted",
+    "optionB": "level=public",
+    "optionC": "两个值都生效",
+    "optionD": "没有 level 值",
+    "explanation": "表继承所属数据库的 LF-Tag，但可在表上覆盖继承的标签值。"
+  },
+  "DEA-SEC-006": {
+    "question": "一个目录有 50 个主体和 1,000 张表。为什么基于 LF-Tag 授权比按指定资源授权更易扩展？",
+    "optionA": "授权量按主体数与资源数的乘积增长",
+    "optionB": "授权量按主体数与资源数之和增长",
+    "optionC": "完全跳过所有 IAM 策略检查",
+    "optionD": "只适用于数据库",
+    "explanation": "按指定资源授权时，授权量按主体数与资源数的乘积增长。按 LF-Tag 授权时，授权量按两者之和增长。"
+  },
+  "DEA-SEC-007": {
+    "question": "团队为 Glue 表添加 IAM 标签，希望控制 Lake Formation 访问权限，但没有任何变化。原因是什么？",
+    "optionA": "标签需要运行爬网程序",
+    "optionB": "IAM 标签需要混合模式",
+    "optionC": "IAM 标签与 LF-Tag 不同",
+    "optionD": "Lake Formation 仅读取列标签",
+    "explanation": "IAM 标签和 LF-Tag 不能互换。LF-Tag 用于授予 Lake Formation 权限，IAM 标签用于定义 IAM 策略。"
+  },
+  "DEA-SEC-008": {
+    "question": "数据湖需要为少数表启用 Lake Formation 权限，同时让 IAM 用户保留原有权限。哪项功能合适？",
+    "optionA": "LF-Tag 继承",
+    "optionB": "资源链接",
+    "optionC": "数据单元格筛选条件",
+    "optionD": "混合访问模式",
+    "explanation": "混合访问模式允许为选定的数据库和表启用 Lake Formation 权限，同时让现有 IAM 和 S3 用户保留原有访问权限。"
+  },
+  "DEA-SEC-009": {
+    "question": "Lake Formation 使用哪项服务向其他账户共享 Data Catalog 资源？",
+    "optionA": "AWS RAM",
+    "optionB": "AWS Organizations 服务控制策略",
+    "optionC": "S3 接入点",
+    "optionD": "AWS DataSync",
+    "explanation": "Lake Formation 通过 AWS Resource Access Manager (RAM) 与其他账户共享 Data Catalog 资源。"
+  },
+  "DEA-SEC-010": {
+    "question": "Lake Formation 中的一张表共享给了另一个 AWS 组织中的账户。该账户何时可以使用这张表？",
+    "optionA": "立即可用，无需操作",
+    "optionB": "管理员接受 RAM 邀请后",
+    "optionC": "AWS Support 批准共享请求后",
+    "optionD": "下次运行爬网程序后",
+    "explanation": "跨组织共享时，需要等接收账户的数据湖管理员接受 RAM 邀请。"
+  },
+  "DEA-SEC-011": {
+    "question": "账户 B 中的 Athena 需要查询账户 A 共享的 Data Catalog 表。账户 B 应创建什么？",
+    "optionA": "表的副本",
+    "optionB": "针对账户 A 存储桶的爬网程序",
+    "optionC": "资源链接",
+    "optionD": "新的存储桶策略",
+    "explanation": "Athena 和 Redshift Spectrum 需要通过资源链接查询其他账户共享的 Data Catalog 表。"
+  },
+  "DEA-SEC-012": {
+    "question": "IAM 主体直接收到跨账户共享的 Lake Formation 资源。它不能做什么？",
+    "optionA": "在 Athena 中查询",
+    "optionB": "查看表的描述",
+    "optionC": "读取共享的列",
+    "optionD": "转而与他人共享",
+    "explanation": "直接接收跨账户共享资源的 IAM 主体不能将该资源再共享给他人。"
+  },
+  "DEA-SEC-013": {
+    "question": "客户管理的 KMS 密钥启用了自动轮换，但未设置周期。它多久轮换一次？",
+    "optionA": "每 365 天",
+    "optionB": "每 90 天",
+    "optionC": "每 180 天",
+    "optionD": "每 730 天",
+    "explanation": "可为客户管理的密钥选择启用自动轮换。启用但未设置周期时，密钥每 365 天轮换一次。"
+  },
+  "DEA-SEC-014": {
+    "question": "AWS 管理的 KMS 密钥多久轮换一次？",
+    "optionA": "每 90 天",
+    "optionB": "每年",
+    "optionC": "仅按请求轮换",
+    "optionD": "每 2 年",
+    "explanation": "AWS 管理的 KMS 密钥每年轮换一次，不能关闭轮换或更改轮换计划。"
+  },
+  "DEA-SEC-015": {
+    "question": "哪种 KMS 密钥不能关闭轮换或更改轮换计划？",
+    "optionA": "客户管理的密钥",
+    "optionB": "多区域密钥",
+    "optionC": "AWS 管理的密钥",
+    "optionD": "通过授权共享的密钥",
+    "explanation": "AWS 管理的 KMS 密钥每年轮换一次，不能关闭轮换或更改轮换计划。"
+  },
+  "DEA-SEC-016": {
+    "question": "KMS 密钥轮换后，密钥 ID 会怎样？",
+    "optionA": "更换为新 ID",
+    "optionB": "添加版本后缀",
+    "optionC": "改指向新别名",
+    "optionD": "保持不变",
+    "explanation": "轮换只改变密钥材料，密钥 ID 不变。旧密钥材料会保留，以便仍可解密先前的密文。"
+  },
+  "DEA-SEC-017": {
+    "question": "S3 存储桶用于 SSE-KMS 的 KMS 密钥发生轮换。之前加密的对象会怎样？",
+    "optionA": "不会重新加密",
+    "optionB": "在后台重新加密",
+    "optionC": "变得不可读",
+    "optionD": "下次读取时重新加密",
+    "explanation": "轮换 KMS 密钥不会重新加密现有数据，也不会轮换已生成的数据密钥。"
+  },
+  "DEA-SEC-018": {
+    "question": "如何轮换非对称 KMS 密钥？",
+    "optionA": "启用自动轮换",
+    "optionB": "创建新密钥，再迁移别名",
+    "optionC": "执行按需轮换",
+    "optionD": "向其中重新导入新的密钥材料",
+    "explanation": "非对称密钥、HMAC 密钥和自定义密钥存储中的密钥不支持自动轮换，因此采用创建新密钥再迁移别名的方式轮换。"
+  },
+  "DEA-SEC-019": {
+    "question": "按 2026 年的 KMS 规则，使用导入密钥材料的对称 KMS 密钥支持哪种轮换方式？",
+    "optionA": "仅自动轮换",
+    "optionB": "两种都支持",
+    "optionC": "仅按需轮换",
+    "optionD": "两种都不支持",
+    "explanation": "根据当前 KMS 文档，使用导入密钥材料的对称密钥可在导入新材料后执行按需轮换。自动轮换只适用于使用 KMS 生成的密钥材料的密钥。"
+  },
+  "DEA-SEC-020": {
+    "question": "某个加密资源需要共享给另一个账户。必须使用哪种 KMS 密钥加密该资源？",
+    "optionA": "AWS 管理的密钥",
+    "optionB": "AWS 拥有的密钥",
+    "optionC": "任意对称密钥",
+    "optionD": "客户管理的密钥",
+    "explanation": "用 AWS 管理的密钥加密的资源不能与其他账户共享，因此跨账户共享需要客户管理的密钥。"
+  },
+  "DEA-SEC-021": {
+    "question": "用户的 IAM 策略允许对某密钥执行 kms:Decrypt，但调用仍被拒绝。可能的原因是什么？",
+    "optionA": "密钥策略不允许通过 IAM 策略授权",
+    "optionB": "该密钥开启了轮换",
+    "optionC": "密钥有生效中的授权",
+    "optionD": "未开启 CloudTrail 日志记录",
+    "explanation": "只有在密钥策略允许通过 IAM 策略授权或指定了该主体时，IAM 策略才能授予 KMS 密钥访问权限。"
+  },
+  "DEA-SEC-022": {
+    "question": "账户 B 中的角色需要使用账户 A 中的 KMS 密钥。密钥策略已允许账户 B 访问。还需要什么？",
+    "optionA": "无需其他设置",
+    "optionB": "账户 B 中的 IAM 策略",
+    "optionC": "账户 A 中启用密钥轮换",
+    "optionD": "账户 B 中有匹配的别名",
+    "explanation": "跨账户使用密钥时，仅有密钥策略还不够。调用方的 IAM 策略也必须允许该调用。"
+  },
+  "DEA-SEC-023": {
+    "question": "一个 Glue 作业只在一次运行时需要使用某个 KMS 密钥，又不能修改密钥策略。应使用什么？",
+    "optionA": "新密钥别名",
+    "optionB": "密钥轮换",
+    "optionC": "KMS 授权",
+    "optionD": "密钥上的 LF-Tag",
+    "explanation": "KMS 授权可让主体或 AWS 服务临时使用密钥，例如运行一次作业，无需修改密钥策略。"
+  },
+  "DEA-SEC-024": {
+    "question": "CloudTrail 跟踪必须记录每次 S3 GetObject 调用。需要启用什么？",
+    "optionA": "管理事件",
+    "optionB": "CloudTrail Insights",
+    "optionC": "事件历史记录",
+    "optionD": "数据事件",
+    "explanation": "跟踪默认记录管理事件。只有经过配置，才会记录 S3 GetObject 和 Lambda Invoke 等数据事件。"
+  },
+  "DEA-SEC-025": {
+    "question": "新建的 CloudTrail 跟踪默认记录哪些事件？",
+    "optionA": "管理事件",
+    "optionB": "数据事件",
+    "optionC": "Insights 事件",
+    "optionD": "所有类型的事件",
+    "explanation": "CloudTrail 跟踪默认记录管理事件。数据事件需要配置后才会记录。"
+  },
+  "DEA-SEC-026": {
+    "question": "CloudTrail 事件历史记录中的管理事件最早可追溯到多久以前？",
+    "optionA": "30 天",
+    "optionB": "90 天",
+    "optionC": "1 年",
+    "optionD": "7 年",
+    "explanation": "CloudTrail 事件历史记录可免费显示某区域最近 90 天的管理事件，无需创建跟踪。"
+  },
+  "DEA-SEC-027": {
+    "question": "审计师需要查看某区域上个月的安全组变更，但该区域没有创建跟踪。可以在哪里免费查看？",
+    "optionA": "CloudTrail Lake 数据存储",
+    "optionB": "S3 服务器访问日志",
+    "optionC": "CloudTrail 事件历史记录",
+    "optionD": "VPC 流日志",
+    "explanation": "事件历史记录可免费显示某区域最近 90 天的管理事件，无需创建跟踪。"
+  },
+  "DEA-SEC-028": {
+    "question": "安全团队需要用 SQL 分析组织内所有区域和账户的 API 活动。哪项功能合适？",
+    "optionA": "CloudTrail 事件历史记录",
+    "optionB": "CloudWatch 指标",
+    "optionC": "VPC 流日志",
+    "optionD": "CloudTrail Lake",
+    "explanation": "与事件历史记录不同，CloudTrail Lake 事件数据存储支持跨属性、跨区域和跨组织内账户查询。"
+  },
+  "DEA-SEC-029": {
+    "question": "CloudTrail Lake 能做而 CloudTrail 事件历史记录不能做的是什么？",
+    "optionA": "跨账户查询",
+    "optionB": "显示管理事件",
+    "optionC": "涵盖最近 90 天",
+    "optionD": "按事件名称查找",
+    "explanation": "CloudTrail Lake 可以跨区域和组织内的多个账户查询。事件历史记录只涵盖一个区域最近 90 天的事件。"
+  },
+  "DEA-SEC-030": {
+    "question": "Amazon Macie 要扫描 Amazon RDS 中的客户数据。首先需要做什么？",
+    "optionA": "为 RDS 启用 Macie",
+    "optionB": "将数据导出到 S3",
+    "optionC": "添加自定义标识符",
+    "optionD": "运行 Glue 爬网程序",
+    "explanation": "Macie 只分析 S3 通用存储桶中的对象，因此 RDS 或 DynamoDB 的数据必须先导出到 S3。"
+  },
+  "DEA-SEC-031": {
+    "question": "Amazon Macie 可以直接分析哪种数据存储？",
+    "optionA": "DynamoDB 表",
+    "optionB": "RDS 数据库",
+    "optionC": "S3 通用存储桶",
+    "optionD": "Redshift 集群",
+    "explanation": "Amazon Macie 仅分析 S3 通用存储桶中的对象。"
+  },
+  "DEA-SEC-032": {
+    "question": "一个 Macie 发现作业每天运行，采样深度设为 10%。Macie 以什么为单位随机抽样分析？",
+    "optionA": "范围内的 S3 存储桶",
+    "optionB": "每个对象中的记录",
+    "optionC": "每个对象中的字节",
+    "optionD": "符合条件的 S3 对象",
+    "explanation": "Macie 随机选取最多 10% 的符合条件的对象，并分析每个所选对象中的全部数据。每日计划控制作业的运行时间。"
+  },
+  "DEA-SEC-033": {
+    "question": "团队每周要用 Macie 对指定的三个 S3 存储桶进行全面扫描。哪项功能合适？",
+    "optionA": "定期运行的发现作业",
+    "optionB": "自动发现",
+    "optionC": "允许列表",
+    "optionD": "托管标识符",
+    "explanation": "Macie 发现作业可一次性或按计划分析选定的存储桶。自动发现则会对对象抽样。"
+  },
+  "DEA-SEC-034": {
+    "question": "员工编号的格式类似 EMP-123456。Macie 如何检测此类编号？",
+    "optionA": "托管数据标识符",
+    "optionB": "自定义数据标识符",
+    "optionC": "允许列表",
+    "optionD": "自动发现",
+    "explanation": "Macie 的自定义数据标识符是正则表达式，还可使用字符序列和邻近规则细化匹配条件。"
+  },
+  "DEA-SEC-035": {
+    "question": "Macie 自定义数据标识符用什么匹配文本？",
+    "optionA": "Grok 模式",
+    "optionB": "jq 表达式",
+    "optionC": "正则表达式",
+    "optionD": "SQL 查询",
+    "explanation": "Macie 自定义数据标识符是正则表达式，还可使用字符序列和邻近规则细化匹配条件。"
+  },
+  "DEA-SEC-036": {
+    "question": "Macie 反复报告一个已知的公开测试卡号。如何停止生成此类发现结果？",
+    "optionA": "降低采样深度",
+    "optionB": "添加自定义标识符",
+    "optionC": "暂停自动发现",
+    "optionD": "将其加入允许列表",
+    "explanation": "Macie 允许列表指定应忽略的文本，即使这些文本匹配托管或自定义数据标识符也会忽略。"
+  }
+}

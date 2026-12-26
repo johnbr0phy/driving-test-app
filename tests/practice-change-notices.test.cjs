@@ -8,6 +8,8 @@ const { renderToStaticMarkup } = require("react-dom/server");
 const { DmvRuleChange } = require("../components/dmv/DmvRuleChange");
 
 test("producer exam changes only apply to their own jurisdiction and license", () => {
+  assert.match(facts["insurance-nh"].rows.find(row => row.label === "Vendor").value, /ended July 6, 2026.*12-63/);
+  assert.doesNotMatch(facts["pnc-nh"].rows.find(row => row.label === "Vendor").value, /12-63/);
   for (const prefix of ["insurance", "pnc"]) {
     const vendor = state => facts[prefix + "-" + state].rows.find(row => row.label === "Vendor");
     assert.match(vendor("ca").value, /January 1, 2027.*in person/);

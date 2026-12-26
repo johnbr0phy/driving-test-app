@@ -1,0 +1,58 @@
+{
+  "landingPath": "/ko/moui-gosa/az-305",
+  "locale": "ko-KR",
+  "name": "Microsoft AZ-305 한국어 모의고사",
+  "shortName": "Microsoft AZ-305",
+  "examLabel": "AZ-305 시험",
+  "fullName": "Microsoft AZ-305 Azure 인프라 솔루션 설계",
+  "trainingSets": {
+    "1": {
+      "name": "ID, 거버넌스와 모니터링",
+      "weightLabel": "50문항 중 14문항"
+    },
+    "2": {
+      "name": "데이터 스토리지와 통합",
+      "weightLabel": "50문항 중 11문항"
+    },
+    "3": {
+      "name": "비즈니스 연속성",
+      "weightLabel": "50문항 중 9문항"
+    },
+    "4": {
+      "name": "컴퓨팅과 애플리케이션 아키텍처",
+      "weightLabel": "50문항 중 9문항"
+    },
+    "5": {
+      "name": "네트워크와 마이그레이션",
+      "weightLabel": "50문항 중 7문항"
+    }
+  },
+  "categoryLabels": {
+    "az305Identity": "인증과 권한 부여",
+    "az305Governance": "거버넌스",
+    "az305Monitor": "로깅과 모니터링",
+    "az305Relational": "관계형 데이터",
+    "az305NonRelational": "반정형 및 비정형 데이터",
+    "az305Integration": "데이터 통합과 분석",
+    "az305Backup": "백업과 재해 복구",
+    "az305HighAvail": "고가용성",
+    "az305Compute": "컴퓨팅 솔루션",
+    "az305AppArch": "애플리케이션 아키텍처",
+    "az305Migration": "마이그레이션",
+    "az305Network": "네트워크 솔루션"
+  },
+  "copy": {
+    "guestPrompt": "진행 상황을 저장하고 틀린 문제를 복습하려면",
+    "trainingHeading": "영역별 연습",
+    "trainingSub": "연습 세트를 선택하고 문제를 풀 때마다 해설을 읽어 보세요.",
+    "testsHeading": "모의고사 · 회당 50문항",
+    "heroSubs": [
+      "Azure RBAC는 허용되는 작업을 결정하고 Azure Policy는 리소스의 상태를 평가합니다.",
+      "RTO는 허용 가능한 최대 서비스 중단 시간을, RPO는 허용 가능한 데이터 손실을 시간 단위로 나타냅니다.",
+      "모의고사 50문항을 풀어 보세요.",
+      "Azure Load Balancer는 4계층에서 TCP와 UDP 트래픽을 분산합니다. Application Gateway는 7계층에서 지역 내 웹 트래픽을 처리합니다.",
+      "모든 영역과 모의고사를 마쳤습니다. 결과를 확인하세요."
+    ],
+    "sourceLine": "Tigertest가 직접 만든 AZ-305 연습 문제입니다. 성적은 맞힌 문항 수로 표시됩니다."
+  }
+}

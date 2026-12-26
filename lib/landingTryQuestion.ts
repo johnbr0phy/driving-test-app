@@ -244,7 +244,9 @@ export function pickLandingTryQuestion(dashboardHref: string, lang?: TestLanguag
   const order = [0, 1, 2, 3].map((i) => (i + r) % 4);
   const routes = getExamRoutes(base.id, language);
   const practice = routes.training(setNumber, part);
-  const german = language === "de" && new URLSearchParams(dashboardHref.split("?")[1]).get("lang") === "de";
+  // A learner can open the sample link in a new tab before the dashboard
+  // saves the language. Keep a split training set's part parameter intact.
+  const explicit = (language === "ko" || language === "de") && base.translations?.[language];
   return {
     examId: base.id,
     setId: examSetId(base, setNumber),
@@ -255,6 +257,6 @@ export function pickLandingTryQuestion(dashboardHref: string, lang?: TestLanguag
     correctIndex: order.indexOf(key),
     optionOrder: order.map((i) => LETTERS[i]).join(""),
     explanation: q.explanation,
-    practiceHref: german ? practice + (part ? "&lang=de" : "?lang=de") : practice,
+    practiceHref: explicit ? practice + (practice.includes("?") ? "&" : "?") + "lang=" + language : practice,
   };
 }

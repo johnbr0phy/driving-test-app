@@ -41,9 +41,9 @@ export function mayForwardToVariant(family: ExamConfig, variant: ExamConfig | un
   return !examHasWork(family, work) || examHasWork(variant, work);
 }
 
-/** Preserve Spanish when moving between national and state practice. An
+/** Preserve Spanish or Korean when moving between national and state practice. An
  * English-only destination keeps its own language and saved preference. */
 export function stateDashboardHref(target: ExamConfig, lang: TestLanguage): string {
   const url = getExamRoutes(target.id).dashboard;
-  return lang === "es" && target.translations?.es ? `${url}?lang=es` : url;
+  return (lang === "es" || lang === "ko") && target.translations?.[lang] ? `${url}?lang=${lang}` : url;
 }

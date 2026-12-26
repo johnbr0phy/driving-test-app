@@ -82,3 +82,14 @@ Sixteen previously confirmed changes now have additional guidance. The status to
 - The [AICPA summary](https://assets.ctfassets.net/rb9cdnjh59cm/5CsrSRU2mFGsmWEo9FqwLy/83e5ec97beab5daff376dba518589e75/Summary_of_Changes_to_the_Exam_Blueprints_effective_01012027.pdf) distinguishes five section changes. CPAREG-INC-010 correctly classifies the $6,500 exchange less $4,000 basis after eight months. The CSV records the remaining AUD, BAR and ISC questions to investigate. Both the AHIMA and AICPA documents were readable for the comparison, but DNS resolution failed for the bank evidence verifier. No item edits proceeded to independent review.
 - Series 63, 65 and 66 now distinguish enrollment windows from in-person delivery. HKSI Paper 1 and IF1 identify the applicable syllabus dates. Both Wyoming producer pages explain the resident fingerprint requirement. Only the two Wyoming state fact entries changed. The shared file hash was refreshed for existing approvals after checking each approved entry for equality.
 - Washington, Mississippi and Minnesota link to their own licensing or test guidance in all ten offered language routes across these three states. These notices are separate from the four earlier DMV warnings about pending answer corrections.
+
+## Fifth pass, December 26
+
+Guidance for 24 confirmed changes covers 30 landing routes. The CSV records the affected exams. Shared requirements were checked once and scoped to the applicable routes, including the three Finnish categories, the two payroll credentials, the two London driver types and Maryland Class C in five languages. The Massachusetts CNA date remains an estimate. Only that state's CNA fact record changed. Each previously approved state entry was checked for equality before refreshing the shared fact file digest. No question edits or new badge approvals.
+
+### Residual checklist
+
+- **Bank evidence and independent review.** Keep the eight item scopes on hold (CA, CO, NH and VA DMV, California notary, R-410A, UK car and UK motorcycle). Use the CSV's exact item notes. Do not treat landing guidance as a repair.
+- **Owner access or detail.** Confirm CBR pricing for A and B, NFA notice I-26-21 before quoting new day counts, and specific AQA maths paper changes before adding format claims. Do not copy FINRA periods onto Series 3.
+- **Final specifications or agency dates.** Await the final Massachusetts CNA roll-out, SIA role specifications and dated NASAA advertising update. Retain regional and exam-language exceptions.
+- **Content comparison.** The CCA AI tasks, CPA examples, SC-200 objectives, new CCSE manual, state producer law outlines and future payroll figures still need scoped, sourced review. The review queue remains at 706 scoped unchanged, 208 changes, 226 unknown and 98 source blocked. A confirmed change may be fully reflected on a page or may concern administration only.

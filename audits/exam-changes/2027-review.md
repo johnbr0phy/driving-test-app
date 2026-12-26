@@ -6,7 +6,7 @@ The union of ALL_EXAMS, EXAMS_V2 and 51 DMV jurisdictions matches the 1,239 reco
 
 ## How to resume
 
-- Filter `review` for unknown (1,210) and source blocked (2). Of 28 checked here, 19 have a confirmed change and 7 are unchanged on the specified comparison. Each result covers only its stated scope. A changed notice does not establish a changed question. No row certifies every item, fee or translation.
+- Filter `review` for unknown (1,188) and source blocked (3). Of 52 examined here, 38 have a confirmed change and 9 are unchanged on the specified comparison. Two German driving exams remain unknown after a partial check. Each result covers only its stated scope. A changed notice does not establish a changed question. For JAIIB the date is a recurring cutoff. No row certifies every item, fee or translation.
 - First finish dates through January, including open follow-ups in checked rows. In queue 1 filter `tracker_dates_unverified` for 2027-01 and check older overdue notices too. Then check major and licensing exams in queue 2, other missing or unclear scans in 3 and remaining prior negatives in 4. Queue 2 is a subject-based priority estimate, not traffic data.
 - For unknown rows, the URL is a starting point only, drawn from the old scan, [freshness events](../../lib/examFreshness.json), handbook, state rows or source registry. The two generic US families have no single exam owner. Look up every event by exam ID in both trackers, including entries with more than one date. Tracker dates may be reminders, estimates or superseded. Do not publish them as effective dates.
 - Use the owner's live directory, controlling outline and change notices. Replace the lead with the checked URL, record the exact date or only the published precision, what changed and which surfaces need work. Add a review date for subsequent batches. A blocked source holds that specific claim only. Cross-check new facts independently before repair. Keep question, translation, access and indexing changes out of this file.
@@ -19,3 +19,11 @@ The union of ALL_EXAMS, EXAMS_V2 and 51 DMV jurisdictions matches the 1,239 reco
 CII IF1 [2026](https://media.umbraco.io/ciigroup-dxp/hk0akzjb/if1_insurance_legal_and_regulatory_examination_syllabus.pdf) and [2027](https://media.umbraco.io/ciigroup-dxp/5xxl5x44/if1_insurance_legal_and_regulatory_examination_syllabus.pdf) retain the tested outcomes and question allocations. This does not establish that every legal example is current.
 
 HSPA's [outline](https://myhspa.org/wp-content/uploads/2026/03/HSPA_CHL_Content_Outline_2026.pdf) returned a challenge. The owner page confirms the restart only. For Series 26, also review the [December 21 amendment](https://www.finra.org/rules-guidance/rulebooks/finra-rules/3130) and locate the controlling version of [Rule 1240](https://www.finra.org/rules-guidance/rulebooks/finra-rules/1240) before relying on the January 1 tracker entry.
+
+## Additional sources for the second batch
+
+The [Series 63](https://www.nasaa.org/exams/study-guides/series-63-exam-content-outline/), [65](https://www.nasaa.org/exams/study-guides/series-65-exam-content-outline/) and [66](https://www.nasaa.org/exams/study-guides/series-66-exam-content-outline/) outlines mention early 2027 without an exact date for adviser advertising changes. Keep this separate from the [January 4 NASAA rules](https://www.nasaa.org/exams/exam-faqs/) and FINRA's January 19 policy.
+
+The [ACA code](https://manifold.counseling.org/projects/aca-code-of-ethics) takes effect February 15. The [NCMHCE exam specifications](https://www.cce-global.org/Assets/exams/NCMHCE_exam_spec_2027.pdf) apply July 1. For German theory exams, the [training regulation draft](https://www.bmv.de/SharedDocs/DE/Anlage/Gesetze/Gesetze-21/verordnung-zur-modernisierung-der-fahrschulausbildung.pdf?__blob=publicationFile) is insufficient evidence of the changeover date.
+
+Next, resolve the January records for the DMV states, state insurance and real estate, including dated statutory changes. Check the R410A exception against EPA and the governing rule before any item edits. Verify renewal and eligibility separately from exam outlines.

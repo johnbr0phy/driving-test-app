@@ -2,4 +2,6 @@
 
 German practice at `/de/cisa-uebungstest` preserves all 200 English IDs, scoring and access. [ISACA](https://www.isaca.org/credentialing/cisa) lists German as an exam language. The landing stays on index hold.
 
+Japanese practice at `/jp/cisa` uses the same 200 question IDs, scoring and access rules as English. The [exam owner](https://www.isaca.org/credentialing/cisa) lists Japanese. The landing remains on index hold.
+
 [ISACA lists Korean for CISA](https://www.isaca.org/credentialing/cisa). Korean practice shares all 200 original IDs, grading and access rules. The landing at `/ko/moui-gosa/cisa` is held from indexing and limits playable and printed questions and Quiz markup to guest content.

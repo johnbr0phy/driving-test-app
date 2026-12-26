@@ -94,6 +94,14 @@ import awsscsKo from "./examTranslations/awsscs.ko.json";
 import pl300Ko from "./examTranslations/pl300.ko.json";
 import pl300Fr from "./examTranslations/pl300.fr.json";
 import pl300Ja from "./examTranslations/pl300.ja.json";
+import nscacptJa from "./examTranslations/nscacpt.ja.json";
+import kcnaJa from "./examTranslations/kcna.ja.json";
+import gcworkspaceJa from "./examTranslations/gcworkspace.ja.json";
+import genaileaderJa from "./examTranslations/genaileader.ja.json";
+import gcpaceJa from "./examTranslations/gcpace.ja.json";
+import awsscsJa from "./examTranslations/awsscs.ja.json";
+import cisaJa from "./examTranslations/cisa.ja.json";
+import awsdeaJa from "./examTranslations/awsdea.ja.json";
 import ccspJa from "./examTranslations/ccsp.ja.json";
 import awssoaJa from "./examTranslations/awssoa.ja.json";
 import pl300Es from "./examTranslations/pl300.es.json";
@@ -12471,8 +12479,9 @@ const genaileader: ExamConfig = {
   id: "genaileader",
   translations: {
     es: examTranslation(genaileaderEs),
+    ja: examTranslation(genaileaderJa),
   },
-  review: { es: "machine" },
+  review: { es: "machine", ja: "machine" },
   stateCode: "GENAILEADER",
   idBase: 57800,
   slug: "/google-generative-ai-leader",
@@ -12531,6 +12540,8 @@ const genaileader: ExamConfig = {
 // blocks preserve the 44/28/16/12 percentages; not full-length 60-question mocks.
 const kcna: ExamConfig = {
   "id": "kcna",
+  translations: { ja: examTranslation(kcnaJa) },
+  review: { ja: "machine" },
   "stateCode": "KCNA",
   "idBase": 57600,
   "slug": "/kubernetes-cloud-native-associate",
@@ -20013,8 +20024,8 @@ const auhr: ExamConfig = {
 
 const awsdea: ExamConfig = {
   id: "awsdea",
-  translations: { ko: examTranslation(awsdeaKo) },
-  review: { ko: "machine" },
+  translations: { ja: examTranslation(awsdeaJa), ko: examTranslation(awsdeaKo) },
+  review: { ja: "machine", ko: "machine" },
   stateCode: "AWSDEA",
   idBase: 68600,
   slug: "/aws-data-engineer",
@@ -20213,8 +20224,9 @@ const gcpace: ExamConfig = {
   id: "gcpace",
   translations: {
     es: examTranslation(gcpaceEs),
+    ja: examTranslation(gcpaceJa),
   },
-  review: { es: "machine" },
+  review: { es: "machine", ja: "machine" },
   stateCode: "GCPACE",
   idBase: 69800,
   slug: "/google-cloud-associate-cloud-engineer",
@@ -26592,6 +26604,8 @@ const praxis5422: ExamConfig = {
 
 const gcworkspace: ExamConfig = {
   id: "gcworkspace",
+  translations: { ja: examTranslation(gcworkspaceJa) },
+  review: { ja: "machine" },
   stateCode: "GCWORKSPACE",
   idBase: 7475600,
   slug: "/associate-google-workspace-administrator",
@@ -27276,8 +27290,8 @@ const sfservice: ExamConfig = {
 
 const awsscs: ExamConfig = {
   id: "awsscs",
-  translations: { ko: examTranslation(awsscsKo) },
-  review: { ko: "machine" },
+  translations: { ja: examTranslation(awsscsJa), ko: examTranslation(awsscsKo) },
+  review: { ja: "machine", ko: "machine" },
   stateCode: "AWSSCS",
   idBase: 5910900,
   slug: "/aws-security-specialty",
@@ -28709,8 +28723,9 @@ const nscacpt: ExamConfig = {
   id: "nscacpt",
   translations: {
     es: examTranslation(nscacptEs),
+    ja: examTranslation(nscacptJa),
   },
-  review: { es: "machine" },
+  review: { es: "machine", ja: "machine" },
   stateCode: "NSCACPT",
   idBase: 51500,
   slug: "/nsca-cpt",
@@ -38564,10 +38579,11 @@ const cisa: ExamConfig = {
   id: "cisa",
   translations: {
     es: examTranslation(cisaEs),
+    ja: examTranslation(cisaJa),
     de: examTranslation(cisaDe),
     ko: examTranslation(cisaKo),
   },
-  review: { es: "machine", de: "machine", ko: "machine" },
+  review: { es: "machine", de: "machine", ja: "machine", ko: "machine" },
   stateCode: "CISA",
   idBase: 17100,
   slug: "/cisa",

@@ -1,0 +1,103 @@
+{
+  "metaTitle": "KCNA 日本語模擬試験（2027年の練習用）｜Kubernetesとクラウドネイティブの解説付き200問",
+  "metaDescription": "Kubernetes and Cloud Native Associate（KCNA）の解説付き練習問題200問。Pod、Service、ストレージ、RBAC、GitOps、Helm、可観測性を分野別練習と各50問の模擬試験で学べます。",
+  "keywords": "KCNA, Kubernetes and Cloud Native Associate, CNCF, Kubernetes, 模擬試験",
+  "breadcrumb": {
+    "home": "ホーム",
+    "allTests": "試験一覧",
+    "current": "KCNA"
+  },
+  "h1": "KCNA 日本語模擬試験 2027",
+  "subtitle": "CNCFのKCNAカリキュラムの4分野を日本語で練習できます。解説付きの全200問から、登録不要で無料で始められます。",
+  "facts": {
+    "h2": "KCNAの模擬試験では何が出題されますか？",
+    "answer": "Podの配置やDeploymentの更新、Serviceによる通信、永続ストレージ、RBACに加え、GitOps、Helm、Prometheus、分散トレースなどを扱います。",
+    "tigertest": "Tigertestでは問題が重複しない各50問の模擬試験を4回分用意しています。模擬試験1を含む全8ステップの半分を無料で利用でき、残りはPremiumで利用できます。",
+    "rows": [
+      {
+        "label": "Kubernetesの基礎",
+        "value": "50問中22問（44%）"
+      },
+      {
+        "label": "コンテナオーケストレーション",
+        "value": "50問中14問（28%）"
+      },
+      {
+        "label": "クラウドネイティブアプリのデリバリー",
+        "value": "50問中8問（16%）"
+      },
+      {
+        "label": "クラウドネイティブアーキテクチャ",
+        "value": "50問中6問（12%）"
+      }
+    ],
+    "footnote": "上記は各模擬試験の出題内訳です。練習の目標正答率は75%で、50問中38問以上の正解が必要です。練習の結果は本試験の合否を保証するものではありません。",
+    "source": {
+      "name": "Kubernetes and Cloud Native Associate（KCNA）",
+      "url": "https://training.linuxfoundation.org/certification/kubernetes-and-cloud-native-associate-kcna-jp/"
+    }
+  },
+  "howItWorks": {
+    "h2": "練習の進め方",
+    "cards": [
+      {
+        "h3": "分野を選んで練習",
+        "p": "まずはPod、ReplicaSet、Deploymentがそれぞれ何を管理するのかを確認しましょう。"
+      },
+      {
+        "h3": "模擬試験に挑戦",
+        "p": "50問に解答し、どの分野で失点したかを確認しましょう。"
+      },
+      {
+        "h3": "間違えた問題を復習",
+        "p": "解説で判断の根拠を確かめ、苦手な分野を練習してから再挑戦しましょう。"
+      }
+    ]
+  },
+  "topics": {
+    "h2": "練習できる分野",
+    "p": "Kubernetesの基礎を2つに分け、デリバリーとアーキテクチャをまとめた4パートで練習します。",
+    "items": [
+      "クラスターオブジェクトとワークロード",
+      "配置、イメージ、運用",
+      "コンテナオーケストレーション",
+      "デリバリーとアーキテクチャ"
+    ]
+  },
+  "howToPass": {
+    "h2": "選択肢を見分けるポイント",
+    "steps": [
+      {
+        "h3": "Podの配置と実行を区別する",
+        "p": "ノードを選ぶスケジューラーと、各ノードでコンテナの稼働を管理するkubeletの違いを整理しましょう。"
+      },
+      {
+        "h3": "通信の経路をたどる",
+        "p": "ServiceのセレクターとPodのラベルが一致するか、転送先のtargetPortでアプリが待ち受けているかを確認しましょう。"
+      },
+      {
+        "h3": "障害の調査に必要な情報を選ぶ",
+        "p": "個別のイベントはログ、時間に伴う変化は指標、サービスをまたぐ処理の経路は分散トレースで追うと整理できます。"
+      }
+    ]
+  },
+  "faqTitle": "よくある質問",
+  "faqs": [
+    {
+      "q": "KCNAの本試験は何問ですか？",
+      "a": "本試験はオンライン監督付きで、90分間に選択式の60問を解きます。Tigertestの模擬試験は各50問で、本試験より短い構成です。"
+    },
+    {
+      "q": "公式の試験問題ですか？",
+      "a": "いいえ。Tigertestが公開された一次資料に基づいて作成した四択の単一正解問題です。Tigertestは独立したサービスで、CNCFやLinux Foundationの公認を受けていません。"
+    },
+    {
+      "q": "KCNAは日本語で受験できますか？",
+      "a": "はい。Linux FoundationはKCNAの日本語試験を案内しています。Tigertestでもサイトの表示言語や国を変えずに出題言語を選べます。"
+    }
+  ],
+  "finalCta": {
+    "h2": "日本語の模擬試験に挑戦",
+    "p": "50問に解答して結果を確認しましょう。"
+  }
+}

@@ -30,6 +30,7 @@ export const metadata: Metadata = {
   alternates: {
     languages: examLandingAlternates("awsdea"),
     canonical: `${siteUrl}${path}`,
+    languages: examLandingAlternates("awsdea"),
   },
   openGraph: {
     title,

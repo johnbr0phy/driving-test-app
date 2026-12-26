@@ -1,0 +1,51 @@
+{
+  "landingPath": "/jp/google-cloud-associate-cloud-engineer",
+  "name": "Google Cloud Associate Cloud Engineer 日本語模擬試験",
+  "shortName": "Associate Cloud Engineer",
+  "examLabel": "Google Cloud Associate Cloud Engineer 試験",
+  "fullName": "Google Cloud Associate Cloud Engineer 認定試験",
+  "trainingSets": {
+    "1": {
+      "name": "プロジェクト、ポリシー、請求",
+      "weightLabel": "50問中10問"
+    },
+    "2": {
+      "name": "Compute Engine、GKE、Cloud Run",
+      "weightLabel": "50問中11問"
+    },
+    "3": {
+      "name": "ストレージ、データ、ネットワーク",
+      "weightLabel": "50問中12問"
+    },
+    "4": {
+      "name": "IAMとサービスアカウント",
+      "weightLabel": "50問中10問"
+    },
+    "5": {
+      "name": "モニタリング、ロギング、ツール",
+      "weightLabel": "50問中7問"
+    }
+  },
+  "categoryLabels": {
+    "gcpaceSetup": "環境設定（プロジェクト、ポリシー、請求）",
+    "gcpaceCompute": "コンピューティング（VM、GKE、Cloud Run）",
+    "gcpaceStorage": "ストレージとデータ",
+    "gcpaceNetwork": "ネットワーク",
+    "gcpaceOps": "モニタリング、ロギング、ツール",
+    "gcpaceAccess": "IAMとサービスアカウント"
+  },
+  "copy": {
+    "guestPrompt": "してAssociate Cloud Engineerの進捗を保存し、間違えた問題を復習しましょう。",
+    "trainingHeading": "分野別練習",
+    "trainingSub": "Associate Cloud Engineer試験ガイドの4分野を5セットに分けて練習します。プロジェクト、組織ポリシー、予算からCompute Engine、GKE、Cloud Storage、VPCファイアウォールルール、IAM、Cloud Loggingまで扱います。間違えた問題は習得するまで繰り返し出題されます。",
+    "testsHeading": "模擬試験（試験ガイドの分野別比率に沿った各50問、目標正答率70%）",
+    "heroSubs": [
+      "練習は5セット、模擬試験は4回分です。まずは「プロジェクト、ポリシー、請求」から始めましょう。",
+      "各分野を習得したら、模擬試験で力を試しましょう。",
+      "どの分野も模擬試験に出ます。この調子で練習を続けましょう。",
+      "間違えた問題を復習し、目標に届かなかった模擬試験に再挑戦しましょう。",
+      "すべて完了しました。Associate Cloud Engineer試験の受験を予約しましょう。"
+    ],
+    "sourceLine": "Google Cloud Associate Cloud Engineerの試験ガイドとGoogle Cloudドキュメントに基づくTigertest独自の問題です。Google Cloudの機能、デフォルト設定、名称は変わる場合があるため、最新の資料をご確認ください。"
+  }
+}

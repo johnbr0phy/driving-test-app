@@ -42,6 +42,7 @@ for (const examId of ["cisa", "awsdea", "awssoa", "pl300", "sc300", "az305", "dp
     const first = hero.tryQuestion;
     assert.equal(first.examId, examId);
     assert.ok(first.practiceHref.startsWith(exam.slug + "/practice/"));
+    assert.equal(new URL(first.practiceHref, "https://example.test").searchParams.get("lang"), "ko");
     assert.match(first.stem, /[가-힣]/);
     const rows = new Map(v1BankForAccess(exam, false).translations.ko.filter(q => q.question).map(q => [q.questionId, q]));
     const row = rows.get(first.questionId);

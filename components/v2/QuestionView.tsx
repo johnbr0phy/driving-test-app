@@ -167,8 +167,8 @@ export function QuestionView({ question, stimulus, optionOrder, answer, onAnswer
             disabled={disabled || reveal}
             value={typeof answer === "string" ? answer : ""}
             onChange={(e) => {
-              // Spanish mobile keyboards may offer a decimal comma only.
-              const raw = language === "es" ? e.target.value.replace(/,/g, ".") : e.target.value;
+              // Spanish and French mobile keyboards may offer a decimal comma only.
+              const raw = language === "es" || language === "fr" ? e.target.value.replace(/,/g, ".") : e.target.value;
               onAnswer(raw.replace(wholeNumber ? /[^0-9]/g : /[^0-9./-]/g, "").slice(0, 7));
             }}
             placeholder={wholeNumber ? t.numericPlaceholderWhole : t.numericPlaceholder}

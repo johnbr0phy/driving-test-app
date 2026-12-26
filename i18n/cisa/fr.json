@@ -1,0 +1,1602 @@
+{
+  "CISA-AUD-001": {
+    "question": "Quel est le principal objectif d’une charte d’audit des systèmes d’information (SI) ?",
+    "optionA": "Définir les pouvoirs et le périmètre de l’audit",
+    "optionB": "Énumérer les missions prévues pour l’année",
+    "optionC": "Décrire les tests à réaliser pour chaque audit",
+    "optionD": "Consigner la réponse de la direction aux constats",
+    "explanation": "La charte formalise le mandat en précisant la finalité, les pouvoirs, les responsabilités et les obligations de rendre compte de la fonction. Le plan annuel énumère les missions."
+  },
+  "CISA-AUD-002": {
+    "question": "Qui devrait approuver la charte d’audit interne des SI ?",
+    "optionA": "Le directeur des systèmes d’information",
+    "optionB": "Le conseil d’administration ou son comité d’audit",
+    "optionC": "Le responsable de l’audit des SI",
+    "optionD": "L’auditeur externe",
+    "explanation": "L’approbation par le conseil ou son comité d’audit confère son autorité à la fonction d’audit et protège son indépendance vis-à-vis de la direction auditée."
+  },
+  "CISA-AUD-003": {
+    "question": "Sur quoi devrait reposer le choix des domaines à inscrire au plan annuel d’audit des SI ?",
+    "optionA": "L’ordre retenu dans le plan de l’année précédente",
+    "optionB": "Les demandes du personnel d’exploitation informatique",
+    "optionC": "L’évaluation des risques des domaines auditables",
+    "optionD": "Les domaines les moins coûteux à auditer",
+    "explanation": "Un plan fondé sur les risques affecte les heures disponibles aux domaines où les objectifs de l’entreprise sont les plus menacés, puis revoit les priorités selon l’évolution des risques."
+  },
+  "CISA-AUD-004": {
+    "question": "L’an dernier, un auditeur des SI a participé à la conception des contrôles d’un système de paie. On lui demande maintenant de l’auditer. Quelle est la meilleure démarche ?",
+    "optionA": "L’auditer puisqu’il en connaît bien la conception",
+    "optionB": "L’auditer en excluant les contrôles de paie",
+    "optionC": "Faire examiner les travaux par les développeurs",
+    "optionD": "Signaler le conflit et se retirer",
+    "explanation": "Auditer ses propres travaux de conception compromet l’indépendance réelle et apparente. L’auditeur devrait le signaler pour permettre une réaffectation de la mission."
+  },
+  "CISA-AUD-005": {
+    "question": "Pendant les travaux sur place, un auditeur des SI relève des indices de fraude possible de la part d’un cadre. Que devrait-il faire en premier ?",
+    "optionA": "Alerter le niveau de direction approprié",
+    "optionB": "Interroger le cadre sur les écritures suspectes",
+    "optionC": "Étendre les tests pour prouver la fraude",
+    "optionD": "Avertir immédiatement la police",
+    "explanation": "Les normes prévoient de signaler rapidement les soupçons à la direction ou aux responsables de la gouvernance au niveau approprié, généralement au-dessus de la personne soupçonnée. Enquêter seul peut l’alerter et compromettre les preuves."
+  },
+  "CISA-AUD-006": {
+    "question": "Un auditeur des SI doit vérifier l’application des règles de longueur des mots de passe sur un serveur. Quelle source est la plus fiable ?",
+    "optionA": "Une capture d’écran envoyée par l’administrateur",
+    "optionB": "Les paramètres consultés directement sur le serveur",
+    "optionC": "Les explications orales de l’administrateur",
+    "optionD": "La politique de mots de passe elle-même",
+    "explanation": "Une preuve recueillie directement par l’auditeur est plus fiable qu’une preuve transmise par l’entité auditée. Une politique indique les attentes sans établir la configuration réelle."
+  },
+  "CISA-AUD-007": {
+    "question": "En fin de mois, un rapprochement signale les écarts entre deux grands livres après comptabilisation. De quel type de contrôle s’agit-il ?",
+    "optionA": "Préventif",
+    "optionB": "Dissuasif",
+    "optionC": "De détection",
+    "optionD": "Directif",
+    "explanation": "Le rapprochement détecte les erreurs après leur survenue. Un contrôle préventif, comme une validation à la saisie, empêcherait leur comptabilisation."
+  },
+  "CISA-AUD-008": {
+    "question": "Dans un petit service informatique, une même personne développe le code et le met en production. Quel contrôle compensatoire est le plus efficace ?",
+    "optionA": "Formation annuelle du développeur au codage sécurisé",
+    "optionB": "Mot de passe plus robuste pour cette personne",
+    "optionC": "Signature d’une charte d’utilisation acceptable",
+    "optionD": "Examen des journaux de déploiement par un supérieur",
+    "explanation": "Quand la séparation des tâches est impossible, un contrôle de détection assuré par un tiers réduit le risque de changements non autorisés. Un supérieur peut par exemple vérifier les mises en production."
+  },
+  "CISA-AUD-009": {
+    "question": "Un auditeur des SI prévoit très peu d’anomalies et veut en repérer au moins une s’il en existe, comme lors d’un examen de fraude. Quelle méthode d’échantillonnage convient le mieux ?",
+    "optionA": "Échantillonnage de découverte",
+    "optionB": "Échantillonnage stratifié par variables",
+    "optionC": "Échantillonnage au jugé sans méthode structurée",
+    "optionD": "Échantillonnage par unité monétaire",
+    "explanation": "L’échantillonnage de découverte est une forme de sondage par attributs adaptée à un taux d’écart attendu très faible. La taille de l’échantillon assure une probabilité donnée de repérer un cas."
+  },
+  "CISA-AUD-010": {
+    "question": "Quelle méthode d’échantillonnage permet de terminer les tests plus tôt si les premiers résultats révèlent très peu d’écarts ?",
+    "optionA": "Échantillonnage fondé sur le jugement",
+    "optionB": "Échantillonnage séquentiel",
+    "optionC": "Échantillonnage par grappes",
+    "optionD": "Échantillonnage systématique",
+    "explanation": "Le sondage séquentiel procède par étapes. L’auditeur peut arrêter les tests dès que les résultats permettent de conclure, évitant un échantillon trop grand quand les erreurs sont rares."
+  },
+  "CISA-AUD-011": {
+    "question": "Quel est le principal avantage de l’échantillonnage statistique sur celui fondé sur le jugement ?",
+    "optionA": "Il exige toujours un échantillon plus petit",
+    "optionB": "Il dispense l’auditeur d’exercer son jugement",
+    "optionC": "Il permet de quantifier le risque d’échantillonnage",
+    "optionD": "Il examine chaque élément de la population",
+    "explanation": "On peut quantifier la probabilité que l’échantillon représente mal la population. L’auditeur doit encore exercer son jugement pour fixer le niveau de confiance et l’erreur tolérable."
+  },
+  "CISA-AUD-012": {
+    "question": "Un auditeur des SI va utiliser un logiciel d’audit directement sur une base de production. Quel accès devrait-il recevoir ?",
+    "optionA": "Tous les droits de modification sur chaque table",
+    "optionB": "Le compte personnel de l’administrateur de la base",
+    "optionC": "Le compte partagé de l’équipe informatique",
+    "optionD": "La lecture seule des données nécessaires",
+    "explanation": "Les travaux d’audit doivent laisser les données de production intactes. Un accès en lecture seule limité au nécessaire et journalisé au nom de l’auditeur protège les données et les preuves."
+  },
+  "CISA-AUD-013": {
+    "question": "Quelle technique d’audit traite des opérations fictives pour une entité factice en même temps que les données réelles du système de production ?",
+    "optionA": "Dispositif de test intégré",
+    "optionB": "Simulation parallèle",
+    "optionC": "Technique de l’instantané",
+    "optionD": "Logiciel d’audit généralisé (GAS)",
+    "explanation": "Le dispositif de test intégré crée une entité fictive dans les fichiers de production et lui applique des opérations de test pour comparer les résultats aux valeurs attendues. Il faut contrepasser ces écritures pour ne pas fausser les rapports réels."
+  },
+  "CISA-AUD-014": {
+    "question": "Quelle technique d’audit continu place dans une application des routines qui enregistrent les opérations répondant aux critères de l’audit ?",
+    "optionA": "Dispositif de test intégré",
+    "optionB": "Module d’audit intégré",
+    "optionC": "Simulation parallèle",
+    "optionD": "Évaluation du système par cas de référence",
+    "explanation": "Un module d’audit intégré, parfois appelé SCARF, réside dans l’application et consigne les opérations sélectionnées dans un fichier d’audit pour examen ultérieur."
+  },
+  "CISA-AUD-015": {
+    "question": "Dans quel environnement les techniques d’audit continu sont-elles les plus utiles ?",
+    "optionA": "Un système avec peu d’opérations de grande valeur",
+    "optionB": "Un système hors ligne exécuté chaque trimestre",
+    "optionC": "Un système dématérialisé à fort volume",
+    "optionD": "Des procédures manuelles entièrement documentées sur papier",
+    "explanation": "Lorsque les opérations sont nombreuses et les preuves uniquement électroniques, l’audit continu permet de tester pendant le traitement, avant que la piste ne disparaisse."
+  },
+  "CISA-AUD-016": {
+    "question": "Un auditeur des SI écrit un programme qui recalcule les commissions sur les ventes réelles et compare le résultat à celui de la production. Quelle est cette technique ?",
+    "optionA": "Données de test",
+    "optionB": "Marquage et traçage",
+    "optionC": "Comparaison de code",
+    "optionD": "Simulation parallèle",
+    "explanation": "En simulation parallèle, le programme de l’auditeur traite les données réelles et les résultats sont comparés. La méthode des données de test fait l’inverse en soumettant les données de l’auditeur au programme de production."
+  },
+  "CISA-AUD-017": {
+    "question": "La direction conteste un constat lors de la réunion de clôture. Que devrait faire l’auditeur des SI ?",
+    "optionA": "Présenter le constat avec la réponse de la direction",
+    "optionB": "Retirer le constat du rapport",
+    "optionC": "Retarder le rapport jusqu’à un accord",
+    "optionD": "Atténuer le constat pour obtenir un accord",
+    "explanation": "L’auditeur reste objectif en présentant le constat étayé et le point de vue de la direction pour que les lecteurs disposent des deux. Ce sont les preuves qui déterminent le contenu du rapport."
+  },
+  "CISA-AUD-018": {
+    "question": "Quel est l’objectif principal de la réunion de clôture à la fin des travaux d’audit sur place ?",
+    "optionA": "Convenir du périmètre et du plan d’audit de l’année suivante",
+    "optionB": "Confirmer les faits à l’origine des constats",
+    "optionC": "Recueillir les preuves d’audit restantes",
+    "optionD": "Approuver le budget définitif de l’audit",
+    "explanation": "Discuter des constats avant la diffusion du rapport permet à l’entité auditée de corriger les erreurs factuelles et de commencer à planifier les mesures correctives. Le rapport final gagne ainsi en exactitude."
+  },
+  "CISA-AUD-019": {
+    "question": "Qui doit mettre en œuvre les mesures correctives convenues à la suite d’un rapport d’audit des SI ?",
+    "optionA": "L’équipe d’audit des SI",
+    "optionB": "L’auditeur externe",
+    "optionC": "La direction de l’entité auditée",
+    "optionD": "Le comité d’audit",
+    "explanation": "La direction est responsable de ses contrôles et des corrections. L’auditeur effectue le suivi et rend compte de la mise en œuvre des mesures convenues, ce qui préserve son indépendance."
+  },
+  "CISA-AUD-020": {
+    "question": "La direction décide d’accepter le risque associé à un constat d’audit à haut risque sans le corriger. Que devrait faire l’auditeur des SI ?",
+    "optionA": "Corriger le contrôle à la place de la direction",
+    "optionB": "Clore le constat sans autre mesure",
+    "optionC": "Répéter l’audit jusqu’à la correction",
+    "optionD": "Faire valider la décision par la direction générale",
+    "explanation": "La direction peut accepter un risque, mais une personne habilitée devrait consigner cette décision. Si le risque dépasse l’appétence de l’organisation, l’auditeur saisit le comité d’audit."
+  },
+  "CISA-AUD-021": {
+    "question": "L’entité auditée refuse à un auditeur des SI l’accès aux fichiers de configuration d’un serveur critique. Que devrait-il faire ?",
+    "optionA": "Signaler la limitation du périmètre",
+    "optionB": "Exclure le serveur sans commentaire",
+    "optionC": "Se fier aux dires de l’administrateur",
+    "optionD": "Obtenir les fichiers sans autorisation",
+    "explanation": "Une limitation du périmètre peut affecter l’opinion d’audit. Il faut donc la signaler à la direction et au comité d’audit et la mentionner dans le rapport."
+  },
+  "CISA-AUD-022": {
+    "question": "Quel est le principal avantage d’un programme d’autoévaluation des contrôles ?",
+    "optionA": "Il remplace la fonction d’audit interne",
+    "optionB": "Il responsabilise les propriétaires des processus à l’égard de leurs contrôles",
+    "optionC": "Il supprime le besoin d’audit externe",
+    "optionD": "Il transfère les tâches de contrôle aux auditeurs",
+    "explanation": "Les responsables de processus évaluent leurs propres contrôles, prennent conscience des enjeux et repèrent les problèmes tôt. L’autoévaluation appuie l’audit sans le remplacer."
+  },
+  "CISA-AUD-023": {
+    "question": "Quel élément probant est le plus faible lorsqu’il est utilisé seul ?",
+    "optionA": "Un journal d’audit généré par le système",
+    "optionB": "Le résultat d’une réexécution par l’auditeur",
+    "optionC": "Une description orale par un salarié",
+    "optionD": "Une confirmation signée par un tiers",
+    "explanation": "Un entretien seul apporte une preuve faible, car les propos peuvent différer des pratiques réelles. Il faut les corroborer par observation, inspection ou réexécution."
+  },
+  "CISA-AUD-024": {
+    "question": "Quelle est la principale limite de l’observation de l’exécution d’un contrôle ?",
+    "optionA": "Elle ne peut pas être consignée au dossier de travail",
+    "optionB": "Elle exige toujours une réexécution par l’auditeur",
+    "optionC": "Elle ne fournit aucune preuve utilisable",
+    "optionD": "Elle renseigne uniquement sur le moment observé",
+    "explanation": "Une personne peut agir différemment si elle se sait observée. L’observation ne couvre que l’instant considéré. D’autres tests sont nécessaires pour le reste de la période."
+  },
+  "CISA-AUD-025": {
+    "question": "Un auditeur des SI doit auditer une plateforme infonuagique sans avoir d’expérience dans ce domaine. Qu’exigent les normes d’audit des SI de l’ISACA ?",
+    "optionA": "Acquérir les compétences ou recourir à un expert",
+    "optionB": "Poursuivre et le signaler dans le rapport",
+    "optionC": "Faire effectuer les tests par l’entité auditée",
+    "optionD": "Refuser tout futur audit infonuagique",
+    "explanation": "La norme de compétence impose de détenir ou d’acquérir les connaissances et aptitudes nécessaires à la mission. Une formation ou l’aide d’un expert qualifié dont l’auditeur évalue ensuite le travail permet de combler cette lacune."
+  },
+  "CISA-AUD-026": {
+    "question": "Vérifier la signature d’un approbateur sur un échantillon de demandes d’accès utilisateur constitue quel type de test ?",
+    "optionA": "Test de substance",
+    "optionB": "Test de conformité",
+    "optionC": "Test de charge",
+    "optionD": "Test de reprise",
+    "explanation": "Le test de conformité vérifie si le contrôle est appliqué comme prévu. Le test de substance porte sur les données elles-mêmes, par exemple l’exactitude des soldes."
+  },
+  "CISA-AUD-027": {
+    "question": "Des tests de conformité révèlent des défaillances fréquentes des contrôles de saisie d’un système de facturation. Comment l’auditeur des SI devrait-il réagir ?",
+    "optionA": "Réduire les tests de substance",
+    "optionB": "Se fier quand même aux contrôles",
+    "optionC": "Accroître les tests de substance",
+    "optionD": "Interrompre l’audit à ce stade",
+    "explanation": "Des contrôles peu fiables augmentent le risque d’erreurs dans les données. L’auditeur recueille donc davantage de preuves directes sur les données elles-mêmes."
+  },
+  "CISA-AUD-028": {
+    "question": "Quelle est la qualité la plus importante des dossiers de travail d’audit des SI ?",
+    "optionA": "Ils existent uniquement sur papier",
+    "optionB": "Ils sont intégralement communiqués à l’entité auditée",
+    "optionC": "Ils reprennent la présentation de l’an dernier",
+    "optionD": "Ils étayent les conclusions de l’audit",
+    "explanation": "Les dossiers devraient contenir assez d’éléments probants pour qu’un autre auditeur qualifié parvienne à la même conclusion. Cette exigence prime sur le format et le stockage."
+  },
+  "CISA-AUD-029": {
+    "question": "Un auditeur des SI compte utiliser le rapport de test d’intrusion d’un cabinet externe. Que devrait-il faire en premier ?",
+    "optionA": "Évaluer les compétences et l’indépendance du cabinet",
+    "optionB": "Recopier directement les constats dans son rapport",
+    "optionC": "Refaire intégralement le test d’intrusion",
+    "optionD": "Demander au cabinet de signer le rapport d’audit",
+    "explanation": "Avant de s’appuyer sur le travail d’un tiers, l’auditeur évalue les compétences et l’objectivité de ce tiers ainsi que le périmètre des travaux pour déterminer dans quelle mesure les utiliser."
+  },
+  "CISA-AUD-030": {
+    "question": "Quel est le principal objectif d’une revue d’assurance qualité des missions d’audit des SI terminées ?",
+    "optionA": "Tester à nouveau les contrôles de l’entité auditée",
+    "optionB": "Confirmer le respect des normes dans les travaux",
+    "optionC": "Approuver les plans d’action de l’entité auditée",
+    "optionD": "Vérifier uniquement les relevés d’heures des auditeurs",
+    "explanation": "L’assurance qualité vérifie le respect des normes professionnelles et de la méthodologie de la fonction. Les résultats servent à améliorer le processus d’audit."
+  },
+  "CISA-AUD-031": {
+    "question": "Quand une faiblesse du contrôle des SI devient-elle significative ?",
+    "optionA": "Quand son coût dépasse un montant fixé",
+    "optionB": "Quand l’entité auditée reconnaît sa gravité",
+    "optionC": "Quand elle risque de compromettre un objectif de contrôle",
+    "optionD": "Quand un audit antérieur l’a détectée",
+    "explanation": "En audit des SI, l’importance relative dépend des effets sur les objectifs de contrôle, souvent de l’effet cumulé de plusieurs faiblesses. Le montant financier n’est qu’un élément d’appréciation."
+  },
+  "CISA-AUD-032": {
+    "question": "Un auditeur des SI obtient des données personnelles de clients lors d’un audit. Qu’exige le code d’éthique professionnelle de l’ISACA ?",
+    "optionA": "Les supprimer dès la fin des travaux sur place",
+    "optionB": "Les transmettre à tout cadre qui les demande",
+    "optionC": "En publier une synthèse dans le rapport",
+    "optionD": "Les utiliser uniquement aux fins de la mission",
+    "explanation": "Le code exige de préserver la confidentialité des informations sauf obligation légale de divulgation et interdit de les utiliser à des fins personnelles."
+  },
+  "CISA-AUD-033": {
+    "question": "Une analyse révèle que 40 fiches fournisseurs comportent les mêmes coordonnées bancaires que des dossiers de paie de salariés. Que devrait faire ensuite l’auditeur des SI ?",
+    "optionA": "Vérifier les correspondances avant de les signaler",
+    "optionB": "Déclarer les 40 cas comme fraudes avérées",
+    "optionC": "Supprimer les fiches fournisseurs repérées",
+    "optionD": "Demander au service de paie d’arrêter tous les paiements",
+    "explanation": "L’analyse repère des anomalies à examiner. Certaines correspondances peuvent être légitimes. L’auditeur les vérifie donc avant de les signaler."
+  },
+  "CISA-AUD-034": {
+    "question": "La direction corrige une faiblesse de contrôle constatée pendant les travaux avant la diffusion du rapport. Comment l’auditeur des SI devrait-il la traiter ?",
+    "optionA": "L’omettre du rapport",
+    "optionB": "La signaler en précisant sa correction",
+    "optionC": "Reporter le rapport jusqu’au nouveau test",
+    "optionD": "La signaler comme non résolue",
+    "explanation": "La faiblesse existait pendant la période auditée et doit donc figurer dans le rapport. Mentionner sa correction donne une vue complète de la situation."
+  },
+  "CISA-AUD-035": {
+    "question": "À mi-parcours du plan, le temps d’audit est réduit d’un tiers. Que devrait faire l’auditeur des SI ?",
+    "optionA": "Supprimer les audits en fin de liste",
+    "optionB": "Raccourcir chaque audit d’un tiers",
+    "optionC": "Traiter en priorité les domaines les plus risqués",
+    "optionD": "Omettre les domaines audités l’an dernier",
+    "explanation": "Une approche fondée sur les risques affecte les heures restantes aux risques les plus importants et informe le comité d’audit de la réduction de la couverture."
+  },
+  "CISA-AUD-036": {
+    "question": "À quoi un rapport d’audit des SI devrait-il relier chaque constat ?",
+    "optionA": "À l’auditeur qui l’a établi",
+    "optionB": "Au coût de la mission",
+    "optionC": "Au logiciel d’audit utilisé",
+    "optionD": "Au risque pour l’entreprise",
+    "explanation": "Les lecteurs peuvent agir lorsqu’un constat explique les effets sur les objectifs de l’entreprise et présente la cause, les critères et une recommandation."
+  },
+  "CISA-GOV-001": {
+    "question": "Qui assume la responsabilité ultime de la gouvernance informatique de l’entreprise ?",
+    "optionA": "Le conseil d’administration",
+    "optionB": "Le directeur des systèmes d’information",
+    "optionC": "Les membres du comité de pilotage informatique",
+    "optionD": "Le responsable de l’audit interne",
+    "explanation": "Le conseil fixe les orientations et supervise la performance. La direction exécutive assure la gestion quotidienne de l’informatique."
+  },
+  "CISA-GOV-002": {
+    "question": "Quel est le rôle principal d’un comité de stratégie informatique ?",
+    "optionA": "Approuver chaque demande de modification de projet",
+    "optionB": "Conseiller le conseil d’administration sur les orientations informatiques",
+    "optionC": "Gérer les services informatiques au quotidien",
+    "optionD": "Examiner chaque règle du pare-feu",
+    "explanation": "Le comité de stratégie traite des enjeux stratégiques au niveau du conseil. Le comité de pilotage, au niveau de la direction, hiérarchise et supervise les projets et les ressources."
+  },
+  "CISA-GOV-003": {
+    "question": "Qu’est-ce qui prouve le mieux l’alignement de l’informatique sur les besoins de l’entreprise ?",
+    "optionA": "Les dépenses informatiques augmentent plus vite que l’an dernier",
+    "optionB": "Le centre d’assistance clôt rapidement la plupart des tickets",
+    "optionC": "Les plans informatiques découlent des plans de l’entreprise",
+    "optionD": "Le personnel informatique possède de nombreuses certifications",
+    "explanation": "L’alignement suppose que les objectifs informatiques découlent des objectifs de l’entreprise. L’efficience des opérations ou les compétences du personnel ne suffisent pas à le démontrer."
+  },
+  "CISA-GOV-004": {
+    "question": "Qu’ajoute un tableau de bord prospectif de l’informatique aux indicateurs purement financiers ?",
+    "optionA": "Un classement des salaires du personnel informatique",
+    "optionB": "L’inventaire complet des licences logicielles",
+    "optionC": "Les codes de coûts détaillés des projets",
+    "optionD": "Les perspectives clients, processus et croissance",
+    "explanation": "Le tableau de bord prospectif mesure plusieurs dimensions au-delà des coûts, notamment la contribution à l’entreprise, les utilisateurs, les processus internes et la préparation de l’avenir."
+  },
+  "CISA-GOV-005": {
+    "question": "Dans COBIT 2019, quel ensemble d’activités relève de la gouvernance plutôt que de la gestion ?",
+    "optionA": "Évaluer, diriger et surveiller",
+    "optionB": "Planifier, construire et exploiter",
+    "optionC": "Livrer, servir et soutenir",
+    "optionD": "Aligner, planifier et organiser",
+    "explanation": "COBIT attribue au conseil le domaine de gouvernance « Évaluer, diriger et surveiller ». Les domaines de gestion couvrent la planification, la construction, l’exploitation et le suivi de l’informatique."
+  },
+  "CISA-GOV-006": {
+    "question": "Quel document faudra-t-il le plus probablement actualiser si une équipe change d’outil de sauvegarde ?",
+    "optionA": "La politique de sécurité de l’information",
+    "optionB": "La procédure de sauvegarde",
+    "optionC": "Le plan stratégique informatique",
+    "optionD": "La charte du comité d’audit",
+    "explanation": "Les procédures décrivent les tâches à réaliser avec des outils précis et changent donc plus souvent. Les politiques expriment les intentions de la direction et évoluent rarement pour un changement d’outil."
+  },
+  "CISA-GOV-007": {
+    "question": "Lors de l’examen des politiques informatiques, que devrait vérifier en premier l’auditeur des SI ?",
+    "optionA": "Que chaque politique tient sur une page",
+    "optionB": "Que le personnel informatique a rédigé toutes les politiques",
+    "optionC": "Qu’elles ont été approuvées et communiquées",
+    "optionD": "Qu’elles mentionnent des produits précis",
+    "explanation": "Une politique ne prend effet que si la direction générale l’a approuvée et que le personnel en a connaissance. L’examen du contenu et de la forme vient ensuite."
+  },
+  "CISA-GOV-008": {
+    "question": "Quel est le principal avantage d’une approche descendante plutôt qu’ascendante pour élaborer des politiques ?",
+    "optionA": "Leur rédaction est toujours plus rapide",
+    "optionB": "La direction n’a pas à les examiner",
+    "optionC": "Elles ne traitent que des opérations quotidiennes",
+    "optionD": "Elles restent cohérentes avec la stratégie",
+    "explanation": "Les politiques descendantes partent des objectifs de l’organisation, ce qui favorise la cohérence dans toute l’entreprise. Les politiques ascendantes peuvent être pratiques mais se contredire ou laisser des lacunes."
+  },
+  "CISA-GOV-009": {
+    "question": "Quelle situation présente le plus grand problème de séparation des tâches ?",
+    "optionA": "Un développeur met en production son propre code",
+    "optionB": "Un technicien d’assistance réinitialise des mots de passe",
+    "optionC": "Un opérateur planifie des traitements par lots",
+    "optionD": "Un testeur rédige des scripts de test",
+    "explanation": "Si la même personne écrit et déploie le code, des modifications non autorisées ou non testées peuvent entrer en production sans que personne d’autre les examine."
+  },
+  "CISA-GOV-010": {
+    "question": "Dans le cadre de cybersécurité 2.0 du NIST, que décrivent les niveaux (partiel, éclairé par le risque, reproductible, adaptatif) ?",
+    "optionA": "Les contrôles qu’un fournisseur doit acheter",
+    "optionB": "Le degré de rigueur de la gouvernance des risques",
+    "optionC": "La sensibilité de chaque jeu de données",
+    "optionD": "L’ordre des étapes de réponse aux incidents",
+    "explanation": "Les niveaux du CSF 2.0 caractérisent la rigueur des pratiques de gouvernance et de gestion des risques de cybersécurité. Les profils décrivent les résultats actuels et visés."
+  },
+  "CISA-GOV-011": {
+    "question": "Une banque externalise son centre de données. Qui reste comptable de la sécurité des données des clients ?",
+    "optionA": "Le prestataire",
+    "optionB": "L’auditeur du prestataire",
+    "optionC": "La banque",
+    "optionD": "Le régulateur",
+    "explanation": "La banque peut confier les opérations à un tiers mais reste tenue d’en répondre. Elle doit encadrer le prestataire par contrat et suivre ses activités."
+  },
+  "CISA-GOV-012": {
+    "question": "Quelle clause importe le plus à l’auditeur des SI qui examine un nouveau contrat de services infonuagiques ?",
+    "optionA": "La remise pour trois ans payés d’avance",
+    "optionB": "L’adresse du bureau du prestataire",
+    "optionC": "Les droits de commercialisation du prestataire",
+    "optionD": "Le droit d’auditer ou d’obtenir une assurance",
+    "explanation": "Sans droit d’audit ou accès à des rapports d’assurance indépendants, l’organisation ne peut vérifier que les contrôles du prestataire satisfont à ses exigences."
+  },
+  "CISA-GOV-013": {
+    "question": "Un prestataire manque régulièrement aux niveaux de service contractuels. Quelle disposition offre un recours direct au client ?",
+    "optionA": "Des avoirs de service ou des pénalités",
+    "optionB": "La désignation du responsable de compte",
+    "optionC": "La liste des autres clients du prestataire",
+    "optionD": "L’historique du prestataire",
+    "explanation": "Des avoirs ou pénalités liés à chaque niveau de service incitent financièrement le prestataire à tenir ses engagements et donnent au client un recours sans résilier. Des manquements répétés peuvent aussi ouvrir droit à résiliation."
+  },
+  "CISA-GOV-014": {
+    "question": "Avant de signer avec un nouveau fournisseur informatique critique, que devrait-on évaluer en premier ?",
+    "optionA": "Ses supports commerciaux et son logo",
+    "optionB": "Sa santé financière et ses contrôles",
+    "optionC": "Le nombre de ses bureaux",
+    "optionD": "La taille de son équipe commerciale",
+    "explanation": "Les vérifications préalables portent sur la continuité du service et la protection des données. Une défaillance financière ou des contrôles faibles chez le fournisseur exposent le client."
+  },
+  "CISA-GOV-015": {
+    "question": "Le service informatique accorde l’accès aux données des clients sur demande, sans validation métier. Quel est le problème principal ?",
+    "optionA": "Les accès sont accordés trop lentement",
+    "optionB": "Les demandes arrivent par courriel au lieu de tickets",
+    "optionC": "Le propriétaire des données ne valide jamais les accès",
+    "optionD": "Le personnel informatique travaille trop longtemps",
+    "explanation": "C’est au responsable métier des données de décider qui peut les utiliser. Une attribution par le seul service informatique ne garantit pas que l’accès réponde à un besoin métier."
+  },
+  "CISA-GOV-016": {
+    "question": "Quel est le principal objectif de l’architecture d’entreprise ?",
+    "optionA": "Documenter le câblage du réseau",
+    "optionB": "Choisir le matériel le moins cher",
+    "optionC": "Fixer les grilles salariales du service informatique",
+    "optionD": "Aligner l’informatique sur les objectifs métier",
+    "explanation": "L’architecture d’entreprise décrit les couches métier, données, applications et technologies ainsi que leurs interactions pour que les investissements informatiques soutiennent la stratégie et évitent les doublons."
+  },
+  "CISA-GOV-017": {
+    "question": "Le conseil n’a jamais défini d’appétence pour le risque. Quelle est la principale conséquence sur la gestion des risques informatiques ?",
+    "optionA": "Aucun critère commun pour accepter les risques",
+    "optionB": "Impossible de tenir le moindre registre des risques",
+    "optionC": "L’informatique doit transférer tout risque repéré",
+    "optionD": "Les auditeurs doivent fixer les niveaux de risque",
+    "explanation": "Sans appétence convenue, les responsables manquent de repères communs pour choisir les risques à accepter et ceux à traiter. Les décisions varient donc selon les personnes."
+  },
+  "CISA-GOV-018": {
+    "question": "Malgré les contrôles existants, un risque dépasse l’appétence de l’organisation. Que devrait faire la direction ?",
+    "optionA": "L’enregistrer comme accepté par défaut",
+    "optionB": "Poursuivre son traitement ou saisir le niveau supérieur",
+    "optionC": "Le retirer du registre des risques",
+    "optionD": "Demander à l’audit de l’accepter",
+    "explanation": "Un risque résiduel supérieur à l’appétence exige un traitement supplémentaire, comme un nouveau contrôle ou un transfert, ou une décision formelle d’une personne habilitée. Les auditeurs n’acceptent jamais un risque pour la direction."
+  },
+  "CISA-GOV-019": {
+    "question": "Pourquoi chaque entrée du registre des risques devrait-elle désigner un propriétaire du risque ?",
+    "optionA": "Pour que l’auditeur puisse joindre le fournisseur",
+    "optionB": "Pour pouvoir supprimer le risque plus tard",
+    "optionC": "Pour que quelqu’un réponde des mesures prises",
+    "optionD": "Pour facturer les coûts au service informatique",
+    "explanation": "Une personne désignée et habilitée veille au suivi du risque et à l’exécution du traitement convenu. Un risque sans responsable tend à tomber dans l’oubli."
+  },
+  "CISA-GOV-020": {
+    "question": "Quand devrait-on évaluer les incidences d’un nouveau système sur la vie privée ?",
+    "optionA": "Après la première année d’exploitation",
+    "optionB": "Uniquement après une violation de données",
+    "optionC": "Lors de la mise hors service du système",
+    "optionD": "Avant qu’il traite des données personnelles",
+    "explanation": "Une évaluation précoce permet d’intégrer les contrôles dès la conception. Après la mise en production, il faudra parfois engager des modifications coûteuses ou conserver des risques évitables."
+  },
+  "CISA-GOV-021": {
+    "question": "Un formulaire en ligne demande aux clients leur date de naissance, que le service n’utilise jamais. Quel principe de protection des données est enfreint ?",
+    "optionA": "Minimisation des données",
+    "optionB": "Portabilité des données",
+    "optionC": "Responsabilité",
+    "optionD": "Limitation de la conservation",
+    "explanation": "La minimisation consiste à ne recueillir que les données personnelles nécessaires à la finalité annoncée. Les champs inutilisés ajoutent un risque sans bénéfice."
+  },
+  "CISA-GOV-022": {
+    "question": "Quel est le moyen le plus efficace d’améliorer durablement la qualité des données dans toute l’organisation ?",
+    "optionA": "Lancer un nettoyage ponctuel des données",
+    "optionB": "Désigner des propriétaires et des gestionnaires de données",
+    "optionC": "Acheter un serveur de base de données plus puissant",
+    "optionD": "Réserver les rapports au personnel informatique",
+    "explanation": "La gouvernance des données confie à des personnes désignées la définition et le maintien de la qualité. Un nettoyage ponctuel corrige les erreurs actuelles sans traiter leurs causes."
+  },
+  "CISA-GOV-023": {
+    "question": "Quel indicateur permet de constater après coup si le résultat visé par le service informatique a été atteint ?",
+    "optionA": "Indicateur clé de performance",
+    "optionB": "Indicateur clé de risque",
+    "optionC": "Indicateur clé d’objectif",
+    "optionD": "Autoévaluation des contrôles",
+    "explanation": "Les indicateurs clés d’objectif mesurent les résultats a posteriori. Dans cette distinction, les indicateurs clés de performance renseignent en amont sur la progression des processus vers l’objectif."
+  },
+  "CISA-GOV-024": {
+    "question": "Quel est le but principal d’une comparaison des performances informatiques avec celles d’organisations similaires ?",
+    "optionA": "Fixer les honoraires annuels d’audit externe",
+    "optionB": "Remplir une obligation de déclaration réglementaire",
+    "optionC": "Choisir les administrateurs",
+    "optionD": "Repérer les processus à améliorer",
+    "explanation": "La comparaison des processus et des coûts avec ceux d’autres organisations révèle les écarts et les bonnes pratiques à adopter."
+  },
+  "CISA-GOV-025": {
+    "question": "Une organisation facture à chaque unité métier les services informatiques qu’elle consomme. Quel est le principal avantage ?",
+    "optionA": "Les unités répondent de leur consommation informatique",
+    "optionB": "L’informatique n’a plus besoin de budget",
+    "optionC": "Les coûts de sécurité tombent à zéro",
+    "optionD": "Les projets n’exigent aucune justification économique",
+    "explanation": "La refacturation relie consommation et coût. Elle incite les unités à utiliser judicieusement les ressources informatiques et facilite la justification des investissements."
+  },
+  "CISA-GOV-026": {
+    "question": "Quel positionnement rend l’assurance qualité informatique la plus efficace ?",
+    "optionA": "Au sein de l’équipe de développement contrôlée",
+    "optionB": "Indépendamment de l’équipe de développement",
+    "optionC": "Sous la responsabilité du chef de projet",
+    "optionD": "Parmi les salariés du fournisseur",
+    "explanation": "L’assurance qualité doit porter un jugement objectif. Si elle dépend des personnes dont elle contrôle le travail, les problèmes risquent d’être minimisés."
+  },
+  "CISA-GOV-027": {
+    "question": "Un auditeur des SI observe que des comptes restent actifs des semaines après le départ de salariés, car les RH préviennent tardivement l’informatique par courriel. Quelle est la meilleure correction ?",
+    "optionA": "Une affiche de rappel dans le bureau des RH",
+    "optionB": "Une revue annuelle de tous les comptes",
+    "optionC": "Un flux automatisé des RH vers le retrait des accès",
+    "optionD": "Des mots de passe plus longs pour tous les comptes",
+    "explanation": "Relier directement le départ enregistré par les RH au retrait du compte supprime la transmission manuelle et permet de mettre fin aux accès à la date du départ. Une revue annuelle arriverait trop tard."
+  },
+  "CISA-GOV-028": {
+    "question": "Quel est le but principal d’un accord de non-divulgation signé à l’embauche ?",
+    "optionA": "Énumérer les tâches du personnel",
+    "optionB": "Fixer les salaires, avantages et congés",
+    "optionC": "Consigner les formations reçues",
+    "optionD": "Imposer une obligation de confidentialité",
+    "explanation": "L’accord crée une obligation juridique de ne pas révéler d’informations confidentielles pendant et après la période d’emploi."
+  },
+  "CISA-GOV-029": {
+    "question": "Comment une organisation peut-elle le mieux démontrer qu’elle gère les lois et règlements applicables à son informatique ?",
+    "optionA": "Un registre à jour avec des responsables désignés",
+    "optionB": "Un exemplaire de chaque loi dans la bibliothèque",
+    "optionC": "Un rappel annuel au personnel par courriel",
+    "optionD": "Une clause dans chaque contrat fournisseur",
+    "explanation": "Un registre actualisé des exigences applicables, assorti d’un responsable pour chacune, montre que l’organisation connaît ses obligations et suit leur respect."
+  },
+  "CISA-GOV-030": {
+    "question": "Quel est le moyen le plus efficace de détecter les logiciels sans licence dans tout le parc ?",
+    "optionA": "Demander aux utilisateurs de déclarer tous leurs logiciels",
+    "optionB": "Rapprocher les installations du registre des licences",
+    "optionC": "Lire les conditions de chaque éditeur",
+    "optionD": "Examiner le budget des achats informatiques",
+    "explanation": "Le rapprochement d’un inventaire automatisé des logiciels installés avec les justificatifs d’achat et les registres de licences repère les installations sans licence."
+  },
+  "CISA-GOV-031": {
+    "question": "Des prestataires reçoivent des comptes réseau pour un projet de six mois. Quel contrôle importe le plus ?",
+    "optionA": "Des comptes sans mot de passe défini",
+    "optionB": "Des comptes partagés par toute l’équipe",
+    "optionC": "Des comptes expirant à la fin du contrat",
+    "optionD": "Des comptes revus tous les cinq ans",
+    "explanation": "Une date d’expiration liée au contrat met fin aux accès à la fin des travaux, même si personne ne pense à en demander le retrait."
+  },
+  "CISA-GOV-032": {
+    "question": "Quel est le principal avantage de la gestion de portefeuille informatique ?",
+    "optionA": "Elle supprime le besoin de budgets",
+    "optionB": "Elle approuve toutes les demandes de projet",
+    "optionC": "Elle remplace la gestion de projet",
+    "optionD": "Elle classe les investissements selon leur valeur et leur risque",
+    "explanation": "La gestion de portefeuille examine ensemble les investissements proposés et en cours pour affecter les fonds limités à ceux qui offrent la meilleure valeur à un niveau de risque acceptable."
+  },
+  "CISA-GOV-033": {
+    "question": "Des unités métier achètent des outils infonuagiques à l’insu du service informatique. Quel est le principal problème de gouvernance ?",
+    "optionA": "Les données échappent aux contrôles connus",
+    "optionB": "Les informaticiens auront moins de travail",
+    "optionC": "Les interfaces peuvent être différentes",
+    "optionD": "Les utilisateurs auront peut-être besoin de nouveaux mots de passe",
+    "explanation": "L’informatique parallèle place les données dans des services que l’organisation n’a pas évalués. Les risques de sécurité, de confidentialité et de continuité restent sans traitement."
+  },
+  "CISA-GOV-034": {
+    "question": "Pourquoi le responsable de la sécurité des SI est-il souvent rattaché en dehors de la hiérarchie de l’exploitation informatique ?",
+    "optionA": "Pour réduire le budget de l’équipe de sécurité",
+    "optionB": "Pour préserver l’indépendance de la supervision de la sécurité",
+    "optionC": "Pour éviter toute rédaction de politiques de sécurité",
+    "optionD": "Pour confier le centre d’assistance à la sécurité",
+    "explanation": "Si la sécurité relève du responsable du domaine qu’elle supervise, ses constats risquent d’être sacrifiés aux objectifs de livraison. Un rattachement distinct réduit ce conflit."
+  },
+  "CISA-GOV-035": {
+    "question": "Quel facteur compte le plus pour réussir un programme de gouvernance informatique ?",
+    "optionA": "Le dernier logiciel de gouvernance",
+    "optionB": "Un fort excédent budgétaire informatique",
+    "optionC": "Le soutien visible de la haute direction",
+    "optionD": "Une longue liste de nouvelles politiques",
+    "explanation": "La gouvernance exige des dirigeants qu’ils fixent une orientation et demandent des comptes. Les outils et les politiques sont utiles, mais risquent d’être ignorés sans leur soutien."
+  },
+  "CISA-GOV-036": {
+    "question": "Un fournisseur clé sous-traite l’hébergement des données de l’organisation. Que devrait faire cette dernière ?",
+    "optionA": "Considérer le sous-traitant comme entièrement hors périmètre",
+    "optionB": "Contacter les clients du sous-traitant",
+    "optionC": "Demander au fournisseur de renoncer au sous-traitant",
+    "optionD": "Exiger une surveillance du sous-traitant",
+    "explanation": "Le risque s’étend à la chaîne d’approvisionnement. Le contrat devrait obliger le fournisseur à gérer ses sous-traitants selon les mêmes exigences et à en rendre compte."
+  },
+  "CISA-ACQ-001": {
+    "question": "Quel est le but principal d’une étude de faisabilité au début de l’acquisition d’un système ?",
+    "optionA": "Évaluer si une solution se justifie",
+    "optionB": "Rédiger les spécifications détaillées des programmes",
+    "optionC": "Former les utilisateurs au nouveau système",
+    "optionD": "Tester les temps de réponse du système",
+    "explanation": "L’étude compare les aspects techniques, économiques et opérationnels des options, comme développer, acheter ou ne rien changer. La direction peut ainsi décider de poursuivre le projet ou non."
+  },
+  "CISA-ACQ-002": {
+    "question": "Un auditeur des SI est invité dans une équipe de développement. Comment participer sans perdre son indépendance ?",
+    "optionA": "Autoriser la mise en production du système",
+    "optionB": "Conseiller sur les contrôles sans les concevoir",
+    "optionC": "Écrire le code de contrôle des accès",
+    "optionD": "Valider les résultats de la recette utilisateur",
+    "explanation": "L’auditeur peut examiner et recommander. Concevoir ou approuver des contrôles l’amènerait ensuite à auditer ses propres travaux."
+  },
+  "CISA-ACQ-003": {
+    "question": "À mi-parcours, les avantages attendus d’un projet tombent bien en dessous du coût restant pour le terminer. Que convient-il de faire ?",
+    "optionA": "Terminer le projet selon le plan initial",
+    "optionB": "Réduire les tests pour économiser",
+    "optionC": "Réexaminer le dossier d’opportunité avant de poursuivre",
+    "optionD": "Cacher le changement au commanditaire",
+    "explanation": "Le dossier d’opportunité devrait être vérifié à chaque point de décision. Si la justification ne tient plus, le commanditaire et l’organe de gouvernance décident de réorienter ou d’arrêter le projet."
+  },
+  "CISA-ACQ-004": {
+    "question": "Qui répond du dossier d’opportunité et des bénéfices d’un projet informatique ?",
+    "optionA": "Le développeur principal",
+    "optionB": "L’auditeur des SI",
+    "optionC": "Le responsable des tests",
+    "optionD": "Le commanditaire du projet",
+    "explanation": "Le commanditaire, généralement un cadre supérieur métier, porte le dossier d’opportunité, fournit le financement et répond de la réalisation des bénéfices attendus."
+  },
+  "CISA-ACQ-005": {
+    "question": "Une analyse de la valeur acquise montre que la valeur acquise des travaux achevés est inférieure à leur coût réel. Que signifie ce résultat ?",
+    "optionA": "Le projet dépasse son budget",
+    "optionB": "Le projet est en dessous du budget",
+    "optionC": "Le projet est en avance",
+    "optionD": "Le périmètre a été réduit",
+    "explanation": "L’indice de performance des coûts, quotient de la valeur acquise par le coût réel, est inférieur à 1. Les travaux réalisés ont donc coûté plus que prévu pour ces travaux."
+  },
+  "CISA-ACQ-006": {
+    "question": "Après accord sur les exigences, les utilisateurs continuent à ajouter des fonctionnalités. Quel contrôle répond à ce problème ?",
+    "optionA": "Renforcer l’équipe de développement",
+    "optionB": "Formaliser le contrôle des changements de périmètre",
+    "optionC": "Allonger les journées des testeurs",
+    "optionD": "Supprimer la revue de conception",
+    "explanation": "Les changements de périmètre devraient passer par une approbation qui évalue coûts, délais et risques. On évite ainsi une dérive du projet sans décision explicite."
+  },
+  "CISA-ACQ-007": {
+    "question": "Une équipe travaille en sprints agiles avec peu de documentation écrite. Quel point l’auditeur des SI devrait-il examiner de plus près ?",
+    "optionA": "Chaque sprint possède sa propre charte écrite",
+    "optionB": "Les développeurs remplissent des feuilles de temps",
+    "optionC": "Les contrôles figurent dans les critères de fin de tâche",
+    "optionD": "L’équipe utilise le modèle en cascade",
+    "explanation": "L’approche agile convient si les critères d’achèvement incluent les exigences de contrôle comme la sécurité et les pistes d’audit. Sinon, les contraintes de temps risquent de les faire écarter."
+  },
+  "CISA-ACQ-008": {
+    "question": "Quel est un risque majeur du développement par prototypage ?",
+    "optionA": "Les utilisateurs ne voient jamais le système tôt",
+    "optionB": "Les exigences deviennent trop formelles",
+    "optionC": "Le projet prend toujours un retard considérable",
+    "optionD": "Les contrôles manquent dans la version finale",
+    "explanation": "Le prototype privilégie ce que voient les utilisateurs. S’il passe en production, les contrôles et la documentation qui n’ont jamais été élaborés peuvent faire défaut."
+  },
+  "CISA-ACQ-009": {
+    "question": "Que permet d’estimer l’analyse par points de fonction ?",
+    "optionA": "La taille d’un logiciel",
+    "optionB": "La vitesse des liaisons réseau",
+    "optionC": "Le nombre d’utilisateurs",
+    "optionD": "Le coût du matériel",
+    "explanation": "Les points de fonction mesurent la taille du logiciel à partir des entrées, sorties, interrogations, fichiers et interfaces fournis. Cette mesure sert à estimer la charge et les coûts."
+  },
+  "CISA-ACQ-010": {
+    "question": "Qui devrait effectuer la recette utilisateur d’une nouvelle application ?",
+    "optionA": "Les développeurs en production",
+    "optionB": "Les utilisateurs métier dans un environnement de test",
+    "optionC": "L’auditeur sur les données réelles",
+    "optionD": "Le fournisseur seul sur son site de test",
+    "explanation": "La recette confirme que le système répond aux besoins métier. Les futurs utilisateurs le testent donc selon des critères convenus, hors production."
+  },
+  "CISA-ACQ-011": {
+    "question": "Les développeurs souhaitent copier des données clients de production dans l’environnement de test. Que faut-il exiger ?",
+    "optionA": "Copier les données telles quelles",
+    "optionB": "Donner des droits d’administration aux testeurs",
+    "optionC": "Masquer au préalable les données personnelles",
+    "optionD": "Effacer les journaux de test après chaque exécution",
+    "explanation": "Les environnements de test étant moins protégés, les données personnelles devraient être masquées ou remplacées par des données synthétiques avant utilisation."
+  },
+  "CISA-ACQ-012": {
+    "question": "Quelle méthode de transition présente le risque le plus faible mais le coût le plus élevé ?",
+    "optionA": "Basculement direct",
+    "optionB": "Transition par phases",
+    "optionC": "Transition sur un site pilote",
+    "optionD": "Fonctionnement en parallèle",
+    "explanation": "Faire fonctionner simultanément l’ancien et le nouveau système permet de comparer les résultats et de conserver l’ancien comme solution de repli, au prix d’un double traitement."
+  },
+  "CISA-ACQ-013": {
+    "question": "Quel contrôle de conversion indique le mieux que tous les enregistrements ont été transférés intacts vers le nouveau système ?",
+    "optionA": "Rapprocher les nombres d’enregistrements et les totaux de contrôle",
+    "optionB": "Examiner la présentation des nouveaux écrans",
+    "optionC": "Demander aux utilisateurs si les données semblent justes",
+    "optionD": "Chronométrer la durée de la conversion",
+    "explanation": "Comparer le nombre d’enregistrements, les totaux de contrôle sur des champs non financiers et les soldes clés des deux systèmes permet de vérifier qu’aucune donnée n’a été perdue, ajoutée ou modifiée."
+  },
+  "CISA-ACQ-014": {
+    "question": "Que faut-il avoir avant de mettre en production un système important ?",
+    "optionA": "Une nouvelle campagne publicitaire",
+    "optionB": "Un plan de retour arrière testé",
+    "optionC": "Une équipe d’assistance élargie",
+    "optionD": "Un programme de sauvegardes allégé",
+    "explanation": "Si la mise en production échoue, l’organisation doit pouvoir revenir rapidement et sans danger à l’ancien système. Un plan de repli non testé risque de ne pas fonctionner au moment voulu."
+  },
+  "CISA-ACQ-015": {
+    "question": "Quand devrait-on normalement réaliser une revue après mise en œuvre ?",
+    "optionA": "Le jour de la mise en production",
+    "optionB": "Avant le début de la recette utilisateur",
+    "optionC": "Une fois le système stabilisé en exploitation",
+    "optionD": "Uniquement en cas d’échec du projet",
+    "explanation": "Attendre la stabilisation permet d’évaluer les bénéfices obtenus et le respect des exigences sans se limiter aux difficultés du lancement."
+  },
+  "CISA-ACQ-016": {
+    "question": "Un champ accepte toute valeur alors que les heures supplémentaires hebdomadaires ne devraient jamais dépasser un plafond fixé. Quel contrôle de saisie convient ?",
+    "optionA": "Contrôle de séquence",
+    "optionB": "Contrôle d’exhaustivité",
+    "optionC": "Contrôle des doublons",
+    "optionD": "Contrôle de limite",
+    "explanation": "Le contrôle de limite rejette ou signale les valeurs au-delà d’une borne supérieure ou inférieure. Le contrôle de séquence repère les manques ou répétitions dans une série numérotée."
+  },
+  "CISA-ACQ-017": {
+    "question": "Un système de paiement rejette une seconde facture portant le même numéro pour le même fournisseur. Quel est ce contrôle ?",
+    "optionA": "Contrôle des doublons",
+    "optionB": "Contrôle de vraisemblance",
+    "optionC": "Contrôle de plage",
+    "optionD": "Contrôle de format",
+    "explanation": "Le contrôle des doublons compare les nouvelles saisies aux enregistrements existants pour éviter de saisir ou de payer deux fois la même opération."
+  },
+  "CISA-ACQ-018": {
+    "question": "Quel contrôle de traitement vérifie que la sortie d’un traitement par lots correspond à l’entrée du suivant ?",
+    "optionA": "Contrôles de format des champs",
+    "optionB": "Totaux de contrôle entre traitements",
+    "optionC": "Listes de diffusion des rapports",
+    "optionD": "Invites à l’écran pour les utilisateurs",
+    "explanation": "Les totaux transmis d’une étape à la suivante permettent de vérifier qu’aucune donnée n’a été perdue ou altérée entre les traitements."
+  },
+  "CISA-ACQ-019": {
+    "question": "À quoi sert principalement un registre de distribution des rapports de paie imprimés ?",
+    "optionA": "À contrôler la vitesse de l’imprimante",
+    "optionB": "À conserver indéfiniment une copie du rapport",
+    "optionC": "À indiquer qui a reçu chaque rapport",
+    "optionD": "À modifier le format du rapport",
+    "explanation": "Le registre favorise la confidentialité et la traçabilité en consignant la remise des rapports sensibles aux seuls destinataires autorisés."
+  },
+  "CISA-ACQ-020": {
+    "question": "Une équipe de livraison met le code en production. Que devrait-elle confirmer pour chaque version ?",
+    "optionA": "Elle est écrite dans un seul langage",
+    "optionB": "Seul son développeur l’a testée",
+    "optionC": "Elle a été copiée depuis le portable d’un développeur",
+    "optionD": "Elle a été construite à partir de sources approuvées",
+    "explanation": "La gestion des versions s’appuie sur la version contrôlée et approuvée du code source. Le code en production correspond ainsi exactement à celui qui a été examiné et testé."
+  },
+  "CISA-ACQ-021": {
+    "question": "Une société achète un progiciel à un petit éditeur. Quel dispositif la protège si l’éditeur cesse ses activités ?",
+    "optionA": "Un contrat de séquestre du code source",
+    "optionB": "Une licence utilisateur plus longue",
+    "optionC": "Une remise sur volume plus importante",
+    "optionD": "Le logo de l’éditeur sur la couverture du contrat",
+    "explanation": "Le séquestre confie le code source à un tiers qui le remet au client en cas de défaillance de l’éditeur, permettant de poursuivre la maintenance."
+  },
+  "CISA-ACQ-022": {
+    "question": "Qui devrait accepter formellement le risque résiduel d’un nouveau système avant sa mise en production ?",
+    "optionA": "Le développeur qui l’a construit",
+    "optionB": "Le responsable métier du système",
+    "optionC": "L’auditeur des SI qui l’a examiné",
+    "optionD": "Le responsable des tests qui a signé les scripts",
+    "explanation": "L’homologation relève de la direction. Le responsable du système accepte le risque restant au vu des résultats des tests et des évaluations de sécurité."
+  },
+  "CISA-ACQ-023": {
+    "question": "Une équipe déploie plusieurs fois par jour par une chaîne automatisée CI/CD. Quel contrôle préserve le mieux la séparation des tâches ?",
+    "optionA": "Validation manuelle mensuelle de toutes les versions",
+    "optionB": "Réduction du nombre de déploiements hebdomadaires",
+    "optionC": "Approbation obligatoire par un pair dans la chaîne",
+    "optionD": "Accès des développeurs à la production",
+    "explanation": "En livraison continue, la chaîne impose elle-même la séparation des tâches, par exemple par une revue indépendante obligatoire du code et des étapes d’approbation avant déploiement."
+  },
+  "CISA-ACQ-024": {
+    "question": "Une organisation développe un modèle d’apprentissage automatique pour approuver des prêts. Que devrait vérifier l’auditeur des SI sur les données d’entraînement ?",
+    "optionA": "Les noms des fichiers et des dossiers",
+    "optionB": "Le format des rapports produits",
+    "optionC": "La vitesse du serveur d’entraînement",
+    "optionD": "La qualité et les biais possibles des données",
+    "explanation": "Le modèle apprend à partir des données. Des données incomplètes ou biaisées peuvent entraîner des décisions injustes ou erronées. Il faut donc contrôler et documenter les tests de qualité et de biais."
+  },
+  "CISA-OPS-001": {
+    "question": "Quelle est la première étape de la mise en place d’une gestion des actifs informatiques ?",
+    "optionA": "Un inventaire complet des actifs",
+    "optionB": "Un plan de remplacement de tous les portables",
+    "optionC": "Une nouvelle catégorie de tickets d’assistance",
+    "optionD": "Une remise négociée avec un fournisseur",
+    "explanation": "Un actif inconnu ne peut être correctement protégé, mis à jour, couvert par une licence ou retiré. L’inventaire, avec un responsable par actif, constitue le point de départ."
+  },
+  "CISA-OPS-002": {
+    "question": "De vieux serveurs sont confiés à un recycleur. Quelle preuve l’auditeur des SI devrait-il s’attendre à trouver ?",
+    "optionA": "Le seul bordereau de transfert signé",
+    "optionB": "Des certificats de destruction des données",
+    "optionC": "La politique générale de confidentialité du recycleur",
+    "optionD": "Un courriel confirmant l’expédition des serveurs",
+    "explanation": "L’organisation doit disposer de preuves de l’effacement ou de la destruction des supports, rapprochées de l’inventaire, afin d’éviter la sortie de données avec le matériel réformé."
+  },
+  "CISA-OPS-003": {
+    "question": "Les opérateurs peuvent modifier sans approbation les paramètres des travaux dans l’ordonnanceur de traitements par lots. Que devrait examiner l’auditeur des SI ?",
+    "optionA": "Les relevés de congés des opérateurs",
+    "optionB": "Le plan du centre de données",
+    "optionC": "Les journaux des modifications de l’ordonnanceur",
+    "optionD": "Les commandes de fournitures d’impression",
+    "explanation": "Des modifications non autorisées des horaires ou paramètres peuvent entraîner l’exécution de mauvais programmes ou l’utilisation de données inadaptées. Comparer les journaux aux demandes approuvées permet de repérer ces changements."
+  },
+  "CISA-OPS-004": {
+    "question": "Un opérateur relance un traitement nocturne en échec en passant outre une étape de contrôle. Quel contrôle importe le plus ?",
+    "optionA": "Relancer deux fois pour s’assurer du résultat",
+    "optionB": "Supprimer l’étape du traitement",
+    "optionC": "Envoyer un courriel aux utilisateurs après la reprise",
+    "optionD": "Journaliser et examiner la dérogation",
+    "explanation": "Les dérogations sont parfois nécessaires. Chacune devrait être enregistrée et examinée par une personne indépendante pour repérer les abus ou les erreurs."
+  },
+  "CISA-OPS-005": {
+    "question": "Une interface transmet les commandes d’une boutique en ligne au système de l’entrepôt. Quel contrôle indique le mieux qu’aucune ne s’est perdue ?",
+    "optionA": "Rapprocher les décomptes de part et d’autre",
+    "optionB": "Examiner les spécifications de l’interface",
+    "optionC": "Vérifier le rapport de disponibilité de l’interface",
+    "optionD": "Lire les notes de conception de l’interface",
+    "explanation": "Comparer les décomptes et totaux envoyés et reçus permet de vérifier l’exhaustivité du transfert. Les rejets devraient rejoindre une file d’erreurs dont les entrées sont traitées et soldées."
+  },
+  "CISA-OPS-006": {
+    "question": "Les enregistrements rejetés par une interface vont dans une file d’erreurs. Quel est le principal point de contrôle ?",
+    "optionA": "La file repose sur une base de données prise en charge",
+    "optionB": "La file est surveillée et les erreurs sont résolues",
+    "optionC": "La file est sauvegardée chaque nuit",
+    "optionD": "La file conserve les entrées pendant un an",
+    "explanation": "Sans surveillance, des opérations peuvent sortir du traitement sans que personne le remarque. Un responsable doit suivre l’ancienneté des rejets, les corriger et les soumettre à nouveau."
+  },
+  "CISA-OPS-007": {
+    "question": "Un tableur tenu par un seul analyste calcule des chiffres repris dans les états financiers. Quel est le principal risque ?",
+    "optionA": "Le fichier est stocké sur un lecteur réseau",
+    "optionB": "Les autres salariés ne peuvent pas ouvrir le fichier",
+    "optionC": "Des erreurs passent inaperçues faute de contrôles",
+    "optionD": "Le tableur ne peut pas être imprimé en entier",
+    "explanation": "Les outils développés par les utilisateurs manquent souvent de contrôles des modifications, de tests et de protection des accès. Les tableurs critiques devraient être inventoriés, protégés et vérifiés indépendamment."
+  },
+  "CISA-OPS-008": {
+    "question": "Les équipes financières utilisent plusieurs outils infonuagiques non approuvés. Que devrait faire en premier le service informatique ?",
+    "optionA": "Bloquer tous les outils infonuagiques pour ces équipes",
+    "optionB": "Les laisser continuer à utiliser les outils tels quels",
+    "optionC": "Faire signer de nouveaux contrats aux fournisseurs",
+    "optionD": "Recenser les outils et évaluer leurs risques",
+    "explanation": "Il faut d’abord identifier les outils utilisés et les données qu’ils contiennent, puis approuver, remplacer ou retirer chaque outil selon les procédures de gouvernance habituelles."
+  },
+  "CISA-OPS-009": {
+    "question": "Quelle activité aide le mieux le service informatique à prévoir ses besoins futurs en capacité ?",
+    "optionA": "L’analyse des tendances d’utilisation",
+    "optionB": "L’achat du plus gros serveur disponible",
+    "optionC": "L’attente de signalements de lenteur",
+    "optionD": "La réduction du nombre de sauvegardes",
+    "explanation": "Le suivi et la projection de l’utilisation indiquent quand les limites de calcul, de stockage ou de réseau seront atteintes. Les mises à niveau peuvent ainsi être planifiées avant la dégradation du service."
+  },
+  "CISA-OPS-010": {
+    "question": "Sur un serveur de base de données, ni l’alimentation électrique ni la liaison réseau ne sont redondantes. Quel problème cela pose-t-il ?",
+    "optionA": "Des coûts de licence excessifs",
+    "optionB": "Un point unique de défaillance",
+    "optionC": "Des mots de passe trop simples",
+    "optionD": "Trop d’entrées dans les journaux d’audit",
+    "explanation": "La panne d’un seul composant interromprait le service. La gestion de la disponibilité repère ces points et ajoute de la redondance lorsque l’impact sur l’activité le justifie."
+  },
+  "CISA-OPS-011": {
+    "question": "Des tickets d’incident sont souvent clos sans code de cause ni de résolution. Quel est le problème principal ?",
+    "optionA": "La clôture des tickets prendra plus de temps",
+    "optionB": "Les utilisateurs signaleront moins d’incidents",
+    "optionC": "Les causes récurrentes ne pourront pas être analysées",
+    "optionD": "Le centre de services aura besoin de personnel",
+    "explanation": "Sans données sur la cause et la résolution, la gestion des problèmes ne peut dégager les tendances ni identifier la cause profonde des incidents répétés."
+  },
+  "CISA-OPS-012": {
+    "question": "Comment le centre de services informatiques devrait-il fixer la priorité d’un incident ?",
+    "optionA": "Selon l’ordre d’arrivée des tickets",
+    "optionB": "Selon la fonction de l’appelant",
+    "optionC": "Selon la longueur du ticket",
+    "optionD": "Selon son impact et son urgence",
+    "explanation": "La priorité tient compte de l’étendue des activités touchées et de la rapidité avec laquelle les dommages augmentent afin de traiter en premier les incidents les plus graves."
+  },
+  "CISA-OPS-013": {
+    "question": "À quoi sert une fiche d’erreur connue ?",
+    "optionA": "Consigner la cause et une solution de contournement",
+    "optionB": "Lister les salariés responsables des pannes",
+    "optionC": "Recenser les changements échoués et leurs responsables",
+    "optionD": "Compter les incidents de chaque mois",
+    "explanation": "Quand la cause d’un problème est connue mais pas encore corrigée, cette fiche permet au centre de services d’appliquer rapidement la solution de contournement si l’incident se reproduit."
+  },
+  "CISA-OPS-014": {
+    "question": "Dans quelle population l’auditeur des SI devrait-il prélever son échantillon pour tester la gestion des changements ?",
+    "optionA": "Les tickets de changement marqués comme approuvés",
+    "optionB": "Les changements constatés en production",
+    "optionC": "Les changements choisis par leur responsable",
+    "optionD": "Les changements effectués dans le système de test",
+    "explanation": "Partir des changements réels en production et remonter aux autorisations permet de repérer les changements non autorisés. Partir des tickets approuvés laisserait de côté les changements sans ticket."
+  },
+  "CISA-OPS-015": {
+    "question": "Les développeurs ont un accès permanent en écriture à l’environnement de production. Quel est le principal risque ?",
+    "optionA": "Toute la production sera ralentie",
+    "optionB": "Les tickets de changement prendront plus de temps à clore",
+    "optionC": "Des changements non approuvés passeront en production",
+    "optionD": "Les données de test deviendront obsolètes",
+    "explanation": "L’écriture directe permet de contourner les tests et l’approbation. L’accès à la production devrait revenir à l’exploitation. Tout accès des développeurs devrait être temporaire, journalisé et contrôlé."
+  },
+  "CISA-OPS-016": {
+    "question": "Un correctif du fournisseur ne peut pas être installé sur un ancien système de contrôle. Que devrait faire l’organisation ?",
+    "optionA": "Accepter le risque sans autre mesure",
+    "optionB": "Installer le correctif en production sans test",
+    "optionC": "Remplacer le système dans la semaine",
+    "optionD": "Isoler le système et ajouter d’autres contrôles",
+    "explanation": "Lorsqu’une correction est impossible, on réduit le risque par d’autres moyens, comme la segmentation du réseau, la restriction des accès et la surveillance. Le risque résiduel fait ensuite l’objet d’une acceptation formelle."
+  },
+  "CISA-OPS-017": {
+    "question": "Quel est le principal intérêt d’une base de gestion des configurations exacte ?",
+    "optionA": "Elle montre les composants et leurs dépendances",
+    "optionB": "Elle consigne les droits de chaque utilisateur",
+    "optionC": "Elle dispense d’approuver les changements",
+    "optionD": "Elle planifie tous les traitements par lots en production",
+    "explanation": "La CMDB recense les éléments de configuration et leurs liens. On peut ainsi évaluer à l’avance les effets d’un changement ou d’une panne."
+  },
+  "CISA-OPS-018": {
+    "question": "Quel contrôle protège le mieux les journaux système contre les modifications par les administrateurs dont ils enregistrent les actions ?",
+    "optionA": "Stocker les journaux sur le disque local de chaque serveur",
+    "optionB": "Transmettre les journaux à un serveur distinct",
+    "optionC": "Laisser les administrateurs archiver leurs journaux",
+    "optionD": "Conserver les journaux plus longtemps",
+    "explanation": "Le transfert en temps réel vers un système que ces administrateurs ne peuvent pas modifier préserve la valeur probante des journaux sur leurs activités."
+  },
+  "CISA-OPS-019": {
+    "question": "Qui devrait examiner les journaux d’activité des administrateurs de bases de données ?",
+    "optionA": "Les administrateurs qui les ont produits",
+    "optionB": "Les utilisateurs métier de l’application",
+    "optionC": "Une personne indépendante des administrateurs",
+    "optionD": "L’éditeur du logiciel de base de données",
+    "explanation": "Les utilisateurs privilégiés pourraient dissimuler leurs abus en examinant leurs propres journaux. Une revue par la sécurité ou un autre tiers indépendant apporte une assurance."
+  },
+  "CISA-OPS-020": {
+    "question": "Une table de commandes contient des numéros de client absents de la table des clients. Quel contrôle aurait évité ce problème ?",
+    "optionA": "Chiffrement des champs",
+    "optionB": "Reconstruction des index",
+    "optionC": "Masque de saisie",
+    "optionD": "Intégrité référentielle",
+    "explanation": "L’intégrité référentielle impose qu’un numéro de client utilisé comme clé étrangère corresponde à une clé primaire existante. Elle empêche ainsi les enregistrements orphelins."
+  },
+  "CISA-OPS-021": {
+    "question": "Deux utilisateurs modifient simultanément le même enregistrement de compte et une modification se perd. Quel contrôle évite ce problème ?",
+    "optionA": "Verrouillage des enregistrements",
+    "optionB": "Mise en miroir des données",
+    "optionC": "Sauvegardes quotidiennes",
+    "optionD": "Journalisation d’audit",
+    "explanation": "Les contrôles de concurrence comme le verrouillage font attendre une modification jusqu’à la fin de l’autre pour éviter que l’une écrase l’autre."
+  },
+  "CISA-OPS-022": {
+    "question": "Une transaction met à jour des bases situées dans deux villes. Quel mécanisme garantit sa validation sur les deux sites ou sur aucun ?",
+    "optionA": "Ordonnancement circulaire",
+    "optionB": "Validation en deux phases",
+    "optionC": "Répartition de charge",
+    "optionD": "Partitionnement des données",
+    "explanation": "Chaque site confirme d’abord qu’il est prêt, puis tous valident la transaction. Si l’un ne peut pas se préparer, tous annulent l’opération pour préserver la cohérence des données."
+  },
+  "CISA-OPS-023": {
+    "question": "Un long traitement nocturne par lots échoue vers la fin et doit être entièrement relancé, ce qui fait manquer l’échéance du matin. Quel contrôle aurait évité de tout refaire ?",
+    "optionA": "Une imprimante plus grande pour les rapports de lots",
+    "optionB": "Des changements de mot de passe plus fréquents",
+    "optionC": "Des procédures de point de contrôle et de reprise",
+    "optionD": "Une deuxième copie du calendrier des traitements",
+    "explanation": "Les points de contrôle enregistrent l’état du traitement à des étapes prévues. Après une panne, le traitement reprend au dernier point enregistré."
+  },
+  "CISA-OPS-024": {
+    "question": "Une base est dénormalisée pour accélérer les rapports. Quel risque augmente ?",
+    "optionA": "Un contrôle d’accès affaibli sur chaque table",
+    "optionB": "Un ralentissement des sauvegardes complètes",
+    "optionC": "La perte des fichiers d’index de la base",
+    "optionD": "Des copies divergentes d’une même information",
+    "explanation": "Si une information est stockée à plusieurs endroits, une mise à jour peut toucher une copie et en omettre une autre. Des contrôles supplémentaires doivent préserver leur cohérence."
+  },
+  "CISA-OPS-025": {
+    "question": "À quoi sert principalement un dictionnaire de données ?",
+    "optionA": "À définir le sens de chaque élément de données",
+    "optionB": "À conserver le calendrier des sauvegardes de la base",
+    "optionC": "À stocker les mots de passe en sécurité",
+    "optionD": "À journaliser chaque requête des utilisateurs",
+    "explanation": "Le dictionnaire indique le nom, la définition, le format et le responsable de chaque élément pour que systèmes et utilisateurs interprètent les données de la même manière."
+  },
+  "CISA-OPS-026": {
+    "question": "Une analyse d’impact sur l’activité fixe à 24 heures la durée maximale d’interruption tolérable d’un processus. Quelle condition son objectif de délai de reprise doit-il respecter ?",
+    "optionA": "Il doit dépasser 24 heures",
+    "optionB": "Il doit être inférieur à 24 heures",
+    "optionC": "Il doit égaler l’objectif de point de reprise",
+    "optionD": "Il peut être fixé sans tenir compte de la durée maximale",
+    "explanation": "La durée maximale tolérable est la plus longue interruption que l’activité peut supporter. Le délai de reprise doit permettre de restaurer les systèmes en laissant du temps pour les vérifications et le rattrapage avant cette limite."
+  },
+  "CISA-OPS-027": {
+    "question": "Un hôte exécute de nombreuses machines virtuelles dont certaines sont inconnues de tous. Quel est le principal problème ?",
+    "optionA": "Il faut une licence plus étendue pour l’hôte",
+    "optionB": "Les sauvegardes de l’hôte durent plus longtemps",
+    "optionC": "Des machines non gérées échappent aux correctifs",
+    "optionD": "Les utilisateurs constatent des réponses plus lentes",
+    "explanation": "La prolifération des machines virtuelles en laisse certaines sans responsable, correctifs ni surveillance. Chacune est un point faible sur un hôte également utilisé par des systèmes critiques."
+  },
+  "CISA-OPS-028": {
+    "question": "Quel contrôle importe le plus pour un hyperviseur qui héberge des serveurs de production ?",
+    "optionA": "Le placer dans le même VLAN que les utilisateurs",
+    "optionB": "Le faire fonctionner seulement sur le matériel le plus récent",
+    "optionC": "Partager son compte d’administration dans l’équipe",
+    "optionD": "Durcir sa configuration et limiter strictement les accès administratifs",
+    "explanation": "Un hyperviseur compromis expose toutes ses machines invitées. Il faut donc une configuration renforcée, des correctifs rapides et des accès administratifs très restreints."
+  },
+  "CISA-OPS-029": {
+    "question": "Le rapport mensuel du prestataire indique une disponibilité conforme au contrat, mais les utilisateurs signalent de nombreuses interruptions. Que devrait faire l’auditeur des SI ?",
+    "optionA": "Comparer le rapport aux données internes sur les pannes",
+    "optionB": "Accepter le rapport du prestataire tel quel",
+    "optionC": "Demander au prestataire de reformuler ses chiffres",
+    "optionD": "Abaisser l’objectif de niveau de service",
+    "explanation": "Les chiffres du prestataire peuvent mesurer autre chose ou être erronés. Les données indépendantes de surveillance et les tickets internes permettent de vérifier ses affirmations."
+  },
+  "CISA-OPS-030": {
+    "question": "Une entreprise vient de fusionner avec une autre et a transféré plusieurs processus. Quel document faut-il actualiser en priorité pour la continuité ?",
+    "optionA": "Le registre de mise au rebut des actifs",
+    "optionB": "L’analyse d’impact sur l’activité",
+    "optionC": "Les scripts d’appel de l’assistance",
+    "optionD": "Le registre des licences logicielles",
+    "explanation": "L’analyse d’impact définit les priorités et les objectifs de reprise. Après une modification importante des processus, il faut donc la refaire avant de revoir les plans qui en dépendent."
+  },
+  "CISA-OPS-031": {
+    "question": "Qui est le mieux placé pour juger de la criticité d’un processus métier lors d’une analyse d’impact ?",
+    "optionA": "Le responsable des infrastructures informatiques",
+    "optionB": "Le responsable de l’audit des SI",
+    "optionC": "Les propriétaires des processus métier",
+    "optionD": "L’éditeur du logiciel",
+    "explanation": "Les responsables métier connaissent les conséquences financières, juridiques et commerciales d’une interruption de leurs processus. Le service informatique évalue la faisabilité technique, mais les métiers définissent leurs besoins."
+  },
+  "CISA-OPS-032": {
+    "question": "Une entreprise vise un objectif de point de reprise proche de zéro pour son système de négociation. Quelle approche faut-il retenir ?",
+    "optionA": "Sauvegarde complète hebdomadaire envoyée hors site",
+    "optionB": "Sauvegarde incrémentielle chaque nuit",
+    "optionC": "Instantanés mensuels conservés un an",
+    "optionD": "Réplication synchrone hors site",
+    "explanation": "Pour ne perdre pratiquement aucune donnée avec cette solution, chaque écriture doit atteindre le second site avant confirmation. Les sauvegardes périodiques seules ne couvrent pas les changements depuis la dernière copie."
+  },
+  "CISA-OPS-033": {
+    "question": "Quel est généralement l’effet d’un objectif de délai de reprise plus court sur le coût ?",
+    "optionA": "Le coût de reprise augmente",
+    "optionB": "Le coût de reprise baisse",
+    "optionC": "Le coût reste identique",
+    "optionD": "Les sauvegardes nécessitent moins de stockage",
+    "explanation": "Une reprise plus rapide demande davantage de ressources immédiatement disponibles, par exemple du matériel de secours et des données répliquées. Cela renchérit la solution."
+  },
+  "CISA-OPS-034": {
+    "question": "Qu’est-ce qui contribue le plus à maintenir l’efficacité d’un plan de continuité d’activité dans le temps ?",
+    "optionA": "Le conserver dans le bureau du responsable informatique",
+    "optionB": "Le tester et le mettre à jour régulièrement",
+    "optionC": "Le réserver au personnel informatique",
+    "optionD": "Le rédiger une fois avec beaucoup de détails",
+    "explanation": "Les systèmes, le personnel et les fournisseurs évoluent. Des tests réguliers et des revues après les changements permettent de garder le plan opérationnel."
+  },
+  "CISA-OPS-035": {
+    "question": "Un test de reprise après sinistre vient de se terminer. Quel est le livrable le plus important ?",
+    "optionA": "La liste des participants au test",
+    "optionB": "La liste du matériel utilisé sur le site",
+    "optionC": "Les résultats comparés aux objectifs",
+    "optionD": "Le projet de budget du prochain test",
+    "explanation": "Il faut comparer les résultats aux objectifs de délai et de point de reprise, consigner les écarts et attribuer les corrections pour améliorer la prochaine reprise réelle."
+  },
+  "CISA-OPS-036": {
+    "question": "Quel élément relève de la section communication d’un plan de continuité d’activité ?",
+    "optionA": "Le registre complet des actifs",
+    "optionB": "Le calendrier de conservation des données",
+    "optionC": "La liste des tickets d’assistance en attente",
+    "optionD": "Une chaîne d’appels à jour",
+    "explanation": "Une chaîne d’appels et une liste de contacts à jour permettent de joindre rapidement le personnel, les fournisseurs et les clients quand les canaux habituels sont perturbés."
+  },
+  "CISA-OPS-037": {
+    "question": "Dans une rotation de sauvegardes « grand-père, père, fils », que représentent généralement les copies « grand-père » ?",
+    "optionA": "Le cycle conservé le plus ancien, souvent mensuel",
+    "optionB": "La dernière copie incrémentielle nocturne",
+    "optionC": "Les copies conservées sur le même serveur",
+    "optionD": "Les copies réalisées après chaque modification",
+    "explanation": "Le dispositif conserve des jeux quotidiens (fils), hebdomadaires (père) et mensuels (grand-père). Les anciens points de restauration restent ainsi disponibles pendant la réutilisation des supports."
+  },
+  "CISA-OPS-038": {
+    "question": "Les sauvegardes sont chiffrées avant leur transfert hors site. Quel risque faut-il prévoir pour la reprise ?",
+    "optionA": "Un temps d’écriture plus long sur les bandes",
+    "optionB": "L’indisponibilité des clés lors de la restauration",
+    "optionC": "La disparition du besoin d’étiqueter les copies",
+    "optionD": "Des restaurations parfois plus lentes pour les utilisateurs",
+    "explanation": "Si les clés de chiffrement disparaissent avec le site principal, les sauvegardes sont illisibles. Il faut protéger les clés et les rendre disponibles sur le site de reprise."
+  },
+  "CISA-OPS-039": {
+    "question": "Quelle mesure protège le mieux les sauvegardes contre un rançongiciel qui les cible aussi ?",
+    "optionA": "Des sauvegardes complètes en ligne plus fréquentes",
+    "optionB": "Des copies sur le même serveur de fichiers",
+    "optionC": "Des copies immuables ou hors ligne",
+    "optionD": "Une durée de conservation plus longue",
+    "explanation": "Les rançongiciels cherchent souvent les sauvegardes accessibles. Les copies impossibles à modifier ou déconnectées du réseau résistent à cette attaque."
+  },
+  "CISA-OPS-040": {
+    "question": "Deux entreprises conviennent d’héberger les systèmes l’une de l’autre après un sinistre. Quelle est la principale faiblesse de cet accord ?",
+    "optionA": "Il coûte toujours plus cher qu’un site de secours opérationnel",
+    "optionB": "Il ne peut pas être formalisé par écrit",
+    "optionC": "Il exige la gestion par un tiers",
+    "optionD": "La capacité disponible peut être insuffisante",
+    "explanation": "Les systèmes et les charges évoluent chez chaque partenaire. Un sinistre régional peut toucher les deux à la fois. La compatibilité et la capacité de réserve sont donc difficiles à garantir."
+  },
+  "CISA-OPS-041": {
+    "question": "Une organisation souscrit un contrat pour un site de secours opérationnel partagé entre de nombreux clients. Que devrait vérifier l’auditeur des SI ?",
+    "optionA": "Combien de clients pourraient l’activer en même temps",
+    "optionB": "Si le site a ses propres agents de sécurité",
+    "optionC": "L’effectif commercial du prestataire",
+    "optionD": "L’âge des bâtiments du site",
+    "explanation": "Si trop de clients de la même région déclarent un sinistre simultanément, la capacité peut être dépassée. Les contrats et les données du prestataire montrent comment ce risque est géré."
+  },
+  "CISA-OPS-042": {
+    "question": "Quel niveau de RAID met les données en miroir afin que chaque disque ait une copie identique ?",
+    "optionA": "RAID 0",
+    "optionB": "RAID 1",
+    "optionC": "RAID 5",
+    "optionD": "RAID 6",
+    "explanation": "Le RAID 1 écrit les mêmes données sur deux disques. L’un ou l’autre peut tomber en panne sans perte de données. Le RAID 0 répartit les données par bandes sans redondance."
+  },
+  "CISA-OPS-043": {
+    "question": "Quel est le principal avantage du regroupement de deux serveurs d’applications en grappe ?",
+    "optionA": "La protection contre la corruption des données",
+    "optionB": "La diminution du nombre de licences logicielles",
+    "optionC": "Le basculement si un serveur s’arrête",
+    "optionD": "Le remplacement des sauvegardes hors site",
+    "explanation": "Dans une grappe, le nœud restant reprend la charge, ce qui améliore la disponibilité. Les sauvegardes restent nécessaires, car la grappe ne protège pas contre la corruption des données."
+  },
+  "CISA-OPS-044": {
+    "question": "Quelle assurance couvre les revenus perdus pendant un arrêt d’activité après un sinistre ?",
+    "optionA": "Assurance bris de matériel",
+    "optionB": "Garantie contre le vol par les salariés",
+    "optionC": "Garantie de reconstitution des supports et données",
+    "optionD": "Assurance pertes d’exploitation",
+    "explanation": "L’assurance pertes d’exploitation indemnise la perte de revenus et les frais supplémentaires pendant l’interruption. Elle soutient le plan de continuité sans rétablir le service."
+  },
+  "CISA-OPS-045": {
+    "question": "Qui devrait assumer la responsabilité du programme de continuité d’activité ?",
+    "optionA": "La direction générale",
+    "optionB": "Le centre d’assistance informatique",
+    "optionC": "L’auditeur des SI",
+    "optionD": "Les services généraux",
+    "explanation": "La continuité relève des risques métier. La direction générale fixe donc les priorités, approuve les ressources et répond du programme."
+  },
+  "CISA-OPS-046": {
+    "question": "Un seul ingénieur sait restaurer un système critique. Que devrait prévoir le plan de continuité ?",
+    "optionA": "Une augmentation de salaire pour cet ingénieur",
+    "optionB": "La formation de remplaçants et la documentation",
+    "optionC": "Un calendrier d’astreinte pour cet ingénieur",
+    "optionD": "Le retrait du système du plan",
+    "explanation": "La dépendance à une personne clé menace la continuité. Des procédures documentées et des remplaçants formés évitent de faire dépendre la reprise de la disponibilité d’une seule personne."
+  },
+  "CISA-OPS-047": {
+    "question": "Une application essentielle fonctionne sur une plateforme infonuagique. Comment l’organisation devrait-elle obtenir une assurance sur sa reprise ?",
+    "optionA": "Supposer que l’accord de niveau de service couvre tout",
+    "optionB": "Interroger le chargé de clientèle du prestataire",
+    "optionC": "Examiner les preuves des tests de reprise du prestataire",
+    "optionD": "Se fier au taux de disponibilité du contrat",
+    "explanation": "La résilience est une responsabilité partagée. L’organisation examine les garanties indépendantes sur la capacité de reprise du prestataire et prévoit aussi la reprise de ses données et configurations."
+  },
+  "CISA-OPS-048": {
+    "question": "Où conserver les copies du plan de reprise après sinistre ?",
+    "optionA": "Uniquement sur le serveur de fichiers du site principal",
+    "optionB": "Dans la salle des serveurs du centre de données",
+    "optionC": "Uniquement chez le responsable de la reprise",
+    "optionD": "Hors site et accessibles pendant une panne",
+    "explanation": "Le plan peut disparaître avec le site sinistré s’il y est conservé exclusivement. Les copies hors site ou dans un système indépendant du site principal restent utilisables en cas de sinistre."
+  },
+  "CISA-OPS-049": {
+    "question": "Qu’est-ce qui devrait déterminer le moment où un sinistre est officiellement déclaré ?",
+    "optionA": "Des critères établis et une autorité désignée",
+    "optionB": "Le premier responsable arrivé sur place",
+    "optionC": "Un vote de toute l’équipe informatique",
+    "optionD": "Le prestataire du site de secours opérationnel",
+    "explanation": "Des seuils clairs et des personnes habilitées à déclarer le sinistre évitent les retards et les hésitations au moment de déclencher le plan de reprise."
+  },
+  "CISA-OPS-050": {
+    "question": "Pourquoi intégrer les fournisseurs clés à la planification de la continuité d’activité ?",
+    "optionA": "Ils doivent approuver le plan",
+    "optionB": "La reprise peut dépendre d’eux",
+    "optionC": "Cela réduit le prix de leurs services",
+    "optionD": "Cela leur transfère le coût de la reprise",
+    "explanation": "Un processus ne peut reprendre que si les services et pièces nécessaires sont disponibles. Le plan doit donc inclure les dispositions de reprise des fournisseurs et leurs coordonnées."
+  },
+  "CISA-OPS-051": {
+    "question": "Quel test permet aux membres de l’équipe de discuter pas à pas de leurs rôles de reprise sans déplacer les systèmes ?",
+    "optionA": "Test avec interruption complète du site",
+    "optionB": "Test en parallèle",
+    "optionC": "Revue structurée du plan",
+    "optionD": "Basculement réel",
+    "explanation": "Lors d’une revue structurée, l’équipe se réunit et parcourt le plan étape par étape pour relever les lacunes et vérifier les rôles. Cette méthode est peu coûteuse et ne perturbe pas l’exploitation."
+  },
+  "CISA-OPS-052": {
+    "question": "Quel risque principal entraîne le non-respect du calendrier d’entretien recommandé par le fabricant du matériel ?",
+    "optionA": "Des coûts de licence plus élevés",
+    "optionB": "Une vitesse de traitement plus faible",
+    "optionC": "Des plages de sauvegarde plus courtes",
+    "optionD": "Davantage de pannes imprévues",
+    "explanation": "Omettre l’entretien préventif augmente le risque de panne et peut annuler les contrats d’assistance, au détriment de la disponibilité."
+  },
+  "CISA-PRO-001": {
+    "question": "Quel est le meilleur test pour vérifier le retrait des accès informatiques après le départ des salariés ?",
+    "optionA": "Comparer la liste des départs des RH aux comptes actifs",
+    "optionB": "Demander au service informatique s’il retire rapidement les accès",
+    "optionC": "Lire la politique de gestion des accès",
+    "optionD": "Compter les comptes créés cette année",
+    "explanation": "Comparer les départs aux comptes encore actifs fournit une preuve directe. Un entretien ou la lecture de la politique renseigne seulement sur ce qui devrait se passer."
+  },
+  "CISA-PRO-002": {
+    "question": "Chaque année, les responsables approuvent tous les utilisateurs sans une seule modification lors des revues d’accès. Que devrait soupçonner l’auditeur des SI ?",
+    "optionA": "La gestion des accès est irréprochable",
+    "optionB": "Les approbations sont données sans examen réel",
+    "optionC": "L’outil de revue est trop lent",
+    "optionD": "Les utilisateurs ont trop peu de droits",
+    "explanation": "Lorsque les effectifs évoluent, certains accès devraient être retirés à chaque cycle. L’absence de modification suggère des vérifications insuffisantes. L’auditeur teste donc un échantillon d’approbations."
+  },
+  "CISA-PRO-003": {
+    "question": "Des administrateurs partagent un compte d’urgence sur des serveurs critiques. Quel contrôle assure la meilleure traçabilité individuelle ?",
+    "optionA": "Changer le mot de passe une fois par an",
+    "optionB": "Lister toutes les personnes connaissant le mot de passe",
+    "optionC": "Passer par un coffre-fort avec consignation du motif",
+    "optionD": "Réserver le compte aux administrateurs expérimentés",
+    "explanation": "Un coffre-fort d’accès privilégiés remet le mot de passe à une seule personne identifiée à la fois, consigne le motif et l’heure et peut renouveler le mot de passe après usage. Chaque utilisation est ainsi traçable."
+  },
+  "CISA-PRO-004": {
+    "question": "De nouveaux commutateurs réseau sont en cours d’installation. Que devrait vérifier d’abord l’auditeur des SI ?",
+    "optionA": "Les commutateurs proviennent d’un même fournisseur",
+    "optionB": "Les commutateurs sont du dernier modèle",
+    "optionC": "Des commutateurs de rechange sont en stock",
+    "optionD": "Les mots de passe par défaut ont été modifiés",
+    "explanation": "Les identifiants par défaut des fabricants sont publiés et largement connus. Les conserver facilite les accès non autorisés."
+  },
+  "CISA-PRO-005": {
+    "question": "Quel est le contrôle le plus important lors de l’inscription du personnel à un système d’accès biométrique ?",
+    "optionA": "Vérifier l’identité avant l’inscription",
+    "optionB": "Choisir le lecteur au plus faible taux d’erreur",
+    "optionC": "Inscrire tout le personnel le même jour",
+    "optionD": "Laisser les salariés s’inscrire seuls",
+    "explanation": "La biométrie vérifie seulement la correspondance avec le modèle enregistré. Une identité mal associée lors de l’inscription fausse donc toutes les correspondances ultérieures."
+  },
+  "CISA-PRO-006": {
+    "question": "Les comptes se verrouillent après quelques échecs de connexion. Quelle attaque cette mesure ralentit-elle principalement ?",
+    "optionA": "L’hameçonnage visant les identifiants",
+    "optionB": "Les tentatives de deviner un mot de passe en ligne",
+    "optionC": "Le vol d’empreintes de mots de passe",
+    "optionD": "Le détournement de témoins de session",
+    "explanation": "Le verrouillage limite les essais sur le service de connexion. Il ne protège ni contre l’analyse hors ligne d’empreintes volées ni contre la communication d’identifiants à une page d’hameçonnage."
+  },
+  "CISA-PRO-007": {
+    "question": "Un auditeur des SI veut repérer les utilisateurs qui peuvent à la fois créer des fournisseurs et approuver des paiements dans un progiciel de gestion intégré. Quelle est la meilleure méthode ?",
+    "optionA": "Interroger quelques responsables financiers",
+    "optionB": "Lire les fiches de poste archivées",
+    "optionC": "Analyser les conflits à l’aide de règles",
+    "optionD": "Examiner le rapport d’audit de l’année passée",
+    "explanation": "Comparer les droits effectifs de tous les utilisateurs à une matrice de tâches incompatibles permet de repérer tous les conflits, y compris ceux que personne n’a en mémoire."
+  },
+  "CISA-PRO-008": {
+    "question": "Les relevés de badges indiquent qui est entré dans le centre de données. Comment en faire un contrôle ?",
+    "optionA": "Les conserver sans les lire sauf en cas de vol",
+    "optionB": "Les effacer à la fin de chaque semaine",
+    "optionC": "Les communiquer chaque mois à tout le personnel",
+    "optionD": "Comparer les entrées à la liste des personnes autorisées",
+    "explanation": "Ce rapprochement régulier permet de repérer des prêts de badges, des entrées non autorisées et des droits à retirer."
+  },
+  "CISA-PRO-009": {
+    "question": "La climatisation d’une salle de serveurs tombe en panne la nuit. Les équipements surchauffent avant que quelqu’un s’en aperçoive. Quel contrôle manquait ?",
+    "optionA": "Des alarmes de température pour le personnel d’astreinte",
+    "optionB": "Un climatiseur plus puissant dans la salle",
+    "optionC": "Une vérification hebdomadaire du thermostat",
+    "optionD": "Un panneau demandant de fermer la porte",
+    "explanation": "Des capteurs qui alertent une personne à toute heure permettent d’intervenir avant les dommages. Un appareil plus puissant peut aussi tomber en panne et une vérification hebdomadaire ne détecterait pas à temps un incident nocturne."
+  },
+  "CISA-PRO-010": {
+    "question": "Où les détecteurs d’eau sont-ils les plus utiles dans un centre de données doté d’un plancher surélevé ?",
+    "optionA": "Sur les dalles du plafond",
+    "optionB": "Sous le plancher surélevé",
+    "optionC": "Dans le hall d’accueil",
+    "optionD": "En façade de chaque serveur",
+    "explanation": "Les fuites des conduites de refroidissement ou les infiltrations peuvent s’accumuler sous le plancher à l’abri des regards, près des câbles et de l’alimentation. Des capteurs à cet endroit donnent l’alerte rapidement."
+  },
+  "CISA-PRO-011": {
+    "question": "Pourquoi choisit-on souvent des systèmes d’extinction à gaz propre pour protéger les salles informatiques ?",
+    "optionA": "Ils coûtent moins cher que tout système à eau",
+    "optionB": "Ils n’exigent aucun entretien",
+    "optionC": "Ils ne laissent aucun résidu sur le matériel",
+    "optionD": "Ils refroidissent aussi l’air de la salle",
+    "explanation": "Les agents propres éteignent le feu sans eau ni poudre, ce qui évite d’endommager l’électronique avec ces produits. Des procédures d’évacuation restent nécessaires."
+  },
+  "CISA-PRO-012": {
+    "question": "Où installer le dispositif de coupure électrique d’urgence d’un centre de données ?",
+    "optionA": "Près de la baie principale de serveurs",
+    "optionB": "Dans le bureau fermé à clé du responsable des locaux",
+    "optionC": "Devant l’entrée principale du bâtiment",
+    "optionD": "Près des sorties, sous un capot de protection",
+    "explanation": "Le personnel doit pouvoir l’atteindre rapidement en sortant. Le capot évite un déclenchement accidentel qui couperait toute l’alimentation."
+  },
+  "CISA-PRO-013": {
+    "question": "À quoi sert principalement une alimentation sans interruption dans un centre de données ?",
+    "optionA": "À assurer le relais jusqu’au démarrage du groupe électrogène",
+    "optionB": "À remplacer entièrement le groupe électrogène de secours",
+    "optionC": "À réduire la facture mensuelle d’électricité du bâtiment",
+    "optionD": "À refroidir les serveurs en cas d’incendie",
+    "explanation": "L’onduleur fournit un courant stable pendant quelques minutes pour couvrir les coupures brèves et le démarrage du groupe électrogène. Les coupures prolongées nécessitent ce dernier."
+  },
+  "CISA-PRO-014": {
+    "question": "Dans un immeuble à plusieurs étages, quel emplacement convient généralement le mieux à un centre de données ?",
+    "optionA": "Le sous-sol",
+    "optionB": "Un étage intermédiaire",
+    "optionC": "Le dernier étage",
+    "optionD": "Le rez-de-chaussée côté rue",
+    "explanation": "Un étage intermédiaire évite les risques d’inondation du sous-sol, les fuites de toiture et l’accès plus facile par le haut. Il est aussi moins accessible depuis la rue."
+  },
+  "CISA-PRO-015": {
+    "question": "Que devrait rechercher en premier l’auditeur des SI en examinant les règles d’un pare-feu ?",
+    "optionA": "La dernière version du micrologiciel du fabricant",
+    "optionB": "Le nombre d’administrateurs",
+    "optionC": "Les règles trop larges ou inutilisées",
+    "optionD": "L’âge du matériel",
+    "explanation": "Les règles qui autorisent toute source ou tout service, ou qui n’ont plus d’utilité, créent des voies d’accès exploitables. Chaque règle devrait correspondre à un besoin approuvé."
+  },
+  "CISA-PRO-016": {
+    "question": "Un détaillant sépare ses systèmes de paiement par carte du reste du réseau. Quel est le principal avantage ?",
+    "optionA": "Le chiffrement des données de carte devient inutile",
+    "optionB": "Tous les paiements par carte sont accélérés",
+    "optionC": "Le personnel peut partager des identifiants",
+    "optionD": "L’exposition et le périmètre de conformité diminuent",
+    "explanation": "La segmentation concentre les données de carte dans une zone plus petite et bien contrôlée. Elle réduit le nombre de systèmes accessibles à un attaquant et soumis aux règles du secteur des cartes."
+  },
+  "CISA-PRO-017": {
+    "question": "Un système de prévention des intrusions passe en mode blocage avant son réglage. Quel est le risque principal ?",
+    "optionA": "Du trafic légitime est bloqué",
+    "optionB": "Les attaques sont journalisées deux fois",
+    "optionC": "Le système cesse de journaliser les attaques détectées",
+    "optionD": "Les journaux deviennent trop petits",
+    "explanation": "Un système mal réglé produit des faux positifs qui interrompent le trafic légitime en mode blocage. Un réglage préalable en mode détection réduit ce risque."
+  },
+  "CISA-PRO-018": {
+    "question": "Les télétravailleurs utilisent un VPN avec tunnellisation fractionnée. Quel est le principal problème ?",
+    "optionA": "Le VPN devient plus lent pour tous les utilisateurs",
+    "optionB": "Le trafic Internet échappe aux contrôles de l’entreprise",
+    "optionC": "Les systèmes internes sont totalement inaccessibles",
+    "optionD": "Le VPN cesse de chiffrer le trafic",
+    "explanation": "La tunnellisation fractionnée permet au terminal connecté au réseau de l’entreprise de communiquer directement avec Internet, sans passer par le filtrage et la surveillance Web de l’entreprise."
+  },
+  "CISA-PRO-019": {
+    "question": "Comment une organisation peut-elle le mieux détecter les points d’accès sans fil non autorisés dans ses locaux ?",
+    "optionA": "Demander au personnel de les signaler",
+    "optionB": "Changer le nom du réseau Wi-Fi",
+    "optionC": "Analyser régulièrement les réseaux sans fil",
+    "optionD": "Désactiver le Wi-Fi des visiteurs",
+    "explanation": "Des points d’accès non autorisés installés par des salariés ou des attaquants peuvent contourner les contrôles du réseau. Une surveillance périodique ou continue des réseaux sans fil permet de les détecter."
+  },
+  "CISA-PRO-020": {
+    "question": "Des ordinateurs portables contenant des données clients sont souvent perdus. Quel contrôle protège le mieux ces données ?",
+    "optionA": "Un câble antivol par ordinateur",
+    "optionB": "Une étiquette d’inventaire sur le boîtier",
+    "optionC": "Un mot de passe BIOS robuste",
+    "optionD": "Le chiffrement intégral du disque",
+    "explanation": "Le chiffrement garde les données illisibles en cas de perte. Un mot de passe BIOS seul ne protège pas les données si le disque est retiré."
+  },
+  "CISA-PRO-021": {
+    "question": "Les salariés lisent leurs courriels professionnels sur leurs téléphones personnels. Quelle fonction importe le plus en cas de perte ?",
+    "optionA": "L’effacement à distance des données professionnelles",
+    "optionB": "Un écran plus grand",
+    "optionC": "Des forfaits de données plus rapides",
+    "optionD": "Une coque avec un logo",
+    "explanation": "La gestion des terminaux mobiles permet d’effacer à distance l’espace professionnel ou l’appareil pour protéger les données de l’entreprise en cas de perte."
+  },
+  "CISA-PRO-022": {
+    "question": "Les routeurs et commutateurs sont administrés par Telnet. Quel est le principal problème ?",
+    "optionA": "Les sessions Telnet expirent trop vite",
+    "optionB": "Les mots de passe circulent en clair sur le réseau",
+    "optionC": "Telnet ne peut joindre les sites distants",
+    "optionD": "Telnet consomme trop de bande passante",
+    "explanation": "Telnet transmet tout sans chiffrement, identifiants compris. Une interception du trafic expose donc les identifiants d’administration. Il convient de le remplacer par SSH."
+  },
+  "CISA-PRO-023": {
+    "question": "Comment devrait-on généralement commencer le déploiement d’un nouvel outil de prévention des fuites de données ?",
+    "optionA": "Bloquer immédiatement toutes les pièces jointes",
+    "optionB": "Le limiter aux appareils du service informatique",
+    "optionC": "Surveiller sans bloquer pour ajuster les règles",
+    "optionD": "Désactiver toutes les règles",
+    "explanation": "Observer d’abord le trafic révèle les flux réels de données et les règles qui déclenchent de fausses alertes. On peut ainsi activer le blocage sans perturber l’activité."
+  },
+  "CISA-PRO-024": {
+    "question": "Où stocker les clés servant à chiffrer une base de données clients ?",
+    "optionA": "Dans la même table que les données",
+    "optionB": "Dans le fichier de configuration de l’application",
+    "optionC": "Sur le bureau du serveur de base de données",
+    "optionD": "À part des données chiffrées",
+    "explanation": "Stocker les clés avec les données risque de livrer les deux en cas de vol. Un système de gestion des clés ou un module matériel de sécurité permet de les séparer."
+  },
+  "CISA-PRO-025": {
+    "question": "Un serveur Web ne vérifie pas l’état de révocation des certificats. Quel est le risque principal ?",
+    "optionA": "Des certificats révoqués peuvent être jugés fiables",
+    "optionB": "Les certificats expirent trop vite",
+    "optionC": "Le chiffrement cesse complètement de fonctionner",
+    "optionD": "Le serveur refuse tous les certificats",
+    "explanation": "Un certificat révoqué après compromission peut sembler valide sans cette vérification. Un attaquant détenant sa clé pourrait alors être considéré comme digne de confiance."
+  },
+  "CISA-PRO-026": {
+    "question": "Quel service de sécurité une signature numérique offre-t-elle à la différence d’un code d’authentification de message à clé partagée ?",
+    "optionA": "Confidentialité",
+    "optionB": "Non-répudiation",
+    "optionC": "Disponibilité",
+    "optionD": "Compression",
+    "explanation": "Seul le signataire détient la clé privée, ce qui lui permet difficilement de nier avoir signé. Avec une clé partagée, chacune des parties aurait pu produire le code."
+  },
+  "CISA-PRO-027": {
+    "question": "Comment vérifier qu’un fichier logiciel téléchargé n’a pas été modifié ?",
+    "optionA": "Vérifier que son nom et sa taille correspondent",
+    "optionB": "L’ouvrir pour voir s’il fonctionne",
+    "optionC": "Comparer son empreinte à celle publiée",
+    "optionD": "Demander à un collègue si le fichier paraît correct",
+    "explanation": "Une modification d’un seul bit change l’empreinte cryptographique. La comparer à la valeur publiée par l’éditeur via un canal de confiance permet de vérifier l’intégrité du fichier."
+  },
+  "CISA-PRO-028": {
+    "question": "Dans une offre de logiciel en tant que service (SaaS), quelle tâche reste normalement à la charge du client ?",
+    "optionA": "Appliquer les correctifs au code de l’application",
+    "optionB": "Entretenir le matériel des serveurs physiques",
+    "optionC": "Gérer l’alimentation du centre de données",
+    "optionD": "Accorder et retirer les accès des utilisateurs",
+    "explanation": "Dans le modèle de responsabilité partagée, le prestataire gère la plateforme et l’application. Le client décide qui peut utiliser le service et quelles données y placer."
+  },
+  "CISA-PRO-029": {
+    "question": "Une organisation exploite des serveurs sur une plateforme d’infrastructure en tant que service. Qui applique les correctifs aux systèmes d’exploitation invités ?",
+    "optionA": "Le client",
+    "optionB": "Le prestataire infonuagique",
+    "optionC": "Le fabricant du matériel",
+    "optionD": "Le fournisseur d’accès à Internet",
+    "explanation": "En IaaS, le prestataire sécurise le matériel et la couche de virtualisation. Le client prend en charge le système d’exploitation et les couches supérieures."
+  },
+  "CISA-PRO-030": {
+    "question": "Par quoi commencer un programme de protection des données sensibles ?",
+    "optionA": "Acheter et déployer un produit de chiffrement",
+    "optionB": "Localiser et classer les données",
+    "optionC": "Bloquer tous les supports amovibles",
+    "optionD": "Rédiger un plan de réponse aux violations de données",
+    "explanation": "Pour adapter la protection à la valeur des données, l’organisation doit d’abord savoir où elles se trouvent et connaître leur degré de sensibilité."
+  },
+  "CISA-PRO-031": {
+    "question": "Des documents arrivent au terme de leur durée de conservation, mais un litige est prévisible. Que faut-il faire ?",
+    "optionA": "Les supprimer comme prévu",
+    "optionB": "Les transférer sur les portables des salariés",
+    "optionC": "Suspendre leur suppression pour motif juridique",
+    "optionD": "Les imprimer et détruire les fichiers",
+    "explanation": "Le gel juridique suspend la suppression habituelle pour préserver les preuves. Détruire des documents pertinents lorsqu’un litige est prévisible peut entraîner de lourdes sanctions."
+  },
+  "CISA-PRO-032": {
+    "question": "Quelle approche de sensibilisation à la sécurité est la plus efficace ?",
+    "optionA": "Une longue formation à l’embauche",
+    "optionB": "Une affiche dans chaque salle de pause",
+    "optionC": "Un courriel annuel reprenant toute la politique",
+    "optionD": "Une formation continue adaptée à chaque rôle",
+    "explanation": "Une formation régulière adaptée aux fonctions de chacun maintient l’attention sur les risques pertinents. Une séance unique à l’embauche est vite oubliée."
+  },
+  "CISA-PRO-033": {
+    "question": "Un programmeur ajoute du code qui transfère des fractions de centime de nombreux comptes vers un seul. Comment appelle-t-on cette attaque ?",
+    "optionA": "Technique du salami",
+    "optionB": "Bombe logique",
+    "optionC": "Falsification de données à la saisie",
+    "optionD": "Porte dérobée",
+    "explanation": "La technique du salami prélève sur de nombreuses opérations des montants si faibles qu’ils passent individuellement inaperçus."
+  },
+  "CISA-PRO-034": {
+    "question": "Un employé modifie les chiffres des pièces justificatives avant de les entrer dans le système. Comment appelle-t-on cette pratique ?",
+    "optionA": "Accès par accompagnement",
+    "optionB": "Falsification de données à la saisie",
+    "optionC": "Détournement de session",
+    "optionD": "Usurpation d’adresse IP",
+    "explanation": "Cette falsification modifie les données avant ou pendant la saisie. Les contrôles de saisie et une vérification indépendante des pièces justificatives aident à la détecter."
+  },
+  "CISA-PRO-035": {
+    "question": "Un programme est conçu pour supprimer les fichiers de paie si le nom de son auteur disparaît de la liste des salariés payés. De quoi s’agit-il ?",
+    "optionA": "Ver autoréplicatif",
+    "optionB": "Logiciel espion",
+    "optionC": "Bombe logique",
+    "optionD": "Rootkit",
+    "explanation": "Une bombe logique reste inactive jusqu’à ce qu’une condition donnée se réalise. La revue du code et le contrôle des changements sont les principales protections."
+  },
+  "CISA-PRO-036": {
+    "question": "Une personne parcourt une zone de bureaux en voiture à la recherche de réseaux sans fil dans lesquels s’introduire. Comment appelle-t-on cette pratique ?",
+    "optionA": "Observation par-dessus l’épaule",
+    "optionB": "Fouille de poubelles",
+    "optionC": "Hameçonnage vocal",
+    "optionD": "War driving",
+    "explanation": "Le « war driving » consiste à repérer les réseaux sans fil depuis un véhicule en mouvement, souvent pour identifier les moins bien protégés."
+  },
+  "CISA-PRO-037": {
+    "question": "Une personne se présentant au téléphone comme membre de l’assistance informatique demande à une utilisatrice son mot de passe pour régler un problème urgent. De quoi s’agit-il ?",
+    "optionA": "Recours à un faux prétexte",
+    "optionB": "Intrusion par talonnage",
+    "optionC": "Appâtage",
+    "optionD": "Typosquattage",
+    "explanation": "Un faux scénario permet de gagner la confiance de la personne pour obtenir des renseignements. Les utilisateurs doivent savoir que le service informatique ne demande jamais leur mot de passe."
+  },
+  "CISA-PRO-038": {
+    "question": "Un employé des finances reçoit un appel demandant un virement urgent. Il reconnaît la voix du directeur général. Quel est le meilleur contrôle ?",
+    "optionA": "Effectuer le virement si la voix correspond",
+    "optionB": "Rappeler à un numéro connu pour confirmer",
+    "optionC": "Demander à l’appelant son matricule",
+    "optionD": "Répondre à l’adresse électronique donnée par l’appelant",
+    "explanation": "L’intelligence artificielle peut reproduire une voix. Une vérification par un canal distinct et connu avant paiement permet de déjouer l’usurpation d’identité."
+  },
+  "CISA-PRO-039": {
+    "question": "Quel contrôle est le plus efficace contre les attaques par injection de scripts intersites (XSS) ?",
+    "optionA": "Allonger les délais d’expiration des sessions",
+    "optionB": "Renforcer les paramètres de chiffrement TLS",
+    "optionC": "Encoder les données en sortie avant affichage",
+    "optionD": "Renforcer le chiffrement des disques des serveurs",
+    "explanation": "L’encodage adapté des données fournies par les utilisateurs avant leur affichage dans une page, associé à la validation des entrées, empêche le navigateur de les exécuter comme un script."
+  },
+  "CISA-PRO-040": {
+    "question": "Une entreprise lance un programme public de primes aux signalements de vulnérabilités. Que doit-elle définir en premier ?",
+    "optionA": "Le montant du budget marketing",
+    "optionB": "Les salariés autorisés à signaler des anomalies",
+    "optionC": "La longueur de la notice de confidentialité",
+    "optionD": "Le périmètre et les garanties de protection juridique",
+    "explanation": "Les chercheurs doivent savoir quels systèmes ils peuvent tester et quelles garanties de non-poursuite couvrent leurs tests de bonne foi. L’entreprise fixe des limites pour protéger la production."
+  },
+  "CISA-PRO-041": {
+    "question": "Un SIEM génère des milliers d’alertes quotidiennes, presque toutes fausses. Que faire ?",
+    "optionA": "Ajuster les règles de corrélation",
+    "optionB": "Éteindre le SIEM",
+    "optionC": "Recruter du personnel pour lire chaque alerte",
+    "optionD": "Cesser de collecter les journaux",
+    "explanation": "La lassitude face aux alertes peut faire manquer de véritables attaques. Adapter les règles à l’environnement réduit le bruit pour que les analystes puissent traiter les événements importants."
+  },
+  "CISA-PRO-042": {
+    "question": "On découvre un rançongiciel en train de chiffrer des fichiers sur deux postes de travail. Que devrait faire l’équipe d’intervention en premier ?",
+    "optionA": "Payer immédiatement la rançon",
+    "optionB": "Isoler les postes touchés",
+    "optionC": "Restaurer tous les serveurs depuis les sauvegardes",
+    "optionD": "Envoyer la demande de rançon à tout le personnel",
+    "explanation": "Le confinement empêche la propagation à d’autres systèmes. L’éradication et la reprise suivent une fois l’étendue de l’incident connue."
+  },
+  "CISA-PRO-043": {
+    "question": "Quand tester le plan de réponse aux incidents de l’organisation ?",
+    "optionA": "Uniquement après une violation de sécurité",
+    "optionB": "Une fois, lors de sa rédaction initiale",
+    "optionC": "Régulièrement, avant un incident réel",
+    "optionD": "Lorsque les auditeurs veulent le consulter",
+    "explanation": "Les exercices révèlent les lacunes dans les rôles, les contacts et les outils tant qu’il est encore temps de les corriger. Le plan peut ainsi fonctionner sous pression."
+  },
+  "CISA-PRO-044": {
+    "question": "Quel est le but principal d’un retour d’expérience après incident ?",
+    "optionA": "Désigner les personnes à blâmer",
+    "optionB": "Clore rapidement le ticket d’incident",
+    "optionC": "Publier un communiqué de presse",
+    "optionD": "Améliorer les contrôles et la réponse",
+    "explanation": "La revue examine les faits, les réussites et les échecs afin d’adapter les contrôles et le plan de réponse."
+  },
+  "CISA-PRO-045": {
+    "question": "Comment un enquêteur devrait-il copier le disque dur d’un suspect pour une analyse forensique ?",
+    "optionA": "Créer une image bit à bit avec un bloqueur d’écriture",
+    "optionB": "Copier tous les fichiers sur une clé USB",
+    "optionC": "Démarrer sur le disque et lancer une sauvegarde ordinaire",
+    "optionD": "Envoyer les fichiers à l’analyste par courriel",
+    "explanation": "Une image bit à bit capture tout le contenu du support, y compris les données supprimées encore présentes. Un bloqueur d’écriture empêche de modifier l’original."
+  },
+  "CISA-PRO-046": {
+    "question": "Après avoir créé l’image d’un disque, comment l’enquêteur démontre-t-il la fidélité de la copie ?",
+    "optionA": "Comparer le nombre de fichiers des deux disques",
+    "optionB": "Vérifier la concordance des empreintes de l’image et de l’original",
+    "optionC": "Vérifier la date de création du fichier image",
+    "optionD": "Demander confirmation au propriétaire",
+    "explanation": "La concordance des empreintes cryptographiques permet de vérifier la fidélité de l’image. L’analyse se fait ensuite sur la copie afin de préserver l’original comme preuve."
+  },
+  "CISA-PRO-047": {
+    "question": "Une violation de sécurité a exposé des données personnelles de clients. Qui devrait participer dès le début à la décision de notification ?",
+    "optionA": "L’équipe marketing",
+    "optionB": "L’auditeur externe",
+    "optionC": "Le conseiller juridique",
+    "optionD": "Le personnel d’assistance",
+    "explanation": "Les obligations et délais de notification dépendent des lois applicables. Il faut donc solliciter rapidement un avis juridique pour les respecter."
+  },
+  "CISA-PRO-048": {
+    "question": "La direction affirme que sa certification ISO/IEC 27001 dispense l’auditeur des SI de tester les contrôles d’un nouveau système de paiement. Que devrait-il faire en premier ?",
+    "optionA": "Accepter le certificat et renoncer aux tests",
+    "optionB": "Demander les tarifs de l’organisme certificateur",
+    "optionC": "Refaire tout l’audit de certification",
+    "optionD": "Examiner le périmètre couvert par le certificat",
+    "explanation": "Un certificat couvre uniquement le périmètre du système de management évalué à la date de l’évaluation. L’auditeur vérifie si le nouveau système y figure avant de décider dans quelle mesure s’y fier."
+  },
+  "CISA-PRO-049": {
+    "question": "Selon ISO/IEC 27001, quel document recense les mesures de sécurité retenues par l’organisation et leurs justifications ?",
+    "optionA": "La déclaration d’applicabilité",
+    "optionB": "La synthèse du plan de traitement des risques",
+    "optionC": "La charte du comité d’audit",
+    "optionD": "Le plan de continuité d’activité",
+    "explanation": "La déclaration d’applicabilité indique les mesures de référence applicables, leur mise en œuvre et le motif des exclusions."
+  },
+  "CISA-PRO-050": {
+    "question": "Qui devrait approuver la politique de sécurité de l’information de l’organisation ?",
+    "optionA": "Le chef des opérations de sécurité",
+    "optionB": "La direction générale ou le conseil d’administration",
+    "optionC": "Le directeur des systèmes d’information seul",
+    "optionD": "L’éditeur du logiciel",
+    "explanation": "L’approbation au plus haut niveau montre que la politique traduit la volonté de la direction et lui confère son autorité dans toute l’organisation."
+  },
+  "CISA-PRO-051": {
+    "question": "Comment une application devrait-elle conserver les mots de passe des utilisateurs ?",
+    "optionA": "En texte clair",
+    "optionB": "En texte encodé en base64",
+    "optionC": "Sous forme d’empreintes salées",
+    "optionD": "Sous forme de codes réversibles",
+    "explanation": "Le hachage salé est à sens unique. Un sel distinct par mot de passe évite que des mots de passe identiques donnent la même empreinte et rend les tables précalculées inopérantes."
+  },
+  "CISA-PRO-052": {
+    "question": "Des salariés collent des dossiers clients dans un outil public d’IA générative pour rédiger des lettres. Quel contrôle privilégier en premier ?",
+    "optionA": "Une formation réservée au service informatique",
+    "optionB": "Le suivi de l’historique de navigation des salariés",
+    "optionC": "Une hausse du quota de stockage des courriels",
+    "optionD": "Une politique assortie d’un outil d’IA approuvé",
+    "explanation": "Ces outils répondent à un besoin. Fournir un outil approuvé qui protège les données et préciser quelles informations peuvent y être saisies réduit le risque de fuite."
+  }
+}

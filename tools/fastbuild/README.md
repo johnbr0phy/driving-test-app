@@ -3,6 +3,11 @@
 A leaner pipeline for new v1 exams, beside `/build-tests` (which is unchanged). Entry point:
 the `fast-build` skill (`.claude/skills/fast-build/SKILL.md`).
 
+Follow [Current exam sources](../../docs/current-exam-sources.md) on every run, including
+cached, resumed and prebuilt banks. Reopen the controlling official texts and change notices
+for the target sitting. Record the review in `sources.md` and require
+`python3 -I tools/check_sources.py <id> --new` to pass before writing questions and on final sources.
+
 | File | What it does |
 |---|---|
 | `BUILDER.md` | The whole brief for a builder agent (replaces ~130 KB of skill and brief reading) |

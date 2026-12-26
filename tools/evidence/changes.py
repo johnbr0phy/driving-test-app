@@ -1,6 +1,7 @@
 """Check changed items and their dependencies against a trusted base commit."""
 from pathlib import Path
 import json
+import re
 import subprocess
 
 import banks
@@ -14,6 +15,20 @@ UNIVERSAL = "data/universal/"
 
 # What a learner reads of a listed question, and what its state-fit review read.
 READ = ("question", "optionA", "optionB", "optionC", "optionD", "correctAnswer", "explanation")
+
+
+def new_exam_bank(path, prior):
+    """Only new base exams need a source review. A v2 exam can span files."""
+    if path in prior:
+        return False
+    folder = Path(path).parent
+    if folder == Path("data"):
+        # Same translation suffix as tools/check_banks.py. Includes state originals.
+        return not re.search(r"_[a-z]{2}\.json$", path)
+    if folder.parent != Path("data/v2") or folder.name == "basics":
+        return False
+    prefix = folder.as_posix() + "/"
+    return not any(p.startswith(prefix) and p.endswith(".json") for p in prior)
 
 
 def universal_selection(book, name, banks_known, read_bank):
@@ -145,6 +160,6 @@ def gate(root, base, allow_unreachable=False):
                 needed.update(entries)
         if needed:
             results = check(root, path, {i: rows[i] for i in sorted(needed)}, full=False, live=live,
-                            unreachable=True)
+                            unreachable=True, new_bank=new_exam_bank(path, prior))
             passed &= summary(path, results, allow_unreachable)
     return passed

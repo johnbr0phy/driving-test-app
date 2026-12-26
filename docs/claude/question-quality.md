@@ -6,9 +6,16 @@ Run the [blind difficulty review](../difficulty.md) for new questions. Require a
 
 ### Source evidence before release and retrospective verification
 
-Both fast builds follow the [source verification guide](../../tools/evidence/README.md)
-after the last edit. Each item needs exact primary passages, reproducible calculations
-where applicable and a fresh reader's decision. Checks compares new and changed rows
+Every new exam follows [Current exam sources](../current-exam-sources.md). Before drafting,
+verify the applicable editions against official updates and record the decisions in `sources.md`.
+The private [standalone v1 review](../codex-build-tests.md#independent-review) and the
+[full evidence protocol](../../tools/evidence/README.md) bind this record to their review.
+A recent fetch alone cannot settle a conflict between a handbook and the law. The independent
+source reader checks both. The evidence gate checks the review on new original banks
+without requiring it retroactively for translations or edits to existing exams.
+
+Full reviews require exact primary passages, reproducible calculations where applicable
+and a fresh reader's decision. CI compares new and changed rows
 to the PR base or to production on main. Previously covered rows cannot silently
 lose their evidence. Untouched older rows remain eligible for a separate backfill.
 A failed check defers publication. The review covers the rendered text, shared

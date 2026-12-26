@@ -10,6 +10,7 @@ const paths: Record<string, string> = {
   itil: "/fr/examen-blanc/itil-4-foundation",
   capm: "/fr/examen-blanc/capm",
   safe: "/fr/examen-blanc/safe-agilist",
+  eqao9: "/fr/examen-blanc/eqao-grade-9-math",
   az900: "/fr/examen-blanc/az-900",
 };
 

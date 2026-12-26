@@ -234,6 +234,8 @@ import caairbrakeFr from "./examTranslations/caairbrake.fr.json";
 import camccqeFr from "./examTranslations/camccqe.fr.json";
 import cahambasicFr from "./examTranslations/cahambasic.fr.json";
 import cacireFr from "./examTranslations/cacire.fr.json";
+import cia1Fr from "./examTranslations/cia1.fr.json";
+import cisaFr from "./examTranslations/cisa.fr.json";
 import cacitFr from "./examTranslations/cacit.fr.json";
 import bedrivingFr from "./examTranslations/bedriving.fr.json";
 import plcpcPl from "./examTranslations/plcpc.pl.json";
@@ -13068,11 +13070,12 @@ const caribo: ExamConfig = {
 const cia1: ExamConfig = {
   id: "cia1",
   translations: {
+    fr: examTranslation(cia1Fr),
     de: examTranslation(cia1De),
     es: examTranslation(cia1Es),
     zh: examTranslation(cia1Zh),
   },
-  review: { de: "machine", es: "machine", zh: "machine" },
+  review: { fr: "machine", de: "machine", es: "machine", zh: "machine" },
   stateCode: "CIA1",
   idBase: 58800,
   slug: "/cia-part-1",
@@ -38673,11 +38676,12 @@ const cisa: ExamConfig = {
   translations: {
     es: examTranslation(cisaEs),
     ja: examTranslation(cisaJa),
+    fr: examTranslation(cisaFr),
     de: examTranslation(cisaDe),
     zh: examTranslation(cisaZh),
     ko: examTranslation(cisaKo),
   },
-  review: { es: "machine", de: "machine", ja: "machine", zh: "machine", ko: "machine" },
+  review: { fr: "machine", es: "machine", de: "machine", ja: "machine", zh: "machine", ko: "machine" },
   stateCode: "CISA",
   idBase: 17100,
   slug: "/cisa",

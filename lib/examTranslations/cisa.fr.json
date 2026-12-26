@@ -1,0 +1,50 @@
+{
+  "landingPath": "/fr/examen-blanc-cisa",
+  "name": "Examen blanc du CISA en français",
+  "shortName": "CISA",
+  "examLabel": "CISA",
+  "fullName": "Certified Information Systems Auditor (CISA)",
+  "trainingSets": {
+    "1": {
+      "name": "Processus d’audit des systèmes d’information",
+      "weightLabel": "9 questions sur 50"
+    },
+    "2": {
+      "name": "Gouvernance et gestion informatique",
+      "weightLabel": "9 questions sur 50"
+    },
+    "3": {
+      "name": "Acquisition, développement et mise en œuvre des systèmes",
+      "weightLabel": "6 questions sur 50"
+    },
+    "4": {
+      "name": "Exploitation informatique et résilience de l’entreprise",
+      "weightLabel": "13 questions sur 50"
+    },
+    "5": {
+      "name": "Protection des actifs informationnels",
+      "weightLabel": "13 questions sur 50"
+    }
+  },
+  "categoryLabels": {
+    "cisaAudit": "Processus d’audit des systèmes d’information",
+    "cisaGovernance": "Gouvernance et gestion informatique",
+    "cisaAcquisition": "Acquisition, développement et mise en œuvre des systèmes",
+    "cisaOperations": "Exploitation informatique et résilience de l’entreprise",
+    "cisaProtection": "Protection des actifs informationnels"
+  },
+  "copy": {
+    "guestPrompt": "pour enregistrer votre progression et revoir vos erreurs",
+    "trainingHeading": "Révision par thème",
+    "trainingSub": "Choisissez une série et lisez l’explication après chaque réponse.",
+    "testsHeading": "Quatre examens blancs de 50 questions",
+    "heroSubs": [
+      "Commencez par les étapes de l’audit des systèmes d’information.",
+      "Travaillez les cinq domaines avant de passer un examen blanc.",
+      "Chaque examen blanc de 50 questions suit les pondérations du CISA.",
+      "Relisez les explications, puis reprenez les scénarios qui vous ont posé problème.",
+      "Vous avez terminé les exercices et les examens blancs. Consultez vos résultats par domaine."
+    ],
+    "sourceLine": "Questions originales fondées sur le programme du CISA. Le repère de 70 % sert à la révision. Tigertest est indépendant de l’ISACA."
+  }
+}

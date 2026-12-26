@@ -4,7 +4,7 @@ import re
 import subprocess
 
 import banks
-from verify import digest, ledger, read, require, write
+from verify import current_sources, digest, ledger, read, require, write
 from options_only import OVERALL_CEILING
 
 
@@ -41,6 +41,7 @@ def summary(root, path, exam, scores):
             type(scores["blind"]) is int and 9 * n <= 10 * scores["blind"] <= 10 * n and
             type(scores["options"]) is int and 0 <= scores["options"] / n <= OVERALL_CEILING,
             "Invalid private review scores")
+    current_sources(folder / "sources.md", sources, rows)
     return dict(exam=exam, bank=path, questions=n, scores=scores,
                 revision=digest([exam, path, list(rows.values()), sources, facts, tags, scores]))
 

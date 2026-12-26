@@ -13,6 +13,8 @@ repository. They are the same rules Claude Code follows.
    `.claude/skills/build-tests/SKILL.md`, and `docs/codex-build-tests.md` says how you run one
    (own worktree, ids from John, the fresh-session second review). Every added or repaired test
    language follows the [full translation workflow](docs/claude/v1-engine.md#full-translations).
+   Before writing or reusing facts for a build, follow [Current exam sources](docs/current-exam-sources.md).
+   Record the applicable edition and check for later changes. Run `python3 -I tools/check_sources.py <examId> --new` for new exams.
 3. **Use the original private review for new standalone v1 exams.** Follow the
    [build guide](docs/codex-build-tests.md#independent-review) through `verify --new`.
    Check official sources, options alone, beginner shortcuts and blind answers. Commit

@@ -253,7 +253,7 @@ for (const [id, langs] of Object.entries(require("../lib/v2/translationIds.json"
   });
 }
 
-for (const [id, slug] of Object.entries({ safe: "safe-agilist", capm: "capm", itil: "itil-4-foundation", az900: "az-900", pmiacp: "pmi-acp", az104: "az-104", sc900: "sc-900", ai901: "ai-901", awsaif: "aws-ai-practitioner", snowpro: "snowpro-core" })) {
+for (const [id, slug] of Object.entries({ safe: "safe-agilist", eqao9: "eqao-grade-9-math", capm: "capm", itil: "itil-4-foundation", az900: "az-900", pmiacp: "pmi-acp", az104: "az-104", sc900: "sc-900", ai901: "ai-901", awsaif: "aws-ai-practitioner", snowpro: "snowpro-core" })) {
   test(`the French ${slug} landing starts French practice and uses only free questions`, async () => {
     const exam = getExamV2(id);
     const path = landingIn(getCatalogEntry(exam.id), "fr");
@@ -347,5 +347,29 @@ for (const [examId, language, expectedPath, landing] of [
     if (lang === language) continue;
     const links = elements(LandingLanguageLink({ examId: exam.id, lang }));
     assert.ok(links.some(e => e.props.href === path && e.props.hrefLang === language));
+  }
+});
+
+test("the AZ-900 picker describes the current exam and keeps its other languages as ordinary links", () => {
+  for (const lang of ["zh", "ar", "en"]) {
+    const picker = LandingLanguageLink({ examId: "az900", lang });
+    assert.equal(picker.type, "details");
+    assert.equal(picker.props.open, undefined);
+    assert.equal(picker.props.lang, lang);
+    assert.equal(picker.props.dir, lang === "ar" ? "rtl" : "ltr");
+    const summary = elements(picker).find(e => e.type === "summary");
+    const current = elements(summary).find(e => e.type === "strong");
+    assert.equal(current.props.children, { zh: "简体中文", ar: "العربية", en: "English" }[lang]);
+    const links = elements(picker).filter(e => e.props.hrefLang);
+    assert.ok(links.length > 1);
+    assert.equal(new Set(links.map(e => e.props.hrefLang)).size, links.length);
+    for (const { props } of links) {
+      assert.notEqual(props.hrefLang, lang);
+      assert.equal(props.lang, props.hrefLang);
+      assert.equal(props.prefetch, false);
+      assert.ok(props.href.startsWith("/"));
+    }
+    if (lang !== "zh") assert.ok(links.some(e => e.props.href === "/zh/moni-kaoshi/az-900"));
+    if (lang !== "en") assert.ok(links.some(e => e.props.href === getExamV2("az900").landingPath));
   }
 });

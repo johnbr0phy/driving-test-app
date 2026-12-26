@@ -117,6 +117,7 @@ export const SAMPLE_COPY: Partial<Record<LandingCopyLanguage, { title: (name: st
     answer: "Ответ",
     quiz: (name) => `${name}. Примеры вопросов`,
   },
+  ar: { title: (name) => `نماذج أسئلة ${name} وإجاباتها`, sub: (n, total) => `إليك ${n} من أصل ${total} من أسئلة التدريب مع شرح الإجابات.`, answer: "الإجابة", quiz: (name) => `نماذج أسئلة ${name}` },
   bn: {
     title: (name) => `${name} পরীক্ষার নমুনা প্রশ্ন ও উত্তর`,
     sub: (n, total) => `মোট ${total}টি অনুশীলন প্রশ্নের মধ্যে ${n}টি প্রশ্ন ও উত্তরের ব্যাখ্যা।`,

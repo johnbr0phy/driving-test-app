@@ -114,12 +114,11 @@ test("DMV has a localized landing for exactly the languages available in each st
   }
 });
 
-test("Canadian citizenship samples and Quiz answers use guest rows in both languages", t => {
+test("Canadian citizenship and Arabic AI-200 samples and Quiz answers use guest rows", t => {
   setupLandingRender(t);
   const { ExamSampleQuestions } = require("../components/exam/ExamSampleQuestions.tsx");
   const { v1BankForAccess } = require("../lib/server/v1BankAccess.ts");
   const { TranslatedExamLanding } = require("../components/exam/TranslatedExamLanding.tsx");
-  const exam = EXAMS.find(e => e.id === "cacit");
   const findSample = node => {
     if (node?.type === ExamSampleQuestions) return node;
     if (!node?.props) return;
@@ -128,13 +127,21 @@ test("Canadian citizenship samples and Quiz answers use guest rows in both langu
       if (found) return found;
     }
   };
-  for (const lang of ["en", "fr"]) {
+  for (const [id, lang] of [["cacit", "en"], ["cacit", "fr"], ["ai200", "ar"]]) {
+    const exam = EXAMS.find(e => e.id === id);
     const path = landingIn(getCatalogEntry(exam.id), lang);
     const page = require("../app" + path + "/page.tsx").default();
-    const sample = findSample(lang === "fr" ? TranslatedExamLanding(page.props) : page);
+    const sample = findSample(lang === "en" ? page : TranslatedExamLanding(page.props));
     assert.ok(sample, path);
     const guest = v1BankForAccess(exam, false);
-    const rows = lang === "fr" ? guest.translations.fr : guest.questions;
+    const rows = lang === "en" ? guest.questions : guest.translations[lang];
+    if (lang === "ar") {
+      const opener = pickLandingTryQuestion(exam.slug + "/dashboard", lang);
+      const row = rows.find(q => q.questionId === opener.questionId);
+      assert.ok(row?.question && row.explanation, opener.questionId);
+      assert.ok(opener.practiceHref.startsWith(exam.slug + "/practice/"));
+      assert.ok(isHeld(path));
+    }
     const visible = rows.filter(q => q.question);
     const section = ExamSampleQuestions(sample.props);
     const children = React.Children.toArray(section.props.children);

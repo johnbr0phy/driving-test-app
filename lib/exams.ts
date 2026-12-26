@@ -54,6 +54,7 @@ import pl300Es from "./examTranslations/pl300.es.json";
 import nosamfunnEs from "./examTranslations/nosamfunn.es.json";
 import ncleEs from "./examTranslations/ncle.es.json";
 import aboEs from "./examTranslations/abo.es.json";
+import ai200Ar from "./examTranslations/ai200.ar.json";
 import ai200Fr from "./examTranslations/ai200.fr.json";
 import ai200Ja from "./examTranslations/ai200.ja.json";
 import ai200Es from "./examTranslations/ai200.es.json";
@@ -315,6 +316,7 @@ export const hasTestSets = (exam: ExamConfig) => exam.trainingSets.some((s) => s
 
 const TEST_SET_NAMES: Record<TestLanguage, (n: number) => string> = {
   ru: (n) => `Задания ${n}`,
+  ar: (n) => `التدريب ${n}`,
   bn: (n) => `অনুশীলন ${n}`,
   en: (n) => `Training Set ${n}`,
   es: (n) => `Entrenamiento ${n}`,
@@ -16137,8 +16139,9 @@ const ai200: ExamConfig = {
     es: examTranslation(ai200Es),
     fr: examTranslation(ai200Fr),
     ja: examTranslation(ai200Ja),
+    ar: examTranslation(ai200Ar),
   },
-  review: { es: "machine", fr: "machine", ja: "machine" },
+  review: { es: "machine", fr: "machine", ja: "machine", ar: "machine" },
   stateCode: "AI200",
   idBase: 64000,
   slug: "/ai-200",

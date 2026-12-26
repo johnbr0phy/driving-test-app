@@ -33,6 +33,7 @@ const LINES: Record<TestLanguage, Lines> = {
   ro: { start: "Fă verzi toți pașii ({total})", first: "Primul e verde! Mai ai {left}", going: "{done} verzi, mai ai {left}", half: "Ești la jumătate! Mai ai {left}", last: "Mai ai doar unul!", done: "Toți cei {total} sunt verzi! Bravo." },
   el: { start: "Κάνε πράσινα και τα {total} βήματα", first: "Το πρώτο έγινε πράσινο! Μένουν {left}", going: "{done} πράσινα, μένουν {left}", half: "Στα μισά! Μένουν {left}", last: "Μένει μόνο ένα!", done: "Και τα {total} πράσινα! Μπράβο." },
   ru: { start: "Сделайте все этапы зелёными ({total})", first: "Первый этап зелёный! Осталось: {left}", going: "Зелёных: {done}, осталось: {left}", half: "Половина позади! Осталось: {left}", last: "Остался всего один!", done: "Все зелёные ({total})! Отличная работа." },
+  ar: { start: "أكمل الخطوات كلها ({total})", first: "أكملت الخطوة الأولى! تبقى {left}", going: "أكملت {done} وتبقى {left}", half: "وصلت إلى المنتصف! تبقى {left}", last: "بقيت خطوة واحدة!", done: "أحسنت! أكملت الخطوات كلها ({total})" },
   bn: { start: "{total}টি ধাপই সবুজ করুন", first: "প্রথম ধাপ সবুজ! আর {left}টি বাকি", going: "{done}টি সবুজ, আর {left}টি বাকি", half: "অর্ধেক শেষ! আর {left}টি বাকি", last: "আর মাত্র একটি বাকি!", done: "{total}টিই সবুজ! দারুণ কাজ।" },
 };
 

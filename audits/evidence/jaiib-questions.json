@@ -2,6 +2,41 @@
   "bank": "data/jaiib-questions.json",
   "sources": "tools/next100/injaiib/sources.md",
   "items": {
+    "INJAIIB-PPB-021": {
+      "author": "repair-injaiib",
+      "citations": [
+        {
+          "claim": "RBI treats loan sanction as a decision the bank must retain. Processing an application and approving credit are separate tasks.",
+          "url": "https://www.rbi.org.in/Scripts/BS_ViewMasDirections.aspx?id=13139",
+          "edition": "Reserve Bank of India, Commercial Banks (Managing Risks in Outsourcing) Directions, November 28, 2025",
+          "locator": "Chapter III, section B, paragraph 15",
+          "quote": "A bank which chooses to outsource financial services shall however not outsource core management functions including Internal Audit, compliance function, and decision-making functions like determining compliance with KYC norms for opening deposit accounts, giving sanction for loans (including retail loans), and management of investment portfolio."
+        },
+        {
+          "claim": "Application and document processing can be assigned to the provider.",
+          "url": "https://www.rbi.org.in/Scripts/BS_ViewMasDirections.aspx?id=13139",
+          "edition": "Reserve Bank of India, Commercial Banks (Managing Risks in Outsourcing) Directions, November 28, 2025",
+          "locator": "Chapter I, paragraph 4(1), scope of outsourcing arrangements",
+          "quote": "for outsourcing of financial services like applications processing (loan origination, credit card), document processing, marketing and research, supervision of loans, data processing and back office related activities."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "5f2306c80e15e7128664484fcb17affa0fc95af6bfd17a68e8a926676de13d8a",
+        "reviewer": "independent-india-banking-reader",
+        "reason": "RBI's 2025 commercial bank outsourcing directions, paragraph 15, reserve loan sanction, expressly including retail loans, to the bank. Paragraph 4(1) covers application, document and data processing by a provider. Summarizing credit, compiling repayment history and calculating documented income each organize information without deciding whether to grant credit. The bank retains responsibility for oversight even when these processing tasks are delegated.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-21",
+      "documents": {
+        "https://www.rbi.org.in/Scripts/BS_ViewMasDirections.aspx?id=13139": "9ee16455f6a98c6e5b1d20ea2280b8ca21a7010ed985f56e654ec448d9c2a783"
+      }
+    },
     "INJAIIB-IEF-001": {
       "author": "repair-injaiib",
       "citations": [

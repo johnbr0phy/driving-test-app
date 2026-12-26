@@ -86,6 +86,90 @@
         "https://www.moneysense.gov.sg/investments/understanding-structured-deposits/": "0623c9c14d481f2e69a7dd9e403a5ffb3f7b9f1694a8e5b807e7a27094a5103c"
       }
     },
+    "SGM8A-STR-004": {
+      "author": "repair-sgm8a",
+      "citations": [
+        {
+          "claim": "A guarantee gives no assurance that the guarantor will be able to perform. This risk applies even to the guaranteed portion.",
+          "url": "https://sso.agc.gov.sg/SL/SFA2001-S602-2005?DocDate=20250123&ViewType=Pdf",
+          "edition": "sso.agc.gov.sg primary text, accessed 2026-12-20",
+          "locator": "CIS Eighth Schedule Part 3 para 1(c)",
+          "quote": "while there is a guarantor who guarantees the return of all or a part of the principal sum invested in the units, or the rate of return on the collective investment scheme, there is no assurance that the guarantor will be able to fulfil its obligations under such guarantee;"
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "c9f6d16325e2ff0f63782f302b3297d8638ae140465c912fe57ae5acf3caec54",
+        "reviewer": "independent-legreview1",
+        "reason": "The Eighth Schedule warns that even a partial guarantee may go unfulfilled. It specifies no unilateral reset, interest-rate termination or substitution of units.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-20",
+      "documents": {
+        "https://sso.agc.gov.sg/SL/SFA2001-S602-2005?DocDate=20250123&ViewType=Pdf": "e82b0527a8ff20c27fc66d9f1e9bba31861abc0ae5f3da09546c2d474b4fbf9d"
+      }
+    },
+    "SGM8A-STR-012": {
+      "author": "repair-sgm8a",
+      "citations": [
+        {
+          "claim": "Singapore requires a prominent statement at the beginning of the prospectus for this intended use of derivatives.",
+          "url": "https://sso.agc.gov.sg/SL/SFA2001-S602-2005?DocDate=20250123&ViewType=Pdf",
+          "edition": "sso.agc.gov.sg primary text, accessed 2026-12-20",
+          "locator": "CIS Third Schedule Appendix 7(c)",
+          "quote": "(c) where the recognised UCITS scheme or underlying UCITS scheme intends to use or invest in FDIs other than for the purposes of hedging and/or efficient portfolio management, a prominent statement drawing attention to this intention at the beginning of the prospectus;"
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "af7232ffd2c3e2da3b27076288e8c10175ec952e77479315e53102368f28fb59",
+        "reviewer": "independent-legreview1",
+        "reason": "For the specified nonhedging investment use, the UCITS appendix requires prominent opening disclosure. Returns tables, valuation sections and subscription forms are not its designated location.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-20",
+      "documents": {
+        "https://sso.agc.gov.sg/SL/SFA2001-S602-2005?DocDate=20250123&ViewType=Pdf": "e82b0527a8ff20c27fc66d9f1e9bba31861abc0ae5f3da09546c2d474b4fbf9d"
+      }
+    },
+    "SGM8A-STR-016": {
+      "author": "repair-sgm8a",
+      "citations": [
+        {
+          "claim": "The prospectus must describe the guarantor's financial position and credit rating. Those details help assess its backing without assuring future solvency.",
+          "url": "https://sso.agc.gov.sg/SL/SFA2001-S602-2005?DocDate=20250123&ViewType=Pdf",
+          "edition": "sso.agc.gov.sg primary text, accessed 2026-12-20",
+          "locator": "CIS Third Schedule Appendix 3(a)-(b)",
+          "quote": "The prospectus of a capital guaranteed fund shall disclose the following: (a) the name and place of business of the guarantor, a brief description of its business, its financial position and its credit rating; (b) a statement that the guarantee does not give any assurance as to the future solvency of the guarantor itself;"
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "727754c667997706365ba34fd8d49486a4cfc2d049498249cf813edf35351775",
+        "reviewer": "independent-legreview1",
+        "reason": "The appendix names financial position and credit rating and disclaims assured future solvency. Dividend and turnover history, forecasts and targets, and loan and deposit figures are not the required pair.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-20",
+      "documents": {
+        "https://sso.agc.gov.sg/SL/SFA2001-S602-2005?DocDate=20250123&ViewType=Pdf": "e82b0527a8ff20c27fc66d9f1e9bba31861abc0ae5f3da09546c2d474b4fbf9d"
+      }
+    },
     "SGM8A-EXA-026": {
       "author": "repair-sgm8a",
       "citations": [
@@ -142,6 +226,69 @@
         "https://www.moneysense.gov.sg/understanding-structured-notes/": "f878e6a68c2aca0d5d7dc3e6f7531e81a7a423ed7faf3ecb73808f3119f4eaee"
       }
     },
+    "SGM8A-STR-026": {
+      "author": "repair-sgm8a",
+      "citations": [
+        {
+          "claim": "The sheet should illustrate trigger scenarios numerically. Showing what an investor receives on either side of the threshold makes the bonus effect clear.",
+          "url": "https://sso.agc.gov.sg/SL/SFA2001-S602-2005?DocDate=20250123&ViewType=Pdf",
+          "edition": "sso.agc.gov.sg primary text, accessed 2026-12-20",
+          "locator": "CIS Eighth Schedule Part 2 p149",
+          "quote": "If the product is structured to give specific information on features payoffs due to certain trigger events or scenarios, describe of the product. those scenarios and provide scenario analysis and numerical examples."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "3a5b402fd983d334ba6203fea4b758e6ca7b557cdf2496b85fa6cf0b7956ac21",
+        "reviewer": "independent-legreview1",
+        "reason": "Numerical payouts below and at the trigger demonstrate the bonus. Index levels alone show no payment in either alternative, and two subthreshold payouts never illustrate activation.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-20",
+      "documents": {
+        "https://sso.agc.gov.sg/SL/SFA2001-S602-2005?DocDate=20250123&ViewType=Pdf": "e82b0527a8ff20c27fc66d9f1e9bba31861abc0ae5f3da09546c2d474b4fbf9d"
+      }
+    },
+    "SGM8A-STR-028": {
+      "author": "repair-sgm8a",
+      "citations": [
+        {
+          "claim": "The prospectus must explain the implications for the guarantee if the manager retires, is removed or is replaced.",
+          "url": "https://sso.agc.gov.sg/SL/SFA2001-S602-2005?DocDate=20250123&ViewType=Pdf",
+          "edition": "sso.agc.gov.sg primary text, accessed 2026-12-20",
+          "locator": "CIS Third Schedule Appendix 3(d)(i)",
+          "quote": "The prospectus of a capital guaranteed fund shall disclose the following: (a) the name and place of business of the guarantor, a brief description of its business, its financial position and its credit rating;"
+        },
+        {
+          "claim": "The prospectus must explain the implications for the guarantee if the manager retires, is removed or is replaced.",
+          "url": "https://sso.agc.gov.sg/SL/SFA2001-S602-2005?DocDate=20250123&ViewType=Pdf",
+          "edition": "sso.agc.gov.sg primary text, accessed 2026-12-20",
+          "locator": "CIS Third Schedule Appendix 3(d)(i)",
+          "quote": "(d) the consequence or implication to participants with regard to the guarantee — Informal Consolidation – version in force from 24/1/2025 105 S 602/2005 THIRD SCHEDULE — continued (i) if the Manager retires, is removed or is replaced;"
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "ed9c06c08daf31e1b3cb408340a9ccd946d6f4d7ea6bf00b98a0d26c9fbe2d9d",
+        "reviewer": "independent-legreview1",
+        "reason": "The Third Schedule places manager-change consequences in the guaranteed fund prospectus. The appointment letter, trustee accounts and monthly performance report cannot replace this disclosure.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-20",
+      "documents": {
+        "https://sso.agc.gov.sg/SL/SFA2001-S602-2005?DocDate=20250123&ViewType=Pdf": "e82b0527a8ff20c27fc66d9f1e9bba31861abc0ae5f3da09546c2d474b4fbf9d"
+      }
+    },
     "SGM8A-CAS-033": {
       "author": "repair-sgm8a",
       "citations": [
@@ -168,6 +315,62 @@
       "verified_on": "2026-12-20",
       "documents": {
         "https://www.moneysense.gov.sg/guide-to-etfs-understanding-exchange-traded-funds/": "db6ed99f3cfd068379e8b915fea02deca5004fc02dcf1122b309fcf81649f6e4"
+      }
+    },
+    "SGM8A-PRO-015": {
+      "author": "repair-sgm8a",
+      "citations": [
+        {
+          "claim": "The disclosure about the trustee's rights and duties includes conditions that precede enforcement against the relevant entity's property.",
+          "url": "https://sso.agc.gov.sg/SL/SFA2001-S664-2018?ViewType=Pdf",
+          "edition": "sso.agc.gov.sg primary text, accessed 2026-12-20",
+          "locator": "NOTE-REG Ninth Schedule Part 5 para 2 and reg 9(3)(c)",
+          "quote": "Provide the main terms of the document governing the trusteeship or representation of the trustee, fiscal agent or representative for the holders of structured notes, including provisions concerning the functions, rights and obligations of the trustee, fiscal agent or representative. Disclose any conditions precedent or other requirements that are to be satisfied before the trustee, fiscal agent or representative will — (a) enforce a lien against the property of the relevant entity;"
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "d7a59c85792f1be04ecf0f988c1537432caac753d7656c507c58ddadc59c0423",
+        "reviewer": "independent-legreview1",
+        "reason": "Singapore's note rules place preconditions to lien enforcement with trustee powers. Borrowing policy, collateral pricing and subscription procedures address different functions.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-20",
+      "documents": {
+        "https://sso.agc.gov.sg/SL/SFA2001-S664-2018?ViewType=Pdf": "d33a5d99ecd882d94e4b621f98ae20db31c60104e9d396425e7612bf74c629e2"
+      }
+    },
+    "SGM8A-STR-008": {
+      "author": "repair-sgm8a",
+      "citations": [
+        {
+          "claim": "A structured fund should diagram its structure and describe processes that introduce significant risk. A list of contract dates alone does not show how those contracts interact.",
+          "url": "https://sso.agc.gov.sg/SL/SFA2001-S602-2005?DocDate=20250123&ViewType=Pdf",
+          "edition": "sso.agc.gov.sg primary text, accessed 2026-12-20",
+          "locator": "CIS Eighth Schedule Part 2 p150",
+          "quote": "Any processes and structures which Prospectus for the full introduce significant risk should be included in the description. diagrams of the Include diagrams of the structure of the fund if the fund is a structure of the Fund. structured fund,"
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "aa300a6e696b65d4d6f5189acbe3c7553c78efaeba53c770bd2d9776fbdf3f00",
+        "reviewer": "independent-legreview1",
+        "reason": "The structured fund instructions call for a diagram and description of risky processes. Dates do not explain the risks, past returns do not illustrate the structure, and returns plus dates miss both.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-20",
+      "documents": {
+        "https://sso.agc.gov.sg/SL/SFA2001-S602-2005?DocDate=20250123&ViewType=Pdf": "e82b0527a8ff20c27fc66d9f1e9bba31861abc0ae5f3da09546c2d474b4fbf9d"
       }
     },
     "SGM8A-STR-014": {

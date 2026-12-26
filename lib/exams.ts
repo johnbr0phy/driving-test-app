@@ -43,6 +43,7 @@ import az305Fr from "./examTranslations/az305.fr.json";
 import az305Es from "./examTranslations/az305.es.json";
 import calrbsEs from "./examTranslations/calrbs.es.json";
 import pl300Fr from "./examTranslations/pl300.fr.json";
+import pl300Ja from "./examTranslations/pl300.ja.json";
 import pl300Es from "./examTranslations/pl300.es.json";
 import nosamfunnEs from "./examTranslations/nosamfunn.es.json";
 import ncleEs from "./examTranslations/ncle.es.json";
@@ -18403,8 +18404,9 @@ const pl300: ExamConfig = {
   translations: {
     es: examTranslation(pl300Es),
     fr: examTranslation(pl300Fr),
+    ja: examTranslation(pl300Ja),
   },
-  review: { es: "machine", fr: "machine" },
+  review: { es: "machine", fr: "machine", ja: "machine" },
   stateCode: "PL300",
   idBase: 67300,
   slug: "/pl-300",

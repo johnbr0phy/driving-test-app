@@ -110,6 +110,8 @@ export const HELD_FROM_INDEX: readonly string[] = [
   "/zh/moni-kaoshi/nsca-cpt",
   "/zh/moni-kaoshi/ima-cma-part-1",
   "/zh/moni-kaoshi/cams",
+  "/zh/moni-kaoshi/california-rbs",
+  "/zh/moni-kaoshi/nyc-tlc",
   "/zh/moni-kaoshi/az-900",
   "/zh/moni-kaoshi/aws-ai-practitioner",
   "/zh/moni-kaoshi/aws-solutions-architect-professional",

@@ -26,6 +26,8 @@ import type { Language, TestLanguage } from "@/i18n";
 import nscacptZh from "./examTranslations/nscacpt.zh.json";
 import imacma1Zh from "./examTranslations/imacma1.zh.json";
 import camsZh from "./examTranslations/cams.zh.json";
+import calrbsZh from "./examTranslations/calrbs.zh.json";
+import nyctlcZh from "./examTranslations/nyctlc.zh.json";
 import ai200Zh from "./examTranslations/ai200.zh.json";
 import auhrZh from "./examTranslations/auhr.zh.json";
 import aumotonswZh from "./examTranslations/aumotonsw.zh.json";
@@ -12346,8 +12348,9 @@ const nyctlc: ExamConfig = {
   translations: {
     es: examTranslation(nyctlcEs),
     ar: examTranslation(nyctlcAr),
+    zh: examTranslation(nyctlcZh),
   },
-  review: { ar: "machine", es: "machine" },
+  review: { ar: "machine", es: "machine", zh: "machine" },
   stateCode: "NYCTLC",
   idBase: 55700,
   slug: "/nyc-tlc",
@@ -18774,8 +18777,9 @@ const calrbs: ExamConfig = {
   id: "calrbs",
   translations: {
     es: examTranslation(calrbsEs),
+    zh: examTranslation(calrbsZh),
   },
-  review: { es: "machine" },
+  review: { es: "machine", zh: "machine" },
   stateCode: "CALRBS",
   idBase: 67700,
   slug: "/california-rbs",

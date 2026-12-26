@@ -46,6 +46,7 @@ import az305De from "./examTranslations/az305.de.json";
 import az305Fr from "./examTranslations/az305.fr.json";
 import az305Es from "./examTranslations/az305.es.json";
 import calrbsEs from "./examTranslations/calrbs.es.json";
+import ccspDe from "./examTranslations/ccsp.de.json";
 import pl300De from "./examTranslations/pl300.de.json";
 import pl300Fr from "./examTranslations/pl300.fr.json";
 import pl300Es from "./examTranslations/pl300.es.json";
@@ -15720,6 +15721,8 @@ const awssoa: ExamConfig = {
 
 const ccsp: ExamConfig = {
   id: "ccsp",
+  translations: { de: examTranslation(ccspDe) },
+  review: { de: "machine" },
   stateCode: "CCSP",
   idBase: 63300,
   slug: "/ccsp",

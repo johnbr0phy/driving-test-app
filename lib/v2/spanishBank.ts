@@ -1,6 +1,6 @@
 // Server only. Overlay visible text on the bank *after* access filtering.
 // Keep original option positions, answer keys, skill filters and score rules.
-import type { Language } from "@/i18n";
+import type { TestLanguage } from "@/i18n";
 import type { QuestionBank, QuestionV2, Stimulus } from "./types";
 
 type QuestionText = Pick<QuestionV2,
@@ -53,7 +53,7 @@ export function spanishBank(examId: string, bank: QuestionBank, es: SpanishV2Ban
   return translatedBank(examId, bank, es, "es");
 }
 
-export function translatedBank(examId: string, bank: QuestionBank, es: SpanishV2Bank, language: Language): QuestionBank {
+export function translatedBank(examId: string, bank: QuestionBank, es: SpanishV2Bank, language: TestLanguage): QuestionBank {
   const englishPassages = new Set<string>();
   const questions = bank.questions.map(q => {
     if (q.redacted) return q;

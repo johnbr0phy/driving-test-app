@@ -1,11 +1,11 @@
-# Utah Producer's Combined Life, Accident and Health exam (Series 17-03): sources (all accessed 2026-12-12)
+# Utah Producer's Combined Life, Accident and Health exam (Series 17-03): sources (original source date 2026-12-12)
 
 ## Official exam facts
 
 | Fact | Value | Source |
 |---|---|---|
 | Regulator | Utah Insurance Department, Producer Licensing | https://insurance.utah.gov/licensees/producers/exam/ |
-| Vendor | Prometric through December 28, 2026; PSI Services LLC from the first week of January 2027 | https://insurance.utah.gov/licensees/producers/exam/ |
+| Vendor | Prometric through December 28, 2026. Book with PSI from December 21, 2026 for exams on or after January 4, 2027. | https://insurance.utah.gov/licensees/producers/exam/ (vendor update checked 2026-12-26) |
 | Exams | Producer's Combined Life, Accident and Health (17-03); Life (17-01) and Accident and Health (17-02) are also offered alone | Prometric Utah Licensing Information Bulletin, effective September 25, 2025: https://www.prometric.com/files/ut-insurance/Utah-LIB.pdf |
 | Items and time | 17-03: 150 questions, 2.5 hours; each exam may include 5 unscored experimental questions | Same bulletin, exam outline and scoring section |
 | State law in the outline | Section 1 Insurance Regulation (licensing, state and federal regulation) 7%, plus outline lines citing Utah law in the life, A&H and group sections | Same bulletin, 17-03 outline (effective January 1, 2020) |

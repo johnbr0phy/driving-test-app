@@ -31,6 +31,7 @@ import { useTranslation } from "@/contexts/LanguageContext";
 import { trackDailyQuizAnswer } from "@/lib/analytics";
 import { showsTestTakerCount } from "@/lib/communityStats";
 import { examPaywallCopy } from "@/lib/examPaywallCopy";
+import { interfaceForTest } from "@/i18n";
 import { PaywallModal } from "@/components/PaywallModal";
 import { CommonMistakesSoon, GatedStatsList, StatsPageShell, StatsSortBar, StatsTab, StatsTabs, accuracyChipColor } from "@/components/stats/StatsParts";
 import { V2StatsRow, plainStem } from "./V2StatsRow";
@@ -167,7 +168,7 @@ function StatsV2Content({ exam }: { exam: ExamV2Config }) {
         feature="full_stats"
         onUpgrade={upgrade.handleUpgrade}
         prepareApplePay={upgrade.prepareApplePay}
-        benefits={examPaywallCopy(lang).stats(rows.length, exam.shortName)}
+        benefits={examPaywallCopy(interfaceForTest(lang)).stats(rows.length, exam.shortName)}
         isGuest={!user}
         onSignUp={() => router.push(`/signup?redirect=${encodeURIComponent(returnPath)}`)}
         headline={exam.composite.max === 100 ? undefined : t.paywallHeadline}

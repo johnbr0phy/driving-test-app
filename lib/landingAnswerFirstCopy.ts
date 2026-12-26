@@ -46,6 +46,7 @@ const COPY: Record<LandingCopyLanguage, AnswerFirstCopy> = {
     explanation: "Объясним ответ, даже если вы ошиблись.",
     explore: "Узнать больше о тесте",
   },
+  ar: { instruction: "اختر إجابة للبدء دون تسجيل.", question: "السؤال الأول", explanation: "سترى الشرح بعد الإجابة حتى لو أخطأت.", explore: "تعرف على الاختبار" },
   bn: {
     instruction: "শুরু করতে একটি উত্তর বেছে নিন। নিবন্ধন লাগবে না।",
     question: "প্রশ্ন ১",

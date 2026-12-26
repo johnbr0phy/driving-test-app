@@ -1,6 +1,6 @@
 import { states } from "@/data/states";
 import { getStateLandingInfo } from "@/data/stateLandingData";
-import { EXAM_COSTS_CHECKED, EXAM_FACTS, examCostRows } from "./examFacts";
+import { examCostsChecked, EXAM_FACTS, examCostRows } from "./examFacts";
 import { ALL_EXAMS, stateBankTotal, translatedLandings } from "./exams";
 import { EXAMS_V2 } from "./v2/registry";
 import { spanishV2Path } from "./v2/spanishLandings";
@@ -241,7 +241,7 @@ function examFactsBlock(t: TestCatalogEntry): string {
   return [
     `### ${t.name}`,
     f.answer,
-    [...f.rows, ...examCostRows(t.id).map((r) => ({ label: r.label, value: `${r.value} (${r.url}, checked ${EXAM_COSTS_CHECKED})` }))].map((r) => `- ${r.label}: ${r.value}`).join("\n"),
+    [...f.rows, ...examCostRows(t.id).map((r) => ({ label: r.label, value: `${r.value} (${r.url}, checked ${examCostsChecked(t.id)})` }))].map((r) => `- ${r.label}: ${r.value}`).join("\n"),
     [
       `- Tigertest practice: ${siteUrl}${t.href} (follows ${f.basedOn})`,
       f.source ? `- Official source: ${f.source.url}` : null,

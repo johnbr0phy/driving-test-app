@@ -15,6 +15,7 @@ export const URL_LANGUAGE_PREFIXES: { prefix: string; lang: string; includeRoot:
   { prefix: "/ko", lang: "ko", includeRoot: false },
   { prefix: "/zh", lang: "zh-Hans", includeRoot: false },
   { prefix: "/ru", lang: "ru", includeRoot: false },
+  { prefix: "/ar", lang: "ar", includeRoot: false },
   { prefix: "/bn", lang: "bn", includeRoot: false },
   { prefix: "/de", lang: "de", includeRoot: true },
   { prefix: "/it", lang: "it", includeRoot: true },

@@ -1,0 +1,107 @@
+{
+  "metaTitle": "AWS CloudOps Engineer Associate 日本語模擬試験（2027年の練習用）｜SOA-C03 解説付き200問",
+  "metaDescription": "AWS CloudOps Engineer Associate（SOA-C03）の解説付き練習問題200問。CloudWatch、Systems Manager、Auto Scaling、CloudFormation、IAM、KMS、VPCを分野別練習や各50問の模擬試験で学べます。",
+  "keywords": "AWS CloudOps Engineer Associate, SOA-C03, SysOps Administrator, 模擬試験",
+  "breadcrumb": {
+    "home": "ホーム",
+    "allTests": "試験一覧",
+    "current": "AWS CloudOps Engineer Associate"
+  },
+  "h1": "AWS CloudOps Engineer Associate 日本語模擬試験 2027",
+  "subtitle": "SOA-C03の5分野を網羅した200問を日本語で練習できます。登録不要で無料で始められます。",
+  "facts": {
+    "h2": "SOA-C03の模擬試験では何が出題されますか？",
+    "answer": "CloudWatchのアラームやログの分析、Auto Scaling、RDSのバックアップ、CloudFormationによる展開、IAMの権限管理、VPCの経路やCloudFrontの設定など、AWSでの運用を扱います。",
+    "tigertest": "Tigertestでは、各50問の模擬試験4回分と分野別の練習問題を用意しています。最初の練習は無料で、続きにはPremiumが必要です。",
+    "rows": [
+      {
+        "label": "モニタリング、ログ記録、分析、修復、パフォーマンス最適化",
+        "value": "50問中11問"
+      },
+      {
+        "label": "信頼性と事業継続性",
+        "value": "50問中11問"
+      },
+      {
+        "label": "デプロイ、プロビジョニング、自動化",
+        "value": "50問中11問"
+      },
+      {
+        "label": "セキュリティとコンプライアンス",
+        "value": "50問中8問"
+      },
+      {
+        "label": "ネットワークとコンテンツ配信",
+        "value": "50問中9問"
+      }
+    ],
+    "footnote": "上記はTigertestの模擬試験の出題内訳です。練習の目標正答率は72%です。正答数からAWSの本試験のスコアを算出することはできません。",
+    "source": {
+      "name": "AWS Certified CloudOps Engineer - Associate（SOA-C03）",
+      "url": "https://aws.amazon.com/certification/certified-cloudops-engineer-associate/"
+    }
+  },
+  "howItWorks": {
+    "h2": "練習の進め方",
+    "cards": [
+      {
+        "h3": "分野を選んで練習",
+        "p": "最初はCloudWatchアラームの評価期間と欠損データの扱いを確認しましょう。"
+      },
+      {
+        "h3": "模擬試験に挑戦",
+        "p": "50問に解答し、どの分野で失点したかを確認しましょう。"
+      },
+      {
+        "h3": "間違えた問題を復習",
+        "p": "解説で判断の根拠を確かめ、苦手な分野を練習してから再挑戦しましょう。"
+      }
+    ]
+  },
+  "topics": {
+    "h2": "練習できる分野",
+    "p": "5つの試験分野を次の4つの練習セットにまとめました。",
+    "items": [
+      "モニタリングとパフォーマンス",
+      "信頼性とバックアップ",
+      "デプロイ、自動化、アクセス管理",
+      "データ保護とネットワーク"
+    ]
+  },
+  "howToPass": {
+    "h2": "選択肢を見分けるポイント",
+    "steps": [
+      {
+        "h3": "運用担当者の立場で考える",
+        "p": "障害や遅延が起きたら、どのメトリクスやログで原因を特定し、どの設定やランブックで解消できるかを考えましょう。"
+      },
+      {
+        "h3": "CloudWatchとSystems Managerの役割を区別する",
+        "p": "アラームが異常を示す条件と、修復を実行するランブックの手順を分けて確認しましょう。"
+      },
+      {
+        "h3": "通信経路をたどる",
+        "p": "ルートテーブル、セキュリティグループ、ネットワークACL、NAT、エンドポイントを順に調べ、戻りの通信も確認しましょう。"
+      }
+    ]
+  },
+  "faqTitle": "よくある質問",
+  "faqs": [
+    {
+      "q": "本試験の合格スコアは何点ですか？",
+      "a": "100～1,000点の尺度で720点です。分野ごとに合格する必要はなく、総合スコアで判定されます。"
+    },
+    {
+      "q": "AWSの本試験と同じ問題ですか？",
+      "a": "いいえ。Tigertestが公開試験ガイドとAWSドキュメントを基に独自に作成した問題です。TigertestはAmazon Web Servicesと提携していません。"
+    },
+    {
+      "q": "SOA-C03の本試験は日本語で受験できますか？",
+      "a": "はい。AWSはSOA-C03の試験言語に日本語を含めています。Tigertestでは国やサイトの表示言語を変えずに、出題言語を切り替えられます。"
+    }
+  ],
+  "finalCta": {
+    "h2": "日本語の模擬試験に挑戦",
+    "p": "50問に解答して結果を確認しましょう。"
+  }
+}

@@ -1,3 +1,4 @@
+import ja from "@/i18n/ai200/ja.json";
 import fr from "@/i18n/ai200/fr.json";
 import es from "@/i18n/ai200/es.json";
 import { Question } from "@/types";
@@ -6,4 +7,4 @@ import { registerExamBanks } from "@/lib/examData";
 
 // The AI-200 bank. Imported for its side effect by this exam's app pages only,
 // so no other exam's pages bundle it.
-registerExamBanks({ ai200: ai200Questions as Question[] }, { ai200: { es, fr } });
+registerExamBanks({ ai200: ai200Questions as Question[] }, { ai200: { es, fr, ja } });

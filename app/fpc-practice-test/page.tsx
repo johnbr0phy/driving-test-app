@@ -18,7 +18,7 @@ const title = "Free FPC Practice Test 2027 - Fundamental Payroll Certification E
 const metaDescription =
   "Free FPC practice test: 200 original payroll questions on FLSA overtime, 2026 payroll taxes, gross-to-net, deposits, audits and payroll accounting, with every answer explained.";
 const description =
-  "Practice, free to start, for PayrollOrg's Fundamental Payroll Certification (FPC) exam: 200 original questions on the content outline effective September 5, 2026 and the federal law the exam tests, in effect January 1, 2026. Four 50-question practice tests and four training sets covering worker status and the FLSA, employment taxes, benefits and forms, compliance and deposits, paycheck calculations, payroll systems, administration, audits and payroll accounting.";
+  "Practice, free to start, for PayrollOrg's Fundamental Payroll Certification (FPC) exam: 200 original questions on the content outline effective September 5, 2026 using federal law as of January 1, 2026. Check the applicable law year for your exam date. Four 50-question practice tests and four training sets covering worker status and the FLSA, employment taxes, benefits and forms, compliance and deposits, paycheck calculations, payroll systems, administration, audits and payroll accounting.";
 
 export const metadata: Metadata = {
   title,
@@ -59,7 +59,7 @@ const FAQ = [
   },
   {
     q: "Which tax year does the FPC exam test?",
-    a: "Exams given from September 2026 through early September 2027 are based on federal laws and regulations in effect January 1, 2026, and the 2026 Form W-2. Changes made in the middle of the year are not on that year's exam. These practice questions use the 2026 figures, such as the $184,500 social security wage base.",
+    a: "Exams from September 5, 2026 through September 3, 2027 use federal law as of January 1, 2026. From September 4, 2027 through September 1, 2028, use federal law as of January 1, 2027. These practice questions use the 2026 figures, such as the $184,500 social security wage base.",
   },
   {
     q: "Are these the real FPC exam questions?",
@@ -229,9 +229,9 @@ export default function FpcLandingPage() {
           </h2>
           <div className="space-y-8 text-gray-600 dark:text-gray-300">
             <div>
-              <h3 className="text-xl font-semibold text-gray-900 dark:text-gray-50 mb-3">1. Learn the 2026 numbers</h3>
+              <h3 className="text-xl font-semibold text-gray-900 dark:text-gray-50 mb-3">1. Match the figures to your exam date</h3>
               <p>
-                The exam tests federal law in effect January 1, 2026. Know the social security wage base, the FICA and FUTA rates, the 22% and 37% supplemental rates and the deposit thresholds cold, so the math questions go fast.
+                Exams from September 5, 2026 through September 3, 2027 use federal law as of January 1, 2026. From September 4, 2027 through September 1, 2028, use federal law as of January 1, 2027. Know the social security wage base, the FICA and FUTA rates, the 22% and 37% supplemental rates and the deposit thresholds cold, so the math questions go fast.
               </p>
             </div>
             <div>

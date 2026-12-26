@@ -83,7 +83,7 @@ const jsonLd = {
           name: "How is the CMA Part 1 exam set out?",
           acceptedAnswer: {
             "@type": "Answer",
-            text: "Each part has 100 multiple-choice questions in the first three hours of a four-hour sitting, followed by a constructed-response section. The multiple-choice section makes up 75% of the score and the constructed-response section 25%, and you need at least 50% of the multiple-choice questions right to go on to the second section. This practice covers the multiple-choice section.",
+            text: "Each part has 100 multiple-choice questions in the first three hours of a four-hour sitting, followed by a case-based or written section depending on the region. The multiple-choice section makes up 75% of the score and the second section 25%, and you need at least 50% of the multiple-choice questions right to go on to the second section. This practice covers the multiple-choice section.",
           },
         },
         {
@@ -282,7 +282,7 @@ export default function Imacma1LandingPage() {
           <div>
             <h3 className="font-semibold text-lg text-gray-900 dark:text-gray-50 mb-2">How is the CMA Part 1 exam set out?</h3>
             <p className="text-gray-600 dark:text-gray-300">
-              Each part has 100 multiple-choice questions in the first three hours of a four-hour sitting, followed by a constructed-response section. The multiple-choice section makes up 75% of the score and the constructed-response section 25%, and you need at least 50% of the multiple-choice questions right to go on to the second section. This practice covers the multiple-choice section.
+              Each part has 100 multiple-choice questions in the first three hours of a four-hour sitting, followed by a case-based or written section depending on the region. The multiple-choice section makes up 75% of the score and the second section 25%, and you need at least 50% of the multiple-choice questions right to go on to the second section. This practice covers the multiple-choice section.
             </p>
           </div>
           <div>

@@ -1,5 +1,5 @@
 import { EXAMS, ExamConfig, getExamById, examBaseLanguage, examEnglishName, examLandingPath, examPracticeLanguages, examTestTotal } from "./exams";
-import type { Language, TestLanguage } from "@/i18n";
+import { isLanguage, type Language, type TestLanguage } from "@/i18n";
 import { EXAMS_V2, getExamV2 } from "./v2/registry";
 import { hasSpanishV2, v2Languages } from "./v2/languages";
 import { koreanV2Path } from "./v2/koreanLandings";
@@ -975,7 +975,7 @@ const v2Entry = (exam: ExamV2Config): TestCatalogEntry => ({
   icon: exam.icon as TestCatalogEntry["icon"],
   theme: exam.id,
   languages: v2Languages(exam),
-  ...(exam.language && exam.language !== "en"
+  ...(isLanguage(exam.language) && exam.language !== "en"
     ? { language: exam.language, nativeName: exam.name, nativeShortName: exam.shortName }
     : {}),
   // Exams with a Premium tier say so on their hub card; the rest read "Free".

@@ -33,6 +33,8 @@ export const HELD_FROM_INDEX: readonly string[] = [
   "/fr/examen-blanc/sc-300",
   "/fr/examen-blanc/md-102",
   "/fr/examen-blanc/dp-700",
+  "/fr/examen-blanc/aws-ai-practitioner",
+  "/fr/examen-blanc/snowpro-core",
   "/fr/examen-blanc/sc-900",
   "/fr/examen-blanc/ai-901",
   "/fr/examen-classe-5-manitoba",

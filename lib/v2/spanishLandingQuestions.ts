@@ -12,7 +12,7 @@ export async function spanishLandingQuestions(original: ExamV2Config) {
   return translatedLandingQuestions(original, "es");
 }
 
-export async function translatedLandingQuestions(original: ExamV2Config, language: "es" | "fr") {
+export async function translatedLandingQuestions(original: ExamV2Config, language: "es" | "fr" | "ko") {
   const bank = await getV2BankForAccess(original, false, language);
   const copy = language === "es" ? bank.spanishCopy : bank.localizedCopy?.language === language ? bank.localizedCopy.copy : undefined;
   if (!copy) throw new Error("Missing landing data for " + original.id + "." + language);

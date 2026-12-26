@@ -10,7 +10,7 @@ import { ExamClassFaq, classFaqJsonLd } from "@/components/exam/ExamClassFaq";
 import { ExamRelatedTests } from "@/components/exam/ExamRelatedTests";
 import { SITE_URL } from "@/lib/siteUrl";
 import { ExamSampleQuestions } from "@/components/exam/ExamSampleQuestions";
-import { examOffers } from "@/lib/examSeo";
+import { examLandingAlternates, examOffers } from "@/lib/examSeo";
 
 const siteUrl = SITE_URL;
 
@@ -26,6 +26,7 @@ export const metadata: Metadata = {
   keywords:
     "ontario air brake test, air brake practice test ontario, z endorsement test, ontario z endorsement, air brake endorsement ontario, mto air brake handbook, drivetest air brake test, az licence air brake, dz licence air brake, air brake knowledge test",
   alternates: {
+    languages: examLandingAlternates("caairbrake"),
     canonical: `${siteUrl}/ontario-air-brake-practice-test`,
   },
   openGraph: {

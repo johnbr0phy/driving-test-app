@@ -1,0 +1,2351 @@
+{
+  "overlay": {
+    "questions": {
+      "AZ104-T1-001": {
+        "stem": "Contoso veut un groupe dont les membres sont ajoutés automatiquement selon l’attribut de service de chaque utilisateur. Quelle licence faut-il ?",
+        "explanation": "Les groupes à appartenance dynamique exigent au moins Microsoft Entra ID P1 pour chaque utilisateur membre. L’offre gratuite permet seulement l’appartenance attribuée.",
+        "options": [
+          "Microsoft Entra ID P1",
+          "Microsoft Entra ID Free",
+          "Le rôle Propriétaire de l’abonnement Azure",
+          "Microsoft Entra External ID"
+        ],
+        "skillLabel": "Groupes"
+      },
+      "AZ104-T1-002": {
+        "stem": "Combien de jours Azure Monitor conserve-t-il les métriques de plateforme ? Saisissez uniquement le nombre.",
+        "explanation": "Les métriques de plateforme sont conservées 93 jours. Pour les conserver ou les interroger plus longtemps, envoyez-les à un espace de travail Log Analytics au moyen d’un paramètre de diagnostic.",
+        "skillLabel": "Métriques"
+      },
+      "AZ104-T1-003": {
+        "stem": "Un déploiement en mode complet dans RG1 omet le compte de stockage déjà présent dans RG1. Qu’arrive-t-il à ce compte ?",
+        "explanation": "Le mode complet supprime les ressources du groupe qui ne figurent pas dans le modèle. Le mode incrémentiel, utilisé par défaut, les laisse intactes.",
+        "options": [
+          "Il reste inchangé",
+          "Le déploiement échoue",
+          "Il est supprimé",
+          "Il est ajouté au modèle"
+        ],
+        "skillLabel": "Modèles ARM"
+      },
+      "AZ104-T1-004": {
+        "stem": "Quel est le nombre maximal de domaines d’erreur dans un groupe à haute disponibilité ? Saisissez uniquement le nombre.",
+        "explanation": "Un groupe à haute disponibilité peut compter jusqu’à trois domaines d’erreur selon la région et jusqu’à 20 domaines de mise à jour.",
+        "skillLabel": "Groupes à haute disponibilité"
+      },
+      "AZ104-T1-005": {
+        "stem": "Un NSG reçoit une règle personnalisée de priorité 4000 qui refuse tout trafic entrant de VirtualNetwork. Les machines virtuelles du même réseau virtuel peuvent-elles encore communiquer entre elles ?",
+        "explanation": "Les numéros de priorité les plus bas sont traités en premier. La règle de refus personnalisée de priorité 4000 s’applique donc avant la règle par défaut AllowVnetInBound de priorité 65000.",
+        "options": [
+          "Oui, le trafic du réseau virtuel contourne les NSG",
+          "Oui, AllowVnetInBound l’emporte toujours",
+          "Non, 4000 est traité avant 65000",
+          "Uniquement sur les ports inférieurs à 1024"
+        ],
+        "skillLabel": "Règles NSG"
+      },
+      "AZ104-T1-006": {
+        "stem": "Les demandes de création de ressources hors des régions East US et West Europe doivent échouer. Quel effet de stratégie le permet ?",
+        "explanation": "Deny bloque les demandes de création ou de mise à jour qui enfreignent la règle. Audit se limite à consigner la non-conformité. Append et Modify changent des propriétés sans bloquer la demande.",
+        "options": [
+          "Append",
+          "Modify",
+          "Audit",
+          "Deny"
+        ],
+        "skillLabel": "Azure Policy"
+      },
+      "AZ104-T1-007": {
+        "stem": "Un compte de stockage utilise ZRS. Le déplacement d’objets blob vers le niveau Archive échoue. Pourquoi ?",
+        "explanation": "Le niveau Archive est pris en charge uniquement pour les comptes LRS, GRS et RA-GRS. Les comptes ZRS, GZRS et RA-GZRS en sont exclus. Passer à un mode de redondance compatible résout le problème.",
+        "options": [
+          "Archive exige LRS, GRS ou RA-GRS",
+          "Archive exige la gestion des versions",
+          "Archive exige un espace de noms hiérarchique",
+          "Archive exige un compte d’objets blob de blocs Premium"
+        ],
+        "skillLabel": "Niveaux de stockage"
+      },
+      "AZ104-T1-008": {
+        "stem": "Quel type de signature d’accès partagé utilise les informations d’identification Microsoft Entra pour la signature au lieu d’une clé de compte de stockage ?",
+        "explanation": "Une SAS de délégation d’utilisateur est signée avec une clé de délégation obtenue grâce aux informations d’identification Entra. Les jetons SAS de service et de compte sont signés avec la clé du compte.",
+        "options": [
+          "SAS de compte",
+          "SAS de délégation d’utilisateur",
+          "SAS de service avec stratégie stockée",
+          "SAS de service"
+        ],
+        "skillLabel": "SAS"
+      },
+      "AZ104-T1-009": {
+        "stem": "Combien d’adresses IP les machines virtuelles peuvent-elles utiliser dans un sous-réseau /28 Azure ? Saisissez uniquement le nombre.",
+        "explanation": "Un /28 comprend 16 adresses. Azure réserve cinq adresses dans chaque sous-réseau (les quatre premières et la dernière), ce qui en laisse 11.",
+        "skillLabel": "Sous-réseaux"
+      },
+      "AZ104-T1-010": {
+        "stem": "L’attribution directe d’une licence à un nouvel utilisateur cloud échoue. Quelle propriété faut-il renseigner en premier ?",
+        "explanation": "Il faut renseigner le lieu d’utilisation avant d’attribuer une licence, car certains services ne sont pas offerts dans tous les pays. Le poste et le service sont des champs facultatifs du profil.",
+        "options": [
+          "Service",
+          "Lieu d’utilisation",
+          "Responsable",
+          "Intitulé du poste"
+        ],
+        "skillLabel": "Licences"
+      },
+      "AZ104-T1-011": {
+        "stem": "Il faut pouvoir rechercher les événements d’audit d’un coffre de clés avec KQL en même temps que les autres journaux. Que faut-il configurer ?",
+        "explanation": "Les journaux de ressources ne sont collectés qu’une fois leur destination définie par un paramètre de diagnostic. Un espace de travail Log Analytics permet de les interroger avec KQL.",
+        "options": [
+          "Un paramètre de diagnostic vers un espace de travail",
+          "Un test du moniteur de connexion sur le coffre",
+          "Une règle d’alerte de métrique",
+          "Un groupe d’actions"
+        ],
+        "skillLabel": "Paramètres de journalisation"
+      },
+      "AZ104-T1-012": {
+        "stem": "Un administrateur veut obtenir un fichier Bicep de départ à partir d’un modèle ARM JSON existant. Quelle commande utiliser ?",
+        "explanation": "az bicep decompile convertit un modèle ARM JSON en Bicep. La commande az bicep build effectue l’opération inverse en compilant le code Bicep en JSON.",
+        "options": [
+          "$\\texttt{az bicep build}$",
+          "$\\texttt{az group export}$",
+          "$\\texttt{az bicep build-params}$",
+          "$\\texttt{az bicep decompile}$"
+        ],
+        "skillLabel": "Bicep"
+      },
+      "AZ104-T1-013": {
+        "stem": "Une machine virtuelle existante doit intégrer un groupe à haute disponibilité. Que faut-il faire ?",
+        "explanation": "Une machine virtuelle ne peut rejoindre un groupe à haute disponibilité qu’à sa création. Supprimez la machine virtuelle existante en conservant ses disques, puis recréez-la dans ce groupe.",
+        "options": [
+          "La déplacer dans le groupe de ressources du groupe à haute disponibilité",
+          "Recréer la machine virtuelle dans le groupe à haute disponibilité",
+          "Redimensionner la machine virtuelle",
+          "Redéployer la machine virtuelle dans le groupe à haute disponibilité"
+        ],
+        "skillLabel": "Groupes à haute disponibilité"
+      },
+      "AZ104-T1-014": {
+        "stem": "Le NSG d’un sous-réseau autorise le trafic TCP entrant sur le port 80. Celui de l’interface réseau ne contient que les règles par défaut. Le trafic TCP sur le port 80 depuis Internet est-il autorisé ?",
+        "explanation": "Le trafic entrant est vérifié par le NSG du sous-réseau puis par celui de l’interface. Les deux doivent l’autoriser. La règle par défaut DenyAllInBound de l’interface bloque le trafic provenant d’Internet.",
+        "options": [
+          "Non, le NSG de l’interface le bloque",
+          "Oui, le NSG du sous-réseau l’autorise",
+          "Seulement après redémarrage de la machine virtuelle",
+          "Oui, les règles de l’interface sont ignorées"
+        ],
+        "skillLabel": "Règles effectives"
+      },
+      "AZ104-T1-015": {
+        "stem": "Les administrateurs doivent pouvoir continuer à modifier les paramètres d’une base de production, mais personne ne doit pouvoir la supprimer. Quel verrou convient ?",
+        "explanation": "CanNotDelete autorise la lecture et les mises à jour tout en bloquant la suppression. ReadOnly bloquerait aussi les modifications de paramètres.",
+        "options": [
+          "CanNotDelete",
+          "Une stratégie Audit",
+          "Une attribution de refus",
+          "ReadOnly"
+        ],
+        "skillLabel": "Verrous de ressources"
+      },
+      "AZ104-T1-016": {
+        "stem": "Une règle de cycle de vie doit agir sur les objets blob que personne n’a lus depuis 60 jours. Que faut-il activer d’abord ?",
+        "explanation": "Les règles fondées sur le nombre de jours depuis le dernier accès exigent le suivi de l’heure d’accès, sans quoi la condition manque de données. Les règles fondées sur la dernière modification ou la création n’exigent rien de plus.",
+        "options": [
+          "La restauration à un instant dans le passé des objets blob",
+          "Le suivi de l’heure du dernier accès",
+          "Le flux de modification",
+          "La gestion des versions des objets blob"
+        ],
+        "skillLabel": "Gestion du cycle de vie"
+      },
+      "AZ104-T1-017": {
+        "stem": "Il faut réunir 40 ordinateurs portables Windows dans un groupe Microsoft Entra pour appliquer une stratégie. Quel type de groupe accepte des appareils ?",
+        "explanation": "Les groupes de sécurité peuvent contenir des utilisateurs, des appareils et des principaux de service. Les groupes Microsoft 365 ne contiennent que des utilisateurs et ne peuvent donc pas cibler ces ordinateurs.",
+        "options": [
+          "Sécurité",
+          "Microsoft 365 à extension messagerie",
+          "Distribution",
+          "Microsoft 365"
+        ],
+        "skillLabel": "Groupes"
+      },
+      "AZ104-T1-018": {
+        "stem": "Il faut suspendre les notifications pendant la maintenance du samedi tout en continuant à déclencher les alertes. Quel moyen utiliser ?",
+        "explanation": "Les règles de traitement des alertes permettent de neutraliser les groupes d’actions selon un calendrier sans modifier les règles d’alerte. Désactiver ces dernières arrêterait aussi les alertes.",
+        "options": [
+          "Un groupe d’actions",
+          "Désactiver chaque règle d’alerte pendant la maintenance",
+          "Une règle de traitement des alertes",
+          "Un verrou de ressource"
+        ],
+        "skillLabel": "Alertes"
+      },
+      "AZ104-T1-019": {
+        "stem": "Il faut révoquer les jetons SAS de service des prestataires sans régénérer les clés du compte. À quoi ces jetons auraient-ils dû faire référence ?",
+        "explanation": "Une SAS de service liée à une stratégie d’accès stockée peut être révoquée en modifiant ou en supprimant cette stratégie. Pour une SAS de service ad hoc, il faut renouveler la clé de signature.",
+        "options": [
+          "Une règle de gestion du cycle de vie",
+          "Une SAS de compte",
+          "Une stratégie d’accès stockée",
+          "Une stratégie d’expiration des SAS"
+        ],
+        "skillLabel": "Stratégies d’accès stockées"
+      },
+      "AZ104-T1-020": {
+        "stem": "Le réseau virtuel A est appairé à B et B à C. A ne peut pas joindre C. Quelle est la solution la plus simple ?",
+        "explanation": "L’appairage n’est pas transitif. A et C doivent donc être appairés directement. Autoriser le trafic transféré n’aide que si une appliance réseau dans B assure le routage.",
+        "options": [
+          "Ajouter une règle NSG sur B",
+          "Autoriser le trafic transféré sur B",
+          "Appairer A à C",
+          "Utiliser un seul espace d’adressage"
+        ],
+        "skillLabel": "Appairage"
+      },
+      "AZ104-T1-021": {
+        "stem": "Une application web a besoin d’un emplacement de préproduction à échanger avec celui de production. Quel est le niveau de plan minimal offrant des emplacements ?",
+        "explanation": "Les emplacements de déploiement sont proposés à partir du niveau Standard, qui en autorise cinq. Les plans Basic, Free et Shared n’en ont pas.",
+        "options": [
+          "Basic",
+          "Standard",
+          "Free",
+          "Shared"
+        ],
+        "skillLabel": "App Service"
+      },
+      "AZ104-T1-022": {
+        "stem": "Un redimensionnement échoue, car la taille voulue est indisponible sur le cluster matériel actuel de la machine virtuelle. Que faire ?",
+        "explanation": "Lorsque le cluster actuel ne propose pas la taille cible, arrêter et désallouer la machine virtuelle permet à Azure de la placer sur du matériel compatible.",
+        "options": [
+          "Changer d’abord sa zone de disponibilité",
+          "Détacher d’abord ses disques de données",
+          "Redéployer la machine virtuelle, puis la redimensionner",
+          "Désallouer la machine virtuelle, puis la redimensionner"
+        ],
+        "skillLabel": "Tailles de machines virtuelles"
+      },
+      "AZ104-T1-023": {
+        "stem": "Quelles caractéristiques doit avoir le sous-réseau d’un hôte Azure Bastion de référence Basic ou supérieure ?",
+        "explanation": "Bastion exige un sous-réseau dédié nommé AzureBastionSubnet de taille /26 ou supérieure. La référence Developer fonctionne sans ce sous-réseau.",
+        "options": [
+          "BastionSubnet, /26 ou plus grand",
+          "Nom libre, /24 ou plus grand",
+          "AzureBastionSubnet, /29 ou plus grand",
+          "AzureBastionSubnet, /26 ou plus grand"
+        ],
+        "skillLabel": "Azure Bastion"
+      },
+      "AZ104-T1-024": {
+        "stem": "Fabrikam veut que les utilisateurs prouvent deux fois leur identité avant de réinitialiser eux-mêmes leur mot de passe. Quel paramètre SSPR règle ce point ?",
+        "explanation": "La page des méthodes d’authentification SSPR fixe le nombre de méthodes à valider, une ou deux. Les paramètres d’inscription et de notification ne modifient pas le nombre de vérifications requises.",
+        "options": [
+          "Exiger l’inscription des utilisateurs à la connexion",
+          "Avertir les utilisateurs lors des réinitialisations",
+          "Délai en jours avant reconfirmation",
+          "Nombre de méthodes requises pour la réinitialisation"
+        ],
+        "skillLabel": "SSPR"
+      },
+      "AZ104-T1-025": {
+        "stem": "Le groupe de ressources RG1 porte l’étiquette CostCenter=42, mais une machine virtuelle créée dans RG1 n’affiche aucune étiquette. Pourquoi ?",
+        "explanation": "Les ressources n’héritent pas des étiquettes du groupe de ressources ou de l’abonnement. Une stratégie qui reprend une étiquette du groupe de ressources peut par exemple les ajouter.",
+        "options": [
+          "Les machines virtuelles ne prennent pas en charge les étiquettes",
+          "Les nouvelles machines virtuelles ne reçoivent les étiquettes qu’après un jour",
+          "RG1 a atteint sa limite d’étiquettes",
+          "Les étiquettes ne sont pas héritées"
+        ],
+        "skillLabel": "Étiquettes"
+      },
+      "AZ104-T1-026": {
+        "stem": "Un administrateur configure la réplication d’objets entre deux comptes de stockage. Quelle fonctionnalité doit être activée sur les deux ?",
+        "explanation": "La réplication d’objets exige la gestion des versions des objets blob à la source et à la destination, et le flux de modification à la source seulement. Les comptes à espace de noms hiérarchique ne sont pas pris en charge.",
+        "options": [
+          "Le flux de modification",
+          "La suppression réversible des objets blob",
+          "La gestion des versions des objets blob",
+          "L’espace de noms hiérarchique"
+        ],
+        "skillLabel": "Réplication d’objets"
+      },
+      "AZ104-T1-027": {
+        "stem": "Plusieurs règles d’alerte doivent envoyer un courriel à l’équipe d’astreinte et appeler un webhook. Que partagent-elles ?",
+        "explanation": "Un groupe d’actions est une liste réutilisable de notifications et d’actions que les règles d’alerte déclenchent, comme les courriels, les SMS, les webhooks et les runbooks.",
+        "options": [
+          "Un groupe d’actions",
+          "Une règle de traitement des alertes",
+          "Un paramètre de diagnostic",
+          "Une règle de collecte de données"
+        ],
+        "skillLabel": "Alertes"
+      },
+      "AZ104-T1-028": {
+        "stem": "Un registre de conteneurs doit être répliqué dans deux régions et accessible par un point de terminaison privé. Quel niveau ACR faut-il ?",
+        "explanation": "La géoréplication et les points de terminaison privés sont réservés au niveau Premium d’Azure Container Registry.",
+        "options": [
+          "Premium",
+          "Tout niveau avec un module complémentaire",
+          "Standard",
+          "Basic"
+        ],
+        "skillLabel": "Registre de conteneurs"
+      },
+      "AZ104-T1-029": {
+        "stem": "Quel type de disque managé ne peut pas servir de disque de système d’exploitation d’une machine virtuelle ?",
+        "explanation": "Les disques SSD Premium v2 et Ultra sont réservés aux données. Les SSD Premium, SSD Standard et HDD Standard peuvent tous héberger le système d’exploitation.",
+        "options": [
+          "SSD Premium",
+          "SSD Premium v2",
+          "HDD Standard",
+          "SSD Standard"
+        ],
+        "skillLabel": "Disques"
+      },
+      "AZ104-T1-030": {
+        "stem": "Un point de terminaison privé a été créé pour le service Blob d’un compte de stockage, mais les machines virtuelles obtiennent toujours son adresse IP publique par résolution DNS. Que manque-t-il ?",
+        "explanation": "Les machines virtuelles obtiennent l’adresse IP privée grâce à la zone DNS privée privatelink.blob.core.windows.net liée à leur réseau virtuel. Sans elle, le DNS renvoie l’adresse publique.",
+        "options": [
+          "Un point de terminaison de service sur le sous-réseau",
+          "Une adresse IP publique sur le point de terminaison privé",
+          "Une zone DNS privatelink liée",
+          "Une route vers Internet"
+        ],
+        "skillLabel": "Points de terminaison privés"
+      },
+      "AZ104-T1-031": {
+        "stem": "Un pare-feu de stockage doit accepter les machines virtuelles du sous-réseau S1. Que faut-il sur S1 pour utiliser une règle de réseau virtuel ?",
+        "explanation": "Les règles de réseau virtuel d’un compte de stockage fonctionnent avec les sous-réseaux où le point de terminaison de service Microsoft.Storage est activé. Les adresses IP publiques et les routes ne rendent pas le sous-réseau admissible.",
+        "options": [
+          "Une passerelle NAT",
+          "Un point de terminaison de service pour le stockage",
+          "Une adresse IP publique sur chaque interface des machines virtuelles",
+          "Une route vers les adresses IP publiques du stockage"
+        ],
+        "skillLabel": "Pare-feu et réseaux virtuels"
+      },
+      "AZ104-T1-032": {
+        "stem": "Une table de routage doit faire passer le trafic Internet d’un sous-réseau par une machine virtuelle pare-feu. Quel type de tronçon suivant utiliser ?",
+        "explanation": "Le type Appliance virtuelle envoie le trafic à l’adresse IP d’une appliance virtuelle réseau, par exemple une machine virtuelle pare-feu.",
+        "options": [
+          "Internet",
+          "Passerelle de réseau virtuel",
+          "Appairage de réseaux virtuels",
+          "Appliance virtuelle"
+        ],
+        "skillLabel": "Routes"
+      },
+      "AZ104-T1-033": {
+        "stem": "Un technicien doit démarrer, arrêter et redimensionner des machines virtuelles sans gérer leur réseau ni leur stockage. Quel rôle respecte le principe du moindre privilège ?",
+        "explanation": "Le rôle Contributeur de machines virtuelles gère les machines, mais pas le réseau ni le compte de stockage associés. Contributeur couvre toutes les ressources du groupe. Le rôle de connexion administrateur permet uniquement de se connecter au système invité.",
+        "options": [
+          "Contributeur",
+          "Connexion administrateur aux machines virtuelles",
+          "Administrateur de l’accès aux données des machines virtuelles",
+          "Contributeur de machines virtuelles"
+        ],
+        "skillLabel": "Rôles intégrés"
+      },
+      "AZ104-T1-034": {
+        "stem": "Des machines virtuelles Azure de la région West US doivent être sauvegardées dans un coffre Recovery Services. Où faut-il créer le coffre ?",
+        "explanation": "Un coffre Recovery Services protège les machines virtuelles de sa propre région. Il peut être dans un autre groupe de ressources.",
+        "options": [
+          "Dans la région des machines virtuelles",
+          "Dans le même groupe de ressources",
+          "Dans la région jumelée",
+          "Dans n’importe quelle région"
+        ],
+        "skillLabel": "Coffre Recovery Services"
+      },
+      "AZ104-T1-035": {
+        "stem": "Un abonnement est créé et aucun groupe d’administration par défaut n’a été défini. Où apparaît-il dans la hiérarchie ?",
+        "explanation": "Les nouveaux abonnements sont placés sous le groupe d’administration racine sauf si un autre groupe par défaut est configuré dans les paramètres de hiérarchie.",
+        "options": [
+          "Sous le groupe d’administration racine",
+          "Dans un groupe nommé Default",
+          "En dehors de la hiérarchie",
+          "Sous le groupe d’administration le plus récent"
+        ],
+        "skillLabel": "Groupes d’administration"
+      },
+      "AZ104-T1-036": {
+        "stem": "Un partage de fichiers a été supprimé il y a trois jours dans un compte configuré par défaut. Comment le récupérer ?",
+        "explanation": "La suppression réversible des partages est activée par défaut sur les nouveaux comptes avec une rétention de 7 jours. On peut donc récupérer le partage avec ses instantanés. Le flux de modification concerne uniquement les objets blob.",
+        "options": [
+          "Reconstituer le partage à partir d’instantanés",
+          "Le restaurer depuis le flux de modification des objets blob",
+          "C’est impossible, la suppression est définitive",
+          "Annuler la suppression du partage"
+        ],
+        "skillLabel": "Instantanés et suppression réversible"
+      },
+      "AZ104-T1-037": {
+        "stem": "Une API conteneurisée doit passer à zéro réplica au repos et ajouter des réplicas quand les requêtes HTTP augmentent. Quel service convient ?",
+        "explanation": "Container Apps adapte le nombre de réplicas selon des règles HTTP, TCP ou événementielles et peut descendre à zéro. Container Instances exécute des groupes de conteneurs de taille définie. Un registre sert uniquement à stocker les images.",
+        "options": [
+          "Azure Container Apps",
+          "Azure Container Instances",
+          "Azure Container Registry",
+          "App Service avec un plan Basic"
+        ],
+        "skillLabel": "Container Apps"
+      },
+      "AZ104-T1-038": {
+        "stem": "Il faut déplacer une machine virtuelle et ses dépendances vers une autre région Azure. Quel service est conçu pour cela ?",
+        "explanation": "Azure Resource Mover déplace les ressources comme les machines virtuelles d’une région à une autre avec leurs dépendances. Changer de groupe de ressources ou d’abonnement conserve la région.",
+        "options": [
+          "Azure Resource Mover",
+          "Un déplacement de groupe de ressources",
+          "Azure Storage Explorer",
+          "Azure Advisor"
+        ],
+        "skillLabel": "Déplacement de machines virtuelles"
+      },
+      "AZ104-T1-039": {
+        "stem": "Les nouvelles machines virtuelles de VNet1 doivent obtenir automatiquement des enregistrements dans une zone DNS privée. Que configurer sur le lien de la zone ?",
+        "explanation": "Activer l’inscription automatique sur un lien de réseau virtuel permet à Azure de créer et supprimer les enregistrements des machines virtuelles de ce réseau.",
+        "options": [
+          "Un redirecteur conditionnel",
+          "L’inscription automatique",
+          "Un enregistrement CNAME",
+          "Une délégation de zone"
+        ],
+        "skillLabel": "Azure DNS"
+      },
+      "AZ104-T1-040": {
+        "stem": "Ana a le rôle Lecteur sur un abonnement et le rôle Contributeur sur son groupe de ressources RG1. Que peut-elle faire sur les machines virtuelles de RG1 ?",
+        "explanation": "Les attributions de rôles Azure se cumulent. Les autorisations effectives réunissent celles de toutes les attributions applicables. Avec Contributeur sur RG1 et Lecteur hérité de l’abonnement, Ana peut gérer les machines virtuelles de RG1.",
+        "options": [
+          "Les consulter uniquement",
+          "Les modifier sans les consulter",
+          "Rien, les rôles sont en conflit",
+          "Les consulter et les modifier"
+        ],
+        "skillLabel": "Étendues"
+      },
+      "AZ104-T1-041": {
+        "stem": "Quel type de coffre sert à sauvegarder les objets blob Azure et les disques Azure ?",
+        "explanation": "Les coffres de sauvegarde couvrent des charges de travail plus récentes comme les objets blob Azure, les disques Azure, Azure Database pour PostgreSQL et AKS. Les coffres Recovery Services couvrent les machines virtuelles Azure, SQL sur ces machines et Azure Files.",
+        "options": [
+          "Compte de stockage",
+          "Coffre Recovery Services",
+          "Coffre de sauvegarde",
+          "Coffre de clés"
+        ],
+        "skillLabel": "Coffre de sauvegarde"
+      },
+      "AZ104-T1-042": {
+        "stem": "Des utilisateurs AD DS doivent lire et écrire des fichiers dans un partage de fichiers Azure. Quel rôle au niveau du partage respecte le moindre privilège ?",
+        "explanation": "SMB Share Contributor permet de lire, écrire et supprimer via SMB. Elevated Contributor permet aussi de modifier les listes de contrôle d’accès Windows, ce qui est inutile ici. Reader ne permet pas d’écrire.",
+        "options": [
+          "Storage File Data Privileged Contributor",
+          "Storage File Data SMB Share Contributor",
+          "Storage Blob Data Contributor",
+          "Storage File Data SMB Share Elevated Contributor"
+        ],
+        "skillLabel": "Identité pour Azure Files"
+      },
+      "AZ104-T1-043": {
+        "stem": "L’appairage de VNet1 (10.1.0.0/16) et VNet2 (10.1.0.0/24) échoue. Pourquoi ?",
+        "explanation": "Les espaces d’adressage de réseaux virtuels appairés ne doivent pas se chevaucher. L’appairage fonctionne sans passerelle dans une région ou entre plusieurs régions.",
+        "options": [
+          "Ils sont dans la même région",
+          "Un /24 est trop petit",
+          "Les espaces d’adressage se chevauchent",
+          "Il faut une passerelle VPN entre eux"
+        ],
+        "skillLabel": "Appairage"
+      },
+      "AZ104-T1-044": {
+        "stem": "Lorsque les dépenses prévues atteignent 100 % du budget, un runbook doit arrêter les machines virtuelles de développement. Comment déclencher ce runbook ?",
+        "explanation": "Une alerte budgétaire peut appeler un groupe d’actions qui exécute un runbook Automation ou une fonction. À lui seul, un budget émet des notifications et n’arrête jamais les ressources.",
+        "options": [
+          "Le budget arrête lui-même les machines virtuelles",
+          "Par une recommandation Azure Advisor",
+          "Par un groupe d’actions associé à l’alerte budgétaire",
+          "Par une limite de dépenses de l’abonnement"
+        ],
+        "skillLabel": "Coûts"
+      },
+      "AZ104-T1-045": {
+        "stem": "Une règle de conformité impose le chiffrement d’infrastructure (double chiffrement) d’un compte de stockage. Quand peut-on l’activer ?",
+        "explanation": "Le chiffrement d’infrastructure ajoute une seconde couche de chiffrement et doit être choisi à la création du compte. On ne peut pas l’activer sur un compte existant.",
+        "options": [
+          "À tout moment sur la page Chiffrement",
+          "Après rotation des clés d’accès",
+          "Seulement à la création du compte",
+          "Dès la configuration des clés gérées par le client"
+        ],
+        "skillLabel": "Chiffrement"
+      },
+      "AZ104-T1-046": {
+        "stem": "Un enregistrement CNAME associe www.contoso.com à une application web. Quel autre enregistrement DNS prouve la propriété du domaine ?",
+        "explanation": "App Service vérifie un domaine personnalisé grâce à un enregistrement TXT nommé asuid.<sous-domaine> contenant l’identifiant de vérification de l’application.",
+        "options": [
+          "Un enregistrement TXT nommé asuid.www",
+          "Un enregistrement MX pour www",
+          "Un enregistrement PTR pour l’application",
+          "Un enregistrement SRV pointant vers l’application"
+        ],
+        "skillLabel": "App Service"
+      },
+      "AZ104-T1-047": {
+        "stem": "Le chiffrement sur l’hôte est activé pour une machine virtuelle déjà en cours d’exécution. Quelle étape est nécessaire avant que ses données soient chiffrées sur l’hôte ?",
+        "explanation": "Une machine virtuelle existante doit être désallouée puis réallouée pour le chiffrement sur l’hôte. L’hôte effectue le chiffrement sans extension dans le système invité ni utilisation du processeur de la machine virtuelle.",
+        "options": [
+          "Désallouer la machine virtuelle puis la redémarrer",
+          "La déplacer vers un nouveau groupe de ressources",
+          "Installer une extension de chiffrement dans le système invité",
+          "Redémarrer Windows depuis le système invité"
+        ],
+        "skillLabel": "Chiffrement des disques"
+      },
+      "AZ104-T1-048": {
+        "stem": "Une machine virtuelle derrière Azure Load Balancer échoue à sa sonde d’intégrité. Que fait l’équilibreur de charge ?",
+        "explanation": "Une machine du pool principal qui échoue à la sonde ne reçoit plus de nouvelles connexions jusqu’à ce qu’elle réussisse à nouveau le contrôle. L’équilibreur ne modifie ni la machine virtuelle ni le pool.",
+        "options": [
+          "Il lui envoie tous les nouveaux flux",
+          "Il la retire du pool principal",
+          "Il redémarre la machine virtuelle",
+          "Il cesse de lui envoyer de nouveaux flux"
+        ],
+        "skillLabel": "Équilibrage de charge"
+      },
+      "AZ104-T1-049": {
+        "stem": "Chacune des affirmations suivantes sur les rôles intégrés Azure est-elle vraie ?",
+        "explanation": "Le Contributeur peut gérer les ressources, mais pas accorder l’accès. L’Administrateur de l’accès utilisateur gère uniquement l’accès. Les abonnements, groupes de ressources et ressources d’un groupe d’administration héritent de ses attributions.",
+        "rows": [
+          "Un Contributeur peut attribuer des rôles à d’autres utilisateurs.",
+          "Un Administrateur de l’accès utilisateur peut accorder un accès sans gérer les ressources.",
+          "Le rôle Lecteur attribué à un groupe d’administration s’applique à ses abonnements."
+        ],
+        "columns": [
+          "Oui",
+          "Non"
+        ],
+        "skillLabel": "Rôles intégrés"
+      },
+      "AZ104-T1-050": {
+        "stem": "Un administrateur veut vérifier le basculement Site Recovery sans affecter la production ni la réplication. Que doit-il lancer ?",
+        "explanation": "Un test de basculement démarre les machines virtuelles dans la région cible sur le réseau choisi pendant que la réplication continue. Les basculements planifiés et non planifiés transfèrent la production.",
+        "options": [
+          "Une validation sur le point le plus récent",
+          "Un test de basculement",
+          "Un basculement non planifié",
+          "Un basculement planifié"
+        ],
+        "skillLabel": "Site Recovery"
+      },
+      "AZ104-T2-001": {
+        "stem": "Contoso invite un partenaire par courriel pour lui donner accès à une ressource Azure. Quelle est la valeur de userType du nouveau compte ?",
+        "explanation": "Les invitations de collaboration B2B créent par défaut des comptes de type Guest. Member est le type habituel des membres de l’organisation.",
+        "options": [
+          "Partner",
+          "Member",
+          "External",
+          "Guest"
+        ],
+        "skillLabel": "Utilisateurs externes"
+      },
+      "AZ104-T2-002": {
+        "stem": "Un administrateur doit déterminer qui a supprimé un réseau virtuel hier. Où cette information est-elle enregistrée ?",
+        "explanation": "Le journal d’activité consigne les opérations du plan de contrôle, notamment les créations et suppressions, avec l’identité de l’appelant et l’heure.",
+        "options": [
+          "Les métriques de plateforme",
+          "Le journal d’activité",
+          "Les insights de machine virtuelle",
+          "Les diagnostics de démarrage"
+        ],
+        "skillLabel": "Journal d’activité"
+      },
+      "AZ104-T2-003": {
+        "stem": "La personne qui lance le déploiement doit choisir la référence SKU du modèle selon qu’il s’agit d’un test ou de la production. Dans quelle section la placer ?",
+        "explanation": "Les paramètres reçoivent leurs valeurs au déploiement. Les variables sont calculées dans le modèle, et les sorties renvoient des valeurs après son exécution.",
+        "options": [
+          "outputs",
+          "parameters",
+          "resources",
+          "variables"
+        ],
+        "skillLabel": "Modèles ARM"
+      },
+      "AZ104-T2-004": {
+        "stem": "Les machines virtuelles d’une application doivent rester disponibles malgré la panne d’un centre de données entier dans la région. Quelle solution choisir ?",
+        "explanation": "Les zones de disponibilité sont des centres de données distincts dans une région. Répartir les machines entre ces zones permet de résister à la perte d’un centre. Un groupe à haute disponibilité les répartit dans un même centre.",
+        "options": [
+          "Des machines virtuelles dans un groupe de placement de proximité",
+          "Des machines virtuelles réparties entre des zones de disponibilité",
+          "Un groupe à haute disponibilité avec 3 domaines d’erreur",
+          "Un hôte dédié"
+        ],
+        "skillLabel": "Zones de disponibilité"
+      },
+      "AZ104-T2-005": {
+        "stem": "Les machines virtuelles SQL ne doivent accepter le trafic TCP sur le port 1433 que des machines de la couche web, sans énumérer les adresses IP dans les règles NSG. Que faut-il utiliser ?",
+        "explanation": "Les groupes de sécurité d’application permettent aux règles NSG de référencer des groupes d’interfaces réseau, par exemple les couches web et SQL, au lieu d’adresses IP. Les étiquettes de service représentent des services Azure.",
+        "options": [
+          "Des groupes de sécurité d’application",
+          "Des étiquettes de service",
+          "Network Watcher",
+          "Des routes définies par l’utilisateur sur le sous-réseau"
+        ],
+        "skillLabel": "Groupes de sécurité d’application"
+      },
+      "AZ104-T2-006": {
+        "stem": "L’étiquette obligatoire Owner doit être ajoutée aux ressources existantes qui en sont dépourvues ainsi qu’aux nouvelles. Quelle solution convient ?",
+        "explanation": "Modify peut ajouter ou modifier des étiquettes. Une tâche de correction l’applique aux ressources existantes. Deny et Audit ne modifient jamais les ressources.",
+        "options": [
+          "L’effet Deny avec une tâche de correction",
+          "L’effet Append avec une tâche de correction",
+          "L’effet Audit avec une exemption",
+          "L’effet Modify avec une tâche de correction"
+        ],
+        "skillLabel": "Azure Policy"
+      },
+      "AZ104-T2-007": {
+        "stem": "Il faut reproduire le contenu d’un dossier local dans un conteneur d’objets blob en ne copiant que les changements depuis la dernière exécution. Quelle commande AzCopy convient ?",
+        "explanation": "azcopy sync compare la source et la destination et copie uniquement les fichiers nouveaux ou modifiés. azcopy copy transfère tout ce qu’on lui indique.",
+        "options": [
+          "azcopy remove",
+          "azcopy copy",
+          "azcopy sync",
+          "azcopy make"
+        ],
+        "skillLabel": "AzCopy et Storage Explorer"
+      },
+      "AZ104-T2-008": {
+        "stem": "Pourquoi chaque compte de stockage possède-t-il deux clés d’accès ?",
+        "explanation": "Avec deux clés, on peut faire passer les applications à la seconde puis régénérer la première sans interruption. Les deux donnent un accès complet à l’ensemble du compte.",
+        "options": [
+          "Une par région d’un compte GRS",
+          "Une pour la lecture, une pour l’écriture",
+          "Une pour les objets blob, une pour les partages de fichiers",
+          "Pour une rotation sans interruption de service"
+        ],
+        "skillLabel": "Clés d’accès"
+      },
+      "AZ104-T2-009": {
+        "stem": "Comment l’adresse d’une IP publique de référence Standard est-elle attribuée ?",
+        "explanation": "Les adresses IP publiques Standard sont toujours attribuées de manière statique. Les IP publiques Basic, qui permettaient une attribution dynamique, ont été retirées le 30 septembre 2025.",
+        "options": [
+          "Dynamiquement uniquement",
+          "Statiquement uniquement",
+          "Par le DHCP de la machine virtuelle",
+          "Statiquement ou dynamiquement"
+        ],
+        "skillLabel": "Adresses IP publiques"
+      },
+      "AZ104-T2-010": {
+        "stem": "Les RH envoient une feuille de calcul de 300 nouveaux employés dont les comptes seront uniquement dans le cloud. Quelle fonction Microsoft Entra crée leurs comptes le plus vite ?",
+        "explanation": "La création en bloc importe en une opération un fichier CSV de nouveaux utilisateurs internes. L’invitation en bloc vise les invités externes et l’attribution par groupe affecte des licences aux comptes existants.",
+        "options": [
+          "Attribution de licences par groupe",
+          "Création en bloc à partir d’un modèle CSV",
+          "Création d’un utilisateur à la fois",
+          "Invitation en bloc à partir d’un modèle CSV"
+        ],
+        "skillLabel": "Utilisateurs"
+      },
+      "AZ104-T2-011": {
+        "stem": "Quel opérateur KQL regroupe les lignes selon une colonne et permet de les compter ?",
+        "explanation": "summarize agrège les lignes, par exemple avec summarize count() by Computer. project sélectionne les colonnes, extend en ajoute et where filtre les lignes.",
+        "options": [
+          "where",
+          "project",
+          "extend",
+          "summarize"
+        ],
+        "skillLabel": "Requêtes sur les journaux"
+      },
+      "AZ104-T2-012": {
+        "stem": "Un administrateur veut un modèle décrivant les ressources déjà déployées dans un groupe de ressources. Quelle est la méthode la plus rapide ?",
+        "explanation": "La fonction Exporter le modèle génère un modèle à partir des ressources actuelles du groupe. On peut ensuite le modifier ou le convertir en Bicep.",
+        "options": [
+          "Ouvrir le journal d’activité",
+          "Écrire un modèle à la main",
+          "Exécuter azcopy sync sur le groupe",
+          "Utiliser Exporter le modèle sur le groupe"
+        ],
+        "skillLabel": "Modèles ARM"
+      },
+      "AZ104-T2-013": {
+        "stem": "Lors de la réduction d’un groupe de machines virtuelles identiques, la machine la plus récente doit être supprimée en premier. Quelle stratégie de réduction du nombre d’instances convient ?",
+        "explanation": "NewestVM supprime d’abord l’instance la plus récente. Default équilibre les zones et les domaines d’erreur, puis supprime l’instance dont l’identifiant est le plus élevé.",
+        "options": [
+          "Balanced",
+          "Default",
+          "NewestVM",
+          "OldestVM"
+        ],
+        "skillLabel": "Groupes de machines virtuelles identiques"
+      },
+      "AZ104-T2-014": {
+        "stem": "Une machine virtuelle a des NSG sur son sous-réseau et son interface réseau. Où voir l’ensemble des règles qui lui sont appliquées ?",
+        "explanation": "Les règles de sécurité effectives réunissent les règles de tous les NSG qui s’appliquent à une interface réseau.",
+        "options": [
+          "Dans les paramètres d’appairage du réseau virtuel",
+          "Dans le journal d’activité",
+          "Dans les règles de sécurité effectives",
+          "Dans la table de routage du sous-réseau"
+        ],
+        "skillLabel": "Règles effectives"
+      },
+      "AZ104-T2-015": {
+        "stem": "La tâche de correction d’une stratégie deployIfNotExists échoue avec une erreur d’autorisation. De quoi l’attribution de stratégie a-t-elle besoin ?",
+        "explanation": "La correction pour deployIfNotExists et Modify s’exécute sous l’identité managée de l’attribution. Cette identité doit disposer d’un rôle autorisant le déploiement, sans quoi la tâche ne peut pas agir.",
+        "options": [
+          "D’une identité managée",
+          "D’un verrou de ressource sur l’étendue",
+          "Du mode d’application désactivé",
+          "D’une exclusion pour l’étendue"
+        ],
+        "skillLabel": "Azure Policy"
+      },
+      "AZ104-T2-016": {
+        "stem": "Avec une priorité standard, combien d’heures au maximum peut prendre la réhydratation d’un objet blob depuis le niveau Archive ? Saisissez uniquement le nombre.",
+        "explanation": "La réhydratation depuis le niveau Archive peut durer jusqu’à 15 heures en priorité standard. La priorité élevée peut accélérer l’opération pour les petits objets blob à un coût supérieur.",
+        "skillLabel": "Niveaux de stockage"
+      },
+      "AZ104-T2-017": {
+        "stem": "Selon la stratégie SSPR par défaut des rôles d’administration, quelle méthode un administrateur général ne peut-il pas utiliser pour réinitialiser un mot de passe ?",
+        "explanation": "La stratégie de réinitialisation des administrateurs exige deux méthodes et interdit toujours les questions de sécurité. Les utilisateurs ordinaires peuvent être autorisés à les utiliser.",
+        "options": [
+          "Le téléphone mobile",
+          "Les questions de sécurité",
+          "Un code de l’application Authenticator",
+          "Une autre adresse de messagerie"
+        ],
+        "skillLabel": "SSPR"
+      },
+      "AZ104-T2-018": {
+        "stem": "On active les insights de machine virtuelle sur 50 machines. Qu’est-ce qui collecte leurs données de performances ?",
+        "explanation": "Les insights utilisent l’agent Azure Monitor avec une règle de collecte de données et, pour la fonctionnalité Carte, l’agent de dépendances. L’ancien agent Log Analytics a été retiré.",
+        "options": [
+          "L’agent Azure Monitor et une DCR",
+          "L’ancien agent Log Analytics",
+          "Les diagnostics de démarrage",
+          "Network Watcher"
+        ],
+        "skillLabel": "Insights"
+      },
+      "AZ104-T2-019": {
+        "stem": "Le pare-feu du stockage autorise l’IP publique d’une machine virtuelle située dans la même région, mais celle-ci reste bloquée. Pourquoi ?",
+        "explanation": "Les requêtes de services Azure de la même région utilisent des adresses privées Azure. Les règles réseau IP sont donc sans effet sur elles. Utilisez une règle de réseau virtuel ou un point de terminaison privé.",
+        "options": [
+          "Les règles IP exigent au moins une plage /16",
+          "Les règles IP ne visent que les partages de fichiers",
+          "Le trafic de la même région échappe aux règles IP",
+          "Les règles IP mettent un jour à s’appliquer"
+        ],
+        "skillLabel": "Pare-feu et réseaux virtuels"
+      },
+      "AZ104-T2-020": {
+        "stem": "Des réseaux virtuels périphériques doivent utiliser la passerelle VPN du réseau central auquel ils sont appairés. Quel paramètre d’appairage activer dans chaque réseau périphérique ?",
+        "explanation": "L’appairage du réseau central autorise le transit par passerelle. Celui de chaque réseau périphérique utilise la passerelle distante. Les réseaux périphériques n’ont pas besoin de leur propre passerelle.",
+        "options": [
+          "Utiliser les passerelles distantes",
+          "Autoriser le trafic transféré",
+          "Utiliser des serveurs DNS distants",
+          "Autoriser le transit par passerelle"
+        ],
+        "skillLabel": "Appairage"
+      },
+      "AZ104-T2-021": {
+        "stem": "Une tâche ponctuelle s’exécute dans Azure Container Instances et ne doit pas redémarrer, même en cas d’échec. Quelle stratégie de redémarrage convient ?",
+        "explanation": "Never exécute les conteneurs une seule fois. OnFailure les redémarre après un code de sortie non nul. Always, la valeur par défaut, les redémarre à chaque arrêt.",
+        "options": [
+          "OnFailure",
+          "UnlessStopped",
+          "Always",
+          "Never"
+        ],
+        "skillLabel": "Container Instances"
+      },
+      "AZ104-T2-022": {
+        "stem": "Chacune des affirmations suivantes sur les disques de machines virtuelles est-elle vraie ?",
+        "explanation": "On peut attacher et détacher les disques de données pendant l’exécution. La taille des disques managés peut augmenter, mais pas diminuer. Les disques Ultra sont réservés aux données.",
+        "rows": [
+          "On peut attacher un disque de données pendant que la machine virtuelle fonctionne.",
+          "On peut réduire la taille d’un disque managé.",
+          "Un disque Ultra peut servir de disque du système d’exploitation."
+        ],
+        "columns": [
+          "Oui",
+          "Non"
+        ],
+        "skillLabel": "Disques"
+      },
+      "AZ104-T2-023": {
+        "stem": "Un compte de stockage doit être accessible par une adresse IP privée depuis un réseau virtuel. Que faut-il créer ?",
+        "explanation": "Un point de terminaison privé place devant le service une interface réseau dotée d’une adresse IP privée du réseau virtuel. Un point de terminaison de service conserve l’adresse publique du service.",
+        "options": [
+          "Un point de terminaison privé",
+          "Un appairage de réseaux virtuels",
+          "Un point de terminaison de service",
+          "Une passerelle NAT"
+        ],
+        "skillLabel": "Points de terminaison privés"
+      },
+      "AZ104-T2-024": {
+        "stem": "Un nouvel administrateur général ne voit aucun abonnement de l’entreprise dans le portail. Comment lui donner accès à tous les abonnements ?",
+        "explanation": "Un administrateur général n’a par défaut aucun accès aux ressources Azure. L’option de gestion de l’accès des propriétés Microsoft Entra lui confère le rôle Administrateur de l’accès utilisateur à la racine. Il peut alors s’attribuer des rôles.",
+        "options": [
+          "Lui attribuer le rôle Lecteur général",
+          "Le nommer Propriétaire de chaque groupe de ressources",
+          "Créer un groupe d’administration",
+          "Élever son accès dans les propriétés Entra"
+        ],
+        "skillLabel": "Étendues"
+      },
+      "AZ104-T2-025": {
+        "stem": "Après la pose d’un verrou ReadOnly sur un compte de stockage, une application ne peut plus récupérer ses clés d’accès. Pourquoi ?",
+        "explanation": "Un verrou ReadOnly bloque les opérations autres que les lectures. Lister les clés du compte de stockage exige une requête POST, qui est donc bloquée. Les lectures ordinaires restent possibles.",
+        "options": [
+          "Lister les clés est une opération POST",
+          "Le pare-feu du stockage s’est activé",
+          "Le verrou bloque toute lecture",
+          "Le verrou renouvelle les deux clés"
+        ],
+        "skillLabel": "Verrous de ressources"
+      },
+      "AZ104-T2-026": {
+        "stem": "Où conserver les clés gérées par le client pour le chiffrement du stockage Azure ?",
+        "explanation": "Les clés gérées par le client pour le stockage Azure doivent être conservées dans Azure Key Vault ou Azure Key Vault Managed HSM. Sans elles, les données sont chiffrées avec des clés gérées par Microsoft.",
+        "options": [
+          "Dans Key Vault ou Managed HSM",
+          "Dans les paramètres Azure App Configuration",
+          "Dans le compte de stockage lui-même",
+          "Dans un partage de fichiers Azure"
+        ],
+        "skillLabel": "Chiffrement"
+      },
+      "AZ104-T2-027": {
+        "stem": "Des administrateurs doivent suivre en continu la latence et la perte de paquets entre une machine virtuelle et un serveur local. Quel outil convient ?",
+        "explanation": "Le moniteur de connexion teste en continu les points de terminaison et indique la latence, les pertes et la topologie. La vérification du flux IP et le tronçon suivant sont des contrôles ponctuels.",
+        "options": [
+          "Vérification du flux IP",
+          "Tronçon suivant",
+          "Moniteur de connexion",
+          "Capture de paquets sur la machine virtuelle"
+        ],
+        "skillLabel": "Network Watcher"
+      },
+      "AZ104-T2-028": {
+        "stem": "Jusqu’à combien d’instances un plan App Service Basic peut-il évoluer horizontalement ? Saisissez uniquement le nombre.",
+        "explanation": "Les plans Basic permettent une mise à l’échelle horizontale manuelle jusqu’à trois instances. Standard en autorise jusqu’à dix et ajoute la mise à l’échelle automatique.",
+        "skillLabel": "App Service"
+      },
+      "AZ104-T2-029": {
+        "stem": "Un groupe de machines virtuelles identiques doit ajouter des instances quand l’utilisation moyenne du processeur reste supérieure à 70 % pendant 10 minutes. Que configurer ?",
+        "explanation": "Les règles automatiques réagissent à des métriques comme le pourcentage d’utilisation du processeur sur une période donnée. Une stratégie de réduction détermine seulement quelle instance supprimer.",
+        "options": [
+          "Une stratégie de réduction du nombre d’instances",
+          "Un profil de mise à l’échelle périodique planifié",
+          "Une règle de mise à l’échelle automatique basée sur une métrique",
+          "Une taille de machine virtuelle supérieure"
+        ],
+        "skillLabel": "Groupes de machines virtuelles identiques"
+      },
+      "AZ104-T2-030": {
+        "stem": "Les requêtes de l’appareil d’un utilisateur doivent continuer d’atteindre la même machine virtuelle du pool principal. Quel paramètre de persistance de session de l’équilibreur convient ?",
+        "explanation": "La persistance par IP du client dirige son trafic vers la même machine cible. La valeur par défaut Aucune répartit les flux par hachage de cinq paramètres.",
+        "options": [
+          "IP du client",
+          "Sonde d’intégrité",
+          "Aucune",
+          "IP flottante"
+        ],
+        "skillLabel": "Équilibrage de charge"
+      },
+      "AZ104-T2-031": {
+        "stem": "Azure Backup doit joindre un compte de stockage dont le pare-feu accepte seulement certains réseaux. Quelle exception est utile ?",
+        "explanation": "L’exception pour les services approuvés laisse les services Azure indiqués, dont Azure Backup, accéder au compte à travers le pare-feu. Les autres paramètres portent sur l’autorisation et la réplication.",
+        "options": [
+          "Autoriser les services Azure de la liste de confiance",
+          "Autoriser la réplication entre locataires",
+          "Autoriser l’accès par clé partagée",
+          "Autoriser l’accès public aux objets blob"
+        ],
+        "skillLabel": "Pare-feu et réseaux virtuels"
+      },
+      "AZ104-T2-032": {
+        "stem": "Le trafic d’un sous-réseau vers 10.9.0.0/16 doit être rejeté. Quel type de tronçon suivant le permet ?",
+        "explanation": "Une route dont le tronçon suivant est Aucun rejette le trafic correspondant.",
+        "options": [
+          "Réseau virtuel",
+          "Aucun",
+          "Internet",
+          "Appliance virtuelle"
+        ],
+        "skillLabel": "Routes"
+      },
+      "AZ104-T2-033": {
+        "stem": "Une équipe doit créer et modifier des ressources dans RG2 sans pouvoir accorder l’accès à autrui. Quel rôle intégré convient ?",
+        "explanation": "Contributeur permet de gérer entièrement les ressources sans pouvoir attribuer de rôles. Propriétaire ajoute le droit d’attribuer des rôles, ce que l’équipe ne doit pas pouvoir faire.",
+        "options": [
+          "Administrateur de l’accès utilisateur",
+          "Propriétaire",
+          "Contributeur",
+          "Lecteur"
+        ],
+        "skillLabel": "Rôles intégrés"
+      },
+      "AZ104-T2-034": {
+        "stem": "Il faut sauvegarder des machines virtuelles Azure toutes les quatre heures. Quel type de stratégie le permet ?",
+        "explanation": "La stratégie améliorée permet une sauvegarde toutes les 4, 6, 8, 12 ou 24 heures. La stratégie standard s’exécute une fois par jour.",
+        "options": [
+          "Stratégie de niveau Archive",
+          "Stratégie améliorée",
+          "Stratégie de restauration instantanée",
+          "Stratégie standard"
+        ],
+        "skillLabel": "Stratégie de sauvegarde"
+      },
+      "AZ104-T2-035": {
+        "stem": "Une machine virtuelle passe du groupe de ressources RG1 à RG2 dans le même abonnement. Que devient-elle pendant le déplacement ?",
+        "explanation": "Changer de groupe de ressources n’arrête pas les ressources et ne change pas leur région. Les écritures et suppressions sont verrouillées dans les deux groupes pendant le déplacement.",
+        "options": [
+          "Elle reçoit une nouvelle IP privée",
+          "Elle est arrêtée",
+          "Elle passe dans la région de RG2",
+          "Elle continue à fonctionner"
+        ],
+        "skillLabel": "Groupes de ressources"
+      },
+      "AZ104-T2-036": {
+        "stem": "La gestion des versions est activée. Un utilisateur a écrasé un objet blob important il y a une heure. Comment retrouver son contenu antérieur ?",
+        "explanation": "Chaque écriture crée une nouvelle version et conserve l’ancienne en lecture seule. Promouvoir la version précédente en fait à nouveau la version active.",
+        "options": [
+          "Restaurer une copie d’instantané de l’objet blob",
+          "Promouvoir la version précédente",
+          "Annuler la suppression du conteneur",
+          "Réhydrater une ancienne copie archivée"
+        ],
+        "skillLabel": "Gestion des versions"
+      },
+      "AZ104-T2-037": {
+        "stem": "Une application web sur un plan Basic doit ajouter automatiquement des instances quand le processeur est très sollicité. Que faire d’abord ?",
+        "explanation": "Les règles de mise à l’échelle automatique sont disponibles à partir de Standard. Basic permet uniquement une augmentation manuelle du nombre d’instances.",
+        "options": [
+          "Ajouter un emplacement de déploiement",
+          "Passer au niveau Standard ou supérieur",
+          "Activer Always On",
+          "Activer l’intégration au réseau virtuel pour l’application"
+        ],
+        "skillLabel": "App Service"
+      },
+      "AZ104-T2-038": {
+        "stem": "Le retrait d’Azure Disk Encryption est prévu. Que recommande Microsoft à la place pour les nouvelles machines virtuelles ?",
+        "explanation": "Azure Disk Encryption sera retiré le 15 septembre 2028. Microsoft recommande le chiffrement sur l’hôte, qui couvre également les disques temporaires et les caches.",
+        "options": [
+          "Le chiffrement sur l’hôte",
+          "Un verrou de ressource ReadOnly",
+          "Le chiffrement d’infrastructure",
+          "BitLocker sans coffre de clés"
+        ],
+        "skillLabel": "Chiffrement des disques"
+      },
+      "AZ104-T2-039": {
+        "stem": "Une couche applicative nécessite un équilibrage de charge et doit rester accessible uniquement depuis le réseau virtuel. Quelle solution convient ?",
+        "explanation": "Un équilibreur de charge interne utilise une adresse IP frontale privée du réseau virtuel. Celle d’un équilibreur public est publique.",
+        "options": [
+          "Un profil Traffic Manager",
+          "Un profil Front Door",
+          "Un équilibreur de charge interne",
+          "Un équilibreur de charge public"
+        ],
+        "skillLabel": "Équilibrage de charge"
+      },
+      "AZ104-T2-040": {
+        "stem": "Un administrateur doit voir tous les rôles d’un utilisateur sur un compte de stockage, y compris les rôles hérités. Où les trouver ?",
+        "explanation": "L’onglet Vérifier l’accès du contrôle d’accès (IAM) répertorie les rôles attribués à une identité sur cette étendue, y compris ceux hérités des niveaux supérieurs. Le journal d’activité consigne les opérations et non les accès actuels.",
+        "options": [
+          "Recommandations Azure Advisor",
+          "Journal d’activité du compte de stockage",
+          "Onglet Vérifier l’accès d’IAM",
+          "Journaux d’audit Microsoft Entra"
+        ],
+        "skillLabel": "Interprétation des accès"
+      },
+      "AZ104-T2-041": {
+        "stem": "Les données de sauvegarde d’une machine virtuelle protégée ont été supprimées avec les paramètres par défaut de suppression réversible. Combien de temps restent-elles disponibles avant leur élimination ?",
+        "explanation": "La suppression réversible conserve les données de sauvegarde supprimées pendant 14 jours supplémentaires par défaut. Sa version améliorée peut porter cette durée à 180 jours.",
+        "options": [
+          "30 jours supplémentaires",
+          "Elles ne sont pas conservées",
+          "7 jours supplémentaires",
+          "14 jours supplémentaires"
+        ],
+        "skillLabel": "Sauvegarde et restauration"
+      },
+      "AZ104-T2-042": {
+        "stem": "Une équipe de sécurité veut autoriser les requêtes sur les objets blob uniquement via Microsoft Entra ID, jamais avec la clé du compte. Que configurer ?",
+        "explanation": "La désactivation de l’autorisation par clé partagée rejette les requêtes signées avec la clé du compte, y compris les SAS de service et de compte. Les clés régénérées restent utilisables.",
+        "options": [
+          "Interdire l’accès par clé partagée",
+          "Activer le chiffrement d’infrastructure",
+          "Utiliser une stratégie d’accès stockée",
+          "Régénérer les deux clés d’accès"
+        ],
+        "skillLabel": "Clés d’accès"
+      },
+      "AZ104-T2-043": {
+        "stem": "Un administrateur doit afficher toutes les routes appliquées à l’interface réseau d’une machine virtuelle, qu’elles soient système ou définies par l’utilisateur. Où les trouver ?",
+        "explanation": "Les routes effectives répertorient les routes système, définies par l’utilisateur et BGP appliquées à une interface réseau. La vérification du flux IP contrôle les règles NSG et non les routes.",
+        "options": [
+          "Les routes effectives de l’interface réseau",
+          "Les résultats du moniteur de connexion",
+          "Vérification du flux IP",
+          "La capture de paquets"
+        ],
+        "skillLabel": "Résolution des problèmes"
+      },
+      "AZ104-T2-044": {
+        "stem": "Quelle catégorie d’Azure Advisor recommande d’arrêter ou de redimensionner les machines virtuelles rarement utilisées ?",
+        "explanation": "Les recommandations de coût signalent les ressources sous-utilisées, comme les machines virtuelles inactives. Les catégories Fiabilité et Performances portent sur la disponibilité et la vitesse.",
+        "options": [
+          "Excellence opérationnelle",
+          "Performances",
+          "Coût",
+          "Fiabilité"
+        ],
+        "skillLabel": "Coûts"
+      },
+      "AZ104-T2-045": {
+        "stem": "Une application nécessite une redondance de zone dans la région principale et un accès en lecture dans la région secondaire en cas de panne. Quelle option convient ?",
+        "explanation": "RA-GZRS réplique les données entre les zones de la région principale et permet la lecture dans la région secondaire. GZRS ne permet pas cette lecture sans basculement. RA-GRS n’offre pas de redondance de zone dans la région principale.",
+        "options": [
+          "ZRS",
+          "GZRS",
+          "RA-GZRS",
+          "RA-GRS"
+        ],
+        "skillLabel": "Redondance du stockage"
+      },
+      "AZ104-T2-046": {
+        "stem": "Une application web doit appeler une machine virtuelle SQL Server dans Azure via son IP privée. Quelle fonctionnalité permet cette communication sortante ?",
+        "explanation": "L’intégration au réseau virtuel donne à l’application un accès sortant vers ce réseau. Un point de terminaison privé sert au trafic entrant vers l’application.",
+        "options": [
+          "Un point de terminaison privé sur l’application",
+          "L’intégration au réseau virtuel de l’application",
+          "Une liaison de domaine personnalisé",
+          "Les restrictions d’accès"
+        ],
+        "skillLabel": "App Service"
+      },
+      "AZ104-T2-047": {
+        "stem": "Une machine virtuelle change d’abonnement. Quelles ressources doivent être déplacées avec elle ? (Choisissez deux réponses.)",
+        "explanation": "Les disques et l’interface réseau de la machine virtuelle doivent être déplacés avec elle. Les services partagés, comme une passerelle ou un espace de travail, peuvent rester en place.",
+        "options": [
+          "Ses disques managés",
+          "Sa passerelle de réseau virtuel",
+          "Son espace de travail Log Analytics",
+          "Son interface réseau"
+        ],
+        "skillLabel": "Déplacement de machines virtuelles"
+      },
+      "AZ104-T2-048": {
+        "stem": "Des administrateurs veulent se connecter en RDP à des machines virtuelles via Azure Bastion avec le client Windows natif. Quelle est la référence Bastion minimale qui le permet ?",
+        "explanation": "La prise en charge du client natif exige la référence Standard ou Premium. Basic et Developer passent uniquement par le navigateur.",
+        "options": [
+          "Developer",
+          "Free",
+          "Basic",
+          "Standard"
+        ],
+        "skillLabel": "Azure Bastion"
+      },
+      "AZ104-T2-049": {
+        "stem": "Quels sont les deux éléments pouvant servir d’étendue à une attribution de rôle Azure ? (Choisissez deux réponses.)",
+        "explanation": "Les étendues Azure RBAC sont le groupe d’administration, l’abonnement, le groupe de ressources et la ressource. Un groupe Microsoft Entra est un principal de sécurité qui reçoit un rôle, pas une étendue. Les étiquettes ne définissent pas l’étendue.",
+        "options": [
+          "Groupe Microsoft Entra",
+          "Groupe de ressources",
+          "Étiquette de ressource",
+          "Groupe d’administration"
+        ],
+        "skillLabel": "Étendues"
+      },
+      "AZ104-T2-050": {
+        "stem": "Classez les étapes Site Recovery pour transférer une machine virtuelle vers la région secondaire puis rétablir sa protection.",
+        "explanation": "Après le basculement, validez-le pour finaliser la transition. Rétablissez ensuite la protection pour répliquer la machine vers la région principale, puis rebasculez vers celle-ci lorsqu’elle est de nouveau disponible.",
+        "options": [
+          "Basculer vers la région secondaire",
+          "Valider le basculement",
+          "Reprotéger la machine virtuelle",
+          "Rebasculer vers la région principale dès son rétablissement"
+        ],
+        "skillLabel": "Site Recovery"
+      },
+      "AZ104-D-001": {
+        "stem": "Combien de jours Azure Monitor conserve-t-il le journal d’activité avant qu’une exportation soit nécessaire ? Saisissez uniquement le nombre.",
+        "explanation": "Les événements du journal d’activité sont conservés 90 jours. Un paramètre de diagnostic peut les envoyer vers un espace de travail ou un stockage pour une conservation plus longue.",
+        "skillLabel": "Journal d’activité"
+      },
+      "AZ104-D-002": {
+        "stem": "Une licence est attribuée à un groupe. Un membre n’a pas de lieu d’utilisation défini. Que se passe-t-il pour lui ?",
+        "explanation": "Avec l’attribution par groupe, un membre sans lieu d’utilisation hérite de celui de l’annuaire. L’attribution directe échoue si ce lieu est absent.",
+        "options": [
+          "Il est retiré du groupe",
+          "L’attribution échoue pour tout le groupe",
+          "Les États-Unis sont utilisés par défaut",
+          "Le lieu du locataire est utilisé"
+        ],
+        "skillLabel": "Licences"
+      },
+      "AZ104-D-003": {
+        "stem": "Un compte de stockage est protégé par un verrou CanNotDelete. Un utilisateur disposant d’un rôle sur les données blob peut-il encore y supprimer des objets blob ?",
+        "explanation": "Les verrous s’appliquent aux opérations de gestion via Azure Resource Manager. La suppression d’objets blob est une opération de données et n’est donc pas bloquée par ce verrou.",
+        "options": [
+          "Uniquement avec la clé du compte",
+          "Uniquement si la gestion des versions est désactivée",
+          "Non, le verrou couvre tous les objets blob",
+          "Oui, les données blob ne sont pas couvertes par ce verrou"
+        ],
+        "skillLabel": "Verrous de ressources"
+      },
+      "AZ104-D-004": {
+        "stem": "Un objet blob d’un compte GPv2 est déplacé vers le niveau Cool puis supprimé après 21 jours. Combien de jours supplémentaires de stockage Cool sont facturés ? Saisissez uniquement le nombre.",
+        "explanation": "Le niveau Cool impose une durée minimale de 30 jours. La suppression anticipée est facturée au prorata. Il reste 30 moins 21, soit 9 jours supplémentaires de stockage Cool.",
+        "skillLabel": "Niveaux de stockage"
+      },
+      "AZ104-D-005": {
+        "stem": "Quelle section d’un modèle ARM renvoie des valeurs comme une adresse IP publique une fois le déploiement terminé ?",
+        "explanation": "La section outputs renvoie les valeurs du déploiement. La section parameters reçoit les entrées. Les variables et fonctions sont utilisées à l’intérieur du modèle.",
+        "options": [
+          "variables",
+          "parameters",
+          "functions",
+          "outputs"
+        ],
+        "skillLabel": "Modèles ARM"
+      },
+      "AZ104-D-006": {
+        "stem": "Sans changement des paramètres, combien de domaines de mise à jour un nouveau groupe à haute disponibilité utilise-t-il ? Saisissez uniquement le nombre.",
+        "explanation": "Un groupe à haute disponibilité dispose de cinq domaines de mise à jour par défaut. On peut en configurer jusqu’à 20.",
+        "skillLabel": "Groupes à haute disponibilité"
+      },
+      "AZ104-D-007": {
+        "stem": "Quel est le plus petit numéro de priorité possible pour une règle NSG personnalisée ? Saisissez uniquement le nombre.",
+        "explanation": "Les règles personnalisées ont des priorités de 100 à 4096. Les numéros les plus bas passent en premier. Les règles par défaut commencent à 65000.",
+        "skillLabel": "Règles NSG"
+      },
+      "AZ104-D-008": {
+        "stem": "Combien de stratégies d’accès stockées un conteneur d’objets blob peut-il avoir simultanément ? Saisissez uniquement le nombre.",
+        "explanation": "Un conteneur, une table, une file d’attente ou un partage de fichiers accepte jusqu’à cinq stratégies d’accès stockées.",
+        "skillLabel": "Stratégies d’accès stockées"
+      },
+      "AZ104-D-009": {
+        "stem": "Quelle est la longueur maximale du préfixe IPv4 autorisée dans un réseau virtuel Azure, correspondant au plus petit sous-réseau ? Saisissez uniquement le nombre.",
+        "explanation": "Le plus petit sous-réseau IPv4 est un /29. Il reste trois adresses utilisables une fois retranchées les cinq adresses réservées par Azure.",
+        "skillLabel": "Sous-réseaux"
+      },
+      "AZ104-D-010": {
+        "stem": "Il faut déclencher une alerte quand une erreur précise apparaît dans les journaux d’une machine virtuelle dans un espace de travail. Quel type d’alerte convient ?",
+        "explanation": "Les alertes de recherche dans les journaux exécutent une requête KQL selon un calendrier et se déclenchent selon les résultats. Les alertes de métrique surveillent des valeurs numériques.",
+        "options": [
+          "Alerte d’intégrité du service",
+          "Alerte de métrique",
+          "Alerte du journal d’activité",
+          "Alerte de recherche dans les journaux"
+        ],
+        "skillLabel": "Alertes"
+      },
+      "AZ104-D-011": {
+        "stem": "Un groupe dynamique utilise la règle (user.department -eq \"Sales\"). Les RH donnent la valeur Sales au service d’un utilisateur. Que se passe-t-il ?",
+        "explanation": "L’appartenance dynamique est réévaluée lors des changements d’attributs de l’utilisateur. Celui-ci est donc ajouté sans intervention. Les membres d’un groupe dynamique ne peuvent pas être ajoutés manuellement.",
+        "options": [
+          "Un propriétaire doit approuver l’utilisateur",
+          "L’administrateur l’ajoute manuellement",
+          "L’utilisateur rejoint le groupe automatiquement",
+          "Il faut de nouveau enregistrer la règle"
+        ],
+        "skillLabel": "Groupes"
+      },
+      "AZ104-D-012": {
+        "stem": "Un Contributeur ne peut pas ajouter de verrou à un groupe de ressources. Quel rôle intégré peut gérer les verrous ?",
+        "explanation": "La création et la suppression de verrous requièrent des autorisations Microsoft.Authorization/locks dont disposent notamment les rôles intégrés Propriétaire et Administrateur de l’accès utilisateur. Le rôle Contributeur ne les possède pas.",
+        "options": [
+          "Contributeur de machines virtuelles",
+          "Lecteur",
+          "Administrateur de l’accès utilisateur",
+          "Contributeur de réseaux"
+        ],
+        "skillLabel": "Verrous de ressources"
+      },
+      "AZ104-D-013": {
+        "stem": "Un utilisateur doit lire un objet blob du niveau Archive. Quelle étape doit précéder la lecture ?",
+        "explanation": "Les objets blob archivés sont hors connexion. Il faut les réhydrater vers un niveau Hot, Cool ou Cold avant de pouvoir les lire. Leurs métadonnées restent consultables.",
+        "options": [
+          "Il faut en gérer les versions",
+          "Il faut le réhydrater",
+          "Il faut en créer un instantané",
+          "Il faut obtenir un bail sur cet objet"
+        ],
+        "skillLabel": "Niveaux de stockage"
+      },
+      "AZ104-D-014": {
+        "stem": "Les ressources d’un modèle doivent être dans la région du groupe de ressources cible du déploiement. Quelle expression renvoie cette région ?",
+        "explanation": "resourceGroup().location renvoie la région du groupe cible. On l’utilise souvent comme valeur par défaut d’un paramètre d’emplacement.",
+        "options": [
+          "$\\texttt{uniqueString()}$",
+          "$\\texttt{resourceGroup().location}$",
+          "$\\texttt{subscription().id}$",
+          "$\\texttt{deployment().name}$"
+        ],
+        "skillLabel": "Modèles ARM"
+      },
+      "AZ104-D-015": {
+        "stem": "Chacune des affirmations suivantes sur les groupes à haute disponibilité est-elle vraie ?",
+        "explanation": "Les domaines de mise à jour redémarrent un à la fois lors d’une maintenance planifiée. Un groupe à haute disponibilité se trouve dans un seul centre de données et ne s’étend pas sur plusieurs zones. Un redimensionnement redémarre la machine virtuelle.",
+        "rows": [
+          "Lors d’une maintenance planifiée, les domaines de mise à jour redémarrent un à la fois.",
+          "Un groupe à haute disponibilité couvre plusieurs zones de disponibilité.",
+          "Redimensionner une machine virtuelle en cours d’exécution la redémarre."
+        ],
+        "columns": [
+          "Oui",
+          "Non"
+        ],
+        "skillLabel": "Groupes à haute disponibilité"
+      },
+      "AZ104-D-016": {
+        "stem": "Quelle règle NSG entrante par défaut permet aux sondes d’intégrité d’Azure Load Balancer d’atteindre les machines virtuelles ?",
+        "explanation": "AllowAzureLoadBalancerInBound, de priorité 65001, autorise le trafic provenant de l’étiquette de service AzureLoadBalancer.",
+        "options": [
+          "DenyAllInBound",
+          "AllowVnetInBound",
+          "AllowAzureLoadBalancerInBound",
+          "AllowInternetOutBound"
+        ],
+        "skillLabel": "Règles NSG"
+      },
+      "AZ104-D-017": {
+        "stem": "Un outil doit appeler des opérations au niveau du service, comme Get Service Properties, avec une SAS. Quel type convient ?",
+        "explanation": "Seule une SAS de compte permet de déléguer des opérations au niveau du service. Les SAS de service et de délégation d’utilisateur portent sur des ressources au sein d’un seul service.",
+        "options": [
+          "SAS de délégation d’utilisateur",
+          "SAS de compte",
+          "SAS de service ad hoc",
+          "SAS de service"
+        ],
+        "skillLabel": "SAS"
+      },
+      "AZ104-D-018": {
+        "stem": "Une route définie par l’utilisateur envoie 10.0.0.0/16 vers un pare-feu et une route système envoie 10.0.1.0/24 vers le réseau virtuel. Où va le trafic pour 10.0.1.5 ?",
+        "explanation": "Azure choisit la route correspondante dont le préfixe est le plus long. Le /24 est plus précis que le /16 et l’emporte donc.",
+        "options": [
+          "Vers Internet",
+          "Dans le réseau virtuel",
+          "Vers le pare-feu",
+          "Il est rejeté"
+        ],
+        "skillLabel": "Routes"
+      },
+      "AZ104-D-019": {
+        "stem": "Un ingénieur d’astreinte n’a reçu qu’un SMS en cinq minutes malgré plusieurs alertes. Pourquoi ?",
+        "explanation": "Azure Monitor envoie au maximum un SMS toutes les cinq minutes à un même numéro. La même limite vaut pour les appels vocaux. Elle ne s’applique pas aux webhooks.",
+        "options": [
+          "Le groupe d’actions est en panne",
+          "Seule la première alerte se déclenche",
+          "La fréquence des SMS est limitée",
+          "Les SMS exigent un plan Premium"
+        ],
+        "skillLabel": "Alertes"
+      },
+      "AZ104-D-020": {
+        "stem": "Un administrateur veut ajouter Ben manuellement au groupe G1, mais l’option est indisponible. Quelle est la raison probable ?",
+        "explanation": "Seule la règle d’un groupe dynamique détermine ses membres. L’ajout manuel est donc désactivé. Les invités et les utilisateurs sans licence peuvent être ajoutés aux groupes à appartenance attribuée.",
+        "options": [
+          "G1 utilise l’appartenance dynamique",
+          "G1 est un groupe Microsoft 365",
+          "Ben est un invité d’un autre locataire",
+          "Ben n’a pas de licence"
+        ],
+        "skillLabel": "Groupes"
+      },
+      "AZ104-D-021": {
+        "stem": "Combien de paires nom-valeur d’étiquettes une ressource Azure peut-elle avoir ? Saisissez uniquement le nombre.",
+        "explanation": "Chaque ressource, groupe de ressources et abonnement peut avoir jusqu’à 50 paires nom-valeur d’étiquettes.",
+        "skillLabel": "Étiquettes"
+      },
+      "AZ104-D-022": {
+        "stem": "Quel niveau d’accès ne peut pas être le niveau par défaut d’un compte de stockage ?",
+        "explanation": "Le niveau par défaut du compte peut être Hot, Cool ou Cold. Archive se définit uniquement sur des objets blob individuels.",
+        "options": [
+          "Cool",
+          "Cold",
+          "Archive",
+          "Hot"
+        ],
+        "skillLabel": "Niveaux de stockage"
+      },
+      "AZ104-D-023": {
+        "stem": "Un paramètre Bicep doit accepter uniquement les valeurs Standard_LRS et Standard_GRS. Quel décorateur le permet ?",
+        "explanation": "@allowed énumère les valeurs permises. Toute autre valeur fait échouer le déploiement. @secure masque une valeur dans les journaux.",
+        "options": [
+          "@description",
+          "@minLength",
+          "@allowed",
+          "@secure"
+        ],
+        "skillLabel": "Bicep"
+      },
+      "AZ104-D-024": {
+        "stem": "Un groupe de machines virtuelles identiques doit combiner plusieurs tailles et permettre l’ajout de machines individuelles. Quel mode d’orchestration convient ?",
+        "explanation": "L’orchestration flexible prend en charge les tailles différentes et les opérations standard sur les machines virtuelles. C’est le mode par défaut des nouveaux déploiements. Le mode uniforme utilise le même modèle pour toutes les instances.",
+        "options": [
+          "Manuel",
+          "Uniforme",
+          "Flexible",
+          "Spot"
+        ],
+        "skillLabel": "Groupes de machines virtuelles identiques"
+      },
+      "AZ104-D-025": {
+        "stem": "Un administrateur ne parvient pas à ajouter une interface de VNet2 à un groupe de sécurité d’application qui contient déjà une interface de VNet1. Pourquoi ?",
+        "explanation": "Toutes les interfaces d’un groupe de sécurité d’application doivent appartenir au même réseau virtuel que la première interface ajoutée.",
+        "options": [
+          "Un ASG n’accepte qu’une interface",
+          "Les interfaces d’un ASG doivent partager le même réseau virtuel",
+          "Les ASG ne fonctionnent que sur les sous-réseaux",
+          "Les ASG exigent une IP publique Standard sur chaque interface"
+        ],
+        "skillLabel": "Groupes de sécurité d’application"
+      },
+      "AZ104-D-026": {
+        "stem": "Une SAS de service ad hoc sans stratégie d’accès stockée a été divulguée. Comment la révoquer avant son expiration ?",
+        "explanation": "Les contraintes d’une SAS ad hoc figurent dans son URI. Elle reste donc valable jusqu’à son expiration ou au changement de la clé de signature. Son échéance ne peut pas être modifiée après émission.",
+        "options": [
+          "Raccourcir sa durée de validité",
+          "Renouveler la clé du compte ayant servi à la signer",
+          "Désactiver la gestion des versions des objets blob",
+          "Supprimer sa stratégie d’accès stockée"
+        ],
+        "skillLabel": "SAS"
+      },
+      "AZ104-D-027": {
+        "stem": "Une route définie par l’utilisateur et une route système ont le même préfixe d’adresse. Laquelle est utilisée ?",
+        "explanation": "À préfixe égal, une route définie par l’utilisateur l’emporte sur une route BGP, qui l’emporte sur une route système.",
+        "options": [
+          "La route définie par l’utilisateur",
+          "Aucune, elles s’annulent",
+          "La première créée",
+          "La route système"
+        ],
+        "skillLabel": "Routes"
+      },
+      "AZ104-D-028": {
+        "stem": "Quelle fonctionnalité Azure Monitor fournit des vues prédéfinies de la capacité, des transactions et de la latence de plusieurs comptes de stockage ?",
+        "explanation": "Les insights des comptes de stockage fournissent des classeurs prêts à l’emploi sur la disponibilité, la capacité, les transactions et la latence.",
+        "options": [
+          "Insights de stockage",
+          "Insights de machine virtuelle",
+          "Moniteur de connexion",
+          "Journal d’activité"
+        ],
+        "skillLabel": "Insights"
+      },
+      "AZ104-D-029": {
+        "stem": "Seuls les administrateurs et les titulaires du rôle Inviteur d’invités doivent pouvoir inviter des personnes externes. Où définir cette règle ?",
+        "explanation": "Les paramètres de collaboration externe déterminent qui peut inviter des personnes et ce que les invités peuvent voir. L’accès conditionnel régit les conditions de connexion, pas les invitations.",
+        "options": [
+          "Paramètres de collaboration externe",
+          "Stratégie d’expiration des groupes",
+          "Propriétés de réinitialisation de mot de passe en libre-service",
+          "Stratégies de connexion d’accès conditionnel"
+        ],
+        "skillLabel": "Utilisateurs externes"
+      },
+      "AZ104-D-030": {
+        "stem": "Il faut attribuer et suivre ensemble dix stratégies liées comme une seule unité. Que créer ?",
+        "explanation": "Une initiative, ou ensemble de stratégies, regroupe les définitions pour une attribution et des rapports communs. Une exemption retire une étendue de l’évaluation.",
+        "options": [
+          "Une initiative de stratégie",
+          "Une exemption pour chaque stratégie",
+          "Une hiérarchie de groupes d’administration",
+          "Un groupe de ressources"
+        ],
+        "skillLabel": "Azure Policy"
+      },
+      "AZ104-D-031": {
+        "stem": "Un utilisateur a supprimé un dossier d’un partage de fichiers Azure monté via SMB sous Windows. Un instantané du partage date de la nuit dernière. Comment récupérer le dossier sans administrateur ?",
+        "explanation": "Sous Windows, les instantanés du partage monté apparaissent dans l’onglet Versions précédentes. L’utilisateur peut y copier ou restaurer le dossier. Annuler la suppression restaure un partage entier. Le niveau Archive et les versions d’objets blob ne concernent pas les partages de fichiers.",
+        "options": [
+          "Annuler la suppression du partage dans le portail",
+          "Réhydrater le dossier depuis le niveau Archive",
+          "Promouvoir la version précédente de l’objet blob du dossier",
+          "Le restaurer depuis Versions précédentes dans l’Explorateur de fichiers"
+        ],
+        "skillLabel": "Instantanés et suppression réversible"
+      },
+      "AZ104-D-032": {
+        "stem": "Quel mode de déploiement est utilisé si aucun mode n’est précisé ?",
+        "explanation": "Incremental est le mode par défaut et conserve les ressources absentes du modèle. What-if est un aperçu des modifications et non un mode.",
+        "options": [
+          "Validate",
+          "Incremental",
+          "What-if",
+          "Complete"
+        ],
+        "skillLabel": "Modèles ARM"
+      },
+      "AZ104-D-033": {
+        "stem": "Une machine virtuelle de base de données exige le plus grand nombre d’IOPS et un réglage des performances du disque sans le détacher. Quel type convient ?",
+        "explanation": "Le disque Ultra offre les IOPS et le débit les plus élevés. Ses performances sont réglables à la volée.",
+        "options": [
+          "HDD Standard",
+          "SSD Premium",
+          "Disque Ultra",
+          "SSD Standard"
+        ],
+        "skillLabel": "Disques"
+      },
+      "AZ104-D-034": {
+        "stem": "Une nouvelle zone publique Azure DNS pour contoso.com ne se résout pas sur Internet. Que modifier chez le bureau d’enregistrement ?",
+        "explanation": "La délégation consiste à modifier les enregistrements de serveurs de noms du domaine chez le bureau d’enregistrement pour désigner les serveurs Azure DNS attribués à la zone.",
+        "options": [
+          "Réduire le TTL de la zone",
+          "Ajouter un enregistrement MX",
+          "Faire pointer les enregistrements NS vers Azure DNS",
+          "Lier la zone à un réseau virtuel"
+        ],
+        "skillLabel": "Azure DNS"
+      },
+      "AZ104-D-035": {
+        "stem": "Une application doit créer des jetons SAS de délégation d’utilisateur pour les objets blob sans autre besoin. Quel rôle convient ?",
+        "explanation": "La création d’une clé de délégation d’utilisateur exige l’action generateUserDelegationKey fournie par Storage Blob Delegator. Le rôle d’opérateur de clés porte sur les clés du compte.",
+        "options": [
+          "Reader",
+          "Storage Queue Data Reader",
+          "Storage Blob Delegator",
+          "Storage Account Key Operator Service Role"
+        ],
+        "skillLabel": "SAS"
+      },
+      "AZ104-D-036": {
+        "stem": "Chacune des affirmations suivantes sur l’appairage de réseaux virtuels est-elle vraie ?",
+        "explanation": "L’appairage mondial relie des réseaux virtuels de régions différentes. L’appairage fonctionne aussi entre abonnements et locataires. Le trafic emprunte directement le réseau principal de Microsoft sans passerelle.",
+        "rows": [
+          "On peut appairer des réseaux virtuels de régions différentes.",
+          "On peut appairer des réseaux virtuels d’abonnements différents.",
+          "Par défaut, l’appairage fait passer le trafic par une passerelle VPN."
+        ],
+        "columns": [
+          "Oui",
+          "Non"
+        ],
+        "skillLabel": "Appairage"
+      },
+      "AZ104-D-037": {
+        "stem": "Un administrateur doit déterminer rapidement si un NSG autorise le trafic TCP sur le port 443 depuis une machine virtuelle vers une IP précise. Quel outil utiliser ?",
+        "explanation": "La vérification du flux IP confronte les cinq paramètres d’un paquet aux règles NSG et nomme la règle qui l’autorise ou le refuse.",
+        "options": [
+          "Vérification du flux IP",
+          "Résolution des problèmes VPN",
+          "Routes effectives",
+          "Moniteur de connexion"
+        ],
+        "skillLabel": "Network Watcher"
+      },
+      "AZ104-D-038": {
+        "stem": "Un compte utilisateur a été supprimé par erreur il y a 10 jours. Que peut faire l’administrateur ?",
+        "explanation": "La suppression des utilisateurs est réversible pendant 30 jours. On peut les restaurer avec leurs appartenances aux groupes. Un nouveau compte recevrait un nouvel identifiant d’objet.",
+        "options": [
+          "Rien, la suppression est définitive",
+          "Le restaurer depuis Utilisateurs supprimés",
+          "Annuler l’opération depuis le journal d’activité",
+          "Le recréer avec le même identifiant d’objet"
+        ],
+        "skillLabel": "Utilisateurs"
+      },
+      "AZ104-D-039": {
+        "stem": "Un groupe de ressources atteint l’objectif d’une stratégie grâce à un autre contrôle. Comment l’écarter des résultats de non-conformité en consignant cette raison ?",
+        "explanation": "La catégorie Mitigated consigne que l’objectif est atteint autrement. Waiver indique que la non-conformité est acceptée. Une exclusion ne conserve pas la raison.",
+        "options": [
+          "Définir l’effet sur Disabled",
+          "Une exemption de catégorie Waiver",
+          "Une exclusion dans l’attribution de stratégie",
+          "Une exemption de catégorie Mitigated"
+        ],
+        "skillLabel": "Azure Policy"
+      },
+      "AZ104-D-040": {
+        "stem": "Pour la réplication d’objets, quelle fonctionnalité doit être activée uniquement sur le compte source ?",
+        "explanation": "Le flux de modification enregistre à la source les changements à répliquer. La gestion des versions est nécessaire sur les deux comptes.",
+        "options": [
+          "Le flux de modification",
+          "La gestion des versions des objets blob",
+          "Le site web statique",
+          "Le suivi du dernier accès"
+        ],
+        "skillLabel": "Réplication d’objets"
+      },
+      "AZ104-D-041": {
+        "stem": "La page Clés d’accès d’un nouveau registre n’affiche aucun nom d’utilisateur ni mot de passe de connexion. Pourquoi ?",
+        "explanation": "Le compte administrateur est désactivé sur les nouveaux registres. Microsoft recommande les identités Entra ou les jetons, mais ce compte peut être activé au besoin.",
+        "options": [
+          "Il faut d’abord un point de terminaison privé",
+          "Le niveau Basic n’a pas de clés d’accès",
+          "Le compte administrateur est désactivé par défaut",
+          "Le registre ne contient encore aucune image"
+        ],
+        "skillLabel": "Registre de conteneurs"
+      },
+      "AZ104-D-042": {
+        "stem": "Une machine virtuelle est inaccessible. Le support conseille de la transférer vers un nouvel hôte dans la même région. Quelle action le permet ?",
+        "explanation": "Redéployer arrête la machine virtuelle, la transfère vers un nouveau nœud puis la redémarre en conservant sa configuration. Les données du disque temporaire sont perdues.",
+        "options": [
+          "Redéployer",
+          "Redimensionner",
+          "Capturer une image",
+          "Réappliquer"
+        ],
+        "skillLabel": "Création d’une machine virtuelle"
+      },
+      "AZ104-D-043": {
+        "stem": "L’inscription automatique de VNet1 est déjà activée sur la zone privée zoneA. Peut-il aussi s’inscrire automatiquement dans zoneB ?",
+        "explanation": "Un réseau virtuel ne peut servir de réseau d’inscription que pour une zone DNS privée. Il peut toutefois être lié à d’autres zones pour la résolution.",
+        "options": [
+          "Oui, jusqu’à dix zones par réseau",
+          "Seulement avec un résolveur",
+          "Oui, si zoneB est publique",
+          "Non, une seule zone par réseau virtuel"
+        ],
+        "skillLabel": "Azure DNS"
+      },
+      "AZ104-D-044": {
+        "stem": "Les sauvegardes de machines virtuelles doivent pouvoir être restaurées dans la région jumelée si la région principale tombe en panne. Quelle configuration le coffre doit-il utiliser ?",
+        "explanation": "La restauration interrégionale nécessite un coffre géoredondant. Elle peut être activée sur un coffre GRS existant, mais ne peut plus être désactivée ensuite.",
+        "options": [
+          "Un coffre de sauvegarde dans chaque région",
+          "ZRS avec immuabilité",
+          "LRS avec suppression réversible",
+          "GRS avec restauration interrégionale"
+        ],
+        "skillLabel": "Sauvegarde et restauration"
+      },
+      "AZ104-D-045": {
+        "stem": "Contoso n’a pas d’AD local et joint ses machines virtuelles Azure à un domaine managé. Quelle source d’identité convient à son partage de fichiers ?",
+        "explanation": "Azure Files prend en charge AD DS, Microsoft Entra Domain Services ou Microsoft Entra Kerberos, à raison d’une source par compte. Pour les machines jointes à un domaine managé, Entra Domain Services convient.",
+        "options": [
+          "Microsoft Entra Kerberos",
+          "AD DS local",
+          "La clé du compte de stockage dans un script de montage",
+          "Microsoft Entra Domain Services"
+        ],
+        "skillLabel": "Identité pour Azure Files"
+      },
+      "AZ104-D-046": {
+        "stem": "Une adresse IP publique Standard est attachée à une machine virtuelle sans aucun NSG. La connexion RDP depuis Internet échoue. Pourquoi ?",
+        "explanation": "Les IP publiques Standard sont sécurisées par défaut. Le trafic entrant reste bloqué jusqu’à ce qu’un NSG l’autorise.",
+        "options": [
+          "Les IP Standard acceptent uniquement HTTP et HTTPS",
+          "RDP exige une IP dynamique",
+          "Les IP Standard bloquent le trafic entrant par défaut",
+          "Il faut une deuxième interface réseau"
+        ],
+        "skillLabel": "Adresses IP publiques"
+      },
+      "AZ104-D-047": {
+        "stem": "Un employé part ce soir. Les RH veulent conserver son compte un mois tout en empêchant immédiatement son utilisation. Quelle est l’action la plus simple ?",
+        "explanation": "Bloquer la connexion empêche l’accès au compte tout en conservant ses données. La suppression lance le délai de 30 jours. Réinitialiser le mot de passe n’empêche pas l’accès à une personne qui découvre le nouveau mot de passe.",
+        "options": [
+          "Retirer toutes les licences",
+          "Bloquer la connexion",
+          "Supprimer l’utilisateur",
+          "Réinitialiser le mot de passe"
+        ],
+        "skillLabel": "Utilisateurs"
+      },
+      "AZ104-D-048": {
+        "stem": "Une stratégie doit couvrir tout un abonnement sauf le groupe de ressources RG-Lab. Que faire ?",
+        "explanation": "L’attribution peut préciser les étendues exclues. Une seule attribution sur l’abonnement permet donc d’omettre RG-Lab. Des attributions distinctes fonctionneraient mais seraient plus difficiles à gérer.",
+        "options": [
+          "L’attribuer à chaque autre groupe",
+          "Ajouter RG-Lab aux exclusions",
+          "Déplacer RG-Lab vers une autre région",
+          "Verrouiller RG-Lab"
+        ],
+        "skillLabel": "Azure Policy"
+      },
+      "AZ104-D-049": {
+        "stem": "Un partage de fichiers Azure sur un compte standard doit avoir des copies dans une région secondaire. Quelle option est prise en charge ?",
+        "explanation": "Les partages standard prennent en charge GRS et GZRS, mais Azure Files ne prend pas en charge les options d’accès en lecture à la région secondaire. Les partages SSD acceptent seulement LRS et ZRS.",
+        "options": [
+          "Partage SSD avec GZRS",
+          "RA-GZRS",
+          "GRS",
+          "RA-GRS"
+        ],
+        "skillLabel": "Redondance du stockage"
+      },
+      "AZ104-D-050": {
+        "stem": "Deux conteneurs doivent démarrer ensemble, partager un espace de noms réseau et monter le même volume. Comment les déployer dans ACI ?",
+        "explanation": "Un groupe de conteneurs planifie ses conteneurs sur le même hôte où ils partagent le cycle de vie, le réseau et le stockage.",
+        "options": [
+          "Dans un seul groupe de conteneurs",
+          "Dans deux groupes de conteneurs",
+          "Dans une tâche de registre",
+          "Dans deux plans App Service"
+        ],
+        "skillLabel": "Container Instances"
+      },
+      "AZ104-D-051": {
+        "stem": "Une machine virtuelle de base de données nécessite beaucoup de mémoire par processeur. Quelle série convient ?",
+        "explanation": "Les tailles de série E offrent davantage de mémoire par processeur virtuel pour les bases de données et l’analyse en mémoire. La série F privilégie le processeur.",
+        "options": [
+          "Série B, capacité extensible",
+          "Série E, optimisée pour la mémoire",
+          "Série N, processeur graphique",
+          "Série F, optimisée pour le calcul"
+        ],
+        "skillLabel": "Tailles de machines virtuelles"
+      },
+      "AZ104-D-052": {
+        "stem": "Des machines virtuelles ont été ajoutées au pool principal d’un équilibreur de charge Standard. Leurs interfaces réseau n’ont pas de NSG. Pourquoi le trafic entrant ne leur parvient-il pas ?",
+        "explanation": "L’équilibreur de charge Standard est sécurisé par défaut. Les flux entrants sont bloqués sauf autorisation par un NSG. La référence Basic a été retirée le 30 septembre 2025.",
+        "options": [
+          "Standard répartit uniquement le trafic TCP du port 80",
+          "Standard exige une IP publique Basic",
+          "Les pools Standard exigent un groupe de machines virtuelles identiques",
+          "Standard bloque le trafic entrant par défaut"
+        ],
+        "skillLabel": "Équilibrage de charge"
+      },
+      "AZ104-D-053": {
+        "stem": "La redondance du stockage d’un coffre doit passer de GRS à LRS. Quand peut-on le faire ?",
+        "explanation": "La redondance du stockage de sauvegarde du coffre ne peut être modifiée qu’avant la protection du premier élément. Ensuite, il faut créer un nouveau coffre.",
+        "options": [
+          "Avant de protéger le premier élément",
+          "Après l’arrêt des sauvegardes de tous les éléments",
+          "Seulement par le support",
+          "À tout moment"
+        ],
+        "skillLabel": "Coffre Recovery Services"
+      },
+      "AZ104-D-054": {
+        "stem": "La réinitialisation en libre-service est activée, mais peu d’utilisateurs ont inscrit des méthodes. Quel paramètre les y invite à leur prochaine connexion ?",
+        "explanation": "Lorsque le paramètre d’inscription est activé, les utilisateurs sont invités à inscrire leurs méthodes à leur prochaine connexion. Les notifications signalent uniquement les réinitialisations.",
+        "options": [
+          "Avertir les utilisateurs lors des réinitialisations",
+          "Inscription à la connexion",
+          "Autoriser la réécriture en local",
+          "Avertir tous les administrateurs des réinitialisations des autres"
+        ],
+        "skillLabel": "SSPR"
+      },
+      "AZ104-D-055": {
+        "stem": "Chacune des affirmations suivantes sur les groupes d’administration est-elle vraie ?",
+        "explanation": "Chaque groupe d’administration sous la racine et chaque abonnement n’ont qu’un seul parent. Les attributions de stratégies et de rôles se transmettent dans la hiérarchie. Le groupe racine est intégré et ne peut pas être supprimé.",
+        "rows": [
+          "Un abonnement peut appartenir à deux groupes d’administration à la fois.",
+          "Les stratégies attribuées à un groupe d’administration s’appliquent à ses abonnements.",
+          "Un administrateur peut supprimer le groupe d’administration racine."
+        ],
+        "columns": [
+          "Oui",
+          "Non"
+        ],
+        "skillLabel": "Groupes d’administration"
+      },
+      "AZ104-D-056": {
+        "stem": "L’accès au niveau d’un partage de fichiers Azure est configuré. Comment réserver un dossier à l’équipe des RH ?",
+        "explanation": "Après le contrôle RBAC au niveau du partage, les autorisations des répertoires et fichiers se règlent avec les listes de contrôle d’accès Windows, comme sur un serveur de fichiers Windows. Les rôles RBAC visent le partage entier.",
+        "options": [
+          "Une stratégie d’accès stockée",
+          "Un second rôle au niveau du partage",
+          "Des listes de contrôle d’accès Windows sur le dossier",
+          "Le niveau d’accès du conteneur"
+        ],
+        "skillLabel": "Identité pour Azure Files"
+      },
+      "AZ104-D-057": {
+        "stem": "Une plage d’adresses a été ajoutée à un réseau virtuel appairé. L’autre réseau ne peut pas joindre cette nouvelle plage. Que faire ?",
+        "explanation": "Après modification de l’espace d’adressage d’un réseau virtuel appairé, il faut synchroniser l’appairage pour communiquer les nouvelles plages au réseau distant.",
+        "options": [
+          "Ajouter une table de routage",
+          "Recréer le réseau virtuel",
+          "Synchroniser l’appairage",
+          "Redémarrer les machines virtuelles"
+        ],
+        "skillLabel": "Appairage"
+      },
+      "AZ104-D-058": {
+        "stem": "Les rapports de sauvegarde Azure n’affichent aucune donnée. Que configurer sur les coffres ?",
+        "explanation": "Les rapports de sauvegarde lisent les données des coffres que les paramètres de diagnostic envoient à un espace de travail Log Analytics.",
+        "options": [
+          "Une règle d’alerte de sauvegarde",
+          "La restauration interrégionale du coffre",
+          "Une stratégie améliorée",
+          "L’envoi des diagnostics à un espace de travail"
+        ],
+        "skillLabel": "Rapports de sauvegarde"
+      },
+      "AZ104-D-059": {
+        "stem": "Une règle de cycle de vie ne déplace aucun objet dans un compte d’objets blob de blocs Premium. Pourquoi ?",
+        "explanation": "Dans un compte d’objets blob de blocs Premium, ni Set Blob Tier ni la gestion du cycle de vie ne permettent de changer les données de niveau. Pour utiliser Hot, Cool, Cold ou Archive, copiez-les dans un compte standard.",
+        "options": [
+          "La règle s’exécute une fois par an",
+          "Les objets blob Premium ne peuvent pas changer de niveau",
+          "La règle exige la gestion des versions des objets blob",
+          "Premium exige de passer par Archive"
+        ],
+        "skillLabel": "Gestion du cycle de vie"
+      },
+      "AZ104-D-060": {
+        "stem": "Le trafic HTTP d’une application conteneurisée augmente, mais elle ne dépasse jamais 10 réplicas et les requêtes s’accumulent. Les paramètres de mise à l’échelle sont ceux par défaut. Que faire ?",
+        "explanation": "Sans limites explicites, une application conteneurisée varie entre 0 et 10 réplicas. Relever le maximum jusqu’à 1 000 permet à la règle HTTP d’ajouter des réplicas. Le minimum vaut déjà 0 par défaut.",
+        "options": [
+          "La déplacer vers Azure Container Instances",
+          "Fixer le minimum de réplicas à 0",
+          "Ajouter un second conteneur à la révision",
+          "Augmenter le nombre maximal de réplicas"
+        ],
+        "skillLabel": "Container Apps"
+      },
+      "AZ104-D-061": {
+        "stem": "Avant une mise à jour risquée, un administrateur veut une copie d’un disque managé à un instant donné. Que créer ?",
+        "explanation": "Un instantané est une copie complète en lecture seule d’un disque managé à un instant donné. Il permet de créer un nouveau disque.",
+        "options": [
+          "Un instantané de disque",
+          "Une capture des diagnostics de démarrage",
+          "Une version d’image",
+          "Un modèle de groupe de machines virtuelles identiques"
+        ],
+        "skillLabel": "Disques"
+      },
+      "AZ104-D-062": {
+        "stem": "Les requêtes vers /images doivent atteindre un pool et celles vers /api un autre. Quel service le permet ?",
+        "explanation": "Azure Load Balancer intervient à la couche 4 et ne voit pas les chemins des URL. Application Gateway est un équilibreur de couche 7 avec routage selon le chemin.",
+        "options": [
+          "Un NSG",
+          "Application Gateway",
+          "Azure DNS",
+          "Azure Load Balancer"
+        ],
+        "skillLabel": "Équilibrage de charge"
+      },
+      "AZ104-D-063": {
+        "stem": "Contoso veut tester SSPR uniquement avec le groupe Finance. Comment activer SSPR ?",
+        "explanation": "Les options SSPR sont Aucun, Sélectionné ou Tous. Sélectionné limite l’essai à un groupe. Il n’existe pas de commutateur individuel dans les profils.",
+        "options": [
+          "Tous, puis exclure les autres groupes",
+          "Aucun, avec Finance comme propriétaire",
+          "Par utilisateur, dans chaque profil",
+          "Sélectionné, avec le groupe Finance"
+        ],
+        "skillLabel": "SSPR"
+      },
+      "AZ104-D-064": {
+        "stem": "Le groupe de ressources RG4 est dans la région East US. Peut-il contenir une machine virtuelle située dans West Europe ?",
+        "explanation": "L’emplacement du groupe de ressources sert uniquement à stocker ses métadonnées. Ses ressources peuvent être dans d’autres régions.",
+        "options": [
+          "Oui, les régions peuvent différer",
+          "Seulement pour les ressources mondiales",
+          "Non, les régions doivent correspondre",
+          "Seulement après déplacement de RG4"
+        ],
+        "skillLabel": "Groupes de ressources"
+      },
+      "AZ104-D-065": {
+        "stem": "Les administrateurs veulent être avertis lorsqu’une personne crée une SAS de service ou de compte valable plus de 7 jours. Que configurer ?",
+        "explanation": "La stratégie d’expiration fixe une limite supérieure recommandée pour la durée de validité d’une SAS. Un dépassement produit un avertissement et une entrée de journal. Les stratégies d’accès stockées régissent seulement les SAS qui y font référence.",
+        "options": [
+          "Une stratégie d’accès stockée",
+          "Une stratégie d’expiration des SAS sur le compte",
+          "Une règle de gestion du cycle de vie",
+          "Une stratégie d’expiration des clés"
+        ],
+        "skillLabel": "SAS"
+      },
+      "AZ104-D-066": {
+        "stem": "Dans le sous-réseau 10.0.1.0/24, quelle adresse Azure réserve-t-il à la passerelle par défaut ?",
+        "explanation": "Azure réserve .0 au réseau, .1 à la passerelle par défaut, .2 et .3 au DNS Azure et .255 à la diffusion.",
+        "options": [
+          "10.0.1.0",
+          "10.0.1.4",
+          "10.0.1.255",
+          "10.0.1.1"
+        ],
+        "skillLabel": "Sous-réseaux"
+      },
+      "AZ104-D-067": {
+        "stem": "Il faut récupérer un fichier supprimé depuis la sauvegarde d’hier d’une machine virtuelle Azure. Quelle méthode est la plus rapide ?",
+        "explanation": "La récupération de fichiers monte un point de récupération comme lecteur pour copier des fichiers individuels sans restaurer la machine virtuelle ni ses disques.",
+        "options": [
+          "Basculer avec Site Recovery",
+          "Restaurer les disques uniquement",
+          "Restaurer toute la machine virtuelle",
+          "Récupération de fichiers"
+        ],
+        "skillLabel": "Sauvegarde et restauration"
+      },
+      "AZ104-D-068": {
+        "stem": "Des utilisateurs anonymes doivent pouvoir lire les objets blob individuellement par URL sans pouvoir lister le contenu du conteneur. Quel niveau d’accès convient ?",
+        "explanation": "Le niveau Blob permet la lecture anonyme des objets sans en autoriser la liste. Conteneur permet aussi de les lister. Privé interdit tout accès anonyme. Le compte doit également autoriser l’accès anonyme.",
+        "options": [
+          "Blob",
+          "Conteneur",
+          "Compte",
+          "Privé"
+        ],
+        "skillLabel": "Conteneurs"
+      },
+      "AZ104-D-069": {
+        "stem": "Une application web a besoin d’un certificat TLS gratuit pour son domaine personnalisé www.contoso.com. Quelle option convient ?",
+        "explanation": "Le certificat gratuit managé par App Service couvre les domaines personnalisés comme www.contoso.com, mais ne prend pas en charge les domaines génériques.",
+        "options": [
+          "Un certificat générique de Key Vault",
+          "Un certificat sur le plan App Service",
+          "Un certificat managé par App Service",
+          "Un certificat autosigné"
+        ],
+        "skillLabel": "App Service"
+      },
+      "AZ104-D-070": {
+        "stem": "Une machine virtuelle reste bloquée au démarrage. Quelle fonctionnalité affiche une capture d’écran de sa console ?",
+        "explanation": "Les diagnostics de démarrage capturent la sortie du journal série et une image de la console. La fonction Exécuter la commande nécessite un agent invité opérationnel.",
+        "options": [
+          "La carte de performances des insights de machine virtuelle",
+          "Les diagnostics de démarrage",
+          "Exécuter la commande",
+          "Redéployer"
+        ],
+        "skillLabel": "Création d’une machine virtuelle"
+      },
+      "AZ104-D-071": {
+        "stem": "Un sous-réseau dispose d’un point de terminaison de service pour le stockage Azure. Quelle adresse source le compte de stockage voit-il pour ses machines virtuelles ?",
+        "explanation": "Avec un point de terminaison de service, le trafic passe par le réseau principal Azure avec l’adresse source privée de la machine virtuelle. Le service conserve son point de terminaison public.",
+        "options": [
+          "L’IP publique de la machine virtuelle",
+          "L’IP d’une passerelle NAT",
+          "L’IP de l’équilibreur de charge",
+          "L’IP privée de la machine virtuelle"
+        ],
+        "skillLabel": "Points de terminaison de service"
+      },
+      "AZ104-D-072": {
+        "stem": "Quelle partie de la définition d’un rôle Azure personnalisé limite les emplacements où ce rôle peut être attribué ?",
+        "explanation": "AssignableScopes énumère les groupes d’administration, abonnements ou groupes de ressources où le rôle est disponible. Actions, NotActions et DataActions décrivent ce que le rôle autorise.",
+        "options": [
+          "AssignableScopes",
+          "Actions",
+          "NotActions",
+          "DataActions"
+        ],
+        "skillLabel": "Rôles personnalisés"
+      },
+      "AZ104-D-073": {
+        "stem": "Les responsables veulent une ventilation mensuelle des coûts par projet. Chaque projet couvre plusieurs groupes de ressources. Que faut-il utiliser ?",
+        "explanation": "Étiqueter les ressources par projet permet à Cost Management de regrouper et de filtrer les frais par étiquette entre groupes de ressources et abonnements.",
+        "options": [
+          "Un groupe d’administration distinct",
+          "Un budget par groupe de ressources",
+          "Une étiquette Project et un filtre de coût",
+          "Une recommandation de coût Azure Advisor"
+        ],
+        "skillLabel": "Coûts"
+      },
+      "AZ104-D-074": {
+        "stem": "Pourquoi est-il plus rapide de restaurer une machine virtuelle à un point datant des derniers jours ?",
+        "explanation": "La restauration instantanée conserve les instantanés récents avec les disques de la machine virtuelle. Restaurer depuis ces instantanés évite de recopier les données depuis le coffre.",
+        "options": [
+          "Les points de récupération du niveau Archive",
+          "Les réplicas Site Recovery",
+          "Les instantanés de restauration instantanée",
+          "L’absence de vérification d’intégrité du coffre"
+        ],
+        "skillLabel": "Sauvegarde et restauration"
+      },
+      "AZ104-D-075": {
+        "stem": "Quel paramètre d’une SAS empêche d’utiliser son jeton en HTTP non chiffré ?",
+        "explanation": "Limiter les protocoles autorisés à HTTPS fait rejeter les requêtes HTTP. Microsoft recommande de toujours utiliser HTTPS avec une SAS.",
+        "options": [
+          "Les adresses IP autorisées",
+          "La version signée",
+          "La clé de signature",
+          "HTTPS uniquement dans les protocoles autorisés"
+        ],
+        "skillLabel": "SAS"
+      },
+      "AZ104-D-076": {
+        "stem": "Un administrateur doit tester la connexion TCP de VM1 à VM2 sur le port 1433 et repérer la rupture du chemin. Quel outil convient ?",
+        "explanation": "La résolution des problèmes de connexion vérifie la liaison de bout en bout et indique le tronçon ou la règle qui la bloque. Tronçon suivant montre seulement la route vers une destination.",
+        "options": [
+          "Les routes effectives de l’interface de VM1",
+          "La résolution des problèmes de connexion",
+          "La capture de paquets",
+          "Tronçon suivant"
+        ],
+        "skillLabel": "Résolution des problèmes"
+      },
+      "AZ104-D-077": {
+        "stem": "Quel type de compte de stockage utilise-t-on pour les partages de fichiers Azure sur SSD (Premium) ?",
+        "explanation": "Les partages sur SSD utilisent des comptes FileStorage. BlockBlobStorage est le type de compte Premium pour les objets blob de blocs. Les comptes GPv2 Standard hébergent les partages sur disque dur.",
+        "options": [
+          "BlobStorage",
+          "FileStorage",
+          "BlockBlobStorage",
+          "Usage général v2 Standard"
+        ],
+        "skillLabel": "Comptes de stockage"
+      },
+      "AZ104-D-078": {
+        "stem": "Une chaîne de connexion doit rester dans l’emplacement de préproduction lors de l’échange des emplacements. Que faire ?",
+        "explanation": "Les paramètres marqués comme paramètres d’emplacement de déploiement restent liés à leur emplacement et ne sont pas transférés lors de l’échange.",
+        "options": [
+          "L’ajouter aux deux emplacements avant l’échange",
+          "Utiliser un domaine personnalisé",
+          "La marquer comme paramètre d’emplacement",
+          "La stocker dans le code"
+        ],
+        "skillLabel": "App Service"
+      },
+      "AZ104-D-079": {
+        "stem": "Chaque nouvelle machine virtuelle Windows doit installer un serveur web sans intervention juste après son déploiement. Quelle fonctionnalité le permet ?",
+        "explanation": "Après le provisionnement de la machine virtuelle, l’extension de script personnalisé télécharge des scripts, souvent depuis un compte de stockage, puis les exécute sur la machine.",
+        "options": [
+          "La console série",
+          "Les diagnostics de démarrage",
+          "Azure Policy avec l’effet Audit",
+          "L’extension de script personnalisé"
+        ],
+        "skillLabel": "Création d’une machine virtuelle"
+      },
+      "AZ104-D-080": {
+        "stem": "Quelle référence Azure Bastion destinée au développement et aux tests fonctionne sans sous-réseau AzureBastionSubnet dédié ?",
+        "explanation": "La référence Developer est une option partagée légère qui ne nécessite pas son propre sous-réseau. Basic, Standard et Premium exigent AzureBastionSubnet.",
+        "options": [
+          "Standard",
+          "Premium",
+          "Developer",
+          "Basic"
+        ],
+        "skillLabel": "Azure Bastion"
+      },
+      "AZ104-D-081": {
+        "stem": "Un rôle personnalisé place la suppression de machines virtuelles dans NotActions. Le même utilisateur est Contributeur du groupe. Peut-il supprimer les machines virtuelles ?",
+        "explanation": "NotActions soustrait uniquement des opérations aux Actions de ce rôle et ne constitue pas un refus. Contributeur permet la suppression et les autorisations de toutes les attributions se cumulent.",
+        "options": [
+          "Seulement avec l’accord d’un Propriétaire",
+          "Non, NotActions l’interdit",
+          "Seulement après une nouvelle connexion",
+          "Oui, Contributeur l’autorise toujours"
+        ],
+        "skillLabel": "Rôles personnalisés"
+      },
+      "AZ104-D-082": {
+        "stem": "Une équipe de test doit avoir sa propre facture et ses propres quotas, séparés de la production. Que créer ?",
+        "explanation": "L’abonnement est l’unité de facturation et de nombreux quotas. Les groupes de ressources et les étiquettes organisent les ressources tout en partageant la facture et les limites de l’abonnement.",
+        "options": [
+          "Un groupe d’administration",
+          "Un groupe de ressources distinct",
+          "Un abonnement Azure distinct",
+          "Une nouvelle valeur d’étiquette"
+        ],
+        "skillLabel": "Abonnements"
+      },
+      "AZ104-D-083": {
+        "stem": "À quel intervalle, en minutes, Site Recovery crée-t-il des points de récupération cohérents en cas d’incident pour les machines virtuelles Azure ? Saisissez uniquement le nombre.",
+        "explanation": "Site Recovery crée ces points toutes les cinq minutes. Cet intervalle est fixe. Les points cohérents au niveau des applications sont facultatifs.",
+        "skillLabel": "Site Recovery"
+      },
+      "AZ104-D-084": {
+        "stem": "Un compte de stockage ne doit accepter du trafic que par ses points de terminaison privés. Que configurer ?",
+        "explanation": "Désactiver l’accès au réseau public bloque tout trafic vers le point de terminaison public. Seuls les points privés restent accessibles. Avec les réseaux sélectionnés, les IP publiques et les sous-réseaux répertoriés restent autorisés.",
+        "options": [
+          "Autoriser les services Azure approuvés",
+          "Désactiver l’accès au réseau public",
+          "Activer l’accès depuis certains réseaux",
+          "Exiger un transfert sécurisé"
+        ],
+        "skillLabel": "Pare-feu et réseaux virtuels"
+      },
+      "AZ104-D-085": {
+        "stem": "Quel outil Network Watcher affiche le type et l’IP du tronçon suivant pour le trafic d’une machine virtuelle vers une adresse de destination ?",
+        "explanation": "Tronçon suivant renvoie le type de route et l’IP du tronçon suivant pour une source et une destination données. La vérification du flux IP détermine si les règles NSG autorisent un paquet.",
+        "options": [
+          "Tronçon suivant",
+          "Diagnostics NSG",
+          "Résolution des problèmes VPN",
+          "Vérification du flux IP"
+        ],
+        "skillLabel": "Résolution des problèmes"
+      },
+      "AZ104-D-086": {
+        "stem": "Un conteneur entier d’objets blob a été supprimé par erreur. Quelle fonctionnalité permet de le récupérer ?",
+        "explanation": "La suppression réversible des conteneurs conserve ceux qui sont supprimés pendant la durée de rétention. La suppression réversible et la gestion des versions des objets blob protègent les objets dans un conteneur qui existe encore.",
+        "options": [
+          "La gestion des versions des objets blob",
+          "La suppression réversible de conteneurs",
+          "La réplication d’objets vers un compte de secours",
+          "La suppression réversible des objets blob"
+        ],
+        "skillLabel": "Instantanés et suppression réversible"
+      },
+      "AZ104-D-087": {
+        "stem": "Quel est le niveau de plan App Service le plus bas prenant en charge les sauvegardes d’applications ?",
+        "explanation": "La sauvegarde et la restauration fonctionnent à partir du niveau Basic. Sur Basic, seul l’emplacement de production peut être sauvegardé.",
+        "options": [
+          "Premium",
+          "Shared",
+          "Basic",
+          "Free"
+        ],
+        "skillLabel": "App Service"
+      },
+      "AZ104-D-088": {
+        "stem": "Il faut aussi chiffrer le disque temporaire et les caches disque d’une machine virtuelle. Quelle option les couvre ?",
+        "explanation": "Le chiffrement sur l’hôte chiffre les données sur l’hôte de la machine virtuelle, y compris les disques temporaires et les caches, avant leur arrivée dans le stockage. Le chiffrement côté serveur couvre les disques managés eux-mêmes.",
+        "options": [
+          "Le chiffrement du compte de stockage",
+          "Une stratégie TLS",
+          "Le chiffrement côté serveur uniquement",
+          "Le chiffrement sur l’hôte"
+        ],
+        "skillLabel": "Chiffrement des disques"
+      },
+      "AZ104-D-089": {
+        "stem": "Une connexion RDP depuis Internet sur le port 50001 doit atteindre une machine virtuelle précise derrière un équilibreur de charge public. Que créer ?",
+        "explanation": "Une règle NAT entrante transfère un port frontal vers un port d’une seule instance du pool principal. Les règles d’équilibrage répartissent le trafic dans le pool.",
+        "options": [
+          "Une règle NAT entrante pour la machine virtuelle",
+          "Une règle d’équilibrage de charge",
+          "Une sonde d’intégrité",
+          "Une règle sortante"
+        ],
+        "skillLabel": "Équilibrage de charge"
+      },
+      "AZ104-D-090": {
+        "stem": "Un utilisateur ayant le rôle Reader sur un compte de stockage se voit refuser la liste des objets blob avec sa connexion Microsoft Entra. Quel rôle lui faut-il ?",
+        "explanation": "Reader couvre seulement le plan de gestion. La lecture des données blob avec une autorisation Entra exige un rôle de données comme Storage Blob Data Reader.",
+        "options": [
+          "Storage Queue Data Reader",
+          "Contributor",
+          "Storage Blob Data Reader",
+          "Storage Account Contributor"
+        ],
+        "skillLabel": "Rôles intégrés"
+      },
+      "AZ104-D-091": {
+        "stem": "Quelle alerte budgétaire avertit que les dépenses risquent de dépasser le budget avant la fin du mois ?",
+        "explanation": "Les budgets peuvent déclencher une alerte sur le coût réel ou prévu. Un seuil prévisionnel se déclenche sur le total projeté avant que la somme soit dépensée.",
+        "options": [
+          "Alerte de coût prévu",
+          "Alerte de coût réel",
+          "Alerte de recommandation de coût Advisor",
+          "Alerte d’intégrité du service"
+        ],
+        "skillLabel": "Coûts"
+      },
+      "AZ104-D-092": {
+        "stem": "Il faut sauvegarder les fichiers d’un serveur Windows local directement dans Azure sans serveur de sauvegarde. Que faut-il installer ?",
+        "explanation": "L’agent Microsoft Azure Recovery Services (MARS) sauvegarde les fichiers, les dossiers et l’état du système dans un coffre Recovery Services.",
+        "options": [
+          "L’agent Azure Monitor",
+          "L’agent de dépendances",
+          "L’agent MARS",
+          "Azure File Sync"
+        ],
+        "skillLabel": "Sauvegarde et restauration"
+      },
+      "AZ104-D-093": {
+        "stem": "Des utilisateurs à domicile ne parviennent pas à monter un partage de fichiers Azure via SMB alors qu’il fonctionne au bureau. Quelle est la cause probable ?",
+        "explanation": "SMB utilise le port TCP 445, bloqué par de nombreux fournisseurs Internet. Le port 443 correspond à HTTPS, le 3389 à RDP et le 2049 à NFS.",
+        "options": [
+          "Leur fournisseur bloque le port 443",
+          "Leur fournisseur bloque le port 3389",
+          "Leur fournisseur bloque le port 445",
+          "Leur fournisseur bloque le port 2049"
+        ],
+        "skillLabel": "Identité pour Azure Files"
+      },
+      "AZ104-D-094": {
+        "stem": "L’IP publique d’un équilibreur de charge doit rester opérationnelle en cas de défaillance d’une zone quelconque. Comment créer cette IP Standard ?",
+        "explanation": "Une adresse IP publique Standard redondante interzone est desservie depuis toutes les zones et résiste à la perte d’une zone. Une IP zonale dépend de sa zone.",
+        "options": [
+          "Zonale, dans la zone 1",
+          "Non zonale",
+          "Redondante interzone",
+          "Avec attribution dynamique"
+        ],
+        "skillLabel": "Adresses IP publiques"
+      },
+      "AZ104-D-095": {
+        "stem": "Une stratégie de cycle de vie a été enregistrée il y a une heure. Aucun objet blob n’a encore été déplacé. Est-ce normal ?",
+        "explanation": "Les stratégies de cycle de vie s’exécutent une fois par jour. Une stratégie nouvelle ou modifiée peut mettre jusqu’à 24 heures avant sa première exécution.",
+        "options": [
+          "Non, elle s’exécute toutes les cinq minutes",
+          "Oui, cela peut prendre jusqu’à 24 heures",
+          "Oui, elle attend un redémarrage",
+          "Non, elle devrait agir dès l’enregistrement"
+        ],
+        "skillLabel": "Gestion du cycle de vie"
+      },
+      "AZ104-D-096": {
+        "stem": "Une application web ne doit accepter que les requêtes provenant de la plage IP du bureau. Quelle fonctionnalité convient ?",
+        "explanation": "Les restrictions d’accès autorisent ou refusent le trafic entrant par plage IP ou sous-réseau. L’intégration au réseau virtuel et les connexions hybrides gèrent le trafic sortant.",
+        "options": [
+          "Intégration au réseau virtuel",
+          "Restrictions d’accès",
+          "Emplacements de déploiement",
+          "Connexions hybrides vers le bureau"
+        ],
+        "skillLabel": "App Service"
+      },
+      "AZ104-D-097": {
+        "stem": "Trois machines virtuelles doivent être réparties dans trois centres de données différents de la région. Comment les déployer ?",
+        "explanation": "Chaque zone de disponibilité est un groupe de centres de données physiquement séparé des autres. Placer une machine par zone les répartit entre différents centres.",
+        "options": [
+          "Un groupe de placement de proximité",
+          "Un groupe à haute disponibilité",
+          "Trois groupes de ressources",
+          "Les zones 1, 2 et 3"
+        ],
+        "skillLabel": "Zones de disponibilité"
+      },
+      "AZ104-D-098": {
+        "stem": "Les sondes d’intégrité échouent sur toutes les machines virtuelles du pool après l’ajout d’une règle NSG refusant tout trafic entrant. Que doit autoriser le NSG ?",
+        "explanation": "Les sondes proviennent de l’étiquette de service AzureLoadBalancer (168.63.129.16). Une règle personnalisée de refus prioritaire sur l’autorisation par défaut les bloque.",
+        "options": [
+          "Le port TCP 443 depuis toute source",
+          "L’étiquette de service AzureLoadBalancer",
+          "L’étiquette de service Internet en entrée seulement",
+          "L’étiquette de service VirtualNetwork"
+        ],
+        "skillLabel": "Équilibrage de charge"
+      },
+      "AZ104-D-099": {
+        "stem": "Quel rôle intégré permet à la fois de gérer les ressources d’un groupe et d’y accorder l’accès ?",
+        "explanation": "Propriétaire donne un accès complet, y compris l’attribution de rôles. Contributeur ne permet pas d’attribuer de rôles. Les deux rôles d’administration des accès ne permettent pas de gérer les ressources elles-mêmes.",
+        "options": [
+          "Administrateur de l’accès utilisateur",
+          "Contributeur",
+          "Administrateur du contrôle d’accès en fonction du rôle",
+          "Propriétaire"
+        ],
+        "skillLabel": "Rôles intégrés"
+      },
+      "AZ104-D-100": {
+        "stem": "Les nouvelles machines virtuelles doivent se limiter à trois tailles approuvées. Quelle stratégie intégrée convient ?",
+        "explanation": "La définition des références SKU de taille autorisées accepte une liste de tailles et refuse les autres. La stratégie Emplacements autorisés limite les régions.",
+        "options": [
+          "Auditer les machines virtuelles sans disques managés",
+          "Références SKU de taille de machine virtuelle autorisées",
+          "Exiger une étiquette et sa valeur sur les ressources",
+          "Emplacements autorisés"
+        ],
+        "skillLabel": "Azure Policy"
+      },
+      "AZ104-D-101": {
+        "stem": "Les administrateurs veulent que leurs groupes d’actions existants signalent les échecs de sauvegarde. Que faut-il utiliser ?",
+        "explanation": "Azure Backup émet des alertes Azure Monitor intégrées que des règles de traitement des alertes peuvent diriger vers les groupes d’actions.",
+        "options": [
+          "Des résumés par courriel d’Azure Advisor",
+          "Les alertes Azure Monitor pour la sauvegarde",
+          "Le journal d’activité uniquement",
+          "Une règle de cycle de vie du stockage"
+        ],
+        "skillLabel": "Alertes de sauvegarde"
+      },
+      "AZ104-D-102": {
+        "stem": "Une clé de stockage a été publiée par erreur. Comment l’invalider sans interrompre les applications qui utilisent l’autre clé ?",
+        "explanation": "Régénérer la clé divulguée l’invalide aussitôt et laisse fonctionner les applications utilisant la seconde clé. Renouveler les deux interromprait toutes les applications qui les utilisent.",
+        "options": [
+          "Régénérer les deux clés",
+          "Supprimer le compte de stockage",
+          "Régénérer la clé exposée",
+          "Activer la suppression réversible"
+        ],
+        "skillLabel": "Clés d’accès"
+      },
+      "AZ104-D-103": {
+        "stem": "Un réseau virtuel utilise 10.20.0.0/16 et nécessite plus d’espace pour un nouveau sous-réseau. Que faire sans recréer le réseau ?",
+        "explanation": "On peut ajouter des plages d’adresses à un réseau virtuel existant et y créer des sous-réseaux. Il faut ensuite synchroniser les appairages.",
+        "options": [
+          "Ajouter une plage d’adresses",
+          "Réduire le TTL du DNS",
+          "Supprimer et recréer la passerelle",
+          "Changer de région"
+        ],
+        "skillLabel": "Réseaux virtuels"
+      },
+      "AZ104-D-104": {
+        "stem": "Chacune des affirmations suivantes sur la protection des données blob est-elle vraie ?",
+        "explanation": "La gestion des versions n’est pas prise en charge avec un espace de noms hiérarchique. La réplication d’objets est asynchrone. Les stratégies de cycle de vie ne peuvent pas réhydrater les objets archivés. Utilisez Copy Blob ou Set Blob Tier.",
+        "rows": [
+          "La gestion des versions des objets blob fonctionne sur les comptes à espace de noms hiérarchique.",
+          "La réplication d’objets copie les objets blob de façon asynchrone.",
+          "Une règle de cycle de vie peut réhydrater des objets blob archivés vers le niveau Hot."
+        ],
+        "columns": [
+          "Oui",
+          "Non"
+        ],
+        "skillLabel": "Gestion des versions"
+      },
+      "AZ104-D-105": {
+        "stem": "Combien d’emplacements de déploiement par application un plan App Service Premium autorise-t-il ? Saisissez uniquement le nombre.",
+        "explanation": "Les plans Premium permettent 20 emplacements de déploiement par application. Standard en autorise cinq.",
+        "skillLabel": "App Service"
+      },
+      "AZ104-D-106": {
+        "stem": "Il faut retirer des instances d’un groupe de machines virtuelles identiques à 20 h chaque jour du lundi au vendredi. Que faut-il ajouter ?",
+        "explanation": "Les profils de mise à l’échelle automatique peuvent suivre un calendrier récurrent avec leurs propres nombres d’instances. La protection empêche la suppression des instances sélectionnées.",
+        "options": [
+          "Un profil récurrent de mise à l’échelle automatique",
+          "Une taille d’instance supérieure",
+          "Un paramètre de protection des instances",
+          "Une stratégie de réduction du nombre d’instances"
+        ],
+        "skillLabel": "Groupes de machines virtuelles identiques"
+      },
+      "AZ104-D-107": {
+        "stem": "La racine de contoso.com doit pointer vers une IP publique Azure et suivre ses changements. Quel enregistrement convient ?",
+        "explanation": "Un jeu d’enregistrements d’alias référence une ressource Azure comme une IP publique et suit ses mises à jour. On ne peut pas placer un CNAME à la racine de la zone.",
+        "options": [
+          "Un jeu d’enregistrements d’alias",
+          "Un enregistrement CNAME à la racine",
+          "Un enregistrement PTR",
+          "Un enregistrement NS pour la racine"
+        ],
+        "skillLabel": "Azure DNS"
+      },
+      "AZ104-D-108": {
+        "stem": "Un Propriétaire ne peut pas supprimer une ressource créée par une application managée, même en l’absence de verrou. Pourquoi ?",
+        "explanation": "Les attributions de refus bloquent les actions indiquées même si un rôle les autorise. Azure les crée pour protéger notamment les ressources des applications managées.",
+        "options": [
+          "Une attribution de refus s’applique",
+          "Les étiquettes protègent la ressource",
+          "Les Propriétaires ne peuvent pas supprimer de ressources",
+          "Il lui faut aussi le rôle Contributeur"
+        ],
+        "skillLabel": "Interprétation des accès"
+      },
+      "AZ104-D-109": {
+        "stem": "Une stratégie Deny est attribuée et 20 ressources existantes enfreignent sa règle. Que leur arrive-t-il ?",
+        "explanation": "Deny agit sur les nouvelles demandes de création et de mise à jour. Les ressources existantes qui enfreignent la règle sont signalées comme non conformes et restent en l’état.",
+        "options": [
+          "Elles sont supprimées automatiquement",
+          "Elles sont signalées comme non conformes",
+          "Elles sont arrêtées",
+          "Elles sont déplacées"
+        ],
+        "skillLabel": "Azure Policy"
+      },
+      "AZ104-D-110": {
+        "stem": "Il n’est plus possible de créer de nouveaux journaux de flux NSG. Que faut-il utiliser pour journaliser les flux de trafic ?",
+        "explanation": "La création de journaux de flux NSG est impossible depuis le 30 juin 2025. Leur retrait est prévu le 30 septembre 2027. Les journaux de flux de réseau virtuel les remplacent.",
+        "options": [
+          "La capture continue de paquets",
+          "Les journaux de flux de réseau virtuel",
+          "La résolution des problèmes de connexion",
+          "Journal d’activité"
+        ],
+        "skillLabel": "Network Watcher"
+      }
+    },
+    "stimuli": {}
+  },
+  "copy": {
+    "name": "Examen blanc Microsoft Azure Administrator (AZ-104)",
+    "shortName": "AZ-104",
+    "fullName": "Microsoft Azure Administrator",
+    "tagline": "50 questions en 100 minutes avec des choix simples ou multiples, des nombres à saisir, des grilles et des étapes à ordonner.",
+    "domainLabels": {
+      "az104Identity": "Utilisateurs, groupes et rôles",
+      "az104Governance": "Gouvernance et coûts",
+      "az104StorageAccess": "Accès au stockage",
+      "az104StorageData": "Fichiers et objets blob",
+      "az104Deploy": "Modèles et App Service",
+      "az104Vms": "Machines virtuelles",
+      "az104Vnet": "Réseaux virtuels",
+      "az104NetSecure": "Sécurité réseau et équilibrage",
+      "az104Monitor": "Supervision et sauvegarde"
+    },
+    "goalNotes": {
+      "70": "En dessous de la marge de sécurité",
+      "75": "Proche du seuil de réussite estimé",
+      "80": "Bonne marge de sécurité visée",
+      "85": "Marge confortable",
+      "90": "Niveau supérieur"
+    },
+    "testLength": "1 h 40",
+    "copy": {
+      "heroSubs": [
+        "Travaillez chaque compétence puis passez un examen complet.",
+        "Maîtrisez d'abord chaque série d'exercices.",
+        "Passez l'examen blanc 1 pour connaître votre score.",
+        "Atteignez votre objectif aux deux examens blancs.",
+        "Objectif atteint aux deux examens blancs."
+      ],
+      "sourceLine": "Pondération selon les compétences évaluées dans l’examen AZ-104 au 17 avril 2026. Les travaux pratiques et les études de cas ne sont pas simulés. Tigertest n’est pas affilié à Microsoft.",
+      "scoreNote": "Tigertest affiche le pourcentage de bonnes réponses. Microsoft utilise une échelle de 1 à 1 000 et exige 700 points, sans équivalence fixe en pourcentage. Visez 80 % ici."
+    },
+    "compositeName": "Pourcentage de bonnes réponses",
+    "sections": [
+      {
+        "name": "Microsoft Azure Administrator",
+        "shortName": "AZ-104",
+        "directions": "Vous avez 100 minutes pour répondre à 50 questions sur les 5 domaines de l’examen AZ-104. Pour les réponses multiples, le nombre de choix est précisé. Vous pouvez marquer une question et y revenir."
+      }
+    ],
+    "drills": [
+      {
+        "name": "Utilisateurs, groupes et rôles",
+        "blurb": "Utilisateurs et groupes Entra, appartenance dynamique, licences, invités, SSPR, rôles Azure intégrés et personnalisés, étendues et accès hérités."
+      },
+      {
+        "name": "Gouvernance et coûts",
+        "blurb": "Effets, initiatives et corrections Azure Policy, verrous, étiquettes, groupes de ressources, abonnements, groupes d’administration, budgets et Advisor."
+      },
+      {
+        "name": "Accès au stockage",
+        "blurb": "Pare-feu et règles de réseau virtuel, types de SAS, stratégies d’accès stockées, clés d’accès et authentification par identité pour Azure Files."
+      },
+      {
+        "name": "Fichiers et objets blob",
+        "blurb": "Redondance, réplication d’objets, chiffrement, AzCopy, niveaux d’accès, cycle de vie, versions, instantanés et suppression réversible."
+      },
+      {
+        "name": "Modèles et App Service",
+        "blurb": "Modèles ARM et Bicep, Container Registry, Container Instances, Container Apps, plans App Service, emplacements, mise à l’échelle, TLS et réseau."
+      },
+      {
+        "name": "Machines virtuelles",
+        "blurb": "Groupes à haute disponibilité et zones de disponibilité, tailles et disques, Azure Disk Encryption, chiffrement sur l’hôte, déplacements et groupes de machines virtuelles identiques."
+      },
+      {
+        "name": "Réseaux virtuels",
+        "blurb": "Sous-réseaux et adresses réservées, appairage et transit par passerelle, IP publiques, routes définies par l’utilisateur et dépannage de la connectivité."
+      },
+      {
+        "name": "Sécurité réseau et équilibrage",
+        "blurb": "Règles NSG et règles effectives, groupes de sécurité d’application, Bastion, DNS et équilibrage de charge."
+      },
+      {
+        "name": "Supervision et sauvegarde",
+        "blurb": "Azure Monitor, métriques et journaux, alertes, Network Watcher, coffres, sauvegarde, restauration et Site Recovery."
+      }
+    ],
+    "tests": [
+      {
+        "name": "Examen blanc 1"
+      },
+      {
+        "name": "Examen blanc 2"
+      }
+    ],
+    "benefits": [
+      "Examen blanc AZ-104 nº 2, dont les questions restent réservées à cet examen",
+      "Exercices · Modèles et App Service",
+      "Exercices · Machines virtuelles",
+      "Exercices · Réseaux virtuels",
+      "Exercices · Sécurité réseau et équilibrage",
+      "Exercices · Supervision et sauvegarde",
+      "Séries et tests suivants de tous les autres examens Tigertest",
+      "Paiement unique, sans abonnement"
+    ]
+  }
+}

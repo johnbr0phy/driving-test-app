@@ -1,0 +1,54 @@
+{
+  "landingPath": "/fr/examen-blanc-erci",
+  "name": "Examen blanc de l’ERCI en français",
+  "shortName": "OCRI · ERCI",
+  "examLabel": "ERCI",
+  "fullName": "Examen réglementaire canadien sur les investissements (ERCI) de l’OCRI",
+  "trainingSets": {
+    "1": {
+      "name": "Réglementation et nouveaux clients",
+      "weightLabel": "10 questions sur 50"
+    },
+    "2": {
+      "name": "Service aux clients et plaintes",
+      "weightLabel": "11 questions sur 50"
+    },
+    "3": {
+      "name": "Analyse des marchés et négociation",
+      "weightLabel": "10 questions sur 50"
+    },
+    "4": {
+      "name": "Titres et fonds",
+      "weightLabel": "9 questions sur 50"
+    },
+    "5": {
+      "name": "Dérivés et éthique",
+      "weightLabel": "10 questions sur 50"
+    }
+  },
+  "categoryLabels": {
+    "cireRegulation": "Cadre réglementaire",
+    "cireProspects": "Relations avec les clients potentiels",
+    "cireClientScope": "Portée de la relation avec le client",
+    "cireComplaints": "Traitement des plaintes",
+    "cireAnalysis": "Analyse des marchés et des sociétés",
+    "cireTrading": "Intégrité du marché, exécution et règlement",
+    "cireProducts": "Titres, produits gérés et fonds communs de placement",
+    "cireDerivatives": "Dérivés",
+    "cireEthics": "Conflits d’intérêts et éthique"
+  },
+  "copy": {
+    "guestPrompt": "pour enregistrer votre progression et revoir vos erreurs",
+    "trainingHeading": "Révision par thème",
+    "trainingSub": "Choisissez une série et lisez l’explication après chaque réponse.",
+    "testsHeading": "Quatre examens blancs de 50 questions",
+    "heroSubs": [
+      "Choisissez un thème et repérez la règle qui départage les réponses.",
+      "Chaque examen blanc compte 50 questions. L’examen de l’OCRI en compte 110.",
+      "Distinguez les obligations du courtier de celles du représentant avant de répondre.",
+      "Relisez les explications et notez le point de départ de chaque délai.",
+      "Comparez vos résultats par thème. L’OCRI ne publie pas de seuil de réussite fixe."
+    ],
+    "sourceLine": "Questions originales fondées sur le programme de l’ERCI. Les scores sont bruts. Tigertest est indépendant de l’OCRI."
+  }
+}

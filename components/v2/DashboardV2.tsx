@@ -27,7 +27,7 @@ import { v2Languages } from "@/lib/v2/languages";
 import { useAuth } from "@/contexts/AuthContext";
 import { CheckoutRetry } from "@/components/CheckoutRetry";
 import { GuestSaveCard, v2GuestAnswered } from "@/components/GuestSaveCard";
-import { ProgressBanner } from "@/components/dashboard/ProgressBanner";
+import { ProgressBanner, type StepAction } from "@/components/dashboard/ProgressBanner";
 import { ProgressCard, Collapse } from "@/components/dashboard/ProgressCard";
 import { useWalletPreload } from "@/hooks/useWalletPreload";
 import { getTigerAsset } from "@/lib/tigerAssets";
@@ -123,6 +123,25 @@ export function DashboardV2({ exam }: { exam: ExamV2Config }) {
   );
   const justStarted = first === 1 && !completedPractice && guestAnswered === 1;
   const anyProgress = drillSteps.some((s) => s.started) || testSteps.some((s) => s.attempts.length > 0 || s.session);
+  const startHere = justStarted || !anyProgress;
+  const phoneAction = (step: PhoneStep): StepAction => {
+    const { def, locked } = step.drill;
+    const title = step.kind === "basics" ? ui.basicsStepTitle(def.name) : def.name;
+    if (locked) return { title, onClick: () => paywall.open(`drill_${def.key}`, ui.drillItemLabel(def.name)) };
+    if (step.kind === "exam") return { title, href: routes.drillQuestions(def.key) };
+    // The first Times Tables step opens its walkthrough directly.
+    const firstSkill = basicsFor(def)[0];
+    return { title, href: exam.id === "timestables" && step === phoneSteps[0] && startHere && firstSkill
+      ? routes.basics(def.key, firstSkill.id) : routes.drill(def.key) };
+  };
+  const testAction = ({ def, locked }: (typeof testSteps)[number]): StepAction => {
+    const title = `🎯 ${def.name}`;
+    return locked
+      ? { title, onClick: () => paywall.open(`test_${def.number}`, def.name) }
+      : { title, href: routes.test(def.number) };
+  };
+  const nextPhone = phoneSteps.find((step) => !step.complete);
+  const nextTest = testSteps.find((step) => !step.complete);
 
   // The row a celebration returned to. Only that row shows a focus ring, so a
   // plain tap on a row (which focuses its tabIndex=-1 wrapper) draws nothing.
@@ -184,12 +203,15 @@ export function DashboardV2({ exam }: { exam: ExamV2Config }) {
           {!hydrated ? (
             <div className="h-28" />
           ) : (
-            /* Hero: tiger, one line and the step bar */
+            /* Count each drill once, even when it also has a Basics row. */
             <div className="rounded-xl bg-white dark:bg-gray-900 border border-gray-100 dark:border-gray-800 p-4 mb-6">
               <ProgressBanner
                 done={doneSteps}
                 total={totalSteps}
                 lang={language}
+                welcome={startHere}
+                questions={ui.testShapeQuestions(drillSteps.reduce((sum, d) => sum + d.total, 0))}
+                next={nextPhone ? phoneAction(nextPhone) : nextTest && testAction(nextTest)}
                 tiger={(expression) => getTigerAsset(exam.id, expression)}
                 tigerAlt={ui.tigerAlt}
               />
@@ -209,7 +231,7 @@ export function DashboardV2({ exam }: { exam: ExamV2Config }) {
             {phoneSteps.map((step, index) => {
               const s = step.drill;
               const section = getSectionV2(exam, s.def.section);
-              const isStartHere = index === 0 && (justStarted || !anyProgress);
+              const isStartHere = index === 0 && startHere;
               // Section labels only help when the drills span more than one section.
               const newSection =
                 exam.sections.length > 1 && (index === 0 || phoneSteps[index - 1].drill.def.section !== s.def.section);
@@ -230,14 +252,6 @@ export function DashboardV2({ exam }: { exam: ExamV2Config }) {
                 : gated
                   ? ui.drillSubtitleLocked(s.total)
                   : ui.drillSubtitle(s.mastered, s.total);
-              // The first Times Tables step opens its walkthrough directly.
-              // Other Basics steps open the skill list.
-              const firstSkill = basicsFor(s.def)[0];
-              const href = basics
-                ? exam.id === "timestables" && isStartHere && firstSkill
-                  ? routes.basics(s.def.key, firstSkill.id)
-                  : routes.drill(s.def.key)
-                : routes.drillQuestions(s.def.key);
               return (
                 <div key={`${s.def.key}-${step.kind}`}>
                   {/* The section name sits outside the row, so the "you came
@@ -253,15 +267,13 @@ export function DashboardV2({ exam }: { exam: ExamV2Config }) {
                   className={`progress-row rounded-xl scroll-mt-6 focus:outline-none ${returnedTo === `${basics ? "basics" : "drill"}:${s.def.key}` ? `focus:ring-2 ${step.complete ? "focus:ring-green-500" : "focus:ring-brand"} focus:ring-offset-4 dark:focus:ring-offset-gray-950` : ""}`}
                 >
                   <ProgressCard
-                    title={basics ? ui.basicsStepTitle(s.def.name) : s.def.name}
+                    {...phoneAction(step)}
                     subtitle={subtitle}
                     completed={step.complete}
                     stepNumber={first + index + 1}
                     stamp={stamp}
                     isPremiumLocked={gated}
                     unlockRef={unlockRef}
-                    href={gated ? undefined : href}
-                    onClick={gated ? () => paywall.open(`drill_${s.def.key}`, ui.drillItemLabel(s.def.name)) : undefined}
                   />
                 </div>
                 </div>
@@ -277,6 +289,7 @@ export function DashboardV2({ exam }: { exam: ExamV2Config }) {
             {testSteps.map((s, index) => {
               const hasAttempts = s.attempts.length > 0;
               const isExpanded = expandedTest === s.def.number;
+              const action = testAction(s);
               const def = s.session ? sessionStagesOf(exam, s.session.length)[s.session.stage] : undefined;
 
               const adaptive = exam.sections.some((x) => x.modules.some((m) => m.adaptive));
@@ -301,17 +314,17 @@ export function DashboardV2({ exam }: { exam: ExamV2Config }) {
               return (
                 <div key={s.def.number} id={`progress-test:${s.def.number}`} tabIndex={-1} aria-label={ui.rowLabel(s.def.name, subtitle)} onBlur={() => setReturnedTo(null)} className={`progress-row rounded-xl scroll-mt-6 focus:outline-none ${returnedTo === `test:${s.def.number}` ? "focus:ring-2 focus:ring-green-500 focus:ring-offset-4 dark:focus:ring-offset-gray-950" : ""}`}>
                   <ProgressCard
-                    title={`🎯 ${s.def.name}`}
+                    title={action.title}
                     subtitle={subtitle}
                     completed={s.complete}
                     stepNumber={first + phoneSteps.length + index + 1}
                     stamp={stamp}
                     isPremiumLocked={s.locked}
                     unlockRef={unlockRef}
-                    href={hasAttempts || s.locked ? undefined : routes.test(s.def.number)}
+                    href={hasAttempts ? undefined : action.href}
                     onClick={
                       s.locked
-                        ? () => paywall.open(`test_${s.def.number}`, s.def.name)
+                        ? action.onClick
                         : hasAttempts
                           ? () => setExpandedTest(isExpanded ? null : s.def.number)
                           : undefined

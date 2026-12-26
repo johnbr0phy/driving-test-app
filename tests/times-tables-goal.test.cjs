@@ -164,6 +164,8 @@ test('new and returning Times Tables learners skip the score picker and cannot e
     assert.equal(cards[0].stamp.label, 'Start here');
     assert.equal(cards[0].href, routes.basics(firstDrill.key, firstSkill.id));
     assert.equal(cards[0].href, '/times-tables/practice/1?skill=ttGroupsOf');
+    assert.match(html, /Welcome!/);
+    assert.ok(html.match(/<a [^>]*aria-label="Continue · [^>]+>/)[0].includes(`href="${cards[0].href}"`));
     assert.equal(cards[0].isPremiumLocked, false);
     assert.equal(celebration.allComplete, false);
     assert.equal(heroTiger(), getTigerAsset(TIMESTABLES.id, 4));
@@ -181,6 +183,8 @@ test('returning Times Tables progress stays visible with an obsolete saved targe
   assert.equal(cards[0].completed, true);
   assert.equal(cards[0].stamp.label, 'Complete!');
   assert.equal(cards[0].href, v2Routes(TIMESTABLES).drill(TIMESTABLES.drills[0].key));
+  assert.doesNotMatch(html, /Welcome!/);
+  assert.ok(html.match(/<a [^>]*aria-label="Continue · [^>]+>/)[0].includes(`href="${cards[1].href}"`));
 });
 
 test('a restored account opener renders its green step without a browser reference', () => {
@@ -314,6 +318,8 @@ test('test stamps, step counter, tiger and Super Amazing count finished checks o
     assert.equal(celebration.dashboardKey, 'v2:timestables');
     assert.equal(celebration.totalSteps, 16);
     assert.equal(celebration.allComplete, done === 16);
+    if (done === 16) assert.doesNotMatch(html, /aria-label="Continue · /);
+    else assert.ok(html.match(/<a [^>]*aria-label="Continue · [^>]+>/)[0].includes(`href="${testCards()[index + 1].href}"`));
     assert.equal(heroTiger(), getTigerAsset(TIMESTABLES.id, done === 16 ? 1 : 2));
   }
 });

@@ -82,6 +82,19 @@ test('the bar draws one segment per step, green when done, and is named by the l
   }
 });
 
+test('the banner keeps its progress semantics alongside a link, a lock, or no next step', () => {
+  const questions = '200 questions';
+  const fresh = render(1, 10, { questions, welcome: true, next: { title: 'Breast, Heart & Chest', href: '/abr-core/practice/1' } });
+  assert.match(fresh, /Welcome![\s\S]*200 questions/);
+  assert.match(fresh, /aria-valuenow="1"/);
+  assert.match(fresh, /<a [^>]*aria-label="Continue · Breast, Heart &amp; Chest"[^>]*href="\/abr-core\/practice\/1"/);
+  const locked = render(4, 10, { questions, next: { title: 'Test 2', onClick() {} } });
+  assert.match(locked, /200 questions/);
+  assert.match(locked, /<button type="button" aria-label="Continue · Test 2"/);
+  assert.doesNotMatch(locked, /Welcome!|<a /);
+  assert.doesNotMatch(render(10, 10, { questions }), /<button|<a /);
+});
+
 test('a quiz keeps its title as the only heading, with the line under it', () => {
   const html = render(1, 4, { title: 'Chapter 3' });
   assert.match(html, /<h1[^>]*>Chapter 3<\/h1><p id="[^"]+"[^>]*>First one&#x27;s green! 3 to go<\/p>/);

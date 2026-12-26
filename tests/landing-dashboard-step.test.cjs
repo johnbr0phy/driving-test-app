@@ -43,9 +43,9 @@ test("the completed first card describes an answer without claiming it was corre
   assert.match(html, /bg-green-500/);
   assert.match(html, />1</);
   assert.match(html, /Answer your first question/);
-  assert.match(html, /1\/1 answered · Free/);
+  assert.match(html, /1\/1 answered</);
   assert.match(html, />done</i);
-  assert.doesNotMatch(html, /passed|correct|premium|<button|<a /i);
+  assert.doesNotMatch(html, /passed|correct|free|premium|<button|<a /i);
 });
 
 test("the save card shows on a question-first arrival too, on both dashboards", () => {

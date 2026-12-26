@@ -23,7 +23,7 @@ import { auth } from "@/lib/firebase";
 import { states } from "@/data/states";
 import { AttemptChart, sessionsToAttemptPoints } from "@/components/AttemptChart";
 import { computeMissSummary, isDrillFree, testMissNote } from "@/lib/missedQuestions";
-import { ProgressBanner } from "@/components/dashboard/ProgressBanner";
+import { ProgressBanner, type StepAction } from "@/components/dashboard/ProgressBanner";
 import { ProgressCard, Collapse } from "@/components/dashboard/ProgressCard";
 import { useWalletPreload } from "@/hooks/useWalletPreload";
 import { DmvStatePrompt, DmvStateLine, useSuggestedState } from "@/components/dashboard/DmvStatePicker";
@@ -130,6 +130,10 @@ function DashboardContent() {
   }, [needsState, geoState.state, setSelectedState]);
   const showPicker = needsState && geoState.done && !geoState.state;
   const stepsLocked = noState && (!needsState || geoState.done) && !geoState.state;
+  const nudgeState = () => {
+    setStateNudge((n) => n + 1);
+    window.gtag?.("event", "state_picker_nudge");
+  };
   const walletRef = useWalletPreload("dmv");
   const unlockRef = hydrated && selectedState ? walletRef : undefined;
 
@@ -226,11 +230,6 @@ function DashboardContent() {
   }, [hydrated, authLoading, user, firestoreLoaded, isPremium]);
 
   // Compute completion states
-  const trainingSetComplete = (id: number) => {
-    if (!hydrated) return false;
-    return getTrainingSetProgress(id).complete;
-  };
-
   const testComplete = (testNumber: number) => {
     if (!hydrated) return false;
     const stats = getTestAttemptStats(testNumber);
@@ -274,14 +273,31 @@ function DashboardContent() {
     window.history.replaceState(window.history.state, "", `${url.pathname}${url.search}${url.hash}`);
   }, [hydrated, authLoading, user, firestoreLoaded, selectedState, trainingSets, completedTests, getTrainingSetProgress, getTestAttemptStats]);
 
-  // Count completed steps (training sets + practice tests)
-  const completedSteps = [
-    ...[1, 2, 3, 4].map(trainingSetComplete),
-    ...[1, 2, 3, 4].map(testComplete),
-  ].filter(Boolean).length;
-
-  const totalSteps = 8;
+  const pairs = DMV_ROUTES.dashboardTestIds.map((id) => ({
+    id,
+    trainingProgress: hydrated ? getTrainingSetProgress(id) : { correct: 0, total: 50, complete: false },
+    trainingLocked: hydrated ? !isTrainingSetUnlocked(id) : isDmvPremiumStep(id),
+    testCompleted: testComplete(id),
+    testLocked: hydrated ? !isTestUnlocked(id) : isDmvPremiumStep(id),
+  }));
+  const completedSteps = pairs.reduce((sum, p) => sum + Number(p.trainingProgress.complete) + Number(p.testCompleted), 0);
+  const totalSteps = pairs.length * 2;
   const allComplete = completedSteps === totalSteps;
+  const unlockTraining = (id: number) => handlePremiumClick("training_set_4", `set_${id}`, `Training Set ${id}`);
+  const unlockTest = (id: number) => handlePremiumClick("practice_test_4", `test_${id}`, `Practice Test ${id}`);
+  const nextStep = (): StepAction | undefined => {
+    if (!hydrated || authLoading || (user && !firestoreLoaded)) return;
+    if (stepsLocked) return { title: t("onboarding.chooseState"), onClick: nudgeState };
+    const pair = pairs.find((p) => !p.trainingProgress.complete || !p.testCompleted);
+    if (!pair) return;
+    const { id, trainingProgress, trainingLocked, testLocked } = pair;
+    if (!trainingProgress.complete) {
+      const title = t(`trainingSets.${id}`);
+      return trainingLocked ? { title, onClick: () => unlockTraining(id) } : { title, href: DMV_ROUTES.training(id) };
+    }
+    const title = t(`practiceTests.${id}`);
+    return testLocked ? { title, onClick: () => unlockTest(id) } : { title, href: DMV_ROUTES.test(id) };
+  };
 
   return (
     <div className="flex-1 bg-gray-50 dark:bg-gray-950">
@@ -378,6 +394,9 @@ function DashboardContent() {
             done={completedSteps}
             total={totalSteps}
             lang={language}
+            questions={examUi(language).questionsCount(pairs.reduce((sum, p) => sum + p.trainingProgress.total, 0))}
+            welcome={!completedSteps && !pairs.some((p) => p.trainingProgress.correct || isTestInProgress(p.id))}
+            next={nextStep()}
             tiger={(expression) => getTigerAsset("dmv", expression)}
             tigerAlt="Tiger mascot"
           />
@@ -399,8 +418,7 @@ function DashboardContent() {
               ? (e) => {
                   e.preventDefault();
                   e.stopPropagation();
-                  setStateNudge((n) => n + 1);
-                  window.gtag?.("event", "state_picker_nudge");
+                  nudgeState();
                 }
               : undefined
           }
@@ -408,13 +426,10 @@ function DashboardContent() {
           {/* inert, not aria-hidden: the steps leave the tab order and the
               accessibility tree, while a tap still reaches the nudge above. */}
           <div className="space-y-2" inert={stepsLocked || undefined}>
-          {[1, 2, 3, 4].map((id) => {
-            const trainingProgress = hydrated ? getTrainingSetProgress(id) : { correct: 0, total: 50, complete: false };
+          {pairs.map(({ id, trainingProgress, trainingLocked, testCompleted, testLocked }) => {
             const trainingComplete = trainingProgress.complete;
-            const trainingLocked = hydrated ? !isTrainingSetUnlocked(id) : isDmvPremiumStep(id);
             const isStartHere = id === 1 && !trainingComplete && trainingProgress.correct === 0;
 
-            const testCompleted = testComplete(id);
             const bestPct = getTestBestPercent(id);
             const bestRaw = hydrated ? getTestAttemptStats(id)?.bestScore ?? null : null;
             const inProgress = isTestInProgress(id);
@@ -424,7 +439,6 @@ function DashboardContent() {
             // A session with zero answers (opened the test and backed out)
             // shouldn't present as "in progress"
             const activelyInProgress = inProgress && answeredCount > 0;
-            const testLocked = hydrated ? !isTestUnlocked(id) : isDmvPremiumStep(id);
             // Drilling tests 1 and 2 is free — only the premium-only tests
             // put their miss drill behind the paywall.
             const drillLocked = !isPremium && !isDrillFree(id);
@@ -485,7 +499,7 @@ function DashboardContent() {
                   <ProgressCard
                     key={`training-${id}`}
                     title={t(`trainingSets.${id}`)}
-                    subtitle={`${trainingLocked ? 0 : trainingProgress.correct}/${trainingProgress.total}`}
+                    subtitle={t("results.chipCorrect").replace("{{score}}", String(trainingLocked ? 0 : trainingProgress.correct)).replace("{{total}}", String(trainingProgress.total))}
                     completed={trainingComplete}
                     stepNumber={(id - 1) * 2 + 1}
                     stamp={
@@ -499,12 +513,8 @@ function DashboardContent() {
                     }
                     isPremiumLocked={trainingLocked}
                     unlockRef={unlockRef}
-                    href={trainingLocked ? undefined : `/practice/${id}`}
-                    onClick={
-                      trainingLocked
-                        ? () => handlePremiumClick("training_set_4", `set_${id}`, `Training Set ${id}`)
-                        : undefined
-                    }
+                    href={trainingLocked ? undefined : DMV_ROUTES.training(id)}
+                    onClick={trainingLocked ? () => unlockTraining(id) : undefined}
                   />
                 </div>
 
@@ -523,10 +533,10 @@ function DashboardContent() {
                     stamp={testStamp}
                     isPremiumLocked={testLocked}
                     unlockRef={unlockRef}
-                    href={testLocked || hasAttempts ? undefined : `/test/${id}`}
+                    href={testLocked || hasAttempts ? undefined : DMV_ROUTES.test(id)}
                     onClick={
                       testLocked
-                        ? () => handlePremiumClick("practice_test_4", `test_${id}`, `Practice Test ${id}`)
+                        ? () => unlockTest(id)
                         : hasAttempts
                           ? () => setExpandedTest(isExpanded ? null : id)
                           : undefined

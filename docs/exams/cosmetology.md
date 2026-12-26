@@ -83,3 +83,7 @@ The [California board](https://www.barbercosmo.ca.gov/applicants/national.shtml)
 [Nevada written exam language options](https://www.pearsonvue.com/content/dam/VUE/vue/en/documents/publications/202900.pdf#page=9) include Korean. The 200-question Korean state bank uses the same state IDs, forms, scoring and access. Its landing at `/ko/moui-gosa/cosmetology-nv` uses guest samples and is held from search.
 
 [Arkansas written exam language options](https://provexam.com/test-information/arkansas-board-of-cosmetology/bulletin.pdf#page=5) include Korean. The 200-question Korean state bank uses the same state IDs, forms, scoring and access. Its landing at `/ko/moui-gosa/cosmetology-ar` uses guest samples and is held from search.
+
+## Simplified Chinese practice
+
+Written exam language references include [Texas TDLR](https://www.tdlr.texas.gov/news/2022/05/03/tdlr-class-a-barber-cosmetology-operator-esthetician-and-manicurist-exams-now-available-in-korean-and-simplified-chinese/). The Texas bank retains its 200 English IDs, grading and guest access. The matching noindex page at `/zh/moni-kaoshi/cosmetology-<state>` uses guest questions for the opener and Quiz markup.

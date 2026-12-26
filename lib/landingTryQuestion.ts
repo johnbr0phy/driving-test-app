@@ -246,7 +246,7 @@ export function pickLandingTryQuestion(dashboardHref: string, lang?: TestLanguag
   const practice = routes.training(setNumber, part);
   // A learner can open the sample link in a new tab before the dashboard
   // saves the language. Keep a split training set's part parameter intact.
-  const korean = language === "ko" && base.translations?.ko;
+  const carryLanguage = (language === "ko" || language === "zh") && base.translations?.[language];
   return {
     examId: base.id,
     setId: examSetId(base, setNumber),
@@ -257,6 +257,6 @@ export function pickLandingTryQuestion(dashboardHref: string, lang?: TestLanguag
     correctIndex: order.indexOf(key),
     optionOrder: order.map((i) => LETTERS[i]).join(""),
     explanation: q.explanation,
-    practiceHref: korean ? practice + (practice.includes("?") ? "&" : "?") + "lang=ko" : practice,
+    practiceHref: carryLanguage ? practice + (practice.includes("?") ? "&" : "?") + "lang=" + language : practice,
   };
 }

@@ -67,3 +67,7 @@ All three states use the PSI national outline: 75 scored plus 10 unscored questi
 [Nevada written exam language options](https://www.pearsonvue.com/content/dam/VUE/vue/en/documents/publications/202900.pdf#page=9) include Korean. The 200-question Korean state bank uses the same state IDs, forms, scoring and access. Its landing at `/ko/moui-gosa/esthetician-nv` uses guest samples and is held from search.
 
 [Arkansas written exam language options](https://provexam.com/test-information/arkansas-board-of-cosmetology/bulletin.pdf#page=5) include Korean. The 200-question Korean state bank uses the same state IDs, forms, scoring and access. Its landing at `/ko/moui-gosa/esthetician-ar` uses guest samples and is held from search.
+
+## Simplified Chinese practice
+
+Written exam language references include [California board](https://www.barbercosmo.ca.gov/applicants/national.shtml), [Texas TDLR](https://www.tdlr.texas.gov/news/2022/05/03/tdlr-class-a-barber-cosmetology-operator-esthetician-and-manicurist-exams-now-available-in-korean-and-simplified-chinese/), [Michigan PSI](https://test-takers.psiexams.com/api/content/bulletin/642), [Pennsylvania Pearson VUE](https://www.pearsonvue.com/content/dam/VUE/vue/en/documents/clients/pa-cosmetology-and-barber/203900.pdf#page=11). Each of the 4 state banks retains its 200 English IDs, grading and guest access. The matching noindex page at `/zh/moni-kaoshi/esthetician-<state>` uses guest questions for the opener and Quiz markup.

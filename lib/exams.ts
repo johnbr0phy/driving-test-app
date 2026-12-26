@@ -48,6 +48,16 @@ import stateSpanishIds from "./stateSpanishIds.json";
 import { stateLabelEs, stateSpanishTranslation } from "./stateSpanish";
 import { withoutHiddenSpanish } from "./hiddenSpanish";
 import type { Language, TestLanguage } from "@/i18n";
+import nailtechcaZh from "./examTranslations/nailtech-ca.zh.json";
+import nailtechtxZh from "./examTranslations/nailtech-tx.zh.json";
+import nailtechmiZh from "./examTranslations/nailtech-mi.zh.json";
+import nailtechpaZh from "./examTranslations/nailtech-pa.zh.json";
+import nailtechnvZh from "./examTranslations/nailtech-nv.zh.json";
+import estheticiancaZh from "./examTranslations/esthetician-ca.zh.json";
+import estheticiantxZh from "./examTranslations/esthetician-tx.zh.json";
+import estheticianmiZh from "./examTranslations/esthetician-mi.zh.json";
+import estheticianpaZh from "./examTranslations/esthetician-pa.zh.json";
+import cosmetologytxZh from "./examTranslations/cosmetology-tx.zh.json";
 import nscacptZh from "./examTranslations/nscacpt.zh.json";
 import imacma1Zh from "./examTranslations/imacma1.zh.json";
 import camsZh from "./examTranslations/cams.zh.json";
@@ -46130,6 +46140,19 @@ export function stateTemplateOf(familyId: string): { stateOnly: boolean; slugBas
 
 // scripts/build-state-bank-modules.ts emits these IDs only for complete banks.
 const spanishStates = new Set<string>(stateSpanishIds);
+const chineseStates: Partial<Record<string, ExamTranslation>> = {
+  "cosmetology-tx": examTranslation(cosmetologytxZh),
+  "esthetician-pa": examTranslation(estheticianpaZh),
+  "esthetician-mi": examTranslation(estheticianmiZh),
+  "esthetician-tx": examTranslation(estheticiantxZh),
+  "esthetician-ca": examTranslation(estheticiancaZh),
+  "nailtech-nv": examTranslation(nailtechnvZh),
+  "nailtech-pa": examTranslation(nailtechpaZh),
+  "nailtech-mi": examTranslation(nailtechmiZh),
+  "nailtech-tx": examTranslation(nailtechtxZh),
+  "nailtech-ca": examTranslation(nailtechcaZh),
+};
+
 const koreanStates: Partial<Record<string, ExamTranslation>> = {
   "esthetician-ar": examTranslation(estheticianarKo),
   "nailtech-ar": examTranslation(nailtecharKo),
@@ -46171,6 +46194,11 @@ export function stateVariantFromSpec(familyId: string, spec: StateVariantSpec | 
   if (korean) {
     exam.translations = { ...exam.translations, ko: korean };
     exam.review = { ...exam.review, ko: "machine" };
+  }
+  const chinese = chineseStates[exam.id];
+  if (chinese) {
+    exam.translations = { ...exam.translations, zh: chinese };
+    exam.review = { ...exam.review, zh: "machine" };
   }
   return exam;
 }

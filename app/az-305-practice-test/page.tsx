@@ -17,7 +17,7 @@ import { examLandingAlternates, examOffers } from "@/lib/examSeo";
 const siteUrl = SITE_URL;
 const path = "/az-305-practice-test";
 
-const title = "Free AZ-305 Practice Test 2026 - Azure Solutions Architect Expert Prep";
+const title = "Free AZ-305 Practice Test 2027 - Azure Solutions Architect Expert Prep";
 const metaDescription =
   "AZ-305 Azure Solutions Architect practice: 200 original design questions on identity, governance, storage, backup, high availability, compute and networks. Start free.";
 const description =
@@ -27,7 +27,7 @@ export const metadata: Metadata = {
   title,
   description: metaDescription,
   keywords:
-    "AZ-305 practice test, AZ-305 practice exam, Azure Solutions Architect Expert practice questions, Designing Microsoft Azure Infrastructure Solutions exam, AZ-305 exam questions 2026, Azure architect certification, Azure solutions architect exam prep",
+    "AZ-305 practice test, AZ-305 practice exam, Azure Solutions Architect Expert practice questions, Designing Microsoft Azure Infrastructure Solutions exam, AZ-305 exam questions 2027, Azure architect certification, Azure solutions architect exam prep",
   alternates: {
     canonical: `${siteUrl}${path}`,
     languages: examLandingAlternates("az305"),
@@ -145,7 +145,7 @@ export default function Az305LandingPage() {
         <div className="absolute inset-0 bg-gradient-to-b from-brand-light to-white dark:to-transparent pointer-events-none" />
         <div className="relative max-w-4xl mx-auto px-6 pt-16 pb-20 md:pt-24 md:pb-28 text-center">
           <h1 className="text-4xl md:text-5xl lg:text-6xl font-bold text-gray-900 dark:text-gray-50 mb-6 tracking-tight">
-            Free AZ-305 Practice Test 2026
+            Free AZ-305 Practice Test 2027
           </h1>
           <ExamLandingHero
             dashboardHref="/az-305/dashboard"

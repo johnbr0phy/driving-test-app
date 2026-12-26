@@ -17,7 +17,7 @@ import { examOffers } from "@/lib/examSeo";
 
 const siteUrl = SITE_URL;
 
-const title = "Free HiSET Practice Test 2026 - All Five Subtests";
+const title = "Free HiSET Practice Test 2027 - All Five Subtests";
 const metaDescription =
   "Free HiSET practice test covering all five subtests: Reading, Writing, Math, Science and Social Studies, timed at the real pace, with an estimated 1 to 20 score for each.";
 const description =
@@ -27,7 +27,7 @@ export const metadata: Metadata = {
   title,
   description: metaDescription,
   keywords:
-    "HiSET practice test, free HiSET practice test, HiSET test 2026, HiSET math practice test, HiSET reading practice, HiSET writing practice test, HiSET science practice test, HiSET social studies practice test, high school equivalency practice test, adult education HiSET prep",
+    "HiSET practice test, free HiSET practice test, HiSET test 2027, HiSET math practice test, HiSET reading practice, HiSET writing practice test, HiSET science practice test, HiSET social studies practice test, high school equivalency practice test, adult education HiSET prep",
   alternates: {
     languages: v2LandingAlternates("hiset"),
     canonical: `${siteUrl}/hiset-practice-test`,
@@ -84,7 +84,7 @@ const jsonLd = {
   "@graph": [
     {
       "@type": "WebApplication",
-      name: "Tigertest - Free HiSET Practice Test",
+      name: "Tigertest - Free HiSET Practice Test 2027",
       description,
       url: `${siteUrl}/hiset-practice-test`,
       applicationCategory: "EducationalApplication",
@@ -135,7 +135,7 @@ export default function HisetLandingPage() {
         <LandingLanguageLink examId="hiset" lang="en" />
         <div className="relative max-w-4xl mx-auto px-6 pt-16 pb-20 md:pt-24 md:pb-28 text-center">
           <h1 className="text-4xl md:text-5xl lg:text-6xl font-bold text-gray-900 dark:text-gray-50 mb-6 tracking-tight">
-            Free HiSET Practice Test 2026
+            Free HiSET Practice Test 2027
           </h1>
           <ExamLandingHero
             lang="en"

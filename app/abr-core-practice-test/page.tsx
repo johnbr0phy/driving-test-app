@@ -17,7 +17,7 @@ import { examOffers } from "@/lib/examSeo";
 const siteUrl = SITE_URL;
 const path = "/abr-core-practice-test";
 
-const title = "Free ABR Core Practice Test 2026 - Diagnostic Radiology";
+const title = "Free ABR Core Practice Test 2027 - Diagnostic Radiology";
 const metaDescription =
   "Prepare for the ABR Qualifying (Core) Exam with 200 original questions on radiology, physics and safety. Try a written case and see the explanation.";
 const description =
@@ -154,7 +154,7 @@ export default function AbrcoreLandingPage() {
         <div className="absolute inset-0 bg-gradient-to-b from-brand-light to-white dark:to-transparent pointer-events-none" />
         <div className="relative max-w-4xl mx-auto px-6 pt-16 pb-20 md:pt-24 md:pb-28 text-center">
           <h1 className="text-4xl md:text-5xl lg:text-6xl font-bold text-gray-900 dark:text-gray-50 mb-6 tracking-tight">
-            Free ABR Core Practice Test 2026
+            Free ABR Core Practice Test 2027
           </h1>
           <ExamLandingHero
             dashboardHref="/abr-core/dashboard"

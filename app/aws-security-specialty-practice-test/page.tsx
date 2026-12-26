@@ -16,7 +16,7 @@ import { examOffers } from "@/lib/examSeo";
 const siteUrl = SITE_URL;
 const path = "/aws-security-specialty-practice-test";
 
-const title = "Free AWS Security Specialty Practice Test 2026 - SCS-C03";
+const title = "Free AWS Security Specialty Practice Test 2027 - SCS-C03";
 const metaDescription =
   "Try 200 original AWS Security Specialty questions. Study IAM, GuardDuty, CloudTrail, incident response and data protection. Start free.";
 const description =
@@ -136,7 +136,7 @@ export default function AwsscsLandingPage() {
         <div className="absolute inset-0 bg-gradient-to-b from-brand-light to-white dark:to-transparent pointer-events-none" />
         <div className="relative max-w-4xl mx-auto px-6 pt-16 pb-20 md:pt-24 md:pb-28 text-center">
           <h1 className="text-4xl md:text-5xl lg:text-6xl font-bold text-gray-900 dark:text-gray-50 mb-6 tracking-tight">
-            Free AWS Security Specialty Practice Test 2026
+            Free AWS Security Specialty Practice Test 2027
           </h1>
           <ExamLandingHero
             dashboardHref="/aws-security-specialty/dashboard"

@@ -13,7 +13,7 @@ import { examOffers } from "@/lib/examSeo";
 
 const siteUrl = SITE_URL;
 
-const title = "NZ Road Code Test 2026 - Free 35-Question Learner Licence Practice";
+const title = "NZ Road Code Test 2027 - Free 35-Question Learner Licence Practice";
 const metaDescription =
   "Free NZ learner licence practice test: 200 original Road Code questions, five 35-question mock tests with the real 32-of-35 pass mark, every answer explained.";
 const description =
@@ -23,7 +23,7 @@ export const metadata: Metadata = {
   title,
   description: metaDescription,
   keywords:
-    "nz learner licence test, learner licence practice test, nz road code test, road code quiz, nz theory test practice, learners licence nz, nzta learner licence test, class 1 learner licence, nz road code questions 2026",
+    "nz learner licence test, learner licence practice test, nz road code test, road code quiz, nz theory test practice, learners licence nz, nzta learner licence test, class 1 learner licence, nz road code questions 2027",
   alternates: {
     canonical: `${siteUrl}/nz-learner-licence-practice-test`,
   },
@@ -71,7 +71,7 @@ const jsonLd = {
   "@graph": [
     {
       "@type": "WebApplication",
-      name: "Tigertest - Free NZ Learner Licence Practice Test",
+      name: "Tigertest - Free NZ Learner Licence Practice Test 2027",
       description,
       url: `${siteUrl}/nz-learner-licence-practice-test`,
       applicationCategory: "EducationalApplication",
@@ -120,7 +120,7 @@ export default function NzLearnerLicenceLandingPage() {
         <div className="absolute inset-0 bg-gradient-to-b from-brand-light to-white dark:to-transparent pointer-events-none" />
         <div className="relative max-w-4xl mx-auto px-6 pt-16 pb-20 md:pt-24 md:pb-28 text-center">
           <h1 className="text-4xl md:text-5xl lg:text-6xl font-bold text-gray-900 dark:text-gray-50 mb-6 tracking-tight">
-            Free NZ Learner Licence Practice Test 2026
+            Free NZ Learner Licence Practice Test 2027
           </h1>
           <ExamLandingHero
             dashboardHref="/nz-learner-licence/dashboard"

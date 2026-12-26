@@ -15,7 +15,7 @@ import { examOffers } from "@/lib/examSeo";
 
 const siteUrl = SITE_URL;
 
-const title = "Free HESI A2 Practice Test 2026 - Nursing Exam Prep";
+const title = "Free HESI A2 Practice Test 2027 - Nursing Exam Prep";
 const metaDescription =
   "Free HESI A2 practice tests: 200 questions on all seven scored sections, from math and dosage to reading, vocabulary, grammar and science, with worked math.";
 const description =
@@ -25,7 +25,7 @@ export const metadata: Metadata = {
   title,
   description: metaDescription,
   keywords:
-    "HESI A2 practice test, HESI practice questions, HESI A2 math practice, HESI vocabulary practice, HESI anatomy and physiology practice test, HESI entrance exam prep 2026, free HESI A2 practice test",
+    "HESI A2 practice test, HESI practice questions, HESI A2 math practice, HESI vocabulary practice, HESI anatomy and physiology practice test, HESI entrance exam prep 2027, free HESI A2 practice test",
   alternates: {
     canonical: `${siteUrl}/hesi-a2-practice-test`,
   },
@@ -139,7 +139,7 @@ export default function HesiLandingPage() {
         <div className="absolute inset-0 bg-gradient-to-b from-brand-light to-white dark:to-transparent pointer-events-none" />
         <div className="relative max-w-4xl mx-auto px-6 pt-16 pb-20 md:pt-24 md:pb-28 text-center">
           <h1 className="text-4xl md:text-5xl lg:text-6xl font-bold text-gray-900 dark:text-gray-50 mb-6 tracking-tight">
-            Free HESI A2 Practice Test 2026
+            Free HESI A2 Practice Test 2027
           </h1>
           <ExamLandingHero
             dashboardHref="/hesi/dashboard"

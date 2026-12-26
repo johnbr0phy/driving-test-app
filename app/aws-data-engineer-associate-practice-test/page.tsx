@@ -16,7 +16,7 @@ import { examOffers } from "@/lib/examSeo";
 const siteUrl = SITE_URL;
 const path = "/aws-data-engineer-associate-practice-test";
 
-const title = "Free AWS Data Engineer Associate Practice Test 2026 - DEA-C01 Prep";
+const title = "Free AWS Data Engineer Associate Practice Test 2027 - DEA-C01 Prep";
 const metaDescription =
   "AWS Data Engineer Associate (DEA-C01) practice: 200 original questions on Kinesis, Glue, Redshift, Athena, Step Functions, Lake Formation and KMS. Start free.";
 const description =
@@ -26,7 +26,7 @@ export const metadata: Metadata = {
   title,
   description: metaDescription,
   keywords:
-    "AWS Data Engineer practice test, DEA-C01 practice exam, AWS Certified Data Engineer Associate questions, AWS data engineering certification practice, DEA-C01 2026, AWS Glue and Redshift exam questions, Kinesis and Athena practice questions",
+    "AWS Data Engineer practice test, DEA-C01 practice exam, AWS Certified Data Engineer Associate questions, AWS data engineering certification practice, DEA-C01 2027, AWS Glue and Redshift exam questions, Kinesis and Athena practice questions",
   alternates: {
     canonical: `${siteUrl}${path}`,
   },
@@ -135,7 +135,7 @@ export default function AwsdeaLandingPage() {
         <div className="absolute inset-0 bg-gradient-to-b from-brand-light to-white dark:to-transparent pointer-events-none" />
         <div className="relative max-w-4xl mx-auto px-6 pt-16 pb-20 md:pt-24 md:pb-28 text-center">
           <h1 className="text-4xl md:text-5xl lg:text-6xl font-bold text-gray-900 dark:text-gray-50 mb-6 tracking-tight">
-            Free AWS Data Engineer Associate Practice Test 2026
+            Free AWS Data Engineer Associate Practice Test 2027
           </h1>
           <ExamLandingHero
             dashboardHref="/aws-data-engineer/dashboard"

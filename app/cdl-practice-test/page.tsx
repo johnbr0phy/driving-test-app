@@ -18,7 +18,7 @@ const metaDescription =
   "Free CDL practice tests with 600 general knowledge questions: 6 practice tests weighted like the real exam, training by topic and instant feedback.";
 
 export const metadata: Metadata = {
-  title: "Free CDL Practice Test 2026 - General Knowledge",
+  title: "Free CDL Practice Test 2027 - General Knowledge",
   description: metaDescription,
   keywords: "CDL practice test, commercial driver's license, CDL general knowledge, truck driver test, CDL exam prep, free CDL test",
   alternates: {
@@ -26,7 +26,7 @@ export const metadata: Metadata = {
     languages: examLandingAlternates("cdl"),
   },
   openGraph: {
-    title: "Free CDL Practice Test 2026 - General Knowledge",
+    title: "Free CDL Practice Test 2027 - General Knowledge",
     description: metaDescription,
     url: `${siteUrl}/cdl-practice-test`,
     images: [{ url: shareImageUrl("cdl"), width: 1200, height: 630, alt: "Tigertest free CDL practice test" }],
@@ -36,7 +36,7 @@ export const metadata: Metadata = {
   twitter: {
     card: "summary_large_image",
     images: [shareImageUrl("cdl")],
-    title: "Free CDL Practice Test 2026 - General Knowledge",
+    title: "Free CDL Practice Test 2027 - General Knowledge",
     description: metaDescription,
   },
 };
@@ -120,7 +120,7 @@ export default function CDLLandingPage() {
         <div className="absolute inset-0 bg-gradient-to-b from-brand-light to-white dark:to-transparent pointer-events-none" />
         <div className="relative max-w-4xl mx-auto px-6 pt-16 pb-20 md:pt-24 md:pb-28 text-center">
           <h1 className="text-4xl md:text-5xl lg:text-6xl font-bold text-gray-900 dark:text-gray-50 mb-6 tracking-tight">
-            Free CDL Practice Test 2026 - General Knowledge
+            Free CDL Practice Test 2027 - General Knowledge
           </h1>
           <ExamLandingHero
             dashboardHref="/cdl/dashboard"

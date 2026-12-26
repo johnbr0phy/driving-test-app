@@ -9,7 +9,7 @@ import { SITE_URL } from "@/lib/siteUrl";
 const siteUrl = SITE_URL;
 
 export const metadata: Metadata = {
-  title: { absolute: "Thi Thử DMV Bằng Tiếng Việt Theo Tiểu Bang 2026 - Miễn Phí | Tigertest" },
+  title: { absolute: "Thi Thử DMV Bằng Tiếng Việt Theo Tiểu Bang 2027 - Miễn Phí | Tigertest" },
   description:
     "Bài thi thử DMV miễn phí bằng tiếng Việt cho các tiểu bang cho phép thi bằng viết bằng tiếng Việt. 200 câu hỏi mỗi tiểu bang, dựa trên cẩm nang lái xe chính thức. Đậu ngay lần thi đầu tiên.",
   alternates: {
@@ -24,7 +24,7 @@ export const metadata: Metadata = {
     },
   },
   openGraph: {
-    title: "Thi Thử DMV Bằng Tiếng Việt Theo Tiểu Bang 2026 | Tigertest",
+    title: "Thi Thử DMV Bằng Tiếng Việt Theo Tiểu Bang 2027 | Tigertest",
     description:
       "Bài thi thử DMV miễn phí bằng tiếng Việt. 200 câu hỏi mỗi tiểu bang với phản hồi ngay lập tức.",
     type: "website",

@@ -17,7 +17,7 @@ import { examOffers } from "@/lib/examSeo";
 const siteUrl = SITE_URL;
 const path = "/sia-security-officer-practice-test";
 
-const title = "Free SIA Security Officer Practice Test 2026 - Security Guard Licence Mock";
+const title = "Free SIA Security Officer Practice Test 2027 - Security Guard Licence Mock";
 const metaDescription =
   "SIA security officer practice: 200 original questions on the law, arrest, fire, terror threats, access control, searching, patrolling and conflict. Start free.";
 const description =
@@ -27,7 +27,7 @@ export const metadata: Metadata = {
   title,
   description: metaDescription,
   keywords:
-    "SIA security officer practice test, SIA security guard mock exam, security guarding licence test, SIA licence practice questions, level 2 award for security officers, security guard course exam UK, SIA security guard test 2026",
+    "SIA security officer practice test, SIA security guard mock exam, security guarding licence test, SIA licence practice questions, level 2 award for security officers, security guard course exam UK, SIA security guard test 2027",
   alternates: {
     canonical: `${siteUrl}${path}`,
   },
@@ -143,7 +143,7 @@ export default function UksiaguardLandingPage() {
         <div className="absolute inset-0 bg-gradient-to-b from-brand-light to-white dark:to-transparent pointer-events-none" />
         <div className="relative max-w-4xl mx-auto px-6 pt-16 pb-20 md:pt-24 md:pb-28 text-center">
           <h1 className="text-4xl md:text-5xl lg:text-6xl font-bold text-gray-900 dark:text-gray-50 mb-6 tracking-tight">
-            Free SIA Security Officer Practice Test 2026
+            Free SIA Security Officer Practice Test 2027
           </h1>
           <ExamLandingHero
             dashboardHref="/sia-security-officer/dashboard"

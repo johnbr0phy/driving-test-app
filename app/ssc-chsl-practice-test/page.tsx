@@ -14,7 +14,7 @@ import { examOffers } from "@/lib/examSeo";
 
 const siteUrl = SITE_URL;
 
-const title = "Free SSC CHSL Mock Test 2026 - Tier 1 Practice";
+const title = "Free SSC CHSL Mock Test 2027 - Tier 1 Practice";
 const metaDescription =
   "Free SSC CHSL Tier 1 mock tests: 232 original questions on English, general intelligence, quantitative aptitude and general awareness, with two full 100-question, 60-minute tests timed 15 minutes per part, and an explanation on every answer.";
 const description =
@@ -47,7 +47,7 @@ export const metadata: Metadata = {
   title,
   description: metaDescription,
   keywords:
-    "SSC CHSL mock test, SSC CHSL Tier 1 mock test free, SSC CHSL practice test, SSC CHSL 2026, SSC CHSL exam pattern, SSC CHSL reasoning questions, SSC CHSL GK questions, SSC CHSL maths practice, SSC CHSL English practice, LDC JSA DEO exam, SSC 10+2 mock test",
+    "SSC CHSL mock test, SSC CHSL Tier 1 mock test free, SSC CHSL practice test, SSC CHSL 2027, SSC CHSL exam pattern, SSC CHSL reasoning questions, SSC CHSL GK questions, SSC CHSL maths practice, SSC CHSL English practice, LDC JSA DEO exam, SSC 10+2 mock test",
   alternates: {
     canonical: `${siteUrl}/ssc-chsl-practice-test`,
   },
@@ -72,7 +72,7 @@ const jsonLd = {
   "@graph": [
     {
       "@type": "WebApplication",
-      name: "Tigertest - Free SSC CHSL Mock Test",
+      name: "Tigertest - Free SSC CHSL Mock Test 2027",
       description,
       url: `${siteUrl}/ssc-chsl-practice-test`,
       applicationCategory: "EducationalApplication",
@@ -122,7 +122,7 @@ export default function SscChslLandingPage() {
         <div className="absolute inset-0 bg-gradient-to-b from-brand-light to-white dark:to-transparent pointer-events-none" />
         <div className="relative max-w-4xl mx-auto px-6 pt-16 pb-20 md:pt-24 md:pb-28 text-center">
           <h1 className="text-4xl md:text-5xl lg:text-6xl font-bold text-gray-900 dark:text-gray-50 mb-6 tracking-tight">
-            Free SSC CHSL Mock Test 2026
+            Free SSC CHSL Mock Test 2027
           </h1>
           <ExamLandingHero
             dashboardHref="/ssc-chsl/dashboard"

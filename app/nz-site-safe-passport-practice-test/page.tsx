@@ -17,7 +17,7 @@ import { examOffers } from "@/lib/examSeo";
 const siteUrl = SITE_URL;
 const path = "/nz-site-safe-passport-practice-test";
 
-const title = "Free NZ Site Safe Foundation Passport Practice Test 2026 - Site Safety Card Prep";
+const title = "Free NZ Site Safe Foundation Passport Practice Test 2027 - Site Safety Card Prep";
 const metaDescription =
   "Site Safe Foundation Passport practice: 200 original questions on site hazards, controls, legal duties, manual handling and mobile plant in New Zealand. Start free.";
 const description =
@@ -27,7 +27,7 @@ export const metadata: Metadata = {
   title,
   description: metaDescription,
   keywords:
-    "Site Safe practice test, Site Safe Foundation Passport questions, Site Safe passport test NZ, site safety card practice questions, Site Safe review of understanding, NZ construction health and safety test, Site Safe passport 2026",
+    "Site Safe practice test, Site Safe Foundation Passport questions, Site Safe passport test NZ, site safety card practice questions, Site Safe review of understanding, NZ construction health and safety test, Site Safe passport 2027",
   alternates: {
     canonical: `${siteUrl}${path}`,
   },
@@ -140,7 +140,7 @@ export default function NzsitesafeLandingPage() {
         <div className="absolute inset-0 bg-gradient-to-b from-brand-light to-white dark:to-transparent pointer-events-none" />
         <div className="relative max-w-4xl mx-auto px-6 pt-16 pb-20 md:pt-24 md:pb-28 text-center">
           <h1 className="text-4xl md:text-5xl lg:text-6xl font-bold text-gray-900 dark:text-gray-50 mb-6 tracking-tight">
-            Free NZ Site Safe Foundation Passport Practice Test 2026
+            Free NZ Site Safe Foundation Passport Practice Test 2027
           </h1>
           <ExamLandingHero
             dashboardHref="/nz-site-safe/dashboard"

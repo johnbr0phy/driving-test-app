@@ -17,7 +17,7 @@ import { examOffers } from "@/lib/examSeo";
 const siteUrl = SITE_URL;
 const path = "/mpre-practice-test";
 
-const title = "Free MPRE Practice Test 2026 - 200 Legal Ethics Questions";
+const title = "Free MPRE Practice Test 2027 - 200 Legal Ethics Questions";
 const metaDescription =
   "MPRE practice: 200 original questions on conflicts, confidentiality, client funds, litigation ethics and judicial conduct, weighted like the NCBE outline. Start free.";
 const description =
@@ -27,7 +27,7 @@ export const metadata: Metadata = {
   title,
   description: metaDescription,
   keywords:
-    "MPRE practice test, MPRE practice questions, multistate professional responsibility exam practice, legal ethics practice test, MPRE 2026, model rules of professional conduct questions, MPRE prep free",
+    "MPRE practice test, MPRE practice questions, multistate professional responsibility exam practice, legal ethics practice test, MPRE 2027, model rules of professional conduct questions, MPRE prep free",
   alternates: {
     canonical: `${siteUrl}${path}`,
   },
@@ -152,7 +152,7 @@ export default function MpreLandingPage() {
         <div className="absolute inset-0 bg-gradient-to-b from-brand-light to-white dark:to-transparent pointer-events-none" />
         <div className="relative max-w-4xl mx-auto px-6 pt-16 pb-20 md:pt-24 md:pb-28 text-center">
           <h1 className="text-4xl md:text-5xl lg:text-6xl font-bold text-gray-900 dark:text-gray-50 mb-6 tracking-tight">
-            Free MPRE Practice Test 2026
+            Free MPRE Practice Test 2027
           </h1>
           <ExamLandingHero
             dashboardHref="/mpre/dashboard"

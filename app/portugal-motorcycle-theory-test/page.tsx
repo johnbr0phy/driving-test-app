@@ -13,7 +13,7 @@ import { examLandingAlternates, examOffers } from "@/lib/examSeo";
 
 const siteUrl = SITE_URL;
 
-const title = "Portugal Motorcycle Theory Test 2026 - Free IMT A1, A2 and A Practice";
+const title = "Portugal Motorcycle Theory Test 2027 - Free IMT A1, A2 and A Practice";
 const metaDescription =
   "Free practice in English for the IMT motorcycle theory exam, categories A1, A2 and A: 200 original questions on the Código da Estrada and five 40-question mock tests.";
 const description =
@@ -23,7 +23,7 @@ export const metadata: Metadata = {
   title,
   description: metaDescription,
   keywords:
-    "portugal motorcycle theory test, imt motorcycle exam english, exame de codigo mota, carta de mota, category a licence portugal, a1 a2 motorcycle licence portugal, motorcycle theory test portugal in english, codigo da estrada motorcycle, portugal motorbike licence, motorcycle test portugal 2026",
+    "portugal motorcycle theory test, imt motorcycle exam english, exame de codigo mota, carta de mota, category a licence portugal, a1 a2 motorcycle licence portugal, motorcycle theory test portugal in english, codigo da estrada motorcycle, portugal motorbike licence, motorcycle test portugal 2027",
   alternates: {
     canonical: `${siteUrl}/portugal-motorcycle-theory-test`,
     languages: examLandingAlternates("ptmoto"),
@@ -72,7 +72,7 @@ const jsonLd = {
   "@graph": [
     {
       "@type": "WebApplication",
-      name: "Tigertest - Free Portugal Motorcycle Theory Practice Test",
+      name: "Tigertest - Free Portugal Motorcycle Theory Practice Test 2027",
       description,
       url: `${siteUrl}/portugal-motorcycle-theory-test`,
       applicationCategory: "EducationalApplication",
@@ -124,7 +124,7 @@ export default function PortugalMotorcycleTheoryLandingPage() {
         <div className="absolute inset-0 bg-gradient-to-b from-brand-light to-white dark:to-transparent pointer-events-none" />
         <div className="relative max-w-4xl mx-auto px-6 pt-16 pb-20 md:pt-24 md:pb-28 text-center">
           <h1 className="text-4xl md:text-5xl lg:text-6xl font-bold text-gray-900 dark:text-gray-50 mb-6 tracking-tight">
-            Free Portugal Motorcycle Theory Test Practice 2026
+            Free Portugal Motorcycle Theory Test Practice 2027
           </h1>
           <ExamLandingHero
             dashboardHref="/portugal-motorcycle-theory/dashboard"

@@ -16,7 +16,7 @@ import { examOffers } from "@/lib/examSeo";
 const siteUrl = SITE_URL;
 const path = "/red-seal-welder-practice-test";
 
-const title = "Red Seal Welder Practice Test 2026 - Free 456A Exam Prep";
+const title = "Red Seal Welder Practice Test 2027 - Free 456A Exam Prep";
 const metaDescription =
   "Free Red Seal Welder practice: 200 original questions on safety, layout, fabrication, cutting and gouging, SMAW, GMAW, FCAW, GTAW and SAW. 70% to pass.";
 const description =
@@ -26,7 +26,7 @@ export const metadata: Metadata = {
   title,
   description: metaDescription,
   keywords:
-    "Red Seal welder practice test, 456A practice exam, Red Seal welding exam questions, interprovincial welder exam, welder certificate of qualification, Red Seal welder 2026, welding exam practice Canada",
+    "Red Seal welder practice test, 456A practice exam, Red Seal welding exam questions, interprovincial welder exam, welder certificate of qualification, Red Seal welder 2027, welding exam practice Canada",
   alternates: {
     canonical: `${siteUrl}${path}`,
   },
@@ -51,7 +51,7 @@ const jsonLd = {
   "@graph": [
     {
       "@type": "WebApplication",
-      name: "Tigertest - Free Red Seal Welder Practice Test",
+      name: "Tigertest - Free Red Seal Welder Practice Test 2027",
       description,
       url: `${siteUrl}${path}`,
       applicationCategory: "EducationalApplication",
@@ -138,7 +138,7 @@ export default function RedSealWelderLandingPage() {
         <div className="absolute inset-0 bg-gradient-to-b from-brand-light to-white dark:to-transparent pointer-events-none" />
         <div className="relative max-w-4xl mx-auto px-6 pt-16 pb-20 md:pt-24 md:pb-28 text-center">
           <h1 className="text-4xl md:text-5xl lg:text-6xl font-bold text-gray-900 dark:text-gray-50 mb-6 tracking-tight">
-            Free Red Seal Welder Practice Test 2026
+            Free Red Seal Welder Practice Test 2027
           </h1>
           <ExamLandingHero
             dashboardHref="/red-seal-welder/dashboard"

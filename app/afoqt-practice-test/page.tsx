@@ -14,7 +14,7 @@ import { examOffers } from "@/lib/examSeo";
 
 const siteUrl = SITE_URL;
 
-const title = "Free AFOQT Practice Test 2026 - Air Force Officer Qualifying Test";
+const title = "Free AFOQT Practice Test 2027 - Air Force Officer Qualifying Test";
 const metaDescription =
   "AFOQT practice tests, free to start: 250 original questions across eight Form T subtests, from Verbal Analogies and Arithmetic Reasoning to Table Reading and Aviation Information, timed at the real pace.";
 const description =
@@ -47,7 +47,7 @@ export const metadata: Metadata = {
   title,
   description: metaDescription,
   keywords:
-    "AFOQT practice test, free AFOQT practice test 2026, Air Force Officer Qualifying Test practice, AFOQT Form T, AFOQT table reading practice, AFOQT aviation information, AFOQT verbal analogies, AFROTC AFOQT, OTS AFOQT",
+    "AFOQT practice test, free AFOQT practice test 2027, Air Force Officer Qualifying Test practice, AFOQT Form T, AFOQT table reading practice, AFOQT aviation information, AFOQT verbal analogies, AFROTC AFOQT, OTS AFOQT",
   alternates: {
     canonical: `${siteUrl}/afoqt-practice-test`,
   },
@@ -126,7 +126,7 @@ export default function AfoqtLandingPage() {
         <div className="absolute inset-0 bg-gradient-to-b from-brand-light to-white dark:to-transparent pointer-events-none" />
         <div className="relative max-w-4xl mx-auto px-6 pt-16 pb-20 md:pt-24 md:pb-28 text-center">
           <h1 className="text-4xl md:text-5xl lg:text-6xl font-bold text-gray-900 dark:text-gray-50 mb-6 tracking-tight">
-            Free AFOQT Practice Test 2026
+            Free AFOQT Practice Test 2027
           </h1>
           <ExamLandingHero
             dashboardHref="/afoqt/dashboard"

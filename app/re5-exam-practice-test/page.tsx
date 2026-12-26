@@ -13,7 +13,7 @@ import { examOffers } from "@/lib/examSeo";
 
 const siteUrl = SITE_URL;
 
-const title = "RE5 Exam Practice Test 2026 - Free FAIS Representative Questions";
+const title = "RE5 Exam Practice Test 2027 - Free FAIS Representative Questions";
 const metaDescription =
   "Free RE5 practice for South African FAIS representatives: 200 original questions on the FAIS Act, the General Code of Conduct, the FIC Act, the Ombud and fit and proper, in four 50-question mock tests with every answer explained.";
 const description =
@@ -23,7 +23,7 @@ export const metadata: Metadata = {
   title,
   description: metaDescription,
   keywords:
-    "re5 exam practice test, re5 practice questions, re5 mock exam 2026, regulatory examination for representatives, fais re5, re5 fsca, fais exam questions, re5 general code of conduct, re5 fica questions, fais representative exam south africa",
+    "re5 exam practice test, re5 practice questions, re5 mock exam 2027, regulatory examination for representatives, fais re5, re5 fsca, fais exam questions, re5 general code of conduct, re5 fica questions, fais representative exam south africa",
   alternates: {
     canonical: `${siteUrl}/re5-exam-practice-test`,
   },
@@ -71,7 +71,7 @@ const jsonLd = {
   "@graph": [
     {
       "@type": "WebApplication",
-      name: "Tigertest - Free RE5 Practice Test",
+      name: "Tigertest - Free RE5 Practice Test 2027",
       description,
       url: `${siteUrl}/re5-exam-practice-test`,
       applicationCategory: "EducationalApplication",
@@ -121,7 +121,7 @@ export default function Zare5LandingPage() {
         <div className="absolute inset-0 bg-gradient-to-b from-brand-light to-white dark:to-transparent pointer-events-none" />
         <div className="relative max-w-4xl mx-auto px-6 pt-16 pb-20 md:pt-24 md:pb-28 text-center">
           <h1 className="text-4xl md:text-5xl lg:text-6xl font-bold text-gray-900 dark:text-gray-50 mb-6 tracking-tight">
-            Free RE5 Exam Practice Test 2026
+            Free RE5 Exam Practice Test 2027
           </h1>
           <ExamLandingHero
             dashboardHref="/re5-exam/dashboard"

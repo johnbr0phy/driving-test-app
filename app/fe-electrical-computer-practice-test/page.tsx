@@ -16,7 +16,7 @@ import { examOffers } from "@/lib/examSeo";
 const siteUrl = SITE_URL;
 const path = "/fe-electrical-computer-practice-test";
 
-const title = "Free FE Electrical and Computer Practice Test 2026";
+const title = "Free FE Electrical and Computer Practice Test 2027";
 const metaDescription =
   "Practice for FE Electrical and Computer with 200 questions across 17 subjects. Check circuits, controls, digital logic and software with answer explanations.";
 const description =
@@ -135,7 +135,7 @@ export default function FeeeLandingPage() {
         <div className="absolute inset-0 bg-gradient-to-b from-brand-light to-white dark:to-transparent pointer-events-none" />
         <div className="relative max-w-4xl mx-auto px-6 pt-16 pb-20 md:pt-24 md:pb-28 text-center">
           <h1 className="text-4xl md:text-5xl lg:text-6xl font-bold text-gray-900 dark:text-gray-50 mb-6 tracking-tight">
-            Free FE Electrical and Computer Practice Test 2026
+            Free FE Electrical and Computer Practice Test 2027
           </h1>
           <ExamLandingHero
             dashboardHref="/fe-electrical-computer/dashboard"

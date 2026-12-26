@@ -15,7 +15,7 @@ import { examOffers } from "@/lib/examSeo";
 
 const siteUrl = SITE_URL;
 
-const title = "Free GCSE Computer Science Practice Test - Both Papers";
+const title = "Free GCSE Computer Science Practice Test 2027 - Both Papers";
 const metaDescription =
   "Free GCSE Computer Science practice for AQA, OCR and Edexcel: pseudocode, trace tables, binary and hex, networks, security and the law, with step-by-step basics and two timed tests.";
 const description =
@@ -77,7 +77,7 @@ const jsonLd = {
   "@graph": [
     {
       "@type": "WebApplication",
-      name: "Tigertest - Free GCSE Computer Science Practice Test",
+      name: "Tigertest - Free GCSE Computer Science Practice Test 2027",
       description,
       url: `${siteUrl}/gcse-computer-science-practice-test`,
       applicationCategory: "EducationalApplication",
@@ -127,7 +127,7 @@ export default function GcseComputerScienceLandingPage() {
         <div className="absolute inset-0 bg-gradient-to-b from-brand-light to-white dark:to-transparent pointer-events-none" />
         <div className="relative max-w-4xl mx-auto px-6 pt-16 pb-20 md:pt-24 md:pb-28 text-center">
           <h1 className="text-4xl md:text-5xl lg:text-6xl font-bold text-gray-900 dark:text-gray-50 mb-6 tracking-tight">
-            Free GCSE Computer Science Practice Test
+            Free GCSE Computer Science Practice Test 2027
           </h1>
           <ExamLandingHero
             dashboardHref="/gcse-computer-science/dashboard"

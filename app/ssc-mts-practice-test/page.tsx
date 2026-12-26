@@ -14,7 +14,7 @@ import { examOffers } from "@/lib/examSeo";
 
 const siteUrl = SITE_URL;
 
-const title = "Free SSC MTS Mock Test 2026 - MTS and Havaldar Practice";
+const title = "Free SSC MTS Mock Test 2027 - MTS and Havaldar Practice";
 const metaDescription =
   "Free SSC MTS and Havaldar mock tests: 212 original questions on maths, reasoning, general awareness and English, with two full 90-question tests in two 45-minute sessions and an explanation on every answer.";
 const description =
@@ -47,7 +47,7 @@ export const metadata: Metadata = {
   title,
   description: metaDescription,
   keywords:
-    "SSC MTS mock test, SSC MTS mock test free, SSC MTS practice test, SSC MTS 2026, SSC Havaldar mock test, SSC MTS session 1 session 2, SSC MTS reasoning questions, SSC MTS GK questions, SSC MTS maths practice, SSC MTS English practice, SSC MTS online test",
+    "SSC MTS mock test, SSC MTS mock test free, SSC MTS practice test, SSC MTS 2027, SSC Havaldar mock test, SSC MTS session 1 session 2, SSC MTS reasoning questions, SSC MTS GK questions, SSC MTS maths practice, SSC MTS English practice, SSC MTS online test",
   alternates: {
     canonical: `${siteUrl}/ssc-mts-practice-test`,
   },
@@ -72,7 +72,7 @@ const jsonLd = {
   "@graph": [
     {
       "@type": "WebApplication",
-      name: "Tigertest - Free SSC MTS Mock Test",
+      name: "Tigertest - Free SSC MTS Mock Test 2027",
       description,
       url: `${siteUrl}/ssc-mts-practice-test`,
       applicationCategory: "EducationalApplication",
@@ -122,7 +122,7 @@ export default function SscMtsLandingPage() {
         <div className="absolute inset-0 bg-gradient-to-b from-brand-light to-white dark:to-transparent pointer-events-none" />
         <div className="relative max-w-4xl mx-auto px-6 pt-16 pb-20 md:pt-24 md:pb-28 text-center">
           <h1 className="text-4xl md:text-5xl lg:text-6xl font-bold text-gray-900 dark:text-gray-50 mb-6 tracking-tight">
-            Free SSC MTS Mock Test 2026
+            Free SSC MTS Mock Test 2027
           </h1>
           <ExamLandingHero
             dashboardHref="/ssc-mts/dashboard"

@@ -17,7 +17,7 @@ import { examOffers } from "@/lib/examSeo";
 const siteUrl = SITE_URL;
 const path = "/saskatchewan-school-bus-practice-test";
 
-const title = "Free Saskatchewan School Bus Practice Test 2026 - SGI S Endorsement";
+const title = "Free Saskatchewan School Bus Practice Test 2027 - SGI S Endorsement";
 const metaDescription =
   "Practise for the SGI School Bus Test in Saskatchewan with four 15-question tests on student stops, railway crossings, inspections and driver duties.";
 const description =
@@ -27,7 +27,7 @@ export const metadata: Metadata = {
   title,
   description: metaDescription,
   keywords:
-    "Saskatchewan school bus practice test, SGI S endorsement, SGI school bus knowledge test, Saskatchewan school bus driver test 2026",
+    "Saskatchewan school bus practice test, SGI S endorsement, SGI school bus knowledge test, Saskatchewan school bus driver test 2027",
   alternates: {
     canonical: `${siteUrl}${path}`,
   },
@@ -144,7 +144,7 @@ export default function CaskbusLandingPage() {
         <div className="absolute inset-0 bg-gradient-to-b from-brand-light to-white dark:to-transparent pointer-events-none" />
         <div className="relative max-w-4xl mx-auto px-6 pt-16 pb-20 md:pt-24 md:pb-28 text-center">
           <h1 className="text-4xl md:text-5xl lg:text-6xl font-bold text-gray-900 dark:text-gray-50 mb-6 tracking-tight">
-            Free Saskatchewan School Bus Practice Test 2026
+            Free Saskatchewan School Bus Practice Test 2027
           </h1>
           <ExamLandingHero
             dashboardHref="/saskatchewan-school-bus/dashboard"

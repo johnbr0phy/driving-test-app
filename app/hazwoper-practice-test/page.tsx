@@ -17,7 +17,7 @@ import { examOffers } from "@/lib/examSeo";
 const siteUrl = SITE_URL;
 const path = "/hazwoper-practice-test";
 
-const title = "Free HAZWOPER 40-Hour Practice Test 2026 - OSHA 1910.120 Exam Prep";
+const title = "Free HAZWOPER 40-Hour Practice Test 2027 - OSHA 1910.120 Exam Prep";
 const metaDescription =
   "HAZWOPER 40 practice test: 200 original questions on OSHA 1910.120, work zones, Levels A to D, respirators, decontamination, drums and emergency response. Start free.";
 const description =
@@ -27,7 +27,7 @@ export const metadata: Metadata = {
   title,
   description: metaDescription,
   keywords:
-    "HAZWOPER practice test, HAZWOPER 40 practice exam, HAZWOPER 40 hour test questions, HAZWOPER final exam practice, OSHA 1910.120 quiz, hazardous waste operations practice test, HAZWOPER exam answers explained 2026",
+    "HAZWOPER practice test, HAZWOPER 40 practice exam, HAZWOPER 40 hour test questions, HAZWOPER final exam practice, OSHA 1910.120 quiz, hazardous waste operations practice test, HAZWOPER exam answers explained 2027",
   alternates: {
     canonical: `${siteUrl}${path}`,
   },
@@ -150,7 +150,7 @@ export default function HazwoperLandingPage() {
         <div className="absolute inset-0 bg-gradient-to-b from-brand-light to-white dark:to-transparent pointer-events-none" />
         <div className="relative max-w-4xl mx-auto px-6 pt-16 pb-20 md:pt-24 md:pb-28 text-center">
           <h1 className="text-4xl md:text-5xl lg:text-6xl font-bold text-gray-900 dark:text-gray-50 mb-6 tracking-tight">
-            Free HAZWOPER 40-Hour Practice Test 2026
+            Free HAZWOPER 40-Hour Practice Test 2027
           </h1>
           <ExamLandingHero
             dashboardHref="/hazwoper/dashboard"

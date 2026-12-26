@@ -17,7 +17,7 @@ import { examOffers } from "@/lib/examSeo";
 const siteUrl = SITE_URL;
 const path = "/uscg-qmed-oiler-practice-test";
 
-const title = "Free USCG QMED Oiler Practice Test 2026 - Q804 & Q805 Exam Prep";
+const title = "Free USCG QMED Oiler Practice Test 2027 - Q804 & Q805 Exam Prep";
 const metaDescription =
   "USCG QMED Oiler practice: 200 original questions on pumps, valves, lubrication, steam and diesel plants, generators, firefighting and pollution rules. Start free.";
 const description =
@@ -27,7 +27,7 @@ export const metadata: Metadata = {
   title,
   description: metaDescription,
   keywords:
-    "QMED oiler practice test, USCG oiler exam questions, Q804 Q805 oiler, QMED exam prep, Coast Guard oiler test 2026, engine department rating exam, oiler part 1 part 2 practice questions",
+    "QMED oiler practice test, USCG oiler exam questions, Q804 Q805 oiler, QMED exam prep, Coast Guard oiler test 2027, engine department rating exam, oiler part 1 part 2 practice questions",
   alternates: {
     canonical: `${siteUrl}${path}`,
   },
@@ -146,7 +146,7 @@ export default function UscgoilerLandingPage() {
         <div className="absolute inset-0 bg-gradient-to-b from-brand-light to-white dark:to-transparent pointer-events-none" />
         <div className="relative max-w-4xl mx-auto px-6 pt-16 pb-20 md:pt-24 md:pb-28 text-center">
           <h1 className="text-4xl md:text-5xl lg:text-6xl font-bold text-gray-900 dark:text-gray-50 mb-6 tracking-tight">
-            Free USCG QMED Oiler Practice Test 2026
+            Free USCG QMED Oiler Practice Test 2027
           </h1>
           <ExamLandingHero
             dashboardHref="/uscg-qmed-oiler/dashboard"

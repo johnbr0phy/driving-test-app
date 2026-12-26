@@ -13,7 +13,7 @@ import { examOffers } from "@/lib/examSeo";
 
 const siteUrl = SITE_URL;
 
-const title = "NZ Firearms Code Quiz 2026 - Free Firearms Licence Theory Test";
+const title = "NZ Firearms Code Quiz 2027 - Free Firearms Licence Theory Test";
 const metaDescription =
   "Free practice for the New Zealand firearms licence theory test: 200 original questions on the Firearms Safety Code, the seven rules, states of readiness, storage, transport and the Arms Act 2026, in six 30-question tests.";
 const description =
@@ -23,7 +23,7 @@ export const metadata: Metadata = {
   title,
   description: metaDescription,
   keywords:
-    "nz firearms licence test, firearms licence theory test nz, firearms safety code test, nz gun licence test, firearms safety course nz, seven rules of firearm safety, nz firearms licence practice test 2026, firearms theory test questions nz",
+    "nz firearms licence test, firearms licence theory test nz, firearms safety code test, nz gun licence test, firearms safety course nz, seven rules of firearm safety, nz firearms licence practice test 2027, firearms theory test questions nz",
   alternates: {
     canonical: `${siteUrl}/nz-firearms-licence-practice-test`,
   },
@@ -71,7 +71,7 @@ const jsonLd = {
   "@graph": [
     {
       "@type": "WebApplication",
-      name: "Tigertest - Free NZ Firearms Licence Practice Test",
+      name: "Tigertest - Free NZ Firearms Licence Practice Test 2027",
       description,
       url: `${siteUrl}/nz-firearms-licence-practice-test`,
       applicationCategory: "EducationalApplication",
@@ -121,7 +121,7 @@ export default function NzFirearmsLandingPage() {
         <div className="absolute inset-0 bg-gradient-to-b from-brand-light to-white dark:to-transparent pointer-events-none" />
         <div className="relative max-w-4xl mx-auto px-6 pt-16 pb-20 md:pt-24 md:pb-28 text-center">
           <h1 className="text-4xl md:text-5xl lg:text-6xl font-bold text-gray-900 dark:text-gray-50 mb-6 tracking-tight">
-            Free NZ Firearms Licence Practice Test 2026
+            Free NZ Firearms Licence Practice Test 2027
           </h1>
           <ExamLandingHero
             dashboardHref="/nz-firearms-licence/dashboard"

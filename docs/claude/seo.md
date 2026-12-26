@@ -73,3 +73,14 @@ Google's guidance covers [localized pages](https://developers.google.com/search/
 - **Link prefetch on long lists (Dec 2026):** every prefetch is one billed Vercel CDN request, and crawlers that render a page trigger them too. Long link lists set `prefetch={false}`: the homepage catalog (`TestCatalogStatic`) and test cards (`TestCard`, also the `/tests` grid), the homepage and `/dmv-practice-test` state grids, `/practice-tests-by-state`, the `/dmv-practice-test` all-tests chips, topic lists on `/questions/<exam>/<topic>`, and every link in `components/exam/ExamRelatedTests.tsx` (on every landing). The links stay plain `<a href>` in the HTML, so crawling, anchors and the sitemap are unchanged; only the background fetch of the next page goes. Add `prefetch={false}` to any new list of more than a handful of links. Pinned by `tests/cdn-request-budget.test.cjs`.
 
 During the optional US price split, `examOffers()` publishes the US Premium range as an AggregateOffer. Public copy names the US price through `usPremiumPriceText()` (`lib/pricing.ts`), which says "$9.99 or $16.99" in split mode and "$9.99" otherwise. The purchase page displays the actual quote. See [US Premium price test](../us-premium-price.md).
+
+### Practice year
+
+The 2027 practice year is static so a normal December deployment serves
+the same markup on both sides of January 1. It dates practice, never the
+official exam or its sources. Review landing titles, headings, app names
+in JSON-LD and search terms together, including state templates, DMV data,
+translated landing JSON and Spanish v2. Share artwork is year-neutral.
+Keep handbook editions, legal citations, release dates, exam codes and
+assessment windows intact. Do not change index holds or landingDates to
+promote a new year. A practice year alone conveys no review status.

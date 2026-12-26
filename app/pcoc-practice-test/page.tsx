@@ -13,7 +13,7 @@ import { examOffers } from "@/lib/examSeo";
 
 const siteUrl = SITE_URL;
 
-const title = "PCOC Practice Test 2026 - Free Canadian Boating Licence Test";
+const title = "PCOC Practice Test 2027 - Free Canadian Boating Licence Test";
 const metaDescription =
   "Free Pleasure Craft Operator Card practice test: 200 original questions on Canadian safety equipment, rules of the road, buoys and emergencies. Four 50-question tests, 75% to pass.";
 const description =
@@ -23,7 +23,7 @@ export const metadata: Metadata = {
   title,
   description: metaDescription,
   keywords:
-    "pcoc practice test, pleasure craft operator card practice test, canadian boating licence test, boating licence canada practice test, pcoc test questions, canada boating exam, boat licence ontario practice test, pcoc 2026",
+    "pcoc practice test, pleasure craft operator card practice test, canadian boating licence test, boating licence canada practice test, pcoc test questions, canada boating exam, boat licence ontario practice test, pcoc 2027",
   alternates: {
     canonical: `${siteUrl}/pcoc-practice-test`,
   },
@@ -71,7 +71,7 @@ const jsonLd = {
   "@graph": [
     {
       "@type": "WebApplication",
-      name: "Tigertest - Free PCOC Practice Test",
+      name: "Tigertest - Free PCOC Practice Test 2027",
       description,
       url: `${siteUrl}/pcoc-practice-test`,
       applicationCategory: "EducationalApplication",
@@ -119,7 +119,7 @@ export default function PcocLandingPage() {
         <div className="absolute inset-0 bg-gradient-to-b from-brand-light to-white dark:to-transparent pointer-events-none" />
         <div className="relative max-w-4xl mx-auto px-6 pt-16 pb-20 md:pt-24 md:pb-28 text-center">
           <h1 className="text-4xl md:text-5xl lg:text-6xl font-bold text-gray-900 dark:text-gray-50 mb-6 tracking-tight">
-            Free PCOC Practice Test 2026
+            Free PCOC Practice Test 2027
           </h1>
           <ExamLandingHero
             dashboardHref="/boating-canada/dashboard"

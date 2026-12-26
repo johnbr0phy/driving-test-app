@@ -17,7 +17,7 @@ import { examOffers } from "@/lib/examSeo";
 const siteUrl = SITE_URL;
 const path = "/sia-cctv-operator-practice-test";
 
-const title = "Free SIA CCTV Operator Practice Test 2026 - CCTV Licence Mock Exam";
+const title = "Free SIA CCTV Operator Practice Test 2027 - CCTV Licence Mock Exam";
 const metaDescription =
   "SIA CCTV operator practice: 200 original questions on the law, data protection, covert surveillance, control room procedures and evidential images. Start free.";
 const description =
@@ -27,7 +27,7 @@ export const metadata: Metadata = {
   title,
   description: metaDescription,
   keywords:
-    "SIA CCTV practice test, SIA CCTV mock exam, CCTV operator licence test, public space surveillance practice questions, level 2 award for CCTV operators, CCTV operator course exam UK, SIA CCTV test 2026",
+    "SIA CCTV practice test, SIA CCTV mock exam, CCTV operator licence test, public space surveillance practice questions, level 2 award for CCTV operators, CCTV operator course exam UK, SIA CCTV test 2027",
   alternates: {
     canonical: `${siteUrl}${path}`,
   },
@@ -142,7 +142,7 @@ export default function UksiacctvLandingPage() {
         <div className="absolute inset-0 bg-gradient-to-b from-brand-light to-white dark:to-transparent pointer-events-none" />
         <div className="relative max-w-4xl mx-auto px-6 pt-16 pb-20 md:pt-24 md:pb-28 text-center">
           <h1 className="text-4xl md:text-5xl lg:text-6xl font-bold text-gray-900 dark:text-gray-50 mb-6 tracking-tight">
-            Free SIA CCTV Operator Practice Test 2026
+            Free SIA CCTV Operator Practice Test 2027
           </h1>
           <ExamLandingHero
             dashboardHref="/sia-cctv-operator/dashboard"

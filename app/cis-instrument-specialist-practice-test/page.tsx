@@ -15,7 +15,7 @@ import { examOffers } from "@/lib/examSeo";
 
 const siteUrl = SITE_URL;
 
-const title = "Free CIS Practice Test 2026 - HSPA Certified Instrument Specialist Questions";
+const title = "Free CIS Practice Test 2027 - HSPA Certified Instrument Specialist Questions";
 const metaDescription =
   "Free-to-start CIS practice test: 200 original questions on the HSPA Certified Instrument Specialist outline, four 50-question practice tests and five training sets, every answer explained.";
 const description =
@@ -48,7 +48,7 @@ export const metadata: Metadata = {
   title,
   description: metaDescription,
   keywords:
-    "cis practice test, cis exam, hspa cis practice test, certified instrument specialist practice exam, surgical instrument certification, cis exam questions 2026, instrument specialist exam, sterile processing instrument test",
+    "cis practice test, cis exam, hspa cis practice test, certified instrument specialist practice exam, surgical instrument certification, cis exam questions 2027, instrument specialist exam, sterile processing instrument test",
   alternates: {
     canonical: `${siteUrl}/cis-instrument-specialist-practice-test`,
   },
@@ -73,7 +73,7 @@ const jsonLd = {
   "@graph": [
     {
       "@type": "WebApplication",
-      name: "Tigertest - Free CIS (HSPA) Practice Test",
+      name: "Tigertest - Free CIS (HSPA) Practice Test 2027",
       description,
       url: `${siteUrl}/cis-instrument-specialist-practice-test`,
       applicationCategory: "EducationalApplication",
@@ -124,7 +124,7 @@ export default function HspaCisLandingPage() {
         <div className="absolute inset-0 bg-gradient-to-b from-brand-light to-white dark:to-transparent pointer-events-none" />
         <div className="relative max-w-4xl mx-auto px-6 pt-16 pb-20 md:pt-24 md:pb-28 text-center">
           <h1 className="text-4xl md:text-5xl lg:text-6xl font-bold text-gray-900 dark:text-gray-50 mb-6 tracking-tight">
-            Free CIS Instrument Specialist Practice Test 2026
+            Free CIS Instrument Specialist Practice Test 2027
           </h1>
           <ExamLandingHero
             dashboardHref="/cis/dashboard"

@@ -16,7 +16,7 @@ import { examOffers } from "@/lib/examSeo";
 
 const siteUrl = SITE_URL;
 
-const title = "Free ISTQB CTFL Practice Test 2026 - Foundation Level v4.0";
+const title = "Free ISTQB CTFL Practice Test 2027 - Foundation Level v4.0";
 const metaDescription =
   "Free ISTQB Foundation Level practice exam: 200 original questions on the CTFL v4.0 syllabus, with two full 40-question mock exams in 60 minutes and an explanation on every answer.";
 const description =
@@ -49,7 +49,7 @@ export const metadata: Metadata = {
   title,
   description: metaDescription,
   keywords:
-    "ISTQB practice test, ISTQB Foundation Level practice exam, CTFL practice test, CTFL v4.0 mock exam, ISTQB CTFL questions, ISTQB Foundation 2026, ISTQB sample questions, software testing certification practice",
+    "ISTQB practice test, ISTQB Foundation Level practice exam, CTFL practice test, CTFL v4.0 mock exam, ISTQB CTFL questions, ISTQB Foundation 2027, ISTQB sample questions, software testing certification practice",
   alternates: {
     languages: v2LandingAlternates("istqb"),
     canonical: `${siteUrl}/istqb-ctfl-practice-test`,
@@ -75,7 +75,7 @@ const jsonLd = {
   "@graph": [
     {
       "@type": "WebApplication",
-      name: "Tigertest - Free ISTQB CTFL Practice Test",
+      name: "Tigertest - Free ISTQB CTFL Practice Test 2027",
       description,
       url: `${siteUrl}/istqb-ctfl-practice-test`,
       applicationCategory: "EducationalApplication",
@@ -127,7 +127,7 @@ export default function IstqbLandingPage() {
         <LandingLanguageLink examId="istqb" lang="en" />
         <div className="relative max-w-4xl mx-auto px-6 pt-16 pb-20 md:pt-24 md:pb-28 text-center">
           <h1 className="text-4xl md:text-5xl lg:text-6xl font-bold text-gray-900 dark:text-gray-50 mb-6 tracking-tight">
-            Free ISTQB CTFL Practice Test 2026
+            Free ISTQB CTFL Practice Test 2027
           </h1>
           <ExamLandingHero
             lang="en"

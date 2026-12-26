@@ -17,7 +17,7 @@ import { examOffers } from "@/lib/examSeo";
 const siteUrl = SITE_URL;
 const path = "/sphr-practice-test";
 
-const title = "Free SPHR Practice Test 2026 - Senior Professional in Human Resources";
+const title = "Free SPHR Practice Test 2027 - Senior Professional in Human Resources";
 const metaDescription =
   "SPHR practice test: 200 original questions on HR strategy, workforce planning, talent management, total rewards and HR technology, weighted like HRCI's outline. Start free.";
 const description =
@@ -27,7 +27,7 @@ export const metadata: Metadata = {
   title,
   description: metaDescription,
   keywords:
-    "SPHR practice test, SPHR exam questions, Senior Professional in Human Resources practice exam, HRCI SPHR prep, SPHR 2026, SPHR certification practice, senior HR certification exam",
+    "SPHR practice test, SPHR exam questions, Senior Professional in Human Resources practice exam, HRCI SPHR prep, SPHR 2027, SPHR certification practice, senior HR certification exam",
   alternates: {
     canonical: `${siteUrl}${path}`,
   },
@@ -145,7 +145,7 @@ export default function SphrLandingPage() {
         <div className="absolute inset-0 bg-gradient-to-b from-brand-light to-white dark:to-transparent pointer-events-none" />
         <div className="relative max-w-4xl mx-auto px-6 pt-16 pb-20 md:pt-24 md:pb-28 text-center">
           <h1 className="text-4xl md:text-5xl lg:text-6xl font-bold text-gray-900 dark:text-gray-50 mb-6 tracking-tight">
-            Free SPHR Practice Test 2026
+            Free SPHR Practice Test 2027
           </h1>
           <ExamLandingHero
             dashboardHref="/sphr/dashboard"

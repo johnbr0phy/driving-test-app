@@ -16,7 +16,7 @@ import { examOffers } from "@/lib/examSeo";
 const siteUrl = SITE_URL;
 const path = "/alberta-general-insurance-level-1-practice-test";
 
-const title = "Free Alberta General Insurance Level 1 Practice Test 2026";
+const title = "Free Alberta General Insurance Level 1 Practice Test 2027";
 const metaDescription =
   "Try free Alberta General Insurance Level 1 practice. Work through 200 original questions with explanations in four half-length tests.";
 const description =
@@ -135,7 +135,7 @@ export default function CaoglLandingPage() {
         <div className="absolute inset-0 bg-gradient-to-b from-brand-light to-white dark:to-transparent pointer-events-none" />
         <div className="relative max-w-4xl mx-auto px-6 pt-16 pb-20 md:pt-24 md:pb-28 text-center">
           <h1 className="text-4xl md:text-5xl lg:text-6xl font-bold text-gray-900 dark:text-gray-50 mb-6 tracking-tight">
-            Free Alberta General Insurance Level 1 Practice Test 2026
+            Free Alberta General Insurance Level 1 Practice Test 2027
           </h1>
           <ExamLandingHero
             dashboardHref="/alberta-general-insurance-level-1/dashboard"

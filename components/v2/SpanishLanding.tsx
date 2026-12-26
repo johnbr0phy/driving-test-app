@@ -23,7 +23,7 @@ export function spanishLandingInfo(exam: ExamV2Config) {
   const copy = SPANISH_LANDING_CONTENT[exam.id];
   const path = spanishV2Path(exam);
   if (!path || !copy) throw new Error("Missing Spanish landing for " + exam.id);
-  const title = "Examen de práctica de " + copy.name + " en español";
+  const title = "Examen de práctica de " + copy.name + " en español 2027";
   const description = copy.intro + " Resuelve preguntas de " + copy.name + " con explicaciones en español. Empieza gratis, sin cuenta.";
   return { ...copy, title, description, path, url: SITE_URL + path };
 }

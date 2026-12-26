@@ -15,7 +15,7 @@ import { examOffers } from "@/lib/examSeo";
 
 const siteUrl = SITE_URL;
 
-const title = "Free HSC Maths Standard 2 Practice Test - Full Papers";
+const title = "Free HSC Maths Standard 2 Practice Test 2027 - Full Papers";
 const metaDescription =
   "Free HSC Mathematics Standard 2 practice: two full papers with a reference sheet, drills for every Year 12 topic from annuities to the normal distribution, and every answer explained.";
 const description =
@@ -77,7 +77,7 @@ const jsonLd = {
   "@graph": [
     {
       "@type": "WebApplication",
-      name: "Tigertest - Free HSC Maths Standard 2 Practice Test",
+      name: "Tigertest - Free HSC Maths Standard 2 Practice Test 2027",
       description,
       url: `${siteUrl}/hsc-maths-standard-2-practice-test`,
       applicationCategory: "EducationalApplication",
@@ -127,7 +127,7 @@ export default function HscMathsLandingPage() {
         <div className="absolute inset-0 bg-gradient-to-b from-brand-light to-white dark:to-transparent pointer-events-none" />
         <div className="relative max-w-4xl mx-auto px-6 pt-16 pb-20 md:pt-24 md:pb-28 text-center">
           <h1 className="text-4xl md:text-5xl lg:text-6xl font-bold text-gray-900 dark:text-gray-50 mb-6 tracking-tight">
-            Free HSC Maths Standard 2 Practice Test
+            Free HSC Maths Standard 2 Practice Test 2027
           </h1>
           <ExamLandingHero
             dashboardHref="/hsc-maths-standard/dashboard"

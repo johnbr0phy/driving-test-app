@@ -14,7 +14,7 @@ import { examOffers } from "@/lib/examSeo";
 
 const siteUrl = SITE_URL;
 
-const title = "Free Alberta Security Guard Practice Test 2026 - ABST Exam Questions";
+const title = "Free Alberta Security Guard Practice Test 2027 - ABST Exam Questions";
 const metaDescription =
   "Free practice for Alberta's provincial security exam after the Alberta Basic Security Training (ABST) course: 200 original questions on the Security Services and Investigators Act, citizen's arrest, trespass, use of force, patrol, notebooks and emergencies. Four 50-question mock tests at the 80% pass mark, every answer explained.";
 const description =
@@ -72,7 +72,7 @@ const jsonLd = {
   "@graph": [
     {
       "@type": "WebApplication",
-      name: "Tigertest - Free Alberta Security Guard Practice Test",
+      name: "Tigertest - Free Alberta Security Guard Practice Test 2027",
       description,
       url: `${siteUrl}/alberta-basic-security-training-practice-test`,
       applicationCategory: "EducationalApplication",
@@ -125,7 +125,7 @@ export default function AlbertaSecurityLandingPage() {
         <div className="absolute inset-0 bg-gradient-to-b from-brand-light to-white dark:to-transparent pointer-events-none" />
         <div className="relative max-w-4xl mx-auto px-6 pt-16 pb-20 md:pt-24 md:pb-28 text-center">
           <h1 className="text-4xl md:text-5xl lg:text-6xl font-bold text-gray-900 dark:text-gray-50 mb-6 tracking-tight">
-            Free Alberta Security Guard Practice Test 2026
+            Free Alberta Security Guard Practice Test 2027
           </h1>
           <ExamLandingHero
             dashboardHref="/alberta-security-guard/dashboard"

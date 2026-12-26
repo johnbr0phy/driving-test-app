@@ -16,7 +16,7 @@ import { examOffers } from "@/lib/examSeo";
 
 const siteUrl = SITE_URL;
 
-const title = "Free PL-900 Practice Test 2026: Power Platform Fundamentals";
+const title = "Free PL-900 Practice Test 2027: Power Platform Fundamentals";
 const metaDescription =
   "Free PL-900 practice tests: 198 original questions on Dataverse, environments and governance, Power Apps, Power Automate and Copilot Studio agents, all explained.";
 const description =
@@ -26,7 +26,7 @@ export const metadata: Metadata = {
   title,
   description: metaDescription,
   keywords:
-    "PL-900 practice test, PL-900 practice exam, PL-900 questions, Power Platform Fundamentals practice test, Microsoft Power Platform Fundamentals exam prep 2026, free PL-900 practice test, Power Apps practice questions, Copilot Studio practice questions",
+    "PL-900 practice test, PL-900 practice exam, PL-900 questions, Power Platform Fundamentals practice test, Microsoft Power Platform Fundamentals exam prep 2027, free PL-900 practice test, Power Apps practice questions, Copilot Studio practice questions",
   alternates: {
     languages: v2LandingAlternates("pl900"),
     canonical: `${siteUrl}/pl-900-practice-test`,
@@ -124,7 +124,7 @@ export default function Pl900LandingPage() {
         <LandingLanguageLink examId="pl900" lang="en" />
         <div className="relative max-w-4xl mx-auto px-6 pt-16 pb-20 md:pt-24 md:pb-28 text-center">
           <h1 className="text-4xl md:text-5xl lg:text-6xl font-bold text-gray-900 dark:text-gray-50 mb-6 tracking-tight">
-            Free PL-900 Power Platform Fundamentals Practice Test 2026
+            Free PL-900 Power Platform Fundamentals Practice Test 2027
           </h1>
           <ExamLandingHero
             lang="en"

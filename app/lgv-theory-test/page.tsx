@@ -13,7 +13,7 @@ import { examOffers } from "@/lib/examSeo";
 
 const siteUrl = SITE_URL;
 
-const title = "LGV Theory Test Practice 2026 - Free Lorry Mock Tests";
+const title = "LGV Theory Test Practice 2027 - Free Lorry Mock Tests";
 const metaDescription =
   "Free LGV theory test practice for Driver CPC part 1: 200 questions on drivers' hours, tachographs, loading, brakes and signs, every answer explained.";
 const description =
@@ -23,7 +23,7 @@ export const metadata: Metadata = {
   title,
   description: metaDescription,
   keywords:
-    "LGV theory test, HGV theory test, lorry theory test practice, LGV theory test 2026, Driver CPC part 1, free HGV theory test questions, DVSA lorry theory test, Cat C theory test",
+    "LGV theory test, HGV theory test, lorry theory test practice, LGV theory test 2027, Driver CPC part 1, free HGV theory test questions, DVSA lorry theory test, Cat C theory test",
   alternates: {
     canonical: `${siteUrl}/lgv-theory-test`,
   },
@@ -48,7 +48,7 @@ const jsonLd = {
   "@graph": [
     {
       "@type": "WebApplication",
-      name: "Tigertest - Free LGV Theory Test Practice",
+      name: "Tigertest - Free LGV Theory Test Practice 2027",
       description,
       url: `${siteUrl}/lgv-theory-test`,
       applicationCategory: "EducationalApplication",
@@ -134,7 +134,7 @@ export default function LgvTheoryLandingPage() {
         <div className="absolute inset-0 bg-gradient-to-b from-brand-light to-white dark:to-transparent pointer-events-none" />
         <div className="relative max-w-4xl mx-auto px-6 pt-16 pb-20 md:pt-24 md:pb-28 text-center">
           <h1 className="text-4xl md:text-5xl lg:text-6xl font-bold text-gray-900 dark:text-gray-50 mb-6 tracking-tight">
-            Free LGV Theory Test Practice 2026
+            Free LGV Theory Test Practice 2027
           </h1>
           <ExamLandingHero
             dashboardHref="/lgv-theory/dashboard"

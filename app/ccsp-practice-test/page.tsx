@@ -16,7 +16,7 @@ import { examOffers } from "@/lib/examSeo";
 const siteUrl = SITE_URL;
 const path = "/ccsp-practice-test";
 
-const title = "Free CCSP Practice Test 2026 - ISC2 Cloud Security Exam Prep";
+const title = "Free CCSP Practice Test 2027 - ISC2 Cloud Security Exam Prep";
 const metaDescription =
   "CCSP practice: 200 original questions on the August 2026 ISC2 outline, from cloud architecture and data security to IAM, operations and compliance. Start free.";
 const description =
@@ -137,7 +137,7 @@ export default function CcspLandingPage() {
         <div className="absolute inset-0 bg-gradient-to-b from-brand-light to-white dark:to-transparent pointer-events-none" />
         <div className="relative max-w-4xl mx-auto px-6 pt-16 pb-20 md:pt-24 md:pb-28 text-center">
           <h1 className="text-4xl md:text-5xl lg:text-6xl font-bold text-gray-900 dark:text-gray-50 mb-6 tracking-tight">
-            Free CCSP Practice Test 2026
+            Free CCSP Practice Test 2027
           </h1>
           <ExamLandingHero
             dashboardHref="/ccsp/dashboard"

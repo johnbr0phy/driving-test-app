@@ -17,7 +17,7 @@ import { examOffers } from "@/lib/examSeo";
 const siteUrl = SITE_URL;
 const path = "/network-rail-pts-practice-test";
 
-const title = "Free Network Rail PTS Practice Test 2026 - Personal Track Safety Questions";
+const title = "Free Network Rail PTS Practice Test 2027 - Personal Track Safety Questions";
 const metaDescription =
   "Network Rail PTS practice test: 200 original Personal Track Safety questions on positions of safety, the COSS, safe systems of work and emergencies. Start free.";
 const description =
@@ -27,7 +27,7 @@ export const metadata: Metadata = {
   title,
   description: metaDescription,
   keywords:
-    "PTS practice test, Network Rail PTS test, personal track safety test questions, PTS course assessment, PTS mock test 2026, Sentinel card PTS, PTS recert questions, track safety test",
+    "PTS practice test, Network Rail PTS test, personal track safety test questions, PTS course assessment, PTS mock test 2027, Sentinel card PTS, PTS recert questions, track safety test",
   alternates: {
     canonical: `${siteUrl}${path}`,
   },
@@ -139,7 +139,7 @@ export default function UkptsLandingPage() {
         <div className="absolute inset-0 bg-gradient-to-b from-brand-light to-white dark:to-transparent pointer-events-none" />
         <div className="relative max-w-4xl mx-auto px-6 pt-16 pb-20 md:pt-24 md:pb-28 text-center">
           <h1 className="text-4xl md:text-5xl lg:text-6xl font-bold text-gray-900 dark:text-gray-50 mb-6 tracking-tight">
-            Free Network Rail PTS Practice Test 2026
+            Free Network Rail PTS Practice Test 2027
           </h1>
           <ExamLandingHero
             dashboardHref="/network-rail-pts/dashboard"

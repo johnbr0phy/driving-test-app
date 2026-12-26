@@ -8,7 +8,7 @@ import { getExamV2, v2Routes } from "@/lib/v2/registry";
 import { translatedLandingQuestions } from "@/lib/v2/spanishLandingQuestions";
 
 export const metadata: Metadata = {
-  title: "Examen blanc AZ-900 en français | Tigertest",
+  title: "Examen blanc AZ-900 en français 2027 | Tigertest",
   robots: { index: false, follow: true },
 };
 
@@ -20,7 +20,7 @@ export default async function AzureFrenchLanding() {
       <div className="bg-gradient-to-b from-brand-light to-white dark:to-transparent">
         <LandingLanguageLink examId="az900" lang="fr" />
         <div className="mx-auto max-w-4xl px-6 py-12 text-center md:py-20">
-          <h1 className="mb-6 text-4xl font-bold tracking-tight md:text-5xl">{exam.name}</h1>
+          <h1 className="mb-6 text-4xl font-bold tracking-tight md:text-5xl">{exam.name} 2027</h1>
           <ExamLandingHeroClient lang="fr" dashboardHref={dashboardHref} shortName="AZ-900"
             subtitle="Entraînez-vous en français sur les notions de cloud, les services Azure et la gouvernance. Gratuit pour commencer, sans compte."
             shots={{ mobile: "/landing/az900-mobile.png", desktop: "/landing/az900-desktop.png" }}

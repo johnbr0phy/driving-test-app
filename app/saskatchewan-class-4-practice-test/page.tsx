@@ -17,7 +17,7 @@ import { examOffers } from "@/lib/examSeo";
 const siteUrl = SITE_URL;
 const path = "/saskatchewan-class-4-practice-test";
 
-const title = "Free Saskatchewan Class 4 Practice Test 2026 - SGI Passenger Vehicles";
+const title = "Free Saskatchewan Class 4 Practice Test 2027 - SGI Passenger Vehicles";
 const metaDescription =
   "Practise for SGI's Class 4 paper with four 10-question tests on taxis, ambulances and small buses. Review every answer and start free.";
 const description =
@@ -152,7 +152,7 @@ export default function Cask4LandingPage() {
         <div className="absolute inset-0 bg-gradient-to-b from-brand-light to-white dark:to-transparent pointer-events-none" />
         <div className="relative max-w-4xl mx-auto px-6 pt-16 pb-20 md:pt-24 md:pb-28 text-center">
           <h1 className="text-4xl md:text-5xl lg:text-6xl font-bold text-gray-900 dark:text-gray-50 mb-6 tracking-tight">
-            Free Saskatchewan Class 4 Practice Test 2026
+            Free Saskatchewan Class 4 Practice Test 2027
           </h1>
           <ExamLandingHero
             dashboardHref="/saskatchewan-class-4/dashboard"

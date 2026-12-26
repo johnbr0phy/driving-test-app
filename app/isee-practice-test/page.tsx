@@ -15,7 +15,7 @@ import { examOffers } from "@/lib/examSeo";
 
 const siteUrl = SITE_URL;
 
-const title = "Free ISEE Practice Test 2026 - Middle Level, Timed, All Four Sections";
+const title = "Free ISEE Practice Test 2027 - Middle Level, Timed, All Four Sections";
 const metaDescription =
   "Free ISEE Middle Level practice for students applying to grades 7 and 8: Verbal Reasoning, Quantitative Reasoning, Reading Comprehension and Math Achievement, timed at the real pace, with an explanation for every question.";
 const description =
@@ -81,7 +81,7 @@ const jsonLd = {
   "@graph": [
     {
       "@type": "WebApplication",
-      name: "Tigertest - Free ISEE Middle Level Practice Test",
+      name: "Tigertest - Free ISEE Middle Level Practice Test 2027",
       description,
       url: `${siteUrl}/isee-practice-test`,
       applicationCategory: "EducationalApplication",

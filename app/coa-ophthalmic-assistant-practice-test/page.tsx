@@ -17,7 +17,7 @@ import { examOffers } from "@/lib/examSeo";
 const siteUrl = SITE_URL;
 const path = "/coa-ophthalmic-assistant-practice-test";
 
-const title = "Free COA Ophthalmic Assistant Practice Test 2026 - IJCAHPO Exam Prep";
+const title = "Free COA Ophthalmic Assistant Practice Test 2027 - IJCAHPO Exam Prep";
 const metaDescription =
   "COA exam practice: 200 original questions on history taking, visual acuity, pupils, tonometry, refraction, pharmacology and patient services. Start free.";
 const description =
@@ -27,7 +27,7 @@ export const metadata: Metadata = {
   title,
   description: metaDescription,
   keywords:
-    "COA practice test, certified ophthalmic assistant practice exam, IJCAHPO COA exam questions, JCAHPO COA practice test, ophthalmic assistant exam 2026, COA exam prep, ophthalmic assistant certification test",
+    "COA practice test, certified ophthalmic assistant practice exam, IJCAHPO COA exam questions, JCAHPO COA practice test, ophthalmic assistant exam 2027, COA exam prep, ophthalmic assistant certification test",
   alternates: {
     canonical: `${siteUrl}${path}`,
   },
@@ -154,7 +154,7 @@ export default function CoaLandingPage() {
         <div className="absolute inset-0 bg-gradient-to-b from-brand-light to-white dark:to-transparent pointer-events-none" />
         <div className="relative max-w-4xl mx-auto px-6 pt-16 pb-20 md:pt-24 md:pb-28 text-center">
           <h1 className="text-4xl md:text-5xl lg:text-6xl font-bold text-gray-900 dark:text-gray-50 mb-6 tracking-tight">
-            Free COA Ophthalmic Assistant Practice Test 2026
+            Free COA Ophthalmic Assistant Practice Test 2027
           </h1>
           <ExamLandingHero
             dashboardHref="/coa/dashboard"

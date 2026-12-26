@@ -16,7 +16,7 @@ import { examLandingAlternates, examOffers } from "@/lib/examSeo";
 const siteUrl = SITE_URL;
 const path = "/california-rbs-practice-test";
 
-const title = "Free California RBS Practice Test 2026 - ABC Alcohol Server Exam Prep";
+const title = "Free California RBS Practice Test 2027 - ABC Alcohol Server Exam Prep";
 const metaDescription =
   "California RBS practice test: 150 original questions on California liquor law, checking ID, intoxication, refusing service and BAC, with the ABC exam's 70% pass mark. Start free.";
 const description =
@@ -26,7 +26,7 @@ export const metadata: Metadata = {
   title,
   description: metaDescription,
   keywords:
-    "California RBS practice test, ABC RBS exam questions, California alcohol server certification test, RBS exam answers practice, California bartender certification exam, responsible beverage service California, RBS portal exam prep 2026",
+    "California RBS practice test, ABC RBS exam questions, California alcohol server certification test, RBS exam answers practice, California bartender certification exam, responsible beverage service California, RBS portal exam prep 2027",
   alternates: {
     canonical: `${siteUrl}${path}`,
     languages: examLandingAlternates("calrbs"),
@@ -137,7 +137,7 @@ export default function CalrbsLandingPage() {
         <div className="absolute inset-0 bg-gradient-to-b from-brand-light to-white dark:to-transparent pointer-events-none" />
         <div className="relative max-w-4xl mx-auto px-6 pt-16 pb-20 md:pt-24 md:pb-28 text-center">
           <h1 className="text-4xl md:text-5xl lg:text-6xl font-bold text-gray-900 dark:text-gray-50 mb-6 tracking-tight">
-            Free California RBS Practice Test 2026
+            Free California RBS Practice Test 2027
           </h1>
           <ExamLandingHero
             dashboardHref="/california-rbs/dashboard"

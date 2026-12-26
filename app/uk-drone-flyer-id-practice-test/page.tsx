@@ -13,7 +13,7 @@ import { examOffers } from "@/lib/examSeo";
 
 const siteUrl = SITE_URL;
 
-const title = "Free UK Drone Flyer ID Practice Test 2026 - CAA Theory Questions";
+const title = "Free UK Drone Flyer ID Practice Test 2027 - CAA Theory Questions";
 const metaDescription =
   "Free-to-start UK drone Flyer ID practice test: 200 original questions on the CAA Drone Code and the A2 CofC theory, five 40-question practice tests and four training sets, every answer explained.";
 const description =
@@ -71,7 +71,7 @@ const jsonLd = {
   "@graph": [
     {
       "@type": "WebApplication",
-      name: "Tigertest - Free UK Drone Flyer ID Practice Test",
+      name: "Tigertest - Free UK Drone Flyer ID Practice Test 2027",
       description,
       url: `${siteUrl}/uk-drone-flyer-id-practice-test`,
       applicationCategory: "EducationalApplication",
@@ -117,7 +117,7 @@ export default function UkDroneLandingPage() {
         <div className="absolute inset-0 bg-gradient-to-b from-brand-light to-white dark:to-transparent pointer-events-none" />
         <div className="relative max-w-4xl mx-auto px-6 pt-16 pb-20 md:pt-24 md:pb-28 text-center">
           <h1 className="text-4xl md:text-5xl lg:text-6xl font-bold text-gray-900 dark:text-gray-50 mb-6 tracking-tight">
-            Free UK Drone Flyer ID Practice Test 2026
+            Free UK Drone Flyer ID Practice Test 2027
           </h1>
           <ExamLandingHero
             dashboardHref="/uk-drone-flyer-id/dashboard"

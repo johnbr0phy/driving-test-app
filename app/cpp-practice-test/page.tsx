@@ -17,7 +17,7 @@ import { examOffers } from "@/lib/examSeo";
 const siteUrl = SITE_URL;
 const path = "/cpp-practice-test";
 
-const title = "Free CPP Practice Test 2026 - Certified Payroll Professional Exam Prep";
+const title = "Free CPP Practice Test 2027 - Certified Payroll Professional Exam Prep";
 const metaDescription =
   "CPP practice test: 200 original Certified Payroll Professional questions on the 2026 PayrollOrg outline, from FLSA and fringe benefits to audits. Start free.";
 const description =
@@ -27,7 +27,7 @@ export const metadata: Metadata = {
   title,
   description: metaDescription,
   keywords:
-    "CPP practice test, Certified Payroll Professional practice exam, CPP exam questions, PayrollOrg CPP, CPP certification 2026, payroll certification practice test, CPP exam prep",
+    "CPP practice test, Certified Payroll Professional practice exam, CPP exam questions, PayrollOrg CPP, CPP certification 2027, payroll certification practice test, CPP exam prep",
   alternates: {
     canonical: `${siteUrl}${path}`,
   },
@@ -147,7 +147,7 @@ export default function CppLandingPage() {
         <div className="absolute inset-0 bg-gradient-to-b from-brand-light to-white dark:to-transparent pointer-events-none" />
         <div className="relative max-w-4xl mx-auto px-6 pt-16 pb-20 md:pt-24 md:pb-28 text-center">
           <h1 className="text-4xl md:text-5xl lg:text-6xl font-bold text-gray-900 dark:text-gray-50 mb-6 tracking-tight">
-            Free CPP Practice Test 2026
+            Free CPP Practice Test 2027
           </h1>
           <ExamLandingHero
             dashboardHref="/cpp/dashboard"

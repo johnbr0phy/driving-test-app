@@ -16,7 +16,7 @@ import { examOffers } from "@/lib/examSeo";
 const siteUrl = SITE_URL;
 const path = "/fdny-p15-practice-test";
 
-const title = "Free FDNY P-15 Practice Test 2026 - Motor Fuel Dispensing";
+const title = "Free FDNY P-15 Practice Test 2027 - Motor Fuel Dispensing";
 const metaDescription =
   "Prepare for the FDNY P-15 exam with 100 original questions on fuel deliveries, dispensing, spills and fire safety. Take a 25-question practice test. Start free.";
 const description =
@@ -151,7 +151,7 @@ export default function Fdnyp15LandingPage() {
         <div className="absolute inset-0 bg-gradient-to-b from-brand-light to-white dark:to-transparent pointer-events-none" />
         <div className="relative max-w-4xl mx-auto px-6 pt-16 pb-20 md:pt-24 md:pb-28 text-center">
           <h1 className="text-4xl md:text-5xl lg:text-6xl font-bold text-gray-900 dark:text-gray-50 mb-6 tracking-tight">
-            Free FDNY P-15 Practice Test 2026
+            Free FDNY P-15 Practice Test 2027
           </h1>
           <ExamLandingHero
             dashboardHref="/fdny-p15/dashboard"

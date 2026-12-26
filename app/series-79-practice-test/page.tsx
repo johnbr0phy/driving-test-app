@@ -16,7 +16,7 @@ import { examOffers } from "@/lib/examSeo";
 const siteUrl = SITE_URL;
 const path = "/series-79-practice-test";
 
-const title = "Free Series 79 Investment Banking Representative Practice Test 2026 - FINRA Prep";
+const title = "Free Series 79 Investment Banking Representative Practice Test 2027 - FINRA Prep";
 const metaDescription =
   "Series 79 practice: 200 original questions on financial analysis, valuation, due diligence, offerings, syndicates, M&A and tender offers. Start free.";
 const description =
@@ -26,7 +26,7 @@ export const metadata: Metadata = {
   title,
   description: metaDescription,
   keywords:
-    "Series 79 practice test, Series 79 exam questions, FINRA investment banking representative exam, series 79 study, investment banking license exam, series 79 practice exam 2026, SIE and Series 79",
+    "Series 79 practice test, Series 79 exam questions, FINRA investment banking representative exam, series 79 study, investment banking license exam, series 79 practice exam 2027, SIE and Series 79",
   alternates: {
     canonical: `${siteUrl}${path}`,
   },
@@ -134,7 +134,7 @@ export default function Series79LandingPage() {
         <div className="absolute inset-0 bg-gradient-to-b from-brand-light to-white dark:to-transparent pointer-events-none" />
         <div className="relative max-w-4xl mx-auto px-6 pt-16 pb-20 md:pt-24 md:pb-28 text-center">
           <h1 className="text-4xl md:text-5xl lg:text-6xl font-bold text-gray-900 dark:text-gray-50 mb-6 tracking-tight">
-            Free Series 79 Investment Banking Representative Practice Test 2026
+            Free Series 79 Investment Banking Representative Practice Test 2027
           </h1>
           <ExamLandingHero
             dashboardHref="/series-79/dashboard"

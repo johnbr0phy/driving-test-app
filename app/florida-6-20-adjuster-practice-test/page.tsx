@@ -13,7 +13,7 @@ import { examOffers } from "@/lib/examSeo";
 
 const siteUrl = SITE_URL;
 
-const title = "Florida 6-20 Adjuster Practice Test 2026 - Free All-Lines Adjuster Exam Questions";
+const title = "Florida 6-20 Adjuster Practice Test 2027 - Free All-Lines Adjuster Exam Questions";
 const metaDescription =
   "Free Florida 6-20 all-lines adjuster practice: 200 original questions on the content outline effective January 1, 2026, four 50-question mock tests weighted like the real exam, every answer explained.";
 const description =
@@ -23,7 +23,7 @@ export const metadata: Metadata = {
   title,
   description: metaDescription,
   keywords:
-    "florida 6-20 practice test, florida all lines adjuster exam, 6-20 adjuster license exam questions, florida adjuster practice test, pearson vue florida adjuster, florida claims adjuster test, 7-20 adjuster, 70-20 designated home state adjuster, florida adjuster practice test 2026",
+    "florida 6-20 practice test, florida all lines adjuster exam, 6-20 adjuster license exam questions, florida adjuster practice test, pearson vue florida adjuster, florida claims adjuster test, 7-20 adjuster, 70-20 designated home state adjuster, florida adjuster practice test 2027",
   alternates: {
     canonical: `${siteUrl}/florida-6-20-adjuster-practice-test`,
   },
@@ -71,7 +71,7 @@ const jsonLd = {
   "@graph": [
     {
       "@type": "WebApplication",
-      name: "Tigertest - Free Florida 6-20 All-Lines Adjuster Practice Test",
+      name: "Tigertest - Free Florida 6-20 All-Lines Adjuster Practice Test 2027",
       description,
       url: `${siteUrl}/florida-6-20-adjuster-practice-test`,
       applicationCategory: "EducationalApplication",
@@ -120,7 +120,7 @@ export default function FlAdjusterLandingPage() {
         <div className="absolute inset-0 bg-gradient-to-b from-brand-light to-white dark:to-transparent pointer-events-none" />
         <div className="relative max-w-4xl mx-auto px-6 pt-16 pb-20 md:pt-24 md:pb-28 text-center">
           <h1 className="text-4xl md:text-5xl lg:text-6xl font-bold text-gray-900 dark:text-gray-50 mb-6 tracking-tight">
-            Free Florida 6-20 Adjuster Practice Test 2026
+            Free Florida 6-20 Adjuster Practice Test 2027
           </h1>
           <ExamLandingHero
             dashboardHref="/florida-adjuster/dashboard"

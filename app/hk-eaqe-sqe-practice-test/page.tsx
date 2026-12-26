@@ -17,7 +17,7 @@ import { examOffers } from "@/lib/examSeo";
 const siteUrl = SITE_URL;
 const path = "/hk-eaqe-sqe-practice-test";
 
-const title = "Free Hong Kong EAQE and SQE Practice Test 2026 - Estate Agent Exam Prep";
+const title = "Free Hong Kong EAQE and SQE Practice Test 2027 - Estate Agent Exam Prep";
 const metaDescription =
   "Hong Kong EAQE and SQE practice: 200 original questions on the Estate Agents Ordinance, Code of Ethics, conveyancing, land search and tenancy. Start free.";
 const description =
@@ -27,7 +27,7 @@ export const metadata: Metadata = {
   title,
   description: metaDescription,
   keywords:
-    "Hong Kong EAQE practice test, SQE estate agent practice exam, Hong Kong estate agent qualifying exam questions, Hong Kong salesperson licence exam, EAA qualifying examination, Estate Agents Ordinance practice questions, Hong Kong property agent exam 2026",
+    "Hong Kong EAQE practice test, SQE estate agent practice exam, Hong Kong estate agent qualifying exam questions, Hong Kong salesperson licence exam, EAA qualifying examination, Estate Agents Ordinance practice questions, Hong Kong property agent exam 2027",
   alternates: {
     canonical: `${siteUrl}${path}`,
   },
@@ -140,7 +140,7 @@ export default function HkeaqeLandingPage() {
         <div className="absolute inset-0 bg-gradient-to-b from-brand-light to-white dark:to-transparent pointer-events-none" />
         <div className="relative max-w-4xl mx-auto px-6 pt-16 pb-20 md:pt-24 md:pb-28 text-center">
           <h1 className="text-4xl md:text-5xl lg:text-6xl font-bold text-gray-900 dark:text-gray-50 mb-6 tracking-tight">
-            Free Hong Kong EAQE and SQE Practice Test 2026
+            Free Hong Kong EAQE and SQE Practice Test 2027
           </h1>
           <ExamLandingHero
             dashboardHref="/hk-eaqe-sqe/dashboard"

@@ -15,7 +15,7 @@ import { examOffers } from "@/lib/examSeo";
 
 const siteUrl = SITE_URL;
 
-const title = "Free GCSE Combined Science Practice Test 2026";
+const title = "Free GCSE Combined Science Practice Test 2027";
 const metaDescription =
   "Free GCSE Combined Science practice: biology, chemistry and physics questions with explanations, two timed practice tests and drills that teach the maths skills first.";
 const description =
@@ -82,7 +82,7 @@ const jsonLd = {
   "@graph": [
     {
       "@type": "WebApplication",
-      name: "Tigertest - Free GCSE Combined Science Practice Test",
+      name: "Tigertest - Free GCSE Combined Science Practice Test 2027",
       description,
       url: `${siteUrl}/gcse-combined-science-practice-test`,
       applicationCategory: "EducationalApplication",

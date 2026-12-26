@@ -13,7 +13,7 @@ import { examOffers } from "@/lib/examSeo";
 
 const siteUrl = SITE_URL;
 
-const title = "NAPOLCOM Exam Reviewer 2026 - Free PNP Entrance Practice Test";
+const title = "NAPOLCOM Exam Reviewer 2027 - Free PNP Entrance Practice Test";
 const metaDescription =
   "Free NAPOLCOM PNP Entrance Exam reviewer: 200 original questions on general information, verbal, quantitative and logical reasoning, four 50-question mock exams and every answer explained.";
 const description =
@@ -23,7 +23,7 @@ export const metadata: Metadata = {
   title,
   description: metaDescription,
   keywords:
-    "napolcom exam reviewer, pnp entrance exam reviewer, napolcom reviewer 2026, pnp entrance examination, napolcom practice test, pnpe reviewer, police entrance exam philippines, napolcom exam questions, patrolman eligibility exam",
+    "napolcom exam reviewer, pnp entrance exam reviewer, napolcom reviewer 2027, pnp entrance examination, napolcom practice test, pnpe reviewer, police entrance exam philippines, napolcom exam questions, patrolman eligibility exam",
   alternates: {
     canonical: `${siteUrl}/napolcom-exam-reviewer-practice-test`,
   },
@@ -71,7 +71,7 @@ const jsonLd = {
   "@graph": [
     {
       "@type": "WebApplication",
-      name: "Tigertest - Free NAPOLCOM Exam Reviewer",
+      name: "Tigertest - Free NAPOLCOM Exam Reviewer 2027",
       description,
       url: `${siteUrl}/napolcom-exam-reviewer-practice-test`,
       applicationCategory: "EducationalApplication",
@@ -122,7 +122,7 @@ export default function NapolcomExamLandingPage() {
         <div className="absolute inset-0 bg-gradient-to-b from-brand-light to-white dark:to-transparent pointer-events-none" />
         <div className="relative max-w-4xl mx-auto px-6 pt-16 pb-20 md:pt-24 md:pb-28 text-center">
           <h1 className="text-4xl md:text-5xl lg:text-6xl font-bold text-gray-900 dark:text-gray-50 mb-6 tracking-tight">
-            Free NAPOLCOM Exam Reviewer 2026
+            Free NAPOLCOM Exam Reviewer 2027
           </h1>
           <ExamLandingHero
             dashboardHref="/napolcom-exam/dashboard"

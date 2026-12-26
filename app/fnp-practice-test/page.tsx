@@ -17,7 +17,7 @@ import { examOffers } from "@/lib/examSeo";
 const siteUrl = SITE_URL;
 const path = "/fnp-practice-test";
 
-const title = "Free FNP Practice Test 2026 - Family Nurse Practitioner Exam Prep";
+const title = "Free FNP Practice Test 2027 - Family Nurse Practitioner Exam Prep";
 const metaDescription =
   "FNP practice: 200 original questions on assessment, diagnosis, prescribing, health promotion and follow-up across the lifespan, on the NPCB FNP-C blueprint. Start free.";
 const description =
@@ -27,7 +27,7 @@ export const metadata: Metadata = {
   title,
   description: metaDescription,
   keywords:
-    "FNP practice test, FNP practice questions, AANP FNP exam, FNP-C practice exam, family nurse practitioner certification exam, NPCB FNP exam 2026, nurse practitioner board exam questions",
+    "FNP practice test, FNP practice questions, AANP FNP exam, FNP-C practice exam, family nurse practitioner certification exam, NPCB FNP exam 2027, nurse practitioner board exam questions",
   alternates: {
     canonical: `${siteUrl}${path}`,
   },
@@ -144,7 +144,7 @@ export default function FnpLandingPage() {
         <div className="absolute inset-0 bg-gradient-to-b from-brand-light to-white dark:to-transparent pointer-events-none" />
         <div className="relative max-w-4xl mx-auto px-6 pt-16 pb-20 md:pt-24 md:pb-28 text-center">
           <h1 className="text-4xl md:text-5xl lg:text-6xl font-bold text-gray-900 dark:text-gray-50 mb-6 tracking-tight">
-            Free FNP Practice Test 2026
+            Free FNP Practice Test 2027
           </h1>
           <ExamLandingHero
             dashboardHref="/fnp/dashboard"

@@ -17,7 +17,7 @@ import { examOffers } from "@/lib/examSeo";
 const siteUrl = SITE_URL;
 const path = "/asa-101-keelboat-sailing-practice-test";
 
-const title = "Free ASA 101 Practice Test 2026 - Basic Keelboat Sailing Exam Prep";
+const title = "Free ASA 101 Practice Test 2027 - Basic Keelboat Sailing Exam Prep";
 const metaDescription =
   "ASA 101 Keelboat Sailing practice: 200 original questions on sailboat parts, sail trim, points of sail, navigation rules, buoys, safety gear and knots. Start free.";
 const description =
@@ -27,7 +27,7 @@ export const metadata: Metadata = {
   title,
   description: metaDescription,
   keywords:
-    "ASA 101 practice test, ASA 101 written exam, basic keelboat sailing test, ASA 101 test questions, keelboat sailing 1 exam, American Sailing Association test, learn to sail quiz, points of sail quiz, sailing navigation rules test 2026",
+    "ASA 101 practice test, ASA 101 written exam, basic keelboat sailing test, ASA 101 test questions, keelboat sailing 1 exam, American Sailing Association test, learn to sail quiz, points of sail quiz, sailing navigation rules test 2027",
   alternates: {
     canonical: `${siteUrl}${path}`,
   },
@@ -140,7 +140,7 @@ export default function Asa101LandingPage() {
         <div className="absolute inset-0 bg-gradient-to-b from-brand-light to-white dark:to-transparent pointer-events-none" />
         <div className="relative max-w-4xl mx-auto px-6 pt-16 pb-20 md:pt-24 md:pb-28 text-center">
           <h1 className="text-4xl md:text-5xl lg:text-6xl font-bold text-gray-900 dark:text-gray-50 mb-6 tracking-tight">
-            Free ASA 101 Practice Test 2026
+            Free ASA 101 Practice Test 2027
           </h1>
           <ExamLandingHero
             dashboardHref="/asa-101/dashboard"

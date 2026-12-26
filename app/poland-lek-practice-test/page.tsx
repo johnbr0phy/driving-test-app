@@ -15,7 +15,7 @@ import { examOffers } from "@/lib/examSeo";
 
 const siteUrl = SITE_URL;
 
-const title = "LEK Practice Test 2026 - Free Poland Medical Final Exam Questions";
+const title = "LEK Practice Test 2027 - Free Poland Medical Final Exam Questions";
 const metaDescription =
   "Free LEK practice test in English: 200 original clinical questions on the CEM thematic structure, four 50-question mock exams and seven training sets, every answer explained.";
 const description =
@@ -48,7 +48,7 @@ export const metadata: Metadata = {
   title,
   description: metaDescription,
   keywords:
-    "lek practice test, lek exam english, lekarski egzamin koncowy, lekarski egzamin końcowy, poland medical final exam, lek questions, cem lek, lek 2026, polish medical licensing exam, lek pytania, testy lek",
+    "lek practice test, lek exam english, lekarski egzamin koncowy, lekarski egzamin końcowy, poland medical final exam, lek questions, cem lek, lek 2027, polish medical licensing exam, lek pytania, testy lek",
   alternates: {
     canonical: `${siteUrl}/poland-lek-practice-test`,
   },
@@ -73,7 +73,7 @@ const jsonLd = {
   "@graph": [
     {
       "@type": "WebApplication",
-      name: "Tigertest - Free LEK Practice Test",
+      name: "Tigertest - Free LEK Practice Test 2027",
       description,
       url: `${siteUrl}/poland-lek-practice-test`,
       applicationCategory: "EducationalApplication",
@@ -129,7 +129,7 @@ export default function PllekLandingPage() {
         <div className="absolute inset-0 bg-gradient-to-b from-brand-light to-white dark:to-transparent pointer-events-none" />
         <div className="relative max-w-4xl mx-auto px-6 pt-16 pb-20 md:pt-24 md:pb-28 text-center">
           <h1 className="text-4xl md:text-5xl lg:text-6xl font-bold text-gray-900 dark:text-gray-50 mb-6 tracking-tight">
-            Free LEK Practice Test 2026
+            Free LEK Practice Test 2027
           </h1>
           <ExamLandingHero
             dashboardHref="/poland-lek-medical-exam/dashboard"

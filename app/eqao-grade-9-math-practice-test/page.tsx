@@ -15,7 +15,7 @@ import { examOffers } from "@/lib/examSeo";
 
 const siteUrl = SITE_URL;
 
-const title = "Free EQAO Grade 9 Math Practice Test - Adaptive";
+const title = "Free EQAO Grade 9 Math Practice Test 2027 - Adaptive";
 const metaDescription =
   "Free EQAO Grade 9 Math practice for Ontario's MTH1W course: two full adaptive practice tests of two sessions, a drill for every strand and every answer explained.";
 const description =
@@ -81,7 +81,7 @@ const jsonLd = {
   "@graph": [
     {
       "@type": "WebApplication",
-      name: "Tigertest - Free EQAO Grade 9 Math Practice Test",
+      name: "Tigertest - Free EQAO Grade 9 Math Practice Test 2027",
       description,
       url: `${siteUrl}/eqao-grade-9-math-practice-test`,
       applicationCategory: "EducationalApplication",
@@ -130,7 +130,7 @@ export default function Eqao9LandingPage() {
         <div className="absolute inset-0 bg-gradient-to-b from-brand-light to-white dark:to-transparent pointer-events-none" />
         <div className="relative max-w-4xl mx-auto px-6 pt-16 pb-20 md:pt-24 md:pb-28 text-center">
           <h1 className="text-4xl md:text-5xl lg:text-6xl font-bold text-gray-900 dark:text-gray-50 mb-6 tracking-tight">
-            Free EQAO Grade 9 Math Practice Test
+            Free EQAO Grade 9 Math Practice Test 2027
           </h1>
           <ExamLandingHero
             dashboardHref="/eqao-grade-9-math/dashboard"

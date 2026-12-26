@@ -17,7 +17,7 @@ import { examOffers } from "@/lib/examSeo";
 const siteUrl = SITE_URL;
 const path = "/salesforce-sales-consultant-practice-test";
 
-const title = "Free Salesforce Agentforce Sales Consultant Practice Test 2026";
+const title = "Free Salesforce Agentforce Sales Consultant Practice Test 2027";
 const metaDescription =
   "Prepare for Salesforce Agentforce Sales Consultant with 200 original questions on forecasts, sales processes, data and AI. Start free.";
 const description =
@@ -136,7 +136,7 @@ export default function SfsalesLandingPage() {
         <div className="absolute inset-0 bg-gradient-to-b from-brand-light to-white dark:to-transparent pointer-events-none" />
         <div className="relative max-w-4xl mx-auto px-6 pt-16 pb-20 md:pt-24 md:pb-28 text-center">
           <h1 className="text-4xl md:text-5xl lg:text-6xl font-bold text-gray-900 dark:text-gray-50 mb-6 tracking-tight">
-            Free Salesforce Agentforce Sales Consultant Practice Test 2026
+            Free Salesforce Agentforce Sales Consultant Practice Test 2027
           </h1>
           <ExamLandingHero
             dashboardHref="/salesforce-sales-consultant/dashboard"

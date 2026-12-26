@@ -17,7 +17,7 @@ import { examLandingAlternates, examOffers } from "@/lib/examSeo";
 const siteUrl = SITE_URL;
 const path = "/abo-optician-practice-test";
 
-const title = "Free ABO Optician Practice Test 2026 - NOCE Basic Exam Prep";
+const title = "Free ABO Optician Practice Test 2027 - NOCE Basic Exam Prep";
 const metaDescription =
   "ABO Basic (NOCE) practice: 200 original questions on ophthalmic optics, lenses and frames, the lensometer, dispensing and regulations. Start free.";
 const description =
@@ -27,7 +27,7 @@ export const metadata: Metadata = {
   title,
   description: metaDescription,
   keywords:
-    "ABO practice test, ABO exam practice questions, NOCE practice test, optician certification practice exam, ABO basic exam 2026, National Opticianry Competency Examination, opticianry practice questions, ABO NCLE exam prep",
+    "ABO practice test, ABO exam practice questions, NOCE practice test, optician certification practice exam, ABO basic exam 2027, National Opticianry Competency Examination, opticianry practice questions, ABO NCLE exam prep",
   alternates: {
     canonical: `${siteUrl}${path}`,
     languages: examLandingAlternates("abo"),
@@ -147,7 +147,7 @@ export default function AboLandingPage() {
         <div className="absolute inset-0 bg-gradient-to-b from-brand-light to-white dark:to-transparent pointer-events-none" />
         <div className="relative max-w-4xl mx-auto px-6 pt-16 pb-20 md:pt-24 md:pb-28 text-center">
           <h1 className="text-4xl md:text-5xl lg:text-6xl font-bold text-gray-900 dark:text-gray-50 mb-6 tracking-tight">
-            Free ABO Optician Practice Test 2026
+            Free ABO Optician Practice Test 2027
           </h1>
           <ExamLandingHero
             dashboardHref="/abo-optician/dashboard"

@@ -16,7 +16,7 @@ import { examOffers } from "@/lib/examSeo";
 
 const siteUrl = SITE_URL;
 
-const title = "Free Barber Practice Test 2026 - State Board Theory Exam Prep";
+const title = "Free Barber Practice Test 2027 - State Board Theory Exam Prep";
 const metaDescription =
   "Free barber state board practice tests: 200 original questions on infection control, anatomy, implements, haircutting, chemical services, shaving and facials. All explained.";
 const description =
@@ -26,7 +26,7 @@ export const metadata: Metadata = {
   title,
   description: metaDescription,
   keywords:
-    "barber practice test, barber state board practice test, NIC barber theory exam practice, barber written exam questions, barber license test prep 2026, free barber practice test",
+    "barber practice test, barber state board practice test, NIC barber theory exam practice, barber written exam questions, barber license test prep 2027, free barber practice test",
   alternates: {
     canonical: `${siteUrl}/barber-practice-test`,
   },
@@ -129,7 +129,7 @@ export default function BarberLandingPage() {
         <div className="absolute inset-0 bg-gradient-to-b from-brand-light to-white dark:to-transparent pointer-events-none" />
         <div className="relative max-w-4xl mx-auto px-6 pt-16 pb-20 md:pt-24 md:pb-28 text-center">
           <h1 className="text-4xl md:text-5xl lg:text-6xl font-bold text-gray-900 dark:text-gray-50 mb-6 tracking-tight">
-            Free Barber Practice Test 2026
+            Free Barber Practice Test 2027
           </h1>
           <ExamLandingHero
             dashboardHref="/barber/dashboard"

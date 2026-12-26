@@ -15,7 +15,7 @@ import { examOffers } from "@/lib/examSeo";
 
 const siteUrl = SITE_URL;
 
-const title = "Building Regulations Practice Test 2026 - Free Approved Documents Quiz";
+const title = "Building Regulations Practice Test 2027 - Free Approved Documents Quiz";
 const metaDescription =
   "Free Building Regulations practice for England: 200 original questions on Approved Documents A to T, from structure and fire safety to ventilation, drainage and Part L.";
 const description =
@@ -121,7 +121,7 @@ export default function UkbregsLandingPage() {
         <div className="absolute inset-0 bg-gradient-to-b from-brand-light to-white dark:to-transparent pointer-events-none" />
         <div className="relative max-w-4xl mx-auto px-6 pt-16 pb-20 md:pt-24 md:pb-28 text-center">
           <h1 className="text-4xl md:text-5xl lg:text-6xl font-bold text-gray-900 dark:text-gray-50 mb-6 tracking-tight">
-            Free Building Regulations Practice Test 2026
+            Free Building Regulations Practice Test 2027
           </h1>
           <ExamLandingHero
             dashboardHref="/building-regulations/dashboard"

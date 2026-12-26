@@ -13,7 +13,7 @@ import { examOffers } from "@/lib/examSeo";
 
 const siteUrl = SITE_URL;
 
-const title = "Free ACCUPLACER Practice Test 2026 - Reading & Math";
+const title = "Free ACCUPLACER Practice Test 2027 - Reading & Math";
 const metaDescription =
   "Free ACCUPLACER practice tests: 200 Next-Gen questions on reading, writing, arithmetic, QAS and advanced algebra, with the key step on every math answer.";
 const description =
@@ -23,7 +23,7 @@ export const metadata: Metadata = {
   title,
   description: metaDescription,
   keywords:
-    "ACCUPLACER practice test, ACCUPLACER math practice, ACCUPLACER reading practice test, ACCUPLACER writing practice, Next-Generation ACCUPLACER, college placement test practice 2026, free ACCUPLACER practice test",
+    "ACCUPLACER practice test, ACCUPLACER math practice, ACCUPLACER reading practice test, ACCUPLACER writing practice, Next-Generation ACCUPLACER, college placement test practice 2027, free ACCUPLACER practice test",
   alternates: {
     canonical: `${siteUrl}/accuplacer-practice-test`,
   },
@@ -133,7 +133,7 @@ export default function AccuplacerLandingPage() {
         <div className="absolute inset-0 bg-gradient-to-b from-brand-light to-white dark:to-transparent pointer-events-none" />
         <div className="relative max-w-4xl mx-auto px-6 pt-16 pb-20 md:pt-24 md:pb-28 text-center">
           <h1 className="text-4xl md:text-5xl lg:text-6xl font-bold text-gray-900 dark:text-gray-50 mb-6 tracking-tight">
-            Free ACCUPLACER Practice Test 2026
+            Free ACCUPLACER Practice Test 2027
           </h1>
           <ExamLandingHero
             dashboardHref="/accuplacer/dashboard"

@@ -17,7 +17,7 @@ import { examLandingAlternates, examOffers } from "@/lib/examSeo";
 const siteUrl = SITE_URL;
 const path = "/florida-cam-practice-test";
 
-const title = "Free Florida CAM Practice Test 2026 - Community Association Manager Exam Prep";
+const title = "Free Florida CAM Practice Test 2027 - Community Association Manager Exam Prep";
 const metaDescription =
   "Florida CAM practice test: 200 original questions on condo and HOA law, meetings, elections, budgets, reserves, SIRS, insurance and maintenance. Start free.";
 const description =
@@ -27,7 +27,7 @@ export const metadata: Metadata = {
   title,
   description: metaDescription,
   keywords:
-    "Florida CAM practice test, Florida CAM exam questions, community association manager practice exam, CAM license Florida, Florida CAM exam 2026, condo manager license test, HOA manager license Florida, chapter 718 practice questions",
+    "Florida CAM practice test, Florida CAM exam questions, community association manager practice exam, CAM license Florida, Florida CAM exam 2027, condo manager license test, HOA manager license Florida, chapter 718 practice questions",
   alternates: {
     canonical: `${siteUrl}${path}`,
     languages: examLandingAlternates("flcam"),
@@ -146,7 +146,7 @@ export default function FlcamLandingPage() {
         <div className="absolute inset-0 bg-gradient-to-b from-brand-light to-white dark:to-transparent pointer-events-none" />
         <div className="relative max-w-4xl mx-auto px-6 pt-16 pb-20 md:pt-24 md:pb-28 text-center">
           <h1 className="text-4xl md:text-5xl lg:text-6xl font-bold text-gray-900 dark:text-gray-50 mb-6 tracking-tight">
-            Free Florida CAM Practice Test 2026
+            Free Florida CAM Practice Test 2027
           </h1>
           <ExamLandingHero
             dashboardHref="/florida-cam/dashboard"

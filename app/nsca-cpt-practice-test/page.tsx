@@ -13,7 +13,7 @@ import { examLandingAlternates, examOffers } from "@/lib/examSeo";
 
 const siteUrl = SITE_URL;
 
-const title = "Free NSCA-CPT Practice Test 2026 - Questions with Explanations";
+const title = "Free NSCA-CPT Practice Test 2027 - Questions with Explanations";
 const metaDescription =
   "Free NSCA-CPT practice: 200 original questions on NSCA's July 2025 content outline, four 50-question mock tests weighted like the real exam, every answer explained.";
 const description =
@@ -23,7 +23,7 @@ export const metadata: Metadata = {
   title,
   description: metaDescription,
   keywords:
-    "nsca cpt practice test, nsca-cpt practice test, nsca personal trainer exam questions, nsca certified personal trainer exam, national strength and conditioning association exam, nsca cpt 2026",
+    "nsca cpt practice test, nsca-cpt practice test, nsca personal trainer exam questions, nsca certified personal trainer exam, national strength and conditioning association exam, nsca cpt 2027",
   alternates: {
     canonical: `${siteUrl}/nsca-cpt-practice-test`,
     languages: examLandingAlternates("nscacpt"),
@@ -72,7 +72,7 @@ const jsonLd = {
   "@graph": [
     {
       "@type": "WebApplication",
-      name: "Tigertest - Free NSCA-CPT Practice Test",
+      name: "Tigertest - Free NSCA-CPT Practice Test 2027",
       description,
       url: `${siteUrl}/nsca-cpt-practice-test`,
       applicationCategory: "EducationalApplication",
@@ -118,7 +118,7 @@ export default function NscaCptLandingPage() {
         <div className="absolute inset-0 bg-gradient-to-b from-brand-light to-white dark:to-transparent pointer-events-none" />
         <div className="relative max-w-4xl mx-auto px-6 pt-16 pb-20 md:pt-24 md:pb-28 text-center">
           <h1 className="text-4xl md:text-5xl lg:text-6xl font-bold text-gray-900 dark:text-gray-50 mb-6 tracking-tight">
-            Free NSCA-CPT Practice Test 2026
+            Free NSCA-CPT Practice Test 2027
           </h1>
           <ExamLandingHero
             dashboardHref="/nsca-cpt/dashboard"

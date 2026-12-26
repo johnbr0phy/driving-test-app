@@ -16,7 +16,7 @@ import { examOffers } from "@/lib/examSeo";
 
 const siteUrl = SITE_URL;
 
-const title = "Free Microsoft SC-200 Practice Test 2026";
+const title = "Free Microsoft SC-200 Practice Test 2027";
 const metaDescription =
   "Free SC-200 practice tests: 212 original questions on Defender XDR, Microsoft Sentinel, KQL hunting, detections and incident response, all explained.";
 const description =
@@ -53,7 +53,7 @@ export const metadata: Metadata = {
   title,
   description: metaDescription,
   keywords:
-    "SC-200 practice test, Microsoft SC-200 practice exam, free SC-200 questions, Security Operations Analyst practice test, SC-200 exam prep 2026, Microsoft Sentinel practice questions, Defender XDR practice test, KQL practice questions",
+    "SC-200 practice test, Microsoft SC-200 practice exam, free SC-200 questions, Security Operations Analyst practice test, SC-200 exam prep 2027, Microsoft Sentinel practice questions, Defender XDR practice test, KQL practice questions",
   alternates: {
     languages: v2LandingAlternates("sc200"),
     canonical: `${siteUrl}/sc-200-practice-test`,
@@ -129,7 +129,7 @@ export default function Sc200LandingPage() {
         <LandingLanguageLink examId="sc200" lang="en" />
         <div className="relative max-w-4xl mx-auto px-6 pt-16 pb-20 md:pt-24 md:pb-28 text-center">
           <h1 className="text-4xl md:text-5xl lg:text-6xl font-bold text-gray-900 dark:text-gray-50 mb-6 tracking-tight">
-            Free Microsoft SC-200 Practice Test 2026
+            Free Microsoft SC-200 Practice Test 2027
           </h1>
           <ExamLandingHero
             lang="en"

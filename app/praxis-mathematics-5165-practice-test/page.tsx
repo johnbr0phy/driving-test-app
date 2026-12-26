@@ -16,7 +16,7 @@ import { examOffers } from "@/lib/examSeo";
 const siteUrl = SITE_URL;
 const path = "/praxis-mathematics-5165-practice-test";
 
-const title = "Free Praxis Mathematics 5165 Practice Test 2026";
+const title = "Free Praxis Mathematics 5165 Practice Test 2027";
 const metaDescription =
   "Practice for Praxis Mathematics 5165 with 200 original questions, worked answers and four shorter tests across the six secondary math topics.";
 const description =
@@ -145,7 +145,7 @@ export default function Praxis5165LandingPage() {
         <div className="absolute inset-0 bg-gradient-to-b from-brand-light to-white dark:to-transparent pointer-events-none" />
         <div className="relative max-w-4xl mx-auto px-6 pt-16 pb-20 md:pt-24 md:pb-28 text-center">
           <h1 className="text-4xl md:text-5xl lg:text-6xl font-bold text-gray-900 dark:text-gray-50 mb-6 tracking-tight">
-            Free Praxis Mathematics 5165 Practice Test 2026
+            Free Praxis Mathematics 5165 Practice Test 2027
           </h1>
           <ExamLandingHero
             dashboardHref="/praxis-mathematics-5165/dashboard"

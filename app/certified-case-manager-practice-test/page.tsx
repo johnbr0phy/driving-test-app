@@ -17,7 +17,7 @@ import { examOffers } from "@/lib/examSeo";
 const siteUrl = SITE_URL;
 const path = "/certified-case-manager-practice-test";
 
-const title = "Free Certified Case Manager (CCM) Practice Test 2026";
+const title = "Free Certified Case Manager (CCM) Practice Test 2027";
 const metaDescription =
   "Study for the Certified Case Manager (CCM) exam with 200 questions and explanations on care plans, benefits, client support, rehabilitation and ethics.";
 const description =
@@ -138,7 +138,7 @@ export default function CcmLandingPage() {
         <div className="absolute inset-0 bg-gradient-to-b from-brand-light to-white dark:to-transparent pointer-events-none" />
         <div className="relative max-w-4xl mx-auto px-6 pt-16 pb-20 md:pt-24 md:pb-28 text-center">
           <h1 className="text-4xl md:text-5xl lg:text-6xl font-bold text-gray-900 dark:text-gray-50 mb-6 tracking-tight">
-            Free Certified Case Manager (CCM) Practice Test 2026
+            Free Certified Case Manager (CCM) Practice Test 2027
           </h1>
           <ExamLandingHero
             dashboardHref="/certified-case-manager/dashboard"

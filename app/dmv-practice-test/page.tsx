@@ -22,7 +22,7 @@ import { usPremiumPriceText } from "@/lib/pricing";
 const siteUrl = SITE_URL;
 
 const pageUrl = `${siteUrl}/dmv-practice-test`;
-const title = "Free DMV Practice Test 2026 - All 50 States";
+const title = "Free DMV Practice Test 2027 - All 50 States";
 const description =
   "Free DMV practice tests for all 50 states and DC: 200+ questions per state from the driver's manual, with instant feedback and an explanation on every answer.";
 

@@ -1,0 +1,2279 @@
+{
+  "overlay": {
+    "questions": {
+      "CISM-T1-001": {
+        "stem": "Welches Dokument legt verbindliche konkrete Regeln wie die Mindestlänge von Passwörtern fest?",
+        "explanation": "Standards machen Richtlinien durch verbindliche Einzelvorgaben messbar. Richtlinien formulieren die Absicht, Verfahrensanweisungen beschreiben Schritte und Leitfäden geben Empfehlungen.",
+        "options": [
+          "Richtlinie",
+          "Standard",
+          "Verfahrensanweisung",
+          "Leitfaden"
+        ],
+        "skillLabel": "Richtlinienrahmen"
+      },
+      "CISM-T1-002": {
+        "stem": "Eine neue Kontrolle verändert die Arbeitsweise der Finanzabteilung. Was trägt AM MEISTEN zum Erfolg bei?",
+        "explanation": "Mit den Anwendern entwickelte Kontrollen passen zum Prozess und finden Akzeptanz. Aufgezwungene Kontrollen werden häufig umgangen.",
+        "options": [
+          "Die Finanzabteilung an der Gestaltung beteiligen",
+          "Die Kontrolle an einem ruhigen Feiertagswochenende einführen",
+          "Sie per E-Mail unternehmensweit ankündigen",
+          "Sie im ersten Jahr freiwillig lassen"
+        ],
+        "skillLabel": "Umsetzung von Kontrollen"
+      },
+      "CISM-T1-003": {
+        "stem": "Was ist der HAUPTZWECK eines Vorfallsreaktionsplans?",
+        "explanation": "Der Plan legt Rollen, Schritte und Entscheidungsbefugnisse fest. So werden Vorfälle schnell und einheitlich eingedämmt und ihre Auswirkungen verringert.",
+        "options": [
+          "Schaden durch koordiniertes Handeln begrenzen",
+          "Formularvorgaben des Versicherers erfüllen",
+          "Bei jedem Sicherheitsverstoß eine Person verantwortlich machen",
+          "Den Geschäftskontinuitätsplan ersetzen"
+        ],
+        "skillLabel": "Vorfallsreaktionsplan"
+      },
+      "CISM-T1-004": {
+        "stem": "Während eines Ransomware-Ausbruchs will ein IT-Manager Dateiserver sofort aus Sicherungen wiederherstellen. Was muss ZUERST geschehen?",
+        "explanation": "Solange sich die Schadsoftware ausbreitet, kann sie auch wiederhergestellte Daten verschlüsseln. Die Eindämmung geht der Wiederherstellung voraus. Ein Neuaufbau kann später folgen.",
+        "options": [
+          "Die Ausbreitung stoppen",
+          "Die Domäne komplett neu aufbauen",
+          "Neue Speicherhardware kaufen",
+          "Alle Kunden benachrichtigen"
+        ],
+        "skillLabel": "Eindämmung"
+      },
+      "CISM-T1-005": {
+        "stem": "Was sollte bei einer Bewertung von Informationsrisiken ZUERST ermittelt werden?",
+        "explanation": "Das Risiko bemisst sich am möglichen Verlust. Daher ermittelt man zuerst die betroffenen Schutzobjekte und ihren Geschäftswert. Anschließend bewertet man die zugehörigen Bedrohungen, Schwachstellen und Kontrollen.",
+        "options": [
+          "Versicherungsmöglichkeiten und Prämien",
+          "Prüfungsfeststellungen des Vorjahres",
+          "Schutzobjekte und ihr Wert",
+          "Bereits vorhandene Kontrollen"
+        ],
+        "skillLabel": "Risikobewertung"
+      },
+      "CISM-T1-006": {
+        "stem": "Was ist die WICHTIGSTE Grundlage für die Entwicklung einer Informationssicherheitsstrategie?",
+        "explanation": "Die Strategie soll die geschäftliche Entwicklung unterstützen. Daher stehen Unternehmensziele an erster Stelle. Bedrohungen, Werkzeuge und Prüfungsergebnisse fließen in die Planung ein, geben aber nicht die Richtung vor.",
+        "options": [
+          "Aktueller Werkzeugbestand",
+          "Unternehmensziele",
+          "Neueste Bedrohungsberichte",
+          "Letzte Prüfungsfeststellungen"
+        ],
+        "skillLabel": "Strategieentwicklung"
+      },
+      "CISM-T1-007": {
+        "stem": "Ein Unternehmen stellt einen Onlinedienst ein, weil dessen Risiko die Risikobereitschaft dauerhaft übersteigt. Welche Risikobehandlung ist das?",
+        "explanation": "Die risikoverursachende Tätigkeit zu beenden ist Risikovermeidung. Risikominderung würde das Risiko bei fortbestehendem Dienst senken.",
+        "options": [
+          "Vermeidung",
+          "Minderung",
+          "Akzeptanz",
+          "Übertragung"
+        ],
+        "skillLabel": "Risikobehandlung"
+      },
+      "CISM-T1-008": {
+        "stem": "Wer trägt letztlich die Verantwortung für den Schutz der Unternehmensinformationen?",
+        "explanation": "Die Governance einschließlich der Verantwortung für Informationsrisiken liegt beim obersten Leitungsorgan und der Geschäftsleitung. Der CISO leitet das Programm mit den ihm übertragenen Befugnissen.",
+        "options": [
+          "Leitung des Informationsschutzes",
+          "Oberstes Leitungsorgan und Geschäftsleitung",
+          "Direktion für IT-Betrieb und Infrastruktur",
+          "Interne Revision"
+        ],
+        "skillLabel": "Rechenschaftspflicht"
+      },
+      "CISM-T1-009": {
+        "stem": "Das Unternehmen ersetzt sein Identitätsmanagementwerkzeug. Welches Dokument muss AM EHESTEN neu geschrieben werden?",
+        "explanation": "Verfahrensanweisungen beschreiben werkzeugspezifische Schritte und ändern sich mit dem Werkzeug. Die Absicht der Richtlinie und Standardanforderungen wie der rasche Zugriffsentzug bei Austritt bleiben meist gleich.",
+        "options": [
+          "Programmauftrag",
+          "Grundsatzerklärung",
+          "Verfahrensanweisung",
+          "Standard"
+        ],
+        "skillLabel": "Richtlinienrahmen"
+      },
+      "CISM-T1-010": {
+        "stem": "Wo sollten Sicherheitsprüfungen in den Softwarefreigabeprozess eingebaut werden?",
+        "explanation": "In die gewohnten Phasen integrierte Prüfungen erkennen Mängel früh. So entsteht keine separate Freigabehürde, die Beteiligte überspringen könnten.",
+        "options": [
+          "Erst nach Produktivsetzung",
+          "In eine separate jährliche Prüfung",
+          "In bestehende Phasen der Pipeline",
+          "Auf Anfrage der Entwickler"
+        ],
+        "skillLabel": "Integration von Kontrollen"
+      },
+      "CISM-T1-011": {
+        "stem": "Welche Frage beantwortet eine Geschäftsfolgenanalyse?",
+        "explanation": "Eine Business Impact Analysis (BIA) ermittelt kritische Prozesse, die zeitabhängigen Auswirkungen ihres Ausfalls und die daraus folgenden Wiederherstellungsprioritäten und -ziele.",
+        "options": [
+          "Welche Prozesse sind am wichtigsten und wie schnell müssen sie wieder laufen?",
+          "Welche Anbieter kosten am meisten?",
+          "Welche Angreifer sind aktiv?",
+          "Welche Kontrollen versagten beim letzten Audit?"
+        ],
+        "skillLabel": "Geschäftsfolgenanalyse"
+      },
+      "CISM-T1-012": {
+        "stem": "Ein Laptop könnte Beweismittel für ein Gerichtsverfahren enthalten. Was schützt sie AM BESTEN?",
+        "explanation": "Die Beweismittelkette hält fest, wer wann mit Beweismitteln umging, um ihre gerichtliche Verwertbarkeit zu sichern. Neuinstallation oder Kopieren kann Beweise verändern oder vernichten.",
+        "options": [
+          "Wichtige Dateien auf einen USB-Stick kopieren",
+          "Die Beweismittelkette dokumentieren",
+          "Den Benutzer um eine Erklärung bitten",
+          "Die IT das System neu installieren lassen"
+        ],
+        "skillLabel": "Untersuchung"
+      },
+      "CISM-T1-013": {
+        "stem": "Jeder Sicherheitsverstoß kostet 240.000 US-Dollar. Etwa alle vier Jahre ist einer zu erwarten. Wie hoch ist der erwartete jährliche Verlust in US-Dollar?",
+        "explanation": "Der jährliche Verlusterwartungswert (ALE) ergibt sich aus Einzelschaden mal jährlicher Eintrittshäufigkeit. 240.000 × 0,25 = 60.000 US-Dollar pro Jahr. Division durch fünf oder acht statt vier ergibt 48.000 oder 30.000.",
+        "options": [
+          "20.000",
+          "30.000",
+          "48.000",
+          "60.000"
+        ],
+        "skillLabel": "Risikoanalyse"
+      },
+      "CISM-T1-014": {
+        "stem": "Was sollte die Klassifizierungsstufe eines Informationswerts bestimmen?",
+        "explanation": "Die Klassifizierung spiegelt den Unternehmensschaden bei Verlust von Vertraulichkeit, Integrität oder Verfügbarkeit wider. Hardwarekosten und Nutzerzahlen messen diesen Schaden nicht.",
+        "options": [
+          "Anschaffungskosten der zugehörigen Hardware",
+          "Alter oder Marke des speichernden Systems",
+          "Anzahl der Nutzer",
+          "Folgen einer Offenlegung oder eines Verlusts"
+        ],
+        "skillLabel": "Klassifizierung von Werten"
+      },
+      "CISM-T1-015": {
+        "stem": "Warum sollte man Kontrollen nach der Einführung testen?",
+        "explanation": "Auch gut konzipierte Kontrollen können falsch konfiguriert oder umgangen werden. Tests liefern Belege für die Wirksamkeit im Betrieb.",
+        "options": [
+          "Um ihre vorgesehene Funktion zu bestätigen",
+          "Um Lizenzbedingungen zu erfüllen",
+          "Um die Risikobewertung zu ersetzen",
+          "Um ihre Betriebskosten zu senken"
+        ],
+        "skillLabel": "Kontrollprüfung"
+      },
+      "CISM-T1-016": {
+        "stem": "Welche zwei Zustände vergleicht eine Lückenanalyse bei der Entwicklung einer Sicherheitsstrategie?",
+        "explanation": "Die Strategieentwicklung definiert den Sollzustand, bewertet den Istzustand und plant Maßnahmen zum Schließen der Lücke. Das NIST CSF spricht von Current Profile und Target Profile.",
+        "options": [
+          "Richtlinie und zugehörige Verfahren",
+          "Genehmigtes Budget und tatsächliche Ausgaben",
+          "Inhärentes Risiko und Restrisiko",
+          "Ist- und Sollzustand"
+        ],
+        "skillLabel": "Strategieentwicklung"
+      },
+      "CISM-T1-017": {
+        "stem": "Wer sollte ein Risiko aus einem Vertriebssystem verantworten?",
+        "explanation": "Das Risiko liegt bei der für den Geschäftsprozess verantwortlichen Führungskraft, die es akzeptieren oder seine Behandlung finanzieren kann. Die Sicherheitsfunktion berät und überwacht.",
+        "options": [
+          "Vertriebsleitung",
+          "Administrator der Vertriebsdatenbank",
+          "Leitung der internen Revision",
+          "Manager für Informationsschutz"
+        ],
+        "skillLabel": "Risikoverantwortung"
+      },
+      "CISM-T1-018": {
+        "stem": "Ein Verlust von Bestelldaten aus mehr als zwei Stunden ist inakzeptabel. Welches Ziel wird damit festgelegt?",
+        "explanation": "Das RPO bezeichnet den maximal zulässigen Datenverlust in Zeiteinheiten und bestimmt die Sicherungs- oder Replikationshäufigkeit. Das RTO gibt vor, wie schnell der Dienst wieder verfügbar sein muss.",
+        "options": [
+          "Maximal tolerierbare Ausfallzeit",
+          "Wiederherstellungszeit (RTO)",
+          "Wiederherstellungspunkt (RPO)",
+          "Dienstleistungsziel"
+        ],
+        "skillLabel": "Wiederherstellungsziele"
+      },
+      "CISM-T1-019": {
+        "stem": "Ein Analyst bestätigt den Abfluss von Kundendaten. Wer sollte laut Plan ZUERST informiert werden?",
+        "explanation": "Der Plan leitet bestätigte Vorfälle an die Vorfallsleitung weiter. Diese bezieht Rechtsabteilung, Geschäftsleitung und Kommunikation in Entscheidungen über Benachrichtigungen ein.",
+        "options": [
+          "Die Lokalzeitung",
+          "Die für Vorfälle benannte Leitung",
+          "Sofort jeder betroffene Kunde",
+          "Alle Beschäftigten per E-Mail"
+        ],
+        "skillLabel": "Eskalation"
+      },
+      "CISM-T1-020": {
+        "stem": "Ein neuer CISO soll an die Leitung des IT-Betriebs berichten. Was ist das HAUPTPROBLEM dieses Berichtswegs?",
+        "explanation": "Der IT-Betrieb wird an Verfügbarkeit und Kosten gemessen. Sicherheitsbefunde zu eigenen Systemen könnten daher heruntergespielt werden. Ein Berichtsweg außerhalb der IT sichert der Sicherheitsfunktion Unabhängigkeit.",
+        "options": [
+          "Langsamere Patchzyklen",
+          "Interessenkonflikt",
+          "Geringere technische Kompetenz",
+          "Kleineres Programmbudget"
+        ],
+        "skillLabel": "Organisationsstruktur"
+      },
+      "CISM-T1-021": {
+        "stem": "Warum muss vor der Auswahl von Kontrollen ein Inventar der Schutzobjekte vorliegen?",
+        "explanation": "Das Programm kann nur bekannte Schutzobjekte mit Kontrollen absichern. Nicht erfasste Systeme und Datenspeicher sind eine häufige Ursache von Sicherheitsverletzungen.",
+        "options": [
+          "Supportverträge verlangen es.",
+          "Es legt das Jahresbudget fest.",
+          "Es ersetzt die Risikobewertung.",
+          "Unbekannte Schutzobjekte bleiben ungeschützt."
+        ],
+        "skillLabel": "Identifikation von Werten"
+      },
+      "CISM-T1-022": {
+        "stem": "Wer sollte eine Schlüsselkontrolle prüfen, um das OBJEKTIVSTE Ergebnis zu erzielen?",
+        "explanation": "Unabhängigkeit verhindert die Bewertung der eigenen Arbeit. Betreiber können sich selbst einschätzen, Schlüsselkontrollen erfordern aber unabhängige Prüfungen.",
+        "options": [
+          "Eine vom Betrieb der Kontrolle unabhängige Person",
+          "Der täglich zuständige Administrator",
+          "Ein durch sie eingeschränkter Nutzer",
+          "Der Anbieter, der sie verkauft hat"
+        ],
+        "skillLabel": "Kontrollprüfung"
+      },
+      "CISM-T1-023": {
+        "stem": "Was ist der HAUPTVORTEIL der qualitativen gegenüber der quantitativen Risikoanalyse?",
+        "explanation": "Qualitative Stufen wie hoch, mittel und niedrig lassen sich ohne verlässliche Zahlen schnell anwenden. Genaue Geldbeträge und Kostenvergleiche sind Stärken quantitativer Verfahren.",
+        "options": [
+          "Genaue Schadenszahlen",
+          "Direkter Kostenvergleich",
+          "Völlig objektive Ergebnisse",
+          "Schneller bei dürftiger Zahlenlage"
+        ],
+        "skillLabel": "Risikoanalyse"
+      },
+      "CISM-T1-024": {
+        "stem": "Ein Prozess darf höchstens 24 Stunden ausfallen. Die Systemwiederherstellung dauert 10 Stunden, die Datenprüfung weitere 4 Stunden. Wie viele Stunden nach dem Ausfall muss die Wiederherstellung spätestens beginnen?",
+        "explanation": "Der Prozess muss nach spätestens 24 Stunden wieder laufen. Die Wiederherstellung mit Prüfung dauert 10 + 4 = 14 Stunden. Daher muss sie spätestens 24 − 14 = 10 Stunden nach dem Ausfall beginnen.",
+        "options": [
+          "4",
+          "10",
+          "14",
+          "24"
+        ],
+        "skillLabel": "Wiederherstellungsziele"
+      },
+      "CISM-T1-025": {
+        "stem": "Wer sollte entscheiden, ob eine Sicherheitsverletzung den Aufsichtsbehörden gemeldet werden muss?",
+        "explanation": "Meldepflichten hängen von Gesetzen und Verträgen ab. Die Rechtsberatung bewertet sie und die Geschäftsleitung entscheidet. Analysten liefern die Fakten.",
+        "options": [
+          "Administrator des betroffenen Servers",
+          "Rechtsberatung mit der Geschäftsleitung",
+          "Softwareanbieter",
+          "SOC-Analyst im Nachtdienst"
+        ],
+        "skillLabel": "Benachrichtigung"
+      },
+      "CISM-T1-026": {
+        "stem": "Mehrere Kontrollen kämen zur Behandlung eines Risikos infrage. Welche sollte man normalerweise wählen?",
+        "explanation": "Eine Kontrolle sollte das Risiko zu vertretbaren Kosten auf ein akzeptables Maß senken. Neuheit oder Vertrautheit für Beschäftigte machen sie nicht zur besseren Wahl.",
+        "options": [
+          "Die neueste Technologie",
+          "Die den Beschäftigten bereits vertraute Kontrolle",
+          "Die stärkste Kontrolle unabhängig von den Kosten",
+          "Die kosteneffizienteste Kontrolle"
+        ],
+        "skillLabel": "Auswahl von Kontrollen"
+      },
+      "CISM-T1-027": {
+        "stem": "Was sollte ein Business Case für eine neue Sicherheitsinitiative ZUERST zeigen?",
+        "explanation": "Entscheidungsträger finanzieren Initiativen, die zu vertretbaren Kosten Wert schaffen oder Geschäftsrisiken mindern. Merkmale und Entwürfe stützen die Begründung, reichen allein aber nicht aus.",
+        "options": [
+          "Technische Architektur",
+          "Geschäftlicher Nutzen",
+          "Produktmerkmale des Anbieters",
+          "Schulungsstunden der Beschäftigten"
+        ],
+        "skillLabel": "Business Case"
+      },
+      "CISM-T1-028": {
+        "stem": "Ein Restrisiko liegt knapp über der Risikobereitschaft. Weitere Kontrollen kosten mehr als der mögliche Schaden. Was ist das BESTE Vorgehen?",
+        "explanation": "Ist die Behandlung wirtschaftlich nicht gerechtfertigt, kann eine befugte verantwortliche Person das Risiko akzeptieren. Das wird dokumentiert und regelmäßig überprüft. Die Sicherheitsfunktion darf Geschäftsrisiken nicht stellvertretend akzeptieren.",
+        "options": [
+          "Stillschweigende Akzeptanz durch das Sicherheitsteam",
+          "Weitere Kontrollen ohne Rücksicht auf Kosten",
+          "Streichung aus dem Register",
+          "Formale Akzeptanz durch einen befugten Risikoverantwortlichen"
+        ],
+        "skillLabel": "Risikoakzeptanz"
+      },
+      "CISM-T1-029": {
+        "stem": "In Phishing-Simulationen klickt eine Abteilung immer wieder auf die Links. Was ist die BESTE Reaktion?",
+        "explanation": "Die Ergebnisse zeigen, wo Schulungen ansetzen sollten. Strafen und pauschale Sperren verursachen Unmut oder geschäftliche Nachteile, ohne das Verständnis zu verbessern.",
+        "options": [
+          "Disziplinarmaßnahmen gegen alle",
+          "Alle Links in eingehenden E-Mails blockieren",
+          "Gezielte Schulung dieser Gruppe",
+          "Simulationen für diese Abteilung einstellen"
+        ],
+        "skillLabel": "Sensibilisierung und Schulung"
+      },
+      "CISM-T1-030": {
+        "stem": "Warum sollte man Schweregrade von Vorfällen im Voraus festlegen?",
+        "explanation": "Vereinbarte Schweregradkriterien zeigen dem Einsatzteam, wen es wie schnell informieren muss. So werden ähnliche Vorfälle einheitlich behandelt.",
+        "options": [
+          "Längere und ausführlichere Berichte",
+          "Geringeres Protokollvolumen",
+          "Weniger benachrichtigte Personen",
+          "Einheitliche Eskalation und Reaktion"
+        ],
+        "skillLabel": "Klassifizierung von Vorfällen"
+      },
+      "CISM-T1-031": {
+        "stem": "Schadsoftware wurde entfernt, doch der Eintrittsweg ist unbekannt. Was ist das GRÖSSTE Risiko einer sofortigen Wiederaufnahme des Dienstes?",
+        "explanation": "Solange der Eintrittsweg unbekannt ist, können Angreifer ihn erneut nutzen. Die Grundursache muss vor oder während der Wiederherstellung behoben werden.",
+        "options": [
+          "Erneute Infektion auf demselben Weg",
+          "Höhere Speicherkosten für Sicherungen",
+          "Zusätzliche Überstunden des Einsatzteams",
+          "Verzögerung des nächsten Prüfberichts"
+        ],
+        "skillLabel": "Bereinigung"
+      },
+      "CISM-T1-032": {
+        "stem": "Welcher Faktor beeinflusst AM STÄRKSTEN, ob Beschäftigte Sicherheitsrichtlinien tatsächlich einhalten?",
+        "explanation": "Verhalten folgt dem, was die Organisation schätzt und belohnt. Audits und Werkzeuge helfen, am stärksten fördert aber eine Kultur die Einhaltung, in der Sicherheit zur Arbeit gehört.",
+        "options": [
+          "Häufigkeit der Überprüfungen",
+          "Organisationskultur",
+          "Länge des Richtliniendokuments",
+          "Wahl des Firewallprodukts"
+        ],
+        "skillLabel": "Organisationskultur"
+      },
+      "CISM-T1-033": {
+        "stem": "Eine Kontrolle erkennt ungewöhnliche Zahlungen nach ihrer Ausführung. Um welche Art von Kontrolle handelt es sich?",
+        "explanation": "Aufdeckende Kontrollen erkennen Ereignisse im Nachhinein. Eine vorbeugende Kontrolle würde die Zahlung verhindern.",
+        "options": [
+          "Aufdeckend",
+          "Vorbeugend",
+          "Korrigierend",
+          "Abschreckend"
+        ],
+        "skillLabel": "Gestaltung von Kontrollen"
+      },
+      "CISM-T1-034": {
+        "stem": "Generative KI ermöglicht Angreifern überzeugende Phishing-Nachrichten in jeder Sprache. Wie sollte sich die Risikobewertung ändern?",
+        "explanation": "Eine neue Fähigkeit der Angreifer erhöht die Erfolgsaussichten einer bestehenden Bedrohung. Die Bewertung sollte das bereits vor einem Schaden berücksichtigen.",
+        "options": [
+          "E-Mail-Systeme aus dem Umfang entfernen",
+          "Die Bewertung bis zum ersten Schaden verschieben",
+          "Die Eintrittswahrscheinlichkeit höher einstufen",
+          "Das Schadensausmaß bei E-Mail-Vorfällen geringer einstufen"
+        ],
+        "skillLabel": "Bedrohungslage"
+      },
+      "CISM-T1-035": {
+        "stem": "Wann sollten neue Beschäftigte erstmals für Informationssicherheit sensibilisiert werden?",
+        "explanation": "Schulungen bei der Einarbeitung vermitteln die Erwartungen vor Erteilung des Zugangs. Auffrischungsschulungen halten das Wissen aktuell.",
+        "options": [
+          "Nach einem vollen Dienstjahr",
+          "Nach ihrem ersten Sicherheitsfehler",
+          "Während der Einarbeitung",
+          "Vor dem Ruhestand"
+        ],
+        "skillLabel": "Sensibilisierung und Schulung"
+      },
+      "CISM-T1-036": {
+        "stem": "Warum sollte Sicherheitsarchitektur Teil der Unternehmensarchitektur sein und nicht getrennt entworfen werden?",
+        "explanation": "Die Integration in die Unternehmensarchitektur platziert Kontrollen entlang tatsächlicher Geschäftsprozesse und Datenflüsse. Das kostet weniger als ein nachträglicher Einbau.",
+        "options": [
+          "Die Lizenzierung ist günstiger.",
+          "Kontrollen passen von Anfang an zu den Systemen.",
+          "Richtlinien werden überflüssig.",
+          "Prüfer verlangen ein einziges Diagramm."
+        ],
+        "skillLabel": "Unternehmensarchitektur"
+      },
+      "CISM-T1-037": {
+        "stem": "Welche Kennzahl warnt vor einem wachsenden Risiko, bevor ein Schaden eintritt?",
+        "explanation": "Ein Risikoindikator (KRI) signalisiert früh steigende Risiken, etwa durch einen wachsenden Rückstand ungepatchter Server. Die übrigen Kennzahlen messen die Leistung bei der Durchführung von Aktivitäten.",
+        "options": [
+          "Wachsende Zahl ungepatchter Server",
+          "Schulungen in diesem Quartal",
+          "Wöchentlich geschlossene Tickets je Analyst",
+          "Pünktlich abgeschlossene Projekte"
+        ],
+        "skillLabel": "Risikoüberwachung"
+      },
+      "CISM-T1-038": {
+        "stem": "Welches Prinzip vertraut keinem Benutzer oder Gerät allein aufgrund der Zugehörigkeit zum internen Netzwerk?",
+        "explanation": "Zero Trust prüft jede Anfrage anhand von Identität, Gerät und Kontext statt allein anhand des Netzwerkstandorts. Mehrschichtige Verteidigung kombiniert Kontrollen, kann dem internen Netz aber weiterhin vertrauen.",
+        "options": [
+          "Security by Obscurity",
+          "Mehrschichtige Verteidigung",
+          "Sicherer Zustand bei Ausfall",
+          "Zero Trust"
+        ],
+        "skillLabel": "Sicherheitsarchitektur"
+      },
+      "CISM-T1-039": {
+        "stem": "Welche Gruppe sollte neben der IT-Sicherheit im Vorfallsreaktionsteam vertreten sein?",
+        "explanation": "Vorfälle erfordern Entscheidungen zu Recht, Reputation und Geschäft. Die entsprechenden Funktionen brauchen deshalb fest zugewiesene Rollen im Team.",
+        "options": [
+          "Alle Beschäftigten im Gebäude",
+          "Nur Netzwerkingenieure",
+          "Externe Prüfer und Aufsichtsbehörden",
+          "Rechtsabteilung, Kommunikation und Fachbereiche"
+        ],
+        "skillLabel": "Vorfallsreaktionsteam"
+      },
+      "CISM-T1-040": {
+        "stem": "Was sollte vor der Rückkehr von Systemen in den Produktivbetrieb nach einem Vorfall bestätigt sein?",
+        "explanation": "Es muss überprüft werden, dass Angreifer keinen Zugriff mehr haben und die ausgenutzte Schwachstelle per Patch geschlossen ist. Anschließend sind die Systeme engmaschig zu überwachen.",
+        "options": [
+          "Alle Vorfallsprotokolle sind gelöscht.",
+          "Die Lieferantenrechnung ist freigegeben.",
+          "Die Systeme sind bereinigt und gehärtet.",
+          "Die Pressemitteilung ist versandt."
+        ],
+        "skillLabel": "Wiederherstellung"
+      },
+      "CISM-T1-041": {
+        "stem": "Was sollte geschehen, BEVOR ein Anbieter Zugriff auf sensible Daten erhält?",
+        "explanation": "Die Sicherheitsprüfung vor der Aufnahme eines Anbieters ermöglicht es, Lücken zu schließen oder vertraglich einzupreisen. Nach der Zugriffsfreigabe sinkt die Verhandlungsmacht.",
+        "options": [
+          "Den Vertrag öffentlich bekannt geben",
+          "Die erste Rechnung bezahlen",
+          "Administratorrechte vergeben",
+          "Eine Sicherheitsprüfung des Anbieters durchführen"
+        ],
+        "skillLabel": "Management von Drittanbietern"
+      },
+      "CISM-T1-042": {
+        "stem": "Ein Scan entdeckt eine kritische Schwachstelle auf einem isolierten Server ohne sensible Daten. Wie sollte sie priorisiert werden?",
+        "explanation": "Der technische Schweregrad ist ein Faktor. Welche Funktionen ein System unterstützt und wie erreichbar es ist, bestimmt die Priorität mit. Der Kontext kann die Einstufung erhöhen oder senken.",
+        "options": [
+          "Niedrig, weil nichts gespeichert ist",
+          "Nach Entdeckungsdatum",
+          "Gemäß technischer Einstufung als kritisch",
+          "Nach Wert und Exposition des Servers"
+        ],
+        "skillLabel": "Schwachstellenanalyse"
+      },
+      "CISM-T1-043": {
+        "stem": "Welche Kombination bildet die Ressourcen eines Informationssicherheitsprogramms?",
+        "explanation": "Programme brauchen das Zusammenspiel qualifizierter Menschen, definierter Prozesse und unterstützender Technologie. Werkzeuge allein ergeben kein Programm.",
+        "options": [
+          "Budget, Prüfer und Geschäftspartner",
+          "Server, Firewalls und Laptops",
+          "Richtlinien, Protokolle und Warnungen",
+          "Menschen, Prozesse und Technologie"
+        ],
+        "skillLabel": "Programmressourcen"
+      },
+      "CISM-T1-044": {
+        "stem": "Ab nächstem Jahr gilt für das Unternehmen ein neues Datenschutzgesetz. Was sollte die Sicherheitsleitung ZUERST tun?",
+        "explanation": "Die Lückenanalyse zeigt, welche Kontrollen das Gesetz bereits erfüllen und welche nicht. Erst wenn die Lücken bekannt sind, wählt man Werkzeuge, Überarbeitungen und Schulungen aus.",
+        "options": [
+          "Ein Datenschutz-Compliance-Werkzeug kaufen",
+          "Sofort alle Sicherheitsrichtlinien neu schreiben",
+          "Alle Beschäftigten zum neuen Gesetz schulen",
+          "Bestehende Kontrollen auf Lücken untersuchen"
+        ],
+        "skillLabel": "Gesetzliche und regulatorische Anforderungen"
+      },
+      "CISM-T1-045": {
+        "stem": "Was ist die WESENTLICHE Einschränkung einer Tabletop-Übung?",
+        "explanation": "Eine Tabletop-Übung bespricht Rollen und Entscheidungen ohne Systemeingriffe. Sie ist sicher und günstig, weist aber weder die Wiederherstellung aus Sicherungen noch einen Standortwechsel nach. Das leisten Paralleltests und Tests mit vollständiger Betriebsunterbrechung.",
+        "options": [
+          "Das gesamte Unternehmen muss stillstehen.",
+          "Sie stört immer den Produktivbetrieb.",
+          "Sie kann keine Führungskräfte einbeziehen.",
+          "Sie belegt keine tatsächliche Systemwiederherstellung."
+        ],
+        "skillLabel": "Prüfung von Plänen"
+      },
+      "CISM-T1-046": {
+        "stem": "Bei der Vorfallsnachbereitung wird immer wieder nach Schuldigen gesucht. Was ist das GRÖSSTE Risiko?",
+        "explanation": "Werden Menschen bei der Nachbereitung bestraft, melden sie Fehler und Beinahevorfälle nicht mehr. Damit fehlen Fakten zur Verbesserung der Reaktion. Im Vordergrund sollten Ursachen und Abhilfemaßnahmen stehen.",
+        "options": [
+          "Die Protokolle werden zu groß zur Aufbewahrung.",
+          "Beschäftigte verbergen künftig Fehler.",
+          "Die Nachbereitung dauert zu kurz.",
+          "Tickets werden zu schnell geschlossen."
+        ],
+        "skillLabel": "Nachbereitung von Vorfällen"
+      },
+      "CISM-T1-047": {
+        "stem": "Ein Cloudvertrag erlaubt dem Anbieter, deine Daten ohne Mitteilung an Subunternehmer weiterzugeben. Was sollte die Sicherheitsleitung anstreben?",
+        "explanation": "Auch Subunternehmer, teils als Viert- oder weitere Parteien bezeichnet, verarbeiten die Daten. Der Vertrag sollte ihre Bekanntgabe und die Weitergabe derselben Sicherheitsverpflichtungen verlangen.",
+        "options": [
+          "Eine niedrigere Jahresgebühr",
+          "Offenlegung und Weitergabe der Kontrollpflichten",
+          "Ausschließliche Nutzung eines Rechenzentrums",
+          "Eine kürzere Vertragslaufzeit"
+        ],
+        "skillLabel": "Management von Drittanbietern"
+      },
+      "CISM-T1-048": {
+        "stem": "Warum kann eine Organisation nach ISO/IEC 27001, aber nicht nach ISO/IEC 27002 zertifiziert werden?",
+        "explanation": "Zertifizierungsaudits prüfen die Erfüllung von Anforderungen. ISO/IEC 27001 formuliert Anforderungen an ein ISMS. ISO/IEC 27002 gibt Umsetzungshinweise zu Kontrollen und enthält daher keine zertifizierbaren Anforderungen.",
+        "options": [
+          "27001 behandelt nur Clouddienste.",
+          "27002 wurde 2022 zurückgezogen.",
+          "27002 gilt nur in Europa.",
+          "27001 stellt Anforderungen, 27002 gibt Empfehlungen."
+        ],
+        "skillLabel": "Rahmenwerke und Standards"
+      },
+      "CISM-T1-049": {
+        "stem": "Wer muss sicherstellen, dass eine Kontrolle im Alltag wie vorgesehen funktioniert?",
+        "explanation": "Jede Kontrolle braucht eine benannte verantwortliche Person, die sie betreibt und ihre Funktion bestätigt. Ausschüsse beaufsichtigen und Gutachter prüfen. Keine dieser Rollen betreibt die Kontrolle.",
+        "options": [
+          "Kontrollverantwortlicher",
+          "Planer für Geschäftskontinuität",
+          "Vorsitz des Risikoausschusses",
+          "Externer Gutachter"
+        ],
+        "skillLabel": "Kontrollverantwortung"
+      },
+      "CISM-T1-050": {
+        "stem": "Was macht eine Sicherheitskennzahl für die Leitung AM NÜTZLICHSTEN?",
+        "explanation": "Eine nützliche Kennzahl zeigt Fortschritte bei einem für die Leitung wichtigen Anliegen. Einfach oder häufig erhobene Werte ohne Zielbezug lenken davon ab.",
+        "options": [
+          "Einfache Erhebung mit vorhandenen Werkzeugen",
+          "Übernahme aus einem Anbieter-Dashboard",
+          "Bezug zu einem vereinbarten Ziel",
+          "Tägliche Erstellung"
+        ],
+        "skillLabel": "Programmkennzahlen"
+      },
+      "CISM-T1-051": {
+        "stem": "Zwei Rechenzentren replizieren in Echtzeit. Jedes kann die gesamte Last übernehmen. Welche Anordnung ist das?",
+        "explanation": "Ein gespiegelter Standort läuft synchron zum Produktivbetrieb, ermöglicht fast sofortiges Umschalten und ist am teuersten. Warm und Cold Sites benötigen zuvor Daten oder Ausstattung. Eine gegenseitige Vereinbarung nutzt freie Kapazität eines anderen Unternehmens.",
+        "options": [
+          "Warm Site",
+          "Cold Site",
+          "Gespiegelter Standort",
+          "Gegenseitige Unterstützungsvereinbarung"
+        ],
+        "skillLabel": "Notfallwiederherstellung"
+      },
+      "CISM-T1-052": {
+        "stem": "Welches Werkzeug korreliert Warnungen vieler Systeme AM BESTEN, um einen Angriff zu erkennen?",
+        "explanation": "Ein SIEM sammelt und korreliert Ereignisse aus verschiedenen Quellen und führt zusammengehörige Warnungen zu einem Gesamtbild zusammen. Scanner erkennen Schwachstellen statt laufender Angriffe.",
+        "options": [
+          "Schwachstellenscanner",
+          "SIEM-Plattform",
+          "Passwortmanager",
+          "Tabelle mit Protokollen"
+        ],
+        "skillLabel": "Werkzeuge und Verfahren"
+      },
+      "CISM-T1-053": {
+        "stem": "Eine Kontrolle ist gut konzipiert, doch Beschäftigte lassen sie oft aus. Wo liegt der Mangel?",
+        "explanation": "Ein gutes Konzept, das uneinheitlich angewandt wird, versagt im Betrieb. Bei einem Konzeptionsmangel würde die Kontrolle selbst bei vorschriftsmäßiger Ausführung nicht wirken.",
+        "options": [
+          "Wirksamkeit im Betrieb",
+          "Kontrollziel",
+          "Risikobereitschaft",
+          "Kontrollkonzeption"
+        ],
+        "skillLabel": "Analyse von Kontrollmängeln"
+      },
+      "CISM-T1-054": {
+        "stem": "Welche Vertragsklausel hilft AM MEISTEN, die Sicherheit eines Cloudanbieters fortlaufend zu prüfen?",
+        "explanation": "Ein Prüfrecht oder regelmäßige unabhängige Berichte wie SOC 2 liefern laufend Belege für die anhaltende Wirksamkeit der Kontrollen.",
+        "options": [
+          "Prüfrecht oder unabhängige Prüfberichte",
+          "Ausschließliche Nutzung einer Region",
+          "Festpreis für drei oder fünf Jahre",
+          "Automatische jährliche Vertragsverlängerung"
+        ],
+        "skillLabel": "Management von Drittanbietern"
+      },
+      "CISM-T1-055": {
+        "stem": "Welche ISO/IEC-Norm gibt Hinweise zur Umsetzung von Informationssicherheitskontrollen?",
+        "explanation": "ISO/IEC 27002 gibt Empfehlungen zu Kontrollen. 27001 enthält zertifizierbare ISMS-Anforderungen, 22301 betrifft Geschäftskontinuität und 31000 allgemeines Risikomanagement.",
+        "options": [
+          "ISO/IEC 27002",
+          "ISO/IEC 27001",
+          "ISO 22301",
+          "ISO 31000"
+        ],
+        "skillLabel": "Rahmenwerke und Standards"
+      },
+      "CISM-T1-056": {
+        "stem": "Ein Kundenvertrag verlangt die Verschlüsselung gespeicherter Kundendaten. Wie sollte die Sicherheitsleitung dies behandeln?",
+        "explanation": "Vertragliche Verpflichtungen sind ebenso rechtsverbindlich wie Vorschriften. Sie gehören zu den Compliance-Anforderungen, die das Programm erfüllen und nachverfolgen muss.",
+        "options": [
+          "Als verbindliche Anforderung",
+          "Als wahrscheinliche künftige Prüfungsfeststellung",
+          "Als freiwillige bewährte Praxis",
+          "Als eigene Pflicht des Kunden"
+        ],
+        "skillLabel": "Vertragliche Anforderungen"
+      },
+      "CISM-T1-057": {
+        "stem": "Wie sollte der Vorfallsreaktionsplan zum Geschäftskontinuitätsplan in Beziehung stehen?",
+        "explanation": "Manche Vorfälle führen zu Betriebsunterbrechungen. Die Pläne sollten aufeinander verweisen und festlegen, wann die Kontinuitätsverfahren übernehmen.",
+        "options": [
+          "Verknüpft mit klaren Übergaben",
+          "Vollständig getrennt",
+          "In einem langen Dokument zusammengeführt",
+          "In der Verantwortung unterschiedlicher Prüfer"
+        ],
+        "skillLabel": "Geschäftskontinuität"
+      },
+      "CISM-T1-058": {
+        "stem": "Während der Reaktion auf einen Vorfall hören Beschäftigte Gerüchte über eine Sicherheitsverletzung. Was ist das BESTE Vorgehen?",
+        "explanation": "Einheitliche, freigegebene Meldungen verhindern Gerüchte und das Durchsickern sensibler Details. Schweigen und spontane Einzelerklärungen führen zu Verwirrung.",
+        "options": [
+          "Freigegebene Meldungen über festgelegte Kanäle",
+          "Technische Einzelheiten intern veröffentlichen",
+          "Jede Führungskraft eine eigene Erklärung geben lassen",
+          "Bis zum Ende des Vorfalls schweigen"
+        ],
+        "skillLabel": "Kommunikation bei Vorfällen"
+      },
+      "CISM-T1-059": {
+        "stem": "Die Sicherheitsausgaben werden um ein Viertel gekürzt. Was sollte die Sicherheitsleitung ZUERST tun?",
+        "explanation": "Bei knappen Mitteln sollte das verbleibende Geld den höchsten Risiken dienen. Pauschale Kürzungen bei Projekten oder Schulungen könnten wichtigere Arbeiten treffen als die beibehaltenen.",
+        "options": [
+          "Arbeit nach Risiko neu priorisieren",
+          "Alle neuen Projekte stoppen",
+          "Zuerst das Sensibilisierungsprogramm streichen",
+          "Prüfer um Eingreifen und Entscheidung bitten"
+        ],
+        "skillLabel": "Strategische Planung"
+      },
+      "CISM-T1-060": {
+        "stem": "Ein Team möchte ein System ohne Herstellersupport sechs weitere Monate betreiben. Was sollte eine Ausnahme enthalten?",
+        "explanation": "Eine Richtlinienausnahme sollte befristet, vom Risikoverantwortlichen genehmigt und durch kompensierende Kontrollen abgesichert sein. Bei Ablauf ist sie zu überprüfen.",
+        "options": [
+          "Keine Dokumentation, um Aufwand zu sparen",
+          "Ablaufdatum und kompensierende Kontrollen",
+          "Genehmigung des Anbieters",
+          "Dauerhafte Genehmigung mit Unterschrift der IT-Leitung"
+        ],
+        "skillLabel": "Ausnahmen"
+      },
+      "CISM-T1-061": {
+        "stem": "Wie oft sollte das Sicherheitsprogramm der Geschäftsleitung über seinen Stand berichten?",
+        "explanation": "Regelmäßige Berichte informieren die Leitung über Risiken und Fortschritte, sodass Entscheidungen auch außerhalb von Krisen fallen.",
+        "options": [
+          "Nur auf Anforderung eines Audits",
+          "Regelmäßig nach vereinbartem Zeitplan",
+          "Immer wenn das Budget knapp ist",
+          "Nur nach schweren Vorfällen"
+        ],
+        "skillLabel": "Programmberichterstattung"
+      },
+      "CISM-T1-062": {
+        "stem": "Richtlinien werden jedes Jahr neu geschrieben, selbst wenn sich nichts geändert hat. Was wäre BESSER?",
+        "explanation": "Richtlinien sollten planmäßig und bei Änderungen von Geschäft, Rechtslage oder Risiken überprüft werden. Überarbeitet wird nur, was nötig ist.",
+        "options": [
+          "Alle Richtlinien fünf Jahre unverändert lassen",
+          "Sie durch Leitfäden ersetzen",
+          "Jedes Team Richtlinien frei bearbeiten lassen",
+          "Jährlich prüfen, bei Bedarf überarbeiten"
+        ],
+        "skillLabel": "Richtlinienrahmen"
+      },
+      "CISM-T1-063": {
+        "stem": "Wann sollte eine Risikobewertung außerplanmäßig wiederholt werden?",
+        "explanation": "Fusionen, neue Systeme und neue Märkte verändern Schutzobjekte, Bedrohungen und Exposition. Frühere Bewertungen gelten daher möglicherweise nicht mehr.",
+        "options": [
+          "Wenn ein neuer Prüfer ins Unternehmen kommt",
+          "Bei einer Neuformatierung einer Richtlinie",
+          "Nach dem Urlaub der Beschäftigten",
+          "Wenn durch eine Fusion neue Systeme hinzukommen"
+        ],
+        "skillLabel": "Risikobewertung"
+      },
+      "CISM-T1-064": {
+        "stem": "Wann sollte der Vorfallsreaktionsplan außerhalb des Prüfzyklus aktualisiert werden?",
+        "explanation": "Änderungen an Organisation, Systemen oder Kontaktdaten sowie Erkenntnisse aus Vorfällen und Tests können den Plan überholen und müssen zeitnah einfließen.",
+        "options": [
+          "Bei Änderung der Schriftart",
+          "Nach wesentlichen Änderungen und Erkenntnissen aus Vorfällen",
+          "Nur auf Wunsch von Prüfern",
+          "Bei jedem Überwachungsalarm"
+        ],
+        "skillLabel": "Pflege von Plänen"
+      },
+      "CISM-T1-065": {
+        "stem": "Ungewöhnliche Anmeldungen lösen einen Alarm aus. Was sollte der Analyst ZUERST tun?",
+        "explanation": "Die Triage prüft, ob das Ereignis echt ist und wie schwer es wiegt, bevor einschneidende Maßnahmen erfolgen.",
+        "options": [
+          "Den Alarm verifizieren",
+          "Alle Nutzer per E-Mail warnen",
+          "Das betroffene Konto sofort löschen",
+          "Das gesamte Netz abschalten"
+        ],
+        "skillLabel": "Bewertung"
+      },
+      "CISM-T1-066": {
+        "stem": "98 % haben die Schulung abgeschlossen, doch die Klickrate bei Phishing ist nicht gesunken. Worauf deutet das hin?",
+        "explanation": "Die Abschlussquote misst Aktivität, die Klickrate das Ergebnis. Eine hohe Abschlussquote ohne Verhaltensänderung zeigt Verbesserungsbedarf bei Inhalt oder Vorgehen.",
+        "options": [
+          "Die Kennzahlen sollten entfallen.",
+          "Die Schulung verändert das Verhalten nicht.",
+          "Die Klickraten werden falsch gemessen.",
+          "Das Abschlussziel ist zu niedrig."
+        ],
+        "skillLabel": "Programmkennzahlen"
+      },
+      "CISM-T1-067": {
+        "stem": "Welche Kontrolle schützt Kundendaten in einer öffentlichen Cloud AM BESTEN vor dem Personal des Anbieters?",
+        "explanation": "Verwaltet das Unternehmen die Schlüssel, sieht das Anbieterpersonal nur verschlüsselte Daten. Verträge und Fragebögen schaffen Vertrauen, verhindern aber keinen Zugriff.",
+        "options": [
+          "Vertragliche Vertraulichkeitsklausel",
+          "Jährlicher Anbieterfragebogen",
+          "Tägliche Sicherungen in derselben Region",
+          "Verschlüsselung mit Schlüsseln in Unternehmenshand"
+        ],
+        "skillLabel": "Datenschutz"
+      },
+      "CISM-T1-068": {
+        "stem": "Eine RACI-Matrix weist zwei Führungskräften die Ergebnisverantwortung (Accountable) für die Freigabe von Firewalländerungen zu. Was ist das Problem?",
+        "explanation": "RACI sieht je Aktivität eine ergebnisverantwortliche Person vor. Bei zweien kann jede annehmen, die andere habe entschieden. So stocken Freigaben oder erfolgen doppelt.",
+        "options": [
+          "Die Entscheidungsverantwortung ist unklar.",
+          "Zu wenige Personen werden informiert.",
+          "Zu viele werden konsultiert.",
+          "Niemand führt die Arbeit aus."
+        ],
+        "skillLabel": "Rollen und Zuständigkeiten"
+      },
+      "CISM-T1-069": {
+        "stem": "Für ein kurzes Projekt benötigt das Programm Fähigkeiten, die dem Team fehlen. Was ist normalerweise AM KOSTENEFFIZIENTESTEN?",
+        "explanation": "Zeitlich begrenzter Bedarf lässt sich meist am besten durch externe Fachkräfte decken. Festanstellungen eignen sich für dauerhaften Bedarf. Alle für ein Projekt zu schulen ist langsam und teuer.",
+        "options": [
+          "Externe Fachkräfte für das Projekt beauftragen",
+          "Zwei Fachkräfte unbefristet einstellen",
+          "Das Projekt ein Jahr verschieben",
+          "Die gesamte IT-Abteilung ein Jahr lang schulen"
+        ],
+        "skillLabel": "Ressourcen"
+      },
+      "CISM-T1-070": {
+        "stem": "Wie sollte der Geschäftsleitung über Risiken berichtet werden?",
+        "explanation": "Die Leitung entscheidet über Risiken anhand geschäftlicher Auswirkungen und Trends. Technische Details gehören in operative Berichte.",
+        "options": [
+          "Mit Auszügen aus Firewallprotokollen",
+          "Anhand der Auswirkungen auf Ziele",
+          "Nach CVE-Kennung und Bewertung",
+          "Mit unbearbeiteten Scannerausgaben"
+        ],
+        "skillLabel": "Risikoberichterstattung"
+      },
+      "CISM-T1-071": {
+        "stem": "Wo sollten ermittelte Risiken, Verantwortliche und Behandlungsentscheidungen dokumentiert werden?",
+        "explanation": "Das Risikoregister erfasst jedes Risiko mit Bewertung, Zuständigkeit und Behandlungsstatus zur Nachverfolgung und Berichterstattung.",
+        "options": [
+          "Risikoregister",
+          "Vorfallsticket",
+          "Änderungsprotokoll",
+          "Inventar der Schutzobjekte"
+        ],
+        "skillLabel": "Risikoregister"
+      },
+      "CISM-T1-072": {
+        "stem": "Das Einsatzteam kennt den Plan, ist aber bei einem echten Vorfall wie gelähmt. Was hilft AM MEISTEN?",
+        "explanation": "Übung schafft Sicherheit und deckt Lücken auf. Übungen unter simuliertem Druck bereiten Menschen besser vor als zusätzliche Dokumentation.",
+        "options": [
+          "Ein längerer, ausführlicherer schriftlicher Plan",
+          "Mehr Protokollierungswerkzeuge",
+          "Regelmäßige realistische Übungen",
+          "Weniger Teammitglieder"
+        ],
+        "skillLabel": "Schulung"
+      },
+      "CISM-T1-073": {
+        "stem": "Das Abschalten eines infizierten Servers würde einen kritischen Dienst unterbrechen. Was sollte die Wahl der Eindämmungsmaßnahme bestimmen?",
+        "explanation": "Eindämmungsmaßnahmen haben geschäftliche Kosten. Die im Plan benannten Entscheidungsträger wägen das Stoppen der Bedrohung gegen die Betriebsunterbrechung ab.",
+        "options": [
+          "Persönliche Vorliebe des Analysten",
+          "Das Werkzeug, das den Alarm auslöste",
+          "Die technisch schnellste Lösung",
+          "Abwägung von Betriebsfolgen und Ausbreitung"
+        ],
+        "skillLabel": "Eindämmung"
+      },
+      "CISM-T1-074": {
+        "stem": "Eine wesentliche Kontrolländerung betrifft Kunden. Wer sollte die Kundeninformation genehmigen?",
+        "explanation": "Kundeninformationen beeinflussen Geschäft und Reputation. Deshalb genehmigen die Verantwortlichen aus Fachbereich und Kommunikation die Mitteilung unter Einbeziehung der Sicherheitsfunktion.",
+        "options": [
+          "Netzwerkingenieure",
+          "Externe Penetrationstester",
+          "Softwareentwickler",
+          "Leitung von Fachbereich und Kommunikation"
+        ],
+        "skillLabel": "Programmkommunikation"
+      },
+      "CISM-T1-075": {
+        "stem": "Was sollte beim Aufbau eines neuen Sicherheitsprogramms ZUERST vorliegen?",
+        "explanation": "Ein von der Leitung genehmigter Programmauftrag legt Umfang, Befugnisse und Zuständigkeiten fest. Darauf bauen alle weiteren Aktivitäten auf.",
+        "options": [
+          "Penetrationstest aller Systeme",
+          "Werkzeugauswahl",
+          "Sensibilisierungsplakate",
+          "Programmauftrag mit Mandat der Leitung"
+        ],
+        "skillLabel": "Programmentwicklung"
+      },
+      "CISM-T2-001": {
+        "stem": "Was unterscheidet einen Leitfaden von einem Standard?",
+        "explanation": "Leitfäden geben Empfehlungen, die Beschäftigte anpassen können. Standards konkretisieren eine Richtlinie mit verbindlichen Vorgaben.",
+        "options": [
+          "Er gibt unverbindliche Empfehlungen.",
+          "Das oberste Leitungsorgan genehmigt ihn.",
+          "Er ist immer technischer Natur.",
+          "Die interne Revision verfasst ihn."
+        ],
+        "skillLabel": "Richtlinienrahmen"
+      },
+      "CISM-T2-002": {
+        "stem": "Eine Firewallregel wurde ohne Freigabe geändert. Welcher Prozess hat versagt?",
+        "explanation": "Änderungsmanagement verlangt vor Konfigurationsänderungen Prüfung und Genehmigung. Versagt es, gelangen unbefugte oder riskante Änderungen in den Produktivbetrieb.",
+        "options": [
+          "Änderungsmanagement",
+          "Vorfallsreaktion",
+          "Anbietermanagement",
+          "Planung der Geschäftskontinuität"
+        ],
+        "skillLabel": "Umsetzung von Kontrollen"
+      },
+      "CISM-T2-003": {
+        "stem": "Wer liefert die VERLÄSSLICHSTEN Angaben zu den Auswirkungen eines Ausfalls eines Geschäftsprozesses?",
+        "explanation": "Prozessverantwortliche kennen die finanziellen, rechtlichen und kundenbezogenen Folgen eines Ausfalls. Technische Fachkräfte schätzen hingegen den Wiederherstellungsaufwand.",
+        "options": [
+          "Rechenzentrumsadministratoren",
+          "Softwareanbieter",
+          "Leitung des betreffenden Prozesses",
+          "Penetrationstester"
+        ],
+        "skillLabel": "Geschäftsfolgenanalyse"
+      },
+      "CISM-T2-004": {
+        "stem": "Welche Beweismittel sollten von einem laufenden kompromittierten Server ZUERST gesichert werden?",
+        "explanation": "Flüchtige Daten im Arbeitsspeicher gehen beim Ausschalten verloren. Nach dem Grundsatz der Flüchtigkeit werden sie deshalb vor Festplattenabbildern gesichert.",
+        "options": [
+          "Sicherungsbänder",
+          "Ausgedruckte Bildschirmfotos des Desktops",
+          "Inhalt des Arbeitsspeichers",
+          "Abbild der Festplatte"
+        ],
+        "skillLabel": "Untersuchung"
+      },
+      "CISM-T2-005": {
+        "stem": "Ein Ausfall kostet jeweils 80.000 US-Dollar und tritt dreimal jährlich auf. Eine Kontrolle halbiert die Häufigkeit. Wie hoch ist der neue ALE in US-Dollar?",
+        "explanation": "Vor der Kontrolle beträgt der ALE 80.000 × 3 = 240.000. Nach Halbierung der Häufigkeit sind es 1,5 Ereignisse jährlich. Damit beträgt der ALE 80.000 × 1,5 = 120.000 US-Dollar. 240.000 war der ursprüngliche ALE.",
+        "options": [
+          "120.000",
+          "160.000",
+          "200.000",
+          "240.000"
+        ],
+        "skillLabel": "Risikoanalyse"
+      },
+      "CISM-T2-006": {
+        "stem": "Was belegt, dass eine Informationssicherheitsstrategie auf das Geschäft ausgerichtet ist?",
+        "explanation": "Geschäftsausrichtung bedeutet, dass sich jede Sicherheitsinitiative auf ein Geschäftsziel oder -risiko zurückführen lässt. Ein Rahmenwerk zu befolgen oder neue Werkzeuge zu kaufen belegt dies nicht.",
+        "options": [
+          "Sie folgt dem neuesten Rahmenwerk.",
+          "Sie nutzt die neuesten Kontrollen.",
+          "Die IT hat sie genehmigt.",
+          "Initiativen lassen sich auf Unternehmensziele zurückführen."
+        ],
+        "skillLabel": "Strategieentwicklung"
+      },
+      "CISM-T2-007": {
+        "stem": "Wozu dient die Auslagerung der Zahlungsabwicklung an einen zertifizierten Anbieter HAUPTSÄCHLICH?",
+        "explanation": "Ein Anbieter übernimmt einen Teil des Risikos. Das Unternehmen bleibt aber für die Daten seiner Kunden verantwortlich und muss den Anbieter weiterhin steuern.",
+        "options": [
+          "Das gesamte Risiko beseitigen",
+          "Die Tätigkeit vollständig vermeiden",
+          "Einen Teil des Risikos teilen",
+          "Das volle Risiko akzeptieren"
+        ],
+        "skillLabel": "Risikobehandlung"
+      },
+      "CISM-T2-008": {
+        "stem": "Mit welchen Mitgliedern arbeitet ein Lenkungsausschuss für Informationssicherheit AM BESTEN?",
+        "explanation": "Ein Lenkungsausschuss richtet Sicherheit am Geschäft aus. Er braucht daher Personen, die Geschäftsprozesse verantworten und Ressourcen zusagen dürfen. Ingenieure und Prüfer können beraten.",
+        "options": [
+          "Kundenbetreuer der Anbieter",
+          "Ausschließlich Sicherheitsingenieure",
+          "Externe Prüfungspartner",
+          "Leitungen der Geschäftsbereiche"
+        ],
+        "skillLabel": "Organisationsstruktur"
+      },
+      "CISM-T2-009": {
+        "stem": "Wer sollte einen geschäftlichen Datenbestand klassifizieren?",
+        "explanation": "Der fachliche Datenverantwortliche versteht Wert und Auswirkungen der Daten und klassifiziert sie daher. Datenverwalter speichern und schützen sie gemäß dieser Einstufung.",
+        "options": [
+          "Das zuständige Speicherteam",
+          "Der Analyst im Schutzteam",
+          "Der fachliche Datenverantwortliche",
+          "Seine Nutzer"
+        ],
+        "skillLabel": "Klassifizierung von Werten"
+      },
+      "CISM-T2-010": {
+        "stem": "Ein Test zeigt, dass eine Kontrolle nur in einigen Geschäftsbereichen wirkt. Was sollte die Sicherheitsleitung ZUERST tun?",
+        "explanation": "Kennt man die Ursache, etwa fehlende Verfahren oder Werkzeuge, lässt sich entscheiden, ob Schulung, Konfiguration oder Neugestaltung hilft.",
+        "options": [
+          "Die Ursache der Unterschiede ermitteln",
+          "Die Kontrolle überall abschaffen",
+          "Die Bereiche dem obersten Leitungsorgan melden",
+          "Ein anderes Produkt kaufen"
+        ],
+        "skillLabel": "Kontrollprüfung"
+      },
+      "CISM-T2-011": {
+        "stem": "Welches Wiederherstellungszeitziel rechtfertigt AM EHESTEN eine Hot Site?",
+        "explanation": "Sehr kurze RTOs erfordern sofort einsatzbereite Systeme wie an einer Hot Site. Für längere RTOs genügen günstigere Warm oder Cold Sites.",
+        "options": [
+          "Ein Monat nach dem Ereignis",
+          "Zwei Wochen",
+          "Noch kein Ziel festgelegt",
+          "Unter einer Stunde"
+        ],
+        "skillLabel": "Wiederherstellungsziele"
+      },
+      "CISM-T2-012": {
+        "stem": "Ein Angreifer nutzt das Konto einer hochrangigen Führungskraft. Was ist die BESTE Eindämmungsmaßnahme?",
+        "explanation": "Der Missbrauch eines kompromittierten Kontos muss unabhängig vom Rang sofort eingedämmt werden. Das Löschen von Daten vernichtet Beweise und kann Aufbewahrungspflichten verletzen.",
+        "options": [
+          "Alle E-Mails der Führungskraft löschen",
+          "Das Konto ein bis zwei Wochen überwachen",
+          "Auf die Genehmigung der Führungskraft warten",
+          "Das Konto sofort deaktivieren oder zurücksetzen"
+        ],
+        "skillLabel": "Eindämmung"
+      },
+      "CISM-T2-013": {
+        "stem": "Warum vergleicht man inhärentes Risiko und Restrisiko desselben Szenarios?",
+        "explanation": "Das inhärente Risiko lässt Kontrollen außer Betracht. Das Restrisiko verbleibt mit Kontrollen. Die Differenz zeigt, wie stark die Kontrollen das Risiko senken und ob sie ihre Kosten rechtfertigen.",
+        "options": [
+          "Um die Wirkung der Kontrollen zu zeigen",
+          "Um einen Versicherer auszuwählen",
+          "Um den Auditzeitplan festzulegen",
+          "Um die Zuständigkeit für das Schutzobjekt zu bestimmen"
+        ],
+        "skillLabel": "Risikobewertung"
+      },
+      "CISM-T2-014": {
+        "stem": "Warum sollte es nur wenige Klassifizierungsstufen geben?",
+        "explanation": "Beschäftigte müssen täglich korrekt kennzeichnen. Drei oder vier klare Stufen lassen sich einheitlich anwenden. Umfangreiche Schemata werden uneinheitlich genutzt.",
+        "options": [
+          "Geringere Speicherkosten",
+          "Einfachere Anwendung durch Beschäftigte",
+          "Weniger Prüferbesuche im Jahr",
+          "Kürzere Verschlüsselungsschlüssel"
+        ],
+        "skillLabel": "Klassifizierung von Werten"
+      },
+      "CISM-T2-015": {
+        "stem": "Ein Cloudanbieter bietet nur einen SOC-2-Bericht Typ I an. Welcher Nachweis fehlt?",
+        "explanation": "Typ I betrachtet die Kontrollkonzeption zu einem Stichtag. Typ II prüft zusätzlich die Wirksamkeit im Prüfzeitraum. Daher sollte man diesen Bericht oder andere Nachweise anfordern.",
+        "options": [
+          "Konzeption der Kontrollen",
+          "Umfang der erfassten Systeme",
+          "Unabhängigkeit des Prüfers",
+          "Wirksamkeit der Kontrollen über einen Zeitraum"
+        ],
+        "skillLabel": "Kontrollprüfung"
+      },
+      "CISM-T2-016": {
+        "stem": "Die Geschäftsleitung ist uneins, wie viel Risiko das Unternehmen eingehen will. Was sollte VOR Festlegung der Sicherheitsstrategie geschehen?",
+        "explanation": "Der strategische Zielzustand hängt davon ab, wie viel Risiko die Leitung akzeptiert. Ohne vereinbarte Risikobereitschaft fehlt der Strategie ein stabiles Ziel.",
+        "options": [
+          "Ein Kontrollrahmenwerk auswählen",
+          "Einen vollständigen Penetrationstest durchführen",
+          "Die Risikobereitschaft vereinbaren",
+          "Das nächste Budget genehmigen"
+        ],
+        "skillLabel": "Strategieentwicklung"
+      },
+      "CISM-T2-017": {
+        "stem": "Eine vorgeschlagene Kontrolle kostet pro Jahr mehr als der verhinderte Schaden. Was ist normalerweise die BESTE Entscheidung?",
+        "explanation": "Kontrollen sollten weniger kosten als die erzielte Risikominderung. Eine günstigere Kontrolle oder dokumentierte Akzeptanz durch den Risikoverantwortlichen dient dem Geschäft meist besser.",
+        "options": [
+          "Sie sicherheitshalber trotzdem kaufen",
+          "Den zugehörigen Geschäftszweig ganz aufgeben",
+          "Eine günstigere Alternative suchen oder das Risiko akzeptieren",
+          "Prüfer oder IT um Finanzierung bitten"
+        ],
+        "skillLabel": "Kosten und Nutzen"
+      },
+      "CISM-T2-018": {
+        "stem": "Sicherungen erfolgen alle sechs Stunden. Der Fachbereich setzt das RPO auf eine Stunde. Was sollte geändert werden?",
+        "explanation": "Bei sechsstündlichen Sicherungen können bis zu sechs Stunden Daten verloren gehen. Das überschreitet das einstündige RPO, daher müssen Daten mindestens stündlich gesichert werden.",
+        "options": [
+          "Die Wiederherstellungszeit verlängern",
+          "Zu einer Cold Site wechseln",
+          "Die Aufbewahrungsdauer der Sicherungen verkürzen",
+          "Daten mindestens stündlich replizieren"
+        ],
+        "skillLabel": "Wiederherstellungsziele"
+      },
+      "CISM-T2-019": {
+        "stem": "Warum sollten Eskalationsschwellen im Plan festgehalten werden?",
+        "explanation": "Klare Schwellen zeigen dem Einsatzteam, wann es Geschäftsleitung, Rechtsabteilung und weitere Stellen einbeziehen muss. So fallen kritische Entscheidungen rasch.",
+        "options": [
+          "Damit Entscheidungen nicht verzögert werden",
+          "Damit Prüfer jeden Schritt genehmigen",
+          "Damit Protokolle kleiner werden",
+          "Damit weniger Personen Bescheid wissen"
+        ],
+        "skillLabel": "Eskalation"
+      },
+      "CISM-T2-020": {
+        "stem": "Welche Beschreibung trifft Governance der Informationssicherheit AM BESTEN?",
+        "explanation": "Governance gibt die Richtung vor, genehmigt die Strategie und überwacht die Leistung. Werkzeugbetrieb und Regelerstellung sind daran ausgerichtete Management- und Betriebsaufgaben.",
+        "options": [
+          "Kontrollen nach Einführung testen",
+          "Firewallregelsätze schreiben",
+          "Sicherheitswerkzeuge täglich betreiben",
+          "Richtungsvorgabe und Aufsicht durch die Leitung"
+        ],
+        "skillLabel": "Governance-Konzepte"
+      },
+      "CISM-T2-021": {
+        "stem": "Welche Art von Kontrolle ist die Wiederherstellung von Daten aus einer Sicherung nach einem Angriff?",
+        "explanation": "Korrigierende Kontrollen beheben die Folgen eines Ereignisses und stellen den Normalzustand wieder her. Sicherungen verhindern oder erkennen den Angriff nicht.",
+        "options": [
+          "Aufdeckend",
+          "Korrigierend",
+          "Anweisend",
+          "Vorbeugend"
+        ],
+        "skillLabel": "Gestaltung von Kontrollen"
+      },
+      "CISM-T2-022": {
+        "stem": "Welche Gruppe benötigt die AM STÄRKSTEN spezialisierte Sicherheitsschulung?",
+        "explanation": "Administratoren verfügen über weitreichende Zugriffe und entscheiden über Konfigurationen. Sie benötigen daher rollenspezifische Schulungen über allgemeine Sensibilisierung hinaus.",
+        "options": [
+          "Externes Reinigungspersonal",
+          "Praktikanten in der Datenerfassung",
+          "Besucher vor Ort",
+          "Systemadministratoren"
+        ],
+        "skillLabel": "Sensibilisierung und Schulung"
+      },
+      "CISM-T2-023": {
+        "stem": "Welche Quelle liefert den RELEVANTESTEN Überblick über Bedrohungen einer bestimmten Branche?",
+        "explanation": "In Branchengruppen wie ISACs tauschen Organisationen mit ähnlichen Systemen und denselben Gegnern Informationen zur Bedrohungslage aus.",
+        "options": [
+          "Jährliche Mitarbeiterbefragung",
+          "Branchenspezifische Austauschgruppe",
+          "Marketinginformationen von Anbietern",
+          "Allgemeine Wirtschaftsnachrichtenseiten"
+        ],
+        "skillLabel": "Bedrohungslage"
+      },
+      "CISM-T2-024": {
+        "stem": "Welcher Vorfall sollte die HÖCHSTE Priorität erhalten?",
+        "explanation": "Geschäftliche Auswirkungen und Ausbreitung bestimmen die Priorität. Aktive Ransomware auf Systemen zur Zahlungsabwicklung bedroht unmittelbar kritische Betriebsabläufe.",
+        "options": [
+          "Verunstaltete Testwebsite",
+          "Ransomware auf Zahlungsservern",
+          "Eine von einem Nutzer gemeldete Spam-Mail",
+          "Abgelaufener Besucherausweis in der Eingangshalle"
+        ],
+        "skillLabel": "Klassifizierung von Vorfällen"
+      },
+      "CISM-T2-025": {
+        "stem": "Ein Cloudanbieter meldet eine Sicherheitsverletzung, die Daten deiner Kunden betreffen könnte. Wer ist für die Benachrichtigung dieser Kunden zuständig?",
+        "explanation": "Die Organisation, die die Daten erhoben hat, behält üblicherweise die Benachrichtigungspflicht, auch wenn ein Auftragsverarbeiter den Vorfall verursacht hat. Verträge und Gesetze regeln die Einzelheiten.",
+        "options": [
+          "Die Banken der Kunden",
+          "Niemand, da der Vorfall extern war",
+          "In der Regel deine Organisation",
+          "Nur der Anbieter"
+        ],
+        "skillLabel": "Benachrichtigung"
+      },
+      "CISM-T2-026": {
+        "stem": "Was veranschaulicht mehrschichtige Verteidigung für eine Webanwendung AM BESTEN?",
+        "explanation": "Mehrschichtige Verteidigung kombiniert unterschiedliche Kontrollen, damit der Ausfall einer Kontrolle das Schutzobjekt nicht gefährdet. Zwei identische Kontrollen teilen dieselben Schwächen.",
+        "options": [
+          "Firewall, WAF, sicherer Code und Protokollierung",
+          "Zwei Firewalls desselben Anbieters",
+          "Eine sehr strenge Passwortrichtlinie für alle",
+          "Nur die Datenbank verschlüsseln"
+        ],
+        "skillLabel": "Auswahl von Kontrollen"
+      },
+      "CISM-T2-027": {
+        "stem": "Welches Rahmenwerk trennt Governance-Ziele von Managementzielen für die Unternehmens-IT?",
+        "explanation": "COBIT 2019 ordnet Governance der Domäne Evaluate, Direct and Monitor und Management vier weiteren Domänen zu. ITIL 4 ist ein Rahmenwerk für Servicemanagement.",
+        "options": [
+          "ISO/IEC 27002",
+          "ITIL 4",
+          "COBIT 2019",
+          "NIST SP 800-61"
+        ],
+        "skillLabel": "Rahmenwerke und Standards"
+      },
+      "CISM-T2-028": {
+        "stem": "Nach der Behandlung übersteigt das Restrisiko weiterhin die Risikobereitschaft. Was sollte als Nächstes geschehen?",
+        "explanation": "Restrisiken oberhalb der Risikobereitschaft erfordern weitere Behandlung oder Eskalation zur Entscheidung. Ein Abschluss oder eine ungenehmigte Änderung der Risikobereitschaft verschleiert die Gefährdung.",
+        "options": [
+          "Das Risiko als behandelt schließen",
+          "Auf einen Vorfall oder ein Audit warten",
+          "Die Risikobereitschaft stillschweigend senken",
+          "Weitere Behandlung oder Eskalation"
+        ],
+        "skillLabel": "Restrisiko"
+      },
+      "CISM-T2-029": {
+        "stem": "Woran lässt sich der Erfolg eines Sensibilisierungsprogramms AM BESTEN messen?",
+        "explanation": "Sensibilisierung soll Verhalten verändern. Deshalb zählen etwa Meldequoten und sichererer Umgang. Produktionszahlen zeigen Aufwand, aber keine Wirkung.",
+        "options": [
+          "Teilnahme an der Auftaktveranstaltung",
+          "Veränderung des Sicherheitsverhaltens",
+          "Anzahl gedruckter Plakate",
+          "Produzierte Videostunden"
+        ],
+        "skillLabel": "Sensibilisierung und Schulung"
+      },
+      "CISM-T2-030": {
+        "stem": "Was muss der Vorfallsreaktionsplan zu Entscheidungsbefugnissen angeben?",
+        "explanation": "In Krisen muss klar benannt sein, wer etwa Systemabschaltungen oder Ausgaben für externe Hilfe genehmigen darf. So verzögert sich die Reaktion nicht.",
+        "options": [
+          "Wann die Protokollierung endet",
+          "Wie Kontakte zu Aufsichtsbehörden vermieden werden",
+          "Welchem Lieferanten die Schuld zu geben ist",
+          "Wer weitreichende Maßnahmen genehmigen darf"
+        ],
+        "skillLabel": "Vorfallsreaktionsplan"
+      },
+      "CISM-T2-031": {
+        "stem": "Welcher Schritt gehört zur Bereinigung statt zur Eindämmung?",
+        "explanation": "Bereinigung entfernt Ursachen wie Schadsoftware und Hintertüren. Blockieren, Isolieren und Deaktivieren begrenzen die Ausbreitung und zählen zur Eindämmung.",
+        "options": [
+          "Dauerhafte Zugriffsmöglichkeiten des Angreifers entfernen",
+          "Ein gestohlenes Konto deaktivieren",
+          "Eine feindliche Adresse an der Firewall blockieren",
+          "Ein Netzwerksegment vom übrigen Netz isolieren"
+        ],
+        "skillLabel": "Bereinigung"
+      },
+      "CISM-T2-032": {
+        "stem": "Die Sicherheitsabteilung schlägt ein Verbot privater Handys vor, doch der Außendienst braucht sie zur Kundenbetreuung. Was sollte die Sicherheitsleitung tun?",
+        "explanation": "Sicherheit soll das Geschäft bei akzeptablem Risiko ermöglichen. Kontrollen wie die Geräteregistrierung können das Risiko steuern, ohne einen unverzichtbaren Prozess zu stoppen.",
+        "options": [
+          "Das Verbot ausnahmslos durchsetzen",
+          "Jede Führungskraft allein entscheiden lassen",
+          "Kontrollen wählen, die die Arbeit weiter ermöglichen",
+          "Den Vorschlag endgültig zurückziehen"
+        ],
+        "skillLabel": "Organisationszweck"
+      },
+      "CISM-T2-033": {
+        "stem": "Warum unterteilt man ein Netzwerk nach Vertrauensniveau in Zonen?",
+        "explanation": "Segmentierung begrenzt Angreifer oder Schadsoftware auf eine Zone. Kontrollen lassen sich so auf die Verbindungen zwischen Zonen konzentrieren.",
+        "options": [
+          "Protokollierung interner Systeme überflüssig machen",
+          "Internetzugang beschleunigen",
+          "Ausbreitung einer Kompromittierung begrenzen",
+          "Lizenzkosten senken"
+        ],
+        "skillLabel": "Sicherheitsarchitektur"
+      },
+      "CISM-T2-034": {
+        "stem": "Warum sollte das Schwachstellenmanagement Informationen an das Risikomanagement liefern?",
+        "explanation": "Eine Schwachstelle erhöht die Wahrscheinlichkeit, dass eine Bedrohung zum Erfolg führt. Neue Befunde können daher Risikoeinstufungen und Behandlungsentscheidungen verändern.",
+        "options": [
+          "Schwachstellen verändern die Schadenswahrscheinlichkeit.",
+          "Prüfer verlangen Scananzahlen.",
+          "Scans ersetzen Risikobewertungen vollständig.",
+          "Patchen ist immer freiwillig."
+        ],
+        "skillLabel": "Schwachstellenanalyse"
+      },
+      "CISM-T2-035": {
+        "stem": "Wie sollte man Anbieter für laufende Sicherheitsprüfungen gruppieren?",
+        "explanation": "Eine Einstufung anhand von Datenzugriff und Kritikalität konzentriert vertiefte Prüfungen auf Anbieter mit dem größten Schadenspotenzial.",
+        "options": [
+          "Nur nach Vertragswert",
+          "Nach dem Jahr der Aufnahme",
+          "Alphabetisch nach Namen",
+          "Nach dem jeweils verursachten Risiko"
+        ],
+        "skillLabel": "Management von Drittanbietern"
+      },
+      "CISM-T2-036": {
+        "stem": "Was beschreiben die Tiers im NIST CSF 2.0?",
+        "explanation": "Die Tiers des CSF 2.0 von Partial bis Adaptive beschreiben, wie konsequent eine Organisation Governance und Management ihrer Cybersicherheitsrisiken betreibt.",
+        "options": [
+          "Schweregrad der Sicherheitsvorfälle",
+          "Vertrauenszonen im Netzwerk",
+          "Stufen der Datenklassifizierung",
+          "Konsequenz der Risiko-Governance"
+        ],
+        "skillLabel": "Rahmenwerke und Standards"
+      },
+      "CISM-T2-037": {
+        "stem": "Warum legt man Schwellenwerte für zentrale Risikoindikatoren fest?",
+        "explanation": "Schwellenwerte zeigen Verantwortlichen, wann die Veränderung eines KRI eine Reaktion erfordert. So kann man handeln, bevor ein Schaden entsteht.",
+        "options": [
+          "Um Geschäftspartner zufriedenzustellen",
+          "Um Risikoverantwortliche zu ersetzen",
+          "Um rechtzeitige Maßnahmen auszulösen",
+          "Um Prüfberichte zu kürzen"
+        ],
+        "skillLabel": "Risikoüberwachung"
+      },
+      "CISM-T2-038": {
+        "stem": "Eine neue Geschäftsanwendung wird regulierte Daten enthalten. Wann sollten Sicherheitsanforderungen vereinbart werden?",
+        "explanation": "Früh vereinbarte Anforderungen lassen sich kostengünstig in den Entwurf integrieren. Werden sie erst beim Test oder nach einem Audit erkannt, entsteht teure Nacharbeit.",
+        "options": [
+          "Beim Benutzerabnahmetest",
+          "In der Anforderungsphase",
+          "Nach dem ersten externen Audit",
+          "Bei Außerbetriebnahme"
+        ],
+        "skillLabel": "Sicherheitsarchitektur"
+      },
+      "CISM-T2-039": {
+        "stem": "Ein Prozess darf zwei Wochen ausfallen. Die Leitung möchte den günstigsten Ausweichstandort. Was passt?",
+        "explanation": "Eine lange tolerierbare Ausfallzeit lässt Raum für die Geräteinstallation. Eine Cold Site mit lediglich Platz und Strom erfüllt die Vorgabe daher am günstigsten.",
+        "options": [
+          "Cold Site",
+          "Warm-Standby-Standort",
+          "Hot Site",
+          "Vollständig gespiegelter Standort"
+        ],
+        "skillLabel": "Notfallwiederherstellung"
+      },
+      "CISM-T2-040": {
+        "stem": "Warum sollten wiederhergestellte Systeme nach einem Vorfall engmaschig überwacht werden?",
+        "explanation": "Angreifer versuchen es oft erneut und übersehene persistente Zugänge können wieder aktiv werden. Verstärkte Überwachung bestätigt, dass die Wiederherstellung Bestand hat.",
+        "options": [
+          "Angreifer könnten zurückkehren.",
+          "Nutzer bevorzugen zusätzliche Warnungen.",
+          "Prüfer verlangen neue Dashboards.",
+          "Überwachung senkt Lizenzgebühren."
+        ],
+        "skillLabel": "Wiederherstellung"
+      },
+      "CISM-T2-041": {
+        "stem": "Der Prüfbericht eines Anbieters schließt das Rechenzentrum aus, in dem deine Systeme laufen. Was solltest du tun?",
+        "explanation": "Ein Prüfbericht bietet nur für seinen Geltungsbereich Gewissheit. Für den ausgeschlossenen Standort sind andere geeignete Nachweise erforderlich, etwa ein weiterer Bericht oder ein Audit.",
+        "options": [
+          "Weitere Prüfnachweise für diesen Standort einholen",
+          "Den Bericht als vollständig akzeptieren",
+          "Den Vertrag sofort beenden",
+          "Den Hinweis zum Umfang ignorieren"
+        ],
+        "skillLabel": "Management von Drittanbietern"
+      },
+      "CISM-T2-042": {
+        "stem": "Zwei Geschäftsbereiche bewerten dasselbe Risiko sehr unterschiedlich. Was ist die WAHRSCHEINLICHSTE Ursache?",
+        "explanation": "Ohne gemeinsame Skalen und Kriterien für Eintrittswahrscheinlichkeit und Schadensausmaß hängen Einstufungen vom Bewertenden ab. Eine gemeinsame Methode macht Risiken vergleichbar.",
+        "options": [
+          "Unterschiedliche Firewallmarken",
+          "Keine gemeinsame Bewertungsmethode",
+          "Unterschiedliche Mitarbeiterzahlen",
+          "Getrennte Bürogebäude"
+        ],
+        "skillLabel": "Risikobewertung"
+      },
+      "CISM-T2-043": {
+        "stem": "Welche Kennzahl zeigt die Wirkung des Schwachstellenmanagementprogramms AM BESTEN?",
+        "explanation": "Die Behebungszeit kritischer Schwachstellen misst, wie schnell die Gefährdung beseitigt wird. Scananzahlen und Lizenzen messen Aktivität statt Ergebnis.",
+        "options": [
+          "Anzahl monatlicher Scans",
+          "Zeit zur Behebung kritischer Schwachstellen",
+          "Gekaufte Scannerlizenzen",
+          "Seitenzahl der Verfahrensanweisung für Schwachstellen"
+        ],
+        "skillLabel": "Programmkennzahlen"
+      },
+      "CISM-T2-044": {
+        "stem": "Welche Quelle ist AM VERLÄSSLICHSTEN für die Entscheidung, welche Gesetze für das Unternehmen gelten?",
+        "explanation": "Die Anwendbarkeit eines Gesetzes ist eine Rechtsfrage. Die Rechtsberatung beurteilt Zuständigkeit und Geltungsbereich. Nachrichten und Kollegen können auf Gesetze hinweisen, sind aber keine maßgeblichen Rechtsquellen.",
+        "options": [
+          "Rechtsberatung",
+          "Andere Sicherheitsmanager",
+          "Whitepaper von Anbietern",
+          "Branchennachrichten"
+        ],
+        "skillLabel": "Gesetzliche und regulatorische Anforderungen"
+      },
+      "CISM-T2-045": {
+        "stem": "Welcher Test des Geschäftskontinuitätsplans birgt das GRÖSSTE Risiko für den Normalbetrieb?",
+        "explanation": "Beim Test mit vollständiger Betriebsunterbrechung wird der Hauptstandort abgeschaltet und der Betrieb am Ausweichstandort fortgesetzt. Ein Fehlschlag stört das reale Geschäft. Beim Paralleltest läuft der Produktivbetrieb weiter.",
+        "options": [
+          "Prüfung anhand einer Checkliste",
+          "Tabletop-Übung",
+          "Paralleltest",
+          "Test mit vollständiger Betriebsunterbrechung"
+        ],
+        "skillLabel": "Prüfung von Plänen"
+      },
+      "CISM-T2-046": {
+        "stem": "Wann sollte die Nachbesprechung eines Vorfalls stattfinden?",
+        "explanation": "Kurz nach Abschluss sind Erinnerungen noch genau. Eine zeitnahe Nachbesprechung ermöglicht Korrekturen vor dem nächsten Vorfall.",
+        "options": [
+          "Beim nächsten Vorfall",
+          "Kurz nach Abschluss des Vorfalls",
+          "Beim nächsten jährlichen Audit",
+          "Nur bei Vorfällen über einer Kostenschwelle"
+        ],
+        "skillLabel": "Nachbereitung von Vorfällen"
+      },
+      "CISM-T2-047": {
+        "stem": "Was muss die Sicherheitsleitung bei Ablauf eines Lieferantenvertrags bestätigen?",
+        "explanation": "Beim Offboarding müssen Unternehmensdaten zurückgeholt oder sicher vernichtet und Zugriffsrechte des Lieferanten entzogen werden. Zahlung und Archivierung sind keine Sicherheitsziele.",
+        "options": [
+          "Daten wurden zurückgegeben oder vernichtet.",
+          "Der Vertrag ist im System archiviert.",
+          "Die letzte Rechnung ist bezahlt.",
+          "Dem Lieferanten wurde gedankt."
+        ],
+        "skillLabel": "Management von Drittanbietern"
+      },
+      "CISM-T2-048": {
+        "stem": "Zwei Projekte kosten gleich viel. Was sollte im Business Case den Ausschlag geben?",
+        "explanation": "Bei gleichen Kosten ist die Investition besser, die Geschäftsrisiken stärker senkt oder mehr Wert schafft. Alter der Technologie und Funktionen zählen nur über diese Wirkung.",
+        "options": [
+          "Neuere Basistechnologie",
+          "Größere Risikominderung",
+          "Kürzerer Anbietervertrag",
+          "Mehr Funktionen ab Werk"
+        ],
+        "skillLabel": "Business Case"
+      },
+      "CISM-T2-049": {
+        "stem": "Ein Altsystem unterstützt keine Mehrfaktorauthentifizierung. Welche kompensierende Kontrolle ist AM BESTEN?",
+        "explanation": "Ein überwachter Sprungserver mit starker Authentifizierung beschränkt den Zugang zum System und zeichnet Aktivitäten auf. Eine längere Passwortgültigkeit gleicht den fehlenden zweiten Faktor nicht aus.",
+        "options": [
+          "Längere Passwortgültigkeit",
+          "Sicherheitsüberwachter Sprungserver",
+          "Das System aus dem Inventar entfernen",
+          "Jährliche Prüfung der Benutzerliste"
+        ],
+        "skillLabel": "Kompensierende Kontrollen"
+      },
+      "CISM-T2-050": {
+        "stem": "Geschäftsbereiche entwickeln immer wieder eigene Sicherheitswerkzeuge. Was sollte die Sicherheitsleitung vorschlagen?",
+        "explanation": "Gemeinsame, zentral gesteuerte Dienste verringern doppelte Kosten und uneinheitlichen Schutz und erfüllen zugleich die Bedürfnisse der Bereiche.",
+        "options": [
+          "Alle neuen Werkzeuge verbieten",
+          "Ein eigenes Team je Bereich",
+          "Sicherheit sofort vollständig auslagern",
+          "Gemeinsame Dienste unter einem Programm"
+        ],
+        "skillLabel": "Programmressourcen"
+      },
+      "CISM-T2-051": {
+        "stem": "Was hält einen Kontinuitätsplan bei Ausfall von Schlüsselpersonal nutzbar?",
+        "explanation": "Für jede Rolle geschulte Stellvertretungen halten den Plan funktionsfähig, wenn die eigentlich Zuständigen abwesend, verletzt oder unerreichbar sind.",
+        "options": [
+          "Ein Experte, der alles weiß",
+          "Nur eine Lieferantenkontaktliste",
+          "Detaillierte Netzpläne aller Standorte",
+          "Benannte Stellvertretungen für jede Rolle"
+        ],
+        "skillLabel": "Geschäftskontinuität"
+      },
+      "CISM-T2-052": {
+        "stem": "Welche Funktion erlaubt dem Einsatzteam, einen verdächtigen Laptop aus der Ferne zu isolieren?",
+        "explanation": "EDR-Agenten können einen Rechner vom Netz isolieren und ihn für Untersuchungen erreichbar halten. Die anderen Kontrollen können kein Gerät isolieren.",
+        "options": [
+          "Klassifizierungskennzeichen auf Dateien",
+          "Prüfung der Firewallregeln",
+          "Regeln zur Passwortkomplexität",
+          "Endpoint Detection and Response"
+        ],
+        "skillLabel": "Werkzeuge und Verfahren"
+      },
+      "CISM-T2-053": {
+        "stem": "Ein Geschäftsbereich plant die schnelle Einführung einer neuen Technologie. Was sollte die Sicherheitsleitung ZUERST tun?",
+        "explanation": "Die frühe gemeinsame Risikobewertung ermöglicht es, Kontrollen von Anfang an einzuplanen. Ungeprüftes Blockieren oder Genehmigen ignoriert das Risiko.",
+        "options": [
+          "Ihre Risiken mit dem Bereich bewerten",
+          "Sie bis zu einem Audit blockieren",
+          "Sie zur Vermeidung von Verzögerungen genehmigen",
+          "Auf ein Sicherheitszertifikat des Anbieters warten"
+        ],
+        "skillLabel": "Neu entstehende Risiken"
+      },
+      "CISM-T2-054": {
+        "stem": "Welches Berichtsformat eignet sich eher für operative Sicherheitsteams als für die Geschäftsleitung?",
+        "explanation": "Operative Teams brauchen technische Einzelheiten, um zu handeln. Die Geschäftsleitung benötigt Zusammenfassungen von Risiken und Trends.",
+        "options": [
+          "Einseitige Zusammenfassung der Hauptrisiken",
+          "Quartalsdiagramm zur Entwicklung der Hauptrisiken",
+          "Strategische Sicherheitsroadmap",
+          "Detaillierte technische Befunde"
+        ],
+        "skillLabel": "Programmberichterstattung"
+      },
+      "CISM-T2-055": {
+        "stem": "Warum ordnet man Kontrollen gleichzeitig mehreren Rahmenwerken zu?",
+        "explanation": "Die Zuordnung zeigt, wie eine Kontrolle mehrere Rahmenwerke oder Gesetze erfüllt. So kann man sie einmal prüfen und auf verschiedene Weise darüber berichten.",
+        "options": [
+          "Insgesamt mehr Kontrollen schaffen",
+          "Alle externen Audits vermeiden",
+          "Einmal prüfen, viele Anforderungen erfüllen",
+          "Schriftliche Richtlinien überflüssig machen"
+        ],
+        "skillLabel": "Rahmenwerke und Standards"
+      },
+      "CISM-T2-056": {
+        "stem": "Warum sollte die interne Revision von der Sicherheitsfunktion getrennt bleiben?",
+        "explanation": "Prüfer dürfen keine selbst entwickelten oder betriebenen Kontrollen prüfen. Die Trennung wahrt die Objektivität der Prüfungen, auf die sich das oberste Leitungsorgan verlässt.",
+        "options": [
+          "Um Personalkosten zu senken",
+          "Um Kontrolländerungen zu beschleunigen",
+          "Um unabhängige Prüfung zu gewährleisten",
+          "Um Arbeitspapiere einfacher auszutauschen"
+        ],
+        "skillLabel": "Rollen und Zuständigkeiten"
+      },
+      "CISM-T2-057": {
+        "stem": "Welche Gruppe muss neben dem Einsatzteam AM STÄRKSTEN für Vorfälle sensibilisiert sein?",
+        "explanation": "Beim Helpdesk geht oft die erste Meldung ein. Er muss Vorfälle daher erkennen und schnell eskalieren.",
+        "options": [
+          "Ehemalige Beschäftigte im Ruhestand",
+          "Helpdesk-Personal",
+          "Gebäudebesucher",
+          "Beobachter im Leitungsgremium"
+        ],
+        "skillLabel": "Schulung"
+      },
+      "CISM-T2-058": {
+        "stem": "Wer sollte bei einem schweren Vorfall mit den Medien sprechen?",
+        "explanation": "Eine benannte Person gibt einheitliche, freigegebene Erklärungen ab und schützt rechtliche Positionen. Technisches Personal sollte sich nicht öffentlich äußern.",
+        "options": [
+          "Der erste Analyst vor Ort",
+          "Die benannte Sprecherin oder der benannte Sprecher",
+          "Jede erfahrene technische Fachkraft",
+          "Ein externer Penetrationstester"
+        ],
+        "skillLabel": "Kommunikation bei Vorfällen"
+      },
+      "CISM-T2-059": {
+        "stem": "Woran erkennt die Sicherheitsleitung AM BESTEN, wo sensible Daten zwischen Systemen fließen?",
+        "explanation": "Datenflussdiagramme aus der Unternehmensarchitektur zeigen die Informationswege. So können Kontrollen passend platziert werden. Die übrigen Unterlagen zeigen keine Datenbewegungen.",
+        "options": [
+          "Organigramme der einzelnen Bereiche",
+          "Datenflussdiagramme",
+          "Anbieterverträge und Anlagen",
+          "Schulungsnachweise"
+        ],
+        "skillLabel": "Unternehmensarchitektur"
+      },
+      "CISM-T2-060": {
+        "stem": "Ein Risikoverantwortlicher lehnt die Finanzierung einer nötigen Kontrolle ab. Was sollte die Sicherheitsleitung tun?",
+        "explanation": "Der Risikoverantwortliche darf Risiken innerhalb seiner Befugnisse akzeptieren. Werden Befugnisse oder Risikobereitschaft überschritten, dokumentiert die Sicherheitsleitung die Entscheidung und eskaliert nach dem vereinbarten Verfahren.",
+        "options": [
+          "Sie aus dem Sicherheitsbudget umsetzen",
+          "Das Risiko künftig ignorieren",
+          "Die Entscheidung dokumentieren und vereinbarungsgemäß eskalieren",
+          "Den Verantwortlichen bei externen Prüfern melden"
+        ],
+        "skillLabel": "Risikoverantwortung"
+      },
+      "CISM-T2-061": {
+        "stem": "Eine Kennzahl zeigt seit zwei Jahren jeden Monat 100 % Einhaltung. Was sollte die Leitung hinterfragen?",
+        "explanation": "Eine unveränderliche Kennzahl kann zu leicht erreichbar, unklar definiert oder auf das Falsche ausgerichtet sein. Ihr Nutzen sollte geprüft werden.",
+        "options": [
+          "Ob sie täglich veröffentlicht werden sollte",
+          "Ob Farbe ergänzt werden sollte",
+          "Ob mehr Personal nötig ist",
+          "Ob sie etwas Nützliches misst"
+        ],
+        "skillLabel": "Programmkennzahlen"
+      },
+      "CISM-T2-062": {
+        "stem": "Was hilft einer Richtlinie AM BESTEN, technologische Änderungen zu überdauern?",
+        "explanation": "Richtlinien, die Absichten statt Produkte benennen, bleiben bei Werkzeugwechseln gültig. Produktdetails gehören in Standards und Verfahrensanweisungen.",
+        "options": [
+          "Technologieneutrale Formulierung",
+          "Nennung von Produktversionen",
+          "Detaillierte Bildschirmfotos jeder Einstellung",
+          "Vertragsnummern"
+        ],
+        "skillLabel": "Richtlinienrahmen"
+      },
+      "CISM-T2-063": {
+        "stem": "Ein Test zeigt, dass ein Sicherungsauftrag monatelang unbemerkt fehlgeschlagen ist. Was sollte die Sicherheitsleitung ZUERST beschäftigen?",
+        "explanation": "Vorrang hat das Risiko, Daten nicht wiederherstellen zu können. Ursachen und Verantwortlichkeit klärt man, sobald die Gefährdung verstanden und behandelt ist.",
+        "options": [
+          "Die Gefährdung durch die Sicherungslücke",
+          "Kosten neuer Sicherungssoftware",
+          "Wer den Auftrag konfiguriert hat",
+          "Wortlaut der Richtlinie"
+        ],
+        "skillLabel": "Analyse von Kontrollmängeln"
+      },
+      "CISM-T2-064": {
+        "stem": "Welche Kennzahl zeigt AM BESTEN eine verbesserte Vorbereitung auf Vorfälle?",
+        "explanation": "Schnellere Erkennung und Eindämmung zeigen, dass die Organisation Vorfälle früher erkennen und stoppen kann. Planlänge und Teamgröße belegen keine Ergebnisse.",
+        "options": [
+          "Mehr Seiten im Reaktionsplan",
+          "Größeres Einsatzteam",
+          "Mehr Werkzeugkäufe in diesem Jahr",
+          "Kürzere Zeit bis zur Erkennung und Eindämmung"
+        ],
+        "skillLabel": "Bewertung"
+      },
+      "CISM-T2-065": {
+        "stem": "Wer sollte über den Abschluss eines Vorfalls entscheiden?",
+        "explanation": "Über den Abschluss wird nach Plan entschieden. Die Vorfallsleitung bestätigt Eindämmung, Wiederherstellung und Übergabe der Folgemaßnahmen. Ein voreiliger Abschluss durch beliebige Beteiligte kann offene Punkte hinterlassen.",
+        "options": [
+          "Externer Prüfer",
+          "Vorfallsleitung gemäß Plan",
+          "Erster Analyst des Falls",
+          "Ein beliebiger betroffener Nutzer"
+        ],
+        "skillLabel": "Bewertung"
+      },
+      "CISM-T2-066": {
+        "stem": "Wie sollte die Sicherheitsleitung mit einem Geschäftsbereich umgehen, der wiederholte Prüfungsfeststellungen ignoriert?",
+        "explanation": "Anhaltende Verstöße sind eine Governance-Frage für die risikoverantwortlichen Führungskräfte. Durch Eskalation bleibt die Verantwortung beim Geschäftsbereich.",
+        "options": [
+          "Seine Systeme ungefragt korrigieren",
+          "Ihm die Feststellungen nicht mehr melden",
+          "Über die Governance-Strukturen eskalieren",
+          "Namen unternehmensweit veröffentlichen"
+        ],
+        "skillLabel": "Programmkommunikation"
+      },
+      "CISM-T2-067": {
+        "stem": "Ein Entwickler behält nach dem Wechsel in eine Testrolle Administratorrechte für den Produktivbetrieb. Welches Prinzip wird verletzt?",
+        "explanation": "Zugriffsrechte sollten zur aktuellen Rolle passen. Alte Rechte übersteigen den Bedarf und vergrößern den möglichen Schaden bei Fehlern oder Kompromittierung.",
+        "options": [
+          "Prinzip der geringsten Rechte",
+          "Implizites Vertrauen",
+          "Aufgabenrotation",
+          "Mehrschichtige Verteidigung"
+        ],
+        "skillLabel": "Identität und Zugriff"
+      },
+      "CISM-T2-068": {
+        "stem": "Woran lässt sich eine Verbesserung der Sicherheitskultur AM BESTEN verfolgen?",
+        "explanation": "Mehr Meldungen über Beinahevorfälle und verdächtige Aktivitäten zeigen, dass Menschen Risiken wahrnehmen und dem Prozess vertrauen. Ausgaben und Sperren sagen wenig über Verhalten aus.",
+        "options": [
+          "Pro Quartal gemeldete Beinahevorfälle",
+          "Stark gestiegene Sicherheitsausgaben in diesem Jahr",
+          "Mehr Beschäftigte bestanden den jährlichen Wissenstest",
+          "Inzwischen viele blockierte Websites"
+        ],
+        "skillLabel": "Organisationskultur"
+      },
+      "CISM-T2-069": {
+        "stem": "Eine Sicherheitsroadmap enthält mehr Projekte als Personal verfügbar ist. Was ist die BESTE Grundlage für die Reihenfolge?",
+        "explanation": "Projekte mit der größten Risikominderung sollten Vorrang haben. Dabei sind Abhängigkeiten zu beachten, etwa Arbeiten am Identitätsmanagement, auf denen andere aufbauen. Eingangsreihenfolge und Größe lassen das Risiko außer Acht.",
+        "options": [
+          "Eingangsreihenfolge der Anfragen",
+          "Risikominderung und Abhängigkeiten",
+          "Größe der einzelnen Projekte",
+          "Vorlieben des IT-Teams"
+        ],
+        "skillLabel": "Ressourcen"
+      },
+      "CISM-T2-070": {
+        "stem": "Was sollte ein Risiko-Dashboard für die Geschäftsleitung hervorheben?",
+        "explanation": "Die Geschäftsleitung braucht einen Überblick über die wenigen wichtigsten Risiken und darüber, ob sie zu- oder abnehmen. Detaillierte Listen erschweren die Entscheidung.",
+        "options": [
+          "Alle offenen Schwachstellen je Rechner",
+          "Tägliche Alarmzahlen",
+          "Hauptrisiken und Trends",
+          "Zahl genutzter Werkzeuglizenzen"
+        ],
+        "skillLabel": "Risikoberichterstattung"
+      },
+      "CISM-T2-071": {
+        "stem": "Was ist der Hauptzweck von Risikoszenarien?",
+        "explanation": "Ein Risikoszenario beschreibt, wie eine Bedrohung eine Schwäche ausnutzen könnte und welcher Schaden daraus entstünde. So wird das Risiko für Verantwortliche und Entscheidungsträger greifbar.",
+        "options": [
+          "Jede mögliche Bedrohung auflisten",
+          "Plausible Schadensereignisse beschreiben",
+          "Das Inventar der Schutzobjekte ersetzen",
+          "Den Zeitplan der internen Revision festlegen"
+        ],
+        "skillLabel": "Risikoszenarien"
+      },
+      "CISM-T2-072": {
+        "stem": "Welches Dokument liefert dem Einsatzteam konkrete Schritte für eine bestimmte Vorfallsart wie Ransomware?",
+        "explanation": "Playbooks ergänzen den übergeordneten Reaktionsplan um Detailmaßnahmen für häufige Szenarien. Risikoregister und Inventar unterstützen die Planung, geben aber keine Reaktionsschritte vor.",
+        "options": [
+          "Vorfalls-Playbook",
+          "Inventar der Schutzobjekte",
+          "Risikoregister",
+          "Business Case"
+        ],
+        "skillLabel": "Vorfallsreaktionsplan"
+      },
+      "CISM-T2-073": {
+        "stem": "Ein Angreifer ist noch in einem Segment aktiv. Das Team möchte ihn beobachten, um mehr zu erfahren. Was muss ZUERST abgewogen werden?",
+        "explanation": "Beobachtung kann Erkenntnisse liefern, setzt aber ein vertretbares Risiko weiterer Verluste voraus. Laut Plan trifft die Vorfallsleitung diese Entscheidung.",
+        "options": [
+          "Vorlieben des Anbieters",
+          "Risiko weiterer Schäden",
+          "Kosten der Überwachungswerkzeuge",
+          "Länge des Abschlussberichts"
+        ],
+        "skillLabel": "Eindämmung"
+      },
+      "CISM-T2-074": {
+        "stem": "Warum sollten Sicherheitskontrollen auf Prozesse des IT-Servicemanagements abgestimmt werden?",
+        "explanation": "In Vorfalls-, Änderungs- und Zugriffsprozesse eingebettete Kontrollen werden zur Routine und damit einheitlich ausgeführt.",
+        "options": [
+          "Sie verursachen keine Zusatzkosten.",
+          "Sie brauchen keine Tests.",
+          "Sie brauchen keine Änderungskontrolle mehr.",
+          "Sie werden Teil der täglichen Arbeit."
+        ],
+        "skillLabel": "Integration von Kontrollen"
+      },
+      "CISM-T2-075": {
+        "stem": "Welche Kontrolle verhindert AM BESTEN, dass Beschäftigte klassifizierte Dateien an externe E-Mail-Adressen schicken?",
+        "explanation": "DLP prüft ausgehende Inhalte anhand der Klassifizierung und kann sie blockieren oder unter Quarantäne stellen. Virenschutz und Passwörter erfassen diesen Übertragungsweg nicht.",
+        "options": [
+          "Regeln zur Verhinderung von Datenverlust (DLP)",
+          "Virenschutz auf Servern",
+          "Längere Passwörter für alle Beschäftigten",
+          "Jährliche Bestätigung der Richtlinie"
+        ],
+        "skillLabel": "Datenschutz"
+      },
+      "CISM-D-001": {
+        "stem": "Was ist der HAUPTVORTEIL, wenn die Sicherheitsleitung außerhalb der IT-Abteilung berichtet?",
+        "explanation": "Ein Berichtsweg außerhalb der IT ermöglicht es der Sicherheitsleitung, Risiken in IT-eigenen Systemen ohne Interessenkonflikt anzusprechen, und verschafft der Sicherheit Gehör bei der Geschäftsleitung.",
+        "options": [
+          "Geringere Personalkosten",
+          "Unabhängigkeit und Sichtbarkeit",
+          "Schnellere Serverbereitstellung für Projekte",
+          "Weniger Prüfungsanfragen"
+        ],
+        "skillLabel": "Organisationsstruktur"
+      },
+      "CISM-D-002": {
+        "stem": "Welchen Zeitraum deckt eine Informationssicherheitsstrategie üblicherweise ab?",
+        "explanation": "Die Strategie gibt die Richtung für mehrere Jahre vor. Darunter liegen Jahrespläne und Budgets. Kürzere Zeithorizonte gehören zur taktischen Planung.",
+        "options": [
+          "Ein Quartal",
+          "Den nächsten Auditzyklus",
+          "Drei bis fünf Jahre",
+          "Bis zum nächsten Vorfall"
+        ],
+        "skillLabel": "Strategieentwicklung"
+      },
+      "CISM-D-003": {
+        "stem": "Betrugsverluste betragen 15.000 US-Dollar je Ereignis. Pro Jahr treten etwa sechs Ereignisse auf. Wie hoch ist der erwartete Einzelschaden (SLE) in US-Dollar?",
+        "explanation": "Der SLE ist der Verlust aus einem Ereignis, also 15.000 US-Dollar. Der jährliche Verlusterwartungswert ALE wäre 15.000 × 6 = 90.000. Diese naheliegende Antwort wäre hier falsch.",
+        "options": [
+          "2.500",
+          "6.000",
+          "15.000",
+          "90.000"
+        ],
+        "skillLabel": "Risikoanalyse"
+      },
+      "CISM-D-004": {
+        "stem": "Wofür ist der Abschluss einer Cyberversicherung gegen Ransomware-Schäden ein Beispiel?",
+        "explanation": "Die Versicherung überträgt die finanziellen Folgen auf den Versicherer. Die Verantwortung für das Angriffsrisiko und die Pflicht zu reagieren verbleiben beim Unternehmen.",
+        "options": [
+          "Risikoübertragung",
+          "Risikominderung",
+          "Risikoakzeptanz",
+          "Risikovermeidung"
+        ],
+        "skillLabel": "Risikobehandlung"
+      },
+      "CISM-D-005": {
+        "stem": "Welche Aussage gehört in eine übergeordnete Informationssicherheitsrichtlinie?",
+        "explanation": "Eine Richtlinie formuliert die Absicht der Leitung allgemein. Die Passwortlänge gehört in einen Standard und Klickfolgen in eine Verfahrensanweisung.",
+        "options": [
+          "Klicke auf „Speichern“ und dann auf „Absenden“.",
+          "Verwende die blaue Anmeldeschaltfläche.",
+          "Informationen werden ihrem Wert entsprechend geschützt.",
+          "Passwörter müssen 14 Zeichen haben."
+        ],
+        "skillLabel": "Richtlinienrahmen"
+      },
+      "CISM-D-006": {
+        "stem": "Was liefert den STÄRKSTEN Nachweis, dass Zugriffsrechte überprüft werden?",
+        "explanation": "Geprüfte Aufzeichnungen belegen die Durchführung. Richtlinien und Aussagen zeigen lediglich die Absicht.",
+        "options": [
+          "Eine Richtlinie, die Überprüfungen verlangt",
+          "Mündliche Aussage einer Führungskraft",
+          "E-Mail-Erinnerungen an alle Führungskräfte",
+          "Im Audit stichprobenartig geprüfte, unterschriebene Überprüfungsprotokolle"
+        ],
+        "skillLabel": "Kontrollprüfung"
+      },
+      "CISM-D-007": {
+        "stem": "Welcher Begriff bezeichnet die längste Ausfallzeit eines Prozesses, bevor der Schaden untragbar wird?",
+        "explanation": "Die maximal tolerierbare Ausfallzeit setzt die äußerste Grenze einer Unterbrechung. Das RTO muss innerhalb dieser Grenze liegen.",
+        "options": [
+          "Service-Level-Ziel",
+          "Maximal tolerierbare Ausfallzeit",
+          "Mittlere Zeit zwischen Ausfällen",
+          "Wiederherstellungspunkt"
+        ],
+        "skillLabel": "Wiederherstellungsziele"
+      },
+      "CISM-D-008": {
+        "stem": "Warum sollten Ermittler mit einer forensischen Kopie statt mit dem Originaldatenträger arbeiten?",
+        "explanation": "Analysen können Daten verändern. Die Arbeit an einer verifizierten Kopie hält das Originalbeweismittel für Gerichte oder weitere Prüfungen unverändert.",
+        "options": [
+          "Um das Original zu bewahren",
+          "Um Berichte zu vermeiden",
+          "Um den Scan zu beschleunigen",
+          "Um Speicherplatz auf dem Server zu sparen"
+        ],
+        "skillLabel": "Untersuchung"
+      },
+      "CISM-D-009": {
+        "stem": "Woran zeigt sich die Unterstützung der Geschäftsleitung für Sicherheit AM DEUTLICHSTEN?",
+        "explanation": "Engagement zeigt sich an Befugnissen und Ressourcen. Wer die Strategie genehmigt und finanziert, gibt dem Programm die nötigen Mittel. Schulungsteilnahme ist willkommen, zeigt aber weniger.",
+        "options": [
+          "Genehmigung und Finanzierung des Programms",
+          "Teilnahme an Sensibilisierungsveranstaltungen",
+          "Lesen monatlicher Vorfallsberichte",
+          "Unterzeichnung der Richtlinie zur zulässigen Nutzung"
+        ],
+        "skillLabel": "Unterstützung durch die Geschäftsleitung"
+      },
+      "CISM-D-010": {
+        "stem": "Eine Roadmap nennt Projekte, aber keine Erfolgsmaßstäbe. Was leidet AM EHESTEN darunter?",
+        "explanation": "Ohne zielbezogene Kennzahlen kann die Leitung den Erfolg der Strategie nicht beurteilen. Das Festlegen von Messgrößen gehört zur Strategieentwicklung.",
+        "options": [
+          "Beschaffungsgeschwindigkeit",
+          "Qualität der Firewallregelsätze",
+          "Anzahl vertraglich gebundener Anbieter",
+          "Fähigkeit, Fortschritt nachzuweisen"
+        ],
+        "skillLabel": "Strategieentwicklung"
+      },
+      "CISM-D-011": {
+        "stem": "Was beschreibt die Risikogeschwindigkeit in der Risikoanalyse?",
+        "explanation": "Risikogeschwindigkeit beschreibt die Zeit zwischen einem Ereignis und seinen Auswirkungen. Schnell wirksame Risiken wie Ransomware lassen wenig Reaktionszeit. Das beeinflusst ihre Priorität.",
+        "options": [
+          "Wie viele Schutzobjekte betroffen sind",
+          "Wie oft das Ereignis eintritt",
+          "Wie viel eine Kontrolle kostet",
+          "Wie schnell sich die Folgen zeigen"
+        ],
+        "skillLabel": "Risikoanalyse"
+      },
+      "CISM-D-012": {
+        "stem": "Welche Risikobehandlung ist die Verschlüsselung von Laptops, um Diebstahlsfolgen zu verringern?",
+        "explanation": "Verschlüsselung mindert den Schaden bei Diebstahl eines Laptops und damit das Risiko. Die Laptops bleiben im Einsatz.",
+        "options": [
+          "Risikoteilung",
+          "Minderung",
+          "Vermeidung",
+          "Selbstbehalt"
+        ],
+        "skillLabel": "Risikobehandlung"
+      },
+      "CISM-D-013": {
+        "stem": "Eine vorgeschriebene Kontrolle ist nicht praktikabel. Eine andere erfüllt denselben Zweck. Wie nennt man diese Kontrolle?",
+        "explanation": "Eine kompensierende Kontrolle erfüllt den Zweck einer nicht wortgetreu umsetzbaren Anforderung. Korrigierend, aufdeckend und anweisend beschreiben die Funktion einer Kontrolle und nicht ihre Rolle als Ersatz.",
+        "options": [
+          "Kompensierend",
+          "Korrigierend",
+          "Anweisend",
+          "Aufdeckend"
+        ],
+        "skillLabel": "Gestaltung von Kontrollen"
+      },
+      "CISM-D-014": {
+        "stem": "Warum sollte man Inhalte zur Sensibilisierung an unterschiedliche Rollen anpassen?",
+        "explanation": "Finanzpersonal ist Zahlungsbetrug ausgesetzt, Entwickler haben mit Codefehlern zu tun und Führungskräfte mit gezielten Angriffen. Rollenspezifische Inhalte greifen die jeweiligen Risiken auf.",
+        "options": [
+          "Allgemeine Inhalte sind rechtswidrig.",
+          "Prüfer verbieten allgemeine Inhalte.",
+          "Risiken unterscheiden sich je nach Rolle.",
+          "Die Gesamtkosten sind geringer."
+        ],
+        "skillLabel": "Sensibilisierung und Schulung"
+      },
+      "CISM-D-015": {
+        "stem": "Eine BIA zeigt, dass ein scheinbar nebensächlicher Prozess die Lohnabrechnung mit Daten versorgt. Was sollte folgen?",
+        "explanation": "Abhängigkeiten machen verborgene Kritikalität sichtbar. Ein für die Lohnabrechnung nötiger Prozess muss rechtzeitig wiederhergestellt werden, damit die Abrechnung funktioniert.",
+        "options": [
+          "Ihn aus der BIA entfernen",
+          "Seine Wiederherstellungspriorität erhöhen",
+          "Seine Priorität unverändert lassen",
+          "Die Lohnabrechnung offline verlegen"
+        ],
+        "skillLabel": "Geschäftsfolgenanalyse"
+      },
+      "CISM-D-016": {
+        "stem": "Eine Nachbesprechung findet dieselbe Grundursache wie bei zwei früheren Vorfällen. Was zeigt das AM EHESTEN?",
+        "explanation": "Wiederkehrende Ursachen deuten darauf hin, dass aus Erkenntnissen keine abgeschlossenen Maßnahmen wurden. Die Nachverfolgung bis zum Abschluss beugt Wiederholungen vor.",
+        "options": [
+          "Nachbesprechungen sollten entfallen.",
+          "Angreifer sind unbesiegbar.",
+          "Der Plan ist zu lang, um ihn zu befolgen.",
+          "Frühere Korrekturmaßnahmen wurden nicht umgesetzt."
+        ],
+        "skillLabel": "Nachbereitung von Vorfällen"
+      },
+      "CISM-D-017": {
+        "stem": "Das oberste Leitungsorgan fragt, wie Sicherheit dem Unternehmen hilft. Welche Antwort ist AM NÜTZLICHSTEN?",
+        "explanation": "Leitungsorgane steuern anhand von Geschäftsergebnissen. Wie Sicherheit strategische Ziele ermöglicht und Geschäftsrisiken senkt, ist für sie aussagekräftiger als operative Zählwerte.",
+        "options": [
+          "Wie viele Angriffe blockiert wurden",
+          "Wie lange Firewalls verfügbar waren",
+          "Wie viele Patches letzten Monat installiert wurden",
+          "Wie Kontrollen strategische Ziele ermöglichen"
+        ],
+        "skillLabel": "Ausrichtung am Geschäft"
+      },
+      "CISM-D-018": {
+        "stem": "Was dokumentiert eine Erklärung zur Anwendbarkeit nach ISO/IEC 27001?",
+        "explanation": "Die Erklärung zur Anwendbarkeit nennt ausgewählte Kontrollen, ihren Umsetzungsstand und Gründe für Ausschlüsse. Sie verbindet die Kontrollauswahl mit dem Risikobehandlungsplan.",
+        "options": [
+          "Auditdaten und Prüfer",
+          "Ausgewählte Kontrollen und Gründe",
+          "Vorfälle nach Jahr und Schweregrad",
+          "Vorhandene Softwarelizenzen"
+        ],
+        "skillLabel": "Rahmenwerke und Standards"
+      },
+      "CISM-D-019": {
+        "stem": "Eine Angreifergruppe nimmt Softwarelieferanten ins Visier, um deren Kunden zu erreichen. Welches Risiko sollte das Unternehmen neu bewerten?",
+        "explanation": "Angriffe auf Lieferanten erreichen Kunden über vertrauenswürdige Updates und Dienste. Daher ändert sich das Lieferkettenrisiko.",
+        "options": [
+          "Ausfall des Stromnetzes",
+          "Kompromittierung der Lieferkette",
+          "Ausfall geschäftlicher E-Mail-Dienste",
+          "Physischer Diebstahl von Laptops"
+        ],
+        "skillLabel": "Bedrohungslage"
+      },
+      "CISM-D-020": {
+        "stem": "Warum müssen Risiken nach ihrer Behandlung überwacht werden?",
+        "explanation": "Neue Bedrohungen, geschäftliche Veränderungen und nachlassende Kontrollwirkung können behandelte Risiken wieder erhöhen. Einstufungen und Kontrollen brauchen daher laufende Überprüfung.",
+        "options": [
+          "Prüfer schließen Risiken einmal im Jahr.",
+          "Verantwortliche wechseln wöchentlich.",
+          "Behandlung wirkt nie.",
+          "Bedingungen und Bedrohungen ändern sich."
+        ],
+        "skillLabel": "Risikoüberwachung"
+      },
+      "CISM-D-021": {
+        "stem": "Welche Quelle hilft AM MEISTEN, unbemerkt genutzte Clouddienste zu finden?",
+        "explanation": "Verkehrsprotokolle und Firmenkartenausgaben zeigen außerhalb der IT beschaffte oder genutzte Software. Die übrigen Quellen zeigen keine Dienstnutzung.",
+        "options": [
+          "Telefonverzeichnis der Beschäftigten",
+          "Netzwerkprotokolle und Ausgabenbelege",
+          "Bürogrundrisse",
+          "Sitzungsprotokolle des Leitungsorgans"
+        ],
+        "skillLabel": "Identifikation von Werten"
+      },
+      "CISM-D-022": {
+        "stem": "Wie hält man die Bewertung des Lieferantenrisikos zwischen vollständigen Prüfungen AM BESTEN aktuell?",
+        "explanation": "Die Beobachtung von Sicherheitsverletzungen, Zertifizierungen, finanzieller Lage und Dienständerungen deckt neue Risiken zwischen turnusmäßigen Bewertungen auf.",
+        "options": [
+          "Auf den Verlängerungstermin warten",
+          "Wichtige Signale laufend überwachen",
+          "Auf den ersten Fragebogen vertrauen",
+          "Jährliche Erinnerungsmails senden"
+        ],
+        "skillLabel": "Management von Drittanbietern"
+      },
+      "CISM-D-023": {
+        "stem": "Was unterscheidet einen Sicherheitsvorfall von einem Sicherheitsereignis?",
+        "explanation": "Ein Ereignis ist jeder beobachtbare Vorgang. Zum Vorfall wird es, wenn es Vertraulichkeit, Integrität oder Verfügbarkeit beeinträchtigt oder gefährdet.",
+        "options": [
+          "Tageszeit des Auftretens",
+          "Tatsächlicher oder wahrscheinlicher Schaden",
+          "Anzahl der Protokollzeilen",
+          "Meldendes Werkzeug"
+        ],
+        "skillLabel": "Klassifizierung von Vorfällen"
+      },
+      "CISM-D-024": {
+        "stem": "Was hilft dem Einsatzteam AM MEISTEN, normale Aktivität zu erkennen?",
+        "explanation": "Referenzwerte für Normalverhalten lassen Abweichungen hervortreten. Das beschleunigt Erkennung und Untersuchung.",
+        "options": [
+          "Referenzwerte für Systeme und Datenverkehr ermitteln",
+          "Passwörter häufig wechseln",
+          "Alle Sicherungsmedien verschlüsseln",
+          "Dokumente kennzeichnen"
+        ],
+        "skillLabel": "Werkzeuge und Verfahren"
+      },
+      "CISM-D-025": {
+        "stem": "Wer sollte die Informationssicherheitsrichtlinie aktuell halten und Änderungen vorschlagen?",
+        "explanation": "Die Sicherheitsleitung pflegt die Richtlinie und legt Änderungen der Geschäftsleitung zur Genehmigung vor. Prüfer prüfen anhand der Richtlinie und sollten sie nicht selbst verfassen.",
+        "options": [
+          "Alle neuen Beschäftigten",
+          "IT-Helpdesk",
+          "Informationssicherheitsleitung",
+          "Externe Prüfer"
+        ],
+        "skillLabel": "Freigabe von Richtlinien"
+      },
+      "CISM-D-026": {
+        "stem": "Warum könnte ein Unternehmen ein Branchenrahmenwerk übernehmen, statt einen eigenen Kontrollkatalog zu schreiben?",
+        "explanation": "Ein Rahmenwerk bietet erprobte, anerkannte Praktiken und gemeinsame Begriffe. Es muss weiterhin risikogerecht angepasst werden und hebt rechtliche Pflichten nicht auf.",
+        "options": [
+          "Es braucht keine Anpassung an das Geschäft.",
+          "Es beseitigt rechtliche Pflichten.",
+          "Es spiegelt anerkannte Praxis wider.",
+          "Es ersetzt die Risikobewertung."
+        ],
+        "skillLabel": "Rahmenwerke und Standards"
+      },
+      "CISM-D-027": {
+        "stem": "Was ist eine Schwachstelle und keine Bedrohung?",
+        "explanation": "Eine Schwachstelle ist eine ausnutzbare Schwäche. Kriminelle Gruppen, verärgerte Insider und Überschwemmungen sind Bedrohungen.",
+        "options": [
+          "Ungepatchter Webserver",
+          "Ransomware-Bande",
+          "Verärgerter ehemaliger Mitarbeiter",
+          "Schwere Überschwemmungen in der Region"
+        ],
+        "skillLabel": "Schwachstellenanalyse"
+      },
+      "CISM-D-028": {
+        "stem": "Wie unterscheiden sich Risikobereitschaft und Risikotoleranz?",
+        "explanation": "Die Risikobereitschaft beschreibt das allgemeine Risikoausmaß, das ein Unternehmen für seine Ziele akzeptiert. Die Toleranz bezeichnet die zulässige Abweichung bei konkreten Zielen.",
+        "options": [
+          "Beide sind identisch.",
+          "Risikobereitschaft gilt nur für die IT.",
+          "Toleranz ist die zulässige Abweichung.",
+          "Prüfer legen die Toleranz fest."
+        ],
+        "skillLabel": "Risikobereitschaft"
+      },
+      "CISM-D-029": {
+        "stem": "Was sollte vor der Berichterstattung über eine Sicherheitskennzahl festgelegt sein?",
+        "explanation": "Jede Kennzahl braucht einen Zweck und eine Zielgruppe, damit sie etwas Entscheidungsrelevantes misst.",
+        "options": [
+          "Farbe des Diagramms",
+          "Zweck und Zielgruppe",
+          "Werkzeug zur Erhebung",
+          "Anzahl der Dezimalstellen"
+        ],
+        "skillLabel": "Programmkennzahlen"
+      },
+      "CISM-D-030": {
+        "stem": "Eine Kennzahl zeigt, ob das Programm dieses Jahr sanktionierte Sicherheitsverstöße verhindert hat. Welche Art von Indikator ist das?",
+        "explanation": "Ein KGI zeigt im Nachhinein, ob ein Ziel erreicht wurde. KPIs messen die Prozessleistung und KRIs warnen vor steigendem Risiko.",
+        "options": [
+          "Frühindikator",
+          "Zentraler Risikoindikator (KRI)",
+          "Zentraler Zielindikator (KGI)",
+          "Zentraler Leistungsindikator (KPI)"
+        ],
+        "skillLabel": "Programmkennzahlen"
+      },
+      "CISM-D-031": {
+        "stem": "Was ist das WICHTIGSTE Ergebnis eines Tests des Kontinuitätsplans?",
+        "explanation": "Tests sollen Schwächen aufdecken. Die Befunde bilden die Grundlage für Planaktualisierungen, Schulungen und Änderungen an der Wiederherstellungsvorsorge.",
+        "options": [
+          "Zu behebende Lücken im Plan",
+          "Eine Konformitätsbescheinigung der Prüfer",
+          "Ein neuer Budgetantrag",
+          "Eine Passwortliste"
+        ],
+        "skillLabel": "Prüfung von Plänen"
+      },
+      "CISM-D-032": {
+        "stem": "Ein geringfügiger Vorfall beginnt, Kundendienste zu beeinträchtigen. Was sollte geschehen?",
+        "explanation": "Der Schweregrad sollte sich mit den Auswirkungen ändern. Eine Neueinstufung bindet die richtigen Personen und Ressourcen ein.",
+        "options": [
+          "Die ursprüngliche Einstufung beibehalten",
+          "Schließen und später neu öffnen",
+          "Informell bearbeiten",
+          "Neu einstufen und eskalieren"
+        ],
+        "skillLabel": "Eskalation"
+      },
+      "CISM-D-033": {
+        "stem": "Wie sollte das Sicherheitsprogramm seine rechtlichen und vertraglichen Pflichten nachverfolgen?",
+        "explanation": "Ein gepflegtes Register der Pflichten, Verantwortlichen und zugehörigen Kontrollen macht Änderungen und Lücken sichtbar. Die anderen Quellen listen keine Pflichten auf.",
+        "options": [
+          "Jährlich die Beschäftigten befragen",
+          "Produktversionshinweise verfolgen",
+          "Ein Verpflichtungsregister führen",
+          "Änderungsprotokolle der Firewall prüfen"
+        ],
+        "skillLabel": "Gesetzliche und regulatorische Anforderungen"
+      },
+      "CISM-D-034": {
+        "stem": "Welche Kennzahl stützt einen Business Case gegenüber der Geschäftsleitung AM BESTEN?",
+        "explanation": "Die Geschäftsleitung vergleicht Investitionen anhand von Geldbeträgen und geschäftlichen Auswirkungen. Daher ist die erwartete jährliche Schadensminderung aussagekräftig. Aktivitätszahlen zeigen keinen Wert.",
+        "options": [
+          "Erwarteter vermiedener Schaden pro Jahr",
+          "Anzahl bearbeiteter Warnungen",
+          "Geprüfte Firewallregeln",
+          "Pro Woche gescannte Server"
+        ],
+        "skillLabel": "Business Case"
+      },
+      "CISM-D-035": {
+        "stem": "Wer kann die geschäftlichen Folgen des Ausfalls eines Lohnabrechnungssystems AM BESTEN einschätzen?",
+        "explanation": "Der Prozessverantwortliche kennt den geschäftlichen Schaden bei Systemausfall. Technisches Personal kann die Gefährdung einschätzen, aber nicht die Geschäftsfolgen.",
+        "options": [
+          "Netzwerkadministrator",
+          "Prozessverantwortlicher für die Lohnabrechnung",
+          "Externer Penetrationstester",
+          "Helpdesk-Leitung"
+        ],
+        "skillLabel": "Risikobewertung"
+      },
+      "CISM-D-036": {
+        "stem": "Für eine Kontrolle ist keine verantwortliche Person benannt. Was ist die WAHRSCHEINLICHSTE Folge?",
+        "explanation": "Ohne Zuständigkeit überprüft niemand, ob die Kontrolle weiterhin funktioniert. Ausfälle bleiben unbemerkt, bis etwas schiefgeht.",
+        "options": [
+          "Der Betrieb kostet weniger.",
+          "Ihre Wirkung lässt unbemerkt nach.",
+          "Sie wird stärker.",
+          "Sie besteht jedes Audit."
+        ],
+        "skillLabel": "Kontrollverantwortung"
+      },
+      "CISM-D-037": {
+        "stem": "Bei welchem Entwurfsprinzip sollte eine ausgefallene Kontrolle standardmäßig den Zugriff verweigern?",
+        "explanation": "Fail Secure schützt Werte auch bei Ausfall einer Kontrolle. Fail Open gibt den Zugang bei Ausfall frei. Das kann zum Schutz von Menschenleben sinnvoll sein, aber nicht zum Schutz von Daten.",
+        "options": [
+          "Offener Zustand bei Ausfall (Fail Open)",
+          "Offener Entwurf (Open Design)",
+          "Sicherer Zustand bei Ausfall (Fail Secure)",
+          "Einfachheit des Mechanismus (Economy of Mechanism)"
+        ],
+        "skillLabel": "Sicherheitsarchitektur"
+      },
+      "CISM-D-038": {
+        "stem": "Bei der übereilten Einführung einer neuen Zugriffskontrolle entfielen Nutzertests. Was ist das HAUPTRISIKO?",
+        "explanation": "Ungeprüfte Kontrollen können legitime Arbeit blockieren. Frustrierte Nutzer finden dann Umgehungswege, wodurch der Schutz entfällt.",
+        "options": [
+          "Höhere Lizenzgebühren",
+          "Langsamere Prüf- oder Reviewzyklen",
+          "Störungen oder Umgehungslösungen",
+          "Schwächere Verschlüsselung"
+        ],
+        "skillLabel": "Umsetzung von Kontrollen"
+      },
+      "CISM-D-039": {
+        "stem": "Zwei Rechenzentren nutzen dasselbe Stromnetz und liegen im selben Überschwemmungsgebiet. Was wird dadurch geschwächt?",
+        "explanation": "Ein Ausweichstandort, der derselben Katastrophe ausgesetzt ist wie der Hauptstandort, kann gleichzeitig ausfallen. Standorte sollten unterschiedlichen regionalen Gefahren ausgesetzt sein.",
+        "options": [
+          "Geografische Risikostreuung bei der Wiederherstellung",
+          "Verschlüsselung der Sicherungen",
+          "Passwortstärke",
+          "Netzwerkgeschwindigkeit"
+        ],
+        "skillLabel": "Notfallwiederherstellung"
+      },
+      "CISM-D-040": {
+        "stem": "In welcher Reihenfolge sollten Systeme nach einem großflächigen Ausfall wiederhergestellt werden?",
+        "explanation": "Die Prioritäten der BIA sorgen dafür, dass die kritischsten Prozesse und ihre Abhängigkeiten zuerst wieder verfügbar sind.",
+        "options": [
+          "Alphabetisch nach Hostnamen",
+          "Neueste Hardware zuerst",
+          "Nach den Wiederherstellungsprioritäten der BIA",
+          "Die einfachsten Wiederherstellungen zuerst"
+        ],
+        "skillLabel": "Wiederherstellung"
+      },
+      "CISM-D-041": {
+        "stem": "Ein Administrator kann Auditprotokolleinstellungen ändern und prüft zugleich die Einträge zu seinen eigenen Aktionen. Welche Kontrolle fehlt?",
+        "explanation": "Niemand sollte die Aufzeichnung eigener Handlungen verändern und anschließend selbst prüfen können. Die Protokollprüfung einer vom Administrator unabhängigen Person zu übertragen ist Funktionstrennung.",
+        "options": [
+          "Prinzip der geringsten Rechte",
+          "Kenntnis nur bei Bedarf",
+          "Funktionstrennung",
+          "Pflichturlaub"
+        ],
+        "skillLabel": "Rollen und Zuständigkeiten"
+      },
+      "CISM-D-042": {
+        "stem": "Eine Cloudmigration ist geplant. Wann sollten die Anforderungen an die Sicherheitsarchitektur definiert werden?",
+        "explanation": "Schon im Entwurf berücksichtigte Anforderungen sind günstiger und wirksamer als nach der Bereitstellung ergänzte Kontrollen. Das Warten auf Audits oder Vorfälle lässt Lücken im Produktivbetrieb.",
+        "options": [
+          "Beim Lösungsentwurf",
+          "Beim ersten Vorfall",
+          "Nach den Tests zur Produktivsetzung",
+          "Beim nächsten Jahresaudit"
+        ],
+        "skillLabel": "Unternehmensarchitektur"
+      },
+      "CISM-D-043": {
+        "stem": "Mehrere geringe Risiken betreffen denselben schwachen Authentifizierungsdienst. Warum sollten sie möglicherweise gemeinsam betrachtet werden?",
+        "explanation": "Risiken mit einer gemeinsamen Schwäche können sich zu einer erheblich größeren Gefährdung summieren. Ihre Zusammenfassung zeigt das tatsächliche Risiko und den Nutzen der Beseitigung der gemeinsamen Ursache.",
+        "options": [
+          "Zusammen können sie erheblich sein.",
+          "Sie heben einander auf.",
+          "Prüfer zählen nur hohe Risiken.",
+          "Geringe Risiken erfordern nie eine Prüfung."
+        ],
+        "skillLabel": "Risikoaggregation"
+      },
+      "CISM-D-044": {
+        "stem": "Viele Teams haben Ausnahmen vom selben Passwortstandard. Was sollte die Sicherheitsleitung daraus schließen?",
+        "explanation": "Gehäufte Ausnahmen deuten darauf hin, dass der Standard nicht zur geschäftlichen Praxis passt. Eine Überprüfung kann das Risiko stärker senken als immer neue Ausnahmen.",
+        "options": [
+          "Audits sollten ein Jahr pausieren.",
+          "Der Standard muss möglicherweise überarbeitet werden.",
+          "Die Teams sollten disziplinarisch belangt werden.",
+          "Die Ausnahmen sollten verborgen werden."
+        ],
+        "skillLabel": "Ausnahmen"
+      },
+      "CISM-D-045": {
+        "stem": "Eine Kontrolle erfüllt eine Vorschrift, verlängert aber jede Kundenbestellung um Stunden. Wonach sollte die Leitung suchen?",
+        "explanation": "Ziel ist die Einhaltung bei möglichst geringen geschäftlichen Kosten. Alternativen, die dieselbe Anforderung mit weniger Aufwand erfüllen, sollten geprüft werden.",
+        "options": [
+          "Einer Möglichkeit, die Vorschrift zu umgehen",
+          "Einer unauffälligen Abschaffung der Kontrolle",
+          "Mehr Personal zum Auffangen der Verzögerung",
+          "Einer vorschriftskonformen Kontrolle mit weniger Aufwand"
+        ],
+        "skillLabel": "Auswahl von Kontrollen"
+      },
+      "CISM-D-046": {
+        "stem": "Die Leitung fragt, ob das Programm seine Kosten wert ist. Welcher Bericht beantwortet das AM BESTEN?",
+        "explanation": "Der Vergleich von gemindertem Geschäftsrisiko und Investition zeigt den Wert. Werkzeug- und Richtlinienzahlen zeigen nur Aktivität.",
+        "options": [
+          "Liste der Teamzertifizierungen",
+          "Anzahl eingesetzter Werkzeuge",
+          "Risikominderung im Verhältnis zu den Ausgaben",
+          "Anzahl verfasster Richtlinien"
+        ],
+        "skillLabel": "Programmberichterstattung"
+      },
+      "CISM-D-047": {
+        "stem": "Wo sollten aktuelle Kontaktdaten des Einsatzteams aufbewahrt werden?",
+        "explanation": "Auch bei einem Angriff auf Netzwerk oder E-Mail müssen Einsatzkräfte einander erreichen können. Kontaktlisten müssen daher offline oder über einen unabhängigen Kanal verfügbar sein.",
+        "options": [
+          "Nur auf dem Hauptdateiserver",
+          "An einem auch bei Systemausfall erreichbaren Ort",
+          "Im Gedächtnis einer Führungskraft",
+          "Nur im E-Mail-System"
+        ],
+        "skillLabel": "Vorfallsreaktionsplan"
+      },
+      "CISM-D-048": {
+        "stem": "Warum sollten Vorfallsmeldungen an die Geschäftsleitung unbestätigte Details vermeiden?",
+        "explanation": "Die Leitung handelt anhand der erhaltenen Informationen. Die Trennung bestätigter Fakten von Arbeitshypothesen sichert fundierte Entscheidungen.",
+        "options": [
+          "Die Leitung mag keine langen E-Mails.",
+          "Protokolle könnten gelöscht werden.",
+          "Frühe Vermutungen führen zu Fehlentscheidungen.",
+          "Meldungen werden einzeln abgerechnet."
+        ],
+        "skillLabel": "Kommunikation bei Vorfällen"
+      }
+    },
+    "stimuli": {}
+  },
+  "copy": {
+    "name": "CISM-Übungsprüfung",
+    "shortName": "CISM",
+    "fullName": "ISACA-Prüfung zum Certified Information Security Manager (CISM)",
+    "tagline": "75 Fragen aus Managementsicht in 2 Stunden zu Sicherheitsgovernance, Risikomanagement, Sicherheitsprogramm und Vorfallsmanagement, gewichtet nach dem CISM-Aufgabenprofil.",
+    "domainLabels": {
+      "cismGov": "Unternehmensführung",
+      "cismStrategy": "Informationssicherheitsstrategie",
+      "cismRiskAssess": "Risikoidentifikation und -bewertung",
+      "cismRiskResponse": "Risikobehandlung",
+      "cismProgDev": "Programmentwicklung",
+      "cismProgMgmt": "Programmmanagement",
+      "cismIrReady": "Vorbereitung auf Sicherheitsvorfälle",
+      "cismIrOps": "Bearbeitung von Sicherheitsvorfällen"
+    },
+    "goalNotes": {
+      "70": "Ziel für den Einstieg",
+      "75": "Solides Ziel",
+      "80": "Unser empfohlenes Ziel",
+      "85": "Anspruchsvolles Ziel",
+      "90": "Spitzenbereich"
+    },
+    "testLength": "2 Std.",
+    "copy": {
+      "heroSubs": [
+        "Übe jeden Themenbereich und absolviere dann eine vollständige Übungsprüfung.",
+        "Beherrsche zuerst jede Übungsreihe.",
+        "Absolviere Übungsprüfung 1, um deinen Punktestand zu sehen.",
+        "Erreiche dein Ziel in beiden Übungsprüfungen.",
+        "Ziel in beiden Übungsprüfungen erreicht."
+      ],
+      "sourceLine": "Die Gewichtung folgt dem ab November 2026 gültigen CISM-Prüfungsleitfaden von ISACA. Tigertest ist unabhängig von ISACA.",
+      "scoreNote": "Dein Ergebnis ist der Prozentsatz richtiger Antworten. ISACA verwendet eine Skala von 200 bis 800 Punkten. Die Bestehensgrenze von 450 Punkten entspricht keinem festen Prozentsatz. Strebe hier 80 % an."
+    },
+    "compositeName": "Anteil richtiger Antworten in Prozent",
+    "sections": [
+      {
+        "name": "CISM",
+        "shortName": "CISM",
+        "directions": "Du hast 120 Minuten für 75 Fragen aus den vier CISM-Domänen. Das entspricht dem Tempo der echten Prüfung. Du kannst Fragen markieren und später zu ihnen zurückkehren. Denke aus Sicht des Sicherheitsmanagements. Wähle je nach Frage, was für das Unternehmen AM BESTEN geeignet, AM WICHTIGSTEN oder ZUERST zu tun ist. Die technisch aufwendigste Lösung ist nicht unbedingt die richtige."
+      }
+    ],
+    "drills": [
+      {
+        "name": "Unternehmensführung",
+        "blurb": "Rechenschaftspflicht, Berichtswege, Kultur, rechtliche und vertragliche Pflichten, Rollenverteilung nach RACI und Funktionstrennung."
+      },
+      {
+        "name": "Sicherheitsstrategie",
+        "blurb": "Lückenanalyse, Business Cases, Unternehmensarchitektur, ISO/IEC 27001, COBIT, NIST CSF 2.0, Budgets und Ressourcen."
+      },
+      {
+        "name": "Risikobewertung",
+        "blurb": "Werte, Bedrohungen und Schwachstellen, ALE und SLE, qualitative Analyse, Kontrollmängel und neue Risiken."
+      },
+      {
+        "name": "Risikobehandlung",
+        "blurb": "Vermeidung, Minderung, Übertragung oder Akzeptanz, Risiko- und Kontrollverantwortliche, KRIs, Ausnahmen und Risikoberichte an die Leitung."
+      },
+      {
+        "name": "Programmentwicklung",
+        "blurb": "Richtlinien, Standards und Verfahren, Klassifizierung, Arten und Auswahl von Kontrollen, Architektur und Kennzahlen."
+      },
+      {
+        "name": "Programmmanagement",
+        "blurb": "Einführung und Prüfung von Kontrollen, Sensibilisierungsschulungen, Lieferanten und deren Unterauftragnehmer, Prüfberichte und Berichterstattung."
+      },
+      {
+        "name": "Vorbereitung auf Vorfälle",
+        "blurb": "Reaktionsplan, BIA, RTO, RPO und MTD, Geschäftskontinuität und Ausweichstandorte, Schweregrade und Planprüfungen."
+      },
+      {
+        "name": "Bearbeitung von Vorfällen",
+        "blurb": "Triage, Eindämmung, Beweismittel und Beweismittelkette, Eskalation und Benachrichtigung, Bereinigung, Wiederherstellung und gewonnene Erkenntnisse."
+      }
+    ],
+    "tests": [
+      {
+        "name": "Übungsprüfung 1"
+      },
+      {
+        "name": "Übungsprüfung 2"
+      }
+    ],
+    "benefits": [
+      "CISM-Übungsprüfung 2 mit Fragen, die in den Übungsreihen nicht vorkommen",
+      "Übungen zur Programmentwicklung",
+      "Übungen zum Programmmanagement",
+      "Übungen zur Vorbereitung auf Vorfälle",
+      "Übungen zur Bearbeitung von Vorfällen",
+      "Weitere Übungsreihen und Tests aller anderen Tigertest-Prüfungen",
+      "Einmalzahlung ohne Abo"
+    ]
+  }
+}

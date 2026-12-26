@@ -158,7 +158,7 @@ function ExamStatsContent({ exam: source }: { exam: ExamConfig }) {
         chipLabel={chip.label}
         chipColorClass={chip.color}
         question={item.question.question}
-        media={getSignIdForQuestion(item.question.questionId) ? <QuestionImage questionId={item.question.questionId} /> : undefined}
+        media={getSignIdForQuestion(item.question.questionId) ? <QuestionImage testLanguage={lang} questionId={item.question.questionId} /> : undefined}
         subtitle={exam.categoryLabels[item.question.category] ?? item.question.category}
         options={[item.question.optionA, item.question.optionB, item.question.optionC, item.question.optionD].filter(Boolean)}
         correctAnswer={optionText(item.question, item.question.correctAnswer)}

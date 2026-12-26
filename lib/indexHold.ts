@@ -27,6 +27,7 @@ export const publishedBatches = spanishReleaseDates.length || (spanishRelease.pa
  * each entry.
  */
 export const HELD_FROM_INDEX: readonly string[] = [
+  "/fr/examen-blanc/az-900",
   // Practice and direct links work in every batch, including those awaiting indexing.
   ...spanishRelease.batches.slice(publishedBatches).flat(),
   // Dec 13 2026, held at launch: each has under 21 questions of its own (the

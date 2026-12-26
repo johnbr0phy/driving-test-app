@@ -4,7 +4,7 @@ import type { Language } from "@/i18n";
 import type { QuestionBank, QuestionV2, Stimulus } from "./types";
 
 type QuestionText = Pick<QuestionV2,
-  "stem" | "explanation" | "passage" | "options" | "rows" | "columns" | "blanks" | "groups" | "figure"
+  "skillLabel" | "stem" | "explanation" | "passage" | "options" | "rows" | "columns" | "blanks" | "groups" | "figure"
 >;
 
 export interface SpanishV2Bank {
@@ -63,7 +63,10 @@ export function translatedBank(examId: string, bank: QuestionBank, es: SpanishV2
       if (q.stimulusId) englishPassages.add(q.stimulusId);
       return q;
     }
-    return translateQuestion(q, es.questions[q.id]);
+    const text = es.questions[q.id];
+    const translated = translateQuestion(q, text);
+    if (language !== "es" && q.skill) translated.skillLabel = checkedText(text.skillLabel, q.id);
+    return translated;
   });
 
   const stimuli: QuestionBank["stimuli"] = {};

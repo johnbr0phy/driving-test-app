@@ -40,6 +40,8 @@ export interface QuestionV2 {
   variant?: "lower" | "upper";
   domain: string;
   skill?: string;
+  /** Display only. Drill filters continue to use the source skill. */
+  skillLabel?: string;
   /** The Basics skill (lib/v2/basics) this item really tests, for the "Brush up" card under a miss. Set by hand; absent means no card. */
   basics?: string;
   difficulty: 1 | 2 | 3;

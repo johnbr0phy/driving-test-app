@@ -138,7 +138,7 @@ function StatsV2Content({ exam }: { exam: ExamV2Config }) {
   useStatsView(exam.id, hydrated);
   if (!hydrated) return <div className="flex-1 bg-gray-50 dark:bg-gray-950" />;
 
-  const subtitle = (q: QuestionV2) => `${exam.domainLabels[q.domain] ?? q.domain}${q.skill ? ` · ${q.skill}` : ""}`;
+  const subtitle = (q: QuestionV2) => `${exam.domainLabels[q.domain] ?? q.domain}${q.skill ? ` · ${q.skillLabel ?? q.skill}` : ""}`;
 
   const handleSort = (field: SortField) => {
     if (sortField === field) setSortDirection(sortDirection === "asc" ? "desc" : "asc");

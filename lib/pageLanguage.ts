@@ -6,6 +6,7 @@
 // have their own language (hooks/useTestLanguage.ts).
 // contexts/LanguageContext.tsx applies this.
 
+import { isFrenchV2Landing } from "@/lib/v2/frenchLandings";
 import { installedSpanishV2Path, spanishV2Exam } from "@/lib/v2/spanishLandings";
 import { getExamV2ByPath } from "@/lib/v2/registry";
 import { v2Language } from "@/lib/v2/languages";
@@ -61,6 +62,7 @@ export function examForAppPath(family: ExamConfig, pathname: string): ExamConfig
  *  whether `preferred` is the person's own pick or only their country's. */
 export function pageLanguage(pathname: string | null | undefined, preferred: Language, chosen = true): TestLanguage {
   if (!pathname) return preferred;
+  if (pathname.startsWith("/fr/examen-blanc/") && isFrenchV2Landing(pathname)) return "fr";
   if (pathname.startsWith("/es/practica/") && spanishV2Exam(pathname)) return "es";
   const exam = getExamByPath(pathname);
   if (exam) return examLandingLanguage(exam, pathname) ?? preferred;

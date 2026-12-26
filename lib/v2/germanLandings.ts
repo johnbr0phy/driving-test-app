@@ -1,0 +1,15 @@
+import { v2Translations } from "./languages";
+
+const paths: Record<string, string> = {
+  sc900: "/de/sc-900-uebungstest",
+  ai901: "/de/ai-901-uebungstest",
+  az900: "/de/az-900-uebungstest",
+};
+
+export function germanV2Path(id: string): string | undefined {
+  return v2Translations(id).includes("de") ? paths[id] : undefined;
+}
+
+export function isGermanV2Landing(path: string): boolean {
+  return Object.keys(paths).some(id => paths[id] === path && germanV2Path(id) === path);
+}

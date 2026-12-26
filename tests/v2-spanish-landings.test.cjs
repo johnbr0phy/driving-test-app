@@ -161,31 +161,32 @@ test("the playable question, printed samples and Quiz schema only use Spanish gu
 });
 
 for (const [id, slug] of Object.entries({ az900: "az-900", sc900: "sc-900", ai901: "ai-901" })) {
-  test(`the French ${slug} landing starts French practice and uses only free questions`, async () => {
+  for (const language of ["fr", "de"]) test(`the ${language} ${slug} landing starts ${language} practice and uses only free questions`, async () => {
     const exam = getExamV2(id);
-    const path = landingIn(getCatalogEntry(exam.id), "fr");
-    assert.equal(path, `/fr/examen-blanc/${slug}`);
-    assert.equal(pageLanguage(path, "en"), "fr");
+    const path = landingIn(getCatalogEntry(exam.id), language);
+    assert.equal(path, language === "fr" ? `/fr/examen-blanc/${slug}` : `/de/${slug}-uebungstest`);
+    assert.equal(pageLanguage(path, "en"), language);
     assert.ok(isHeld(path));
-    const french = require(`../app${path}/page.tsx`);
-    const nodes = elements(await french.default());
+    const page = require(`../app${path}/page.tsx`);
+    assert.equal(page.metadata.robots.index, false);
+    const nodes = elements(await page.default());
     const hero = nodes.find(e => e.type === ExamLandingHeroClient).props;
     const cta = nodes.find(e => e.type === ExamLandingCTA).props;
-    assert.equal(hero.dashboardHref, v2Routes(exam).dashboard + "?lang=fr");
+    assert.equal(hero.dashboardHref, v2Routes(exam).dashboard + "?lang=" + language);
     assert.equal(cta.dashboardHref, hero.dashboardHref);
-    assert.equal(hero.lang, "fr");
-    assert.equal(cta.lang, "fr");
-    const bank = await getV2BankForAccess(exam, false, "fr");
+    assert.equal(hero.lang, language);
+    assert.equal(cta.lang, language);
+    const bank = await getV2BankForAccess(exam, false, language);
     const guest = new Map(bank.questions.filter(q => !q.redacted && !heldOutTests(exam).includes(q.test)).map(q => [q.id, q]));
     const first = hero.tryQuestion;
     assert.equal(first.stem, guest.get(first.questionId).stem);
-    assert.match(first.practiceHref, /&lang=fr$/);
+    assert.ok(first.practiceHref.endsWith("&lang=" + language));
     const samples = nodes.find(e => e.type === SampleCardsV2).props.sample;
     assert.equal(samples.length, 4);
     for (const item of samples) assert.deepEqual(item, guest.get(item.id));
-    for (const lang of ["en", "es"]) {
+    for (const lang of ["en", "es", language === "fr" ? "de" : "fr"]) {
       const links = elements(LandingLanguageLink({ examId: exam.id, lang }));
-      assert.ok(links.some(e => e.props.href === path && e.props.hrefLang === "fr"));
+      assert.ok(links.some(e => e.props.href === path && e.props.hrefLang === language));
     }
   });
 }

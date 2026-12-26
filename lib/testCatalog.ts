@@ -3,6 +3,7 @@ import type { Language, TestLanguage } from "@/i18n";
 import { EXAMS_V2, getExamV2 } from "./v2/registry";
 import { hasSpanishV2, v2Languages } from "./v2/languages";
 import { frenchV2Path } from "./v2/frenchLandings";
+import { germanV2Path } from "./v2/germanLandings";
 import { spanishV2Path } from "./v2/spanishLandings";
 import { lockedTestIds } from "./examLocks";
 import { BANK_SIZES } from "./v2/bankSizes";
@@ -925,6 +926,8 @@ const EXAM_BLURBS: Record<string, string> = {
 export function landingIn(test: TestCatalogEntry, lang: string): string {
   const french = lang === "fr" && frenchV2Path(test.id);
   if (french) return french;
+  const german = lang === "de" && germanV2Path(test.id);
+  if (german) return german;
   if (lang === "es" && hasSpanishV2(test.id)) return spanishV2Path(getExamV2(test.id)) ?? test.href;
   return getExamById(test.id)?.translations?.[lang as TestLanguage]?.landingPath ?? test.href;
 }

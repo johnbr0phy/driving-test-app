@@ -3,3 +3,5 @@
 German practice at `/de/itil-4-foundation-uebungstest` preserves English IDs, scoring and access. [PeopleCert](https://www.peoplecert.org/browse-certifications/it-governance-and-service-management/ITIL-1/itil-4-foundation-2565) offers ITIL 4 Foundation in German. The landing remains on index hold with guest samples only.
 
 [PeopleCert lists Chinese in its ITIL 4 Foundation exam language selector](https://www.peoplecert.org/browse-certifications/it-governance-and-service-management/ITIL-1/itil-4-foundation-2565). The noindex landing at `/zh/moni-kaoshi/itil-4-foundation` offers Simplified Chinese practice, with guest-only samples outside Test 2. PeopleCert does not specify the script in that selector.
+
+Japanese practice at `/jp/itil-4-foundation` shares English question IDs, grading and access. [PeopleCert](https://www.peoplecert.org/browse-certifications/it-governance-and-service-management/ITIL-1/itil-4-foundation-2565) lists Japanese for ITIL 4 Foundation. The landing remains on index hold.

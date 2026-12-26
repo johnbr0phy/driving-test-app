@@ -2,6 +2,9 @@ import { v2Translations } from "./languages";
 
 const paths: Record<string, string> = {
   az900: "/zh/moni-kaoshi/az-900",
+  awsaif: "/zh/moni-kaoshi/aws-ai-practitioner",
+  awssap: "/zh/moni-kaoshi/aws-solutions-architect-professional",
+  ai901: "/zh/moni-kaoshi/ai-901",
   aws: "/zh/moni-kaoshi/aws-cloud-practitioner",
   sc900: "/zh/moni-kaoshi/sc-900",
 };

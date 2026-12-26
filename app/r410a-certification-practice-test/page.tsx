@@ -58,8 +58,12 @@ const faqs = [
     a: "ESCO lists three areas: proper safety, handling, and application of R-410A. Its training manual covers servicing systems with R-410A and R-407C, the R-22 phase-out, the right refrigerant and oil for each application, service techniques and safe handling. This practice bank adds the federal rules a technician works under: EPA venting, sales and evacuation rules, the AIM Act transition away from high-GWP refrigerants, DOT cylinder rules and OSHA safety rules.",
   },
   {
+    q: "Which deadlines apply to new variable refrigerant flow (VRF) systems?",
+    a: "Under 40 CFR 84.54(c)(2), the limit includes refrigerants with a GWP of exactly 700 as well as those above it. For new VRF systems using these refrigerants, including R-410A, all specified components must have been manufactured or imported before January 1, 2026. Installation must be complete before January 1, 2027. The deadline extends to before January 1, 2028 only if an approved building permit issued before October 5, 2023 specified the restricted substance or blend for that system. The same component cutoff still applies.",
+  },
+  {
     q: "Can new R-410A systems still be installed?",
-    a: "Under EPA's Technology Transitions rule, self-contained residential and light commercial air conditioners and heat pumps using a refrigerant with a GWP of 700 or more, such as R-410A, may no longer be made or imported from January 1, 2025, and new split systems may be installed only if all their components were made or imported before 2025. EPA's May 2026 final rule removed the January 1, 2026 installation deadline, so that pre-2025 inventory may still be installed until it runs out. Existing R-410A systems may still be serviced.",
+    a: "Under EPA's Technology Transitions rule, self-contained residential and light commercial air conditioners and heat pumps using a refrigerant with a GWP of 700 or more, such as R-410A, may no longer be made or imported from January 1, 2025. For new residential and light commercial split systems other than variable refrigerant flow (VRF), all specified components must have been made or imported before January 1, 2025. EPA's May 2026 final rule removed the January 1, 2026 installation deadline, so that pre-2025 inventory may still be installed until it runs out. Existing R-410A systems may still be serviced.",
   },
   {
     q: "Are these the real ESCO questions?",

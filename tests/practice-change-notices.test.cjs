@@ -41,3 +41,17 @@ test("held DMV corrections link to official guidance only in the affected states
   }
   assert.equal(DmvRuleChange({code: "TX", lang: "en"}), null);
 });
+
+test("2027 application, fee and sitting changes stay scoped to the right event", () => {
+  const fact = (id, label) => EXAM_FACTS[id].rows.find(row => row.label === label).value;
+  for (const id of ["sgbtt", "sgftt", "sgrtt"]) {
+    assert.match(fact(id, "Theory test fee"), /S\$7\.20.*S\$8\.00 from 13 March 2027/);
+  }
+  assert.match(fact("cscs", "Separate card fee"), /£42.*1 February 2027.*Apprentice cards remain free/);
+  assert.ok(EXAM_FACTS.cscs.rows.some(row => row.value === "£23.50"));
+  assert.match(fact("ccs", "Applications from May 3, 2027"), /diploma or equivalent plus/);
+  assert.match(fact("vicsel", "Year 9 entry in 2028"), /5 June 2027/);
+  assert.match(fact("aissee", "Class 6 exam"), /January 31, 2027.*4:30 pm IST/);
+  assert.match(EXAM_FACTS.aissee.source.name, /AISSEE-2027/);
+  assert.match(EXAM_FACTS.aissee.basedOn, /AISSEE-2026.*practice content/);
+});

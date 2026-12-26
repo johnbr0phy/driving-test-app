@@ -109,3 +109,42 @@ test("DMV has a localized landing for exactly the languages available in each st
     }
   }
 });
+
+test("Canadian citizenship samples and Quiz answers use guest rows in both languages", t => {
+  const { ExamSampleQuestions } = require("../components/exam/ExamSampleQuestions.tsx");
+  const { v1BankForAccess } = require("../lib/server/v1BankAccess.ts");
+  const { TranslatedExamLanding } = require("../components/exam/TranslatedExamLanding.tsx");
+  global.React = require("react");
+  t.after(() => { delete global.React; });
+  const exam = EXAMS.find(e => e.id === "cacit");
+  const findSample = node => {
+    if (node?.type === ExamSampleQuestions) return node;
+    if (!node?.props) return;
+    for (const child of React.Children.toArray(node.props.children)) {
+      const found = findSample(child);
+      if (found) return found;
+    }
+  };
+  for (const lang of ["en", "fr"]) {
+    const path = landingIn(getCatalogEntry(exam.id), lang);
+    const page = require("../app" + path + "/page.tsx").default();
+    const sample = findSample(lang === "fr" ? TranslatedExamLanding(page.props) : page);
+    assert.ok(sample, path);
+    const guest = v1BankForAccess(exam, false);
+    const rows = lang === "fr" ? guest.translations.fr : guest.questions;
+    const visible = rows.filter(q => q.question);
+    const section = ExamSampleQuestions(sample.props);
+    const children = React.Children.toArray(section.props.children);
+    const quiz = JSON.parse(children.find(e => e.type === "script").props.dangerouslySetInnerHTML.__html);
+    const list = children.find(e => e.type === "ol").props.children;
+    assert.equal(quiz.hasPart.length, 6);
+    assert.equal(list.length, 6);
+    for (const [i, item] of quiz.hasPart.entries()) {
+      const q = visible.find(row => row.questionId === list[i].key);
+      assert.ok(q, list[i].key);
+      assert.equal(item.text, q.question);
+      assert.equal(item.acceptedAnswer.text, q["option" + q.correctAnswer]);
+      assert.equal(item.comment.text, q.explanation);
+    }
+  }
+});

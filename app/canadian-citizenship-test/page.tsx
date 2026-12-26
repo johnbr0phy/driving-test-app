@@ -11,7 +11,7 @@ import { ExamRelatedTests } from "@/components/exam/ExamRelatedTests";
 import { ExamClassFaq, classFaqJsonLd } from "@/components/exam/ExamClassFaq";
 import { SITE_URL } from "@/lib/siteUrl";
 import { ExamSampleQuestions } from "@/components/exam/ExamSampleQuestions";
-import { examOffers } from "@/lib/examSeo";
+import { examLandingAlternates, examOffers } from "@/lib/examSeo";
 
 const siteUrl = SITE_URL;
 
@@ -28,6 +28,7 @@ export const metadata: Metadata = {
     "canadian citizenship test, citizenship test canada practice, discover canada practice test, canada citizenship quiz, canadian citizenship test questions, IRCC citizenship test, citizenship test 20 questions, provincial capitals quiz",
   alternates: {
     canonical: `${siteUrl}/canadian-citizenship-test`,
+    languages: examLandingAlternates("cacit"),
   },
   openGraph: {
     title,
@@ -312,7 +313,7 @@ export default function CanadianCitizenshipLandingPage() {
         </div>
       </div>
 
-      <ExamSampleQuestions examId="cacit" />
+      <ExamSampleQuestions examId="cacit" guestOnly />
 
       <ExamRelatedTests examId="cacit" />
 

@@ -16,6 +16,12 @@ for (const [id, count, locale] of [
   ["nyctlc", 200, "ar-US"],
   ["nzroad", 200, "ar-NZ"],
   ["cam1", 200, "ar-CA"],
+  ["sacme1b", 200, "ar-SA"],
+  ["auhr", 200, "ar-AU"],
+  ["aumotonsw", 180, "ar-AU"],
+  ["nlvca", 200, "ar-NL"],
+  ["camb", 200, "ar-CA"],
+  ["cams", 200, "ar-SA"],
   ["ai200", 200, "ar-SA"],
 ]) {
   require(`../lib/banks/${id}.ts`);

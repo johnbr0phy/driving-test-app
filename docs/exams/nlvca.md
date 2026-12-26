@@ -12,3 +12,5 @@ Route `/vca-basic-safety/*`, landing `/vca-basic-safety-practice-test`. v1 regis
 - **Not modelled:** multiple response, matrix and matching item forms; the read-aloud exam; VOL-VCA (60 questions, 60 minutes from 2026) and VIL-VCU; a Dutch translation (worthwhile later); sling angles (left the VCA exams in 2026). Kept clear of `iesafepass`, `cscs`, `auwhite`, `osha` and `auwah` stems.
 
 German practice at `/de/b-vca-uebungstest` preserves all 200 English IDs, scoring and access. [PBNA](https://www.pbna.com/en/examens/vca/vca-in-andere-talen/) lists German as an exam language. The landing stays on index hold.
+
+Arabic practice at `/ar/vca-basic-safety-practice-test` uses the same 200 IDs, scoring and access rules. [PBNA](https://www.pbna.com/en/examens/vca/vca-in-andere-talen/) lists Arabic for this test. The landing remains on index hold.

@@ -3,3 +3,5 @@
 German practice at `/de/cams-uebungstest` preserves all 200 English IDs, scoring and access. [ACAMS](https://www.acams.org/en/certifications/cams-certification) lists German as an exam language. The landing stays on index hold.
 
 Simplified Chinese practice at `/zh/moni-kaoshi/cams` preserves all 200 IDs, scoring and access. The noindex landing draws its sample and Quiz markup from guest questions. [ACAMS lists Simplified Chinese](https://www.acams.org/en/certifications/cams-certification).
+
+Arabic practice at `/ar/cams-practice-test` uses the same 200 IDs, scoring and access rules. [ACAMS](https://www.acams.org/en/opinion/angela-salter-the-cams-evolution) lists Arabic for this test. The landing remains on index hold.

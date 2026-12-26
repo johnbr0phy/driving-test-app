@@ -1,0 +1,2408 @@
+{
+  "overlay": {
+    "questions": {
+      "SC900-T1-001": {
+        "stem": "Une machine virtuelle Azure doit lire des secrets Azure Key Vault sans stocker d’informations d’identification dans son code. Quel type d’identité utiliser ?",
+        "explanation": "Une identité managée est un principal de service particulier géré par Azure. Les développeurs n’ont donc pas à manipuler les identifiants. Les invités et les groupes représentent des personnes, une identité d’appareil représente un ordinateur ou un téléphone.",
+        "options": [
+          "Un groupe Microsoft 365",
+          "Un compte d’utilisateur invité",
+          "Une identité d’appareil",
+          "Une identité managée"
+        ],
+        "skillLabel": "Identités de charge de travail"
+      },
+      "SC900-T1-002": {
+        "stem": "Une entreprise veut bloquer les connexions à son application financière depuis les pays où elle n’a aucun bureau. Quelle fonctionnalité utiliser ?",
+        "explanation": "Les stratégies d’accès conditionnel associent des signaux comme l’emplacement à des décisions comme le blocage. Azure RBAC définit les actions permises sur les ressources après connexion sans déterminer d’où l’utilisateur peut se connecter.",
+        "options": [
+          "Accès conditionnel",
+          "Microsoft Entra Connect Sync",
+          "Révisions d’accès",
+          "Contrôle d'accès en fonction du rôle Azure"
+        ],
+        "skillLabel": "Accès conditionnel"
+      },
+      "SC900-T1-003": {
+        "stem": "Une entreprise veut ouvrir les pièces jointes dans un bac à sable avant la livraison du courriel pour y rechercher de nouveaux logiciels malveillants. Quelle fonctionnalité le permet ?",
+        "explanation": "La fonctionnalité Pièces jointes fiables exécute les pièces jointes dans un environnement virtuel pour détecter les menaces qui échappent aux signatures. Liens fiables vérifie les URL et la purge automatique zéro heure retire des messages après livraison.",
+        "options": [
+          "Formation par simulation d’attaque",
+          "Liens fiables",
+          "Purge automatique zéro heure",
+          "Pièces jointes fiables"
+        ],
+        "skillLabel": "Microsoft Defender pour Office 365"
+      },
+      "SC900-T1-004": {
+        "stem": "Une entreprise stocke ses fichiers dans Microsoft 365, un service SaaS. Selon le modèle de responsabilité partagée, que garde-t-elle toujours sous sa responsabilité ?",
+        "explanation": "Quel que soit le service, le client reste responsable de ses informations et données, de ses appareils, de ses comptes et de ses identités. Microsoft reste responsable du centre de données, du réseau et des hôtes physiques.",
+        "options": [
+          "Les correctifs des serveurs hôtes",
+          "La sécurité physique du centre de données",
+          "Les liaisons réseau physiques",
+          "Ses informations et ses données"
+        ],
+        "skillLabel": "Modèle de responsabilité partagée"
+      },
+      "SC900-T1-005": {
+        "stem": "Des administrateurs doivent se connecter en RDP à des machines virtuelles Azure sans leur attribuer d’IP publique. Que choisir ?",
+        "explanation": "Azure Bastion permet de se connecter en RDP et SSH aux machines via le portail Azure sous TLS sans IP publique sur les machines. Un groupe de sécurité réseau filtre le trafic RDP sans fournir la connexion.",
+        "options": [
+          "Azure DDoS Protection",
+          "Un groupe de sécurité réseau",
+          "Azure Bastion",
+          "Azure Firewall"
+        ],
+        "skillLabel": "Azure Bastion"
+      },
+      "SC900-T1-006": {
+        "stem": "Dans Microsoft Defender pour le cloud, que signifie un score de sécurité plus élevé ?",
+        "explanation": "Le score de sécurité repose sur les recommandations du benchmark de sécurité cloud Microsoft. Un score plus élevé traduit un risque identifié plus faible. Il ne compte ni les alertes ni les plans payants.",
+        "options": [
+          "Plus d’alertes déclenchées aujourd’hui",
+          "Plus de plans de sécurité payants",
+          "Un risque de sécurité identifié plus faible",
+          "Plus de ressources surveillées"
+        ],
+        "skillLabel": "Score de sécurité"
+      },
+      "SC900-T1-007": {
+        "stem": "Une entreprise veut que les documents marqués Confidentiel restent chiffrés et portent un pied de page partout où ils circulent. Que doit-elle utiliser ?",
+        "explanation": "Les étiquettes de confidentialité classent le contenu et peuvent lui associer des protections qui le suivent, comme le chiffrement, les en-têtes, les pieds de page et les filigranes. Les étiquettes de rétention règlent la durée de conservation.",
+        "options": [
+          "Stratégies DLP",
+          "Stratégies de gestion des risques internes",
+          "Étiquettes de confidentialité",
+          "Étiquettes de rétention"
+        ],
+        "skillLabel": "Étiquettes de confidentialité"
+      },
+      "SC900-T1-008": {
+        "stem": "Un auditeur cherche les rapports d’audit indépendants SOC 2 et ISO 27001 de Microsoft pour Microsoft 365. Où les télécharger ?",
+        "explanation": "Sur le portail Service Trust, Microsoft publie les rapports d’auditeurs externes, les livres blancs et d’autres informations sur la conformité de ses services cloud.",
+        "options": [
+          "Microsoft Purview Audit",
+          "Le portail Microsoft Defender",
+          "Le Gestionnaire de conformité",
+          "Le portail Service Trust"
+        ],
+        "skillLabel": "Portail Service Trust"
+      },
+      "SC900-T1-009": {
+        "stem": "Une entreprise synchronise les utilisateurs de son annuaire Active Directory local avec Microsoft Entra ID. Les connexions cloud doivent continuer en cas de panne des serveurs locaux. Quelle méthode convient ?",
+        "explanation": "Cette synchronisation transmet à Microsoft Entra ID un hachage du hachage du mot de passe. Entra ID authentifie ensuite lui-même les utilisateurs. L’authentification directe et la fédération dépendent de la disponibilité des serveurs locaux.",
+        "options": [
+          "L’authentification unique transparente seule",
+          "L’authentification directe",
+          "La fédération avec AD FS",
+          "La synchronisation du hachage de mot de passe"
+        ],
+        "skillLabel": "Identité hybride"
+      },
+      "SC900-T1-010": {
+        "stem": "Un administrateur ne doit disposer du rôle Administrateur Exchange qu’en cas de besoin et doit justifier chaque activation. De quel type d’attribution PIM s’agit-il ?",
+        "explanation": "Avec une attribution éligible, l’utilisateur active le rôle avant usage, par exemple avec une MFA, une justification ou une approbation. Une attribution active donne les droits du rôle sans démarche.",
+        "options": [
+          "Attribution éligible",
+          "Attribution de groupe dynamique",
+          "Attribution à un invité",
+          "Attribution active permanente"
+        ],
+        "skillLabel": "Privileged Identity Management"
+      },
+      "SC900-T1-011": {
+        "stem": "Quel service utilise des capteurs sur les contrôleurs de domaine pour détecter les attaques contre les identités Active Directory locales ?",
+        "explanation": "Defender pour Identity installe des capteurs sur les contrôleurs de domaine et les serveurs associés pour détecter notamment les attaques par réutilisation de hachage et les déplacements latéraux sur site. Entra ID Protection surveille les connexions cloud.",
+        "options": [
+          "Microsoft Defender pour Office 365",
+          "Microsoft Defender for Cloud Apps",
+          "Microsoft Entra ID Protection",
+          "Microsoft Defender pour Identity"
+        ],
+        "skillLabel": "Microsoft Defender pour Identity"
+      },
+      "SC900-T1-012": {
+        "stem": "Quel principe Zero Trust demande d’authentifier et d’autoriser chaque requête avec toutes les données disponibles comme l’identité, l’emplacement et l’état de l’appareil ?",
+        "explanation": "La vérification explicite consiste à contrôler chaque requête au moyen de tous les signaux disponibles avant d’autoriser l’accès. En Zero Trust, la seule origine interne d’une requête ne suffit jamais à la rendre fiable.",
+        "options": [
+          "Accorder les privilèges minimaux",
+          "Faire confiance au réseau interne",
+          "Vérifier explicitement",
+          "Supposer une violation"
+        ],
+        "skillLabel": "Zero Trust"
+      },
+      "SC900-T1-013": {
+        "stem": "Une application web publique doit être protégée contre les injections SQL et les attaques par script intersites. Que déployer en amont ?",
+        "explanation": "Un pare-feu d’applications web inspecte le trafic HTTP pour repérer des attaques courantes comme les injections SQL et les scripts intersites. DDoS Protection et les groupes de sécurité réseau opèrent aux couches réseau sans lire les requêtes web.",
+        "options": [
+          "Azure Bastion",
+          "Un groupe de sécurité réseau sur le sous-réseau",
+          "Azure Web Application Firewall",
+          "Azure DDoS IP Protection"
+        ],
+        "skillLabel": "Azure Web Application Firewall"
+      },
+      "SC900-T1-014": {
+        "stem": "Une entreprise veut être alertée des tentatives d’exploitation de ses bases Azure SQL. Quelle composante de Defender pour le cloud le permet ?",
+        "explanation": "Defender pour le cloud assure deux fonctions. La gestion de la posture détecte les faiblesses. Les plans de protection des charges de travail cloud comme Defender pour SQL signalent les attaques en cours contre ces charges.",
+        "options": [
+          "CSPM de base",
+          "Protection des charges de travail cloud",
+          "Benchmark de sécurité cloud Microsoft",
+          "Score de sécurité"
+        ],
+        "skillLabel": "Protection des charges de travail cloud"
+      },
+      "SC900-T1-015": {
+        "stem": "Une entreprise veut empêcher ses employés d’envoyer par courriel des numéros de carte bancaire à l’extérieur. Que doit-elle créer ?",
+        "explanation": "Les stratégies de prévention de la perte de données (DLP) détectent les informations sensibles comme les numéros de carte bancaire. Elles permettent de bloquer un partage inapproprié ou d’émettre un avertissement, notamment pour un envoi externe.",
+        "options": [
+          "Une stratégie d’étiquettes de confidentialité",
+          "Un dossier eDiscovery",
+          "Une stratégie de rétention",
+          "Une stratégie DLP"
+        ],
+        "skillLabel": "Prévention de la perte de données"
+      },
+      "SC900-T1-016": {
+        "stem": "Le Gestionnaire de conformité attribue un score avant même que l’organisation crée ses propres évaluations. Sur quoi repose ce premier score ?",
+        "explanation": "Le score initial vient de l’évaluation de référence par défaut de Microsoft 365 pour la protection des données. Ses contrôles reprennent des référentiels et règlements comme NIST CSF, ISO, FedRAMP et le RGPD.",
+        "options": [
+          "Son score de sécurité Defender pour le cloud",
+          "L’audit externe de l’année passée",
+          "La base de référence de protection des données",
+          "Son score de sécurité Microsoft"
+        ],
+        "skillLabel": "Score de conformité"
+      },
+      "SC900-T1-017": {
+        "stem": "Pour chaque affirmation sur l’authentification multifacteur (MFA), choisissez Oui si elle est vraie ou Non si elle est fausse.",
+        "explanation": "La MFA associe des facteurs distincts parmi ce que vous savez, ce que vous possédez et ce que vous êtes. Mot de passe et code PIN relèvent tous deux du savoir et ne forment donc qu’un facteur. Un code fourni par une application d’authentification relève de la possession.",
+        "rows": [
+          "La MFA exige au moins deux types de vérification différents.",
+          "Un mot de passe et un code PIN constituent ensemble une MFA.",
+          "Un code à usage unique fourni par une application relève de ce que vous savez.",
+          "Les paramètres de sécurité par défaut peuvent obliger les utilisateurs à s’inscrire à la MFA."
+        ],
+        "columns": [
+          "Oui",
+          "Non"
+        ],
+        "skillLabel": "Authentification multifacteur"
+      },
+      "SC900-T1-018": {
+        "stem": "Quel type de rôle détermine qui peut créer des utilisateurs et réinitialiser leurs mots de passe dans Microsoft Entra ID ?",
+        "explanation": "Les rôles Microsoft Entra, comme Administrateur d’utilisateurs, gèrent les ressources Entra telles que les utilisateurs, groupes et applications. Les rôles Azure RBAC gèrent les ressources Azure comme les machines virtuelles et le stockage.",
+        "options": [
+          "Un rôle Microsoft Entra",
+          "Un groupe de rôles Microsoft Purview",
+          "Un rôle Azure RBAC",
+          "Une stratégie d’accès conditionnel"
+        ],
+        "skillLabel": "Rôles Microsoft Entra"
+      },
+      "SC900-T1-019": {
+        "stem": "Une entreprise veut découvrir les applications cloud que ses employés utilisent sans autorisation du service informatique. Quel service Defender XDR choisir ?",
+        "explanation": "Defender for Cloud Apps sert de courtier de sécurité d’accès au cloud. Sa fonctionnalité Cloud Discovery analyse les journaux de trafic pour révéler les applications cloud utilisées sans autorisation, ou shadow IT.",
+        "options": [
+          "Microsoft Defender pour Office 365",
+          "Microsoft Defender pour Identity",
+          "Microsoft Defender for Cloud Apps",
+          "Microsoft Defender pour point de terminaison"
+        ],
+        "skillLabel": "Microsoft Defender for Cloud Apps"
+      },
+      "SC900-T1-020": {
+        "stem": "Un système stocke pour chaque utilisateur une valeur calculée à partir de son mot de passe. Il est impossible d’inverser cette transformation pour retrouver le mot de passe. De quelle technique s’agit-il ?",
+        "explanation": "Le hachage est à sens unique. Il transforme toute entrée en une valeur de longueur fixe sans opération inverse. Le chiffrement symétrique ou asymétrique est conçu pour permettre le déchiffrement avec la bonne clé.",
+        "options": [
+          "Hachage",
+          "Chiffrement symétrique",
+          "Chiffrement asymétrique",
+          "Fédération"
+        ],
+        "skillLabel": "Hachage"
+      },
+      "SC900-T1-021": {
+        "stem": "Un groupe de sécurité réseau possède une règle de priorité 100 qui bloque le port 3389 et une règle de priorité 200 qui l’autorise. Que devient le trafic RDP sur ce port ?",
+        "explanation": "Les règles sont évaluées par priorité croissante du numéro. La première correspondance arrête le traitement. Le refus de priorité 100 s’applique donc avant d’atteindre l’autorisation.",
+        "options": [
+          "Il est bloqué",
+          "Il est autorisé",
+          "Les deux règles sont ignorées",
+          "Il est autorisé uniquement depuis Azure"
+        ],
+        "skillLabel": "Groupes de sécurité réseau"
+      },
+      "SC900-T1-022": {
+        "stem": "Quel service Microsoft collecte les données de sécurité de toute une entreprise et les met en corrélation pour détecter les menaces ?",
+        "explanation": "Microsoft Sentinel est une solution SIEM et SOAR native du cloud. Elle collecte et analyse les données des utilisateurs, des appareils, des applications et de l’infrastructure sur site et dans plusieurs clouds pour y détecter des menaces. Defender pour point de terminaison couvre uniquement les appareils.",
+        "options": [
+          "Microsoft Entra ID Protection",
+          "Microsoft Sentinel",
+          "Azure Key Vault",
+          "Microsoft Defender pour point de terminaison"
+        ],
+        "skillLabel": "Microsoft Sentinel"
+      },
+      "SC900-T1-023": {
+        "stem": "Une stratégie de rétention conserve un courriel cinq ans et une autre conserve le même courriel sept ans. Combien de temps est-il conservé ?",
+        "explanation": "En cas de conflit, la période de conservation la plus longue prévaut, soit sept ans ici. Les périodes ne s’additionnent jamais.",
+        "options": [
+          "7 ans",
+          "5 ans",
+          "6 ans",
+          "12 ans"
+        ],
+        "skillLabel": "Rétention"
+      },
+      "SC900-T1-024": {
+        "stem": "Un administrateur veut empêcher l’utilisation de mots de passe contenant la marque de l’entreprise. Que configurer ?",
+        "explanation": "La liste personnalisée contient des termes propres à l’entreprise, par exemple des noms de marques et de produits. Microsoft gère la liste globale qui ne peut pas être modifiée par l’administrateur.",
+        "options": [
+          "La réinitialisation du mot de passe en libre-service",
+          "Les seuils de verrouillage intelligent",
+          "La liste globale des mots de passe interdits",
+          "Une liste personnalisée de mots de passe interdits"
+        ],
+        "skillLabel": "Protection des mots de passe"
+      },
+      "SC900-T1-025": {
+        "stem": "Pour chaque affirmation sur Microsoft Entra ID Protection, choisissez Oui si elle est vraie ou Non si elle est fausse.",
+        "explanation": "ID Protection détecte les risques et alimente les stratégies d’accès conditionnel qui imposent une MFA ou un changement de mot de passe selon le risque. Les données de risque sont exportables vers des outils comme Microsoft Sentinel. Le déplacement atypique est évalué en temps réel. La recherche d’identifiants divulgués analyse les données de fuites hors connexion.",
+        "rows": [
+          "La détection des fuites d’informations d’identification signale les mots de passe trouvés dans des fuites connues.",
+          "Le déplacement atypique est calculé hors connexion après la connexion.",
+          "Le risque évalué par ID Protection peut amener l’accès conditionnel à exiger la MFA.",
+          "La fuite d’informations d’identification est détectée pendant la connexion elle-même."
+        ],
+        "columns": [
+          "Oui",
+          "Non"
+        ],
+        "skillLabel": "Microsoft Entra ID Protection"
+      },
+      "SC900-T1-026": {
+        "stem": "Quelle fonctionnalité de Defender pour point de terminaison bloque les comportements à risque comme le lancement de processus enfants par Office ?",
+        "explanation": "Ces règles bloquent des comportements souvent exploités par les logiciels malveillants, comme la création de processus enfants par Office ou l’exécution de scripts obscurcis. L’EDR sert à détecter les attaques et à enquêter sur celles-ci plutôt qu’à bloquer ces comportements en amont.",
+        "options": [
+          "Investigation automatisée",
+          "Détection et réponse sur les points de terminaison",
+          "Découverte d’appareils",
+          "Règles de réduction de la surface d’attaque"
+        ],
+        "skillLabel": "Microsoft Defender pour point de terminaison"
+      },
+      "SC900-T1-027": {
+        "stem": "Une entreprise craint que des salariés démissionnaires copient des fichiers confidentiels sur des clés USB avant leur départ. Quelle solution Purview convient ?",
+        "explanation": "La gestion des risques internes repère les activités à risque des personnes de l’organisation et aide à y répondre grâce à des modèles de stratégie comme le vol de données par les utilisateurs sur le départ. Audit consigne les activités sans signaler ce risque.",
+        "options": [
+          "Gestion des risques internes",
+          "Conformité des communications",
+          "Audit (Standard)",
+          "eDiscovery"
+        ],
+        "skillLabel": "Gestion des risques internes"
+      },
+      "SC900-T1-028": {
+        "stem": "Pour chaque affirmation sur le chiffrement et le hachage, choisissez Oui si elle est vraie ou Non si elle est fausse.",
+        "explanation": "Le chiffrement symétrique utilise une clé partagée et le chiffrement asymétrique une paire de clés. Le chiffrement au repos protège les données stockées, celui en transit protège les données qui circulent sur le réseau. Un hachage simple ne comporte pas de clé et ne s’inverse pas.",
+        "rows": [
+          "Le chiffrement symétrique utilise la même clé pour chiffrer et déchiffrer.",
+          "Le chiffrement asymétrique utilise une clé publique et une clé privée.",
+          "Le chiffrement en transit protège les données stockées sur disque.",
+          "Un hachage peut être inversé avec la bonne clé."
+        ],
+        "columns": [
+          "Oui",
+          "Non"
+        ],
+        "skillLabel": "Chiffrement"
+      },
+      "SC900-T1-029": {
+        "stem": "Des développeurs conservent des chaînes de connexion aux bases de données dans le code de leur application. Où devraient-ils stocker ces secrets ?",
+        "explanation": "Azure Key Vault stocke les secrets, clés et certificats de manière sécurisée et contrôle leur accès. Les applications les récupèrent à l’exécution sans les conserver dans le code.",
+        "options": [
+          "Azure Key Vault",
+          "Microsoft Purview",
+          "Un objet blob du Stockage Azure",
+          "Un groupe de sécurité réseau"
+        ],
+        "skillLabel": "Azure Key Vault"
+      },
+      "SC900-T1-030": {
+        "stem": "Les playbooks Microsoft Sentinel automatisent la réponse aux menaces. Sur quoi reposent-ils ?",
+        "explanation": "Les playbooks Sentinel sont des workflows Azure Logic Apps. Ils peuvent notamment isoler un appareil ou ouvrir un ticket dans un autre système.",
+        "options": [
+          "Définitions Azure Policy",
+          "Rapports Power BI",
+          "Azure Logic Apps",
+          "Analyses Microsoft Purview"
+        ],
+        "skillLabel": "Microsoft Sentinel"
+      },
+      "SC900-T1-031": {
+        "stem": "Quel outil montre les actions des utilisateurs sur du contenu étiqueté, par exemple le retrait d’une étiquette ?",
+        "explanation": "L’Explorateur d’activités montre les actions sur les contenus étiquetés et classifiés, notamment l’application, la modification et la suppression des étiquettes. L’Explorateur de contenu localise les éléments sensibles et étiquetés.",
+        "options": [
+          "Explorateur d’activités",
+          "Le portail Service Trust",
+          "Explorateur de contenu",
+          "Le Gestionnaire de conformité"
+        ],
+        "skillLabel": "Explorateur d’activités"
+      },
+      "SC900-T1-032": {
+        "stem": "Quelle méthode de connexion est à la fois sans mot de passe et résistante à l’hameçonnage ?",
+        "explanation": "Une clé d’accès, par exemple une clé de sécurité FIDO2, repose sur une paire de clés liée au site. Une page frauduleuse ne peut donc pas recueillir d’élément réutilisable pour se connecter. Les codes SMS et les appels vocaux restent vulnérables à l’hameçonnage.",
+        "options": [
+          "Une clé d’accès (FIDO2)",
+          "Une question de sécurité",
+          "Un appel vocal",
+          "Un code par SMS"
+        ],
+        "skillLabel": "Méthodes d’authentification"
+      },
+      "SC900-T1-033": {
+        "stem": "Une entreprise veut que les responsables confirment chaque trimestre que leurs équipes ont toujours besoin de l’application de vente. Que mettre en place ?",
+        "explanation": "Les révisions d’accès demandent périodiquement aux réviseurs désignés, comme les responsables, de confirmer ou de supprimer les accès des utilisateurs aux groupes, applications et rôles.",
+        "options": [
+          "Une stratégie d’accès conditionnel",
+          "Une demande d’activation PIM",
+          "Une révision d’accès",
+          "Une liste personnalisée de mots de passe interdits"
+        ],
+        "skillLabel": "Révisions d’accès"
+      },
+      "SC900-T1-034": {
+        "stem": "Pour chaque affirmation sur Microsoft Defender XDR, choisissez Oui si elle est vraie ou Non si elle est fausse.",
+        "explanation": "Defender XDR est une suite unifiée gérée dans le portail Microsoft Defender. Elle regroupe les alertes de ses services en incidents, propose la chasse avancée avec KQL et peut contenir automatiquement des attaques.",
+        "rows": [
+          "Chaque service Defender est géré dans un portail distinct.",
+          "La gestion s’effectue dans le portail Microsoft Purview.",
+          "La chasse avancée permet aux analystes d’interroger les données brutes en KQL.",
+          "L’interruption automatique des attaques peut isoler un compte compromis."
+        ],
+        "columns": [
+          "Oui",
+          "Non"
+        ],
+        "skillLabel": "Microsoft Defender XDR"
+      },
+      "SC900-T1-035": {
+        "stem": "Pour chaque affirmation sur l’audit dans Microsoft Purview, choisissez Oui si elle est vraie ou Non si elle est fausse.",
+        "explanation": "Audit (Standard) est activé par défaut et conserve les enregistrements 180 jours. Audit (Premium) ajoute des stratégies de rétention personnalisées pour les journaux d’audit et conserve par défaut les enregistrements Microsoft Entra, Exchange, OneDrive et SharePoint pendant un an.",
+        "rows": [
+          "Audit (Standard) est désactivé par défaut.",
+          "Audit (Standard) conserve les enregistrements d’audit 180 jours.",
+          "Audit (Premium) conserve par défaut les enregistrements Exchange et SharePoint pendant un an.",
+          "Audit (Standard) accepte les stratégies de rétention personnalisées des journaux d’audit."
+        ],
+        "columns": [
+          "Oui",
+          "Non"
+        ],
+        "skillLabel": "Audit"
+      },
+      "SC900-T1-036": {
+        "stem": "Après la connexion d’une utilisatrice, une application vérifie si elle peut modifier un fichier de budget partagé. De quel processus relève cette vérification ?",
+        "explanation": "L’authentification établit l’identité. L’autorisation détermine les actions permises. La connexion était l’étape d’authentification, puis le contrôle des droits relève de l’autorisation.",
+        "options": [
+          "Fédération",
+          "Autorisation",
+          "Audit",
+          "Authentification"
+        ],
+        "skillLabel": "Autorisation"
+      },
+      "SC900-T1-037": {
+        "stem": "Pour chaque affirmation sur Azure DDoS Protection, choisissez Oui si elle est vraie ou Non si elle est fausse.",
+        "explanation": "Azure DDoS Protection intervient aux couches 3 et 4. Les attaques web comme les injections SQL exigent un WAF de couche 7. DDoS IP Protection s’active sur une ressource IP publique sans plan de protection. Même sans niveau DDoS, les services bénéficient de la protection d’infrastructure par défaut.",
+        "rows": [
+          "Le service atténue les attaques aux couches réseau 3 et 4.",
+          "DDoS IP Protection exige un plan de protection DDoS.",
+          "DDoS Network Protection bloque les injections SQL.",
+          "Azure fournit par défaut une protection DDoS de base au niveau de l’infrastructure."
+        ],
+        "columns": [
+          "Oui",
+          "Non"
+        ],
+        "skillLabel": "Azure DDoS Protection"
+      },
+      "SC900-T1-038": {
+        "stem": "Pour chaque affirmation sur Microsoft Defender pour le cloud, choisissez Oui si elle est vraie ou Non si elle est fausse.",
+        "explanation": "Defender pour le cloud évalue Azure, AWS, GCP et les serveurs locaux connectés via Azure Arc. Le CSPM de base gratuit utilise le benchmark de sécurité cloud Microsoft. Les outils avancés comme l’analyse des chemins d’attaque exigent le plan payant Defender CSPM.",
+        "rows": [
+          "Il peut évaluer les ressources AWS et Google Cloud.",
+          "Le CSPM de base exige un plan payant.",
+          "L’analyse des chemins d’attaque est incluse dans le CSPM de base.",
+          "Il peut protéger les serveurs locaux via Azure Arc."
+        ],
+        "columns": [
+          "Oui",
+          "Non"
+        ],
+        "skillLabel": "Microsoft Defender pour le cloud"
+      },
+      "SC900-T1-039": {
+        "stem": "Pour chaque affirmation sur la classification et l’étiquetage des données, choisissez Oui si elle est vraie ou Non si elle est fausse.",
+        "explanation": "Les types d’informations sensibles reconnaissent des motifs comme les numéros de carte. Les classifieurs entraînables apprennent à partir d’exemples. Un élément ne porte qu’une étiquette de confidentialité à la fois. Les stratégies d’étiquettes publient les étiquettes auprès des utilisateurs choisis.",
+        "rows": [
+          "Les types d’informations sensibles peuvent repérer des numéros de carte bancaire.",
+          "Les classifieurs entraînables apprennent à reconnaître les contenus à partir d’exemples.",
+          "Un élément peut porter plusieurs étiquettes de confidentialité simultanément.",
+          "Les types d’informations sensibles repèrent des mots mais pas des nombres."
+        ],
+        "columns": [
+          "Oui",
+          "Non"
+        ],
+        "skillLabel": "Classification des données"
+      },
+      "SC900-T1-040": {
+        "stem": "Quelles sont deux identités de charge de travail dans Microsoft Entra ID ? (Choisissez deux réponses.)",
+        "explanation": "Dans Microsoft Entra, les applications, principaux de service et identités managées sont des identités de charge de travail destinées aux logiciels. Les utilisateurs invités sont des personnes et les groupes rassemblent d’autres objets.",
+        "options": [
+          "Identités managées",
+          "Groupes Microsoft 365",
+          "Principaux de service",
+          "Utilisateurs invités"
+        ],
+        "skillLabel": "Identités de charge de travail"
+      },
+      "SC900-T1-041": {
+        "stem": "Quel élément constitue une décision d’accès conditionnel plutôt qu’un signal ?",
+        "explanation": "Les signaux sont les entrées évaluées, comme l’utilisateur, l’emplacement, l’appareil et le risque. La décision consiste à bloquer ou accorder l’accès, avec éventuellement des exigences comme la MFA ou un appareil conforme.",
+        "options": [
+          "Le risque de connexion de l’utilisateur",
+          "Exiger une authentification multifacteur",
+          "L’emplacement de l’adresse IP de l’utilisateur",
+          "La plateforme de l’appareil"
+        ],
+        "skillLabel": "Accès conditionnel"
+      },
+      "SC900-T1-042": {
+        "stem": "Quelle solution découvre les vulnérabilités logicielles des appareils et les classe selon le risque pour l’organisation ?",
+        "explanation": "La Gestion des vulnérabilités Defender détecte et évalue en continu les vulnérabilités et erreurs de configuration des appareils. Elle hiérarchise les corrections selon les menaces et l’impact sur l’activité.",
+        "options": [
+          "Gestion des vulnérabilités Microsoft Defender",
+          "Gestionnaire de conformité Microsoft Purview",
+          "Microsoft Sentinel",
+          "Découverte Microsoft Defender for Cloud Apps"
+        ],
+        "skillLabel": "Gestion des vulnérabilités Microsoft Defender"
+      },
+      "SC900-T1-043": {
+        "stem": "Le service juridique demande de préserver tous les courriels de trois employés impliqués dans un litige. Que doit utiliser le service informatique ?",
+        "explanation": "Dans un dossier eDiscovery, la conservation préserve les contenus des boîtes aux lettres et sites sélectionnés malgré les suppressions pendant l’enquête. Les étiquettes de confidentialité et la DLP protègent le contenu sans en assurer la conservation.",
+        "options": [
+          "Une stratégie DLP",
+          "Une étiquette de confidentialité",
+          "Une conservation dans un dossier eDiscovery",
+          "Une stratégie de gestion des risques internes"
+        ],
+        "skillLabel": "eDiscovery"
+      },
+      "SC900-T1-044": {
+        "stem": "Quelles affirmations sur la fédération sont vraies ? (Choisissez deux réponses.)",
+        "explanation": "La fédération permet de se connecter aux services d’un autre domaine avec l’identité fournie par son propre fournisseur grâce à une relation de confiance. Celle-ci n’est pas nécessairement réciproque et les annuaires restent distincts.",
+        "options": [
+          "Elle repose sur une relation de confiance entre domaines",
+          "Les utilisateurs conservent leur identité d’origine",
+          "La confiance est toujours réciproque",
+          "Les deux domaines partagent un seul annuaire"
+        ],
+        "skillLabel": "Fédération"
+      },
+      "SC900-T1-045": {
+        "stem": "Quel service Azure est un pare-feu managé avec suivi d’état qui filtre le trafic entre réseaux virtuels et vers Internet ?",
+        "explanation": "Azure Firewall est un pare-feu natif du cloud avec suivi d’état et haute disponibilité intégrée qui protège les ressources sur plusieurs réseaux virtuels. Azure WAF se concentre sur le trafic des applications web.",
+        "options": [
+          "Azure Key Vault",
+          "Azure Bastion",
+          "Azure Web Application Firewall",
+          "Azure Firewall"
+        ],
+        "skillLabel": "Azure Firewall"
+      },
+      "SC900-T1-046": {
+        "stem": "Quelles fonctions relèvent du SOAR plutôt que du SIEM ? (Choisissez deux réponses.)",
+        "explanation": "Le SIEM collecte et met en corrélation les données de sécurité pour découvrir les menaces. Le SOAR orchestre et automatise la réponse aux alertes reçues en exécutant des playbooks.",
+        "options": [
+          "Mettre en corrélation les événements pour former des incidents",
+          "Automatiser la réponse aux alertes",
+          "Collecter les journaux des pare-feu",
+          "Exécuter un playbook sur un incident"
+        ],
+        "skillLabel": "SIEM et SOAR"
+      },
+      "SC900-T1-047": {
+        "stem": "Un contrat signé doit être verrouillé pour empêcher toute modification ou suppression avant la fin de sa période de conservation. Que lui appliquer ?",
+        "explanation": "Une étiquette de rétention déclarant un élément comme enregistrement limite les modifications et bloque la suppression pendant la période de conservation. Une conservation eDiscovery préserve une copie pour un dossier sans empêcher la modification de l’original.",
+        "options": [
+          "Une étiquette qui chiffre le fichier",
+          "Une étiquette le déclarant comme enregistrement",
+          "Une stratégie DLP bloquant le partage",
+          "Une conservation eDiscovery sur le site"
+        ],
+        "skillLabel": "Gestion des enregistrements"
+      },
+      "SC900-T1-048": {
+        "stem": "Les utilisateurs qui oublient leur mot de passe appellent souvent l’assistance. Quelle fonctionnalité Microsoft Entra ID leur permet de le réinitialiser eux-mêmes après vérification de leur identité ?",
+        "explanation": "La réinitialisation du mot de passe en libre-service (SSPR) permet aux utilisateurs de vérifier leur identité avec les méthodes enregistrées puis de choisir un nouveau mot de passe. La réécriture se limite à transmettre le mot de passe réinitialisé dans le cloud à Active Directory local.",
+        "options": [
+          "La réécriture du mot de passe",
+          "La synchronisation du hachage de mot de passe",
+          "La réinitialisation du mot de passe en libre-service",
+          "Le verrouillage intelligent"
+        ],
+        "skillLabel": "Gestion des mots de passe"
+      },
+      "SC900-T1-049": {
+        "stem": "Quelles actions Privileged Identity Management peut-il effectuer ? (Choisissez deux réponses.)",
+        "explanation": "PIM propose l’accès juste-à-temps et limité dans le temps, les approbations, la MFA à l’activation, les justifications, notifications, révisions d’accès et l’historique d’audit. Le blocage de l’authentification héritée relève de l’accès conditionnel et la classification des documents de Microsoft Purview.",
+        "options": [
+          "Exiger une approbation pour activer un rôle",
+          "Classer les documents par sensibilité",
+          "Bloquer les anciens protocoles d’authentification",
+          "Attribuer des rôles pour une durée limitée"
+        ],
+        "skillLabel": "Privileged Identity Management"
+      },
+      "SC900-T1-050": {
+        "stem": "Quelles fonctionnalités de Defender pour Office 365 sont présentes dans le plan 2 et absentes du plan 1 ? (Choisissez deux réponses.)",
+        "explanation": "Le plan 1 apporte la prévention avec les liens fiables, les pièces jointes fiables et la protection contre l’usurpation d’identité. Le plan 2 ajoute la formation par simulation d’attaque, l’Explorateur de menaces, les campagnes ainsi que l’investigation et la réponse automatisées.",
+        "options": [
+          "Liens fiables",
+          "Pièces jointes fiables pour SharePoint",
+          "Explorateur de menaces",
+          "Formation par simulation d’attaque"
+        ],
+        "skillLabel": "Microsoft Defender pour Office 365"
+      },
+      "SC900-T2-001": {
+        "stem": "Plusieurs applications Azure doivent partager une identité qui subsiste quand l’une d’elles est supprimée. Que choisir ?",
+        "explanation": "Une identité managée affectée par l’utilisateur est une ressource autonome partageable entre plusieurs ressources et possède son propre cycle de vie. Une identité affectée par le système appartient à une seule ressource et disparaît avec elle.",
+        "options": [
+          "Une identité managée affectée par l’utilisateur",
+          "Une identité managée affectée par le système",
+          "Un compte invité par application",
+          "Une identité d’appareil par application"
+        ],
+        "skillLabel": "Identités de charge de travail"
+      },
+      "SC900-T2-002": {
+        "stem": "De nouveaux prestataires doivent demander en une fois l’accès aux mêmes groupes, applications et sites SharePoint, puis perdre ces accès à la fin du contrat. Que choisir ?",
+        "explanation": "Un package d’accès regroupe les groupes, applications et sites à demander ensemble, avec approbations et expiration. Cet ensemble correspond au cycle du contrat mieux qu’un contrôle isolé.",
+        "options": [
+          "Contrôles de session de l’accès conditionnel",
+          "Packages d’accès de la gestion des droits d’utilisation",
+          "Règles d’appartenance dynamique aux groupes",
+          "Privileged Identity Management pour les groupes"
+        ],
+        "skillLabel": "Microsoft Entra ID Governance"
+      },
+      "SC900-T2-003": {
+        "stem": "Un site lié dans un courriel devient malveillant plusieurs heures après la réception du message. Quelle fonctionnalité vérifie à nouveau l’URL au clic ?",
+        "explanation": "Liens fiables analyse les URL au moment du clic dans les courriels, les applications Office et Teams. Cette vérification détecte aussi les liens devenus malveillants après livraison.",
+        "options": [
+          "Filtrage des connexions",
+          "Pièces jointes fiables",
+          "Liens fiables",
+          "Stratégies anti-courrier indésirable"
+        ],
+        "skillLabel": "Microsoft Defender pour Office 365"
+      },
+      "SC900-T2-004": {
+        "stem": "Une entreprise migre une application de machines virtuelles Azure (IaaS) vers un service PaaS. Quelle responsabilité passe à Microsoft ?",
+        "explanation": "En IaaS, le client gère le système d’exploitation et ses correctifs. En PaaS, Microsoft s’en charge. Les comptes, les données et les appareils relèvent toujours du client.",
+        "options": [
+          "Gérer le système d’exploitation",
+          "Classer les données de l’application",
+          "Gérer les comptes d’utilisateurs",
+          "Sécuriser les ordinateurs portables des employés"
+        ],
+        "skillLabel": "Modèle de responsabilité partagée"
+      },
+      "SC900-T2-005": {
+        "stem": "Une entreprise sépare ses serveurs web et ses serveurs de bases de données dans des sous-réseaux et n’autorise entre eux que le trafic nécessaire. De quoi s’agit-il ?",
+        "explanation": "La segmentation divise le réseau en zones, par exemple des sous-réseaux, et en contrôle les échanges pour que la compromission d’une zone n’ouvre pas les autres. L’appairage relie des réseaux.",
+        "options": [
+          "Peering de réseaux virtuels",
+          "Classification des données",
+          "Segmentation réseau",
+          "Équilibrage de charge"
+        ],
+        "skillLabel": "Segmentation réseau"
+      },
+      "SC900-T2-006": {
+        "stem": "Comment Microsoft Sentinel importe-t-il les journaux de Microsoft 365 et de pare-feu tiers ?",
+        "explanation": "Les connecteurs ingèrent les données de sources Microsoft et tierces dans Sentinel. Les classeurs visualisent les données, les notebooks facilitent les investigations approfondies et les playbooks automatisent les réponses.",
+        "options": [
+          "Classeurs",
+          "Notebooks Jupyter",
+          "Playbooks",
+          "Connecteurs de données"
+        ],
+        "skillLabel": "Microsoft Sentinel"
+      },
+      "SC900-T2-007": {
+        "stem": "Une stratégie supprime les conversations Teams après un an, mais une autre conserve les mêmes conversations pendant trois ans. Que se passe-t-il au bout d’un an ?",
+        "explanation": "La conservation prévaut sur la suppression. Tant qu’un autre réglage impose la conservation, le contenu ne peut être supprimé définitivement. La suppression est donc suspendue jusqu’à la fin des trois ans.",
+        "options": [
+          "Elles seront supprimées à deux ans",
+          "Elles sont supprimées à un an",
+          "Elles sont conservées jusqu’à trois ans",
+          "Elles sont conservées indéfiniment"
+        ],
+        "skillLabel": "Rétention"
+      },
+      "SC900-T2-008": {
+        "stem": "Dans une évaluation du Gestionnaire de conformité, qui effectue les actions Microsoft ?",
+        "explanation": "Les actions Microsoft sont les contrôles que Microsoft met en œuvre et teste pour ses services cloud. L’organisation cliente réalise les actions d’amélioration.",
+        "options": [
+          "Le client et Microsoft ensemble",
+          "L’équipe de conformité du client",
+          "L’auditeur externe du client",
+          "Microsoft pour ses propres services"
+        ],
+        "skillLabel": "Gestionnaire de conformité"
+      },
+      "SC900-T2-009": {
+        "stem": "La stratégie de l’entreprise impose de vérifier chaque connexion cloud auprès d’Active Directory local sans déployer AD FS. Quelle méthode convient ?",
+        "explanation": "L’authentification directe emploie des agents locaux légers pour valider les mots de passe auprès d’Active Directory à la connexion sans batterie de serveurs AD FS. Une fédération exigerait un fournisseur d’identité local comme AD FS.",
+        "options": [
+          "L’authentification directe",
+          "La synchronisation du hachage de mot de passe",
+          "Fédération",
+          "Collaboration B2B Microsoft Entra"
+        ],
+        "skillLabel": "Identité hybride"
+      },
+      "SC900-T2-010": {
+        "stem": "Un administrateur veut imposer la MFA avant d’autoriser toute connexion jugée à haut risque. Que créer ?",
+        "explanation": "Le risque de connexion estime la probabilité qu’une connexion précise ne provienne pas du titulaire du compte. On impose habituellement la MFA. Le risque utilisateur porte sur la compromission du compte et entraîne généralement un changement sécurisé de mot de passe.",
+        "options": [
+          "Une stratégie de risque lié à la connexion",
+          "Une révision d’accès",
+          "Une stratégie de risque lié à l’utilisateur",
+          "Une liste personnalisée de mots de passe interdits"
+        ],
+        "skillLabel": "Microsoft Entra ID Protection"
+      },
+      "SC900-T2-011": {
+        "stem": "Où les équipes de sécurité gèrent-elles ensemble les incidents de Defender pour point de terminaison, Office 365, Identity et Cloud Apps ?",
+        "explanation": "Le portail Microsoft Defender regroupe protection, détection, investigation et réponse pour les services Defender XDR avec une file d’incidents unifiée.",
+        "options": [
+          "Le portail Microsoft Defender",
+          "La page Azure Cost Management",
+          "Le portail Microsoft Purview",
+          "Le portail Service Trust"
+        ],
+        "skillLabel": "Portail Microsoft Defender"
+      },
+      "SC900-T2-012": {
+        "stem": "Une équipe segmente son réseau et chiffre les données de bout en bout pour limiter au maximum les ressources accessibles en cas d’intrusion. De quel principe Zero Trust s’agit-il ?",
+        "explanation": "Supposer une violation consiste à agir comme si un intrus était déjà présent. On segmente les accès pour limiter les dégâts, on chiffre de bout en bout et on analyse les données pour repérer les menaces. La vérification explicite contrôle chaque requête.",
+        "options": [
+          "Vérifier explicitement",
+          "Accorder les privilèges minimaux",
+          "La sécurité par l’obscurité",
+          "Supposer une violation"
+        ],
+        "skillLabel": "Zero Trust"
+      },
+      "SC900-T2-013": {
+        "stem": "À quoi peut-on associer un groupe de sécurité réseau ?",
+        "explanation": "Un groupe de sécurité réseau filtre le trafic du sous-réseau ou de l’interface réseau de machine virtuelle auquel il est associé. Il ne peut pas être lié à un groupe de ressources, à un utilisateur ou à un compte PaaS.",
+        "options": [
+          "Un sous-réseau ou une interface réseau",
+          "Un groupe de ressources ou un abonnement",
+          "Un compte de stockage ou un coffre de clés",
+          "Un utilisateur ou un groupe de sécurité"
+        ],
+        "skillLabel": "Groupes de sécurité réseau"
+      },
+      "SC900-T2-014": {
+        "stem": "Une équipe veut visualiser les enchaînements de faiblesses qui pourraient permettre à un intrus d’atteindre une base critique. Quelle fonctionnalité Defender CSPM les montre ?",
+        "explanation": "L’analyse des chemins d’attaque cartographie les faiblesses qui, combinées, pourraient donner accès à des ressources de grande valeur. L’inventaire et l’automatisation des workflows figurent aussi dans le plan gratuit mais ne retracent pas ces chemins.",
+        "options": [
+          "Analyse des chemins d’attaque",
+          "Score de sécurité",
+          "Vue d’inventaire des ressources",
+          "Automatisation des workflows"
+        ],
+        "skillLabel": "Gestion de la posture de sécurité cloud"
+      },
+      "SC900-T2-015": {
+        "stem": "Un administrateur de conformité veut compter et localiser les éléments SharePoint contenant des numéros de passeport. Quel outil convient ?",
+        "explanation": "L’Explorateur de contenu montre où sont stockés les éléments étiquetés ou contenant des types d’informations sensibles. L’Explorateur d’activités montre les actions effectuées sur le contenu étiqueté.",
+        "options": [
+          "Explorateur de contenu",
+          "Explorateur d’activités",
+          "Audit (Standard)",
+          "Le Gestionnaire de conformité"
+        ],
+        "skillLabel": "Explorateur de contenu"
+      },
+      "SC900-T2-016": {
+        "stem": "Dans le Gestionnaire de conformité, quel type d’action d’amélioration rapporte le plus de points ?",
+        "explanation": "Les points dépendent du risque. Une action préventive obligatoire rapporte 27 points, une préventive discrétionnaire 9 et une action obligatoire de détection ou de correction 3.",
+        "options": [
+          "Préventive obligatoire",
+          "Préventive discrétionnaire",
+          "Corrective obligatoire",
+          "De détection obligatoire"
+        ],
+        "skillLabel": "Score de conformité"
+      },
+      "SC900-T2-017": {
+        "stem": "Quel outil synchronise les utilisateurs Active Directory locaux avec Microsoft Entra ID à l’aide d’agents légers gérés depuis le cloud ?",
+        "explanation": "Microsoft Entra Cloud Sync utilise un agent léger de provisionnement dont la configuration est conservée dans le cloud. Microsoft Entra Domain Services fournit des domaines managés avec Kerberos et LDAP dans Azure.",
+        "options": [
+          "Microsoft Entra Cloud Sync",
+          "Microsoft Entra ID Protection",
+          "Microsoft Entra ID Governance",
+          "Microsoft Entra Domain Services"
+        ],
+        "skillLabel": "Identité hybride"
+      },
+      "SC900-T2-018": {
+        "stem": "Un technicien d’assistance doit seulement réinitialiser les mots de passe des utilisateurs non administrateurs. Quel rôle respecte le mieux le moindre privilège ?",
+        "explanation": "L’administrateur de mots de passe peut réinitialiser les mots de passe des non-administrateurs et des autres administrateurs de mots de passe, avec peu d’autres droits. L’administrateur d’utilisateurs peut aussi créer et supprimer des utilisateurs et gérer les groupes, ce qui dépasse le besoin.",
+        "options": [
+          "Administrateur général",
+          "Administrateur de mots de passe",
+          "Administrateur de rôle privilégié",
+          "Administrateur d’utilisateurs"
+        ],
+        "skillLabel": "Rôles Microsoft Entra"
+      },
+      "SC900-T2-019": {
+        "stem": "Quelle fonctionnalité de Defender pour point de terminaison enregistre le comportement des appareils pour permettre une enquête après une attaque ?",
+        "explanation": "L’EDR recueille les données comportementales des appareils et signale les attaques avancées, fournissant la chronologie nécessaire à l’enquête. La protection nouvelle génération correspond à la couche antivirus.",
+        "options": [
+          "Détection et réponse sur les points de terminaison",
+          "Réduction de la surface d’attaque",
+          "Investigation et réponse automatisées",
+          "Protection nouvelle génération"
+        ],
+        "skillLabel": "Microsoft Defender pour point de terminaison"
+      },
+      "SC900-T2-020": {
+        "stem": "Un attaquant submerge un site web de trafic et les clients ne peuvent plus y accéder. Quelle composante de la triade CIA est visée ?",
+        "explanation": "La triade CIA réunit confidentialité, intégrité et disponibilité. Rendre un service inaccessible touche la disponibilité. Lire des données sans autorisation compromet la confidentialité et les modifier compromet l’intégrité.",
+        "options": [
+          "Intégrité",
+          "Authenticité",
+          "Confidentialité",
+          "Disponibilité"
+        ],
+        "skillLabel": "Triade CIA"
+      },
+      "SC900-T2-021": {
+        "stem": "Azure Firewall peut signaler ou refuser le trafic entrant ou sortant associé à des IP et domaines malveillants connus. Quelle est cette fonctionnalité ?",
+        "explanation": "Ce filtrage exploite le flux Microsoft des IP et domaines malveillants connus. On peut choisir de signaler uniquement ou de signaler et bloquer.",
+        "options": [
+          "Règles managées du pare-feu d’applications web",
+          "Accès juste-à-temps aux machines virtuelles",
+          "Filtrage fondé sur le renseignement sur les menaces",
+          "Réponse rapide DDoS"
+        ],
+        "skillLabel": "Azure Firewall"
+      },
+      "SC900-T2-022": {
+        "stem": "Quelle fonctionnalité Microsoft Sentinel propose des tableaux de bord interactifs pour visualiser les données collectées ?",
+        "explanation": "Les classeurs Azure permettent d’afficher et d’explorer les données dans Sentinel. Les règles d’analyse détectent les menaces et les connecteurs importent les données.",
+        "options": [
+          "Classeurs",
+          "Playbooks",
+          "Connecteurs de données",
+          "Règles d’analyse"
+        ],
+        "skillLabel": "Microsoft Sentinel"
+      },
+      "SC900-T2-023": {
+        "stem": "À quels conteneurs les étiquettes de confidentialité peuvent-elles appliquer des paramètres de confidentialité et de partage externe ?",
+        "explanation": "En plus des fichiers et courriels, les étiquettes peuvent protéger les équipes Microsoft Teams, les groupes Microsoft 365 et les sites SharePoint en réglant notamment la confidentialité et le partage externe.",
+        "options": [
+          "Abonnements et groupes de ressources Azure",
+          "Contrôleurs de domaine",
+          "Équipes Teams, groupes Microsoft 365 et sites",
+          "Réseaux virtuels et sous-réseaux Azure"
+        ],
+        "skillLabel": "Étiquettes de confidentialité"
+      },
+      "SC900-T2-024": {
+        "stem": "Microsoft Entra Password Protection trouve deux mots interdits et deux autres caractères dans un nouveau mot de passe. Est-il accepté ?",
+        "explanation": "Chaque mot interdit détecté rapporte un point et chaque caractère restant un point. Le total est donc de 2 + 2 = 4 points. L’acceptation exige au moins cinq points.",
+        "options": [
+          "Non, il obtient 4 points",
+          "Oui, il obtient 4 points",
+          "Oui, il obtient 6 points",
+          "Non, il obtient 2 points"
+        ],
+        "skillLabel": "Protection des mots de passe"
+      },
+      "SC900-T2-025": {
+        "stem": "Les RH indiquent le dernier jour de travail d’un salarié. Quelle fonctionnalité Microsoft Entra ID Governance peut supprimer automatiquement son accès à cette date ?",
+        "explanation": "Les workflows de cycle de vie automatisent les arrivées, les mobilités et les départs, par exemple la désactivation du compte et le retrait des groupes le dernier jour. Les révisions nécessitent des réviseurs et suivent un calendrier indépendant de la date des RH.",
+        "options": [
+          "Révisions d’accès trimestrielles",
+          "La réécriture du mot de passe",
+          "Workflows de cycle de vie",
+          "Emplacements nommés"
+        ],
+        "skillLabel": "Microsoft Entra ID Governance"
+      },
+      "SC900-T2-026": {
+        "stem": "Une entreprise veut bloquer en temps réel les téléchargements depuis une application cloud autorisée sur les appareils non gérés. Quelle fonctionnalité Defender for Cloud Apps convient ?",
+        "explanation": "Le contrôle d’application par accès conditionnel interpose un proxy dans les sessions pour que Defender for Cloud Apps les surveille et les contrôle en temps réel, par exemple en bloquant les téléchargements. Cloud Discovery signale les applications utilisées.",
+        "options": [
+          "Scores de risque des applications",
+          "Contrôle d’application par accès conditionnel",
+          "Cloud Discovery",
+          "Stratégies d’anomalies Cloud Discovery"
+        ],
+        "skillLabel": "Microsoft Defender for Cloud Apps"
+      },
+      "SC900-T2-027": {
+        "stem": "D’après ses engagements de confidentialité, comment Microsoft répond-il à un gouvernement qui demande les données d’un client ?",
+        "explanation": "Microsoft estime que les demandes gouvernementales doivent être adressées au client. Il n’accorde aucun accès direct ou sans restriction aux gouvernements. Il ne communique les données que sur instruction du client ou obligation légale et conteste les demandes quand la loi le permet.",
+        "options": [
+          "Il communique les données si l’organisme est local",
+          "Il redirige la demande vers le client",
+          "Il donne à l’organisme un accès direct aux données",
+          "Il communique les données une fois chiffrées"
+        ],
+        "skillLabel": "Principes de confidentialité"
+      },
+      "SC900-T2-028": {
+        "stem": "Une loi impose de stocker certains dossiers des citoyens d’un pays uniquement dans des centres de données situés dans ce pays. Quel concept de conformité s’applique ?",
+        "explanation": "Les règles de résidence déterminent les lieux physiques de stockage et les conditions de transfert des données entre pays. La conservation concerne la durée du stockage.",
+        "options": [
+          "Minimisation des données",
+          "Classification des données",
+          "Conservation des données",
+          "Résidence des données"
+        ],
+        "skillLabel": "Notions de conformité"
+      },
+      "SC900-T2-029": {
+        "stem": "Quels objets Azure Key Vault peut-il stocker et gérer ? (Choisissez deux réponses.)",
+        "explanation": "Key Vault gère les secrets, les clés cryptographiques et les certificats TLS/SSL. Les images de machines virtuelles résident dans une galerie de calcul et les règles de pare-feu relèvent d’Azure Firewall.",
+        "options": [
+          "Collections de règles de pare-feu",
+          "Certificats",
+          "Clés cryptographiques",
+          "Images de machines virtuelles"
+        ],
+        "skillLabel": "Azure Key Vault"
+      },
+      "SC900-T2-030": {
+        "stem": "Defender pour le cloud repère un compte de stockage qui autorise l’accès réseau public et propose une correction. Comment s’appelle cette proposition ?",
+        "explanation": "Les recommandations résultent de l’évaluation des ressources au regard des normes de sécurité et expliquent comment corriger les erreurs de configuration. Une alerte signale une menace détectée sur une charge protégée.",
+        "options": [
+          "Une recommandation de sécurité",
+          "Un incident dans Microsoft Sentinel",
+          "Une alerte de sécurité",
+          "Un playbook"
+        ],
+        "skillLabel": "Recommandations de sécurité"
+      },
+      "SC900-T2-031": {
+        "stem": "Une entreprise veut étiqueter les documents contenant des numéros de dossier médical même si les utilisateurs oublient de le faire. Que choisir ?",
+        "explanation": "L’étiquetage automatique applique une étiquette quand le contenu remplit des conditions comme la présence d’un type d’information sensible. L’étiquetage obligatoire impose seulement de choisir une étiquette sans garantir le bon choix.",
+        "options": [
+          "Priorité des stratégies d’étiquettes",
+          "Étiquetage manuel",
+          "Étiquetage obligatoire",
+          "Étiquetage automatique"
+        ],
+        "skillLabel": "Étiquettes de confidentialité"
+      },
+      "SC900-T2-032": {
+        "stem": "Pour chaque affirmation sur les identités d’appareil dans Microsoft Entra ID, choisissez Oui si elle est vraie ou Non si elle est fausse.",
+        "explanation": "L’enregistrement convient aux appareils personnels et la jonction aux appareils d’entreprise gérés dans le cloud. Les appareils en jonction hybride sont joints à Active Directory local et à Microsoft Entra ID. L’accès conditionnel peut alors utiliser leur état comme signal.",
+        "rows": [
+          "Un appareil peut être enregistré, joint ou joint de façon hybride.",
+          "L’enregistrement est destiné aux PC de l’entreprise.",
+          "Un appareil joint de façon hybride n’a pas de compte AD local.",
+          "Une identité d’appareil permet à l’accès conditionnel de contrôler l’appareil."
+        ],
+        "columns": [
+          "Oui",
+          "Non"
+        ],
+        "skillLabel": "Types d’identités"
+      },
+      "SC900-T2-033": {
+        "stem": "Pour chaque affirmation sur l’accès conditionnel Microsoft Entra, choisissez Oui si elle est vraie ou Non si elle est fausse.",
+        "explanation": "L’accès conditionnel évalue des règles de décision après validation du premier facteur. Il complète l’authentification sans la remplacer et exige le niveau P1 ou P2.",
+        "rows": [
+          "Les stratégies s’appliquent après l’authentification par le premier facteur.",
+          "Une stratégie peut exiger un appareil marqué comme conforme.",
+          "L’accès conditionnel dispense de s’authentifier.",
+          "L’accès conditionnel est inclus dans Microsoft Entra ID Free."
+        ],
+        "columns": [
+          "Oui",
+          "Non"
+        ],
+        "skillLabel": "Accès conditionnel"
+      },
+      "SC900-T2-034": {
+        "stem": "Des analystes cherchent les recherches de Microsoft sur les outils et l’infrastructure d’un acteur malveillant ainsi que les indicateurs associés. Où les consulter dans le portail Defender ?",
+        "explanation": "Intel explorer permet de rechercher les renseignements de Microsoft sur les menaces par acteur, campagne, outil, indicateur ou vulnérabilité et comprend des rapports d’analyse des menaces.",
+        "options": [
+          "Inventaire des appareils",
+          "Score de sécurité",
+          "Intel explorer",
+          "Centre de notifications"
+        ],
+        "skillLabel": "Microsoft Threat Intelligence"
+      },
+      "SC900-T2-035": {
+        "stem": "Où les administrateurs gèrent-ils désormais le Gestionnaire de conformité, la prévention de la perte de données, eDiscovery et l’audit ?",
+        "explanation": "Le portail Microsoft Purview réunit les solutions Microsoft de sécurité et de gouvernance des données et de conformité. Il remplace l’ancien portail de conformité retiré.",
+        "options": [
+          "Le portail Azure",
+          "Le portail Service Trust",
+          "Le portail Microsoft Defender",
+          "Le portail Microsoft Purview"
+        ],
+        "skillLabel": "Portail Microsoft Purview"
+      },
+      "SC900-T2-036": {
+        "stem": "Pour chaque affirmation sur l’identité, choisissez Oui si elle est vraie ou Non si elle est fausse.",
+        "explanation": "Avec le travail depuis des lieux variés, l’identité est devenue le principal périmètre de sécurité. AD DS est le service d’annuaire local traditionnel. Déterminer les actions permises relève de l’autorisation et non de l’authentification.",
+        "rows": [
+          "L’identité est souvent appelée le principal périmètre de sécurité.",
+          "Les services de domaine Active Directory constituent un service d’identité natif du cloud.",
+          "Un fournisseur d’identité peut proposer une authentification unique pour de nombreuses applications.",
+          "L’authentification détermine ce qu’un utilisateur peut faire."
+        ],
+        "columns": [
+          "Oui",
+          "Non"
+        ],
+        "skillLabel": "Notions d’identité"
+      },
+      "SC900-T2-037": {
+        "stem": "Une entreprise utilise DDoS Network Protection sur son réseau virtuel. Que doit-elle ajouter pour défendre une application web contre les attaques de couche 7 ?",
+        "explanation": "Azure DDoS Protection couvre les couches 3 et 4. À la couche applicative, la couche 7, la protection d’une application web exige un WAF, par exemple sur Application Gateway.",
+        "options": [
+          "Un pare-feu d’applications web",
+          "Un deuxième plan de protection DDoS",
+          "Un groupe de sécurité réseau",
+          "Azure Bastion"
+        ],
+        "skillLabel": "Azure DDoS Protection"
+      },
+      "SC900-T2-038": {
+        "stem": "Comment Defender pour le cloud peut-il protéger les serveurs locaux d’une entreprise ?",
+        "explanation": "Azure Arc relie à Azure les machines locales et celles d’autres clouds. Defender pour le cloud peut alors les évaluer et les protéger. Entra Connect synchronise les identités, pas les serveurs.",
+        "options": [
+          "En les ajoutant à un groupe de sécurité réseau",
+          "En les synchronisant avec Entra Connect",
+          "En acheminant leur trafic via Azure Bastion",
+          "En les connectant via Azure Arc"
+        ],
+        "skillLabel": "Microsoft Defender pour le cloud"
+      },
+      "SC900-T2-039": {
+        "stem": "Quels emplacements une stratégie DLP Microsoft Purview peut-elle protéger ? (Choisissez deux réponses.)",
+        "explanation": "Les stratégies DLP couvrent notamment les courriels Exchange, SharePoint et OneDrive, les conversations et canaux Teams ainsi que les appareils via la DLP des points de terminaison. D’autres outils assurent le filtrage du trafic réseau.",
+        "options": [
+          "Appareils Windows",
+          "Journaux des contrôleurs de domaine",
+          "Réseaux virtuels Azure",
+          "Courriels Exchange"
+        ],
+        "skillLabel": "Prévention de la perte de données"
+      },
+      "SC900-T2-040": {
+        "stem": "Un nouvel employé sans identifiants doit configurer une clé d’accès dès son premier jour. Que peut lui délivrer un administrateur pour qu’il se connecte à cette fin ?",
+        "explanation": "Le passe d’accès temporaire est un code à durée limitée délivré par un administrateur pour permettre la connexion et l’inscription de méthodes sans mot de passe. Les codes SMS et les jetons OATH sont des seconds facteurs qui auraient déjà dû être enregistrés.",
+        "options": [
+          "Un lien de réinitialisation du mot de passe",
+          "Un code de jeton matériel OATH",
+          "Un passe d’accès temporaire",
+          "Un code SMS à usage unique"
+        ],
+        "skillLabel": "Méthodes d’authentification"
+      },
+      "SC900-T2-041": {
+        "stem": "Des auditeurs veulent savoir pourquoi un administrateur a activé le rôle Administrateur général mardi dernier. Où trouver la raison indiquée ?",
+        "explanation": "PIM demande une justification à l’activation du rôle. L’historique d’audit consigne les activations et leurs motifs, téléchargeables pour les audits.",
+        "options": [
+          "Dans le Gestionnaire de conformité",
+          "Sur le portail Service Trust",
+          "Dans l’historique d’audit PIM",
+          "Dans le score de sécurité"
+        ],
+        "skillLabel": "Privileged Identity Management"
+      },
+      "SC900-T2-042": {
+        "stem": "Defender pour Identity montre comment un intrus pourrait passer d’un compte peu privilégié à un compte administrateur de domaine via des identifiants en cache. Comment appelle-t-on cela ?",
+        "explanation": "Les chemins de déplacement latéral de Defender pour Identity montrent les risques d’élévation de privilèges sur site liés aux identifiants de comptes sensibles laissés sur des ordinateurs. Les chemins d’attaque de Defender CSPM concernent les ressources cloud.",
+        "options": [
+          "Un chemin d’attaque dans Defender CSPM",
+          "Une détection de risque de connexion",
+          "Une règle de réduction de la surface d’attaque",
+          "Un chemin de déplacement latéral"
+        ],
+        "skillLabel": "Microsoft Defender pour Identity"
+      },
+      "SC900-T2-043": {
+        "stem": "Que propose Audit (Premium) en plus d’Audit (Standard) ? (Choisissez deux réponses.)",
+        "explanation": "Audit (Premium) ajoute des stratégies et durées de rétention étendues, des informations intelligentes telles que MailItemsAccessed et davantage de bande passante d’API. La recherche dans le journal et l’exportation CSV existent déjà dans Audit (Standard).",
+        "options": [
+          "Recherche dans le portail Purview",
+          "Stratégies de rétention des journaux d’audit",
+          "Exportation des résultats au format CSV",
+          "Informations intelligentes"
+        ],
+        "skillLabel": "Audit"
+      },
+      "SC900-T2-044": {
+        "stem": "Quel est le rôle principal d’un service d’annuaire comme les services de domaine Active Directory ?",
+        "explanation": "Un service d’annuaire stocke des objets comme les utilisateurs, les groupes et les ordinateurs. Les administrateurs peuvent les gérer et contrôler l’accès aux ressources réseau. D’autres outils assurent le chiffrement, le routage et l’analyse des journaux.",
+        "options": [
+          "Analyser les journaux de sécurité",
+          "Stocker et gérer les objets d’identité",
+          "Chiffrer les fichiers des serveurs",
+          "Acheminer le trafic entre réseaux de bureaux"
+        ],
+        "skillLabel": "Services d’annuaire"
+      },
+      "SC900-T2-045": {
+        "stem": "Associez chaque tâche au service Azure qui la réalise.",
+        "explanation": "Key Vault conserve les secrets et certificats. Bastion donne accès aux machines virtuelles en RDP et SSH depuis un navigateur. Azure Firewall filtre le trafic, notamment par nom de domaine complet.",
+        "rows": [
+          "Stocker une clé d’API lue par une application à l’exécution",
+          "Ouvrir une session SSH vers une machine virtuelle depuis le navigateur",
+          "Filtrer le trafic sortant par nom de domaine",
+          "Gérer et renouveler un certificat TLS"
+        ],
+        "columns": [
+          "Azure Firewall",
+          "Azure Bastion",
+          "Azure Key Vault"
+        ],
+        "skillLabel": "Sécurité de l’infrastructure"
+      },
+      "SC900-T2-046": {
+        "stem": "Associez chaque tâche à la fonctionnalité Microsoft Sentinel correspondante.",
+        "explanation": "Les règles d’analyse transforment les motifs suspects en alertes et incidents. La chasse correspond à une recherche menée par l’analyste. Les règles d’automatisation gèrent les incidents, par exemple en les affectant ou en lançant des playbooks.",
+        "rows": [
+          "Lancer des requêtes KQL pour rechercher des menaces avant toute alerte",
+          "Créer des incidents à partir d’un motif suspect dans les journaux",
+          "Affecter et étiqueter les incidents dès leur création",
+          "Détecter à intervalles planifiés un schéma d’attaque par force brute"
+        ],
+        "columns": [
+          "Règles d’analyse",
+          "Chasse aux menaces",
+          "Règles d’automatisation"
+        ],
+        "skillLabel": "Microsoft Sentinel"
+      },
+      "SC900-T2-047": {
+        "stem": "Une entreprise veut que la DLP reconnaisse ses propres identifiants clients issus d’une base de données avec peu de faux positifs. Quelle méthode de classification convient ?",
+        "explanation": "La correspondance exacte compare le contenu aux valeurs sensibles réelles de l’organisation, comme les données des fiches clients. Elle produit bien moins de faux positifs qu’un motif général.",
+        "options": [
+          "Une étiquette de confidentialité",
+          "Un classifieur entraînable",
+          "La correspondance exacte des données",
+          "Un type d’information sensible intégré"
+        ],
+        "skillLabel": "Classification des données"
+      },
+      "SC900-T2-048": {
+        "stem": "Un administrateur veut que toutes les personnes dont l’attribut de service vaut Sales rejoignent automatiquement un groupe et le quittent en cas de mutation. Que créer ?",
+        "explanation": "Les règles dynamiques ajoutent et retirent les membres selon des attributs d’utilisateur ou d’appareil comme le service. En appartenance attribuée, les propriétaires gèrent chaque membre manuellement.",
+        "options": [
+          "Une liste de distribution",
+          "Une unité administrative",
+          "Un groupe à appartenance attribuée",
+          "Un groupe à appartenance dynamique"
+        ],
+        "skillLabel": "Groupes"
+      },
+      "SC900-T2-049": {
+        "stem": "Classez chaque élément d’une stratégie d’accès conditionnel comme signal ou décision.",
+        "explanation": "Les signaux sont les conditions évaluées comme l’emplacement, l’état de l’appareil ou le risque. Les décisions déterminent la suite, comme bloquer l’accès ou l’accorder sous réserve d’une MFA.",
+        "rows": [
+          "Une connexion depuis un pays inhabituel",
+          "Bloquer l’accès",
+          "L’appareil est marqué comme conforme",
+          "Exiger une authentification multifacteur"
+        ],
+        "columns": [
+          "Signal",
+          "Décision"
+        ],
+        "skillLabel": "Accès conditionnel"
+      },
+      "SC900-T2-050": {
+        "stem": "Associez chaque menace au service Defender XDR principalement conçu pour la contrer.",
+        "explanation": "Defender pour Office 365 couvre les menaces liées au courrier et à la collaboration comme l’hameçonnage et l’usurpation d’identité. Defender pour point de terminaison protège les appareils et Defender pour Identity couvre Active Directory local.",
+        "rows": [
+          "Un courriel d’hameçonnage contenant un lien malveillant",
+          "Un rançongiciel qui démarre sur un ordinateur portable",
+          "Une attaque pass-the-ticket contre un contrôleur de domaine",
+          "Un courriel usurpant l’identité du PDG"
+        ],
+        "columns": [
+          "Defender pour point de terminaison",
+          "Defender pour Office 365",
+          "Defender pour Identity"
+        ],
+        "skillLabel": "Microsoft Defender XDR"
+      },
+      "SC900-D-001": {
+        "stem": "Dans le modèle de défense en profondeur, quelle couche se trouve au centre, protégée par toutes les autres ?",
+        "explanation": "La défense en profondeur entoure les données de plusieurs couches de contrôle, dont la sécurité physique, l’identité et les accès, le périmètre, le réseau, le calcul et les applications. Les données sont au centre car toutes les couches les protègent.",
+        "options": [
+          "Sécurité physique",
+          "Périmètre",
+          "Données",
+          "Réseau"
+        ],
+        "skillLabel": "Défense en profondeur"
+      },
+      "SC900-D-002": {
+        "stem": "Du trafic Internet entrant atteint le sous-réseau d’une machine virtuelle sans correspondre à aucune règle personnalisée du groupe de sécurité réseau. Que devient-il ?",
+        "explanation": "Les règles par défaut en fin de liste bloquent tout trafic entrant qui n’est pas autorisé par une règle plus prioritaire. Seul le trafic du réseau virtuel et de l’équilibreur de charge Azure est autorisé par défaut.",
+        "options": [
+          "Une règle par défaut le bloque",
+          "Une règle par défaut l’autorise",
+          "Il est transmis à Azure Firewall",
+          "Il est journalisé puis autorisé"
+        ],
+        "skillLabel": "Groupes de sécurité réseau"
+      },
+      "SC900-D-003": {
+        "stem": "Que signifie le sigle anglais SIEM ?",
+        "explanation": "SIEM signifie Security information and event management, soit gestion des informations et des événements de sécurité. La collecte et l’analyse des données servent à détecter les menaces. Microsoft Sentinel est le SIEM natif du cloud de Microsoft.",
+        "options": [
+          "Security incident and endpoint monitoring",
+          "Secure identity and entitlement management",
+          "System integrity and event mapping",
+          "Security information and event management"
+        ],
+        "skillLabel": "SIEM et SOAR"
+      },
+      "SC900-D-004": {
+        "stem": "Que permet une étiquette de rétention qu’une stratégie de rétention ne permet pas ?",
+        "explanation": "Les étiquettes s’appliquent aux éléments individuels et peuvent les déclarer comme enregistrements. Les stratégies couvrent des emplacements entiers. Toutes deux peuvent conserver et supprimer du contenu.",
+        "options": [
+          "S’appliquer à tout un emplacement",
+          "Supprimer un contenu après un délai",
+          "Conserver du contenu pendant des années",
+          "Déclarer un élément comme enregistrement"
+        ],
+        "skillLabel": "Rétention"
+      },
+      "SC900-D-005": {
+        "stem": "Une entreprise utilise Microsoft 365. Où sont stockés les comptes cloud de ses utilisateurs ?",
+        "explanation": "Microsoft 365 utilise Microsoft Entra ID comme service d’identité. Les utilisateurs de chaque organisation figurent dans son propre locataire Entra. Les contrôleurs de domaine stockent les comptes Active Directory locaux.",
+        "options": [
+          "Dans son locataire Microsoft Entra ID",
+          "Dans Microsoft Purview",
+          "Sur ses propres contrôleurs de domaine locaux",
+          "Dans un coffre Azure Key Vault"
+        ],
+        "skillLabel": "Microsoft Entra ID"
+      },
+      "SC900-D-006": {
+        "stem": "Quel rôle Microsoft Entra permet de gérer toutes les fonctionnalités d’administration du locataire ?",
+        "explanation": "L’administrateur général a accès à toutes les fonctionnalités d’administration. Microsoft recommande donc de limiter fortement le nombre de titulaires. Le lecteur général peut consulter les mêmes paramètres sans pouvoir les changer.",
+        "options": [
+          "Lecteur général",
+          "Administrateur de sécurité",
+          "Administrateur d’utilisateurs",
+          "Administrateur général"
+        ],
+        "skillLabel": "Rôles Microsoft Entra"
+      },
+      "SC900-D-007": {
+        "stem": "Que signifie le sigle anglais XDR dans Microsoft Defender XDR ?",
+        "explanation": "XDR signifie Extended detection and response, soit détection et réponse étendues. La couverture dépasse un seul produit pour inclure les points de terminaison, les identités, les courriels, les applications et d’autres ressources.",
+        "options": [
+          "Extended detection and response",
+          "Extended directory and risk reporting",
+          "External data retention",
+          "Cross-domain recovery"
+        ],
+        "skillLabel": "Microsoft Defender XDR"
+      },
+      "SC900-D-008": {
+        "stem": "Que suit une évaluation du Gestionnaire de conformité ?",
+        "explanation": "Une évaluation regroupe les contrôles d’une réglementation, d’une norme ou d’une stratégie comme le RGPD ou ISO 27001 et suit les actions réalisées pour ces contrôles.",
+        "options": [
+          "Le risque de connexion d’un groupe d’utilisateurs",
+          "L’avancement des contrôles liés à une réglementation",
+          "Les logiciels malveillants détectés sur les appareils",
+          "Les dépenses mensuelles par licence de conformité"
+        ],
+        "skillLabel": "Gestionnaire de conformité"
+      },
+      "SC900-D-009": {
+        "stem": "Pourquoi ajouter une valeur aléatoire appelée sel à un mot de passe avant son hachage ?",
+        "explanation": "Grâce au sel, deux utilisateurs ayant le même mot de passe obtiennent des hachages différents. Cela rend les tables de hachages précalculés inefficaces sans rendre le hachage réversible.",
+        "options": [
+          "Pour pouvoir déchiffrer le hachage",
+          "Pour que le hachage stocké prenne moins de place",
+          "Pour obtenir des hachages différents avec des mots de passe identiques",
+          "Pour respecter les règles de complexité"
+        ],
+        "skillLabel": "Hachage"
+      },
+      "SC900-D-010": {
+        "stem": "Un groupe de sécurité réseau autorise une requête sortante d’une machine virtuelle. Que devient le trafic de réponse ?",
+        "explanation": "Les groupes de sécurité réseau assurent un suivi d’état. Quand un flux est autorisé dans un sens, son trafic de retour est admis sans règle distincte.",
+        "options": [
+          "Il est autorisé automatiquement",
+          "Il exige sa propre règle entrante",
+          "Il doit passer par Bastion",
+          "Il est toujours bloqué"
+        ],
+        "skillLabel": "Groupes de sécurité réseau"
+      },
+      "SC900-D-011": {
+        "stem": "Où sont stockées les données des journaux que Microsoft Sentinel interroge et met en corrélation ?",
+        "explanation": "Sentinel s’active sur un espace de travail Log Analytics. Même dans le portail Defender, son infrastructure reste intégrée à Log Analytics pour le stockage, les recherches et la corrélation.",
+        "options": [
+          "Dans une file de stockage",
+          "Dans un espace de travail Log Analytics",
+          "Dans un coffre Azure Key Vault",
+          "Dans un mappage de données Microsoft Purview"
+        ],
+        "skillLabel": "Microsoft Sentinel"
+      },
+      "SC900-D-012": {
+        "stem": "Combien d’étiquettes de rétention peuvent s’appliquer en même temps à un courriel ?",
+        "explanation": "Comme pour la confidentialité, un élément ne peut porter qu’une étiquette de rétention à la fois, qu’elle soit appliquée manuellement ou automatiquement.",
+        "options": [
+          "Deux",
+          "Aucune limite",
+          "Cinq",
+          "Une"
+        ],
+        "skillLabel": "Rétention"
+      },
+      "SC900-D-013": {
+        "stem": "Un utilisateur d’une entreprise partenaire reçoit une invitation à rejoindre un locataire pour collaborer à un projet. Quel objet utilisateur est créé ?",
+        "explanation": "Les utilisateurs externes invités par collaboration B2B apparaissent comme invités dans le locataire d’accueil et se connectent avec leurs propres identifiants. Les membres sont les employés de l’organisation.",
+        "options": [
+          "Une identité managée",
+          "Un utilisateur invité",
+          "Un utilisateur membre",
+          "Un principal de service"
+        ],
+        "skillLabel": "Types d’identités"
+      },
+      "SC900-D-014": {
+        "stem": "Aucun rôle intégré Microsoft Entra ne donne exactement les autorisations nécessaires à l’équipe. Que peut créer l’administrateur ?",
+        "explanation": "Quand les rôles intégrés accordent trop ou trop peu de droits, un rôle personnalisé regroupe les autorisations choisies. Un package d’accès rassemble des ressources à demander sans définir les droits d’administration.",
+        "options": [
+          "Un rôle Microsoft Entra personnalisé",
+          "Un locataire administratif distinct",
+          "Un package d’accès",
+          "Un groupe dynamique"
+        ],
+        "skillLabel": "Rôles Microsoft Entra"
+      },
+      "SC900-D-015": {
+        "stem": "Quelle fonctionnalité permet à Defender XDR d’examiner les alertes et de corriger des problèmes, par exemple supprimer un fichier malveillant, sans attendre un analyste ?",
+        "explanation": "L’investigation et la réponse automatisées (AIR) examinent les alertes et appliquent des corrections automatiquement ou après approbation. La chasse avancée repose sur les requêtes d’un analyste.",
+        "options": [
+          "Chasse avancée",
+          "Formation par simulation d’attaque",
+          "Analyse des menaces",
+          "Investigation et réponse automatisées"
+        ],
+        "skillLabel": "Microsoft Defender XDR"
+      },
+      "SC900-D-016": {
+        "stem": "Que sont les actions d’amélioration dans le Gestionnaire de conformité ?",
+        "explanation": "Les actions d’amélioration sont les contrôles mis en œuvre par votre organisation avec des conseils et des points. Les contrôles que Microsoft applique à ses services sont les actions Microsoft.",
+        "options": [
+          "Les corrections apportées par Microsoft à ses centres de données",
+          "Les mesures prises par votre organisation pour les contrôles",
+          "Les traces d’audit des modifications des administrateurs",
+          "Les alertes des stratégies de gestion des risques internes"
+        ],
+        "skillLabel": "Gestionnaire de conformité"
+      },
+      "SC900-D-017": {
+        "stem": "Des données ont été chiffrées avec la clé publique d’Ana. Quelle clé peut les déchiffrer ?",
+        "explanation": "En chiffrement asymétrique, seule la clé privée correspondante peut déchiffrer ce que la clé publique a chiffré. C’est pourquoi il ne faut jamais partager la clé privée.",
+        "options": [
+          "Un hachage de la clé publique d’Ana",
+          "Une clé symétrique partagée",
+          "La clé privée d’Ana",
+          "La clé publique d’Ana"
+        ],
+        "skillLabel": "Chiffrement"
+      },
+      "SC900-D-018": {
+        "stem": "Comment Azure Bastion transporte-t-il la session RDP ou SSH jusqu’au navigateur de l’administrateur ?",
+        "explanation": "Depuis le portail Azure, l’administrateur se connecte à Bastion par TLS sur le port 443. Bastion ouvre la session RDP ou SSH vers l’IP privée de la machine virtuelle. Aucun VPN n’est nécessaire et les ports 3389 et 22 ne sont pas exposés à Internet.",
+        "options": [
+          "Via TLS sur le port 443",
+          "Via un VPN point à site",
+          "Via SSH sur le port 22",
+          "Via RDP sur le port 3389"
+        ],
+        "skillLabel": "Azure Bastion"
+      },
+      "SC900-D-019": {
+        "stem": "Où les analystes peuvent-ils traiter les incidents Microsoft Sentinel et Defender XDR dans une même file ?",
+        "explanation": "Microsoft Sentinel est disponible dans le portail Microsoft Defender où une file unifiée regroupe les incidents SIEM et XDR.",
+        "options": [
+          "Dans le centre d’administration Microsoft Entra",
+          "Dans le portail Microsoft Purview",
+          "Dans le portail Microsoft Defender",
+          "Sur le portail Service Trust"
+        ],
+        "skillLabel": "Microsoft Sentinel"
+      },
+      "SC900-D-020": {
+        "stem": "Une étiquette de rétention prévoit de supprimer un fichier après trois ans et une stratégie du site après un an. Aucune n’impose de conservation plus longue. Quand le fichier est-il supprimé ?",
+        "explanation": "Pour la suppression, l’explicite prime sur l’implicite. L’action définie dans l’étiquette de l’élément prévaut sur celle de la stratégie du site entier.",
+        "options": [
+          "Jamais",
+          "Après quatre ans",
+          "Après trois ans",
+          "Après un an"
+        ],
+        "skillLabel": "Rétention"
+      },
+      "SC900-D-021": {
+        "stem": "Deux organisations veulent collaborer dans des canaux partagés Teams sans créer de comptes invités dans leurs locataires respectifs. Quelle fonctionnalité convient ?",
+        "explanation": "La connexion directe B2B établit une confiance mutuelle entre deux organisations Microsoft Entra. Leurs utilisateurs peuvent rejoindre les canaux partagés Teams sans être ajoutés comme invités. La collaboration B2B crée des utilisateurs invités.",
+        "options": [
+          "L’authentification directe",
+          "Collaboration B2B",
+          "Microsoft Entra Domain Services",
+          "Connexion directe B2B"
+        ],
+        "skillLabel": "Identités externes"
+      },
+      "SC900-D-022": {
+        "stem": "Pour chaque affirmation sur les révisions d’accès, choisissez Oui si elle est vraie ou Non si elle est fausse.",
+        "explanation": "Les révisions exigent des licences Microsoft Entra ID P2 ou ID Governance. Elles peuvent porter sur les groupes, les applications et les rôles privilégiés. Les réviseurs peuvent être des responsables, des propriétaires, des utilisateurs choisis ou les intéressés eux-mêmes. Les résultats peuvent s’appliquer automatiquement en fin de révision.",
+        "rows": [
+          "Les révisions d’accès sont incluses dans Microsoft Entra ID Free.",
+          "Les révisions peuvent couvrir les attributions de rôles Microsoft Entra.",
+          "Les réviseurs doivent être administrateurs généraux.",
+          "Un accès refusé peut être retiré automatiquement."
+        ],
+        "columns": [
+          "Oui",
+          "Non"
+        ],
+        "skillLabel": "Révisions d’accès"
+      },
+      "SC900-D-023": {
+        "stem": "Defender for Cloud Apps se connecte à l’API d’une application cloud autorisée pour voir ses activités et fichiers. Que lui faut-il ?",
+        "explanation": "Les connecteurs d’applications utilisent les API du fournisseur pour observer et contrôler les activités des applications autorisées. Les collecteurs chargent les journaux de pare-feu et de proxy pour Cloud Discovery.",
+        "options": [
+          "Un classeur Sentinel",
+          "Un capteur Defender pour Identity",
+          "Un collecteur de journaux",
+          "Un connecteur d’application"
+        ],
+        "skillLabel": "Microsoft Defender for Cloud Apps"
+      },
+      "SC900-D-024": {
+        "stem": "Une entreprise atteint 90 % au score de conformité du Gestionnaire de conformité. Que montre ce résultat ?",
+        "explanation": "Le score additionne les points des actions d’amélioration réalisées et testées. Microsoft précise qu’il ne garantit pas la conformité et ne prouve ni certification ni résultat d’audit. Chaque organisation doit évaluer ses propres contrôles.",
+        "options": [
+          "Une conformité certifiée au RGPD",
+          "Un audit externe réussi des contrôles",
+          "Une vérification des contrôles par Microsoft",
+          "Les points obtenus pour les actions d’amélioration réalisées"
+        ],
+        "skillLabel": "Score de conformité"
+      },
+      "SC900-D-025": {
+        "stem": "Les administrateurs reçoivent juste à temps les seuls accès nécessaires, qui expirent à la fin de la tâche. Quel principe Zero Trust est appliqué ?",
+        "explanation": "Le moindre privilège limite les accès au strict nécessaire pour la durée requise, en les accordant juste à temps. La défense en profondeur est un modèle à plusieurs couches, distinct des principes Zero Trust.",
+        "options": [
+          "Défense en profondeur",
+          "Supposer une violation",
+          "Accorder les privilèges minimaux",
+          "Vérifier explicitement"
+        ],
+        "skillLabel": "Zero Trust"
+      },
+      "SC900-D-026": {
+        "stem": "Quel avantage de sécurité offre Azure Bastion ?",
+        "explanation": "Bastion se connecte aux machines par leurs IP privées. Elles n’ont donc besoin ni d’IP publique ni de ports RDP ou SSH ouverts sur Internet, ce qui élimine une cible fréquente des analyses de ports. Bastion n’applique pas de correctifs, ne recherche pas de logiciels malveillants dans le trafic et ne dispense pas de s’identifier.",
+        "options": [
+          "Les administrateurs se connectent sans identifiants",
+          "Le trafic des machines est analysé à la recherche de logiciels malveillants",
+          "Bastion applique automatiquement les correctifs aux machines",
+          "Les machines virtuelles n’ont pas besoin d’IP publique"
+        ],
+        "skillLabel": "Azure Bastion"
+      },
+      "SC900-D-027": {
+        "stem": "Quelle fonctionnalité Sentinel apprend le comportement habituel des utilisateurs et hôtes pour repérer les anomalies ?",
+        "explanation": "L’UEBA établit des références de comportement pour les utilisateurs, les hôtes et d’autres entités, puis signale les écarts. Les listes de surveillance contiennent des données de référence pour les requêtes.",
+        "options": [
+          "Classeurs",
+          "Connecteurs de données",
+          "Listes de surveillance",
+          "Analyse comportementale des utilisateurs et entités"
+        ],
+        "skillLabel": "Microsoft Sentinel"
+      },
+      "SC900-D-028": {
+        "stem": "Deux stratégies de rétention limitées à la suppression visent la même boîte aux lettres. L’une supprime après deux ans et l’autre après quatre ans. Quand un courriel est-il supprimé ?",
+        "explanation": "Pour des stratégies de suppression de même portée, le délai le plus court prévaut. Ici, aucune conservation n’est imposée. Le courriel est donc supprimé après deux ans.",
+        "options": [
+          "Après six ans",
+          "Après trois ans",
+          "Après deux ans",
+          "Après quatre ans"
+        ],
+        "skillLabel": "Rétention"
+      },
+      "SC900-D-029": {
+        "stem": "Qu’est-ce qu’un principal de service dans Microsoft Entra ID ?",
+        "explanation": "L’objet application est le modèle global. Le principal de service représente cette application localement dans un locataire précis et définit ce qu’elle peut y faire.",
+        "options": [
+          "Un appareil géré exécutant des applications",
+          "Une personne qui gère des applications",
+          "Le modèle global d’une application pour tous les locataires",
+          "L’instance locale d’une application dans un locataire"
+        ],
+        "skillLabel": "Identités de charge de travail"
+      },
+      "SC900-D-030": {
+        "stem": "Un administrateur veut imposer un changement sécurisé de mot de passe aux personnes dont le risque utilisateur est élevé. Que créer ?",
+        "explanation": "Un risque utilisateur élevé indique une compromission probable du compte, par exemple à la suite d’une fuite d’identifiants. Un changement sécurisé du mot de passe y remédie. Une stratégie de risque lié à la connexion vise une connexion suspecte précise.",
+        "options": [
+          "Une révision d’accès",
+          "Une stratégie de risque lié à l’utilisateur",
+          "Une stratégie de risque lié à la connexion",
+          "Un workflow de cycle de vie"
+        ],
+        "skillLabel": "Microsoft Entra ID Protection"
+      },
+      "SC900-D-031": {
+        "stem": "Comment Defender for Cloud Apps aide-t-il les administrateurs à juger si une application cloud découverte est sûre ?",
+        "explanation": "Le catalogue évalue des milliers d’applications selon des critères juridiques, de sécurité et de conformité. Le score de risque attribué à chacune aide à décider de l’autoriser ou de la bloquer.",
+        "options": [
+          "Il répertorie les utilisateurs disposant d’une licence pour l’application",
+          "Il bloque chaque application découverte",
+          "Il teste le code de l’application pour y chercher des failles",
+          "Il attribue un score de risque à chaque application"
+        ],
+        "skillLabel": "Microsoft Defender for Cloud Apps"
+      },
+      "SC900-D-032": {
+        "stem": "Sur le portail Service Trust, comment recevoir un courriel lorsqu’un document utilisé est mis à jour ?",
+        "explanation": "On peut activer des notifications pour les documents enregistrés dans Ma bibliothèque afin de recevoir un courriel quand Microsoft les met à jour.",
+        "options": [
+          "L’enregistrer dans Ma bibliothèque",
+          "L’épingler dans le portail Defender",
+          "Créer une stratégie de rétention d’audit",
+          "L’ajouter à une évaluation du Gestionnaire de conformité"
+        ],
+        "skillLabel": "Portail Service Trust"
+      },
+      "SC900-D-033": {
+        "stem": "Le modèle Zero Trust de Microsoft comprend six piliers fondamentaux. Lequel figure parmi eux ?",
+        "explanation": "Les six piliers sont les identités, les appareils, les applications, les données, l’infrastructure et les réseaux. Les pare-feu et mots de passe sont des contrôles intégrés à ces piliers.",
+        "options": [
+          "Appareils",
+          "Pare-feu",
+          "Centres de données",
+          "Mots de passe"
+        ],
+        "skillLabel": "Zero Trust"
+      },
+      "SC900-D-034": {
+        "stem": "Quel avantage offre la conservation des secrets d’une organisation dans Azure Key Vault ?",
+        "explanation": "Key Vault centralise les secrets et permet de limiter les accès par autorisation et de les surveiller dans les journaux. Il faut configurer la rotation. Seules les identités autorisées peuvent lire les secrets, qui sont chiffrés au repos comme en transit.",
+        "options": [
+          "Ils sont chiffrés uniquement en transit",
+          "Leur rotation se fait sans aucune configuration",
+          "Tous les utilisateurs du locataire peuvent les lire",
+          "Les accès sont contrôlés et journalisés"
+        ],
+        "skillLabel": "Azure Key Vault"
+      },
+      "SC900-D-035": {
+        "stem": "Quel langage utilisent les requêtes de chasse de Microsoft Sentinel ?",
+        "explanation": "Les requêtes, les règles d’analyse et la chasse dans Sentinel utilisent Kusto Query Language. KeyQL sert à la recherche dans Microsoft Purview eDiscovery.",
+        "options": [
+          "Kusto Query Language (KQL)",
+          "Keyword Query Language (KeyQL)",
+          "Transact-SQL",
+          "PowerShell"
+        ],
+        "skillLabel": "Microsoft Sentinel"
+      },
+      "SC900-D-036": {
+        "stem": "Quel type d’enregistrement ne peut être déverrouillé ni privé de son étiquette, même par un administrateur ?",
+        "explanation": "Un enregistrement réglementaire est soumis aux contrôles les plus stricts. Son étiquette ne peut être retirée et son verrouillage ne peut être levé. Un enregistrement standard peut être déverrouillé pour modification si cette action est autorisée.",
+        "options": [
+          "Un fichier portant une étiquette de confidentialité",
+          "Un enregistrement standard",
+          "Un enregistrement réglementaire",
+          "Un fichier en conservation eDiscovery"
+        ],
+        "skillLabel": "Gestion des enregistrements"
+      },
+      "SC900-D-037": {
+        "stem": "Dans une authentification fédérée, quel système vérifie le mot de passe de l’utilisateur ?",
+        "explanation": "En fédération, Microsoft Entra ID délègue l’authentification à un fournisseur d’identité de confiance comme AD FS, qui valide le mot de passe. Connect Sync synchronise seulement les objets.",
+        "options": [
+          "L’appareil de l’utilisateur",
+          "Le fournisseur d’identité local",
+          "Microsoft Entra ID",
+          "Les serveurs Microsoft Entra Connect Sync"
+        ],
+        "skillLabel": "Identité hybride"
+      },
+      "SC900-D-038": {
+        "stem": "Quelle détection Microsoft Entra ID Protection est calculée hors connexion plutôt que pendant la connexion ?",
+        "explanation": "La recherche d’identifiants divulgués analyse les données de fuites indépendamment des connexions et se fait donc hors connexion. L’adresse IP anonyme, le déplacement atypique et les propriétés de connexion inhabituelles sont évalués en temps réel.",
+        "options": [
+          "Déplacement atypique",
+          "Fuite d’informations d’identification",
+          "Propriétés de connexion inhabituelles",
+          "Adresse IP anonyme"
+        ],
+        "skillLabel": "Microsoft Entra ID Protection"
+      },
+      "SC900-D-039": {
+        "stem": "Quelle fonctionnalité de Defender pour Office 365 avertit quand un courriel prétend provenir du PDG ?",
+        "explanation": "Les stratégies antihameçonnage de Defender pour Office 365 ajoutent la protection contre l’usurpation d’utilisateurs et de domaines. Elles repèrent les expéditeurs qui se font passer pour des personnes ou domaines importants.",
+        "options": [
+          "Protection contre l’usurpation d’identité",
+          "Purge automatique zéro heure",
+          "Protection contre le courrier indésirable sortant",
+          "Pièces jointes fiables"
+        ],
+        "skillLabel": "Microsoft Defender pour Office 365"
+      },
+      "SC900-D-040": {
+        "stem": "Pour chaque affirmation sur les engagements de confidentialité de Microsoft pour son cloud commercial, choisissez Oui si elle est vraie ou Non si elle est fausse.",
+        "explanation": "Les engagements portent sur la maîtrise de vos données, la connaissance de leur emplacement, leur sécurisation au repos et en transit et leur défense. Microsoft ne les exploite pas à des fins publicitaires et n’accorde pas d’accès direct aux gouvernements.",
+        "rows": [
+          "Les clients peuvent consulter, modifier ou supprimer leurs données à tout moment.",
+          "Microsoft exploite les données clients à des fins publicitaires.",
+          "Pour de nombreux services, les clients peuvent choisir le lieu de stockage de leurs données.",
+          "Les gouvernements ont un accès direct aux données des clients."
+        ],
+        "columns": [
+          "Oui",
+          "Non"
+        ],
+        "skillLabel": "Principes de confidentialité"
+      },
+      "SC900-D-041": {
+        "stem": "Dans la gouvernance, la gestion des risques et la conformité (GRC), que signifie la gouvernance ?",
+        "explanation": "La gouvernance réunit les règles, pratiques et processus qui permettent à une organisation de diriger et de contrôler ses activités. Identifier et réduire les menaces relève de la gestion des risques et respecter les lois relève de la conformité.",
+        "options": [
+          "Les règles et processus qui dirigent l’entreprise",
+          "La détection et la réduction des menaces contre elle",
+          "Le chiffrement des données pour en réserver la lecture aux propriétaires",
+          "Le respect des lois et règlements"
+        ],
+        "skillLabel": "GRC"
+      },
+      "SC900-D-042": {
+        "stem": "Une entreprise veut faire appel à l’équipe DDoS Rapid Response pendant une attaque. Quel niveau choisir ?",
+        "explanation": "DDoS IP Protection fournit les mêmes mécanismes essentiels d’atténuation que Network Protection, sans l’assistance de réponse rapide, la protection des coûts ni les remises WAF. Network Protection inclut ces trois avantages.",
+        "options": [
+          "Azure Firewall Standard",
+          "DDoS IP Protection",
+          "DDoS Network Protection",
+          "Protection de l’infrastructure par défaut"
+        ],
+        "skillLabel": "Azure DDoS Protection"
+      },
+      "SC900-D-043": {
+        "stem": "Quel plan Defender pour le cloud émet des alertes de menace en cas d’activité suspecte sur les machines virtuelles ?",
+        "explanation": "Defender pour serveurs protège les charges des machines dans Azure, dans d’autres clouds et sur site. Defender CSPM concerne la posture de sécurité plutôt que la protection contre les menaces.",
+        "options": [
+          "Defender CSPM",
+          "Defender pour Key Vault",
+          "Defender pour serveurs",
+          "Defender pour le stockage"
+        ],
+        "skillLabel": "Protection des charges de travail cloud"
+      },
+      "SC900-D-044": {
+        "stem": "Un responsable des enregistrements doit approuver la suppression des contenus à la fin de leur période de conservation. De quoi s’agit-il ?",
+        "explanation": "La révision avant destruction permet aux réviseurs désignés de confirmer la suppression du contenu en fin de conservation. Une révision d’accès porte sur les titulaires des accès.",
+        "options": [
+          "Explorateur d’activités",
+          "Un conseil de stratégie DLP",
+          "Une révision avant destruction",
+          "Une révision d’accès"
+        ],
+        "skillLabel": "Gestion des enregistrements"
+      },
+      "SC900-D-045": {
+        "stem": "Quelle méthode permet de se connecter sans mot de passe avec une application téléphonique et une correspondance de nombre ?",
+        "explanation": "Microsoft Authenticator permet de se connecter par téléphone sans mot de passe. L’utilisateur fait correspondre un nombre puis confirme par biométrie ou code PIN. Un code SMS ou un jeton OATH accompagne généralement un mot de passe.",
+        "options": [
+          "Un code à usage unique par SMS",
+          "Windows Hello Entreprise",
+          "Un jeton matériel OATH",
+          "La connexion par téléphone avec Authenticator"
+        ],
+        "skillLabel": "Méthodes d’authentification"
+      },
+      "SC900-D-046": {
+        "stem": "De nombreux comptes font chacun l’objet de quelques tentatives avec des mots de passe très courants. Quelle détection ID Protection décrit cette attaque ?",
+        "explanation": "La pulvérisation consiste à essayer quelques mots de passe courants sur de nombreux comptes pour éviter les verrouillages. ID Protection émet la détection quand l’attaquant réussit ainsi à valider le mot de passe d’un utilisateur.",
+        "options": [
+          "Déplacement atypique",
+          "Jeton anormal",
+          "Pulvérisation de mots de passe",
+          "Fuite d’informations d’identification"
+        ],
+        "skillLabel": "Microsoft Entra ID Protection"
+      },
+      "SC900-D-047": {
+        "stem": "Un message livré se révèle ensuite contenir un logiciel malveillant. Quelle fonctionnalité le retire des boîtes aux lettres après livraison ?",
+        "explanation": "La purge automatique zéro heure (ZAP) retire de la boîte de réception les messages déjà livrés qui s’avèrent ensuite malveillants, frauduleux ou indésirables.",
+        "options": [
+          "Filtrage des connexions",
+          "Liens fiables",
+          "Purge automatique zéro heure",
+          "Formation par simulation d’attaque"
+        ],
+        "skillLabel": "Microsoft Defender pour Office 365"
+      },
+      "SC900-D-048": {
+        "stem": "Selon ses engagements de confidentialité, comment Microsoft protège-t-il les données des clients lorsqu’elles circulent entre les centres de données et les utilisateurs ?",
+        "explanation": "Microsoft chiffre les données au repos et en transit. Pour les transferts, il utilise des protocoles standard du secteur comme TLS et IPsec.",
+        "options": [
+          "Par chiffrement, par exemple avec TLS",
+          "Par des étiquettes de rétention",
+          "Par hachage, par exemple avec SHA-256",
+          "Par segmentation réseau uniquement"
+        ],
+        "skillLabel": "Principes de confidentialité"
+      },
+      "SC900-D-049": {
+        "stem": "Quel concept de conformité couvre la collecte, l’utilisation et le partage des données personnelles ainsi que les droits des personnes sur ces données ?",
+        "explanation": "La protection de la vie privée exige un traitement approprié et transparent des données personnelles, en précisant les données recueillies et en respectant les droits des personnes. La résidence porte sur le lieu de stockage et la souveraineté sur les lois applicables.",
+        "options": [
+          "Résidence des données",
+          "Conservation des données",
+          "Souveraineté des données",
+          "Protection de la vie privée"
+        ],
+        "skillLabel": "Notions de conformité"
+      },
+      "SC900-D-050": {
+        "stem": "Que cherche à faire une attaque par déni de service distribué (DDoS) ?",
+        "explanation": "Une attaque DDoS submerge un point de terminaison de trafic pour épuiser ses ressources et empêcher les utilisateurs légitimes d’accéder à l’application.",
+        "options": [
+          "Épuiser les ressources pour rendre le service indisponible",
+          "Voler des mots de passe dans une base",
+          "Lire du trafic chiffré en transit",
+          "Modifier des données sans être repéré"
+        ],
+        "skillLabel": "Azure DDoS Protection"
+      },
+      "SC900-D-051": {
+        "stem": "Quel plan Defender pour le cloud détecte les accès inhabituels au stockage Blob et recherche les logiciels malveillants dans les fichiers chargés ?",
+        "explanation": "Defender pour le stockage protège les comptes de stockage en signalant les accès suspects et en recherchant les logiciels malveillants dans les fichiers chargés.",
+        "options": [
+          "Defender pour le stockage",
+          "Defender pour serveurs",
+          "Defender pour conteneurs",
+          "CSPM de base"
+        ],
+        "skillLabel": "Protection des charges de travail cloud"
+      },
+      "SC900-D-052": {
+        "stem": "Quel est le rôle d’un conseil de stratégie DLP ?",
+        "explanation": "Dans des applications comme Outlook, un conseil avertit l’utilisateur avant ou pendant le partage que son contenu enfreint une stratégie DLP.",
+        "options": [
+          "Chiffrer automatiquement le fichier",
+          "Avertir l’utilisateur lors du partage",
+          "Supprimer le message",
+          "Ajouter une étiquette de rétention"
+        ],
+        "skillLabel": "Prévention de la perte de données"
+      },
+      "SC900-D-053": {
+        "stem": "En authentification moderne, qui émet les jetons de sécurité auxquels les applications se fient après la connexion de l’utilisateur ?",
+        "explanation": "Le fournisseur d’identité, par exemple Microsoft Entra ID, authentifie l’utilisateur et émet des jetons. Les applications se fient à ces jetons sans gérer elles-mêmes les mots de passe.",
+        "options": [
+          "L’appareil de l’utilisateur",
+          "Le fournisseur d’identité",
+          "Le pare-feu réseau",
+          "Le serveur d’applications"
+        ],
+        "skillLabel": "Fournisseurs d’identité"
+      },
+      "SC900-D-054": {
+        "stem": "Quelle méthode sans mot de passe utilise la biométrie ou un code PIN lié à l’appareil Windows de l’utilisateur ?",
+        "explanation": "Windows Hello Entreprise remplace le mot de passe par une authentification forte à deux facteurs liée à l’appareil et déverrouillée par reconnaissance faciale, empreinte digitale ou code PIN.",
+        "options": [
+          "Un passe d’accès temporaire",
+          "Un jeton matériel OATH",
+          "La vérification par appel vocal",
+          "Windows Hello Entreprise"
+        ],
+        "skillLabel": "Méthodes d’authentification"
+      },
+      "SC900-D-055": {
+        "stem": "Une entreprise permet la lecture des courriels dans un navigateur sur les appareils non gérés mais bloque les téléchargements. Quelle composante de l’accès conditionnel le permet ?",
+        "explanation": "Les contrôles de session limitent les actions dans l’application après autorisation, par exemple via des restrictions imposées par l’application ou le contrôle d’application par accès conditionnel. Les contrôles d’octroi déterminent si l’accès est accordé.",
+        "options": [
+          "Stratégies de risque utilisateur",
+          "Contrôles de session",
+          "Contrôles d’octroi",
+          "Emplacements nommés"
+        ],
+        "skillLabel": "Accès conditionnel"
+      },
+      "SC900-D-056": {
+        "stem": "Une entreprise veut envoyer de faux courriels d’hameçonnage réalistes pour former son personnel. Que choisir ?",
+        "explanation": "La formation par simulation d’attaque de Defender pour Office 365 plan 2 organise des simulations d’hameçonnage sans danger et affecte une formation aux utilisateurs qui se font piéger.",
+        "options": [
+          "Protection contre l’usurpation d’identité",
+          "Liens fiables",
+          "Formation par simulation d’attaque",
+          "Explorateur de menaces"
+        ],
+        "skillLabel": "Microsoft Defender pour Office 365"
+      },
+      "SC900-D-057": {
+        "stem": "La gestion des risques internes s’appuie sur des modèles de stratégie intégrés. Lequel en fait partie ?",
+        "explanation": "Le vol de données par les utilisateurs sur le départ est un modèle de risque interne. Les textes inappropriés relèvent de la conformité des communications, la conservation pour litige d’eDiscovery et les mots de passe divulgués de la détection des fuites d’identifiants dans ID Protection.",
+        "options": [
+          "Vol de données par des utilisateurs sur le départ",
+          "Mots de passe trouvés dans des fuites connues",
+          "Textes inappropriés dans des conversations Teams",
+          "Boîtes aux lettres conservées pour un litige"
+        ],
+        "skillLabel": "Gestion des risques internes"
+      },
+      "SC900-D-058": {
+        "stem": "Sur quel service Azure peut-on déployer Azure Web Application Firewall ?",
+        "explanation": "Azure WAF fonctionne sur Azure Application Gateway et Azure Front Door pour inspecter les requêtes HTTP et HTTPS destinées aux applications web.",
+        "options": [
+          "Azure Key Vault",
+          "Azure DNS",
+          "Azure Bastion",
+          "Azure Application Gateway"
+        ],
+        "skillLabel": "Azure Web Application Firewall"
+      },
+      "SC900-D-059": {
+        "stem": "Une entreprise veut suivre sa posture au regard de PCI DSS et ISO 27001 dans Defender pour le cloud. Quel plan inclut les évaluations de conformité réglementaire ?",
+        "explanation": "Les évaluations de conformité selon des normes autres que le référentiel par défaut relèvent de Defender CSPM. Le CSPM de base fournit le benchmark de sécurité cloud Microsoft et le score de sécurité.",
+        "options": [
+          "Defender CSPM",
+          "Defender pour serveurs",
+          "CSPM de base",
+          "Defender pour le stockage"
+        ],
+        "skillLabel": "Gestion de la posture de sécurité cloud"
+      },
+      "SC900-D-060": {
+        "stem": "Un utilisateur remplace l’étiquette Hautement confidentiel d’un document par Général. La stratégie exige d’abord un motif. De quel réglage s’agit-il ?",
+        "explanation": "Les stratégies peuvent imposer une justification enregistrée avant de retirer une étiquette ou de la remplacer par une étiquette de niveau inférieur. L’étiquetage obligatoire impose une étiquette au contenu qui en est dépourvu.",
+        "options": [
+          "Étiquetage par défaut",
+          "Étiquetage automatique",
+          "Justification d’un déclassement",
+          "Étiquetage obligatoire"
+        ],
+        "skillLabel": "Étiquettes de confidentialité"
+      },
+      "SC900-D-061": {
+        "stem": "Le domaine A fait confiance au domaine B par fédération. Qu’en déduire sur la confiance de B envers A ?",
+        "explanation": "La confiance fédérée n’est pas forcément bidirectionnelle. Pour que B fasse confiance à A, une relation de confiance distincte est nécessaire.",
+        "options": [
+          "Elle est automatique",
+          "Elle est nécessaire à la connexion",
+          "Elle commence après la première connexion",
+          "Rien, elle n’est pas implicite"
+        ],
+        "skillLabel": "Fédération"
+      },
+      "SC900-D-062": {
+        "stem": "Pour chaque affirmation sur Microsoft Entra Password Protection, choisissez Oui si elle est vraie ou Non si elle est fausse.",
+        "explanation": "L’application automatique de la liste globale ne peut pas être désactivée. Les listes personnalisées sont limitées à 1 000 termes de base. Avant vérification, chaque nouveau mot de passe est normalisé en convertissant les majuscules en minuscules et en annulant les substitutions courantes. La vérification a lieu uniquement au changement ou à la réinitialisation du mot de passe.",
+        "rows": [
+          "La liste globale de mots de passe interdits s’applique toujours.",
+          "Une liste personnalisée peut contenir jusqu’à 100 000 termes.",
+          "Les majuscules sont converties en minuscules avant la vérification.",
+          "Les listes sont vérifiées lors de la connexion."
+        ],
+        "columns": [
+          "Oui",
+          "Non"
+        ],
+        "skillLabel": "Protection des mots de passe"
+      },
+      "SC900-D-063": {
+        "stem": "Un administrateur définit une seule fois les plages d’IP des bureaux pour les réutiliser dans plusieurs stratégies d’accès conditionnel. De quoi s’agit-il ?",
+        "explanation": "Les emplacements nommés définissent des plages IP approuvées ou des pays à inclure ou exclure des stratégies d’accès conditionnel. Un groupe de sécurité réseau filtre le trafic Azure sans gérer les stratégies de connexion.",
+        "options": [
+          "Une règle Azure Firewall",
+          "Une unité administrative",
+          "Un groupe de sécurité réseau",
+          "Un emplacement nommé"
+        ],
+        "skillLabel": "Accès conditionnel"
+      },
+      "SC900-D-064": {
+        "stem": "Quelle attaque Microsoft Defender pour Identity est-il conçu pour détecter ?",
+        "explanation": "Defender pour Identity surveille Active Directory local pour détecter la reconnaissance, l’utilisation d’identifiants compromis comme lors d’une attaque pass-the-hash, les déplacements latéraux et la prise de contrôle du domaine.",
+        "options": [
+          "Logiciel malveillant dissimulé dans un fichier SharePoint",
+          "Applications cloud non autorisées",
+          "Attaque pass-the-hash sur Active Directory local",
+          "Lien malveillant dans un courriel"
+        ],
+        "skillLabel": "Microsoft Defender pour Identity"
+      },
+      "SC900-D-065": {
+        "stem": "Comment la gestion des risques internes peut-elle connaître la date de démission d’un employé ?",
+        "explanation": "Un connecteur RH importe les données du personnel comme les dates de démission et de fin de contrat. Elles peuvent déclencher des stratégies comme celle du vol de données par des utilisateurs sur le départ.",
+        "options": [
+          "Par un connecteur de données RH",
+          "Par une stratégie Liens fiables",
+          "Par un playbook Sentinel",
+          "Une étiquette de confidentialité"
+        ],
+        "skillLabel": "Gestion des risques internes"
+      },
+      "SC900-D-066": {
+        "stem": "Que propose Azure Firewall en plus d’un groupe de sécurité réseau ?",
+        "explanation": "Un groupe de sécurité réseau filtre par IP, port et protocole sur chaque sous-réseau ou interface. Azure Firewall ajoute un contrôle centralisé sur plusieurs réseaux, des règles applicatives par nom de domaine complet et du renseignement sur les menaces.",
+        "options": [
+          "Filtrage centralisé par nom de domaine",
+          "Règles associées à un sous-réseau",
+          "Filtrage par IP source et destination",
+          "Règles d’autorisation et de refus par port"
+        ],
+        "skillLabel": "Azure Firewall"
+      },
+      "SC900-D-067": {
+        "stem": "Qu’est-ce que la gestion de la posture de sécurité cloud (CSPM) ?",
+        "explanation": "Le CSPM évalue en continu les ressources cloud selon les normes de sécurité et recommande des corrections pour réduire les erreurs de configuration et les risques. Le blocage du trafic revient au pare-feu.",
+        "options": [
+          "L’évaluation continue des risques de configuration du cloud",
+          "Le suivi des dépenses cloud par équipe",
+          "Le chiffrement des données du stockage cloud",
+          "Le blocage en temps réel du trafic malveillant"
+        ],
+        "skillLabel": "Gestion de la posture de sécurité cloud"
+      },
+      "SC900-D-068": {
+        "stem": "Quel marquage une étiquette de confidentialité peut-elle ajouter à un document ?",
+        "explanation": "Les marquages comprennent les en-têtes, pieds de page et filigranes. La période de conservation provient d’une étiquette de rétention et non de confidentialité.",
+        "options": [
+          "Un conseil de stratégie DLP",
+          "Une période de conservation",
+          "Une révision avant destruction",
+          "Un filigrane"
+        ],
+        "skillLabel": "Étiquettes de confidentialité"
+      },
+      "SC900-D-069": {
+        "stem": "Associez chaque activité au concept d’identité qu’elle illustre.",
+        "explanation": "L’authentification prouve l’identité par mot de passe, invite ou empreinte. L’autorisation détermine ce que cette identité peut faire. L’audit consigne qui a fait quoi et quand.",
+        "rows": [
+          "Un utilisateur saisit son mot de passe puis approuve une invite sur son téléphone",
+          "Une application vérifie si un utilisateur peut approuver des factures",
+          "Un journal indique qui a modifié une règle de pare-feu",
+          "Une utilisatrice prouve son identité par empreinte digitale"
+        ],
+        "columns": [
+          "Authentification",
+          "Autorisation",
+          "Audit"
+        ],
+        "skillLabel": "Notions d’identité"
+      },
+      "SC900-D-070": {
+        "stem": "Une petite entreprise utilise Microsoft Entra ID Free et veut une protection MFA de base pour tous avec un seul réglage. Que doit-elle activer ?",
+        "explanation": "Les paramètres de sécurité par défaut sont gratuits et activent des protections prédéfinies comme l’inscription de tous les utilisateurs à la MFA. L’accès conditionnel et les autres fonctionnalités exigent des licences Microsoft Entra ID payantes.",
+        "options": [
+          "Les stratégies d’accès conditionnel",
+          "Les paramètres de sécurité par défaut",
+          "Les stratégies de risque ID Protection",
+          "Privileged Identity Management"
+        ],
+        "skillLabel": "Authentification multifacteur"
+      },
+      "SC900-D-071": {
+        "stem": "Quel risque réduit l’accès juste-à-temps de PIM ?",
+        "explanation": "Avec l’accès juste-à-temps, les droits d’administration n’existent que pendant leur activation. Un compte compromis n’offre donc pas de privilèges permanents à détourner.",
+        "options": [
+          "Des appareils sans mises à jour de sécurité",
+          "Des droits d’administration permanents exploitables par un intrus",
+          "Un excès de comptes invités dans le locataire",
+          "L’oubli des mots de passe"
+        ],
+        "skillLabel": "Privileged Identity Management"
+      },
+      "SC900-D-072": {
+        "stem": "Quelle fonctionnalité de Defender pour point de terminaison assure la protection antivirus et antimalware ?",
+        "explanation": "La protection nouvelle génération bloque les logiciels malveillants grâce à l’apprentissage automatique et à la protection cloud. L’EDR détecte et examine les attaques qui franchissent cette couche.",
+        "options": [
+          "Détection et réponse sur les points de terminaison",
+          "Gestion des vulnérabilités",
+          "Réduction de la surface d’attaque",
+          "Protection nouvelle génération"
+        ],
+        "skillLabel": "Microsoft Defender pour point de terminaison"
+      },
+      "SC900-D-073": {
+        "stem": "Des enquêteurs veulent baliser, filtrer et analyser des éléments recueillis, notamment pour repérer les quasi-doublons. Quelle fonctionnalité eDiscovery faut-il ?",
+        "explanation": "Les jeux de révision font partie des fonctionnalités Premium d’eDiscovery. Ils conservent une copie statique des éléments collectés pour les baliser, les filtrer et les analyser, par exemple en détectant les quasi-doublons ou en regroupant les courriels par fil.",
+        "options": [
+          "Statistiques de recherche de contenu",
+          "Conservations sur les boîtes aux lettres",
+          "Exportation du journal d’audit",
+          "Jeux de révision eDiscovery Premium"
+        ],
+        "skillLabel": "eDiscovery"
+      },
+      "SC900-D-074": {
+        "stem": "Par défaut, les ressources de deux réseaux virtuels Azure distincts peuvent-elles communiquer ?",
+        "explanation": "Chaque réseau virtuel est isolé des autres par défaut. Pour les relier, il faut par exemple configurer un appairage de réseaux virtuels ou une passerelle VPN.",
+        "options": [
+          "Oui, si elles se trouvent dans la même région Azure",
+          "Non, il faut d’abord relier les réseaux",
+          "Non, même avec un appairage",
+          "Oui, tous les réseaux virtuels sont reliés"
+        ],
+        "skillLabel": "Segmentation réseau"
+      },
+      "SC900-D-075": {
+        "stem": "Pour chaque affirmation sur Microsoft Sentinel, choisissez Oui si elle est vraie ou Non si elle est fausse.",
+        "explanation": "Sentinel est un SIEM et SOAR natif du cloud qui recueille les données de sources Microsoft et tierces sur plusieurs clouds et sur site. Les règles d’automatisation peuvent trier les incidents et déclencher des playbooks.",
+        "rows": [
+          "Sentinel a besoin de serveurs locaux pour stocker ses journaux.",
+          "Sentinel peut ingérer des données de sources autres que Microsoft.",
+          "Sentinel stocke ses journaux dans Azure Key Vault.",
+          "Les règles d’automatisation peuvent lancer des playbooks sur les incidents."
+        ],
+        "columns": [
+          "Oui",
+          "Non"
+        ],
+        "skillLabel": "Microsoft Sentinel"
+      },
+      "SC900-D-076": {
+        "stem": "Une entreprise veut reconnaître des CV qui ne suivent aucun motif fixe comme un format numérique. Quelle méthode convient ?",
+        "explanation": "Les classifieurs entraînables apprennent à reconnaître des contenus comme les CV ou les contrats à partir d’exemples. Les types d’informations sensibles et la correspondance exacte recherchent des motifs ou des valeurs précis.",
+        "options": [
+          "La correspondance exacte des données",
+          "Un type d’information fondé sur une expression régulière",
+          "Une liste personnalisée de mots interdits",
+          "Un classifieur entraînable"
+        ],
+        "skillLabel": "Classification des données"
+      },
+      "SC900-D-077": {
+        "stem": "Pourquoi décrit-on aujourd’hui l’identité comme le principal périmètre de sécurité ?",
+        "explanation": "Les utilisateurs, applications et données dépassent désormais les limites du réseau d’entreprise. La frontière du réseau ne détermine donc plus à qui se fier. L’identité qui se connecte est devenue le point de contrôle.",
+        "options": [
+          "Les mots de passe ont remplacé tous les autres facteurs",
+          "Chaque application cloud gère son propre annuaire",
+          "Les pare-feu ne peuvent plus filtrer le trafic cloud",
+          "On travaille de partout et sur tout type d’appareil"
+        ],
+        "skillLabel": "L’identité comme périmètre de sécurité"
+      },
+      "SC900-D-078": {
+        "stem": "Un utilisateur se connecte par mot de passe puis par un code fourni par un jeton matériel. Quel facteur apporte le jeton ?",
+        "explanation": "Le jeton est un objet physique détenu par l’utilisateur et relève donc de la possession. Le mot de passe relève du savoir.",
+        "options": [
+          "L’endroit où vous êtes",
+          "Ce que vous possédez",
+          "Ce que vous êtes",
+          "Ce que vous savez"
+        ],
+        "skillLabel": "Authentification multifacteur"
+      },
+      "SC900-D-079": {
+        "stem": "Quelle fonctionnalité Microsoft Entra veille à ce que les bonnes personnes aient les droits appropriés sur les bonnes ressources pendant la seule durée nécessaire ?",
+        "explanation": "Microsoft Entra ID Governance couvre le cycle de vie des identités et des accès ainsi que les accès privilégiés par la gestion des droits, les révisions d’accès, les workflows de cycle de vie et PIM. ID Protection détecte les connexions et les utilisateurs à risque.",
+        "options": [
+          "Microsoft Entra ID Governance",
+          "Microsoft Defender pour Identity",
+          "Gestionnaire de conformité Microsoft Purview",
+          "Microsoft Entra ID Protection"
+        ],
+        "skillLabel": "Microsoft Entra ID Governance"
+      },
+      "SC900-D-080": {
+        "stem": "Quelle fonctionnalité de Gestion des vulnérabilités Defender répertorie les applications installées sur les appareils gérés ?",
+        "explanation": "L’inventaire logiciel présente les logiciels détectés sur les appareils avec leurs vulnérabilités connues pour hiérarchiser les correctifs. Cloud Discovery identifie les applications cloud dans les journaux réseau.",
+        "options": [
+          "Cloud Discovery",
+          "Analyse des menaces",
+          "Score de sécurité",
+          "Inventaire logiciel"
+        ],
+        "skillLabel": "Gestion des vulnérabilités Microsoft Defender"
+      },
+      "SC900-D-081": {
+        "stem": "Qu’est-ce qu’eDiscovery ?",
+        "explanation": "La découverte électronique repère et fournit les informations stockées sous forme électronique pouvant servir de preuves lors d’enquêtes ou d’affaires juridiques.",
+        "options": [
+          "Rechercher des failles logicielles sur les appareils gérés",
+          "Découvrir les applications utilisées par le personnel",
+          "Classer les fichiers selon leur sensibilité",
+          "Rechercher des contenus électroniques pour des affaires juridiques"
+        ],
+        "skillLabel": "eDiscovery"
+      },
+      "SC900-D-082": {
+        "stem": "Pour chaque affirmation sur Azure Key Vault, choisissez Oui si elle est vraie ou Non si elle est fausse.",
+        "explanation": "Key Vault stocke les secrets, clés et certificats, contrôle leur utilisation et les fournit aux applications autorisées selon les besoins. Les groupes de sécurité réseau et Azure Firewall assurent le filtrage du trafic.",
+        "rows": [
+          "Key Vault peut stocker des secrets comme des mots de passe.",
+          "Azure RBAC permet de contrôler l’accès à Key Vault.",
+          "Key Vault stocke les images disque des machines virtuelles.",
+          "Key Vault filtre le trafic réseau à destination des machines virtuelles."
+        ],
+        "columns": [
+          "Oui",
+          "Non"
+        ],
+        "skillLabel": "Azure Key Vault"
+      },
+      "SC900-D-083": {
+        "stem": "Dans Microsoft Sentinel, quel élément regroupe les alertes liées pour qu’un analyste puisse enquêter ?",
+        "explanation": "Les alertes concernant une même attaque sont regroupées dans un incident. Les analystes affectent, examinent et clôturent cet incident.",
+        "options": [
+          "Un classeur",
+          "Une liste de surveillance",
+          "Un connecteur de données",
+          "Un incident"
+        ],
+        "skillLabel": "Microsoft Sentinel"
+      },
+      "SC900-D-084": {
+        "stem": "Une stratégie DLP doit empêcher la copie des fichiers sensibles sur des clés USB. Quel emplacement doit-elle inclure ?",
+        "explanation": "La DLP des points de terminaison étend les stratégies aux appareils Windows et macOS pour y auditer ou bloquer des actions comme la copie vers des supports amovibles.",
+        "options": [
+          "Courriels Exchange",
+          "Appareils (DLP des points de terminaison)",
+          "Sites SharePoint",
+          "Conversations Teams"
+        ],
+        "skillLabel": "Prévention de la perte de données"
+      },
+      "SC900-D-085": {
+        "stem": "Quel service d’identité les organisations exécutent-elles traditionnellement sur leurs propres contrôleurs de domaine ?",
+        "explanation": "Les services de domaine Active Directory (AD DS) fonctionnent sur les contrôleurs de domaine locaux. Microsoft Entra ID est le service d’identité cloud de Microsoft.",
+        "options": [
+          "Microsoft Entra Domain Services",
+          "Microsoft Entra ID",
+          "Services de domaine Active Directory",
+          "Azure Key Vault"
+        ],
+        "skillLabel": "Services d’annuaire"
+      },
+      "SC900-D-086": {
+        "stem": "La synchronisation du hachage de mot de passe est active. Une utilisatrice réinitialise son mot de passe dans le cloud. Quelle fonctionnalité transmet le nouveau mot de passe à Active Directory local ?",
+        "explanation": "La réécriture transmet à l’annuaire local les changements de mot de passe effectués dans Microsoft Entra ID pour garder les deux mots de passe identiques. L’authentification directe valide seulement les mots de passe à la connexion.",
+        "options": [
+          "La liste globale des mots de passe interdits",
+          "L’authentification directe",
+          "La réécriture du mot de passe",
+          "L’authentification unique transparente"
+        ],
+        "skillLabel": "Gestion des mots de passe"
+      },
+      "SC900-D-087": {
+        "stem": "ID Protection signale une fuite d’identifiants pour un compte cloud. Quelle action corrige ce risque utilisateur ?",
+        "explanation": "La fuite signifie que des attaquants connaissent le mot de passe actuel. Il faut donc le réinitialiser de façon sécurisée. Changer d’appareil ou de groupe laisse le mot de passe exposé en place.",
+        "options": [
+          "Réinitialiser le mot de passe de façon sécurisée",
+          "Se connecter depuis un nouvel appareil",
+          "Supprimer les méthodes MFA de l’utilisateur",
+          "Ajouter l’utilisateur à un nouveau groupe"
+        ],
+        "skillLabel": "Microsoft Entra ID Protection"
+      },
+      "SC900-D-088": {
+        "stem": "Pour chaque affirmation sur Microsoft Defender for Cloud Apps, choisissez Oui si elle est vraie ou Non si elle est fausse.",
+        "explanation": "Defender for Cloud Apps est un CASB qui découvre les applications cloud Microsoft et tierces utilisées et donne de la visibilité sur les applications autorisées. Il contrôle les sessions via le contrôle d’application par accès conditionnel, qui complète l’accès conditionnel. Les contrôleurs de domaine locaux relèvent de Defender pour Identity.",
+        "rows": [
+          "C’est un courtier de sécurité d’accès au cloud (CASB).",
+          "Il peut détecter les usages informatiques non autorisés dans les journaux de pare-feu.",
+          "Il remplace l’accès conditionnel pour contrôler les connexions.",
+          "Il protège les contrôleurs de domaine locaux."
+        ],
+        "columns": [
+          "Oui",
+          "Non"
+        ],
+        "skillLabel": "Microsoft Defender for Cloud Apps"
+      },
+      "SC900-D-089": {
+        "stem": "Un administrateur doit déterminer qui a supprimé un fichier SharePoint le mois dernier. Où chercher ?",
+        "explanation": "Le journal d’audit unifié consigne des milliers d’activités des utilisateurs et administrateurs dans les services Microsoft, dont les suppressions de fichiers. Il est consultable dans le portail Purview.",
+        "options": [
+          "Le portail Service Trust",
+          "Explorateur de contenu",
+          "Le Gestionnaire de conformité",
+          "Le journal d’audit unifié"
+        ],
+        "skillLabel": "Audit"
+      },
+      "SC900-D-090": {
+        "stem": "Une règle de pare-feu autorise les serveurs d’un sous-réseau à joindre uniquement *.contoso.com en HTTPS. De quel type de règle Azure Firewall s’agit-il ?",
+        "explanation": "Les règles d’application filtrent le trafic sortant par nom de domaine complet et acceptent les caractères génériques. Les règles réseau filtrent par IP, port et protocole. Les règles DNAT traduisent les adresses de destination du trafic entrant.",
+        "options": [
+          "Une règle DNAT",
+          "Une règle réseau",
+          "Une règle d’application",
+          "Une règle de sécurité NSG"
+        ],
+        "skillLabel": "Azure Firewall"
+      },
+      "SC900-D-091": {
+        "stem": "Quelle fonctionnalité de Defender pour le cloud peut lancer automatiquement une application logique à l’apparition d’une recommandation ou alerte ?",
+        "explanation": "L’automatisation des workflows déclenche des applications logiques en cas de recommandation, d’alerte ou de changement de conformité réglementaire. Elle est disponible dans le CSPM de base.",
+        "options": [
+          "Automatisation des workflows",
+          "Explorateur de sécurité cloud",
+          "Analyse des chemins d’attaque",
+          "Score de sécurité"
+        ],
+        "skillLabel": "Microsoft Defender pour le cloud"
+      },
+      "SC900-D-092": {
+        "stem": "Pour chaque affirmation sur la rétention dans Microsoft Purview, choisissez Oui si elle est vraie ou Non si elle est fausse.",
+        "explanation": "Les réglages permettent de conserver seulement, de supprimer seulement ou de conserver puis supprimer. Une stratégie de rétention couvre des emplacements entiers. Une étiquette s’applique aux éléments individuels manuellement ou par stratégie automatique. Un élément supprimé encore sous rétention reste dans un lieu sécurisé jusqu’à la fin du délai.",
+        "rows": [
+          "Les paramètres peuvent conserver, supprimer ou conserver puis supprimer le contenu.",
+          "Une étiquette de rétention s’applique à tout un emplacement à la fois.",
+          "Un élément supprimé encore sous rétention disparaît immédiatement et définitivement.",
+          "Une stratégie peut appliquer automatiquement des étiquettes de rétention."
+        ],
+        "columns": [
+          "Oui",
+          "Non"
+        ],
+        "skillLabel": "Rétention"
+      },
+      "SC900-D-093": {
+        "stem": "Un site de téléchargement publie une empreinte de hachage à côté de chaque fichier. Que peut vérifier l’utilisateur avec cette empreinte ?",
+        "explanation": "Si l’empreinte du fichier téléchargé correspond à celle publiée, le fichier correspond à l’original. Cela n’indique ni l’auteur du fichier ni si l’original était sûr.",
+        "options": [
+          "Que le fichier est exempt de virus",
+          "Que le fichier n’a pas été modifié",
+          "Qui a écrit le fichier",
+          "Que le fichier est chiffré"
+        ],
+        "skillLabel": "Hachage"
+      },
+      "SC900-D-094": {
+        "stem": "Quelle méthode permet de se connecter à Microsoft Entra ID avec un certificat X.509 sur carte à puce ?",
+        "explanation": "L’authentification par certificat permet de se connecter directement à Microsoft Entra ID avec un certificat X.509, par exemple sur une carte à puce.",
+        "options": [
+          "Windows Hello Entreprise",
+          "Jetons logiciels OATH",
+          "Un passe d’accès temporaire",
+          "Authentification par certificat"
+        ],
+        "skillLabel": "Méthodes d’authentification"
+      },
+      "SC900-D-095": {
+        "stem": "Un utilisateur doit gérer les machines virtuelles d’un abonnement Azure. Quel type de rôle faut-il lui affecter ?",
+        "explanation": "Azure RBAC contrôle les actions sur les ressources Azure comme les machines virtuelles dans une étendue donnée, par exemple un abonnement. Les rôles Microsoft Entra gèrent les objets d’annuaire comme les utilisateurs et applications.",
+        "options": [
+          "Un groupe de rôles Microsoft Purview",
+          "Un rôle Azure RBAC",
+          "Une stratégie d’accès conditionnel",
+          "Un rôle Microsoft Entra"
+        ],
+        "skillLabel": "Contrôle d’accès en fonction du rôle"
+      },
+      "SC900-D-096": {
+        "stem": "Quels rapports du portail Defender, rédigés par des chercheurs en sécurité de Microsoft, indiquent aussi si une nouvelle menace touche votre organisation ?",
+        "explanation": "Les rapports d’analyse des menaces décrivent les menaces, les acteurs et leurs techniques. Ils intègrent les données de votre environnement pour indiquer si vous êtes touché et si les protections sont en place.",
+        "options": [
+          "Recherches dans le journal d’audit",
+          "Évaluations du Gestionnaire de conformité",
+          "Rapports d’analyse des menaces",
+          "Recommandations du score de sécurité"
+        ],
+        "skillLabel": "Microsoft Threat Intelligence"
+      },
+      "SC900-D-097": {
+        "stem": "Une entreprise doit conserver les enregistrements d’audit de certains utilisateurs pendant dix ans. Que lui faut-il en plus d’Audit (Premium) ?",
+        "explanation": "La conservation sur dix ans exige une licence complémentaire 10-Year Audit Log Retention par utilisateur avec une stratégie de rétention adaptée aux journaux d’audit. Elle n’est pas rétroactive.",
+        "options": [
+          "Une étiquette de rétention sur chaque boîte aux lettres",
+          "Une licence Defender XDR",
+          "Une conservation eDiscovery du journal d’audit",
+          "Une licence complémentaire de rétention de dix ans"
+        ],
+        "skillLabel": "Audit"
+      },
+      "SC900-D-098": {
+        "stem": "Le trafic Internet entrant vers l’IP publique d’un pare-feu doit subir une traduction d’adresse et être transmis à un serveur privé. Quelle règle Azure Firewall le permet ?",
+        "explanation": "Les règles de traduction d’adresse réseau de destination (DNAT) filtrent le trafic entrant sur l’IP publique du pare-feu et traduisent sa destination en adresse privée.",
+        "options": [
+          "Une règle d’application",
+          "Une règle DNAT",
+          "Une règle WAF personnalisée",
+          "Une règle réseau"
+        ],
+        "skillLabel": "Azure Firewall"
+      },
+      "SC900-D-099": {
+        "stem": "Une équipe veut rechercher toutes les machines virtuelles exposées à Internet ayant des vulnérabilités de gravité élevée. Quel outil Defender CSPM convient ?",
+        "explanation": "L’Explorateur de sécurité cloud de Defender CSPM permet de rechercher des risques par des requêtes sur graphe combinant exposition, vulnérabilités et autres données de contexte.",
+        "options": [
+          "Automatisation des workflows",
+          "Explorateur de sécurité cloud",
+          "Score de sécurité",
+          "Benchmark de sécurité cloud Microsoft"
+        ],
+        "skillLabel": "Gestion de la posture de sécurité cloud"
+      },
+      "SC900-D-100": {
+        "stem": "Quel outil de gestion des enregistrements centralise la création et la gestion des étiquettes de rétention et de leurs propriétés ?",
+        "explanation": "Dans la gestion des enregistrements, le plan de classement permet de créer, d’importer et de gérer en bloc les étiquettes de rétention avec leurs propriétés descriptives.",
+        "options": [
+          "Explorateur de contenu",
+          "Score de conformité",
+          "Explorateur d’activités",
+          "Plan de classement"
+        ],
+        "skillLabel": "Gestion des enregistrements"
+      },
+      "SC900-D-101": {
+        "stem": "Une entreprise utilise TLS sur son site web pour empêcher la lecture des données pendant leur transfert sur Internet. De quel chiffrement s’agit-il ?",
+        "explanation": "Protéger les données pendant leur circulation sur un réseau, par exemple avec TLS, relève du chiffrement en transit. Le chiffrement au repos protège les données stockées sur disque et dans les bases de données.",
+        "options": [
+          "Hachage",
+          "Chiffrement au repos",
+          "Chiffrement en cours d’utilisation",
+          "Chiffrement en transit"
+        ],
+        "skillLabel": "Chiffrement"
+      }
+    },
+    "stimuli": {}
+  },
+  "copy": {
+    "name": "Examen blanc SC-900 · Sécurité, conformité et identité",
+    "shortName": "SC-900",
+    "fullName": "Examen Microsoft SC-900 · Sécurité, conformité et identité",
+    "tagline": "50 questions en 45 minutes avec des séries oui/non, des associations et des questions à plusieurs réponses.",
+    "domainLabels": {
+      "sc900Concepts": "Principes de sécurité, conformité et identité",
+      "sc900Identity": "Identités et authentification Entra ID",
+      "sc900Access": "Accès, gouvernance et protection Entra",
+      "sc900Infra": "Sécurité de l’infrastructure Azure",
+      "sc900CloudSec": "Defender pour le cloud et Sentinel",
+      "sc900Xdr": "Microsoft Defender XDR",
+      "sc900Compliance": "Conformité, eDiscovery et audit",
+      "sc900InfoProt": "Protection des informations"
+    },
+    "goalNotes": {
+      "70": "Proche du seuil de réussite estimé",
+      "75": "Petite marge de sécurité",
+      "80": "Bonne marge de sécurité visée",
+      "85": "Bon niveau pour réserver l'examen",
+      "90": "Excellent niveau"
+    },
+    "testLength": "45 min",
+    "copy": {
+      "heroSubs": [
+        "Travaillez chaque compétence puis passez un examen complet.",
+        "Maîtrisez d'abord chaque série d'exercices.",
+        "Passez l'examen blanc 1 pour connaître votre score.",
+        "Atteignez votre objectif aux deux examens blancs.",
+        "Objectif atteint. Réservez votre examen SC-900."
+      ],
+      "sourceLine": "Pondération fondée sur le guide SC-900 de Microsoft Learn (compétences évaluées au 21 octobre 2026). Tigertest est indépendant de Microsoft.",
+      "scoreNote": "Votre résultat est le pourcentage de bonnes réponses. Microsoft utilise un score sur une échelle de 1 à 1 000. Il faut obtenir 700, ce qui ne correspond pas à un pourcentage fixe. Visez 80 % ici."
+    },
+    "compositeName": "Pourcentage de bonnes réponses",
+    "sections": [
+      {
+        "name": "Sécurité, conformité et identité",
+        "shortName": "SC-900",
+        "directions": "Vous avez 45 minutes pour répondre à 50 questions sur les quatre domaines du SC-900. Certaines questions proposent des séries oui/non ou des associations. Pour les réponses multiples, le nombre de choix est précisé. Vous pouvez marquer une question et y revenir."
+      }
+    ],
+    "drills": [
+      {
+        "name": "Principes de sécurité, conformité et identité",
+        "blurb": "Zero Trust, défense en profondeur, chiffrement et responsabilité partagée."
+      },
+      {
+        "name": "Identités et authentification Entra ID",
+        "blurb": "Types d’identités, identités hybrides, MFA et protection des mots de passe."
+      },
+      {
+        "name": "Accès, gouvernance et protection Entra",
+        "blurb": "Accès conditionnel, rôles, révisions, PIM et détection des risques."
+      },
+      {
+        "name": "Sécurité de l’infrastructure Azure",
+        "blurb": "DDoS, pare-feu, segmentation réseau, Bastion et Key Vault."
+      },
+      {
+        "name": "Defender pour le cloud et Sentinel",
+        "blurb": "Posture de sécurité, protection des charges de travail, SIEM et SOAR."
+      },
+      {
+        "name": "Microsoft Defender XDR",
+        "blurb": "Protection des appareils, des identités, des courriels et des applications cloud."
+      },
+      {
+        "name": "Conformité, eDiscovery et audit",
+        "blurb": "Portail Service Trust, confidentialité, score de conformité et risques internes."
+      },
+      {
+        "name": "Protection des informations",
+        "blurb": "Classification, explorateurs de contenu et d’activités, étiquettes, DLP et rétention."
+      }
+    ],
+    "tests": [
+      {
+        "name": "Examen blanc 1"
+      },
+      {
+        "name": "Examen blanc 2"
+      }
+    ],
+    "benefits": [
+      "Examen blanc SC-900 nº 2, dont les questions restent réservées à cet examen",
+      "Exercices · Defender pour le cloud et Sentinel",
+      "Exercices · Microsoft Defender XDR",
+      "Exercices · Conformité, eDiscovery et audit",
+      "Exercices · Protection des informations",
+      "Séries et tests suivants de tous les autres examens Tigertest",
+      "Paiement unique, sans abonnement"
+    ]
+  }
+}

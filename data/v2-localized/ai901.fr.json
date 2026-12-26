@@ -1,0 +1,2433 @@
+{
+  "overlay": {
+    "questions": {
+      "AI901-T1-001": {
+        "stem": "Associez chaque scénario au type de traitement d’IA correspondant.",
+        "explanation": "Analyser les images d’une caméra relève de la vision par ordinateur. Dégager les thèmes des avis écrits relève de l’analyse de texte. Sous-titrer la parole en direct utilise la reconnaissance vocale. Un assistant qui planifie des étapes et agit avec des outils relève de l’IA agentique.",
+        "rows": [
+          "Compter les voitures dans le flux vidéo d’un parking",
+          "Réserver une salle de réunion après consultation de plusieurs calendriers",
+          "Sous-titrer un webinaire en direct à mesure que les intervenants parlent",
+          "Repérer les principaux motifs de plainte dans des milliers d’avis écrits"
+        ],
+        "columns": [
+          "Traitement de la parole",
+          "Vision par ordinateur",
+          "Analyse de texte",
+          "IA agentique"
+        ],
+        "skillLabel": "Charges de travail d’IA"
+      },
+      "AI901-T1-002": {
+        "stem": "Dans une application de conversation, où placer la règle permanente « Réponds uniquement aux questions sur nos produits » ?",
+        "explanation": "Les consignes qui doivent guider chaque réponse se placent dans le message système. Les messages utilisateur contiennent les demandes de la personne à chaque tour.",
+        "options": [
+          "Dans le réglage du nombre maximal de jetons en sortie",
+          "Dans le nom du déploiement",
+          "Dans chaque message utilisateur",
+          "Dans le message système"
+        ],
+        "skillLabel": "Prompts système et utilisateur"
+      },
+      "AI901-T1-003": {
+        "stem": "Quel est le mécanisme fondamental d’un grand modèle de langage lorsqu’il rédige une réponse à une invite ?",
+        "explanation": "Un modèle de langage génère du texte en prédisant successivement le prochain jeton le plus probable compte tenu du texte déjà présent. Il ne récupère pas de réponses stockées et ne suit pas de règles écrites à la main pour chaque question.",
+        "options": [
+          "Prédire le prochain jeton le plus probable, un jeton à la fois",
+          "Récupérer la réponse stockée la plus proche dans les données d’entraînement",
+          "Rédiger toute la réponse en une fois puis vérifier sa grammaire",
+          "Transformer l’invite en requête et l’exécuter"
+        ],
+        "skillLabel": "Fonctionnement des modèles génératifs"
+      },
+      "AI901-T1-004": {
+        "stem": "Quels sont les trois éléments qui définissent un agent basé sur une invite dans Foundry Agent Service ?",
+        "explanation": "La configuration de cet agent précise le modèle utilisé, ses instructions et les outils qu’il peut appeler. Foundry l’exécute sans code ni conteneur à gérer.",
+        "options": [
+          "Un jeu de données, un travail d’entraînement et une métrique",
+          "Un modèle, des instructions et des outils",
+          "Une image de conteneur, une taille de machine virtuelle et un port",
+          "Une voix, un numéro de téléphone et un message d’accueil"
+        ],
+        "skillLabel": "Composants d’un agent"
+      },
+      "AI901-T1-005": {
+        "stem": "À revenu et historique de crédit identiques, le modèle de prêt d’une banque accepte bien plus souvent les demandes d’une tranche d’âge que celles d’une autre. Quel principe d’IA responsable est le plus menacé ?",
+        "explanation": "L’équité suppose des résultats comparables pour des personnes en situation similaire. Des taux d’acceptation différents malgré des finances identiques signalent un problème d’équité. La transparence concerne la compréhension de la décision.",
+        "options": [
+          "Inclusivité",
+          "Équité",
+          "Transparence",
+          "Fiabilité et sécurité"
+        ],
+        "skillLabel": "Équité"
+      },
+      "AI901-T1-006": {
+        "stem": "Un développeur doit repérer et masquer les informations personnelles dans des conversations d’assistance et des documents. Quelle fonctionnalité d’Azure Language dans Foundry Tools appeler ?",
+        "explanation": "La détection PII identifie les entités liées à des personnes dans les textes, conversations et documents pour pouvoir les masquer. CLU prédit les intentions et la liaison d’entités associe les noms à Wikipédia.",
+        "options": [
+          "Détection des données personnelles (PII)",
+          "Classification personnalisée de texte",
+          "Liaison d’entités",
+          "Compréhension du langage courant (CLU)"
+        ],
+        "skillLabel": "Applications d’analyse de texte"
+      },
+      "AI901-T1-007": {
+        "stem": "Dans Azure Content Understanding, quel composant définit les réglages d’extraction du contenu, le schéma des champs et les déploiements de modèles utilisés pour les entrées ?",
+        "explanation": "L’analyseur est le composant central. Il configure l’extraction de contenu, le schéma d’extraction des champs et les déploiements de modèles, puis les applique uniformément aux données entrantes.",
+        "options": [
+          "La boîte à outils",
+          "Le terrain de jeu",
+          "L’analyseur",
+          "Le garde-fou"
+        ],
+        "skillLabel": "Analyseurs"
+      },
+      "AI901-T1-008": {
+        "stem": "Une application envoie la photo d’une voiture cabossée à un modèle doté de capacités visuelles et demande un résumé des dégâts. Comment inclure l’image dans la requête ?",
+        "explanation": "Les modèles conversationnels avec vision acceptent des messages mêlant texte et images. Chaque image est fournie par une URL accessible publiquement ou une URL de données encodées en base64.",
+        "options": [
+          "Par un fichier d’abord chargé dans un magasin vectoriel",
+          "Par un plongement calculé avant la requête",
+          "Par un élément image à côté du texte, via une URL ou des données en base64",
+          "Par un fichier joint uniquement au message système"
+        ],
+        "skillLabel": "Entrée visuelle"
+      },
+      "AI901-T1-009": {
+        "stem": "Une équipe de sondage veut étiqueter chaque commentaire comme positif, négatif ou neutre. Quelle technique d’analyse de texte le permet ?",
+        "explanation": "L’analyse des sentiments classe l’opinion exprimée comme positive, négative, neutre ou mixte. L’extraction d’expressions clés relève les thèmes principaux et la reconnaissance d’entités repère notamment les noms, lieux et dates.",
+        "options": [
+          "Détection de la langue",
+          "Extraction d’expressions clés",
+          "Analyse des sentiments",
+          "Reconnaissance d’entités nommées"
+        ],
+        "skillLabel": "Techniques d’analyse de texte"
+      },
+      "AI901-T1-010": {
+        "stem": "Une invite contient trois exemples de titres, chacun suivi de son thème, puis le nouveau titre à classer. Quelle technique utilise-t-elle ?",
+        "explanation": "Fournir quelques exemples d’entrées et de sorties dans l’invite correspond à l’apprentissage few-shot. Ils guident le modèle pour cette seule requête. Un nouvel entraînement du modèle relèverait de l’ajustement fin.",
+        "options": [
+          "Apprentissage few-shot",
+          "Chaîne de raisonnement",
+          "Ajustement fin",
+          "Apprentissage zero-shot"
+        ],
+        "skillLabel": "Prompts système et utilisateur"
+      },
+      "AI901-T1-011": {
+        "stem": "La limite d’un modèle est exprimée en jetons. Qu’est-ce qu’un jeton dans ce contexte ?",
+        "explanation": "Les modèles découpent le texte en jetons. Un mot courant tient souvent en un jeton et un mot rare peut en prendre plusieurs. Les limites de contexte, l’utilisation et la tarification se mesurent en jetons.",
+        "options": [
+          "Un identifiant autorisant une application à accéder au point de terminaison du modèle",
+          "Une phrase complète de l’invite",
+          "Une requête envoyée au point de terminaison",
+          "Une petite unité de texte comme un mot ou un fragment de mot"
+        ],
+        "skillLabel": "Jetons"
+      },
+      "AI901-T1-012": {
+        "stem": "Une équipe veut créer un agent dans le portail sans code applicatif ni conteneur à maintenir. Quel type d’agent convient ?",
+        "explanation": "La voie la plus rapide consiste à définir les instructions, le modèle et les outils d’un agent basé sur une invite. Foundry l’exécute. Un agent hébergé exécute votre propre code dans un conteneur.",
+        "options": [
+          "Un déploiement par lots",
+          "Un agent basé sur une invite",
+          "Un modèle vocal personnalisé",
+          "Un agent hébergé"
+        ],
+        "skillLabel": "Types d’agents"
+      },
+      "AI901-T1-013": {
+        "stem": "Après le rejet de sa candidature par un outil de recrutement, une personne demande les facteurs ayant motivé la décision. Quel principe d’IA responsable couvre la fourniture d’une explication utile ?",
+        "explanation": "La transparence comprend l’interprétabilité. Expliquer comment et pourquoi l’IA a pris une décision permet de la comprendre et de repérer les problèmes. La responsabilité détermine qui répond du système.",
+        "options": [
+          "Responsabilité",
+          "Transparence",
+          "Confidentialité et sécurité",
+          "Équité"
+        ],
+        "skillLabel": "Transparence"
+      },
+      "AI901-T1-014": {
+        "stem": "Chaque nuit, un centre d’appels reçoit un dossier de milliers d’enregistrements à transcrire de façon asynchrone. Quelle option de conversion de la parole en texte convient ?",
+        "explanation": "La transcription par lots traite de grands volumes audio de façon asynchrone. La transcription en temps réel traite un flux audio à mesure qu’il arrive.",
+        "options": [
+          "Avatar de synthèse vocale",
+          "Évaluation de la prononciation",
+          "Transcription en temps réel",
+          "Transcription par lots"
+        ],
+        "skillLabel": "Azure Speech dans Foundry Tools"
+      },
+      "AI901-T1-015": {
+        "stem": "Associez chaque champ à la méthode Content Understanding qui le produit.",
+        "explanation": "Extraire reprend les valeurs telles qu’elles apparaissent, uniquement dans les documents. Classer choisit parmi des catégories prédéfinies. Générer produit librement des valeurs, comme des résumés ou des descriptions de scènes.",
+        "rows": [
+          "Le sentiment positif, neutre ou négatif d’un appel d’assistance",
+          "Un court résumé des propos enregistrés pendant un appel",
+          "La date de facture exactement telle qu’imprimée sur un document"
+        ],
+        "columns": [
+          "Extraire",
+          "Classer",
+          "Générer"
+        ],
+        "skillLabel": "Extraction de champs"
+      },
+      "AI901-T1-016": {
+        "stem": "Une application d’actualité doit étiqueter les personnes, organisations et lieux de chaque article avec leur catégorie. Quelle technique convient ?",
+        "explanation": "La reconnaissance d’entités nommées (NER) repère les entités du texte et les classe par type, par exemple personne, organisation, lieu ou date.",
+        "options": [
+          "Compréhension du langage courant (CLU)",
+          "Résumé automatique",
+          "Reconnaissance d’entités nommées",
+          "Analyse des sentiments"
+        ],
+        "skillLabel": "Techniques d’analyse de texte"
+      },
+      "AI901-T1-017": {
+        "stem": "Dans le portail Foundry, où tester des invites sur un modèle déployé et régler ses paramètres avant d’écrire du code ?",
+        "explanation": "Les terrains de jeu Foundry permettent d’explorer les modèles, de prototyper des invites et de changer les paramètres dans le portail sans coder. La même configuration peut ensuite être reprise dans une application.",
+        "options": [
+          "La référence de l’API REST du modèle",
+          "Le volet Azure Cost Management",
+          "Le terrain de jeu",
+          "La galerie de voix de Speech Studio"
+        ],
+        "skillLabel": "Déploiement d’un modèle"
+      },
+      "AI901-T1-018": {
+        "stem": "Une start-up veut les modèles les plus récents au tarif le plus bas, sans contrainte de résidence des données. Par quel type de déploiement Microsoft conseille-t-il de commencer ?",
+        "explanation": "Pour la plupart des charges, Microsoft recommande de commencer par Global Standard, qui reçoit les nouveaux modèles en premier, offre le tarif le plus bas et couvre le plus de régions. Les autres types répondent à des exigences de résidence, de débit réservé ou de traitement par lots.",
+        "options": [
+          "Developer",
+          "Data Zone Batch",
+          "Global Standard",
+          "Regional Provisioned"
+        ],
+        "skillLabel": "Options de déploiement"
+      },
+      "AI901-T1-019": {
+        "stem": "Un agent doit répondre à partir de fichiers PDF de procédures importés. Quel outil intégré utiliser ?",
+        "explanation": "La recherche de fichiers permet à l’agent de récupérer les passages pertinents des fichiers fournis. L’interpréteur exécute du code et la recherche web consulte le web public.",
+        "options": [
+          "Interpréteur de code",
+          "Recherche de fichiers",
+          "Recherche web",
+          "Génération d’images"
+        ],
+        "skillLabel": "Outils des agents"
+      },
+      "AI901-T1-020": {
+        "stem": "Une équipe veut des réponses plus rapides et économiques sur des images dont les détails fins importent peu. Quelle valeur de detail utiliser pour l’image ?",
+        "explanation": "Avec low, le modèle traite une version de résolution réduite de 512 × 512 pixels pour répondre plus vite avec moins de jetons. La valeur high active la haute résolution et auto laisse le modèle décider.",
+        "options": [
+          "low",
+          "max",
+          "auto",
+          "high"
+        ],
+        "skillLabel": "Entrée visuelle"
+      },
+      "AI901-T1-021": {
+        "stem": "Pour chaque affirmation sur les principes d’IA responsable de Microsoft, choisissez Oui si elle est vraie ou Non si elle est fausse.",
+        "explanation": "L’inclusivité vise à permettre à chacun d’agir, y compris aux personnes en situation de handicap. Les humains restent responsables et gardent le dernier mot sur les décisions qui touchent des vies. La fiabilité et la sécurité couvrent les imprévus et la résistance aux manipulations. La confidentialité s’applique aux données d’entraînement et de fonctionnement.",
+        "rows": [
+          "L’inclusivité implique de concevoir le système pour que les personnes en situation de handicap puissent l’utiliser.",
+          "La confidentialité et la sécurité concernent seulement le modèle déployé et excluent les données d’entraînement.",
+          "La fiabilité et la sécurité impliquent de réagir sans danger aux situations imprévues.",
+          "La responsabilité donne à l’IA le dernier mot sur les décisions qui concernent les personnes."
+        ],
+        "columns": [
+          "Oui",
+          "Non"
+        ],
+        "skillLabel": "Principes d’IA responsable"
+      },
+      "AI901-T1-022": {
+        "stem": "Quelle fonctionnalité transforme du texte écrit en parole naturelle ?",
+        "explanation": "La synthèse vocale convertit le texte en parole, par exemple avec des voix neuronales. La reconnaissance vocale convertit la parole en texte.",
+        "options": [
+          "Reconnaissance vocale",
+          "Diarisation des locuteurs",
+          "Synthèse vocale",
+          "Identification de la langue"
+        ],
+        "skillLabel": "Fonctionnalités vocales"
+      },
+      "AI901-T1-023": {
+        "stem": "Une application Python se connecte à un projet Foundry avec AIProjectClient. Quelle valeur faut-il lui fournir pour localiser le projet ?",
+        "explanation": "AIProjectClient reçoit le point de terminaison du projet sous la forme https://<resource-name>.services.ai.azure.com/api/projects/<project-name> et un moyen d’authentification comme DefaultAzureCredential.",
+        "options": [
+          "Le nom de domaine du locataire",
+          "Le point de terminaison du projet",
+          "L’ID de l’abonnement Azure",
+          "Le chemin des données d’entraînement du modèle"
+        ],
+        "skillLabel": "Client de conversation du SDK Foundry"
+      },
+      "AI901-T1-024": {
+        "stem": "Une équipe juridique utilise un modèle pour rédiger des clauses contractuelles et privilégie une formulation précise et cohérente avec peu de variation créative. Comment régler temperature ?",
+        "explanation": "Une température basse favorise des réponses ciblées et concrètes. Une valeur élevée augmente le caractère aléatoire. Microsoft recommande une température nettement plus basse pour les documents juridiques et de modifier un seul des deux paramètres, temperature ou top_p.",
+        "options": [
+          "À une valeur basse comme 0,2",
+          "Porter aussi top_p à son maximum",
+          "Au maximum de 2",
+          "À une valeur élevée comme 1,5"
+        ],
+        "skillLabel": "Paramètres de configuration"
+      },
+      "AI901-T1-025": {
+        "stem": "Après avoir créé un agent dans le portail Foundry, où peut-on discuter avec lui pour vérifier ses réponses avant publication ?",
+        "explanation": "Le cycle de vie d’Agent Service passe par la création, les tests, le traçage, l’évaluation, l’optimisation, la publication et la supervision. Pour tester l’agent, dialoguez avec lui dans le terrain de jeu des agents.",
+        "options": [
+          "La liste des déploiements",
+          "Le catalogue de modèles",
+          "La page des garde-fous",
+          "Le terrain de jeu des agents"
+        ],
+        "skillLabel": "Tests des agents"
+      },
+      "AI901-T1-026": {
+        "stem": "Un agent vocal doit répondre aux appelants avec un minimum de latence. Quelle architecture est optimisée pour cela ?",
+        "explanation": "En mode vocal natif de bout en bout, le modèle temps réel traite directement la parole en entrée et en sortie pour une conversation naturelle à faible latence. Une architecture en cascade ajoute de la latence à chaque étape.",
+        "options": [
+          "Reconnaissance vocale, modèle textuel, puis synthèse vocale",
+          "Transcription par lots puis résumé par courriel",
+          "Traitement vocal de bout en bout avec un modèle vocal temps réel natif",
+          "Vidéo d’un avatar de synthèse vocale produite hors connexion"
+        ],
+        "skillLabel": "Prompts vocaux"
+      },
+      "AI901-T1-027": {
+        "stem": "Un service comptable veut transmettre directement au paiement les totaux extraits des factures sauf en cas d’incertitude. Quelle sortie de Content Understanding le permet ?",
+        "explanation": "Content Understanding fournit pour chaque champ un score de confiance entre 0 et 1. Un score élevé permet un traitement automatique. Un score faible peut déclencher un contrôle humain.",
+        "options": [
+          "Des scores de confiance de 0 à 1 par champ",
+          "La date de création de l’analyseur",
+          "La température du modèle à chaque exécution de l’analyseur",
+          "Une table des matières Markdown"
+        ],
+        "skillLabel": "Confiance et ancrage"
+      },
+      "AI901-T1-028": {
+        "stem": "Pour chaque affirmation sur la vision par ordinateur et la génération d’images, choisissez Oui si elle est vraie ou Non si elle est fausse.",
+        "explanation": "La détection d’objets renvoie leur emplacement et l’OCR extrait le texte des images. La génération crée de nouvelles images sans analyser les images existantes. La classification étiquette l’image entière sans localiser ses éléments.",
+        "rows": [
+          "La détection d’objets localise chaque objet en plus d’indiquer ce que montre l’image.",
+          "La classification d’images encadre chaque élément trouvé.",
+          "La reconnaissance optique de caractères lit le texte imprimé ou manuscrit dans une image.",
+          "Un modèle de génération d’images est l’outil adapté pour compter les personnes sur une photo."
+        ],
+        "columns": [
+          "Oui",
+          "Non"
+        ],
+        "skillLabel": "Vision par ordinateur et génération d’images"
+      },
+      "AI901-T1-029": {
+        "stem": "Dans le démarrage rapide Foundry, comment le code Python envoie-t-il une invite à un modèle déployé après création d’un AIProjectClient ?",
+        "explanation": "L’exemple appelle project.get_openai_client() puis openai.responses.create(model=..., input=...) et lit la réponse dans output_text.",
+        "options": [
+          "Il récupère un client OpenAI du projet et appelle responses.create",
+          "Il appelle project.agents.create_version avec l’invite",
+          "Il appelle project.deployments.get et lit la réponse",
+          "Il appelle project.connections.get en transmettant l’invite"
+        ],
+        "skillLabel": "Client de conversation du SDK Foundry"
+      },
+      "AI901-T1-030": {
+        "stem": "Une entreprise désigne une équipe chargée d’examiner son système d’IA, de valider les versions et de répondre de son comportement en production. Quel principe applique-t-elle ?",
+        "explanation": "La responsabilité signifie que les personnes qui conçoivent et déploient les systèmes d’IA répondent de leur fonctionnement. Cela inclut des règles de gouvernance et un contrôle humain sur les systèmes très autonomes.",
+        "options": [
+          "Fiabilité et sécurité",
+          "Inclusivité",
+          "Responsabilité",
+          "Transparence"
+        ],
+        "skillLabel": "Responsabilité"
+      },
+      "AI901-T1-031": {
+        "stem": "Un développeur veut produire des images marketing dans Foundry. DALL-E 3 ne fonctionne plus. Quelle famille de modèles choisir ?",
+        "explanation": "DALL-E 3 a été retiré le 4 mars 2026 et les déploiements existants ont cessé de fonctionner. Microsoft recommande un modèle de la série gpt-image comme GPT-Image-2.",
+        "options": [
+          "Un modèle de la série gpt-image",
+          "Un modèle de plongement",
+          "Un modèle d’analyse de texte pour la santé",
+          "Un modèle de reconnaissance vocale"
+        ],
+        "skillLabel": "Création de sorties visuelles"
+      },
+      "AI901-T1-032": {
+        "stem": "Associez chaque besoin au type de modèle adapté.",
+        "explanation": "Les modèles de plongement convertissent le texte en vecteurs numériques pour la recherche et la comparaison de similarité. Les modèles de génération comme ceux de la série gpt-image créent des images à partir d’invites. Un modèle conversationnel multimodal accepte une image dans l’invite et répond à son sujet.",
+        "rows": [
+          "Répondre à des questions sur une photo fournie par l’utilisateur",
+          "Transformer des descriptions de produits en vecteurs pour une recherche par similarité",
+          "Créer une nouvelle bannière à partir d’une description textuelle"
+        ],
+        "columns": [
+          "Modèle de plongement",
+          "Modèle de génération d’images",
+          "Modèle conversationnel multimodal"
+        ],
+        "skillLabel": "Choix du modèle"
+      },
+      "AI901-T1-033": {
+        "stem": "Pour chaque affirmation sur l’exemple d’agent Python, choisissez Oui si elle est vraie ou Non si elle est fausse.",
+        "explanation": "La méthode create_version avec PromptAgentDefinition crée l’agent et get_openai_client(agent_name=...) lui associe un client. L’agent conserve ses consignes sans qu’il faille les répéter et une conversation conserve l’historique.",
+        "rows": [
+          "Pour garder l’historique, chaque nouvelle question exige un nouvel agent.",
+          "Il faut renvoyer les consignes de l’agent dans chaque message utilisateur.",
+          "get_openai_client(agent_name=...) renvoie un client lié à cet agent.",
+          "project.agents.create_version crée un agent ou une nouvelle version de celui-ci."
+        ],
+        "columns": [
+          "Oui",
+          "Non"
+        ],
+        "skillLabel": "Application cliente d’un agent"
+      },
+      "AI901-T1-034": {
+        "stem": "Un assureur reçoit des milliers de déclarations de sinistre en PDF et veut obtenir pour chacune le numéro de contrat, la date du sinistre et le montant sous forme structurée. De quel traitement s’agit-il ?",
+        "explanation": "Extraire des champs précis de documents et de formulaires sous forme de données structurées relève de l’extraction d’informations, réalisée par exemple par Azure Content Understanding dans Foundry Tools.",
+        "options": [
+          "Synthèse vocale",
+          "Conversion de texte en parole",
+          "Génération d’images",
+          "Extraction d’informations"
+        ],
+        "skillLabel": "Extraction d’informations"
+      },
+      "AI901-T1-035": {
+        "stem": "Pour chaque affirmation sur les invites, choisissez Oui si elle est vraie ou Non si elle est fausse.",
+        "explanation": "Les modèles peuvent accorder plus de poids à la fin de l’invite, d’où l’intérêt d’y répéter les consignes. Prévoir une réponse en cas d’information manquante réduit les inventions. Une syntaxe claire avec séparateurs est utile. Zero-shot signifie sans exemple.",
+        "rows": [
+          "Répéter les consignes clés en fin d’invite peut aider en raison du biais de récence.",
+          "Demander au modèle de répondre « introuvable » si le texte ne contient pas la réponse peut réduire les inventions.",
+          "Zero-shot signifie que l’invite contient plusieurs exemples résolus.",
+          "Des séparateurs comme --- rendent l’invite plus difficile à suivre pour le modèle."
+        ],
+        "columns": [
+          "Oui",
+          "Non"
+        ],
+        "skillLabel": "Prompts système et utilisateur"
+      },
+      "AI901-T1-036": {
+        "stem": "Pour chaque affirmation sur Azure Speech dans Foundry Tools, choisissez Oui si elle est vraie ou Non si elle est fausse.",
+        "explanation": "SSML ajuste la hauteur, le débit, le volume et la prononciation. Speech fonctionne aussi dans des conteneurs. La personnalisation utilise des données acoustiques, linguistiques et de prononciation. La transcription rapide traite des fichiers préenregistrés et celle en temps réel des flux.",
+        "rows": [
+          "La transcription rapide vise les flux audio en direct d’un microphone.",
+          "Les modèles vocaux personnalisés sont entraînés uniquement sur des images.",
+          "SSML peut régler la hauteur, le débit et la prononciation de la voix synthétisée.",
+          "Azure Speech peut fonctionner dans des conteneurs plus proches de vos données."
+        ],
+        "columns": [
+          "Oui",
+          "Non"
+        ],
+        "skillLabel": "Azure Speech dans Foundry Tools"
+      },
+      "AI901-T1-037": {
+        "stem": "Une solution RAG doit indexer des manuels numérisés, y compris le sens des graphiques et schémas. Quelle sortie de Content Understanding convient pour alimenter la recherche ?",
+        "explanation": "Pour la recherche et le RAG, Content Understanding fournit du Markdown. Les descriptions rendent les graphiques interrogeables et l’analyse de la mise en page conserve les tableaux et les sections.",
+        "options": [
+          "Du JSON limité aux champs d’un schéma personnalisé",
+          "Du texte OCR brut sans mise en page",
+          "Une étiquette de classification par page",
+          "Du Markdown avec descriptions des figures et mise en page préservée"
+        ],
+        "skillLabel": "Documents et formulaires"
+      },
+      "AI901-T1-038": {
+        "stem": "Un agent conversationnel utilise des transcriptions du service client. Avant l’entraînement, l’équipe retire noms, numéros de téléphone et numéros de compte. Quel principe applique-t-elle ?",
+        "explanation": "Protéger les informations personnelles utilisées par l’IA relève de la confidentialité et de la sécurité. Les supprimer avant l’entraînement limite ce que le système risque de divulguer.",
+        "options": [
+          "Transparence",
+          "Fiabilité et sécurité",
+          "Confidentialité et sécurité",
+          "Responsabilité"
+        ],
+        "skillLabel": "Confidentialité et sécurité"
+      },
+      "AI901-T1-039": {
+        "stem": "Pour chaque affirmation sur les types de déploiement Foundry, choisissez Oui si elle est vraie ou Non si elle est fausse.",
+        "explanation": "Les offres Batch visent 24 heures pour environ 50 % d’économie. Data Zone limite le traitement à la zone États-Unis, UE ou Asie-Pacifique. Les déploiements approvisionnés réservent des capacités en PTU. Les déploiements Developer servent à évaluer les modèles ajustés, durent 24 heures et n’ont pas de SLA.",
+        "rows": [
+          "Data Zone Standard limite le traitement à une zone de données définie par Microsoft comme l’UE.",
+          "Les déploiements approvisionnés sont facturés au jeton sans capacité réservée.",
+          "Un déploiement Developer est destiné à la production et bénéficie d’un SLA.",
+          "Global Batch vise un traitement en 24 heures à moindre coût que Global Standard."
+        ],
+        "columns": [
+          "Oui",
+          "Non"
+        ],
+        "skillLabel": "Options de déploiement"
+      },
+      "AI901-T1-040": {
+        "stem": "Un agent doit calculer la moyenne d’une colonne d’un fichier CSV joint par l’utilisateur. Quel outil convient le mieux ?",
+        "explanation": "L’interpréteur de code permet à l’agent d’écrire et d’exécuter du code pour charger un CSV et calculer des statistiques. La recherche de fichiers récupère des passages sans effectuer de calcul.",
+        "options": [
+          "Recherche web",
+          "Recherche de fichiers",
+          "Interpréteur de code",
+          "Une voix de synthèse"
+        ],
+        "skillLabel": "Outils des agents"
+      },
+      "AI901-T1-041": {
+        "stem": "Quelle différence distingue surtout un agent d’une simple conversation avec un modèle ?",
+        "explanation": "Un agent associe un modèle à des instructions et des outils. Il peut analyser la demande et agir, par exemple effectuer une recherche, exécuter du code ou appeler une API. Un appel simple au modèle renvoie seulement du texte généré.",
+        "options": [
+          "L’agent utilise toujours un modèle plus grand et plus récent",
+          "L’agent répond uniquement à partir de ses données d’entraînement",
+          "L’agent ne peut pas tenir une conversation en plusieurs tours",
+          "L’agent peut utiliser des outils pour agir en vue d’un objectif"
+        ],
+        "skillLabel": "IA générative et agentique"
+      },
+      "AI901-T1-042": {
+        "stem": "De quels éléments l’exemple de démarrage rapide Python a-t-il besoin pour s’authentifier et se connecter à un projet Foundry ? (Choisissez deux réponses.)",
+        "explanation": "Le SDK actuel est azure-ai-projects (2.x). Les exemples utilisent DefaultAzureCredential d’azure-identity après az login. Les chaînes de connexion basées sur un hub relèvent de l’expérience classique.",
+        "options": [
+          "Une chaîne de connexion de projet basé sur un hub du portail classique",
+          "Le package azure-ai-projects",
+          "DefaultAzureCredential après connexion avec az login",
+          "Une clé d’abonnement au SDK Speech"
+        ],
+        "skillLabel": "Client de conversation du SDK Foundry"
+      },
+      "AI901-T1-043": {
+        "stem": "Pour chaque affirmation sur la génération d’images avec les modèles gpt-image, choisissez Oui si elle est vraie ou Non si elle est fausse.",
+        "explanation": "Les modèles gpt-image renvoient uniquement b64_json. Les invites et les résultats sont modérés. Les sorties possibles sont PNG par défaut et JPEG, sans WEBP. Le paramètre n peut demander de 1 à 10 images par requête.",
+        "rows": [
+          "Les images générées sont renvoyées en base64 et non par URL.",
+          "WEBP est un format de sortie pris en charge.",
+          "Les invites et les images générées passent par un filtre de contenu.",
+          "Une requête ne peut renvoyer qu’une seule image au maximum."
+        ],
+        "columns": [
+          "Oui",
+          "Non"
+        ],
+        "skillLabel": "Création de sorties visuelles"
+      },
+      "AI901-T1-044": {
+        "stem": "Quels outils de développement permettent à une application d’appeler les fonctionnalités Azure Language ?",
+        "explanation": "Azure Language est accessible via le portail Foundry, les API REST et les bibliothèques clientes. Ses fonctionnalités existent aussi sous forme d’outils dans le serveur MCP Azure Language.",
+        "options": [
+          "Uniquement des pipelines Azure Data Factory",
+          "Le SDK Speech et l’interface CLI Speech",
+          "Les API REST et bibliothèques clientes ou le portail Foundry",
+          "Seulement le portail Foundry car il n’y a pas d’API publique"
+        ],
+        "skillLabel": "Applications d’analyse de texte"
+      },
+      "AI901-T1-045": {
+        "stem": "Pour chaque affirmation sur Azure Content Understanding dans Foundry Tools, choisissez Oui si elle est vraie ou Non si elle est fausse.",
+        "explanation": "Content Understanding propose des analyseurs prédéfinis par secteur et accepte les analyseurs personnalisés. Le service traite les documents, images, contenus audio et vidéos à l’aide d’une ressource Foundry.",
+        "rows": [
+          "Le service propose des analyseurs prédéfinis pour les documents fiscaux et les contrats.",
+          "Son utilisation ne nécessite aucune ressource Foundry.",
+          "Il traite uniquement les documents imprimés et exclut l’audio et la vidéo.",
+          "Vous pouvez créer des analyseurs personnalisés avec votre propre schéma de champs."
+        ],
+        "columns": [
+          "Oui",
+          "Non"
+        ],
+        "skillLabel": "Content Understanding"
+      },
+      "AI901-T1-046": {
+        "stem": "Associez chaque pratique au principe d’IA responsable qu’elle soutient le plus directement.",
+        "explanation": "Concevoir pour le plus large éventail d’utilisateurs relève de l’inclusivité. Comparer les résultats selon des critères sensibles vérifie l’équité. Tester les réactions aux entrées imprévues ou hostiles relève de la fiabilité et de la sécurité.",
+        "rows": [
+          "Comparer les taux d’erreur selon l’âge et le genre",
+          "Tester une application vocale avec de nombreux accents et façons de parler",
+          "Soumettre un modèle à des tests de résistance avec des entrées inhabituelles et hostiles"
+        ],
+        "columns": [
+          "Équité",
+          "Inclusivité",
+          "Fiabilité et sécurité"
+        ],
+        "skillLabel": "Principes d’IA responsable"
+      },
+      "AI901-T1-047": {
+        "stem": "Un agent conversationnel affirme avec assurance une règle de remboursement qui n’a jamais existé dans l’entreprise. Comment réduire au mieux ce problème ?",
+        "explanation": "Fournir le texte source réel comme données d’ancrage est une des méthodes les plus efficaces pour fiabiliser les réponses. Une température élevée augmente le hasard et une fenêtre plus grande ne sert à rien si les faits en sont absents.",
+        "options": [
+          "Augmenter la température pour explorer davantage de réponses",
+          "Fournir quelques exemples de réponses polies sur les remboursements",
+          "Choisir une fenêtre de contexte plus grande avec la même invite",
+          "Ancrer le modèle en ajoutant le texte réel de la politique à l’invite"
+        ],
+        "skillLabel": "Hallucination"
+      },
+      "AI901-T1-048": {
+        "stem": "Comment ajouter des outils personnalisés à un agent Foundry ? (Choisissez deux réponses.)",
+        "explanation": "Outre les outils intégrés, Foundry accepte les outils personnalisés via des fonctions, des spécifications OpenAPI et des serveurs MCP. Charger un modèle ou augmenter le quota n’ajoute aucun outil.",
+        "options": [
+          "Charger un nouveau modèle de base",
+          "Connecter un serveur MCP",
+          "Augmenter le quota de jetons par minute du déploiement",
+          "Décrire une API avec une spécification OpenAPI"
+        ],
+        "skillLabel": "Outils des agents"
+      },
+      "AI901-T1-049": {
+        "stem": "Un service d’assistance veut résumer un long fil de discussion d’un ticket en gardant certaines phrases mot pour mot. De quel type de résumé s’agit-il ?",
+        "explanation": "Le résumé extractif sélectionne des phrases clés et les conserve telles quelles. Le résumé abstractif rédige de nouvelles phrases sans les copier du texte original.",
+        "options": [
+          "Résumé extractif",
+          "Liaison d’entités",
+          "Extraction d’expressions clés",
+          "Résumé abstractif"
+        ],
+        "skillLabel": "Techniques d’analyse de texte"
+      },
+      "AI901-T1-050": {
+        "stem": "Un développeur ouvre un projet dans le portail Foundry et veut dialoguer avec gpt-5-mini via un déploiement. Quelle est la première étape ?",
+        "explanation": "Pour appeler un modèle via un déploiement, commencez par le déployer en choisissant le type de déploiement. L’ajustement et les agents sont facultatifs. L’accès instantané en préversion peut éviter le déploiement pour certains modèles.",
+        "options": [
+          "Déployer le modèle dans le projet",
+          "Créer un conteneur d’agent hébergé",
+          "Publier le projet dans Microsoft Teams",
+          "Ajuster le modèle sur les données de l’entreprise"
+        ],
+        "skillLabel": "Déploiement d’un modèle"
+      },
+      "AI901-T2-001": {
+        "stem": "Une plateforme de blogs veut une courte liste des thèmes principaux de chaque article, comme « voitures électriques » et « autonomie de la batterie ». Quelle technique convient ?",
+        "explanation": "L’extraction d’expressions clés analyse le texte et renvoie ses concepts principaux sous forme d’expressions. L’analyse des sentiments et la fouille d’opinions évaluent l’attitude exprimée.",
+        "options": [
+          "Reconnaissance d’entités nommées",
+          "Analyse des sentiments",
+          "Détection de la langue",
+          "Extraction d’expressions clés"
+        ],
+        "skillLabel": "Techniques d’analyse de texte"
+      },
+      "AI901-T2-002": {
+        "stem": "Les réponses d’un assistant s’écartent de la politique de retour de l’entreprise. Quelle modification de l’invite a le plus de chances d’améliorer leur exactitude ?",
+        "explanation": "Fournir des données d’ancrage et limiter les réponses à ces données est une des méthodes les plus efficaces pour fiabiliser les réponses. Demander au modèle de paraître sûr de lui ne garantit pas son exactitude.",
+        "options": [
+          "Augmenter la température pour envisager plus de réponses",
+          "Choisir un modèle plus grand sans changer l’invite",
+          "Ajouter quelques exemples de salutations amicales",
+          "Ajouter la politique à l’invite et limiter les réponses à son contenu"
+        ],
+        "skillLabel": "Prompts système et utilisateur"
+      },
+      "AI901-T2-003": {
+        "stem": "Que limite la fenêtre de contexte d’un modèle ?",
+        "explanation": "La fenêtre de contexte fixe le maximum de jetons pris en compte pour une requête, invite et texte généré compris. Elle ne limite ni les utilisateurs, ni la mémoire entre sessions, ni les langues.",
+        "options": [
+          "Le nombre de jours de mémorisation des échanges passés",
+          "Le nombre de langues d’entraînement",
+          "Le nombre de jetons d’entrée et de sortie traitables en une requête",
+          "Le nombre d’utilisateurs pouvant appeler le modèle déployé simultanément"
+        ],
+        "skillLabel": "Fonctionnement des modèles génératifs"
+      },
+      "AI901-T2-004": {
+        "stem": "Une entreprise utilise déjà un agent écrit avec LangGraph. Elle veut que Foundry héberge son code et gère le point de terminaison et la mise à l’échelle. Quel type d’agent convient ?",
+        "explanation": "Les agents hébergés exécutent votre code et votre framework, comme Microsoft Agent Framework ou LangGraph, dans un conteneur avec gestion du point de terminaison, de la mise à l’échelle et de l’identité.",
+        "options": [
+          "Un agent hébergé",
+          "Déploiement Developer",
+          "Déploiement Global Batch",
+          "Un agent basé sur une invite"
+        ],
+        "skillLabel": "Types d’agents"
+      },
+      "AI901-T2-005": {
+        "stem": "Un assistant de triage médical réussit les tests mais conseille mal les patients atteints d’affections rares peu représentées dans ses données d’entraînement. Quel principe est le plus touché ?",
+        "explanation": "La fiabilité et la sécurité exigent que le système fonctionne comme prévu dans la diversité des situations rencontrées. Les mauvais résultats sur les entrées rares sont un problème de fiabilité que l’analyse des erreurs cherche à repérer.",
+        "options": [
+          "Transparence",
+          "Responsabilité",
+          "Confidentialité et sécurité",
+          "Fiabilité et sécurité"
+        ],
+        "skillLabel": "Fiabilité et sécurité"
+      },
+      "AI901-T2-006": {
+        "stem": "Quel outil permet d’utiliser la plupart des fonctions Azure Speech en ligne de commande sans écrire de code ?",
+        "explanation": "Speech CLI donne accès à la plupart des fonctions du SDK Speech en ligne de commande sans code. Le SDK Speech et les API REST sont les solutions programmatiques.",
+        "options": [
+          "Speech CLI",
+          "Content Understanding Studio",
+          "SDK Foundry pour Java",
+          "Explorateur Stockage Azure"
+        ],
+        "skillLabel": "Azure Speech dans Foundry Tools"
+      },
+      "AI901-T2-007": {
+        "stem": "Un réviseur veut localiser précisément la source de chaque valeur extraite sur la page d’un contrat. Quelle fonctionnalité de Content Understanding le permet ?",
+        "explanation": "L’ancrage identifie la zone précise du contenu à partir de laquelle chaque valeur a été extraite ou générée. Le réviseur peut ainsi remonter à la source et la vérifier.",
+        "options": [
+          "Synthèse vocale",
+          "Ancrage",
+          "Jetons de contextualisation",
+          "Segmentation"
+        ],
+        "skillLabel": "Confiance et ancrage"
+      },
+      "AI901-T2-008": {
+        "stem": "Une application de vision transmet des liens d’images d’un compte de stockage accessible uniquement via un point de terminaison privé. Pourquoi les requêtes échouent-elles ?",
+        "explanation": "Microsoft exige des URL d’images publiques. Les URL limitées par un point de terminaison privé, un réseau virtuel ou un pare-feu ne sont pas prises en charge. On peut envoyer un fichier local en base64.",
+        "options": [
+          "Le modèle ne peut pas lire les images PNG du stockage",
+          "Les URL d’images exigent le niveau de détail high",
+          "La requête exige un déploiement Batch",
+          "Les URL d’images doivent être accessibles publiquement"
+        ],
+        "skillLabel": "Entrée visuelle"
+      },
+      "AI901-T2-009": {
+        "stem": "Une application d’apprentissage des langues écoute un élève lire une phrase puis évalue la précision et la fluidité de sa lecture. Quelle fonctionnalité utiliser ?",
+        "explanation": "L’évaluation de la prononciation analyse la parole et fournit des indications sur la précision et la fluidité. C’est un usage courant d’Azure Speech pour l’apprentissage des langues.",
+        "options": [
+          "Traduction vocale",
+          "Transcription de la parole en texte",
+          "Avatar de synthèse vocale",
+          "Évaluation de la prononciation"
+        ],
+        "skillLabel": "Fonctionnalités vocales"
+      },
+      "AI901-T2-010": {
+        "stem": "Une invite se termine par « Voici les points clés sous forme de liste à puces » suivi d’un tiret. Comment appelle-t-on cette technique ?",
+        "explanation": "Quelques mots en fin d’invite fournissent une amorce qui incite le modèle à poursuivre dans le format voulu, par exemple une liste à puces.",
+        "options": [
+          "Augmenter la température",
+          "Amorcer la réponse avec un indice",
+          "Ancrer le modèle dans des données sources",
+          "Apprentissage few-shot"
+        ],
+        "skillLabel": "Prompts système et utilisateur"
+      },
+      "AI901-T2-011": {
+        "stem": "Un développeur choisit un modèle pour un assistant qui répond à des questions sur la photo d’un reçu fournie par l’utilisateur. Quelle capacité est nécessaire ?",
+        "explanation": "Pour répondre au sujet d’une photo fournie, le modèle doit accepter des images en entrée. Un modèle doté de vision ou multimodal le permet. La génération d’images sert à créer des images plutôt qu’à les lire.",
+        "options": [
+          "Entrée d’images",
+          "Plongements de texte",
+          "Synthèse vocale",
+          "Génération d’images"
+        ],
+        "skillLabel": "Choix du modèle"
+      },
+      "AI901-T2-012": {
+        "stem": "Un agent répond à des questions hors sujet sur le sport alors qu’il doit se limiter aux réservations de voyages. Que modifier en premier ?",
+        "explanation": "Les instructions fixent le rôle et les limites de l’agent. Commencez par préciser qu’il doit aider uniquement aux réservations de voyages.",
+        "options": [
+          "Le numéro de version de l’agent",
+          "Le type de déploiement",
+          "Le point de terminaison du projet",
+          "Les instructions de l’agent"
+        ],
+        "skillLabel": "Instructions des agents"
+      },
+      "AI901-T2-013": {
+        "stem": "Une équipe rend son assistant IA compatible avec les lecteurs d’écran et ajoute des sous-titres pour élargir son public. Quel principe d’IA responsable applique-t-elle ?",
+        "explanation": "L’inclusivité vise à permettre à tous de participer et d’agir, y compris aux personnes en situation de handicap. Les sous-titres et la prise en charge des lecteurs d’écran en sont des exemples directs.",
+        "options": [
+          "Inclusivité",
+          "Transparence",
+          "Fiabilité et sécurité",
+          "Équité"
+        ],
+        "skillLabel": "Inclusion"
+      },
+      "AI901-T2-014": {
+        "stem": "Une application enregistre la question orale d’un client et doit répondre à voix haute. Dans une architecture vocale en cascade, dans quel ordre procède-t-elle ?",
+        "explanation": "Dans une cascade, la reconnaissance vocale transcrit la parole de l’appelant, un modèle textuel traite la transcription, puis la synthèse vocale énonce la réponse.",
+        "options": [
+          "Modèle textuel, reconnaissance vocale puis traduction",
+          "Traduction vocale puis génération d’images",
+          "Reconnaissance vocale, modèle textuel puis synthèse vocale",
+          "Synthèse vocale, modèle textuel puis reconnaissance vocale"
+        ],
+        "skillLabel": "Prompts vocaux"
+      },
+      "AI901-T2-015": {
+        "stem": "Un service courrier reçoit des PDF variés, notamment des factures, reçus et contrats. Quelle fonctionnalité de Content Understanding les trie avant de les envoyer au bon analyseur ?",
+        "explanation": "La classification détermine le type du document avant de l’orienter vers l’analyseur adapté à l’extraction. La segmentation peut aussi séparer les différents documents réunis dans un fichier.",
+        "options": [
+          "Classification",
+          "Génération d’images",
+          "Synthèse vocale",
+          "Ancrage"
+        ],
+        "skillLabel": "Documents et formulaires"
+      },
+      "AI901-T2-016": {
+        "stem": "Associez chaque besoin à la fonctionnalité vocale correspondante.",
+        "explanation": "La synthèse vocale transforme le texte en audio. La traduction vocale transpose la parole d’une langue à une autre. La conversion de parole en texte transcrit les enregistrements.",
+        "rows": [
+          "Sous-titrer en espagnol une conférence en direct donnée en anglais",
+          "Transformer les appels d’assistance enregistrés en transcriptions consultables par recherche",
+          "Lire un livre électronique à voix haute sous forme de livre audio"
+        ],
+        "columns": [
+          "Conversion de parole en texte",
+          "Synthèse vocale",
+          "Traduction vocale"
+        ],
+        "skillLabel": "Fonctionnalités vocales"
+      },
+      "AI901-T2-017": {
+        "stem": "Dans le démarrage rapide Python, quelle propriété de l’objet réponse contient le texte produit par le modèle ?",
+        "explanation": "Après openai.responses.create(...), l’exemple affiche response.output_text pour présenter le texte généré.",
+        "options": [
+          "status_code",
+          "output_text",
+          "deployment_name",
+          "input_tokens"
+        ],
+        "skillLabel": "Client de conversation du SDK Foundry"
+      },
+      "AI901-T2-018": {
+        "stem": "Un hôpital de l’UE exige que les invites et réponses soient traitées uniquement dans l’UE avec facturation au jeton. Quel déploiement convient ?",
+        "explanation": "Data Zone Standard limite le traitement à une zone de données définie par Microsoft (États-Unis, UE ou Asie-Pacifique) avec facturation au jeton. Les offres Global peuvent traiter les données dans toute région Azure.",
+        "options": [
+          "Global Provisioned",
+          "Global Batch",
+          "Data Zone Standard",
+          "Global Standard"
+        ],
+        "skillLabel": "Options de déploiement"
+      },
+      "AI901-T2-019": {
+        "stem": "Une application cliente envoie une question à un agent puis une relance. Comment permettre à l’agent de répondre à la relance dans son contexte ?",
+        "explanation": "Une conversation conserve l’historique. L’exemple en crée une avec conversations.create() et transmet son identifiant à chaque appel de responses.create.",
+        "options": [
+          "Créer une nouvelle version de l’agent pour la relance",
+          "Ajouter la relance aux instructions de l’agent",
+          "Rappeler get_openai_client avant la relance",
+          "Envoyer les deux requêtes dans la même conversation"
+        ],
+        "skillLabel": "Application cliente d’un agent"
+      },
+      "AI901-T2-020": {
+        "stem": "Une requête de modification d’image inclut un masque délimitant la zone à changer. Quelle condition ce masque doit-il respecter ?",
+        "explanation": "Pour une modification localisée par remplissage (inpainting), le masque doit être un PNG de mêmes dimensions que l’image d’entrée.",
+        "options": [
+          "Être un JPEG de la moitié de la taille de l’image",
+          "Être une liste textuelle de numéros de pixels",
+          "Être un fichier WEBP avec une bordure transparente autour de la zone",
+          "Être un PNG aux dimensions de l’image d’entrée"
+        ],
+        "skillLabel": "Création de sorties visuelles"
+      },
+      "AI901-T2-021": {
+        "stem": "Quelles actions favorisent la transparence d’une application d’IA générative ? (Choisissez deux réponses.)",
+        "explanation": "La transparence consiste à signaler l’utilisation de l’IA et à faire comprendre ses capacités et limites. Le chiffrement sert la confidentialité et la sécurité, tandis que la redondance régionale sert la fiabilité.",
+        "options": [
+          "Documenter les tâches que le système maîtrise et celles qu’il maîtrise mal",
+          "Avertir les utilisateurs qu’ils dialoguent avec une IA",
+          "Chiffrer l’historique des conversations au repos",
+          "Exécuter le modèle dans deux régions Azure pour le basculement"
+        ],
+        "skillLabel": "Transparence"
+      },
+      "AI901-T2-022": {
+        "stem": "Une équipe marketing veut modifier uniquement le ciel d’une photo de produit en décrivant le nouveau ciel. Quelle opération convient ?",
+        "explanation": "La modification prend une image existante, une invite et éventuellement un masque délimitant la zone à modifier (inpainting). Une invite seule servirait à produire une image entièrement nouvelle.",
+        "options": [
+          "Classer le sujet principal de la photo",
+          "Modifier l’image avec une invite et un masque",
+          "Appliquer l’OCR à la photo",
+          "Générer une nouvelle image à partir de la seule invite"
+        ],
+        "skillLabel": "Vision par ordinateur et génération d’images"
+      },
+      "AI901-T2-023": {
+        "stem": "Un client de conversation doit retenir les échanges précédents pour comprendre une relance comme « Et quelle est la capitale ? ». Comment l’exemple de démarrage rapide conserve-t-il l’historique ?",
+        "explanation": "L’exemple crée une conversation avec openai.conversations.create() et transmet conversation=conversation.id à chaque appel. La réponse à la relance tient ainsi compte des échanges précédents.",
+        "options": [
+          "Une nouvelle version d’agent à chaque relance",
+          "Une conversation dont l’identifiant est fourni à chaque appel de responses.create",
+          "Un message système réécrit à chaque tour",
+          "Une valeur accrue du maximum de jetons de sortie"
+        ],
+        "skillLabel": "Client de conversation du SDK Foundry"
+      },
+      "AI901-T2-024": {
+        "stem": "Une équipe augmente temperature tout en réduisant top_p et la sortie devient imprévisible. Que recommande Microsoft ?",
+        "explanation": "Temperature et top_p influencent le caractère aléatoire de façons différentes. Régler un seul paramètre à la fois permet d’en observer l’effet.",
+        "options": [
+          "Modifier temperature ou top_p, un seul à la fois",
+          "Toujours donner aux deux la même valeur",
+          "Augmenter les deux ensemble pour mieux observer l’effet",
+          "Fixer temperature à 0 et top_p à 1 pour un texte créatif"
+        ],
+        "skillLabel": "Paramètres de configuration"
+      },
+      "AI901-T2-025": {
+        "stem": "Un agent appelle parfois le mauvais outil. Quelle fonctionnalité Foundry permet d’examiner chaque appel de modèle et d’outil pour en comprendre la raison ?",
+        "explanation": "Le traçage montre chaque appel de modèle et d’outil ainsi que les décisions de l’agent. Il permet ainsi de comprendre son choix d’outil.",
+        "options": [
+          "Traitement Data Zone",
+          "Segmentation de Content Understanding",
+          "Traçage de l’agent",
+          "Transcription par lots"
+        ],
+        "skillLabel": "Traçage et évaluation"
+      },
+      "AI901-T2-026": {
+        "stem": "Associez chaque besoin applicatif à la fonctionnalité Azure Language adaptée.",
+        "explanation": "La reconnaissance prédéfinie détecte les types d’entités standard sans entraînement. La NER personnalisée apprend vos catégories à partir de textes étiquetés. CLU prédit l’intention exprimée dans un énoncé.",
+        "rows": [
+          "Repérer sans entraînement les dates, personnes et lieux dans des articles de presse",
+          "Déterminer si l’utilisateur souhaite réserver, annuler ou modifier un vol",
+          "Extraire les références de pièces et les clauses contractuelles propres à l’entreprise"
+        ],
+        "columns": [
+          "NER personnalisée",
+          "NER prédéfinie",
+          "Compréhension du langage courant (CLU)"
+        ],
+        "skillLabel": "Applications d’analyse de texte"
+      },
+      "AI901-T2-027": {
+        "stem": "Un centre d’appels veut extraire de chaque appel enregistré un résumé, le problème principal de l’appelant et le sentiment exprimé. Quel outil choisir ?",
+        "explanation": "L’analyse après appel est un usage de Content Understanding. Il transcrit l’audio puis génère ou classe des champs comme le résumé, le problème et le sentiment.",
+        "options": [
+          "Extraction d’expressions clés Azure Language sur le fichier audio",
+          "Transcription par lots Azure Speech seule",
+          "Content Understanding avec analyseur audio",
+          "Déploiement d’un modèle de plongement"
+        ],
+        "skillLabel": "Audio et vidéo"
+      },
+      "AI901-T2-028": {
+        "stem": "Une entreprise de médias veut obtenir pour sa vidéothèque la description de chaque scène, les propos tenus et les moments clés. De quel traitement d’IA s’agit-il ?",
+        "explanation": "Obtenir les transcriptions, descriptions de scènes et moments clés d’une vidéo relève de l’extraction d’informations audio et visuelles que Content Understanding prend en charge pour les vidéos.",
+        "options": [
+          "Analyse des sentiments des commentaires des spectateurs",
+          "Génération d’images",
+          "Extraction d’informations vidéo",
+          "Conversion de texte en parole"
+        ],
+        "skillLabel": "Extraction d’informations"
+      },
+      "AI901-T2-029": {
+        "stem": "Associez chaque invite à la technique employée.",
+        "explanation": "Répartir le travail en étapes décompose la tâche. Imposer un format précise la structure de sortie. Donner un texte source sur lequel fonder la réponse assure son ancrage.",
+        "rows": [
+          "Renvoyez chaque constat au format BEHAVIOR(\"reason\")",
+          "Listez d’abord les affirmations factuelles, puis écrivez une requête de recherche pour chacune",
+          "Répondez uniquement à partir de l’extrait suivant du manuel du produit"
+        ],
+        "columns": [
+          "Décomposer la tâche",
+          "Préciser la structure de sortie",
+          "Fournir un contexte d’ancrage"
+        ],
+        "skillLabel": "Prompts système et utilisateur"
+      },
+      "AI901-T2-030": {
+        "stem": "Une IA signale des demandes d’indemnisation potentiellement frauduleuses. Quelle conception respecte le mieux le principe de responsabilité ?",
+        "explanation": "La responsabilité exige que les humains gardent un contrôle réel sur les décisions qui touchent la vie des personnes. Un examen humain avant refus garantit qu’une personne répond de la décision finale.",
+        "options": [
+          "Une personne formée vérifie chaque signalement avant tout refus",
+          "Seule l’équipe de science des données voit les signalements",
+          "Les demandes signalées avec une forte confiance sont refusées automatiquement",
+          "Le modèle se réentraîne chaque nuit sur les nouvelles demandes"
+        ],
+        "skillLabel": "Responsabilité"
+      },
+      "AI901-T2-031": {
+        "stem": "Associez chaque fonctionnalité d’une application d’adoption d’animaux à la capacité nécessaire.",
+        "explanation": "Comprendre une photo fournie exige un modèle acceptant les images en entrée. Créer une affiche fait appel à la génération d’images. Le filtrage de contenu rejette les demandes préjudiciables.",
+        "rows": [
+          "Décrire la race et le pelage d’un animal sur une photo fournie",
+          "Créer une affiche illustrée de style dessin animé à partir d’une description écrite de l’animal",
+          "Bloquer une demande d’image violente"
+        ],
+        "columns": [
+          "Entrée d’image pour un modèle multimodal",
+          "Génération d’images",
+          "Filtrage de contenu"
+        ],
+        "skillLabel": "Application légère de vision"
+      },
+      "AI901-T2-032": {
+        "stem": "Pour chaque affirmation sur les modèles d’IA générative, choisissez Oui si elle est vraie ou Non si elle est fausse.",
+        "explanation": "Un modèle peut générer des propos fluides mais faux, d’où la nécessité de vérifier les réponses. Les exemples guident une seule requête sans réentraînement. Les mots rares se décomposent en plusieurs jetons. Le modèle prédit du texte plutôt que d’interroger une base de faits.",
+        "rows": [
+          "Les exemples fournis dans une invite few-shot réentraînent le modèle de façon permanente.",
+          "Les mots rares sont souvent découpés en plusieurs jetons.",
+          "Les réponses du modèle proviennent de la consultation d’une base de faits.",
+          "Un modèle peut produire un texte fluide mais factuellement faux."
+        ],
+        "columns": [
+          "Oui",
+          "Non"
+        ],
+        "skillLabel": "Fonctionnement des modèles génératifs"
+      },
+      "AI901-T2-033": {
+        "stem": "Associez chaque besoin à l’outil intégré de l’agent qui convient.",
+        "explanation": "Les informations publiques récentes demandent une recherche web. Pour répondre à partir de vos documents, utilisez la recherche de fichiers. Les calculs et graphiques nécessitent l’interpréteur de code.",
+        "rows": [
+          "Répondre à partir du manuel RH importé de l’entreprise",
+          "Tracer les ventes mensuelles à partir d’une feuille de calcul jointe",
+          "Rechercher les actualités publiques de la semaine sur un concurrent"
+        ],
+        "columns": [
+          "Recherche web",
+          "Recherche de fichiers",
+          "Interpréteur de code"
+        ],
+        "skillLabel": "Outils des agents"
+      },
+      "AI901-T2-034": {
+        "stem": "Pour chaque affirmation sur l’analyse de texte, choisissez Oui si elle est vraie ou Non si elle est fausse.",
+        "explanation": "La détection de la langue identifie la langue et la détection PII repère les données personnelles à masquer. Lister les personnes relève de la reconnaissance d’entités. Un résumé abstractif reformule, tandis qu’un résumé extractif reprend des phrases d’origine.",
+        "rows": [
+          "Un résumé abstractif peut uniquement reprendre des phrases à l’identique.",
+          "L’analyse des sentiments énumère toutes les personnes nommées dans le texte.",
+          "La détection PII repère des données comme les numéros de téléphone et adresses pour permettre leur masquage.",
+          "La détection de la langue indique dans quelle langue un passage est écrit."
+        ],
+        "columns": [
+          "Oui",
+          "Non"
+        ],
+        "skillLabel": "Techniques d’analyse de texte"
+      },
+      "AI901-T2-035": {
+        "stem": "Dans le portail, une équipe modifie les instructions et la température du modèle et observe les variations de réponse avant de partager le code. Où travaille-t-elle ?",
+        "explanation": "Le terrain de jeu permet de tester sans code des invites et réglages sur un modèle déployé. Les autres outils servent à la supervision, à l’extraction ou aux voix.",
+        "options": [
+          "Dans les alertes Azure Monitor",
+          "Dans l’outil de voix personnalisée du projet dans Speech Studio",
+          "Dans l’analyseur Content Understanding",
+          "Dans le terrain de jeu du modèle du portail Foundry"
+        ],
+        "skillLabel": "Déploiement d’un modèle"
+      },
+      "AI901-T2-036": {
+        "stem": "Une application transcrit régulièrement mal les termes médicaux des médecins. Que devrait faire l’équipe ?",
+        "explanation": "Le jargon et le bruit de fond peuvent poser problème au modèle de base. Un modèle vocal personnalisé entraîné sur des données acoustiques, linguistiques et de prononciation améliore la précision.",
+        "options": [
+          "Réduire la température du modèle",
+          "Passer du temps réel aux lots pour que l’audio soit lu deux fois",
+          "Entraîner un modèle vocal personnalisé avec du vocabulaire et de l’audio spécialisés",
+          "Utiliser une autre voix neuronale"
+        ],
+        "skillLabel": "Azure Speech dans Foundry Tools"
+      },
+      "AI901-T2-037": {
+        "stem": "Que fait l’étape d’extraction du contenu de Content Understanding pour les documents ? (Choisissez deux réponses.)",
+        "explanation": "L’extraction utilise l’OCR, détecte les marques de sélection, codes-barres et formules et reconnaît des éléments de mise en page comme les paragraphes, sections et tableaux.",
+        "options": [
+          "Reconnaît la mise en page, dont les tableaux et paragraphes",
+          "Génère de nouvelles images marketing",
+          "Lit le texte par reconnaissance optique de caractères",
+          "Convertit chaque page en parole pour l’accessibilité"
+        ],
+        "skillLabel": "Extraction de contenu"
+      },
+      "AI901-T2-038": {
+        "stem": "Pour chaque affirmation sur les six principes, choisissez Oui si elle est vraie ou Non si elle est fausse.",
+        "explanation": "Les six principes sont l’équité, la fiabilité et la sécurité, la confidentialité et la sécurité, l’inclusivité, la transparence et la responsabilité. Respecter l’un ne garantit pas les autres. La transparence suppose des explications utiles sans imposer de publier toutes les données. L’inclusivité va au-delà de la majorité.",
+        "rows": [
+          "La transparence exige de publier toutes les données d’entraînement.",
+          "Un système peut être équitable envers chaque groupe tout en restant peu fiable.",
+          "L’inclusivité est assurée dès qu’un système fonctionne bien pour la majorité des utilisateurs.",
+          "La norme d’IA responsable de Microsoft repose sur six principes."
+        ],
+        "columns": [
+          "Oui",
+          "Non"
+        ],
+        "skillLabel": "Principes d’IA responsable"
+      },
+      "AI901-T2-039": {
+        "stem": "Un détaillant doit résumer deux millions d’avis produits pour demain et privilégie le coût à la vitesse. Quel déploiement convient le mieux ?",
+        "explanation": "Les déploiements Batch traitent de grands travaux asynchrones à partir d’un fichier avec un objectif de 24 heures pour environ la moitié du tarif Global Standard. Le mode approvisionné réserve de la capacité pour un trafic régulier en temps réel.",
+        "options": [
+          "Global Batch",
+          "Developer",
+          "Standard",
+          "Global Provisioned"
+        ],
+        "skillLabel": "Options de déploiement"
+      },
+      "AI901-T2-040": {
+        "stem": "Une équipe veut que les employés utilisent son agent terminé dans Microsoft Teams. Que faire ?",
+        "explanation": "La publication fournit un point de terminaison stable. Les agents publiés peuvent être partagés via Microsoft Teams, Microsoft Copilot et le registre d’agents Entra.",
+        "options": [
+          "Déplacer l’agent vers un déploiement Batch",
+          "Le reconstruire comme modèle vocal personnalisé",
+          "Exporter ses instructions en PDF",
+          "Publier l’agent et le partager dans Teams"
+        ],
+        "skillLabel": "Publication des agents"
+      },
+      "AI901-T2-041": {
+        "stem": "Quelle tâche relève typiquement de l’IA générative ?",
+        "explanation": "L’IA générative crée de nouveaux contenus comme du texte, des images ou du code à partir d’une invite. Le tri, la détection de langue et le comptage de mots relèvent de l’analyse.",
+        "options": [
+          "Détecter la langue d’un ticket d’assistance",
+          "Trier les factures du mois passé par montant décroissant",
+          "Compter les occurrences d’un mot",
+          "Rédiger une réponse à un avis client dans le ton de la marque"
+        ],
+        "skillLabel": "IA générative et agentique"
+      },
+      "AI901-T2-042": {
+        "stem": "Pour chaque affirmation sur le déploiement et l’appel de modèles dans Foundry, choisissez Oui si elle est vraie ou Non si elle est fausse.",
+        "explanation": "L’argument model indique le nom du déploiement, par exemple gpt-5-mini. Un même point de terminaison de projet dessert les modèles et les agents. Les modèles du catalogue se déploient tels quels et ceux vendus par Azure s’exécutent sur Azure sans exiger vos serveurs.",
+        "rows": [
+          "Les appels de modèles et les agents utilisent le même point de terminaison de projet.",
+          "Tous les modèles du catalogue exigent un ajustement fin avant déploiement.",
+          "Le paramètre model de responses.create désigne le déploiement à appeler.",
+          "Un déploiement est une copie du modèle à héberger obligatoirement sur vos propres serveurs."
+        ],
+        "columns": [
+          "Oui",
+          "Non"
+        ],
+        "skillLabel": "Déploiement d’un modèle"
+      },
+      "AI901-T2-043": {
+        "stem": "Un développeur envoie 14 photos dans une seule requête conversationnelle à un modèle doté de vision. Que se passe-t-il ?",
+        "explanation": "Le guide de vision de Microsoft fixe la limite à dix images par requête conversationnelle. Répartissez les séries plus grandes sur plusieurs requêtes.",
+        "options": [
+          "Le modèle lit les 14 en faible résolution uniquement",
+          "Les images sont traitées en deux lots de sept",
+          "Seule la première est lue et les treize autres sont ignorées sans avertissement",
+          "La requête dépasse la limite de 10 images par requête conversationnelle"
+        ],
+        "skillLabel": "Entrée visuelle"
+      },
+      "AI901-T2-044": {
+        "stem": "Quelle fonctionnalité Azure Speech est conçue pour des conversations orales rapides et naturelles entre une personne et un agent ?",
+        "explanation": "Voice Live crée des interfaces conversationnelles naturelles avec des échanges rapides entre humain et agent. Les agents vocaux basés sur des invites passent par cette fonctionnalité.",
+        "options": [
+          "Identification de la langue",
+          "Voice Live",
+          "Évaluation de la prononciation",
+          "Transcription par lots"
+        ],
+        "skillLabel": "Prompts vocaux"
+      },
+      "AI901-T2-045": {
+        "stem": "Une entreprise de médias veut découper une longue vidéo en scènes pour décrire chacune séparément. Quel réglage de l’analyseur le permet ?",
+        "explanation": "La segmentation découpe les documents ou vidéos en sections logiques, comme les scènes d’une vidéo, pour les traiter individuellement. Elle se configure avec enableSegment.",
+        "options": [
+          "Segmentation",
+          "Évaluation de la confiance",
+          "Ancrage",
+          "Filtrage de contenu"
+        ],
+        "skillLabel": "Audio et vidéo"
+      },
+      "AI901-T2-046": {
+        "stem": "Les clients doivent pouvoir choisir comment le système d’IA d’une entreprise utilise leurs données personnelles. Quel principe d’IA responsable l’exige ?",
+        "explanation": "Les lois sur la vie privée exigent de la transparence sur la collecte, l’utilisation et le stockage des données et donnent aux consommateurs un contrôle sur leur usage. Cela relève du principe de confidentialité et de sécurité.",
+        "options": [
+          "Fiabilité et sécurité",
+          "Responsabilité",
+          "Confidentialité et sécurité",
+          "Inclusivité"
+        ],
+        "skillLabel": "Confidentialité et sécurité"
+      },
+      "AI901-T2-047": {
+        "stem": "Quels critères doivent guider le choix d’un modèle dans le catalogue Foundry ? (Choisissez deux réponses.)",
+        "explanation": "Choisissez un modèle adapté à la tâche et disponible dans un type de déploiement et une région utilisables. Une plus grande taille ne garantit pas de meilleurs résultats et Agent Service fonctionne avec de nombreux fournisseurs.",
+        "options": [
+          "Les modèles d’un même fournisseur sont incompatibles avec les agents",
+          "Le modèle ayant le plus de paramètres est toujours le meilleur pour toute tâche",
+          "Les types de déploiement et régions où le modèle est disponible",
+          "Les types d’entrée et de sortie exigés par la tâche comme les images ou l’audio"
+        ],
+        "skillLabel": "Choix du modèle"
+      },
+      "AI901-T2-048": {
+        "stem": "Pour chaque affirmation sur les agents Foundry, choisissez Oui si elle est vraie ou Non si elle est fausse.",
+        "explanation": "Les agents vocaux basés sur des invites utilisent Voice Live. Les versions sont enregistrées comme instantanés pour permettre un retour en arrière. Ces agents ne nécessitent aucune gestion du calcul et Agent Service accepte de nombreux modèles du catalogue, dont GPT-4o, Llama et DeepSeek.",
+        "rows": [
+          "Un agent vocal basé sur une invite se connecte via Voice Live pour les conversations orales.",
+          "Un agent basé sur une invite exige de gérer le calcul de son conteneur.",
+          "Les versions permettent de rétablir une ancienne définition de l’agent.",
+          "Les agents peuvent uniquement utiliser des modèles créés par Microsoft."
+        ],
+        "columns": [
+          "Oui",
+          "Non"
+        ],
+        "skillLabel": "Types d’agents"
+      },
+      "AI901-T2-049": {
+        "stem": "Quelles tâches relèvent de l’analyse par vision par ordinateur plutôt que de la génération d’images ? (Choisissez deux réponses.)",
+        "explanation": "La lecture de texte par OCR et la description d’une image existante analysent une entrée visuelle. Créer un logo ou une illustration produit une nouvelle image et relève de la génération.",
+        "options": [
+          "Lire le texte d’un panneau sur une photo",
+          "Décrire ce qui se passe dans une image",
+          "Créer une illustration pour l’en-tête d’un billet de blog",
+          "Créer un logo à partir d’une description écrite"
+        ],
+        "skillLabel": "Vision par ordinateur et génération d’images"
+      },
+      "AI901-T2-050": {
+        "stem": "Quel rôle de message contient la question saisie par une personne dans une application de conversation ?",
+        "explanation": "Dans une conversation, le message système contient les instructions, le message utilisateur la demande de la personne et les messages de l’assistant les réponses du modèle.",
+        "options": [
+          "Utilisateur",
+          "Assistant",
+          "Système",
+          "Outil de développement"
+        ],
+        "skillLabel": "Prompts système et utilisateur"
+      },
+      "AI901-D-001": {
+        "stem": "Qu’est-ce qui distingue l’IA générative d’un modèle qui se limite à classer des entrées ?",
+        "explanation": "L’IA générative produit du contenu inédit en réponse à une invite. Un modèle de classification attribue à chaque entrée une étiquette parmi celles qu’il connaît.",
+        "options": [
+          "Elle répond uniquement à propos de ses données d’entraînement",
+          "Elle exige des exemples étiquetés dans chaque invite",
+          "Elle étiquette les entrées selon les catégories apprises à l’entraînement",
+          "Elle crée de nouveaux contenus comme du texte, des images ou du code"
+        ],
+        "skillLabel": "Fonctionnement des modèles génératifs"
+      },
+      "AI901-D-002": {
+        "stem": "Une équipe veut que son agent appelle des fonctionnalités Azure Language comme outils. Que propose Azure Language à cet effet ?",
+        "explanation": "Les fonctionnalités Azure Language sont disponibles sous forme d’outils dans le serveur MCP Azure Language, à distance via le catalogue d’outils Foundry ou sur un serveur local.",
+        "options": [
+          "Projet vocal Speech Studio",
+          "Analyseur prédéfini Content Understanding",
+          "Déploiement Global Batch",
+          "Serveur MCP Azure Language"
+        ],
+        "skillLabel": "Applications d’analyse de texte"
+      },
+      "AI901-D-003": {
+        "stem": "Quel élément fait partie des six principes d’IA responsable de Microsoft ?",
+        "explanation": "Les six principes sont l’équité, la fiabilité et la sécurité, la confidentialité et la sécurité, l’inclusivité, la transparence et la responsabilité. Rentabilité et mise à l’échelle sont des objectifs commerciaux.",
+        "options": [
+          "Rentabilité",
+          "Fiabilité et sécurité",
+          "Extensibilité",
+          "Explicabilité à la demande"
+        ],
+        "skillLabel": "Principes d’IA responsable"
+      },
+      "AI901-D-004": {
+        "stem": "Une ville veut une application avertissant les conducteurs lorsqu’une caméra repère un piéton sur le passage protégé. Quel traitement d’IA faut-il ?",
+        "explanation": "Détecter des personnes sur des images de caméra relève de la vision par ordinateur, plus précisément de la détection d’objets.",
+        "options": [
+          "Vision par ordinateur",
+          "Synthèse vocale",
+          "Analyse de texte",
+          "Reconnaissance vocale"
+        ],
+        "skillLabel": "Charges de travail d’IA"
+      },
+      "AI901-D-005": {
+        "stem": "Une invite demande au modèle de classer un avis sans donner d’exemple. Comment appelle-t-on cette technique ?",
+        "explanation": "Une invite sans exemple est dite zero-shot. Avec un exemple d’entrée et de sortie, elle devient one-shot, et avec quelques exemples, few-shot.",
+        "options": [
+          "Génération augmentée par récupération",
+          "Invite zero-shot",
+          "Ajustement fin",
+          "Invite few-shot"
+        ],
+        "skillLabel": "Prompts système et utilisateur"
+      },
+      "AI901-D-006": {
+        "stem": "Qu’est-ce qu’un agent dans Microsoft Foundry ?",
+        "explanation": "Microsoft décrit un agent comme un modèle associé à des consignes et des outils qui peut raisonner sur une demande et agir.",
+        "options": [
+          "Un modèle d’invite enregistré qui renseigne des variables utilisateur",
+          "Un déploiement de modèle avec message système fixe et sans outils",
+          "Un workflow aux étapes fixes toujours exécutées dans le même ordre",
+          "Un modèle associé à des consignes et des outils capable de raisonner et d’agir"
+        ],
+        "skillLabel": "Composants d’un agent"
+      },
+      "AI901-D-007": {
+        "stem": "Quels formats d’image peut-on envoyer à un modèle conversationnel doté de vision ?",
+        "explanation": "Les formats pris en charge incluent JPEG, PNG, GIF dont seule la première image est utilisée, et WEBP.",
+        "options": [
+          "JPEG et PNG uniquement",
+          "JPEG, PNG et GIF animé avec toutes ses images",
+          "JPEG, PNG, GIF limité à la première image et WEBP",
+          "JPEG, PNG, BMP et TIFF"
+        ],
+        "skillLabel": "Entrée visuelle"
+      },
+      "AI901-D-008": {
+        "stem": "En quoi Azure Content Understanding dans Foundry Tools transforme-t-il du contenu non structuré ?",
+        "explanation": "Content Understanding utilise l’IA générative pour transformer documents, images, vidéos et sons en une sortie au format choisi par l’utilisateur, exploitable pour l’automatisation et l’analyse.",
+        "options": [
+          "Un modèle ajusté pour chaque type de document",
+          "Une copie traduite de chaque fichier",
+          "Une sortie dans un format défini par l’utilisateur, comme un schéma de champs",
+          "Un index vectoriel interrogeable hébergé par le service"
+        ],
+        "skillLabel": "Content Understanding"
+      },
+      "AI901-D-009": {
+        "stem": "Pourquoi une application convertirait-elle des documents en plongements vectoriels ?",
+        "explanation": "Les plongements représentent les textes par des vecteurs numériques en rapprochant ceux dont le sens est similaire. La comparaison des vecteurs repère les passages les plus pertinents pour une question.",
+        "options": [
+          "Pour les compresser dans un fichier plus petit",
+          "Pour en supprimer les données personnelles",
+          "Pour trouver les documents dont le sens est proche de la question posée",
+          "Pour traduire les documents avant stockage"
+        ],
+        "skillLabel": "Plongements"
+      },
+      "AI901-D-010": {
+        "stem": "Pour des raisons de conformité, un cabinet juridique doit détecter la langue et analyser les sentiments sur site. Quelle solution le permet ?",
+        "explanation": "Azure Language propose des conteneurs Docker pour l’analyse des sentiments, la détection de langue, l’extraction d’expressions clés et le résumé, ce qui rapproche le traitement des données.",
+        "options": [
+          "Terrain de jeu Foundry",
+          "Avatar de synthèse vocale",
+          "Déploiements Global Standard dans une région de l’UE",
+          "Conteneurs Docker Azure Language"
+        ],
+        "skillLabel": "Applications d’analyse de texte"
+      },
+      "AI901-D-011": {
+        "stem": "Un modèle de reconnaissance faciale présente un taux d’erreur bien supérieur pour les personnes à la peau plus foncée. Quel principe est principalement enfreint ?",
+        "explanation": "Des écarts de qualité de service entre groupes démographiques peuvent affecter différemment des personnes comparables. Ce problème d’équité se repère en mesurant les taux d’erreur par groupe.",
+        "options": [
+          "Responsabilité",
+          "Transparence",
+          "Équité",
+          "Confidentialité et sécurité"
+        ],
+        "skillLabel": "Équité"
+      },
+      "AI901-D-012": {
+        "stem": "Un hôtel veut savoir que des clients ont apprécié la piscine mais critiqué le petit-déjeuner dans le même avis. Quelle fonctionnalité dépasse le sentiment global pour le révéler ?",
+        "explanation": "La fouille d’opinions fait partie de l’analyse des sentiments. Elle relie des opinions positives ou négatives à des aspects précis du texte comme la piscine ou le petit-déjeuner.",
+        "options": [
+          "Liaison d’entités",
+          "Fouille d’opinions",
+          "Extraction d’expressions clés",
+          "Détection de la langue"
+        ],
+        "skillLabel": "Techniques d’analyse de texte"
+      },
+      "AI901-D-013": {
+        "stem": "Quelle instruction suit la recommandation de précision de Microsoft pour les invites ?",
+        "explanation": "Microsoft conseille d’être précis et de laisser peu de place à l’interprétation. Indiquer le format, la longueur et le public répond à ce conseil.",
+        "options": [
+          "Écris quelque chose sur ce courriel pour un responsable",
+          "Dis-moi de façon utile ce que dit ce courriel",
+          "Résume ce courriel",
+          "Résume ce courriel en trois puces pour un responsable"
+        ],
+        "skillLabel": "Prompts système et utilisateur"
+      },
+      "AI901-D-014": {
+        "stem": "Dans l’exemple Python, quelle classe contient le modèle et les instructions fournis à create_version ?",
+        "explanation": "L’exemple appelle project.agents.create_version(agent_name=..., definition=PromptAgentDefinition(model=..., instructions=...)).",
+        "options": [
+          "PromptAgentDefinition",
+          "DefaultAzureCredential",
+          "DeploymentSku",
+          "ConversationClient"
+        ],
+        "skillLabel": "Application cliente d’un agent"
+      },
+      "AI901-D-015": {
+        "stem": "Quel est l’effet de la valeur auto du paramètre detail pour une image dans une requête de vision ?",
+        "explanation": "Avec auto, la valeur par défaut, le modèle choisit entre low et high en fonction de la taille de l’image fournie.",
+        "options": [
+          "Le modèle utilise toujours la résolution maximale",
+          "L’image est ignorée si elle est grande",
+          "L’image est d’abord transformée en légende",
+          "Le modèle choisit low ou high selon la taille de l’image"
+        ],
+        "skillLabel": "Entrée visuelle"
+      },
+      "AI901-D-016": {
+        "stem": "Pour quel contenu Content Understanding accepte-t-il la méthode Extract, qui renvoie les valeurs telles qu’elles apparaissent ?",
+        "explanation": "Extract s’applique uniquement aux documents. Pour l’audio et la vidéo, les champs sont produits avec Classify ou Generate.",
+        "options": [
+          "Documents",
+          "Vidéo",
+          "Tous les types de contenu sans distinction",
+          "Audio"
+        ],
+        "skillLabel": "Extraction de champs"
+      },
+      "AI901-D-017": {
+        "stem": "Une entreprise a un volume de trafic élevé et stable et exige une faible variation de latence. Quel déploiement convient ?",
+        "explanation": "Les déploiements Provisioned réservent de la capacité en unités de débit approvisionnées (PTU). Le débit devient prévisible et la latence varie moins. Les offres Standard fonctionnent selon la capacité disponible et conviennent aux pics de trafic.",
+        "options": [
+          "Provisioned avec unités de débit réservées",
+          "Developer avec durée de vie de 24 heures",
+          "Standard avec facturation au jeton et service sans garantie de capacité",
+          "Batch avec objectif de 24 heures"
+        ],
+        "skillLabel": "Options de déploiement"
+      },
+      "AI901-D-018": {
+        "stem": "Il faut transcrire rapidement un fichier de messagerie vocale sans attendre un traitement nocturne. Quelle option convient le mieux à cet enregistrement ?",
+        "explanation": "La transcription rapide traite les fichiers audio préenregistrés avec un résultat rapide. Les lots conviennent aux grands volumes asynchrones et le temps réel aux flux audio.",
+        "options": [
+          "Voix personnalisée",
+          "Transcription rapide",
+          "Synthèse vocale",
+          "Transcription en temps réel d’un flux"
+        ],
+        "skillLabel": "Azure Speech dans Foundry Tools"
+      },
+      "AI901-D-019": {
+        "stem": "Les responsables d’un modèle de crédit veulent connaître les variables qui influencent le plus ses décisions globalement et pour un demandeur précis. Quel principe soutient cette interprétabilité ?",
+        "explanation": "L’interprétabilité explique les prédictions globales et individuelles. Elle fait partie de la transparence et aide à comprendre comment et pourquoi le système agit ainsi.",
+        "options": [
+          "Fiabilité et sécurité",
+          "Équité",
+          "Inclusivité",
+          "Transparence"
+        ],
+        "skillLabel": "Transparence"
+      },
+      "AI901-D-020": {
+        "stem": "Une application rencontre le terme « Mercury » et doit déterminer s’il désigne la planète ou l’élément chimique, avec un lien vers une page de référence. Quelle fonctionnalité utiliser ?",
+        "explanation": "La liaison d’entités lève l’ambiguïté sur une entité du texte et l’associe à une référence connue. Dans Azure Language, il s’agit d’une page Wikipédia.",
+        "options": [
+          "Extraction d’expressions clés",
+          "Détection de la langue",
+          "Analyse des sentiments",
+          "Liaison d’entités"
+        ],
+        "skillLabel": "Techniques d’analyse de texte"
+      },
+      "AI901-D-021": {
+        "stem": "Pourquoi demander au modèle de citer le passage source qui appuie chaque affirmation ?",
+        "explanation": "Demander une citation près de chaque affirmation réduit le risque d’invention et permet de comparer les propos aux sources.",
+        "options": [
+          "Les citations permettent d’utiliser des sources extérieures à l’invite",
+          "Les citations favorisent des affirmations étayées et facilitent le repérage des erreurs",
+          "Les citations empêchent toute erreur du modèle",
+          "Les citations réduisent le nombre de jetons de la réponse"
+        ],
+        "skillLabel": "Prompts système et utilisateur"
+      },
+      "AI901-D-022": {
+        "stem": "Plusieurs agents d’un projet ont besoin des mêmes outils avec une gestion centralisée des accès et versions. Que propose Foundry ?",
+        "explanation": "Une boîte à outils réunit les outils dans un ensemble réutilisable accessible par un point de terminaison managé compatible MCP. Elle centralise l’authentification, la gouvernance et les versions.",
+        "options": [
+          "Déploiement Global Batch",
+          "Une voix personnalisée",
+          "Une boîte à outils",
+          "Un schéma d’analyseur"
+        ],
+        "skillLabel": "Outils des agents"
+      },
+      "AI901-D-023": {
+        "stem": "Une application dispose d’une image sur disque local sans URL web. Comment l’envoyer à un modèle doté de vision ?",
+        "explanation": "Les images locales peuvent être encodées en base64 puis transmises dans la partie image via une URL de données comme data:image/jpeg;base64,...",
+        "options": [
+          "Transmettre le chemin du fichier local comme URL d’image",
+          "La charger dans le travail d’ajustement du modèle",
+          "L’encoder en base64 dans une URL de données",
+          "L’envoyer comme texte du message système"
+        ],
+        "skillLabel": "Entrée visuelle"
+      },
+      "AI901-D-024": {
+        "stem": "Une équipe photographie des plaques signalétiques d’équipements et veut récupérer les numéros de modèle et de série sous forme de données. Quel outil Foundry convient ?",
+        "explanation": "Content Understanding extrait des informations des images, documents, sons et vidéos et renvoie des champs tels que les numéros de modèle et de série.",
+        "options": [
+          "Un modèle de plongement indexant les photos",
+          "Une modification gpt-image avec masque sur la plaque",
+          "Content Understanding pour analyser les images",
+          "La reconnaissance d’entités nommées Azure Language appliquée aux photos"
+        ],
+        "skillLabel": "Images"
+      },
+      "AI901-D-025": {
+        "stem": "Une équipe a ajusté un modèle et souhaite seulement l’évaluer à faible coût pendant une journée. Quel déploiement est prévu pour cela ?",
+        "explanation": "Le type Developer est réservé à l’évaluation des modèles ajustés. Il est peu coûteux, sans SLA ni garantie de résidence des données, et le déploiement est automatiquement supprimé après 24 heures.",
+        "options": [
+          "Data Zone Standard",
+          "Developer",
+          "Regional Provisioned",
+          "Global Provisioned"
+        ],
+        "skillLabel": "Options de déploiement"
+      },
+      "AI901-D-026": {
+        "stem": "Quelles voix Azure Speech utilisent l’apprentissage profond pour ressembler à une voix humaine ?",
+        "explanation": "La synthèse vocale utilise des voix neuronales au rendu naturel issues de réseaux de neurones profonds. Cela inclut les voix standard et personnalisées.",
+        "options": [
+          "Voix neuronales",
+          "Analyseurs prédéfinis",
+          "Voix phonémiques",
+          "Voix par lots"
+        ],
+        "skillLabel": "Azure Speech dans Foundry Tools"
+      },
+      "AI901-D-027": {
+        "stem": "Qui répond du comportement d’un système d’IA après son déploiement ?",
+        "explanation": "Selon le principe de responsabilité, les personnes et organisations qui conçoivent et déploient un système d’IA répondent de son fonctionnement. Un modèle ne peut pas porter cette responsabilité.",
+        "options": [
+          "Les utilisateurs qui saisissent les invites chaque jour",
+          "Le modèle d’IA lui-même",
+          "Les personnes qui le conçoivent et le déploient",
+          "Le fournisseur des puces informatiques"
+        ],
+        "skillLabel": "Responsabilité"
+      },
+      "AI901-D-028": {
+        "stem": "Quelle capacité transforme les paroles en texte ?",
+        "explanation": "La reconnaissance vocale, ou conversion de la parole en texte, transcrit l’audio. La synthèse, les avatars et les voix neuronales produisent de la parole à partir de texte.",
+        "options": [
+          "Voix neuronale",
+          "Synthèse vocale",
+          "Avatar de synthèse vocale",
+          "Reconnaissance vocale"
+        ],
+        "skillLabel": "Fonctionnalités vocales"
+      },
+      "AI901-D-029": {
+        "stem": "Un développeur rencontre une erreur d’authentification en exécutant l’exemple Python. Quelle étape a-t-il probablement oubliée ?",
+        "explanation": "Les exemples utilisent DefaultAzureCredential qui récupère l’identité de l’interface Azure CLI. La connexion avec az login avant d’exécuter le script fait partie des étapes indiquées.",
+        "options": [
+          "Augmenter la température",
+          "Créer un deuxième projet",
+          "Se connecter avec az login",
+          "Ajouter quelques exemples à l’invite"
+        ],
+        "skillLabel": "Client de conversation du SDK Foundry"
+      },
+      "AI901-D-030": {
+        "stem": "Quelle consigne serait la plus utile pour un agent d’assistance informatique à mission limitée ?",
+        "explanation": "Des consignes utiles précisent le rôle de l’agent, ses tâches et la conduite à tenir hors de son périmètre. Des consignes vagues le laissent deviner.",
+        "options": [
+          "Tu es un assistant serviable",
+          "Réponds à chaque question de chaque employé de la manière la plus complète et utile possible",
+          "Sois créatif et surprenant",
+          "Aide le personnel pour les mots de passe et les imprimantes. Transmets le reste au service d’assistance"
+        ],
+        "skillLabel": "Instructions des agents"
+      },
+      "AI901-D-031": {
+        "stem": "Où tester des invites de génération d’images sans code dans le portail Foundry ?",
+        "explanation": "On peut générer des images via l’API de génération d’images, l’API Responses ou le terrain de jeu Images du portail Foundry.",
+        "options": [
+          "La page des quotas",
+          "Speech Studio",
+          "Le terrain de jeu Images",
+          "La vue des traces des agents"
+        ],
+        "skillLabel": "Création de sorties visuelles"
+      },
+      "AI901-D-032": {
+        "stem": "Quels formats de sortie Content Understanding propose-t-il pour ses résultats ?",
+        "explanation": "Le contenu peut être renvoyé en Markdown pour la recherche et la récupération ou en JSON structuré selon le schéma défini pour l’automatisation et l’analyse.",
+        "options": [
+          "HTML pour la recherche et XML conforme à votre schéma",
+          "Pages HTML pour la recherche et documents XML correspondant à votre schéma",
+          "Texte brut uniquement sans valeurs de champs",
+          "Markdown pour la recherche et JSON conforme à votre schéma"
+        ],
+        "skillLabel": "Application légère d’extraction"
+      },
+      "AI901-D-033": {
+        "stem": "Un écrivain veut obtenir des idées d’histoires plus variées et imaginatives. Quel changement l’aidera le plus ?",
+        "explanation": "Une température élevée rend les résultats plus aléatoires et variés, ce qui convient aux tâches créatives comme la fiction. La température est réglable de 0 à 2.",
+        "options": [
+          "Réduire le nombre maximal de jetons de sortie",
+          "Supprimer l’invite utilisateur",
+          "Augmenter la température",
+          "Réduire la température à 0"
+        ],
+        "skillLabel": "Paramètres de configuration"
+      },
+      "AI901-D-034": {
+        "stem": "Quelle fonctionnalité Azure Speech transforme du texte en vidéo d’une personne photoréaliste qui parle ?",
+        "explanation": "L’avatar de synthèse vocale convertit le texte en vidéo numérique d’un humain photoréaliste parlant d’une voix naturelle, en temps réel ou par lots.",
+        "options": [
+          "Reconnaissance vocale personnalisée",
+          "Avatar de synthèse vocale",
+          "Identification de la langue",
+          "Traduction vocale"
+        ],
+        "skillLabel": "Azure Speech dans Foundry Tools"
+      },
+      "AI901-D-035": {
+        "stem": "Un attaquant saisit des instructions pour qu’un assistant conversationnel ignore ses règles. Quel principe soutient un test de résistance à cette tentative ?",
+        "explanation": "La fiabilité et la sécurité incluent la résistance aux manipulations nuisibles et la réaction sûre aux entrées inattendues. Tester les tentatives de contournement des règles vérifie ces propriétés.",
+        "options": [
+          "Inclusivité",
+          "Transparence",
+          "Fiabilité et sécurité",
+          "Équité"
+        ],
+        "skillLabel": "Fiabilité et sécurité"
+      },
+      "AI901-D-036": {
+        "stem": "Une équipe produit veut une voix propre à sa marque pour son assistant téléphonique. Quelle option de synthèse vocale convient ?",
+        "explanation": "Une voix personnalisée permet de créer une voix reconnaissable et unique pour une marque. Les voix standard sont prêtes à l’emploi et communes à tous.",
+        "options": [
+          "Transcription par lots",
+          "Une voix standard de la galerie",
+          "Une voix personnalisée",
+          "Identification de la langue"
+        ],
+        "skillLabel": "Fonctionnalités vocales"
+      },
+      "AI901-D-037": {
+        "stem": "Quel package pip le démarrage rapide Foundry actuel installe-t-il pour Python ?",
+        "explanation": "Le démarrage rapide installe azure-ai-projects (version 2.x) qui utilise l’API des projets Foundry. Le client unifié a remplacé d’anciens packages dont azure-ai-generative.",
+        "options": [
+          "azure-ai-projects",
+          "azure-storage-blob",
+          "azure-cognitiveservices-speech",
+          "azure-ai-generative"
+        ],
+        "skillLabel": "Client de conversation du SDK Foundry"
+      },
+      "AI901-D-038": {
+        "stem": "Avant de publier un agent qui utilise un outil de serveur MCP, que faire dans le terrain de jeu ?",
+        "explanation": "Microsoft indique que les intégrations MCP peuvent être testées directement dans le terrain de jeu pour vérifier la connexion, les permissions et le comportement avant publication.",
+        "options": [
+          "Passer le déploiement en mode Developer",
+          "Vérifier que l’outil se connecte et renvoie ce dont l’agent a besoin",
+          "Supprimer les consignes de l’agent pour réduire la consommation de jetons des appels",
+          "Supprimer les versions antérieures de l’agent"
+        ],
+        "skillLabel": "Tests des agents"
+      },
+      "AI901-D-039": {
+        "stem": "Quel paramètre définit le nombre d’images renvoyées par une requête de génération d’images ?",
+        "explanation": "Le paramètre n fixe le nombre d’images entre 1 et 10. Le paramètre size définit les dimensions, quality sélectionne low, medium ou high et output_format choisit PNG ou JPEG.",
+        "options": [
+          "output_format",
+          "n",
+          "size",
+          "quality"
+        ],
+        "skillLabel": "Création de sorties visuelles"
+      },
+      "AI901-D-040": {
+        "stem": "Quel outil complète le portail Foundry pour améliorer les analyseurs personnalisés par étiquetage des données, notamment pour les équipes qui quittent Document Intelligence ?",
+        "explanation": "Content Understanding Studio est optimisé pour améliorer les analyseurs, notamment via l’étiquetage des données. Il facilite la transition depuis Document Intelligence.",
+        "options": [
+          "Le terrain de jeu des agents",
+          "Speech Studio",
+          "Le concepteur Azure Machine Learning",
+          "Content Understanding Studio"
+        ],
+        "skillLabel": "Content Understanding"
+      },
+      "AI901-D-041": {
+        "stem": "Les réponses d’un modèle déployé s’interrompent régulièrement au milieu d’une phrase. Quel réglage vérifier en premier ?",
+        "explanation": "Une limite de jetons de sortie trop basse tronque la réponse. Le guide de vision de Microsoft recommande par exemple de définir le maximum de jetons pour éviter cette coupure.",
+        "options": [
+          "Le nombre maximal de jetons de sortie",
+          "Le nombre d’exemples few-shot dans l’invite",
+          "La région du déploiement",
+          "La température"
+        ],
+        "skillLabel": "Paramètres de configuration"
+      },
+      "AI901-D-042": {
+        "stem": "Par quel moyen un agent vocal basé sur une invite se connecte-t-il pour ses sessions orales en temps réel ?",
+        "explanation": "Ces agents utilisent Voice Live via une connexion WebSocket en temps réel au lieu d’envoyer des requêtes textuelles individuelles.",
+        "options": [
+          "Une file du Stockage Azure",
+          "Voice Live via WebSocket",
+          "L’API REST de transcription par lots",
+          "Le point de terminaison de génération d’images"
+        ],
+        "skillLabel": "Prompts vocaux"
+      },
+      "AI901-D-043": {
+        "stem": "Une équipe adapte son assistant vocal pour qu’il fonctionne aussi pour les personnes qui bégaient. Quel principe cela soutient-il ?",
+        "explanation": "L’inclusivité consiste à concevoir une IA utilisable par tous, notamment lorsque la parole, la vision, l’audition ou la mobilité diffèrent de celles de la majorité.",
+        "options": [
+          "Transparence",
+          "Inclusivité",
+          "Confidentialité et sécurité",
+          "Responsabilité"
+        ],
+        "skillLabel": "Inclusion"
+      },
+      "AI901-D-044": {
+        "stem": "Un modèle étiquette chaque photo « chat », « chien » ou « oiseau » sans indiquer où est l’animal. De quelle tâche de vision s’agit-il ?",
+        "explanation": "La classification attribue une étiquette à l’image entière. La détection d’objets renvoie aussi l’emplacement de chaque objet.",
+        "options": [
+          "Génération d’images",
+          "Reconnaissance optique de caractères",
+          "Classification d’images",
+          "Détection d’objets"
+        ],
+        "skillLabel": "Vision par ordinateur et génération d’images"
+      },
+      "AI901-D-045": {
+        "stem": "Quel format prend le point de terminaison d’un projet Foundry ?",
+        "explanation": "Le format est https://<resource-name>.services.ai.azure.com/api/projects/<project-name>. L’hôte portal.azure.com correspond au portail Azure, azurewebsites.net à App Service et openai.azure.com/openai/deployments à Azure OpenAI.",
+        "options": [
+          "https://portal.azure.com/<resource-name>/<project-name>",
+          "https://<project-name>.azurewebsites.net/api/chat",
+          "https://<resource-name>.services.ai.azure.com/api/projects/<project-name>",
+          "https://<resource-name>.openai.azure.com/openai/deployments/<project-name>"
+        ],
+        "skillLabel": "Client de conversation du SDK Foundry"
+      },
+      "AI901-D-046": {
+        "stem": "Que fournit la publication d’un agent à une application cliente ?",
+        "explanation": "La publication fait de l’agent une ressource managée dotée d’un point de terminaison stable qui hérite des contrôles d’identité et d’accès du projet.",
+        "options": [
+          "Un quota de jetons par minute plus élevé",
+          "Un nouveau projet Foundry",
+          "Une copie ajustée du modèle",
+          "Un point de terminaison stable à appeler"
+        ],
+        "skillLabel": "Publication des agents"
+      },
+      "AI901-D-047": {
+        "stem": "Une requête d’image est refusée avec l’erreur content_policy_violation. Quelle est la cause ?",
+        "explanation": "Les invites et les images générées passent par une modération. Une requête bloquée renvoie content_policy_violation ou une erreur contentFilter.",
+        "options": [
+          "La taille demandée est incompatible avec le modèle",
+          "Le système de sécurité a filtré l’invite ou l’image",
+          "Les dimensions du masque différaient de celles de l’image",
+          "Le déploiement a atteint sa limite par défaut de cinq images par minute"
+        ],
+        "skillLabel": "Création de sorties visuelles"
+      },
+      "AI901-D-048": {
+        "stem": "Une analyse réussit mais certaines valeurs de champs générés manquent et la réponse contient des avertissements. Quelle cause est plausible ?",
+        "explanation": "Content Understanding hérite des garde-fous du déploiement de modèle Foundry. Ils peuvent restreindre la génération de champs tout en conservant le contenu extrait. L’analyse peut donc réussir avec des avertissements.",
+        "options": [
+          "Les garde-fous du déploiement ont restreint la génération des champs",
+          "L’analyseur n’avait pas de nom",
+          "L’activation des scores de confiance masque les champs de faible score",
+          "Le fichier était trop petit pour être lu"
+        ],
+        "skillLabel": "Extraction responsable"
+      },
+      "AI901-D-049": {
+        "stem": "Pour quels modèles Microsoft déconseille-t-il certaines techniques classiques d’invite, comme demander au modèle de réfléchir étape par étape ?",
+        "explanation": "Le guide d’ingénierie des invites de Microsoft déconseille ses techniques pour les modèles de raisonnement comme gpt-5 et la série o, qui raisonnent en interne.",
+        "options": [
+          "Modèles de plongement",
+          "Modèles de reconnaissance vocale",
+          "Modèles de raisonnement comme gpt-5 et la série o",
+          "Modèles de génération d’images comme la série gpt-image"
+        ],
+        "skillLabel": "Choix du modèle"
+      },
+      "AI901-D-050": {
+        "stem": "Pourquoi préférer une architecture vocale en cascade au traitement vocal natif de bout en bout ?",
+        "explanation": "La cascade élargit le choix de modèles textuels et de voix Azure et permet de contrôler la transcription et la détection des tours de parole. Chaque étape ajoute de la latence.",
+        "options": [
+          "Elle offre davantage de modèles textuels, de voix et de contrôle",
+          "Elle conserve le ton et l’émotion de l’orateur en entrée du modèle",
+          "Elle exige un seul déploiement de modèle",
+          "Elle a toujours moins de latence totale qu’un modèle natif temps réel"
+        ],
+        "skillLabel": "Prompts vocaux"
+      },
+      "AI901-D-051": {
+        "stem": "Quelles mesures favorisent la confidentialité et la sécurité d’une solution d’IA ? (Choisissez deux réponses.)",
+        "explanation": "Contrôler les accès et chiffrer les données en transit et au repos protège les informations personnelles et professionnelles. Expliquer les prédictions relève de la transparence et tester des accents variés de l’inclusivité.",
+        "options": [
+          "Tester le modèle avec de nombreux accents",
+          "Expliquer chaque prédiction à l’utilisateur concerné",
+          "Limiter l’accès aux données d’entraînement",
+          "Chiffrer les données en transit et au repos"
+        ],
+        "skillLabel": "Confidentialité et sécurité"
+      },
+      "AI901-D-052": {
+        "stem": "De quelles sources Content Understanding peut-il extraire des informations ?",
+        "explanation": "Azure Content Understanding dans Foundry Tools transforme documents, images, vidéos et sons en une sortie au format défini par l’utilisateur.",
+        "options": [
+          "Documents, images, audio et vidéo",
+          "Audio et vidéo uniquement",
+          "Documents et images uniquement",
+          "Documents, images et audio sans vidéo"
+        ],
+        "skillLabel": "Extraction d’informations"
+      },
+      "AI901-D-053": {
+        "stem": "Quelles pratiques de rédaction des invites réduisent les réponses inventées ? (Choisissez deux réponses.)",
+        "explanation": "Les données d’ancrage et la possibilité de répondre « introuvable » réduisent les inventions. Une température élevée ajoute du hasard et supprimer le message système retire des consignes.",
+        "options": [
+          "Autoriser le modèle à dire qu’il ne sait pas",
+          "Fournir des données d’ancrage sur lesquelles fonder la réponse",
+          "Omettre le message système",
+          "Augmenter la température vers 2 pour explorer davantage de réponses"
+        ],
+        "skillLabel": "Prompts système et utilisateur"
+      },
+      "AI901-D-054": {
+        "stem": "Quelles étapes un client Python léger suit-il pour dialoguer avec un agent existant ? (Choisissez deux réponses.)",
+        "explanation": "L’exemple récupère un client via get_openai_client(agent_name=...) et transmet l’entrée par responses.create, éventuellement dans une conversation. Il n’y a ni réentraînement ni recréation par utilisateur.",
+        "options": [
+          "Créer une ressource Foundry par utilisateur",
+          "Obtenir un client OpenAI lié à l’agent",
+          "Appeler responses.create avec la saisie de l’utilisateur",
+          "Réentraîner le modèle de l’agent sur la question"
+        ],
+        "skillLabel": "Application cliente d’un agent"
+      },
+      "AI901-D-055": {
+        "stem": "Quelles opérations un modèle gpt-image peut-il effectuer ? (Choisissez deux réponses.)",
+        "explanation": "Les modèles gpt-image génèrent des images depuis des invites et modifient des images existantes, éventuellement avec un masque. La transcription relève du traitement de la parole et les tableaux de l’extraction d’informations.",
+        "options": [
+          "Extraire les données d’un tableau PDF",
+          "Modifier une image existante avec une invite",
+          "Générer une nouvelle image à partir d’une invite textuelle",
+          "Transcrire la parole d’une vidéo et ajouter des sous-titres"
+        ],
+        "skillLabel": "Création de sorties visuelles"
+      },
+      "AI901-D-056": {
+        "stem": "Pour chaque affirmation sur les scores de confiance et l’ancrage, choisissez Oui si elle est vraie ou Non si elle est fausse.",
+        "explanation": "Le score estime la fiabilité de 0 à 1. Les faibles scores appellent une vérification et les scores élevés ne constituent pas une garantie. L’ancrage permet de retracer les valeurs jusqu’au contenu source.",
+        "rows": [
+          "L’ancrage montre d’où provient une valeur dans la source.",
+          "Les champs à faible confiance peuvent être soumis à une vérification humaine.",
+          "Un score de confiance de 0,98 garantit que la valeur est correcte.",
+          "L’ancrage est disponible uniquement pour la génération d’images."
+        ],
+        "columns": [
+          "Oui",
+          "Non"
+        ],
+        "skillLabel": "Confiance et ancrage"
+      },
+      "AI901-D-057": {
+        "stem": "Environ combien de modèles de fournisseurs comme Microsoft, OpenAI, Anthropic et Meta le catalogue Foundry Models propose-t-il ?",
+        "explanation": "Microsoft indique que Foundry donne accès à plus de 10 000 modèles de Microsoft, OpenAI, Anthropic, Meta et d’autres fournisseurs via le catalogue Foundry Models.",
+        "options": [
+          "Entre 500 et 1 000",
+          "Plus de 10 000",
+          "Environ 50",
+          "Exactement 1 000"
+        ],
+        "skillLabel": "Choix du modèle"
+      },
+      "AI901-D-058": {
+        "stem": "Pour chaque affirmation sur Azure Language, choisissez Oui si elle est vraie ou Non si elle est fausse.",
+        "explanation": "L’analyse de texte pour la santé et l’extraction d’expressions clés sont préconfigurées. La classification personnalisée utilise vos catégories pour l’entraînement. La détection de la langue fonctionne sur du texte.",
+        "rows": [
+          "L’analyse de texte pour la santé est prédéfinie et ne nécessite pas de modèle personnalisé.",
+          "La classification personnalisée de texte permet d’entraîner un modèle sur vos catégories.",
+          "La détection de la langue exige un enregistrement vocal en entrée.",
+          "L’extraction d’expressions clés exige un entraînement préalable sur des exemples étiquetés."
+        ],
+        "columns": [
+          "Oui",
+          "Non"
+        ],
+        "skillLabel": "Applications d’analyse de texte"
+      },
+      "AI901-D-059": {
+        "stem": "Associez chaque problème au principe d’IA responsable concerné.",
+        "explanation": "Une décision incompréhensible pose un problème de transparence. L’absence de responsable du lancement relève de la responsabilité. Les données personnelles sensibles dans les invites concernent la confidentialité et la sécurité.",
+        "rows": [
+          "Personne dans l’entreprise n’assume la décision de lancer le modèle",
+          "Les invites contiennent des dossiers médicaux de clients",
+          "Les clients ne comprennent pas pourquoi le système a refusé leur demande"
+        ],
+        "columns": [
+          "Transparence",
+          "Responsabilité",
+          "Confidentialité et sécurité"
+        ],
+        "skillLabel": "Principes d’IA responsable"
+      },
+      "AI901-D-060": {
+        "stem": "Associez chaque scénario à la technique d’analyse de texte adaptée.",
+        "explanation": "Le repérage des données personnelles à masquer relève de la détection PII. Le routage linguistique exige de détecter la langue. Condenser une longue transcription relève du résumé automatique.",
+        "rows": [
+          "Transmettre chaque courriel à l’équipe qui lit sa langue",
+          "Masquer les numéros de carte bancaire et de téléphone dans les journaux de conversation",
+          "Résumer en quelques paragraphes la transcription d’une réunion de deux heures"
+        ],
+        "columns": [
+          "Détection des données personnelles (PII)",
+          "Détection de la langue",
+          "Résumé automatique"
+        ],
+        "skillLabel": "Charges de travail d’IA"
+      },
+      "AI901-D-061": {
+        "stem": "Quels noms Microsoft Foundry a-t-il portés auparavant ?",
+        "explanation": "Microsoft cite Azure AI Studio et Azure AI Foundry comme anciennes marques de Microsoft Foundry. Azure AI Services est devenu Foundry Tools.",
+        "options": [
+          "Azure AI Hub et Foundry Studio",
+          "Azure Machine Learning Studio et Power Apps",
+          "Azure Cognitive Search et Synapse",
+          "Azure AI Studio et Azure AI Foundry"
+        ],
+        "skillLabel": "Déploiement d’un modèle"
+      },
+      "AI901-D-062": {
+        "stem": "Associez chaque équipe à l’approche de création adaptée.",
+        "explanation": "Les agents basés sur des invites n’exigent ni code ni infrastructure à gérer. Les agents hébergés exécutent votre code dans un conteneur. Un appel direct à l’API Responses crée un agent éphémère défini dans votre application.",
+        "rows": [
+          "Dispose d’un framework multiagent personnalisé à exécuter dans un conteneur",
+          "Veut créer rapidement un agent de FAQ interne sans rien héberger",
+          "Conserve la définition de l’agent dans son propre code applicatif"
+        ],
+        "columns": [
+          "Agent basé sur une invite",
+          "Agent hébergé",
+          "API Responses appelée depuis son propre code"
+        ],
+        "skillLabel": "Types d’agents"
+      },
+      "AI901-D-063": {
+        "stem": "Pour chaque affirmation sur l’envoi d’images à un modèle multimodal, choisissez Oui si elle est vraie ou Non si elle est fausse.",
+        "explanation": "Un message peut mélanger texte et images. Le niveau élevé ajoute des segments détaillés de 512 × 512 pixels consommant chacun des jetons supplémentaires. L’entrée d’images exige un modèle doté de vision sans nécessiter de générateur. Le niveau bas privilégie la vitesse au détriment de la précision.",
+        "rows": [
+          "Le niveau de détail élevé traite des segments supplémentaires de 512 × 512 pixels et consomme plus de jetons.",
+          "Un message peut combiner du texte et une image.",
+          "L’entrée d’images exige un modèle de génération d’images.",
+          "Le niveau de détail bas lit toujours les petits caractères plus précisément que le niveau élevé."
+        ],
+        "columns": [
+          "Oui",
+          "Non"
+        ],
+        "skillLabel": "Entrée visuelle"
+      },
+      "AI901-D-064": {
+        "stem": "Associez chaque champ d’un analyseur vidéo à la méthode qui le produit.",
+        "explanation": "Classer choisit parmi des catégories prédéfinies comme le type de graphique ou l’humeur. Générer produit des valeurs libres comme des descriptions et résumés. Extraire est indisponible pour la vidéo.",
+        "rows": [
+          "Une liste des moments clés dans les mots du présentateur",
+          "La voix calme ou contrariée de l’intervenant",
+          "Le type de graphique affiché, à barres, en courbes ou en secteurs",
+          "Une description de chaque scène en un paragraphe"
+        ],
+        "columns": [
+          "Classer",
+          "Générer"
+        ],
+        "skillLabel": "Extraction de champs"
+      },
+      "AI901-D-065": {
+        "stem": "Pour chaque affirmation sur les réglages des modèles, choisissez Oui si elle est vraie ou Non si elle est fausse.",
+        "explanation": "La température varie de 0 à 2. Une valeur élevée rend la sortie plus aléatoire. Le message système contient les consignes qui guident le comportement. Top_p offre un autre moyen de régler le caractère aléatoire.",
+        "rows": [
+          "La température se règle entre 0 et 2.",
+          "Une température supérieure rend la sortie plus ciblée.",
+          "Le message système définit le comportement du modèle pendant la conversation.",
+          "Top_p n’influence pas le caractère aléatoire de la sortie."
+        ],
+        "columns": [
+          "Oui",
+          "Non"
+        ],
+        "skillLabel": "Paramètres de configuration"
+      },
+      "AI901-D-066": {
+        "stem": "Par quels moyens une application peut-elle utiliser Azure Speech ? (Choisissez deux réponses.)",
+        "explanation": "Les applications utilisent Azure Speech via le SDK Speech, Speech CLI ou les API REST. Content Understanding et le catalogue de modèles sont d’autres fonctionnalités Foundry.",
+        "options": [
+          "Analyseur Content Understanding",
+          "API REST",
+          "SDK Speech",
+          "Catalogue Foundry Models"
+        ],
+        "skillLabel": "Azure Speech dans Foundry Tools"
+      },
+      "AI901-D-067": {
+        "stem": "Une équipe veut vérifier l’équité d’un modèle de recrutement avant sa mise en service. Que comparer ?",
+        "explanation": "Une évaluation d’équité compare les performances et décisions selon des critères sensibles. La vitesse, le coût et le nombre de variables ne disent pas si les personnes comparables sont traitées de façon similaire.",
+        "options": [
+          "Le coût total du modèle par millier de prédictions",
+          "Sa vitesse sur différents matériels",
+          "Le nombre de variables d’entrée de chaque version des données d’entraînement",
+          "Les résultats et taux d’erreur par groupe, selon le genre ou l’âge par exemple"
+        ],
+        "skillLabel": "Équité"
+      },
+      "AI901-D-068": {
+        "stem": "Un assistant de voyage cherche des vols, consulte le calendrier de l’utilisateur puis pose une option de réservation. Qu’est-ce qui en fait une IA agentique et pas seulement générative ?",
+        "explanation": "Les modèles conversationnels génèrent du langage naturel. L’IA agentique ajoute le raisonnement en fonction d’un objectif et l’action via des outils comme la recherche, les calendriers et les API de réservation.",
+        "options": [
+          "Il rédige des réponses fluides et naturelles",
+          "Il répond en moins d’une seconde",
+          "Il planifie des étapes et appelle des outils pour agir au nom de l’utilisateur",
+          "Il a été entraîné sur des sites de voyage"
+        ],
+        "skillLabel": "IA générative et agentique"
+      },
+      "AI901-D-069": {
+        "stem": "Pour chaque affirmation sur la rédaction des invites, choisissez Oui si elle est vraie ou Non si elle est fausse.",
+        "explanation": "Les exemples few-shot sont souvent des échanges placés après le message système et leur ordre compte. Même avec de bonnes invites, il faut vérifier les réponses. Microsoft recommande le Markdown ou le XML, formats fréquents dans les données d’entraînement.",
+        "rows": [
+          "Le Markdown ou le XML dans une invite perturbe les modèles entraînés sur des contenus web.",
+          "L’ordre des informations dans une invite peut changer la réponse.",
+          "Une invite astucieuse dispense de vérifier les réponses du modèle.",
+          "Les exemples few-shot sont souvent présentés comme des échanges entre utilisateur et assistant."
+        ],
+        "columns": [
+          "Oui",
+          "Non"
+        ],
+        "skillLabel": "Prompts système et utilisateur"
+      },
+      "AI901-D-070": {
+        "stem": "Pourquoi effectuer des évaluations sur un agent ?",
+        "explanation": "Les évaluations mesurent la qualité de l’agent et repèrent les régressions. Elles s’inscrivent dans le cycle de création, test, traçage, évaluation, publication et supervision.",
+        "options": [
+          "Pour revenir à une version antérieure",
+          "Pour bloquer les contenus dangereux dans ses réponses",
+          "Pour examiner chaque appel d’outil lors d’une exécution",
+          "Pour mesurer la qualité des réponses et détecter les régressions entre versions"
+        ],
+        "skillLabel": "Traçage et évaluation"
+      },
+      "AI901-D-071": {
+        "stem": "Une application de magasin permet de photographier un rayon et de demander au modèle quels produits sont en rupture de stock. Quel type de modèle faut-il déployer ?",
+        "explanation": "Répondre à propos d’une photo demande un modèle capable d’interpréter des entrées visuelles. Un générateur crée des images et un modèle de plongement produit des vecteurs.",
+        "options": [
+          "Un modèle conversationnel multimodal doté de vision",
+          "Une voix de synthèse vocale",
+          "Un modèle de génération d’images comme GPT-Image-2",
+          "Un modèle de plongement textuel"
+        ],
+        "skillLabel": "Application légère de vision"
+      },
+      "AI901-D-072": {
+        "stem": "Un cabinet fiscal veut regrouper les données clients dispersées dans de nombreux formulaires pour préparer les déclarations. Quelle fonctionnalité Content Understanding évite de créer un modèle de zéro ?",
+        "explanation": "Content Understanding propose des analyseurs prédéfinis pour des scénarios métiers comme la préparation fiscale, les documents d’approvisionnement et l’analyse de contrats.",
+        "options": [
+          "Un analyseur prédéfini spécialisé par secteur",
+          "Une voix neuronale personnalisée",
+          "Détection de la langue",
+          "Un conteneur d’agent hébergé"
+        ],
+        "skillLabel": "Documents et formulaires"
+      },
+      "AI901-D-073": {
+        "stem": "Associez chaque besoin au type de déploiement adapté.",
+        "explanation": "Global Standard est le point de départ par défaut. Regional Provisioned réserve des PTU dans une zone géographique Azure. Data Zone Batch réduit les coûts par lots en limitant le traitement à une zone de données.",
+        "rows": [
+          "Travaux nocturnes à tarif réduit traités dans la zone de données de l’UE",
+          "Débit réservé avec traitement dans une zone géographique Azure unique",
+          "Tarif minimal et derniers modèles sans exigence de résidence"
+        ],
+        "columns": [
+          "Global Standard",
+          "Regional Provisioned",
+          "Data Zone Batch"
+        ],
+        "skillLabel": "Options de déploiement"
+      },
+      "AI901-D-074": {
+        "stem": "Associez chaque scénario à la fonctionnalité Azure Speech nécessaire.",
+        "explanation": "Le sous-titrage en direct repose sur la transcription en temps réel. Entendre le discours dans une autre langue exige la traduction vocale. Noter la précision et la fluidité relève de l’évaluation de la prononciation.",
+        "rows": [
+          "Afficher des sous-titres en direct pendant une réunion",
+          "Noter un apprenant lisant un paragraphe à voix haute",
+          "Permettre à un touriste d’entendre en français un guide parlant anglais"
+        ],
+        "columns": [
+          "Transcription en temps réel",
+          "Traduction vocale",
+          "Évaluation de la prononciation"
+        ],
+        "skillLabel": "Azure Speech dans Foundry Tools"
+      },
+      "AI901-D-075": {
+        "stem": "Une application d’IA générative rédige des fiches produits. Quelle pratique améliore le plus la transparence envers les acheteurs ?",
+        "explanation": "Signaler l’usage de l’IA pour produire le contenu aide les acheteurs à comprendre ce qu’ils lisent. Les autres options concernent les secrets commerciaux, le style des résultats et la protection des données.",
+        "options": [
+          "Stocker les descriptions dans une base chiffrée avec journaux d’accès",
+          "Cacher le nom du modèle pour protéger les secrets commerciaux",
+          "Augmenter la température pour varier le texte",
+          "Indiquer que les descriptions ont été rédigées avec l’aide de l’IA"
+        ],
+        "skillLabel": "Transparence"
+      },
+      "AI901-D-076": {
+        "stem": "Pour chaque affirmation sur les traitements d’IA, choisissez Oui si elle est vraie ou Non si elle est fausse.",
+        "explanation": "La traduction vocale peut produire de la parole ou du texte traduit. Relever les champs de factures relève de l’extraction d’informations. L’extraction d’expressions clés énumère des expressions existantes. La détection d’objets relève de la vision par ordinateur.",
+        "rows": [
+          "La traduction vocale peut produire de la parole traduite et du texte traduit.",
+          "Lire les totaux de factures numérisées relève de l’extraction d’informations.",
+          "La détection d’objets relève du traitement de la parole.",
+          "L’extraction d’expressions clés rédige un résumé avec ses propres mots."
+        ],
+        "columns": [
+          "Oui",
+          "Non"
+        ],
+        "skillLabel": "Charges de travail d’IA"
+      },
+      "AI901-D-077": {
+        "stem": "Quel modèle de ressources a remplacé la combinaison hub, Azure OpenAI et Azure AI Services dans Microsoft Foundry ?",
+        "explanation": "Selon Microsoft, le modèle actuel repose sur une seule ressource Foundry avec des projets. Il remplace l’association antérieure d’un hub, d’Azure OpenAI et d’Azure AI Services.",
+        "options": [
+          "Un hub regroupant plusieurs ressources Foundry",
+          "Une ressource Azure OpenAI distincte par modèle",
+          "Une ressource Foundry unique avec des projets",
+          "Un espace de travail Azure Machine Learning par projet"
+        ],
+        "skillLabel": "Déploiement d’un modèle"
+      },
+      "AI901-D-078": {
+        "stem": "Pour chaque affirmation sur les outils d’agent, choisissez Oui si elle est vraie ou Non si elle est fausse.",
+        "explanation": "La recherche web fournit des informations publiques actuelles. Fonctions, spécifications OpenAPI et serveurs MCP ajoutent des outils personnalisés. L’interpréteur de code exécute le code. Un agent peut avoir de nombreux outils.",
+        "rows": [
+          "Un agent ne peut utiliser qu’un seul outil au cours de son existence.",
+          "On peut ajouter des fonctions personnalisées comme outils d’agent.",
+          "La recherche web donne accès aux informations publiques récentes.",
+          "La recherche de fichiers exécute du code Python sur les fichiers fournis."
+        ],
+        "columns": [
+          "Oui",
+          "Non"
+        ],
+        "skillLabel": "Outils des agents"
+      },
+      "AI901-D-079": {
+        "stem": "Associez chaque demande concernant une image au paramètre qui la contrôle.",
+        "explanation": "Le paramètre size définit les dimensions, quality sélectionne low, medium ou high et output_format choisit PNG ou JPEG.",
+        "rows": [
+          "Obtenir une image de 1536 × 1024 pixels",
+          "Renvoyer un JPEG à la place d’un PNG",
+          "Utiliser le réglage high pour un rendu plus net"
+        ],
+        "columns": [
+          "size",
+          "quality",
+          "output_format"
+        ],
+        "skillLabel": "Création de sorties visuelles"
+      },
+      "AI901-D-080": {
+        "stem": "Une application doit extraire des valeurs et déterminer automatiquement lesquelles nécessitent un contrôle humain. Quel réglage d’un analyseur de documents active à la fois les scores de confiance et l’ancrage ?",
+        "explanation": "Dans les analyseurs de documents, estimateFieldSourceAndConfidence active les scores de confiance et l’ancrage. Le réglage enableSegment active la segmentation.",
+        "options": [
+          "estimateFieldSourceAndConfidence",
+          "detail",
+          "enableSegment",
+          "output_format"
+        ],
+        "skillLabel": "Application légère d’extraction"
+      },
+      "AI901-D-081": {
+        "stem": "Où un déploiement Global Standard peut-il traiter une invite ?",
+        "explanation": "Les déploiements Global répartissent le trafic sur l’infrastructure mondiale Azure. Les données d’inférence peuvent donc être traitées dans toute région Azure. Les données stockées au repos restent dans la zone géographique choisie.",
+        "options": [
+          "Uniquement dans la région de création de la ressource",
+          "Uniquement dans la zone de données du client",
+          "Uniquement sur les serveurs du centre de données du client",
+          "Dans toute région Azure où le modèle est déployé"
+        ],
+        "skillLabel": "Options de déploiement"
+      },
+      "AI901-D-082": {
+        "stem": "Une application doit trier les courriels entrants selon des catégories propres à l’entreprise comme Facturation, Retours et Expédition. Quelle fonctionnalité Azure Language convient ?",
+        "explanation": "La classification personnalisée entraîne un modèle à trier les documents selon vos catégories. La NER prédéfinie identifie les entités sans classer les messages entiers.",
+        "options": [
+          "Classification personnalisée de texte",
+          "Détection de la langue",
+          "Liaison d’entités",
+          "Reconnaissance d’entités nommées prédéfinie"
+        ],
+        "skillLabel": "Applications d’analyse de texte"
+      },
+      "AI901-D-083": {
+        "stem": "Pour chaque affirmation sur les pratiques d’IA responsable, choisissez Oui si elle est vraie ou Non si elle est fausse.",
+        "explanation": "Bloquer les sorties dangereuses protège le système. Le contrôle humain engage la responsabilité des personnes et le supprimer l’affaiblit. Expliquer les décisions relève de la transparence. La confidentialité privilégie la collecte des seules données nécessaires.",
+        "rows": [
+          "Collecter plus de données personnelles que nécessaire favorise la confidentialité.",
+          "Supprimer un contrôle humain renforce toujours la responsabilité.",
+          "Expliquer pourquoi un prêt a été refusé favorise la transparence.",
+          "Les garde-fous qui bloquent les contenus dangereux favorisent la fiabilité et la sécurité."
+        ],
+        "columns": [
+          "Oui",
+          "Non"
+        ],
+        "skillLabel": "Principes d’IA responsable"
+      },
+      "AI901-D-084": {
+        "stem": "Un outil doit déterminer la langue parlée dans chaque appel avant la transcription. Quelle fonctionnalité Azure Speech l’aide ?",
+        "explanation": "L’identification de la langue compare la parole à une liste de langues prises en charge pour reconnaître celle utilisée. Elle fonctionne seule ou avec la reconnaissance et la traduction.",
+        "options": [
+          "Identification de la langue",
+          "Balisage de synthèse vocale",
+          "Évaluation de la prononciation",
+          "Voix personnalisée"
+        ],
+        "skillLabel": "Fonctionnalités vocales"
+      },
+      "AI901-D-085": {
+        "stem": "Associez chaque élément du guide de démarrage rapide Python à sa fonction.",
+        "explanation": "DefaultAzureCredential fournit l’identité, AIProjectClient se connecte au point de terminaison du projet et responses.create du client OpenAI envoie le prompt au modèle.",
+        "rows": [
+          "Se connecte au projet Foundry via son point de terminaison",
+          "Authentifie l’application avec l’identité issue de la commande az login",
+          "Envoie l’entrée au modèle et renvoie une réponse"
+        ],
+        "columns": [
+          "AIProjectClient",
+          "DefaultAzureCredential",
+          "responses.create"
+        ],
+        "skillLabel": "Client de conversation du SDK Foundry"
+      },
+      "AI901-D-086": {
+        "stem": "Quelle fonctionnalité permet à chaque agent d’accéder à d’autres ressources de façon sécurisée sans partager d’informations d’identification ?",
+        "explanation": "Chaque agent peut disposer d’une identité Microsoft Entra dédiée pour accéder aux ressources et aux API dans un périmètre défini sans partager d’informations d’identification.",
+        "options": [
+          "Un déploiement Standard de zone de données",
+          "Une identité d’agent Microsoft Entra",
+          "Une boîte à outils partagée entre les agents",
+          "Une clé API enregistrée dans une connexion du projet"
+        ],
+        "skillLabel": "Sécurité des agents"
+      },
+      "AI901-D-087": {
+        "stem": "Quelle méthode d’authentification Microsoft recommande-t-il à la place des clés API pour une application de traitement d’images qui appelle Foundry ?",
+        "explanation": "Microsoft recommande Entra ID avec des identités managées ou une authentification sans clé. Si vous utilisez des clés, stockez-les dans Azure Key Vault sans jamais les inscrire en dur dans le code.",
+        "options": [
+          "Un jeton de signature d’accès partagé",
+          "Microsoft Entra ID, par exemple avec une identité managée",
+          "Une chaîne de connexion avec la clé du compte",
+          "Une clé API stockée dans une variable d’environnement"
+        ],
+        "skillLabel": "Application légère de vision"
+      },
+      "AI901-D-088": {
+        "stem": "Quels sont deux usages courants de Content Understanding ? (Choisissez deux réponses.)",
+        "explanation": "Microsoft cite le traitement intelligent de documents, les applications agentiques, l’ingestion pour la recherche et le RAG, la RPA et l’analytique. La musique et les voix personnalisées ne relèvent pas de Content Understanding.",
+        "options": [
+          "Générer de la musique de fond pour des vidéos",
+          "Automatiser le traitement des factures et des déclarations de sinistre",
+          "Entraîner une voix neuronale personnalisée pour l’assistant d’une marque",
+          "Alimenter un index de recherche en contenu pour le RAG"
+        ],
+        "skillLabel": "Content Understanding"
+      },
+      "AI901-D-089": {
+        "stem": "Pourquoi un même prompt peut-il donner une réponse légèrement différente à chaque fois ?",
+        "explanation": "La génération procède par échantillonnage parmi les jetons suivants probables. Des paramètres comme la température règlent la part de hasard. Le modèle ne se réentraîne pas entre deux appels.",
+        "options": [
+          "Le modèle tire les jetons suivants parmi les plus probables, ce qui introduit une part de hasard",
+          "Chaque requête est dirigée vers une version différente du modèle",
+          "Le déploiement met les anciennes réponses en cache et les mélange aux nouvelles",
+          "Le modèle apprend à chaque requête et modifie ses poids"
+        ],
+        "skillLabel": "Fonctionnement des modèles génératifs"
+      },
+      "AI901-D-090": {
+        "stem": "Un utilisateur pose une question à voix haute dans une application mobile qui transmet l’audio à un modèle multimodal déployé. Que doit prendre en charge ce modèle ?",
+        "explanation": "Pour répondre directement aux prompts vocaux, le modèle déployé doit accepter l’audio en entrée. Sinon, l’application doit d’abord transcrire la parole en texte.",
+        "options": [
+          "L’audio en entrée",
+          "Génération d’images",
+          "Uniquement le déploiement par lots",
+          "Uniquement les plongements de texte"
+        ],
+        "skillLabel": "Prompts vocaux"
+      },
+      "AI901-D-091": {
+        "stem": "Quelle pratique contribue le plus directement au principe de fiabilité et de sécurité ?",
+        "explanation": "La fiabilité et la sécurité supposent que le système fonctionne comme prévu et reste sûr en cas de défaillance. Les tests de cas limites révèlent ses faiblesses. La publication des noms, l’ajout de langues et le refus du partage des données répondent à d’autres principes.",
+        "options": [
+          "Permettre aux utilisateurs de refuser le partage de leurs données avec le modèle",
+          "Proposer l’application dans davantage de langues",
+          "Publier les noms des développeurs",
+          "Tester le système sur des cas limites avant sa mise en service"
+        ],
+        "skillLabel": "Fiabilité et sécurité"
+      },
+      "AI901-D-092": {
+        "stem": "Une clinique doit extraire les médicaments, les posologies et les diagnostics des notes des médecins sans entraîner son propre modèle. Quelle fonctionnalité d’Azure Language convient ?",
+        "explanation": "L’analyse de texte pour la santé utilise un modèle prédéfini pour extraire et étiqueter les informations médicales dans du texte clinique non structuré. Les autres fonctionnalités nécessitent un entraînement ou ne ciblent pas les termes médicaux.",
+        "options": [
+          "Liaison d’entités",
+          "Compréhension du langage courant (CLU)",
+          "Classification personnalisée de texte",
+          "Analyse de texte pour la santé"
+        ],
+        "skillLabel": "Techniques d’analyse de texte"
+      },
+      "AI901-D-093": {
+        "stem": "Que contient généralement le message système d’un prompt de conversation ?",
+        "explanation": "Le message système définit le rôle, les règles et le ton de l’assistant pour la conversation. Les messages de l’utilisateur et de l’assistant constituent les échanges eux-mêmes.",
+        "options": [
+          "Le point de terminaison du projet, la clé API et le nom du déploiement",
+          "La dernière question de l’utilisateur",
+          "Des instructions sur le comportement attendu de l’assistant",
+          "La réponse précédente du modèle"
+        ],
+        "skillLabel": "Prompts système et utilisateur"
+      },
+      "AI901-D-094": {
+        "stem": "Quel type d’agent Microsoft conseille-t-il pour créer un premier agent ?",
+        "explanation": "Microsoft conseille de commencer par un agent basé sur un prompt, dans le portail ou par programmation, puis de passer aux agents hébergés si vous avez besoin de votre propre code.",
+        "options": [
+          "Un agent vocal de téléphonie",
+          "Un agent hébergé",
+          "Un agent basé sur une invite",
+          "Un workflow multi-agent"
+        ],
+        "skillLabel": "Types d’agents"
+      },
+      "AI901-D-095": {
+        "stem": "La réponse d’un modèle doté de capacités de vision à propos d’une image s’interrompt à mi-chemin. Que doit configurer le développeur ?",
+        "explanation": "Le guide de Microsoft sur la vision recommande de définir max_tokens ou max_completion_tokens pour éviter que la réponse ne soit tronquée.",
+        "options": [
+          "Un plus grand nombre d’images",
+          "Un autre format d’image",
+          "Une limite de jetons plus élevée pour la réponse",
+          "Un niveau de détail inférieur pour l’image afin de raccourcir la réponse"
+        ],
+        "skillLabel": "Entrée visuelle"
+      },
+      "AI901-D-096": {
+        "stem": "D’où viennent les modèles génératifs qui permettent à Content Understanding d’extraire des champs ?",
+        "explanation": "Vous fournissez vos propres déploiements de modèles génératifs et de plongement pris en charge dans Foundry. Content Understanding les utilise pour extraire les champs et analyser les figures.",
+        "options": [
+          "D’un modèle intégré fixe impossible à changer",
+          "Des modèles prédéfinis d’Azure Language",
+          "De vos propres déploiements de modèles Foundry",
+          "D’un modèle que vous devez affiner pour chaque analyseur"
+        ],
+        "skillLabel": "Content Understanding"
+      },
+      "AI901-D-097": {
+        "stem": "Quelle affirmation sur les plongements est vraie ?",
+        "explanation": "Un plongement est une liste de nombres qui représente le sens. Les textes similaires ont des vecteurs proches, ce qui permet la recherche et la récupération sémantiques. On ne peut pas relire le texte original à partir du vecteur.",
+        "options": [
+          "Les plongements stockent une copie compressée du texte original pour permettre sa relecture",
+          "Les plongements sont un type de fichier image",
+          "Les plongements ne fonctionnent que pour les textes en anglais",
+          "Les textes de sens similaire ont des vecteurs proches"
+        ],
+        "skillLabel": "Plongements"
+      },
+      "AI901-D-098": {
+        "stem": "Selon Microsoft, quelles fonctionnalités de ses produits utilisent Azure Speech ?",
+        "explanation": "Microsoft indique utiliser Azure Speech pour le sous-titrage dans Microsoft Teams, la dictée dans Office 365 et la lecture à voix haute dans le navigateur Microsoft Edge.",
+        "options": [
+          "Windows Update, les analyses Defender et BitLocker",
+          "Le sous-titrage dans Teams, la dictée dans Office et la lecture à voix haute dans Edge",
+          "Les suggestions de formules Excel, les règles de courrier Outlook et les balises OneNote",
+          "Les succès Xbox, Bing Cartes et Paint"
+        ],
+        "skillLabel": "Azure Speech dans Foundry Tools"
+      }
+    },
+    "stimuli": {}
+  },
+  "copy": {
+    "name": "Examen blanc AI-901 · Principes fondamentaux de l’IA Azure",
+    "shortName": "AI-901",
+    "fullName": "Examen Microsoft AI-901 · Principes fondamentaux de l’IA Azure",
+    "tagline": "50 questions en 45 minutes avec des séries oui/non, des associations et des questions à plusieurs réponses.",
+    "domainLabels": {
+      "ai901Rai": "IA responsable",
+      "ai901Models": "Modèles et déploiements",
+      "ai901Workloads": "Charges de travail d’IA",
+      "ai901GenApps": "Prompts et SDK Foundry",
+      "ai901Agents": "Agents Foundry",
+      "ai901TextSpeech": "Texte et parole",
+      "ai901Vision": "Vision et images",
+      "ai901Extract": "Content Understanding"
+    },
+    "goalNotes": {
+      "70": "Proche du seuil de réussite estimé",
+      "75": "Petite marge de sécurité",
+      "80": "Bonne marge de sécurité visée",
+      "85": "Bon niveau pour réserver l'examen",
+      "90": "Excellent niveau"
+    },
+    "testLength": "45 min",
+    "copy": {
+      "heroSubs": [
+        "Travaillez chaque compétence puis passez un examen complet.",
+        "Maîtrisez d'abord chaque série d'exercices.",
+        "Passez l'examen blanc 1 pour connaître votre score.",
+        "Atteignez votre objectif aux deux examens blancs.",
+        "Objectif atteint. Réservez votre examen AI-901."
+      ],
+      "sourceLine": "Pondération fondée sur le guide AI-901 de Microsoft Learn (compétences évaluées au 15 avril 2026). Tigertest est indépendant de Microsoft.",
+      "scoreNote": "Votre résultat est le pourcentage de bonnes réponses. Microsoft utilise un score sur une échelle de 1 à 1 000. Il faut obtenir 700, ce qui ne correspond pas à un pourcentage fixe. Visez 80 % ici."
+    },
+    "compositeName": "Pourcentage de bonnes réponses",
+    "sections": [
+      {
+        "name": "Principes fondamentaux de l’IA Azure",
+        "shortName": "AI-901",
+        "directions": "Vous avez 45 minutes pour répondre à 50 questions sur les deux domaines du AI-901. Certaines questions proposent des séries oui/non ou des associations. Pour les réponses multiples, le nombre de choix est précisé. Vous pouvez marquer une question et y revenir."
+      }
+    ],
+    "drills": [
+      {
+        "name": "IA responsable",
+        "blurb": "Équité, fiabilité, sécurité, confidentialité, inclusion, transparence et responsabilité."
+      },
+      {
+        "name": "Modèles et déploiements",
+        "blurb": "Jetons, fenêtre de contexte, choix du modèle, types de déploiement, température et top_p."
+      },
+      {
+        "name": "Charges de travail d’IA",
+        "blurb": "IA générative et agentique, analyse de texte, parole, vision et extraction d’informations."
+      },
+      {
+        "name": "Prompts et SDK Foundry",
+        "blurb": "Messages système et utilisateur, exemples, ancrage, déploiement et client de conversation."
+      },
+      {
+        "name": "Agents Foundry",
+        "blurb": "Agents basés sur un prompt et agents hébergés, outils, tests, traçage, publication et application cliente."
+      },
+      {
+        "name": "Texte et parole",
+        "blurb": "Azure Language, prompts vocaux, Voice Live et Azure Speech dans Foundry Tools."
+      },
+      {
+        "name": "Vision et images",
+        "blurb": "Entrées multimodales, niveaux de détail, limites, création et retouche avec les modèles gpt-image."
+      },
+      {
+        "name": "Content Understanding",
+        "blurb": "Analyseurs, extraction de champs, confiance et ancrage pour les documents, images, enregistrements audio et vidéos."
+      }
+    ],
+    "tests": [
+      {
+        "name": "Examen blanc 1"
+      },
+      {
+        "name": "Examen blanc 2"
+      }
+    ],
+    "benefits": [
+      "Examen blanc AI-901 nº 2, dont les questions restent réservées à cet examen",
+      "Exercices · Agents Foundry",
+      "Exercices · Texte et parole",
+      "Exercices · Vision et images",
+      "Exercices · Content Understanding",
+      "Séries et tests suivants de tous les autres examens Tigertest",
+      "Paiement unique, sans abonnement"
+    ]
+  }
+}

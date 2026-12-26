@@ -2,4 +2,6 @@
 
 Arabic practice at `/ar/nsw-dkt-practice-test` uses the same 200 IDs, scoring and access rules. [Service NSW](https://www.service.nsw.gov.au/transaction/book-a-driver-knowledge-test-dkt-in-person) lists Arabic for this test. The landing remains on index hold.
 
+Simplified Chinese practice at `/zh/moni-kaoshi/nsw-dkt` uses the original IDs and grading, with guest-only samples and Quiz data. The landing stays out of search. [NSW Driver Knowledge Test language options](https://www.nsw.gov.au/driving-boating-and-transport/driver-and-rider-licences/driver-licences/driver-licence-tests/driver-knowledge-test).
+
 [Official exam languages](https://www.service.nsw.gov.au/transaction/book-a-driver-knowledge-test-dkt-in-person) include Korean. The Korean bank preserves the 200 English IDs, original scoring, order and access. Its landing at `/ko/moui-gosa/nsw-dkt` uses only guest questions and is held from search.

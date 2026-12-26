@@ -53,8 +53,8 @@ const faqs = [
     a: "FAR is a 4-hour section with 50 multiple-choice questions in two testlets of 25 and 7 task-based simulations in three testlets. Multiple-choice questions and simulations each count for 50% of the score. Scores run from 0 to 99 and 75 passes, but a 75 is not 75% correct: the AICPA scales scores for question difficulty. The tests here use a 75% line as a readiness target.",
   },
   {
-    q: "What content does FAR cover in 2026?",
-    a: "The AICPA Blueprints effective January 1, 2026 split FAR into three areas: Financial Reporting (30 to 40%), Select Balance Sheet Accounts (30 to 40%) and Select Transactions (25 to 35%). The Blueprints effective January 1, 2027 only add a reference to the section introduction and do not change the FAR content. Business combinations, goodwill and other indefinite-lived intangibles, internally developed software, research and development, foreign currency translation, derivatives and hedging, stock compensation, lessor accounting and employee benefit plan statements are tested in the BAR Discipline section, not FAR.",
+    q: "What content does FAR cover in 2026 and 2027?",
+    a: "The AICPA Blueprints effective January 1, 2026 split FAR into three areas: Financial Reporting (30 to 40%), Select Balance Sheet Accounts (30 to 40%) and Select Transactions (25 to 35%). The January 1, 2027 blueprint adds NCGA statements and interpretations to the state and local government references. The three area weights stay the same. Business combinations, goodwill and other indefinite-lived intangibles, internally developed software, research and development, foreign currency translation, derivatives and hedging, stock compensation, lessor accounting and employee benefit plan statements are tested in the BAR Discipline section, not FAR.",
   },
   {
     q: "Does this practice test include task-based simulations?",

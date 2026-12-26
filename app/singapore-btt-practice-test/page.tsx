@@ -9,7 +9,7 @@ import { ExamRelatedTests } from "@/components/exam/ExamRelatedTests";
 import { ExamSampleQuestions } from "@/components/exam/ExamSampleQuestions";
 import "@/lib/banks/sgbtt";
 import { SITE_URL } from "@/lib/siteUrl";
-import { examOffers } from "@/lib/examSeo";
+import { examLandingAlternates, examOffers } from "@/lib/examSeo";
 
 const siteUrl = SITE_URL;
 
@@ -25,6 +25,7 @@ export const metadata: Metadata = {
   keywords:
     "singapore btt practice test, basic theory test singapore, btt questions 2027, btt mock test, singapore driving theory test, basic theory of driving handbook, bbdc btt, ssdc btt, cdc btt, btt singapore free",
   alternates: {
+    languages: examLandingAlternates("sgbtt"),
     canonical: `${siteUrl}/singapore-btt-practice-test`,
   },
   openGraph: {

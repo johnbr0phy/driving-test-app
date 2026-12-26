@@ -4192,6 +4192,7 @@ export const EXAM_FACTS: Record<string, ExamFacts> = {
     answer:
       "ISC, Information Systems and Controls, is one of the three Discipline sections of the Uniform CPA Examination; candidates take the three Core sections and one Discipline section of their choice. ISC runs 4 hours with 82 multiple-choice questions in two testlets of 41 and 6 task-based simulations; multiple choice is 60% of the score and simulations 40%, and scores are reported from 0 to 99 with 75 to pass. Under the AICPA's blueprint effective January 2026 it covers information systems and data management (35 to 45%), security, confidentiality and privacy (35 to 45%) and considerations for SOC engagements (15 to 25%); the 2027 changes only narrow its blockchain coverage.",
     rows: [
+      { label: "January 1, 2027 blueprint", value: "Focus on how accounting systems interact with blockchain. The task on designing controls for blockchain risks has been removed." },
       { label: "Section time", value: "4 hours" },
       { label: "Multiple-choice questions", value: "82, in two testlets of 41" },
       { label: "Task-based simulations", value: "6" },
@@ -4207,6 +4208,7 @@ export const EXAM_FACTS: Record<string, ExamFacts> = {
     answer:
       "BAR, Business Analysis and Reporting, is one of the three Discipline sections of the Uniform CPA Examination; candidates take the three Core sections and one Discipline section of their choice. BAR runs 4 hours with 50 multiple-choice questions and 7 task-based simulations, each worth half the score, and scores are reported from 0 to 99 with 75 to pass. Under the AICPA's blueprint effective January 2026, with only one task reworded for 2027, it covers business analysis (40 to 50%), technical accounting and reporting (35 to 45%) and state and local governments (10 to 20%).",
     rows: [
+      { label: "January 1, 2027 blueprint", value: "Study other postemployment benefits for both types of plans, those administered through a trust and those without a trust." },
       { label: "Section time", value: "4 hours" },
       { label: "Multiple-choice questions", value: "50, in two testlets of 25" },
       { label: "Task-based simulations", value: "7" },
@@ -7134,6 +7136,7 @@ export const EXAM_FACTS: Record<string, ExamFacts> = {
     answer:
       "The CCA is AHIMA's Certified Coding Associate exam, the entry-level credential for medical coders in hospitals and physician practices. It has 105 multiple-choice questions, 90 scored and 15 unscored pretest items, in 2 hours at a Pearson VUE test center, and you cannot go back to an earlier question. The passing score is a scaled 300. It covers six domains: clinical classification systems (30 to 34 percent), reimbursement methodologies, health records and data content, compliance, information technologies, and confidentiality and privacy. You must bring the current ICD-10-CM, ICD-10-PCS and AMA CPT Professional code books.",
     rows: [
+      { label: "May 1, 2027", value: "AHIMA changes three domain weights and adds tasks on AI in coding and patient privacy." },
       { label: "Questions", value: "105 multiple choice (90 scored, 15 pretest)" },
       { label: "Time", value: "2 hours, no going back" },
       { label: "Pass mark", value: "Scaled score of 300" },
@@ -11161,6 +11164,7 @@ export const EXAM_FACTS: Record<string, ExamFacts> = {
     answer:
       "FAR (Financial Accounting and Reporting) is one of the three Core sections of the Uniform CPA Examination, developed by the AICPA and delivered with NASBA and the state boards of accountancy. It lasts 4 hours and has 50 multiple-choice questions and 7 task-based simulations, each half of the score. Scores run from 0 to 99 and 75 passes; it is a scaled score, not a percent correct. Under the Blueprints effective January 1, 2026 its three content areas are Financial Reporting (30 to 40%), Select Balance Sheet Accounts (30 to 40%) and Select Transactions (25 to 35%).",
     rows: [
+      { label: "January 1, 2027 blueprint", value: "The state and local government references now include National Council on Governmental Accounting statements and interpretations." },
       { label: "Time", value: "4 hours" },
       { label: "Questions", value: "50 multiple choice, 7 task-based simulations" },
       { label: "Score weighting", value: "50% multiple choice, 50% simulations" },
@@ -11176,6 +11180,7 @@ export const EXAM_FACTS: Record<string, ExamFacts> = {
     answer:
       "REG, Taxation and Regulation, is one of the three Core sections of the Uniform CPA Examination. It runs 4 hours with 72 multiple-choice questions and 8 task-based simulations, each worth half the score, and scores are reported from 0 to 99 with 75 to pass. Under the AICPA's blueprint effective January 2026 it covers ethics, professional responsibilities and federal tax procedures (10 to 20%), business law (15 to 25%), federal taxation of property transactions (5 to 15%), of individuals (22 to 32%) and of entities (23 to 33%). Candidates are not tested on tax amounts indexed to inflation.",
     rows: [
+      { label: "January 1, 2027 blueprint", value: "Practice calculating and classifying capital gains on digital asset sales, including whether the gain is short-term or long-term." },
       { label: "Section time", value: "4 hours" },
       { label: "Multiple-choice questions", value: "72, in two testlets of 36" },
       { label: "Task-based simulations", value: "8" },
@@ -11205,6 +11210,7 @@ export const EXAM_FACTS: Record<string, ExamFacts> = {
     answer:
       "The Series 65 is the Uniform Investment Adviser Law Examination, written by NASAA and administered by FINRA. It has 130 scored multiple-choice questions plus 10 unscored pretest questions in 180 minutes, and you pass by answering at least 92 of the 130 scored questions correctly. Most states require it, or an approved professional designation such as the CFP, before registering an investment adviser representative. No firm sponsorship is needed. Its four sections are economic factors (15%), investment vehicles (25%), client recommendations and strategies (30%), and laws, regulations and ethics (30%).",
     rows: [
+      { label: "From January 4, 2027", value: "In-person testing only. Contact FINRA for test center accommodations." },
       { label: "Questions", value: "130 scored, plus 10 unscored" },
       { label: "Time", value: "180 minutes" },
       { label: "Passing score", value: "92 of 130 correct" },
@@ -11220,6 +11226,7 @@ export const EXAM_FACTS: Record<string, ExamFacts> = {
     answer:
       "The Series 63 is the Uniform Securities Agent State Law Examination, written by NASAA and administered by FINRA. It has 65 multiple-choice questions, 60 scored and 5 unscored, in 75 minutes, and you pass by answering at least 43 of the 60 scored questions correctly. Most states require it before an agent of a broker-dealer can register there. It tests the Uniform Securities Act of 1956 as amended by NASAA, NASAA's model rules and statements of policy, and federal and FINRA rules on agents, ethics and customer communications, with ethical practices the largest subject at 25%.",
     rows: [
+      { label: "From January 4, 2027", value: "In-person testing only. Contact FINRA for test center accommodations." },
       { label: "Questions", value: "60 scored, plus 5 unscored" },
       { label: "Time", value: "75 minutes" },
       { label: "Passing score", value: "43 of 60 correct" },
@@ -11265,6 +11272,7 @@ export const EXAM_FACTS: Record<string, ExamFacts> = {
     answer:
       "The Series 66 is the Uniform Combined State Law Examination, written by NASAA and administered by FINRA. It has 110 multiple-choice questions, 100 scored and 10 unscored, in 150 minutes, and you pass by answering at least 73 of the 100 scored questions correctly. Passed with the Series 7, its corequisite, it lets a state register a person as both an agent of a broker-dealer and an investment adviser representative. NASAA's outline has four sections: laws, regulations and ethics 45%, client recommendations and strategies 30%, investment vehicles 17% and economic factors 8%.",
     rows: [
+      { label: "From January 4, 2027", value: "In-person testing only. Contact FINRA for test center accommodations." },
       { label: "Questions", value: "100 scored, plus 10 unscored" },
       { label: "Time", value: "150 minutes" },
       { label: "Passing score", value: "73 of 100 correct" },
@@ -11524,6 +11532,7 @@ export const EXAM_FACTS: Record<string, ExamFacts> = {
     answer:
       "AUD (Auditing and Attestation) is one of the three Core sections of the Uniform CPA Examination, developed by the AICPA and delivered with NASBA and the state boards of accountancy. It lasts 4 hours and has 78 multiple-choice questions and 7 task-based simulations, each half of the score. Scores run from 0 to 99 and 75 passes; it is a scaled score, not a percent correct. Under the Blueprints effective January 1, 2026 its four content areas are Ethics, Professional Responsibilities and General Principles (15 to 25%), Assessing Risk and Developing a Planned Response (25 to 35%), Performing Further Procedures and Obtaining Evidence (30 to 40%) and Forming Conclusions and Reporting (10 to 20%).",
     rows: [
+      { label: "January 1, 2027 blueprint", value: "Review how to judge the reliability of evidence, choose a sampling method and audit fair value measurements and disclosures for securities." },
       { label: "Time", value: "4 hours" },
       { label: "Questions", value: "78 multiple choice, 7 task-based simulations" },
       { label: "Score weighting", value: "50% multiple choice, 50% simulations" },
@@ -12033,10 +12042,11 @@ export const EXAM_FACTS: Record<string, ExamFacts> = {
   ukif1: {
     answer: "Insurance, Legal and Regulatory (IF1) is a Chartered Insurance Institute unit covering the principles of insurance and the legal and regulatory framework for insurance business. The real exam has 100 multiple-choice questions in two hours. The CII lists a standard pass mark of 70%.",
     rows: [
+      { label: "2027 exams", value: "Use the 2027 IF1 syllabus from 1 January to 31 December. The weights for all 14 learning outcomes are unchanged." },
       { label: "Awarding body", value: "Chartered Insurance Institute" },
       { label: "Exam length", value: "100 multiple-choice questions in two hours" },
       { label: "Standard pass mark", value: "70%" },
-      { label: "Syllabus", value: "1 January to 31 December 2026" },
+      { label: "Practice syllabus", value: "1 January to 31 December 2026" },
       { label: "Practice format", value: "Four 50-question tests" },
       { label: "Access", value: "Free to start. Premium unlocks the remaining locked steps and full statistics." },
     ],
@@ -12269,14 +12279,14 @@ export const EXAM_FACTS: Record<string, ExamFacts> = {
   },
   hklesfi1: {
     answer:
-      "LE Paper 1, Fundamentals of Securities and Futures Regulation, is the local regulatory framework paper of the Licensing Examination for Securities and Futures Intermediaries, run by the HKSI Institute to meet the competence requirements the SFC recognises for representatives and responsible officers. It is 60 multiple-choice questions in 90 minutes with a 70% pass mark, taken as a computer-based exam in English or Traditional Chinese. Syllabus Version 3.5, in force from 30 June 2026, has nine topics, from Hong Kong's regulators and the Securities and Futures Ordinance to business conduct, anti-money laundering, listing and market misconduct.",
+      "LE Paper 1, Fundamentals of Securities and Futures Regulation, is the local regulatory framework paper of the Licensing Examination for Securities and Futures Intermediaries, run by the HKSI Institute to meet the competence requirements the SFC recognises for representatives and responsible officers. It is 60 multiple-choice questions in 90 minutes with a 70% pass mark, taken as a computer-based exam in English or Traditional Chinese. Syllabus Version 3.5, used from 30 June 2026 to 14 February 2027, has nine topics, from Hong Kong's regulators and the Securities and Futures Ordinance to business conduct, anti-money laundering, listing and market misconduct.",
     rows: [
       { label: "Questions", value: "60 multiple choice" },
       { label: "Time", value: "90 minutes" },
       { label: "Pass mark", value: "70%" },
       { label: "Languages", value: "English or Traditional Chinese" },
       { label: "Format", value: "Computer-based, in Hong Kong or at global centres" },
-      { label: "Syllabus", value: "Version 3.5, from 30 June 2026, nine topics" },
+      { label: "Syllabus", value: "Version 3.5 through 14 February 2027. Version 3.6 from 15 February 2027." },
       { label: "Run by", value: "HKSI Institute, for SFC licensing" },
     ],
     basedOn: "HKSI Institute LE overview page and the Paper 1 syllabus Version 3.5, checked November 2026",

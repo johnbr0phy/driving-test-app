@@ -2,4 +2,6 @@
 
 Japanese practice at `/jp/aws-data-engineer-associate` uses the same 200 question IDs, scoring and access rules as English. The [exam owner](https://aws.amazon.com/certification/certified-data-engineer-associate/) lists Japanese. The landing remains on index hold.
 
+Simplified Chinese practice at `/zh/moni-kaoshi/aws-data-engineer-associate` uses the original IDs and grading, with guest-only samples and Quiz data. The landing stays out of search. [AWS lists Simplified Chinese for DEA-C01](https://aws.amazon.com/certification/certified-data-engineer-associate/).
+
 [AWS lists Korean for DEA-C01](https://aws.amazon.com/certification/certified-data-engineer-associate/). Korean practice shares all 200 original IDs, grading and access rules. The landing at `/ko/moui-gosa/dea-c01` is held from indexing and limits playable and printed questions and Quiz markup to guest content.

@@ -3,3 +3,5 @@
 [AWS offers SAP-C03 in Korean](https://aws.amazon.com/certification/certified-solutions-architect-professional/). Korean practice preserves English IDs, grading, timing and access. The landing at `/ko/moui-gosa/sap-c03` is held from search and uses guest questions outside Test 2.
 
 Japanese practice at `/jp/aws-solutions-architect-professional` shares English question IDs, grading and access. [AWS](https://aws.amazon.com/certification/certified-solutions-architect-professional/) lists Japanese for AWS Solutions Architect Professional. The landing remains on index hold.
+
+[AWS lists Simplified Chinese for SAP-C03](https://aws.amazon.com/certification/certified-solutions-architect-professional/). The noindex landing at `/zh/moni-kaoshi/aws-solutions-architect-professional` starts `?lang=zh` practice. Only guest questions outside Test 2 appear in samples.

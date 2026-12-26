@@ -89,7 +89,7 @@ const jsonLd = {
           name: "What is on the CCA exam?",
           acceptedAnswer: {
             "@type": "Answer",
-            text: "The CCA Exam Content Outline has six domains: Clinical Classification Systems 30 to 34 percent, Reimbursement Methodologies 21 to 25 percent, Health Records and Data Content 13 to 17 percent, Compliance 12 to 16 percent, Information Technologies 6 to 10 percent, and Confidentiality and Privacy 6 to 10 percent. Each 50-question practice test here keeps that balance.",
+            text: "Through April 30, 2027, the ranges for Health Records and Data Content, Compliance, and Confidentiality and Privacy are 13–17%, 12–16% and 6–10%. From May 1, 2027, they become 12–16%, 11–15% and 8–12%. AHIMA renames Compliance to Regulatory Compliance. Clinical Classification Systems stays at 30–34%, Reimbursement Methodologies at 21–25% and Information Technologies at 6–10%.",
           },
         },
         {
@@ -117,10 +117,10 @@ const jsonLd = {
 const contentAreas = [
   { name: "Clinical Classification Systems", weight: "30-34%" },
   { name: "Reimbursement Methodologies", weight: "21-25%" },
-  { name: "Health Records & Data Content", weight: "13-17%" },
-  { name: "Compliance", weight: "12-16%" },
+  { name: "Health Records & Data Content", weight: "12-16%" },
+  { name: "Regulatory Compliance", weight: "11-15%" },
   { name: "Information Technologies", weight: "6-10%" },
-  { name: "Confidentiality & Privacy", weight: "6-10%" },
+  { name: "Confidentiality & Privacy", weight: "8-12%" },
 ];
 
 export default function CcaLandingPage() {
@@ -186,10 +186,11 @@ export default function CcaLandingPage() {
           <div className="flex flex-col md:flex-row items-center gap-8 md:gap-16">
             <div className="flex-1">
               <h2 className="text-3xl md:text-4xl font-bold text-gray-900 dark:text-gray-50 mb-6">
-                Built on the CCA Exam Content Outline
+                CCA exam weights from May 1, 2027
               </h2>
               <p className="text-lg text-gray-600 dark:text-gray-300 mb-6">
-                AHIMA publishes a weight range for each of the six domains, and every practice test here sits inside it. Code sets weigh most: ICD-10-CM, ICD-10-PCS, CPT and E/M make up about a third of the exam, then payment systems and claims. Instructors running a coding or HIM program can set Tigertest as practice at{" "}
+                These practice tests follow the earlier outline. Their question counts fit the new ranges below, but the tests do not cover every new task. For exams from May 1, also study coding software with AI features and responsible use of patient data in AI tools. See the{" "}
+                <a href="https://ahima.org/media/zthdqgo2/cca_crosswalk_2027.pdf" className="underline">AHIMA outline comparison</a>. Instructors running a coding or HIM program can set Tigertest as practice at{" "}
                 <Link href="/teach" className="text-brand-dark hover:text-brand-darker underline">tigertest.io/teach</Link>
                 {" "}and see which topics the class misses most.
               </p>
@@ -289,7 +290,7 @@ export default function CcaLandingPage() {
           <div>
             <h3 className="font-semibold text-lg text-gray-900 dark:text-gray-50 mb-2">What is on the CCA exam?</h3>
             <p className="text-gray-600 dark:text-gray-300">
-              The CCA Exam Content Outline has six domains: Clinical Classification Systems 30 to 34 percent, Reimbursement Methodologies 21 to 25 percent, Health Records and Data Content 13 to 17 percent, Compliance 12 to 16 percent, Information Technologies 6 to 10 percent, and Confidentiality and Privacy 6 to 10 percent. Each 50-question practice test here keeps that balance.
+              Through April 30, 2027, the ranges for Health Records and Data Content, Compliance, and Confidentiality and Privacy are 13–17%, 12–16% and 6–10%. From May 1, 2027, they become 12–16%, 11–15% and 8–12%. AHIMA renames Compliance to Regulatory Compliance. Clinical Classification Systems stays at 30–34%, Reimbursement Methodologies at 21–25% and Information Technologies at 6–10%.
             </p>
           </div>
           <div>

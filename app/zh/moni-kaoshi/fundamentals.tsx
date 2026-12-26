@@ -7,9 +7,18 @@ import { getTigerAsset } from "@/lib/tigerAssets";
 import { getExamV2, v2Routes } from "@/lib/v2/registry";
 import { translatedLandingQuestions } from "@/lib/v2/spanishLandingQuestions";
 
+const providers = {
+  az900: "Microsoft", sc900: "Microsoft", ai901: "Microsoft",
+  aws: "AWS", awsaif: "AWS", awssap: "AWS",
+  capm: "PMI", pmp: "PMI", pmiacp: "PMI",
+  cism: "ISACA",
+  itil: "PeopleCert",
+  prince2: "PeopleCert",
+} as const;
+
 // Each of these banks keeps its second mock out of drills and reserves it for Premium.
-export async function chineseFundamentalsLanding(id: "az900" | "sc900" | "aws", topics: string, registration: string) {
-  const provider = id === "aws" ? "AWS" : "Microsoft";
+export async function chineseFundamentalsLanding(id: keyof typeof providers, topics: string, registration: string) {
+  const provider = providers[id];
   const { exam, first, sample } = await translatedLandingQuestions(getExamV2(id), "zh");
   const dashboardHref = v2Routes(exam).dashboard + "?lang=zh";
   return (
@@ -31,7 +40,7 @@ export async function chineseFundamentalsLanding(id: "az900" | "sc900" | "aws", 
         <h2 className="text-2xl font-bold">如何用简体中文备考 {exam.shortName}？</h2>
         <p>Tigertest 每套模拟试卷有 {exam.sections[0].modules[0].questionCount} 道题，限时 {exam.testLength}。第一套免费。第二套仅供 Premium 会员使用，其中的题目不会出现在专项练习中。</p>
         <p>{exam.copy.scoreNote}</p>
-        <p>{provider} 提供简体中文版 {exam.shortName} 考试。请在<a className="underline" href={registration}>官网报名</a>时确认考试语言。在 Tigertest 上选择练习语言不会更改报名信息。</p>
+        <p>{provider} 提供{provider === "PeopleCert" ? "中文版" : "简体中文版"} {exam.shortName} 考试。请在<a className="underline" href={registration}>官网报名</a>时确认考试语言。在 Tigertest 上选择练习语言不会更改报名信息。</p>
         <p className="text-sm">{exam.copy.sourceLine}</p>
       </section>
       <section className="mx-auto max-w-3xl px-6 pb-12">

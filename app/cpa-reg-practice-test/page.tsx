@@ -46,7 +46,7 @@ export const metadata: Metadata = {
 const faqs = [
   {
     q: "What is on the CPA REG section?",
-    a: "Taxation and Regulation (REG) is one of the three Core sections of the Uniform CPA Examination. The AICPA's 2026 blueprint splits it into five content areas: ethics, professional responsibilities and federal tax procedures (10 to 20%), business law (15 to 25%), federal taxation of property transactions (5 to 15%), federal taxation of individuals (22 to 32%) and federal taxation of entities (23 to 33%).",
+    a: "Taxation and Regulation (REG) is one of the three Core sections of the Uniform CPA Examination. The AICPA's 2026 blueprint splits it into five content areas: ethics, professional responsibilities and federal tax procedures (10 to 20%), business law (15 to 25%), federal taxation of property transactions (5 to 15%), federal taxation of individuals (22 to 32%) and federal taxation of entities (23 to 33%). From January 1, 2027, Area IV explicitly includes digital assets in the examples for calculating and classifying capital gains.",
   },
   {
     q: "How many questions are on REG and what score do I need?",

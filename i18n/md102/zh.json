@@ -1,0 +1,1602 @@
+{
+  "MD102-INF-001": {
+    "question": "某 Intune 租户无法使用 Windows 自动 MDM 注册。哪种标识服务订阅可以启用此功能？",
+    "optionA": "Entra ID Premium",
+    "optionB": "Entra ID 免费版",
+    "optionC": "Entra 专用访问",
+    "optionD": "Entra Internet 访问",
+    "explanation": "自动 MDM 注册需要 Microsoft Entra ID Premium。"
+  },
+  "MD102-INF-002": {
+    "question": "无法提交对某个受保护应用的第二次修改。审批者应检查哪一项？",
+    "optionA": "该应用已完成的请求",
+    "optionB": "该应用待审批的请求",
+    "optionC": "其他应用待审批的请求",
+    "optionD": "该应用已拒绝的请求",
+    "explanation": "如果某个对象已有待处理的多管理员审批请求，就无法再为同一对象提交请求。"
+  },
+  "MD102-INF-003": {
+    "question": "组策略不再控制 LAPS 密码轮换间隔。IT 部门应检查哪一处是否有设置覆盖了该值？",
+    "optionA": "旧版 LAPS 设置",
+    "optionB": "AD 锁定策略",
+    "optionC": "Windows LAPS CSP",
+    "optionD": "本地 GPO",
+    "explanation": "Intune 可以通过配置服务提供程序 (CSP) 管理 Windows LAPS。CSP 设置优先于现有的 GPO 设置。"
+  },
+  "MD102-INF-004": {
+    "question": "员工领到一部 iPhone，想通过公司门户安装应用。应选择哪项 ADE 设置？",
+    "optionA": "注册时不关联用户",
+    "optionB": "启用企业共享 iPad",
+    "optionC": "禁用锁定注册",
+    "optionD": "注册时关联用户",
+    "explanation": "对于分配给员工的 ADE 设备，如果员工要通过公司门户自行安装应用，应在注册时关联用户。"
+  },
+  "MD102-INF-005": {
+    "question": "员工自带 Android 手机办公。适合这些设备的 Intune 注册方式是什么？",
+    "optionA": "个人设备上的工作配置文件",
+    "optionB": "公司设备上的工作配置文件",
+    "optionC": "完全托管设备",
+    "optionD": "专用展台设备",
+    "explanation": "在个人设备上使用工作配置文件，支持以自带设备 (BYOD) 方式注册 Android 设备。"
+  },
+  "MD102-INF-006": {
+    "question": "只有试点用户应能自动注册 Windows 电脑。MDM 用户范围应设为什么？",
+    "optionA": "全部",
+    "optionB": "部分",
+    "optionC": "无",
+    "optionD": "除来宾外的所有用户",
+    "explanation": "将 MDM 用户范围设为“部分”，即可将自动注册限定为所选用户。"
+  },
+  "MD102-INF-007": {
+    "question": "新租户要求用户将 Windows 电脑加入 Entra 时，电脑自动注册到 Intune。IT 部门应配置哪一项？",
+    "optionA": "WIP 用户范围",
+    "optionB": "注册状态超时时间",
+    "optionC": "MDM 用户范围",
+    "optionD": "设备清理间隔",
+    "explanation": "通过 MDM 用户范围启用自动注册后，所选用户的电脑加入 Entra 时会自动注册。"
+  },
+  "MD102-INF-008": {
+    "question": "仓库扫描仪运行不含 Google 服务的 AOSP，且不指定专人使用。哪种 Intune 选项适合这些设备？",
+    "optionA": "关联用户的 AOSP 设备",
+    "optionB": "Android Enterprise 公司设备工作配置文件",
+    "optionC": "Android Enterprise 完全托管设备",
+    "optionD": "无用户的 AOSP 设备",
+    "explanation": "无用户的 AOSP 配置文件适用于不含 Google 服务且不归特定个人使用的公司设备。"
+  },
+  "MD102-INF-009": {
+    "question": "每名员工获配一部公司的 Android Enterprise 手机，仅限办公。适合哪种注册方式？",
+    "optionA": "完全托管",
+    "optionB": "专用展台",
+    "optionC": "公司设备上的工作配置文件",
+    "optionD": "个人设备上的工作配置文件",
+    "explanation": "Android Enterprise 完全托管注册适用于仅限办公的公司手机。"
+  },
+  "MD102-INF-010": {
+    "question": "区域管理员无法从应用分配中排除一个没有隶属关系的组。IT 部门应将该组添加到哪里？",
+    "optionA": "角色分配的管理员组",
+    "optionB": "角色分配的范围组",
+    "optionC": "应用分配筛选器",
+    "optionD": "应用所有者列表",
+    "explanation": "要排除的组必须嵌套在已分配的范围组中，或单独纳入该角色的管理范围。"
+  },
+  "MD102-INF-011": {
+    "question": "一台笔记本电脑有三个本地管理员帐户。Windows LAPS 最多能同时管理其中几个？",
+    "optionA": "两个",
+    "optionB": "三个",
+    "optionC": "一个",
+    "optionD": "四个",
+    "explanation": "Windows LAPS 在每台设备上管理一个本地管理员帐户。"
+  },
+  "MD102-INF-012": {
+    "question": "技术人员希望内置管理员帐户改名后 Windows LAPS 仍能找到它。应如何设置“管理员帐户名称”？",
+    "optionA": "输入原来的名称",
+    "optionB": "使用电脑名称",
+    "optionC": "输入 Admin",
+    "optionD": "留空",
+    "explanation": "如果没有明确指定名称，LAPS 会根据固定的相对标识符找到内置帐户。"
+  },
+  "MD102-INF-013": {
+    "question": "Intune 中的一项受保护更改正在等待多管理员审批。谁可以批准它？",
+    "optionA": "另一个有审批权限的帐户",
+    "optionB": "在新会话中登录的请求者",
+    "optionC": "完成多重身份验证的请求者",
+    "optionD": "拥有另一角色的同一帐户",
+    "explanation": "对受多管理员审批保护的对象进行更改，必须由另一个帐户批准。"
+  },
+  "MD102-INF-014": {
+    "question": "员工笔记本电脑运行哪个版本的 Windows 11 时，无法直接加入 Entra？",
+    "optionA": "专业版",
+    "optionB": "家庭版",
+    "optionC": "教育版",
+    "optionD": "企业版",
+    "explanation": "Windows 家庭版不支持加入 Microsoft Entra ID。"
+  },
+  "MD102-INF-015": {
+    "question": "通过 Apple 商务渠道购买的 iPhone 使用 ADE 注册。哪项设置能隐藏“设置”中的“移除管理”？",
+    "optionA": "用户关联",
+    "optionB": "监督模式",
+    "optionC": "锁定注册",
+    "optionD": "设备暂存",
+    "explanation": "锁定注册会在 iOS“设置”中隐藏用于移除管理描述文件的控件。"
+  },
+  "MD102-INF-016": {
+    "question": "一台新 iPad 注册时未启用监督。IT 部门可以用哪款 Apple 工具准备设备并启用监督？",
+    "optionA": "Apple 商务管理",
+    "optionB": "Apple 校园教务管理",
+    "optionC": "Apple 推送证书门户",
+    "optionD": "Apple Configurator",
+    "explanation": "Apple Configurator 可以对注册时未受监督的 iOS 设备启用监督。"
+  },
+  "MD102-INF-017": {
+    "question": "某角色将 North 设为范围组。管理员无需扩大范围即可排除哪个组？",
+    "optionA": "嵌套在 North 中的承包商组",
+    "optionB": "无隶属关系的 West 员工组",
+    "optionC": "North 的父组",
+    "optionD": "North 的同级组",
+    "explanation": "要排除的组可以嵌套在现有范围组中。其他组则必须单独纳入范围。"
+  },
+  "MD102-INF-018": {
+    "question": "承包商想继续用个人帐户登录 Windows，但设备需要在 Entra 中拥有标识。哪种状态符合要求？",
+    "optionA": "已加入 Entra",
+    "optionB": "已在 Entra 中注册",
+    "optionC": "已混合加入 Entra",
+    "optionD": "只加入了域",
+    "explanation": "Entra 注册适用于个人设备，用户仍可在本地登录。"
+  },
+  "MD102-INF-019": {
+    "question": "试点需要从一个组推广到整个租户。哪种 MDM 用户范围能自动涵盖今后入职的员工？",
+    "optionA": "部分",
+    "optionB": "无",
+    "optionC": "全部",
+    "optionD": "所选用户",
+    "explanation": "“全部”涵盖每位用户。如果设为“部分”，注册范围仍仅限所选用户。"
+  },
+  "MD102-INF-020": {
+    "question": "两项 Intune 角色分配使用不同标记，授予的“移动应用”权限也不同。默认会怎样处理？",
+    "optionA": "只采用较新角色的权限",
+    "optionB": "只保留共同权限",
+    "optionC": "各标记的权限相互独立",
+    "optionD": "合并两者的权限",
+    "explanation": "默认情况下，Intune 会合并不同标记的角色分配中属于同一类别的权限。"
+  },
+  "MD102-INF-021": {
+    "question": "两个团队的 Intune 权限完全相同。通过什么来区分各团队能看到的对象？",
+    "optionA": "范围标记",
+    "optionB": "设备类别",
+    "optionC": "注册限制",
+    "optionD": "分配筛选器",
+    "explanation": "范围标记决定管理员可以看到哪些 Intune 对象。"
+  },
+  "MD102-INF-022": {
+    "question": "分支机构新来了两名技术人员。应在 Intune 角色分配的哪个部分将现有职责授予他们？",
+    "optionA": "范围组",
+    "optionB": "管理员组",
+    "optionC": "范围标记",
+    "optionD": "排除的组",
+    "explanation": "管理员组包含行使权限的人员。范围组包含这些人员管理的目标。"
+  },
+  "MD102-INF-023": {
+    "question": "ADE 配置文件已设为不关联用户。使用企业共享 iPad 还需要满足什么条件？",
+    "optionA": "锁定注册",
+    "optionB": "丢失模式",
+    "optionC": "设备受监督",
+    "optionD": "通过公司门户进行身份验证",
+    "explanation": "Apple 的企业共享 iPad 功能要求设备受监督，且注册时不关联用户。"
+  },
+  "MD102-INF-024": {
+    "question": "哪项条件访问授权控制会在允许访问电子邮件之前检查 Intune 对设备的评估结果？",
+    "optionA": "要求设备已混合加入",
+    "optionB": "要求多重身份验证",
+    "optionC": "要求应用保护策略",
+    "optionD": "要求设备合规",
+    "explanation": "条件访问可以在授予资源访问权限之前检查设备的合规性。"
+  },
+  "MD102-INF-025": {
+    "question": "公司手持设备不含 Google 移动服务，且每台都有指定操作员。哪种注册方式符合这些条件？",
+    "optionA": "关联用户的 AOSP 注册",
+    "optionB": "无用户的 AOSP 注册",
+    "optionC": "Android Enterprise 专用设备注册",
+    "optionD": "Android Enterprise 工作配置文件注册",
+    "explanation": "对于不含 Google 移动服务的公司 AOSP 设备，Intune 既支持无用户注册，也支持关联用户的注册。"
+  },
+  "MD102-INF-026": {
+    "question": "新设备尚未分配任何合规性策略。按照租户的默认设置，Intune 会如何判定该设备？",
+    "optionA": "不合规",
+    "optionB": "合规",
+    "optionC": "处于宽限期",
+    "optionD": "不适用",
+    "explanation": "默认情况下，Intune 将未分配合规性策略的设备视为合规。"
+  },
+  "MD102-INF-027": {
+    "question": "一台原本合规的笔记本电脑停止报告策略状态。状态的默认有效期是多久？",
+    "optionA": "14 天",
+    "optionB": "60 天",
+    "optionC": "30 天",
+    "optionD": "90 天",
+    "explanation": "设备超过默认的 30 天合规性报告期限后，会被视为不合规。"
+  },
+  "MD102-INF-028": {
+    "question": "受监督的 iPad 在注册时关联了用户，导致共享 iPad 设置失败。应如何修改配置文件来解决这一问题？",
+    "optionA": "保留用户关联并允许移除管理",
+    "optionB": "关闭监督",
+    "optionC": "隐藏设置助理",
+    "optionD": "取消用户关联",
+    "explanation": "共享 iPad 要求设备受监督并以无用户方式注册。当前的用户分配使设备无法同时满足这两个条件。"
+  },
+  "MD102-INF-029": {
+    "question": "IT 部门想在确定 iPhone 的最终使用者之前先注册设备。哪种操作顺序属于设备暂存？",
+    "optionA": "先不关联用户，之后再关联",
+    "optionB": "先关联用户，之后再取消关联",
+    "optionC": "注册前指定主要用户",
+    "optionD": "永久将设备分配为展台设备",
+    "explanation": "借助设备暂存，IT 部门可以先在不关联用户的情况下注册设备，完成初始设置后再关联用户。"
+  },
+  "MD102-INF-030": {
+    "question": "Intune 将一台笔记本电脑标记为不合规。哪项服务能根据该结果拒绝访问云资源的请求？",
+    "optionA": "Intune 注册状态页",
+    "optionB": "Entra 条件访问",
+    "optionC": "Defender 防病毒",
+    "optionD": "Windows Hello 企业版",
+    "explanation": "条件访问会根据报告的合规性状态决定是否允许访问。"
+  },
+  "MD102-INF-031": {
+    "question": "已为所有员工启用 Windows 自动注册。Entra 中的哪些操作可以触发该功能？",
+    "optionA": "加入或重命名设备",
+    "optionB": "注册或禁用设备",
+    "optionC": "加入或注册设备",
+    "optionD": "重命名或禁用设备",
+    "explanation": "Windows 用户将设备加入 Microsoft Entra ID 或在其中注册设备时，都可能触发自动 MDM 注册。"
+  },
+  "MD102-INF-032": {
+    "question": "一台 Windows 电脑先加入 Entra，之后另行注册到 Intune，结果 Intune 中出现两条记录。哪项设置能解释这一现象？",
+    "optionA": "已暂停 Windows 自动更新",
+    "optionB": "已禁用注册状态页",
+    "optionC": "未指定设备命名模板",
+    "optionD": "已禁用自动 MDM 注册",
+    "explanation": "将 Windows 设备加入 Entra ID 时，如果未启用自动 MDM 注册，之后注册设备可能会在 Intune 中产生两条记录。"
+  },
+  "MD102-INF-033": {
+    "question": "一台电脑通过组分配同时获得 Paris 和 Finance 两个范围标记。哪些标记会生效？",
+    "optionA": "Paris 和 Finance",
+    "optionB": "仅 Paris",
+    "optionC": "仅 Finance",
+    "optionD": "仅默认标记",
+    "explanation": "设备通过组分配获得多个范围标记时，所有这些标记都会生效。"
+  },
+  "MD102-INF-034": {
+    "question": "部署新的 Windows 电脑时，需要使用云端预配配置文件将电脑加入 Entra。应使用哪项服务？",
+    "optionA": "Windows Autopatch",
+    "optionB": "Windows Autopilot",
+    "optionC": "Windows 更新企业版",
+    "optionD": "Microsoft 云 PKI",
+    "explanation": "Windows Autopilot 可以在预配期间将设备加入 Entra ID。"
+  },
+  "MD102-INF-035": {
+    "question": "一台新电脑直接加入了 Entra。获配这台电脑的员工应使用哪种帐户登录 Windows？",
+    "optionA": "个人 Microsoft 帐户",
+    "optionB": "本地帐户",
+    "optionC": "组织帐户",
+    "optionD": "Intune 设备注册管理员帐户",
+    "explanation": "用户使用组织帐户登录已加入 Entra 的电脑。"
+  },
+  "MD102-INF-036": {
+    "question": "员工可以将公司的 Android 手机用于私人事务。哪种注册方式能为工作应用提供单独的空间？",
+    "optionA": "个人设备上的工作配置文件",
+    "optionB": "完全托管注册",
+    "optionC": "专用设备注册",
+    "optionD": "公司设备上的工作配置文件",
+    "explanation": "公司设备上的工作配置文件支持在公司的 Android 设备上兼顾工作和个人用途。"
+  },
+  "MD102-INF-037": {
+    "question": "一批 iPad 没有分配给特定员工。IT 部门应在 ADE 中选择哪种用户关联方式？",
+    "optionA": "不关联用户",
+    "optionB": "关联用户",
+    "optionC": "关联一名主要技术人员",
+    "optionD": "关联一名共享管理员",
+    "explanation": "如果没有人独占使用这些 iPad，注册共享设备时就不应关联用户。"
+  },
+  "MD102-INF-038": {
+    "question": "一台 Android Enterprise 终端全天用于打印访客票。哪种注册配置文件适合这一用途？",
+    "optionA": "完全托管设备",
+    "optionB": "专用设备",
+    "optionC": "个人设备上的工作配置文件",
+    "optionD": "公司设备上的工作配置文件",
+    "explanation": "专用设备注册适用于公司所有、用途单一的 Android 自助终端。"
+  },
+  "MD102-INF-039": {
+    "question": "一项 Intune 角色分配没有范围标记。管理员可以看到哪些对象？",
+    "optionA": "带有默认标记的对象",
+    "optionB": "该管理员创建的对象",
+    "optionC": "角色权限允许查看的所有对象",
+    "optionD": "未加入组的设备",
+    "explanation": "角色分配没有范围标记时，管理员能在所有对象中看到哪些对象，取决于其角色权限。"
+  },
+  "MD102-INF-040": {
+    "question": "Intune CSP 和组策略中的 Windows LAPS 设置发生冲突时，哪一方优先？",
+    "optionA": "域 GPO",
+    "optionB": "最近刷新的设置",
+    "optionC": "旧版 LAPS",
+    "optionD": "Intune CSP",
+    "explanation": "Windows LAPS 的 CSP 设置优先于 LAPS 组策略设置。"
+  },
+  "MD102-INF-041": {
+    "question": "Intune 中一项待处理的请求导致无法编辑某个应用。哪种操作不会受到该限制？",
+    "optionA": "编辑另一个受保护的应用",
+    "optionB": "改为编辑该应用的名称",
+    "optionC": "改为编辑该应用的说明",
+    "optionD": "重新提交原请求",
+    "explanation": "Intune 按对象限制待处理的请求，因此可以为另一个应用单独提交请求。"
+  },
+  "MD102-INF-042": {
+    "question": "支持团队只负责管理都柏林的笔记本电脑。在 Intune RBAC 中，应将这些电脑所在的组放在哪里？",
+    "optionA": "管理员组",
+    "optionB": "范围组",
+    "optionC": "角色权限",
+    "optionD": "注册类别",
+    "explanation": "管理员组指定谁负责管理，范围组指定受管理的用户和设备。"
+  },
+  "MD102-INF-043": {
+    "question": "支持人员在轮换周期中途手动更改了 Windows LAPS 密码。下一次计划轮换会如何变化？",
+    "optionA": "仍按原定日期轮换",
+    "optionB": "跳过下一个周期",
+    "optionC": "重新计算轮换间隔",
+    "optionD": "停止按计划更改",
+    "explanation": "手动轮换密码后，到下一次按计划轮换本地管理员密码的时间间隔会重新计算。"
+  },
+  "MD102-INF-044": {
+    "question": "IT 部门重命名了内置管理员帐户，并将 LAPS 帐户名称留空。LAPS 根据什么识别目标帐户？",
+    "optionA": "原始名称",
+    "optionB": "登录名",
+    "optionC": "帐户创建日期",
+    "optionD": "众所周知的相对标识符 (RID)",
+    "explanation": "LAPS 帐户名称留空时，系统会根据相对标识符选中内置管理员帐户。"
+  },
+  "MD102-INF-045": {
+    "question": "一部通过 ADE 注册的 iPhone 最初未关联用户。之后可通过哪项流程关联用户？",
+    "optionA": "设备暂存",
+    "optionB": "续订配置文件",
+    "optionC": "轮换令牌",
+    "optionD": "重新分配应用",
+    "explanation": "设备暂存可以使 ADE 设备从不关联用户的状态转为关联用户的状态。"
+  },
+  "MD102-INF-046": {
+    "question": "一名员工同时处于旧版 WIP 和 MDM 的适用范围内。在公司的 Windows 电脑上，哪项设置优先？",
+    "optionA": "WIP 用户范围",
+    "optionB": "MDM 用户范围",
+    "optionC": "最后分配的范围",
+    "optionD": "最先分配的范围",
+    "explanation": "两种范围同时适用时，优先级取决于设备所有权。在公司设备上，MDM 优先。"
+  },
+  "MD102-INF-047": {
+    "question": "设备超过合规性报告期限，期间没有发送新的结果。Intune 会如何处理该设备？",
+    "optionA": "等待评估",
+    "optionB": "仍视为合规",
+    "optionC": "视为不合规",
+    "optionD": "免于应用策略",
+    "explanation": "状态过期后，即使没有收到新的不合规报告，设备也会失去合规状态。"
+  },
+  "MD102-INF-048": {
+    "question": "某角色在 East 有移动应用读取权限，在 West 有写入权限。哪种默认行为可能扩大权限范围？",
+    "optionA": "采用权限最少的角色",
+    "optionB": "优先采用较新的分配",
+    "optionC": "将写入权限限于原标记",
+    "optionD": "跨标记合并权限",
+    "explanation": "不同角色分配中的权限同属“移动应用”类别时，Intune 默认会跨范围标记合并这些权限。"
+  },
+  "MD102-DEV-001": {
+    "question": "Windows 365 策略现已改用新映像。IT 部门重新预配用户的电脑时会发生什么？",
+    "optionA": "使用新映像并清除用户数据",
+    "optionB": "使用新映像并保留用户数据",
+    "optionC": "恢复旧映像并保留用户数据",
+    "optionD": "恢复旧映像并清除用户数据",
+    "explanation": "重新预配云电脑会删除用户数据，并使用策略当前指定的映像。"
+  },
+  "MD102-DEV-002": {
+    "question": "Windows 11 安装期间禁止访问桌面，设备连接的是非按流量计费的网络。若在 ESP 中启用了每月安全更新，更新会在何时安装？",
+    "optionA": "ESP 启动前",
+    "optionB": "ESP 结束后、OOBE 期间",
+    "optionC": "ESP 的设备设置阶段",
+    "optionD": "桌面显示后",
+    "explanation": "在支持此功能的 Windows 11 版本中，采用这些设置后，每月更新会在注册状态页完成后、全新体验（OOBE）期间安装。"
+  },
+  "MD102-DEV-003": {
+    "question": "在设置过程中，Windows ESP 可以跟踪哪两种设备网络配置文件？",
+    "optionA": "Wi-Fi 和代理绕过",
+    "optionB": "VPN 和 DNS 后缀",
+    "optionC": "VPN 和 Wi-Fi",
+    "optionD": "DNS 后缀和代理绕过",
+    "explanation": "ESP 会监视面向设备的无线网络和 VPN 配置文件的安装情况。"
+  },
+  "MD102-DEV-004": {
+    "question": "IT 部门重命名了 Windows 365 预配策略。这会更改哪些现有标识信息？",
+    "optionA": "仅更改电脑名称，Entra enrollmentProfileName 不变",
+    "optionB": "仅更改 Entra enrollmentProfileName，电脑名称不变",
+    "optionC": "同时更改电脑名称和 Entra enrollmentProfileName",
+    "optionD": "电脑名称和 Entra enrollmentProfileName 均不变",
+    "explanation": "重命名策略后，现有云电脑的名称和 Entra enrollmentProfileName 均保持不变。"
+  },
+  "MD102-DEV-005": {
+    "question": "EPM 通常通过什么将提权后的进程与用户配置文件分开？",
+    "optionA": "隔离的虚拟帐户",
+    "optionB": "已登录用户的令牌",
+    "optionC": "本地管理员密码",
+    "optionD": "托管服务帐户",
+    "explanation": "EPM 通常使用虚拟帐户将提权操作与用户配置文件隔离。"
+  },
+  "MD102-DEV-006": {
+    "question": "一个组包含多种设备，只有平板电脑应接收某项策略。已有筛选器可匹配平板电脑。应使用哪项设置？",
+    "optionA": "排除筛选出的设备",
+    "optionB": "包含筛选出的设备",
+    "optionC": "包含所有组成员",
+    "optionD": "移除筛选器",
+    "explanation": "包含模式会将组内的分配范围缩小到符合平板电脑条件的设备。"
+  },
+  "MD102-DEV-007": {
+    "question": "一台 Hyper-V 虚拟机无法完成 Autopilot 自部署。哪项限制可以解释这一现象？",
+    "optionA": "不支持 TPM 2.0",
+    "optionB": "不支持加入 Entra",
+    "optionC": "不支持虚拟 TPM",
+    "optionD": "不支持云预配",
+    "explanation": "Windows Autopilot 自部署不支持虚拟 TPM，包括 Hyper-V 提供的虚拟 TPM。"
+  },
+  "MD102-DEV-008": {
+    "question": "一台已在 Autopilot 中注册的电脑尚未与租户关联。如何在不注销设备的情况下运行设备准备流程？",
+    "optionA": "重命名其部署配置文件",
+    "optionB": "为电脑指定主要用户",
+    "optionC": "为电脑分配新的 ESP 配置文件",
+    "optionD": "将电脑与租户关联",
+    "explanation": "对于已注册的设备，与租户关联后，设备准备流程的优先级高于经典 Autopilot 配置文件。"
+  },
+  "MD102-DEV-009": {
+    "question": "哪项操作会触发云 PKI 更新证书吊销列表？",
+    "optionA": "吊销证书",
+    "optionB": "续订配置文件",
+    "optionC": "为颁发 CA 添加标记",
+    "optionD": "下载根证书",
+    "explanation": "每次吊销证书后，云 PKI 都会更新吊销列表。"
+  },
+  "MD102-DEV-010": {
+    "question": "一台共享电脑已完成 Autopilot 自部署。Intune 会自动将谁列为主要用户？",
+    "optionA": "首个用户",
+    "optionB": "默认不指定任何人",
+    "optionC": "配置文件所有者",
+    "optionD": "设备注册者",
+    "explanation": "通过 Autopilot 自部署模式完成预配后，Intune 不会自动设置主要用户。"
+  },
+  "MD102-DEV-011": {
+    "question": "一款受信任的实用工具必须在启动时提权，且不能提示员工进行操作。应选择哪种 EPM 规则？",
+    "optionA": "支持人员批准",
+    "optionB": "用户确认",
+    "optionC": "自动提权",
+    "optionD": "默认拒绝",
+    "explanation": "EPM 自动提权规则会为匹配的应用程序提升权限，无需用户操作。"
+  },
+  "MD102-DEV-012": {
+    "question": "某组织为云 PKI 选择了自带证书颁发机构（BYOCA）模式。它可以在信任链顶端保留什么？",
+    "optionA": "Intune SCEP 终结点",
+    "optionB": "设备证书",
+    "optionC": "Intune 颁发 CA",
+    "optionD": "组织的专用根 CA",
+    "explanation": "新的颁发机构可以将证书链链接到组织现有的根 CA。"
+  },
+  "MD102-DEV-013": {
+    "question": "学校希望为共享自助终端使用 Autopilot 自部署模式。哪项要求会使该模式无法使用？",
+    "optionA": "混合加入",
+    "optionB": "云加入",
+    "optionC": "用作自助终端",
+    "optionD": "供多人共享",
+    "explanation": "自部署模式支持加入 Entra 的共享设备和自助终端。"
+  },
+  "MD102-DEV-014": {
+    "question": "一名获授权的技术人员要为已注册的 Android 设备提供支持，且无需用户逐次接受连接。应使用哪种远程帮助模式？",
+    "optionA": "有人值守的完全控制",
+    "optionB": "无人值守控制",
+    "optionC": "查看屏幕",
+    "optionD": "提权",
+    "explanation": "Android 无人值守控制允许帮助者建立连接，无需共享者逐次接受会话。"
+  },
+  "MD102-DEV-015": {
+    "question": "某筛选器能匹配目标设备群中的自助终端。要将策略部署到其余设备，应使用哪种模式？",
+    "optionA": "包含筛选出的设备",
+    "optionB": "忽略筛选器",
+    "optionC": "排除筛选出的设备",
+    "optionD": "排除目标组",
+    "explanation": "包含筛选器会将分配范围缩小到匹配的设备，排除筛选器则会从分配范围中移除匹配的设备。"
+  },
+  "MD102-DEV-016": {
+    "question": "分配筛选器使用的某项设备属性发生了变化。Intune 会在何时再次评估该属性？",
+    "optionA": "设备重启时",
+    "optionB": "用户下次登录时",
+    "optionC": "组成员资格过期时",
+    "optionD": "设备签入时",
+    "explanation": "设备签入时，Intune 会根据设备属性评估分配筛选器。"
+  },
+  "MD102-DEV-017": {
+    "question": "在新电脑上，哪个组件必须等到用户驱动的混合加入 Autopilot 预配完成后才能部署？",
+    "optionA": "Configuration Manager 客户端",
+    "optionB": "无线网络配置文件",
+    "optionC": "VPN 连接配置文件",
+    "optionD": "设备证书配置文件",
+    "explanation": "在用户驱动的混合加入 Autopilot 预配过程中，无法部署 Configuration Manager 客户端。"
+  },
+  "MD102-DEV-018": {
+    "question": "一台远程电脑必须先连接 VPN 才能访问公司网络。哪个混合加入 Autopilot 选项允许继续设置？",
+    "optionA": "隐藏更改帐户的选项",
+    "optionB": "跳过域连接检查",
+    "optionC": "阻止继续设置，直到应用安装完成",
+    "optionD": "跳过用户状态页",
+    "explanation": "配合 VPN 使用混合加入 Autopilot 时，可以跳过域控制器连接检查。"
+  },
+  "MD102-DEV-019": {
+    "question": "IT 部门在策略不变的情况下重新预配云电脑。哪些本地更改会保留？",
+    "optionA": "仅保留用户安装的应用",
+    "optionB": "仅保留桌面自定义设置",
+    "optionC": "应用和自定义设置均不保留",
+    "optionD": "应用和自定义设置均保留",
+    "explanation": "即使使用相同的映像，重新预配也会移除已安装的应用程序和本地自定义设置。"
+  },
+  "MD102-DEV-020": {
+    "question": "一台丢失的 Windows 笔记本电脑可能在重置期间关机。哪个擦除选项还会覆盖可用空间？",
+    "optionA": "保留注册状态和用户数据",
+    "optionB": "执行标准出厂重置",
+    "optionC": "删除用户配置文件",
+    "optionD": "断电后继续擦除",
+    "explanation": "Windows 受保护擦除会覆盖可用空间，防止数据被恢复。"
+  },
+  "MD102-DEV-021": {
+    "question": "用户需要临时管理员权限来运行获准的脚本，且不能更改本地组。应使用 Intune 的哪项功能？",
+    "optionA": "终结点特权管理",
+    "optionB": "Windows LAPS",
+    "optionC": "远程帮助",
+    "optionD": "适用于企业的应用控制",
+    "explanation": "终结点特权管理允许标准用户临时提升获准程序的权限。"
+  },
+  "MD102-DEV-022": {
+    "question": "Intune 调用 doWipePersistUserData 时，Windows 用户的帐户会怎样？",
+    "optionA": "转为来宾帐户",
+    "optionB": "继续与电脑关联",
+    "optionC": "转移到另一租户",
+    "optionD": "从电脑中删除",
+    "explanation": "保留用户数据的选项会在重置过程中保留关联的帐户和 Intune 注册状态。"
+  },
+  "MD102-DEV-023": {
+    "question": "在 Autopilot 设备准备过程中，OOBE 可以下发哪些配置？",
+    "optionA": "基于用户的设置",
+    "optionB": "设备和用户设置",
+    "optionC": "基于设备的设置",
+    "optionD": "注册操作员设置",
+    "explanation": "Autopilot 设备准备会在 OOBE 期间下发基于设备的配置。"
+  },
+  "MD102-DEV-024": {
+    "question": "团队希望删除一项已分配的 Windows 365 预配策略。满足哪个条件才可删除？",
+    "optionA": "已无会话",
+    "optionB": "已无待处理的映像更新",
+    "optionC": "已无活动警报",
+    "optionD": "已无任何分配",
+    "explanation": "Windows 365 要求先移除策略的所有分配，才能删除策略。"
+  },
+  "MD102-DEV-025": {
+    "question": "必需应用尚未安装，用户就已进入桌面。哪项预配功能可以阻止这种情况？",
+    "optionA": "注册状态页",
+    "optionB": "公司门户品牌设置",
+    "optionC": "设备注册数量限制",
+    "optionD": "Windows 更新环",
+    "explanation": "注册状态页可禁止用户使用桌面，直到必需的应用和策略安装完毕。"
+  },
+  "MD102-DEV-026": {
+    "question": "一台 Windows 电脑收到了 SCEP 配置文件。哪个组件负责创建证书签名请求？",
+    "optionA": "颁发 CA",
+    "optionB": "已注册的终结点",
+    "optionC": "SCEP 验证服务",
+    "optionD": "注册机构",
+    "explanation": "设备创建签名请求，云 PKI 验证服务根据 SCEP 质询验证该请求。"
+  },
+  "MD102-DEV-027": {
+    "question": "一台共享自助终端完成自部署后改作某员工的电脑。IT 部门应如何补设主要用户？",
+    "optionA": "在公司门户中启动同步",
+    "optionB": "刷新其所在的设备组",
+    "optionC": "在 Intune 中指定该用户",
+    "optionD": "让该员工登录两次",
+    "explanation": "自部署模式不会自动选择用户。管理员可以在预配后指定主要用户。"
+  },
+  "MD102-DEV-028": {
+    "question": "一台已注册到 Intune 的平板电脑需要使用云 PKI。它必须支持哪类配置文件？",
+    "optionA": "导入的 PKCS 配置文件",
+    "optionB": "派生凭据配置文件",
+    "optionC": "VPN 身份验证配置文件",
+    "optionD": "SCEP 证书配置文件",
+    "explanation": "使用云 PKI 要求设备已注册到 Intune，且所在平台支持 SCEP 证书配置文件。"
+  },
+  "MD102-DEV-029": {
+    "question": "技术人员能查看和控制 Windows 会话，却无法输入管理员凭据。还缺少哪项远程帮助权限？",
+    "optionA": "提权",
+    "optionB": "聊天",
+    "optionC": "查看屏幕",
+    "optionD": "远程登录",
+    "explanation": "即使已在共享屏幕，也需要提权权限才能在管理员提示框中操作。"
+  },
+  "MD102-DEV-030": {
+    "question": "在预先预配期间，技术人员禁用了“仅在所选阻止型应用安装失败时才判定失败”。系统何时尝试安装非阻止型应用？",
+    "optionA": "技术人员设置期间",
+    "optionB": "重新密封后首次登录时",
+    "optionC": "设置完成后、重新密封前",
+    "optionD": "首次扫描更新期间",
+    "explanation": "禁用此选项后，预先预配的技术人员流程会将非阻止型应用的安装推迟到用户登录时。"
+  },
+  "MD102-DEV-031": {
+    "question": "一款已获批准的实用工具需要访问用户配置文件特有的路径。IT 部门应使用哪种 EPM 规则？",
+    "optionA": "自动提权",
+    "optionB": "要求用户确认",
+    "optionC": "以当前用户身份提权",
+    "optionD": "要求支持人员批准",
+    "explanation": "“以当前用户身份提权”会在员工本人的上下文中运行工具，使其能够读取该用户配置文件特有的路径。"
+  },
+  "MD102-DEV-032": {
+    "question": "一部个人手机使用无需注册的 MAM。应使用哪种 Intune 分配筛选器？",
+    "optionA": "托管设备",
+    "optionB": "注册平台限制",
+    "optionC": "公司设备标识符",
+    "optionD": "托管应用",
+    "explanation": "使用托管应用筛选器，可以面向尚未注册到 Intune 的非托管个人设备进行分配。"
+  },
+  "MD102-DEV-033": {
+    "question": "两种 Autopilot 方法均已配置。在一台已注册且已与租户关联的电脑上，会运行哪一种？",
+    "optionA": "Autopilot 设备准备",
+    "optionB": "经典 Autopilot 配置文件",
+    "optionC": "最先创建的配置文件",
+    "optionD": "最后分配的策略",
+    "explanation": "对于已注册且已与租户关联的 Autopilot 设备，设备准备流程优先。"
+  },
+  "MD102-DEV-034": {
+    "question": "用户必须先向支持中心申请批准，才能为应用提权。应使用哪种 EPM 规则？",
+    "optionA": "用户确认",
+    "optionB": "支持人员批准",
+    "optionC": "自动提权",
+    "optionD": "以当前用户身份提权",
+    "explanation": "采用支持人员批准的 EPM 规则时，最终用户必须提交请求。"
+  },
+  "MD102-DEV-035": {
+    "question": "技术人员将一款工具添加到 ESP 阻止列表，但未进行分配。还需执行什么操作才能要求在设置期间安装该工具？",
+    "optionA": "将其分配为可用应用",
+    "optionB": "延长 ESP 超时时间",
+    "optionC": "将其分配为必需应用",
+    "optionD": "将技术人员设为其所有者",
+    "explanation": "对于所选列表中的应用，只有将其作为必需应用分配给用户或设备后，ESP 才会等待其安装完成。仅选中应用还不够。"
+  },
+  "MD102-DEV-036": {
+    "question": "IT 部门对自助终端使用经典 Autopilot。还可以在哪个范围内使用设备准备？",
+    "optionA": "在同一次部署中用于同一台电脑",
+    "optionB": "仅限其他租户",
+    "optionC": "仅限其他 Windows 版本",
+    "optionD": "同一租户中的其他电脑",
+    "explanation": "两种 Autopilot 解决方案可以在同一组织中共存，但一台设备只运行其中一种。"
+  },
+  "MD102-DEV-037": {
+    "question": "Autopilot 设备准备策略所用的设备安全组应由哪个标识拥有？",
+    "optionA": "Intune Provisioning Client",
+    "optionB": "设备注册管理员",
+    "optionC": "Autopilot 部署操作员",
+    "optionD": "Intune 管理扩展",
+    "explanation": "Autopilot 设备准备使用的设备安全组由 Intune Provisioning Client 拥有。"
+  },
+  "MD102-DEV-038": {
+    "question": "公司希望在现有专用根 CA 下设置云颁发机构。应选择哪个云 PKI 选项？",
+    "optionA": "新建云根 CA",
+    "optionB": "自带 CA",
+    "optionC": "独立颁发机构",
+    "optionD": "证书连接器",
+    "explanation": "使用自带 CA 可以将云 PKI 颁发 CA 链接到现有专用根 CA。"
+  },
+  "MD102-DEV-039": {
+    "question": "新租户已有云 PKI 根 CA 和颁发 CA。在分配设备 SCEP 配置文件之前，应先分配哪些配置文件？",
+    "optionA": "仅信任颁发 CA 的配置文件",
+    "optionB": "仅信任根 CA 的配置文件",
+    "optionC": "两个 CA 各自的信任配置文件",
+    "optionD": "两个 CA 各自的 VPN 配置文件",
+    "explanation": "创建云证书颁发机构后，应先分配信任配置文件，再分配特定于平台的 SCEP 配置文件。"
+  },
+  "MD102-DEV-040": {
+    "question": "IT 部门使用默认设置擦除一台配备 eSIM 的公司 iPad。该设备的蜂窝网络套餐会怎样？",
+    "optionA": "转移给用户",
+    "optionB": "被删除",
+    "optionC": "暂停使用，直到设备注册",
+    "optionD": "保留在设备上",
+    "explanation": "对于配备 eSIM 的 iOS 和 iPadOS 设备，Intune 默认会在擦除时保留蜂窝数据套餐。"
+  },
+  "MD102-DEV-041": {
+    "question": "一台实体自助终端配有 TPM 2.0。要使用 Autopilot 自部署，该芯片还必须支持什么？",
+    "optionA": "设备证明",
+    "optionB": "输入启动 PIN",
+    "optionC": "存储启动密钥",
+    "optionD": "人脸识别",
+    "explanation": "Autopilot 自部署要求 TPM 2.0 硬件支持设备证明。"
+  },
+  "MD102-DEV-042": {
+    "question": "在设置期间，Windows ESP 可以监视哪种证书部署？",
+    "optionA": "通过浏览器导入 PFX",
+    "optionB": "设备 SCEP 配置文件",
+    "optionC": "在本地创建证书",
+    "optionD": "手动注册证书",
+    "explanation": "注册状态页会跟踪面向设备的 SCEP 配置文件的安装情况。"
+  },
+  "MD102-DEV-043": {
+    "question": "安全审查发现 EPM 使用了虚拟帐户。这会将提权操作与什么隔离？",
+    "optionA": "设备的 TPM",
+    "optionB": "托管网络",
+    "optionC": "用户配置文件",
+    "optionD": "可执行文件的发布者",
+    "explanation": "大多数 EPM 提权类型通过虚拟标识将进程与已登录用户的配置文件隔离。"
+  },
+  "MD102-DEV-044": {
+    "question": "远程帮助技术人员需要在 Windows UAC 提示框中输入凭据。哪项权限允许这样做？",
+    "optionA": "查看屏幕",
+    "optionB": "获取完全控制权",
+    "optionC": "无人值守控制",
+    "optionD": "提权",
+    "explanation": "远程帮助的提权权限允许帮助者在共享者的设备上输入 UAC 凭据。"
+  },
+  "MD102-DEV-045": {
+    "question": "两项预配策略面向同一名 Windows 365 企业版用户。服务会采用哪一项？",
+    "optionA": "最先分配的策略",
+    "optionB": "最后分配的策略",
+    "optionC": "使用最新映像的策略",
+    "optionD": "最近编辑的策略",
+    "explanation": "当多项预配策略面向同一用户时，Windows 365 企业版会采用最先分配的策略。"
+  },
+  "MD102-DEV-046": {
+    "question": "一个受信任的安装程序会启动其他程序。哪项 EPM 控制设置决定这些新启动的程序可以执行的操作？",
+    "optionA": "发布者验证",
+    "optionB": "子进程行为",
+    "optionC": "提权报告范围",
+    "optionD": "文件路径匹配",
+    "explanation": "EPM 的子进程控制设置用于管理由已提权应用程序启动的进程。"
+  },
+  "MD102-DEV-047": {
+    "question": "IT 部门擦除一台电脑，同时保留注册状态和关联用户。现有 MDM 策略会怎样？",
+    "optionA": "与注册状态一同保留",
+    "optionB": "与注册状态一同移除",
+    "optionC": "策略被移除，注册状态保留",
+    "optionD": "注册终止后策略仍保留",
+    "explanation": "Windows 中保留注册状态的擦除选项会移除 MDM 策略，但保留 Intune 注册状态。"
+  },
+  "MD102-DEV-048": {
+    "question": "博物馆的 Windows 单应用自助终端必须能在访客无需提供凭据的情况下启动应用。应使用哪项设置？",
+    "optionA": "本地用户帐户",
+    "optionB": "Entra 用户帐户",
+    "optionC": "指定的域用户",
+    "optionD": "自动登录",
+    "explanation": "自动登录允许公众无需登录即可使用公共 Windows 单应用自助终端。"
+  },
+  "MD102-DEV-049": {
+    "question": "一项 EPM 策略指定了“用户确认”。员工应选择哪条命令启动程序？",
+    "optionA": "以提升的访问权限运行",
+    "optionB": "以管理员身份运行",
+    "optionC": "以其他用户身份运行",
+    "optionD": "使用 PowerShell 打开",
+    "explanation": "要触发需用户确认的 EPM 提权，应在上下文菜单中选择“以提升的访问权限运行”。"
+  },
+  "MD102-DEV-050": {
+    "question": "只有一款必需应用必须在用户进入桌面前完成安装。应选择哪个 ESP 阻止选项？",
+    "optionA": "所有已分配的应用程序",
+    "optionB": "选择“所选”，并列出该应用",
+    "optionC": "选择“所选”，并列出其他应用",
+    "optionD": "不阻止用户",
+    "explanation": "使用所选阻止列表时，ESP 仅要求列表中已分配的应用安装完毕后才结束。"
+  },
+  "MD102-DEV-051": {
+    "question": "技术人员通过无人值守远程帮助远程登录一台公司 Windows 电脑。此时会打开什么？",
+    "optionA": "当前活动桌面的视图",
+    "optionB": "共享控制会话",
+    "optionC": "单独的已验证身份的会话",
+    "optionD": "本地控制台登录提示框",
+    "explanation": "无人值守远程登录会在公司 Windows 设备上打开单独的会话。"
+  },
+  "MD102-DEV-052": {
+    "question": "在用户驱动的 Autopilot 部署过程中，员工需要设备同时具备本地域成员身份和 Entra 标识。应选择哪种加入类型？",
+    "optionA": "Microsoft Entra 加入",
+    "optionB": "Entra 设备注册",
+    "optionC": "仅加入 AD 域",
+    "optionD": "Microsoft Entra 混合加入",
+    "explanation": "用户驱动的 Autopilot 支持设备同时加入本地 AD 域和 Entra ID。"
+  },
+  "MD102-DEV-053": {
+    "question": "在用户驱动的混合加入 Autopilot 部署过程中，系统通常会对哪台主机执行 ping 操作以检查域连接？",
+    "optionA": "本地域控制器",
+    "optionB": "Intune 连接器服务器",
+    "optionC": "联合身份验证代理",
+    "optionD": "注册网关",
+    "explanation": "连接检查会对域控制器执行 ping 操作。使用 VPN 进行部署时可以跳过此检查。"
+  },
+  "MD102-DEV-054": {
+    "question": "IT 部门必须在擦除 iPhone 时删除 eSIM 数据套餐。管理员应如何操作？",
+    "optionA": "选择删除用户配置文件",
+    "optionB": "选择删除数据套餐",
+    "optionC": "保留默认擦除选项",
+    "optionD": "移除注册配置文件",
+    "explanation": "标准擦除会保留 iPhone 的 eSIM 套餐。单独选择删除套餐的选项才会将其删除。"
+  },
+  "MD102-DEV-055": {
+    "question": "云 PKI 客户端提交了 CSR 和质询。哪个组件会核对两者是否匹配？",
+    "optionA": "设备策略引擎",
+    "optionB": "根证书颁发机构",
+    "optionC": "SCEP 验证服务",
+    "optionD": "Intune 管理扩展",
+    "explanation": "客户端生成请求。云 PKI 通过其 SCEP 验证服务根据质询验证请求。"
+  },
+  "MD102-DEV-056": {
+    "question": "Intune 阻止删除某项 Windows 365 预配策略。IT 部门必须先移除什么？",
+    "optionA": "所有自定义映像",
+    "optionB": "关联的用户许可证",
+    "optionC": "云电脑还原点",
+    "optionD": "所有分配",
+    "explanation": "删除 Windows 365 预配策略之前，需先移除分配。"
+  },
+  "MD102-SEC-001": {
+    "question": "公司希望在指定组内实现跨内部子网的对等共享。应使用哪种传递优化模式？",
+    "optionA": "组",
+    "optionB": "局域网",
+    "optionC": "简单",
+    "optionD": "仅 HTTP",
+    "explanation": "传递优化的组模式允许同组对等设备跨内部子网共享下载内容。"
+  },
+  "MD102-SEC-002": {
+    "question": "一条 Windows 防火墙规则指定了远程端口。哪些协议选项支持这种配置？",
+    "optionA": "TCP 或 ICMPv4",
+    "optionB": "TCP 或 UDP",
+    "optionC": "UDP 或 ICMPv6",
+    "optionD": "ICMPv4 或 ICMPv6",
+    "explanation": "指定端口范围的 Intune 防火墙规则要求使用 TCP 或 UDP。"
+  },
+  "MD102-SEC-003": {
+    "question": "两项 ASR 策略在一项设置上发生冲突，且各自还添加了独有的设置。合并后哪些设置会下发到设备？",
+    "optionA": "仅两项策略共有的设置",
+    "optionB": "最新策略中的所有设置",
+    "optionC": "所有无冲突的设置",
+    "optionD": "两项策略的设置都不会下发",
+    "explanation": "合并 ASR 策略时，只有发生冲突的设置会被暂缓下发。"
+  },
+  "MD102-SEC-004": {
+    "question": "两项适用的 Defender 策略分别排除了不同的文件路径。Intune 会执行哪些排除设置？",
+    "optionA": "最新的路径",
+    "optionB": "最具体的路径",
+    "optionC": "仅共有的路径",
+    "optionD": "两条路径",
+    "explanation": "Intune 会合并各项适用策略中的 Defender 文件路径排除项。"
+  },
+  "MD102-SEC-005": {
+    "question": "管理员需要使用最新的基线控制设置，同时保留现有配置文件。应执行哪项操作？",
+    "optionA": "更改配置文件版本",
+    "optionB": "刷新策略分配",
+    "optionC": "克隆旧版配置文件",
+    "optionD": "重命名基线",
+    "explanation": "将现有配置文件升级到较新的安全基线版本时，无需另建配置文件。"
+  },
+  "MD102-SEC-006": {
+    "question": "通过更新环回退某项功能更新失败。哪种安装方式可以解释这一现象？",
+    "optionA": "分阶段推出",
+    "optionB": "启用包",
+    "optionC": "后台下载",
+    "optionD": "本地对等传递",
+    "explanation": "若功能更新通过启用包安装，则通过更新环卸载该更新会失败。"
+  },
+  "MD102-SEC-007": {
+    "question": "IT 部门希望在 iOS 声明式更新策略中添加内部升级指南的链接。应使用哪项设置？",
+    "optionA": "注册配置文件支持 URL",
+    "optionB": "公司门户隐私 URL",
+    "optionC": "软件更新详细信息 URL",
+    "optionD": "更新服务器地址",
+    "explanation": "在 Apple 声明式更新策略中，“软件更新详细信息 URL”可将用户引导至包含该版本信息的页面。"
+  },
+  "MD102-SEC-008": {
+    "question": "一批 Windows 设备已启用客户端驱动的 BitLocker 轮换。要进行远程轮换，Intune 必须将恢复信息备份到哪里？",
+    "optionA": "本地恢复驱动器",
+    "optionB": "Windows 凭据管理器",
+    "optionC": "网络文件共享",
+    "optionD": "Microsoft Entra ID",
+    "explanation": "除了配置轮换策略，远程轮换还要求将恢复信息保存到 Entra ID。"
+  },
+  "MD102-SEC-009": {
+    "question": "某项基线要求启动时输入 PIN。是什么阻止了 BitLocker 静默启用？",
+    "optionA": "需要用户交互",
+    "optionB": "恢复密钥托管",
+    "optionC": "TPM 支持",
+    "optionD": "密码轮换",
+    "explanation": "强制要求输入启动 PIN 会阻止 BitLocker 静默加密。"
+  },
+  "MD102-SEC-010": {
+    "question": "客户必须通过 Intune 限制对 USB 存储设备的访问。应使用哪种攻击面减少配置文件？",
+    "optionA": "漏洞利用防护",
+    "optionB": "设备控制",
+    "optionC": "应用和浏览器隔离",
+    "optionD": "攻击面减少规则",
+    "explanation": "设备控制配置文件可限制可移动媒体的使用。"
+  },
+  "MD102-SEC-011": {
+    "question": "一部未注册的手机需要根据 Defender 评估的风险来控制 Outlook 访问。哪项 Intune 策略可以实施此要求？",
+    "optionA": "设备合规性策略",
+    "optionB": "注册限制",
+    "optionC": "应用保护策略",
+    "optionD": "设备配置文件",
+    "explanation": "应用保护策略可以在未注册的设备上强制实施 Defender 风险阈值。"
+  },
+  "MD102-SEC-012": {
+    "question": "要静默部署 BitLocker，Windows 11 电脑需要哪种固件模式？",
+    "optionA": "传统 BIOS",
+    "optionB": "使用传统启动的 UEFI",
+    "optionC": "兼容性支持模式",
+    "optionD": "原生 UEFI",
+    "explanation": "静默加密除了需要受支持的 TPM 和正常工作的恢复环境，还需要原生 UEFI。"
+  },
+  "MD102-SEC-013": {
+    "question": "Intune 向一部 iPhone 分配了声明式强制更新策略。这项分配对自动更新操作有什么影响？",
+    "optionA": "覆盖自动更新操作",
+    "optionB": "保留自动更新操作",
+    "optionC": "等待用户同意",
+    "optionD": "以最后编辑的设置为准",
+    "explanation": "Apple 设备的强制更新设置会覆盖自动软件更新操作。"
+  },
+  "MD102-SEC-014": {
+    "question": "功能更新策略决定推出时间。将更新环的延迟时间设为多久可以避免额外延迟？",
+    "optionA": "1 天",
+    "optionB": "0 天",
+    "optionC": "7 天",
+    "optionD": "14 天",
+    "explanation": "将更新环的延迟时间设为零天，可避免进一步推迟由功能更新策略控制的版本发布。"
+  },
+  "MD102-SEC-015": {
+    "question": "IT 部门在一条 Intune 防火墙规则中启用了边缘遍历。规则必须指定哪个方向？",
+    "optionA": "出站流量",
+    "optionB": "双向流量",
+    "optionC": "入站流量",
+    "optionD": "从配置文件继承方向",
+    "explanation": "启用边缘遍历的防火墙规则必须面向入站流量。"
+  },
+  "MD102-SEC-016": {
+    "question": "一批已加入 Entra 的 Windows 11 设备会将 BitLocker 恢复密钥备份到 Entra。还需哪项策略才能进行远程轮换？",
+    "optionA": "定期轮换本地管理员密码",
+    "optionB": "使用 TPM 进行启动身份验证",
+    "optionC": "由用户更改 PIN",
+    "optionD": "客户端驱动的恢复密码轮换",
+    "explanation": "要远程轮换 BitLocker 密钥，必须启用恢复密码轮换，并将恢复信息保存到 Entra ID。"
+  },
+  "MD102-SEC-017": {
+    "question": "IT 部门需要通过 Intune 将终结点加入 Defender。集成 Defender 时首先应执行哪一步？",
+    "optionA": "连接这两项服务",
+    "optionB": "阻止不合规设备",
+    "optionC": "设置风险阈值",
+    "optionD": "查看设备合规性结果",
+    "explanation": "在设备加入和实施风险控制之前，需先建立 Intune 与 Defender 之间的服务连接。"
+  },
+  "MD102-SEC-018": {
+    "question": "一台支持新式待机的电脑使用默认加密设置静默启用了 BitLocker。最初会加密哪些内容？",
+    "optionA": "整个操作系统卷",
+    "optionB": "已用磁盘空间",
+    "optionC": "仅系统文件",
+    "optionD": "仅可用空间",
+    "explanation": "静默启用 BitLocker 时，支持新式待机的设备默认仅加密已用空间，其他设备默认执行全盘加密。"
+  },
+  "MD102-SEC-019": {
+    "question": "IT 部门将管理扩展指定为托管安装程序。哪些软件会获得其信任标记？",
+    "optionA": "此前通过 Intune 部署的软件",
+    "optionB": "之后通过浏览器下载的软件",
+    "optionC": "之后通过 Intune 部署的软件",
+    "optionD": "此前通过 Microsoft Store 安装的软件",
+    "explanation": "将 Intune 管理扩展设为托管安装程序后，随后通过 Intune 部署的应用会获得标记。"
+  },
+  "MD102-SEC-020": {
+    "question": "更新环卸载了一项质量修复。如果这项修复仍适用，Windows 会在何时重新安装它？",
+    "optionA": "回退开始时",
+    "optionB": "下次重启后",
+    "optionC": "用户下次登录时",
+    "optionD": "暂停期结束时",
+    "explanation": "若设备仍需该更新，Windows 会在暂停期结束后重新安装已回退的更新。"
+  },
+  "MD102-SEC-021": {
+    "question": "某个安全基线版本已被新版取代。仍可对旧版配置文件进行哪些更改？",
+    "optionA": "重命名和重新分配",
+    "optionB": "重命名和更改 PIN 规则",
+    "optionC": "重新分配和编辑防火墙规则",
+    "optionD": "编辑 PIN 和防火墙规则",
+    "explanation": "新版本发布后，仍可编辑旧版基线配置文件的分配，但其设置会变为只读。"
+  },
+  "MD102-SEC-022": {
+    "question": "在 Windows 更新环中，质量更新单次最长可暂停多久？",
+    "optionA": "28 天",
+    "optionB": "35 天",
+    "optionC": "42 天",
+    "optionD": "21 天",
+    "explanation": "更新环的暂停期最长为 35 天，到期后自动结束。"
+  },
+  "MD102-SEC-023": {
+    "question": "两个 Intune 防火墙配置文件分别允许不同的应用，规则之间没有冲突。根据这些规则，哪些流量可以通过？",
+    "optionA": "第一个应用的流量",
+    "optionB": "最后一个应用的流量",
+    "optionC": "两个应用的流量",
+    "optionD": "两个应用的流量都不能通过",
+    "explanation": "Windows 设备会合并多个 Intune 防火墙规则配置文件中没有冲突的规则。"
+  },
+  "MD102-SEC-024": {
+    "question": "一台笔记本电脑具有受支持的 TPM 并采用原生 UEFI。要静默启用 BitLocker，哪个恢复组件必须能正常工作？",
+    "optionA": "系统还原",
+    "optionB": "文件历史记录",
+    "optionC": "Windows 备份",
+    "optionD": "Windows RE",
+    "explanation": "BitLocker 静默加密需要原生 UEFI 模式和正常工作的 Windows 恢复环境。"
+  },
+  "MD102-SEC-025": {
+    "question": "某站点需要在不使用云服务或对等缓存的情况下使用传递优化。应选择哪种下载模式？",
+    "optionA": "简单",
+    "optionB": "局域网",
+    "optionC": "组",
+    "optionD": "Internet",
+    "explanation": "简单模式下载时不使用传递优化云服务或对等缓存。"
+  },
+  "MD102-SEC-026": {
+    "question": "IT 部门希望控制一批设备接收哪个 Windows 版本。哪种 Intune 策略可以直接指定该版本？",
+    "optionA": "质量更新",
+    "optionB": "功能更新",
+    "optionC": "驱动程序更新",
+    "optionD": "传递优化",
+    "explanation": "功能更新策略控制向设备提供哪个 Windows 版本，更新环设置则会影响重启行为。"
+  },
+  "MD102-SEC-027": {
+    "question": "试点部署在应用安全基线后停滞。哪项启动要求会阻止 BitLocker 静默启用？",
+    "optionA": "使用 TPM，无需 PIN",
+    "optionB": "使用原生 UEFI 启动",
+    "optionC": "使用 TPM，且必须输入 PIN",
+    "optionD": "TPM 设备就绪",
+    "explanation": "强制要求在启动前输入 PIN 需要用户参与。Microsoft 指出，基线中的 PIN 要求会阻止 BitLocker 静默启用。"
+  },
+  "MD102-SEC-028": {
+    "question": "IT 部门从 Intune 中删除一台受 BitLocker 保护且已加入 Entra 的电脑。同步后，操作系统卷的保护状态会怎样？",
+    "optionA": "BitLocker 解密该卷",
+    "optionB": "进入恢复模式",
+    "optionC": "立即轮换保护器",
+    "optionD": "BitLocker 保护暂停",
+    "explanation": "删除受 BitLocker 保护且已加入 Entra 的设备对应的 Intune 对象后，同步会使操作系统卷的保护暂停。"
+  },
+  "MD102-SEC-029": {
+    "question": "管理员必须为一个存在漏洞的程序应用缓解措施。哪种 ASR 配置文件支持这种粒度？",
+    "optionA": "漏洞利用防护",
+    "optionB": "设备控制",
+    "optionC": "Web 防护",
+    "optionD": "应用和浏览器隔离",
+    "explanation": "漏洞利用防护可以针对单个应用或操作系统应用缓解措施。"
+  },
+  "MD102-SEC-030": {
+    "question": "IT 部门通过更新环卸载一项质量更新。Intune 还会立即执行什么操作？",
+    "optionA": "暂停功能更新",
+    "optionB": "暂停质量更新",
+    "optionC": "重置质量更新延迟设置",
+    "optionD": "重置功能更新延迟设置",
+    "explanation": "回退更新会暂停该更新环中同一类型的更新，直到暂停期结束。"
+  },
+  "MD102-SEC-031": {
+    "question": "一部 iPhone 在强制更新截止时间到来时处于关机状态。开机后用户还有多长时间？",
+    "optionA": "一分钟",
+    "optionB": "四小时",
+    "optionC": "一小时",
+    "optionD": "一天",
+    "explanation": "如果 Apple 设备在强制更新截止时间到来时处于关机状态，开机后会有一小时的宽限期。"
+  },
+  "MD102-SEC-032": {
+    "question": "设备已加入 Defender。在实施条件访问之前，IT 部门应在哪里设置已注册电脑可接受的最高风险级别？",
+    "optionA": "终结点检测配置文件",
+    "optionB": "条件访问会话控制",
+    "optionC": "防病毒排除策略",
+    "optionD": "Intune 设备合规性策略",
+    "explanation": "通过条件访问强制实施合规性风险要求之前，需先将 Intune 连接到 Defender for Endpoint 并将设备加入该服务。"
+  },
+  "MD102-SEC-033": {
+    "question": "哪个组件可以充当托管安装程序，为 Windows 上部署的应用添加标记，供应用控制判断是否信任？",
+    "optionA": "Intune 管理扩展",
+    "optionB": "Windows 更新客户端",
+    "optionC": "Microsoft Defender 防病毒",
+    "optionD": "公司门户",
+    "explanation": "将该扩展指定为托管安装程序后，它会为随后通过 Intune 部署的应用添加标记。"
+  },
+  "MD102-SEC-034": {
+    "question": "某项安全修复必须早于常规计划下发到指定的笔记本电脑。应采用哪种部署方式？",
+    "optionA": "升级到新的功能版本",
+    "optionB": "加速质量更新",
+    "optionC": "批准驱动程序推出",
+    "optionD": "增加更新环延迟时间",
+    "explanation": "加速策略可针对目标设备加快部署某项特定的关键更新或安全更新。"
+  },
+  "MD102-SEC-035": {
+    "question": "各办事处没有共同的 AD 域。在传递优化的组模式下，哪个值可以明确地将选定的对等设备关联起来？",
+    "optionA": "DownloadMode",
+    "optionB": "CacheHost",
+    "optionC": "GroupID",
+    "optionD": "MaxCacheAge",
+    "explanation": "管理员可以独立于 AD 域或站点指定自定义 GroupID。"
+  },
+  "MD102-SEC-036": {
+    "question": "一台共享 Windows 电脑使用适用于企业的应用控制。该策略在哪个范围内生效？",
+    "optionA": "用户",
+    "optionB": "会话",
+    "optionC": "用户配置文件",
+    "optionD": "设备",
+    "explanation": "适用于企业的应用控制在设备级别生效。"
+  },
+  "MD102-APP-001": {
+    "question": "Intune 同时分配了应用配置和应用保护策略。托管应用通常多久检查一次配置状态？",
+    "optionA": "每 30 分钟",
+    "optionB": "每 60 分钟",
+    "optionC": "每 120 分钟",
+    "optionD": "每 720 分钟",
+    "explanation": "启用应用保护时，托管应用每 30 分钟检查一次应用配置状态，未启用时则每 720 分钟检查一次。"
+  },
+  "MD102-APP-002": {
+    "question": "一名员工让一台笔记本电脑退出 Intune 管理。如果没有另行执行移除操作，Win32 应用会怎样？",
+    "optionA": "重启时被卸载",
+    "optionB": "保持安装状态",
+    "optionC": "被禁用",
+    "optionD": "回退到旧版",
+    "explanation": "设备取消注册时，Intune 不会自动移除已安装的 Win32 应用。"
+  },
+  "MD102-APP-003": {
+    "question": "员工可以在未注册的设备上获取某款应用。Intune 要求这些用户具备哪项授权？",
+    "optionA": "仅限设备的 Intune 许可证",
+    "optionB": "Windows 365 许可证",
+    "optionC": "Intune 用户许可证",
+    "optionD": "Entra 角色分配",
+    "explanation": "如果用户无需注册设备即可获取应用，则这些用户必须拥有 Intune 许可证。"
+  },
+  "MD102-APP-004": {
+    "question": "以下哪两个移动平台上的设备无需注册即可使用适用于 MAM 的 Microsoft Tunnel 访问本地资源？",
+    "optionA": "Android 和 Windows",
+    "optionB": "Windows 和 macOS",
+    "optionC": "macOS 和 iOS",
+    "optionD": "Android 和 iOS",
+    "explanation": "适用于 MAM 的 Tunnel 将网关的服务范围扩展到未注册的 Android 和 iOS 设备。"
+  },
+  "MD102-APP-005": {
+    "question": "某款 Android 应用设为“无论是否注册均可用”。哪些设备会提供分配状态报告？",
+    "optionA": "仅已注册的设备",
+    "optionB": "已注册和未注册的设备",
+    "optionC": "仅未注册的设备",
+    "optionD": "此分配意图下没有设备会提供报告",
+    "explanation": "对于设为“无论是否注册均可用”的 Android 应用，设备必须已注册才能报告应用状态。"
+  },
+  "MD102-APP-006": {
+    "question": "一台 Android 设备需要通过其管理配置文件接收应用配置。哪一组部署方式均符合要求？",
+    "optionA": "托管 Google Play 或公共网站",
+    "optionB": "托管 Google Play 或直接部署业务线应用",
+    "optionC": "直接部署业务线应用或个人 Google Play",
+    "optionD": "个人 Google Play 或公共网站",
+    "explanation": "在 Android 上为托管设备配置应用时，使用的是托管 Google Play 应用或直接部署的业务线应用。"
+  },
+  "MD102-APP-007": {
+    "question": "员工必须更频繁地验证 Intune 应用 PIN。管理员应做何更改？",
+    "optionA": "延长重新检查访问权限的间隔",
+    "optionB": "增加 PIN 长度",
+    "optionC": "缩短重新检查访问权限的间隔",
+    "optionD": "降低允许的失败尝试次数上限",
+    "explanation": "缩短重新检查访问权限的间隔会提高 Intune 验证应用用户 PIN 的频率。"
+  },
+  "MD102-APP-008": {
+    "question": "供应商提供了桌面应用安装程序。Win32 内容准备工具会生成哪种输出？",
+    "optionA": "已签名的 .msix 捆绑包",
+    "optionB": ".appx 包",
+    "optionC": "Windows .ppkg 文件",
+    "optionD": ".intunewin 包",
+    "explanation": "准备工具会将安装内容转换为上传所用的 .intunewin 格式。"
+  },
+  "MD102-APP-009": {
+    "question": "一个 Win32 包支持 x64 架构的 Windows 11 电脑。IT 部门应在哪里指定这两个适用条件？",
+    "optionA": "应用要求",
+    "optionB": "检测规则",
+    "optionC": "依赖关系规则",
+    "optionD": "取代设置",
+    "explanation": "Win32 应用要求可以根据操作系统体系结构和最低操作系统版本限制安装。"
+  },
+  "MD102-APP-010": {
+    "question": "某款 Win32 应用通过了注册表检测，但未通过文件检测。Intune 会如何综合评估这两条已配置的规则？",
+    "optionA": "检测到应用",
+    "optionB": "未检测到应用",
+    "optionC": "以注册表检测结果为准",
+    "optionD": "以最近的检测结果为准",
+    "explanation": "只有所有已配置的检测规则均匹配，才会判定检测到 Win32 应用。"
+  },
+  "MD102-APP-011": {
+    "question": "一名合同工拒绝接受设备管理。哪种分配方式仍可为其提供受支持的移动应用？",
+    "optionA": "对用户组设为必需",
+    "optionB": "对已注册的设备可用",
+    "optionC": "无论是否注册均可用",
+    "optionD": "对设备组设为必需",
+    "explanation": "“必需”和“卸载”分配均要求设备已注册。“无论是否注册均可用”支持设备未注册但符合条件的用户。"
+  },
+  "MD102-APP-012": {
+    "question": "适用于 MAM 的 Tunnel 通过扩展哪项现有基础结构为未注册的移动设备提供服务？",
+    "optionA": "Entra 应用程序代理",
+    "optionB": "远程访问网关",
+    "optionC": "Intune 证书连接器",
+    "optionD": "Microsoft Tunnel 网关",
+    "explanation": "适用于 MAM 的 Tunnel 需要使用已部署的 Microsoft Tunnel 网关，为未注册的 Android 和 iOS 设备提供服务。"
+  },
+  "MD102-APP-013": {
+    "question": "IT 部门如何才能清除受保护应用中的公司数据，同时保留手机上的个人内容？",
+    "optionA": "执行 MAM 选择性擦除",
+    "optionB": "擦除整台设备",
+    "optionC": "撤销其 VPN 配置文件",
+    "optionD": "重置用户的应用 PIN",
+    "explanation": "MAM 选择性擦除会从应用中移除公司的应用数据。"
+  },
+  "MD102-APP-014": {
+    "question": "用户反映在安装 Microsoft 365 应用时丢失了未保存的工作内容。哪种情况可以解释这一现象？",
+    "optionA": "安装了英文版 Office",
+    "optionB": "有 Office 程序处于打开状态",
+    "optionC": "选择了更新通道",
+    "optionD": "用户使用了共享激活",
+    "explanation": "打开的 Microsoft 365 应用可能导致 Intune 安装套件失败，并使未保存的更改丢失。"
+  },
+  "MD102-APP-015": {
+    "question": "用户卸载了一款以“可用”方式安装的 Win32 应用。若用户未再次请求安装，Intune 会如何处理？",
+    "optionA": "在设备签入时重新安装",
+    "optionB": "在启动时重新安装",
+    "optionC": "让该应用保持卸载状态",
+    "optionD": "改为“必需”分配",
+    "explanation": "用户移除可用的 Win32 应用后，Intune 不会自动重新安装该应用。"
+  },
+  "MD102-APP-016": {
+    "question": "一个检测脚本以退出代码零结束，将版本写入 STDOUT，并向 STDERR 输出警告。Intune 会报告什么状态？",
+    "optionA": "已安装",
+    "optionB": "已安装但有警告",
+    "optionC": "等待重启",
+    "optionD": "未安装",
+    "explanation": "Win32 检测脚本必须以退出代码零结束，在 STDOUT 上有输出且在 STDERR 上无输出，才算检测成功。"
+  },
+  "MD102-APP-017": {
+    "question": "一名员工需要一款无需申请就会安装的应用。哪种分配方式会强制安装该应用？",
+    "optionA": "必需",
+    "optionB": "对已注册的设备可用",
+    "optionC": "无论是否注册均可用",
+    "optionD": "卸载",
+    "explanation": "“必需”分配会在目标组的设备上安装应用，无需用户在公司门户中选择该应用。"
+  },
+  "MD102-APP-018": {
+    "question": "某个移动客户端每 720 分钟检查一次配置。缺少哪项分配可以解释这一间隔？",
+    "optionA": "设备合规性策略",
+    "optionB": "应用保护策略",
+    "optionC": "注册限制",
+    "optionD": "VPN 连接配置文件",
+    "explanation": "文档规定，未分配应用保护策略时，配置检查间隔为 720 分钟，而非 30 分钟。"
+  },
+  "MD102-APP-019": {
+    "question": "某办事处需要让移动版 Outlook 和 Teams 在每个周末静音。应使用哪种策略？",
+    "optionA": "为单个日期范围设置静默时间",
+    "optionB": "根据 Teams 班次静音",
+    "optionC": "为每周选定的几天设置静默时间",
+    "optionD": "Outlook 通知设置",
+    "explanation": "移动设备静默时间策略可在每周选定的几天或指定日期范围内将 Outlook 和 Teams 通知静音。"
+  },
+  "MD102-APP-020": {
+    "question": "开发人员无法直接集成 Intune SDK。还可以使用哪个工具处理兼容软件，使其能够接收 MAM 配置？",
+    "optionA": "MSIX 打包工具",
+    "optionB": "Intune 管理扩展",
+    "optionC": "Microsoft Win32 内容准备工具",
+    "optionD": "Intune 应用包装工具",
+    "explanation": "对于支持应用保护和应用配置的兼容应用，可以采用应用包装来代替直接集成 SDK。"
+  },
+  "MD102-APP-021": {
+    "question": "用户打开了一款已分配按应用 VPN 配置文件的 iOS 应用。接下来应该会发生什么？",
+    "optionA": "VPN 自动连接",
+    "optionB": "Intune 注册这部手机",
+    "optionC": "VPN 配置文件被移除",
+    "optionD": "公司门户提示用户安装应用",
+    "explanation": "分配 iOS 按应用 VPN 配置文件后，应用运行时会启动 VPN。"
+  },
+  "MD102-APP-022": {
+    "question": "部署团队希望按另一套维护计划接收 Office 版本。Microsoft 365 应用中的哪项设置控制这一行为？",
+    "optionA": "应用套件名称",
+    "optionB": "更新通道",
+    "optionC": "部署体系结构",
+    "optionD": "Office 语言",
+    "explanation": "更新通道控制 Office 获取更新的方式。"
+  },
+  "MD102-APP-023": {
+    "question": "Intune 可以通过传递优化使用哪些模式下载 Win32 应用？",
+    "optionA": "后台下载和流式下载",
+    "optionB": "流式下载和按需下载",
+    "optionC": "前台下载和后台下载",
+    "optionD": "前台下载和分阶段下载",
+    "explanation": "传递优化可在前台或后台下载 Win32 应用。"
+  },
+  "MD102-APP-024": {
+    "question": "IT 部门有一个 EXE 文件及其配套文件。应使用哪个工具处理这些文件，以便将其作为桌面应用程序上传？",
+    "optionA": "Windows 配置设计器",
+    "optionB": "Office 部署工具",
+    "optionC": "MSIX 打包工具",
+    "optionD": "Microsoft Win32 内容准备工具",
+    "explanation": "Microsoft Win32 内容准备工具可根据安装文件创建 .intunewin 包。"
+  },
+  "MD102-APP-025": {
+    "question": "一款应用同时包含工作帐户和个人帐户。哪项功能允许保护策略将两类帐户的数据分开？",
+    "optionA": "多标识支持",
+    "optionB": "单一登录",
+    "optionC": "托管设备注册",
+    "optionD": "按应用 VPN",
+    "explanation": "支持多标识的应用可以限制同一应用内工作帐户与个人帐户之间的数据传输。"
+  },
+  "MD102-APP-026": {
+    "question": "旧版 Windows Installer 格式的 Office 阻碍了 Microsoft 365 应用的部署。哪个选项可以解决这一冲突？",
+    "optionA": "共享计算机激活",
+    "optionB": "删除 MSI",
+    "optionC": "更新通道",
+    "optionD": "Office 版本",
+    "explanation": "使用 Intune 在已有 MSI 安装的设备上部署 Microsoft 365 应用时，应使用“删除 MSI”选项。"
+  },
+  "MD102-APP-027": {
+    "question": "需要根据处理器类型从 Win32 部署中排除一台 ARM 笔记本电脑。应使用哪项要求？",
+    "optionA": "最低操作系统版本",
+    "optionB": "物理内存",
+    "optionC": "操作系统体系结构",
+    "optionD": "逻辑处理器数量",
+    "explanation": "体系结构要求允许发布者在安装前指定受支持的处理器平台。"
+  },
+  "MD102-APP-028": {
+    "question": "管理员分配包后，哪个组件负责在受管理的 Windows 电脑上部署 Win32 应用？",
+    "optionA": "公司门户",
+    "optionB": "仅 Windows Installer 服务",
+    "optionC": "Windows 更新代理",
+    "optionD": "Intune 管理扩展",
+    "explanation": "Intune 管理扩展负责部署 Win32 应用。"
+  },
+  "MD102-APP-029": {
+    "question": "哪种分配方式会移除 Intune 之前向目标组部署的应用程序？",
+    "optionA": "卸载",
+    "optionB": "必需",
+    "optionC": "可用",
+    "optionD": "排除组",
+    "explanation": "“卸载”分配会移除之前由 Intune 安装的应用。"
+  },
+  "MD102-APP-030": {
+    "question": "个人手机上的一款已包装应用支持 Intune 保护和配置。哪个通道无需注册设备即可使用？",
+    "optionA": "托管设备",
+    "optionB": "托管应用",
+    "optionC": "Android Enterprise 设备策略",
+    "optionD": "设备限制配置文件",
+    "explanation": "对于已集成 SDK 或经过包装的兼容应用，无需注册设备即可使用托管应用配置。"
+  },
+  "MD102-APP-031": {
+    "question": "移动版 Outlook 和 Intune 同时要求输入 PIN。哪个 PIN 优先？",
+    "optionA": "Outlook 应用 PIN",
+    "optionB": "最先配置的 PIN",
+    "optionC": "Intune 应用保护 PIN",
+    "optionD": "最近配置的 PIN",
+    "explanation": "当 Intune PIN 与 Outlook 应用 PIN 提示同时出现时，Intune PIN 优先。"
+  },
+  "MD102-APP-032": {
+    "question": "已注册设备的员工应能通过公司门户自行选择是否安装某款应用。应使用哪种分配方式？",
+    "optionA": "对用户组设为必需",
+    "optionB": "对设备组设为必需",
+    "optionC": "对已注册的设备执行卸载",
+    "optionD": "对已注册的设备可用",
+    "explanation": "“对已注册的设备可用”允许用户在公司门户中自行选择安装，而“必需”会在目标设备上安装应用。"
+  },
+  "MD102-APP-033": {
+    "question": "一个 Win32 检测脚本以退出代码零结束，两个输出流均为空。要表明检测成功，应添加什么？",
+    "optionA": "向 STDOUT 输出字符串",
+    "optionB": "向 STDERR 输出警告",
+    "optionC": "返回非零退出代码",
+    "optionD": "向两个流都输出诊断信息",
+    "explanation": "退出代码为零时还必须有标准输出。若有标准错误输出，则不会判定为成功。"
+  },
+  "MD102-APP-034": {
+    "question": "移动版 Outlook 显示的“重点收件箱”选项与管理员的配置不同。什么原因可以解释这一现象？",
+    "optionA": "设备所有权阻止应用该设置",
+    "optionB": "用户首选项覆盖了该设置",
+    "optionC": "邮箱要求设备注册",
+    "optionD": "该设置要求具备 VPN 配置文件",
+    "explanation": "移动版 Outlook 允许用户覆盖应用配置中的“重点收件箱”首选项。"
+  },
+  "MD102-APP-035": {
+    "question": "公司将临时停工一次，结束日期已确定。停工期间必须暂停移动通知。应选择哪种静默时间计划？",
+    "optionA": "每个周末定期静默",
+    "optionB": "帐户的工作时间",
+    "optionC": "指定日期和时间范围",
+    "optionD": "每天固定时段，不设结束日期",
+    "explanation": "指定范围可覆盖这一次停工。按每周固定日期重复静默还会影响后续各周。"
+  },
+  "MD102-APP-036": {
+    "question": "Teams 提醒应遵循每位员工的班次安排。使用该静默时间选项前必须完成哪项集成？",
+    "optionA": "Graph 报表",
+    "optionB": "日历同步",
+    "optionC": "Exchange ActiveSync",
+    "optionD": "Working Time API",
+    "explanation": "要根据托管帐户的非工作时间将 Teams 通知静音，必须集成 Working Time API。"
+  },
+  "MD102-OPS-001": {
+    "question": "一个 Windows 平台脚本运行失败。管理扩展会在何时重试？",
+    "optionA": "在接下来的连续几次签入时",
+    "optionB": "在接下来的连续几次重启时",
+    "optionC": "在接下来的连续几次登录时",
+    "optionD": "在接下来的连续几次编辑策略时",
+    "explanation": "首次失败后，扩展会在接下来的三次签入时重试。"
+  },
+  "MD102-OPS-002": {
+    "question": "终结点分析使用哪两项评分计算启动评分？",
+    "optionA": "引导和应用可靠性",
+    "optionB": "引导和登录",
+    "optionC": "应用可靠性和登录",
+    "optionD": "应用可靠性和电池运行状况",
+    "explanation": "终结点分析对引导评分和登录评分进行加权，计算出启动评分。"
+  },
+  "MD102-OPS-003": {
+    "question": "一个 Intune 修正包检测到故障。检测脚本返回哪个退出代码会触发修复？",
+    "optionA": "0",
+    "optionB": "2",
+    "optionC": "1",
+    "optionD": "3010",
+    "explanation": "修正功能的检测脚本以代码 1 退出时，表示检测到问题。"
+  },
+  "MD102-OPS-004": {
+    "question": "一条新的自定义合规性规则需要获取每台电脑上的实际设置值。由什么负责获取？",
+    "optionA": "JSON 规则文件",
+    "optionB": "电子邮件模板",
+    "optionC": "分配筛选器",
+    "optionD": "发现脚本",
+    "explanation": "发现脚本读取设备上的各项设置，并将结果返回给 Intune 进行比较。"
+  },
+  "MD102-OPS-005": {
+    "question": "Intune 的服务运行状况视图中会显示哪些事件？",
+    "optionA": "影响当前租户的事件",
+    "optionB": "全球所有事件",
+    "optionC": "所在区域的所有事件",
+    "optionD": "所有已确认的服务中断",
+    "explanation": "Intune 管理中心仅显示影响当前租户的事件。"
+  },
+  "MD102-OPS-006": {
+    "question": "Intune 漏洞修正代理依据哪个数据源评估风险？",
+    "optionA": "Intune 应用清单",
+    "optionB": "Microsoft Defender",
+    "optionC": "Windows 事件转发",
+    "optionD": "Entra 登录日志",
+    "explanation": "该代理使用 Defender 的漏洞数据确定修正工作的优先级。"
+  },
+  "MD102-OPS-007": {
+    "question": "检测脚本通过文本报告了问题，但退出代码为零。为什么修正脚本没有运行？",
+    "optionA": "检测脚本必须让 STDOUT 保持为空",
+    "optionB": "该包要求用户登录",
+    "optionC": "检测脚本必须以代码 1 退出",
+    "optionD": "设备还需要再重启一次",
+    "explanation": "修正功能根据退出代码决定是否运行修复脚本。仅输出描述性文本无法触发修复。"
+  },
+  "MD102-OPS-008": {
+    "question": "管理员阻止了 WNS，但允许 Intune 流量。实时设备查询会怎样？",
+    "optionA": "切换到 Graph 轮询",
+    "optionB": "使用上次的清单快照",
+    "optionC": "在下次策略同步时返回结果",
+    "optionD": "无法返回结果",
+    "explanation": "Windows 推送通知服务负责传送通知和响应，因此 Intune 无法绕过这项阻止设置。"
+  },
+  "MD102-OPS-009": {
+    "question": "IT 部门应在哪里配置 Intune 消息中心帖子的通信首选项？",
+    "optionA": "Microsoft 365 管理中心",
+    "optionB": "Intune 管理中心",
+    "optionC": "Entra 管理中心",
+    "optionD": "Microsoft Defender 门户",
+    "explanation": "Intune 消息中心的通信首选项由 Microsoft 365 管理中心管理。"
+  },
+  "MD102-OPS-010": {
+    "question": "一个已有许可证的租户计划通过 Microsoft Graph 自动执行 Intune 操作。开发人员必须指定什么才能访问资源？",
+    "optionA": "注册平台限制",
+    "optionB": "所需的 API 权限",
+    "optionC": "设备类别成员资格",
+    "optionD": "选定的合规性策略",
+    "explanation": "通过 Microsoft Graph 访问 Intune 需要相应的 API 权限和 Intune 许可证。"
+  },
+  "MD102-OPS-011": {
+    "question": "一台 Windows 笔记本电脑在引导过程中用了几分钟进行更新。租户的引导指标如何处理这一阶段？",
+    "optionA": "单独计算更新耗时的平均值",
+    "optionB": "计入全部延迟",
+    "optionC": "排除更新耗时",
+    "optionD": "将延迟计入登录时间",
+    "explanation": "租户的引导评分基于每台设备最近一次引导的数据，并排除更新阶段。"
+  },
+  "MD102-OPS-012": {
+    "question": "管理员在哪里定义 Intune 自定义合规性规则可接受的值？",
+    "optionA": "发现脚本",
+    "optionB": "分配筛选器",
+    "optionC": "修正脚本",
+    "optionD": "JSON 文件",
+    "explanation": "自定义合规性发现脚本返回设备上的值，JSON 文件定义可接受的值。"
+  },
+  "MD102-OPS-013": {
+    "question": "一个 Intune Windows 平台脚本在执行过程中卡住。多久后会超时？",
+    "optionA": "30 分钟后",
+    "optionB": "15 分钟后",
+    "optionC": "60 分钟后",
+    "optionD": "120 分钟后",
+    "explanation": "Intune Windows 平台的 PowerShell 脚本在 30 分钟后超时。"
+  },
+  "MD102-OPS-014": {
+    "question": "IT 部门已准备好自定义合规性所需的两个文件。创建策略之前应上传什么？",
+    "optionA": "设置 JSON 文件",
+    "optionB": "发现脚本",
+    "optionC": "导出的设备清单",
+    "optionD": "修正包",
+    "explanation": "应先上传自定义合规性发现脚本，再创建策略并添加其 JSON 文件。"
+  },
+  "MD102-OPS-015": {
+    "question": "IT 部门为一台共享 Windows 设备分配了一个平台 PowerShell 脚本。哪些登录操作会触发脚本执行？",
+    "optionA": "任何用户的每次登录",
+    "optionB": "主要用户的首次登录",
+    "optionC": "每位新用户的首次登录",
+    "optionD": "仅管理员登录",
+    "explanation": "分配给设备的 Intune PowerShell 脚本会在每位新用户登录时运行。"
+  },
+  "MD102-OPS-016": {
+    "question": "更改防火墙后，Intune 设备查询失败。必须保持哪项通知服务可访问？",
+    "optionA": "Azure 通知中心",
+    "optionB": "Microsoft Graph 更改通知",
+    "optionC": "Windows 事件转发",
+    "optionD": "Windows 推送通知服务",
+    "explanation": "阻止 Windows 推送通知服务会导致实时设备查询失败。"
+  },
+  "MD102-OPS-017": {
+    "question": "一个 Windows 平台脚本首次执行失败。Intune 管理扩展会重试几次？",
+    "optionA": "三次",
+    "optionB": "两次",
+    "optionC": "四次",
+    "optionD": "五次",
+    "explanation": "Intune 平台 PowerShell 脚本执行失败后，管理扩展会在接下来的连续三次签入时重试。"
+  },
+  "MD102-OPS-018": {
+    "question": "分析师在终结点分析中查看某款桌面应用的崩溃频率。该指标采用哪个时间范围？",
+    "optionA": "滚动计算最近 30 天",
+    "optionB": "滚动计算最近 14 天",
+    "optionC": "上一个自然周",
+    "optionD": "当前自然月",
+    "explanation": "可靠性计算使用最近 14 天的崩溃次数和使用时长。"
+  },
+  "MD102-OPS-019": {
+    "question": "某个先决条件脚本必须在安装 Win32 应用之前运行完毕。Microsoft 建议如何下发该脚本？",
+    "optionA": "作为单独的平台脚本分配",
+    "optionB": "打包为可选应用",
+    "optionC": "将其纳入应用部署",
+    "optionD": "安排为定期执行的修正任务",
+    "explanation": "将先决条件脚本与对应的 Win32 应用一起打包，可以确保按指定顺序安装。"
+  },
+  "MD102-OPS-020": {
+    "question": "一项 Intune 设备查询必须返回不重复的发布者与应用名称组合。应使用哪个 KQL 运算符？",
+    "optionA": "count",
+    "optionB": "join",
+    "optionC": "sort",
+    "optionD": "distinct",
+    "explanation": "在 Intune 设备查询中，KQL 的 distinct 运算符会返回指定各列的不重复值组合。"
+  },
+  "MD102-OPS-021": {
+    "question": "某个修正包禁用了强制签名检查。此时适用哪项 PowerShell 执行策略？",
+    "optionA": "Bypass",
+    "optionB": "RemoteSigned",
+    "optionC": "AllSigned",
+    "optionD": "Unrestricted",
+    "explanation": "未强制检查签名时，修正脚本使用 Bypass 执行策略。"
+  },
+  "MD102-OPS-022": {
+    "question": "一个 Windows 平台脚本必须以 System 身份运行。应选择哪项上下文设置？",
+    "optionA": "启用已登录用户的凭据",
+    "optionB": "禁用已登录用户的凭据",
+    "optionC": "要求有交互式用户",
+    "optionD": "使用主要用户的配置文件",
+    "explanation": "将“使用已登录用户的凭据运行此脚本”设为“否”，即可选择系统上下文。"
+  },
+  "MD102-OPS-023": {
+    "question": "团队希望 Security Copilot 利用 Defender 的发现结果确定修复工作的优先级。应使用哪个 Intune 代理？",
+    "optionA": "条件访问优化代理",
+    "optionB": "网络钓鱼分类代理",
+    "optionC": "漏洞修正代理",
+    "optionD": "威胁情报简报代理",
+    "explanation": "漏洞修正代理使用 Defender 数据评估风险，从而确定修复工作的优先级。"
+  },
+  "MD102-OPS-024": {
+    "question": "一款应用经常崩溃，但全天都在运行。比较可靠性时，哪个指标会考虑使用时长的影响？",
+    "optionA": "崩溃事件总数",
+    "optionB": "发生过崩溃的设备数",
+    "optionC": "活动设备总数",
+    "optionD": "平均故障前时间",
+    "explanation": "应用可靠性指标使用滚动 14 天内的崩溃次数和使用时长来计算平均故障前时间。"
+  }
+}

@@ -1,0 +1,1602 @@
+{
+  "CCSP-CON-001": {
+    "question": "根据 NIST 的定义，哪项云特征让用户无需联系提供商的工作人员就能获得服务器使用时间？",
+    "optionA": "按需自助服务",
+    "optionB": "广泛的网络访问",
+    "optionC": "快速弹性伸缩",
+    "optionD": "自动化服务编排",
+    "explanation": "NIST SP 800-145 将按需自助服务定义为自动配置资源，无需与提供商的人员交互。广泛的网络访问指的是能从多种客户端访问服务。"
+  },
+  "CCSP-CON-002": {
+    "question": "NIST 所说的快速弹性伸缩让客户能做什么？",
+    "optionA": "只按计量的用量付费",
+    "optionB": "迅速扩容和缩容",
+    "optionC": "从任意设备访问服务",
+    "optionD": "指定数据中心内的具体机架",
+    "explanation": "快速弹性伸缩指的是可根据需求迅速增加和释放容量，有时可自动完成。按计量的用量付费属于可计量服务。"
+  },
+  "CCSP-CON-003": {
+    "question": "根据 NIST SP 800-145，哪项特征是指动态分配共享资源来服务多个用户？",
+    "optionA": "可计量服务",
+    "optionB": "混合模式",
+    "optionC": "资源池化",
+    "optionD": "网络访问",
+    "explanation": "资源池化采用多租户模式，按需为多个用户分配共享资源。用户通常不知道资源的确切物理位置。"
+  },
+  "CCSP-CON-004": {
+    "question": "在哪种 NIST 服务模型中，客户机操作系统由用户管理？",
+    "optionA": "平台即服务",
+    "optionB": "软件即服务（SaaS）",
+    "optionC": "函数即服务（FaaS）",
+    "optionD": "基础设施即服务",
+    "explanation": "在 IaaS 中，用户控制操作系统、存储和自己部署的应用。PaaS 和 SaaS 用户不管理操作系统。"
+  },
+  "CCSP-CON-005": {
+    "question": "根据 NIST SP 800-145，PaaS 用户通常能控制什么？",
+    "optionA": "已部署的应用",
+    "optionB": "宿主操作系统镜像",
+    "optionC": "网络设备",
+    "optionD": "存储阵列",
+    "explanation": "PaaS 用户能控制自己部署的应用，有时还能调整托管环境的设置。网络、服务器、操作系统和存储仍由提供商控制。"
+  },
+  "CCSP-CON-006": {
+    "question": "根据 NIST SP 800-145，SaaS 用户通常能更改什么？",
+    "optionA": "应用运行时库的版本",
+    "optionB": "应用的个人设置",
+    "optionC": "应用服务器的操作系统补丁",
+    "optionD": "应用网络的防火墙规则",
+    "explanation": "除少量用户专属的配置项外，SaaS 用户不管理基础设施或应用的具体功能。主机防火墙属于 IaaS 用户可控制的范围。"
+  },
+  "CCSP-CON-007": {
+    "question": "哪种 NIST 部署模型面向具有共同安全或合规需求的多个组织？",
+    "optionA": "混合云",
+    "optionB": "私有云",
+    "optionC": "社区云",
+    "optionD": "多云联合",
+    "explanation": "社区云服务于特定的一组组织，这些组织在使命、安全要求、政策或合规等方面有共同需求。"
+  },
+  "CCSP-CON-008": {
+    "question": "在 NIST 定义的混合云中，独立的云靠什么协同工作？",
+    "optionA": "合并成一个实体",
+    "optionB": "共用一个虚拟机监控程序",
+    "optionC": "共用场地",
+    "optionD": "支持可移植性的技术",
+    "explanation": "混合云连接两个或更多不同的云。它们保持各自独立，通过支持数据和应用移植的技术联系在一起，例如云突发扩展。"
+  },
+  "CCSP-CON-009": {
+    "question": "在 NIST 参考架构中，谁为服务提供商与用户之间提供连接和传输服务？",
+    "optionA": "云运营商",
+    "optionB": "云服务代理商",
+    "optionC": "云服务审计方",
+    "optionD": "云合作伙伴",
+    "explanation": "根据 NIST SP 500-292，云运营商是通过网络和电信接入交付云服务的中介。"
+  },
+  "CCSP-CON-010": {
+    "question": "哪种代理服务将多项云服务组合成一项或多项新服务？",
+    "optionA": "服务套利模式",
+    "optionB": "服务聚合",
+    "optionC": "服务中介",
+    "optionD": "服务联合",
+    "explanation": "服务聚合将多项服务组合成新服务，并管理提供商之间的数据集成。服务中介则增强单项现有服务。"
+  },
+  "CCSP-CON-011": {
+    "question": "代理商每次都从一组可灵活调整的服务中选择不同的提供商。这属于什么？",
+    "optionA": "数据分散",
+    "optionB": "云突发扩展",
+    "optionC": "服务套利",
+    "optionD": "服务中介",
+    "explanation": "服务套利与服务聚合类似，但组成服务并不固定，因此代理商可以从多家提供商中选择，例如挑选评分最高的征信机构。"
+  },
+  "CCSP-CON-012": {
+    "question": "NIST 定义的哪种云角色独立评估服务、运营、性能和安全性？",
+    "optionA": "云服务代理商",
+    "optionB": "云运营商",
+    "optionC": "云监管机构",
+    "optionD": "云审计方",
+    "explanation": "NIST SP 500-292 将云审计方定义为依据标准和政策，独立评估云服务、运营、性能及安全性的一方。"
+  },
+  "CCSP-CON-013": {
+    "question": "CCSP 考试大纲没有将哪一项列为构建云的基础技术？",
+    "optionA": "区块链",
+    "optionB": "编排",
+    "optionC": "虚拟化",
+    "optionD": "数据库",
+    "explanation": "大纲将虚拟化、存储、网络、数据库和编排列为基础技术。区块链列在相关技术的影响一节中。"
+  },
+  "CCSP-CON-014": {
+    "question": "虚拟机监控程序不依赖宿主操作系统，直接在硬件上运行。NIST SP 800-125 如何称呼这种类型？",
+    "optionA": "托管型",
+    "optionB": "裸机型",
+    "optionC": "半虚拟化型",
+    "optionD": "嵌套型",
+    "explanation": "裸机虚拟化也称为原生虚拟化，虚拟机监控程序直接在硬件上运行，最常见于服务器。托管型虚拟化则运行在宿主操作系统之上。"
+  },
+  "CCSP-CON-015": {
+    "question": "一个虚拟机监控程序遭到入侵。根据 NIST SP 800-125，哪些客户机系统直接面临高风险？",
+    "optionA": "共用一块虚拟磁盘的客户机",
+    "optionB": "连接到同一虚拟交换机的客户机",
+    "optionC": "由该监控程序管理的所有客户机",
+    "optionD": "管理集群中的所有客户机",
+    "explanation": "虚拟机监控程序控制它承载的每个客户机操作系统。即使各客户机使用独立的虚拟磁盘和网络，入侵也可能影响该主机上的每个客户机。"
+  },
+  "CCSP-CON-016": {
+    "question": "托管型虚拟机监控程序很少有自己的访问控制。这种情况下谁能运行它？",
+    "optionA": "持有监控程序令牌的任何人",
+    "optionB": "拥有客户虚拟机账户的任何人",
+    "optionC": "拥有提供商 root 权限的任何人",
+    "optionD": "能登录宿主机的任何人",
+    "explanation": "NIST SP 800-125 指出，能登录宿主操作系统的人都能运行托管型虚拟机监控程序，因此宿主机的访问控制很重要。"
+  },
+  "CCSP-CON-017": {
+    "question": "根据 NIST SP 800-190，为什么容器的隔离性比虚拟机弱？",
+    "optionA": "共用宿主机内核",
+    "optionB": "不能使用磁盘加密",
+    "optionC": "始终以 root 权限运行",
+    "optionD": "没有网络接口",
+    "explanation": "同一主机上的容器共用一个内核，而每台虚拟机都有自己的操作系统，因此容器的隔离性较弱。"
+  },
+  "CCSP-CON-018": {
+    "question": "NIST SP 800-88 第 2 版指出，逻辑云存储可以采用哪种彻底清除技术？",
+    "optionA": "删除对象的所有版本",
+    "optionB": "加密擦除",
+    "optionC": "重新格式化虚拟磁盘",
+    "optionD": "移除存储账户",
+    "explanation": "加密擦除可能是彻底清除逻辑存储中数据的唯一可行方法。客户通常无法直接接触物理介质。"
+  },
+  "CCSP-CON-019": {
+    "question": "根据 NIST SP 800-88 第 2 版，在哪种情况下不应依赖加密擦除？",
+    "optionA": "使用的是 256 位 AES 密钥",
+    "optionB": "使用了 FIPS 140-3 模块",
+    "optionC": "数据曾以明文形式存储",
+    "optionD": "介质为固态闪存",
+    "explanation": "要采用加密擦除（CE），敏感数据自上次介质清理以来就不能以明文形式存储在该介质上。高强度密钥和经过验证的模块都是采用 CE 的条件，不能据此怀疑 CE 的可靠性。"
+  },
+  "CCSP-CON-020": {
+    "question": "在数据安全生命周期中，创建之后紧接着是哪个阶段？",
+    "optionA": "使用",
+    "optionB": "共享",
+    "optionC": "归档",
+    "optionD": "存储",
+    "explanation": "生命周期依次为创建、存储、使用、共享、归档和销毁。数据创建后通常会立即写入存储库。"
+  },
+  "CCSP-CON-021": {
+    "question": "根据 NIST SP 500-292，哪一层完全不在 SaaS 和 PaaS 用户的控制范围内？",
+    "optionA": "操作系统层",
+    "optionB": "中间件层",
+    "optionC": "应用层",
+    "optionD": "应用的用户设置",
+    "explanation": "只有 IaaS 用户能控制操作系统层中的客户机操作系统。PaaS 用户控制自己的应用并使用中间件，SaaS 用户能更改应用中的部分用户设置。"
+  },
+  "CCSP-CON-022": {
+    "question": "某流程的最大可容忍停机时间（MTD）为 8 小时，恢复后还需花时间重新处理业务。它的 RTO 必须是多少？",
+    "optionA": "正好 8 小时",
+    "optionB": "短于 8 小时",
+    "optionC": "长于 8 小时",
+    "optionD": "与 RPO 的数值相同",
+    "explanation": "NIST SP 800-34 要求设定 RTO 时确保不超过 MTD，因此恢复后的业务重处理时间也必须算在 MTD 内。RPO 衡量数据损失，停机时长不属于其衡量范围。"
+  },
+  "CCSP-CON-023": {
+    "question": "哪种产品评估体系依据安全目标来评估受评对象？",
+    "optionA": "FIPS 140-3 验证",
+    "optionB": "SOC 2 第 2 类报告",
+    "optionC": "通用准则",
+    "optionD": "ISO/IEC 27017",
+    "explanation": "通用准则（ISO/IEC 15408）依据受评对象（TOE）的安全目标对其进行评估。CCSP 大纲将 CC 和 FIPS 140 列为产品认证。"
+  },
+  "CCSP-CON-024": {
+    "question": "FIPS 140-3 为哪类对象规定了安全要求？",
+    "optionA": "云数据中心设计",
+    "optionB": "Web 应用",
+    "optionC": "身份提供商",
+    "optionD": "密码模块",
+    "explanation": "FIPS 140-3 涵盖实现密码功能的硬件、软件或固件模块。它取代了 FIPS 140-2。"
+  },
+  "CCSP-CON-025": {
+    "question": "FIPS 140-3 定义了几个安全等级？",
+    "optionA": "四个",
+    "optionB": "三个",
+    "optionC": "五个",
+    "optionD": "七个",
+    "explanation": "FIPS 140-3 定义了四个逐级提高的定性安全等级。七个是通用准则中评估保证等级（EAL）的数量。"
+  },
+  "CCSP-CON-026": {
+    "question": "通用准则中，哪个保证等级表示设计经过形式化验证，产品经过测试？",
+    "optionA": "EAL4",
+    "optionB": "EAL7",
+    "optionC": "EAL5",
+    "optionD": "EAL1",
+    "explanation": "EAL7 表示设计经过形式化验证，产品经过测试。EAL4 表示经过系统的设计、测试和评审，EAL1 表示经过功能测试。"
+  },
+  "CCSP-CON-027": {
+    "question": "在通用准则中，针对一类产品且不依赖具体实现的一组要求称为什么？",
+    "optionA": "安全目标",
+    "optionB": "受评对象",
+    "optionC": "保护轮廓",
+    "optionD": "评估技术报告",
+    "explanation": "保护轮廓说明一类产品的需求，不指定具体产品。安全目标则依赖具体实现，针对特定的受评对象（TOE）编写。"
+  },
+  "CCSP-CON-028": {
+    "question": "云提供商申请 CSA STAR 第 1 级时要提交什么？",
+    "optionA": "ISO 27001 审计结果",
+    "optionB": "SOC 2 报告",
+    "optionC": "持续审计结果",
+    "optionD": "CAIQ 自我评估",
+    "explanation": "STAR 第 1 级采用自我评估，提供商向 STAR 注册库提交共识评估倡议问卷。认证和鉴证属于第 2 级。"
+  },
+  "CCSP-CON-029": {
+    "question": "CSA STAR 第 2 级的鉴证以哪种审计为基础？",
+    "optionA": "SOC 2",
+    "optionB": "ISO/IEC 27001",
+    "optionC": "PCI DSS",
+    "optionD": "FedRAMP",
+    "explanation": "STAR 鉴证以 SOC 2 为基础。STAR 认证则是第 2 级中以 ISO/IEC 27001 为基础的途径。"
+  },
+  "CCSP-CON-030": {
+    "question": "哪项不属于 NIST AI RMF 的四项核心职能？",
+    "optionA": "治理",
+    "optionB": "检测",
+    "optionC": "映射",
+    "optionD": "管理",
+    "explanation": "AI RMF 的核心职能为治理、映射、度量和管理。检测是 NIST 网络安全框架中的一项职能。"
+  },
+  "CCSP-CON-031": {
+    "question": "NIST AI RMF 将哪项可信 AI 特征与有害偏差得到管理列在一起？",
+    "optionA": "安全无害",
+    "optionB": "防护安全",
+    "optionC": "公平",
+    "optionD": "有效",
+    "explanation": "NIST 将公平且有害偏差得到管理列为一项特征。有效且可靠、安全无害、防护安全且有韧性则各为一项特征。"
+  },
+  "CCSP-CON-032": {
+    "question": "根据 NIST SP 800-144，公有云通常通过哪种方式隔离不同租户？",
+    "optionA": "物理隔离",
+    "optionB": "地理隔离",
+    "optionC": "合同隔离",
+    "optionD": "逻辑隔离",
+    "explanation": "租户共享基础设施，主要依靠逻辑隔离，物理上并不分开。因此，配置错误或攻击者冒充租户都可能导致数据暴露。"
+  },
+  "CCSP-CON-033": {
+    "question": "根据 NIST SP 800-144，提供商代客户持有数据，谁仍对此承担最终责任？",
+    "optionA": "客户组织",
+    "optionB": "云服务提供商",
+    "optionC": "独立云审计方",
+    "optionD": "云运营商",
+    "explanation": "NIST SP 800-144 指出，即使组织委托云提供商代为保管数据，该组织仍对数据安全和隐私承担最终责任。"
+  },
+  "CCSP-CON-034": {
+    "question": "为什么 NIST SP 800-144 认为云管理接口会带来额外风险？",
+    "optionA": "只允许通过控制台访问",
+    "optionB": "面向互联网开放",
+    "optionC": "无法支持多因素认证",
+    "optionD": "在客户虚拟机内运行",
+    "explanation": "与传统数据中心相比，面向互联网的管理接口和远程管理增大了风险。"
+  },
+  "CCSP-CON-035": {
+    "question": "根据 NIST SP 800-125，为什么虚拟机快照的风险可能高于虚拟机镜像？",
+    "optionA": "无法加密",
+    "optionB": "会绕过虚拟机监控程序",
+    "optionC": "会捕获内存内容",
+    "optionD": "一天后就会失效",
+    "explanation": "镜像和快照都含有敏感数据，但快照还会捕获内存内容，因此风险可能更高。"
+  },
+  "CCSP-CON-036": {
+    "question": "NIST SP 800-125 建议用什么措施控制虚拟机无序增长？",
+    "optionA": "审查虚拟机监控程序的内省机制",
+    "optionB": "限制每台宿主机的客户机密度",
+    "optionC": "对客户机网络分段",
+    "optionD": "管理镜像生命周期",
+    "explanation": "镜像创建起来很快，每增加一个镜像都需要加以保护。NIST 建议尽量减少不必要的镜像，并正式管理镜像生命周期。"
+  },
+  "CCSP-DAT-001": {
+    "question": "在数据安全生命周期中，开展活动时查看或处理数据属于哪个阶段？",
+    "optionA": "使用",
+    "optionB": "存储",
+    "optionC": "共享",
+    "optionD": "创建",
+    "explanation": "使用包括查看、处理或以其他方式利用数据。共享指与他人交换数据。"
+  },
+  "CCSP-DAT-002": {
+    "question": "密码粉碎（Crypto-shredding）属于数据安全生命周期的哪个阶段？",
+    "optionA": "归档",
+    "optionB": "销毁",
+    "optionC": "存储",
+    "optionD": "共享",
+    "explanation": "销毁阶段通过物理或数字手段永久移除数据，例如采用密码粉碎技术。"
+  },
+  "CCSP-DAT-003": {
+    "question": "将不再活跃使用的数据转入长期存储，属于生命周期的哪个阶段？",
+    "optionA": "存储",
+    "optionB": "创建",
+    "optionC": "归档",
+    "optionD": "使用",
+    "explanation": "归档将数据从活跃使用状态转入长期存储。存储是把新数据写入存储库，通常在数据创建后立即进行。"
+  },
+  "CCSP-DAT-004": {
+    "question": "在数据安全生命周期 2.0 中，可以对数据执行哪三种操作？",
+    "optionA": "创建、使用、销毁",
+    "optionB": "读取、写入、删除",
+    "optionC": "收集、共享、归档",
+    "optionD": "访问、处理、存储",
+    "explanation": "某一位置的操作主体可以访问（查看、复制、传输）、处理或存储每一项数据。创建、使用和销毁是生命周期阶段。"
+  },
+  "CCSP-DAT-005": {
+    "question": "根据数据安全生命周期 2.0，数据在哪些阶段可以在不同位置之间移动？",
+    "optionA": "全部六个阶段",
+    "optionB": "除销毁外的所有阶段",
+    "optionC": "除创建外的所有阶段",
+    "optionD": "使用、共享和归档",
+    "explanation": "无论处于哪个阶段，数据都可在内部、外部、公有、私有或混合环境之间移动，因此每个位置都需要相应的控制措施。"
+  },
+  "CCSP-DAT-006": {
+    "question": "NIST SP 800-57 中的 cryptoperiod 指什么？",
+    "optionA": "暴力破解密钥所需的时间",
+    "optionB": "密钥获准使用的时段",
+    "optionC": "以位为单位的密钥长度",
+    "optionD": "两次密钥备份之间的间隔",
+    "explanation": "密钥使用期指某个特定密钥获准使用的时间段。"
+  },
+  "CCSP-DAT-007": {
+    "question": "某云服务使用 KEK 和 DEK。按 NIST 的术语，KEK 直接保护什么？",
+    "optionA": "应用数据",
+    "optionB": "用户会话",
+    "optionC": "其他密码密钥",
+    "optionD": "软件签名",
+    "explanation": "密钥加密密钥用于保护其他密钥。数据加密密钥则保护密钥以外的数据。"
+  },
+  "CCSP-DAT-008": {
+    "question": "NIST SP 800-57 中的哪种密钥状态允许解密旧数据，但不能再保护新数据？",
+    "optionA": "已暂停",
+    "optionB": "激活前",
+    "optionC": "已泄露",
+    "optionD": "已停用",
+    "explanation": "已停用的密钥不再用于施加保护，但仍可用于处理先前由它保护的数据，例如解密这些数据。"
+  },
+  "CCSP-DAT-009": {
+    "question": "根据 NIST SP 800-57，哪些密钥需要保密？",
+    "optionA": "对称密钥和私钥",
+    "optionB": "仅公钥",
+    "optionC": "包括公钥在内的所有密钥",
+    "optionD": "仅私钥",
+    "explanation": "对称密钥和私钥需要保密。包括公钥在内的所有密钥信息均需要完整性保护。"
+  },
+  "CCSP-DAT-010": {
+    "question": "密钥进入已销毁状态后，仍可能留下什么？",
+    "optionA": "可恢复的密钥副本",
+    "optionB": "元数据和审计日志",
+    "optionC": "密钥的明文值",
+    "optionD": "仍然有效的使用授权",
+    "explanation": "已销毁的密钥不复存在，但元数据或审计日志中可能仍有记录表明它曾经存在。"
+  },
+  "CCSP-DAT-011": {
+    "question": "NIST SP 800-57 根据需要恢复的时间来定义密钥备份。对应的是哪个时段？",
+    "optionA": "到期后的归档期间",
+    "optionB": "撤销并更换密钥后",
+    "optionC": "密钥使用期内",
+    "optionD": "留存期结束时",
+    "explanation": "备份是为在密钥使用期内恢复而制作的密钥信息副本。密钥使用期就是密钥获准使用的时段。"
+  },
+  "CCSP-DAT-012": {
+    "question": "分析师将副本的摘要与原件的摘要进行比对。两者一致说明什么？",
+    "optionA": "谁制作了副本",
+    "optionB": "数据何时加密",
+    "optionC": "数据仍处于保密状态",
+    "optionD": "数据未被更改",
+    "explanation": "NIST SP 800-86 将原件和副本的消息摘要一致作为支持数据未遭篡改这一判断的依据。"
+  },
+  "CCSP-DAT-013": {
+    "question": "研究团队使用假名关联不同时期的记录。根据 NIST 的说法，仍有可能做到什么？",
+    "optionA": "重新识别参与者的身份",
+    "optionB": "重建已删除的观测结果",
+    "optionC": "检查参与者是否已同意",
+    "optionD": "核实每项观测结果的来源",
+    "explanation": "使用假名可关联观测结果，在政策允许时还可以事后重新识别身份。因此，保护映射关系很重要。"
+  },
+  "CCSP-DAT-014": {
+    "question": "为什么 NIST SP 800-188 建议不要将去标识化的数据称为匿名化数据？",
+    "optionA": "它总会保留直接标识符",
+    "optionB": "往往仍可重新识别身份",
+    "optionC": "这种说法暗示使用了加密技术",
+    "optionD": "这种说法表示仅遮盖了姓名",
+    "explanation": "匿名化意味着过程不可逆，但一旦有了辅助数据集，往往就能从去标识化的数据集中重新识别身份。"
+  },
+  "CCSP-DAT-015": {
+    "question": "某个公布的数据集满足 5-匿名性。这意味着什么？",
+    "optionA": "只删除了 5 个身份识别字段",
+    "optionB": "有 5 人能重新识别每行记录的身份",
+    "optionC": "每组准标识符取值都匹配至少 5 行",
+    "optionD": "添加了 5 次噪声",
+    "explanation": "当每组准标识符取值都能匹配至少 k 条记录时，数据集就满足 k-匿名性。"
+  },
+  "CCSP-DAT-016": {
+    "question": "在差分隐私中，隐私参数较小意味着什么？",
+    "optionA": "噪声较少，保护更强",
+    "optionB": "噪声较多，保护更弱",
+    "optionC": "噪声较少，保护更弱",
+    "optionD": "噪声较多，保护更强",
+    "explanation": "较小的 ε 或 ρ 意味着更多的随机噪声和更强的个人隐私保护。"
+  },
+  "CCSP-DAT-017": {
+    "question": "某个变量只有与其他数据结合才能识别个人。NIST SP 800-188 如何称呼它？",
+    "optionA": "准标识符",
+    "optionB": "直接标识符",
+    "optionC": "假名",
+    "optionD": "代理键",
+    "explanation": "出生日期或邮政编码等准标识符与其他信息关联后可以识别个人。姓名属于直接标识符。"
+  },
+  "CCSP-DAT-018": {
+    "question": "在 NIST SP 800-188 中，信息删减（redaction）又称为什么？",
+    "optionA": "泛化",
+    "optionB": "抑制",
+    "optionC": "扰动",
+    "optionD": "令牌化",
+    "explanation": "信息删减也称为抑制，指从数据集中移除信息。"
+  },
+  "CCSP-DAT-019": {
+    "question": "哪种技术发布由模型生成的记录来替代真实记录？",
+    "optionA": "假名化",
+    "optionB": "数据删减",
+    "optionC": "合成数据",
+    "optionD": "k-匿名",
+    "explanation": "合成数据由模型生成，通常采用具有隐私保护能力的模型，因此不会原样发布任何真实记录。"
+  },
+  "CCSP-DAT-020": {
+    "question": "Web 应用向数据库写入数据，配套的日志边车容器读取应用日志。根据 NIST SP 800-190，何时应向谁提供数据库机密？",
+    "optionA": "部署时提供给两个容器",
+    "optionB": "构建时提供给 Web 应用",
+    "optionC": "构建时提供给两个容器",
+    "optionD": "部署时提供给 Web 应用",
+    "explanation": "编排器在部署时向需要连接字符串的应用提供该字符串。日志边车容器不需要这项机密。"
+  },
+  "CCSP-DAT-021": {
+    "question": "为了调查而留下平时会丢弃的日志，NIST SP 800-92 如何称呼这种做法？",
+    "optionA": "日志保全",
+    "optionB": "日志留存",
+    "optionC": "日志轮换",
+    "optionD": "日志聚合",
+    "explanation": "日志保全会保留原本会被丢弃、具有特殊价值的日志。日志留存属于常规归档，通常是为了满足法律要求。"
+  },
+  "CCSP-DAT-022": {
+    "question": "为满足法律要求而定期归档日志，NIST SP 800-92 如何称呼这种做法？",
+    "optionA": "日志保全",
+    "optionB": "日志留存",
+    "optionC": "日志规范化",
+    "optionD": "日志轮换",
+    "explanation": "日志留存是将日志归档作为日常操作的一部分，通常出于法律或监管方面的考虑。"
+  },
+  "CCSP-DAT-023": {
+    "question": "根据 NIST SP 800-86，不确定证据是否必须保留时，默认应如何处理？",
+    "optionA": "遵循常规日志留存规定",
+    "optionB": "留下哈希值，丢弃数据",
+    "optionC": "仍然保全证据",
+    "optionD": "交还给数据所有者",
+    "explanation": "NIST SP 800-86 指出，不确定是否必须保全证据时，默认做法是予以保全。"
+  },
+  "CCSP-DAT-024": {
+    "question": "NIST SP 800-92 建议如何发现已存储的日志文件是否有变化？",
+    "optionA": "每小时轮换一次文件",
+    "optionB": "存储前压缩日志",
+    "optionC": "统一所有时间格式",
+    "optionD": "计算文件哈希值并保护摘要",
+    "explanation": "为每个日志文件计算消息摘要并安全存放，日后如有更改，就会出现摘要不匹配的情况。摘要本身也必须受到保护。"
+  },
+  "CCSP-DAT-025": {
+    "question": "为什么 NIST SP 800-92 要求在每个日志源使用 NTP？",
+    "optionA": "确保事件顺序正确",
+    "optionB": "加快日志传输",
+    "optionC": "加密日志通道",
+    "optionD": "自动轮换日志",
+    "explanation": "各台主机用自己的时钟给日志条目加上时间戳，因此同步时间能确保跨主机的事件顺序准确。"
+  },
+  "CCSP-DAT-026": {
+    "question": "将多个日志源的日期转换成统一格式，称为什么？",
+    "optionA": "聚合",
+    "optionB": "规范化",
+    "optionC": "关联",
+    "optionD": "轮换",
+    "explanation": "规范化将各字段转换为一致的表示形式，便于将不同来源的日志放在一起分析。"
+  },
+  "CCSP-DAT-027": {
+    "question": "一次网络扫描产生的 1,000 条记录变成了一条包含次数的记录。这是哪种日志功能？",
+    "optionA": "规范化",
+    "optionB": "关联",
+    "optionC": "聚合",
+    "optionD": "保全",
+    "explanation": "聚合将相似的条目合并成一个条目，并显示事件发生的次数。"
+  },
+  "CCSP-DAT-028": {
+    "question": "通过匹配不同来源的时间戳和 IP 地址来建立日志条目间的联系，称为什么？",
+    "optionA": "日志轮换",
+    "optionB": "事件规范化",
+    "optionC": "日志筛选",
+    "optionD": "事件关联",
+    "explanation": "事件关联用于找出日志条目之间的关系，最常用的做法是按照规则匹配时间戳、地址和事件类型。"
+  },
+  "CCSP-DAT-029": {
+    "question": "NIST SP 800-92 要求美国联邦机构使用哪个算法族来计算日志文件摘要？",
+    "optionA": "SHA",
+    "optionB": "MD5",
+    "optionC": "CRC32",
+    "optionD": "RC4",
+    "explanation": "联邦机构应使用 SHA 而非 MD5 计算日志文件的消息摘要。"
+  },
+  "CCSP-DAT-030": {
+    "question": "数字证据日志列出了每位保管过某块硬盘的人员。NIST SP 800-86 要求在姓名旁记录哪两项信息？",
+    "optionA": "职务和班次时间",
+    "optionB": "所做的操作及其时间",
+    "optionC": "所做的操作和职务",
+    "optionD": "班次时间和案件优先级",
+    "explanation": "针对每一位实际保管过证据的人，都要记录其对证据做过什么以及何时操作。排班表无法证明实际操作时间。"
+  },
+  "CCSP-DAT-031": {
+    "question": "根据 NIST SP 800-86，应在哪里进行检查和分析？",
+    "optionA": "原始介质上",
+    "optionB": "正在运行的生产主机上",
+    "optionC": "数据副本上",
+    "optionD": "提供商的 Web 控制台中",
+    "explanation": "应使用副本开展工作，避免直接操作原件，并验证两者的完整性。"
+  },
+  "CCSP-DAT-032": {
+    "question": "哪种攻击通过插入或更改训练样本来破坏机器学习模型？",
+    "optionA": "逃逸攻击",
+    "optionB": "模型提取",
+    "optionC": "成员推断",
+    "optionD": "数据投毒",
+    "explanation": "数据投毒会篡改训练数据。逃逸攻击则在部署阶段改变输入。"
+  },
+  "CCSP-DAT-033": {
+    "question": "哪种隐私攻击可以判断某条记录是否属于模型的训练集？",
+    "optionA": "成员推断",
+    "optionB": "数据投毒",
+    "optionC": "模型提取",
+    "optionD": "后门投毒",
+    "explanation": "成员推断用于确定某一条具体记录是否曾用于训练。"
+  },
+  "CCSP-DAT-034": {
+    "question": "一次 AI 隐私评估发现某服务暴露了神经网络的架构和参数值。按 NIST 的分类，这属于哪一类？",
+    "optionA": "成员推断",
+    "optionB": "模型提取",
+    "optionC": "数据重构",
+    "optionD": "属性推断",
+    "explanation": "NIST 将模型架构或参数的泄露归为模型提取。这里受保护的信息与模型本身有关。"
+  },
+  "CCSP-DAT-035": {
+    "question": "后门投毒攻击区别于其他投毒攻击的特点是什么？",
+    "optionA": "随机翻转标签",
+    "optionB": "复制模型权重",
+    "optionC": "植入隐藏的输入触发条件",
+    "optionD": "读取训练记录",
+    "explanation": "后门会嵌入特定的触发模式，使含有该模式的输入被错误地划入攻击者选定的类别。"
+  },
+  "CCSP-DAT-036": {
+    "question": "哪种攻击在部署阶段对输入做微小改动，使训练好的模型出现分类错误？",
+    "optionA": "投毒",
+    "optionB": "提取",
+    "optionC": "数据重构",
+    "optionD": "逃逸",
+    "explanation": "逃逸攻击在部署阶段使用对抗样本，改动往往小到人们难以察觉。"
+  },
+  "CCSP-DAT-037": {
+    "question": "某云提供商仅存储加密的电子受保护健康信息（ePHI），且不持有密钥。根据 HIPAA，其身份是什么？",
+    "optionA": "业务伙伴",
+    "optionB": "受规管实体",
+    "optionC": "可获豁免的无查看权限服务商",
+    "optionD": "混合实体",
+    "explanation": "美国卫生与公众服务部（HHS）指出，保管 ePHI 的云服务提供商即使只存储加密数据且没有密钥，也属于业务伙伴。"
+  },
+  "CCSP-DAT-038": {
+    "question": "根据 HHS 云服务指南，为什么单靠加密无法满足 HIPAA《安全规则》的要求？",
+    "optionA": "会降低临床系统的运行速度",
+    "optionB": "无法保障完整性和可用性",
+    "optionC": "只适用于静态数据",
+    "optionD": "密钥必须由 HHS 保管",
+    "explanation": "加密保护机密性，但仅靠加密无法保障完整性或可用性，因此《安全规则》的其他标准依然适用。"
+  },
+  "CCSP-DAT-039": {
+    "question": "根据 HHS 指南，加密的 ePHI 发生泄露时，在什么情况下仍须报告？",
+    "optionA": "只要数据曾存放在云中",
+    "optionB": "只要丢失了备份磁带",
+    "optionC": "密钥也已失陷",
+    "optionD": "加密符合 HHS 标准时",
+    "explanation": "按 HHS 标准加密的数据适用安全港条款。加密强度不足或解密密钥也遭泄露时，则不能享受该保护。"
+  },
+  "CCSP-DAT-040": {
+    "question": "GDPR 第 32 条列举了哪两种适当安全措施的示例？",
+    "optionA": "令牌化和掩码处理",
+    "optionB": "哈希处理和日志记录",
+    "optionC": "备份和防火墙",
+    "optionD": "假名化和加密",
+    "explanation": "第 32 条要求采取与风险相称的措施，列举的示例包括假名化和加密。"
+  },
+  "CCSP-PLT-001": {
+    "question": "从 Uptime Institute 的哪个等级开始，维护任意部件都无需让 IT 系统停机？",
+    "optionA": "Tier III",
+    "optionB": "Tier II",
+    "optionC": "Tier I",
+    "optionD": "Tier IV",
+    "explanation": "Tier III 具备可并行维护能力，通过增设冗余分配路径，允许停用任何部件来维护。Tier IV 在此基础上增加了容错能力。"
+  },
+  "CCSP-PLT-002": {
+    "question": "Uptime Institute 如何称呼 Tier IV 数据中心？",
+    "optionA": "可并行维护型",
+    "optionB": "容错型",
+    "optionC": "冗余容量型",
+    "optionD": "基本容量型",
+    "explanation": "Tier IV 为容错型。独立且物理隔离的系统能使 IT 服务在计划内和计划外事件中持续运行。"
+  },
+  "CCSP-PLT-003": {
+    "question": "按照 Uptime 的分级，Tier II 站点比 Tier I 站点增加了什么？",
+    "optionA": "容错分配路径",
+    "optionB": "可并行维护的路径",
+    "optionC": "冗余供电和制冷部件",
+    "optionD": "双路市电接入",
+    "explanation": "Tier II 增设 UPS 模块、冷水机组、水泵、发电机等的冗余部件，从而可以在不停机时移除部件。可并行维护属于 Tier III 的特征，容错属于 Tier IV 的特征。"
+  },
+  "CCSP-PLT-004": {
+    "question": "根据 Uptime Institute 的规定，Tier I 站点在维护和维修时需要怎么做？",
+    "optionA": "关闭一条供电路径",
+    "optionB": "关闭一台 UPS",
+    "optionC": "关闭一条制冷回路",
+    "optionD": "关闭整个站点",
+    "explanation": "Tier I 只具备基本容量，没有备用路径、UPS 设备或制冷回路，因此维护和维修时必须关闭整个设施。"
+  },
+  "CCSP-PLT-005": {
+    "question": "按 Uptime 的分级，Tier IV 站点具备而 Tier III 站点不具备的是什么？",
+    "optionA": "相互隔离的系统",
+    "optionB": "备用供电和制冷部件",
+    "optionC": "专用 IT 空间",
+    "optionD": "发动机驱动的发电机",
+    "explanation": "Tier IV 使用多个彼此独立、物理隔离的系统，使单一事件无法同时破坏两条路径。较低等级已具备备用部件、专用 IT 空间和发电机。"
+  },
+  "CCSP-PLT-006": {
+    "question": "哪种备用站点具备电力、电信和环境控制条件，但设备很少或没有设备？",
+    "optionA": "温站点",
+    "optionB": "冷站点",
+    "optionC": "热站点",
+    "optionD": "镜像站点",
+    "explanation": "NIST SP 800-34 将冷站点描述为具备电力、电信和环境控制条件，但设备很少或没有设备的场所。其成本最低，启用速度最慢。"
+  },
+  "CCSP-PLT-007": {
+    "question": "根据 NIST SP 800-34，哪种备用站点在技术上与主设施完全相同，可用性接近 100%？",
+    "optionA": "热站点",
+    "optionB": "移动站点",
+    "optionC": "镜像站点",
+    "optionD": "温站点",
+    "explanation": "镜像站点实时维护完全冗余的副本。NIST 的比较表明，其可用性接近 100%。"
+  },
+  "CCSP-PLT-008": {
+    "question": "根据 NIST SP 800-34，恢复点目标衡量的是什么？",
+    "optionA": "可容忍的停机时间",
+    "optionB": "还原系统所需的时间",
+    "optionC": "计入全部影响的总中断时间",
+    "optionD": "可容忍的数据损失",
+    "explanation": "RPO 是数据可以恢复到的时间点，因此衡量的是可容忍的数据损失。MTD 衡量可容忍的总中断时间。"
+  },
+  "CCSP-PLT-009": {
+    "question": "上一次备份在 02:00 执行，RPO 为 4 小时。最晚何时必须进行下一次备份？",
+    "optionA": "06:00",
+    "optionB": "04:00",
+    "optionC": "10:00",
+    "optionD": "08:00",
+    "explanation": "RPO 为 4 小时意味着损失的数据最多只能覆盖 4 小时，因此下一次备份不能晚于 02:00 再加 4 小时。"
+  },
+  "CCSP-PLT-010": {
+    "question": "根据 NIST SP 800-34，必须把哪段时间加到 RTO 上，以确保总时间不超过 MTD？",
+    "optionA": "验证备份所需的时间",
+    "optionB": "重新处理业务所需的时间",
+    "optionC": "供应商通知期",
+    "optionD": "距上次备份的时间",
+    "explanation": "需将中断后重新处理业务所需的时间与 RTO 相加，确保恢复能在 MTD 内完成。距上次备份的时间与 RPO 有关。"
+  },
+  "CCSP-PLT-011": {
+    "question": "哪种计划在备用站点恢复关键任务职能，并使其最长维持 30 天？",
+    "optionA": "灾难恢复计划",
+    "optionB": "事件响应计划",
+    "optionC": "COOP 计划",
+    "optionD": "业务连续性计划",
+    "explanation": "COOP 计划在备用站点恢复关键任务职能，并使其最长维持 30 天。"
+  },
+  "CCSP-PLT-012": {
+    "question": "哪种计划以系统为重点，在原址或备用地点恢复单个系统？",
+    "optionA": "BCP",
+    "optionB": "OEP",
+    "optionC": "COOP",
+    "optionD": "ISCP",
+    "explanation": "信息系统应急计划（ISCP）用于恢复特定系统。业务连续性计划（BCP）则以流程为重点。"
+  },
+  "CCSP-PLT-013": {
+    "question": "在 NIST SP 800-34 规定的规划流程中，完成 BIA 后紧接着要做什么？",
+    "optionA": "确定预防性控制措施",
+    "optionB": "制定 ISCP",
+    "optionC": "拟定应急策略",
+    "optionD": "安排测试和演练",
+    "explanation": "七个步骤依次为制定政策、开展 BIA、确定预防性控制措施、拟定策略、制定 ISCP、测试和演练、维护。"
+  },
+  "CCSP-PLT-014": {
+    "question": "NIST SP 800-34 应急计划制定流程的第一步是什么？",
+    "optionA": "开展 BIA",
+    "optionB": "编写规划政策",
+    "optionC": "确定预防性控制措施",
+    "optionD": "制定恢复策略",
+    "explanation": "首先要制定应急规划政策，然后才开展业务影响分析。"
+  },
+  "CCSP-PLT-015": {
+    "question": "NIST SP 800-34 业务影响分析的三个步骤中，最后一步是什么？",
+    "optionA": "确定受影响的流程",
+    "optionB": "确定所需资源",
+    "optionC": "确定恢复优先级",
+    "optionD": "选择备用站点",
+    "explanation": "业务影响分析（BIA）先确定流程及其受到的影响，再确定所需资源，最后综合两者来确定恢复优先级。"
+  },
+  "CCSP-PLT-016": {
+    "question": "客户购买网络保险以应对云服务中断。这是哪种风险应对方式？",
+    "optionA": "规避",
+    "optionB": "接受",
+    "optionC": "减轻",
+    "optionD": "转移",
+    "explanation": "保险将财务影响转给另一方，属于风险转移。NIST 列出的风险应对方式有接受、规避、减轻、分担和转移。"
+  },
+  "CCSP-PLT-017": {
+    "question": "公司彻底停用一项存在风险的云服务。这是哪种风险应对方式？",
+    "optionA": "规避",
+    "optionB": "减轻",
+    "optionC": "转移",
+    "optionD": "接受",
+    "explanation": "终止产生风险的活动属于风险规避。"
+  },
+  "CCSP-PLT-018": {
+    "question": "NIST SP 800-144 以联邦档案为例，说明不披露云副本站点位置的风险。例子中涉及哪段距离？",
+    "optionA": "与另一副本的距离",
+    "optionB": "与洪泛区的距离",
+    "optionC": "与政府机构办公地点的距离",
+    "optionD": "与国界的距离",
+    "explanation": "NIST 的例子涉及站点高出洪泛区的高度及与洪泛区的距离。不披露副本位置就难以核实站点是否符合这些要求。"
+  },
+  "CCSP-PLT-019": {
+    "question": "根据 NIST SP 800-144，虚拟机监控程序可能通过哪些活动暴露数据？",
+    "optionA": "DNS 查询和 NTP 同步",
+    "optionB": "计费和计量",
+    "optionC": "分页和迁移",
+    "optionD": "密钥轮换和备份",
+    "explanation": "虚拟机监控程序扩大了攻击面，可能在分页、创建检查点或迁移虚拟机时暴露数据。"
+  },
+  "CCSP-PLT-020": {
+    "question": "NIST SP 800-125 指出，给管理流量加密应使用经过哪种验证的模块？",
+    "optionA": "通用准则 EAL4",
+    "optionB": "SOC 2 第 2 类",
+    "optionC": "ISO/IEC 27017",
+    "optionD": "FIPS 140-2",
+    "explanation": "NIST SP 800-125 建议使用通过 FIPS 140-2 验证的模块加密虚拟化管理流量，并使用防火墙限制远程接口。"
+  },
+  "CCSP-PLT-021": {
+    "question": "虚拟机监控程序的哪项功能可以从客户机外部观察其内存和进程？",
+    "optionA": "内省",
+    "optionB": "半虚拟化",
+    "optionC": "实时迁移",
+    "optionD": "创建快照",
+    "explanation": "内省功能允许虚拟机监控程序监视客户机的流量、内存和进程，即使客户机已遭入侵也可以监视。"
+  },
+  "CCSP-PLT-022": {
+    "question": "根据 NIST SP 800-125，为什么闲置虚拟机镜像的风险会随时间增加？",
+    "optionA": "磁盘老化",
+    "optionB": "错过更新",
+    "optionC": "丢失了快照",
+    "optionD": "占用宿主机内存",
+    "explanation": "镜像闲置且得不到更新，每次重新加载时都会更加脆弱，因此应跟踪并更新镜像。"
+  },
+  "CCSP-PLT-023": {
+    "question": "客户机操作系统中有一个闲置的虚拟光驱和一块闲置的辅助网卡。根据 NIST SP 800-125，应断开哪些设备？",
+    "optionA": "仅虚拟光驱",
+    "optionB": "仅网卡",
+    "optionC": "两者都断开",
+    "optionD": "两者都不断开",
+    "explanation": "NIST 建议在各个客户机操作系统中断开闲置的虚拟硬件，特别提到了虚拟驱动器和主接口以外的网卡。"
+  },
+  "CCSP-PLT-024": {
+    "question": "根据 NIST SP 800-190，应按什么标准将容器分组部署到主机上？",
+    "optionA": "CPU 和内存用量",
+    "optionB": "共用的基础镜像",
+    "optionC": "开放端口数量",
+    "optionD": "敏感级别",
+    "explanation": "应对工作负载分组，使同一主机内核上运行的工作负载只有一种敏感级别。"
+  },
+  "CCSP-PLT-025": {
+    "question": "一个运行中的容器存在缺陷。根据 NIST SP 800-190，应该怎样修复？",
+    "optionA": "重新构建并替换容器",
+    "optionB": "通过 SSH 就地打补丁",
+    "optionC": "增加内存后重启容器",
+    "optionD": "先创建快照再打补丁",
+    "explanation": "容器按不可变对象处理。应构建更新后的镜像并替换容器，避免在运行时给容器打补丁。"
+  },
+  "CCSP-PLT-026": {
+    "question": "NIST SP 800-190 建议镜像仓库采用哪种标签做法？",
+    "optionA": "使用浮动的 latest 标签",
+    "optionB": "标明具体版本",
+    "optionC": "只标注日期",
+    "optionD": "完全不用标签",
+    "explanation": "应使用具体的版本标签，避免依赖 latest，这样才能确保运行的正是经过审查的镜像。"
+  },
+  "CCSP-PLT-027": {
+    "question": "NIST SP 800-190 更推荐哪种宿主操作系统来运行容器？",
+    "optionA": "完整的通用服务器操作系统",
+    "optionB": "带图形界面的桌面操作系统",
+    "optionC": "精简的容器专用操作系统",
+    "optionD": "装有防病毒软件的任意操作系统",
+    "explanation": "NIST 倾向于使用精简的容器专用宿主操作系统，采用只读文件系统并尽量减少直接登录。"
+  },
+  "CCSP-PLT-028": {
+    "question": "根据 NIST SP 800-190，如何保障编排器节点加入集群时的安全？",
+    "optionA": "链路加密，不认证节点",
+    "optionB": "在明文链路上认证节点",
+    "optionC": "每个集群共用一个加入令牌",
+    "optionD": "在加密链路上进行双向认证",
+    "explanation": "应通过双向认证的加密连接保障节点成员身份安全，并对编排器用户采用强身份认证，只授予必要的最低权限。"
+  },
+  "CCSP-PLT-029": {
+    "question": "根据 NIST SP 800-63B 第 4 版，哪个保证等级要求必须使用抗钓鱼认证？",
+    "optionA": "AAL3",
+    "optionB": "AAL2",
+    "optionC": "AAL1",
+    "optionD": "全部三个等级",
+    "explanation": "AAL3 要求认证具有抗钓鱼能力。AAL2 的验证方必须提供抗钓鱼选项，但不强制使用。"
+  },
+  "CCSP-PLT-030": {
+    "question": "NIST SP 800-63B 第 4 版规定，单因素认证使用的密码最短为多少？",
+    "optionA": "8 个字符",
+    "optionB": "15 个字符",
+    "optionC": "12 个字符",
+    "optionD": "64 个字符",
+    "explanation": "单因素认证的密码至少需要 15 个字符。作为多因素认证的一部分时，密码最短为 8 个字符。允许的密码长度上限至少应为 64 个字符。"
+  },
+  "CCSP-PLT-031": {
+    "question": "根据 NIST SP 800-63B 第 4 版，用户必须多久更改一次密码？",
+    "optionA": "每 90 天一次",
+    "optionB": "每年至少一次",
+    "optionC": "仅在发生泄露时",
+    "optionD": "每次重置多因素认证时",
+    "explanation": "无需定期更改密码。只有在有证据表明密码已泄露时，才必须更改。"
+  },
+  "CCSP-PLT-032": {
+    "question": "NIST SP 800-63B 第 4 版如何界定通过短信发送的一次性验证码？",
+    "optionA": "具有抗钓鱼能力",
+    "optionB": "各等级均禁止使用",
+    "optionC": "获准用于 AAL3",
+    "optionD": "受限使用",
+    "explanation": "通过电话网络进行的带外认证（包括短信）受到限制。验证方必须提供其他选择，并权衡风险信号。"
+  },
+  "CCSP-PLT-033": {
+    "question": "根据 NIST SP 800-63B 第 4 版，哪种渠道不得用于带外认证？",
+    "optionA": "电子邮件",
+    "optionB": "手机短信",
+    "optionC": "固定电话语音通话",
+    "optionD": "手机应用",
+    "explanation": "不得使用电子邮件进行带外认证。电话网络上的短信和语音通话虽然受限，但仍可使用。手机应用是常见的带外认证工具。"
+  },
+  "CCSP-PLT-034": {
+    "question": "根据 NIST SP 800-63B 第 4 版，可以怎样使用生物特征？",
+    "optionA": "在 AAL1 中作为单一因素",
+    "optionB": "与实体认证器配合使用",
+    "optionC": "与密码配合用作第二因素",
+    "optionD": "与安全问题配合使用",
+    "explanation": "生物特征本身不能充当认证器。只能在多因素认证中与实体认证器配合使用，不能仅与密码或安全问题搭配。"
+  },
+  "CCSP-PLT-035": {
+    "question": "哪项不属于 NIST 针对负面风险的应对选项？",
+    "optionA": "接受",
+    "optionB": "分担",
+    "optionC": "增强",
+    "optionD": "规避",
+    "explanation": "应对负面风险可以选择接受、规避、减轻、分担或转移。NISTIR 8286 将增强列为应对正面风险的选项。"
+  },
+  "CCSP-PLT-036": {
+    "question": "根据 NIST SP 800-144，云环境中的内部人员风险还涉及哪些人？",
+    "optionA": "客户员工和承包商",
+    "optionB": "客户管理员和审计员",
+    "optionC": "审计员和监管人员",
+    "optionD": "提供商员工和分包商",
+    "explanation": "公有云中的内部人员风险包括来自提供商员工、分包商甚至其他客户的风险。"
+  },
+  "CCSP-APP-001": {
+    "question": "位列 A01 的风险是哪个（OWASP Top 10:2025）？",
+    "optionA": "访问控制失效",
+    "optionB": "安全配置错误",
+    "optionC": "注入",
+    "optionD": "密码学机制失效",
+    "explanation": "访问控制失效位列 A01（2025 年）。安全配置错误位列 A02，注入位列 A05。"
+  },
+  "CCSP-APP-002": {
+    "question": "位列 A03 的是哪一类（OWASP Top 10:2025）？",
+    "optionA": "存在漏洞和过时的组件",
+    "optionB": "软件供应链失效",
+    "optionC": "身份认证失效",
+    "optionD": "服务端请求伪造",
+    "explanation": "A03:2025 是软件供应链失效。不安全设计位列 A06，身份认证失效位列 A07。"
+  },
+  "CCSP-APP-003": {
+    "question": "在 OWASP Top 10:2025 中，哪一类排在最后一位 A10？",
+    "optionA": "服务端请求伪造",
+    "optionB": "安全日志记录和告警失效",
+    "optionC": "异常情况处理不当",
+    "optionD": "存在漏洞和过时的组件",
+    "explanation": "A10:2025 是异常情况处理不当。安全日志记录和告警失效位列 A09。"
+  },
+  "CCSP-APP-004": {
+    "question": "用户修改 URL 中的 ID 后，API 就会返回对应的任意发票。这属于 OWASP 的哪种 API 风险？",
+    "optionA": "功能级授权失效",
+    "optionB": "不安全地使用 API",
+    "optionC": "资产清单管理不当",
+    "optionD": "对象级授权失效",
+    "explanation": "API1:2023 指没有检查调用方是否有权访问 ID 所指的具体对象。功能级授权涉及能否使用管理功能。"
+  },
+  "CCSP-APP-005": {
+    "question": "已经弃用的端点或调试端点仍然对外开放，属于 OWASP API Top 10 2023 的哪种风险？",
+    "optionA": "资产清单管理不当",
+    "optionB": "安全配置错误",
+    "optionC": "身份认证失效",
+    "optionD": "资源消耗不受限制",
+    "explanation": "API9:2023 涵盖文档不完整以及未跟踪的主机或版本，包括已弃用的端点或调试端点。"
+  },
+  "CCSP-APP-006": {
+    "question": "某 API 未验证用户提供的 URL 就访问该地址。这属于 OWASP API 2023 的哪种风险？",
+    "optionA": "不安全地使用 API",
+    "optionB": "服务端请求伪造",
+    "optionC": "身份认证失效",
+    "optionD": "滥用敏感业务流程",
+    "explanation": "API7:2023 服务端请求伪造（SSRF）是指 API 未验证 URI 就获取远程资源。不安全地使用 API 则涉及信任第三方 API 返回的数据。"
+  },
+  "CCSP-APP-007": {
+    "question": "位列 LLM01 的是哪项风险（OWASP 大语言模型应用 Top 10，2025 年版）？",
+    "optionA": "敏感信息泄露",
+    "optionB": "代理权限过大",
+    "optionC": "提示注入",
+    "optionD": "数据和模型投毒",
+    "explanation": "LLM01:2025 是提示注入，指提示词以非预期的方式改变模型行为。"
+  },
+  "CCSP-APP-008": {
+    "question": "某大语言模型智能体能够删除它根本不需要接触的记录。这属于 OWASP 列出的哪种大语言模型风险？",
+    "optionA": "系统提示词泄露",
+    "optionB": "资源消耗无上限",
+    "optionC": "输出处理不当",
+    "optionD": "代理权限过大",
+    "explanation": "LLM06:2025 代理权限过大是指赋予基于大语言模型的系统超出其需要的自主权或权限。"
+  },
+  "CCSP-APP-009": {
+    "question": "模型读取的网页里隐藏着恶意指令。这属于哪种提示注入？",
+    "optionA": "间接型",
+    "optionB": "直接型",
+    "optionC": "反射型",
+    "optionD": "存储型",
+    "explanation": "NIST AI 100-2 将隐藏在网页或检索到的文档等外部内容中的指令归为间接提示注入。"
+  },
+  "CCSP-APP-010": {
+    "question": "应用未经检查就执行大语言模型返回的代码。这属于 OWASP LLM 2025 的哪种风险？",
+    "optionA": "回答中存在错误信息",
+    "optionB": "输出处理不当",
+    "optionC": "向量与嵌入方面的弱点",
+    "optionD": "系统提示词泄露",
+    "explanation": "LLM05:2025 涵盖使用前未对模型输出进行验证或净化的情况。"
+  },
+  "CCSP-APP-011": {
+    "question": "对于大多数应用，推荐采用 OWASP ASVS 的哪个等级？",
+    "optionA": "第 1 级",
+    "optionB": "第 3 级",
+    "optionC": "第 2 级",
+    "optionD": "第 4 级",
+    "explanation": "第 2 级适用于处理敏感数据的应用，也是大多数应用的推荐等级。ASVS 共有三个等级。"
+  },
+  "CCSP-APP-012": {
+    "question": "处理高价值交易或敏感医疗数据的应用适合哪个 ASVS 等级？",
+    "optionA": "第 1 级",
+    "optionB": "第 2 级",
+    "optionC": "第 2 级并结合 SAST",
+    "optionD": "第 3 级",
+    "explanation": "第 3 级适用于需要最高信任度的关键应用。"
+  },
+  "CCSP-APP-013": {
+    "question": "威胁建模和代码审查属于 NIST SSDF 中的哪组实践？",
+    "optionA": "开发安全性良好的软件",
+    "optionB": "做好组织准备",
+    "optionC": "保护软件",
+    "optionD": "响应漏洞",
+    "explanation": "威胁建模（PW.1）和代码审查（PW.7）都属于开发安全性良好的软件这一组。"
+  },
+  "CCSP-APP-014": {
+    "question": "SSDF 实践 PS.3 要求团队为每个软件发行版保留什么？",
+    "optionA": "开发人员的访问和登录日志",
+    "optionB": "完整性和来源数据",
+    "optionC": "同行评审和签批记录",
+    "optionD": "测试覆盖率和代码检查报告",
+    "explanation": "PS.3 要求将每个发行版及其文件、完整性和来源数据一起归档，例如保留软件物料清单。"
+  },
+  "CCSP-APP-015": {
+    "question": "哪种测试方法无需运行应用就能分析源代码或字节码？",
+    "optionA": "DAST",
+    "optionB": "IAST",
+    "optionC": "SAST",
+    "optionD": "RASP",
+    "explanation": "静态应用安全测试读取源代码、二进制代码或字节码，无需执行代码。"
+  },
+  "CCSP-APP-016": {
+    "question": "哪种测试方法在无法访问源代码的情况下，从外部攻击运行中的 Web 应用？",
+    "optionA": "SAST",
+    "optionB": "SCA",
+    "optionC": "IAST",
+    "optionD": "DAST",
+    "explanation": "动态测试把运行中的应用视为黑盒，从外部模拟攻击。"
+  },
+  "CCSP-APP-017": {
+    "question": "哪种方法在运行中的应用内部使用代理来定位存在漏洞的具体代码行？",
+    "optionA": "IAST",
+    "optionB": "DAST",
+    "optionC": "SAST",
+    "optionD": "模糊测试",
+    "explanation": "交互式测试在运行中的应用内插入监测机制，在测试过程中可以显示具体代码行和数据流。"
+  },
+  "CCSP-APP-018": {
+    "question": "哪种工具可以发现开源依赖项中的已知缺陷和许可证问题？",
+    "optionA": "静态代码分析",
+    "optionB": "成分分析",
+    "optionC": "运行时自我保护",
+    "optionD": "动态应用扫描",
+    "explanation": "软件成分分析会清点开源和第三方组件，标出已知漏洞和许可证，还可生成软件物料清单（SBOM）。"
+  },
+  "CCSP-APP-019": {
+    "question": "美国总务管理局（GSA）的测试指南指出，SAST 工具有哪项弱点？",
+    "optionA": "要求应用正在运行",
+    "optionB": "无法显示代码行",
+    "optionC": "误报较多",
+    "optionD": "仅覆盖开源代码",
+    "explanation": "SAST 的误报风险较高，需要调优。需要运行中的应用是 DAST 的特点。"
+  },
+  "CCSP-APP-020": {
+    "question": "根据 GSA 指南，哪项工具属于防护性控制措施而非测试工具？",
+    "optionA": "IAST",
+    "optionB": "DAST",
+    "optionC": "SCA",
+    "optionD": "RASP",
+    "explanation": "运行时应用自我保护位于运行环境中，能实时拦截攻击，起到防护作用，不用于测试。"
+  },
+  "CCSP-APP-021": {
+    "question": "NISTIR 8397 中的哪种技术通过提供大量超长、空白或异常的输入来发现崩溃问题？",
+    "optionA": "模糊测试",
+    "optionB": "代码审查",
+    "optionC": "回归测试",
+    "optionD": "威胁建模",
+    "explanation": "模糊测试使用自动化工具生成大量异常输入，以发现崩溃及其他故障。"
+  },
+  "CCSP-APP-022": {
+    "question": "NISTIR 8397 建议用什么来发现硬编码的密码和密钥？",
+    "optionA": "模糊测试框架",
+    "optionB": "启发式扫描器",
+    "optionC": "负载测试工具",
+    "optionD": "代码覆盖率报告",
+    "explanation": "启发式工具扫描代码中的硬编码机密，并标出可疑部分供人工检查。模糊测试、负载测试和覆盖率报告关注程序行为或测试范围，不用于查找代码中的机密。"
+  },
+  "CCSP-APP-023": {
+    "question": "NISTIR 8397 为基于代码的测试用例设定的语句覆盖率目标是多少？",
+    "optionA": "至少 50%",
+    "optionB": "至少 95%",
+    "optionC": "至少 80%",
+    "optionD": "正好 100%",
+    "explanation": "应持续增加结构测试用例，直到语句覆盖率至少达到 80%。"
+  },
+  "CCSP-APP-024": {
+    "question": "NISTIR 8397 中的哪种测试用于确认先前发现的缺陷修复后没有复发？",
+    "optionA": "依据规格说明编写的黑盒测试用例",
+    "optionB": "模糊测试用例",
+    "optionC": "基于代码的结构测试",
+    "optionD": "历史测试用例",
+    "explanation": "历史测试用例又称回归测试用例，用于检查以往的缺陷是否再次出现。"
+  },
+  "CCSP-APP-025": {
+    "question": "用户不承认自己做过某项操作，系统也无法证明其说法有误。这属于 STRIDE 的哪种威胁？",
+    "optionA": "抵赖",
+    "optionB": "身份仿冒",
+    "optionC": "篡改",
+    "optionD": "信息泄露",
+    "explanation": "抵赖指否认做过某项操作，而系统无法证明其做过。不可抵赖性用于应对这种威胁。"
+  },
+  "CCSP-APP-026": {
+    "question": "一名普通用户在服务器上取得了管理员权限。这属于 STRIDE 的哪一类？",
+    "optionA": "身份仿冒",
+    "optionB": "特权提升",
+    "optionC": "拒绝服务攻击",
+    "optionD": "篡改数据",
+    "explanation": "特权提升是指原本没有特权的用户获取了特权访问能力。"
+  },
+  "CCSP-APP-027": {
+    "question": "使用从其他用户那里窃取的密码登录，属于 STRIDE 的哪种威胁？",
+    "optionA": "抵赖",
+    "optionB": "特权提升",
+    "optionC": "身份仿冒",
+    "optionD": "信息泄露",
+    "explanation": "身份仿冒是指非法使用其他用户的身份认证信息，例如用户名和密码。"
+  },
+  "CCSP-APP-028": {
+    "question": "在 SAML 中，哪一方签发有关用户的断言？",
+    "optionA": "服务提供商（SP）",
+    "optionB": "依赖方",
+    "optionC": "OAuth 资源服务器",
+    "optionD": "身份提供商",
+    "explanation": "身份提供商是断言签发方。服务提供商是使用断言的依赖方。"
+  },
+  "CCSP-APP-029": {
+    "question": "OpenID Connect 在 OAuth 2.0 的基础上增加了什么？",
+    "optionA": "最终用户身份认证",
+    "optionB": "API 访问委托授权",
+    "optionC": "XML 断言交换",
+    "optionD": "硬件令牌支持",
+    "explanation": "OAuth 2.0 授予资源访问权限，但并不说明用户是否已通过身份认证。OIDC 增加了这个身份层。"
+  },
+  "CCSP-APP-030": {
+    "question": "在 OAuth 2.0 中，哪种令牌只能发给授权服务器，绝不能发给资源服务器？",
+    "optionA": "访问令牌",
+    "optionB": "刷新令牌",
+    "optionC": "OpenID 身份令牌",
+    "optionD": "持有者断言",
+    "explanation": "RFC 6749 规定，刷新令牌只用于向授权服务器获取新的访问令牌。"
+  },
+  "CCSP-APP-031": {
+    "question": "OpenID Connect 的 ID Token 采用哪种格式？",
+    "optionA": "SAML 断言",
+    "optionB": "X.509 证书",
+    "optionC": "JSON Web Token",
+    "optionD": "Kerberos 票据",
+    "explanation": "ID Token 是经过签名的 JWT，包含 iss、sub、aud 和 exp 等声明。"
+  },
+  "CCSP-APP-032": {
+    "question": "哪项不属于 SAML 断言的声明类型？",
+    "optionA": "身份认证",
+    "optionB": "属性",
+    "optionC": "授权决策",
+    "optionD": "令牌刷新",
+    "explanation": "SAML 断言包含身份认证、属性和授权决策声明。令牌刷新是 OAuth 中的概念。"
+  },
+  "CCSP-OPS-001": {
+    "question": "团队部署了更新后的配置。根据 NIST SP 800-128，要用它取代已商定的基线，还必须做什么？",
+    "optionA": "完成变更控制流程",
+    "optionB": "在资产清单中记录部署情况",
+    "optionC": "通过配置合规扫描",
+    "optionD": "完成下一个计划内的补丁周期",
+    "explanation": "基线由正式商定的规格组成。即使部署成功，替换基线仍需经过变更控制。"
+  },
+  "CCSP-OPS-002": {
+    "question": "根据 NIST SP 800-128，谁负责批准配置变更？",
+    "optionA": "配置项所有者",
+    "optionB": "配置控制委员会",
+    "optionC": "安全运营中心",
+    "optionD": "系统变更申请人",
+    "explanation": "配置控制委员会集体行使审查和批准变更的权力，起到制衡作用。"
+  },
+  "CCSP-OPS-003": {
+    "question": "理想情况下，应何时对变更进行安全影响分析？",
+    "optionA": "部署变更时",
+    "optionB": "下次年度审计时",
+    "optionC": "批准变更前",
+    "optionD": "下次事件发生后",
+    "explanation": "NIST SP 800-128 指出，理想情况下应在批准和实施变更前开展分析，并在事后跟进检查。"
+  },
+  "CCSP-OPS-004": {
+    "question": "NIST SP 800-128 中的哪个阶段会标出偏离已批准基线的系统？",
+    "optionA": "规划",
+    "optionB": "识别与实施",
+    "optionC": "控制变更",
+    "optionD": "监控",
+    "explanation": "监控阶段检查系统是否符合基线，找出未记录的组件、配置错误及未经授权的变更。"
+  },
+  "CCSP-OPS-005": {
+    "question": "NIST SP 800-128 将作为单一实体管理的一组组件称为什么？",
+    "optionA": "配置项",
+    "optionB": "基线",
+    "optionC": "变更包",
+    "optionD": "资产组",
+    "explanation": "配置项是指定纳入配置管理并作为单一实体处理的一组组件。"
+  },
+  "CCSP-OPS-006": {
+    "question": "根据 NIST SP 800-128，紧急变更仍需进行安全影响分析吗？",
+    "optionA": "需要，等上线后再做",
+    "optionB": "需要，尽量事先做",
+    "optionC": "不需要，紧急情况可豁免",
+    "optionD": "不需要，事后评审可以替代",
+    "explanation": "即使是紧急变更，理想情况下也应在批准和实施前进行分析，变更后再检查。"
+  },
+  "CCSP-OPS-007": {
+    "question": "ISO/IEC 20000-1 对哪种体系提出了要求？",
+    "optionA": "信息安全体系",
+    "optionB": "质量管理体系",
+    "optionC": "服务管理体系",
+    "optionD": "业务连续性体系",
+    "explanation": "ISO/IEC 20000-1:2018 规定了建立、运行、维护和改进服务管理体系的要求。CCSP 大纲将它列在运营控制措施下。"
+  },
+  "CCSP-OPS-008": {
+    "question": "NIST SP 800-86 中取证流程的正确顺序是什么？",
+    "optionA": "检查、收集、分析、报告",
+    "optionB": "收集、分析、检查、报告",
+    "optionC": "分析、收集、检查、报告",
+    "optionD": "收集、检查、分析、报告",
+    "explanation": "先收集数据，再检查并提取有价值的内容，接着分析以回答相关问题，最后报告结果。"
+  },
+  "CCSP-OPS-009": {
+    "question": "NIST SP 800-86 中的哪个阶段从已收集的数据中提取所需内容，又不改变原数据？",
+    "optionA": "检查",
+    "optionB": "收集",
+    "optionC": "分析",
+    "optionD": "报告",
+    "explanation": "检查阶段借助自动化和人工方法处理已收集的数据，提取相关内容。分析阶段则据此得出结论。"
+  },
+  "CCSP-OPS-010": {
+    "question": "根据 NIST SP 800-86，通常应先获取哪类数据？",
+    "optionA": "归档的备份",
+    "optionB": "易失性数据",
+    "optionC": "磁盘上的日志文件",
+    "optionD": "非易失性数据",
+    "explanation": "易失性数据会在断电时或随时间推移而丢失，因此通常应先于非易失性数据获取。"
+  },
+  "CCSP-OPS-011": {
+    "question": "哪项 ISO/IEC 标准为处理潜在数字证据提供了指南？",
+    "optionA": "ISO/IEC 27017",
+    "optionB": "ISO/IEC 27018",
+    "optionC": "ISO/IEC 27037",
+    "optionD": "ISO/IEC 20000-1",
+    "explanation": "ISO/IEC 27037 涉及数字证据的识别、收集、获取和保全。"
+  },
+  "CCSP-OPS-012": {
+    "question": "NIST SP 800-115 提醒，基于特征的应用漏洞扫描器可能出现哪些较高的错误率？",
+    "optionA": "仅误报率",
+    "optionB": "仅漏报率",
+    "optionC": "这类扫描器两种错误率都不高",
+    "optionD": "误报率和漏报率两者",
+    "explanation": "自动化检查可能报告不存在的问题，也可能遗漏实际存在的问题。NIST 强调了这两种错误。"
+  },
+  "CCSP-OPS-013": {
+    "question": "NIST SP 800-115 为什么建议在扫描之外还要做渗透测试？",
+    "optionA": "展示多个缺陷如何相互作用",
+    "optionB": "发现更多开放端口",
+    "optionC": "取代补丁管理",
+    "optionD": "避免对服务产生任何影响",
+    "explanation": "扫描器逐一查看各个漏洞，渗透测试则显示多个弱点相互关联时的总体风险。"
+  },
+  "CCSP-OPS-014": {
+    "question": "隐蔽测试在 IT 人员不知情的情况下进行，但仍须得到谁的许可？",
+    "optionA": "IT 服务台",
+    "optionB": "高层管理人员",
+    "optionC": "外部审计员",
+    "optionD": "仅测试人员",
+    "explanation": "NIST SP 800-115 指出，隐蔽测试在 IT 人员不知情的情况下进行，但高层管理人员必须完全知情并予以许可。"
+  },
+  "CCSP-OPS-015": {
+    "question": "安全评估人员查看现有日志和防火墙规则。这项工作属于 NIST SP 800-115 中的哪一类？",
+    "optionA": "目标识别技术",
+    "optionB": "漏洞验证技术",
+    "optionC": "审查技术",
+    "optionD": "渗透测试",
+    "explanation": "检查日志和规则集属于被动审查技术。评估人员查看已有的信息，不主动测试系统。"
+  },
+  "CCSP-OPS-016": {
+    "question": "在 NIST SP 800-61 第 3 版中，CSF 2.0 的哪些职能组成事件响应层？",
+    "optionA": "治理、识别、保护",
+    "optionB": "识别、保护、检测",
+    "optionC": "保护、响应、恢复",
+    "optionD": "检测、响应、恢复",
+    "explanation": "检测、响应和恢复构成事件响应层。治理、识别和保护构成准备层。"
+  },
+  "CCSP-OPS-017": {
+    "question": "NIST SP 800-61 第 3 版把经验教训归在哪一项下？",
+    "optionA": "识别职能下的改进",
+    "optionB": "响应职能下的分析",
+    "optionC": "恢复职能下的规划",
+    "optionD": "治理职能下的监督",
+    "explanation": "各项职能总结出的经验教训都汇入识别职能下的改进类别（ID.IM）。"
+  },
+  "CCSP-OPS-018": {
+    "question": "根据 NIST SP 800-61 第 3 版，应在何时分享经验教训？",
+    "optionA": "恢复工作结束后",
+    "optionB": "一经发现就分享",
+    "optionC": "仅在年度评审时",
+    "optionD": "只与监管机构分享",
+    "explanation": "第 3 版指出，许多情况下，一旦发现经验教训就应分享，无需等到恢复工作结束。"
+  },
+  "CCSP-OPS-019": {
+    "question": "第 2 版的准备阶段对应 CSF 2.0 的哪些职能（按第 3 版的映射）？",
+    "optionA": "识别、检测、响应",
+    "optionB": "检测、响应、恢复",
+    "optionC": "治理、识别、保护",
+    "optionD": "保护、检测、响应",
+    "explanation": "第 3 版将准备阶段对应到治理、识别和保护。这些职能为事件响应提供支持，但不属于事件响应本身。"
+  },
+  "CCSP-OPS-020": {
+    "question": "与基本的 syslog 服务器相比，SIEM 增加了哪项功能？",
+    "optionA": "轮换日志文件",
+    "optionB": "集中存储日志",
+    "optionC": "给条目加上时间戳",
+    "optionD": "关联事件",
+    "explanation": "NIST SP 800-92 将 SIEM 描述为能关联多个来源的事件并优先处理重要事件的集中式日志系统。syslog 服务器也能集中存储日志。"
+  },
+  "CCSP-OPS-021": {
+    "question": "日志文件达到设定大小后，关闭该文件并打开新文件，称为什么？",
+    "optionA": "日志轮换",
+    "optionB": "日志聚合",
+    "optionC": "日志保全",
+    "optionD": "日志规范化",
+    "explanation": "日志轮换按计划或文件大小，在一个日志文件写完时将其关闭，使文件大小保持在便于管理的范围内。"
+  },
+  "CCSP-OPS-022": {
+    "question": "根据 HHS 指南，作为业务伙伴的云服务提供商必须向客户报告什么？",
+    "optionA": "被处以罚款的泄露事件",
+    "optionB": "其获悉的安全事件",
+    "optionC": "其场地发生的物理入侵",
+    "optionD": "经 HHS 确认的泄露事件",
+    "explanation": "云服务提供商必须按照业务伙伴协议的规定，向客户报告其知悉的安全事件。"
+  },
+  "CCSP-OPS-023": {
+    "question": "根据 GDPR 第 33 条，处理者获悉数据泄露后必须怎么做？",
+    "optionA": "在 72 小时内通知数据主体",
+    "optionB": "在 72 小时内通知监管机构",
+    "optionC": "及时告知控制者",
+    "optionD": "等待控制者审计",
+    "explanation": "处理者须通知控制者，不得无故拖延。由控制者通知监管机构，在可行的情况下应在 72 小时内完成通知。"
+  },
+  "CCSP-OPS-024": {
+    "question": "根据 NIST SP 800-125，何时应安装虚拟机监控程序的更新？",
+    "optionA": "在年度维护窗口内",
+    "optionB": "所有客户机操作系统更新后",
+    "optionC": "发生入侵后",
+    "optionD": "厂商发布时",
+    "explanation": "NIST SP 800-125 要求在厂商发布虚拟机监控程序的更新时及时安装。"
+  },
+  "CCSP-OPS-025": {
+    "question": "根据 NIST SP 800-190，容器镜像中不应包含哪一项？",
+    "optionA": "SSH 和远程 Shell 工具",
+    "optionB": "非 root 的默认用户",
+    "optionC": "固定的基础镜像版本",
+    "optionD": "镜像来源标签",
+    "explanation": "镜像不应包含 SSH 或其他远程 Shell 工具。以非 root 用户身份运行并固定版本都是良好做法，应在镜像中体现。"
+  },
+  "CCSP-OPS-026": {
+    "question": "根据 NIST SP 800-190，应该如何处理容器的出站流量？",
+    "optionA": "交给宿主机防火墙处理",
+    "optionB": "用容器感知工具加以限制",
+    "optionC": "通过镜像仓库转发",
+    "optionD": "记录日志但不加限制",
+    "explanation": "NIST SP 800-190 建议限制容器的出站流量，并使用具备容器感知能力的运行时防护措施。"
+  },
+  "CCSP-OPS-027": {
+    "question": "团队在开发环境中发现了一些未获批准的容器。应如何处理？",
+    "optionA": "等进入生产环境后再扫描",
+    "optionB": "直接删除，不做扫描",
+    "optionC": "比照已批准的容器，立即扫描",
+    "optionD": "标记为下次审计时检查",
+    "explanation": "对未经许可的容器，尤其是开发环境中的这类容器，应进行与已获批准的容器相同的扫描和配置检查。"
+  },
+  "CCSP-OPS-028": {
+    "question": "NIST SP 800-92 中的日志监控层负责什么？",
+    "optionA": "生成和传输",
+    "optionB": "分析和存储",
+    "optionC": "轮换和处置",
+    "optionD": "审查和报告",
+    "explanation": "日志基础设施分为日志生成层、日志分析与存储层和日志监控层。在监控层，人员通过控制台审查日志并生成报告。主机生成日志，日志服务器分析和存储日志。"
+  },
+  "CCSP-OPS-029": {
+    "question": "根据 NIST SP 800-92，SIEM 可以通过哪些方式收集主机数据？",
+    "optionA": "无代理和基于代理",
+    "optionB": "基于代理和手动导出",
+    "optionC": "捕获数据包和手动导出",
+    "optionD": "无代理和捕获数据包",
+    "explanation": "SIEM 产品既可在不使用代理的情况下收集数据，也可通过安装在主机上的代理来收集。"
+  },
+  "CCSP-OPS-030": {
+    "question": "根据 NIST SP 800-128，哪些非组件对象可以作为配置项？",
+    "optionA": "服务器或路由器",
+    "optionB": "固件或文档",
+    "optionC": "工作站组",
+    "optionD": "整个系统",
+    "explanation": "NIST SP 800-128 列举的非组件对象包括固件和文档。服务器和路由器属于组件，工作站组属于一组组件，整个系统则单独归类。"
+  },
+  "CCSP-OPS-031": {
+    "question": "NIST SP 800-61 第 3 版是否规定必须采用某一种特定的事件响应生命周期？",
+    "optionA": "是，采用 CSF 2.0 的各项职能",
+    "optionB": "是，采用第 2 版的四个阶段",
+    "optionC": "否，任何适合的模型都可以",
+    "optionD": "否，但必须是 NIST 模型",
+    "explanation": "第 3 版指出，组织可以采用最适合自身的生命周期模型。"
+  },
+  "CCSP-OPS-032": {
+    "question": "根据 NIST SP 800-115，要持续发现新披露的缺陷，扫描器需要什么？",
+    "optionA": "源代码访问权",
+    "optionB": "目标的管理员权限",
+    "optionC": "书面测试约定",
+    "optionD": "特征库更新",
+    "explanation": "扫描器将目标与已知漏洞数据库进行匹配，因此需要经常更新特征库。"
+  },
+  "CCSP-LEG-001": {
+    "question": "根据 GDPR 第 4 条，谁决定处理个人数据的目的和方式？",
+    "optionA": "控制者",
+    "optionB": "处理者",
+    "optionC": "数据主体",
+    "optionD": "监管机构",
+    "explanation": "控制者决定为何以及如何处理个人数据。处理者代表控制者行事。"
+  },
+  "CCSP-LEG-002": {
+    "question": "一家 SaaS 公司仅代表客户经手个人数据。根据 GDPR，该公司属于哪种角色？",
+    "optionA": "控制者",
+    "optionB": "处理者",
+    "optionC": "共同控制者",
+    "optionD": "第三方接收方",
+    "explanation": "根据第 4 条第 8 款，代表控制者处理个人数据的机构属于处理者。"
+  },
+  "CCSP-LEG-003": {
+    "question": "在可行的情况下，控制者应在多长时间内将数据泄露事件通知监管机构？",
+    "optionA": "24 小时",
+    "optionB": "48 小时",
+    "optionC": "72 小时",
+    "optionD": "30 天",
+    "explanation": "第 33 条第 1 款要求通知不得无故拖延，在可行的情况下应在获悉泄露后的 72 小时内通知。"
+  },
+  "CCSP-LEG-004": {
+    "question": "根据 GDPR 第 34 条，控制者何时必须将数据泄露事件告知受影响者？",
+    "optionA": "每次发生泄露时",
+    "optionB": "仅在延误超过 72 小时时",
+    "optionC": "仅在适用罚款时",
+    "optionD": "他们面临高风险时",
+    "explanation": "第 34 条第 1 款要求在泄露有可能给数据主体的权利和自由带来高风险时通知数据主体。"
+  },
+  "CCSP-LEG-005": {
+    "question": "GDPR 中的哪种数据传输工具由监管机构批准，用于集团内部的传输？",
+    "optionA": "有约束力的公司规则",
+    "optionB": "充分性决定",
+    "optionC": "标准合同条款",
+    "optionD": "数据处理协议",
+    "explanation": "有约束力的公司规则由主管监管机构根据一致性机制批准，且必须具有法律约束力。"
+  },
+  "CCSP-LEG-006": {
+    "question": "何时可以在无需任何特别授权的情况下将个人数据传往第三国？",
+    "optionA": "完成 DPIA 后",
+    "optionB": "作出充分性决定后",
+    "optionC": "数据已加密时",
+    "optionD": "数据保护官同意时",
+    "explanation": "根据第 45 条，如果欧盟委员会认定目的地能确保充分保护，就可以传输数据。"
+  },
+  "CCSP-LEG-007": {
+    "question": "根据 GDPR 第 35 条，何时必须进行数据保护影响评估？",
+    "optionA": "每次数据泄露后",
+    "optionB": "每年对每个系统进行一次",
+    "optionC": "开展可能造成高风险的处理前",
+    "optionD": "仅在涉及特殊类别数据时",
+    "explanation": "在处理活动有可能给个人权利和自由带来高风险时，必须事先开展数据保护影响评估（DPIA）。"
+  },
+  "CCSP-LEG-008": {
+    "question": "哪项不属于 GDPR 第 5 条第 1 款规定的原则？",
+    "optionA": "存储期限限制",
+    "optionB": "目的限制",
+    "optionC": "数据最小化",
+    "optionD": "数据可携带性",
+    "explanation": "数据可携带性是第 20 条赋予数据主体的权利。第 5 条第 1 款列出的原则包括合法、公平和透明，目的限制，数据最小化，准确性，存储期限限制，以及完整性和机密性。"
+  },
+  "CCSP-LEG-009": {
+    "question": "GDPR 的哪项原则规定可以保留能识别个人身份的数据多长时间？",
+    "optionA": "存储期限限制",
+    "optionB": "数据最小化",
+    "optionC": "准确性",
+    "optionD": "目的限制",
+    "explanation": "存储期限限制要求以可识别个人身份的形式保存数据的时间不得超过所需时长。数据最小化限制收集的数据量。"
+  },
+  "CCSP-LEG-010": {
+    "question": "一家在欧盟没有机构的美国数据控制者监测网上行为。适用 GDPR 第 3 条第 2 款第 b 项时，哪个地点是关键？",
+    "optionA": "当事人的国籍所在国",
+    "optionB": "当事人浏览网页时的所在地",
+    "optionC": "公司存储浏览数据的地点",
+    "optionD": "公司分析相关活动的地点",
+    "explanation": "当事人必须身处欧盟，受监测的行为也必须在欧盟境内发生。国籍和服务器位置都不能决定这一关联是否成立。"
+  },
+  "CCSP-LEG-011": {
+    "question": "哪一项不属于 PIPEDA 的十项公平信息原则？",
+    "optionA": "问责",
+    "optionB": "限制收集",
+    "optionC": "数据本地化",
+    "optionD": "对合规情况提出质疑",
+    "explanation": "十项原则包括问责、限制收集以及对合规情况提出质疑。数据本地化不在其中。"
+  },
+  "CCSP-LEG-012": {
+    "question": "FERPA 保护什么？",
+    "optionA": "健康记录",
+    "optionB": "财务记录",
+    "optionC": "就业记录",
+    "optionD": "教育记录",
+    "explanation": "FERPA 赋予家长和符合条件的学生有关教育记录的权利，包括查阅记录以及在一定程度上控制记录的披露。"
+  },
+  "CCSP-LEG-013": {
+    "question": "受规管实体将 ePHI 存放到云提供商处之前，必须先签订哪项协议？",
+    "optionA": "业务伙伴协议",
+    "optionB": "数据处理协议",
+    "optionC": "标准合同条款",
+    "optionD": "主服务协议",
+    "explanation": "HHS 要求在云服务提供商创建、接收、保管或传输 ePHI 之前，先与其签订业务伙伴协议。"
+  },
+  "CCSP-LEG-014": {
+    "question": "FERC 批准的 CIP 网络安全可靠性标准是由哪个机构制定的？",
+    "optionA": "NIST",
+    "optionB": "NERC",
+    "optionC": "ISO",
+    "optionD": "PCI SSC",
+    "explanation": "NERC 获认证为电力可靠性组织，负责制定 CIP 标准。FERC 以第 706 号令批准了这些标准。"
+  },
+  "CCSP-LEG-015": {
+    "question": "ISO/IEC 27018 涵盖什么？",
+    "optionA": "提供商和客户适用的云控制措施",
+    "optionB": "供应商关系安全",
+    "optionC": "充当处理者的公有云中的个人身份信息",
+    "optionD": "数字证据的处理",
+    "explanation": "ISO/IEC 27018 是针对充当个人身份信息（PII）处理者的公有云制定的 PII 保护实践准则。面向提供商和客户双方的控制措施由 ISO/IEC 27017 涵盖。"
+  },
+  "CCSP-LEG-016": {
+    "question": "哪项标准在 ISO/IEC 27002 的基础上，为提供商和客户增加了云环境特有的控制措施？",
+    "optionA": "ISO/IEC 27018",
+    "optionB": "ISO/IEC 27036",
+    "optionC": "ISO/IEC 27050",
+    "optionD": "ISO/IEC 27017",
+    "explanation": "ISO/IEC 27017 以 ISO/IEC 27002 为基础，增加了云环境实施指南和新的云控制措施。"
+  },
+  "CCSP-LEG-017": {
+    "question": "哪个 ISO/IEC 标准系列涵盖对已存储信息的电子证据开示？",
+    "optionA": "ISO/IEC 27050",
+    "optionB": "ISO/IEC 27037",
+    "optionC": "ISO/IEC 27001",
+    "optionD": "ISO/IEC 20000",
+    "explanation": "ISO/IEC 27050 涵盖电子存储信息的电子证据开示过程，从定位、保全到提交信息。"
+  },
+  "CCSP-LEG-018": {
+    "question": "哪个 ISO/IEC 系列涉及供应商关系中的网络安全？",
+    "optionA": "ISO/IEC 27002",
+    "optionB": "ISO/IEC 27036",
+    "optionC": "ISO/IEC 27035",
+    "optionD": "ISO/IEC 27701",
+    "explanation": "ISO/IEC 27036 从采购方和供应商双方的角度，指导如何在与供应商往来时保护信息。"
+  },
+  "CCSP-LEG-019": {
+    "question": "哪种 SOC 报告涵盖与用户实体财务报告有关的控制措施？",
+    "optionA": "SOC 2",
+    "optionB": "SOC 3",
+    "optionC": "SOC 1",
+    "optionD": "SOC 2 第 2 类",
+    "explanation": "SOC 1 涉及与用户实体财务报告内部控制相关的控制措施。SOC 2 和 SOC 3 涵盖信任服务类别。"
+  },
+  "CCSP-LEG-020": {
+    "question": "SOC 2 第 2 类报告比第 1 类报告增加了什么？",
+    "optionA": "特定日期的控制设计情况",
+    "optionB": "可供公众使用的分发方式",
+    "optionC": "更简短的系统说明",
+    "optionD": "一段时间内的运行有效性",
+    "explanation": "第 1 类评估某一日期的控制设计。第 2 类还对一段时间内的运行有效性发表意见，并列出审计员开展的测试及结果。"
+  },
+  "CCSP-LEG-021": {
+    "question": "哪种 SOC 报告供公众使用，且不列出测试或测试结果？",
+    "optionA": "SOC 3",
+    "optionB": "SOC 1 第 1 类",
+    "optionC": "SOC 2 第 1 类",
+    "optionD": "SOC 2 第 2 类",
+    "explanation": "SOC 3 涵盖信任服务类别，描述较简略，分发不受限制。"
+  },
+  "CCSP-LEG-022": {
+    "question": "NIST SP 800-144 专门指出，云提供商的归档流程会带来哪种电子证据开示风险？",
+    "optionA": "归档索引延迟",
+    "optionB": "原始元数据丢失",
+    "optionC": "搜索结果中出现重复副本",
+    "optionD": "留存计划不一致",
+    "explanation": "提供商归档时可能丢失原始元数据，进而损害证据的可信度，并可能构成证据毁损。"
+  },
+  "CCSP-LEG-023": {
+    "question": "根据 NIST SP 800-144，如果提供商不愿配合，客户可以如何验证其控制措施？",
+    "optionA": "依赖提供商的自我声明",
+    "optionB": "由客户进行渗透测试",
+    "optionC": "按合同约定开展第三方审计",
+    "optionD": "审查 SLA 中的正常运行时间",
+    "explanation": "如果提供商不愿分享安全细节，可以在合同中约定客户有权通过第三方审计控制措施。"
+  },
+  "CCSP-LEG-024": {
+    "question": "提供商向境外传输个人数据。NIST SP 800-144 明确指出，评估这项传输时要考虑哪些司法管辖区？",
+    "optionA": "客户总部所在地和提供商总部所在地",
+    "optionB": "数据收集地和合同签署地",
+    "optionC": "提供商注册地和数据传输目的地",
+    "optionD": "数据收集地和数据传输目的地",
+    "explanation": "应核查收集地的司法管辖区是否允许这项传输，其规则是否继续适用，以及目的地法律会带来哪些风险。"
+  }
+}

@@ -46,7 +46,7 @@ export const metadata: Metadata = {
 const faqs = [
   {
     q: "What is on the CPA BAR section?",
-    a: "Business Analysis and Reporting (BAR) is one of the three Discipline sections of the Uniform CPA Examination, and you take one Discipline section along with the three Core sections. The AICPA's 2026 blueprint splits BAR into three content areas: business analysis (40 to 50%), technical accounting and reporting (35 to 45%) and state and local governments (10 to 20%). The AICPA's summary of 2027 changes revises the wording of one state and local government task and does not change what is tested.",
+    a: "Business Analysis and Reporting (BAR) is one of the three Discipline sections of the Uniform CPA Examination, and you take one Discipline section along with the three Core sections. The AICPA's 2026 blueprint splits BAR into three content areas: business analysis (40 to 50%), technical accounting and reporting (35 to 45%) and state and local governments (10 to 20%). From January 1, 2027, the state and local government task on other postemployment benefits explicitly covers plans with and without a trust.",
   },
   {
     q: "How many questions are on BAR and what score do I need?",

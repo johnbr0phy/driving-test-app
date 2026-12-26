@@ -1,0 +1,50 @@
+{
+  "landingPath": "/zh/moni-kaoshi/vic-learner-permit",
+  "name": "维多利亚州学车许可证模拟考试",
+  "shortName": "维州 L 牌",
+  "examLabel": "维州学车许可证考试",
+  "fullName": "维多利亚州学车许可证知识考试（VicRoads）",
+  "trainingSets": {
+    "1": {
+      "name": "学员规则、酒精与疲劳",
+      "weightLabel": "每套 50 题中占 11 题"
+    },
+    "2": {
+      "name": "安全驾驶与限速",
+      "weightLabel": "每套 50 题中占 11 题"
+    },
+    "3": {
+      "name": "标志、让路与交叉路口",
+      "weightLabel": "每套 50 题中占 15 题"
+    },
+    "4": {
+      "name": "转弯、高速公路与共享道路",
+      "weightLabel": "每套 50 题中占 13 题"
+    }
+  },
+  "categoryLabels": {
+    "auvicLicence": "驾照与学员规则",
+    "auvicAlcohol": "酒精、药物与疲劳",
+    "auvicSafe": "安全驾驶与危险识别",
+    "auvicSpeed": "限速",
+    "auvicSigns": "标志、标线与停车",
+    "auvicGiveWay": "让路与交叉路口",
+    "auvicTurning": "转弯、超车与高速公路",
+    "auvicSharing": "与其他道路使用者共享道路"
+  },
+  "copy": {
+    "guestPrompt": "以保存学车许可证备考进度并追踪错题",
+    "trainingHeading": "分主题练习",
+    "trainingSub": "从 4 组主题中任选一组开始练习。答错的题会再次出现，直到你掌握为止。",
+    "testsHeading": "模拟考试 · 每套 50 道维州道路规则题",
+    "heroSubs": [
+      "根据《Road to Solo Driving》驾驶手册编写，共 4 组主题练习和 4 套模拟试卷，每套 50 题。",
+      "逐一掌握各个主题，再做模拟试卷。",
+      "继续练习吧。每个主题都会在模拟考试中出现。",
+      "复习错题，再重做未通过的模拟试卷。",
+      "全部完成！可以预约学车许可证考试了。"
+    ],
+    "sourceLine": "练习题依据 VicRoads《Road to Solo Driving》驾驶手册编写。现场知识考试共 32 题，答对 25 题（78%）即可通过。"
+  },
+  "locale": "zh-Hans"
+}

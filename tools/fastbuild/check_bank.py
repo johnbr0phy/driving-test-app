@@ -1,12 +1,13 @@
 """Every bank check in one command, quiet on success. Usage:
 
-    python3 -I tools/fastbuild/check_bank.py <dir> [--category <key>] [--require-facts]
+    python3 -I tools/fastbuild/check_bank.py <dir> [--category <key>] [--require-facts] [--new]
 
 <dir> holds spec.json. Runs the build, then the validator with the spec's pools (it includes
 answer patterns, option reuse and option references), length rank, stem length and the
 sources check. Prints one line per passing check and the failing output only, so a builder's
 fix loop costs little context. With --category it builds and checks just that category's
 file (the validator in --rows mode), for the write-then-check loop per category.
+Use --new on the full build to check the current editions in its own sources.md.
 Exit 0 only when everything passes.
 
 A native-language bank (spec "language": "de", "fr", ...) is checked in its language: the
@@ -175,7 +176,8 @@ if ok:
     ok &= run("stem length", py + ["tools/check_stem_length.py", bank])
     if LANG == "en":  # the report compares against the site's English vocabulary
         run("plain language (warning)", py + ["tools/check_plain_language.py", bank])
-    ok &= run("sources", py + ["tools/check_sources.py", spec["id"]])
+    source_args = ["--file", os.path.join(d, "sources.md"), "--new"] if "--new" in args else [spec["id"]]
+    ok &= run("sources", py + ["tools/check_sources.py", *source_args])
     if "--require-facts" in args:
         ok &= run("facts", py + ["tools/fastbuild/check_facts.py", d, "--used"])
     ok &= spread_check(bank)

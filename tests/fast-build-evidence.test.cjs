@@ -24,7 +24,7 @@ async function scenario({ absent, partial, objections = 0, checks = [], fixed = 
       const ok = { id: "demo", status: "ok", reason: "" };
       if (step === "duplicate-check") return { buildable: ids, dropped: [] };
       if (step === "fact-gate") return { cut: [], short: [] };
-      if (step === "research") return { ...ok, notes: added };
+      if (step === "research" || step === "source-refresh") return { ...ok, notes: added };
       if (step === "packets" || step === "write") return { ...ok, notes: "data/demo-questions.json" };
       if (step === "sample-check") return { ...clean, ...samples.shift() };
       if (step === "read-check") return { ...clean, ...checks.shift() };
@@ -159,6 +159,22 @@ test("a resumed exam gates only its new facts, keeps its questions and skips no 
     assert.equal(r.ready.length, 1);
     assert.deepEqual(reads(r.calls), reads(fresh.calls));
   }
+});
+
+test("new, resumed and prebuilt exams must check current sources before reuse", async () => {
+  const resume = { ids: ["demo"], resume: ["demo"], factsReady: ["demo"] };
+  for (const [args, step] of [[{ ids: ["demo"] }, "research"], [resume, "source-refresh"], [{}, "packets"]]) {
+    const result = await scenario(args);
+    assert.match(result.prompts[step][0], /check_sources\.py demo --new/);
+    assert.match(result.prompts[step][0], /source-review/);
+    assert.match(result.prompts["evidence-read"][0], /effective dates/);
+    const blocked = await scenario({ ...args, absent: step });
+    assert.equal(blocked.failed.length, 1);
+    assert.ok(!blocked.calls.includes("write"));
+    assert.ok(!blocked.calls.includes("integrate"));
+  }
+  const changed = await scenario({ ...resume, added: "F027" });
+  assert.match(changed.prompts["fact-gate"][0], /F027/);
 });
 
 test("two scouts look for giveaways in every options-only round, the pass comes from the scored read", async () => {

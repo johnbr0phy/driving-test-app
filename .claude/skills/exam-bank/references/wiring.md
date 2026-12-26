@@ -198,6 +198,8 @@ A native exam is a normal v1 exam whose base bank and base copy are in its own l
 - `EXAM_FACTS[<id>]` stays English (the English landing and llms.txt read it).
 
 ## 10b. Question quality hooks
+- For new exams check the [source review](../../../../docs/current-exam-sources.md) against the
+  final bank and landing. Run `python3 -I tools/check_sources.py <examId> --new`.
 - `sources.md` lists the official sources first: the source watch (`/api/cron/source-watch`)
   reads the first three https URLs of every `tools/**/sources.md` each week. Then run
   `python3 -I tools/build_exam_sources.py` so `lib/examSources.json` includes the exam (CI fails

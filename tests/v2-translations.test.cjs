@@ -78,8 +78,8 @@ test("French overlays preserve redactions and grading and cannot inherit Spanish
 
 for (const [language, exams] of [
   ["zh", ["az900", "sc900", "aws"]],
-  ["ar", ["az900", "sc900", "ai901"]],
-]) test(`${language} Fundamentals practice retains progress, grading and access when returning to English`, async () => {
+  ["ar", ["az900", "pmiacp", "awsaif", "aws", "pmp", "capm", "pl900", "dp900", "sc900", "ai901"]],
+]) test(`${language} practice retains progress, grading and access when returning to English`, async () => {
   const { createSession, scoreSession } = require("../lib/v2/session.ts");
   const { drillQuestions } = require("../lib/v2/training.ts");
   const index = bank => new Map(bank.questions.map(q => [q.id, q]));
@@ -103,7 +103,10 @@ for (const [language, exams] of [
         assert.equal(stage.remaining, exam.sections[0].modules[0].timeLimit);
         assert.equal(stage.questionIds.length, exam.sections[0].modules[0].questionCount);
         const questions = index(bank);
-        for (const key of stage.questionIds) stage.answers[key] = questions.get(key).correct;
+        for (const key of stage.questionIds) {
+          const question = questions.get(key);
+          stage.answers[key] = question.format === "numeric" ? question.numeric.answers[0] : question.correct;
+        }
         const saved = JSON.parse(JSON.stringify(session));
         const result = scoreSession(localized, session, questions);
         assert.equal(result.composite, 100);

@@ -117,6 +117,22 @@ for (const [language, exams] of [
   }
 });
 
+test("German PMP serves each case study only with its accessible module", async () => {
+  const exam = getExamV2("pmp");
+  const guest = await getV2BankForAccess(exam, false, "de");
+  const full = await getV2BankForAccess(exam, true, "de");
+  const english = await getV2BankForAccess(exam, true);
+  assert.deepEqual(Object.keys(guest.stimuli), ["PMP-CS1"]);
+  assert.deepEqual(Object.keys(full.stimuli).sort(), ["PMP-CS1", "PMP-CS2"]);
+  assert.deepEqual(guest.stimuli["PMP-CS1"], full.stimuli["PMP-CS1"]);
+  for (const [id, stimulus] of Object.entries(full.stimuli)) {
+    assert.notEqual(stimulus.title, english.stimuli[id].title);
+    assert.notEqual(stimulus.text, english.stimuli[id].text);
+    assert.equal(full.questions.filter(q => q.stimulusId === id).length, 5);
+    assert.equal(guest.questions.filter(q => q.stimulusId === id).length, id === "PMP-CS1" ? 5 : 0);
+  }
+});
+
 test("Arabic V2 controls cover all screen groups without replacing the English labels", () => {
   const { v2Ui } = require("../lib/v2/ui/registry.ts");
   const { AR } = require("../lib/v2/ui/ar.ts");

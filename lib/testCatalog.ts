@@ -7,6 +7,7 @@ import { japaneseV2Path } from "./v2/japaneseLandings";
 import { arabicV2Path } from "./v2/arabicLandings";
 import { frenchV2Path } from "./v2/frenchLandings";
 import { chineseV2Path } from "./v2/chineseLandings";
+import { germanV2Path } from "./v2/germanLandings";
 import { spanishV2Path } from "./v2/spanishLandings";
 import { lockedTestIds } from "./examLocks";
 import { BANK_SIZES } from "./v2/bankSizes";
@@ -937,6 +938,8 @@ export function landingIn(test: TestCatalogEntry, lang: string): string {
   if (chinese) return chinese;
   const japanese = lang === "ja" && japaneseV2Path(test.id);
   if (japanese) return japanese;
+  const german = lang === "de" && germanV2Path(test.id);
+  if (german) return german;
   if (lang === "es" && hasSpanishV2(test.id)) return spanishV2Path(getExamV2(test.id)) ?? test.href;
   return getExamById(test.id)?.translations?.[lang as TestLanguage]?.landingPath ?? test.href;
 }

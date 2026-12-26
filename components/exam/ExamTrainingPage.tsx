@@ -425,6 +425,7 @@ function ExamTrainingContent({ exam: source }: { exam: ExamConfig }) {
           <SharePromptStep onShared={sharePrompt.shared} onSkip={handleSkipShare} />
         ) : currentQuestion ? (
           <TrainingCard
+            testLanguage={lang}
             key={currentQuestion.questionId}
             question={currentQuestion}
             selectedAnswer={selectedAnswer}

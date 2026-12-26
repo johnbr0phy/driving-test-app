@@ -1,5 +1,7 @@
 "use client";
 
+import germanSigns from "@/lib/danishSigns.de.json";
+import type { TestLanguage } from "@/i18n";
 import { useState } from "react";
 import Image from "next/image";
 import { RADIOLOGY_IMAGES } from "@/lib/radiologyImages";
@@ -7,10 +9,11 @@ import { RadiologyFigure } from "@/components/RadiologyFigure";
 import { getSignIdForQuestion, isFishPicture, signImagePath, SIGN_CREDITS, SIGN_DESCRIPTIONS } from "@/lib/signImages";
 
 interface QuestionImageProps {
+  testLanguage?: TestLanguage;
   questionId: string;
 }
 
-export function QuestionImage({ questionId }: QuestionImageProps) {
+export function QuestionImage({ questionId, testLanguage }: QuestionImageProps) {
   const [failedImage, setFailedImage] = useState<string>();
   const scan = RADIOLOGY_IMAGES[questionId];
   if (scan) return <RadiologyFigure key={questionId} image={scan} />;
@@ -69,6 +72,8 @@ export function QuestionImage({ questionId }: QuestionImageProps) {
     );
   }
 
+  const descriptions: Record<string, string> = germanSigns;
+  const german = testLanguage === "de" && questionId.startsWith("DKTEO-") ? descriptions[signId] : undefined;
   return (
     <div
       className="relative w-24 h-24 md:w-32 md:h-32 rounded-lg overflow-hidden border border-gray-200 dark:border-gray-800 shrink-0"
@@ -78,8 +83,8 @@ export function QuestionImage({ questionId }: QuestionImageProps) {
     >
       <Image
         src={signImagePath(signId)}
-        lang="en"
-        alt={SIGN_DESCRIPTIONS[signId] ?? "Road sign shown with the question."}
+        lang={german ? "de" : "en"}
+        alt={german ?? SIGN_DESCRIPTIONS[signId] ?? "Road sign shown with the question."}
         fill
         sizes="128px"
         className="object-contain p-2 drop-shadow-[0_2px_6px_rgba(0,0,0,0.25)]"

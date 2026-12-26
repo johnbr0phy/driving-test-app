@@ -10,6 +10,7 @@ import { isJapaneseV2Landing } from "@/lib/v2/japaneseLandings";
 import { isArabicV2Landing } from "./v2/arabicLandings";
 import { isFrenchV2Landing } from "@/lib/v2/frenchLandings";
 import { isChineseV2Landing } from "@/lib/v2/chineseLandings";
+import { isGermanV2Landing } from "@/lib/v2/germanLandings";
 import { installedSpanishV2Path, spanishV2Exam } from "@/lib/v2/spanishLandings";
 import { getExamV2ByPath } from "@/lib/v2/registry";
 import { isKoreanV2Landing } from "@/lib/v2/koreanLandings";
@@ -69,6 +70,7 @@ export function pageLanguage(pathname: string | null | undefined, preferred: Lan
   if (pathname.startsWith("/ko/moui-gosa/") && isKoreanV2Landing(pathname)) return "ko";
   if (pathname.startsWith("/zh/moni-kaoshi/") && isChineseV2Landing(pathname)) return "zh";
   if (pathname.startsWith("/jp/") && isJapaneseV2Landing(pathname)) return "ja";
+  if (pathname.startsWith("/de/") && isGermanV2Landing(pathname)) return "de";
   if (pathname.startsWith("/ar/") && isArabicV2Landing(pathname)) return "ar";
   if (pathname.startsWith("/fr/examen-blanc/") && isFrenchV2Landing(pathname)) return "fr";
   if (pathname.startsWith("/es/practica/") && spanishV2Exam(pathname)) return "es";

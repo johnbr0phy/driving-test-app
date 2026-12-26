@@ -1,0 +1,1602 @@
+{
+  "CCSP-CON-001": {
+    "question": "Welches NIST-Cloudmerkmal ermöglicht Kunden, Serverzeit ohne Kontakt zum Personal des Anbieters zu beziehen?",
+    "optionA": "Selbstbedienung bei Bedarf",
+    "optionB": "Breiter Netzwerkzugang",
+    "optionC": "Schnelle Elastizität",
+    "optionD": "Automatisierte Dienstorchestrierung",
+    "explanation": "NIST SP 800-145 definiert Selbstbedienung bei Bedarf als automatische Ressourcenbereitstellung ohne direkten Kontakt zum Personal des Anbieters. Breiter Netzwerkzugang betrifft die Erreichbarkeit über viele Clienttypen."
+  },
+  "CCSP-CON-002": {
+    "question": "Was ermöglicht das NIST-Merkmal der schnellen Elastizität dem Kunden?",
+    "optionA": "Nur die gemessene Nutzung bezahlen",
+    "optionB": "Schnell horizontal erweitern und reduzieren",
+    "optionC": "Dienste von jedem Gerät aus erreichen",
+    "optionD": "Das genaue Rack im Rechenzentrum auswählen",
+    "explanation": "Schnelle Elastizität erlaubt, Kapazität bedarfsgerecht rasch und teils automatisch hinzuzufügen oder freizugeben. Nutzungsabhängige Abrechnung gehört zum gemessenen Dienst."
+  },
+  "CCSP-CON-003": {
+    "question": "Welches Merkmal nach NIST SP 800-145 bezeichnet die Versorgung vieler Kunden aus gemeinsam genutzten, dynamisch zugewiesenen Ressourcen?",
+    "optionA": "Gemessener Dienst",
+    "optionB": "Hybridmodell",
+    "optionC": "Ressourcenpooling",
+    "optionD": "Netzwerkzugang",
+    "explanation": "Ressourcenpooling versorgt mehrere Kunden in einem Mehrmandantenmodell aus einem gemeinsamen Pool. Ressourcen werden nach Bedarf zugewiesen. Kunden kennen meist den genauen physischen Standort nicht."
+  },
+  "CCSP-CON-004": {
+    "question": "In welchem NIST-Dienstmodell verwaltet der Kunde das Gastbetriebssystem?",
+    "optionA": "Platform as a Service",
+    "optionB": "Software as a Service (SaaS)",
+    "optionC": "Function as a Service (FaaS)",
+    "optionD": "Infrastructure as a Service",
+    "explanation": "Bei IaaS kontrolliert der Kunde Betriebssysteme, Speicher und bereitgestellte Anwendungen. Bei PaaS und SaaS verwalten Kunden das Betriebssystem nicht."
+  },
+  "CCSP-CON-005": {
+    "question": "Was kontrolliert ein PaaS-Kunde laut NIST SP 800-145 normalerweise?",
+    "optionA": "Bereitgestellte Anwendungen",
+    "optionB": "Images des Hostbetriebssystems",
+    "optionC": "Netzwerkgeräte",
+    "optionD": "Speicherarrays",
+    "explanation": "PaaS-Kunden kontrollieren ihre bereitgestellten Anwendungen und eventuell Einstellungen der Hostingumgebung. Netzwerk, Server, Betriebssystem und Speicher verbleiben beim Anbieter."
+  },
+  "CCSP-CON-006": {
+    "question": "Was können SaaS-Kunden laut NIST SP 800-145 üblicherweise ändern?",
+    "optionA": "Versionen der Laufzeitbibliotheken der App",
+    "optionB": "Benutzerspezifische App-Einstellungen",
+    "optionC": "Betriebssystempatches des App-Servers",
+    "optionD": "Firewallregeln des App-Netzwerks",
+    "explanation": "SaaS-Kunden verwalten weder Infrastruktur noch einzelne Anwendungsfunktionen, abgesehen von begrenzten benutzerspezifischen Einstellungen. Hostfirewalls fallen bei IaaS in den Kontrollbereich des Kunden."
+  },
+  "CCSP-CON-007": {
+    "question": "Welches NIST-Bereitstellungsmodell richtet sich an Organisationen mit gemeinsamen Sicherheits- oder Complianceanforderungen?",
+    "optionA": "Hybrid Cloud",
+    "optionB": "Private Cloud",
+    "optionC": "Community Cloud",
+    "optionD": "Multi-Cloud-Verbund",
+    "explanation": "Eine Community Cloud dient einer bestimmten Gruppe von Organisationen mit gemeinsamen Anliegen wie Auftrag, Sicherheitsanforderungen, Richtlinien oder Compliance."
+  },
+  "CCSP-CON-008": {
+    "question": "Was ermöglicht in einer Hybrid Cloud nach NIST das Zusammenspiel der getrennten Clouds?",
+    "optionA": "Eine verschmolzene Einheit",
+    "optionB": "Ein gemeinsamer Hypervisor",
+    "optionC": "Gemeinsame Räumlichkeiten",
+    "optionD": "Technik für Portabilität",
+    "explanation": "Eine Hybrid Cloud verbindet mindestens zwei eigenständige Clouds. Sie bleiben getrennte Einheiten, sind aber durch Technik verbunden, die Daten- und Anwendungsportabilität ermöglicht, etwa Cloud Bursting."
+  },
+  "CCSP-CON-009": {
+    "question": "Wer stellt in der NIST-Referenzarchitektur die Verbindung und den Transport zwischen Anbietern und Kunden bereit?",
+    "optionA": "Cloud Carrier",
+    "optionB": "Cloud Service Broker",
+    "optionC": "Cloud Service Auditor",
+    "optionD": "Cloud-Partner",
+    "explanation": "NIST SP 500-292 bezeichnet den Cloud Carrier als Vermittler, der Clouddienste über Netzwerk- und Telekommunikationszugänge bereitstellt."
+  },
+  "CCSP-CON-010": {
+    "question": "Welche Brokerleistung kombiniert mehrere Clouddienste zu einem oder mehreren neuen Diensten?",
+    "optionA": "Dienstarbitrage",
+    "optionB": "Dienstaggregation",
+    "optionC": "Dienstvermittlung",
+    "optionD": "Dienstverbund",
+    "explanation": "Aggregation kombiniert mehrere Dienste zu neuen Diensten und verwaltet die Datenintegration zwischen Anbietern. Vermittlung erweitert einen einzelnen bestehenden Dienst."
+  },
+  "CCSP-CON-011": {
+    "question": "Ein Broker wählt bei jeder Anfrage einen anderen Anbieter aus einer flexiblen Auswahl von Diensten. Was ist das?",
+    "optionA": "Datenverteilung",
+    "optionB": "Cloud Bursting",
+    "optionC": "Dienstarbitrage",
+    "optionD": "Dienstvermittlung",
+    "explanation": "Arbitrage ähnelt der Aggregation, aber die Teildienste stehen nicht fest. Der Broker kann unter verschiedenen Anbietern etwa die am besten bewertete Auskunftei wählen."
+  },
+  "CCSP-CON-012": {
+    "question": "Welcher NIST-Cloudakteur bewertet Dienste, Betrieb, Leistung und Sicherheit unabhängig?",
+    "optionA": "Cloud Service Broker",
+    "optionB": "Cloud Carrier",
+    "optionC": "Cloud-Regulierungsbehörde",
+    "optionD": "Cloud Auditor",
+    "explanation": "NIST SP 500-292 definiert den Cloud Auditor als die Stelle, die Clouddienste, Betrieb, Leistung und Sicherheit unabhängig anhand von Standards und Richtlinien bewertet."
+  },
+  "CCSP-CON-013": {
+    "question": "Welche Technologie nennt der CCSP-Prüfungsplan NICHT als Cloud-Grundbaustein?",
+    "optionA": "Blockchain",
+    "optionB": "Orchestrierung",
+    "optionC": "Virtualisierung",
+    "optionD": "Datenbanken",
+    "explanation": "Der Plan nennt Virtualisierung, Speicher, Netzwerke, Datenbanken und Orchestrierung als Grundbausteine. Blockchain erscheint unter den Auswirkungen verwandter Technologien."
+  },
+  "CCSP-CON-014": {
+    "question": "Wie bezeichnet NIST SP 800-125 einen Hypervisor, der direkt auf der Hardware ohne Hostbetriebssystem läuft?",
+    "optionA": "Gehostet",
+    "optionB": "Bare Metal",
+    "optionC": "Paravirtuell",
+    "optionD": "Verschachtelt",
+    "explanation": "Bei nativer oder Bare-Metal-Virtualisierung läuft der Hypervisor direkt auf der Hardware. Das ist auf Servern am verbreitetsten. Gehostete Virtualisierung setzt auf einem Hostbetriebssystem auf."
+  },
+  "CCSP-CON-015": {
+    "question": "Ein Hypervisor ist kompromittiert. Welche Gastsysteme sind nach NIST SP 800-125 unmittelbar stark gefährdet?",
+    "optionA": "Gäste mit gemeinsamem virtuellem Datenträger",
+    "optionB": "Gäste am selben virtuellen Switch",
+    "optionC": "Alle Gäste dieses Hypervisors",
+    "optionD": "Alle Gäste im Verwaltungscluster",
+    "explanation": "Der Hypervisor kontrolliert jedes von ihm gehostete Gastbetriebssystem. Ein Einbruch kann alle Gäste auf diesem Host betreffen, selbst bei getrennten virtuellen Datenträgern und Netzwerken."
+  },
+  "CCSP-CON-016": {
+    "question": "Gehostete Hypervisoren haben selten eigene Zugriffskontrollen. Wer kann sie dann ausführen?",
+    "optionA": "Jeder mit einem Hypervisortoken",
+    "optionB": "Jeder mit einem Konto auf einer Gast-VM",
+    "optionC": "Jeder mit Root-Rechten beim Anbieter",
+    "optionD": "Jeder, der sich am Host anmelden kann",
+    "explanation": "Laut NIST SP 800-125 kann jeder mit Anmeldemöglichkeit am Hostbetriebssystem einen gehosteten Hypervisor ausführen. Deshalb ist die Zugriffskontrolle am Host wichtig."
+  },
+  "CCSP-CON-017": {
+    "question": "Warum sind Container laut NIST SP 800-190 weniger stark isoliert als virtuelle Maschinen?",
+    "optionA": "Sie teilen den Hostkernel",
+    "optionB": "Sie können keine Datenträgerverschlüsselung nutzen",
+    "optionC": "Sie laufen immer mit Root-Rechten",
+    "optionD": "Sie haben keine Netzwerkschnittstellen",
+    "explanation": "Container auf einem Host teilen sich einen Kernel. Ihre Isolation ist daher schwächer als bei VMs mit jeweils eigenem Betriebssystem."
+  },
+  "CCSP-CON-018": {
+    "question": "Welche Technik nennt NIST SP 800-88 Rev. 2 als mögliche Methode der Kategorie Purge für logischen Cloudspeicher?",
+    "optionA": "Alle Objektversionen löschen",
+    "optionB": "Kryptografisches Löschen",
+    "optionC": "Virtuellen Datenträger neu formatieren",
+    "optionD": "Speicherkonto entfernen",
+    "explanation": "Kryptografisches Löschen kann bei logischem Speicher die einzige praktikable Purge-Methode sein. Kunden haben meist keinen direkten Zugriff auf die physischen Medien."
+  },
+  "CCSP-CON-019": {
+    "question": "Wann solltest du laut NIST SP 800-88 Rev. 2 NICHT auf kryptografisches Löschen vertrauen?",
+    "optionA": "Bei AES-Schlüsseln mit 256 Bit",
+    "optionB": "Beim Einsatz eines FIPS 140-3-Moduls",
+    "optionC": "Wenn Daten einmal im Klartext gespeichert waren",
+    "optionD": "Bei Flash-Speichermedien",
+    "explanation": "Für kryptografisches Löschen dürfen vertrauliche Daten seit der letzten Bereinigung nie im Klartext auf dem Medium gespeichert worden sein. Starke Schlüssel und validierte Module sind Voraussetzungen und kein Grund für Misstrauen."
+  },
+  "CCSP-CON-020": {
+    "question": "Welche Phase folgt im Datensicherheitslebenszyklus direkt auf das Erstellen?",
+    "optionA": "Nutzen",
+    "optionB": "Teilen",
+    "optionC": "Archivieren",
+    "optionD": "Speichern",
+    "explanation": "Die Reihenfolge lautet Erstellen, Speichern, Nutzen, Teilen, Archivieren und Vernichten. Daten werden üblicherweise direkt nach der Erstellung in einem Speicher abgelegt."
+  },
+  "CCSP-CON-021": {
+    "question": "Welche Ebene können laut NIST SP 500-292 weder SaaS- noch PaaS-Kunden kontrollieren?",
+    "optionA": "Betriebssystemebene",
+    "optionB": "Middlewareebene",
+    "optionC": "Anwendungsebene",
+    "optionD": "Benutzereinstellungen der App",
+    "explanation": "Nur IaaS-Kunden kontrollieren die Betriebssystemebene in Form der Gastbetriebssysteme. PaaS-Kunden kontrollieren ihre Anwendungen und nutzen die Middleware. SaaS-Kunden können einige Benutzereinstellungen der Anwendung ändern."
+  },
+  "CCSP-CON-022": {
+    "question": "Ein Prozess hat eine maximal tolerierbare Ausfallzeit (MTD) von 8 Stunden und braucht nach der Wiederherstellung Zeit zur Nachbearbeitung. Wie lang muss seine RTO sein?",
+    "optionA": "Genau 8 Stunden",
+    "optionB": "Kürzer als 8 Stunden",
+    "optionC": "Länger als 8 Stunden",
+    "optionD": "Gleich dem RPO-Wert",
+    "explanation": "Laut NIST SP 800-34 muss die RTO gewährleisten, dass die MTD nicht überschritten wird. Auch die Nachbearbeitung muss daher in die MTD passen. Der RPO misst Datenverlust statt Ausfallzeit."
+  },
+  "CCSP-CON-023": {
+    "question": "Welches Produktbewertungsverfahren prüft einen Evaluierungsgegenstand (TOE) anhand seiner Sicherheitsvorgaben (Security Target)?",
+    "optionA": "Validierung nach FIPS 140-3",
+    "optionB": "SOC 2-Bericht Typ 2",
+    "optionC": "Common Criteria",
+    "optionD": "ISO/IEC 27017",
+    "explanation": "Common Criteria (ISO/IEC 15408) bewertet den TOE anhand seines Security Target. Der CCSP-Prüfungsplan nennt CC und FIPS 140 als Produktzertifizierungen."
+  },
+  "CCSP-CON-024": {
+    "question": "Wofür legt FIPS 140-3 Sicherheitsanforderungen fest?",
+    "optionA": "Entwürfe von Cloudrechenzentren",
+    "optionB": "Webanwendungen",
+    "optionC": "Identitätsanbieter",
+    "optionD": "Kryptografische Module",
+    "explanation": "FIPS 140-3 gilt für Hardware-, Software- oder Firmwaremodule, die Kryptografie implementieren. Der Standard ersetzte FIPS 140-2."
+  },
+  "CCSP-CON-025": {
+    "question": "Wie viele Sicherheitsstufen definiert FIPS 140-3?",
+    "optionA": "Vier",
+    "optionB": "Drei",
+    "optionC": "Fünf",
+    "optionD": "Sieben",
+    "explanation": "FIPS 140-3 definiert vier aufsteigende qualitative Sicherheitsstufen. Bei den Common Criteria gibt es sieben EAL-Stufen."
+  },
+  "CCSP-CON-026": {
+    "question": "Welche Vertrauenswürdigkeitsstufe der Common Criteria steht für einen formal verifizierten Entwurf und ein getestetes Produkt?",
+    "optionA": "EAL4",
+    "optionB": "EAL7",
+    "optionC": "EAL5",
+    "optionD": "EAL1",
+    "explanation": "EAL7 steht für formal verifizierten Entwurf und Prüfung. EAL4 bedeutet methodisch entworfen, getestet und überprüft, EAL1 funktional getestet."
+  },
+  "CCSP-CON-027": {
+    "question": "Wie heißt bei den Common Criteria eine implementierungsunabhängige Anforderungssammlung für eine Produktkategorie?",
+    "optionA": "Security Target",
+    "optionB": "Target of Evaluation",
+    "optionC": "Protection Profile",
+    "optionD": "Evaluation Technical Report",
+    "explanation": "Ein Protection Profile beschreibt Anforderungen an eine Produktkategorie ohne konkretes Produkt. Ein Security Target ist implementierungsabhängig und gilt für einen bestimmten TOE."
+  },
+  "CCSP-CON-028": {
+    "question": "Was reicht ein Cloudanbieter für CSA STAR Level 1 ein?",
+    "optionA": "ISO 27001-Audit",
+    "optionB": "SOC 2-Bericht",
+    "optionC": "Kontinuierliches Audit",
+    "optionD": "CAIQ-Selbstbewertung",
+    "explanation": "STAR Level 1 ist eine Selbstbewertung. Der Anbieter reicht einen Consensus Assessment Initiative Questionnaire beim STAR-Register ein. Zertifizierung und Attestierung gehören zu Level 2."
+  },
+  "CCSP-CON-029": {
+    "question": "Auf welcher Prüfung basiert die CSA STAR Attestation auf Level 2?",
+    "optionA": "SOC 2",
+    "optionB": "ISO/IEC 27001",
+    "optionC": "PCI DSS",
+    "optionD": "FedRAMP",
+    "explanation": "STAR Attestation basiert auf SOC 2. STAR Certification ist der Level-2-Weg auf Grundlage von ISO/IEC 27001."
+  },
+  "CCSP-CON-030": {
+    "question": "Was gehört NICHT zu den vier Kernfunktionen des NIST AI RMF?",
+    "optionA": "Govern",
+    "optionB": "Detect",
+    "optionC": "Map",
+    "optionD": "Manage",
+    "explanation": "Die Kernfunktionen des AI RMF heißen Govern, Map, Measure und Manage. Detect gehört zum NIST Cybersecurity Framework."
+  },
+  "CCSP-CON-031": {
+    "question": "Welche Eigenschaft vertrauenswürdiger KI verbindet das NIST AI RMF mit der Beherrschung schädlicher Verzerrungen?",
+    "optionA": "Safe",
+    "optionB": "Secure",
+    "optionC": "Fair",
+    "optionD": "Valid",
+    "explanation": "NIST führt Fairness und den Umgang mit schädlichen Verzerrungen als gemeinsames Merkmal auf. Gültigkeit und Zuverlässigkeit, Betriebssicherheit sowie Schutz und Resilienz sind separate Merkmale."
+  },
+  "CCSP-CON-032": {
+    "question": "Welche Art der Trennung isoliert laut NIST SP 800-144 normalerweise die Mandanten einer Public Cloud voneinander?",
+    "optionA": "Physische Trennung",
+    "optionB": "Geografische Trennung",
+    "optionC": "Vertragliche Trennung",
+    "optionD": "Logische Trennung",
+    "explanation": "Mandanten teilen Infrastruktur und verlassen sich auf logische statt physische Trennung. Fehlkonfigurationen oder als Mandanten auftretende Angreifer können daher Daten offenlegen."
+  },
+  "CCSP-CON-033": {
+    "question": "Wer bleibt laut NIST SP 800-144 für Daten verantwortlich, die ein Anbieter für einen Kunden speichert?",
+    "optionA": "Kundenorganisation",
+    "optionB": "Clouddienstanbieter",
+    "optionC": "Unabhängiger Cloudprüfer",
+    "optionD": "Cloud Carrier",
+    "explanation": "Laut NIST SP 800-144 tragen Organisationen letztlich die Verantwortung für Sicherheit und Datenschutz bei Daten, die ein Cloudanbieter in ihrem Auftrag speichert."
+  },
+  "CCSP-CON-034": {
+    "question": "Warum sieht NIST SP 800-144 bei Cloudverwaltungsschnittstellen ein erhöhtes Risiko?",
+    "optionA": "Sie erlauben nur Konsolenzugriff",
+    "optionB": "Sie sind aus dem Internet erreichbar",
+    "optionC": "Sie können MFA nicht unterstützen",
+    "optionD": "Sie laufen innerhalb von Gast-VMs",
+    "explanation": "Aus dem Internet zugängliche Verwaltungsschnittstellen und Fernverwaltung erhöhen das Risiko gegenüber einem klassischen Rechenzentrum."
+  },
+  "CCSP-CON-035": {
+    "question": "Warum können VM-Momentaufnahmen laut NIST SP 800-125 riskanter sein als VM-Images?",
+    "optionA": "Sie sind nicht verschlüsselbar",
+    "optionB": "Sie umgehen den Hypervisor",
+    "optionC": "Sie erfassen den Arbeitsspeicherinhalt",
+    "optionD": "Sie laufen nach einem Tag ab",
+    "explanation": "Images und Momentaufnahmen enthalten sensible Daten. Momentaufnahmen können riskanter sein, weil sie zusätzlich den Arbeitsspeicher erfassen."
+  },
+  "CCSP-CON-036": {
+    "question": "Was empfiehlt NIST SP 800-125 gegen unkontrollierte VM-Vermehrung?",
+    "optionA": "Prüfungen per Hypervisor-Introspektion",
+    "optionB": "Obergrenzen für die Gastdichte pro Host",
+    "optionC": "Segmentierung der Gastnetzwerke",
+    "optionD": "Lebenszyklusmanagement für Images",
+    "explanation": "Images sind schnell erstellt und jedes zusätzliche Image muss abgesichert werden. NIST empfiehlt, unnötige Images zu minimieren und ihren Lebenszyklus formal zu verwalten."
+  },
+  "CCSP-DAT-001": {
+    "question": "Welche Phase im Datensicherheitslebenszyklus umfasst das Anzeigen oder Verarbeiten von Daten bei einer Tätigkeit?",
+    "optionA": "Nutzen",
+    "optionB": "Speichern",
+    "optionC": "Teilen",
+    "optionD": "Erstellen",
+    "explanation": "Beim Nutzen werden Daten angezeigt, verarbeitet oder anderweitig verwendet. Teilen bedeutet den Austausch mit anderen."
+  },
+  "CCSP-DAT-002": {
+    "question": "Zu welcher Phase des Datensicherheitslebenszyklus gehört Crypto-Shredding?",
+    "optionA": "Archivieren",
+    "optionB": "Vernichten",
+    "optionC": "Speichern",
+    "optionD": "Teilen",
+    "explanation": "Beim Vernichten werden Daten physisch oder digital dauerhaft entfernt, etwa durch Crypto-Shredding."
+  },
+  "CCSP-DAT-003": {
+    "question": "Zu welcher Lebenszyklusphase gehört das Verschieben von Daten aus der aktiven Nutzung in einen Langzeitspeicher?",
+    "optionA": "Speichern",
+    "optionB": "Erstellen",
+    "optionC": "Archivieren",
+    "optionD": "Nutzen",
+    "explanation": "Archivieren überführt Daten aus der aktiven Nutzung in den Langzeitspeicher. Speichern legt neue Daten meist direkt nach der Erstellung in einem Speicher ab."
+  },
+  "CCSP-DAT-004": {
+    "question": "Welche drei Funktionen können nach dem Data Security Lifecycle 2.0 auf Daten angewendet werden?",
+    "optionA": "Erstellen, nutzen, vernichten",
+    "optionB": "Lesen, schreiben, löschen",
+    "optionC": "Erfassen, teilen, archivieren",
+    "optionD": "Zugreifen, verarbeiten, speichern",
+    "explanation": "Ein Akteur kann an einem Ort auf jedes Datenelement zugreifen, es also ansehen, kopieren oder übertragen, es verarbeiten oder speichern. Erstellen, Nutzen und Vernichten sind Lebenszyklusphasen."
+  },
+  "CCSP-DAT-005": {
+    "question": "In welchen Phasen können Daten laut Data Security Lifecycle 2.0 den Standort wechseln?",
+    "optionA": "In allen sechs Phasen",
+    "optionB": "In allen außer Vernichten",
+    "optionC": "In allen außer Erstellen",
+    "optionD": "Beim Nutzen, Teilen und Archivieren",
+    "explanation": "Daten können in jeder Phase zwischen internen, externen, öffentlichen, privaten oder hybriden Standorten wechseln. Jeder Standort braucht daher eigene Kontrollen."
+  },
+  "CCSP-DAT-006": {
+    "question": "Was ist laut NIST SP 800-57 eine Kryptoperiode?",
+    "optionA": "Zeit für eine Brute-Force-Suche nach einem Schlüssel",
+    "optionB": "Zulässige Nutzungsdauer eines Schlüssels",
+    "optionC": "Länge eines Schlüssels in Bit",
+    "optionD": "Abstand zwischen Schlüsselsicherungen",
+    "explanation": "Die Kryptoperiode ist der Zeitraum, in dem ein bestimmter Schlüssel zur Nutzung zugelassen ist."
+  },
+  "CCSP-DAT-007": {
+    "question": "Ein Clouddienst verwendet einen KEK und einen DEK. Was schützt der KEK nach NIST-Terminologie direkt?",
+    "optionA": "Anwendungsdaten",
+    "optionB": "Benutzersitzungen",
+    "optionC": "Andere kryptografische Schlüssel",
+    "optionD": "Softwaresignaturen",
+    "explanation": "Ein Key-Encrypting Key schützt andere Schlüssel. Ein Data-Encryption Key schützt Daten, die keine Schlüssel sind."
+  },
+  "CCSP-DAT-008": {
+    "question": "Welcher Schlüsselzustand nach NIST SP 800-57 erlaubt das Entschlüsseln alter Daten, aber keinen Schutz neuer Daten?",
+    "optionA": "Ausgesetzt",
+    "optionB": "Vor Aktivierung",
+    "optionC": "Kompromittiert",
+    "optionD": "Deaktiviert",
+    "explanation": "Ein deaktivierter Schlüssel darf keinen neuen Schutz anwenden, aber weiterhin zuvor damit geschützte Daten verarbeiten, etwa entschlüsseln."
+  },
+  "CCSP-DAT-009": {
+    "question": "Für welche Schlüssel muss laut NIST SP 800-57 die Vertraulichkeit geschützt werden?",
+    "optionA": "Symmetrische und private Schlüssel",
+    "optionB": "Nur öffentliche Schlüssel",
+    "optionC": "Alle Schlüssel einschließlich öffentlicher",
+    "optionD": "Nur private Schlüssel",
+    "explanation": "Symmetrische und private Schlüssel erfordern Vertraulichkeit. Sämtliche Schlüsselinformationen einschließlich öffentlicher Schlüssel benötigen Integritätsschutz."
+  },
+  "CCSP-DAT-010": {
+    "question": "Was darf nach dem Übergang eines Schlüssels in den Zustand „Vernichtet“ noch vorhanden sein?",
+    "optionA": "Eine wiederherstellbare Schlüsselkopie",
+    "optionB": "Metadaten und Prüfprotokolle",
+    "optionC": "Sein Schlüsselwert im Klartext",
+    "optionD": "Seine aktive Nutzungsberechtigung",
+    "explanation": "Ein vernichteter Schlüssel existiert nicht mehr. Metadaten oder Prüfprotokolle können seine frühere Existenz noch dokumentieren."
+  },
+  "CCSP-DAT-011": {
+    "question": "NIST SP 800-57 definiert eine Schlüsselsicherung anhand des Zeitraums, in dem die Wiederherstellung benötigt wird. Welcher Zeitraum gilt?",
+    "optionA": "Während der Archivierung nach Ablauf",
+    "optionB": "Nach Widerruf und Ersatz",
+    "optionC": "Während der Kryptoperiode des Schlüssels",
+    "optionD": "Am Ende der Aufbewahrungsfrist",
+    "explanation": "Eine Sicherung ist eine Kopie der Schlüsselinformationen zur Wiederherstellung während der Kryptoperiode, also der zulässigen Nutzungsdauer des Schlüssels."
+  },
+  "CCSP-DAT-012": {
+    "question": "Ein Analyst vergleicht den Hashwert einer Kopie mit dem des Originals. Was zeigt eine Übereinstimmung?",
+    "optionA": "Wer die Kopie erstellt hat",
+    "optionB": "Wann die Daten verschlüsselt wurden",
+    "optionC": "Dass die Daten noch vertraulich sind",
+    "optionD": "Dass die Daten unverändert sind",
+    "explanation": "NIST SP 800-86 nutzt übereinstimmende Hashwerte von Original und Kopie als Beleg dafür, dass die Daten nicht manipuliert wurden."
+  },
+  "CCSP-DAT-013": {
+    "question": "Ein Forschungsteam verknüpft Datensätze über längere Zeit mithilfe von Pseudonymen. Was kann laut NIST weiterhin möglich sein?",
+    "optionA": "Eine teilnehmende Person wieder identifizieren",
+    "optionB": "Gelöschte Beobachtungen rekonstruieren",
+    "optionC": "Die Einwilligung eines Teilnehmers prüfen",
+    "optionD": "Die Quelle jeder Beobachtung verifizieren",
+    "explanation": "Pseudonyme können Beobachtungen verknüpfen und eine spätere Reidentifizierung ermöglichen, wenn die Richtlinien dies erlauben. Die Zuordnung muss geschützt werden."
+  },
+  "CCSP-DAT-014": {
+    "question": "Warum rät NIST SP 800-188 davon ab, deidentifizierte Daten als anonymisiert zu bezeichnen?",
+    "optionA": "Direkte Identifikatoren bleiben immer erhalten",
+    "optionB": "Eine Reidentifizierung ist oft möglich",
+    "optionC": "Der Begriff deutet auf Verschlüsselung hin",
+    "optionD": "Er bedeutet, dass nur Namen maskiert wurden",
+    "explanation": "Anonymisierung deutet auf einen unumkehrbaren Vorgang hin. Deidentifizierte Datensätze lassen sich dagegen oft wieder Personen zuordnen, sobald ein zusätzlicher Datensatz verfügbar wird."
+  },
+  "CCSP-DAT-015": {
+    "question": "Ein veröffentlichter Datensatz ist 5-anonym. Was bedeutet das?",
+    "optionA": "Nur 5 identifizierende Felder wurden entfernt",
+    "optionB": "5 Personen könnten jede Zeile reidentifizieren",
+    "optionC": "Jede Kombination von Quasi-IDs passt zu mindestens 5 Zeilen",
+    "optionD": "Es wurde 5-mal Rauschen hinzugefügt",
+    "explanation": "Ein Datenbestand ist k-anonym, wenn jede Wertekombination der Quasi-Identifikatoren zu mindestens k Datensätzen passt."
+  },
+  "CCSP-DAT-016": {
+    "question": "Was bedeutet ein kleinerer Datenschutzparameter bei Differential Privacy?",
+    "optionA": "Weniger Rauschen, stärkerer Schutz",
+    "optionB": "Mehr Rauschen, schwächerer Schutz",
+    "optionC": "Weniger Rauschen, schwächerer Schutz",
+    "optionD": "Mehr Rauschen, stärkerer Schutz",
+    "explanation": "Ein kleineres Epsilon oder Rho bedeutet mehr zufälliges Rauschen und stärkeren Schutz für Einzelpersonen."
+  },
+  "CCSP-DAT-017": {
+    "question": "Wie nennt NIST SP 800-188 eine Variable, die eine Person erst in Kombination mit anderen Daten identifiziert?",
+    "optionA": "Quasi-Identifikator",
+    "optionB": "Direkter Identifikator",
+    "optionC": "Pseudonym",
+    "optionD": "Ersatzschlüssel",
+    "explanation": "Ein Quasi-Identifikator wie Geburtsdatum oder Postleitzahl kann zusammen mit anderen Informationen eine Person identifizieren. Ein Name ist ein direkter Identifikator."
+  },
+  "CCSP-DAT-018": {
+    "question": "Wie bezeichnet NIST SP 800-188 das Schwärzen von Angaben (Redaction) noch?",
+    "optionA": "Generalisierung",
+    "optionB": "Unterdrückung",
+    "optionC": "Störung",
+    "optionD": "Tokenisierung",
+    "explanation": "Beim Schwärzen, auch Unterdrückung genannt, werden Informationen aus dem Datenbestand entfernt."
+  },
+  "CCSP-DAT-019": {
+    "question": "Bei welcher Technik werden statt echter Datensätze von einem Modell erzeugte Datensätze veröffentlicht?",
+    "optionA": "Pseudonymisierung",
+    "optionB": "Schwärzen von Daten",
+    "optionC": "Synthetische Daten",
+    "optionD": "k-Anonymität",
+    "explanation": "Synthetische Daten entstehen durch ein häufig datenschutzwahrendes Modell. So wird kein echter Datensatz unverändert veröffentlicht."
+  },
+  "CCSP-DAT-020": {
+    "question": "Eine Web-App schreibt in eine Datenbank. Ihr Logging-Sidecar liest Anwendungsprotokolle. Wann und wo sollte laut NIST SP 800-190 das Datenbankgeheimnis bereitgestellt werden?",
+    "optionA": "Bei der Bereitstellung für beide Container",
+    "optionB": "Beim Build für die Web-App",
+    "optionC": "Beim Build für beide Container",
+    "optionD": "Bei der Bereitstellung für die Web-App",
+    "explanation": "Der Orchestrator übergibt der betreffenden Anwendung die Verbindungszeichenfolge bei der Bereitstellung. Das Logging-Sidecar benötigt das Geheimnis nicht."
+  },
+  "CCSP-DAT-021": {
+    "question": "Wie nennt NIST SP 800-92 den Vorgang, bei dem sonst verworfene Protokolle für eine Untersuchung erhalten bleiben?",
+    "optionA": "Beweissicherung von Protokollen",
+    "optionB": "Protokollaufbewahrung",
+    "optionC": "Protokollrotation",
+    "optionD": "Protokollaggregation",
+    "explanation": "Bei der Beweissicherung bleiben besonders relevante Protokolle erhalten, die sonst verworfen würden. Die reguläre Aufbewahrung ist routinemäßige Archivierung, oft wegen gesetzlicher Vorgaben."
+  },
+  "CCSP-DAT-022": {
+    "question": "Wie nennt NIST SP 800-92 die regelmäßige Archivierung von Protokollen zur Erfüllung gesetzlicher Anforderungen?",
+    "optionA": "Beweissicherung von Protokollen",
+    "optionB": "Protokollaufbewahrung",
+    "optionC": "Protokollnormalisierung",
+    "optionD": "Protokollrotation",
+    "explanation": "Die reguläre Aufbewahrung archiviert Protokolle im normalen Betrieb, häufig aus gesetzlichen oder regulatorischen Gründen."
+  },
+  "CCSP-DAT-023": {
+    "question": "Was ist laut NIST SP 800-86 das Standardvorgehen, wenn die Pflicht zur Aufbewahrung von Beweismitteln unklar ist?",
+    "optionA": "Normale Protokollaufbewahrung anwenden",
+    "optionB": "Hash behalten und Daten verwerfen",
+    "optionC": "Beweismittel trotzdem sichern",
+    "optionD": "Beweismittel dem Dateneigentümer zurückgeben",
+    "explanation": "NIST SP 800-86 sieht bei unklarer Aufbewahrungspflicht standardmäßig die Sicherung der Beweismittel vor."
+  },
+  "CCSP-DAT-024": {
+    "question": "Wie empfiehlt NIST SP 800-92, Änderungen an gespeicherten Protokolldateien zu erkennen?",
+    "optionA": "Dateien stündlich rotieren",
+    "optionB": "Protokolle vor der Speicherung komprimieren",
+    "optionC": "Alle Zeitformate vereinheitlichen",
+    "optionD": "Dateien hashen und Hashwerte schützen",
+    "explanation": "Ein sicher gespeicherter Hashwert je Protokolldatei zeigt spätere Änderungen durch Abweichungen an. Die Hashwerte selbst müssen geschützt werden."
+  },
+  "CCSP-DAT-025": {
+    "question": "Warum fordert NIST SP 800-92 NTP auf jeder Protokollquelle?",
+    "optionA": "Korrekte Ereignisreihenfolge",
+    "optionB": "Schnellere Protokollübertragung",
+    "optionC": "Verschlüsselte Protokollkanäle",
+    "optionD": "Automatische Protokollrotation",
+    "explanation": "Hosts versehen Einträge anhand ihrer eigenen Uhren mit Zeitstempeln. Zeitsynchronisierung hält die Ereignisfolge über viele Hosts hinweg korrekt."
+  },
+  "CCSP-DAT-026": {
+    "question": "Wie heißt die Umwandlung von Datumsangaben vieler Protokollquellen in ein einheitliches Format?",
+    "optionA": "Aggregation",
+    "optionB": "Normalisierung",
+    "optionC": "Korrelation",
+    "optionD": "Rotation",
+    "explanation": "Normalisierung bringt jedes Feld in eine einheitliche Darstellung, damit sich Protokolle unterschiedlicher Quellen gemeinsam analysieren lassen."
+  },
+  "CCSP-DAT-027": {
+    "question": "Aus 1.000 Einträgen eines Netzwerkscans wird ein Eintrag mit einer Anzahl. Welche Protokollfunktion ist das?",
+    "optionA": "Normalisierung",
+    "optionB": "Korrelation",
+    "optionC": "Aggregation",
+    "optionD": "Beweissicherung",
+    "explanation": "Aggregation fasst ähnliche Einträge zu einem Eintrag zusammen, der die Häufigkeit des Ereignisses zeigt."
+  },
+  "CCSP-DAT-028": {
+    "question": "Wie heißt der Abgleich von Zeitstempeln und IP-Adressen über mehrere Quellen hinweg zur Verknüpfung von Protokolleinträgen?",
+    "optionA": "Protokollrotation",
+    "optionB": "Ereignisnormalisierung",
+    "optionC": "Protokollfilterung",
+    "optionD": "Ereigniskorrelation",
+    "explanation": "Korrelation erkennt Beziehungen zwischen Protokolleinträgen meist durch regelbasierten Abgleich von Zeitstempeln, Adressen und Ereignistypen."
+  },
+  "CCSP-DAT-029": {
+    "question": "Welche Algorithmenfamilie empfiehlt NIST SP 800-92 US-Bundesbehörden für Hashwerte von Protokolldateien?",
+    "optionA": "SHA",
+    "optionB": "MD5",
+    "optionC": "CRC32",
+    "optionD": "RC4",
+    "explanation": "US-Bundesbehörden sollten für Hashwerte von Protokolldateien SHA statt MD5 verwenden."
+  },
+  "CCSP-DAT-030": {
+    "question": "Ein digitales Beweismittelprotokoll nennt jede Person, die ein Laufwerk in Verwahrung hatte. Welche zwei weiteren Angaben verlangt NIST SP 800-86?",
+    "optionA": "Berufsbezeichnungen und Schichtzeiten",
+    "optionB": "Ausgeführte Handlungen und deren Zeitpunkte",
+    "optionC": "Ausgeführte Handlungen und Berufsbezeichnungen",
+    "optionD": "Schichtzeiten und Fallprioritäten",
+    "explanation": "Erfasse für jede Person mit physischem Gewahrsam, was sie wann mit dem Beweismittel getan hat. Ein Dienstplan belegt keinen konkreten Handlungszeitpunkt."
+  },
+  "CCSP-DAT-031": {
+    "question": "Wo sollten Untersuchung und Analyse laut NIST SP 800-86 erfolgen?",
+    "optionA": "Auf den Originalmedien",
+    "optionB": "Auf dem laufenden Produktivhost",
+    "optionC": "Auf einer Kopie der Daten",
+    "optionD": "In der Webkonsole des Anbieters",
+    "explanation": "Arbeite auf einer Kopie statt auf dem Original und überprüfe die Integrität von Original und Kopie."
+  },
+  "CCSP-DAT-032": {
+    "question": "Welcher Angriff fügt Trainingsbeispiele ein oder verändert sie, um ein Modell für maschinelles Lernen zu verfälschen?",
+    "optionA": "Evasion-Angriff",
+    "optionB": "Modellextraktion",
+    "optionC": "Membership Inference",
+    "optionD": "Data Poisoning",
+    "explanation": "Data Poisoning manipuliert Trainingsdaten. Evasion verändert dagegen die Eingaben im laufenden Betrieb."
+  },
+  "CCSP-DAT-033": {
+    "question": "Welcher Datenschutzangriff ermittelt, ob ein bestimmter Datensatz zum Training eines Modells gehörte?",
+    "optionA": "Membership Inference",
+    "optionB": "Data Poisoning",
+    "optionC": "Modellextraktion",
+    "optionD": "Backdoor Poisoning",
+    "explanation": "Membership Inference ermittelt, ob ein bestimmter Datensatz beim Training verwendet wurde."
+  },
+  "CCSP-DAT-034": {
+    "question": "Bei einer KI-Datenschutzprüfung zeigt sich, dass ein Dienst Architektur und Parameterwerte seines neuronalen Netzes offengelegt hat. Welche NIST-Kategorie beschreibt das?",
+    "optionA": "Membership Inference",
+    "optionB": "Modellextraktion",
+    "optionC": "Datenrekonstruktion",
+    "optionD": "Property Inference",
+    "explanation": "NIST ordnet die Offenlegung von Modellarchitektur oder Parametern der Modellextraktion zu. Die schutzwürdigen Informationen betreffen hier das Modell selbst."
+  },
+  "CCSP-DAT-035": {
+    "question": "Was unterscheidet Backdoor Poisoning von anderen Poisoning-Angriffen?",
+    "optionA": "Es vertauscht Kennzeichnungen nach dem Zufallsprinzip",
+    "optionB": "Es kopiert die Modellgewichte",
+    "optionC": "Es hinterlegt einen verborgenen Eingabeauslöser",
+    "optionD": "Es liest die Trainingsdatensätze",
+    "explanation": "Eine Hintertür verankert ein Auslösemuster. Eingaben mit diesem Muster werden fälschlich der vom Angreifer gewählten Klasse zugeordnet."
+  },
+  "CCSP-DAT-036": {
+    "question": "Welcher Angriff verändert Eingaben im Betrieb geringfügig, damit ein trainiertes Modell sie falsch klassifiziert?",
+    "optionA": "Poisoning",
+    "optionB": "Extraktion",
+    "optionC": "Datenrekonstruktion",
+    "optionD": "Evasion",
+    "explanation": "Evasion-Angriffe nutzen im Betrieb gezielt irreführende Beispiele. Die Änderungen sind für Menschen oft kaum wahrnehmbar."
+  },
+  "CCSP-DAT-037": {
+    "question": "Ein Cloudanbieter speichert ausschließlich verschlüsselte elektronische Gesundheitsinformationen (ePHI) und besitzt keinen Schlüssel. Was ist er nach HIPAA?",
+    "optionA": "Business Associate",
+    "optionB": "Covered Entity",
+    "optionC": "Ausgenommener Dienst ohne Dateneinsicht",
+    "optionD": "Hybrid Entity",
+    "explanation": "Laut HHS ist ein Cloudanbieter, der ePHI speichert, selbst dann ein Business Associate, wenn er nur verschlüsselte Daten ohne den zugehörigen Schlüssel hält."
+  },
+  "CCSP-DAT-038": {
+    "question": "Warum genügt Verschlüsselung allein laut HHS-Cloudleitfaden nicht der HIPAA Security Rule?",
+    "optionA": "Sie verlangsamt klinische Systeme",
+    "optionB": "Sie gewährleistet weder Integrität noch Verfügbarkeit",
+    "optionC": "Sie schützt nur ruhende Daten",
+    "optionD": "HHS muss die Schlüssel besitzen",
+    "explanation": "Verschlüsselung schützt die Vertraulichkeit, gewährleistet allein aber weder Integrität noch Verfügbarkeit. Deshalb gelten die übrigen Standards der Security Rule weiterhin."
+  },
+  "CCSP-DAT-039": {
+    "question": "Wann bleibt eine Verletzung des Schutzes verschlüsselter ePHI laut HHS meldepflichtig?",
+    "optionA": "Immer bei Cloudspeicherung",
+    "optionB": "Bei jedem Verlust eines Sicherungsbands",
+    "optionC": "Wenn auch der Schlüssel kompromittiert ist",
+    "optionD": "Bei Einhaltung der HHS-Verschlüsselungsstandards",
+    "explanation": "Die Safe-Harbor-Ausnahme gilt für nach HHS-Standards verschlüsselte Daten. Bei schwächerer Verschlüsselung oder einem ebenfalls kompromittierten Entschlüsselungsschlüssel greift sie nicht."
+  },
+  "CCSP-DAT-040": {
+    "question": "Welche Sicherheitsmaßnahmen nennt Artikel 32 DSGVO als Beispiele?",
+    "optionA": "Tokenisierung und Maskierung",
+    "optionB": "Hashing und Protokollierung",
+    "optionC": "Sicherungen und Firewalls",
+    "optionD": "Pseudonymisierung und Verschlüsselung",
+    "explanation": "Artikel 32 verlangt risikogerechte Maßnahmen und nennt unter anderem Pseudonymisierung und Verschlüsselung."
+  },
+  "CCSP-PLT-001": {
+    "question": "Ab welcher Stufe des Uptime Institute kann jede Komponente ohne IT-Abschaltung gewartet werden?",
+    "optionA": "Tier III",
+    "optionB": "Tier II",
+    "optionC": "Tier I",
+    "optionD": "Tier IV",
+    "explanation": "Tier III (Concurrently Maintainable) bietet redundante Versorgungswege, sodass jede Komponente zur Wartung abgeschaltet werden kann. Tier IV ergänzt Fehlertoleranz."
+  },
+  "CCSP-PLT-002": {
+    "question": "Wie nennt das Uptime Institute ein Tier-IV-Rechenzentrum?",
+    "optionA": "Concurrently Maintainable",
+    "optionB": "Fault Tolerant",
+    "optionC": "Redundant Capacity",
+    "optionD": "Basic Capacity",
+    "explanation": "Tier IV heißt Fault Tolerant. Unabhängige, physisch getrennte Systeme halten die IT bei geplanten und ungeplanten Ereignissen in Betrieb."
+  },
+  "CCSP-PLT-003": {
+    "question": "Was bietet ein Standort mit Uptime Tier II zusätzlich zu Tier I?",
+    "optionA": "Fehlertolerante Versorgungswege",
+    "optionB": "Im Betrieb wartbare Versorgungswege",
+    "optionC": "Redundante Stromversorgungs- und Kühlkomponenten",
+    "optionD": "Zwei Stromnetzanschlüsse",
+    "explanation": "Tier II ergänzt redundante USV-Module, Kältemaschinen, Pumpen und Generatoren. So lassen sich Komponenten ohne Abschaltung entfernen. Wartbarkeit im Betrieb gehört zu Tier III, Fehlertoleranz zu Tier IV."
+  },
+  "CCSP-PLT-004": {
+    "question": "Was erfordert ein Tier-I-Standort laut Uptime Institute für Wartung und Reparatur?",
+    "optionA": "Abschalten eines Strompfads",
+    "optionB": "Abschalten einer USV-Einheit",
+    "optionC": "Abschalten eines Kühlkreislaufs",
+    "optionD": "Abschalten des gesamten Standorts",
+    "explanation": "Tier I hat nur Grundkapazität ohne Reservepfade, Ersatz-USV oder zusätzliche Kühlkreisläufe. Wartung und Reparaturen erfordern daher eine vollständige Abschaltung."
+  },
+  "CCSP-PLT-005": {
+    "question": "Was bietet Uptime Tier IV im Unterschied zu Tier III?",
+    "optionA": "Isolierte Systeme",
+    "optionB": "Reservekomponenten für Strom und Kühlung",
+    "optionC": "Einen eigenen IT-Bereich",
+    "optionD": "Einen motorbetriebenen Generator",
+    "explanation": "Tier IV nutzt mehrere unabhängige, physisch isolierte Systeme, damit ein Ereignis nicht beide Wege ausschalten kann. Reservekomponenten, eigener IT-Bereich und Generator sind schon auf niedrigeren Stufen vorhanden."
+  },
+  "CCSP-PLT-006": {
+    "question": "Welcher Ausweichstandort hat Strom, Telekommunikation und Umgebungsregelung, aber kaum oder keine Geräte?",
+    "optionA": "Warm Site",
+    "optionB": "Cold Site",
+    "optionC": "Hot Site",
+    "optionD": "Mirrored Site",
+    "explanation": "NIST SP 800-34 beschreibt eine Cold Site als Raum mit Strom, Telekommunikation und Umgebungsregelung, aber wenig oder keiner Ausrüstung. Sie kostet am wenigsten und braucht am längsten bis zur Betriebsbereitschaft."
+  },
+  "CCSP-PLT-007": {
+    "question": "Welchen Ausweichstandort beschreibt NIST SP 800-34 als technisch identisch mit dem Hauptstandort und nahezu 100 % verfügbar?",
+    "optionA": "Hot Site",
+    "optionB": "Mobile Site",
+    "optionC": "Mirrored Site",
+    "optionD": "Warm Site",
+    "explanation": "Eine Mirrored Site hält eine vollständig redundante Echtzeitkopie vor und bietet im NIST-Vergleich praktisch 100 % Verfügbarkeit."
+  },
+  "CCSP-PLT-008": {
+    "question": "Was misst das Recovery Point Objective nach NIST SP 800-34?",
+    "optionA": "Tolerierbare Ausfallzeit",
+    "optionB": "Dauer der Systemwiederherstellung",
+    "optionC": "Gesamtausfallzeit mit allen Auswirkungen",
+    "optionD": "Tolerierbaren Datenverlust",
+    "explanation": "Der RPO gibt den Zeitpunkt an, bis zu dem Daten wiederherstellbar sein müssen, und misst so den tolerierbaren Datenverlust. Die maximal tolerierbare Gesamtausfallzeit ist die MTD."
+  },
+  "CCSP-PLT-009": {
+    "question": "Eine Sicherung lief um 02:00 Uhr. Der RPO beträgt 4 Stunden. Bis wann muss die nächste Sicherung laufen?",
+    "optionA": "06:00",
+    "optionB": "04:00",
+    "optionC": "10:00",
+    "optionD": "08:00",
+    "explanation": "Bei einem RPO von 4 Stunden dürfen Daten aus höchstens 4 Stunden verloren gehen. Die nächste Sicherung ist bis 02:00 Uhr plus 4 Stunden fällig."
+  },
+  "CCSP-PLT-010": {
+    "question": "Was muss zur RTO laut NIST SP 800-34 hinzugerechnet werden, damit die MTD eingehalten wird?",
+    "optionA": "Zeit zur Sicherungsprüfung",
+    "optionB": "Zeit zur Nachbearbeitung",
+    "optionC": "Meldefrist des Anbieters",
+    "optionD": "Zeit seit der letzten Sicherung",
+    "explanation": "Zur RTO kommt die Nachbearbeitungszeit nach dem Ausfall hinzu. Zusammen müssen sie in die MTD passen. Die Zeit seit der letzten Sicherung betrifft den RPO."
+  },
+  "CCSP-PLT-011": {
+    "question": "Welcher Plan stellt auftragskritische Funktionen an einem Ausweichstandort für bis zu 30 Tage wieder her?",
+    "optionA": "Notfallwiederherstellungsplan",
+    "optionB": "Vorfallreaktionsplan",
+    "optionC": "COOP-Plan",
+    "optionD": "Geschäftskontinuitätsplan",
+    "explanation": "Ein COOP-Plan stellt auftragskritische Funktionen an einem Ausweichstandort wieder her und hält sie bis zu 30 Tage aufrecht."
+  },
+  "CCSP-PLT-012": {
+    "question": "Welcher systembezogene Plan stellt ein System am bisherigen oder an einem alternativen Standort wieder her?",
+    "optionA": "BCP",
+    "optionB": "OEP",
+    "optionC": "COOP",
+    "optionD": "ISCP",
+    "explanation": "Der Information System Contingency Plan (ISCP) stellt ein bestimmtes System wieder her. Ein BCP ist prozessorientiert."
+  },
+  "CCSP-PLT-013": {
+    "question": "Welcher Schritt folgt im Planungsprozess von NIST SP 800-34 auf die BIA?",
+    "optionA": "Präventive Maßnahmen ermitteln",
+    "optionB": "ISCP ausarbeiten",
+    "optionC": "Notfallstrategien entwickeln",
+    "optionD": "Tests und Übungen planen",
+    "explanation": "Die sieben Schritte sind Richtlinie, BIA, präventive Maßnahmen, Strategien, ISCP, Tests und Übungen sowie Pflege."
+  },
+  "CCSP-PLT-014": {
+    "question": "Was ist der erste Schritt der Notfallplanung nach NIST SP 800-34?",
+    "optionA": "BIA durchführen",
+    "optionB": "Planungsrichtlinie verfassen",
+    "optionC": "Präventive Maßnahmen ermitteln",
+    "optionD": "Wiederherstellungsstrategien entwickeln",
+    "explanation": "Die Richtlinie für die Notfallplanung wird vor der Geschäftsauswirkungsanalyse erstellt."
+  },
+  "CCSP-PLT-015": {
+    "question": "Was ist der letzte der drei Schritte einer Geschäftsauswirkungsanalyse nach NIST SP 800-34?",
+    "optionA": "Betroffene Prozesse ermitteln",
+    "optionB": "Benötigte Ressourcen ermitteln",
+    "optionC": "Wiederherstellungsprioritäten festlegen",
+    "optionD": "Ausweichstandort wählen",
+    "explanation": "Die BIA ermittelt Prozesse und Auswirkungen, danach benötigte Ressourcen. Auf dieser Grundlage legt sie die Wiederherstellungsprioritäten fest."
+  },
+  "CCSP-PLT-016": {
+    "question": "Ein Kunde schließt eine Cyberversicherung gegen Cloudausfälle ab. Welche Risikoreaktion ist das?",
+    "optionA": "Vermeiden",
+    "optionB": "Akzeptieren",
+    "optionC": "Mindern",
+    "optionD": "Übertragen",
+    "explanation": "Eine Versicherung überträgt die finanziellen Folgen auf Dritte. NIST unterscheidet Akzeptieren, Vermeiden, Mindern, Teilen und Übertragen."
+  },
+  "CCSP-PLT-017": {
+    "question": "Ein Unternehmen stellt die Nutzung eines riskanten Clouddienstes vollständig ein. Welche Risikoreaktion ist das?",
+    "optionA": "Vermeidung",
+    "optionB": "Minderung",
+    "optionC": "Übertragung",
+    "optionD": "Akzeptanz",
+    "explanation": "Das Beenden der risikoverursachenden Tätigkeit ist Risikovermeidung."
+  },
+  "CCSP-PLT-018": {
+    "question": "NIST SP 800-144 illustriert das Risiko unbekannter Cloudreplikatstandorte anhand von US-Bundesakten. Welcher Abstand zählt?",
+    "optionA": "Abstand zu einem anderen Replikat",
+    "optionB": "Abstand zu einem Überschwemmungsgebiet",
+    "optionC": "Abstand zu einem Behördenbüro",
+    "optionD": "Abstand zur Landesgrenze",
+    "explanation": "Im NIST-Beispiel geht es um Höhe über und Abstand zu einem Überschwemmungsgebiet. Unbekannte Replikatstandorte erschweren die Prüfung dieser Anforderungen."
+  },
+  "CCSP-PLT-019": {
+    "question": "Durch welche Vorgänge können Hypervisoren laut NIST SP 800-144 Daten offenlegen?",
+    "optionA": "DNS-Abfragen und NTP-Synchronisierung",
+    "optionB": "Abrechnung und Verbrauchsmessung",
+    "optionC": "Speicherauslagerung und Migration",
+    "optionD": "Schlüsselrotation und Sicherung",
+    "explanation": "Hypervisoren vergrößern die Angriffsfläche und können durch Speicherauslagerung, Prüfpunkterstellung oder VM-Migration Daten offenlegen."
+  },
+  "CCSP-PLT-020": {
+    "question": "Welche Modulvalidierung nennt NIST SP 800-125 zur Verschlüsselung von Verwaltungsverkehr?",
+    "optionA": "Common Criteria EAL4",
+    "optionB": "SOC 2 Type 2",
+    "optionC": "ISO/IEC 27017",
+    "optionD": "FIPS 140-2",
+    "explanation": "NIST SP 800-125 empfiehlt, Verwaltungsverkehr der Virtualisierung mit nach FIPS 140-2 validierten Modulen zu verschlüsseln und Fernzugriffsschnittstellen durch eine Firewall einzuschränken."
+  },
+  "CCSP-PLT-021": {
+    "question": "Welche Hypervisorfunktion überwacht Arbeitsspeicher und Prozesse eines Gastsystems von außen?",
+    "optionA": "Introspektion",
+    "optionB": "Paravirtualisierung",
+    "optionC": "Livemigration",
+    "optionD": "Erstellen von Momentaufnahmen",
+    "explanation": "Introspektion ermöglicht dem Hypervisor, Verkehr, Speicher und Prozesse eines Gastsystems auch bei dessen Kompromittierung zu überwachen."
+  },
+  "CCSP-PLT-022": {
+    "question": "Warum steigt das Risiko inaktiver VM-Images laut NIST SP 800-125 mit der Zeit?",
+    "optionA": "Ihre Datenträger verschleißen",
+    "optionB": "Sie verpassen Updates",
+    "optionC": "Sie verlieren ihre Momentaufnahmen",
+    "optionD": "Sie belegen Hostarbeitsspeicher",
+    "explanation": "Ein ungenutztes Image ohne Updates ist bei jedem erneuten Laden anfälliger. Deshalb sollten Images erfasst und aktualisiert werden."
+  },
+  "CCSP-PLT-023": {
+    "question": "Ein Gastbetriebssystem hat ein ungenutztes virtuelles optisches Laufwerk und einen ungenutzten zweiten Netzwerkadapter. Was sollte laut NIST SP 800-125 getrennt werden?",
+    "optionA": "Nur das virtuelle Laufwerk",
+    "optionB": "Nur der Netzwerkadapter",
+    "optionC": "Das Laufwerk und der Netzwerkadapter",
+    "optionD": "Keines der Geräte",
+    "explanation": "NIST empfiehlt, ungenutzte virtuelle Hardware in jedem Gastbetriebssystem zu trennen. Genannt werden virtuelle Laufwerke und Netzwerkadapter außer der primären Schnittstelle."
+  },
+  "CCSP-PLT-024": {
+    "question": "Wonach sollten Container laut NIST SP 800-190 auf Hosts gruppiert werden?",
+    "optionA": "Nach CPU- und Speichernutzung",
+    "optionB": "Nach gemeinsamem Basisimage",
+    "optionC": "Nach Anzahl freigegebener Ports",
+    "optionD": "Nach Schutzbedarf",
+    "explanation": "Gruppiere Workloads so, dass jeder Hostkernel nur Workloads einer einzigen Schutzbedarfsstufe ausführt."
+  },
+  "CCSP-PLT-025": {
+    "question": "Ein laufender Container hat einen Fehler. Wie sollte er laut NIST SP 800-190 behoben werden?",
+    "optionA": "Container neu erstellen und ersetzen",
+    "optionB": "Im laufenden Betrieb per SSH patchen",
+    "optionC": "Mit mehr Arbeitsspeicher neu starten",
+    "optionD": "Momentaufnahme erstellen und dann patchen",
+    "explanation": "Container gelten als unveränderlich. Erstelle ein aktualisiertes Image und ersetze den Container, statt ihn im laufenden Betrieb zu patchen."
+  },
+  "CCSP-PLT-026": {
+    "question": "Welche Praxis für Image-Tags in Registrierungen empfiehlt NIST SP 800-190?",
+    "optionA": "Veränderliche latest-Tags",
+    "optionB": "Konkrete Versionstags",
+    "optionC": "Reine Datumstags",
+    "optionD": "Gar keine Tags",
+    "explanation": "Nutze konkrete Versionstags, statt dich auf latest zu verlassen. So führst du genau das geprüfte Image aus."
+  },
+  "CCSP-PLT-027": {
+    "question": "Welches Hostbetriebssystem bevorzugt NIST SP 800-190 für Container?",
+    "optionA": "Vollständiges Universal-Serverbetriebssystem",
+    "optionB": "Desktopbetriebssystem mit grafischer Oberfläche",
+    "optionC": "Minimales, containerspezifisches System",
+    "optionD": "Beliebiges System mit Virenschutz",
+    "explanation": "NIST bevorzugt minimale, containerspezifische Hostbetriebssysteme mit schreibgeschützten Dateisystemen und wenigen direkten Anmeldungen."
+  },
+  "CCSP-PLT-028": {
+    "question": "Wie sollte die Knotenmitgliedschaft im Orchestrator laut NIST SP 800-190 abgesichert werden?",
+    "optionA": "Verschlüsselte Verbindungen ohne Knotenauthentifizierung",
+    "optionB": "Knotenauthentifizierung über unverschlüsselte Verbindungen",
+    "optionC": "Gemeinsames Beitrittstoken je Cluster",
+    "optionD": "Gegenseitige Authentifizierung über verschlüsselte Verbindungen",
+    "explanation": "Sichere die Knotenmitgliedschaft mit verschlüsselten Verbindungen und gegenseitiger Authentifizierung. Nutze für Orchestratorbenutzer minimale Rechte und starke Authentifizierung."
+  },
+  "CCSP-PLT-029": {
+    "question": "Welche Vertrauensstufe verlangt laut NIST SP 800-63B Rev. 4 phishingresistente Authentifizierung?",
+    "optionA": "AAL3",
+    "optionB": "AAL2",
+    "optionC": "AAL1",
+    "optionD": "Alle drei Stufen",
+    "explanation": "AAL3 verlangt Phishingresistenz. Prüfinstanzen auf AAL2 müssen eine phishingresistente Option anbieten, aber nicht vorschreiben."
+  },
+  "CCSP-PLT-030": {
+    "question": "Welche Mindestlänge verlangt NIST SP 800-63B Rev. 4 für ein Kennwort als einzigen Faktor?",
+    "optionA": "8 Zeichen",
+    "optionB": "15 Zeichen",
+    "optionC": "12 Zeichen",
+    "optionD": "64 Zeichen",
+    "explanation": "Als einziger Faktor muss ein Kennwort mindestens 15 Zeichen haben, als Teil von MFA mindestens 8. Die zulässige Maximallänge sollte mindestens 64 Zeichen betragen."
+  },
+  "CCSP-PLT-031": {
+    "question": "Wie oft müssen Benutzer laut NIST SP 800-63B Rev. 4 ihre Kennwörter ändern?",
+    "optionA": "Alle 90 Tage",
+    "optionB": "Mindestens einmal im Jahr",
+    "optionC": "Nur bei Kompromittierung",
+    "optionD": "Bei jeder MFA-Zurücksetzung",
+    "explanation": "Regelmäßige Änderungen sind nicht vorgeschrieben. Nur bei Hinweisen auf eine Kompromittierung ist eine Änderung erforderlich."
+  },
+  "CCSP-PLT-032": {
+    "question": "Wie stuft NIST SP 800-63B Rev. 4 per SMS gesendete Einmalcodes ein?",
+    "optionA": "Phishingresistent",
+    "optionB": "Auf allen Stufen verboten",
+    "optionC": "Für AAL3 zugelassen",
+    "optionD": "Eingeschränkt",
+    "explanation": "Out-of-Band-Authentifizierung über das Telefonnetz einschließlich SMS ist eingeschränkt. Prüfinstanzen müssen Alternativen anbieten und Risikosignale abwägen."
+  },
+  "CCSP-PLT-033": {
+    "question": "Welcher Kanal ist für Out-of-Band-Authentifizierung nach NIST SP 800-63B Rev. 4 unzulässig?",
+    "optionA": "E-Mail",
+    "optionB": "SMS",
+    "optionC": "Festnetzanruf",
+    "optionD": "Smartphone-App",
+    "explanation": "E-Mail ist für Out-of-Band-Authentifizierung unzulässig. SMS und Sprachanrufe über das Telefonnetz sind eingeschränkt erlaubt. Eine Smartphone-App ist ein übliches Out-of-Band-Mittel."
+  },
+  "CCSP-PLT-034": {
+    "question": "Wie darf Biometrie nach NIST SP 800-63B Rev. 4 eingesetzt werden?",
+    "optionA": "Als einziger Faktor bei AAL1",
+    "optionB": "Mit einem physischen Authentifikator",
+    "optionC": "Mit einem Kennwort als zweitem Faktor",
+    "optionD": "Mit einer Sicherheitsfrage",
+    "explanation": "Biometrie allein ist kein Authentifikator. Sie darf nur bei MFA mit einem physischen Authentifikator verwendet werden, nicht zusammen mit einem Kennwort oder einer Frage."
+  },
+  "CCSP-PLT-035": {
+    "question": "Was ist bei NIST KEINE Reaktionsoption auf ein negatives Risiko?",
+    "optionA": "Akzeptieren",
+    "optionB": "Teilen",
+    "optionC": "Verstärken",
+    "optionD": "Vermeiden",
+    "explanation": "Für negative Risiken gibt es Akzeptieren, Vermeiden, Mindern, Teilen und Übertragen. Verstärken ist in NISTIR 8286 eine Option für positive Risiken."
+  },
+  "CCSP-PLT-036": {
+    "question": "Auf wen erstreckt sich laut NIST SP 800-144 das Insiderrisiko in der Cloud zusätzlich?",
+    "optionA": "Beschäftigte und Auftragnehmer des Kunden",
+    "optionB": "Administratoren und Prüfer des Kunden",
+    "optionC": "Prüfer und Aufsichtsbehörden",
+    "optionD": "Beschäftigte und Subunternehmer des Anbieters",
+    "explanation": "In einer Public Cloud umfasst das Insiderrisiko das Personal des Anbieters, seine Subunternehmer und sogar andere Kunden."
+  },
+  "CCSP-APP-001": {
+    "question": "Welches Risiko steht in den OWASP Top 10:2025 auf Platz A01?",
+    "optionA": "Broken Access Control",
+    "optionB": "Security Misconfiguration",
+    "optionC": "Injection",
+    "optionD": "Cryptographic Failures",
+    "explanation": "Broken Access Control steht 2025 auf A01. Security Misconfiguration liegt auf A02 und Injection auf A05."
+  },
+  "CCSP-APP-002": {
+    "question": "Welche Kategorie steht in den OWASP Top 10:2025 auf Platz A03?",
+    "optionA": "Vulnerable and Outdated Components",
+    "optionB": "Software Supply Chain Failures",
+    "optionC": "Authentication Failures",
+    "optionD": "Server-Side Request Forgery",
+    "explanation": "A03:2025 ist Software Supply Chain Failures. Insecure Design steht auf A06 und Authentication Failures auf A07."
+  },
+  "CCSP-APP-003": {
+    "question": "Welche Kategorie belegt in den OWASP Top 10:2025 den letzten Platz A10?",
+    "optionA": "Server-Side Request Forgery",
+    "optionB": "Security Logging and Alerting Failures",
+    "optionC": "Mishandling of Exceptional Conditions",
+    "optionD": "Vulnerable and Outdated Components",
+    "explanation": "A10:2025 ist Mishandling of Exceptional Conditions. Security Logging and Alerting Failures steht auf A09."
+  },
+  "CCSP-APP-004": {
+    "question": "Eine API liefert beliebige Rechnungen, wenn ein Benutzer die ID in der URL ändert. Welches OWASP-API-Risiko ist das?",
+    "optionA": "Fehlerhafte Autorisierung auf Funktionsebene",
+    "optionB": "Unsichere Nutzung von APIs",
+    "optionC": "Unzureichende Inventarverwaltung",
+    "optionD": "Fehlerhafte Autorisierung auf Objektebene",
+    "explanation": "Bei API1:2023 fehlt die Prüfung, ob der Aufrufer das konkrete Objekt hinter der ID abrufen darf. Die Autorisierung auf Funktionsebene betrifft den Zugriff auf Verwaltungsfunktionen."
+  },
+  "CCSP-APP-005": {
+    "question": "Welches Risiko der OWASP API Top 10 2023 betrifft weiterhin erreichbare veraltete oder Debug-Endpunkte?",
+    "optionA": "Unzureichende Inventarverwaltung",
+    "optionB": "Sicherheitsfehlkonfiguration",
+    "optionC": "Fehlerhafte Authentifizierung",
+    "optionD": "Unbeschränkter Ressourcenverbrauch",
+    "explanation": "API9:2023 umfasst lückenhafte Dokumentation und nicht erfasste Hosts oder Versionen einschließlich veralteter Endpunkte und Debug-Endpunkte."
+  },
+  "CCSP-APP-006": {
+    "question": "Eine API ruft eine vom Benutzer angegebene URL ungeprüft ab. Welches OWASP-API-Risiko von 2023 trifft zu?",
+    "optionA": "Unsichere Nutzung von APIs",
+    "optionB": "Server-Side Request Forgery",
+    "optionC": "Fehlerhafte Authentifizierung",
+    "optionD": "Missbrauch sensibler Geschäftsabläufe",
+    "explanation": "API7:2023 (SSRF) liegt vor, wenn eine API entfernte Ressourcen ohne Prüfung des URI abruft. Unsichere API-Nutzung bedeutet, Daten fremder APIs zu vertrauen."
+  },
+  "CCSP-APP-007": {
+    "question": "Welches Risiko steht in den OWASP Top 10 für LLM-Anwendungen 2025 auf Platz LLM01?",
+    "optionA": "Sensitive Information Disclosure",
+    "optionB": "Excessive Agency",
+    "optionC": "Prompt Injection",
+    "optionD": "Data and Model Poisoning",
+    "explanation": "LLM01:2025 ist Prompt Injection. Dabei verändern Prompts das Modellverhalten auf unbeabsichtigte Weise."
+  },
+  "CCSP-APP-008": {
+    "question": "Ein LLM-Agent kann Datensätze löschen, mit denen er nie arbeiten muss. Welches OWASP-LLM-Risiko ist das?",
+    "optionA": "Offenlegung des Systemprompts",
+    "optionB": "Unbegrenzter Verbrauch",
+    "optionC": "Unsachgemäße Ausgabeverarbeitung",
+    "optionD": "Übermäßige Handlungsbefugnis",
+    "explanation": "LLM06:2025 (Excessive Agency) bedeutet, LLM-basierten Systemen mehr Autonomie oder Berechtigungen als nötig zu geben."
+  },
+  "CCSP-APP-009": {
+    "question": "Welche Art von Prompt Injection liegt bei schädlichen Anweisungen vor, die in einer vom Modell gelesenen Webseite versteckt sind?",
+    "optionA": "Indirekt",
+    "optionB": "Direkt",
+    "optionC": "Reflektiert",
+    "optionD": "Gespeichert",
+    "explanation": "NIST AI 100-2 bezeichnet versteckte Anweisungen in externen Inhalten wie Webseiten oder abgerufenen Dokumenten als indirekte Prompt Injection."
+  },
+  "CCSP-APP-010": {
+    "question": "Eine App führt den von einem LLM zurückgegebenen Code ungeprüft aus. Welches OWASP-LLM-Risiko von 2025 trifft zu?",
+    "optionA": "Fehlinformationen in Antworten",
+    "optionB": "Unsachgemäße Ausgabeverarbeitung",
+    "optionC": "Schwachstellen bei Vektoren und Einbettungen",
+    "optionD": "Offenlegung des Systemprompts",
+    "explanation": "LLM05:2025 betrifft Modellausgaben, die vor der Verwendung nicht validiert oder bereinigt werden."
+  },
+  "CCSP-APP-011": {
+    "question": "Welche OWASP-ASVS-Stufe wird für die meisten Anwendungen empfohlen?",
+    "optionA": "Stufe 1",
+    "optionB": "Stufe 3",
+    "optionC": "Stufe 2",
+    "optionD": "Stufe 4",
+    "explanation": "Stufe 2 eignet sich für Anwendungen mit sensiblen Daten und wird für die meisten Anwendungen empfohlen. ASVS hat drei Stufen."
+  },
+  "CCSP-APP-012": {
+    "question": "Welche ASVS-Stufe passt zu Apps für Transaktionen mit hohen Werten oder sensible medizinische Daten?",
+    "optionA": "Stufe 1",
+    "optionB": "Stufe 2",
+    "optionC": "Stufe 2 mit SAST",
+    "optionD": "Stufe 3",
+    "explanation": "Stufe 3 gilt für besonders kritische Anwendungen mit höchsten Vertrauensanforderungen."
+  },
+  "CCSP-APP-013": {
+    "question": "Welche Gruppe von Praktiken im NIST SSDF enthält Bedrohungsmodellierung und Codeprüfung?",
+    "optionA": "Produce Well-Secured Software",
+    "optionB": "Prepare the Organization",
+    "optionC": "Protect the Software",
+    "optionD": "Respond to Vulnerabilities",
+    "explanation": "Bedrohungsmodellierung (PW.1) und Codeprüfung (PW.7) gehören zu „Produce Well-Secured Software“."
+  },
+  "CCSP-APP-014": {
+    "question": "Was sollen Teams laut SSDF-Praktik PS.3 für jede Softwareversion aufbewahren?",
+    "optionA": "Zugriffs- und Anmeldeprotokolle der Entwickler",
+    "optionB": "Integritäts- und Herkunftsdaten",
+    "optionC": "Notizen zu Peer-Review und Freigabe",
+    "optionD": "Berichte zu Testabdeckung und Linting",
+    "explanation": "PS.3 sieht die Archivierung jeder Version mit ihren Dateien sowie Integritäts- und Herkunftsdaten vor, etwa einer Softwarestückliste."
+  },
+  "CCSP-APP-015": {
+    "question": "Welche Testmethode analysiert Quell- oder Bytecode, ohne die Anwendung auszuführen?",
+    "optionA": "DAST",
+    "optionB": "IAST",
+    "optionC": "SAST",
+    "optionD": "RASP",
+    "explanation": "Statische Anwendungssicherheitstests lesen Quell-, Binär- oder Bytecode, ohne ihn auszuführen."
+  },
+  "CCSP-APP-016": {
+    "question": "Welche Testmethode greift eine laufende Web-App von außen ohne Zugriff auf den Quellcode an?",
+    "optionA": "SAST",
+    "optionB": "SCA",
+    "optionC": "IAST",
+    "optionD": "DAST",
+    "explanation": "Dynamische Tests betrachten die laufende App als Blackbox und simulieren Angriffe von außen."
+  },
+  "CCSP-APP-017": {
+    "question": "Welche Methode lokalisiert die anfällige Codezeile über einen Agent in der laufenden App?",
+    "optionA": "IAST",
+    "optionB": "DAST",
+    "optionC": "SAST",
+    "optionD": "Fuzzing",
+    "explanation": "Interaktive Tests instrumentieren die laufende App während der Testausführung und können so die genaue Zeile und den Datenfluss zeigen."
+  },
+  "CCSP-APP-018": {
+    "question": "Welches Tool findet bekannte Schwachstellen und Lizenzprobleme in Open-Source-Abhängigkeiten?",
+    "optionA": "Statische Codeanalyse",
+    "optionB": "Analyse der Softwarezusammensetzung",
+    "optionC": "Selbstschutz zur Laufzeit",
+    "optionD": "Dynamischer Anwendungsscan",
+    "explanation": "Die Software Composition Analysis inventarisiert Open-Source- und Drittanbieterkomponenten, kennzeichnet bekannte Schwachstellen und Lizenzen und kann eine Softwarestückliste (SBOM) erstellen."
+  },
+  "CCSP-APP-019": {
+    "question": "Welche Schwäche nennt der GSA-Testleitfaden für SAST-Tools?",
+    "optionA": "Laufende App nötig",
+    "optionB": "Keine Anzeige von Codezeilen",
+    "optionC": "Viele Fehlalarme",
+    "optionD": "Nur Open Source abgedeckt",
+    "explanation": "SAST hat ein hohes Fehlalarmrisiko und erfordert Feinabstimmung. Eine laufende App ist für DAST nötig."
+  },
+  "CCSP-APP-020": {
+    "question": "Welches Tool ist laut GSA-Leitfaden eine Schutzmaßnahme statt eines Testwerkzeugs?",
+    "optionA": "IAST",
+    "optionB": "DAST",
+    "optionC": "SCA",
+    "optionD": "RASP",
+    "explanation": "Runtime Application Self-Protection arbeitet in der Laufzeitumgebung und blockiert Angriffe in Echtzeit. Das dient dem Schutz statt der Prüfung."
+  },
+  "CCSP-APP-021": {
+    "question": "Welche Technik aus NISTIR 8397 nutzt viele lange, leere oder ungewöhnliche Eingaben, um Abstürze zu finden?",
+    "optionA": "Fuzzing",
+    "optionB": "Codeprüfung",
+    "optionC": "Regressionstests",
+    "optionD": "Bedrohungsmodellierung",
+    "explanation": "Fuzzing erzeugt mit automatisierten Tools zahlreiche ungewöhnliche Eingaben, die Abstürze und andere Fehler aufdecken können."
+  },
+  "CCSP-APP-022": {
+    "question": "Was empfiehlt NISTIR 8397 zum Auffinden fest einprogrammierter Kennwörter und Schlüssel?",
+    "optionA": "Fuzz-Testumgebungen",
+    "optionB": "Heuristische Scanner",
+    "optionC": "Lasttestwerkzeuge",
+    "optionD": "Berichte zur Codeabdeckung",
+    "explanation": "Heuristische Tools durchsuchen Code nach fest eingebauten Geheimnissen und markieren verdächtige Stellen zur manuellen Prüfung. Fuzzing, Lasttests und Abdeckungsberichte betreffen Verhalten oder Testumfang statt Geheimnisse im Code."
+  },
+  "CCSP-APP-023": {
+    "question": "Welche Anweisungsabdeckung strebt NISTIR 8397 bei codebasierten Testfällen an?",
+    "optionA": "Mindestens 50 %",
+    "optionB": "Mindestens 95 %",
+    "optionC": "Mindestens 80 %",
+    "optionD": "Genau 100 %",
+    "explanation": "Strukturelle Testfälle werden ergänzt, bis mindestens 80 % der Anweisungen abgedeckt sind."
+  },
+  "CCSP-APP-024": {
+    "question": "Welche Tests nach NISTIR 8397 bestätigen, dass früher entdeckte Fehler behoben bleiben?",
+    "optionA": "Blackbox-Testfälle aus Spezifikationen",
+    "optionB": "Fuzz-Testfälle",
+    "optionC": "Codebasierte Strukturtests",
+    "optionD": "Historische Testfälle",
+    "explanation": "Historische Testfälle oder Regressionstests prüfen, dass frühere Fehler nicht erneut auftreten."
+  },
+  "CCSP-APP-025": {
+    "question": "Ein Benutzer bestreitet eine Handlung und das System kann das Gegenteil nicht beweisen. Welche STRIDE-Bedrohung ist das?",
+    "optionA": "Abstreiten",
+    "optionB": "Identitätsvortäuschung",
+    "optionC": "Manipulation",
+    "optionD": "Offenlegung von Informationen",
+    "explanation": "Beim Abstreiten kann das System die bestrittene Handlung nicht nachweisen. Nichtabstreitbarkeit wirkt dem entgegen."
+  },
+  "CCSP-APP-026": {
+    "question": "Ein Benutzer ohne besondere Rechte erhält Administratorrechte auf einem Server. Welche STRIDE-Kategorie passt?",
+    "optionA": "Identitätsvortäuschung",
+    "optionB": "Rechteausweitung",
+    "optionC": "Dienstverweigerungsangriff",
+    "optionD": "Datenmanipulation",
+    "explanation": "Bei einer Rechteausweitung erlangt ein Benutzer ohne besondere Rechte privilegierten Zugriff."
+  },
+  "CCSP-APP-027": {
+    "question": "Welche STRIDE-Bedrohung beschreibt die Anmeldung mit dem gestohlenen Kennwort eines anderen Benutzers?",
+    "optionA": "Abstreiten",
+    "optionB": "Rechteausweitung",
+    "optionC": "Identitätsvortäuschung",
+    "optionD": "Offenlegung von Informationen",
+    "explanation": "Identitätsvortäuschung (Spoofing) ist die unbefugte Nutzung fremder Authentifizierungsinformationen wie Benutzername und Kennwort."
+  },
+  "CCSP-APP-028": {
+    "question": "Welche Partei stellt in SAML Assertions über einen Benutzer aus?",
+    "optionA": "Dienstanbieter (SP)",
+    "optionB": "Vertrauende Partei",
+    "optionC": "OAuth-Ressourcenserver",
+    "optionD": "Identitätsanbieter",
+    "explanation": "Der Identitätsanbieter stellt die Assertions aus. Der Dienstanbieter ist die vertrauende Partei, die sie verarbeitet."
+  },
+  "CCSP-APP-029": {
+    "question": "Was ergänzt OpenID Connect gegenüber OAuth 2.0?",
+    "optionA": "Authentifizierung von Endbenutzern",
+    "optionB": "Delegierte API-Autorisierung",
+    "optionC": "Austausch von XML-Assertions",
+    "optionD": "Unterstützung für Hardwaretoken",
+    "explanation": "OAuth 2.0 gewährt Ressourcenzugriff, sagt aber nichts darüber aus, ob sich der Benutzer authentifiziert hat. OIDC ergänzt diese Identitätsebene."
+  },
+  "CCSP-APP-030": {
+    "question": "Welches Token geht bei OAuth 2.0 nur an den Autorisierungsserver und nie an Ressourcenserver?",
+    "optionA": "Zugriffstoken",
+    "optionB": "Aktualisierungstoken",
+    "optionC": "OpenID-ID-Token",
+    "optionD": "Bearer-Assertion",
+    "explanation": "Laut RFC 6749 werden Aktualisierungstoken ausschließlich beim Autorisierungsserver verwendet, um neue Zugriffstoken zu erhalten."
+  },
+  "CCSP-APP-031": {
+    "question": "Welches Format nutzt ein ID-Token bei OpenID Connect?",
+    "optionA": "SAML-Assertion",
+    "optionB": "X.509-Zertifikat",
+    "optionC": "JSON Web Token",
+    "optionD": "Kerberos-Ticket",
+    "explanation": "Das ID-Token ist ein signiertes JWT mit Claims wie iss, sub, aud und exp."
+  },
+  "CCSP-APP-032": {
+    "question": "Was ist KEIN Aussagetyp in einer SAML-Assertion?",
+    "optionA": "Authentifizierung",
+    "optionB": "Attribut",
+    "optionC": "Autorisierungsentscheidung",
+    "optionD": "Tokenaktualisierung",
+    "explanation": "SAML-Assertions enthalten Aussagen zu Authentifizierung, Attributen und Autorisierungsentscheidungen. Tokenaktualisierung ist ein OAuth-Konzept."
+  },
+  "CCSP-OPS-001": {
+    "question": "Ein Team stellt eine aktualisierte Konfiguration bereit. Was muss laut NIST SP 800-128 geschehen, damit sie die vereinbarte Baseline ersetzt?",
+    "optionA": "Änderungskontrollprozess abschließen",
+    "optionB": "Bereitstellung im Ressourceninventar erfassen",
+    "optionC": "Konformitätsprüfung der Konfiguration bestehen",
+    "optionD": "Nächsten geplanten Patchzyklus abschließen",
+    "explanation": "Die Baseline besteht aus formal vereinbarten Spezifikationen. Selbst nach erfolgreicher Bereitstellung erfordert ihre Ablösung eine Änderungskontrolle."
+  },
+  "CCSP-OPS-002": {
+    "question": "Wer genehmigt laut NIST SP 800-128 Konfigurationsänderungen?",
+    "optionA": "Verantwortlicher des Konfigurationselements",
+    "optionB": "Gremium für Konfigurationskontrolle",
+    "optionC": "Security Operations Center",
+    "optionD": "Antragsteller der Systemänderung",
+    "explanation": "Das Configuration Control Board ist als Gremium zur Prüfung und Genehmigung von Änderungen befugt. Das sorgt für gegenseitige Kontrolle."
+  },
+  "CCSP-OPS-003": {
+    "question": "Wann sollte die Analyse der Sicherheitsauswirkungen einer Änderung idealerweise stattfinden?",
+    "optionA": "Während der Bereitstellung",
+    "optionB": "Beim nächsten jährlichen Audit",
+    "optionC": "Vor der Genehmigung der Änderung",
+    "optionD": "Nach dem nächsten Vorfall",
+    "explanation": "NIST SP 800-128 empfiehlt die Analyse möglichst vor Genehmigung und Umsetzung sowie eine anschließende Nachprüfung."
+  },
+  "CCSP-OPS-004": {
+    "question": "Welche Phase nach NIST SP 800-128 erkennt Systeme, die von der genehmigten Baseline abweichen?",
+    "optionA": "Planung",
+    "optionB": "Identifikation und Umsetzung",
+    "optionC": "Änderungskontrolle",
+    "optionD": "Überwachung",
+    "explanation": "Die Überwachungsphase prüft die Einhaltung der Baseline und erkennt undokumentierte Komponenten, Fehlkonfigurationen und unbefugte Änderungen."
+  },
+  "CCSP-OPS-005": {
+    "question": "Wie nennt NIST SP 800-128 mehrere Komponenten, die als eine Einheit verwaltet werden?",
+    "optionA": "Konfigurationselement",
+    "optionB": "Baseline",
+    "optionC": "Änderungspaket",
+    "optionD": "Ressourcengruppe",
+    "explanation": "Ein Konfigurationselement bündelt für das Konfigurationsmanagement bestimmte Komponenten und behandelt sie als eine Einheit."
+  },
+  "CCSP-OPS-006": {
+    "question": "Benötigt eine Notfalländerung nach NIST SP 800-128 ebenfalls eine Analyse der Sicherheitsauswirkungen?",
+    "optionA": "Ja, sobald sie produktiv ist",
+    "optionB": "Ja, möglichst vorher",
+    "optionC": "Nein, Notfälle sind ausgenommen",
+    "optionD": "Nein, eine spätere Prüfung ersetzt sie",
+    "explanation": "Auch bei Notfalländerungen erfolgt die Analyse idealerweise vor Genehmigung und Umsetzung. Nach der Änderung folgt eine Nachprüfung."
+  },
+  "CCSP-OPS-007": {
+    "question": "Wofür legt ISO/IEC 20000-1 Anforderungen fest?",
+    "optionA": "Informationssicherheitssysteme",
+    "optionB": "Qualitätsmanagementsysteme",
+    "optionC": "Servicemanagementsysteme",
+    "optionD": "Geschäftskontinuitätssysteme",
+    "explanation": "ISO/IEC 20000-1:2018 legt Anforderungen an Aufbau, Betrieb, Pflege und Verbesserung eines Servicemanagementsystems fest. Der CCSP-Prüfungsplan nennt die Norm bei den betrieblichen Kontrollen."
+  },
+  "CCSP-OPS-008": {
+    "question": "Wie lautet die richtige Reihenfolge des forensischen Prozesses nach NIST SP 800-86?",
+    "optionA": "Untersuchen, sammeln, analysieren, berichten",
+    "optionB": "Sammeln, analysieren, untersuchen, berichten",
+    "optionC": "Analysieren, sammeln, untersuchen, berichten",
+    "optionD": "Sammeln, untersuchen, analysieren, berichten",
+    "explanation": "Zuerst werden Daten gesammelt und zur Gewinnung relevanter Informationen untersucht. Die Analyse beantwortet die Fragen. Danach folgt der Bericht."
+  },
+  "CCSP-OPS-009": {
+    "question": "Welche Phase nach NIST SP 800-86 extrahiert relevante Daten aus dem gesammelten Material, ohne es zu verändern?",
+    "optionA": "Untersuchung",
+    "optionB": "Sammlung",
+    "optionC": "Analyse",
+    "optionD": "Berichterstattung",
+    "explanation": "Die Untersuchung gewinnt mithilfe automatisierter und manueller Verfahren relevante Daten aus dem gesammelten Material. Die Analyse zieht daraus Schlüsse."
+  },
+  "CCSP-OPS-010": {
+    "question": "Welche Daten sollten laut NIST SP 800-86 üblicherweise zuerst gesichert werden?",
+    "optionA": "Archivierte Sicherungen",
+    "optionB": "Flüchtige Daten",
+    "optionC": "Protokolldateien auf Datenträgern",
+    "optionD": "Nichtflüchtige Daten",
+    "explanation": "Flüchtige Daten gehen beim Ausschalten oder mit der Zeit verloren. Sie werden daher meist vor nichtflüchtigen Daten gesichert."
+  },
+  "CCSP-OPS-011": {
+    "question": "Welche ISO/IEC-Norm bietet Leitlinien zum Umgang mit möglichen digitalen Beweismitteln?",
+    "optionA": "ISO/IEC 27017",
+    "optionB": "ISO/IEC 27018",
+    "optionC": "ISO/IEC 27037",
+    "optionD": "ISO/IEC 20000-1",
+    "explanation": "ISO/IEC 27037 behandelt die Identifikation, Sammlung, Erfassung und Erhaltung digitaler Beweismittel."
+  },
+  "CCSP-OPS-012": {
+    "question": "Welche Fehlerraten können laut NIST SP 800-115 bei einem signaturbasierten Schwachstellenscanner für Anwendungen hoch sein?",
+    "optionA": "Nur die Falsch-Positiv-Rate",
+    "optionB": "Nur die Falsch-Negativ-Rate",
+    "optionC": "Keine der zwei Raten bei diesem Scannertyp",
+    "optionD": "Die Falsch-Positiv- und die Falsch-Negativ-Rate",
+    "explanation": "Automatisierte Prüfungen können nicht vorhandene Probleme melden und vorhandene übersehen. NIST weist auf beide Fehlerarten hin."
+  },
+  "CCSP-OPS-013": {
+    "question": "Warum empfiehlt NIST SP 800-115 zusätzlich zu Scans Penetrationstests?",
+    "optionA": "Um das Zusammenspiel von Schwachstellen zu zeigen",
+    "optionB": "Um mehr offene Ports zu finden",
+    "optionC": "Um das Patchmanagement zu ersetzen",
+    "optionD": "Um jede Dienstbeeinträchtigung zu vermeiden",
+    "explanation": "Scanner betrachten Schwachstellen einzeln. Penetrationstests zeigen das Gesamtrisiko bei Verkettung mehrerer Schwachstellen."
+  },
+  "CCSP-OPS-014": {
+    "question": "Verdeckte Tests laufen ohne Wissen des IT-Personals. Wer muss sie trotzdem genehmigen?",
+    "optionA": "Der IT-Helpdesk",
+    "optionB": "Die oberste Führungsebene",
+    "optionC": "Externe Prüfer",
+    "optionD": "Nur die Tester",
+    "explanation": "Laut NIST SP 800-115 erfolgen verdeckte Tests ohne Wissen des IT-Personals, aber mit vollem Wissen und Einverständnis der obersten Führungsebene."
+  },
+  "CCSP-OPS-015": {
+    "question": "Ein Sicherheitsprüfer untersucht vorhandene Protokolle und Firewallregeln. Zu welcher Kategorie nach NIST SP 800-115 gehört das?",
+    "optionA": "Verfahren zur Zielidentifikation",
+    "optionB": "Verfahren zur Schwachstellenvalidierung",
+    "optionC": "Überprüfungsverfahren",
+    "optionD": "Penetrationstests",
+    "explanation": "Protokoll- und Regelwerksprüfungen sind passive Überprüfungsverfahren. Der Prüfer untersucht vorhandene Informationen, ohne das System aktiv zu testen."
+  },
+  "CCSP-OPS-016": {
+    "question": "Welche Funktionen des CSF 2.0 bilden laut NIST SP 800-61 Rev. 3 die Ebene der Vorfallreaktion?",
+    "optionA": "Govern, Identify, Protect",
+    "optionB": "Identify, Protect, Detect",
+    "optionC": "Protect, Respond, Recover",
+    "optionD": "Detect, Respond, Recover",
+    "explanation": "Detect, Respond und Recover bilden die Vorfallreaktion. Govern, Identify und Protect bilden die Vorbereitungsebene."
+  },
+  "CCSP-OPS-017": {
+    "question": "Wo ordnet NIST SP 800-61 Rev. 3 gewonnene Erkenntnisse ein?",
+    "optionA": "Identify / Improvement",
+    "optionB": "Respond / Analysis",
+    "optionC": "Recover / Planning",
+    "optionD": "Govern / Oversight",
+    "explanation": "Erkenntnisse aus allen Funktionen fließen in die Kategorie Improvement (ID.IM) der Funktion Identify ein."
+  },
+  "CCSP-OPS-018": {
+    "question": "Wann sollten gewonnene Erkenntnisse laut NIST SP 800-61 Rev. 3 weitergegeben werden?",
+    "optionA": "Nach Abschluss der Wiederherstellung",
+    "optionB": "Sobald sie vorliegen",
+    "optionC": "Nur bei einer jährlichen Überprüfung",
+    "optionD": "Nur an Aufsichtsbehörden",
+    "explanation": "Rev. 3 empfiehlt häufig die Weitergabe, sobald Erkenntnisse vorliegen, statt den Abschluss der Wiederherstellung abzuwarten."
+  },
+  "CCSP-OPS-019": {
+    "question": "Welchen Funktionen des CSF 2.0 ordnet Rev. 3 die Vorbereitungsphase aus Rev. 2 zu?",
+    "optionA": "Identify, Detect, Respond",
+    "optionB": "Detect, Respond, Recover",
+    "optionC": "Govern, Identify, Protect",
+    "optionD": "Protect, Detect, Respond",
+    "explanation": "Rev. 3 ordnet die Vorbereitung Govern, Identify und Protect zu. Diese Funktionen unterstützen die Vorfallreaktion, ohne selbst Teil davon zu sein."
+  },
+  "CCSP-OPS-020": {
+    "question": "Was bietet ein SIEM zusätzlich zu einem einfachen Syslog-Server?",
+    "optionA": "Protokollrotation",
+    "optionB": "Zentrale Protokollspeicherung",
+    "optionC": "Zeitstempel für Einträge",
+    "optionD": "Ereigniskorrelation",
+    "explanation": "NIST SP 800-92 beschreibt ein SIEM als zentrale Protokollierung mit quellenübergreifender Ereigniskorrelation und Priorisierung bedeutsamer Ereignisse. Auch Syslog-Server speichern Protokolle zentral."
+  },
+  "CCSP-OPS-021": {
+    "question": "Wie heißt das Schließen einer Protokolldatei und Öffnen einer neuen bei Erreichen einer festgelegten Größe?",
+    "optionA": "Protokollrotation",
+    "optionB": "Protokollaggregation",
+    "optionC": "Beweissicherung von Protokollen",
+    "optionD": "Protokollnormalisierung",
+    "explanation": "Die Rotation schließt ein Protokoll nach Zeitplan oder beim Erreichen einer bestimmten Größe ab. So bleiben die Dateigrößen handhabbar."
+  },
+  "CCSP-OPS-022": {
+    "question": "Was muss ein Cloudanbieter als Business Associate laut HHS seinem Kunden melden?",
+    "optionA": "Sicherheitsverletzungen mit Bußgeldern",
+    "optionB": "Sicherheitsvorfälle, von denen er erfährt",
+    "optionC": "Physische Einbrüche an seinen Standorten",
+    "optionD": "Von HHS bestätigte Sicherheitsverletzungen",
+    "explanation": "Cloudanbieter müssen ihren Kunden gemäß dem Business Associate Agreement alle Sicherheitsvorfälle melden, von denen sie selbst erfahren."
+  },
+  "CCSP-OPS-023": {
+    "question": "Was muss ein Auftragsverarbeiter laut Artikel 33 DSGVO tun, sobald ihm eine Datenschutzverletzung bekannt wird?",
+    "optionA": "Betroffene binnen 72 Stunden informieren",
+    "optionB": "Die Behörde binnen 72 Stunden informieren",
+    "optionC": "Den Verantwortlichen unverzüglich informieren",
+    "optionD": "Die Prüfung durch den Verantwortlichen abwarten",
+    "explanation": "Der Auftragsverarbeiter informiert den Verantwortlichen unverzüglich. Der Verantwortliche meldet die Verletzung der Aufsichtsbehörde möglichst binnen 72 Stunden."
+  },
+  "CCSP-OPS-024": {
+    "question": "Wann sollten Hypervisorupdates nach NIST SP 800-125 installiert werden?",
+    "optionA": "In jährlichen Wartungsfenstern",
+    "optionB": "Nach allen Updates der Gastbetriebssysteme",
+    "optionC": "Nach einer Sicherheitsverletzung",
+    "optionD": "Bei Veröffentlichung durch den Hersteller",
+    "explanation": "NIST SP 800-125 empfiehlt die Installation von Hypervisorupdates, sobald der Hersteller sie veröffentlicht."
+  },
+  "CCSP-OPS-025": {
+    "question": "Was sollten Containerimages nach NIST SP 800-190 nicht enthalten?",
+    "optionA": "SSH- und Remote-Shell-Tools",
+    "optionB": "Einen Standardbenutzer ohne Root-Rechte",
+    "optionC": "Eine festgelegte Basisimageversion",
+    "optionD": "Kennzeichnungen zur Imageherkunft",
+    "explanation": "Images sollten weder SSH noch andere Remote-Shell-Tools enthalten. Der Betrieb ohne Root-Rechte und festgelegte Versionen sind bewährte Verfahren und gehören ins Image."
+  },
+  "CCSP-OPS-026": {
+    "question": "Wie sollte ausgehender Containerverkehr nach NIST SP 800-190 behandelt werden?",
+    "optionA": "Der Hostfirewall überlassen",
+    "optionB": "Mit containerspezifischen Tools einschränken",
+    "optionC": "Über die Imageregistrierung senden",
+    "optionD": "Protokollieren, aber offen lassen",
+    "explanation": "NIST SP 800-190 empfiehlt, ausgehenden Containerverkehr einzuschränken und zur Laufzeit einen Schutz einzusetzen, der Container erkennt."
+  },
+  "CCSP-OPS-027": {
+    "question": "Ein Team findet nicht genehmigte Container in der Entwicklung. Was sollte es damit tun?",
+    "optionA": "Erst im Produktivbetrieb scannen",
+    "optionB": "Ohne Scan löschen",
+    "optionC": "Jetzt wie genehmigte Container scannen",
+    "optionD": "Zur Prüfung beim nächsten Audit markieren",
+    "explanation": "Nicht genehmigte Container sollten insbesondere in der Entwicklung denselben Scans und Konfigurationsprüfungen unterliegen wie genehmigte."
+  },
+  "CCSP-OPS-028": {
+    "question": "Was leistet nach NIST SP 800-92 die Ebene der Protokollüberwachung?",
+    "optionA": "Erzeugung und Übertragung",
+    "optionB": "Analyse und Speicherung",
+    "optionC": "Rotation und Entsorgung",
+    "optionD": "Prüfung und Berichterstattung",
+    "explanation": "Die Infrastruktur umfasst Protokollerzeugung, Analyse und Speicherung sowie Überwachung. Bei der Überwachung dienen Konsolen der Prüfung und Berichterstattung. Hosts erzeugen Protokolle, Protokollserver analysieren und speichern sie."
+  },
+  "CCSP-OPS-029": {
+    "question": "Wie kann ein SIEM laut NIST SP 800-92 Hostdaten erfassen?",
+    "optionA": "Ohne Agents und mit Agents",
+    "optionB": "Mit Agents und manuellem Export",
+    "optionC": "Mit Paketmitschnitt und manuellem Export",
+    "optionD": "Ohne Agents und mit Paketmitschnitt",
+    "explanation": "SIEM-Produkte erfassen Daten ohne Agents oder über auf den Hosts installierte Agents."
+  },
+  "CCSP-OPS-030": {
+    "question": "Welche Objekte, die keine Komponenten sind, können laut NIST SP 800-128 Konfigurationselemente sein?",
+    "optionA": "Server oder Router",
+    "optionB": "Firmware oder Dokumentation",
+    "optionC": "Gruppen von Arbeitsstationen",
+    "optionD": "Das gesamte System",
+    "explanation": "NIST SP 800-128 nennt Firmware und Dokumentation als Objekte außerhalb der Komponenten. Server und Router sind Komponenten, mehrere Arbeitsstationen eine Komponentengruppe. Das Gesamtsystem ist ein eigener Fall."
+  },
+  "CCSP-OPS-031": {
+    "question": "Schreibt NIST SP 800-61 Rev. 3 einen bestimmten Lebenszyklus für die Vorfallreaktion vor?",
+    "optionA": "Ja, die Funktionen des CSF 2.0",
+    "optionB": "Ja, die vier Phasen von Rev. 2",
+    "optionC": "Nein, jedes passende Modell ist möglich",
+    "optionD": "Nein, aber es muss ein NIST-Modell sein",
+    "explanation": "Laut Rev. 3 dürfen Organisationen das für sie am besten geeignete Lebenszyklusmodell verwenden."
+  },
+  "CCSP-OPS-032": {
+    "question": "Was benötigen Scanner laut NIST SP 800-115, um auch neu bekannt gewordene Schwachstellen zu erkennen?",
+    "optionA": "Zugriff auf den Quellcode",
+    "optionB": "Administratorrechte auf Zielsystemen",
+    "optionC": "Schriftliche Einsatzregeln",
+    "optionD": "Signaturupdates",
+    "explanation": "Scanner gleichen Zielsysteme mit einer Datenbank bekannter Schwachstellen ab und sind daher auf häufig aktualisierte Signaturen angewiesen."
+  },
+  "CCSP-LEG-001": {
+    "question": "Wer bestimmt nach Artikel 4 DSGVO die Zwecke und Mittel der Verarbeitung personenbezogener Daten?",
+    "optionA": "Verantwortlicher",
+    "optionB": "Auftragsverarbeiter",
+    "optionC": "Betroffene Person",
+    "optionD": "Aufsichtsbehörde",
+    "explanation": "Der Verantwortliche entscheidet, warum und wie personenbezogene Daten verarbeitet werden. Ein Auftragsverarbeiter handelt in seinem Auftrag."
+  },
+  "CCSP-LEG-002": {
+    "question": "Ein SaaS-Unternehmen bearbeitet personenbezogene Daten ausschließlich nach Weisung eines Kunden. Welche Rolle hat es nach der DSGVO?",
+    "optionA": "Verantwortlicher",
+    "optionB": "Auftragsverarbeiter",
+    "optionC": "Gemeinsam Verantwortlicher",
+    "optionD": "Drittempfänger",
+    "explanation": "Wer personenbezogene Daten im Auftrag des Verantwortlichen verarbeitet, ist nach Artikel 4 Nr. 8 Auftragsverarbeiter."
+  },
+  "CCSP-LEG-003": {
+    "question": "Innerhalb welcher Frist sollte ein Verantwortlicher der Aufsichtsbehörde eine Datenschutzverletzung möglichst melden?",
+    "optionA": "24 Stunden",
+    "optionB": "48 Stunden",
+    "optionC": "72 Stunden",
+    "optionD": "30 Tage",
+    "explanation": "Artikel 33 Abs. 1 verlangt die unverzügliche Meldung möglichst innerhalb von 72 Stunden nach Bekanntwerden."
+  },
+  "CCSP-LEG-004": {
+    "question": "Wann muss ein Verantwortlicher nach Artikel 34 DSGVO Betroffene über eine Datenschutzverletzung informieren?",
+    "optionA": "Bei jeder Verletzung",
+    "optionB": "Nur bei mehr als 72 Stunden Verspätung",
+    "optionC": "Nur wenn Bußgelder anfallen",
+    "optionD": "Bei hohem Risiko für die Betroffenen",
+    "explanation": "Artikel 34 Abs. 1 verlangt die Benachrichtigung, wenn die Verletzung voraussichtlich ein hohes Risiko für die Rechte und Freiheiten der Betroffenen mit sich bringt."
+  },
+  "CCSP-LEG-005": {
+    "question": "Welches DSGVO-Instrument für konzerninterne Datenübermittlungen genehmigt eine Aufsichtsbehörde?",
+    "optionA": "Verbindliche interne Datenschutzvorschriften",
+    "optionB": "Angemessenheitsbeschluss",
+    "optionC": "Standardvertragsklauseln",
+    "optionD": "Auftragsverarbeitungsvertrag",
+    "explanation": "Die zuständige Aufsichtsbehörde genehmigt verbindliche interne Datenschutzvorschriften im Kohärenzverfahren. Diese Vorschriften müssen rechtlich bindend sein."
+  },
+  "CCSP-LEG-006": {
+    "question": "Wann dürfen personenbezogene Daten ohne besondere Genehmigung in ein Drittland übermittelt werden?",
+    "optionA": "Nach einer Datenschutz-Folgenabschätzung",
+    "optionB": "Nach einem Angemessenheitsbeschluss",
+    "optionC": "Bei verschlüsselten Daten",
+    "optionD": "Bei Zustimmung des Datenschutzbeauftragten",
+    "explanation": "Nach Artikel 45 ist eine Übermittlung möglich, wenn die Kommission für das Ziel ein angemessenes Schutzniveau festgestellt hat."
+  },
+  "CCSP-LEG-007": {
+    "question": "Wann verlangt Artikel 35 DSGVO eine Datenschutz-Folgenabschätzung?",
+    "optionA": "Nach jeder Datenschutzverletzung",
+    "optionB": "Einmal jährlich für jedes System",
+    "optionC": "Vor einer Verarbeitung mit voraussichtlich hohem Risiko",
+    "optionD": "Nur bei besonderen Datenkategorien",
+    "explanation": "Eine Datenschutz-Folgenabschätzung ist vor einer Verarbeitung nötig, die voraussichtlich ein hohes Risiko für die Rechte und Freiheiten von Personen mit sich bringt."
+  },
+  "CCSP-LEG-008": {
+    "question": "Was ist KEIN Grundsatz nach Artikel 5 Abs. 1 DSGVO?",
+    "optionA": "Speicherbegrenzung",
+    "optionB": "Zweckbindung",
+    "optionC": "Datenminimierung",
+    "optionD": "Datenübertragbarkeit",
+    "explanation": "Datenübertragbarkeit ist ein Betroffenenrecht nach Artikel 20. Artikel 5 Abs. 1 nennt Rechtmäßigkeit, Verarbeitung nach Treu und Glauben und Transparenz, Zweckbindung, Datenminimierung, Richtigkeit, Speicherbegrenzung sowie Integrität und Vertraulichkeit."
+  },
+  "CCSP-LEG-009": {
+    "question": "Welcher DSGVO-Grundsatz begrenzt die Aufbewahrungsdauer personenbezogener Daten in identifizierbarer Form?",
+    "optionA": "Speicherbegrenzung",
+    "optionB": "Datenminimierung",
+    "optionC": "Richtigkeit",
+    "optionD": "Zweckbindung",
+    "explanation": "Speicherbegrenzung erlaubt die Aufbewahrung in identifizierbarer Form nur so lange wie nötig. Datenminimierung begrenzt die erhobene Menge."
+  },
+  "CCSP-LEG-010": {
+    "question": "Ein US-Verantwortlicher ohne EU-Niederlassung beobachtet Onlineverhalten. Welcher Ort ist für Artikel 3 Abs. 2 Buchst. b DSGVO maßgeblich?",
+    "optionA": "Das Land der Staatsangehörigkeit der Person",
+    "optionB": "Der Aufenthaltsort der Person beim Surfen",
+    "optionC": "Der Speicherort der Browserdaten",
+    "optionD": "Der Ort der Verhaltensanalyse durch das Unternehmen",
+    "explanation": "Die Person muss sich in der EU aufhalten und das beobachtete Verhalten muss dort stattfinden. Staatsangehörigkeit und Serverstandort bestimmen diesen Bezug nicht."
+  },
+  "CCSP-LEG-011": {
+    "question": "Was gehört NICHT zu den zehn PIPEDA-Grundsätzen des fairen Umgangs mit Informationen?",
+    "optionA": "Rechenschaftspflicht",
+    "optionB": "Beschränkung der Datenerhebung",
+    "optionC": "Datenlokalisierung",
+    "optionD": "Möglichkeit, die Einhaltung anzufechten",
+    "explanation": "Zu den zehn Grundsätzen gehören Rechenschaftspflicht, Beschränkung der Erhebung und die Möglichkeit, die Einhaltung anzufechten. Datenlokalisierung gehört nicht dazu."
+  },
+  "CCSP-LEG-012": {
+    "question": "Was schützt FERPA?",
+    "optionA": "Gesundheitsakten",
+    "optionB": "Finanzunterlagen",
+    "optionC": "Personalakten",
+    "optionD": "Bildungsunterlagen",
+    "explanation": "FERPA gibt Eltern und anspruchsberechtigten Lernenden Rechte an Bildungsunterlagen, darunter Einsicht und eine gewisse Kontrolle über die Weitergabe."
+  },
+  "CCSP-LEG-013": {
+    "question": "Was muss vorliegen, bevor eine von HIPAA erfasste Einrichtung ePHI bei einem Cloudanbieter speichert?",
+    "optionA": "Business Associate Agreement",
+    "optionB": "Data Processing Agreement",
+    "optionC": "Standardvertragsklauseln",
+    "optionD": "Rahmendienstleistungsvertrag",
+    "explanation": "HHS verlangt ein Business Associate Agreement mit dem Cloudanbieter, bevor dieser ePHI erstellt, empfängt, speichert oder überträgt."
+  },
+  "CCSP-LEG-014": {
+    "question": "Welche Organisation entwickelte die von FERC genehmigten CIP-Zuverlässigkeitsstandards zur Cybersicherheit?",
+    "optionA": "NIST",
+    "optionB": "NERC",
+    "optionC": "ISO",
+    "optionD": "PCI SSC",
+    "explanation": "NERC entwickelte als zertifizierte Electric Reliability Organization die CIP-Standards. FERC genehmigte sie mit Order Nr. 706."
+  },
+  "CCSP-LEG-015": {
+    "question": "Was behandelt ISO/IEC 27018?",
+    "optionA": "Cloudkontrollen für Anbieter und Kunden",
+    "optionB": "Sicherheit in Lieferantenbeziehungen",
+    "optionC": "Personenbezogene Daten in Public Clouds mit Auftragsverarbeitung",
+    "optionD": "Umgang mit digitalen Beweismitteln",
+    "explanation": "ISO/IEC 27018 gibt Empfehlungen zum Schutz personenbezogener Daten in Public Clouds, die als Auftragsverarbeiter handeln. Kontrollen für Anbieter und Kunden behandelt ISO/IEC 27017."
+  },
+  "CCSP-LEG-016": {
+    "question": "Welche Norm ergänzt ISO/IEC 27002 um cloudspezifische Kontrollen für Anbieter und Kunden?",
+    "optionA": "ISO/IEC 27018",
+    "optionB": "ISO/IEC 27036",
+    "optionC": "ISO/IEC 27050",
+    "optionD": "ISO/IEC 27017",
+    "explanation": "ISO/IEC 27017 ergänzt auf Grundlage von ISO/IEC 27002 Hinweise zur Umsetzung in der Cloud und neue Cloudkontrollen."
+  },
+  "CCSP-LEG-017": {
+    "question": "Welche ISO/IEC-Normenreihe behandelt die elektronische Beweiserhebung bei gespeicherten Informationen?",
+    "optionA": "ISO/IEC 27050",
+    "optionB": "ISO/IEC 27037",
+    "optionC": "ISO/IEC 27001",
+    "optionD": "ISO/IEC 20000",
+    "explanation": "ISO/IEC 27050 behandelt die elektronische Beweiserhebung (eDiscovery) bei elektronisch gespeicherten Informationen vom Auffinden und Sichern bis zur Vorlage."
+  },
+  "CCSP-LEG-018": {
+    "question": "Welche ISO/IEC-Reihe behandelt Cybersicherheit in Lieferantenbeziehungen?",
+    "optionA": "ISO/IEC 27002",
+    "optionB": "ISO/IEC 27036",
+    "optionC": "ISO/IEC 27035",
+    "optionD": "ISO/IEC 27701",
+    "explanation": "ISO/IEC 27036 bietet Leitlinien zum Informationsschutz in Lieferantenbeziehungen aus Sicht der Käufer und der Lieferanten."
+  },
+  "CCSP-LEG-019": {
+    "question": "Welcher SOC-Bericht behandelt Kontrollen mit Bedeutung für die Finanzberichterstattung einer Nutzerorganisation?",
+    "optionA": "SOC 2",
+    "optionB": "SOC 3",
+    "optionC": "SOC 1",
+    "optionD": "SOC 2 Type 2",
+    "explanation": "SOC 1 behandelt Kontrollen, die für die interne Kontrolle der Finanzberichterstattung von Nutzerorganisationen relevant sind. SOC 2 und SOC 3 behandeln die Trust-Services-Kategorien."
+  },
+  "CCSP-LEG-020": {
+    "question": "Was ergänzt ein SOC 2-Bericht Typ 2 gegenüber Typ 1?",
+    "optionA": "Ausgestaltung zu einem Stichtag",
+    "optionB": "Verbreitung zur allgemeinen Nutzung",
+    "optionC": "Eine kürzere Systembeschreibung",
+    "optionD": "Wirksamkeit im Betrieb über einen Zeitraum",
+    "explanation": "Typ 1 bewertet die Ausgestaltung zu einem Stichtag. Typ 2 ergänzt ein Urteil zur Wirksamkeit im Betrieb über einen Zeitraum samt Prüfungen und Ergebnissen des Prüfers."
+  },
+  "CCSP-LEG-021": {
+    "question": "Welcher SOC-Bericht ist allgemein nutzbar und führt keine Tests oder Ergebnisse auf?",
+    "optionA": "SOC 3",
+    "optionB": "SOC 1 Type 1",
+    "optionC": "SOC 2 Type 1",
+    "optionD": "SOC 2 Type 2",
+    "explanation": "SOC 3 behandelt die Trust-Services-Kategorien mit weniger detaillierter Beschreibung und darf uneingeschränkt verbreitet werden."
+  },
+  "CCSP-LEG-022": {
+    "question": "Welches eDiscovery-Risiko nennt NIST SP 800-144 ausdrücklich beim Archivieren durch einen Cloudanbieter?",
+    "optionA": "Verzögerte Archivindizierung",
+    "optionB": "Verlust der ursprünglichen Metadaten",
+    "optionC": "Doppelte Kopien in Suchergebnissen",
+    "optionD": "Uneinheitliche Aufbewahrungspläne",
+    "explanation": "Bei der Archivierung durch den Anbieter können ursprüngliche Metadaten verloren gehen. Das kann Beweismittel beeinträchtigen und zu Beweisvereitelung führen."
+  },
+  "CCSP-LEG-023": {
+    "question": "Wie kann ein Kunde laut NIST SP 800-144 die Kontrollen eines wenig auskunftsbereiten Anbieters prüfen?",
+    "optionA": "Selbstauskunft des Anbieters",
+    "optionB": "Eigener Penetrationstest des Kunden",
+    "optionC": "Vertraglich geregelte Drittprüfung",
+    "optionD": "Prüfung der SLA-Verfügbarkeit",
+    "explanation": "Verträge können das Recht einräumen, Kontrollen durch Dritte prüfen zu lassen, wenn Anbieter keine Sicherheitsdetails offenlegen."
+  },
+  "CCSP-LEG-024": {
+    "question": "Ein Anbieter übermittelt personenbezogene Daten ins Ausland. Welche Rechtsräume nennt NIST SP 800-144 ausdrücklich für die Prüfung der Übermittlung?",
+    "optionA": "Hauptsitze von Kunde und Anbieter",
+    "optionB": "Erhebungsort und Ort der Vertragsunterzeichnung",
+    "optionC": "Gründungsort des Anbieters und Zielort",
+    "optionD": "Erhebungsort und Zielort",
+    "explanation": "Prüfe, ob das Recht am Erhebungsort die Übermittlung erlaubt, ob seine Regeln weiter gelten und welche Risiken sich aus dem Recht am Zielort ergeben."
+  }
+}

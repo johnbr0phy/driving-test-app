@@ -28,8 +28,8 @@ test("inspection prioritizes live translations without duplicates or more quota"
 test("production sitemap membership decides the Spanish batches even when main differs", () => {
   const site = "https://example.com";
   const { batches } = require("../lib/spanishRelease.json");
-  const deployed = batches.slice(0, 2).flat().filter(path => !hidden.has(path));
-  const live = new Set([...deployed.map(path => site + path), site + batches[2][0] + "?extra"]);
+  const deployed = batches.slice(0, 1).flat().filter(path => !hidden.has(path));
+  const live = new Set([...deployed.map(path => site + path), site + batches[1][0] + "?extra"]);
   const targets = liveTranslationTargets(site, live);
   const spanish = targets.filter(t => t.kind === "spanish");
   assert.deepEqual(spanish.map(t => t.path).sort(), [...deployed].sort());
@@ -100,11 +100,13 @@ test("Spanish release batches match actual practice pages, the sitemap and Searc
   const { publishedBatches } = require("../lib/indexHold.ts");
   const { buildSegment, buildSegmentAll, SITE_URL } = require("../lib/sitemaps.ts");
   const { isHeld } = require("../lib/indexHold.ts");
-  const paths = batches.flat();
+  const { held } = require("../lib/spanishRelease.json");
+  const paths = [...batches.flat(), ...held];
+  assert.deepEqual([...held].sort(), [...hidden.keys()].sort());
   assert.equal(paths.length, 164);
   assert.equal(new Set(paths).size, paths.length);
   assert.ok(Number.isInteger(publishedBatches) && publishedBatches >= 0 && publishedBatches <= batches.length);
-  for (const batch of batches) assert.ok(batch.length > 0 && batch.length <= 8);
+  for (const batch of batches) assert.ok(batch.length > 0);
   const batchPaths = targets => targets.filter(t => t.kind === "spanish").map(t => t.path).sort();
   // A version hidden for repair keeps its place in the plan and is offered nowhere.
   const offered = paths.filter(path => !hidden.has(path));

@@ -127,7 +127,7 @@ test("Canadian citizenship and Arabic practice samples and Quiz answers use gues
       if (found) return found;
     }
   };
-  for (const [id, lang] of [["cacit", "en"], ["cacit", "fr"], ["cabc", "ar"], ["aunsw", "ar"], ["caab", "ar"], ["auvic", "ar"], ["nyctlc", "ar"], ["nzroad", "en"], ["nzroad", "ar"], ["cam1", "ar"], ["ai200", "ar"]]) {
+  for (const [id, lang] of [["cacit", "en"], ["cacit", "fr"], ["cabc", "ar"], ["aunsw", "ar"], ["caab", "ar"], ["auvic", "ar"], ["nyctlc", "ar"], ["nzroad", "en"], ["nzroad", "ar"], ["cam1", "ar"], ["sacme1b", "ar"], ["auhr", "ar"], ["aumotonsw", "ar"], ["nlvca", "ar"], ["camb", "ar"], ["cams", "ar"], ["ai200", "ar"]]) {
     const exam = EXAMS.find(e => e.id === id);
     const path = landingIn(getCatalogEntry(exam.id), lang);
     const page = require("../app" + path + "/page.tsx").default();
@@ -147,8 +147,10 @@ test("Canadian citizenship and Arabic practice samples and Quiz answers use gues
     const children = React.Children.toArray(section.props.children);
     const quiz = JSON.parse(children.find(e => e.type === "script").props.dangerouslySetInnerHTML.__html);
     const list = children.find(e => e.type === "ol").props.children;
-    assert.equal(quiz.hasPart.length, 6);
-    assert.equal(list.length, 6);
+    // The picker takes at most one question per category.
+    const count = Math.min(6, Object.keys(exam.categoryLabels).length);
+    assert.equal(quiz.hasPart.length, count, path);
+    assert.equal(list.length, count, path);
     for (const [i, item] of quiz.hasPart.entries()) {
       const q = visible.find(row => row.questionId === list[i].key);
       assert.ok(q, list[i].key);

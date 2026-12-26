@@ -303,6 +303,7 @@ for (const [examId, language, expectedPath, landing] of [
   ["aws", "ar", "/ar/aws-cloud-practitioner", require("../app/ar/aws-cloud-practitioner/page.tsx")],
   ["awsaif", "ar", "/ar/aws-ai-practitioner", require("../app/ar/aws-ai-practitioner/page.tsx")],
   ["pmiacp", "ar", "/ar/pmi-acp", require("../app/ar/pmi-acp/page.tsx")],
+  ["ccst", "ar", "/ar/ccst-networking", require("../app/ar/ccst-networking/page.tsx")],
   ["az900", "ar", "/ar/az-900", require("../app/ar/az-900/page.tsx")],
   ["sc900", "ar", "/ar/sc-900", require("../app/ar/sc-900/page.tsx")],
   ["ai901", "ar", "/ar/ai-901", require("../app/ar/ai-901/page.tsx")],

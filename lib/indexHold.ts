@@ -149,6 +149,7 @@ export const HELD_FROM_INDEX: readonly string[] = [
   "/fr/examen-blanc-eacmc",
   "/fr/examen-radioamateur-canada",
   "/fr/examen-blanc-erci",
+  "/fr/examen-blanc/safe-agilist",
   "/fr/examen-blanc/eqao-grade-9-math",
   "/fr/examen-blanc-cia-partie-1",
   "/fr/examen-blanc-cisa",

@@ -163,7 +163,7 @@ export function TranslatedExamLanding({
   const shots = { mobile: `/landing/${examId}-mobile-${lang}.png`, desktop: `/landing/${examId}-desktop-${lang}.png` };
 
   return (
-    <div data-theme={exam.variantOf ?? examId} className="flex-1 bg-white dark:bg-gray-900">
+    <div dir={lang === "ar" ? "rtl" : undefined} data-theme={exam.variantOf ?? examId} className="flex-1 bg-white dark:bg-gray-900">
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLd) }} />
 
 

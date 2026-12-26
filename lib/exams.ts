@@ -70,6 +70,7 @@ import mnschoolmgrEs from "./examTranslations/mnschoolmgr.es.json";
 import mnsalonmgrEs from "./examTranslations/mnsalonmgr.es.json";
 import flcamEs from "./examTranslations/flcam.es.json";
 import gcpaceEs from "./examTranslations/gcpace.es.json";
+import cam1Ar from "./examTranslations/cam1.ar.json";
 import cam1Es from "./examTranslations/cam1.es.json";
 import auhrEs from "./examTranslations/auhr.es.json";
 import az305De from "./examTranslations/az305.de.json";
@@ -100,6 +101,7 @@ import nosamfunnEs from "./examTranslations/nosamfunn.es.json";
 import ncleEs from "./examTranslations/ncle.es.json";
 import aboEs from "./examTranslations/abo.es.json";
 import ai200De from "./examTranslations/ai200.de.json";
+import ai200Ar from "./examTranslations/ai200.ar.json";
 import ai200Ko from "./examTranslations/ai200.ko.json";
 import ai200Fr from "./examTranslations/ai200.fr.json";
 import ai200Ja from "./examTranslations/ai200.ja.json";
@@ -110,6 +112,8 @@ import wset3Es from "./examTranslations/wset3.es.json";
 import nscacscsEs from "./examTranslations/nscacscs.es.json";
 import cia1Es from "./examTranslations/cia1.es.json";
 import genaileaderEs from "./examTranslations/genaileader.es.json";
+import nzroadAr from "./examTranslations/nzroad.ar.json";
+import nyctlcAr from "./examTranslations/nyctlc.ar.json";
 import nyctlcEs from "./examTranslations/nyctlc.es.json";
 import fllifeonlyEs from "./examTranslations/fllifeonly.es.json";
 import cslblawEs from "./examTranslations/cslblaw.es.json";
@@ -127,10 +131,14 @@ import txadjusterEs from "./examTranslations/txadjuster.es.json";
 import cisaEs from "./examTranslations/cisa.es.json";
 import caonEs from "./examTranslations/caon.es.json";
 import caqcEs from "./examTranslations/caqc.es.json";
+import cabcAr from "./examTranslations/cabc.ar.json";
 import cabcEs from "./examTranslations/cabc.es.json";
+import caabAr from "./examTranslations/caab.ar.json";
 import caabEs from "./examTranslations/caab.es.json";
 import cambEs from "./examTranslations/camb.es.json";
+import aunswAr from "./examTranslations/aunsw.ar.json";
 import aunswEs from "./examTranslations/aunsw.es.json";
+import auvicAr from "./examTranslations/auvic.ar.json";
 import auvicEs from "./examTranslations/auvic.es.json";
 import setrafikEs from "./examTranslations/setrafik.es.json";
 import detheorieEs from "./examTranslations/detheorie.es.json";
@@ -364,6 +372,7 @@ export const hasTestSets = (exam: ExamConfig) => exam.trainingSets.some((s) => s
 
 const TEST_SET_NAMES: Record<TestLanguage, (n: number) => string> = {
   ru: (n) => `Задания ${n}`,
+  ar: (n) => `التدريب ${n}`,
   bn: (n) => `অনুশীলন ${n}`,
   en: (n) => `Training Set ${n}`,
   es: (n) => `Entrenamiento ${n}`,
@@ -2913,8 +2922,9 @@ const caab: ExamConfig = {
   id: "caab",
   translations: {
     es: examTranslation(caabEs),
+    ar: examTranslation(caabAr),
   },
-  review: { es: "machine" },
+  review: { ar: "machine", es: "machine" },
   stateCode: "CAAB",
   idBase: 6400,
   slug: "/alberta-class-7",
@@ -3052,8 +3062,9 @@ const aunsw: ExamConfig = {
   id: "aunsw",
   translations: {
     es: examTranslation(aunswEs),
+    ar: examTranslation(aunswAr),
   },
-  review: { es: "machine" },
+  review: { ar: "machine", es: "machine" },
   stateCode: "AUNSW",
   idBase: 7200,
   slug: "/nsw-dkt",
@@ -3121,8 +3132,9 @@ const cabc: ExamConfig = {
   id: "cabc",
   translations: {
     es: examTranslation(cabcEs),
+    ar: examTranslation(cabcAr),
   },
-  review: { es: "machine" },
+  review: { ar: "machine", es: "machine" },
   stateCode: "CABC",
   idBase: 6300,
   slug: "/icbc",
@@ -3386,8 +3398,9 @@ const auvic: ExamConfig = {
   id: "auvic",
   translations: {
     es: examTranslation(auvicEs),
+    ar: examTranslation(auvicAr),
   },
-  review: { es: "machine" },
+  review: { ar: "machine", es: "machine" },
   stateCode: "AUVIC",
   idBase: 7300,
   slug: "/vic-learner-permit",
@@ -12338,8 +12351,9 @@ const nyctlc: ExamConfig = {
   id: "nyctlc",
   translations: {
     es: examTranslation(nyctlcEs),
+    ar: examTranslation(nyctlcAr),
   },
-  review: { es: "machine" },
+  review: { ar: "machine", es: "machine" },
   stateCode: "NYCTLC",
   idBase: 55700,
   slug: "/nyc-tlc",
@@ -16190,9 +16204,10 @@ const ai200: ExamConfig = {
     fr: examTranslation(ai200Fr),
     ja: examTranslation(ai200Ja),
     de: examTranslation(ai200De),
+    ar: examTranslation(ai200Ar),
     ko: examTranslation(ai200Ko),
   },
-  review: { es: "machine", fr: "machine", ja: "machine", de: "machine", ko: "machine" },
+  review: { es: "machine", fr: "machine", ja: "machine", de: "machine", ar: "machine", ko: "machine" },
   stateCode: "AI200",
   idBase: 64000,
   slug: "/ai-200",
@@ -19569,8 +19584,9 @@ const cam1: ExamConfig = {
   id: "cam1",
   translations: {
     es: examTranslation(cam1Es),
+    ar: examTranslation(cam1Ar),
   },
-  review: { es: "machine" },
+  review: { ar: "machine", es: "machine" },
   stateCode: "CAM1",
   idBase: 69400,
   slug: "/ontario-m1",
@@ -29838,8 +29854,8 @@ const ukseru: ExamConfig = {
 
 const nzroad: ExamConfig = {
   id: "nzroad",
-  translations: { ko: examTranslation(nzroadKo) },
-  review: { ko: "machine" },
+  translations: { ar: examTranslation(nzroadAr), ko: examTranslation(nzroadKo) },
+  review: { ar: "machine", ko: "machine" },
   stateCode: "NZROAD",
   idBase: 12000,
   slug: "/nz-learner-licence",

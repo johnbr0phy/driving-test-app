@@ -12,6 +12,7 @@ const practiceCopy: Record<TestLanguage, { first: string; cost: string }> = {
   vi: { first: "Trả lời câu hỏi đầu tiên", cost: "Miễn phí" },
   ko: { first: "첫 문제에 답하기", cost: "무료" },
   ru: { first: "Ответьте на первый вопрос", cost: "Бесплатно" },
+  ar: { first: "أجب عن السؤال الأول", cost: "مجانا" },
   bn: { first: "প্রথম প্রশ্নের উত্তর দিন", cost: "বিনামূল্যে" },
   zh: { first: "回答第一道题", cost: "免费" },
   de: { first: "Beantworte deine erste Frage", cost: "Kostenlos" },

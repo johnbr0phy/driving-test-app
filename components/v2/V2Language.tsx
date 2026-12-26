@@ -53,7 +53,7 @@ export function V2Language({ examId, children }: { examId: string; children: Rea
   const active = guided ? "en" : lang;
   return (
     <V2UiProvider language={active}>
-      <div lang={active} className="flex flex-1 flex-col">{children}</div>
+      <div lang={active} dir={active === "ar" ? "rtl" : undefined} className="flex flex-1 flex-col">{children}</div>
     </V2UiProvider>
   );
 }

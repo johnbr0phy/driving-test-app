@@ -14,12 +14,22 @@ const root = path.join(__dirname, '..');
 const freeV2 = new Set(EXAMS_V2.filter((e) => !e.premium).map((e) => e.id));
 
 const FREE_TO_START = [
+  /ابدأ مجانا/,
   /免费开始/, /начните бесплатно/i, /বিনামূল্যে শুরু করুন/,
   /free to start/i, /empieza gratis/i, /começa grátis/i, /gratuit pour commencer/i, /kostenlos starten/i,
   /gratis starten/i, /inizia gratis/i, /börja gratis/i, /start gratis/i, /無料で始められます/, /aloita ilmaiseksi/i,
   /ingyen kezdhetsz/i, /începe gratuit/i, /ξεκίνα δωρεάν/i, /bắt đầu miễn phí/i, /무료로 시작/, /zacznij za darmo/i,
 ];
-const ALL_FREE = /everything is free|all free|both are free|completely free|100% free|all of it is free|(?:すべて|全て|全部|全問|全問題|全ての問題|すべての問題)(?:が|は|を)?無料|完全無料/i;
+const ALL_FREE = /كل شيء مجاني|جميع الأسئلة مجانية|مجاني بالكامل|everything is free|all free|both are free|completely free|100% free|all of it is free|(?:すべて|全て|全部|全問|全問題|全ての問題|すべての問題)(?:が|は|を)?無料|完全無料/i;
+
+test('Arabic distinguishes starting free from free access to all questions', () => {
+  const start = 'ابدأ مجانا دون إنشاء حساب.';
+  assert.ok(FREE_TO_START.some((re) => re.test(start)));
+  assert.ok(!ALL_FREE.test(start));
+  for (const text of ['كل شيء مجاني', 'جميع الأسئلة مجانية', 'مجاني بالكامل']) {
+    assert.ok(ALL_FREE.test(text));
+  }
+});
 
 test('a Japanese invitation to start is distinct from a promise of full access', () => {
   const start = '無料で始められます。アカウントは不要です。';

@@ -13,22 +13,11 @@ function elements(node) {
   return [node, ...React.Children.toArray(node.props.children).flatMap(elements)];
 }
 
-for (const examId of ["awsscs", "cisa", "awsdea", "awssoa", "pl300", "sc300", "az305", "dp700", "ai200"]) {
+for (const examId of ["nailtech-ca", "barber-ca", "cosmetology-ca", "awsscs", "cisa", "awsdea", "awssoa", "pl300", "sc300", "az305", "dp700", "ai200"]) {
   test(examId + " Korean landing sends guests to Korean practice and exposes only free samples", async t => {
     const exam = getExamById(examId);
     const path = exam.translations.ko.landingPath;
     const routes = getExamRoutes(examId, "ko");
-    if (exam.jurisdiction) {
-      const { stateDashboardHref } = require("../lib/stateForward.ts");
-      const { examTestQuestions } = require("../lib/examTestGenerator.ts");
-      const ids = rows => rows.map(row => row.questionId);
-      assert.equal(stateDashboardHref(exam, "ko"), exam.slug + "/dashboard?lang=ko");
-      for (const id of routes.testIds) {
-        const n = routes.displayTestNumber(id);
-        assert.match(routes.stateTestLabel(id), /모의고사/);
-        assert.deepEqual(ids(examTestQuestions(exam, n, "ko")), ids(examTestQuestions(exam, n, "en")));
-      }
-    }
     const plan = routes.planTrainingSet(exam.idBase + 1, []);
     assert.ok(plan.label.includes(exam.translations.ko.trainingSets[plan.setNumber].name));
     assert.match(plan.label, /복습하기/);
@@ -45,6 +34,17 @@ for (const examId of ["awsscs", "cisa", "awsdea", "awssoa", "pl300", "sc300", "a
     const { ExamLandingHero, ExamLandingCTA } = require("../components/exam/ExamLandingHero.tsx");
     const { ExamSampleQuestions } = require("../components/exam/ExamSampleQuestions.tsx");
     const route = require("../app" + path + "/page.tsx");
+    if (exam.jurisdiction) {
+      const { stateDashboardHref } = require("../lib/stateForward.ts");
+      const { examTestQuestions } = require("../lib/examTestGenerator.ts");
+      const ids = rows => rows.map(row => row.questionId);
+      assert.equal(stateDashboardHref(exam, "ko"), exam.slug + "/dashboard?lang=ko");
+      for (const id of routes.testIds) {
+        const n = routes.displayTestNumber(id);
+        assert.match(routes.stateTestLabel(id), /모의고사/);
+        assert.deepEqual(ids(examTestQuestions(exam, n, "ko")), ids(examTestQuestions(exam, n, "en")));
+      }
+    }
     assert.equal(route.metadata.robots.index, false);
     const page = await route.default();
     const tree = await page.type(page.props);

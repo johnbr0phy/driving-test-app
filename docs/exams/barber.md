@@ -57,3 +57,5 @@ All of these versions offer four training sets, three short tests and the full p
 ## Kansas barber written exam
 
 - `barber-ks` (`/barber/ks/dashboard`, landing `/barber-practice-test/kansas`): state `BARBER_KS`, block 13286200, prefix `BARBERKS-`, pass at 80% on each part. The form joins the 100 scored NIC Barber Styling theory questions ([Kansas bulletin effective October 31, 2026](../barber-state-sources/ks.md), 90 minutes) and the board's 25-question rules test (30 minutes). The 10 unscored theory questions are omitted. Kansas rules sit in set 1. Four training sets, three short tests and the full exam (eight steps).
+
+The [California board](https://www.barbercosmo.ca.gov/applicants/national.shtml) offers the written exam in Korean. The 200-question Korean state bank uses the same state IDs, forms, scoring and access. Its landing at `/ko/moui-gosa/barber-ca` uses guest samples and is held from search.

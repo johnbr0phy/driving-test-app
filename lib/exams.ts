@@ -19,6 +19,9 @@
 import { PSI_LABELS } from "./psiTheory";
 import TRAINING_PARTS from "./trainingParts.json";
 import STATE_VARIANT_SPECS from "./stateVariantSpecs.json";
+import cosmetologycaKo from "./examTranslations/cosmetology-ca.ko.json";
+import barbercaKo from "./examTranslations/barber-ca.ko.json";
+import nailtechcaKo from "./examTranslations/nailtech-ca.ko.json";
 import stateSpanishIds from "./stateSpanishIds.json";
 import { stateLabelEs, stateSpanishTranslation } from "./stateSpanish";
 import { withoutHiddenSpanish } from "./hiddenSpanish";
@@ -45995,6 +45998,9 @@ export function stateTemplateOf(familyId: string): { stateOnly: boolean; slugBas
 // scripts/build-state-bank-modules.ts emits these IDs only for complete banks.
 const spanishStates = new Set<string>(stateSpanishIds);
 const koreanStates: Partial<Record<string, ExamTranslation>> = {
+  "nailtech-ca": examTranslation(nailtechcaKo),
+  "barber-ca": examTranslation(barbercaKo),
+  "cosmetology-ca": examTranslation(cosmetologycaKo),
 };
 
 /** The ExamConfig of one state version, from its spec row. */

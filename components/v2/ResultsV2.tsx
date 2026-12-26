@@ -205,7 +205,7 @@ export function ResultsV2({ exam, testNumber }: { exam: ExamV2Config; testNumber
                   <span aria-hidden="true" className={`h-2.5 w-2.5 shrink-0 rounded-full ${it.correct ? "bg-green-500" : "bg-red-400"}`} />
                   <span className="min-w-0 flex-1 truncate text-sm">
                     <span className="font-semibold">{getSectionV2(exam, it.section).shortName} {numbers.get(it.id)}</span>
-                    <span className="text-gray-500 dark:text-gray-400"> · {exam.domainLabels[it.domain] ?? it.domain}{q.skill ? ` · ${q.skill}` : ""}</span>
+                    <span className="text-gray-500 dark:text-gray-400"> · {exam.domainLabels[it.domain] ?? it.domain}{q.skill ? ` · ${q.skillLabel ?? q.skill}` : ""}</span>
                   </span>
                   {isOpen ? <ChevronUp className="h-4 w-4 text-gray-500 dark:text-gray-400" /> : <ChevronDown className="h-4 w-4 text-gray-500 dark:text-gray-400" />}
                 </button>

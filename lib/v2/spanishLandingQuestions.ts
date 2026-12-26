@@ -9,15 +9,20 @@ import type { ExamV2Config, QuestionV2 } from "./types";
 /** The public landing only receives samples from the guest bank. Keep the
  * redacted slots in place until the hero's drill selection has run. */
 export async function spanishLandingQuestions(original: ExamV2Config) {
-  const bank = await getV2BankForAccess(original, false, "es");
-  if (!bank.spanishCopy) throw new Error("Missing Spanish landing data for " + original.id);
-  const exam = localizeV2(original, bank.spanishCopy);
+  return translatedLandingQuestions(original, "es");
+}
+
+export async function translatedLandingQuestions(original: ExamV2Config, language: "es" | "fr") {
+  const bank = await getV2BankForAccess(original, false, language);
+  const copy = language === "es" ? bank.spanishCopy : bank.localizedCopy?.language === language ? bank.localizedCopy.copy : undefined;
+  if (!copy) throw new Error("Missing landing data for " + original.id + "." + language);
+  const exam = localizeV2(original, copy, language);
   const held = heldOutTests(exam);
   const ids = new Set<string>();
   const questions = bank.questions.map(q => {
-    if (q.redacted || held.includes(q.test) || (exam.id === "mapgrowth" && q.section === "language")) return q;
+    if (q.redacted || held.includes(q.test) || (language === "es" && exam.id === "mapgrowth" && q.section === "language")) return q;
     // The shared printable renderer resolves ids in the original English
-    // bank. Inline the accessible Spanish passage instead, for this page only.
+    // bank. Inline the accessible translated passage instead, for this page only.
     if (q.stimulusId) {
       const s = bank.stimuli[q.stimulusId];
       if (!s || s.figure || q.passage) return q;
@@ -27,8 +32,8 @@ export async function spanishLandingQuestions(original: ExamV2Config) {
     if (isPrintable(exam.id, q, "any")) ids.add(q.id);
     return q;
   });
-  const first = pickV2(v2Routes(exam).dashboard + "?lang=es", "es", { ids }, questions);
-  if (!first) throw new Error("No free Spanish practice question for " + exam.id);
+  const first = pickV2(v2Routes(exam).dashboard + "?lang=" + language, language, { ids }, questions);
+  if (!first) throw new Error("No free translated practice question for " + exam.id);
 
   const sample: QuestionV2[] = [];
   const candidates = questions.filter(q => ids.has(q.id) && q.id !== first.questionId)
@@ -40,6 +45,6 @@ export async function spanishLandingQuestions(original: ExamV2Config) {
     sample.push(q);
     if (sample.length === 4) break;
   }
-  if (!sample.length) throw new Error("No Spanish sample questions for " + exam.id);
+  if (!sample.length) throw new Error("No translated sample questions for " + exam.id);
   return { exam, first, sample };
 }

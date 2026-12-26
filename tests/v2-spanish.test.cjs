@@ -105,7 +105,7 @@ for (const id of ids) {
     const free = await getV2BankForAccess(exam, false, "es");
     const freeBase = await getV2BankForAccess(exam, false);
     const translated = localizeV2(exam, full.spanishCopy);
-    assert.deepEqual(v2Languages(exam), ["en", "es"]);
+    assert.deepEqual(v2Languages(exam), ["en", "es", ...(require("../lib/v2/translationIds.json")[id] ?? [])]);
     assert.equal(v2Language(exam), "en");
     assert.equal(v2Language(exam, "es"), "es");
     assert.equal(translated.language, "es");

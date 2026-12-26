@@ -7,3 +7,5 @@ Japanese practice at `/jp/cisa` uses the same 200 question IDs, scoring and acce
 Simplified Chinese practice at `/zh/moni-kaoshi/cisa` uses the original IDs and grading, with guest-only samples and Quiz data. The landing stays out of search. [ISACA lists Simplified Chinese for CISA](https://www.isaca.org/en/credentialing/-/media/fa494652c5f149289af38cef18328650.ashx#page=6).
 
 [ISACA lists Korean for CISA](https://www.isaca.org/credentialing/cisa). Korean practice shares all 200 original IDs, grading and access rules. The landing at `/ko/moui-gosa/cisa` is held from indexing and limits playable and printed questions and Quiz markup to guest content.
+
+French practice at `/fr/examen-blanc-cisa` uses the same 200 question IDs, scoring and access rules as English. [ISACA](https://www.isaca.org/credentialing/cisa) lists French for this exam. The landing remains on index hold.

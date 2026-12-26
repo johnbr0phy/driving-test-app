@@ -3,3 +3,5 @@
 Simplified Chinese practice at `/zh/moni-kaoshi/cia-part-1` uses the original IDs and grading, with guest-only samples and Quiz data. The landing stays out of search. [IIA exam language availability](https://www.theiia.org/en/certifications/cia/) limits Simplified Chinese to mainland China.
 
 [The Institute of Internal Auditors](https://www.theiia.org/en/certifications/cia/) lists German as an exam language. German practice at `/de/cia-teil-1-uebungstest` keeps the 200 English question IDs, scoring and access. The landing stays on index hold.
+
+French practice at `/fr/examen-blanc-cia-partie-1` uses the same 200 question IDs, scoring and access rules as English. [The IIA](https://www.theiia.org/en/certifications/) lists French for this exam. The landing remains on index hold.

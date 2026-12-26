@@ -152,7 +152,7 @@ test("Canadian citizenship samples and Quiz answers use guest rows in both langu
   }
 });
 
-test("Chinese certification pages start the selected exam and expose only guest questions and Quiz answers", t => {
+test("Chinese practice pages start the selected exam and expose only guest questions and Quiz answers", t => {
   setupLandingRender(t);
   const { ExamSampleQuestions } = require("../components/exam/ExamSampleQuestions.tsx");
   const { ExamLandingHero, ExamLandingCTA } = require("../components/exam/ExamLandingHero.tsx");

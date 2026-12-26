@@ -56,6 +56,7 @@ import mnsalonmgrEs from "./examTranslations/mnsalonmgr.es.json";
 import flcamEs from "./examTranslations/flcam.es.json";
 import gcpaceEs from "./examTranslations/gcpace.es.json";
 import cam1Es from "./examTranslations/cam1.es.json";
+import auhrZh from "./examTranslations/auhr.zh.json";
 import auhrEs from "./examTranslations/auhr.es.json";
 import az305De from "./examTranslations/az305.de.json";
 import az305Fr from "./examTranslations/az305.fr.json";
@@ -19905,8 +19906,9 @@ const auhr: ExamConfig = {
   id: "auhr",
   translations: {
     es: examTranslation(auhrEs),
+    zh: examTranslation(auhrZh),
   },
-  review: { es: "machine" },
+  review: { es: "machine", zh: "machine" },
   stateCode: "AUHR",
   idBase: 68500,
   slug: "/nsw-heavy-vehicle-licence",

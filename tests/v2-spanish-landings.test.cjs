@@ -161,7 +161,7 @@ test("the playable question, printed samples and Quiz schema only use Spanish gu
 });
 
 const common = { az900: "az-900", sc900: "sc-900", ai901: "ai-901" };
-const germanOnly = { az104: "az-104", dp900: "dp-900", istqb: "istqb-ctfl" };
+const germanOnly = { az104: "az-104", dp900: "dp-900", prince2: "prince2-foundation", istqb: "istqb-ctfl" };
 for (const [id, slug] of Object.entries({ ...common, ...germanOnly })) {
   for (const language of id in common ? ["fr", "de"] : ["de"]) test(`the ${language} ${slug} landing starts ${language} practice and uses only free questions`, async () => {
     const exam = getExamV2(id);

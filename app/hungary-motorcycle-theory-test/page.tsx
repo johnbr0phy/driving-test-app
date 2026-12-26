@@ -13,7 +13,7 @@ import { examOffers } from "@/lib/examSeo";
 
 const siteUrl = SITE_URL;
 
-const title = "Hungary Motorcycle Theory Test 2026 - Free KRESZ Practice in English";
+const title = "Hungary Motorcycle Theory Test 2027 - Free KRESZ Practice in English";
 const metaDescription =
   "Free Hungarian motorcycle theory practice in English for categories AM, A1, A2 and A: 200 original KRESZ questions for riders, three full 55-question tests, every answer explained.";
 const description =
@@ -71,7 +71,7 @@ const jsonLd = {
   "@graph": [
     {
       "@type": "WebApplication",
-      name: "Tigertest - Free Hungary Motorcycle Theory Practice Test",
+      name: "Tigertest - Free Hungary Motorcycle Theory Practice Test 2027",
       description,
       url: `${siteUrl}/hungary-motorcycle-theory-test`,
       applicationCategory: "EducationalApplication",
@@ -122,7 +122,7 @@ export default function HungaryMotorcycleTheoryLandingPage() {
         <div className="absolute inset-0 bg-gradient-to-b from-brand-light to-white dark:to-transparent pointer-events-none" />
         <div className="relative max-w-4xl mx-auto px-6 pt-16 pb-20 md:pt-24 md:pb-28 text-center">
           <h1 className="text-4xl md:text-5xl lg:text-6xl font-bold text-gray-900 dark:text-gray-50 mb-6 tracking-tight">
-            Free Hungary Motorcycle Theory Test Practice in English 2026
+            Free Hungary Motorcycle Theory Test Practice in English 2027
           </h1>
           <ExamLandingHero
             dashboardHref="/hungary-motorcycle-theory/dashboard"

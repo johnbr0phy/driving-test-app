@@ -13,7 +13,7 @@ import { examLandingAlternates, examOffers } from "@/lib/examSeo";
 
 const siteUrl = SITE_URL;
 
-const title = "ICBC Practice Test 2026 - Free BC Knowledge Test";
+const title = "ICBC Practice Test 2027 - Free BC Knowledge Test";
 const metaDescription =
   "Free ICBC practice test for your Class 7L: 200 questions from Learn to Drive Smart on signs, right-of-way, speed and B.C. licence rules, all explained.";
 const description =
@@ -23,7 +23,7 @@ export const metadata: Metadata = {
   title,
   description: metaDescription,
   keywords:
-    "ICBC practice test, ICBC knowledge test, BC learners test, Class 7L knowledge test, BC driving test practice, Learn to Drive Smart test, free ICBC practice questions 2026, BC L test",
+    "ICBC practice test, ICBC knowledge test, BC learners test, Class 7L knowledge test, BC driving test practice, Learn to Drive Smart test, free ICBC practice questions 2027, BC L test",
   alternates: {
     canonical: `${siteUrl}/icbc-practice-test`,
     languages: examLandingAlternates("cabc"),
@@ -136,7 +136,7 @@ export default function IcbcLandingPage() {
         <div className="absolute inset-0 bg-gradient-to-b from-brand-light to-white dark:to-transparent pointer-events-none" />
         <div className="relative max-w-4xl mx-auto px-6 pt-16 pb-20 md:pt-24 md:pb-28 text-center">
           <h1 className="text-4xl md:text-5xl lg:text-6xl font-bold text-gray-900 dark:text-gray-50 mb-6 tracking-tight">
-            Free ICBC Practice Test 2026
+            Free ICBC Practice Test 2027
           </h1>
           <ExamLandingHero
             dashboardHref="/icbc/dashboard"

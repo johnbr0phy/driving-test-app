@@ -15,7 +15,7 @@ import { examOffers } from "@/lib/examSeo";
 
 const siteUrl = SITE_URL;
 
-const title = "Free GCSE Maths Foundation Practice Papers - Non-Calculator and Calculator";
+const title = "Free GCSE Maths Foundation Practice Papers 2027 - Non-Calculator and Calculator";
 const metaDescription =
   "Free GCSE Maths Foundation practice: two full sets of practice papers (Paper 1 non-calculator, Papers 2 and 3 calculator), five topic drills with the basics taught first, and a worked explanation for every answer.";
 const description =
@@ -126,7 +126,7 @@ export default function GcseMathsLandingPage() {
         <div className="absolute inset-0 bg-gradient-to-b from-brand-light to-white dark:to-transparent pointer-events-none" />
         <div className="relative max-w-4xl mx-auto px-6 pt-16 pb-20 md:pt-24 md:pb-28 text-center">
           <h1 className="text-4xl md:text-5xl lg:text-6xl font-bold text-gray-900 dark:text-gray-50 mb-6 tracking-tight">
-            Free GCSE Maths Foundation Practice
+            Free GCSE Maths Foundation Practice 2027
           </h1>
           <ExamLandingHero
             dashboardHref="/gcse-maths/dashboard"

@@ -13,7 +13,7 @@ import { examOffers } from "@/lib/examSeo";
 
 const siteUrl = SITE_URL;
 
-const title = "Insurance Commission Exam Reviewer 2026 - Free Traditional Life Practice Test (Philippines)";
+const title = "Insurance Commission Exam Reviewer 2027 - Free Traditional Life Practice Test (Philippines)";
 const metaDescription =
   "Free reviewer for the Insurance Commission licensing exam for traditional life agents in the Philippines: 200 original questions on the Insurance Code, life products, policy values and agent conduct, four 50-question mock tests, every answer explained.";
 const description =
@@ -23,7 +23,7 @@ export const metadata: Metadata = {
   title,
   description: metaDescription,
   keywords:
-    "insurance commission exam reviewer, ic exam reviewer traditional life, insurance agent licensing exam philippines, ic licensure exam reviewer 2026, traditional life insurance exam questions, insurance code reviewer, life insurance agent exam philippines, ic qualifying exam for agents",
+    "insurance commission exam reviewer, ic exam reviewer traditional life, insurance agent licensing exam philippines, ic licensure exam reviewer 2027, traditional life insurance exam questions, insurance code reviewer, life insurance agent exam philippines, ic qualifying exam for agents",
   alternates: {
     canonical: `${siteUrl}/insurance-commission-exam-reviewer-practice-test`,
   },
@@ -71,7 +71,7 @@ const jsonLd = {
   "@graph": [
     {
       "@type": "WebApplication",
-      name: "Tigertest - Free Insurance Commission Exam Reviewer",
+      name: "Tigertest - Free Insurance Commission Exam Reviewer 2027",
       description,
       url: `${siteUrl}/insurance-commission-exam-reviewer-practice-test`,
       applicationCategory: "EducationalApplication",
@@ -121,7 +121,7 @@ export default function PhinsuranceLandingPage() {
         <div className="absolute inset-0 bg-gradient-to-b from-brand-light to-white dark:to-transparent pointer-events-none" />
         <div className="relative max-w-4xl mx-auto px-6 pt-16 pb-20 md:pt-24 md:pb-28 text-center">
           <h1 className="text-4xl md:text-5xl lg:text-6xl font-bold text-gray-900 dark:text-gray-50 mb-6 tracking-tight">
-            Free Insurance Commission Exam Reviewer 2026
+            Free Insurance Commission Exam Reviewer 2027
           </h1>
           <ExamLandingHero
             dashboardHref="/insurance-commission-exam/dashboard"

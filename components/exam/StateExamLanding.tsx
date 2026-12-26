@@ -29,7 +29,7 @@ import {
  * component: the route imports the family's state banks first.
  */
 
-const YEAR = 2026;
+const YEAR = 2027;
 
 function pageCopy(variant: ExamConfig) {
   const family = variant.variantOf as StateFamily;

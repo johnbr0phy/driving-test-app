@@ -17,7 +17,7 @@ import { examOffers } from "@/lib/examSeo";
 const siteUrl = SITE_URL;
 const path = "/acca-lw-practice-test";
 
-const title = "Free ACCA LW Practice Test 2026 - Corporate and Business Law (Global) Questions";
+const title = "Free ACCA LW Practice Test 2027 - Corporate and Business Law (Global) Questions";
 const metaDescription =
   "ACCA LW Global practice: 200 original Corporate and Business Law questions on the CISG, arbitration, company law, insolvency and corporate crime. Start free.";
 const description =
@@ -27,7 +27,7 @@ export const metadata: Metadata = {
   title,
   description: metaDescription,
   keywords:
-    "ACCA LW practice test, ACCA corporate and business law questions, ACCA LW Global practice exam, ACCA F4 mock exam, ACCA LW 2026, CISG questions, company law multiple choice, ACCA Applied Skills practice",
+    "ACCA LW practice test, ACCA corporate and business law questions, ACCA LW Global practice exam, ACCA F4 mock exam, ACCA LW 2027, CISG questions, company law multiple choice, ACCA Applied Skills practice",
   alternates: {
     canonical: `${siteUrl}${path}`,
   },
@@ -148,7 +148,7 @@ export default function AccalwLandingPage() {
         <div className="absolute inset-0 bg-gradient-to-b from-brand-light to-white dark:to-transparent pointer-events-none" />
         <div className="relative max-w-4xl mx-auto px-6 pt-16 pb-20 md:pt-24 md:pb-28 text-center">
           <h1 className="text-4xl md:text-5xl lg:text-6xl font-bold text-gray-900 dark:text-gray-50 mb-6 tracking-tight">
-            Free ACCA LW Practice Test 2026
+            Free ACCA LW Practice Test 2027
           </h1>
           <ExamLandingHero
             dashboardHref="/acca-lw/dashboard"

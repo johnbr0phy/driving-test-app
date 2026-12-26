@@ -17,7 +17,7 @@ import { examLandingAlternates, examOffers } from "@/lib/examSeo";
 const siteUrl = SITE_URL;
 const path = "/dp-700-practice-test";
 
-const title = "Free DP-700 Practice Test 2026 - Fabric Data Engineer Exam Prep";
+const title = "Free DP-700 Practice Test 2027 - Fabric Data Engineer Exam Prep";
 const metaDescription =
   "DP-700 Fabric Data Engineer practice: 200 original questions on workspaces, OneLake security, pipelines, shortcuts, eventstreams, KQL and tuning. Start free.";
 const description =
@@ -27,7 +27,7 @@ export const metadata: Metadata = {
   title,
   description: metaDescription,
   keywords:
-    "DP-700 practice test, DP-700 practice exam, Fabric Data Engineer Associate practice questions, Microsoft Fabric data engineer exam, DP-700 exam questions 2026, Implementing Data Engineering Solutions Using Microsoft Fabric, Microsoft Fabric certification practice",
+    "DP-700 practice test, DP-700 practice exam, Fabric Data Engineer Associate practice questions, Microsoft Fabric data engineer exam, DP-700 exam questions 2027, Implementing Data Engineering Solutions Using Microsoft Fabric, Microsoft Fabric certification practice",
   alternates: {
     canonical: `${siteUrl}${path}`,
     languages: examLandingAlternates("dp700"),
@@ -136,7 +136,7 @@ export default function Dp700LandingPage() {
         <div className="absolute inset-0 bg-gradient-to-b from-brand-light to-white dark:to-transparent pointer-events-none" />
         <div className="relative max-w-4xl mx-auto px-6 pt-16 pb-20 md:pt-24 md:pb-28 text-center">
           <h1 className="text-4xl md:text-5xl lg:text-6xl font-bold text-gray-900 dark:text-gray-50 mb-6 tracking-tight">
-            Free DP-700 Practice Test 2026
+            Free DP-700 Practice Test 2027
           </h1>
           <ExamLandingHero
             dashboardHref="/dp-700/dashboard"

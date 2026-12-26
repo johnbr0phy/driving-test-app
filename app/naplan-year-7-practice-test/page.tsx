@@ -78,7 +78,7 @@ const jsonLd = {
   "@graph": [
     {
       "@type": "WebApplication",
-      name: "Tigertest - Free NAPLAN Year 7 Practice Test",
+      name: "Tigertest - Free NAPLAN Year 7 Practice Test 2027",
       description,
       url: `${siteUrl}/naplan-year-7-practice-test`,
       applicationCategory: "EducationalApplication",

@@ -13,7 +13,7 @@ import { examOffers } from "@/lib/examSeo";
 
 const siteUrl = SITE_URL;
 
-const title = "LLQP Practice Test 2026 - Free Life Licence Exam Questions (Canada)";
+const title = "LLQP Practice Test 2027 - Free Life Licence Exam Questions (Canada)";
 const metaDescription =
   "Free LLQP practice for Canada's life licence exams: 200 original questions across the Life, Accident and Sickness, Segregated Funds and Annuities, and Ethics modules, four 50-question mock tests, every answer explained.";
 const description =
@@ -23,7 +23,7 @@ export const metadata: Metadata = {
   title,
   description: metaDescription,
   keywords:
-    "llqp practice test, llqp exam questions, life licence qualification program exam, llqp mock exam, llqp segregated funds practice, llqp accident and sickness questions, llqp ethics practice, canada life insurance licence exam, llqp practice test 2026",
+    "llqp practice test, llqp exam questions, life licence qualification program exam, llqp mock exam, llqp segregated funds practice, llqp accident and sickness questions, llqp ethics practice, canada life insurance licence exam, llqp practice test 2027",
   alternates: {
     canonical: `${siteUrl}/llqp-practice-test`,
   },
@@ -71,7 +71,7 @@ const jsonLd = {
   "@graph": [
     {
       "@type": "WebApplication",
-      name: "Tigertest - Free LLQP Practice Test",
+      name: "Tigertest - Free LLQP Practice Test 2027",
       description,
       url: `${siteUrl}/llqp-practice-test`,
       applicationCategory: "EducationalApplication",
@@ -117,7 +117,7 @@ export default function LlqpLandingPage() {
         <div className="absolute inset-0 bg-gradient-to-b from-brand-light to-white dark:to-transparent pointer-events-none" />
         <div className="relative max-w-4xl mx-auto px-6 pt-16 pb-20 md:pt-24 md:pb-28 text-center">
           <h1 className="text-4xl md:text-5xl lg:text-6xl font-bold text-gray-900 dark:text-gray-50 mb-6 tracking-tight">
-            Free LLQP Practice Test 2026
+            Free LLQP Practice Test 2027
           </h1>
           <ExamLandingHero
             dashboardHref="/llqp/dashboard"

@@ -14,7 +14,7 @@ import { examOffers } from "@/lib/examSeo";
 
 const siteUrl = SITE_URL;
 
-const title = "Free SSC GD Constable Mock Test 2026 - CBE Practice";
+const title = "Free SSC GD Constable Mock Test 2027 - CBE Practice";
 const metaDescription =
   "Free SSC GD Constable mock tests: 208 original questions on reasoning, general knowledge, elementary mathematics and English, with two full 80-question, 60-minute tests and an explanation on every answer.";
 const description =
@@ -47,7 +47,7 @@ export const metadata: Metadata = {
   title,
   description: metaDescription,
   keywords:
-    "SSC GD mock test, SSC GD Constable mock test free, SSC GD practice set, SSC GD 2026, SSC GD constable exam pattern, SSC GD reasoning questions, SSC GD GK questions, SSC GD maths practice, SSC GD English practice, SSC GD online test",
+    "SSC GD mock test, SSC GD Constable mock test free, SSC GD practice set, SSC GD 2027, SSC GD constable exam pattern, SSC GD reasoning questions, SSC GD GK questions, SSC GD maths practice, SSC GD English practice, SSC GD online test",
   alternates: {
     canonical: `${siteUrl}/ssc-gd-constable-practice-test`,
   },
@@ -72,7 +72,7 @@ const jsonLd = {
   "@graph": [
     {
       "@type": "WebApplication",
-      name: "Tigertest - Free SSC GD Constable Mock Test",
+      name: "Tigertest - Free SSC GD Constable Mock Test 2027",
       description,
       url: `${siteUrl}/ssc-gd-constable-practice-test`,
       applicationCategory: "EducationalApplication",
@@ -122,7 +122,7 @@ export default function SscGdLandingPage() {
         <div className="absolute inset-0 bg-gradient-to-b from-brand-light to-white dark:to-transparent pointer-events-none" />
         <div className="relative max-w-4xl mx-auto px-6 pt-16 pb-20 md:pt-24 md:pb-28 text-center">
           <h1 className="text-4xl md:text-5xl lg:text-6xl font-bold text-gray-900 dark:text-gray-50 mb-6 tracking-tight">
-            Free SSC GD Constable Mock Test 2026
+            Free SSC GD Constable Mock Test 2027
           </h1>
           <ExamLandingHero
             dashboardHref="/ssc-gd-constable/dashboard"

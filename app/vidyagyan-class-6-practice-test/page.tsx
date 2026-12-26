@@ -14,7 +14,7 @@ import { examOffers } from "@/lib/examSeo";
 
 const siteUrl = SITE_URL;
 
-const title = "Free VidyaGyan Class 6 Practice Test";
+const title = "Free VidyaGyan Class 6 Practice Test 2027";
 const metaDescription =
   "160 original English-language Class 4 to 5 skills questions for UP VidyaGyan preparation. Free maths, English, science and text-reasoning drills. Hindi and full entrance-stage simulations excluded.";
 const description =
@@ -121,7 +121,7 @@ export default function VidyagyanLandingPage() {
         <div className="absolute inset-0 bg-gradient-to-b from-brand-light to-white dark:to-transparent pointer-events-none" />
         <div className="relative max-w-4xl mx-auto px-6 pt-16 pb-20 md:pt-24 md:pb-28 text-center">
           <h1 className="text-4xl md:text-5xl lg:text-6xl font-bold text-gray-900 dark:text-gray-50 mb-6 tracking-tight">
-            Free VidyaGyan Class 6 Practice Test
+            Free VidyaGyan Class 6 Practice Test 2027
           </h1>
           <ExamLandingHero
             dashboardHref="/vidyagyan/dashboard"

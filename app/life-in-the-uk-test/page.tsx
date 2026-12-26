@@ -15,7 +15,7 @@ import { examOffers } from "@/lib/examSeo";
 
 const siteUrl = SITE_URL;
 
-const title = "Life in the UK Test 2026 - Free Practice Tests, 24 Questions";
+const title = "Life in the UK Test 2027 - Free Practice Tests, 24 Questions";
 const metaDescription =
   "Free Life in the UK test practice: 200 original questions from the official handbook, eight 24-question mock tests with the real 18-of-24 pass mark, every answer explained.";
 const description =
@@ -25,7 +25,7 @@ export const metadata: Metadata = {
   title,
   description: metaDescription,
   keywords:
-    "life in the uk test, life in the uk practice test, life in the uk mock test, british citizenship test practice, uk citizenship test questions, indefinite leave to remain test, life in the uk handbook questions, life in the uk test 2026",
+    "life in the uk test, life in the uk practice test, life in the uk mock test, british citizenship test practice, uk citizenship test questions, indefinite leave to remain test, life in the uk handbook questions, life in the uk test 2027",
   alternates: {
     canonical: `${siteUrl}/life-in-the-uk-test`,
   },
@@ -50,7 +50,7 @@ const jsonLd = {
   "@graph": [
     {
       "@type": "WebApplication",
-      name: "Tigertest - Free Life in the UK Practice Test",
+      name: "Tigertest - Free Life in the UK Practice Test 2027",
       description,
       url: `${siteUrl}/life-in-the-uk-test`,
       applicationCategory: "EducationalApplication",
@@ -136,7 +136,7 @@ export default function LifeInTheUkLandingPage() {
         <div className="absolute inset-0 bg-gradient-to-b from-brand-light to-white dark:to-transparent pointer-events-none" />
         <div className="relative max-w-4xl mx-auto px-6 pt-16 pb-20 md:pt-24 md:pb-28 text-center">
           <h1 className="text-4xl md:text-5xl lg:text-6xl font-bold text-gray-900 dark:text-gray-50 mb-6 tracking-tight">
-            Free Life in the UK Practice Test 2026
+            Free Life in the UK Practice Test 2027
           </h1>
           <ExamLandingHero
             dashboardHref="/life-in-the-uk/dashboard"

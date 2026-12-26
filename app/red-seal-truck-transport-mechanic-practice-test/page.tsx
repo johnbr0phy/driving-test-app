@@ -16,7 +16,7 @@ import { examOffers } from "@/lib/examSeo";
 const siteUrl = SITE_URL;
 const path = "/red-seal-truck-transport-mechanic-practice-test";
 
-const title = "Free Red Seal Truck and Transport Mechanic Practice Test 2026 - 310T Prep";
+const title = "Free Red Seal Truck and Transport Mechanic Practice Test 2027 - 310T Prep";
 const metaDescription =
   "Red Seal Truck and Transport Mechanic practice: 200 original questions on diesel engines, air brakes, electrical, drive trains, trailers and hydraulics. Start free.";
 const description =
@@ -26,7 +26,7 @@ export const metadata: Metadata = {
   title,
   description: metaDescription,
   keywords:
-    "Red Seal truck and transport mechanic practice test, 310T practice exam, truck and coach technician exam questions, heavy duty truck mechanic exam, Red Seal truck mechanic 2026, truck and transport certificate of qualification, diesel mechanic exam Canada",
+    "Red Seal truck and transport mechanic practice test, 310T practice exam, truck and coach technician exam questions, heavy duty truck mechanic exam, Red Seal truck mechanic 2027, truck and transport certificate of qualification, diesel mechanic exam Canada",
   alternates: {
     canonical: `${siteUrl}${path}`,
   },
@@ -142,7 +142,7 @@ export default function RedSealTruckTransportLandingPage() {
         <div className="absolute inset-0 bg-gradient-to-b from-brand-light to-white dark:to-transparent pointer-events-none" />
         <div className="relative max-w-4xl mx-auto px-6 pt-16 pb-20 md:pt-24 md:pb-28 text-center">
           <h1 className="text-4xl md:text-5xl lg:text-6xl font-bold text-gray-900 dark:text-gray-50 mb-6 tracking-tight">
-            Free Red Seal Truck and Transport Mechanic Practice Test 2026
+            Free Red Seal Truck and Transport Mechanic Practice Test 2027
           </h1>
           <ExamLandingHero
             dashboardHref="/red-seal-truck-transport/dashboard"

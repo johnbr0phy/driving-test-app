@@ -16,7 +16,7 @@ import { examOffers } from "@/lib/examSeo";
 const siteUrl = SITE_URL;
 const path = "/alberta-class-3-practice-test";
 
-const title = "Free Alberta Class 3 Truck Practice Test 2026 - 30 Questions";
+const title = "Free Alberta Class 3 Truck Practice Test 2027 - 30 Questions";
 const metaDescription =
   "Study for Alberta's Class 3 truck knowledge test with four 30-question tests on dump trucks, cargo, inspections, shifting and road signs. Pass with 25 correct.";
 const description =
@@ -151,7 +151,7 @@ export default function Caab3LandingPage() {
         <div className="absolute inset-0 bg-gradient-to-b from-brand-light to-white dark:to-transparent pointer-events-none" />
         <div className="relative max-w-4xl mx-auto px-6 pt-16 pb-20 md:pt-24 md:pb-28 text-center">
           <h1 className="text-4xl md:text-5xl lg:text-6xl font-bold text-gray-900 dark:text-gray-50 mb-6 tracking-tight">
-            Free Alberta Class 3 Truck Practice Test 2026
+            Free Alberta Class 3 Truck Practice Test 2027
           </h1>
           <ExamLandingHero
             dashboardHref="/alberta-class-3/dashboard"

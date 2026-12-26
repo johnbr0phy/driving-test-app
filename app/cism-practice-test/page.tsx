@@ -16,7 +16,7 @@ import { examOffers } from "@/lib/examSeo";
 
 const siteUrl = SITE_URL;
 
-const title = "Free CISM Practice Test 2026";
+const title = "Free CISM Practice Test 2027";
 const metaDescription =
   "Free ISACA CISM practice tests: 198 original manager-level questions on security governance, risk management, the security program and incident management, all explained.";
 const description =
@@ -53,7 +53,7 @@ export const metadata: Metadata = {
   title,
   description: metaDescription,
   keywords:
-    "CISM practice test, CISM practice exam, ISACA CISM questions, free CISM questions, CISM exam prep 2026, Certified Information Security Manager practice test",
+    "CISM practice test, CISM practice exam, ISACA CISM questions, free CISM questions, CISM exam prep 2027, Certified Information Security Manager practice test",
   alternates: {
     languages: v2LandingAlternates("cism"),
     canonical: `${siteUrl}/cism-practice-test`,
@@ -129,7 +129,7 @@ export default function CismLandingPage() {
         <LandingLanguageLink examId="cism" lang="en" />
         <div className="relative max-w-4xl mx-auto px-6 pt-16 pb-20 md:pt-24 md:pb-28 text-center">
           <h1 className="text-4xl md:text-5xl lg:text-6xl font-bold text-gray-900 dark:text-gray-50 mb-6 tracking-tight">
-            Free CISM Practice Test 2026
+            Free CISM Practice Test 2027
           </h1>
           <ExamLandingHero
             lang="en"

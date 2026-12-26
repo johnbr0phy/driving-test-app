@@ -16,7 +16,7 @@ import { examOffers } from "@/lib/examSeo";
 const siteUrl = SITE_URL;
 const path = "/public-adjuster-practice-test";
 
-const title = "Free Public Adjuster Practice Test 2026 - License Exam Prep";
+const title = "Free Public Adjuster Practice Test 2027 - License Exam Prep";
 const metaDescription =
   "Public adjuster license exam practice: 200 original questions on policy provisions, homeowners, flood and commercial property forms, loss adjustment and the public adjuster contract. Start free.";
 const description =
@@ -26,7 +26,7 @@ export const metadata: Metadata = {
   title,
   description: metaDescription,
   keywords:
-    "public adjuster practice test, public adjuster license exam, public adjuster exam questions, public insurance adjuster exam prep, public adjuster test 2026, public adjuster study guide, how to become a public adjuster",
+    "public adjuster practice test, public adjuster license exam, public adjuster exam questions, public insurance adjuster exam prep, public adjuster test 2027, public adjuster study guide, how to become a public adjuster",
   alternates: {
     canonical: `${siteUrl}${path}`,
   },
@@ -145,7 +145,7 @@ export default function PublicadjusterLandingPage() {
         <div className="absolute inset-0 bg-gradient-to-b from-brand-light to-white dark:to-transparent pointer-events-none" />
         <div className="relative max-w-4xl mx-auto px-6 pt-16 pb-20 md:pt-24 md:pb-28 text-center">
           <h1 className="text-4xl md:text-5xl lg:text-6xl font-bold text-gray-900 dark:text-gray-50 mb-6 tracking-tight">
-            Free Public Adjuster Practice Test 2026
+            Free Public Adjuster Practice Test 2027
           </h1>
           <ExamLandingHero
             dashboardHref="/public-adjuster/dashboard"

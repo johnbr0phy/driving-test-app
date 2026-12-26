@@ -15,7 +15,7 @@ import { examOffers } from "@/lib/examSeo";
 
 const siteUrl = SITE_URL;
 
-const title = "Free NCCPT-CPT Practice Test 2026";
+const title = "Free NCCPT-CPT Practice Test 2027";
 const metaDescription = "Prepare for NCCPT-CPT with 200 original questions, six domain drills and two 100-question practice blocks. Free to start, with clear explanations.";
 const description = "NCCPT Certified Personal Trainer practice across all six current outline domains. Two representative 100-question blocks in 86 minutes, scored as a percentage. Original questions, not official exam material.";
 
@@ -50,7 +50,7 @@ export const metadata: Metadata = {
   title,
   description: metaDescription,
   keywords:
-    "NCCPT CPT practice test, NCCPT certified personal trainer exam, personal trainer practice questions, NCCPT certification 2026",
+    "NCCPT CPT practice test, NCCPT certified personal trainer exam, personal trainer practice questions, NCCPT certification 2027",
   alternates: {
     canonical: `${siteUrl}/nccpt-cpt-practice-test`,
   },
@@ -144,7 +144,7 @@ export default function NccptCptLandingPage() {
         <div className="absolute inset-0 bg-gradient-to-b from-brand-light to-white dark:to-transparent pointer-events-none" />
         <div className="relative max-w-4xl mx-auto px-6 pt-16 pb-20 md:pt-24 md:pb-28 text-center">
           <h1 className="text-4xl md:text-5xl lg:text-6xl font-bold text-gray-900 dark:text-gray-50 mb-6 tracking-tight">
-            Free NCCPT-CPT Practice Test 2026
+            Free NCCPT-CPT Practice Test 2027
           </h1>
           <ExamLandingHero
             dashboardHref="/nccpt-cpt/dashboard"

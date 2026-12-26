@@ -13,7 +13,7 @@ import { examOffers } from "@/lib/examSeo";
 
 const siteUrl = SITE_URL;
 
-const title = "Denmark Truck Theory Test 2026 in English - Free Practice";
+const title = "Denmark Truck Theory Test 2027 in English - Free Practice";
 const metaDescription =
   "Start free: Danish truck theory test (teoriprøve, categories C and CE) practice in English: 200 original questions, eight 25-question mock tests and every answer explained.";
 const description =
@@ -23,7 +23,7 @@ export const metadata: Metadata = {
   title,
   description: metaDescription,
   keywords:
-    "denmark truck theory test, danish truck theory test in english, teoriprøve lastbil, lastbil teori, lorry theory test denmark, kørekort lastbil, category c theory test denmark, ce theory test denmark, køre- og hviletid, færdselsstyrelsen lastbil, teoriprøve 2026",
+    "denmark truck theory test, danish truck theory test in english, teoriprøve lastbil, lastbil teori, lorry theory test denmark, kørekort lastbil, category c theory test denmark, ce theory test denmark, køre- og hviletid, færdselsstyrelsen lastbil, teoriprøve 2027",
   alternates: {
     canonical: `${siteUrl}/denmark-truck-theory-test`,
   },
@@ -71,7 +71,7 @@ const jsonLd = {
   "@graph": [
     {
       "@type": "WebApplication",
-      name: "Tigertest - Free Denmark Truck Theory Practice Test",
+      name: "Tigertest - Free Denmark Truck Theory Practice Test 2027",
       description,
       url: `${siteUrl}/denmark-truck-theory-test`,
       applicationCategory: "EducationalApplication",
@@ -124,7 +124,7 @@ export default function DenmarkTruckTheoryLandingPage() {
         <div className="absolute inset-0 bg-gradient-to-b from-brand-light to-white dark:to-transparent pointer-events-none" />
         <div className="relative max-w-4xl mx-auto px-6 pt-16 pb-20 md:pt-24 md:pb-28 text-center">
           <h1 className="text-4xl md:text-5xl lg:text-6xl font-bold text-gray-900 dark:text-gray-50 mb-6 tracking-tight">
-            Free Denmark Truck Theory Test Practice 2026
+            Free Denmark Truck Theory Test Practice 2027
           </h1>
           <ExamLandingHero
             dashboardHref="/denmark-truck-theory/dashboard"

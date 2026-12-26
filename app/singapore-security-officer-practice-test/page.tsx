@@ -17,7 +17,7 @@ import { examOffers } from "@/lib/examSeo";
 const siteUrl = SITE_URL;
 const path = "/singapore-security-officer-practice-test";
 
-const title = "Free Singapore Security Officer Practice Test 2026 - WSQ Licensing Units";
+const title = "Free Singapore Security Officer Practice Test 2027 - WSQ Licensing Units";
 const metaDescription =
   "Singapore security officer practice: 200 original questions on licence rules, guarding, incidents, fire, first aid and terrorist threats. Start free.";
 const description =
@@ -147,7 +147,7 @@ export default function SgsecurityLandingPage() {
         <div className="absolute inset-0 bg-gradient-to-b from-brand-light to-white dark:to-transparent pointer-events-none" />
         <div className="relative max-w-4xl mx-auto px-6 pt-16 pb-20 md:pt-24 md:pb-28 text-center">
           <h1 className="text-4xl md:text-5xl lg:text-6xl font-bold text-gray-900 dark:text-gray-50 mb-6 tracking-tight">
-            Free Singapore Security Officer Practice Test 2026
+            Free Singapore Security Officer Practice Test 2027
           </h1>
           <ExamLandingHero
             dashboardHref="/singapore-security-officer/dashboard"

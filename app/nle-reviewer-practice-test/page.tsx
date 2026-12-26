@@ -15,7 +15,7 @@ import { examOffers } from "@/lib/examSeo";
 
 const siteUrl = SITE_URL;
 
-const title = "NLE Reviewer 2026 - Free Nursing Board Exam Practice Test";
+const title = "NLE Reviewer 2027 - Free Nursing Board Exam Practice Test";
 const metaDescription =
   "Free NLE reviewer: 200 original questions across Nursing Practice I to V of the Philippine Nurse Licensure Examination, four 50-question mock exams, every answer explained.";
 const description =
@@ -48,7 +48,7 @@ export const metadata: Metadata = {
   title,
   description: metaDescription,
   keywords:
-    "nle reviewer, nle reviewer 2026, pnle reviewer, nursing board exam reviewer, nurse licensure exam practice test, nursing board exam questions, nursing practice 1 reviewer, community health nursing reviewer, prc nursing board exam, philippine nurse licensure examination",
+    "nle reviewer, nle reviewer 2027, pnle reviewer, nursing board exam reviewer, nurse licensure exam practice test, nursing board exam questions, nursing practice 1 reviewer, community health nursing reviewer, prc nursing board exam, philippine nurse licensure examination",
   alternates: {
     canonical: `${siteUrl}/nle-reviewer-practice-test`,
   },
@@ -73,7 +73,7 @@ const jsonLd = {
   "@graph": [
     {
       "@type": "WebApplication",
-      name: "Tigertest - Free NLE Reviewer",
+      name: "Tigertest - Free NLE Reviewer 2027",
       description,
       url: `${siteUrl}/nle-reviewer-practice-test`,
       applicationCategory: "EducationalApplication",
@@ -123,7 +123,7 @@ export default function NleReviewerLandingPage() {
         <div className="absolute inset-0 bg-gradient-to-b from-brand-light to-white dark:to-transparent pointer-events-none" />
         <div className="relative max-w-4xl mx-auto px-6 pt-16 pb-20 md:pt-24 md:pb-28 text-center">
           <h1 className="text-4xl md:text-5xl lg:text-6xl font-bold text-gray-900 dark:text-gray-50 mb-6 tracking-tight">
-            Free NLE Reviewer 2026
+            Free NLE Reviewer 2027
           </h1>
           <ExamLandingHero
             dashboardHref="/nurse-licensure-exam/dashboard"

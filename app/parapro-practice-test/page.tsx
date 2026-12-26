@@ -16,7 +16,7 @@ import { examOffers } from "@/lib/examSeo";
 const siteUrl = SITE_URL;
 const path = "/parapro-practice-test";
 
-const title = "Free ParaPro Practice Test 2026 - Paraprofessional Assessment Prep";
+const title = "Free ParaPro Practice Test 2027 - Paraprofessional Assessment Prep";
 const metaDescription =
   "ParaPro practice test: 200 original reading, math and writing questions for the ETS ParaPro Assessment (1755), with explanations. Start free.";
 const description =
@@ -26,7 +26,7 @@ export const metadata: Metadata = {
   title,
   description: metaDescription,
   keywords:
-    "ParaPro practice test, ParaPro Assessment practice, paraprofessional test practice, ETS 1755 practice test, ParaPro math practice, ParaPro reading and writing, teacher aide test, paraprofessional exam 2026",
+    "ParaPro practice test, ParaPro Assessment practice, paraprofessional test practice, ETS 1755 practice test, ParaPro math practice, ParaPro reading and writing, teacher aide test, paraprofessional exam 2027",
   alternates: {
     canonical: `${siteUrl}${path}`,
   },
@@ -134,7 +134,7 @@ export default function ParaproLandingPage() {
         <div className="absolute inset-0 bg-gradient-to-b from-brand-light to-white dark:to-transparent pointer-events-none" />
         <div className="relative max-w-4xl mx-auto px-6 pt-16 pb-20 md:pt-24 md:pb-28 text-center">
           <h1 className="text-4xl md:text-5xl lg:text-6xl font-bold text-gray-900 dark:text-gray-50 mb-6 tracking-tight">
-            Free ParaPro Practice Test 2026
+            Free ParaPro Practice Test 2027
           </h1>
           <ExamLandingHero
             dashboardHref="/parapro/dashboard"

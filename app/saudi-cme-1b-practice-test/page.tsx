@@ -17,7 +17,7 @@ import { examOffers } from "@/lib/examSeo";
 const siteUrl = SITE_URL;
 const path = "/saudi-cme-1b-practice-test";
 
-const title = "Free CME-1B Saudi Capital Market Rules Practice Test 2026";
+const title = "Free CME-1B Saudi Capital Market Rules Practice Test 2027";
 const metaDescription =
   "Practice for CME-1B in English with 200 questions on Saudi capital market rules, licensing, disclosure, market conduct and internal controls.";
 const description =
@@ -140,7 +140,7 @@ export default function Sacme1bLandingPage() {
         <div className="absolute inset-0 bg-gradient-to-b from-brand-light to-white dark:to-transparent pointer-events-none" />
         <div className="relative max-w-4xl mx-auto px-6 pt-16 pb-20 md:pt-24 md:pb-28 text-center">
           <h1 className="text-4xl md:text-5xl lg:text-6xl font-bold text-gray-900 dark:text-gray-50 mb-6 tracking-tight">
-            Free CME-1B Saudi Capital Market Rules Practice Test 2026
+            Free CME-1B Saudi Capital Market Rules Practice Test 2027
           </h1>
           <ExamLandingHero
             dashboardHref="/saudi-cme-1b/dashboard"

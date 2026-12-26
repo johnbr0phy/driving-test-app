@@ -17,7 +17,7 @@ import { examOffers } from "@/lib/examSeo";
 const siteUrl = SITE_URL;
 const path = "/citb-managers-and-professionals-practice-test";
 
-const title = "Free CITB Managers and Professionals HS&E Practice Test 2026 - MAP Test Prep";
+const title = "Free CITB Managers and Professionals HS&E Practice Test 2027 - MAP Test Prep";
 const metaDescription =
   "CITB Managers and Professionals test practice: 200 original questions on CDM 2015, health and safety law, work at height and the environment. Start free.";
 const description =
@@ -27,7 +27,7 @@ export const metadata: Metadata = {
   title,
   description: metaDescription,
   keywords:
-    "CITB managers and professionals test, CITB MAP test practice, HS&E test for managers and professionals, CSCS managers test, CITB managers mock test 2026, health safety and environment test managers, CSCS black card test questions",
+    "CITB managers and professionals test, CITB MAP test practice, HS&E test for managers and professionals, CSCS managers test, CITB managers mock test 2027, health safety and environment test managers, CSCS black card test questions",
   alternates: {
     canonical: `${siteUrl}${path}`,
   },
@@ -145,7 +145,7 @@ export default function UkcitbmapLandingPage() {
         <div className="absolute inset-0 bg-gradient-to-b from-brand-light to-white dark:to-transparent pointer-events-none" />
         <div className="relative max-w-4xl mx-auto px-6 pt-16 pb-20 md:pt-24 md:pb-28 text-center">
           <h1 className="text-4xl md:text-5xl lg:text-6xl font-bold text-gray-900 dark:text-gray-50 mb-6 tracking-tight">
-            Free CITB Managers and Professionals HS&amp;E Practice Test 2026
+            Free CITB Managers and Professionals HS&amp;E Practice Test 2027
           </h1>
           <ExamLandingHero
             dashboardHref="/citb-managers-professionals/dashboard"

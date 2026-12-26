@@ -15,7 +15,7 @@ import { examOffers } from "@/lib/examSeo";
 
 const siteUrl = SITE_URL;
 
-const title = "CRC Practice Test 2026 - Free AAPC Risk Adjustment Coder Exam Prep";
+const title = "CRC Practice Test 2027 - Free AAPC Risk Adjustment Coder Exam Prep";
 const metaDescription =
   "Free CRC practice test: 200 original risk adjustment coding questions on AAPC's eight CRC domains, from CMS-HCC and HHS-HCC models and RADV to ICD-10-CM diagnosis coding and coding cases.";
 const description =
@@ -25,7 +25,7 @@ export const metadata: Metadata = {
   title,
   description: metaDescription,
   keywords:
-    "crc practice test, crc exam practice, aapc crc practice exam, risk adjustment coding practice test, certified risk adjustment coder exam, crc exam questions, hcc coding practice, cms-hcc quiz, crc practice test 2026",
+    "crc practice test, crc exam practice, aapc crc practice exam, risk adjustment coding practice test, certified risk adjustment coder exam, crc exam questions, hcc coding practice, cms-hcc quiz, crc practice test 2027",
   alternates: {
     canonical: `${siteUrl}/crc-practice-test`,
   },
@@ -73,7 +73,7 @@ const jsonLd = {
   "@graph": [
     {
       "@type": "WebApplication",
-      name: "Tigertest - Free CRC Practice Test",
+      name: "Tigertest - Free CRC Practice Test 2027",
       description,
       url: `${siteUrl}/crc-practice-test`,
       applicationCategory: "EducationalApplication",
@@ -126,7 +126,7 @@ export default function CrcLandingPage() {
         <div className="absolute inset-0 bg-gradient-to-b from-brand-light to-white dark:to-transparent pointer-events-none" />
         <div className="relative max-w-4xl mx-auto px-6 pt-16 pb-20 md:pt-24 md:pb-28 text-center">
           <h1 className="text-4xl md:text-5xl lg:text-6xl font-bold text-gray-900 dark:text-gray-50 mb-6 tracking-tight">
-            Free CRC Practice Test 2026
+            Free CRC Practice Test 2027
           </h1>
           <ExamLandingHero
             dashboardHref="/crc/dashboard"

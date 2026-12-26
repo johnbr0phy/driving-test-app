@@ -14,7 +14,7 @@ import { examOffers } from "@/lib/examSeo";
 
 const siteUrl = SITE_URL;
 
-const title = "Free IBPS PO Prelims Mock Test 2026 - Sectional Timing";
+const title = "Free IBPS PO Prelims Mock Test 2027 - Sectional Timing";
 const metaDescription =
   "Free IBPS PO Prelims mock tests: 225 original questions in English, Quant and Reasoning, timed 20 minutes per section like the real exam. Every answer explained.";
 const description =
@@ -47,7 +47,7 @@ export const metadata: Metadata = {
   title,
   description: metaDescription,
   keywords:
-    "IBPS PO mock test, IBPS PO prelims mock test free, IBPS PO practice test, IBPS PO prelims 2026, bank PO mock test, IBPS PO reasoning puzzles, IBPS PO quant data interpretation, IBPS PO English practice, IBPS PO sectional timing",
+    "IBPS PO mock test, IBPS PO prelims mock test free, IBPS PO practice test, IBPS PO prelims 2027, bank PO mock test, IBPS PO reasoning puzzles, IBPS PO quant data interpretation, IBPS PO English practice, IBPS PO sectional timing",
   alternates: {
     canonical: `${siteUrl}/ibps-po-prelims-practice-test`,
   },
@@ -72,7 +72,7 @@ const jsonLd = {
   "@graph": [
     {
       "@type": "WebApplication",
-      name: "Tigertest - Free IBPS PO Prelims Mock Test",
+      name: "Tigertest - Free IBPS PO Prelims Mock Test 2027",
       description,
       url: `${siteUrl}/ibps-po-prelims-practice-test`,
       applicationCategory: "EducationalApplication",

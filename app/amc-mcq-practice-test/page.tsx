@@ -17,7 +17,7 @@ import { examOffers } from "@/lib/examSeo";
 const siteUrl = SITE_URL;
 const path = "/amc-mcq-practice-test";
 
-const title = "Free AMC MCQ Practice Test 2026 - AMC CAT Exam Prep";
+const title = "Free AMC MCQ Practice Test 2027 - AMC CAT Exam Prep";
 const metaDescription =
   "AMC CAT MCQ practice: 200 original questions on adult medicine and surgery, women's and child health, mental health and ethics. Start free.";
 const description =
@@ -27,7 +27,7 @@ export const metadata: Metadata = {
   title,
   description: metaDescription,
   keywords:
-    "AMC MCQ practice test, AMC CAT exam questions, AMC part 1 practice, Australian Medical Council exam, IMG exam Australia, AMC standard pathway MCQ, AMC MCQ 2026",
+    "AMC MCQ practice test, AMC CAT exam questions, AMC part 1 practice, Australian Medical Council exam, IMG exam Australia, AMC standard pathway MCQ, AMC MCQ 2027",
   alternates: {
     canonical: `${siteUrl}${path}`,
   },
@@ -138,7 +138,7 @@ export default function AmccatLandingPage() {
         <div className="absolute inset-0 bg-gradient-to-b from-brand-light to-white dark:to-transparent pointer-events-none" />
         <div className="relative max-w-4xl mx-auto px-6 pt-16 pb-20 md:pt-24 md:pb-28 text-center">
           <h1 className="text-4xl md:text-5xl lg:text-6xl font-bold text-gray-900 dark:text-gray-50 mb-6 tracking-tight">
-            Free AMC MCQ Practice Test 2026
+            Free AMC MCQ Practice Test 2027
           </h1>
           <ExamLandingHero
             dashboardHref="/amc-mcq/dashboard"

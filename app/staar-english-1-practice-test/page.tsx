@@ -15,7 +15,7 @@ import { examOffers } from "@/lib/examSeo";
 
 const siteUrl = SITE_URL;
 
-const title = "Free STAAR English I Practice Test 2026 - Reading, Revising and Editing";
+const title = "Free STAAR English I Practice Test 2027 - Reading, Revising and Editing";
 const metaDescription =
   "Free STAAR English I practice for Texas: original passages and student drafts at TEA's blueprint mix, two practice tests and nine drills, with an explanation for every question.";
 const description =
@@ -77,7 +77,7 @@ const jsonLd = {
   "@graph": [
     {
       "@type": "WebApplication",
-      name: "Tigertest - Free STAAR English I Practice Test",
+      name: "Tigertest - Free STAAR English I Practice Test 2027",
       description,
       url: `${siteUrl}/staar-english-1-practice-test`,
       applicationCategory: "EducationalApplication",

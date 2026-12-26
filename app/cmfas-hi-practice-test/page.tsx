@@ -17,7 +17,7 @@ import { examOffers } from "@/lib/examSeo";
 const siteUrl = SITE_URL;
 const path = "/cmfas-hi-practice-test";
 
-const title = "Free CMFAS Health Insurance (HI) Practice Test 2026 - Singapore HI Module Prep";
+const title = "Free CMFAS Health Insurance (HI) Practice Test 2027 - Singapore HI Module Prep";
 const metaDescription =
   "CMFAS Health Insurance (HI) practice: 200 original questions on MediSave, MediShield Life, Integrated Shield Plans, CareShield Life and MAS Notice 120. Start free.";
 const description =
@@ -27,7 +27,7 @@ export const metadata: Metadata = {
   title,
   description: metaDescription,
   keywords:
-    "CMFAS HI practice test, health insurance module Singapore, SCI health insurance exam, MediShield Life exam questions, Integrated Shield Plan exam, CareShield Life exam, MAS Notice 120 practice, MAS Notice 117 health insurance, HI module 2026",
+    "CMFAS HI practice test, health insurance module Singapore, SCI health insurance exam, MediShield Life exam questions, Integrated Shield Plan exam, CareShield Life exam, MAS Notice 120 practice, MAS Notice 117 health insurance, HI module 2027",
   alternates: {
     canonical: `${siteUrl}${path}`,
   },
@@ -139,7 +139,7 @@ export default function SghiLandingPage() {
         <div className="absolute inset-0 bg-gradient-to-b from-brand-light to-white dark:to-transparent pointer-events-none" />
         <div className="relative max-w-4xl mx-auto px-6 pt-16 pb-20 md:pt-24 md:pb-28 text-center">
           <h1 className="text-4xl md:text-5xl lg:text-6xl font-bold text-gray-900 dark:text-gray-50 mb-6 tracking-tight">
-            Free CMFAS Health Insurance (HI) Practice Test 2026
+            Free CMFAS Health Insurance (HI) Practice Test 2027
           </h1>
           <ExamLandingHero
             dashboardHref="/cmfas-hi/dashboard"

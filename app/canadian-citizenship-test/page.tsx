@@ -15,7 +15,7 @@ import { examLandingAlternates, examOffers } from "@/lib/examSeo";
 
 const siteUrl = SITE_URL;
 
-const title = "Canadian Citizenship Test Practice 2026 - Free 20-Question Tests";
+const title = "Canadian Citizenship Test Practice 2027 - Free 20-Question Tests";
 const metaDescription =
   "Free Canadian citizenship test practice: 200 original questions from Discover Canada on rights, history, government, elections, symbols and every provincial capital, with eight 20-question tests.";
 const description =
@@ -51,7 +51,7 @@ const jsonLd = {
   "@graph": [
     {
       "@type": "WebApplication",
-      name: "Tigertest - Free Canadian Citizenship Test Practice",
+      name: "Tigertest - Free Canadian Citizenship Test Practice 2027",
       description,
       url: `${siteUrl}/canadian-citizenship-test`,
       applicationCategory: "EducationalApplication",
@@ -141,7 +141,7 @@ export default function CanadianCitizenshipLandingPage() {
         <div className="absolute inset-0 bg-gradient-to-b from-brand-light to-white dark:to-transparent pointer-events-none" />
         <div className="relative max-w-4xl mx-auto px-6 pt-16 pb-20 md:pt-24 md:pb-28 text-center">
           <h1 className="text-4xl md:text-5xl lg:text-6xl font-bold text-gray-900 dark:text-gray-50 mb-6 tracking-tight">
-            Free Canadian Citizenship Test Practice 2026
+            Free Canadian Citizenship Test Practice 2027
           </h1>
           <ExamLandingHero
             dashboardHref="/canadian-citizenship/dashboard"

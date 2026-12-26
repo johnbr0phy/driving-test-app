@@ -18,7 +18,7 @@ import { examLandingAlternates, examOffers } from "@/lib/examSeo";
 const siteUrl = SITE_URL;
 const path = "/nyc-food-protection-practice-test";
 
-const title = "Free NYC Food Protection Certificate Practice Test 2026 - 200 Questions";
+const title = "Free NYC Food Protection Certificate Practice Test 2027 - 200 Questions";
 const metaDescription =
   "NYC Food Protection Certificate practice: 200 original questions on NYC temperatures, hygiene, sanitizing, HACCP, pests and letter grades. 70% to pass. Start free.";
 const description =
@@ -28,7 +28,7 @@ export const metadata: Metadata = {
   title,
   description: metaDescription,
   keywords:
-    "NYC food protection certificate practice test, NYC food protection course final exam, NYC food handlers license test, food protection certificate questions, NYC Health Department food safety exam, NYC food protection test 2026, Article 81 cooking temperatures",
+    "NYC food protection certificate practice test, NYC food protection course final exam, NYC food handlers license test, food protection certificate questions, NYC Health Department food safety exam, NYC food protection test 2027, Article 81 cooking temperatures",
   alternates: {
     canonical: `${siteUrl}${path}`,
     languages: examLandingAlternates("nycfood"),
@@ -156,7 +156,7 @@ export default function NycfoodLandingPage() {
         <div className="absolute inset-0 bg-gradient-to-b from-brand-light to-white dark:to-transparent pointer-events-none" />
         <div className="relative max-w-4xl mx-auto px-6 pt-16 pb-20 md:pt-24 md:pb-28 text-center">
           <h1 className="text-4xl md:text-5xl lg:text-6xl font-bold text-gray-900 dark:text-gray-50 mb-6 tracking-tight">
-            Free NYC Food Protection Certificate Practice Test 2026
+            Free NYC Food Protection Certificate Practice Test 2027
           </h1>
           <ExamLandingHero
             dashboardHref="/nyc-food-protection/dashboard"

@@ -13,7 +13,7 @@ import { examOffers } from "@/lib/examSeo";
 
 const siteUrl = SITE_URL;
 
-const title = "Series 63 Practice Test 2026 - Free Questions with Explanations";
+const title = "Series 63 Practice Test 2027 - Free Questions with Explanations";
 const metaDescription =
   "Free Series 63 practice: 200 original questions on NASAA's test specifications, three full-length 60-question mock tests with the real 43-of-60 pass line, every answer explained.";
 const description =
@@ -23,7 +23,7 @@ export const metadata: Metadata = {
   title,
   description: metaDescription,
   keywords:
-    "series 63 practice test, series 63 exam practice, series 63 practice questions, uniform securities agent state law exam, nasaa series 63, series 63 mock exam, uniform securities act questions, series 63 2026",
+    "series 63 practice test, series 63 exam practice, series 63 practice questions, uniform securities agent state law exam, nasaa series 63, series 63 mock exam, uniform securities act questions, series 63 2027",
   alternates: {
     canonical: `${siteUrl}/series-63-practice-test`,
   },
@@ -71,7 +71,7 @@ const jsonLd = {
   "@graph": [
     {
       "@type": "WebApplication",
-      name: "Tigertest - Free Series 63 Practice Test",
+      name: "Tigertest - Free Series 63 Practice Test 2027",
       description,
       url: `${siteUrl}/series-63-practice-test`,
       applicationCategory: "EducationalApplication",
@@ -121,7 +121,7 @@ export default function Series63LandingPage() {
         <div className="absolute inset-0 bg-gradient-to-b from-brand-light to-white dark:to-transparent pointer-events-none" />
         <div className="relative max-w-4xl mx-auto px-6 pt-16 pb-20 md:pt-24 md:pb-28 text-center">
           <h1 className="text-4xl md:text-5xl lg:text-6xl font-bold text-gray-900 dark:text-gray-50 mb-6 tracking-tight">
-            Free Series 63 Practice Test 2026
+            Free Series 63 Practice Test 2027
           </h1>
           <ExamLandingHero
             dashboardHref="/series-63/dashboard"

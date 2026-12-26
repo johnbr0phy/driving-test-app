@@ -8,7 +8,7 @@ import { SITE_URL } from "@/lib/siteUrl";
 const siteUrl = SITE_URL;
 
 export const metadata: Metadata = {
-  title: { absolute: "DMV Practice Tests by State 2026 - Free Permit Practice | Tigertest" },
+  title: { absolute: "DMV Practice Tests by State 2027 - Free Permit Practice | Tigertest" },
   description:
     "Free DMV practice tests for all 50 states. Choose your state and start practicing with 200 questions based on your state's driver's manual. Pass your permit test on the first try.",
   alternates: {
@@ -23,7 +23,7 @@ export const metadata: Metadata = {
     },
   },
   openGraph: {
-    title: "DMV Practice Tests by State 2026 | Tigertest",
+    title: "DMV Practice Tests by State 2027 | Tigertest",
     description:
       "Free DMV practice tests for all 50 states. 200 questions per state with instant feedback.",
     type: "website",

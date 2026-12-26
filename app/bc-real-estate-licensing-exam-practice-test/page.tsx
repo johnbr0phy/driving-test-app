@@ -14,7 +14,7 @@ import { examOffers } from "@/lib/examSeo";
 const siteUrl = SITE_URL;
 const path = "/bc-real-estate-licensing-exam-practice-test";
 
-const title = "Free BC Real Estate Exam Practice Test 2026 - Trading Services Licensing Exam Questions";
+const title = "Free BC Real Estate Exam Practice Test 2027 - Trading Services Licensing Exam Questions";
 const metaDescription =
   "Free-to-start BC real estate exam practice test: 200 original questions on the Real Estate Services Act, agency duties, contracts, trust accounts, land title, strata and mortgage math, every answer explained.";
 const description =
@@ -47,7 +47,7 @@ export const metadata: Metadata = {
   title,
   description: metaDescription,
   keywords:
-    "bc real estate exam, ubc sauder real estate exam, bcfsa licensing exam, bc realtor exam practice test, trading services licensing exam, british columbia real estate licence exam, real estate services act practice test, bc real estate exam 2026",
+    "bc real estate exam, ubc sauder real estate exam, bcfsa licensing exam, bc realtor exam practice test, trading services licensing exam, british columbia real estate licence exam, real estate services act practice test, bc real estate exam 2027",
   alternates: {
     canonical: `${siteUrl}${path}`,
   },
@@ -72,7 +72,7 @@ const jsonLd = {
   "@graph": [
     {
       "@type": "WebApplication",
-      name: "Tigertest - Free BC Real Estate Exam Practice Test",
+      name: "Tigertest - Free BC Real Estate Exam Practice Test 2027",
       description,
       url: `${siteUrl}${path}`,
       applicationCategory: "EducationalApplication",
@@ -122,7 +122,7 @@ export default function BcRealEstateLandingPage() {
         <div className="absolute inset-0 bg-gradient-to-b from-brand-light to-white dark:to-transparent pointer-events-none" />
         <div className="relative max-w-4xl mx-auto px-6 pt-16 pb-20 md:pt-24 md:pb-28 text-center">
           <h1 className="text-4xl md:text-5xl lg:text-6xl font-bold text-gray-900 dark:text-gray-50 mb-6 tracking-tight">
-            Free BC Real Estate Exam Practice Test 2026
+            Free BC Real Estate Exam Practice Test 2027
           </h1>
           <ExamLandingHero
             dashboardHref="/bc-real-estate-exam/dashboard"

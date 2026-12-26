@@ -16,7 +16,7 @@ import { examOffers } from "@/lib/examSeo";
 const siteUrl = SITE_URL;
 const path = "/faa-airline-transport-pilot-practice-test";
 
-const title = "Free FAA Airline Transport Pilot (ATP) Practice Test 2026 - ATM Written Prep";
+const title = "Free FAA Airline Transport Pilot (ATP) Practice Test 2027 - ATM Written Prep";
 const metaDescription =
   "FAA ATP multiengine (ATM) knowledge test practice: 200 original questions on Part 121, Part 117, weather, aerodynamics and air carrier operations. Start free.";
 const description =
@@ -26,7 +26,7 @@ export const metadata: Metadata = {
   title,
   description: metaDescription,
   keywords:
-    "FAA ATP practice test, airline transport pilot knowledge test, ATM written test, ATP written exam questions, ATP multiengine knowledge test 2026, Part 121 practice questions, Part 117 flight duty questions",
+    "FAA ATP practice test, airline transport pilot knowledge test, ATM written test, ATP written exam questions, ATP multiengine knowledge test 2027, Part 121 practice questions, Part 117 flight duty questions",
   alternates: {
     canonical: `${siteUrl}${path}`,
   },
@@ -145,7 +145,7 @@ export default function FaaatpLandingPage() {
         <div className="absolute inset-0 bg-gradient-to-b from-brand-light to-white dark:to-transparent pointer-events-none" />
         <div className="relative max-w-4xl mx-auto px-6 pt-16 pb-20 md:pt-24 md:pb-28 text-center">
           <h1 className="text-4xl md:text-5xl lg:text-6xl font-bold text-gray-900 dark:text-gray-50 mb-6 tracking-tight">
-            Free FAA Airline Transport Pilot (ATP) Practice Test 2026
+            Free FAA Airline Transport Pilot (ATP) Practice Test 2027
           </h1>
           <ExamLandingHero
             dashboardHref="/faa-airline-transport-pilot/dashboard"

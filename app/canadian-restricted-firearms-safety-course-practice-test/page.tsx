@@ -14,7 +14,7 @@ import { examOffers } from "@/lib/examSeo";
 const siteUrl = SITE_URL;
 const path = "/canadian-restricted-firearms-safety-course-practice-test";
 
-const title = "Free CRFSC Practice Test 2026 - Canadian Restricted Firearms Safety Course Questions";
+const title = "Free CRFSC Practice Test 2027 - Canadian Restricted Firearms Safety Course Questions";
 const metaDescription =
   "Free-to-start CRFSC practice test: 200 original questions on handguns, actions, ammunition, firing, care and the federal rules for restricted firearms, every answer explained.";
 const description =
@@ -47,7 +47,7 @@ export const metadata: Metadata = {
   title,
   description: metaDescription,
   keywords:
-    "crfsc practice test, crfsc exam, canadian restricted firearms safety course test, rpal practice test, rpal test questions, restricted pal exam, crfsc questions 2026, handgun safety course canada",
+    "crfsc practice test, crfsc exam, canadian restricted firearms safety course test, rpal practice test, rpal test questions, restricted pal exam, crfsc questions 2027, handgun safety course canada",
   alternates: {
     canonical: `${siteUrl}${path}`,
   },
@@ -72,7 +72,7 @@ const jsonLd = {
   "@graph": [
     {
       "@type": "WebApplication",
-      name: "Tigertest - Free CRFSC Practice Test",
+      name: "Tigertest - Free CRFSC Practice Test 2027",
       description,
       url: `${siteUrl}${path}`,
       applicationCategory: "EducationalApplication",
@@ -122,7 +122,7 @@ export default function CrfscLandingPage() {
         <div className="absolute inset-0 bg-gradient-to-b from-brand-light to-white dark:to-transparent pointer-events-none" />
         <div className="relative max-w-4xl mx-auto px-6 pt-16 pb-20 md:pt-24 md:pb-28 text-center">
           <h1 className="text-4xl md:text-5xl lg:text-6xl font-bold text-gray-900 dark:text-gray-50 mb-6 tracking-tight">
-            Free CRFSC Practice Test 2026
+            Free CRFSC Practice Test 2027
           </h1>
           <ExamLandingHero
             dashboardHref="/canadian-restricted-firearms/dashboard"

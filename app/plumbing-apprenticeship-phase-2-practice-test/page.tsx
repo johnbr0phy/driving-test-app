@@ -14,7 +14,7 @@ import { examOffers } from "@/lib/examSeo";
 
 const siteUrl = SITE_URL;
 
-const title = "Free Plumbing Apprenticeship Phase 2 Practice Test 2026 - SOLAS Plumber Theory Prep";
+const title = "Free Plumbing Apprenticeship Phase 2 Practice Test 2027 - SOLAS Plumber Theory Prep";
 const metaDescription =
   "Phase 2 plumbing practice test for Irish apprentices, free to start: 200 original questions on hot work, copper and mild steel pipework, cold and hot water services, valves and taps, central heating and controls, and drawings, every answer explained.";
 const description =
@@ -125,7 +125,7 @@ export default function IePlumbT2LandingPage() {
         <div className="absolute inset-0 bg-gradient-to-b from-brand-light to-white dark:to-transparent pointer-events-none" />
         <div className="relative max-w-4xl mx-auto px-6 pt-16 pb-20 md:pt-24 md:pb-28 text-center">
           <h1 className="text-4xl md:text-5xl lg:text-6xl font-bold text-gray-900 dark:text-gray-50 mb-6 tracking-tight">
-            Free Plumbing Apprenticeship Phase 2 Practice Test 2026
+            Free Plumbing Apprenticeship Phase 2 Practice Test 2027
           </h1>
           <ExamLandingHero
             dashboardHref="/plumbing-apprenticeship-phase-2/dashboard"

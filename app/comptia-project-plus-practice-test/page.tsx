@@ -14,7 +14,7 @@ import { examOffers } from "@/lib/examSeo";
 
 const siteUrl = SITE_URL;
 
-const title = "Free CompTIA Project+ Practice Test 2026";
+const title = "Free CompTIA Project+ Practice Test 2027";
 const metaDescription =
   "Free CompTIA Project+ (PK0-005) practice tests: 203 original questions on methodologies, change and risk, the project life cycle, tools and charts, and IT governance, all explained.";
 const description =
@@ -51,7 +51,7 @@ export const metadata: Metadata = {
   title,
   description: metaDescription,
   keywords:
-    "CompTIA Project+ practice test, Project+ practice exam, PK0-005 practice test, free Project+ questions, CompTIA Project+ exam prep 2026, IT project management practice test",
+    "CompTIA Project+ practice test, Project+ practice exam, PK0-005 practice test, free Project+ questions, CompTIA Project+ exam prep 2027, IT project management practice test",
   alternates: {
     canonical: `${siteUrl}/comptia-project-plus-practice-test`,
   },
@@ -125,7 +125,7 @@ export default function ProjectPlusLandingPage() {
         <div className="absolute inset-0 bg-gradient-to-b from-brand-light to-white dark:to-transparent pointer-events-none" />
         <div className="relative max-w-4xl mx-auto px-6 pt-16 pb-20 md:pt-24 md:pb-28 text-center">
           <h1 className="text-4xl md:text-5xl lg:text-6xl font-bold text-gray-900 dark:text-gray-50 mb-6 tracking-tight">
-            Free CompTIA Project+ Practice Test 2026
+            Free CompTIA Project+ Practice Test 2027
           </h1>
           <ExamLandingHero
             dashboardHref="/comptia-project-plus/dashboard"

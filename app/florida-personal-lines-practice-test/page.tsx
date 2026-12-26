@@ -17,7 +17,7 @@ import { examOffers } from "@/lib/examSeo";
 const siteUrl = SITE_URL;
 const path = "/florida-personal-lines-practice-test";
 
-const title = "Free Florida 20-44 Personal Lines Practice Test 2026 - Insurance License Prep";
+const title = "Free Florida 20-44 Personal Lines Practice Test 2027 - Insurance License Prep";
 const metaDescription =
   "Florida 20-44 personal lines practice: 200 original questions on homeowners, flood, auto, PIP, policy provisions and Florida insurance law. Start free.";
 const description =
@@ -146,7 +146,7 @@ export default function FlpersonalLandingPage() {
         <div className="absolute inset-0 bg-gradient-to-b from-brand-light to-white dark:to-transparent pointer-events-none" />
         <div className="relative max-w-4xl mx-auto px-6 pt-16 pb-20 md:pt-24 md:pb-28 text-center">
           <h1 className="text-4xl md:text-5xl lg:text-6xl font-bold text-gray-900 dark:text-gray-50 mb-6 tracking-tight">
-            Free Florida 20-44 Personal Lines Practice Test 2026
+            Free Florida 20-44 Personal Lines Practice Test 2027
           </h1>
           <ExamLandingHero
             dashboardHref="/florida-personal-lines/dashboard"

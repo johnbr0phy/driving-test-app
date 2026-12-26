@@ -15,7 +15,7 @@ import { examOffers } from "@/lib/examSeo";
 
 const siteUrl = SITE_URL;
 
-const title = "Free SHSAT Practice Test 2026 - NYC Specialized High Schools ELA and Math";
+const title = "Free SHSAT Practice Test 2027 - NYC Specialized High Schools ELA and Math";
 const metaDescription =
   "Free SHSAT practice for the NYC Specialized High Schools Admissions Test: two full tests of 50 ELA and 50 Math questions in 3 hours, Revising/Editing, reading passages and no-calculator math.";
 const description =
@@ -25,7 +25,7 @@ export const metadata: Metadata = {
   title,
   description: metaDescription,
   keywords:
-    "SHSAT practice test, free SHSAT practice test, SHSAT 2026, SHSAT practice questions, SHSAT math practice, SHSAT ELA practice, SHSAT revising editing, Specialized High Schools Admissions Test, Stuyvesant test, Bronx Science test, Brooklyn Tech test, NYC specialized high school test prep",
+    "SHSAT practice test, free SHSAT practice test, SHSAT 2027, SHSAT practice questions, SHSAT math practice, SHSAT ELA practice, SHSAT revising editing, Specialized High Schools Admissions Test, Stuyvesant test, Bronx Science test, Brooklyn Tech test, NYC specialized high school test prep",
   alternates: {
     canonical: `${siteUrl}/shsat-practice-test`,
   },
@@ -81,7 +81,7 @@ const jsonLd = {
   "@graph": [
     {
       "@type": "WebApplication",
-      name: "Tigertest - Free SHSAT Practice Test",
+      name: "Tigertest - Free SHSAT Practice Test 2027",
       description,
       url: `${siteUrl}/shsat-practice-test`,
       applicationCategory: "EducationalApplication",

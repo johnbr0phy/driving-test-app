@@ -14,7 +14,7 @@ import { examOffers } from "@/lib/examSeo";
 
 const siteUrl = SITE_URL;
 
-const title = "Free Commercial Pilot Practice Test 2026 - FAA Written Exam (CAX)";
+const title = "Free Commercial Pilot Practice Test 2027 - FAA Written Exam (CAX)";
 const metaDescription =
   "Free FAA commercial pilot written test practice: 210 original three-choice questions on commercial regulations, weather, aerodynamics, complex airplane systems, performance and commercial maneuvers, with explanations.";
 const description =
@@ -72,7 +72,7 @@ const jsonLd = {
   "@graph": [
     {
       "@type": "WebApplication",
-      name: "Tigertest - Free Commercial Pilot Written Test Practice",
+      name: "Tigertest - Free Commercial Pilot Written Test Practice 2027",
       description,
       url: `${siteUrl}/commercial-pilot-written-test`,
       applicationCategory: "EducationalApplication",

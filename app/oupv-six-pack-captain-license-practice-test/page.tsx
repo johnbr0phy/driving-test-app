@@ -17,7 +17,7 @@ import { examOffers } from "@/lib/examSeo";
 const siteUrl = SITE_URL;
 const path = "/oupv-six-pack-captain-license-practice-test";
 
-const title = "Free OUPV Six-Pack Captain Practice Test 2026 - USCG License Exam";
+const title = "Free OUPV Six-Pack Captain Practice Test 2027 - USCG License Exam";
 const metaDescription =
   "USCG OUPV Six-Pack captain practice: 200 original questions on the Navigation Rules, chart navigation, tides, boat handling and emergencies. Start free.";
 const description =
@@ -27,7 +27,7 @@ export const metadata: Metadata = {
   title,
   description: metaDescription,
   keywords:
-    "OUPV practice test, six pack captain license test, USCG captain license practice test, OUPV exam questions, Coast Guard captain license exam, rules of the road practice, charter boat captain license, OUPV 2026",
+    "OUPV practice test, six pack captain license test, USCG captain license practice test, OUPV exam questions, Coast Guard captain license exam, rules of the road practice, charter boat captain license, OUPV 2027",
   alternates: {
     canonical: `${siteUrl}${path}`,
   },
@@ -138,7 +138,7 @@ export default function UscgoupvLandingPage() {
         <div className="absolute inset-0 bg-gradient-to-b from-brand-light to-white dark:to-transparent pointer-events-none" />
         <div className="relative max-w-4xl mx-auto px-6 pt-16 pb-20 md:pt-24 md:pb-28 text-center">
           <h1 className="text-4xl md:text-5xl lg:text-6xl font-bold text-gray-900 dark:text-gray-50 mb-6 tracking-tight">
-            Free OUPV Six-Pack Captain Practice Test 2026
+            Free OUPV Six-Pack Captain Practice Test 2027
           </h1>
           <ExamLandingHero
             dashboardHref="/uscg-oupv/dashboard"

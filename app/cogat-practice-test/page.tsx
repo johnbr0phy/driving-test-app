@@ -15,7 +15,7 @@ import { examOffers } from "@/lib/examSeo";
 
 const siteUrl = SITE_URL;
 
-const title = "Free CogAT Practice Test - Grades 3 to 6 Verbal and Quantitative";
+const title = "Free CogAT Practice Test 2027 - Grades 3 to 6 Verbal and Quantitative";
 const metaDescription =
   "Free CogAT practice for grades 3 to 6 (Levels 9 to 12): verbal analogies, sentence completion, verbal classification, number analogies, number puzzles and number series, with an explanation for every question.";
 const description =
@@ -81,7 +81,7 @@ const jsonLd = {
   "@graph": [
     {
       "@type": "WebApplication",
-      name: "Tigertest - Free CogAT Practice Test",
+      name: "Tigertest - Free CogAT Practice Test 2027",
       description,
       url: `${siteUrl}/cogat-practice-test`,
       applicationCategory: "EducationalApplication",
@@ -133,7 +133,7 @@ export default function CogatLandingPage() {
         <div className="absolute inset-0 bg-gradient-to-b from-brand-light to-white dark:to-transparent pointer-events-none" />
         <div className="relative max-w-4xl mx-auto px-6 pt-16 pb-20 md:pt-24 md:pb-28 text-center">
           <h1 className="text-4xl md:text-5xl lg:text-6xl font-bold text-gray-900 dark:text-gray-50 mb-6 tracking-tight">
-            Free CogAT Practice Test
+            Free CogAT Practice Test 2027
           </h1>
           <ExamLandingHero
             dashboardHref="/cogat/dashboard"

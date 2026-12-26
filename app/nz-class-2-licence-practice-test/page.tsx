@@ -13,7 +13,7 @@ import { examOffers } from "@/lib/examSeo";
 
 const siteUrl = SITE_URL;
 
-const title = "NZ Class 2 Licence Theory Test 2026 - Free Practice";
+const title = "NZ Class 2 Licence Theory Test 2027 - Free Practice";
 const metaDescription =
   "Free practice for New Zealand's Class 2 heavy vehicle theory test: 200 original questions on work time and logbooks, loads, air brakes and sharing the road.";
 const description =
@@ -23,7 +23,7 @@ export const metadata: Metadata = {
   title,
   description: metaDescription,
   keywords:
-    "class 2 licence NZ, class 2 theory test, NZ heavy vehicle licence test, class 2 learner licence practice test, truck licence NZ, heavy vehicle road code NZ, work time and logbooks NZ, class 2 licence 2026",
+    "class 2 licence NZ, class 2 theory test, NZ heavy vehicle licence test, class 2 learner licence practice test, truck licence NZ, heavy vehicle road code NZ, work time and logbooks NZ, class 2 licence 2027",
   alternates: {
     canonical: `${siteUrl}/nz-class-2-licence-practice-test`,
   },
@@ -134,7 +134,7 @@ export default function NzClass2LicenceLandingPage() {
         <div className="absolute inset-0 bg-gradient-to-b from-brand-light to-white dark:to-transparent pointer-events-none" />
         <div className="relative max-w-4xl mx-auto px-6 pt-16 pb-20 md:pt-24 md:pb-28 text-center">
           <h1 className="text-4xl md:text-5xl lg:text-6xl font-bold text-gray-900 dark:text-gray-50 mb-6 tracking-tight">
-            Free NZ Class 2 Licence Theory Practice 2026
+            Free NZ Class 2 Licence Theory Practice 2027
           </h1>
           <ExamLandingHero
             dashboardHref="/nz-heavy-vehicle-licence/dashboard"

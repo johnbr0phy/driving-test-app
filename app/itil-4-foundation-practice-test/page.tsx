@@ -16,7 +16,7 @@ import { examOffers } from "@/lib/examSeo";
 
 const siteUrl = SITE_URL;
 
-const title = "Free ITIL 4 Foundation Practice Test 2026 - 40 Questions";
+const title = "Free ITIL 4 Foundation Practice Test 2027 - 40 Questions";
 const metaDescription =
   "Free ITIL 4 Foundation practice exam: 160 original questions on the ITIL 4 Foundation syllabus, with two full 40-question mock exams in 60 minutes and an explanation on every answer.";
 const description =
@@ -49,7 +49,7 @@ export const metadata: Metadata = {
   title,
   description: metaDescription,
   keywords:
-    "ITIL 4 Foundation practice test, ITIL 4 Foundation practice exam, ITIL 4 Foundation mock exam, free ITIL questions, ITIL 4 exam prep, ITIL Foundation 2026, ITIL guiding principles questions, ITIL service value chain, PeopleCert ITIL exam",
+    "ITIL 4 Foundation practice test, ITIL 4 Foundation practice exam, ITIL 4 Foundation mock exam, free ITIL questions, ITIL 4 exam prep, ITIL Foundation 2027, ITIL guiding principles questions, ITIL service value chain, PeopleCert ITIL exam",
   alternates: {
     languages: v2LandingAlternates("itil"),
     canonical: `${siteUrl}/itil-4-foundation-practice-test`,
@@ -75,7 +75,7 @@ const jsonLd = {
   "@graph": [
     {
       "@type": "WebApplication",
-      name: "Tigertest - Free ITIL 4 Foundation Practice Test",
+      name: "Tigertest - Free ITIL 4 Foundation Practice Test 2027",
       description,
       url: `${siteUrl}/itil-4-foundation-practice-test`,
       applicationCategory: "EducationalApplication",
@@ -126,7 +126,7 @@ export default function ItilLandingPage() {
         <LandingLanguageLink examId="itil" lang="en" />
         <div className="relative max-w-4xl mx-auto px-6 pt-16 pb-20 md:pt-24 md:pb-28 text-center">
           <h1 className="text-4xl md:text-5xl lg:text-6xl font-bold text-gray-900 dark:text-gray-50 mb-6 tracking-tight">
-            Free ITIL 4 Foundation Practice Test 2026
+            Free ITIL 4 Foundation Practice Test 2027
           </h1>
           <ExamLandingHero
             lang="en"

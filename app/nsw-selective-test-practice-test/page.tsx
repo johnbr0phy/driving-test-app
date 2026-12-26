@@ -15,7 +15,7 @@ import { examOffers } from "@/lib/examSeo";
 
 const siteUrl = SITE_URL;
 
-const title = "Free NSW Selective Test Practice 2026 - Reading, Maths, Thinking Skills";
+const title = "Free NSW Selective Test Practice 2027 - Reading, Maths, Thinking Skills";
 const metaDescription =
   "Free NSW Selective High School Placement Test practice: Reading, Mathematical Reasoning and Thinking Skills, timed like the real computer-based Year 6 test, with explanations for every question.";
 const description =
@@ -25,7 +25,7 @@ export const metadata: Metadata = {
   title,
   description: metaDescription,
   keywords:
-    "NSW selective test practice, selective high school placement test, free selective test practice, selective school test Year 6, thinking skills practice test, mathematical reasoning practice, selective reading practice test, NSW selective trial test, selective test 2026",
+    "NSW selective test practice, selective high school placement test, free selective test practice, selective school test Year 6, thinking skills practice test, mathematical reasoning practice, selective reading practice test, NSW selective trial test, selective test 2027",
   alternates: {
     canonical: `${siteUrl}/nsw-selective-test-practice-test`,
   },
@@ -81,7 +81,7 @@ const jsonLd = {
   "@graph": [
     {
       "@type": "WebApplication",
-      name: "Tigertest - Free NSW Selective Test Practice",
+      name: "Tigertest - Free NSW Selective Test Practice 2027",
       description,
       url: `${siteUrl}/nsw-selective-test-practice-test`,
       applicationCategory: "EducationalApplication",

@@ -17,7 +17,7 @@ import { examOffers } from "@/lib/examSeo";
 const siteUrl = SITE_URL;
 const path = "/ecs-health-safety-environmental-assessment-practice-test";
 
-const title = "Free ECS Health and Safety Practice Test 2026 - ECS HS&E Assessment";
+const title = "Free ECS Health and Safety Practice Test 2027 - ECS HS&E Assessment";
 const metaDescription =
   "ECS Health, Safety and Environmental assessment practice: 182 original questions on RIDDOR, PPE, fire, work at height, electrical safety and waste. Start free.";
 const description =
@@ -27,7 +27,7 @@ export const metadata: Metadata = {
   title,
   description: metaDescription,
   keywords:
-    "ECS test practice, ECS health and safety test, ECS HS&E assessment questions, JIB health and safety assessment, SJIB ECS assessment, ECS card test 2026, electrician health and safety test UK",
+    "ECS test practice, ECS health and safety test, ECS HS&E assessment questions, JIB health and safety assessment, SJIB ECS assessment, ECS card test 2027, electrician health and safety test UK",
   alternates: {
     canonical: `${siteUrl}${path}`,
   },
@@ -143,7 +143,7 @@ export default function UkecsLandingPage() {
         <div className="absolute inset-0 bg-gradient-to-b from-brand-light to-white dark:to-transparent pointer-events-none" />
         <div className="relative max-w-4xl mx-auto px-6 pt-16 pb-20 md:pt-24 md:pb-28 text-center">
           <h1 className="text-4xl md:text-5xl lg:text-6xl font-bold text-gray-900 dark:text-gray-50 mb-6 tracking-tight">
-            Free ECS Health and Safety Practice Test 2026
+            Free ECS Health and Safety Practice Test 2027
           </h1>
           <ExamLandingHero
             dashboardHref="/ecs-health-safety-environmental/dashboard"

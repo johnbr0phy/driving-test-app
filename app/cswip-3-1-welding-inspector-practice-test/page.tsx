@@ -17,7 +17,7 @@ import { examOffers } from "@/lib/examSeo";
 const siteUrl = SITE_URL;
 const path = "/cswip-3-1-welding-inspector-practice-test";
 
-const title = "Free CSWIP 3.1 Welding Inspector Practice Test 2026 - Theory Exam Prep";
+const title = "Free CSWIP 3.1 Welding Inspector Practice Test 2027 - Theory Exam Prep";
 const metaDescription =
   "CSWIP 3.1 Welding Inspector practice: 200 original theory questions on welding processes, cracking, defects, NDT, weld symbols and welder approval. Start free.";
 const description =
@@ -27,7 +27,7 @@ export const metadata: Metadata = {
   title,
   description: metaDescription,
   keywords:
-    "CSWIP 3.1 practice test, CSWIP 3.1 exam questions, CSWIP welding inspector, TWI welding inspector exam, welding inspector theory questions, CSWIP 3.1 2026, welding inspection mock exam UK",
+    "CSWIP 3.1 practice test, CSWIP 3.1 exam questions, CSWIP welding inspector, TWI welding inspector exam, welding inspector theory questions, CSWIP 3.1 2027, welding inspection mock exam UK",
   alternates: {
     canonical: `${siteUrl}${path}`,
   },
@@ -149,7 +149,7 @@ export default function CswipLandingPage() {
         <div className="absolute inset-0 bg-gradient-to-b from-brand-light to-white dark:to-transparent pointer-events-none" />
         <div className="relative max-w-4xl mx-auto px-6 pt-16 pb-20 md:pt-24 md:pb-28 text-center">
           <h1 className="text-4xl md:text-5xl lg:text-6xl font-bold text-gray-900 dark:text-gray-50 mb-6 tracking-tight">
-            Free CSWIP 3.1 Welding Inspector Practice Test 2026
+            Free CSWIP 3.1 Welding Inspector Practice Test 2027
           </h1>
           <ExamLandingHero
             dashboardHref="/cswip-3-1/dashboard"

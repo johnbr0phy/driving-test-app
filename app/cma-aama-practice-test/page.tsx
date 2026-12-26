@@ -15,7 +15,7 @@ import { examOffers } from "@/lib/examSeo";
 
 const siteUrl = SITE_URL;
 
-const title = "CMA (AAMA) Practice Test 2026 - Free Medical Assistant Exam Questions";
+const title = "CMA (AAMA) Practice Test 2027 - Free Medical Assistant Exam Questions";
 const metaDescription =
   "Free CMA (AAMA) practice test: 200 original questions on the AAMA content outline, four 50-question mock exams and six training sets, every answer explained.";
 const description =
@@ -48,7 +48,7 @@ export const metadata: Metadata = {
   title,
   description: metaDescription,
   keywords:
-    "cma practice test, cma aama practice test, certified medical assistant practice exam, aama cma exam questions, medical assistant certification practice test, cma exam 2026, cma aama review questions, aama content outline",
+    "cma practice test, cma aama practice test, certified medical assistant practice exam, aama cma exam questions, medical assistant certification practice test, cma exam 2027, cma aama review questions, aama content outline",
   alternates: {
     canonical: `${siteUrl}/cma-aama-practice-test`,
   },
@@ -73,7 +73,7 @@ const jsonLd = {
   "@graph": [
     {
       "@type": "WebApplication",
-      name: "Tigertest - Free CMA (AAMA) Practice Test",
+      name: "Tigertest - Free CMA (AAMA) Practice Test 2027",
       description,
       url: `${siteUrl}/cma-aama-practice-test`,
       applicationCategory: "EducationalApplication",
@@ -121,7 +121,7 @@ export default function CmaLandingPage() {
         <div className="absolute inset-0 bg-gradient-to-b from-brand-light to-white dark:to-transparent pointer-events-none" />
         <div className="relative max-w-4xl mx-auto px-6 pt-16 pb-20 md:pt-24 md:pb-28 text-center">
           <h1 className="text-4xl md:text-5xl lg:text-6xl font-bold text-gray-900 dark:text-gray-50 mb-6 tracking-tight">
-            Free CMA (AAMA) Practice Test 2026
+            Free CMA (AAMA) Practice Test 2027
           </h1>
           <ExamLandingHero
             dashboardHref="/cma-aama/dashboard"

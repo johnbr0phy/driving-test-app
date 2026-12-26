@@ -16,7 +16,7 @@ import { examOffers } from "@/lib/examSeo";
 
 const siteUrl = SITE_URL;
 
-const title = "Free CompTIA Security+ Practice Test 2026 - SY0-701";
+const title = "Free CompTIA Security+ Practice Test 2027 - SY0-701";
 const metaDescription =
   "Free CompTIA Security+ SY0-701 practice tests: 200 scenario questions on threats, architecture, security operations and program management, with explanations.";
 const description =
@@ -26,7 +26,7 @@ export const metadata: Metadata = {
   title,
   description: metaDescription,
   keywords:
-    "CompTIA Security+ practice test, Security+ SY0-701 practice exam, Security plus practice questions, SY0-701 exam prep 2026, free Security+ practice test, CompTIA Security+ questions",
+    "CompTIA Security+ practice test, Security+ SY0-701 practice exam, Security plus practice questions, SY0-701 exam prep 2027, free Security+ practice test, CompTIA Security+ questions",
   alternates: {
     languages: v2LandingAlternates("secplus"),
     canonical: `${siteUrl}/comptia-security-plus-practice-test`,
@@ -139,7 +139,7 @@ export default function SecplusLandingPage() {
         <LandingLanguageLink examId="secplus" lang="en" />
         <div className="relative max-w-4xl mx-auto px-6 pt-16 pb-20 md:pt-24 md:pb-28 text-center">
           <h1 className="text-4xl md:text-5xl lg:text-6xl font-bold text-gray-900 dark:text-gray-50 mb-6 tracking-tight">
-            Free CompTIA Security+ Practice Test 2026
+            Free CompTIA Security+ Practice Test 2027
           </h1>
           <ExamLandingHero
             lang="en"

@@ -76,7 +76,7 @@ const jsonLd = {
   "@graph": [
     {
       "@type": "WebApplication",
-      name: "Tigertest - Free WASSCE English Language Practice Test",
+      name: "Tigertest - Free WASSCE English Language Practice Test 2027",
       description,
       url: `${siteUrl}/wassce-english-practice-test`,
       applicationCategory: "EducationalApplication",

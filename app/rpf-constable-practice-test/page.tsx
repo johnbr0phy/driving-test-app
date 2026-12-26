@@ -14,7 +14,7 @@ import { examOffers } from "@/lib/examSeo";
 
 const siteUrl = SITE_URL;
 
-const title = "Free RPF Constable Mock Test 2026 - CBT Practice";
+const title = "Free RPF Constable Mock Test 2027 - CBT Practice";
 const metaDescription =
   "Free RPF Constable CBT mock tests: 232 original questions on General Awareness, Arithmetic and Reasoning, with two 100-question tests at the real pace and an explanation on every answer.";
 const description =
@@ -47,7 +47,7 @@ export const metadata: Metadata = {
   title,
   description: metaDescription,
   keywords:
-    "RPF Constable mock test, RPF Constable practice test, RPF Constable CBT mock test free, RPF Constable 2026, Railway Protection Force constable exam questions, RPF general awareness questions, RPF arithmetic and reasoning practice, RPF exam mock test",
+    "RPF Constable mock test, RPF Constable practice test, RPF Constable CBT mock test free, RPF Constable 2027, Railway Protection Force constable exam questions, RPF general awareness questions, RPF arithmetic and reasoning practice, RPF exam mock test",
   alternates: {
     canonical: `${siteUrl}/rpf-constable-practice-test`,
   },
@@ -72,7 +72,7 @@ const jsonLd = {
   "@graph": [
     {
       "@type": "WebApplication",
-      name: "Tigertest - Free RPF Constable Mock Test",
+      name: "Tigertest - Free RPF Constable Mock Test 2027",
       description,
       url: `${siteUrl}/rpf-constable-practice-test`,
       applicationCategory: "EducationalApplication",
@@ -121,7 +121,7 @@ export default function RpfConstableLandingPage() {
         <div className="absolute inset-0 bg-gradient-to-b from-brand-light to-white dark:to-transparent pointer-events-none" />
         <div className="relative max-w-4xl mx-auto px-6 pt-16 pb-20 md:pt-24 md:pb-28 text-center">
           <h1 className="text-4xl md:text-5xl lg:text-6xl font-bold text-gray-900 dark:text-gray-50 mb-6 tracking-tight">
-            Free RPF Constable Mock Test 2026
+            Free RPF Constable Mock Test 2027
           </h1>
           <ExamLandingHero
             dashboardHref="/rpf-constable/dashboard"

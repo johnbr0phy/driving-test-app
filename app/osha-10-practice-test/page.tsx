@@ -14,7 +14,7 @@ import { examLandingAlternates, examOffers } from "@/lib/examSeo";
 
 const siteUrl = SITE_URL;
 
-const title = "Free OSHA 10 Practice Test 2026 - 10-Hour Final Exam";
+const title = "Free OSHA 10 Practice Test 2027 - 10-Hour Final Exam";
 const metaDescription =
   "Free OSHA 10 practice tests: 200 questions on worker rights, the Focus Four hazards, HazCom, PPE and fire safety, for construction and general industry.";
 const description =
@@ -24,7 +24,7 @@ export const metadata: Metadata = {
   title,
   description: metaDescription,
   keywords:
-    "OSHA 10 practice test, OSHA 10 final exam questions, OSHA 10 hour construction practice test, OSHA 10 general industry practice test, Focus Four quiz, free OSHA 10 practice test 2026",
+    "OSHA 10 practice test, OSHA 10 final exam questions, OSHA 10 hour construction practice test, OSHA 10 general industry practice test, Focus Four quiz, free OSHA 10 practice test 2027",
   alternates: {
     canonical: `${siteUrl}/osha-10-practice-test`,
     languages: examLandingAlternates("osha"),
@@ -136,7 +136,7 @@ export default function OshaLandingPage() {
         <div className="absolute inset-0 bg-gradient-to-b from-brand-light to-white dark:to-transparent pointer-events-none" />
         <div className="relative max-w-4xl mx-auto px-6 pt-16 pb-20 md:pt-24 md:pb-28 text-center">
           <h1 className="text-4xl md:text-5xl lg:text-6xl font-bold text-gray-900 dark:text-gray-50 mb-6 tracking-tight">
-            Free OSHA 10 Practice Test 2026
+            Free OSHA 10 Practice Test 2027
           </h1>
           <ExamLandingHero
             dashboardHref="/osha-10/dashboard"

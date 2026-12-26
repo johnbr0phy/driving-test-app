@@ -16,7 +16,7 @@ import { examOffers } from "@/lib/examSeo";
 const siteUrl = SITE_URL;
 const path = "/fdny-g23-practice-test";
 
-const title = "Free FDNY G-23 Mobile Cooking Practice Test 2026 - LPG and CNG";
+const title = "Free FDNY G-23 Mobile Cooking Practice Test 2027 - LPG and CNG";
 const metaDescription =
   "Practice FDNY G-23 with 100 original questions on food carts, trucks, street fairs and gas cylinders. Try four 25-question tests with answer explanations.";
 const description =
@@ -143,7 +143,7 @@ export default function Fdnyg23LandingPage() {
         <div className="absolute inset-0 bg-gradient-to-b from-brand-light to-white dark:to-transparent pointer-events-none" />
         <div className="relative max-w-4xl mx-auto px-6 pt-16 pb-20 md:pt-24 md:pb-28 text-center">
           <h1 className="text-4xl md:text-5xl lg:text-6xl font-bold text-gray-900 dark:text-gray-50 mb-6 tracking-tight">
-            Free FDNY G-23 Mobile Cooking Practice Test 2026
+            Free FDNY G-23 Mobile Cooking Practice Test 2027
           </h1>
           <ExamLandingHero
             dashboardHref="/fdny-g23/dashboard"

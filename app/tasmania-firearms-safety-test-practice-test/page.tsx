@@ -14,7 +14,7 @@ import { examOffers } from "@/lib/examSeo";
 const siteUrl = SITE_URL;
 const path = "/tasmania-firearms-safety-test-practice-test";
 
-const title = "Free Tasmania Firearms Safety Practice Test 2026 - Tas Gun Licence Questions";
+const title = "Free Tasmania Firearms Safety Practice Test 2027 - Tas Gun Licence Questions";
 const metaDescription =
   "Free-to-start Tasmania firearms safety practice test: 200 original questions on the Firearms Act 1996 (Tas) and Firearms Regulations 2026, licence categories, permits, storage and the safety code, four 50-question tests, every answer explained.";
 const description =
@@ -72,7 +72,7 @@ const jsonLd = {
   "@graph": [
     {
       "@type": "WebApplication",
-      name: "Tigertest - Free Tasmania Firearms Safety Practice Test",
+      name: "Tigertest - Free Tasmania Firearms Safety Practice Test 2027",
       description,
       url: `${siteUrl}${path}`,
       applicationCategory: "EducationalApplication",
@@ -118,7 +118,7 @@ export default function TasFirearmsLandingPage() {
         <div className="absolute inset-0 bg-gradient-to-b from-brand-light to-white dark:to-transparent pointer-events-none" />
         <div className="relative max-w-4xl mx-auto px-6 pt-16 pb-20 md:pt-24 md:pb-28 text-center">
           <h1 className="text-4xl md:text-5xl lg:text-6xl font-bold text-gray-900 dark:text-gray-50 mb-6 tracking-tight">
-            Free Tasmania Firearms Safety Practice Test 2026
+            Free Tasmania Firearms Safety Practice Test 2027
           </h1>
           <ExamLandingHero
             dashboardHref="/tas-firearms-licence/dashboard"

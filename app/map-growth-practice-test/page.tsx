@@ -17,7 +17,7 @@ import { examOffers } from "@/lib/examSeo";
 
 const siteUrl = SITE_URL;
 
-const title = "Free MAP Growth Practice Test - Grades 2 to 5 Math, Reading, Language";
+const title = "Free MAP Growth Practice Test 2027 - Grades 2 to 5 Math, Reading, Language";
 const metaDescription =
   "Free NWEA MAP Growth practice for grades 2 to 5: Math, Reading and Language Usage on NWEA's own test blueprint, untimed like the real test, with an explanation for every question.";
 const description =
@@ -84,7 +84,7 @@ const jsonLd = {
   "@graph": [
     {
       "@type": "WebApplication",
-      name: "Tigertest - Free MAP Growth Practice Test",
+      name: "Tigertest - Free MAP Growth Practice Test 2027",
       description,
       url: `${siteUrl}/map-growth-practice-test`,
       applicationCategory: "EducationalApplication",
@@ -136,7 +136,7 @@ export default function MapGrowthLandingPage() {
         <LandingLanguageLink examId="mapgrowth" lang="en" />
         <div className="relative max-w-4xl mx-auto px-6 pt-16 pb-20 md:pt-24 md:pb-28 text-center">
           <h1 className="text-4xl md:text-5xl lg:text-6xl font-bold text-gray-900 dark:text-gray-50 mb-6 tracking-tight">
-            Free MAP Growth Practice Test
+            Free MAP Growth Practice Test 2027
           </h1>
           <ExamLandingHero
             lang="en"

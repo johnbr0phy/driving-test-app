@@ -14,7 +14,7 @@ import { examOffers } from "@/lib/examSeo";
 
 const siteUrl = SITE_URL;
 
-const title = "aPHR Practice Test 2026 - Free Associate Professional in Human Resources Questions";
+const title = "aPHR Practice Test 2027 - Free Associate Professional in Human Resources Questions";
 const metaDescription =
   "Free aPHR practice: 200 original questions on HRCI's aPHR exam content outline, four 50-question mock tests weighted like the real exam's five functional areas, every answer explained.";
 const description =
@@ -24,7 +24,7 @@ export const metadata: Metadata = {
   title,
   description: metaDescription,
   keywords:
-    "aphr practice test, aphr exam questions, hrci aphr practice exam, associate professional in human resources practice test, aphr certification exam prep 2026, free aphr practice questions, entry level hr certification practice",
+    "aphr practice test, aphr exam questions, hrci aphr practice exam, associate professional in human resources practice test, aphr certification exam prep 2027, free aphr practice questions, entry level hr certification practice",
   alternates: {
     canonical: `${siteUrl}/aphr-practice-test`,
   },
@@ -72,7 +72,7 @@ const jsonLd = {
   "@graph": [
     {
       "@type": "WebApplication",
-      name: "Tigertest - Free aPHR Practice Test",
+      name: "Tigertest - Free aPHR Practice Test 2027",
       description,
       url: `${siteUrl}/aphr-practice-test`,
       applicationCategory: "EducationalApplication",
@@ -122,7 +122,7 @@ export default function AphrLandingPage() {
         <div className="absolute inset-0 bg-gradient-to-b from-brand-light to-white dark:to-transparent pointer-events-none" />
         <div className="relative max-w-4xl mx-auto px-6 pt-16 pb-20 md:pt-24 md:pb-28 text-center">
           <h1 className="text-4xl md:text-5xl lg:text-6xl font-bold text-gray-900 dark:text-gray-50 mb-6 tracking-tight">
-            Free aPHR Practice Test 2026
+            Free aPHR Practice Test 2027
           </h1>
           <ExamLandingHero
             dashboardHref="/aphr/dashboard"

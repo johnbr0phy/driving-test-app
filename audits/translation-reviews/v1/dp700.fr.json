@@ -4,7 +4,7 @@
   "exam": "dp700",
   "baseLanguage": "en",
   "language": "fr",
-  "bankSha256": "61e2a6f2f75927c18dc8e7bdd431dbae773f827c81cbbdaf734d05ee10d02c78",
+  "bankSha256": "50f2150cb61533ff8574d7b93b15873f03844cd58d108216eb704ea31df2f09f",
   "verdict": "approved",
   "author": "/root",
   "reviewer": "/root/dp700_reader",
@@ -212,5 +212,5 @@
     "DP700-OPT-024"
   ],
   "stimulusIds": [],
-  "notes": "Independently compared all 200 English/French rows, options, keys, explanations, localized copy and context. STR-008 now specifies a minimum of one row and OPT-013 distinguishes sharding from partitioning. The three short explanations MGT-027, ERR-003 and ERR-013 preserve all material facts. Final loader packet matched and no shared stimuli."
+  "notes": "Independently compared all 200 English/French rows, options, keys, explanations, localized copy and context. STR-008 now specifies a minimum of one row and OPT-013 distinguishes sharding from partitioning. The three short explanations MGT-027, ERR-003 and ERR-013 preserve all material facts. Final loader packet matched and no shared stimuli. Reapproved explicit option wording on MGT-001 and MGT-023 for shuffle parity."
 }

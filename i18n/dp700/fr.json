@@ -3,7 +3,7 @@
     "question": "Un espace de travail limite la durée des travaux Spark à 2 heures. L’exécution d’un notebook et la maintenance d’une table de lakehouse dépassent toutes deux 2 heures. Laquelle est interrompue ?",
     "optionA": "L’exécution du notebook seule",
     "optionB": "La maintenance de la table seule",
-    "optionC": "Les deux",
+    "optionC": "L’exécution du notebook et la maintenance de la table",
     "optionD": "Aucune des deux",
     "explanation": "La limite arrête les travaux soumis par les utilisateurs, comme les exécutions de notebooks ou de définitions de travaux Spark. Les travaux gérés par le système, comme la maintenance des tables de lakehouse, vont à leur terme."
   },
@@ -180,7 +180,7 @@
     "optionA": "Leur nom uniquement",
     "optionB": "Leur nombre uniquement",
     "optionC": "Ni l’un ni l’autre",
-    "optionD": "Les deux",
+    "optionD": "Leur nombre et leur nom",
     "explanation": "Le nombre et le nom des étapes sont définitifs. Ils ne peuvent plus changer après la création du pipeline."
   },
   "DP700-MGT-024": {

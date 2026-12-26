@@ -2,4 +2,6 @@
 
 [AWS lists Korean as an exam language](https://aws.amazon.com/certification/certified-ai-practitioner/). Korean practice uses the same 201 question IDs, skill filters, scoring and Premium restrictions as English. The Korean landing at `/ko/moui-gosa/aif-c01` stays out of search and samples only guest questions outside Test 2.
 
+Japanese practice at `/jp/aws-ai-practitioner` shares English question IDs, grading and access. [AWS](https://aws.amazon.com/certification/certified-ai-practitioner/) lists Japanese for AWS AI Practitioner. The landing remains on index hold.
+
 [AWS lists Simplified Chinese for AIF-C01](https://aws.amazon.com/certification/certified-ai-practitioner/). The noindex landing at `/zh/moni-kaoshi/aws-ai-practitioner` starts `?lang=zh` practice. Only guest questions outside Test 2 appear in samples.

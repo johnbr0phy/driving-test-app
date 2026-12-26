@@ -1,11 +1,11 @@
-# California property and casualty broker-agent exam: sources (all accessed 2026-10-17)
+# California property and casualty broker-agent exam: sources (original source date 2026-10-17)
 
 ## Official exam facts
 
 | Fact | Value | Source |
 |---|---|---|
 | Regulator | California Department of Insurance (CDI) | insurance.ca.gov |
-| Vendor | PSI (scheduling at test-takers.psiexams.com/cadi) | PSI Candidate Information Bulletin, Revised March 2026, https://test-takers.psiexams.com/api/content/bulletin/2530 (also on the CDI Candidate Information page) |
+| Vendor | PSI. From January 1, 2027, take the producer exam in person at a California PSI test center or the Department of Insurance test center in Los Angeles. | https://www.insurance.ca.gov/0200-industry/0110-whats-new/upload/Notice-End-Online-Remote-Proctored-Producer-and-Bail-Agent-License-Examinations-2.pdf (vendor update checked 2026-12-26) |
 | Licenses | Property Broker-Agent and Casualty Broker-Agent (separate licenses, Ins. Code 1625) | CDI 2025 Property and Casualty License Examination Objectives |
 | Exams offered | Property 75 questions / 98 min; Casualty 75 / 98 min; combined **Property and Casualty 150 questions / 195 min** | CIB March 2026, "Examination Time Limits" table |
 | Pass score | **60 percent** for all exams except Life and Disability Analyst, Adjuster and Bail (70 percent) | CIB March 2026, same page |

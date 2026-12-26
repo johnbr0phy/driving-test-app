@@ -1,3 +1,4 @@
+import { DmvRuleChange } from "@/components/dmv/DmvRuleChange";
 import { PracticeReview } from "@/components/exam/PracticeReview";
 import { shareImageUrl } from "@/lib/shareImageUrl";
 import { Metadata } from "next";
@@ -284,6 +285,7 @@ export default async function VietnameseStateDMVPage({ params }: PageProps) {
             Thi Thử DMV {state.name} Miễn Phí 2027
           </h1>
           <PracticeReview examId={`dmv-${state.code.toLowerCase()}`} lang="vi" />
+          <DmvRuleChange code={state.code} lang="vi" />
           <p className="text-lg md:text-xl text-gray-600 dark:text-gray-300 mb-8 max-w-2xl mx-auto">
             {dmvStateHeroText("vi", state, landingInfo)}
           </p>

@@ -36,7 +36,7 @@ const faqs = [
   },
   {
     q: "When is the NLE held?",
-    a: "In 2026 the PRC held the NLE on February 26-27 and August 29-30 (PRC Resolution No. 2113, s. 2025, the 2026 schedule of licensure examinations). Dates, venues and requirements change, so check the PRC licensure examination schedule at prc.gov.ph before you apply.",
+    a: "The PRC has scheduled the 2027 NLE for May 17–18 and November 20–21 (PRC Resolution No. 2270, s. 2026). Dates, venues and requirements change, so check the PRC licensure examination schedule at prc.gov.ph before you apply.",
   },
   {
     q: "Are these the real NLE questions?",

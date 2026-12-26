@@ -146,7 +146,8 @@ export function TranslatedExamLanding({
 
   // A link can open before hydration or in another tab. useLocalizedExam
   // consumes the explicit choice once, so later dashboard picks still win.
-  const dashboardHref = `${exam.slug}/dashboard` + (v1 && lang === "ja" && exam.translations?.ja ? "?lang=ja" : "");
+  const linkLanguage = v1 && (lang === "ja" || lang === "de") && exam.translations?.[lang];
+  const dashboardHref = `${exam.slug}/dashboard` + (linkLanguage ? `?lang=${lang}` : "");
   // A state dashboard otherwise resolves to the family. Use the state's
   // own bank and exclude the playable question from its printed examples.
   const tryFrom = exam.jurisdiction ? {

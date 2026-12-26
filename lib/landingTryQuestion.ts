@@ -243,6 +243,8 @@ export function pickLandingTryQuestion(dashboardHref: string, lang?: TestLanguag
   const r = hash(q.questionId) % 4;
   const order = [0, 1, 2, 3].map((i) => (i + r) % 4);
   const routes = getExamRoutes(base.id, language);
+  const practice = routes.training(setNumber, part);
+  const german = language === "de" && new URLSearchParams(dashboardHref.split("?")[1]).get("lang") === "de";
   return {
     examId: base.id,
     setId: examSetId(base, setNumber),
@@ -253,6 +255,6 @@ export function pickLandingTryQuestion(dashboardHref: string, lang?: TestLanguag
     correctIndex: order.indexOf(key),
     optionOrder: order.map((i) => LETTERS[i]).join(""),
     explanation: q.explanation,
-    practiceHref: routes.training(setNumber, part),
+    practiceHref: german ? practice + (part ? "&lang=de" : "?lang=de") : practice,
   };
 }

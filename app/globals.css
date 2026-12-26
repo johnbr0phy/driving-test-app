@@ -22105,3 +22105,12 @@ select:not([multiple]):not([size]) {
 @media (prefers-reduced-motion: reduce) {
   .question-progress { animation-duration: 0s; }
 }
+
+/* Test-only Arabic follows the active exam, leaving site navigation alone. */
+html[lang="ar"] #main-content {
+  direction: rtl;
+  overflow-wrap: anywhere;
+}
+html[lang="ar"] #main-content .text-left {
+  text-align: start;
+}

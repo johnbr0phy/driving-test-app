@@ -1,5 +1,5 @@
 // Server and review CLI only. The browser gets the filtered result, never the overlay.
-import type { Language } from "@/i18n";
+import type { TestLanguage } from "@/i18n";
 import { installedSpanishV2, v2Translations } from "./languages";
 import { translatedBank, type SpanishV2Bank } from "./spanishBank";
 import spanishCopy from "./spanishCopy.json";
@@ -31,7 +31,7 @@ export function checkCopy(exam: ExamV2Config, copy: SpanishV2Copy) {
   check(expected, copy, exam.id);
 }
 
-export async function loadTranslation(exam: ExamV2Config, bank: QuestionBank, language: Language) {
+export async function loadTranslation(exam: ExamV2Config, bank: QuestionBank, language: TestLanguage) {
   const { id } = exam;
   // Preflight also reads installed Spanish translations while they are hidden.
   if (language === "es" ? !installedSpanishV2(id) : !v2Translations(id).includes(language)) {

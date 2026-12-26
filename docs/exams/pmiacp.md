@@ -5,3 +5,5 @@ French practice at `/fr/examen-blanc/pmi-acp` shares the English IDs, scoring an
 German practice at `/de/pmi-acp-uebungstest` preserves English IDs, scoring and access. [PMI](https://www.pmi.org/certifications/Agile-acp) offers PMI-ACP in German. The landing remains on index hold with guest samples only.
 
 Japanese practice at `/jp/pmi-acp` shares English question IDs, grading and access. [PMI](https://www.pmi.org/certifications/agile-acp) lists Japanese for PMI-ACP. The landing remains on index hold.
+
+- Arabic practice at `/ar/pmi-acp` uses the full English bank with an Arabic overlay, the original grading and access rules, and guest-only samples. [PMI lists Arabic for PMI-ACP](https://www.pmi.org/certifications/agile-acp). The landing stays noindex.

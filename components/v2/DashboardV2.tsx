@@ -43,10 +43,10 @@ import { GiftPlacement } from "@/components/gift/GiftPlacement";
 import { TeachNudge } from "@/components/TeachNudge";
 import { regionOfTest } from "@/lib/region";
 import { useV2Language, useV2Ui } from "@/lib/v2/ui";
-import type { Language } from "@/i18n";
+import type { TestLanguage } from "@/i18n";
 import { useTrackDashboardView } from "@/hooks/useTrackDashboardView";
 
-function shortDate(iso: string, examId: string, lang: Language) {
+function shortDate(iso: string, examId: string, lang: TestLanguage) {
   const locale = lang === "en" ? (regionOfTest(examId) === "UK" ? "en-GB" : "en-US") : lang;
   return new Date(iso).toLocaleDateString(locale, { month: "short", day: "numeric" });
 }

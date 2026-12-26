@@ -45991,6 +45991,8 @@ export function stateTemplateOf(familyId: string): { stateOnly: boolean; slugBas
 
 // scripts/build-state-bank-modules.ts emits these IDs only for complete banks.
 const spanishStates = new Set<string>(stateSpanishIds);
+const koreanStates: Partial<Record<string, ExamTranslation>> = {
+};
 
 /** The ExamConfig of one state version, from its spec row. */
 export function stateVariantFromSpec(familyId: string, spec: StateVariantSpec | StateOnlyVariantSpec): ExamConfig {
@@ -46000,6 +46002,11 @@ export function stateVariantFromSpec(familyId: string, spec: StateVariantSpec | 
   if (spanishStates.has(exam.id)) {
     exam.translations = { es: stateSpanishTranslation(exam) };
     exam.review = { es: "machine" };
+  }
+  const korean = koreanStates[exam.id];
+  if (korean) {
+    exam.translations = { ...exam.translations, ko: korean };
+    exam.review = { ...exam.review, ko: "machine" };
   }
   return exam;
 }

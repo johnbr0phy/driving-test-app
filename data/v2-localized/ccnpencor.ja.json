@@ -1,0 +1,2476 @@
+{
+  "overlay": {
+    "questions": {
+      "ENCOR-T1-001": {
+        "stem": "監査でルーターの設定に $\\texttt{username admin password 7 0822455D0A16}$ が見つかりました。なぜリスクになりますか。",
+        "explanation": "タイプ 7 は公知の固定鍵を使う可逆的なヴィジュネル暗号なので、Cisco は平文同様に扱います。MD5 ハッシュはタイプ 5 です。Cisco は秘密情報の保存にタイプ 9 または 8 を推奨します。",
+        "skillLabel": "パスワードの種類",
+        "options": [
+          "タイプ 7 はパスワードを平文で保存する",
+          "タイプ 7 は短時間で解読できる MD5 ハッシュである",
+          "タイプ 7 はローカルログインに使えない",
+          "タイプ 7 は既知の鍵で元に戻せる"
+        ]
+      },
+      "ENCOR-T1-002": {
+        "stem": "3 層キャンパスでアクセススイッチを集約し、通常はコアとの間のルーティングとポリシーを担うのはどの層ですか。",
+        "explanation": "ディストリビューション層はアクセススイッチを集約し、通常はレイヤー 3 の境界、経路集約、ポリシーを担います。コアはディストリビューションブロック間の高速転送に専念します。",
+        "skillLabel": "3 層設計",
+        "options": [
+          "アクセス層",
+          "コア層",
+          "エッジサービス層",
+          "ディストリビューション層"
+        ]
+      },
+      "ENCOR-T1-003": {
+        "stem": "変数 raw に文字列 $\\texttt{\\{\"up\": true, \"vlans\": [10, 20]\\}}$ が入っています。次のスクリプトを参照してください。\n$$\\begin{array}{l}\\texttt{import json}\\\\\\texttt{data = json.loads(raw)}\\\\\\texttt{print(type(data[\"vlans\"]).\\_\\_name\\_\\_)}\\end{array}$$\n何が出力されますか。",
+        "explanation": "json.loads は JSON 配列を Python の list に、JSON オブジェクトを dict に変換するので、data[\"vlans\"] は list です。",
+        "skillLabel": "Python スクリプト",
+        "options": [
+          "tuple",
+          "str",
+          "dict",
+          "list"
+        ]
+      },
+      "ENCOR-T1-004": {
+        "stem": "EIGRP ネイバーがある経路のフィージブルサクセサになる条件はどれですか。",
+        "explanation": "実行可能条件は RD < FD です。ネイバーの広告距離が自ルーターの現在の最良距離（FD）より小さいことで、ループのない経路と分かります。",
+        "skillLabel": "EIGRP の実行可能条件",
+        "options": [
+          "Hello とホールドのタイマーが自ルーターと一致する",
+          "フィージブルディスタンスがサクセサより小さい",
+          "報告距離が自身の合計メトリックより小さい",
+          "報告距離がフィージブルディスタンスより小さい"
+        ]
+      },
+      "ENCOR-T1-005": {
+        "stem": "タイプ 2（ホスト型）ハイパーバイザーはどこで動作しますか。",
+        "explanation": "ホスト型ではホスト OS 上のソフトウェアとして動作します。ベアメタル型（タイプ 1）はハードウェア上で直接動作し、ファームウェア内蔵のものもあります。",
+        "skillLabel": "ハイパーバイザーの種類",
+        "options": [
+          "ホスト OS 上",
+          "サーバーのハードウェア上で直接",
+          "サーバーのファームウェア内",
+          "別の管理コントローラー上"
+        ]
+      },
+      "ENCOR-T1-006": {
+        "stem": "MST のインスタンス 0 を何と呼びますか。",
+        "explanation": "インスタンス 0 は MST リージョン内に共通スパニングツリーを拡張する特別な RSTP インスタンスである IST です。他のインスタンスは MSTI です。",
+        "skillLabel": "MST",
+        "options": [
+          "共通スパニングツリー（CST）",
+          "VLAN 別スパニングツリー（PVST）",
+          "マルチプルスパニングツリーインスタンス 1",
+          "内部スパニングツリー（IST）"
+        ]
+      },
+      "ENCOR-T1-007": {
+        "stem": "ルーターには高負荷のインターフェイスが数十あります。プロトコルのデバッグ出力を Gi0/1 の通信だけに絞るにはどうしますか。",
+        "explanation": "$\\texttt{debug condition interface}$ で条件付きデバッグを行うと指定したインターフェイスに出力を限定できます。条件がなければ全インターフェイスの出力が表示されます。",
+        "skillLabel": "条件付きデバッグ",
+        "options": [
+          "$\\texttt{debug condition interface Gi0/1}$",
+          "$\\texttt{show debugging interface Gi0/1}$",
+          "$\\texttt{debug interface Gi0/1 events}$",
+          "$\\texttt{logging buffered debugging}$"
+        ]
+      },
+      "ENCOR-T1-008": {
+        "stem": "次の出力を参照してください。\n$$\\begin{array}{l}\\texttt{R2\\#show ntp status}\\\\\\texttt{Clock is unsynchronized, stratum 16, no reference clock}\\end{array}$$\nstratum 16 の意味は何ですか。",
+        "explanation": "NTPv4 は未同期の時計に stratum 16 を予約しています。1 は一次サーバー、2～15 は NTP 経由で同期する二次サーバーです。",
+        "skillLabel": "NTP",
+        "options": [
+          "R2 はどの時刻源にも同期していない",
+          "R2 は一次サーバーから 16 ホップ離れている",
+          "R2 は GPS 時計を持つ一次サーバーである",
+          "R2 は低精度で同期している"
+        ]
+      },
+      "ENCOR-T1-009": {
+        "stem": "SHA-256 を使う PBKDF2 ハッシュに該当する Cisco の認証情報タイプはどれですか。",
+        "explanation": "タイプ 8 は 80 ビットのソルトと 20,000 回の反復を使う PBKDF2-SHA-256 です。9 は scrypt、6 は可逆的な AES 暗号化、5 は MD5 です。",
+        "skillLabel": "パスワードの種類",
+        "options": [
+          "タイプ 6",
+          "タイプ 8",
+          "タイプ 5",
+          "タイプ 9"
+        ]
+      },
+      "ENCOR-T1-010": {
+        "stem": "小規模キャンパスでコラプストコア設計を採用しています。3 層モデルのどの 2 層を統合しますか。",
+        "explanation": "コラプストコア（2 層）ではコアとディストリビューションを 1 組のスイッチにまとめ、アクセススイッチは分けます。独立コアを設けるほど大きくない拠点向けです。",
+        "skillLabel": "2 層設計",
+        "options": [
+          "アクセスとディストリビューション",
+          "コアとディストリビューション",
+          "ディストリビューションとエッジ",
+          "コアとアクセス"
+        ]
+      },
+      "ENCOR-T1-011": {
+        "stem": "次のスクリプトを参照してください。\n$$\\begin{array}{l}\\texttt{ports = \\{\"Gi1/0/1\": \"up\", \"Gi1/0/2\": \"down\", \"Gi1/0/3\": \"up\"\\}}\\\\\\texttt{count = 0}\\\\\\texttt{for name, state in ports.items():}\\\\\\texttt{\\ \\ \\ \\ if state == \"up\":}\\\\\\texttt{\\ \\ \\ \\ \\ \\ \\ \\ count += 1}\\\\\\texttt{print(count)}\\end{array}$$\n何が出力されますか。",
+        "explanation": "items() はキーと値の組を順に返し、ループは状態が \"up\" のポートごとに 1 加えます。Gi1/0/1 と Gi1/0/3 なので 2 です。",
+        "skillLabel": "Python スクリプト",
+        "options": [
+          "0",
+          "1",
+          "2",
+          "3"
+        ]
+      },
+      "ENCOR-T1-012": {
+        "stem": "R1 から 10.9.0.0/16 への最適経路の FD は 3000 です。ネイバーの報告距離は B が 2500、C が 3200、D が 3000 です。フィージブルサクセサの条件を満たすのはどれですか。",
+        "explanation": "報告距離が FD の 3000 を厳密に下回る B（2500）だけです。D の 3000 は同値で、C の 3200 は上回ります。",
+        "skillLabel": "EIGRP の実行可能条件",
+        "options": [
+          "C",
+          "B と D",
+          "D",
+          "B"
+        ]
+      },
+      "ENCOR-T1-013": {
+        "stem": "ルーターに $\\texttt{aaa authentication login default group tacacs+ local}$ が設定されています。到達可能な TACACS+ サーバーが利用者のパスワードを拒否するとどうなりますか。",
+        "explanation": "次の方式を試すのは前の方式で応答がない場合だけです。サーバーからの拒否は最終結果なので local は使いません。",
+        "skillLabel": "AAA メソッドリスト",
+        "options": [
+          "別のサーバーを要求する",
+          "ローカルデータベースを調べる",
+          "ログインを拒否する",
+          "enable パスワードを試す"
+        ]
+      },
+      "ENCOR-T1-014": {
+        "stem": "ハイパーバイザー内の仮想スイッチは何を接続しますか。",
+        "explanation": "仮想スイッチは同一ホストのゲスト VM の仮想 NIC 間でフレームを転送し、ホストの物理 NIC 経由で外部にも送ります。",
+        "skillLabel": "仮想スイッチング",
+        "options": [
+          "ハイパーバイザー管理機能とホスト BIOS",
+          "仮想マシンの NIC 同士およびアップリンク",
+          "別々のデータセンターの物理スイッチ",
+          "ストレージコントローラーと仮想ディスクイメージ"
+        ]
+      },
+      "ENCOR-T1-015": {
+        "stem": "隣接する 2 台のスイッチの MST 設定を参照してください。\n$$\\begin{array}{l}\\texttt{SW1: name CAMPUS\\ \\ revision 2\\ \\ instance 1 vlan 10-20}\\\\\\texttt{SW2: name CAMPUS\\ \\ revision 3\\ \\ instance 1 vlan 10-20}\\end{array}$$\n互いを別リージョンとみなす理由は何ですか。",
+        "explanation": "リージョン名、リビジョン番号、VLAN とインスタンスの対応がすべて一致して初めて同じリージョンになります。名前と対応は一致しますがリビジョンは 2 と 3 で異なります。",
+        "skillLabel": "MST リージョン",
+        "options": [
+          "リビジョン番号が異なる",
+          "リージョン名は大文字小文字を区別する",
+          "インスタンス 0 に VLAN がない",
+          "インスタンス 1 に優先度設定が必要"
+        ]
+      },
+      "ENCOR-T1-016": {
+        "stem": "メッセージの認証と暗号化の両方を行う SNMPv3 セキュリティレベルはどれですか。",
+        "explanation": "authPriv は認証にプライバシー保護（暗号化）を加えます。ユーザーベースのセキュリティモデルでは認証なしの暗号化は提供されず、privNoAuth はありません。",
+        "skillLabel": "SNMPv3",
+        "options": [
+          "noAuthNoPriv",
+          "privNoAuth",
+          "authPriv",
+          "authNoPriv"
+        ]
+      },
+      "ENCOR-T1-017": {
+        "stem": "シャーシ内の 2 台のスーパーバイザーが SSO モードで動作し、アクティブ側が故障しました。次に何が起こりますか。",
+        "explanation": "ステートフルスイッチオーバーでは HA 対応機能の状態がスタンバイ側に同期され、再起動せずアクティブになります。障害時に初めてスタンバイ側を起動するのは旧来の RPR 方式です。",
+        "skillLabel": "ステートフルスイッチオーバー",
+        "options": [
+          "シャーシの再起動までネイバーが迂回する",
+          "スタンバイ側が同期済みの状態で引き継ぐ",
+          "両方が再起動し新しいアクティブを選ぶ",
+          "スタンバイ側がゼロから起動し状態を再構築する"
+        ]
+      },
+      "ENCOR-T1-018": {
+        "stem": "Python で JSON オブジェクトのように名前付きのキーに値を格納する型はどれですか。",
+        "explanation": "dict はキーと値を対応付け、json.loads が JSON オブジェクトに対して返す型です。リストとタプルは位置で参照する順序付きシーケンスです。",
+        "skillLabel": "Python の構成要素",
+        "options": [
+          "frozenset（不変集合）",
+          "tuple（タプル）",
+          "list（リスト）",
+          "dict（辞書）"
+        ]
+      },
+      "ENCOR-T1-019": {
+        "stem": "TACACS+ に割り当てられた TCP ポートは何番ですか。数字だけを入力してください。",
+        "explanation": "RFC 8907 によると IANA は TACACS+ に TCP サーバーポート 49 を割り当てています。RADIUS の認証は UDP 1812 です。",
+        "skillLabel": "TACACS+"
+      },
+      "ENCOR-T1-020": {
+        "stem": "Precision Time Protocol で複数の PTP ポートを持ち、最適マスタークロックアルゴリズムで見つけた最良の時計に同期するものはどれですか。",
+        "explanation": "バウンダリークロックには個別の経路に対応する複数の PTP ポートがあり、BMCA で最良の上流時計を選びます。トランスペアレントクロックは通過メッセージの時刻フィールドを調整するだけです。",
+        "skillLabel": "PTP",
+        "options": [
+          "トランスペアレントクロック",
+          "オーディナリークロック",
+          "グランドマスタークロック",
+          "バウンダリークロック"
+        ]
+      },
+      "ENCOR-T1-021": {
+        "stem": "既定の K 値で EIGRP の複合メトリックを構成する経路上の 2 つの値はどれですか。",
+        "explanation": "K1＝K3＝1、他は 0 なので経路上の最小帯域幅と送信インターフェイスの遅延合計を使い、256 倍（クラシック）または 65536 倍（ワイド）します。",
+        "skillLabel": "EIGRP メトリック",
+        "options": [
+          "信頼性と合計遅延",
+          "ホップ数とインターフェイス負荷",
+          "最小帯域幅と合計遅延",
+          "合計帯域幅と最大遅延"
+        ]
+      },
+      "ENCOR-T1-022": {
+        "stem": "TACACS+ パケットで通信時に難読化されない部分はどれですか。",
+        "explanation": "TACACS+ は共有秘密情報から生成したパッドで本体全体を難読化しますが、ヘッダーは平文です。RFC 8907 は本格的な暗号化とは区別して難読化と呼んでいます。",
+        "skillLabel": "TACACS+",
+        "options": [
+          "パケットヘッダー",
+          "認可対象コマンド",
+          "アカウンティング記録",
+          "ユーザー名フィールド"
+        ]
+      },
+      "ENCOR-T1-023": {
+        "stem": "Catalyst SD-WAN で OMP 経路の中央テーブルを保持し集中制御ポリシーを適用する構成要素はどれですか。",
+        "explanation": "SD-WAN Controller（旧 vSmart）は制御プレーンを担い、OMP 経路を保持しポリシーを適用します。Manager は管理 GUI、Validator は初期登録を担当します。",
+        "skillLabel": "SD-WAN の構成要素",
+        "options": [
+          "SD-WAN Validator",
+          "SD-WAN Manager",
+          "WAN エッジルーター",
+          "SD-WAN Controller"
+        ]
+      },
+      "ENCOR-T1-024": {
+        "stem": "スクリプトが JSON $\\texttt{\\{\"interfaces\": [\\{\"name\": \"Gi1/0/1\"\\}, \\{\"name\": \"Gi1/0/2\"\\}]\\}}$ を data に読み込みました。Gi1/0/2 を返す式はどれですか。",
+        "explanation": "オブジェクトは dict、interfaces 配列は 0 始まりのリストになります。添字 1 は 2 番目のインターフェイスで、[\"name\"] で値を取得します。添字 2 は範囲外です。",
+        "skillLabel": "JSON",
+        "options": [
+          "$\\texttt{data[1][\"interfaces\"][\"name\"]}$",
+          "$\\texttt{data[\"name\"][1]}$",
+          "$\\texttt{data[\"interfaces\"][1][\"name\"]}$",
+          "$\\texttt{data[\"interfaces\"][2][\"name\"]}$"
+        ]
+      },
+      "ENCOR-T1-025": {
+        "stem": "Cisco IOS XE ルーターで VRF CUST-A のルーティングテーブルを表示するコマンドはどれですか。",
+        "explanation": "VRF の経路情報はグローバルテーブルとは別に管理し、$\\texttt{show ip route vrf}$ の後に VRF 名を付けて表示します。$\\texttt{show ip route}$ だけではグローバルテーブルしか表示されません。",
+        "skillLabel": "VRF の確認",
+        "options": [
+          "$\\texttt{show ip route vrf CUST-A}$",
+          "$\\texttt{show ip vrf detail CUST-A}$",
+          "$\\texttt{show ip vrf interfaces}$",
+          "$\\texttt{show vrf CUST-A routes}$"
+        ]
+      },
+      "ENCOR-T1-026": {
+        "stem": "MST 設定モードで VLAN 10～20 をインスタンス 1 に対応付けるコマンドはどれですか。",
+        "explanation": "$\\texttt{instance}$ コマンドを $\\texttt{spanning-tree mst configuration}$ モード内で使用して VLAN を MST インスタンスに対応付けます。この対応はリージョン内で一致させる 3 項目の 1 つです。",
+        "skillLabel": "MST の設定",
+        "options": [
+          "$\\texttt{vlan 10-20 mst 1}$",
+          "$\\texttt{instance 1 vlan 10-20}$",
+          "$\\texttt{revision 1 vlan 10-20}$",
+          "$\\texttt{spanning-tree mst 1 vlan 10-20}$"
+        ]
+      },
+      "ENCOR-T1-027": {
+        "stem": "Flexible NetFlow レコードで $\\texttt{match}$ と $\\texttt{collect}$ のフィールドはどう違いますか。",
+        "explanation": "$\\texttt{match}$ のキーフィールドは同一フローに属するパケットを決めます。$\\texttt{collect}$ の非キーフィールドはカウンターやタイムスタンプを加え、値が変わっても新しいフローは始まりません。",
+        "skillLabel": "Flexible NetFlow",
+        "options": [
+          "match はバイト数、collect はパケット数を数える",
+          "match はエクスポートし collect は機器に残す",
+          "match は IPv4 用、collect は IPv6 用",
+          "match はフローを定義し collect はデータを追加する"
+        ]
+      },
+      "ENCOR-T1-028": {
+        "stem": "インターフェイスに適用された ACL のどの項目にもパケットが一致しません。どうなりますか。",
+        "explanation": "すべての ACL の末尾には暗黙の全拒否があり、どの項目でも許可されない通信は破棄されます。",
+        "skillLabel": "ACL の処理",
+        "options": [
+          "暗黙の拒否で拒否される",
+          "次の ACL で検査される",
+          "暗黙の許可で許可される",
+          "記録してから転送される"
+        ]
+      },
+      "ENCOR-T1-029": {
+        "stem": "リンクステート型ではなく拡張ディスタンスベクター型のルーティングプロトコルはどれですか。",
+        "explanation": "EIGRP は DUAL を使いネイバーの報告距離から経路を学ぶため拡張ディスタンスベクター型と呼ばれます。OSPF と IS-IS はエリア全体のリンクステートデータベースを構築します。",
+        "skillLabel": "EIGRP と OSPF の比較",
+        "options": [
+          "IS-IS",
+          "OSPFv3",
+          "OSPFv2",
+          "EIGRP"
+        ]
+      },
+      "ENCOR-T1-030": {
+        "stem": "Catalyst SD-WAN で新規機器を認証してコントローラーと結び付け、NAT トラバーサルのために公開 IP アドレスが必要な構成要素はどれですか。",
+        "explanation": "SD-WAN Validator（旧 vBond）は初期登録を取り仕切り、機器を認証しコントローラーの場所を伝え、NAT トラバーサルを支援します。公開アドレスが必要な唯一の構成要素です。",
+        "skillLabel": "SD-WAN の構成要素",
+        "options": [
+          "SD-WAN Manager",
+          "Cloud onRamp ゲートウェイ",
+          "SD-WAN Controller",
+          "SD-WAN Validator"
+        ]
+      },
+      "ENCOR-T1-031": {
+        "stem": "JSON の値を $\\texttt{\"enabled\": True}$ と書くとパーサーが拒否する理由は何ですか。",
+        "explanation": "JSON の true、false、null は小文字で書きます。Python の True は json.dumps で出力すると true になります。",
+        "skillLabel": "JSON",
+        "options": [
+          "キーに真偽値は対応付けられない",
+          "JSON のリテラル名は小文字にする必要がある",
+          "真偽値は引用符で囲む必要がある",
+          "JSON に真偽値型はない"
+        ]
+      },
+      "ENCOR-T1-032": {
+        "stem": "多数の内部ホストが R1 の外部インターフェイスの公開アドレス 1 個を共有します。$\\texttt{ip nat inside source list}$ のどのキーワードを使いますか。",
+        "explanation": "$\\texttt{overload}$ は PAT を有効にし、ポートでセッションを追跡して多数の内部ローカルアドレスで 1 個の内部グローバルアドレスを共有します。",
+        "skillLabel": "NAT",
+        "options": [
+          "$\\texttt{static}$",
+          "$\\texttt{extendable}$",
+          "$\\texttt{pool}$",
+          "$\\texttt{overload}$"
+        ]
+      },
+      "ENCOR-T1-033": {
+        "stem": "次の ACL を参照してください。\n$$\\begin{array}{l}\\texttt{access-list 110 permit tcp any host 10.1.1.5 eq 443}\\\\\\texttt{access-list 110 deny\\ \\ \\ tcp 10.2.2.0 0.0.0.255 any}\\\\\\texttt{access-list 110 permit ip any any}\\end{array}$$\nホスト 10.2.2.20 が 10.1.1.5 のポート 443 に TCP セッションを開始します。どうなりますか。",
+        "explanation": "順番に調べ最初の一致を採用します。10.1.1.5 のポート 443 宛てなら送信元を問わず最初に一致し、10.2.2.0/24 の拒否には進みません。",
+        "skillLabel": "ACL の処理",
+        "options": [
+          "暗黙の拒否で拒否される",
+          "2 番目の項目で拒否される",
+          "3 番目の項目で許可される",
+          "最初の項目で許可される"
+        ]
+      },
+      "ENCOR-T1-034": {
+        "stem": "2 台のルーター間で VRF-lite の RED と BLUE を使います。接続区間で各 VRF に必要なものはどれですか。",
+        "explanation": "VRF-lite は通信を区別する MPLS ラベルを使わないため、ルーター間に VRF ごとのインターフェイスかサブインターフェイス（多くは 802.1Q）が必要です。",
+        "skillLabel": "VRF-lite",
+        "options": [
+          "専用の物理ルーターシャーシ",
+          "専用のサブインターフェイスまたはリンク",
+          "専用の BGP 自律システム",
+          "専用の MPLS ラベルスタック"
+        ]
+      },
+      "ENCOR-T1-035": {
+        "stem": "ルートブリッジがディストリビューション層にあるキャンパスで、ルートガードはどこで有効にすべきですか。",
+        "explanation": "ルートが現れてはいけない指定ポートで有効にし、優位な BPDU を送り始めたアクセススイッチがルートになるのを防ぎます。",
+        "skillLabel": "ルートガード",
+        "options": [
+          "ルートブリッジのピアリンクの全ポート",
+          "ディストリビューション層に面するアクセス層ポート",
+          "ルートブリッジ間のトランクポートのみ",
+          "アクセススイッチに面するディストリビューション層ポート"
+        ]
+      },
+      "ENCOR-T1-036": {
+        "stem": "インターフェイスの受信通信に FNF-MON という Flexible NetFlow モニターを適用するコマンドはどれですか。",
+        "explanation": "インターフェイスに適用するのはフローモニターで、$\\texttt{ip flow monitor}$ と方向 input または output を指定します。エクスポーターはモニターに関連付けます。",
+        "skillLabel": "Flexible NetFlow",
+        "options": [
+          "$\\texttt{ip flow-export destination FNF-MON}$",
+          "$\\texttt{service-policy input FNF-MON}$",
+          "$\\texttt{ip flow monitor FNF-MON input}$",
+          "$\\texttt{flow exporter FNF-MON input}$"
+        ]
+      },
+      "ENCOR-T1-037": {
+        "stem": "IP アドレスのほかに mpls や biz-internet など WAN トランスポートの名称を示す TLOC の値はどれですか。",
+        "explanation": "TLOC は IP アドレスとカラーで識別され、カラー（mpls、biz-internet など）がトランスポートを示します。OMP は TLOC を TLOC 経路として広告します。",
+        "skillLabel": "SD-WAN の TLOC",
+        "options": [
+          "サイト ID",
+          "カラー",
+          "リージョン ID",
+          "ラベル"
+        ]
+      },
+      "ENCOR-T1-038": {
+        "stem": "YANG モデルで複数存在でき、各項目をキーのリーフで識別するノードを定義する文はどれですか。",
+        "explanation": "list はキーで識別する複数のインスタンスを持つ内部ノードです。container は最大 1 個、leaf は単一値、leaf-list は単純な値の集合を保持します。",
+        "skillLabel": "YANG",
+        "options": [
+          "container",
+          "leaf-list",
+          "leaf",
+          "list"
+        ]
+      },
+      "ENCOR-T1-039": {
+        "stem": "ABR でエリア 1 の内部ネットワーク 10.1.0.0～10.1.255.255 を他エリア向けに 1 経路に集約するコマンドはどれですか。",
+        "explanation": "$\\texttt{area range}$ は ABR でエリア内経路を集約します。$\\texttt{summary-address}$ は ASBR で再配布する外部経路を集約します。",
+        "skillLabel": "OSPF の経路集約",
+        "options": [
+          "$\\texttt{area 1 range 10.1.0.0 255.255.0.0}$",
+          "$\\texttt{area 1 stub no-summary}$",
+          "$\\texttt{summary-address 10.1.0.0 255.255.0.0}$",
+          "$\\texttt{ip summary-address ospf 1 10.1.0.0/16}$"
+        ]
+      },
+      "ENCOR-T1-040": {
+        "stem": "拡張 TCP ACL の $\\texttt{established}$ キーワードは何に一致しますか。",
+        "explanation": "$\\texttt{established}$ は既存セッションの印となる ACK か RST ビットが立った TCP パケットに一致し、戻り通信を通して新規着信接続は通しません。",
+        "skillLabel": "ACL キーワード",
+        "options": [
+          "信頼済みホストからの全 TCP セグメント",
+          "NAT テーブルに記録されたセッション",
+          "新規接続の SYN のみ",
+          "ACK または RST が立った TCP セグメント"
+        ]
+      },
+      "ENCOR-T1-041": {
+        "stem": "コントロールプレーンポリシング（CoPP）が保護するものはどれですか。",
+        "explanation": "CoPP は制御プレーンに QoS ポリシーを適用し、機器宛てのルーティングプロトコルや管理通信などで CPU が過負荷になるのを防ぎます。中継通信はインターフェイス ACL や QoS が扱います。",
+        "skillLabel": "CoPP",
+        "options": [
+          "ルーター配下のホストをポートスキャンから守る",
+          "ルーターを通過する中継通信",
+          "ルートプロセッサをそれ自身宛ての通信から守る",
+          "無線クライアントを不正アクセスポイントから守る"
+        ]
+      },
+      "ENCOR-T1-042": {
+        "stem": "Catalyst SD-WAN のデータプレーントンネル内で経路障害を迅速に検出するプロトコルはどれですか。",
+        "explanation": "BFD はエッジルーター間の IPsec トンネルで損失や障害を迅速に検出します。OMP はエッジ間ではなくコントローラーへの制御接続で動作します。",
+        "skillLabel": "SD-WAN データプレーン",
+        "options": [
+          "NETCONF",
+          "BFD",
+          "OMP",
+          "LACP"
+        ]
+      },
+      "ENCOR-T1-043": {
+        "stem": "YANG モデルの一部を設定データではなく状態データとする文はどれですか。",
+        "explanation": "config 文でサブツリーを設定（true、既定値）または運用状態（false）として指定します。",
+        "skillLabel": "YANG",
+        "options": [
+          "$\\texttt{mandatory false}$",
+          "$\\texttt{when false}$",
+          "$\\texttt{status obsolete}$",
+          "$\\texttt{config false}$"
+        ]
+      },
+      "ENCOR-T1-044": {
+        "stem": "VRRPv3 で自分のインターフェイスに仮想ルーターの IP アドレスを持つルーターの優先度はどれですか。",
+        "explanation": "アドレス所有者は常に優先度 255 で必ずプリエンプトします。バックアップは 1～254、既定値は 100 です。0 はマスターの離脱を示します。",
+        "skillLabel": "VRRP",
+        "options": [
+          "0",
+          "100",
+          "254",
+          "255"
+        ]
+      },
+      "ENCOR-T1-045": {
+        "stem": "IPv4 で運ぶ GRE パケットの IP プロトコル番号は何ですか。数字だけを入力してください。",
+        "explanation": "RFC 2784 は GRE を IPv4 にカプセル化する際の IPv4 プロトコル番号を 47 と定めます。ESP は 50、AH は 51 です。",
+        "skillLabel": "GRE"
+      },
+      "ENCOR-T1-046": {
+        "stem": "スイッチのグローバル設定に $\\texttt{spanning-tree portfast bpduguard default}$ があります。BPDU ガードの対象はどのポートですか。",
+        "explanation": "グローバル設定は PortFast 有効ポートに適用されます。PortFast なしのポートはそのインターフェイスで $\\texttt{spanning-tree bpduguard enable}$ を使って保護します。",
+        "skillLabel": "BPDU ガード",
+        "options": [
+          "PortFast が有効なポートのみ",
+          "トランクを含む全ポート",
+          "VLAN 1 のポートのみ",
+          "スイッチの全アクセスポート"
+        ]
+      },
+      "ENCOR-T1-047": {
+        "stem": "RSPAN 通信を運ぶ VLAN に対し経路上の全スイッチで必要な作業は何ですか。",
+        "explanation": "参加する各スイッチの VLAN 設定モードで $\\texttt{remote-span}$ を使い RSPAN VLAN を作成します。RSPAN 通信はトランクポートだけを通ります。",
+        "skillLabel": "RSPAN",
+        "options": [
+          "IP アドレス付き SVI を割り当てる",
+          "トランクのネイティブ VLAN にする",
+          "全トランクから削除する",
+          "$\\texttt{remote-span}$ を設定する"
+        ]
+      },
+      "ENCOR-T1-048": {
+        "stem": "OSPF スタブエリアに入らない LSA はどれですか。",
+        "explanation": "スタブエリアではタイプ 5 AS 外部 LSA を除き ABR がデフォルト経路を送ります。完全スタブエリアはデフォルトを除きタイプ 3 の集約情報も除きます。",
+        "skillLabel": "OSPF エリアの種類",
+        "options": [
+          "タイプ 2 ネットワーク LSA",
+          "タイプ 5 外部 LSA",
+          "タイプ 3 エリア間 LSA",
+          "タイプ 1 ルーター LSA"
+        ]
+      },
+      "ENCOR-T1-049": {
+        "stem": "IOS XE で CoPP の policy-map をどう適用しますか。",
+        "explanation": "$\\texttt{control-plane}$ モードで $\\texttt{service-policy input}$ を使いポリシーを適用します。Catalyst 9000 ではここに system-cpp-policy が受信方向だけに適用されます。",
+        "skillLabel": "CoPP",
+        "options": [
+          "$\\texttt{service-policy input}$ を $\\texttt{control-plane}$ 配下で使う",
+          "$\\texttt{service-policy input}$ を $\\texttt{router ospf 1}$ 配下で使う",
+          "$\\texttt{ip access-group}$ を $\\texttt{line vty 0 4}$ 配下で使う",
+          "$\\texttt{service-policy output}$ を各インターフェイスで使う"
+        ]
+      },
+      "ENCOR-T1-050": {
+        "stem": "SD-Access ファブリックの制御プレーンノードはどの機能が基盤ですか。",
+        "explanation": "制御プレーンノードは LISP の両機能を兼ね、各端末がどのエッジノード配下にあるか追跡します。ISE が提供するのはポリシーで、端末位置ではありません。",
+        "skillLabel": "SD-Access 制御プレーン",
+        "options": [
+          "BGP ルートリフレクター",
+          "VXLAN のフラッドアンドラーンリスト",
+          "LISP マップサーバーとマップリゾルバー",
+          "ISE ポリシーサービスノード"
+        ]
+      },
+      "ENCOR-T1-051": {
+        "stem": "Catalyst Center の Intent API を呼ぶスクリプトはどこでトークンを取得しますか。",
+        "explanation": "認証 API は Basic 認証（username:password を Base64 化）付き POST を受けトークンを返します。/j_security_check は SD-WAN Manager のログインです。",
+        "skillLabel": "Catalyst Center API",
+        "options": [
+          "/restconf/data/token リソースに GET",
+          "/j_security_check フォームログインに POST",
+          "/dna/intent/api/v1/token に GET",
+          "/dna/system/api/v1/auth/token に POST"
+        ]
+      },
+      "ENCOR-T1-052": {
+        "stem": "RFC 8040 が RESTCONF に要求するトランスポートはどれですか。",
+        "explanation": "RFC 8040 は認証情報とデータを常に暗号化するため TLS なしの HTTP での RESTCONF 利用を禁じます。SSH は NETCONF の必須トランスポートです。",
+        "skillLabel": "REST API のセキュリティ",
+        "options": [
+          "ポート 80 の平文 HTTP",
+          "ポート 830 の SSH",
+          "Basic 認証付き HTTP",
+          "TLS を使う HTTPS"
+        ]
+      },
+      "ENCOR-T1-053": {
+        "stem": "NSSA 内の ASBR が静的経路を再配布します。NSSA に入る LSA の種類はどれですか。",
+        "explanation": "NSSA の ASBR はタイプ以外はタイプ 5 に似たタイプ 7 LSA を生成します。NSSA の ABR が一部のタイプ 7 を他の領域向けにタイプ 5 に変換します。",
+        "skillLabel": "OSPF の NSSA",
+        "options": [
+          "タイプ 7",
+          "タイプ 3",
+          "タイプ 4",
+          "タイプ 5"
+        ]
+      },
+      "ENCOR-T1-054": {
+        "stem": "IPv4 上でオプションフィールドなしの基本 GRE トンネルを使います。新しい IPv4 ヘッダーと基本 GRE ヘッダーで各パケットに何バイト加わりますか。数字だけを入力してください。",
+        "explanation": "外側の IPv4 ヘッダー 20 バイトと基本 GRE ヘッダー 4 バイトで合計 24 バイトです。任意のチェックサムやキーフィールドがあればさらに増えます。",
+        "skillLabel": "GRE のオーバーヘッド"
+      },
+      "ENCOR-T1-055": {
+        "stem": "$\\texttt{errdisable recovery cause bpduguard}$ を有効にして間隔は設定していません。スイッチがポートの復旧を試みるのは何秒後ですか。数字だけを入力してください。",
+        "explanation": "errdisable の既定の復旧間隔は 300 秒で、原因を有効にするまで復旧自体は無効です。$\\texttt{errdisable recovery interval}$ でタイマーを変更します。",
+        "skillLabel": "Errdisable からの復旧"
+      },
+      "ENCOR-T1-056": {
+        "stem": "ERSPAN はルーティングされたネットワーク越しに複製通信を遠隔の解析装置までどう運びますか。",
+        "explanation": "ERSPAN はコピーを GRE（プロトコル 47）にカプセル化してレイヤー 3 を越えられます。RSPAN にはトランクで運ぶ専用 VLAN が必要です。",
+        "skillLabel": "ERSPAN",
+        "options": [
+          "IPsec ESP 内",
+          "GRE パケット内",
+          "VXLAN フレーム内",
+          "RSPAN VLAN 内"
+        ]
+      },
+      "ENCOR-T1-057": {
+        "stem": "PIM スパースモードの共有ツリー (*,G) のルートはどこですか。",
+        "explanation": "PIM-SM はグループごとにランデブーポイントを根とする単方向共有ツリーを構築し、受信者側のラストホップルーターが RP に向けて参加します。",
+        "skillLabel": "PIM スパースモード",
+        "options": [
+          "ファーストホップルーター",
+          "ランデブーポイント",
+          "指定フォワーダー",
+          "ラストホップルーター"
+        ]
+      },
+      "ENCOR-T1-058": {
+        "stem": "SD-Access でファブリックサイトと外部ネットワーク間のゲートウェイとなるノードはどれですか。",
+        "explanation": "ボーダーノードはファブリックを外部に接続し、外部ボーダーは最終手段のゲートウェイになれます。エッジは端末を接続し、中間ノードはアンダーレイ内の IP ルーティングだけを行います。",
+        "skillLabel": "SD-Access の役割",
+        "options": [
+          "拡張ノード",
+          "中間ノード",
+          "ボーダーノード",
+          "エッジノード"
+        ]
+      },
+      "ENCOR-T1-059": {
+        "stem": "スクリプトは以降の API 呼び出しで Catalyst Center トークンをどう送りますか。",
+        "explanation": "毎回 HTTP の X-Auth-Token ヘッダーの値にトークンを設定します。JSESSIONID Cookie は SD-WAN Manager セッション用です。",
+        "skillLabel": "Catalyst Center API",
+        "options": [
+          "URL のクエリ文字列内",
+          "X-Auth-Token ヘッダー内",
+          "Authorization ヘッダー内",
+          "JSESSIONID Cookie 内"
+        ]
+      },
+      "ENCOR-T1-060": {
+        "stem": "Cisco Secure Firewall などの次世代ファイアウォールがステートフルフィルタリングに加える機能を 2 つ選んでください。",
+        "explanation": "Cisco Secure Firewall はステートフルファイアウォールに Snort IPS、URL フィルタリング、アプリ制御、マルウェア防御を組み合わせます。他はスイッチングやルーティングの機能です。",
+        "skillLabel": "次世代ファイアウォール",
+        "options": [
+          "スパニングツリーのルート保護",
+          "DHCP アドレス割り当て",
+          "侵入防止",
+          "URL フィルタリング",
+          "OSPF 経路集約"
+        ]
+      },
+      "ENCOR-T1-061": {
+        "stem": "従来の設定方式で IOS XE インターフェイスのエリア 0 に OSPFv3 を有効化するにはどうしますか。",
+        "explanation": "OSPFv3 には IPv6 プレフィックス用の $\\texttt{network}$ 文はなく、インターフェイスごとに有効化します。ネットワークタイプのコマンドはリンクの扱いだけを変更します。",
+        "skillLabel": "OSPFv3",
+        "options": [
+          "$\\texttt{ospfv3 network point-to-point}$ をインターフェイスで設定",
+          "$\\texttt{ipv6 ospf 1 area 0}$ をインターフェイスで設定",
+          "$\\texttt{ipv6 router ospf 1 area 0}$ をグローバルに設定",
+          "$\\texttt{network 2001:db8::/32 area 0}$ をプロセス配下で設定"
+        ]
+      },
+      "ENCOR-T1-062": {
+        "stem": "Cisco TrustSec で 2 つのセキュリティグループ間のポリシーを強制するのはどれですか。",
+        "explanation": "送信元と宛先の SGT ペアごとにダウンロードするセキュリティグループ ACL を使います。SXP はタグを伝搬し、MKA は MACsec 鍵を管理します。",
+        "skillLabel": "TrustSec",
+        "options": [
+          "SGACL",
+          "ポート ACL",
+          "SXP",
+          "MKA"
+        ]
+      },
+      "ENCOR-T1-063": {
+        "stem": "単一の SD-Access ファブリック内で VRF と同様にゲストと従業員をレイヤー 3 で分離します。どの仕組みですか。",
+        "explanation": "仮想ネットワークは VRF に相当するマクロセグメンテーションの単位です。SGT は同じ仮想ネットワーク内のグループ間でマイクロセグメンテーションを実現します。",
+        "skillLabel": "SD-Access のセグメント分割",
+        "options": [
+          "仮想ネットワーク",
+          "エニーキャストゲートウェイ",
+          "セキュリティグループタグ",
+          "ファブリックサイト"
+        ]
+      },
+      "ENCOR-T1-064": {
+        "stem": "既存インターフェイス設定を置き換える RESTCONF PUT が成功しました。戻るステータスコードはどれですか。",
+        "explanation": "RFC 8040 では PUT で資源を作成すると 201 Created、既存資源を置き換えると返す本文がないので 204 No Content になります。",
+        "skillLabel": "REST 応答コード",
+        "options": [
+          "201 Created",
+          "202 Accepted",
+          "本文付き 200 OK",
+          "204 No Content"
+        ]
+      },
+      "ENCOR-T1-065": {
+        "stem": "元の IP パケット全体を保護し新たな外側 IP ヘッダーを追加する IPsec ESP モードはどれですか。",
+        "explanation": "トンネルモードの ESP は外側に新しいヘッダーを付け内側のヘッダーを含むパケット全体を保護します。トランスポートモードは元のヘッダーを維持します。メインとアグレッシブは IKEv1 フェーズ 1 の方式です。",
+        "skillLabel": "IPsec ESP",
+        "options": [
+          "トランスポートモード",
+          "アグレッシブモード",
+          "トンネルモード",
+          "メインモード"
+        ]
+      },
+      "ENCOR-T1-066": {
+        "stem": "SW1 のポートは $\\texttt{channel-group 5 mode on}$、SW2 は $\\texttt{channel-group 5 mode active}$ を使います。結果はどうなりますか。",
+        "explanation": "on は LACP も PAgP も送信せず、両端が on の場合だけ機能します。active 側は LACP 相手から応答を得られず束ねません。",
+        "skillLabel": "EtherChannel のモード",
+        "options": [
+          "SW2 が on モードに切り替わる",
+          "PAgP チャネルが形成される",
+          "機能するチャネルは形成されない",
+          "LACP チャネルが形成される"
+        ]
+      },
+      "ENCOR-T1-067": {
+        "stem": "スタティックルートが追跡する IP SLA プローブの設定手順を順番に並べてください。",
+        "explanation": "結果を得るにはプローブを作って実行予定を設定します。トラックオブジェクトが到達性を追跡し、ダウンすると静的経路が取り消されます。",
+        "skillLabel": "IP SLA",
+        "options": [
+          "$\\texttt{ip sla 10}$ と $\\texttt{icmp-echo}$ でプローブを定義する",
+          "$\\texttt{ip sla schedule 10 life forever start-time now}$ で開始する",
+          "$\\texttt{track 1 ip sla 10 reachability}$ を作成する",
+          "スタティックルートに $\\texttt{track 1}$ を追加する"
+        ]
+      },
+      "ENCOR-T1-068": {
+        "stem": "パケットが通る順に TrustSec の機能を並べてください。",
+        "explanation": "TrustSec は端末をセキュリティグループに分類し、インラインタグ付けや SXP でネットワーク内にタグを伝え、送信元と宛先の両グループが分かる地点でポリシーを強制します。",
+        "skillLabel": "TrustSec",
+        "options": [
+          "分類で SGT を割り当てる",
+          "伝搬で SGT を運ぶ",
+          "強制適用で SGACL を適用する"
+        ]
+      },
+      "ENCOR-T1-069": {
+        "stem": "IGMPv3 で IGMPv2 に加わった機能はどれですか。",
+        "explanation": "IGMPv3 は送信元フィルタリングを加え、ホストは特定送信元だけの通信を要求できます。離脱遅延の短縮は v1 から v2 への変更です。",
+        "skillLabel": "IGMP",
+        "options": [
+          "選択した送信元に限定したグループ参加",
+          "低遅延でのグループ離脱",
+          "セグメント上のクエリア選出",
+          "メンバーシップレポートでのグループ参加"
+        ]
+      },
+      "ENCOR-T1-070": {
+        "stem": "次のポリシーを参照してください。\n$$\\begin{array}{l}\\texttt{policy-map WAN-OUT}\\\\\\texttt{\\ class VOICE}\\\\\\texttt{\\ \\ priority percent 20}\\\\\\texttt{\\ class class-default}\\\\\\texttt{\\ \\ fair-queue}\\end{array}$$\nリンク輻輳時の VOICE 通信の扱いはどれですか。",
+        "explanation": "$\\texttt{priority}$ は最初に処理する低遅延キューを作り、輻輳時に指定レートに制限して音声が他クラスの帯域を奪い尽くすのを防ぎます。$\\texttt{bandwidth}$ は厳密な優先処理なしに帯域を保証します。",
+        "skillLabel": "QoS 設定",
+        "options": [
+          "常時 20% にシェーピング",
+          "厳密な優先処理を行い 20% にポリシング",
+          "EF に再マーキングして他のキューの後で送信",
+          "20% を保証するが優先処理なし"
+        ]
+      },
+      "ENCOR-T1-071": {
+        "stem": "RESTCONF GET で機器に存在しないインターフェイスを要求すると、どのステータスコードが返りますか。",
+        "explanation": "RFC 8040 では存在しないデータインスタンスへの要求に error-tag が invalid-value の 404 Not Found を返します。",
+        "skillLabel": "REST 応答コード",
+        "options": [
+          "409 Conflict",
+          "400 Bad Request",
+          "403 Forbidden",
+          "404 Not Found"
+        ]
+      },
+      "ENCOR-T1-072": {
+        "stem": "新規 eBGP セッションが Connect と Active を繰り返し OpenSent に進みません。何が示唆されますか。",
+        "explanation": "Connect と Active は BGP がポート 179 で TCP 接続を試みる状態です。OpenSent には TCP 接続が必要で、AS とホールド時間は OPEN 交換後に確認します。",
+        "skillLabel": "BGP ネイバーの状態",
+        "options": [
+          "どちらのピアもプレフィックスを広告していない",
+          "両ピアが同じ AS で OPEN を送信している",
+          "両ピアのホールド時間の値が異なる",
+          "ポート 179 の TCP 接続が成立しない"
+        ]
+      },
+      "ENCOR-T1-073": {
+        "stem": "MACsec を定義する IEEE 規格はどれですか。",
+        "explanation": "MACsec は IEEE 802.1AE で、対応する 2 機器間でフレームを認証・暗号化します。802.1X はポートベースのネットワークアクセス制御です。",
+        "skillLabel": "MACsec",
+        "options": [
+          "802.3ad",
+          "802.1AE",
+          "802.1Q",
+          "802.1X"
+        ]
+      },
+      "ENCOR-T1-074": {
+        "stem": "LISP サイトから他サイトの EID へ出ていくパケットをカプセル化する機器はどれですか。",
+        "explanation": "ITR は宛先 EID の RLOC を検索してパケットをカプセル化します。対向サイトの ETR がカプセル化を解除しローカルで配信します。",
+        "skillLabel": "LISP の役割",
+        "options": [
+          "出口トンネルルーター（ETR）",
+          "入口トンネルルーター（ITR）",
+          "マップサーバー（MS）",
+          "プロキシ出口トンネルルーター（PETR）"
+        ]
+      },
+      "ENCOR-T1-075": {
+        "stem": "SW1 は PAgP $\\texttt{desirable}$、SW2 は PAgP $\\texttt{auto}$ を使います。結果はどうなりますか。",
+        "explanation": "desirable が PAgP 交渉を開始し auto が応答するためチャネルが形成されます。両端が auto ならどちらも開始しないため形成されません。",
+        "skillLabel": "EtherChannel のモード",
+        "options": [
+          "1 リンクだけが稼働する",
+          "LACP チャネルが形成される",
+          "チャネルは形成されない",
+          "PAgP チャネルが形成される"
+        ]
+      },
+      "ENCOR-T1-076": {
+        "stem": "syslog の重大度で最も深刻なのはどれですか。",
+        "explanation": "重大度は 0 Emergency（システム使用不能）から 7 Debug までです。Alert は 1、Critical は 2、Error は 3 です。",
+        "skillLabel": "Syslog",
+        "options": [
+          "3 Error（エラー）",
+          "0 Emergency（緊急）",
+          "2 Critical（重大）",
+          "7 Debug（デバッグ）"
+        ]
+      },
+      "ENCOR-T1-077": {
+        "stem": "AF41、AF42、AF43 の印が付いた動画パケットが同じキューを共有します。輻輳時に最初に廃棄されるのはどれですか。",
+        "explanation": "Assured Forwarding（AF）の AFxy の x はクラス、y は廃棄優先度で、廃棄優先度の値が大きいほど先に廃棄されます。したがって AF43 が AF42 や AF41 より先です。",
+        "skillLabel": "QoS 廃棄優先度",
+        "options": [
+          "AF43",
+          "AF41",
+          "CS4",
+          "AF42"
+        ]
+      },
+      "ENCOR-T1-078": {
+        "stem": "次のアプレットを参照してください。\n$$\\begin{array}{l}\\texttt{event manager applet UPLINK-DOWN}\\\\\\texttt{\\ event syslog pattern \"Interface GigabitEthernet1/0/48, changed state to down\"}\\\\\\texttt{\\ action 1.0 cli command \"enable\"}\\\\\\texttt{\\ action 2.0 cli command \"show interfaces Gi1/0/48\"}\\end{array}$$\nいつ実行されますか。",
+        "explanation": "event syslog 検出器はログメッセージをパターンと照合します。CLI 検出器なら $\\texttt{event cli}$、手動専用なら $\\texttt{event none}$ を使います。",
+        "skillLabel": "EEM アプレット",
+        "options": [
+          "一致する CLI コマンドを入力したとき",
+          "一致する syslog メッセージが記録されたとき",
+          "event manager run で手動実行したときのみ",
+          "カウントダウンタイマーで 48 秒ごと"
+        ]
+      },
+      "ENCOR-T1-079": {
+        "stem": "$\\texttt{enable secret}$ を $\\texttt{enable password}$ より優先すべき理由は何ですか。",
+        "explanation": "enable secret はハッシュ値（タイプ 9 または 8 を推奨）を保存します。enable password は平文か、良くても弱いタイプ 7 で保存されます。",
+        "skillLabel": "パスワードの種類",
+        "options": [
+          "password は最大長が短い",
+          "password はコンソールでしか使えない",
+          "secret は AAA サーバーで検査される",
+          "secret は一方向ハッシュとして保存される"
+        ]
+      },
+      "ENCOR-T1-080": {
+        "stem": "同じプレフィックスへの 2 経路の weight は同値です。経路 A はローカル優先度 200、AS パス長 4、B はローカル優先度 100、AS パス長 1 です。どちらが選ばれますか。",
+        "explanation": "AS パス長より先にローカル優先度を比較し、高い値を優先するため AS パスが長くても A が選ばれます。",
+        "skillLabel": "BGP 最適パス",
+        "options": [
+          "経路 B",
+          "両経路で負荷分散",
+          "どちらも破棄",
+          "経路 A"
+        ]
+      },
+      "ENCOR-T1-081": {
+        "stem": "送信元特定マルチキャスト用の IPv4 アドレス範囲はどれですか。",
+        "explanation": "RFC 4607 は SSM 用に 232/8 を指定しています。224.0.0.0/24 はルーティングプロトコルなどのリンクローカル制御通信用です。",
+        "skillLabel": "SSM",
+        "options": [
+          "232.0.0.0/8",
+          "233.0.0.0/8",
+          "224.0.0.0/24",
+          "239.0.0.0/8"
+        ]
+      },
+      "ENCOR-T1-082": {
+        "stem": "Cisco Secure Endpoint が Cisco Secure Firewall と脅威データを共有するとどの機能が加わりますか。",
+        "explanation": "Cisco は Secure Firewall のオプションとして Secure Endpoint と統合した脅威相関分析を提供し、ネットワーク上の脅威とホストの活動を関連付けられます。",
+        "skillLabel": "エンドポイントセキュリティ",
+        "options": [
+          "端末への証明書発行",
+          "端末のディスク暗号化",
+          "ホストとネットワークのイベント相関分析",
+          "感染ホストを避けた経路制御"
+        ]
+      },
+      "ENCOR-T1-083": {
+        "stem": "WAN ポリシーで超過通信を破棄せずバッファーに保持して後で送信します。どのコマンドを使いますか。",
+        "explanation": "シェーピングは超過分をキューに入れ設定レートで送り出し、バーストを平滑化します。ポリシングは遅延させず超過分を破棄または再マーキングします。",
+        "skillLabel": "QoS シェーピングとポリシング",
+        "options": [
+          "$\\texttt{shape average 50000000}$",
+          "$\\texttt{bandwidth 50000}$",
+          "$\\texttt{police 50000000}$",
+          "$\\texttt{random-detect}$"
+        ]
+      },
+      "ENCOR-T1-084": {
+        "stem": "EEM アプレットのアクションの実行順序はどれですか。",
+        "explanation": "文字列として比較したラベル順に実行します。10.0 が 2.0 より前に来ないよう Cisco は 01.0、02.0 のようなゼロ埋めを推奨します。",
+        "skillLabel": "EEM アプレット",
+        "options": [
+          "ラベルを文字列として並べた順",
+          "入力した順",
+          "すべて同時",
+          "イベントの優先度順"
+        ]
+      },
+      "ENCOR-T1-085": {
+        "stem": "LISP の ETR は自サイトの EID プレフィックスをどこに登録しますか。",
+        "explanation": "ETR はマップサーバーに Map-Register を送り EID プレフィックスと RLOC を公開します。ITR はマップリゾルバーに Map-Request を送ります。",
+        "skillLabel": "LISP 登録",
+        "options": [
+          "マップサーバー",
+          "プロキシ ETR",
+          "遠隔 ITR",
+          "マップリゾルバー"
+        ]
+      },
+      "ENCOR-T1-086": {
+        "stem": "Rapid Spanning Tree（802.1w）が定義するポート状態はいくつですか。数字だけを入力してください。",
+        "explanation": "RSTP は 802.1D の disabled、blocking、listening を discarding にまとめ、discarding、learning、forwarding の 3 状態にします。",
+        "skillLabel": "RSTP ポート状態"
+      },
+      "ENCOR-T1-087": {
+        "stem": "NETCONF の $\\texttt{edit-config}$ でデータに operation 属性を指定しない場合、どの操作になりますか。",
+        "explanation": "edit-config の既定は merge です。create は既存データがあれば失敗し、remove はデータがあれば削除します。",
+        "skillLabel": "NETCONF",
+        "options": [
+          "merge",
+          "replace",
+          "create",
+          "remove"
+        ]
+      },
+      "ENCOR-T1-088": {
+        "stem": "Cisco BGP の weight 属性の適用範囲はどれですか。",
+        "explanation": "weight は Cisco 独自でルーター内に限られ、広告されません。iBGP で AS 全体に共有されるのはローカル優先度です。",
+        "skillLabel": "BGP の weight",
+        "options": [
+          "他 AS の eBGP ピアに送信",
+          "AS 内の全 iBGP ピアで共有",
+          "設定したルーター内のみ",
+          "ドメイン内の全ルーターに伝搬"
+        ]
+      },
+      "ENCOR-T1-089": {
+        "stem": "番号付き標準 IPv4 ACL が照合できるフィールドはどれですか。",
+        "explanation": "標準 ACL が比較するのは送信元アドレスだけです。拡張 ACL では宛先アドレス、プロトコル、ポート番号が加わります。",
+        "skillLabel": "ACL の種類",
+        "options": [
+          "送信元アドレスのみ",
+          "宛先アドレスとポート",
+          "送信元アドレスとプロトコル",
+          "送信元と宛先のアドレス"
+        ]
+      },
+      "ENCOR-T1-090": {
+        "stem": "Catalyst SD-WAN の各構成要素と担当するプレーンを対応付けてください。",
+        "explanation": "SD-WAN Manager は管理プレーンの GUI、Controller は制御プレーンの中枢です。Validator は初期登録を調整し、WAN エッジルーターはデータプレーンの通信を運びます。",
+        "skillLabel": "SD-WAN のプレーン",
+        "rows": [
+          "SD-WAN Manager",
+          "SD-WAN Controller",
+          "SD-WAN Validator",
+          "WAN エッジルーター"
+        ],
+        "columns": [
+          "管理",
+          "制御",
+          "オーケストレーション",
+          "データ"
+        ]
+      },
+      "ENCOR-T1-091": {
+        "stem": "Puppet の既定のノード管理方法はどれですか。",
+        "explanation": "Puppet はエージェント方式で、既定では 30 分ごとに各エージェントがプライマリサーバーへファクトを送りカタログを要求します。SSH で接続するエージェントレスのツールは Ansible です。",
+        "skillLabel": "オーケストレーションツール",
+        "options": [
+          "エージェントなしでサーバーが SSH 経由でタスクをプッシュする",
+          "コントローラーが各ノードに NETCONF を送る",
+          "各ノードのエージェントがカタログを取得する",
+          "手動コピーしたプレイブックをノードが実行する"
+        ]
+      },
+      "ENCOR-T1-092": {
+        "stem": "RADIUS サーバーは特権レベルなど利用者の認可情報をどこで返しますか。",
+        "explanation": "RADIUS は認証と認可を組み合わせ、利用者の設定値を Access-Accept で返します。TACACS+ は認可を独立してやり取りします。",
+        "skillLabel": "RADIUS",
+        "options": [
+          "Accounting-Response 内",
+          "Access-Challenge 内",
+          "Access-Accept 内",
+          "個別の認可応答内"
+        ]
+      },
+      "ENCOR-T1-093": {
+        "stem": "マルチキャストルーターが RPF チェックで確認するのは何ですか。",
+        "explanation": "リバースパスフォワーディングは送信元（共有ツリーでは RP）に到達するためのインターフェイスで受信した場合だけパケットを受け入れます。不合格のものはループ防止のため破棄します。",
+        "skillLabel": "RPF チェック",
+        "options": [
+          "送信元がグループに参加しているか",
+          "選出された指定ルーターから届いたか",
+          "送信元へ向かうインターフェイスで受信したか",
+          "TTL がインターフェイスのしきい値を超えるか"
+        ]
+      },
+      "ENCOR-T1-094": {
+        "stem": "IANA が VXLAN に割り当てた UDP 宛先ポートは何番ですか。数字だけを入力してください。",
+        "explanation": "RFC 7348 では IANA が VXLAN 用に UDP 4789 を割り当て、既定値にするよう定めています。LISP データパケットは 4341 です。",
+        "skillLabel": "VXLAN"
+      },
+      "ENCOR-T1-095": {
+        "stem": "PC に接続した RSTP エッジポート（PortFast）が BPDU を受信しました。どうなりますか。",
+        "explanation": "BPDU を受けたエッジポートはエッジ属性を失い通常のスパニングツリーポートになります。err-disable は BPDU ガードも有効な場合だけです。",
+        "skillLabel": "RSTP エッジポート",
+        "options": [
+          "直ちに err-disabled になる",
+          "root-inconsistent に移る",
+          "無視しエッジとして転送を続ける",
+          "エッジ属性を失い通常ポートとして動く"
+        ]
+      },
+      "ENCOR-T1-096": {
+        "stem": "要求本文が JSON 形式の YANG データであることを RESTCONF サーバーに伝えるメディアタイプはどれですか。",
+        "explanation": "RESTCONF は YANG モデルのデータ用に application/yang-data+json と application/yang-data+xml を定義します。",
+        "skillLabel": "RESTCONF",
+        "options": [
+          "application/yang-data+json",
+          "application/netconf+xml",
+          "application/json-rpc+yang",
+          "text/yang-data+json"
+        ]
+      },
+      "ENCOR-T1-097": {
+        "stem": "LAN から届く通信をポリシールーティングするには、PBR ルートマップをどこに適用しますか。",
+        "explanation": "PBR は受信時に作用するため、通信が到着するインターフェイスに $\\texttt{ip policy route-map}$ でルートマップを適用します。",
+        "skillLabel": "ポリシーベースルーティング",
+        "options": [
+          "$\\texttt{ip policy route-map}$ を LAN インターフェイスに適用",
+          "$\\texttt{ip access-group}$ を LAN インターフェイスに適用",
+          "$\\texttt{route-map}$ を OSPF プロセス配下に適用",
+          "$\\texttt{ip policy route-map}$ を WAN インターフェイスに適用"
+        ]
+      },
+      "ENCOR-T1-098": {
+        "stem": "Catalyst SD-WAN の利点を 2 つ選んでください。",
+        "explanation": "SD-WAN は管理とポリシーを集約し、多様な回線を 1 つのオーバーレイの一部として扱います。WAN エッジルーターとコントローラーは必要で、インターネット経路の遅延は保証できません。",
+        "skillLabel": "SD-WAN の利点",
+        "options": [
+          "支店に WAN エッジルーターが不要になる",
+          "ブロードバンド、LTE、MPLS を併用できる",
+          "コントローラーの導入や冗長化が不要になる",
+          "中央管理システムでポリシーを一度定義して配布できる",
+          "インターネット回線で一定の遅延が保証される"
+        ]
+      },
+      "ENCOR-T1-099": {
+        "stem": "SD-WAN Manager API の各手順と得られるものを対応付けてください。",
+        "explanation": "ログインの POST は JSESSIONID セッション Cookie を、トークン取得は POST 要求に必要な XSRF トークンを返します。API データは /dataservice/ のベースパス配下にあります。",
+        "skillLabel": "SD-WAN Manager API",
+        "rows": [
+          "POST /j_security_check",
+          "GET /dataservice/client/token",
+          "/dataservice/ 配下の呼び出し"
+        ],
+        "columns": [
+          "JSESSIONID Cookie",
+          "X-XSRF-TOKEN の値",
+          "機器とポリシーのデータ"
+        ]
+      },
+      "ENCOR-T1-100": {
+        "stem": "有効なトークンで REST API を呼び出すと 403 Forbidden が返りました。何を意味しますか。",
+        "explanation": "RFC 8040 では作成権限なしの POST など、認証済みクライアントの権限不足は 403 です。401 は認証情報の欠落や不正、404 は未発見、405 は許可されないメソッドです。",
+        "skillLabel": "REST API のセキュリティ",
+        "options": [
+          "その URL でメソッドが許可されていない",
+          "利用者にその操作の権限がない",
+          "URL に実在する資源がない",
+          "トークンがないか認識されていない"
+        ]
+      },
+      "ENCOR-T2-001": {
+        "stem": "ローカルユーザーのパスワードなど秘密情報のハッシュ化に Cisco が推奨するタイプはどれですか。",
+        "explanation": "Cisco はタイプ 9 の scrypt、規制で PBKDF2 が必要ならタイプ 8 を推奨します。0、5、7 は避けます。",
+        "skillLabel": "パスワードの種類",
+        "options": [
+          "タイプ 5（MD5）",
+          "タイプ 9（scrypt）",
+          "タイプ 0（平文）",
+          "タイプ 7（ヴィジュネル）"
+        ]
+      },
+      "ENCOR-T2-002": {
+        "stem": "3 層キャンパスでポリシーを最小限に抑え、可能な限り高速に転送する層はどれですか。",
+        "explanation": "コアはディストリビューションブロック間で高速転送し、重いポリシーを避けて構成を簡潔で障害に強く保ちます。ポリシーはディストリビューション層で扱います。",
+        "skillLabel": "3 層設計",
+        "options": [
+          "サービス層",
+          "アクセス層",
+          "コア層",
+          "ディストリビューション層"
+        ]
+      },
+      "ENCOR-T2-003": {
+        "stem": "次のスクリプトを参照してください。\n$$\\begin{array}{l}\\texttt{vlans = [10, 20, 30]}\\\\\\texttt{vlans.append(40)}\\\\\\texttt{print(vlans[-1] + vlans[0])}\\end{array}$$\n何が出力されますか。",
+        "explanation": "append が末尾に 40 を追加します。添字 -1 は末尾（40）、0 は先頭（10）なので 40＋10＝50 です。",
+        "skillLabel": "Python スクリプト",
+        "options": [
+          "30",
+          "40",
+          "50",
+          "70"
+        ]
+      },
+      "ENCOR-T2-004": {
+        "stem": "R1 の EIGRP に $\\texttt{variance 2}$ があります。第 2 経路のメトリックは最良経路の 2 倍未満ですがネイバーはフィージブルサクセサではありません。使用されますか。",
+        "explanation": "variance は最良メトリックの指定倍率以内で、かつフィージブルサクセサの経路だけを追加します。既定の 1 は等コスト負荷分散です。",
+        "skillLabel": "EIGRP 負荷分散",
+        "options": [
+          "いいえ、フィージブルサクセサでもある必要がある",
+          "いいえ、variance 2 は等コストだけを許す",
+          "はい、ただし traffic share min の場合のみ",
+          "はい、variance は範囲内の全経路を含む"
+        ]
+      },
+      "ENCOR-T2-005": {
+        "stem": "NIST SP 800-125 によるとデスクトップで最もよく使われる完全仮想化の方式はどれですか。",
+        "explanation": "NIST によればサーバーではベアメタル型が、デスクトップでは利用者のアプリと並んで動作するホスト型が最も一般的です。",
+        "skillLabel": "ハイパーバイザーの種類",
+        "options": [
+          "コンテナ仮想化",
+          "ファームウェア仮想化",
+          "ホスト型仮想化",
+          "ベアメタル仮想化"
+        ]
+      },
+      "ENCOR-T2-006": {
+        "stem": "トランク Gi1/0/1 では VLAN 10 と 20 を許可しています。他を削除せず VLAN 40 を追加するコマンドはどれですか。",
+        "explanation": "$\\texttt{add}$ キーワードで既存の許可リストに追加します。省くと VLAN 40 だけに置き換わります。これは誤って通信を遮断する典型例です。",
+        "skillLabel": "802.1Q トランキング",
+        "options": [
+          "$\\texttt{switchport trunk allowed vlan except 40}$",
+          "$\\texttt{switchport trunk allowed vlan 40}$",
+          "$\\texttt{switchport trunk native vlan 40}$",
+          "$\\texttt{switchport trunk allowed vlan add 40}$"
+        ]
+      },
+      "ENCOR-T2-007": {
+        "stem": "Flexible NetFlow モニターが異なる 2 つのコレクターにレコードを送るには何が必要ですか。",
+        "explanation": "各エクスポーターは宛先を 1 つしか持てないので、2 台に送るには 2 つを同じモニターに関連付けます。",
+        "skillLabel": "Flexible NetFlow",
+        "options": [
+          "モニターに 2 つのフローエクスポーター",
+          "インターフェイスに 2 つのフローレコード",
+          "同じ受信方向に 2 つのモニター",
+          "1 エクスポーター配下に 2 つの宛先"
+        ]
+      },
+      "ENCOR-T2-008": {
+        "stem": "2 台のルーターが互いを時刻源にし、どちらの方向にも同期できます。どの NTP モードですか。",
+        "explanation": "対称モードではピアが同期情報を双方向にやり取りします。クライアント／サーバー方式でサーバーはクライアントからの同期を受け入れません。",
+        "skillLabel": "NTP のモード",
+        "options": [
+          "ブロードキャストのクライアント／サーバー",
+          "メニーキャストクライアント",
+          "対称アクティブ／パッシブ",
+          "ユニキャストのクライアント／サーバー"
+        ]
+      },
+      "ENCOR-T2-009": {
+        "stem": "可逆的でも機器のマスター鍵に依存するため安全とされる Cisco 認証情報タイプはどれですか。",
+        "explanation": "タイプ 6 は設定に表示されないマスター鍵を用いた AES 暗号化で、必要時に機器が秘密情報を復元できます。8 と 9 は一方向ハッシュです。",
+        "skillLabel": "パスワードの種類",
+        "options": [
+          "タイプ 9",
+          "タイプ 6",
+          "タイプ 8",
+          "タイプ 7"
+        ]
+      },
+      "ENCOR-T2-010": {
+        "stem": "スパインリーフ構成で各リーフは全スパインに接続し、スパイン同士は接続しません。リーフ間通信はスパインスイッチを何台通りますか。数字だけを入力してください。",
+        "explanation": "リーフからスパインを経てリーフに届きます。どのリーフ間も 1 台を介する同じ経路長です。スパインを増やすと帯域と経路数が増え、ホップ数は変わりません。",
+        "skillLabel": "ファブリック設計"
+      },
+      "ENCOR-T2-011": {
+        "stem": "次のスクリプトを参照してください。\n$$\\begin{array}{l}\\texttt{import requests}\\\\\\texttt{r = requests.get(url, headers=hdrs)}\\\\\\texttt{if r.status\\_code == 200:}\\\\\\texttt{\\ \\ \\ \\ devices = r.json()[\"response\"]}\\end{array}$$\nr.json() は何をしますか。",
+        "explanation": "r.json() は応答本文を Python オブジェクトに変換し、JSON オブジェクトはキーで参照できる dict になります。成否の確認には status_code を使います。",
+        "skillLabel": "Python スクリプト",
+        "options": [
+          "ヘッダーを JSON に符号化する",
+          "応答本文を JSON として解析する",
+          "成功するまで要求を再試行する",
+          "サーバーの TLS 証明書を確認する"
+        ]
+      },
+      "ENCOR-T2-012": {
+        "stem": "EIGRP ルーターがあるプレフィックスのサクセサを失い、フィージブルサクセサもありません。どうしますか。",
+        "explanation": "代替候補がないと経路はアクティブになり、問い合わせを送って応答を待ち、パッシブに戻ります。EIGRP は定期更新を送りません。",
+        "skillLabel": "EIGRP の DUAL",
+        "options": [
+          "トポロジーテーブルを全ルーターにフラッディングする",
+          "アクティブになりネイバーに問い合わせる",
+          "経路を削除して探索をやめる",
+          "次の定期更新を待つ"
+        ]
+      },
+      "ENCOR-T2-013": {
+        "stem": "$\\texttt{aaa authentication login default group tacacs+ local}$ が設定されたルーターで全 TACACS+ サーバーが停止しています。管理者のログイン時にどうなりますか。",
+        "explanation": "応答がないと次の方式を試すのでローカルデータベースでログインを確認します。このため予備のローカルユーザーを用意します。",
+        "skillLabel": "AAA メソッドリスト",
+        "options": [
+          "ローカルユーザーデータベースを使う",
+          "代わりに enable secret を使う",
+          "代わりに回線パスワードを使う",
+          "サーバー復帰まで拒否する"
+        ]
+      },
+      "ENCOR-T2-014": {
+        "stem": "VM のディスクイメージとは何ですか。",
+        "explanation": "ハイパーバイザーはホスト上のファイルをディスクイメージとして使い、ゲスト OS にディスクドライブ全体として提示します。",
+        "skillLabel": "仮想マシン",
+        "options": [
+          "ホスト BIOS に予約したパーティション",
+          "ハイパーバイザーのメモリのスナップショット",
+          "ゲストからディスクに見えるホスト上のファイル",
+          "テープだけに保管するバックアップ"
+        ]
+      },
+      "ENCOR-T2-015": {
+        "stem": "SW1 のトランクに $\\texttt{switchport trunk allowed vlan}$ コマンドの設定がありません。通せる VLAN はどれですか。",
+        "explanation": "既定では 1～4094 の全 VLAN ID が許可されます。add、remove、except や個別の一覧で許可範囲を調整します。",
+        "skillLabel": "802.1Q トランキング",
+        "options": [
+          "1～1005",
+          "1～4094",
+          "VLAN 1 のみ",
+          "一覧指定まですべて不可"
+        ]
+      },
+      "ENCOR-T2-016": {
+        "stem": "Flexible NetFlow エクスポーターに $\\texttt{export-protocol}$ コマンドがありません。使用する形式はどれですか。",
+        "explanation": "Cisco の資料では未指定時の既定値はバージョン 9 です。IPFIX は明示的に選択します。",
+        "skillLabel": "Flexible NetFlow",
+        "options": [
+          "sFlow version 5",
+          "NetFlow version 9",
+          "IPFIX",
+          "NetFlow version 5"
+        ]
+      },
+      "ENCOR-T2-017": {
+        "stem": "ノンストップフォワーディング（NSF）をステートフルスイッチオーバー（SSO）と併用する理由は何ですか。",
+        "explanation": "SSO が待機側を同期し、切り替え後にルーティングプロトコルが復旧する間も NSF が既存転送表で転送を続けます。Cisco は SSO を NSF の前提とし、スーパーバイザー間の負荷分散は非対応です。",
+        "skillLabel": "ノンストップフォワーディング",
+        "options": [
+          "スタンバイ側が独自の設定で起動する",
+          "両スーパーバイザーが同時に転送する",
+          "ネイバーが再起動までルーターを除外する",
+          "経路再収束中も転送を続けられる"
+        ]
+      },
+      "ENCOR-T2-018": {
+        "stem": "Python スクリプトに json モジュールを読み込む文はどれですか。",
+        "explanation": "Python では import でモジュールを読み込みます。include、using、require は他の言語のものです。",
+        "skillLabel": "Python の構成要素",
+        "options": [
+          "$\\texttt{require json}$",
+          "$\\texttt{import json}$",
+          "$\\texttt{include json}$",
+          "$\\texttt{using json}$"
+        ]
+      },
+      "ENCOR-T2-019": {
+        "stem": "RADIUS 認証要求の UDP 宛先ポートは何番ですか。数字だけを入力してください。",
+        "explanation": "RFC 2865 は RADIUS 認証に UDP 1812 を指定しています。TACACS+ は TCP 49 を使います。",
+        "skillLabel": "RADIUS"
+      },
+      "ENCOR-T2-020": {
+        "stem": "PTP トランスペアレントクロックは通過する時刻メッセージに何をしますか。",
+        "explanation": "トランスペアレントクロックは自身の遅延を反映してイベントメッセージの時間間隔フィールドを調整します。バウンダリークロックのようにスレーブやマスターとしては動作しません。",
+        "skillLabel": "PTP",
+        "options": [
+          "セッションを終えスレーブとして同期する",
+          "下流ポートのグランドマスターになる",
+          "自身の遅延分だけ時刻フィールドを補正する",
+          "ドメインが一致しなければ破棄する"
+        ]
+      },
+      "ENCOR-T2-021": {
+        "stem": "LAN で EIGRP は既定で 5 秒ごとに Hello を送ります。既定のホールド時間は何秒ですか。数字だけを入力してください。",
+        "explanation": "既定のホールド時間は Hello 間隔の 3 倍の 15 秒です。その間に Hello が届かなければネイバーはダウンと判断されます。",
+        "skillLabel": "EIGRP タイマー"
+      },
+      "ENCOR-T2-022": {
+        "stem": "RADIUS Access-Request のうち共有秘密情報で隠される部分はどれですか。",
+        "explanation": "RADIUS は共有秘密情報と MD5 に基づく処理で User-Password 属性だけを隠し、残りは平文で送ります。TACACS+ は本体全体を難読化します。",
+        "skillLabel": "RADIUS",
+        "options": [
+          "パケット本体全体",
+          "User-Password 属性",
+          "パケットヘッダーとコード",
+          "NAS-IP-Address 属性"
+        ]
+      },
+      "ENCOR-T2-023": {
+        "stem": "Catalyst SD-WAN で機器設定を保管し、オンラインになった機器へ配布する GUI はどれですか。",
+        "explanation": "SD-WAN Manager（旧 vManage）はダッシュボード、設定テンプレート、証明書を備えた集中管理システムです。Controller は OMP 経路とポリシーを扱います。",
+        "skillLabel": "SD-WAN の構成要素",
+        "options": [
+          "SD-WAN Controller",
+          "SD-WAN Validator",
+          "WAN エッジルーター",
+          "SD-WAN Manager"
+        ]
+      },
+      "ENCOR-T2-024": {
+        "stem": "JSON の値 null に対して json.loads が返す Python オブジェクトはどれですか。",
+        "explanation": "デコーダーは null を None、true を True、false を False に変換します。文字列 \"null\" は引用符で囲んだ JSON 文字列からだけ得られます。",
+        "skillLabel": "JSON",
+        "options": [
+          "False",
+          "\"null\"",
+          "0",
+          "None"
+        ]
+      },
+      "ENCOR-T2-025": {
+        "stem": "VRF CUST-B 内で 10.8.8.1 への到達性を調べるコマンドはどれですか。",
+        "explanation": "通常の ping はグローバル経路表を使います。$\\texttt{ping vrf}$ に VRF 名を指定するとその VRF の経路表でプローブを送ります。",
+        "skillLabel": "VRF の確認",
+        "options": [
+          "$\\texttt{ping CUST-B 10.8.8.1}$",
+          "$\\texttt{ping vrf CUST-B 10.8.8.1}$",
+          "$\\texttt{traceroute 10.8.8.1 global}$",
+          "$\\texttt{ping 10.8.8.1 vrf}$"
+        ]
+      },
+      "ENCOR-T2-026": {
+        "stem": "リージョン名、リビジョン、VLAN の対応を設定する MST 設定モードに入るグローバルコマンドはどれですか。",
+        "explanation": "$\\texttt{spanning-tree mst configuration}$ で $\\texttt{name}$、$\\texttt{revision}$、$\\texttt{instance}$ を設定するモードに入ります。$\\texttt{spanning-tree mode mst}$ は MST を有効にするだけです。",
+        "skillLabel": "MST の設定",
+        "options": [
+          "$\\texttt{spanning-tree mst 1 priority 4096}$",
+          "$\\texttt{spanning-tree mst configuration}$",
+          "$\\texttt{spanning-tree region}$",
+          "$\\texttt{spanning-tree mode mst}$"
+        ]
+      },
+      "ENCOR-T2-027": {
+        "stem": "SPAN セッションが有効な間、宛先ポートはどう動作しますか。",
+        "explanation": "SPAN 宛先は監視専用です。セッション中は通常通信を受信せず、STP、VTP、CDP、DTP、PAgP などレイヤー 2 プロトコルにも参加しません。",
+        "skillLabel": "SPAN",
+        "options": [
+          "従来どおり通常通信を転送する",
+          "解析装置のポートに BPDU を送る",
+          "送信元ポートの VLAN に参加する",
+          "STP、CDP、DTP に参加しない"
+        ]
+      },
+      "ENCOR-T2-028": {
+        "stem": "RADIUS サーバーが Access-Request に Access-Challenge を返しました。何を求めていますか。",
+        "explanation": "Access-Challenge は Access-Accept か Access-Reject を決定する前に、トークンコードなど追加の入力を利用者に求めます。",
+        "skillLabel": "RADIUS",
+        "options": [
+          "ワンタイムコードなどの追加情報",
+          "NAS が新しい共有秘密情報で再試行すること",
+          "セッションのアカウンティング記録",
+          "利用者を機器からログアウトさせること"
+        ]
+      },
+      "ENCOR-T2-029": {
+        "stem": "OSPF ASBR で他プロトコルから再配布する経路を集約するコマンドはどれですか。",
+        "explanation": "$\\texttt{summary-address}$ は再配布した外部経路を集約して 1 経路だけ広告します。$\\texttt{area range}$ は ABR のエリア内経路だけが対象です。",
+        "skillLabel": "OSPF の経路集約",
+        "options": [
+          "$\\texttt{default-information originate always}$",
+          "$\\texttt{area 0 nssa default-information-originate}$",
+          "$\\texttt{area 0 range 172.16.0.0 255.255.0.0}$",
+          "$\\texttt{summary-address 172.16.0.0 255.255.0.0}$"
+        ]
+      },
+      "ENCOR-T2-030": {
+        "stem": "Catalyst SD-WAN の Overlay Management Protocol に動作が最も近いルーティングプロトコルはどれですか。",
+        "explanation": "Cisco は OMP を BGP に似たルーティングプロトコルと説明しています。エッジとコントローラー間の制御接続で経路、ネクストホップ、鍵、ポリシーを運びます。",
+        "skillLabel": "OMP",
+        "options": [
+          "BGP",
+          "RIP",
+          "OSPF",
+          "EIGRP"
+        ]
+      },
+      "ENCOR-T2-031": {
+        "stem": "Python の $\\texttt{json.dumps(True)}$ の戻り値はどれですか。",
+        "explanation": "エンコーダーは Python の True を JSON の規定に従って小文字のリテラル true に変換します。真偽値を 1 には変換しません。",
+        "skillLabel": "JSON",
+        "options": [
+          "$\\texttt{1}$",
+          "$\\texttt{\"True\"}$",
+          "$\\texttt{True}$",
+          "$\\texttt{true}$"
+        ]
+      },
+      "ENCOR-T2-032": {
+        "stem": "Cisco の NAT 用語で内部グローバルアドレスとは何ですか。",
+        "explanation": "内部ローカルは内部ホスト自身の通常はプライベートなアドレスで、内部グローバルは外部に対してそのホストを表す正規のアドレスです。",
+        "skillLabel": "NAT 用語",
+        "options": [
+          "内部ホストを表す公開アドレス",
+          "内部ホストに付与されたプライベートアドレス",
+          "外部ホストの所有者が割り当てたアドレス",
+          "内部から見た外部ホストのアドレス"
+        ]
+      },
+      "ENCOR-T2-033": {
+        "stem": "標準 ACL では照合できず拡張 IPv4 ACL では照合できる項目はどれですか。",
+        "explanation": "拡張 ACL は送信元に加えて宛先アドレス、プロトコル、ポート番号を照合します。標準 ACL は送信元アドレスだけです。",
+        "skillLabel": "ACL の種類",
+        "options": [
+          "送信元アドレスとマスクだけ",
+          "DSCP マーキングとパケット長だけ",
+          "宛先、プロトコル、ポート番号",
+          "送信元 MAC アドレスと VLAN ID"
+        ]
+      },
+      "ENCOR-T2-034": {
+        "stem": "GRE トンネルインターフェイスで IP アドレス以外に必要なコマンドを 2 つ選んでください。",
+        "explanation": "GRE トンネルには送信元と宛先が必要です。GRE over IP が既定モードでトンネルキーは任意です。暗号マップや IPsec トンネルモードは暗号化用です。",
+        "skillLabel": "GRE トンネル",
+        "options": [
+          "$\\texttt{tunnel key}$",
+          "$\\texttt{tunnel source}$",
+          "$\\texttt{crypto map}$",
+          "$\\texttt{tunnel mode ipsec ipv4}$",
+          "$\\texttt{tunnel destination}$"
+        ]
+      },
+      "ENCOR-T2-035": {
+        "stem": "2 台のスイッチが同じ MST リージョンに属するため一致すべき設定を 3 つ選んでください。",
+        "explanation": "MST リージョンを定義する名前、リビジョン、VLAN とインスタンスの対応は全スイッチで一致が必要です。優先度とルートの識別情報は異なっても構いません。",
+        "skillLabel": "MST リージョン",
+        "options": [
+          "リージョン名",
+          "ルートブリッジのアドレス",
+          "VLAN とインスタンスの対応",
+          "ブリッジ優先度",
+          "リビジョン番号"
+        ]
+      },
+      "ENCOR-T2-036": {
+        "stem": "複製フレームが RSPAN 宛先ポートから出るとき元の VLAN ID はどうなっていますか。",
+        "explanation": "転送中に元の VLAN ID が RSPAN VLAN ID で上書きされるため、宛先ポートでは元の VLAN 情報が失われタグなしで送出されます。",
+        "skillLabel": "RSPAN",
+        "options": [
+          "新しいタグの下に重ねて保持される",
+          "ERSPAN ヘッダーに移される",
+          "ネイティブ VLAN に書き換えられる",
+          "失われ、タグなしで送出される"
+        ]
+      },
+      "ENCOR-T2-037": {
+        "stem": "Catalyst SD-WAN のエッジルーターとコントローラー間の制御接続はどう保護されますか。",
+        "explanation": "制御接続は DTLS または TLS トンネル内で動き、最近のリリースは TLS 1.3 にも対応します。エッジ間のデータプレーンはコントローラー経由で配布する鍵を使う IPsec トンネルです。",
+        "skillLabel": "SD-WAN 制御接続",
+        "options": [
+          "暗号化なしの GRE",
+          "手動鍵の IPsec",
+          "ポート 22 の SSH セッション",
+          "DTLS または TLS トンネル"
+        ]
+      },
+      "ENCOR-T2-038": {
+        "stem": "YANG で DNS サーバーアドレスの一覧など同じ単純型の値の集合を保持するノードはどれですか。",
+        "explanation": "leaf-list は leaf に似ていますが一意に識別できる値の集合を持ちます。grouping は uses で取り込む再利用可能なノード集合です。",
+        "skillLabel": "YANG",
+        "options": [
+          "grouping",
+          "leaf",
+          "container",
+          "leaf-list"
+        ]
+      },
+      "ENCOR-T2-039": {
+        "stem": "ABR でエリア 2 を完全スタブエリアにするコマンドはどれですか。",
+        "explanation": "ABR で $\\texttt{no-summary}$ を指定するとタイプ 5 に加えタイプ 3 集約 LSA も止め、デフォルト経路だけを残します。エリア内の他のルーターは $\\texttt{area 2 stub}$ だけで十分です。",
+        "skillLabel": "OSPF エリアの種類",
+        "options": [
+          "$\\texttt{area 2 range 0.0.0.0 0.0.0.0}$",
+          "$\\texttt{area 2 stub}$",
+          "$\\texttt{area 2 nssa}$",
+          "$\\texttt{area 2 stub no-summary}$"
+        ]
+      },
+      "ENCOR-T2-040": {
+        "stem": "172.16.8.0～172.16.15.255 の範囲の全ホストだけに一致する ACL の送信元指定はどれですか。",
+        "explanation": "172.16.8.0～172.16.15.255 は /21 でワイルドカードは 0.0.7.255 です。0.0.15.255 では 172.16.0.0～172.16.7.255 も含まれます。サブネットマスクはワイルドカードとは異なります。",
+        "skillLabel": "ACL ワイルドカード",
+        "options": [
+          "$\\texttt{172.16.8.0 0.0.8.255}$",
+          "$\\texttt{172.16.8.0 0.0.7.255}$",
+          "$\\texttt{172.16.8.0 255.255.248.0}$",
+          "$\\texttt{172.16.8.0 0.0.15.255}$"
+        ]
+      },
+      "ENCOR-T2-041": {
+        "stem": "Gi0/0 に入る通信を ACL 120 でフィルタリングするコマンドはどれですか。",
+        "explanation": "$\\texttt{ip access-group}$ に $\\texttt{in}$ を指定してインターフェイスの受信通信に ACL を適用します。$\\texttt{access-class}$ は回線上の vty セッションを制限します。",
+        "skillLabel": "ACL の適用",
+        "options": [
+          "$\\texttt{ip access-group 120 out}$",
+          "$\\texttt{ip access-list 120 in}$",
+          "$\\texttt{ip access-group 120 in}$",
+          "$\\texttt{access-class 120 in}$"
+        ]
+      },
+      "ENCOR-T2-042": {
+        "stem": "エッジルーターが TLOC ごとに IPsec 共通鍵を広告します。他のエッジに鍵を再広告するのはどれですか。",
+        "explanation": "鍵は OMP で Controller に送られ他のエッジに再広告されるため、データプレーンの IPsec トンネルの手動設定は不要です。Manager は設定を扱い、OMP 内の鍵は扱いません。",
+        "skillLabel": "SD-WAN の構成要素",
+        "options": [
+          "SD-WAN Manager",
+          "SD-WAN Controller",
+          "各エッジの BFD ピア",
+          "SD-WAN Validator"
+        ]
+      },
+      "ENCOR-T2-043": {
+        "stem": "YANG で既存モデルの指定箇所に新しいノードを追加する文はどれですか。",
+        "explanation": "augment で既存スキーマの位置にノードを加え、ベンダーはこの方法で標準モデルを拡張します。typedef は派生型、grouping は再利用できるノード集合を定義します。",
+        "skillLabel": "YANG",
+        "options": [
+          "typedef",
+          "grouping",
+          "import",
+          "augment"
+        ]
+      },
+      "ENCOR-T2-044": {
+        "stem": "VRRP マスターが優先度 0 の広告を送りました。何を意味しますか。",
+        "explanation": "優先度 0 は現マスターが参加を停止したとバックアップに知らせます。バックアップはマスターダウンタイマーを待たずに引き継げます。",
+        "skillLabel": "VRRP",
+        "options": [
+          "新しい選出タイマーを要求している",
+          "仮想 IP アドレスを所有している",
+          "既定の優先度を使っている",
+          "VRRP グループから離脱する"
+        ]
+      },
+      "ENCOR-T2-045": {
+        "stem": "インターネット経由で 2 拠点をつなぐ際に GRE 単独でなく GRE over IPsec を使う理由は何ですか。",
+        "explanation": "GRE は任意のネットワーク層プロトコルをカプセル化しますが機密性を提供しません。IPsec ESP が暗号化と完全性保護を加え、複数プロトコル対応と保護を両立できます。",
+        "skillLabel": "GRE と IPsec",
+        "options": [
+          "GRE は IPv4 ユニキャストを運べない",
+          "GRE 自体に暗号化機能がない",
+          "IPsec がないと GRE のオーバーヘッドが大きすぎる",
+          "GRE は対向側に届くために IPsec を必要とする"
+        ]
+      },
+      "ENCOR-T2-046": {
+        "stem": "RSTP で、通常はブロックされていて、ルートポートの障害時にルートブリッジへの経路を引き継げるポートの役割はどれですか。",
+        "explanation": "代替ポートは別のブリッジ経由でルートに通じます。バックアップポートは自スイッチの他ポートから既に届くセグメントへの冗長接続を提供します。",
+        "skillLabel": "RSTP ポートの役割",
+        "options": [
+          "指定（Designated）",
+          "代替（Alternate）",
+          "エッジ（Edge）",
+          "バックアップ（Backup）"
+        ]
+      },
+      "ENCOR-T2-047": {
+        "stem": "R1 に ERSPAN 送信元、R2 に宛先セッションを設定しましたが通信が届きません。両方で一致すべき値はどれですか。",
+        "explanation": "フローを識別する ERSPAN ID と GRE 宛先アドレスは両端で一致が必要です。セッション番号はローカルなので異なっても構いません。",
+        "skillLabel": "ERSPAN",
+        "options": [
+          "送信元インターフェイス",
+          "セッション番号",
+          "宛先 VLAN",
+          "ERSPAN ID"
+        ]
+      },
+      "ENCOR-T2-048": {
+        "stem": "あるエリアのネットワークを別エリアに伝えるタイプ 3 集約 LSA を生成するのはどれですか。",
+        "explanation": "ABR はエリア 0 と他エリアをつなぎ、タイプ 3 集約 LSA で各エリアのネットワークを他に伝えます。ASBR はタイプ 5 または 7 の外部 LSA を生成します。",
+        "skillLabel": "OSPF の LSA",
+        "options": [
+          "指定ルーター",
+          "エリア境界ルーター",
+          "バックアップ指定ルーター",
+          "AS 境界ルーター"
+        ]
+      },
+      "ENCOR-T2-049": {
+        "stem": "Catalyst 9000 スイッチでシステム CoPP ポリシーの適用方向はどれですか。",
+        "explanation": "Cisco の資料では system-cpp-policy は制御プレーンインターフェイスの入力方向のみです。16.8.1a 以降はここでのユーザー定義クラスマップは非対応です。",
+        "skillLabel": "CoPP",
+        "options": [
+          "制御プレーンへの入力のみ",
+          "制御プレーンからの出力のみ",
+          "全物理インターフェイスの入力",
+          "制御プレーンの両方向"
+        ]
+      },
+      "ENCOR-T2-050": {
+        "stem": "SD-Access で従来のキャンパスのアクセス層スイッチに相当するのはどれですか。",
+        "explanation": "ファブリックエッジノードは端末を接続し通信をカプセル化してファブリックに送り、従来のアクセススイッチに相当する役割を担います。",
+        "skillLabel": "SD-Access の役割",
+        "options": [
+          "制御プレーンノード",
+          "中間ノード",
+          "ボーダーノード",
+          "エッジノード"
+        ]
+      },
+      "ENCOR-T2-051": {
+        "stem": "NETCONF や RESTCONF で YANG モデルを使う理由は何ですか。",
+        "explanation": "YANG は設定、状態、RPC、通知の構造、型、制約を記述しクライアントと機器のデータ解釈を一致させます。転送と保存は別の機能です。",
+        "skillLabel": "データモデル",
+        "options": [
+          "通信の保護で TLS に代わるから",
+          "変更を保守時間帯に予定するから",
+          "データ構造と型を定義するから",
+          "機器の稼働中設定を保存するから"
+        ]
+      },
+      "ENCOR-T2-052": {
+        "stem": "Catalyst Center API トークンは発行後どのくらい有効ですか。",
+        "explanation": "認証 API が返すトークンは 1 時間有効です。その後はスクリプトで新しいものを要求します。",
+        "skillLabel": "REST API のセキュリティ",
+        "options": [
+          "24 時間",
+          "1 時間",
+          "ログアウトまで",
+          "30 分"
+        ]
+      },
+      "ENCOR-T2-053": {
+        "stem": "NSSA に 2 台の ABR がいます。通常どちらがタイプ 7 LSA をタイプ 5 に変換しますか。",
+        "explanation": "RFC 3101 では別のルーターに常時変換を設定しない限り、ルーター ID が最大の境界ルーター 1 台を変換担当に選びます。",
+        "skillLabel": "OSPF の NSSA",
+        "options": [
+          "DR を兼ねる ABR",
+          "ルーター ID が最大の ABR",
+          "ルーター ID が最小の ABR",
+          "冗長化のため両 ABR"
+        ]
+      },
+      "ENCOR-T2-054": {
+        "stem": "IPsec ピア間に NAT を検出すると IKEv2 メッセージはどの UDP ポートに移りますか。",
+        "explanation": "通常の IKE は UDP 500 を使い、NAT トラバーサルで UDP 4500 に移して NAT を通過させます。50 は ESP のプロトコル番号で UDP ポートではありません。",
+        "skillLabel": "IKEv2",
+        "options": [
+          "50",
+          "500",
+          "1701",
+          "4500"
+        ]
+      },
+      "ENCOR-T2-055": {
+        "stem": "ポイントツーポイントリンクで RSTP はタイマーを待たずどう指定ポートを速やかに転送状態にしますか。",
+        "explanation": "指定ポートが提案を送り、隣接側は非エッジの指定ポートをブロックして同期し合意を返すため、すぐ転送できます。迅速な移行はエッジとポイントツーポイントリンクに限られます。",
+        "skillLabel": "RSTP の収束",
+        "options": [
+          "提案と合意のハンドシェイク",
+          "Hello タイマーを 1 秒に短縮",
+          "転送遅延タイマーの短縮",
+          "ルートへのトポロジー変更 BPDU"
+        ]
+      },
+      "ENCOR-T2-056": {
+        "stem": "IP SLA ベースのトラックオブジェクト 1 がダウンすると削除される静的経路はどれですか。",
+        "explanation": "$\\texttt{track 1}$ で IP SLA プローブの到達性を監視するトラックオブジェクトに経路を結び付けます。permanent の経路はインターフェイスが停止しても残ります。",
+        "skillLabel": "IP SLA トラッキング",
+        "options": [
+          "$\\texttt{ip route 0.0.0.0 0.0.0.0 Null0 track}$",
+          "$\\texttt{ip route 0.0.0.0 0.0.0.0 203.0.113.1 permanent}$",
+          "$\\texttt{ip route 0.0.0.0 0.0.0.0 203.0.113.1 250}$",
+          "$\\texttt{ip route 0.0.0.0 0.0.0.0 203.0.113.1 track 1}$"
+        ]
+      },
+      "ENCOR-T2-057": {
+        "stem": "送信元がグループに送信を開始しました。最初のホップの指定ルーターはどう RP に通信を届けますか。",
+        "explanation": "最初の DR は送信元のパケットを Register にカプセル化し RP にユニキャストします。RP はカプセル化されたコピーが不要になると Register-Stop を返します。",
+        "skillLabel": "PIM スパースモード",
+        "options": [
+          "PIM が有効な全インターフェイスにフラッディングする",
+          "ユニキャストの Register メッセージにカプセル化する",
+          "RP が Assert で取得するのを待つ",
+          "ランデブーポイントへ (*,G) Join を送る"
+        ]
+      },
+      "ENCOR-T2-058": {
+        "stem": "SD-Access の中間ノードに必要な機能はどれですか。",
+        "explanation": "中間ノードはファブリックの役割を持つ機器間で IP 通信の経路制御と転送だけを行うため LISP や VXLAN の対応は不要です。",
+        "skillLabel": "SD-Access の役割",
+        "options": [
+          "LISP による端末登録",
+          "エッジへの VXLAN カプセル化",
+          "グループ別 SGT 強制適用",
+          "アンダーレイの通常の IP ルーティング"
+        ]
+      },
+      "ENCOR-T2-059": {
+        "stem": "RESTCONF PATCH が成功しサーバーが応答本文を返します。ステータスコードはどれですか。",
+        "explanation": "RFC 8040 では成功した PATCH は本文ありなら 200 OK、なしなら 204 No Content です。201 Created は新規資源を作る PUT や POST 用です。",
+        "skillLabel": "REST 応答コード",
+        "options": [
+          "200 OK",
+          "202 Accepted",
+          "204 No Content",
+          "201 Created"
+        ]
+      },
+      "ENCOR-T2-060": {
+        "stem": "REST API の認証情報とトークンを HTTPS だけで送るべき理由は何ですか。",
+        "explanation": "Basic 認証は Base64 符号化のみでトークンは所持者が利用できる秘密情報です。平文 HTTP ではどちらも傍受され得ます。TLS は転送中に暗号化します。",
+        "skillLabel": "REST API のセキュリティ",
+        "options": [
+          "HTTP は要求ヘッダーを運べない",
+          "平文 HTTP では傍受され得る",
+          "HTTPS ならトークンが一切不要になる",
+          "HTTPS は API に JSON で応答させる"
+        ]
+      },
+      "ENCOR-T2-061": {
+        "stem": "BGP スピーカーが待ち受ける TCP ポートは何番ですか。数字だけを入力してください。",
+        "explanation": "RFC 4271 によると BGP は TCP 上で動作しポート 179 で待ち受けます。再送と順序制御は TCP に依存します。",
+        "skillLabel": "BGP トランスポート"
+      },
+      "ENCOR-T2-062": {
+        "stem": "Cisco Secure Firewall が侵入防止に使う検査エンジンはどれですか。",
+        "explanation": "Cisco Secure Firewall は URL フィルタリングやマルウェア防御とともに IPS エンジンとして Snort（現行版では Snort 3）を使います。",
+        "skillLabel": "次世代ファイアウォール",
+        "options": [
+          "ModSecurity",
+          "Zeek",
+          "Suricata",
+          "Snort"
+        ]
+      },
+      "ENCOR-T2-063": {
+        "stem": "SD-Access のエニーキャストゲートウェイが移動する端末にも機能する理由は何ですか。",
+        "explanation": "そのサブネットを提供する全エッジが同じゲートウェイ IP と MAC を提示するので、端末はデフォルトゲートウェイを変更・再学習せずにエッジ間を移動できます。",
+        "skillLabel": "SD-Access ゲートウェイ",
+        "options": [
+          "1 台のエッジがファブリック全体の ARP に応答する",
+          "対象サブネットの各エッジで IP と MAC が同一",
+          "ボーダーがサブネット間の全通信をルーティングする",
+          "各エッジが独自のゲートウェイ IP と MAC を使う"
+        ]
+      },
+      "ENCOR-T2-064": {
+        "stem": "POST のみを受け付ける RESTCONF 操作リソースに GET を送信しました。戻るステータスコードはどれですか。",
+        "explanation": "RFC 8040 では操作リソースへの GET は error-tag が operation-not-supported の 405 Method Not Allowed になります。",
+        "skillLabel": "REST 応答コード",
+        "options": [
+          "415 Unsupported Media Type",
+          "400 Bad Request",
+          "404 Not Found",
+          "405 Method Not Allowed"
+        ]
+      },
+      "ENCOR-T2-065": {
+        "stem": "ITR から Map-Request を受け適切な ETR に向け転送する LISP 構成要素はどれですか。",
+        "explanation": "ITR はカプセル化した Map-Request を設定済みのマップリゾルバーに送り、リゾルバーはマッピングシステムで ETR に向け転送します。マップサーバーは ETR の登録先です。",
+        "skillLabel": "LISP マッピングシステム",
+        "options": [
+          "プロキシ ITR",
+          "マップリゾルバー",
+          "出口トンネルルーター",
+          "マップサーバー"
+        ]
+      },
+      "ENCOR-T2-066": {
+        "stem": "RSTP は既定でポートがポイントツーポイントリンクかどうかを何で判断しますか。",
+        "explanation": "手動でリンクタイプを設定しない限り、全二重はポイントツーポイント、半二重は共有として扱います。",
+        "skillLabel": "RSTP リンクの種類",
+        "options": [
+          "STP 優先度",
+          "デュプレックス設定",
+          "ポート速度",
+          "ネイティブ VLAN"
+        ]
+      },
+      "ENCOR-T2-067": {
+        "stem": "IP SLA の ICMP エコープローブで遠隔サーバーの応答時間を測ります。サーバーで何を動かす必要がありますか。",
+        "explanation": "ICMP エコーでは宛先に IP SLA レスポンダーは不要で ping に応答する機器なら測定できます。他の一部の操作ではレスポンダーが必要です。",
+        "skillLabel": "IP SLA",
+        "options": [
+          "プローブ用の IP SLA レスポンダー",
+          "通常の ICMP エコー応答以外は不要",
+          "ルーターと同期した NTP クライアント",
+          "読み取り権限付き SNMP エージェント"
+        ]
+      },
+      "ENCOR-T2-068": {
+        "stem": "ウェブサイトは許可し、サイト内の特定アプリだけを遮断するファイアウォール機能はどれですか。",
+        "explanation": "ポートに依存せずアプリを識別でき、同一サイト内の 2 アプリに別々のポリシーを適用できます。ポートベース ACL では TCP 443 としか分かりません。",
+        "skillLabel": "脅威防御",
+        "options": [
+          "静的ネットワークアドレス変換",
+          "ステートフルパケット検査のみ",
+          "ポートベース ACL",
+          "アプリケーションの可視化と制御"
+        ]
+      },
+      "ENCOR-T2-069": {
+        "stem": "双方向 PIM は PIM スパースモードとどう違いますか。",
+        "explanation": "BIDIR-PIM は共有ツリーのみを維持し Register カプセル化も送信元状態も不要です。各リンクで RP ごとに指定フォワーダーを選びます。送信元が多いグループ向けです。",
+        "skillLabel": "BIDIR-PIM",
+        "options": [
+          "ネイバー間で PIM Hello を使わない",
+          "Register メッセージも (S,G) 状態もない",
+          "共有ツリーはなく送信元別ツリーだけを使う",
+          "ネットワークに RP がない"
+        ]
+      },
+      "ENCOR-T2-070": {
+        "stem": "SD-Access のデータプレーンはパケットの所属グループをどうファブリック内で伝えますか。",
+        "explanation": "ファブリックは VXLAN を使い、ヘッダーのメタデータとして SGT を運ぶのでポリシーがパケットに追従します。LISP は端末位置を調べる制御プレーンです。",
+        "skillLabel": "SD-Access データプレーン",
+        "options": [
+          "ISE が設定する DSCP ビット",
+          "LISP マップキャッシュ項目",
+          "各アップリンクの VLAN タグ",
+          "VXLAN ヘッダー内の SGT"
+        ]
+      },
+      "ENCOR-T2-071": {
+        "stem": "SD-WAN Manager にログイン済みのスクリプトで GET は成功しますが POST は毎回失敗します。最も考えられる不足はどれですか。",
+        "explanation": "GET は JSESSIONID Cookie だけで済みますが、POST には /dataservice/client/token で得る X-XSRF-TOKEN も必要です。X-Auth-Token は Catalyst Center のヘッダーです。",
+        "skillLabel": "SD-WAN Manager API",
+        "options": [
+          "X-XSRF-TOKEN ヘッダー",
+          "YANG データのメディアタイプ",
+          "2 つ目の JSESSIONID",
+          "X-Auth-Token ヘッダー"
+        ]
+      },
+      "ENCOR-T2-072": {
+        "stem": "AS 65001 の R1 が AS 65002 の 203.0.113.2 とピアを張ります。$\\texttt{router bgp 65001}$ 配下でピアを定義するコマンドはどれですか。",
+        "explanation": "neighbor 文にはピアのアドレスと AS を指定します。相手の AS が自 AS と異なれば eBGP、同じなら iBGP です。",
+        "skillLabel": "eBGP の設定",
+        "options": [
+          "$\\texttt{peer 203.0.113.2 as 65002}$",
+          "$\\texttt{neighbor 203.0.113.2 remote-as 65001}$",
+          "$\\texttt{network 203.0.113.2 remote-as 65002}$",
+          "$\\texttt{neighbor 203.0.113.2 remote-as 65002}$"
+        ]
+      },
+      "ENCOR-T2-073": {
+        "stem": "経路上のスイッチがフレームで SGT を運べません。タグ情報を強制適用地点に届ける方法はどれですか。",
+        "explanation": "SXP はハードウェアでタグ付けできない機器にも任意の IP 網経由で IP と SGT の対応を送る制御プレーンプロトコルです。インライン方式はフレーム内に SGT を埋め込むためハードウェア対応が必要です。",
+        "skillLabel": "TrustSec",
+        "options": [
+          "MACsec Key Agreement (MKA)",
+          "802.1Q ネイティブ VLAN",
+          "全リンクのインラインタグ付け",
+          "SGT Exchange Protocol (SXP)"
+        ]
+      },
+      "ENCOR-T2-074": {
+        "stem": "ITR がある宛先について否定の Map-Reply を受けました。何を意味しますか。",
+        "explanation": "否定の Map-Reply はロケーター集合が空でアドレスが未登録であることを示します。ITR はカプセル化せず通常の方法で転送できます。",
+        "skillLabel": "LISP マッピングシステム",
+        "options": [
+          "宛先 ETR が停止した",
+          "宛先が登録済み EID ではない",
+          "ITR のマップキャッシュが満杯",
+          "マップサーバーが認証に失敗した"
+        ]
+      },
+      "ENCOR-T2-075": {
+        "stem": "BPDU ガードによりポートが err-disabled になり自動復旧設定がありません。不正スイッチを取り外した後どう復帰させますか。",
+        "explanation": "自動復旧がないと shutdown と no shutdown でポートを再起動するまで停止したままです。検出プロトコルのクリアでは移行チェックが再開するだけです。",
+        "skillLabel": "BPDU ガード",
+        "options": [
+          "$\\texttt{shutdown}$ の後に $\\texttt{no shutdown}$",
+          "$\\texttt{clear spanning-tree detected-protocols}$",
+          "ポートで $\\texttt{no spanning-tree guard root}$",
+          "ポートで $\\texttt{spanning-tree portfast}$"
+        ]
+      },
+      "ENCOR-T2-076": {
+        "stem": "変更を準備してまとめて機器にコミットできる NETCONF データストアはどれですか。",
+        "explanation": "candidate 機能で提供される candidate データストアはコミットまで変更を保持します。running は常に存在し直接変更されます。",
+        "skillLabel": "NETCONF データストア",
+        "options": [
+          "Startup",
+          "Running",
+          "Operational",
+          "Candidate"
+        ]
+      },
+      "ENCOR-T2-077": {
+        "stem": "Catalyst Center の LAN Automation が SD-Access アンダーレイに導入するルーティングプロトコルはどれですか。",
+        "explanation": "LAN Automation は IS-IS を主要プロトコルとするレイヤー 3 のアンダーレイを構築します。手動構築なら OSPF や EIGRP も使えます。",
+        "skillLabel": "SD-Access アンダーレイ",
+        "options": [
+          "BGP",
+          "EIGRP",
+          "OSPF",
+          "IS-IS"
+        ]
+      },
+      "ENCOR-T2-078": {
+        "stem": "EEM アプレットが $\\texttt{event none}$ を使います。どう起動しますか。",
+        "explanation": "event none は $\\texttt{event manager run}$ による手動起動時だけ実行するポリシーを登録します。",
+        "skillLabel": "EEM アプレット",
+        "options": [
+          "機器の起動完了時",
+          "任意の syslog 記録時",
+          "機器が設定した cron タイマーで",
+          "$\\texttt{event manager run}$ で手動起動"
+        ]
+      },
+      "ENCOR-T2-079": {
+        "stem": "TrustSec は IP アドレスや VLAN の代わりに何でグループが送信できる通信を決めますか。",
+        "explanation": "TrustSec は利用者と機器にセキュリティグループタグを付与しグループ間でポリシーを定義するため、ポリシーは IP アドレスではなく利用者に追従します。",
+        "skillLabel": "TrustSec",
+        "options": [
+          "DSCP マーキング値",
+          "セキュリティグループタグ",
+          "VRF 所属",
+          "MAC アドレス一覧"
+        ]
+      },
+      "ENCOR-T2-080": {
+        "stem": "Cisco ルーターが同じプレフィックスへの経路を選択する際に最初に比較する BGP 属性はどれですか。",
+        "explanation": "weight 最大、ローカル優先度最大、自身で生成、AS パス最短、origin 最小、MED 最小、iBGP より eBGP の順で優先します。",
+        "skillLabel": "BGP 最適パス",
+        "options": [
+          "ローカル優先度",
+          "MED",
+          "Weight",
+          "AS パス長"
+        ]
+      },
+      "ENCOR-T2-081": {
+        "stem": "MSDP は PIM-SM ドメイン間で何をしますか。",
+        "explanation": "MSDP ピアが Source-Active メッセージを交換するので、各ドメインが独自の RP を維持したまま他の送信元を把握できます。",
+        "skillLabel": "MSDP",
+        "options": [
+          "IGMP 参加要求を運ぶ",
+          "全ドメイン共通の RP を 1 台選ぶ",
+          "全ドメインで単一の共有ツリーを作る",
+          "他ドメインの送信元を各 RP に知らせる"
+        ]
+      },
+      "ENCOR-T2-082": {
+        "stem": "MACsec のセッション鍵を提供・管理するプロトコルはどれですか。",
+        "explanation": "802.1X-REV で定義された MKA が MACsec セッション鍵を提供・管理します。IKEv2 は IPsec 用の鍵を交渉します。",
+        "skillLabel": "MACsec",
+        "options": [
+          "IKEv2",
+          "TLS 上の Diffie-Hellman",
+          "SGT Exchange Protocol (SXP)",
+          "MACsec Key Agreement (MKA)"
+        ]
+      },
+      "ENCOR-T2-083": {
+        "stem": "DiffServ サービスクラス指針（RFC 4594）で放送映像に推奨される DSCP はどれですか。",
+        "explanation": "RFC 4594 は放送映像を CS3、リアルタイム対話を CS4、マルチメディアストリーミングを AF3x、マルチメディア会議を AF4x に割り当てます。",
+        "skillLabel": "QoS マーキング",
+        "options": [
+          "CS3",
+          "AF31",
+          "AF41",
+          "CS4"
+        ]
+      },
+      "ENCOR-T2-084": {
+        "stem": "reload が入力されたときに設定を取得する EEM アプレットの各行を正しい順に並べてください。",
+        "explanation": "最初にアプレット名、次にイベントを 1 行、その後にラベル順のアクションを記述します。最初に enable を実行し、後続の CLI 操作を特権モードで行います。",
+        "skillLabel": "EEM アプレット",
+        "options": [
+          "$\\texttt{event manager applet SAVE-RUN}$",
+          "$\\texttt{event cli pattern \"reload\" sync no skip no}$",
+          "$\\texttt{action 01.0 cli command \"enable\"}$",
+          "$\\texttt{action 02.0 cli command \"show running-config\"}$"
+        ]
+      },
+      "ENCOR-T2-085": {
+        "stem": "VXLAN ネットワーク識別子（VNI）の長さは何ビットですか。数字だけを入力してください。",
+        "explanation": "24 ビットの VNI は約 1,600 万セグメントを扱えます。802.1Q の 12 ビットのフィールドで使える VLAN ID は 4,094 個です。",
+        "skillLabel": "VXLAN"
+      },
+      "ENCOR-T2-086": {
+        "stem": "SW1 は PAgP $\\texttt{desirable}$、SW2 は LACP $\\texttt{active}$ を使います。結果はどうなりますか。",
+        "explanation": "PAgP と LACP は別プロトコルです。desirable の相手は PAgP の desirable か auto、active の相手は LACP の active か passive に限られます。",
+        "skillLabel": "EtherChannel のモード",
+        "options": [
+          "静的な on モードのチャネルが形成される",
+          "チャネルは形成されない",
+          "PAgP チャネルが形成される",
+          "LACP チャネルが形成される"
+        ]
+      },
+      "ENCOR-T2-087": {
+        "stem": "NETCONF の edit-config merge のように本文を既存設定リソースにマージする RESTCONF メソッドはどれですか。",
+        "explanation": "通常の PATCH は本文を対象にマージします。PUT は作成または置換、POST は新しい子リソースの作成を行います。",
+        "skillLabel": "RESTCONF メソッド",
+        "options": [
+          "DELETE",
+          "POST",
+          "PUT",
+          "PATCH"
+        ]
+      },
+      "ENCOR-T2-088": {
+        "stem": "既定設定で Cisco ルーターは同一プレフィックスへの 2 経路の MED をいつ比較しますか。",
+        "explanation": "$\\texttt{bgp always-compare-med}$ が未設定なら同じ隣接 AS からの経路だけで MED を比較し、小さい値を優先します。",
+        "skillLabel": "BGP の MED",
+        "options": [
+          "必ず AS パス長の比較前に",
+          "iBGP で学習した場合だけ",
+          "ローカル優先度が異なる場合だけ",
+          "同じ隣接 AS からの経路の場合だけ"
+        ]
+      },
+      "ENCOR-T2-089": {
+        "stem": "MACsec はどこで通信を保護しますか。",
+        "explanation": "MACsec はスイッチとホストやスイッチ同士など対応機器 2 台間のフレームを認証・暗号化します。リンクごとに独立して保護します。",
+        "skillLabel": "MACsec",
+        "options": [
+          "MACsec 機器 2 台間のリンク",
+          "VPN クライアントと集約装置の間のみ",
+          "2 ホストのアプリ間をエンドツーエンドで",
+          "インターネットを通る IP トンネル内"
+        ]
+      },
+      "ENCOR-T2-090": {
+        "stem": "次のポリシーを参照してください。\n$$\\begin{array}{l}\\texttt{policy-map EDGE-IN}\\\\\\texttt{\\ class BULK}\\\\\\texttt{\\ \\ police 8000000 conform-action transmit exceed-action set-dscp-transmit af13}\\end{array}$$\n8 Mbps を超えた BULK 通信はどうなりますか。",
+        "explanation": "exceed の動作で超過パケットを AF13 に再マーキングして送るため、その後の輻輳時には最初に破棄されます。キューに入れるのはシェーピングで、ポリサーは行いません。",
+        "skillLabel": "QoS 設定",
+        "options": [
+          "DSCP AF13 で送信される",
+          "直ちに破棄される",
+          "キューに入り後で送信される",
+          "DSCP を変えずに送信される"
+        ]
+      },
+      "ENCOR-T2-091": {
+        "stem": "既定で Puppet エージェントは何分ごとに実行されプライマリサーバーにカタログを要求しますか。数字だけを入力してください。",
+        "explanation": "既定では各ノードで 30 分ごとに実行を試み、エージェントがファクトを送ってカタログを要求します。runinterval で変更できます。",
+        "skillLabel": "オーケストレーションツール"
+      },
+      "ENCOR-T2-092": {
+        "stem": "IOS XE 機器がハッシュ化された秘密情報を持つローカルアカウントで利用者を確認する設定を 2 つ選んでください。",
+        "explanation": "scrypt（タイプ 9）の secret を持つユーザー名でハッシュを保存し、$\\texttt{login local}$ で回線にローカルユーザーデータベースを使わせます。service password-encryption は弱いタイプ 7 だけを適用します。",
+        "skillLabel": "機器アクセス",
+        "options": [
+          "$\\texttt{enable password}$ にパスワードを指定",
+          "$\\texttt{username ops algorithm-type scrypt secret}$ にパスワードを指定",
+          "vty 回線で $\\texttt{password}$",
+          "vty 回線で $\\texttt{login local}$",
+          "グローバルで $\\texttt{service password-encryption}$"
+        ]
+      },
+      "ENCOR-T2-093": {
+        "stem": "IGMPv3 ホストがメンバーシップレポートを送るアドレスはどれですか。",
+        "explanation": "IGMPv3 レポートは、IGMPv3 ルーターが待ち受ける 224.0.0.22 に送ります。一般クエリは 224.0.0.1 宛て、224.0.0.13 は ALL-PIM-ROUTERS です。",
+        "skillLabel": "IGMP",
+        "options": [
+          "224.0.0.22",
+          "224.0.0.1",
+          "224.0.0.2",
+          "224.0.0.13"
+        ]
+      },
+      "ENCOR-T2-094": {
+        "stem": "RFC 7348 のフラッドアンドラーン VXLAN でブロードキャストと未知ユニキャストを他の VTEP に届ける方法はどれですか。",
+        "explanation": "RFC 7348 では各 VNI を IP マルチキャストグループに対応付け、VTEP が IGMP で参加します。ブロードキャスト、未知ユニキャスト、マルチキャストのフレームはセグメント内の全 VTEP に届きます。",
+        "skillLabel": "VXLAN",
+        "options": [
+          "各ホストへのユニキャスト",
+          "LISP マップサーバー経由",
+          "BGP ルートリフレクター経由",
+          "IP マルチキャストグループ経由"
+        ]
+      },
+      "ENCOR-T2-095": {
+        "stem": "リンク両端のモードの各組み合わせについて EtherChannel が形成されるか選んでください。",
+        "explanation": "on は on とだけ動作します。PAgP の auto 同士は双方が待つため形成されませんが、desirable は交渉を開始し auto が応答します。active には LACP の相手が必要で on は該当しません。",
+        "skillLabel": "EtherChannel のモード",
+        "rows": [
+          "on と on",
+          "auto と auto",
+          "desirable と auto",
+          "active と on"
+        ],
+        "columns": [
+          "形成される",
+          "形成されない"
+        ]
+      },
+      "ENCOR-T2-096": {
+        "stem": "SNMPv3 ユーザーに authNoPriv が設定されています。メッセージはどのように保護されますか。",
+        "explanation": "authNoPriv はメッセージを認証して完全性と送信元を確認しますが、ペイロードは平文で送信します。暗号化には authPriv が必要です。コミュニティ文字列は SNMPv1 と v2c で使われます。",
+        "skillLabel": "SNMPv3",
+        "options": [
+          "コミュニティ文字列による保護のみ",
+          "認証とペイロードの暗号化を行う",
+          "認証を行うが、ペイロードは平文で送信する",
+          "ペイロードを暗号化するが、認証は行わない"
+        ]
+      },
+      "ENCOR-T2-097": {
+        "stem": "PBR のルートマップで $\\texttt{set ip next-hop 192.0.2.9}$ を使用していますが、192.0.2.9 はルーティングテーブルにありません。条件に一致したパケットはどうなりますか。",
+        "explanation": "$\\texttt{set ip next-hop}$ では、ネクストホップがテーブルにある場合にのみ PBR が適用されます。なければデバッグ出力に policy rejected と表示され、パケットは通常どおり転送されます。",
+        "skillLabel": "ポリシーベースルーティング",
+        "options": [
+          "デフォルトルート経由で 192.0.2.9 に送信される",
+          "ポリシーが適用されているインターフェイスから送信される",
+          "ネクストホップに到達できるまで破棄される",
+          "通常のルーティングテーブルに従って転送される"
+        ]
+      },
+      "ENCOR-T2-098": {
+        "stem": "新しい WAN エッジルーターを Catalyst SD-WAN オーバーレイに参加させる手順を順番に並べてください。",
+        "explanation": "Validator がデバイスを認証してコントローラーに割り当てると、エッジは DTLS または TLS で制御接続を確立します。OMP が TLOC と鍵を伝え、エッジはそれを使ってデータプレーンの IPsec トンネルを確立します。",
+        "skillLabel": "SD-WAN の初期登録",
+        "options": [
+          "エッジが SD-WAN Validator に接続する",
+          "Validator がエッジを認証し、Controller のアドレスを伝える",
+          "エッジが各 Controller との制御接続を確立する",
+          "OMP がエッジの TLOC と鍵をアドバタイズする",
+          "エッジ間で IPsec トンネルを確立する"
+        ]
+      },
+      "ENCOR-T2-099": {
+        "stem": "Ansible のドキュメントでは、エージェントレス方式の利点として保守の負担が軽いことを挙げています。エージェント方式のツールでは、どのような負担が増えますか。",
+        "explanation": "エージェント方式では管理対象ノードごとにエージェントをインストールし、実行、更新する必要があります。Ansible は既存の認証情報で SSH 接続するため、この作業が不要です。",
+        "skillLabel": "オーケストレーションツール",
+        "options": [
+          "タスクを実行するたびに SSH セッションが必要になる",
+          "管理対象デバイスごとにエージェントソフトウェアが必要になる",
+          "管理対象デバイスごとに YAML ファイルが必要になる",
+          "拠点ごとに専用のコントローラーが必要になる"
+        ]
+      },
+      "ENCOR-T2-100": {
+        "stem": "ルーターに $\\texttt{aaa authentication login default local group tacacs+}$ が設定されています。最初に試される認証方法はどれですか。",
+        "explanation": "記載順に試すので、ローカルデータベースが最初です。Cisco によると、$\\texttt{group tacacs+ local}$ の順に指定すれば TACACS+ サーバーが最優先になります。",
+        "skillLabel": "AAA メソッドリスト",
+        "options": [
+          "回線パスワード",
+          "TACACS+ サーバーグループ",
+          "enable secret",
+          "ローカルユーザーデータベース"
+        ]
+      },
+      "ENCOR-D-001": {
+        "stem": "SD-Access で SGT を使い、アイデンティティに基づくマイクロセグメンテーションを実現するために必要な構成要素はどれですか。",
+        "explanation": "仮想ネットワークによるマクロセグメンテーションでは ISE は任意ですが、マイクロセグメンテーションでアイデンティティに基づいて SGT を割り当てるには ISE が必要です。",
+        "skillLabel": "SD-Access ポリシー",
+        "options": [
+          "拡張ノード",
+          "Cisco ISE",
+          "ファブリック WLC",
+          "ボーダーノード"
+        ]
+      },
+      "ENCOR-D-002": {
+        "stem": "LISP データプレーンのパケットが使用する UDP 宛先ポートは何番ですか。数字だけを入力してください。",
+        "explanation": "RFC 9300 では、LISP データパケットの外側の UDP 宛先ポートを 4341 と定めています。LISP 制御プレーン（Map-Request、Map-Register）では 4342 を使用します。",
+        "skillLabel": "LISP"
+      },
+      "ENCOR-D-003": {
+        "stem": "802.1D のブロッキング状態とリスニング状態に代わる RSTP の状態はどれですか。",
+        "explanation": "RSTP では無効、ブロッキング、リスニングの各状態が破棄状態に統合されます。破棄状態のポートはフレーム転送も MAC アドレスの学習も行いません。",
+        "skillLabel": "RSTP ポート状態",
+        "options": [
+          "学習（Learning）",
+          "破棄（Discarding）",
+          "転送（Forwarding）",
+          "リスニング（Listening）"
+        ]
+      },
+      "ENCOR-D-004": {
+        "stem": "EIGRP が使用する IP プロトコル番号は何番ですか。数字だけを入力してください。",
+        "explanation": "EIGRP は IPv4 でも IPv6 でも IP 上で直接プロトコル番号 88 を使って動作し、224.0.0.10 または FF02::A に送信します。",
+        "skillLabel": "EIGRP"
+      },
+      "ENCOR-D-005": {
+        "stem": "MSDP ピアが接続に使用する TCP ポートは何番ですか。数字だけを入力してください。",
+        "explanation": "MSDP は TCP 上で動作します。IP アドレスが大きい方のピアがウェルノウンポート 639 で待ち受けます。",
+        "skillLabel": "MSDP"
+      },
+      "ENCOR-D-006": {
+        "stem": "logging trap が warnings に設定されています。対応する syslog の重大度番号は何番ですか。数字だけを入力してください。",
+        "explanation": "重大度は 0 Emergency、1 Alert、2 Critical、3 Error、4 Warning、5 Notice、6 Informational、7 Debug です。warnings を指定するとレベル 0 から 4 までが送信されます。",
+        "skillLabel": "Syslog"
+      },
+      "ENCOR-D-007": {
+        "stem": "新しいシークレットにタイプ 5 の認証情報を使うべきでないのはなぜですか。",
+        "explanation": "タイプ 5 が使う MD5 ハッシュには多くの弱点があり、Cisco は機密データの保存に使うべきでないとしています。復号可能なのはタイプ 7 です。",
+        "skillLabel": "パスワードの種類",
+        "options": [
+          "IOS XR デバイスでしか動作しないため",
+          "特殊文字を格納できないため",
+          "復号可能な暗号方式であるため",
+          "MD5 には既知の弱点が多数あるため"
+        ]
+      },
+      "ENCOR-D-008": {
+        "stem": "次のスクリプトを参照してください。\n$$\\begin{array}{l}\\texttt{cfg = \\{\"hostname\": \"edge1\", \"vrf\": [\"red\", \"blue\"]\\}}\\\\\\texttt{print(len(cfg[\"vrf\"]))}\\end{array}$$\n何が出力されますか。",
+        "explanation": "cfg[\"vrf\"] は文字列を 2 つ含むリストで、len は要素数の 2 を返します。",
+        "skillLabel": "Python スクリプト",
+        "options": [
+          "1",
+          "2",
+          "3",
+          "10"
+        ]
+      },
+      "ENCOR-D-009": {
+        "stem": "RFC 4594 では、対話型の業務アプリケーションなど低遅延が求められるデータにどの DSCP クラスを推奨していますか。",
+        "explanation": "RFC 4594 では低遅延データに AF2x、高スループットのデータに AF1x、OAM に CS2、マルチメディアストリーミングに AF3x を使用します。",
+        "skillLabel": "QoS マーキング",
+        "options": [
+          "AF21",
+          "CS2",
+          "AF31",
+          "AF11"
+        ]
+      },
+      "ENCOR-D-010": {
+        "stem": "LISP の RLOC は何を識別しますか。",
+        "explanation": "ルーティングロケータはトンネルルーターのアンダーレイアドレスです。エンドポイント識別子（EID）はホストを識別し、サイトがプロバイダーを変更しても変わりません。",
+        "skillLabel": "LISP 用語",
+        "options": [
+          "2 拠点間に延伸した VLAN",
+          "同じポリシーを共有するホスト群",
+          "アンダーレイでのルーターのアドレス",
+          "サイト内のエンドホストの識別情報"
+        ]
+      },
+      "ENCOR-D-011": {
+        "stem": "ルートガードが有効なポートが root-inconsistent 状態にあります。何が起きると転送状態に戻りますか。",
+        "explanation": "ルートガードは自動復旧します。優位な BPDU が届かなくなると、手動操作なしでポートはリスニング、学習を経て転送状態に移ります。",
+        "skillLabel": "ルートガード",
+        "options": [
+          "errdisable 復旧タイマーが満了する",
+          "ルートブリッジが優先度を上げる",
+          "管理者がポートをいったん無効にして再度有効にする",
+          "そのポートに優位な BPDU が届かなくなる"
+        ]
+      },
+      "ENCOR-D-012": {
+        "stem": "2 つの eBGP パスで weight、ローカルプリファレンス、AS パス長が同じです。origin は一方が IGP、もう一方が INCOMPLETE です。どちらが優先されますか。",
+        "explanation": "origin の値が小さい方が優先されるので、優先順位は IGP、EGP、INCOMPLETE の順です。通常、INCOMPLETE は再配布された経路を示します。",
+        "skillLabel": "BGP 最適パス",
+        "options": [
+          "直近に学習したパス",
+          "origin が IGP のパス",
+          "MED が大きいパス",
+          "origin が INCOMPLETE のパス"
+        ]
+      },
+      "ENCOR-D-013": {
+        "stem": "LAN 上に PIM ルーターが 2 台あり、DR 優先度はそれぞれ 50 と 100、アドレスはそれぞれ 10.0.0.9 と 10.0.0.2 です。どちらが DR になりますか。",
+        "explanation": "必ず DR 優先度の数値が大きい方が選ばれます。優先度が等しい場合に限り、IP アドレスが大きい方が選ばれます。",
+        "skillLabel": "PIM DR 選出",
+        "options": [
+          "2 台で役割を分担する",
+          "アドレスが 10.0.0.9 のルーター",
+          "優先度が 100 のルーター",
+          "優先度が 50 のルーター"
+        ]
+      },
+      "ENCOR-D-014": {
+        "stem": "NETCONF の $\\texttt{remove}$ 操作は $\\texttt{delete}$ とどう違いますか。",
+        "explanation": "データが存在しない場合、delete は data-missing エラーを返します。remove はデータがあれば削除し、なければエラーを出さずに無視されます。",
+        "skillLabel": "NETCONF 操作",
+        "options": [
+          "remove はデータストア全体を一括削除する",
+          "remove はデータがない場合に無視される",
+          "remove は startup データストアでのみ使える",
+          "remove はロールバック用にバックアップを残す"
+        ]
+      },
+      "ENCOR-D-015": {
+        "stem": "拡張 ACL のエントリが $\\texttt{eq 22}$ で終わっています。何に一致しますか。",
+        "explanation": "宛先アドレスの後のポート演算子は宛先ポートに適用されます。ここでは SSH の 22 番です。送信元ポートを照合するには、送信元アドレスの後に演算子を置きます。",
+        "skillLabel": "ACL キーワード",
+        "options": [
+          "宛先ポート 22（SSH）",
+          "ホップ制限または TTL が 22",
+          "送信元ポート 22 のみ",
+          "IP プロトコル番号 22"
+        ]
+      },
+      "ENCOR-D-016": {
+        "stem": "JSON の数値として有効なのはどれですか。",
+        "explanation": "JSON の数値は先頭に余分なゼロを付けない 10 進数です。16 進数、NaN、Infinity は文法上認められていません。",
+        "skillLabel": "JSON",
+        "options": [
+          "$\\texttt{1500}$",
+          "$\\texttt{NaN}$",
+          "$\\texttt{0x5DC}$",
+          "$\\texttt{01500}$"
+        ]
+      },
+      "ENCOR-D-017": {
+        "stem": "SD-Access の拡張ノードとはどのようなデバイスですか。",
+        "explanation": "拡張ノードは、キャンパス内の一般的なオフィスエリア以外にも SD-Access VLAN を延伸するレイヤー 2 スイッチです。ファブリックエッジノードに直接または数珠つなぎで接続します。",
+        "skillLabel": "SD-Access の役割",
+        "options": [
+          "ファブリック VLAN を延伸するレイヤー 2 スイッチ",
+          "2 つのファブリックサイトを接続するルーター",
+          "ホスト追跡データベースを格納するサーバー",
+          "1 サイト専用の無線コントローラー"
+        ]
+      },
+      "ENCOR-D-018": {
+        "stem": "IPv4 上の VXLAN では、外側の Ethernet ヘッダー（14 バイト）、外側の IPv4 ヘッダー（20 バイト）、UDP ヘッダー（8 バイト）、VXLAN ヘッダー（8 バイト）が追加されます。外側に VLAN タグがない場合、1 フレームあたり何バイト増えますか。数字だけを入力してください。",
+        "explanation": "14 + 20 + 8 + 8 = 50 バイトです。このため RFC 7348 はアンダーレイの MTU を大きくすることを推奨しています。外側が IPv6 ヘッダーなら 70 バイトになります。",
+        "skillLabel": "VXLAN のオーバーヘッド"
+      },
+      "ENCOR-D-019": {
+        "stem": "同じスイッチの別のポートからすでに到達できるセグメントに対して冗長経路を提供するポートは、RSTP でどの役割を担いますか。",
+        "explanation": "バックアップポートは、ブリッジがすでに接続しているセグメントへの冗長接続を提供します。代替ポートは別のブリッジを経由してルートに向かう待機経路です。",
+        "skillLabel": "RSTP ポートの役割",
+        "options": [
+          "バックアップ（Backup）",
+          "指定（Designated）",
+          "ルート（Root）",
+          "代替（Alternate）"
+        ]
+      },
+      "ENCOR-D-020": {
+        "stem": "ルートマップで $\\texttt{set ip default next-hop 198.51.100.1}$ を使用しています。条件に一致したパケットが 198.51.100.1 に送られるのはいつですか。",
+        "explanation": "デフォルトネクストホップは代替手段です。ルーティングテーブルに宛先への経路があれば通常どおり転送します。経路がない場合に限り、ポリシーに従ってデフォルトネクストホップに転送します。",
+        "skillLabel": "ポリシーベースルーティング",
+        "options": [
+          "ネクストホップがパケットと同じサブネットにある場合のみ",
+          "パケットの TTL が 1 になった場合のみ",
+          "常にルーティングテーブルを確認する前",
+          "宛先への経路が存在しない場合のみ"
+        ]
+      },
+      "ENCOR-D-021": {
+        "stem": "バックアップルーターの VRRP 優先度のデフォルト値はいくつですか。数字だけを入力してください。",
+        "explanation": "バックアップルーターの優先度は 1 から 254 までで、デフォルトは 100 です。アドレス所有者は 255 を使用します。",
+        "skillLabel": "VRRP"
+      },
+      "ENCOR-D-022": {
+        "stem": "RESTCONF の POST で既存のリストエントリを作成しようとすると、どのステータスコードが返りますか。",
+        "explanation": "既存のリソースに対する POST に、RESTCONF は 409 Conflict と error-tag の resource-denied を返します。データストアがロックされている場合にも 409 が返ります。",
+        "skillLabel": "RESTCONF エラー",
+        "options": [
+          "405 Method Not Allowed",
+          "400 Bad Request",
+          "404 Not Found",
+          "409 Conflict"
+        ]
+      },
+      "ENCOR-D-023": {
+        "stem": "SXP では不要で、インライン SGT タギングに必要なものはどれですか。",
+        "explanation": "インラインタギングでは Ethernet フレームに SGT を埋め込むため、経路上の機器がハードウェアで対応している必要があります。SXP はそのハードウェアを持たない機器に TCP セッションでバインディングを送信します。",
+        "skillLabel": "TrustSec",
+        "options": [
+          "全スイッチから到達可能な RADIUS サーバー",
+          "すべてのスイッチポートの IP アドレス",
+          "経路上の機器のハードウェア対応",
+          "各ピア間の TCP セッション"
+        ]
+      },
+      "ENCOR-D-024": {
+        "stem": "SD-WAN Manager API セッションを操作しないままどれだけ経過すると JSESSIONID が失効しますか。",
+        "explanation": "セッションは、操作のない状態が 30 分続いた時点か、開始から合計 24 時間が経過した時点のうち、早い方で失効します。",
+        "skillLabel": "SD-WAN Manager API",
+        "options": [
+          "1 時間",
+          "8 時間",
+          "24 時間",
+          "30 分"
+        ]
+      }
+    },
+    "stimuli": {}
+  },
+  "copy": {
+    "name": "CCNP ENCOR 日本語模擬試験",
+    "shortName": "CCNP ENCOR",
+    "fullName": "Cisco CCNP ENCOR（350-401）試験",
+    "tagline": "350-401 v1.2 の出題範囲から、ルーターの出力、設定、Python を含む 100 問に 120 分で挑戦。本試験と同様に順番に解答します。",
+    "domainLabels": {
+      "encorArch": "アーキテクチャ",
+      "encorVirt": "仮想化",
+      "encorL2": "レイヤー 2",
+      "encorRouting": "レイヤー 3 ルーティング",
+      "encorServices": "IP サービス",
+      "encorAssurance": "ネットワークアシュアランス",
+      "encorSecurity": "セキュリティ",
+      "encorAutomation": "自動化と AI"
+    },
+    "goalNotes": {
+      "70": "目標に近づいている水準",
+      "75": "もう一歩。分野別練習を続けましょう",
+      "80": "受験準備の目安。余裕を持てる水準",
+      "85": "十分な実力があり、受験予約を考えられる水準",
+      "90": "最上位の水準"
+    },
+    "testLength": "2時間",
+    "copy": {
+      "heroSubs": [
+        "分野ごとに練習してから模擬試験を通して解きましょう。",
+        "まずは各練習セットを習得しましょう。",
+        "模擬試験1を受けて得点を確認しましょう。",
+        "模擬試験2回分の両方で目標を達成しましょう。",
+        "目標達成です。ENCOR の受験を予約しましょう。"
+      ],
+      "sourceLine": "Cisco ENCOR 350-401 v1.2 の試験範囲に基づく出題比率です。ドラッグ＆ドロップ形式の問題を並べ替えや組み合わせの問題で近似しています。ラボ問題は再現していません。Tigertest は Cisco と提携していません。",
+      "scoreNote": "結果は正答率で表示します。Cisco は ENCOR の固定の合格点を公表しておらず、本試験では換算スコアが使われます。受験予約の前に、ここで正答率 80% を目指しましょう。"
+    },
+    "compositeName": "正答率",
+    "sections": [
+      {
+        "name": "CCNP ENCOR 350-401",
+        "shortName": "ENCOR",
+        "directions": "ENCOR 350-401 の 6 分野から出題される 100 問に 120 分で解答します。本試験と同様に順番に解答し、前の問題には戻れません。ルーターの出力や設定、短い Python スクリプトを示す問題や、数値を入力して答える問題もあります。"
+      }
+    ],
+    "drills": [
+      {
+        "name": "アーキテクチャ",
+        "blurb": "キャンパス設計、SSO と NSF、Catalyst SD-WAN、SD-Access、QoS ポリシーの読み取り。"
+      },
+      {
+        "name": "仮想化",
+        "blurb": "ハイパーバイザー、仮想スイッチング、VRF、GRE と IPsec、LISP と VXLAN。"
+      },
+      {
+        "name": "レイヤー 2",
+        "blurb": "802.1Q トランク、EtherChannel、RSTP、MST、ルートガード、BPDU ガード。"
+      },
+      {
+        "name": "レイヤー 3 ルーティング",
+        "blurb": "EIGRP と OSPF の比較、マルチエリア OSPF、eBGP の最適パス、ポリシーベースルーティング。"
+      },
+      {
+        "name": "IP サービス",
+        "blurb": "NTP と PTP、NAT と PAT、VRRP、マルチキャスト（PIM、IGMP、SSM、BIDIR、MSDP）。"
+      },
+      {
+        "name": "ネットワークアシュアランス",
+        "blurb": "デバッグ、SNMP、syslog、Flexible NetFlow、SPAN、RSPAN、ERSPAN、IP SLA、NETCONF、RESTCONF。"
+      },
+      {
+        "name": "セキュリティ",
+        "blurb": "パスワードの種類、AAA、TACACS+ と RADIUS、ACL、CoPP、API セキュリティ、ファイアウォール、TrustSec、MACsec。"
+      },
+      {
+        "name": "自動化と AI",
+        "blurb": "Python、JSON、YANG、Catalyst Center と SD-WAN Manager の API、REST 応答コード、EEM、オーケストレーションツール。"
+      }
+    ],
+    "tests": [
+      {
+        "name": "模擬試験1"
+      },
+      {
+        "name": "模擬試験2"
+      }
+    ],
+    "benefits": [
+      "CCNP ENCOR 模擬試験2（分野別練習に出ない問題を収録）",
+      "分野別練習「IP サービス」",
+      "分野別練習「ネットワークアシュアランス」",
+      "分野別練習「セキュリティ」",
+      "分野別練習「自動化と AI」",
+      "Tigertestの他の全試験でも続きの練習セットと模擬試験を利用可能",
+      "買い切りで定期課金なし"
+    ]
+  }
+}

@@ -88,10 +88,13 @@ import cisaZh from "./examTranslations/cisa.zh.json";
 import cisaEs from "./examTranslations/cisa.es.json";
 import caonEs from "./examTranslations/caon.es.json";
 import caqcEs from "./examTranslations/caqc.es.json";
+import cabcZh from "./examTranslations/cabc.zh.json";
 import cabcEs from "./examTranslations/cabc.es.json";
 import caabEs from "./examTranslations/caab.es.json";
 import cambEs from "./examTranslations/camb.es.json";
+import aunswZh from "./examTranslations/aunsw.zh.json";
 import aunswEs from "./examTranslations/aunsw.es.json";
+import auvicZh from "./examTranslations/auvic.zh.json";
 import auvicEs from "./examTranslations/auvic.es.json";
 import setrafikEs from "./examTranslations/setrafik.es.json";
 import detheorieEs from "./examTranslations/detheorie.es.json";
@@ -3013,8 +3016,9 @@ const aunsw: ExamConfig = {
   id: "aunsw",
   translations: {
     es: examTranslation(aunswEs),
+    zh: examTranslation(aunswZh),
   },
-  review: { es: "machine" },
+  review: { es: "machine", zh: "machine" },
   stateCode: "AUNSW",
   idBase: 7200,
   slug: "/nsw-dkt",
@@ -3082,8 +3086,9 @@ const cabc: ExamConfig = {
   id: "cabc",
   translations: {
     es: examTranslation(cabcEs),
+    zh: examTranslation(cabcZh),
   },
-  review: { es: "machine" },
+  review: { es: "machine", zh: "machine" },
   stateCode: "CABC",
   idBase: 6300,
   slug: "/icbc",
@@ -3347,8 +3352,9 @@ const auvic: ExamConfig = {
   id: "auvic",
   translations: {
     es: examTranslation(auvicEs),
+    zh: examTranslation(auvicZh),
   },
-  review: { es: "machine" },
+  review: { es: "machine", zh: "machine" },
   stateCode: "AUVIC",
   idBase: 7300,
   slug: "/vic-learner-permit",

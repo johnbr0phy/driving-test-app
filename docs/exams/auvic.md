@@ -1,1 +1,3 @@
 - **Victoria learner permit** (`/vic-learner-permit/*`, landing `/vic-learner-permit-practice-test`): `data/vic-learner-permit-questions.json` (200 questions: licences & learner rules 24, alcohol, drugs & fatigue 20, safe driving & hazards 28, speed limits 16, signs, markings & parking 28, give way & intersections 32, turning, overtaking & freeways 24, sharing the road 28), test IDs 7301-7304, sets 7301-7304 (by topic), state `AUVIC`, 78% pass. 6/5/7/4/7/8/6/7 per test.
+
+Simplified Chinese practice at `/zh/moni-kaoshi/vic-learner-permit` uses the original IDs and grading, with guest-only samples and Quiz data. The landing stays out of search. [Victoria Learner Permit Test language options](https://www.vicroads.vic.gov.au/ls-and-ps/getting-your-ls/learner-permit-test).

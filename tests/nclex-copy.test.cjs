@@ -24,13 +24,12 @@ require('../lib/v2/banks/sat.ts');
 const root = path.resolve(__dirname, '..');
 const unsupported = /passing line|comfortably passing|ready to schedule|schedule your NCLEX|solid sign|measures readiness|ready to pass|you(?:'|&#x27;)re ready/i;
 const limitation = /Practice percentages do not predict your NCLEX result/;
-const emptyState = () => ({ sessions: {}, results: {}, drills: {}, basics: {}, goals: {}, firstQuestions: {}, syncedUid: null, restoreFirstQuestion() {}, setGoal() {}, removeSession() {} });
+const emptyState = () => ({ sessions: {}, results: {}, drills: {}, basics: {}, goals: {}, firstQuestions: {}, syncedUid: null, restoreFirstQuestion() {}, removeSession() {} });
 let state = emptyState();
 const stubs = {
   '@/hooks/useHydration': { useHydration: () => true },
   '@/contexts/AuthContext': { useAuth: () => ({ user: null, loading: false }) },
-  '@/hooks/useIsPremium': { useIsPremium: () => ({ isPremium: false, ready: true }) },
-  '@/hooks/usePurchaseReturn': { usePurchaseReturn: () => ({ justPurchased: false }) },
+  '@/hooks/useV2Premium': { useV2Premium: () => ({ isPremium: false, ready: true }) },
   '@/store/useV2Store': {
     useV2Store: (select) => select(state),
     resultsForExam: (results, id) => Object.values(results).filter((r) => r.examId === id),
@@ -71,17 +70,18 @@ function resultAt(raw, number = 1) {
   return scoreSession(NCLEX, session, byId);
 }
 
-test('all NCLEX goal choices describe practice targets and disclose the limitation', () => {
+test('the NCLEX dashboard starts with practice steps and a scoring limitation', () => {
   state = emptyState();
   const html = render(DashboardV2, { exam: NCLEX });
-  for (const goal of NCLEX.goalChoices) assert.match(NCLEX.goalNotes[goal], new RegExp(`${goal}% practice score target`));
+  assert.match(html, /Turn all 10 steps green/);
+  assert.match(html, /aria-valuetext="0\/10"/);
   assert.match(html, limitation);
   assert.doesNotMatch(html, unsupported);
-  assert.equal(NCLEX.defaultGoal, 70);
-  assert.deepEqual(NCLEX.goalChoices, [60, 65, 70, 75, 80, 85]);
+  assert.doesNotMatch(html, /goal|pick a target/i);
+  assert.equal(NCLEX.passPct, undefined);
 });
 
-test('completed NCLEX dashboard describes completed practice, including a saved 75 goal', () => {
+test('completed NCLEX practice does not imply readiness even with an old goal', () => {
   state = emptyState();
   state.goals.nclex = 75;
   const bank = getBank('nclex').questions;
@@ -91,18 +91,18 @@ test('completed NCLEX dashboard describes completed practice, including a saved 
     };
   }
   for (const number of [1, 2]) {
-    const result = resultAt(64, number);
+    const result = resultAt(50, number);
     state.results[result.key] = result;
   }
   const html = render(DashboardV2, { exam: NCLEX });
   assert.match(html, /All 10 green! Nice work\./);
   assert.match(html, /aria-valuetext="10\/10"/);
-  assert.match(html, /goal 75 hit/);
+  assert.doesNotMatch(html, /goal|passed/i);
   assert.match(html, limitation);
   assert.doesNotMatch(html, unsupported);
 });
 
-test('results at low, near-goal, goal and perfect scores preserve percent scoring and disclaim prediction', () => {
+test('results at low, intermediate and perfect scores preserve percent scoring and disclaim prediction', () => {
   for (const raw of [0, 55, 60, 64, 85]) {
     state = emptyState();
     state.goals.nclex = 75;
@@ -112,11 +112,12 @@ test('results at low, near-goal, goal and perfect scores preserve percent scorin
     assert.equal(result.sections[0].raw, raw);
     assert.equal(result.sections[0].total, 85);
     const html = render(ResultsV2, { exam: NCLEX, testNumber: 1 });
-    assert.match(html, /Practice percent correct · goal 75/);
+    assert.match(html, /Practice percent correct/);
     assert.match(html, limitation);
     assert.doesNotMatch(html, /estimate/);
     assert.doesNotMatch(html, unsupported);
-    assert.match(html, result.composite >= 75 ? /At your goal/ : /to your goal/);
+    assert.match(html, /Practice test complete!/);
+    assert.doesNotMatch(html, /goal|passed/i);
   }
 });
 

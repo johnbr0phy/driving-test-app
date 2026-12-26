@@ -26,7 +26,7 @@ const faqs = [
   },
   {
     "q": "What is the FortiManager Administrator passing score?",
-    "a": "Fortinet reports pass or fail and does not publish a numeric passing cutoff. Tigertest reports percent correct, with all-or-nothing credit for each item. The default 70% goal is an editorial study target, not an official pass rule or prediction."
+    "a": "Fortinet reports pass or fail and does not publish a numeric passing cutoff. Tigertest reports percent correct, with all-or-nothing credit for each item."
   },
   {
     "q": "What topics does FortiManager Administrator cover?",
@@ -263,7 +263,7 @@ export default function FortiManagerLandingPage() {
             <div>
               <h3 className="text-xl font-semibold text-gray-900 dark:text-gray-50 mb-3">4. Review each domain, then try Test 2</h3>
               <p>
-                Use the drills to revisit missed concepts, then try the separate questions in Test 2. Compare your practice percentages over time. The default 70% goal is an editorial study target and does not predict a certification outcome.
+                Use the drills to revisit missed concepts, then try the separate questions in Test 2. Compare your practice percentages over time.
               </p>
             </div>
           </div>

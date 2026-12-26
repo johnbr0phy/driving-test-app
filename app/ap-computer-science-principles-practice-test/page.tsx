@@ -39,7 +39,7 @@ const faqs = [
   },
   {
     q: "Can my percentage predict an AP score?",
-    a: "No. The score is the percentage of these MCQ items fully correct, with both correct choices required on choose-two items. It excludes Create and written responses. Practice goals are study targets, not official AP cutoffs or a conversion to the AP 1 to 5 scale.",
+    a: "No. The score is the percentage of these MCQ items fully correct, with both correct choices required on choose-two items. It excludes Create and written responses. Tigertest does not convert your percentage to the AP 1 to 5 scale.",
   },
   {
     q: "Are all the tests and drills free?",

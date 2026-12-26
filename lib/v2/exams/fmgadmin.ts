@@ -21,7 +21,7 @@ export const FMGADMIN: ExamV2Config = {
   sections: [{
     key: "fmg", name: "FortiManager Administrator", shortName: "FortiManager",
     modules: [{ module: 1, questionCount: 40, timeLimit: 70 * 60 }],
-    directions: "40 original questions in 70 minutes: 36 single-choice questions and four tap-based matching items. This editorial mix represents drag-and-drop concepts without reproducing the vendor interface or actual format mix. Each item earns credit only when fully correct. Your percentage and study goal are not an official passing score.",
+    directions: "40 original questions in 70 minutes: 36 single-choice questions and four tap-based matching items. This editorial mix represents drag-and-drop concepts without reproducing the vendor interface or actual format mix. Each item earns credit only when fully correct. Your percentage is for practice only.",
     scale: percentScale(40),
     domains: ["fmgAdmin", "fmgDevices", "fmgPolicy", "fmgObjects", "fmgAdvanced", "fmgTrouble"],
   }],
@@ -42,10 +42,7 @@ export const FMGADMIN: ExamV2Config = {
     { key: "advanced", name: "Advanced configuration", section: "fmg", domains: ["fmgAdvanced"], blurb: "High availability, FortiGuard services and global policy management." },
     { key: "troubleshooting", name: "Troubleshooting", section: "fmg", domains: ["fmgTrouble"], blurb: "Connectivity, import and installation faults, databases and system resources." },
   ],
-  composite: { name: "Percent correct", min: 0, max: 100, combine: overallPercent },
-  defaultGoal: 70,
-  goalChoices: [60, 65, 70, 75, 80, 85, 90],
-  goalNotes: { 60: "60% study target", 65: "65% study target", 70: "70% study target", 75: "75% study target", 80: "80% study target", 85: "85% study target", 90: "90% study target" },
+  composite: { name: "Percent correct", min: 0, max: 100, unit: "%", combine: overallPercent },
   testLength: "1 hr 10 min",
   copy: {
     progressNote: "Six domain drills and two 40-question practice tests.",
@@ -58,6 +55,6 @@ export const FMGADMIN: ExamV2Config = {
       "Keep reviewing the topics you want to strengthen.",
     ],
     sourceLine: "Based on the current NSE 6 FortiManager Administrator outline, FortiManager 7.6.1 and FortiOS 7.6. Original practice, not affiliated with Fortinet.",
-    scoreNote: "Percent correct with all-or-nothing credit per item. Fortinet reports pass or fail without a published numeric cutoff. The 70% default is an editorial study target, not an official pass rule or prediction.",
+    scoreNote: "Percent correct with all-or-nothing credit per item. Fortinet reports pass or fail without a published numeric cutoff.",
   },
 };

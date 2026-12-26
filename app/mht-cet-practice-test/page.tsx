@@ -174,7 +174,7 @@ export default function MhtCetLandingPage() {
                 Built on the MHT-CET Pattern
               </h2>
               <p className="text-lg text-gray-600 dark:text-gray-300 mb-6">
-                Every mock test follows the State CET Cell&apos;s PCM pattern at half the length: the real Mathematics paper has 50 questions at 2 marks each and the Physics and Chemistry paper 100 questions at 1 mark each, 90 minutes per paper and no negative marking. In each subject about a fifth of the questions come from Std XI and the rest from Std XII, and the mock tests keep that balance. The CET Cell reports results as percentiles, so Tigertest shows the percent of marks as a readiness line.
+                Every mock test follows the State CET Cell&apos;s PCM pattern at half the length: the real Mathematics paper has 50 questions at 2 marks each and the Physics and Chemistry paper 100 questions at 1 mark each, 90 minutes per paper and no negative marking. In each subject about a fifth of the questions come from Std XI and the rest from Std XII, and the mock tests keep that balance. The CET Cell reports results as percentiles. Tigertest shows the percentage of available marks you earned.
               </p>
               <div className="space-y-3">
                 {contentAreas.map((area) => (

@@ -77,24 +77,15 @@ export const JAMBCHEM: ExamV2Config = {
     { key: "metals", name: "Metals and Industry", section: "chem", domains: ["jambchemMetals"], blurb: "Sodium, calcium, aluminium, tin, iron and copper, transition metals, alloys, chemical industry and the solar system." },
     { key: "organic", name: "Organic Chemistry", section: "chem", domains: ["jambchemOrganic"], blurb: "Alkanes and petroleum, alkenes, alkynes, benzene, alkanols, acids and esters, soap, carbohydrates, proteins and polymers." },
   ],
-  composite: { name: "Chemistry score (out of 100)", min: 0, max: 100, combine: overallPercent },
-  defaultGoal: 70,
-  goalChoices: [50, 60, 70, 80, 90],
-  goalNotes: {
-    50: "A first target while you cover the syllabus",
-    60: "Building up: drill your weakest topics",
-    70: "A solid score that lifts your UTME total",
-    80: "Strong: a big boost for medicine, pharmacy and engineering",
-    90: "Excellent",
-  },
+  composite: { name: "Chemistry score (out of 100)", min: 0, max: 100, unit: "%", combine: overallPercent },
   testLength: "30 min",
   copy: {
     heroSubs: [
       "Drill each part of the syllabus, then sit a full practice test.",
       "Master each drill first.",
       "Take Practice Test 1 to see your score.",
-      "Hit your goal on both practice tests.",
-      "Goal hit. You are ready for UTME Chemistry.",
+      "Review your answers after each practice test.",
+      "Use your results to pick a topic to review.",
     ],
     sourceLine: "Original practice questions on the JAMB UTME Chemistry syllabus. Not affiliated with or endorsed by JAMB.",
     scoreNote:

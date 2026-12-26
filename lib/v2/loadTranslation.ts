@@ -8,9 +8,9 @@ import type { ExamV2Config, QuestionBank, SpanishV2Copy } from "./types";
 // Check every display field used by the localized config, including the
 // source's optional notes and domain keys. Never silently use English copy.
 export function checkCopy(exam: ExamV2Config, copy: SpanishV2Copy) {
-  const { name, shortName, fullName, tagline, domainLabels, goalNotes, testLength, breakNote } = exam;
+  const { name, shortName, fullName, tagline, domainLabels, testLength, breakNote } = exam;
   const expected = {
-    name, shortName, fullName, tagline, domainLabels, goalNotes, testLength, breakNote,
+    name, shortName, fullName, tagline, domainLabels, testLength, breakNote,
     copy: exam.copy, compositeName: exam.composite.name, benefits: exam.premium?.benefits,
     sections: exam.sections.map(({ name, shortName, directions, reference }) => ({ name, shortName, directions, reference })),
     drills: exam.drills.map(({ name, blurb }) => ({ name, blurb })),

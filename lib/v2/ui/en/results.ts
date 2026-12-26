@@ -14,18 +14,12 @@ export const results = {
   // ResultsV2: header and score
   /** Eyebrow above the score: "SAT · Practice Test 1". */
   eyebrow: (examShortName: string, testNumber: number) => `${examShortName} · Practice Test ${testNumber}`,
-  goalReachedEyebrow: "Practice goal reached",
   fullMarks: "Full marks!",
-  hitYourGoal: "You hit your goal!",
-  testCompleteGreen: (testNumber: number) => `Practice Test ${testNumber} is complete. See it turn green on your dashboard.`,
+  testComplete: "Practice test complete!",
   /** Fallback score label when the exam gives none: "Total score estimate". */
   compositeEstimate: (compositeName: string) => `${compositeName} estimate`,
-  /** "<score label> · goal 1200". */
-  scoreLabelWithGoal: (scoreLabel: string, goal: number) => `${scoreLabel} · goal ${goal}`,
-  atYourGoal: "At your goal",
   /** "+40 vs last attempt" / "-20 vs last attempt". */
   vsLastAttempt: (delta: number) => `${delta >= 0 ? "+" : ""}${delta} vs last attempt`,
-  toYourGoal: (n: number) => `${n} to your goal`,
   seeYourProgress: "See your progress",
   reviewYourAnswers: "Review your answers",
   untimedNote: "Untimed practice. This attempt did not simulate the exam time limit.",
@@ -84,10 +78,6 @@ export const results = {
 
   // StatsV2: score today
   estimatedScore: (examShortName: string) => `Estimated ${examShortName} score`,
-  /** Score values are passed already formatted ("1200", "75%"). */
-  atYourGoalOf: (goal: string) => `At your goal of ${goal}`,
-  /** "Goal 1200 · 80 to go" or, on a percent exam, "Goal 75% · 5 points to go". */
-  goalToGo: (goal: string, gap: number, percent: boolean) => `Goal ${goal} · ${percent ? `${gap} points` : gap} to go`,
   /** Section tile with too few answers: "4 to go". */
   sectionToGo: (n: number) => `${n} to go`,
   /** Score needs more answers, one section. */

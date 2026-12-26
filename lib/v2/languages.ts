@@ -43,7 +43,6 @@ export function localizeV2(exam: ExamV2Config, es?: SpanishV2Copy, language: Tes
     fullName: es.fullName,
     tagline: es.tagline,
     domainLabels: es.domainLabels,
-    goalNotes: es.goalNotes,
     testLength: es.testLength,
     copy: es.copy,
     breakNote: es.breakNote,

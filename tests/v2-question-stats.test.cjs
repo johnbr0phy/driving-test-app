@@ -5,7 +5,7 @@ const { test } = require('node:test');
 const { v2QuestionPerformance } = require('../lib/v2/questionStats.ts');
 const { mergeV2, withoutExamV2 } = require('../lib/v2/merge.ts');
 
-const empty = { sessions: {}, results: [], drills: {}, basics: {}, goals: {}, questionStats: {} };
+const empty = { sessions: {}, results: [], drills: {}, basics: {}, questionStats: {} };
 const result = (examId, testNumber, items) => ({ key: `${examId}:${testNumber}`, examId, testNumber, completedAt: `2026-10-0${testNumber}T00:00:00Z`, sections: [], composite: 0, items });
 
 test('test answers, drill tallies and legacy drill progress each count once', () => {

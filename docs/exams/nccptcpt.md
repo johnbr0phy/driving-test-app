@@ -2,7 +2,7 @@
 
 NCCPT-CPT (`nccptcpt`) uses v2 because the real certification exam reports a scaled score. Routes: `/nccpt-cpt/dashboard`, shared `/nccpt-cpt/test/1` and `/nccpt-cpt/practice/1`, and `/nccpt-cpt-practice-test`. The current owner outline and August 2026 manual describe 140 multiple-choice items in 120 minutes: 125 scored and 15 unscored pretest items. The current manual does not publish a numeric passing cutoff or raw-percent conversion. This proctored, closed-book certification exam is distinct from the ISSA course final.
 
-The 200 original items form two nonoverlapping, representative 100-question blocks, each timed at 86 minutes to approximate the real 120/140 item pace. Every practice item counts. Scores are percent correct; the default 80% goal is an editorial study target, not an official pass rule or prediction. Test 2 alone is held out of drills. Six domain drills use Test 1, giving eight completable dashboard steps. No Basics skills are assigned.
+The 200 original items form two nonoverlapping, representative 100-question blocks, each timed at 86 minutes to approximate the real 120/140 item pace. Every practice item counts. Scores are percent correct. Test 2 alone is held out of drills. Six domain drills use Test 1, giving eight completable dashboard steps. No Basics skills are assigned.
 
 | Domain | Pool | Each test | Test 1 drill |
 | --- | ---: | ---: | ---: |

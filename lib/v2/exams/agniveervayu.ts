@@ -88,27 +88,18 @@ export const AGNIVEERVAYU: ExamV2Config = {
     { key: "geometry", name: "Trigonometry, Coordinates and Vectors", section: "math", domains: ["agniveervayuGeometry"], blurb: "Trigonometric values and identities, heights and distances, lines, circles, conics, vectors and 3D." },
     { key: "calculus", name: "Calculus and Probability", section: "math", domains: ["agniveervayuCalculus"], blurb: "Limits, derivatives, integrals, differential equations, probability and statistics." },
   ],
-  composite: { name: "Percent correct", min: 0, max: 100, combine: overallPercent },
-  defaultGoal: 70,
-  goalChoices: [50, 60, 70, 80, 90],
-  goalNotes: {
-    50: "A first target while you learn the question types",
-    60: "Building up: aim higher for a safety margin",
-    70: "A solid target with a margin to spare",
-    80: "Strong: a good margin over most state cut-offs",
-    90: "Topper territory",
-  },
+  composite: { name: "Percent correct", min: 0, max: 100, unit: "%", combine: overallPercent },
   testLength: "1 hr",
   copy: {
     heroSubs: [
       "Drill each topic, then take a full mock test.",
       "Master each drill first.",
       "Take Mock Test 1 to see your score.",
-      "Hit your goal on both mock tests.",
-      "Goal hit. You are ready for the Agniveer Vayu online test.",
+      "Review your answers after each mock test.",
+      "Use your results to pick a topic to review.",
     ],
     sourceLine: "Original practice questions on the Agniveervayu Science subjects syllabus (10+2 CBSE English, Physics and Mathematics). Not affiliated with or endorsed by the Indian Air Force or CASB.",
     scoreNote:
-      "Percent correct across all three subjects. The real Science subjects test gives 1 mark for each right answer and takes 0.25 marks off for each wrong one, with nothing for a question left blank. Marks are normalised across shifts, candidates must qualify in each paper they take, and the cut-off for Phase II is set state by state and changes with every intake, so treat your goal as a readiness line. A blind guess gains only about a sixteenth of a mark on average; once you can rule out an option, guessing is clearly worth it. The question split (English 20, Physics 25, Mathematics 25) is the one guides report; the notification gives only the 60-minute length.",
+      "Percent correct across all three subjects. The real Science subjects test gives 1 mark for each right answer and takes 0.25 marks off for each wrong one, with nothing for a question left blank. Marks are normalised across shifts, candidates must qualify in each paper they take, and the cut-off for Phase II is set state by state and changes with every intake. A blind guess gains only about a sixteenth of a mark on average; once you can rule out an option, guessing is clearly worth it. The question split (English 20, Physics 25, Mathematics 25) is the one guides report; the notification gives only the 60-minute length.",
   },
 };

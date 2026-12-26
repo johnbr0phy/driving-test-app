@@ -61,24 +61,14 @@ export const ASVAB: ExamV2Config = {
       return afqtCurve.table[Math.min(raw, afqtCurve.table.length - 1)];
     },
   },
-  defaultGoal: 50,
-  goalChoices: [31, 36, 50, 65, 80, 93],
-  goalNotes: {
-    31: "Army, Navy, Marines and Air Force minimum with a diploma",
-    36: "Coast Guard minimum, and a safer floor everywhere",
-    50: "Opens most jobs and enlistment bonuses",
-    65: "Category II, competitive for technical fields",
-    80: "Top 20 percent",
-    93: "Category I, top 7 percent",
-  },
   testLength: "2 hr 57 min",
   copy: {
     heroSubs: [
       "Learn the basics, then drill each subtest.",
       "Master each drill first.",
       "Take the full test to see your score.",
-      "Hit your AFQT goal on the full test.",
-      "Goal hit. Talk to a recruiter.",
+      "Check your answers after the test.",
+      "Use your results to pick a topic to review.",
     ],
     sourceLine: "Covers eight of the CAT-ASVAB subtests in test order with the real time limits. Assembling Objects uses figures and is not included. Minimum AFQT scores vary by branch and change with recruiting needs.",
     scoreNote: "AFQT is estimated from Arithmetic Reasoning, Word Knowledge, Paragraph Comprehension and Mathematics Knowledge with a typical conversion, not the official one. Other subtests show percent correct.",

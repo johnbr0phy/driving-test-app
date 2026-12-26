@@ -35,7 +35,7 @@ const faqs = [
   },
   {
     "q": "Will I get an official TOEIC score?",
-    "a": "No. Results show your practice percent correct and actual correct count. On a full form, 75 correct out of 100 is 75%. Each short sitting also shows a score out of 25. Tigertest does not convert this into an official TOEIC score or predict a pass. Your selected goal is a personal practice target."
+    "a": "No. Results show your practice percent correct and actual correct count. On a full form, 75 correct out of 100 is 75%. Each short sitting also shows a score out of 25. Tigertest does not convert this into an official TOEIC score or predict a pass."
   },
   {
     "q": "Does this cover the whole TOEIC exam?",

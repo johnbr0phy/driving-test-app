@@ -156,22 +156,11 @@ export const DA: V2UiTranslation = {
   },
   dashboard: {
     tigerAlt: "Tigermaskot",
-
-    goalChangeTitle: "Skift dit mål",
-    goalPickHint: "Vælg et mål. Din plan er færdig, når en hel øvelsesprøve når det.",
-    keepGoal: (goal: number) => `Behold ${goal}`,
-
-    goalLabel: "Mål",
     bestLabel: "Bedste",
-    changeGoal: "Skift",
-    takeTestToSeeScore: "Tag hele prøven for at se din score",
-    goalHitShort: "Mål nået",
-    pointsToGo: (n: number) => `${n} tilbage`,
 
     stampComplete: "Gennemført!",
     stampStartHere: "Start her",
     stampKeepGoing: "Fortsæt",
-    stampGoalHit: "Mål nået!",
     stampRetake: "Tag den igen",
 
     phoneHeading: "Træn færdighed for færdighed · på din telefon",
@@ -192,8 +181,6 @@ export const DA: V2UiTranslation = {
     testSubtitleLocked: (shape: string, length: string, heldOut: boolean) =>
       `Premium · ${shape} · ${length}${heldOut ? " · aldrig i træningen" : ""}`,
     testInProgress: (sectionName: string, module: number) => `I gang · ${sectionName}, modul ${module}`,
-    testBestHit: (best: number, goal: number) => `Bedste ${best} · mål ${goal} nået`,
-    testBestToGo: (best: number, goal: number) => `Bedste ${best} · ${goal - best} til dit mål på ${goal}`,
     attempts: (n: number) => (n === 1 ? "1 forsøg" : `${n} forsøg`),
     practiceTestN: (n: number) => `Øvelsesprøve ${n}`,
 
@@ -240,16 +227,10 @@ export const DA: V2UiTranslation = {
     takeTheTest: "Tag prøven",
 
     eyebrow: (examShortName: string, testNumber: number) => `${examShortName} · Øvelsesprøve ${testNumber}`,
-    goalReachedEyebrow: "Øvelsesmål nået",
     fullMarks: "Alt rigtigt!",
-    hitYourGoal: "Du nåede dit mål!",
-    testCompleteGreen: (testNumber: number) =>
-      `Øvelsesprøve ${testNumber} er gennemført. Se den blive grøn på din oversigt.`,
+    testComplete: "Øvelsesprøven er gennemført!",
     compositeEstimate: (compositeName: string) => `${compositeName} (skøn)`,
-    scoreLabelWithGoal: (scoreLabel: string, goal: number) => `${scoreLabel} · mål ${goal}`,
-    atYourGoal: "Ved dit mål",
     vsLastAttempt: (delta: number) => `${delta >= 0 ? "+" : ""}${delta} i forhold til sidste forsøg`,
-    toYourGoal: (n: number) => `${n} til dit mål`,
     seeYourProgress: "Se dine fremskridt",
     reviewYourAnswers: "Gennemgå dine svar",
     untimedNote: "Øvelse uden tid. Dette forsøg brugte ikke prøvens tidsgrænse.",
@@ -297,9 +278,6 @@ export const DA: V2UiTranslation = {
     startADrill: "Start en træning",
 
     estimatedScore: (examShortName: string) => `Skønnet ${examShortName}-score`,
-    atYourGoalOf: (goal: string) => `Ved dit mål på ${goal}`,
-    goalToGo: (goal: string, gap: number, percent: boolean) =>
-      `Mål ${goal} · ${percent ? `${gap} point` : gap} tilbage`,
     sectionToGo: (n: number) => `${n} tilbage`,
     neededOne: (n: number) => `${n} ${spm(n)} mere for at se din score.`,
     neededSections: (parts: { needed: number; sectionShortName: string }[]) =>

@@ -80,27 +80,18 @@ export const SSCMTS: ExamV2Config = {
     { key: "grammar", name: "Grammar and Cloze", section: "s2", domains: ["mtsGrammar"], blurb: "Spotting errors, fill in the blanks, improvement, voice, narration and cloze passages." },
     { key: "vocab", name: "Vocabulary and Comprehension", section: "s2", domains: ["mtsVocab"], blurb: "Synonyms, antonyms, idioms, one-word substitution, spelling and reading passages." },
   ],
-  composite: { name: "Percent correct", min: 0, max: 100, combine: overallPercent },
-  defaultGoal: 70,
-  goalChoices: [50, 60, 70, 80, 90],
-  goalNotes: {
-    50: "A first target while you learn the question types",
-    60: "Building up: aim higher for a safety margin",
-    70: "A solid target with a margin to spare",
-    80: "Strong: ready for a good merit position",
-    90: "Topper territory",
-  },
+  composite: { name: "Percent correct", min: 0, max: 100, unit: "%", combine: overallPercent },
   testLength: "1 hr 30 min",
   copy: {
     heroSubs: [
       "Drill each topic, then take a full mock test.",
       "Master each drill first.",
       "Take Mock Test 1 to see your score.",
-      "Hit your goal on both mock tests.",
-      "Goal hit. You are ready for the SSC MTS exam.",
+      "Review your answers after each mock test.",
+      "Use your results to pick a topic to review.",
     ],
     sourceLine: "Original practice questions on the SSC MTS and Havaldar syllabus and pattern. Not affiliated with or endorsed by the Staff Selection Commission.",
     scoreNote:
-      "Percent correct across both sessions. The real exam gives 3 marks for each right answer, out of 270. Session 1 has no negative marking; Session 2 takes away 1 mark for each wrong answer. Each session has a minimum qualifying mark (30 percent for unreserved, 25 for OBC and EWS, 20 for others), merit comes from Session 2 alone, and cut-offs change every year by state, category and age group, so treat your goal as a readiness line, answer everything in Session 1, and in Session 2 guess only when you can rule out at least one option.",
+      "Percent correct across both sessions. The real exam gives 3 marks for each right answer, out of 270. Session 1 has no negative marking; Session 2 takes away 1 mark for each wrong answer. Each session has a minimum qualifying mark (30 percent for unreserved, 25 for OBC and EWS, 20 for others), merit comes from Session 2 alone, and cut-offs change every year by state, category and age group. Answer everything in Session 1, and in Session 2 guess only when you can rule out at least one option.",
   },
 };

@@ -48,6 +48,7 @@ import az305Es from "./examTranslations/az305.es.json";
 import calrbsEs from "./examTranslations/calrbs.es.json";
 import ccspDe from "./examTranslations/ccsp.de.json";
 import dkteoriDe from "./examTranslations/dkteori.de.json";
+import dkmotoDe from "./examTranslations/dkmoto.de.json";
 import pl300De from "./examTranslations/pl300.de.json";
 import pl300Fr from "./examTranslations/pl300.fr.json";
 import pl300Es from "./examTranslations/pl300.es.json";
@@ -31513,6 +31514,8 @@ const dkteori: ExamConfig = {
 
 const dkmoto: ExamConfig = {
   id: "dkmoto",
+  translations: { de: examTranslation(dkmotoDe) },
+  review: { de: "machine" },
   stateCode: "DKMOTO",
   idBase: 23700,
   slug: "/denmark-motorcycle-theory",

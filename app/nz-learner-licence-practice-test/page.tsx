@@ -9,7 +9,7 @@ import { ExamRelatedTests } from "@/components/exam/ExamRelatedTests";
 import { ExamSampleQuestions } from "@/components/exam/ExamSampleQuestions";
 import "@/lib/banks/nzroad";
 import { SITE_URL } from "@/lib/siteUrl";
-import { examOffers } from "@/lib/examSeo";
+import { examLandingAlternates, examOffers } from "@/lib/examSeo";
 
 const siteUrl = SITE_URL;
 
@@ -26,6 +26,7 @@ export const metadata: Metadata = {
     "nz learner licence test, learner licence practice test, nz road code test, road code quiz, nz theory test practice, learners licence nz, nzta learner licence test, class 1 learner licence, nz road code questions 2027",
   alternates: {
     canonical: `${siteUrl}/nz-learner-licence-practice-test`,
+    languages: examLandingAlternates("nzroad"),
   },
   openGraph: {
     title,
@@ -265,7 +266,7 @@ export default function NzLearnerLicenceLandingPage() {
         </div>
       </div>
 
-      <ExamSampleQuestions examId="nzroad" />
+      <ExamSampleQuestions examId="nzroad" guestOnly />
 
       <ExamRelatedTests examId="nzroad" />
 

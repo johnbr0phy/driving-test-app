@@ -1,9 +1,10 @@
 import { EXAMS, ExamConfig, getExamById, examBaseLanguage, examEnglishName, examLandingPath, examPracticeLanguages, examTestTotal } from "./exams";
-import type { Language, TestLanguage } from "@/i18n";
+import { isLanguage, type Language, type TestLanguage } from "@/i18n";
 import { EXAMS_V2, getExamV2 } from "./v2/registry";
 import { hasSpanishV2, v2Languages } from "./v2/languages";
 import { koreanV2Path } from "./v2/koreanLandings";
 import { japaneseV2Path } from "./v2/japaneseLandings";
+import { arabicV2Path } from "./v2/arabicLandings";
 import { frenchV2Path } from "./v2/frenchLandings";
 import { chineseV2Path } from "./v2/chineseLandings";
 import { germanV2Path } from "./v2/germanLandings";
@@ -929,6 +930,8 @@ const EXAM_BLURBS: Record<string, string> = {
 export function landingIn(test: TestCatalogEntry, lang: string): string {
   const korean = lang === "ko" && koreanV2Path(test.id);
   if (korean) return korean;
+  const arabic = lang === "ar" && arabicV2Path(test.id);
+  if (arabic) return arabic;
   const french = lang === "fr" && frenchV2Path(test.id);
   if (french) return french;
   const chinese = lang === "zh" && chineseV2Path(test.id);
@@ -978,7 +981,7 @@ const v2Entry = (exam: ExamV2Config): TestCatalogEntry => ({
   icon: exam.icon as TestCatalogEntry["icon"],
   theme: exam.id,
   languages: v2Languages(exam),
-  ...(exam.language && exam.language !== "en"
+  ...(isLanguage(exam.language) && exam.language !== "en"
     ? { language: exam.language, nativeName: exam.name, nativeShortName: exam.shortName }
     : {}),
   // Exams with a Premium tier say so on their hub card; the rest read "Free".

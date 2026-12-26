@@ -1,3 +1,4 @@
+import ar from "@/i18n/caab/ar.json";
 import fr from "@/i18n/caab/fr.json";
 import es from "@/i18n/caab/es.json";
 import { Question } from "@/types";
@@ -6,4 +7,4 @@ import { registerExamBanks } from "@/lib/examData";
 
 // The Alberta Class 7 bank. Imported for its side effect by this exam's app pages only,
 // so no other exam's pages bundle it.
-registerExamBanks({ caab: caabQuestions as Question[] }, { caab: { es, fr } });
+registerExamBanks({ caab: caabQuestions as Question[] }, { caab: { es, ar, fr } });

@@ -114,6 +114,7 @@ export function routesForExam(exam: ExamConfig, lang: TestLanguage = examBaseLan
             ? `練習セット「${set.name}」で復習する`
             : lang === "zh" ? `复习「${set.name}」`
             : lang === "ru" ? `Повторить тему «${set.name}»`
+            : lang === "ar" ? `راجع ${set.name}`
             : lang === "bn" ? `আবার অনুশীলন করুন: ${set.name}`
             : lang === "es"
             ? `Practica el grupo ${set.name}: el mismo material, hasta dominarlo`

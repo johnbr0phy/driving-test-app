@@ -1,3 +1,4 @@
+import { DmvRuleChange } from "@/components/dmv/DmvRuleChange";
 import { PracticeReview } from "@/components/exam/PracticeReview";
 import { shareImageUrl } from "@/lib/shareImageUrl";
 import { Metadata } from "next";
@@ -276,6 +277,7 @@ export default async function KoreanStateDMVPage({ params }: PageProps) {
             {state.name} DMV 필기시험 무료 연습문제 2027
           </h1>
           <PracticeReview examId={`dmv-${state.code.toLowerCase()}`} lang="ko" />
+          <DmvRuleChange code={state.code} lang="ko" />
           <p className="text-lg md:text-xl text-gray-600 dark:text-gray-300 mb-8 max-w-2xl mx-auto">
             {dmvStateHeroText("ko", state, landingInfo)}
           </p>

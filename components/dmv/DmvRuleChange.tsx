@@ -46,6 +46,16 @@ const messages = {
 type Language = keyof typeof messages;
 
 const guidance: Record<string, { url: string; text: Partial<Record<Language, string>> }> = {
+  MD: {
+    url: "https://mva.maryland.gov/your-mva-guide/businesses/bulletins-businesses/legislative-update-effective-october-1-2026",
+    text: {
+      en: "The Maryland Class C knowledge test now includes motorcycle safety awareness. Review how to share the road with motorcycles before you take the test.",
+      es: "El examen teórico de clase C de Maryland ahora incluye preguntas sobre seguridad vial y motocicletas. Repasa cómo compartir la vía con los motociclistas.",
+      vi: "Bài thi lý thuyết hạng C của Maryland hiện có câu hỏi về an toàn khi đi chung đường với xe mô tô. Hãy ôn lại nội dung này trước khi thi.",
+      ko: "메릴랜드주 C종 운전면허 필기시험에는 이제 오토바이 안전에 관한 문제가 포함됩니다. 시험 전에 오토바이와 함께 도로를 이용할 때의 안전 수칙을 복습하세요.",
+      zh: "马里兰州 C 类驾照笔试现已加入摩托车安全知识题。考前请复习与摩托车安全共用道路的注意事项。",
+    },
+  },
   WA: {
     url: "https://dol.wa.gov/about/newsroom/2026/driver-education-required-18-year-olds-starting-jan-1-2027",
     text: {

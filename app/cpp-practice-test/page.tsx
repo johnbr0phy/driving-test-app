@@ -91,7 +91,7 @@ const jsonLd = {
           name: "What does the CPP exam cover?",
           acceptedAnswer: {
             "@type": "Answer",
-            text: "The outline effective September 5, 2026 has seven domains: Core Payroll Concepts 24%, Compliance/Research and Resources 14%, Calculation of the Paycheck 22%, Payroll Process and Supporting Systems and Administration 14%, Payroll Administration and Management 10%, Audits 8% and Accounting 8%. Exams through September 3, 2027 test federal law in effect January 1, 2026.",
+            text: "The outline effective September 5, 2026 has seven domains: Core Payroll Concepts 24%, Compliance/Research and Resources 14%, Calculation of the Paycheck 22%, Payroll Process and Supporting Systems and Administration 14%, Payroll Administration and Management 10%, Audits 8% and Accounting 8%. Exams from September 5, 2026 through September 3, 2027 use federal law as of January 1, 2026. From September 4, 2027 through September 1, 2028, use federal law as of January 1, 2027.",
           },
         },
         {
@@ -253,7 +253,7 @@ export default function CppLandingPage() {
             <div>
               <h3 className="text-xl font-semibold text-gray-900 dark:text-gray-50 mb-3">1. Study the right law year</h3>
               <p>
-                Exams from September 2026 to September 2027 test federal law in effect on January 1, 2026. Learn the 2026 figures, such as the $184,500 social security wage base, and do not mix in changes made later in the year.
+                Exams from September 5, 2026 through September 3, 2027 use federal law as of January 1, 2026. From September 4, 2027 through September 1, 2028, use federal law as of January 1, 2027. The $184,500 social security wage base in these exercises is the 2026 figure.
               </p>
             </div>
             <div>
@@ -299,7 +299,7 @@ export default function CppLandingPage() {
           <div>
             <h3 className="font-semibold text-lg text-gray-900 dark:text-gray-50 mb-2">What does the CPP exam cover?</h3>
             <p className="text-gray-600 dark:text-gray-300">
-              The outline effective September 5, 2026 has seven domains: Core Payroll Concepts 24%, Compliance/Research and Resources 14%, Calculation of the Paycheck 22%, Payroll Process and Supporting Systems and Administration 14%, Payroll Administration and Management 10%, Audits 8% and Accounting 8%. Exams through September 3, 2027 test federal law in effect January 1, 2026.
+              The outline effective September 5, 2026 has seven domains: Core Payroll Concepts 24%, Compliance/Research and Resources 14%, Calculation of the Paycheck 22%, Payroll Process and Supporting Systems and Administration 14%, Payroll Administration and Management 10%, Audits 8% and Accounting 8%. Exams from September 5, 2026 through September 3, 2027 use federal law as of January 1, 2026. From September 4, 2027 through September 1, 2028, use federal law as of January 1, 2027.
             </p>
           </div>
           <div>

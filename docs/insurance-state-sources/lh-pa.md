@@ -1,11 +1,11 @@
-# Pennsylvania Life, Accident and Health producer exam (Series 16-03): sources (all accessed 2026-10-18)
+# Pennsylvania Life, Accident and Health producer exam (Series 16-03): sources (accessed 2026-10-18, delivery notice checked 2026-12-26)
 
 ## Official exam facts
 
 | Fact | Value | Source |
 |---|---|---|
 | Regulator | Pennsylvania Insurance Department, Bureau of Licensing and Enforcement (Insurance Commissioner) | PSI Candidate Information Booklet, "A Message from the Commissioner" |
-| Vendor | PSI Services LLC, at PSI test centers or by remote proctoring | Pennsylvania Insurance Department Licensing Examination Candidate Information Booklet, effective 1/22/2026: https://test-takers.psiexams.com/api/content/bulletin/7282 (PSI program page https://test-takers.psiexams.com/pain) |
+| Vendor | Since December 7, 2026, PSI offers Life Insurance, Accident and Health, and the combined Life, Accident and Health exam only at test centers in all languages. | Pennsylvania Insurance Department Licensing Examination Candidate Information Booklet, cover notice effective 12/7/2026: https://test-takers.psiexams.com/api/content/bulletin/7282 (PSI program page https://test-takers.psiexams.com/pain) |
 | Exam | "Pennsylvania Producer's Examination for Life, Accident and Health Insurance", Series 16-03 (the combination exam; single lines are 16-01 Life Insurance and Annuities and 16-02 Accident and Health, 100 items / 120 minutes each) | Booklet "Types of licenses" and fee table; outlines below |
 | Length | 150 scored items in 170 minutes, plus a small number (5 to 10) of unscored experimental items | Content outline 16-03 effective 3/1/2026: https://proctor2.psionline.com/media/programs/PAINS/16-03xx.pdf ; booklet "Experimental items" |
 | Pass mark | 70% ("you must achieve a minimum score of 70%") | Booklet "Examination content outlines" |

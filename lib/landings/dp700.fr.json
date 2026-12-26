@@ -1,0 +1,108 @@
+{
+  "metaTitle": "Examen blanc Microsoft DP-700 en français",
+  "metaDescription": "Préparez DP-700 avec 200 questions expliquées sur l’ingénierie des données avec Microsoft Fabric. Entraînez-vous par thème ou passez un examen blanc de 50 questions.",
+  "keywords": "Microsoft DP-700, l’ingénierie des données avec Microsoft Fabric, examen blanc",
+  "breadcrumb": {
+    "home": "Accueil",
+    "allTests": "Tous les examens",
+    "current": "Microsoft DP-700"
+  },
+  "h1": "Examen blanc Microsoft DP-700 en français",
+  "subtitle": "Entraînez-vous sur l’ingénierie des données avec Microsoft Fabric. Gratuit pour commencer, sans compte.",
+  "facts": {
+    "h2": "Que faut-il savoir pour DP-700 ?",
+    "answer": "Le DP-700 porte sur la mise en œuvre, la gestion et l’optimisation de solutions d’analytique dans Microsoft Fabric. Les exercices couvrent notamment les pipelines, les notebooks Spark, OneLake et les requêtes KQL.",
+    "tigertest": "Tigertest propose quatre examens blancs de 50 questions et des séries par thème. Les premiers exercices sont gratuits, les suivants nécessitent Premium.",
+    "rows": [
+      {
+        "label": "Espaces de travail, cycle de vie et sécurité",
+        "value": "14 questions sur 50"
+      },
+      {
+        "label": "Orchestration et ingestion par lots",
+        "value": "10 questions sur 50"
+      },
+      {
+        "label": "Transformation et traitement en continu",
+        "value": "10 questions sur 50"
+      },
+      {
+        "label": "Surveillance et erreurs",
+        "value": "10 questions sur 50"
+      },
+      {
+        "label": "Optimisation des performances",
+        "value": "6 questions sur 50"
+      }
+    ],
+    "footnote": "Cette répartition concerne les examens blancs de Tigertest. Le nombre de bonnes réponses ne donne pas le score officiel de Microsoft.",
+    "source": {
+      "name": "Microsoft Learn · DP-700",
+      "url": "https://learn.microsoft.com/en-us/credentials/certifications/fabric-data-engineer-associate/"
+    }
+  },
+  "howItWorks": {
+    "h2": "Comment utiliser les exercices",
+    "cards": [
+      {
+        "h3": "Révisez un thème",
+        "p": "Commencez par les rôles des espaces de travail et les autorisations sur les données."
+      },
+      {
+        "h3": "Passez un examen blanc",
+        "p": "Répondez aux 50 questions, puis repérez les thèmes qui vous ont coûté des points."
+      },
+      {
+        "h3": "Reprenez vos erreurs",
+        "p": "Reprenez les scénarios manqués et identifiez le réglage qui change le résultat."
+      }
+    ]
+  },
+  "topics": {
+    "h2": "Thèmes de révision",
+    "p": "Chaque examen blanc combine les thèmes suivants.",
+    "items": [
+      "Espaces de travail, cycle de vie et sécurité",
+      "Orchestration et ingestion par lots",
+      "Transformation et traitement en continu",
+      "Surveillance et erreurs",
+      "Optimisation des performances"
+    ]
+  },
+  "howToPass": {
+    "h2": "Comment départager les réponses",
+    "steps": [
+      {
+        "h3": "Situez la ressource",
+        "p": "Distinguez l’espace de travail qui contient un élément et la capacité qui fournit ses ressources de calcul."
+      },
+      {
+        "h3": "Suivez les données",
+        "p": "Pour une copie incrémentielle, repérez le dernier filigrane, la nouvelle borne et le moment où celle-ci est enregistrée."
+      },
+      {
+        "h3": "Vérifiez la sortie attendue",
+        "p": "En KQL, max() renvoie la valeur maximale. Pour obtenir aussi les autres colonnes de la ligne correspondante, examinez arg_max()."
+      }
+    ]
+  },
+  "faqTitle": "Questions fréquentes",
+  "faqs": [
+    {
+      "q": "Un déploiement copie-t-il les données du modèle sémantique ?",
+      "a": "Le déploiement copie la définition du modèle. Actualisez ensuite le modèle dans l’étape cible pour charger ses données."
+    },
+    {
+      "q": "Une mise à jour Git permet-elle de choisir les éléments à synchroniser ?",
+      "a": "La mise à jour synchronise toute la branche avec son dernier commit. Le choix d’éléments est possible lors de la validation ou de l’annulation."
+    },
+    {
+      "q": "Puis-je changer la langue du test ?",
+      "a": "Oui. Dans les réglages de ce test, choisissez le français, l’anglais ou l’espagnol. Le pays et la langue du site restent inchangés."
+    }
+  ],
+  "finalCta": {
+    "h2": "Essayez un examen blanc en français",
+    "p": "Répondez à 50 questions, puis consultez vos résultats."
+  }
+}

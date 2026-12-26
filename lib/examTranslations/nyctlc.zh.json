@@ -1,0 +1,48 @@
+{
+  "landingPath": "/zh/moni-kaoshi/nyc-tlc",
+  "locale": "zh-Hans",
+  "name": "纽约市 TLC 司机执照简体中文模拟考试",
+  "shortName": "纽约市 TLC 司机",
+  "examLabel": "TLC 考试",
+  "fullName": "纽约市出租车和礼宾车委员会（TLC）司机执照",
+  "trainingSets": {
+    "1": {
+      "name": "执照与车辆规定",
+      "weightLabel": "每套 50 题中占 15 题"
+    },
+    "2": {
+      "name": "乘客服务与无障碍出行",
+      "weightLabel": "每套 50 题中占 14 题"
+    },
+    "3": {
+      "name": "零死亡愿景与安全驾驶",
+      "weightLabel": "每套 50 题中占 11 题"
+    },
+    "4": {
+      "name": "纽约市地理",
+      "weightLabel": "每套 50 题中占 10 题"
+    }
+  },
+  "categoryLabels": {
+    "nycLicensing": "执照与司机职责",
+    "nycVehicle": "车辆与设备",
+    "nycOperations": "乘客服务与营运",
+    "nycAccessibility": "无障碍出行与轮椅无障碍车辆（WAV）服务",
+    "nycSafety": "零死亡愿景与安全驾驶",
+    "nycGeography": "纽约市地理"
+  },
+  "copy": {
+    "guestPrompt": "以保存 TLC 练习成绩和错题",
+    "trainingHeading": "按主题练习",
+    "trainingSub": "学习执照与车辆规定、乘客服务、无障碍出行、安全驾驶和纽约市地理知识。",
+    "testsHeading": "TLC 模拟考试 · 每套 50 题，练习目标为 70%",
+    "heroSubs": [
+      "四组主题练习，四套模拟试卷。先从执照与车辆规定开始。",
+      "选一组主题练习，看看怎样运用司机须遵守的规定。",
+      "完成一套模拟试卷，查看各主题的得分。",
+      "先复习错题，再做下一套试卷。",
+      "回顾四套模拟试卷的成绩。"
+    ],
+    "sourceLine": "题目由 Tigertest 根据 TLC 官方资料独立编写。模拟试卷比正式考试短，可配合规定的课堂培训和轮椅无障碍车辆（WAV）实操培训使用。"
+  }
+}

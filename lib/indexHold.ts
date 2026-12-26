@@ -165,6 +165,8 @@ export const HELD_FROM_INDEX: readonly string[] = [
   "/zh/moni-kaoshi/esthetician-mi",
   "/zh/moni-kaoshi/esthetician-pa",
   "/zh/moni-kaoshi/cosmetology-tx",
+  "/zh/moni-kaoshi/california-rbs",
+  "/zh/moni-kaoshi/nyc-tlc",
   "/zh/moni-kaoshi/az-900",
   "/zh/moni-kaoshi/aws-ai-practitioner",
   "/zh/moni-kaoshi/aws-solutions-architect-professional",

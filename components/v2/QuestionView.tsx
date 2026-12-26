@@ -32,9 +32,9 @@ interface Props {
   /** Shown above the stem, e.g. "Question 4 of 27". */
   label?: string;
   focusOnChange?: boolean;
-  /** Shown once revealed, between the choices and the feedback (v1 puts Next Question here). */
+  /** Shown below the explanation once revealed (Next Question in drills). */
   actions?: React.ReactNode;
-  /** Shown under the feedback once revealed (Report this question). */
+  /** Shown below the actions once revealed (Report this question). */
   footer?: React.ReactNode;
   /** List-sized text and choices (stats rows, results review), not the full training size. */
   compact?: boolean;
@@ -236,7 +236,6 @@ export function QuestionView({ question, stimulus, optionOrder, answer, onAnswer
       <div role="status" aria-atomic="true" className="sr-only">{reveal && <>{correct ? t.srCorrect : t.srNotQuite}<span lang={textLang}>{relabelChoices(question.explanation, optionOrder)}</span></>}</div>
       {reveal && (
         <div className={compact ? "mt-3 space-y-3" : "mt-4 md:mt-6 space-y-3 md:space-y-4"}>
-          {actions}
           <AnswerFeedback correct={correct} title={correct ? t.correct : t.notQuite}>
             <RichText lang={textLang} text={relabelChoices(question.explanation, optionOrder)} />
             {tr?.explanation && (
@@ -245,6 +244,7 @@ export function QuestionView({ question, stimulus, optionOrder, answer, onAnswer
               </div>
             )}
           </AnswerFeedback>
+          {actions}
           {footer}
         </div>
       )}

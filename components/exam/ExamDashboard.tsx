@@ -14,7 +14,7 @@ import { practiceStepComplete } from "@/lib/examScoring";
 // and miss drill. The last half of the dashboard is Premium
 // (lib/examLocks.ts); everything before them is free.
 
-import { examStepGroups } from "@/lib/examLocks";
+import { examStepGroups, examSteps } from "@/lib/examLocks";
 import { Suspense, useEffect, useRef, useState } from "react";
 import { useRouter } from "next/navigation";
 import Link from "next/link";
@@ -25,7 +25,7 @@ import { GuestSaveCard, v1GuestCounts } from "@/components/GuestSaveCard";
 import { useAuth } from "@/contexts/AuthContext";
 import { useHydration } from "@/hooks/useHydration";
 import { useTranslation } from "@/contexts/LanguageContext";
-import { ProgressBanner } from "@/components/dashboard/ProgressBanner";
+import { ProgressBanner, type StepAction } from "@/components/dashboard/ProgressBanner";
 import { ProgressCard, Collapse } from "@/components/dashboard/ProgressCard";
 import { useWalletPreload } from "@/hooks/useWalletPreload";
 import { AttemptChart, sessionsToAttemptPoints } from "@/components/AttemptChart";
@@ -225,8 +225,8 @@ function ExamDashboardContent({ exam: source }: { exam: ExamConfig }) {
     exam.id, completedPractice, parts.length + routes.testIds.length, trainingSets, firstQuestion,
     hydrated && !authLoading && (!user || firestoreLoaded), restoreFirstQuestion,
   );
-  const justStarted = first === 1 && !completedPractice &&
-    (guestProgress ?? v1GuestCounts(exam.stateCode, completedTests, trainingAnswerHistory)).answered === 1;
+  const answered = (guestProgress ?? v1GuestCounts(exam.stateCode, completedTests, trainingAnswerHistory)).answered;
+  const justStarted = first === 1 && !completedPractice && answered === 1;
   const anyProgress =
     completedSteps > 0 ||
     exam.trainingSets.some((s) => hydrated && getTrainingSetProgress(s.id).correct > 0);
@@ -237,6 +237,27 @@ function ExamDashboardContent({ exam: source }: { exam: ExamConfig }) {
   // block (premiumFrom) shows its free steps first. Only the order on screen
   // changes: progress is stored by set and test ID.
   const stepGroups = examStepGroups(exam);
+  const partAction = (p: TrainingPart): StepAction => {
+    const title = trainingPartName(p, interfaceLang);
+    const n = p.set.setNumber;
+    return locks.partLocked(p)
+      ? { title, onClick: () => paywall.open(`set_${n}`, title) }
+      : { title, href: routes.training(n, p.partCount > 1 ? p.part : undefined) };
+  };
+  const testAction = (testId: number): StepAction => {
+    const n = routes.displayTestNumber(testId);
+    const mock = isMockTest(exam, n);
+    const stateLabel = routes.stateTestLabel?.(testId);
+    const title = stateLabel ? `🎯 ${stateLabel}` : mock ? ui.mockN(n - exam.testCount) : exam.testCount === 1 ? ui.fullLengthExam : ui.testN(n);
+    return locks.testLocked(testId)
+      ? { title, onClick: () => paywall.open(`test_${n}`, stateLabel ?? (mock ? `Full-length mock ${n - exam.testCount}` : `Practice Test ${n}`)) }
+      : { title, href: routes.test(testId) };
+  };
+  // The opener can belong to a later topic. Follow the first unfinished
+  // row in display order, independent of the number of green segments.
+  const next = progressLoaded ? examSteps(exam).find((step) =>
+    step.kind === "part" ? !partProgress(step.part).complete : !testComplete(step.testId)
+  ) : undefined;
 
   // One card per training step and per practice test; the list below puts
   // them in order.
@@ -245,16 +266,14 @@ function ExamDashboardContent({ exam: source }: { exam: ExamConfig }) {
     const progress = partProgress(p);
     const isStartHere = justStarted ? stepNumber === 2 : stepNumber === 1 && !anyProgress;
     const rowId = `training-${def.setNumber}-${p.part}`;
-    const locked = locks.partLocked(p);
-    const partTitle = trainingPartName(p, interfaceLang);
+    const action = partAction(p);
     return (
       <div id={rowId} className={`scroll-mt-24 rounded-lg ${highlightedStep === rowId ? "ring-2 ring-green-500 ring-offset-4 ring-offset-white dark:ring-offset-gray-950" : ""}`}>
         <ProgressCard
-          title={partTitle}
-          isPremiumLocked={locked}
+          {...action}
+          isPremiumLocked={!!action.onClick}
           unlockRef={unlockRef}
-          onClick={locked ? () => paywall.open(`set_${def.setNumber}`, partTitle) : undefined}
-          subtitle={def.weightLabel ? `${progress.correct}/${progress.total} · ${def.weightLabel}` : `${progress.correct}/${progress.total}`}
+          subtitle={t("results.chipCorrect").replace("{{score}}", String(progress.correct)).replace("{{total}}", String(progress.total))}
           completed={progress.complete}
           stepNumber={stepNumber}
           stamp={
@@ -266,7 +285,6 @@ function ExamDashboardContent({ exam: source }: { exam: ExamConfig }) {
                   ? { label: t("dashboard.stampContinue"), color: "amber" as const }
                   : undefined
           }
-          href={locked ? undefined : routes.training(def.setNumber, p.partCount > 1 ? p.part : undefined)}
         />
       </div>
     );
@@ -278,7 +296,7 @@ function ExamDashboardContent({ exam: source }: { exam: ExamConfig }) {
     const bestRaw = stats?.bestScore ?? null;
     const len = testLength(testId);
     const mock = isMockTest(exam, n);
-    const stateLabel = routes.stateTestLabel?.(testId);
+    const action = testAction(testId);
     const bestPct = bestRaw !== null ? Math.round((bestRaw / len) * 100) : null;
     const completed = testComplete(testId);
     const current = hydrated ? getCurrentTest(testId) : undefined;
@@ -296,7 +314,7 @@ function ExamDashboardContent({ exam: source }: { exam: ExamConfig }) {
     const stillMissed = testMisses?.drillable ?? 0;
     const missNote = testMissNote(testMisses);
     // Never true once the test has an attempt or is in progress.
-    const locked = locks.testLocked(testId);
+    const locked = !!action.onClick;
 
     // The translated string only covers 50-question tests (ham has 35, CA real estate 150).
     const minutes = statePaperAt(exam, n)?.minutes ?? (mock ? exam.mockExams?.minutes : undefined);
@@ -324,17 +342,17 @@ function ExamDashboardContent({ exam: source }: { exam: ExamConfig }) {
     return (
       <div id={`test-${n}`} className={`scroll-mt-24 rounded-lg ${highlightedStep === `test-${n}` ? "ring-2 ring-green-500 ring-offset-4 ring-offset-white dark:ring-offset-gray-950" : ""}`}>
         <ProgressCard
-          title={stateLabel ? `🎯 ${stateLabel}` : mock ? ui.mockN(n - exam.testCount) : exam.testCount === 1 ? ui.fullLengthExam : ui.testN(n)}
+          title={action.title}
           subtitle={subtitle}
           completed={completed}
           stepNumber={stepNumber}
           stamp={stamp}
           isPremiumLocked={locked}
           unlockRef={unlockRef}
-          href={locked || hasAttempts ? undefined : routes.test(testId)}
+          href={hasAttempts ? undefined : action.href}
           onClick={
             locked
-              ? () => paywall.open(`test_${n}`, stateLabel ?? (mock ? `Full-length mock ${n - exam.testCount}` : `Practice Test ${n}`))
+              ? action.onClick
               : hasAttempts
                 ? () => setExpandedTest(isExpanded ? null : testId)
                 : undefined
@@ -454,6 +472,9 @@ function ExamDashboardContent({ exam: source }: { exam: ExamConfig }) {
           <ProgressBanner
             done={completedSteps}
             total={totalSteps}
+            welcome={justStarted || (!anyProgress && !answered)}
+            questions={ui.questionsCount(parts.reduce((sum, p) => sum + p.size, 0))}
+            next={next && (next.kind === "part" ? partAction(next.part) : testAction(next.testId))}
             lang={lang}
             locale={exam.locale}
             tiger={(expression) => getTigerAsset(exam.id, expression)}

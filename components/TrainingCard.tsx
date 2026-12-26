@@ -124,10 +124,6 @@ export function TrainingCard({
         <div role="status" aria-atomic="true" className="sr-only">{answered ? `${isCorrect ? t("trainingCard.correct") : t("trainingCard.incorrect")} ${question.correctAnswer}: ${options.find(o => o.letter === question.correctAnswer)?.text}. ${question.explanation}` : ""}</div>
         {answered && (
           <div className="space-y-3 md:space-y-4">
-            <Button onClick={onNext} className="w-full bg-black dark:bg-white text-white dark:text-gray-900 hover:bg-gray-800 dark:hover:bg-gray-200" size="lg">
-              {t("trainingCard.nextQuestion")}
-            </Button>
-
             <div
               className={`p-3 md:p-4 rounded-lg ${
                 isCorrect ? "bg-green-50 dark:bg-green-950 border border-green-200 dark:border-green-800" : "bg-red-50 dark:bg-red-950 border border-red-200 dark:border-red-800"
@@ -145,6 +141,9 @@ export function TrainingCard({
                 <ExplanationDiagram questionId={question.questionId} />
               </p>
             </div>
+            <Button onClick={onNext} className="w-full bg-black dark:bg-white text-white dark:text-gray-900 hover:bg-gray-800 dark:hover:bg-gray-200" size="lg">
+              {t("trainingCard.nextQuestion")}
+            </Button>
             {reportExamId && (
               <ReportExamQuestion
                 key={question.questionId}

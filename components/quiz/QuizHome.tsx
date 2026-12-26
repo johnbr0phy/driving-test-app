@@ -147,6 +147,11 @@ export function QuizHome({ code, initial }: { code: string; initial: QuizPublic 
   const completedSteps = setProgress.filter((p) => p.complete).length + (testPassed ? 1 : 0);
   const totalSteps = sets.length + 1;
   const anyProgress = mastered > 0 || progress.tests.length > 0 || inProgress;
+  const practiceHref = (n: number) => sets.length === 1 ? `${quizPath(code)}/practice` : `${quizPath(code)}/practice?set=${n}`;
+  const nextSet = sets.find((_, i) => !setProgress[i].complete);
+  const next = nextSet
+    ? { title: nextSet.name, href: practiceHref(nextSet.n) }
+    : !testPassed ? { title: c.mock, href: `${quizPath(code)}/test` } : undefined;
 
   const passMark = `${c.passLine} ${quiz.passPct}%`;
   let testSubtitle = `${c.count(testSize)} · ${passMark}`;
@@ -223,9 +228,12 @@ export function QuizHome({ code, initial }: { code: string; initial: QuizPublic 
 
         {/* Hero card with progress */}
         <div className="rounded-xl bg-white dark:bg-gray-900 border border-gray-100 dark:border-gray-800 p-4 mb-6">
-          <ProgressBanner done={completedSteps} total={totalSteps} lang={language} title={quiz.title} tiger={getSiteTigerAsset} />
+          <ProgressBanner
+            done={completedSteps} total={totalSteps} lang={language} title={quiz.title} tiger={getSiteTigerAsset}
+            welcome={!anyProgress} questions={c.count(total)} next={hydrated ? next : undefined}
+          />
           <p className="mt-3 pt-3 border-t border-gray-100 dark:border-gray-800 text-xs text-gray-500 dark:text-gray-400">
-            {mine ? c.yourQuiz : c.author(owner)} · {c.count(total)}{playerLine}
+            {mine ? c.yourQuiz : c.author(owner)}{playerLine}
           </p>
           {mine && (
             <div className="mt-3 flex flex-wrap gap-2">
@@ -268,7 +276,7 @@ export function QuizHome({ code, initial }: { code: string; initial: QuizPublic 
                         ? { label: t("common.continue"), color: "amber" }
                         : undefined
                 }
-                href={sets.length === 1 ? `${quizPath(code)}/practice` : `${quizPath(code)}/practice?set=${set.n}`}
+                href={practiceHref(set.n)}
               />
             );
           })}

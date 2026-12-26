@@ -1,0 +1,2400 @@
+{
+  "overlay": {
+    "questions": {
+      "PMP-T1-001": {
+        "stem": "Lies die Fallstudie. Wie solltest du die Schichtleitungen am größten Standort einbinden?",
+        "explanation": "Die Schichtleitungen wurden bei der Stakeholderanalyse übersehen und beeinflussen nun viele Benutzer. Wer sie einbindet, ihnen zuhört und sie an Tests beteiligt, stärkt ihre Eigenverantwortung und kann echte Ablaufprobleme erkennen. Autorität, zugesandte Unterlagen oder bloßes Abwarten gehen auf ihre Bedenken nicht ein.",
+        "options": [
+          "Die Einführung bis zu ihrer Zustimmung verschieben",
+          "Den prognostizierten Nutzen aus dem Business Case mitteilen",
+          "Ihre Bedenken zur Kommissionierung gemeinsam in einem Pilotversuch prüfen",
+          "Eine Unterrichtung über die Einführungserwartungen durch den VP organisieren"
+        ],
+        "skillLabel": "Stakeholder einbinden"
+      },
+      "PMP-T1-002": {
+        "stem": "Lies die Fallstudie. Warum für die Infrastruktur prädiktiv und für die Software agil vorgehen?",
+        "explanation": "Ein hybrider Ansatz passt das Vorgehen an jeden Teil der Arbeit an. Stabile bauliche Arbeiten mit hohen Änderungskosten eignen sich für prädiktive Planung, Software mit erst bei Nutzung erkennbaren Anforderungen für Iterationen. Die anderen Antworten verallgemeinern zu stark oder verkennen den Zweck der Wahl.",
+        "options": [
+          "Prädiktiv kostet die Hardware weniger und agil wird die Software schneller geliefert",
+          "Der Installationsvertrag verbietet agile Methoden und für Software gibt es keinen solchen Vertrag",
+          "Bei agiler Softwareentwicklung braucht nur die Infrastruktur Fertigstellungswertberichte",
+          "Die Infrastrukturanforderungen sind stabil und Benutzerrückmeldungen präzisieren die Softwareanforderungen"
+        ],
+        "skillLabel": "Integrierter Plan und Lieferansatz"
+      },
+      "PMP-T1-003": {
+        "stem": "Lies die Fallstudie. Wie hoch ist der Kostenleistungsindex (CPI) für die Infrastruktur am Ende von Monat 6? Runde auf zwei Nachkommastellen. Gib nur die Zahl mit Dezimalpunkt ein.",
+        "explanation": "CPI = EV / AC = 360.000 / 450.000 = 0,80. Jeder ausgegebene Dollar erbringt nur 80 Cent an geplantem Wert, also ist das Budget überschritten. Mit SPI = EV / PV = 360.000 / 400.000 = 0,90 liegt das Teilprojekt auch hinter dem Terminplan.",
+        "skillLabel": "Finanzen planen und steuern"
+      },
+      "PMP-T1-004": {
+        "stem": "Lies die Fallstudie. Der Sponsor möchte einen unfertigen vierten Standort ins Infrastrukturteilprojekt aufnehmen. Was solltest du tun?",
+        "explanation": "Änderungen des festgelegten Umfangs mit Folgen für einen Festpreisvertrag erfordern auch auf Wunsch des Sponsors eine Auswirkungsanalyse und Änderungssteuerung. Direktes Hinzufügen umgeht das Verfahren. Mehrarbeit ohne Mehrvergütung zu erwarten missachtet den Vertrag. Auch prädiktiv geplanter Umfang lässt sich im vorgesehenen Verfahren ändern.",
+        "options": [
+          "Ablehnen, weil der prädiktive Umfang bereits als Basisplan festgelegt ist",
+          "Auswirkungen auf Vertrag und Basisplan prüfen und formelle Genehmigung beantragen",
+          "Die Installation zum bisherigen Festpreis verlangen",
+          "Den Standort aufgrund der Zustimmung des Sponsors in den Terminplan aufnehmen"
+        ],
+        "skillLabel": "Änderungen managen und steuern"
+      },
+      "PMP-T1-005": {
+        "stem": "Lies die Fallstudie. Wie gehst du mit dem Ausscheiden des Technikers um?",
+        "explanation": "Der Weggang gefährdet den Infrastrukturterminplan. Analysiere das Risiko und vereinbare mit dem Auftragnehmer etwa Ersatz oder eine geänderte Reihenfolge. Auch beim Festpreis schaden Verzögerungen dem Projekt des Käufers. Eine Strafe vor Vertragsverletzung ist verfrüht. Ungeschulte Kräfte für zertifizierungspflichtige Arbeiten schaffen neue Risiken.",
+        "options": [
+          "Das Risiko erfassen und mit dem Installationsunternehmen eine Reaktion erarbeiten",
+          "Das Lagerteam mit der Netzwerkverkabelung beauftragen",
+          "Die Personalfrage ganz dem Festpreisauftragnehmer überlassen",
+          "Sofort eine Vertragsstrafe für die erwartete Verzögerung verlangen"
+        ],
+        "skillLabel": "Risiken planen und managen"
+      },
+      "PMP-T1-006": {
+        "stem": "Zwei erfahrene Entwickler streiten im Stand-up über den Datenbankentwurf. Es wird persönlich. Was solltest du zuerst tun?",
+        "explanation": "Gemeinsame Problemlösung geht an die Konfliktursache und schützt die Beziehung. Die Verlagerung hält das Stand-up kurz. Ein erzwungener Architekturentscheid beendet den Streit, lässt aber den Dissens bestehen. Aufschub bis zur Retrospektive ist Rückzug. Erst nach einem eigenen Lösungsversuch eskaliert die Projektleitung an Vorgesetzte.",
+        "options": [
+          "Ihre Vorgesetzten über das Verhalten informieren",
+          "Den Architekten zwischen den Entwürfen entscheiden lassen",
+          "Das Thema für die nächste Retrospektive vormerken",
+          "Die Debatte unterbrechen und mit beiden in vertraulichem Rahmen sprechen"
+        ],
+        "skillLabel": "Konflikte lösen"
+      },
+      "PMP-T1-007": {
+        "stem": "Der Projektauftrag ist genehmigt und du übernimmst die Projektleitung. Was folgt als Nächstes?",
+        "explanation": "Die Identifikation der Stakeholder beginnt sofort nach Genehmigung des Projektauftrags, weil ihre Bedürfnisse alle weiteren Pläne prägen. Basisplan und detaillierte Kostengenehmigung folgen der Planung. Frühere Erfahrungen helfen, ersetzen aber die Kenntnis der Stakeholder nicht.",
+        "options": [
+          "Kostenschätzungen vom Sponsor genehmigen lassen",
+          "Ein Stakeholderregister erstellen",
+          "Den Terminbasisplan festlegen und Ressourcen anfordern",
+          "Erfahrungen früherer Projektleiter sammeln"
+        ],
+        "skillLabel": "Stakeholder einbinden"
+      },
+      "PMP-T1-008": {
+        "stem": "Welche Risiken decken Risikoreserven und Managementreserven jeweils ab?",
+        "explanation": "Risikoreserven für bekannte Risiken (bekannte Unbekannte) gehören zum Kostenbasisplan und werden von der Projektleitung verwaltet. Managementreserven für unvorhergesehene Arbeiten (unbekannte Unbekannte) liegen im Gesamtbudget außerhalb des Basisplans und erfordern eine Managementgenehmigung.",
+        "options": [
+          "Unbekannte und identifizierte Risiken",
+          "Terminverzögerungen und Kostenüberschreitungen bei der Beschaffung",
+          "Identifizierte und unbekannte Risiken",
+          "Beide dieselben Risiken"
+        ],
+        "skillLabel": "Finanzen planen und steuern"
+      },
+      "PMP-T1-009": {
+        "stem": "Ein Stakeholder beantragt eine Änderung eines als Basis festgelegten Entwurfs. Was kommt bei einem prädiktiven Projekt zuerst?",
+        "explanation": "Bei der integrierten Änderungssteuerung bewertet die Projektleitung zuerst die Auswirkungen, damit der Änderungsausschuss fundiert entscheiden kann. Umsetzung, Ablehnung oder Genehmigungsantrag vor der Analyse umgehen das Verfahren.",
+        "options": [
+          "Die Zustimmung des Sponsors zur Umsetzung einholen",
+          "Den gewünschten geänderten Entwurf herausgeben",
+          "Die Auswirkungen der Änderung analysieren",
+          "Den Antrag zum Schutz des Umfangs schließen"
+        ],
+        "skillLabel": "Änderungen managen und steuern"
+      },
+      "PMP-T1-010": {
+        "stem": "Ein Kunde erwartet Änderungen der App-Funktionen und kann frühe Versionen wöchentlich prüfen. Welches Vorgehen passt?",
+        "explanation": "Unklare und wechselnde Anforderungen bei verfügbarem Kunden sind typisch für adaptives Vorgehen. Prädiktive Ansätze und einmalige Lieferung setzen früh festlegbare Anforderungen voraus, was dieser Kunde nicht leisten kann.",
+        "options": [
+          "Kurze Zyklen mit Kundenreviews",
+          "Fester Umfang mit Zwischenprüfungen",
+          "Kurze Zyklen mit abschließender Kundenprüfung",
+          "Fester Umfang mit Endabnahme"
+        ],
+        "skillLabel": "Integrierter Plan und Lieferansatz"
+      },
+      "PMP-T1-011": {
+        "stem": "Du kaufst eine Standardinstallation von Software ein. Der Umfang ist vollständig definiert und der Verkäufer soll das Risiko von Kostenüberschreitungen tragen. Welcher Vertrag passt am besten?",
+        "explanation": "Ein Vertrag mit festem Preis (FFP) verlagert das Kostenrisiko auf den Verkäufer und eignet sich bei klarem Umfang. Bei Kostenerstattungs- und Zeit-und-Material-Verträgen trägt der Käufer den Großteil des Kostenrisikos.",
+        "options": [
+          "Zeit und Material",
+          "Festpreis ohne Anpassung",
+          "Kostenerstattung plus feste Vergütung",
+          "Kostenerstattung plus prozentualer Kostenaufschlag"
+        ],
+        "skillLabel": "Beschaffung planen und steuern"
+      },
+      "PMP-T1-012": {
+        "stem": "Die Testumgebung einer anderen Abteilung ist eine Woche überfällig. Unfertige Storys häufen sich. Was solltest du tun?",
+        "explanation": "Hindernisse zu beseitigen gehört zum Kern dienender Führung. Die Projektleitung bezieht die zuständige Stelle ein und macht das Hindernis sichtbar. Neue Arbeit erhöht den Bestand angefangener Arbeit, passives Warten erhält die Blockade und Storys sind erst mit Erfüllung der Definition of Done fertig.",
+        "options": [
+          "Neue Storys beginnen, um das Team auszulasten",
+          "Auf die Einrichtung durch die zuständige Abteilung warten",
+          "Das Hindernis nachverfolgen und gemeinsam beseitigen",
+          "Storys nach Programmierende als fertig markieren"
+        ],
+        "skillLabel": "Hindernisse beseitigen und Probleme bearbeiten"
+      },
+      "PMP-T1-013": {
+        "stem": "Dein neues hybrides Team arbeitet in drei Ländern. Besprechungen beginnen spät, Menschen reden durcheinander und einige schweigen. Was solltest du tun?",
+        "explanation": "Selbst erarbeitete Grundregeln in der Teamcharta finden viel mehr Zustimmung als vorgegebene Regeln. Schulung kann später helfen, löst aber die aktuellen Probleme der Zusammenarbeit nicht. Verhaltensprotokolle für Vorgesetzte schaden dem Vertrauen.",
+        "options": [
+          "Monatlich Anwesenheits- und Verhaltensprotokolle an Vorgesetzte senden",
+          "Das Team beim Erarbeiten von Grundregeln für die Teamcharta unterstützen",
+          "Zu Beginn jeder Besprechung deine eigenen Regeln wiederholen",
+          "Die Personalabteilung um interkulturelles Training bitten"
+        ],
+        "skillLabel": "Das Projektteam führen"
+      },
+      "PMP-T1-014": {
+        "stem": "Wähle anhand einer Macht-Interesse-Matrix für jeden Stakeholder die passende Einbindung.",
+        "explanation": "Bei großer Macht und hohem Interesse eng einbinden, bei großer Macht und geringem Interesse zufriedenstellen. Bei geringer Macht und hohem Interesse informiert halten, bei geringer Macht und geringem Interesse mit minimalem Aufwand beobachten.",
+        "rows": [
+          "Der Sponsor kontrolliert das Budget und prüft wöchentlich den Fortschritt",
+          "Ein Regionaldirektor kann das Projekt stoppen, zeigt aber selten Interesse",
+          "Lagerkräfte nutzen das System täglich, können Projektentscheidungen aber nicht ändern",
+          "Eine kaum betroffene Abteilung mit wenig Einfluss auf das Projekt"
+        ],
+        "columns": [
+          "Eng einbinden",
+          "Zufriedenstellen",
+          "Informiert halten",
+          "Beobachten"
+        ],
+        "skillLabel": "Stakeholder einbinden"
+      },
+      "PMP-T1-015": {
+        "stem": "Ein Projekt hat ein Gesamtbudget von \\$300.000 und einen Kostenleistungsindex von 0,75. Wie hoch sind bei gleichbleibender Kostenleistung die geschätzten Gesamtkosten bei Abschluss? Gib nur die Zahl ohne Trennzeichen oder Währungssymbol ein.",
+        "explanation": "EAC = BAC / CPI = 300.000 / 0,75 = 400.000. Bleibt die bisherige Leistung voraussichtlich gleich, ergibt das Budget geteilt durch den CPI die prognostizierten Gesamtkosten.",
+        "skillLabel": "Finanzen planen und steuern"
+      },
+      "PMP-T1-016": {
+        "stem": "Der Änderungsausschuss genehmigt ein neues Berichtsmodul. Was solltest du als Nächstes tun?",
+        "explanation": "Eine genehmigte Änderung wird in Projektmanagementplan und Basispläne aufgenommen, umgesetzt und den Stakeholdern mitgeteilt. Bei verzögerter Aktualisierung ist der Basisplan falsch. Die Genehmigung liegt schon vor.",
+        "options": [
+          "Basispläne und Pläne aktualisieren, umsetzen und informieren",
+          "Eine zweite Genehmigung des Antragstellers einholen",
+          "Ein Problem erfassen und auf Anweisungen des Sponsors warten",
+          "Sofort umsetzen und Pläne am Phasenende überarbeiten"
+        ],
+        "skillLabel": "Änderungen managen und steuern"
+      },
+      "PMP-T1-017": {
+        "stem": "Eine Brücke ist städtisch genehmigt, hat baurechtlich definierte Anforderungen und hohe Änderungskosten während des Baus. Welches Vorgehen passt am besten?",
+        "explanation": "Stabile, klare Anforderungen und hohe Änderungskosten sprechen für prädiktives Vorgehen. Eine echte Brücke iterativ in mehreren Versionen oder ohne Plan zu bauen ist unpraktisch und unsicher.",
+        "options": [
+          "Prädiktives Vorgehen mit detaillierten Basisplänen",
+          "Agile Lieferung in zweiwöchigen Sprints",
+          "Kanban mit Fokus auf laufende Arbeiten",
+          "Iterativer Bau aufeinanderfolgender Versionen"
+        ],
+        "skillLabel": "Integrierter Plan und Lieferansatz"
+      },
+      "PMP-T1-018": {
+        "stem": "Ein Spezialist muss nächste Woche beginnen. Der Umfang der Diagnosearbeiten steht nicht fest. Welcher Vertrag passt?",
+        "explanation": "Zeit-und-Material-Verträge eignen sich für kleine, dringende Arbeiten mit noch unklarem Umfang. Eine Kostenobergrenze begrenzt das Käuferrisiko. Festpreisverträge erfordern einen hier noch nicht definierten Umfang.",
+        "options": [
+          "Pauschalpreis mit Leistungsanreiz",
+          "Festpreis ohne Anpassung",
+          "Zeit und Material zu festen Sätzen",
+          "Pauschalpreis mit wirtschaftlicher Preisanpassung"
+        ],
+        "skillLabel": "Beschaffung planen und steuern"
+      },
+      "PMP-T1-019": {
+        "stem": "Ein Entwickler hat in diesem Sprint dreimal die vorgeschriebene Prüfung durch Kollegen umgangen. Wie reagierst du?",
+        "explanation": "Bei Verstößen gegen Grundregeln steht zuerst ein respektvolles vertrauliches Gespräch über Vereinbarung und Folgen an. Öffentliches Befragen stellt die Person bloß. Rechteentzug oder Einschaltung des Linienvorgesetzten kommen erst nach einem erfolglosen direkten Gespräch infrage.",
+        "options": [
+          "Für die nächste Leistungsbeurteilung vormerken",
+          "Vereinbarung und Auswirkungen unter vier Augen besprechen",
+          "In der Retrospektive eine Erklärung verlangen",
+          "Den Administrator um Entzug der Merge-Rechte bitten"
+        ],
+        "skillLabel": "Konflikte lösen"
+      },
+      "PMP-T1-020": {
+        "stem": "Eine Abteilungsleiterin lehnt dein agiles Projekt ab und verbietet ihrem Personal die Teilnahme an Story-Workshops. Was kommt zuerst?",
+        "explanation": "Um eine ablehnende Stakeholderin einzubinden, musst du zuerst ihre Bedenken verstehen. Vielleicht sollte das Projekt ein berechtigtes Anliegen aufgreifen. Autorität des Sponsors oder Eskalation folgen später. Ohne ihre Abteilung könnten Anforderungen entstehen, die ihr Personal später ablehnt.",
+        "options": [
+          "Ohne ihre Gruppe fortfahren und das Problem erfassen",
+          "Nach den Gründen für ihren Widerstand fragen",
+          "Das Risiko an den Lenkungsausschuss eskalieren",
+          "Den Sponsor bitten, ihr die Entsendung von Personal anzuweisen"
+        ],
+        "skillLabel": "Stakeholder einbinden"
+      },
+      "PMP-T1-021": {
+        "stem": "Wer sollte wann an der Risikoidentifikation teilnehmen?",
+        "explanation": "Die Risikoidentifikation nutzt das Wissen von Team und Stakeholdern und wiederholt sich im Projektverlauf bei veränderten Bedingungen. Eine einzelne Person oder ein einzelner Zeitpunkt würde viele Risiken übersehen.",
+        "options": [
+          "Projektleitung und Team bei der Erstplanung",
+          "Sponsoren und wichtige Stakeholder bei Phasenreviews",
+          "Team und wichtige Stakeholder während der gesamten Umsetzung",
+          "Risikospezialisten und Führungskräfte nach Genehmigung des Projektauftrags"
+        ],
+        "skillLabel": "Risiken planen und managen"
+      },
+      "PMP-T1-022": {
+        "stem": "Für eine Aufgabe schätzt das Team optimistisch 4 Tage, am wahrscheinlichsten 7 Tage und pessimistisch 16 Tage. Wie hoch ist die Beta-Schätzung (PERT) in Tagen? Gib nur die Zahl ein.",
+        "explanation": "Beta-Schätzung (PERT) = (O + 4M + P) / 6 = (4 + 28 + 16) / 6 = 48 / 6 = 8 Tage. Der weit entfernte pessimistische Wert gleicht hier die stärkere Gewichtung des wahrscheinlichsten Werts aus.",
+        "skillLabel": "Termine planen und steuern"
+      },
+      "PMP-T1-023": {
+        "stem": "Eine agile Funktion würde einen vertraglichen Meilenstein des prädiktiven Teilprojekts verzögern. Was solltest du tun?",
+        "explanation": "Über reine Backlog-Änderungen im agilen Teil entscheidet der Product Owner. Betrifft eine Änderung einen vertraglichen Meilenstein im Basisplan, ist das integrierte Änderungsverfahren nötig. Eine reine Backlog-Entscheidung, sofortige Ablehnung oder Verschweigen wären falsch.",
+        "options": [
+          "Auswirkungen bewerten und integrierte Änderungssteuerung anwenden",
+          "Änderungen am vertraglichen Meilenstein ablehnen",
+          "Die Backlog-Entscheidung dem Product Owner überlassen",
+          "Entwicklung starten und Zeit in späteren Sprints aufholen"
+        ],
+        "skillLabel": "Änderungen managen und steuern"
+      },
+      "PMP-T1-024": {
+        "stem": "Wie heißt die unterste Ebene eines Projektstrukturplans?",
+        "explanation": "Das Arbeitspaket ist die unterste Ebene des Projektstrukturplans (PSP). Dort lassen sich Kosten und Dauer schätzen und steuern. Die Terminplanung zerlegt Arbeitspakete in Vorgänge. Zur Steuerung liegen Kontrollkonten oberhalb der Arbeitspakete.",
+        "options": [
+          "Vorgang im Terminplan",
+          "Projektliefergegenstand",
+          "Arbeitspaket",
+          "Kontrollkonto"
+        ],
+        "skillLabel": "Inhalt und Umfang entwickeln und steuern"
+      },
+      "PMP-T1-025": {
+        "stem": "Welcher Führungsstil passt zu erfahrenen agilen Fachleuten, die ihre Arbeit selbst organisieren?",
+        "explanation": "Ein kompetentes selbstorganisiertes Team braucht dienende Führung, die Hindernisse beseitigt und seinen Fokus schützt. Direktive und transaktionale Stile schwächen die Selbstorganisation. Laissez-faire lässt das Team bei Hindernissen und im Umgang mit Stakeholdern allein.",
+        "options": [
+          "Laissez-faire-Führung",
+          "Dienende Führung",
+          "Direktive Führung",
+          "Transaktionale Führung"
+        ],
+        "skillLabel": "Das Projektteam führen"
+      },
+      "PMP-T1-026": {
+        "stem": "Welches Werkzeug vergleicht die aktuelle mit der gewünschten Einbindung jedes Stakeholders?",
+        "explanation": "Die Bewertungsmatrix erfasst aktuelle (C) und gewünschte (D) Einbindung, etwa unwissend, ablehnend, neutral, unterstützend oder führend. Sie zeigt Handlungsbedarf. Die übrigen Matrizen betreffen Rollen, Anforderungen und Risiken.",
+        "options": [
+          "Bewertungsmatrix zur Stakeholdereinbindung",
+          "Wahrscheinlichkeits- und Auswirkungsmatrix",
+          "Verantwortlichkeitsmatrix",
+          "Anforderungsverfolgungsmatrix"
+        ],
+        "skillLabel": "Stakeholder einbinden"
+      },
+      "PMP-T1-027": {
+        "stem": "Wähle für jeden Vertrag die Partei, die den Großteil des Kostenrisikos trägt.",
+        "explanation": "Bei Festpreisen einschließlich Bestellungen zum festgelegten Preis trägt der Verkäufer Mehrkosten. Bei Kostenerstattung zahlt der Käufer die Istkosten des Verkäufers und trägt das Risiko. Am ungünstigsten ist der prozentuale Aufschlag, weil die Vergütung mit den Kosten steigt.",
+        "rows": [
+          "Festpreisvertrag ohne Anpassung",
+          "Kostenerstattungsvertrag mit fester Vergütung",
+          "Kostenerstattungsvertrag mit prozentualem Kostenaufschlag",
+          "Bestellung zum Katalogpreis"
+        ],
+        "columns": [
+          "Käufer",
+          "Verkäufer"
+        ],
+        "skillLabel": "Beschaffung planen und steuern"
+      },
+      "PMP-T1-028": {
+        "stem": "Ein Vorgang auf dem kritischen Pfad verzögert sich um drei Tage. Wie weit verschiebt sich das Projektende ohne weitere Änderungen?",
+        "explanation": "Vorgänge auf dem kritischen Pfad haben keinen Gesamtpuffer. Jede Verzögerung verschiebt das Projektende entsprechend, sofern der Terminplan nicht verdichtet wird.",
+        "options": [
+          "Zwei Tage",
+          "Null Tage",
+          "Drei Tage",
+          "Ein Tag"
+        ],
+        "skillLabel": "Termine planen und steuern"
+      },
+      "PMP-T1-029": {
+        "stem": "Du darfst Budgetänderungen bis 5 % genehmigen. Ein Antrag würde das Budget um 12 % erhöhen. Was solltest du tun?",
+        "explanation": "Governance legt Eskalationswege und Schwellenwerte fest. Änderungen jenseits der Befugnis der Projektleitung gehen samt Analyse an das im Plan genannte Gremium. Eigenmächtige Genehmigung oder Aufteilung zur Umgehung der Schwelle verletzt die Governance. Sofortige Ablehnung ignoriert den Eskalationsweg.",
+        "options": [
+          "Als Verantwortlicher für das Projektbudget genehmigen",
+          "Wegen fehlender Befugnis ablehnen",
+          "In drei kleinere Anträge aufteilen",
+          "Analysieren und eskalieren"
+        ],
+        "skillLabel": "Projekt-Governance definieren und etablieren"
+      },
+      "PMP-T1-030": {
+        "stem": "Die Qualitätskontrolle bestätigt, dass ein Liefergegenstand die Spezifikationen erfüllt. Was folgt?",
+        "explanation": "Verifizierte Liefergegenstände gehen in die Validierung von Inhalt und Umfang, bei der Kunde oder Sponsor sie formell abnimmt. Die Qualitätskontrolle prüft die Korrektheit. Die Abnahme ist ein eigener Schritt vor Übergabe oder Abschluss.",
+        "options": [
+          "Formelle Abnahme durch Kunden oder Sponsor einholen",
+          "Arbeit archivieren und Arbeitspaket abschließen",
+          "Vor der Kundenprüfung Erfahrungen sammeln",
+          "Direkt an den Betrieb übergeben"
+        ],
+        "skillLabel": "Inhalt und Umfang entwickeln und steuern"
+      },
+      "PMP-T1-031": {
+        "stem": "Dein Team nennt widersprüchliche Ziele und entwickelt unbestellte Funktionen. Was kommt zuerst?",
+        "explanation": "Ermittle die Ursache des Missverständnisses und überprüfe dann die Vision mit den Verantwortlichen, damit alle sie tatsächlich teilen. Dokumente oder Nachrichten wiederholen nur die Worte, ohne das Verständnis zu prüfen oder wiederherzustellen.",
+        "options": [
+          "Nachvollziehen, wo die Auslegungen der Vision auseinandergingen",
+          "Von jedem eine Bestätigung des Projektauftrags verlangen",
+          "Den Sponsor den beabsichtigten Nutzen erneut erklären lassen",
+          "Eine überarbeitete Umfangsbeschreibung zur Bestätigung verteilen"
+        ],
+        "skillLabel": "Eine gemeinsame Vision entwickeln"
+      },
+      "PMP-T1-032": {
+        "stem": "Wähle zu jeder Maßnahme die Strategie für den Umgang mit Bedrohungen.",
+        "explanation": "Eine Versicherung überträgt die finanziellen Folgen auf Dritte. Das Entfernen des Teils beseitigt die Bedrohung (Vermeiden). Ein zweiter Lieferant verringert Wahrscheinlichkeit und Auswirkung (Mindern). Eine Reserve mit Überwachung ist aktive Akzeptanz.",
+        "rows": [
+          "Eine Versicherung gegen Transportschäden an Geräten abschließen",
+          "Das Produkt so umgestalten, dass ein Teil eines unzuverlässigen Lieferanten entfällt",
+          "Einen zweiten Lieferanten für eine kritische Komponente qualifizieren",
+          "Eine Risikoreserve bilden und das Risiko überwachen"
+        ],
+        "columns": [
+          "Vermeiden",
+          "Übertragen",
+          "Mindern",
+          "Akzeptieren"
+        ],
+        "skillLabel": "Risiken planen und managen"
+      },
+      "PMP-T1-033": {
+        "stem": "Dein Projektteam wächst von 8 auf 12 Personen. Wie viele zusätzliche Kommunikationskanäle entstehen? Gib nur die Zahl ein.",
+        "explanation": "Kanäle = n(n − 1) / 2. Acht Personen haben 8 × 7 / 2 = 28 Kanäle, zwölf haben 12 × 11 / 2 = 66. Der Zuwachs beträgt 66 − 28 = 38. Darum steigt der Kommunikationsaufwand bei zusätzlichen Personen schnell.",
+        "skillLabel": "Kommunikation planen und steuern"
+      },
+      "PMP-T1-034": {
+        "stem": "Ein Vorgang mit fünf Tagen Gesamtpuffer verzögert sich um drei Tage. Was geschieht mit Projektende und Puffer?",
+        "explanation": "Der Gesamtpuffer gibt an, wie lange sich ein Vorgang ohne Verschiebung des Projektendes verzögern darf. Bei 3 Tagen Verzögerung und 5 Tagen Puffer werden 3 Tage verbraucht und 2 bleiben. Der Endtermin bleibt gleich.",
+        "options": [
+          "Drei Tage verspätet, zwei Tage übrig",
+          "Pünktlich, kein Puffer übrig",
+          "Drei Tage verspätet, kein Puffer übrig",
+          "Pünktlich, zwei Tage übrig"
+        ],
+        "skillLabel": "Termine planen und steuern"
+      },
+      "PMP-T1-035": {
+        "stem": "Wie solltest du vorhandene PMO-Ressourcen für ein neues hybrides Projekt nutzen?",
+        "explanation": "Prozessressourcen der Organisation wie Richtlinien, Verfahren, Vorlagen und gewonnene Erfahrungen bilden die Ausgangsbasis und werden projektspezifisch angepasst. Ignorieren verschwendet Wissen, starre Nutzung kann unnötigen Aufwand schaffen. Sie gelten auch ohne Hinweis des Sponsors.",
+        "options": [
+          "Die vom Sponsor gewünschten Vorlagen übernehmen",
+          "Vorlagen an den Lieferansatz anpassen",
+          "Neue hybride Vorlagen entwickeln",
+          "Die Standardvorlagen unverändert anwenden"
+        ],
+        "skillLabel": "Projekt-Governance definieren und etablieren"
+      },
+      "PMP-T1-036": {
+        "stem": "Ein Hardwarelieferant liefert trotz vertraglicher Terminvorgaben dreimal verspätet. Was solltest du zuerst tun?",
+        "explanation": "Zuerst wird die Leistung am Vertrag gemessen und gemeinsam mit dem Lieferanten korrigiert, bei Bedarf mit vertraglichen Abhilfemitteln. Kündigung und Zahlungszurückhaltung sind Eskalationen, die als erste Schritte selbst vertragswidrig sein könnten.",
+        "options": [
+          "Zur Terminabsicherung größere Mengen bestellen",
+          "Lieferungen mit Vertragsbedingungen abgleichen und Abhilfe verlangen",
+          "Wegen Nichterfüllung kündigen und einen anderen Lieferanten beauftragen",
+          "Alle Zahlungen zurückhalten, bis drei Lieferungen pünktlich eintreffen"
+        ],
+        "skillLabel": "Beschaffung planen und steuern"
+      },
+      "PMP-T1-037": {
+        "stem": "Beim Backlog Refinement fragt das Team, wie es eine große Story aufteilen soll. Wie reagierst du?",
+        "explanation": "Ein befähigtes Team entscheidet selbst über die Arbeitsaufteilung. Die Projektleitung unterstützt dabei. Der Product Owner wirkt beim Aufteilen mit, erledigt es aber weder allein noch weist er Arbeit zu. Wer das Refinement abgibt, nimmt dem Team die Lernchance.",
+        "options": [
+          "Selbst aufteilen und das Backlog aktualisieren",
+          "Das Refinement dem Agile Coach überlassen",
+          "Methoden anbieten und das Team entscheiden lassen",
+          "Den Product Owner die Story aufteilen und zuweisen lassen"
+        ],
+        "skillLabel": "Das Projektteam führen"
+      },
+      "PMP-T1-038": {
+        "stem": "Nach einer informellen Kundenanfrage hat ein Entwickler einen Bericht außerhalb des vereinbarten Umfangs erstellt. Was solltest du tun?",
+        "explanation": "Das ist eine schleichende Umfangsausweitung mit Folgen für Tests, Kosten und Support. Die Projektleitung bekräftigt das Verfahren und bewertet die Folgen als Entscheidungsgrundlage. Beibehalten, stilles Entfernen oder Basisplanänderung ohne Änderungssteuerung umgehen das Verfahren.",
+        "options": [
+          "Änderungssteuerung erklären und Auswirkungen bewerten",
+          "Den Bericht wegen der Kundenanfrage beibehalten",
+          "Ihn selbst in den Umfangsbasisplan aufnehmen",
+          "Ihn ohne Rücksprache mit dem Kunden entfernen"
+        ],
+        "skillLabel": "Inhalt und Umfang entwickeln und steuern"
+      },
+      "PMP-T1-039": {
+        "stem": "Der Geschäftsleitung sind Statusberichte zu lang. Die Umsetzungsteams brauchen mehr Details. Was solltest du tun?",
+        "explanation": "Kommunikation richtet sich nach der Zielgruppe. Die Geschäftsleitung braucht Entscheidungsgrundlagen, Teams Arbeitsdetails. Ein einheitlicher Bericht hilft keiner Gruppe, eine Pflichtbesprechung aller kostet Zeit und eine Kürzung für alle lässt den Teams Informationen fehlen.",
+        "options": [
+          "Bericht kürzen und Teams auf Quelldaten verweisen",
+          "Schriftliche Berichte durch eine gemeinsame Statuskonferenz ersetzen",
+          "Für alle Gruppen einen umfassenden Bericht verwenden",
+          "Kurzfassungen an die Geschäftsleitung und detaillierte Berichte an die Teams senden"
+        ],
+        "skillLabel": "Kommunikation planen und steuern"
+      },
+      "PMP-T1-040": {
+        "stem": "Du musst zwei Wochen einsparen. Zusätzliche Mittel sind genehmigt, überlappende Aufgaben würden aber Nacharbeit verursachen. Welche Technik passt?",
+        "explanation": "Crashing verkürzt Vorgänge auf dem kritischen Pfad durch zusätzliche kostenpflichtige Ressourcen. Das passt bei verfügbarem Budget und riskanter Überlappung. Fast Tracking würde die genannte Nacharbeit verursachen, Ressourcenabgleich verlängert meist den Terminplan und Wartezeit kostet Zeit.",
+        "options": [
+          "Ressourcen im Terminplan abgleichen",
+          "Kritische Vorgänge durch zusätzliche Ressourcen beschleunigen (Crashing)",
+          "Wartezeit zwischen abhängigen Vorgängen einfügen",
+          "Kritische Vorgänge parallelisieren (Fast Tracking)"
+        ],
+        "skillLabel": "Termine planen und steuern"
+      },
+      "PMP-T1-041": {
+        "stem": "Wie solltest du Erfolgskriterien für ein neues Portalprojekt festlegen?",
+        "explanation": "Erfolgskennzahlen werden früh mit denen vereinbart, die den Erfolg beurteilen. Neben Zeit und Budget zählen meist Ergebnisse und Wert, etwa weniger Anrufe. Bei Festlegung erst nach Release oder zum Abschluss fehlt dem Team ein Ziel.",
+        "options": [
+          "Bei Abschluss Einzelbewertungen der Stakeholder sammeln",
+          "Die genehmigten Termin- und Budgetziele übernehmen",
+          "Erfolgskennzahlen anhand der ersten Release-Ergebnisse wählen",
+          "Ziele mit Sponsor und Stakeholdern definieren"
+        ],
+        "skillLabel": "Projekt-Governance definieren und etablieren"
+      },
+      "PMP-T1-042": {
+        "stem": "Ein neues Teammitglied ist zeitlich acht Stunden voraus und fühlt sich bei Entscheidungen ausgeschlossen. Was solltest du tun? Wähle zwei Antworten.",
+        "explanation": "Geteilte Belastung durch Besprechungszeiten und eine feste Ansprechperson fördern Einbindung und Verbundenheit. Protokolle statt Teilnahme, erzwungene Nachtarbeit oder isolierte Aufgaben verstärken das Gefühl der Ausgrenzung.",
+        "options": [
+          "Zeiten regelmäßiger Besprechungen rotieren lassen",
+          "Die Arbeitszeiten der Person an die Zentrale anpassen",
+          "Protokolle anstelle direkter Teilnahme anbieten",
+          "Der Person ein erfahrenes Teammitglied zur Seite stellen",
+          "Der Person vorrangig eigenständige Arbeit geben"
+        ],
+        "skillLabel": "Das Projektteam führen"
+      },
+      "PMP-T1-043": {
+        "stem": "Im Risikoregister steht eine Bedrohung mit 30 Prozent Wahrscheinlichkeit für Kosten von \\$50.000 sowie eine Chance mit 20 Prozent Wahrscheinlichkeit für Einsparungen von \\$20.000. Wie hoch ist der gemeinsame monetäre Erwartungswert? Gib nur die Zahl ohne Trennzeichen oder Währungssymbol ein, bei Nettokosten mit Minuszeichen.",
+        "explanation": "EMV = Wahrscheinlichkeit × Auswirkung. Bedrohungen zählen negativ, Chancen positiv. Für die Bedrohung gilt 0,30 × (−50.000) = −15.000, für die Chance 0,20 × 20.000 = 4.000. Zusammen ergibt das −15.000 + 4.000 = −11.000.",
+        "skillLabel": "Risiken planen und managen"
+      },
+      "PMP-T1-044": {
+        "stem": "Welche Ausgabe gehört zu den Konformitätskosten?",
+        "explanation": "Konformitätskosten dienen der Fehlervermeidung oder -erkennung, etwa durch Schulungen und Prüfungen. Nacharbeit, Garantiefälle und Ausschuss sind Nichtkonformitätskosten (Fehlerkosten).",
+        "options": [
+          "Garantiereparaturen nach Veröffentlichung",
+          "Nacharbeit nach einer Codeprüfung",
+          "Ausschuss aus abgelehnten Komponenten",
+          "Mitarbeiterschulung zu Programmierstandards"
+        ],
+        "skillLabel": "Qualität planen und optimieren"
+      },
+      "PMP-T1-045": {
+        "stem": "Was ist ein Minimum Viable Product (MVP)?",
+        "explanation": "Ein MVP ist das kleinste Produkt, das Wert liefert und Annahmen mit echten Benutzern überprüft. So stützt sich die weitere Arbeit auf Belege. Es ist weder ein Wegwerfprototyp noch ein vollständiges Produkt oder eine minderwertige Version.",
+        "options": [
+          "Kleinste nützliche Version zum Lernen von Benutzern",
+          "Wegwerfprototyp nur für interne Tests",
+          "Version geringster Qualität zum Sparen von Zeit und Geld",
+          "Erste Version mit allen gewünschten Funktionen"
+        ],
+        "skillLabel": "Wertorientierte Lieferung unterstützen"
+      },
+      "PMP-T1-046": {
+        "stem": "Stakeholder unterbrechen dein agiles Team ständig mit Statusfragen. Was hilft am meisten?",
+        "explanation": "Sichtbare Informationsquellen zeigen den Fortschritt ohne Unterbrechungen. Wöchentliche E-Mails bremsen den Informationsfluss, die Ablehnung aller Fragen schadet Beziehungen und tägliche Detailberichte erzeugen unnötigen Aufwand.",
+        "options": [
+          "Wöchentliche Fragen an den Product Owner leiten",
+          "Aufgabenboard und Burndown-Diagramm sichtbar machen",
+          "Täglich über jede Aufgabe berichten",
+          "Fortschrittsfragen dem Sprint Review vorbehalten"
+        ],
+        "skillLabel": "Kommunikation planen und steuern"
+      },
+      "PMP-T1-047": {
+        "stem": "Zwei Personen dachten jeweils, die andere würde Lieferantentestdaten bereitstellen. Wie vermeidet dein hybrides Team eine Wiederholung?",
+        "explanation": "Eine RACI- oder andere Verantwortlichkeitsmatrix klärt die hier fehlende Zuständigkeit für jeden Liefergegenstand. Schriftliche Erklärungen weisen Schuld zu. Alles selbst zu verantworten ist nicht skalierbar und längere Statusbesprechungen klären die Zuständigkeit nicht.",
+        "options": [
+          "Wöchentlich individuelle Arbeitsberichte besprechen",
+          "Mit dem Team eine Verantwortlichkeitsmatrix erstellen",
+          "Die Verantwortung für alle Liefergegenstände bei dir bündeln",
+          "Beide die Verzögerungsursachen dokumentieren lassen"
+        ],
+        "skillLabel": "Das Projektteam führen"
+      },
+      "PMP-T1-048": {
+        "stem": "Dein Projekt hat einen Terminleistungsindex von 0,8 und einen Kostenleistungsindex von 1,1. Wie ist der Status?",
+        "explanation": "Ein Index unter 1,0 ist ungünstig, über 1,0 günstig. SPI 0,8 bedeutet, dass nur 80 Prozent der geplanten Arbeit erledigt sind (Verzug). CPI 1,1 bedeutet Kosten unter dem Wert der geleisteten Arbeit (unter Budget).",
+        "options": [
+          "Vor dem Zeitplan und unter Budget",
+          "Hinter dem Zeitplan und unter Budget",
+          "Hinter dem Zeitplan und über Budget",
+          "Vor dem Zeitplan und über Budget"
+        ],
+        "skillLabel": "Projektstatus bewerten"
+      },
+      "PMP-T1-049": {
+        "stem": "Dein System wird personenbezogene Daten speichern, die dem Datenschutzrecht unterliegen. Wie berücksichtigst du Compliance?",
+        "explanation": "Compliance-Vorgaben werden mit Fachleuten geklärt und von Anfang an in Anforderungen, Entwurf und Plan integriert. Aufschub bis nach dem Start oder informelle Recherchen riskieren Verstöße. Bisheriges Glück ist keine Basis für Risikoeinstufungen.",
+        "options": [
+          "Sicherheitsprüfung nach dem Start planen",
+          "Anforderungen mit dem Datenschutzbeauftragten planen",
+          "Das Risiko nach bisherigen Strafen einstufen",
+          "Auf informelle Recherchen der Entwickler vertrauen"
+        ],
+        "skillLabel": "Einhaltung von Vorgaben im Projekt planen und steuern"
+      },
+      "PMP-T1-050": {
+        "stem": "Nur eine Fachkraft kennt die im nächsten Release zu ändernde Abrechnungsschnittstelle. Sie geht in drei Wochen. Was solltest du tun?",
+        "explanation": "Kritisches Wissen geht bald verloren. Deshalb organisiert die Projektleitung sofort Wissenstransfer durch gemeinsame Arbeit und Dokumentation. Ein Weggang lässt sich meist nicht verschieben. Späterer Wiederaufbau kostet Zeit und Erfahrungssicherung am Projektende kommt viel zu spät.",
+        "options": [
+          "Nach ihrem Weggang externe Unterstützung einstellen",
+          "Die Personalabteilung um Aufschub des Weggangs bis zum Release bitten",
+          "Sie mit Teammitgliedern zusammenarbeiten lassen und Wesentliches dokumentieren",
+          "Ihr Wissen bei Projektabschluss sammeln"
+        ],
+        "skillLabel": "Wissenstransfer unterstützen"
+      },
+      "PMP-T1-051": {
+        "stem": "Was sollte nach Stakeholderfeedback die Reihenfolge im Backlog bestimmen?",
+        "explanation": "Die Backlog-Reihenfolge maximiert unter Einbeziehung des Stakeholderfeedbacks den gelieferten Wert und berücksichtigt Risiken und Abhängigkeiten. Eingangsfolge, Entwicklervorlieben oder Rang des Antragstellers zeigen den Wert nicht an.",
+        "options": [
+          "Rang, Rolle und Berichtslinie der Antragsteller",
+          "Antragsdaten, Fristen und Warteschlangenposition",
+          "Vorlieben, Interessen und Dienstalter im Team",
+          "Geschäftswert, Risiken und Abhängigkeiten"
+        ],
+        "skillLabel": "Wertorientierte Lieferung unterstützen"
+      },
+      "PMP-T1-052": {
+        "stem": "Dein agiles Team hat in den letzten zehn Sprints 400 Fehler in 12 Kategorien erfasst und möchte Verbesserungen auf die größte Wirkung konzentrieren. Welches Werkzeug sollte es nutzen?",
+        "explanation": "Ein Pareto-Diagramm ordnet Kategorien nach Häufigkeit und zeigt die wenigen wesentlichen Ursachen der meisten Fehler. Eine Regelkarte zeigt die Prozessstabilität im Zeitverlauf, ein Streudiagramm den Zusammenhang zweier Variablen und ein Flussdiagramm den Ablauf.",
+        "options": [
+          "Pareto-Diagramm",
+          "Regelkarte",
+          "Flussdiagramm des Prozesses",
+          "Streudiagramm"
+        ],
+        "skillLabel": "Qualität planen und optimieren"
+      },
+      "PMP-T1-053": {
+        "stem": "Ein Risiko mit vereinbarter Reaktion tritt ein. Was solltest du tun?",
+        "explanation": "Beim Eintritt wird das Risiko zum Problem. Der Verantwortliche setzt die geplante Maßnahme um und das Problem wird erfasst und verfolgt. Da der Eintritt feststeht, ist eine Wahrscheinlichkeitsanalyse sinnlos. Warten oder routinemäßiges Eskalieren verzögert die geplante Reaktion.",
+        "options": [
+          "Die Maßnahme umsetzen und das Problem erfassen",
+          "Bis zum nächsten Risikoreview warten",
+          "Ein Risiko hinzufügen und seine Wahrscheinlichkeit schätzen",
+          "Für Anweisungen an den Sponsor eskalieren"
+        ],
+        "skillLabel": "Hindernisse beseitigen und Probleme bearbeiten"
+      },
+      "PMP-T1-054": {
+        "stem": "Ordne jeder Situation die eingesetzte Konfliktlösungstechnik zu.",
+        "explanation": "Beim Kompromiss geben beide Seiten etwas auf. Glätten (Nachgeben) betont Gemeinsamkeiten stärker als Unterschiede. Erzwingen setzt eine Sichtweise durch und ist hauptsächlich in Notfällen wie Sicherheitsfragen gerechtfertigt. Zusammenarbeit (Problemlösung) führt anhand gemeinsamer Datenanalyse zu einer von allen getragenen Lösung.",
+        "rows": [
+          "Beide Seiten verzichten für eine Einigung auf einen Teil ihrer Wünsche",
+          "Die Projektleitung betont Gemeinsamkeiten und spielt Unterschiede herunter",
+          "Die Projektleitung setzt wegen einer unaufschiebbaren Sicherheitsfrist eine Entscheidung durch",
+          "Beide Parteien prüfen gemeinsam die Daten und finden eine von beiden voll unterstützte Lösung"
+        ],
+        "columns": [
+          "Zusammenarbeiten",
+          "Kompromiss schließen",
+          "Glätten",
+          "Erzwingen"
+        ],
+        "skillLabel": "Konflikte lösen"
+      },
+      "PMP-T1-055": {
+        "stem": "Mitten im Sprint liegt die Restarbeit im Burndown-Diagramm über der Ideallinie. Der Umfang ist unverändert. Was zeigt das?",
+        "explanation": "Restarbeit über der Ideallinie bedeutet, dass bis jetzt weniger als geplant erledigt wurde. Bei Vorsprung läge die Linie unter der Ideallinie. Gestrichene Arbeit würde die Linie senken.",
+        "options": [
+          "Höhere Velocity als im letzten Sprint",
+          "Geringere Velocity als im letzten Sprint",
+          "Mehr Arbeit als geplant erledigt",
+          "Weniger Arbeit als geplant erledigt"
+        ],
+        "skillLabel": "Projektstatus bewerten"
+      },
+      "PMP-T1-056": {
+        "stem": "Eine Führungskraft will vier Tage sparen und die vorgeschriebene elektrische Sicherheitsprüfung vor dem Einschalten der Anlage auslassen. Was solltest du tun?",
+        "explanation": "Verbindliche Sicherheits- und Rechtsvorgaben haben Vorrang vor Terminen. Verletzungen, rechtliche Schritte und Nacharbeit als Folgen eines Verstoßes wiegen weit schwerer als vier Tage. Die Projektleitung sucht daher anderswo Einsparungen.",
+        "options": [
+          "Prüfung beibehalten und anderswo Zeit aufholen",
+          "Prüfung nach dem Probebetrieb einplanen",
+          "Die Zusicherung des Anbieters als Prüfungsersatz nutzen",
+          "Die Teamleitung eine geänderte Reihenfolge genehmigen lassen"
+        ],
+        "skillLabel": "Einhaltung von Vorgaben im Projekt planen und steuern"
+      },
+      "PMP-T1-057": {
+        "stem": "Welche Praktiken fördern den Wissensfluss im agilen Team? Wähle zwei Antworten.",
+        "explanation": "Paararbeit verbreitet Fähigkeiten und Retrospektiven machen Erfahrungen noch im Projekt zu gemeinsamen Verbesserungen. Alleinzuständigkeit schafft Wissensinseln, erst am Abschluss gesammelte Erfahrungen helfen diesem Projekt nicht mehr und eingeschränkte Bearbeitungsrechte hemmen den Austausch.",
+        "options": [
+          "Wiki-Bearbeitungsrechte auf Teamleitungen beschränken",
+          "Retrospektiven mit dokumentierten Maßnahmen",
+          "Je ein Spezialist verantwortet jeden technischen Bereich allein",
+          "Erfahrungen erst bei Projektabschluss sammeln",
+          "Teammitglieder zu zweit an Aufgaben arbeiten lassen"
+        ],
+        "skillLabel": "Wissenstransfer unterstützen"
+      },
+      "PMP-T1-058": {
+        "stem": "Das Release nächsten Monat soll die Einarbeitungszeit um 30 % senken. Was musst du zur Nachverfolgung dieses Nutzens prüfen?",
+        "explanation": "Nutzen entsteht oft nach Projektende. Das Projekt prüft deshalb, ob es ein Messsystem mit Ausgangswert, Methode und Verantwortlichem im Fachbereich gibt. Das Projektteam löst sich meist auf. Weder Abnahme noch Zielbekanntgabe messen den Nutzen.",
+        "options": [
+          "Ein fachlich Verantwortlicher kann ihn gegenüber einem Ausgangswert messen",
+          "Das Umsetzungsteam kann ein Jahr lang Ergebnisse überwachen",
+          "Der Sponsor kann das Ziel beim Release abzeichnen",
+          "Das Einarbeitungspersonal kann das vereinbarte Ziel bestätigen"
+        ],
+        "skillLabel": "Wertorientierte Lieferung unterstützen"
+      },
+      "PMP-T1-059": {
+        "stem": "Probleme bremsen die Lieferung, kommen aber in Retrospektiven kaum zur Sprache. Wie förderst du Offenheit?",
+        "explanation": "Menschen sprechen Probleme an, wenn sie sich sicher fühlen. Wechselnde Formate wie anonyme Beiträge oder Kleingruppen und vorgelebte Offenheit schaffen Sicherheit. Vorgaben wirken wie Tests, hohe Gäste führen oft zu Zurückhaltung und ohne Retrospektiven entfällt die Verbesserungsschleife.",
+        "options": [
+          "Von jedem zwei Beispiele verlangen",
+          "Den Sponsor zum Zuhören einladen",
+          "Mit einem eigenen Fehler beginnen",
+          "Die nächste Sitzung durch ein Statusreview ersetzen"
+        ],
+        "skillLabel": "Das Projektteam führen"
+      },
+      "PMP-T1-060": {
+        "stem": "Sieben aufeinanderfolgende Punkte liegen über dem Mittelwert der Regelkarte, aber innerhalb der Grenzen. Was solltest du tun?",
+        "explanation": "Mindestens sieben aufeinanderfolgende Punkte auf derselben Seite des Mittelwerts (Siebenerregel) bilden auch innerhalb der Grenzen ein nicht zufälliges Muster und deuten auf eine besondere Ursache hin. Ignorieren übersieht das Signal, Grenzerweiterung verdeckt es und ein kompletter Produktionsstopp wäre überzogen.",
+        "options": [
+          "Nach einer besonderen Ursache suchen",
+          "Innerhalb der Eingriffsgrenzen nichts tun",
+          "Produktion stoppen, bis alle Punkte auf dem Mittelwert liegen",
+          "Grenzen an die neuesten Daten anpassen und erweitern"
+        ],
+        "skillLabel": "Qualität planen und optimieren"
+      },
+      "PMP-T1-061": {
+        "stem": "Das verbleibende Product Backlog eines Releases wird auf 240 Story Points geschätzt. Die durchschnittliche Velocity beträgt 30 Punkte pro Sprint. Wie viele Sprints sollte das Release dauern? Gib nur die Zahl ein.",
+        "explanation": "Benötigte Sprints = verbleibende Punkte / Velocity = 240 / 30 = 8. In der Praxis nennt das Team eine Spanne und aktualisiert sie, wenn sich Velocity und Backlog ändern.",
+        "skillLabel": "Termine planen und steuern"
+      },
+      "PMP-T1-062": {
+        "stem": "Mehrere ähnliche hybride Projekte sind abgeschlossen. Was solltest du früh in der Planung tun?",
+        "explanation": "Erfahrungen ähnlicher Projekte sind eine wichtige organisatorische Ressource für Planung, Risiken und Schätzungen. Alte Terminpläne zu kopieren ignoriert Unterschiede, Warten vergeudet bekannte Erfahrungen und frühere Beteiligte liefern wertvolle Erkenntnisse.",
+        "options": [
+          "Den Kontakt zu früheren Projektteams vermeiden",
+          "Ihre gewonnenen Erfahrungen auswerten",
+          "Den neuesten Terminplan kopieren",
+          "Auf Erfahrungen aus diesem Projekt warten"
+        ],
+        "skillLabel": "Kontinuierliche Verbesserung"
+      },
+      "PMP-T1-063": {
+        "stem": "Trotz erreichtem Sprint-Ziel sank die Kundenzufriedenheit nach einer Demo. Was solltest du zuerst tun?",
+        "explanation": "Sinkende Zufriedenheit weist auf unerfüllte Erwartungen hin, die zuerst verstanden werden müssen. Das Sprint-Ziel zu verteidigen hilft nicht. Neue Funktionen können das Anliegen verfehlen und eine Eskalation vor Ursachenklärung ist verfrüht.",
+        "options": [
+          "Im nächsten Sprint mehr Funktionen ergänzen",
+          "Fragen, welche Erwartungen das Inkrement verfehlt hat",
+          "Den Kunden an das erreichte Sprint-Ziel erinnern",
+          "Den Sponsor um Hilfe mit Kundenerwartungen bitten"
+        ],
+        "skillLabel": "Erwartungen der Stakeholder managen"
+      },
+      "PMP-T1-064": {
+        "stem": "Wer sollte in einem hybriden Projekt ein Risiko verantworten?",
+        "explanation": "Jedes Risiko geht an die Person, die seine Auslöser am besten überwachen und die Reaktion umsetzen kann. Die Projektleitung überwacht das Verfahren, kann aber nicht alle Risiken übernehmen. Auch der Melder ist nicht immer geeignet.",
+        "options": [
+          "Die Projektleitung für jedes Risiko",
+          "Der Sponsor als Projektinstanz",
+          "Wer es am besten überwachen und darauf reagieren kann",
+          "Wer es zuerst erkannt hat"
+        ],
+        "skillLabel": "Risiken planen und managen"
+      },
+      "PMP-T1-065": {
+        "stem": "Die Velocity sank drei Sprints lang, weil Supporttickets mehr Zeit beanspruchten. Was solltest du tun?",
+        "explanation": "Verborgene Arbeit ist ein Hindernis. Sichtbarkeit ermöglicht Team und Product Owner realistische Kapazitätsplanung. Überstunden sind nicht nachhaltig. Mehr Personal zu fordern überspringt die Ursachenklärung. Velocity dient der Planung und sollte nicht als Leistungsvorgabe erhöht werden.",
+        "options": [
+          "Zur Motivation das nächste Sprint-Ziel erhöhen",
+          "Mit Team und Product Owner Zeit für Support einplanen",
+          "Beim Sponsor Geld für einen weiteren Entwickler beantragen",
+          "Das Team für zwei Sprints um Überstunden zur Wiederherstellung der Velocity bitten"
+        ],
+        "skillLabel": "Das Projektteam führen"
+      },
+      "PMP-T1-066": {
+        "stem": "Wozu dient eine Anforderungsverfolgungsmatrix?",
+        "explanation": "Die Matrix verbindet Anforderungen mit ihrem Ursprung und den zugehörigen Liefergegenständen und Tests. So geht nichts verloren und nichts Unbestelltes entsteht. RACI zeigt Verantwortlichkeiten. Wahrscheinlichkeit und Auswirkung gehören zur Risikoanalyse.",
+        "options": [
+          "Verantwortung für jeden Liefergegenstand zuweisen",
+          "Anforderungen von Zielen bis zu Liefergegenständen und Tests verfolgen",
+          "Mögliche Änderungen nach Terminrisiko priorisieren",
+          "Kosten und Zeit je Anforderung schätzen"
+        ],
+        "skillLabel": "Inhalt und Umfang entwickeln und steuern"
+      },
+      "PMP-T1-067": {
+        "stem": "Der Kostenbasisplan übersteigt die Finanzierungsgrenze für das nächste Quartal. Was schlägst du dem Sponsor vor?",
+        "explanation": "Beim Abgleich mit Finanzierungsgrenzen werden Arbeiten zeitlich so angepasst, dass Ausgaben im verfügbaren Rahmen bleiben. Der Sponsor muss mögliche Terminverschiebungen verstehen. Mehrausgaben, ungenehmigte Umfangskürzungen oder verzögerte Lieferantenrechnungen sind keine akzeptablen Lösungen.",
+        "options": [
+          "Arbeitspakete oberhalb der Grenze streichen",
+          "Den Terminplan an verfügbare Mittel anpassen",
+          "Lieferantenabrechnungen ins Folgequartal verschieben",
+          "Den Mehrbetrag mit einem späteren Quartal verrechnen"
+        ],
+        "skillLabel": "Finanzen planen und steuern"
+      },
+      "PMP-T1-068": {
+        "stem": "Eine neue Testmethode halbierte die Fehlerzahl. Wie können andere Projekte davon profitieren?",
+        "explanation": "Kontinuierliche Verbesserung aktualisiert die meist vom PMO verwalteten Prozessressourcen der Organisation, damit gute Praktiken andere Projekte erreichen. Geheimhaltung hilft niemandem, Warten verzögert den Nutzen und eine unkoordinierte Rundmail ändert womöglich keine Standards.",
+        "options": [
+          "Die Methode dem PMO zur Aktualisierung der Prozessressourcen geben",
+          "Sie als teaminterne Praxis behalten",
+          "Sie allen Projektleitern des Unternehmens mailen",
+          "Sie für den abschließenden Erfahrungsbericht aufheben"
+        ],
+        "skillLabel": "Kontinuierliche Verbesserung"
+      },
+      "PMP-T1-069": {
+        "stem": "Der Sponsor deines hybriden Projekts findet Monatsberichte korrekt, aber wenig hilfreich. Wie reagierst du?",
+        "explanation": "Eine Rückkopplung nutzt Empfängerfeedback zur Verbesserung der Kommunikation. Berichte sollten zu den Entscheidungen des Sponsors passen. Mehr Details oder allgemeine Vorlagen können den Bedarf weiter verfehlen. Genauigkeit allein macht Berichte nicht nützlich.",
+        "options": [
+          "Den Bericht auf seine Entscheidungen zuschneiden",
+          "Jeden Bericht um weitere Details erweitern",
+          "Das Governance-konforme Format beibehalten",
+          "Nächsten Monat die PMO-Standardvorlage nutzen"
+        ],
+        "skillLabel": "Kommunikation planen und steuern"
+      },
+      "PMP-T1-070": {
+        "stem": "Ein Linienvorgesetzter will deine Datenbankadministratorin mitten im Release versetzen. Was kommt in einer Matrixorganisation zuerst?",
+        "explanation": "In der Matrix verhandelt die Projektleitung mit Linienvorgesetzten über Ressourcen. Zuerst erklärt sie Auswirkungen und prüft Optionen wie Zeitpunkt, Teilzuweisung oder Ersatz. Gegen den Vorgesetzten anzuweisen, passiv hinzunehmen oder sofort zu eskalieren ist ungünstig.",
+        "options": [
+          "Mit dem Linienvorgesetzten die Abdeckung aushandeln",
+          "Die Administratorin anweisen, bis zum Release zu bleiben",
+          "Den Sponsor über die Versetzung entscheiden lassen",
+          "Datenbankaufgaben bis zum Einsatz einer Ersatzkraft verschieben"
+        ],
+        "skillLabel": "Ressourcen planen und steuern"
+      },
+      "PMP-T1-071": {
+        "stem": "Ein neues Team streitet über Arbeitsmethoden und testet gegenseitig seine Autorität aus. Welche Entwicklungsphase ist das?",
+        "explanation": "Im Tuckman-Modell folgt auf höfliches Forming das Storming mit Widerstand, Konkurrenz und Uneinigkeit über das Vorgehen. Im Norming vereinbart das Team seine Zusammenarbeit. Adjourning bezeichnet die Auflösung.",
+        "options": [
+          "Storming (Konfliktphase)",
+          "Forming (Orientierungsphase)",
+          "Norming (Regelungsphase)",
+          "Adjourning (Auflösungsphase)"
+        ],
+        "skillLabel": "Das Projektteam führen"
+      },
+      "PMP-T1-072": {
+        "stem": "Welche Vorteile hat inkrementelle Lieferung? Wähle zwei Antworten.",
+        "explanation": "Inkrementelle Lieferung ermöglicht frühes Feedback und früheren Nutzen. Jedes Inkrement muss weiter getestet werden, der Umfang entwickelt sich voraussichtlich und Stakeholder müssen durchgehend eingebunden bleiben.",
+        "options": [
+          "Kleinere Inkremente ersetzen Tests",
+          "Stakeholderfeedback kann bis zum Release warten",
+          "Frühe Rückmeldungen verringern Abweichungen vom Produktbedarf",
+          "Benutzer erhalten früher Nutzen",
+          "Der ursprüngliche Umfang bleibt fest"
+        ],
+        "skillLabel": "Wertorientierte Lieferung unterstützen"
+      },
+      "PMP-T1-073": {
+        "stem": "Die Kostenabweichung übersteigt die Schwelle im Kostenmanagementplan. Was solltest du tun?",
+        "explanation": "Schwellenwerte lösen Analysen und vereinbarte Governance-Maßnahmen wie Eskalation oder Vorschläge zur Korrektur aus. Managementreserven erfordern Genehmigung. Warten lässt das Problem wachsen und falsche Zeitbuchungen sind unethisch.",
+        "options": [
+          "Managementreserven in den Basisplan verschieben",
+          "Zeitbuchungen anderen Projekten zuordnen",
+          "Weiter berichten und bei Verdoppelung handeln",
+          "Die Abweichung untersuchen und das Governance-Verfahren befolgen"
+        ],
+        "skillLabel": "Finanzen planen und steuern"
+      },
+      "PMP-T1-074": {
+        "stem": "Ein neues System verändert die Aufgaben von 300 Beschäftigten. Sie fürchten Arbeitsplatzverluste. Wie reagierst du?",
+        "explanation": "Organisatorischen Wandel zu unterstützen heißt, Kultur und Bereitschaft einzuschätzen und mit den Fachbereichen Kommunikation, Schulung und Unterstützung zu planen. Wer die Menschen übersieht, gefährdet die Akzeptanz. Völlige Sorgenfreiheit abzuwarten ist unrealistisch und ungesicherte Zusagen schaden dem Vertrauen.",
+        "options": [
+          "Die Einführung an einstimmige Zustimmung knüpfen",
+          "Mit Personalabteilung und Bereichsleitungen die Veränderungsbereitschaft bewerten",
+          "Unveränderte Arbeitsplätze zusichern",
+          "Die Bedenken den direkten Vorgesetzten übertragen"
+        ],
+        "skillLabel": "Organisatorische Veränderungen unterstützen"
+      },
+      "PMP-T1-075": {
+        "stem": "Wie können agile Teams Risiken managen? Wähle zwei Antworten.",
+        "explanation": "Häufige Lieferungen und Rückmeldungen zeigen Risiken früh. Spikes gewinnen Erkenntnisse, die technische Unsicherheit verringern. Risikoprüfungen nur an Phasenübergängen sind zu selten. Fester Umfang kostet Anpassungsfähigkeit und eine Person kann nicht alle Risiken verantworten.",
+        "options": [
+          "Den Umfang bei Projektbeginn festschreiben",
+          "Risiken nur an Phasenübergängen prüfen",
+          "Technische Ungewissheiten mit Spikes untersuchen",
+          "Probleme durch kurze Iterationen sichtbar machen",
+          "Alle Risiken dem Product Owner zuweisen"
+        ],
+        "skillLabel": "Risiken planen und managen"
+      },
+      "PMP-T1-076": {
+        "stem": "Mitten in einem hybriden Projekt bittet eine Aufsichtsbehörde um aktuelle Informationen zu einer betroffenen Lizenz. Was solltest du tun?",
+        "explanation": "Stakeholder werden während des gesamten Projekts identifiziert. Neue Stakeholder werden erfasst, analysiert und in der Planung berücksichtigt. Das kann andere Kommunikation als den Standardbericht erfordern. Ignorieren oder Weiterleiten ohne Analyse schafft Risiken.",
+        "options": [
+          "Den Kontakt in den Statusberichtsverteiler aufnehmen",
+          "Die Liste beim nächsten Projektauftakt prüfen",
+          "Die Anfrage der Rechtsabteilung überlassen",
+          "Den Kontakt registrieren und die Einbindung anpassen"
+        ],
+        "skillLabel": "Stakeholder einbinden"
+      },
+      "PMP-T1-077": {
+        "stem": "Der Sponsor bittet Entwickler mitten im Sprint um neue Funktionen. Sie trauen sich nicht abzulehnen. Was solltest du tun?",
+        "explanation": "Agile Führung vertritt das Team und schützt den Sprint. Anfragen gehen an den Product Owner, der sie im Backlog priorisiert. Nebenaufträge gefährden das Sprint-Ziel, Zeiterfassung ändert das Verhalten nicht und ein Sprint-Abbruch ist ein äußerster Schritt bei hinfälligem Sprint-Ziel.",
+        "options": [
+          "Neue Anfragen über Product Owner und Backlog leiten",
+          "Mehrstunden für spätere Kostenberichte erfassen",
+          "Den Product Owner um Neustart des Sprints mit den Ergänzungen bitten",
+          "Die Entwickler bitten, die Wünsche des Geldgebers anzunehmen"
+        ],
+        "skillLabel": "Das Projektteam führen"
+      },
+      "PMP-T1-078": {
+        "stem": "Der Kunde hat den letzten Liefergegenstand abgenommen. Was folgt? Wähle zwei Antworten.",
+        "explanation": "Zum Abschluss gehören Abrechnung und Abschluss der Verträge, abschließende Erfahrungssicherung und Archivierung. Neue Anforderungen und Sprint-Planung betreffen künftige Arbeit. Ein neuer Basisplan zum Abschluss würde die tatsächliche Leistung verschleiern.",
+        "options": [
+          "Verträge abrechnen und Beschaffungen abschließen",
+          "Erfahrungen dokumentieren und Dateien archivieren",
+          "Anforderungen für das nächste Release sammeln",
+          "Den Basisplan auf das tatsächliche Enddatum umstellen",
+          "Die Arbeit im nächsten Sprint planen"
+        ],
+        "skillLabel": "Projektabschluss steuern"
+      },
+      "PMP-T1-079": {
+        "stem": "Dein Unternehmen hat Energie- und Emissionsziele. Wann sollten diese ein neues Rechenzentrumsprojekt prägen?",
+        "explanation": "Wichtige Informationsanforderungen wie Nachhaltigkeit müssen in der Planung erkannt werden, um den Entwurf zu beeinflussen. Nachrüstung ist teuer oder unmöglich. Auf den Sponsor zu warten ignoriert veröffentlichte Unternehmensziele. Bei Abschluss ist es zu spät, das Ergebnis zu beeinflussen.",
+        "options": [
+          "Nach Messung des tatsächlichen Energieverbrauchs",
+          "Während der Planung als Grundlage des Entwurfs",
+          "Sobald der Sponsor sie erstmals erwähnt",
+          "Bei Abschluss als Erfahrung für künftige Projekte"
+        ],
+        "skillLabel": "Integrierter Plan und Lieferansatz"
+      },
+      "PMP-T1-080": {
+        "stem": "Ein Kanban-Team will Liefertermine prognostizieren und den Arbeitsfluss verbessern. Welche Kennzahlen helfen am meisten? Wähle zwei Antworten.",
+        "explanation": "Zykluszeit (Dauer eines Elements vom Start bis zum Abschluss) und Durchsatz (abgeschlossene Elemente je Zeitraum) beschreiben den Fluss und unterstützen Prognosen. Fertigstellungswert passt zu prädiktiven Basisplänen. Besprechungszahl und Codezeilen messen keinen gelieferten Wert.",
+        "options": [
+          "Durchsatz",
+          "Fertigstellungswert",
+          "Besprechungen pro Woche",
+          "Geschriebene Codezeilen",
+          "Zykluszeit"
+        ],
+        "skillLabel": "Projektstatus bewerten"
+      },
+      "PMP-T1-081": {
+        "stem": "Während der agilen App-Entwicklung treten in vier Monaten neue Preisangaberegeln in Kraft. Was solltest du tun?",
+        "explanation": "Externe Änderungen werden auf Folgen für Umfang oder Backlog geprüft. Der Product Owner passt die Prioritäten an, damit das Produkt fristgerecht regelkonform ist. Ignorieren, kompletter Arbeitsstopp oder verdeckte Änderungen sind ungeeignet.",
+        "options": [
+          "Das Backlog weiter abarbeiten und die Regel nach dem Release behandeln",
+          "Die Entwickler Preise außerhalb des Backlog-Verfahrens anpassen lassen",
+          "Die Entwicklung bis zur vollständigen Rechtsauslegung aussetzen",
+          "Nach Prüfung der Regel mit dem Product Owner neu priorisieren"
+        ],
+        "skillLabel": "Änderungen im externen Geschäftsumfeld bewerten"
+      },
+      "PMP-T1-082": {
+        "stem": "Der Vertrieb will zum Start alle Bestellfunktionen. Der Support möchte eine kleinere Einführung für weniger Anrufe. Was solltest du zuerst tun?",
+        "explanation": "Zum Abstimmen der Erwartungen moderiert die Projektleitung ein Gespräch, in dem beide Wünsche anhand der Projektziele beurteilt und Prioritäten vereinbart werden. Parteinahme oder der Versuch, alles zu erfüllen, umgehen das Gespräch. Sofort den Sponsor einzuschalten überspringt die Moderationsaufgabe.",
+        "options": [
+          "Den Vertrieb wegen seines Umsatzbeitrags priorisieren",
+          "Die konkurrierenden Prioritäten dem Sponsor vorlegen",
+          "Mit den Bereichsleitungen beide Wünsche an den Zielen messen",
+          "Budget und Terminplan für beide Wünsche erweitern"
+        ],
+        "skillLabel": "Erwartungen der Stakeholder abstimmen"
+      },
+      "PMP-T1-083": {
+        "stem": "Ein erfahrener Ingenieur weist Ideen jüngerer Kollegen zurück. Diese beteiligen sich nicht mehr an Entwurfssitzungen. Was solltest du tun?",
+        "explanation": "Strukturierte Moderation gibt allen Gehör und nutzt unterschiedliche Perspektiven. Ein Ausschluss des erfahrenen Ingenieurs kostet Fachwissen. Untätigkeit erhält das Muster und Ausgrenzung der Nachwuchskräfte verschwendet ihre Ideen.",
+        "options": [
+          "Die Moderation dem selbstorganisierten Team überlassen",
+          "Erfahrenen Ingenieuren die letzte Entwurfsentscheidung geben",
+          "Getrennte Sitzungen für Nachwuchskräfte organisieren",
+          "Vor der Diskussion Ideen still sammeln"
+        ],
+        "skillLabel": "Das Projektteam führen"
+      },
+      "PMP-T1-084": {
+        "stem": "Dein Team teilt ein Administratorpasswort für die Produktivdatenbank. Was solltest du tun?",
+        "explanation": "Mangelhafte IT-Sicherheit ist ein Projektrisiko. Es wird erfasst, jemandem zugewiesen und mit Sicherheitsfachleuten gemindert, etwa durch individuelle, überprüfbare Konten. Ein neues gemeinsames Passwort wiederholt das Problem. Bisheriges Glück ist keine Kontrolle und ein Nutzungsstopp ist unpraktikabel.",
+        "options": [
+          "Die Datenbanknutzung bis Projektende aussetzen",
+          "Das Passwort ändern und wieder im ganzen Team verteilen",
+          "Das Risiko erfassen und mit der IT-Sicherheit zusammenarbeiten",
+          "Die Regelung bis zu einem Vorfall beibehalten"
+        ],
+        "skillLabel": "Risiken planen und managen"
+      },
+      "PMP-T1-085": {
+        "stem": "In zwei Releases erreichten Regressionsfehler die Benutzer. Automatische Prüfungen hätten sie erkannt. Was sollte sich ändern?",
+        "explanation": "Integrierte Qualität bedeutet hier, die Definition of Done so zu ändern, dass jeder Eintrag vor Fertigstellung automatisierte Regressionstests durchläuft. Separate Testphasen oder seltenere Releases verzögern Feedback. Benutzertests verlagern die Qualitätsarbeit des Teams auf Kunden.",
+        "options": [
+          "Automatisierte Regressionstests in die Definition of Done aufnehmen",
+          "Nach jedem Sprint eine eigene Testphase durchführen",
+          "Vor breiterer Freigabe Benutzertests organisieren",
+          "Statt nach jedem Sprint vierteljährlich veröffentlichen"
+        ],
+        "skillLabel": "Qualität planen und optimieren"
+      },
+      "PMP-T1-086": {
+        "stem": "Deine Ressourcen- und Terminpläne sehen die Testleitung während der Tests in einem anderen Projekt vor. Was solltest du tun?",
+        "explanation": "Planintegration heißt, Lücken und Konflikte zwischen Teilplänen vor Festlegung des Basisplans zu erkennen und zu beheben. Einen bekannten Konflikt festzuschreiben, Tests auszulassen oder die Testleitung zu überlasten schafft vorhersehbare Probleme.",
+        "options": [
+          "Jetzt den Basisplan festlegen und vor den Tests Änderungen beantragen",
+          "Die Testleitung auf parallele Projekte aufteilen",
+          "Den Konflikt vor Festlegung des Basisplans lösen",
+          "Tests aus dem Lieferterminplan herausnehmen"
+        ],
+        "skillLabel": "Integrierter Plan und Lieferansatz"
+      },
+      "PMP-T1-087": {
+        "stem": "Wegen persönlicher Laufwerke nutzen Stakeholder veraltete Dokumente. Was solltest du tun?",
+        "explanation": "Artefakte müssen zugänglich, aktuell und kontrolliert sein. Eine gemeinsame versionierte Ablage bietet eine verbindliche Quelle. E-Mails zu jeder Änderung überfluten Postfächer und schaffen dennoch Kopien. Persönliche Listen lösen Zugriffsprobleme nicht und Papierordner veralten.",
+        "options": [
+          "Eine zentrale Ablage mit Versionskontrolle verwenden",
+          "Von jedem Autor wöchentliche Dateilisten verlangen",
+          "Jede Änderung an alle Stakeholder mailen",
+          "Ausdrucke in einem Projektordner abheften"
+        ],
+        "skillLabel": "Projektstatus bewerten"
+      },
+      "PMP-T1-088": {
+        "stem": "Ein Bieter bietet dir während der Bewertung teure Eintrittskarten an. Was solltest du tun?",
+        "explanation": "Geschenke eines Bieters anzunehmen schafft einen tatsächlichen oder scheinbaren Interessenkonflikt und verstößt gegen Ethikkodizes und Beschaffungsrichtlinie. Spätere Offenlegung oder Weitergabe beseitigen den Konflikt nicht.",
+        "options": [
+          "Ablehnen und die Geschenkerichtlinie befolgen",
+          "Das Geschenk an einen Kollegen ohne Stimmrecht weiterleiten",
+          "Annehmen und unparteiisch bleiben",
+          "Die Annahme nach der Vergabe offenlegen"
+        ],
+        "skillLabel": "Projekt-Governance definieren und etablieren"
+      },
+      "PMP-T1-089": {
+        "stem": "Eine Stakeholderin hat die Mitteilung über eine genehmigte Änderung für ihre Abteilung verpasst. Was solltest du zuerst tun?",
+        "explanation": "Zuerst ist zu klären, ob ihr Bedarf im Kommunikationsplan fehlte oder der Plan nicht befolgt wurde. Protokollversand oder Aufnahme in alle Verteiler behandeln das Symptom. Der Änderungsausschuss verursachte die Kommunikationslücke nicht.",
+        "options": [
+          "Ihr das Änderungsprotokoll zur Prüfung senden",
+          "Sie in alle Projektverteiler aufnehmen",
+          "Ihren Bedarf im Kommunikationsplan prüfen",
+          "Den Änderungsausschuss um Erklärung bitten"
+        ],
+        "skillLabel": "Kommunikation planen und steuern"
+      },
+      "PMP-T1-090": {
+        "stem": "Dein Team nutzt generative KI für Testfälle. Einige sorgen sich um Fehler und Unternehmensdaten. Was solltest du tun?",
+        "explanation": "Teamvereinbarungen zur KI im Rahmen der Unternehmensrichtlinie, etwa zur Ergebnisprüfung und zu zulässigen Daten, erhalten den Nutzen und begegnen beiden Bedenken. Ein Pauschalverbot verschenkt den Nutzen, freie Nutzung ignoriert echte Risiken und Einzelentscheidungen lassen gemeinsame Regeln fehlen.",
+        "options": [
+          "Daten- und Prüfentscheidungen jedem Testautor überlassen",
+          "Allgemeine Nutzung erlauben und Fehler bei der Endprüfung korrigieren",
+          "Gemeinsam Prüf- und Datenregeln gemäß Unternehmensrichtlinie festlegen",
+          "Das Werkzeug bis zur Unternehmensbewertung verbieten"
+        ],
+        "skillLabel": "Das Projektteam führen"
+      },
+      "PMP-T2-001": {
+        "stem": "Lies die Fallstudie. Die Leitungen für Einbau und App sind sich über das Zählerdatenformat uneinig. Was kommt zuerst?",
+        "explanation": "Der Konflikt betrifft eine gemeinsame Schnittstelle. Daher bringt die Projektleitung beide Seiten zuerst zur gemeinsamen Problemlösung zusammen. Ein Format ohne Analyse aufzuzwingen wäre ein Machtentscheid. Der Lenkungsausschuss ist die Eskalationsinstanz, falls das Projekt keine Lösung findet.",
+        "options": [
+          "Gemeinsame Anhörung vor dem Lenkungsausschuss",
+          "Anpassung an das App-Format",
+          "Anpassung an das Format des Installationsunternehmens",
+          "Entwurfsworkshop mit beiden Leitungen"
+        ],
+        "skillLabel": "Konflikte lösen"
+      },
+      "PMP-T2-002": {
+        "stem": "Lies die Fallstudie. Dem Lenkungsausschuss sind Monatsberichte zu lang. Der Stadtrat braucht vierteljährliche Informationen. Was sollten sie jeweils erhalten?",
+        "explanation": "Berichte müssen zur Zielgruppe passen. Der Ausschuss lenkt das Projekt und braucht Entscheidungsgrundlagen. Der Stadtrat braucht einen knappen Überblick über Fortschritt und öffentlichen Nutzen wie geringere Wasserverluste. Ein Einheitsbericht verfehlt beide Bedürfnisse und Informationen aus zweiter Hand vernachlässigen den Stadtrat als wichtigen Stakeholder.",
+        "options": [
+          "Monatliche Entscheidungsvorlagen und vierteljährliche Fortschrittsübersichten",
+          "Identische ausführliche Berichte für beide Gruppen",
+          "Monatsberichte zur bedarfsweisen Zusammenfassung durch die Geschäftsleitung",
+          "Monatliche Kurzberichte für den Ausschuss und vierteljährliche technische Berichte"
+        ],
+        "skillLabel": "Kommunikation planen und steuern"
+      },
+      "PMP-T2-003": {
+        "stem": "Lies die Fallstudie. Wie hoch ist der Terminleistungsindex (SPI) für den Zählereinbau am Ende von Phase 2? Runde auf zwei Nachkommastellen. Gib nur die Zahl mit Dezimalpunkt ein.",
+        "explanation": "SPI = EV / PV = 800.000 / 1.000.000 = 0,80. Nur 80 Prozent der geplanten Einbauarbeiten sind erledigt. CPI = EV / AC = 1,00. Die erledigte Arbeit hat damit genau so viel gekostet wie geplant.",
+        "skillLabel": "Projektstatus bewerten"
+      },
+      "PMP-T2-004": {
+        "stem": "Lies die Fallstudie. Das Installationsunternehmen ist in Verzug und fordert mehr Geld für zusätzliche Einsatzteams zum Aufholen. Wie reagierst du?",
+        "explanation": "Beim Festpreisvertrag trägt der Verkäufer grundsätzlich die Erfüllungskosten. Prüfe daher zuerst die Bedingungen und verlange einen Aufholplan zum vereinbarten Preis. Mehrzahlung ohne Vertragsänderung, Kündigung beim ersten Problem oder stillschweigende Hinnahme des Verzugs wären schlechtes Vertragsmanagement.",
+        "options": [
+          "Phase 3 vor Erörterung von Alternativen mit dem Unternehmen verschieben",
+          "Den Beginn von Phase 3 durch Zahlung aus Risikoreserven sichern",
+          "Wegen Nichterfüllung kündigen und Ersatz beauftragen",
+          "Mit dem Einkauf Vertragsbedingungen prüfen und Aufholen zum vereinbarten Preis verlangen"
+        ],
+        "skillLabel": "Beschaffung planen und steuern"
+      },
+      "PMP-T2-005": {
+        "stem": "Lies die Fallstudie. Wie gehst du mit dem Datenschutzleitlinienentwurf für stündliche Verbrauchsdaten um?",
+        "explanation": "Externe Veränderungen werden beobachtet und früh auf Folgen für Umfang und Backlog geprüft. Der Datenschutzbeauftragte hilft, wahrscheinliche Regeln ohne Überreaktion einzuplanen. Warten verkürzt die Anpassungszeit, Verzicht auf Leckwarnungen untergräbt den Business Case und der Versorger bleibt für die Datenverarbeitung verantwortlich.",
+        "options": [
+          "Speicherentscheidungen dem Zählerinstallateur überlassen",
+          "Stündliche Erfassung und Leckwarnungen aussetzen",
+          "Den Entwurf des Systems erst nach endgültigen Leitlinien prüfen",
+          "Mit dem Datenschutzbeauftragten die Folgen für den Systementwurf untersuchen"
+        ],
+        "skillLabel": "Änderungen im externen Geschäftsumfeld bewerten"
+      },
+      "PMP-T2-006": {
+        "stem": "Im Sprint Review kritisieren sich ein Entwickler und eine Analystin der Qualitätssicherung vor Stakeholdern gegenseitig. Was kommt zuerst?",
+        "explanation": "Konflikte klärt man am besten vertraulich und ermittelt zuerst die Ursache. Ein öffentliches Urteil erzwingt eine Entscheidung, ein Streit vor Stakeholdern schadet dem Team und ein Austausch vor Klärung wäre verfrüht.",
+        "options": [
+          "Im Review beide Sichtweisen anhören",
+          "Die Diskussion in ein vertrauliches Gespräch verlegen",
+          "Für das nächste Review eine andere Analystin anfordern",
+          "Qualitätsentscheidungen der Analystin überlassen"
+        ],
+        "skillLabel": "Konflikte lösen"
+      },
+      "PMP-T2-007": {
+        "stem": "Neu als Stakeholder identifizierte Außendiensttechniker benötigen Projektinformationen. Was solltest du zuerst tun?",
+        "explanation": "Die Stakeholderanalyse geht der Einbindungs- und Kommunikationsplanung voraus, damit die Methode zum Bedarf passt. Automatisch die bestehende E-Mail zu nutzen, dem Sponsor die Wahl zu lassen oder auf Anfragen zu warten überspringt diese Analyse.",
+        "options": [
+          "Sie in den wöchentlichen Statusverteiler aufnehmen",
+          "Den Sponsor einen Kanal für sie wählen lassen",
+          "Auf Informationsanfragen der Techniker warten",
+          "Ihre Interessen, ihren Einfluss und ihren Bedarf erfassen"
+        ],
+        "skillLabel": "Stakeholder einbinden"
+      },
+      "PMP-T2-008": {
+        "stem": "Ein Medizinprodukt erfordert dokumentierten Entwurf und formelle Verifizierung. Klinisches Personal hilft bei der Verfeinerung der Benutzeroberfläche. Welches Vorgehen passt?",
+        "explanation": "Ein hybrider Ansatz kombiniert vorgeschriebene formelle Kontrollen mit Iterationen, wo Benutzerfeedback wichtig ist. Dokumentation aufzuschieben oder auszuschließen verletzt Vorgaben. Eine ohne klinisches Feedback festgeschriebene Oberfläche gefährdet die Produktqualität.",
+        "options": [
+          "Prädiktiv mit fester Oberfläche und abschließender Prüfung durch klinisches Personal",
+          "Hybrid mit kontrollierter Verifizierung und Iterationen der Oberfläche",
+          "Adaptive Releases mit Dokumentation am Ende",
+          "Kanban mit Dokumentation außerhalb des Projektumfangs"
+        ],
+        "skillLabel": "Integrierter Plan und Lieferansatz"
+      },
+      "PMP-T2-009": {
+        "stem": "Der Fertigstellungswert beträgt \\$45.000 und der Planwert \\$50.000. Wie hoch ist die Terminabweichung? Gib nur die Zahl ohne Trennzeichen oder Währungssymbol ein, bei negativem Wert mit Minuszeichen.",
+        "explanation": "SV = EV − PV = 45.000 − 50.000 = −5.000. Eine negative Terminabweichung bedeutet, dass weniger Arbeit als geplant erledigt wurde.",
+        "skillLabel": "Projektstatus bewerten"
+      },
+      "PMP-T2-010": {
+        "stem": "Eine ungenehmigte Schnittstellenänderung beschleunigt die Integration und gefällt dem Kunden. Was kommt zuerst?",
+        "explanation": "Auch ungenehmigte Änderungen müssen über die Änderungssteuerung bewertet und erfasst werden. Sie können andere Arbeiten, Dokumentation oder Verträge betreffen. Erinnere das Team zudem an das Verfahren. Ignorieren, Rücknahme ohne Analyse oder Bestrafung des Entwicklers sind ungeeignete erste Schritte.",
+        "options": [
+          "Sie wegen der Kundenakzeptanz behalten",
+          "Die genehmigte Schnittstellenversion wiederherstellen",
+          "Die Änderung zur formellen Prüfung einreichen",
+          "Den Verfahrensverstoß der Personalabteilung melden"
+        ],
+        "skillLabel": "Änderungen managen und steuern"
+      },
+      "PMP-T2-011": {
+        "stem": "Dein Team entscheidet, ob es ein Schulungsmodul selbst entwickelt oder zukauft. Welche Technik sollte es einsetzen?",
+        "explanation": "Die Make-or-Buy-Analyse vergleicht Eigenleistung und Zukauf nach Kosten, Risiko, Fähigkeiten und Zeit. Der Fertigstellungswert misst Leistung, die Ursachenanalyse findet Problemursachen und die Monte-Carlo-Analyse modelliert Unsicherheit.",
+        "options": [
+          "Monte-Carlo-Analyse",
+          "Ursachenanalyse",
+          "Fertigstellungswertanalyse",
+          "Make-or-Buy-Analyse"
+        ],
+        "skillLabel": "Beschaffung planen und steuern"
+      },
+      "PMP-T2-012": {
+        "stem": "Vier unabhängige Hindernisse verzögern die Sprint-Arbeit. Welches solltest du zuerst angehen?",
+        "explanation": "Hindernisse werden nach ihrem Einfluss auf die Wertschöpfung priorisiert. Zuerst kommt die Blockade der wichtigsten Sprint-Arbeit. Lösungsdauer, Rang des Entwicklers und Alter der Aufgabe sagen wenig über den betroffenen Wert aus.",
+        "options": [
+          "Das am schnellsten lösbare",
+          "Das des erfahrensten Entwicklers",
+          "Das der ältesten offenen Aufgabe",
+          "Das der wertvollsten Story"
+        ],
+        "skillLabel": "Hindernisse beseitigen und Probleme bearbeiten"
+      },
+      "PMP-T2-013": {
+        "stem": "Hardware- und Softwareteam geben einander die Schuld an Integrationsfehlern. Was organisierst du zuerst?",
+        "explanation": "Ursache ist die gemeinsame Schnittstelle. Eine gemeinsame sachbezogene Analyse löst den Konflikt. Schuldzuweisungen, Eskalation widersprüchlicher Dokumente oder Trennung der Teams lassen die Ursache bestehen.",
+        "options": [
+          "Getrennte Prüfungen jeder Komponente",
+          "Gemeinsame Untersuchung der Schnittstellenfehler",
+          "Gemeinsame Prüfung zur Zuweisung der Verantwortung",
+          "Prüfung der Ergebnisse beider Teams durch den Sponsor"
+        ],
+        "skillLabel": "Konflikte lösen"
+      },
+      "PMP-T2-014": {
+        "stem": "Ein mit agilem Arbeiten unerfahrener Kundenmanager schweigt in Sprint Reviews und beschwert sich danach per E-Mail. Was solltest du tun?",
+        "explanation": "Mentoring und Coaching zur Beteiligung helfen, Erwartungen abzustimmen. Kennt der Kundenmanager den Ablauf, kann er Feedback im Review geben und diskutieren. Ausschluss, E-Mail-Antworten oder Eskalation stärken die Einbindung nicht.",
+        "options": [
+          "Ihn beim Feedbackgeben in Reviews coachen",
+          "Den Product Owner Einladungen durch Zusammenfassungen ersetzen lassen",
+          "Vor dem nächsten Sprint schriftliche Antworten verlangen",
+          "Die E-Mails an den kundenseitigen Sponsor eskalieren"
+        ],
+        "skillLabel": "Erwartungen der Stakeholder abstimmen"
+      },
+      "PMP-T2-015": {
+        "stem": "Was enthält die Beschreibung des Projektumfangs?",
+        "explanation": "Die Beschreibung umfasst Produktumfang, Liefergegenstände, Abnahmekriterien, Annahmen, Einschränkungen und Ausschlüsse. Ressourcenkalender, Vorgangsdauern und Risikoregister sind separate Projektdokumente.",
+        "options": [
+          "Ressourcenkalender und namentliche Teamzuweisungen",
+          "Risikoregister mit Eigentümern und Maßnahmen",
+          "Detaillierte Vorgangsdauern und Abhängigkeiten",
+          "Liefergegenstände, Abnahmekriterien und Ausschlüsse"
+        ],
+        "skillLabel": "Inhalt und Umfang entwickeln und steuern"
+      },
+      "PMP-T2-016": {
+        "stem": "Ein Projekt hat ein Gesamtbudget von \\$100.000, einen Fertigstellungswert von \\$40.000 und Istkosten von \\$50.000. Welcher Restleistungsindex (TCPI) ist zum Abschluss im ursprünglichen Budget erforderlich? Runde auf eine Nachkommastelle. Gib nur die Zahl mit Dezimalpunkt ein.",
+        "explanation": "TCPI = (BAC − EV) / (BAC − AC) = (100.000 − 40.000) / (100.000 − 50.000) = 60.000 / 50.000 = 1,2. Für die Restarbeit ist eine Kosteneffizienz von 1,2 nötig, deutlich besser als der aktuelle CPI von 0,8. Ohne Korrekturmaßnahmen ist das unwahrscheinlich.",
+        "skillLabel": "Finanzen planen und steuern"
+      },
+      "PMP-T2-017": {
+        "stem": "Ein Stakeholder bittet mitten im Sprint um eine nicht dringende Änderung einer laufenden Story. Was sollte geschehen?",
+        "explanation": "Nicht dringende Änderungen gehen im Sprint an den Product Owner, der sie im Backlog einordnet und so das Sprint-Ziel stabil hält. Eine Umfangsänderung mitten im Sprint, ein prädiktiver Änderungsausschuss für einen Backlog-Eintrag oder ein Sprint-Stopp sind nicht gerechtfertigt.",
+        "options": [
+          "Die Projektleitung verweist sie an den Änderungsausschuss",
+          "Das Team aktualisiert die Story sofort",
+          "Das Team stoppt und plant den laufenden Sprint neu",
+          "Der Product Owner nimmt sie für später ins Backlog auf"
+        ],
+        "skillLabel": "Änderungen managen und steuern"
+      },
+      "PMP-T2-018": {
+        "stem": "Was solltest du vor Angebotseingang für eine faire Bewertung festlegen?",
+        "explanation": "Auswahlkriterien werden vor Angebotseingang festgelegt, damit alle Anbieter fair nach denselben Maßstäben bewertet werden. Vorab festgelegte Preise oder Gewinner untergraben den Wettbewerb. Abschlusserfahrungen entstehen erst am Ende.",
+        "options": [
+          "Erfahrungen aus dem Abschluss dieses Vertrags",
+          "Rangfolge bevorzugter Lieferanten",
+          "Preise der endgültigen Vereinbarung",
+          "Kriterien zur Angebotsbewertung"
+        ],
+        "skillLabel": "Beschaffung planen und steuern"
+      },
+      "PMP-T2-019": {
+        "stem": "Ein Streit über Dateneigentum blockiert die Arbeit. Dir fehlt die Entscheidungsbefugnis. Was solltest du tun?",
+        "explanation": "Probleme außerhalb der Befugnis der Projektleitung werden gemäß Governance mit Auswirkungen und Optionen für eine schnelle Entscheidung eskaliert. Für die Abteilungen zu entscheiden überschreitet die Befugnis. Abwarten lässt das Projekt blockiert und Datenkopien können Compliance-Probleme schaffen.",
+        "options": [
+          "Eine Person aus einer Abteilung vorläufig als Eigentümer benennen",
+          "Den beiden Abteilungen die Lösung überlassen",
+          "Eine Projektkopie der strittigen Daten anlegen",
+          "Verzögerungskosten und Optionen an den Sponsor eskalieren"
+        ],
+        "skillLabel": "Hindernisse beseitigen und Probleme bearbeiten"
+      },
+      "PMP-T2-020": {
+        "stem": "Die meisten in deinem neuen Team sind Nachwuchskräfte ohne Erfahrung mit den Werkzeugen. Wie solltest du anfangs führen?",
+        "explanation": "Situative Führung passt den Stil an den Entwicklungsstand an. Unerfahrene Teams brauchen mehr Anleitung und Coaching, kompetentere mehr Delegation. Vollständige Delegation oder Zurückhaltung überfordert Nachwuchskräfte. Belohnung und Bestrafung allein bauen keine Fähigkeiten auf.",
+        "options": [
+          "Vom ersten Tag an zum praktischen Lernen delegieren",
+          "Nur bei gefährdeten Fristen coachen",
+          "Belohnungen und Sanktionen an Wochenleistung knüpfen",
+          "Direkt coachen und mit wachsender Kompetenz delegieren"
+        ],
+        "skillLabel": "Das Projektteam führen"
+      },
+      "PMP-T2-021": {
+        "stem": "Eine wichtige Stakeholderin erfuhr erst in einer Lenkungssitzung von einer Verzögerung und verlor Vertrauen. Was sollte sich ändern?",
+        "explanation": "Transparenz und das Vermeiden von Überraschungen schaffen Vertrauen. Wichtige Stakeholder müssen wesentliche Neuigkeiten früh im passenden Rahmen erfahren. Verbergen oder Beschönigen schadet weiter. Die Mitteilung dem Sponsor zu überlassen umgeht die Verantwortung der Projektleitung.",
+        "options": [
+          "Sie vorab über erhebliche Verzögerungen informieren",
+          "Den Sponsor mit der Bekanntgabe von Verzögerungen beauftragen",
+          "Schlechte Nachrichten im Monatsbericht bündeln",
+          "Verzögerungsmeldungen durch Berichte über Aufholmaßnahmen ersetzen"
+        ],
+        "skillLabel": "Stakeholder einbinden"
+      },
+      "PMP-T2-022": {
+        "stem": "Portalbenutzer können ihren Bedarf schwer beschreiben, würden einen guten Entwurf aber erkennen. Wie erhebst du Anforderungen?",
+        "explanation": "Auf Prototypen können Stakeholder konkret reagieren und so abstrakt schwer formulierbaren Bedarf zeigen. Fragebögen setzen diese Ausdrucksfähigkeit voraus. Vom Team formulierte Anforderungen können am Bedarf vorbeigehen und Warten verzögert das Projekt.",
+        "options": [
+          "Bedarf aus Teamerfahrung ableiten",
+          "Ausführliche individuelle Fragebögen versenden",
+          "Einen einfachen Prototyp ausprobieren lassen",
+          "Auf schriftliche Benutzeranforderungen warten"
+        ],
+        "skillLabel": "Inhalt und Umfang entwickeln und steuern"
+      },
+      "PMP-T2-023": {
+        "stem": "Nutze den folgenden Netzplan. Wie viele Tage dauert der kritische Pfad? Gib nur die Zahl ein.",
+        "explanation": "Pfad A-B-D-E = 3 + 4 + 2 + 3 = 12 Tage. Pfad A-C-E = 3 + 7 + 3 = 13 Tage. Der längste Pfad A-C-E ist der kritische Pfad, daher dauert das Projekt 13 Tage.",
+        "passage": "| Vorgang | Dauer (Tage) | Vorgänger |\n|---|---|---|\n| A | 3 | keiner |\n| B | 4 | A |\n| C | 7 | A |\n| D | 2 | B |\n| E | 3 | C und D |",
+        "skillLabel": "Termine planen und steuern"
+      },
+      "PMP-T2-024": {
+        "stem": "Was macht ein Projektlenkungsausschuss?",
+        "explanation": "Ein Lenkungsausschuss ist ein Governance-Gremium. Er gibt die Richtung vor, trifft Entscheidungen außerhalb der Befugnis der Projektleitung und klärt Eskalationen. Tagesaufgaben, Anforderungsformulierung und Tests gehören zur Umsetzung.",
+        "options": [
+          "Abgeschlossene Arbeiten vor Kundenübergabe testen",
+          "Die täglichen Teamaufgaben zuweisen und überwachen",
+          "Detailanforderungen für jeden Liefergegenstand entwerfen",
+          "Wichtige Entscheidungen steuern und Eskalationen klären"
+        ],
+        "skillLabel": "Projekt-Governance definieren und etablieren"
+      },
+      "PMP-T2-025": {
+        "stem": "Ein neu gebildetes agiles Team steht vor seinem ersten Sprint. Was sollte es zuerst festlegen?",
+        "explanation": "Arbeitsvereinbarungen und Definition of Done klären Erwartungen an die Zusammenarbeit und Kriterien für fertige Arbeit. Velocity ist eine Teamkennzahl und kein individuelles Ziel. Detailpläne über sechs Sprints widersprechen iterativer Planung. Dienstaltersranglisten helfen selbstorganisierten Teams nicht.",
+        "options": [
+          "Individuelle Velocity-Ziele für jedes Teammitglied",
+          "Einen detaillierten Aufgabenplan für die nächsten sechs Sprints",
+          "Eine Rangliste der Teammitglieder nach Dienstalter",
+          "Arbeitsvereinbarungen und eine gemeinsame Definition of Done"
+        ],
+        "skillLabel": "Das Projektteam führen"
+      },
+      "PMP-T2-026": {
+        "stem": "Wie verfolgt ein agiles Team die Kundenzufriedenheit während der Produktentwicklung?",
+        "explanation": "Über die Zeit verfolgtes häufiges Feedback aus Reviews ermöglicht Reaktionen, solange Kursänderungen möglich sind. Eine Abschlussumfrage kommt zu spät, Schweigen bedeutet keine Zufriedenheit und die Teamschätzung ersetzt die Kundensicht nicht.",
+        "options": [
+          "Teammitglieder die Zufriedenheit schätzen lassen",
+          "Fehlende Beschwerden als Beleg nehmen",
+          "Rückmeldungen bei jedem Sprint Review erfassen",
+          "Nach dem letzten Release eine ausführliche Umfrage durchführen"
+        ],
+        "skillLabel": "Erwartungen der Stakeholder managen"
+      },
+      "PMP-T2-027": {
+        "stem": "Warum gehört Projektmanagementarbeit in den Projektstrukturplan (PSP)?",
+        "explanation": "Gemäß der 100-Prozent-Regel enthält der PSP alle Arbeiten einschließlich Projektmanagement und schließt alles außerhalb des Umfangs aus. Er ist weder auf Produktliefergegenstände begrenzt noch eine Arbeitsabfolge.",
+        "options": [
+          "Er erfasst alle Arbeiten innerhalb des Projektumfangs",
+          "Er listet nur kundenbezogene Liefergegenstände",
+          "Er zeigt die Arbeit in Ausführungsreihenfolge",
+          "Er erfasst schwer schätzbare Arbeit"
+        ],
+        "skillLabel": "Inhalt und Umfang entwickeln und steuern"
+      },
+      "PMP-T2-028": {
+        "stem": "Was bezeichnen die geschätzten Restkosten (ETC)?",
+        "explanation": "ETC sind die erwarteten Kosten der Restarbeit (EAC − AC). EAC sind die erwarteten Gesamtkosten, VAC ist das Budget abzüglich EAC und EV der Wert der erledigten Arbeit.",
+        "options": [
+          "Die erwarteten Kosten für alle verbleibenden Projektarbeiten",
+          "Die erwarteten Gesamtkosten des fertigen Projekts",
+          "Die Differenz zwischen Budget und Endkosten",
+          "Den Wert der bisher geleisteten Projektarbeit"
+        ],
+        "skillLabel": "Finanzen planen und steuern"
+      },
+      "PMP-T2-029": {
+        "stem": "Stakeholder verlieren den Überblick über offene, genehmigte und abgelehnte Anträge. Was solltest du tun?",
+        "explanation": "Den Status vorgeschlagener Änderungen mitzuteilen gehört zur Änderungssteuerung. Ein sichtbares Änderungsprotokoll mit regelmäßigen Berichten bietet allen eine aktuelle Quelle. Einzelmails erreichen andere Betroffene nicht, eine einmalige Besprechung veraltet schnell und Annahmestopp löst das Problem nicht.",
+        "options": [
+          "Ein Änderungsprotokoll teilen und über den Status berichten",
+          "Alle Änderungen seit Projektstart in einer Sitzung zusammenfassen",
+          "Den Ausschuss jeden Antragsteller per E-Mail informieren lassen",
+          "Neue Anträge bis zur Klärung aussetzen"
+        ],
+        "skillLabel": "Änderungen managen und steuern"
+      },
+      "PMP-T2-030": {
+        "stem": "Wie bereitest du die Verhandlung eines Supportvertrags vor?",
+        "explanation": "Eine Verhandlungsstrategie legt Prioritäten, Zugeständnisse und Abbruchgrenze vorab fest. Standardbedingungen zu akzeptieren gibt die Verhandlung auf. Anbieter nennen selten interne Kosten und viele Stimmen im Raum schwächen die Käuferposition.",
+        "options": [
+          "Zur Vereinfachung die Standardbedingungen akzeptieren",
+          "Prioritäten, mögliche Zugeständnisse und Abbruchgrenze festlegen",
+          "Interne Anbieterkosten zur Preisfestlegung anfordern",
+          "Das gesamte Team als Käufervertretung einladen"
+        ],
+        "skillLabel": "Beschaffung planen und steuern"
+      },
+      "PMP-T2-031": {
+        "stem": "Dein Risikoregister enthält 60 identifizierte Risiken. Welches Werkzeug hilft bei der schnellen Priorisierung zur weiteren Bearbeitung?",
+        "explanation": "Die qualitative Risikoanalyse bewertet und priorisiert Risiken mit einer Wahrscheinlichkeits- und Auswirkungsmatrix. So erhalten die wichtigsten Risiken Aufmerksamkeit. Die übrigen Matrizen betreffen Rollen, Anforderungen und Stakeholder.",
+        "options": [
+          "Anforderungsverfolgungsmatrix",
+          "Verantwortlichkeitsmatrix",
+          "Wahrscheinlichkeits- und Auswirkungsmatrix",
+          "Stakeholdereinbindungsmatrix"
+        ],
+        "skillLabel": "Risiken planen und managen"
+      },
+      "PMP-T2-032": {
+        "stem": "Ein leistungsstarker Entwickler zieht sich wegen fehlender Lernmöglichkeiten zurück. Wie reagierst du?",
+        "explanation": "Wer durch Weiterentwicklung motiviert ist, braucht passende Lernmöglichkeiten, die die Projektleitung oft über Aufgaben schaffen kann. Eine Prämie erfüllt den genannten Bedarf nicht. Ignorieren riskiert den Verlust des Mitarbeiters und eine Problemmeldung schadet dem Vertrauen.",
+        "options": [
+          "Das Thema in seine Jahresbeurteilung aufnehmen",
+          "Aufgaben an seinen Entwicklungszielen ausrichten",
+          "Eine Prämie für bisherige Leistung beantragen",
+          "Seine Aufgaben beibehalten, solange die Leistung stimmt"
+        ],
+        "skillLabel": "Das Projektteam führen"
+      },
+      "PMP-T2-033": {
+        "stem": "Wähle für jedes Beispiel die Kommunikationsmethode.",
+        "explanation": "Push sendet Informationen an Empfänger, etwa per E-Mail oder Memo. Pull stellt sie zum selbst gewählten Abruf bereit, etwa in Wikis oder Intranetbibliotheken. Interaktive Kommunikation ermöglicht unmittelbaren Austausch in Gesprächen, Sitzungen oder Workshops und eignet sich besonders für Konfliktlösung und Einigung.",
+        "rows": [
+          "Wöchentliche Statusmail an einen Verteiler",
+          "Ein Projektwiki, das Stakeholder bei Bedarf lesen",
+          "Ein Videoanruf zur Klärung einer strittigen Anforderung",
+          "Aufgezeichnete Schulungsvideos im Intranet",
+          "Ein Workshop zur Vereinbarung von Abnahmekriterien"
+        ],
+        "columns": [
+          "Interaktiv",
+          "Push",
+          "Pull"
+        ],
+        "skillLabel": "Kommunikation planen und steuern"
+      },
+      "PMP-T2-034": {
+        "stem": "Wie unterscheiden sich Abnahmekriterien von der Definition of Done?",
+        "explanation": "Abnahmekriterien beschreiben, was eine einzelne Story zur Abnahme leisten muss. Die Definition of Done ist die gemeinsame Qualitätscheckliste für jeden Eintrag, etwa getestet, geprüft und dokumentiert. Beide sind verschieden und gelten in jedem Sprint.",
+        "options": [
+          "Story-spezifische Bedingungen gegenüber gemeinsamen Standards",
+          "Teamregeln gegenüber Kundenregeln",
+          "Zwei Namen für dieselbe Prüfliste",
+          "Release-Prüfungen gegenüber Sprint-Prüfungen"
+        ],
+        "skillLabel": "Inhalt und Umfang entwickeln und steuern"
+      },
+      "PMP-T2-035": {
+        "stem": "Nach Abschluss der Betonierarbeiten muss der Rahmenbau drei Tage warten. Welche Terminbeziehung bildet das ab?",
+        "explanation": "Eine Wartezeit ist ein vorgeschriebener Abstand. Der Rahmenbau beginnt 3 Tage nach Betonierende. Vorlauf würde einen früheren Beginn vor Betonierende ermöglichen, Puffer ist ein Spielraum und Anfang-Anfang ließe gleichzeitigen Start zu.",
+        "options": [
+          "Ende-Anfang mit drei Tagen Puffer",
+          "Ende-Anfang mit drei Tagen Vorlauf",
+          "Anfang-Anfang ohne Zeitabstand",
+          "Ende-Anfang mit drei Tagen Wartezeit"
+        ],
+        "skillLabel": "Termine planen und steuern"
+      },
+      "PMP-T2-036": {
+        "stem": "Wie solltest du die Einhaltung regulatorischer Vorgaben messen?",
+        "explanation": "Compliance misst man durch Nachweisprüfung anhand jeder Vorgabe, oft mit Audits oder Checklisten. Als Belege dienen Liefergegenstände, Aufzeichnungen und Prozesse. Meinungen, fehlende Beschwerden und Dokumentenzahlen belegen keine Einhaltung.",
+        "options": [
+          "Teammitglieder zur gefühlten Einhaltung befragen",
+          "Erstellte Compliance-Dokumente zählen",
+          "Prozesse und Ergebnisse anhand der Vorgaben auditieren",
+          "Nach formellen Beanstandungen der Behörde suchen"
+        ],
+        "skillLabel": "Einhaltung von Vorgaben im Projekt planen und steuern"
+      },
+      "PMP-T2-037": {
+        "stem": "Warum führt man im Projekt ein Qualitätsaudit durch?",
+        "explanation": "Ein Qualitätsaudit prüft unabhängig, ob das Projekt Qualitätsrichtlinien und Prozesse einhält, und ermittelt gute Praktiken und Lücken. Liefergegenstände zu prüfen ist Qualitätskontrolle. Der Kunde nimmt sie ab.",
+        "options": [
+          "Verfahren prüfen und Verbesserungen erkennen",
+          "Individuelle Produktivität messen",
+          "Liefergegenstände inspizieren und Fehlerhaftes zurückweisen",
+          "Endergebnisse im Kundenauftrag genehmigen"
+        ],
+        "skillLabel": "Qualität planen und optimieren"
+      },
+      "PMP-T2-038": {
+        "stem": "Um Lieferverzug zu vermeiden, will dein Team eine Komponente intern fertigen. Dadurch entsteht das Risiko fehlender Fähigkeiten. Wie heißt dieses neue Risiko?",
+        "explanation": "Ein Sekundärrisiko entsteht unmittelbar durch eine Risikomaßnahme. Ein Restrisiko bleibt nach der Maßnahme bestehen. Ein Auslöser signalisiert bevorstehenden Risikoeintritt und eine Behelfslösung ist eine ungeplante Reaktion auf ein Problem.",
+        "options": [
+          "Restrisiko",
+          "Auslöser",
+          "Sekundärrisiko",
+          "Behelfslösung"
+        ],
+        "skillLabel": "Risiken planen und managen"
+      },
+      "PMP-T2-039": {
+        "stem": "In einem hybriden Projekt streiten Sponsor und Product Owner über den MVP-Umfang. Wer sollte das klären?",
+        "explanation": "Zwei zentrale Stakeholder teilen die Vision nicht. Die Projektleitung moderiert ihre Abstimmung. Eine der beiden Versionen zu wählen lässt die andere Seite unberücksichtigt und der Konflikt kehrt zurück. Beide zu entwickeln verschwendet Kapazität.",
+        "options": [
+          "Das Team nach Vorführung beider Versionen",
+          "Beide Stakeholder in einer moderierten Sitzung",
+          "Der Product Owner beim Backlog Refinement",
+          "Der Sponsor bei einer Finanzierungsprüfung"
+        ],
+        "skillLabel": "Eine gemeinsame Vision entwickeln"
+      },
+      "PMP-T2-040": {
+        "stem": "Wöchentliche Statuskonferenzen sind für Stakeholder in fünf Zeitzonen ungünstig. Welches Format passt am besten?",
+        "explanation": "Asynchrone Meldungen eignen sich für Routineinformationen über Zeitzonen hinweg. Live-Zeit bleibt für Entscheidungen mit Austauschbedarf. Die Beschwerde zu ignorieren, rotierende Pflichttermine einzuführen oder direkt ans Team zu verweisen verschlechtert die Kommunikation.",
+        "options": [
+          "Aufgezeichnete Statusmeldungen und Live-Sitzungen für Entscheidungen",
+          "Feste Konferenzen zur gleichen Uhrzeit",
+          "Pflichtkonferenzen zu wechselnden Zeiten",
+          "Individuelle Informationen direkt vom Umsetzungsteam"
+        ],
+        "skillLabel": "Kommunikation planen und steuern"
+      },
+      "PMP-T2-041": {
+        "stem": "Funktionen A und B haben denselben Wert und gleiche wöchentliche Verzögerungskosten. A dauert zwei Wochen, B sechs. Was kommt zuerst?",
+        "explanation": "Bei gleichem Wert und gleichen Verzögerungskosten liefert die kürzere Aufgabe früher Wert und verringert die gesamten Verzögerungskosten. Das ist die Idee von Weighted Shortest Job First. Größe bedeutet keine Wichtigkeit und nichts weist auf ein höheres Risiko von B hin.",
+        "options": [
+          "B, weil größere Funktionen wichtiger sind",
+          "B wegen des höheren Risikos",
+          "A für schnellere Lieferung mit weniger Aufwand",
+          "Bei gleichen wöchentlichen Verzögerungskosten ist es egal"
+        ],
+        "skillLabel": "Wertorientierte Lieferung unterstützen"
+      },
+      "PMP-T2-042": {
+        "stem": "Wähle die Art jeder Abhängigkeit.",
+        "explanation": "Zwingende Abhängigkeiten ergeben sich aus der Arbeit selbst, Verträgen oder Gesetzen. Ermessensabhängige Abhängigkeiten spiegeln Teampräferenzen wider und lassen sich zur Terminverdichtung ändern. Externe Abhängigkeiten beruhen auf projektfremden Stellen wie einer Genehmigungsbehörde.",
+        "rows": [
+          "Wände können erst nach ihrer Errichtung gestrichen werden",
+          "Das Team schreibt die Benutzeranleitung lieber bei stabilen Bildschirmmasken",
+          "Die Installation kann erst nach Genehmigung durch die Stadt beginnen",
+          "Der Vertrag verlangt vor Freigabe der Schlusszahlung ein Audit"
+        ],
+        "columns": [
+          "Zwingend",
+          "Ermessensabhängig",
+          "Extern"
+        ],
+        "skillLabel": "Termine planen und steuern"
+      },
+      "PMP-T2-043": {
+        "stem": "Ein Anbieter speichert Kundendaten außerhalb der laut Unternehmensrichtlinie zulässigen Länder. Wie reagierst du?",
+        "explanation": "Mit Fachleuten werden die Folgen des Verstoßes analysiert und danach vertragliche Korrekturmaßnahmen mit dem Anbieter vereinbart. Aufschub oder Ignorieren lässt den Verstoß bestehen. Einseitiges Handeln kann Vertragsbruch und Datenverlust verursachen.",
+        "options": [
+          "Die Speicherentscheidung ganz dem Anbieter überlassen",
+          "Die Verlagerung der Daten zum Vertragsende organisieren",
+          "Ohne Mitwirkung des Anbieters kündigen und die Daten verlagern",
+          "Mit Compliance und Anbieter Abhilfe erarbeiten"
+        ],
+        "skillLabel": "Einhaltung von Vorgaben im Projekt planen und steuern"
+      },
+      "PMP-T2-044": {
+        "stem": "In der Retrospektive bezeichnet das Team seine Arbeitsvereinbarungen als veraltet und unbeachtet. Was folgt?",
+        "explanation": "Arbeitsvereinbarungen gehören dem Team und sollten sich weiterentwickeln. Die Retrospektive ist der passende Ort zur Überarbeitung. Vorgaben der Projektleitung oder des Product Owners schwächen die Eigenverantwortung. Streichen beseitigt gemeinsame Normen.",
+        "options": [
+          "Der Product Owner bestimmt, welche bleiben",
+          "Du formulierst sie neu und gibst sie bekannt",
+          "Das Team überarbeitet sie gemeinsam",
+          "Das Team verwirft sie und vertraut auf eigenes Ermessen"
+        ],
+        "skillLabel": "Konflikte lösen"
+      },
+      "PMP-T2-045": {
+        "stem": "Ein Fehler verzögert das Release um zwei Wochen. Der Sponsor will morgen den Termin bekannt geben. Was empfiehlst du?",
+        "explanation": "Transparenz verlangt rasche Mitteilung schlechter Nachrichten, besonders vor einer öffentlichen Zusage des Sponsors. Die Ankündigung zuzulassen, auf Überstunden zu hoffen oder eine bekannte Verzögerung später nur als Risiko zu melden verletzt diese Pflicht.",
+        "options": [
+          "Das Risiko beim monatlichen Terminreview ansprechen",
+          "Den Sponsor heute über Aufholmöglichkeiten informieren",
+          "Vor der Information des Sponsors Wochenendüberstunden ausprobieren",
+          "Am Termin festhalten und eine Aufholaktion starten"
+        ],
+        "skillLabel": "Kommunikation planen und steuern"
+      },
+      "PMP-T2-046": {
+        "stem": "Sechs Monate nach Beginn eines zweijährigen Projekts halbiert ein Wettbewerber deinen erwarteten Marktanteil. Was solltest du tun?",
+        "explanation": "Der Geschäftswert muss laufend geprüft werden. Bei wesentlichen Marktänderungen entscheidet der Sponsor anhand aktualisierter Analysen über Fortsetzung, Kurswechsel oder Abbruch. Blindes Fortfahren, Eile oder eigenmächtige Umfangskürzung überspringen diese Entscheidung.",
+        "options": [
+          "Vor Darstellung der Folgen beim Sponsor den Umfang kürzen",
+          "Mit dem Sponsor den Business Case neu bewerten",
+          "Zur Abwehr weiterer Wettbewerber schneller liefern",
+          "Aufgrund der ursprünglichen Genehmigung fortfahren"
+        ],
+        "skillLabel": "Wertorientierte Lieferung unterstützen"
+      },
+      "PMP-T2-047": {
+        "stem": "Zwei kritische Aufgaben benötigen gleichzeitig die einzige Fachkraft. Was könnte ein Ressourcenabgleich bewirken?",
+        "explanation": "Ressourcenabgleich passt Anfangs- und Endtermine an knappe Ressourcen an. Bei Überlastung auf dem kritischen Pfad verlängert sich meist das Projekt. Der Abgleich verkürzt weder den Terminplan noch beseitigt er den kritischen Pfad.",
+        "options": [
+          "Den kritischen Pfad beseitigen",
+          "Den Endtermin vorziehen",
+          "Den Endtermin verzögern",
+          "Das Budget erheblich senken"
+        ],
+        "skillLabel": "Termine planen und steuern"
+      },
+      "PMP-T2-048": {
+        "stem": "Dein Analyst ist diesen Monat zu 100 % deinem Projekt und zu 50 % einem anderen zugewiesen. Was solltest du tun?",
+        "explanation": "Bei projektübergreifender Überlastung vereinbaren die Verantwortlichen für Arbeit und Ressource Prioritäten, teils mit Unterstützung des Portfoliomanagements. Überstunden sind nicht nachhaltig, ein Vorranganspruch schadet Beziehungen und Weglassen schafft eine Arbeitslücke.",
+        "options": [
+          "Seine Aufgaben ins nächste Quartal verschieben",
+          "Mit beiden Führungskräften eine Aufteilung aushandeln",
+          "Wegen früherer Genehmigung Vorrang beanspruchen",
+          "Den Analysten die Lücke durch Überstunden schließen lassen"
+        ],
+        "skillLabel": "Ressourcen planen und steuern"
+      },
+      "PMP-T2-049": {
+        "stem": "Eine Retrospektive ergab neun Verbesserungsideen. Was folgt?",
+        "explanation": "Retrospektiven wirken am besten, wenn das Team wenige Verbesserungen verbindlich übernimmt und als Arbeit sichtbar macht. Alle neun überfordern das Team. Warten auf Genehmigung bremst das Lernen und Dokumentation ohne Umsetzung ändert nichts.",
+        "options": [
+          "Ein oder zwei für den nächsten Sprint verbindlich einplanen",
+          "Alle neun im nächsten Sprint parallel beginnen",
+          "Die besten drei als Erfahrungen für künftige Teams ablegen",
+          "Eine Vorauswahl vom PMO genehmigen lassen"
+        ],
+        "skillLabel": "Kontinuierliche Verbesserung"
+      },
+      "PMP-T2-050": {
+        "stem": "Ordne jeder Maßnahme die Strategie zum Umgang mit Chancen zu.",
+        "explanation": "Ausschöpfen soll den Eintritt der Chance sicherstellen. Verstärken erhöht Wahrscheinlichkeit oder Auswirkung. Teilen überträgt einen Teil einem Partner, der die Chance besser realisieren kann. Akzeptieren nimmt den Nutzen mit, falls er eintritt.",
+        "rows": [
+          "Die besten Ingenieure einsetzen, um einen Bonus für frühen Abschluss sicher zu erhalten",
+          "Mit einem anderen Unternehmen einen Auftrag gewinnen, den keines allein gewinnen könnte",
+          "Mehr Ressourcen einsetzen, um einen frühen Abschluss wahrscheinlicher zu machen",
+          "Den Nutzen bei Eintritt mitnehmen, ohne ihn aktiv zu verfolgen"
+        ],
+        "columns": [
+          "Ausschöpfen",
+          "Verstärken",
+          "Teilen",
+          "Akzeptieren"
+        ],
+        "skillLabel": "Risiken planen und managen"
+      },
+      "PMP-T2-051": {
+        "stem": "Dein neues Team hat sich nie persönlich getroffen. Wie kannst du Vertrauen schaffen? Wähle zwei Antworten.",
+        "explanation": "Kennenlernen und Kommunikationsvereinbarungen bilden im virtuellen Team die Vertrauensbasis. Statusüberwachung signalisiert Misstrauen. Reine E-Mail-Kommunikation ist langsam und unpersönlich. Gegenseitige Abhängigkeit zu vermeiden verhindert Vertrauensaufbau.",
+        "options": [
+          "Für schriftliche Nachweise nur E-Mail nutzen",
+          "Kernzeiten und Antwortfristen vereinbaren",
+          "Zur Anwesenheitsprüfung Onlinezeiten überwachen",
+          "Beim Videoauftakt Arbeitsweisen vorstellen",
+          "Abhängigkeiten zwischen Teammitgliedern minimieren"
+        ],
+        "skillLabel": "Das Projektteam führen"
+      },
+      "PMP-T2-052": {
+        "stem": "Was sind die Hauptzwecke eines Projekt-Kick-offs? Wähle zwei Antworten.",
+        "explanation": "Der Auftakt schafft ein gemeinsames Verständnis von Zielen und Erfolg und klärt Aufgaben und Kommunikation. Basispläne festzulegen, Änderungen zu genehmigen und Beschaffungen abzuschließen sind eigene Projektaktivitäten mit eigenen Prozessen.",
+        "options": [
+          "Ziele, Umfang und Erfolgskriterien vereinbaren",
+          "Rollen und Kommunikationswege vorstellen",
+          "Offene Änderungsanträge genehmigen",
+          "Für jedes Arbeitspaket den Terminbasisplan festlegen",
+          "Vereinbarungen mit ausgewählten Lieferanten abschließen"
+        ],
+        "skillLabel": "Stakeholder einbinden"
+      },
+      "PMP-T2-053": {
+        "stem": "Der Sponsor möchte eine Release-Schätzung in Sprints. Deinem neuen Team fehlen bisherige Velocity-Daten. Was solltest du tun?",
+        "explanation": "Die Ausführenden schätzen ihre Arbeit. Relative Schätzungen wie Planning Poker funktionieren ohne historische Daten. Eine Spanne zeigt die mit echten Velocity-Daten sinkende Unsicherheit ehrlich. Die Velocity eines anderen Teams ist nicht übertragbar. Eine verweigerte Schätzung hilft dem Sponsor bei der Planung nicht.",
+        "options": [
+          "Story-Größen schätzen und die Spanne mit zunehmender Kenntnis der Velocity präzisieren",
+          "Den Termin anhand der Velocity eines anderen Teams festlegen",
+          "Erst nach fünf Sprints mit Daten Schätzungen melden",
+          "Den Product Owner das Backlog allein schätzen lassen"
+        ],
+        "skillLabel": "Integrierter Plan und Lieferansatz"
+      },
+      "PMP-T2-054": {
+        "stem": "Seit vier Sprints wächst der Umfang im Release-Burnup-Diagramm schneller als die gleichmäßig erledigte Arbeit. Was bedeutet das?",
+        "explanation": "Ein Burnup-Diagramm zeigt erledigte Arbeit und Gesamtumfang getrennt. Wächst der Umfang schneller als die gleichmäßig erledigte Arbeit, wird die Lücke größer. Product Owner und Stakeholder müssen über Umfang oder Termin entscheiden. Die Velocity bleibt stabil und das Team liefert weiter.",
+        "options": [
+          "Der Umfangszuwachs gefährdet den Release-Termin",
+          "Sinkende Velocity verlangt Schätzcoaching",
+          "Supporttickets haben die Release-Arbeit gestoppt",
+          "Gleichmäßige Leistung hält das Release im Plan"
+        ],
+        "skillLabel": "Projektstatus bewerten"
+      },
+      "PMP-T2-055": {
+        "stem": "Ein Team verbessert seinen Übergabeprozess mit dem Plan-Do-Check-Act-Zyklus. Ordne jedem Schritt die Phase zu.",
+        "explanation": "Plan definiert Problem und Änderung, Do erprobt sie im Kleinen, Check vergleicht Ergebnisse mit Erwartungen und Act standardisiert die Änderung oder startet einen neuen Zyklus.",
+        "rows": [
+          "Problem identifizieren und Änderung vorschlagen",
+          "Änderung im Kleinen erproben",
+          "Ergebnisse mit Erwartungen vergleichen",
+          "Änderung als Standard übernehmen"
+        ],
+        "columns": [
+          "Planen (Plan)",
+          "Umsetzen (Do)",
+          "Prüfen (Check)",
+          "Handeln (Act)"
+        ],
+        "skillLabel": "Kontinuierliche Verbesserung"
+      },
+      "PMP-T2-056": {
+        "stem": "Ein sonst ruhiges Teammitglied fährt nach Ankündigung einer Reorganisation Kollegen an. Was kommt zuerst?",
+        "explanation": "Emotionale Intelligenz beginnt mit dem Wahrnehmen einer Veränderung und Zuhören. Eine Teamerinnerung erreicht die Ursache nicht. Die Personalabteilung sofort einzuschalten eskaliert zu schnell und Aufgabenentzug könnte Sorgen verstärken.",
+        "options": [
+          "Teamgespräch über Verhaltenserwartungen",
+          "Vertrauliches Gespräch über die Sorgen der Person",
+          "Gespräch mit der Personalabteilung über ihr Verhalten",
+          "Prüfung der während des Wandels neu zu verteilenden Aufgaben"
+        ],
+        "skillLabel": "Das Projektteam führen"
+      },
+      "PMP-T2-057": {
+        "stem": "Ein Product Owner hat eine Funktion für das nächste Release versprochen. Das Team hält sie für nicht machbar. Was kommt zuerst?",
+        "explanation": "Die Erwartung wurde ohne die Ausführenden geweckt. Schätze die Arbeit mit dem Team und stimme dann anhand echter Optionen die Kundenerwartungen neu ab. Unterstütze dabei den Product Owner, ohne ihn zu untergraben. Erzwungene Zusagen gefährden die Qualität und riskieren Burnout.",
+        "options": [
+          "Die Funktion bis zur Kundenzustimmung entfernen",
+          "Das Team auf den versprochenen Termin verpflichten",
+          "Dem Kunden die Nichteinhaltung des Termins melden",
+          "Mit Product Owner und Team die Funktionsgröße schätzen"
+        ],
+        "skillLabel": "Erwartungen der Stakeholder managen"
+      },
+      "PMP-T2-058": {
+        "stem": "Zwei Entwickler fehlen im nächsten Sprint die halbe Zeit. Wie sollte das Team planen?",
+        "explanation": "Sprint-Planung nutzt die tatsächliche Teamkapazität. Bei geringerer Verfügbarkeit übernimmt das Team weniger Arbeit. Überlastung, geänderte Sprint-Länge oder eine Unterbrechung des Rhythmus schwächen die Vorhersagbarkeit.",
+        "options": [
+          "Die Rückkehr beider abwarten",
+          "Die anderen das normale Pensum übernehmen lassen",
+          "Die Kapazitätsschätzung um die Abwesenheiten reduzieren",
+          "Den Sprint für den üblichen Umfang verlängern"
+        ],
+        "skillLabel": "Ressourcen planen und steuern"
+      },
+      "PMP-T2-059": {
+        "stem": "Außenarbeiten sind im Hochsommer geplant. Extreme Hitze wird häufiger. Was solltest du tun?",
+        "explanation": "Klima- und Nachhaltigkeitsrisiken werden wie andere Risiken analysiert und eingeplant. Die Ursache ist nicht steuerbar, die Reaktion schon. Warten lässt ein Risiko zum Problem werden. Pauschale Puffer verdecken die tatsächliche Gefährdung.",
+        "options": [
+          "Für alle Aufgaben einschließlich Innenarbeiten Puffer ergänzen",
+          "Wetter als nicht steuerbar ausklammern",
+          "Gefährdung bewerten und Terminverschiebung erwägen",
+          "Den Terminplan erst bei einer Hitzewelle anpassen"
+        ],
+        "skillLabel": "Risiken planen und managen"
+      },
+      "PMP-T2-060": {
+        "stem": "Welche Technik plant kurzfristige Arbeit detailliert und spätere Arbeit zunächst grob, um sie mit wachsendem Wissen zu präzisieren?",
+        "explanation": "Rollierende Planung arbeitet den Plan schrittweise aus. Die kritische Kette steuert Puffer und Ressourcen, Ressourcenabgleich behebt Überlastungen und Fast Tracking überlappt Vorgänge zur Terminverdichtung.",
+        "options": [
+          "Kritische-Kette-Methode",
+          "Rollierende Planung",
+          "Parallelisierung (Fast Tracking)",
+          "Ressourcenabgleich"
+        ],
+        "skillLabel": "Integrierter Plan und Lieferansatz"
+      },
+      "PMP-T2-061": {
+        "stem": "Wie berechnest du das Gesamtprojektbudget?",
+        "explanation": "Am Kostenbasisplan aus Arbeitspaketschätzungen und Risikoreserven wird die Leistung gemessen. Mit der Managementreserve ergibt sich das Gesamtprojektbudget.",
+        "options": [
+          "Kostenbasisplan plus Managementreserve",
+          "Kostenbasisplan minus Risikoreserve",
+          "Kostenbasisplan plus bisherige Istkosten",
+          "Nur Kostenbasisplan"
+        ],
+        "skillLabel": "Finanzen planen und steuern"
+      },
+      "PMP-T2-062": {
+        "stem": "Deine Organisation führt agiles Arbeiten ein. Teams warten bei Routineentscheidungen auf Genehmigungen. Wie reagierst du?",
+        "explanation": "Organisatorischer Wandel erfordert eine Kulturanalyse und gezielte Planung, etwa Coaching zum schrittweisen Delegieren. Teams zum Ignorieren der Vorgesetzten anzuhalten schafft Konflikte. Agilität aufzugeben missachtet die Strategie und schnellere Genehmigungen erhalten den Engpass.",
+        "options": [
+          "Genehmigungszeiten der Führungskräfte verkürzen",
+          "Führungskräfte beim schrittweisen Delegieren coachen",
+          "Unter geltenden Regeln wieder prädiktiv arbeiten",
+          "Teams anweisen, Entscheidungsrechte sofort selbst zu übernehmen"
+        ],
+        "skillLabel": "Organisatorische Veränderungen unterstützen"
+      },
+      "PMP-T2-063": {
+        "stem": "Nach zwei Besprechungen muss dein Team noch diese Woche ein Testautomatisierungswerkzeug wählen. Wie gehst du vor?",
+        "explanation": "Fist of Five und ähnliche Techniken zeigen rasch den Rückhalt und konkrete Einwände, die zu klären sind. Die Entscheidung bleibt beim Team. Eigene Entscheidungen oder Übergabe an den Sponsor entziehen ihm die Verantwortung. Aufschub ignoriert die Frist.",
+        "options": [
+          "Fist of Five anwenden und Einwände ergründen",
+          "Die Wahl dem Budgetsponsor überlassen",
+          "Als Projektleitung selbst endgültig entscheiden",
+          "Die Bewertung bis in den nächsten Sprint verlängern"
+        ],
+        "skillLabel": "Das Projektteam führen"
+      },
+      "PMP-T2-064": {
+        "stem": "Das PMO verlangt monatliche Fertigstellungswertberichte. Dein agiles Team nutzt Release-Burnup-Diagramme. Wie gehst du vor?",
+        "explanation": "Für hybride Berichte vereinbart man mit Governance-Gremien, wie adaptive Kennzahlen ihren Bedarf erfüllen, etwa erledigte Story Points im Vergleich zum Release-Plan. Eine Methode aufzuzwingen, Governance zu ignorieren oder hinter dem Rücken des Teams zu berichten schafft Probleme.",
+        "options": [
+          "Zahlen eigenständig für das PMO zusammenstellen",
+          "Mit dem PMO Teamkennzahlen den Berichtsanforderungen zuordnen",
+          "Agile Berichte als von PMO-Regeln ausgenommen behandeln",
+          "Burnup-Diagramme durch Fertigstellungswertmessung ersetzen"
+        ],
+        "skillLabel": "Kommunikation planen und steuern"
+      },
+      "PMP-T2-065": {
+        "stem": "Die Abrechnung geht nächste Woche an den Betrieb. Dem Personal fehlt Schulung für nächtliche Stapelläufe. Was solltest du tun?",
+        "explanation": "Die Übergabebereitschaft zu prüfen gehört zum Abschluss. Vereinbarte Kriterien wie Schulung, Dokumentation und Support müssen vor Übergabe erfüllt sein. Unvorbereitete Übergabe riskiert Ausfälle. Dauerhafter Verbleib beim Projektteam verhindert den Übergang und Abschluss trotz Lücke ignoriert diese.",
+        "options": [
+          "Stapelverarbeitung beim Projektteam belassen",
+          "Übergabebereitschaft prüfen und Schulung organisieren",
+          "Schulungslücke eskalieren und planmäßig abschließen",
+          "Nach Übergabe im laufenden Betrieb schulen"
+        ],
+        "skillLabel": "Projektabschluss steuern"
+      },
+      "PMP-T2-066": {
+        "stem": "Ein Hindernis besteht zwei Wochen nach Eskalation weiter. Was solltest du tun?",
+        "explanation": "Hindernisse werden bis zur Beseitigung laufend neu bewertet. Dazu gehören Nachfassen beim Verantwortlichen und Aktualisierung der Auswirkungen. Fallenlassen, Unterbinden von Teamdiskussionen oder Überspringen des Governance-Wegs sind ungeeignet.",
+        "options": [
+          "Die Nachverfolgung dem Eskalationsverantwortlichen übertragen",
+          "Das Thema aus dem Stand-up streichen",
+          "Nachfassen und aktualisierte Verzögerungskosten mitteilen",
+          "Die Verzögerung direkt an den CEO eskalieren"
+        ],
+        "skillLabel": "Hindernisse beseitigen und Probleme bearbeiten"
+      },
+      "PMP-T2-067": {
+        "stem": "Ordne jede Praxis des Umfangsmanagements dem typischsten Vorgehen zu.",
+        "explanation": "Prädiktives Umfangsmanagement definiert den Umfang vorab, legt ihn mit einem PSP als Basis fest und steuert Änderungen über einen Ausschuss. Adaptives Umfangsmanagement pflegt ein geordnetes Backlog, das in jeder Iteration anhand von Feedback verfeinert wird.",
+        "rows": [
+          "Umfangsbasisplan mit Projektstrukturplan und PSP-Verzeichnis",
+          "Vom Product Owner geordnetes Product Backlog",
+          "Änderungsausschuss zur Genehmigung von Umfangsänderungen",
+          "In jeder Iteration anhand von Feedback präzisierter Umfang",
+          "Vor Ausführungsbeginn detailliert definierter Umfang"
+        ],
+        "columns": [
+          "Prädiktiv",
+          "Adaptiv"
+        ],
+        "skillLabel": "Inhalt und Umfang entwickeln und steuern"
+      },
+      "PMP-T2-068": {
+        "stem": "Welche Schätztechniken eignen sich für ein agiles Team? Wähle zwei Antworten.",
+        "explanation": "Agile Teams schätzen ihre Arbeit selbst mit relativen Techniken wie Planning Poker und Affinitätsgruppierung. Vorgaben von Leitung oder Sponsor und übernommene Fremdwerte sind keine Teamschätzungen und weniger verlässlich.",
+        "options": [
+          "Affinitätsschätzung nach relativer Größe",
+          "Von der Projektleitung vorgegebene Stunden",
+          "Aus Lieferantenangeboten übernommene Schätzungen",
+          "Aus dem Sponsorenziel abgeleitete Termine",
+          "Planning Poker mit Story Points"
+        ],
+        "skillLabel": "Termine planen und steuern"
+      },
+      "PMP-T2-069": {
+        "stem": "Ein Zoll verteuert Komponenten im nächsten Quartal um 20 %. Was solltest du in diesem hybriden Projekt zuerst tun?",
+        "explanation": "Externe Änderungen werden auf ihre Folgen geprüft. Optionen wie andere Lieferanten, früherer Kauf oder Budgetänderung werden dem Sponsor vorgelegt. Folgen zu verschweigen, ohne Analyse oder Genehmigung groß einzukaufen oder abzuwarten gefährdet das Projekt.",
+        "options": [
+          "Die Erhöhung aus bestehenden Zuweisungen decken",
+          "Käufe ins laufende Quartal vorziehen",
+          "Kosten- und Terminoptionen für den Sponsor vergleichen",
+          "Die Finanzierung nach der ersten höheren Rechnung prüfen"
+        ],
+        "skillLabel": "Änderungen im externen Geschäftsumfeld bewerten"
+      },
+      "PMP-T2-070": {
+        "stem": "Ordne jedem Verhalten den Führungsstil zu.",
+        "explanation": "Dienende Führung beseitigt Hindernisse und dient dem Team. Direktive Führung entscheidet und weist an. Laissez-faire hält sich heraus. Coaching entwickelt Menschen weiter, indem es sie zu eigenen Antworten führt.",
+        "rows": [
+          "Die Führungskraft beseitigt Hindernisse und schützt den Fokus des Teams, damit es liefern kann",
+          "Die Führungskraft entscheidet allein und teilt dem Team danach das weitere Vorgehen mit",
+          "Die Führungskraft gibt keine Richtung vor und lässt das Team selbst Ziele setzen",
+          "Die Führungskraft hilft einem Mitglied durch Fragen, selbst eine Lösung zu finden"
+        ],
+        "columns": [
+          "Dienend",
+          "Direktiv",
+          "Laissez-faire",
+          "Coachend"
+        ],
+        "skillLabel": "Das Projektteam führen"
+      },
+      "PMP-T2-071": {
+        "stem": "Eine wichtige Anwenderin kommt nicht mehr zu Reviews. Inkremente verfehlen nun den Bedarf ihrer Abteilung. Was kommt zuerst?",
+        "explanation": "Zuerst gilt es, den Rückzug zu verstehen. Vielleicht reichen ein anderer Termin oder relevantere Inhalte. Druck über den Vorgesetzten, Ignorieren ihrer Bedürfnisse oder Aufzeichnungen statt Diskussion beseitigen die Ursache nicht.",
+        "options": [
+          "Zu ihren ursprünglichen Spezifikationen zurückkehren",
+          "Von ihrem Vorgesetzten ein Teilnahmeziel verlangen",
+          "Fragen, was sie an der Teilnahme hindert",
+          "Aufzeichnungen mit Feedbackfristen senden"
+        ],
+        "skillLabel": "Stakeholder einbinden"
+      },
+      "PMP-T2-072": {
+        "stem": "Deine 120 Filialen unterscheiden sich im Aufbau und beim Erfolg früherer Einführungen. Wie führst du ein Kassensystem ein?",
+        "explanation": "Pilotbetrieb und anschließende Wellen erproben die Lösung unter realen Bedingungen und nutzen Erfahrungen für spätere Wellen. Das passt zu unterschiedlichen Standorten mit bekannten Akzeptanzproblemen. Eine Komplettumstellung maximiert Risiken, unkoordinierte Einführung kostet Kontrolle und die größten Filialen zuerst gefährden anfangs den meisten Umsatz.",
+        "options": [
+          "Mit großen Filialen beginnen und dann neu bewerten",
+          "Pilotieren, anpassen und in Wellen einführen",
+          "Alle Filialen an einem Wochenende umstellen",
+          "Filialleitungen Zeitpunkt und Methode wählen lassen"
+        ],
+        "skillLabel": "Integrierter Plan und Lieferansatz"
+      },
+      "PMP-T2-073": {
+        "stem": "Der CPI liegt seit drei Monaten bei etwa 0,85. Was solltest du zuerst tun?",
+        "explanation": "Ein dauerhaft unter 1,0 liegender CPI zeigt einen Trend. Die Projektleitung untersucht die Ursache und schlägt auf vorgesehenem Weg Korrekturen vor. Warten vergrößert das Problem. Den Basisplan ohne genehmigte Änderung zum Verbergen der Abweichung anzupassen ist unangemessen, Falschmeldungen sind unethisch.",
+        "options": [
+          "Eine Anpassung des Kostenbasisplans beantragen",
+          "Einen weiteren Monat Kostendaten sammeln",
+          "Bis zur Prüfung den Ziel-CPI melden",
+          "Die Ursache der Kostenüberschreitung analysieren"
+        ],
+        "skillLabel": "Finanzen planen und steuern"
+      },
+      "PMP-T2-074": {
+        "stem": "Ein neuer KI-Dienst könnte die in Backlog-Einträgen vorgesehene Dateneingabe automatisieren. Wie gehst du vor?",
+        "explanation": "Technologieänderungen werden beobachtet und auf Folgen für Umfang und Backlog geprüft, einschließlich organisatorischer Vorgaben und neuer Risiken. Der Product Owner entscheidet über Prioritäten. Blinde Einführung, Ignorieren oder Handeln ohne ihn sind ungeeignet.",
+        "options": [
+          "Zur Verringerung des Entwicklungsaufwands einführen",
+          "Mit dem Product Owner die Risiken bewerten",
+          "Nach Abarbeitung des Backlogs erneut betrachten",
+          "Entwickler die vorgeschlagenen Funktionen ersetzen lassen"
+        ],
+        "skillLabel": "Änderungen im externen Geschäftsumfeld bewerten"
+      },
+      "PMP-T2-075": {
+        "stem": "Kunden finden nach jedem Release Fehler. Entwickler machen die Testumgebung verantwortlich, Tester unklare Anforderungen. Was kommt zuerst?",
+        "explanation": "Bei widersprüchlichen Erklärungen folgt eine strukturierte Ursachenanalyse anhand der Fehlerdaten. Wer nur einer Theorie folgt, kann Geld für die falsche Ursache ausgeben, etwa für Testumgebungen oder neu formulierte Anforderungen. Zusätzliche Endtests behandeln nur das Symptom.",
+        "options": [
+          "Je Release einen zweiten manuellen Testlauf ergänzen",
+          "Eine neue Testumgebung kaufen",
+          "Den Analysten alle Anforderungen neu schreiben lassen",
+          "Eine Ursachenanalyse der durchgerutschten Fehler leiten"
+        ],
+        "skillLabel": "Das Projektteam führen"
+      },
+      "PMP-T2-076": {
+        "stem": "Wann solltest du das Erfahrungsregister aktualisieren?",
+        "explanation": "Erfahrungen werden sofort erfasst, damit sie das laufende und künftige Projekte verbessern. Warten bis zum Phasen- oder Projektende kostet Details und Nutzen. Audits sind nur eine von mehreren Erkenntnisquellen.",
+        "options": [
+          "Nach jedem Prozessaudit",
+          "Bei Endabnahme",
+          "Sobald jeweils eine Erkenntnis entsteht",
+          "Bei jedem Phasenabschluss"
+        ],
+        "skillLabel": "Wissenstransfer unterstützen"
+      },
+      "PMP-T2-077": {
+        "stem": "Nach einem Strategiewechsel bricht der Sponsor dein Projekt ab. Was solltest du tun?",
+        "explanation": "Auch abgebrochene Projekte werden formell abgeschlossen. Dokumentiere Leistungen und Stand, wickle Verträge ab, gib Ressourcen frei und sichere Erfahrungen. Weiterarbeit nach Abbruch verschwendet Geld. Abgang ohne Dokumentation kostet die Organisation wertvolle Erkenntnisse.",
+        "options": [
+          "Begonnene Arbeit zur Vermeidung von Verschwendung fertigstellen",
+          "Ressourcen vor Dokumentation des Fortschritts freigeben",
+          "Bis zur erneuten Prüfung durch den Sponsor weiterarbeiten",
+          "Status und Erfahrungen dokumentieren, dann Ressourcen freigeben"
+        ],
+        "skillLabel": "Projektabschluss steuern"
+      },
+      "PMP-T2-078": {
+        "stem": "Wann sollte ein agiles Team Risiken prüfen?",
+        "explanation": "Agile Teams bearbeiten Risiken laufend in regulären Terminen und über risikobezogene Backlog-Einträge. Einmalige oder gelegentliche Prüfungen übersehen zwischenzeitlich entstehende Risiken.",
+        "options": [
+          "An Release-Grenzen",
+          "Bei der ersten Risikoplanung",
+          "Auf Anfrage für Sponsorenberichte",
+          "Fortlaufend im Rahmen regulärer Teamtermine"
+        ],
+        "skillLabel": "Risiken planen und managen"
+      },
+      "PMP-T2-079": {
+        "stem": "Was gehört zum Projektmanagementplan? Wähle zwei Antworten.",
+        "explanation": "Der Projektmanagementplan enthält Basispläne und Managementteilpläne. Problemprotokolle, Aufgabenboards und Leistungsdaten sind Projektdokumente oder Arbeitsergebnisse, die der Plan anleitet, aber nicht enthält.",
+        "options": [
+          "Das aktuelle Problemprotokoll",
+          "Basispläne für Umfang, Termine und Kosten",
+          "Teilpläne etwa zu Risiken und Qualität",
+          "Das aktuelle tägliche Aufgabenboard des Teams",
+          "Rohdaten des Teams zur Arbeitsleistung"
+        ],
+        "skillLabel": "Integrierter Plan und Lieferansatz"
+      },
+      "PMP-T2-080": {
+        "stem": "Welche Form ergibt sich gewöhnlich, wenn kumulierte Plankosten über die Zeit aufgetragen werden?",
+        "explanation": "Ausgaben steigen anfangs langsam, während der Ausführung schneller und zum Ende wieder langsamer. Der kumulierte Kostenbasisplan bildet daher eine S-Kurve. Fertigstellungswert und Istkosten werden zum Vergleich eingetragen.",
+        "options": [
+          "Glockenkurve",
+          "S-Kurve",
+          "Waagerechte Linie",
+          "Geradliniger Abfall"
+        ],
+        "skillLabel": "Finanzen planen und steuern"
+      },
+      "PMP-T2-081": {
+        "stem": "Dein Projekt ist in Verzug. Der Sponsor bittet dich, in der Gremiumssitzung Grün statt Gelb anzuzeigen. Was solltest du tun?",
+        "explanation": "Ehrliche Berichterstattung ist eine ethische Pflicht. Die Projektleitung zeigt den tatsächlichen Stand und bespricht die Bedenken mit dem Sponsor. Falschmeldung, Verstecken der Wahrheit oder Abschieben des Problems sind unethisch.",
+        "options": [
+          "Für diese Sitzung die grüne Bewertung des Sponsors übernehmen",
+          "Die Bewertung dem Vortragenden überlassen",
+          "Grün zeigen und Verzögerungen im Anhang erwähnen",
+          "Gelb melden und die Bedenken mit dem Sponsor besprechen"
+        ],
+        "skillLabel": "Projekt-Governance definieren und etablieren"
+      },
+      "PMP-T2-082": {
+        "stem": "Ein gehörloser Kollege kommt in ein Team, das vor allem per Sprachanruf kommuniziert. Was kommt zuerst?",
+        "explanation": "Unterschiedliche Bedürfnisse berücksichtigt man, indem man zuerst die Person fragt und dann Abläufe anpasst, etwa mit Live-Untertiteln oder begleitendem Chat. Nur E-Mail bremst alle. Nachträgliche Zusammenfassungen schließen den Kollegen von der Diskussion aus und Aufgabeneinschränkungen diskriminieren ihn.",
+        "options": [
+          "Nach Gesprächen schriftliche Zusammenfassungen bereitstellen",
+          "Aufgaben mit weniger mündlichem Austausch wählen",
+          "Mit dem Kollegen Anpassungen bei Anrufen besprechen",
+          "Teamdiskussionen auf E-Mail umstellen"
+        ],
+        "skillLabel": "Das Projektteam führen"
+      },
+      "PMP-T2-083": {
+        "stem": "Ein separates IT-Sicherheitsteam hat konkurrierende Prioritäten. Wie sicherst du rechtzeitige Prüfungen für hybride Releases?",
+        "explanation": "Einfluss ohne Weisungsbefugnis beruht auf gemeinsamen Interessen und einem praktikablen vereinbarten Verfahren. Die Autorität des Sponsors einzusetzen schadet der Beziehung. Fremde Arbeit ohne Abstimmung einzuplanen scheitert meist. Ausgelassene Pflichtprüfungen schaffen Compliance- und Sicherheitsrisiken.",
+        "options": [
+          "Den Sponsor um bevorzugte Terminvergabe bitten",
+          "Dem Team Termine aus dem Release-Plan senden",
+          "Verspätete Prüfungen als akzeptierte Release-Risiken behandeln",
+          "Auf Grundlage gemeinsamer Ziele einen Zeitplan aushandeln"
+        ],
+        "skillLabel": "Stakeholder einbinden"
+      },
+      "PMP-T2-084": {
+        "stem": "Verpackung A ist günstiger und verursacht mehr Abfall. B ist teurer und erreicht das Recyclingziel. Was kommt zuerst?",
+        "explanation": "Qualitätsanforderungen sollten Vorgaben der Stakeholder und Organisation wie Nachhaltigkeitsziele abbilden. Optionen werden an diesen vereinbarten Kriterien gemessen. Eine einseitige Entscheidung nach Kosten oder Nachhaltigkeit ohne Stakeholder oder die Abgabe an den Lieferanten überspringt diesen Schritt.",
+        "options": [
+          "B anhand des Recyclingziels wählen",
+          "Den Lieferanten um endgültige Auswahl bitten",
+          "A anhand des genehmigten Kostenbasisplans wählen",
+          "Qualitätskriterien einschließlich Recycling anwenden"
+        ],
+        "skillLabel": "Qualität planen und optimieren"
+      },
+      "PMP-T2-085": {
+        "stem": "Ein zuvor nicht als Risiko erkanntes Problem tritt plötzlich auf. Das Team reagiert spontan. Wie heißt diese ungeplante Reaktion?",
+        "explanation": "Ein Workaround ist eine ungeplante Reaktion auf ein nicht erkanntes Risiko oder Problem. Notfall- und Rückfallpläne werden für bekannte Risiken vorab erstellt. Übertragung ist eine geplante Reaktion auf Bedrohungen.",
+        "options": [
+          "Behelfslösung",
+          "Rückfallplan",
+          "Risikoübertragung",
+          "Notfallplan"
+        ],
+        "skillLabel": "Hindernisse beseitigen und Probleme bearbeiten"
+      },
+      "PMP-T2-086": {
+        "stem": "Ein Stakeholder erwartet Datenmigration, obwohl sie ausdrücklich vom Umfang ausgeschlossen ist. Wie reagierst du?",
+        "explanation": "Die genehmigte Umfangsbeschreibung klärt das Vereinbarte. Bei weiterem Bedarf bewertet die Änderungssteuerung die Migration. Hinzufügen ohne Entscheidung führt zu schleichender Ausweitung, pauschale Ablehnung ignoriert echten Bedarf und verdeckte Arbeit kostet weiter Zeit und Geld.",
+        "options": [
+          "Den Ausschluss besprechen und einen Änderungsantrag anbieten",
+          "Die Migration aufgrund seiner Erinnerung hinzufügen",
+          "Das Team in freier Zeit Daten migrieren lassen",
+          "Wegen des unterschriebenen Ausschlusses ablehnen"
+        ],
+        "skillLabel": "Inhalt und Umfang entwickeln und steuern"
+      },
+      "PMP-T2-087": {
+        "stem": "Eine Führungskraft meldet seit vier Wochen für ein Arbeitspaket 90 % Fertigstellung. Wie solltest du den Fortschritt verfolgen?",
+        "explanation": "Der gemeldete Fertigstellungsgrad ist subjektiv und stagniert oft kurz vor Schluss. Fertige, abgenommene Liefergegenstände oder bei kleinen Paketen die 0/100-Regel zeigen den tatsächlichen Stand. Stunden messen Aufwand statt Fortschritt und eine Fertigmeldung wäre falsch.",
+        "options": [
+          "Auf geleistete Stunden umstellen",
+          "Das Paket im Terminplan als fertig markieren",
+          "Abgenommene Liefergegenstände verfolgen",
+          "Auf die Prozentschätzungen der Führungskraft vertrauen"
+        ],
+        "skillLabel": "Projektstatus bewerten"
+      },
+      "PMP-T2-088": {
+        "stem": "Das PMO verlangt vor der Entwicklung ein vollständiges Anforderungsdokument. Wie sollte ein agiles Team mit dieser Freigabestufe umgehen?",
+        "explanation": "Governance lässt sich für agiles Arbeiten so anpassen, dass andere Nachweise die nötige Sicherheit geben. Ein nur zur Freigabe erstelltes, danach ignoriertes Dokument verschwendet Aufwand und täuscht. Governance zu umgehen ist inakzeptabel. Ein Methodenwechsel nur wegen der Freigabe ignoriert den Projektbedarf.",
+        "options": [
+          "Agile Lieferung als Ausnahme behandeln",
+          "Für die PMO-Regeln prädiktiv vorgehen",
+          "Ein Dokument zur Genehmigung schreiben und danach beiseitelegen",
+          "Die Freigabestufe mit dem PMO anhand von Backlog-Nachweisen anpassen"
+        ],
+        "skillLabel": "Projekt-Governance definieren und etablieren"
+      },
+      "PMP-T2-089": {
+        "stem": "Im Stand-up berichten Teammitglieder dir, statt sich miteinander abzustimmen. Was solltest du tun?",
+        "explanation": "Das Stand-up dient der Planung und Abstimmung im Team. Eine dienende Führungskraft befähigt das Team, es selbst zu führen. Die Nutzung als Statusbericht für Vorgesetzte, schriftlicher Ersatz oder Übertragung an den Product Owner verfehlen den Zweck.",
+        "options": [
+          "Stand-ups durch tägliche schriftliche Berichte ersetzen",
+          "Das Team zur eigenen Leitung des Stand-ups coachen",
+          "Für vollständige Statusmeldungen weiter selbst leiten",
+          "Den Product Owner um Leitung bitten"
+        ],
+        "skillLabel": "Das Projektteam führen"
+      },
+      "PMP-T2-090": {
+        "stem": "Gerüchte über einen Projektabbruch drücken die Stimmung. Was solltest du zuerst tun?",
+        "explanation": "Transparenz heißt, Fakten zu klären und ehrlich mitzuteilen. Ungeprüftes Dementieren gefährdet Vertrauen, Schweigen nährt Gerüchte und Quellensuche erzeugt Angst.",
+        "options": [
+          "Die Quelle des Abbruchgerüchts suchen",
+          "Den Projektstatus mit dem Sponsor klären",
+          "Dem Team die Fortsetzung zusichern",
+          "Das Gespräch wieder auf Lieferziele lenken"
+        ],
+        "skillLabel": "Kommunikation planen und steuern"
+      },
+      "PMP-D-001": {
+        "stem": "Ein Projekt hat einen Fertigstellungswert von \\$70.000 und Istkosten von \\$80.000. Wie hoch ist die Kostenabweichung? Gib nur die Zahl ohne Trennzeichen oder Währungssymbol ein, bei negativem Wert mit Minuszeichen.",
+        "explanation": "CV = EV − AC = 70.000 − 80.000 = −10.000. Eine negative Kostenabweichung bedeutet, dass die erledigte Arbeit mehr als ihr geplanter Wert gekostet hat.",
+        "skillLabel": "Projektstatus bewerten"
+      },
+      "PMP-D-002": {
+        "stem": "Zwei Teammitglieder geraten wiederholt aneinander. Die Ursache ist unklar. Was kommt zuerst?",
+        "explanation": "Konfliktmanagement beginnt mit der Klärung von Ursache und Kontext. Trennung, Verwarnung oder Abstimmung greifen ein, bevor überhaupt klar ist, worum es geht.",
+        "options": [
+          "Das Team über den Streit abstimmen lassen",
+          "Getrennte Arbeitspakete zuweisen",
+          "Mit jeder Person über den Konflikt sprechen",
+          "Erwartungen an eine Eskalation zur Personalabteilung festlegen"
+        ],
+        "skillLabel": "Konflikte lösen"
+      },
+      "PMP-D-003": {
+        "stem": "Welche Informationen gehören ins Stakeholderregister?",
+        "explanation": "Das Stakeholderregister erfasst die Stakeholder, ihre Rollen, Interessen, ihren Einfluss, ihre Erwartungen und Klassifizierung. Stundensätze, Budgets und Fehler gehören in andere Projektdokumente.",
+        "options": [
+          "Stundensatz und wöchentliche Stundensumme jedes Teammitglieds",
+          "Genehmigtes Budget und monatliche Ausgaben",
+          "Interessen, Einfluss und Erwartungen jedes Stakeholders",
+          "Beim Testen gefundene Fehler und die Personen, die sie behoben haben"
+        ],
+        "skillLabel": "Stakeholder einbinden"
+      },
+      "PMP-D-004": {
+        "stem": "Wer ist in einem agilen Team für die Maximierung des Produktwerts durch die Reihenfolge im Product Backlog verantwortlich?",
+        "explanation": "Der Product Owner ordnet das Backlog mit Stakeholdern und Team zur Wertmaximierung. Der Sponsor finanziert und fördert die Arbeit, der Moderator unterstützt den Prozess und die Entwickler entscheiden über die Umsetzung der Einträge.",
+        "options": [
+          "Die Entwickler als Gruppe",
+          "Der Teammoderator",
+          "Der Projektsponsor",
+          "Der Product Owner"
+        ],
+        "skillLabel": "Wertorientierte Lieferung unterstützen"
+      },
+      "PMP-D-005": {
+        "stem": "Wie wird ein Beschaffungsvertrag formell abgeschlossen, nachdem die Leistungen erbracht wurden?",
+        "explanation": "Nach Abnahme der Liefergegenstände und Klärung der Ansprüche bestätigt üblicherweise ein bevollmächtigter Käufervertreter schriftlich die Vertragserfüllung. Rechnungszahlung oder Kontaktende allein bewirken keinen formellen Abschluss.",
+        "options": [
+          "Der Käufer bestätigt die Erfüllung schriftlich",
+          "Die Projektleitung löscht den Vertragseintrag",
+          "Das Team beendet nach Lieferung den Kontakt zum Verkäufer",
+          "Der Käufer bezahlt die Schlussrechnung"
+        ],
+        "skillLabel": "Projektabschluss steuern"
+      },
+      "PMP-D-006": {
+        "stem": "Welche Rolle hat ein Änderungsausschuss?",
+        "explanation": "Der Änderungsausschuss prüft und bewertet Änderungsanträge, genehmigt sie, stellt sie zurück oder lehnt sie ab. Stakeholder stellen Anträge, das Team setzt Genehmigtes um und Qualitätsaudits sind ein eigener Prozess.",
+        "options": [
+          "Änderungsanträge bewerten und genehmigen oder ablehnen",
+          "Genehmigte Änderungen an Liefergegenständen umsetzen",
+          "Änderungsanträge für Stakeholder schreiben",
+          "Vierteljährlich die Qualitätsprozesse des Projekts auditieren"
+        ],
+        "skillLabel": "Änderungen managen und steuern"
+      },
+      "PMP-D-007": {
+        "stem": "Was gehört in ein Risikoregister?",
+        "explanation": "Das Register führt identifizierte Risiken mit Ursachen, Eigentümern, Bewertungen von Wahrscheinlichkeit und Auswirkung, Auslösern und Maßnahmen auf. Stunden, Kontaktdaten und Freigaben gehören in andere Projektunterlagen.",
+        "options": [
+          "Stakeholderrolle, Kontaktdaten und Sprache",
+          "Arbeitszeiten, Einsätze und Urlaubstermine",
+          "Liefergegenstand, Abnahmedatum und Freigabestatus",
+          "Beschreibung, Eigentümer, Bewertung und Reaktion"
+        ],
+        "skillLabel": "Risiken planen und managen"
+      },
+      "PMP-D-008": {
+        "stem": "Ein Vorgang beginnt frühestens an Tag 5 und spätestens an Tag 9. Wie viele Tage Gesamtpuffer hat er? Gib nur die Zahl ein.",
+        "explanation": "Gesamtpuffer = spätester Anfang − frühester Anfang = 9 − 5 = 4 Tage (oder spätestes Ende − frühestes Ende). Der Vorgang kann sich um bis zu 4 Tage verzögern, ohne das Projekt zu verzögern.",
+        "skillLabel": "Termine planen und steuern"
+      },
+      "PMP-D-009": {
+        "stem": "Neue Teammitglieder sind höflich, aber unsicher über Rollen und Ziele. Worauf solltest du dich konzentrieren?",
+        "explanation": "In der Forming-Phase braucht das Team Orientierung durch klare Ziele, eindeutige Rollen und Gelegenheit zum Beziehungsaufbau. Zufall, strenge Vorgaben oder Bewährungsproben mit schwierigen Aufgaben beseitigen die Unsicherheit nicht.",
+        "options": [
+          "Mit strengen Vorgaben Erwartungen klären",
+          "Ziele und Rollen klären und die Mitglieder einander vorstellen",
+          "Teammitglieder ihre Rollen selbst herausfinden lassen",
+          "Mit den schwierigsten Aufgaben Leistungsträger erkennen"
+        ],
+        "skillLabel": "Das Projektteam führen"
+      },
+      "PMP-D-010": {
+        "stem": "Ein Kunde wünscht im Sprint Review Änderungen. Wie sollte das Team damit umgehen?",
+        "explanation": "Bei agilem Vorgehen werden neue Wünsche zu Backlog-Einträgen, die der Product Owner nach Wert ordnet. Aufnahme mitten im Sprint gefährdet das Sprint-Ziel. Feedback abzulehnen verfehlt den Review-Zweck. Ein formeller Änderungsausschuss steuert kein agiles Backlog.",
+        "options": [
+          "Die Projektleitung lehnt Umfangsänderungen ab",
+          "Das Team gibt ihnen im laufenden Sprint höchste Priorität",
+          "Der Product Owner ordnet sie im Backlog ein",
+          "Der Kunde stellt einen Antrag beim Änderungsausschuss"
+        ],
+        "skillLabel": "Erwartungen der Stakeholder managen"
+      },
+      "PMP-D-011": {
+        "stem": "Wozu dient das PSP-Verzeichnis?",
+        "explanation": "Das PSP-Verzeichnis ergänzt den Projektstrukturplan für jedes Element um Arbeitsbeschreibung, zuständige Organisation, Meilensteine, Abnahmekriterien und Schätzungen. Ein Glossar definiert Begriffe, das Stakeholderregister nennt Stakeholder und der Netzplan zeigt Abhängigkeiten.",
+        "options": [
+          "Fachbegriffe für alle Projektstakeholder definieren",
+          "Vorgangsfolge und Abhängigkeiten zeigen",
+          "Umfang, Verantwortliche und Schätzungen jedes Elements detaillieren",
+          "Rollen, Interessen und Einfluss der Stakeholder auflisten"
+        ],
+        "skillLabel": "Inhalt und Umfang entwickeln und steuern"
+      },
+      "PMP-D-012": {
+        "stem": "Welcher Grundsatz leitet modernes Qualitätsmanagement?",
+        "explanation": "Qualität durch Vorbeugung einzubauen kostet weniger als spätere Fehlererkennung. Qualität liegt in der Verantwortung aller. Ausstattung (Funktionen) unterscheidet sich von Qualität (Gebrauchstauglichkeit). Von Kunden gefundene Fehler sind am teuersten.",
+        "options": [
+          "Vorbeugung den Vorrang vor Inspektion geben",
+          "Qualität an der Funktionszahl messen",
+          "Fehlererkennung durch Kunden priorisieren",
+          "Qualitätsverantwortung den Prüfern zuweisen"
+        ],
+        "skillLabel": "Qualität planen und optimieren"
+      },
+      "PMP-D-013": {
+        "stem": "Wie unterscheidet sich Konfigurationsmanagement von Änderungssteuerung?",
+        "explanation": "Konfigurationsmanagement identifiziert und kontrolliert Produktspezifikationen, Versionen und Dokumente. Änderungssteuerung entscheidet über die Genehmigung von Änderungen am Projekt und seinen Basisplänen. Beide kommen bei unterschiedlichen Vorgehensweisen zum Einsatz.",
+        "options": [
+          "Es entscheidet über die Genehmigung von Anträgen",
+          "Es verfolgt Kosten und Termine jedes Antrags",
+          "Es gilt nur für agile Projekte",
+          "Es kontrolliert Produktspezifikationen und Versionen"
+        ],
+        "skillLabel": "Änderungen managen und steuern"
+      },
+      "PMP-D-014": {
+        "stem": "Eine Bedrohung verursacht mit 40 Prozent Wahrscheinlichkeit Mehrkosten von \\$25.000. Wie hoch ist ihr monetärer Erwartungswert? Gib nur die Zahl ohne Trennzeichen oder Währungssymbol ein, bei Kosten mit Minuszeichen.",
+        "explanation": "EMV = Wahrscheinlichkeit × Auswirkung = 0,40 × (−25.000) = −10.000. Bedrohungen werden negativ angesetzt, weil sie Wert mindern.",
+        "skillLabel": "Risiken planen und managen"
+      },
+      "PMP-D-015": {
+        "stem": "Ein Projekt hat ein Gesamtbudget von \\$250.000 und geschätzte Gesamtkosten bei Abschluss von \\$275.000. Wie hoch ist die Abweichung bei Abschluss? Gib nur die Zahl ohne Trennzeichen oder Währungssymbol ein, bei negativem Wert mit Minuszeichen.",
+        "explanation": "VAC = BAC − EAC = 250.000 − 275.000 = −25.000. Das Projekt wird das Budget voraussichtlich um 25.000 überschreiten.",
+        "skillLabel": "Finanzen planen und steuern"
+      },
+      "PMP-D-016": {
+        "stem": "Was ist das Hauptrisiko der Terminverdichtung durch Fast Tracking?",
+        "explanation": "Fast Tracking parallelisiert normalerweise aufeinanderfolgende Vorgänge. Spätere Arbeiten beginnen eventuell mit noch veränderlichen Informationen, was Nacharbeit verursacht. Mehrkosten sind vor allem der Nachteil von Crashing.",
+        "options": [
+          "Geringere Qualität durch Wegfall der Tests",
+          "Nacharbeit durch Überlappung abhängiger Vorgänge",
+          "Längere Dauer durch verteilte Arbeit",
+          "Höhere Kosten durch zwingend zusätzliche Ressourcen"
+        ],
+        "skillLabel": "Termine planen und steuern"
+      },
+      "PMP-D-017": {
+        "stem": "Im Sprint Planning erwarten Teammitglieder, dass du wie die vorige Führungskraft Aufgaben zuweist. Wie reagierst du?",
+        "explanation": "Selbstorganisierte Teams entscheiden untereinander, wer was übernimmt. Die Projektleitung coacht sie dabei. Zuteilung durch Projektleitung, Product Owner oder erfahrene Entwickler erhält die alte Abhängigkeit.",
+        "options": [
+          "Den leitenden Entwickler nach Fähigkeiten zuteilen lassen",
+          "Den Product Owner nach Priorität zuteilen lassen",
+          "Teammitglieder bei der eigenen Aufgabenwahl coachen",
+          "Diesen Sprint zuteilen und später coachen"
+        ],
+        "skillLabel": "Das Projektteam führen"
+      },
+      "PMP-D-018": {
+        "stem": "Was bestätigt im Sender-Empfänger-Modell, dass eine Nachricht wie beabsichtigt verstanden wurde?",
+        "explanation": "Rückmeldungen wie Wiedergeben der Nachricht oder Nachfragen zeigen das Verständnis. Das Medium überträgt die Nachricht, Kodierung wandelt Gedanken in eine Nachricht um und Störungen beeinträchtigen sie.",
+        "options": [
+          "Störungen im Kanal",
+          "Rückmeldung des Empfängers",
+          "Kodierung durch den Sender",
+          "Das Übertragungsmedium"
+        ],
+        "skillLabel": "Kommunikation planen und steuern"
+      },
+      "PMP-D-019": {
+        "stem": "Dein vierköpfiges Team hat ein kleines, risikoarmes Projekt. Das PMO stellt Vorlagen für Großprojekte bereit. Was solltest du tun?",
+        "explanation": "Anpassung stimmt Vorgehen und Artefakte innerhalb der Governance-Vorgaben auf den Projektkontext ab. Alles zu nutzen verschwendet Aufwand, jede Planung auszulassen provoziert Probleme und Warten auf neue Vorlagen verzögert unnötig.",
+        "options": [
+          "Jede PMO-Vorlage vollständig ausfüllen",
+          "Vor Beginn neue Vorlagen vom PMO anfordern",
+          "Prozesse und Dokumente an Größe und Risiko anpassen",
+          "Auf formelle Planungsdokumente für dieses Projekt verzichten"
+        ],
+        "skillLabel": "Integrierter Plan und Lieferansatz"
+      },
+      "PMP-D-020": {
+        "stem": "Welches Diagramm zeigt, wann ein Teammitglied im Terminplan überlastet ist?",
+        "explanation": "Ein Ressourcenhistogramm zeigt je Zeitraum die für eine Ressource geplanten Stunden. Balken über der verfügbaren Kapazität zeigen Überlastung. Die anderen Diagramme zeigen Fehlerursachen, Sprint-Restarbeit und Grundursachen.",
+        "options": [
+          "Pareto-Diagramm",
+          "Burndown-Diagramm",
+          "Ressourcenhistogramm",
+          "Ursache-Wirkungs-Diagramm"
+        ],
+        "skillLabel": "Ressourcen planen und steuern"
+      },
+      "PMP-D-021": {
+        "stem": "Einen Monat nach Einführung der Beschaffungssoftware nutzen Mitarbeiter weiterhin Tabellenkalkulationen. Was solltest du zuerst tun?",
+        "explanation": "Vor der Lösung müssen Akzeptanzprobleme verstanden werden. Hürden können Schulungslücken, fehlende Funktionen oder Gewohnheiten sein. Zwang oder Disziplinarmaßnahmen ohne Ursachenkenntnis erzeugen Widerstand. Ohne Nutzung entsteht kein Nutzen.",
+        "options": [
+          "Nutzungshürden ermitteln und beseitigen",
+          "Führungskräfte um Durchsetzung bitten",
+          "Die IT den Zugriff auf alte Tabellen sperren lassen",
+          "Das Projekt aufgrund formeller Abnahme abschließen"
+        ],
+        "skillLabel": "Organisatorische Veränderungen unterstützen"
+      },
+      "PMP-D-022": {
+        "stem": "Wo sollte ein agiles Team Arbeit an Risikomaßnahmen einordnen?",
+        "explanation": "Ein risikoadjustiertes Backlog enthält Maßnahmen neben Funktionen, damit der Product Owner nach Wert und Risiko priorisiert. Trennung, Aufschub oder Beschränkung auf den Sponsor verzögern die Reaktion.",
+        "options": [
+          "Nach Lieferung aller Funktionen",
+          "Neben den Funktionen im Backlog",
+          "In einem Register unter alleiniger Kontrolle des Sponsors",
+          "Bei einem separaten Team außerhalb der Sprints"
+        ],
+        "skillLabel": "Risiken planen und managen"
+      },
+      "PMP-D-023": {
+        "stem": "Ein kumulatives Flussdiagramm zeigt ein breiter werdendes Testband und ein schmales Fertig-Band. Worauf deutet das hin?",
+        "explanation": "Ein breiter werdendes Band bedeutet, dass mehr Einträge in eine Phase gelangen als sie verlassen. Das ist ein Engpass. Das Team sollte laufende Arbeit begrenzen und die Tests unterstützen, denn das schmale Fertig-Band zeigt wenige Abschlüsse.",
+        "options": [
+          "Tests sind die schnellste Phase",
+          "Das Backlog hat zu wenige Einträge",
+          "Tests sind zum Engpass geworden",
+          "Mehr Aufgaben werden abgeschlossen als begonnen"
+        ],
+        "skillLabel": "Projektstatus bewerten"
+      },
+      "PMP-D-024": {
+        "stem": "Welches Verhalten kennzeichnet ein leistungsstarkes Team? Wähle zwei Antworten.",
+        "explanation": "Leistungsstarke Teams teilen Verantwortung und bieten genug Sicherheit, um Probleme früh anzusprechen. Zentrale Genehmigung jeder Entscheidung, Vermeidung konstruktiver Konflikte und Zuteilung nach Dienstalter kennzeichnen Teams, die dieses Niveau noch nicht erreichen.",
+        "options": [
+          "Mitglieder vermeiden der Harmonie zuliebe Widerspruch",
+          "Mitglieder äußern Bedenken früh und offen",
+          "Das Dienstalter bestimmt die Aufgabenverteilung",
+          "Mitglieder halten einander zur Einhaltung von Zusagen an",
+          "Die Führungskraft genehmigt jede technische Entscheidung"
+        ],
+        "skillLabel": "Das Projektteam führen"
+      },
+      "PMP-D-025": {
+        "stem": "Wie hält ein hybrides Projekt Stakeholder aus den Fachbereichen eingebunden? Wähle zwei Antworten.",
+        "explanation": "Funktionsfähige Ergebnisse und eine klare Roadmap halten Stakeholder beteiligt und ermöglichen Mitsteuerung. Unaufbereitete Backlogs überfordern, Kontakt nur zum Phasenende versäumt Feedbackchancen und unkoordinierte E-Mails verwirren.",
+        "options": [
+          "Wöchentlich das gesamte Backlog verteilen",
+          "Sie zu Sprint Reviews einladen",
+          "Die Kontaktpflege einzelnen Mitgliedern überlassen",
+          "Eine Release-Roadmap teilen",
+          "Kontakt auf Phasenabschlüsse begrenzen"
+        ],
+        "skillLabel": "Stakeholder einbinden"
+      },
+      "PMP-D-026": {
+        "stem": "Ein Product Owner sortiert Backlog-Einträge in Muss, Soll, Kann und diesmal nicht vorgesehen. Welche Technik ist das?",
+        "explanation": "MoSCoW gruppiert Anforderungen nach Must, Should, Could und Won’t Have. Kano ordnet Funktionen nach ihrem Einfluss auf die Zufriedenheit, Pareto ermittelt die wenigen Ursachen der meisten Probleme und Monte Carlo modelliert Termin- oder Kostenunsicherheit.",
+        "options": [
+          "Monte-Carlo-Simulation",
+          "MoSCoW-Priorisierung",
+          "Pareto-Analyse",
+          "Kano-Analyse"
+        ],
+        "skillLabel": "Wertorientierte Lieferung unterstützen"
+      },
+      "PMP-D-027": {
+        "stem": "Was ist testgetriebene Entwicklung?",
+        "explanation": "Bei testgetriebener Entwicklung schreibt der Entwickler einen zunächst fehlschlagenden Test, dann den Code zum Bestehen und überarbeitet anschließend die Codestruktur. So entsteht Qualität fortlaufend, ohne die Tests ans Ende zu verschieben oder einem anderen Team zu überlassen.",
+        "options": [
+          "Ein separates Team testet den Code nach jedem Sprint",
+          "Das gesamte Produkt wird einmal am Ende jedes Releases getestet",
+          "Die Zahl bestandener Tests bestimmt den Release-Termin",
+          "Ein automatisierter Test wird vor dem Code geschrieben, der ihn bestehen lässt"
+        ],
+        "skillLabel": "Qualität planen und optimieren"
+      },
+      "PMP-D-028": {
+        "stem": "Ein Team untersucht politische, wirtschaftliche, soziale, technologische, rechtliche und ökologische Einflussfaktoren auf sein Projekt. Welche Analyse ist das?",
+        "explanation": "PESTLE untersucht das externe Umfeld in diesen sechs Bereichen. SWOT behandelt Stärken, Schwächen, Chancen und Bedrohungen, die Ursachenanalyse sucht Problemursachen und die Fertigstellungswertanalyse misst die Leistung.",
+        "options": [
+          "Fertigstellungswertanalyse",
+          "Ursachenanalyse",
+          "SWOT-Analyse",
+          "PESTLE-Analyse"
+        ],
+        "skillLabel": "Änderungen im externen Geschäftsumfeld bewerten"
+      },
+      "PMP-D-029": {
+        "stem": "Welche Technik simuliert den Terminplan mit Spannbreiten der Vorgangsdauern vielfach, um die Wahrscheinlichkeit der Einhaltung eines Endtermins zu schätzen?",
+        "explanation": "Die Monte-Carlo-Simulation zieht tausendfach Stichproben aus Dauer- oder Kostenbereichen und liefert eine Wahrscheinlichkeitsverteilung der Ergebnisse. Die Methode des kritischen Pfads ergibt einen Endtermin. Expertenurteile sind keine Simulationen und Entscheidungsbäume vergleichen Optionen anhand des Erwartungswerts.",
+        "options": [
+          "Expertenurteil",
+          "Monte-Carlo-Simulation",
+          "Entscheidungsbaumanalyse",
+          "Methode des kritischen Pfads"
+        ],
+        "skillLabel": "Risiken planen und managen"
+      },
+      "PMP-D-030": {
+        "stem": "Wie lange dauert ein Meilenstein im Projektterminplan?",
+        "explanation": "Ein Meilenstein markiert einen wichtigen Zeitpunkt oder ein Ereignis wie die Genehmigung eines Liefergegenstands. Seine Dauer ist null. Ihm ist weder Arbeit noch Zeit als Vorgang zugeordnet.",
+        "options": [
+          "Eine Woche",
+          "So lange wie sein Puffer",
+          "Null",
+          "Ein Tag"
+        ],
+        "skillLabel": "Termine planen und steuern"
+      }
+    },
+    "stimuli": {
+      "PMP-CS1": {
+        "title": "Fallstudie zum Austausch eines Lagerverwaltungssystems",
+        "text": "Du leitest bei Northgate Logistics ein Projekt zum Austausch des Lagerverwaltungssystems in drei regionalen Verteilzentren. Das Projekt hat zwei Teilprojekte. Die Infrastruktur (neue Scanner, Netzwerkverkabelung und Änderungen an Regalen) wird prädiktiv mit einem Terminbasisplan und einem Festpreisvertrag mit einem Installationsunternehmen geplant. Im Softwareteil arbeiten zwei agile Teams in zweiwöchigen Sprints mit einem Product Owner aus dem Betrieb.\n\nSponsor ist der Vice President (VP) Operations. Die Schichtleitungen am größten Standort wurden bei der Planung nicht befragt und haben ihren Teams gesagt, das neue System werde die Kommissionierung verlangsamen. Das Installationsunternehmen meldet, dass einer seiner beiden zertifizierten Techniker nächsten Monat das Unternehmen verlässt.\n\nStand am Ende von Monat 6 (Infrastruktur)\n\n| Kennzahl | Wert |\n|---|---|\n| Gesamtbudget (BAC) | \\$800.000 |\n| Planwert (PV) | \\$400.000 |\n| Fertigstellungswert (EV) | \\$360.000 |\n| Istkosten (AC) | \\$450.000 |"
+      },
+      "PMP-CS2": {
+        "title": "Fallstudie zur Einführung intelligenter Wasserzähler",
+        "text": "Du leitest bei einem städtischen Wasserversorger ein Projekt, das 40.000 mechanische Zähler durch intelligente Zähler ersetzt und eine Kunden-App zur Anzeige des täglichen Wasserverbrauchs einführt. Der Zählereinbau ist prädiktiv in vier geografischen Phasen geplant und erfolgt durch einen Auftragnehmer zum Festpreis. Ein internes agiles Team entwickelt die App und veröffentlicht alle zwei Wochen eine neue Version.\n\nDas Projekt berichtet monatlich einem Lenkungsausschuss unter Vorsitz der Geschäftsleitung des Versorgers und vierteljährlich dem Stadtrat. Der Versorger hat das Nachhaltigkeitsziel, Wasserverluste um 15 Prozent zu reduzieren. Der Business Case hängt von Leckwarnungen in der App ab. Die nationale Datenschutzbehörde hat gerade einen Leitlinienentwurf dazu veröffentlicht, wie Versorger stündliche Verbrauchsdaten speichern dürfen.\n\nStand am Ende von Phase 2 (Zählereinbau)\n\n| Kennzahl | Wert |\n|---|---|\n| Gesamtbudget (BAC) | \\$2.000.000 |\n| Planwert (PV) | \\$1.000.000 |\n| Fertigstellungswert (EV) | \\$800.000 |\n| Istkosten (AC) | \\$800.000 |"
+      }
+    }
+  },
+  "copy": {
+    "name": "PMP-Übungstest",
+    "shortName": "PMP",
+    "fullName": "PMI-Prüfung zum Project Management Professional (PMP)",
+    "tagline": "90 Situationsfragen in 120 Minuten nach dem PMP-Prüfungsrahmen vom Juli 2026. Wie die echte Prüfung beginnt der Test mit einer Fallstudie.",
+    "domainLabels": {
+      "pmpTeam": "Menschen – Vision, Konflikte und Teamführung",
+      "pmpStakeholders": "Menschen – Stakeholder und Kommunikation",
+      "pmpPlanning": "Prozesse – Planung, Umfang und Wert",
+      "pmpScheduleCost": "Prozesse – Termine, Finanzen und Status",
+      "pmpDelivery": "Prozesse – Ressourcen, Beschaffung, Qualität und Abschluss",
+      "pmpGovernance": "Geschäftsumfeld – Governance, Compliance und Veränderungen",
+      "pmpRisk": "Geschäftsumfeld – Risiken, Probleme und Hindernisse"
+    },
+    "goalNotes": {
+      "65": "Unter dem Richtwert für die Prüfungsreife",
+      "70": "Richtwert für die Prüfungsreife",
+      "75": "Etwas Spielraum über dem Richtwert",
+      "80": "Gute Grundlage für die Prüfungsanmeldung",
+      "85": "Deutlich über dem Richtwert für die Prüfungsreife"
+    },
+    "testLength": "2 Std.",
+    "copy": {
+      "heroSubs": [
+        "Übe jeden Aufgabenbereich und absolviere dann einen vollständigen Test.",
+        "Beherrsche zuerst jede Übungseinheit.",
+        "Mach Übungstest 1, um deinen Punktestand zu sehen.",
+        "Erreiche dein Ziel in beiden Übungstests.",
+        "Ziel erreicht. Buche deine PMP-Prüfung."
+      ],
+      "sourceLine": "Eigenständig erstellte Situationsfragen nach dem ab Juli 2026 geltenden PMP Examination Content Outline des PMI. Tigertest ist weder mit dem PMI verbunden noch vom PMI empfohlen.",
+      "scoreNote": "Dein Ergebnis ist der Anteil richtiger Antworten in Prozent. Das PMI veröffentlicht keine Bestehensgrenze. Es teilt mit, ob du bestanden hast, und bewertet jeden Bereich mit „Above Target“ (über dem Ziel), „Target“ (Ziel erreicht), „Below Target“ (unter dem Ziel) oder „Needs Improvement“ (Verbesserungsbedarf). Nutze hier 70 Prozent als Richtwert für deine Prüfungsreife und strebe mehr an."
+    },
+    "compositeName": "Anteil richtiger Antworten in Prozent",
+    "sections": [
+      {
+        "name": "PMP-Übungsprüfung",
+        "shortName": "PMP",
+        "directions": "Du hast 120 Minuten für 90 Fragen, das entspricht dem Tempo der echten Prüfung. Nach einer Fallstudie mit fünf Fragen folgen gemischte Aufgaben aus den Bereichen Menschen, Prozesse und Geschäftsumfeld zu prädiktiven, agilen und hybriden Projekten. Bei manchen Aufgaben wählst du zwei Antworten aus, ordnest Einträge in einer Tabelle zu oder gibst eine berechnete Zahl ein. Du kannst Fragen markieren und später zu ihnen zurückkehren."
+      }
+    ],
+    "drills": [
+      {
+        "name": "Teamführung",
+        "blurb": "Gemeinsame Vision, Konflikte, Grundregeln, Führungsstile und selbstorganisierte Teams."
+      },
+      {
+        "name": "Stakeholder und Kommunikation",
+        "blurb": "Einbindung, Erwartungen, Wissenstransfer und zielgruppengerechte Berichterstattung."
+      },
+      {
+        "name": "Planung, Umfang und Wert",
+        "blurb": "Wahl des Vorgehens, integrierter Plan, Inhalt und Umfang, Backlogs und Wertschöpfung."
+      },
+      {
+        "name": "Termine, Finanzen und Status",
+        "blurb": "Kritischer Pfad, Schätzungen, Reserven, Berechnungen zum Fertigstellungswert und agile Kennzahlen."
+      },
+      {
+        "name": "Ressourcen, Beschaffung und Qualität",
+        "blurb": "Vertragsarten, Lieferanten, Ressourcen, Qualitätswerkzeuge und Projektabschluss."
+      },
+      {
+        "name": "Governance und Veränderungen",
+        "blurb": "Änderungssteuerung, Compliance, Ethik, organisatorische Veränderungen und externe Einflüsse."
+      },
+      {
+        "name": "Risiken und Hindernisse",
+        "blurb": "Risikomaßnahmen, monetärer Erwartungswert (EMV), Probleme, Eskalation und Beseitigung von Hindernissen."
+      }
+    ],
+    "tests": [
+      {
+        "name": "Übungstest 1"
+      },
+      {
+        "name": "Übungstest 2"
+      }
+    ],
+    "benefits": [
+      "PMP-Übungstest 2 mit Fragen, die in den Übungen nicht vorkommen",
+      "Übungen zu Terminen, Finanzen und Projektstatus",
+      "Übungen zu Ressourcen, Beschaffung und Qualität",
+      "Übungen zu Governance und Veränderungen",
+      "Übungen zu Risiken und Hindernissen",
+      "Weitere Übungseinheiten und Tests aller anderen Tigertest-Prüfungen",
+      "Einmalige Zahlung ohne Abo"
+    ]
+  }
+}

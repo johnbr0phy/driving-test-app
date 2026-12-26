@@ -4,15 +4,17 @@ import { getExamV2 } from "@/lib/v2/registry";
 import { koreanV2Path } from "@/lib/v2/koreanLandings";
 import { japaneseV2Path } from "@/lib/v2/japaneseLandings";
 import { frenchV2Path } from "@/lib/v2/frenchLandings";
+import { germanV2Path } from "@/lib/v2/germanLandings";
 import { chineseV2Path } from "@/lib/v2/chineseLandings";
 import { spanishV2Path } from "@/lib/v2/spanishLandings";
 
-export function LandingLanguageLink({ examId, lang }: { examId: string; lang: "es" | "en" | "fr" | "zh" | "ko" | "ja" }) {
+export function LandingLanguageLink({ examId, lang }: { examId: string; lang: "es" | "en" | "fr" | "zh" | "ko" | "ja" | "de" }) {
   const exam = getExamV2(examId);
   const links = [
     { to: "en", href: exam.landingPath, label: "Practice in English" },
     { to: "es", href: spanishV2Path(exam), label: "Practicar en español" },
     { to: "ko", href: koreanV2Path(examId), label: "한국어로 연습하기" },
+    { to: "de", href: germanV2Path(examId), label: "Auf Deutsch üben" },
     { to: "fr", href: frenchV2Path(examId), label: "S'entraîner en français" },
     { to: "zh", href: chineseV2Path(examId), label: "用简体中文练习" },
     { to: "ja", href: japaneseV2Path(examId), label: "日本語で練習する" },

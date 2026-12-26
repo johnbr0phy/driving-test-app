@@ -1,0 +1,55 @@
+{
+  "landingPath": "/jp/aws-security-specialty",
+  "name": "AWS Security Specialty 日本語模擬試験",
+  "shortName": "AWS Security Specialty",
+  "examLabel": "AWS Certified Security - Specialty 試験",
+  "fullName": "AWS Certified Security - Specialty（SCS-C03）",
+  "trainingSets": {
+    "1": {
+      "name": "検出",
+      "weightLabel": "50問中8問"
+    },
+    "2": {
+      "name": "インシデント対応",
+      "weightLabel": "50問中7問"
+    },
+    "3": {
+      "name": "インフラストラクチャのセキュリティ",
+      "weightLabel": "50問中9問"
+    },
+    "4": {
+      "name": "アイデンティティとアクセス管理",
+      "weightLabel": "50問中10問"
+    },
+    "5": {
+      "name": "データ保護",
+      "weightLabel": "50問中9問"
+    },
+    "6": {
+      "name": "セキュリティの基礎とガバナンス",
+      "weightLabel": "50問中7問"
+    }
+  },
+  "categoryLabels": {
+    "awsscsDetection": "検出",
+    "awsscsResponse": "インシデント対応",
+    "awsscsInfrastructure": "インフラストラクチャのセキュリティ",
+    "awsscsIdentity": "アイデンティティとアクセス管理",
+    "awsscsData": "データ保護",
+    "awsscsGovernance": "セキュリティの基礎とガバナンス"
+  },
+  "copy": {
+    "guestPrompt": "してAWS Security Specialtyの進捗を保存し、間違えた問題を復習しましょう。",
+    "trainingHeading": "分野別練習",
+    "trainingSub": "「検出」から始めて、SCS-C03の6分野を順に練習しましょう。間違えた問題は復習用に再出題されます。",
+    "testsHeading": "模擬試験（SCS-C03の分野別比率に沿った各50問、目標正答率75%）",
+    "heroSubs": [
+      "6つの練習セットのうち、まずは「検出」から始めましょう。",
+      "検出に関する判断を振り返ったら、「インシデント対応」に進みましょう。",
+      "AWSセキュリティの全6分野で進捗を確認しましょう。",
+      "間違えた問題を復習してから、次の模擬試験に挑戦しましょう。",
+      "すべてのセットが完了しました。気になる分野をもう一度復習しましょう。"
+    ],
+    "sourceLine": "AWS SCS-C03の試験ガイドとAWSの各サービスのドキュメントに基づくTigertest独自の問題です。サービスの動作に変更がないかAWSの最新情報をご確認ください。"
+  }
+}

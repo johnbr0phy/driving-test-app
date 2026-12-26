@@ -1,0 +1,1602 @@
+{
+  "GCPACE-SET-001": {
+    "question": "Google CloudのプロジェクトIDに使用できる文字数はどれですか。",
+    "optionA": "6～30文字",
+    "optionB": "3～63文字",
+    "optionC": "4～30文字",
+    "optionD": "6～63文字",
+    "explanation": "プロジェクトIDは6～30文字です。4～30文字は後から変更できるプロジェクト名の範囲です。"
+  },
+  "GCPACE-SET-002": {
+    "question": "Google CloudのプロジェクトIDとして有効になり得るものはどれですか。",
+    "optionA": "42-inventory-app",
+    "optionB": "inv-tracker-42",
+    "optionC": "Billing-Prod-01",
+    "optionD": "sales-reports-",
+    "explanation": "プロジェクトIDは英小文字で始まり、英小文字、数字、ハイフンだけで構成し、末尾にハイフンは使えません。他の候補は数字で始まるか、ハイフンで終わるか、大文字を含んでいます。"
+  },
+  "GCPACE-SET-003": {
+    "question": "チームが「shop-backend-」というIDでプロジェクトを作成しようとしています。違反する規則はどれですか。",
+    "optionA": "数字を含める必要がある",
+    "optionB": "数字で始める必要がある",
+    "optionC": "ハイフンで終えてはならない",
+    "optionD": "ハイフンを2つ含めてはならない",
+    "explanation": "プロジェクトIDの末尾にハイフンは使えません。途中のハイフンは使用可能です。先頭は英小文字にし、数字の使用は任意です。"
+  },
+  "GCPACE-SET-004": {
+    "question": "プロジェクト作成後もオーナーが変更できるものはどれですか。",
+    "optionA": "プロジェクトID",
+    "optionB": "プロジェクト番号",
+    "optionC": "プロジェクトIDと名前",
+    "optionD": "プロジェクト名",
+    "explanation": "プロジェクト名はいつでも変更できます。IDは作成時に固定され、番号はGoogleが割り当てます。"
+  },
+  "GCPACE-SET-005": {
+    "question": "同じ組織内の2つのプロジェクトに同じ名前を付けるとどうなりますか。",
+    "optionA": "名前は重複可能なので許可される",
+    "optionB": "名前は一意である必要があるので拒否される",
+    "optionC": "別のフォルダにある場合だけ許可される",
+    "optionD": "一方に請求先を関連付けるまで許可される",
+    "explanation": "プロジェクト名は一意でなくても構いません。一意で変更できないのはプロジェクトIDです。"
+  },
+  "GCPACE-SET-006": {
+    "question": "削除されたプロジェクトのIDはacme-data-01でした。新しいプロジェクトでいつこのIDを使えますか。",
+    "optionA": "30日後",
+    "optionB": "二度と使えない",
+    "optionC": "削除完了後",
+    "optionD": "同じ組織内でのみ使える",
+    "explanation": "プロジェクトIDは使用していたプロジェクトを削除しても再利用できません。"
+  },
+  "GCPACE-SET-007": {
+    "question": "今日プロジェクトをシャットダウンしました。何日後に完全に削除されますか。",
+    "optionA": "7日後",
+    "optionB": "14日後",
+    "optionC": "30日後",
+    "optionD": "90日後",
+    "explanation": "シャットダウンしたプロジェクトは30日後に完全に削除されます。"
+  },
+  "GCPACE-SET-008": {
+    "question": "プロジェクト数が割り当ての上限に近い組織が未使用の5件をシャットダウンしました。いつ割り当ての集計対象から外れますか。",
+    "optionA": "シャットダウン開始時",
+    "optionB": "請求先の関連付け解除時",
+    "optionC": "次の割り当て更新後",
+    "optionD": "完全に削除された後",
+    "explanation": "シャットダウンから30日後に完全に削除されるまで、プロジェクトは割り当てに算入されます。"
+  },
+  "GCPACE-SET-009": {
+    "question": "組織リソースの新規作成時に許可ポリシーがドメイン全体に付与するロールはどれですか。",
+    "optionA": "プロジェクト作成者と請求先アカウント作成者",
+    "optionB": "組織管理者とプロジェクト作成者",
+    "optionC": "プロジェクト作成者と請求先アカウントユーザー",
+    "optionD": "請求先アカウント作成者とフォルダ作成者",
+    "explanation": "組織リソースの作成時には許可ポリシーにより、WorkspaceまたはCloud Identityドメイン全体にプロジェクト作成者と請求先アカウント作成者が付与されます。"
+  },
+  "GCPACE-SET-010": {
+    "question": "親組織のないGoogle Cloudプロジェクトを作成できるのは誰ですか。",
+    "optionA": "組織管理者のみ",
+    "optionB": "無料トライアルまたは無料枠のユーザー",
+    "optionC": "ドメイン内の任意の管理対象ユーザー",
+    "optionD": "どこかでプロジェクト作成者を持つユーザー",
+    "explanation": "親組織のないプロジェクトを作成できるのは無料トライアルまたは無料枠のユーザーのみです。ドメインに組織ができると管理対象ユーザーはその中にプロジェクトを作成します。"
+  },
+  "GCPACE-SET-011": {
+    "question": "Google WorkspaceまたはCloud Identityアカウントにはいくつの組織リソースが関連付けられますか。",
+    "optionA": "最大5つ",
+    "optionB": "請求先アカウントごとに1つ",
+    "optionC": "必ず1つ",
+    "optionD": "最上位フォルダごとに1つ",
+    "explanation": "Google WorkspaceまたはCloud Identityアカウントには組織リソースが必ず1つ関連付けられます。"
+  },
+  "GCPACE-SET-012": {
+    "question": "新しい組織があるCloud Identityドメインで特権管理者が担うGoogle Cloudの主な役割はどれですか。",
+    "optionA": "ドメインのプロジェクトを作成する",
+    "optionB": "プロジェクトを請求先アカウントに関連付ける",
+    "optionC": "全組織ポリシーを作成する",
+    "optionD": "組織管理者ロールを付与する",
+    "explanation": "WorkspaceまたはCloud Identityの特権管理者の主な役割は、適切なユーザーに組織管理者ロールを付与することです。そのユーザーが組織を管理します。"
+  },
+  "GCPACE-SET-013": {
+    "question": "新規リソースを作成できるリージョンを制限する仕組みはどれですか。",
+    "optionA": "組織ポリシー",
+    "optionB": "IAM許可ポリシー",
+    "optionC": "IAM拒否ポリシー",
+    "optionD": "VPCファイアウォールルール",
+    "explanation": "組織ポリシーはロケーションなどリソースに許される構成を制限します。IAMは操作できる人を制御します。"
+  },
+  "GCPACE-SET-014": {
+    "question": "組織ポリシーがEU内のロケーションのみを許可しています。プロジェクトオーナーがus-east1にバケットを作成しようとするとどうなりますか。",
+    "optionA": "オーナーは全権限を持つため許可される",
+    "optionB": "オーナーにもポリシーが適用されるため拒否される",
+    "optionC": "許可されるが違反として記録される",
+    "optionD": "組織でオーナーを付与されていない限り拒否される",
+    "explanation": "IAMは操作できる人を決め、組織ポリシーは許される構成を制限します。オーナー権限でもバケットのロケーション制約は解除されません。"
+  },
+  "GCPACE-SET-015": {
+    "question": "新しい組織ポリシーが一部の既存VMで使用中の設定を禁止しました。通常、そのVMはどうなりますか。",
+    "optionA": "準拠するまで停止される",
+    "optionB": "準拠するよう自動変更される",
+    "optionC": "手動で修正するまでそのまま残る",
+    "optionD": "次のポリシーチェックで削除される",
+    "explanation": "新しい組織ポリシーは通常遡及適用されません。違反する既存リソースはそのまま残り、手動で修正する必要があります。"
+  },
+  "GCPACE-SET-016": {
+    "question": "フォルダに組織ポリシーが設定され、中のプロジェクトには独自のポリシーがありません。どのポリシーが適用されますか。",
+    "optionA": "設定するまで適用されない",
+    "optionB": "フォルダを飛ばして組織のポリシー",
+    "optionC": "サービスごとのGoogleのデフォルト",
+    "optionD": "継承したフォルダのポリシー",
+    "explanation": "フォルダとプロジェクトはデフォルトで親から組織ポリシーを継承します。"
+  },
+  "GCPACE-SET-017": {
+    "question": "フォルダから組織ポリシーを継承したプロジェクトで別の設定が必要です。どうしますか。",
+    "optionA": "プロジェクト自体にポリシーを設定する",
+    "optionB": "プロジェクトチームにオーナーを付与する",
+    "optionC": "組織で継承を無効化する",
+    "optionD": "制約のデフォルト値を編集する",
+    "explanation": "子リソースは独自のポリシーで継承した組織ポリシーを上書きできます。オーナーなどのIAMロールを付与しても許可される構成は変わりません。"
+  },
+  "GCPACE-SET-018": {
+    "question": "別のフォルダに移動せず、一部のリソースだけに組織ポリシーの制約を適用するには何を条件にしますか。",
+    "optionA": "リソースラベル",
+    "optionB": "リソースタグ",
+    "optionC": "ネットワークタグ",
+    "optionD": "IAMロール",
+    "explanation": "リソースタグを使うと指定タグの付いたリソースだけに制約を適用できます。ラベルやネットワークタグは別の機能です。"
+  },
+  "GCPACE-SET-019": {
+    "question": "月間予算にデフォルトの費用基準で90%のしきい値ルールが1つあります。実費用85%、予測費用95%の場合どうなりますか。",
+    "optionA": "予測アラートのみ",
+    "optionB": "実費用アラートのみ",
+    "optionC": "このルールではアラートなし",
+    "optionD": "両方のアラート",
+    "explanation": "デフォルトの基準は現在の費用です。実費用は90%未満なので、予測だけが高くてもこのアラートは発生しません。"
+  },
+  "GCPACE-SET-020": {
+    "question": "デフォルト設定で予算を新規作成しました。実費用が予算の何%になると通知されますか。",
+    "optionA": "25%、50%、75%",
+    "optionB": "50%、75%、100%",
+    "optionC": "80%、90%、100%",
+    "optionD": "50%、90%、100%",
+    "explanation": "新しい予算のデフォルトのしきい値は予算額の50%、90%、100%で、実費用を基準にします。"
+  },
+  "GCPACE-SET-021": {
+    "question": "予算$1,000でデフォルトのしきい値を使います。最初のアラートが送られる実費用はいくらですか。",
+    "optionA": "$500",
+    "optionB": "$250",
+    "optionC": "$750",
+    "optionD": "$900",
+    "explanation": "実費用に対するデフォルトのしきい値は50%、90%、100%なので、最初の通知は$1,000の50%です。"
+  },
+  "GCPACE-SET-022": {
+    "question": "予算にカスタム期間を使っています。送信できないアラートはどれですか。",
+    "optionA": "実費用のアラート",
+    "optionB": "予測費用のアラート",
+    "optionC": "請求先管理者へのアラート",
+    "optionD": "しきい値50%のアラート",
+    "explanation": "カスタム期間の予算では予測費用のアラートを送れません。実費用のアラートは送れます。"
+  },
+  "GCPACE-SET-023": {
+    "question": "支出が予算を超える見込みのときに通知を受けたい場合、使用できない予算期間はどれですか。",
+    "optionA": "毎月の繰り返し",
+    "optionB": "四半期ごとの繰り返し",
+    "optionC": "カスタム期間",
+    "optionD": "毎年の繰り返し",
+    "explanation": "カスタム期間の予算では予測費用のアラートを利用できません。"
+  },
+  "GCPACE-SET-024": {
+    "question": "デフォルトで請求先アカウントの予算アラートメールを受け取るのは誰ですか。",
+    "optionA": "プロジェクトオーナーと編集者",
+    "optionB": "請求先アカウント閲覧者と管理者",
+    "optionC": "組織管理者のみ",
+    "optionD": "請求先アカウント管理者とユーザー",
+    "explanation": "デフォルトでは対象の請求先アカウントの管理者とユーザーに予算アラートメールが送信されます。"
+  },
+  "GCPACE-SET-025": {
+    "question": "予算の90%を超えるとプログラムが自動対応するようにします。予算を何に接続しますか。",
+    "optionA": "Pub/Subトピック",
+    "optionB": "Cloud Loggingシンク",
+    "optionC": "BigQueryエクスポートデータセット",
+    "optionD": "Cloud Schedulerジョブ",
+    "explanation": "プログラム用の予算通知はPub/Subトピックに送られ、プログラムはこれをサブスクライブできます。"
+  },
+  "GCPACE-SET-026": {
+    "question": "予算額を前期間の費用に設定できます。どの期間で使えますか。",
+    "optionA": "カスタム期間のみ",
+    "optionB": "毎月、四半期ごと、毎年",
+    "optionC": "毎月のみ",
+    "optionD": "カスタムを含む任意の期間",
+    "explanation": "前期間の費用を予算額に使えるのは毎月、四半期ごと、毎年繰り返す予算だけで、カスタム期間では使えません。"
+  },
+  "GCPACE-SET-027": {
+    "question": "Cloud Billingの予算でteam=webラベルにより費用を絞り込みます。必要な予算の対象範囲はどれですか。",
+    "optionA": "1プロジェクトのみ",
+    "optionB": "1フォルダとそのプロジェクト",
+    "optionC": "請求先アカウント全体",
+    "optionD": "選択した複数のプロジェクト",
+    "explanation": "ラベルで絞り込む予算は請求先アカウント全体を対象にする必要があります。"
+  },
+  "GCPACE-SET-028": {
+    "question": "Cloud Billingの1つの予算で絞り込みに使えるラベルはいくつですか。",
+    "optionA": "2つ",
+    "optionB": "5つ",
+    "optionC": "最大64個",
+    "optionD": "1つ",
+    "explanation": "予算の絞り込みに使えるラベルは1つだけで、請求先アカウント全体を対象にする必要があります。"
+  },
+  "GCPACE-SET-029": {
+    "question": "請求先アカウントに予算を作成できるロールはどれですか。",
+    "optionA": "請求先アカウント費用管理者",
+    "optionB": "請求先アカウントユーザー",
+    "optionC": "請求先アカウント閲覧者",
+    "optionD": "プロジェクト請求管理者",
+    "explanation": "請求先アカウントでの予算作成には請求先アカウント費用管理者または請求先アカウント管理者が必要です。"
+  },
+  "GCPACE-SET-030": {
+    "question": "米国マルチリージョンのデータセットでBigQueryへの標準使用料金エクスポートを初めて有効にしました。どの過去データが表示されますか。",
+    "optionA": "新規データのみ",
+    "optionB": "先月以降",
+    "optionC": "過去7日間",
+    "optionD": "過去12か月",
+    "explanation": "米国またはEUマルチリージョンのデータセットでは初回有効化時に前月初日からの標準使用料金データが補完されます。料金単価のエクスポートでは補完されません。"
+  },
+  "GCPACE-SET-031": {
+    "question": "us-central1リージョンのデータセットでBigQueryへの請求エクスポートを初めて有効にしました。過去のどのデータが補完されますか。",
+    "optionA": "過去30日間",
+    "optionB": "先月初日以降",
+    "optionC": "今後のデータのみ",
+    "optionD": "当月分だけ",
+    "explanation": "補完があるのは米国またはEUのマルチリージョンデータセットだけです。us-central1などのリージョンデータセットにはありません。"
+  },
+  "GCPACE-SET-032": {
+    "question": "請求エクスポートを別プロジェクトのデータセットに切り替えました。最初に新しいデータセットに含まれるのはどれですか。",
+    "optionA": "過去の全請求データ",
+    "optionB": "先月以降のデータ",
+    "optionC": "過去30日分のデータ",
+    "optionD": "過去の請求データは含まれない",
+    "explanation": "請求エクスポートのプロジェクトやデータセットを変更しても、以前のデータは新しい場所にコピーも補完もされません。"
+  },
+  "GCPACE-SET-033": {
+    "question": "Googleが広範に付与できるとしている請求先アカウントのロールはどれですか。",
+    "optionA": "請求先アカウントユーザー",
+    "optionB": "請求先アカウント管理者",
+    "optionC": "請求先アカウント費用管理者",
+    "optionD": "請求先アカウント作成者",
+    "explanation": "請求先アカウントユーザーでできるのはプロジェクトを請求先アカウントに関連付けることだけなので、Googleは広範に付与できるとしています。"
+  },
+  "GCPACE-SET-034": {
+    "question": "開発者がプロジェクトPを請求先アカウントBに関連付けます。十分なロールの組み合わせはどれですか。",
+    "optionA": "Pの請求先アカウントユーザーとBのプロジェクト請求管理者",
+    "optionB": "Pのプロジェクト請求管理者とBの請求先アカウントユーザー",
+    "optionC": "Pの編集者とBの請求先アカウント閲覧者",
+    "optionD": "Pのプロジェクト請求管理者とBの請求先アカウント閲覧者",
+    "explanation": "関連付けにはプロジェクトのプロジェクト請求管理者またはオーナーと、請求先アカウントの請求先アカウントユーザーが必要です。"
+  },
+  "GCPACE-SET-035": {
+    "question": "請求先アカウントのロールがないプロジェクトオーナーが請求先アカウントにプロジェクトを関連付けようとしています。不足しているのはどれですか。",
+    "optionA": "対象アカウントの請求先アカウント閲覧者",
+    "optionB": "対象プロジェクトのプロジェクト請求管理者",
+    "optionC": "対象アカウントの請求先アカウントユーザー",
+    "optionD": "親フォルダのフォルダ管理者",
+    "explanation": "プロジェクト側の権限はオーナーで足ります。関連付けには請求先アカウント側の請求先アカウントユーザーも必要です。"
+  },
+  "GCPACE-SET-036": {
+    "question": "財務責任者が別の請求先アカウントを開設できるようにするには、どこで請求先アカウント作成者を付与しますか。",
+    "optionA": "既存の請求先アカウント",
+    "optionB": "新しいプロジェクト",
+    "optionC": "親フォルダ",
+    "optionD": "組織",
+    "explanation": "請求先アカウント作成者の対象範囲は組織です。このロールは組織でbilling.accounts.createを付与します。"
+  },
+  "GCPACE-SET-037": {
+    "question": "予算管理と費用データのエクスポートができ、料金単価のデータは閲覧できない請求ロールはどれですか。",
+    "optionA": "請求先アカウント費用管理者",
+    "optionB": "請求先アカウント閲覧者",
+    "optionC": "請求先アカウント管理者",
+    "optionD": "請求先アカウントユーザー",
+    "explanation": "請求先アカウント費用管理者は予算を管理し費用データをエクスポートできますが、料金単価のデータは閲覧できません。"
+  },
+  "GCPACE-SET-038": {
+    "question": "プロジェクトでプロジェクト請求管理者を持つユーザーがそのロールでできることはどれですか。",
+    "optionA": "プロジェクトにVMを作成する",
+    "optionB": "請求先アカウントに関連付ける",
+    "optionC": "アカウントの予算を作成する",
+    "optionD": "アカウントの料金単価を閲覧する",
+    "explanation": "プロジェクト請求管理者はプロジェクトを請求先アカウントに関連付けられますが、プロジェクト内のリソースへの権限はありません。"
+  },
+  "GCPACE-SET-039": {
+    "question": "財務責任者はBで請求先アカウントユーザーを持っています。プロジェクトPをBに関連付けるため追加で付与すべきものはどれですか。",
+    "optionA": "Bのプロジェクト請求管理者",
+    "optionB": "Pの請求先アカウントユーザー",
+    "optionC": "Pのプロジェクト請求管理者",
+    "optionD": "Bの請求先アカウント閲覧者",
+    "explanation": "プロジェクト請求管理者は請求の関連付けを作成するプロジェクト側の権限を付与します。アカウント側の対応する権限は請求先アカウントユーザーが付与します。"
+  },
+  "GCPACE-SET-040": {
+    "question": "プロジェクトPの費用を支払うアカウントの請求先アカウント管理者であるユーザーは、そのロールでPにどのアクセス権を得ますか。",
+    "optionA": "Pの閲覧者",
+    "optionB": "Pのオーナー",
+    "optionC": "Pの編集者",
+    "optionD": "プロジェクトへのアクセス権はない",
+    "explanation": "請求先アカウントは費用を支払うプロジェクトのIAM上の親ではないため、そこで付与されたロールはプロジェクトに継承されません。"
+  },
+  "GCPACE-CMP-001": {
+    "question": "終了アクションを設定せずにSpot VMを作成しました。プリエンプトされるとどうなりますか。",
+    "optionA": "停止する",
+    "optionB": "削除される",
+    "optionC": "ライブマイグレーションされる",
+    "optionD": "別ゾーンに再作成される",
+    "explanation": "Spot VMの終了アクションは未設定ならSTOPです。代わりにDELETEも選べます。"
+  },
+  "GCPACE-CMP-002": {
+    "question": "Spot VMに設定できる終了アクションはどれですか。",
+    "optionA": "STOPまたはSUSPEND",
+    "optionB": "STOPまたはDELETE",
+    "optionC": "DELETEまたはMIGRATE",
+    "optionD": "STOPまたはRESTART",
+    "explanation": "Spot VMは終了アクションにDELETEを指定しない限りプリエンプト時に停止します。"
+  },
+  "GCPACE-CMP-003": {
+    "question": "実行時間制限を設定していないSpot VMはGoogleが終了させるまでどれだけ実行できますか。",
+    "optionA": "最長24時間",
+    "optionB": "最短1時間、最長24時間",
+    "optionC": "最短も最長も決まっていない",
+    "optionD": "最長30日",
+    "explanation": "実行時間制限を設定しない限りSpot VMには最短・最長実行時間がありません。いつでもプリエンプトされる可能性はあります。"
+  },
+  "GCPACE-CMP-004": {
+    "question": "Spot VMのサーバーにホストイベントが発生しました。Spot VMにない機能はどれですか。",
+    "optionA": "永続ディスク",
+    "optionB": "外部IPアドレス",
+    "optionC": "ネットワークタグ",
+    "optionD": "ライブマイグレーション",
+    "explanation": "Spot VMにはSLAがなく、ホストイベント時にライブマイグレーションや自動再起動はできません。"
+  },
+  "GCPACE-CMP-005": {
+    "question": "Persistent Diskの性能はサイズとどう関係しますか。",
+    "optionA": "サイズが大きいほど上がる",
+    "optionB": "サイズと独立して設定する",
+    "optionC": "どのサイズでも同じ",
+    "optionD": "サイズが大きいほど下がる",
+    "explanation": "Persistent Diskの性能はサイズが大きいほど上がります。Hyperdiskの性能はサイズとは独立して設定します。"
+  },
+  "GCPACE-CMP-006": {
+    "question": "ローカルSSD付きのVMをゲストOS内からシャットダウンしました。ローカルSSDのデータはどうなりますか。",
+    "optionA": "VM再起動まで保持される",
+    "optionB": "失われる",
+    "optionC": "24時間保持される",
+    "optionD": "スナップショットに保存される",
+    "explanation": "ゲストOSからVMを停止すると事前バックアップがない限りローカルSSDデータは失われます。Google Cloudから停止する場合は保持するプレビューオプションがあります。"
+  },
+  "GCPACE-CMP-007": {
+    "question": "マネージドインスタンスグループのSpot VMが数台プリエンプトされました。グループはどうしますか。",
+    "optionA": "グループから除外する",
+    "optionB": "標準VMと交換する",
+    "optionC": "リソースが確保でき次第再作成する",
+    "optionD": "管理者の再起動を待つ",
+    "explanation": "マネージドインスタンスグループはリソースが利用可能になるとテンプレートからプリエンプトされたSpot VMの再作成を試みます。"
+  },
+  "GCPACE-CMP-008": {
+    "question": "Compute Engineのリージョンマネージドインスタンスグループで特定の3ゾーンを使う必要があります。ゾーンはどこに列挙しますか。",
+    "optionA": "グループの更新ポリシー",
+    "optionB": "自動スケーリングポリシー",
+    "optionC": "自動修復ポリシー",
+    "optionD": "グループの分散ポリシー",
+    "explanation": "分散ポリシーにはリージョンマネージドインスタンスグループがVMを作成・管理するゾーンを列挙します。"
+  },
+  "GCPACE-CMP-009": {
+    "question": "VMのグループにローリングアップデートで新しいテンプレートを展開します。対応するグループの種類はどれですか。",
+    "optionA": "マネージドインスタンスグループのみ",
+    "optionB": "非マネージドインスタンスグループのみ",
+    "optionC": "どちらのグループでも可能",
+    "optionD": "どちらでも不可能",
+    "explanation": "非マネージドインスタンスグループはローリングアップデート、自動スケーリング、自動修復、複数ゾーンへの分散に対応しません。マネージドインスタンスグループは対応します。"
+  },
+  "GCPACE-CMP-010": {
+    "question": "マネージドインスタンスグループ内のVMがグループの自動修復ヘルスチェックに失敗しました。どうなりますか。",
+    "optionA": "トラフィックの対象から外れるだけ",
+    "optionB": "再作成される",
+    "optionC": "その場で再起動される",
+    "optionD": "管理者が修正するまでそのまま残る",
+    "explanation": "MIGの自動修復ヘルスチェックは失敗したVMを再作成します。ロードバランサのヘルスチェックはトラフィックの送信を止めるだけです。"
+  },
+  "GCPACE-CMP-011": {
+    "question": "VMがロードバランサのヘルスチェックだけに失敗し、グループに自動修復がありません。どうなりますか。",
+    "optionA": "グループが再作成する",
+    "optionB": "10分後に削除される",
+    "optionC": "新しいトラフィックを受けなくなる",
+    "optionD": "別ゾーンに移動する",
+    "explanation": "ロードバランサのヘルスチェックは失敗したVMへの送信を止めるだけです。再作成は自動修復が行います。"
+  },
+  "GCPACE-CMP-012": {
+    "question": "インスタンステンプレートでより大きなマシンタイプが必要です。どうしますか。",
+    "optionA": "既存テンプレートを編集する",
+    "optionB": "各VMのマシンタイプを編集する",
+    "optionC": "グループのオートスケーラーを変更する",
+    "optionD": "新しいテンプレートを作成する",
+    "explanation": "インスタンステンプレートは作成後に変更できません。構成変更には新しいテンプレートを作成します。"
+  },
+  "GCPACE-CMP-013": {
+    "question": "オートスケーラーの新規VMのデフォルト初期化期間はどれですか。",
+    "optionA": "60秒",
+    "optionB": "10秒",
+    "optionC": "5分",
+    "optionD": "10分",
+    "explanation": "オートスケーラーは初期化期間中の新規VMの使用率を無視します。デフォルトは60秒です。"
+  },
+  "GCPACE-CMP-014": {
+    "question": "グループの新規VMでアプリの起動に4分かかり、オートスケーラーがVMを追加しすぎます。どの設定値を上げるべきですか。",
+    "optionA": "安定化期間",
+    "optionB": "初期化期間",
+    "optionC": "ヘルスチェック間隔",
+    "optionD": "グループの最小サイズ",
+    "explanation": "オートスケーラーは初期化期間中の新規VMの使用率を無視します。起動に4分かかるアプリにはデフォルトの60秒では短すぎます。"
+  },
+  "GCPACE-CMP-015": {
+    "question": "マネージドインスタンスグループの各VMで自動修復時にデータディスクを保持します。どのグループ設定で保護できますか。",
+    "optionA": "ローリングアップデートポリシー",
+    "optionB": "インスタンス再分散ポリシー",
+    "optionC": "ステートフルポリシー",
+    "optionD": "自動スケーリングポリシー",
+    "explanation": "ステートフルポリシーで保持するディスクを指定します。指定したディスクは自動修復やインスタンス再作成後も残ります。"
+  },
+  "GCPACE-CMP-016": {
+    "question": "マネージドインスタンスグループでVMの再作成時に特定のディスクを保持します。グループポリシーでは何でディスクを識別しますか。",
+    "optionA": "ディスクのリソースID",
+    "optionB": "ファイルシステムのマウントポイント",
+    "optionC": "ソースイメージ名",
+    "optionD": "ディスクのデバイス名",
+    "explanation": "ポリシーはデバイス名でディスクを対応付けます。グループは再作成時に指定されたディスクを保持します。"
+  },
+  "GCPACE-CMP-017": {
+    "question": "デフォルト設定でスケールイン制御がなく、正午に負荷が下がりました。オートスケーラーはスケールインまでどれだけ待ちますか。",
+    "optionA": "10分",
+    "optionB": "60秒",
+    "optionC": "2分",
+    "optionD": "30分",
+    "explanation": "デフォルトでは過去10分間（安定化期間）のピーク負荷に合わせてグループサイズを決めるため、負荷低下からスケールインまで約10分かかります。60秒はデフォルトの初期化期間です。"
+  },
+  "GCPACE-CMP-018": {
+    "question": "毎日ディスクのスナップショットを取ります。2回目に保存されるのは何ですか。",
+    "optionA": "ディスク全体の別のコピー",
+    "optionB": "新規または変更されたデータのみ",
+    "optionC": "ディスクのメタデータのみ",
+    "optionD": "圧縮した完全コピー",
+    "explanation": "最初のスナップショットは完全コピーで、以降は新規または変更されたデータだけを保存します。"
+  },
+  "GCPACE-CMP-019": {
+    "question": "1つのディスクにスナップショットS1、S2、S3があります。S1を削除するとS2とS3はどうなりますか。",
+    "optionA": "両方とも無効になる",
+    "optionB": "S3のみ利用できる",
+    "optionC": "両方とも引き続き利用できる",
+    "optionD": "両方とも再取得が必要になる",
+    "explanation": "スナップショットを削除すると後続のスナップショットに必要なデータは次のスナップショットに移るので、後続も引き続き利用できます。"
+  },
+  "GCPACE-CMP-020": {
+    "question": "2つのディスクにスナップショットスケジュールが関連付けられています。スケジュール削除前に何が必要ですか。",
+    "optionA": "先にスナップショットを削除する",
+    "optionB": "両VMを停止する",
+    "optionC": "スケジュールを一時停止する",
+    "optionD": "両ディスクから関連付けを解除する",
+    "explanation": "ディスクに関連付けられたスナップショットスケジュールは関連付けを解除するまで削除できません。"
+  },
+  "GCPACE-CMP-021": {
+    "question": "ディスクのバックアップを最小コストで5年保持し、復元が遅くても構いません。適した種類はどれですか。",
+    "optionA": "アーカイブスナップショット",
+    "optionB": "標準スナップショット",
+    "optionC": "インスタントスナップショット",
+    "optionD": "マシンイメージ",
+    "explanation": "アーカイブスナップショットは長期保管が安価ですが復元は遅くなります。スナップショットスケジュールでは作成できません。"
+  },
+  "GCPACE-CMP-022": {
+    "question": "インスタントスナップショットのあるディスクを削除しました。スナップショットはどうなりますか。",
+    "optionA": "30日間保持される",
+    "optionB": "ディスクとともに削除される",
+    "optionC": "標準スナップショットになる",
+    "optionD": "手動削除まで保持される",
+    "explanation": "インスタントスナップショットは元のディスクが削除されるまでしか存在しません。"
+  },
+  "GCPACE-CMP-023": {
+    "question": "ディスク3台のVMを1つのバックアップにまとめます。3台すべてを保存するリソースはどれですか。",
+    "optionA": "スナップショット",
+    "optionB": "インスタンステンプレート",
+    "optionC": "マシンイメージ",
+    "optionD": "カスタムイメージ",
+    "explanation": "マシンイメージは全ディスクを含めVM全体をバックアップします。スナップショットは単一ディスクをバックアップします。"
+  },
+  "GCPACE-CMP-024": {
+    "question": "稼働中のVMに接続したままディスクのスナップショットを取得できますか。",
+    "optionA": "はい、ディスク書き込みが止まれば可能",
+    "optionB": "いいえ、先にVMを停止する",
+    "optionC": "インスタントスナップショットのみ可能",
+    "optionD": "はい、VMの稼働中に可能",
+    "explanation": "稼働中のVMに接続されたディスクでもスナップショットを取得できます。"
+  },
+  "GCPACE-CMP-025": {
+    "question": "Googleが大半のワークロードに推奨するGKE運用モードはどれですか。",
+    "optionA": "Autopilot",
+    "optionB": "Standard",
+    "optionC": "ノード自動プロビジョニング付きStandard",
+    "optionD": "ゾーンノード付きStandard",
+    "explanation": "Autopilotで許可されない権限や設定が必要なアプリを除き、Googleは大半のワークロードにGKE Autopilotを推奨しています。"
+  },
+  "GCPACE-CMP-026": {
+    "question": "ゾーンGKEクラスタが必要です。どのモードを使う必要がありますか。",
+    "optionA": "Autopilot",
+    "optionB": "Standard",
+    "optionC": "どちらのモードでもよい",
+    "optionD": "コンピューティングクラス付きAutopilot",
+    "explanation": "GKE Autopilotクラスタは常にリージョン構成ですが、Standardクラスタではリージョンまたはゾーンを選べます。"
+  },
+  "GCPACE-CMP-027": {
+    "question": "GKE Standardクラスタのノードのコンピューティング料金は何を対象に課金されますか。",
+    "optionA": "Podのリクエストのみ",
+    "optionB": "Podが使用するCPU",
+    "optionC": "ノードの全容量",
+    "optionD": "Podがあるノードのみ",
+    "explanation": "GKE StandardクラスタではPodが使っているかにかかわらずノードの容量に対して支払います。"
+  },
+  "GCPACE-CMP-028": {
+    "question": "GKE Standardクラスタのノードは容量の30%を使用しています。課金対象は容量のどれだけですか。",
+    "optionA": "30%",
+    "optionB": "Podのリクエストのみ",
+    "optionC": "70%",
+    "optionD": "全容量",
+    "explanation": "GKE StandardではPodの使用状況にかかわらずノード容量に対して支払うので、未使用容量も課金されます。"
+  },
+  "GCPACE-CMP-029": {
+    "question": "特権モードで動くPodが必要です。許可するGKEモードはどれですか。",
+    "optionA": "Standardのみ",
+    "optionB": "Autopilotのみ",
+    "optionC": "両モードで許可",
+    "optionD": "どちらでも禁止",
+    "explanation": "GKE Autopilotは特権Podを禁止しますが、Standardクラスタでは特権モードでPodを実行できます。"
+  },
+  "GCPACE-CMP-030": {
+    "question": "GKE Autopilotで事前設定され無効化できないものはどれですか。",
+    "optionA": "Binary Authorization",
+    "optionB": "ノードの自動修復",
+    "optionC": "Backup for GKE",
+    "optionD": "Cloud Service Mesh",
+    "explanation": "GKE Autopilotのノード自動アップグレード、自動修復、Shielded GKE Nodesは事前設定されており無効化できません。"
+  },
+  "GCPACE-CMP-031": {
+    "question": "デフォルト設定でGKE Standardクラスタを作成しました。Workload Identity Federation for GKEの状態はどれですか。",
+    "optionA": "常に有効",
+    "optionB": "非対応",
+    "optionC": "無効だが有効化可能",
+    "optionD": "有効だが無効化可能",
+    "explanation": "Workload Identity Federation for GKEはAutopilotでは常に有効です。Standardでは任意でデフォルトは無効です。"
+  },
+  "GCPACE-CMP-032": {
+    "question": "単一ゾーンのGKE Standardノードプールに4ノードあり、自動スケーリングは無効です。2ノード追加するにはsetSizeのnodeCountをいくつにしますか。",
+    "optionA": "2",
+    "optionB": "4",
+    "optionC": "8",
+    "optionD": "6",
+    "explanation": "APIにはプールの目標サイズを渡します。4台に2台を追加するので目標は6です。"
+  },
+  "GCPACE-CMP-033": {
+    "question": "GKE Standardクラスタ内の1つのワークロードをAutopilotモードで実行する方法はどれですか。",
+    "optionA": "Autopilotコンピューティングクラス",
+    "optionB": "Autopilotノードプール",
+    "optionC": "クラスタ全体を変換",
+    "optionD": "2つ目のAutopilot名前空間",
+    "explanation": "GKE Standardクラスタではコンピューティングクラスを使い、選択したワークロードをAutopilotモードで実行できます。"
+  },
+  "GCPACE-CMP-034": {
+    "question": "新しいGKEクラスタのデフォルトで登録されるリリースチャンネルはどれですか。",
+    "optionA": "Rapid",
+    "optionB": "Regular",
+    "optionC": "Stable",
+    "optionD": "チャンネルなし",
+    "explanation": "新しいGKE AutopilotとStandardのクラスタはどちらもデフォルトでRegularリリースチャンネルに登録されます。"
+  },
+  "GCPACE-CMP-035": {
+    "question": "不具合のあるCloud Runリビジョンがトラフィックを処理しています。全トラフィックをapi-00007に送るgcloud run servicesのコマンドはどれですか。",
+    "optionA": "update-traffic --to-latest",
+    "optionB": "deploy --revision api-00007",
+    "optionC": "update-traffic --to-revisions api-00007=100",
+    "optionD": "revisions rollback api-00007",
+    "explanation": "Cloud Runサービスをロールバックするにはgcloud run services update-traffic --to-revisions REVISION=100で以前のリビジョンに全トラフィックを送ります。"
+  },
+  "GCPACE-CMP-036": {
+    "question": "Cloud Runでロールバック時に以前のリビジョンへトラフィックを移す前にデプロイのヘルスチェックを再実行しますか。",
+    "optionA": "はい、完了を待つ",
+    "optionB": "100%移す場合のみ",
+    "optionC": "いいえ、ただし60秒待つ",
+    "optionD": "いいえ、すぐ経路が変わる",
+    "explanation": "Cloud Runのロールバックはデプロイのヘルスチェックを事前に再実行せず、すぐに経路を変えます。"
+  },
+  "GCPACE-CMP-037": {
+    "question": "Cloud Runサービスが2つのリビジョンに90対10でトラフィックを分けています。新しいリビジョンをデプロイするとどうなりますか。",
+    "optionA": "既存の90対10の分割を維持",
+    "optionB": "新リビジョンに100%",
+    "optionC": "新リビジョンに10%",
+    "optionD": "3つに分割",
+    "explanation": "リビジョン間で分割すると、--to-latestで最新リビジョンに全トラフィックを送るまで、その後のデプロイでも分割が維持されます。"
+  },
+  "GCPACE-CMP-038": {
+    "question": "本番トラフィックを送らずに新しいCloud Runリビジョンを専用URLでテストするには何を使いますか。",
+    "optionA": "1%のトラフィック分割",
+    "optionB": "リビジョンタグ",
+    "optionC": "ドメインマッピング",
+    "optionD": "最小インスタンス数0",
+    "explanation": "Cloud Runのリビジョンタグは専用URLを付与するため、本番トラフィックを送らずテストできます。"
+  },
+  "GCPACE-CMP-039": {
+    "question": "Cloud Runリビジョンにgreenタグを付けました。タグだけで本番トラフィックの何%が送られますか。",
+    "optionA": "10%",
+    "optionB": "50%",
+    "optionC": "0%",
+    "optionD": "100%",
+    "explanation": "リビジョンタグは専用URLを付与しますが、本番トラフィックはリビジョンに移しません。"
+  },
+  "GCPACE-CMP-040": {
+    "question": "Cloud Runの自動スケーリングでデフォルトの目標CPU使用率はどれですか。",
+    "optionA": "50%",
+    "optionB": "70%",
+    "optionC": "80%",
+    "optionD": "60%",
+    "explanation": "Cloud Runの自動スケーリングはデフォルトでCPU使用率60%、リクエスト同時実行数の上限の60%を目標とします。"
+  },
+  "GCPACE-CMP-041": {
+    "question": "Cloud Runサービスがインスタンスあたり100件の同時リクエストを許可しています。デフォルトの自動スケーリングの目標は1台あたり約何件ですか。",
+    "optionA": "60",
+    "optionB": "50",
+    "optionC": "80",
+    "optionD": "100",
+    "explanation": "Cloud Runはデフォルトで同時リクエスト上限の60%を目標とするため、上限100件なら60件です。"
+  },
+  "GCPACE-CMP-042": {
+    "question": "Cloud Runがコールドスタートを減らすためアイドル状態のインスタンスを保持するのは最長どれだけですか。",
+    "optionA": "60秒",
+    "optionB": "15分",
+    "optionC": "1時間",
+    "optionD": "5分",
+    "explanation": "Cloud Runはコールドスタートを減らすためアイドル状態のインスタンスを最長15分保持することがあります。"
+  },
+  "GCPACE-CMP-043": {
+    "question": "最小インスタンス数2のCloud Runサービスに夜間リクエストがありませんでした。夜間の課金対象はどれですか。",
+    "optionA": "リクエストがないので課金なし",
+    "optionB": "その日の最初のリクエスト",
+    "optionC": "アイドル状態の2台とも",
+    "optionD": "リクエスト中のCPU時間",
+    "explanation": "Cloud Runの最小インスタンスはコールドスタートを減らしますが、リクエストを処理していない間も課金されます。"
+  },
+  "GCPACE-CMP-044": {
+    "question": "インスタンスベース課金のCloud Runサービスが0台まで縮小しました。何を契機にスケールアップしますか。",
+    "optionA": "目標CPU使用率への到達",
+    "optionB": "最小インスタンス数のタイマー",
+    "optionC": "アイドルタイムアウトの終了",
+    "optionD": "リクエストの到着",
+    "explanation": "インスタンスベース課金で0台になったCloud Runサービスがスケールアップできるのはリクエストが届いたときだけです。"
+  },
+  "GCPACE-DAT-001": {
+    "question": "Coldlineストレージクラスのオブジェクトの最小保存期間はどれですか。",
+    "optionA": "90日",
+    "optionB": "30日",
+    "optionC": "180日",
+    "optionD": "365日",
+    "explanation": "最小保存期間はNearlineが30日、Coldlineが90日、Archiveが365日です。Standardにはありません。"
+  },
+  "GCPACE-DAT-002": {
+    "question": "データの読み取り時に取得料金がかからないCloud Storageクラスはどれですか。",
+    "optionA": "Nearline",
+    "optionB": "Standard",
+    "optionC": "Coldline",
+    "optionD": "Archive",
+    "explanation": "Nearline、Coldline、Archiveは読み取り時に取得料金がかかり、Standardはかかりません。"
+  },
+  "GCPACE-DAT-003": {
+    "question": "バックアップの読み取りは多くても四半期に1回です。Googleのアクセス頻度の指針に合うクラスはどれですか。",
+    "optionA": "Nearline",
+    "optionB": "Archive",
+    "optionC": "Coldline",
+    "optionD": "デュアルリージョンのStandard",
+    "explanation": "Googleの目安は月1回程度ならNearline、四半期に最大1回ならColdline、年1回未満ならArchiveです。"
+  },
+  "GCPACE-DAT-004": {
+    "question": "Archiveストレージクラスのデータはどの程度の速さで読み取れますか。",
+    "optionA": "最長12時間",
+    "optionB": "最長1時間",
+    "optionC": "最長48時間",
+    "optionD": "ミリ秒単位",
+    "explanation": "Archiveストレージクラスのデータは何時間も待たずミリ秒単位で利用できます。"
+  },
+  "GCPACE-DAT-005": {
+    "question": "バケットのデフォルトのストレージクラスをStandardからNearlineに変更しました。既存オブジェクトはどうなりますか。",
+    "optionA": "Standardのまま",
+    "optionB": "すぐNearlineに移行",
+    "optionC": "24時間以内に移行",
+    "optionD": "早期削除料金がかかる",
+    "explanation": "バケットのデフォルトクラスを変更しても、すでにあるオブジェクトのクラスは変わりません。"
+  },
+  "GCPACE-DAT-006": {
+    "question": "ライフサイクルのSetStorageClassアクションで可能な変更はどれですか。",
+    "optionA": "ArchiveからColdline",
+    "optionB": "ColdlineからArchive",
+    "optionC": "NearlineからStandard",
+    "optionD": "ColdlineからNearline",
+    "explanation": "SetStorageClassで移行できるのはColdlineからArchiveのように、より低頻度のアクセス向けのクラスだけです。"
+  },
+  "GCPACE-DAT-007": {
+    "question": "Nearlineで20日経過したオブジェクトをライフサイクルルールでColdlineに移しました。最小保存期間まであと何日ですか。",
+    "optionA": "90日",
+    "optionB": "60日",
+    "optionC": "70日",
+    "optionD": "110日",
+    "explanation": "ライフサイクルによる変更では旧クラスでの期間も新クラスの最小保存期間に算入されます。Coldlineは90日なので残り70日です。"
+  },
+  "GCPACE-DAT-008": {
+    "question": "同じオブジェクトにライフサイクルのDeleteとSetStorageClassが適用されます。どうなりますか。",
+    "optionA": "先にクラスが変わる",
+    "optionB": "どちらも実行されない",
+    "optionC": "先に記載されたルールが実行される",
+    "optionD": "オブジェクトが削除される",
+    "explanation": "同じオブジェクトにDeleteとSetStorageClassが適用されるとDeleteが優先されます。"
+  },
+  "GCPACE-DAT-009": {
+    "question": "オブジェクトのバージョニングが有効です。ライブバージョンがライフサイクルのDeleteに一致するとどうなりますか。",
+    "optionA": "非現行バージョンになる",
+    "optionB": "完全に削除される",
+    "optionC": "ルールでスキップされる",
+    "optionD": "Archiveに移される",
+    "explanation": "バージョニングが有効なバケットではライブバージョンへのDeleteで削除されず非現行バージョンになります。"
+  },
+  "GCPACE-DAT-010": {
+    "question": "Nearlineオブジェクトを10日後に削除しました。合計何日分の保存料金がかかりますか。",
+    "optionA": "10日",
+    "optionB": "30日",
+    "optionC": "20日",
+    "optionD": "40日",
+    "explanation": "最小保存期間より前に削除しても最小期間いっぱい保存したものとして課金されます。Nearlineでは30日です。"
+  },
+  "GCPACE-DAT-011": {
+    "question": "Nearlineオブジェクトを10日後にColdlineに移すとき、早期削除料金を回避できる方法はどれですか。",
+    "optionA": "オブジェクトの書き換え",
+    "optionB": "コピー後に削除",
+    "optionC": "ライフサイクルルール",
+    "optionD": "ダウンロードして再アップロード",
+    "explanation": "書き換えによるクラス変更は早期削除扱いですが、ライフサイクルによるクラス変更は早期削除になりません。"
+  },
+  "GCPACE-DAT-012": {
+    "question": "Autoclassを使うバケットの5 MBのオブジェクトに30日間アクセスがありません。どのクラスに移りますか。",
+    "optionA": "Coldline",
+    "optionB": "Archive",
+    "optionC": "Standardのまま",
+    "optionD": "Nearline",
+    "explanation": "Autoclassは128 KiB以上で30日間アクセスのないオブジェクトをNearlineに移します。最終クラスがArchiveなら90日でColdline、365日でArchiveに移ります。小さいオブジェクトはStandardのままです。"
+  },
+  "GCPACE-DAT-013": {
+    "question": "均一なバケットレベルのアクセスを100日前に有効化しました。今から無効化できますか。",
+    "optionA": "いいえ、すでに永続化されている",
+    "optionB": "はい、いつでも可能",
+    "optionC": "はい、180日以内なら可能",
+    "optionD": "いいえ、Googleサポートだけが可能",
+    "explanation": "均一なバケットレベルのアクセスを無効に戻せるのは連続して有効にしてから90日以内だけです。その後は永続化されます。"
+  },
+  "GCPACE-DAT-014": {
+    "question": "バケットでマネージドフォルダを使うにはどの設定を有効にする必要がありますか。",
+    "optionA": "オブジェクトのバージョニング",
+    "optionB": "均一なバケットレベルのアクセス",
+    "optionC": "ACLによるきめ細かいアクセス",
+    "optionD": "保持ポリシーのロック",
+    "explanation": "マネージドフォルダとバケットのIAM Conditionsには均一なバケットレベルのアクセスが必要です。"
+  },
+  "GCPACE-DAT-015": {
+    "question": "保持期間1年のポリシーがバケットでロックされています。可能な変更はどれですか。",
+    "optionA": "6か月に短縮",
+    "optionB": "ポリシーを削除",
+    "optionC": "2年に延長",
+    "optionD": "ポリシーのロック解除",
+    "explanation": "保持ポリシーをロックすると期間の延長はできますが、短縮や削除はできません。"
+  },
+  "GCPACE-DAT-016": {
+    "question": "保持ポリシーがロックされたバケット自体を削除できるのはいつですか。",
+    "optionA": "ロック解除時",
+    "optionB": "オーナーならいつでも",
+    "optionC": "30日後",
+    "optionD": "全オブジェクトが保持期間を満たしたとき",
+    "explanation": "保持ポリシーがロックされたバケットは中の全オブジェクトが保持期間を満たすまで削除できません。"
+  },
+  "GCPACE-DAT-017": {
+    "question": "0日目にアップロードしたオブジェクトに20日目までイベントベースのホールドを設定しました。バケットの30日間の保持期間が終わるのはいつですか。",
+    "optionA": "50日目",
+    "optionB": "30日目",
+    "optionC": "40日目",
+    "optionD": "20日目",
+    "explanation": "保持期間はイベントベースのホールドを解除すると始まります。20日目から30日後の50日目の同時刻に終了します。"
+  },
+  "GCPACE-DAT-018": {
+    "question": "Cloud SQL高可用性インスタンスのスタンバイはどこに配置されますか。",
+    "optionA": "別リージョン",
+    "optionB": "同じリージョンの別ゾーン",
+    "optionC": "同じゾーンの別ホスト",
+    "optionD": "任意のゾーンまたはリージョン",
+    "explanation": "Cloud SQL高可用性インスタンスでは同じリージョン内の異なる2ゾーンにプライマリとスタンバイを置きます。"
+  },
+  "GCPACE-DAT-019": {
+    "question": "Cloud SQL高可用性インスタンスで読み取り容量を増やしたい場合、スタンバイはどれだけ読み取りを処理できますか。",
+    "optionA": "全読み取りの半分まで",
+    "optionB": "同一ゾーンからの読み取り",
+    "optionC": "ゼロ",
+    "optionD": "転送すれば全読み取り",
+    "explanation": "Cloud SQL高可用性インスタンスのスタンバイは読み取りクエリを処理できません。"
+  },
+  "GCPACE-DAT-020": {
+    "question": "Cloud SQLの高可用性構成でフェイルオーバー後にアプリはどこに再接続しますか。",
+    "optionA": "スタンバイ固有のIPアドレス",
+    "optionB": "DNS更新後の新しいIP",
+    "optionC": "リードレプリカのIPアドレス",
+    "optionD": "以前と同じIPアドレス",
+    "explanation": "プライマリとスタンバイがIPアドレスを共有するため、フェイルオーバー後も同じIPアドレスに再接続します。"
+  },
+  "GCPACE-DAT-021": {
+    "question": "Cloud SQLのフェイルオーバーでインスタンスを利用できない時間はどの程度ですか。",
+    "optionA": "約60秒",
+    "optionB": "約10秒",
+    "optionC": "約10分",
+    "optionD": "約1時間",
+    "explanation": "Cloud SQLのフェイルオーバーでは既存の接続が閉じられ、約60秒間インスタンスが利用できなくなります。"
+  },
+  "GCPACE-DAT-022": {
+    "question": "Google Cloudのリージョン全体で障害が発生しました。Cloud SQL高可用性インスタンスのデータを守るのはどれですか。",
+    "optionA": "スタンバイへのフェイルオーバー",
+    "optionB": "障害復旧構成",
+    "optionC": "自動リージョンフェイルオーバー",
+    "optionD": "スタンバイへの同期書き込み",
+    "explanation": "Cloud SQLの高可用性はゾーン障害に対応します。リージョン障害には別途障害復旧構成が必要です。"
+  },
+  "GCPACE-DAT-023": {
+    "question": "クラスタ化していないBigQueryテーブルのクエリにLIMIT 10を追加します。読み取りバイト数はどう変わりますか。",
+    "optionA": "10行だけ読み取る",
+    "optionB": "約90%減る",
+    "optionC": "変わらない",
+    "optionD": "1ブロックだけ読み取る",
+    "explanation": "非クラスタ化テーブルではLIMIT句で読み取り量は減りません。クラスタ化したテーブルでは減る場合があります。"
+  },
+  "GCPACE-DAT-024": {
+    "question": "BigQueryクエリの推定バイト数が課金対象バイト数の上限設定を超えました。どうなりますか。",
+    "optionA": "実行し上限額を課金",
+    "optionB": "実行後に超過分を返金",
+    "optionC": "予約済みスロットで実行",
+    "optionD": "課金なしで失敗",
+    "explanation": "推定バイト数が課金対象バイト数の上限設定を超えたBigQueryクエリは課金されずに失敗します。"
+  },
+  "GCPACE-NET-001": {
+    "question": "新しいカスタムモードVPCネットワークに独自のファイアウォールルールがありません。トラフィックはどうなりますか。",
+    "optionA": "上り拒否、下り許可",
+    "optionB": "上りも下りも拒否",
+    "optionC": "上りも下りも許可",
+    "optionD": "上り許可、下り拒否",
+    "explanation": "どのVPCファイアウォールルールにも一致しない通信には暗黙のルールが適用され、上りはすべて拒否、下りはすべて許可されます。"
+  },
+  "GCPACE-NET-002": {
+    "question": "優先度100のファイアウォールルールAと優先度1000のルールBに同じパケットが一致しました。どれが適用されますか。",
+    "optionA": "ルールB",
+    "optionB": "ルールA",
+    "optionC": "拒否する方",
+    "optionD": "先に作成された方",
+    "explanation": "VPCファイアウォールルールの優先度は0～65535で小さい数値ほど優先されるため、100は1000より優先されます。"
+  },
+  "GCPACE-NET-003": {
+    "question": "許可ルールと拒否ルールがともに優先度500で同じ通信に一致しました。どうなりますか。",
+    "optionA": "許可ルールが優先される",
+    "optionB": "新しいルールが優先される",
+    "optionC": "拒否ルールが優先される",
+    "optionD": "両ルールが順に適用される",
+    "explanation": "許可ルールと拒否ルールが同じ優先度で一致する場合、拒否ルールが優先されます。"
+  },
+  "GCPACE-NET-004": {
+    "question": "default-allow-sshなどデフォルトネットワークにあらかじめあるファイアウォールルールの優先度はどれですか。",
+    "optionA": "1000",
+    "optionB": "65535",
+    "optionC": "0",
+    "optionD": "65534",
+    "explanation": "デフォルトネットワークにあらかじめ設定されたdefault-allow-internal、-ssh、-rdp、-icmpの優先度は65534です。"
+  },
+  "GCPACE-NET-005": {
+    "question": "上りルールがクライアントからVMのTCPポート443への接続を許可しています。VMの応答には何が必要ですか。",
+    "optionA": "ステートフルなので追加設定不要",
+    "optionB": "ポート443の下りルール",
+    "optionC": "高位ポートの下りルール",
+    "optionD": "クライアント用の上りルール",
+    "explanation": "VPCファイアウォールルールはステートフルで、許可された接続への応答は許可され、どのルールでもブロックできません。"
+  },
+  "GCPACE-NET-006": {
+    "question": "VPC-AにはSSHを許可するファイアウォールルールがあり、VPC-Bとピアリングしています。このルールの対象VMはどれですか。",
+    "optionA": "両ネットワークのVM",
+    "optionB": "VPC-AのVMのみ",
+    "optionC": "VPC-BのVMのみ",
+    "optionD": "経路をエクスポートすれば両方",
+    "explanation": "VPCファイアウォールルールは1つのVPCネットワークに属し、ピアリングやVPNで接続した他のネットワークには適用されません。"
+  },
+  "GCPACE-NET-007": {
+    "question": "1つのVPCファイアウォールルールに指定できるターゲットはどれですか。",
+    "optionA": "タグとサービスアカウントを併用",
+    "optionB": "ネットワークタグのみ",
+    "optionC": "タグかサービスアカウントのどちらか一方",
+    "optionD": "サービスアカウントのみ",
+    "explanation": "1つのルールのターゲットにはネットワークタグかサービスアカウントを使えますが、併用できません。"
+  },
+  "GCPACE-NET-008": {
+    "question": "送信元未指定のVPCファイアウォールルールで上り通信を許可します。一致する送信元アドレスはどれですか。",
+    "optionA": "全IPv4およびIPv6アドレス",
+    "optionB": "同じVPCのサブネットだけ",
+    "optionC": "どの送信元にも一致しない",
+    "optionD": "全IPv4アドレスのみ",
+    "explanation": "送信元未指定の上りルールは0.0.0.0/0を使い、IPv4全体が対象でIPv6は含みません。"
+  },
+  "GCPACE-NET-009": {
+    "question": "VPCファイアウォールルールのプロトコルとポートに数値80だけを指定しました。どう解釈されますか。",
+    "optionA": "プロトコル番号80",
+    "optionB": "TCPポート80",
+    "optionC": "TCPとUDPのポート80",
+    "optionD": "任意のプロトコルのポート80",
+    "explanation": "80のように数値だけならtcp:80ではなくプロトコル番号として扱います。VPCファイアウォールルールは送信元ポートでの絞り込みもできません。"
+  },
+  "GCPACE-NET-010": {
+    "question": "Google CloudでVPCサブネットのスコープはどれですか。",
+    "optionA": "グローバル",
+    "optionB": "リージョン",
+    "optionC": "ゾーン",
+    "optionD": "マルチリージョン",
+    "explanation": "VPCネットワークとそのルート、ファイアウォールルールはグローバルで、各サブネットはリージョン単位です。"
+  },
+  "GCPACE-NET-011": {
+    "question": "自動モードのVPCネットワークを作成しました。どんなサブネットが作成されますか。",
+    "optionA": "最初はなし",
+    "optionB": "全ゾーンに1つずつ",
+    "optionC": "全リージョンに1つずつ",
+    "optionD": "デフォルトリージョンに1つ",
+    "explanation": "自動モードでは10.128.0.0/9内で各リージョンに1つずつサブネットが作成されます。カスタムモードでは作成されません。"
+  },
+  "GCPACE-NET-012": {
+    "question": "VPCネットワークモードの変更で可能なのはどれですか。",
+    "optionA": "カスタムから自動へ",
+    "optionB": "どちらの方向も可能",
+    "optionC": "どちらの方向も不可",
+    "optionD": "自動からカスタムへ",
+    "explanation": "自動モードのネットワークはカスタムモードに変換できますが、逆はできません。"
+  },
+  "GCPACE-NET-013": {
+    "question": "サブネットのプライマリIPv4範囲は10.0.0.0/28で、16アドレスあります。リソースで使えるのはいくつですか。",
+    "optionA": "12",
+    "optionB": "14",
+    "optionC": "15",
+    "optionD": "16",
+    "explanation": "各サブネットのプライマリIPv4範囲にはリソースに割り当てられないアドレスが4つあり、16から4を引いて12です。"
+  },
+  "GCPACE-NET-014": {
+    "question": "VPCネットワークAがBおよびCとピアリングしています。Aを経由してBとCはどのように接続できますか。",
+    "optionA": "A経由で完全に接続",
+    "optionB": "相互に到達できない",
+    "optionC": "サブネットルートのみ",
+    "optionD": "Aがエクスポートする範囲",
+    "explanation": "VPCネットワークピアリングは推移的ではありません。AがBおよびCとピアリングしてもBとCはA経由で互いに到達できません。"
+  },
+  "GCPACE-NET-015": {
+    "question": "VPCネットワークAが10.1.0.0/16を使っています。BにあるとAとのピアリングを妨げるサブネットはどれですか。",
+    "optionA": "10.2.0.0/16",
+    "optionB": "192.168.1.0/24",
+    "optionC": "10.1.4.0/24",
+    "optionD": "172.16.0.0/16",
+    "explanation": "ピアリングするネットワーク間でサブネット範囲が同じか、一方が他方を包含する構成にはできません。10.1.4.0/24は10.1.0.0/16に含まれます。"
+  },
+  "GCPACE-NET-016": {
+    "question": "ピアリングした2つのVPCで互いの静的ルートを使います。ピアリングに必要な設定はどれですか。",
+    "optionA": "全ルートが共有されるため不要",
+    "optionB": "両側にCloud Router",
+    "optionC": "サブネットルートのエクスポートのみ",
+    "optionD": "カスタムルートのエクスポートとインポート",
+    "explanation": "VPCネットワークピアリングではサブネットルートは常に交換されます。静的・動的ルートはエクスポートとインポートを有効にした場合だけ交換されます。"
+  },
+  "GCPACE-NET-017": {
+    "question": "共有VPCで許可されない構成はどれですか。",
+    "optionA": "1つのプロジェクトがホストとサービスを兼ねる",
+    "optionB": "ホストに多数のサービスプロジェクトがある",
+    "optionC": "フォルダ内にホストプロジェクトがある",
+    "optionD": "サービスプロジェクトが複数のサブネットを使う",
+    "explanation": "同じプロジェクトが共有VPCのホストプロジェクトとサービスプロジェクトを同時に兼ねることはできません。"
+  },
+  "GCPACE-NET-018": {
+    "question": "1つのサービスプロジェクトを共有VPCのホストプロジェクトにいくつまで関連付けられますか。",
+    "optionA": "2つ",
+    "optionB": "1つ",
+    "optionC": "最大5つ",
+    "optionD": "制限なし",
+    "explanation": "共有VPCのサービスプロジェクトを関連付けられるホストプロジェクトは1つだけです。"
+  },
+  "GCPACE-NET-019": {
+    "question": "サービスプロジェクト管理者が共有VPCの現在と将来の全サブネットを必要としています。ネットワークユーザーをどこで付与しますか。",
+    "optionA": "各サブネットに順次",
+    "optionB": "サービスプロジェクト",
+    "optionC": "ホストプロジェクト",
+    "optionD": "サービスプロジェクトのVM",
+    "explanation": "ホストプロジェクトで付与すると現在と将来の全サブネットが対象になります。サブネット単位での付与はそのサブネットだけが対象です。"
+  },
+  "GCPACE-NET-020": {
+    "question": "共有VPCチームはネットワーク管理者を持っています。VPCファイアウォールルールの管理には代わりにどのロールを使いますか。",
+    "optionA": "ネットワークユーザー",
+    "optionB": "ネットワーク閲覧者",
+    "optionC": "共有VPC管理者",
+    "optionD": "セキュリティ管理者",
+    "explanation": "ネットワーク管理者が管理するネットワークリソースからは、セキュリティ管理者が管理するファイアウォールルールとSSL証明書が除かれます。"
+  },
+  "GCPACE-NET-021": {
+    "question": "サービスプロジェクトS内のVMが共有VPCホストプロジェクトHのサブネットを使います。VM料金の請求先はどれですか。",
+    "optionA": "サービスプロジェクトS",
+    "optionB": "ホストプロジェクトH",
+    "optionC": "両プロジェクトで分担",
+    "optionD": "VM作成者のプロジェクト",
+    "explanation": "共有VPCネットワークを使うサービスプロジェクト内のVMの料金はホストではなくサービスプロジェクトに請求されます。"
+  },
+  "GCPACE-NET-022": {
+    "question": "内部IPアドレスしかないVMからCloud Storage APIを呼び出します。限定公開のGoogleアクセスはどこで有効にしますか。",
+    "optionA": "VPCネットワーク全体",
+    "optionB": "VMのサブネット",
+    "optionC": "VM自体",
+    "optionD": "プロジェクト",
+    "explanation": "限定公開のGoogleアクセスは内部IPアドレスだけのVMからGoogle APIに接続できる機能で、サブネットごとに有効にします。"
+  },
+  "GCPACE-NET-023": {
+    "question": "外部IPv4アドレスのないVMがCloud NATを使います。許可される接続はどれですか。",
+    "optionA": "外部から開始する接続のみ",
+    "optionB": "双方向からの接続開始",
+    "optionC": "外部に向けて開始する接続のみ",
+    "optionD": "Google API呼び出しのみ",
+    "explanation": "Cloud NATでは外部IPv4アドレスのないVMからインターネットへの接続を開始できますが、外部から一方的に開始される接続は許可されません。"
+  },
+  "GCPACE-NET-024": {
+    "question": "us-east1のサブネットにCloud NATが必要です。NATゲートウェイをどこに設定しますか。",
+    "optionA": "グローバルCloud Router",
+    "optionB": "us-east1のプロキシVM",
+    "optionC": "各VMのネットワークインターフェース",
+    "optionD": "us-east1のCloud Router",
+    "explanation": "Cloud NATゲートウェイはリージョン単位で、対象サブネットと同じリージョンのCloud Routerに設定します。プロキシVMは使いません。"
+  },
+  "GCPACE-OPS-001": {
+    "question": "Google Cloudの新しいプロジェクトに必ずシステムが作成するログシンクはどれですか。",
+    "optionA": "_Requiredと_Default",
+    "optionB": "_Defaultと_Audit",
+    "optionC": "_Requiredのみ",
+    "optionD": "_Adminと_Default",
+    "explanation": "すべてのプロジェクト、フォルダ、組織、請求先アカウントに_Requiredと_Defaultのログシンクがあります。"
+  },
+  "GCPACE-OPS-002": {
+    "question": "プロジェクトの管理アクティビティ監査ログをルーティングするシステムシンクはどれですか。",
+    "optionA": "_Default",
+    "optionB": "_Required",
+    "optionC": "_Audit",
+    "optionD": "_System",
+    "explanation": "_Requiredは管理アクティビティ、システムイベント、アクセスの透明性の監査ログをルーティングします。それ以外のログエントリは_Defaultが扱います。"
+  },
+  "GCPACE-OPS-003": {
+    "question": "プロジェクトにデータアクセス監査ログが書き込まれました。どのシステムシンクがルーティングしますか。",
+    "optionA": "_Required",
+    "optionB": "_DataAccess",
+    "optionC": "_Default",
+    "optionD": "_Requiredと_Defaultの両方",
+    "explanation": "_Requiredは管理アクティビティ、システムイベント、アクセスの透明性の監査ログだけを扱うため、データアクセスのエントリは_Defaultを通ります。"
+  },
+  "GCPACE-OPS-004": {
+    "question": "プロジェクトでシステムが作成したログシンクのうち無効にできるものはどれですか。",
+    "optionA": "_Requiredのみ",
+    "optionB": "どちらも無効化できる",
+    "optionC": "どちらも無効化できない",
+    "optionD": "_Defaultのみ",
+    "explanation": "_Requiredは変更も削除もできませんが、_Defaultは変更または無効化できます。"
+  },
+  "GCPACE-OPS-005": {
+    "question": "管理者が_Requiredログシンクのフィルタを変更しようとするとどうなりますか。",
+    "optionA": "許可されない",
+    "optionB": "オーナーなら許可される",
+    "optionC": "先に無効化しなければ拒否される",
+    "optionD": "ログ管理者なら許可される",
+    "explanation": "_Requiredシンクは変更も削除もできません。"
+  },
+  "GCPACE-OPS-006": {
+    "question": "_Requiredログバケットのログエントリ保持期間はどれですか。",
+    "optionA": "30日",
+    "optionB": "400日",
+    "optionC": "365日",
+    "optionD": "3,650日",
+    "explanation": "_Requiredログバケットの保持期間は400日で変更できません。"
+  },
+  "GCPACE-OPS-007": {
+    "question": "_Defaultログバケットでカスタム保持期間を設定していません。保持期間はどれですか。",
+    "optionA": "7日",
+    "optionB": "90日",
+    "optionC": "30日",
+    "optionD": "400日",
+    "explanation": "カスタム保持期間を設定しない場合、_Defaultバケットはエントリを30日間保持します。"
+  },
+  "GCPACE-OPS-008": {
+    "question": "Cloud LoggingシンクからSQL分析用にエントリを直接エクスポートします。使える宛先はどれですか。",
+    "optionA": "Cloud SQLデータベース",
+    "optionB": "Spannerデータベース",
+    "optionC": "AlloyDBクラスタ",
+    "optionD": "BigQueryデータセット",
+    "explanation": "BigQueryデータセットはシンクの宛先としてサポートされています。他のデータベースサービスはCloud Loggingの直接のエクスポート先にはなりません。"
+  },
+  "GCPACE-OPS-009": {
+    "question": "Splunkなど外部ツールにCloud Loggingのエントリを送信します。シンクの宛先はどれですか。",
+    "optionA": "Pub/Subトピック",
+    "optionB": "BigQueryデータセット",
+    "optionC": "Cloud Storageバケット",
+    "optionD": "ログバケット",
+    "explanation": "Splunkなどの外部ツールはPub/Subトピックにルーティングするシンクを通じてCloud Loggingのエントリを受け取ります。"
+  },
+  "GCPACE-OPS-010": {
+    "question": "今日BigQuery宛てのシンクを作成しました。先週書き込まれたログエントリはどうなりますか。",
+    "optionA": "シンクが遡って補完する",
+    "optionB": "シンクではルーティングされない",
+    "optionC": "24時間以内にルーティングされる",
+    "optionD": "30日未満ならルーティングされる",
+    "explanation": "ログシンクは作成後に届いたエントリだけをルーティングします。既存エントリは対象外です。"
+  },
+  "GCPACE-OPS-011": {
+    "question": "Cloud Storageにルーティングするログシンクはどの頻度で処理されますか。",
+    "optionA": "毎分",
+    "optionB": "15分ごと",
+    "optionC": "1時間ごと",
+    "optionD": "毎日",
+    "explanation": "Cloud Storage宛てのシンクは1時間ごとに処理され、新規シンクではルーティング開始に数時間かかる場合があります。"
+  },
+  "GCPACE-OPS-012": {
+    "question": "Cloud Storageバケット宛てのシンクを作成して30分後もファイルがありません。考えられる理由はどれですか。",
+    "optionA": "ストレージシンクにはPub/Subが必要",
+    "optionB": "フィルタの書き換えが必要",
+    "optionC": "バケットがBigQuery内にある必要がある",
+    "optionD": "開始に数時間かかる場合がある",
+    "explanation": "Cloud Storage宛てのシンクは1時間ごとに処理されるため、新規作成時はルーティング開始に数時間かかる場合があります。"
+  },
+  "GCPACE-OPS-013": {
+    "question": "組織にインターセプトする集約シンクを追加しました。フィルタに一致しない子プロジェクトのエントリはどうなりますか。",
+    "optionA": "プロジェクト自身のシンクがルーティングする",
+    "optionB": "インターセプトするシンクがルーティングする",
+    "optionC": "組織の_Defaultシンクがルーティングする",
+    "optionD": "削除されるまでルーティングされない",
+    "explanation": "インターセプトする集約シンクの影響はフィルタに一致するエントリだけに及びます。一致しないものは発生元プロジェクトのシンクがルーティングします。"
+  },
+  "GCPACE-OPS-014": {
+    "question": "フォルダを対象にインターセプトする集約シンクがあります。配下のプロジェクトの管理アクティビティエントリは引き続きどこに届きますか。",
+    "optionA": "集約シンクのみ",
+    "optionB": "各プロジェクトの_Requiredシンク",
+    "optionC": "各プロジェクトの_Defaultシンク",
+    "optionD": "削除されるまでどこにも届かない",
+    "explanation": "インターセプトする集約シンクはフィルタに一致するエントリが子リソースのシンクに届くのを防ぎますが、_Requiredは例外です。各エントリは管理アクティビティログを扱う発生元プロジェクトの_Requiredに引き続き届きます。"
+  },
+  "GCPACE-OPS-015": {
+    "question": "システムが作成した_Defaultログバケットは削除できますか。",
+    "optionA": "空なら削除可能",
+    "optionB": "プロジェクトオーナーなら削除可能",
+    "optionC": "削除不可",
+    "optionD": "30日後に削除可能",
+    "explanation": "システム作成の_Requiredと_Defaultのログバケットは削除できません。"
+  },
+  "GCPACE-OPS-016": {
+    "question": "ログ閲覧者ロールを持つユーザーが読めない監査ログはどれですか。",
+    "optionA": "管理アクティビティ",
+    "optionB": "システムイベント",
+    "optionC": "ポリシー拒否",
+    "optionD": "データアクセス",
+    "explanation": "ログ閲覧者は管理アクティビティ、システムイベント、ポリシー拒否の監査ログを読めます。データアクセス監査ログには非公開ログ閲覧者が必要です。"
+  },
+  "GCPACE-OPS-017": {
+    "question": "監査担当者がデータアクセス監査ログを読めるロールはどれですか。",
+    "optionA": "非公開ログ閲覧者",
+    "optionB": "ログ閲覧者",
+    "optionC": "ログ書き込み",
+    "optionD": "モニタリング閲覧者",
+    "explanation": "データアクセス監査ログの読み取りには非公開ログ閲覧者が必要です。ログ閲覧者は他の種類の監査ログを対象とします。"
+  },
+  "GCPACE-OPS-018": {
+    "question": "管理アクティビティ監査ログを無効化したり除外フィルタで除外したりできますか。",
+    "optionA": "どちらも可能",
+    "optionB": "どちらも不可",
+    "optionC": "除外フィルタのみ可能",
+    "optionD": "組織でのみ可能",
+    "explanation": "管理アクティビティ監査ログは常に書き込まれ、設定変更、除外、無効化はできません。"
+  },
+  "GCPACE-OPS-019": {
+    "question": "設定なしでデフォルトでデータアクセス監査ログを書き込むサービスはどれですか。",
+    "optionA": "Cloud Storage",
+    "optionB": "Compute Engine",
+    "optionC": "BigQuery",
+    "optionD": "Cloud SQL",
+    "explanation": "データアクセス監査ログはBigQuery以外のすべてのサービスでデフォルトでは無効です。"
+  },
+  "GCPACE-OPS-020": {
+    "question": "ユーザーがCloud Storageオブジェクトを読んだときの監査記録が必要です。まず何を行いますか。",
+    "optionA": "有効なので何も不要",
+    "optionB": "非公開ログ閲覧者を付与",
+    "optionC": "_Requiredシンクを作成",
+    "optionD": "データアクセスログを有効化",
+    "explanation": "データアクセス監査ログはBigQuery以外ではデフォルトで無効なので、Cloud Storageで有効にする必要があります。"
+  },
+  "GCPACE-OPS-021": {
+    "question": "IAMのgetIamPolicy呼び出しに対応するデータアクセス監査ログの種類はどれですか。",
+    "optionA": "ADMIN_READ",
+    "optionB": "DATA_READ",
+    "optionC": "ADMIN_WRITE",
+    "optionD": "DATA_WRITE",
+    "explanation": "IAMポリシーの読み取りは管理情報の読み取りです。DATA_READはユーザーデータの読み取り、ADMIN_WRITEは構成変更を対象とします。"
+  },
+  "GCPACE-OPS-022": {
+    "question": "オートスケーラーがマネージドインスタンスグループにVMを追加しました。これを記録する監査ログの種類はどれですか。",
+    "optionA": "管理アクティビティ",
+    "optionB": "システムイベント",
+    "optionC": "データアクセス",
+    "optionD": "アクセスの透明性",
+    "explanation": "システムイベント監査ログには、自動スケーリングでのマネージドインスタンスグループへのVM追加などGoogleのシステムによる構成変更が記録されます。"
+  },
+  "GCPACE-OPS-023": {
+    "question": "ポリシー拒否監査ログをCloud Loggingに取り込まないようにするには何を使いますか。",
+    "optionA": "ログの無効化",
+    "optionB": "_Requiredの編集",
+    "optionC": "除外フィルタ",
+    "optionD": "組織ポリシー",
+    "explanation": "ポリシー拒否監査ログは無効化できませんが、除外フィルタでCloud Loggingから除外できます。"
+  },
+  "GCPACE-OPS-024": {
+    "question": "デフォルトでポリシー拒否監査ログはどう扱われますか。",
+    "optionA": "書き込まれるが無料",
+    "optionB": "有効化するまで書き込まれない",
+    "optionC": "_Requiredだけに書き込まれる",
+    "optionD": "書き込まれて課金される",
+    "explanation": "ポリシー拒否監査ログはデフォルトで書き込まれ、保存に料金がかかります。"
+  },
+  "GCPACE-OPS-025": {
+    "question": "エージェントを入れていないCompute Engine VMでもCompute Engineが表示できる指標はどれですか。",
+    "optionA": "CPU使用率",
+    "optionB": "メモリ使用率",
+    "optionC": "使用ディスク容量",
+    "optionD": "Apacheのリクエストレート",
+    "explanation": "エージェントなしでもCPU使用率とネットワークトラフィックは表示されます。メモリとディスク容量の使用率にはOpsエージェント、Apache指標にはそのサードパーティ統合が必要です。"
+  },
+  "GCPACE-OPS-026": {
+    "question": "Compute Engine VMのメモリ使用率を取得するためにインストールが必要なものはどれですか。",
+    "optionA": "組み込みなので不要",
+    "optionB": "Opsエージェント",
+    "optionC": "OS Configエージェント",
+    "optionD": "Cloud SQL Auth Proxy",
+    "explanation": "メモリとディスク容量の使用率にはOpsエージェントが必要です。エージェントなしではCPUやネットワークトラフィックなどの指標に限られます。"
+  },
+  "GCPACE-OPS-027": {
+    "question": "Compute Engine VM上のアプリがPrometheus指標を公開しています。VM上で収集できるツールはどれですか。",
+    "optionA": "OS Configエージェント",
+    "optionB": "ログルーターのシンク",
+    "optionC": "Opsエージェント",
+    "optionD": "シリアルポートコンソール",
+    "explanation": "OpsエージェントはCompute Engine VMで動くアプリのPrometheus指標を収集できます。"
+  },
+  "GCPACE-OPS-028": {
+    "question": "Opsエージェントのサポート対象はどれですか。",
+    "optionA": "Amazon EC2インスタンス",
+    "optionB": "オンプレミスサーバー",
+    "optionC": "EC2とオンプレミス",
+    "optionD": "Compute Engine VM",
+    "explanation": "OpsエージェントはCompute Engine VMで動作します。Amazon EC2インスタンスやオンプレミスマシンはサポート対象外です。"
+  },
+  "GCPACE-IAM-001": {
+    "question": "プロジェクトで他のユーザーにロールを付与できる基本ロールはどれですか。",
+    "optionA": "オーナー",
+    "optionB": "編集者",
+    "optionC": "閲覧者",
+    "optionD": "ブラウザ",
+    "explanation": "基本ロールでプロジェクトのロールと権限の管理および請求設定ができるのはオーナーだけです。"
+  },
+  "GCPACE-IAM-002": {
+    "question": "基本ロールの編集者は閲覧者に何を追加したものですか。",
+    "optionA": "ロールと権限の管理",
+    "optionB": "状態を変更する操作",
+    "optionC": "プロジェクトの請求設定",
+    "optionD": "全データの読み取り権限",
+    "explanation": "編集者は閲覧者の権限に状態変更操作を加えます。ロールと権限の管理や請求設定にはオーナーが必要です。"
+  },
+  "GCPACE-IAM-003": {
+    "question": "IAMカスタムロールを作成できるのはどこですか。",
+    "optionA": "フォルダまたはプロジェクト",
+    "optionB": "組織またはフォルダ",
+    "optionC": "組織またはプロジェクト",
+    "optionD": "フォルダを含む任意の階層",
+    "explanation": "カスタムロールは組織またはプロジェクトで作成でき、フォルダでは作成できません。"
+  },
+  "GCPACE-IAM-004": {
+    "question": "フォルダ内の全プロジェクト用に共通のカスタムロールを1つ作成します。どこで作成できますか。",
+    "optionA": "フォルダ内",
+    "optionB": "Cloud Identityグループ内",
+    "optionC": "請求先アカウント内",
+    "optionD": "組織内",
+    "explanation": "フォルダではカスタムロールを作成できません。組織で作成したロールはその中の任意のプロジェクトで付与できます。"
+  },
+  "GCPACE-IAM-005": {
+    "question": "プロジェクトで作成したカスタムロールに含められない権限はどれですか。",
+    "optionA": "フォルダまたは組織に限定された権限",
+    "optionB": "Compute Engineの権限",
+    "optionC": "Cloud Storageの権限",
+    "optionD": "TESTING段階の権限",
+    "explanation": "プロジェクトで作成したカスタムロールにはフォルダや組織のレベルだけに適用される権限を含められません。"
+  },
+  "GCPACE-IAM-006": {
+    "question": "カスタムロールのリリースステージをDISABLEDに設定するとどうなりますか。",
+    "optionA": "ステージは表示用なので変わらない",
+    "optionB": "ロールが効力を失う",
+    "optionC": "7日後に削除される",
+    "optionD": "新規付与だけが禁止される",
+    "explanation": "カスタムロールのリリースステージは通常情報提供用ですが、DISABLEDだけはロールの効力を停止させます。"
+  },
+  "GCPACE-IAM-007": {
+    "question": "フォルダで閲覧者、その中のプロジェクトで編集者を持つユーザーのプロジェクトでのアクセス権はどれですか。",
+    "optionA": "プロジェクトの編集者のみ",
+    "optionB": "フォルダからの閲覧者のみ",
+    "optionC": "両ロールが適用される",
+    "optionD": "最後に付与された方",
+    "explanation": "リソースの実効許可ポリシーは自身の許可ポリシーと上位リソースから継承したポリシーの和集合です。"
+  },
+  "GCPACE-IAM-008": {
+    "question": "組織でストレージ管理者を付与されたユーザーがプロジェクト独自の許可ポリシーには記載されていません。そこでのアクセス権はどれですか。",
+    "optionA": "プロジェクトでは権限なし",
+    "optionB": "デフォルトで閲覧者",
+    "optionC": "有効化すればストレージ管理者",
+    "optionD": "継承によりストレージ管理者",
+    "explanation": "プロジェクトの実効許可ポリシーには上位から継承したポリシーも含まれるため、組織で付与されたロールが適用されます。"
+  },
+  "GCPACE-IAM-009": {
+    "question": "2人の管理者が許可ポリシーを読み、各自が変更を書き込みます。2人目の書き込み時にetagが一致しなくなりました。どうなりますか。",
+    "optionA": "2人目の書き込みが失敗する",
+    "optionB": "2人目の書き込みで上書きされる",
+    "optionC": "変更が統合される",
+    "optionD": "1人目の書き込みが取り消される",
+    "explanation": "許可ポリシーのetagは読み取り・変更・書き込みによる更新を保護し、値が一致しない場合は更新が失敗します。"
+  },
+  "GCPACE-IAM-010": {
+    "question": "etagの変更でスクリプトによる許可ポリシー更新が失敗しました。スクリプトは次に何をすべきですか。",
+    "optionA": "同じリクエストを再送する",
+    "optionB": "読み取り・変更・書き込みをやり直す",
+    "optionC": "ポリシーバージョンを上げる",
+    "optionD": "7分待って再送する",
+    "explanation": "etagが一致しなくなったら最新のポリシーを取得し、読み取りから変更、書き込みまでをすべてやり直します。"
+  },
+  "GCPACE-IAM-011": {
+    "question": "ロールバインディングでIAM条件を使います。必要な許可ポリシーのバージョンはどれですか。",
+    "optionA": "1",
+    "optionB": "2",
+    "optionC": "3",
+    "optionD": "4",
+    "explanation": "IAM条件付きのロールバインディングには許可ポリシーのバージョン3が必要です。"
+  },
+  "GCPACE-IAM-012": {
+    "question": "許可ポリシーにバージョン3が必要になる機能はどれですか。",
+    "optionA": "ポリシー内の拒否ルール",
+    "optionB": "100件を超えるバインディング",
+    "optionC": "サービスアカウントのメンバー",
+    "optionD": "IAM条件",
+    "explanation": "IAM条件付きのロールバインディングには許可ポリシーのバージョン3が必要です。"
+  },
+  "GCPACE-IAM-013": {
+    "question": "ユーザーを削除しましたがロールバインディングには残っています。そのメンバーはどのように表示されますか。",
+    "optionA": "接頭辞deleted:が付く",
+    "optionB": "バインディングから消える",
+    "optionC": "allUsersに置き換わる",
+    "optionD": "数値IDで表示される",
+    "explanation": "削除されたプリンシパルはdeleted:という接頭辞付きでバインディングに残ります。"
+  },
+  "GCPACE-IAM-014": {
+    "question": "ユーザーを削除し、同じメールアドレスで新しいユーザーを作成しました。以前のバインディングのうち引き継ぐものはどれですか。",
+    "optionA": "すべて引き継ぐ",
+    "optionB": "何も引き継がない",
+    "optionC": "プロジェクトレベルのみ",
+    "optionD": "作成から30日未満のもの",
+    "explanation": "同じ名前で新しいプリンシパルを作成しても、削除されたプリンシパルのバインディングは引き継ぎません。"
+  },
+  "GCPACE-IAM-015": {
+    "question": "プロジェクトオーナーのユーザーに対して拒否ポリシーが1つの権限をブロックしています。その権限を使えますか。",
+    "optionA": "はい、オーナーが優先される",
+    "optionB": "はい、プロジェクトでの付与を通じて使える",
+    "optionC": "いいえ、拒否が優先される",
+    "optionD": "いいえ、組織のオーナーでない限り使えない",
+    "explanation": "例外プリンシパルとして指定されていない限り、どのロールで権限を付与しても拒否ポリシーでブロックされたままです。"
+  },
+  "GCPACE-IAM-016": {
+    "question": "プロジェクトの全ユーザーに対して拒否ポリシーがある権限をブロックしています。それでも使えるのは誰ですか。",
+    "optionA": "組織管理者",
+    "optionB": "プロジェクトオーナー",
+    "optionC": "カスタムロールを持つユーザー",
+    "optionD": "例外として指定されたプリンシパル",
+    "explanation": "例外プリンシパルに指定されていない限り、どのロールで付与しても拒否ポリシーでブロックされた権限は使えません。"
+  },
+  "GCPACE-IAM-017": {
+    "question": "IAM拒否ポリシーはどこに関連付けられますか。",
+    "optionA": "組織、フォルダ、プロジェクト",
+    "optionB": "任意の個別リソース",
+    "optionC": "プロジェクトのみ",
+    "optionD": "組織のみ",
+    "explanation": "拒否ポリシーは組織、フォルダ、プロジェクトに関連付けられ、下位のリソースに継承されます。"
+  },
+  "GCPACE-IAM-018": {
+    "question": "フォルダにIAM拒否ポリシーを関連付けました。対象リソースはどれですか。",
+    "optionA": "そのフォルダだけ",
+    "optionB": "そのフォルダと配下のすべて",
+    "optionC": "親組織も含む",
+    "optionD": "後から作成したプロジェクトだけ",
+    "explanation": "拒否ポリシーは関連付けた組織、フォルダ、プロジェクトの下位リソースに継承されます。"
+  },
+  "GCPACE-IAM-019": {
+    "question": "プロジェクトBのVMでプロジェクトAのサービスアカウントを使います。disableCrossProjectServiceAccountUsageをどこで無効にする必要がありますか。",
+    "optionA": "プロジェクトB",
+    "optionB": "組織",
+    "optionC": "プロジェクトA",
+    "optionD": "両プロジェクト",
+    "explanation": "iam.disableCrossProjectServiceAccountUsage制約はプロジェクトレベルでのみ設定し、サービスアカウントを保有するプロジェクトで無効にする必要があります。"
+  },
+  "GCPACE-IAM-020": {
+    "question": "既存のCompute Engine VMに関連付けたIDを管理者が変更します。instances.setServiceAccountのリクエスト本文に入れる値の組み合わせはどれですか。",
+    "optionA": "数値IDとアクセススコープ",
+    "optionB": "メールアドレスとIAMバインディング",
+    "optionC": "数値IDとIAMバインディング",
+    "optionD": "メールアドレスとアクセススコープ",
+    "explanation": "既存VMでも別のサービスアカウントを使えます。リクエスト本文ではメールアドレスでアカウントを指定し、アクセススコープを列挙します。"
+  },
+  "GCPACE-IAM-021": {
+    "question": "2024年6月に作成された組織でサービスアカウントキーの作成をデフォルトでブロックするものはどれですか。",
+    "optionA": "ベースライン制約",
+    "optionB": "GoogleのIAM拒否ポリシー",
+    "optionC": "オーナーロールの不足",
+    "optionD": "キーの割り当てがゼロ",
+    "explanation": "2024年5月3日以降に作成された組織では、組織ポリシーのベースライン制約がサービスアカウントキーの作成とアップロードをデフォルトでブロックします。"
+  },
+  "GCPACE-IAM-022": {
+    "question": "Compute Engineのデフォルトサービスアカウントのメールアドレスはどれですか。",
+    "optionA": "PROJECT_ID-compute@developer.gserviceaccount.com",
+    "optionB": "PROJECT_NUMBER-compute@developer.gserviceaccount.com",
+    "optionC": "compute@PROJECT_ID.iam.gserviceaccount.com",
+    "optionD": "PROJECT_NUMBER@cloudservices.gserviceaccount.com",
+    "explanation": "Compute EngineのデフォルトサービスアカウントはPROJECT_NUMBER-compute@developer.gserviceaccount.comです。"
+  },
+  "GCPACE-IAM-023": {
+    "question": "メールアドレスがPROJECT_ID@appspot.gserviceaccount.comのサービスアカウントはどれですか。",
+    "optionA": "Compute Engineのデフォルト",
+    "optionB": "Cloud Buildサービスエージェント",
+    "optionC": "App Engineのデフォルト",
+    "optionD": "ユーザー管理アカウント",
+    "explanation": "App EngineのデフォルトサービスアカウントはPROJECT_ID@appspot.gserviceaccount.comです。"
+  },
+  "GCPACE-IAM-024": {
+    "question": "プロジェクトacme-prodにbackupというユーザー管理サービスアカウントを作成しました。メールアドレスはどれですか。",
+    "optionA": "backup@acme-prod.gserviceaccount.com",
+    "optionB": "acme-prod@backup.iam.gserviceaccount.com",
+    "optionC": "backup-compute@developer.gserviceaccount.com",
+    "optionD": "backup@acme-prod.iam.gserviceaccount.com",
+    "explanation": "ユーザー管理サービスアカウントのメールアドレスはNAME@PROJECT_ID.iam.gserviceaccount.comです。"
+  },
+  "GCPACE-IAM-025": {
+    "question": "デフォルトサービスアカウントへの編集者の自動付与についてGoogleが推奨しているのはどれですか。",
+    "optionA": "自動付与を無効にする",
+    "optionB": "APIが動作するよう維持する",
+    "optionC": "付与先を組織に移す",
+    "optionD": "編集者は読み取り専用なのでそのままにする",
+    "explanation": "Compute EngineとApp Engineのデフォルトサービスアカウントには編集者が自動付与される場合があり、Googleはその自動付与の無効化を推奨しています。"
+  },
+  "GCPACE-IAM-026": {
+    "question": "編集者ロールが自動付与されることのあるサービスアカウントはどれですか。",
+    "optionA": "全ユーザー管理サービスアカウント",
+    "optionB": "Compute EngineとApp Engineのデフォルトアカウント",
+    "optionC": "すべてのGoogleサービスエージェント",
+    "optionD": "Cloud RunとGKEノードのアカウント",
+    "explanation": "Compute EngineとApp Engineのデフォルトサービスアカウントには編集者が自動付与される場合があります。"
+  },
+  "GCPACE-IAM-027": {
+    "question": "開発者がサービスアカウントとして動作するVMを作成します。そのアカウントに対して必要なロールはどれですか。",
+    "optionA": "サービスアカウントトークン作成者",
+    "optionB": "サービスアカウント管理者",
+    "optionC": "サービスアカウントユーザー",
+    "optionD": "サービスアカウントキー管理者",
+    "explanation": "サービスアカウントユーザーロールがあれば、VMなどのリソースにサービスアカウントを関連付けられます。"
+  },
+  "GCPACE-IAM-028": {
+    "question": "監査担当者がdeployerサービスアカウントに対してgetIamPolicyを呼び出します。結果から分かる情報はどれですか。",
+    "optionA": "deployerにロールを付与するプロジェクト",
+    "optionB": "deployerが使用できるサービスアカウント",
+    "optionC": "deployerが読み取れるバケット",
+    "optionD": "deployerに対するロールを付与されたプリンシパル",
+    "explanation": "返されるポリシーはサービスアカウント自体に対する付与を示します。他のリソースでdeployerに付与された権限を調べるにはそのリソースのポリシーを取得します。"
+  },
+  "GCPACE-IAM-029": {
+    "question": "Googleのサービスアカウントの指針では、サービスエージェントに付与したロールを管理者が取り消すべきでないとされています。例外はどれですか。",
+    "optionA": "ロールの推奨事項で取り消しが提案された",
+    "optionB": "プロジェクトオーナーが承認した",
+    "optionC": "プロジェクトが新しいフォルダに移った",
+    "optionD": "請求の予算アラートが発生した",
+    "explanation": "一部のGoogle Cloudサービスが動作しなくなるおそれがあるため、Googleのサービスアカウントの種類の解説では、ロールの推奨事項で提案された場合を除きサービスエージェントのロールを取り消さないよう警告しています。"
+  },
+  "GCPACE-IAM-030": {
+    "question": "サービスエージェントの作成と管理を行うのは誰ですか。",
+    "optionA": "プロジェクトオーナー",
+    "optionB": "Google",
+    "optionC": "組織管理者",
+    "optionD": "サービスアカウント管理者",
+    "explanation": "サービスエージェントはGoogleが作成・管理し、プロジェクトのサービスアカウント一覧には表示されません。"
+  },
+  "GCPACE-IAM-031": {
+    "question": "サービスアカウントAがBに委任し、BがCの権限を借用します。IAM Credentialsの委任チェーンでBがCに対して持つべきロールはどれですか。",
+    "optionA": "サービスアカウントユーザー",
+    "optionB": "サービスアカウント管理者",
+    "optionC": "サービスアカウントトークン作成者",
+    "optionD": "サービスアカウントキー管理者",
+    "explanation": "各委任先にはチェーン内の次のアカウントに対するサービスアカウントトークン作成者が必要です。最後の委任先であるBはCに対してこのロールを持つ必要があります。"
+  },
+  "GCPACE-IAM-032": {
+    "question": "サービスアカウントのOAuthアクセストークンのデフォルトの最長有効期間はどれですか。",
+    "optionA": "12時間",
+    "optionB": "24時間",
+    "optionC": "15分",
+    "optionD": "1時間",
+    "explanation": "サービスアカウントのOAuthアクセストークンはデフォルトで最長1時間有効です。"
+  },
+  "GCPACE-IAM-033": {
+    "question": "バッチジョブで特定のサービスアカウントに有効期間8時間のアクセストークンが必要です。どうすれば実現できますか。",
+    "optionA": "組織ポリシーの制約にそのアカウントを記載する",
+    "optionB": "組織でトークン作成者を付与する",
+    "optionC": "ユーザー管理キーを作成する",
+    "optionD": "そのアカウントに対するサービスアカウントユーザーを付与する",
+    "explanation": "アクセストークンを最長12時間にできるのは組織ポリシー制約iam.allowServiceAccountCredentialLifetimeExtensionに記載されたサービスアカウントだけです。トークン作成者やサービスアカウントユーザーはアクセスを許可しますが、有効期間は延長しません。"
+  },
+  "GCPACE-IAM-034": {
+    "question": "Workload Identity Federation for GKEを使わない場合、同じノード上の全Podが共有するIDはどれですか。",
+    "optionA": "クラスタのKubernetes管理者アカウント",
+    "optionB": "ノードのサービスアカウント",
+    "optionC": "プロジェクトのApp Engineアカウント",
+    "optionD": "各Pod固有のアカウント",
+    "explanation": "Workload Identity Federation for GKEを使わない場合、ノード上の全PodがノードのCompute Engineサービスアカウントを共有します。"
+  },
+  "GCPACE-IAM-035": {
+    "question": "Workload Identity Federation for GKEでは何に固有のIDが与えられますか。",
+    "optionA": "各ノードプールのVM",
+    "optionB": "各クラスタのノード",
+    "optionC": "各Kubernetes ServiceAccount",
+    "optionD": "各Kubernetes名前空間",
+    "explanation": "Workload Identity Federation for GKEでは各Kubernetes ServiceAccountに固有のIDが付与されます。"
+  },
+  "GCPACE-IAM-036": {
+    "question": "プロジェクトacme-prodがWorkload Identity Federation for GKEを使用しています。ワークロードIDプールはどれですか。",
+    "optionA": "acme-prod.iam.gserviceaccount.com",
+    "optionB": "acme-prod.svc.cluster.local",
+    "optionC": "acme-prod.id.goog",
+    "optionD": "acme-prod.svc.id.goog",
+    "explanation": "Workload Identity Federation for GKEはプロジェクトごとにPROJECT_ID.svc.id.googという固定のワークロードIDプールを1つ使います。"
+  },
+  "GCPACE-IAM-037": {
+    "question": "Workload Identity Federation for GKEが1プロジェクトで使うワークロードIDプールはいくつですか。",
+    "optionA": "固定の1つ",
+    "optionB": "クラスタごとに1つ",
+    "optionC": "名前空間ごとに1つ",
+    "optionD": "ノードプールごとに1つ",
+    "explanation": "Workload Identity Federation for GKEはプロジェクトごとに固定のワークロードIDプールを1つ使います。"
+  },
+  "GCPACE-IAM-038": {
+    "question": "Workload Identity Federation for GKEでPodからの認証情報リクエストに応答するものはどれですか。",
+    "optionA": "Kubernetes APIサーバー",
+    "optionB": "GKEメタデータサーバー",
+    "optionC": "Compute Engineメタデータサーバー",
+    "optionD": "IAM Credentials APIが直接応答",
+    "explanation": "Workload Identity Federation for GKEでは各ノードのGKEメタデータサーバーがワークロードの認証情報リクエストに応答します。"
+  },
+  "GCPACE-IAM-039": {
+    "question": "Workload Identity Federation for GKEで許可ポリシーが直接ロールを付与できるプリンシパルはどれですか。",
+    "optionA": "リンクされたGoogleアカウントのみ",
+    "optionB": "ノードのアカウントのみ",
+    "optionC": "Kubernetes ServiceAccount",
+    "optionD": "クラスタのプロジェクトのみ",
+    "explanation": "IAM許可ポリシーではGoogleサービスアカウントを介さず、Kubernetes ServiceAccountを直接プリンシパルとして指定できます。"
+  },
+  "GCPACE-IAM-040": {
+    "question": "IAM許可ポリシーでKubernetes ServiceAccountを直接指定する形式はどれですか。",
+    "optionA": "serviceAccount: メールアドレス",
+    "optionB": "user: メールアドレス",
+    "optionC": "group: メールアドレス",
+    "optionD": "principal:// 識別子",
+    "explanation": "IAM許可ポリシーはprincipal://形式の識別子でKubernetes ServiceAccountを直接指定できます。"
+  }
+}

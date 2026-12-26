@@ -1,0 +1,51 @@
+{
+  "landingPath": "/jp/associate-google-workspace-administrator",
+  "name": "Associate Google Workspace Administrator 日本語模擬試験",
+  "shortName": "Google Workspace 管理者",
+  "examLabel": "Associate Google Workspace Administrator 試験",
+  "fullName": "Google Cloud 認定 Associate Google Workspace Administrator",
+  "trainingSets": {
+    "1": {
+      "name": "アカウント、ドメイン、ディレクトリ",
+      "weightLabel": "50問中10問"
+    },
+    "2": {
+      "name": "Workspaceのコアサービス",
+      "weightLabel": "50問中11問"
+    },
+    "3": {
+      "name": "データガバナンスとコンプライアンス",
+      "weightLabel": "50問中7問"
+    },
+    "4": {
+      "name": "セキュリティとアクセス制御",
+      "weightLabel": "50問中10問"
+    },
+    "5": {
+      "name": "デバイスとトラブルシューティング",
+      "weightLabel": "50問中12問"
+    }
+  },
+  "categoryLabels": {
+    "gcworkspaceUsr": "アカウントとドメイン",
+    "gcworkspaceApp": "コアサービス",
+    "gcworkspaceGov": "ガバナンスとコンプライアンス",
+    "gcworkspaceSec": "セキュリティとアクセス",
+    "gcworkspaceEnd": "Chromeとモバイルデバイス",
+    "gcworkspaceMon": "モニタリングとサポート"
+  },
+  "copy": {
+    "guestPrompt": "してGoogle Workspace 管理者の練習の進み具合を保存し、前回の続きから再開しましょう。",
+    "trainingHeading": "分野別練習",
+    "trainingSub": "練習する分野を選びましょう。各問題で影響を受けるユーザーと、アクセスを制御する設定を特定してください。",
+    "testsHeading": "全分野から出題する模擬試験4回分（各50問）",
+    "heroSubs": [
+      "練習は5セット、模擬試験は4回分です。「アカウント、ドメイン、ディレクトリ」から始めましょう。",
+      "1つの分野を練習したら、全分野から出題する模擬試験に挑戦しましょう。",
+      "間違えた問題の解説を確認しましょう。",
+      "残りのセットを終えて、結果を振り返りましょう。",
+      "すべて完了しました。気になる分野を復習したり、模擬試験に再挑戦したりできます。"
+    ],
+    "sourceLine": "Google Cloudの試験ガイドとGoogle Workspaceのドキュメントに基づくTigertest独自の練習問題です。"
+  }
+}

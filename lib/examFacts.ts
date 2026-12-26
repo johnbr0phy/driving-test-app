@@ -635,6 +635,7 @@ export const EXAM_FACTS: Record<string, ExamFacts> = {
     answer:
       "The Fundamentals of Surveying exam has 110 questions. You have 5 hours and 20 minutes to answer them during a six-hour appointment. The official result is pass or fail.",
     rows: [
+      { label: "From July 2027", value: "Use the 2026 ALTA/NSPS minimum standard detail requirements when studying land title surveys." },
       { label: "Questions", value: "110" },
       { label: "Answering time", value: "5 hours and 20 minutes" },
       { label: "Appointment", value: "6 hours including a break and introductory steps" },
@@ -1804,8 +1805,9 @@ export const EXAM_FACTS: Record<string, ExamFacts> = {
   },
   imacma1: {
     answer:
-      "CMA Part 1 (Financial Planning, Performance, and Analytics) is the first of the two exams for IMA's Certified Management Accountant credential. Each part has 100 multiple-choice questions in the first three hours of a four-hour sitting, then a constructed-response section worth 25% of the score. IMA scores each part from 0 to 500, and 360 passes.",
+      "CMA Part 1 (Financial Planning, Performance, and Analytics) is the first of the two exams for IMA's Certified Management Accountant credential. Each part has 100 multiple-choice questions in the first three hours of a four-hour sitting, then a second section worth 25% of the score. IMA scores each part from 0 to 500, and 360 passes.",
     rows: [
+      { label: "Second section", value: "From September 2026, most English exams use case-based questions. Mainland China, Hong Kong, Taiwan and Japan retain essays. This practice covers multiple choice only." },
       { label: "Multiple choice", value: "100 questions, 3 hours" },
       { label: "Whole part", value: "4 hours" },
       { label: "Pass mark", value: "360 on a 0 to 500 scale" },
@@ -2299,6 +2301,7 @@ export const EXAM_FACTS: Record<string, ExamFacts> = {
     answer:
       "ACCA Management Accounting (MA) is a two-hour computer-based exam at the Applied Knowledge level of the ACCA Qualification, and the same paper is called FMA in Foundations in Accountancy. Section A has 35 objective test questions worth two marks each, Section B has three multi-task questions worth ten marks each, and the pass mark is 50%.",
     rows: [
+      { label: "ACCA transition", value: "The new on-demand K2 Management Accounting exam starts in July 2027. Check your transition credit before booking. These questions follow the earlier syllabus." },
       { label: "Section A", value: "35 objective test questions, 2 marks each" },
       { label: "Section B", value: "3 multi-task questions, 10 marks each" },
       { label: "Time", value: "2 hours" },
@@ -2479,10 +2482,11 @@ export const EXAM_FACTS: Record<string, ExamFacts> = {
     answer:
       "The CPP (Certified Payroll Professional) is PayrollOrg's advanced payroll certification. The exam has 190 multiple-choice questions, 165 scored and 25 unscored pre-test items, each with four options, and you have 4 hours. Exams from September 5, 2026 to September 3, 2027 test federal law in effect January 1, 2026. PayrollOrg reports a scaled score, with 300 needed to pass, and publishes no percentage.",
     rows: [
+      { label: "September 4, 2027 to September 1, 2028", value: "Use federal law as of January 1, 2027. These practice questions use 2026 figures." },
       { label: "Questions", value: "190 multiple choice (165 scored, 25 pre-test)" },
       { label: "Time", value: "4 hours" },
       { label: "Passing score", value: "Scaled score of 300" },
-      { label: "Law tested", value: "Federal law in effect January 1, 2026" },
+      { label: "September 5, 2026 to September 3, 2027", value: "Federal law as of January 1, 2026" },
       { label: "Eligibility", value: "18 months to 3 years of payroll practice, by path" },
     ],
     basedOn: "PayrollOrg's CPP page, the CPP Exam Content Outline and KSAs effective September 5, 2026, and the 2026-2027 CPP Candidate Handbook, checked December 2026",
@@ -2726,6 +2730,7 @@ export const EXAM_FACTS: Record<string, ExamFacts> = {
     answer:
       "The Series 3 is the National Commodity Futures Examination (NCFE), an NFA proficiency exam administered by FINRA. It has 120 scored true/false and multiple-choice questions, plus 5 unscored experimental questions, in 2 hours 30 minutes. A candidate must score 70% on both parts, market knowledge and regulations, to pass.",
     rows: [
+      { label: "Retakes", value: "NFA shortens the waiting periods on January 19, 2027. Check Notice I-26-21 before scheduling another attempt." },
       { label: "Questions", value: "120 scored, plus 5 experimental" },
       { label: "Time", value: "2 hours 30 minutes" },
       { label: "Pass mark", value: "70% on each of two parts" },
@@ -2988,6 +2993,7 @@ export const EXAM_FACTS: Record<string, ExamFacts> = {
     answer:
       "The RIBO Level 1 Entry-Level Broker Exam is the first step to a general insurance broker licence in Ontario. The Registered Insurance Brokers of Ontario states that it runs three hours and has 100 multiple-choice questions: general insurance and industry knowledge 25, personal lines automobile 25, personal lines habitational 25, commercial lines 20 and travel health 5. A passing grade requires at least 75%.",
     rows: [
+      { label: "From January 1, 2027", value: "All RIBO exams are in person. Choose a test centre when booking." },
       { label: "Questions", value: "100 multiple choice; RIBO adds that 15 piloted questions do not count" },
       { label: "Time", value: "3 hours" },
       { label: "Pass mark", value: "At least 75%" },
@@ -3699,6 +3705,7 @@ export const EXAM_FACTS: Record<string, ExamFacts> = {
     answer:
       "The Water Treatment Operator Class I exam is the entry-level certification exam for drinking water treatment plant operators. Most US states certify operators themselves, and many use the standardized exam from Water Professionals International (WPI, formerly the Association of Boards of Certification, ABC). WPI's 2025 Need-to-Know Criteria give it 100 scored questions plus up to 10 unscored pre-test questions: Treatment Process 31, Equipment Operation and Maintenance 26, Laboratory Analysis 16, Source Water Characteristics 15, and Security, Safety, and Administrative Procedures 12. About 10% are calculations, printed in US and metric units, and WPI's formula/conversion table is provided. The pass mark, time limit and class names are set by each state; North Carolina, for example, requires 70 percent.",
     rows: [
+      { label: "Missouri only", value: "Missouri switches to standardized WPI drinking water exams on January 1, 2027. Practice calculations with the new formula sheet for your operator class." },
       { label: "Questions", value: "100 scored + up to 10 unscored pre-test (WPI standardized exam)" },
       { label: "Weights", value: "Treatment 31, Equipment 26, Lab 16, Source water 15, Safety and admin 12" },
       { label: "Calculations", value: "About 10%, with WPI's formula/conversion table provided" },
@@ -4498,6 +4505,7 @@ export const EXAM_FACTS: Record<string, ExamFacts> = {
     answer:
       "The EC-Council Certified Ethical Hacker exam (CEH v13, exam 312-50) has 125 multiple-choice questions in 4 hours and is not open book. EC-Council sets a cut score for each exam form between 60% and 85%, depending on how hard that form's questions are. The CEH Exam Blueprint v5.0 weights nine domains: Information Security and Ethical Hacking Overview 6%, Reconnaissance Techniques 17%, System Hacking Phases and Attack Techniques 15%, Network and Perimeter Hacking 24%, Web Application Hacking 14%, Wireless Network Hacking 5%, Mobile Platform, IoT and OT Hacking 10%, Cloud Computing 5% and Cryptography 5%. The credential is valid for three years and is renewed with 120 continuing education credits.",
     rows: [
+      { label: "Exam version", value: "Blueprint v6 exams start February 1, 2027. Complete the v5 exam by November 1, 2027. These practice questions follow v5." },
       { label: "Questions", value: "125 multiple choice" },
       { label: "Time", value: "4 hours" },
       { label: "Passing score", value: "60% to 85%, set for each exam form" },
@@ -5078,6 +5086,7 @@ export const EXAM_FACTS: Record<string, ExamFacts> = {
     answer:
       "The digital SAT has 98 questions in 2 hours 14 minutes: Reading and Writing (54 questions, two 32-minute modules) and Math (44 questions, two 35-minute modules). It is adaptive by module and scored 400 to 1600, with each section scored 200 to 800. There is no pass mark; colleges set their own expectations.",
     rows: [
+      { label: "From spring 2027", value: "The Science Practices and Foundations score draws on existing SAT questions. It does not count toward your total or go to colleges with your scores." },
       { label: "Questions", value: "98 (54 Reading and Writing, 44 Math)" },
       { label: "Time", value: "2 hours 14 minutes, plus a 10-minute break" },
       { label: "Score", value: "400 to 1600 (200 to 800 per section)" },
@@ -5367,6 +5376,7 @@ export const EXAM_FACTS: Record<string, ExamFacts> = {
     answer:
       "Certified Food Protection Manager exams (ServSafe Manager, NRFSP, Prometric and other ANAB-accredited exams) test the FDA Food Code. The ServSafe Manager exam has 90 questions, 80 scored, with 2 hours and a 75% pass line; the others are similar. The exam is proctored and accepted by health departments nationwide.",
     rows: [
+      { label: "ServSafe Manager", value: "For the ninth edition, study how managers build a food safety culture and put food safety management systems into daily practice." },
       { label: "Questions", value: "About 90 (ServSafe: 80 scored)" },
       { label: "Time", value: "About 2 hours" },
       { label: "Passing score", value: "75% (ServSafe Manager)" },
@@ -6594,6 +6604,7 @@ export const EXAM_FACTS: Record<string, ExamFacts> = {
     answer:
       "GCSE Combined Science is a double award worth two GCSEs, taken by most students in England at the end of Year 11 and graded 9-9 down to 1-1. Students sit six written papers, two each for biology, chemistry and physics; on the most widely taken specification each paper lasts 1 hour 15 minutes, is worth 70 marks and counts for a sixth of the grade. There are Foundation (grades 1-1 to 5-5) and Higher (up to 9-9) tiers, calculators are allowed, and for the 2025 to 2027 exams every candidate is given a physics equation sheet.",
     rows: [
+      { label: "AQA exams from 2027", value: "When a multi-step calculation says “show your working”, write down the steps. A correct answer alone earns only one mark." },
       { label: "Who takes it", value: "Most Year 11 students in England, in May and June" },
       { label: "Papers", value: "Six: two biology, two chemistry, two physics" },
       { label: "Time", value: "1 hour 15 minutes a paper on the largest specification" },
@@ -6768,6 +6779,7 @@ export const EXAM_FACTS: Record<string, ExamFacts> = {
     answer:
       "The Life in the UK test is a 45-minute computer test of 24 multiple-choice questions about British values, history, culture, government and law. Most people applying for settlement (indefinite leave to remain) or British citizenship must pass it, and the pass mark is 18 correct answers, 75 percent. Every question comes from the official Home Office handbook, Life in the United Kingdom: A Guide for New Residents, and the test is taken only at approved test centres in the UK.",
     rows: [
+      { label: "Booking ID", value: "With an eVisa, get a share code from your UKVI account. If you cannot access your eVisa or do not have one, you can book with a valid passport." },
       { label: "Questions", value: "24 multiple choice" },
       { label: "Time", value: "45 minutes" },
       { label: "Pass mark", value: "18 of 24 (75%)" },
@@ -6999,6 +7011,7 @@ export const EXAM_FACTS: Record<string, ExamFacts> = {
   ukcabseru: {
     answer: "Transport for London's taxi driver SERU assessment covers safety, equality and regulatory understanding for black-cab drivers. Drivers answer 36 questions in approximately an hour and can refer to the Taxi Driver Handbook. The pass mark is 60%. London private hire drivers have a separate SERU assessment.",
     rows: [
+      { label: "From 4 January 2027", value: "Taxi drivers must check that TfL signs with safety and complaints information are displayed in the designated position." },
       { label: "Questions", value: "36" },
       { label: "Time", value: "Approximately 1 hour" },
       { label: "Pass mark", value: "60%" },
@@ -7394,6 +7407,7 @@ export const EXAM_FACTS: Record<string, ExamFacts> = {
     answer:
       "SERU (Safety, Equality and Regulatory Understanding) is the computer-based assessment that people applying for or holding a London private hire (PHV) driver's licence take at a TfL assessment centre. It tests the PHV Driver's Handbook: licensing rules, carrying out bookings, staying safe, driver behaviour, driving and parking in London, equality and disability, safeguarding and ridesharing. Passing it also shows the English reading and writing a London PHV licence needs. TfL does not publish the question count; driver guides report about 36 to 37 multiple-choice and sentence-completion questions with a 60 percent pass mark.",
     rows: [
+      { label: "From 4 January 2027", value: "Unless your private hire vehicle is exempt, check that it displays the required TfL signs with safety information and instructions for making a complaint." },
       { label: "Questions", value: "About 36 to 37 (reported)" },
       { label: "Format", value: "Multiple choice and sentence completion" },
       { label: "Time", value: "45 to 60 minutes (reported)" },
@@ -9050,6 +9064,7 @@ export const EXAM_FACTS: Record<string, ExamFacts> = {
     answer:
       "The Finnish category B theory test (teoriakoe) is taken on a tablet at an Ajovarma service point, run for Traficom by A-Katsastus. It has three parts in 30 minutes: 15 multiple choice questions, 50 picture questions about traffic situations and 5 risk recognition questions, and you must reach the minimum in each part (11, 43 and 4). The test is offered in Finnish, Swedish and English, with an oral test of 60 minutes in some cases. You can take it one month before reaching the licence age, normally 18. A passed theory test is valid for one year, and you take it before the driving test.",
     rows: [
+      { label: "From 1 January 2027", value: "If you were ordered to take an oral test before 29 May 2026, you may now take the standard theory test. Old exemptions from interpreter qualification rules expire on 31 December 2026." },
       { label: "Run by", value: "Traficom, at Ajovarma (A-Katsastus) service points" },
       { label: "Format", value: "15 multiple choice, 50 traffic picture questions, 5 risk recognition" },
       { label: "Pass marks", value: "11 of 15, 43 of 50 and 4 of 5, each part separately" },
@@ -9066,6 +9081,7 @@ export const EXAM_FACTS: Record<string, ExamFacts> = {
     answer:
       "The Finnish motorcycle theory test (teoriakoe) for categories A1, A2 and A is taken on a tablet at an Ajovarma service point, run for Traficom by A-Katsastus. It has three parts in 30 minutes: 20 multiple choice questions, 50 picture questions about traffic situations and 5 risk recognition questions, and you must reach the minimum in each part (14, 43 and 4). The test is offered in Finnish, Swedish and English, with an oral test of 60 minutes in some cases. A passed theory test is valid for one year; a handling test and a driving test follow. A1 is open from 16, A2 from 18 and A from 24, or 20 after two years on A2.",
     rows: [
+      { label: "From 1 January 2027", value: "If you were ordered to take an oral test before 29 May 2026, you may now take the standard theory test. Old exemptions from interpreter qualification rules expire on 31 December 2026." },
       { label: "Run by", value: "Traficom, at Ajovarma (A-Katsastus) service points" },
       { label: "Format", value: "20 multiple choice, 50 traffic picture questions, 5 risk recognition" },
       { label: "Pass marks", value: "14 of 20, 43 of 50 and 4 of 5, each part separately" },
@@ -9083,6 +9099,7 @@ export const EXAM_FACTS: Record<string, ExamFacts> = {
     answer:
       "The Finnish theory test for truck and bus categories C, CE, D and DE (teoriakoe) is taken on a tablet at an Ajovarma service point, run for Traficom by A-Katsastus. It has three parts in 30 minutes: 20 multiple choice questions, 30 picture questions about traffic situations and 5 risk recognition questions, and you must reach the minimum in each part (14, 26 and 4). Traficom's rules name Finnish, Swedish and English as the test languages; check the language for your category when you book. You need a valid category B licence, and you can take the test one month before the minimum age (21 for C and CE, or 18 with a basic professional qualification; 24 for D and DE). A passed theory test is valid for one year. Drivers in commercial transport also need professional competence (code 95).",
     rows: [
+      { label: "From 1 January 2027", value: "If you were ordered to take an oral test before 29 May 2026, you may now take the standard theory test. Old exemptions from interpreter qualification rules expire on 31 December 2026." },
       { label: "Run by", value: "Traficom, at Ajovarma (A-Katsastus) service points" },
       { label: "Format", value: "20 multiple choice, 30 traffic picture questions, 5 risk recognition" },
       { label: "Pass marks", value: "14 of 20, 26 of 30 and 4 of 5, each part separately" },
@@ -11548,6 +11565,7 @@ export const EXAM_FACTS: Record<string, ExamFacts> = {
     answer:
       "Financial Accounting (FA) is one of ACCA's three Applied Knowledge exams, also sat as FFA in the Foundations in Accountancy. It is a two-hour computer-based exam, available on demand, with all questions compulsory: Section A has 35 objective test questions worth two marks each and Section B has two 15-mark multi-task questions, one on consolidation and one on preparing accounts. The pass mark is 50%. ACCA lists no syllabus change for September 2026 to August 2027, so the IFRS 18 statement formats introduced in September 2025 still apply.",
     rows: [
+      { label: "ACCA transition", value: "The new on-demand K1 Financial Accounting exam starts in July 2027. Check your transition credit before booking. These questions follow the earlier syllabus." },
       { label: "Time", value: "2 hours" },
       { label: "Section A", value: "35 objective test questions, 2 marks each" },
       { label: "Section B", value: "2 multi-task questions, 15 marks each" },
@@ -11638,14 +11656,15 @@ export const EXAM_FACTS: Record<string, ExamFacts> = {
   },
   fpc: {
     answer:
-      "The FPC (Fundamental Payroll Certification) is PayrollOrg's entry-level payroll certification. The exam has 150 multiple-choice questions (125 scored, 25 unscored pre-test) with four choices each, taken in 3 hours at a Pearson VUE center or online through OnVUE in North America. There are no eligibility requirements. PayrollOrg sets each form's passing raw score with the Bookmark method and reports it as a scaled 300; no percentage is published. Exams from September 2026 to September 2027 test federal law in effect January 1, 2026.",
+      "The FPC (Fundamental Payroll Certification) is PayrollOrg's entry-level payroll certification. The exam has 150 multiple-choice questions (125 scored, 25 unscored pre-test) with four choices each, taken in 3 hours at a Pearson VUE center or online through OnVUE in North America. There are no eligibility requirements. PayrollOrg sets each form's passing raw score with the Bookmark method and reports it as a scaled 300; no percentage is published. Exams from September 5, 2026 through September 3, 2027 test federal law in effect January 1, 2026.",
     rows: [
+      { label: "September 4, 2027 to September 1, 2028", value: "Use federal law as of January 1, 2027. These practice questions use 2026 figures." },
       { label: "Run by", value: "PayrollOrg (formerly the American Payroll Association), delivered by Pearson VUE" },
       { label: "Questions", value: "150 multiple choice: 125 scored, 25 unscored pre-test" },
       { label: "Time", value: "3 hours" },
       { label: "Pass mark", value: "Scaled score of 300; raw cut set per form by the Bookmark method" },
       { label: "Content", value: "Core concepts 29%, paycheck calculation 24%, systems 13%, compliance 12%, audits 8%, accounting 8%, administration 6%" },
-      { label: "Law tested", value: "Federal law in effect January 1, 2026, for exams September 2026 to September 2027" },
+      { label: "September 5, 2026 to September 3, 2027", value: "Federal law as of January 1, 2026" },
       { label: "Valid for", value: "Three full calendar years; recertify with 60 RCHs or by retaking the exam" },
     ],
     basedOn: "PayrollOrg's FPC exam outline and KSAs effective September 5, 2026 and the 2026-2027 FPC Candidate Handbook, checked November 2026",

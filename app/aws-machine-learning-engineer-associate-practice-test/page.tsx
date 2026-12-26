@@ -82,7 +82,7 @@ const jsonLd = {
           name: "Is the exam MLA-C01 or MLA-C02?",
           acceptedAnswer: {
             "@type": "Answer",
-            text: "AWS replaced MLA-C01 with MLA-C02. The last day to take MLA-C01 in English was September 28, 2026, and MLA-C02 began in English on September 29, 2026 as a beta. MLA-C01 stays available in Japanese, Korean and Simplified Chinese until MLA-C02 is generally available. This practice test follows the MLA-C02 exam guide.",
+            text: "AWS replaced MLA-C01 with MLA-C02. The last day to take MLA-C01 in English was September 28, 2026, and MLA-C02 began in English on September 29, 2026 as a beta. AWS lists January 13, 2027 as the last day for MLA-C01 in the remaining languages. This practice test follows the MLA-C02 exam guide.",
           },
         },
         {
@@ -279,7 +279,7 @@ export default function AwsmlaLandingPage() {
           <div>
             <h3 className="font-semibold text-lg text-gray-900 dark:text-gray-50 mb-2">Is the exam MLA-C01 or MLA-C02?</h3>
             <p className="text-gray-600 dark:text-gray-300">
-              AWS replaced MLA-C01 with MLA-C02. The last day to take MLA-C01 in English was September 28, 2026, and MLA-C02 began in English on September 29, 2026 as a beta. MLA-C01 stays available in Japanese, Korean and Simplified Chinese until MLA-C02 is generally available. This practice test follows the MLA-C02 exam guide.
+              AWS replaced MLA-C01 with MLA-C02. The last day to take MLA-C01 in English was September 28, 2026, and MLA-C02 began in English on September 29, 2026 as a beta. AWS lists January 13, 2027 as the last day for MLA-C01 in the remaining languages. This practice test follows the MLA-C02 exam guide.
             </p>
           </div>
           <div>

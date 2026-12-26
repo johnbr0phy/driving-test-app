@@ -555,7 +555,7 @@
     "outcome": "verified unchanged",
     "checkedFiles": {
       "data/aws-cloudops-engineer-questions.json": "ae4838ed40dfe7961bcb47d0a02d77b2bcc3e1c2504166fd61a38208081f6daf",
-      "app/aws-cloudops-engineer-associate-practice-test/page.tsx": "89f6385a5948374fb6cebbf013ad1904e062ef0ac74fa4a0d1228272b381fddc"
+      "app/aws-cloudops-engineer-associate-practice-test/page.tsx": "60eb9529954d9e65c269081eccb5aec28def74c9b5ae427ad11d2469d47c8f39"
     }
   },
   {
@@ -646,7 +646,7 @@
     "outcome": "verified unchanged",
     "checkedFiles": {
       "data/ccsp-questions.json": "6b12bcc067f90c82bbec321180ec6c56ae316210ecdb76af83087286a95dad72",
-      "app/ccsp-practice-test/page.tsx": "56bf61aaba4ea5f8bec59652a04d6794192adcb3d72bc79c44d3425a46d451da"
+      "app/ccsp-practice-test/page.tsx": "1c5eb5f3cfd9e32f1f9eb3406a2e3f082555401678c558e251ede7dc46b4d917"
     }
   },
   {
@@ -5536,6 +5536,769 @@
     "checkedFiles": {
       "data/realestatebroker-la-questions.json": "5315f1dcc3698db288f6b1c81e3682b0a9a6eafee87047dead5837792b74d81e",
       "lib/stateExamFacts.json": "e28184de010fdeaec4991965ed2ec15c432b664aec620fe094cb99d59e7e58d2"
+    }
+  },
+  {
+    "exam": "dkindfoed",
+    "lang": "da",
+    "path": "/da/indfoedsretsproeven-oevelsesproeve",
+    "reviewed": "2026-12-26",
+    "effective": "",
+    "source": "https://danskogproever.dk/borger/indfoedsretsproeve-statsborgerskab/",
+    "outcome": "verified unchanged",
+    "checkedFiles": {
+      "data/dk-indfoedsret-questions.json": "964af7676476c3e86fed3d55a72a5bbcfcb458199887533b54302fb9b543a8c9",
+      "app/da/indfoedsretsproeven-oevelsesproeve/page.tsx": "00f3e5d86e8ea36c4869caa02b6d1858f4c3cc913c64891dfcdbbdd5dccd8eda",
+      "lib/landings/dkindfoed.da.json": "a309fde7e942516f5b578017d2707226f806290a8d22ca9f8f61d68e5f1e3855"
+    }
+  },
+  {
+    "exam": "dkmedborger",
+    "lang": "da",
+    "path": "/da/medborgerskabsproeven-oevelsesproeve",
+    "reviewed": "2026-12-26",
+    "effective": "",
+    "source": "https://danskogproever.dk/tilmeldingsfrister-og-proevedatoer/",
+    "outcome": "verified unchanged",
+    "checkedFiles": {
+      "data/dk-medborgerskab-questions.json": "7dabb99efcb0b70a826229a7ab8115efb7aac4d0a36ea41955c3a7f70677a1eb",
+      "app/da/medborgerskabsproeven-oevelsesproeve/page.tsx": "3b769020aa986c9d81f5b35ecc07de4446c710987df3cf616207e3822d7260fc",
+      "lib/landings/dkmedborger.da.json": "190c9adc4dcabdbbb4a8236d8c3448cd68f1a3aa2dc414e80e4d32133601b0bf"
+    }
+  },
+  {
+    "exam": "eqao9",
+    "lang": "en",
+    "path": "/eqao-grade-9-math-practice-test",
+    "reviewed": "2026-12-26",
+    "effective": "",
+    "source": "https://eqao.com/the-assessments/grade-9-math",
+    "outcome": "verified unchanged",
+    "checkedFiles": {
+      "data/v2/eqao9/questions.json": "53faf0719aac4979322af183e0b142dbf2caaa15db5667f61598e77215a5661f",
+      "app/eqao-grade-9-math-practice-test/page.tsx": "578b9fa3df56ab90ae2227cbca33c02880f03c4d904a3b4fda56cca9879f333d"
+    }
+  },
+  {
+    "exam": "escapcond",
+    "lang": "es",
+    "path": "/es/test-examen-cap",
+    "reviewed": "2026-12-26",
+    "effective": "2026-09-18",
+    "source": "https://www.boe.es/eli/es/rd/2026/06/17/487",
+    "outcome": "verified unchanged",
+    "checkedFiles": {
+      "data/es-cap-conductores-questions.json": "6a3dcd586e29836b5b0ba7b2178898658981ada7dbb63504c74fdadd210eb844",
+      "app/es/test-examen-cap/page.tsx": "9c6fb557f29f931b8d0505e27bdbcf99dac3d86c2d1c40d5f4ef65c681fb4165",
+      "lib/landings/escapcond.es.json": "5217533b1001607d96a136249aecea63312fe5b7ed885a5e53a0edccd6a9120f"
+    }
+  },
+  {
+    "exam": "lmrt",
+    "lang": "en",
+    "path": "/arrt-limited-scope-practice-test",
+    "reviewed": "2026-12-26",
+    "effective": "",
+    "source": "https://www.arrt.org/Content-Specifications",
+    "outcome": "verified unchanged",
+    "checkedFiles": {
+      "data/limited-scope-xray-questions.json": "f510067ff991ab3607ffd1b29bb0416d8816bac1e387fc2dccbe6a7bfcefc75e",
+      "app/arrt-limited-scope-practice-test/page.tsx": "e3a2df0771033bacc7fe7336b2d416d3481e03d839b82831af96a19af9b67f43"
+    }
+  },
+  {
+    "exam": "arrtmri",
+    "lang": "en",
+    "path": "/arrt-mri-practice-test",
+    "reviewed": "2026-12-26",
+    "effective": "",
+    "source": "https://www.arrt.org/pages/earn-arrt-credentials/credential-options/mri",
+    "outcome": "verified unchanged",
+    "checkedFiles": {
+      "data/arrt-mri-questions.json": "f1bb8b03a3a4da68f40732e5a4cefa7a16b94aad6866c5fdad6e250130ecf96d",
+      "app/arrt-mri-practice-test/page.tsx": "6f657247d56d9841265891ae032c2268172abfab759505d8b288f7fe303f1c2f"
+    }
+  },
+  {
+    "exam": "cosmetology",
+    "lang": "en",
+    "path": "/cosmetology-practice-test",
+    "reviewed": "2026-12-26",
+    "effective": "",
+    "source": "https://nictesting.org/exam-resources/",
+    "outcome": "verified unchanged",
+    "checkedFiles": {
+      "data/cosmetology-questions.json": "daa08ba51cfd3be1fb20534a4e8b182f96b7c6e3ce7af1d06fa615884f3f0af1",
+      "app/cosmetology-practice-test/page.tsx": "af3e9445b0504bb87658c2fc505049223782e0d5a40892edf1516e87eb1249cb"
+    }
+  },
+  {
+    "exam": "ardmsspi",
+    "lang": "en",
+    "path": "/ardms-spi-practice-test",
+    "reviewed": "2026-12-26",
+    "effective": "",
+    "source": "https://www.inteleos.org/exam/sonography-principles-and-instrumentation/",
+    "outcome": "verified unchanged",
+    "checkedFiles": {
+      "data/ardms-spi-questions.json": "f5dbd2d905099bffdd309d29e8a587f2d343071cd4f9431e359fd8237b293d0b",
+      "app/ardms-spi-practice-test/page.tsx": "a54b374ea98e8ad7fc2af72d470d1a245b2dc54009844cf2eb442479247e73ca"
+    }
+  },
+  {
+    "exam": "arrtmammo",
+    "lang": "en",
+    "path": "/arrt-mammography-practice-test",
+    "reviewed": "2026-12-26",
+    "effective": "2025-09-01",
+    "source": "https://www.arrt.org/arrt-reference-documents/by-document-type/examination-content-specifications/",
+    "outcome": "verified unchanged",
+    "checkedFiles": {
+      "data/arrt-mammography-questions.json": "21a5a43b7e33ed1e801bf98852b6f360544924797f15e9274a78a5936a79e996",
+      "app/arrt-mammography-practice-test/page.tsx": "000b64fde6c681d781e240a161a580d4539d40e2ed368b87361df69a65f801e7"
+    }
+  },
+  {
+    "exam": "asa101",
+    "lang": "en",
+    "path": "/asa-101-keelboat-sailing-practice-test",
+    "reviewed": "2026-12-26",
+    "effective": "",
+    "source": "https://americansailing.com/certifications/asa-101-keelboat-sailing-1/",
+    "outcome": "verified unchanged",
+    "checkedFiles": {
+      "data/asa-101-keelboat-sailing-questions.json": "1ef8f2eeec586a394d98acd108db0454c97a748d8b2596ec5628e3b833fcfb14",
+      "app/asa-101-keelboat-sailing-practice-test/page.tsx": "eb05a57ab39dbeeafd3dc9c13c3181ce250f60c576de993ea5c90e023babff00"
+    }
+  },
+  {
+    "exam": "backflow",
+    "lang": "en",
+    "path": "/backflow-tester-practice-test",
+    "reviewed": "2026-12-26",
+    "effective": "",
+    "source": "https://asse-plumbing.org/personnel-certification/backflow-prevention",
+    "outcome": "verified unchanged",
+    "checkedFiles": {
+      "data/backflow-questions.json": "cd285cc74c62dd94f7e182c0cff1652256ecba468b798717c8501fab2bf7ae1c",
+      "app/backflow-tester-practice-test/page.tsx": "8d70ec26a999187175d412402cb9bdc26946e098ba14c58478aab1586c2ec829"
+    }
+  },
+  {
+    "exam": "befsmavz",
+    "lang": "nl",
+    "path": "/nl/fsma-examen-verzekeringen-oefenen",
+    "reviewed": "2026-12-26",
+    "effective": "",
+    "source": "https://www.febelfin-academy.be/en/faq/insurances/what-are-knowledge-requirements-context-european-insurance-distribution-directive",
+    "outcome": "verified unchanged",
+    "checkedFiles": {
+      "data/be-fsma-verzekeringen-questions.json": "4a70e14daef10948df98a612102d90d377e477bc54ad497ac8f33b04875fc71d",
+      "app/nl/fsma-examen-verzekeringen-oefenen/page.tsx": "c26b31b491c3ed5d32393f404ff432a8422ad615e626a588ce3f985b34ff3831",
+      "lib/landings/befsmavz.nl.json": "522ae248adc0bce858f638787158c719d6c61cbc823fd3b3fbcae02cb097bf1e"
+    }
+  },
+  {
+    "exam": "bloodborne",
+    "lang": "en",
+    "path": "/bloodborne-pathogens-practice-test",
+    "reviewed": "2026-12-26",
+    "effective": "",
+    "source": "https://www.osha.gov/laws-regs/regulations/standardnumber/1910/1910.1030",
+    "outcome": "verified unchanged",
+    "checkedFiles": {
+      "data/bloodborne-pathogens-questions.json": "30ffb9310564a5a58a6729c86bfe291c933e9496b04691b48b3c375bfae00723",
+      "app/bloodborne-pathogens-practice-test/page.tsx": "852c27edd49cffe4ad195981eded9edc63909d860a15b21a62c61420f920bea6"
+    }
+  },
+  {
+    "exam": "cabc",
+    "lang": "en",
+    "path": "/icbc-practice-test",
+    "reviewed": "2026-12-26",
+    "effective": "",
+    "source": "https://icbc.com/driver-licensing/new-drivers/Get-your-L",
+    "outcome": "verified unchanged",
+    "checkedFiles": {
+      "data/icbc-questions.json": "ed50dfbca478faa8181ebb2103e91c2e447a67d3e62ce52afaf43d947fff134f",
+      "app/icbc-practice-test/page.tsx": "89711c4c9680a11af83255a98d81df5880b1ff9fce5a8bcc9bfde4c5ee846a64"
+    }
+  },
+  {
+    "exam": "cacsc1",
+    "lang": "en",
+    "path": "/canadian-securities-course-exam-1-practice-test",
+    "reviewed": "2026-12-26",
+    "effective": "",
+    "source": "https://www.csi.ca/en/learning/courses/csc",
+    "outcome": "verified unchanged",
+    "checkedFiles": {
+      "data/canadian-securities-course-1-questions.json": "b140a9713144c8ff88f0e6c6c6b9a2513aff8204ea6eee35123fb67f5da684c7",
+      "app/canadian-securities-course-exam-1-practice-test/page.tsx": "0331080f358afc5d9e944ada507ba8d8dcc6343662a46eab6d29c462836633cc"
+    }
+  },
+  {
+    "exam": "ccht",
+    "lang": "en",
+    "path": "/ccht-practice-test",
+    "reviewed": "2026-12-26",
+    "effective": "",
+    "source": "https://www.nncc-exam.org/certification/ccht",
+    "outcome": "verified unchanged",
+    "checkedFiles": {
+      "data/ccht-questions.json": "4eae7733dcc2affbbcfa6ccf1eaab20f04bd6d05edc91fc216364cda819fe556",
+      "app/ccht-practice-test/page.tsx": "f54e3273a732caca5cc7373879eb1ccfbbff2d16ddc805e4062cc56e705e624f"
+    }
+  },
+  {
+    "exam": "cdm",
+    "lang": "en",
+    "path": "/cdm-practice-test",
+    "reviewed": "2026-12-26",
+    "effective": "",
+    "source": "https://www.cbdmonline.org/exam-prep/credentialing-exam-faq",
+    "outcome": "verified unchanged",
+    "checkedFiles": {
+      "data/cdm-questions.json": "15503abb544835f6803ec18bcb517db1a1d75a70a550a825f811ef0eb6c46b05",
+      "app/cdm-practice-test/page.tsx": "7be61d71e29b165234a45578527974baea003fa188c2286660c0c83baea7e4c2"
+    }
+  },
+  {
+    "exam": "cemap",
+    "lang": "en",
+    "path": "/cemap-1-practice-test",
+    "reviewed": "2026-12-26",
+    "effective": "",
+    "source": "https://www.walbrook.ac.uk/libf/professional-qualifications/financial-and-mortgage-advice/financial-services-regulation-and-ethics-fsre/",
+    "outcome": "verified unchanged",
+    "checkedFiles": {
+      "data/cemap-questions.json": "1141956741fc4d287186a5efc6359eb6caebf555f7c54847cbbcb516fa918372",
+      "app/cemap-1-practice-test/page.tsx": "7a08a74ef7639764d3e72d9f9ac07cad0f3e89c95520307746348f92a75eb4ea"
+    }
+  },
+  {
+    "exam": "civics",
+    "lang": "en",
+    "path": "/citizenship-test",
+    "reviewed": "2026-12-26",
+    "effective": "2025-10-20",
+    "source": "https://www.uscis.gov/citizenship/find-study-materials-and-resources/study-for-the-test",
+    "outcome": "verified unchanged",
+    "checkedFiles": {
+      "data/civics-questions.json": "aa42e281d650b78342abba8837b672bd332b5515ad87a873db1e948586765fc4",
+      "app/citizenship-test/page.tsx": "227c003a7d00aefa8e88e7aaeca3600518c65aebf929fdbeba89d013228b0299"
+    }
+  },
+  {
+    "exam": "cst",
+    "lang": "en",
+    "path": "/cst-practice-test",
+    "reviewed": "2026-12-26",
+    "effective": "",
+    "source": "https://www.nbstsa.org/cst-prepare-for-exam",
+    "outcome": "verified unchanged",
+    "checkedFiles": {
+      "data/cst-questions.json": "40699f3118147796d970270e035e7a836ba1e27a9306c756aba4d68da5588cfd",
+      "app/cst-practice-test/page.tsx": "e32d39414554c35eba5b1e5b16f8c5cbf6a971970547df8ded66590b6afbab3a"
+    }
+  },
+  {
+    "exam": "danb",
+    "lang": "en",
+    "path": "/dental-assistant-practice-test",
+    "reviewed": "2026-12-26",
+    "effective": "",
+    "source": "https://www.danb.org/exams/exam/cda-exam",
+    "outcome": "verified unchanged",
+    "checkedFiles": {
+      "data/danb-questions.json": "49a8396dedd41c44b9560e0646951ce6846be78e9b5a00f2a32f7c4104574573",
+      "app/dental-assistant-practice-test/page.tsx": "f7fb75a66577847ce782bc32b7581c98fa4215e1989652fb1f9078e7f8edae7d"
+    }
+  },
+  {
+    "exam": "deeinb",
+    "lang": "de",
+    "path": "/de/einbuergerungstest-uebungstest",
+    "reviewed": "2026-12-26",
+    "effective": "",
+    "source": "https://www.bamf.de/DE/Themen/Integration/ZugewanderteTeilnehmende/Integrationskurse/Abschlusspruefung/abschlusspruefung-node.html",
+    "outcome": "verified unchanged",
+    "checkedFiles": {
+      "data/de-einbuergerungstest-questions.json": "d55f870f418285bb6a34fa40baff836196a1d5a12efdd7bca076145a00d41710",
+      "app/de/einbuergerungstest-uebungstest/page.tsx": "588f015f974783811f99a0620b914e7ed62a5cd200e9f4d387a53226b9ba2a64",
+      "lib/landings/deeinb.de.json": "41e668fc9696d10712174f4ce161e1bef0e3313b2e5b209e7d348ee42e86d55b"
+    }
+  },
+  {
+    "exam": "fnp",
+    "lang": "en",
+    "path": "/fnp-practice-test",
+    "reviewed": "2026-12-26",
+    "effective": "",
+    "source": "https://aanpcert.org/certify/fnp-exam/",
+    "outcome": "verified unchanged",
+    "checkedFiles": {
+      "data/fnp-questions.json": "1117281a644c3e4bddb0ac1862998efc059b041f612fbc2a79bdfb62abb1d3d2",
+      "app/fnp-practice-test/page.tsx": "9fa482818d597cb1093c8608bdb89500f90e41875432053a2c297d84076a0407"
+    }
+  },
+  {
+    "exam": "fortinse",
+    "lang": "en",
+    "path": "/fortinet-nse-1-practice-test",
+    "reviewed": "2026-12-26",
+    "effective": "2026-07-15",
+    "source": "https://www.fortinet.com/nse-training-update",
+    "outcome": "verified unchanged",
+    "checkedFiles": {
+      "data/v2/fortinse/questions.json": "1cd6013fa8ee349b7a85329469dc202aa4eb929f50fdeb882c9293c126835dd7",
+      "app/fortinet-nse-1-practice-test/page.tsx": "67a8c307f7ecb4cd84c2ed92f8fb3cf89d98d23fa352de9d131266230b43089b"
+    }
+  },
+  {
+    "exam": "frcivique",
+    "lang": "fr",
+    "path": "/fr/examen-civique-test",
+    "reviewed": "2026-12-26",
+    "effective": "",
+    "source": "https://formation-civique.interieur.gouv.fr/examen-civique/informations-g%C3%A9n%C3%A9rales-sur-lexamen-civique/",
+    "outcome": "verified unchanged",
+    "checkedFiles": {
+      "data/france-examen-civique-questions.json": "661803e9cf91cefe53b29529927c32a43e6d09bdab9044e4eb1dbc0e517d7e6e",
+      "app/fr/examen-civique-test/page.tsx": "23f6645a9b316132bf5fd2f46f6ae25406e674f817424f935991e5f8947ead27",
+      "lib/landings/frcivique.fr.json": "a63bdfb99b41a00529851f385cdca10bffd7040e50f592fbac8dd398a1a0c093"
+    }
+  },
+  {
+    "exam": "gcsecs",
+    "lang": "en",
+    "path": "/gcse-computer-science-practice-test",
+    "reviewed": "2026-12-26",
+    "effective": "2027-06",
+    "source": "https://www.aqa.org.uk/subjects/computer-science/gcse/computer-science-8525",
+    "outcome": "verified unchanged",
+    "checkedFiles": {
+      "data/v2/gcsecs/questions.json": "a0904693d07b529813f8f3b662c3c4452be8a6e162a806c0b36e47487aaba798",
+      "app/gcse-computer-science-practice-test/page.tsx": "85d48e883c1fc7e69664ff64ff134e4b7248cd7d336aa8bdaf08fa9693bef550"
+    }
+  },
+  {
+    "exam": "ham",
+    "lang": "en",
+    "path": "/ham-radio-technician-practice-test",
+    "reviewed": "2026-12-26",
+    "effective": "2026-07-01",
+    "source": "https://ncvec.org/index.php/2026-2030-technician-question-pool",
+    "outcome": "verified unchanged",
+    "checkedFiles": {
+      "data/ham-questions.json": "7d3d1ac71389729229a76f1464253f34f2673bc06c164f50f180ec28f0f5a4fd",
+      "app/ham-radio-technician-practice-test/page.tsx": "67a253234ec0b377decf73dd0fe0c069e6a64468e23aa7bfa8b94ae5d100ae62"
+    }
+  },
+  {
+    "exam": "hha",
+    "lang": "en",
+    "path": "/home-health-aide-practice-test",
+    "reviewed": "2026-12-26",
+    "effective": "",
+    "source": "https://www.ecfr.gov/api/versioner/v1/versions/title-42.json?part=484&section=484.80",
+    "outcome": "verified unchanged",
+    "checkedFiles": {
+      "data/hha-questions.json": "7940049456be9039a686142b9e7657e76fc9eeab92961290476917f3d44770d2",
+      "app/home-health-aide-practice-test/page.tsx": "ff6c9057ff515591cb0f8016c254fe2c644da8a3723bf53a03e5ae92287d36e8"
+    }
+  },
+  {
+    "exam": "hkiiqe3",
+    "lang": "en",
+    "path": "/iiqe-paper-3-practice-test",
+    "reviewed": "2026-12-26",
+    "effective": "",
+    "source": "https://www.peak.edu.hk/exam/en/doc/IIQE_handbook_English_202609.pdf",
+    "outcome": "verified unchanged",
+    "checkedFiles": {
+      "data/hkiiqe3-questions.json": "8691086da16d48b6e6d2087691707e74fa86e6ef674602beab9190f045f97f40",
+      "app/iiqe-paper-3-practice-test/page.tsx": "fb043d2a24cc77f346ba78056f479e68daa617efc0788536951746141cd10860"
+    }
+  },
+  {
+    "exam": "hubizt",
+    "lang": "hu",
+    "path": "/hu/biztositaskozvetitoi-vizsga-teszt",
+    "reviewed": "2026-12-26",
+    "effective": "2025-06-12",
+    "source": "https://www.mnb.hu/letoltes/vizsgaszabalyzat.pdf",
+    "outcome": "verified unchanged",
+    "checkedFiles": {
+      "data/hu-biztositaskozvetito-questions.json": "3105c2875eb05e3ae38bf9fdee7a428b27b55c4000442f4d7bb7b93cb00bea58",
+      "app/hu/biztositaskozvetitoi-vizsga-teszt/page.tsx": "64b57689083df6dbabfca054b9fb09ed9a6f014f64c0f65f29ca6d861d49d792",
+      "lib/landings/hubizt.hu.json": "5cac490380d5e8c41eca9c5b2e3440d591315c3357201db6021ec0faa5ab2c7d"
+    }
+  },
+  {
+    "exam": "mace",
+    "lang": "en",
+    "path": "/medication-aide-practice-test",
+    "reviewed": "2026-12-26",
+    "effective": "",
+    "source": "https://co-mace.credentia.com/en/article/the-medication-aide-certification-examination-overview",
+    "outcome": "verified unchanged",
+    "checkedFiles": {
+      "data/medication-aide-questions.json": "d4882250396e8cf045fa4ec3a52ff758a7faaf76e144cade91afe9e918de59df",
+      "app/medication-aide-practice-test/page.tsx": "1a5c263764c263b86c90ae24b97fadeee1d236c6e92372c77d7f4057cf95e700"
+    }
+  },
+  {
+    "exam": "nbefuneral",
+    "lang": "en",
+    "path": "/nbe-funeral-service-practice-test",
+    "reviewed": "2026-12-26",
+    "effective": "",
+    "source": "https://theconferenceonline.org/faq/",
+    "outcome": "verified unchanged",
+    "checkedFiles": {
+      "data/nbe-funeral-questions.json": "5c4288f80533386e62b15798f1335a23a7a109fa434ad430c71ee1771154266f",
+      "app/nbe-funeral-service-practice-test/page.tsx": "fadf016bd097e47c1845772ded4525ae026d9cda661ced59ed198291ae242462"
+    }
+  },
+  {
+    "exam": "nzham",
+    "lang": "en",
+    "path": "/nz-amateur-radio-exam-practice-test",
+    "reviewed": "2026-12-26",
+    "effective": "",
+    "source": "https://nzart.org.nz/learn/exam-procedure/",
+    "outcome": "verified unchanged",
+    "checkedFiles": {
+      "data/nz-amateur-radio-questions.json": "65774f8192bd87c96d2604a8110fd4d2d63a9095c658884c4a359dcbeeb54971",
+      "app/nz-amateur-radio-exam-practice-test/page.tsx": "9fe051999d775073c476cada4ec9a2b8da7547493e5342d806667581e41fbe6d"
+    }
+  },
+  {
+    "exam": "oacp",
+    "lang": "en",
+    "path": "/oacp-certificate-practice-test",
+    "reviewed": "2026-12-26",
+    "effective": "",
+    "source": "https://oacp.ca/en/careers-in-policing/constable-selection-system.aspx",
+    "outcome": "verified unchanged",
+    "checkedFiles": {
+      "data/oacp-certificate-questions.json": "536d8541637aa2eed1738f336fdb05076ffe4d399a9b022c7da530743c500726",
+      "app/oacp-certificate-practice-test/page.tsx": "a5178f4766884db6f5fc70836f2e8f29639696d8028dd4e652645b10a19f2d58"
+    }
+  },
+  {
+    "exam": "osha",
+    "lang": "en",
+    "path": "/osha-10-practice-test",
+    "reviewed": "2026-12-26",
+    "effective": "",
+    "source": "https://www.osha.gov/training/outreach",
+    "outcome": "verified unchanged",
+    "checkedFiles": {
+      "data/osha-questions.json": "d94d3986b1c81097304335a73abd21398d5a48de586fc88a0bac601747fb2f7e",
+      "data/osha-questions_es.json": "12570f2a79b99907aa7e9f993102d7642e6eec427bdb95557105e91d0bc0950b",
+      "app/osha-10-practice-test/page.tsx": "a74ac07bea2a52260b8007210e5f1ae86a8f9b6189a00d6d1f899e92f2e8198f"
+    }
+  },
+  {
+    "exam": "osha30",
+    "lang": "en",
+    "path": "/osha-30-practice-test",
+    "reviewed": "2026-12-26",
+    "effective": "",
+    "source": "https://www.osha.gov/training/outreach",
+    "outcome": "verified unchanged",
+    "checkedFiles": {
+      "data/osha30-questions.json": "ce2ebc9cc9eec2776757df9e430e11707ee9577d1aa5321523f0fbe1baff5048",
+      "app/osha-30-practice-test/page.tsx": "9e99c2be8f887ae3f2f728e4b0726a52cd14ca128f9a6b904fac409c173042d3"
+    }
+  },
+  {
+    "exam": "paramedic",
+    "lang": "en",
+    "path": "/paramedic-practice-test",
+    "reviewed": "2026-12-26",
+    "effective": "2024-07",
+    "source": "https://www.nremt.org/Pages/Examinations/AEMT-and-Paramedic-Certification-Examinations",
+    "outcome": "verified unchanged",
+    "checkedFiles": {
+      "data/v2/paramedic/questions.json": "6637ae050d7e1c24b1f0e84dd5a8645a169ae762407259aafafa1c77f99fffda",
+      "app/paramedic-practice-test/page.tsx": "f99a2609cc7889e62b4550fbe1cf0974c3bf0fcc92b7ad308a6679bff8980386"
+    }
+  },
+  {
+    "exam": "pesticide",
+    "lang": "en",
+    "path": "/pesticide-applicator-practice-test",
+    "reviewed": "2026-12-26",
+    "effective": "",
+    "source": "https://www.epa.gov/pesticide-worker-safety/certification-standards-pesticide-applicators",
+    "outcome": "verified unchanged",
+    "checkedFiles": {
+      "data/pesticide-applicator-questions.json": "2bef2b7d170d7e9491ba8a4f8b202b168f558ba0c87de2e4b4e47d9e137f0c8a",
+      "app/pesticide-applicator-practice-test/page.tsx": "8ba2362201a435e84bba3fe38122f7b033b64b675497e94404ea9d35e8d99982"
+    }
+  },
+  {
+    "exam": "plcpc",
+    "lang": "en",
+    "path": "/poland-driver-cpc-practice-test",
+    "reviewed": "2026-12-26",
+    "effective": "2026-11-03",
+    "source": "https://api.sejm.gov.pl/eli/acts/DU/2026/1355",
+    "outcome": "verified unchanged",
+    "checkedFiles": {
+      "data/poland-driver-cpc-questions.json": "a9336d5f1d69c156ea84540c9e185fdc17939c148d6a10e9401e7fa6d6a7eea1",
+      "data/poland-driver-cpc-questions_pl.json": "ffbc02944bb942a7f8128a8f01e732d12dbf1d80fa9199d42ee0e6e329708b7e",
+      "app/poland-driver-cpc-practice-test/page.tsx": "6df001d4b023b2fe591874ca7622206e42d403749a68e2ed100d793fdef932b1"
+    }
+  },
+  {
+    "exam": "plumberjourney",
+    "lang": "en",
+    "path": "/journeyman-plumber-practice-test",
+    "reviewed": "2026-12-26",
+    "effective": "2026-12-01",
+    "source": "https://www.iccsafe.org/wp-content/uploads/2021-National_Contractor_Bulletin.pdf",
+    "outcome": "verified unchanged",
+    "checkedFiles": {
+      "data/journeyman-plumber-questions.json": "db8c36c2c214dc53ed18d8ba44e5988ed45e1a33e5198699b0f5ccc10e750227",
+      "app/journeyman-plumber-practice-test/page.tsx": "c1a9164463098f34efa1a337ea444980f24fa216fdb843f6730c0f83a0042743"
+    }
+  },
+  {
+    "exam": "praxis",
+    "lang": "en",
+    "path": "/praxis-core-practice-test",
+    "reviewed": "2026-12-26",
+    "effective": "",
+    "source": "https://praxis.ets.org/on/demandware.static/-/Library-Sites-ets-praxisLibrary/default/dwcdd6b0cb/pdfs/Test-Availability.pdf",
+    "outcome": "verified unchanged",
+    "checkedFiles": {
+      "data/v2/praxis/questions.json": "328b896b79251e90f6816cb919d7ffdd2ca804304b1d687111ccb9db9c4a8e58",
+      "app/praxis-core-practice-test/page.tsx": "128a4a5c3a22b35a117ad1bcb16ed23f7aa6d512d8644008d7741b786c8b1c8b"
+    }
+  },
+  {
+    "exam": "rydayskip",
+    "lang": "en",
+    "path": "/rya-day-skipper-theory-practice-test",
+    "reviewed": "2026-12-26",
+    "effective": "",
+    "source": "https://www.rya.org.uk/course-finder/day-skipper-theory-course/",
+    "outcome": "verified unchanged",
+    "checkedFiles": {
+      "data/rya-day-skipper-questions.json": "f153201facb4dff7448954009523bd4409e7409f81302f8637fb94efd3bbc2b2",
+      "app/rya-day-skipper-theory-practice-test/page.tsx": "8e87b79bbca8d561cf17443c96b863ab7255d08f7f2c55944de3f0e79cdf2b13"
+    }
+  },
+  {
+    "exam": "sgvl",
+    "lang": "en",
+    "path": "/singapore-vocational-licence-practice-test",
+    "reviewed": "2026-12-26",
+    "effective": "",
+    "source": "https://onemotoring.lta.gov.sg/content/onemotoring/home/driving/vocational_licence/vocational_licence_application.html",
+    "outcome": "verified unchanged",
+    "checkedFiles": {
+      "data/singapore-vocational-licence-questions.json": "c6d0ae581f9a6d29c8941d86396377a73b398d8df834893583d602382ca46fcd",
+      "app/singapore-vocational-licence-practice-test/page.tsx": "732ba9048a5e354cab7381030393e587ebdb4d849f1492148fab4e43b87ca144"
+    }
+  },
+  {
+    "exam": "tabe",
+    "lang": "en",
+    "path": "/tabe-practice-test",
+    "reviewed": "2026-12-26",
+    "effective": "",
+    "source": "https://tabetest.com/tabe-1314-whats-new/",
+    "outcome": "verified unchanged",
+    "checkedFiles": {
+      "data/v2/tabe/questions.json": "fa7eafb4f1c6c453b90c4ea68bb3d53239617a7c324cc1899230948eb5523945",
+      "app/tabe-practice-test/page.tsx": "05a726f853633f94aeea24c02b4d9db628ebe3013575d919cf36f8fb9951ac28"
+    }
+  },
+  {
+    "exam": "uk18ed",
+    "lang": "en",
+    "path": "/18th-edition-practice-test",
+    "reviewed": "2026-12-26",
+    "effective": "2026-04-16",
+    "source": "https://www.cityandguilds.com/qualifications-and-apprenticeships/building-services-industry/electrical-installation/2382-requirements-for-electrical-installations",
+    "outcome": "verified unchanged",
+    "checkedFiles": {
+      "data/uk-18th-edition-questions.json": "54dfa7cc2539f4fad4f3e88eaf0d37fcc78cf77e19bca8c23a9853be62407ccb",
+      "app/18th-edition-practice-test/page.tsx": "241741ca8d7db61cfc70505ffbf4659f7e27a6262fff9060ba6ab67db6ad1b5a"
+    }
+  },
+  {
+    "exam": "ukcare",
+    "lang": "en",
+    "path": "/care-certificate-practice-test",
+    "reviewed": "2026-12-26",
+    "effective": "2025-03",
+    "source": "https://www.skillsforcare.org.uk/Developing-your-workforce/Care-Certificate/Care-Certificate.aspx",
+    "outcome": "verified unchanged",
+    "checkedFiles": {
+      "data/uk-care-certificate-questions.json": "9789ca213f6ed2e21d69ef88320d2b5c83ca6fd7636206ba131ce504ad81e3e3",
+      "app/care-certificate-practice-test/page.tsx": "324f884c28afd498c5876040423f405fa29a1dfe124879937c5956d5cecfddb9"
+    }
+  },
+  {
+    "exam": "ukefaw",
+    "lang": "en",
+    "path": "/emergency-first-aid-at-work-practice-test",
+    "reviewed": "2026-12-26",
+    "effective": "",
+    "source": "https://www.hse.gov.uk/pubns/priced/l74.pdf",
+    "outcome": "verified unchanged",
+    "checkedFiles": {
+      "data/emergency-first-aid-at-work-questions.json": "986f2389766f5de506026712804de86308ee88af05c552c2f02b44d0252a4477",
+      "app/emergency-first-aid-at-work-practice-test/page.tsx": "0860604953136cc71c443b1be3457311ce725d8ecf0fa9d563f8999189d0f5f3"
+    }
+  },
+  {
+    "exam": "ukfaw",
+    "lang": "en",
+    "path": "/first-aid-at-work-practice-test",
+    "reviewed": "2026-12-26",
+    "effective": "",
+    "source": "https://www.hse.gov.uk/firstaid/",
+    "outcome": "verified unchanged",
+    "checkedFiles": {
+      "data/first-aid-at-work-questions.json": "7e9c6ac2e7403877df92f9fb415ba8335e9401045964adc935bb1cb764582bc2",
+      "app/first-aid-at-work-practice-test/page.tsx": "2a4b6e8fd475f1b4cdd0ff530c11f3a01ce1a4892aa15295d5594a304c2a0a38"
+    }
+  },
+  {
+    "exam": "ukg3",
+    "lang": "en",
+    "path": "/unvented-hot-water-g3-practice-test",
+    "reviewed": "2026-12-26",
+    "effective": "",
+    "source": "https://bpec.org.uk/qualification/domestic-hot-water-storage-systems/",
+    "outcome": "verified unchanged",
+    "checkedFiles": {
+      "data/uk-unvented-g3-questions.json": "6cd4a3f0075643a644291357bbc4afebc5cd7be1258f3691b077fcea4417a655",
+      "app/unvented-hot-water-g3-practice-test/page.tsx": "cfb3b969d4f32f84a286b85ae71ea724b644bf5e8bf231d16dad0131242167d2"
+    }
+  },
+  {
+    "exam": "ukgas",
+    "lang": "en",
+    "path": "/gas-safe-acs-ccn1-practice-test",
+    "reviewed": "2026-12-26",
+    "effective": "",
+    "source": "https://www.igem.org.uk/technical/standard-setting-body/assessment.html",
+    "outcome": "verified unchanged",
+    "checkedFiles": {
+      "data/uk-gas-safe-acs-questions.json": "3a2c561fc44eda33c887149261e4cbc404ceddbc8fa1c1b07785c8ec46f4a521",
+      "app/gas-safe-acs-ccn1-practice-test/page.tsx": "0994dfa06bfa94d204f6ab05088d6d674b6987541a3b63128ea39d3532d39a46"
+    }
+  },
+  {
+    "exam": "ukrbi",
+    "lang": "en",
+    "path": "/registered-building-inspector-practice-test",
+    "reviewed": "2026-12-26",
+    "effective": "",
+    "source": "https://www.gov.uk/guidance/registered-building-inspectors",
+    "outcome": "verified unchanged",
+    "checkedFiles": {
+      "data/uk-registered-building-inspector-questions.json": "9d37401d5468fcaf210dec51dc31cf29e7bd21404489f9ad2558f1d49d50421d",
+      "app/registered-building-inspector-practice-test/page.tsx": "2b32c3bebf991ed05c1f3346907eb5930128caf72f80f8dfc0df7aacd2401582"
+    }
+  },
+  {
+    "exam": "wastewaterop",
+    "lang": "en",
+    "path": "/wastewater-treatment-operator-practice-test",
+    "reviewed": "2026-12-26",
+    "effective": "",
+    "source": "https://www.gowpi.org/need-to-know-criteria/",
+    "outcome": "verified unchanged",
+    "checkedFiles": {
+      "data/wastewater-treatment-operator-questions.json": "989ebe301ea88568cf2f8eb5d960c59a44437df6cfe93dafb983f960476c27cb",
+      "app/wastewater-treatment-operator-practice-test/page.tsx": "2de566f4b61ac5f2f579baacfde425220cddbe2a6b502469422e886ed63c4671"
+    }
+  },
+  {
+    "exam": "zak53",
+    "lang": "en",
+    "path": "/k53-learners-test",
+    "reviewed": "2026-12-26",
+    "effective": "",
+    "source": "https://www.gov.za/services/driving-licence/apply-learners-licence",
+    "outcome": "verified unchanged",
+    "checkedFiles": {
+      "data/south-africa-k53-questions.json": "dfd9497a98d73704351c9b0068a04df0e8e4c7874bac5e02dc0d8214f55c168e",
+      "app/k53-learners-test/page.tsx": "1c9c1af044f2bcc6507a6994c6e63b511ab3e3db5ee896318ce3edbeca41a9a6"
+    }
+  },
+  {
+    "exam": "zak53c3",
+    "lang": "en",
+    "path": "/k53-code-3-learners-test",
+    "reviewed": "2026-12-26",
+    "effective": "",
+    "source": "https://www.gov.za/services/driving-licence/apply-learners-licence",
+    "outcome": "verified unchanged",
+    "checkedFiles": {
+      "data/south-africa-k53-code-3-questions.json": "bfc5812644507e5624b89804280c47671442a4c39789625bfa68386220054913",
+      "app/k53-code-3-learners-test/page.tsx": "e9b3f6a2bd62baad4e34ab4010a22b8ef2c9c8c91f712a808c44b659452bfd93"
+    }
+  },
+  {
+    "exam": "zak53moto",
+    "lang": "en",
+    "path": "/k53-motorcycle-learners-test",
+    "reviewed": "2026-12-26",
+    "effective": "",
+    "source": "https://www.gov.za/services/driving-licence/apply-learners-licence",
+    "outcome": "verified unchanged",
+    "checkedFiles": {
+      "data/south-africa-k53-code-1-questions.json": "b10988a1fc0e74f5178aa29cf858a4d5dbbceb33dfe0d6dc904482cdcac71e92",
+      "app/k53-motorcycle-learners-test/page.tsx": "e6b7ef632a6c0431137162098676578e3dda4106670219f250c642b24a90dbb0"
+    }
+  },
+  {
+    "exam": "zare5",
+    "lang": "en",
+    "path": "/re5-exam-practice-test",
+    "reviewed": "2026-12-26",
+    "effective": "",
+    "source": "https://www.moonstone.co.za/wp-content/uploads/library/Regulatory%20Exam%20Library/RE%20Preparation%20Guidelines/RE1%20and%20RE5%20Preparation%20Guideline.pdf",
+    "outcome": "verified unchanged",
+    "checkedFiles": {
+      "data/re5-questions.json": "0ff1f05542e3ac693e280d48f884ad62ec9998204e2008b690eca492d14adb25",
+      "app/re5-exam-practice-test/page.tsx": "61f847fdf420f3673c5471e7d4224e41f5ee51b4bbdcde73dbfad8ee7a6fc12e"
+    }
+  },
+  {
+    "exam": "praxis5403",
+    "lang": "en",
+    "path": "/school-psychologist-5403-practice-test",
+    "reviewed": "2026-12-26",
+    "effective": "",
+    "source": "https://praxis.ets.org/test/school-psychologist-5403.html",
+    "outcome": "verified unchanged",
+    "checkedFiles": {
+      "data/school-psychologist-5403-questions.json": "048d6c27bafa343f1797ebde3bab550ff1284b7e94fc4bd2e757556879f1d03e",
+      "app/school-psychologist-5403-practice-test/page.tsx": "0bd28f4cd6298a0f8b4553511960eb8392a17e028c80e5c68dfc25e24511bf98"
+    }
+  },
+  {
+    "exam": "nextgenube",
+    "lang": "en",
+    "path": "/us-bar-legal-reasoning-practice-test",
+    "reviewed": "2026-12-26",
+    "effective": "",
+    "source": "https://www.ncbex.org/sites/default/files/2025-07/NCBE-NextGen-UBE-Examinees-Guide%20J26-F27.pdf#page=8",
+    "outcome": "verified unchanged",
+    "checkedFiles": {
+      "data/us-bar-legal-reasoning-questions.json": "bfd2ba1356ce2bdc706dc343e47f0e9af84fbda7f39fea9baa888b1dbeae7698",
+      "app/us-bar-legal-reasoning-practice-test/page.tsx": "d84a810f100487495926d175c04006dba312a6a96efd7155c5dcd1cd49644e72"
     }
   }
 ]

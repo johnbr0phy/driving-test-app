@@ -39,6 +39,7 @@ export const HELD_FROM_INDEX: readonly string[] = [
   "/jp/dp-700",
   "/jp/sc-300",
   "/de/pl-300-uebungstest",
+  "/de/daenemark-lkw-theoriepruefung",
   "/de/daenemark-motorrad-theoriepruefung",
   "/de/daenemark-auto-theoriepruefung",
   "/de/ccsp-uebungstest",

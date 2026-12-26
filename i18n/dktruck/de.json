@@ -1,0 +1,1602 @@
+{
+  "DKTR-BRK-001": {
+    "question": "Dein Lkw hat eine hydraulische Servolenkung. Wann funktioniert die Lenkunterstützung?",
+    "optionA": "Nur bei laufendem Motor",
+    "optionB": "Nur über Schrittgeschwindigkeit",
+    "optionC": "Nur bei eingeschaltetem Licht",
+    "optionD": "Auch bei ausgeschaltetem Motor",
+    "explanation": "Der Motor treibt die Servopumpe an. Die Unterstützung funktioniert daher nur bei laufendem Motor. Auch bei einer elektrischen Pumpe muss der Motor gestartet sein."
+  },
+  "DKTR-BRK-002": {
+    "question": "Während der Fahrt fällt die Servolenkung aus. Was trifft zu?",
+    "optionA": "Die Lenkung blockiert sofort vollständig",
+    "optionB": "Die Lenkung geht zu schwer für eine sichere Weiterfahrt",
+    "optionC": "Du bemerkst kaum einen Unterschied",
+    "optionD": "Die Betriebsbremse fällt aus",
+    "explanation": "Mit dem Lenkgetriebe allein kannst du noch lenken. Der Kraftaufwand ist aber so groß, dass die Weiterfahrt gefährlich und verboten ist."
+  },
+  "DKTR-BRK-003": {
+    "question": "Welche neueren Lkw sind von der ESC-Pflicht ausgenommen?",
+    "optionA": "Lkw mit nur 2 Achsen",
+    "optionB": "Lkw unter 12 Tonnen",
+    "optionC": "Lkw mit mehr als 3 Achsen",
+    "optionD": "Lkw mit Luftfederung",
+    "explanation": "Neuere Lkw und Busse müssen eine elektronische Stabilitätskontrolle haben. Lkw mit mehr als drei Achsen sind ausgenommen."
+  },
+  "DKTR-BRK-004": {
+    "question": "Was macht die elektronische Stabilitätskontrolle (ESC)?",
+    "optionA": "Sie hält einen festen Abstand zum vorausfahrenden Auto",
+    "optionB": "Sie begrenzt die Höchstgeschwindigkeit auf 90 km/h",
+    "optionC": "Sie verhindert das Durchdrehen der Räder beim Anfahren",
+    "optionD": "Sie bremst einzelne Räder ab, um Schleudern zu verhindern",
+    "explanation": "ESC bremst ein oder mehrere Räder ab, um die Schleuder- und Kippgefahr zu verringern. Gegen das Durchdrehen beim Anfahren hilft die Antriebsschlupfregelung (ASR)."
+  },
+  "DKTR-BRK-005": {
+    "question": "Die Vorderreifen deines Lkw sind ungleichmäßig und einseitig abgenutzt. Worauf kann das hindeuten?",
+    "optionA": "Falsch eingestellte Lenkgeometrie",
+    "optionB": "Zu wenig Luft in den Bremsluftbehältern",
+    "optionC": "Defekter ABS-Radsensor",
+    "optionD": "Schwache Starterbatterie",
+    "explanation": "Ungleichmäßiger oder einseitiger Reifenverschleiß kann auf eine falsch eingestellte Lenkung, defekte Stoßdämpfer oder eine auf den Federn verschobene Achse hindeuten."
+  },
+  "DKTR-BRK-006": {
+    "question": "Das Lenkrad hat spürbares Spiel. Was kann die Ursache sein?",
+    "optionA": "Zu niedriger Reifendruck hinten",
+    "optionB": "Spiel in den Lenkgelenken",
+    "optionC": "Verschlissene Kupplungsscheibe",
+    "optionD": "Zu viel Servoöl",
+    "explanation": "Ursachen sind etwa Spiel im Lenkgestänge, ein locker am Rahmen befestigtes Lenkgetriebe oder Spiel in den vorderen Radlagern oder der Radaufhängung."
+  },
+  "DKTR-BRK-007": {
+    "question": "Die Servolenkung heult beim Lenken. Was ist eine wahrscheinliche Ursache?",
+    "optionA": "Verschlissene Bremsbeläge",
+    "optionB": "Lockere Auspuffhalterung",
+    "optionC": "Zu wenig Servoöl",
+    "optionD": "Eine defekte Lichtmaschine",
+    "explanation": "Ölmangel kann Geräusche in der Servolenkung verursachen. Prüfe den Ölstand im Vorratsbehälter."
+  },
+  "DKTR-BRK-008": {
+    "question": "Welche Aufgabe hat der Kompressor einer Druckluftbremsanlage?",
+    "optionA": "Er fördert das Servoöl",
+    "optionB": "Er trocknet die Luft in den Behältern",
+    "optionC": "Er kühlt die Ansaugluft des Motors",
+    "optionD": "Er baut Luftdruck auf",
+    "explanation": "Der vom Motor angetriebene Kompressor saugt Luft durch einen Filter an und verdichtet sie, um im Vorratskreis Druck aufzubauen. Für die Trocknung sorgt der Lufttrockner."
+  },
+  "DKTR-BRK-009": {
+    "question": "Warum hat eine Druckluftbremsanlage einen Lufttrockner?",
+    "optionA": "Um Eisbildung im Winter zu verhindern",
+    "optionB": "Um den Betriebsdruck zu erhöhen",
+    "optionC": "Um auf langen Fahrten Kraftstoff zu sparen",
+    "optionD": "Um den Kompressor leiser zu machen",
+    "explanation": "Feuchtigkeit in der Druckluft kann im Winter gefrieren und zum Bremsausfall führen. Der Trockner entzieht der Luft die Feuchtigkeit, bevor sie die Behälter erreicht."
+  },
+  "DKTR-BRK-010": {
+    "question": "Du findest Wasser in den Druckluftbehältern. Worauf deutet das hin?",
+    "optionA": "Auf einen verschlissenen Kompressor",
+    "optionB": "Auf einen defekten Lufttrockner",
+    "optionC": "Auf nachstellbedürftige Bremsen",
+    "optionD": "Auf einen überfüllten Druckluftbehälter",
+    "explanation": "Wasser in den Behältern kann auf einen defekten Lufttrockner hinweisen. Ein verschlissener Kompressor zeigt sich dagegen durch eine lange Füllzeit."
+  },
+  "DKTR-BRK-011": {
+    "question": "Wann muss die Warnung vor zu niedrigem Luftdruck einsetzen?",
+    "optionA": "Unter etwa 90 % des Solldrucks",
+    "optionB": "Unter etwa 50 % des Solldrucks",
+    "optionC": "Unter etwa 65 % des Solldrucks",
+    "optionD": "Unter etwa 25 % des Solldrucks",
+    "explanation": "Die Warnung muss einsetzen, wenn der Vorratsdruck unter rund zwei Drittel (65 %) des vom Hersteller angegebenen Bremsdrucks fällt. Oberhalb dieser Schwelle muss sie erlöschen."
+  },
+  "DKTR-BRK-012": {
+    "question": "Der Druckaufbau dauert viel länger als früher. Woran kann das liegen?",
+    "optionA": "An Wasser in den Druckluftbehältern",
+    "optionB": "An einem defekten ALB-Regler",
+    "optionC": "An nachstellbedürftigen Bremsen",
+    "optionD": "An einem verschlissenen Kompressor oder einer Undichtigkeit",
+    "explanation": "Eine lange Füllzeit kann auf einen verschlissenen Kompressor, einen verstopften Luftfilter oder Undichtigkeiten hinweisen. Wasser in den Behältern verkürzt die Füllzeit."
+  },
+  "DKTR-BRK-013": {
+    "question": "Die Füllzeit ist kürzer als sonst, aber bei einer Vollbremsung fällt der Druck stark ab. Woran kann das liegen?",
+    "optionA": "Wasser oder Beulen in den Behältern",
+    "optionB": "Undichter Bremsschlauch",
+    "optionC": "Verstopfter Luftfilter",
+    "optionD": "Verschlissene Bremsbeläge",
+    "explanation": "Wasser oder Einbeulungen verkleinern das Behältervolumen. Die Behälter füllen sich schneller, fassen aber weniger Luft. Deshalb fällt der Druck bei starkem Bremsen deutlich ab."
+  },
+  "DKTR-BRK-014": {
+    "question": "Bei abgestelltem Motor trittst du die Bremse einmal ganz durch. Wie stark sollte der Druck normalerweise höchstens abfallen?",
+    "optionA": "0,1 bar",
+    "optionB": "0,5 bar",
+    "optionC": "1,5 bar",
+    "optionD": "3 bar",
+    "explanation": "In der Regel sollte der Druck dabei um höchstens 0,5 bar sinken. Ein stärkerer Abfall kann bedeuten, dass die Bremsen nachgestellt werden müssen."
+  },
+  "DKTR-BRK-015": {
+    "question": "Deine Bremsen verbrauchen viel mehr Luft als sonst. Was ist eine wahrscheinliche Ursache?",
+    "optionA": "Der Kompressor ist verschlissen",
+    "optionB": "Der Lufttrockner ist ausgefallen",
+    "optionC": "Die Bremsen müssen nachgestellt werden",
+    "optionD": "Der Lkw ist leicht beladen",
+    "explanation": "Erhöhter Luftverbrauch deutet auf einen zu langen Hub der Bremszylinder hin, meist wegen fehlender Nachstellung. Dadurch setzt die Bremswirkung später ein und ist schwächer."
+  },
+  "DKTR-BRK-016": {
+    "question": "Welche Aufgabe hat der ALB-Regler der Druckluftbremsanlage?",
+    "optionA": "Er verhindert das Blockieren der Räder",
+    "optionB": "Er hält den geparkten Lkw fest",
+    "optionC": "Er bremst bei jeder Rückwärtsfahrt",
+    "optionD": "Er passt die Bremskraft an die Beladung an",
+    "explanation": "Der automatisch lastabhängige Bremskraftregler (ALB-Regler) steuert den Bremsdruck je nach Beladung. Das Blockieren der Räder verhindert das ABS."
+  },
+  "DKTR-BRK-017": {
+    "question": "Die Hinterräder blockieren schon bei mäßigem Bremsen. Was kann die Ursache sein?",
+    "optionA": "Ein defekter ALB-Regler",
+    "optionB": "Wasser in den Druckluftbehältern",
+    "optionC": "Zu niedriger Reifendruck hinten",
+    "optionD": "Ein verschlissener Kompressor",
+    "explanation": "Ein falsch eingestellter oder defekter ALB-Regler kann zu viel Druck an die Hinterradbremsen weiterleiten. Dann blockieren die Hinterräder schon bei mäßigem Bremsen."
+  },
+  "DKTR-BRK-018": {
+    "question": "Wie prüfst du eine Druckluftbremsanlage auf Dichtheit?",
+    "optionA": "Aus 30 km/h stark bremsen",
+    "optionB": "Bremse gedrückt halten, Motor abstellen und auf Geräusche achten",
+    "optionC": "Pumpen, bis die Warnleuchte aufleuchtet",
+    "optionD": "Federspeicherbremse lösen und warten",
+    "explanation": "Baue den vollen Betriebsdruck auf, tritt das Bremspedal ganz durch, stelle den Motor ab und achte auf Leckgeräusche. Wenn nichts zischt und der Druck nicht sinkt, ist die Anlage ausreichend dicht."
+  },
+  "DKTR-BRK-019": {
+    "question": "Wie betätigt eine Federspeicherbremse (fjederbremse) die Bremsen?",
+    "optionA": "Durch Luftdruck",
+    "optionB": "Über einen Seilzug am Handhebel",
+    "optionC": "Durch Federkraft",
+    "optionD": "Die Motorbremse hält sie fest",
+    "explanation": "Beim Betätigen des Ventils wirkt eine Feder mechanisch auf die Radbremsen. Beim Anlegen der Bremse entweicht hörbar Luft aus dem Bremszylinder."
+  },
+  "DKTR-BRK-020": {
+    "question": "Wie verzögert die Motorbremse (motorbremse) den Lkw?",
+    "optionA": "Sie bremst alle Räder mit Druckluft",
+    "optionB": "Sie betätigt die Federspeicherbremsen",
+    "optionC": "Sie bremst nur die Vorderachse",
+    "optionD": "Sie sperrt den Abgasweg und unterbricht die Kraftstoffzufuhr",
+    "explanation": "Eine Klappe staut die Abgase, während die Kraftstoffzufuhr unterbrochen wird. Das bremst die Antriebsräder ab."
+  },
+  "DKTR-BRK-021": {
+    "question": "Was macht eine Rückfahrbremse (bakbremse)?",
+    "optionA": "Sie bremst bei Berührung eines Hecksensors",
+    "optionB": "Sie hält den Lkw an Steigungen fest",
+    "optionC": "Sie begrenzt die Rückfahrgeschwindigkeit",
+    "optionD": "Sie löst bei jeder Rückwärtsfahrt Alarm aus",
+    "explanation": "Bei eingelegtem Rückwärtsgang bremst das System den Lkw automatisch mit der Betriebs- oder Feststellbremse ab, sobald die Sensorleiste am Heck berührt wird."
+  },
+  "DKTR-BRK-022": {
+    "question": "Vor dir taucht ein Hindernis auf und das automatische Notbremssystem (AEBS) reagiert. Was tut es zuerst?",
+    "optionA": "Es leitet sofort eine Vollbremsung ein",
+    "optionB": "Es warnt den Fahrer",
+    "optionC": "Es lenkt um das Hindernis herum",
+    "optionD": "Es stellt den Motor ab",
+    "explanation": "Das AEBS warnt zunächst mit Licht, Ton oder Vibration (Kollisionswarnphase). Anschließend kann es die Betriebsbremse betätigen (Notbremsphase)."
+  },
+  "DKTR-BRK-023": {
+    "question": "Bei welcher Straßenneigung muss die Feststellbremse den Lkw halten können?",
+    "optionA": "8 %",
+    "optionB": "12 %",
+    "optionC": "18 %",
+    "optionD": "25 %",
+    "explanation": "Die Feststellbremse muss das Fahrzeug bei 18 % Straßenneigung halten und angelegt bleiben."
+  },
+  "DKTR-BRK-024": {
+    "question": "Wie schnell muss der Kompressor bei einer Anlage ohne Druckmesser leere Behälter so weit füllen, dass die Warnung erlischt?",
+    "optionA": "Innerhalb von 1 Minute",
+    "optionB": "Innerhalb von 10 Minuten",
+    "optionC": "Innerhalb von 30 Sekunden",
+    "optionD": "Innerhalb von 3 Minuten",
+    "explanation": "Ohne Druckmesser muss die Warnleuchte beim Füllen leerer Behälter in weniger als 3 Minuten erlöschen. Mit Druckmesser müssen in dieser Zeit 65 % des Solldrucks erreicht sein."
+  },
+  "DKTR-VEH-001": {
+    "question": "Dein Lkw ist breiter als 2,10 m. Welche zusätzlichen Leuchten braucht er?",
+    "optionA": "Umrissleuchten vorn und hinten",
+    "optionB": "Gelbe Rundumleuchten auf dem Dach",
+    "optionC": "Zusätzliche Fernscheinwerfer",
+    "optionD": "Nebelscheinwerfer vorn",
+    "explanation": "Fahrzeuge über 2,10 m Breite brauchen vorn zwei weiße und hinten zwei rote Umrissleuchten. Sie müssen aus 300 m deutlich sichtbar sein, ohne zu blenden."
+  },
+  "DKTR-VEH-002": {
+    "question": "Dein Lkw ist länger als 6 m. Was braucht er an den Seiten?",
+    "optionA": "Rote Rückstrahler und rote Seitenmarkierungsleuchten",
+    "optionB": "Gelbe Rückstrahler und Seitenmarkierungsleuchten",
+    "optionC": "Weiße Leuchten entlang der Seiten",
+    "optionD": "Gestreifte Tafeln entlang der Seiten",
+    "explanation": "Bei Fahrzeugen über 6 m Länge müssen zugelassene gelbe Rückstrahler und Seitenmarkierungsleuchten über die Fahrzeugseiten verteilt sein."
+  },
+  "DKTR-VEH-003": {
+    "question": "Aus welcher Entfernung hinter dem Lkw muss das beleuchtete Kennzeichen lesbar sein?",
+    "optionA": "Mindestens 5 m",
+    "optionB": "Mindestens 50 m",
+    "optionC": "Mindestens 20 m",
+    "optionD": "Mindestens 100 m",
+    "explanation": "Die Kennzeichenleuchte muss das hintere Kennzeichen mit weißem Licht so beleuchten, dass es aus mindestens 20 m Entfernung lesbar ist."
+  },
+  "DKTR-VEH-004": {
+    "question": "Welche Heckmarkierung braucht ein Lkw?",
+    "optionA": "Dreieckige rote Rückstrahler",
+    "optionB": "Eine gelbe Rundumleuchte",
+    "optionC": "Einfache weiße Rückstrahler am Heck",
+    "optionD": "Rot-gelb gestreifte Tafeln",
+    "explanation": "Am Heck müssen zugelassene reflektierende Tafeln mit roten und gelben Diagonalstreifen vorschriftsmäßig angebracht sein."
+  },
+  "DKTR-VEH-005": {
+    "question": "Welche Form dürfen die roten Rückstrahler am Lkw-Heck nicht haben?",
+    "optionA": "Dreieckig",
+    "optionB": "Rund",
+    "optionC": "Quadratisch",
+    "optionD": "Rechteckig",
+    "explanation": "Die roten Rückstrahler am Heck müssen zugelassen und gekennzeichnet sein und dürfen keine Dreiecksform haben."
+  },
+  "DKTR-VEH-006": {
+    "question": "Warum muss die Batterie befestigt und entweder abgedeckt oder sicher untergebracht sein?",
+    "optionA": "Damit sie im Winter warm bleibt",
+    "optionB": "Damit kein Kurzschluss entsteht",
+    "optionC": "Damit sie schneller lädt",
+    "optionD": "Damit die Sicherungen länger halten",
+    "explanation": "Die Batterie muss so befestigt und untergebracht oder abgedeckt sein, dass kein Kurzschluss entstehen kann. Sicherungen schützen die elektrische Anlage vor Bränden."
+  },
+  "DKTR-VEH-007": {
+    "question": "Wie müssen die Bremsleuchten im Vergleich zu den Schlussleuchten leuchten?",
+    "optionA": "Gleich hell",
+    "optionB": "Gelb statt rot",
+    "optionC": "Deutlich heller",
+    "optionD": "Blinkend statt dauerhaft",
+    "explanation": "Bremsleuchten müssen deutlich heller als Schlussleuchten sein, damit der nachfolgende Verkehr sofort erkennt, dass du bremst."
+  },
+  "DKTR-VEH-008": {
+    "question": "Welche Anforderung gilt für die Reifen derselben Achse?",
+    "optionA": "Gleiche Marke und gleiches Profilbild",
+    "optionB": "Höchstens ein Jahr Altersunterschied",
+    "optionC": "Exakt gleiche Profiltiefe",
+    "optionD": "Gleiche Größe und Bauart",
+    "explanation": "Die Reifen derselben Achse müssen in Abmessungen und Bauart übereinstimmen und zur Felge passen."
+  },
+  "DKTR-VEH-009": {
+    "question": "Welchen Wert muss die Tragfähigkeit aller Reifen einer Achse zusammen mindestens erreichen?",
+    "optionA": "Die zulässige Achslast",
+    "optionB": "Das Gesamtgewicht des Lkw",
+    "optionC": "Das Gewicht der heutigen Ladung",
+    "optionD": "Die halbe zulässige Achslast",
+    "explanation": "Die Tragfähigkeiten der Reifen einer Achse müssen zusammen mindestens der zulässigen Achslast entsprechen. Die Tragfähigkeit steht in der Reifenkennzeichnung."
+  },
+  "DKTR-VEH-010": {
+    "question": "Du hebst eine Achse eines Doppelachsaggregats an. Was passiert mit der Achse, die auf der Straße bleibt?",
+    "optionA": "Sie trägt weniger Gewicht",
+    "optionB": "Sie trägt mehr Gewicht",
+    "optionC": "Ihre Belastung bleibt gleich",
+    "optionD": "Sie hebt ebenfalls ab",
+    "explanation": "Beim Anheben steigt die Last auf der anderen Achse. Das kann die Haftung auf glatter Straße verbessern, verändert aber das Fahrverhalten."
+  },
+  "DKTR-VEH-011": {
+    "question": "Du fährst mit einer angehobenen Achse eines Doppelachsaggregats. Was darf dabei nicht passieren?",
+    "optionA": "Du fährst schneller als 50 km/h",
+    "optionB": "Du fährst auf nasser oder vereister Straße",
+    "optionC": "Andere Achsen überschreiten ihre zulässige Last",
+    "optionD": "Du fährst durch enge Kurven",
+    "explanation": "Bei angehobener Achse darf die jeweils zulässige Höchstlast der übrigen Achsen nicht überschritten werden."
+  },
+  "DKTR-VEH-012": {
+    "question": "Aus einem Stoßdämpfer tritt Öl aus. Worauf deutet das hin?",
+    "optionA": "Zu viel Motoröl",
+    "optionB": "Zu viel Servoöl",
+    "optionC": "Undichte Luftfedern",
+    "optionD": "Defekter Stoßdämpfer",
+    "explanation": "Ölaustritt weist auf einen defekten Stoßdämpfer hin. Verschlissene Stoßdämpfer können auch ungleichmäßigen Reifenverschleiß verursachen."
+  },
+  "DKTR-VEH-013": {
+    "question": "Du hörst ein Zischen an einem Luftfederbalg und der Lkw neigt sich zur Seite. Was ist die Ursache?",
+    "optionA": "Eine undichte Luftfeder",
+    "optionB": "Ein defekter ALB-Regler",
+    "optionC": "Zu niedriger Druck in einem Reifen",
+    "optionD": "Eine gebrochene Blattfeder",
+    "explanation": "Undichte Luftfederbälge zischen. Bei einem größeren Leck neigt sich das Fahrzeug zur Seite und verbraucht erheblich mehr Luft. Das kann am Druckmesser erkennbar sein."
+  },
+  "DKTR-VEH-014": {
+    "question": "Über den Fahrzeugrahmen ziehen sich Roststreifen. Worauf können sie hindeuten?",
+    "optionA": "Normalen Oberflächenverschleiß",
+    "optionB": "Einen Riss im Rahmen",
+    "optionC": "Zu wenig Schmierfett",
+    "optionD": "Zu hohen Reifendruck",
+    "explanation": "Lackrisse oder gehäufte Roststreifen am Rahmen oder an den Federn können auf einen Bruch hinweisen. Rost um Schrauben und Nieten deutet auf gelockerte Verbindungen hin."
+  },
+  "DKTR-VEH-015": {
+    "question": "Wo ist ein Reifenplatzer am gefährlichsten?",
+    "optionA": "An einer angehobenen Achse",
+    "optionB": "An einem hinteren Zwillingsrad",
+    "optionC": "An einer gelenkten Achse",
+    "optionD": "An einer Anhängerachse",
+    "explanation": "Reifen platzen meist bei hoher Geschwindigkeit. An gelenkten Achsen sind die Folgen am schwersten, weil du die Kontrolle über die Lenkung verlieren kannst."
+  },
+  "DKTR-VEH-016": {
+    "question": "Beim Gasgeben steigt die Motordrehzahl, aber der Lkw wird nicht schneller. Was ist los?",
+    "optionA": "Der Lufttrockner ist ausgefallen",
+    "optionB": "Der Geschwindigkeitsbegrenzer ist aktiv",
+    "optionC": "Die Differenzialsperre ist eingelegt",
+    "optionD": "Die Kupplung rutscht",
+    "explanation": "Steigt die Drehzahl ohne entsprechenden Geschwindigkeitsanstieg, überträgt die Kupplung die Motorleistung nicht richtig. Das deutet auf einen Kupplungsdefekt hin."
+  },
+  "DKTR-VEH-017": {
+    "question": "Warum musst du bei Frost den richtigen Dieselkraftstoff verwenden?",
+    "optionA": "Falscher Diesel kann den Filter verstopfen",
+    "optionB": "Sommerdiesel liefert mehr Leistung",
+    "optionC": "Falscher Diesel lässt die Bremsen einfrieren",
+    "optionD": "Winterdiesel überhitzt den Motor",
+    "explanation": "Bei Frost kann ungeeigneter Diesel den Kraftstofffilter und die Leitungen zwischen Tank und Motor verstopfen."
+  },
+  "DKTR-VEH-018": {
+    "question": "Wann springt ein Dieselmotor normalerweise erst nach dem Entlüften der Kraftstoffanlage wieder an?",
+    "optionA": "Nach einer kalten Nacht im Freien",
+    "optionB": "Wenn du den Tank leer gefahren hast",
+    "optionC": "Nach einer langen Autobahnfahrt",
+    "optionD": "Nach dem Tanken an der Zapfsäule",
+    "explanation": "Luft kann in die Kraftstoffanlage gelangen, wenn du den Tank leer fährst, nach längerem Stillstand, nach dem Öffnen der Anlage oder bei einem Defekt. Entlüfte sie nach Betriebsanleitung."
+  },
+  "DKTR-VEH-019": {
+    "question": "Was bewirkt die Differenzialsperre?",
+    "optionA": "Sie ermöglicht unterschiedliche Raddrehzahlen",
+    "optionB": "Sie fixiert die Lenkung in Geradeausstellung",
+    "optionC": "Sie erzwingt gleiche Drehzahlen beider Räder",
+    "optionD": "Sie hält den geparkten Lkw fest",
+    "explanation": "Die Sperre hebt die Ausgleichswirkung des Differenzials auf. Die Antriebsräder können sich nur gleich schnell drehen. Das wirkt dem Durchdrehen bei unterschiedlicher Haftung entgegen."
+  },
+  "DKTR-VEH-020": {
+    "question": "Wann darfst du die Differenzialsperre ein- oder ausschalten?",
+    "optionA": "Nur in Kurven",
+    "optionB": "Nur über 50 km/h",
+    "optionC": "Nur beim Rückwärtsfahren",
+    "optionD": "Im Stand oder bei Geradeausfahrt",
+    "explanation": "Schalte sie im Stand oder bei Geradeausfahrt, wenn beide Räder gleich gut haften und sich gleich schnell drehen."
+  },
+  "DKTR-VEH-021": {
+    "question": "Auf welche Höchstgeschwindigkeit muss der Geschwindigkeitsbegrenzer eines Lkw eingestellt sein?",
+    "optionA": "90 km/h",
+    "optionB": "80 km/h",
+    "optionC": "100 km/h",
+    "optionD": "110 km/h",
+    "explanation": "Lkw müssen einen Geschwindigkeitsbegrenzer haben, der so eingestellt ist, dass 90 km/h nicht überschritten werden."
+  },
+  "DKTR-VEH-022": {
+    "question": "Was ist die Aufgabe der Antriebsschlupfregelung (ASR)?",
+    "optionA": "Blockieren der Räder verhindern",
+    "optionB": "Durchdrehen der Räder verhindern",
+    "optionC": "Abstand zum vorausfahrenden Auto halten",
+    "optionD": "Höchstgeschwindigkeit des Lkw begrenzen",
+    "explanation": "Die ASR verhindert beim Anfahren und während der Fahrt, dass die Antriebsräder durchdrehen. Eine Kontrollleuchte zeigt ihren Eingriff an."
+  },
+  "DKTR-VEH-023": {
+    "question": "Du näherst dich einer Ampel und rechnest damit, anhalten zu müssen. Wie sparst du am meisten Kraftstoff?",
+    "optionA": "Tempo halten und spät bremsen",
+    "optionB": "Im Leerlauf bis zur Haltlinie rollen",
+    "optionC": "Früh vom Gas gehen und mit eingelegtem Gang rollen",
+    "optionD": "Beschleunigen, um noch bei Gelb durchzukommen",
+    "explanation": "Schätze frühzeitig ab, ob du anhalten musst. Passe dein Tempo auf dem letzten Stück an und nutze beim Rollen mit eingelegtem Gang die Motorbremswirkung. So vermeidest du hohes Tempo mit anschließendem starkem Bremsen."
+  },
+  "DKTR-VEH-024": {
+    "question": "Du verlangsamst vor einer Kreuzung aus 70 km/h. Was spart am meisten Kraftstoff?",
+    "optionA": "Mit getretener Kupplung rollen",
+    "optionB": "Spät und stark bremsen",
+    "optionC": "Früh in den Leerlauf schalten",
+    "optionD": "Die Motorbremswirkung nutzen",
+    "explanation": "Wenn du das Gaspedal ganz loslässt und die Motorbremswirkung nutzt, verbrauchst du weniger Kraftstoff als beim Rollen mit getretener Kupplung."
+  },
+  "DKTR-BOD-001": {
+    "question": "Du musst unter der angehobenen Ladefläche eines Kippers arbeiten. Was musst du zuerst tun?",
+    "optionA": "Die Ladefläche mit Stützen sichern",
+    "optionB": "Die Warnblinkanlage einschalten",
+    "optionC": "Die Heckklappe herunterklappen",
+    "optionD": "Die Differenzialsperre einlegen",
+    "explanation": "Bei Arbeiten unter der angehobenen Kippfläche muss diese mit Stützen oder ähnlichen Mitteln gesichert sein. Während der Fahrt müssen die Kippverriegelungen eingerastet sein."
+  },
+  "DKTR-BOD-002": {
+    "question": "In welcher Stellung muss sich die Ladebordwand während der Fahrt befinden?",
+    "optionA": "Abgesenkt als Verlängerung der Ladefläche",
+    "optionB": "Für den Transport hochgeklappt",
+    "optionC": "Halb geöffnet",
+    "optionD": "Auf Höhe der Ladefläche",
+    "explanation": "Während der Fahrt darf die Ladebordwand die Ladefläche nicht verlängern. Sie muss in die vom Hersteller vorgeschriebene Transportstellung hochgeklappt sein."
+  },
+  "DKTR-BOD-003": {
+    "question": "Hinter der Ladefläche ist ein Ladekran montiert. Wie kann sich der Lkw bei Leerfahrt verhalten?",
+    "optionA": "Er neigt zum Untersteuern",
+    "optionB": "Er bremst viel besser",
+    "optionC": "Er neigt zum Übersteuern",
+    "optionD": "Die Lenkung wird schwergängig",
+    "explanation": "Ein Kran hinter der Ladefläche verlagert den Schwerpunkt nach hinten. Dadurch ist der leere Lkw weniger spurtreu und neigt zum Übersteuern."
+  },
+  "DKTR-BOD-004": {
+    "question": "Wie weit vor dem hintersten Punkt eines gewöhnlichen Lkw darf der hintere Unterfahrschutz liegen?",
+    "optionA": "Höchstens 0,7 m",
+    "optionB": "Höchstens 1,0 m",
+    "optionC": "Höchstens 0,1 m",
+    "optionD": "Höchstens 0,3 m",
+    "explanation": "Der hintere Unterfahrschutz darf höchstens 0,3 m vom hintersten Fahrzeugpunkt entfernt sein. Bei einem von hinten aufgenommenen Wechselaufbau sind bis zu 0,7 m zulässig."
+  },
+  "DKTR-BOD-005": {
+    "question": "Wie oft ist die gesetzliche Hauptprüfung bei Kippaufbauten, Ladebordwänden, Ladekranen oder Wechseleinrichtungen vorgeschrieben?",
+    "optionA": "Mindestens alle 12 Monate",
+    "optionB": "Mindestens alle 24 Monate",
+    "optionC": "Mindestens alle 6 Monate",
+    "optionD": "Mindestens alle 36 Monate",
+    "explanation": "Ein Lieferant oder Sachkundiger muss bei diesen Einrichtungen mindestens alle 12 Monate die gesetzlich vorgeschriebene Hauptprüfung durchführen."
+  },
+  "DKTR-BOD-006": {
+    "question": "Auf der Ladefläche steht ein Tank mit 4 m³ Volumen. Woran muss er befestigt werden?",
+    "optionA": "An den Querträgern der Ladefläche",
+    "optionB": "Am Fahrzeugrahmen oder Hilfsrahmen",
+    "optionC": "An den Seitenwänden",
+    "optionD": "An der hinteren Bordwand",
+    "explanation": "Tanks auf der Ladefläche müssen ab 4 m³ am Fahrzeugrahmen oder Hilfsrahmen befestigt sein. Bei kleineren Tanks ist mindestens eine Befestigung an den Querträgern der Ladefläche nötig."
+  },
+  "DKTR-BOD-007": {
+    "question": "Du transportierst einen hohen Container. Wie verändert sich das Fahrverhalten?",
+    "optionA": "Die Haftung in Kurven wird besser",
+    "optionB": "Seitenwind wirkt sich weniger aus",
+    "optionC": "Die Kippgefahr steigt",
+    "optionD": "Die Bremswege werden kürzer",
+    "explanation": "Ein Container, Tank oder anderer hoher Aufbau erhöht den Schwerpunkt. Das verändert das Fahrverhalten und erhöht die Kippgefahr in Kurven."
+  },
+  "DKTR-BOD-008": {
+    "question": "Wann ist rechts am Lkw ein Nahbereichsspiegel vorgeschrieben?",
+    "optionA": "Nur bei Lkw über 18 t",
+    "optionB": "Nur auf der linken Seite",
+    "optionC": "Nur im Anhängerbetrieb",
+    "optionD": "Wenn er in 2 m Höhe angebracht werden kann",
+    "explanation": "Lkw brauchen rechts einen Weitwinkel- und einen Nahbereichsspiegel. Der Nahbereichsspiegel ist nur vorgeschrieben, wenn er mindestens 2 m über der Fahrbahn montiert werden kann."
+  },
+  "DKTR-BOD-009": {
+    "question": "Über welchem zulässigen Gesamtgewicht brauchen neuere Lkw einen Frontspiegel?",
+    "optionA": "7.500 kg",
+    "optionB": "3.500 kg",
+    "optionC": "12.000 kg",
+    "optionD": "18.000 kg",
+    "explanation": "Neuere Lkw über 7.500 kg zulässigem Gesamtgewicht brauchen einen Frontspiegel. Er muss die Sicht auf mindestens 2 m vor dem Fahrzeug und auf die rechte vordere Ecke ermöglichen."
+  },
+  "DKTR-BOD-010": {
+    "question": "Was erkennst du mit einem Spiegel für den toten Winkel rechts am Lkw besser?",
+    "optionA": "Links überholende Autos",
+    "optionB": "Radfahrer rechts neben dir",
+    "optionC": "Das Heck eines Anhängers",
+    "optionD": "Weit hinter dir fahrenden Verkehr",
+    "explanation": "Der Spiegel hilft dir, Radfahrer rechts neben dem Lkw zu erkennen. Dort passieren viele schwere Unfälle beim Rechtsabbiegen."
+  },
+  "DKTR-BOD-011": {
+    "question": "Wie groß muss die Spiegelfläche eines konvexen Außenspiegels mindestens sein?",
+    "optionA": "300 cm²",
+    "optionB": "100 cm²",
+    "optionC": "200 cm²",
+    "optionD": "500 cm²",
+    "explanation": "Jeder gewölbte Außenspiegel braucht mindestens 200 cm² Spiegelfläche, jeder plane mindestens 300 cm²."
+  },
+  "DKTR-BOD-012": {
+    "question": "Wie oft muss eine zugelassene Werkstatt den Fahrtenschreiber prüfen?",
+    "optionA": "Mindestens jährlich",
+    "optionB": "Mindestens alle fünf Jahre",
+    "optionC": "Mindestens alle sechs Monate",
+    "optionD": "Mindestens alle zwei Jahre",
+    "explanation": "Eine zugelassene Werkstatt muss den Fahrtenschreiber mindestens alle zwei Jahre prüfen und dabei auch das Einbauschild erneuern."
+  },
+  "DKTR-BOD-013": {
+    "question": "Über welchem zulässigen Gesamtgewicht ist ab dem 1. Juli 2026 im grenzüberschreitenden Verkehr oder bei Kabotage ein Fahrtenschreiber vorgeschrieben?",
+    "optionA": "2.500 kg",
+    "optionB": "3.500 kg",
+    "optionC": "7.500 kg",
+    "optionD": "1.500 kg",
+    "explanation": "Über 3.500 kg sind Fahrtenschreiber vorgeschrieben. Ab dem 1. Juli 2026 gilt die Pflicht im grenzüberschreitenden Verkehr und bei Kabotage bereits über 2.500 kg."
+  },
+  "DKTR-BOD-014": {
+    "question": "Darfst du bei grenzüberschreitenden Fahrten noch einen analogen Fahrtenschreiber verwenden?",
+    "optionA": "Ja, wenn er verplombt und geprüft ist",
+    "optionB": "Nein, nur innerhalb Dänemarks",
+    "optionC": "Ja, bis er kaputtgeht",
+    "optionD": "Ja, mit einem Ausdruck",
+    "explanation": "Nach den Nachrüstvorschriften dürfen analoge Fahrtenschreiber nur noch für Fahrten innerhalb Dänemarks verwendet werden, nicht mehr für grenzüberschreitende Fahrten."
+  },
+  "DKTR-BOD-015": {
+    "question": "Du willst einen Deichselanhänger ankuppeln. Wie muss dessen Feststellbremse eingestellt sein, bevor du rückwärts heranfährst?",
+    "optionA": "Sie muss gelöst sein",
+    "optionB": "Das ist unerheblich",
+    "optionC": "Sie muss angezogen sein",
+    "optionD": "Sie muss aufgepumpt sein",
+    "explanation": "Prüfe vor dem Ankuppeln, ob die Feststellbremse des Anhängers angezogen ist. Löse sie erst, wenn Leitungen, Stecker und Beleuchtung angeschlossen und geprüft sind."
+  },
+  "DKTR-BOD-016": {
+    "question": "Die Last am Königszapfen übersteigt die zulässige Sattellast. Was solltest du tun?",
+    "optionA": "Die überschüssige Ladung nach hinten verlagern",
+    "optionB": "Die Stützbeine absenken",
+    "optionC": "Den Reifendruck erhöhen",
+    "optionD": "Vorn Ladung abladen",
+    "explanation": "Entferne vorn am Sattelanhänger so viel Ladung, wie das Übergewicht ausmacht. Beim Verlagern nach hinten könnte die zulässige Achslast des Anhängers überschritten werden."
+  },
+  "DKTR-HAN-001": {
+    "question": "Warum läuft ein Lkw meist sehr stabil geradeaus?",
+    "optionA": "Wegen seines Gewichts und langen Radstands",
+    "optionB": "Wegen seiner breiten Reifen und weichen Federn",
+    "optionC": "Wegen seiner Luftfederung",
+    "optionD": "Wegen seiner Servolenkung",
+    "explanation": "Durch ihr hohes Gewicht und ihren langen Radstand sind Lkw meist sehr spurtreu und weniger seitenwindempfindlich."
+  },
+  "DKTR-HAN-002": {
+    "question": "Welcher Lkw wird bei starkem Seitenwind am ehesten aus der Spur gedrückt?",
+    "optionA": "Ein mit Kies beladener Kipper",
+    "optionB": "Ein leerer Lkw mit hohem Kofferaufbau",
+    "optionC": "Ein niedriger Pritschenwagen mit Stahl",
+    "optionD": "Ein voller Tankwagen",
+    "explanation": "Hohe Lkw mit sehr leichter Ladung und leere Lkw mit hohem Kofferaufbau können empfindlich auf Seitenwind reagieren."
+  },
+  "DKTR-HAN-003": {
+    "question": "Warum kann ein Lkw-Fahrer die Hupe eines anderen Fahrers überhören?",
+    "optionA": "Die Spiegel schirmen den Schall ab",
+    "optionB": "Der Motor sitzt hinten",
+    "optionC": "Das Fahrerhaus ist schallgedämmt",
+    "optionD": "Die Scheiben sind getönt",
+    "explanation": "In schallgedämmten Fahrerhäusern sind Warnsignale unter Umständen schwer zu hören. Verlass dich deshalb nicht darauf, dass dein Hupen gehört wird."
+  },
+  "DKTR-HAN-004": {
+    "question": "Ladung oder Kofferaufbau verdecken die Heckscheibe des Fahrerhauses. Was bedeutet das?",
+    "optionA": "Das Fahrerhaus bleibt kühler",
+    "optionB": "Die Seitenspiegel funktionieren viel besser",
+    "optionC": "Die toten Winkel werden kleiner",
+    "optionD": "Du hast keine direkte Sicht nach hinten",
+    "explanation": "Ist die Heckscheibe durch Ladung oder Aufbau verdeckt, kannst du nicht direkt nach hinten sehen. Du bist auf die Spiegel angewiesen."
+  },
+  "DKTR-HAN-005": {
+    "question": "Wie beeinflussen die großen Außenspiegel eines Lkw die Sicht nach vorn?",
+    "optionA": "Sie vergrößern die toten Winkel",
+    "optionB": "Sie beseitigen die toten Winkel vorn",
+    "optionC": "Sie haben keinen Einfluss auf die Sicht nach vorn",
+    "optionD": "Sie zeigen die Straße vor dir",
+    "explanation": "Die großen Außenspiegel vergrößern die toten Winkel nach vorn. Darin können Fußgänger oder Radfahrer verborgen sein."
+  },
+  "DKTR-HAN-006": {
+    "question": "Dir kommt ein Lkw mit besonders breiter, speziell gekennzeichneter Ladung entgegen. Ein Begleitfahrzeug fährt voraus. Was darf es tun?",
+    "optionA": "Den Lkw bei Bedarf abschleppen",
+    "optionB": "Den übrigen Verkehr regeln",
+    "optionC": "Für dich überholen",
+    "optionD": "Deinen Führerschein kontrollieren",
+    "explanation": "Lkw mit außergewöhnlich großer, besonders gekennzeichneter Ladung können von einem Fahrzeug begleitet werden, das den Verkehr regeln darf. Befolge seine Zeichen."
+  },
+  "DKTR-HAN-007": {
+    "question": "Wie beschleunigen Elektro-Lkw im Allgemeinen im Vergleich zu beladenen Diesel-Lkw?",
+    "optionA": "Meist schlechter",
+    "optionB": "Etwa gleich gut",
+    "optionC": "Meist besser",
+    "optionD": "Nur bergauf besser",
+    "explanation": "Beladene Lkw beschleunigen im Vergleich zu Pkw langsam. Elektro-Lkw haben im Allgemeinen eine bessere Beschleunigung."
+  },
+  "DKTR-HAN-008": {
+    "question": "Ein Lkw mit Anhänger bremst auf glatter Straße bergab stark. Was kann passieren?",
+    "optionA": "Der Anhänger bremst den Lkw ab",
+    "optionB": "Der Lkw lässt sich viel leichter lenken",
+    "optionC": "Der Anhänger bleibt in der Spur",
+    "optionD": "Der Anhänger stellt sich quer zur Fahrbahn",
+    "explanation": "Bei Glätte oder starkem Bremsen bergab kann der Anhänger leicht ins Schleudern geraten und sich quer über die Fahrbahn stellen."
+  },
+  "DKTR-HAN-009": {
+    "question": "Wie wirkt sich ein angekuppelter Anhänger auf die Spurtreue eines Lkw aus?",
+    "optionA": "Er kann sie verringern",
+    "optionB": "Er verbessert sie immer",
+    "optionC": "Er hat keinerlei Einfluss",
+    "optionD": "Er wirkt sich nur bei Leerfahrt aus",
+    "explanation": "Lkw sind sehr spurtreu. Mit einem Anhänger kann die Richtungsstabilität sinken und der Zug ins Pendeln geraten."
+  },
+  "DKTR-HAN-010": {
+    "question": "Ein Traktor mit einem Greifer am Frontlader gerät während der Fahrt ins Wippen. Was kann passieren?",
+    "optionA": "Er beschleunigt schneller",
+    "optionB": "Die Vorderräder verlieren die Bodenhaftung",
+    "optionC": "Die Bremsen wirken besser",
+    "optionD": "Die Hinterräder heben von der Straße ab",
+    "explanation": "Ein Traktor mit vorstehendem Frontgreifer kann während der Fahrt so stark wippen, dass die Vorderräder den Bodenkontakt verlieren. Dadurch ist seine Lenkfähigkeit erheblich eingeschränkt."
+  },
+  "DKTR-HAN-011": {
+    "question": "Wie viele Anhänger darf ein Traktor gleichzeitig ziehen?",
+    "optionA": "Nur 1",
+    "optionB": "Bis zu 3",
+    "optionC": "Bis zu 2",
+    "optionD": "Auf öffentlichen Straßen keinen",
+    "explanation": "Ein Traktor darf bis zu zwei Anhänger ziehen. Berücksichtige die Länge des Gespanns, bevor du überholst."
+  },
+  "DKTR-HAN-012": {
+    "question": "Ein Radfahrer transportiert ein Kind und schwere Taschen bei starkem Seitenwind. Womit solltest du rechnen?",
+    "optionA": "Er fährt stabiler als sonst",
+    "optionB": "Er fährt schneller als sonst",
+    "optionC": "Er bremst besser als sonst",
+    "optionD": "Er schwankt stärker als sonst",
+    "explanation": "Mit großem oder schwerem Gepäck oder mit Kindern auf dem Fahrrad nehmen Seitenwindempfindlichkeit und Schwanken deutlich zu. Halte mehr Abstand."
+  },
+  "DKTR-HAN-013": {
+    "question": "Welches Moped kann ganz ohne Kennzeichen unterwegs sein?",
+    "optionA": "Ein älteres kleines Moped mit 30 km/h",
+    "optionB": "Jedes große Moped mit 45 km/h",
+    "optionC": "Jedes Elektromoped",
+    "optionD": "Ein Moped mit Beiwagen",
+    "explanation": "Mopeds lassen sich anhand von Größe und Farbe des Kennzeichens von kleinen Motorrädern unterscheiden. Ältere kleine Mopeds (30 km/h) haben kein Kennzeichen."
+  },
+  "DKTR-HAN-014": {
+    "question": "Ein großes Moped fährt langsam am rechten Fahrbahnrand. Womit könntest du es verwechseln?",
+    "optionA": "Mit einem Motorrad mit Beiwagen",
+    "optionB": "Mit einem kleinen Moped",
+    "optionC": "Mit einem Radfahrer",
+    "optionD": "Mit einem Traktor",
+    "explanation": "Große Mopeds halten sich meist rechts, weil sie langsamer als der übrige Verkehr sind. Dadurch werden sie leicht mit kleinen Mopeds verwechselt."
+  },
+  "DKTR-HAN-015": {
+    "question": "Wie alt musst du in der Regel sein, um einen E-Scooter oder ein selbstbalancierendes Board zu fahren, und was musst du tragen?",
+    "optionA": "Mindestens 18 Jahre, mit Warnweste",
+    "optionB": "Mindestens 12 Jahre, mit Helm",
+    "optionC": "Mindestens 15 Jahre, mit Helm",
+    "optionD": "Beliebiges Alter, mit Beleuchtung",
+    "explanation": "Wer E-Scooter oder selbstbalancierende Fahrzeuge fährt, muss grundsätzlich mindestens 15 Jahre alt sein und einen Fahrradhelm tragen."
+  },
+  "DKTR-HAN-016": {
+    "question": "Ein Lieferwagen zieht einen großen Anhänger. Wie viel Platz kann er zum Abbiegen brauchen?",
+    "optionA": "Weniger als ein Kleinwagen",
+    "optionB": "Genauso viel wie ohne Anhänger",
+    "optionC": "Nie mehr als einen Fahrstreifen",
+    "optionD": "So viel wie ein großer Lkw",
+    "explanation": "Autos mit großem Anhänger können beim Manövrieren so viel Platz wie große Lkw brauchen. Das Gespann kann außerdem ins Pendeln geraten."
+  },
+  "DKTR-DRV-001": {
+    "question": "Plötzlich entsteht eine Gefahr. Worauf kommt es am meisten an?",
+    "optionA": "Richtig und sicher reagieren",
+    "optionB": "So schnell wie möglich reagieren",
+    "optionC": "Bremsen, bevor du nachdenkst",
+    "optionD": "Sofort hupen",
+    "explanation": "Eine richtige und sichere Reaktion ist wichtiger als eine blitzschnelle, die falsch sein könnte."
+  },
+  "DKTR-DRV-002": {
+    "question": "Nach einer langen Autobahnfahrt kommst du in einen Bereich mit Tempo 50. Welche Gefahr besteht?",
+    "optionA": "Du überschätzt dein Tempo",
+    "optionB": "Du unterschätzt dein Tempo",
+    "optionC": "Du verlierst Luftdruck",
+    "optionD": "Du blendest den Gegenverkehr",
+    "explanation": "Nach längerer schneller Fahrt unterschätzen die meisten Fahrer beim Verlangsamen ihr Tempo. Dieser Gewöhnungseffekt heißt Geschwindigkeitsblindheit. Prüfe den Tacho."
+  },
+  "DKTR-DRV-003": {
+    "question": "Die Bildschirme im Fahrerhaus zeigen während der Fahrt ständig neue Informationen an. Was solltest du tun?",
+    "optionA": "Jede Meldung sofort lesen",
+    "optionB": "Die Helligkeit erhöhen",
+    "optionC": "Weniger anzeigen lassen oder die Bildschirme ausschalten",
+    "optionD": "Alle paar Sekunden hinsehen",
+    "explanation": "Bildschirme können vom Verkehr ablenken, besonders bei ständig neuen Informationen. Begrenze die Anzeige oder schalte den Bildschirm aus."
+  },
+  "DKTR-DRV-004": {
+    "question": "Eine ältere Frau wartet am Zebrastreifen. Wie verhalten sich viele ältere Fußgänger?",
+    "optionA": "Sie warten, bis alle Autos vorbei sind",
+    "optionB": "Sie winken zuerst die Fahrer durch",
+    "optionC": "Sie überqueren die Straße nur an Ampeln",
+    "optionD": "Sie gehen über die Straße, ohne sich umzusehen",
+    "explanation": "Viele ältere Menschen halten Zebrastreifen für besonders sicher und überqueren die Straße dort oft, ohne sich umzusehen."
+  },
+  "DKTR-DRV-005": {
+    "question": "Was fällt jungen, unerfahrenen Fahrern typischerweise schwer?",
+    "optionA": "Das Tempo an die Bedingungen anzupassen",
+    "optionB": "Bei plötzlicher Gefahr schnell zu reagieren",
+    "optionC": "Nachts gut zu sehen",
+    "optionD": "Übertriebene Vorsicht abzulegen",
+    "explanation": "Junge Fahrer haben die beste Wahrnehmung und Reaktionsfähigkeit. Ihre mangelnde Erfahrung zeigt sich vor allem beim Anpassen des Tempos und beim kritischen Einschätzen anderer Verkehrsteilnehmer."
+  },
+  "DKTR-DRV-006": {
+    "question": "Warum übersieht man vom Lkw aus leicht E-Scooter und andere kleine motorisierte Fahrzeuge?",
+    "optionA": "Sie fahren immer auf dem Gehweg",
+    "optionB": "Sie sind leise und haben tief sitzende Leuchten",
+    "optionC": "Sie sind breiter als Fahrräder",
+    "optionD": "Sie haben keine Bremsen",
+    "explanation": "Kleine motorisierte Fahrzeuge sind oft lautlos, ihre Leuchten und Rückstrahler sitzen tief. Daher übersieht man sie leicht und unterschätzt oft ihre Geschwindigkeit."
+  },
+  "DKTR-DRV-007": {
+    "question": "Auf einer Straße mit zwei Fahrstreifen in deiner Richtung nähert sich von hinten ein Einsatzfahrzeug mit Sirene. Du fährst links. Was solltest du tun?",
+    "optionA": "Auf den rechten Fahrstreifen wechseln",
+    "optionB": "An Ort und Stelle anhalten",
+    "optionC": "Weiter nach links fahren",
+    "optionD": "Beschleunigen, um Platz zu machen",
+    "explanation": "Auf dem ersten Fahrstreifen weichen die Fahrer nach rechts aus, auf dem zweiten nach links. So bleibt in der Mitte eine Gasse frei."
+  },
+  "DKTR-DRV-008": {
+    "question": "Du fährst seit Stunden auf einer eintönigen, geraden Straße. Welche Gefahr besteht?",
+    "optionA": "Deine Bremsen verschleißen viel schneller",
+    "optionB": "Deine Spiegel verstellen sich",
+    "optionC": "Dein Kraftstoffverbrauch steigt",
+    "optionD": "Deine Aufmerksamkeit lässt nach",
+    "explanation": "Lange monotone Fahrten können die Aufmerksamkeit verringern. Plane Pausen ein und beobachte immer wieder das Verkehrsgeschehen um dich herum."
+  },
+  "DKTR-DRV-009": {
+    "question": "Nach langer Trockenheit regnet es zum ersten Mal. Wie verändert sich die Fahrbahn?",
+    "optionA": "Sie wird schmierig",
+    "optionB": "Sie wird griffiger",
+    "optionC": "Sie bleibt unverändert",
+    "optionD": "Sie trocknet in Sekunden",
+    "explanation": "Nach einer Trockenperiode kann ein Schauer die Fahrbahn schmierig machen, weil sich Wasser mit Staub und ausgelaufenem Öl vermischt."
+  },
+  "DKTR-DRV-010": {
+    "question": "Wie kann sich eine Hitzewelle auf eine Asphaltstraße auswirken?",
+    "optionA": "Sie wird viel griffiger als sonst",
+    "optionB": "Der Asphalt schmilzt und wird rutschig",
+    "optionC": "Der Asphalt reißt auf und es entstehen Schlaglöcher",
+    "optionD": "Sie wird hell und rau",
+    "explanation": "Bei großer Hitze kann Asphalt weich werden und schmelzen. Dadurch wird die Straße rutschig."
+  },
+  "DKTR-DRV-011": {
+    "question": "Du fährst über eine frisch mit losem Splitt abgestreute Fahrbahn. Über welchem Tempo besteht Steinschlaggefahr?",
+    "optionA": "Über 20 km/h",
+    "optionB": "Über 60 km/h",
+    "optionC": "Über 40 km/h",
+    "optionD": "Über 80 km/h",
+    "explanation": "Bei mehr als 40 km/h können auf frisch aufgebrachtem grobem Splitt Steine hochgeschleudert werden und andere Fahrzeuge beschädigen."
+  },
+  "DKTR-DRV-012": {
+    "question": "An welchen Knotenpunkten außerorts passieren im Verhältnis zum Verkehrsaufkommen die meisten Unfälle?",
+    "optionA": "An Einmündungen mit Ampeln",
+    "optionB": "In einspurigen Kreisverkehren",
+    "optionC": "An Kreuzungen mit Abbiegestreifen",
+    "optionD": "An vierarmigen Kreuzungen ohne Ampeln",
+    "explanation": "Außerorts haben vierarmige Kreuzungen ohne Ampeln im Verhältnis zum Verkehrsaufkommen die meisten Unfälle."
+  },
+  "DKTR-DRV-013": {
+    "question": "Ampeln an Kreuzungen verringern Unfälle zwischen geradeaus fahrenden Fahrzeugen. Welche Unfälle werden wahrscheinlicher?",
+    "optionA": "Linksabbieger stoßen mit entgegenkommenden Autos zusammen",
+    "optionB": "Auffahrunfälle bei Rot",
+    "optionC": "Unfälle mit Fußgängern",
+    "optionD": "Rechtsabbieger stoßen mit Radfahrern neben ihnen zusammen",
+    "explanation": "Ampeln verringern Unfälle zwischen geradeaus fahrenden Fahrzeugen aus verschiedenen Straßen. Dafür nehmen Unfälle zu, bei denen Linksabbieger dem Gegenverkehr den Vorrang nehmen."
+  },
+  "DKTR-DRV-014": {
+    "question": "Du fährst aus hellem Tageslicht in einen Tunnel. Warum ist das Risiko hier höher?",
+    "optionA": "Die Fahrbahn ist immer nasser",
+    "optionB": "Deine Sehfähigkeit ist kurzzeitig eingeschränkt",
+    "optionC": "Lkw dürfen kein Abblendlicht benutzen",
+    "optionD": "Die Geschwindigkeitsgrenzen sind höher",
+    "explanation": "Bei der Einfahrt aus hellem Tageslicht in einen Tunnel ist die Unfallgefahr besonders hoch, weil die Sehschärfe kurzzeitig nachlässt."
+  },
+  "DKTR-DRV-015": {
+    "question": "Wo passieren an steilen Hügeln typischerweise Auffahrunfälle?",
+    "optionA": "Auf halber Höhe bergauf",
+    "optionB": "Nur bergab",
+    "optionC": "Vor der Kuppe und vor dem Fuß des Hügels",
+    "optionD": "Weit hinter der Kuppe",
+    "explanation": "Auffahrunfälle passieren an steilen Hügeln häufig kurz vor der Kuppe und kurz vor dem Fuß des Hügels, besonders wenn schwere und leichte Fahrzeuge hintereinanderfahren."
+  },
+  "DKTR-DRV-016": {
+    "question": "Warum sind Kurven mit nach außen abfallender Fahrbahn besonders gefährlich?",
+    "optionA": "Sie verdecken den Gegenverkehr",
+    "optionB": "Dort sammeln sich nasses Laub und Sand",
+    "optionC": "Sie sind immer enger",
+    "optionD": "Sie erschweren das Lenken durch die Kurve",
+    "explanation": "Bei nach außen geneigter Fahrbahn ist das Lenken durch die Kurve schon bei normalem Tempo schwierig. Für Fahrzeuge mit hohem Schwerpunkt ist das besonders gefährlich."
+  },
+  "DKTR-RUL-001": {
+    "question": "Wie breit darf ein gewöhnlicher Lkw mit oder ohne Ladung sein?",
+    "optionA": "Höchstens 2,55 m",
+    "optionB": "Höchstens 2,60 m",
+    "optionC": "Höchstens 2,50 m",
+    "optionD": "Höchstens 2,75 m",
+    "explanation": "Allgemein gilt mit und ohne Ladung eine Höchstbreite von 2,55 m. Gemessen wird an den breitesten Stellen ohne Außenspiegel und seitliche Blinker."
+  },
+  "DKTR-RUL-002": {
+    "question": "Ein Kühl-Lkw hat einen Kofferaufbau mit dicken Isolierwänden. Wie breit darf er sein?",
+    "optionA": "Bis zu 2,55 m",
+    "optionB": "Bis zu 2,6 m",
+    "optionC": "Bis zu 2,8 m",
+    "optionD": "Bis zu 3,0 m",
+    "explanation": "Kühlfahrzeuge mit dickwandigem Kofferaufbau dürfen bis zu 2,6 m breit sein. Sie sind von der allgemeinen Grenze von 2,55 m ausgenommen."
+  },
+  "DKTR-RUL-003": {
+    "question": "Wie lang darf ein einzelner Lkw mit oder ohne Ladung sein?",
+    "optionA": "Höchstens 13,5 m",
+    "optionB": "Höchstens 15 m",
+    "optionC": "Höchstens 12 m",
+    "optionD": "Höchstens 18,75 m",
+    "explanation": "Ein einzelner Lkw darf mit oder ohne Ladung höchstens 12 m lang sein. Für einen Lkw mit Deichselanhänger liegt die Grenze bei 18,75 m."
+  },
+  "DKTR-RUL-004": {
+    "question": "Deine Ladung ragt vorn mehr als 2 m über den Lkw hinaus. Was brauchst du?",
+    "optionA": "Eine Polizeibegleitung",
+    "optionB": "Nur eine gelbe Rundumleuchte",
+    "optionC": "Ein besonderes Frontschild",
+    "optionD": "Eine Hilfsperson zum Einweisen",
+    "explanation": "Bei mehr als 2 m Überstand vorn brauchst du eine Hilfsperson, die an Kreuzungen, Bahnübergängen und ähnlichen Stellen aussteigen kann, um dich einzuweisen und andere zu warnen."
+  },
+  "DKTR-RUL-005": {
+    "question": "Wie hoch darf ein Lkw mit oder ohne Ladung sein?",
+    "optionA": "Höchstens 4,1 m",
+    "optionB": "Höchstens 4,0 m",
+    "optionC": "Höchstens 4,3 m",
+    "optionD": "Höchstens 4,5 m",
+    "explanation": "Die Höhe von der Fahrbahn bis zum höchsten Punkt ohne Antenne darf 4,1 m nicht überschreiten. Prüfe trotzdem, ob du sicher unter Brücken und Leitungen hindurchfahren kannst."
+  },
+  "DKTR-RUL-006": {
+    "question": "Wie weit darf Ladung seitlich über den Lkw hinausragen, ohne dass du sie kennzeichnen musst?",
+    "optionA": "5 cm",
+    "optionB": "15 cm",
+    "optionC": "30 cm",
+    "optionD": "50 cm",
+    "explanation": "Ladung muss gekennzeichnet werden, wenn sie seitlich mehr als 15 cm oder vorn oder hinten mehr als 1 m übersteht."
+  },
+  "DKTR-RUL-007": {
+    "question": "Wie musst du überstehende Ladung bei einer gewerblichen Fahrt bei Tageslicht kennzeichnen?",
+    "optionA": "Mit einer roten Fahne an einer Stange",
+    "optionB": "Mit einem einfachen hellen Tuch oder Lappen",
+    "optionC": "Mit einem weißen Zylinder mit roten Streifen",
+    "optionD": "Mit einem orangefarbenen Kegel am Ende",
+    "explanation": "Vorgeschrieben ist ein weißer Zylinder von mindestens 30 cm Höhe und 10 cm Durchmesser mit mindestens zwei roten reflektierenden Streifen. Ein helles Tuch ist nur bei nicht gewerblichen Transporten bei Tageslicht erlaubt."
+  },
+  "DKTR-RUL-008": {
+    "question": "Wie tief darf die Kennzeichnung überstehender Ladung angebracht sein?",
+    "optionA": "Nicht tiefer als 1 m",
+    "optionB": "Nicht tiefer als 10 cm",
+    "optionC": "Nicht tiefer als 60 cm",
+    "optionD": "Nicht tiefer als 35 cm",
+    "explanation": "Bringe die Kennzeichnung am weitesten überstehenden Teil so tief wie möglich an, mindestens aber 35 cm über der Fahrbahn. Sie darf weder deine Sicht behindern noch andere gefährden."
+  },
+  "DKTR-RUL-009": {
+    "question": "Wie hoch ist die allgemein zulässige Last einer Einzelachse?",
+    "optionA": "10 Tonnen",
+    "optionB": "11,5 Tonnen",
+    "optionC": "8 Tonnen",
+    "optionD": "12 Tonnen",
+    "explanation": "Die zulässige Achslast beträgt grundsätzlich höchstens 10 Tonnen. Eine Antriebsachse mit Zwillingsbereifung und straßenschonender Federung darf bis zu 11,5 Tonnen tragen."
+  },
+  "DKTR-RUL-010": {
+    "question": "Bei Tauwetter können bestimmte Straßen vorübergehend für schwere Fahrzeuge gesperrt werden. Wer darf das anordnen?",
+    "optionA": "Die örtliche Polizeibehörde",
+    "optionB": "Der dänische Verkehrsminister",
+    "optionC": "Der Verband der Transportunternehmer",
+    "optionD": "Jede Fahrschule",
+    "explanation": "Bei Tauwetter oder ähnlichen besonderen Bedingungen kann der Verkehrsminister Fahrten mit schweren Fahrzeugen vorübergehend verbieten. Die Bekanntgabe erfolgt über die Presse."
+  },
+  "DKTR-RUL-011": {
+    "question": "Welcher Anteil des tatsächlichen Gesamtgewichts des Lkw muss auf den gelenkten Achsen lasten?",
+    "optionA": "Mindestens 10 %",
+    "optionB": "Mindestens 35 %",
+    "optionC": "Mindestens 20 %",
+    "optionD": "Mindestens 50 %",
+    "explanation": "Mindestens 20 % des tatsächlichen Gesamtgewichts müssen auf den gelenkten Achsen lasten. Liegt die Ladung zu weit hinten, kann der Lkw vorschriftswidrig beladen und schwer zu lenken sein."
+  },
+  "DKTR-RUL-012": {
+    "question": "Wie hoch ist das zulässige Gesamtgewicht eines zweiachsigen Lkw ohne Anhänger höchstens?",
+    "optionA": "20 Tonnen",
+    "optionB": "24 Tonnen",
+    "optionC": "16 Tonnen",
+    "optionD": "18 Tonnen",
+    "explanation": "Ein zweiachsiger Lkw darf bis zu 18 Tonnen wiegen, als Teil einer Fahrzeugkombination bis zu 20 Tonnen."
+  },
+  "DKTR-RUL-013": {
+    "question": "Welches zulässige Gesamtgewicht darf ein Anhänger mit der Fahrerlaubnis der Klasse C höchstens haben?",
+    "optionA": "Bis zu 750 kg",
+    "optionB": "Bis zu 3.500 kg",
+    "optionC": "Bis zu 1.000 kg",
+    "optionD": "Beliebiges Gewicht",
+    "explanation": "Klasse C gilt für Lkw über 3.500 kg mit Anhängern bis 750 kg zulässigem Gesamtgewicht. Für schwerere Anhänger brauchst du Klasse CE."
+  },
+  "DKTR-RUL-014": {
+    "question": "Ab welchem Alter wird die Fahrerlaubnis der Klasse C normalerweise erteilt?",
+    "optionA": "18",
+    "optionB": "21",
+    "optionC": "19",
+    "optionD": "24",
+    "explanation": "Klasse C kann ab 21 Jahren erteilt werden. In bestimmten Fällen gilt ein niedrigeres Mindestalter, etwa bei Streitkräften, Polizei oder Rettungsdiensten oder im Rahmen der Berufskraftfahrerqualifikation."
+  },
+  "DKTR-RUL-015": {
+    "question": "Dein Lkw hat zwei mit Gurten ausgestattete Beifahrerplätze. Wie viele Personen darfst du mitnehmen?",
+    "optionA": "Drei, wenn ein Kind dabei ist",
+    "optionB": "Vier auf kurzen Strecken",
+    "optionC": "Zwei, eine pro Sitz mit Gurt",
+    "optionD": "Beliebig viele im Fahrerhaus",
+    "explanation": "Vorhandene Sicherheitsgurte müssen benutzt werden. Es dürfen nur so viele Personen mitfahren, wie Sitzplätze mit Gurt vorhanden sind. Für ältere Lkw ohne Gurte gilt eine Ausnahme."
+  },
+  "DKTR-RUL-016": {
+    "question": "Wie lang darf ein Zug aus einem Lkw und einem Deichselanhänger sein?",
+    "optionA": "Höchstens 16,5 m",
+    "optionB": "Höchstens 20,75 m",
+    "optionC": "Höchstens 25,25 m",
+    "optionD": "Höchstens 18,75 m",
+    "explanation": "Ein Lkw mit einem Anhänger darf mit oder ohne Ladung höchstens 18,75 m lang sein. Für beladene Autotransporter gelten 20,75 m und für modulare Fahrzeugkombinationen 25,25 m."
+  },
+  "DKTR-HRS-001": {
+    "question": "Am Montag bist du 10 Stunden gefahren. An wie vielen weiteren Tagen dieser Woche darfst du 10 Stunden fahren?",
+    "optionA": "An einem weiteren Tag",
+    "optionB": "An zwei weiteren Tagen",
+    "optionC": "An keinem weiteren Tag",
+    "optionD": "An vier weiteren Tagen",
+    "explanation": "Du darfst die tägliche Lenkzeit höchstens zweimal pro Woche von 9 auf 10 Stunden verlängern. Nach Montag bleibt noch ein Tag mit 10 Stunden."
+  },
+  "DKTR-HRS-002": {
+    "question": "Letzte Woche bist du 50 Stunden gefahren. Wie lange darfst du diese Woche höchstens fahren?",
+    "optionA": "56 Stunden",
+    "optionB": "40 Stunden",
+    "optionC": "46 Stunden",
+    "optionD": "34 Stunden",
+    "explanation": "Die wöchentliche Lenkzeit darf 56 Stunden erreichen, in zwei aufeinanderfolgenden Wochen zusammen aber höchstens 90 Stunden. 90 minus 50 ergibt 40."
+  },
+  "DKTR-HRS-003": {
+    "question": "Du und ein Kollege wechselt euch auf der gesamten Fahrt ab. Welche tägliche Ruhezeit braucht jeder von euch innerhalb von 30 Stunden?",
+    "optionA": "Mindestens 11 Stunden",
+    "optionB": "Mindestens 7 Stunden",
+    "optionC": "Mindestens 9 Stunden",
+    "optionD": "Mindestens 12 Stunden",
+    "explanation": "Bei durchgehendem Mehrfahrerbetrieb mit Ausnahme der ersten Stunde muss jeder Fahrer innerhalb von 30 Stunden mindestens 9 Stunden am Stück ruhen."
+  },
+  "DKTR-HRS-004": {
+    "question": "Nach 2 Stunden Lenkzeit hast du 15 Minuten Pause gemacht. Welche weitere Pause brauchst du spätestens nach insgesamt 4,5 Stunden Lenkzeit?",
+    "optionA": "Mindestens 15 Minuten",
+    "optionB": "Mindestens 45 Minuten",
+    "optionC": "Keine weitere Pause",
+    "optionD": "Mindestens 30 Minuten",
+    "explanation": "Die 45-minütige Fahrtunterbrechung darf aufgeteilt werden. Zuerst kommen mindestens 15 Minuten, danach mindestens 30 Minuten. Die Reihenfolge ist verbindlich."
+  },
+  "DKTR-HRS-005": {
+    "question": "Ihr fahrt abwechselnd zu zweit. Darf der jeweils andere seine 45-minütige Pause während der Fahrt machen?",
+    "optionA": "Ja, wenn er den Fahrer nicht unterstützt",
+    "optionB": "Nein, nur im geparkten Fahrzeug",
+    "optionC": "Nur nach Mitternacht",
+    "optionD": "Nur auf Autobahnen",
+    "explanation": "Im Mehrfahrerbetrieb darf die Fahrtunterbrechung im fahrenden Fahrzeug stattfinden, sofern der pausierende Fahrer den anderen beim Fahren nicht unterstützt."
+  },
+  "DKTR-HRS-006": {
+    "question": "Du wirst einen Lkw-Ladekran mit einem Lastmoment über 8 Tonnenmetern bedienen. Was brauchst du zusätzlich zum Führerschein?",
+    "optionA": "Eine ADR-Bescheinigung",
+    "optionB": "Einen Kranführerschein",
+    "optionC": "Eine Güterkraftverkehrsgenehmigung",
+    "optionD": "Nichts weiter",
+    "explanation": "Wer einen Lkw-Ladekran mit mehr als 8 Tonnenmetern Lastmoment bedient, braucht einen Nachweis über eine besondere Ausbildung. Das gilt auch für Mobilkrane."
+  },
+  "DKTR-HRS-007": {
+    "question": "Seit der letzten wöchentlichen Ruhezeit hast du die tägliche Ruhezeit schon dreimal auf 9 Stunden verkürzt. Wie lange muss deine tägliche Ruhezeit heute dauern, wenn du sie am Stück nimmst?",
+    "optionA": "Mindestens 9 Stunden",
+    "optionB": "Mindestens 10 Stunden",
+    "optionC": "Mindestens 11 Stunden",
+    "optionD": "Mindestens 7 Stunden",
+    "explanation": "Zwischen zwei wöchentlichen Ruhezeiten darfst du die tägliche Ruhezeit höchstens dreimal auf 9 Stunden verkürzen. Danach brauchst du eine regelmäßige tägliche Ruhezeit von mindestens 11 Stunden."
+  },
+  "DKTR-HRS-008": {
+    "question": "Deine letzte wöchentliche Ruhezeit endete am Mittwoch um 22 Uhr. Wann muss die nächste spätestens beginnen?",
+    "optionA": "Montag um 22 Uhr",
+    "optionB": "Mittwoch um 22 Uhr",
+    "optionC": "Donnerstag um 22 Uhr",
+    "optionD": "Dienstag um 22 Uhr",
+    "explanation": "Spätestens nach sechs aufeinanderfolgenden Zeiträumen von je 24 Stunden seit Ende der letzten Wochenruhezeit muss die nächste beginnen. Sechs Tage nach Mittwoch um 22 Uhr ist Dienstag um 22 Uhr."
+  },
+  "DKTR-HRS-009": {
+    "question": "Du hast eine verkürzte wöchentliche Ruhezeit von 24 Stunden genommen. Den Ausgleich hängst du an eine Ruhezeit von 9 Stunden an. Wie lang muss diese Ruhezeit insgesamt mindestens sein?",
+    "optionA": "30 Stunden",
+    "optionB": "21 Stunden",
+    "optionC": "45 Stunden",
+    "optionD": "24 Stunden",
+    "explanation": "Die zu 45 Stunden fehlenden 21 Stunden musst du innerhalb von drei Wochen an eine andere Ruhezeit von mindestens 9 Stunden anhängen. 21 plus 9 ergibt 30 Stunden."
+  },
+  "DKTR-HRS-010": {
+    "question": "Wo darfst du unterwegs außerhalb deines Standorts deine tägliche Ruhezeit verbringen?",
+    "optionA": "Im Fahrerhaus, während ein Kollege fährt",
+    "optionB": "Im Fahrerhaus des geparkten Lkw mit Schlafplatz",
+    "optionC": "Auf dem Beifahrersitz",
+    "optionD": "Nur im Hotel",
+    "explanation": "Tägliche und verkürzte wöchentliche Ruhezeiten dürfen unterwegs im stehenden Fahrzeug verbracht werden, wenn für jeden Fahrer eine geeignete Schlafmöglichkeit vorhanden ist."
+  },
+  "DKTR-HRS-011": {
+    "question": "Du möchtest eine regelmäßige wöchentliche Ruhezeit auf einer Fähre verbringen. Wann ist das mit Schlafkabine zulässig?",
+    "optionA": "Bei jeder Überfahrt",
+    "optionB": "Niemals auf einer Fähre",
+    "optionC": "Bei einer Überfahrt von mindestens 8 Stunden",
+    "optionD": "Nur auf dänischen Fähren",
+    "explanation": "Die Ausnahme für Fähre und Bahn gilt bei regelmäßigen wöchentlichen Ruhezeiten nur für Fahrten ab 8 Stunden und nur mit Schlafkabine an Bord."
+  },
+  "DKTR-HRS-012": {
+    "question": "Deine Fahrerkarte wird unterwegs gestohlen. Wie kannst du deine Tätigkeiten dokumentieren?",
+    "optionA": "Auf der Karte eines Kollegen",
+    "optionB": "In den Notizen deines Handys",
+    "optionC": "Du musst sie nicht dokumentieren",
+    "optionD": "Auf Ausdrucken des Fahrtenschreibers",
+    "explanation": "In Sonderfällen wie einer beschädigten oder gestohlenen Karte kannst du deine Tätigkeiten auf Ausdrucken des digitalen Fahrtenschreibers festhalten. Du darfst immer nur deine eigene Karte benutzen."
+  },
+  "DKTR-HRS-013": {
+    "question": "Welche Aufzeichnungen des Fahrtenschreibers musst du während der Fahrt mitführen?",
+    "optionA": "Die von heute und den vorigen 56 Tagen",
+    "optionB": "Die von heute und den vorigen 28 Tagen",
+    "optionC": "Nur die heutigen",
+    "optionD": "Die von heute und den vorigen 7 Tagen",
+    "explanation": "Du musst Schaublätter, Kartendaten und gegebenenfalls handschriftliche Aufzeichnungen oder Ausdrucke für den laufenden Tag und die vorangegangenen 56 Kalendertage mitführen und auf Verlangen bei Kontrollen vorzeigen."
+  },
+  "DKTR-HRS-014": {
+    "question": "Wie lange darf ein Schaublatt höchstens im analogen Fahrtenschreiber bleiben?",
+    "optionA": "12 Stunden",
+    "optionB": "24 Stunden",
+    "optionC": "48 Stunden",
+    "optionD": "Eine Woche",
+    "explanation": "Normalerweise darfst du das Schaublatt erst am Ende der täglichen Arbeitszeit wechseln. Es darf höchstens 24 Stunden im Fahrtenschreiber bleiben."
+  },
+  "DKTR-HRS-015": {
+    "question": "Du willst mit einem Lkw über 3,5 Tonnen gegen Bezahlung Güter für andere Firmen befördern. Wer erteilt die nötige Genehmigung?",
+    "optionA": "Motorstyrelsen",
+    "optionB": "Die Gemeinde",
+    "optionC": "Færdselsstyrelsen",
+    "optionD": "Die Polizei",
+    "explanation": "Wer in Dänemark ansässig ist und mit Fahrzeugen oder Fahrzeugkombinationen über 3,5 Tonnen gewerblich Güter für Dritte befördert, braucht eine Genehmigung der Færdselsstyrelsen. Lkw im Werkverkehr werden bei der Motorstyrelsen registriert."
+  },
+  "DKTR-HRS-016": {
+    "question": "Ein Lkw-Berufskraftfahrer hat den Befähigungsnachweis (CPC). Wie oft muss er zur Weiterbildung?",
+    "optionA": "Alle drei Jahre",
+    "optionB": "Alle zehn Jahre",
+    "optionC": "Alle zwei Jahre",
+    "optionD": "Alle fünf Jahre",
+    "explanation": "Lkw-Berufskraftfahrer brauchen die Grundqualifikation (CPC) und anschließend alle fünf Jahre eine Weiterbildung von mindestens fünf Tagen."
+  },
+  "DKTR-POS-001": {
+    "question": "Ein Lkw fährt vom Fahrbahnrand an und wird angefahren. Wer ist fast immer der Unfallgegner?",
+    "optionA": "Von hinten kommende Autos und Motorräder",
+    "optionB": "Entgegenkommende Radfahrer",
+    "optionC": "Fußgänger vor dem Lkw",
+    "optionD": "Fahrzeuge aus Seitenstraßen",
+    "explanation": "Bei Unfällen beim Anfahren oder Anhalten am Fahrbahnrand ist der Unfallgegner fast immer ein von hinten kommendes Auto oder Motorrad."
+  },
+  "DKTR-POS-002": {
+    "question": "Warum verschätzt du dich beim Anfahren mit dem Lkw leicht beim rückwärtigen Verkehr?",
+    "optionA": "Lkw-Spiegel vergrößern Autos",
+    "optionB": "Gewölbte Spiegel verzerren Entfernungen",
+    "optionC": "Nachfolgende Fahrer lassen dich immer vor",
+    "optionD": "Das Fahrerhaus verdeckt die gesamte rechte Seite",
+    "explanation": "Gerade in gewölbten Spiegeln werden Tempo und Abstand des nachfolgenden Verkehrs leicht falsch eingeschätzt. Auch die Bereitschaft anderer, Platz zu machen, wird oft überschätzt."
+  },
+  "DKTR-POS-003": {
+    "question": "Dein Lkw ist 3,9 m hoch. An der Brücke vor dir ist keine Höhe angegeben. Was musst du tun?",
+    "optionA": "Weiterfahren, da die Höhe zulässig ist",
+    "optionB": "Nur bei Beladung prüfen",
+    "optionC": "Sicherstellen, dass die Durchfahrtshöhe reicht",
+    "optionD": "Die Prüfung der Polizei überlassen",
+    "explanation": "Unabhängig von der Fahrzeughöhe musst du sicherstellen, dass du Brücken, Leitungen und Ähnliches ohne Gefahr oder Schäden unterqueren kannst."
+  },
+  "DKTR-POS-004": {
+    "question": "Welcher Anteil der Lkw-Alleinunfälle passiert bei weniger als 50 km/h?",
+    "optionA": "Etwa zwei Drittel",
+    "optionB": "Etwa ein Zehntel",
+    "optionC": "Etwa die Hälfte",
+    "optionD": "Etwa ein Drittel",
+    "explanation": "Ein Drittel passiert unter 50 km/h, zwei Drittel darüber. Auch ein relativ niedriges Tempo kann für die jeweiligen Bedingungen zu hoch sein."
+  },
+  "DKTR-POS-005": {
+    "question": "Wo passieren die meisten Lkw-Alleinunfälle?",
+    "optionA": "Außerorts auf geraden Strecken",
+    "optionB": "Innerorts an Ampelkreuzungen",
+    "optionC": "Auf Autobahnen in Kurven",
+    "optionD": "Innerorts an Hügeln",
+    "explanation": "Die meisten Lkw-Alleinunfälle passieren außerorts, überwiegend auf geraden Strecken und nur vereinzelt in Kurven."
+  },
+  "DKTR-POS-006": {
+    "question": "Wie kommt der Lkw bei vielen Alleinunfällen von der Fahrbahn ab?",
+    "optionA": "Über den linken Rand in den Gegenverkehr",
+    "optionB": "Über den rechten Rand, wobei er oft umkippt",
+    "optionC": "An einer Kreuzung geradeaus",
+    "optionD": "Rückwärts beim Zurücksetzen",
+    "explanation": "Bei vielen dieser Unfälle gerät der Lkw über den rechten Fahrbahnrand und kippt dadurch häufig um."
+  },
+  "DKTR-POS-007": {
+    "question": "Welche Höchstgeschwindigkeit gilt für gewöhnliche Lkw unabhängig von der Straßenart?",
+    "optionA": "90 km/h",
+    "optionB": "70 km/h",
+    "optionC": "80 km/h",
+    "optionD": "100 km/h",
+    "explanation": "Für gewöhnliche Lkw gilt auf allen Straßenarten eine Obergrenze von 80 km/h."
+  },
+  "DKTR-POS-008": {
+    "question": "Welche Lkw können eine Tempo-100-Zulassung erhalten und auf dänischen Autobahnen 100 km/h fahren?",
+    "optionA": "Alle Lkw unter 12 Tonnen",
+    "optionB": "Lkw mit neuen Reifen",
+    "optionC": "Kühl-Lkw",
+    "optionD": "Bestimmte Einsatzfahrzeuge",
+    "explanation": "Bestimmte Einsatzfahrzeuge, für die Klasse C1 oder C erforderlich ist, können unter bestimmten Voraussetzungen eine Tempo-100-Zulassung erhalten und auf Autobahnen bis zu 100 km/h fahren."
+  },
+  "DKTR-POS-009": {
+    "question": "Du fährst mit einem beladenen Lkw ein langes, steiles Gefälle hinunter. Wie hältst du das Tempo unter Kontrolle?",
+    "optionA": "Mit niedrigem Gang und Motorbremse",
+    "optionB": "Das Bremspedal dauernd gedrückt halten",
+    "optionC": "Im Leerlauf leicht bremsen",
+    "optionD": "Mit hohem Gang und Warnblinkanlage",
+    "explanation": "Wähle rechtzeitig einen passenden Gang und nutze Motorbremse oder Retarder. Dauerbremsen auf langen Gefällestrecken überhitzt die Bremsen."
+  },
+  "DKTR-POS-010": {
+    "question": "Auf einer Straße innerorts kommt eine Bremsschwelle. Wie solltest du mit dem Lkw darüberfahren?",
+    "optionA": "Mit der zulässigen Höchstgeschwindigkeit",
+    "optionB": "Deutlich langsamer als erlaubt",
+    "optionC": "Schneller, um den Schwung zu halten",
+    "optionD": "Mit eingelegter Differenzialsperre",
+    "explanation": "Lkw und Busse können Bremsschwellen nicht problemlos so schnell wie Pkw überfahren. Sie müssen deutlich unter der dort zulässigen Geschwindigkeit bleiben."
+  },
+  "DKTR-POS-011": {
+    "question": "Du fährst mit hängender oder flüssiger Ladung durch eine Kurve. Wie solltest du lenken?",
+    "optionA": "Stark einschlagen, um rasch durch die Kurve zu kommen",
+    "optionB": "In kurzen Rucken",
+    "optionC": "Sanft und ohne abrupte Bewegungen",
+    "optionD": "Mit einer Hand am Lenkrad",
+    "explanation": "Lenke gleichmäßig und berücksichtige die Art der Ladung. Wähle Tempo und Gang vor der Kurve entsprechend ihrer Enge."
+  },
+  "DKTR-POS-012": {
+    "question": "Wie solltest du mit dem Lkw aus einer Kurve herausfahren?",
+    "optionA": "Beim Geradestellen kräftig bremsen",
+    "optionB": "In der Kurve stark beschleunigen",
+    "optionC": "In der Kurve zurückschalten",
+    "optionD": "Beim Geradestellen sanft beschleunigen",
+    "explanation": "Gib am Kurvenausgang leicht Gas, während du den Lkw wieder gerade ausrichtest."
+  },
+  "DKTR-POS-013": {
+    "question": "Du wechselst mit einem halb vollen Tankwagen schnell den Fahrstreifen. Welche Gefahr besteht?",
+    "optionA": "Die Ladung schwappt",
+    "optionB": "Der Tank überhitzt",
+    "optionC": "Die Bremsen blockieren",
+    "optionD": "Der Motor stirbt ab",
+    "explanation": "Bei einem erzwungenen Fahrstreifenwechsel kann schnelles Hin- und Herlenken die Ladung in Bewegung bringen und zum Kontrollverlust führen. Das gilt besonders für halb volle Tanks und hängende Tierkörper."
+  },
+  "DKTR-POS-014": {
+    "question": "Wer ist bei Lkw-Unfällen beim Fahrstreifenwechsel oder Einfädeln fast immer der Unfallgegner?",
+    "optionA": "Radfahrer",
+    "optionB": "Pkw-Fahrer",
+    "optionC": "Fußgänger",
+    "optionD": "Traktorfahrer",
+    "explanation": "Bei solchen Unfällen sind die Unfallgegner fast ausschließlich Pkw-Fahrer, die oft im toten Winkel des Lkw verborgen sind."
+  },
+  "DKTR-POS-015": {
+    "question": "Was passiert bei etwa der Hälfte der Unfälle von Lkw beim Vorbeifahren an stehenden Fahrzeugen?",
+    "optionA": "Der Lkw stößt mit einem entgegenkommenden Bus zusammen",
+    "optionB": "Ein Fahrzeug fährt von hinten auf den Lkw auf",
+    "optionC": "Der Lkw stößt mit einem geparkten Pkw oder Lkw zusammen",
+    "optionD": "Der Lkw erfasst einen vorausfahrenden Radfahrer",
+    "explanation": "Etwa die Hälfte sind direkte Zusammenstöße mit einem geparkten Pkw oder Lkw, meist am rechten Fahrbahnrand. Bei anderen treten Fußgänger hinter geparkten Fahrzeugen hervor."
+  },
+  "DKTR-POS-016": {
+    "question": "Wo passieren viele Lkw-Unfälle mit dem Gegenverkehr?",
+    "optionA": "Auf Autobahnen",
+    "optionB": "In Kreisverkehren",
+    "optionC": "In Parkhäusern",
+    "optionD": "Auf schmalen Straßen mit zwei Fahrstreifen",
+    "explanation": "Viele Begegnungsunfälle passieren auf schmalen Straßen mit zwei Fahrstreifen. Dort erhöht die Breite des Lkw das Risiko."
+  },
+  "DKTR-POS-017": {
+    "question": "Wo kommt es bei etwa der Hälfte der Frontalunfälle mit Lkw zum Zusammenstoß?",
+    "optionA": "Auf dem Fahrstreifen des Lkw",
+    "optionB": "Auf dem Fahrstreifen des Gegenverkehrs",
+    "optionC": "Auf dem Seitenstreifen",
+    "optionD": "Auf einer Kreuzung",
+    "explanation": "Etwa die Hälfte dieser Zusammenstöße ereignet sich auf dem Fahrstreifen des Lkw, weil entgegenkommende Fahrer über die Fahrbahnmitte geraten sind."
+  },
+  "DKTR-POS-018": {
+    "question": "Ein entgegenkommendes Auto gerät gefährlich weit auf deinen Fahrstreifen. Was solltest du tun?",
+    "optionA": "Kurs halten und die Lichthupe betätigen",
+    "optionB": "Tempo senken, ein Warnzeichen geben und weit rechts fahren",
+    "optionC": "Auf den Gegenfahrstreifen ausweichen",
+    "optionD": "Beschleunigen, um schnell vorbeizukommen",
+    "explanation": "Werde langsamer, gib ein Warnzeichen und fahre so weit rechts wie möglich. Das gilt auch, wenn ein entgegenkommender Fahrer beim Überholen auf deinem Fahrstreifen fährt."
+  },
+  "DKTR-POS-019": {
+    "question": "Warum kann ein schneller Lkw die Spurhaltung entgegenkommender Fahrzeuge beeinflussen?",
+    "optionA": "Seine Scheinwerfer blenden sie",
+    "optionB": "Er schleudert Kies hoch",
+    "optionC": "Durch Luftstoß und Windschatten",
+    "optionD": "Seine Hupe erschreckt sie",
+    "explanation": "Durch seine Größe erzeugt ein Lkw bei höherem Tempo einen starken Luftstoß und bei Seitenwind einen Windschatten. Beides kann entgegenkommende Fahrzeuge aus der Spur bringen."
+  },
+  "DKTR-POS-020": {
+    "question": "Du fährst bei starkem Seitenwind einen leeren Lkw mit hohem Aufbau. Ein Bus kommt dir entgegen. Was solltest du tun?",
+    "optionA": "Dicht an der Mittellinie bleiben",
+    "optionB": "Beschleunigen, um schnell vorbeizukommen",
+    "optionC": "Zur Korrektur das Lenkrad loslassen",
+    "optionD": "Tempo senken und das Lenkrad festhalten",
+    "explanation": "Ein leerer Lkw mit hohem Aufbau ist seitenwindempfindlich und kann schwanken. Bei der Begegnung mit einem großen Fahrzeug ändert sich der Wind abrupt. Fahre langsamer und halte das Lenkrad fest."
+  },
+  "DKTR-POS-021": {
+    "question": "Was passiert bei vielen Unfällen, bei denen ein Lkw einem anderen Fahrzeug folgt?",
+    "optionA": "Er fährt auf ein langsamer werdendes Auto auf",
+    "optionB": "Ein Radfahrer fährt von hinten auf ihn auf",
+    "optionC": "Er stößt mit einem entgegenkommenden Auto zusammen",
+    "optionD": "Er stößt mit einem geparkten Lkw zusammen",
+    "explanation": "Bei vielen dieser Unfälle fährt der Lkw auf ein vorausfahrendes Fahrzeug auf, das etwa zum Abbiegen langsamer geworden ist oder angehalten hat."
+  },
+  "DKTR-POS-022": {
+    "question": "Welcher Abstand zum vorausfahrenden Fahrzeug reicht für einen Lkw unter guten Bedingungen normalerweise aus?",
+    "optionA": "1 Sekunde",
+    "optionB": "2 bis 3 Sekunden",
+    "optionC": "5 bis 6 Sekunden",
+    "optionD": "Eine halbe Sekunde",
+    "explanation": "Unter normalen Bedingungen reichen je nach Erfahrung und Verkehr meist etwa 2 bis 3 Sekunden Sicherheitsabstand. Vergrößere ihn, wenn es die Umstände erfordern."
+  },
+  "DKTR-POS-023": {
+    "question": "Ein Auto hinter dir möchte deinen Lkw überholen. Wie kannst du helfen?",
+    "optionA": "Es mit der rechten Hand vorbeiwinken",
+    "optionB": "Kurz rechts blinken",
+    "optionC": "Rechts halten, ohne es vorbeizuwinken",
+    "optionD": "Bremsen, um es vorbeizulassen",
+    "explanation": "Wenn es die Bedingungen erlauben, halte dich möglichst weit rechts und werde eventuell etwas langsamer. Winke den nachfolgenden Fahrer aber nicht vorbei."
+  },
+  "DKTR-POS-024": {
+    "question": "Warum solltest du Fahrmanöver im Lkw früh vorbereiten und deine Absicht deutlich zeigen?",
+    "optionA": "Das spart auf jeder Fahrt Kraftstoff",
+    "optionB": "Spätes Blinken ist gesetzlich verboten",
+    "optionC": "Spiegel zeigen nur den Bereich weit voraus",
+    "optionD": "Nachfolgende Fahrzeuge können verdeckt sein",
+    "explanation": "Fahrer hinter dir können sehr dicht auffahren oder im toten Winkel verborgen sein. Blinke rechtzeitig und ändere Tempo oder Position früh und deutlich."
+  },
+  "DKTR-POS-025": {
+    "question": "Welche weitere Unfallart tritt neben dem Auffahren auf vorausfahrende Fahrzeuge auf, wenn ein Lkw anderem Verkehr folgt?",
+    "optionA": "Ein Fahrzeug fährt auf ihn auf",
+    "optionB": "Er stößt mit einem entgegenkommenden Auto zusammen",
+    "optionC": "Er kippt in einer Kurve um",
+    "optionD": "Er stößt mit einem geparkten Lkw zusammen",
+    "explanation": "Bei den übrigen dieser Unfälle wird der Lkw oder Bus von hinten angefahren. Wegen der großen toten Winkel sind dicht folgende Fahrzeuge schwer zu erkennen."
+  },
+  "DKTR-POS-026": {
+    "question": "Du willst mit dem Lkw einen Radfahrer überholen. Wie solltest du vorbeifahren?",
+    "optionA": "Mit wenig Abstand, um schnell vorbeizukommen",
+    "optionB": "Mit großem Seitenabstand und niedrigem Tempo",
+    "optionC": "Schnell und mit Hupen",
+    "optionD": "Mit wenig Abstand und eingeschalteter Warnblinkanlage",
+    "explanation": "Bei zu hohem Tempo und zu geringem Abstand können ein starker Luftstoß oder bei Seitenwind der Windschatten Radfahrer und Mopedfahrer aus der Spur bringen."
+  },
+  "DKTR-POS-027": {
+    "question": "Warum unterschätzen Lkw-Fahrer oft die zum Überholen nötige freie Strecke?",
+    "optionA": "Lkw beschleunigen viel zu schnell",
+    "optionB": "Die Spiegel zeigen zu wenig",
+    "optionC": "Der Geschwindigkeitsunterschied ist gering",
+    "optionD": "Andere Fahrer weichen aus",
+    "explanation": "Wegen des oft kleinen Tempounterschieds zum überholten Fahrzeug dauert das Überholen lange und erfordert eine lange freie Strecke. Lkw-Fahrer schätzen auch ihre Beschleunigung falsch ein."
+  },
+  "DKTR-POS-028": {
+    "question": "Du passierst das Zeichen C 54. Was bedeutet es für dich als Lkw-Fahrer?",
+    "optionA": "Lkw müssen rechts fahren",
+    "optionB": "Überholen ist für alle verboten",
+    "optionC": "Hier endet eine Lkw-Route",
+    "optionD": "Lkw dürfen wieder überholen",
+    "explanation": "C 54 hebt das mit Zeichen C 52 angeordnete Überholverbot für Lkw auf."
+  },
+  "DKTR-POS-029": {
+    "question": "Unter dem Überholverbot (C 51) zeigt ein Zusatzschild einen Lkw. Für wen gilt das Verbot?",
+    "optionA": "Nur für Lkw mit oder ohne Anhänger",
+    "optionB": "Für alle Kraftfahrzeuge",
+    "optionC": "Nur für Pkw und Lieferwagen",
+    "optionD": "Nur für Fahrzeuge über 3,5 m Höhe oder Breite",
+    "explanation": "Ein Zusatzschild kann das Verbot auf bestimmte Fahrzeuge beschränken, etwa auf Lkw mit und ohne Anhänger."
+  },
+  "DKTR-POS-030": {
+    "question": "Was kann passieren, wenn du auf einer schmalen Straße die Breite deines Lkw falsch einschätzt?",
+    "optionA": "Die Lenkung blockiert",
+    "optionB": "Du gerätst auf das weiche Bankett",
+    "optionC": "Die Druckluftbremsen greifen",
+    "optionD": "Die Reifen überhitzen",
+    "explanation": "Du kannst anderen Verkehrsteilnehmern am Straßenrand zu nahe kommen oder auf ein weiches Bankett geraten."
+  },
+  "DKTR-POS-031": {
+    "question": "Warum musst du beim Rückwärtsfahren mit dem Lkw besonders aufpassen?",
+    "optionA": "Rückwärtsgänge sind schwach ausgelegt",
+    "optionB": "Die Bremsen funktionieren nicht",
+    "optionC": "Du übersiehst leicht andere",
+    "optionD": "Der Motor kann ausgehen",
+    "explanation": "Beim Rückwärtsfahren mit dem Lkw ist die Sicht deutlich schlechter. Dadurch übersiehst du leicht andere Verkehrsteilnehmer und Gegenstände."
+  },
+  "DKTR-POS-032": {
+    "question": "Ein entgegenkommendes Auto fährt unsicher in Schlangenlinien. Womit solltest du rechnen?",
+    "optionA": "Es fährt bald an den Rand",
+    "optionB": "Es setzt gleich zum Überholen deines Lkw an",
+    "optionC": "Es biegt gleich ab",
+    "optionD": "Es kann über die Mittellinie geraten",
+    "explanation": "Rechne damit, dass ein unsicher oder in Schlangenlinien fahrender Entgegenkommender über die Fahrbahnmitte gerät. Sei bereit, langsamer zu werden und rechts zu halten."
+  },
+  "DKTR-JNC-001": {
+    "question": "Du näherst dich mit einem schwer beladenen Lkw einer Ampelkreuzung. Was ist ein wesentliches Risiko?",
+    "optionA": "Für die Beladung zu hohes Tempo",
+    "optionB": "Zu frühes Anhalten",
+    "optionC": "Zu frühes Blinken",
+    "optionD": "Zu großer Abstand zum vorausfahrenden Auto",
+    "explanation": "Zu schnelles Heranfahren an die Ampelkreuzung ist besonders bei hoher Beladung gefährlich, weil ein beladener Lkw einen langen Anhalteweg braucht."
+  },
+  "DKTR-JNC-002": {
+    "question": "Was trifft auf die meisten Unfälle zu, bei denen ein Lkw eine Kreuzung geradeaus überquert?",
+    "optionA": "Der andere Fahrer musste Vorfahrt gewähren",
+    "optionB": "Der Lkw musste Vorfahrt gewähren",
+    "optionC": "Die Ampeln waren ausgefallen",
+    "optionD": "Der Lkw fuhr rückwärts",
+    "explanation": "Meist ereignen sich diese Unfälle an Kreuzungen, an denen der Lkw Vorfahrt gewähren muss, aber häufig für die Verhältnisse zu schnell fährt."
+  },
+  "DKTR-JNC-003": {
+    "question": "Zu welchem Fehler neigen Lkw-Fahrer an Kreuzungen gegenüber schwächeren Verkehrsteilnehmern?",
+    "optionA": "Sie gewähren viel zu oft Vorrang",
+    "optionB": "Sie halten mitten auf der Kreuzung an",
+    "optionC": "Sie verlassen sich auf ihre Größe und missachten den Vorrang",
+    "optionD": "Sie fahren viel zu langsam über die Kreuzung",
+    "explanation": "Manche Fahrer setzen auf die Überlegenheit ihres Fahrzeugs und gewähren schwächeren Verkehrsteilnehmern den vorgeschriebenen Vorrang nicht."
+  },
+  "DKTR-JNC-004": {
+    "question": "Du fährst nach einem Halt in eine Kreuzung ein. Warum kann die Länge deines Lkw gefährlich sein?",
+    "optionA": "Der Anhänger kann abheben",
+    "optionB": "Die Bremsen können schleifen",
+    "optionC": "Die Spiegel können sich durch Vibrationen verstellen",
+    "optionD": "Der Querverkehr kann dich noch auf der Kreuzung erreichen",
+    "explanation": "Die Länge des Lkw, überstehende Ladung und geringe Beschleunigung erhöhen nach dem Anhalten die Kollisionsgefahr, wenn du zugleich das Tempo des Querverkehrs falsch einschätzt."
+  },
+  "DKTR-JNC-005": {
+    "question": "Wer ist bei etwa der Hälfte der Unfälle großer Fahrzeuge beim Rechtsabbiegen der Unfallgegner?",
+    "optionA": "Ein Radfahrer oder Mopedfahrer",
+    "optionB": "Ein entgegenkommendes Auto",
+    "optionC": "Ein Fußgänger vor dem Fahrzeug",
+    "optionD": "Ein nachfolgender Lkw oder Bus",
+    "explanation": "Bei etwa der Hälfte wird ein rechts fahrender Rad- oder Mopedfahrer eingeengt oder sein Weg beim Abbiegen geschnitten."
+  },
+  "DKTR-JNC-006": {
+    "question": "Wo befindet sich der Radfahrer bei einem Rechtsabbiegeunfall meist zu Beginn des Abbiegens?",
+    "optionA": "Weit hinter dem Anhänger",
+    "optionB": "An der rechten vorderen Fahrzeugecke",
+    "optionC": "Direkt vor dem Fahrerhaus",
+    "optionD": "Links neben dem Lkw",
+    "explanation": "Beim Abbiegebeginn ist der Radfahrer meist an der rechten vorderen Fahrzeugecke. Oft hat er zuvor neben dem Lkw bei Rot gewartet."
+  },
+  "DKTR-JNC-007": {
+    "question": "Deine Ampel wird grün und du willst rechts abbiegen. Welche Fehleinschätzung kann dabei Radfahrer und Fußgänger gefährden?",
+    "optionA": "Bei Grün viel zu lange warten",
+    "optionB": "Vom linken Fahrstreifen abbiegen",
+    "optionC": "Grün als freie Fahrt ohne Hindernisse verstehen",
+    "optionD": "Zu früh blinken",
+    "explanation": "Grün wird leicht als Zeichen für einen freien Weg beim Rechtsabbiegen missverstanden. Radfahrer und Fußgänger können die Kreuzung noch überqueren."
+  },
+  "DKTR-JNC-008": {
+    "question": "Du wartest bei Rot, um rechts abzubiegen. Radfahrer halten neben dir an. Was solltest du weiterhin tun?",
+    "optionA": "Vorrücken, um dir Platz zu sichern",
+    "optionB": "Nur die Ampel beobachten",
+    "optionC": "Zur Warnung hupen",
+    "optionD": "Sie in den Spiegeln beobachten",
+    "explanation": "Achte während des Wartens durch Fenster und Spiegel sowie gegebenenfalls mit Kameras oder Sensoren immer wieder auf Rad- und Mopedfahrer rechts neben dem Lkw."
+  },
+  "DKTR-JNC-009": {
+    "question": "Du kreuzt beim Rechtsabbiegen mit dem Lkw einen Radweg. Wie verschaffst du dir Zeit für eine gründliche Verkehrsbeobachtung?",
+    "optionA": "Vor der Fahrlinie der Radfahrer anhalten",
+    "optionB": "Schnell abbiegen, um den Weg zu räumen",
+    "optionC": "Hupen und losfahren",
+    "optionD": "Dich allein auf den Totwinkelsensor verlassen",
+    "explanation": "Biege ausreichend langsam ab und halte bei Bedarf vor dem Kreuzen der Fahrlinie der Radfahrer an. So hast du Zeit, dich gründlich umzusehen."
+  },
+  "DKTR-JNC-010": {
+    "question": "Vor dem Rechtsabbiegen musst du nach links ausholen. Wie gehst du vor?",
+    "optionA": "Spät ausholen und links blinken",
+    "optionB": "Früh ausholen und dann rechts blinken",
+    "optionC": "Früh ausholen, ohne zu blinken",
+    "optionD": "Erst nach Beginn des Abbiegens spät ausholen",
+    "explanation": "Wenn du zum Rechtsabbiegen zunächst nach links ausholen musst, tue das schon in ausreichendem Abstand vor der Seitenstraße und blinke anschließend rechts."
+  },
+  "DKTR-JNC-011": {
+    "question": "Dein Lkw hat einen langen hinteren Überhang. Wen kann er beim Abbiegen gefährden?",
+    "optionA": "Fußgänger vor dir",
+    "optionB": "Deine eigenen Mitfahrer",
+    "optionC": "Seitlich vorbeifahrende Fahrzeuge",
+    "optionD": "Verkehr auf einer weit entfernten anderen Straße",
+    "explanation": "Bei großen Fahrzeugen mit langem hinterem Überhang schwenkt das Heck beim Abbiegen aus und kann überholende oder seitlich vorbeifahrende Fahrzeuge treffen."
+  },
+  "DKTR-JNC-012": {
+    "question": "Du biegst mit dem Lkw an einer Kreuzung links ab. In welchen Spiegel musst du zusätzlich schauen?",
+    "optionA": "Nur in den Frontspiegel",
+    "optionB": "In den Innenspiegel",
+    "optionC": "Kein Spiegel nötig",
+    "optionD": "In den rechten Außenspiegel",
+    "explanation": "Schau beim Linksabbiegen auch in den rechten Spiegel. Das Heck mit seinem Überhang schwenkt aus und neben dir können Fahrzeuge fahren."
+  },
+  "DKTR-JNC-013": {
+    "question": "Was passiert bei einem großen Teil der Lkw-Unfälle beim Linksabbiegen?",
+    "optionA": "Ein Auto fährt von hinten auf",
+    "optionB": "Der Lkw stößt mit einem geparkten Auto zusammen",
+    "optionC": "Ein Fußgänger läuft gegen den Lkw",
+    "optionD": "Der Lkw erfasst einen vorausfahrenden Radfahrer",
+    "explanation": "Oft fahren nachfolgende Autos auf das große Fahrzeug auf, wenn es langsamer wird, anhält oder mit dem Abbiegen beginnt."
+  },
+  "DKTR-JNC-014": {
+    "question": "Du fährst zu schnell in einen Kreisverkehr mit nach außen abfallender Fahrbahn ein. Welche Gefahr besteht?",
+    "optionA": "Der Motor kann ausgehen",
+    "optionB": "Der Lkw kann umkippen",
+    "optionC": "Der Anhänger kann sich lösen",
+    "optionD": "Die Reifen können platzen",
+    "explanation": "Bei zu schneller Einfahrt in einen Kreisverkehr mit negativer Querneigung ist die Kippgefahr hoch, besonders bei Fahrzeugen mit hohem Schwerpunkt."
+  },
+  "DKTR-JNC-015": {
+    "question": "Wo solltest du mit dem Lkw im Kreisverkehr fahren, unabhängig von der gewählten Ausfahrt?",
+    "optionA": "Auf dem linken Fahrstreifen",
+    "optionB": "Auf dem überfahrbaren Innenring",
+    "optionC": "So weit rechts wie möglich",
+    "optionD": "Wo gerade Platz ist",
+    "explanation": "Halte dich unabhängig von der Ausfahrt so weit rechts, wie es die Gestaltung des Kreisverkehrs zulässt. Entlang der rechten Lkw-Seite hast du weniger Sicht."
+  },
+  "DKTR-JNC-016": {
+    "question": "Du verlässt mit einem hohen Lkw einen Kreisverkehr. Was kann die Kippgefahr erhöhen?",
+    "optionA": "Zu spätes Linksblinken",
+    "optionB": "Benutzen des rechten Fahrstreifens",
+    "optionC": "Zu langsames Fahren",
+    "optionD": "Zu frühes Beschleunigen",
+    "explanation": "Auch bei der Ausfahrt aus dem Kreisverkehr erhöhen zu hohes Tempo oder zu frühes Beschleunigen die Kippgefahr."
+  },
+  "DKTR-JNC-017": {
+    "question": "Welche Unfallart überwiegt bei großen Fahrzeugen auf Autobahnen?",
+    "optionA": "Auffahren oder von hinten angefahren werden",
+    "optionB": "Frontalzusammenstöße mit dem Gegenverkehr",
+    "optionC": "Zusammenstöße mit Fußgängern",
+    "optionD": "Unfälle an Kreuzungen",
+    "explanation": "Die meisten dieser Autobahnunfälle passieren beim Aufschließen auf vorausfahrende Pkw oder wenn andere von hinten auf das große Fahrzeug auffahren."
+  },
+  "DKTR-JNC-018": {
+    "question": "Wann darf ein Lkw auf einer Autobahn mit drei Fahrstreifen je Richtung den linken Fahrstreifen benutzen?",
+    "optionA": "Beim Überholen eines anderen Lkw",
+    "optionB": "Wo sich die Fahrbahn verzweigt",
+    "optionC": "Wenn die rechten Fahrstreifen voll sind",
+    "optionD": "Nach 22 Uhr",
+    "explanation": "Lkw dürfen nur die beiden rechten Fahrstreifen benutzen. Ausnahmen gelten an Verzweigungen und beim Einordnen zum Linksabbiegen am Autobahnende."
+  },
+  "DKTR-JNC-019": {
+    "question": "Was macht das Autobahnfahren mit dem Lkw anspruchsvoll?",
+    "optionA": "Das Lenken bei hoher Geschwindigkeit",
+    "optionB": "Das Erkennen von Verkehrszeichen",
+    "optionC": "Das Einschätzen von Abständen und Geschwindigkeiten",
+    "optionD": "Die Suche nach Haltemöglichkeiten",
+    "explanation": "Besonders beim Aufschließen ist es schwierig, Abstände sowie das eigene und das fremde Tempo einzuschätzen. Hinzu kommen die toten Winkel."
+  },
+  "DKTR-JNC-020": {
+    "question": "Darf ein Lkw zum Entladen auf dem Gehweg halten?",
+    "optionA": "Ja, bis zu 3 Minuten",
+    "optionB": "Ja, mit eingeschalteter Warnblinkanlage",
+    "optionC": "Ja, wenn niemand zu Fuß unterwegs ist",
+    "optionD": "Nein, nie",
+    "explanation": "Große Fahrzeuge dürfen auf dem Gehweg weder halten noch parken. Suche zum Be- und Entladen einen zulässigen Platz."
+  },
+  "DKTR-JNC-021": {
+    "question": "Du lädst am Straßenrand Güter auf. Was musst du dabei vermeiden?",
+    "optionA": "Gefährdung oder unzumutbare Behinderung",
+    "optionB": "Jede Benutzung der Ladebordwand",
+    "optionC": "Das Öffnen der Seitentüren",
+    "optionD": "Das Abstellen des Motors",
+    "explanation": "Beim Öffnen der Türen, beim Ein- und Aussteigen sowie beim Be- und Entladen darf niemand gefährdet oder unzumutbar behindert werden."
+  },
+  "DKTR-JNC-022": {
+    "question": "Wie oft sind große Fahrzeuge bei Dunkelheit im Vergleich zum Tageslicht an Unfällen beteiligt?",
+    "optionA": "Verhältnismäßig seltener",
+    "optionB": "Verhältnismäßig häufiger",
+    "optionC": "Etwa gleich häufig",
+    "optionD": "Fast nie",
+    "explanation": "Wegen der schlechteren Sicht auf das Umfeld sind große Fahrzeuge bei Dunkelheit verhältnismäßig häufiger an Unfällen beteiligt als bei Tageslicht."
+  },
+  "DKTR-JNC-023": {
+    "question": "Warum solltest du bei Dunkelheit besonders gut überlegen, wo du den Lkw auf der Straße parkst?",
+    "optionA": "Die Batterie könnte sich entladen",
+    "optionB": "Standlicht ist verboten",
+    "optionC": "Er kann andere Verkehrsteilnehmer verdecken",
+    "optionD": "Die Bremsen könnten einfrieren",
+    "explanation": "Wer mit einem großen Fahrzeug hält oder parkt, ohne die Sicht und Sicherheit anderer ausreichend zu berücksichtigen, schafft besonders bei Dunkelheit und schlechter Sicht ein Risiko."
+  },
+  "DKTR-JNC-024": {
+    "question": "Du fährst vorwärts an eine Laderampe heran und hältst. Wie nah sollte die Seite der Ladefläche an der Rampe sein?",
+    "optionA": "Höchstens 2 m Abstand",
+    "optionB": "Sie muss die Rampe berühren",
+    "optionC": "Mindestens 3 m Abstand",
+    "optionD": "Höchstens 1 m Abstand",
+    "explanation": "Beim Vorwärtsanfahren an eine Rampe sollte der seitliche Abstand zwischen Ladefläche und Rampe höchstens einen Meter betragen."
+  },
+  "DKTR-RSK-001": {
+    "question": "Wie wirken sich 1,0 Promille Blutalkohol auf einen Fahrer aus?",
+    "optionA": "Aufmerksamkeit und Konzentration lassen nach",
+    "optionB": "Es ist keine Wirkung spürbar",
+    "optionC": "Nur die Augen passen sich langsamer an",
+    "optionD": "Das Sprechen ist völlig unmöglich",
+    "explanation": "Bei 1,0 Promille lassen Aufmerksamkeit und Konzentration nach. Müdigkeit setzt ein und Gleichgewicht und Bewegungsabläufe verschlechtern sich."
+  },
+  "DKTR-RSK-002": {
+    "question": "Bei welchem Blutalkoholwert treten deutliche Bewegungsstörungen und Schwierigkeiten beim Sprechen auf?",
+    "optionA": "0,2 Promille",
+    "optionB": "1,5 Promille",
+    "optionC": "0,5 Promille",
+    "optionD": "3,0 Promille",
+    "explanation": "Bei 1,5 Promille sind die Bewegungen deutlich beeinträchtigt und das Sprechen fällt schwer. Schon geringe Mengen verschlechtern die Reaktionsfähigkeit."
+  },
+  "DKTR-RSK-003": {
+    "question": "Über welchem Blutalkoholwert drohen Bewusstlosigkeit und Lebensgefahr?",
+    "optionA": "1,0 Promille",
+    "optionB": "1,5 Promille",
+    "optionC": "3,0 Promille",
+    "optionD": "2,0 Promille",
+    "explanation": "Über 3,0 Promille drohen Bewusstlosigkeit und Lebensgefahr. Bei 2,0 Promille zeigen sich deutliche Vergiftungserscheinungen."
+  },
+  "DKTR-RSK-004": {
+    "question": "Wie lange braucht eine 60 kg schwere Person in der Regel, um den Alkohol eines Standardgetränks abzubauen?",
+    "optionA": "Etwa 30 Minuten",
+    "optionB": "Etwa 1 Stunde",
+    "optionC": "4 bis 5 Stunden",
+    "optionD": "1,5 bis 2 Stunden",
+    "explanation": "Als Faustregel braucht eine 60 kg schwere Person dafür 1,5 bis 2 Stunden. Die Abbaugeschwindigkeit ist individuell sehr unterschiedlich."
+  },
+  "DKTR-RSK-005": {
+    "question": "Wie hoch ist das Unfallrisiko von 18- bis 19-Jährigen mit Alkohol im Blut im Vergleich zu 35- bis 44-Jährigen?",
+    "optionA": "Viel höher",
+    "optionB": "Etwa gleich hoch",
+    "optionC": "Niedriger",
+    "optionD": "Etwas höher",
+    "explanation": "Mit Alkohol im Blut haben 18- und 19-jährige Fahrer ein wesentlich höheres Unfallrisiko als Fahrer zwischen 35 und 44 Jahren."
+  },
+  "DKTR-RSK-006": {
+    "question": "Welche Ausstattung vieler Fahrzeuge erlaubt dir, Funktionen zu bedienen, ohne den Blick von der Straße zu nehmen?",
+    "optionA": "Ein größerer Bildschirm",
+    "optionB": "Sprachsteuerung",
+    "optionC": "Ein lauteres Radio",
+    "optionD": "Ein zusätzlicher Spiegel",
+    "explanation": "Viele Fahrzeuge haben eine Sprachsteuerung für verschiedene Funktionen. Überlasse die Bedienung anderer Geräte einem Mitfahrer oder bediene sie im Stand."
+  },
+  "DKTR-RSK-007": {
+    "question": "Wie wirkt Cannabis auf einen Fahrer?",
+    "optionA": "Es hält dich am Steuer wacher",
+    "optionB": "Es schärft deine Sicht",
+    "optionC": "Es wirkt dämpfend und verlangsamt die Reaktion",
+    "optionD": "Es beeinträchtigt nur das Gehör",
+    "explanation": "Cannabis wirkt dämpfend und mindert Aufmerksamkeit, Koordination und Reaktionsgeschwindigkeit. Alle derartigen Drogen beeinträchtigen die Fahrtüchtigkeit."
+  },
+  "DKTR-RSK-008": {
+    "question": "Wie wirken sich halluzinogene Drogen wie LSD auf das Fahren aus?",
+    "optionA": "Schärfere Nachtsicht",
+    "optionB": "Schnellere und sicherere Reaktionen im Verkehr",
+    "optionC": "Nur leichte Schläfrigkeit",
+    "optionD": "Verzerrte Wahrnehmung der Wirklichkeit",
+    "explanation": "Drogen, die Halluzinationen auslösen, verzerren die Wahrnehmung der Wirklichkeit und erhöhen dadurch das Unfallrisiko."
+  },
+  "DKTR-RSK-009": {
+    "question": "Ein Fußgänger wird mit 65 km/h angefahren. Wie viele von zehn Fußgängern sterben bei diesem Aufpralltempo?",
+    "optionA": "2 von 10",
+    "optionB": "1 von 10",
+    "optionC": "4 von 10",
+    "optionD": "8 von 10",
+    "explanation": "Bei 65 km/h sterben zwei von zehn Fußgängern, bei 75 km/h vier von zehn und bei 90 km/h acht von zehn."
+  },
+  "DKTR-RSK-010": {
+    "question": "Zwei Autofahrer reagieren gleichzeitig auf eine Gefahr und bremsen aus 50 bzw. 60 km/h ab. Wie schnell fährt das zweite Auto noch an der Stelle, an der das erste zum Stehen kommt?",
+    "optionA": "Etwa 10 km/h",
+    "optionB": "Etwa 44 km/h",
+    "optionC": "Etwa 25 km/h",
+    "optionD": "Etwa 55 km/h",
+    "explanation": "Wo das Auto mit 50 km/h Ausgangstempo zum Stehen kommt, fährt das andere aus 60 km/h noch 44 km/h. Schon etwas mehr Tempo kann die Unfallfolgen erheblich verschlimmern."
+  },
+  "DKTR-RSK-011": {
+    "question": "Wie stark steigt das Risiko, bei einem Unfall zu sterben, wenn du aus dem Fahrzeug geschleudert wirst?",
+    "optionA": "Es ist etwa doppelt so hoch",
+    "optionB": "Es bleibt etwa gleich",
+    "optionC": "Es ist 5- bis 10-mal so hoch",
+    "optionD": "Es ist 20- bis 30-mal so hoch",
+    "explanation": "Wirst du hinausgeschleudert, ist das Todesrisiko 5- bis 10-mal so hoch wie beim Verbleib im Fahrzeug. Der Sicherheitsgurt hält dich im Fahrzeug."
+  },
+  "DKTR-RSK-012": {
+    "question": "Um wie viel erhöht ein Sicherheitsgurt ungefähr die Überlebenschance bei einem Unfall auf einem Vordersitz?",
+    "optionA": "Um etwa 10 %",
+    "optionB": "Um etwa 25 %",
+    "optionC": "Um etwa 90 %",
+    "optionD": "Um etwa 50 %",
+    "explanation": "Der Sicherheitsgurt erhöht die Überlebenschance vorn um etwa 50 % und hinten um etwa 25 %."
+  },
+  "DKTR-RSK-013": {
+    "question": "Eine 75 kg schwere Person prallt unangeschnallt mit 50 km/h gegen eine Wand. Welcher Gewichtskraft müsste sie ungefähr standhalten, um auf dem Sitz zu bleiben?",
+    "optionA": "Der von etwa 1,5 Tonnen",
+    "optionB": "Der von etwa 75 kg",
+    "optionC": "Der von etwa 300 kg",
+    "optionD": "Der von etwa 15 Tonnen oder mehr",
+    "explanation": "Um sitzen zu bleiben, müsstest du der Gewichtskraft von etwa 1,5 Tonnen standhalten. Das schafft niemand. Schnall dich bei jeder Fahrt an."
+  },
+  "DKTR-RSK-014": {
+    "question": "Warum kann ein Airbag für eine nicht angeschnallte Person gefährlich sein?",
+    "optionA": "Er öffnet sich möglicherweise gar nicht",
+    "optionB": "Er kann sie tödlich treffen",
+    "optionC": "Er öffnet sich zu langsam",
+    "optionD": "Er versperrt dem Fahrer die Sicht",
+    "explanation": "Ohne Sicherheitsgurt wirst du in den sich öffnenden Airbag geschleudert. Das kann unmittelbar lebensgefährlich sein."
+  },
+  "DKTR-RSK-015": {
+    "question": "Wie viel ihrer Fahrzeit verbringen Fahrer ungefähr mit ablenkenden Tätigkeiten?",
+    "optionA": "Etwa ein Zehntel",
+    "optionB": "Etwa die Hälfte",
+    "optionC": "Etwa ein Drittel",
+    "optionD": "Etwa zwei Drittel",
+    "explanation": "Fahrer beschäftigen sich rund ein Drittel der Zeit am Steuer mit ablenkenden Dingen. Die meisten davon können sie selbst beeinflussen."
+  },
+  "DKTR-RSK-016": {
+    "question": "Wo liegen etwa zwei Drittel der Ursachen für Unaufmerksamkeit am Steuer?",
+    "optionA": "Bei der Werbung am Straßenrand",
+    "optionB": "In anderen Fahrzeugen",
+    "optionC": "Beim Wetter",
+    "optionD": "Im eigenen Fahrzeug",
+    "explanation": "Etwa zwei Drittel der Ursachen liegen im Fahrzeug selbst. Meist kann der Fahrer sie beeinflussen, etwa die Nutzung von Handys und Bildschirmen oder die Suche nach Gegenständen."
+  }
+}

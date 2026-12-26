@@ -25,7 +25,7 @@ test("German practice pages use the right dashboard and guest questions for the 
   });
   const { ExamLandingHero, ExamLandingCTA } = require("../components/exam/ExamLandingHero.tsx");
   const { ExamSampleQuestions } = require("../components/exam/ExamSampleQuestions.tsx");
-  for (const id of ["pl300", "md102", "sc300", "dp700", "ai200", "az305", "dkmoto", "dkteori", "ccsp"]) {
+  for (const id of ["pl300", "md102", "sc300", "dp700", "ai200", "az305", "dktruck", "dkmoto", "dkteori", "ccsp"]) {
     const exam = getExamById(id);
     const path = exam.translations.de.landingPath;
     const { default: Page, metadata } = require("../app" + path + "/page.tsx");

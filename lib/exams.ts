@@ -53,6 +53,7 @@ import calrbsEs from "./examTranslations/calrbs.es.json";
 import ccspDe from "./examTranslations/ccsp.de.json";
 import dkteoriDe from "./examTranslations/dkteori.de.json";
 import dkmotoDe from "./examTranslations/dkmoto.de.json";
+import dktruckDe from "./examTranslations/dktruck.de.json";
 import pl300De from "./examTranslations/pl300.de.json";
 import pl300Fr from "./examTranslations/pl300.fr.json";
 import pl300Ja from "./examTranslations/pl300.ja.json";
@@ -31604,6 +31605,8 @@ const dkmoto: ExamConfig = {
 
 const dktruck: ExamConfig = {
   id: "dktruck",
+  translations: { de: examTranslation(dktruckDe) },
+  review: { de: "machine" },
   stateCode: "DKTRUCK",
   idBase: 28600,
   slug: "/denmark-truck-theory",

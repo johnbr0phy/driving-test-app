@@ -43,6 +43,7 @@ import mnschoolmgrEs from "./examTranslations/mnschoolmgr.es.json";
 import mnsalonmgrEs from "./examTranslations/mnsalonmgr.es.json";
 import flcamEs from "./examTranslations/flcam.es.json";
 import gcpaceEs from "./examTranslations/gcpace.es.json";
+import cam1Fr from "./examTranslations/cam1.fr.json";
 import cam1Ar from "./examTranslations/cam1.ar.json";
 import cam1Es from "./examTranslations/cam1.es.json";
 import auhrEs from "./examTranslations/auhr.es.json";
@@ -19566,8 +19567,9 @@ const cam1: ExamConfig = {
   translations: {
     es: examTranslation(cam1Es),
     ar: examTranslation(cam1Ar),
+    fr: examTranslation(cam1Fr),
   },
-  review: { ar: "machine", es: "machine" },
+  review: { ar: "machine", es: "machine", fr: "machine" },
   stateCode: "CAM1",
   idBase: 69400,
   slug: "/ontario-m1",

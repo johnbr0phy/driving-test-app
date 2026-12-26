@@ -92,6 +92,7 @@ export const HELD_FROM_INDEX: readonly string[] = [
   "/fr/examen-sceau-rouge-ferblantier",
   "/fr/examen-sceau-rouge-mecanicien-industriel",
   "/fr/examen-sceau-rouge-mecanicien-equipement-lourd",
+  "/fr/examen-moto-m1-ontario",
   "/fr/examen-blanc/az-900",
   "/ko/moui-gosa/az-900",
   "/ko/moui-gosa/ai-901",

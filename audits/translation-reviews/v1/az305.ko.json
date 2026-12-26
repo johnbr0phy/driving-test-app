@@ -4,7 +4,7 @@
   "exam": "az305",
   "baseLanguage": "en",
   "language": "ko",
-  "bankSha256": "3f0aaba09713071ad9fdbd53ad57475b7aeab92b244b57379f88517949b99b5b",
+  "bankSha256": "bfc86bc69e1f46f6b6e661f7036c649a10f9c4d59c2482684d716745bb7b2fd9",
   "verdict": "approved",
   "author": "/root, /root/az305",
   "reviewer": "/root/az305_read",
@@ -212,5 +212,5 @@
     "AZ305-NET-020"
   ],
   "stimulusIds": [],
-  "notes": "All 200 English-Korean pairs, 800 choices in order, keys, explanations, exam copy and landing copy reviewed independently. Verified strict time bound for BDR-015 and the recovery objective in display copy. Final packet digest confirmed."
+  "notes": "All 200 English-Korean pairs, 800 choices in order, keys, explanations, exam copy and landing copy reviewed independently. Verified strict time bound for BDR-015 and the recovery objective in display copy. Final packet digest confirmed. The independent reader confirmed that the ko-KR locale was the only change to the reviewed loader input."
 }

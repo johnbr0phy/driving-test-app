@@ -24,6 +24,7 @@ import { stateLabelEs, stateSpanishTranslation } from "./stateSpanish";
 import { withoutHiddenSpanish } from "./hiddenSpanish";
 import type { Language, TestLanguage } from "@/i18n";
 import cdlEs from "./examTranslations/cdl.es.json";
+import dp700Ko from "./examTranslations/dp700.ko.json";
 import dp700Fr from "./examTranslations/dp700.fr.json";
 import dp700Ja from "./examTranslations/dp700.ja.json";
 import dp700Es from "./examTranslations/dp700.es.json";
@@ -27323,8 +27324,9 @@ const dp700: ExamConfig = {
     es: examTranslation(dp700Es),
     fr: examTranslation(dp700Fr),
     ja: examTranslation(dp700Ja),
+    ko: examTranslation(dp700Ko),
   },
-  review: { es: "machine", fr: "machine", ja: "machine" },
+  review: { es: "machine", fr: "machine", ja: "machine", ko: "machine" },
   stateCode: "DP700",
   idBase: 8689000,
   slug: "/dp-700",

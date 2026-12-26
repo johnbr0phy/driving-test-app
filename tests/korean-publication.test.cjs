@@ -12,7 +12,7 @@ function elements(node) {
   return [node, ...React.Children.toArray(node.props.children).flatMap(elements)];
 }
 
-for (const examId of ["pl300", "sc300", "az305"]) {
+for (const examId of ["pl300", "sc300", "az305", "dp700"]) {
   test(examId + " Korean landing sends guests to Korean practice and exposes only free samples", async t => {
     const exam = getExamById(examId);
     const path = exam.translations.ko.landingPath;
@@ -37,7 +37,7 @@ for (const examId of ["pl300", "sc300", "az305"]) {
     const cta = props(ExamLandingCTA);
     assert.equal(cta.lang, "ko");
     assert.equal(hero.lang, "ko");
-    assert.equal(cta.dashboardHref, exam.slug + "/dashboard");
+    assert.equal(cta.dashboardHref, exam.slug + "/dashboard?lang=ko");
     assert.equal(hero.dashboardHref, cta.dashboardHref);
     const first = hero.tryQuestion;
     assert.equal(first.examId, examId);
@@ -52,6 +52,7 @@ for (const examId of ["pl300", "sc300", "az305"]) {
     const children = React.Children.toArray(section.props.children);
     const quiz = JSON.parse(children.find(e => e.type === "script").props.dangerouslySetInnerHTML.__html);
     const list = children.find(e => e.type === "ol").props.children;
+    assert.match(quiz.inLanguage, /^ko(-KR)?$/);
     assert.equal(quiz.hasPart.length, list.length);
     assert.ok(list.length > 0);
     for (const [i, item] of quiz.hasPart.entries()) {

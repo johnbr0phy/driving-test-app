@@ -104,6 +104,7 @@ import ai200Ko from "./examTranslations/ai200.ko.json";
 import ai200Fr from "./examTranslations/ai200.fr.json";
 import ai200Ja from "./examTranslations/ai200.ja.json";
 import ai200Es from "./examTranslations/ai200.es.json";
+import nzroadKo from "./examTranslations/nzroad.ko.json";
 import wset3Es from "./examTranslations/wset3.es.json";
 import nscacscsEs from "./examTranslations/nscacscs.es.json";
 import cia1Es from "./examTranslations/cia1.es.json";
@@ -29835,6 +29836,8 @@ const ukseru: ExamConfig = {
 
 const nzroad: ExamConfig = {
   id: "nzroad",
+  translations: { ko: examTranslation(nzroadKo) },
+  review: { ko: "machine" },
   stateCode: "NZROAD",
   idBase: 12000,
   slug: "/nz-learner-licence",

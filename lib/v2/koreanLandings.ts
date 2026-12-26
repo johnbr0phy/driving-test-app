@@ -13,6 +13,7 @@ const paths: Record<string, string> = {
   capm: "/ko/moui-gosa/capm",
   pmiacp: "/ko/moui-gosa/pmi-acp",
   snowpro: "/ko/moui-gosa/cof-c03",
+  awssap: "/ko/moui-gosa/sap-c03",
 };
 
 export function koreanV2Path(id: string): string | undefined {

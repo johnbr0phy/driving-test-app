@@ -167,6 +167,7 @@ import carssheetFr from "./examTranslations/carssheet.fr.json";
 import carsmillFr from "./examTranslations/carsmill.fr.json";
 import carshdetFr from "./examTranslations/carshdet.fr.json";
 import caairbrakeFr from "./examTranslations/caairbrake.fr.json";
+import camccqeFr from "./examTranslations/camccqe.fr.json";
 import cacitFr from "./examTranslations/cacit.fr.json";
 import bedrivingFr from "./examTranslations/bedriving.fr.json";
 import plcpcPl from "./examTranslations/plcpc.pl.json";
@@ -25138,6 +25139,8 @@ const patentbar: ExamConfig = {
 
 const camccqe: ExamConfig = {
   id: "camccqe",
+  translations: { fr: examTranslation(camccqeFr) },
+  review: { fr: "machine" },
   stateCode: "CAMCCQE",
   idBase: 1169200,
   slug: "/mccqe",

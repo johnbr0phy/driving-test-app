@@ -56,6 +56,7 @@ import dkmotoDe from "./examTranslations/dkmoto.de.json";
 import dktruckDe from "./examTranslations/dktruck.de.json";
 import cisaDe from "./examTranslations/cisa.de.json";
 import camsDe from "./examTranslations/cams.de.json";
+import nlvcaDe from "./examTranslations/nlvca.de.json";
 import pl300De from "./examTranslations/pl300.de.json";
 import pl300Fr from "./examTranslations/pl300.fr.json";
 import pl300Ja from "./examTranslations/pl300.ja.json";
@@ -7200,8 +7201,9 @@ const nlvca: ExamConfig = {
   id: "nlvca",
   translations: {
     es: examTranslation(nlvcaEs),
+    de: examTranslation(nlvcaDe),
   },
-  review: { es: "machine" },
+  review: { es: "machine", de: "machine" },
   stateCode: "NLVCA",
   idBase: 45100,
   slug: "/vca-basic-safety",

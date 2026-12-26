@@ -48,6 +48,7 @@ import md102Ja from "./examTranslations/md102.ja.json";
 import md102Es from "./examTranslations/md102.es.json";
 import txmassageEs from "./examTranslations/txmassage.es.json";
 import txlimitedEs from "./examTranslations/txlimited.es.json";
+import aumotonswZh from "./examTranslations/aumotonsw.zh.json";
 import aumotonswEs from "./examTranslations/aumotonsw.es.json";
 import mnschoolmgrEs from "./examTranslations/mnschoolmgr.es.json";
 import mnsalonmgrEs from "./examTranslations/mnsalonmgr.es.json";
@@ -23565,8 +23566,9 @@ const aumotonsw: ExamConfig = {
   id: "aumotonsw",
   translations: {
     es: examTranslation(aumotonswEs),
+    zh: examTranslation(aumotonswZh),
   },
-  review: { es: "machine" },
+  review: { es: "machine", zh: "machine" },
   stateCode: "AUMOTONSW",
   idBase: 6355800,
   slug: "/nsw-rider-knowledge",

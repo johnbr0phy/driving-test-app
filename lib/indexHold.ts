@@ -78,6 +78,7 @@ export const HELD_FROM_INDEX: readonly string[] = [
   "/zh/moni-kaoshi/icbc",
   "/zh/moni-kaoshi/nsw-dkt",
   "/zh/moni-kaoshi/vic-learner-permit",
+  "/zh/moni-kaoshi/nsw-rider-knowledge",
   "/zh/moni-kaoshi/az-900",
   "/zh/moni-kaoshi/aws-ai-practitioner",
   "/zh/moni-kaoshi/aws-solutions-architect-professional",

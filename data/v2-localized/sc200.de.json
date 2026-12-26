@@ -1,0 +1,2471 @@
+{
+  "overlay": {
+    "questions": {
+      "SC200-T1-001": {
+        "stem": "Vor einer Stunde wurde eine Nachricht an 40 Posteingänge bei Contoso zugestellt. Microsoft erkennt ihren Anhang jetzt als Schadsoftware. Was macht Zero-hour Auto Purge (ZAP) mit den Kopien, die Anwender nicht gelöscht haben?",
+        "explanation": "ZAP verschiebt gelesene und ungelesene Nachrichten in Quarantäne, wenn nach der Zustellung Schadsoftware darin erkannt wird. Nur bei Spam oder Phishing mit der Richtlinienaktion „Move to Junk“ verschiebt ZAP sie in den Junk-E-Mail-Ordner.",
+        "options": [
+          "In Quarantäne verschieben",
+          "In den Junk-E-Mail-Ordner verschieben",
+          "Den Anhang entfernen",
+          "Einen X-Header hinzufügen"
+        ],
+        "skillLabel": "Zero-hour Auto Purge"
+      },
+      "SC200-T1-002": {
+        "stem": "Die SOC-Leitung von Contoso möchte im Bereitschaftspostfach für jeden neuen Incident mit einer Warnung hohen Schweregrads für Geräte der Gerätegruppe Servers eine E-Mail erhalten und sonst keine. Wo lässt sich das einrichten?",
+        "explanation": "Regeln für E-Mail-Benachrichtigungen zu Incidents in Defender XDR filtern nach Schweregrad und Quelle der Warnung sowie Gerätegruppe und senden E-Mails an die angegebenen Empfänger. Die Warnungsoptimierung blendet Warnungen aus oder löst sie auf, ohne jemanden zu benachrichtigen.",
+        "options": [
+          "In einer Regel für E-Mail-Benachrichtigungen zu Incidents",
+          "In einer Regel zur Warnungsoptimierung in Defender XDR",
+          "In einer Einstellung für Threat-Analytics-Berichte",
+          "In einer Aktion einer Sentinel-Automatisierungsregel"
+        ],
+        "skillLabel": "E-Mail-Benachrichtigungen"
+      },
+      "SC200-T1-003": {
+        "stem": "Ein Analyst sucht alle Fälle, in denen auf einem Endpunkt ein Prozess mit codierter PowerShell-Befehlszeile lief. Mit welcher Tabelle sollte die Abfrage in Advanced Hunting beginnen?",
+        "explanation": "DeviceProcessEvents erfasst Prozesserstellungen mit Befehlszeile, Konto und übergeordnetem Prozess. DeviceEvents enthält andere Ereignisse, etwa Erkennungen durch Virenschutz und Exploit-Schutz.",
+        "options": [
+          "$\\texttt{DeviceProcessEvents}$",
+          "$\\texttt{DeviceEvents}$",
+          "$\\texttt{DeviceFileEvents}$",
+          "$\\texttt{DeviceRegistryEvents}$"
+        ],
+        "skillLabel": "Tabellenauswahl"
+      },
+      "SC200-T1-004": {
+        "stem": "Contoso möchte Windows-Sicherheitsereignisse von 40 lokalen Windows-Servern über den Connector Windows Security Events via AMA in Microsoft Sentinel erfassen. Was muss auf den Servern vorhanden sein, bevor sich der Connector für sie aktivieren lässt?",
+        "explanation": "Auf Computern, die keine Azure-VMs sind, muss Azure Arc installiert und aktiviert sein, bevor der Connector für Azure Monitor Agent sie verwalten kann. AMA-Connectors verwenden den alten Log Analytics-Agent nicht.",
+        "options": [
+          "Der Log Analytics-Agent",
+          "Azure Arc",
+          "Ein Windows Event Collector",
+          "Microsoft Defender for Identity"
+        ],
+        "skillLabel": "Windows Security Events via AMA"
+      },
+      "SC200-T1-005": {
+        "stem": "Ein Techniker speichert die folgende Abfrage aus Advanced Hunting als benutzerdefinierte Erkennungsregel.\n\n$$\\begin{array}{l}\\texttt{DeviceProcessEvents}\\\\\\texttt{| where FileName =\\~{} \"rundll32.exe\" and ProcessCommandLine has \"comsvcs\"}\\\\\\texttt{| summarize Hits = count() by DeviceId}\\end{array}$$\n\nWarnungen werden ausgelöst, aber nicht der richtigen Gerätegruppe zugeordnet. Auch die Prozessstrukturansicht wird nicht erstellt. Was sollte die Abfrage zusätzlich zurückgeben?",
+        "explanation": "Bei Tabellen von Defender for Endpoint sollte eine benutzerdefinierte Erkennung DeviceId, ReportId und einen Zeitstempel zurückgeben, damit Warnungen der richtigen Gerätegruppe zugeordnet werden und die Prozessstruktur erstellt werden kann. Da summarize Zeitstempel und ReportId entfernt, hilft meist arg_max(Timestamp, ReportId). Kontospalten ordnen nur betroffene Benutzer zu.",
+        "options": [
+          "AccountSid und AccountUpn",
+          "Timestamp und ReportId",
+          "DeviceName und OSPlatform",
+          "TimeGenerated und TenantId"
+        ],
+        "skillLabel": "Spalten für benutzerdefinierte Erkennungen"
+      },
+      "SC200-T1-006": {
+        "stem": "Auf einem Laptop der Finanzabteilung von Contoso laufen Vorstufen von Ransomware. Der Analyst muss ihn vom Netzwerk trennen und zugleich über das Microsoft Defender-Portal weiter untersuchen. Was sollte er tun?",
+        "explanation": "Die Isolation trennt das Gerät vom Netzwerk und erhält die Verbindung zum Dienst Defender for Endpoint. So kann der Analyst weiter Daten sammeln und Live Response nutzen. Die Einschränkung der App-Ausführung begrenzt nur die ausführbaren Programme und lässt das Netzwerk offen.",
+        "options": [
+          "Das Benutzerkonto deaktivieren",
+          "Eine vollständige Virenprüfung ausführen",
+          "Das Gerät isolieren",
+          "Die App-Ausführung einschränken"
+        ],
+        "skillLabel": "Geräte isolieren"
+      },
+      "SC200-T1-007": {
+        "stem": "Tier-1-Analysten bei Contoso müssen Incidents in Microsoft Sentinel zuweisen, kommentieren und schließen dürfen. Sie dürfen weder Analyseregeln erstellen noch Lösungen aus dem Content Hub installieren. Welche Rolle erteilt die geringsten ausreichenden Rechte?",
+        "explanation": "Responder umfasst alle Reader-Berechtigungen sowie die Verwaltung von Incidents. Contributor erlaubt zusätzlich das Erstellen von Regeln und die Verwaltung des Content Hub und geht damit über den Bedarf der Analysten hinaus.",
+        "options": [
+          "Log Analytics Contributor",
+          "Microsoft Sentinel Contributor",
+          "Microsoft Sentinel Responder",
+          "Microsoft Sentinel Reader"
+        ],
+        "skillLabel": "Sentinel-Rollen"
+      },
+      "SC200-T1-008": {
+        "stem": "Bei einer Hunting-Abfrage in Microsoft Sentinel findet eine Analystin drei verdächtige Anmeldezeilen. Für einen möglichen späteren Incident möchte sie diese mit Notizen und zugeordneten Entitäten aufbewahren. Was sollte sie tun?",
+        "explanation": "Lesezeichen speichern ausgewählte Abfrageergebnisse mit Notizen, Tags und Entitätszuordnungen und lassen sich später einem Incident hinzufügen. Beim CSV-Export geht die Verknüpfung zu Sentinel und seinen Entitäten verloren.",
+        "options": [
+          "Die Zeilen als CSV-Datei exportieren",
+          "Die Zeilen als Lesezeichen hinzufügen",
+          "Einen Suchauftrag dafür ausführen",
+          "Die Abfrage an eine Arbeitsmappe anheften"
+        ],
+        "skillLabel": "Hunting-Abfragen"
+      },
+      "SC200-T1-009": {
+        "stem": "Fabrikam hat Defender for Office 365 Plan 1. Im Tool zur E-Mail-Untersuchung sieht ein Analyst die Ansichten Malware, Phish und Content malware, aber weder Campaigns noch All email. Welches Tool ist das?",
+        "explanation": "Real-time detections ist in Plan 1 enthalten und bietet die Ansichten Malware, Phish und Content malware. Threat Explorer in Plan 2 ergänzt All email, Campaigns und URL clicks sowie weitere Filter und Aktionen.",
+        "options": [
+          "Attack simulation training",
+          "Real-time detections",
+          "Die Quarantäneseite",
+          "Threat Explorer"
+        ],
+        "skillLabel": "Threat Explorer und Real-time detections"
+      },
+      "SC200-T1-010": {
+        "stem": "Contoso verwendet Microsoft Purview Audit (Standard) ohne benutzerdefinierte Aufbewahrung. Eine Analystin benötigt SharePoint-Freigabeaktivitäten zu einem Incident. Wie weit kann sie zurücksuchen?",
+        "explanation": "Audit (Standard) speichert Überwachungsdatensätze 180 Tage. Vor dem 17. Oktober 2023 erstellte Datensätze hatten standardmäßig 90 Tage Aufbewahrung. Ein Jahr gilt für bestimmte Workloads nur mit Audit (Premium).",
+        "options": [
+          "30 Tage",
+          "60 Tage",
+          "90 Tage",
+          "180 Tage"
+        ],
+        "skillLabel": "Purview Audit"
+      },
+      "SC200-T1-011": {
+        "stem": "Ein nächtliches Sicherungsskript auf Dateiservern von Fabrikam löst immer wieder dieselbe Warnung in Defender for Endpoint aus. Passende Warnungen sollen unterdrückt werden, damit sie keine Incidents mehr erzeugen. Die Daten sollen in Advanced Hunting verfügbar bleiben. Welche Aktion zur Warnungsoptimierung passt?",
+        "explanation": "Hide alert unterdrückt die Warnung und verhindert die Incident-Erstellung. Ausgeblendete Warnungen bleiben in AlertInfo und AlertEvidence. Resolve alert erstellt weiterhin Warnung und Incident, allerdings mit dem Status „Gelöst“.",
+        "options": [
+          "Classify as false positive",
+          "Hide alert",
+          "Set as behavior",
+          "Resolve alert"
+        ],
+        "skillLabel": "Warnungsoptimierung"
+      },
+      "SC200-T1-012": {
+        "stem": "Eine Analystin führt die folgende Abfrage in Advanced Hunting aus.\n\n$$\\begin{array}{l}\\texttt{DeviceProcessEvents}\\\\\\texttt{| where Timestamp > ago(7d)}\\\\\\texttt{| where FileName =\\~{} \"powershell.exe\"}\\\\\\texttt{| where ProcessCommandLine has \"-enc\"}\\\\\\texttt{| summarize Devices = dcount(DeviceId) by AccountName}\\end{array}$$\n\nWas zeigt jede Ergebniszeile?",
+        "explanation": "summarize gruppiert nach AccountName und zählt mit dcount unterschiedliche Geräte. Jede Zeile zeigt ein Konto und die Anzahl der Geräte, auf denen es codierte PowerShell-Befehle ausgeführt hat. summarize fasst einzelne Ausführungen zusammen.",
+        "options": [
+          "Jede codierte Ausführung und ihr Gerät",
+          "Ein Konto und die Anzahl seiner Geräte",
+          "Ein Gerät und die Anzahl seiner Konten",
+          "Ein Konto pro Gerät"
+        ],
+        "skillLabel": "KQL lesen"
+      },
+      "SC200-T1-013": {
+        "stem": "Nach einer Untersuchung wählt ein Analyst in Microsoft Entra ID Protection bei einem gefährdeten Benutzer „Confirm user compromised“. Was bewirkt das?",
+        "explanation": "Die Bestätigung einer Kompromittierung setzt das Benutzerrisiko auf hoch, sodass risikobasierte Richtlinien für bedingten Zugriff greifen. Das Kennwort wird dadurch nicht automatisch zurückgesetzt. Der Analyst muss weiterhin Abhilfemaßnahmen ergreifen, etwa das Kennwort zurücksetzen und Sitzungen widerrufen.",
+        "options": [
+          "Das Benutzerrisiko wird auf hoch gesetzt",
+          "Die Risikoerkennungen werden gelöscht",
+          "Das Benutzerkonto wird gelöscht",
+          "Das Benutzerkennwort wird zurückgesetzt"
+        ],
+        "skillLabel": "Entra ID Protection"
+      },
+      "SC200-T1-014": {
+        "stem": "Fabrikam möchte von seinen Domänencontrollern nur die Anmeldeereignisse 4624 und 4625 erfassen und zur Kostensenkung an der Quelle filtern. Wie sollte die Datensammlungsregel konfiguriert sein?",
+        "explanation": "Die Erfassung mit Custom und einer XPath-Abfrage filtert Ereignisse auf dem Agent, sodass nur ausgewählte Ereignis-IDs erfasst werden. Die vordefinierten Sätze Common und Minimal enthalten auch andere Ereignisse.",
+        "options": [
+          "Ereignissatz Common",
+          "Benutzerdefinierte Ereignisse mit XPath-Abfrage",
+          "Alle Ereignisse mit zusätzlichem Arbeitsmappenfilter",
+          "Ereignissatz Minimal"
+        ],
+        "skillLabel": "Datensammlungsregeln"
+      },
+      "SC200-T1-015": {
+        "stem": "Eine benutzerdefinierte Erkennungsregel fragt alle 3 Stunden Tabellen aus Defender XDR ab. Wie weit reicht der Datenrückblick je Ausführung?",
+        "explanation": "Bei Defender-XDR-Daten bestimmt die Häufigkeit den Rückblick. Alle 3 Stunden ausgeführte Regeln prüfen 12 Stunden, stündliche Regeln 4 Stunden und alle 12 Stunden ausgeführte Regeln 48 Stunden. Die Überlappung erfasst verspätete Ereignisse. Duplikate werden in einer Warnung zusammengefasst.",
+        "options": [
+          "3 Stunden",
+          "4 Stunden",
+          "12 Stunden",
+          "48 Stunden"
+        ],
+        "skillLabel": "Häufigkeit benutzerdefinierter Erkennungen"
+      },
+      "SC200-T1-016": {
+        "stem": "Ein Analyst sammelt ein Untersuchungspaket von einem Windows-Server. Er möchte prüfen, welche Autostart-Einträge der Registrierung ein Angreifer für dauerhaften Zugriff genutzt haben könnte. Welchen Ordner im Paket sollte er öffnen?",
+        "explanation": "Der Ordner Autoruns enthält die Inhalte bekannter Registrierungsschlüssel für Autostarts. Dort zeigen sich Hinweise auf Persistenz. Prefetch files zeigt kürzlich ausgeführte Programme, aber keine Einträge, die sie starten.",
+        "options": [
+          "Autoruns",
+          "Temp Directories",
+          "Installed programs",
+          "Prefetch files"
+        ],
+        "skillLabel": "Untersuchungspaket"
+      },
+      "SC200-T1-017": {
+        "stem": "Ordne jeder von Microsoft Defender for Identity beobachteten Aktivität die ausgelöste Warnung zu.",
+        "explanation": "Eine Replikationsanforderung von einem Computer, der kein Domänencontroller ist, deutet auf einen DCSync-Angriff hin. Jede Authentifizierung eines Honeytoken-Kontos ist verdächtig. DNS-Erkundung erfasst die Netzwerkstruktur. Wird ein auf einem Host gestohlenes Ticket auf einem anderen verwendet, liegt Pass-the-Ticket vor.",
+        "rows": [
+          "Replikationsanforderung einer Arbeitsstation",
+          "Anmeldung eines ungenutzten Köderkontos",
+          "DNS-Abfragen zur Erkundung der Netzwerkstruktur",
+          "Wiederverwendung eines Kerberos-Tickets auf einem anderen Host"
+        ],
+        "columns": [
+          "Suspected DCSync attack",
+          "Honeytoken activity",
+          "Pass-the-ticket",
+          "Network-mapping recon"
+        ],
+        "skillLabel": "Warnungen von Defender for Identity"
+      },
+      "SC200-T1-018": {
+        "stem": "Ein Techniker will die ASR-Regel durchsetzen, die Office-Anwendungen am Erstellen untergeordneter Prozesse hindert. Zuvor will er ohne Blockierung prüfen, welche Geschäftsmakros ausfallen würden. Welchen Regelmodus sollte er zuerst einstellen?",
+        "explanation": "Audit protokolliert als AsrOfficeChildProcessAudited-Ereignisse, was die Regel blockiert hätte, ohne etwas zu sperren. Warn unterbricht die Benutzer weiterhin mit einer Aufforderung, die sie zum Fortfahren übergehen müssen.",
+        "options": [
+          "Not configured",
+          "Block",
+          "Warn",
+          "Audit"
+        ],
+        "skillLabel": "ASR-Regeln"
+      },
+      "SC200-T1-019": {
+        "stem": "Eine Analystin filtert URLs nach dem Begriff login wie in https://login.contoso-sso.example/start. Die Suche soll den Begriffsindex nutzen, statt nach beliebigen Teilzeichenfolgen zu suchen. Welchen Operator sollte sie verwenden?",
+        "explanation": "Der Operator has sucht ganze Begriffe über den Begriffsindex und ist daher schneller als contains, das den Text an jeder Position sucht. Ein Gleichheitstest bräuchte die komplette URL, und startswith würde den Begriff nach dem Schema übersehen.",
+        "options": [
+          "$\\texttt{==}$",
+          "$\\texttt{startswith}$",
+          "$\\texttt{contains}$",
+          "$\\texttt{has}$"
+        ],
+        "skillLabel": "KQL-Zeichenfolgenoperatoren"
+      },
+      "SC200-T1-020": {
+        "stem": "Fabrikam muss Firewallprotokolle für einen Prüfer sieben Jahre aufbewahren, fragt sie aber selten ab und möchte die Speicherkosten minimieren. Welche Einstellung passt?",
+        "explanation": "Die Data-Lake-Ebene ist der kostengünstige Kaltspeicher. Dort lässt sich die Gesamtaufbewahrung auf bis zu 12 Jahre verlängern. Die Aufbewahrung auf der Analytics-Ebene ist auf zwei Jahre begrenzt und kostet mehr.",
+        "options": [
+          "Analytics-Ebene, 90 Tage",
+          "Analytics-Ebene, 2 Jahre",
+          "Nur Data-Lake-Ebene",
+          "XDR-Standardebene"
+        ],
+        "skillLabel": "Datenaufbewahrung"
+      },
+      "SC200-T1-021": {
+        "stem": "Zwei Jahre Firewallprotokolle liegen auf der Data-Lake-Ebene von Microsoft Sentinel. Ein Analyst muss sie per Join mit Anmeldedaten verknüpfen und die Ergebnisse anschließend in Advanced Hunting abfragen. Was sollte er erstellen?",
+        "explanation": "KQL-Aufträge führen einmalige oder geplante Abfragen einschließlich Joins im Data Lake aus. Sie können Ergebnisse in eine Tabelle der Analytics-Ebene übertragen, die Advanced Hunting abfragt. Restore ist für Tabellen der Data-Lake-Ebene nicht verfügbar.",
+        "options": [
+          "Eine NRT-Analyseregel",
+          "Ein Lesezeichen für die Tabelle",
+          "Einen Wiederherstellungsauftrag für die Lake-Tabelle",
+          "Einen KQL-Auftrag mit Ziel Analytics-Ebene"
+        ],
+        "skillLabel": "KQL-Aufträge"
+      },
+      "SC200-T1-022": {
+        "stem": "Eine SOC-Leiterin sucht in der Incident-Warteschlange alle Incidents, bei denen die automatische Angriffsunterbrechung eingegriffen hat. Wonach sollte sie filtern?",
+        "explanation": "Incidents mit Eingriff der Angriffsunterbrechung tragen in der Warteschlange das Tag Attack Disruption. Auf der Incident-Seite erscheinen ein gelbes Banner und die eingedämmten Ressourcen. Defender Experts ist ein anderes Systemtag.",
+        "options": [
+          "Nach dem Tag Attack Disruption",
+          "Nach dem Tag Defender Experts",
+          "Nach der Klassifizierung Informational",
+          "Nach Incidents ohne Verantwortlichen"
+        ],
+        "skillLabel": "Angriffsunterbrechung"
+      },
+      "SC200-T1-023": {
+        "stem": "Defender for Endpoint soll schädliche Dateien auf Arbeitsstationen automatisch bereinigen. Auf Domänencontrollern müssen Analysten dagegen jede Bereinigung in Betriebssystemordnern genehmigen. Welche Bereinigungsstufe passt zur Gerätegruppe der Domänencontroller?",
+        "explanation": "Bei Genehmigungspflicht für Kernordner warten Dateien aus Betriebssystemverzeichnissen wie Windows im Action center auf Freigabe. Andere Ordner werden automatisch bereinigt. Eine Genehmigungspflicht für alle Ordner würde auch an jedem anderen Speicherort die Bereinigung aufhalten.",
+        "options": [
+          "Halbautomatisch, Kernordner",
+          "Halbautomatisch, alle Ordner",
+          "Vollautomatisch",
+          "Keine automatisierte Reaktion"
+        ],
+        "skillLabel": "Automatisierungsstufen"
+      },
+      "SC200-T1-024": {
+        "stem": "Eine Firewall sendet CEF-Nachrichten an einen Linux-Protokollweiterleiter mit rsyslog und Azure Monitor Agent. In welcher Tabelle landen die analysierten Ereignisse?",
+        "explanation": "CEF via AMA schreibt analysierte CEF-Nachrichten in CommonSecurityLog. Einfache Syslog-Nachrichten, die Syslog via AMA erfasst, landen in der Tabelle Syslog.",
+        "options": [
+          "$\\texttt{CommonSecurityLog}$",
+          "$\\texttt{Syslog}$",
+          "$\\texttt{WindowsEvent}$",
+          "$\\texttt{SecurityEvent}$"
+        ],
+        "skillLabel": "Syslog und CEF via AMA"
+      },
+      "SC200-T1-025": {
+        "stem": "Ein SOC möchte mehrere benutzerdefinierte Erkennungsregeln auf die Häufigkeit Continuous (NRT) umstellen. Welche zwei Abfragen eignen sich? (Wähle zwei Antworten.)",
+        "explanation": "Continuous erfordert eine Abfrage einer einzigen unterstützten Tabelle mit unterstützten Operatoren, ohne Joins, Unions, externaldata oder Kommentarzeilen. DeviceProcessEvents und EmailEvents werden beide unterstützt. Die Abfragen mit join, union und externaldata müssen zeitgesteuert bleiben.",
+        "options": [
+          "Eine Hashlistenabfrage mit externaldata",
+          "Eine union-Abfrage über zwei Geräteereignistabellen",
+          "Ein Join von DeviceLogonEvents mit IdentityInfo",
+          "Ein Filter auf Absenderdomänen in EmailEvents",
+          "Ein Filter ausschließlich auf DeviceProcessEvents"
+        ],
+        "skillLabel": "Kontinuierliche NRT-Regeln"
+      },
+      "SC200-T1-026": {
+        "stem": "In einer Live-Response-Sitzung möchte ein Analyst ein PowerShell-Skript des SOC zum Sammeln von Browserartefakten ausführen. Was muss vor Verwendung des Befehls run geschehen?",
+        "explanation": "Live Response führt nur Skripte aus der Live-Response-Bibliothek des Mandanten aus. Daher wird das Skript zuerst hochgeladen und dann über seinen Namen ausgeführt. putfile kopiert eine Bibliotheksdatei auf das Gerät, macht aber ein nicht gelistetes Skript nicht ausführbar.",
+        "options": [
+          "Das Skript mit putfile kopieren",
+          "Das Skript in die Bibliothek hochladen",
+          "Zuerst das Gerät isolieren",
+          "Den Manipulationsschutz aktivieren"
+        ],
+        "skillLabel": "Live Response"
+      },
+      "SC200-T1-027": {
+        "stem": "Ein Angreifer hatte zwei Tage Zugriff auf das Postfach einer Führungskraft. Welche überwachte Aktivität zeigt bei einer Lizenz für Audit (Premium), welche E-Mail-Elemente der Angreifer geöffnet hat?",
+        "explanation": "MailItemsAccessed erfasst Zugriffe auf E-Mail-Elemente und ist das zentrale Audit-Ereignis in Audit (Premium), um das Ausmaß einer Postfachkompromittierung zu bestimmen. Suchereignisse zeigen die Suchbegriffe, aber keine gelesenen Nachrichten.",
+        "options": [
+          "SearchQueryInitiated",
+          "MessageSent",
+          "MailItemsAccessed",
+          "New-InboxRule"
+        ],
+        "skillLabel": "Purview Audit"
+      },
+      "SC200-T1-028": {
+        "stem": "Eine Analystin führt die folgende Abfrage für den Gerätebestand aus.\n\n$$\\begin{array}{l}\\texttt{DeviceInfo}\\\\\\texttt{| summarize arg\\_max(Timestamp, *) by DeviceId}\\end{array}$$\n\nWas gibt sie zurück?",
+        "explanation": "arg_max(Timestamp, *) by DeviceId behält für jedes Gerät die gesamte Zeile mit dem höchsten Timestamp-Wert und liefert damit den aktuellsten Bestandsdatensatz je Gerät. Ohne die by-Klausel käme nur eine Zeile zurück.",
+        "options": [
+          "Die älteste Zeile für jedes Gerät",
+          "Alle Zeilen für das aktivste Gerät",
+          "Eine einzelne Zeile mit dem neuesten Zeitstempel",
+          "Die neueste Zeile für jedes Gerät"
+        ],
+        "skillLabel": "KQL lesen"
+      },
+      "SC200-T1-029": {
+        "stem": "Ein Incident enthält eine lange, Base64-codierte PowerShell-Befehlszeile. Eine Analystin muss ihre Funktion verstehen. Welche eingebettete Funktion von Microsoft Security Copilot sollte sie nutzen?",
+        "explanation": "Script analysis erklärt verschleierte Skripte und Befehlszeilen aus der Attack Story. Incident summary beschreibt den gesamten Angriff. Device summary behandelt den Sicherheitsstatus des Geräts und geht nicht auf das Skript ein.",
+        "options": [
+          "Device summary",
+          "Incident report",
+          "Incident summary",
+          "Script analysis"
+        ],
+        "skillLabel": "Security Copilot"
+      },
+      "SC200-T1-030": {
+        "stem": "Eine Empfehlung von SOC optimization besagt, dass im Contoso-Arbeitsbereich keine Analyseregel eine bestimmte Tabelle mit hohem Datenvolumen nutzt. Welche Art von Empfehlung ist das?",
+        "explanation": "Data-value-Empfehlungen weisen auf erfasste Daten mit geringem Sicherheitsnutzen hin und schlagen vor, sie in Regeln zu nutzen oder in einen günstigeren Tarif zu verschieben. Empfehlungen zur Abdeckung betreffen Lücken beim Schutz vor Bedrohungen.",
+        "options": [
+          "Threat-based coverage",
+          "Data value",
+          "Risk-based coverage",
+          "AI MITRE ATT&CK tagging"
+        ],
+        "skillLabel": "SOC-Optimierung"
+      },
+      "SC200-T1-031": {
+        "stem": "Ein SOC speichert ausführliche Proxyprotokolle kostengünstig auf der Data-Lake-Ebene. Für eine Analyseregel braucht es stündliche Anzahlen je Ziel. Welches Vorgehen ist am kostengünstigsten?",
+        "explanation": "Eine Zusammenfassungsregel aggregiert die Rohdaten nach Zeitplan in einer benutzerdefinierten Analytics-Tabelle. Die Analyseregel liest kompakte Zusammenfassungen und die Rohprotokolle bleiben auf der günstigen Ebene. Die ganze Tabelle auf die Analytics-Ebene zu verschieben erhöht die Erfassungskosten.",
+        "options": [
+          "Eine Zusammenfassungsregel erstellen",
+          "Stündlich einen Suchauftrag ausführen",
+          "Die Tabelle auf die Analytics-Ebene verschieben",
+          "Die stündlichen Ergebnisse als Lesezeichen speichern"
+        ],
+        "skillLabel": "Zusammenfassungsregeln"
+      },
+      "SC200-T1-032": {
+        "stem": "Ein Penetrationstest bei Contoso wird nächste Woche viele bekannte Incidents aus zwei Analyseregeln auslösen. Wie sollte das SOC die Warteschlange nur während des Tests von diesen Incidents freihalten?",
+        "explanation": "Eine Automatisierungsregel kann passende Incidents bei der Erstellung schließen, markieren und nach Testende automatisch ablaufen. Die Deaktivierung der Analyseregeln würde in dieser Woche auch echte Angriffe verbergen.",
+        "options": [
+          "Automatisierungsregel zum Schließen der Incidents mit Ablaufdatum",
+          "Playbook zum Löschen eingehender Incidents",
+          "Beide Analyseregeln bis Testende deaktivieren",
+          "Eine dauerhaft gültige Watchlist der Tester-IPs für die Regeln"
+        ],
+        "skillLabel": "Sentinel-Automatisierungsregeln"
+      },
+      "SC200-T1-033": {
+        "stem": "Ein Threat Hunter führt die folgende Abfrage aus.\n\n$$\\begin{array}{l}\\texttt{let Seen = DeviceNetworkEvents}\\\\\\texttt{\\ \\ | where Timestamp between (ago(30d) .. ago(1d))}\\\\\\texttt{\\ \\ | distinct RemoteIP;}\\\\\\texttt{DeviceNetworkEvents}\\\\\\texttt{| where Timestamp > ago(1d)}\\\\\\texttt{| join kind=leftanti Seen on RemoteIP}\\\\\\texttt{| distinct RemoteIP}\\end{array}$$\n\nWelche Adressen gibt sie zurück?",
+        "explanation": "Ein leftanti-Join behält Zeilen des letzten Tages, für deren RemoteIP es in den 29 Tagen davor keinen Treffer gibt. Das Ergebnis sind im betrachteten Zeitraum erstmals kontaktierte Adressen. Ein inner-Join würde die Adressen aus beiden Fenstern liefern.",
+        "options": [
+          "Nur vor gestern beobachtete IP-Adressen",
+          "Im letzten Tag erstmals beobachtete IP-Adressen",
+          "In diesem Monat täglich kontaktierte IP-Adressen",
+          "In beiden Zeitfenstern beobachtete IP-Adressen"
+        ],
+        "skillLabel": "KQL lesen"
+      },
+      "SC200-T1-034": {
+        "stem": "Defender for Cloud Apps meldet für einen Benutzer eine unmögliche Reise. Die Analystin bestätigt, dass die zweite Adresse zum genehmigten, noch nicht gekennzeichneten Unternehmens-VPN gehört. Was sollte sie tun?",
+        "explanation": "Das nicht gekennzeichnete Unternehmens-VPN führt hier zu einem Fehlalarm. Verwirf die Warnung und füge den VPN-IP-Bereich in Defender for Cloud Apps mit dem Tag für Unternehmensadressen hinzu, damit solche Ortswechsel als vertrauenswürdig gelten. Höhere Empfindlichkeit unterdrückt weniger, ein Benutzerausschluss entfernt den Schutz und die Markierung als kompromittiert passt nur bei echtem Treffer.",
+        "options": [
+          "Den Benutzer als kompromittiert markieren",
+          "Die Richtlinienempfindlichkeit auf High setzen",
+          "Den Benutzer von der Richtlinie ausschließen",
+          "Die Warnung verwerfen und den VPN-Bereich markieren"
+        ],
+        "skillLabel": "Defender for Cloud Apps"
+      },
+      "SC200-T1-035": {
+        "stem": "Ein Branchenverbund veröffentlicht STIX-2.1-Indikatoren über einen TAXII-2.1-Server. Wie sollte Contoso sie mit möglichst wenig eigenem Code in Microsoft Sentinel übernehmen?",
+        "explanation": "Der Connector Threat Intelligence - TAXII in Sentinel enthält einen TAXII-Client. Man gibt den API-Stammpfad des Servers und die Sammlungs-ID an. Die Upload-API dient Threat-Intelligence-Plattformen zur Übermittlung von Objekten per REST.",
+        "options": [
+          "Connector Threat Intelligence - TAXII",
+          "Threat Intelligence Upload API",
+          "Connector Threat Intelligence Platform",
+          "Playbook für stündliche Feed-Abfragen"
+        ],
+        "skillLabel": "Threat Intelligence"
+      },
+      "SC200-T1-036": {
+        "stem": "Ein Techniker benötigt eine Analyseregel in Microsoft Sentinel, die neue Anmeldefehler möglichst in Echtzeit prüft. Wie oft läuft eine Near-Real-Time-Regel (NRT)?",
+        "explanation": "NRT-Regeln sind eine eingeschränkte Teilmenge der geplanten Regeln und laufen einmal pro Minute. Die Konfiguration ähnelt geplanten Regeln mit weniger Optionen. Die Ausführung bleibt zeitgesteuert und erfolgt nicht pro Ereignis.",
+        "options": [
+          "Einmal pro neuer Protokollzeile",
+          "Alle fünf Minuten",
+          "Einmal pro Minute",
+          "Einmal pro Stunde"
+        ],
+        "skillLabel": "NRT-Regeln in Sentinel"
+      },
+      "SC200-T1-037": {
+        "stem": "Ein Analyst öffnet die Zeitachse eines an einem Incident beteiligten Geräts und sieht Tausende Ereignisse der letzten Woche. Er möchte nur die 20 Minuten um einen schädlichen Dateischreibvorgang anzeigen. Was sollte er tun?",
+        "explanation": "Die Gerätezeitachse lässt sich auf einen eigenen Datums- und Zeitbereich eingrenzen. So sieht der Analyst die Ereignisse um den Schreibvorgang auf derselben Seite. Ein CSV-Export verlagert die Arbeit und die Inventarseite zeigt keine Ereignisse.",
+        "options": [
+          "Das Softwareinventar des Geräts öffnen",
+          "Ein Untersuchungspaket sammeln",
+          "Einen benutzerdefinierten Datums- und Zeitbereich festlegen",
+          "Zuerst die Zeitachse als CSV exportieren"
+        ],
+        "skillLabel": "Gerätezeitachse"
+      },
+      "SC200-T1-038": {
+        "stem": "Das Red Team hat eine genehmigte Angriffssimulation durchgeführt, für die Defender XDR einen Incident erstellt hat. Wie sollte die Analystin ihn beim Abschließen klassifizieren?",
+        "explanation": "Informational, expected activity umfasst Sicherheitstests, Red-Team-Aktivitäten und erwartetes ungewöhnliches Verhalten vertrauenswürdiger Benutzer und Apps. False positive gilt für technisch unzutreffende Warnungen. Hier trafen die Warnungen zu.",
+        "options": [
+          "Informational, expected activity",
+          "False positive, inaccurate alert",
+          "Not set",
+          "True positive, malware"
+        ],
+        "skillLabel": "Incident-Klassifizierung"
+      },
+      "SC200-T1-039": {
+        "stem": "Ein Analyst muss auf der Incident-Seite in Microsoft Sentinel ein vorhandenes Playbook mit Incident-Trigger manuell starten. Er darf keine Playbooks bearbeiten. Welche zwei Rollen braucht er? (Wähle zwei Antworten.)",
+        "explanation": "Responder gewährt Zugriff auf den Incident und Playbook Operator erlaubt die manuelle Ausführung. Logic App Contributor würde auch die Bearbeitung erlauben. Automation Contributor ist ausschließlich für das Sentinel-Dienstkonto vorgesehen und nicht für Benutzer.",
+        "options": [
+          "Microsoft Sentinel Playbook Operator",
+          "Logic App Contributor",
+          "Microsoft Sentinel Automation Contributor",
+          "Microsoft Sentinel Responder"
+        ],
+        "skillLabel": "Sentinel-Playbooks"
+      },
+      "SC200-T1-040": {
+        "stem": "Ein Bericht in Threat Analytics behandelt eine Ransomware-Gruppe. Die SOC-Leitung fragt, welchen Geräten noch die empfohlenen Patches und sicheren Einstellungen fehlen. Wo sollte der Analyst nachsehen?",
+        "explanation": "Threat Analytics zeigt unter Exposure and mitigations Geräte mit den für diese Bedrohung relevanten Sicherheitslücken und fehlenden Schutzmaßnahmen. Der Analyst report beschreibt die Bedrohung selbst und geht nicht auf die eigenen Geräte ein.",
+        "options": [
+          "In der Attack Story eines Incidents",
+          "Unter Exposure and mitigations",
+          "Im Abschnitt Analyst report",
+          "Auf der Registerkarte Related incidents"
+        ],
+        "skillLabel": "Threat Analytics"
+      },
+      "SC200-T1-041": {
+        "stem": "Contoso überträgt Microsoft Graph-Aktivitätsprotokolle über die Entra-Diagnoseeinstellungen an seinen Log Analytics-Arbeitsbereich. Welche Tabelle zeigt einem Analysten die API-Aufrufe einer verdächtigen App?",
+        "explanation": "Graph-Aktivitätsprotokolle landen in MicrosoftGraphActivityLogs mit Spalten wie AppId, RequestUri, RequestMethod und ResponseStatusCode. Die Anmelde- und Überwachungstabellen zeigen Authentifizierungen und Verzeichnisänderungen, aber nicht jede Graph-Anfrage.",
+        "options": [
+          "AADServicePrincipalSignInLogs",
+          "MicrosoftGraphActivityLogs",
+          "OfficeActivity",
+          "AuditLogs"
+        ],
+        "skillLabel": "Microsoft Graph-Aktivitätsprotokolle"
+      },
+      "SC200-T1-042": {
+        "stem": "Entra ID Protection zeigt, dass ein Angreifer das Kennwort eines Benutzers kennt und auch die MFA für das Konto abschließen kann. Welche zwei Schritte sollte der Analyst sofort unternehmen? (Wähle zwei Antworten.)",
+        "explanation": "Kann der Angreifer das Kennwort zurücksetzen oder die MFA durchführen, empfiehlt Microsoft, den Benutzer zu sperren, alle Aktualisierungs- und Zugriffstoken zu widerrufen und dann das Kennwort zurückzusetzen. Das Verwerfen des Risikos oder Bestätigen einer sicheren Anmeldung würde eine echte Kompromittierung verdecken.",
+        "options": [
+          "Das Benutzerrisiko verwerfen",
+          "Die Anmeldung als sicher bestätigen",
+          "Den Benutzer sperren",
+          "Den Bericht zu gefährdeten Benutzern exportieren",
+          "Alle Aktualisierungstoken widerrufen"
+        ],
+        "skillLabel": "Abhilfemaßnahmen für Identitäten"
+      },
+      "SC200-T1-043": {
+        "stem": "Ein Analyst hat die Rolle Microsoft Sentinel Responder und soll eine neue Arbeitsmappe mit einem Diagramm der Anmeldefehler erstellen. Welche zusätzliche Rolle braucht er?",
+        "explanation": "Zum Erstellen oder Löschen von Arbeitsmappen braucht man Sentinel Contributor oder eine niedrigere Sentinel-Rolle zusammen mit Workbook Contributor. Logic App Contributor ist für Playbooks vorgesehen.",
+        "options": [
+          "Monitoring Reader",
+          "Workbook Contributor",
+          "Logic App Contributor",
+          "Playbook Operator"
+        ],
+        "skillLabel": "Arbeitsmappen"
+      },
+      "SC200-T1-044": {
+        "stem": "Ein SOC-Techniker möchte in Visual Studio Code mit einem KI-Assistenten Fragen zu Daten im Sentinel Data Lake in natürlicher Sprache beantworten lassen. Er kennt die Tabellennamen nicht und möchte kein KQL schreiben. Was sollte er anbinden?",
+        "explanation": "Der Microsoft Sentinel MCP Server bietet gehostete Toolsammlungen wie Data Exploration. Damit können kompatible Clients Lake-Daten in natürlicher Sprache abfragen. Ein Playbook automatisiert Reaktionen, ermöglicht dem Assistenten aber keine Datenerkundung.",
+        "options": [
+          "Den Sentinel-MCP-Server",
+          "Ein Logic-Apps-Playbook",
+          "Einen Threat-Intelligence-Connector",
+          "Den Azure Monitor Agent"
+        ],
+        "skillLabel": "Sentinel-MCP-Server"
+      },
+      "SC200-T1-045": {
+        "stem": "Contoso hat 30 Azure-Abonnements. Aktivitätsprotokolle aller Abonnements, auch künftig erstellter, sollen an den Microsoft Sentinel-Arbeitsbereich gehen. Welche zwei Schritte sollte der Techniker unternehmen? (Wähle zwei Antworten.)",
+        "explanation": "Der Connector Azure Activity wendet per Azure Policy Diagnoseeinstellungen an, die Aktivitätsprotokolle an den Arbeitsbereich senden. Eine Korrekturaufgabe setzt die Richtlinie für bestehende Ressourcen um. Aktivitätsprotokolle sind Plattformprotokolle und benötigen keinen Agent.",
+        "options": [
+          "Den Connector Syslog via AMA aktivieren",
+          "AMA auf einer VM in jedem Abonnement installieren",
+          "Eine Korrekturaufgabe für bestehende Abonnements ausführen",
+          "Die Azure-Richtlinie für Aktivitätsprotokolleinstellungen zuweisen"
+        ],
+        "skillLabel": "Azure-Aktivitätsprotokolle"
+      },
+      "SC200-T1-046": {
+        "stem": "Ordne jeder Beschreibung den passenden Analyseregeltyp in Microsoft Sentinel zu.",
+        "explanation": "Scheduled-Regeln führen in festen Abständen Abfragen für einen Rückblickzeitraum aus. Anomaly-Regeln schreiben Ergebnisse ohne Warnungen in Anomalies. Die Microsoft Threat Intelligence Analytics-Regel gleicht CEF-, Syslog- und DNS-Ereignisse mit Microsoft-Indikatoren ab. NRT-Regeln laufen minütlich.",
+        "rows": [
+          "Führt planmäßig eine KQL-Abfrage für einen Rückblickzeitraum aus",
+          "Schreibt Ergebnisse in eine Tabelle, ohne Warnungen zu erzeugen",
+          "Gleicht CEF-, Syslog- und DNS-Daten mit Microsoft-Indikatoren ab",
+          "Läuft jede Minute mit weniger Einstellungen"
+        ],
+        "columns": [
+          "Anomaly",
+          "Threat intelligence",
+          "Scheduled",
+          "NRT"
+        ],
+        "skillLabel": "Sentinel-Regeltypen"
+      },
+      "SC200-T1-047": {
+        "stem": "Welche Reaktionsaktion von Defender for Endpoint passt jeweils am besten?",
+        "explanation": "Contain device weist eingebundene Geräte an, den Verkehr mit einem nicht eingebundenen Gerät zu blockieren. Die Isolation benötigt den Sensor auf dem Gerät selbst. Restrict app execution beschränkt die Ausführung auf Dateien, die mit einem von Microsoft ausgestellten Zertifikat signiert sind.",
+        "rows": [
+          "Ein nicht verwalteter Laptop verbreitet Schadsoftware über SMB",
+          "Ein eingebundener PC muss den gesamten Netzwerkverkehr stoppen",
+          "Ein eingebundener PC darf nur von Microsoft signierten Code ausführen"
+        ],
+        "columns": [
+          "Restrict app execution",
+          "Contain device",
+          "Isolate device"
+        ],
+        "skillLabel": "Reaktionsaktionen für Geräte"
+      },
+      "SC200-T1-048": {
+        "stem": "Ordne jeder Anforderung die passende erweiterte Funktion von Defender for Endpoint zu.",
+        "explanation": "Allow or block file ermöglicht Dateiindikatoren, Custom network indicators gilt für IP-Adressen, Domänen und URLs, und Tamper protection schützt Einstellungen von Defender Antivirus vor Änderungen. Live response öffnet eine Remoteshell für Skripte und das Sammeln von Dateien.",
+        "rows": [
+          "Einen schädlichen Dateihash geräteübergreifend blockieren",
+          "Eine Liste von IP-Adressen auf Endpunkten blockieren",
+          "Apps am Ändern der Einstellungen von Defender Antivirus hindern",
+          "Während einer Untersuchung Skripte auf einem Gerät ausführen"
+        ],
+        "columns": [
+          "Live response",
+          "Custom network indicators",
+          "Allow or block file",
+          "Tamper protection"
+        ],
+        "skillLabel": "Erweiterte Funktionen von Defender for Endpoint"
+      },
+      "SC200-T1-049": {
+        "stem": "Welche Tabelle in Advanced Hunting erfasst jeweils die Aktivität?",
+        "explanation": "UrlClickEvents erfasst Safe-Links-Klicks, IdentityLogonEvents Authentifizierungen bei Active Directory und Onlinediensten und DeviceRegistryEvents Registrierungsänderungen etwa an Run-Schlüsseln. EmailAttachmentInfo enthält Anhangdetails einschließlich Hashes.",
+        "rows": [
+          "Ein Benutzer klickt in einer E-Mail auf eine Safe-Links-URL",
+          "Eine Kerberos-Anmeldung an einem Domänencontroller",
+          "Ein Wert wird unter einem Run-Schlüssel hinzugefügt",
+          "Der SHA256-Hash eines E-Mail-Anhangs"
+        ],
+        "columns": [
+          "IdentityLogonEvents",
+          "UrlClickEvents",
+          "DeviceRegistryEvents",
+          "EmailAttachmentInfo"
+        ],
+        "skillLabel": "Tabellenauswahl"
+      },
+      "SC200-T1-050": {
+        "stem": "Seit dem 12. Oktober 2026 behandelt eine integrierte Regel zur Warnungsoptimierung in Defender XDR die Warnungen zur Verhinderung von Datenverlust aus Microsoft Purview als Verhaltensweisen. Standardmäßig erreichen sie die Incident-Warteschlange nicht mehr. Wo kann ein Analyst von Contoso in Defender XDR noch nach diesen DLP-Signalen suchen?",
+        "explanation": "Durch die integrierte Regel Set as behavior für Purview-DLP-Warnungen bleiben die Signale in Advanced Hunting in BehaviorInfo und BehaviorEntities sowie im Purview-Portal verfügbar. Wer die Warnungen wieder in der Incident-Warteschlange benötigt, kann als Administrator die Regel unter Alert tuning deaktivieren.",
+        "options": [
+          "In CloudAppEvents und EmailEvents",
+          "In AlertInfo und AlertEvidence",
+          "In BehaviorInfo und BehaviorEntities",
+          "In IdentityInfo und IdentityQueryEvents"
+        ],
+        "skillLabel": "Purview-Warnungen in Defender"
+      },
+      "SC200-T2-001": {
+        "stem": "ZAP hat einen legitimen Lieferantennewsletter bei vielen Benutzern in den Junk-E-Mail-Ordner verschoben. Was sollte der Administrator tun, damit Microsoft die Einstufung korrigieren kann?",
+        "explanation": "Ein Fehlalarm von ZAP wird über Submissions an Microsoft gemeldet. Das sendet die Nachricht zur Analyse und kann Zulassungseinträge erstellen. Verschieben oder Freigeben der Kopien oder ein einzelner Zulassungseintrag korrigiert die Zustellung, fordert Microsoft aber nicht zur Korrektur der Einstufung auf.",
+        "options": [
+          "Ihn bei Microsoft als unbedenklich melden",
+          "Die Nachrichten aus der Quarantäne freigeben",
+          "Den Absender zur Tenant Allow/Block List hinzufügen",
+          "Die Nachrichten mit Threat Explorer zurückverschieben"
+        ],
+        "skillLabel": "Übermittlungen"
+      },
+      "SC200-T2-002": {
+        "stem": "Ein Contoso-Laptop trägt das Tag Finance und läuft mit Windows 11. Er passt zur Gruppe Finance mit Rang 3 und zur Gruppe Windows 11 mit Rang 1. Welcher Gerätegruppe wird er angehören?",
+        "explanation": "Passt ein Gerät zu mehreren Gerätegruppen, wird es nur der höchstrangigen hinzugefügt. Rang 1 ist der höchste. Ein Gerät gehört nie gleichzeitig zwei Gruppen an.",
+        "options": [
+          "Nicht gruppierte Geräte",
+          "Beiden Gruppen",
+          "Der Gruppe Finance",
+          "Der Gruppe Windows 11"
+        ],
+        "skillLabel": "Gerätegruppen"
+      },
+      "SC200-T2-003": {
+        "stem": "Defender for Identity meldet eine mögliche Ausspähung. Ein Analyst möchte sehen, welche Konten LDAP-Abfragen nach Mitgliedern privilegierter Gruppen ausgeführt haben. Welche Tabelle sollte er für das Hunting verwenden?",
+        "explanation": "IdentityQueryEvents erfasst Abfragen zu Active-Directory-Objekten wie Benutzern, Gruppen und Geräten. Dort zeigt sich LDAP-Ausspähung. IdentityDirectoryEvents erfasst Änderungen an Verzeichnisobjekten und keine Suchabfragen.",
+        "options": [
+          "$\\texttt{IdentityLogonEvents}$",
+          "$\\texttt{IdentityDirectoryEvents}$",
+          "$\\texttt{IdentityQueryEvents}$",
+          "$\\texttt{DeviceNetworkEvents}$"
+        ],
+        "skillLabel": "Tabellenauswahl"
+      },
+      "SC200-T2-004": {
+        "stem": "Contoso erfasst Sicherheitsereignisse über Windows Event Forwarding mit einem Collector mit AMA und dem Connector Windows Forwarded Events. Einige integrierte Sentinel-Regeln für Windows-Sicherheitsereignisse lösen nie aus. Was ist die wahrscheinlichste Ursache?",
+        "explanation": "Weitergeleitete Ereignisse einschließlich der Einträge aus dem Sicherheitsprotokoll landen in WindowsEvent. Viele integrierte Regeln fragen SecurityEvent ab. Verwende Windows Security Events via AMA oder passe die Regeln an WindowsEvent oder ASIM-Parser an.",
+        "options": [
+          "Der Collector braucht zusätzlich den Log Analytics-Agent",
+          "Die Ereignisse landen in WindowsEvent statt in SecurityEvent",
+          "Weitergeleitete Ereignisse werden nur einen Tag aufbewahrt",
+          "WEF entfernt die Ereignis-IDs weitergeleiteter Sicherheitsereignisse"
+        ],
+        "skillLabel": "Windows Event Forwarding"
+      },
+      "SC200-T2-005": {
+        "stem": "Nach Einbindung eines Microsoft Sentinel-Arbeitsbereichs in das Microsoft Defender-Portal prüft ein Techniker die bisherigen Regeln zur Erstellung von Microsoft-Sicherheitsincidents. Was ist damit geschehen?",
+        "explanation": "Nach der Einbindung von Sentinel in das Defender-Portal sind Microsoft-Sicherheitsregeln nicht verfügbar, da Defender XDR die Incidents erstellt. Vorhandene Regeln werden automatisch deaktiviert und nicht in einen anderen Typ umgewandelt.",
+        "options": [
+          "Sie werden automatisch deaktiviert",
+          "Sie laufen als NRT-Regeln weiter",
+          "Sie werden mit Fusion zusammengeführt",
+          "Sie werden zu geplanten Regeln"
+        ],
+        "skillLabel": "Microsoft-Sicherheitsregeln"
+      },
+      "SC200-T2-006": {
+        "stem": "Der Laptop einer Vertriebsleiterin bei Fabrikam muss isoliert werden. Sie braucht weiterhin Outlook und Teams zur Kommunikation mit dem Sicherheitsteam. Welche Isolationsoption erfüllt das?",
+        "explanation": "Selektive Isolation kann die Verbindung von Outlook und Microsoft Teams erhalten und anderen Netzwerkverkehr sperren. Vollständige Isolation blockiert auch diese Apps. Contain device ist für nicht eingebundene Geräte gedacht.",
+        "options": [
+          "Selektive Isolation",
+          "Vollständige Isolation",
+          "Contain device",
+          "Restrict app execution"
+        ],
+        "skillLabel": "Geräte isolieren"
+      },
+      "SC200-T2-007": {
+        "stem": "Wie lange sind Daten aus Advanced Hunting in Defender XDR standardmäßig verfügbar, bevor die Aufbewahrung verlängert wird?",
+        "explanation": "Daten zur Bedrohungssuche in Defender XDR werden standardmäßig 30 Tage auf der XDR-Standardebene aufbewahrt. Das ist in der XDR-Lizenz enthalten. Die Verlängerung auf bis zu 90 Tage auf der Analytics-Ebene verursacht Erfassungskosten in Sentinel.",
+        "options": [
+          "180 Tage",
+          "90 Tage",
+          "1 Jahr",
+          "30 Tage"
+        ],
+        "skillLabel": "Datenaufbewahrung"
+      },
+      "SC200-T2-008": {
+        "stem": "Bei einer laufenden Kompromittierung will ein Analyst mit einer Hunting-Abfrage regelmäßig nach dem Verhalten des Angreifers suchen und die Ergebnisse jeder Ausführung zur späteren Analyse im Data Lake speichern. Was sollte er einrichten?",
+        "explanation": "Microsoft empfiehlt für das Hunting KQL-Aufträge zur Überwachung des Angreiferverhaltens und dauerhaften Speicherung der Abfrageergebnisse im Sentinel Data Lake. Sentinel-Livestreams sind nicht mehr verfügbar. Ein Lesezeichen speichert Zeilen einmalig ohne erneute Ausführung.",
+        "options": [
+          "Einen einmaligen Suchauftrag",
+          "Eine Arbeitsmappe",
+          "Ein Lesezeichen",
+          "Einen geplanten KQL-Auftrag"
+        ],
+        "skillLabel": "Hunting-Abfragen"
+      },
+      "SC200-T2-009": {
+        "stem": "Wie weit durchsucht Zero-hour Auto Purge bereits zugestellte E-Mails rückwirkend, wenn eine neue Einstufung vorliegt?",
+        "explanation": "ZAP durchsucht nur E-Mails, die in den letzten 48 Stunden zugestellt wurden. Beim Verschieben einer Nachricht erhalten Benutzer keine Benachrichtigung.",
+        "options": [
+          "30 Tage",
+          "7 Tage",
+          "24 Stunden",
+          "48 Stunden"
+        ],
+        "skillLabel": "Zero-hour Auto Purge"
+      },
+      "SC200-T2-010": {
+        "stem": "Eine Analystin hat eine Suche erstellt, die eine Phishingnachricht in vielen Postfächern findet. New-ComplianceSearchAction -Purge scheitert jedoch mit einem Fehler zum Parameter Purge. Welche Rolle fehlt ihr wahrscheinlich?",
+        "explanation": "Das Löschen von Nachrichten erfordert im Purview-Portal die Rolle Search And Purge, direkt oder über Organization Management in diesem Portal. Compliance Search und eDiscovery Manager erlauben die Suche, aber keine Löschung.",
+        "options": [
+          "eDiscovery Manager",
+          "Compliance Search",
+          "Security Reader",
+          "Search And Purge"
+        ],
+        "skillLabel": "Suchen und Löschen"
+      },
+      "SC200-T2-011": {
+        "stem": "Die automatische Angriffsunterbrechung könnte Krankenhausgeräte zur Patientenüberwachung eindämmen, die niemals automatisch getrennt werden dürfen. Welcher Schutz wird für diese Geräte empfohlen?",
+        "explanation": "In Defender lassen sich unterstützte Benutzer, Geräte und IP-Adressen von der automatischen Eindämmung ausschließen. Kritische Ressourcen bleiben verschont und die Angriffsunterbrechung schützt weiterhin alles andere. Das Abschalten der Funktion würde den gesamten Mandanten dieses Schutzes berauben.",
+        "options": [
+          "Im Inventar als kritische Ressourcen markieren",
+          "Als Ausnahmen für die Angriffsunterbrechung hinzufügen",
+          "Die App-Ausführung auf den Geräten einschränken",
+          "Für die Gerätegruppe Halbautomatisierung einstellen"
+        ],
+        "skillLabel": "Automatische Angriffsunterbrechung"
+      },
+      "SC200-T2-012": {
+        "stem": "Ein Analyst führt die folgende Abfrage aus.\n\n$$\\begin{array}{l}\\texttt{DeviceLogonEvents}\\\\\\texttt{| where Timestamp > ago(1d)}\\\\\\texttt{| where ActionType == \"LogonFailed\"}\\\\\\texttt{| summarize Failures = count() by DeviceName, bin(Timestamp, 1h)}\\\\\\texttt{| where Failures > 50}\\end{array}$$\n\nWofür steht jede Ergebniszeile?",
+        "explanation": "Die Gruppierung nach DeviceName und bin(Timestamp, 1h) liefert eine Zeile pro Gerät und Stunde. Der letzte Filter behält Gruppen mit mehr als 50 fehlgeschlagenen Anmeldungen. Für Tagessummen müsste bin entfallen.",
+        "options": [
+          "Eine Stunde, in der über 50 Geräte ausgefallen sind",
+          "Ein Gerät und eine Stunde mit über 50 Fehlversuchen",
+          "Ein Gerät mit über 50 Fehlversuchen an diesem Tag",
+          "Eine fehlgeschlagene Anmeldung von über 50 Sekunden Dauer"
+        ],
+        "skillLabel": "KQL lesen"
+      },
+      "SC200-T2-013": {
+        "stem": "Defender for Identity meldet, dass der NTLM-Hash eines Helpdesk-Kontos zur Authentifizierung von einem Computer aus verwendet wurde, an dem dieser Benutzer nie angemeldet war. Um welche Warnung handelt es sich?",
+        "explanation": "Die Wiederverwendung eines gestohlenen NTLM-Hashs von einem anderen Computer aus ist Pass-the-Hash, eine Warnung vor lateraler Bewegung. Golden Ticket betrifft gefälschte Kerberos-Tickets. SPN Exposure und AS-REP Roasting sind Angriffe auf Kerberos mit dem Ziel, an Anmeldedaten zu gelangen.",
+        "options": [
+          "Suspected AS-REP Roasting attack",
+          "Suspected Golden Ticket usage",
+          "Suspected Kerberos SPN exposure",
+          "Suspected pass-the-hash"
+        ],
+        "skillLabel": "Warnungen von Defender for Identity"
+      },
+      "SC200-T2-014": {
+        "stem": "In einer Datensammlungsregel für Syslog via AMA wählt ein Techniker LOG_ERR als Mindeststufe für die Facility authpriv. Welche Nachrichten werden erfasst?",
+        "explanation": "Bei einer Mindestprotokollstufe werden diese und alle Stufen mit höherem Schweregrad erfasst. LOG_ERR schließt daher LOG_CRIT, LOG_ALERT und LOG_EMERG ein. Weniger schwerwiegende Stufen wie LOG_WARNING entfallen.",
+        "options": [
+          "Nur LOG_ERR-Nachrichten",
+          "LOG_ERR und alle weniger schwerwiegenden Stufen",
+          "LOG_ERR und alle schwerwiegenderen Stufen",
+          "Alle Stufen für authpriv"
+        ],
+        "skillLabel": "Syslog und CEF via AMA"
+      },
+      "SC200-T2-015": {
+        "stem": "Eine benutzerdefinierte Erkennungsregel verwendet die folgende Abfrage. Der Techniker möchte die Datei automatisch in Quarantäne verschieben lassen.\n\n$$\\begin{array}{l}\\texttt{DeviceFileEvents}\\\\\\texttt{| where FolderPath startswith @\"C:\\textbackslash{}ProgramData\\textbackslash{}\" and FileName endswith \".dll\"}\\\\\\texttt{| where InitiatingProcessFileName =\\~{} \"mshta.exe\"}\\\\\\texttt{| project Timestamp, ReportId, DeviceId, FileName, FolderPath}\\end{array}$$\n\nWelche Spalte muss die Abfrage zusätzlich zurückgeben?",
+        "explanation": "Die Aktion Quarantine file arbeitet mit Dateien aus den Spalten SHA1, InitiatingProcessSHA1, SHA256 oder InitiatingProcessSHA256. Dateiname und Pfad reichen nicht aus. MD5 gehört nicht zu den unterstützten Spalten und AccountSid dient Benutzeraktionen.",
+        "options": [
+          "AccountSid",
+          "FileSize",
+          "MD5",
+          "SHA256"
+        ],
+        "skillLabel": "Aktionen benutzerdefinierter Erkennungen"
+      },
+      "SC200-T2-016": {
+        "stem": "Eine Analystin dämmt ein kompromittiertes, nicht verwaltetes NAS-Gerät ein. Eine Minute später kann ein anderer, eingebundener Server es noch erreichen. Was ist die wahrscheinlichste Erklärung?",
+        "explanation": "Laut Dokumentation von Defender for Endpoint kann es bis zu 5 Minuten dauern, bis Informationen über ein neu eingedämmtes Gerät die eingebundenen Geräte erreichen. Eindämmung ist für nicht eingebundene Geräte konzipiert und blockiert Verkehr in beide Richtungen.",
+        "options": [
+          "Zur Eindämmung muss das NAS eingebunden sein",
+          "Die Richtlinie kann bis zu 5 Minuten brauchen",
+          "Bei eingedämmten Geräten wird nur eingehender Verkehr gesperrt",
+          "Der Server braucht einen manuellen Neustart"
+        ],
+        "skillLabel": "Geräte eindämmen"
+      },
+      "SC200-T2-017": {
+        "stem": "Ein Analyst führt in Defender XDR die Aktion Disable user für ein kompromittiertes Konto aus, das nur im lokalen Active Directory existiert. Wo wird die Aktion ausgeführt?",
+        "explanation": "Bei einem Active-Directory-Konto löst Defender for Identity die Deaktivierung über Domänencontroller mit installiertem Sensor aus. Ein synchronisiertes Konto wird zusätzlich in Entra ID deaktiviert, ein reines Cloudkonto direkt in Entra ID.",
+        "options": [
+          "In Entra ID über die Synchronisierung",
+          "Auf Domänencontrollern mit Sensor",
+          "Im Exchange Admin Center",
+          "Auf dem Gerät des Benutzers"
+        ],
+        "skillLabel": "Aktionen von Defender for Identity"
+      },
+      "SC200-T2-018": {
+        "stem": "Automatisierungsregel A (Reihenfolge 1) senkt den Schweregrad passender Incidents von Medium auf Low. Regel B (Reihenfolge 2) weist nur Incidents ab Medium einen Verantwortlichen zu. Beide nutzen den Trigger für die Incident-Erstellung. Was passiert mit einem neuen Incident des Schweregrads Medium, der zu A passt?",
+        "explanation": "Regeln laufen der Reihe nach. Spätere Regeln bewerten den Zustand, den frühere hinterlassen haben. B sieht daher Low und die Bedingung ist nicht erfüllt. Automatisierungsregeln laufen stets nacheinander, nie parallel.",
+        "options": [
+          "Beide Regeln laufen parallel",
+          "B weist trotzdem den Verantwortlichen zu",
+          "B läuft zuerst, weil sie neuer ist",
+          "B führt ihre Aktionen nicht aus"
+        ],
+        "skillLabel": "Sentinel-Automatisierungsregeln"
+      },
+      "SC200-T2-019": {
+        "stem": "Diese Abfrage scheitert mit dem Fehler, dass FolderPath nicht aufgelöst werden kann.\n\n$$\\begin{array}{l}\\texttt{DeviceFileEvents}\\\\\\texttt{| where Timestamp > ago(3d)}\\\\\\texttt{| project Timestamp, DeviceName, FileName}\\\\\\texttt{| where FolderPath has \"Startup\"}\\end{array}$$\n\nWelche Änderung behebt den Fehler?",
+        "explanation": "project behält nur die aufgeführten Spalten. Beim letzten Filter gibt es FolderPath daher nicht mehr. Die Aufnahme in die project-Liste oder das Filtern vor der Projektion behebt den Fehler. Ein Operatorwechsel bringt die Spalte nicht zurück.",
+        "options": [
+          "FolderPath in die project-Zeile aufnehmen",
+          "project in die erste Zeile verschieben",
+          "ago(3d) in ago(30d) ändern",
+          "Im Filter has durch contains ersetzen"
+        ],
+        "skillLabel": "KQL korrigieren"
+      },
+      "SC200-T2-020": {
+        "stem": "Eine Tabelle hat 180 Tage Analytics-Aufbewahrung und 180 Tage Gesamtaufbewahrung. Ein Techniker verkürzt die Analytics-Aufbewahrung auf 90 Tage und belässt die Gesamtaufbewahrung bei 180 Tagen. Was geschieht mit 120 Tage alten Daten?",
+        "explanation": "Daten jenseits der neuen Analytics-Frist verlassen den Analytics-Status und bleiben bis zum Ende der Gesamtaufbewahrung auf der Data-Lake-Ebene. Erst eine Verkürzung der Gesamtaufbewahrung leitet die Löschung nach 30 Tagen Wartezeit ein.",
+        "options": [
+          "Sie bleiben nur im Data Lake",
+          "Sie werden sofort gelöscht",
+          "Sie bleiben in der Analytics-Aufbewahrung",
+          "Sie werden nach 30 Tagen gelöscht"
+        ],
+        "skillLabel": "Datenaufbewahrung"
+      },
+      "SC200-T2-021": {
+        "stem": "Ein KQL-Auftrag schreibt seine Ausgabe in eine neue Tabelle der Analytics-Ebene. Welches Suffix erhält der neue Tabellenname?",
+        "explanation": "Eine vom KQL-Auftrag neu erstellte Tabelle auf der Analytics-Ebene erhält das Suffix _KQL_CL. _KQL gilt für neue Tabellen, die ein Auftrag in den Arbeitsbereich System tables im Data Lake schreibt. _SRCH kennzeichnet Ergebnisse eines Suchauftrags.",
+        "options": [
+          "$\\texttt{\\_CL}$",
+          "$\\texttt{\\_SRCH}$",
+          "$\\texttt{\\_KQL\\_CL}$",
+          "$\\texttt{\\_KQL}$"
+        ],
+        "skillLabel": "KQL-Aufträge"
+      },
+      "SC200-T2-022": {
+        "stem": "Der Datenbankserver für die Lohnabrechnung bei Contoso darf selbst während eines Angriffs nie automatisch eingedämmt werden. Die übrige Umgebung soll geschützt bleiben. Was sollte das SOC konfigurieren?",
+        "explanation": "Die automatische Angriffsunterbrechung unterstützt Ausnahmen für Benutzer, Geräte und IP-Adressen, die nicht eingedämmt werden dürfen. Alle anderen Ressourcen bleiben geschützt. Weniger Automatisierung oder unterdrückte Warnungen würden den Schutz auf breiterer Basis mindern.",
+        "options": [
+          "Eine Ausnahme für die Angriffsunterbrechung",
+          "Eine Unterdrückungsregel",
+          "Eine niedrigere Automatisierungsstufe",
+          "Ein Gerätetag im Inventar"
+        ],
+        "skillLabel": "Angriffsunterbrechung"
+      },
+      "SC200-T2-023": {
+        "stem": "Eine Automatisierungsregel soll ein Playbook ausführen. In der Playbook-Liste der Regel wird es als nicht verfügbar angezeigt. Was ist zu tun?",
+        "explanation": "Sentinel führt Playbooks über sein eigenes Dienstkonto aus. Dieses benötigt explizite Berechtigungen für die Ressourcengruppe des Playbooks. Nicht nutzbare Playbooks erscheinen ausgegraut. Benutzerrollen gewähren dem Dienstkonto keinen Zugriff.",
+        "options": [
+          "Sentinel Rechte für die Ressourcengruppe des Playbooks erteilen",
+          "Das Playbook stattdessen mit einem Warnungstrigger neu erstellen",
+          "Das Playbook in den Sentinel-Arbeitsbereich verschieben",
+          "Dem Analysten die Rolle Logic App Contributor zuweisen"
+        ],
+        "skillLabel": "Sentinel-Playbooks"
+      },
+      "SC200-T2-024": {
+        "stem": "Auf einem Linux-Weiterleiter erfasst ein Techniker die Facility local4 mit Regeln für Syslog via AMA und CEF via AMA zugleich. Welches Problem ist zu erwarten?",
+        "explanation": "Die gleiche Facility für Syslog- und CEF-Erfassung kann dieselben Nachrichten zweimal liefern, einmal in Syslog und einmal in CommonSecurityLog. Ordne jede Facility nur einem Datenstrom zu.",
+        "options": [
+          "Syslog-Ereignisse landen in SecurityEvent",
+          "CEF-Nachrichten werden vollständig verworfen",
+          "Dieselben Ereignisse werden doppelt erfasst",
+          "Der Weiterleiter lauscht nicht mehr auf Port 514"
+        ],
+        "skillLabel": "Syslog und CEF via AMA"
+      },
+      "SC200-T2-025": {
+        "stem": "Eine Technikerin für Bedrohungserkennung möchte sehen, welche Taktiken und Techniken aus MITRE ATT&CK aktive Sentinel-Analyseregeln abdecken und wo Lücken bestehen. Wo sollte sie nachsehen?",
+        "explanation": "Die Seite MITRE ATT&CK in Microsoft Sentinel ordnet aktive Regeln Taktiken und Techniken zu und zeigt geringe Abdeckung. Anomalies enthält Anomalieergebnisse. Die Incident-Warteschlange zeigt Auslösungen, aber keine Abdeckung.",
+        "options": [
+          "Im Geräteinventar von Defender XDR",
+          "Auf der Seite MITRE ATT&CK in Sentinel",
+          "In der Tabelle Anomalies unter Logs",
+          "In den Filtern der Incident-Warteschlange"
+        ],
+        "skillLabel": "MITRE-ATT&CK-Abdeckung"
+      },
+      "SC200-T2-026": {
+        "stem": "Ein Analyst versucht vergeblich, mit getfile ein 4 GB großes Speicherabbild von einem Windows-Gerät herunterzuladen. Was ist die wahrscheinlichste Ursache?",
+        "explanation": "Der Befehl getfile hat eine Dateigrößenbeschränkung von 3 GB. Eine 4-GB-Datei muss daher aufgeteilt oder anders abgerufen werden. Isolation und die Einstellung für unsignierte Skripte beeinflussen getfile nicht.",
+        "options": [
+          "getfile ist ein erweiterter Befehl",
+          "Das Gerät ist nicht isoliert",
+          "Die Datei ist größer als 3 GB",
+          "Nicht signierte Skripte sind unzulässig"
+        ],
+        "skillLabel": "Live Response"
+      },
+      "SC200-T2-027": {
+        "stem": "Eine Analystin führt im Sentinel-Arbeitsbereich die folgende Abfrage aus.\n\n$$\\begin{array}{l}\\texttt{MicrosoftGraphActivityLogs}\\\\\\texttt{| where TimeGenerated > ago(1d)}\\\\\\texttt{| where RequestMethod == \"POST\" and RequestUri has \"/users/\"}\\\\\\texttt{| summarize Calls = count() by AppId}\\\\\\texttt{| top 3 by Calls}\\end{array}$$\n\nWas gibt sie zurück?",
+        "explanation": "Die Filter behalten POST-Anfragen eines Tages mit /users/ in der URI. summarize zählt sie je AppId und top 3 by Calls behält die drei Apps mit den höchsten Anzahlen. Es wird weder nach Benutzer gruppiert noch nach Zeit sortiert.",
+        "options": [
+          "Die 3 Benutzer mit den meisten Graph-Aufrufen",
+          "Alle POST-Aufrufe von 3 zufälligen Apps",
+          "Die 3 neuesten POST-Aufrufe an Benutzer-URIs",
+          "Die 3 Apps mit den meisten POSTs an Benutzer-URIs"
+        ],
+        "skillLabel": "Microsoft Graph-Aktivitätsprotokolle"
+      },
+      "SC200-T2-028": {
+        "stem": "Ein Analyst sucht in Advanced Hunting nach Geräteprozessereignissen von vor 45 Tagen. Er findet keine Zeilen, obwohl das Gerät damals aktiv war. Was ist der wahrscheinlichste Grund?",
+        "explanation": "Advanced Hunting hält standardmäßig bis zu 30 Tage an Defender-XDR-Daten vor. Für längere Aufbewahrung muss sie auf Microsoft Sentinel-Tabellen erweitert werden. Kein Operator holt nicht mehr gespeicherte Daten zurück.",
+        "options": [
+          "Alte Zeilen erfordern ingestion_time()",
+          "Prozessereignisse werden 7 Tage aufbewahrt",
+          "Advanced Hunting bewahrt Daten 30 Tage auf",
+          "Ältere Zeilen erscheinen erst nach einem Join"
+        ],
+        "skillLabel": "Datenaufbewahrung"
+      },
+      "SC200-T2-029": {
+        "stem": "Eine Analystin möchte auf ihren geöffneten Incident zugeschnittene Empfehlungen, etwa welche Geräte zu isolieren und welche Benutzer einzudämmen sind. Welche Funktion von Security Copilot bietet das?",
+        "explanation": "Guided responses empfiehlt je Incident konkrete Maßnahmen zur Ersteinschätzung, Eindämmung und Behebung. Die Analysefunktionen erklären Artefakte, schlagen aber keinen Reaktionsplan vor.",
+        "options": [
+          "Guided responses",
+          "Script analysis",
+          "File analysis",
+          "Identity summary"
+        ],
+        "skillLabel": "Security Copilot"
+      },
+      "SC200-T2-030": {
+        "stem": "Ein Techniker muss für alle Arbeitsbereiche geplante KQL-Aufträge im Microsoft Sentinel Data Lake erstellen. Welche Microsoft Entra-Rolle reicht aus?",
+        "explanation": "Für die Verwaltung von Data-Lake-Aufträgen braucht man Security Operator, Security Administrator oder Global Administrator. Security Reader und Global Reader können Tabellen im Data Lake nur lesen.",
+        "options": [
+          "Security Operator",
+          "Global Reader",
+          "Security Reader",
+          "Microsoft Sentinel Reader"
+        ],
+        "skillLabel": "Sentinel-Rollen"
+      },
+      "SC200-T2-031": {
+        "stem": "Ein geplanter KQL-Auftrag verwendet das folgende Zeitfenster.\n\n$$\\begin{array}{l}\\texttt{let lookback = 15m;}\\\\\\texttt{let delay = 15m;}\\\\\\texttt{let endTime = now() - delay;}\\\\\\texttt{let startTime = endTime - lookback;}\\\\\\texttt{CommonSecurityLog}\\\\\\texttt{| where TimeGenerated between (startTime .. endTime)}\\end{array}$$\n\nWarum endet das Fenster 15 Minuten vor dem aktuellen Zeitpunkt?",
+        "explanation": "Nach der Erfassung kann es auf der Data-Lake-Ebene üblicherweise bis zu 15 Minuten dauern, bis die Daten abfragbar sind. Ein früheres Fensterende verhindert, dass noch nicht eingetroffene Zeilen fehlen. Für Startzeit und Zeitlimits der Aufträge gelten eigene Regeln.",
+        "options": [
+          "Aufträge müssen 15 Minuten nach Erstellung starten",
+          "Neue Zeilen im Lake können 15 Minuten brauchen",
+          "Aufträge laufen nach 15 Minuten ab",
+          "Der Lake speichert nur 15 Minuten"
+        ],
+        "skillLabel": "KQL-Aufträge"
+      },
+      "SC200-T2-032": {
+        "stem": "Ein Administrator möchte jede ASR-Regel im Modus Warn betreiben, damit Benutzer eine Blockierung bei Bedarf übergehen können. Welche Regel lässt sich nicht auf Warn setzen?",
+        "explanation": "Die Regel gegen den Diebstahl von LSASS-Anmeldeinformationen unterstützt Warn ebenso wenig wie die Regel gegen das Einschleusen von Code in andere Prozesse durch Office-Apps. Die übrigen aufgeführten Regeln können Benutzer warnen.",
+        "options": [
+          "Nicht vertrauenswürdige Prozesse von USB blockieren",
+          "Ausführbare Inhalte aus E-Mails blockieren",
+          "Diebstahl von Anmeldeinformationen aus LSASS blockieren",
+          "Erstellen untergeordneter Prozesse durch Office-Apps blockieren"
+        ],
+        "skillLabel": "ASR-Regeln"
+      },
+      "SC200-T2-033": {
+        "stem": "Ein Threat Hunter führt die folgende Abfrage aus.\n\n$$\\begin{array}{l}\\texttt{EmailEvents}\\\\\\texttt{| where Timestamp > ago(7d)}\\\\\\texttt{| where ThreatTypes has \"Phish\"}\\\\\\texttt{| summarize Recipients = make\\_set(RecipientEmailAddress), Total = count() by SenderFromAddress}\\\\\\texttt{| top 5 by Total}\\end{array}$$\n\nWas zeigt das Ergebnis?",
+        "explanation": "summarize bildet je Absender eine Zeile mit der Anzahl der Phishingnachrichten und der Menge der Empfänger. top 5 by Total behält die fünf Absender mit der höchsten Anzahl. Die Empfänger werden in einer Liste gesammelt und nicht als Zeilen gezählt.",
+        "options": [
+          "Die fünf Absender mit den meisten Phishingnachrichten",
+          "Alle Absender nach Empfängern sortiert",
+          "Fünf Phishingnachrichten pro Absender",
+          "Die fünf Empfänger mit den meisten Phishingnachrichten"
+        ],
+        "skillLabel": "KQL lesen"
+      },
+      "SC200-T2-034": {
+        "stem": "Zu einem mehrstufigen Incident gehört ein kompromittiertes, nicht sensibles Active-Directory-Konto. Die Analystin will in Defender for Identity sehen, welche sensiblen Konten ein Angreifer durch laterale Bewegung über Geräte erreichen könnte, an denen sich diese Konten anmelden. Wo sollte sie nachsehen?",
+        "explanation": "Defender for Identity zeigt auf der Identitätsseite Pfade für laterale Bewegungen. Das sind Ketten aus Geräten und angemeldeten Konten, die von einem nicht sensiblen zu sensiblen Konten führen. Anmeldeprotokolle und Action center zeigen vergangene Ereignisse, aber keine möglichen nächsten Ziele.",
+        "options": [
+          "Im Verlauf des Action center",
+          "Auf der Seite zu Integritätsproblemen in Defender for Identity",
+          "Unter Lateral movement paths auf der Identitätsseite",
+          "In den Entra-ID-Anmeldeprotokollen des Kontos"
+        ],
+        "skillLabel": "Mehrstufige Incidents"
+      },
+      "SC200-T2-035": {
+        "stem": "Die gespeicherte Abfrage einer Analystin liest Bedrohungsindikatoren noch aus ThreatIntelligenceIndicator und liefert nichts Neues. Welche Tabelle sollte sie abfragen?",
+        "explanation": "Nach dem 31. Juli 2025 stellte Sentinel die Erfassung in der alten Tabelle ThreatIntelligenceIndicator ein. Indikatoren landen jetzt in ThreatIntelIndicators. ThreatIntelObjects enthält andere STIX-Objekte wie Bedrohungsakteure und Angriffsmuster.",
+        "options": [
+          "$\\texttt{CommonSecurityLog}$",
+          "$\\texttt{ThreatIntelObjects}$",
+          "$\\texttt{SecurityAlert}$",
+          "$\\texttt{ThreatIntelIndicators}$"
+        ],
+        "skillLabel": "Threat Intelligence"
+      },
+      "SC200-T2-036": {
+        "stem": "Eine integrierte Anomalieregel in Microsoft Sentinel markiert zu viele ungewöhnliche Anmeldungen. Das Team möchte einen höheren Schwellenwert testen, ohne die aktuellen Ergebnisse zu verlieren. Was sollte es tun?",
+        "explanation": "Integrierte Anomalieregeln sind nicht bearbeitbar. Ein Duplikat lässt sich anpassen und in Flighting ausführen, während das Original in Production bleibt. Danach kann man umschalten. Anomalieregeln schreiben in Anomalies und erzeugen selbst keine Warnungen oder Incidents.",
+        "options": [
+          "Die Schwellenwerte der integrierten Regel bearbeiten",
+          "Die Regel in eine NRT-Regel umwandeln",
+          "Eine angepasste Kopie im Modus Flighting ausführen",
+          "Die Regel zur Erstellung von Incidents konfigurieren"
+        ],
+        "skillLabel": "Anomalien"
+      },
+      "SC200-T2-037": {
+        "stem": "Auf einer Dateiseite bestätigt ein Analyst, dass eine DLL schädlich ist. Er möchte sie auf den Geräten, auf denen sie beobachtet wurde, stoppen und entfernen. Welche Aktion sollte er wählen?",
+        "explanation": "Stop and quarantine file beendet alle laufenden Prozesse, die die Datei verwenden, und verschiebt sie auf den betroffenen Geräten in Quarantäne. Ein Untersuchungspaket sammelt nur Daten. Eine Schnellprüfung kann den Speicherort übersehen.",
+        "options": [
+          "Die Datei zur Zulassungsliste hinzufügen",
+          "Eine Virenschnellprüfung ausführen",
+          "Die Datei stoppen und in Quarantäne verschieben",
+          "Ein Untersuchungspaket sammeln"
+        ],
+        "skillLabel": "Untersuchung von Belegen und Entitäten"
+      },
+      "SC200-T2-038": {
+        "stem": "Defender for Cloud meldet jede Nacht eine wiederkehrende Warnung, wenn eine genehmigte VM für Schwachstellenscans das Abonnement prüft. Das Team hat bestätigt, dass diese Aktivität unbedenklich ist. Was sollte es tun?",
+        "explanation": "Unterdrückungsregeln verwerfen Warnungen zu bekannten unbedenklichen Aktivitäten wie denen eines bestimmten Scanners. Andere Warnungen gehen weiter ein. Ausnahmen und Governanceregeln gelten für Empfehlungen, nicht für Warnungen. Im Plan lässt sich der Warnungsschweregrad nicht senken.",
+        "options": [
+          "Eine Governanceregel für die VM erstellen",
+          "Eine Unterdrückungsregel erstellen",
+          "Den Warnungsschweregrad im Plan herabsetzen",
+          "Die VM von einer Empfehlung ausnehmen"
+        ],
+        "skillLabel": "Warnungen von Defender for Cloud"
+      },
+      "SC200-T2-039": {
+        "stem": "Eine Threat Hunterin möchte über die Standardtelemetrie hinaus mit Defender for Endpoint jedes auf Administratorarbeitsstationen ausgeführte PowerShell-Skript erfassen und in Microsoft Sentinel abfragen. Was muss vorhanden sein, bevor die Erfassungsregel diese Geräte als Ziel nutzen kann?",
+        "explanation": "Benutzerdefinierte Datensammlungsregeln adressieren Geräte nur über dynamische Tags aus der Ressourcenregelverwaltung und senden Ereignisse an einen verbundenen Sentinel-Arbeitsbereich. Manuelle Tags werden nicht unterstützt, da sie sich bei Geräteänderungen nicht aktualisieren.",
+        "options": [
+          "Dynamische Gerätetags für die Arbeitsstationen",
+          "Ein Connector Windows Security Events via AMA",
+          "Aktiviertes Live Response für die Arbeitsstationen",
+          "Ein manuelles Gerätetag auf jeder Arbeitsstation"
+        ],
+        "skillLabel": "Benutzerdefinierte Datensammlung"
+      },
+      "SC200-T2-040": {
+        "stem": "Ein Threat Hunter möchte nachweisen, dass ein Benutzer eine E-Mail mit schädlichem Link erhalten und diesen anschließend angeklickt hat. Welche zwei Tabellen sollte die Abfrage kombinieren? (Wähle zwei Antworten.)",
+        "explanation": "EmailUrlInfo listet URLs je Nachricht auf und UrlClickEvents erfasst Safe-Links-Klicks darauf. Ein Join verknüpft so die Zustellung mit dem Klick. Registrierungs- und Verzeichnisereignisse erfassen keine E-Mail-Links.",
+        "options": [
+          "$\\texttt{DeviceRegistryEvents}$",
+          "$\\texttt{IdentityDirectoryEvents}$",
+          "$\\texttt{UrlClickEvents}$",
+          "$\\texttt{EmailUrlInfo}$"
+        ],
+        "skillLabel": "Tabellenauswahl"
+      },
+      "SC200-T2-041": {
+        "stem": "Fabrikam nutzt Audit (Premium) ohne benutzerdefinierte Aufbewahrungsrichtlinien. Wie lange werden Überwachungsdatensätze aus Exchange Online standardmäßig aufbewahrt?",
+        "explanation": "Audit (Premium) bewahrt Datensätze aus Exchange, SharePoint, OneDrive und Entra ID per Standardrichtlinie ein Jahr auf. Zehn Jahre erfordern eine Zusatzlizenz und eine Aufbewahrungsrichtlinie. Bei anderen Workloads bleiben es 180 Tage.",
+        "options": [
+          "180 Tage",
+          "1 Jahr",
+          "90 Tage",
+          "10 Jahre"
+        ],
+        "skillLabel": "Purview Audit"
+      },
+      "SC200-T2-042": {
+        "stem": "Ein Analyst weist einen Incident in Defender XDR der Gruppe Tier 2 zu. Was geschieht mit den Warnungen des Incidents?",
+        "explanation": "Die Zuweisung eines Verantwortlichen für einen Incident weist auch alle zugehörigen Warnungen diesem Verantwortlichen zu. Jeweils nur ein Benutzer oder eine Gruppe kann einen Incident verantworten.",
+        "options": [
+          "Sie erhalten denselben Verantwortlichen",
+          "Sie wechseln in einen neuen Incident",
+          "Sie werden als gelöst markiert",
+          "Sie bleiben nicht zugewiesen"
+        ],
+        "skillLabel": "Fallverwaltung"
+      },
+      "SC200-T2-043": {
+        "stem": "Ein Analyst bei Contoso schließt die Maßnahmen einer Empfehlung von SOC optimization ab. Später entfällt durch eine Änderung der Umgebung die Relevanz einer anderen Empfehlung. Welche zwei Aussagen stimmen? (Wähle zwei Antworten.)",
+        "explanation": "Der Analyst markiert eine erledigte Optimierung als Complete. Sentinel schließt Empfehlungen automatisch ab, die durch eine Änderung irrelevant werden. Empfehlungen werden alle 24 Stunden berechnet. Verworfene Empfehlungen lassen sich reaktivieren.",
+        "options": [
+          "Der Analyst kann die erste als Complete markieren",
+          "Empfehlungen werden stündlich neu berechnet",
+          "Verworfene Empfehlungen werden endgültig gelöscht",
+          "Die andere wird automatisch abgeschlossen"
+        ],
+        "skillLabel": "SOC-Optimierung"
+      },
+      "SC200-T2-044": {
+        "stem": "Eine Tabelle liegt ausschließlich auf der Data-Lake-Ebene von Microsoft Sentinel. Welche zwei Funktionen können ihre Daten weiterhin verarbeiten? (Wähle zwei Antworten.)",
+        "explanation": "KQL-Aufträge und Zusammenfassungsregeln arbeiten beide mit Tabellen der Data-Lake-Ebene. Echtzeitanalysefunktionen wie NRT-Regeln benötigen die Analytics-Ebene. Microsoft-Sicherheitsregeln wandeln nur Warnungen anderer Produkte in Incidents um.",
+        "options": [
+          "Microsoft-Sicherheitsregeln",
+          "KQL-Aufträge",
+          "Zusammenfassungsregeln",
+          "NRT-Analyseregeln"
+        ],
+        "skillLabel": "Data-Lake-Ebene"
+      },
+      "SC200-T2-045": {
+        "stem": "Ordne jeder Datenquelle den Microsoft Sentinel-Connector zu, der sie erfasst.",
+        "explanation": "Windows-Sicherheitsereignisse nutzen den Windows-Connector für AMA, Linux-Syslog nutzt Syslog via AMA und CEF-Geräte nutzen CEF via AMA über einen Weiterleiter. Abonnementaktivitäten erfasst der Connector Azure Activity über Diagnoseeinstellungen.",
+        "rows": [
+          "Sicherheitsprotokoll eines Domänencontrollers",
+          "auth-Meldungen eines Linux-Servers",
+          "CEF-Datenstrom einer Palo-Alto-Firewall",
+          "Aktivität eines Azure-Abonnements"
+        ],
+        "columns": [
+          "CEF via AMA",
+          "Azure Activity",
+          "Syslog via AMA",
+          "Windows Security Events via AMA"
+        ],
+        "skillLabel": "Datenconnectors"
+      },
+      "SC200-T2-046": {
+        "stem": "Eine neue benutzerdefinierte Erkennungsregel findet beim ersten Durchlauf Tausende passende Ereignisse. Wie viele Warnungen kann sie pro Durchlauf höchstens erzeugen? Gib nur die Zahl ein.",
+        "explanation": "Jede benutzerdefinierte Erkennungsregel kann pro Durchlauf höchstens 150 Warnungen erzeugen. Eine Abfrage mit vielen Treffern sollte daher vor dem Speichern als Regel so angepasst werden, dass sie normale Aktivitäten ausschließt.",
+        "skillLabel": "Grenzwerte für benutzerdefinierte Erkennungen"
+      },
+      "SC200-T2-047": {
+        "stem": "Ein Incident im Defender-Portal trägt das Tag Attack Disruption und ein gelbes Banner. Was sollte die Analystin auf der Incident-Seite vorfinden? (Wähle zwei Antworten.)",
+        "explanation": "Die Angriffsunterbrechung zeigt im Incident-Graphen den aktuellen Status eingedämmter oder deaktivierter Ressourcen und protokolliert ihre Aktionen im Action center, wo sie rückgängig gemacht werden können. Das SOC behält die volle Kontrolle über den Incident. Ein Sentinel-Playbook ist nicht beteiligt.",
+        "options": [
+          "Einen Verlauf der Playbook-Ausführungen aus Sentinel",
+          "Ressourcenstatus wie „Gerät eingedämmt“",
+          "Einen gesperrten, nicht bearbeitbaren Incident",
+          "Maßnahmen der Angriffsunterbrechung im Action center"
+        ],
+        "skillLabel": "Automatische Angriffsunterbrechung"
+      },
+      "SC200-T2-048": {
+        "stem": "Ein SOC-Manager bei Fabrikam erstellt eine Regel für E-Mail-Benachrichtigungen zu Incidents. Welche zwei Einstellungen können die Incidents eingrenzen, die eine E-Mail auslösen? (Wähle zwei Antworten.)",
+        "explanation": "E-Mail-Benachrichtigungsregeln für Incidents filtern nach Warnungsschweregrad, Warnungs- oder Erkennungsquelle und Gerätegruppe. Verantwortlicher und Analyseregelname sind Bedingungen in Sentinel-Automatisierungsregeln, nicht in E-Mail-Benachrichtigungen von Defender XDR.",
+        "options": [
+          "Name der Analyseregel",
+          "Verantwortlicher des Incidents",
+          "Geltungsbereich der Gerätegruppe",
+          "Schweregrad der Warnung"
+        ],
+        "skillLabel": "Warnungsbenachrichtigungen"
+      },
+      "SC200-T2-049": {
+        "stem": "Ein Incident zeigt ein kompromittiertes Konto. Ein Analyst möchte sehen, welche kritischen Ressourcen ein Angreifer von diesem Konto aus als Nächstes erreichen könnte und über welche Pfade. Was sollte der Analyst nutzen?",
+        "explanation": "Blast radius im Incident-Graphen nutzt Microsoft Sentinel Graph und zeigt mögliche Wege von einer kompromittierten Entität zu kritischen Ressourcen. Eine Gerätezeitachse zeigt nur bereits eingetretene Ereignisse auf einem Gerät.",
+        "options": [
+          "Die Übersicht von Threat Analytics",
+          "Blast radius im Incident-Graphen",
+          "Ein Zeitdiagramm in Advanced Hunting",
+          "Die Zeitachse des Geräts des Kontos"
+        ],
+        "skillLabel": "Hunting-Graphen"
+      },
+      "SC200-T2-050": {
+        "stem": "Defender for Cloud Apps warnt vor einer verdächtigen E-Mail-Weiterleitungsregel. Ein Analyst bestätigt, dass ein Angreifer über das Konto eine Regel eingerichtet hat, die alle Nachrichten aus Fabrikam heraus weiterleitet. Welche zwei Maßnahmen werden empfohlen? (Wähle zwei Antworten.)",
+        "explanation": "Bei einem echten Treffer den Benutzer sperren, das Kennwort zurücksetzen und die Weiterleitungsregel entfernen. Verwerfen, Markieren der IP-Adresse oder Ausschließen des Benutzers passen nur bei einem unbedenklichen Fall.",
+        "options": [
+          "Die Quell-IP als Unternehmensadresse markieren",
+          "Den Benutzer sperren",
+          "Die Weiterleitungsregel entfernen",
+          "Die Warnung als unbedenklich verwerfen",
+          "Den Benutzer von der Richtlinie ausschließen"
+        ],
+        "skillLabel": "Defender for Cloud Apps"
+      },
+      "SC200-D-001": {
+        "stem": "Entra ID Protection meldet eine untypische Reise für eine Benutzerin. Ihr Vorgesetzter bestätigt, dass sie an diesem Morgen in die gemeldete Stadt geflogen ist. Was sollte der Analyst mit der Anmeldung tun?",
+        "explanation": "Ist die Benutzerin tatsächlich zum Ort der Erkennung gereist, bestätigt der Analyst die Anmeldung als sicher. Eine Kompromittierung zu bestätigen oder die Benutzerin zu sperren würde eine legitime Reise als Angriff behandeln.",
+        "options": [
+          "Die Anmeldung als kompromittiert bestätigen",
+          "Ihre Sitzungen widerrufen",
+          "Die Benutzerin sperren",
+          "Die Anmeldung als sicher bestätigen"
+        ],
+        "skillLabel": "Entra ID Protection"
+      },
+      "SC200-D-002": {
+        "stem": "Eine integrierte Regel zur Warnungsoptimierung löst Warnungen zu von Benutzern als Phishing gemeldeten E-Mails automatisch auf. Das SOC möchte diese Warnungen vom Phishing Triage Agent klassifizieren lassen. Was sollte es tun?",
+        "explanation": "Der Phishing Triage Agent klassifiziert keine durch Warnungsoptimierung unterdrückten Warnungen. Deshalb muss die integrierte Auto-Resolve-Regel für benutzergemeldete E-Mails deaktiviert werden. Ein anderer Schweregrad verhindert die automatische Auflösung nicht.",
+        "options": [
+          "Den Schweregrad der Warnungen auf High erhöhen",
+          "Eine Sentinel-Automatisierungsregel hinzufügen",
+          "Die Postfächer von AIR ausschließen",
+          "Diese integrierte Optimierungsregel deaktivieren"
+        ],
+        "skillLabel": "Warnungsoptimierung"
+      },
+      "SC200-D-003": {
+        "stem": "Ein Analyst möchte wissen, wann ein Konto der Gruppe Domain Admins im lokalen Active Directory hinzugefügt wurde. Welche Tabelle erfasst das?",
+        "explanation": "IdentityDirectoryEvents erfasst von Defender for Identity beobachtete Änderungen an Active-Directory-Objekten, etwa bei Gruppenmitgliedschaften. IdentityQueryEvents protokolliert Abfragen dieser Objekte und keine Änderungen.",
+        "options": [
+          "$\\texttt{IdentityQueryEvents}$",
+          "$\\texttt{DeviceEvents}$",
+          "$\\texttt{IdentityDirectoryEvents}$",
+          "$\\texttt{IdentityLogonEvents}$"
+        ],
+        "skillLabel": "Tabellenauswahl"
+      },
+      "SC200-D-004": {
+        "stem": "Ein MSSP muss dieselbe Filterung von Windows-Ereignissen auf Dutzenden Kundencomputern in verschiedenen Ressourcengruppen bereitstellen. Warum eignen sich Datensammlungsregeln dafür?",
+        "explanation": "Datensammlungsregeln sind unabhängig von Arbeitsbereich und VM. Eine einmal definierte Regel kann vielen Computern zugeordnet werden. Über die API lassen sich Regeln auch in großem Umfang erstellen.",
+        "options": [
+          "Sie gelten nur für Azure-VMs",
+          "Sie lassen sich auf mehreren Computern wiederverwenden",
+          "Sie sind auf eine Ressourcengruppe beschränkt",
+          "Sie erfordern einen Arbeitsbereich pro Kunde"
+        ],
+        "skillLabel": "Datensammlungsregeln"
+      },
+      "SC200-D-005": {
+        "stem": "Ein Techniker erstellt für eine benutzerdefinierte Erkennungsregel einen dynamischen Warnungstitel, indem er Spaltennamen in doppelte geschweifte Klammern setzt. Wie viele Spalten kann jedes Feld referenzieren?",
+        "explanation": "Warnungstitel und Beschreibung können jeweils auf bis zu drei Spalten der Abfrageergebnisse verweisen, etwa auf den Kontonamen und den Anmeldeort.",
+        "options": [
+          "1",
+          "3",
+          "5",
+          "10"
+        ],
+        "skillLabel": "Details benutzerdefinierter Erkennungen"
+      },
+      "SC200-D-006": {
+        "stem": "Welche Datei im Windows-Untersuchungspaket listet jeden erfassten Datenpunkt, den verwendeten Befehl und einen möglichen Fehlschlag auf?",
+        "explanation": "CollectionSummaryReport.xls fasst die Erfassung mit Befehl, Status und Fehlercode je Datenpunkt zusammen. SystemInformation.txt nennt nur Angaben wie Betriebssystemversion und Netzwerkkarten.",
+        "options": [
+          "SystemInformation.txt",
+          "FirewallExecutionLog.txt",
+          "PrefetchFilesList.txt",
+          "CollectionSummaryReport.xls"
+        ],
+        "skillLabel": "Untersuchungspaket"
+      },
+      "SC200-D-007": {
+        "stem": "Für eine Tabelle einer Sentinel-Lösung sind 90 Tage Analytics-Aufbewahrung eingestellt. Wie wird diese Aufbewahrung abgerechnet?",
+        "explanation": "Bei Tabellen von Microsoft Sentinel-Lösungen lässt sich die Analytics-Aufbewahrung kostenlos auf 90 Tage verlängern. Darüber hinaus fallen bis zur Gesamtdauer von zwei Jahren anteilige monatliche Gebühren für die Langzeitaufbewahrung an.",
+        "options": [
+          "Kostenpflichtig ab Tag 1",
+          "Kostenlos bis 90 Tage",
+          "Kostenlos bis 2 Jahre",
+          "Kostenpflichtig ab Tag 31"
+        ],
+        "skillLabel": "Datenaufbewahrung"
+      },
+      "SC200-D-008": {
+        "stem": "Ein Analyst erstellt einen geplanten KQL-Auftrag mit Start in fünf Minuten. Der Assistent akzeptiert die Zeit nicht. Welcher Mindestabstand ist zwischen Erstellung und Start zulässig?",
+        "explanation": "Der Startzeitpunkt muss mindestens 30 Minuten nach Erstellung oder Bearbeitung des Auftrags liegen. 15 Minuten sind die typische Erfassungsverzögerung im Data Lake. Das ist eine andere Grenze.",
+        "options": [
+          "5 Minuten",
+          "10 Minuten",
+          "15 Minuten",
+          "30 Minuten"
+        ],
+        "skillLabel": "KQL-Aufträge"
+      },
+      "SC200-D-009": {
+        "stem": "Eine Analystin muss das einheitliche Überwachungsprotokoll von Microsoft 365 nach Aktivitäten eines kompromittierten Kontos durchsuchen. Welche zwei Tools kann sie nutzen? (Wähle zwei Antworten.)",
+        "explanation": "Die Audit-Suche im Purview-Portal und das Cmdlet Search-UnifiedAuditLog in Exchange Online PowerShell durchsuchen beide das einheitliche Überwachungsprotokoll. Threat Explorer behandelt E-Mail-Bedrohungen. Live Response und Gerätezeitachse gehören zu Defender for Endpoint.",
+        "options": [
+          "Audit-Suche im Purview-Portal",
+          "Das Cmdlet Search-UnifiedAuditLog",
+          "Die Gerätezeitachse",
+          "Die Live-Response-Konsole",
+          "Threat Explorer"
+        ],
+        "skillLabel": "Purview Audit"
+      },
+      "SC200-D-010": {
+        "stem": "Viele Erkennungen untypischer Reisen gehen auf Ausgangsadressen des genehmigten VPN von Contoso zurück. Was reduziert diese Fehlalarme in Entra ID Protection?",
+        "explanation": "Unternehmens-VPN-Bereiche als benannte Standorte im bedingten Zugriff helfen ID Protection, sie als bekannt zu behandeln. Benutzerausschlüsse, eine lockerere Richtlinie oder das pauschale Bestätigen einzelner Erkennungen verbergen echte Angriffe.",
+        "options": [
+          "Jede neue Erkennung als sicher bestätigen",
+          "Die Anmelderisikorichtlinie auf High beschränken",
+          "Den Bereich zu benannten Standorten hinzufügen",
+          "VPN-Benutzer von der Anmelderisikorichtlinie ausschließen"
+        ],
+        "skillLabel": "Entra ID Protection"
+      },
+      "SC200-D-011": {
+        "stem": "Ein Analyst möchte passende Signale aus Defender for Identity für das Hunting behalten, aber nie in der Warnungswarteschlange anzeigen oder zur Incident-Erstellung verwenden. Welche Aktion zur Warnungsoptimierung ermöglicht das?",
+        "explanation": "Set as behavior wandelt passende Signale in Verhaltensweisen um, die in BehaviorInfo und BehaviorEntities außerhalb der Warnungswarteschlange gespeichert werden. Hide alert gilt nur für Warnungen aus Defender for Endpoint.",
+        "options": [
+          "Mark as informational",
+          "Hide alert",
+          "Set as behavior",
+          "Resolve alert"
+        ],
+        "skillLabel": "Warnungsoptimierung"
+      },
+      "SC200-D-012": {
+        "stem": "Ein Benutzer könnte Hunderte Dateien aus SharePoint Online heruntergeladen und für eine externe Adresse freigegeben haben. Welche Tabelle enthält diese Cloud-App-Aktivitäten?",
+        "explanation": "CloudAppEvents erfasst Aktivitäten in von Defender for Cloud Apps abgedeckten Cloud-Apps und Diensten, darunter Dateiaktivitäten in Microsoft 365. DeviceFileEvents betrifft Dateien auf eingebundenen Endpunkten und nicht in SharePoint.",
+        "options": [
+          "$\\texttt{CloudAppEvents}$",
+          "$\\texttt{DeviceFileEvents}$",
+          "$\\texttt{IdentityLogonEvents}$",
+          "$\\texttt{EmailEvents}$"
+        ],
+        "skillLabel": "Tabellenauswahl"
+      },
+      "SC200-D-013": {
+        "stem": "Bei einer Benutzerin werden offengelegte Anmeldeinformationen erkannt. Laut Protokollen änderte sie danach ihr Kennwort über eine risikobasierte Richtlinie für bedingten Zugriff. Unbefugte Anmeldungen gab es keine. Was ist für diese Erkennung noch nötig?",
+        "explanation": "Eine durch risikobasierten bedingten Zugriff ausgelöste Kennwortzurücksetzung in der Cloud behebt das Benutzerrisiko durch offengelegte Anmeldedaten vollständig. Die Bestätigung einer Kompromittierung würde das Risiko ohne neue Belege wieder erhöhen.",
+        "options": [
+          "Ihr Kennwort ein zweites Mal zurücksetzen",
+          "Die Benutzerin als kompromittiert bestätigen",
+          "Die Benutzerin 30 Tage sperren",
+          "Nichts, das Risiko ist behoben"
+        ],
+        "skillLabel": "Entra ID Protection"
+      },
+      "SC200-D-014": {
+        "stem": "Ein Techniker schreibt einen XPath-Filter für eine Windows-Datensammlungsregel. Wie kann er vor dem Speichern die Gültigkeit der Abfrage prüfen?",
+        "explanation": "Das Cmdlet Get-WinEvent mit -FilterXPath testet XPath-Abfragen auf einem lokalen Computer. Passende Ereignisse zeigen, dass die Abfrage funktioniert. Eine ungültige Abfrage liefert einen Fehler. AMA unterstützt nur XPath 1.0.",
+        "options": [
+          "Als KQL-Abfrage in Sentinel ausführen",
+          "In eine Arbeitsmappenabfrage einfügen",
+          "Im Logic Apps-Designer testen",
+          "Get-WinEvent mit -FilterXPath ausführen"
+        ],
+        "skillLabel": "Datensammlungsregeln"
+      },
+      "SC200-D-015": {
+        "stem": "Ein Analyst verwaltet nur die Gerätegruppe Lab und kann eine bestehende benutzerdefinierte Erkennungsregel nicht bearbeiten. Was ist der wahrscheinlichste Grund?",
+        "explanation": "Benutzer können benutzerdefinierte Erkennungsregeln nur erstellen oder bearbeiten, wenn sie für jedes Gerät im Geltungsbereich berechtigt sind. Eine Regel für alle Geräte erfordert daher Rechte für alle Gerätegruppen. Häufigkeit und Aktionen beschränken die Bearbeitungsberechtigung nicht.",
+        "options": [
+          "Sie hat keine Reaktionsaktionen",
+          "Sie läuft alle 24 Stunden",
+          "Ihr Geltungsbereich umfasst alle Geräte",
+          "Sie fragt die Email-Tabellen ab"
+        ],
+        "skillLabel": "Geltungsbereich benutzerdefinierter Erkennungen"
+      },
+      "SC200-D-016": {
+        "stem": "Eine Analystin vermutet laterale Bewegung über Dateifreigaben und sucht ein- und ausgehende Freigabesitzungen zum Erfassungszeitpunkt. Welcher Ordner des Untersuchungspakets hilft am meisten?",
+        "explanation": "Der Ordner SMB sessions listet ein- und ausgehende Server-Message-Block-Sitzungen auf, die Datenabfluss oder laterale Bewegungen über Freigaben zeigen können. Geplante Aufgaben und Dienste weisen eher auf Persistenz als auf Freigabeverbindungen hin.",
+        "options": [
+          "Users and groups",
+          "Scheduled tasks",
+          "SMB sessions",
+          "Services"
+        ],
+        "skillLabel": "Untersuchungspaket"
+      },
+      "SC200-D-017": {
+        "stem": "Wie lang ist die maximale Gesamtaufbewahrung einer Microsoft Sentinel-Tabelle im Data Lake?",
+        "explanation": "Die Gesamtaufbewahrung im Data Lake kann kostengünstig auf bis zu 12 Jahre verlängert werden. Die Analytics-Aufbewahrung für direkt verfügbare Daten kann bis zu zwei Jahre betragen.",
+        "options": [
+          "2 Jahre",
+          "7 Jahre",
+          "10 Jahre",
+          "12 Jahre"
+        ],
+        "skillLabel": "Datenaufbewahrung"
+      },
+      "SC200-D-018": {
+        "stem": "Eine umfangreiche KQL-Auftragsabfrage läuft beim Erreichen des Ausführungszeitlimits von einer Stunde noch. Was kann passieren?",
+        "explanation": "Für KQL-Aufträge gilt ein Abfragezeitlimit von einer Stunde. Microsoft weist darauf hin, dass bei Überschreitung Teilergebnisse übernommen werden können. Weniger Spalten zu projizieren und früh zu filtern hilft, das Limit einzuhalten.",
+        "options": [
+          "Teilergebnisse können übernommen werden",
+          "Sie läuft bis zum Abschluss weiter",
+          "Sie wechselt zum nächsten geplanten Termin",
+          "Sie beginnt von vorn"
+        ],
+        "skillLabel": "KQL-Aufträge"
+      },
+      "SC200-D-019": {
+        "stem": "Ein regionales SOC sieht nur seine eigene Gerätegruppe. Trotzdem enthalten Incidents immer wieder Warnungen von Geräten anderer Regionen, für die es keine Maßnahmen ergreifen kann. Welche erweiterte Funktion ändert das?",
+        "explanation": "Restrict correlation to scoped device groups verhindert die Zusammenführung von Warnungen verschiedener Gerätegruppen in einem Incident. So kann das lokale SOC seine eigenen Incidents bearbeiten. Die Änderung betrifft nur künftige Korrelationen.",
+        "options": [
+          "Hide potential duplicate device records in inventory",
+          "Restrict correlation to scoped device groups",
+          "Automatically resolve alerts",
+          "Enable EDR in block mode"
+        ],
+        "skillLabel": "Erweiterte Funktionen von Defender for Endpoint"
+      },
+      "SC200-D-020": {
+        "stem": "Das SIEM von Contoso soll Überwachungsdatensätze aus Microsoft 365 kontinuierlich erfassen und länger als die integrierte Aufbewahrungsfrist speichern. Was sollte die Integration verwenden?",
+        "explanation": "Über die Office 365 Management Activity API können Organisationen Überwachungsdaten in ein SIEM übernehmen und länger als die üblichen 180 Tage speichern. Manuelle CSV-Exporte skalieren schlecht und die Nachrichtenablaufverfolgung zeigt nur den E-Mail-Fluss.",
+        "options": [
+          "Office 365 Management Activity API",
+          "Täglichen CSV-Export aus Audit",
+          "Exchange-Nachrichtenablaufverfolgung für den Mandanten",
+          "Defender for Endpoint API"
+        ],
+        "skillLabel": "Purview Audit"
+      },
+      "SC200-D-021": {
+        "stem": "Eine Abfrage soll alle Dateien, Geräte und Konten auflisten, die mit Warnungen des letzten Tages verknüpft sind. Welche Tabelle enthält diese Entitäten?",
+        "explanation": "AlertEvidence enthält die je Warnung verknüpften Entitäten wie Dateien, Geräte und Konten. AlertInfo enthält die Warnung selbst mit Titel, Schweregrad und Quelle, aber ohne die Belegzeilen.",
+        "options": [
+          "$\\texttt{AlertInfo}$",
+          "$\\texttt{AlertEvidence}$",
+          "$\\texttt{DeviceInfo}$",
+          "$\\texttt{EmailAttachmentInfo}$"
+        ],
+        "skillLabel": "Tabellenauswahl"
+      },
+      "SC200-D-022": {
+        "stem": "Defender for Cloud Apps meldet für eine vertrauenswürdige App „OAuth application activity from an unknown ISP“. Die Analystin bestätigt, dass die Aktivität nicht von der echten App stammt. Was wird empfohlen?",
+        "explanation": "Bei einem echten Treffer für OAuth-App-Aktivität von einem unbekannten Internetanbieter (früher „Unusual ISP for an OAuth app“) sind alle Zugriffstoken der App zu widerrufen. Prüfe, ob ein Angreifer neue erzeugen kann. Verwerfen oder Markieren passt nur bei legitimer Aktivität.",
+        "options": [
+          "Den Internetanbieter als zum Unternehmen gehörig markieren",
+          "Die Warnung als unbedenklich verwerfen",
+          "Die Zugriffstoken der App widerrufen",
+          "Das Kennwort des App-Besitzers zurücksetzen"
+        ],
+        "skillLabel": "OAuth-Apps"
+      },
+      "SC200-D-023": {
+        "stem": "Das Konto eines neuen Mitarbeiters wird heute zu Defender for Cloud Apps hinzugefügt. Wie viele Tage lernt die Erkennung unmöglicher Reisen die Muster dieses Benutzers, bevor sie vor neuen Standorten warnt? Gib nur die Zahl ein.",
+        "explanation": "Impossible travel benötigt bei einem neuen Benutzer eine anfängliche Lernphase von sieben Tagen. Währenddessen werden für neue Standorte keine Warnungen ausgelöst.",
+        "skillLabel": "Defender for Cloud Apps"
+      },
+      "SC200-D-024": {
+        "stem": "Contoso möchte für einen vollständigen Prüfpfad eine kleinere, gezielt zusammengestellte Auswahl von Windows-Sicherheitsereignissen, ohne alles zu erfassen. Welcher vordefinierte Ereignissatz passt?",
+        "explanation": "Der Connector bietet neben All events und Custom mit XPath die vordefinierten Sätze Common und Minimal. Common liefert einen vollständigen Prüfpfad mit weniger Ereignissen als All events. Minimal behält eine kleinere Auswahl zur Bedrohungserkennung.",
+        "options": [
+          "Common",
+          "Custom",
+          "Minimal",
+          "All events"
+        ],
+        "skillLabel": "Windows Security Events via AMA"
+      },
+      "SC200-D-025": {
+        "stem": "Eine benutzerdefinierte Erkennungsregel für Defender-XDR-Tabellen läuft alle 24 Stunden. Welchen Rückblickzeitraum nutzt jeder Durchlauf?",
+        "explanation": "Eine alle 24 Stunden ausgeführte Regel blickt bei Defender-XDR-Daten 30 Tage zurück. Ein Rückblick über 48 Stunden gehört zu Regeln, die alle 12 Stunden laufen.",
+        "options": [
+          "30 Tage",
+          "7 Tage",
+          "48 Stunden",
+          "24 Stunden"
+        ],
+        "skillLabel": "Häufigkeit benutzerdefinierter Erkennungen"
+      },
+      "SC200-D-026": {
+        "stem": "Eine Benutzerrolle darf nur grundlegende Befehle in Live Response ausführen. Welchen Befehl kann dieser Benutzer ausführen?",
+        "explanation": "Das Auflisten der Prozesse ist ein grundlegender Befehl. Skripte auszuführen, Dateien auf dem Gerät abzulegen und Probleme mit Entitäten zu beheben sind erweiterte Befehle. Sie erfordern eine Rolle mit erweiterten Live-Response-Berechtigungen.",
+        "options": [
+          "$\\texttt{run}$",
+          "$\\texttt{putfile}$",
+          "$\\texttt{processes}$",
+          "$\\texttt{remediate}$"
+        ],
+        "skillLabel": "Live Response"
+      },
+      "SC200-D-027": {
+        "stem": "Fabrikam verwendet Virenschutz eines Drittanbieters, daher läuft Microsoft Defender Antivirus im passiven Modus. Das SOC möchte, dass Defender for Endpoint nach einem Sicherheitsvorfall erkannte schädliche Artefakte trotzdem blockiert. Welche Funktion sollte aktiviert werden?",
+        "explanation": "EDR in block mode blockiert von EDR erkannte schädliche Artefakte und Verhaltensweisen auch bei passivem Defender Antivirus. Allow or block file erfordert Defender Antivirus als aktive Antischadsoftwarelösung.",
+        "options": [
+          "Custom network indicators",
+          "Allow or block file",
+          "EDR in block mode",
+          "Tamper protection"
+        ],
+        "skillLabel": "Erweiterte Funktionen von Defender for Endpoint"
+      },
+      "SC200-D-028": {
+        "stem": "Eine Regel zur Verringerung der Angriffsfläche protokolliert im Überwachungsmodus den Aktionstyp AsrOfficeChildProcessAudited. Welche Tabelle sollte ein Threat Hunter nach diesen Ereignissen abfragen?",
+        "explanation": "ASR-Regelereignisse landen in DeviceEvents mit Aktionstypen, die auf Audited oder Blocked enden. DeviceProcessEvents erfasst die Prozesserstellung selbst, aber keine ASR-Einstufung.",
+        "options": [
+          "$\\texttt{DeviceEvents}$",
+          "$\\texttt{DeviceProcessEvents}$",
+          "$\\texttt{AlertInfo}$",
+          "$\\texttt{DeviceFileEvents}$"
+        ],
+        "skillLabel": "Tabellenauswahl"
+      },
+      "SC200-D-029": {
+        "stem": "Ein Techniker hat versehentlich die Gesamtaufbewahrung einer Tabelle von 1 Jahr auf 30 Tage verkürzt. Was tut Microsoft Sentinel vor dem Entfernen der älteren Daten?",
+        "explanation": "Bei verkürzter Gesamtaufbewahrung wartet Microsoft 30 Tage, bevor die Daten entfernt werden. So lässt sich die Änderung rückgängig machen. Es gibt keinen automatischen Export.",
+        "options": [
+          "Einen Owner um Genehmigung bitten",
+          "Vor dem Entfernen 30 Tage warten",
+          "Sofort alles entfernen",
+          "Die Daten in einen Speicher exportieren"
+        ],
+        "skillLabel": "Datenaufbewahrung"
+      },
+      "SC200-D-030": {
+        "stem": "Welcher dieser Operatoren lässt sich in einer Abfrage für einen KQL-Auftrag im Sentinel Data Lake nicht verwenden?",
+        "explanation": "Data-Lake-Aufträge unterstützen alle KQL-Operatoren und -Funktionen außer adx(), arg(), externaldata() und ingestion_time(). Joins und Unions werden unterstützt und sind häufig ein Grund für den Einsatz von Aufträgen.",
+        "options": [
+          "$\\texttt{externaldata}$",
+          "$\\texttt{join}$",
+          "$\\texttt{union}$",
+          "$\\texttt{summarize}$"
+        ],
+        "skillLabel": "KQL-Aufträge"
+      },
+      "SC200-D-031": {
+        "stem": "Defender for Identity meldet, dass eine Arbeitsstation Kerberos-Diensttickets für viele Konten mit Dienstprinzipalnamen angefordert hat. Auf welchen Angriff deutet das hin?",
+        "explanation": "Die Warnung Suspected Kerberos SPN exposure deutet auf Kerberoasting hin. Dabei zielen die Ticketanforderungen auf das Offline-Ermitteln von Dienstkontokennwörtern ab. DCShadow betrifft die Registrierung eines unbefugten Domänencontrollers, Pass-the-Hash die Wiederverwendung eines NTLM-Hashs.",
+        "options": [
+          "DCShadow",
+          "Pass-the-hash",
+          "Kerberoasting",
+          "Skeleton key"
+        ],
+        "skillLabel": "Warnungen von Defender for Identity"
+      },
+      "SC200-D-032": {
+        "stem": "Die Rechtsabteilung möchte die Überwachungsdatensätze einer Führungskraft 10 Jahre aufbewahren. Welche Aussage zu dieser Aufbewahrung stimmt?",
+        "explanation": "Die zehnjährige Aufbewahrung erfordert pro Benutzer das Add-on 10-Year Audit Log Retention und eine passende Aufbewahrungsrichtlinie. Sie gilt nicht rückwirkend. Für Datensätze von Nichtbenutzerentitäten wie Dienstprinzipalen gilt fest ein Jahr.",
+        "options": [
+          "Sie ist Standard bei Audit (Standard)",
+          "Sie gilt auch für Dienstprinzipale",
+          "Sie erfordert eine Zusatzlizenz und eine Richtlinie",
+          "Sie umfasst auch Datensätze vergangener Jahre"
+        ],
+        "skillLabel": "Purview Audit"
+      },
+      "SC200-D-033": {
+        "stem": "Ein Analyst möchte eine schädliche Datei auf ihrer Dateiseite im Defender-Portal blockieren. Die Option fehlt, obwohl Defender Antivirus aktiv ist. Welche weitere Voraussetzung gilt für Allow or block file?",
+        "explanation": "Allow or block file setzt Defender Antivirus als aktive Antischadsoftwarelösung sowie aktivierten cloudbasierten Schutz voraus. Live Response und Geräteermittlung haben mit Dateiindikatoren nichts zu tun.",
+        "options": [
+          "Live Response ist aktiviert",
+          "Die Geräteermittlung steht auf Standard",
+          "Der cloudbasierte Schutz ist aktiviert",
+          "Der Netzwerkschutz läuft im Überwachungsmodus"
+        ],
+        "skillLabel": "Erweiterte Funktionen von Defender for Endpoint"
+      },
+      "SC200-D-034": {
+        "stem": "Was bewirkt die Zeile mit extend in dieser Abfrage?\n\n$$\\begin{array}{l}\\texttt{DeviceNetworkEvents}\\\\\\texttt{| where RemotePort in (4444, 8443)}\\\\\\texttt{| extend Pair = strcat(DeviceName, \" to \", RemoteIP)}\\\\\\texttt{| summarize count() by Pair}\\end{array}$$\n\nWähle die beste Beschreibung.",
+        "explanation": "extend ergänzt jede Zeile um eine berechnete Spalte, hier ein Textpaar aus Gerät und Gegenstellenadresse. Die Gruppierung erfolgt erst später in der Zeile mit summarize.",
+        "options": [
+          "Sie gruppiert die Zeilen nach Gerät",
+          "Sie fügt jeder Zeile eine Spalte hinzu",
+          "Sie benennt die Spalte RemoteIP um",
+          "Sie filtert Zeilen nach dem neuen Wert"
+        ],
+        "skillLabel": "KQL lesen"
+      },
+      "SC200-D-035": {
+        "stem": "Fabrikam leitet bereits Ereignisse von Arbeitsstationen an einen Windows Event Collector weiter. Was muss auf dem Collector laufen, damit er sie mit dem Connector Windows Forwarded Events an Microsoft Sentinel sendet?",
+        "explanation": "Der Connector Windows Forwarded Events setzt eine laufende Windows-Ereignissammlung mit installiertem Azure Monitor Agent auf dem Collector-Computer voraus. Syslog-Daemons dienen Linux-Weiterleitern.",
+        "options": [
+          "Ein Syslog-Daemon auf Port 514",
+          "Microsoft Defender for Endpoint",
+          "Der Azure Monitor Agent",
+          "Der Sensor von Defender for Identity"
+        ],
+        "skillLabel": "Windows Event Forwarding"
+      },
+      "SC200-D-036": {
+        "stem": "Incidents einer neuen geplanten Microsoft Sentinel-Regel zeigen keine Konten, Hosts oder IP-Adressen. Analysten können daher von diesen Entitäten aus nicht weiter untersuchen. Was sollte der Techniker in der Regel konfigurieren?",
+        "explanation": "Entity mapping zeigt Sentinel, welche Abfragespalten Konten, Hosts, IP-Adressen und andere Entitäten darstellen. Das ermöglicht Untersuchung und Korrelation. Custom details zeigt zusätzliche Felder in der Warnung an, erzeugt aber keine Entitäten.",
+        "options": [
+          "Custom details",
+          "Entity mapping",
+          "Query scheduling",
+          "Alert grouping"
+        ],
+        "skillLabel": "Entitätszuordnung"
+      },
+      "SC200-D-037": {
+        "stem": "Eine Analystin öffnet eine Live-Response-Sitzung. Nach einem Telefonat findet sie die Sitzung geschlossen vor. Wie lange kann eine Live-Response-Sitzung vor dem Timeout inaktiv bleiben?",
+        "explanation": "Live-Response-Sitzungen enden nach 30 Minuten Inaktivität. Die 10 Minuten sind das Zeitlimit der meisten einzelnen Befehle und nicht das Leerlaufzeitlimit der Sitzung.",
+        "options": [
+          "5 Minuten",
+          "10 Minuten",
+          "15 Minuten",
+          "30 Minuten"
+        ],
+        "skillLabel": "Live Response"
+      },
+      "SC200-D-038": {
+        "stem": "Defender for Identity erkennt ein vorgelegtes Kerberos-Ticket-Granting-Ticket für ein Konto, das im Active Directory nicht existiert. Welche Warnung wird ausgelöst?",
+        "explanation": "Ein TGT für ein nicht existentes Konto weist auf eine Fälschung mit dem KRBTGT-Schlüssel hin. Daher meldet Defender for Identity „Suspected Golden Ticket usage (nonexistent account)“. DCSync betrifft eine Replikationsanforderung und kein Ticket.",
+        "options": [
+          "Suspected DCSync attack",
+          "Honeytoken authentication activity",
+          "Suspected Golden Ticket usage",
+          "Suspected Brute Force attack"
+        ],
+        "skillLabel": "Warnungen von Defender for Identity"
+      },
+      "SC200-D-039": {
+        "stem": "Ein Team verschiebt zum Sparen die Tabelle SigninLogs von der Analytics-Ebene auf die Data-Lake-Ebene. Wie wirkt sich das auf Erkennungen aus?",
+        "explanation": "Wechselt eine Tabelle von Analytics zu Data Lake, funktionieren sämtliche Echtzeitanalysen und Hunting-Abfragen auf dieser Tabelle nicht mehr. Zugriff auf die Data-Lake-Daten bieten KQL-Aufträge, Notebooks und Zusammenfassungsregeln.",
+        "options": [
+          "Regeln laufen stattdessen einmal täglich",
+          "Für Regeln ändert sich nichts",
+          "Regeln werden in KQL-Aufträge umgewandelt",
+          "Die Analyseregeln für die Tabelle funktionieren nicht mehr"
+        ],
+        "skillLabel": "Datenaufbewahrung"
+      },
+      "SC200-D-040": {
+        "stem": "In einem Mandanten laufen bereits fünf KQL-Aufträge. Ein Analyst startet einen sechsten. Was geschieht mit dem sechsten Auftrag?",
+        "explanation": "Pro Mandant sind fünf gleichzeitige Auftragsausführungen zulässig. Weitere Anforderungen werden ohne Aufnahme in eine Warteschlange abgelehnt. Der Analyst kann den Auftrag erneut starten, sobald ein laufender Auftrag endet.",
+        "options": [
+          "Er wartet in einer Warteschlange",
+          "Er wird abgelehnt",
+          "Er stoppt den ältesten Auftrag",
+          "Er läuft mit niedriger Priorität"
+        ],
+        "skillLabel": "KQL-Aufträge"
+      },
+      "SC200-D-041": {
+        "stem": "Ein Techniker will zählen, wie oft die ASR-Regel zum Blockieren ausführbarer E-Mail-Inhalte bei einem Pilotversuch im Modus Audit ausgelöst hätte. Nach welchem ActionType sollte er in Advanced Hunting suchen?",
+        "explanation": "Im Modus Audit protokolliert die Regel AsrExecutableEmailContentAudited-Ereignisse in DeviceEvents. Der Aktionstyp mit Blocked erscheint erst im Modus Block. AsrOfficeChildProcessAudited gehört zu einer anderen Regel.",
+        "options": [
+          "$\\texttt{AsrOfficeChildProcessAudited}$",
+          "$\\texttt{AsrExecutableEmailContentBlocked}$",
+          "$\\texttt{AsrExecutableEmailContentAudited}$",
+          "$\\texttt{AntivirusDetection}$"
+        ],
+        "skillLabel": "ASR-Regeln"
+      },
+      "SC200-D-042": {
+        "stem": "Eine Abfrage verwendet $\\texttt{where FileName == \"PowerShell.exe\"}$ und übersieht Ereignisse mit kleingeschriebenem Namen. Welcher Operator sollte das doppelte Gleichheitszeichen ersetzen?",
+        "explanation": "Der Operator =~ vergleicht Zeichenfolgen unabhängig von Groß- und Kleinschreibung. Daher erkennt er powershell.exe und PowerShell.exe gleichermaßen. has_cs beachtet die Schreibweise und !~ bedeutet ungleich.",
+        "options": [
+          "$\\texttt{!\\~{}}$",
+          "$\\texttt{has\\_cs}$",
+          "$\\texttt{!=}$",
+          "$\\texttt{=\\~{}}$"
+        ],
+        "skillLabel": "KQL-Zeichenfolgenoperatoren"
+      },
+      "SC200-D-043": {
+        "stem": "Defender for Identity meldet „Suspected AS-REP Roasting attack“. Worauf zielt der Angriff ab?",
+        "explanation": "AS-REP Roasting zielt auf die Offline-Auswertung angeforderter Authentifizierungsdaten von Konten ohne erforderliche Kerberos-Vorauthentifizierung zur Kennwortermittlung. Delegierungsmissbrauch und DNS-Ausspähung sind andere Warnungen.",
+        "options": [
+          "Computerkonten mit Delegierung",
+          "DNS-Zoneneinträge der Domäne",
+          "In einem Honeytoken-Tag aufgeführte Konten",
+          "Konten ohne Kerberos-Vorauthentifizierung"
+        ],
+        "skillLabel": "Warnungen von Defender for Identity"
+      },
+      "SC200-D-044": {
+        "stem": "Wo befinden sich die Funktionen von Content Search jetzt im Microsoft Purview-Portal?",
+        "explanation": "Alle Funktionen von Content Search liegen jetzt in eDiscovery in einem systemgenerierten Fall. Standardmäßig haben die Rollengruppen eDiscovery Manager und Administrator Zugriff. Die Falleinstellungen regeln weitere Zugriffsrechte für diese Suchen.",
+        "options": [
+          "In der Incident-Warteschlange von Defender XDR",
+          "In einem eDiscovery-Fall namens Content Search",
+          "Auf der Suchseite von Audit in Purview",
+          "In einer eigenen Content-Search-App"
+        ],
+        "skillLabel": "Inhaltssuche"
+      },
+      "SC200-D-045": {
+        "stem": "Ein Linux-Protokollweiterleiter für CEF läuft bei einem anderen Cloudanbieter außerhalb von Azure. Was braucht er, bevor AMA darauf bereitgestellt werden kann?",
+        "explanation": "Ein Weiterleiter außerhalb von Azure-VMs benötigt den Azure Arc Connected Machine-Agent, um als Ressource für die Datensammlungsregel zu erscheinen. Sonst fehlt er in der Ressourcenliste.",
+        "options": [
+          "Den Sensor von Microsoft Defender for Endpoint",
+          "Den Azure Arc Connected Machine-Agent",
+          "Einen Azure Monitor Private Link Scope",
+          "Eine Windows-Event-Collector-Rolle"
+        ],
+        "skillLabel": "Syslog und CEF via AMA"
+      },
+      "SC200-D-046": {
+        "stem": "Eine geplante Regel zur Erkennung von Password Spraying eröffnet pro Durchlauf einen eigenen Incident. So entstehen täglich 30 Incidents für dasselbe Konto. Das Team möchte einen Incident je angegriffenem Konto. Was sollte der Techniker ändern?",
+        "explanation": "Die Warnungsgruppierung in den Incident-Einstellungen der Regel kann Warnungen mit übereinstimmenden Entitäten zu einem Incident je Konto bündeln. Ein längerer Rückblick ändert nur den gelesenen Zeitraum. Das Abschalten der Incident-Erstellung verbirgt die Aktivität.",
+        "options": [
+          "Warnungen nach übereinstimmenden Entitäten gruppieren",
+          "Alle Warnungen in einem Incident gruppieren",
+          "Passende geschlossene Incidents wieder öffnen",
+          "Den Rückblickzeitraum der Abfrage verlängern"
+        ],
+        "skillLabel": "Warnungsgruppierung"
+      },
+      "SC200-D-047": {
+        "stem": "Bei Live Response auf einem Windows-Gerät hat ein Analyst versehentlich remediate auf einen Registrierungseintrag angewandt. Welcher Befehl stellt die Entität wieder her?",
+        "explanation": "Unter Windows stellt undo eine durch remediate entfernte Entität wieder her. release beendet unter macOS die Netzwerkisolation und macht keine Bereinigung rückgängig.",
+        "options": [
+          "$\\texttt{undo}$",
+          "$\\texttt{release}$",
+          "$\\texttt{analyze}$",
+          "$\\texttt{fileinfo}$"
+        ],
+        "skillLabel": "Live Response"
+      },
+      "SC200-D-048": {
+        "stem": "Ordne jede Aktion der automatischen Angriffsunterbrechung dem ausführenden Produkt zu.",
+        "explanation": "Defender for Endpoint wendet Eindämmungsrichtlinien auf eingebundene Geräte an, Defender for Identity deaktiviert Benutzerkonten, Entra ID widerruft Sitzungen und Defender for Cloud Apps ergreift Maßnahmen gegen kompromittierte OAuth-Apps.",
+        "rows": [
+          "Gerät eindämmen",
+          "Benutzer deaktivieren",
+          "Benutzersitzung widerrufen",
+          "Gegen eine kompromittierte OAuth-App vorgehen"
+        ],
+        "columns": [
+          "Defender for Cloud Apps",
+          "Defender for Identity",
+          "Defender for Endpoint",
+          "Microsoft Entra ID"
+        ],
+        "skillLabel": "Angriffsunterbrechung"
+      },
+      "SC200-D-049": {
+        "stem": "Contoso verwendet auf allen Geräten bereits LSA-Schutz und Credential Guard. Wie wird die ASR-Regel gegen den Diebstahl von Anmeldeinformationen aus LSASS in den Einstellungen von Defender for Endpoint angezeigt?",
+        "explanation": "Bei aktiviertem LSA-Schutz bringt die LSASS-ASR-Regel keinen zusätzlichen Schutz und wird in den Verwaltungseinstellungen von Defender for Endpoint als nicht anwendbar eingestuft. Beide arbeiten ähnlich und geraten nicht in Konflikt.",
+        "options": [
+          "Als für die Abdeckung erforderlich",
+          "Als nicht anwendbar",
+          "Als von Credential Guard blockiert",
+          "Als mit LSA in Konflikt stehend"
+        ],
+        "skillLabel": "ASR-Regeln"
+      },
+      "SC200-D-050": {
+        "stem": "Alle Dateinamen in FileName sind kleingeschrieben. Wie viele Zeilen kann die folgende Abfrage höchstens zurückgeben?\n\n$$\\begin{array}{l}\\texttt{let Tools = dynamic([\"mimikatz.exe\", \"procdump.exe\", \"rclone.exe\"]);}\\\\\\texttt{DeviceProcessEvents}\\\\\\texttt{| where FileName in\\~{} (Tools)}\\\\\\texttt{| summarize count() by FileName}\\end{array}$$\n\nGib nur die Zahl ein.",
+        "explanation": "Der Filter behält nur die drei aufgeführten Dateinamen. Da alle Namen kleingeschrieben sind und summarize nach FileName je gefundenem Namen eine Zeile liefert, sind höchstens drei Zeilen möglich.",
+        "skillLabel": "KQL lesen"
+      },
+      "SC200-D-051": {
+        "stem": "Eine Defender-XDR-Tabelle wie DeviceProcessEvents ist auf 90 Tage Analytics-Aufbewahrung eingestellt. Welche Kosten fallen für die Verlängerung an?",
+        "explanation": "Eine Verlängerung für XDR-Tabellen über 30 Tage hinaus auf bis zu 90 Tage verursacht Sentinel-Erfassungskosten. Die Speicherung ist kostenlos. Über 90 Tage hinaus fallen auch Speicherkosten an.",
+        "options": [
+          "Erfassungskosten, keine Speicherkosten",
+          "Speicherkosten, keine Erfassungskosten",
+          "Weder Erfassungs- noch Speicherkosten",
+          "Erfassungs- und Speicherkosten"
+        ],
+        "skillLabel": "Datenaufbewahrung"
+      },
+      "SC200-D-052": {
+        "stem": "Wo speichert eine Zusammenfassungsregel von Microsoft Sentinel ihre aggregierten Ergebnisse?",
+        "explanation": "Zusammenfassungsregeln schreiben ihre Ergebnisse in eine benutzerdefinierte Tabelle mit dem Suffix _CL im Analytics-Plan. So lassen sich zusammengefasste Daten schnell abfragen. Die Quelltabelle mit den Rohdaten bleibt unverändert.",
+        "options": [
+          "In einer Sentinel-Watchlist",
+          "In der Quelltabelle selbst",
+          "In einer benutzerdefinierten Tabelle der Data-Lake-Ebene",
+          "In einer benutzerdefinierten Analytics-Tabelle"
+        ],
+        "skillLabel": "Zusammenfassungsregeln"
+      },
+      "SC200-D-053": {
+        "stem": "Während eines Ransomwareangriffs wendet die automatische Angriffsunterbrechung Contain user auf ein kompromittiertes Konto an. Was bewirkt diese Aktion?",
+        "explanation": "Contain user setzt auf allen in Defender for Endpoint eingebundenen Geräten eine Richtlinie durch, die Kommunikation vom Benutzer blockiert. Das begrenzt laterale Bewegung und Verschlüsselung aus der Ferne. Die Maßnahme ist vorübergehend und umkehrbar.",
+        "options": [
+          "Sie blockiert den Benutzer auf eingebundenen Geräten",
+          "Sie widerruft die Entra-ID-Sitzungen des Benutzers",
+          "Sie erzwingt eine Kennwortzurücksetzung bei der nächsten Anmeldung",
+          "Sie deaktiviert das Konto in Active Directory"
+        ],
+        "skillLabel": "Angriffsunterbrechung"
+      },
+      "SC200-D-054": {
+        "stem": "Ein Analyst sieht im Action center auf der Registerkarte Pending mehrere von niemandem genehmigte Abhilfemaßnahmen. Was passiert nach sieben Tagen mit einer ausstehenden Aktion?",
+        "explanation": "Ausstehende Aktionen laufen nach sieben Tagen ab. Eine abgelaufene Aktion verhält sich wie eine abgelehnte. Auf halbautomatischen Stufen erfolgt bei ausstehenden Aktionen keine automatische Genehmigung.",
+        "options": [
+          "Sie wird erneut versucht",
+          "Sie wird genehmigt",
+          "Ihre Frist läuft ab",
+          "Sie wird eskaliert"
+        ],
+        "skillLabel": "Automatisierungsstufen"
+      },
+      "SC200-D-055": {
+        "stem": "Contoso nutzt eine Threat-Intelligence-Plattform, die ausgewählte STIX-Objekte über eine REST-API sendet. Welche Erfassungsmethode sollte angesichts der bevorstehenden Einstellung einer Option genutzt werden?",
+        "explanation": "Die Upload-API übernimmt STIX-Objekte über REST ohne Datenconnector und ersetzt den zur Einstellung vorgesehenen Threat Intelligence Platform-Connector. TAXII dient dem Abruf von einem TAXII-Server.",
+        "options": [
+          "Ein CEF-via-AMA-Datenstrom",
+          "Die Upload-API",
+          "Der TAXII-Connector",
+          "Der TIP-Datenconnector"
+        ],
+        "skillLabel": "Threat Intelligence"
+      },
+      "SC200-D-056": {
+        "stem": "Ein SOC aktiviert in Microsoft Sentinel die Regel Microsoft Threat Intelligence Analytics. Welche Daten gleicht sie mit Microsoft-Indikatoren ab?",
+        "explanation": "Die Regel gleicht automatisch Common-Event-Format-Protokolle, Syslog-Daten und Windows-DNS-Ereignisse mit Domänen-, IP- und URL-Indikatoren aus Microsoft Threat Intelligence ab. Sie ist nicht anpassbar. Andere Tabellen brauchen daher eigene Threat-Intelligence-Regeln.",
+        "options": [
+          "Nur Ereignisse von Defender for Endpoint",
+          "CEF-, Syslog- und DNS-Ereignisse",
+          "Nur Entra-ID-Anmeldeprotokolle",
+          "Alle benutzerdefinierten Tabellen mit der Endung _CL"
+        ],
+        "skillLabel": "Threat-Intelligence-Regel"
+      },
+      "SC200-D-057": {
+        "stem": "Das SOC möchte in Live Response ein selbst erstelltes PowerShell-Skript ohne Signatur ausführen. Was muss ein Administrator zuerst ändern?",
+        "explanation": "Live Response prüft PowerShell-Skriptsignaturen. Nicht signierte Skripte laufen daher nur bei aktivierter Einstellung für die Ausführung unsignierter Skripte in Live Response unter Advanced features. Manipulationsschutz und Automatisierungsstufen steuern dies nicht.",
+        "options": [
+          "Nicht signierte Skripte zulassen",
+          "Manipulationsschutz aktivieren",
+          "Benutzerdefinierte Netzwerkindikatoren aktivieren",
+          "Live Response für Server aktivieren"
+        ],
+        "skillLabel": "Live Response"
+      },
+      "SC200-D-058": {
+        "stem": "Eine Analystin benötigt eine eDiscovery-Schlüsselwortabfrage für eine Phishingnachricht mit dem Betreff „Action required“, die am 13. oder 14. April einging. Welche Abfrage passt?",
+        "explanation": "Received begrenzt den Zeitraum, Subject prüft die Betreffzeile. Durch AND müssen beide Bedingungen zutreffen. OR würde alle Nachrichten von diesen Tagen oder mit diesem Betreff liefern. Body durchsucht den Nachrichtentext statt des Betreffs. Kind:meetings würde nur Besprechungselemente und keine E-Mails behalten.",
+        "options": [
+          "(Received:4/13/2026..4/14/2026) AND (Body:\"Action required\")",
+          "(Received:4/13/2026..4/14/2026) AND (Subject:\"Action required\") AND (Kind:meetings)",
+          "(Received:4/13/2026..4/14/2026) AND (Subject:\"Action required\")",
+          "(Received:4/13/2026..4/14/2026) OR (Subject:\"Action required\")"
+        ],
+        "skillLabel": "Inhaltssuche"
+      },
+      "SC200-D-059": {
+        "stem": "Welche Aggregation liefert die Anzahl unterschiedlicher Geräte in einer Menge von Ereignissen?",
+        "explanation": "dcount zählt unterschiedliche Werte und liefert damit die Anzahl verschiedener Geräte. count zählt Zeilen, sodass ein Gerät mit vielen Ereignissen mehrfach gezählt wird.",
+        "options": [
+          "$\\texttt{dcount(DeviceId)}$",
+          "$\\texttt{sum(DeviceId)}$",
+          "$\\texttt{count(DeviceId)}$",
+          "$\\texttt{make\\_list(DeviceId)}$"
+        ],
+        "skillLabel": "KQL-Aggregation"
+      },
+      "SC200-D-060": {
+        "stem": "Ein SOAR-Team ruft Defender-XDR-Incidents über die API ab und sucht solche, bei denen wahrscheinlich die automatische Angriffsunterbrechung eingreift. Worauf sollte die Logik prüfen?",
+        "explanation": "In der API erhält der Titel von Incidents mit hoher Erkennungssicherheit und wahrscheinlicher automatischer Angriffsunterbrechung am Ende die Zeichenfolge (attack disruption). Schweregrad und Verantwortlicher zeigen das nicht an.",
+        "options": [
+          "Ein Defender-Experts-Tag am Incident",
+          "Eine Klassifizierung als AttackDisruption",
+          "Die Zeichenfolge (attack disruption) im Titel",
+          "Eine ausstehende automatisierte Untersuchung"
+        ],
+        "skillLabel": "Angriffsunterbrechung"
+      },
+      "SC200-D-061": {
+        "stem": "Wo sollten Microsoft Sentinel-Rollen zugewiesen werden, damit dieselben Zuweisungen für den Arbeitsbereich und seine Playbooks gelten?",
+        "explanation": "Microsoft empfiehlt, Sentinel-Rollen auf der Ressourcengruppe des Arbeitsbereichs zuzuweisen. So gelten sie auch für zugehörige Ressourcen wie Logik-Apps und Playbooks. Bei Zuweisung nur am Arbeitsbereich muss auch die Lösungsressource SecurityInsights einbezogen werden.",
+        "options": [
+          "Auf der Ressourcengruppe des Arbeitsbereichs",
+          "Auf jeder enthaltenen Log Analytics-Tabelle",
+          "Auf der Stammgruppe des Mandanten",
+          "Auf jeder Analyseregel"
+        ],
+        "skillLabel": "Sentinel-Rollen"
+      },
+      "SC200-D-062": {
+        "stem": "Eine SOC-Leiterin benötigt Aufzeichnungen vergangener Ausführungen von Zusammenfassungsregeln einschließlich Fehlschlägen. Was sollte der Administrator für den Arbeitsbereich aktivieren?",
+        "explanation": "Microsoft empfiehlt die Diagnoseeinstellung SummaryLogs für den Überblick über frühere Ausführungen und Fehlschläge von Zusammenfassungsregeln. UEBA erstellt Benutzerverhaltensprofile, protokolliert aber keine Regelausführungen.",
+        "options": [
+          "Diagnoseeinstellungen für SummaryLogs",
+          "Microsoft Sentinel UEBA",
+          "RBAC auf Tabellenebene",
+          "Suchauftragsverlauf"
+        ],
+        "skillLabel": "Zusammenfassungsregeln"
+      },
+      "SC200-D-063": {
+        "stem": "Trotz aktivierter automatischer Angriffsunterbrechung löst die automatische Aktion Contain device bei nicht verwalteten Geräten nie aus. Welche Einstellung in Defender for Endpoint sollte geprüft werden?",
+        "explanation": "Die automatische Aktion Contain device setzt in Defender for Endpoint die Geräteermittlung Standard discovery voraus. Die anderen Einstellungen beeinflussen die Eindämmung nicht verwalteter Geräte nicht.",
+        "options": [
+          "EDR in block mode aktiviert",
+          "Tamper protection aktiviert",
+          "Live Response für Server aktiviert",
+          "Device discovery auf Standard eingestellt"
+        ],
+        "skillLabel": "Automatische Angriffsunterbrechung"
+      },
+      "SC200-D-064": {
+        "stem": "Ein Threat Hunter führt die folgende Abfrage aus.\n\n$$\\begin{array}{l}\\texttt{EmailAttachmentInfo}\\\\\\texttt{| where FileType == \"docm\"}\\\\\\texttt{| join kind=inner (DeviceFileEvents}\\\\\\texttt{\\ \\ \\ \\ | where ActionType == \"FileCreated\") on SHA256}\\\\\\texttt{| project Timestamp, RecipientEmailAddress, DeviceName, FileName}\\end{array}$$\n\nWas findet sie?",
+        "explanation": "Der inner-Join behält nur docm-Anhänge, deren Hash auch bei einer Dateierstellung auf einem Gerät auftritt. So verknüpft er die E-Mail mit der gespeicherten Datei. Ein leftouter-Join würde jeden Anhang auch ohne Treffer behalten.",
+        "options": [
+          "Alle E-Mails mit docm-Anhang, unabhängig von der Speicherung auf einem Gerät",
+          "Geräte, die den Anhang nie erhalten haben",
+          "Makroanhänge mit passender Dateierstellung auf Geräten",
+          "Von Office-Makros erstellte Dateien"
+        ],
+        "skillLabel": "KQL lesen"
+      },
+      "SC200-D-065": {
+        "stem": "Eine Analystin hat einen Incident abgeschlossen und muss die Reaktionsmaßnahmen, ihre Ergebnisse und die Beiträge der einzelnen Teammitglieder dokumentieren. Welche Funktion von Security Copilot hilft am meisten?",
+        "explanation": "Incident report fasst den Incident-Überblick, die Reaktionsmaßnahmen und die Beteiligung des Teams in einem Bericht zusammen. Guided responses unterstützt während der Reaktion und nicht danach.",
+        "options": [
+          "Incident report",
+          "Script analysis",
+          "Guided responses",
+          "Device summary"
+        ],
+        "skillLabel": "Security Copilot"
+      },
+      "SC200-D-066": {
+        "stem": "Ein Bedrohungsfeed sendet viele Indikatoren mit geringer Konfidenz, die seit sechs Monaten nicht aktualisiert wurden. Wie kann Contoso sie vor Eingang im Arbeitsbereich verwerfen?",
+        "explanation": "Erfassungsregeln filtern oder aktualisieren Threat-Intelligence-Objekte aus Datenconnectors vor der Zustellung. Die Aktion Delete überspringt das Objekt. Diese Regeln gelten weder für die Upload-API noch für manuell erstellte Objekte.",
+        "options": [
+          "Mit einer Erfassungsregel für Threat Intelligence",
+          "Mit einer Zusammenfassungsregel für die Indikatorentabelle",
+          "Mit einer Regel zur Warnungsoptimierung in Defender XDR",
+          "Mit einer Automatisierungsregel, die sie schließt"
+        ],
+        "skillLabel": "Threat Intelligence"
+      },
+      "SC200-D-067": {
+        "stem": "Ein SOC zieht mit Microsoft Sentinel ins Microsoft Defender-Portal um. Welche Funktion übernimmt die Aufgabe der Regel Advanced multistage attack detection (Fusion)?",
+        "explanation": "Nach der Einbindung in das Defender-Portal ist Fusion nicht verfügbar, da Defender XDR die Warnungen korreliert und Incidents erstellt. ML Behavior Analytics erfasst nur bestimmte Anmeldeverhaltensweisen bei SSH und RDP.",
+        "options": [
+          "Regeln für ML Behavior Analytics",
+          "Die Tabelle Anomalies",
+          "Eine geplante Regel je Datenquelle",
+          "Warnungskorrelation von Defender XDR"
+        ],
+        "skillLabel": "Fusion und Einbindung"
+      },
+      "SC200-D-068": {
+        "stem": "Auf einer Gerätezeitachse findet ein Analyst drei Ereignisse, die die Angriffskette zeigen. Er möchte sie schnell wiederfinden und Kollegen darauf hinweisen. Was sollte er tun?",
+        "explanation": "Durch Kennzeichnen der Ereignisse kann der Analyst nach markierten Ereignissen filtern und sieht sie auf der Zeitachse hervorgehoben. Ein Gerätetag kennzeichnet das gesamte Gerät und keine einzelnen Ereignisse.",
+        "options": [
+          "Ein Gerätetag hinzufügen",
+          "Die Ereignisse kennzeichnen",
+          "Eine Erkennungsregel erstellen",
+          "Eine Live-Response-Sitzung ausführen"
+        ],
+        "skillLabel": "Gerätezeitachse"
+      },
+      "SC200-D-069": {
+        "stem": "In einem Fall ohne eDiscovery-Premiumfunktionen wird mit Security and Compliance PowerShell eine Phishingnachricht gelöscht. Wie viele Elemente kann eine einzelne Löschaktion aus einem Postfach entfernen? Gib nur die Zahl ein.",
+        "explanation": "PowerShell entfernt pro Löschaktion und Postfach bis zu 10 Elemente. Search and purge dient der Reaktion auf Incidents und nicht der Postfachbereinigung. Bei Premiumfällen erlaubt die Löschung über Microsoft Graph bis zu 100 Elemente je Speicherort.",
+        "skillLabel": "Suchen und Löschen"
+      },
+      "SC200-D-070": {
+        "stem": "Ein Analyst will bei einem Incident eine verdächtige ausführbare Datei verstehen. Ihn interessieren Erkennungen, Zertifikate, API-Aufrufe und eingebettete Zeichenfolgen. Welche Funktion von Security Copilot liefert diese Angaben?",
+        "explanation": "File analysis fasst Erkennungsinformationen, zugehörige Zertifikate, API-Aufrufe und Zeichenfolgen einer Datei zusammen. Script analysis ist für Skripte und Befehlszeilen statt für Binärdateien gedacht.",
+        "options": [
+          "Identity summary",
+          "File analysis",
+          "Incident summary",
+          "Script analysis"
+        ],
+        "skillLabel": "Security Copilot"
+      },
+      "SC200-D-071": {
+        "stem": "Die Angriffsunterbrechung hat einen lokalen Active-Directory-Benutzer deaktiviert. Ein nächtliches HR-Skript aktiviert die Konten aller aktiven Mitarbeiter und schaltet auch dieses Konto immer wieder frei. Was ist das Problem?",
+        "explanation": "Automatisierung, die aktive Konten erzwingt, kann während eines Angriffs deaktivierte Konten reaktivieren und sollte überprüft werden. Defender for Identity kann AD-Konten über Sensoren auf Domänencontrollern deaktivieren.",
+        "options": [
+          "Die Angriffsunterbrechung macht die Skriptänderung jede Nacht rückgängig",
+          "Das Skript kann die Eindämmung aufheben",
+          "Die Angriffsunterbrechung überspringt vom Skript verwaltete Konten",
+          "Das Skript blockiert das MDI-Aktionskonto"
+        ],
+        "skillLabel": "Automatische Angriffsunterbrechung"
+      },
+      "SC200-D-072": {
+        "stem": "Eine Abfrage endet mit $\\texttt{summarize count() by bin(Timestamp, 1d)}$. Welche zusätzlich angehängte letzte Zeile stellt die Tageswerte als Liniendiagramm über die Zeit dar?",
+        "explanation": "render timechart trägt die nach Zeitintervallen gruppierten Anzahlen über die Zeit auf. Ein Kreisdiagramm zeigt Anteile statt Trends. sort und project ändern nur die Tabelle.",
+        "options": [
+          "$\\texttt{sort by Timestamp}$",
+          "$\\texttt{project Timestamp}$",
+          "$\\texttt{render timechart}$",
+          "$\\texttt{render piechart}$"
+        ],
+        "skillLabel": "KQL-Ausgabe"
+      },
+      "SC200-D-073": {
+        "stem": "Ein Gastbenutzer eines MSSP-Partners muss in Microsoft Sentinel bei Contoso Incidents an Analysten zuweisen können. Welche Rollen werden benötigt?",
+        "explanation": "Gastbenutzer benötigen für die Incident-Zuweisung die Microsoft Entra-Rolle Directory Reader, die reguläre Benutzer standardmäßig haben, und Microsoft Sentinel Responder. Reader-Rollen können Incidents nicht ändern.",
+        "options": [
+          "Security Reader und Sentinel Reader",
+          "Sentinel Reader und Workbook Contributor",
+          "Directory Reader und Sentinel Responder",
+          "Global Reader und Playbook Operator"
+        ],
+        "skillLabel": "Sentinel-Rollen"
+      },
+      "SC200-D-074": {
+        "stem": "Welche Funktion lässt sich für eine Tabelle auf der Data-Lake-Ebene nicht verwenden?",
+        "explanation": "Suchaufträge, KQL-Aufträge und Zusammenfassungsregeln funktionieren auf der Data-Lake-Ebene. Restore ist dort nicht verfügbar. KQL- und Notebook-Aufträge können Lake-Daten auf die Analytics-Ebene übertragen.",
+        "options": [
+          "KQL-Aufträge",
+          "Suchaufträge",
+          "Zusammenfassungsregeln",
+          "Wiederherstellung"
+        ],
+        "skillLabel": "Suchen und Wiederherstellen"
+      },
+      "SC200-D-075": {
+        "stem": "Ein neuer Incident im Defender-Portal hat zunächst den Status Active. Welchen Status sollte die Analystin setzen, wenn sie mit der Bearbeitung beginnt?",
+        "explanation": "Incidents beginnen mit Active. Während der Bearbeitung setzt die Analystin In progress und nach Abschluss Resolved mit einer Notiz.",
+        "options": [
+          "Redirected",
+          "Under review",
+          "In progress",
+          "Resolved"
+        ],
+        "skillLabel": "Fallverwaltung"
+      },
+      "SC200-D-076": {
+        "stem": "Welcher integrierte Sentinel-Connector liefert die von Microsoft selbst ausgewählten Indikatoren und mit Premiumlizenz auch von Microsoft angereicherte Informationen aus offenen Quellen?",
+        "explanation": "Der Connector Defender Threat Intelligence erfasst Microsoft-Bedrohungsinformationen. Die Premiumversion ergänzt Microsoft-IOCs und von Microsoft angereicherte OSINT-Daten. TAXII und die Upload-API binden Feeds von Drittanbietern ein.",
+        "options": [
+          "Threat Intelligence upload API",
+          "Threat Intelligence - TAXII",
+          "Microsoft Entra ID",
+          "Defender Threat Intelligence"
+        ],
+        "skillLabel": "Threat Intelligence"
+      },
+      "SC200-D-077": {
+        "stem": "Welches Verhalten erkennen die Regeln für ML Behavior Analytics in Microsoft Sentinel?",
+        "explanation": "Die Regeln für ML Behavior Analytics nutzen maschinelles Lernen von Microsoft zur Erkennung auffälliger SSH- und RDP-Anmeldungen anhand von IP-Adresse, Standort und Benutzerverlauf. Die anderen Verhaltensweisen erkennen andere Produkte oder eigene Regeln.",
+        "options": [
+          "Massenhafte Dateidownloads aus SharePoint",
+          "Auffällige SSH- und RDP-Anmeldungen",
+          "Zustimmung zu schädlichen OAuth-Apps",
+          "Regelmäßige Kontaktaufnahme mit selten beobachteten Domänen"
+        ],
+        "skillLabel": "ML-Verhaltensanalyse"
+      },
+      "SC200-D-078": {
+        "stem": "Welche Dateien können nach Einschränkung der App-Ausführung auf einem Gerät noch ausgeführt werden?",
+        "explanation": "Restrict app execution lässt nur Dateien mit einem von Microsoft ausgestellten Signaturzertifikat zu. Damit werden Angriffswerkzeuge während der Geräteuntersuchung gestoppt. Speicherort und kürzliche Nutzung sind unerheblich.",
+        "options": [
+          "Dateien mit bekanntem Hash",
+          "Dateien, die der Benutzer diese Woche ausgeführt hat",
+          "Bereits in Program Files liegende Dateien",
+          "Von Microsoft signierte Dateien"
+        ],
+        "skillLabel": "App-Ausführung einschränken"
+      },
+      "SC200-D-079": {
+        "stem": "Bei einer Analyseregel im Sentinel-Arbeitsbereich von Contoso ist die Incident-Erstellung deaktiviert. Jede erzeugte Warnung muss aber an ein Ticketsystem gesendet werden. Welcher Trigger für die Automatisierungsregel passt?",
+        "explanation": "Warnungsbasierte Automatisierung ist für Analyseregeln ohne Incident-Erstellung vorgesehen und kann ein Playbook mit Warnungstrigger starten. Incident-Trigger lösen nie aus, da kein Incident existiert.",
+        "options": [
+          "When a playbook completes",
+          "When incident is created",
+          "When alert is created",
+          "When incident is updated"
+        ],
+        "skillLabel": "Sentinel-Automatisierungsregeln"
+      },
+      "SC200-D-080": {
+        "stem": "Welcher Teil eines Berichts in Threat Analytics beschreibt die Techniken des Akteurs ausführlich und enthält Erkennungsdetails sowie von Microsoft-Forschern erstellte Hunting-Abfragen?",
+        "explanation": "Der Analyst report enthält die vollständige Beschreibung der Bedrohung einschließlich Techniken, Erkennungen und Abfragen für Advanced Hunting. Overview fasst nur die Bedrohung und die eigene Gefährdung zusammen.",
+        "options": [
+          "Analyst report",
+          "Impacted assets",
+          "Overview",
+          "Related incidents"
+        ],
+        "skillLabel": "Threat Analytics"
+      },
+      "SC200-D-081": {
+        "stem": "Ein Analyst führt für eine Phishingsuche New-ComplianceSearchAction -Purge -PurgeType SoftDelete aus. Wohin gelangen die Nachrichten?",
+        "explanation": "Eine per SoftDelete gelöschte Nachricht gelangt in den Benutzerordner Recoverable Items und bleibt dort für die Aufbewahrungsfrist gelöschter Elemente. HardDelete markiert Nachrichten dagegen für die endgültige Entfernung.",
+        "options": [
+          "Sofort in den Ordner Purges",
+          "Auf die Quarantäneseite für Administratoren",
+          "In den Ordner Recoverable Items",
+          "In den Ordner Junk Email"
+        ],
+        "skillLabel": "Suchen und Löschen"
+      },
+      "SC200-D-082": {
+        "stem": "Eine Analystin löst einen Incident in Defender XDR auf und fügt eine Abschlussnotiz hinzu. Was geschieht mit den aktiven Warnungen des Incidents?",
+        "explanation": "Das Auflösen eines Incidents löst auch alle verknüpften aktiven Warnungen darin auf. Die Notiz erscheint im Aktivitätsprotokoll und im Detailbereich.",
+        "options": [
+          "Sie bleiben zur Prüfung aktiv",
+          "Sie werden ebenfalls aufgelöst",
+          "Sie verlieren ihren Verantwortlichen",
+          "Sie wechseln zu einem neuen Incident"
+        ],
+        "skillLabel": "Fallverwaltung"
+      },
+      "SC200-D-083": {
+        "stem": "Contoso verwendet Microsoft Sentinel noch im Azure-Portal. Was hat Microsoft für die Zeit nach dem 31. März 2027 angekündigt?",
+        "explanation": "Nach dem 31. März 2027 wird Sentinel im Azure-Portal nicht mehr unterstützt. Kunden werden zum Microsoft Defender-Portal weitergeleitet. Arbeitsbereiche und Daten bleiben erhalten.",
+        "options": [
+          "Sentinel wechselt ins Purview-Portal",
+          "Sentinel-Arbeitsbereiche werden gelöscht",
+          "Das Azure-Portal erhält einen schreibgeschützten Modus",
+          "Sentinel ist nur noch in Defender verfügbar"
+        ],
+        "skillLabel": "Sentinel im Defender-Portal"
+      },
+      "SC200-D-084": {
+        "stem": "Ein Threat Hunter möchte mit Python und Spark mehrere Monate an Lake-Daten verarbeiten, um ein eigenes Anomaliemodell zu entwickeln. Was sollte er verwenden?",
+        "explanation": "Notebooks führen über die Microsoft Sentinel-Erweiterung für Visual Studio Code Python- und Spark-Aufträge auf Data-Lake-Tabellen aus. Das eignet sich für eigenes maschinelles Lernen. Analyseregeln und Arbeitsmappen nutzen KQL und können Python nicht ausführen.",
+        "options": [
+          "Eine Zusammenfassungsregel",
+          "Eine Arbeitsmappenabfrage",
+          "Ein Notebook in VS Code",
+          "Eine geplante Analyseregel"
+        ],
+        "skillLabel": "Notebooks"
+      },
+      "SC200-D-085": {
+        "stem": "Wenn ein Analyst den Schweregrad eines Incidents erhöht, soll ein Tag hinzugefügt werden. Welche Bedingung einer Automatisierungsregel kann diese Änderung erkennen?",
+        "explanation": "Der Trigger When incident is updated unterstützt Bedingungen zu Zustandsänderungen wie changed, changed from und changed to. Eine Erstellungsbedingung prüft nur den Zustand beim ersten Auftreten des Incidents.",
+        "options": [
+          "Verantwortlicher ist nicht leer",
+          "Schweregrad hat sich auf einen bestimmten Wert geändert",
+          "Warnung wurde von einer NRT-Regel erstellt",
+          "Schweregrad ist bei Erstellung High"
+        ],
+        "skillLabel": "Sentinel-Automatisierungsregeln"
+      },
+      "SC200-D-086": {
+        "stem": "Der CISO fragt, ob offene Incidents im Mandanten mit einer Bedrohung verknüpft sind, die ein Bericht in Threat Analytics verfolgt. Wo sieht der Analyst das direkt?",
+        "explanation": "Jeder Bericht in Threat Analytics listet unter Related incidents die mit der Bedrohung verknüpften Incidents des eigenen Mandanten auf. Das Action center zeigt Abhilfemaßnahmen, aber keine Verknüpfungen zu Bedrohungen.",
+        "options": [
+          "Auf der Seite für den Gerätebestand",
+          "Auf der Seite Secure Score",
+          "Im Verlauf des Action center",
+          "Unter Related incidents im Bericht"
+        ],
+        "skillLabel": "Threat Analytics"
+      },
+      "SC200-D-087": {
+        "stem": "Ein Techniker erstellt eine neue Tabelle für Protokolle einer eigenen App, die über die Logs Ingestion API gesendet werden. Welchen Namen erhält die Tabelle?",
+        "explanation": "Benutzerdefinierte Protokolltabellen enden auf _CL. Das Suffix _KQL_CL kennzeichnet von KQL-Aufträgen erstellte Tabellen und _SRCH kennzeichnet Ergebnisse von Suchaufträgen.",
+        "options": [
+          "$\\texttt{AppAudit\\_CL}$",
+          "$\\texttt{AppAudit\\_KQL\\_CL}$",
+          "$\\texttt{AppAudit\\_CF}$",
+          "$\\texttt{AppAudit\\_SRCH}$"
+        ],
+        "skillLabel": "Benutzerdefinierte Protokolltabellen"
+      },
+      "SC200-D-088": {
+        "stem": "Eine benutzerdefinierte Erkennungsregel soll Aktionen für die Konten ihrer Ergebnisse ausführen. Welche zwei Benutzeraktionen benötigen in den Abfrageergebnissen eine Spalte mit Sicherheitskennung (SID) wie AccountSid? (Wähle zwei Antworten.)",
+        "explanation": "Disable user und Reset user authentication benötigen beide die SID aus AccountSid, InitiatingProcessAccountSid, RequestAccountSid oder OnPremSid. Mark user as compromised verwendet die Objekt-ID-Spalten. Geräteaktionen verwenden DeviceId.",
+        "options": [
+          "Collect investigation package",
+          "Disable user",
+          "Reset user authentication",
+          "Isolate device",
+          "Mark user as compromised"
+        ],
+        "skillLabel": "Aktionen benutzerdefinierter Erkennungen"
+      },
+      "SC200-D-089": {
+        "stem": "Ein Analyst möchte eine schädliche Datei anhand ihres SHA-256-Hashs auf allen eingebundenen Geräten blockieren, auch dort, wo sie noch nicht aufgetreten ist. Was sollte er auf der Dateiseite tun?",
+        "explanation": "Ein Dateiindikator mit Blockieraktion verhindert die Ausführung auf allen Geräten im Geltungsbereich, auch wenn die Datei dort noch nicht aufgetreten ist. Stop and quarantine wirkt nur auf Geräten, auf denen die Datei beobachtet wurde.",
+        "options": [
+          "Zur eingehenden Analyse übermitteln",
+          "Einen Indikator zum Blockieren hinzufügen",
+          "Die Datei stoppen und in Quarantäne verschieben",
+          "Die Dateiprobe sammeln"
+        ],
+        "skillLabel": "Untersuchung von Belegen und Entitäten"
+      },
+      "SC200-D-090": {
+        "stem": "Eine Analystin hat einen Incident umbenannt, um den Angriff zu beschreiben. Später wird ein weiterer Incident mit diesem zusammengeführt. Was passiert mit dem eigenen Namen?",
+        "explanation": "Wird ein weiterer Incident in einen umbenannten Incident integriert, vergibt Defender einen neuen Namen und überschreibt den eigenen. Wichtige Kontextinformationen gehören daher auch in Tags oder Kommentare.",
+        "options": [
+          "Er wird in die Kommentare verschoben",
+          "Er wird den Tags hinzugefügt",
+          "Er bleibt unverändert",
+          "Defender vergibt einen neuen Namen"
+        ],
+        "skillLabel": "Fallverwaltung"
+      },
+      "SC200-D-091": {
+        "stem": "Welche Aktion im Bereich Email summary gibt es in Threat Explorer, aber nicht in Real-time detections?",
+        "explanation": "Go hunt gibt es nur in Threat Explorer. Email preview, die Kopfzeilenansicht und die E-Mail-Entitätsseite sind über den Zusammenfassungsbereich beider Tools verfügbar. Die Vorschau erfordert die Rolle Preview.",
+        "options": [
+          "View header",
+          "Email preview",
+          "Go hunt",
+          "Open email entity"
+        ],
+        "skillLabel": "Threat Explorer"
+      },
+      "SC200-D-092": {
+        "stem": "Damit das Sentinel-Dienstkonto Playbooks einer Ressourcengruppe ausführen kann, muss ihm jemand dort die Rolle Microsoft Sentinel Automation Contributor erteilen. Welche Rolle benötigt diese Person?",
+        "explanation": "Die Rechtevergabe für das Dienstkonto erfordert Owner oder User Access Administrator für die Ressourcengruppe. Sentinel Contributor kann Playbooks mit Regeln verknüpfen, aber keine Rollen zuweisen.",
+        "options": [
+          "Microsoft Sentinel Contributor",
+          "Owner der Ressourcengruppe",
+          "Logic App Operator",
+          "Microsoft Sentinel Responder"
+        ],
+        "skillLabel": "Sentinel-Playbooks"
+      },
+      "SC200-D-093": {
+        "stem": "Ein Analyst hat vor 20 Minuten Microsoft Graph-Aktivitätsprotokolle aktiviert und sieht noch keine Zeilen zu den jüngsten Aufrufen einer verdächtigen App. Was ist der wahrscheinlichste Grund?",
+        "explanation": "In den meisten Regionen treffen Graph-Aktivitätsereignisse innerhalb von 30 Minuten ein. Manche brauchen bis zu 2 Stunden, sodass neue Aufrufe noch fehlen können. Erforderlich ist eine Lizenz für Entra ID P1 oder P2 und nicht Audit (Premium).",
+        "options": [
+          "Ereignisse können bis zu 2 Stunden brauchen",
+          "Die Tabelle erfordert Audit (Premium)",
+          "Graph-Protokolle erfassen nur Administratoren",
+          "Protokolle werden nur einen Tag gespeichert"
+        ],
+        "skillLabel": "Microsoft Graph-Aktivitätsprotokolle"
+      },
+      "SC200-D-094": {
+        "stem": "Eine Sicherheitsadministratorin möchte, dass Analysten den Hunting-Graphen und Blast radius im Defender-Portal nutzen. Was muss für den Mandanten eingerichtet sein?",
+        "explanation": "Microsoft Sentinel Graph bildet die Grundlage für Hunting-Graph und Blast radius. Er wird durch die Einbindung in den Sentinel Data Lake bereitgestellt. Fusion und Live Response sind davon unabhängige Funktionen.",
+        "options": [
+          "Aktiviertes Live Response für Server",
+          "Einbindung in den Sentinel Data Lake",
+          "Aktiviertes Fusion in Microsoft Sentinel",
+          "Eine Richtlinie für Defender for Cloud Apps"
+        ],
+        "skillLabel": "Hunting-Graphen"
+      },
+      "SC200-D-095": {
+        "stem": "In der Übersicht von SOC optimization steht die bedrohungsbasierte Abdeckung für ein Szenario auf Medium. Was bedeutet das?",
+        "explanation": "Die Abdeckung ist High bei über 75 % der von Microsoft empfohlenen Regeln, Medium bei 30 % bis 74 % und Low bei unter 30 %. Verglichen werden aktive Analyseregeln und keine Tabellennutzungswerte.",
+        "options": [
+          "Unter 30 % der empfohlenen Regeln sind aktiv",
+          "30 % bis 74 % der empfohlenen Regeln sind aktiv",
+          "Die Hälfte der Tabellen mit erfassten Daten bleibt ungenutzt",
+          "Über 75 % der empfohlenen Regeln sind aktiv"
+        ],
+        "skillLabel": "SOC-Optimierung"
+      },
+      "SC200-D-096": {
+        "stem": "Ein Analyst hat Hunting-Ergebnisse als Lesezeichen gespeichert und die Aktivität nun als schädlich bestätigt. Was sollte er als Nächstes in Microsoft Sentinel tun?",
+        "explanation": "Aus einem Lesezeichen lässt sich ein neuer Incident erstellen. Man kann es auch einem bestehenden hinzufügen, um die Belege in den Incident-Ablauf zu übernehmen. Beim Löschen der Abfrage ginge die Hunting-Logik für die spätere Nutzung verloren.",
+        "options": [
+          "Das Lesezeichen in ein Notebook exportieren",
+          "Aus dem Lesezeichen einen Incident erstellen",
+          "Das Lesezeichen einer Watchlist hinzufügen",
+          "Das Lesezeichen in eine Analyseregel überführen"
+        ],
+        "skillLabel": "Hunting-Abfragen"
+      },
+      "SC200-D-097": {
+        "stem": "Fabrikam muss aus Datenschutzgründen eine Spalte mit personenbezogenen Daten aus eingehenden Ereignissen entfernen, bevor sie gespeichert werden. Wo sollte das geschehen?",
+        "explanation": "Eine Transformation in der Datensammlungsregel läuft bei der Erfassung und kann Spalten vor der Speicherung entfernen oder maskieren. Spätere Abfragen entfernen keine bereits geschriebenen Daten.",
+        "options": [
+          "In einem KQL-Auftrag im Data Lake",
+          "In einer Transformation bei der Erfassung",
+          "In einer Datenexportregel",
+          "Mit RBAC auf Tabellenebene für die Spalte"
+        ],
+        "skillLabel": "Transformationen"
+      },
+      "SC200-D-098": {
+        "stem": "Eine geplante Regel in Microsoft Sentinel verwendet die folgende Abfrage.\n\n$$\\begin{array}{l}\\texttt{SigninLogs}\\\\\\texttt{| where ResultType == \"50126\"}\\\\\\texttt{| summarize Failures = count() by UserPrincipalName, IPAddress}\\\\\\texttt{| where Failures > 20}\\end{array}$$\n\nWofür steht jede zurückgegebene Zeile?",
+        "explanation": "summarize zählt fehlgeschlagene Anmeldungen pro Kombination aus Benutzer und IP-Adresse. Das abschließende where behält nur Paare mit mehr als 20 Fehlversuchen. Ein Benutzer mit 25 Fehlversuchen über mehrere Adressen erscheint nur, wenn eine Adresse über 20 erreicht.",
+        "options": [
+          "Ein Benutzer mit 20 Fehlversuchen von beliebigen IP-Adressen",
+          "Eine IP-Adresse, die 20 Benutzer verwenden",
+          "Ein Benutzer-IP-Paar mit über 20 Fehlversuchen",
+          "Eine einzelne fehlgeschlagene Anmeldung eines Benutzers"
+        ],
+        "skillLabel": "Erkennungsabfragen lesen"
+      },
+      "SC200-D-099": {
+        "stem": "Eine Analystin möchte wissen, was eine bisher unbekannte ausführbare Datei beim Start tut, einschließlich Netzwerkaufrufen und abgelegter Dateien. Sie will sie nicht auf einem Produktivgerät ausführen. Welche Aktion auf der Dateiseite hilft?",
+        "explanation": "Deep analysis führt die Datei in einer sicheren Cloudumgebung aus und berichtet über ihr Verhalten wie Netzwerkaktivität und abgelegte Dateien. Ein Download liefert nur eine Kopie, die noch in einer Testumgebung ausgeführt werden müsste.",
+        "options": [
+          "Einen Zulassungsindikator hinzufügen",
+          "Defender Experts fragen",
+          "Die Datei herunterladen",
+          "Deep analysis"
+        ],
+        "skillLabel": "Untersuchung von Belegen und Entitäten"
+      },
+      "SC200-D-100": {
+        "stem": "Ein interner Teams-Gruppenchat bei Contoso erhält eine Nachricht, die später als Schadsoftware erkannt wird. Zwei der fünf Empfänger sind vom Schutz durch ZAP für Teams ausgenommen. Was macht ZAP?",
+        "explanation": "In Teams-Chats teilen alle eine einzige Nachrichtenkopie. Daher blockiert ZAP sie für den ganzen Chat, sofern nicht alle Empfänger ausgenommen sind. Nur wenn alle ausgenommen sind, bleibt ZAP untätig.",
+        "options": [
+          "In den Junk-E-Mail-Ordner verschieben",
+          "Gar nichts unternehmen",
+          "Die Nachricht für alle Empfänger blockieren",
+          "Die Nachricht für drei Empfänger blockieren"
+        ],
+        "skillLabel": "Zero-hour Auto Purge"
+      },
+      "SC200-D-101": {
+        "stem": "Zwei Automatisierungsregeln passen zu einem neuen Incident. Eine dadurch vorgenommene Änderung löst eine dritte Regel mit Aktualisierungstrigger aus. Ordne die Ausführungen in der richtigen Reihenfolge.",
+        "explanation": "Zuerst laufen sämtliche Regeln für die Incident-Erstellung nach ihren Reihenfolgenummern. Erst danach laufen die Regeln mit Aktualisierungstrigger. Jeder Triggertyp hat seine eigene Warteschlange.",
+        "options": [
+          "Regel mit Erstellungstrigger und Reihenfolge 1",
+          "Regel mit Erstellungstrigger und Reihenfolge 2",
+          "Regel mit Aktualisierungstrigger und Reihenfolge 1"
+        ],
+        "skillLabel": "Sentinel-Automatisierungsregeln"
+      },
+      "SC200-D-102": {
+        "stem": "Ein Threat Hunter sucht die 10 Geräte mit den meisten Warnungen. Welcher Operator liefert diese Zeilen nach Anzahl sortiert?",
+        "explanation": "top liefert die ersten N nach der angegebenen Spalte sortierten Zeilen und damit hier die höchsten Anzahlen. take und limit liefern beliebige 10 Zeilen ohne Sortierung.",
+        "options": [
+          "$\\texttt{take 10}$",
+          "$\\texttt{limit 10}$",
+          "$\\texttt{top 10 by AlertCount}$",
+          "$\\texttt{sample 10}$"
+        ],
+        "skillLabel": "KQL-Operatoren"
+      },
+      "SC200-D-103": {
+        "stem": "Ein Incident in Defender XDR verbindet eine Phishingmail, eine schädliche Datei auf einem Endpunkt und laterale Bewegung zu einem Server. Welcher Teil der Incident-Seite zeigt die Warnungen der Reihe nach zusammen mit einem Graphen der Entitäten?",
+        "explanation": "Die Attack Story zeigt die Warnungen in Reihenfolge neben einem Incident-Graphen der beteiligten Benutzer, Geräte und weiteren Entitäten. Beweisliste und Assets zeigen Elemente ohne diese Abfolge. Das Aktivitätsprotokoll erfasst Änderungen am Incident.",
+        "options": [
+          "Die Beweisliste",
+          "Die Registerkarte Assets",
+          "Die Attack Story",
+          "Das Aktivitätsprotokoll"
+        ],
+        "skillLabel": "Mehrstufige Incidents"
+      },
+      "SC200-D-104": {
+        "stem": "Eine Analystin will jede Microsoft Graph-Anfrage in MicrosoftGraphActivityLogs der Anmeldung zuordnen, bei der ihr Token ausgestellt wurde. Welche Spalte sollte sie mit UniqueTokenIdentifier in den Anmeldetabellen verknüpfen?",
+        "explanation": "SignInActivityId in den Graph-Protokollen entspricht UniqueTokenIdentifier in den Anmeldeprotokolltabellen. RequestId und OperationId bezeichnen die Anfrage oder den Batch und nicht die Anmeldung.",
+        "options": [
+          "SignInActivityId",
+          "ClientRequestId",
+          "OperationId",
+          "RequestId"
+        ],
+        "skillLabel": "Microsoft Graph-Aktivitätsprotokolle"
+      },
+      "SC200-D-105": {
+        "stem": "Ordne jedem Bedarf die passende Speicheroption in Microsoft Sentinel zu.",
+        "explanation": "Die Analytics-Ebene unterstützt Warnungen, Hunting und Arbeitsmappen. Die Data-Lake-Ebene bietet kostengünstigen Kaltspeicher mit Zugriff über Aufträge. Daten aus Defender XDR liegen 30 Tage auf der XDR-Standardebene.",
+        "rows": [
+          "Echtzeitanalyseregeln und Hunting",
+          "Kostengünstige Aufbewahrung für Compliance",
+          "Standardmäßiges Advanced Hunting für 30 Tage"
+        ],
+        "columns": [
+          "Analytics-Ebene",
+          "XDR-Standardebene",
+          "Data-Lake-Ebene"
+        ],
+        "skillLabel": "Datenaufbewahrung"
+      },
+      "SC200-D-106": {
+        "stem": "Ein Analyst erstellt einen Security-Copilot-Agent, der eine verdächtige URL anhand der Sicherheitsdaten der eigenen Organisation beurteilen soll. Welche Funktion von Sentinel MCP passt?",
+        "explanation": "Die Entity-Analyzer-Tools in der Sammlung Data Exploration rufen Lake-Daten ab und werten sie zur Beurteilung von Entitäten wie URLs und Benutzern aus. Die Tools zur Agenterstellung unterstützen den Aufbau von Agents, analysieren aber selbst keine Entitäten.",
+        "options": [
+          "Ein TAXII-Feed",
+          "Der Entity Analyzer",
+          "Die Gerätezeitachse",
+          "Die Tools zur Agenterstellung"
+        ],
+        "skillLabel": "Sentinel-MCP-Server"
+      },
+      "SC200-D-107": {
+        "stem": "Ein Techniker möchte Diagnoseprotokolle aus einem Azure Key Vault an Microsoft Sentinel senden. Was sollte er am Key Vault konfigurieren?",
+        "explanation": "Eine Diagnoseeinstellung an der Ressource sendet Azure-Ressourcenprotokolle an den Log Analytics-Arbeitsbereich. Azure Policy kann solche Einstellungen in großem Umfang anwenden. Agents sind nur für Computer vorgesehen.",
+        "options": [
+          "Den Connector Azure Activity",
+          "Den Azure Monitor Agent auf dem Tresor selbst",
+          "Einen Datensammlungsendpunkt",
+          "Eine Diagnoseeinstellung mit dem Arbeitsbereich als Ziel"
+        ],
+        "skillLabel": "Azure-Aktivitätsprotokolle"
+      },
+      "SC200-D-108": {
+        "stem": "Bringe die Schritte zum Erstellen einer benutzerdefinierten Erkennungsregel in Microsoft Defender XDR in die richtige Reihenfolge.",
+        "explanation": "Der Regelassistent führt von der Abfrage zu den Warnungsdetails, dann zur Anreicherung mit dynamischen Titeln und Entitätszuordnung, zu automatisierten Aktionen, zum Gerätegeltungsbereich und zuletzt zur Prüfung. Die Regel läuft sofort nach der Erstellung.",
+        "options": [
+          "Abfrage vorbereiten und ausführen",
+          "Warnungsdetails eingeben",
+          "Anreicherung und Entitäten hinzufügen",
+          "Reaktionsaktionen auswählen",
+          "Geltungsbereich für Geräte festlegen",
+          "Regel prüfen und aktivieren"
+        ],
+        "skillLabel": "Ablauf einer benutzerdefinierten Erkennung"
+      },
+      "SC200-D-109": {
+        "stem": "Die automatische Angriffsunterbrechung hat bei einem Ransomware-Incident ein geschäftskritisches Gerät eingedämmt. Der Analyst hat die Umsetzung der Abhilfemaßnahmen bestätigt. Was sollte er als Nächstes tun?",
+        "explanation": "Bei der Angriffsunterbrechung behält das SOC die Kontrolle darüber, wann Ressourcen wieder online gehen. Nach bestätigter Behebung gibt der Analyst das Gerät frei. Das Abschalten der Angriffsunterbrechung würde den Schutz für künftige Incidents aufheben.",
+        "options": [
+          "Das Gerät ausbinden und wieder einbinden",
+          "Es von der Angriffsunterbrechung ausschließen",
+          "Die App-Ausführung darauf einschränken",
+          "Das Gerät freigeben"
+        ],
+        "skillLabel": "Automatische Angriffsunterbrechung"
+      },
+      "SC200-D-110": {
+        "stem": "Ordne jeder Aufgabe in einer Microsoft Sentinel-Bereitstellung die dafür vorgesehene Rolle zu.",
+        "explanation": "Playbook Operator führt Playbooks aus, Logic App Contributor bearbeitet Consumption-Logik-Apps und Automation Contributor ist die Rolle des Sentinel-Dienstkontos für Automatisierungsregeln. Responder verwaltet Incidents.",
+        "rows": [
+          "Ein Playbook manuell ausführen",
+          "Ein Consumption-Playbook erstellen und bearbeiten",
+          "Automatisierungsregeln Playbooks ausführen lassen",
+          "Incidents verwalten und Daten anzeigen"
+        ],
+        "columns": [
+          "Sentinel Automation Contributor",
+          "Sentinel Responder",
+          "Logic App Contributor",
+          "Sentinel Playbook Operator"
+        ],
+        "skillLabel": "Sentinel-Playbooks"
+      },
+      "SC200-D-111": {
+        "stem": "Eine Threat Hunterin führt die folgende Abfrage aus.\n\n$$\\begin{array}{l}\\texttt{DeviceNetworkInfo}\\\\\\texttt{| mv-expand IP = parse\\_json(IPAddresses)}\\\\\\texttt{| extend Address = tostring(IP.IPAddress)}\\\\\\texttt{| project DeviceName, Address}\\end{array}$$\n\nWarum ist mv-expand erforderlich?",
+        "explanation": "IPAddresses enthält ein JSON-Array. mv-expand wandelt jedes Element in eine eigene Zeile um, sodass jede Adresse gelesen und projiziert werden kann. Zum Entfernen von Duplikaten bräuchte man distinct oder summarize.",
+        "options": [
+          "Es entfernt doppelte Adressen",
+          "Es verknüpft das Array mit einer anderen Tabelle",
+          "Es erstellt eine Zeile je Arrayelement",
+          "Es wandelt das Array in Text um"
+        ],
+        "skillLabel": "KQL lesen"
+      },
+      "SC200-D-112": {
+        "stem": "Defender for Cloud Apps meldet „Unusual file download (by user)“. Der Analyst stellt fest, dass der OneDrive-Client des Benutzers mit einer genehmigten externen Sicherung synchronisiert wurde. Wie sollte die Warnung behandelt werden?",
+        "explanation": "Eine Synchronisierung mit genehmigter Sicherungssoftware ist bei dieser Erkennung ein Fehlalarm. Daher wird die Warnung verworfen. Sperren oder Markieren des Benutzers als kompromittiert ist die Reaktion auf einen echten Treffer.",
+        "options": [
+          "Den Benutzer als kompromittiert markieren",
+          "Die Warnung als Fehlalarm verwerfen",
+          "Alle verwendeten OAuth-Apps widerrufen",
+          "Den Benutzer sperren"
+        ],
+        "skillLabel": "Defender for Cloud Apps"
+      }
+    },
+    "stimuli": {}
+  },
+  "copy": {
+    "name": "Microsoft SC-200-Übungstest",
+    "shortName": "SC-200",
+    "fullName": "Microsoft-Prüfung SC-200 für Security Operations Analyst",
+    "tagline": "50 Fragen in 100 Minuten zu Defender XDR, Microsoft Sentinel und Bedrohungssuche mit KQL, gewichtet nach den geprüften Kompetenzen der SC-200.",
+    "domainLabels": {
+      "sc200Automation": "Automatisierung in Defender XDR und Sentinel",
+      "sc200Platform": "Sentinel-Rollen, Aufbewahrung und Arbeitsmappen",
+      "sc200Ingest": "Datenerfassung in Sentinel",
+      "sc200Detect": "Benutzerdefinierte Erkennungen und Analyseregeln",
+      "sc200XdrRespond": "Reaktion in Defender XDR",
+      "sc200Endpoint": "Reaktion in Defender for Endpoint",
+      "sc200M365": "Untersuchung von Microsoft 365-Aktivitäten",
+      "sc200HuntXdr": "Bedrohungssuche mit KQL in Defender XDR",
+      "sc200HuntSentinel": "Bedrohungssuche auf der Sentinel-Plattform"
+    },
+    "goalNotes": {
+      "70": "Unter dem empfohlenen Zielbereich",
+      "75": "Nahe der geschätzten Bestehensgrenze",
+      "80": "Guter Sicherheitspuffer als Ziel",
+      "85": "Gute Grundlage für die Prüfungsanmeldung",
+      "90": "Spitzenbereich"
+    },
+    "testLength": "1 Std. 40 Min.",
+    "copy": {
+      "heroSubs": [
+        "Übe jeden Kompetenzbereich und absolviere dann einen vollständigen Test.",
+        "Beherrsche zuerst jede Übungseinheit.",
+        "Mach Übungstest 1, um deinen Punktestand zu sehen.",
+        "Erreiche dein Ziel in beiden Übungstests.",
+        "Ziel erreicht. Buche deine SC-200-Prüfung."
+      ],
+      "sourceLine": "Die Gewichtung folgt den geprüften Kompetenzen der SC-200 mit Stand vom 21. Oktober 2026. Praktische Laboraufgaben und Fallstudien werden nicht simuliert. Tigertest ist unabhängig von Microsoft.",
+      "scoreNote": "Dein Ergebnis ist der Anteil richtiger Antworten in Prozent. Microsoft verwendet eine Skala von 1 bis 1.000 Punkten. Zum Bestehen brauchst du 700 Punkte, die keinem festen Prozentsatz entsprechen. Strebe hier 80 Prozent an."
+    },
+    "compositeName": "Anteil richtiger Antworten in Prozent",
+    "sections": [
+      {
+        "name": "SC-200 Security Operations Analyst",
+        "shortName": "SC-200",
+        "directions": "Du hast 100 Minuten für 50 Fragen aus den drei Kompetenzbereichen der SC-200. Du kannst Fragen markieren und später zu ihnen zurückkehren. Die Fragen enthalten KQL-Abfragen, Protokolle und Einstellungen. Praktische Laboraufgaben sind nicht enthalten."
+      }
+    ],
+    "drills": [
+      {
+        "name": "Automatisierung",
+        "blurb": "Benachrichtigungen und Warnungsoptimierung, erweiterte Funktionen von Defender for Endpoint und ASR-Regeln, Automatisierungsstufen und Gerätegruppen, Angriffsunterbrechung, Automatisierungsregeln und Playbooks."
+      },
+      {
+        "name": "Sentinel-Plattform",
+        "blurb": "Sentinel-Rollen, Analytics-, Data-Lake- und XDR-Ebenen mit ihren Aufbewahrungsfristen, Arbeitsmappen und SOC-Optimierung."
+      },
+      {
+        "name": "Datenerfassung",
+        "blurb": "Auswahl von Connectors, Windows-Sicherheitsereignisse über AMA und WEF, Syslog und CEF über AMA, Azure-Aktivitäten, Bedrohungsindikatoren und benutzerdefinierte Tabellen."
+      },
+      {
+        "name": "Erkennungen",
+        "blurb": "Benutzerdefinierte Erkennungsregeln aus Advanced Hunting, Sentinel-Analyseregeln, MITRE-ATT&CK-Abdeckung und Anomalien."
+      },
+      {
+        "name": "Reaktion in Defender XDR",
+        "blurb": "Defender for Office 365, Defender for Identity, Defender for Cloud Apps und Defender for Cloud, Risiken in Entra ID, Purview-Warnungen, Security Copilot und Incident-Verwaltung."
+      },
+      {
+        "name": "Reaktion auf Endpunkten",
+        "blurb": "Gerätezeitachsen, Isolation und Eindämmung, Untersuchungspakete, Live Response sowie Untersuchung von Dateien und Entitäten."
+      },
+      {
+        "name": "Microsoft 365-Aktivitäten",
+        "blurb": "Purview Audit, Content Search in eDiscovery und Microsoft Graph-Aktivitätsprotokolle."
+      },
+      {
+        "name": "Bedrohungssuche mit KQL in Defender",
+        "blurb": "Die richtige Tabelle auswählen, KQL-Abfragen lesen und korrigieren, Threat Analytics, Hunting-Graphen und Blast radius."
+      },
+      {
+        "name": "Bedrohungssuche in Sentinel",
+        "blurb": "Hunting-Abfragen und Lesezeichen, KQL-Aufträge und Zusammenfassungsregeln im Data Lake, Notebooks und der Sentinel-MCP-Server."
+      }
+    ],
+    "tests": [
+      {
+        "name": "Übungstest 1"
+      },
+      {
+        "name": "Übungstest 2"
+      }
+    ],
+    "benefits": [
+      "SC-200-Übungstest 2 mit exklusiv für diesen Test reservierten Fragen",
+      "Übungen zur Reaktion in Defender XDR",
+      "Übungen zur Reaktion auf Endpunkten",
+      "Übungen zu Microsoft 365-Aktivitäten",
+      "Übungen zur Bedrohungssuche mit KQL in Defender",
+      "Übungen zur Bedrohungssuche in Sentinel",
+      "Weitere Übungseinheiten und Tests aller anderen Tigertest-Prüfungen",
+      "Einmalige Zahlung ohne Abo"
+    ]
+  }
+}

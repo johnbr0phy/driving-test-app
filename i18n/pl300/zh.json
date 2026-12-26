@@ -1,0 +1,1602 @@
+{
+  "PL300-GET-001": {
+    "question": "Microsoft 建议在 Power BI 中默认使用导入模式。什么情况下建议改用 DirectQuery？",
+    "optionA": "数据变化太快，刷新跟不上",
+    "optionB": "需要视觉对象尽快响应",
+    "optionC": "数据源是共享驱动器中存放 CSV 文件的文件夹",
+    "optionD": "模型需要用计算表存储日期",
+    "explanation": "Microsoft 的 DirectQuery 指南建议优先使用导入模式。如果即使采用最高的计划刷新频率也跟不上数据变化，才改用 DirectQuery。导入模式下，视觉对象的响应通常更快。"
+  },
+  "PL300-GET-002": {
+    "question": "在 Power BI Desktop 中，已将某个表从 DirectQuery 模式切换为导入模式。尝试切换回去会怎样？",
+    "optionA": "下次刷新后恢复原模式",
+    "optionB": "无法切换回 DirectQuery 模式",
+    "optionC": "切换回 DirectQuery 模式，且不会丢失数据",
+    "optionD": "在重新发布前一直处于双重模式",
+    "explanation": "在 Power BI Desktop 中，一旦将表从 DirectQuery 模式改为导入或双重模式，就无法再将其设为 DirectQuery 模式。"
+  },
+  "PL300-GET-003": {
+    "question": "Power BI 中采用双重存储模式的表如何响应查询？",
+    "optionA": "始终通过 DirectQuery 查询数据源",
+    "optionB": "仅使用上次刷新时缓存的数据",
+    "optionC": "能用缓存就用缓存，否则查询数据源",
+    "optionD": "先查询数据源，再使用缓存副本",
+    "explanation": "双重模式的表会尽可能返回缓存数据，否则就通过 DirectQuery 查询数据源。因此，它能根据查询需要按导入模式或 DirectQuery 模式工作。"
+  },
+  "PL300-GET-004": {
+    "question": "一个模型同时包含导入模式和 DirectQuery 模式的事实表。日期等共享维度应使用哪种存储模式来减少受限关系？",
+    "optionA": "导入",
+    "optionB": "DirectQuery",
+    "optionC": "实时连接",
+    "optionD": "双重",
+    "explanation": "将日期、客户等共享维度表设为双重模式，可以减少导入表与 DirectQuery 表之间的受限关系。双重模式的表可以与这两类事实表联接。"
+  },
+  "PL300-GET-005": {
+    "question": "一个 DirectQuery 模型在共享容量上运行，使用默认行数限制。某个视觉对象发出的查询从源返回 1,200,000 行，会发生什么？",
+    "optionA": "查询失败并报错",
+    "optionB": "视觉对象显示前 1,000,000 行",
+    "optionC": "将这些行导入缓存",
+    "optionD": "视觉对象将该表切换为导入模式",
+    "explanation": "在此限制下，DirectQuery 查询或中间结果只要返回超过 1,000,000 行，查询就会失败。Power BI 不会截断或导入结果。"
+  },
+  "PL300-GET-006": {
+    "question": "在一个 DirectQuery 表中，有个 Power Query 步骤无法折叠到本机查询中。会发生什么？",
+    "optionA": "查询数据源后在本地执行该步骤",
+    "optionB": "Power Query 返回错误",
+    "optionC": "表切换为导入模式",
+    "optionD": "每次刷新都跳过该步骤",
+    "explanation": "在 DirectQuery 模式下，Power Query 的所有步骤都必须折叠为一个本机查询，无法折叠的步骤会导致错误。在本地执行步骤是导入模式的做法。"
+  },
+  "PL300-GET-007": {
+    "question": "某个 Power BI 模型中的所有表都使用 DirectQuery。要按年、季度和月进行分析，该模型需要什么？",
+    "optionA": "在选项中启用自动日期/时间",
+    "optionB": "将日期列改为文本类型",
+    "optionC": "在模型中显式添加日期表",
+    "optionD": "仅在 Power Query 中构建层次结构",
+    "explanation": "DirectQuery 模型不会自动生成日期层次结构，因此需要显式添加日期表。自动日期/时间功能不适用于 DirectQuery 表。"
+  },
+  "PL300-GET-008": {
+    "question": "在复合模型中，为 DirectQuery 表添加计算列时，该列可以引用哪些列？",
+    "optionA": "模型中任意表的列",
+    "optionB": "仅限相关导入表中的列",
+    "optionC": "通过 RELATED 访问的列",
+    "optionD": "仅限同一个表中的列",
+    "explanation": "DirectQuery 表上的计算列只能引用同表中的列，不能访问相关表中的列。"
+  },
+  "PL300-GET-009": {
+    "question": "在 Power BI 中，计算表始终使用哪种存储模式？",
+    "optionA": "导入",
+    "optionB": "DirectQuery",
+    "optionC": "双重",
+    "optionD": "与其源表相同的模式",
+    "explanation": "无论用于创建计算表的源表采用哪种存储模式，计算表始终使用导入模式。"
+  },
+  "PL300-GET-010": {
+    "question": "一个计算表基于 DirectQuery 模式的 Sales 表创建。它显示的是 Sales 表中哪个时间点的值？",
+    "optionA": "每次查询时的实时值",
+    "optionB": "上次刷新时的值",
+    "optionC": "打开报表时缓存的值",
+    "optionD": "数据源上次发生变化时的值",
+    "explanation": "计算表始终使用导入模式，因此即使基于 DirectQuery 表创建，它显示的也是上次刷新时的值，而不是实时值。"
+  },
+  "PL300-GET-011": {
+    "question": "复合模型向两个不同的数据源发送查询。为什么其中一个数据源的管理员可能看到平时无权读取的数据？",
+    "optionA": "网关日志会共享每位用户的结果",
+    "optionB": "复合模型会忽略各数据源的权限",
+    "optionC": "查询中可能包含来自另一数据源的值",
+    "optionD": "导入表会复制到每个数据源",
+    "explanation": "在复合模型中，发往一个数据源的查询可能包含从另一数据源获取的值。因此，接收查询的数据源管理员可能看到自己无权读取的数据。"
+  },
+  "PL300-GET-012": {
+    "question": "默认情况下，Power Query 在分析列时会读取多少行？",
+    "optionA": "前 200 行",
+    "optionB": "前 10,000 行",
+    "optionC": "整个数据集",
+    "optionD": "前 1,000 行",
+    "explanation": "默认情况下，列分析使用前 1,000 行。可以通过左下角的状态消息改为分析整个数据集。"
+  },
+  "PL300-GET-013": {
+    "question": "在 Power Query 中，“列质量”显示没有错误，但一个大表中靠后的行确实有错误。应如何调整？",
+    "optionA": "对整个数据集进行分析",
+    "optionB": "在“视图”中启用“列配置文件”",
+    "optionC": "从“主页”刷新预览",
+    "optionD": "删除“更改的类型”步骤",
+    "explanation": "默认情况下，列分析只查看前 1,000 行，会漏掉后面的错误。可以通过左下角的状态消息改为分析整个数据集。"
+  },
+  "PL300-GET-014": {
+    "question": "某列的值为 A、A、B 和 C。Power Query 的“列分布”会显示什么？",
+    "optionA": "4 个不同值，2 个仅出现一次的值",
+    "optionB": "3 个不同值，2 个仅出现一次的值",
+    "optionC": "2 个不同值，3 个仅出现一次的值",
+    "optionD": "3 个不同值，1 个仅出现一次的值",
+    "explanation": "不同值计数统计有多少种取值，A、B、C 共 3 种。唯一值计数统计仅出现一次的值，B 和 C 共 2 个。"
+  },
+  "PL300-GET-015": {
+    "question": "在 Power Query 中，步骤级错误会造成什么结果？",
+    "optionA": "每个受影响的单元格都显示 Error",
+    "optionB": "加载没有错误的行",
+    "optionC": "阻止查询加载",
+    "optionD": "用 null 替换错误值",
+    "explanation": "步骤级错误会阻止查询加载。单元格级错误则允许查询加载，并在出错的单元格中显示 Error。"
+  },
+  "PL300-GET-016": {
+    "question": "更改类型后，Power Query 中有几个单元格显示 Error，但该步骤本身执行正常。查询会怎样？",
+    "optionA": "停止加载",
+    "optionB": "跳过第一个错误之后的所有行",
+    "optionC": "回退到上一步",
+    "optionD": "仍可加载",
+    "explanation": "这是单元格级错误，查询仍可加载，出错的单元格会显示 Error。步骤级错误才会阻止加载。"
+  },
+  "PL300-GET-017": {
+    "question": "某个查询合并的数据源具有互不兼容的隐私级别。Power Query 会显示哪种错误？",
+    "optionA": "Formula.Firewall",
+    "optionB": "DataSource.Error",
+    "optionC": "Expression.Error",
+    "optionD": "DataFormat.Error",
+    "explanation": "当查询合并的数据源具有互不兼容的隐私级别时，就会出现 Formula.Firewall 错误。"
+  },
+  "PL300-GET-018": {
+    "question": "按照 Power Query 的隐私级别规则，哪两个数据源可以共用一个防火墙分区？",
+    "optionA": "两个专用数据源",
+    "optionB": "两个组织数据源",
+    "optionC": "一个公共数据源和一个组织数据源",
+    "optionD": "一个组织数据源和一个专用数据源",
+    "explanation": "只有两个公共数据源或两个组织数据源可以共用一个防火墙分区。两个专用数据源不能共用。"
+  },
+  "PL300-GET-019": {
+    "question": "一个 CSV 文件和一个 SQL 表的隐私级别均为“专用”。优化合并时，哪种设置允许 Power Query 将 CSV 中的行发送到 SQL？",
+    "optionA": "禁用折叠，忽略隐私级别",
+    "optionB": "启用折叠，强制执行隐私级别",
+    "optionC": "启用折叠，忽略隐私级别",
+    "optionD": "禁用折叠，强制执行隐私级别",
+    "explanation": "忽略隐私级别会关闭数据隐私防火墙。此时，查询折叠可以将 CSV 中的值嵌入执行联接的 SQL 语句。"
+  },
+  "PL300-GET-020": {
+    "question": "Power Query 中的某个查询合并了两个数据源，并已设置为忽略隐私级别。接下来可能发生什么？",
+    "optionA": "所有步骤都停止折叠到各自的数据源",
+    "optionB": "两个数据源的凭据都被清除",
+    "optionC": "服务中的模型刷新被阻止",
+    "optionD": "折叠可能将一个数据源的数据发送到另一个数据源",
+    "explanation": "关闭数据隐私防火墙后，查询折叠可能在未经检查的情况下将一个数据源的数据传到另一个数据源。"
+  },
+  "PL300-GET-021": {
+    "question": "下列哪项不是 Power Query 参数的“建议值”选项？",
+    "optionA": "值范围",
+    "optionB": "任意值",
+    "optionC": "值列表",
+    "optionD": "查询",
+    "explanation": "建议值可以设为“任意值”“值列表”或输出列表的“查询”。没有设置范围的选项。"
+  },
+  "PL300-GET-022": {
+    "question": "Power Query 参数通过“查询”提供建议的产品名称。该查询必须返回什么？",
+    "optionA": "只有一列的表",
+    "optionB": "名称列表",
+    "optionC": "由名称字段组成的记录",
+    "optionD": "以逗号分隔的文本值",
+    "explanation": "选择“查询”时，返回结果必须是列表。只有一列的表仍然是表。"
+  },
+  "PL300-GET-023": {
+    "question": "对使用两个参数的 Power Query 查询选择“创建函数”。这两个参数会变成什么？",
+    "optionA": "函数体内的变量",
+    "optionB": "函数内的固定值",
+    "optionC": "调用新函数时传入的值",
+    "optionD": "函数输出的筛选器",
+    "explanation": "对带参数的查询选择“创建函数”后，调用新函数时就能为这些查询参数传入相应的值。"
+  },
+  "PL300-GET-024": {
+    "question": "在 Power Query 中，哪项设置允许你在筛选行时选择参数作为筛选值？",
+    "optionA": "“管理参数”中的“必需”",
+    "optionB": "对参数启用加载",
+    "optionC": "将“管理参数”中的类型设为“任意”",
+    "optionD": "“视图”选项卡中的“始终允许”",
+    "explanation": "在“视图”选项卡的“参数”组中选择“始终允许”后，就可以选择参数作为筛选值。"
+  },
+  "PL300-TRN-001": {
+    "question": "Power Query 的“固定小数”类型存储几位小数？",
+    "optionA": "4 位",
+    "optionB": "2 位",
+    "optionC": "6 位",
+    "optionD": "15 位",
+    "explanation": "固定小数精确存储小数点后 4 位。“小数”是浮点类型，精度为 15 位有效数字。"
+  },
+  "PL300-TRN-002": {
+    "question": "为什么 Power Query 中类型为“小数”的列可能出现微小的精度差异？",
+    "optionA": "小数点后固定为 4 位",
+    "optionB": "使用精度为 15 位有效数字的浮点数",
+    "optionC": "以文本字符串存储值",
+    "optionD": "四舍五入到最接近的整数",
+    "explanation": "“小数”是精度为 15 位有效数字的浮点类型，因此某些小数会出现微小的精度差异。“固定小数”是精确类型。"
+  },
+  "PL300-TRN-003": {
+    "question": "对于 CSV、Excel 和文本文件，Power Query 读取多少行来检测列类型和标题？",
+    "optionA": "前 1,000 行",
+    "optionB": "前 100 行",
+    "optionC": "前 200 行",
+    "optionD": "文件中的所有行",
+    "explanation": "对于 CSV、Excel 和文本文件，Power Query 根据前 200 行检测列类型和标题。1,000 行是列分析默认使用的行数。"
+  },
+  "PL300-TRN-004": {
+    "question": "连接 CSV 文件时会自动检测类型。它会依次添加哪些步骤？",
+    "optionA": "先更改类型，再提升标题",
+    "optionB": "先获取源，再检测类型",
+    "optionC": "先提升标题，再删除列",
+    "optionD": "先提升标题，再更改类型",
+    "explanation": "自动类型检测会先添加提升标题的步骤，再添加更改类型的步骤。"
+  },
+  "PL300-TRN-005": {
+    "question": "将 Power Query 中“日期/时间/时区”类型的列加载到 Power BI 模型时，它会变成哪种类型？",
+    "optionA": "日期/时间",
+    "optionB": "日期",
+    "optionC": "文本",
+    "optionD": "日期/时间/时区",
+    "explanation": "将“日期/时间/时区”类型的列加载到模型时，该列会转换为“日期/时间”类型。"
+  },
+  "PL300-TRN-006": {
+    "question": "将 Power Query 中“持续时间”类型的列加载到 Power BI 模型时，它会变成哪种类型？",
+    "optionA": "文本",
+    "optionB": "小数",
+    "optionC": "整数",
+    "optionD": "时间",
+    "explanation": "将“持续时间”类型的列加载到模型时，该列会转换为“小数”类型。"
+  },
+  "PL300-TRN-007": {
+    "question": "文本日期按日/月/年书写，但 Windows 默认先读月份。Power Query 中哪个选项可正确转换这些日期？",
+    "optionA": "将类型更改为日期/时间",
+    "optionB": "检测数据类型",
+    "optionC": "使用区域设置更改类型",
+    "optionD": "替换值",
+    "explanation": "使用区域设置更改类型时，可以选择书写文本时使用的区域设置。这样，即使本机默认先读月份，也能正确解析日/月/年格式的日期。"
+  },
+  "PL300-TRN-008": {
+    "question": "Power Query 中没有明确指定数据类型的列属于哪种类型？",
+    "optionA": "文本",
+    "optionB": "二进制",
+    "optionC": "记录",
+    "optionD": "任意",
+    "explanation": "未明确指定数据类型的列属于“任意”类型。Microsoft 建议在查询输出中避免使用“任意”类型。"
+  },
+  "PL300-TRN-009": {
+    "question": "在 Power Query 中对某个查询选择“引用”。新查询与原查询有什么关系？",
+    "optionA": "以原查询的结果为起点",
+    "optionB": "复制原查询的所有步骤",
+    "optionC": "独立于原查询运行",
+    "optionD": "在模型中替换原查询",
+    "explanation": "“引用”会创建一个以原查询结果为起点的查询，因此原查询后续的更改也会传递到新查询。“复制”才会复制所有步骤。"
+  },
+  "PL300-TRN-010": {
+    "question": "为什么 Power Query 对 Excel 工作簿的查询无法折叠？",
+    "optionA": "Excel 工作表没有主键",
+    "optionB": "Excel 文件没有查询引擎",
+    "optionC": "Excel 需要网关才能折叠",
+    "optionD": "工作簿超过 200 行",
+    "explanation": "CSV 和 Excel 文件没有查询引擎，因此针对这些文件的查询无法折叠。"
+  },
+  "PL300-TRN-011": {
+    "question": "对于 SQL Server 数据源，Power Query 中哪个步骤无法折叠？",
+    "optionA": "保留前几行",
+    "optionB": "降序排序",
+    "optionC": "保留后几行",
+    "optionD": "筛选行",
+    "explanation": "保留后几行无法折叠为 SQL。降序排序和保留前几行都可以折叠。"
+  },
+  "PL300-TRN-012": {
+    "question": "要从 SQL Server 的 Orders 表中取出 OrderDate 最晚的 10 个订单，且 Power Query 步骤必须能折叠。应如何操作？",
+    "optionA": "保留后几行，行数设为 10",
+    "optionB": "按 OrderDate 升序排序，再保留后几行",
+    "optionC": "添加索引列，再按该列筛选",
+    "optionD": "按 OrderDate 降序排序，再保留前几行",
+    "explanation": "保留后几行无法折叠为 SQL，而先降序排序再保留前几行可以折叠。"
+  },
+  "PL300-TRN-013": {
+    "question": "一个 Power Query 查询既包含可折叠的步骤，也包含无法折叠的步骤。无法折叠的步骤应放在哪里？",
+    "optionA": "可折叠步骤之后",
+    "optionB": "可折叠步骤之前",
+    "optionC": "单独的引用查询中",
+    "optionD": "查询的最开头",
+    "explanation": "应先执行可折叠的步骤，再执行无法折叠的步骤，让数据源先完成可以折叠的工作。"
+  },
+  "PL300-TRN-014": {
+    "question": "在查询 SQL Server 时，某一步的“查看本机查询”选项变为灰色。这说明什么？",
+    "optionA": "SQL Server 无法折叠任何步骤",
+    "optionB": "该步骤中断了查询折叠",
+    "optionC": "该步骤返回错误",
+    "optionD": "本机查询仍在运行",
+    "explanation": "SQL Server 支持查询折叠，因此某一步的“查看本机查询”变为灰色，表明该步骤中断了折叠。"
+  },
+  "PL300-TRN-015": {
+    "question": "按照 Power Query 最佳做法，应何时筛选行，何时排序？",
+    "optionA": "尽早排序，最后筛选",
+    "optionB": "一开始就筛选和排序",
+    "optionC": "尽早筛选，最后排序",
+    "optionD": "最后再筛选和排序",
+    "explanation": "Power Query 最佳做法是尽早筛选行，将排序等开销较大的操作留到最后。"
+  },
+  "PL300-TRN-016": {
+    "question": "对 Power Query 中的某个步骤使用“提取以前的步骤”有什么作用？",
+    "optionA": "删除该步骤之前的步骤",
+    "optionB": "将该步骤转换为函数",
+    "optionC": "将该步骤移到最前面",
+    "optionD": "将查询拆分为两个查询",
+    "explanation": "“提取以前的步骤”会将查询拆分为两个查询，原查询随后会引用新查询。"
+  },
+  "PL300-TRN-017": {
+    "question": "Customers 是左表，Orders 是右表。Power Query 中哪种联接只返回没有订单的客户？",
+    "optionA": "左反联接",
+    "optionB": "左外部联接",
+    "optionC": "右反联接",
+    "optionD": "内部联接",
+    "explanation": "左反联接只保留左表中在右表找不到匹配项的行。"
+  },
+  "PL300-TRN-018": {
+    "question": "在 Power Query 中合并两个表时，必须保留两个表中的所有行。应使用哪种联接？",
+    "optionA": "左外部联接",
+    "optionB": "完全外部联接",
+    "optionC": "内部联接",
+    "optionD": "右外部联接",
+    "explanation": "完全外部联接保留两个表中的所有行。内部联接只保留匹配的行。"
+  },
+  "PL300-TRN-019": {
+    "question": "使用 Power Query 合并 Orders 和 Products 时，只需返回两个表中相互匹配的行。应使用哪种联接？",
+    "optionA": "左外部联接",
+    "optionB": "右反联接",
+    "optionC": "内部联接",
+    "optionD": "完全外部联接",
+    "explanation": "内部联接只保留匹配的行。完全外部联接则保留两个表中的所有行。"
+  },
+  "PL300-TRN-020": {
+    "question": "Power BI Desktop 的“合并”对话框默认使用哪种联接？",
+    "optionA": "内部联接",
+    "optionB": "完全外部联接",
+    "optionC": "左反联接",
+    "optionD": "左外部联接",
+    "explanation": "Power BI Desktop 的“合并”对话框默认使用左外部联接。"
+  },
+  "PL300-TRN-021": {
+    "question": "在 Power Query 中执行合并后，新列的每一行都显示 Table。接下来如何获取右表的字段？",
+    "optionA": "展开新列并选择所需列",
+    "optionB": "将新列的类型改为文本",
+    "optionC": "删除新列并重新合并",
+    "optionD": "按键列对新列进行透视",
+    "explanation": "合并会添加一个以右表命名的列，列中的值都是表。展开该列即可获取右表中的列。"
+  },
+  "PL300-TRN-022": {
+    "question": "在 Power Query 中执行合并时，配对的两列名称不同。为了得到正确结果，它们的哪项属性应当一致？",
+    "optionA": "列名",
+    "optionB": "数据类型",
+    "optionC": "列的位置",
+    "optionD": "排序顺序",
+    "explanation": "合并时配对的列需要具有相同的数据类型，否则结果可能有误。列名可以不同。"
+  },
+  "PL300-TRN-023": {
+    "question": "Power Query 执行追加操作时，如何对齐所合并的表中的列？",
+    "optionA": "按列的位置",
+    "optionB": "按数据类型",
+    "optionC": "按列标题名称",
+    "optionD": "按第一列的键",
+    "explanation": "追加操作根据列标题名称匹配列，不依据列的位置。"
+  },
+  "PL300-TRN-024": {
+    "question": "表 A 有 Region 列，表 B 没有。将 B 追加到 A 后，来自 B 的行在 Region 列中是什么值？",
+    "optionA": "Error",
+    "optionB": "空文本",
+    "optionC": "A 中最后一个 Region 值",
+    "optionD": "null",
+    "explanation": "如果要追加的表中有一个缺少某列，来自缺少该列的表的行在该列中会得到 null。"
+  },
+  "PL300-TRN-025": {
+    "question": "在 Power Query 中，“逆透视列”会将所选列转换为什么？",
+    "optionA": "属性列和值列",
+    "optionB": "名称列和值列",
+    "optionC": "键列和数据列",
+    "optionD": "Column1 和 Column2",
+    "explanation": "“逆透视列”会将所选列转换为两个列，分别命名为“属性”和“值”。"
+  },
+  "PL300-TRN-026": {
+    "question": "数据源每个月新增一个月份列。Power Query 中哪条命令可以在每次刷新时继续对新增列执行逆透视？",
+    "optionA": "仅逆透视所选列",
+    "optionB": "逆透视其他列",
+    "optionC": "透视列",
+    "optionD": "转置",
+    "explanation": "“逆透视其他列”也会对数据源中后来出现的新列执行逆透视。“仅逆透视所选列”不会处理这些新列。"
+  },
+  "PL300-TRN-027": {
+    "question": "在基本模式下，Power Query 的“透视列”命令会尝试对值列执行什么操作？",
+    "optionA": "统计行数",
+    "optionB": "保留第一个值",
+    "optionC": "求和",
+    "optionD": "不进行聚合",
+    "explanation": "“透视列”会将所选列中的每个不同值转换为新的列标题，并在基本模式下尝试对值列求和。"
+  },
+  "PL300-TRN-028": {
+    "question": "透视某列时选择了“不聚合”，部分行与列的组合对应两个值。这些单元格会显示什么？",
+    "optionA": "第一个值",
+    "optionB": "各值之和",
+    "optionC": "null",
+    "optionD": "Error",
+    "explanation": "透视时选择“不聚合”后，凡是行与列的组合对应多个值，相应的单元格都会返回错误。"
+  },
+  "PL300-TRN-029": {
+    "question": "在 Power Query 中对表执行“转置”后，原列标题会怎样？",
+    "optionA": "被 Column1、Column2 等替换",
+    "optionB": "变为第一行数据",
+    "optionC": "变为第一列",
+    "optionD": "继续作为列标题",
+    "explanation": "转置会丢弃原列标题，并将新列依次命名为 Column1、Column2 等，数据类型为“任意”。"
+  },
+  "PL300-TRN-030": {
+    "question": "在 Power Query 的 Product 查询中添加了一个索引列作为代理键。如何将这个键传递到事实表？",
+    "optionA": "将其追加到事实表查询",
+    "optionB": "将其合并到事实表查询",
+    "optionC": "将其逆透视到事实表查询",
+    "optionD": "将其标记为模型的日期键",
+    "explanation": "要为维度添加代理键，先在 Power Query 中添加索引列，再将它合并到事实表查询中，使事实表也包含这个键。"
+  },
+  "PL300-TRN-031": {
+    "question": "一个事实表包含订单状态、付款状态和配送状态，每种状态的取值都很少。星型架构指南建议怎么处理？",
+    "optionA": "每种状态各建一个维度表",
+    "optionB": "将它们逆透视到同一列",
+    "optionC": "将三种状态合并为一个杂项维度",
+    "optionD": "从模型中删除它们",
+    "explanation": "杂项维度将订单状态、配送状态等多种低基数属性组合在一个维度表内。"
+  },
+  "PL300-TRN-032": {
+    "question": "在星型架构中，没有其他相关属性的订单号应放在哪里？",
+    "optionA": "独立的订单维度表",
+    "optionB": "包含各类状态的杂项维度",
+    "optionC": "连接到 Customer 的桥接表",
+    "optionD": "留在事实表中",
+    "explanation": "订单号属于退化维度，留在事实表中，无需为它单独建立维度表。"
+  },
+  "PL300-MOD-001": {
+    "question": "Power BI 刷新时，在某个关系的“一”端列中加载了重复值。会发生什么？",
+    "optionA": "整个数据刷新失败",
+    "optionB": "静默删除重复值",
+    "optionC": "关系变为多对多",
+    "optionD": "仅该表刷新失败",
+    "explanation": "如果刷新时在关系的“一”端列中加载了重复值，失败的是整个数据刷新，而不只是该表的刷新。"
+  },
+  "PL300-MOD-002": {
+    "question": "在 Power BI 中，一对一关系可以使用哪种交叉筛选方向？",
+    "optionA": "单向",
+    "optionB": "双向",
+    "optionC": "单向或双向",
+    "optionD": "双向或无",
+    "explanation": "一对一关系的交叉筛选方向只能设为双向。"
+  },
+  "PL300-MOD-003": {
+    "question": "Sales 和 Date 之间有两个关系，分别基于 OrderDate 和 ShipDate。可以同时有几个处于活动状态？",
+    "optionA": "两个",
+    "optionB": "任意多个",
+    "optionC": "一个",
+    "optionD": "标记之前一个也没有",
+    "explanation": "两个表之间只能有一条活动的筛选路径。另一个关系保持非活动状态。"
+  },
+  "PL300-MOD-004": {
+    "question": "Date 通过 OrderDate 的活动关系筛选 Sales，另有一个与 ShipDate 的非活动关系。在 Date 切片器中选中 4 月后，COUNTROWS(Sales) 会统计哪些行？",
+    "optionA": "4 月发货的订单",
+    "optionB": "4 月下单且在 4 月发货的订单",
+    "optionC": "4 月下单或在 4 月发货的订单",
+    "optionD": "4 月下单的订单",
+    "explanation": "切片器通过活动关系筛选 OrderDate。这个度量值没有筛选 ShipDate，因此也会统计 4 月下单、之后才发货的订单。"
+  },
+  "PL300-MOD-005": {
+    "question": "同一张 Date 表通过 OrderDate 的活动关系和 ShipDate 的非活动关系连接 Sales。要按发货日期汇总销售额，需要什么？",
+    "optionA": "为 ShipDate 角色单独定义度量值",
+    "optionB": "与 Date 建立第二个活动关系",
+    "optionC": "在 Date 表中添加计算列",
+    "optionD": "对 OrderDate 启用双向筛选",
+    "explanation": "使用非活动关系时，每个非活动角色都需要自己的度量值。两个表之间只能有一个活动关系。"
+  },
+  "PL300-MOD-006": {
+    "question": "报表用户需要同时按下单日期和发货日期筛选同一个视觉对象。哪种模型设计能满足要求？",
+    "optionA": "一张 Date 表建立两个活动关系",
+    "optionB": "为每个角色分别建立日期表",
+    "optionC": "使用非活动的 ShipDate 关系和一个度量值",
+    "optionD": "对 Date 关系启用双向筛选",
+    "explanation": "为角色扮演维度的每个角色单独加载一张表，视觉对象就能同时按多个角色筛选。非活动关系无法在同一个视觉对象中实现这种筛选。"
+  },
+  "PL300-MOD-007": {
+    "question": "需要创建一张 ShipDate 表，复用 Date 维度来承担第二个角色。Power Query 中哪个步骤可以实现？",
+    "optionA": "将 Date 追加到自身",
+    "optionB": "将 Date 合并到 Sales",
+    "optionC": "引用 Date 查询",
+    "optionD": "对 Date 查询执行逆透视",
+    "explanation": "可以使用引用查询或计算表为每个角色分别创建一张表，这样每个角色都会作为单独的表加载。"
+  },
+  "PL300-MOD-008": {
+    "question": "在 Power BI 中，什么情况下关系属于受限关系？",
+    "optionA": "只使用单向交叉筛选",
+    "optionB": "在模型中处于非活动状态",
+    "optionC": "连接两个导入表",
+    "optionD": "属于多对多关系或跨越源组",
+    "explanation": "多对多关系以及复合模型中的跨源组关系都属于受限关系。"
+  },
+  "PL300-MOD-009": {
+    "question": "Power BI 中的受限关系具有哪种行为？",
+    "optionA": "不会为未匹配的键添加空白行",
+    "optionB": "会为未匹配的键添加空白行",
+    "optionC": "RELATED 可以读取“一”端的值",
+    "optionD": "只允许双向交叉筛选",
+    "explanation": "受限关系不会为未匹配的键添加空白行，RELATED 也无法跨受限关系获取“一”端的值。"
+  },
+  "PL300-MOD-010": {
+    "question": "Power BI 中的哪种关系可以使用“假定引用完整性”？",
+    "optionA": "来自同一数据源的两个导入表之间的关系",
+    "optionB": "同一源组中两个 DirectQuery 表之间的关系",
+    "optionC": "任意源组中导入表与 DirectQuery 表之间的关系",
+    "optionD": "同一数据库中双重模式表与导入表之间的关系",
+    "explanation": "只有同一源组中的 DirectQuery 表之间才能使用“假定引用完整性”，且“多”端的列不能包含 null。"
+  },
+  "PL300-MOD-011": {
+    "question": "已启用“假定引用完整性”，但某些事实行的键在维度表中不存在。总计会怎样？",
+    "optionA": "未匹配的行归入空白成员",
+    "optionB": "因键缺失而刷新失败",
+    "optionC": "未匹配的行被排除，导致总计偏低",
+    "optionD": "总计仍正确，但视觉对象运行变慢",
+    "explanation": "启用“假定引用完整性”后，本机查询会使用 INNER JOIN，因而会排除未匹配的行，导致结果偏低。"
+  },
+  "PL300-MOD-012": {
+    "question": "启用“假定引用完整性”后，Power BI 向数据源发送的本机查询会使用哪种联接？",
+    "optionA": "LEFT OUTER JOIN",
+    "optionB": "FULL OUTER JOIN",
+    "optionC": "CROSS JOIN",
+    "optionD": "INNER JOIN",
+    "explanation": "启用“假定引用完整性”会使本机查询改用 INNER JOIN 来替代外部联接。"
+  },
+  "PL300-MOD-013": {
+    "question": "在复合模型中，为来自两个不同数据源的表创建关系，其中一端的键值唯一。Power BI 会将基数设为什么？",
+    "optionA": "多对多",
+    "optionB": "一对多",
+    "optionC": "一对一",
+    "optionD": "多对一",
+    "explanation": "复合模型在创建跨源关系时，默认将其设为多对多，无论实际基数如何。"
+  },
+  "PL300-MOD-014": {
+    "question": "每名销售人员负责多个区域，每个区域也有多名销售人员。星型架构指南建议用什么作为桥接表？",
+    "optionA": "将两个名称拼接起来的计算列",
+    "optionB": "仅含两个键的无事实事实表",
+    "optionC": "直接建立多对多关系，不设桥接表",
+    "optionD": "包含销售人员和区域的杂项维度",
+    "explanation": "对于多对多关系，建议使用仅包含键的无事实事实表作为桥接表，例如只存储销售人员键和区域键。"
+  },
+  "PL300-MOD-015": {
+    "question": "为什么采用类型 2 缓慢变化维度的 Customer 表需要代理键？",
+    "optionA": "客户名称不唯一",
+    "optionB": "Power BI 只能通过整数键联接",
+    "optionC": "不同版本之间的业务键会重复",
+    "optionD": "旧行会丢失业务键",
+    "explanation": "类型 2 缓慢变化维度为每个版本保留一行，因此业务键会重复，需要代理键来区分不同版本。"
+  },
+  "PL300-MOD-016": {
+    "question": "在 Power BI 中将某个表标记为日期表时，哪一列符合条件？",
+    "optionA": "格式为 YYYY-MM-DD 的文本日期",
+    "optionB": "跳过周末的日期",
+    "optionC": "20241231 这样的整数日期键",
+    "optionD": "唯一、连续且无空白值的日期",
+    "explanation": "标记日期表时，需要一个“日期”或“日期/时间”列，其值必须唯一、非空白且连续。"
+  },
+  "PL300-MOD-017": {
+    "question": "日期表的某个“日期/时间”列中，大多数行的时间为午夜，少数行为早上 6 点。可以用该列标记日期表吗？",
+    "optionA": "不可以，每行的时间必须相同",
+    "optionB": "可以，只要日期连续即可",
+    "optionC": "可以，时间部分会被忽略",
+    "optionD": "不可以，不能使用日期/时间类型",
+    "explanation": "可以用“日期/时间”列标记日期表，但除了日期必须唯一、非空白且连续外，每行的时间也必须相同。"
+  },
+  "PL300-MOD-018": {
+    "question": "将某表标记为日期表后，基于该表日期列的自动日期/时间层次结构创建的视觉对象会怎样？",
+    "optionA": "切换到已标记的表",
+    "optionB": "不再正常工作",
+    "optionC": "继续照常工作",
+    "optionD": "从报表中删除",
+    "explanation": "将表标记为日期表会移除其内置的自动日期/时间表，因此基于该内置表创建的视觉对象将无法正常工作。"
+  },
+  "PL300-MOD-019": {
+    "question": "Sales 通过 20241231 这样的整数键与 Calendar 表关联，度量值使用 TOTALYTD 等经典时间智能函数。必须对 Calendar 做什么？",
+    "optionA": "将存储模式设为双重",
+    "optionB": "将键转换为文本",
+    "optionC": "将其标记为日期表",
+    "optionD": "为其关闭自动日期/时间功能",
+    "explanation": "度量值使用经典时间智能函数，或关系使用 20241231 这样的整数日期键时，都必须将日期表标记为日期表。"
+  },
+  "PL300-MOD-020": {
+    "question": "Calendar 表通过日期类型的列与 Sales 联接。什么情况下仍须将 Calendar 标记为日期表？",
+    "optionA": "在视觉对象中显示日期层次结构",
+    "optionB": "将 Calendar 创建为计算表",
+    "optionC": "添加相对日期切片器",
+    "optionD": "使用经典时间智能函数",
+    "explanation": "如果使用经典时间智能函数，或关系使用整数日期键，就必须标记日期表。"
+  },
+  "PL300-MOD-021": {
+    "question": "DAX 函数 CALENDARAUTO 会返回什么？",
+    "optionA": "涵盖非计算日期所在完整年度的所有日期",
+    "optionB": "仅限事实表中出现的日期",
+    "optionC": "从今天往前一年的日期",
+    "optionD": "指定起止日期之间的每一天",
+    "explanation": "CALENDARAUTO 会排除计算列和计算表，找出模型中的最早和最晚日期，然后返回覆盖这两个日期所在完整会计年度及其间各年度的所有日期。"
+  },
+  "PL300-MOD-022": {
+    "question": "DAX 计算列在何时计算？计算结果存放在哪里？",
+    "optionA": "查询时计算，不存储",
+    "optionB": "刷新时计算，存入模型",
+    "optionC": "刷新时计算，存入数据源",
+    "optionD": "查询时计算，缓存在视觉对象中",
+    "explanation": "计算列在数据刷新时计算并存入模型，因此会增加模型大小。度量值则在查询时计算。"
+  },
+  "PL300-MOD-023": {
+    "question": "需要在切片器中选择价格区间。该区间在模型中必须是什么？",
+    "optionA": "度量值",
+    "optionB": "视觉计算",
+    "optionC": "列",
+    "optionD": "列或度量值均可",
+    "explanation": "要在切片器中使用某个值、用它进行筛选或将它放在行或列上，它必须来自列。度量值只能用作视觉对象的值或视觉对象级筛选器。"
+  },
+  "PL300-MOD-024": {
+    "question": "报表用户将通过“在 Excel 中分析”的数据透视表查询模型。模型必须提供什么来用作值？",
+    "optionA": "计算列",
+    "optionB": "隐式度量值",
+    "optionC": "视觉计算",
+    "optionD": "显式度量值",
+    "explanation": "通过 MDX 查询模型时，需要显式度量值。“在 Excel 中分析”的数据透视表就使用 MDX。"
+  },
+  "PL300-MOD-025": {
+    "question": "在性能分析器中，某个视觉对象的“其他”耗时很长。这段时间包括什么？",
+    "optionA": "准备查询或等待其他视觉对象",
+    "optionB": "在引擎中运行该视觉对象的 DAX 查询",
+    "optionC": "在屏幕上绘制该视觉对象",
+    "optionD": "等待 DirectQuery 数据源返回 SQL 结果",
+    "explanation": "“其他”耗时包括视觉对象准备查询或等待其他视觉对象完成所用的时间。"
+  },
+  "PL300-MOD-026": {
+    "question": "多个视觉对象同时加载，其中一个要等其余对象完成。性能分析器中的哪项耗时会增加？",
+    "optionA": "DAX 查询",
+    "optionB": "其他",
+    "optionC": "视觉对象显示",
+    "optionD": "直接查询",
+    "explanation": "等待其他视觉对象完成的时间会计入“其他”耗时。"
+  },
+  "PL300-MOD-027": {
+    "question": "针对基于 DirectQuery 表的视觉对象，在性能分析器中选择“复制查询”会复制什么？",
+    "optionA": "视觉对象的 JSON 定义",
+    "optionB": "该表背后的 Power Query M 代码",
+    "optionC": "DAX 以及转换后生成的 SQL 或 KQL",
+    "optionD": "视觉对象的显示耗时",
+    "explanation": "“复制查询”会复制视觉对象的 DAX 查询。对于 DirectQuery 表，还会复制转换后生成的 SQL 或 KQL。"
+  },
+  "PL300-MOD-028": {
+    "question": "性能分析器正在记录。此时选择“刷新视觉对象”有什么作用？",
+    "optionA": "从每个数据源重新加载数据",
+    "optionB": "仅为选中的视觉对象计时",
+    "optionC": "清除所有页面的缓存",
+    "optionD": "为当前页面上的每个视觉对象计时",
+    "explanation": "性能分析器窗格正在记录时，选择“刷新视觉对象”会为当前页面上的每个视觉对象计时。"
+  },
+  "PL300-DAX-001": {
+    "question": "Sales 中有两个数值列 Cost 和 Price。[Margin] 是度量值。CALCULATE 可以使用哪个布尔筛选器？",
+    "optionA": "Sales[Price] > Sales[Cost]",
+    "optionB": "[Margin] > Sales[Cost]",
+    "optionC": "Sales[Price] > [Margin]",
+    "optionD": "[Margin] > 100",
+    "explanation": "比较 Price 和 Cost 时，用到的列来自同一个表。布尔筛选器参数不能引用度量值 [Margin]。"
+  },
+  "PL300-DAX-002": {
+    "question": "视觉对象中的某行已筛选为 Color = Red。度量值为 CALCULATE([Sales], Product[Color] = \"Blue\")。该行会显示什么？",
+    "optionA": "空白",
+    "optionB": "Blue 的销售额",
+    "optionC": "Red 的销售额",
+    "optionD": "Red 销售额加上 Blue 销售额",
+    "explanation": "在已筛选的列上，CALCULATE 的筛选器会替换现有筛选器，因此该行显示 Blue 的销售额。如果用 KEEPFILTERS 包裹筛选条件，就会同时保留 Red 的筛选条件。"
+  },
+  "PL300-DAX-003": {
+    "question": "哪个函数可以在 CALCULATE 中修改筛选上下文，却无法单独返回表？",
+    "optionA": "ALL",
+    "optionB": "ALLEXCEPT",
+    "optionC": "REMOVEFILTERS",
+    "optionD": "ALLNOBLANKROW",
+    "explanation": "REMOVEFILTERS 清除筛选器，但不返回表。ALL 及其变体还可以返回表对象。"
+  },
+  "PL300-DAX-004": {
+    "question": "哪个 DAX 度量值能返回每个产品类别的销售额占总销售额的比例？",
+    "optionA": "DIVIDE([Sales], CALCULATE([Sales], KEEPFILTERS(Product[Category])))",
+    "optionB": "DIVIDE(CALCULATE([Sales], REMOVEFILTERS(Product[Category])), [Sales])",
+    "optionC": "DIVIDE([Sales], CALCULATE([Sales], VALUES(Product[Category])))",
+    "optionD": "DIVIDE([Sales], CALCULATE([Sales], REMOVEFILTERS(Product[Category])))",
+    "explanation": "计算占比时，分子是当前度量值，分母是在 CALCULATE 中用 REMOVEFILTERS 清除分组列的筛选后计算出的同一度量值。调换参数顺序就变成了总销售额除以类别销售额。"
+  },
+  "PL300-DAX-005": {
+    "question": "切片器按 Country 和 City 筛选 Customer。CALCULATE([Sales], ALLEXCEPT(Customer, Customer[Country])) 会保留哪些筛选条件？",
+    "optionA": "仅 Country",
+    "optionB": "仅 City",
+    "optionC": "Country 和 City 都保留",
+    "optionD": "Country 和 City 都不保留",
+    "explanation": "ALLEXCEPT 保留指定列 Country 上的筛选条件，并清除 Customer 上包括 City 在内的其他筛选条件。"
+  },
+  "PL300-DAX-006": {
+    "question": "矩阵按月份分行，Year 切片器选中了 2026 年。矩阵中的度量值使用 ALLSELECTED 时会移除哪项筛选条件？",
+    "optionA": "切片器中的年份筛选",
+    "optionB": "矩阵行中的月份筛选",
+    "optionC": "月份和年份筛选都移除",
+    "optionD": "不移除任何筛选",
+    "explanation": "ALLSELECTED 会移除当前查询中来自行和列的筛选条件，但保留其他筛选条件，例如来自切片器的筛选。"
+  },
+  "PL300-DAX-007": {
+    "question": "某个度量值在 CALCULATE 中对非活动的 ShipDate 关系使用 USERELATIONSHIP。原本处于活动状态的 OrderDate 关系会怎样？",
+    "optionA": "在此次计算中也保持活动状态",
+    "optionB": "从模型中删除",
+    "optionC": "在此次计算中处于非活动状态",
+    "optionD": "在此次计算中设为双向筛选",
+    "explanation": "USERELATIONSHIP 作为 CALCULATE 的修饰符时，会在此次计算中激活非活动关系，同时使原来的活动关系变为非活动关系。"
+  },
+  "PL300-DAX-008": {
+    "question": "计算列的表达式用 CALCULATE 包裹。CALCULATE 会如何处理行上下文？",
+    "optionA": "忽略它并使用整个表",
+    "optionB": "仅将它保留为行上下文",
+    "optionC": "处理完第一行后将它丢弃",
+    "optionD": "将它转换为筛选上下文",
+    "explanation": "在计算列等具有行上下文的情况下，CALCULATE 会将行上下文转换为筛选上下文。引用度量值时会自动进行这种转换。"
+  },
+  "PL300-DAX-009": {
+    "question": "筛选上下文中同时包含 Red 和 Blue。SELECTEDVALUE(Product[Color], \"Many\") 会返回什么？",
+    "optionA": "Many",
+    "optionB": "Red",
+    "optionC": "BLANK",
+    "optionD": "Red, Blue",
+    "explanation": "只有当列被筛选到仅剩一个不同值时，SELECTEDVALUE 才返回该列的值。有两个值时，它会返回指定的备用结果。"
+  },
+  "PL300-DAX-010": {
+    "question": "在 DAX 中，如果没有指定备用结果，DIVIDE(100, 0) 会返回什么？",
+    "optionA": "0",
+    "optionB": "BLANK",
+    "optionC": "无穷大",
+    "optionD": "错误",
+    "explanation": "分母为零且未指定备用结果时，DIVIDE 会返回 BLANK。"
+  },
+  "PL300-DAX-011": {
+    "question": "在 DAX 算术运算中，BLANK() + 20 会返回什么？",
+    "optionA": "BLANK",
+    "optionB": "错误",
+    "optionC": "20",
+    "optionD": "0",
+    "explanation": "在这项 DAX 加法运算中，BLANK 按零处理，因此 BLANK 加 20 的结果是 20。"
+  },
+  "PL300-DAX-012": {
+    "question": "在 DAX 中，表达式 1 & 2 会返回什么？",
+    "optionA": "数字 3",
+    "optionB": "数字 12",
+    "optionC": "文本 3",
+    "optionD": "文本 12",
+    "explanation": "运算符 & 将值作为文本拼接，因此 1 & 2 返回文本 12。相比之下，\"1\" + \"2\" 返回数字 3。"
+  },
+  "PL300-DAX-013": {
+    "question": "一项调查从 8,000 名客户中随机选取 500 人并记录其评分。应使用哪个 DAX 函数根据评分列估算标准差？",
+    "optionA": "STDEV.S",
+    "optionB": "STDEV.P",
+    "optionC": "VAR.S",
+    "optionD": "VAR.P",
+    "explanation": "调查涵盖的是客户样本，因此使用 STDEV.S。STDEV.P 假设数据涵盖整个总体，VAR 系列函数则返回方差。"
+  },
+  "PL300-DAX-014": {
+    "question": "在 DAX 函数 PERCENTILE.INC 中，k 的取值范围是什么？",
+    "optionA": "1 至 100，含两端",
+    "optionB": "0 至 1，含两端",
+    "optionC": "0 至 100，不含两端",
+    "optionD": "1 至 99 的整数",
+    "explanation": "PERCENTILE.INC 中的 k 是介于 0 和 1 之间且包含两端的比例值，不是 1 到 100 的百分数。"
+  },
+  "PL300-DAX-015": {
+    "question": "调用 TOTALYTD 时未指定年末日期。它会将哪一天视为年末？",
+    "optionA": "6 月 30 日",
+    "optionB": "Date 表中的最后一个日期",
+    "optionC": "12 月 31 日",
+    "optionD": "报表选项中设置的日期",
+    "explanation": "TOTALYTD 默认将 12 月 31 日作为年末日期。"
+  },
+  "PL300-DAX-016": {
+    "question": "在使用 en-US 区域设置的模型中，TOTALYTD 使用日期列。会计年度从 7 月 1 日开始。应使用哪个 year_end_date 参数值？",
+    "optionA": "\"7/1\"",
+    "optionB": "\"6/1\"",
+    "optionC": "\"12/31\"",
+    "optionD": "\"6/30\"",
+    "explanation": "会计年度在 6 月 30 日结束。TOTALYTD 接受符合客户端区域设置的日期字符串，因此美国英语环境下可以使用 \"6/30\"。"
+  },
+  "PL300-DAX-017": {
+    "question": "哪个 DAX 表达式会将当前上下文中的日期向前推算一年，即移到上一年？",
+    "optionA": "DATEADD('Date'[Date], -1, YEAR)",
+    "optionB": "DATEADD('Date'[Date], 1, YEAR)",
+    "optionC": "DATEADD('Date'[Date], -1, \"YEAR\")",
+    "optionD": "DATEADD('Date'[Date], YEAR, -1)",
+    "explanation": "DATEADD 的间隔数为负数时，日期会向过去移动。YEAR 等间隔单位不加引号。"
+  },
+  "PL300-DAX-018": {
+    "question": "对日期列使用 DATEADD 时，什么情况下会返回错误？",
+    "optionA": "日期表已标记为日期表",
+    "optionB": "上下文中的日期不构成一个连续区间",
+    "optionC": "间隔参数设为 MONTH",
+    "optionD": "视觉对象还按产品筛选",
+    "explanation": "对日期列使用 DATEADD 时，如果当前上下文中的日期不是一个连续区间，就会返回错误。"
+  },
+  "PL300-DAX-019": {
+    "question": "在 DirectQuery 模型中，无法创建哪一类快速度量值？",
+    "optionA": "按类别聚合",
+    "optionB": "筛选器",
+    "optionC": "时间智能",
+    "optionD": "总计",
+    "explanation": "在 DirectQuery 模型中，无法创建时间智能类快速度量值。"
+  },
+  "PL300-DAX-020": {
+    "question": "在 Power BI Desktop 中创建快速度量值后，可以在哪里查看和编辑自动生成的 DAX 代码？",
+    "optionA": "仅限快速度量值对话框",
+    "optionB": "性能分析器",
+    "optionC": "Power Query 编辑器",
+    "optionD": "公式栏",
+    "explanation": "快速度量值自动生成的 DAX 代码会显示在公式栏中，可以在那里进行编辑。"
+  },
+  "PL300-DAX-021": {
+    "question": "模型包含一个计算组。必须启用哪项模型设置？",
+    "optionA": "不鼓励使用隐式度量值",
+    "optionB": "自动日期/时间",
+    "optionC": "假定引用完整性",
+    "optionD": "标记为日期表",
+    "explanation": "创建计算组需要启用“不鼓励使用隐式度量值”，因为计算项只能应用于显式度量值。"
+  },
+  "PL300-DAX-022": {
+    "question": "在计算项内，哪个 DAX 函数可以代表该计算项所应用的任意度量值？",
+    "optionA": "SELECTEDVALUE",
+    "optionB": "SELECTEDMEASURE",
+    "optionC": "ISSELECTEDMEASURE",
+    "optionD": "CURRENTGROUP",
+    "explanation": "计算项使用 SELECTEDMEASURE 作为占位符，代表该计算项所应用的度量值。"
+  },
+  "PL300-DAX-023": {
+    "question": "模型中有两个计算组。什么决定了它们的应用顺序？",
+    "optionA": "各计算项的 Ordinal 属性",
+    "optionB": "数据窗格中的排列顺序",
+    "optionC": "Precedence 属性",
+    "optionD": "名称的字母顺序",
+    "explanation": "模型中有多个计算组时，Precedence 属性决定各组的应用顺序。Ordinal 用于为同一组中的计算项排序。"
+  },
+  "PL300-DAX-024": {
+    "question": "在 Power BI 中，视觉计算可以引用什么？",
+    "optionA": "模型中的任意列",
+    "optionB": "任意表中的度量值",
+    "optionC": "与该视觉对象相关的表中的列",
+    "optionD": "该视觉对象上的字段和计算",
+    "explanation": "视觉计算存储在视觉对象上，只能引用该视觉对象上的字段和计算。"
+  },
+  "PL300-DAX-025": {
+    "question": "某视觉对象的行层次结构依次为年、季度和月。哪种视觉计算会在每年开始时重新累计求和？",
+    "optionA": "配合 HIGHESTPARENT 使用 RUNNINGSUM",
+    "optionB": "配合 NONE 使用 RUNNINGSUM",
+    "optionC": "配合 LOWESTPARENT 使用 RUNNINGSUM",
+    "optionD": "配合 ROWS 使用 RUNNINGSUM",
+    "explanation": "配合 HIGHESTPARENT 使用 RUNNINGSUM 时，每遇到一个新的顶层值就会重新累计求和。例如，年、季度、月的层次结构会按年重新累计。"
+  },
+  "PL300-DAX-026": {
+    "question": "在计算占父级百分比的视觉计算中，哪个函数用于求出父级的值？",
+    "optionA": "COLLAPSEALL",
+    "optionB": "COLLAPSE",
+    "optionC": "EXPAND",
+    "optionD": "EXPANDALL",
+    "explanation": "COLLAPSE 在父级求值，适合计算占父级的百分比。COLLAPSEALL 则在总计层级求值。"
+  },
+  "PL300-DAX-027": {
+    "question": "下列哪个 DAX 函数不能用于视觉计算？",
+    "optionA": "RUNNINGSUM",
+    "optionB": "COLLAPSE",
+    "optionC": "RELATED",
+    "optionD": "MOVINGAVERAGE",
+    "explanation": "RELATED、RELATEDTABLE 和 USERELATIONSHIP 均不能用于视觉计算。"
+  },
+  "PL300-DAX-028": {
+    "question": "某字段在视觉对象上已隐藏。该视觉对象中的视觉计算还能使用它吗？",
+    "optionA": "不能，隐藏的字段会从视觉对象中移除",
+    "optionB": "只有重新显示后才可以",
+    "optionC": "只有该字段是度量值时才可以",
+    "optionD": "可以，它仍在视觉对象矩阵中",
+    "explanation": "视觉对象中的隐藏字段仍保留在视觉对象矩阵中，因此视觉计算仍能引用该字段。"
+  },
+  "PL300-RPT-001": {
+    "question": "手动设置了部分视觉对象的格式后，又应用了新的报表主题。这些视觉对象会怎样？",
+    "optionA": "保留原有格式",
+    "optionB": "采用新主题的格式",
+    "optionC": "恢复到旧主题",
+    "optionD": "丢失所有格式",
+    "explanation": "报表主题会应用于整个报表，但单独设置过格式的视觉对象会保留这些设置，直到重置为默认值。"
+  },
+  "PL300-RPT-002": {
+    "question": "在视觉对象上选择“重置为默认值”时，除了自定义格式，还会移除什么？",
+    "optionA": "字段和视觉对象级筛选器",
+    "optionB": "条件格式和按钮操作",
+    "optionC": "记录该视觉对象状态的书签",
+    "optionD": "应用于页面的主题",
+    "explanation": "将视觉对象重置为默认值还会移除其条件格式规则和按钮操作。"
+  },
+  "PL300-RPT-003": {
+    "question": "同事发来一个 JSON 报表主题。Power BI Desktop 功能区上的哪个命令可直接应用它？",
+    "optionA": "主页 > 导入主题",
+    "optionB": "设计 > 下载主题",
+    "optionC": "设计 > 导入主题",
+    "optionD": "主页 > 获取数据",
+    "explanation": "在“设计”功能区选择“导入主题”即可应用 JSON 文件。“下载主题”用于导出当前报表主题。"
+  },
+  "PL300-RPT-004": {
+    "question": "哪种条件格式样式必须使用数值？",
+    "optionA": "规则",
+    "optionB": "字段值",
+    "optionC": "Web URL",
+    "optionD": "渐变",
+    "explanation": "渐变条件格式需要数值，而规则也接受文本值。"
+  },
+  "PL300-RPT-005": {
+    "question": "需要一条条件格式规则，在百分比字段的值低于 25% 时将其标为红色。应如何输入阈值？",
+    "optionA": "选择“数字”，输入 0.25",
+    "optionB": "选择“百分比”，输入 25",
+    "optionC": "将 25% 作为文本输入",
+    "optionD": "选择“百分比”，输入 0.25",
+    "explanation": "为百分比字段设置规则时，应选择“数字”并输入 0.25 这样的小数，不能选择“百分比”。"
+  },
+  "PL300-RPT-006": {
+    "question": "Power BI 中按字段值设置条件格式时，应使用哪种度量值？",
+    "optionA": "取值在 0 到 1 之间的数值度量值",
+    "optionB": "返回颜色的文本度量值",
+    "optionC": "逐行返回真或假的度量值",
+    "optionD": "返回图标编号的度量值",
+    "explanation": "按字段值设置颜色时，使用返回颜色名称或十六进制颜色代码的文本度量值，例如对状态列使用 SWITCH。"
+  },
+  "PL300-RPT-007": {
+    "question": "哪些 Power BI 视觉对象支持将数据条和图标用作条件格式？",
+    "optionA": "折线图和面积图",
+    "optionB": "卡片和仪表",
+    "optionC": "表和矩阵",
+    "optionD": "地图和散点图",
+    "explanation": "表和矩阵的条件格式选项包括数据条和图标。"
+  },
+  "PL300-RPT-008": {
+    "question": "对 Status 使用 SWITCH 的度量值返回 \"#FF0000\" 或 \"Green\"。哪种条件格式样式可以使用这个度量值？",
+    "optionA": "规则",
+    "optionB": "渐变",
+    "optionC": "数据条",
+    "optionD": "字段值",
+    "explanation": "按字段值设置颜色时，使用返回颜色名称或十六进制颜色代码的文本度量值，例如对状态列使用 SWITCH。"
+  },
+  "PL300-RPT-009": {
+    "question": "在“编辑交互”中，可以将一个视觉对象对另一个视觉对象的影响设置为哪些选项？",
+    "optionA": "筛选、突出显示或无",
+    "optionB": "筛选、钻取或无",
+    "optionC": "突出显示、排序或无",
+    "optionD": "筛选、突出显示或固定",
+    "explanation": "“编辑交互”提供“筛选”“突出显示”和“无”三个选项，用于指定一个视觉对象如何影响另一个视觉对象。"
+  },
+  "PL300-RPT-010": {
+    "question": "哪种 Power BI 视觉对象可以被交叉筛选，但不能被交叉突出显示？",
+    "optionA": "堆积柱形图",
+    "optionB": "折线图",
+    "optionC": "簇状条形图",
+    "optionD": "圆环图",
+    "explanation": "折线图、散点图和地图可以被交叉筛选，但不能被交叉突出显示。"
+  },
+  "PL300-RPT-011": {
+    "question": "希望在柱形图中选择数据后，散点图中不符合选择条件的点变暗而非消失。以下哪种说法正确？",
+    "optionA": "在“编辑交互”中设置“突出显示”",
+    "optionB": "为散点图启用“聚焦”",
+    "optionC": "无法实现，散点图只能被交叉筛选",
+    "optionD": "无法实现，散点图不受其他视觉对象影响",
+    "explanation": "与折线图和地图一样，散点图可以被交叉筛选，但不能被交叉突出显示，因此没有将其他点变暗的选项。"
+  },
+  "PL300-RPT-012": {
+    "question": "设计人员在 Power BI Desktop 中将某图表的“应用向下钻取筛选器”设为“整个页面”。用户浏览其层次结构时，哪些操作会更新其他视觉对象？",
+    "optionA": "仅向下钻取",
+    "optionB": "仅向上钻取",
+    "optionC": "向下和向上钻取都不会",
+    "optionD": "向下和向上钻取都会",
+    "explanation": "选择“整个页面”后，无论向下还是向上钻取，其他视觉对象都会反映当前层级和所选内容。"
+  },
+  "PL300-RPT-013": {
+    "question": "在切片器中先选择“全选”，再取消选中两项。刷新时新增的值会怎样？",
+    "optionA": "自动包含在内",
+    "optionB": "选中后才会包含在内",
+    "optionC": "切片器重置为全选",
+    "optionD": "切片器刷新失败",
+    "explanation": "全选后取消选中某些项，会应用“不等于”筛选器，因此刷新时新增的值会自动包含在内。"
+  },
+  "PL300-RPT-014": {
+    "question": "相对日期切片器设置为过去 7 天。它在什么时候重新计算日期范围？",
+    "optionA": "每次计划刷新时",
+    "optionB": "每次加载报表时",
+    "optionC": "每天 UTC 时间午夜",
+    "optionD": "作者重新发布报表时",
+    "explanation": "每次加载报表时，相对日期切片器都会重新计算日期范围。"
+  },
+  "PL300-RPT-015": {
+    "question": "财务经理想展示收入、成本和税款如何共同形成净利润。哪种视觉对象最合适？",
+    "optionA": "漏斗图",
+    "optionB": "功能区图",
+    "optionC": "瀑布图",
+    "optionD": "分解树",
+    "explanation": "瀑布图显示各个值加上或减去后形成的累计总额，适合展示各项对净利润的贡献。"
+  },
+  "PL300-RPT-016": {
+    "question": "发票需要精确排版打印，且明细表会跨越很多页。应创建什么？",
+    "optionA": "仪表板",
+    "optionB": "移动布局页面",
+    "optionC": "报表页面上的矩阵",
+    "optionD": "分页报表",
+    "explanation": "分页报表适合需要精确排版、可直接打印的布局，也适合跨越多页的明细表。"
+  },
+  "PL300-RPT-017": {
+    "question": "哪种视觉对象的“分析”窗格中提供预测功能？",
+    "optionA": "包含时间数据的折线图",
+    "optionB": "包含时间数据的柱形图",
+    "optionC": "按类别绘制的折线图",
+    "optionD": "包含日期的散点图",
+    "explanation": "只有包含时间数据的折线图才会在“分析”窗格中提供预测和异常检测功能。"
+  },
+  "PL300-RPT-018": {
+    "question": "哪种视觉对象的“分析”窗格提供对称着色功能？",
+    "optionA": "折线图",
+    "optionB": "散点图",
+    "optionC": "簇状柱形图",
+    "optionD": "堆积面积图",
+    "explanation": "只有散点图的“分析”窗格提供对称着色功能。"
+  },
+  "PL300-RPT-019": {
+    "question": "按字段设置误差线时，可以如何解读上限和下限字段？",
+    "optionA": "作为百分位数或标准差",
+    "optionB": "只能作为平均值或中位数",
+    "optionC": "作为绝对界限或相对距离",
+    "optionD": "只能作为最小值或最大值",
+    "explanation": "按字段设置误差线时，上限和下限字段既可以表示绝对界限，也可以表示相对于度量值的距离。"
+  },
+  "PL300-RPT-020": {
+    "question": "关键影响因素视觉对象在分析客户是否流失等分类问题时，使用哪种方法？",
+    "optionA": "线性回归",
+    "optionB": "对行进行 K 均值聚类",
+    "optionC": "时间序列预测",
+    "optionD": "逻辑回归",
+    "explanation": "关键影响因素视觉对象使用逻辑回归进行分类分析，使用线性回归进行数值分析。"
+  },
+  "PL300-RPT-021": {
+    "question": "关键影响因素视觉对象分析房价等数值结果时，使用哪种方法？",
+    "optionA": "线性回归",
+    "optionB": "逻辑回归",
+    "optionC": "指数平滑",
+    "optionD": "主成分分析",
+    "explanation": "关键影响因素视觉对象使用线性回归进行数值分析。逻辑回归用于分类分析。"
+  },
+  "PL300-RPT-022": {
+    "question": "将度量值放入关键影响因素视觉对象的“分析”字段中。此时使用哪种分析类型？",
+    "optionA": "始终为分类分析",
+    "optionB": "始终为连续分析",
+    "optionC": "可任选其中一种类型",
+    "optionD": "少于 10 个值时为分类分析",
+    "explanation": "关键影响因素视觉对象分析度量值或汇总字段时，始终使用连续分析，且无法更改分析类型。"
+  },
+  "PL300-RPT-023": {
+    "question": "一个销售模型通过 DirectQuery 连接 SQL Server。可以在其报表中添加关键影响因素视觉对象吗？",
+    "optionA": "可以，它支持任何存储模式",
+    "optionB": "可以，前提是启用“假定引用完整性”",
+    "optionC": "不可以，它不支持 DirectQuery",
+    "optionD": "不可以，只有实时连接才能使用它",
+    "explanation": "关键影响因素视觉对象不支持 DirectQuery，也不支持与 Analysis Services 的实时连接。"
+  },
+  "PL300-RPT-024": {
+    "question": "关键影响因素视觉对象的“热门细分”选项卡显示什么？",
+    "optionA": "按影响程度排名的单个因素",
+    "optionB": "所分析度量值中的异常值",
+    "optionC": "后续几个期间的结果预测",
+    "optionD": "按目标结果占比排名的因素组合",
+    "explanation": "“热门细分”选项卡按所选结果的占比对不同因素值的组合进行排名。单个因素显示在“关键影响因素”选项卡中。"
+  },
+  "PL300-RPT-025": {
+    "question": "使用关键影响因素视觉对象分析客户流失时，“解释依据”中的一个字段为每位客户列出了多台设备。会发生什么？",
+    "optionA": "视觉对象显示错误",
+    "optionB": "按客户对设备求平均值",
+    "optionC": "每位客户只取第一台设备",
+    "optionD": "不提示就删除该字段",
+    "explanation": "如果“解释依据”中某个字段的粒度比被分析的表更细，例如每位客户对应多台设备，关键影响因素视觉对象就会显示错误。"
+  },
+  "PL300-RPT-026": {
+    "question": "分解树中的“分析”字段必须是什么？",
+    "optionA": "日期列",
+    "optionB": "度量值或聚合值",
+    "optionC": "文本类别",
+    "optionD": "多个列组成的层次结构",
+    "explanation": "分解树中的“分析”字段必须是度量值或聚合值。"
+  },
+  "PL300-RPT-027": {
+    "question": "分解树先按 Region 再按 Product 分解 Sales。哪个字段应放入“分析”中？",
+    "optionA": "Region",
+    "optionB": "Product",
+    "optionC": "Sales",
+    "optionD": "Region 和 Product",
+    "explanation": "“分析”字段必须是度量值或聚合值，因此应放入 Sales。Region 和 Product 是用于分解的字段。"
+  },
+  "PL300-RPT-028": {
+    "question": "分解树中用灯泡图标标记的 AI 拆分有什么作用？",
+    "optionA": "选择不同类别最多的字段",
+    "optionB": "按列表中的下一个字段拆分",
+    "optionC": "按空白值最少的字段拆分",
+    "optionD": "选择能得到最高值或最低值的字段",
+    "explanation": "AI 拆分会选择能使度量值得到最高值或最低值的字段，用于下一步拆分。"
+  },
+  "PL300-RPT-029": {
+    "question": "在分解树中，“相对”分析模式会寻找什么？",
+    "optionA": "与同列其他值相比特别高的值",
+    "optionB": "与父节点值相比特别高的值",
+    "optionC": "与度量值总计相比特别高的值",
+    "optionD": "与设定目标相比特别高的值",
+    "explanation": "相对模式会寻找与同一列中的其他值相比明显偏高的值。"
+  },
+  "PL300-RPT-030": {
+    "question": "一个带日期轴的折线图没有提供异常检测功能。哪项设置会导致这种情况？",
+    "optionA": "轴上有日期层次结构",
+    "optionB": "“图例”字段槽中有字段",
+    "optionC": "模型使用导入存储模式",
+    "optionD": "关闭了标题",
+    "explanation": "折线图中有图例、多个值或次要值时，不支持异常检测。"
+  },
+  "PL300-RPT-031": {
+    "question": "哪种折线图支持异常检测？",
+    "optionA": "日期轴上有两个度量值",
+    "optionB": "一个度量值按图例拆分",
+    "optionC": "日期轴上有一个度量值",
+    "optionD": "一个度量值加上次要值",
+    "explanation": "带有图例、多个值或次要值的折线图不支持异常检测，因此可以使用按时间展示一个度量值的折线图。"
+  },
+  "PL300-RPT-032": {
+    "question": "某折线图只显示三个数据点。能否为它启用异常检测？",
+    "optionA": "可以，三个数据点就够了",
+    "optionB": "不可以，至少需要十个数据点",
+    "optionC": "可以，任意数量都行",
+    "optionD": "不可以，至少需要四个数据点",
+    "explanation": "异常检测至少需要四个数据点。"
+  },
+  "PL300-USE-001": {
+    "question": "Power BI 书签不会保存下列哪一项？",
+    "optionA": "视觉对象的位置",
+    "optionB": "筛选器和切片器",
+    "optionC": "排序顺序",
+    "optionD": "钻取位置",
+    "explanation": "书签会保存页面、筛选器、切片器、排序顺序、钻取位置、“选择”窗格中的可见性设置和聚焦状态，但不保存视觉对象的位置。"
+  },
+  "PL300-USE-002": {
+    "question": "需要用书签将图表切换成表格，同时不改变任何切片器。应关闭哪个书签选项？",
+    "optionA": "显示",
+    "optionB": "数据",
+    "optionC": "当前页",
+    "optionD": "所有视觉对象",
+    "explanation": "关闭书签的“数据”选项，可以防止它改变筛选器和切片器，适合只用于切换视图的书签。"
+  },
+  "PL300-USE-003": {
+    "question": "某书签的“当前页”选项已关闭。查看者选择该书签时，它的设置会应用到哪里？",
+    "optionA": "创建书签时所在的页面",
+    "optionB": "报表的第一页",
+    "optionC": "查看者当时所在的页面",
+    "optionD": "同时应用于所有页面",
+    "explanation": "关闭书签的“当前页”选项后，书签设置会应用于查看者当时所在的页面。"
+  },
+  "PL300-USE-004": {
+    "question": "在已有书签的页面上新增了一个切片器。选择其中一个原有书签时，这个切片器会怎样？",
+    "optionA": "保留其选择",
+    "optionB": "被隐藏",
+    "optionC": "从页面上移除",
+    "optionD": "清除其选择",
+    "explanation": "如果向已有书签的页面添加切片器，选择原有书签时会清除该切片器中的选择。"
+  },
+  "PL300-USE-005": {
+    "question": "在 Power BI Desktop 中编辑报表时，如何触发按钮的操作？",
+    "optionA": "按住 Ctrl 并单击按钮",
+    "optionB": "双击按钮",
+    "optionC": "按住 Shift 并单击按钮",
+    "optionD": "右键单击并选择“运行”",
+    "explanation": "在 Power BI Desktop 中编辑报表时，按住 Ctrl 并单击按钮即可触发相应操作。"
+  },
+  "PL300-USE-006": {
+    "question": "汇总视觉对象使用了 Product[Name]。要让用户能够钻取到明细页，应把这个字段放在哪里？",
+    "optionA": "汇总页的钻取筛选器",
+    "optionB": "明细页的钻取筛选器",
+    "optionC": "明细页的页面筛选器",
+    "optionD": "汇总页的视觉对象筛选器",
+    "explanation": "应将源视觉对象中的字段放入明细页的“钻取筛选器”字段槽。添加字段时，Power BI 会自动添加“返回”按钮。"
+  },
+  "PL300-USE-007": {
+    "question": "某钻取页将 Customer 用作钻取字段。另一个视觉对象在什么情况下会提供“钻取”选项？",
+    "optionA": "该视觉对象是表格",
+    "optionB": "启用了跨报表功能",
+    "optionC": "该视觉对象包含 Customer",
+    "optionD": "有切片器对 Customer 进行筛选",
+    "explanation": "只有源视觉对象中包含钻取字段时，才会提供钻取选项。"
+  },
+  "PL300-USE-008": {
+    "question": "在 Power BI 中进行跨报表钻取必须满足哪个条件？",
+    "optionA": "两个报表都在 Power BI Desktop 中打开",
+    "optionB": "两个报表使用相同主题",
+    "optionC": "源报表通过链接共享",
+    "optionD": "两个报表位于同一工作区",
+    "explanation": "跨报表钻取要求两个报表位于同一工作区，且目标报表已启用此选项。这项功能仅在 Power BI 服务中可用。"
+  },
+  "PL300-USE-009": {
+    "question": "设计人员正在创建报表工具提示页。“工具提示”开关和“工具提示”画布模板中，哪些是必需的？",
+    "optionA": "仅需打开“页面信息”中的开关",
+    "optionB": "仅需使用画布模板",
+    "optionC": "开关和模板都需要",
+    "optionD": "开关和模板都不需要",
+    "explanation": "需要在“页面信息”中启用“工具提示”。“工具提示”画布模板用于调整尺寸，但任何页面大小都可以使用。"
+  },
+  "PL300-USE-010": {
+    "question": "用户希望右键单击图表中的产品，打开已按该产品筛选的明细，并能调整切片器。报表作者应创建什么？",
+    "optionA": "报表页工具提示",
+    "optionB": "钻取页",
+    "optionC": "报表书签",
+    "optionD": "页面导航器",
+    "explanation": "钻取页会将所选产品作为筛选条件，并支持交互式切片器。报表页工具提示不允许用户在其中操作切片器。"
+  },
+  "PL300-USE-011": {
+    "question": "在“同步切片器”窗格中，“可见”列控制什么？",
+    "optionA": "切片器选择在哪些页面生效",
+    "optionB": "哪些用户能看到切片器",
+    "optionC": "切片器显示在哪些页面",
+    "optionD": "切片器是否显示标题",
+    "explanation": "“同步”列控制选择在哪些页面生效，“可见”列控制切片器显示在哪些页面。"
+  },
+  "PL300-USE-012": {
+    "question": "对于第 3 页，Region 切片器勾选了“同步”，未勾选“可见”。用户在第 1 页选择 West 时会怎样？",
+    "optionA": "第 3 页保持不变，并隐藏切片器",
+    "optionB": "第 3 页按 West 筛选，并显示切片器",
+    "optionC": "第 3 页显示 West，但图表保持不变",
+    "optionD": "第 3 页按 West 筛选，但不显示切片器",
+    "explanation": "“同步”控制哪些页面接收所选值。已同步的切片器即使被隐藏，也仍会筛选第 3 页。"
+  },
+  "PL300-USE-013": {
+    "question": "不同页面上的两个独立切片器需要保持同步。应在“高级选项”中将哪项设为相同？",
+    "optionA": "组名",
+    "optionB": "标题文本",
+    "optionC": "字段槽的顺序",
+    "optionD": "切片器样式",
+    "explanation": "在“高级选项”中为独立的切片器设置相同的组名，即可使它们保持同步。"
+  },
+  "PL300-USE-014": {
+    "question": "Power BI 视觉对象的替换文字最长可以有多少个字符？",
+    "optionA": "100 个字符",
+    "optionB": "250 个字符",
+    "optionC": "500 个字符",
+    "optionD": "1,000 个字符",
+    "explanation": "Power BI 视觉对象的替换文字最多可包含 250 个字符。"
+  },
+  "PL300-USE-015": {
+    "question": "在哪里可以设置视觉对象的 Tab 键顺序，并将装饰性形状从该顺序中隐藏？",
+    "optionA": "格式窗格",
+    "optionB": "书签窗格",
+    "optionC": "选择窗格",
+    "optionD": "筛选器窗格",
+    "explanation": "可以在“选择”窗格中设置 Tab 键顺序，也可以在那里将装饰性项从 Tab 键顺序中隐藏。"
+  },
+  "PL300-USE-016": {
+    "question": "根据 Microsoft 的 Power BI 辅助功能指南，文字与背景之间的最低对比度是多少？",
+    "optionA": "2.5:1",
+    "optionB": "1.5:1",
+    "optionC": "6:1",
+    "optionD": "4.5:1",
+    "explanation": "Microsoft 的辅助功能指南要求文字与背景之间的对比度至少为 4.5:1。"
+  },
+  "PL300-USE-017": {
+    "question": "哪个键盘快捷键能以便于屏幕阅读器读取的表格形式打开视觉对象的数据？",
+    "optionA": "Alt+Shift+F11",
+    "optionB": "Ctrl+Shift+F11",
+    "optionC": "Alt+F11",
+    "optionD": "Ctrl+Alt+T",
+    "explanation": "按 Alt+Shift+F11 可打开适合屏幕阅读器读取的数据表格，表格沿用视觉对象的排序顺序。"
+  },
+  "PL300-USE-018": {
+    "question": "关键数字仅在报表页工具提示中显示。为什么这会给屏幕阅读器用户带来问题？",
+    "optionA": "工具提示会打乱 Tab 键顺序",
+    "optionB": "屏幕阅读器无法读取这些工具提示",
+    "optionC": "工具提示会隐藏替换文字",
+    "optionD": "工具提示会关闭高对比度模式",
+    "explanation": "屏幕阅读器无法读取报表页工具提示，因此这些用户需要的信息不能只放在工具提示中。"
+  },
+  "PL300-USE-019": {
+    "question": "没有编辑权限的读者可以通过“个性化视觉对象”执行什么操作？",
+    "optionA": "向模型添加新度量值",
+    "optionB": "更改报表主题",
+    "optionC": "更改视觉对象类型并替换字段",
+    "optionD": "向所有读者发布更改",
+    "explanation": "“个性化视觉对象”让没有编辑权限的读者也能更改视觉对象类型、替换字段和更改聚合方式，并将更改保存为个人书签。"
+  },
+  "PL300-USE-020": {
+    "question": "读者在以下哪种设备或环境中无法使用“个性化视觉对象”？",
+    "optionA": "平板电脑",
+    "optionB": "桌面浏览器",
+    "optionC": "Mac 浏览器",
+    "optionD": "手机",
+    "explanation": "平板电脑支持“个性化视觉对象”，手机则不支持。"
+  },
+  "PL300-USE-021": {
+    "question": "报表模型中的所有表都使用导入模式。可以启用自动页面刷新吗？",
+    "optionA": "不可以，需要 DirectQuery 或实时数据源",
+    "optionB": "可以，可设置任意固定间隔",
+    "optionC": "可以，但只能每 30 分钟刷新一次",
+    "optionD": "不可以，必须先有 Premium 容量",
+    "explanation": "导入表不支持自动页面刷新。该功能需要 DirectQuery 或其他实时数据源。"
+  },
+  "PL300-USE-022": {
+    "question": "在共享容量工作区中，按固定间隔自动刷新页面的最短间隔是多少？",
+    "optionA": "1 分钟",
+    "optionB": "30 分钟",
+    "optionC": "5 分钟",
+    "optionD": "60 分钟",
+    "explanation": "在共享容量工作区中，按固定间隔自动刷新页面的频率不能超过每 30 分钟一次。"
+  },
+  "PL300-USE-023": {
+    "question": "Premium 容量上的一个模型使用更改检测来刷新页面。该模型可以有多少个更改检测度量值？",
+    "optionA": "两个",
+    "optionB": "每页一个",
+    "optionC": "一个",
+    "optionD": "每个报表一个",
+    "explanation": "通过更改检测刷新页面需要 Premium、Fabric 或 PPU 容量，每个模型只能有一个更改检测度量值。"
+  },
+  "PL300-USE-024": {
+    "question": "某报表有移动布局。将手机转为横屏时，Power BI 移动应用会显示什么？",
+    "optionA": "横向拉宽的移动布局",
+    "optionB": "仅显示移动布局",
+    "optionC": "仪表板视图",
+    "optionD": "标准布局",
+    "explanation": "手机竖屏时，移动应用显示报表的移动布局。手机横屏时，则显示标准布局。"
+  },
+  "PL300-MNG-001": {
+    "question": "一位经理需要从工作区移除两名用户，并更改另一名用户的角色。哪个工作区角色可以执行这些操作？",
+    "optionA": "管理员",
+    "optionB": "成员",
+    "optionC": "参与者",
+    "optionD": "查看者",
+    "explanation": "只有工作区管理员才能更新或删除工作区、移除用户或更改用户的角色。"
+  },
+  "PL300-MNG-002": {
+    "question": "工作区中的一名成员想把同事添加到该工作区。该成员可以授予哪些角色？",
+    "optionA": "管理员或更低的角色",
+    "optionB": "成员或更低的角色",
+    "optionC": "参与者或更低的角色",
+    "optionD": "仅限查看者",
+    "explanation": "工作区成员可以添加具有成员或更低权限的用户，但不能移除用户。"
+  },
+  "PL300-MNG-003": {
+    "question": "哪些工作区角色可以发布工作区应用并更改其权限？",
+    "optionA": "仅管理员",
+    "optionB": "管理员、成员和参与者",
+    "optionC": "管理员和成员",
+    "optionD": "成员和参与者",
+    "explanation": "管理员和成员可以发布工作区应用、取消发布以及更改应用权限。参与者不能执行这些操作。"
+  },
+  "PL300-MNG-004": {
+    "question": "能够取消发布工作区应用的最低工作区角色是什么？",
+    "optionA": "参与者",
+    "optionB": "查看者",
+    "optionC": "管理员",
+    "optionD": "成员",
+    "explanation": "管理员和成员都能发布和取消发布工作区应用，因此满足要求的最低角色是成员。参与者不能取消发布。"
+  },
+  "PL300-MNG-005": {
+    "question": "工作区参与者在什么情况下可以更新工作区应用？",
+    "optionA": "管理员允许参与者更新时",
+    "optionB": "成员逐项批准更改时",
+    "optionC": "任何时候都不行，因为只有管理员可以更新",
+    "optionD": "每次发布报表时",
+    "explanation": "只有在管理员允许参与者更新工作区应用时，参与者才能更新该应用。"
+  },
+  "PL300-MNG-006": {
+    "question": "工作区查看者需要使用“在 Excel 中分析”。必须另外授予其对语义模型的哪项权限？",
+    "optionA": "重新共享",
+    "optionB": "生成",
+    "optionC": "写入",
+    "optionD": "读取",
+    "explanation": "如果查看者需要在 Excel 中分析语义模型，应授予其对该模型的生成权限。"
+  },
+  "PL300-MNG-007": {
+    "question": "要为其他人订阅报表，用户需要哪种许可证和工作区角色？",
+    "optionA": "免费许可证，查看者角色",
+    "optionB": "Pro 或 PPU 许可证，查看者角色",
+    "optionC": "Pro 或 PPU 许可证，参与者或更高角色",
+    "optionD": "免费许可证，管理员角色",
+    "explanation": "为其他人订阅报表需要 Pro 或 PPU 许可证，以及参与者或更高的工作区角色。"
+  },
+  "PL300-MNG-008": {
+    "question": "一个 Power BI 工作区可以有多少个工作区应用？每个工作区应用可以有多少个受众群体？",
+    "optionA": "1 个应用，最多 10 个受众群体",
+    "optionB": "5 个应用，最多 25 个受众群体",
+    "optionC": "任意数量的应用，每个应用有 1 个受众群体",
+    "optionD": "1 个应用，最多 25 个受众群体",
+    "explanation": "一个工作区可以有一个工作区应用，该应用最多可以有 25 个受众群体。"
+  },
+  "PL300-MNG-009": {
+    "question": "某工作区已发布工作区应用。更改工作区中的报表后，应用用户何时能看到更改？",
+    "optionA": "有人选择“更新应用”后",
+    "optionB": "保存报表后立即看到",
+    "optionC": "下次计划刷新后",
+    "optionD": "24 小时内自动看到",
+    "explanation": "只有在有人选择“更新应用”后，工作区中的更改才会对工作区应用用户生效。"
+  },
+  "PL300-MNG-010": {
+    "question": "发布工作区应用后，又向工作区添加一个新报表并更新了应用。对于应用的各个受众群体，新报表的显示情况如何？",
+    "optionA": "对所有受众群体可见",
+    "optionB": "取消隐藏前一直不可见",
+    "optionC": "仅对第一个受众群体可见",
+    "optionD": "替换应用的主页",
+    "explanation": "工作区应用发布后添加到工作区的内容，默认对每个受众群体隐藏，直到取消隐藏为止。"
+  },
+  "PL300-MNG-011": {
+    "question": "使用免费许可证的用户需要查看某个工作区应用。该工作区必须使用哪种容量？",
+    "optionA": "Fabric F2 或更高规格",
+    "optionB": "共享容量，作者使用 Pro",
+    "optionC": "Premium 或 Fabric F64 及以上规格",
+    "optionD": "Premium Per User",
+    "explanation": "只有当工作区使用 Premium 容量或 Fabric F64 及以上规格的容量时，免费许可证用户才能查看该应用。"
+  },
+  "PL300-MNG-012": {
+    "question": "通过链接共享报表时保留默认链接设置。收件人可以执行哪些操作？",
+    "optionA": "可以生成内容，不能重新共享",
+    "optionB": "可以重新共享，也可以生成内容",
+    "optionC": "既不能重新共享，也不能生成内容",
+    "optionD": "可以重新共享，不能生成内容",
+    "explanation": "通过链接共享报表时，默认允许重新共享，但不授予生成权限。收件人可以继续共享报表，只有在链接设置中加入生成权限后，才能用报表数据生成自己的内容。"
+  },
+  "PL300-MNG-013": {
+    "question": "来宾用户打开通过“组织中的人员”选项共享的报表链接。会发生什么？",
+    "optionA": "该链接对其无效",
+    "optionB": "获得只读访问权限",
+    "optionC": "登录后获得访问权限",
+    "optionD": "可以查看但不能导出",
+    "explanation": "通过“组织中的人员”选项创建的共享链接对来宾用户无效。"
+  },
+  "PL300-MNG-014": {
+    "question": "共享报表前隐藏了一个包含敏感数据的表和一个页面。这样能防止收件人访问这些数据吗？",
+    "optionA": "能，无法查询隐藏的表",
+    "optionB": "不能，收件人可以读取语义模型",
+    "optionC": "能，只要页面也已隐藏",
+    "optionD": "不能，除非仅与特定人员共享",
+    "explanation": "共享报表也会授予对其语义模型的读取权限。隐藏表或页面无法保护其中的数据。"
+  },
+  "PL300-MNG-015": {
+    "question": "Power BI 中哪类语义模型需要安排数据刷新计划？",
+    "optionA": "DirectQuery",
+    "optionB": "实时连接",
+    "optionC": "导入",
+    "optionD": "工作区中的所有模型",
+    "explanation": "只有导入模式的语义模型需要计划数据刷新。DirectQuery 和实时连接模型会在每次交互时查询数据源。"
+  },
+  "PL300-MNG-016": {
+    "question": "某模型只从 Azure SQL 数据库导入数据。在 Power BI 服务中刷新它需要网关吗？",
+    "optionA": "需要，使用个人模式网关",
+    "optionB": "需要，使用标准本地数据网关",
+    "optionC": "不需要，除非每小时刷新一次",
+    "optionD": "不需要，云数据源无需网关",
+    "explanation": "Azure SQL 数据库等云数据源不需要网关，除非在同一个查询中将其与需要网关的数据源合并。"
+  },
+  "PL300-MNG-017": {
+    "question": "一个语义模型使用两个本地 SQL Server 数据源。要进行刷新，必须满足什么条件？",
+    "optionA": "两个数据源配置在同一个网关上",
+    "optionB": "每个数据源各用一个网关",
+    "optionC": "其中一个数据源使用个人网关",
+    "optionD": "仅较大的数据源使用网关",
+    "explanation": "一个语义模型只能使用一个网关连接，因此其所有本地数据源都必须配置在同一个网关上。"
+  },
+  "PL300-MNG-018": {
+    "question": "个人模式网关适用于谁？",
+    "optionA": "需要共享数据源的团队",
+    "optionB": "无需共享数据源的单个用户",
+    "optionC": "管理多个模型的管理员",
+    "optionD": "查看 DirectQuery 报表的用户",
+    "explanation": "个人模式网关为单个无需共享数据源的用户提供服务。"
+  },
+  "PL300-MNG-019": {
+    "question": "在 Premium、PPU 或 Fabric 容量上，每个语义模型每天最多可以安排几次计划刷新？",
+    "optionA": "8",
+    "optionB": "24",
+    "optionC": "48",
+    "optionD": "96",
+    "explanation": "在共享容量上，每天最多可以安排 8 次计划刷新。在 Premium、PPU 或 Fabric 容量上，每天最多可以安排 48 次。"
+  },
+  "PL300-MNG-020": {
+    "question": "共享容量上的一个模型今天已经执行了 8 次计划刷新。用户还能在服务中使用“立即刷新”吗？",
+    "optionA": "不能，已达到每日上限",
+    "optionB": "可以，但今天只能再刷新一次",
+    "optionC": "不能，要等到 UTC 时间午夜",
+    "optionD": "可以，它不计入每日限额",
+    "explanation": "在服务中手动选择“立即刷新”，不会占用共享容量每天 8 次计划刷新的限额。"
+  },
+  "PL300-MNG-021": {
+    "question": "Power BI 何时会因刷新失败而关闭语义模型的刷新计划？",
+    "optionA": "连续失败 4 次后",
+    "optionB": "连续失败 2 次后",
+    "optionC": "一周内失败 10 次后",
+    "optionD": "连续失败 8 次后",
+    "explanation": "连续刷新失败 4 次或发生凭据过期等错误后，Power BI 会关闭刷新计划。"
+  },
+  "PL300-MNG-022": {
+    "question": "在共享容量上，语义模型刷新必须在多长时间内完成？",
+    "optionA": "5 小时",
+    "optionB": "2 小时",
+    "optionC": "30 分钟",
+    "optionD": "24 小时",
+    "explanation": "共享容量上的刷新必须在 2 小时内完成，Premium 容量上的刷新必须在 5 小时内完成。"
+  },
+  "PL300-MNG-023": {
+    "question": "行级安全性会限制工作区中的哪些用户？",
+    "optionA": "参与者",
+    "optionB": "成员",
+    "optionC": "查看者",
+    "optionD": "管理员",
+    "explanation": "行级安全性只适用于工作区查看者。管理员、成员和参与者能看到所有行。"
+  },
+  "PL300-MNG-024": {
+    "question": "在 Power BI Desktop 中定义行级安全性 (RLS) 角色及其 DAX 筛选器后，应在哪里向角色添加成员？",
+    "optionA": "Power BI Desktop",
+    "optionB": "Power Query 编辑器",
+    "optionC": "Microsoft Entra 管理中心",
+    "optionD": "Power BI 服务",
+    "explanation": "RLS 角色及其 DAX 筛选器在 Power BI Desktop 中定义，角色成员则在 Power BI 服务中添加。"
+  },
+  "PL300-MNG-025": {
+    "question": "在 Power BI Desktop 中，USERPRINCIPALNAME 为已登录用户返回什么？",
+    "optionA": "user@domain",
+    "optionB": "DOMAIN\\user",
+    "optionC": "显示名称",
+    "optionD": "对象 ID",
+    "explanation": "在 Power BI Desktop 中，USERPRINCIPALNAME 返回 user@domain，而 USERNAME 返回 DOMAIN\\user。"
+  },
+  "PL300-MNG-026": {
+    "question": "哪种组不能添加为 RLS 角色的成员？",
+    "optionA": "安全组",
+    "optionB": "Microsoft 365 组",
+    "optionC": "通讯组",
+    "optionD": "启用邮件的安全组",
+    "explanation": "Microsoft 365 组不能添加为 RLS 角色的成员，安全组和通讯组则可以。"
+  },
+  "PL300-MNG-027": {
+    "question": "某用户同时属于 Europe 和 Asia 两个 RLS 角色。该用户能看到哪些行？",
+    "optionA": "仅限两个角色都允许的行",
+    "optionB": "最先添加的角色允许的行",
+    "optionC": "任一角色允许的行",
+    "optionD": "移除其中一个角色前看不到任何行",
+    "explanation": "角色授予的权限会叠加，因此同时属于两个 RLS 角色的用户可以看到任一角色允许的行。"
+  },
+  "PL300-MNG-028": {
+    "question": "某个 Power BI 关系启用了双向交叉筛选。未额外设置安全选项时，RLS 筛选器如何传播？",
+    "optionA": "双向传播",
+    "optionB": "仅在被筛选的表内传播",
+    "optionC": "按各视觉对象所选的方向传播",
+    "optionD": "单向传播",
+    "explanation": "默认情况下，RLS 筛选器只沿一个方向传播。要让 RLS 双向传播，还需单独启用“双向应用安全筛选器”设置。"
+  },
+  "PL300-MNG-029": {
+    "question": "启用了 RLS 的报表通过订阅发送。邮件中图片所显示的数据由谁的 RLS 权限决定？",
+    "optionA": "订阅所有者",
+    "optionB": "每位收件人",
+    "optionC": "工作区管理员",
+    "optionD": "语义模型所有者",
+    "explanation": "订阅邮件中的图片显示订阅所有者的 RLS 权限所允许查看的数据，不按收件人的权限生成。"
+  },
+  "PL300-MNG-030": {
+    "question": "需要让订阅以 PDF 附件形式发送完整报表。必须满足什么条件？",
+    "optionA": "每位收件人都具有 Pro 许可证",
+    "optionB": "使用 Premium 或 PPU 工作区",
+    "optionC": "使用仪表板代替报表",
+    "optionD": "通过链接共享报表",
+    "explanation": "订阅需要使用 Premium 或 PPU 工作区，才能将完整报表作为 PDF 或 PowerPoint 附件发送。此功能仅适用于报表，不适用于仪表板。"
+  },
+  "PL300-MNG-031": {
+    "question": "每份 Power BI 报表可以设置多少个订阅？",
+    "optionA": "最多 10 个",
+    "optionB": "最多 50 个",
+    "optionC": "最多 24 个",
+    "optionD": "最多 100 个",
+    "explanation": "每份报表或每个仪表板最多可以设置 24 个订阅。"
+  },
+  "PL300-MNG-032": {
+    "question": "某个仪表板磁贴来自 DirectQuery 模型。默认情况下，它多久刷新一次？",
+    "optionA": "每 15 分钟",
+    "optionB": "每天",
+    "optionC": "每周",
+    "optionD": "每小时",
+    "explanation": "DirectQuery 仪表板磁贴默认每小时刷新一次，刷新间隔可以设为每 15 分钟到每周一次。"
+  }
+}

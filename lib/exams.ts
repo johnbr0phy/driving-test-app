@@ -24,9 +24,11 @@ import { stateLabelEs, stateSpanishTranslation } from "./stateSpanish";
 import { withoutHiddenSpanish } from "./hiddenSpanish";
 import type { Language, TestLanguage } from "@/i18n";
 import cdlEs from "./examTranslations/cdl.es.json";
+import dp700Zh from "./examTranslations/dp700.zh.json";
 import dp700Fr from "./examTranslations/dp700.fr.json";
 import dp700Ja from "./examTranslations/dp700.ja.json";
 import dp700Es from "./examTranslations/dp700.es.json";
+import sc300Zh from "./examTranslations/sc300.zh.json";
 import sc300Fr from "./examTranslations/sc300.fr.json";
 import sc300Ja from "./examTranslations/sc300.ja.json";
 import sc300Es from "./examTranslations/sc300.es.json";
@@ -46,6 +48,7 @@ import az305Fr from "./examTranslations/az305.fr.json";
 import az305Ja from "./examTranslations/az305.ja.json";
 import az305Es from "./examTranslations/az305.es.json";
 import calrbsEs from "./examTranslations/calrbs.es.json";
+import pl300Zh from "./examTranslations/pl300.zh.json";
 import pl300Fr from "./examTranslations/pl300.fr.json";
 import pl300Ja from "./examTranslations/pl300.ja.json";
 import ccspJa from "./examTranslations/ccsp.ja.json";
@@ -18417,8 +18420,9 @@ const pl300: ExamConfig = {
     es: examTranslation(pl300Es),
     fr: examTranslation(pl300Fr),
     ja: examTranslation(pl300Ja),
+    zh: examTranslation(pl300Zh),
   },
-  review: { es: "machine", fr: "machine", ja: "machine" },
+  review: { es: "machine", fr: "machine", ja: "machine", zh: "machine" },
   stateCode: "PL300",
   idBase: 67300,
   slug: "/pl-300",
@@ -26950,8 +26954,9 @@ const sc300: ExamConfig = {
     es: examTranslation(sc300Es),
     fr: examTranslation(sc300Fr),
     ja: examTranslation(sc300Ja),
+    zh: examTranslation(sc300Zh),
   },
-  review: { es: "machine", fr: "machine", ja: "machine" },
+  review: { es: "machine", fr: "machine", ja: "machine", zh: "machine" },
   stateCode: "SC300",
   idBase: 2601600,
   slug: "/microsoft-sc-300",
@@ -27317,8 +27322,9 @@ const dp700: ExamConfig = {
     es: examTranslation(dp700Es),
     fr: examTranslation(dp700Fr),
     ja: examTranslation(dp700Ja),
+    zh: examTranslation(dp700Zh),
   },
-  review: { es: "machine", fr: "machine", ja: "machine" },
+  review: { es: "machine", fr: "machine", ja: "machine", zh: "machine" },
   stateCode: "DP700",
   idBase: 8689000,
   slug: "/dp-700",

@@ -151,3 +151,56 @@ test("Canadian citizenship samples and Quiz answers use guest rows in both langu
     }
   }
 });
+
+test("Chinese certification pages start the selected exam and expose only guest questions and Quiz answers", t => {
+  setupLandingRender(t);
+  const { ExamSampleQuestions } = require("../components/exam/ExamSampleQuestions.tsx");
+  const { ExamLandingHero, ExamLandingCTA } = require("../components/exam/ExamLandingHero.tsx");
+  const { ExamLandingHeroClient } = require("../components/exam/ExamLandingHeroClient.tsx");
+  const { v1BankForAccess } = require("../lib/server/v1BankAccess.ts");
+  const { TranslatedExamLanding } = require("../components/exam/TranslatedExamLanding.tsx");
+  function find(node, type) {
+    if (node?.type === type) return node.props;
+    if (!node?.props) return;
+    for (const child of React.Children.toArray(node.props.children)) {
+      const props = find(child, type);
+      if (props) return props;
+    }
+  }
+  const exams = EXAMS.filter(e => e.translations?.zh?.landingPath.startsWith("/zh/moni-kaoshi/"));
+  assert.ok(exams.length);
+  for (const exam of exams) {
+    const path = landingIn(getCatalogEntry(exam.id), "zh");
+    const page = require("../app" + path + "/page.tsx");
+    assert.equal(page.metadata.robots.index, false);
+    const tree = TranslatedExamLanding(page.default().props);
+    const hero = find(ExamLandingHero(find(tree, ExamLandingHero)), ExamLandingHeroClient);
+    const cta = find(tree, ExamLandingCTA);
+    assert.equal(hero.lang, "zh");
+    assert.equal(cta.lang, "zh");
+    assert.equal(cta.dashboardHref, exam.slug + "/dashboard");
+    assert.equal(hero.dashboardHref, cta.dashboardHref);
+    const first = hero.tryQuestion;
+    assert.equal(first.examId, exam.id);
+    const guest = v1BankForAccess(exam, false).translations.zh;
+    const visible = new Map(guest.filter(q => q.question).map(q => [q.questionId, q]));
+    const row = visible.get(first.questionId);
+    assert.equal(first.stem, row.question);
+    assert.equal(first.options[first.correctIndex], row["option" + row.correctAnswer]);
+    assert.equal(first.explanation, row.explanation);
+    const sample = find(tree, ExamSampleQuestions);
+    assert.equal(sample.guestOnly, true);
+    const children = React.Children.toArray(ExamSampleQuestions(sample).props.children);
+    const quiz = JSON.parse(children.find(e => e.type === "script").props.dangerouslySetInnerHTML.__html);
+    const list = children.find(e => e.type === "ol").props.children;
+    assert.ok(list.length);
+    assert.equal(quiz.hasPart.length, list.length);
+    for (const [i, item] of quiz.hasPart.entries()) {
+      const q = visible.get(list[i].key);
+      assert.ok(q, list[i].key);
+      assert.equal(item.text, q.question);
+      assert.equal(item.acceptedAnswer.text, q["option" + q.correctAnswer]);
+      assert.equal(item.comment.text, q.explanation);
+    }
+  }
+});

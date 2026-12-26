@@ -5,6 +5,9 @@ const paths: Record<string, string> = {
   awsaif: "/zh/moni-kaoshi/aws-ai-practitioner",
   awssap: "/zh/moni-kaoshi/aws-solutions-architect-professional",
   ai901: "/zh/moni-kaoshi/ai-901",
+  capm: "/zh/moni-kaoshi/capm",
+  pmiacp: "/zh/moni-kaoshi/pmi-acp",
+  pmp: "/zh/moni-kaoshi/pmp",
   aws: "/zh/moni-kaoshi/aws-cloud-practitioner",
   sc900: "/zh/moni-kaoshi/sc-900",
 };

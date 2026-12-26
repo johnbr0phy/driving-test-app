@@ -161,12 +161,18 @@ test('an expired credential never reuses Premium and a fresh token recovers', as
 
 test('Chinese V2 requests cannot reuse a paid or English revision for guest practice', async () => {
   const { v2BankRequest } = require('../lib/fetchQuestionBank.ts');
-  for (const id of ['az900', 'sc900', 'awsaif', 'awssap', 'ai901', 'aws']) {
+  for (const id of ['az900', 'sc900', 'awsaif', 'awssap', 'ai901', 'capm', 'pmiacp', 'pmp', 'aws']) {
     const request = v2BankRequest(id, 'zh');
     const original = await read(v2BankRequest(id, 'en'));
     const paid = await read(request, { authorization: 'Bearer valid' });
     const guest = await read({ ...request, revision: paid.revision });
     assert.equal(guest.bank.localizedCopy.language, 'zh');
+    if (id === 'pmp') {
+      assert.deepEqual(Object.keys(guest.bank.stimuli), ['PMP-CS1']);
+      assert.deepEqual(guest.bank.stimuli['PMP-CS1'], paid.bank.stimuli['PMP-CS1']);
+      assert.match(paid.bank.stimuli['PMP-CS2'].text, /[一-龥]/);
+      assert.ok(!JSON.stringify(guest).includes(paid.bank.stimuli['PMP-CS2'].text));
+    }
     assert.ok(paid.bank.questions.every(q => !q.redacted));
     assert.notEqual(guest.revision, original.revision);
     assert.deepEqual(guest.bank.questions.filter(q => q.redacted), original.bank.questions.filter(q => q.redacted));

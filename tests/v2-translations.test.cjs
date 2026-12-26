@@ -76,11 +76,11 @@ test("French overlays preserve redactions and grading and cannot inherit Spanish
   assert.throws(() => translatedBank("mapgrowth", base, overlay, "fr"), /Missing/);
 });
 
-test("Chinese Fundamentals practice retains progress, grading and access when returning to English", async () => {
+test("Simplified Chinese practice retains progress, grading and access when returning to English", async () => {
   const { createSession, scoreSession } = require("../lib/v2/session.ts");
   const { drillQuestions } = require("../lib/v2/training.ts");
   const index = bank => new Map(bank.questions.map(q => [q.id, q]));
-  for (const id of ["az900", "sc900", "awsaif", "awssap", "ai901", "aws"]) {
+  for (const id of ["az900", "sc900", "awsaif", "awssap", "ai901", "capm", "pmiacp", "pmp", "aws"]) {
     const exam = getExamV2(id);
     for (const paid of [false, true]) {
       const bank = await getV2BankForAccess(exam, paid, "zh");
@@ -100,7 +100,10 @@ test("Chinese Fundamentals practice retains progress, grading and access when re
         assert.equal(stage.remaining, exam.sections[0].modules[0].timeLimit);
         assert.equal(stage.questionIds.length, exam.sections[0].modules[0].questionCount);
         const questions = index(bank);
-        for (const key of stage.questionIds) stage.answers[key] = questions.get(key).correct;
+        for (const key of stage.questionIds) {
+          const q = questions.get(key);
+          stage.answers[key] = q.format === "numeric" ? q.numeric.answers[0] : q.correct;
+        }
         const saved = JSON.parse(JSON.stringify(session));
         const result = scoreSession(localized, session, questions);
         assert.equal(result.composite, 100);

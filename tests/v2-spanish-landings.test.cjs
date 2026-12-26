@@ -195,6 +195,9 @@ for (const [examId, language, expectedPath, landing] of [
   ["awsaif", "zh", "/zh/moni-kaoshi/aws-ai-practitioner", require("../app/zh/moni-kaoshi/aws-ai-practitioner/page.tsx")],
   ["awssap", "zh", "/zh/moni-kaoshi/aws-solutions-architect-professional", require("../app/zh/moni-kaoshi/aws-solutions-architect-professional/page.tsx")],
   ["ai901", "zh", "/zh/moni-kaoshi/ai-901", require("../app/zh/moni-kaoshi/ai-901/page.tsx")],
+  ["capm", "zh", "/zh/moni-kaoshi/capm", require("../app/zh/moni-kaoshi/capm/page.tsx")],
+  ["pmiacp", "zh", "/zh/moni-kaoshi/pmi-acp", require("../app/zh/moni-kaoshi/pmi-acp/page.tsx")],
+  ["pmp", "zh", "/zh/moni-kaoshi/pmp", require("../app/zh/moni-kaoshi/pmp/page.tsx")],
   ["aws", "zh", "/zh/moni-kaoshi/aws-cloud-practitioner", require("../app/zh/moni-kaoshi/aws-cloud-practitioner/page.tsx")],
   ["sc900", "zh", "/zh/moni-kaoshi/sc-900", require("../app/zh/moni-kaoshi/sc-900/page.tsx")],
 ]) test(`the ${examId} ${language} landing starts localized practice and uses only free questions`, async () => {

@@ -1,0 +1,1602 @@
+{
+  "AZ305-IDN-001": {
+    "question": "某公司希望以混合方式登录 Microsoft Entra ID，并尽量减少需要运维的本地基础结构。应选择哪种方法？",
+    "optionA": "密码哈希同步",
+    "optionB": "直通身份验证",
+    "optionC": "与 AD FS 联合",
+    "optionD": "与 PingFederate 联合",
+    "explanation": "在各种混合登录方法中，密码哈希同步所需的本地基础结构最少。直通身份验证需要本地代理，联合身份验证需要联合服务器场。"
+  },
+  "AZ305-IDN-002": {
+    "question": "某公司要求登录 Microsoft Entra ID 时执行本地帐户锁定和登录时段限制，除此之外没有需要联合身份验证的需求。应选择哪种方法？",
+    "optionA": "密码哈希同步",
+    "optionB": "直通身份验证",
+    "optionC": "与 AD FS 联合",
+    "optionD": "启用 MFA 的纯云帐户",
+    "explanation": "直通身份验证在登录时通过本地 Active Directory 验证密码，因此帐户状态、密码策略和登录时段限制均生效。联合身份验证也能执行这些限制，但 Microsoft 仅在 Microsoft Entra ID 的原生功能无法满足需求时才建议采用该方法。"
+  },
+  "AZ305-IDN-003": {
+    "question": "Microsoft Entra ID 将登录请求交给另一个受信任的系统进行身份验证。哪种混合登录方法采用这种方式？",
+    "optionA": "直通身份验证",
+    "optionB": "密码哈希同步",
+    "optionC": "与 AD FS 联合",
+    "optionD": "无缝单一登录",
+    "explanation": "采用联合身份验证时，Entra 将身份验证交给 AD FS 等其他受信任的系统。直通身份验证则通过本地代理验证密码。"
+  },
+  "AZ305-IDN-004": {
+    "question": "某公司通过 AD FS 联合身份验证让用户登录。Microsoft 建议启用哪种备用登录方法？",
+    "optionA": "无缝 SSO",
+    "optionB": "通行密钥登录",
+    "optionC": "第二台 Entra Connect 服务器",
+    "optionD": "密码哈希同步",
+    "explanation": "Microsoft 建议在使用直通身份验证或联合身份验证时启用密码哈希同步作为后备。处于暂存模式的 Entra Connect 服务器可保障同步持续运行，但无法为用户提供另一种登录方式。"
+  },
+  "AZ305-IDN-005": {
+    "question": "某公司使用直通身份验证。只有同时启用密码哈希同步，Microsoft Entra ID Protection 才能进行哪项检测？",
+    "optionA": "凭据泄露",
+    "optionB": "异常移动",
+    "optionC": "不熟悉的登录属性",
+    "optionD": "匿名 IP 地址",
+    "explanation": "Microsoft Entra ID Protection 的凭据泄露报告只有在启用密码哈希同步后才能使用。其他登录检测依靠登录数据，适用于所有混合登录方法。"
+  },
+  "AZ305-IDN-006": {
+    "question": "某公司计划在生产环境中为 20,000 名用户部署直通身份验证。Microsoft 建议使用多少个身份验证代理？",
+    "optionA": "1 个",
+    "optionB": "3 个",
+    "optionC": "2 个",
+    "optionD": "6 个",
+    "explanation": "Microsoft 建议使用 3 个直通身份验证代理。只使用 1 个代理会给所有云登录带来单点故障风险。"
+  },
+  "AZ305-IDN-007": {
+    "question": "直通身份验证能在登录时执行哪项仅靠密码哈希同步无法执行的本地控制措施？",
+    "optionA": "凭据泄露检测",
+    "optionB": "本地智能卡检查",
+    "optionC": "Active Directory 登录时段限制",
+    "optionD": "Active Directory 组同步",
+    "explanation": "直通身份验证在登录时在本地检查密码，因此帐户状态、密码策略和登录时段限制均生效。凭据泄露检测则相反，它需要密码哈希同步。"
+  },
+  "AZ305-IDN-008": {
+    "question": "公司不得在哪个位置安装直通身份验证代理？",
+    "optionA": "已加入域的服务器上",
+    "optionB": "靠近域控制器的位置",
+    "optionC": "Entra Connect 服务器上",
+    "optionD": "外围网络中",
+    "explanation": "Microsoft 明确指出，不得将直通身份验证代理放在外围网络中。代理应在能访问域控制器的服务器上运行。"
+  },
+  "AZ305-IDN-009": {
+    "question": "根据 Microsoft 混合标识指南，何时应优先采用联合身份验证而非直通身份验证？",
+    "optionA": "Entra ID 的原生功能无法满足某项需求时",
+    "optionB": "必须执行本地密码策略时",
+    "optionC": "域内电脑需要单一登录时",
+    "optionD": "每天有超过 100,000 名用户登录时",
+    "explanation": "Microsoft Entra ID 的原生功能无法满足登录需求时，适合采用联合身份验证。直通身份验证可执行本地密码策略，用户数量也不是采用联合身份验证的理由。"
+  },
+  "AZ305-IDN-010": {
+    "question": "虚拟机经常被回收，必须在每台新虚拟机创建前授予访问权限，且无需管理凭据。应选择哪种标识？",
+    "optionA": "系统分配的托管标识",
+    "optionB": "用户分配的托管标识",
+    "optionC": "使用机密的服务主体",
+    "optionD": "使用证书的服务主体",
+    "explanation": "用户分配的托管标识独立于任何单个资源，因此可在创建虚拟机前授予权限，并供多台虚拟机共用。系统分配的标识随虚拟机一起创建和删除，而服务主体需要管理凭据。"
+  },
+  "AZ305-IDN-011": {
+    "question": "某公司必须使用硬件安全模块保护 Azure Key Vault 中的密钥。需要哪个 Key Vault 层级？",
+    "optionA": "标准层",
+    "optionB": "启用清除保护的标准层",
+    "optionC": "高级层",
+    "optionD": "使用 Azure RBAC 的标准层",
+    "explanation": "在 Azure Key Vault 中使用 HSM 保护密钥需要高级层。无论如何配置删除或访问设置，标准层都通过软件保护密钥。"
+  },
+  "AZ305-IDN-012": {
+    "question": "某公司担心内部人员会在保留期结束前永久擦除已删除的 Key Vault 机密。哪项设置可防止这种情况？",
+    "optionA": "软删除",
+    "optionB": "CanNotDelete 锁",
+    "optionC": "专用终结点",
+    "optionD": "清除保护",
+    "explanation": "清除保护会添加基于时间的锁，使任何人（包括恶意内部人员）都无法在保留期结束前清除已删除的项。单独使用软删除可防止误删。"
+  },
+  "AZ305-IDN-013": {
+    "question": "某公司运行 5 个应用，每个应用都需要自己的机密。Microsoft Learn 建议如何组织 Azure Key Vault？",
+    "optionA": "每个应用一个保管库",
+    "optionB": "每个区域一个保管库",
+    "optionC": "每个租户一个保管库",
+    "optionD": "每个管理组一个保管库",
+    "explanation": "Microsoft Learn 建议为每个应用单独设置密钥保管库，以限制安全事件的影响范围。共享保管库一旦被攻破，所有应用的机密都会暴露。"
+  },
+  "AZ305-IDN-014": {
+    "question": "架构师必须在创建 Web 应用前授予存储访问权限。所有应用可共用哪种托管标识？",
+    "optionA": "第一个应用上由系统分配的标识",
+    "optionB": "单独创建的用户分配标识",
+    "optionC": "存储资源上由系统分配的标识",
+    "optionD": "托管计划上由系统分配的标识",
+    "explanation": "可以提前创建用户分配的标识并授予权限，然后供多个应用共用。系统分配的标识归其所属资源专用。"
+  },
+  "AZ305-IDN-015": {
+    "question": "仅启用 Key Vault 软删除而未启用清除保护，可防范哪种风险？",
+    "optionA": "内部人员恶意清除数据",
+    "optionB": "整个 Azure 区域丢失",
+    "optionC": "误删机密",
+    "optionD": "通过公共终结点读取机密",
+    "explanation": "软删除可防止误删。清除保护会添加基于时间的锁，还能阻止恶意内部人员执行清除操作。"
+  },
+  "AZ305-IDN-016": {
+    "question": "某公司希望通过条件访问要求从公司网络外部登录时进行 MFA。以下哪组中的两种许可证均能单独满足要求？",
+    "optionA": "Entra ID Free 或 Entra ID P1",
+    "optionB": "Entra ID P2 或 M365 商业基础版",
+    "optionC": "M365 商业基础版或 Entra ID Free",
+    "optionD": "Entra ID P1 或 Entra ID P2",
+    "explanation": "条件访问策略需要 Microsoft Entra ID P1 或 P2 许可证，其中任一种均可。Entra ID Free 和 Microsoft 365 商业基础版均不包含这两种许可证。"
+  },
+  "AZ305-IDN-017": {
+    "question": "经理必须定期确认哪些人员仍需要通过 PIM 管理的 Azure 资源角色。应使用哪项功能？",
+    "optionA": "访问评审",
+    "optionB": "条件访问",
+    "optionC": "访问包",
+    "optionD": "PIM 激活审批",
+    "explanation": "访问评审允许指定的评审者重新评估 PIM 中现有的 Azure 角色分配。评审可定期重复进行。"
+  },
+  "AZ305-IDN-018": {
+    "question": "某公司使用 Microsoft Entra ID Free，希望根据位置和设备状态设置登录规则。首先必须做什么？",
+    "optionA": "启用安全默认值",
+    "optionB": "购买 P1 或 P2 许可证",
+    "optionC": "启用特权标识管理",
+    "optionD": "部署 Entra Connect 同步",
+    "explanation": "条件访问需要 Microsoft Entra ID P1 或 P2 许可证。安全默认值会应用一套固定的保护措施，无法根据位置或设备状态设置规则。"
+  },
+  "AZ305-IDN-019": {
+    "question": "架构师正在规划 Microsoft Entra 访问评审。以下哪项不在评审范围内？",
+    "optionA": "组成员资格",
+    "optionB": "企业应用程序访问权限",
+    "optionC": "存储帐户访问密钥",
+    "optionD": "访问包分配",
+    "explanation": "访问评审涵盖组成员资格、应用访问权限、访问包以及 PIM 中管理的 Microsoft Entra 角色和 Azure 资源角色。存储帐户密钥是共享机密，并非分配给个人的权限。"
+  },
+  "AZ305-IDN-020": {
+    "question": "合作伙伴接受了 Microsoft Entra B2B 邀请。通常由谁管理凭据，谁控制对共享应用的访问？",
+    "optionA": "邀请方管理凭据，合作伙伴控制访问",
+    "optionB": "两者均由合作伙伴负责",
+    "optionC": "两者均由邀请方负责",
+    "optionD": "合作伙伴管理凭据，邀请方控制访问",
+    "explanation": "来宾使用自己的标识，由合作伙伴或其标识提供者管理。发出邀请的组织控制对其应用的访问。"
+  },
+  "AZ305-GOV-001": {
+    "question": "某公司正在设计管理组层次结构。不计根级别和订阅级别，最多可以有多少层？",
+    "optionA": "6 层",
+    "optionB": "4 层",
+    "optionC": "8 层",
+    "optionD": "10 层",
+    "explanation": "管理组层次结构最多支持 6 层深度，不计根级别和订阅级别。"
+  },
+  "AZ305-GOV-002": {
+    "question": "某公司未设置默认管理组。新订阅会放在哪里？",
+    "optionA": "沙盒管理组中",
+    "optionB": "根管理组下",
+    "optionC": "创建者的顶层组下",
+    "optionD": "平台组中",
+    "explanation": "除非设置了默认管理组，否则新订阅会放在根管理组下。"
+  },
+  "AZ305-GOV-003": {
+    "question": "架构师正在拟定管理组层次结构。云采用框架建议的理想层数是多少？",
+    "optionA": "1 至 2 层",
+    "optionB": "5 至 6 层",
+    "optionC": "3 至 4 层",
+    "optionD": "6 层，即平台上限",
+    "explanation": "云采用框架建议保持层次结构扁平，理想情况为 3 至 4 层。6 层是平台上限，并非设计目标。"
+  },
+  "AZ305-GOV-004": {
+    "question": "某公司需要为一个工作负载分别设置开发、测试和生产环境。云采用框架建议如何隔离这些环境？",
+    "optionA": "按管理组隔离",
+    "optionB": "按资源组隔离",
+    "optionC": "按 Azure 区域隔离",
+    "optionD": "按订阅隔离",
+    "explanation": "云采用框架使用不同订阅隔离开发、测试和生产环境，不使用管理组来隔离。"
+  },
+  "AZ305-GOV-005": {
+    "question": "某公司希望管理组能反映其组织结构。根据云采用框架，管理组的用途是什么？",
+    "optionA": "分配 Azure Policy 策略",
+    "optionB": "隔离开发与生产环境",
+    "optionC": "向应用团队授予 RBAC 角色",
+    "optionD": "反映汇报关系",
+    "explanation": "云采用框架使用管理组分配策略，而非反映组织结构或计费安排。不同环境按订阅隔离，工作负载团队不在管理组范围内获得 RBAC 角色。"
+  },
+  "AZ305-GOV-006": {
+    "question": "某跨国公司要求每个 Azure 区域设置一个管理组。云采用框架在什么情况下支持这种做法？",
+    "optionA": "各区域有独立预算时",
+    "optionB": "数据驻留要求需要这样做时",
+    "optionC": "各区域有自己的 IT 团队时",
+    "optionD": "不同区域的延迟有差异时",
+    "explanation": "云采用框架仅在数据驻留要求有此需要时才为各区域创建管理组。"
+  },
+  "AZ305-GOV-007": {
+    "question": "某工作负载团队自行管理资源。云采用框架建议不要在哪个范围内授予该团队 RBAC 角色？",
+    "optionA": "订阅",
+    "optionB": "资源组",
+    "optionC": "管理组",
+    "optionD": "单个资源",
+    "explanation": "云采用框架建议不要在管理组范围内向工作负载团队授予 Azure RBAC 角色。"
+  },
+  "AZ305-GOV-008": {
+    "question": "某个工作负载必须满足公司其他工作负载无需遵循的 PCI 控制要求。Microsoft Learn 有何建议？",
+    "optionA": "为其单独设置资源组",
+    "optionB": "为其单独分配 Azure 区域",
+    "optionC": "为其单独设置 Entra 租户",
+    "optionD": "为其单独设置订阅",
+    "explanation": "如果工作负载需要 PCI 控制措施等额外策略，或会超出订阅限制，就应为其单独设置订阅。"
+  },
+  "AZ305-GOV-009": {
+    "question": "新订阅应自动加入沙盒管理组。管理员应在门户中的何处进行配置？",
+    "optionA": "根管理组设置",
+    "optionB": "沙盒管理组设置",
+    "optionC": "订阅策略分配",
+    "optionD": "计费帐户设置",
+    "explanation": "在根管理组设置中更改默认管理组。否则，新订阅会加入根管理组。"
+  },
+  "AZ305-GOV-010": {
+    "question": "某公司在 3 个 Azure 区域运营，没有数据驻留要求，并将开发与生产环境隔离。哪种设计符合云采用框架的建议？",
+    "optionA": "不按区域分组，按管理组隔离环境",
+    "optionB": "不按区域分组，按订阅隔离环境",
+    "optionC": "每个区域一个组，按订阅隔离环境",
+    "optionD": "每个区域一个组，按管理组隔离环境",
+    "explanation": "云采用框架仅在数据驻留要求有此需要时才为区域创建管理组，并按订阅而非管理组隔离开发与生产环境。"
+  },
+  "AZ305-GOV-011": {
+    "question": "某工作负载团队使用同一管理组下的 3 个订阅。根据云采用框架的管理组指南，应在哪里为团队分配 Azure RBAC 角色？",
+    "optionA": "该管理组",
+    "optionB": "根管理组",
+    "optionC": "每个订阅",
+    "optionD": "一个共享资源组",
+    "explanation": "云采用框架建议不要在管理组范围内向工作负载团队授予 Azure RBAC 角色，因此应在各订阅上分配角色。"
+  },
+  "AZ305-GOV-012": {
+    "question": "某工作负载与其他工作负载共享订阅，即将超出一项无法提高的订阅限额。Microsoft Learn 有何建议？",
+    "optionA": "使用新资源组",
+    "optionB": "使用新管理组",
+    "optionC": "将其拆分到两个区域",
+    "optionD": "将其迁移到新订阅",
+    "explanation": "如果工作负载需要额外策略或会超出订阅限制，就应为其单独设置订阅。资源组和管理组都不会改变订阅限制。"
+  },
+  "AZ305-GOV-013": {
+    "question": "财务、人力资源和销售部门各自收到单独的发票，因此公司计划分别为它们设置管理组。云采用框架有何建议？",
+    "optionA": "按策略需求分组",
+    "optionB": "按环境分组",
+    "optionC": "按部门账单分组",
+    "optionD": "按 Azure 区域分组",
+    "explanation": "云采用框架使用管理组分配策略，而非反映计费安排或组织结构。"
+  },
+  "AZ305-GOV-014": {
+    "question": "某公司必须阻止包括所有者在内的任何人在获准区域以外创建虚拟机。哪项控制措施合适？",
+    "optionA": "自定义 Azure RBAC 角色",
+    "optionB": "使用 deny 效果的 Azure Policy 策略",
+    "optionC": "订阅上的 ReadOnly 锁",
+    "optionD": "管理组上的 RBAC 角色",
+    "explanation": "无论谁进行更改，Azure Policy 都会评估资源状态，因此也能阻止所有者。Azure RBAC 控制用户可执行的操作，而所有者可以为自己授予更多权限。"
+  },
+  "AZ305-GOV-015": {
+    "question": "以下哪项由 Azure RBAC 控制，而 Azure Policy 无法控制？",
+    "optionA": "资源可使用的 SKU",
+    "optionB": "资源可使用的区域",
+    "optionC": "用户可执行的操作",
+    "optionD": "资源必须带有的标记",
+    "explanation": "Azure RBAC 控制用户可执行的操作。Azure Policy 评估资源的状态，例如 SKU、区域或标记。"
+  },
+  "AZ305-GOV-016": {
+    "question": "某公司分配了一项用于添加缺失标记的策略。现有资源仍不合规。如何使其合规？",
+    "optionA": "重新分配策略",
+    "optionB": "按需扫描合规性",
+    "optionC": "扩大分配范围",
+    "optionD": "执行修正任务",
+    "explanation": "需要执行修正任务才能使现有资源合规，仅分配策略还不够。合规性扫描只会重新评估资源。"
+  },
+  "AZ305-GOV-017": {
+    "question": "某订阅已有 200 台缺少某项设置的虚拟机。向该订阅分配一项 deployIfNotExists 策略后，这些虚拟机会怎样？",
+    "optionA": "等待执行修正任务",
+    "optionB": "在 24 小时内修正",
+    "optionC": "无法启动",
+    "optionD": "在夜间重新部署",
+    "explanation": "需要执行修正任务才能使现有资源合规，仅分配策略还不够。在此之前，这些虚拟机会显示为不合规。"
+  },
+  "AZ305-GOV-018": {
+    "question": "资源必须带有所属资源组的成本中心标记。公司应如何实现？",
+    "optionA": "使用默认标记继承机制",
+    "optionB": "使用 Azure Policy 应用该标记",
+    "optionC": "在订阅上添加标记",
+    "optionD": "使用 CanNotDelete 锁",
+    "explanation": "资源不会继承资源组的标记，因此需使用 Azure Policy 强制要求或重新应用这些标记。订阅标记也不会被继承。"
+  },
+  "AZ305-GOV-019": {
+    "question": "架构师为资源组添加了 Owner=Finance 标记。组内已有的资源会怎样？",
+    "optionA": "所有资源在一小时内获得该标记",
+    "optionB": "只有新资源获得该标记",
+    "optionC": "没有资源获得该标记",
+    "optionD": "只有尚无标记的资源获得该标记",
+    "explanation": "资源不会继承资源组的标记。可使用 Azure Policy 强制要求或重新应用这些标记。"
+  },
+  "AZ305-GOV-020": {
+    "question": "某公司计划将大部分 Azure 策略分配到根管理组。云采用框架有何建议？",
+    "optionA": "将基线策略和工作负载策略都放在该组",
+    "optionB": "在该组分配每项策略，并用标记划定范围",
+    "optionC": "在该组分配后再豁免部分订阅",
+    "optionD": "尽量减少根组上的策略分配",
+    "explanation": "云采用框架建议尽量减少根管理组上的策略分配。"
+  },
+  "AZ305-MON-001": {
+    "question": "某公司必须将 Azure 资源日志发送到在 Azure 外部运行的 Splunk SIEM。应在诊断设置中选择哪个目标？",
+    "optionA": "事件中心",
+    "optionB": "存储帐户",
+    "optionC": "Log Analytics 工作区",
+    "optionD": "Application Insights",
+    "explanation": "要将 Azure 日志发送到 Azure 外部的 SIEM 或工具，应在诊断设置中将日志流式传输到事件中心。存储帐户用于归档。"
+  },
+  "AZ305-MON-002": {
+    "question": "资源日志必须归档保存 7 年，且很少读取。应在诊断设置中选择哪个目标？",
+    "optionA": "事件中心",
+    "optionB": "存储帐户",
+    "optionC": "Application Insights",
+    "optionD": "数据收集终结点",
+    "explanation": "要归档数据，应在诊断设置中将数据发送到存储帐户。事件中心会将数据流式传输到其他工具。"
+  },
+  "AZ305-MON-003": {
+    "question": "某公司必须将 Azure 虚拟机的 Windows 事件日志收集到 Log Analytics 中。需要什么？",
+    "optionA": "每台虚拟机上的诊断设置",
+    "optionB": "每台虚拟机上的启动诊断",
+    "optionC": "Azure Monitor 代理和数据收集规则",
+    "optionD": "活动日志导出规则",
+    "explanation": "收集 Windows 事件、Syslog 和性能计数器等来宾操作系统数据，需要配合使用 Azure Monitor 代理和数据收集规则。虚拟机诊断设置涵盖来自主机的平台数据，不涵盖来宾操作系统数据。"
+  },
+  "AZ305-MON-004": {
+    "question": "Microsoft 建议使用哪项服务在大批虚拟机上强制分配 Azure Monitor 数据收集规则？",
+    "optionA": "Azure Monitor 警报",
+    "optionB": "Azure Advisor",
+    "optionC": "Azure Monitor 诊断设置",
+    "optionD": "Azure Policy",
+    "explanation": "使用 Azure Policy 可大规模强制分配规则。资源关联将数据收集规则与计算机关联起来。"
+  },
+  "AZ305-MON-005": {
+    "question": "某公司必须跟踪一个请求经过 Web 前端、API 和数据库调用的全过程。哪项服务提供此功能？",
+    "optionA": "Application Insights",
+    "optionB": "虚拟机见解",
+    "optionC": "网络观察程序",
+    "optionD": "活动日志",
+    "explanation": "Application Insights 提供跨应用组件的分布式跟踪。虚拟机见解显示虚拟机性能及依赖关系，无法显示单个请求的路径。"
+  },
+  "AZ305-MON-006": {
+    "question": "收集以下哪种来源的数据需要 Azure Monitor 代理？",
+    "optionA": "订阅活动日志",
+    "optionB": "Linux 虚拟机的 Syslog",
+    "optionC": "主机 CPU 平台指标",
+    "optionD": "Key Vault 资源日志",
+    "explanation": "收集 Syslog、Windows 事件和性能计数器等来宾操作系统数据，需要配合使用 Azure Monitor 代理和数据收集规则。活动日志、平台指标和资源日志来自 Azure 本身。"
+  },
+  "AZ305-MON-007": {
+    "question": "某公司同时运行 Logic Apps 工作流和 Azure Functions。Microsoft Learn 指出应使用哪种工具监视函数？",
+    "optionA": "Azure 门户中的运行历史记录",
+    "optionB": "事件网格系统主题",
+    "optionC": "Application Insights",
+    "optionD": "网络观察程序日志",
+    "explanation": "根据 Microsoft Learn，使用 Application Insights 监视 Azure Functions，通过 Azure 门户和 Azure Monitor 日志监视 Logic Apps 的运行情况。"
+  },
+  "AZ305-MON-008": {
+    "question": "根据 Microsoft Learn，应在哪里监视 Logic Apps 工作流的运行情况？",
+    "optionA": "仅在 Application Insights 中",
+    "optionB": "事件网格系统主题中",
+    "optionC": "Azure Advisor 报告中",
+    "optionD": "门户和 Azure Monitor 日志中",
+    "explanation": "通过 Azure 门户和 Azure Monitor 日志监视 Logic Apps 的运行情况，而 Azure Functions 使用 Application Insights。"
+  },
+  "AZ305-MON-009": {
+    "question": "架构师已在 Application Insights 中定位到一次缓慢的结账操作。哪种工具能显示该请求跨组件的完整过程，包括依赖项和异常详细信息？",
+    "optionA": "事务诊断视图",
+    "optionB": "性能视图",
+    "optionC": "搜索视图",
+    "optionD": "故障视图",
+    "explanation": "事务诊断显示端到端操作。其他视图有助于查找需要调查的缓慢操作、单条遥测记录或故障。"
+  },
+  "AZ305-MON-010": {
+    "question": "诊断设置中的哪个目标支持外部 SIEM 持续引入 Azure 资源日志？",
+    "optionA": "Log Analytics 工作区",
+    "optionB": "Azure 事件中心",
+    "optionC": "Azure 存储帐户",
+    "optionD": "Azure Monitor 指标存储",
+    "explanation": "诊断设置将事件发送到事件中心，供外部系统引入。存储帐户是归档目标。"
+  },
+  "AZ305-MON-011": {
+    "question": "某公司在 3 个区域有 12 个订阅，没有数据主权、传输成本或访问方面的限制。Microsoft Learn 建议使用多少个 Log Analytics 工作区？",
+    "optionA": "3",
+    "optionB": "12",
+    "optionC": "1",
+    "optionD": "36",
+    "explanation": "除非有特定要求需要更多工作区，否则 Microsoft Learn 建议使用一个集中式 Log Analytics 工作区。"
+  },
+  "AZ305-MON-012": {
+    "question": "根据 Microsoft Learn，以下哪项理由足以支持增设第二个 Log Analytics 工作区？",
+    "optionA": "每日引入量超过 1 TB",
+    "optionB": "每个团队都希望有自己的查询",
+    "optionC": "查询逐渐变慢",
+    "optionD": "日志必须保存在一个国家境内",
+    "explanation": "数据主权要求、避免出站数据传输费用或不同组之间不得互相查看数据，都可以成为单独设置工作区的理由，数据规模本身则不构成理由。"
+  },
+  "AZ305-MON-013": {
+    "question": "各应用团队必须共用一个 Log Analytics 工作区，且只能查询各自资源的日志。哪种访问模式合适？",
+    "optionA": "资源上下文访问",
+    "optionB": "工作区上下文访问",
+    "optionC": "每个团队一个工作区",
+    "optionD": "为所有人分配工作区读取者角色",
+    "explanation": "资源上下文访问允许用户仅读取其有权访问的资源的日志数据，无需整个工作区的权限。每个团队一个工作区不满足共享工作区的要求。"
+  },
+  "AZ305-MON-014": {
+    "question": "采用资源上下文访问 Log Analytics 时，用户需要哪项权限才能读取某台虚拟机的日志？",
+    "optionA": "工作区的读取者角色",
+    "optionB": "该虚拟机的读取权限",
+    "optionC": "Log Analytics 参与者角色",
+    "optionD": "订阅的所有者角色",
+    "explanation": "资源上下文访问允许用户读取其有权访问的资源的日志数据，无需整个工作区的权限。"
+  },
+  "AZ305-MON-015": {
+    "question": "美国东部的虚拟机将日志发送到西欧的工作区，传输费用高昂。Microsoft Learn 支持哪种做法？",
+    "optionA": "提高工作区的每日上限",
+    "optionB": "通过事件中心发送美国东部的日志",
+    "optionC": "在美国东部增设工作区",
+    "optionD": "使用基本日志计划",
+    "explanation": "避免出站数据传输费用是 Microsoft Learn 列出的单独设置 Log Analytics 工作区的理由之一。"
+  },
+  "AZ305-MON-016": {
+    "question": "某公司必须使用自己的密钥加密 Log Analytics 数据。需要什么？",
+    "optionA": "仅使用 Key Vault 标准层",
+    "optionB": "每个密钥一个工作区",
+    "optionC": "基本日志计划",
+    "optionD": "专用群集",
+    "explanation": "使用客户管理的密钥加密 Log Analytics 数据需要专用群集。"
+  },
+  "AZ305-REL-001": {
+    "question": "某公司计划使用一个 Azure SQL 数据库，预计数据量会增长到 20 TB。哪个服务层级合适？",
+    "optionA": "超大规模",
+    "optionB": "业务关键",
+    "optionC": "常规用途",
+    "optionD": "高级（DTU）",
+    "explanation": "Azure SQL 数据库的常规用途层和业务关键层每个数据库最多支持 4 TB，而超大规模层最多支持 128 TB。"
+  },
+  "AZ305-REL-002": {
+    "question": "使用 Azure SQL 数据库的 OLTP 应用要求存储延迟为 1 至 2 毫秒。哪个 vCore 层级合适？",
+    "optionA": "常规用途",
+    "optionB": "业务关键",
+    "optionC": "常规用途无服务器",
+    "optionD": "标准（DTU）",
+    "explanation": "业务关键层的存储延迟为 1 至 2 毫秒，常规用途层为 5 至 10 毫秒。"
+  },
+  "AZ305-REL-003": {
+    "question": "某公司正在规划 Azure SQL 数据库常规用途层的数据库容量。单个数据库的最大容量是多少？",
+    "optionA": "1 TB",
+    "optionB": "16 TB",
+    "optionC": "4 TB",
+    "optionD": "128 TB",
+    "explanation": "常规用途层和业务关键层每个数据库最多支持 4 TB。128 TB 是超大规模层的上限。"
+  },
+  "AZ305-REL-004": {
+    "question": "某应用在采用 vCore 模型的 Azure SQL 数据库中需要使用内存中 OLTP 表。必须使用哪个层级？",
+    "optionA": "常规用途层",
+    "optionB": "无服务器计算",
+    "optionC": "区域冗余的常规用途层",
+    "optionD": "业务关键层",
+    "explanation": "在 Azure SQL 数据库中使用内存中 OLTP 表需要业务关键层。"
+  },
+  "AZ305-REL-005": {
+    "question": "架构师应预计 Azure SQL 数据库常规用途层的存储延迟为多少？",
+    "optionA": "5 至 10 毫秒",
+    "optionB": "1 至 2 毫秒",
+    "optionC": "低于 0.5 毫秒",
+    "optionD": "20 至 30 毫秒",
+    "explanation": "常规用途层的存储延迟为 5 至 10 毫秒，业务关键层为 1 至 2 毫秒。"
+  },
+  "AZ305-REL-006": {
+    "question": "某超大规模数据库将报表查询发送到只读副本。不计命名副本，最多可有多少个这样的副本？",
+    "optionA": "1 个",
+    "optionB": "4 个",
+    "optionC": "2 个",
+    "optionD": "8 个",
+    "explanation": "超大规模层最多支持 4 个用于读取横向扩展的副本。"
+  },
+  "AZ305-REL-007": {
+    "question": "某开发用 Azure SQL 数据库一天中大部分时间处于空闲状态，偶有短暂的负载高峰。哪种计算选项按实际使用秒数计费？",
+    "optionA": "预配计算",
+    "optionB": "DTU 基本层",
+    "optionC": "无服务器计算",
+    "optionD": "超大规模预配计算",
+    "explanation": "Azure SQL 数据库的无服务器计算可自动缩放，并按实际使用的计算资源按秒计费。预配计算无论是否使用，都按预配容量计费。"
+  },
+  "AZ305-REL-008": {
+    "question": "某公司希望在新建 Azure SQL 数据库时，利用其 SQL Server 许可证享受 Azure 混合权益。哪个层级无法使用这项权益？",
+    "optionA": "常规用途",
+    "optionB": "业务关键",
+    "optionC": "区域冗余的业务关键",
+    "optionD": "超大规模",
+    "explanation": "新建超大规模数据库无法享受 Azure 混合权益。"
+  },
+  "AZ305-REL-009": {
+    "question": "某业务关键层数据库需要一个用于报表的只读副本，且不能产生额外费用。公司应使用什么？",
+    "optionA": "读取横向扩展",
+    "optionB": "活动异地复制",
+    "optionC": "超大规模命名副本",
+    "optionD": "每晚创建的数据库副本",
+    "explanation": "业务关键层和高级层通过读取横向扩展提供一个只读副本，无需额外付费。活动异地复制会增加一个收费的辅助数据库。"
+  },
+  "AZ305-REL-010": {
+    "question": "Azure SQL 数据库的哪些层级使用本地 SSD 存储，且最多有 3 个辅助副本？",
+    "optionA": "常规用途和标准",
+    "optionB": "业务关键和高级",
+    "optionC": "业务关键和标准",
+    "optionD": "常规用途和高级",
+    "explanation": "常规用途层、基本层和标准层使用远程存储，业务关键层和高级层使用本地 SSD，且最多有 3 个辅助副本。"
+  },
+  "AZ305-REL-011": {
+    "question": "Azure SQL 数据库常规用途层将数据文件保存在何处？",
+    "optionA": "每个副本的本地 SSD 上",
+    "optionB": "3 个辅助副本中",
+    "optionC": "远程存储中",
+    "optionD": "计算节点的内存中",
+    "explanation": "常规用途层、基本层和标准层使用远程存储，业务关键层和高级层使用本地 SSD，且最多有 3 个辅助副本。"
+  },
+  "AZ305-REL-012": {
+    "question": "某 SaaS 供应商托管 200 个客户数据库，繁忙时段各异且难以预测。使用哪项 Azure SQL 功能可将成本降至最低？",
+    "optionA": "弹性查询",
+    "optionB": "分片映射管理器",
+    "optionC": "超大规模命名副本",
+    "optionD": "弹性池",
+    "explanation": "弹性池适用于大量需求多变且难以预测的数据库，按池容量按小时计费，不对单个数据库收费。弹性查询和分片映射管理器分别用于跨数据库查询和数据放置，并非用于降低成本。"
+  },
+  "AZ305-REL-013": {
+    "question": "Azure SQL 数据库弹性池中的数据库如何计费？",
+    "optionA": "按池容量按小时计费",
+    "optionB": "按每个数据库按小时计费",
+    "optionC": "按计算使用秒数计费",
+    "optionD": "按执行的事务数计费",
+    "explanation": "弹性池按池容量按小时计费，不对单个数据库收费。按秒计费适用于无服务器计算。"
+  },
+  "AZ305-REL-014": {
+    "question": "某公司的数据必须分别存放在不同国家，且每部分都必须能独立缩放。哪种 Azure SQL 数据库设计合适？",
+    "optionA": "使用一个超大规模数据库",
+    "optionB": "使用分片映射管理器进行分片",
+    "optionC": "活动异地复制",
+    "optionD": "对副本进行弹性查询",
+    "explanation": "当数据必须分布在不同地点，或每个部分需要独立缩放时，适合使用分片映射管理器进行分片。异地复制则会复制整个数据库。"
+  },
+  "AZ305-REL-015": {
+    "question": "每月报表需要查询分散在多个 Azure SQL 数据库中的数据。哪项功能支持这一需求？",
+    "optionA": "读取横向扩展",
+    "optionB": "活动异地复制",
+    "optionC": "弹性查询",
+    "optionD": "弹性池",
+    "explanation": "弹性查询支持跨多个 Azure SQL 数据库进行报表查询。弹性池可共享容量，但不提供跨数据库查询。"
+  },
+  "AZ305-REL-016": {
+    "question": "某公司要原样迁移一个使用 SQL Server 代理作业和链接服务器的 SQL Server 应用。哪个 PaaS 目标合适？",
+    "optionA": "Azure SQL 数据库超大规模层",
+    "optionB": "Azure SQL 数据库无服务器计算",
+    "optionC": "Azure SQL 弹性池",
+    "optionD": "SQL 托管实例",
+    "explanation": "如果原样迁移需要 SQL Server 代理、CLR、数据库邮件、Service Broker 或链接服务器等实例级功能，适合使用 SQL 托管实例。"
+  },
+  "AZ305-REL-017": {
+    "question": "迁移 SQL Server 时，哪项应用需求意味着应选择 SQL 托管实例而非 Azure SQL 数据库？",
+    "optionA": "通过数据库邮件发送警报",
+    "optionB": "最多 4 TB 的数据",
+    "optionC": "时间点还原",
+    "optionD": "一个只读副本",
+    "explanation": "应用需要数据库邮件、SQL Server 代理、CLR、Service Broker 或链接服务器等实例级功能时，适合使用 SQL 托管实例。"
+  },
+  "AZ305-REL-018": {
+    "question": "必须对 Azure SQL 数据库及其备份和日志进行静态加密，且不能修改应用。公司应怎么做？",
+    "optionA": "启用始终加密",
+    "optionB": "使用默认的 TDE",
+    "optionC": "添加动态数据掩码",
+    "optionD": "在应用中加密数据",
+    "explanation": "透明数据加密会对数据库、备份和日志进行静态加密，无需修改应用，且默认已启用。"
+  },
+  "AZ305-REL-019": {
+    "question": "支持人员只能看到卡号的最后 4 位数字，存储的数据必须保持不变。哪项功能合适？",
+    "optionA": "透明数据加密",
+    "optionB": "始终加密",
+    "optionC": "动态数据掩码",
+    "optionD": "行级安全性",
+    "explanation": "动态数据掩码会在查询结果中隐藏值，同时保持存储的数据不变。始终加密会改变存储的内容，并隐藏整个值。"
+  },
+  "AZ305-REL-020": {
+    "question": "Azure SQL 数据库的哪项功能可以在无需修改应用的情况下保护静态备份和事务日志？",
+    "optionA": "始终加密",
+    "optionB": "传输层安全性",
+    "optionC": "动态数据掩码",
+    "optionD": "透明数据加密",
+    "explanation": "透明数据加密涵盖数据库、相关备份和事务日志，无需修改应用。"
+  },
+  "AZ305-NRL-001": {
+    "question": "某 IoT 应用每小时写入数百万个小对象，且要求低延迟。哪种存储帐户类型合适？",
+    "optionA": "高级块 Blob",
+    "optionB": "标准常规用途 v2",
+    "optionC": "高级页 Blob",
+    "optionD": "高级文件共享",
+    "explanation": "高级块 Blob 帐户适合事务率高、对象小以及要求低延迟的工作负载。页 Blob 用于存储磁盘形式的数据。"
+  },
+  "AZ305-NRL-002": {
+    "question": "某公司将 Blob 移到冷访问层（Cold）。为避免提前删除费用，必须至少在该层保留多久？",
+    "optionA": "30 天",
+    "optionB": "90 天",
+    "optionC": "60 天",
+    "optionD": "180 天",
+    "explanation": "最低存储时长分别为冷却层（Cool）30 天、冷层（Cold）90 天、归档层 180 天。"
+  },
+  "AZ305-NRL-003": {
+    "question": "根据 Microsoft 的说明，将已归档的 Azure Blob 解冻到联机层最长可能需要多久？",
+    "optionA": "最多 4 小时",
+    "optionB": "最多 24 小时",
+    "optionC": "最多 15 小时",
+    "optionD": "最多 1 小时",
+    "explanation": "读取归档数据前必须先解冻。根据优先级，解冻最长可能需要 15 小时，因此可能无法在 4 小时内完成。"
+  },
+  "AZ305-NRL-004": {
+    "question": "Azure Blob 存储生命周期管理无法执行哪项操作？",
+    "optionA": "将 Blob 移到冷却层（Cool）",
+    "optionB": "将 Blob 移到归档层",
+    "optionC": "删除超过指定时长的 Blob",
+    "optionD": "解冻已归档的 Blob",
+    "explanation": "生命周期管理可以移动 Blob 和处理到期的 Blob，但无法解冻已归档的 Blob。"
+  },
+  "AZ305-NRL-005": {
+    "question": "某公司需要在同一存储帐户中使用异地冗余存储和归档层。哪种冗余选项合适？",
+    "optionA": "GRS",
+    "optionB": "ZRS",
+    "optionC": "GZRS",
+    "optionD": "RA-GZRS",
+    "explanation": "ZRS、GZRS 和 RA-GZRS 帐户均不支持归档层，因此在所列选项中，只有 GRS 能同时提供异地冗余和归档功能。"
+  },
+  "AZ305-NRL-006": {
+    "question": "某公司希望使用 SSD Azure 文件共享。此类共享可以使用哪些冗余选项？",
+    "optionA": "LRS、ZRS 或 GRS",
+    "optionB": "仅 LRS 或 ZRS",
+    "optionC": "仅 GRS 或 GZRS",
+    "optionD": "任意冗余选项",
+    "explanation": "SSD Azure 文件共享仅支持 LRS 和 ZRS，因此使用 GRS 或 GZRS 的文件共享必须是 HDD 共享。"
+  },
+  "AZ305-NRL-007": {
+    "question": "某公司正在迁移一套企业 NAS，用于支持对延迟敏感的 SAP HANA 工作负载。哪种文件服务合适？",
+    "optionA": "Azure 文件存储 HDD 共享",
+    "optionB": "支持 NFS 的 Blob 存储",
+    "optionC": "Azure NetApp Files",
+    "optionD": "Azure 文件同步",
+    "explanation": "Azure NetApp Files 适用于企业 NAS 迁移及 SAP HANA 等对延迟敏感的工作负载。"
+  },
+  "AZ305-NRL-008": {
+    "question": "某媒体应用从头到尾顺序读取大文件，很少写入。Microsoft Learn 建议使用哪种存储服务？",
+    "optionA": "Azure 文件存储",
+    "optionB": "托管磁盘",
+    "optionC": "表存储",
+    "optionD": "Blob 存储",
+    "explanation": "Blob 存储适合以顺序读取大文件为主的工作负载，Azure 文件存储则适合随机访问工作负载。"
+  },
+  "AZ305-NRL-009": {
+    "question": "某数据库虚拟机的磁盘必须能在不改变容量的情况下分别调整 IOPS 和吞吐量，且不能停机。哪种方案合适？",
+    "optionA": "高级 SSD v2，逐项设置数值",
+    "optionB": "高级 SSD v2，更改性能层级",
+    "optionC": "高级 SSD，逐项设置数值",
+    "optionD": "高级 SSD，更改性能层级",
+    "explanation": "高级 SSD v2 可独立设置容量、IOPS 和吞吐量，且调整时无需停机。更改高级 SSD 的性能层级会同时改变 IOPS 和吞吐量，无法分别指定数值。"
+  },
+  "AZ305-NRL-010": {
+    "question": "使用 Azure 表存储的应用必须按 PartitionKey 和 RowKey 以外的属性进行筛选，且不能进行全表扫描。哪种方案合适？",
+    "optionA": "为每个筛选条件复制一张表",
+    "optionB": "Azure Cosmos DB for Table",
+    "optionC": "Blob 索引标记",
+    "optionD": "Azure Cache for Redis",
+    "explanation": "Azure 表存储仅为 PartitionKey 和 RowKey 编制索引，而 Cosmos DB for Table 自动为每个属性编制索引。"
+  },
+  "AZ305-NRL-011": {
+    "question": "某 Cosmos DB 帐户使用多个写入区域。无法使用哪种一致性级别？",
+    "optionA": "有限过期",
+    "optionB": "会话",
+    "optionC": "强",
+    "optionD": "最终",
+    "explanation": "Cosmos DB 强一致性无法与多个写入区域一起使用。"
+  },
+  "AZ305-NRL-012": {
+    "question": "Cosmos DB 的哪些一致性级别在读取时消耗的请求单位是其他级别的两倍？",
+    "optionA": "会话和最终",
+    "optionB": "强和会话",
+    "optionC": "有限过期和最终",
+    "optionD": "强和有限过期",
+    "explanation": "Cosmos DB 在强一致性和有限过期一致性下读取时，消耗的请求单位是另外 3 种较弱级别的两倍。"
+  },
+  "AZ305-NRL-013": {
+    "question": "某 Cosmos DB 帐户跨多个区域并使用有限过期一致性。可设置的最小滞后量是多少？",
+    "optionA": "100,000 次写入或 300 秒",
+    "optionB": "10 次写入或 5 秒",
+    "optionC": "1,000 次写入或 60 秒",
+    "optionD": "100 万次写入或 1 天",
+    "explanation": "对于多区域 Cosmos DB 帐户，有限过期一致性的滞后上限不能设置为低于 100,000 次写入或 300 秒。"
+  },
+  "AZ305-NRL-014": {
+    "question": "用户每次保存个人资料后都必须立即看到自己的更改，同时要尽量降低请求单位消耗。哪种 Cosmos DB 一致性合适？",
+    "optionA": "强",
+    "optionB": "会话",
+    "optionC": "有限过期",
+    "optionD": "最终",
+    "explanation": "会话一致性保证同一客户端会话能读到自己写入的数据。强一致性和有限过期一致性下读取所消耗的请求单位是较弱级别的两倍。"
+  },
+  "AZ305-NRL-015": {
+    "question": "某存储帐户必须只能通过虚拟网络内部的 IP 地址访问。哪项功能合适？",
+    "optionA": "存储防火墙规则",
+    "optionB": "服务终结点",
+    "optionC": "专用终结点",
+    "optionD": "共享访问签名",
+    "explanation": "专用终结点为存储帐户在虚拟网络中提供网络接口，而存储防火墙只允许选定的 IP 地址或子网访问公共终结点。"
+  },
+  "AZ305-NRL-016": {
+    "question": "未使用专用终结点时，存储帐户防火墙起什么作用？",
+    "optionA": "为帐户提供专用 IP 地址",
+    "optionB": "移除公共终结点",
+    "optionC": "使用客户密钥加密数据",
+    "optionD": "限制谁能访问公共终结点",
+    "explanation": "存储防火墙只允许选定的 IP 地址或子网访问公共终结点。专用终结点为帐户在虚拟网络中提供网络接口。"
+  },
+  "AZ305-INT-001": {
+    "question": "某公司需要尽量少做更改即可在 Azure 中运行现有 SQL Server Integration Services 包。Azure 数据工厂需要什么？",
+    "optionA": "Azure-SSIS 集成运行时",
+    "optionB": "自承载集成运行时",
+    "optionC": "Azure 集成运行时",
+    "optionD": "Synapse Spark 池",
+    "explanation": "Azure 数据工厂通过 Azure-SSIS 集成运行时在云中运行现有 SSIS 包。"
+  },
+  "AZ305-INT-002": {
+    "question": "Azure 数据工厂必须从企业防火墙后面的 SQL Server 复制数据。需要什么？",
+    "optionA": "Azure-SSIS 集成运行时",
+    "optionB": "自承载集成运行时",
+    "optionC": "公共 Azure 集成运行时",
+    "optionD": "Azure Synapse Link",
+    "explanation": "Azure 数据工厂通过自承载集成运行时访问本地或专用网络中的数据。"
+  },
+  "AZ305-INT-003": {
+    "question": "某公司需要管道支持跨区域数据流，并能在不同工厂之间共享运行时。哪项服务合适？",
+    "optionA": "Azure Synapse 管道",
+    "optionB": "Azure 流分析",
+    "optionC": "Azure 数据工厂",
+    "optionD": "逻辑应用消耗计划",
+    "explanation": "Azure 数据工厂支持跨区域数据流和跨工厂共享，而 Synapse 管道不支持这些功能。"
+  },
+  "AZ305-INT-004": {
+    "question": "分析师需要使用 T-SQL 对数据湖中的 Parquet 文件进行即席查询，无需加载数据且空闲时不产生费用。哪个 Synapse 选项合适？",
+    "optionA": "专用 SQL 池",
+    "optionB": "数据资源管理器池",
+    "optionC": "Apache Spark 池",
+    "optionD": "无服务器 SQL 池",
+    "explanation": "无服务器 SQL 可按需查询数据湖中的文件，而专用 SQL 池是持久化的大规模并行处理（MPP）数据仓库。"
+  },
+  "AZ305-INT-005": {
+    "question": "某项新设计需要对 Cosmos DB 业务数据执行零 ETL 分析。Microsoft 推荐哪项功能？",
+    "optionA": "Microsoft Fabric 中的镜像",
+    "optionB": "Azure Synapse Link",
+    "optionC": "每晚通过数据工厂复制",
+    "optionD": "定期还原备份",
+    "explanation": "Microsoft 推荐在 Microsoft Fabric 中使用 Cosmos DB 镜像，从而对业务数据进行零 ETL 分析。新项目已不再支持适用于 Cosmos DB 的 Synapse Link，每晚复制则属于批处理作业。"
+  },
+  "AZ305-INT-006": {
+    "question": "数据科学家需要托管的 Apache Spark 进行机器学习，分析师需要使用 SQL 查询同一数据湖。哪项服务合适？",
+    "optionA": "Synapse 专用 SQL 池",
+    "optionB": "Azure Databricks",
+    "optionC": "Azure 流分析",
+    "optionD": "Azure 数据工厂",
+    "explanation": "Azure Databricks 提供托管的 Apache Spark，用于大数据和机器学习，还为查询数据湖的分析师提供 Databricks SQL。"
+  },
+  "AZ305-INT-007": {
+    "question": "传感器警报必须在 1 秒内显示，每晚还会通过批处理预先计算月度汇总数据。依次对应哪两种数据路径？",
+    "optionA": "先温后冷",
+    "optionB": "先热后温",
+    "optionC": "先热后冷",
+    "optionD": "先温后热",
+    "explanation": "热数据路径会在几秒或更短时间内返回结果，冷数据路径则是预先计算聚合视图的批处理层。"
+  },
+  "AZ305-INT-008": {
+    "question": "流分析将准实时结果写入 SQL 数据库以供报表使用。这属于哪种数据路径？",
+    "optionA": "热路径",
+    "optionB": "冷路径",
+    "optionC": "批处理层",
+    "optionD": "温路径",
+    "explanation": "温数据路径将流分析与 SQL 数据库或 Cosmos DB 等温存储结合使用，以提供准实时结果。"
+  },
+  "AZ305-BDR-001": {
+    "question": "某公司希望使用一种同时支持 Azure 备份和 Azure Site Recovery 的保管库类型。哪种合适？",
+    "optionA": "恢复服务保管库",
+    "optionB": "备份保管库",
+    "optionC": "Azure Key Vault",
+    "optionD": "带资源保护程序的备份保管库",
+    "explanation": "备份保管库仅用于 Azure 备份，而恢复服务保管库可用于 Azure 备份和 Azure Site Recovery。"
+  },
+  "AZ305-BDR-002": {
+    "question": "某公司使用 Azure 备份和 Azure Site Recovery 保护工作负载。Microsoft Learn 建议如何为这两项服务安排保管库？",
+    "optionA": "共用一个保管库",
+    "optionB": "各用单独的保管库",
+    "optionC": "每对区域一个保管库",
+    "optionD": "每个资源组一个保管库",
+    "explanation": "Microsoft Learn 建议为 Azure 备份和 Azure Site Recovery 分别设置保管库。"
+  },
+  "AZ305-BDR-003": {
+    "question": "即使勒索软件试图删除备份或缩短保留期，备份也必须得以保留。哪项保管库功能合适？",
+    "optionA": "跨区域还原",
+    "optionB": "异地冗余保管库存储",
+    "optionC": "不可变保管库",
+    "optionD": "备份报告",
+    "explanation": "不可变保管库可保护备份免受勒索软件侵害，多用户授权则通过资源保护程序保护关键操作。"
+  },
+  "AZ305-BDR-004": {
+    "question": "某公司必须备份本地 Windows 服务器上的文件、文件夹和系统状态，且没有备份服务器。哪种方案合适？",
+    "optionA": "Azure Site Recovery",
+    "optionB": "Azure 文件同步",
+    "optionC": "虚拟机备份扩展",
+    "optionD": "MARS 代理",
+    "explanation": "MARS 代理可备份文件、文件夹和系统状态，DPM 或 MABS 则用于保护本地 Hyper-V 和 VMware 虚拟机。"
+  },
+  "AZ305-BDR-005": {
+    "question": "如果公司数据中心完全失效，必须将本地 VMware 虚拟机故障转移到 Azure。哪项服务合适？",
+    "optionA": "Azure Site Recovery",
+    "optionB": "结合 MABS 使用 Azure 备份",
+    "optionC": "Azure Migrate",
+    "optionD": "Azure 资源移动器",
+    "explanation": "Azure Site Recovery 可在区域之间复制 Azure 虚拟机，也可将本地 Hyper-V 虚拟机、VMware 虚拟机和物理服务器复制到 Azure。"
+  },
+  "AZ305-BDR-006": {
+    "question": "Azure Site Recovery 为本地 Hyper-V 虚拟机提供的最短复制间隔是多少？",
+    "optionA": "5 分钟",
+    "optionB": "30 秒",
+    "optionC": "15 分钟",
+    "optionD": "1 小时",
+    "explanation": "Azure Site Recovery 最快每 30 秒复制一次 Hyper-V 虚拟机，对 Azure 和 VMware 虚拟机则进行连续复制。"
+  },
+  "AZ305-BDR-007": {
+    "question": "某三层应用必须依次对数据库、应用层和 Web 层进行故障转移，最后运行一个脚本。哪种方案合适？",
+    "optionA": "Azure 备份策略",
+    "optionB": "流量管理器优先级路由",
+    "optionC": "Site Recovery 恢复计划",
+    "optionD": "每层一个可用性集",
+    "explanation": "Site Recovery 恢复计划可安排多层应用的故障转移顺序，并能运行 Azure 自动化 Runbook。"
+  },
+  "AZ305-BDR-008": {
+    "question": "Azure Blob 的操作备份将数据保存在何处？",
+    "optionA": "备份保管库中",
+    "optionB": "恢复服务保管库中",
+    "optionC": "配对的辅助区域中",
+    "optionD": "源存储帐户中",
+    "explanation": "Blob 的操作备份连续进行，数据保存在源存储帐户本地。"
+  },
+  "AZ305-BDR-009": {
+    "question": "某存储帐户必须可编辑，同时要防止误删。应对其设置哪种锁？",
+    "optionA": "对帐户设置 CanNotDelete 锁",
+    "optionB": "对帐户设置 ReadOnly 锁",
+    "optionC": "对每个容器设置 CanNotDelete 锁",
+    "optionD": "对 Blob 服务设置 ReadOnly 锁",
+    "explanation": "存储帐户上的 CanNotDelete 锁允许授权用户修改帐户，同时阻止删除帐户。ReadOnly 锁还会阻止更新。"
+  },
+  "AZ305-BDR-010": {
+    "question": "某 GRS 存储帐户的主要区域发生故障。如何恢复写入权限？",
+    "optionA": "读取辅助终结点的数据",
+    "optionB": "由客户发起帐户故障转移",
+    "optionC": "将帐户更改为 ZRS",
+    "optionD": "从软删除状态还原",
+    "explanation": "对于异地冗余存储，主要区域中断后，需要由客户发起帐户故障转移才能恢复写入。读取辅助终结点只提供读取能力。"
+  },
+  "AZ305-BDR-011": {
+    "question": "某 GRS 帐户需要一项 SLA，保证块 Blob 更改在 15 分钟内复制到辅助区域。哪项功能提供该保证？",
+    "optionA": "读取访问异地冗余",
+    "optionB": "异地区域冗余",
+    "optionC": "异地优先复制",
+    "optionD": "客户发起的故障转移",
+    "explanation": "对于 GRS 和 GZRS 帐户，异地优先复制增加了一项 SLA，保证在计费月 99% 的时间内，块 Blob 异地复制的滞后不超过 15 分钟。辅助区域读取访问和异地区域冗余本身均不提供滞后时间 SLA。"
+  },
+  "AZ305-BDR-012": {
+    "question": "某公司未更改标准层 Azure SQL 数据库的备份设置。最早可还原到多久以前？",
+    "optionA": "14 天",
+    "optionB": "30 天",
+    "optionC": "35 天",
+    "optionD": "7 天",
+    "explanation": "Azure SQL 数据库的时间点还原默认保留 7 天，可设置为 1 至 35 天，基本层可设置为 1 至 7 天。"
+  },
+  "AZ305-BDR-013": {
+    "question": "法规要求保留 Azure SQL 数据库的旧备份。长期保留功能最多可保留多久？",
+    "optionA": "最多 10 年",
+    "optionB": "最多 35 天",
+    "optionC": "最多 2 年",
+    "optionD": "最多 5 年",
+    "explanation": "Azure SQL 数据库长期保留功能最多可保留 10 年的备份。时间点还原最多保留 35 天。"
+  },
+  "AZ305-BDR-014": {
+    "question": "某公司计划将异地还原用作 Azure SQL 数据库的灾难恢复方案。必须满足哪项条件？",
+    "optionA": "备份存储使用 LRS 或 ZRS",
+    "optionB": "备份存储使用 GRS 或 GZRS",
+    "optionC": "存在故障转移组",
+    "optionD": "保留期设为超过 7 天",
+    "explanation": "只有备份存储使用 GRS 或 GZRS 时，Azure SQL 数据库才能进行异地还原，其 RTO 和 RPO 均为几分钟到几小时。"
+  },
+  "AZ305-BDR-015": {
+    "question": "Microsoft 给出的 Azure SQL 故障转移组和活动异地复制的恢复时间是多少？",
+    "optionA": "通常为 5 至 10 分钟",
+    "optionB": "几分钟到几小时",
+    "optionC": "通常不到 60 秒",
+    "optionD": "最多 12 小时",
+    "explanation": "Azure SQL 故障转移组和活动异地复制通常可在不到 60 秒内恢复。异地还原需要几分钟到几小时。"
+  },
+  "AZ305-BDR-016": {
+    "question": "Azure SQL 数据库发生区域故障转移后，应用必须继续使用相同的连接字符串。哪个选项合适？",
+    "optionA": "活动异地复制",
+    "optionB": "异地还原",
+    "optionC": "时间点还原",
+    "optionD": "故障转移组",
+    "explanation": "故障转移组保留读写和只读侦听器终结点，因此故障转移后连接字符串保持不变。"
+  },
+  "AZ305-BDR-017": {
+    "question": "某公司需要为一个 Azure SQL 数据库创建 3 个可读辅助数据库，其中一个位于同一区域。哪个选项合适？",
+    "optionA": "活动异地复制",
+    "optionB": "故障转移组",
+    "optionC": "读取横向扩展",
+    "optionD": "区域冗余配置",
+    "explanation": "活动异地复制允许创建多个可读副本，包括位于同一区域的副本，而故障转移组在另一个区域有一个辅助数据库。"
+  },
+  "AZ305-BDR-018": {
+    "question": "Azure SQL 托管实例的哪项功能会将所有用户数据库复制到另一个区域，并让它们一起切换？",
+    "optionA": "活动异地复制",
+    "optionB": "故障转移组",
+    "optionC": "异地还原",
+    "optionD": "区域冗余",
+    "explanation": "故障转移组管理托管实例上所有用户数据库的复制和故障转移。活动异地复制适用于 Azure SQL 数据库。"
+  },
+  "AZ305-BDR-019": {
+    "question": "某 Cosmos DB 帐户有一个写入区域和一个或多个读取区域，发生区域中断时不得丢失任何数据。哪种一致性级别合适？",
+    "optionA": "会话",
+    "optionB": "一致前缀",
+    "optionC": "强",
+    "optionD": "最终",
+    "explanation": "对于有一个写入区域且至少还有一个其他区域的 Cosmos DB 帐户，发生区域中断时，会话、一致前缀和最终一致性的 RPO 均小于 15 分钟，强一致性的 RPO 为零。"
+  },
+  "AZ305-BDR-020": {
+    "question": "区域中断导致某 Cosmos DB 帐户无法写入。团队希望尽快在另一个区域恢复写入。根据 Microsoft 的 Cosmos DB 可靠性指南，应怎么做？",
+    "optionA": "等待服务管理的故障转移",
+    "optionB": "执行时间点还原",
+    "optionC": "还原定期备份",
+    "optionD": "发起强制故障转移",
+    "explanation": "根据 Microsoft Learn，由客户发起强制故障转移通常只需几秒，而由服务管理的故障转移可能需要 1 小时或更久。还原操作能恢复数据，但无法在新区域恢复写入。"
+  },
+  "AZ305-HAV-001": {
+    "question": "即使区域内一整个数据中心发生故障，公司的虚拟机也必须继续运行。哪个选项合适？",
+    "optionA": "可用区",
+    "optionB": "可用性集",
+    "optionC": "邻近放置组",
+    "optionD": "专用主机",
+    "explanation": "可用性集可防范单个数据中心内部的故障，而可用区可防范整个数据中心失效。"
+  },
+  "AZ305-HAV-002": {
+    "question": "要满足 Azure 虚拟机 99.95% 的 SLA，一个可用性集至少需要多少台虚拟机？",
+    "optionA": "1 台",
+    "optionB": "2 台",
+    "optionC": "3 台",
+    "optionD": "5 台",
+    "explanation": "在同一可用性集中部署至少 2 台虚拟机即可满足 Azure 虚拟机 99.95% 的 SLA。"
+  },
+  "AZ305-HAV-003": {
+    "question": "某设计将每台虚拟机同时放在可用性集和可用区中。该设计存在什么问题？",
+    "optionA": "可用性集需要高级磁盘",
+    "optionB": "可用区需要规模集",
+    "optionC": "一台虚拟机不能同时使用两者",
+    "optionD": "可用性集只跨两个可用区",
+    "explanation": "一台虚拟机不能同时使用可用性集和可用区。"
+  },
+  "AZ305-HAV-004": {
+    "question": "两台 SQL Server 虚拟机位于不同可用区。什么措施可防范来宾操作系统内部的故障？",
+    "optionA": "第三个可用区",
+    "optionB": "可用性集",
+    "optionC": "更大的虚拟机规格",
+    "optionD": "可用性组",
+    "explanation": "可用性集和可用区都无法防范来宾操作系统内部的故障，这需要可用性组或故障转移群集实例。"
+  },
+  "AZ305-HAV-005": {
+    "question": "在 Azure 虚拟机上，哪种 SQL Server 高可用性方案无需共享存储？",
+    "optionA": "可用性组",
+    "optionB": "故障转移群集实例",
+    "optionC": "存储空间直通群集",
+    "optionD": "共享磁盘群集",
+    "explanation": "SQL Server 可用性组无需共享存储。故障转移群集实例的节点之间共享存储。"
+  },
+  "AZ305-HAV-006": {
+    "question": "某公司在 Azure 虚拟机上运行 SQL Server 故障转移群集实例。如何为其增添灾难恢复能力？",
+    "optionA": "在同一可用区添加第二个 FCI 节点",
+    "optionB": "将日志传送到另一个区域",
+    "optionC": "使用高级 SSD 共享磁盘",
+    "optionD": "使用邻近放置组",
+    "explanation": "SQL Server 故障转移群集实例提供高可用性，但不提供灾难恢复，因此可通过日志传送或可用性组增添灾难恢复能力。"
+  },
+  "AZ305-HAV-007": {
+    "question": "某公司计划跨两个区域为 SQL Server 部署分布式可用性组。需要哪个 SQL Server 版本？",
+    "optionA": "标准版",
+    "optionB": "Web 版",
+    "optionC": "企业版",
+    "optionD": "Express 版",
+    "explanation": "分布式可用性组需要企业版，并可消除单个 Windows Server 故障转移群集造成的单点故障风险。"
+  },
+  "AZ305-HAV-008": {
+    "question": "对于 Azure 虚拟机上的 SQL Server，哪种灾难恢复方法通常可实现较低的 RPO？",
+    "optionA": "Azure Site Recovery",
+    "optionB": "Azure 备份",
+    "optionC": "异地冗余存储复制",
+    "optionD": "数据库原生复制",
+    "explanation": "对于 SQL Server，数据库原生灾难恢复通常能实现比 Azure Site Recovery 更低的 RPO。"
+  },
+  "AZ305-HAV-009": {
+    "question": "Azure SQL 数据库的哪个选项通常能在不到 30 秒内恢复，且 RPO 为零？",
+    "optionA": "区域冗余",
+    "optionB": "故障转移组",
+    "optionC": "异地还原",
+    "optionD": "长期保留",
+    "explanation": "Azure SQL 数据库区域冗余通常能在不到 30 秒内恢复，且 RPO 为零。"
+  },
+  "AZ305-HAV-010": {
+    "question": "某 Azure SQL 数据库使用标准层（DTU），现在需要区域冗余。必须做出什么更改？",
+    "optionA": "启用异地复制",
+    "optionB": "从标准层迁移到其他层级",
+    "optionC": "增加 DTU 数量",
+    "optionD": "添加读取横向扩展副本",
+    "explanation": "Azure SQL 数据库的基本层和标准层不支持区域冗余。"
+  },
+  "AZ305-HAV-011": {
+    "question": "Azure 存储如何复制写入 GZRS 帐户的数据？",
+    "optionA": "先在一个数据中心内同步复制，再异步复制到另一个区域",
+    "optionB": "先跨可用区异步复制，再同步复制到另一个区域",
+    "optionC": "先跨可用区同步复制，再异步复制到另一个区域",
+    "optionD": "跨可用区同步复制，并同步复制到另一个区域",
+    "explanation": "GZRS 在主要区域内通过跨可用区同步复制实现冗余，然后将数据异步复制到辅助区域。"
+  },
+  "AZ305-HAV-012": {
+    "question": "哪种情况下可免收 Cosmos DB 区域冗余附加费？",
+    "optionA": "单区域写入帐户",
+    "optionB": "无服务器帐户",
+    "optionC": "数据量低于 1 TB 的帐户",
+    "optionD": "多区域写入帐户",
+    "explanation": "Cosmos DB 对多区域写入帐户和自动缩放集合免收区域冗余附加费。"
+  },
+  "AZ305-HAV-013": {
+    "question": "某 Cosmos DB 帐户在两个区域接受写入。设计中必须包含什么？",
+    "optionA": "冲突解决策略",
+    "optionB": "强一致性",
+    "optionC": "同步复制",
+    "optionD": "单区域故障转移优先级",
+    "explanation": "Cosmos DB 多区域写入采用异步复制，因此需要冲突解决策略。"
+  },
+  "AZ305-HAV-014": {
+    "question": "某 Web 应用在两个区域的应用服务上运行。要在两者之间进行故障转移，必须在应用前端部署什么？",
+    "optionA": "区域性应用程序网关",
+    "optionB": "全局路由器",
+    "optionC": "全局虚拟网络对等互连",
+    "optionD": "内部负载均衡器",
+    "explanation": "应用服务、AKS、Functions 等 Azure 计算平台均为区域性平台，因此多区域设计需要在前端部署全局路由器。"
+  },
+  "AZ305-HAV-015": {
+    "question": "位于美国东部的一个应用程序网关为美国东部和美国西部的 Web 服务器提供前端服务。主要缺陷是什么？",
+    "optionA": "美国西部的流量未加密",
+    "optionB": "两个区域需要两个 DNS 区域",
+    "optionC": "美国东部成为单点故障源",
+    "optionD": "网关无法访问其他区域",
+    "explanation": "为多个区域的后端部署一个区域性负载均衡器，会使该负载均衡器所在的区域成为单点故障源。"
+  },
+  "AZ305-HAV-016": {
+    "question": "为什么使用 Azure SQL 数据库的应用需要重试逻辑？",
+    "optionA": "备份会在夜间锁定表",
+    "optionB": "DTU 配额每小时重置",
+    "optionC": "查询会在 30 秒后停止",
+    "optionD": "节点故障转移会断开现有连接",
+    "explanation": "使用 Azure PaaS 数据库的应用需要重试逻辑，因为节点故障转移会断开已打开的连接。"
+  },
+  "AZ305-CMP-001": {
+    "question": "运维人员需要直接访问 Kubernetes API 和控制平面。哪项 Azure 服务提供这种访问能力？",
+    "optionA": "AKS",
+    "optionB": "容器应用",
+    "optionC": "容器实例",
+    "optionD": "适用于容器的应用服务",
+    "explanation": "AKS 开放 Kubernetes API 和控制平面。容器应用运行在 Kubernetes 上，但不开放底层 API。"
+  },
+  "AZ305-CMP-002": {
+    "question": "某团队希望容器能基于 Kubernetes 自动缩放，同时无需管理群集或其 API。哪项服务合适？",
+    "optionA": "Azure Kubernetes 服务",
+    "optionB": "Azure 容器应用",
+    "optionC": "Azure 容器实例",
+    "optionD": "Azure Batch",
+    "explanation": "Azure 容器应用运行在 Kubernetes 上，不提供对 Kubernetes API 的访问，因此团队无需管理群集。容器实例不支持自动缩放。"
+  },
+  "AZ305-CMP-003": {
+    "question": "某公司按需运行一个容器组，不需要编排或自动缩放。哪项服务符合要求且管理工作量最少？",
+    "optionA": "Azure Kubernetes 服务",
+    "optionB": "Azure Service Fabric",
+    "optionC": "Azure 容器实例",
+    "optionD": "应用服务环境",
+    "explanation": "Azure 容器实例可以运行单个容器或容器组，不提供编排或自动缩放。"
+  },
+  "AZ305-CMP-004": {
+    "question": "与 Azure 容器应用相比，Azure 容器实例缺少什么？",
+    "optionA": "容器组",
+    "optionB": "Linux 容器",
+    "optionC": "按秒计费",
+    "optionD": "自动缩放",
+    "explanation": "Azure 容器实例可以运行单个容器或容器组，不提供编排或自动缩放。"
+  },
+  "AZ305-CMP-005": {
+    "question": "某项每周运行一次的渲染作业需要数千个核心，公司希望两次运行之间不产生计算费用。哪项服务合适？",
+    "optionA": "Azure Batch",
+    "optionB": "固定规模的虚拟机规模集",
+    "optionC": "始终运行的 AKS 群集",
+    "optionD": "Functions 高级计划",
+    "explanation": "Azure Batch 适合大规模并行作业和高性能计算（HPC）作业，可在作业结束时将池缩减至零。"
+  },
+  "AZ305-CMP-006": {
+    "question": "某公司每天运行 500 个短时 Azure Batch 作业，每个作业都使用新池。Microsoft Learn 建议改用哪种方式？",
+    "optionA": "多个作业，每个作业一个新池",
+    "optionB": "一个作业包含多个任务，使用一个池",
+    "optionC": "一个作业，每个任务一个池",
+    "optionD": "多个作业，每个池使用更大的虚拟机",
+    "explanation": "与多个小作业相比，Azure Batch 在一个作业包含多个任务时表现更好。为每个短时作业新建池会浪费运行时间。"
+  },
+  "AZ305-CMP-007": {
+    "question": "某公司在虚拟机上运行网络虚拟设备和批处理进程。Microsoft Learn 建议使用哪个虚拟机大小系列？",
+    "optionA": "内存优化型",
+    "optionB": "存储优化型",
+    "optionC": "计算优化型",
+    "optionD": "GPU 加速型",
+    "explanation": "计算优化型虚拟机适合批处理进程、网络设备和中等流量的 Web 服务器。"
+  },
+  "AZ305-CMP-008": {
+    "question": "某函数每次调用都要运行 20 分钟。哪种 Azure Functions 计划无法托管该函数？",
+    "optionA": "弹性消耗计划",
+    "optionB": "弹性高级计划",
+    "optionC": "专用计划（应用服务）",
+    "optionD": "旧版消耗计划",
+    "explanation": "旧版消耗计划的超时时间上限为 10 分钟，而弹性消耗计划、高级计划和专用计划的默认超时时间为 30 分钟，且没有上限。"
+  },
+  "AZ305-CMP-009": {
+    "question": "Azure Functions 的弹性消耗计划、高级计划和专用计划中，函数的默认超时时间是多少？",
+    "optionA": "30 分钟",
+    "optionB": "5 分钟",
+    "optionC": "10 分钟",
+    "optionD": "60 分钟",
+    "explanation": "弹性消耗计划、高级计划和专用计划默认为 30 分钟，没有上限。旧版消耗计划默认为 5 分钟，上限为 10 分钟。"
+  },
+  "AZ305-CMP-010": {
+    "question": "函数必须通过虚拟网络集成访问专用数据库，还必须能缩减至零个实例。哪种计划合适？",
+    "optionA": "旧版消耗计划",
+    "optionB": "弹性消耗计划",
+    "optionC": "高级计划",
+    "optionD": "专用计划",
+    "explanation": "弹性消耗计划增加了虚拟网络集成功能，同时仍可缩减至零，旧版消耗计划无法兼顾两者。高级计划和专用计划不能缩减至零。"
+  },
+  "AZ305-CMP-011": {
+    "question": "哪种 Azure Functions 计划始终保留至少一个已预热的实例，因此永远不会缩减至零？",
+    "optionA": "弹性消耗计划",
+    "optionB": "旧版消耗计划",
+    "optionC": "高级计划",
+    "optionD": "容器应用托管",
+    "explanation": "Functions 高级计划始终保留至少一个已预热的实例，因此永远不会缩减至零。"
+  },
+  "AZ305-CMP-012": {
+    "question": "一个函数每分钟处理 10,000 条队列消息，另一个函数每天运行一次。公司应如何部署它们？",
+    "optionA": "部署在同一个函数应用中",
+    "optionB": "部署在同一应用的两个槽位中",
+    "optionC": "部署在使用更大计划的同一应用中",
+    "optionD": "分别部署在不同函数应用中",
+    "explanation": "将负载特征不同的函数分别部署到不同的函数应用中，可让各函数应用独立缩放。"
+  },
+  "AZ305-CMP-013": {
+    "question": "某工作流串联 4 个函数，重启后必须从检查点恢复运行。哪种方案合适？",
+    "optionA": "Durable Functions",
+    "optionB": "事件网格触发器",
+    "optionC": "计时器触发的函数",
+    "optionD": "HTTP 触发的函数",
+    "explanation": "Durable Functions 为函数链等有状态工作流维护状态、记录检查点并处理重启。"
+  },
+  "AZ305-CMP-014": {
+    "question": "某公司需要 Logic Apps 工作流支持虚拟网络集成，并在一个应用中包含多个工作流。哪种计划合适？",
+    "optionA": "逻辑应用消耗计划",
+    "optionB": "逻辑应用标准计划",
+    "optionC": "Power Automate 云端流",
+    "optionD": "Functions 消耗计划",
+    "explanation": "逻辑应用标准计划采用单租户模式，支持虚拟网络集成和每个应用多个工作流。消耗计划采用多租户模式，按执行次数付费，每个资源一个工作流。"
+  },
+  "AZ305-CMP-015": {
+    "question": "逻辑应用消耗计划和标准计划的租户模式有何区别？",
+    "optionA": "消耗计划为单租户，标准计划为多租户",
+    "optionB": "两者均为多租户",
+    "optionC": "消耗计划为多租户，标准计划为单租户",
+    "optionD": "两者均为单租户",
+    "explanation": "逻辑应用消耗计划采用多租户模式，按执行次数付费，每个资源一个工作流。标准计划采用单租户模式，每个应用可有多个工作流。"
+  },
+  "AZ305-CMP-016": {
+    "question": "根据 Microsoft Learn，哪项需求不适合使用逻辑应用来满足？",
+    "optionA": "大量 SaaS 连接器",
+    "optionB": "拖放式设计器",
+    "optionC": "计划工作流",
+    "optionD": "复杂的业务规则",
+    "explanation": "逻辑应用以设计器为核心，拥有丰富的连接器库，但不适合有实时性要求或涉及复杂业务规则的场景。"
+  },
+  "AZ305-CMP-017": {
+    "question": "某公司需要使用暂存槽将应用服务的新版本交换到生产环境。最低需要哪个应用服务层级？",
+    "optionA": "标准层",
+    "optionB": "基本层",
+    "optionC": "免费层",
+    "optionD": "共享层",
+    "explanation": "应用服务部署槽需要标准层或更高层级，交换操作会按生产环境的规模预热实例。"
+  },
+  "AZ305-CMP-018": {
+    "question": "某生产 AKS 群集需要正常运行时间 SLA，但不需要长期支持。哪个 AKS 层级能以最低成本满足要求？",
+    "optionA": "免费层",
+    "optionB": "标准层",
+    "optionC": "高级层",
+    "optionD": "使用可用区的免费层",
+    "explanation": "AKS 免费层没有 SLA，标准层为生产环境提供正常运行时间 SLA，高级层还提供 24 个月的长期支持。"
+  },
+  "AZ305-CMP-019": {
+    "question": "AKS 中所有节点都已满，导致 Pod 处于等待状态。哪个组件会添加节点？",
+    "optionA": "Pod 水平自动缩放器",
+    "optionB": "Pod 垂直自动缩放器",
+    "optionC": "群集自动缩放器",
+    "optionD": "Kubernetes 调度器",
+    "explanation": "在 AKS 中，Pod 水平自动缩放器调整 Pod 数量，而群集自动缩放器在无法调度 Pod 时添加节点。"
+  },
+  "AZ305-CMP-020": {
+    "question": "某公司现有的应用服务计划有剩余容量可供函数使用。哪种 Functions 托管计划合适？",
+    "optionA": "弹性消耗计划",
+    "optionB": "旧版消耗计划",
+    "optionC": "容器应用",
+    "optionD": "专用计划",
+    "explanation": "Functions 专用计划在应用服务实例上运行，因此可避免冷启动，但无法缩减至零。"
+  },
+  "AZ305-APP-001": {
+    "question": "每次创建 Blob 时都必须运行一个函数，且不得使用轮询。哪项服务可以路由此事件？",
+    "optionA": "事件网格",
+    "optionB": "事件中心",
+    "optionC": "服务总线队列",
+    "optionD": "队列存储",
+    "explanation": "事件网格在离散事件发生时响应并路由事件。事件中心用于流式传输大数据，队列则需要接收方拉取消息。"
+  },
+  "AZ305-APP-002": {
+    "question": "某遥测管道每秒引入数百万个事件，且必须能在以后重放这些事件。哪项服务合适？",
+    "optionA": "事件网格",
+    "optionB": "事件中心",
+    "optionC": "服务总线高级层",
+    "optionD": "队列存储",
+    "explanation": "事件中心用于流式传输大数据，保证各分区内有序，支持 Kafka 协议和事件重放。"
+  },
+  "AZ305-APP-003": {
+    "question": "某支付工作流需要先进先出（FIFO）传递、事务和重复检测。哪项服务合适？",
+    "optionA": "事件中心",
+    "optionB": "事件网格",
+    "optionC": "服务总线",
+    "optionD": "队列存储",
+    "explanation": "服务总线通过会话实现先进先出，还为企业消息传递提供事务、重复检测和死信处理功能。"
+  },
+  "AZ305-APP-004": {
+    "question": "某订单工作流需要严格按顺序处理事件。不应选择哪项服务？",
+    "optionA": "使用会话的服务总线",
+    "optionB": "使用单个分区的事件中心",
+    "optionC": "服务总线 FIFO 队列",
+    "optionD": "事件网格",
+    "explanation": "事件网格在离散事件发生时响应并路由事件，不保证顺序。服务总线会话和事件中心分区可以保持顺序。"
+  },
+  "AZ305-APP-005": {
+    "question": "3 个系统都必须各自收到每条订单消息的一个副本。哪种设计合适？",
+    "optionA": "一个主题配 3 个订阅",
+    "optionB": "一个队列配竞争使用者",
+    "optionC": "3 个存储队列",
+    "optionD": "一个使用会话的队列",
+    "explanation": "当多个接收方都必须各自收到每条消息的副本时，适合使用服务总线主题。同一队列上的竞争使用者各自只能收到部分消息，无法收到全部消息。"
+  },
+  "AZ305-APP-006": {
+    "question": "某团队正在比较事件中心与服务总线。事件中心缺少哪两项功能？",
+    "optionA": "重放和 Kafka 支持",
+    "optionB": "死信处理和重复检测",
+    "optionC": "死信处理和 Kafka 支持",
+    "optionD": "重放和重复检测",
+    "explanation": "事件中心用于流式传输大数据，保证各分区内有序，支持 Kafka 和重放，但不提供死信处理或重复检测。"
+  },
+  "AZ305-APP-007": {
+    "question": "某消息队列必须能容纳超过 80 GB 的数据。Microsoft Learn 建议使用哪项服务？",
+    "optionA": "服务总线标准层队列",
+    "optionB": "服务总线高级层队列",
+    "optionC": "队列存储",
+    "optionD": "事件网格主题",
+    "explanation": "队列存储适合容量超过 80 GB 的队列，服务总线队列则适合单条大小超过 64 KB 的消息。"
+  },
+  "AZ305-APP-008": {
+    "question": "某队列必须能传递每条大小为 200 KB 的消息。Microsoft Learn 建议使用哪项服务？",
+    "optionA": "队列存储中的队列",
+    "optionB": "事件网格主题",
+    "optionC": "通知中心",
+    "optionD": "服务总线队列",
+    "explanation": "服务总线队列适合单条大小超过 64 KB 的消息，队列存储则适合容量超过 80 GB 的队列。"
+  },
+  "AZ305-APP-009": {
+    "question": "即使接收方在任务中途崩溃，每条服务总线消息也必须至少处理一次。哪种接收模式合适？",
+    "optionA": "PeekLock",
+    "optionB": "ReceiveAndDelete",
+    "optionC": "预取",
+    "optionD": "自动转发",
+    "explanation": "服务总线的 PeekLock 模式提供至少一次处理保证，ReceiveAndDelete 模式提供至多一次处理保证。"
+  },
+  "AZ305-APP-010": {
+    "question": "某事件中心标准层命名空间每秒必须引入 5 MB 数据。需要多少个吞吐量单位？",
+    "optionA": "2 个",
+    "optionB": "5 个",
+    "optionC": "3 个",
+    "optionD": "10 个",
+    "explanation": "事件中心标准层的一个吞吐量单位允许每秒输入 1 MB 数据或 1,000 个事件，因此每秒输入 5 MB 数据需要 5 个单位。每秒 2 MB 指的是输出量。"
+  },
+  "AZ305-APP-011": {
+    "question": "某事件流必须保留 90 天，并使用客户管理的密钥。哪个事件中心层级合适？",
+    "optionA": "标准层",
+    "optionB": "基本层",
+    "optionC": "高级层",
+    "optionD": "启用捕获的标准层",
+    "explanation": "事件中心高级层可将事件保留 90 天，还提供资源隔离、客户管理的密钥和异地复制。"
+  },
+  "AZ305-APP-012": {
+    "question": "某公司需要在几分钟内完成 API 管理的预配，并能访问专用后端。哪个层级能以最低成本满足要求？",
+    "optionA": "基本 v2",
+    "optionB": "高级 v2",
+    "optionC": "开发人员",
+    "optionD": "标准 v2",
+    "explanation": "API 管理的 v2 层级可在几分钟内完成预配，标准 v2 和高级 v2 还为专用后端提供网络隔离。标准 v2 的成本低于高级 v2。"
+  },
+  "AZ305-APP-013": {
+    "question": "每个 API 团队都需要在同一 API 管理实例中拥有自己的工作区。Microsoft 的 API 管理层级比较表列出了支持工作区的层级。以下哪个层级没有工作区？",
+    "optionA": "消耗层",
+    "optionB": "基本 v2",
+    "optionC": "标准 v2",
+    "optionD": "高级 v2",
+    "explanation": "Microsoft 的 API 管理功能比较表列出基本 v2、标准 v2、高级和高级 v2 层级支持工作区。消耗层不在其中。"
+  },
+  "AZ305-APP-014": {
+    "question": "某公司需要保存应用设置的不可变副本，以便在发布出现问题后回滚。哪项功能合适？",
+    "optionA": "Key Vault 软删除",
+    "optionB": "应用程序配置快照",
+    "optionC": "应用程序配置功能标志",
+    "optionD": "Azure Policy 修正",
+    "explanation": "Azure 应用程序配置快照是设置在特定时间点的不可变副本，可用于回滚和审核。"
+  },
+  "AZ305-APP-015": {
+    "question": "审核人员需要证据，确认某个日期生产环境中应用的确切设置。应用程序配置的哪项功能合适？",
+    "optionA": "功能标志",
+    "optionB": "Key Vault 引用",
+    "optionC": "快照",
+    "optionD": "异地副本",
+    "explanation": "应用程序配置快照是设置在特定时间点的不可变副本，可用于回滚和审核。"
+  },
+  "AZ305-APP-016": {
+    "question": "API 管理必须能访问专用后端，公司希望使用 v2 层级。哪些 v2 层级提供所需的网络隔离？",
+    "optionA": "基本 v2 和标准 v2",
+    "optionB": "基本 v2 和高级 v2",
+    "optionC": "仅高级 v2",
+    "optionD": "标准 v2 和高级 v2",
+    "explanation": "标准 v2 和高级 v2 为专用后端提供网络隔离。基本 v2 不提供此功能。"
+  },
+  "AZ305-MIG-001": {
+    "question": "某公司必须快速将应用迁移到 Azure，且不改动代码。哪种迁移策略合适？",
+    "optionA": "重新托管",
+    "optionB": "重构代码",
+    "optionC": "重新设计架构",
+    "optionD": "重新生成",
+    "explanation": "重新托管会原样迁移工作负载，无需改动代码。重构代码则会做少量改动，使应用能够使用 PaaS 服务。"
+  },
+  "AZ305-MIG-002": {
+    "question": "某公司将单体应用拆分为微服务，使每个部分都能在 Azure 中独立缩放。这属于哪种迁移策略？",
+    "optionA": "重新托管",
+    "optionB": "重新设计架构",
+    "optionC": "重构代码",
+    "optionD": "停用",
+    "explanation": "重新设计架构会修改应用代码以实现云端扩展，例如将单体应用拆分为微服务。重构代码只做少量改动。"
+  },
+  "AZ305-MIG-003": {
+    "question": "某公司需要根据本地实际使用情况确定 Azure 虚拟机规格并估算成本，且不能在服务器上安装代理。哪种方案合适？",
+    "optionA": "Azure Site Recovery",
+    "optionB": "数据库迁移服务",
+    "optionC": "Azure Migrate 设备",
+    "optionD": "Azure 资源移动器",
+    "explanation": "Azure Migrate 设备以无代理方式发现服务器并收集性能数据，用于按性能确定虚拟机规格和估算成本。"
+  },
+  "AZ305-MIG-004": {
+    "question": "某公司将现有 Azure 虚拟机从西欧移到北欧。哪种工具合适？",
+    "optionA": "Azure Migrate 设备",
+    "optionB": "数据库迁移服务",
+    "optionC": "Azure Data Box",
+    "optionD": "Azure 资源移动器",
+    "explanation": "Azure 资源移动器在区域、订阅和资源组之间移动现有 Azure 资源，不用于将本地资源迁移到 Azure。"
+  },
+  "AZ305-MIG-005": {
+    "question": "使用 Azure 数据库迁移服务将 SQL Server 迁移到 Azure 时，哪个目标仅支持脱机迁移？",
+    "optionA": "Azure SQL 数据库",
+    "optionB": "Azure SQL 托管实例",
+    "optionC": "Azure 虚拟机上的 SQL Server",
+    "optionD": "业务关键层托管实例",
+    "explanation": "使用 Azure 数据库迁移服务将 SQL Server 迁移到 Azure SQL 数据库时只能脱机迁移，迁移到 SQL 托管实例或虚拟机上的 SQL Server 时则可联机或脱机迁移。"
+  },
+  "AZ305-MIG-006": {
+    "question": "某公司必须通过脱机运输方式将 200 TB 的数据传到 Azure。针对这一数据量，Microsoft Learn 有何建议？",
+    "optionA": "Azure 存储移动器",
+    "optionB": "120 TB 的 Data Box",
+    "optionC": "Data Box Disk",
+    "optionD": "导入/导出磁盘",
+    "explanation": "对于 40 至 480 TB 的数据传输，Microsoft Learn 建议使用 120 TB 配置的 Azure Data Box。Azure 存储移动器通过网络复制数据，无法脱机传输。"
+  },
+  "AZ305-MIG-007": {
+    "question": "某公司计划使用 Azure 导入/导出作业将数据从 Azure 复制到磁盘。可以从哪些源导出？",
+    "optionA": "仅 Azure 文件存储",
+    "optionB": "Blob 存储和 Azure 文件存储",
+    "optionC": "仅 Blob 存储",
+    "optionD": "仅托管磁盘",
+    "explanation": "使用 Azure 导入/导出服务时需寄送自己的磁盘。该服务只能从 Blob 存储导出数据，不能从 Azure 文件存储导出。"
+  },
+  "AZ305-MIG-008": {
+    "question": "使用 Data Box 批量复制 SMB 共享后，必须将此后发生的更改同步到 Azure。哪项服务合适？",
+    "optionA": "Azure Data Box Disk",
+    "optionB": "Azure 资源移动器",
+    "optionC": "Azure Migrate 设备",
+    "optionD": "Azure 存储移动器",
+    "explanation": "Azure 存储移动器通过靠近源的代理迁移 SMB 和 NFS 共享，可以在 Data Box 批量复制后同步后续更改。"
+  },
+  "AZ305-NET-001": {
+    "question": "某全球性 Web 应用需要边缘缓存、TLS 卸载、路径路由和区域间快速故障转移。哪项服务合适？",
+    "optionA": "Azure Front Door",
+    "optionB": "流量管理器",
+    "optionC": "应用程序网关",
+    "optionD": "Azure 负载均衡器",
+    "explanation": "需要缓存、TLS 卸载、路径路由和快速故障转移的 HTTP(S) 应用，可选择全球性服务 Azure Front Door。应用程序网关是区域性服务。"
+  },
+  "AZ305-NET-002": {
+    "question": "某分支机构的路由器必须使用 IPsec，通过公共互联网将整个分支网络连接到 Azure 虚拟网络。哪种方案合适？",
+    "optionA": "点到站点 VPN",
+    "optionB": "站点到站点 VPN",
+    "optionC": "ExpressRoute 专用对等互连",
+    "optionD": "虚拟网络到虚拟网络 VPN",
+    "explanation": "站点到站点 VPN 通过 IPsec 隧道将本地网络连接到 Azure。点到站点 VPN 适用于单个远程用户。"
+  },
+  "AZ305-NET-003": {
+    "question": "两个辐射型虚拟网络都与同一个中心网络建立了对等互连，但无法互相访问。原因是什么？",
+    "optionA": "辐射网络需要网关传输",
+    "optionB": "辐射网络必须位于同一区域",
+    "optionC": "对等互连不具备传递性",
+    "optionD": "对等互连需要 VPN 网关",
+    "explanation": "虚拟网络对等互连不具备传递性，因此辐射网络间的流量需通过用户定义的路由经过中心防火墙或网络虚拟设备（NVA），或者由两个辐射网络直接建立对等互连。"
+  },
+  "AZ305-NET-004": {
+    "question": "某全球性应用在自定义端口上使用 UDP，并需要在区域之间进行故障转移。以下哪项服务合适？",
+    "optionA": "Azure Front Door",
+    "optionB": "应用程序网关",
+    "optionC": "Azure CDN",
+    "optionD": "流量管理器",
+    "explanation": "流量管理器基于 DNS，因此可处理非 HTTP(S) 流量，但由于 DNS 缓存和 TTL 的影响，故障转移较慢。Front Door 和应用程序网关处理 HTTP(S) 流量。"
+  },
+  "AZ305-NET-005": {
+    "question": "通过提供商接入的 ExpressRoute 线路默认能为公司提供什么？",
+    "optionA": "未加密的专用线路",
+    "optionB": "使用 IPsec 加密的专用线路",
+    "optionC": "使用 MACsec 加密的线路",
+    "optionD": "加密的互联网路径",
+    "explanation": "ExpressRoute 使用专用线路，默认不加密。使用 MACsec 需要 ExpressRoute Direct，IPsec 则需在 ExpressRoute 之上另行配置。"
+  },
+  "AZ305-NET-006": {
+    "question": "中心辐射型网络中，辐射网络之间的流量必须经过检查。哪种设计合适？",
+    "optionA": "在每个辐射网络上启用网关传输",
+    "optionB": "中心防火墙配合用户定义的路由",
+    "optionC": "辐射网络之间直接对等互连",
+    "optionD": "仅在中心子网上使用 NSG",
+    "explanation": "通过用户定义的路由，可让辐射网络之间的流量经过中心防火墙或 NVA。直接对等互连也能连通辐射网络，但会绕过中心检查。"
+  },
+  "AZ305-NET-007": {
+    "question": "某区域性 Web 应用需要 Web 应用程序防火墙，并要根据路径将流量路由到两个后端池。哪项服务合适？",
+    "optionA": "Azure 负载均衡器",
+    "optionB": "流量管理器",
+    "optionC": "应用程序网关",
+    "optionD": "NAT 网关",
+    "explanation": "应用程序网关是区域性第 7 层负载均衡器，提供 WAF、TLS 卸载以及基于路径的路由或多站点路由。"
+  },
+  "AZ305-NET-008": {
+    "question": "某公司需要一个接入 Microsoft 网络的 100 Gbps 专用端口。哪个选项合适？",
+    "optionA": "提供商提供的 ExpressRoute 线路",
+    "optionB": "VPN 网关",
+    "optionC": "虚拟 WAN VPN",
+    "optionD": "ExpressRoute Direct",
+    "explanation": "ExpressRoute Direct 提供 10、100 或 400 Gbps 的端口。"
+  },
+  "AZ305-NET-009": {
+    "question": "各辐射网络必须使用中心网络的 ExpressRoute 网关。需要哪些对等互连设置？",
+    "optionA": "中心网络允许网关传输，辐射网络使用远程网关",
+    "optionB": "中心网络使用远程网关，辐射网络允许网关传输",
+    "optionC": "中心网络和辐射网络均允许网关传输",
+    "optionD": "中心网络和辐射网络均使用远程网关",
+    "explanation": "要让辐射网络使用中心网络的 VPN 或 ExpressRoute 网关，中心网络需允许网关传输，各辐射网络需使用远程网关。"
+  },
+  "AZ305-NET-010": {
+    "question": "某区域性服务必须在第 4 层将端口 1433 上的入站 TCP 连接分发给多台虚拟机。哪项服务合适？",
+    "optionA": "Azure 流量管理器",
+    "optionB": "Azure 负载均衡器",
+    "optionC": "Azure Front Door",
+    "optionD": "Azure NAT 网关",
+    "explanation": "Azure 负载均衡器在第 4 层将 TCP 或 UDP 流量分发给多台虚拟机。流量管理器通过 DNS 进行路由。"
+  },
+  "AZ305-NET-011": {
+    "question": "ExpressRoute Direct 端口上的流量必须在第 2 层加密。哪个选项合适？",
+    "optionA": "IPsec",
+    "optionB": "TLS 1.3",
+    "optionC": "MACsec",
+    "optionD": "SSH 隧道",
+    "explanation": "可在 ExpressRoute Direct 上使用 MACsec 加密 ExpressRoute 流量，也可在 ExpressRoute 之上使用 IPsec 加密。IPsec 在 IP 层工作，而非第 2 层。"
+  },
+  "AZ305-NET-012": {
+    "question": "Microsoft Learn 建议单个虚拟网络的地址空间最大为多少？",
+    "optionA": "/8",
+    "optionB": "/12",
+    "optionC": "/14",
+    "optionD": "/16",
+    "explanation": "Microsoft Learn 建议单个虚拟网络的地址空间不要大于 /16。"
+  },
+  "AZ305-NET-013": {
+    "question": "某全球性 Web 应用需要在每个区域对每个请求进行处理，例如执行 WAF 检查和 URL 重写。哪种设计合适？",
+    "optionA": "Front Door 配合应用程序网关",
+    "optionB": "流量管理器配合负载均衡器",
+    "optionC": "Front Door 配合负载均衡器",
+    "optionD": "流量管理器配合应用程序网关",
+    "explanation": "如果全球性 Web 应用需要在各区域逐个处理请求，应在应用程序网关前部署 Front Door。"
+  },
+  "AZ305-NET-014": {
+    "question": "某公司需要一条备用路径，以防 ExpressRoute 专用对等互连出现故障。哪种方案合适？",
+    "optionA": "第二个虚拟网络对等互连",
+    "optionB": "与现有连接共存的站点到站点 VPN",
+    "optionC": "供用户使用的点到站点 VPN",
+    "optionD": "每个子网一个 NAT 网关",
+    "explanation": "站点到站点 VPN 可与 ExpressRoute 专用对等互连共存，作为其备用路径。"
+  },
+  "AZ305-NET-015": {
+    "question": "某虚拟网络创建于 2026 年 3 月 31 日之后，其中没有公共 IP 地址的虚拟机需要访问互联网。必须添加什么？",
+    "optionA": "无需添加，默认允许出站访问",
+    "optionB": "服务终结点",
+    "optionC": "NAT 网关",
+    "optionD": "专用终结点",
+    "explanation": "自 2026 年 3 月 31 日起，新建虚拟网络默认不提供出站互联网访问，因此必须配置 NAT 网关、Azure 防火墙、公共 IP 地址或负载均衡器出站规则。"
+  },
+  "AZ305-NET-016": {
+    "question": "某全球性 API 在多个区域发布，需要统一的入口点。哪种设计合适？",
+    "optionA": "负载均衡器配合 API 管理",
+    "optionB": "流量管理器配合负载均衡器",
+    "optionC": "应用程序网关配合负载均衡器",
+    "optionD": "Front Door 配合 API 管理",
+    "explanation": "全球性 API 使用 Front Door 作为 API 管理的前端。"
+  },
+  "AZ305-NET-017": {
+    "question": "某公司有 40 个分支机构，希望由 Microsoft 管理中心网络，并实现分支机构之间的互连。哪项服务合适？",
+    "optionA": "Azure 虚拟 WAN",
+    "optionB": "使用对等互连的中心辐射型网络",
+    "optionC": "Azure 路由服务器",
+    "optionD": "ExpressRoute Direct",
+    "explanation": "Azure 虚拟 WAN 可替代客户自行管理的中心网络，提供全网状互连的中心网络，并支持分支机构之间的互连。"
+  },
+  "AZ305-NET-018": {
+    "question": "合作伙伴网络必须能通过自己网络中的网络接口访问一个存储帐户，且不建立对等互连。哪种方案合适？",
+    "optionA": "虚拟网络对等互连",
+    "optionB": "专用链接",
+    "optionC": "服务终结点",
+    "optionD": "网关传输",
+    "explanation": "专用链接通过网络内的专用终结点向该网络提供对单个资源的访问，无需在网络间建立对等互连。服务终结点仍使用帐户的公共终结点。"
+  },
+  "AZ305-NET-019": {
+    "question": "Front Door 必须通过专用链接访问源站，源站不设公共终结点。哪个 Front Door 层级合适？",
+    "optionA": "标准层",
+    "optionB": "经典层",
+    "optionC": "高级层",
+    "optionD": "启用 WAF 的标准层",
+    "explanation": "Front Door 通过专用链接连接专用源站需要高级层。"
+  },
+  "AZ305-NET-020": {
+    "question": "虚拟网络的出站流量必须只允许发往特定域名。哪项服务合适？",
+    "optionA": "网络安全组",
+    "optionB": "NAT 网关",
+    "optionC": "路由表",
+    "optionD": "Azure 防火墙",
+    "explanation": "Azure 防火墙可按完全限定域名（FQDN）筛选出站 HTTP(S) 和 MSSQL 流量，网络安全组无法做到这一点。"
+  }
+}

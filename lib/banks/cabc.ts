@@ -1,3 +1,4 @@
+import zh from "@/i18n/cabc/zh.json";
 import ar from "@/i18n/cabc/ar.json";
 import es from "@/i18n/cabc/es.json";
 import { Question } from "@/types";
@@ -6,4 +7,4 @@ import { registerExamBanks } from "@/lib/examData";
 
 // The ICBC knowledge test bank. Imported for its side effect by this exam's app pages only,
 // so no other exam's pages bundle it.
-registerExamBanks({ cabc: cabcQuestions as Question[] }, { cabc: { es, ar } });
+registerExamBanks({ cabc: cabcQuestions as Question[] }, { cabc: { es, ar, zh } });

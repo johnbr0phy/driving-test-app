@@ -1,0 +1,49 @@
+{
+  "landingPath": "/zh/moni-kaoshi/pl-300",
+  "name": "PL-300 Power BI 数据分析师模拟考试",
+  "shortName": "Microsoft PL-300",
+  "examLabel": "Microsoft PL-300 考试",
+  "fullName": "Microsoft PL-300 考试：Microsoft Power BI 数据分析师（Microsoft 认证：Power BI 数据分析师助理级）",
+  "trainingSets": {
+    "1": {
+      "name": "准备数据",
+      "weightLabel": "每套 50 题中占 14 题"
+    },
+    "2": {
+      "name": "数据建模与 DAX",
+      "weightLabel": "每套 50 题中占 14 题"
+    },
+    "3": {
+      "name": "报表与数据叙事",
+      "weightLabel": "每套 50 题中占 14 题"
+    },
+    "4": {
+      "name": "Power BI 管理与安全",
+      "weightLabel": "每套 50 题中占 8 题"
+    }
+  },
+  "categoryLabels": {
+    "pl300Prepare": "获取数据、分析数据特征与清理数据",
+    "pl300Transform": "转换与加载数据",
+    "pl300Model": "数据模型设计与性能",
+    "pl300Dax": "DAX 计算",
+    "pl300Reports": "报表、视觉对象与分析",
+    "pl300Storytelling": "报表易用性与数据叙事",
+    "pl300Manage": "工作区、刷新与安全"
+  },
+  "copy": {
+    "guestPrompt": "以保存 PL-300 练习进度并跟踪每道错题",
+    "trainingHeading": "分主题练习",
+    "trainingSub": "四组练习对应 PL-300 学习指南的四大技能领域，涵盖 Power Query、存储模式、查询折叠、关系、DAX、报表设计、AI 视觉对象、工作区、刷新和行级安全性。答错的题目会再次出现，直到你掌握为止。",
+    "testsHeading": "模拟考试 · 每套 50 题，按 PL-300 技能权重分配，练习目标为 70%",
+    "heroSubs": [
+      "四组练习，四套模拟试卷。先从准备数据开始。",
+      "先掌握各项技能，再参加模拟考试。",
+      "继续练习，每个技能领域都会出现在模拟试卷中。",
+      "复习错题，再重做尚未通过的试卷。",
+      "全部完成，可以预约 PL-300 考试了。"
+    ],
+    "sourceLine": "原创试题依据 Microsoft PL-300 学习指南和 Microsoft Learn 文档编写。Power BI 的功能和限制可能变化，请查阅最新文档。"
+  },
+  "locale": "zh-Hans"
+}

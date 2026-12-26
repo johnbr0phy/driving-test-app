@@ -3,3 +3,5 @@
 German practice at `/de/prince2-foundation-uebungstest` preserves English IDs, scoring and access. [PeopleCert](https://www.peoplecert.org/browse-certifications/project-programme-and-portfolio-management/PRINCE2-2/prince2-7-foundation-3579) offers PRINCE2 7 Foundation in German. The landing remains on index hold with guest samples only.
 
 Japanese practice at `/jp/prince2-foundation` shares English question IDs, grading and access. [PeopleCert](https://www.peoplecert.org/browse-certifications/project-programme-and-portfolio-management/PRINCE2-2/prince2-7-foundation-3579) lists Japanese for PRINCE2 7 Foundation. The landing remains on index hold.
+
+[PeopleCert lists Chinese in its PRINCE2 7 Foundation exam language selector](https://www.peoplecert.org/browse-certifications/project-programme-and-portfolio-management/PRINCE2-2/prince2-7-foundation-3579). The noindex landing at `/zh/moni-kaoshi/prince2-7-foundation` offers Simplified Chinese practice, with guest-only samples outside Test 2. PeopleCert does not specify the script in that selector.

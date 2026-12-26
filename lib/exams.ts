@@ -150,6 +150,7 @@ import nltheorieNl from "./examTranslations/nltheorie.nl.json";
 import carssheetFr from "./examTranslations/carssheet.fr.json";
 import carsmillFr from "./examTranslations/carsmill.fr.json";
 import carshdetFr from "./examTranslations/carshdet.fr.json";
+import caairbrakeFr from "./examTranslations/caairbrake.fr.json";
 import cacitFr from "./examTranslations/cacit.fr.json";
 import bedrivingFr from "./examTranslations/bedriving.fr.json";
 import plcpcPl from "./examTranslations/plcpc.pl.json";
@@ -42682,6 +42683,8 @@ const caabguard: ExamConfig = {
 
 const caairbrake: ExamConfig = {
   id: "caairbrake",
+  translations: { fr: examTranslation(caairbrakeFr) },
+  review: { fr: "machine" },
   stateCode: "CAAIRBRAKE",
   idBase: 33400,
   slug: "/ontario-air-brake",

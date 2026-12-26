@@ -147,6 +147,8 @@ import grdrivingEl from "./examTranslations/grdriving.el.json";
 import bedrivingNl from "./examTranslations/bedriving.nl.json";
 import nltheorieNl from "./examTranslations/nltheorie.nl.json";
 import carssheetFr from "./examTranslations/carssheet.fr.json";
+import carsmillFr from "./examTranslations/carsmill.fr.json";
+import carshdetFr from "./examTranslations/carshdet.fr.json";
 import cacitFr from "./examTranslations/cacit.fr.json";
 import bedrivingFr from "./examTranslations/bedriving.fr.json";
 import plcpcPl from "./examTranslations/plcpc.pl.json";
@@ -21624,6 +21626,8 @@ const ukif2: ExamConfig = {
 
 const carshdet: ExamConfig = {
   id: "carshdet",
+  translations: { fr: examTranslation(carshdetFr) },
+  review: { fr: "machine" },
   stateCode: "CAHDET",
   idBase: 70800,
   slug: "/red-seal-heavy-duty-equipment-technician",
@@ -22126,6 +22130,8 @@ const series26: ExamConfig = {
 
 const carsmill: ExamConfig = {
   id: "carsmill",
+  translations: { fr: examTranslation(carsmillFr) },
+  review: { fr: "machine" },
   stateCode: "CARSMILL",
   idBase: 6150400,
   slug: "/red-seal-millwright",

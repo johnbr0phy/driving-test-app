@@ -2,4 +2,6 @@
 
 Simplified Chinese practice at `/zh/moni-kaoshi/nsw-rider-knowledge` uses the original IDs and grading, with guest-only samples and Quiz data. The landing stays out of search. [NSW Rider Knowledge Test language options](https://www.nsw.gov.au/driving-boating-and-transport/driver-and-rider-licences/rider/tests/knowledge-test).
 
+[Official exam languages](https://www.nsw.gov.au/driving-boating-and-transport/driver-and-rider-licences/rider/tests/knowledge-test) include Korean. The Korean bank preserves the 180 English IDs, original scoring, order and access. Its landing at `/ko/moui-gosa/nsw-rider-knowledge` uses only guest questions and is held from search.
+
 Arabic practice at `/ar/nsw-rider-knowledge-practice-test` uses the same 180 IDs, scoring and access rules. [Transport for NSW](https://www.nsw.gov.au/driving-boating-and-transport/driver-and-rider-licences/rider/tests/knowledge-test) lists Arabic for this test. The landing remains on index hold.

@@ -1,0 +1,48 @@
+{
+  "landingPath": "/ko/moui-gosa/soa-c03",
+  "locale": "ko-KR",
+  "name": "AWS SOA-C03 한국어 모의고사",
+  "shortName": "AWS SOA-C03",
+  "examLabel": "SOA-C03 시험",
+  "fullName": "AWS SOA-C03 클라우드 운영 엔지니어 어소시에이트",
+  "trainingSets": {
+    "1": {
+      "name": "모니터링과 성능",
+      "weightLabel": "50문항 중 11문항"
+    },
+    "2": {
+      "name": "안정성과 백업",
+      "weightLabel": "50문항 중 11문항"
+    },
+    "3": {
+      "name": "배포, 자동화와 액세스",
+      "weightLabel": "50문항 중 15문항"
+    },
+    "4": {
+      "name": "데이터 보호와 네트워킹",
+      "weightLabel": "50문항 중 13문항"
+    }
+  },
+  "categoryLabels": {
+    "awssoaMonitor": "모니터링, 문제 해결과 성능",
+    "awssoaReliability": "안정성과 비즈니스 연속성",
+    "awssoaDeploy": "배포, 프로비저닝과 자동화",
+    "awssoaAccess": "자격 증명, 액세스와 규정 준수",
+    "awssoaProtect": "데이터와 인프라 보호",
+    "awssoaNetwork": "네트워킹과 콘텐츠 전송"
+  },
+  "copy": {
+    "guestPrompt": "진행 상황을 저장하고 틀린 문제를 복습하려면",
+    "trainingHeading": "영역별 연습",
+    "trainingSub": "연습 세트를 선택하고 문제를 풀 때마다 해설을 읽어 보세요.",
+    "testsHeading": "모의고사 · 회당 50문항",
+    "heroSubs": [
+      "지표의 변화와 같은 시간대에 발생한 이벤트를 비교하세요.",
+      "허용되는 중단 시간과 데이터 손실 범위를 구분하세요.",
+      "모의고사 50문항을 풀어 보세요.",
+      "수동 개입 없이 반복할 수 있는 단계를 확인하세요.",
+      "모든 영역과 모의고사를 마쳤습니다. 결과를 확인하세요."
+    ],
+    "sourceLine": "Tigertest가 직접 만든 SOA-C03 연습 문제입니다. 성적은 맞힌 문항 수로 표시됩니다."
+  }
+}

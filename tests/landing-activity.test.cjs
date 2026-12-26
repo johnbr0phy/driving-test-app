@@ -64,7 +64,8 @@ function send(handler, body, headers = {}) {
 }
 
 test("D enrollment, questions, first set and returns use one new document without a dashboard impression", async t => {
-  const now = Date.now();
+  // Start late in UTC so the return crosses two date boundaries in 25 hours.
+  const now = Date.parse("2026-12-26T23:30:00Z");
   t.mock.method(Date, "now", () => now);
   beginLandingComparison("d", false)();
   trackQuestionsAnswered(1, "cdl");
@@ -73,12 +74,14 @@ test("D enrollment, questions, first set and returns use one new document withou
   window.matchMedia = () => ({ matches: false });
   await trackLayoutCompletion();
   await trackLayoutCompletion();
+  // Process enrollment on its own day, before the server's one-day window closes.
+  for (const p of posts) await send(p.step ? funnel : questions, { ...p, wal: false });
   Date.now.mock.mockImplementation(() => now + 25 * 3600000);
   trackLayoutReturn();
   assert.deepEqual(posts.map(p => p.step), ["layout_shown", "answered", undefined, "layout_completed", "layout_return"]);
   assert.ok(posts.every(p => p.layout === "d_mobile"));
   assert.deepEqual(Object.keys(posts[3]).sort(), ["layout", "step", "url"]);
-  for (const p of posts) await send(p.step ? funnel : questions, { ...p, wal: false });
+  await send(funnel, { ...posts[4], wal: false });
   const fresh = writes.filter(w => w.id === DASHBOARD_LAYOUT_DOC).map(w => w.data);
   const inc = FieldValue.increment(1);
   assert.equal(fresh.length, 5);

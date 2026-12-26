@@ -18,6 +18,17 @@ for (const examId of ["awsscs", "cisa", "awsdea", "awssoa", "pl300", "sc300", "a
     const exam = getExamById(examId);
     const path = exam.translations.ko.landingPath;
     const routes = getExamRoutes(examId, "ko");
+    if (exam.jurisdiction) {
+      const { stateDashboardHref } = require("../lib/stateForward.ts");
+      const { examTestQuestions } = require("../lib/examTestGenerator.ts");
+      const ids = rows => rows.map(row => row.questionId);
+      assert.equal(stateDashboardHref(exam, "ko"), exam.slug + "/dashboard?lang=ko");
+      for (const id of routes.testIds) {
+        const n = routes.displayTestNumber(id);
+        assert.match(routes.stateTestLabel(id), /모의고사/);
+        assert.deepEqual(ids(examTestQuestions(exam, n, "ko")), ids(examTestQuestions(exam, n, "en")));
+      }
+    }
     const plan = routes.planTrainingSet(exam.idBase + 1, []);
     assert.ok(plan.label.includes(exam.translations.ko.trainingSets[plan.setNumber].name));
     assert.match(plan.label, /복습하기/);

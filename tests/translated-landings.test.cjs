@@ -176,21 +176,37 @@ test("Chinese practice pages start the selected exam and expose only guest quest
       if (props) return props;
     }
   }
-  const exams = EXAMS.filter(e => e.translations?.zh?.landingPath.startsWith("/zh/moni-kaoshi/"));
+  const { EXAM_VARIANTS } = require("../lib/exams.ts");
+  const exams = [...EXAMS, ...EXAM_VARIANTS].filter(e => e.translations?.zh?.landingPath.startsWith("/zh/moni-kaoshi/"));
   assert.ok(exams.length);
   for (const exam of exams) {
-    const path = landingIn(getCatalogEntry(exam.id), "zh");
+    const path = exam.jurisdiction ? exam.translations.zh.landingPath : landingIn(getCatalogEntry(exam.id), "zh");
+    assert.ok(isHeld(path), path);
     const page = require("../app" + path + "/page.tsx");
+    if (exam.jurisdiction) {
+      const { stateDashboardHref } = require("../lib/stateForward.ts");
+      assert.equal(stateDashboardHref(exam, "zh"), exam.slug + "/dashboard?lang=zh");
+      const routes = getExamRoutes(exam.id, "zh");
+      const { examTestQuestions } = require("../lib/examTestGenerator.ts");
+      for (const id of routes.testIds) {
+        assert.match(routes.stateTestLabel(id), /完整模拟试卷|短卷/);
+        const n = routes.displayTestNumber(id);
+        const ids = lang => examTestQuestions(exam, n, lang).map(q => q.questionId);
+        assert.deepEqual(ids("zh"), ids("en"));
+      }
+    }
     assert.equal(page.metadata.robots.index, false);
     const tree = TranslatedExamLanding(page.default().props);
     const hero = find(ExamLandingHero(find(tree, ExamLandingHero)), ExamLandingHeroClient);
     const cta = find(tree, ExamLandingCTA);
     assert.equal(hero.lang, "zh");
     assert.equal(cta.lang, "zh");
-    assert.equal(cta.dashboardHref, exam.slug + "/dashboard");
+    assert.equal(cta.dashboardHref, exam.slug + "/dashboard?lang=zh");
     assert.equal(hero.dashboardHref, cta.dashboardHref);
     const first = hero.tryQuestion;
     assert.equal(first.examId, exam.id);
+    assert.ok(first.practiceHref.startsWith(exam.slug + "/practice/"));
+    assert.equal(new URL(first.practiceHref, SITE_URL).searchParams.get("lang"), "zh");
     const guest = v1BankForAccess(exam, false).translations.zh;
     const visible = new Map(guest.filter(q => q.question).map(q => [q.questionId, q]));
     const row = visible.get(first.questionId);

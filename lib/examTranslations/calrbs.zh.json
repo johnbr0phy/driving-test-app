@@ -1,0 +1,51 @@
+{
+  "landingPath": "/zh/moni-kaoshi/california-rbs",
+  "locale": "zh-Hans",
+  "name": "加州 RBS 简体中文模拟考试",
+  "shortName": "加州 RBS",
+  "examLabel": "加州 RBS 考试",
+  "fullName": "加州酒精饮料管制局（ABC）负责任酒类服务（RBS）服务人员认证考试",
+  "trainingSets": {
+    "1": {
+      "name": "酒精与人体",
+      "weightLabel": "每套 50 题中占 7 题"
+    },
+    "2": {
+      "name": "识别醉酒与拒绝供酒",
+      "weightLabel": "每套 50 题中占 9 题"
+    },
+    "3": {
+      "name": "未达法定饮酒年龄者与证件查验",
+      "weightLabel": "每套 50 题中占 12 题"
+    },
+    "4": {
+      "name": "加州酒类法规与法律责任",
+      "weightLabel": "每套 50 题中占 13 题"
+    },
+    "5": {
+      "name": "管理与服务实务",
+      "weightLabel": "每套 50 题中占 9 题"
+    }
+  },
+  "categoryLabels": {
+    "rbsBody": "酒精与人体",
+    "rbsIntox": "识别醉酒与拒绝供酒",
+    "rbsMinors": "未达法定饮酒年龄者与证件查验",
+    "rbsLaw": "加州酒类法规与法律责任",
+    "rbsMgmt": "管理政策与服务实务"
+  },
+  "copy": {
+    "guestPrompt": "以保存加州 RBS 练习进度并跟踪每道错题",
+    "trainingHeading": "按主题练习",
+    "trainingSub": "五组练习覆盖加州 ABC 规定的 RBS 课程内容，包括酒精与人体、识别醉酒与拒绝供酒、年龄与证件查验、加州酒类法规和管理政策。错题会重复出现，直到你掌握为止。",
+    "testsHeading": "模拟考试 · 与 ABC 正式考试一样，每套 50 题，答对 70% 及格",
+    "heroSubs": [
+      "五组主题练习，三套模拟试卷。先从“酒精与人体”开始。",
+      "掌握各个主题后，做一套模拟试卷自测。",
+      "继续练习，每个主题都会在模拟试卷中出现。",
+      "复习错题，再重做未通过的试卷。",
+      "全部完成！可以准备参加 ABC 的 RBS 考试了。"
+    ],
+    "sourceLine": "Tigertest 根据加州《商业与职业法典》、ABC 的 RBS 课程法规和持牌人指引编写原创练习题。与 ABC 正式考试一样，每套 50 题，答对 70% 及格。Tigertest 与加州酒精饮料管制局无隶属关系。"
+  }
+}

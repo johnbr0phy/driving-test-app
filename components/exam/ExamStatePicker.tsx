@@ -56,6 +56,10 @@ export function stateOptions(familyId: string, lang: TestLanguage = "en"): State
   const covered = states.flatMap(s => {
     const variant = getExamVariant(familyId, s.code);
     if (!variant) return [];
+    if (lang === "zh") {
+      const name = s.name + (variant.translations?.zh ? "" : "（暂无简体中文）");
+      return [{ code: s.code, name }];
+    }
     if (lang === "ko") {
       const name = s.name + (variant.translations?.ko ? "" : " (한국어 미지원)");
       return [{ code: s.code, name }];
@@ -64,7 +68,7 @@ export function stateOptions(familyId: string, lang: TestLanguage = "en"): State
     return [{ code: s.code, name }];
   });
   if (spanish) covered.sort((a, b) => a.name.localeCompare(b.name, "es"));
-  return [...covered, { code: OTHER_STATE, name: spanish ? "Otros estados" : lang === "ko" ? "기타 주 (한국어 미지원)" : OTHER_LABEL }];
+  return [...covered, { code: OTHER_STATE, name: spanish ? "Otros estados" : lang === "zh" ? "其他州（暂无简体中文）" : lang === "ko" ? "기타 주 (한국어 미지원)" : OTHER_LABEL }];
 }
 
 function useExamStateChoice(exam: ExamConfig, lang: TestLanguage) {
@@ -99,7 +103,7 @@ function StateSelect({ familyId, lang, value, onChange, className, placeholder, 
   label?: string;
 }) {
   const options = stateOptions(familyId, lang);
-  const name = lang === "ko" ? "응시할 주 선택" : lang === "es" ? (label ? "Cambiar estado del examen" : "Estado del examen") : (label ? `${label} exam state` : "Exam state");
+  const name = lang === "zh" ? "选择考试所在州" : lang === "ko" ? "응시할 주 선택" : lang === "es" ? (label ? "Cambiar estado del examen" : "Estado del examen") : (label ? `${label} exam state` : "Exam state");
   return (
     <Select onValueChange={onChange} value={value}>
       <SelectTrigger aria-label={name} className={className}>
@@ -217,7 +221,7 @@ export function ExamStateLine({ exam, lang, offered, onLanguageChange }: {
           lang={lang}
           value={code}
           onChange={(next) => choose(next)}
-          placeholder={lang === "ko" ? "주 선택" : lang === "es" ? "Elige un estado" : "Choose a state"}
+          placeholder={lang === "zh" ? "选择州" : lang === "ko" ? "주 선택" : lang === "es" ? "Elige un estado" : "Choose a state"}
           className="h-9 w-full text-sm"
         />
         {coverage && (

@@ -87,6 +87,9 @@ export function routesForExam(exam: ExamConfig, lang: TestLanguage = examBaseLan
     stateTestLabel: exam.statePracticeCount
       ? (id) => {
           const n = id - exam.idBase;
+          if (lang === "zh") {
+            return n === 1 ? "完整模拟试卷" : `短卷 ${n - 1}`;
+          }
           if (lang === "ko") {
             return n === 1 ? "전체 모의고사" : `단축 모의고사 ${n - 1}회`;
           }

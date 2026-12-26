@@ -9,7 +9,7 @@ import { ExamRelatedTests } from "@/components/exam/ExamRelatedTests";
 import { ExamSampleQuestions } from "@/components/exam/ExamSampleQuestions";
 import "@/lib/banks/nzheavy";
 import { SITE_URL } from "@/lib/siteUrl";
-import { examOffers } from "@/lib/examSeo";
+import { examLandingAlternates, examOffers } from "@/lib/examSeo";
 
 const siteUrl = SITE_URL;
 
@@ -26,6 +26,7 @@ export const metadata: Metadata = {
     "class 2 licence NZ, class 2 theory test, NZ heavy vehicle licence test, class 2 learner licence practice test, truck licence NZ, heavy vehicle road code NZ, work time and logbooks NZ, class 2 licence 2027",
   alternates: {
     canonical: `${siteUrl}/nz-class-2-licence-practice-test`,
+    languages: examLandingAlternates("nzheavy"),
   },
   openGraph: {
     title,

@@ -3,3 +3,5 @@
 French practice at `/fr/examen-blanc/snowpro-core` shares the English IDs, scoring and access rules. [Snowflake](https://learn.snowflake.com/en/certifications/snowpro-core-fra-c03/) lists French for COF-C03. The landing remains on index hold.
 
 Japanese practice at `/jp/snowpro-core` shares English question IDs, grading and access. [Snowflake](https://learn.snowflake.com/en/certifications/snowpro-core-jpn-C03/) lists Japanese for SnowPro Core. The landing remains on index hold.
+
+[Snowflake offers COF-C03 in Korean](https://learn.snowflake.com/en/certifications/snowpro-core-c03/). Korean practice preserves English IDs, grading, timing and access. The landing at `/ko/moui-gosa/cof-c03` is held from search and uses guest questions outside Test 2.

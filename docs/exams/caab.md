@@ -3,3 +3,5 @@
 Arabic practice at `/ar/alberta-class-7-practice-test` uses the same 200 IDs, scoring and access rules. [حكومة ألبرتا](https://www.alberta.ca/drivers-knowledge-test) lists Arabic for this test. The landing remains on index hold.
 
 French practice at `/fr/examen-classe-7-alberta` uses the same 200 question IDs, scoring and access rules as English. [Alberta](https://www.alberta.ca/drivers-knowledge-test) lists French for the Class 7 knowledge test. The landing remains on index hold.
+
+[Official exam languages](https://www.alberta.ca/drivers-knowledge-test) include Korean. The Korean bank preserves the 200 English IDs, original scoring, order and access. Its landing at `/ko/moui-gosa/alberta-class-7` uses only guest questions and is held from search.

@@ -19,6 +19,31 @@
 import { PSI_LABELS } from "./psiTheory";
 import TRAINING_PARTS from "./trainingParts.json";
 import STATE_VARIANT_SPECS from "./stateVariantSpecs.json";
+import cosmetologycaKo from "./examTranslations/cosmetology-ca.ko.json";
+import barbercaKo from "./examTranslations/barber-ca.ko.json";
+import nailtechcaKo from "./examTranslations/nailtech-ca.ko.json";
+import estheticiancaKo from "./examTranslations/esthetician-ca.ko.json";
+import cosmetologytxKo from "./examTranslations/cosmetology-tx.ko.json";
+import nailtechtxKo from "./examTranslations/nailtech-tx.ko.json";
+import estheticiantxKo from "./examTranslations/esthetician-tx.ko.json";
+import barbertxKo from "./examTranslations/barber-tx.ko.json";
+import cosmetologymiKo from "./examTranslations/cosmetology-mi.ko.json";
+import barbermiKo from "./examTranslations/barber-mi.ko.json";
+import nailtechmiKo from "./examTranslations/nailtech-mi.ko.json";
+import estheticianmiKo from "./examTranslations/esthetician-mi.ko.json";
+import cosmetologyvaKo from "./examTranslations/cosmetology-va.ko.json";
+import barbervaKo from "./examTranslations/barber-va.ko.json";
+import nailtechvaKo from "./examTranslations/nailtech-va.ko.json";
+import estheticianvaKo from "./examTranslations/esthetician-va.ko.json";
+import nailtechpaKo from "./examTranslations/nailtech-pa.ko.json";
+import cosmetologypaKo from "./examTranslations/cosmetology-pa.ko.json";
+import estheticianpaKo from "./examTranslations/esthetician-pa.ko.json";
+import cosmetologynvKo from "./examTranslations/cosmetology-nv.ko.json";
+import nailtechnvKo from "./examTranslations/nailtech-nv.ko.json";
+import estheticiannvKo from "./examTranslations/esthetician-nv.ko.json";
+import cosmetologyarKo from "./examTranslations/cosmetology-ar.ko.json";
+import nailtecharKo from "./examTranslations/nailtech-ar.ko.json";
+import estheticianarKo from "./examTranslations/esthetician-ar.ko.json";
 import stateSpanishIds from "./stateSpanishIds.json";
 import { stateLabelEs, stateSpanishTranslation } from "./stateSpanish";
 import { withoutHiddenSpanish } from "./hiddenSpanish";
@@ -45,6 +70,8 @@ import dp700Fr from "./examTranslations/dp700.fr.json";
 import dp700Ja from "./examTranslations/dp700.ja.json";
 import dp700Es from "./examTranslations/dp700.es.json";
 import sc300De from "./examTranslations/sc300.de.json";
+import dp700Ko from "./examTranslations/dp700.ko.json";
+import sc300Ko from "./examTranslations/sc300.ko.json";
 import sc300Fr from "./examTranslations/sc300.fr.json";
 import sc300Ja from "./examTranslations/sc300.ja.json";
 import sc300Es from "./examTranslations/sc300.es.json";
@@ -64,6 +91,7 @@ import cam1Ar from "./examTranslations/cam1.ar.json";
 import cam1Es from "./examTranslations/cam1.es.json";
 import auhrEs from "./examTranslations/auhr.es.json";
 import az305De from "./examTranslations/az305.de.json";
+import az305Ko from "./examTranslations/az305.ko.json";
 import az305Fr from "./examTranslations/az305.fr.json";
 import az305Ja from "./examTranslations/az305.ja.json";
 import az305Es from "./examTranslations/az305.es.json";
@@ -76,6 +104,11 @@ import cisaDe from "./examTranslations/cisa.de.json";
 import camsDe from "./examTranslations/cams.de.json";
 import nlvcaDe from "./examTranslations/nlvca.de.json";
 import pl300De from "./examTranslations/pl300.de.json";
+import awssoaKo from "./examTranslations/awssoa.ko.json";
+import awsdeaKo from "./examTranslations/awsdea.ko.json";
+import cisaKo from "./examTranslations/cisa.ko.json";
+import awsscsKo from "./examTranslations/awsscs.ko.json";
+import pl300Ko from "./examTranslations/pl300.ko.json";
 import pl300Fr from "./examTranslations/pl300.fr.json";
 import pl300Ja from "./examTranslations/pl300.ja.json";
 import nscacptJa from "./examTranslations/nscacpt.ja.json";
@@ -94,9 +127,16 @@ import ncleEs from "./examTranslations/ncle.es.json";
 import aboEs from "./examTranslations/abo.es.json";
 import ai200De from "./examTranslations/ai200.de.json";
 import ai200Ar from "./examTranslations/ai200.ar.json";
+import ai200Ko from "./examTranslations/ai200.ko.json";
 import ai200Fr from "./examTranslations/ai200.fr.json";
 import ai200Ja from "./examTranslations/ai200.ja.json";
 import ai200Es from "./examTranslations/ai200.es.json";
+import nzroadKo from "./examTranslations/nzroad.ko.json";
+import aumotonswKo from "./examTranslations/aumotonsw.ko.json";
+import nzheavyKo from "./examTranslations/nzheavy.ko.json";
+import aunswKo from "./examTranslations/aunsw.ko.json";
+import cambKo from "./examTranslations/camb.ko.json";
+import caabKo from "./examTranslations/caab.ko.json";
 import wset3Es from "./examTranslations/wset3.es.json";
 import nscacscsEs from "./examTranslations/nscacscs.es.json";
 import cia1Es from "./examTranslations/cia1.es.json";
@@ -2783,8 +2823,9 @@ const camb: ExamConfig = {
   translations: {
     es: examTranslation(cambEs),
     fr: examTranslation(cambFr),
+    ko: examTranslation(cambKo),
   },
-  review: { es: "machine", fr: "machine" },
+  review: { es: "machine", fr: "machine", ko: "machine" },
   stateCode: "CAMB",
   idBase: 6600,
   slug: "/manitoba-class-5",
@@ -2921,8 +2962,9 @@ const caab: ExamConfig = {
     es: examTranslation(caabEs),
     fr: examTranslation(caabFr),
     ar: examTranslation(caabAr),
+    ko: examTranslation(caabKo),
   },
-  review: { ar: "machine", es: "machine", fr: "machine" },
+  review: { ar: "machine", es: "machine", fr: "machine", ko: "machine" },
   stateCode: "CAAB",
   idBase: 6400,
   slug: "/alberta-class-7",
@@ -3062,8 +3104,9 @@ const aunsw: ExamConfig = {
     es: examTranslation(aunswEs),
     ar: examTranslation(aunswAr),
     zh: examTranslation(aunswZh),
+    ko: examTranslation(aunswKo),
   },
-  review: { ar: "machine", es: "machine", zh: "machine" },
+  review: { ar: "machine", es: "machine", zh: "machine", ko: "machine" },
   stateCode: "AUNSW",
   idBase: 7200,
   slug: "/nsw-dkt",
@@ -15731,8 +15774,8 @@ const desbf: ExamConfig = {
 
 const awssoa: ExamConfig = {
   id: "awssoa",
-  translations: { ja: examTranslation(awssoaJa) },
-  review: { ja: "machine" },
+  translations: { ja: examTranslation(awssoaJa), ko: examTranslation(awssoaKo) },
+  review: { ja: "machine", ko: "machine" },
   stateCode: "AWSSOA",
   idBase: 63200,
   slug: "/aws-cloudops-engineer",
@@ -16212,8 +16255,9 @@ const ai200: ExamConfig = {
     de: examTranslation(ai200De),
     ar: examTranslation(ai200Ar),
     zh: examTranslation(ai200Zh),
+    ko: examTranslation(ai200Ko),
   },
-  review: { es: "machine", fr: "machine", ja: "machine", de: "machine", ar: "machine", zh: "machine" },
+  review: { es: "machine", fr: "machine", ja: "machine", de: "machine", ar: "machine", zh: "machine", ko: "machine" },
   stateCode: "AI200",
   idBase: 64000,
   slug: "/ai-200",
@@ -18494,8 +18538,9 @@ const pl300: ExamConfig = {
     ja: examTranslation(pl300Ja),
     de: examTranslation(pl300De),
     zh: examTranslation(pl300Zh),
+    ko: examTranslation(pl300Ko),
   },
-  review: { es: "machine", fr: "machine", ja: "machine", de: "machine", zh: "machine" },
+  review: { es: "machine", fr: "machine", ja: "machine", de: "machine", zh: "machine", ko: "machine" },
   stateCode: "PL300",
   idBase: 67300,
   slug: "/pl-300",
@@ -19312,8 +19357,9 @@ const az305: ExamConfig = {
     ja: examTranslation(az305Ja),
     de: examTranslation(az305De),
     zh: examTranslation(az305Zh),
+    ko: examTranslation(az305Ko),
   },
-  review: { es: "machine", fr: "machine", ja: "machine", de: "machine", zh: "machine" },
+  review: { es: "machine", fr: "machine", ja: "machine", de: "machine", zh: "machine", ko: "machine" },
   stateCode: "AZ305",
   idBase: 68100,
   slug: "/az-305",
@@ -20014,8 +20060,8 @@ const auhr: ExamConfig = {
 
 const awsdea: ExamConfig = {
   id: "awsdea",
-  translations: { ja: examTranslation(awsdeaJa), zh: examTranslation(awsdeaZh) },
-  review: { ja: "machine", zh: "machine" },
+  translations: { ja: examTranslation(awsdeaJa), zh: examTranslation(awsdeaZh), ko: examTranslation(awsdeaKo) },
+  review: { ja: "machine", zh: "machine", ko: "machine" },
   stateCode: "AWSDEA",
   idBase: 68600,
   slug: "/aws-data-engineer",
@@ -23616,8 +23662,9 @@ const aumotonsw: ExamConfig = {
   translations: {
     es: examTranslation(aumotonswEs),
     zh: examTranslation(aumotonswZh),
+    ko: examTranslation(aumotonswKo),
   },
-  review: { es: "machine", zh: "machine" },
+  review: { es: "machine", zh: "machine", ko: "machine" },
   stateCode: "AUMOTONSW",
   idBase: 6355800,
   slug: "/nsw-rider-knowledge",
@@ -27048,8 +27095,9 @@ const sc300: ExamConfig = {
     ja: examTranslation(sc300Ja),
     de: examTranslation(sc300De),
     zh: examTranslation(sc300Zh),
+    ko: examTranslation(sc300Ko),
   },
-  review: { es: "machine", fr: "machine", ja: "machine", de: "machine", zh: "machine" },
+  review: { es: "machine", fr: "machine", ja: "machine", de: "machine", zh: "machine", ko: "machine" },
   stateCode: "SC300",
   idBase: 2601600,
   slug: "/microsoft-sc-300",
@@ -27287,8 +27335,8 @@ const sfservice: ExamConfig = {
 
 const awsscs: ExamConfig = {
   id: "awsscs",
-  translations: { ja: examTranslation(awsscsJa) },
-  review: { ja: "machine" },
+  translations: { ja: examTranslation(awsscsJa), ko: examTranslation(awsscsKo) },
+  review: { ja: "machine", ko: "machine" },
   stateCode: "AWSSCS",
   idBase: 5910900,
   slug: "/aws-security-specialty",
@@ -27419,8 +27467,9 @@ const dp700: ExamConfig = {
     ja: examTranslation(dp700Ja),
     de: examTranslation(dp700De),
     zh: examTranslation(dp700Zh),
+    ko: examTranslation(dp700Ko),
   },
-  review: { es: "machine", fr: "machine", ja: "machine", de: "machine", zh: "machine" },
+  review: { es: "machine", fr: "machine", ja: "machine", de: "machine", zh: "machine", ko: "machine" },
   stateCode: "DP700",
   idBase: 8689000,
   slug: "/dp-700",
@@ -29873,8 +29922,8 @@ const ukseru: ExamConfig = {
 
 const nzroad: ExamConfig = {
   id: "nzroad",
-  translations: { ar: examTranslation(nzroadAr) },
-  review: { ar: "machine" },
+  translations: { ar: examTranslation(nzroadAr), ko: examTranslation(nzroadKo) },
+  review: { ar: "machine", ko: "machine" },
   stateCode: "NZROAD",
   idBase: 12000,
   slug: "/nz-learner-licence",
@@ -38581,8 +38630,9 @@ const cisa: ExamConfig = {
     ja: examTranslation(cisaJa),
     de: examTranslation(cisaDe),
     zh: examTranslation(cisaZh),
+    ko: examTranslation(cisaKo),
   },
-  review: { es: "machine", de: "machine", ja: "machine", zh: "machine" },
+  review: { es: "machine", de: "machine", ja: "machine", zh: "machine", ko: "machine" },
   stateCode: "CISA",
   idBase: 17100,
   slug: "/cisa",
@@ -42069,6 +42119,8 @@ const nzmoto: ExamConfig = {
 
 const nzheavy: ExamConfig = {
   id: "nzheavy",
+  translations: { ko: examTranslation(nzheavyKo) },
+  review: { ko: "machine" },
   stateCode: "NZHEAVY",
   idBase: 21400,
   slug: "/nz-heavy-vehicle-licence",
@@ -46092,6 +46144,33 @@ export function stateTemplateOf(familyId: string): { stateOnly: boolean; slugBas
 
 // scripts/build-state-bank-modules.ts emits these IDs only for complete banks.
 const spanishStates = new Set<string>(stateSpanishIds);
+const koreanStates: Partial<Record<string, ExamTranslation>> = {
+  "esthetician-ar": examTranslation(estheticianarKo),
+  "nailtech-ar": examTranslation(nailtecharKo),
+  "cosmetology-ar": examTranslation(cosmetologyarKo),
+  "esthetician-nv": examTranslation(estheticiannvKo),
+  "nailtech-nv": examTranslation(nailtechnvKo),
+  "cosmetology-nv": examTranslation(cosmetologynvKo),
+  "esthetician-pa": examTranslation(estheticianpaKo),
+  "cosmetology-pa": examTranslation(cosmetologypaKo),
+  "nailtech-pa": examTranslation(nailtechpaKo),
+  "esthetician-va": examTranslation(estheticianvaKo),
+  "nailtech-va": examTranslation(nailtechvaKo),
+  "barber-va": examTranslation(barbervaKo),
+  "cosmetology-va": examTranslation(cosmetologyvaKo),
+  "esthetician-mi": examTranslation(estheticianmiKo),
+  "nailtech-mi": examTranslation(nailtechmiKo),
+  "barber-mi": examTranslation(barbermiKo),
+  "cosmetology-mi": examTranslation(cosmetologymiKo),
+  "barber-tx": examTranslation(barbertxKo),
+  "esthetician-tx": examTranslation(estheticiantxKo),
+  "nailtech-tx": examTranslation(nailtechtxKo),
+  "cosmetology-tx": examTranslation(cosmetologytxKo),
+  "esthetician-ca": examTranslation(estheticiancaKo),
+  "nailtech-ca": examTranslation(nailtechcaKo),
+  "barber-ca": examTranslation(barbercaKo),
+  "cosmetology-ca": examTranslation(cosmetologycaKo),
+};
 
 /** The ExamConfig of one state version, from its spec row. */
 export function stateVariantFromSpec(familyId: string, spec: StateVariantSpec | StateOnlyVariantSpec): ExamConfig {
@@ -46101,6 +46180,11 @@ export function stateVariantFromSpec(familyId: string, spec: StateVariantSpec | 
   if (spanishStates.has(exam.id)) {
     exam.translations = { es: stateSpanishTranslation(exam) };
     exam.review = { es: "machine" };
+  }
+  const korean = koreanStates[exam.id];
+  if (korean) {
+    exam.translations = { ...exam.translations, ko: korean };
+    exam.review = { ...exam.review, ko: "machine" };
   }
   return exam;
 }

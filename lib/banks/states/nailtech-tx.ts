@@ -2,9 +2,10 @@
 import { Question } from "@/types";
 import questions from "@/data/nail-technician-tx-questions.json";
 import es from "@/i18n/nailtech-tx/es.json";
+import ko from "@/i18n/nailtech-tx/ko.json";
 import national from "@/data/universal/shared/nail-technician-questions.json";
 import list from "@/data/universal/nailtech-tx.json";
 import { withUniversal } from "@/lib/stateUniversal";
 import { registerExamBanks } from "@/lib/examData";
 
-registerExamBanks({ "nailtech-tx": withUniversal(questions as Question[], national as Question[], list, "TX", {"state":"NAILTX-","national":"NAIL-"}) }, { "nailtech-tx": { es } });
+registerExamBanks({ "nailtech-tx": withUniversal(questions as Question[], national as Question[], list, "TX", {"state":"NAILTX-","national":"NAIL-"}) }, { "nailtech-tx": { es, ko } });

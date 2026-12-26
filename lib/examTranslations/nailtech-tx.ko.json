@@ -1,0 +1,47 @@
+{
+  "landingPath": "/ko/moui-gosa/nailtech-tx",
+  "locale": "ko-KR",
+  "name": "텍사스주 네일 미용사 면허 한국어 모의고사",
+  "shortName": "텍사스주 네일 미용사",
+  "examLabel": "텍사스주 네일 미용사 면허 필기시험",
+  "fullName": "텍사스주 네일 미용사 면허 필기시험",
+  "trainingSets": {
+    "1": {
+      "name": "면허와 규정",
+      "weightLabel": "전체 모의고사의 20%"
+    },
+    "2": {
+      "name": "감염 관리",
+      "weightLabel": "전체 모의고사의 33%"
+    },
+    "3": {
+      "name": "해부학, 매니큐어와 페디큐어",
+      "weightLabel": "전체 모의고사의 25%"
+    },
+    "4": {
+      "name": "인조 손발톱 시술과 제품",
+      "weightLabel": "전체 모의고사의 22%"
+    }
+  },
+  "categoryLabels": {
+    "txLaw": "면허와 규정",
+    "txInfection": "감염 관리",
+    "txStructure": "손발톱 구조와 분석",
+    "txManicures": "매니큐어와 페디큐어",
+    "txNailEnhancements": "인조 손발톱 시술과 제품"
+  },
+  "copy": {
+    "guestPrompt": "진행 상황을 저장하고 틀린 문제를 복습하려면",
+    "trainingHeading": "영역별 연습",
+    "trainingSub": "연습 세트를 선택하고 문제를 풀 때마다 해설을 읽어 보세요.",
+    "testsHeading": "단축 모의고사 3회와 전체 모의고사 1회",
+    "heroSubs": [
+      "면허와 규정 영역부터 시작하세요.",
+      "네 영역의 문제를 풀며 해설을 확인하세요.",
+      "단축 모의고사로 이해도를 점검하세요.",
+      "총 60문항이 나오는 전체 모의고사를 풀어 보세요.",
+      "연습을 마쳤습니다. 결과를 확인하세요."
+    ],
+    "sourceLine": "Tigertest에서 만든 텍사스주 네일 미용사 면허 필기시험 연습 문제입니다."
+  }
+}

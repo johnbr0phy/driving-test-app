@@ -109,3 +109,28 @@ test("each CCA form fits both outlines without assuming every new task is covere
   }
   assert.equal(seen.size, 200);
 });
+
+test("both payroll exams change law years on September 4, 2027", () => {
+  for (const id of ["cpp", "fpc"]) {
+    const rows = EXAM_FACTS[id].rows;
+    assert.match(rows.find(r => r.label.endsWith("September 3, 2027")).value, /January 1, 2026/);
+    assert.match(rows.find(r => r.label === "September 4, 2027 to September 1, 2028").value, /January 1, 2027.*practice questions use 2026/);
+  }
+});
+
+test("local requirements stay specific to vehicle, region and test date", () => {
+  const notice = (id, label) => EXAM_FACTS[id].rows.find(row => row.label === label).value;
+  for (const id of ["fitheory", "fimoto", "fitruck"]) {
+    assert.match(notice(id, "From 1 January 2027"), /before 29 May 2026.*standard theory test.*31 December 2026/);
+  }
+  assert.match(notice("ukseru", "From 4 January 2027"), /private hire vehicle is exempt/);
+  assert.match(notice("ukcabseru", "From 4 January 2027"), /Taxi drivers.*designated position/);
+  for (const lang of ["en", "es", "vi", "ko", "zh"]) {
+    const html = renderToStaticMarkup(DmvRuleChange({ code: "MD", lang }));
+    assert.ok(html.includes('lang="' + lang + '"'));
+    assert.match(html, /mva\.maryland\.gov/);
+    assert.doesNotMatch(html, /practice answers/);
+  }
+  assert.match(facts["cna-ma"].rows.find(r => r.label === "Exam transition").value, /expects.*early 2027/);
+  assert.match(notice("sat", "From spring 2027"), /does not count toward your total/);
+});

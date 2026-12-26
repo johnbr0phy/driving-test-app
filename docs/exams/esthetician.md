@@ -57,3 +57,5 @@ All three states use the PSI national outline: 75 scored plus 10 unscored questi
 [California written exam language options](https://www.barbercosmo.ca.gov/applicants/national.shtml) include Korean. The 200-question Korean state bank uses the same state IDs, forms, scoring and access. Its landing at `/ko/moui-gosa/esthetician-ca` uses guest samples and is held from search.
 
 [Texas written exam language options](https://www.tdlr.texas.gov/news/2022/05/03/tdlr-class-a-barber-cosmetology-operator-esthetician-and-manicurist-exams-now-available-in-korean-and-simplified-chinese/) include Korean. The 200-question Korean state bank uses the same state IDs, forms, scoring and access. Its landing at `/ko/moui-gosa/esthetician-tx` uses guest samples and is held from search.
+
+[Michigan written exam language options](https://test-takers.psiexams.com/api/content/bulletin/642) include Korean. The 200-question Korean state bank uses the same state IDs, forms, scoring and access. Its landing at `/ko/moui-gosa/esthetician-mi` uses guest samples and is held from search.

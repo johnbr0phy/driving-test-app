@@ -27,6 +27,10 @@ import cosmetologytxKo from "./examTranslations/cosmetology-tx.ko.json";
 import nailtechtxKo from "./examTranslations/nailtech-tx.ko.json";
 import estheticiantxKo from "./examTranslations/esthetician-tx.ko.json";
 import barbertxKo from "./examTranslations/barber-tx.ko.json";
+import cosmetologymiKo from "./examTranslations/cosmetology-mi.ko.json";
+import barbermiKo from "./examTranslations/barber-mi.ko.json";
+import nailtechmiKo from "./examTranslations/nailtech-mi.ko.json";
+import estheticianmiKo from "./examTranslations/esthetician-mi.ko.json";
 import stateSpanishIds from "./stateSpanishIds.json";
 import { stateLabelEs, stateSpanishTranslation } from "./stateSpanish";
 import { withoutHiddenSpanish } from "./hiddenSpanish";
@@ -46003,6 +46007,10 @@ export function stateTemplateOf(familyId: string): { stateOnly: boolean; slugBas
 // scripts/build-state-bank-modules.ts emits these IDs only for complete banks.
 const spanishStates = new Set<string>(stateSpanishIds);
 const koreanStates: Partial<Record<string, ExamTranslation>> = {
+  "esthetician-mi": examTranslation(estheticianmiKo),
+  "nailtech-mi": examTranslation(nailtechmiKo),
+  "barber-mi": examTranslation(barbermiKo),
+  "cosmetology-mi": examTranslation(cosmetologymiKo),
   "barber-tx": examTranslation(barbertxKo),
   "esthetician-tx": examTranslation(estheticiantxKo),
   "nailtech-tx": examTranslation(nailtechtxKo),

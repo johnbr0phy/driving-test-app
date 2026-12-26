@@ -2,6 +2,7 @@ import { v2Translations } from "./languages";
 
 const paths: Record<string, string> = {
   sc900: "/fr/examen-blanc/sc-900",
+  ai901: "/fr/examen-blanc/ai-901",
   az900: "/fr/examen-blanc/az-900",
 };
 

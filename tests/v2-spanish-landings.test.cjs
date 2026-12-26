@@ -160,7 +160,7 @@ test("the playable question, printed samples and Quiz schema only use Spanish gu
   }
 });
 
-for (const [id, slug] of Object.entries({ az900: "az-900", sc900: "sc-900" })) {
+for (const [id, slug] of Object.entries({ az900: "az-900", sc900: "sc-900", ai901: "ai-901" })) {
   test(`the French ${slug} landing starts French practice and uses only free questions`, async () => {
     const exam = getExamV2(id);
     const path = landingIn(getCatalogEntry(exam.id), "fr");

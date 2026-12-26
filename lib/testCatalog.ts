@@ -3,6 +3,7 @@ import type { Language, TestLanguage } from "@/i18n";
 import { EXAMS_V2, getExamV2 } from "./v2/registry";
 import { hasSpanishV2, v2Languages } from "./v2/languages";
 import { koreanV2Path } from "./v2/koreanLandings";
+import { japaneseV2Path } from "./v2/japaneseLandings";
 import { frenchV2Path } from "./v2/frenchLandings";
 import { chineseV2Path } from "./v2/chineseLandings";
 import { germanV2Path } from "./v2/germanLandings";
@@ -932,6 +933,8 @@ export function landingIn(test: TestCatalogEntry, lang: string): string {
   if (french) return french;
   const chinese = lang === "zh" && chineseV2Path(test.id);
   if (chinese) return chinese;
+  const japanese = lang === "ja" && japaneseV2Path(test.id);
+  if (japanese) return japanese;
   const german = lang === "de" && germanV2Path(test.id);
   if (german) return german;
   if (lang === "es" && hasSpanishV2(test.id)) return spanishV2Path(getExamV2(test.id)) ?? test.href;

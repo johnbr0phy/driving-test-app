@@ -13,5 +13,5 @@ export const metadata: Metadata = {
 
 export default async function ChineseLanding() {
   return chineseFundamentalsLanding("ai901", "负责任的人工智能、生成式模型和智能体",
-    "https://learn.microsoft.com/zh-cn/credentials/certifications/azure-ai-fundamentals/");
+    "https://learn.microsoft.com/zh-cn/credentials/certifications/exams/ai-901/");
 }

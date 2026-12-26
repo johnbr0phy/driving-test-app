@@ -32,6 +32,7 @@ import sc300Zh from "./examTranslations/sc300.zh.json";
 import sc300Fr from "./examTranslations/sc300.fr.json";
 import sc300Ja from "./examTranslations/sc300.ja.json";
 import sc300Es from "./examTranslations/sc300.es.json";
+import md102Zh from "./examTranslations/md102.zh.json";
 import md102Fr from "./examTranslations/md102.fr.json";
 import md102Ja from "./examTranslations/md102.ja.json";
 import md102Es from "./examTranslations/md102.es.json";
@@ -44,6 +45,7 @@ import flcamEs from "./examTranslations/flcam.es.json";
 import gcpaceEs from "./examTranslations/gcpace.es.json";
 import cam1Es from "./examTranslations/cam1.es.json";
 import auhrEs from "./examTranslations/auhr.es.json";
+import az305Zh from "./examTranslations/az305.zh.json";
 import az305Fr from "./examTranslations/az305.fr.json";
 import az305Ja from "./examTranslations/az305.ja.json";
 import az305Es from "./examTranslations/az305.es.json";
@@ -57,6 +59,7 @@ import pl300Es from "./examTranslations/pl300.es.json";
 import nosamfunnEs from "./examTranslations/nosamfunn.es.json";
 import ncleEs from "./examTranslations/ncle.es.json";
 import aboEs from "./examTranslations/abo.es.json";
+import ai200Zh from "./examTranslations/ai200.zh.json";
 import ai200Fr from "./examTranslations/ai200.fr.json";
 import ai200Ja from "./examTranslations/ai200.ja.json";
 import ai200Es from "./examTranslations/ai200.es.json";
@@ -16140,8 +16143,9 @@ const ai200: ExamConfig = {
     es: examTranslation(ai200Es),
     fr: examTranslation(ai200Fr),
     ja: examTranslation(ai200Ja),
+    zh: examTranslation(ai200Zh),
   },
-  review: { es: "machine", fr: "machine", ja: "machine" },
+  review: { es: "machine", fr: "machine", ja: "machine", zh: "machine" },
   stateCode: "AI200",
   idBase: 64000,
   slug: "/ai-200",
@@ -19237,8 +19241,9 @@ const az305: ExamConfig = {
     es: examTranslation(az305Es),
     fr: examTranslation(az305Fr),
     ja: examTranslation(az305Ja),
+    zh: examTranslation(az305Zh),
   },
-  review: { es: "machine", fr: "machine", ja: "machine" },
+  review: { es: "machine", fr: "machine", ja: "machine", zh: "machine" },
   stateCode: "AZ305",
   idBase: 68100,
   slug: "/az-305",
@@ -26890,8 +26895,9 @@ const md102: ExamConfig = {
     es: examTranslation(md102Es),
     fr: examTranslation(md102Fr),
     ja: examTranslation(md102Ja),
+    zh: examTranslation(md102Zh),
   },
-  review: { es: "machine", fr: "machine", ja: "machine" },
+  review: { es: "machine", fr: "machine", ja: "machine", zh: "machine" },
   stateCode: "MD102",
   idBase: 8788500,
   slug: "/md-102",

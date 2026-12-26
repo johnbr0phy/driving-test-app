@@ -1,4 +1,5 @@
 import ja from "@/i18n/md102/ja.json";
+import zh from "@/i18n/md102/zh.json";
 import fr from "@/i18n/md102/fr.json";
 import es from "@/i18n/md102/es.json";
 import { Question } from "@/types";
@@ -7,4 +8,4 @@ import { registerExamBanks } from "@/lib/examData";
 
 // The Microsoft MD-102 bank. Imported for its side effect by this exam's app pages only,
 // so no other exam's pages bundle it.
-registerExamBanks({ md102: md102Questions as Question[] }, { md102: { es, fr, ja } });
+registerExamBanks({ md102: md102Questions as Question[] }, { md102: { es, fr, ja, zh } });

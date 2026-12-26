@@ -59,3 +59,27 @@ test("German practice pages use the right dashboard and guest questions for the 
     }
   }
 });
+
+test("Danish car signs use German alt text only for German questions", t => {
+  global.React = React;
+  t.after(() => { delete global.React; });
+  const { renderToStaticMarkup } = require("react-dom/server");
+  const { QuestionImage } = require("../components/QuestionImage.tsx");
+  const { SIGN_DESCRIPTIONS, getSignIdForQuestion } = require("../lib/signImages.ts");
+  const german = require("../lib/danishSigns.de.json");
+  const rows = require("../data/denmark-driving-theory-questions.json");
+  let count = 0;
+  for (const { questionId } of rows) {
+    const signId = getSignIdForQuestion(questionId);
+    if (!signId) continue;
+    count++;
+    assert.ok(german[signId]);
+    for (const testLanguage of ["de", "en", "da"]) {
+      const html = renderToStaticMarkup(React.createElement(QuestionImage, { questionId, testLanguage }));
+      const de = testLanguage === "de";
+      assert.ok(html.includes('lang="' + (de ? "de" : "en") + '"'));
+      assert.ok(html.includes('alt="' + (de ? german[signId] : SIGN_DESCRIPTIONS[signId]) + '"'));
+    }
+  }
+  assert.equal(count, 42);
+});

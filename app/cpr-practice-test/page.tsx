@@ -57,7 +57,7 @@ const jsonLd = {
       offers: examOffers("cpr"),
       featureList: [
         "200 CPR, AED and first aid practice questions",
-        "4 practice tests weighted like the written exam",
+        "4 practice tests with 50 questions each",
         "5 training sets by topic",
         "Instant feedback with explanations",
         "Auto-save progress",
@@ -72,7 +72,7 @@ const jsonLd = {
           name: "What is on the CPR written exam?",
           acceptedAnswer: {
             "@type": "Answer",
-            text: "Most written exams cover scene safety and the Chain of Survival, adult CPR and AED use, child and infant CPR, choking relief, and basic first aid such as bleeding control, shock, burns, stroke and heart attack recognition, seizures, and heat and cold emergencies. Healthcare BLS exams go deeper on team CPR, bag-mask ventilation and pulse checks; lay rescuer courses spend more time on first aid.",
+            text: "Tigertest covers scene safety, the Chain of Survival, adult, child and infant CPR, AED use, choking and first aid. Check your course outline to see which topics your provider assesses.",
           },
         },
         {
@@ -80,7 +80,7 @@ const jsonLd = {
           name: "What score do I need to pass?",
           acceptedAnswer: {
             "@type": "Answer",
-            text: "Most training providers require 84 percent or higher on the written portion, which is 21 of 25 questions on a typical 25-question exam. Some first aid only courses use a lower cutoff. Tigertest marks a pass at 84 percent so you practice against the stricter standard.",
+            text: "Tigertest uses 84% (42 out of 50) for each practice test. The American Heart Association makes the Heartsaver written exam optional. If you take it, you need at least 84%. Check whether your employer requires the exam.",
           },
         },
         {
@@ -88,7 +88,7 @@ const jsonLd = {
           name: "Does passing a written test get me certified?",
           acceptedAnswer: {
             "@type": "Answer",
-            text: "No. Every recognized CPR certification also requires a hands-on skills session where an instructor watches you perform compressions, breaths and AED use on a manikin. The written test is one part of the course. Tigertest prepares you for the written part only and is not affiliated with any training provider.",
+            text: "No. To earn an American Heart Association Heartsaver course completion card, you must complete the course and pass its hands-on skills tests. Tigertest provides written practice only.",
           },
         },
         {
@@ -104,7 +104,7 @@ const jsonLd = {
           name: "Is this practice test for healthcare BLS or for lay rescuer CPR?",
           acceptedAnswer: {
             "@type": "Answer",
-            text: "Both. The bank follows the 2025 resuscitation guidelines that every provider's course is built on. Lay rescuer items cover hands-only CPR, AED steps, choking and first aid; healthcare-level items cover pulse checks, two-rescuer ratios, advanced airway ventilation rates and team roles. The training sets let you focus on whichever you need.",
+            text: "Both. Practice CPR, AED use, choking and first aid for lay rescuers, or focus on healthcare topics such as pulse checks, two-rescuer CPR and team roles. Follow the instructions for your own course.",
           },
         },
         classFaqJsonLd("cpr"),
@@ -171,7 +171,7 @@ export default function CprLandingPage() {
             <div className="bg-gray-50 dark:bg-gray-950 rounded-2xl p-8 pt-12 text-center">
               <h3 className="text-xl font-semibold text-gray-900 dark:text-gray-50 mb-3">Practice Tests</h3>
               <p className="text-gray-600 dark:text-gray-300">
-                Four 50-question tests that mix every topic the way a written exam does, with an explanation on every answer that says why the right choice is right and the common wrong pick is wrong.
+                Each of the four practice tests has 50 questions across all five topics. After each answer, read the explanation to see why the correct choice fits the situation.
               </p>
             </div>
           </div>
@@ -187,7 +187,7 @@ export default function CprLandingPage() {
                 Built on the 2025 Resuscitation Guidelines
               </h2>
               <p className="text-lg text-gray-600 dark:text-gray-300 mb-6">
-                Every provider&apos;s CPR, AED and first aid course is built on the same guidelines, so the written exams test the same numbers and steps: compression rate and depth, ratios for one and two rescuers, AED pad placement, choking relief by age, and the first aid basics. The practice tests here weight adult CPR and first aid most heavily because that is where exams spend their questions.
+                The percentages below show how Tigertest divides each practice test. Adult CPR and AED use account for 12 questions and first aid for 14. Your course may use a different mix.
               </p>
               <div className="space-y-3">
                 {contentAreas.map((area) => (
@@ -239,25 +239,28 @@ export default function CprLandingPage() {
             <div>
               <h3 className="text-xl font-semibold text-gray-900 dark:text-gray-50 mb-3">1. Memorize the numbers</h3>
               <p>
-                100 to 120 compressions a minute. At least 2 inches deep for adults, about 2 inches for children and 1.5 inches for infants. 30 to 2 for a single rescuer at every age and 15 to 2 for two rescuers on a child or infant. Pauses under 10 seconds, switch compressors every 2 minutes. Half the exam is these figures.
+                Review the target compression rate and depth for each age group. Practice identifying when the ratio of compressions to breaths changes with the number of trained rescuers.
               </p>
             </div>
             <div>
               <h3 className="text-xl font-semibold text-gray-900 dark:text-gray-50 mb-3">2. Know what changes by age</h3>
               <p>
-                Infants get two fingers or two thumbs, a brachial pulse check, back slaps and chest thrusts for choking, and a neutral head position. Children get one or two hands and abdominal thrusts. A lone rescuer calls first for an adult but gives 2 minutes of CPR first for an unwitnessed child or infant collapse with no phone. Exams love these contrasts.
+                For infant CPR, the 2025 American Heart Association guidelines recommend the heel of one hand or two thumbs with both hands encircling the chest.
+              </p>
+              <p className="mt-3">
+                For severe choking, call emergency services right away. While the infant or child is responsive, give five back blows, then five chest thrusts with the heel of one hand for an infant or five abdominal thrusts for a child. Repeat until the object comes out or the person becomes unresponsive. If they become unresponsive, start CPR with chest compressions.
               </p>
             </div>
             <div>
-              <h3 className="text-xl font-semibold text-gray-900 dark:text-gray-50 mb-3">3. Learn the AED sequence cold</h3>
+              <h3 className="text-xl font-semibold text-gray-900 dark:text-gray-50 mb-3">3. Practice the AED sequence</h3>
               <p>
-                Turn it on, bare and dry the chest, attach pads upper right and lower left, clear the victim for analysis, shock if advised, and go straight back to compressions for 2 minutes. Know the special cases: water, hair, medication patches, implanted devices, pediatric pads, and oxygen nearby.
+                Practice following the prompts on an AED trainer. Review the pad diagrams for adults and children and when to stand clear for rhythm analysis or a shock.
               </p>
             </div>
             <div>
               <h3 className="text-xl font-semibold text-gray-900 dark:text-gray-50 mb-3">4. Drill the first aid recognition items</h3>
               <p>
-                FAST for stroke, chewed aspirin for a heart attack with no allergy or bleeding, epinephrine in the outer thigh for anaphylaxis, direct pressure then a tourniquet for severe bleeding, cool water not ice for burns, and nothing by mouth for anyone who is not fully alert. Tigertest tracks your accuracy by topic, so drill the questions you missed, retrain your weakest topic and retake until you clear 90 percent.
+                Practice recognizing signs of stroke, heart attack, severe bleeding and anaphylaxis. For each scenario, review when to call emergency services and which actions your course teaches you to take while help is on the way.
               </p>
             </div>
           </div>
@@ -273,19 +276,19 @@ export default function CprLandingPage() {
           <div>
             <h3 className="font-semibold text-lg text-gray-900 dark:text-gray-50 mb-2">What is on the CPR written exam?</h3>
             <p className="text-gray-600 dark:text-gray-300">
-              Most written exams cover scene safety and the Chain of Survival, adult CPR and AED use, child and infant CPR, choking relief, and basic first aid such as bleeding control, shock, burns, stroke and heart attack recognition, seizures, and heat and cold emergencies. Healthcare BLS exams go deeper on team CPR, bag-mask ventilation and pulse checks; lay rescuer courses spend more time on first aid.
+              Tigertest covers scene safety, the Chain of Survival, adult, child and infant CPR, AED use, choking and first aid. Check your course outline to see which topics your provider assesses.
             </p>
           </div>
           <div>
             <h3 className="font-semibold text-lg text-gray-900 dark:text-gray-50 mb-2">What score do I need to pass?</h3>
             <p className="text-gray-600 dark:text-gray-300">
-              Most training providers require 84 percent or higher on the written portion, which is 21 of 25 questions on a typical 25-question exam. Some first aid only courses use a lower cutoff. Tigertest marks a pass at 84 percent so you practice against the stricter standard.
+              Tigertest uses 84% (42 out of 50) for each practice test. The American Heart Association makes the Heartsaver written exam optional. If you take it, you need at least 84%. Check whether your employer requires the exam.
             </p>
           </div>
           <div>
             <h3 className="font-semibold text-lg text-gray-900 dark:text-gray-50 mb-2">Does passing a written test get me certified?</h3>
             <p className="text-gray-600 dark:text-gray-300">
-              No. Every recognized CPR certification also requires a hands-on skills session where an instructor watches you perform compressions, breaths and AED use on a manikin. The written test is one part of the course. Tigertest prepares you for the written part only and is not affiliated with any training provider.
+              No. To earn an American Heart Association Heartsaver course completion card, you must complete the course and pass its hands-on skills tests. Tigertest provides written practice only.
             </p>
           </div>
           <div>
@@ -297,7 +300,7 @@ export default function CprLandingPage() {
           <div>
             <h3 className="font-semibold text-lg text-gray-900 dark:text-gray-50 mb-2">Is this practice test for healthcare BLS or for lay rescuer CPR?</h3>
             <p className="text-gray-600 dark:text-gray-300">
-              Both. The bank follows the 2025 resuscitation guidelines that every provider&apos;s course is built on. Lay rescuer items cover hands-only CPR, AED steps, choking and first aid; healthcare-level items cover pulse checks, two-rescuer ratios, advanced airway ventilation rates and team roles. The training sets let you focus on whichever you need.
+              Both. Practice CPR, AED use, choking and first aid for lay rescuers, or focus on healthcare topics such as pulse checks, two-rescuer CPR and team roles. Follow the instructions for your own course.
             </p>
           </div>
           <ExamClassFaq examId="cpr" />

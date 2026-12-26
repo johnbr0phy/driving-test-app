@@ -5878,15 +5878,15 @@ export const EXAM_FACTS: Record<string, ExamFacts> = {
   },
   cpr: {
     answer:
-      "Most CPR, AED and first aid written exams require 84% to pass, which is 21 of 25 on a typical 25-question exam. They cover scene safety, adult, child and infant CPR, AED use, choking and basic first aid. Certification also needs a hands-on skills check and usually lasts two years.",
+      "CPR assessment requirements vary by course. The American Heart Association Heartsaver written exam is optional and requires 84% to pass. To earn a course completion card, you must complete the course and pass the required hands-on skills tests.",
     rows: [
-      { label: "Questions", value: "About 25 (typical)" },
-      { label: "Passing score", value: "84% (21 of 25)" },
-      { label: "Also required", value: "Hands-on skills session" },
-      { label: "Valid for", value: "2 years (typical)" },
+      { label: "Heartsaver written exam", value: "Optional" },
+      { label: "Exam length", value: "10 to 25 questions" },
+      { label: "Passing score", value: "84% if taken" },
+      { label: "Skills tests", value: "Required" },
     ],
-    basedOn: "current resuscitation guidelines",
-    source: { name: "ILCOR", url: "https://www.ilcor.org" },
+    basedOn: "American Heart Association Heartsaver course requirements",
+    source: { name: "Heartsaver Instructor Essentials Faculty Guide, p. 37", url: "https://cpr.heart.org/-/media/CPR2-Files/Course-Materials/2026-Course-Materials/Heartsaver-Instructor-Essentials-Faculty-Guide.pdf#page=37" },
   },
   osha: {
     answer:

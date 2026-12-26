@@ -57,6 +57,10 @@ const faqs = [
     a: "Not always. If you have held an A2 licence for at least two years you are exempt from the theory exam for category A, and Brussels exempts riders who have held A1 for two years from the A2 theory exam. You can then reach category A from 22 by progressive access instead of 24 by direct access. Since 1 January 2026 Wallonia requires the theory exam to have been passed in Wallonia before you take the Walloon practical exam.",
   },
   {
+    q: "Can I take the practical motorcycle test in Flanders if I passed theory in another region?",
+    a: "From 1 January 2027, you must have passed the corresponding A1, A2 or A theory exam in Flanders to take the practical test there, unless you are exempt from theory. This applies even if you started training before that date.",
+  },
+  {
     q: "Are the rules the same in Flanders, Wallonia and Brussels?",
     a: "Mostly. The Highway Code is federal, so the motorcycle rules on helmets and protective clothing, lane position, filtering at up to 50 km/h, group riding, passengers and children are the same everywhere. Speed limits differ: in built-up areas the default is 30 km/h in Brussels and 50 km/h in Flanders and Wallonia; outside built-up areas it is 70 km/h in Flanders and Brussels and 90 km/h in Wallonia; motorways are 120 km/h. Provisional licence rules also differ by region, so Tigertest names the region wherever a rule is regional.",
   },

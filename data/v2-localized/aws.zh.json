@@ -1,0 +1,2322 @@
+{
+  "overlay": {
+    "questions": {
+      "AWS-T1-001": {
+        "stem": "开发人员希望在笔记本电脑的终端中反复运行命令和 Shell 脚本来管理 AWS 资源。应使用哪种工具？",
+        "explanation": "AWS CLI 能以终端命令的形式调用 AWS API，这些命令可写入脚本反复执行。管理控制台是在浏览器中通过点击操作的界面，不适合编写脚本。",
+        "options": [
+          "AWS 命令行界面 (AWS CLI)",
+          "AWS 管理控制台",
+          "AWS Systems Manager 会话管理器",
+          "Amazon CloudWatch"
+        ],
+        "skillLabel": "AWS CLI"
+      },
+      "AWS-T1-002": {
+        "stem": "一家公司在 Amazon EC2 实例上运行 Web 应用程序。根据 AWS 责任共担模型，哪项任务由该公司负责？",
+        "explanation": "EC2 属于基础设施即服务，因此客户要为客户机操作系统及其上层的所有组件安装补丁并保障其安全。虚拟机监控程序、主机硬件和设施属于云本身的安全范畴，由 AWS 负责。",
+        "options": [
+          "维护数据中心的物理主机",
+          "为客户机操作系统安装补丁",
+          "为运行实例的虚拟机监控程序安装补丁",
+          "更换区域内发生故障的存储硬件"
+        ],
+        "skillLabel": "责任共担"
+      },
+      "AWS-T1-003": {
+        "stem": "一家公司希望在下季度推出产品时，无需事先估算所需的服务器数量。这体现了云计算的哪项优势？",
+        "explanation": "在云中，公司按需预置资源，并随需求调整用量，无需提前预测容量。规模经济能降低价格，但不能免去预测服务器数量的工作。",
+        "options": [
+          "几分钟内完成全球部署",
+          "无需预估容量",
+          "受益于巨大的规模经济效应",
+          "将固定支出转化为可变支出"
+        ],
+        "skillLabel": "云计算的优势"
+      },
+      "AWS-T1-004": {
+        "stem": "一家公司在 EC2 上全天候运行数据库服务器，未来三年负载稳定且可预测，也不会更换实例系列。哪种购买选项成本最低？",
+        "explanation": "对于稳定且可预测的用量，3 年期标准预留实例提供的预留实例折扣最大，最高可节省 72%。可转换预留实例和较短期限的折扣较小，而 Spot 实例可能中断，这对数据库而言不可接受。",
+        "options": [
+          "3 年期标准预留实例",
+          "按需实例",
+          "Spot 实例",
+          "1 年期可转换预留实例"
+        ],
+        "skillLabel": "预留实例"
+      },
+      "AWS-T1-005": {
+        "stem": "一家公司希望使用纳入版本控制的 JSON 或 YAML 模板，反复预置完全相同的开发、测试和生产环境。哪项 AWS 服务能满足需求？",
+        "explanation": "CloudFormation 实现了基础设施即代码。JSON 或 YAML 模板定义资源，每次都以相同方式将这些资源创建为一个堆栈。AWS Config 记录和评估资源配置，但不预置资源。",
+        "options": [
+          "AWS Config",
+          "AWS Systems Manager",
+          "AWS CloudFormation",
+          "AWS Trusted Advisor"
+        ],
+        "skillLabel": "AWS CloudFormation"
+      },
+      "AWS-T1-006": {
+        "stem": "一家公司将关系数据库迁移到 Amazon RDS。根据责任共担模型，公司仍负责哪项任务？",
+        "explanation": "在 RDS 上，AWS 负责为数据库引擎和主机操作系统安装补丁并维护硬件。客户仍要控制谁可以访问数据库，包括管理数据库用户、IAM 访问权限和网络规则。",
+        "options": [
+          "为数据库引擎软件安装补丁",
+          "管理数据库用户账户和权限",
+          "维护底层主机硬件",
+          "为数据库主机安装操作系统补丁"
+        ],
+        "skillLabel": "责任共担"
+      },
+      "AWS-T1-007": {
+        "stem": "一家公司希望不再预先花大笔资金购买硬件，改为每月仅按实际用量付费。这体现了云计算的哪项优势？",
+        "explanation": "仅为消耗的资源付费，可将硬件资本支出转化为可变的运营支出。不再为数据中心花钱也是一项相关优势，但强调的是让员工摆脱设施运维工作，而非从资本支出到运营支出的计费变化。",
+        "options": [
+          "提升速度和敏捷性",
+          "几分钟内完成全球部署",
+          "将固定支出转化为可变支出",
+          "不再为运行和维护数据中心花钱"
+        ],
+        "skillLabel": "云计算的优势"
+      },
+      "AWS-T1-008": {
+        "stem": "某团队的开发人员希望使用 TypeScript 和 Python 等熟悉的编程语言来定义云基础设施，不想使用模板。哪种 AWS 产品支持这种做法？",
+        "explanation": "CDK 让开发人员使用通用编程语言以代码形式对基础设施建模，再将其合成为 CloudFormation 模板。AWS SDK 可在应用程序代码中调用服务 API，但不是基础设施即代码框架。",
+        "options": [
+          "AWS SDK for Python (Boto3)",
+          "AWS 云开发工具包 (AWS CDK)",
+          "AWS 命令行界面",
+          "AWS Elastic Beanstalk"
+        ],
+        "skillLabel": "AWS CDK"
+      },
+      "AWS-T1-009": {
+        "stem": "哪项陈述最准确地概括了 AWS 责任共担模型？",
+        "explanation": "AWS 负责云本身的安全，包括基础设施、硬件和设施。客户负责云中的安全，包括数据、身份和配置。任何支持计划都不会把数据保护责任转给 AWS。",
+        "options": [
+          "购买任一支持计划后，AWS 就负责保护客户的所有数据",
+          "客户保护硬件，AWS 保护客户数据",
+          "AWS 与客户平均分担每项安全控制措施",
+          "AWS 保护云本身，客户保护自己放入云中的内容"
+        ],
+        "skillLabel": "责任共担"
+      },
+      "AWS-T1-010": {
+        "stem": "为什么 AWS 提供的按需付费价格能低于大多数公司自建自营数据中心所能达到的价格？",
+        "explanation": "AWS 汇集数十万客户的用量，实现更大的规模经济效应，并通过降低价格将节省的成本回馈给客户。客户从不维护 AWS 设施，物理安全和维护均由 AWS 负责。",
+        "options": [
+          "汇集大量客户的用量形成规模经济",
+          "每位客户都获得专用物理硬件",
+          "客户按预留容量而非用量付费",
+          "客户负责维护数据中心的实体设施"
+        ],
+        "skillLabel": "规模经济"
+      },
+      "AWS-T1-011": {
+        "stem": "一个团队希望上传 Java Web 应用程序代码后，由 AWS 自动处理容量预置、负载均衡、扩缩容和运行状况监控。该使用哪项服务？",
+        "explanation": "Elastic Beanstalk 是一项平台服务。上传代码后，它会代为部署和管理底层 EC2、负载均衡和 Auto Scaling。CloudFormation 可以构建相同的资源，但每项资源都要自行定义和管理。",
+        "options": [
+          "手动配置实例的 Amazon EC2",
+          "AWS CloudFormation",
+          "Amazon Lightsail",
+          "AWS Elastic Beanstalk"
+        ],
+        "skillLabel": "Elastic Beanstalk"
+      },
+      "AWS-T1-012": {
+        "stem": "开发人员将应用程序代码部署到 AWS Lambda。哪项工作仍由开发人员负责？",
+        "explanation": "使用 Lambda 时，AWS 负责管理服务器、操作系统、运行时补丁和扩缩容。客户仍需对自己的代码、代码处理的数据以及授予函数的 IAM 权限负责。",
+        "options": [
+          "为运行函数的操作系统安装补丁",
+          "扩缩 Lambda 背后的物理计算机群",
+          "维护各可用区的运行时主机",
+          "保障函数代码及其 IAM 权限的安全"
+        ],
+        "skillLabel": "责任共担"
+      },
+      "AWS-T1-013": {
+        "stem": "一家公司希望享受预留实例折扣，但预计在合约期内更换实例系列和操作系统。应购买哪种选项？",
+        "explanation": "可转换预留实例可以换成实例系列、操作系统或租用方式不同的预留实例。标准预留实例折扣更大，但不能换成其他实例系列。",
+        "options": [
+          "标准预留实例",
+          "可转换预留实例",
+          "Spot 实例",
+          "按需容量预留"
+        ],
+        "skillLabel": "预留实例"
+      },
+      "AWS-T1-014": {
+        "stem": "哪项最准确地描述了混合云部署模型？",
+        "explanation": "混合部署通常通过 VPN 或 Direct Connect 将现有本地基础设施与云资源连接起来。全部在 AWS 中运行属于云部署（云原生部署），即使跨多个可用区也是如此。",
+        "options": [
+          "所有工作负载都完全在 AWS 区域内运行",
+          "本地基础设施与在 AWS 中运行的资源相连",
+          "所有工作负载都在本地私有数据中心运行",
+          "工作负载分布在同一区域的多个可用区"
+        ],
+        "skillLabel": "部署模型"
+      },
+      "AWS-T1-015": {
+        "stem": "一家公司希望开发人员能在几分钟内启动测试环境，尝试新想法后再以低成本将其弃用。这体现了云计算的哪项优势？",
+        "explanation": "敏捷性意味着几分钟内就能获得资源，从而大幅减少试验的成本和时间。高可用性关注故障期间工作负载能否持续运行，与团队尝试新想法的速度无关。",
+        "options": [
+          "跨可用区的高可用性",
+          "规模经济",
+          "提升速度和敏捷性",
+          "容错能力"
+        ],
+        "skillLabel": "速度和敏捷性"
+      },
+      "AWS-T1-016": {
+        "stem": "一家公司在 Amazon S3 中存储机密文档。公司负责哪项安全任务？",
+        "explanation": "对存储桶和对象的访问控制属于云中的安全，因此客户要配置存储桶策略和阻止公共访问设置。持久性、存储硬件和介质销毁由 AWS 负责。",
+        "options": [
+          "跨多个设备复制对象以确保持久性",
+          "保护 AWS 设施内的存储硬件",
+          "配置存储桶策略和阻止公共访问设置",
+          "销毁曾存放客户数据的磁盘"
+        ],
+        "skillLabel": "责任共担"
+      },
+      "AWS-T1-017": {
+        "stem": "一家金融公司需要从数据中心到 AWS 的专用私有网络连接，要求带宽稳定且不经过公共互联网。应使用哪项服务？",
+        "explanation": "Direct Connect 在数据中心与 AWS 之间提供专用私有链路，其性能比互联网更稳定。站点到站点 VPN 虽然经过加密，但仍经过公共互联网。",
+        "options": [
+          "AWS Site-to-Site VPN",
+          "Amazon CloudFront",
+          "AWS Global Accelerator",
+          "AWS Direct Connect"
+        ],
+        "skillLabel": "AWS Direct Connect"
+      },
+      "AWS-T1-018": {
+        "stem": "一家公司希望售票网站在需求突然激增时自动增加服务器，在需求回落时自动移除服务器。这属于哪个云计算概念？",
+        "explanation": "弹性是指随着需求上升获取资源、随需求下降释放资源的能力，通常通过 Amazon EC2 Auto Scaling 实现。容错能力的目标不同，它让系统在组件发生故障时保持运行。",
+        "options": [
+          "弹性",
+          "容错能力",
+          "持久性",
+          "灾难恢复"
+        ],
+        "skillLabel": "弹性"
+      },
+      "AWS-T1-019": {
+        "stem": "AWS 责任共担模型将某些控制措施列为共担措施，AWS 和客户分别在各自的层面实施。哪些属于共担控制措施？（选三项。）",
+        "explanation": "AWS 将补丁管理、配置管理以及安全意识与培训列为共担控制措施。AWS 负责自身的基础设施和员工，客户负责自己的系统和人员。物理和环境安全保护所有工作负载，因而容易被误选，但它与数据中心访问日志记录和介质处置一样，属于仅由 AWS 提供的继承控制措施。",
+        "options": [
+          "补丁管理",
+          "物理和环境安全",
+          "配置管理",
+          "安全意识与培训",
+          "数据中心访问日志记录",
+          "存储介质处置"
+        ],
+        "skillLabel": "共担控制措施"
+      },
+      "AWS-T1-020": {
+        "stem": "分支机构需要与其 Amazon VPC 建立加密连接，并且要利用现有互联网链路在几小时内完成设置。哪种方案最合适？",
+        "explanation": "站点到站点 VPN 通过现有互联网连接创建 IPsec 加密隧道，能以较低成本快速设置。Direct Connect 需要物理线路，通常要数周才能完成预置。",
+        "options": [
+          "AWS Site-to-Site VPN",
+          "AWS Direct Connect 专用连接",
+          "VPC 对等连接",
+          "Amazon Route 53"
+        ],
+        "skillLabel": "站点到站点 VPN"
+      },
+      "AWS-T1-021": {
+        "stem": "一家公司在 Amazon EC2、AWS Lambda 和 AWS Fargate 上运行工作负载，希望通过一项灵活的用量承诺同时享受三者的折扣。哪种定价模式合适？",
+        "explanation": "承诺在 1 年或 3 年内每小时消费一定金额，即可使用 Compute Savings Plans，适用于任何实例系列或区域的 EC2，以及 Lambda 和 Fargate。EC2 Instance Savings Plans 折扣更大，但仅限一个区域内的一个实例系列，不涵盖 Lambda 或 Fargate。",
+        "options": [
+          "EC2 Instance Savings Plans",
+          "标准预留实例",
+          "Compute Savings Plans",
+          "专用主机"
+        ],
+        "skillLabel": "Savings Plans"
+      },
+      "AWS-T1-022": {
+        "stem": "一名移动应用开发人员希望通过 Java 应用程序代码，直接读写 Amazon S3 中的对象和 DynamoDB 中的项目。应使用什么？",
+        "explanation": "AWS SDK 提供适用于特定编程语言的库，让应用程序代码以编程方式调用 AWS API。CLI 也能调用这些 API，但调用是在终端中进行的，并非在应用程序自身的代码中进行。",
+        "options": [
+          "AWS 管理控制台",
+          "AWS CloudFormation 模板",
+          "AWS SDK for Java",
+          "AWS 命令行界面"
+        ],
+        "skillLabel": "AWS SDK"
+      },
+      "AWS-T1-023": {
+        "stem": "在 AWS 责任共担模型中，安全意识与培训工作如何分配？",
+        "explanation": "安全意识与培训属于共担控制措施，双方分别在各自的范围内实施。因此 AWS 培训自己的员工，客户培训自己的员工。AWS 不会接管客户员工的培训工作。",
+        "options": [
+          "AWS 免费为客户的每位员工提供安全培训",
+          "AWS 和客户分别培训各自的员工",
+          "客户必须培训 AWS 数据中心员工",
+          "只有 AWS 合作伙伴可以提供安全培训"
+        ],
+        "skillLabel": "共担控制措施"
+      },
+      "AWS-T1-024": {
+        "stem": "一家公司希望在几天内为亚洲和欧洲的客户提供低延迟服务，且不新建任何数据中心。这体现了哪项云计算优势？",
+        "explanation": "AWS 区域遍布世界各地，公司只需点击几次就能在靠近客户的地方部署资源。无需预估容量关注的是基础设施规模，与地理覆盖范围无关。",
+        "options": [
+          "无需预估容量",
+          "几分钟内完成全球部署",
+          "将固定支出转化为可变支出",
+          "受益于巨大的规模经济效应"
+        ],
+        "skillLabel": "全球覆盖"
+      },
+      "AWS-T1-025": {
+        "stem": "一家公司正在为新应用程序选择 AWS 区域。应考虑哪些因素？（选三项。）",
+        "explanation": "选择区域时要考虑合规性和数据驻留要求、与用户的距离（以降低延迟）、服务可用情况和价格。边缘站点可以降低延迟，其数量因而容易被误选，但边缘网络覆盖全球，选择哪个区域都一样。IAM 和支持计划则适用于整个账户。",
+        "options": [
+          "数据驻留要求",
+          "账户中的 IAM 用户数量",
+          "与最终用户的距离",
+          "AWS Support 计划级别",
+          "区域内提供的服务",
+          "全球边缘站点的数量"
+        ],
+        "skillLabel": "选择区域"
+      },
+      "AWS-T1-026": {
+        "stem": "一家公司在 Amazon ECS 上运行容器，正在 EC2 实例和 AWS Fargate 之间做选择。选择 Fargate 会使公司的职责发生什么变化？",
+        "explanation": "Fargate 为容器提供无服务器计算能力，因此 AWS 负责底层主机的预置、补丁安装和扩缩容。客户仍需负责自己的容器镜像、应用程序代码和 IAM 配置。",
+        "options": [
+          "公司现在必须为主机内核安装补丁",
+          "AWS 开始负责容器镜像中的代码",
+          "公司不再需要 IAM 权限",
+          "AWS 管理底层服务器并为其安装补丁"
+        ],
+        "skillLabel": "责任共担"
+      },
+      "AWS-T1-027": {
+        "stem": "某团队正在依据 AWS Well-Architected Framework 的可靠性支柱审查工作负载。哪些设计原则属于这一支柱？（选三项。）",
+        "explanation": "自动从故障中恢复、测试恢复流程以及通过横向扩展提高整体可用性都属于可靠性设计原则。使用无服务器架构听起来有助于增强韧性，但它属于性能效率支柱。强大的身份基础属于安全性支柱，确定支出归属属于成本优化支柱。",
+        "options": [
+          "发生故障时自动恢复",
+          "建立强大的身份基础",
+          "测试恢复流程",
+          "采用无服务器架构",
+          "通过横向扩展提高可用性",
+          "分析支出并确定其归属"
+        ],
+        "skillLabel": "可靠性支柱"
+      },
+      "AWS-T1-028": {
+        "stem": "一家公司的 Web 应用程序必须在单个数据中心发生故障时仍可使用。哪种架构能以最低的复杂度实现这种高可用性？",
+        "explanation": "每个可用区包含一个或多个相互独立的数据中心，具备独立的供电和网络。因此，将负载均衡器后方的实例分布到多个可用区，可以在一个数据中心发生故障时维持服务。单个可用区内更大的实例仍是单点故障隐患。",
+        "options": [
+          "负载均衡器后方分布在多个可用区的 EC2 实例",
+          "单个可用区内规格更大的 EC2 实例",
+          "本地区域中的一个 EC2 实例",
+          "在多个边缘站点缓存内容"
+        ],
+        "skillLabel": "可用区"
+      },
+      "AWS-T1-029": {
+        "stem": "一家公司希望使用 Spot 实例降低 Amazon EC2 成本。哪些工作负载适合这样做？（选两项。）",
+        "explanation": "Spot 实例可能在提前两分钟通知后被收回，因此适合灵活且能容忍中断的任务，如批量渲染和无状态构建节点。无法设置检查点的长时间作业看似适合低成本批处理，但一次中断就会丢失所有进度。数据库和结账服务则需要稳定的容量。",
+        "options": [
+          "图像渲染批处理作业",
+          "生产环境的主数据库",
+          "无状态持续集成 (CI) 构建节点",
+          "商店结账服务",
+          "无法设置检查点的长时间作业"
+        ],
+        "skillLabel": "Spot 实例"
+      },
+      "AWS-T1-030": {
+        "stem": "公司的安全主管询问，谁负责保护托管公司 Amazon EC2 实例的数据中心建筑物？",
+        "explanation": "根据责任共担模型，AWS 设施的物理和环境安全完全由 AWS 负责。无论使用哪项服务，客户都不管理数据中心的出入权限。",
+        "options": [
+          "客户",
+          "AWS",
+          "客户与 AWS 平均分担",
+          "转售该账户的 AWS 合作伙伴"
+        ],
+        "skillLabel": "责任共担"
+      },
+      "AWS-T1-031": {
+        "stem": "系统通过增加资源（如更多实例或存储空间）来应对不断增长的工作负载，这种能力称为什么？",
+        "explanation": "可扩展性是通过增加实例数量或使用更大规格的实例来满足负载增长需求的能力。持久性是指保护已存储的数据免遭丢失，与处理更多工作负载无关。",
+        "options": [
+          "可扩展性",
+          "持久性",
+          "容错能力",
+          "数据驻留"
+        ],
+        "skillLabel": "可扩展性"
+      },
+      "AWS-T1-032": {
+        "stem": "法律要求一家医疗机构将患者记录保存在本国境内。该机构设计 AWS 部署方案时，应首先考虑什么？",
+        "explanation": "除非客户主动移动数据，否则存储在某个区域的数据会保留在该区域内，因此可通过选择区域来满足数据驻留要求。边缘站点缓存内容以便分发，并不是企业选择存放主要数据的地方。",
+        "options": [
+          "选择本国境内的边缘站点",
+          "为应用程序启用 AWS Global Accelerator",
+          "将数据分布在多个可用区",
+          "选择本国境内的 AWS 区域"
+        ],
+        "skillLabel": "数据驻留"
+      },
+      "AWS-T1-033": {
+        "stem": "一家公司将应用程序数据存储在 Amazon DynamoDB 中。根据责任共担模型，哪些任务由 AWS 负责？（选两项。）",
+        "explanation": "DynamoDB 是完全托管的服务，因此 AWS 为底层服务器安装补丁并更换故障硬件。时间点恢复是 DynamoDB 的备份功能，因而容易被误选，但客户必须自行决定是否启用该功能，就像客户要自行编写 IAM 策略并对自己的数据进行分类一样。",
+        "options": [
+          "为数据库服务器安装补丁",
+          "为表编写 IAM 策略",
+          "更换发生故障的存储硬件",
+          "对表中的数据进行分类",
+          "启用时间点恢复"
+        ],
+        "skillLabel": "责任共担"
+      },
+      "AWS-T1-034": {
+        "stem": "一家初创公司希望在无需预置或管理服务器的情况下运行代码。哪些 AWS 计算服务属于无服务器服务？（选两项。）",
+        "explanation": "Lambda 运行函数，Fargate 运行容器，两者都不需要客户预置服务器、安装服务器补丁或对服务器进行扩缩容。Lightsail 易于使用，因而容易被误选，但它提供的仍是需要自行选择规格和维护的虚拟服务器。",
+        "options": [
+          "Amazon EC2",
+          "AWS Lambda",
+          "Amazon Lightsail",
+          "AWS Fargate",
+          "EC2 专用主机"
+        ],
+        "skillLabel": "无服务器计算"
+      },
+      "AWS-T1-035": {
+        "stem": "一家公司希望 IT 人员专注于为客户开发功能，无需将服务器上架和管理供电与制冷。这体现了哪项云计算优势？",
+        "explanation": "AWS 承担服务器上架、安装和供电等繁重工作，让员工能专注于客户。速度和敏捷性与此相关，但指的是预置资源的速度，并非免去设施运维工作。",
+        "options": [
+          "不再为运行和维护数据中心花钱",
+          "几分钟内完成全球部署",
+          "提升速度和敏捷性",
+          "无需预估容量"
+        ],
+        "skillLabel": "云计算的优势"
+      },
+      "AWS-T1-036": {
+        "stem": "一家公司在挂载到 EC2 实例的 Amazon EBS 卷上存储敏感数据。谁负责启用这些数据的静态加密？",
+        "explanation": "保护客户数据是客户的责任，包括选择使用 KMS 密钥加密 EBS 卷。AWS 提供加密功能，但客户必须自行启用和管理。",
+        "options": [
+          "AWS，自动为每个工作负载启用",
+          "AWS Support，在客户拥有支持计划后启用",
+          "客户",
+          "AWS 合规团队，通过 AWS Artifact 启用"
+        ],
+        "skillLabel": "数据加密"
+      },
+      "AWS-T1-037": {
+        "stem": "一家公司必须将现有的、绑定服务器且按物理核心和插槽计费的软件许可证带到 AWS。哪种 EC2 选项能让公司查看这些硬件信息？",
+        "explanation": "专用主机提供整台物理服务器，并允许查看插槽和核心信息，这是自带许可证条款经常提出的要求。专用实例同样运行在单租户硬件上，但客户无法控制底层主机或查看其信息。",
+        "options": [
+          "专用实例",
+          "专用主机",
+          "Spot 实例",
+          "可转换预留实例"
+        ],
+        "skillLabel": "专用主机"
+      },
+      "AWS-T1-038": {
+        "stem": "一家网络游戏公司运行基于 UDP 的应用程序，希望使用固定的静态 IP 地址，经 AWS 全球网络将玩家流量路由到运行状况最佳的区域端点。哪项服务最合适？",
+        "explanation": "Global Accelerator 提供两个静态任播 IP 地址，利用 AWS 骨干网将 TCP 或 UDP 流量发送到最佳的正常运行端点。CloudFront 主要用于缓存 HTTP 内容，不适用于需要静态 IP 的非 HTTP 游戏流量。",
+        "options": [
+          "Amazon CloudFront",
+          "单个区域内的网络负载均衡器",
+          "AWS Transit Gateway",
+          "AWS Global Accelerator"
+        ],
+        "skillLabel": "Global Accelerator"
+      },
+      "AWS-T1-039": {
+        "stem": "一家公司正在迁移到 AWS，想了解物理基础设施会自动获得哪些安全保障。哪项陈述正确？",
+        "explanation": "按照责任共担模型，AWS 负责云本身的安全，包括设施、硬件和网络基础设施。为 EC2 上的客户机操作系统安装补丁仍是客户的工作。",
+        "options": [
+          "AWS 为所有 EC2 实例的客户机操作系统安装补丁",
+          "AWS 为客户配置安全组规则",
+          "AWS 为客户的 IAM 用户管理权限",
+          "AWS 保护数据中心、硬件和全球网络"
+        ],
+        "skillLabel": "责任共担"
+      },
+      "AWS-T1-040": {
+        "stem": "无论是基础设施服务、容器服务还是托管服务，以下哪项都是 AWS 对每项服务承担的责任？",
+        "explanation": "AWS 始终保护支撑 AWS 服务的全球基础设施，包括硬件、软件、网络和设施。安全组、IAM 凭证及数据加密方式的选择仍由客户负责。",
+        "options": [
+          "为客户实例配置安全组规则",
+          "管理客户的 IAM 用户凭证",
+          "保护运行服务的基础设施",
+          "加密客户应用程序数据"
+        ],
+        "skillLabel": "责任共担"
+      },
+      "AWS-T1-041": {
+        "stem": "一家电信合作伙伴希望在运营商网络内部运行计算资源，为 5G 移动设备部署超低延迟应用程序。哪项 AWS 产品专为此用途设计？",
+        "explanation": "Wavelength 区域将 AWS 计算和存储资源嵌入电信提供商的 5G 网络，流量无需离开运营商网络。本地区域将 AWS 基础设施部署在大城市附近，但并非在运营商的 5G 网络内部。",
+        "options": [
+          "AWS 本地区域",
+          "AWS Wavelength",
+          "AWS Outposts",
+          "Amazon CloudFront"
+        ],
+        "skillLabel": "AWS Wavelength"
+      },
+      "AWS-T1-042": {
+        "stem": "一家公司只在每月最后三天运行报表工作负载。哪项云计算优势最直接地降低了成本？",
+        "explanation": "采用按使用量付费的定价模式，公司只需在报表资源运行期间付费，当月其余时间可关闭这些资源。多可用区部署能提高可用性，但会增加而非减少成本。",
+        "options": [
+          "按资源实际用量付费",
+          "通过数百个 CloudFront 边缘站点覆盖全球",
+          "Amazon S3 提供 11 个 9 的持久性",
+          "通过多可用区部署实现高可用性"
+        ],
+        "skillLabel": "按使用量付费"
+      },
+      "AWS-T1-043": {
+        "stem": "一家公司将 Amazon EC2 上自行管理的 MySQL 换成 Amazon RDS for MySQL。哪项职责会从公司转移给 AWS？",
+        "explanation": "迁移到 RDS 后，AWS 接手数据库引擎和操作系统的补丁安装工作。用户访问、应用程序级加密和安全组规则仍由客户负责。",
+        "options": [
+          "控制哪些用户可以查询数据",
+          "安装数据库引擎和操作系统补丁",
+          "在应用程序中加密敏感列",
+          "限制对数据库端口的网络访问"
+        ],
+        "skillLabel": "责任共担"
+      },
+      "AWS-T1-044": {
+        "stem": "一家制造商必须在自己的工厂数据中心内运行 AWS 服务，以低延迟访问本地系统，同时使用相同的 AWS API 和工具。应选择哪项服务？",
+        "explanation": "Outposts 将 AWS 管理的机架或服务器部署在客户自己的设施内，使用相同的 API 运行 AWS 服务。本地区域是由 AWS 在人口密集地区附近运营的站点，并非安装在客户场所的硬件。",
+        "options": [
+          "AWS 本地区域",
+          "AWS Wavelength",
+          "AWS Outposts",
+          "AWS Storage Gateway"
+        ],
+        "skillLabel": "AWS Outposts"
+      },
+      "AWS-T1-045": {
+        "stem": "一家零售商要举办为期两周的促销活动，需要确保在某个可用区有足够的 EC2 容量，同时不想作长期承诺。应使用哪种选项？",
+        "explanation": "按需容量预留可在指定可用区预留任意时长的容量，且可随时取消。Savings Plans 能降低价格，但不预留容量，还要求作出 1 年或 3 年的承诺。",
+        "options": [
+          "Compute Savings Plans",
+          "Spot 实例",
+          "按需容量预留",
+          "专用实例"
+        ],
+        "skillLabel": "容量预留"
+      },
+      "AWS-T1-046": {
+        "stem": "一家电影工作室位于远离最近 AWS 区域的大城市，需要将渲染工作站的延迟控制在个位数毫秒，且不在现场安装硬件。应选择哪种方案？",
+        "explanation": "本地区域将 AWS 区域延伸到大都市附近，利用 AWS 运营的计算和存储资源实现极低延迟。Outposts 也能实现低延迟，但需要在工作室自己的设施内安装 AWS 硬件。",
+        "options": [
+          "AWS 本地区域",
+          "AWS Outposts",
+          "Amazon CloudFront 边缘站点",
+          "AWS Wavelength"
+        ],
+        "skillLabel": "AWS 本地区域"
+      },
+      "AWS-T1-047": {
+        "stem": "一家公司在 Amazon EC2 上托管应用程序。谁负责配置安全组规则，以控制传入实例的流量？",
+        "explanation": "网络和防火墙配置（包括安全组规则）属于云中的安全，由客户负责。AWS 提供这项功能，但不决定工作负载应允许哪些流量通过。",
+        "options": [
+          "该公司",
+          "AWS",
+          "AWS Support，应请求配置",
+          "AWS Managed Services，为所有账户配置"
+        ],
+        "skillLabel": "安全组"
+      },
+      "AWS-T1-048": {
+        "stem": "哪些陈述正确描述了 AWS 可用区？（选两项。）",
+        "explanation": "每个可用区由一个或多个具备冗余供电和网络的独立数据中心组成。同一区域内的可用区通过低延迟、高带宽链路相连。缓存 CloudFront 内容也能提高性能，因而容易被误选，但这是边缘站点的工作。同一区域的可用区位于同一地理范围内，并非分处不同国家。",
+        "options": [
+          "由一个或多个独立的数据中心组成",
+          "各自位于不同的国家",
+          "通过低延迟网络互连",
+          "用于缓存 CloudFront 内容的站点",
+          "同一区域内共用一个电源"
+        ],
+        "skillLabel": "可用区"
+      },
+      "AWS-T1-049": {
+        "stem": "一家公司每晚运行图像处理作业，作业可以随时停止和重新启动，不会产生不良影响。哪种 EC2 购买选项最经济？",
+        "explanation": "Spot 实例利用闲置的 EC2 容量，最高可节省 90% 的费用，适合能容忍中断的工作负载。按需实例也可用，但对此类作业而言，成本要高得多。",
+        "options": [
+          "按需实例",
+          "Spot 实例",
+          "标准预留实例",
+          "专用主机"
+        ],
+        "skillLabel": "Spot 实例"
+      },
+      "AWS-T1-050": {
+        "stem": "一家公司必须确保从用户浏览器发送到其 AWS 应用程序的数据经过加密。谁负责配置这种传输中加密？",
+        "explanation": "客户负责保护其应用程序的网络流量，通常使用配备 TLS 证书的 HTTPS。AWS Shield 防御 DDoS 攻击，不负责加密流量。",
+        "options": [
+          "AWS，自动加密所有流量",
+          "AWS Shield，加密 Web 请求",
+          "客户，例如通过强制使用 TLS",
+          "各区域的边缘站点运营商"
+        ],
+        "skillLabel": "传输中加密"
+      },
+      "AWS-T1-051": {
+        "stem": "一家公司想要运行和监控系统，频繁进行小规模、可逆的变更，并从运维故障中吸取经验。这体现了 Well-Architected 的哪项支柱？",
+        "explanation": "卓越运营涵盖运行和监控系统、以代码形式执行运维操作，以及频繁进行小规模、可逆的变更。可靠性关注从故障中恢复和满足需求，并不侧重改进运维流程。",
+        "options": [
+          "性能效率",
+          "卓越运营",
+          "可靠性",
+          "成本优化"
+        ],
+        "skillLabel": "卓越运营"
+      },
+      "AWS-T1-052": {
+        "stem": "哪些工作负载最适合使用 Amazon EC2 计算优化型实例？（选两项。）",
+        "explanation": "计算优化型实例的 CPU 与内存之比较高，适合高性能 Web 服务器、专用游戏服务器、批处理和媒体转码等受计算能力限制的任务。GPU 模型训练听起来计算量很大，但使用的是加速计算型实例。内存数据库适合内存优化型实例，使用本地磁盘的数据仓库适合存储优化型实例。",
+        "options": [
+          "高性能 Web 服务器",
+          "内存数据库",
+          "专用游戏服务器",
+          "使用 GPU 训练机器学习模型",
+          "使用本地磁盘的数据仓库"
+        ],
+        "skillLabel": "EC2 实例类型"
+      },
+      "AWS-T1-053": {
+        "stem": "一家公司正在估算 Amazon EC2 按需实例的每小时价格。哪些因素会影响该价格？（选两项。）",
+        "explanation": "EC2 按需实例的价格取决于实例类型和规格、区域以及操作系统。支持计划也是 AWS 收费项目，因而容易被误选，但它单独计费，不影响实例的每小时费率。",
+        "options": [
+          "实例类型和规格",
+          "IAM 用户数量",
+          "AWS 区域",
+          "AWS Support 计划",
+          "安全组数量"
+        ],
+        "skillLabel": "EC2 定价因素"
+      },
+      "AWS-T1-054": {
+        "stem": "一家初创公司希望尽量减少需要自行保护、安装补丁和管理的基础设施。哪种计算选项能将最多的责任转给 AWS？",
+        "explanation": "使用 Lambda 时，AWS 管理服务器、操作系统、运行时和扩缩容，客户主要负责自己的代码和权限。使用 EC2 实例、专用主机和 Outposts 时，客户都要负责客户机操作系统。",
+        "options": [
+          "AWS Lambda",
+          "Amazon EC2 实例",
+          "Amazon EC2 专用主机",
+          "AWS Outposts 机架"
+        ],
+        "skillLabel": "责任共担"
+      },
+      "AWS-T1-055": {
+        "stem": "某分析应用程序完全在 RAM 中处理超大型数据集，需要较高的内存与 vCPU 之比。应选择哪个 EC2 实例系列？",
+        "explanation": "内存优化型实例专为在内存中处理大型数据集的工作负载设计，例如内存数据库和数据分析。与内存配置相比，计算优化型实例更侧重 CPU 性能。",
+        "options": [
+          "内存优化型",
+          "计算优化型",
+          "存储优化型",
+          "加速计算型"
+        ],
+        "skillLabel": "EC2 实例类型"
+      },
+      "AWS-T1-056": {
+        "stem": "建立强大的身份基础和实现可追溯性，属于 Well-Architected 哪项支柱的设计原则？",
+        "explanation": "建立强大的身份基础、实现可追溯性和在所有层面实施安全措施，都属于安全性支柱的设计原则。卓越运营包含可观测性，但用于防护的身份和可追溯性措施属于安全性支柱。",
+        "options": [
+          "可靠性",
+          "卓越运营",
+          "安全性",
+          "可持续性"
+        ],
+        "skillLabel": "安全性支柱"
+      },
+      "AWS-T1-057": {
+        "stem": "一家公司的外部审计人员要求提供 AWS SOC 2 报告副本。公司应使用哪项 AWS 服务下载报告？",
+        "explanation": "AWS Artifact 是自助门户，可提供 SOC、PCI 和 ISO 等 AWS 合规报告，以及 BAA 等协议。Audit Manager 收集的是有关客户自身使用情况的证据，不提供 AWS 的报告。",
+        "options": [
+          "AWS Audit Manager",
+          "AWS Config",
+          "AWS Artifact",
+          "AWS Security Hub"
+        ],
+        "skillLabel": "AWS Artifact"
+      },
+      "AWS-T1-058": {
+        "stem": "发生突发新闻时，某新闻网站的流量会出现难以预测的激增。哪项服务能在流量激增时自动添加 EC2 实例，在需求下降时移除实例？",
+        "explanation": "EC2 Auto Scaling 根据需求启动和终止实例，从而实现弹性。CloudWatch 提供可触发扩缩容的指标和警报，但它本身不会启动实例。",
+        "options": [
+          "Elastic Load Balancing",
+          "Amazon CloudWatch",
+          "Amazon EC2 Auto Scaling",
+          "AWS Compute Optimizer 建议"
+        ],
+        "skillLabel": "EC2 Auto Scaling"
+      },
+      "AWS-T1-059": {
+        "stem": "一家公司希望工作负载能从基础设施故障中自动恢复，并始终如一地执行预期功能。哪项支柱涵盖这些要求？",
+        "explanation": "可靠性支柱涵盖从故障中自动恢复、测试恢复流程和横向扩展。性能效率关注的是高效利用资源，而非故障恢复。",
+        "options": [
+          "可靠性",
+          "性能效率",
+          "安全性",
+          "可持续性"
+        ],
+        "skillLabel": "可靠性支柱"
+      },
+      "AWS-T1-060": {
+        "stem": "一家公司希望根据自己使用 AWS 的情况，持续自动收集证据，为 PCI DSS 审计做准备。应使用哪项服务？",
+        "explanation": "Audit Manager 将客户的 AWS 使用情况映射到 PCI DSS 等框架，并自动收集可供审计使用的证据。Artifact 只提供 AWS 自身的合规报告和协议。",
+        "options": [
+          "AWS Audit Manager",
+          "AWS Artifact",
+          "Amazon Inspector",
+          "AWS Trusted Advisor"
+        ],
+        "skillLabel": "AWS Audit Manager"
+      },
+      "AWS-T1-061": {
+        "stem": "一家公司运行多个微服务，需要根据 URL 路径（如 /api 或 /images）将 HTTPS 请求路由到不同目标。应使用哪种负载均衡器？",
+        "explanation": "应用程序负载均衡器在第 7 层工作，支持按路径和主机对 HTTP 和 HTTPS 请求进行路由。网络负载均衡器在第 4 层工作，不能检查 URL 路径。",
+        "options": [
+          "网络负载均衡器",
+          "网关负载均衡器",
+          "Amazon Route 53 加权路由",
+          "应用程序负载均衡器"
+        ],
+        "skillLabel": "负载均衡器"
+      },
+      "AWS-T1-062": {
+        "stem": "一家公司正在估算新 Web 应用程序的网络费用。哪类数据传输通常免费？",
+        "explanation": "从互联网传入的数据通常不收费。传出到互联网的数据、跨区域传输的数据以及大多数跨可用区传输的数据都按 GB 计费。",
+        "options": [
+          "从互联网传入 AWS 的数据",
+          "从 AWS 传出到互联网的数据",
+          "在两个 AWS 区域之间传输的数据",
+          "在可用区之间传输的数据"
+        ],
+        "skillLabel": "数据传输费用"
+      },
+      "AWS-T1-063": {
+        "stem": "一家公司希望选择最合适的资源类型，采用无服务器架构，并在需求变化时更频繁地开展试验。这符合哪项支柱？",
+        "explanation": "性能效率关注如何高效利用计算资源，包括采用无服务器架构、普及先进技术和更频繁地开展试验。成本优化也涉及资源选择，但目标是将价格降至最低，而非满足性能要求。",
+        "options": [
+          "成本优化",
+          "可靠性",
+          "性能效率",
+          "卓越运营"
+        ],
+        "skillLabel": "性能效率"
+      },
+      "AWS-T1-064": {
+        "stem": "安全团队必须查明上周是哪位 IAM 用户删除了一个 Amazon S3 存储桶。哪项 AWS 服务会记录这条信息？",
+        "explanation": "CloudTrail 记录 API 调用，包括调用者、发起位置和时间，因此可以查明是谁删除了存储桶。CloudWatch 跟踪性能指标和日志，并不负责审计 API 活动。",
+        "options": [
+          "Amazon CloudWatch",
+          "AWS Config",
+          "Amazon GuardDuty",
+          "AWS CloudTrail"
+        ],
+        "skillLabel": "AWS CloudTrail"
+      },
+      "AWS-T1-065": {
+        "stem": "一个照片分享应用需要在每次用户向 Amazon S3 上传图片时生成缩略图，团队不想管理任何服务器。应使用哪项服务运行生成缩略图的代码？",
+        "explanation": "Lambda 响应 S3 上传等事件运行代码，自动扩缩容，计算时长费用仅按代码执行时间收取。EC2 也能运行这些代码，但团队必须预置和管理服务器。",
+        "options": [
+          "Amazon EC2",
+          "AWS Batch",
+          "AWS Lambda",
+          "AWS Elastic Beanstalk"
+        ],
+        "skillLabel": "AWS Lambda"
+      },
+      "AWS-T2-001": {
+        "stem": "一家公司希望在 Amazon ECS 上运行 Docker 容器，无需预置底层 EC2 实例、安装实例补丁或对实例进行扩缩容。应选择哪种方案？",
+        "explanation": "Fargate 是用于容器的无服务器计算引擎，无需用户管理服务器或实例集群。使用 ECS 的 EC2 启动类型时，客户仍需负责集群中的 EC2 实例。",
+        "options": [
+          "AWS Fargate",
+          "采用 EC2 启动类型的 Amazon ECS",
+          "Amazon EC2 Auto Scaling",
+          "Amazon Lightsail"
+        ],
+        "skillLabel": "AWS Fargate"
+      },
+      "AWS-T2-002": {
+        "stem": "一家公司需要跟踪资源配置随时间发生的变化，并标记允许不受限制的 SSH 访问的安全组。应使用哪项服务？",
+        "explanation": "AWS Config 记录资源配置历史，并依据限制 SSH 访问等规则进行评估，报告合规情况。CloudTrail 记录 API 调用，但不会依据规则评估资源配置。",
+        "options": [
+          "AWS Config",
+          "AWS CloudTrail",
+          "Amazon Inspector",
+          "AWS Shield"
+        ],
+        "skillLabel": "AWS Config"
+      },
+      "AWS-T2-003": {
+        "stem": "一家公司希望不再为闲置资源付费，采用按用量付费的模式，并将支出归属到各个团队。这体现了 Well-Architected 的哪项支柱？",
+        "explanation": "成本优化原则包括采用按用量付费的模式、衡量整体效率，以及分析支出并确定其归属。可持续性也会减少浪费，但它关注的是环境影响，而非支出。",
+        "options": [
+          "性能效率",
+          "可持续性",
+          "卓越运营",
+          "成本优化"
+        ],
+        "skillLabel": "成本优化支柱"
+      },
+      "AWS-T2-004": {
+        "stem": "一家律师事务所必须将扫描的案件文件保存十年。这些文件几乎从不读取，在 12 小时内取回即可。哪种 S3 存储类成本最低？",
+        "explanation": "S3 Glacier Deep Archive 的存储价格最低，标准检索可在 12 小时内完成。Glacier Instant Retrieval 能在几毫秒内返回数据，但每 GB 存储价格高于本场景所需。",
+        "options": [
+          "S3 Glacier Instant Retrieval",
+          "S3 Standard-Infrequent Access",
+          "S3 Glacier Deep Archive",
+          "S3 Intelligent-Tiering"
+        ],
+        "skillLabel": "S3 存储类"
+      },
+      "AWS-T2-005": {
+        "stem": "一家机构已在本地的 Kubernetes 上运行容器化应用程序，希望由 AWS 在云中管理 Kubernetes 控制平面。应采用哪项服务？",
+        "explanation": "EKS 是托管式 Kubernetes 服务，可代为运行控制平面，并兼容标准 Kubernetes 工具。ECS 是 AWS 原生的容器编排服务，不运行 Kubernetes。",
+        "options": [
+          "Amazon Elastic Container Service (Amazon ECS)",
+          "Amazon Elastic Kubernetes Service (Amazon EKS)",
+          "AWS Elastic Beanstalk",
+          "AWS Batch"
+        ],
+        "skillLabel": "Amazon EKS"
+      },
+      "AWS-T2-006": {
+        "stem": "安全团队必须查明昨天是哪位用户修改了某个安全组，以及该组当前的设置是否违反公司规则。哪些服务能提供这些信息？（选两项。）",
+        "explanation": "CloudTrail 记录 API 调用，包括谁在何时进行了更改。AWS Config 记录安全组的配置历史，并依据规则进行评估。Inspector 也是安全服务，因而容易被误选，但它扫描工作负载中的软件漏洞，不跟踪配置更改。",
+        "options": [
+          "AWS CloudTrail",
+          "Amazon Inspector",
+          "AWS Config",
+          "AWS Artifact",
+          "Amazon Macie"
+        ],
+        "skillLabel": "审计与合规"
+      },
+      "AWS-T2-007": {
+        "stem": "一家公司希望尽量提高利用率，减少能源消耗，从而尽可能降低工作负载对环境的影响。哪项支柱涵盖这一目标？",
+        "explanation": "2021 年新增的可持续性支柱关注通过提高利用率以及使用效率更高的硬件和软件来减少环境影响。成本优化通常也会减少用量，但它关注的是支出，而非能源消耗和排放。",
+        "options": [
+          "成本优化",
+          "可持续性",
+          "性能效率",
+          "可靠性"
+        ],
+        "skillLabel": "可持续性支柱"
+      },
+      "AWS-T2-008": {
+        "stem": "一家几乎没有云计算经验的小面包店希望在简单的虚拟专用服务器上搭建 WordPress 网站，要求月费低且可预测。哪项服务最合适？",
+        "explanation": "Lightsail 将虚拟服务器、存储和数据传输打包成简单的固定月费套餐，并提供 WordPress 等预配置应用。EC2 更灵活，但需要更多设置，对初学者而言费用也更难预测。",
+        "options": [
+          "Amazon EC2 预留实例",
+          "Amazon Lightsail",
+          "AWS Fargate",
+          "Amazon Elastic Kubernetes Service"
+        ],
+        "skillLabel": "Amazon Lightsail"
+      },
+      "AWS-T2-009": {
+        "stem": "一家公司需要一项托管服务来创建和控制加密密钥，并要求该服务与 Amazon S3 和 Amazon EBS 原生集成。应使用哪项服务？",
+        "explanation": "AWS KMS 创建和管理加密密钥，与 S3、EBS 和大多数其他服务集成，并在 CloudTrail 中记录密钥使用情况。CloudHSM 提供专用硬件，但管理工作更多，通常在有单租户要求时选用。",
+        "options": [
+          "AWS CloudHSM",
+          "AWS KMS",
+          "AWS Secrets Manager",
+          "AWS Certificate Manager"
+        ],
+        "skillLabel": "AWS KMS"
+      },
+      "AWS-T2-010": {
+        "stem": "一家公司希望其架构以任何组件都可能随时失效为前提，即使如此也能让应用程序持续运行。这属于哪项设计原则？",
+        "explanation": "面向故障设计是指构建冗余和自动恢复机制，使任何单个组件失效都不会导致应用程序停止运行。紧耦合组件恰恰相反，一个组件的故障会波及其他组件。",
+        "options": [
+          "面向故障设计",
+          "纵向扩展",
+          "使用紧耦合组件",
+          "为每个实例选择合适的规格"
+        ],
+        "skillLabel": "面向故障设计"
+      },
+      "AWS-T2-011": {
+        "stem": "一家研究实验室需要运行数十万个计算作业，希望 AWS 为作业排队，并为每项作业预置适量的计算资源。应使用哪项服务？",
+        "explanation": "AWS Batch 管理作业队列，并为大量批处理作业动态预置最合适的计算资源。Lambda 适合运行时间较短的事件驱动型函数，每次调用最长运行 15 分钟。",
+        "options": [
+          "AWS Lambda",
+          "Amazon Lightsail",
+          "AWS Batch",
+          "Amazon EC2 Auto Scaling"
+        ],
+        "skillLabel": "AWS Batch"
+      },
+      "AWS-T2-012": {
+        "stem": "法规要求一家公司将加密密钥存放在由其独家控制的专用单租户硬件安全模块中。哪项服务能满足该要求？",
+        "explanation": "CloudHSM 提供经 FIPS 验证的专用单租户硬件安全模块，由客户独家控制。AWS KMS 也使用硬件安全模块，但这些模块是多租户的，由 AWS 管理。",
+        "options": [
+          "使用 AWS 托管式密钥的 AWS KMS",
+          "AWS Secrets Manager",
+          "AWS Certificate Manager",
+          "AWS CloudHSM"
+        ],
+        "skillLabel": "AWS CloudHSM"
+      },
+      "AWS-T2-013": {
+        "stem": "某分析团队存储的数据访问模式多变且难以预测，希望自动优化存储成本并且无需支付检索费。应选择哪种 S3 存储类？",
+        "explanation": "S3 Intelligent-Tiering 收取少量监控费，根据使用情况在不同访问层之间移动对象，不收取检索费。Standard-IA 和 One Zone-IA 按 GB 收取检索费，访问模式难以预测时，这些费用会不断累积。",
+        "options": [
+          "S3 Standard-Infrequent Access",
+          "S3 One Zone-Infrequent Access",
+          "S3 Glacier Flexible Retrieval",
+          "S3 Intelligent-Tiering"
+        ],
+        "skillLabel": "S3 存储类"
+      },
+      "AWS-T2-014": {
+        "stem": "与 Amazon EC2 上的虚拟机相比，AWS Lambda 等无服务器计算服务有什么特点？",
+        "explanation": "使用无服务器计算时，AWS 管理服务器和操作系统，费用根据请求次数和执行时间计算。选择操作系统并安装补丁是客户使用 EC2 虚拟机时的任务，使用 Lambda 时无需承担。",
+        "options": [
+          "无需管理服务器，只为实际使用的计算资源付费",
+          "自行选择和安装客户机操作系统并为其安装补丁",
+          "即使实例闲置，也要按小时付费",
+          "必须为集群的工作节点选择规格并进行管理"
+        ],
+        "skillLabel": "无服务器计算"
+      },
+      "AWS-T2-015": {
+        "stem": "一家公司希望即使下游订单履行服务暂时不可用，订单服务也能继续接收订单。哪种方法可以实现这一目标？",
+        "explanation": "SQS 队列缓存订单，使生产者在消费者停机时仍可工作，消费者恢复后再处理积压的订单。同步 API 调用会形成紧耦合，因此履行服务发生故障时会阻碍接单。",
+        "options": [
+          "在同一个大规格 EC2 实例上运行两个服务",
+          "通过同步 API 调用连接两个服务",
+          "使用 Amazon SQS 队列将两个服务解耦",
+          "将两个服务放在同一个可用区"
+        ],
+        "skillLabel": "松耦合"
+      },
+      "AWS-T2-016": {
+        "stem": "某应用程序将数据库密码硬编码在源文件中。公司希望集中存储这些密码，并自动轮换。应使用哪项服务？",
+        "explanation": "Secrets Manager 安全地存储凭证，让应用程序在运行时检索凭证，并自动轮换凭证。KMS 管理的是加密密钥，不负责管理和轮换应用程序的机密信息。",
+        "options": [
+          "AWS KMS",
+          "AWS Certificate Manager",
+          "Amazon Cognito",
+          "AWS Secrets Manager"
+        ],
+        "skillLabel": "Secrets Manager"
+      },
+      "AWS-T2-017": {
+        "stem": "一家公司正在迁移旧版应用程序，需要操作系统的完整管理权限以及自定义内核级软件。应使用哪项计算服务？",
+        "explanation": "EC2 提供虚拟机，客户可以完全控制操作系统和安装的软件。Lambda、Fargate 和 App Runner 屏蔽了操作系统这一层，因此无法安装自定义内核级软件。",
+        "options": [
+          "AWS Lambda",
+          "AWS Fargate",
+          "AWS App Runner",
+          "Amazon EC2"
+        ],
+        "skillLabel": "Amazon EC2"
+      },
+      "AWS-T2-018": {
+        "stem": "一家公司正在重新设计紧耦合应用程序。哪些做法可以降低其组件之间的耦合度？（选两项。）",
+        "explanation": "Amazon SQS 等队列可以在组件之间缓冲任务，定义明确的 API 则能隐藏各组件的内部细节，使一个组件的变化或故障不至于破坏其他组件。共用数据库架构看似高效，却将每个组件都绑定到同一数据结构上，形成紧耦合。",
+        "options": [
+          "在组件之间加入消息队列",
+          "将所有组件一起部署",
+          "让组件共用同一个数据库架构",
+          "通过定义明确的 API 通信",
+          "让所有调用都以同步阻塞方式执行"
+        ],
+        "skillLabel": "松耦合"
+      },
+      "AWS-T2-019": {
+        "stem": "一家公司需要为应用程序负载均衡器预置公有 SSL/TLS 证书，要求不额外收费且能自动续订。应使用哪项服务？",
+        "explanation": "ACM 为 ELB、CloudFront 等与其集成的服务签发公有 TLS 证书，不额外收费，并自动续订。KMS 管理的是加密密钥，而非证书。",
+        "options": [
+          "AWS Key Management Service (AWS KMS)",
+          "AWS CloudHSM",
+          "AWS Secrets Manager",
+          "AWS Certificate Manager (ACM)"
+        ],
+        "skillLabel": "Certificate Manager"
+      },
+      "AWS-T2-020": {
+        "stem": "一家公司在自行管理的 EC2 实例上运行 MySQL。公司希望保留现有关系数据库架构，同时由 AWS 负责安装补丁、自动备份和多可用区故障转移。应迁移到哪项服务？",
+        "explanation": "Amazon RDS 是托管式关系数据库服务，可自动安装补丁、备份和执行多可用区故障转移。继续使用 EC2 就意味着仍要自行托管数据库，因此公司依然需要自行管理这些任务。",
+        "options": [
+          "Amazon RDS for MySQL",
+          "Amazon DynamoDB",
+          "Amazon Redshift",
+          "在更大规格的 Amazon EC2 实例上运行 MySQL"
+        ],
+        "skillLabel": "Amazon RDS"
+      },
+      "AWS-T2-021": {
+        "stem": "一家转售 AWS 服务的 AWS 合作伙伴希望将客户账户分组，应用自己的费率，并为每组生成形式账单。应使用哪项服务？",
+        "explanation": "AWS Billing Conductor 可将账户分组、定义自定义定价规则并生成形式账单数据，用于展示或分摊费用。Cost Explorer 只能分析实际的 AWS 费用，无法应用自定义费率。",
+        "options": [
+          "AWS Billing Conductor",
+          "AWS Cost Explorer",
+          "AWS Budgets",
+          "AWS Pricing Calculator"
+        ],
+        "skillLabel": "Billing Conductor"
+      },
+      "AWS-T2-022": {
+        "stem": "一家游戏公司需要一个无服务器 NoSQL 键值数据库存储玩家资料，要求无论规模大小，都能将延迟保持在个位数毫秒。应选择哪项服务？",
+        "explanation": "DynamoDB 是完全托管的无服务器键值和文档数据库，在任何规模下都能保持稳定的个位数毫秒延迟。RDS for PostgreSQL 是关系数据库，需要选择数据库实例并确定规格。",
+        "options": [
+          "Amazon RDS for PostgreSQL",
+          "Amazon Neptune",
+          "Amazon DynamoDB",
+          "Amazon Redshift"
+        ],
+        "skillLabel": "Amazon DynamoDB"
+      },
+      "AWS-T2-023": {
+        "stem": "数据驻留法律要求一家公司将客户数据保存在欧盟境内。公司如何控制数据在 AWS 上的存储位置？",
+        "explanation": "客户选择存储内容的区域，除非客户采取相应操作，否则 AWS 不会将内容移出该区域。边缘站点缓存内容以便分发，不能用于控制数据驻留位置。",
+        "options": [
+          "只在欧盟境内的区域部署资源",
+          "为所有账户启用 AWS Shield Advanced",
+          "让 AWS Support 安排数据存放位置",
+          "将数据存储在欧盟境内的边缘站点"
+        ],
+        "skillLabel": "数据驻留"
+      },
+      "AWS-T2-024": {
+        "stem": "一家公司希望在弹性负载均衡器后方增加 EC2 实例数量，以应对不断增长的网站流量。这是哪种扩展方式？",
+        "explanation": "增加实例数量称为横向扩展（横向扩容），还能消除单点故障。纵向扩展是改用更大规格的实例，受实例规格上限限制，且仍存在单点故障。",
+        "options": [
+          "纵向扩展",
+          "调整到合适的规格",
+          "容量预留",
+          "横向扩展"
+        ],
+        "skillLabel": "横向扩展"
+      },
+      "AWS-T2-025": {
+        "stem": "一个社交网络希望存储用户及用户之间的关系，以便向用户推荐好友的好友。哪项数据库服务专为这类需求设计？",
+        "explanation": "Neptune 是托管式图数据库，专为存储和查询社交关系等高度关联的数据而设计。DocumentDB 是兼容 MongoDB 的文档数据库，未针对关系遍历进行优化。",
+        "options": [
+          "Amazon DocumentDB",
+          "Amazon Neptune",
+          "Amazon Redshift",
+          "Amazon ElastiCache"
+        ],
+        "skillLabel": "Amazon Neptune"
+      },
+      "AWS-T2-026": {
+        "stem": "一家公司必须向审计人员展示如何保护已存储的数据。哪些措施可以保护静态数据？（选三项。）",
+        "explanation": "S3 默认加密、使用 KMS 加密的 EBS 卷和加密的 RDS 存储都能在数据的存储位置保护数据。TLS 和 VPN 隧道也会加密，因而容易被误选，但它们保护的是传输中的数据。安全组可以过滤流量，不执行任何加密操作。",
+        "options": [
+          "对 S3 存储桶启用默认加密",
+          "强制使用基于 TLS 的 HTTPS",
+          "使用 KMS 加密 EBS 卷",
+          "通过站点到站点 VPN 连接",
+          "加密 RDS 数据库存储",
+          "在安全组中限制端口"
+        ],
+        "skillLabel": "静态加密"
+      },
+      "AWS-T2-027": {
+        "stem": "一家公司希望通过模板反复创建完全相同的环境，不想在控制台中手动配置资源。哪项 AWS 服务支持这种做法？",
+        "explanation": "CloudFormation 使用基础设施即代码模板预置资源，符合以代码形式执行运维操作的设计原则。AWS Config 记录和评估资源配置，但不构建环境。",
+        "options": [
+          "AWS Config",
+          "AWS CloudFormation",
+          "Amazon CloudWatch",
+          "AWS Trusted Advisor"
+        ],
+        "skillLabel": "基础设施即代码"
+      },
+      "AWS-T2-028": {
+        "stem": "业务分析师需要对数 PB 的历史销售数据执行复杂的 SQL 查询，以便制作报表和开展商业智能分析。公司应使用哪项 AWS 服务？",
+        "explanation": "Redshift 是列式数据仓库，专为对超大型数据集执行分析型 SQL 查询而设计。RDS 面向事务处理 (OLTP) 工作负载，未针对 PB 级分析进行优化。",
+        "options": [
+          "Amazon RDS for MySQL",
+          "Amazon DynamoDB",
+          "Amazon ElastiCache",
+          "Amazon Redshift"
+        ],
+        "skillLabel": "Amazon Redshift"
+      },
+      "AWS-T2-029": {
+        "stem": "某团队希望在预计每月 AWS 支出将超过 5,000 美元时收到电子邮件提醒。哪项服务可满足这一要求？",
+        "explanation": "当实际或预测的成本或用量超过设定阈值时，AWS Budgets 会发送提醒。Cost Explorer 可以显示预测，但不会发送提醒。CloudWatch 账单警报仅监控已产生费用的估算值。",
+        "options": [
+          "AWS Cost Explorer",
+          "AWS Budgets",
+          "AWS Trusted Advisor",
+          "AWS Cost and Usage Report"
+        ],
+        "skillLabel": "AWS Budgets"
+      },
+      "AWS-T2-030": {
+        "stem": "一家公司希望自动发现其 Amazon S3 存储桶中保存的信用卡号和个人信息等敏感数据。应使用哪项服务？",
+        "explanation": "Macie 利用机器学习和模式匹配来查找并报告 S3 中的敏感数据，如个人身份信息 (PII)。GuardDuty 通过分析日志检测威胁，但不对数据内容进行分类。",
+        "options": [
+          "Amazon GuardDuty",
+          "Amazon Macie",
+          "Amazon Inspector",
+          "AWS Shield"
+        ],
+        "skillLabel": "Amazon Macie"
+      },
+      "AWS-T2-031": {
+        "stem": "一家公司希望减少花在数据库补丁安装、备份和硬件预置上的时间。哪种做法最符合 AWS 设计原则？",
+        "explanation": "Amazon RDS 等托管服务负责补丁安装、备份和硬件管理，让团队能专注于应用程序。在 EC2 上运行数据库时，客户仍要维护操作系统和数据库。",
+        "options": [
+          "在 Amazon EC2 实例上安装数据库软件",
+          "将数据库保留在本地服务器上",
+          "使用 Amazon RDS 等托管式数据库服务",
+          "向数据库服务器挂载容量更大的 EBS 卷"
+        ],
+        "skillLabel": "托管服务"
+      },
+      "AWS-T2-032": {
+        "stem": "某应用程序的关系数据库因反复执行相同的读取查询而过载。公司希望将频繁访问的结果保存在内存中，以实现微秒级响应。应添加哪项服务？",
+        "explanation": "ElastiCache 使用 Redis OSS、Valkey 或 Memcached 提供托管式内存缓存，减轻数据库处理重复读取的负担。CloudFront 在边缘站点缓存 Web 内容，并不在应用层缓存数据库查询结果。",
+        "options": [
+          "Amazon ElastiCache",
+          "Amazon Redshift",
+          "Amazon DocumentDB",
+          "Amazon CloudFront"
+        ],
+        "skillLabel": "Amazon ElastiCache"
+      },
+      "AWS-T2-033": {
+        "stem": "一家公司希望通过分析 CloudTrail 事件、VPC 流日志和 DNS 日志实现智能威胁检测，找出加密货币挖矿等活动。哪项服务符合需求？",
+        "explanation": "GuardDuty 持续分析 CloudTrail、VPC 流日志和 DNS 日志，检测恶意或未经授权的行为。Detective 用于在发现问题后协助调查，本身不负责检测威胁。",
+        "options": [
+          "Amazon Macie",
+          "Amazon Detective",
+          "Amazon GuardDuty",
+          "AWS Config 合规包"
+        ],
+        "skillLabel": "Amazon GuardDuty"
+      },
+      "AWS-T2-034": {
+        "stem": "一家公司希望将本地 Oracle 数据库迁移到 Amazon Aurora PostgreSQL，包括转换数据库架构，同时尽量缩短停机时间。应使用哪些 AWS 工具？",
+        "explanation": "Schema Conversion Tool 将 Oracle 架构转换为 PostgreSQL 架构，DMS 则通过持续复制数据尽量缩短停机时间。Application Migration Service 将整台服务器迁移到新主机上，不转换数据库引擎。",
+        "options": [
+          "AWS DataSync 与 AWS Snowball Edge",
+          "AWS DMS 与 AWS Schema Conversion Tool",
+          "AWS Application Migration Service",
+          "AWS Storage Gateway 与 AWS Backup"
+        ],
+        "skillLabel": "数据库迁移"
+      },
+      "AWS-T2-035": {
+        "stem": "一家公司希望能随时替换任何一台 Web 服务器，而不丢失用户会话数据。哪种设计方法能满足该要求？",
+        "explanation": "让服务器保持无状态，将会话数据放在 DynamoDB 或 ElastiCache 等共享存储中，就能终止或替换任意实例。保存在本地磁盘上的数据会在实例被替换时丢失。",
+        "options": [
+          "将会话数据保存在每个实例的本地磁盘上",
+          "将会话状态存放在外部的 Amazon DynamoDB 中",
+          "为每台服务器分配一个弹性 IP 地址",
+          "增大每台 Web 服务器的规格"
+        ],
+        "skillLabel": "无状态设计"
+      },
+      "AWS-T2-036": {
+        "stem": "一家公司希望持续自动扫描 EC2 实例、容器映像和 Lambda 函数中的软件漏洞。应使用哪项服务？",
+        "explanation": "Inspector 扫描 EC2 实例、ECR 容器映像和 Lambda 函数，查找已知软件漏洞 (CVE) 和意外的网络暴露。GuardDuty 根据日志检测正在发生的威胁，而非软件漏洞。",
+        "options": [
+          "Amazon GuardDuty",
+          "Amazon Inspector",
+          "AWS Trusted Advisor",
+          "Amazon Macie"
+        ],
+        "skillLabel": "Amazon Inspector"
+      },
+      "AWS-T2-037": {
+        "stem": "一名财务分析师想按服务查看过去 12 个月的支出图表，并查看未来几个月的费用预测。应使用哪种工具？",
+        "explanation": "AWS Cost Explorer 可交互式查看历史成本，按服务、账户或标签筛选，并提供成本预测。成本和使用情况报告提供最详细的数据，但交付的是原始文件，没有现成的图表。",
+        "options": [
+          "AWS Pricing Calculator",
+          "AWS Cost and Usage Report",
+          "AWS Billing Conductor",
+          "AWS Cost Explorer"
+        ],
+        "skillLabel": "Cost Explorer"
+      },
+      "AWS-T2-038": {
+        "stem": "在 Amazon VPC 中，决定一个子网是公有子网的条件是什么？",
+        "explanation": "如果子网关联的路由表将发往互联网的流量 (0.0.0.0/0) 路由到互联网网关，该子网就是公有子网。默认路由指向 NAT 网关的子网是私有子网。即使安全组或 ACL 的规则很宽松，也不会因此形成通往互联网的路径。",
+        "options": [
+          "路由表中有指向互联网网关的路由",
+          "网络 ACL 允许所有入站 HTTP 流量",
+          "实例使用的安全组开放了所有端口",
+          "出站流量通过 NAT 网关发送"
+        ],
+        "skillLabel": "VPC 子网"
+      },
+      "AWS-T2-039": {
+        "stem": "一家公司要在边缘、VPC、子网、实例和代码中设置控制措施，保护应用程序。这体现了哪项安全设计原则？",
+        "explanation": "在各层实施安全防护，是指通过边缘、网络、计算和应用程序的控制措施实现纵深防御。启用可追溯性也是一项安全原则，但其重点是记录和监控操作，而非分层防御。",
+        "options": [
+          "启用可追溯性",
+          "自动实施安全最佳实践",
+          "让人员远离数据",
+          "在各层实施安全防护"
+        ],
+        "skillLabel": "安全性支柱"
+      },
+      "AWS-T2-040": {
+        "stem": "安全团队想集中汇总 GuardDuty、Inspector 和 Macie 的调查发现，并按照安全最佳实践标准检查各个账户。哪项服务符合要求？",
+        "explanation": "Security Hub 汇总 AWS 安全服务的调查发现并确定优先级，还能对照 CIS 基准等标准执行自动检查。Detective 用于调查根本原因，不负责汇总安全态势信息。",
+        "options": [
+          "Amazon Detective",
+          "AWS Firewall Manager",
+          "Amazon CloudWatch",
+          "AWS Security Hub"
+        ],
+        "skillLabel": "AWS Security Hub"
+      },
+      "AWS-T2-041": {
+        "stem": "私有子网中的应用程序服务器必须从互联网下载操作系统补丁，但不得接受从互联网发起的连接。应添加什么？",
+        "explanation": "NAT 网关允许私有子网中的实例主动建立通往互联网的出站连接，同时阻止外部发起的连接。将私有子网直接路由到互联网网关会使其变为公有子网，导致服务器暴露在外。",
+        "options": [
+          "从私有子网指向互联网网关的路由",
+          "公有子网中的 NAT 网关",
+          "VPC 对等连接",
+          "AWS Direct Connect 连接"
+        ],
+        "skillLabel": "NAT 网关"
+      },
+      "AWS-T2-042": {
+        "stem": "一家公司在迁移到云端时，要解决技能差距、新岗位设置和组织变革管理问题。AWS CAF 的哪个视角涵盖这些内容？",
+        "explanation": "人员视角通过文化、员工队伍转型和变革管理将技术与业务联系起来。治理视角关注项目群和风险管理，而非技能和岗位。",
+        "options": [
+          "人员",
+          "业务",
+          "平台",
+          "治理"
+        ],
+        "skillLabel": "AWS CAF 视角"
+      },
+      "AWS-T2-043": {
+        "stem": "GuardDuty 报告一项可疑发现后，分析师需要通过图表查看相关活动随时间的变化，调查其根本原因。应使用哪项服务？",
+        "explanation": "Detective 根据日志构建关联图，使分析师能够调查相关发现的根本原因和影响范围。Security Hub 可以汇总调查发现，但不提供这种用于调查的关联图。",
+        "options": [
+          "Amazon Inspector",
+          "Amazon Detective",
+          "AWS Security Hub",
+          "AWS Audit Manager"
+        ],
+        "skillLabel": "Amazon Detective"
+      },
+      "AWS-T2-044": {
+        "stem": "关于 Amazon VPC 中的安全组和网络 ACL，哪项比较正确？",
+        "explanation": "安全组在实例（网络接口）级别生效，有状态，因此自动允许返回流量，并且只支持允许规则。网络 ACL 在子网级别生效，无状态，同时支持允许和拒绝规则。",
+        "options": [
+          "安全组无状态，网络 ACL 有状态",
+          "两者都在子网级别生效，且支持拒绝规则",
+          "安全组有状态，网络 ACL 无状态",
+          "网络 ACL 关联到实例，安全组关联到子网"
+        ],
+        "skillLabel": "安全组和网络 ACL"
+      },
+      "AWS-T2-045": {
+        "stem": "哪种 AWS 账单资源能将最细粒度的逐项成本和使用情况数据发送到 Amazon S3 存储桶，供 Amazon Athena 查询？",
+        "explanation": "AWS 成本和使用情况报告现通过 AWS Data Exports 以 CUR 2.0 的形式提供。它将最全面的逐项账单数据写入 S3，供 Athena、Redshift 或 QuickSight 分析。CloudTrail 记录的是 API 活动，不是成本。",
+        "options": [
+          "AWS Cost and Usage Report",
+          "AWS Cost Explorer",
+          "AWS Budgets",
+          "AWS CloudTrail"
+        ],
+        "skillLabel": "成本和使用情况报告"
+      },
+      "AWS-T2-046": {
+        "stem": "一家公司在多个账户中运行 40 个 VPC，还连接着两个本地数据中心。公司希望使用中心枢纽，免去管理全网状对等连接的工作。哪项服务符合要求？",
+        "explanation": "Transit Gateway 充当区域性枢纽，通过一个网关连接多个 VPC 和本地网络。VPC 对等连接是一对一的，不具备传递性，因此 40 个 VPC 需要数百条独立的对等连接。",
+        "options": [
+          "VPC 对等连接",
+          "AWS Global Accelerator",
+          "NAT 网关",
+          "AWS Transit Gateway"
+        ],
+        "skillLabel": "AWS Transit Gateway"
+      },
+      "AWS-T2-047": {
+        "stem": "一家公司计划对自己的 EC2 实例进行渗透测试。AWS 的渗透测试政策对此有何规定？",
+        "explanation": "AWS 允许客户对许可清单中的服务（包括 EC2）进行渗透测试，无需事先获得批准。DoS 洪泛等被禁止的活动仍不允许。",
+        "options": [
+          "对获准测试的服务无需事先申请批准",
+          "先获得 AWS Support 的书面批准",
+          "订阅 AWS Shield Advanced",
+          "通过 AWS Artifact 提交申请"
+        ],
+        "skillLabel": "渗透测试"
+      },
+      "AWS-T2-048": {
+        "stem": "一家公司使用 AWS 云采用框架 (AWS CAF) 规划云迁移。以下哪些属于 AWS CAF 的视角？（选择两项。）",
+        "explanation": "AWS CAF 的六个视角是业务、人员、治理、平台、安全和运营。可靠性、可持续性和成本优化看起来也像是规划领域，容易混淆，但它们属于另一个框架，即 AWS Well-Architected 框架的支柱。",
+        "options": [
+          "可靠性",
+          "平台",
+          "可持续性",
+          "治理",
+          "成本优化"
+        ],
+        "skillLabel": "AWS CAF 视角"
+      },
+      "AWS-T2-049": {
+        "stem": "一家公司要将本地数据中心连接到 Amazon VPC。哪些 AWS 服务可以提供这种连接？（选择两项。）",
+        "explanation": "Site-to-Site VPN 通过互联网建立加密隧道，Direct Connect 提供专用的私有链路。两者都能将本地网络连接到 VPC。VPC 对等连接容易混淆，但它连接的是两个 VPC，不能连接本地网络。",
+        "options": [
+          "AWS Direct Connect",
+          "Amazon CloudFront",
+          "AWS Site-to-Site VPN",
+          "VPC 对等连接",
+          "AWS Global Accelerator"
+        ],
+        "skillLabel": "混合网络连接"
+      },
+      "AWS-T2-050": {
+        "stem": "一家公司的公共网站频繁遭受 DDoS 攻击。公司需要全天候联系 Shield 响应团队，还需要针对扩容费用的保障。应使用哪项服务？",
+        "explanation": "Shield Advanced 增加了增强型 DDoS 检测、全天候 Shield 响应团队支持，以及针对攻击引发的扩容费用的保障。Shield Standard 免费且自动启用，但不提供响应团队支持或费用保障。",
+        "options": [
+          "AWS Shield Standard",
+          "AWS WAF",
+          "AWS Shield Advanced",
+          "Amazon GuardDuty"
+        ],
+        "skillLabel": "AWS Shield"
+      },
+      "AWS-T2-051": {
+        "stem": "一家公司希望在不改动应用程序的情况下，将数百台本地虚拟机快速迁移到 Amazon EC2。应采用哪种迁移策略？",
+        "explanation": "重新托管也称为直接迁移，即按原样迁移应用程序，是大规模迁移最快的方法。重构需要重新设计应用程序架构，耗时耗力得多。",
+        "options": [
+          "重构",
+          "重新购买",
+          "保留",
+          "重新托管"
+        ],
+        "skillLabel": "迁移策略"
+      },
+      "AWS-T2-052": {
+        "stem": "一个应用程序部署在三个 AWS 区域。公司希望 Amazon Route 53 将每位用户引导到对其响应最快的区域。应选用哪种路由策略？",
+        "explanation": "基于延迟的路由会在响应 DNS 查询时，返回对该用户实测网络延迟最低的区域。地理位置路由根据用户所在位置做决定，所选路径不一定最快。",
+        "options": [
+          "基于延迟的路由",
+          "地理位置路由",
+          "多值应答路由",
+          "故障转移路由"
+        ],
+        "skillLabel": "Route 53 路由"
+      },
+      "AWS-T2-053": {
+        "stem": "一家公司正在规划迁移，希望在创建任何 AWS 资源之前估算拟议架构的每月成本。应使用哪种工具？",
+        "explanation": "AWS Pricing Calculator 可为尚未部署的服务估算成本。Cost Explorer 分析已发生的支出，Compute Optimizer 则为已运行的资源建议合适的规格。",
+        "options": [
+          "AWS Cost Explorer",
+          "AWS Pricing Calculator",
+          "AWS Compute Optimizer",
+          "AWS Budgets"
+        ],
+        "skillLabel": "定价计算器"
+      },
+      "AWS-T2-054": {
+        "stem": "一家公司需要拦截 SQL 注入和跨站脚本请求，以免这些请求到达 Amazon CloudFront 后面的 Web 应用程序。应使用哪项服务？",
+        "explanation": "AWS WAF 是 Web 应用程序防火墙，使用规则过滤 HTTP 请求，防范 SQL 注入和跨站脚本 (XSS) 等攻击。Shield Standard 防范网络层 DDoS 攻击，不能防范利用应用层漏洞的攻击。",
+        "options": [
+          "AWS WAF",
+          "AWS Shield Standard",
+          "网络 ACL",
+          "Amazon Inspector"
+        ],
+        "skillLabel": "AWS WAF"
+      },
+      "AWS-T2-055": {
+        "stem": "一家流媒体公司希望在全球边缘站点缓存视频和图片，以低延迟向观众传送内容。哪项 AWS 服务符合要求？",
+        "explanation": "CloudFront 是一种内容分发网络，在靠近观众的边缘站点缓存内容。Global Accelerator 也使用 AWS 边缘网络，但它将 TCP 和 UDP 流量路由到终端节点，不缓存内容。",
+        "options": [
+          "AWS Global Accelerator",
+          "AWS Direct Connect",
+          "Amazon Route 53",
+          "Amazon CloudFront"
+        ],
+        "skillLabel": "Amazon CloudFront"
+      },
+      "AWS-T2-056": {
+        "stem": "一家公司希望在迁移过程中将自行管理的 MySQL 数据库迁至 Amazon RDS，且不更改应用程序代码。这是哪种迁移策略？",
+        "explanation": "更换平台指在不改变核心架构的前提下进行少量云优化后再迁移，例如改用托管数据库。重新托管则会将数据库服务器按原样迁至 EC2。",
+        "options": [
+          "重新托管",
+          "更换平台",
+          "重构",
+          "停用"
+        ],
+        "skillLabel": "迁移策略"
+      },
+      "AWS-T2-057": {
+        "stem": "一家公司需要带入侵防护功能的有状态托管网络防火墙，在整个 VPC 的边界过滤流量。应使用哪项服务？",
+        "explanation": "AWS Network Firewall 是一项托管服务，为 VPC 流量提供有状态检测和入侵防护。AWS WAF 仅检查发往特定资源的 Web 请求 (HTTP/HTTPS)。",
+        "options": [
+          "AWS Network Firewall",
+          "AWS WAF",
+          "安全组",
+          "AWS Shield Advanced"
+        ],
+        "skillLabel": "AWS Network Firewall"
+      },
+      "AWS-T2-058": {
+        "stem": "开发人员要发布调用 AWS Lambda 函数的 REST API，对其进行安全防护和限流，并向合作伙伴提供 API 密钥和使用计划。应使用哪项服务？",
+        "explanation": "API Gateway 可创建、发布和保护 REST、HTTP 和 WebSocket API，内置限流、API 密钥和使用计划功能。AppSync 提供托管式 GraphQL API，不适用于带使用计划的 REST API。",
+        "options": [
+          "AWS AppSync",
+          "网络负载均衡器",
+          "Amazon API Gateway",
+          "Amazon CloudFront"
+        ],
+        "skillLabel": "Amazon API Gateway"
+      },
+      "AWS-T2-059": {
+        "stem": "一家公司希望用软件即服务 (SaaS) 产品取代本地的客户关系管理应用程序。这是哪种策略？",
+        "explanation": "重新购买是指放弃现有应用程序，改用其他产品，通常是 SaaS 产品。更换平台则保留原有应用程序，只做小幅优化。",
+        "options": [
+          "整体迁移",
+          "重新购买",
+          "更换平台",
+          "保留"
+        ],
+        "skillLabel": "迁移策略"
+      },
+      "AWS-T2-060": {
+        "stem": "一家公司在 AWS Organizations 中有许多账户，希望集中配置 AWS WAF 规则和安全组策略，并在所有账户中强制执行。哪项服务符合要求？",
+        "explanation": "Firewall Manager 可跨组织内的多个账户集中管理 WAF 规则、Shield Advanced、安全组策略和 Network Firewall。Network Firewall 是防火墙本身，不是跨账户的策略管理工具。",
+        "options": [
+          "AWS Network Firewall",
+          "AWS Security Hub",
+          "AWS Config",
+          "AWS Firewall Manager"
+        ],
+        "skillLabel": "AWS Firewall Manager"
+      },
+      "AWS-T2-061": {
+        "stem": "一家公司需要托管型关系数据库来支持使用 SQL 联接的事务型订单系统。哪些 AWS 服务符合要求？（选择两项。）",
+        "explanation": "Amazon Aurora 和 Amazon RDS 是适用于事务型 SQL 工作负载的托管型关系数据库服务。DynamoDB 速度快且完全托管，容易误选，但它是一个不支持联接的 NoSQL 键值数据库。Neptune 是图数据库，DocumentDB 是文档数据库。",
+        "options": [
+          "Amazon Aurora",
+          "Amazon DynamoDB",
+          "Amazon RDS",
+          "Amazon Neptune",
+          "Amazon DocumentDB"
+        ],
+        "skillLabel": "关系数据库"
+      },
+      "AWS-T2-062": {
+        "stem": "一家公司有 15 个 AWS 账户，在 AWS Organizations 中启用了整合账单。这样做有哪些好处？（选择两项。）",
+        "explanation": "整合账单为整个组织提供一张账单，将各账户的使用量合并计算，让阶梯定价及预留实例或 Savings Plans 折扣更广泛地适用。它不包含支持计划，支持计划仍按账户购买和计费。",
+        "options": [
+          "所有成员账户共用一张账单",
+          "每个账户免费享受 Business Support",
+          "合并使用量以享受批量定价",
+          "自动调整实例规格",
+          "每个 IAM 用户单独出账"
+        ],
+        "skillLabel": "整合账单"
+      },
+      "AWS-T2-063": {
+        "stem": "一家公司想把单体应用程序改造为无服务器微服务，以增加功能并提高可扩展性。这是哪种迁移策略？",
+        "explanation": "重构（重新设计架构）改变应用程序的构建方式，以利用云原生功能，满足当前设计难以满足的需求。更换平台只做少量优化，不改变架构。",
+        "options": [
+          "重构",
+          "重新托管",
+          "整体迁移",
+          "更换平台"
+        ],
+        "skillLabel": "迁移策略"
+      },
+      "AWS-T2-064": {
+        "stem": "一家公司想限制哪些人可以读取其 Amazon S3 存储桶中的对象。哪些功能可以控制对 S3 数据的访问？（选择两项。）",
+        "explanation": "存储桶策略允许或拒绝对存储桶及其对象的访问。阻止公有访问功能会覆盖任何将数据公开的设置。生命周期规则会自动处理对象，容易误选，但它管理的是存储类别和过期时间，不决定谁能读取数据。",
+        "options": [
+          "S3 存储桶策略",
+          "S3 生命周期规则",
+          "S3 阻止公有访问",
+          "S3 传输加速",
+          "S3 智能分层"
+        ],
+        "skillLabel": "S3 访问控制"
+      },
+      "AWS-T2-065": {
+        "stem": "哪些 Amazon S3 存储类别仅在一个可用区内存储数据？（选择两项。）",
+        "explanation": "S3 One Zone-IA 和 S3 Express One Zone 只将数据存储在一个可用区内，牺牲了可用区级别的故障恢复能力，换取较低的成本或 S3 Express One Zone 提供的个位数毫秒级访问延迟。S3 Intelligent-Tiering 会将数据移至更便宜的层，容易误选，但与 S3 Standard 和 Glacier Deep Archive 一样，它将数据存储在至少三个可用区中。",
+        "options": [
+          "S3 Standard",
+          "S3 One Zone-IA",
+          "S3 Intelligent-Tiering",
+          "S3 Express One Zone",
+          "S3 Glacier Deep Archive"
+        ],
+        "skillLabel": "S3 存储类别"
+      },
+      "AWS-D-001": {
+        "stem": "审计记录必须保留十年，几乎从不读取，可以接受最长 48 小时的检索时间。哪种 S3 存储类别的存储成本最低？",
+        "explanation": "Glacier Deep Archive 是存储成本最低的 S3 存储类别，专为长期保留数据设计，可在 12 至 48 小时内检索数据。Glacier Flexible Retrieval 恢复数据更快，但存储成本更高。",
+        "options": [
+          "S3 Glacier Deep Archive",
+          "S3 Glacier Instant Retrieval",
+          "S3 Glacier Flexible Retrieval",
+          "S3 Standard-Infrequent Access"
+        ],
+        "skillLabel": "S3 存储类别"
+      },
+      "AWS-D-002": {
+        "stem": "一家公司必须阻止某个恶意 IP 地址段访问一个子网中的所有实例。应使用哪项 VPC 功能？",
+        "explanation": "网络 ACL 在子网级别生效，支持显式拒绝规则，因此可以阻止某个 IP 地址段。安全组只支持允许规则，不能显式拒绝某个地址。",
+        "options": [
+          "安全组拒绝规则",
+          "网络 ACL 拒绝规则",
+          "IAM 策略拒绝语句",
+          "AWS Shield Standard 规则"
+        ],
+        "skillLabel": "网络 ACL"
+      },
+      "AWS-D-003": {
+        "stem": "一家公司已完成迁移规划。哪些 AWS 服务可将其本地服务器和数据库复制到 AWS？（选择两项。）",
+        "explanation": "AWS Application Migration Service 会复制服务器，以便按原样迁移并切换。AWS DMS 可在源数据库保持在线的情况下迁移数据库。Application Discovery Service 也是迁移工具，容易误选，但它只收集服务器及依赖关系数据供规划使用，并不迁移工作负载。",
+        "options": [
+          "AWS Application Discovery Service",
+          "AWS Application Migration Service",
+          "AWS Database Migration Service",
+          "AWS Compute Optimizer",
+          "AWS Control Tower"
+        ],
+        "skillLabel": "迁移服务"
+      },
+      "AWS-D-004": {
+        "stem": "S3 存储桶中的日志文件需要在 30 天后移至更便宜的存储类别，并在一年后自动删除。哪项 S3 功能可以实现？",
+        "explanation": "生命周期规则能在指定期限后将对象转入其他存储类别或使其过期。版本控制能保留对象的旧版本，但不会按计划移动或删除对象。",
+        "options": [
+          "S3 版本控制",
+          "S3 生命周期规则",
+          "S3 复制",
+          "S3 传输加速"
+        ],
+        "skillLabel": "S3 生命周期"
+      },
+      "AWS-D-005": {
+        "stem": "一家公司希望账单报告按部门和项目细分 AWS 成本。公司应如何操作？",
+        "explanation": "为资源添加标签并将其激活为成本分配标签后，Cost Explorer 和《成本和使用情况报告》就可以按这些标签对成本分组。VPC 和 IAM 组分别用于组织网络和权限，不用于整理账单数据。",
+        "options": [
+          "启用 AWS CloudTrail 日志记录",
+          "为每个部门单独创建 VPC",
+          "激活成本分配标签",
+          "按部门分配 IAM 组"
+        ],
+        "skillLabel": "成本分配标签"
+      },
+      "AWS-D-006": {
+        "stem": "一家公司希望通过免费的自动检查标出端口访问不受限制的安全组，并确认根用户已启用多重身份验证 (MFA)。哪项服务提供这些检查？",
+        "explanation": "Trusted Advisor 的核心安全检查对所有账户免费，包括检查安全组是否存在不受限制的端口以及根用户是否启用 MFA。Inspector 扫描工作负载中的软件漏洞，不检查账户配置是否符合最佳实践。",
+        "options": [
+          "Amazon Inspector",
+          "Amazon GuardDuty",
+          "AWS Artifact",
+          "AWS Trusted Advisor"
+        ],
+        "skillLabel": "Trusted Advisor"
+      },
+      "AWS-D-007": {
+        "stem": "一家公司计划进行迁移，需要收集本地数据中心的服务器规格、利用率数据和依赖关系。哪项 AWS 服务可以提供帮助？",
+        "explanation": "Application Discovery Service 从本地服务器收集配置、使用情况和依赖关系数据，帮助规划迁移。Application Migration Service 在规划完成后执行直接迁移所需的实际复制工作。",
+        "options": [
+          "AWS Application Migration Service",
+          "AWS Application Discovery Service",
+          "AWS Config",
+          "Amazon Inspector"
+        ],
+        "skillLabel": "迁移服务"
+      },
+      "AWS-D-008": {
+        "stem": "监管机构要求以一次写入、多次读取 (WORM) 模式存储交易记录，在保留期内任何人（包括管理员）都不能删除记录。哪项功能符合要求？",
+        "explanation": "合规模式下的 S3 对象锁定会强制执行 WORM 保留要求。在保留期结束之前，任何用户（包括根用户）都无法删除或覆盖受保护的版本。启用 MFA 删除功能的版本控制会增加删除难度，但获得授权且通过 MFA 的用户仍可以删除版本。",
+        "options": [
+          "启用 MFA 删除的 S3 版本控制",
+          "S3 跨区域复制",
+          "S3 Glacier 即时检索",
+          "合规模式下的 S3 对象锁定"
+        ],
+        "skillLabel": "S3 对象锁定"
+      },
+      "AWS-D-009": {
+        "stem": "管理员必须为十二名开发人员授予相同的权限，并且以后能够一次性修改所有人的权限。哪种方法最高效？",
+        "explanation": "将策略附加到 IAM 组后，所有成员都会获得相应权限，修改一次即可更新所有成员的权限。单独的内联策略必须逐个用户修改，共享凭证则无法追溯个人责任。",
+        "options": [
+          "为每个用户附加相同的内联策略",
+          "让他们共用一个 IAM 用户的凭证",
+          "将这些用户加入已附加策略的 IAM 组",
+          "将根用户密码提供给每位开发人员"
+        ],
+        "skillLabel": "IAM 组"
+      },
+      "AWS-D-010": {
+        "stem": "一个自行管理的数据库在单台 EC2 实例上运行，需要低延迟的块存储，实例停止后数据仍保留，并可通过时间点快照备份。哪一项符合要求？",
+        "explanation": "EBS 提供附加到 EC2 实例的持久性块存储，EBS 快照可提供存放在 S3 中的增量时间点备份。实例存储也是块存储，但实例停止或终止时数据会丢失。",
+        "options": [
+          "EC2 实例存储",
+          "Amazon S3 Standard",
+          "Amazon EBS 卷",
+          "Amazon FSx for Lustre"
+        ],
+        "skillLabel": "Amazon EBS"
+      },
+      "AWS-D-011": {
+        "stem": "一家公司要将物理服务器和虚拟服务器按原样迁至 AWS，要求持续进行块级复制，并尽量缩短切换时的停机时间。应使用哪项服务？",
+        "explanation": "AWS Application Migration Service (MGN) 持续将源服务器复制到 AWS，只需很短的切换时间就能启动这些服务器，因此是推荐的重新托管工具。Application Discovery Service 仅收集规划数据，不迁移服务器。",
+        "options": [
+          "AWS Application Discovery Service",
+          "AWS DataSync",
+          "AWS Application Migration Service",
+          "AWS Database Migration Service"
+        ],
+        "skillLabel": "迁移服务"
+      },
+      "AWS-D-012": {
+        "stem": "在 Amazon EC2 上运行的应用程序需要从 S3 存储桶中读取对象。哪种授权方式最安全？",
+        "explanation": "通过实例配置文件附加的 IAM 角色为应用程序提供自动轮换的临时凭证。在实例上存储长期访问密钥会带来密钥泄露风险。",
+        "options": [
+          "将 IAM 用户的访问密钥存储在实例上",
+          "将根用户的访问密钥嵌入代码",
+          "允许公众读取该存储桶",
+          "将 IAM 角色附加到 EC2 实例"
+        ],
+        "skillLabel": "IAM 角色"
+      },
+      "AWS-D-013": {
+        "stem": "分布在多个可用区的数百台 Linux EC2 实例必须通过 NFS 同时读写相同的文件，存储容量还应自动增长。应使用哪项服务？",
+        "explanation": "Amazon EFS 是一种托管式弹性 NFS 文件系统，多个可用区的许多 Linux 实例可同时挂载它。EBS 卷是块存储，通常附加到一个可用区中的单台实例。FSx for Windows File Server 向 Windows 客户端提供 SMB 共享。",
+        "options": [
+          "Amazon EBS",
+          "Amazon EFS",
+          "Amazon FSx for Windows File Server",
+          "AWS Storage Gateway Volume Gateway"
+        ],
+        "skillLabel": "Amazon EFS"
+      },
+      "AWS-D-014": {
+        "stem": "一家公司希望用机器学习检测支出模式突然偏离常态的情况，并在这种情况发生时自动收到通知。应使用哪项服务？",
+        "explanation": "AWS Cost Anomaly Detection 使用机器学习识别异常支出，并发送包含根本原因详情的警报。CloudWatch 账单警报只会在费用超过固定阈值时触发，Compute Optimizer 则提供资源规格优化建议。",
+        "options": [
+          "Amazon CloudWatch 账单警报",
+          "AWS Compute Optimizer",
+          "AWS Trusted Advisor",
+          "AWS Cost Anomaly Detection"
+        ],
+        "skillLabel": "成本异常检测"
+      },
+      "AWS-D-015": {
+        "stem": "哪项陈述描述了最小权限原则？",
+        "explanation": "最小权限是指只授予执行某项任务所需的权限，不授予其他权限。如果一开始授予广泛权限，之后才加以削减，那么在此期间就存在权限过多的问题。",
+        "options": [
+          "先授予管理员权限，再在审计时缩减",
+          "为每位用户授予所有服务的只读权限",
+          "仅授予完成任务所需的权限",
+          "根据每位用户的资历授予权限"
+        ],
+        "skillLabel": "最小权限"
+      },
+      "AWS-D-016": {
+        "stem": "一家公司要把 Oracle 数据库迁至 Amazon Aurora，迁移期间源数据库必须保持完全正常运行。应使用哪项服务？",
+        "explanation": "AWS DMS 可在源数据库正常运行的同时迁移数据库，并支持异构迁移，由 Schema Conversion Tool 转换架构。DataSync 复制文件和对象，不复制数据库的实时变更。",
+        "options": [
+          "AWS DataSync",
+          "AWS Snowball Edge",
+          "AWS Database Migration Service",
+          "AWS Application Discovery Service"
+        ],
+        "skillLabel": "数据库迁移"
+      },
+      "AWS-D-017": {
+        "stem": "许多 Amazon EC2 实例必须同时挂载同一个共享文件系统。哪些 AWS 服务提供这种托管文件存储？（选择两项。）",
+        "explanation": "Amazon EFS 和 Amazon FSx 系列（适用于 Windows File Server、Lustre、NetApp ONTAP 和 OpenZFS）都是可供多台实例同时挂载的托管文件系统。EBS 卷速度快，容易误选，但这里的 gp3 卷是附加到单台实例的块存储，不支持多重挂载。",
+        "options": [
+          "Amazon EFS",
+          "Amazon EBS gp3 卷",
+          "Amazon FSx",
+          "EC2 实例存储",
+          "S3 Glacier Deep Archive"
+        ],
+        "skillLabel": "文件存储"
+      },
+      "AWS-D-018": {
+        "stem": "一家公司刚创建了一个 AWS 账户。哪些做法符合根用户使用最佳实践？（选择两项。）",
+        "explanation": "AWS 建议使用 MFA 保护根用户，仅在少数必须使用根用户的任务中使用该身份，其他任务均使用 IAM 身份。为脚本创建根用户访问密钥看似方便，但会提供不受限制的长期访问权限，因此不应保留这类密钥。",
+        "options": [
+          "为根用户启用 MFA",
+          "为脚本创建根用户访问密钥",
+          "与管理员共享根用户密码",
+          "仅在必须使用该身份的任务中使用它",
+          "使用该身份处理日常管理工作"
+        ],
+        "skillLabel": "根用户"
+      },
+      "AWS-D-019": {
+        "stem": "本地应用程序必须继续向本地 NFS 和 SMB 文件共享写入文件，同时将文件持久存储在 Amazon S3 中，并在本地缓存常用数据。哪项服务符合要求？",
+        "explanation": "Storage Gateway（S3 文件网关）提供本地文件共享，将文件作为对象存储在 S3 中，并通过本地缓存实现低延迟访问。Direct Connect 只提供网络链路，不提供文件共享。",
+        "options": [
+          "AWS Snowball Edge",
+          "AWS Storage Gateway",
+          "Amazon EFS",
+          "AWS Direct Connect"
+        ],
+        "skillLabel": "Storage Gateway"
+      },
+      "AWS-D-020": {
+        "stem": "一家已在订购 AWS Snowball Edge 设备的公司要将 500 TB 归档数据迁至 AWS，但通过现有互联网连接传输需要数月。应使用哪项服务？",
+        "explanation": "Snowball Edge 设备通过物理运输转移大型数据集。对于数百 TB 的数据，这比使用低速网络更快。自 2025 年 11 月起，仅现有客户可以订购这些设备。S3 传输加速能加快互联网的上传速度，但仍受连接带宽限制。",
+        "options": [
+          "AWS Snowball Edge",
+          "AWS DataSync",
+          "AWS Transfer Family",
+          "Amazon S3 Transfer Acceleration"
+        ],
+        "skillLabel": "离线数据传输"
+      },
+      "AWS-D-021": {
+        "stem": "在独立的 AWS 账户中，哪项任务要求以根用户身份登录？",
+        "explanation": "关闭独立账户是少数必须使用根用户凭证的任务之一。创建组、启动实例和查看 CloudTrail 历史记录的权限都可以授予 IAM 身份。",
+        "options": [
+          "创建 IAM 组",
+          "启动 EC2 实例",
+          "关闭 AWS 账户",
+          "查看 CloudTrail 事件历史记录"
+        ],
+        "skillLabel": "根用户"
+      },
+      "AWS-D-022": {
+        "stem": "一家公司希望通过一项集中策略，跨账户安排 EBS 卷、RDS 数据库、DynamoDB 表和 EFS 文件系统的备份，并管理备份保留期限。应使用什么？",
+        "explanation": "AWS Backup 可跨多项 AWS 服务和多个账户集中管理备份计划和保留期限，并自动执行相关操作。Elastic Disaster Recovery 持续复制服务器以便快速故障转移，并非为数据库和文件系统提供基于策略的备份服务。",
+        "options": [
+          "AWS Elastic Disaster Recovery",
+          "S3 跨区域复制",
+          "AWS Backup",
+          "Amazon Data Lifecycle Manager"
+        ],
+        "skillLabel": "AWS Backup"
+      },
+      "AWS-D-023": {
+        "stem": "一家公司需要指定的技术客户经理，并要求在业务关键型服务中断时于 15 分钟内得到响应。应选择哪项成本最低且满足要求的支持计划？",
+        "explanation": "Enterprise Support 配备指定的技术客户经理，对业务关键型服务中断的目标响应时间为 15 分钟。Business Support+ 成本较低，但最快的目标响应时间为 30 分钟，而且不配备指定的技术客户经理 (TAM)。",
+        "options": [
+          "AWS Enterprise Support",
+          "AWS Business Support+",
+          "AWS Developer Support",
+          "AWS Basic Support"
+        ],
+        "skillLabel": "支持计划"
+      },
+      "AWS-D-024": {
+        "stem": "一名员工在工作站上使用 AWS CLI，以 IAM 用户的长期凭证调用 AWS API。CLI 需要哪种凭证？",
+        "explanation": "通过 CLI、SDK 或 API 进行编程访问时，使用访问密钥 ID 和秘密访问密钥。控制台密码仅用于登录 AWS 管理控制台，EC2 密钥对则用于登录实例。",
+        "options": [
+          "控制台用户名和密码",
+          "Amazon EC2 密钥对",
+          "访问密钥 ID 和秘密访问密钥",
+          "ACM 颁发的公有证书"
+        ],
+        "skillLabel": "访问密钥"
+      },
+      "AWS-D-025": {
+        "stem": "一家公司要定期通过网络将文件从本地 NFS 共享自动传输到 Amazon S3 和 Amazon EFS。应使用哪项服务？",
+        "explanation": "DataSync 能自动执行并加速本地存储（如 NFS 或 SMB 共享）与 AWS 存储服务之间的在线数据传输。Transfer Family 为合作伙伴提供托管式 SFTP、FTPS 和 FTP 终端节点，不负责从文件共享定期批量复制数据。",
+        "options": [
+          "AWS Transfer Family",
+          "AWS Snowball Edge",
+          "AWS Database Migration Service",
+          "AWS DataSync"
+        ],
+        "skillLabel": "在线数据传输"
+      },
+      "AWS-D-026": {
+        "stem": "一家社交媒体初创公司需要检测用户上传照片中的人脸、物体和不安全内容，不希望自行构建或训练机器学习模型。哪项服务符合要求？",
+        "explanation": "Rekognition 是一项经过预训练的图像和视频分析服务，可通过 API 检测人脸、物体和不当内容。SageMaker 也可以实现这一目标，但团队需要自行构建、训练和托管模型。",
+        "options": [
+          "Amazon Rekognition",
+          "Amazon Textract",
+          "Amazon Comprehend",
+          "Amazon SageMaker 自定义模型"
+        ],
+        "skillLabel": "Amazon Rekognition"
+      },
+      "AWS-D-027": {
+        "stem": "一家公司有 40 个 AWS 账户，希望员工只需使用企业目录凭证登录一次，即可访问分配给自己的账户。应使用哪项服务？",
+        "explanation": "IAM Identity Center 可让组织中的员工通过单点登录访问组织内的各个账户，并可连接现有身份提供商。Cognito 面向应用程序的客户，而非员工。",
+        "options": [
+          "Amazon Cognito",
+          "每个账户中的 IAM 用户",
+          "AWS Secrets Manager",
+          "AWS IAM Identity Center"
+        ],
+        "skillLabel": "IAM Identity Center"
+      },
+      "AWS-D-028": {
+        "stem": "一家保险公司收到数千份扫描的理赔表，希望自动提取印刷文字、手写内容、表格和表单字段。应使用哪项 AWS 服务？",
+        "explanation": "Textract 可从扫描文档中提取文本、手写内容、表格和键值形式的表单数据。Rekognition 可以识别图片中的文字，但无法理解表单和表格等文档结构。",
+        "options": [
+          "Amazon Rekognition",
+          "Amazon Comprehend",
+          "Amazon Kendra",
+          "Amazon Textract"
+        ],
+        "skillLabel": "Amazon Textract"
+      },
+      "AWS-D-029": {
+        "stem": "一家公司正在比较本地部署与 AWS 的成本。以下哪项是传统数据中心需要预先支付的固定开支？",
+        "explanation": "购买硬件属于预先支付的资本支出，不受以后使用量的影响，因此是固定成本。EC2、S3 和 Lambda 的费用随实际用量变化，属于可变成本。",
+        "options": [
+          "按秒支付 EC2 实例使用费",
+          "按 GB 支付 Amazon S3 存储使用费",
+          "购买物理服务器和存储阵列",
+          "按请求次数支付 AWS Lambda 函数费用"
+        ],
+        "skillLabel": "固定成本与可变成本"
+      },
+      "AWS-D-030": {
+        "stem": "一款移动应用需要为数百万客户提供注册和登录功能，包括通过社交身份提供商登录。开发人员应使用哪项 AWS 服务？",
+        "explanation": "Cognito 可为大规模 Web 和移动应用用户提供注册、登录及与社交身份提供商联合的功能。IAM Identity Center 管理员工对 AWS 账户的访问，而非应用客户的访问。",
+        "options": [
+          "AWS IAM Identity Center",
+          "Amazon Cognito",
+          "IAM 用户和组",
+          "AWS Directory Service"
+        ],
+        "skillLabel": "Amazon Cognito"
+      },
+      "AWS-D-031": {
+        "stem": "一家零售商想使用自然语言处理分析数千条文字商品评论，了解客户情感并找出关键短语。应选用哪项服务？",
+        "explanation": "Comprehend 是一项自然语言处理服务，可识别文本中的情感、关键短语、实体和语言。Transcribe 将语音转为文本，不分析文字评论中的情感。",
+        "options": [
+          "Amazon Translate",
+          "Amazon Transcribe",
+          "Amazon Polly",
+          "Amazon Comprehend"
+        ],
+        "skillLabel": "Amazon Comprehend"
+      },
+      "AWS-D-032": {
+        "stem": "一个新的 AWS 账户没有购买任何支持计划。该账户已免费享有哪项支持计划？",
+        "explanation": "每个 AWS 账户都包含 Basic Support，涵盖账户和账单客户服务、文档、AWS re:Post、AWS Health 和 Trusted Advisor 核心检查。Developer Support 作为入门级计划容易误选，但需要付费。",
+        "options": [
+          "AWS Developer Support",
+          "AWS Basic Support",
+          "AWS Business Support+",
+          "AWS Enterprise Support"
+        ],
+        "skillLabel": "支持计划"
+      },
+      "AWS-D-033": {
+        "stem": "一家公司发现其 Amazon EC2 实例整个月的 CPU 平均利用率只有 5%。应首先采取哪项成本优化措施？",
+        "explanation": "资源规格优化让实例类型与工作负载的实际需求相匹配。AWS Compute Optimizer 会为利用率偏低的实例建议更小的规格。现有容量已经闲置，增加实例只会增加支出。",
+        "options": [
+          "向 Auto Scaling 组添加更多实例",
+          "将实例移至专用主机",
+          "将相同实例迁至价格更低的其他 AWS 区域",
+          "按需将实例调整为更小的实例类型"
+        ],
+        "skillLabel": "资源规格优化"
+      },
+      "AWS-D-034": {
+        "stem": "一家审计公司需要临时访问某企业 AWS 账户中的资源，且企业不为其创建 IAM 用户。企业应配置什么？",
+        "explanation": "另一个账户中的身份可代入跨账户角色，获取临时凭证。共享访问密钥长期有效，难以审计，不符合最佳实践。",
+        "options": [
+          "使用共享访问密钥的 IAM 用户",
+          "受 MFA 保护的根用户凭证",
+          "允许审计公司 IP 地址的安全组",
+          "审计公司可代入的跨账户 IAM 角色"
+        ],
+        "skillLabel": "跨账户角色"
+      },
+      "AWS-D-035": {
+        "stem": "一家呼叫中心要将客户通话录音转成文字，再将文字翻译成西班牙语。应使用哪些 AWS 服务？（选择两项。）",
+        "explanation": "Amazon Transcribe 将语音转成文字，Amazon Translate 在不同语言之间翻译文本。Amazon Polly 也能处理语音，容易误选，但它的作用正好相反，是将文字转成语音。",
+        "options": [
+          "Amazon Transcribe",
+          "Amazon Polly",
+          "Amazon Translate",
+          "Amazon Lex",
+          "Amazon Comprehend"
+        ],
+        "skillLabel": "AI 语言服务"
+      },
+      "AWS-D-036": {
+        "stem": "为了构建生成式 AI 应用程序，一个团队想通过 API 访问多家提供商的基础模型，无需训练模型或管理任何基础设施。哪项服务最合适？",
+        "explanation": "Bedrock 是一项完全托管的无服务器服务，通过统一的 API 提供来自 Amazon 和其他提供商的基础模型。SageMaker 用于构建、训练和部署自己的模型，需要更多机器学习专业知识，也需要做更多基础设施方面的选择。",
+        "options": [
+          "Amazon SageMaker",
+          "Amazon Comprehend",
+          "Amazon Bedrock",
+          "Amazon Kendra"
+        ],
+        "skillLabel": "Amazon Bedrock"
+      },
+      "AWS-D-037": {
+        "stem": "代入 IAM 角色时获得的临时安全凭证由哪项 AWS 服务签发？",
+        "explanation": "代入角色或联合身份用户登录时，AWS STS 会签发短期凭证。Secrets Manager 存储和轮换密钥，但不签发角色凭证。",
+        "options": [
+          "AWS Key Management Service",
+          "AWS Secrets Manager",
+          "AWS Security Token Service (AWS STS)",
+          "AWS Certificate Manager"
+        ],
+        "skillLabel": "AWS STS"
+      },
+      "AWS-D-038": {
+        "stem": "一家公司希望在 AWS 上使用已有的 Microsoft Windows Server 和 SQL Server 许可证来降低成本。哪种许可方式支持这一做法？",
+        "explanation": "自带许可证 (BYOL) 让公司能够使用自己已有的许可证，通常是在专用主机上使用。AWS License Manager 可帮助跟踪这些许可证。含许可证的实例已将许可费计入小时单价，使用这种实例会使公司重复支付许可费。",
+        "options": [
+          "自带许可证 (BYOL)",
+          "含许可证的 Amazon EC2 实例",
+          "AWS 免费套餐优惠",
+          "Spot 实例定价"
+        ],
+        "skillLabel": "许可策略"
+      },
+      "AWS-D-039": {
+        "stem": "分析师要直接对 Amazon S3 中的 CSV 和 Parquet 文件运行标准 SQL 查询，按查询付费，且无需管理服务器或集群。应使用哪项服务？",
+        "explanation": "Athena 是无服务器交互式查询服务，可对 S3 中的数据运行 SQL，并根据扫描的数据量计费。EMR 在集群上运行 Spark 等大数据框架，需要确定集群规模并管理集群。",
+        "options": [
+          "Amazon Athena",
+          "Amazon EMR",
+          "Amazon Kinesis Data Streams",
+          "Amazon OpenSearch Service"
+        ],
+        "skillLabel": "Amazon Athena"
+      },
+      "AWS-D-040": {
+        "stem": "AWS Enterprise Support 的哪项功能为客户提供由账单和账户专家组成的团队，解答非技术性账单问题？",
+        "explanation": "Enterprise Support 包含的 Concierge 支持团队负责处理账单和账户问题。技术客户经理代表客户解决架构和运营方面的技术问题，不负责处理账单。",
+        "options": [
+          "Concierge 支持团队",
+          "技术客户经理",
+          "AWS 专业服务",
+          "AWS 合作伙伴网络"
+        ],
+        "skillLabel": "支持计划"
+      },
+      "AWS-D-041": {
+        "stem": "一家公司的 AWS Lambda 函数必须将日志写入 Amazon CloudWatch Logs 并从 DynamoDB 读取数据。公司应如何授予这些权限？",
+        "explanation": "AWS 服务通过服务角色代表客户执行操作，Lambda 通过执行角色获取权限。在函数中使用 IAM 用户的长期密钥既无必要，风险也更高。",
+        "options": [
+          "使用函数代入的执行角色",
+          "为函数配置带访问密钥的 IAM 用户",
+          "在日志组上设置资源标签",
+          "配置允许该函数访问的网络 ACL"
+        ],
+        "skillLabel": "IAM 角色"
+      },
+      "AWS-D-042": {
+        "stem": "一家公司希望每晚和每个周末自动停止开发用的 EC2 实例以节省成本。应采用哪种方法？",
+        "explanation": "Instance Scheduler on AWS 或 Systems Manager 等自动化工具会在无人需要时停止实例，停机期间公司无需支付计算费用。无论实例是否运行，预留实例都按整个期限收费，更适合稳定持续的工作负载，而非间歇性工作负载。",
+        "options": [
+          "为开发工作购买三年期预留实例",
+          "将开发实例移至专用主机",
+          "增大实例规格以便更快完成工作",
+          "按计划自动停止和启动实例"
+        ],
+        "skillLabel": "成本优化"
+      },
+      "AWS-D-043": {
+        "stem": "一家电商网站要实时摄取和处理每秒数百万条点击流事件，用于即时分析。哪项 AWS 服务专为这类需求而设计？",
+        "explanation": "Kinesis Data Streams 实时捕获和处理大规模数据记录流。Glue 是无服务器 ETL 和数据目录服务，用于批量准备数据，不用于实时摄取数据流。",
+        "options": [
+          "Amazon Kinesis Data Streams",
+          "Amazon Athena",
+          "AWS Glue",
+          "Amazon QuickSight"
+        ],
+        "skillLabel": "Amazon Kinesis"
+      },
+      "AWS-D-044": {
+        "stem": "安全团队要求每个 IAM 用户的密码长度至少为 14 个字符，并且包含符号。哪项功能可以强制执行这一要求？",
+        "explanation": "IAM 账户密码策略可为 IAM 用户密码设置长度、复杂度和轮换规则。AWS Config 规则可以报告是否存在这种策略，但不能强制执行密码复杂度要求。",
+        "options": [
+          "服务控制策略",
+          "IAM 账户密码策略",
+          "AWS Config 托管规则",
+          "IAM 权限边界"
+        ],
+        "skillLabel": "密码策略"
+      },
+      "AWS-D-045": {
+        "stem": "业务经理需要交互式控制面板和销售数据可视化图表，其中要包含机器学习得出的洞察，并能在全公司共享。应使用哪项 AWS 服务？",
+        "explanation": "QuickSight 是一种云端商业智能服务，用于构建和共享交互式控制面板。Data Exchange 用于查找和订阅第三方数据集，不用于数据可视化。",
+        "options": [
+          "AWS Glue",
+          "Amazon EMR",
+          "Amazon QuickSight",
+          "AWS Data Exchange"
+        ],
+        "skillLabel": "Amazon QuickSight"
+      },
+      "AWS-D-046": {
+        "stem": "在估算总拥有成本时，将自行管理的数据库迁至 Amazon RDS 通常可以降低哪项成本？",
+        "explanation": "托管服务接手通用的日常运维任务，从而降低在总拥有成本 (TCO) 中占比较大的人工成本。无论数据库是自行管理还是在 RDS 上运行，向外传输数据仍需付费。",
+        "options": [
+          "向互联网发送流量的数据传输费",
+          "按 GB 计收的数据库数据存储费",
+          "员工打补丁、备份和维护所需的工时",
+          "AWS 支持计划的月费"
+        ],
+        "skillLabel": "总拥有成本"
+      },
+      "AWS-D-047": {
+        "stem": "一家使用 AWS Organizations 的公司必须阻止所有成员账户及其管理员使用欧洲以外的 AWS 区域。应采用哪项功能？",
+        "explanation": "SCP 对成员账户的最大权限范围设置限制，因此即使是管理员，也会被禁止在未经允许的区域中执行操作。权限集可向用户授予访问权，但不能限制账户管理员。",
+        "options": [
+          "服务控制策略 (SCP)",
+          "IAM 密码策略",
+          "IAM Identity Center 权限集",
+          "VPC 安全组"
+        ],
+        "skillLabel": "服务控制策略"
+      },
+      "AWS-D-048": {
+        "stem": "一家公司希望应用程序组件通过交换消息实现彼此解耦。哪些 AWS 服务是为此设计的？（选择两项。）",
+        "explanation": "Amazon SQS 将消息放入队列，直至消费者处理消息。Amazon SNS 将消息发布给多个订阅者。这两种方式都让发送方和接收方无需直接相互调用。AWS Glue 能在系统间移动数据，容易误选，但它是批处理 ETL 服务，不是消息传递层。",
+        "options": [
+          "Amazon SQS",
+          "Amazon Athena",
+          "Amazon SNS",
+          "AWS Glue",
+          "Amazon Redshift"
+        ],
+        "skillLabel": "服务解耦"
+      },
+      "AWS-D-049": {
+        "stem": "财务团队想了解公司在 AWS 上已经支出了多少费用。哪些工具提供过去的支出数据？（选择两项。）",
+        "explanation": "Cost Explorer 以图表展示历史成本和使用量。成本和使用情况报告（现通过 AWS Data Exports 提供）列出过去费用的逐项明细。Pricing Calculator 也显示成本，容易误选，但它估算的是尚未部署的架构费用。Compute Optimizer 报告的是利用率，不是支出。",
+        "options": [
+          "AWS Cost Explorer",
+          "AWS Pricing Calculator",
+          "成本和使用情况报告",
+          "AWS Artifact",
+          "AWS Compute Optimizer"
+        ],
+        "skillLabel": "成本管理工具"
+      },
+      "AWS-D-050": {
+        "stem": "关于 AWS Organizations 中的服务控制策略 (SCP)，哪项陈述正确？",
+        "explanation": "SCP 规定账户或组织单位 (OU) 可以获得的最大权限范围，本身不会授予任何访问权。仍需使用 IAM 策略在该范围内授予权限。",
+        "options": [
+          "向成员账户中的用户授予权限",
+          "取代成员账户中的 IAM 策略",
+          "只能附加到单个 IAM 用户",
+          "限制最大权限范围且不授予权限"
+        ],
+        "skillLabel": "服务控制策略"
+      },
+      "AWS-D-051": {
+        "stem": "一家公司正在比较总拥有成本 (TCO)。以下哪些费用应计入本地部署一方？（选择三项。）",
+        "explanation": "本地部署的总拥有成本包括电力和制冷、设施场地、定期更新硬件以及员工工时成本。计算费用在两种方案中都占很大比重，但按秒计收的 EC2 费用与 S3 请求费和支持计划费用一样，都属于 AWS 成本。",
+        "options": [
+          "电力和制冷费用",
+          "Amazon S3 请求费用",
+          "数据中心占地费用",
+          "EC2 按秒计收的计算费用",
+          "服务器硬件更新费用",
+          "AWS 支持计划费用"
+        ],
+        "skillLabel": "总拥有成本"
+      },
+      "AWS-D-052": {
+        "stem": "一个团队需要将多个 Lambda 函数组成可视化工作流，支持按顺序执行、分支、重试和错误处理。哪项 AWS 服务提供这种编排功能？",
+        "explanation": "Step Functions 将多项服务编排为状态机工作流，内置分支、重试和错误处理功能。EventBridge 在服务间路由事件，不管理多步骤工作流。",
+        "options": [
+          "Amazon EventBridge",
+          "Amazon SQS",
+          "AWS CodePipeline",
+          "AWS Step Functions"
+        ],
+        "skillLabel": "AWS Step Functions"
+      },
+      "AWS-D-053": {
+        "stem": "一家公司想为 IAM 用户登录控制台增加一层防护，以防密码被盗。应启用什么？",
+        "explanation": "MFA 要求提供第二个身份验证因素，例如身份验证器应用或安全密钥，因此仅凭窃取的密码还无法登录。更严格的密码策略仍只依赖一个因素。",
+        "options": [
+          "多重身份验证 (MFA)",
+          "更严格的 IAM 密码策略",
+          "AWS Shield Advanced",
+          "定期轮换访问密钥"
+        ],
+        "skillLabel": "多重身份验证 (MFA)"
+      },
+      "AWS-D-054": {
+        "stem": "一家公司希望在开发人员每次推送代码后，按照预先定义的发布阶段自动构建、测试和部署应用程序。哪项服务能够编排这一发布流程？",
+        "explanation": "CodePipeline 是持续交付服务，可以为从源代码到构建、测试和部署的各个发布阶段建模并实现自动化。CodeBuild 只负责编译和测试代码，CodeDeploy 只负责部署步骤。",
+        "options": [
+          "AWS CodeBuild",
+          "AWS CodeDeploy",
+          "AWS CodePipeline",
+          "AWS X-Ray"
+        ],
+        "skillLabel": "AWS CodePipeline"
+      },
+      "AWS-D-055": {
+        "stem": "一家公司想比较在本地和 AWS 上运行工作负载的全部成本，包括硬件、设施和人员费用。应评估哪项指标？",
+        "explanation": "总拥有成本涵盖工作负载整个生命周期内的直接和间接成本，包括硬件、设施、电力和人工成本。RPO 和 RTO 是灾难恢复目标，不是成本指标。",
+        "options": [
+          "恢复点目标 (RPO)",
+          "服务水平协议 (SLA)",
+          "总拥有成本 (TCO)",
+          "恢复时间目标 (RTO)"
+        ],
+        "skillLabel": "总拥有成本"
+      },
+      "AWS-D-056": {
+        "stem": "审计员需要一份列出所有 IAM 用户及其密码、访问密钥和 MFA 设备状态的清单。管理员应提供什么？",
+        "explanation": "IAM 凭证报告列出每位用户及其密码、访问密钥和 MFA 设备的状态。AWS Artifact 存放的是 AWS 的合规性报告，不包含账户凭证详情。",
+        "options": [
+          "AWS Artifact 报告",
+          "CloudTrail 事件历史记录",
+          "Amazon Inspector 调查发现",
+          "IAM 凭证报告"
+        ],
+        "skillLabel": "凭证报告"
+      },
+      "AWS-D-057": {
+        "stem": "运维团队希望在 EC2 实例的平均 CPU 利用率持续 10 分钟超过 80% 时收到警报。应使用哪项服务？",
+        "explanation": "CloudWatch 收集 CPU 利用率等指标，并在指标越过阈值时通过警报触发通知或操作。CloudTrail 记录 API 活动供审计使用，不监控性能指标。",
+        "options": [
+          "Amazon CloudWatch",
+          "AWS CloudTrail",
+          "AWS Config",
+          "AWS Trusted Advisor"
+        ],
+        "skillLabel": "Amazon CloudWatch"
+      },
+      "AWS-D-058": {
+        "stem": "一家公司希望购买第三方防火墙设备，在几分钟内完成部署，并通过 AWS 账单付费。应使用哪项资源？",
+        "explanation": "AWS Marketplace 是精选的第三方软件目录，其中的软件可以快速部署，并通过 AWS 账户结算。合作伙伴网络是面向咨询和技术合作伙伴的计划，不是软件商店。",
+        "options": [
+          "AWS Partner Network",
+          "AWS Marketplace",
+          "AWS Professional Services",
+          "AWS Managed Services"
+        ],
+        "skillLabel": "AWS Marketplace"
+      },
+      "AWS-D-059": {
+        "stem": "一名安全工程师想阅读 AWS 安全专家撰写的文章，及时了解 AWS 的新安全功能、最佳实践和解决方案。应关注哪项资源？",
+        "explanation": "AWS 安全博客发布 AWS 专家撰写的安全公告、最佳实践和解决方案分步指南。AWS Health Dashboard 报告影响账户的服务事件，不发布指导文章。",
+        "options": [
+          "AWS Artifact",
+          "AWS Health Dashboard",
+          "AWS Security Blog",
+          "AWS Pricing Calculator"
+        ],
+        "skillLabel": "安全资源"
+      },
+      "AWS-D-060": {
+        "stem": "一家公司的批处理作业具有容错能力，可以随时停止和重启。公司想把计算成本降至最低。哪种定价模式最合适？",
+        "explanation": "Spot 实例利用 EC2 的闲置容量，相比按需价格最多可节省 90%，但可能在提前两分钟通知后中断，批处理作业可以容忍这种中断。预留实例需要承诺使用一年或三年，适合稳定的工作负载。",
+        "options": [
+          "按需实例",
+          "Spot 实例",
+          "专用主机",
+          "标准预留实例"
+        ],
+        "skillLabel": "EC2 定价模式"
+      },
+      "AWS-D-061": {
+        "stem": "管理员需要在一批 EC2 实例和本地服务器上安装补丁并运行命令，且不开放 SSH 端口或使用堡垒主机。应使用什么？",
+        "explanation": "Systems Manager 提供 Patch Manager、Run Command 和 Session Manager，无需入站 SSH 连接即可管理 EC2 实例和本地服务器。Inspector 可以发现软件漏洞，但不会安装补丁。",
+        "options": [
+          "AWS Config",
+          "Amazon Inspector",
+          "AWS Health Dashboard",
+          "AWS Systems Manager"
+        ],
+        "skillLabel": "AWS Systems Manager"
+      },
+      "AWS-D-062": {
+        "stem": "开发人员对如何保护 S3 存储桶有疑问，希望在问答论坛上获得 AWS 社区和 AWS 专家的解答。哪项资源符合要求？",
+        "explanation": "AWS re:Post 是一项社区问答服务，AWS 专家和用户可在其中回答问题，平台上也有知识中心文章。Trusted Advisor 执行自动检查，不负责解答问题。",
+        "options": [
+          "AWS re:Post",
+          "AWS Artifact",
+          "AWS Marketplace",
+          "AWS Trusted Advisor"
+        ],
+        "skillLabel": "AWS re:Post"
+      },
+      "AWS-D-063": {
+        "stem": "一家有远程员工的公司需要持久的托管式 Windows 和 Linux 虚拟桌面，员工可以从任何设备访问。哪项 AWS 服务符合要求？",
+        "explanation": "WorkSpaces 是一种托管式桌面即服务产品，提供持久的虚拟桌面。WorkSpaces Applications（原名 AppStream 2.0）将单个应用程序流式传输至浏览器，不提供完整的持久桌面。",
+        "options": [
+          "Amazon WorkSpaces Applications",
+          "Amazon WorkSpaces",
+          "Amazon Lightsail",
+          "AWS Device Farm"
+        ],
+        "skillLabel": "Amazon WorkSpaces"
+      },
+      "AWS-D-064": {
+        "stem": "一家公司的应用程序在 Amazon EC2 上全天候稳定运行，未来三年内不能中断。哪些购买选项可以通过承诺使用来降低成本？（选择两项。）",
+        "explanation": "Compute Savings Plans（最多节省 66%）和标准预留实例（最多节省 72%）都以一年或三年的承诺换取稳定用量的折扣。Spot 实例可能更便宜，但 AWS 可以提前两分钟通知后回收实例。按需容量预留则按全额按需价格预留容量。",
+        "options": [
+          "Spot 实例",
+          "Compute Savings Plans",
+          "按需容量预留",
+          "标准预留实例",
+          "按需实例"
+        ],
+        "skillLabel": "EC2 定价模式"
+      },
+      "AWS-D-065": {
+        "stem": "安全团队正在为公司的 AWS 账户制定身份管理规则。哪些做法符合 IAM 安全最佳实践？（选择三项。）",
+        "explanation": "IAM 的核心最佳实践包括最小权限、要求人员使用 MFA，以及为工作负载使用提供临时凭证的 IAM 角色。向开发人员授予管理员权限看似省时，但违反最小权限原则。共享的访问密钥或嵌入代码的访问密钥都是容易泄露的长期凭证。",
+        "options": [
+          "仅授予所需的权限",
+          "在每个团队内共享访问密钥",
+          "要求所有自然人用户使用 MFA",
+          "在应用程序代码中嵌入访问密钥",
+          "为 AWS 上的工作负载使用 IAM 角色",
+          "向所有开发人员授予管理员权限"
+        ],
+        "skillLabel": "IAM 最佳实践"
+      },
+      "AWS-D-066": {
+        "stem": "数千个工厂传感器需要安全连接到 AWS，通过 MQTT 发布遥测数据，并通过规则将消息路由到其他服务。应使用哪项服务？",
+        "explanation": "IoT Core 通过 MQTT 等协议将设备安全地连接到 AWS，并使用规则将其消息路由到其他服务。SNS 是面向应用程序的发布/订阅通知服务，不负责管理设备连接或设备身份。",
+        "options": [
+          "AWS IoT Core",
+          "Amazon SNS",
+          "Amazon SQS",
+          "AWS Direct Connect"
+        ],
+        "skillLabel": "AWS IoT Core"
+      },
+      "AWS-D-067": {
+        "stem": "一家公司发现另一个 AWS 账户中的 Amazon EC2 实例向其服务器发送垃圾邮件并进行端口扫描。公司应向谁报告？",
+        "explanation": "AWS 滥用行为处理团队（AWS 信任与安全团队）负责调查有关使用 AWS 资源发送垃圾邮件、扫描端口、实施 DDoS 攻击或进行其他滥用活动的举报。AWS Health Dashboard 显示影响你自己账户的服务事件，不受理滥用举报。",
+        "options": [
+          "AWS Concierge 支持团队",
+          "AWS Health Dashboard",
+          "AWS 滥用行为处理团队",
+          "技术客户经理"
+        ],
+        "skillLabel": "AWS 滥用行为处理团队"
+      },
+      "AWS-D-068": {
+        "stem": "一家公司要启动一个短期项目，使用量难以预测，不能中断，也不允许做任何长期承诺。哪种定价模式符合要求？",
+        "explanation": "按需实例无需做出承诺，会一直运行到公司主动停止为止，适合用量难以预测的短期工作负载。Savings Plans 和预留实例要求承诺一年或三年，Spot 实例可能中断。",
+        "options": [
+          "Spot 实例",
+          "三年期预留实例",
+          "Compute Savings Plans",
+          "按需实例"
+        ],
+        "skillLabel": "EC2 定价模式"
+      },
+      "AWS-D-069": {
+        "stem": "一家公司内部缺乏安全专业知识，想请专家协助设计和构建云安全架构。哪些选项能提供这种直接协助？（选择两项。）",
+        "explanation": "AWS 专业服务和 AWS 合作伙伴网络中的咨询公司可派出专家与客户共同设计和实施解决方案。Trusted Advisor 提供安全建议，容易误选，但其自动检查不会设计或构建解决方案。re:Post 只提供社区解答。",
+        "options": [
+          "AWS 专业服务",
+          "AWS Trusted Advisor",
+          "AWS 咨询合作伙伴",
+          "AWS Artifact",
+          "AWS re:Post"
+        ],
+        "skillLabel": "安全支持"
+      },
+      "AWS-D-070": {
+        "stem": "前端开发人员缺乏后端经验，希望快速构建、托管和部署全栈 Web 和移动应用，并内置身份验证和 CI/CD 功能。哪项服务最合适？",
+        "explanation": "Amplify 为前端开发人员提供开发工具并代为托管应用，帮助他们构建、连接和部署全栈 Web 和移动应用。AppSync 只提供托管式 GraphQL API 层，Device Farm 用于在真实设备上测试应用程序。",
+        "options": [
+          "AWS AppSync",
+          "AWS Amplify",
+          "AWS Device Farm",
+          "Amazon API Gateway"
+        ],
+        "skillLabel": "AWS Amplify"
+      }
+    },
+    "stimuli": {}
+  },
+  "copy": {
+    "name": "AWS 云从业者模拟考试",
+    "shortName": "AWS CCP",
+    "fullName": "AWS Certified Cloud Practitioner 认证考试 (CLF-C02)",
+    "tagline": "90 分钟内完成 65 道题，包含与 CLF-C02 考试类似的双选题和三选题。",
+    "domainLabels": {
+      "cloudConcepts": "云概念",
+      "securityCompliance": "安全与合规",
+      "technologyServices": "云技术与服务",
+      "billingPricing": "账单、定价与支持"
+    },
+    "goalNotes": {
+      "70": "接近预估及格线",
+      "75": "略高于预估及格线",
+      "80": "建议目标，留有一定余地",
+      "85": "可以考虑预约考试",
+      "90": "掌握得非常好"
+    },
+    "testLength": "1 小时 30 分钟",
+    "copy": {
+      "heroSubs": [
+        "先分项练习，再完成整套模拟试题。",
+        "先掌握各组练习的知识点。",
+        "参加第 1 次模拟考试，了解自己的水平。",
+        "争取在两次模拟考试中都达到目标分数。",
+        "已达到目标，可以预约 AWS 云从业者考试了。"
+      ],
+      "sourceLine": "各考点的题量占比参考 AWS Certified Cloud Practitioner (CLF-C02) 考试指南。服务名称和功能以 2026 年为准。Tigertest 与 Amazon Web Services 无隶属或合作关系。",
+      "scoreNote": "本模拟考试按答对题目的百分比计分，建议将目标定为 80%。AWS 采用 100 至 1000 分的换算分制，及格分数为 700 分，对应的正确率并不固定。"
+    },
+    "compositeName": "正确率",
+    "sections": [
+      {
+        "name": "云从业者 CLF-C02",
+        "shortName": "CLF-C02",
+        "directions": "请在 90 分钟内完成 65 道题，内容涵盖 CLF-C02 的四大领域。多选题会注明应选几项。你可以标记题目，稍后再回来作答。"
+      }
+    ],
+    "drills": [
+      {
+        "name": "云概念",
+        "blurb": "云计算的优势、AWS Well-Architected Framework 和云迁移。"
+      },
+      {
+        "name": "安全与合规",
+        "blurb": "责任共担、网络控制、加密和审计工具。"
+      },
+      {
+        "name": "基础设施与应用程序",
+        "blurb": "如何选择计算、网络、部署和应用程序服务。"
+      },
+      {
+        "name": "账单与定价",
+        "blurb": "定价模式、成本管理工具和支持计划。"
+      },
+      {
+        "name": "身份与访问",
+        "blurb": "IAM 角色、账户权限、凭证和登录安全。"
+      },
+      {
+        "name": "存储、分析与人工智能",
+        "blurb": "如何存储、保护和分析数据，以及如何选择 AWS 人工智能服务。"
+      }
+    ],
+    "tests": [
+      {
+        "name": "模拟考试 1"
+      },
+      {
+        "name": "模拟考试 2"
+      }
+    ],
+    "benefits": [
+      "AWS CCP 模拟考试 2，题目仅在这套试卷中出现",
+      "账单与定价专项练习",
+      "身份与访问专项练习",
+      "存储、分析与人工智能专项练习",
+      "Tigertest 其他所有考试的后续练习和模拟试卷",
+      "一次付费，无需订阅"
+    ]
+  }
+}

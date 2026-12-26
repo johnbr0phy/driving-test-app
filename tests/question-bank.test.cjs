@@ -158,3 +158,19 @@ test('an expired credential never reuses Premium and a fresh token recovers', as
   assert.equal(failed.unchanged, undefined);
   assert.deepEqual(await read(repeat, valid), { unchanged: true });
 });
+
+test('Chinese V2 requests cannot reuse a paid or English revision for guest practice', async () => {
+  const { v2BankRequest } = require('../lib/fetchQuestionBank.ts');
+  for (const id of ['az900', 'sc900', 'aws']) {
+    const request = v2BankRequest(id, 'zh');
+    const original = await read(v2BankRequest(id, 'en'));
+    const paid = await read(request, { authorization: 'Bearer valid' });
+    const guest = await read({ ...request, revision: paid.revision });
+    assert.equal(guest.bank.localizedCopy.language, 'zh');
+    assert.ok(paid.bank.questions.every(q => !q.redacted));
+    assert.notEqual(guest.revision, original.revision);
+    assert.deepEqual(guest.bank.questions.filter(q => q.redacted), original.bank.questions.filter(q => q.redacted));
+    assert.ok(guest.bank.questions.some(q => q.redacted));
+    assert.deepEqual(await read({ ...request, revision: paid.revision }, { authorization: 'Bearer valid' }), { unchanged: true });
+  }
+});

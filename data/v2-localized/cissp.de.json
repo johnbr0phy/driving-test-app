@@ -1,0 +1,2611 @@
+{
+  "overlay": {
+    "questions": {
+      "CISSP-T1-001": {
+        "stem": "Ein Arbeitgeber drängt einen CISSP, die Sicherheit der Steuerung eines Wasserversorgers zu bescheinigen. Der CISSP kennt jedoch Mängel, die die Öffentlichkeit gefährden könnten. Welcher ISC2-Grundsatz hat Vorrang?",
+        "explanation": "Die Grundsätze gelten in ihrer Reihenfolge. Der Schutz der Gesellschaft und der Infrastruktur steht an erster Stelle. Die Pflicht gegenüber dem Arbeitgeber als Auftraggeber steht an dritter Stelle und rechtfertigt es daher nicht, eine Gefahr für die öffentliche Sicherheit zu verschweigen.",
+        "skillLabel": "Ethikkodex",
+        "options": [
+          "Ehrenhaft, ehrlich, gerecht, verantwortungsvoll und gesetzestreu handeln",
+          "Die Gesellschaft, das Gemeinwohl, das notwendige öffentliche Vertrauen und die Infrastruktur schützen",
+          "Den Berufsstand fördern und schützen",
+          "Auftraggebern sorgfältig und kompetent dienen"
+        ]
+      },
+      "CISSP-T1-002": {
+        "stem": "Ein System verbietet einem für „Geheim“ zugelassenen Subjekt, Informationen in eine niedriger eingestufte Datei der Stufe „Vertraulich“ zu schreiben. Aus welchem Modell stammt diese Regel?",
+        "explanation": "Bell-LaPadula schützt die Vertraulichkeit durch das Verbot, auf höheren Stufen zu lesen (einfache Sicherheitseigenschaft) und auf niedrigeren zu schreiben (Sterneigenschaft). Biba schützt die Integrität und kehrt die Richtungen um.",
+        "skillLabel": "Bell-LaPadula",
+        "options": [
+          "Biba",
+          "Bell-LaPadula",
+          "Brewer-Nash",
+          "Clark-Wilson"
+        ]
+      },
+      "CISSP-T1-003": {
+        "stem": "Auf welcher OSI-Schicht entscheiden Router anhand von IP-Adressen über die Weiterleitung?",
+        "explanation": "Router verwenden logische Adressen auf Schicht 3, der Vermittlungsschicht. Switches leiten auf Schicht 2 anhand von MAC-Adressen weiter. TCP und UDP gehören zu Schicht 4.",
+        "skillLabel": "OSI-Modell",
+        "options": [
+          "Sitzungsschicht",
+          "Sicherungsschicht",
+          "Transportschicht",
+          "Vermittlungsschicht"
+        ]
+      },
+      "CISSP-T1-004": {
+        "stem": "Ein Prüfer bewertet vier Anmeldekonzepte. Welches bietet tatsächlich eine Mehrfaktorauthentifizierung?",
+        "explanation": "MFA erfordert Faktoren aus verschiedenen Kategorien wie Wissen, Besitz oder körperlichen Merkmalen. Passwort und Sicherheitsantwort beruhen beide auf Wissen, zwei biometrische Merkmale beide auf körperlichen Eigenschaften.",
+        "skillLabel": "Authentifizierungsfaktoren",
+        "options": [
+          "Eine PIN und eine Passphrase",
+          "Ein Passwort und ein Code von einem Hardwaretoken",
+          "Ein Fingerabdruck und ein Handflächenscan",
+          "Ein Passwort und die Antwort auf eine Sicherheitsfrage"
+        ]
+      },
+      "CISSP-T1-005": {
+        "stem": "Das Sicherheitsteam bestätigt, dass ein Angreifer gerade Daten von einem Dateiserver kopiert. Was sollte das Team ZUERST tun?",
+        "explanation": "Nach Erkennung und erster Reaktion begrenzt die Eindämmung den Schaden. Ein Neuaufbau vernichtet Beweise und erfolgt erst nach Eindämmung und Analyse. Die Auswertung der Erkenntnisse kommt zuletzt.",
+        "skillLabel": "Prioritäten bei Vorfällen",
+        "options": [
+          "Den Bericht über gewonnene Erkenntnisse schreiben",
+          "Die Presse informieren, bevor die Nachricht durchsickert",
+          "Den Server löschen und aus einem nachweislich sauberen Abbild neu aufsetzen, um den Angreifer zu entfernen",
+          "Den Vorfall durch Isolieren des betroffenen Servers eindämmen"
+        ]
+      },
+      "CISSP-T1-006": {
+        "stem": "Ein Sicherheitsmanager plant einen Penetrationstest der öffentlich erreichbaren Systeme des Unternehmens. Was muss er ZUERST einholen?",
+        "explanation": "Ohne schriftliche Genehmigung einer befugten Person kann der Test rechtswidrig sein. Umfang und Einsatzregeln schützen zudem Produktivsysteme und legen fest, was die Tester tun dürfen.",
+        "skillLabel": "Genehmigung von Penetrationstests",
+        "options": [
+          "Eine Liste bekannter Schwachstellen aus dem letzten Scan",
+          "Die Zustimmung jedes Administrators der zu prüfenden Systeme per E-Mail",
+          "Eine schriftliche Genehmigung der Geschäftsleitung mit Umfang und Einsatzregeln",
+          "Exploit-Code für die betroffenen Systeme"
+        ]
+      },
+      "CISSP-T1-007": {
+        "stem": "Wer trägt die letzte Verantwortung für die Einstufung einer Kundendatenbank?",
+        "explanation": "Der Dateneigentümer, meist eine Führungskraft des Fachbereichs, verantwortet die Daten und legt ihre Klassifizierung fest. Datenverwalter wie Datenbankadministratoren setzen den geforderten Schutz um.",
+        "skillLabel": "Datenrollen",
+        "options": [
+          "Der Sicherheitsanalyst",
+          "Der Datenverwalter (Data Custodian)",
+          "Der Datenbankadministrator",
+          "Der Dateneigentümer (Data Owner)"
+        ]
+      },
+      "CISSP-T1-008": {
+        "stem": "Wann lässt sich Sicherheit bei einer neuen Anwendung am KOSTENGÜNSTIGSTEN berücksichtigen?",
+        "explanation": "Fehler in der Anforderungs- und Entwurfsphase zu beheben kostet deutlich weniger als bei einer Entdeckung im Test oder Betrieb. Sicherheitsanforderungen sollten zusammen mit funktionalen Anforderungen festgelegt werden.",
+        "skillLabel": "Sicherheit im SDLC",
+        "options": [
+          "Beim ersten Penetrationstest der fertigen Anwendung",
+          "Direkt nach dem Produktivstart",
+          "Beim Abnahmetest durch die Benutzer",
+          "Bei der Definition der Anforderungen"
+        ]
+      },
+      "CISSP-T1-009": {
+        "stem": "Nach einem Sicherheitsvorfall soll ein Unternehmen der Aufsicht nachweisen, dass es regelmäßig die tatsächliche Einhaltung seiner Patchrichtlinie geprüft hat. Was soll es belegen?",
+        "explanation": "Due Care bedeutet, angemessene Maßnahmen wie eine Patchrichtlinie zu ergreifen. Due Diligence umfasst die laufende Untersuchung und Überprüfung, ob diese Maßnahmen umgesetzt sind und wirken.",
+        "skillLabel": "Due Care und Due Diligence",
+        "options": [
+          "Due Care",
+          "Funktionstrennung",
+          "Risikoübertragung",
+          "Due Diligence"
+        ]
+      },
+      "CISSP-T1-010": {
+        "stem": "Ein Fertigungssystem muss verhindern, dass ungeprüfte Sensordaten vertrauenswürdige Produktionsdaten verfälschen. Welches Modell eignet sich dafür am BESTEN?",
+        "explanation": "Biba ist ein Integritätsmodell. Das Schreibverbot nach oben schützt Daten hoher Integrität vor Quellen niedriger Integrität. Das Leseverbot nach unten verhindert, dass vertrauenswürdige Subjekte sich auf Daten niedriger Integrität stützen.",
+        "skillLabel": "Biba",
+        "options": [
+          "Brewer-Nash sperrt den Zugriff nach einem Interessenkonflikt",
+          "Bell-LaPadula verbietet das Lesen auf einer höheren Stufe",
+          "Biba verbietet das Schreiben auf einer höheren Integritätsstufe",
+          "Take-Grant verfolgt die Übertragung von Rechten zwischen Subjekten"
+        ]
+      },
+      "CISSP-T1-011": {
+        "stem": "Ein Unternehmen verbindet zwei Büros über das Internet mit IPsec. Auch die ursprünglichen IP-Header sollen wie die Nutzdaten verborgen bleiben. Welche Konfiguration passt?",
+        "explanation": "ESP bietet Vertraulichkeit. Der Tunnelmodus kapselt das gesamte ursprüngliche Paket samt Headern in einem neuen Paket und eignet sich für VPNs zwischen Gateways. AH authentifiziert ohne Verschlüsselung.",
+        "skillLabel": "IPsec-Modi",
+        "options": [
+          "ESP im Transportmodus",
+          "ESP im Tunnelmodus",
+          "AH im Transportmodus",
+          "AH im Tunnelmodus"
+        ]
+      },
+      "CISSP-T1-012": {
+        "stem": "Ein Rechenzentrum nutzt einen Fingerabdruckleser. Die Leitung befürchtet vor allem, dass Unbefugte zugelassen werden. Welche Rate ist zu minimieren?",
+        "explanation": "Falschakzeptanz lässt Unbefugte hinein und ist in Hochsicherheitsbereichen besonders gefährlich. Eine niedrigere Falschakzeptanzrate (FAR) erhöht meist die Falschrückweisungsrate (FRR), was berechtigte Nutzer behindert.",
+        "skillLabel": "Biometrie",
+        "options": [
+          "Gleichfehlerrate",
+          "Falschrückweisungsrate (Fehler Typ I)",
+          "Fehlerrate bei der Erfassung",
+          "Falschakzeptanzrate (Fehler Typ II)"
+        ]
+      },
+      "CISSP-T1-013": {
+        "stem": "Ordne diese Schritte des Vorfallmanagements in der Reihenfolge des CISSP-Prüfungsplans.",
+        "explanation": "Der Prüfungsplan nennt Erkennung, Reaktion, Schadensbegrenzung, Berichterstattung, Wiederherstellung, Ursachenbehebung und Auswertung der Erkenntnisse. Die Berichterstattung läuft parallel und entfällt hier.",
+        "skillLabel": "Schritte des Vorfallmanagements",
+        "options": [
+          "Schadensbegrenzung",
+          "Reaktion",
+          "Ursachenbehebung",
+          "Wiederherstellung",
+          "Auswertung der Erkenntnisse",
+          "Erkennung"
+        ]
+      },
+      "CISSP-T1-014": {
+        "stem": "Für möglichst hohe Abdeckung in zwei Wochen erläutert ein Unternehmen seinen Testern die gesamte Architektur und übergibt die Entwurfsunterlagen der Anwendung. Welche Perspektive wählt es?",
+        "explanation": "Vollständige Kenntnisse kennzeichnen einen White-Box-Test in bekannter Umgebung. Das ermöglicht effiziente und gründliche Tests. Black-Box-Tester beginnen wie externe Angreifer ohne Vorwissen.",
+        "skillLabel": "Testperspektiven",
+        "options": [
+          "Gray Box (teilweise bekannte Umgebung)",
+          "Blindtest ohne Vorankündigung an die Belegschaft",
+          "Black Box (unbekannte Umgebung)",
+          "White Box (bekannte Umgebung)"
+        ]
+      },
+      "CISSP-T1-015": {
+        "stem": "Ein Unternehmen hat seine Informationen noch nie klassifiziert. Was sollte der Sicherheitsmanager ZUERST tun?",
+        "explanation": "Eine Klassifizierung setzt voraus, dass die vorhandenen Werte und ihre Eigentümer bekannt sind. Werkzeuge und Kontrollen werden ausgewählt, sobald die Werte und ihre Einstufung feststehen.",
+        "skillLabel": "Erster Schritt der Klassifizierung",
+        "options": [
+          "Sofort alle Dateiserver und Datenbanken verschlüsseln",
+          "Ein Werkzeug zur Verhinderung von Datenverlust kaufen, um Dateifreigaben zu prüfen",
+          "Bis zur jeweiligen Prüfung jedes Dokument und jede Dateifreigabe als vertraulich kennzeichnen",
+          "Informationswerte inventarisieren und ihre Eigentümer ermitteln"
+        ]
+      },
+      "CISSP-T1-016": {
+        "stem": "Welche Maßnahme schützt am WIRKSAMSTEN vor SQL-Injection?",
+        "explanation": "Bei parametrisierten Abfragen bleiben Benutzereingaben Daten und werden nicht als SQL ausgeführt. Verborgene Fehler und geänderte Ports erschweren die Anpassung von Angriffen nur geringfügig.",
+        "skillLabel": "SQL-Injection",
+        "options": [
+          "Parametrisierte Abfragen mit gebundenen Variablen",
+          "Datenbankfehlermeldungen vor Nutzern verbergen",
+          "Die Datenbank auf einem unüblichen Port betreiben",
+          "Ruhende Datenbankdateien verschlüsseln"
+        ]
+      },
+      "CISSP-T1-017": {
+        "stem": "Ein neuer CISO stellt fest, dass der IT-Betriebsleiter Sicherheitsprojekte genehmigt und zugleich das Budget für die Verfügbarkeit verantwortet. Was sollte der CISO ZUERST tun?",
+        "explanation": "Die Geschäftsleitung muss die Sicherheit durch Governance steuern. Bei einer Stelle mit konkurrierenden Zielen besteht ein Interessenkonflikt. Die Struktur hat Vorrang vor Budgetänderungen oder der Prüfung früherer Entscheidungen.",
+        "skillLabel": "Governance",
+        "options": [
+          "Eine Governance-Struktur vorschlagen, in der die Geschäftsleitung Sicherheitsprioritäten festlegt",
+          "Das Sicherheitsbudget ohne Rücksprache auf die eigene Kostenstelle übertragen",
+          "Die Interne Revision alle vom IT-Betriebsleiter genehmigten Kontrollen prüfen lassen",
+          "Alle Sicherheitsprojekte bis zur Ablösung des IT-Betriebsleiters stoppen"
+        ]
+      },
+      "CISSP-T1-018": {
+        "stem": "Eine Beratung muss verhindern, dass ein Analyst nach Einsicht in die Daten einer Bank auf die Daten einer konkurrierenden Bank zugreift. Welches Modell passt?",
+        "explanation": "Brewer-Nash, auch Chinese-Wall-Modell genannt, passt Zugriffsrechte dynamisch an bisherige Zugriffe eines Subjekts an, um Interessenkonflikte zu verhindern.",
+        "skillLabel": "Brewer-Nash",
+        "options": [
+          "Graham-Denning",
+          "Biba",
+          "Brewer-Nash",
+          "Clark-Wilson"
+        ]
+      },
+      "CISSP-T1-019": {
+        "stem": "Welche Firewall verfolgt den Verbindungszustand und erlaubt Rückverkehr nur für intern gestartete Sitzungen?",
+        "explanation": "Eine zustandsbehaftete Firewall führt eine Tabelle aktiver Verbindungen und erlaubt Antworten, die zu einer bestehenden Sitzung passen. Ein statischer Paketfilter bewertet jedes Paket einzeln.",
+        "skillLabel": "Firewalltypen",
+        "options": [
+          "Circuit-Level-Proxy",
+          "Statischer Paketfilter",
+          "Stateful-Inspection-Firewall",
+          "Physische Netztrennung (Air Gap)"
+        ]
+      },
+      "CISSP-T1-020": {
+        "stem": "Der Zugriff auf Krankenakten hängt von der Tätigkeit des Benutzers, der Station des Patienten und der Tageszeit ab. Welches Modell ist das?",
+        "explanation": "ABAC wertet Richtlinien anhand von Attributen des Subjekts, des Objekts und der Umgebung wie Abteilung, Station und Uhrzeit aus. Bei RBAC entscheidet allein die Rolle.",
+        "skillLabel": "Zugriffskontrollmodelle",
+        "options": [
+          "Obligatorische Zugriffskontrolle",
+          "Rollenbasierte Zugriffskontrolle",
+          "Attributbasierte Zugriffskontrolle",
+          "Benutzerbestimmbare Zugriffskontrolle"
+        ]
+      },
+      "CISSP-T1-021": {
+        "stem": "Warum wird bei einer beschlagnahmten Festplatte die Beweismittelkette dokumentiert?",
+        "explanation": "Die Beweismittelkette dokumentiert, wer wann und warum mit dem Beweismittel umging. Lücken können zur Unzulässigkeit als Beweismittel führen.",
+        "skillLabel": "Beweismittelkette",
+        "options": [
+          "Um die Arbeitsstunden der Analysten an der Festplatte zu erfassen",
+          "Um die kontrollierte, unveränderte Verwahrung des Beweismittels von der Sicherung bis zum Gericht nachzuweisen",
+          "Um alle Dateien und Ordner aufzulisten, die der Analyst für fallrelevant hält",
+          "Um den Kaufpreis der Festplatte für die Versicherung festzuhalten"
+        ]
+      },
+      "CISSP-T1-022": {
+        "stem": "Monatliche Netzwerkscans zeigen bei den Servern keine Auffälligkeiten. Konfigurationsprüfungen finden dort aber wiederholt veraltete Bibliotheken und unsichere lokale Einstellungen. Was sollte die Leitung ändern?",
+        "explanation": "Scans ohne Anmeldung sehen nur, was im Netz sichtbar ist. Authentifizierte Scans lesen nach der Anmeldung installierte Versionen und lokale Einstellungen aus und erkennen so fehlende Patches und schwache Konfigurationen zuverlässig.",
+        "skillLabel": "Authentifizierte Scans",
+        "options": [
+          "Sich stattdessen auf Patchhinweise des Herstellers verlassen",
+          "Den Scanner nur die vom Firewallteam gemeldeten offenen Ports prüfen lassen",
+          "Authentifizierte Scans mit Anmeldung und Prüfung der installierten Software durchführen",
+          "Die Scanhäufigkeit zur Entlastung des Netzes senken"
+        ]
+      },
+      "CISSP-T1-023": {
+        "stem": "Welches Dokument legt fest, WAS die Geschäftsleitung verlangt und WARUM, ohne die Umsetzung durch Beschäftigte zu beschreiben?",
+        "explanation": "Eine Richtlinie formuliert die übergeordnete Absicht der Leitung. Standards und Basiskonfigurationen machen konkrete verbindliche Vorgaben, Verfahrensanweisungen nennen einzelne Schritte und Leitfäden geben Empfehlungen.",
+        "skillLabel": "Richtlinienhierarchie",
+        "options": [
+          "Basiskonfiguration",
+          "Leitfaden",
+          "Richtlinie",
+          "Verfahrensanweisung"
+        ]
+      },
+      "CISSP-T1-024": {
+        "stem": "Welche Maßnahme schützt Daten während der Verarbeitung am UNMITTELBARSTEN?",
+        "explanation": "Daten in Nutzung werden im Arbeitsspeicher verarbeitet. Dort schützen sie Enklaven oder vertrauenswürdige Ausführungsumgebungen. TLS schützt Daten bei der Übertragung, Festplatten- oder Bandverschlüsselung schützt ruhende Daten.",
+        "skillLabel": "Datenzustände",
+        "options": [
+          "Extern gelagerte verschlüsselte Sicherungsbänder",
+          "TLS 1.3 zwischen Client und Webserver",
+          "Vollständige Festplattenverschlüsselung des Datenbankservers mit Schlüsseln in einem separaten Tresor",
+          "Eine vertrauenswürdige Ausführungsumgebung, die den Speicher während der Verarbeitung isoliert"
+        ]
+      },
+      "CISSP-T1-025": {
+        "stem": "Ein Forum zeigt Nutzerbeiträge ohne Ausgabekodierung an. Ein Angreifer veröffentlicht ein Skript, das in den Browsern anderer Nutzer läuft. Welche Maßnahme behebt die Ursache?",
+        "explanation": "Gespeichertes XSS entsteht, wenn nicht vertrauenswürdige Inhalte als Code interpretiert werden. Eine zum Kontext (HTML, Attribut, JavaScript) passende Ausgabekodierung lässt sie als Text erscheinen. Eingabevalidierung und eine Content Security Policy ergänzen den Schutz.",
+        "skillLabel": "Cross-Site-Scripting",
+        "options": [
+          "Beiträge in einer verschlüsselten Datenbank mit täglicher Sicherung speichern",
+          "Konten nach fehlgeschlagenen Anmeldungen sperren",
+          "HTTPS auf jeder Seite des Forums verlangen",
+          "Nutzerinhalte passend zum Ausgabekontext kodieren"
+        ]
+      },
+      "CISSP-T1-026": {
+        "stem": "Stürzt die Regelverarbeitung einer Firewall ab, blockiert sie bis zur Wiederherstellung sämtlichen Verkehr. Welchem Prinzip folgt das?",
+        "explanation": "Bei einem sicheren Ausfall (Fail Closed) bleibt das System in einem sicheren Zustand. Eine Firewall sperrt dann den Verkehr, damit er nicht ungeprüft passiert.",
+        "skillLabel": "Sichere Entwurfsprinzipien",
+        "options": [
+          "Mehrschichtige Verteidigung",
+          "Funktionstrennung",
+          "Einfachheit",
+          "Sicherer Zustand bei Ausfall"
+        ]
+      },
+      "CISSP-T1-027": {
+        "stem": "Nach einem Ransomware-Ausbruch auf einem Büro-PC wurden auch die Zahlungsserver infiziert. Was sollte der Sicherheitsarchitekt ZUERST empfehlen, um künftige Ausbreitung einzugrenzen?",
+        "explanation": "Segmentierung und Zugriffskontrollen zwischen Zonen verhindern seitliche Ausbreitung. In einem flachen Netz kann Schadsoftware von jedem kompromittierten Endgerät kritische Systeme erreichen.",
+        "skillLabel": "Segmentierung",
+        "options": [
+          "Die Zahlungsserver in dasselbe VLAN wie die PCs verschieben",
+          "Das Netz segmentieren und die Zahlungsserver in einer zugriffsbeschränkten Zone unterbringen",
+          "Die Büro-PCs durch neuere Modelle ersetzen",
+          "Die Bandbreite zwischen Büronetz und Rechenzentrumsservern erhöhen"
+        ]
+      },
+      "CISSP-T1-028": {
+        "stem": "In welchem Modell entscheidet das System anstelle des Dateneigentümers über den Zugriff, indem es die Freigabestufe eines Subjekts mit der Kennzeichnung eines Objekts vergleicht?",
+        "explanation": "MAC erzwingt die richtliniengemäße Einstufung. Nutzer können Zugriffsrechte nicht nach eigenem Ermessen weitergeben. DAC erlaubt Eigentümern die Vergabe von Rechten wie bei Dateiberechtigungen.",
+        "skillLabel": "Obligatorische Zugriffskontrolle",
+        "options": [
+          "Obligatorische Zugriffskontrolle",
+          "Regelbasierte Zugriffskontrolle",
+          "Rollenbasierte Zugriffskontrolle",
+          "Benutzerbestimmbare Zugriffskontrolle"
+        ]
+      },
+      "CISSP-T1-029": {
+        "stem": "Welche Beweismittel sind bei einer Untersuchung im laufenden Betrieb ZUERST zu sichern?",
+        "explanation": "Die flüchtigsten Beweise werden zuerst gesichert. Beim Ausschalten geht der RAM-Inhalt verloren, während Festplattendaten, Sicherungen und Papier erhalten bleiben.",
+        "skillLabel": "Reihenfolge nach Flüchtigkeit",
+        "options": [
+          "Dateien auf der Festplatte",
+          "Sicherungsbänder im Tresor",
+          "Ausgedruckte Protokolle im Serverraum",
+          "Inhalt des Arbeitsspeichers"
+        ]
+      },
+      "CISSP-T1-030": {
+        "stem": "Ein Serverraum im Wert von 400.000 US-Dollar hat bei Überschwemmung einen Expositionsfaktor von 25 %. Alle 10 Jahre wird eine Überschwemmung erwartet. Wie hoch ist der erwartete jährliche Verlust?",
+        "explanation": "Der erwartete Einzelverlust beträgt SLE = Vermögenswert × Expositionsfaktor = 400.000 × 0,25 = 100.000. Jährlich ergibt sich ALE = SLE × ARO = 100.000 × 0,1 = 10.000.",
+        "skillLabel": "Quantitative Risikobewertung",
+        "options": [
+          "1.000 US-Dollar",
+          "100.000 US-Dollar",
+          "10.000 US-Dollar",
+          "40.000 US-Dollar"
+        ]
+      },
+      "CISSP-T1-031": {
+        "stem": "Welches Verfahren prüft Verfügbarkeit und Antwortzeit einer Anwendung durch zeitgesteuerte, skriptbasierte Benutzeraktionen?",
+        "explanation": "Synthetisches Monitoring führt skriptgesteuerte Transaktionen auch ohne echte Nutzer aus. Real User Monitoring erfasst passiv, wie echte Nutzer die Anwendung erleben.",
+        "skillLabel": "Synthetische Transaktionen",
+        "options": [
+          "Fuzz-Tests",
+          "Überwachung echter Benutzeraktivitäten",
+          "Statische Codeanalyse",
+          "Überwachung synthetischer Transaktionen"
+        ]
+      },
+      "CISSP-T1-032": {
+        "stem": "Eine Kontrolle kostet jährlich 30.000 US-Dollar und senkt den erwarteten Jahresverlust (ALE) eines Risikos von 50.000 auf 15.000 US-Dollar. Wie sollte die Leitung rein finanziell entscheiden?",
+        "explanation": "Der Wert einer Schutzmaßnahme ergibt sich aus dem bisherigen ALE abzüglich des neuen ALE und der jährlichen Kosten. 50.000 − 15.000 − 30.000 = 5.000 ergibt einen positiven Wert. Ein Restrisiko bleibt immer.",
+        "skillLabel": "Wirtschaftlichkeit von Kontrollen",
+        "options": [
+          "Die Kontrolle lohnt sich, da der jährliche Nutzen von 35.000 US-Dollar die Kosten übersteigt",
+          "Eine Bewertung ist erst nach Erstellung einer qualitativen Risikomatrix durch den Fachbereich möglich",
+          "Die Kontrolle lohnt sich nur, wenn sie das Risiko vollständig beseitigt",
+          "Die Kontrolle lohnt sich wegen des Restrisikos von 15.000 US-Dollar nicht"
+        ]
+      },
+      "CISSP-T1-033": {
+        "stem": "Welche Aussage beschreibt eine Zero-Trust-Architektur am BESTEN?",
+        "explanation": "Zero Trust beseitigt implizites Vertrauen aufgrund des Netzstandorts. Jede Anfrage wird anhand von Identität, Gerät und Kontext authentifiziert und autorisiert. Dabei gelten minimale Rechte und laufende Überwachung.",
+        "skillLabel": "Zero Trust",
+        "options": [
+          "Nutzer im internen Netz genießen Vertrauen, sobald sie die Netzgrenze passiert haben",
+          "Eine starke Firewall an der Netzgrenze macht interne Segmentierung überflüssig",
+          "Da der gesamte Verkehr verschlüsselt ist, entfällt weitere Authentifizierung",
+          "Jede Zugriffsanfrage wird unabhängig vom Herkunftsnetz ausdrücklich geprüft"
+        ]
+      },
+      "CISSP-T1-034": {
+        "stem": "Welche Konfiguration bietet den STÄRKSTEN Schutz für ein Firmen-WLAN?",
+        "explanation": "WPA3-Enterprise authentifiziert jeden Benutzer über 802.1X und einen RADIUS-Server. Dadurch lässt sich der Zugang einzeln entziehen. Gemeinsame Passphrasen, WEP und verborgene SSIDs bieten schwachen Schutz.",
+        "skillLabel": "WLAN-Sicherheit",
+        "options": [
+          "WEP mit MAC-Adressfilterung",
+          "WPA3-Enterprise mit 802.1X-Authentifizierung",
+          "Ein offenes Netz mit verborgener SSID",
+          "WPA2-Personal mit langer gemeinsamer Passphrase"
+        ]
+      },
+      "CISSP-T1-035": {
+        "stem": "Beschäftigte sollen sich mit ihren Firmenzugangsdaten am Webportal eines Partners anmelden. Ein XML-basierter Standard soll dabei Aussagen des Identitätsanbieters übermitteln. Welcher Standard passt?",
+        "explanation": "Bei SAML 2.0 tauschen Identitäts- und Dienstanbieter XML-Assertions zur Einmalanmeldung im Browser aus. OAuth 2.0 dient der delegierten Autorisierung und bietet allein keine Authentifizierung.",
+        "skillLabel": "Föderation",
+        "options": [
+          "OAuth 2.0 allein",
+          "LDAP",
+          "SAML 2.0",
+          "RADIUS"
+        ]
+      },
+      "CISSP-T1-036": {
+        "stem": "Wie sollte ein Analyst das Laufwerk eines Verdächtigen untersuchen?",
+        "explanation": "Ein Schreibblocker verhindert Änderungen am Original. Der Vergleich der Hashwerte von Abbild und Original belegt ihre Übereinstimmung. Die Analyse erfolgt an der Kopie.",
+        "skillLabel": "Forensische Abbilder",
+        "options": [
+          "Vom Laufwerk des Verdächtigen starten und die Dateien direkt durchsuchen",
+          "Das Originallaufwerk zuerst mit einem Antivirenprogramm bereinigen",
+          "Nur den Dokumentenordner zur Prüfung am Arbeitsplatz des Analysten auf einen USB-Stick kopieren",
+          "Mit einem Schreibblocker ein bitgenaues Abbild erstellen und an einer verifizierten Kopie arbeiten"
+        ]
+      },
+      "CISSP-T1-037": {
+        "stem": "Ein Unternehmen gibt geleaste Laptops zurück, deren SSDs vertrauliche Daten enthielten. Welches Löschverfahren ist am ZUVERLÄSSIGSTEN, wenn die Laufwerke nutzbar bleiben sollen?",
+        "explanation": "Durch die Verschleißverteilung auf SSDs können beim Überschreiben Blöcke ausgelassen werden. Entmagnetisierung wirkt bei Flashspeicher nicht. Die Vernichtung des Schlüssels eines vollständig verschlüsselten Laufwerks verhindert die Datenwiederherstellung und erlaubt die Wiederverwendung.",
+        "skillLabel": "Sicheres Löschen von Datenträgern",
+        "options": [
+          "Jedes Laufwerk mit einem starken Magnetfeld entmagnetisieren",
+          "Partitionen löschen und jedes Laufwerk neu formatieren",
+          "Mit einem Datenträgerprogramm jeden Block jedes Laufwerks einmal mit Nullen überschreiben",
+          "Vollständig verschlüsselte Laufwerke kryptografisch löschen"
+        ]
+      },
+      "CISSP-T1-038": {
+        "stem": "Ein Team nutzt für sein Produkt Dutzende Open-Source-Bibliotheken. Wie verwaltet es deren Schwachstellen am BESTEN?",
+        "explanation": "SCA-Werkzeuge erfassen Fremdkomponenten in einer Softwarestückliste (SBOM) und gleichen diese mit Schwachstellendatenbanken ab. So lassen sich anfällige Versionen erkennen und aktualisieren.",
+        "skillLabel": "Analyse von Softwarekomponenten",
+        "options": [
+          "Nach Auslieferung auf Bibliotheksupdates verzichten",
+          "Software Composition Analysis mit gepflegter Softwarestückliste einsetzen",
+          "Darauf vertrauen, dass die Autoren dem Team jeden neu entdeckten Fehler per E-Mail melden",
+          "Den Bibliothekscode ins Repository kopieren und beliebig bearbeiten"
+        ]
+      },
+      "CISSP-T1-039": {
+        "stem": "Welche Testmethode übergibt einer Anwendung fehlerhaft formatierte und zufällige Eingaben, um Abstürze und unbehandelte Fehler zu finden?",
+        "explanation": "Fuzzing erzeugt unerwartete Eingaben durch Abwandeln gültiger Beispiele oder anhand eines Formatmodells, um Fehler wie Pufferüberläufe zu finden.",
+        "skillLabel": "Fuzzing",
+        "options": [
+          "Regressionstests",
+          "Fuzzing",
+          "Anwendungsfalltests",
+          "Codeprüfung"
+        ]
+      },
+      "CISSP-T1-040": {
+        "stem": "Ein Unternehmen schließt eine Cyberversicherung gegen Schäden durch Ransomware ab. Welche Risikobehandlung ist das?",
+        "explanation": "Versicherung verlagert die finanziellen Folgen auf Dritte und ist damit eine Risikoübertragung. Die Verantwortung für das Eintrittsrisiko und die Pflicht zur Reaktion verbleiben beim Unternehmen.",
+        "skillLabel": "Risikobehandlung",
+        "options": [
+          "Vermeidung",
+          "Akzeptanz",
+          "Übertragung",
+          "Minderung"
+        ]
+      },
+      "CISSP-T1-041": {
+        "stem": "Welche Komponente der vertrauenswürdigen Systembasis vermittelt jeden Zugriff eines Subjekts auf ein Objekt?",
+        "explanation": "Der Referenzmonitor ist das abstrakte Konzept zur Vermittlung aller Zugriffe. Der Sicherheitskern setzt es um. Der Mechanismus muss manipulationssicher sein, immer aufgerufen werden und klein genug für eine Überprüfung bleiben.",
+        "skillLabel": "Referenzmonitor",
+        "options": [
+          "Die Zertifizierungsstelle",
+          "Die Sicherheitsgrenze",
+          "Der Referenzmonitor",
+          "Der Scheduler des Hypervisors"
+        ]
+      },
+      "CISSP-T1-042": {
+        "stem": "Ein Krankenhaus möchte Laptops ohne aktuelle Patches bis zur Behebung in ein Quarantänenetz verschieben. Welche Maßnahme ermöglicht das?",
+        "explanation": "NAC prüft vor dem Zugriff Identität und Sicherheitszustand eines Geräts, etwa Patchstand und Virenschutz. Geräte, die Vorgaben verfehlen, können zur Nachbesserung umgeleitet werden.",
+        "skillLabel": "Netzwerkzugriffskontrolle",
+        "options": [
+          "Eine Web Application Firewall",
+          "Portadressübersetzung für alle Laptops am Grenzrouter",
+          "Eine demilitarisierte Zone für Laptops",
+          "Netzwerkzugriffskontrolle mit Prüfung des Gerätezustands"
+        ]
+      },
+      "CISSP-T1-043": {
+        "stem": "Eine mobile App muss die Identität des Nutzers über die Anmeldung bei einem sozialen Netzwerk prüfen und ein ID-Token erhalten. Welches Protokoll ermöglicht das?",
+        "explanation": "OpenID Connect ergänzt OAuth 2.0 um eine Authentifizierungsschicht und ein signiertes ID-Token. OAuth allein gewährt Zugriff auf Ressourcen, ohne die Nutzeridentität zu definieren.",
+        "skillLabel": "OAuth und OIDC",
+        "options": [
+          "OAuth 2.0 Authorization Code Flow allein",
+          "OpenID Connect",
+          "Kerberos",
+          "TACACS+"
+        ]
+      },
+      "CISSP-T1-044": {
+        "stem": "Ein Administrator hat während eines Ausfalls dringend die Firewall geändert und dabei das Änderungsmanagement umgangen. Was sollte als Nächstes geschehen?",
+        "explanation": "Notfalländerungen sind zulässig, müssen aber nachträglich dokumentiert, geprüft und genehmigt werden, damit die Referenzkonfiguration korrekt bleibt.",
+        "skillLabel": "Änderungsmanagement",
+        "options": [
+          "Die Änderung trotz behobenen Ausfalls sofort rückgängig machen und regulär neu beantragen",
+          "Die Änderung ignorieren, da der Ausfall behoben ist",
+          "Die Änderung nachträglich im Notfalländerungsverfahren erfassen und prüfen",
+          "Den Administrator disziplinarisch belangen und nichts weiter unternehmen"
+        ]
+      },
+      "CISSP-T1-045": {
+        "stem": "Nach welcher Art der Datenträgerbereinigung lassen sich Daten mit gewöhnlichen Dateiwiederherstellungsprogrammen zurückholen?",
+        "explanation": "Das Löschen einer Datei entfernt nur den Verweis. Die Daten bleiben bis zum Überschreiben erhalten. Gründliche Bereinigung (Purge), Entmagnetisierung magnetischer Medien und physische Zerstörung verhindern die Wiederherstellung.",
+        "skillLabel": "Datenremanenz",
+        "options": [
+          "Eine magnetische Festplatte entmagnetisieren",
+          "Das Laufwerk in kleine Partikel zerkleinern",
+          "Das Laufwerk mit der Secure-Erase-Funktion der Firmware bereinigen",
+          "Dateien löschen und den Papierkorb leeren"
+        ]
+      },
+      "CISSP-T1-046": {
+        "stem": "Ein Unternehmen veröffentlicht mehrmals täglich Code über eine CI/CD-Pipeline. Wie sollte es Sicherheitstests einbinden?",
+        "explanation": "DevSecOps integriert automatisierte Verfahren wie SAST, SCA und die Suche nach offengelegten Geheimnissen in die Pipeline. So halten Sicherheitsprüfungen mit häufigen Veröffentlichungen Schritt.",
+        "skillLabel": "DevSecOps",
+        "options": [
+          "Sicherheitstests in der Pipeline automatisieren, damit jeder Build geprüft wird",
+          "Die Sicherheit dem Betriebsteam überlassen, das nach der Bereitstellung scannen kann",
+          "Vor jeder Veröffentlichung einen manuellen Penetrationstest durchführen",
+          "Einmal jährlich die Sicherheit des Produktivsystems prüfen"
+        ]
+      },
+      "CISSP-T1-047": {
+        "stem": "Ein Testteam beschreibt in Szenarien, wie ein Angreifer die Funktion zum Zurücksetzen von Passwörtern missbrauchen könnte, und testet diese Szenarien. Was ist das?",
+        "explanation": "Missbrauchsfälle beschreiben, wie ein böswilliger Nutzer eine Funktion einsetzen könnte. Das Team kann so prüfen, ob das System dem standhält.",
+        "skillLabel": "Tests auf Missbrauch",
+        "options": [
+          "Lasttest",
+          "Schnittstellentest",
+          "Abnahmetest",
+          "Test von Missbrauchsfällen"
+        ]
+      },
+      "CISSP-T1-048": {
+        "stem": "Ein Geschäftsbereich will eine Altanwendung ohne Patchmöglichkeit weiter nutzen. Das Risiko übersteigt die erklärte Risikobereitschaft. Wer sollte über die Akzeptanz entscheiden?",
+        "explanation": "Über die Akzeptanz entscheidet der dazu befugte Eigentümer des Vermögenswerts oder Prozesses, meist die Geschäftsleitung. Das Sicherheitsteam berät und dokumentiert. Es akzeptiert keine Geschäftsrisiken im Namen der Leitung.",
+        "skillLabel": "Risikoakzeptanz",
+        "options": [
+          "Der Systemadministrator, der den Server betreut",
+          "Die für den Geschäftsprozess verantwortliche Führungskraft der oberen Leitungsebene",
+          "Der externe Prüfer bei der nächsten Jahresprüfung",
+          "Das Sicherheitsteam, das die Schwachstelle erkannt hat"
+        ]
+      },
+      "CISSP-T1-049": {
+        "stem": "Ein Unternehmen muss mehrere Terabyte Sicherungsdaten schnell verschlüsseln. Welche Wahl ist am BESTEN geeignet?",
+        "explanation": "Symmetrische Algorithmen wie AES sind schnell genug für große Datenmengen. Asymmetrische Verfahren sind wesentlich langsamer und dienen dem Austausch oder Verpacken von Schlüsseln. Hashing verschlüsselt keine Daten.",
+        "skillLabel": "Symmetrische Kryptografie",
+        "options": [
+          "RSA mit einem 4096-Bit-Schlüssel vom Schlüsselverwaltungsserver für jede Datei",
+          "Elliptic Curve Diffie-Hellman separat für jede Datei der Sicherung",
+          "AES mit einem durch die Schlüsselverwaltung des Sicherungssystems geschützten Schlüssel",
+          "SHA-256 für jede Sicherungsdatei"
+        ]
+      },
+      "CISSP-T1-050": {
+        "stem": "Ein Angreifer sendet gefälschte ARP-Antworten, sodass Datenverkehr für das Standardgateway zu seinem Rechner gelangt. Was ist das?",
+        "explanation": "ARP hat keine Authentifizierung. Gefälschte Antworten können daher die Gateway-IP der MAC-Adresse des Angreifers zuordnen. Dynamic ARP Inspection auf Switches mindert das Risiko.",
+        "skillLabel": "Netzwerkangriffe",
+        "options": [
+          "Eine SYN-Flood",
+          "DNS-Cache-Poisoning",
+          "VLAN-Hopping durch Switch-Spoofing",
+          "ARP-Poisoning für einen On-Path-Angriff"
+        ]
+      },
+      "CISSP-T1-051": {
+        "stem": "Was legt der Client bei Kerberos einem Dateiserver zum Nachweis seiner Authentifizierung vor?",
+        "explanation": "Der Client erhält zuerst ein Ticket Granting Ticket vom KDC und fordert dann ein Dienstticket für den Dateiserver an. Das Passwort wird nie über das Netzwerk übertragen.",
+        "skillLabel": "Kerberos",
+        "options": [
+          "Eine SAML-Assertion des Identitätsanbieters",
+          "Ein vom Ticket Granting Service ausgestelltes Dienstticket",
+          "Ein von der eigenen Zertifizierungsstelle des Dateiservers signiertes X.509-Zertifikat",
+          "Den Passwort-Hash des Benutzers"
+        ]
+      },
+      "CISSP-T1-052": {
+        "stem": "Wozu dient eine Referenzkonfiguration?",
+        "explanation": "Eine Referenzkonfiguration hält die genehmigte Konfiguration fest. Ein Abgleich zeigt unbefugte Änderungen oder schleichende Abweichungen.",
+        "skillLabel": "Konfigurationsmanagement",
+        "options": [
+          "Als Sicherungskopie der Datendateien des Systems",
+          "Als Liste aller Benutzer, die sich am System angemeldet haben",
+          "Als Angabe der für den Produktivbetrieb einer Anwendung erforderlichen Mindestversionen von Hard- und Software",
+          "Als dokumentierter, genehmigter Zustand für Aufbau und Prüfung von Systemen"
+        ]
+      },
+      "CISSP-T1-053": {
+        "stem": "Bei einer BIA erklärt eine Führungskraft, dass das Bestellsystem höchstens 8 Stunden ausfallen darf, bevor das Unternehmen irreparablen Schaden erleidet. Welcher Wert ist gemeint?",
+        "explanation": "Die MTD ist die längste Ausfallzeit, die das Unternehmen verkraftet. Die RTO liegt darunter. Das RPO misst den tolerierbaren Datenverlust und keine Ausfallzeit.",
+        "skillLabel": "Geschäftsauswirkungsanalyse",
+        "options": [
+          "Maximal tolerierbare Ausfallzeit",
+          "Angestrebter Wiederherstellungspunkt",
+          "Zeit zur Wiederaufnahme der Arbeit",
+          "Mittlere Reparaturzeit"
+        ]
+      },
+      "CISSP-T1-054": {
+        "stem": "Ein Unternehmen möchte Gewissheit, dass die Sicherheitskontrollen eines Cloudanbieters im vergangenen Jahr wirksam funktioniert haben. Welchen Bericht sollte es anfordern?",
+        "explanation": "SOC 2 behandelt Trust Services Criteria wie Sicherheit. Typ II prüft die operative Wirksamkeit über einen Zeitraum, Typ I die Ausgestaltung zu einem Zeitpunkt. SOC 3 ist eine kurze öffentliche Zusammenfassung.",
+        "skillLabel": "SOC-Berichte",
+        "options": [
+          "SOC 2 Typ II",
+          "SOC 1 Typ I",
+          "SOC 2 Typ I",
+          "SOC 3"
+        ]
+      },
+      "CISSP-T1-055": {
+        "stem": "Laut Rechtsberatung müssen Kundenunterlagen sieben Jahre aufbewahrt werden. Ältere Unterlagen liegen noch im Archiv. Was ist die BESTE Maßnahme?",
+        "explanation": "Überlange Aufbewahrung erhöht Kosten und rechtliche Risiken, etwa bei der Offenlegung von Beweismitteln. Sofern keine rechtliche Pflicht zur weiteren Aufbewahrung besteht, sollte die sichere Vernichtung dem dokumentierten Plan folgen.",
+        "skillLabel": "Aufbewahrung",
+        "options": [
+          "Unterlagen nach Ablauf der Frist gemäß dokumentiertem Aufbewahrungsplan sicher vernichten",
+          "Alle Unterlagen unbefristet behalten, da sie bei künftigen Rechtsstreitigkeiten oder Prüfungen benötigt werden könnten",
+          "Das IT-Team über die Nützlichkeit alter Unterlagen entscheiden lassen",
+          "Alte Unterlagen auf günstigeren Speicher auslagern und behalten"
+        ]
+      },
+      "CISSP-T1-056": {
+        "stem": "Welches Modell bewertet die Softwareentwicklungsprozesse einer Organisation von „initial“ bis „optimierend“?",
+        "explanation": "CMMI definiert die fünf Reifegrade initial, gesteuert, definiert, quantitativ gesteuert und optimierend. OWASP SAMM ist ein ähnliches Modell mit Schwerpunkt Softwaresicherheit.",
+        "skillLabel": "Reifegradmodelle",
+        "options": [
+          "Das Bell-LaPadula-Modell",
+          "Capability Maturity Model Integration",
+          "Das STRIDE-Bedrohungsmodell",
+          "Das OSI-Referenzmodell"
+        ]
+      },
+      "CISSP-T1-057": {
+        "stem": "Alice signiert einen Vertrag digital und sendet ihn an Bob. Mit welchem Schlüssel prüft Bob die Signatur?",
+        "explanation": "Alice signiert einen Hash der Nachricht mit ihrem privaten Schlüssel. Jeder, auch Bob, kann die Signatur mit ihrem öffentlichen Schlüssel überprüfen und so Herkunft und Integrität bestätigen.",
+        "skillLabel": "Digitale Signaturen",
+        "options": [
+          "Mit Bobs öffentlichem Schlüssel",
+          "Mit Bobs privatem Schlüssel",
+          "Mit Alices öffentlichem Schlüssel",
+          "Mit Alices privatem Schlüssel"
+        ]
+      },
+      "CISSP-T1-058": {
+        "stem": "Welche Maßnahme hilft Resolvern zu bestätigen, dass DNS-Antworten aus der autoritativen Zone stammen und unverändert sind?",
+        "explanation": "DNSSEC signiert DNS-Einträge. Resolver können dadurch Herkunft und Integrität prüfen und Cache-Poisoning verhindern. Anfragen werden dabei nicht verschlüsselt.",
+        "skillLabel": "DNS-Sicherheit",
+        "options": [
+          "DNS über einen anderen Port",
+          "DNSSEC",
+          "Split-Horizon-DNS",
+          "Round-Robin-DNS"
+        ]
+      },
+      "CISSP-T1-059": {
+        "stem": "Nach drei Abteilungswechseln besitzt ein Mitarbeiter noch alle Rechte aus früheren Rollen. Welche Maßnahme hätte das verhindert?",
+        "explanation": "Berechtigungen häufen sich an, wenn neue hinzukommen und alte bestehen bleiben. Ein Wechselprozess und regelmäßige Zugriffsprüfungen entziehen Rechte, die für die neue Rolle entbehrlich sind.",
+        "skillLabel": "Anhäufung von Berechtigungen",
+        "options": [
+          "Den Laptop des Mitarbeiters verschlüsseln",
+          "Bei jedem Rollenwechsel längere und komplexere Passwörter verlangen",
+          "Bei jedem Rollenwechsel Zugriffsrechte prüfen und nicht mehr benötigte entfernen",
+          "Einen zweiten Authentifizierungsfaktor hinzufügen"
+        ]
+      },
+      "CISSP-T1-060": {
+        "stem": "Für eine bereits aktiv ausgenutzte Schwachstelle erscheint ein kritischer Patch. Was ist das BESTE Vorgehen?",
+        "explanation": "Die aktive Ausnutzung rechtfertigt Eile. Ein kurzer Test verringert jedoch die Ausfallgefahr. Ein Verfahren für Notfalländerungen ermöglicht die beschleunigte Verteilung.",
+        "skillLabel": "Patchmanagement",
+        "options": [
+          "Systeme hinter einer Firewall auslassen, da der Angriff direkten Internetzugriff auf sie erfordert",
+          "Den Patch sofort ungeprüft auf allen Produktivsystemen installieren",
+          "Bis zum nächsten vierteljährlichen Wartungsfenster warten",
+          "Den Patch zügig auf repräsentativen Systemen testen und dann beschleunigt verteilen"
+        ]
+      },
+      "CISSP-T1-061": {
+        "stem": "Die Geschäftsleitung beauftragt einen Sicherheitsmanager, ein Programm für Geschäftskontinuität zu starten. Was sollte er ZUERST tun?",
+        "explanation": "Die Kontinuitätsplanung beginnt mit dem Projektstart samt Unterstützung der Leitung, Umfang und Projektauftrag. Aus dem genehmigten Umfang ergeben sich BIA, Strategien, Verfahren und Übungen.",
+        "skillLabel": "Beginn der Kontinuitätsplanung",
+        "options": [
+          "Eine Planübung mit den Abteilungsleitungen durchführen",
+          "Von der Geschäftsleitung genehmigten Umfang und Projektauftrag für die Planung einholen",
+          "Detaillierte Wiederherstellungsverfahren für alle kritischen Server und Anwendungen verfassen",
+          "Mit einem Anbieter einen Vertrag über einen Hot Site abschließen"
+        ]
+      },
+      "CISSP-T1-062": {
+        "stem": "Das Aufsichtsgremium wünscht eine möglichst objektive Bewertung des Sicherheitsprogramms. Wer sollte sie durchführen?",
+        "explanation": "Unabhängigkeit macht eine Prüfung glaubwürdig. Wer das Programm aufgebaut, betrieben oder dazu beraten hat, hat ein Eigeninteresse am Ergebnis.",
+        "skillLabel": "Unabhängigkeit der Prüfung",
+        "options": [
+          "Das IT-Betriebsteam, das die Kontrollen umsetzt",
+          "Das Sicherheitsteam, das das Programm betreibt",
+          "Ein Berater, der das Programm letztes Jahr konzipiert hat und es am besten kennt",
+          "Ein externer Prüfer ohne weitere Verbindungen zum Programm"
+        ]
+      },
+      "CISSP-T1-063": {
+        "stem": "Ein Unternehmen übernimmt einen Sicherheitsgrundschutz, streicht aber Kontrollen für Funknetze, weil es keine besitzt. Wie heißt dieses Vorgehen?",
+        "explanation": "Scoping entfernt aus dem Grundschutz Kontrollen, die auf die Umgebung nicht zutreffen. Tailoring passt die übrigen Kontrollen an die Bedürfnisse der Organisation an.",
+        "skillLabel": "Scoping und Tailoring",
+        "options": [
+          "Härtung",
+          "Tailoring",
+          "Scoping",
+          "Benchmarking"
+        ]
+      },
+      "CISSP-T1-064": {
+        "stem": "Nutzer sehen nur Gehaltssummen je Abteilung, keine Einzelgehälter. Eine Abteilung hat nur einen Mitarbeiter, sodass ihre Summe sein Gehalt offenlegt. Wie heißt dieses Problem?",
+        "explanation": "Inferenz bedeutet, aus zugänglichen Daten sensible Informationen abzuleiten. Gegenmaßnahmen sind etwa das Unterdrücken kleiner Tabellenzellen oder das Hinzufügen von Rauschen.",
+        "skillLabel": "Inferenz in Datenbanken",
+        "options": [
+          "Inferenz",
+          "Polyinstanziierung",
+          "Normalisierung",
+          "Nebenläufigkeit"
+        ]
+      },
+      "CISSP-T1-065": {
+        "stem": "Der private Schlüssel eines Mitarbeiters wurde gestohlen. Was sollte mit dem zugehörigen Zertifikat geschehen?",
+        "explanation": "Bei kompromittiertem Schlüssel ist das Zertifikat nicht mehr vertrauenswürdig. Der Widerruf wird über die Zertifikatsperrliste oder OCSP bekannt gemacht. Ein neues Schlüsselpaar und Zertifikat werden ausgegeben.",
+        "skillLabel": "Zertifikatswiderruf in der PKI",
+        "options": [
+          "Der Mitarbeiter sollte das Passwort des Schlüsselspeichers ändern",
+          "Die Zertifizierungsstelle sollte es widerrufen, damit CRL- und OCSP-Prüfungen es als ungültig anzeigen",
+          "Das Zertifikat sollte bis zum regulären Ablauf bestehen bleiben",
+          "Die Registrierungsstelle sollte es mit neuem Datum erneut signieren"
+        ]
+      },
+      "CISSP-T1-066": {
+        "stem": "Womit kann ein empfangender Mailserver prüfen, ob eine angeblich von einer Domain stammende Nachricht von einem dafür autorisierten Server gesendet wurde?",
+        "explanation": "Das Sender Policy Framework veröffentlicht die autorisierten Versandserver einer Domain im DNS. DKIM ergänzt eine Signatur, DMARC gibt Empfängern das Vorgehen bei fehlgeschlagenen Prüfungen vor.",
+        "skillLabel": "E-Mail-Sicherheit",
+        "options": [
+          "Greylisting",
+          "IMAP über TLS",
+          "S/MIME",
+          "SPF"
+        ]
+      },
+      "CISSP-T1-067": {
+        "stem": "Wer sollte bei einer vierteljährlichen Zugriffsprüfung bestätigen, dass jeder Nutzer weiterhin Zugriff auf eine Finanzanwendung braucht?",
+        "explanation": "Wer den fachlichen Bedarf kennt, sollte die Zugriffsrechte bestätigen. Das sind der Eigentümer oder die direkten Vorgesetzten. Die IT betreut den Prozess, kann aber den jeweiligen Bedarf nicht beurteilen.",
+        "skillLabel": "Zugriffsprüfungen",
+        "options": [
+          "Der Anbieter der Anwendung",
+          "Die Nutzer selbst, indem jeder seine Rechte selbst bestätigt",
+          "Der Helpdesk, der Passwörter zurücksetzt",
+          "Der fachliche Eigentümer der Anwendung oder die Vorgesetzten der Nutzer"
+        ]
+      },
+      "CISSP-T1-068": {
+        "stem": "Welche Sicherungsart kopiert alle seit der letzten Vollsicherung geänderten Dateien, ohne das Archivbit zurückzusetzen?",
+        "explanation": "Differenzielle Sicherungen wachsen täglich bis zur nächsten Vollsicherung. Zur Wiederherstellung genügen die Vollsicherung und die letzte differenzielle Sicherung. Inkrementelle Sicherungen setzen das Bit zurück. Daher sind die Vollsicherung und alle anschließenden inkrementellen Sicherungen nötig.",
+        "skillLabel": "Sicherungsarten",
+        "options": [
+          "Snapshot des Startvolumes",
+          "Differenzielle Sicherung",
+          "Inkrementelle Sicherung",
+          "Vollsicherung"
+        ]
+      },
+      "CISSP-T1-069": {
+        "stem": "Ein Unternehmen verdankt seinen Wettbewerbsvorteil einem Fertigungsverfahren, das es nie veröffentlichen will. Welcher Schutz eignet sich am BESTEN?",
+        "explanation": "Ein Geschäftsgeheimnis lässt sich durch Vertraulichkeitsvereinbarungen und Zugriffskontrollen auf unbestimmte Zeit geheim halten und schützen. Ein Patent erfordert öffentliche Offenlegung für zeitlich begrenzten Schutz.",
+        "skillLabel": "Geistiges Eigentum",
+        "options": [
+          "Markenschutz",
+          "Urheberrecht",
+          "Geschäftsgeheimnis",
+          "Patent"
+        ]
+      },
+      "CISSP-T1-070": {
+        "stem": "Wie lassen sich Protokolle vieler Systeme am WIRKSAMSTEN prüfen?",
+        "explanation": "Ein SIEM sammelt und verknüpft Ereignisse aus vielen Quellen. Über NTP synchronisierte Uhren erlauben eine korrekte zeitliche Zuordnung der Ereignisse.",
+        "skillLabel": "Protokollprüfung",
+        "options": [
+          "Protokolle erst nach Meldung eines Vorfalls durch Nutzer oder Kunden prüfen",
+          "Protokolle in einem SIEM mit synchronisierten Zeitquellen zentralisieren",
+          "Protokolle nur lokal auf jedem Server aufbewahren",
+          "Ausführliche Protokollierung auf allen Systemen deaktivieren"
+        ]
+      },
+      "CISSP-T1-071": {
+        "stem": "Ein US-Unternehmen verkauft online an Einwohner der EU und speichert ihre personenbezogenen Daten in den USA. Welche Aussage beschreibt seine Pflichten am BESTEN?",
+        "explanation": "Die DSGVO wirkt über die EU hinaus. Sie gilt auch für Organisationen, die Menschen in der EU Waren oder Dienstleistungen anbieten oder deren Verhalten beobachten, unabhängig vom Sitz oder Speicherort.",
+        "skillLabel": "Datenschutzrecht",
+        "options": [
+          "Wegen des US-Sitzes gelten nur die Datenschutzgesetze der US-Bundesstaaten",
+          "Die DSGVO kann gelten, weil das Unternehmen Menschen in der EU Waren anbietet",
+          "Die DSGVO gilt nur bei einer Niederlassung in einem EU-Mitgliedstaat",
+          "Die DSGVO gilt wegen der Speicherung außerhalb der EU nicht"
+        ]
+      },
+      "CISSP-T1-072": {
+        "stem": "Welche Komponente speichert Schlüssel in einem Chip auf der Hauptplatine eines Laptops und bindet die Festplattenverschlüsselung an Gerät und Startzustand?",
+        "explanation": "Ein TPM auf der Hauptplatine speichert Schlüssel und misst den Startvorgang. So kann es den Festplattenschlüssel nur bei unverändertem System freigeben. HSMs sind separate Geräte für große Mengen an Schlüsseloperationen.",
+        "skillLabel": "Hardwaresicherheit",
+        "options": [
+          "Trusted Platform Module",
+          "Smartcard-Leser",
+          "Baseboard Management Controller",
+          "Hardware-Sicherheitsmodul"
+        ]
+      },
+      "CISSP-T1-073": {
+        "stem": "Beschäftigte brauchen Fernzugriff auf wenige interne Webanwendungen. Externe Geräte sollen keinen vollen Netzwerkzugang erhalten. Welcher Ansatz passt am BESTEN?",
+        "explanation": "ZTNA gewährt nach Prüfung von Nutzer und Gerät Zugriff pro Anwendung, ohne das Gerät ins Netz aufzunehmen. Ein vollständiges VPN erweitert das Netz auf das Gerät.",
+        "skillLabel": "Fernzugriff",
+        "options": [
+          "Zero Trust Network Access, der den Zugriff pro Anwendung vermittelt",
+          "Ein Full-Tunnel-VPN, das Nutzer ins interne Netz aufnimmt",
+          "Über einen eigenen Port im Internet erreichbarer Remotedesktop",
+          "Portweiterleitung an der äußeren Firewall für jede genutzte interne Anwendung"
+        ]
+      },
+      "CISSP-T1-074": {
+        "stem": "Administratoren besitzen dauerhaft Domänenadministratorrechte. Welche Änderung senkt das Risiko am STÄRKSTEN?",
+        "explanation": "Just-in-Time-Zugriff gewährt erhöhte Rechte nur bei Bedarf, befristet, mit Genehmigung und Sitzungsaufzeichnung. Das verkürzt das für Angreifer nutzbare Zeitfenster.",
+        "skillLabel": "Privilegierter Zugriff",
+        "options": [
+          "Zur Platzersparnis die Protokollierung von Administratoraktionen abschalten",
+          "Administratorpasswörter alle 30 Tage per Passwortverwaltung wechseln",
+          "Rechte bei Bedarf per Privileged Access Management zeitlich begrenzt erhöhen",
+          "Jedem Administrator zwei dauerhafte Administratorkonten geben"
+        ]
+      },
+      "CISSP-T1-075": {
+        "stem": "Ein Unternehmen muss den Betrieb binnen etwa eines Tages an einem Ausweichstandort aufnehmen. Ein Hot Site wäre zu teuer. Welche Option passt?",
+        "explanation": "Ein Warm Site bietet Hardware und Anbindung, benötigt aber aktuelle Daten. Die Wiederherstellung dauert Stunden bis zu einem Tag oder länger und kostet weniger als bei einem Hot Site. Cold Sites brauchen mindestens eine Woche. Gespiegelte Standorte sind am teuersten.",
+        "skillLabel": "Ausweichstandorte",
+        "options": [
+          "Ein Cold Site nur mit Strom und Platz",
+          "Ein gespiegelter Standort mit Echtzeitreplikation",
+          "Ein Warm Site mit vorhandener Technik und Datenwiederherstellung beim Umschalten",
+          "Eine gegenseitige Vereinbarung zur gemeinsamen Nutzung des Rechenzentrums eines Wettbewerbers bei einer Katastrophe in einem der Unternehmen"
+        ]
+      },
+      "CISSP-T1-076": {
+        "stem": "Ein Analyseteam soll Kundenverhalten untersuchen, ohne Personen identifizieren zu können. Eine spätere Zuordnung ist ausgeschlossen. Welches Verfahren passt am BESTEN?",
+        "explanation": "Anonymisierung entfernt Identifikatoren unumkehrbar. Pseudonymisierung und Tokenisierung ersetzen sie durch rückführbare Werte. Verschlüsselte Daten lassen sich entschlüsseln. In diesen Fällen bleiben die Daten personenbezogen.",
+        "skillLabel": "Datenschutzverfahren",
+        "options": [
+          "Tokenisierung",
+          "Anonymisierung",
+          "Pseudonymisierung",
+          "Symmetrische Verschlüsselung"
+        ]
+      },
+      "CISSP-T1-077": {
+        "stem": "Was sichert eine Codesignatur der Person zu, die Software installiert?",
+        "explanation": "Eine digitale Signatur belegt Herkunft und Integrität. Sie sagt nichts über die Sicherheit oder Qualität des veröffentlichten Codes aus.",
+        "skillLabel": "Codesignatur",
+        "options": [
+          "Dass der Code keine Schwachstellen enthält",
+          "Dass ein unabhängiges Sicherheitslabor den Code vor Veröffentlichung geprüft und getestet hat",
+          "Wer den Code veröffentlicht hat und dass er seit der Signatur unverändert ist",
+          "Dass der Code auf jeder Plattform läuft"
+        ]
+      },
+      "CISSP-T1-078": {
+        "stem": "Welche Maßnahme deckt Betrug, dessen Verschleierung die ständige Anwesenheit einer Person erfordert, am BESTEN auf?",
+        "explanation": "Im Pflichturlaub muss jemand anderes die Aufgabe zeitweise übernehmen. So fallen oft Machenschaften auf, die zur Verschleierung tägliches Eingreifen erfordern. Stellenrotation folgt demselben Prinzip.",
+        "skillLabel": "Personalsicherheit",
+        "options": [
+          "Pflichturlaub",
+          "Hintergrundprüfungen",
+          "Minimale Rechte",
+          "Vertraulichkeitsvereinbarungen"
+        ]
+      },
+      "CISSP-T1-079": {
+        "stem": "Ein Penetrationstest ergab 40 Befunde. Wie sollte der Sicherheitsmanager sie der Geschäftsleitung präsentieren?",
+        "explanation": "Die Geschäftsleitung braucht entscheidungsrelevante Geschäftsrisiken und klare Prioritäten. Technische Teams benötigen die Details. Der Bericht enthält beides in angemessener Tiefe.",
+        "skillLabel": "Ergebnisbericht",
+        "options": [
+          "Alle Befunde in der Reihenfolge der Entdeckung auflisten",
+          "Nur selbst durch das Sicherheitsteam behebbare Befunde präsentieren und den Rest dem IT-Betrieb überlassen",
+          "Geschäftsrisiken und empfohlene Prioritäten zusammenfassen und technische Einzelheiten im Anhang aufführen",
+          "Die Rohausgabe des Scanners vorlegen, damit nichts verloren geht"
+        ]
+      },
+      "CISSP-T1-080": {
+        "stem": "Ein Unternehmen verlagert eine Anwendung zu einem Platform-as-a-Service-Angebot. Wofür bleibt das Unternehmen verantwortlich?",
+        "explanation": "Bei PaaS verwaltet der Anbieter Infrastruktur, Betriebssystem und Laufzeitumgebung. Der Kunde verantwortet weiterhin die eigene Anwendung, Daten, Identitäten und deren Konfiguration.",
+        "skillLabel": "Geteilte Verantwortung in der Cloud",
+        "options": [
+          "Schutz des eigenen Anwendungscodes und der gespeicherten Daten",
+          "Physische Sicherheit der Rechenzentren des Anbieters",
+          "Patches für das Betriebssystem der Plattform",
+          "Wartung und Patches des Hypervisors, auf dem die Plattform läuft"
+        ]
+      },
+      "CISSP-T1-081": {
+        "stem": "Welches Protokoll überträgt SCSI-Speicherbefehle über ein normales IP-Netz?",
+        "explanation": "iSCSI kapselt SCSI-Befehle in TCP/IP, sodass Speicherverkehr ein IP-Netz mitnutzen kann. Er sollte isoliert und authentifiziert werden, etwa mit CHAP und einem eigenen VLAN.",
+        "skillLabel": "Konvergente Protokolle",
+        "options": [
+          "iSCSI",
+          "SIP",
+          "SNMP",
+          "LDAP"
+        ]
+      },
+      "CISSP-T1-082": {
+        "stem": "Was sollte eine Organisation tun, bevor sie einem neuen Mitarbeiter im Homeoffice Zugangsdaten ausstellt?",
+        "explanation": "Die Identitätsprüfung bestätigt vor Registrierung und Ausgabe der Zugangsdaten, dass die Person tatsächlich die angegebene Identität hat. NIST SP 800-63A beschreibt dieses Vorgehen.",
+        "skillLabel": "Identitätsprüfung",
+        "options": [
+          "Bis zum ersten Arbeitstag ein vorübergehendes gemeinsames Konto ausgeben",
+          "Den Mitarbeiter einen Benutzernamen wählen und das Konto erstellen lassen",
+          "Die Identität der Person anhand vertrauenswürdiger Nachweise prüfen",
+          "Das Passwort an die E-Mail-Adresse aus der Bewerbung senden"
+        ]
+      },
+      "CISSP-T1-083": {
+        "stem": "Was ist der Hauptzweck eines Honeypots?",
+        "explanation": "Ein Honeypot ist ein Ködersystem ohne produktiven Einsatz. Daher ist jede Interaktion verdächtig und gibt Aufschluss über Werkzeuge und Techniken der Angreifer. Er darf niemanden zu Straftaten verleiten.",
+        "skillLabel": "Honeypots",
+        "options": [
+          "Sicherungskopien von Produktivdaten aufbewahren",
+          "Als öffentlicher Webserver des Unternehmens im abgeschirmten Subnetz dienen",
+          "Spam filtern, bevor er Nutzer erreicht",
+          "Angreifer anlocken, um ihre Methoden zu beobachten"
+        ]
+      },
+      "CISSP-T1-084": {
+        "stem": "Bei der Bedrohungsmodellierung fällt auf, dass ein Nutzer einen Zahlungsauftrag bestreiten kann, weil das System keinen verlässlichen Nachweis führt. Welche STRIDE-Kategorie ist das?",
+        "explanation": "Bei Abstreitbarkeit kann eine Partei eine Handlung leugnen. Nichtabstreitbarkeit lässt sich durch starke Authentifizierung in Verbindung mit sicherer Protokollierung oder digitalen Signaturen erreichen.",
+        "skillLabel": "Bedrohungsmodellierung",
+        "options": [
+          "Rechteausweitung",
+          "Manipulation",
+          "Abstreitbarkeit",
+          "Identitätsvortäuschung"
+        ]
+      },
+      "CISSP-T1-085": {
+        "stem": "Ingenieure kopieren vertrauliche Konstruktionsdateien vom Laptop auf USB-Laufwerke und in private Cloudordner, oft außerhalb des Firmennetzes. Welche Maßnahme erkennt und blockiert das am BESTEN?",
+        "explanation": "Endpunkt-DLP läuft auf dem Laptop, erkennt Kopien auf Wechselmedien und in Synchronisierungsordner und setzt Richtlinien ortsunabhängig durch. Netzwerk-DLP sieht nur Verkehr am Firmengateway. HIDS und Dateiintegritätsüberwachung suchen nach Angriffen oder Veränderungen, nicht nach Datenabfluss.",
+        "skillLabel": "Schutz vor Datenabfluss",
+        "options": [
+          "Überwachung der Dateiintegrität",
+          "Netzwerkbasierter Schutz vor Datenabfluss am Internetgateway",
+          "Endpunktbasierter Schutz vor Datenabfluss",
+          "Ein hostbasiertes Einbruchserkennungssystem"
+        ]
+      },
+      "CISSP-T1-086": {
+        "stem": "Ein Unternehmen will kommerzielle Standardsoftware zur Verarbeitung sensibler Daten kaufen. Was sollte der Sicherheitsmanager ZUERST tun?",
+        "explanation": "Die Sicherheit muss im Beschaffungsprozess vor dem Kauf anhand von Fragebögen, Zertifizierungen, Testergebnissen und Vertragsbedingungen bewertet werden.",
+        "skillLabel": "Zugekaufte Software",
+        "options": [
+          "Die Werbeaussagen des Anbieters zur Sicherheit akzeptieren",
+          "Die Sicherheitspraktiken des Anbieters und das Produkt anhand der Anforderungen bewerten",
+          "Die Anwendung produktiv installieren und danach auf Schwachstellen prüfen",
+          "Vor Gesprächen den vollständigen Quellcode anfordern"
+        ]
+      },
+      "CISSP-T1-087": {
+        "stem": "Wie lässt sich die Verlässlichkeit von Datensicherungen am BESTEN prüfen?",
+        "explanation": "Nur eine Testwiederherstellung belegt, dass sich die Daten vollständig wiederherstellen lassen. Eine Erfolgsmeldung des Auftrags sagt nichts über die Nutzbarkeit der Daten aus.",
+        "skillLabel": "Prüfung von Datensicherungen",
+        "options": [
+          "Die Erfolgsmeldung des Sicherungsauftrags prüfen",
+          "Regelmäßig Daten aus der Sicherung wiederherstellen und prüfen",
+          "Die korrekte Kennzeichnung der Sicherungsmedien bestätigen",
+          "Die extern gelagerten Sicherungsbänder zählen"
+        ]
+      },
+      "CISSP-T1-088": {
+        "stem": "Was hat bei der Sicherheit eines industriellen Steuerungssystems für einen chemischen Prozess meist HÖCHSTE Priorität?",
+        "explanation": "In der Betriebstechnik können ungeplante Ausfälle oder unsichere Zustände Menschen und Anlagen schädigen. Daher haben Sicherheit und Verfügbarkeit Vorrang, gefolgt von Integrität und Vertraulichkeit.",
+        "skillLabel": "Industrielle Steuerungssysteme",
+        "options": [
+          "Verfügbarkeit und Sicherheit des Prozesses",
+          "Anonymität des Bedienpersonals",
+          "Nichtabstreitbarkeit von Bedienbefehlen",
+          "Vertraulichkeit der Prozessrezepturen"
+        ]
+      },
+      "CISSP-T1-089": {
+        "stem": "Ein großvolumiger DDoS-Angriff lastet die Internetanbindung eines Onlineshops vollständig aus. Welche Reaktion ist am WIRKSAMSTEN?",
+        "explanation": "Ist die Leitung selbst ausgelastet, kommt Filterung an der eigenen Netzgrenze zu spät. Ein vorgelagerter Anbieter mit mehr Kapazität als dem Angriffsvolumen muss den Verkehr bereinigen.",
+        "skillLabel": "Dienstverweigerung",
+        "options": [
+          "Den Verkehr durch einen vorgeschalteten DDoS-Bereinigungsdienst oder den Internetanbieter filtern lassen",
+          "Angreifende IP-Adressen einzeln in den Host-Firewalls der Webserver sperren",
+          "Zeitlimits der Webserver erhöhen",
+          "Weitere Regeln zur eigenen äußeren Firewall hinzufügen"
+        ]
+      },
+      "CISSP-T1-090": {
+        "stem": "Welcher Ansatz schützt am BESTEN vor Phishing?",
+        "explanation": "FIDO2-Anmeldedaten sind an den Ursprung der Website gebunden und funktionieren auf Nachahmerseiten nicht. Angreifer können SMS-Codes weiterleiten oder Nutzer durch wiederholte Push-Anfragen zur Freigabe verleiten.",
+        "skillLabel": "Passwortlose Anmeldung",
+        "options": [
+          "Einmalcodes per SMS",
+          "An den Ursprung der Website gebundene FIDO2-Passkeys",
+          "Sicherheitsfragen und ein langes, komplexes Passwort",
+          "Vom Nutzer bestätigte Push-Benachrichtigungen"
+        ]
+      },
+      "CISSP-T1-091": {
+        "stem": "Was hat bei einem Brand im Rechenzentrum ERSTE Priorität?",
+        "explanation": "In der CISSP-Perspektive steht menschliches Leben immer an erster Stelle. Geräte lassen sich ersetzen und Daten wiederherstellen. Menschenleben sind unersetzlich.",
+        "skillLabel": "Personenschutz",
+        "options": [
+          "Server geordnet herunterfahren",
+          "Sicherungsbänder schützen",
+          "Ereignisprotokolle erhalten",
+          "Die Sicherheit der Menschen"
+        ]
+      },
+      "CISSP-T1-092": {
+        "stem": "Ein Unternehmen will die Lohnabrechnung an einen Cloudanbieter auslagern. Was sollte der Sicherheitsmanager ZUERST tun?",
+        "explanation": "Lieferkettenrisikomanagement beginnt mit der sorgfältigen Prüfung des Anbieters und vertraglichen Sicherheitsanforderungen einschließlich eines Prüfrechts. Die Haftung für die Daten bleibt auch bei ausgelagerter Verarbeitung beim Unternehmen.",
+        "skillLabel": "Lieferkettenrisiko",
+        "options": [
+          "Die gesamte Haftung für Verletzungen des Schutzes der Abrechnungsdaten vertraglich auf den Anbieter übertragen",
+          "Die Abrechnungsdatenbank vor der Übergabe verschlüsseln",
+          "Die Sicherheit des Anbieters bewerten und Anforderungen vertraglich festlegen",
+          "Einen Penetrationstest des Anbieternetzes ansetzen"
+        ]
+      },
+      "CISSP-T1-093": {
+        "stem": "Ordne jeder Aufgabe die Rolle zu, die sie üblicherweise übernimmt.",
+        "explanation": "Der Dateneigentümer genehmigt den Zugriff. Der Datenverwalter betreibt technische Schutzmaßnahmen wie Sicherungen. Der Auftragsverarbeiter verarbeitet personenbezogene Daten im Auftrag des Verantwortlichen. Der Data Steward betreut Datenqualität und fachliche Definitionen.",
+        "skillLabel": "Datenrollen",
+        "rows": [
+          "Genehmigt, wer auf eine Vertriebsdatenbank zugreifen darf",
+          "Führt nächtliche Sicherungen der Vertriebsdatenbank durch",
+          "Verarbeitet vertraglich im Auftrag des Unternehmens Lohnabrechnungsdaten",
+          "Definiert Regeln zur Datenqualität und die fachliche Bedeutung von Feldern"
+        ],
+        "columns": [
+          "Dateneigentümer (Data Owner)",
+          "Datenverwalter (Data Custodian)",
+          "Auftragsverarbeiter",
+          "Data Steward"
+        ]
+      },
+      "CISSP-T1-094": {
+        "stem": "Ordne die Phasen eines traditionellen Systementwicklungslebenszyklus.",
+        "explanation": "Der traditionelle SDLC führt von den Anforderungen über Entwurf, Entwicklung und Tests zu Betrieb und Wartung und schließlich zur Entsorgung. Sicherheitsmaßnahmen gehören in jede Phase.",
+        "skillLabel": "SDLC-Phasen",
+        "options": [
+          "Anforderungserhebung",
+          "Betrieb und Wartung",
+          "Entwicklung",
+          "Tests",
+          "Entwurf",
+          "Entsorgung"
+        ]
+      },
+      "CISSP-T1-095": {
+        "stem": "Bringe die Phasen eines Penetrationstests in die richtige Reihenfolge.",
+        "explanation": "Zuerst wird der Test geplant und genehmigt. Danach werden Ziele ermittelt und erfasst und Schwachstellen im genehmigten Rahmen ausgenutzt. Abschließend werden Ergebnisse und Empfehlungen berichtet.",
+        "skillLabel": "Phasen eines Penetrationstests",
+        "options": [
+          "Ausnutzung von Schwachstellen",
+          "Planung und Genehmigung",
+          "Berichterstattung",
+          "Aufklärung und Ermittlung der Ziele"
+        ]
+      },
+      "CISSP-T1-096": {
+        "stem": "Welches Löschsystem eignet sich am BESTEN für ein Rechenzentrum, das unbeabsichtigten Wasseraustritt über den Geräten vermeiden will?",
+        "explanation": "Bei vorgesteuerten Anlagen bleiben die Leitungen trocken, bis ein Melder auslöst. Zusätzlich muss sich ein Sprinklerkopf öffnen. Diese zwei Stufen begrenzen unbeabsichtigten Wasseraustritt. Nassleitungen sind stets mit Wasser gefüllt.",
+        "skillLabel": "Brandbekämpfung",
+        "options": [
+          "Nasssprinkleranlage",
+          "Sprühflutanlage",
+          "Vorgesteuerte Sprinkleranlage",
+          "Ausschließlich tragbare Feuerlöscher der Klasse A"
+        ]
+      },
+      "CISSP-T1-097": {
+        "stem": "Ordne jedem Protokoll oder Gerät die OSI-Schicht zu, auf der es HAUPTSÄCHLICH arbeitet.",
+        "explanation": "Switches leiten Frames auf Schicht 2 anhand der MAC-Adresse weiter, Router Pakete auf Schicht 3 anhand der IP-Adresse. TCP übernimmt den Transport auf Schicht 4, HTTP ist ein Anwendungsprotokoll auf Schicht 7.",
+        "skillLabel": "OSI-Schichten",
+        "rows": [
+          "Ethernet-Switch",
+          "IP-Router",
+          "TCP",
+          "HTTP"
+        ],
+        "columns": [
+          "Schicht 2",
+          "Schicht 3",
+          "Schicht 4",
+          "Schicht 7"
+        ]
+      },
+      "CISSP-T1-098": {
+        "stem": "Ordne die Phasen im Lebenszyklus einer Identität.",
+        "explanation": "Eine Identität wird geprüft und registriert, erhält Zugriff und wird während der Nutzung überprüft. Zum Schluss werden Konten und Zugriffe entzogen. Jede Phase sollte für Prüfungen dokumentiert werden.",
+        "skillLabel": "Identitätslebenszyklus",
+        "options": [
+          "Regelmäßige Prüfung der Zugriffsrechte",
+          "Entzug von Konten und Zugriff beim Ausscheiden",
+          "Bereitstellung von Konten und Zugriff",
+          "Identitätsprüfung und Registrierung"
+        ]
+      },
+      "CISSP-T1-099": {
+        "stem": "Welches Werkzeug führt bei einem SIEM-Alarm automatisch ein Playbook aus, das etwa ein Konto deaktiviert und ein Ticket eröffnet?",
+        "explanation": "SOAR-Plattformen verbinden Werkzeuge und automatisieren in Playbooks festgelegte Reaktionsschritte. Das beschleunigt die Reaktion und macht sie einheitlich.",
+        "skillLabel": "SOAR",
+        "options": [
+          "Security Orchestration, Automation and Response",
+          "Eine Konfigurationsmanagement-Datenbank",
+          "Eine hostbasierte Firewall",
+          "Ein Gateway zur Verhinderung von Datenabfluss am Mailserver"
+        ]
+      },
+      "CISSP-T1-100": {
+        "stem": "Ordne die Schritte des NIST Risk Management Framework (SP 800-37 Rev. 2) nach der Vorbereitung (Prepare).",
+        "explanation": "Auf die Vorbereitung folgen Kategorisierung, Auswahl, Umsetzung, Bewertung, Autorisierung und Überwachung. Die Kategorie bestimmt die Auswahl der Basiskontrollen. Die autorisierende Stelle akzeptiert vor Betriebsaufnahme das Restrisiko.",
+        "skillLabel": "NIST RMF",
+        "options": [
+          "Kontrollen umsetzen",
+          "Kontrollen bewerten",
+          "Kontrollen überwachen",
+          "Kontrollen auswählen",
+          "System kategorisieren",
+          "System autorisieren"
+        ]
+      },
+      "CISSP-T2-001": {
+        "stem": "Zwei Grundsätze des ISC2-Ethikkodex scheinen sich in einer Situation zu widersprechen. Wie sollte ein Mitglied den Konflikt lösen?",
+        "explanation": "Die Reihenfolge gibt die Priorität vor. Zuerst kommt die Gesellschaft, dann ehrenhaftes Handeln, der Dienst an den Auftraggebern und schließlich der Berufsstand. Diese Reihenfolge entscheidet bei Konflikten.",
+        "skillLabel": "Ethikkodex",
+        "options": [
+          "Dem vom Arbeitgeber bevorzugten Grundsatz folgen",
+          "Den Grundsatz wählen, der die eigene Zertifizierung und das Ansehen am besten schützt",
+          "Den Kunden entscheiden lassen, welcher Grundsatz gelten soll",
+          "Die Grundsätze der Reihe nach anwenden und dem früher genannten Vorrang geben"
+        ]
+      },
+      "CISSP-T2-002": {
+        "stem": "Ein Finanzsystem lässt Änderungen von Kontoständen nur über ordnungsgemäße, protokollierte Transaktionen mit Funktionstrennung zu. Welchem Modell entspricht das?",
+        "explanation": "Clark-Wilson sichert Integrität durch ein Zugriffstripel. Benutzer erreichen geschützte Datenelemente nur über Transformationsverfahren, begleitet von Funktionstrennung und Prüfung.",
+        "skillLabel": "Clark-Wilson",
+        "options": [
+          "Harrison-Ruzzo-Ullman",
+          "Brewer-Nash",
+          "Clark-Wilson",
+          "Bell-LaPadula"
+        ]
+      },
+      "CISSP-T2-003": {
+        "stem": "Wie lautet die richtige Reihenfolge beim TCP-Drei-Wege-Handshake?",
+        "explanation": "Der Client sendet SYN, der Server antwortet mit SYN-ACK und der Client bestätigt mit ACK. Bei einer SYN-Flood bleibt das abschließende ACK aus.",
+        "skillLabel": "TCP-Handshake",
+        "options": [
+          "ACK, SYN, SYN-ACK",
+          "SYN, ACK, SYN-ACK",
+          "SYN, SYN-ACK, ACK",
+          "SYN-ACK, SYN, ACK"
+        ]
+      },
+      "CISSP-T2-004": {
+        "stem": "Ein Nutzer gibt einen Benutzernamen ein. Welcher Schritt der Zugriffskontrolle ist erfolgt?",
+        "explanation": "Identifikation ist die Angabe einer Identität, etwa eines Benutzernamens. Authentifizierung belegt sie, Autorisierung legt ihre Befugnisse fest und Zurechenbarkeit ordnet ihr Handlungen zu.",
+        "skillLabel": "Identifikation und Authentifizierung",
+        "options": [
+          "Autorisierung",
+          "Zurechenbarkeit",
+          "Identifikation",
+          "Authentifizierung"
+        ]
+      },
+      "CISSP-T2-005": {
+        "stem": "Ein Mitarbeiter soll ohne strafbare Handlung gegen die firmeninternen Regeln zur zulässigen Nutzung verstoßen haben. Um welche Untersuchung handelt es sich?",
+        "explanation": "Administrative oder betriebliche Untersuchungen betreffen interne Richtlinien. Strafrechtliche Ermittlungen beziehen Strafverfolgungsbehörden ein und erfordern einen Nachweis ohne vernünftigen Zweifel.",
+        "skillLabel": "Untersuchungsarten",
+        "options": [
+          "Administrative Untersuchung",
+          "Zivilrechtliche Untersuchung",
+          "Aufsichtsrechtliche Untersuchung",
+          "Strafrechtliche Untersuchung"
+        ]
+      },
+      "CISSP-T2-006": {
+        "stem": "Ein Unternehmen muss der Aufsicht belegen, dass seine Kontrollen das ganze Jahr über und über den Prüfungstag hinaus funktionieren. Was sollte es einführen?",
+        "explanation": "Kontinuierliche Überwachung wie in NIST SP 800-137 verfolgt die Kontrollwirksamkeit im Zeitverlauf und meldet Abweichungen. Das unterstützt den fortlaufenden Wirksamkeitsnachweis.",
+        "skillLabel": "Bewertungsstrategie",
+        "options": [
+          "Jährliche Prüfung aller Sicherheitsrichtlinien durch Recht und Compliance",
+          "Einen einzelnen jährlichen Penetrationstest",
+          "Ein jährliches Bestätigungsformular für Beschäftigte",
+          "Laufende Überwachung mit Berichten über zentrale Kennzahlen an die Leitung"
+        ]
+      },
+      "CISSP-T2-007": {
+        "stem": "Welcher Faktor ist für die Einstufung eines Datenbestands am WICHTIGSTEN?",
+        "explanation": "Die Einstufung richtet sich nach Wert und Sensibilität der Daten, also dem Schaden bei Verlust von Vertraulichkeit, Integrität oder Verfügbarkeit. Speicherkosten und Nutzung entscheiden darüber nicht.",
+        "skillLabel": "Klassifizierungskriterien",
+        "options": [
+          "Die Kosten des verwendeten Speichersystems",
+          "Die Zahl der Beschäftigten und Auftragnehmer, die die Daten derzeit täglich nutzen",
+          "Das Alter der Anwendung, die die Daten erzeugt hat",
+          "Die Folgen einer Offenlegung oder Änderung für die Organisation"
+        ]
+      },
+      "CISSP-T2-008": {
+        "stem": "Ein Entwickler spielt ohne Prüfung durch Kollegen eine angeblich geringfügige Änderung direkt in die Produktion ein. Welche Kontrolle wurde umgangen?",
+        "explanation": "Entwickler sollten die Produktivumgebung nicht direkt ändern. Änderungsmanagement verlangt Prüfung und Genehmigung. Getrennte Umgebungen setzen das durch.",
+        "skillLabel": "Änderungssteuerung in der Entwicklung",
+        "options": [
+          "Lasttest gemäß Kapazitätsmanagementplan",
+          "Mehrfaktorauthentifizierung für das Entwicklerkonto im Code-Repository",
+          "Verschlüsselung des Quellcode-Repositorys",
+          "Änderungsmanagement mit Trennung von Entwicklung und Produktion"
+        ]
+      },
+      "CISSP-T2-009": {
+        "stem": "Das Patientenaktensystem eines Krankenhauses zeigt korrekte Daten, ist aber während eines Netzausfalls für Pflegekräfte unerreichbar. Welches Schutzziel ist verletzt?",
+        "explanation": "Verfügbarkeit bedeutet, dass Berechtigte bei Bedarf Informationen und Systeme erreichen. Die Daten sind intakt und vertraulich geblieben. Integrität und Vertraulichkeit sind daher gewahrt.",
+        "skillLabel": "CIA-Triade",
+        "options": [
+          "Vertraulichkeit",
+          "Verfügbarkeit",
+          "Integrität",
+          "Authentizität"
+        ]
+      },
+      "CISSP-T2-010": {
+        "stem": "Ein Unternehmen schützt Lohndaten durch Firewall, Endpunktschutz, Verschlüsselung und Zugriffsprüfungen. Ein einzelner Ausfall legt die Daten dadurch nicht offen. Welches Prinzip ist das?",
+        "explanation": "Mehrschichtige Verteidigung kombiniert unabhängige Kontrollen. Ein Angreifer muss mehrere überwinden, sodass der Ausfall einer einzelnen Kontrolle nicht zur Kompromittierung führt.",
+        "skillLabel": "Mehrschichtige Verteidigung",
+        "options": [
+          "Sicherheit durch Verschleierung",
+          "Einfachheit der Mechanismen",
+          "Sicherer Zustand bei Ausfall",
+          "Mehrschichtige Verteidigung"
+        ]
+      },
+      "CISSP-T2-011": {
+        "stem": "Ein Webserver muss Forward Secrecy bieten, damit ein späterer Diebstahl seines privaten Schlüssels frühere Sitzungen nicht offenlegt. Was sollte konfiguriert werden?",
+        "explanation": "Ephemeres Diffie-Hellman erzeugt für jede Sitzung einen neuen Schlüssel. Ein gestohlener Serverschlüssel entschlüsselt daher keinen aufgezeichneten Verkehr. TLS 1.3 hat den statischen RSA-Schlüsselaustausch abgeschafft.",
+        "skillLabel": "TLS",
+        "options": [
+          "HTTP mit selbstsigniertem Zertifikat",
+          "TLS 1.0 mit RSA-Schlüsselaustausch",
+          "SSL 3.0 mit längerem RSA-Schlüssel und Zertifikat einer öffentlichen Zertifizierungsstelle",
+          "TLS 1.3 mit ausschließlich ephemerem Schlüsselaustausch"
+        ]
+      },
+      "CISSP-T2-012": {
+        "stem": "Welcher Wert dient dem Vergleich der Gesamtgenauigkeit verschiedener biometrischer Systeme?",
+        "explanation": "Bei der Gleichfehlerrate (CER) sind Falschakzeptanzrate (FAR) und Falschrückweisungsrate (FRR) gleich. Je niedriger die CER, desto genauer das System.",
+        "skillLabel": "Einstellung biometrischer Systeme",
+        "options": [
+          "Allein die Falschrückweisungsrate",
+          "Erfassungsdauer",
+          "Durchsatz",
+          "Gleichfehlerrate"
+        ]
+      },
+      "CISSP-T2-013": {
+        "stem": "Welche Voraussetzung muss ein Beweismittel erfüllen, um vor Gericht zulässig zu sein?",
+        "explanation": "Gerichte verlangen im Allgemeinen relevante, entscheidungserhebliche und geeignete Beweismittel, also verlässliche und rechtmäßig beschaffte Belege. Lücken in der Beweismittelkette oder rechtswidrige Beschaffung können zum Ausschluss führen.",
+        "skillLabel": "Zulässigkeit von Beweismitteln",
+        "options": [
+          "Der Eigentümer des Herkunftssystems muss es unterzeichnen",
+          "Es muss relevant, verlässlich und rechtmäßig beschafft sein",
+          "Die Polizei muss es sichergestellt haben",
+          "Es muss digital vorliegen"
+        ]
+      },
+      "CISSP-T2-014": {
+        "stem": "Was unterscheidet eine Schwachstellenbewertung im Wesentlichen von einem Penetrationstest?",
+        "explanation": "Eine Schwachstellenbewertung ermittelt und bewertet Schwächen. Ein Penetrationstest nutzt sie darüber hinaus aus, um tatsächliche Folgen zu zeigen. Beide erfordern Genehmigung.",
+        "skillLabel": "Schwachstellenbewertung und Penetrationstest",
+        "options": [
+          "Nur externe Firmen führen Schwachstellenbewertungen durch",
+          "Ein Penetrationstest umfasst nur Webanwendungen",
+          "Nur eine Schwachstellenbewertung erfordert stets eine schriftliche Genehmigung",
+          "Ein Penetrationstest versucht Schwächen auszunutzen, eine Bewertung identifiziert sie"
+        ]
+      },
+      "CISSP-T2-015": {
+        "stem": "Eine bisher geheime Spezifikation wurde mit der Produkteinführung öffentlich. Was sollte der Dateneigentümer tun?",
+        "explanation": "Die Einstufung ist über den Datenlebenszyklus zu prüfen. Übermäßiger Schutz öffentlicher Informationen verschwendet Ressourcen. Daher sollte der Eigentümer die Einstufung senken.",
+        "skillLabel": "Herabstufung",
+        "options": [
+          "Die ursprüngliche Einstufung aus Konsistenzgründen beibehalten",
+          "Die Spezifikation niedriger einstufen",
+          "Alle Kopien der Spezifikation vernichten",
+          "Den Datenverwalter um erneute Verschlüsselung der Spezifikation bitten"
+        ]
+      },
+      "CISSP-T2-016": {
+        "stem": "Welche Praxis verhindert Pufferüberläufe in neuem Code am BESTEN?",
+        "explanation": "Überläufe entstehen, wenn eine Eingabe den zugewiesenen Puffer überschreitet. Speichersichere Sprachen und strenge Grenzprüfungen verhindern das. ASLR und DEP erschweren die Ausnutzung.",
+        "skillLabel": "Pufferüberlauf",
+        "options": [
+          "Speichersichere Sprachen nutzen oder bei allen Eingaben die Grenzen prüfen",
+          "Die Anwendung auf schnellerer Hardware ausführen",
+          "Alle Eingabewerte vor Verarbeitung oder Speicherung durch die Anwendung hashen",
+          "Daten vor dem Schreiben in den Speicher komprimieren"
+        ]
+      },
+      "CISSP-T2-017": {
+        "stem": "Der CEO sagt dem CISO, ein neues Sicherheitsprogramm werde Produktveröffentlichungen verzögern. Was sollte der CISO tun?",
+        "explanation": "Sicherheit unterstützt den Unternehmensauftrag. Der CISO richtet das Programm an den Geschäftszielen aus und erläutert Risiken aus Geschäftssicht. Er sollte die Geschäftsleitung weder überstimmen noch umgehen.",
+        "skillLabel": "Ausrichtung der Sicherheitsfunktion",
+        "options": [
+          "Das Programm aufgeben und das Risiko im Namen des CEO akzeptieren",
+          "Das Programm fortsetzen, da Sicherheit Vorrang vor Geschwindigkeit haben muss",
+          "Dem Aufsichtsgremium melden, dass der CEO Sicherheitsrisiken ignoriert",
+          "Zeigen, wie das Programm Geschäftsziele unterstützt, und es daran anpassen"
+        ]
+      },
+      "CISSP-T2-018": {
+        "stem": "Beim Entwurf einer mobilen App wählt der Architekt die datenschutzfreundlichsten Voreinstellungen und erfasst den Standort nur bei Bedarf einer Funktion. Welcher Ansatz ist das?",
+        "explanation": "Privacy by Design integriert Datenschutz von Anfang an. Datenschutzfreundliche Einstellungen sind Standard und jede Funktion erhält nur die benötigten Daten.",
+        "skillLabel": "Datenschutz durch Technikgestaltung",
+        "options": [
+          "Vertrauen und überprüfen",
+          "Funktionstrennung",
+          "Privacy by Design",
+          "Sicherheit durch Verschleierung"
+        ]
+      },
+      "CISSP-T2-019": {
+        "stem": "Wo sollte ein Unternehmen seinen öffentlichen Webserver platzieren?",
+        "explanation": "Ein abgeschirmtes Subnetz (DMZ) macht öffentliche Dienste erreichbar. Firewalls begrenzen deren interne Zugriffe, sodass ein kompromittierter Webserver keinen direkten Zugang zu internen Systemen eröffnet.",
+        "skillLabel": "DMZ",
+        "options": [
+          "In einem abgeschirmten Subnetz zwischen Internet und internem Netz",
+          "Im selben VLAN wie die Arbeitsplätze, damit Beschäftigte ihn schnell erreichen",
+          "Im internen Netz neben den Datenbankservern",
+          "Direkt im Internet ohne vorgeschaltete Firewall"
+        ]
+      },
+      "CISSP-T2-020": {
+        "stem": "Ein Krankenhaus vergibt Zugriffsrechte nach beruflicher Funktion, etwa Pflegekraft oder Apotheker. Welches Modell ist das?",
+        "explanation": "RBAC ordnet Rechte und Benutzer jeweils Rollen zu. Das vereinfacht die Verwaltung und unterstützt das Prinzip minimaler Rechte.",
+        "skillLabel": "Rollenbasierte Zugriffskontrolle",
+        "options": [
+          "Obligatorische Zugriffskontrolle",
+          "Attributbasierte Zugriffskontrolle",
+          "Rollenbasierte Zugriffskontrolle",
+          "Benutzerbestimmbare Zugriffskontrolle"
+        ]
+      },
+      "CISSP-T2-021": {
+        "stem": "Welche Kontrolle untersucht ausgehenden Verkehr auf Anzeichen für Datendiebstahl?",
+        "explanation": "Egress Monitoring prüft aus dem Netz abfließenden Verkehr etwa mit DLP und Datenanalysen, um Datenabfluss und Kommunikation mit Steuerungsservern zu erkennen.",
+        "skillLabel": "Überwachung ausgehenden Verkehrs",
+        "options": [
+          "Port Knocking an der Firewall",
+          "Egress Monitoring mit DLP",
+          "Ein Paketfilter für eingehenden Verkehr",
+          "Ein abgeschirmtes Subnetz für Webserver"
+        ]
+      },
+      "CISSP-T2-022": {
+        "stem": "Ein Schwachstellenscanner meldet einen kritischen Fehler auf einem Server. Der Administrator sagt, der Patch sei installiert. Was sollte der Sicherheitsanalyst tun?",
+        "explanation": "Scanner liefern falsch positive und falsch negative Ergebnisse. Vor einer Entscheidung sollte der Analyst die Fakten anhand der Version oder der Nachweise überprüfen.",
+        "skillLabel": "Fehlalarme",
+        "options": [
+          "Den Befund vor Abschluss oder Eskalation manuell prüfen",
+          "Den Befund aufgrund der Aussage des Administrators zum installierten Patch schließen",
+          "Den Server von künftigen Scans ausnehmen",
+          "Den Befund als bestätigtes kritisches Risiko an die Geschäftsleitung eskalieren"
+        ]
+      },
+      "CISSP-T2-023": {
+        "stem": "Ein Dokument schreibt für alle Laptops vollständige Festplattenverschlüsselung mit AES-256 vor. Welcher Dokumenttyp ist das?",
+        "explanation": "Ein Standard unterstützt eine Richtlinie durch eine verbindliche konkrete Anforderung wie eine bestimmte Technik oder Einstellung. Ein Leitfaden gibt unverbindliche Empfehlungen, eine Verfahrensanweisung die Umsetzungsschritte.",
+        "skillLabel": "Richtlinienhierarchie",
+        "options": [
+          "Leitfaden",
+          "Verfahrensanweisung",
+          "Richtlinie",
+          "Standard"
+        ]
+      },
+      "CISSP-T2-024": {
+        "stem": "Wozu dient vor allem die Kennzeichnung eines Dokuments mit seiner Einstufung?",
+        "explanation": "Kennzeichnungen vermitteln die Einstufung, damit Menschen und Systeme die richtigen Regeln anwenden. Sie allein verhindern keine Kopien.",
+        "skillLabel": "Kennzeichnung",
+        "options": [
+          "Die Erstellung durch den Eigentümer belegen",
+          "Die Suche nach dem Dokument erleichtern",
+          "Kopieren des Dokuments verhindern",
+          "Nutzern den vorgeschriebenen Umgang mit dem Dokument vermitteln"
+        ]
+      },
+      "CISSP-T2-025": {
+        "stem": "Eine Banking-App prüft den Kontostand und belastet das Konto in einem separaten Schritt. Durch zwei gleichzeitige Abhebungen überzieht ein Angreifer das Konto. Welche Schwachstelle liegt vor?",
+        "explanation": "Beide Anfragen bestehen die Kontostandsprüfung vor der ersten Belastung. Der geprüfte Zustand weicht damit vom verwendeten ab. Atomare Transaktionen oder Sperren für Prüfung und Aktualisierung schließen diese Lücke.",
+        "skillLabel": "Race Conditions",
+        "options": [
+          "Ganzzahlüberlauf",
+          "Cross-Site Request Forgery",
+          "Race Condition zwischen Prüfung und Verwendung (TOCTOU)",
+          "Unsicherer direkter Objektverweis"
+        ]
+      },
+      "CISSP-T2-026": {
+        "stem": "Was beschreibt ein Evaluation Assurance Level (EAL) nach den Common Criteria?",
+        "explanation": "EAL1 bis EAL7 beschreiben Tiefe und Strenge der Prüfung anhand von Sicherheitsvorgaben oder eines Schutzprofils. Ein höheres EAL erhöht die Vertrauenswürdigkeit, ohne mehr Funktionen zu bedeuten.",
+        "skillLabel": "Common Criteria",
+        "options": [
+          "Die Anzahl der Sicherheitsfunktionen eines Produkts",
+          "Die Preisklasse des Produkts",
+          "Wie gründlich die Sicherheitsaussagen zu einem Produkt geprüft wurden",
+          "Die höchste Einstufung der Daten, die das Produkt verarbeiten darf"
+        ]
+      },
+      "CISSP-T2-027": {
+        "stem": "Ein Rechenzentrum will den Verkehr zwischen einzelnen Workloads auch innerhalb desselben Subnetzes einschränken. Welcher Ansatz passt?",
+        "explanation": "Mikrosegmentierung setzt Richtlinien pro Workload durch, häufig über softwaredefinierte Netze oder Hostagenten. Das verhindert seitliche Ausbreitung im Subnetz.",
+        "skillLabel": "Mikrosegmentierung",
+        "options": [
+          "ICMP im gesamten Rechenzentrum deaktivieren",
+          "Mikrosegmentierung an jedem Workload durchsetzen",
+          "Alle Workloads in ein einziges VLAN verschieben",
+          "Eine größere äußere Firewall am Internetübergang einsetzen"
+        ]
+      },
+      "CISSP-T2-028": {
+        "stem": "Welches Risiko ist am STÄRKSTEN mit benutzerbestimmbarer Zugriffskontrolle verbunden?",
+        "explanation": "Bei DAC vergeben Eigentümer Rechte nach eigenem Ermessen. Unachtsame oder böswillige Freigaben können sensible Daten verbreiten. MAC verhindert das durch systemseitige Durchsetzung von Kennzeichnungen.",
+        "skillLabel": "Benutzerbestimmbare Zugriffskontrolle",
+        "options": [
+          "Eigentümer können Daten mit Personen teilen, die sie nicht erhalten sollten",
+          "Zugriffsentscheidungen sind für interaktive Nutzung zu langsam",
+          "Rollen werden zu groß für die Verwaltung",
+          "Nutzer benötigen für alle Daten zuerst eine passende Sicherheitsfreigabe"
+        ]
+      },
+      "CISSP-T2-029": {
+        "stem": "Das Einsatzteam entdeckt bei einem Vorfall, dass gesetzlich geschützte personenbezogene Daten offengelegt wurden. Was sollte es tun?",
+        "explanation": "Leitung und Rechtsberatung beurteilen Meldepflichten und Fristen. Das Team eskaliert unverzüglich gemäß Plan. Es entscheidet weder allein über die Offenlegung noch vernichtet es Daten.",
+        "skillLabel": "Vorfallmeldungen",
+        "options": [
+          "Alle Kunden direkt ohne Rücksprache mit der Leitung informieren",
+          "Bis zum vollständigen Abschluss der Untersuchung niemanden informieren",
+          "Leitung und Rechtsberatung informieren, damit Meldepflichten erfüllt werden",
+          "Die offengelegten Daten löschen, um die Meldepflicht zu beseitigen"
+        ]
+      },
+      "CISSP-T2-030": {
+        "stem": "Eine kleine Organisation hat keine verlässlichen Zahlen zu Vermögenswerten oder Vorfallhäufigkeiten. Welche Risikoanalyse passt am BESTEN?",
+        "explanation": "Fehlen belastbare Zahlen, ordnet die qualitative Analyse Risiken etwa als niedrig, mittel oder hoch ein. Der quantitative ALE erfordert glaubwürdige Werte und Häufigkeiten.",
+        "skillLabel": "Qualitative Risikoanalyse",
+        "options": [
+          "Alle Risiken akzeptieren, bis genügend Daten vorliegen",
+          "Quantitative Analyse mit erwartetem Jahresverlust",
+          "Delphi-Methode zur Berechnung exakter Expositionsfaktoren für jeden Vermögenswert",
+          "Qualitative Analyse mit Bewertungen von Wahrscheinlichkeit und Auswirkung"
+        ]
+      },
+      "CISSP-T2-031": {
+        "stem": "Welcher Test untersucht Quellcode auf Fehler, ohne das Programm auszuführen?",
+        "explanation": "SAST analysiert nicht ausgeführten Code und kann Fehler früh in der Entwicklung finden. DAST prüft die laufende Anwendung von außen.",
+        "skillLabel": "Codeprüfung",
+        "options": [
+          "Fuzz-Test",
+          "Statischer Anwendungssicherheitstest",
+          "Dynamischer Anwendungssicherheitstest",
+          "Lasttest"
+        ]
+      },
+      "CISSP-T2-032": {
+        "stem": "Wie heißt das Risiko, das nach Umsetzung der Kontrollen verbleibt?",
+        "explanation": "Das inhärente Risiko oder Gesamtrisiko besteht vor den Kontrollen. Das Restrisiko verbleibt danach. Die Leitung muss es akzeptieren oder weiter behandeln.",
+        "skillLabel": "Restrisiko",
+        "options": [
+          "Kontrollrisiko",
+          "Restrisiko",
+          "Gesamtrisiko",
+          "Inhärentes Risiko"
+        ]
+      },
+      "CISSP-T2-033": {
+        "stem": "Welche Eigenschaft einer kryptografischen Hashfunktion erschwert es, zwei verschiedene Eingaben mit demselben Ergebnis zu finden?",
+        "explanation": "Kollisionsresistenz bedeutet, dass es rechnerisch praktisch unmöglich ist, zwei verschiedene Eingaben mit gleichem Hashwert zu finden. Gewöhnliche Hashfunktionen arbeiten in eine Richtung und ohne Schlüssel.",
+        "skillLabel": "Hashing",
+        "options": [
+          "Kollisionsresistenz",
+          "Schlüsseldiffusion",
+          "Umkehrbarkeit",
+          "Schlüssellänge"
+        ]
+      },
+      "CISSP-T2-034": {
+        "stem": "Was wird beim Software-Defined Networking von der Datenebene getrennt?",
+        "explanation": "SDN verlagert Weiterleitungsentscheidungen auf einen zentralen Controller (Steuerungsebene). Switches leiten den Verkehr weiter (Datenebene). Der Controller wird besonders schützenswert.",
+        "skillLabel": "SDN",
+        "options": [
+          "Die Steuerungsebene",
+          "Die physische Verkabelung",
+          "Die Anwendungsschicht",
+          "Die Stromversorgung"
+        ]
+      },
+      "CISSP-T2-035": {
+        "stem": "Was ist das HAUPTRISIKO bei Einführung von Single Sign-on?",
+        "explanation": "SSO bündelt Zugriffe in einem Satz Zugangsdaten und macht ihn zum lohnenden Ziel. Die übliche Gegenmaßnahme ist starke MFA bei der SSO-Anmeldung.",
+        "skillLabel": "Risiken der Einmalanmeldung",
+        "options": [
+          "Nutzer müssen mehr Passwörter behalten",
+          "Kompromittierte Zugangsdaten öffnen alle angebundenen Anwendungen",
+          "Passwortrücksetzungen führen zu mehr Helpdesk-Anrufen",
+          "Anwendungen können Aktivitäten einzelner Nutzer nicht mehr protokollieren"
+        ]
+      },
+      "CISSP-T2-036": {
+        "stem": "Was verhindert am BESTEN, dass unbekannte Schadsoftware auf einem Kioskcomputer läuft?",
+        "explanation": "Zulassungslisten erlauben nur genehmigte Programme und blockieren auch neue, den Signaturen unbekannte Schadsoftware. Das passt zu Systemen mit festem Zweck wie Kiosken.",
+        "skillLabel": "Zulassungslisten",
+        "options": [
+          "Eine Zulassungsliste für Anwendungen",
+          "Signaturbasierter Virenschutz",
+          "Ein hostbasiertes IDS im Alarmmodus",
+          "Wöchentliche Schwachstellenscans"
+        ]
+      },
+      "CISSP-T2-037": {
+        "stem": "Eine defekte Festplatte enthielt streng geheime Daten und lässt sich nicht einschalten. Welches Bereinigungsverfahren ist am BESTEN geeignet?",
+        "explanation": "Ein Laufwerk ohne Stromversorgung lässt sich weder zuverlässig überschreiben noch kryptografisch löschen. Bei hochsensiblen Daten bietet die Zerstörung Sicherheit.",
+        "skillLabel": "Physische Zerstörung",
+        "options": [
+          "Physische Zerstörung, etwa durch Schreddern oder Zermahlen",
+          "Neuformatierung im Datenrettungslabor",
+          "Dreifaches Überschreiben mit Zufallsdaten",
+          "Kryptografisches Löschen über den eigenen Controller und Firmwarebefehle"
+        ]
+      },
+      "CISSP-T2-038": {
+        "stem": "Welche Maßnahme schützt vor Cross-Site Request Forgery?",
+        "explanation": "CSRF verleitet den Browser eines angemeldeten Nutzers zu einer unerwünschten Anfrage. Ein Zufallstoken pro Sitzung oder Formular sowie SameSite-Cookies helfen dem Server, gefälschte Anfragen abzulehnen.",
+        "skillLabel": "CSRF",
+        "options": [
+          "Das Benutzerpasswort in der Datenbank verschlüsseln",
+          "Per CORS alle Ursprünge erlauben",
+          "An die Benutzersitzung gebundene Anti-CSRF-Token",
+          "Lange Sitzungszeitlimits für mehr Komfort"
+        ]
+      },
+      "CISSP-T2-039": {
+        "stem": "Ein Team meldet, dass seine Testfälle 60 % der Codepfade der Anwendung durchlaufen. Worum geht es bei dieser Kennzahl?",
+        "explanation": "Codeabdeckung misst, wie viel Code die Tests durchlaufen. Bei geringer Abdeckung können Fehler in ungeprüften Pfaden verborgen bleiben.",
+        "skillLabel": "Testabdeckung",
+        "options": [
+          "Analyse der Testabdeckung",
+          "Fehlerdichte",
+          "Mittlere Erkennungszeit",
+          "Angestrebte Wiederherstellungszeit"
+        ]
+      },
+      "CISSP-T2-040": {
+        "stem": "Ein Marketingteam möchte für eine Nebenfunktion biometrische Kundendaten sammeln. Das rechtliche Risiko ist hoch, der Nutzen gering. Welche Reaktion passt am BESTEN?",
+        "explanation": "Übersteigen Kosten und Risiken den Nutzen, ist der Verzicht auf die Tätigkeit die klarste Lösung. Auch nach einer Minderung bleibt das rechtliche Risiko der Speicherung biometrischer Daten bestehen.",
+        "skillLabel": "Risikovermeidung",
+        "options": [
+          "Das Risiko wegen des Marketingwerts akzeptieren",
+          "Das Risiko durch Verzicht auf die Erfassung biometrischer Daten vermeiden",
+          "Das Risiko durch Verschlüsselung gespeicherter biometrischer Daten mindern",
+          "Das Risiko durch eine umfangreichere Versicherung übertragen"
+        ]
+      },
+      "CISSP-T2-041": {
+        "stem": "Welche Eigenschaft des einfachen, unauthentifizierten Diffie-Hellman-Verfahrens gefährdet die Vertraulichkeit bei einem Angreifer im Kommunikationspfad?",
+        "explanation": "Diffie-Hellman vereinbart ein gemeinsames Geheimnis, das selbst nie übertragen wird und für passive Mithörer nicht berechenbar ist. Ohne Identitätsprüfung fehlt jedoch die Gewissheit, dass beide Seiten das Geheimnis direkt miteinander und nicht jeweils mit einer Zwischenstelle vereinbaren. Signierte Austauschwerte, etwa mit Zertifikaten wie bei TLS, ergänzen die Authentifizierung.",
+        "skillLabel": "Schlüsselaustausch",
+        "options": [
+          "Es überträgt das gemeinsame Geheimnis über das Netz",
+          "Es authentifiziert keine der beiden Parteien",
+          "Es funktioniert nur mit symmetrischen Schlüsseln von höchstens 56 Bit",
+          "Ein passiver Mithörer kann das gemeinsame Geheimnis berechnen"
+        ]
+      },
+      "CISSP-T2-042": {
+        "stem": "Auftragnehmer brauchen von unverwalteten Geräten aus Browserzugriff auf ein internes Portal. Welche Fernzugriffsmethode gibt am WENIGSTEN frei?",
+        "explanation": "Ein clientloses TLS-Portal gewährt nur Zugriff auf die bereitgestellte Anwendung. Auf dem unverwalteten Gerät ist keine Installation nötig. Vollständige Tunnel öffnen dem Gerät das Netz.",
+        "skillLabel": "VPN-Auswahl",
+        "options": [
+          "Ein clientloses TLS-Portal, das nur diese Anwendung bereitstellt",
+          "Ein Full-Tunnel-IPsec-Client auf jedem Gerät der Auftragnehmer",
+          "Ein IPsec-Standorttunnel zu jedem Auftragnehmer",
+          "Direkter RDP-Zugriff aus dem Internet auf einen gehärteten Sprungserver im internen Netz"
+        ]
+      },
+      "CISSP-T2-043": {
+        "stem": "Netzwerktechniker benötigen auf Routern eine Autorisierung pro Befehl und eine verschlüsselte Übertragung der gesamten AAA-Nutzlast. Welches Protokoll passt?",
+        "explanation": "TACACS+ nutzt TCP, verschlüsselt die gesamte Nutzlast und trennt die AAA-Funktionen. So ist Autorisierung pro Befehl möglich. Klassisches RADIUS nutzt UDP, verschlüsselt nur das Passwort und kombiniert Authentifizierung und Autorisierung.",
+        "skillLabel": "AAA-Protokolle",
+        "options": [
+          "SNMPv1",
+          "RADIUS",
+          "TACACS+",
+          "LDAP"
+        ]
+      },
+      "CISSP-T2-044": {
+        "stem": "Ein Informationsdienst meldet eine neue Angriffskampagne gegen die eigene Branche und nennt konkrete Indikatoren. Was sollte das SOC ZUERST tun?",
+        "explanation": "Die gezielte Suche nach den Indikatoren zeigt, ob die Organisation schon betroffen ist. Danach lassen sich Erkennungs- und Sperrmaßnahmen auf diese Indikatoren abstimmen.",
+        "skillLabel": "Bedrohungsinformationen",
+        "options": [
+          "Den gesamten Verkehr aus allen genannten Ländern sperren",
+          "Warten, bis die Kampagne in den Nachrichten erscheint",
+          "Vorsorglich alle Server neu aufsetzen",
+          "Eigene Protokolle und Systeme auf diese Indikatoren prüfen"
+        ]
+      },
+      "CISSP-T2-045": {
+        "stem": "In welcher Phase des Datenlebenszyklus sollte die ERSTE Klassifizierung erfolgen?",
+        "explanation": "Daten sollten bei Erstellung oder Erhebung klassifiziert werden, damit alle späteren Phasen die richtigen Kontrollen anwenden. Wer bis zur Speicherung oder Nutzung wartet, lässt sie zeitweise ungeschützt.",
+        "skillLabel": "Datenlebenszyklus",
+        "options": [
+          "Nutzung",
+          "Erstellung",
+          "Archivierung",
+          "Speicherung"
+        ]
+      },
+      "CISSP-T2-046": {
+        "stem": "Die API einer mobilen App gibt nach Änderung der Datensatznummer in der URL beliebige Kundendatensätze zurück. Was ist die Ursache?",
+        "explanation": "Hier versagt die Autorisierung auf Objektebene. Der Server muss für jedes angeforderte Objekt die Zugriffsberechtigung des Aufrufers prüfen. Auf das Verbergen von IDs durch die App darf er sich nicht verlassen.",
+        "skillLabel": "API-Sicherheit",
+        "options": [
+          "Antworten in JSON statt XML",
+          "Fehlende TLS-Verschlüsselung zwischen App und API",
+          "Fehlende serverseitige Autorisierungsprüfung auf Objektebene",
+          "Zu kurze Datensatznummern"
+        ]
+      },
+      "CISSP-T2-047": {
+        "stem": "Welcher Test prüft, ob zwei Komponenten über ihre API Daten korrekt austauschen, einschließlich der Fehlerbehandlung?",
+        "explanation": "Schnittstellentests umfassen APIs, Benutzeroberflächen und physische Schnittstellen. Sie prüfen sowohl gültigen Datenaustausch als auch den Umgang mit Fehlern.",
+        "skillLabel": "Schnittstellentests",
+        "options": [
+          "Überwachung echter Benutzeraktivitäten",
+          "Penetrationstest",
+          "Schnittstellentest",
+          "Regressionstest"
+        ]
+      },
+      "CISSP-T2-048": {
+        "stem": "Die Bestelldatenbank wird alle 4 Stunden gesichert. Laut BIA ist höchstens der Verlust von Transaktionen aus 15 Minuten tragbar. Welche Anforderung verfehlt das Konzept?",
+        "explanation": "Das RPO bezeichnet den maximal tragbaren Datenverlust als Zeitspanne. Bei Sicherung alle 4 Stunden können Daten aus bis zu 4 Stunden verloren gehen. Für 15 Minuten RPO sind häufigere Sicherungen, Journalführung oder Replikation nötig. RTO und MTD betreffen die Ausfalldauer, nicht den Datenverlust.",
+        "skillLabel": "Wiederherstellungspunkt (RPO)",
+        "options": [
+          "Die maximal tolerierbare Ausfallzeit",
+          "Den angestrebten Wiederherstellungspunkt",
+          "Die angestrebte Wiederherstellungszeit",
+          "Die mittlere Zeit zwischen Ausfällen"
+        ]
+      },
+      "CISSP-T2-049": {
+        "stem": "Was ist bei einem gut konzipierten Verschlüsselungssystem der WICHTIGSTE Sicherheitsfaktor?",
+        "explanation": "Nach dem Kerckhoffs-Prinzip sollte ein System selbst dann sicher bleiben, wenn außer dem Schlüssel alles öffentlich bekannt ist. Probleme entstehen meist bei Erzeugung, Speicherung, Wechsel und Vernichtung der Schlüssel.",
+        "skillLabel": "Schlüsselmanagement",
+        "options": [
+          "Geheimhaltung des Algorithmus",
+          "Prozessorgeschwindigkeit",
+          "Länge des Geheimtexts",
+          "Schutz der Schlüssel"
+        ]
+      },
+      "CISSP-T2-050": {
+        "stem": "Ein Angreifer richtet einen Zugangspunkt mit demselben Namen wie das Firmennetz ein, um Anmeldedaten abzugreifen. Wie heißt das?",
+        "explanation": "Ein Evil Twin imitiert eine legitime SSID. 802.1X mit Serverzertifikatsprüfung hilft Clients, einen Zugangspunkt ohne gültigen Identitätsnachweis abzulehnen.",
+        "skillLabel": "Funknetzangriffe",
+        "options": [
+          "Evil Twin",
+          "Bluejacking",
+          "MAC-Flooding",
+          "War Chalking"
+        ]
+      },
+      "CISSP-T2-051": {
+        "stem": "Die Personalabteilung meldet Kündigungen der IT erst eine Woche nach dem Ausscheiden. Was wäre die BESTE Verbesserung?",
+        "explanation": "Die Kopplung des Identitätsmanagements an Personalereignisse entzieht Rechte rechtzeitig und einheitlich. Berichte über inaktive Konten decken Lücken erst nach dem Risikofenster auf.",
+        "skillLabel": "Entzug von Zugriffsrechten",
+        "options": [
+          "Monatlich Konten ohne Anmeldung auflisten und nach Prüfung deaktivieren",
+          "Vorgesetzte bitten, Nutzern Anmeldungen nach dem Ausscheiden zu untersagen",
+          "Den Zugriff am Austrittsdatum automatisch über das führende Personalsystem entziehen",
+          "Die Passwortgültigkeit für alle auf 7 Tage verkürzen"
+        ]
+      },
+      "CISSP-T2-052": {
+        "stem": "Welches Werkzeug bildet für jeden Nutzer ein Profil des normalen Verhaltens und meldet Abweichungen wie eine Anmeldung um 3 Uhr morgens aus einem neuen Land?",
+        "explanation": "UEBA nutzt Statistik und maschinelles Lernen, um Auffälligkeiten zu erkennen, die Regeln und Signaturen übersehen, etwa kompromittierte Konten und interne Bedrohungen.",
+        "skillLabel": "UEBA",
+        "options": [
+          "Netzwerkadressübersetzung",
+          "User and Entity Behavior Analytics",
+          "Ein Webproxy-Cache",
+          "Signaturbasiertes IDS"
+        ]
+      },
+      "CISSP-T2-053": {
+        "stem": "Was ist das WICHTIGSTE Ergebnis einer Geschäftsauswirkungsanalyse?",
+        "explanation": "Die BIA ermittelt kritische Geschäftsfunktionen, zeitabhängige Ausfallfolgen sowie MTD, RTO und RPO. Strategien und Verfahren folgen später im Planungsprozess.",
+        "skillLabel": "Zweck der BIA",
+        "options": [
+          "Eine Schwachstellenliste für jedes kritische System",
+          "Priorisierte kritische Prozesse mit ihren Anforderungen an die Wiederherstellungszeit",
+          "Detaillierte technische Verfahren zur Serverwiederherstellung",
+          "Kostenvergleich eines Hot Site mit einem Warm oder Cold Site"
+        ]
+      },
+      "CISSP-T2-054": {
+        "stem": "Welche Kennzahl ist ein zentraler Risikoindikator und kein Leistungsindikator?",
+        "explanation": "Ein KRI signalisiert steigendes Risiko, etwa durch länger bestehende kritische Schwachstellen an exponierten Systemen. KPIs messen die Leistung von Prozessen.",
+        "skillLabel": "KPIs und KRIs",
+        "options": [
+          "Anteil der binnen eines Tages geschlossenen Helpdesk-Tickets",
+          "Anzahl der Sensibilisierungsveranstaltungen für Beschäftigte und Auftragnehmer in diesem Quartal",
+          "Anzahl der seit mehr als 30 Tagen bestehenden kritischen Schwachstellen auf öffentlich erreichbaren Systemen",
+          "Die diesjährigen Ausgaben für Sicherheitswerkzeuge"
+        ]
+      },
+      "CISSP-T2-055": {
+        "stem": "Ein Webformular erfasst Geburtsdaten von Kunden, obwohl kein Geschäftsprozess sie nutzt. Was sollte der Datenschutzmanager empfehlen?",
+        "explanation": "Datenminimierung begrenzt die Erhebung auf das für einen festgelegten Zweck Erforderliche. Nicht erhobene Daten können nicht abfließen. Das ist wirksamer als ihr nachträglicher Schutz.",
+        "skillLabel": "Datenminimierung",
+        "options": [
+          "Keine Geburtsdaten mehr erheben und vorhandene löschen",
+          "Geburtsdaten auf allen Bildschirmen maskieren",
+          "Nur dem Marketingteam Zugriff auf gespeicherte Geburtsdaten erlauben",
+          "Geburtsdaten in der Datenbank verschlüsseln"
+        ]
+      },
+      "CISSP-T2-056": {
+        "stem": "Eine Datenbank führt zwei Versionen eines Datensatzes auf verschiedenen Geheimhaltungsstufen. Nutzer mit niedrigerer Freigabe können so nicht auf geheime Daten schließen. Wie heißt das Verfahren?",
+        "explanation": "Polyinstanziierung erzeugt mehrere Instanzen eines Datensatzes auf verschiedenen Stufen und verhindert so Rückschlüsse auf höher eingestufte Informationen.",
+        "skillLabel": "Polyinstanziierung",
+        "options": [
+          "Normalisierung",
+          "Data Mining",
+          "Polyinstanziierung",
+          "Aggregation"
+        ]
+      },
+      "CISSP-T2-057": {
+        "stem": "Einem Angreifer liegen viele Klartexte mit den zugehörigen Geheimtexten vor, anhand derer er den Schlüssel ermitteln will. Wie heißt dieser Angriffstyp?",
+        "explanation": "Bei Known Plaintext liegen Paare aus Klartext und Geheimtext vor. Bei Chosen Plaintext kann der Angreifer die zu verschlüsselnden Klartexte selbst wählen.",
+        "skillLabel": "Arten kryptanalytischer Angriffe",
+        "options": [
+          "Chosen Ciphertext",
+          "Geburtstagsangriff",
+          "Known Plaintext",
+          "Ciphertext Only"
+        ]
+      },
+      "CISSP-T2-058": {
+        "stem": "Ein Unternehmen will Angriffe erkennen, die seine äußere Firewall in Richtung interner Server passieren. Wo sollte ZUERST ein Netzwerk-IDS-Sensor platziert werden?",
+        "explanation": "Ein interner Sensor sieht den Verkehr, der die Firewall passiert hat. Seine Meldungen betreffen daher tatsächliche Gefahren für interne Server. Außen sieht er vor allem ohnehin blockierten Verkehr.",
+        "skillLabel": "Platzierung von IDS-Sensoren",
+        "options": [
+          "Auf jedem Mitarbeiterlaptop",
+          "Im Sicherungsnetz mit Kopien sämtlicher Serverdaten",
+          "Auf der Innenseite der Firewall vor dem Serversegment",
+          "Außerhalb der Firewall an der Internetanbindung"
+        ]
+      },
+      "CISSP-T2-059": {
+        "stem": "Was senkt das Risiko, dass jemand einen unbeaufsichtigten Arbeitsplatz mit angemeldetem Benutzer nutzt?",
+        "explanation": "Sitzungszeitlimits und Bildschirmsperren verhindern die Nutzung unbeaufsichtigter Sitzungen. Festplattenverschlüsselung schützt Daten bei ausgeschaltetem Gerät, nicht während einer offenen Sitzung.",
+        "skillLabel": "Sitzungsverwaltung",
+        "options": [
+          "Ein längeres, komplexeres Passwort für das Benutzerkonto",
+          "Automatische Bildschirmsperre nach kurzer Inaktivität",
+          "Antivirensoftware mit täglichen Updates",
+          "Vollständige Festplattenverschlüsselung"
+        ]
+      },
+      "CISSP-T2-060": {
+        "stem": "Eine Führungskraft mit Freigabe für „Streng geheim“ möchte eine als „Geheim“ eingestufte Projektdatei ohne Bezug zu ihrer Arbeit lesen. Was sollte geschehen?",
+        "explanation": "Die Freigabe zeigt, bis zu welcher Stufe eine Person vertrauenswürdig ist. Das Need-to-know-Prinzip beschränkt den Zugriff unabhängig davon auf die für die Aufgabe benötigten Informationen.",
+        "skillLabel": "Kenntnis nur bei Bedarf",
+        "options": [
+          "Zugriff verweigern, da kein dienstlicher Kenntnisbedarf besteht",
+          "Zugriff nach Unterzeichnung einer Vertraulichkeitsvereinbarung gewähren",
+          "Zugriff wegen der höheren Freigabe gewähren",
+          "Zugriff nur befristet gewähren"
+        ]
+      },
+      "CISSP-T2-061": {
+        "stem": "Welches Schutzrecht erfasst automatisch bei der Erstellung die konkrete Ausdrucksform des Quellcodes eines Programms?",
+        "explanation": "Das Urheberrecht schützt eigene schöpferische Werke einschließlich Quellcode, sobald sie in greifbarer Form festgehalten sind. Der Schutz gilt der Ausdrucksform und erstreckt sich nicht auf die zugrunde liegende Idee.",
+        "skillLabel": "Geistiges Eigentum",
+        "options": [
+          "Geschäftsgeheimnis",
+          "Urheberrecht",
+          "Patent",
+          "Marke"
+        ]
+      },
+      "CISSP-T2-062": {
+        "stem": "Welcher Test der Geschäftskontinuität prüft die Wiederherstellung am Ausweichstandort ohne Unterbrechung des Produktivbetriebs?",
+        "explanation": "Ein Paralleltest fährt Systeme am Ausweichstandort hoch, während der Hauptstandort weiterläuft. Beim riskantesten Test mit vollständiger Unterbrechung wird der Hauptstandort abgeschaltet.",
+        "skillLabel": "Wiederanlauftests",
+        "options": [
+          "Test mit vollständiger Unterbrechung",
+          "Checklistenprüfung",
+          "Planübung",
+          "Paralleltest"
+        ]
+      },
+      "CISSP-T2-063": {
+        "stem": "Warum ist ein genaues Hard- und Softwareinventar grundlegend für den Schutz von Vermögenswerten?",
+        "explanation": "Das Inventar steuert Patchen, Lizenzierung, Überwachung und Klassifizierung. Unbekannte Ressourcen bleiben unverwaltet und ungepatcht und werden so zu leichten Zielen.",
+        "skillLabel": "Inventarisierung",
+        "options": [
+          "Unbekannte Vermögenswerte lassen sich nicht schützen",
+          "Es ist für die steuerliche Abschreibungsberechnung nötig",
+          "Es erlaubt Nutzern die Installation jeder benötigten Software",
+          "Es macht Schwachstellenscans überflüssig"
+        ]
+      },
+      "CISSP-T2-064": {
+        "stem": "Entwickler nutzen neuerdings einen KI-Assistenten zum Programmieren. Welche Kontrolle ist am BESTEN?",
+        "explanation": "KI-Code kann Schwachstellen, veraltete Bibliotheken oder Lizenzprobleme enthalten. Er unterliegt denselben Standards für sichere Programmierung, Prüfungen und Tests wie von Menschen geschriebener Code.",
+        "skillLabel": "KI-generierter Code",
+        "options": [
+          "Zur Zeitersparnis jegliche Prüfung von KI-Code verbieten",
+          "Dem Assistenten direkte Commits in den Hauptbranch erlauben",
+          "Generierten Code wie anderen Code prüfen und automatisierten Sicherheitstests unterziehen",
+          "Dem Code vertrauen, da das Training Millionen geprüfter öffentlicher Codezeilen umfasste"
+        ]
+      },
+      "CISSP-T2-065": {
+        "stem": "Eine Behörde muss Daten 25 Jahre geheim halten. Was sollte der Architekt einplanen?",
+        "explanation": "Heute abgefangene Daten könnten später durch Quantencomputer entschlüsselt werden, die RSA und Kryptografie auf elliptischen Kurven überwinden können. NIST veröffentlichte 2024 die ersten Post-Quanten-Standards ML-KEM, ML-DSA und SLH-DSA.",
+        "skillLabel": "Post-Quanten-Kryptografie",
+        "options": [
+          "Sofort die Länge aller SHA-256-Hashes verdoppeln",
+          "Migration zu quantenresistenten Verfahren wie ML-KEM",
+          "AES-256 bei allen gespeicherten Daten wegen der längeren RSA-Schlüssel durch RSA-2048 ersetzen",
+          "Bereits archivierte Daten von der Verschlüsselung ausnehmen"
+        ]
+      },
+      "CISSP-T2-066": {
+        "stem": "Welche Maßnahme schützt die Inhalte von VoIP-Gesprächen vor Abhören?",
+        "explanation": "Secure RTP verschlüsselt den Sprachstrom und SIP über TLS schützt den Gesprächsaufbau. Zusätzlich hilft ein eigenes Sprach-VLAN getrennt vom Datenverkehr.",
+        "skillLabel": "VoIP-Sicherheit",
+        "options": [
+          "Quality of Service deaktivieren",
+          "SRTP für Mediendaten und TLS für die SIP-Signalisierung",
+          "Eine längere Durchwahlnummer verwenden",
+          "Telefone zur Routingvereinfachung ins gleiche VLAN wie PCs stellen"
+        ]
+      },
+      "CISSP-T2-067": {
+        "stem": "Eine Prüfung entdeckt Dienstkonten mit unveränderten Passwörtern und erlaubter interaktiver Anmeldung. Was sollte die Leitung ZUERST tun?",
+        "explanation": "Ohne Kenntnis der Dienstkonten und ihrer Verantwortlichen können Änderungen Systeme lahmlegen. Danach folgen geregelter Passwortwechsel, Verbot interaktiver Anmeldung und minimale Rechte.",
+        "skillLabel": "Dienstkonten",
+        "options": [
+          "Sofort alle Dienstkonten löschen",
+          "Die Passwörter der Dienstkonten mit dem Helpdesk teilen",
+          "Dienstkonten zur Fehlervermeidung Domänenadministratorrechte geben",
+          "Dienstkonten inventarisieren und jedem einen Verantwortlichen zuweisen"
+        ]
+      },
+      "CISSP-T2-068": {
+        "stem": "Welche RAID-Stufe verteilt Daten streifenweise mit verteilter Parität und verkraftet den Ausfall einer Festplatte?",
+        "explanation": "RAID 5 verteilt Parität über alle Festplatten. Jede einzelne Platte kann ohne Datenverlust ausfallen. RAID 0 bietet keine Redundanz, RAID 1 spiegelt ohne Parität.",
+        "skillLabel": "RAID",
+        "options": [
+          "RAID 1",
+          "RAID 5",
+          "JBOD",
+          "RAID 0"
+        ]
+      },
+      "CISSP-T2-069": {
+        "stem": "Ein Unternehmen bestätigt den Diebstahl personenbezogener Kundendaten. Mehrere Gesetze mit Meldefristen greifen. Wer sollte die Meldepflichten des Unternehmens bestimmen?",
+        "explanation": "Meldepflichten hängen von Rechtsordnung, Datenart und Fristen ab und sind rechtlich zu beurteilen. Die Rechtsberatung berät die Geschäftsleitung, das Einsatzteam liefert die Fakten.",
+        "skillLabel": "Meldung von Datenschutzverletzungen",
+        "options": [
+          "Die Öffentlichkeitsarbeit nach Medieninteresse",
+          "Die Rechtsberatung zusammen mit dem Vorfallreaktionsteam",
+          "Der Sicherheitsanalyst, der den Vorfall zuerst erkannt hat",
+          "Der IT-Leiter nach Anzahl gestohlener Datensätze"
+        ]
+      },
+      "CISSP-T2-070": {
+        "stem": "Ein Prüfer stellt fest, dass eine Kontrolle nicht funktioniert. Der Systemverantwortliche widerspricht und verlangt die Streichung des Befunds. Was sollte der Prüfer tun?",
+        "explanation": "Prüfer berichten, was die Nachweise belegen. Die Sicht der Leitung kann einfließen. Unabhängigkeit verlangt, dass Prüfer Befunde weder auf Druck fallen lassen noch Mängel selbst beheben.",
+        "skillLabel": "Prüfungsfeststellungen",
+        "options": [
+          "Prüfkriterien ändern, damit die Kontrolle bei der nächsten Prüfung besteht",
+          "Den Befund mit Nachweisen und der Stellungnahme der Leitung berichten",
+          "Den Befund für eine gute Beziehung streichen",
+          "Selbst die Kontrolle korrigieren und den Befund schließen"
+        ]
+      },
+      "CISSP-T2-071": {
+        "stem": "Ein Unternehmen will Produkte mit starker Verschlüsselung in mehrere Länder liefern. Was ist am RELEVANTESTEN?",
+        "explanation": "Kryptografie unterliegt als Dual-Use-Technologie Exportkontrollen. Das Wassenaar-Abkommen und nationale Ausfuhrregeln wie die US-amerikanischen EAR regeln mögliche Lieferziele.",
+        "skillLabel": "Ein- und Ausfuhr",
+        "options": [
+          "Exportkontrollen für Kryptografie wie das Wassenaar-Abkommen",
+          "PCI-DSS-Anforderungen zur Verschlüsselung gespeicherter Kartendaten",
+          "DSGVO-Regeln zur Übermittlung personenbezogener Daten aus der EU in andere Länder",
+          "Registrierung des Softwareurheberrechts in jedem Zielland"
+        ]
+      },
+      "CISSP-T2-072": {
+        "stem": "Was ist das GRÖSSTE Risiko, wenn ein Angreifer aus einer virtuellen Maschine ausbricht?",
+        "explanation": "Ein VM-Ausbruch durchbricht die Isolation des Hypervisors. Der Angreifer könnte den Host und alle darauf laufenden Gäste kontrollieren. Daher haben Patches und Härtung des Hypervisors Vorrang.",
+        "skillLabel": "Virtualisierung",
+        "options": [
+          "Beschädigung der für diesen Gast gespeicherten Snapshots",
+          "Verlust des Lizenzschlüssels des Gastbetriebssystems",
+          "Leistungseinbußen der kompromittierten virtuellen Maschine bis zum Neustart",
+          "Zugriff auf den Hypervisor und alle anderen Gäste des Hosts"
+        ]
+      },
+      "CISSP-T2-073": {
+        "stem": "Ein Unternehmen hat SPF- und DKIM-Einträge veröffentlicht. Angreifer täuschen beim Phishing weiterhin seine Domain vor. Was sollte es ergänzen?",
+        "explanation": "DMARC legt fest, wie Empfänger mit Nachrichten ohne erfolgreiche SPF- oder DKIM-Domänenübereinstimmung umgehen, und ermöglicht Berichte. Ohne durchsetzende Richtlinie können gefälschte Nachrichten weiterhin zugestellt werden.",
+        "skillLabel": "E-Mail-Authentifizierung",
+        "options": [
+          "Nur einen längeren DKIM-Schlüssel",
+          "Einen zweiten SPF-Eintrag für dieselbe Domain",
+          "POP3 statt IMAP für Mitarbeiterpost",
+          "Eine DMARC-Richtlinie mit „quarantine“ oder „reject“"
+        ]
+      },
+      "CISSP-T2-074": {
+        "stem": "Mehrere Administratoren teilen ein Root-Konto auf einem Linux-Server. Welches Schutzziel leidet am STÄRKSTEN?",
+        "explanation": "Bei einem gemeinsamen Konto lassen sich Aktionen in Protokollen keiner Person zuordnen. Persönliche Konten mit sudo oder ein PAM-Werkzeug stellen die Zurechenbarkeit wieder her.",
+        "skillLabel": "Zurechenbarkeit",
+        "options": [
+          "Verfügbarkeit",
+          "Zurechenbarkeit",
+          "Integrität des Netzes",
+          "Vertraulichkeit der Serverdaten"
+        ]
+      },
+      "CISSP-T2-075": {
+        "stem": "Ein Unternehmen hat seinen Katastrophenwiederanlaufplan noch nie getestet. Welchen Test sollte es ZUERST durchführen?",
+        "explanation": "Risikoarme Tests wie Checklistenprüfungen oder Planübungen decken zunächst Lücken auf. Riskantere Tests folgen, sobald der Plan tragfähig ist.",
+        "skillLabel": "Tests des Wiederanlaufplans",
+        "options": [
+          "Einen Paralleltest am Ausweichstandort",
+          "Einen Test mit vollständiger Unterbrechung des Produktivbetriebs",
+          "Ein unangekündigtes Umschalten zu Spitzenzeiten",
+          "Den Plan mit dem Wiederherstellungsteam als Planübung durchgehen"
+        ]
+      },
+      "CISSP-T2-076": {
+        "stem": "Ein Anbieter kündigt das Supportende für das Betriebssystem einer kritischen Anlagensteuerung an. Was sollte die Leitung ZUERST tun?",
+        "explanation": "Mit Supportende entfallen Sicherheitspatches. Vor dem Termin sollte die Leitung mit dem Systemverantwortlichen das Risiko bewerten und eine Migration oder kompensierende Maßnahmen wie Isolation planen.",
+        "skillLabel": "Ende des Produktlebenszyklus",
+        "options": [
+          "Vor Supportende das Risiko bewerten und Migration oder kompensierende Kontrollen planen",
+          "Das System weiterbetreiben, da es heute funktioniert",
+          "Wegen der Bedeutung für die Anlage um kostenlose Supportverlängerung bitten",
+          "Das System sofort vom Netzwerk trennen"
+        ]
+      },
+      "CISSP-T2-077": {
+        "stem": "Warum sollte ein Entwicklungsteam einen Standard für sichere Programmierung übernehmen?",
+        "explanation": "Standards wie die SEI-CERT-Programmierstandards bündeln Erkenntnisse über häufige Fehler. Sie reduzieren Fehler und ergänzen die weiterhin notwendigen Tests.",
+        "skillLabel": "Standards für sichere Programmierung",
+        "options": [
+          "Um mit einheitlichen Verfahren bekannte Fehlerklassen zu vermeiden",
+          "Um Sicherheitstests überflüssig zu machen",
+          "Um Code im Produktivbetrieb zu beschleunigen",
+          "Um vor der Veröffentlichung vollständige Fehlerfreiheit zu garantieren"
+        ]
+      },
+      "CISSP-T2-078": {
+        "stem": "Einem Systemadministrator wird heute Nachmittag aus wichtigem Grund gekündigt. Welcher Sicherheitsschritt ist am WICHTIGSTEN?",
+        "explanation": "Bei konfliktreicher Kündigung oder Kündigung aus wichtigem Grund ist der Zugriff bei Mitteilung zu entziehen, um Vergeltung zu verhindern. Austrittsgespräche und Protokollprüfungen sind wichtig, folgen aber erst danach.",
+        "skillLabel": "Ausscheiden von Beschäftigten",
+        "options": [
+          "Im Austrittsgespräch an die Vertraulichkeitsvereinbarung erinnern",
+          "Den Administrator vor dem Gehen alle Passwörter dokumentieren und offene Arbeiten übergeben lassen",
+          "Den Zugriff des Administrators beim Aussprechen der Kündigung sperren",
+          "Die Aktivitätsprotokolle des Administrators aus dem letzten Jahr prüfen"
+        ]
+      },
+      "CISSP-T2-079": {
+        "stem": "Welche Stichprobe eignet sich bei einer Benutzerkontenprüfung am BESTEN zur Kontrolle des Austrittsprozesses?",
+        "explanation": "Ein Abgleich kürzlich ausgeschiedener Personen mit aktiven Konten zeigt, ob Rechte fristgerecht entzogen werden. Genau das soll der Austrittsprozess gewährleisten.",
+        "skillLabel": "Prüfung der Kontenverwaltung",
+        "options": [
+          "In der letzten Woche angelegte Konten",
+          "Konten der in den letzten sechs Monaten ausgeschiedenen Personen",
+          "Konten aller aktuellen Mitglieder der Geschäftsleitung",
+          "Konten mit den längsten und komplexesten Passwörtern"
+        ]
+      },
+      "CISSP-T2-080": {
+        "stem": "Ein Angreifer misst die Dauer von Smartcard-Operationen und ermittelt den Schlüssel der Karte. Welche Angriffsart ist das?",
+        "explanation": "Seitenkanalangriffe beruhen auf physikalischen Begleitinformationen wie Laufzeit, Stromverbrauch oder Abstrahlung und erfordern keine Schwäche im Algorithmus. Implementierungen mit konstanter Laufzeit schützen vor Timing-Angriffen.",
+        "skillLabel": "Seitenkanäle",
+        "options": [
+          "Replay-Angriff",
+          "Brute-Force-Schlüsselsuche",
+          "Zeitbasierter Seitenkanalangriff",
+          "Wörterbuchangriff"
+        ]
+      },
+      "CISSP-T2-081": {
+        "stem": "Welches Gerät trennt Kollisionsdomänen pro Port, behält aber ohne VLAN-Konfiguration eine einzige Broadcast-Domäne bei?",
+        "explanation": "Ein Switch gibt jedem Port eine eigene Kollisionsdomäne. Broadcasts erreichen alle Ports desselben VLANs. Router trennen Broadcast-Domänen.",
+        "skillLabel": "Netzwerkgeräte",
+        "options": [
+          "Switch",
+          "Router",
+          "Repeater",
+          "Hub"
+        ]
+      },
+      "CISSP-T2-082": {
+        "stem": "Was verhindert, dass eine befugte Person eine unbefugte Person direkt hinter sich durch eine gesicherte Tür lässt?",
+        "explanation": "Eine Schleuse lässt pro Authentifizierung nur eine Person passieren und verhindert so Tailgating und Piggybacking. Kameras dokumentieren das Geschehen nur für die spätere Auswertung.",
+        "skillLabel": "Physischer Zutritt",
+        "options": [
+          "Eine Besucherliste",
+          "Eine Überwachungskamera mit Aufzeichnung der Tür",
+          "Eine Personenschleuse zur Zutrittskontrolle",
+          "Nur ein kontaktloser Ausweisleser"
+        ]
+      },
+      "CISSP-T2-083": {
+        "stem": "Sicherungsbänder mit Kundendaten gehen an einen externen Tresorstandort. Welche Maßnahme ist am WICHTIGSTEN?",
+        "explanation": "Verlorene oder gestohlene Bänder führen häufig zu Datenpannen. Verschlüsselung schützt die Inhalte und Nachverfolgung bestätigt durchgehend den Aufenthaltsort.",
+        "skillLabel": "Datenträgerverwaltung",
+        "options": [
+          "Bänder verschlüsseln und während Transport und Lagerung nachverfolgen",
+          "Jedes Band mit den Namen aller darauf erfassten Kunden beschriften",
+          "Bänder im selben Gebäude wie die Server lagern",
+          "Den günstigsten verfügbaren Kurier nutzen"
+        ]
+      },
+      "CISSP-T2-084": {
+        "stem": "Welche Kennzahl zeigt am BESTEN, ob eine Sensibilisierung für Phishing wirkt?",
+        "explanation": "Wirksamkeit zeigt sich an Verhaltensänderungen wie weniger Klicks und mehr Meldungen in Simulationen. Abschlusszahlen belegen die Teilnahme, sagen aber wenig über die Wirkung aus.",
+        "skillLabel": "Sicherheitsbewusstsein",
+        "options": [
+          "Eine Umfrage, ob den Beschäftigten die Schulung gefiel",
+          "Die Entwicklung der Klick- und Melderaten bei simulierten Phishing-Kampagnen",
+          "Die Zahl der behandelten Schulungsfolien",
+          "Die Zahl der Beschäftigten, die das jährliche Schulungsmodul fristgerecht abgeschlossen haben"
+        ]
+      },
+      "CISSP-T2-085": {
+        "stem": "Partner sollen ein Konstruktionsdokument auch außerhalb des Firmennetzes ansehen, aber weder drucken noch weiterleiten dürfen. Welche Maßnahme passt am BESTEN?",
+        "explanation": "DRM oder Information Rights Management bleibt mit dem Dokument verbunden und setzt Nutzungsrechte wie Druck- und Weiterleitungsverbote überall durch.",
+        "skillLabel": "Digitale Rechteverwaltung",
+        "options": [
+          "Digitale Rechteverwaltung",
+          "Ein virtuelles privates Netzwerk",
+          "Überwachung der Dateiintegrität",
+          "Vollständige Festplattenverschlüsselung"
+        ]
+      },
+      "CISSP-T2-086": {
+        "stem": "Ein Scan entdeckt Cloud-Zugriffsschlüssel, die in ein öffentliches Code-Repository eingecheckt wurden. Was sollte das Team ZUERST tun?",
+        "explanation": "Ein öffentlich gewordenes Geheimnis gilt als kompromittiert. Der Widerruf beendet die Gefährdung durch diesen Schlüssel. Danach folgen Bereinigung des Verlaufs und Einrichtung der Suche nach offengelegten Geheimnissen.",
+        "skillLabel": "Repositorys",
+        "options": [
+          "Den Commit aus dem Verlauf löschen",
+          "Die offengelegten Schlüssel widerrufen und ersetzen",
+          "Das Repository privat machen",
+          "Die Datei der Ausschlussliste hinzufügen"
+        ]
+      },
+      "CISSP-T2-087": {
+        "stem": "Ein Unternehmen will laufend prüfen, ob seine Erkennungssysteme gängige Angriffstechniken erkennen. Was passt am BESTEN?",
+        "explanation": "Simulationswerkzeuge spielen bekannte Techniken sicher nach Zeitplan durch und zeigen, welche davon die Kontrollen erkannt oder blockiert haben.",
+        "skillLabel": "Simulation von Sicherheitsverletzungen und Angriffen",
+        "options": [
+          "Eine jährliche Compliance-Checkliste mit Prüfung und Unterschrift der Abteilungsleitungen",
+          "Ein einmaliger externer Penetrationstest",
+          "Automatisierte Angriffs- und Vorfallsimulation nach MITRE ATT&CK",
+          "Hersteller-Whitepaper über die eingesetzten Werkzeuge lesen"
+        ]
+      },
+      "CISSP-T2-088": {
+        "stem": "Ein neuer Standort erhält freie Sichtachsen, Beleuchtung und eine Geländegestaltung, durch die sich Eindringlinge beobachtet fühlen. Welches Konzept ist das?",
+        "explanation": "CPTED beugt durch Gestaltung der Umgebung Straftaten vor. Es nutzt natürliche Überwachung, natürliche Zugangslenkung und eine klare Kennzeichnung territorialer Zuständigkeit.",
+        "skillLabel": "Standortgestaltung",
+        "options": [
+          "Kriminalprävention durch Umgebungsgestaltung",
+          "Obligatorische Zutrittskontrolle an der Grundstücksgrenze",
+          "Schutz durch Verbergen des Gebäudes",
+          "Elektromagnetische Abschirmung des Standorts"
+        ]
+      },
+      "CISSP-T2-089": {
+        "stem": "Ein Unternehmen verbindet entfernte Sensoren über 5G und verarbeitet Daten am Netzrand. Was ist für die Sicherheit am WICHTIGSTEN?",
+        "explanation": "Edge Computing verteilt Verarbeitung auf viele Standorte und vergrößert die Angriffsfläche. Zusätzlich zum Verbindungsschutz des Anbieters benötigen jedes Gerät und jeder Edge-Knoten Identität, Härtung und Überwachung.",
+        "skillLabel": "Mobilfunk und Edge Computing",
+        "options": [
+          "Sich allein auf die Verschlüsselung der Funkstrecke durch den Anbieter verlassen",
+          "Für mehr Stabilität alle Sensorupdates abschalten",
+          "Jedes Gerät authentifizieren und Edge-Knoten ebenso wie das Kernnetz sichern",
+          "Zum Batteriesparen jeden Messwert unverschlüsselt übertragen"
+        ]
+      },
+      "CISSP-T2-090": {
+        "stem": "Der Helpdesk setzt Passwörter zurück, wenn Anrufer ihre auf dem Ausweis gedruckte Personalnummer nennen. Was sollte die Leitung ZUERST ändern?",
+        "explanation": "Eine Rücksetzung ist nur so sicher wie die Identitätsprüfung. Weithin bekannte Angaben ermöglichen Kontoübernahmen durch Social Engineering. Die Prüfung muss etwas nutzen, das nur der echte Nutzer hat oder weiß.",
+        "skillLabel": "Verwaltung von Zugangsdaten",
+        "options": [
+          "Personalnummern kleiner auf Ausweise drucken",
+          "Vor jedem Zurücksetzen eine stärkere Identitätsprüfung verlangen",
+          "Anrufer telefonisch ein beliebiges neues Passwort wählen lassen",
+          "Den Helpdesk zur Verkürzung der Wartezeit um schnellere Rücksetzungen bitten"
+        ]
+      },
+      "CISSP-T2-091": {
+        "stem": "Eine Führungskraft reist in ein Land mit hohem Risiko für Gerätekontrollen und Spionage. Was ist die BESTE Empfehlung?",
+        "explanation": "Ein sauberes Leihgerät begrenzt, was beschlagnahmt oder kompromittiert werden kann. Anschließendes Löschen entfernt eingeschleuste Software. Bei erzwungener Entsperrung hilft Verschlüsselung nicht.",
+        "skillLabel": "Reisesicherheit",
+        "options": [
+          "Ein Leihgerät mit minimalem Datenbestand mitnehmen und nach Rückkehr löschen",
+          "Den üblichen Laptop mit vollständiger Festplattenverschlüsselung mitnehmen",
+          "Alle Passwörter in einem Papiernotizbuch ständig in der Laptoptasche aufbewahren",
+          "Die Laptop-Firewall zur Vermeidung von Zollproblemen deaktivieren"
+        ]
+      },
+      "CISSP-T2-092": {
+        "stem": "Welche siebenstufige, risikoorientierte Methode zur Bedrohungsmodellierung verknüpft technische Bedrohungen mit Geschäftszielen?",
+        "explanation": "PASTA (Process for Attack Simulation and Threat Analysis) umfasst sieben Stufen und beginnt mit den Geschäftszielen. STRIDE klassifiziert Bedrohungen, DREAD ist ein Bewertungsmodell.",
+        "skillLabel": "Bedrohungsmodellierung",
+        "options": [
+          "DREAD",
+          "STRIDE",
+          "PASTA",
+          "Trike"
+        ]
+      },
+      "CISSP-T2-093": {
+        "stem": "Ein Dateneigentümer verlangt tägliche Sicherung und verschlüsselte Aufbewahrung der Kundendaten. Wer ist für die Umsetzung zuständig?",
+        "explanation": "Der Datenverwalter, meist die IT, setzt die vorgegebenen Kontrollen um und betreibt sie. Der Dateneigentümer bleibt rechenschaftspflichtig und delegiert die tägliche Arbeit.",
+        "skillLabel": "Datenverwalter",
+        "options": [
+          "Der Datenverwalter (Data Custodian)",
+          "Die betroffene Person",
+          "Der Chief Privacy Officer",
+          "Der Dateneigentümer persönlich"
+        ]
+      },
+      "CISSP-T2-094": {
+        "stem": "Ordne jeder Beschreibung das Testverfahren zu.",
+        "explanation": "SAST liest Code, DAST testet die laufende Anwendung als Black Box, IAST nutzt Agenten innerhalb der laufenden Anwendung und SCA gleicht Komponenten mit Schwachstellendatenbanken ab.",
+        "skillLabel": "Testverfahren",
+        "rows": [
+          "Analysiert Quellcode ohne Ausführung",
+          "Greift die laufende Anwendung von außen an",
+          "Instrumentiert die laufende Anwendung während des Tests von innen",
+          "Erfasst Fremdbibliotheken und deren bekannte Schwachstellen"
+        ],
+        "columns": [
+          "SAST",
+          "DAST",
+          "IAST",
+          "SCA"
+        ]
+      },
+      "CISSP-T2-095": {
+        "stem": "Ordne jedem Bedarf den am BESTEN passenden Bericht zu.",
+        "explanation": "SOC 1 umfasst für die Finanzberichterstattung relevante Kontrollen. SOC 2 liefert detaillierte Ergebnisse nach den Trust Services Criteria für einen eingeschränkten Nutzerkreis. SOC 3 bietet eine allgemeine Zusammenfassung ohne Einzelheiten.",
+        "skillLabel": "SOC-Berichtstypen",
+        "rows": [
+          "Ein Prüfer untersucht für den Jahresabschluss eines Kunden relevante Kontrollen",
+          "Ein Kunde braucht detaillierte Nachweise über Sicherheitskontrollen eines Anbieters",
+          "Eine Marketingseite zeigt ein allgemeines Prüfsiegel"
+        ],
+        "columns": [
+          "SOC 1",
+          "SOC 2",
+          "SOC 3"
+        ]
+      },
+      "CISSP-T2-096": {
+        "stem": "Ordne die Phasen eines gemessenen, sicheren Systemstarts nach ihrer Ausführung.",
+        "explanation": "Eine Vertrauenskette beginnt bei einer unveränderlichen Hardware-Vertrauenswurzel. Jede Stufe prüft vor der Kontrollübergabe die nächste. Manipulationen an beliebiger Stelle stoppen den Start oder werden protokolliert.",
+        "skillLabel": "Sichere Startkette",
+        "options": [
+          "Kernel lädt ausschließlich signierte Treiber",
+          "Bootloader prüft den Betriebssystemkernel",
+          "Firmware prüft die Signatur des Bootloaders",
+          "Unveränderliches Boot-ROM prüft die Firmware"
+        ]
+      },
+      "CISSP-T2-097": {
+        "stem": "Ordne die Schritte der Kapselung beim Weg der Daten von der Anwendung durch den Protokollstapel des sendenden Hosts nach unten.",
+        "explanation": "Auf dem Weg nach unten ergänzt jede Protokollschicht ihren Header. Es entstehen Segment auf Schicht 4, Paket auf Schicht 3, Frame auf Schicht 2 und schließlich Bits. Der Empfänger entfernt die Header in umgekehrter Reihenfolge.",
+        "skillLabel": "Kapselung",
+        "options": [
+          "Transportschicht erzeugt durch Hinzufügen eines TCP-Headers ein Segment",
+          "Bitübertragungsschicht sendet Bits über das Medium",
+          "Sicherungsschicht ergänzt Header und Trailer zu einem Frame",
+          "Vermittlungsschicht ergänzt einen IP-Header zu einem Paket",
+          "Anwendungsdaten entstehen"
+        ]
+      },
+      "CISSP-T2-098": {
+        "stem": "Ordne jedem Authentifizierungsmittel die Faktorart zu.",
+        "explanation": "Eine PIN ist Wissen. Eine Smartcard steht für Besitz, ebenso die Smartphone-App, die den Code erzeugt. Ein Netzhautscan erfasst ein körperliches Merkmal.",
+        "skillLabel": "Authentifizierungsfaktoren",
+        "rows": [
+          "Eine PIN",
+          "Eine Smartcard",
+          "Ein Netzhautscan",
+          "Ein Einmalcode aus einer Authentifizierungs-App"
+        ],
+        "columns": [
+          "Etwas, das man weiß",
+          "Etwas, das man besitzt",
+          "Etwas, das man ist"
+        ]
+      },
+      "CISSP-T2-099": {
+        "stem": "Ordne jedem Ausweichstandort seine typische Wiederherstellungszeit zu.",
+        "explanation": "Ein gespiegelter Standort ist praktisch schon in Betrieb. Ein Hot Site übernimmt innerhalb von Minuten bis Stunden. Ein Warm Site braucht zur Datenwiederherstellung Stunden bis Tage. An einem Cold Site dauert Installation und Konfiguration der Geräte meist mindestens eine Woche.",
+        "skillLabel": "Ausweichstandorte",
+        "rows": [
+          "Gespiegelter Standort mit Echtzeitreplikation",
+          "Hot Site mit aktuellen Daten und laufenden Systemen",
+          "Warm Site mit Geräten und älteren Daten",
+          "Cold Site nur mit Platz und Strom"
+        ],
+        "columns": [
+          "Nahe null",
+          "Minuten bis Stunden",
+          "Stunden bis Tage",
+          "Eine Woche oder länger"
+        ]
+      },
+      "CISSP-T2-100": {
+        "stem": "Ordne jeder Kontrolle ihre HAUPTFUNKTION zu.",
+        "explanation": "Ein Ausweisschloss verhindert unbefugten Zutritt und wirkt präventiv. Protokollprüfung deckt vergangene Ereignisse auf. Wiederherstellung aus einer Sicherung behebt Schäden und wirkt korrigierend. Ein Warnhinweis schreckt vor Missbrauch ab.",
+        "skillLabel": "Kontrollkategorien",
+        "rows": [
+          "Ausweisgesteuertes Schloss an der Serverraumtür",
+          "Jeden Morgen Firewallprotokolle prüfen",
+          "Nach Schadsoftwarebefall einen Server aus der Sicherung wiederherstellen",
+          "Warnhinweis auf dem Anmeldebildschirm"
+        ],
+        "columns": [
+          "Präventiv",
+          "Aufdeckend",
+          "Korrigierend",
+          "Abschreckend"
+        ]
+      },
+      "CISSP-D-001": {
+        "stem": "Ein Unternehmen führt eine Patchrichtlinie, Firewalls und Mitarbeiterschulungen ein, weil ein vernünftig handelndes Unternehmen der Branche das tun würde. Welches Konzept trifft am BESTEN zu?",
+        "explanation": "Due Care bedeutet, die angemessenen Schritte einer umsichtig handelnden Organisation zu ergreifen. Due Diligence prüft laufend die Wirksamkeit dieser Schritte.",
+        "skillLabel": "Gebotene Sorgfalt",
+        "options": [
+          "Risikoübertragung",
+          "Due Care",
+          "Due Diligence",
+          "Mehrschichtige Verteidigung"
+        ]
+      },
+      "CISSP-D-002": {
+        "stem": "Bei welcher Stufe des US-Regierungssystems könnte eine unbefugte Offenlegung der nationalen Sicherheit schweren Schaden zufügen?",
+        "explanation": "Confidential steht für Schaden, Secret für schweren Schaden und Top Secret für außergewöhnlich schweren Schaden an der nationalen Sicherheit.",
+        "skillLabel": "Staatliche Geheimhaltungsstufen",
+        "options": [
+          "Secret",
+          "Confidential",
+          "Top Secret",
+          "Unclassified"
+        ]
+      },
+      "CISSP-D-003": {
+        "stem": "Ein Webdienstkonto erhält nur Leserechte für eine Datenbanktabelle anstelle von Eigentümerrechten für die Datenbank. Welches Prinzip gilt hier?",
+        "explanation": "Das Prinzip minimaler Rechte gewährt nur die für die Aufgabe nötigen Zugriffe und begrenzt so den Schaden bei Kompromittierung des Kontos.",
+        "skillLabel": "Minimale Rechte",
+        "options": [
+          "Minimale Rechte",
+          "Mehrschichtige Verteidigung",
+          "Sicherer Zustand bei Ausfall",
+          "Funktionstrennung"
+        ]
+      },
+      "CISSP-D-004": {
+        "stem": "Welchen Port nutzt SSH standardmäßig?",
+        "explanation": "SSH nutzt TCP-Port 22. Telnet nutzt 23 und sendet Zugangsdaten im Klartext. SMTP nutzt 25 und HTTPS 443.",
+        "skillLabel": "Ports",
+        "options": [
+          "443",
+          "25",
+          "23",
+          "22"
+        ]
+      },
+      "CISSP-D-005": {
+        "stem": "Eine Firewall erlaubt Datenverkehr nach Regeln, die für alle Nutzer gleichermaßen gelten. Welche Zugriffskontrolle ist das?",
+        "explanation": "Regelbasierte Zugriffskontrolle wendet unabhängig vom Nutzer globale Regeln an. Rollenbasierter Zugriff vergibt Berechtigungen nach beruflichen Rollen.",
+        "skillLabel": "Regelbasierter Zugriff",
+        "options": [
+          "Benutzerbestimmbare Zugriffskontrolle",
+          "Regelbasierte Zugriffskontrolle",
+          "Rollenbasierte Zugriffskontrolle",
+          "Attributbasierte Zugriffskontrolle"
+        ]
+      },
+      "CISSP-D-006": {
+        "stem": "Welches Verfahren zeichnet passiv auf, wie Menschen eine Website tatsächlich erleben?",
+        "explanation": "RUM erfasst Leistung und Fehler aus echten Sitzungen. Synthetisches Monitoring nutzt skriptgesteuerte Transaktionen.",
+        "skillLabel": "Überwachung echter Benutzeraktivitäten",
+        "options": [
+          "Real User Monitoring",
+          "Statische Codeprüfung",
+          "Red-Team-Übungen",
+          "Synthetische Transaktionen"
+        ]
+      },
+      "CISSP-D-007": {
+        "stem": "Eine Datenbank erhält am 1. des Monats eine Vollsicherung und danach jede Nacht eine differenzielle Sicherung. Am Morgen des 5. fällt sie aus. Welche Sicherungen werden zur Wiederherstellung benötigt?",
+        "explanation": "Jede differenzielle Sicherung enthält alle Änderungen seit der letzten Vollsicherung. Daher genügen die Vollsicherung und die jüngste differenzielle Sicherung.",
+        "skillLabel": "Wiederherstellung mit differenzieller Sicherung",
+        "options": [
+          "Nur die differenzielle Sicherung vom 4. (nachts)",
+          "Die Vollsicherung und die differenzielle Sicherung vom 4. (nachts)",
+          "Nur die Vollsicherung vom 1.",
+          "Die Vollsicherung und alle differenziellen Sicherungen vom 2. bis 4."
+        ]
+      },
+      "CISSP-D-008": {
+        "stem": "Wo muss die Eingabevalidierung für wirksamen Schutz durchgesetzt werden?",
+        "explanation": "Clientseitige Prüfungen lassen sich leicht umgehen. Der Server muss daher jede Eingabe prüfen. Clientprüfungen dienen nur der Benutzerfreundlichkeit.",
+        "skillLabel": "Eingabevalidierung",
+        "options": [
+          "Auf dem Server, auch wenn der Client ebenfalls prüft",
+          "Nur auf dem Lastverteiler vor den Webservern",
+          "Nur in der Datenbank",
+          "Nur im JavaScript des Browsers"
+        ]
+      },
+      "CISSP-D-009": {
+        "stem": "Wer legt die Risikobereitschaft einer Organisation fest?",
+        "explanation": "Die Risikobereitschaft ist eine Governance-Entscheidung an der Spitze der Organisation. Der CISO berät, die Systemverantwortlichen handeln innerhalb dieses Rahmens.",
+        "skillLabel": "Risikobereitschaft",
+        "options": [
+          "Geschäftsleitung und Aufsichtsgremium",
+          "Jeder Systemverantwortliche für seine Systeme",
+          "Das Risikomanagementteam der IT-Sicherheit",
+          "Die Interne Revision"
+        ]
+      },
+      "CISSP-D-010": {
+        "stem": "Was unterscheidet laut NIST SP 800-88 bei Datenträgern das Verfahren Purge vom Verfahren Clear?",
+        "explanation": "Clear schützt vor einfacher, nicht invasiver Wiederherstellung. Purge schützt vor modernsten Laborverfahren. Destroy macht den Datenträger unbrauchbar.",
+        "skillLabel": "Clear und Purge",
+        "options": [
+          "Purge nutzt Software, Clear immer physische Zerstörung",
+          "Clear gilt nur für Papier, Purge für Festplatten",
+          "Purge verhindert Wiederherstellung im Labor, Clear die mit einfachen Werkzeugen",
+          "Clear macht Datenträger unbrauchbar, Purge erhält die Nutzbarkeit"
+        ]
+      },
+      "CISSP-D-011": {
+        "stem": "Was schützt vor dem Risiko, dass Angreifer Daten aus der elektromagnetischen Abstrahlung eines Monitors auslesen?",
+        "explanation": "TEMPEST betrifft Untersuchung und Kontrolle kompromittierender Abstrahlung. Abschirmung, Faradaysche Käfige und kontrollierte Zonen begrenzen, was von außen empfangen werden kann.",
+        "skillLabel": "Abstrahlsicherheit",
+        "options": [
+          "Ein hostbasiertes Einbruchserkennungssystem",
+          "Vollständige Festplattenverschlüsselung am Arbeitsplatz",
+          "TEMPEST-Abschirmung und kontrollierte Zonen",
+          "Mehrfaktorauthentifizierung bei der Anmeldung"
+        ]
+      },
+      "CISSP-D-012": {
+        "stem": "Welche Regel sollte üblicherweise am Ende eines Firewallregelwerks stehen?",
+        "explanation": "Bei Default Deny wird alles ohne ausdrückliche Erlaubnis blockiert. Die Protokollierung der letzten Regel zeigt verworfenen Verkehr und hilft bei Optimierung und Erkennung.",
+        "skillLabel": "Firewallregeln",
+        "options": [
+          "ICMP von überall zulassen",
+          "Gesamten ausgehenden Verkehr zulassen",
+          "Jeglichen Verkehr ausdrücklich verweigern und protokollieren",
+          "Sämtlichen Verkehr von internen Adressen zulassen"
+        ]
+      },
+      "CISSP-D-013": {
+        "stem": "Eine SaaS-Anwendung legt bei der ersten Anmeldung eines föderierten Nutzers anhand der Attribute in der Assertion ein Konto an. Wie heißt das?",
+        "explanation": "JIT Provisioning erzeugt das Konto bei der ersten Anmeldung aus Föderationsattributen. Eine vorherige Kontoerstellung entfällt.",
+        "skillLabel": "Bedarfsgerechte Kontobereitstellung",
+        "options": [
+          "Rechteausweitung",
+          "Just-in-Time Provisioning",
+          "Credential Stuffing",
+          "Account Harvesting"
+        ]
+      },
+      "CISSP-D-014": {
+        "stem": "Ein Forscher entdeckt einen schweren Fehler in einem weitverbreiteten Produkt eines Anbieters. Was ist das verantwortungsvollste Vorgehen?",
+        "explanation": "Koordinierte Offenlegung gibt dem Anbieter Zeit zur Behebung und schützt Nutzer. Einzelheiten werden nach Verfügbarkeit einer Korrektur oder nach Fristablauf veröffentlicht.",
+        "skillLabel": "Verantwortungsvolle Offenlegung",
+        "options": [
+          "Den Fehler als Problem des Anbieters ignorieren",
+          "Die Einzelheiten an den Meistbietenden verkaufen",
+          "Sofort alle Einzelheiten veröffentlichen, damit Kunden sich gleich schützen können",
+          "Den Fehler vertraulich dem Anbieter melden und vor Veröffentlichung Zeit zur Behebung lassen"
+        ]
+      },
+      "CISSP-D-015": {
+        "stem": "Welche Maßnahme führt verdächtige E-Mail-Anhänge vor Zustellung in einer isolierten Umgebung aus, um ihr Verhalten zu beobachten?",
+        "explanation": "Eine Sandbox führt Dateien in einer abgeschotteten Umgebung aus und beobachtet sie auf schädliches Verhalten. So erkennt sie auch Bedrohungen ohne bekannte Signatur.",
+        "skillLabel": "Sandboxing",
+        "options": [
+          "Port-Sicherheit",
+          "Tokenisierung",
+          "Datenmaskierung",
+          "Sandboxing"
+        ]
+      },
+      "CISSP-D-016": {
+        "stem": "Einzeln nicht eingestufte Angaben über Nachschubbestellungen für Truppen offenbaren zusammen einen geplanten Einsatz. Wie heißt dieses Risiko?",
+        "explanation": "Aggregation erzeugt durch Kombination weniger sensibler Daten höher schutzbedürftige Informationen. Inferenz bezeichnet das Ableiten verborgener Tatsachen aus sichtbaren Informationen.",
+        "skillLabel": "Aggregation",
+        "options": [
+          "Aggregation",
+          "Normalisierung",
+          "Polyinstanziierung",
+          "Kapselung"
+        ]
+      },
+      "CISSP-D-017": {
+        "stem": "In einem Unternehmen legt ein Mitarbeiter einen Lieferanten an und ein anderer muss Zahlungen an ihn genehmigen. Welches Prinzip ist das?",
+        "explanation": "Funktionstrennung teilt eine sensible Aufgabe so auf, dass Betrug eine Absprache erfordern würde. Gemeinsame Kontrolle erfordert zwei Personen zusammen für dieselbe Handlung, etwa zwei Schlüssel zum Öffnen eines Tresors.",
+        "skillLabel": "Kontrollen gegen Absprachen",
+        "options": [
+          "Kenntnis nur bei Bedarf",
+          "Stellenrotation",
+          "Funktionstrennung",
+          "Gemeinsame Kontrolle durch zwei Personen"
+        ]
+      },
+      "CISSP-D-018": {
+        "stem": "Ein Unternehmen will erkennen, welche nicht genehmigten Cloudanwendungen Beschäftigte nutzen, und Richtlinien für genehmigte Anwendungen durchsetzen. Was passt am BESTEN?",
+        "explanation": "Ein CASB sitzt zwischen Nutzern und Clouddiensten, erkennt Schatten-IT und setzt bei genehmigten Anwendungen Daten- und Zugriffsrichtlinien um.",
+        "skillLabel": "CASB",
+        "options": [
+          "Eine hostbasierte Firewall",
+          "Ein Hardware-Sicherheitsmodul",
+          "Ein netzwerkbasiertes System zur Einbruchsverhinderung",
+          "Ein Cloud Access Security Broker"
+        ]
+      },
+      "CISSP-D-019": {
+        "stem": "Ein Unternehmen plant den Einsatz Hunderter IP-Kameras. Welche Maßnahme reduziert das Risiko am STÄRKSTEN?",
+        "explanation": "IoT-Geräte sind oft schwach geschützt. Segmentierung begrenzt die Folgen eines kompromittierten Geräts. Das Entfernen der Standardzugangsdaten schließt den häufigsten Angriffsweg.",
+        "skillLabel": "IoT-Sicherheit",
+        "options": [
+          "Kameras in ein isoliertes Netzsegment stellen und Standardzugangsdaten ändern",
+          "Jeder Kamera eine öffentliche IP-Adresse für ortsunabhängigen Zugriff des Sicherheitspersonals geben",
+          "Updates aus jeder Internetquelle erlauben",
+          "Zur Speicherersparnis die Kameraprotokollierung deaktivieren"
+        ]
+      },
+      "CISSP-D-020": {
+        "stem": "Welche Komponente prüft bei der portbasierten Authentifizierung nach 802.1X die Zugangsdaten des Nutzers?",
+        "explanation": "Der Supplicant fordert Zugriff an, der Authenticator vermittelt die Kommunikation und der Authentifizierungsserver, meist RADIUS, entscheidet.",
+        "skillLabel": "Rollen bei 802.1X",
+        "options": [
+          "Der Authenticator, also Switch oder Zugangspunkt",
+          "Der Supplicant auf dem Benutzergerät",
+          "Der DHCP-Server",
+          "Der Authentifizierungsserver, meist RADIUS"
+        ]
+      },
+      "CISSP-D-021": {
+        "stem": "Welche Praxis befürwortet die aktuelle NIST-Passwortempfehlung (SP 800-63B)?",
+        "explanation": "NIST SP 800-63B (Rev. 4, 2025) verlangt den Abgleich neuer Passwörter mit Sperrlisten kompromittierter Werte. Untersagt sind erzwungene regelmäßige Wechsel ohne Hinweise auf Kompromittierung, Vorgaben zur Zeichenzusammensetzung und gespeicherte Hinweise.",
+        "skillLabel": "Passwortrichtlinie",
+        "options": [
+          "Beim Konto gespeicherte Passworthinweise nutzen",
+          "Alle 30 Tage einen Passwortwechsel erzwingen",
+          "Neue Passwörter mit Listen kompromittierter Passwörter abgleichen",
+          "Für jedes Passwort Groß- und Kleinbuchstaben, Ziffern und Sonderzeichen verlangen"
+        ]
+      },
+      "CISSP-D-022": {
+        "stem": "Warum beauftragt ein Unternehmen für eine Compliance-Bewertung einen externen Prüfer anstelle eigener Mitarbeiter?",
+        "explanation": "Aufsichtsbehörden, Kunden und Partner verlangen häufig eine unabhängige Bewertung, weil interne Prüfer von den betreffenden Kontrollen nicht unabhängig sind.",
+        "skillLabel": "Bewertung durch Dritte",
+        "options": [
+          "Weil externe Prüfer keinen Zugriff auf Nachweise des Unternehmens benötigen",
+          "Weil interne Mitarbeiter keine Kontrollen prüfen dürfen",
+          "Um keine festgestellten Mängel beheben zu müssen",
+          "Um ein unabhängiges Urteil zu erhalten, auf das Dritte vertrauen"
+        ]
+      },
+      "CISSP-D-023": {
+        "stem": "Welche Maßnahme ermöglicht es einem Mitarbeiter, der zum Öffnen einer Tür gezwungen wird, unbemerkt Hilfe zu rufen?",
+        "explanation": "Ein Überfallcode öffnet die Tür wie gewohnt und löst zugleich einen stillen Alarm aus. So wird Hilfe gerufen, ohne den Mitarbeiter zusätzlich zu gefährden.",
+        "skillLabel": "Nötigung",
+        "options": [
+          "Eine sichtbare Sicherheitskamera über der Tür",
+          "Eine Anmeldeliste am Empfang",
+          "Ein Überfallcode oder stiller Alarm",
+          "Ein Drehkreuz am Eingang"
+        ]
+      },
+      "CISSP-D-024": {
+        "stem": "Wie berücksichtigt ein agiles Team Sicherheitsanforderungen am BESTEN?",
+        "explanation": "Sicherheitsanforderungen als User Stories, Missbrauchsfälle und Bestandteile der Definition of Done halten Sicherheit in jedem Sprint präsent und vermeiden nachträgliche Ergänzungen am Projektende.",
+        "skillLabel": "Agile Sicherheit",
+        "options": [
+          "Durch das Betriebsteam nach Auslieferung",
+          "Als User Stories und Akzeptanzkriterien im Backlog",
+          "Nur durch einen externen Prüfer am Ende des Gesamtprojekts",
+          "In einem einzigen Dokument nach dem letzten Sprint"
+        ]
+      }
+    },
+    "stimuli": {}
+  },
+  "copy": {
+    "name": "CISSP-Übungstest",
+    "shortName": "CISSP",
+    "fullName": "ISC2-Prüfung zum Certified Information Systems Security Professional (CISSP)",
+    "tagline": "100 Fragen aus Führungsperspektive zu allen acht CISSP-Bereichen in 2 Stunden. Du antwortest der Reihe nach und kannst nicht zurückgehen.",
+    "domainLabels": {
+      "cisspRisk": "Sicherheits- und Risikomanagement",
+      "cisspAsset": "Schutz von Vermögenswerten",
+      "cisspArch": "Sicherheitsarchitektur und Sicherheitstechnik",
+      "cisspNetwork": "Kommunikations- und Netzwerksicherheit",
+      "cisspIam": "Identitäts- und Zugriffsmanagement",
+      "cisspAssess": "Sicherheitsbewertung und Sicherheitstests",
+      "cisspOps": "Sicherheitsbetrieb",
+      "cisspSoftware": "Sicherheit in der Softwareentwicklung"
+    },
+    "goalNotes": {
+      "70": "Grenzbereich – weiter üben",
+      "75": "Nahe an der angestrebten Bestehensleistung",
+      "80": "Übungsziel mit Sicherheitsspielraum für die 700 Punkte",
+      "85": "Gute Leistung – bereit zur Terminbuchung",
+      "90": "Spitzenbereich"
+    },
+    "testLength": "2 Std.",
+    "copy": {
+      "heroSubs": [
+        "Übe jeden Bereich und absolviere dann einen vollständigen Test.",
+        "Beherrsche zuerst jede Übungseinheit.",
+        "Mach Übungstest 1, um deinen Punktestand zu sehen.",
+        "Erreiche dein Ziel in beiden Übungstests.",
+        "Ziel erreicht. Buche deine CISSP-Prüfung."
+      ],
+      "sourceLine": "Die Gewichtung folgt dem CISSP-Prüfungsplan von ISC2 vom 15. April 2024. Ab 15. April 2027 gilt ein neuer Prüfungsplan. Dieser lineare Übungstest mit 100 Fragen ist nicht adaptiv. Tigertest ist unabhängig von ISC2.",
+      "scoreNote": "Dein Ergebnis ist der Anteil richtiger Antworten in Prozent. Die echte CISSP-Prüfung ist adaptiv und verwendet eine Skala von 0 bis 1000 Punkten. Die Bestehensgrenze von 700 Punkten entspricht keinem festen Prozentsatz. Strebe hier 80 Prozent an."
+    },
+    "compositeName": "Anteil richtiger Antworten in Prozent",
+    "sections": [
+      {
+        "name": "CISSP",
+        "shortName": "CISSP",
+        "directions": "Du hast 120 Minuten für 100 Fragen zu den acht CISSP-Bereichen. Wie in der echten adaptiven Prüfung antwortest du der Reihe nach und kannst nicht zurückgehen. Denke wie eine Führungskraft für Informationssicherheit. Entscheide, was für das Unternehmen am BESTEN oder ZUERST zu tun ist. Der technische Aufwand ist nicht ausschlaggebend. Sortier- und Zuordnungsaufgaben ersetzen Drag-and-drop."
+      }
+    ],
+    "drills": [
+      {
+        "name": "Sicherheits- und Risikomanagement",
+        "blurb": "Ethik, Governance, Risikoberechnung, Planung der Geschäftskontinuität, Recht, Datenschutz und Bedrohungsmodellierung."
+      },
+      {
+        "name": "Schutz von Vermögenswerten",
+        "blurb": "Klassifizierung, Datenrollen, Datenzustände, Aufbewahrung und sicheres Löschen von Datenträgern."
+      },
+      {
+        "name": "Architektur und Technik",
+        "blurb": "Sicherheitsmodelle, Entwurfsprinzipien, Kryptografie, PKI, Cloud und Gebäudeplanung."
+      },
+      {
+        "name": "Netzwerksicherheit",
+        "blurb": "OSI und TCP/IP, IPsec und TLS, Segmentierung, Funknetze, DNS- und E-Mail-Sicherheit."
+      },
+      {
+        "name": "Identität und Zugriff",
+        "blurb": "Faktoren und Biometrie, Zugriffsmodelle, Föderation, Kerberos und Identitätslebenszyklus."
+      },
+      {
+        "name": "Bewertung und Tests",
+        "blurb": "Penetrationstests, Scans, Codetests, SOC-Berichte, Audits und Kennzahlen."
+      },
+      {
+        "name": "Sicherheitsbetrieb",
+        "blurb": "Untersuchungen, Reaktion auf Vorfälle, Änderungs- und Patchmanagement, Datensicherungen und Ausweichstandorte."
+      },
+      {
+        "name": "Softwareentwicklung",
+        "blurb": "Sicherer Entwicklungslebenszyklus, DevSecOps, häufige Programmierfehler, Datenbanksicherheit und zugekaufte Software."
+      }
+    ],
+    "tests": [
+      {
+        "name": "Übungstest 1"
+      },
+      {
+        "name": "Übungstest 2"
+      }
+    ],
+    "benefits": [
+      "CISSP-Übungstest 2 mit Fragen, die in den Übungen nicht vorkommen",
+      "Übungen zu Identität und Zugriff",
+      "Übungen zu Bewertung und Tests",
+      "Übungen zum Sicherheitsbetrieb",
+      "Übungen zur Softwareentwicklung",
+      "Weitere Übungseinheiten und Tests aller anderen Tigertest-Prüfungen",
+      "Einmalige Zahlung ohne Abo"
+    ]
+  }
+}

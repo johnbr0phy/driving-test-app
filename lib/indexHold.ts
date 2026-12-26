@@ -27,6 +27,9 @@ export const publishedBatches = spanishReleaseDates.length || (spanishRelease.pa
  * each entry.
  */
 export const HELD_FROM_INDEX: readonly string[] = [
+  "/fr/examen-blanc/ai-200",
+  "/fr/examen-blanc/pl-300",
+  "/fr/examen-blanc/az-305",
   "/fr/examen-blanc/sc-300",
   "/fr/examen-blanc/md-102",
   "/fr/examen-blanc/dp-700",

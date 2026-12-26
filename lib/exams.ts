@@ -54,6 +54,7 @@ import md102Ja from "./examTranslations/md102.ja.json";
 import md102Es from "./examTranslations/md102.es.json";
 import txmassageEs from "./examTranslations/txmassage.es.json";
 import txlimitedEs from "./examTranslations/txlimited.es.json";
+import aumotonswAr from "./examTranslations/aumotonsw.ar.json";
 import aumotonswEs from "./examTranslations/aumotonsw.es.json";
 import mnschoolmgrEs from "./examTranslations/mnschoolmgr.es.json";
 import mnsalonmgrEs from "./examTranslations/mnsalonmgr.es.json";
@@ -61,6 +62,7 @@ import flcamEs from "./examTranslations/flcam.es.json";
 import gcpaceEs from "./examTranslations/gcpace.es.json";
 import cam1Ar from "./examTranslations/cam1.ar.json";
 import cam1Es from "./examTranslations/cam1.es.json";
+import auhrAr from "./examTranslations/auhr.ar.json";
 import auhrEs from "./examTranslations/auhr.es.json";
 import az305De from "./examTranslations/az305.de.json";
 import az305Fr from "./examTranslations/az305.fr.json";
@@ -72,6 +74,7 @@ import dkteoriDe from "./examTranslations/dkteori.de.json";
 import dkmotoDe from "./examTranslations/dkmoto.de.json";
 import dktruckDe from "./examTranslations/dktruck.de.json";
 import cisaDe from "./examTranslations/cisa.de.json";
+import camsAr from "./examTranslations/cams.ar.json";
 import camsDe from "./examTranslations/cams.de.json";
 import nlvcaDe from "./examTranslations/nlvca.de.json";
 import pl300De from "./examTranslations/pl300.de.json";
@@ -101,6 +104,7 @@ import nscacscsEs from "./examTranslations/nscacscs.es.json";
 import cia1Es from "./examTranslations/cia1.es.json";
 import genaileaderEs from "./examTranslations/genaileader.es.json";
 import nzroadAr from "./examTranslations/nzroad.ar.json";
+import sacme1bAr from "./examTranslations/sacme1b.ar.json";
 import nyctlcAr from "./examTranslations/nyctlc.ar.json";
 import nyctlcEs from "./examTranslations/nyctlc.es.json";
 import fllifeonlyEs from "./examTranslations/fllifeonly.es.json";
@@ -123,6 +127,7 @@ import cabcAr from "./examTranslations/cabc.ar.json";
 import cabcEs from "./examTranslations/cabc.es.json";
 import caabAr from "./examTranslations/caab.ar.json";
 import caabEs from "./examTranslations/caab.es.json";
+import cambAr from "./examTranslations/camb.ar.json";
 import cambEs from "./examTranslations/camb.es.json";
 import aunswAr from "./examTranslations/aunsw.ar.json";
 import aunswEs from "./examTranslations/aunsw.es.json";
@@ -131,6 +136,7 @@ import auvicEs from "./examTranslations/auvic.es.json";
 import setrafikEs from "./examTranslations/setrafik.es.json";
 import detheorieEs from "./examTranslations/detheorie.es.json";
 import demotorradEs from "./examTranslations/demotorrad.es.json";
+import nlvcaAr from "./examTranslations/nlvca.ar.json";
 import nlvcaEs from "./examTranslations/nlvca.es.json";
 import mblexEs from "./examTranslations/mblex.es.json";
 import smartserveEs from "./examTranslations/smartserve.es.json";
@@ -2774,8 +2780,9 @@ const camb: ExamConfig = {
   id: "camb",
   translations: {
     es: examTranslation(cambEs),
+    ar: examTranslation(cambAr),
   },
-  review: { es: "machine" },
+  review: { ar: "machine", es: "machine" },
   stateCode: "CAMB",
   idBase: 6600,
   slug: "/manitoba-class-5",
@@ -7242,8 +7249,9 @@ const nlvca: ExamConfig = {
   translations: {
     es: examTranslation(nlvcaEs),
     de: examTranslation(nlvcaDe),
+    ar: examTranslation(nlvcaAr),
   },
-  review: { es: "machine", de: "machine" },
+  review: { ar: "machine", es: "machine", de: "machine" },
   stateCode: "NLVCA",
   idBase: 45100,
   slug: "/vca-basic-safety",
@@ -15029,8 +15037,8 @@ const defisch: ExamConfig = {
 
 const cams: ExamConfig = {
   id: "cams",
-  translations: { de: examTranslation(camsDe) },
-  review: { de: "machine" },
+  translations: { de: examTranslation(camsDe), ar: examTranslation(camsAr) },
+  review: { ar: "machine", de: "machine" },
   stateCode: "CAMS",
   idBase: 62700,
   slug: "/cams",
@@ -19934,8 +19942,9 @@ const auhr: ExamConfig = {
   translations: {
     es: examTranslation(auhrEs),
     zh: examTranslation(auhrZh),
+    ar: examTranslation(auhrAr),
   },
-  review: { es: "machine", zh: "machine" },
+  review: { es: "machine", zh: "machine", ar: "machine" },
   stateCode: "AUHR",
   idBase: 68500,
   slug: "/nsw-heavy-vehicle-licence",
@@ -23598,8 +23607,9 @@ const aumotonsw: ExamConfig = {
   translations: {
     es: examTranslation(aumotonswEs),
     zh: examTranslation(aumotonswZh),
+    ar: examTranslation(aumotonswAr),
   },
-  review: { es: "machine", zh: "machine" },
+  review: { es: "machine", zh: "machine", ar: "machine" },
   stateCode: "AUMOTONSW",
   idBase: 6355800,
   slug: "/nsw-rider-knowledge",
@@ -26773,6 +26783,8 @@ const hkmpfe: ExamConfig = {
 
 const sacme1b: ExamConfig = {
   id: "sacme1b",
+  translations: { ar: examTranslation(sacme1bAr) },
+  review: { ar: "machine" },
   stateCode: "SACME1B",
   idBase: 8432700,
   slug: "/saudi-cme-1b",

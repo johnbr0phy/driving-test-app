@@ -10,6 +10,7 @@ const paths: Record<string, string> = {
   aws: "/ar/aws-cloud-practitioner",
   awsaif: "/ar/aws-ai-practitioner",
   pmiacp: "/ar/pmi-acp",
+  ccst: "/ar/ccst-networking",
   az900: "/ar/az-900",
 };
 

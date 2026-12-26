@@ -78,6 +78,7 @@ export const HELD_FROM_INDEX: readonly string[] = [
   "/jp/sc-900",
   "/jp/ai-901",
   "/de/az-900-uebungstest",
+  "/de/capm-uebungstest",
   "/de/itil-4-foundation-uebungstest",
   "/de/safe-agilist-uebungstest",
   "/de/pmp-uebungstest",

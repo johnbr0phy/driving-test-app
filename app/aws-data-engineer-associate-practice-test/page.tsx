@@ -28,7 +28,6 @@ export const metadata: Metadata = {
   keywords:
     "AWS Data Engineer practice test, DEA-C01 practice exam, AWS Certified Data Engineer Associate questions, AWS data engineering certification practice, DEA-C01 2027, AWS Glue and Redshift exam questions, Kinesis and Athena practice questions",
   alternates: {
-    languages: examLandingAlternates("awsdea"),
     canonical: `${siteUrl}${path}`,
     languages: examLandingAlternates("awsdea"),
   },

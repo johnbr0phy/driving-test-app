@@ -47,6 +47,7 @@ import az305Fr from "./examTranslations/az305.fr.json";
 import az305Es from "./examTranslations/az305.es.json";
 import calrbsEs from "./examTranslations/calrbs.es.json";
 import ccspDe from "./examTranslations/ccsp.de.json";
+import dkteoriDe from "./examTranslations/dkteori.de.json";
 import pl300De from "./examTranslations/pl300.de.json";
 import pl300Fr from "./examTranslations/pl300.fr.json";
 import pl300Es from "./examTranslations/pl300.es.json";
@@ -31503,9 +31504,10 @@ const dkteori: ExamConfig = {
     sourceLine: "Based on Færdselsstyrelsen's category B teaching plan (undervisningsplan, 2026). Original questions in English; 25 per test, 20 to pass like the real test's five-error limit.",
     analyticsKey: "dkteori",
   },
-  review: { da: "machine" },
+  review: { da: "machine", de: "machine" },
   translations: {
     da: examTranslation(dkteoriDa),
+    de: examTranslation(dkteoriDe),
   },
 };
 

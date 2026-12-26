@@ -31,6 +31,7 @@ export const HELD_FROM_INDEX: readonly string[] = [
   "/de/ai-200-uebungstest",
   "/fr/examen-blanc/pl-300",
   "/de/pl-300-uebungstest",
+  "/de/daenemark-auto-theoriepruefung",
   "/de/ccsp-uebungstest",
   "/fr/examen-blanc/az-305",
   "/de/az-305-uebungstest",

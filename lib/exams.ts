@@ -43,15 +43,19 @@ import gcpaceEs from "./examTranslations/gcpace.es.json";
 import cam1Es from "./examTranslations/cam1.es.json";
 import auhrEs from "./examTranslations/auhr.es.json";
 import az305Fr from "./examTranslations/az305.fr.json";
+import az305Ja from "./examTranslations/az305.ja.json";
 import az305Es from "./examTranslations/az305.es.json";
 import calrbsEs from "./examTranslations/calrbs.es.json";
 import pl300Fr from "./examTranslations/pl300.fr.json";
 import pl300Ja from "./examTranslations/pl300.ja.json";
+import ccspJa from "./examTranslations/ccsp.ja.json";
+import awssoaJa from "./examTranslations/awssoa.ja.json";
 import pl300Es from "./examTranslations/pl300.es.json";
 import nosamfunnEs from "./examTranslations/nosamfunn.es.json";
 import ncleEs from "./examTranslations/ncle.es.json";
 import aboEs from "./examTranslations/abo.es.json";
 import ai200Fr from "./examTranslations/ai200.fr.json";
+import ai200Ja from "./examTranslations/ai200.ja.json";
 import ai200Es from "./examTranslations/ai200.es.json";
 import wset3Es from "./examTranslations/wset3.es.json";
 import nscacscsEs from "./examTranslations/nscacscs.es.json";
@@ -15655,6 +15659,8 @@ const desbf: ExamConfig = {
 
 const awssoa: ExamConfig = {
   id: "awssoa",
+  translations: { ja: examTranslation(awssoaJa) },
+  review: { ja: "machine" },
   stateCode: "AWSSOA",
   idBase: 63200,
   slug: "/aws-cloudops-engineer",
@@ -15718,6 +15724,8 @@ const awssoa: ExamConfig = {
 
 const ccsp: ExamConfig = {
   id: "ccsp",
+  translations: { ja: examTranslation(ccspJa) },
+  review: { ja: "machine" },
   stateCode: "CCSP",
   idBase: 63300,
   slug: "/ccsp",
@@ -16128,8 +16136,9 @@ const ai200: ExamConfig = {
   translations: {
     es: examTranslation(ai200Es),
     fr: examTranslation(ai200Fr),
+    ja: examTranslation(ai200Ja),
   },
-  review: { es: "machine", fr: "machine" },
+  review: { es: "machine", fr: "machine", ja: "machine" },
   stateCode: "AI200",
   idBase: 64000,
   slug: "/ai-200",
@@ -19223,8 +19232,9 @@ const az305: ExamConfig = {
   translations: {
     es: examTranslation(az305Es),
     fr: examTranslation(az305Fr),
+    ja: examTranslation(az305Ja),
   },
-  review: { es: "machine", fr: "machine" },
+  review: { es: "machine", fr: "machine", ja: "machine" },
   stateCode: "AZ305",
   idBase: 68100,
   slug: "/az-305",

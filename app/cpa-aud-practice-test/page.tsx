@@ -53,8 +53,8 @@ const faqs = [
     a: "AUD is a 4-hour section with 78 multiple-choice questions in two testlets of 39 and 7 task-based simulations in three testlets. Multiple-choice questions and simulations each count for 50% of the score. Scores run from 0 to 99 and 75 passes, but a 75 is not 75% correct: the AICPA scales scores for question difficulty. The tests here have 50 questions each and use a 75% line as a readiness target.",
   },
   {
-    q: "What content does AUD cover in 2026?",
-    a: "The AICPA Blueprints effective January 1, 2026 split AUD into four areas: Ethics, Professional Responsibilities and General Principles (15 to 25%), Assessing Risk and Developing a Planned Response (25 to 35%), Performing Further Procedures and Obtaining Evidence (30 to 40%), and Forming Conclusions and Reporting (10 to 20%). The Blueprints effective January 1, 2027 only revise examples in a few Area III tasks, on data reliability, evidence, sampling and investments, and do not change the scope of AUD.",
+    q: "What content does AUD cover in 2026 and 2027?",
+    a: "The AICPA Blueprints effective January 1, 2026 split AUD into four areas: Ethics, Professional Responsibilities and General Principles (15 to 25%), Assessing Risk and Developing a Planned Response (25 to 35%), Performing Further Procedures and Obtaining Evidence (30 to 40%), and Forming Conclusions and Reporting (10 to 20%). From January 1, 2027, Area III clarifies how to assess data reliability, gather evidence, choose sampling methods and audit fair value measurements and disclosures for securities.",
   },
   {
     q: "Does this practice test include task-based simulations?",

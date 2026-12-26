@@ -78,7 +78,9 @@ import txadjusterEs from "./examTranslations/txadjuster.es.json";
 import cisaEs from "./examTranslations/cisa.es.json";
 import caonEs from "./examTranslations/caon.es.json";
 import caqcEs from "./examTranslations/caqc.es.json";
+import cabcFr from "./examTranslations/cabc.fr.json";
 import cabcEs from "./examTranslations/cabc.es.json";
+import caabFr from "./examTranslations/caab.fr.json";
 import caabEs from "./examTranslations/caab.es.json";
 import cambFr from "./examTranslations/camb.fr.json";
 import cambEs from "./examTranslations/camb.es.json";
@@ -2866,8 +2868,9 @@ const caab: ExamConfig = {
   id: "caab",
   translations: {
     es: examTranslation(caabEs),
+    fr: examTranslation(caabFr),
   },
-  review: { es: "machine" },
+  review: { es: "machine", fr: "machine" },
   stateCode: "CAAB",
   idBase: 6400,
   slug: "/alberta-class-7",
@@ -3074,8 +3077,9 @@ const cabc: ExamConfig = {
   id: "cabc",
   translations: {
     es: examTranslation(cabcEs),
+    fr: examTranslation(cabcFr),
   },
-  review: { es: "machine" },
+  review: { es: "machine", fr: "machine" },
   stateCode: "CABC",
   idBase: 6300,
   slug: "/icbc",

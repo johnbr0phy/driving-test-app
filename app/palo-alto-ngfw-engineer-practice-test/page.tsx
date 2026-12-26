@@ -16,7 +16,7 @@ import { examOffers } from "@/lib/examSeo";
 const siteUrl = SITE_URL;
 const path = "/palo-alto-ngfw-engineer-practice-test";
 
-const title = "Free Palo Alto NGFW Engineer Practice Test 2026 - PCNSE Successor Prep";
+const title = "Free Palo Alto NGFW Engineer Practice Test 2027 - PCNSE Successor Prep";
 const metaDescription =
   "Palo Alto Networks NGFW Engineer practice: 200 original questions on HA, routing, GlobalProtect, decryption, User-ID, the PAN-OS APIs and Panorama. Start free.";
 const description =
@@ -142,7 +142,7 @@ export default function PangfwengLandingPage() {
         <div className="absolute inset-0 bg-gradient-to-b from-brand-light to-white dark:to-transparent pointer-events-none" />
         <div className="relative max-w-4xl mx-auto px-6 pt-16 pb-20 md:pt-24 md:pb-28 text-center">
           <h1 className="text-4xl md:text-5xl lg:text-6xl font-bold text-gray-900 dark:text-gray-50 mb-6 tracking-tight">
-            Free Palo Alto NGFW Engineer Practice Test 2026
+            Free Palo Alto NGFW Engineer Practice Test 2027
           </h1>
           <ExamLandingHero
             dashboardHref="/palo-alto-ngfw-engineer/dashboard"

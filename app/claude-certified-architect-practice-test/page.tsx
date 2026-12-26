@@ -13,7 +13,7 @@ import { examOffers } from "@/lib/examSeo";
 
 const siteUrl = SITE_URL;
 
-const title = "Claude Certified Architect Practice Test 2026 - Free CCA-F Questions";
+const title = "Claude Certified Architect Practice Test 2027 - Free CCA-F Questions";
 const metaDescription =
   "Free Claude Certified Architect: Foundations practice: 200 original scenario questions on agents, Claude Code, prompts, tools and MCP, and context, four 50-question tests, every answer explained.";
 const description =
@@ -23,7 +23,7 @@ export const metadata: Metadata = {
   title,
   description: metaDescription,
   keywords:
-    "claude certified architect practice test, cca-f practice questions, claude certified architect foundations exam, anthropic certification practice test, claude architect exam 2026, mcp certification questions",
+    "claude certified architect practice test, cca-f practice questions, claude certified architect foundations exam, anthropic certification practice test, claude architect exam 2027, mcp certification questions",
   alternates: {
     canonical: `${siteUrl}/claude-certified-architect-practice-test`,
   },
@@ -71,7 +71,7 @@ const jsonLd = {
   "@graph": [
     {
       "@type": "WebApplication",
-      name: "Tigertest - Free Claude Certified Architect Practice Test",
+      name: "Tigertest - Free Claude Certified Architect Practice Test 2027",
       description,
       url: `${siteUrl}/claude-certified-architect-practice-test`,
       applicationCategory: "EducationalApplication",
@@ -118,7 +118,7 @@ export default function ClaudeArchitectLandingPage() {
         <div className="absolute inset-0 bg-gradient-to-b from-brand-light to-white dark:to-transparent pointer-events-none" />
         <div className="relative max-w-4xl mx-auto px-6 pt-16 pb-20 md:pt-24 md:pb-28 text-center">
           <h1 className="text-4xl md:text-5xl lg:text-6xl font-bold text-gray-900 dark:text-gray-50 mb-6 tracking-tight">
-            Free Claude Certified Architect Practice Test 2026
+            Free Claude Certified Architect Practice Test 2027
           </h1>
           <ExamLandingHero
             dashboardHref="/claude-certified-architect/dashboard"

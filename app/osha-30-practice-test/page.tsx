@@ -14,7 +14,7 @@ import { examOffers } from "@/lib/examSeo";
 
 const siteUrl = SITE_URL;
 
-const title = "Free OSHA 30 Practice Test 2026 - 30-Hour Construction Final";
+const title = "Free OSHA 30 Practice Test 2027 - 30-Hour Construction Final";
 const metaDescription =
   "OSHA 30 practice test, free to start: 200 original questions on the 30-hour construction topics, from managing safety and fall protection to scaffolds, excavations, cranes, health hazards and PPE.";
 const description =
@@ -24,7 +24,7 @@ export const metadata: Metadata = {
   title,
   description: metaDescription,
   keywords:
-    "osha 30 practice test, osha 30 final exam questions, osha 30 construction test answers, osha 30 hour practice test, osha 30 quiz, osha 30 study guide, free osha 30 practice test 2026",
+    "osha 30 practice test, osha 30 final exam questions, osha 30 construction test answers, osha 30 hour practice test, osha 30 quiz, osha 30 study guide, free osha 30 practice test 2027",
   alternates: {
     canonical: `${siteUrl}/osha-30-practice-test`,
   },
@@ -127,7 +127,7 @@ export default function Osha30LandingPage() {
         <div className="absolute inset-0 bg-gradient-to-b from-brand-light to-white dark:to-transparent pointer-events-none" />
         <div className="relative max-w-4xl mx-auto px-6 pt-16 pb-20 md:pt-24 md:pb-28 text-center">
           <h1 className="text-4xl md:text-5xl lg:text-6xl font-bold text-gray-900 dark:text-gray-50 mb-6 tracking-tight">
-            Free OSHA 30 Practice Test 2026
+            Free OSHA 30 Practice Test 2027
           </h1>
           <ExamLandingHero
             dashboardHref="/osha-30/dashboard"

@@ -12,7 +12,7 @@ import { ExamSampleQuestions } from "@/components/exam/ExamSampleQuestions";
 import { examOffers } from "@/lib/examSeo";
 
 const siteUrl = SITE_URL;
-const title = "Free KCNA Practice Test 2026 - Kubernetes and Cloud Native Associate";
+const title = "Free KCNA Practice Test 2027 - Kubernetes and Cloud Native Associate";
 const description = "200 original KCNA questions across the current CNCF domains. Four 50-question practice blocks, topic training, saved progress and explanations. Free to start.";
 
 export const metadata: Metadata = {
@@ -87,7 +87,7 @@ export default function KcnaLandingPage() {
         <div className="absolute inset-0 bg-gradient-to-b from-brand-light to-white dark:to-transparent pointer-events-none" />
         <div className="relative max-w-4xl mx-auto px-6 pt-16 pb-20 md:pt-24 md:pb-28 text-center">
           <h1 className="text-4xl md:text-5xl lg:text-6xl font-bold text-gray-900 dark:text-gray-50 mb-6 tracking-tight">
-            Free KCNA Practice Test 2026
+            Free KCNA Practice Test 2027
           </h1>
           <ExamLandingHero
             dashboardHref="/kubernetes-cloud-native-associate/dashboard"

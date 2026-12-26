@@ -15,7 +15,7 @@ import { examOffers } from "@/lib/examSeo";
 
 const siteUrl = SITE_URL;
 
-const title = "NBDHE Practice Test 2026 - Free Dental Hygiene Board Questions";
+const title = "NBDHE Practice Test 2027 - Free Dental Hygiene Board Questions";
 const metaDescription =
   "Free NBDHE practice test: 200 original dental hygiene board questions on the JCNDE test specifications, including patient case scenarios, four 50-question mock exams and six training sets, every answer explained.";
 const description =
@@ -48,7 +48,7 @@ export const metadata: Metadata = {
   title,
   description: metaDescription,
   keywords:
-    "nbdhe practice test, dental hygiene board practice test, national board dental hygiene exam questions, nbdhe case study questions, dental hygiene boards 2026, nbdhe review, jcnde nbdhe specifications, rdh board exam practice",
+    "nbdhe practice test, dental hygiene board practice test, national board dental hygiene exam questions, nbdhe case study questions, dental hygiene boards 2027, nbdhe review, jcnde nbdhe specifications, rdh board exam practice",
   alternates: {
     canonical: `${siteUrl}/nbdhe-practice-test`,
   },
@@ -73,7 +73,7 @@ const jsonLd = {
   "@graph": [
     {
       "@type": "WebApplication",
-      name: "Tigertest - Free NBDHE Practice Test",
+      name: "Tigertest - Free NBDHE Practice Test 2027",
       description,
       url: `${siteUrl}/nbdhe-practice-test`,
       applicationCategory: "EducationalApplication",
@@ -122,7 +122,7 @@ export default function NbdheLandingPage() {
         <div className="absolute inset-0 bg-gradient-to-b from-brand-light to-white dark:to-transparent pointer-events-none" />
         <div className="relative max-w-4xl mx-auto px-6 pt-16 pb-20 md:pt-24 md:pb-28 text-center">
           <h1 className="text-4xl md:text-5xl lg:text-6xl font-bold text-gray-900 dark:text-gray-50 mb-6 tracking-tight">
-            Free NBDHE Practice Test 2026
+            Free NBDHE Practice Test 2027
           </h1>
           <ExamLandingHero
             dashboardHref="/nbdhe/dashboard"

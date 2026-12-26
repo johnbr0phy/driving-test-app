@@ -13,7 +13,7 @@ import { examOffers } from "@/lib/examSeo";
 
 const siteUrl = SITE_URL;
 
-const title = "PCV Theory Test Practice 2026 - Free Bus and Coach";
+const title = "PCV Theory Test Practice 2027 - Free Bus and Coach";
 const metaDescription =
   "Free PCV theory test practice for Driver CPC part 1: 200 questions on drivers' hours, passengers, vehicle safety and signs, every answer explained.";
 const description =
@@ -23,7 +23,7 @@ export const metadata: Metadata = {
   title,
   description: metaDescription,
   keywords:
-    "PCV theory test, bus theory test, coach theory test, PCV theory test practice, Driver CPC part 1 bus, DVSA bus and coach theory test 2026, free PCV mock test, category D theory test",
+    "PCV theory test, bus theory test, coach theory test, PCV theory test practice, Driver CPC part 1 bus, DVSA bus and coach theory test 2027, free PCV mock test, category D theory test",
   alternates: {
     canonical: `${siteUrl}/pcv-theory-test`,
   },
@@ -134,7 +134,7 @@ export default function PcvTheoryLandingPage() {
         <div className="absolute inset-0 bg-gradient-to-b from-brand-light to-white dark:to-transparent pointer-events-none" />
         <div className="relative max-w-4xl mx-auto px-6 pt-16 pb-20 md:pt-24 md:pb-28 text-center">
           <h1 className="text-4xl md:text-5xl lg:text-6xl font-bold text-gray-900 dark:text-gray-50 mb-6 tracking-tight">
-            Free PCV Theory Test 2026
+            Free PCV Theory Test 2027
           </h1>
           <ExamLandingHero
             dashboardHref="/pcv-theory/dashboard"

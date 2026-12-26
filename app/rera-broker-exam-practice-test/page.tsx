@@ -14,7 +14,7 @@ import { examOffers } from "@/lib/examSeo";
 
 const siteUrl = SITE_URL;
 
-const title = "RERA Broker Exam Practice Test 2026 - Free Dubai Real Estate Broker Questions and Answers";
+const title = "RERA Broker Exam Practice Test 2027 - Free Dubai Real Estate Broker Questions and Answers";
 const metaDescription =
   "Free practice for the Dubai RERA real estate broker exam: 200 original questions on the broker register, brokerage agreements, off-plan sales and escrow, landlord and tenant law, jointly owned property and the Dubai Land Department's rules. Four 50-question mock tests, every answer explained.";
 const description =
@@ -24,7 +24,7 @@ export const metadata: Metadata = {
   title,
   description: metaDescription,
   keywords:
-    "rera exam, rera broker exam, rera practice test, dubai broker exam, drei exam, dld broker exam, rera exam questions and answers, dubai real estate broker exam, rera certification exam, real estate broker exam dubai 2026",
+    "rera exam, rera broker exam, rera practice test, dubai broker exam, drei exam, dld broker exam, rera exam questions and answers, dubai real estate broker exam, rera certification exam, real estate broker exam dubai 2027",
   alternates: {
     canonical: `${siteUrl}/rera-broker-exam-practice-test`,
   },
@@ -72,7 +72,7 @@ const jsonLd = {
   "@graph": [
     {
       "@type": "WebApplication",
-      name: "Tigertest - Free RERA Broker Exam Practice Test",
+      name: "Tigertest - Free RERA Broker Exam Practice Test 2027",
       description,
       url: `${siteUrl}/rera-broker-exam-practice-test`,
       applicationCategory: "EducationalApplication",
@@ -126,7 +126,7 @@ export default function ReraBrokerLandingPage() {
         <div className="absolute inset-0 bg-gradient-to-b from-brand-light to-white dark:to-transparent pointer-events-none" />
         <div className="relative max-w-4xl mx-auto px-6 pt-16 pb-20 md:pt-24 md:pb-28 text-center">
           <h1 className="text-4xl md:text-5xl lg:text-6xl font-bold text-gray-900 dark:text-gray-50 mb-6 tracking-tight">
-            Free RERA Broker Exam Practice Test 2026
+            Free RERA Broker Exam Practice Test 2027
           </h1>
           <ExamLandingHero
             dashboardHref="/rera-broker-exam/dashboard"

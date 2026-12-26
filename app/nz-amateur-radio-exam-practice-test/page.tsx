@@ -15,7 +15,7 @@ import { examOffers } from "@/lib/examSeo";
 
 const siteUrl = SITE_URL;
 
-const title = "NZ Amateur Radio Exam Practice Test 2026 - Free Ham Radio Licence Questions";
+const title = "NZ Amateur Radio Exam Practice Test 2027 - Free Ham Radio Licence Questions";
 const metaDescription =
   "Free-to-start New Zealand amateur radio exam practice: 200 original questions on the NZART syllabus, the GURL and PIB 46, four 50-question tests, every answer explained.";
 const description =
@@ -77,7 +77,7 @@ const jsonLd = {
   "@graph": [
     {
       "@type": "WebApplication",
-      name: "Tigertest - Free NZ Amateur Radio Exam Practice Test",
+      name: "Tigertest - Free NZ Amateur Radio Exam Practice Test 2027",
       description,
       url: `${siteUrl}/nz-amateur-radio-exam-practice-test`,
       applicationCategory: "EducationalApplication",
@@ -127,7 +127,7 @@ export default function NzhamLandingPage() {
         <div className="absolute inset-0 bg-gradient-to-b from-brand-light to-white dark:to-transparent pointer-events-none" />
         <div className="relative max-w-4xl mx-auto px-6 pt-16 pb-20 md:pt-24 md:pb-28 text-center">
           <h1 className="text-4xl md:text-5xl lg:text-6xl font-bold text-gray-900 dark:text-gray-50 mb-6 tracking-tight">
-            Free NZ Amateur Radio Exam Practice Test 2026
+            Free NZ Amateur Radio Exam Practice Test 2027
           </h1>
           <ExamLandingHero
             dashboardHref="/nz-amateur-radio/dashboard"

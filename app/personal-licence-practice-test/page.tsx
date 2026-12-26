@@ -15,7 +15,7 @@ import { examOffers } from "@/lib/examSeo";
 
 const siteUrl = SITE_URL;
 
-const title = "Personal Licence Practice Test 2026 - Free APLH Mock Exams";
+const title = "Personal Licence Practice Test 2027 - Free APLH Mock Exams";
 const metaDescription =
   "Free personal licence practice test for the Level 2 APLH: 200 original questions on the Licensing Act 2003, TENs, the DPS and underage sales, every answer explained.";
 const description =
@@ -25,7 +25,7 @@ export const metadata: Metadata = {
   title,
   description: metaDescription,
   keywords:
-    "personal licence practice test, APLH mock exam, award for personal licence holders questions, personal licence exam questions 2026, Licensing Act 2003 quiz, personal licence course test, DPS exam practice",
+    "personal licence practice test, APLH mock exam, award for personal licence holders questions, personal licence exam questions 2027, Licensing Act 2003 quiz, personal licence course test, DPS exam practice",
   alternates: {
     canonical: `${siteUrl}/personal-licence-practice-test`,
   },
@@ -50,7 +50,7 @@ const jsonLd = {
   "@graph": [
     {
       "@type": "WebApplication",
-      name: "Tigertest - Free Personal Licence Practice Test",
+      name: "Tigertest - Free Personal Licence Practice Test 2027",
       description,
       url: `${siteUrl}/personal-licence-practice-test`,
       applicationCategory: "EducationalApplication",
@@ -138,7 +138,7 @@ export default function PersonalLicencePracticeTestLandingPage() {
         <div className="absolute inset-0 bg-gradient-to-b from-brand-light to-white dark:to-transparent pointer-events-none" />
         <div className="relative max-w-4xl mx-auto px-6 pt-16 pb-20 md:pt-24 md:pb-28 text-center">
           <h1 className="text-4xl md:text-5xl lg:text-6xl font-bold text-gray-900 dark:text-gray-50 mb-6 tracking-tight">
-            Free Personal Licence Practice Test 2026
+            Free Personal Licence Practice Test 2027
           </h1>
           <ExamLandingHero
             dashboardHref="/personal-licence/dashboard"

@@ -17,7 +17,7 @@ import { examOffers } from "@/lib/examSeo";
 const siteUrl = SITE_URL;
 const path = "/nccer-core-practice-test";
 
-const title = "Free NCCER Core Practice Test 2026 - Core Curriculum Module Prep";
+const title = "Free NCCER Core Practice Test 2027 - Core Curriculum Module Prep";
 const metaDescription =
   "NCCER Core practice: 200 original questions on basic safety, construction math, hand and power tools, drawings and materials handling. Start free.";
 const description =
@@ -27,7 +27,7 @@ export const metadata: Metadata = {
   title,
   description: metaDescription,
   keywords:
-    "NCCER Core practice test, NCCER Core curriculum test, NCCER Core level test, NCCER module test practice, NCCER basic safety test, NCCER construction math, introduction to basic construction skills, NCCER Core 2026",
+    "NCCER Core practice test, NCCER Core curriculum test, NCCER Core level test, NCCER module test practice, NCCER basic safety test, NCCER construction math, introduction to basic construction skills, NCCER Core 2027",
   alternates: {
     canonical: `${siteUrl}${path}`,
   },
@@ -140,7 +140,7 @@ export default function NccercoreLandingPage() {
         <div className="absolute inset-0 bg-gradient-to-b from-brand-light to-white dark:to-transparent pointer-events-none" />
         <div className="relative max-w-4xl mx-auto px-6 pt-16 pb-20 md:pt-24 md:pb-28 text-center">
           <h1 className="text-4xl md:text-5xl lg:text-6xl font-bold text-gray-900 dark:text-gray-50 mb-6 tracking-tight">
-            Free NCCER Core Practice Test 2026
+            Free NCCER Core Practice Test 2027
           </h1>
           <ExamLandingHero
             dashboardHref="/nccer-core/dashboard"

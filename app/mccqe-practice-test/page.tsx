@@ -16,7 +16,7 @@ import { examOffers } from "@/lib/examSeo";
 const siteUrl = SITE_URL;
 const path = "/mccqe-practice-test";
 
-const title = "Free MCCQE Practice Test 2026";
+const title = "Free MCCQE Practice Test 2027";
 const metaDescription =
   "Try a free MCCQE practice test with clinical cases across the four dimensions of care. Review 200 original questions with explanations.";
 const description =
@@ -151,7 +151,7 @@ export default function CamccqeLandingPage() {
         <div className="absolute inset-0 bg-gradient-to-b from-brand-light to-white dark:to-transparent pointer-events-none" />
         <div className="relative max-w-4xl mx-auto px-6 pt-16 pb-20 md:pt-24 md:pb-28 text-center">
           <h1 className="text-4xl md:text-5xl lg:text-6xl font-bold text-gray-900 dark:text-gray-50 mb-6 tracking-tight">
-            Free MCCQE Practice Test 2026
+            Free MCCQE Practice Test 2027
           </h1>
           <ExamLandingHero
             dashboardHref="/mccqe/dashboard"

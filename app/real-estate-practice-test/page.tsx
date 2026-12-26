@@ -110,7 +110,7 @@ const statePractice = stateVariants("realestate").map((exam) => {
 });
 const stateCoverage = `Choose from ${statePractice.length} state versions. Each includes three shorter practice tests and a full-length exam covering national topics and state law. Your progress is saved separately for each state. Choose Other states for 200 questions on national topics only.`;
 
-const title = "Free Real Estate Practice Test 2026 - National Exam";
+const title = "Free Real Estate Practice Test 2027 - National Exam";
 const metaDescription =
   "Free real estate practice tests: 200 questions on the national salesperson exam outline, from ownership and contracts to financing and real estate math.";
 const description =
@@ -120,7 +120,7 @@ export const metadata: Metadata = {
   title,
   description: metaDescription,
   keywords:
-    "real estate practice test, real estate exam prep, national real estate exam practice questions, real estate salesperson exam 2026, PSI real estate practice test, Pearson VUE real estate exam, real estate math practice, free real estate practice exam",
+    "real estate practice test, real estate exam prep, national real estate exam practice questions, real estate salesperson exam 2027, PSI real estate practice test, Pearson VUE real estate exam, real estate math practice, free real estate practice exam",
   alternates: {
     canonical: `${siteUrl}/real-estate-practice-test`,
   },
@@ -233,7 +233,7 @@ export default function RealestateLandingPage() {
         <div className="absolute inset-0 bg-gradient-to-b from-brand-light to-white dark:to-transparent pointer-events-none" />
         <div className="relative max-w-4xl mx-auto px-6 pt-16 pb-20 md:pt-24 md:pb-28 text-center">
           <h1 className="text-4xl md:text-5xl lg:text-6xl font-bold text-gray-900 dark:text-gray-50 mb-6 tracking-tight">
-            Free Real Estate Practice Test 2026
+            Free Real Estate Practice Test 2027
           </h1>
           <ExamLandingHero
             dashboardHref="/real-estate/dashboard"

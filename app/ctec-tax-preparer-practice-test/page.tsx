@@ -15,7 +15,7 @@ import { examOffers } from "@/lib/examSeo";
 
 const siteUrl = SITE_URL;
 
-const title = "CTEC Tax Preparer Practice Test 2026 - Free CRTP Course Exam Prep";
+const title = "CTEC Tax Preparer Practice Test 2027 - Free CRTP Course Exam Prep";
 const metaDescription =
   "Free CTEC practice test for California tax preparers: 200 original questions for the 60-hour qualifying course final, on 2025 federal and California tax law, ethics and CTEC registration rules.";
 const description =
@@ -25,7 +25,7 @@ export const metadata: Metadata = {
   title,
   description: metaDescription,
   keywords:
-    "ctec practice test, ctec exam, ctec final exam, crtp exam, california tax preparer test, ctec 60 hour course, ctec qualifying education, california tax preparer practice test, ctec registered tax preparer, ctec practice test 2026",
+    "ctec practice test, ctec exam, ctec final exam, crtp exam, california tax preparer test, ctec 60 hour course, ctec qualifying education, california tax preparer practice test, ctec registered tax preparer, ctec practice test 2027",
   alternates: {
     canonical: `${siteUrl}/ctec-tax-preparer-practice-test`,
   },
@@ -73,7 +73,7 @@ const jsonLd = {
   "@graph": [
     {
       "@type": "WebApplication",
-      name: "Tigertest - Free CTEC Tax Preparer Practice Test",
+      name: "Tigertest - Free CTEC Tax Preparer Practice Test 2027",
       description,
       url: `${siteUrl}/ctec-tax-preparer-practice-test`,
       applicationCategory: "EducationalApplication",
@@ -123,7 +123,7 @@ export default function CtecLandingPage() {
         <div className="absolute inset-0 bg-gradient-to-b from-brand-light to-white dark:to-transparent pointer-events-none" />
         <div className="relative max-w-4xl mx-auto px-6 pt-16 pb-20 md:pt-24 md:pb-28 text-center">
           <h1 className="text-4xl md:text-5xl lg:text-6xl font-bold text-gray-900 dark:text-gray-50 mb-6 tracking-tight">
-            Free CTEC Tax Preparer Practice Test 2026
+            Free CTEC Tax Preparer Practice Test 2027
           </h1>
           <ExamLandingHero
             dashboardHref="/ctec-tax-preparer/dashboard"

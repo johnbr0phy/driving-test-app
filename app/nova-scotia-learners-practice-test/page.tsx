@@ -13,7 +13,7 @@ import { examOffers } from "@/lib/examSeo";
 
 const siteUrl = SITE_URL;
 
-const title = "Nova Scotia Learner's Practice Test 2026 - Free Class 7 Test";
+const title = "Nova Scotia Learner's Practice Test 2027 - Free Class 7 Test";
 const metaDescription =
   "Free Nova Scotia Class 7 learner's practice test: 200 original questions on road signs and rules of the road from the NS Driver's Handbook, 20 + 20 like the real test.";
 const description =
@@ -23,7 +23,7 @@ export const metadata: Metadata = {
   title,
   description: metaDescription,
   keywords:
-    "Nova Scotia learner's practice test, Nova Scotia class 7 test, NS learners test, Nova Scotia knowledge test, Nova Scotia driver's handbook test, Nova Scotia road sign test, Access Nova Scotia learner's test, NS practice driving test 2026",
+    "Nova Scotia learner's practice test, Nova Scotia class 7 test, NS learners test, Nova Scotia knowledge test, Nova Scotia driver's handbook test, Nova Scotia road sign test, Access Nova Scotia learner's test, NS practice driving test 2027",
   alternates: {
     canonical: `${siteUrl}/nova-scotia-learners-practice-test`,
   },
@@ -136,7 +136,7 @@ export default function NovaScotiaLearnersLandingPage() {
         <div className="absolute inset-0 bg-gradient-to-b from-brand-light to-white dark:to-transparent pointer-events-none" />
         <div className="relative max-w-4xl mx-auto px-6 pt-16 pb-20 md:pt-24 md:pb-28 text-center">
           <h1 className="text-4xl md:text-5xl lg:text-6xl font-bold text-gray-900 dark:text-gray-50 mb-6 tracking-tight">
-            Free Nova Scotia Learner&apos;s Practice Test 2026
+            Free Nova Scotia Learner&apos;s Practice Test 2027
           </h1>
           <ExamLandingHero
             dashboardHref="/nova-scotia-learners/dashboard"

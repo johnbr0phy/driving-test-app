@@ -13,7 +13,7 @@ import { examOffers } from "@/lib/examSeo";
 
 const siteUrl = SITE_URL;
 
-const title = "AFPSAT Reviewer 2026 - Free AFP Service Aptitude Test Practice";
+const title = "AFPSAT Reviewer 2027 - Free AFP Service Aptitude Test Practice";
 const metaDescription =
   "Free AFPSAT reviewer: 200 original questions on verbal, numerical, logical and abstract reasoning and general information, four 50-question mock tests and every answer explained.";
 const description =
@@ -23,7 +23,7 @@ export const metadata: Metadata = {
   title,
   description: metaDescription,
   keywords:
-    "afpsat reviewer, afpsat practice test, afp service aptitude test, afpsat exam questions, afpsat reviewer 2026, philippine army exam reviewer, philippine navy exam, philippine air force exam, candidate soldier course exam, officer candidate course exam, afp aptitude test",
+    "afpsat reviewer, afpsat practice test, afp service aptitude test, afpsat exam questions, afpsat reviewer 2027, philippine army exam reviewer, philippine navy exam, philippine air force exam, candidate soldier course exam, officer candidate course exam, afp aptitude test",
   alternates: {
     canonical: `${siteUrl}/afpsat-reviewer-practice-test`,
   },
@@ -71,7 +71,7 @@ const jsonLd = {
   "@graph": [
     {
       "@type": "WebApplication",
-      name: "Tigertest - Free AFPSAT Reviewer",
+      name: "Tigertest - Free AFPSAT Reviewer 2027",
       description,
       url: `${siteUrl}/afpsat-reviewer-practice-test`,
       applicationCategory: "EducationalApplication",
@@ -122,7 +122,7 @@ export default function AfpsatLandingPage() {
         <div className="absolute inset-0 bg-gradient-to-b from-brand-light to-white dark:to-transparent pointer-events-none" />
         <div className="relative max-w-4xl mx-auto px-6 pt-16 pb-20 md:pt-24 md:pb-28 text-center">
           <h1 className="text-4xl md:text-5xl lg:text-6xl font-bold text-gray-900 dark:text-gray-50 mb-6 tracking-tight">
-            Free AFPSAT Reviewer 2026
+            Free AFPSAT Reviewer 2027
           </h1>
           <ExamLandingHero
             dashboardHref="/afpsat/dashboard"

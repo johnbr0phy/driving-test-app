@@ -15,7 +15,7 @@ import { examOffers } from "@/lib/examSeo";
 
 const siteUrl = SITE_URL;
 
-const title = "Free KS2 SATs Practice Test - Year 6 Reading, GPS and Maths";
+const title = "Free KS2 SATs Practice Test 2027 - Year 6 Reading, GPS and Maths";
 const metaDescription =
   "Free Year 6 SATs practice: English reading, grammar, punctuation and vocabulary, arithmetic and reasoning, with short lessons before each drill and two practice tests with estimated scaled scores.";
 const description =
@@ -125,7 +125,7 @@ export default function Ks2SatsLandingPage() {
         <div className="absolute inset-0 bg-gradient-to-b from-brand-light to-white dark:to-transparent pointer-events-none" />
         <div className="relative max-w-4xl mx-auto px-6 pt-16 pb-20 md:pt-24 md:pb-28 text-center">
           <h1 className="text-4xl md:text-5xl lg:text-6xl font-bold text-gray-900 dark:text-gray-50 mb-6 tracking-tight">
-            Free KS2 SATs Practice
+            Free KS2 SATs Practice 2027
           </h1>
           <ExamLandingHero
             dashboardHref="/ks2-sats/dashboard"

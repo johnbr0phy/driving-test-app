@@ -14,7 +14,7 @@ import { examOffers } from "@/lib/examSeo";
 
 const siteUrl = SITE_URL;
 
-const title = "Free OSSSC CRE Practice Test";
+const title = "Free OSSSC CRE Practice Test 2027";
 const metaDescription =
   "200 original questions for selected Odisha OSSSC CRE-2025 written subjects. English-language practice; Odia, current affairs and computer practical excluded. Free to start.";
 const description =
@@ -106,7 +106,7 @@ export default function OssscLandingPage() {
         <div className="absolute inset-0 bg-gradient-to-b from-brand-light to-white dark:to-transparent pointer-events-none" />
         <div className="relative max-w-4xl mx-auto px-6 pt-16 pb-20 md:pt-24 md:pb-28 text-center">
           <h1 className="text-4xl md:text-5xl lg:text-6xl font-bold text-gray-900 dark:text-gray-50 mb-6 tracking-tight">
-            Free OSSSC CRE Practice Test
+            Free OSSSC CRE Practice Test 2027
           </h1>
           <ExamLandingHero
             dashboardHref="/osssc/dashboard"

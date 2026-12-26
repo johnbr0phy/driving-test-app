@@ -13,7 +13,7 @@ import { examOffers } from "@/lib/examSeo";
 
 const siteUrl = SITE_URL;
 
-const title = "LTO Exam Reviewer 2026 - Free LTO Mock Exam (Philippines)";
+const title = "LTO Exam Reviewer 2027 - Free LTO Mock Exam (Philippines)";
 const metaDescription =
   "Free LTO exam reviewer: 200 original questions on Philippine traffic rules, three 60-item mock tests with a 48-of-60 pass mark, every answer explained.";
 const description =
@@ -23,7 +23,7 @@ export const metadata: Metadata = {
   title,
   description: metaDescription,
   keywords:
-    "lto exam reviewer, lto exam reviewer 2026, lto practice test, lto written exam, lto exam questions, non-professional license exam, professional license exam, student permit exam, tdc exam reviewer, lto reviewer philippines, driver's license exam philippines",
+    "lto exam reviewer, lto exam reviewer 2027, lto practice test, lto written exam, lto exam questions, non-professional license exam, professional license exam, student permit exam, tdc exam reviewer, lto reviewer philippines, driver's license exam philippines",
   alternates: {
     canonical: `${siteUrl}/lto-exam-reviewer-practice-test`,
   },
@@ -71,7 +71,7 @@ const jsonLd = {
   "@graph": [
     {
       "@type": "WebApplication",
-      name: "Tigertest - Free LTO Exam Reviewer Practice Test",
+      name: "Tigertest - Free LTO Exam Reviewer Practice Test 2027",
       description,
       url: `${siteUrl}/lto-exam-reviewer-practice-test`,
       applicationCategory: "EducationalApplication",
@@ -121,7 +121,7 @@ export default function LtoExamLandingPage() {
         <div className="absolute inset-0 bg-gradient-to-b from-brand-light to-white dark:to-transparent pointer-events-none" />
         <div className="relative max-w-4xl mx-auto px-6 pt-16 pb-20 md:pt-24 md:pb-28 text-center">
           <h1 className="text-4xl md:text-5xl lg:text-6xl font-bold text-gray-900 dark:text-gray-50 mb-6 tracking-tight">
-            Free LTO Exam Reviewer 2026
+            Free LTO Exam Reviewer 2027
           </h1>
           <ExamLandingHero
             dashboardHref="/lto-exam/dashboard"

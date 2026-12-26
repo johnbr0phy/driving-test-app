@@ -13,7 +13,7 @@ import { examOffers } from "@/lib/examSeo";
 
 const siteUrl = SITE_URL;
 
-const title = "Singapore RES Exam Practice Test 2026 - Free Real Estate Salesperson Questions";
+const title = "Singapore RES Exam Practice Test 2027 - Free Real Estate Salesperson Questions";
 const metaDescription =
   "Free practice for Singapore's Real Estate Salesperson (RES) exam: 200 original questions on land law, contracts, agency, the Estate Agents Act, AML duties, marketing, HDB rules, property tax and finance, with four 50-question mock tests and every answer explained.";
 const description =
@@ -23,7 +23,7 @@ export const metadata: Metadata = {
   title,
   description: metaDescription,
   keywords:
-    "res exam practice test, singapore res exam questions, real estate salesperson exam singapore, res exam paper 1, res exam paper 2, cea res exam, property agent exam singapore, res exam mock test, res exam 2027 syllabus, res exam practice test 2026",
+    "res exam practice test, singapore res exam questions, real estate salesperson exam singapore, res exam paper 1, res exam paper 2, cea res exam, property agent exam singapore, res exam mock test, res exam 2027 syllabus, res exam practice test 2027",
   alternates: {
     canonical: `${siteUrl}/singapore-res-exam-practice-test`,
   },
@@ -71,7 +71,7 @@ const jsonLd = {
   "@graph": [
     {
       "@type": "WebApplication",
-      name: "Tigertest - Free Singapore RES Exam Practice Test",
+      name: "Tigertest - Free Singapore RES Exam Practice Test 2027",
       description,
       url: `${siteUrl}/singapore-res-exam-practice-test`,
       applicationCategory: "EducationalApplication",
@@ -117,7 +117,7 @@ export default function SgresLandingPage() {
         <div className="absolute inset-0 bg-gradient-to-b from-brand-light to-white dark:to-transparent pointer-events-none" />
         <div className="relative max-w-4xl mx-auto px-6 pt-16 pb-20 md:pt-24 md:pb-28 text-center">
           <h1 className="text-4xl md:text-5xl lg:text-6xl font-bold text-gray-900 dark:text-gray-50 mb-6 tracking-tight">
-            Free Singapore RES Exam Practice Test 2026
+            Free Singapore RES Exam Practice Test 2027
           </h1>
           <ExamLandingHero
             dashboardHref="/singapore-res/dashboard"

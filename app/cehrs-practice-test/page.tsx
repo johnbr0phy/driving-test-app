@@ -15,7 +15,7 @@ import { examOffers } from "@/lib/examSeo";
 
 const siteUrl = SITE_URL;
 
-const title = "CEHRS Practice Test 2026 - Free NHA Electronic Health Records Specialist Questions";
+const title = "CEHRS Practice Test 2027 - Free NHA Electronic Health Records Specialist Questions";
 const metaDescription =
   "Free-to-start CEHRS (NHA) practice test: 200 original questions on the NHA CEHRS test plan, four 50-question practice tests and four training sets, every answer explained.";
 const description =
@@ -48,7 +48,7 @@ export const metadata: Metadata = {
   title,
   description: metaDescription,
   keywords:
-    "cehrs practice test, cehrs exam, nha cehrs practice test, certified electronic health records specialist practice exam, ehr specialist exam questions, cehrs certification 2026, nha electronic health records specialist, electronic health records practice test",
+    "cehrs practice test, cehrs exam, nha cehrs practice test, certified electronic health records specialist practice exam, ehr specialist exam questions, cehrs certification 2027, nha electronic health records specialist, electronic health records practice test",
   alternates: {
     canonical: `${siteUrl}/cehrs-practice-test`,
   },
@@ -73,7 +73,7 @@ const jsonLd = {
   "@graph": [
     {
       "@type": "WebApplication",
-      name: "Tigertest - Free CEHRS (NHA) Practice Test",
+      name: "Tigertest - Free CEHRS (NHA) Practice Test 2027",
       description,
       url: `${siteUrl}/cehrs-practice-test`,
       applicationCategory: "EducationalApplication",
@@ -123,7 +123,7 @@ export default function CehrsLandingPage() {
         <div className="absolute inset-0 bg-gradient-to-b from-brand-light to-white dark:to-transparent pointer-events-none" />
         <div className="relative max-w-4xl mx-auto px-6 pt-16 pb-20 md:pt-24 md:pb-28 text-center">
           <h1 className="text-4xl md:text-5xl lg:text-6xl font-bold text-gray-900 dark:text-gray-50 mb-6 tracking-tight">
-            Free CEHRS (NHA) Practice Test 2026
+            Free CEHRS (NHA) Practice Test 2027
           </h1>
           <ExamLandingHero
             dashboardHref="/cehrs/dashboard"

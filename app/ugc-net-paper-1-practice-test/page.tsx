@@ -14,7 +14,7 @@ import { examOffers } from "@/lib/examSeo";
 
 const siteUrl = SITE_URL;
 
-const title = "Free UGC-NET Paper 1 Mock Test 2026 - Practice Questions";
+const title = "Free UGC-NET Paper 1 Mock Test 2027 - Practice Questions";
 const metaDescription =
   "Free UGC-NET Paper 1 mock tests: 216 original questions on all ten units of Teaching and Research Aptitude, with reading passages, data tables and an explanation for every answer.";
 const description =
@@ -47,7 +47,7 @@ export const metadata: Metadata = {
   title,
   description: metaDescription,
   keywords:
-    "UGC NET Paper 1 mock test, UGC NET Paper 1 practice test, UGC NET free mock test 2026, NTA UGC NET Paper 1, teaching aptitude questions, research aptitude questions, UGC NET data interpretation, UGC NET logical reasoning, UGC NET higher education system, UGC NET JRF",
+    "UGC NET Paper 1 mock test, UGC NET Paper 1 practice test, UGC NET free mock test 2027, NTA UGC NET Paper 1, teaching aptitude questions, research aptitude questions, UGC NET data interpretation, UGC NET logical reasoning, UGC NET higher education system, UGC NET JRF",
   alternates: {
     canonical: `${siteUrl}/ugc-net-paper-1-practice-test`,
   },
@@ -72,7 +72,7 @@ const jsonLd = {
   "@graph": [
     {
       "@type": "WebApplication",
-      name: "Tigertest - Free UGC-NET Paper 1 Mock Test",
+      name: "Tigertest - Free UGC-NET Paper 1 Mock Test 2027",
       description,
       url: `${siteUrl}/ugc-net-paper-1-practice-test`,
       applicationCategory: "EducationalApplication",

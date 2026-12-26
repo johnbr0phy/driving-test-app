@@ -16,7 +16,7 @@ import { examOffers } from "@/lib/examSeo";
 const siteUrl = SITE_URL;
 const path = "/smle-practice-test";
 
-const title = "SMLE Practice Test 2026 - Free Saudi Medical Licensing Exam and Gulf GP Exam Prep";
+const title = "SMLE Practice Test 2027 - Free Saudi Medical Licensing Exam and Gulf GP Exam Prep";
 const metaDescription =
   "Free to start: practice for the Saudi SMLE and the Gulf doctor licensing exams (DHA, DOH, MOHAP, Qatar, Oman, Kuwait, Bahrain): 200 original questions, every answer explained.";
 const description =
@@ -74,7 +74,7 @@ const jsonLd = {
   "@graph": [
     {
       "@type": "WebApplication",
-      name: "Tigertest - Free SMLE and Gulf Doctor Licensing Exam Practice Test",
+      name: "Tigertest - Free SMLE and Gulf Doctor Licensing Exam Practice Test 2027",
       description,
       url: `${siteUrl}${path}`,
       applicationCategory: "EducationalApplication",
@@ -139,7 +139,7 @@ export default function GulfDoctorLandingPage() {
         <div className="absolute inset-0 bg-gradient-to-b from-brand-light to-white dark:to-transparent pointer-events-none" />
         <div className="relative max-w-4xl mx-auto px-6 pt-16 pb-20 md:pt-24 md:pb-28 text-center">
           <h1 className="text-4xl md:text-5xl lg:text-6xl font-bold text-gray-900 dark:text-gray-50 mb-6 tracking-tight">
-            Free SMLE Practice Test 2026
+            Free SMLE Practice Test 2027
           </h1>
           <ExamLandingHero
             dashboardHref="/gulf-doctor-exam/dashboard"

@@ -14,7 +14,7 @@ import { examOffers } from "@/lib/examSeo";
 
 const siteUrl = SITE_URL;
 
-const title = "SHRM-CP Practice Test 2026 - Free SHRM Certified Professional Exam Questions";
+const title = "SHRM-CP Practice Test 2027 - Free SHRM Certified Professional Exam Questions";
 const metaDescription =
   "Free SHRM-CP practice: 200 original questions on the 2026 SHRM BASK, situational judgment scenarios and HR knowledge items, four 50-question mock tests weighted like the real exam, every answer explained.";
 const description =
@@ -24,7 +24,7 @@ export const metadata: Metadata = {
   title,
   description: metaDescription,
   keywords:
-    "shrm-cp practice test, shrm cp exam questions, shrm certification practice exam, shrm certified professional practice test, shrm-cp situational judgment questions, shrm bask practice, shrm-cp exam prep 2026, free shrm-cp practice questions",
+    "shrm-cp practice test, shrm cp exam questions, shrm certification practice exam, shrm certified professional practice test, shrm-cp situational judgment questions, shrm bask practice, shrm-cp exam prep 2027, free shrm-cp practice questions",
   alternates: {
     canonical: `${siteUrl}/shrm-cp-practice-test`,
   },
@@ -72,7 +72,7 @@ const jsonLd = {
   "@graph": [
     {
       "@type": "WebApplication",
-      name: "Tigertest - Free SHRM-CP Practice Test",
+      name: "Tigertest - Free SHRM-CP Practice Test 2027",
       description,
       url: `${siteUrl}/shrm-cp-practice-test`,
       applicationCategory: "EducationalApplication",
@@ -124,7 +124,7 @@ export default function ShrmCpLandingPage() {
         <div className="absolute inset-0 bg-gradient-to-b from-brand-light to-white dark:to-transparent pointer-events-none" />
         <div className="relative max-w-4xl mx-auto px-6 pt-16 pb-20 md:pt-24 md:pb-28 text-center">
           <h1 className="text-4xl md:text-5xl lg:text-6xl font-bold text-gray-900 dark:text-gray-50 mb-6 tracking-tight">
-            Free SHRM-CP Practice Test 2026
+            Free SHRM-CP Practice Test 2027
           </h1>
           <ExamLandingHero
             dashboardHref="/shrm-cp/dashboard"

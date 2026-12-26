@@ -16,7 +16,7 @@ import { examOffers } from "@/lib/examSeo";
 const siteUrl = SITE_URL;
 const path = "/ima-cma-part-1-practice-test";
 
-const title = "Free CMA Part 1 Practice Test 2026 - IMA Financial Planning, Performance and Analytics";
+const title = "Free CMA Part 1 Practice Test 2027 - IMA Financial Planning, Performance and Analytics";
 const metaDescription =
   "CMA Part 1 practice: 200 original multiple-choice questions on reporting, budgeting, variances, costing, internal controls and analytics. Start free.";
 const description =
@@ -26,7 +26,7 @@ export const metadata: Metadata = {
   title,
   description: metaDescription,
   keywords:
-    "CMA Part 1 practice test, CMA Part 1 practice questions, IMA CMA exam, certified management accountant practice exam, financial planning performance and analytics, CMA exam 2026, CMA multiple choice questions",
+    "CMA Part 1 practice test, CMA Part 1 practice questions, IMA CMA exam, certified management accountant practice exam, financial planning performance and analytics, CMA exam 2027, CMA multiple choice questions",
   alternates: {
     canonical: `${siteUrl}${path}`,
   },
@@ -137,7 +137,7 @@ export default function Imacma1LandingPage() {
         <div className="absolute inset-0 bg-gradient-to-b from-brand-light to-white dark:to-transparent pointer-events-none" />
         <div className="relative max-w-4xl mx-auto px-6 pt-16 pb-20 md:pt-24 md:pb-28 text-center">
           <h1 className="text-4xl md:text-5xl lg:text-6xl font-bold text-gray-900 dark:text-gray-50 mb-6 tracking-tight">
-            Free CMA Part 1 Practice Test 2026
+            Free CMA Part 1 Practice Test 2027
           </h1>
           <ExamLandingHero
             dashboardHref="/ima-cma-part-1/dashboard"

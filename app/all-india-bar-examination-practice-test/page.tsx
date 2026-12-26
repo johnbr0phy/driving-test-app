@@ -16,7 +16,7 @@ import { examOffers } from "@/lib/examSeo";
 const siteUrl = SITE_URL;
 const path = "/all-india-bar-examination-practice-test";
 
-const title = "Free All India Bar Examination (AIBE) Practice Test 2026";
+const title = "Free All India Bar Examination (AIBE) Practice Test 2027";
 const metaDescription =
   "Practise for AIBE XXII with 200 questions in English. Check the legal reasoning behind each answer across all 19 subjects, from procedure to professional ethics.";
 const description =
@@ -136,7 +136,7 @@ export default function InaibeLandingPage() {
         <div className="absolute inset-0 bg-gradient-to-b from-brand-light to-white dark:to-transparent pointer-events-none" />
         <div className="relative max-w-4xl mx-auto px-6 pt-16 pb-20 md:pt-24 md:pb-28 text-center">
           <h1 className="text-4xl md:text-5xl lg:text-6xl font-bold text-gray-900 dark:text-gray-50 mb-6 tracking-tight">
-            Free All India Bar Examination (AIBE) Practice Test 2026
+            Free All India Bar Examination (AIBE) Practice Test 2027
           </h1>
           <ExamLandingHero
             dashboardHref="/all-india-bar-examination/dashboard"

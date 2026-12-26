@@ -13,7 +13,7 @@ import { examOffers } from "@/lib/examSeo";
 
 const siteUrl = SITE_URL;
 
-const title = "Hong Kong Driving Theory Test 2026 - Free Written Test Practice";
+const title = "Hong Kong Driving Theory Test 2027 - Free Written Test Practice";
 const metaDescription =
   "Free Hong Kong driving written test practice: 200 original Road Users' Code questions, seven 20-question mock tests with the real 16-of-20 pass mark, every answer explained.";
 const description =
@@ -23,7 +23,7 @@ export const metadata: Metadata = {
   title,
   description: metaDescription,
   keywords:
-    "hong kong driving test, hong kong driving theory test, hk driving written test, transport department written test, part a written test, road users code test, hong kong learner driver test, private car written test hong kong, hk driving test questions 2026",
+    "hong kong driving test, hong kong driving theory test, hk driving written test, transport department written test, part a written test, road users code test, hong kong learner driver test, private car written test hong kong, hk driving test questions 2027",
   alternates: {
     canonical: `${siteUrl}/hong-kong-driving-theory-test`,
   },
@@ -71,7 +71,7 @@ const jsonLd = {
   "@graph": [
     {
       "@type": "WebApplication",
-      name: "Tigertest - Free Hong Kong Driving Theory Practice Test",
+      name: "Tigertest - Free Hong Kong Driving Theory Practice Test 2027",
       description,
       url: `${siteUrl}/hong-kong-driving-theory-test`,
       applicationCategory: "EducationalApplication",
@@ -121,7 +121,7 @@ export default function HongKongDrivingTheoryLandingPage() {
         <div className="absolute inset-0 bg-gradient-to-b from-brand-light to-white dark:to-transparent pointer-events-none" />
         <div className="relative max-w-4xl mx-auto px-6 pt-16 pb-20 md:pt-24 md:pb-28 text-center">
           <h1 className="text-4xl md:text-5xl lg:text-6xl font-bold text-gray-900 dark:text-gray-50 mb-6 tracking-tight">
-            Free Hong Kong Driving Theory Test 2026
+            Free Hong Kong Driving Theory Test 2027
           </h1>
           <ExamLandingHero
             dashboardHref="/hong-kong-driving-test/dashboard"

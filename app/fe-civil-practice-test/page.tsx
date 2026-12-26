@@ -16,7 +16,7 @@ import { examOffers } from "@/lib/examSeo";
 const siteUrl = SITE_URL;
 const path = "/fe-civil-practice-test";
 
-const title = "Free FE Civil Practice Test 2026";
+const title = "Free FE Civil Practice Test 2027";
 const metaDescription =
   "Try a free FE Civil practice test. Work through 200 original questions on surveying, structures, soils, water and transportation with explanations. Start without an account.";
 const description =
@@ -161,7 +161,7 @@ export default function FecivilLandingPage() {
         <div className="absolute inset-0 bg-gradient-to-b from-brand-light to-white dark:to-transparent pointer-events-none" />
         <div className="relative max-w-4xl mx-auto px-6 pt-16 pb-20 md:pt-24 md:pb-28 text-center">
           <h1 className="text-4xl md:text-5xl lg:text-6xl font-bold text-gray-900 dark:text-gray-50 mb-6 tracking-tight">
-            Free FE Civil Practice Test 2026
+            Free FE Civil Practice Test 2027
           </h1>
           <ExamLandingHero
             dashboardHref="/fe-civil/dashboard"

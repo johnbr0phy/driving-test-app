@@ -13,7 +13,7 @@ import { examOffers } from "@/lib/examSeo";
 
 const siteUrl = SITE_URL;
 
-const title = "Nigeria Driving Test Practice 2026 - Free FRSC Highway Code Test";
+const title = "Nigeria Driving Test Practice 2027 - Free FRSC Highway Code Test";
 const metaDescription =
   "Free Nigeria driving test practice: 200 original FRSC Highway Code questions, four 50-question mock tests and five training sets, every answer explained.";
 const description =
@@ -23,7 +23,7 @@ export const metadata: Metadata = {
   title,
   description: metaDescription,
   keywords:
-    "nigeria driving test practice, frsc highway code test, frsc cbt questions, nigerian highway code questions, driving school test nigeria, frsc driving test, nigeria drivers licence test, highway code quiz nigeria, road signs nigeria test 2026",
+    "nigeria driving test practice, frsc highway code test, frsc cbt questions, nigerian highway code questions, driving school test nigeria, frsc driving test, nigeria drivers licence test, highway code quiz nigeria, road signs nigeria test 2027",
   alternates: {
     canonical: `${siteUrl}/nigeria-driving-test-practice`,
   },
@@ -71,7 +71,7 @@ const jsonLd = {
   "@graph": [
     {
       "@type": "WebApplication",
-      name: "Tigertest - Free Nigeria Driving Test Practice",
+      name: "Tigertest - Free Nigeria Driving Test Practice 2027",
       description,
       url: `${siteUrl}/nigeria-driving-test-practice`,
       applicationCategory: "EducationalApplication",
@@ -121,7 +121,7 @@ export default function NigeriaDrivingTestLandingPage() {
         <div className="absolute inset-0 bg-gradient-to-b from-brand-light to-white dark:to-transparent pointer-events-none" />
         <div className="relative max-w-4xl mx-auto px-6 pt-16 pb-20 md:pt-24 md:pb-28 text-center">
           <h1 className="text-4xl md:text-5xl lg:text-6xl font-bold text-gray-900 dark:text-gray-50 mb-6 tracking-tight">
-            Free Nigeria Driving Test Practice 2026
+            Free Nigeria Driving Test Practice 2027
           </h1>
           <ExamLandingHero
             dashboardHref="/nigeria-highway-code/dashboard"

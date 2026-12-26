@@ -72,7 +72,7 @@ const jsonLd = {
   "@graph": [
     {
       "@type": "WebApplication",
-      name: "Tigertest - Free MHT-CET Mock Test",
+      name: "Tigertest - Free MHT-CET Mock Test 2027",
       description,
       url: `${siteUrl}/mht-cet-practice-test`,
       applicationCategory: "EducationalApplication",

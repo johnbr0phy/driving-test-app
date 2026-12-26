@@ -72,7 +72,7 @@ const jsonLd = {
   "@graph": [
     {
       "@type": "WebApplication",
-      name: "Tigertest - Free UPSC Prelims Mock Test",
+      name: "Tigertest - Free UPSC Prelims Mock Test 2027",
       description,
       url: `${siteUrl}/upsc-prelims-practice-test`,
       applicationCategory: "EducationalApplication",

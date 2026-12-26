@@ -13,7 +13,7 @@ import { examOffers } from "@/lib/examSeo";
 
 const siteUrl = SITE_URL;
 
-const title = "SIE Exam Practice Test 2026 - Free FINRA SIE Questions";
+const title = "SIE Exam Practice Test 2027 - Free FINRA SIE Questions";
 const metaDescription =
   "Free SIE exam practice: 200 original questions on the FINRA content outline, four 50-question mock tests with a 70% pass line, every answer explained.";
 const description =
@@ -23,7 +23,7 @@ export const metadata: Metadata = {
   title,
   description: metaDescription,
   keywords:
-    "sie exam practice test, sie practice exam, finra sie exam, securities industry essentials practice test, sie exam questions, free sie practice test, sie exam 2026",
+    "sie exam practice test, sie practice exam, finra sie exam, securities industry essentials practice test, sie exam questions, free sie practice test, sie exam 2027",
   alternates: {
     canonical: `${siteUrl}/sie-exam-practice-test`,
   },
@@ -71,7 +71,7 @@ const jsonLd = {
   "@graph": [
     {
       "@type": "WebApplication",
-      name: "Tigertest - Free SIE Exam Practice Test",
+      name: "Tigertest - Free SIE Exam Practice Test 2027",
       description,
       url: `${siteUrl}/sie-exam-practice-test`,
       applicationCategory: "EducationalApplication",
@@ -117,7 +117,7 @@ export default function SieLandingPage() {
         <div className="absolute inset-0 bg-gradient-to-b from-brand-light to-white dark:to-transparent pointer-events-none" />
         <div className="relative max-w-4xl mx-auto px-6 pt-16 pb-20 md:pt-24 md:pb-28 text-center">
           <h1 className="text-4xl md:text-5xl lg:text-6xl font-bold text-gray-900 dark:text-gray-50 mb-6 tracking-tight">
-            Free SIE Exam Practice Test 2026
+            Free SIE Exam Practice Test 2027
           </h1>
           <ExamLandingHero
             dashboardHref="/sie/dashboard"

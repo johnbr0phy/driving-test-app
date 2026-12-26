@@ -15,7 +15,7 @@ import { examOffers } from "@/lib/examSeo";
 
 const siteUrl = SITE_URL;
 
-const title = "Free VTNE Practice Test 2026 - Vet Tech Exam Prep";
+const title = "Free VTNE Practice Test 2027 - Vet Tech Exam Prep";
 const metaDescription =
   "Free VTNE practice tests: 200 questions on animal nursing, pharmacology, surgical nursing, anesthesia, lab procedures, imaging, dentistry and emergency care. All explained.";
 const description =
@@ -25,7 +25,7 @@ export const metadata: Metadata = {
   title,
   description: metaDescription,
   keywords:
-    "VTNE practice test, vet tech practice test, veterinary technician national exam practice questions, VTNE prep 2026, VTNE study guide, free VTNE practice questions, AAVSB VTNE",
+    "VTNE practice test, vet tech practice test, veterinary technician national exam practice questions, VTNE prep 2027, VTNE study guide, free VTNE practice questions, AAVSB VTNE",
   alternates: {
     canonical: `${siteUrl}/vtne-practice-test`,
   },
@@ -140,7 +140,7 @@ export default function VtneLandingPage() {
         <div className="absolute inset-0 bg-gradient-to-b from-brand-light to-white dark:to-transparent pointer-events-none" />
         <div className="relative max-w-4xl mx-auto px-6 pt-16 pb-20 md:pt-24 md:pb-28 text-center">
           <h1 className="text-4xl md:text-5xl lg:text-6xl font-bold text-gray-900 dark:text-gray-50 mb-6 tracking-tight">
-            Free VTNE Practice Test 2026
+            Free VTNE Practice Test 2027
           </h1>
           <ExamLandingHero
             dashboardHref="/vtne/dashboard"

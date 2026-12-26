@@ -16,7 +16,7 @@ import { examOffers } from "@/lib/examSeo";
 const siteUrl = SITE_URL;
 const path = "/fdny-s60-practice-test";
 
-const title = "Free FDNY S-60 Practice Test 2026 - Construction Site Watchperson";
+const title = "Free FDNY S-60 Practice Test 2027 - Construction Site Watchperson";
 const metaDescription =
   "Prepare for the FDNY S-60 Construction Site Watchperson exam with four 20-question tests, a 70% pass mark and explanations for every answer. Free to start.";
 const description =
@@ -26,7 +26,7 @@ export const metadata: Metadata = {
   title,
   description: metaDescription,
   keywords:
-    "FDNY S-60 practice test, S60 construction site watchperson, watchperson at construction sites citywide, NYC Certificate of Fitness S-60, FDNY S60 exam 2026",
+    "FDNY S-60 practice test, S60 construction site watchperson, watchperson at construction sites citywide, NYC Certificate of Fitness S-60, FDNY S60 exam 2027",
   alternates: {
     canonical: `${siteUrl}${path}`,
   },
@@ -143,7 +143,7 @@ export default function Fdnys60LandingPage() {
         <div className="absolute inset-0 bg-gradient-to-b from-brand-light to-white dark:to-transparent pointer-events-none" />
         <div className="relative max-w-4xl mx-auto px-6 pt-16 pb-20 md:pt-24 md:pb-28 text-center">
           <h1 className="text-4xl md:text-5xl lg:text-6xl font-bold text-gray-900 dark:text-gray-50 mb-6 tracking-tight">
-            Free FDNY S-60 Practice Test 2026
+            Free FDNY S-60 Practice Test 2027
           </h1>
           <ExamLandingHero
             dashboardHref="/fdny-s60/dashboard"

@@ -14,7 +14,7 @@ import { examLandingAlternates, examOffers } from "@/lib/examSeo";
 
 const siteUrl = SITE_URL;
 
-const title = "Free CDL Endorsement Practice Tests 2026 - HazMat, Tanker & More";
+const title = "Free CDL Endorsement Practice Tests 2027 - HazMat, Tanker & More";
 const metaDescription =
   "Free CDL endorsement practice tests from the FMCSA manual: 200 questions on HazMat, air brakes, combination, tanker and passenger, with a set per endorsement.";
 const description =
@@ -120,7 +120,7 @@ export default function CDLEndorsementsLandingPage() {
         <div className="absolute inset-0 bg-gradient-to-b from-brand-light to-white dark:to-transparent pointer-events-none" />
         <div className="relative max-w-4xl mx-auto px-6 pt-16 pb-20 md:pt-24 md:pb-28 text-center">
           <h1 className="text-4xl md:text-5xl lg:text-6xl font-bold text-gray-900 dark:text-gray-50 mb-6 tracking-tight">
-            Free CDL Endorsement Practice Tests 2026
+            Free CDL Endorsement Practice Tests 2027
           </h1>
           <ExamLandingHero
             dashboardHref="/cdl-endorsements/dashboard"

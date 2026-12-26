@@ -16,7 +16,7 @@ import { examOffers } from "@/lib/examSeo";
 const siteUrl = SITE_URL;
 const path = "/issa-cpt-practice-test";
 
-const title = "Free ISSA CPT Practice Test 2026 - ISSA Personal Trainer Exam Prep";
+const title = "Free ISSA CPT Practice Test 2027 - ISSA Personal Trainer Exam Prep";
 const metaDescription =
   "ISSA Certified Personal Trainer practice: 200 original questions on anatomy, assessments, program design, special populations, nutrition and scope of practice. Start free.";
 const description =
@@ -26,7 +26,7 @@ export const metadata: Metadata = {
   title,
   description: metaDescription,
   keywords:
-    "ISSA CPT practice test, ISSA personal trainer exam questions, ISSA final exam practice, ISSA certified personal trainer study guide, ISSA CPT 2026, personal trainer anatomy and program design questions",
+    "ISSA CPT practice test, ISSA personal trainer exam questions, ISSA final exam practice, ISSA certified personal trainer study guide, ISSA CPT 2027, personal trainer anatomy and program design questions",
   alternates: {
     canonical: `${siteUrl}${path}`,
   },
@@ -145,7 +145,7 @@ export default function IssacptLandingPage() {
         <div className="absolute inset-0 bg-gradient-to-b from-brand-light to-white dark:to-transparent pointer-events-none" />
         <div className="relative max-w-4xl mx-auto px-6 pt-16 pb-20 md:pt-24 md:pb-28 text-center">
           <h1 className="text-4xl md:text-5xl lg:text-6xl font-bold text-gray-900 dark:text-gray-50 mb-6 tracking-tight">
-            Free ISSA CPT Practice Test 2026
+            Free ISSA CPT Practice Test 2027
           </h1>
           <ExamLandingHero
             dashboardHref="/issa-cpt/dashboard"

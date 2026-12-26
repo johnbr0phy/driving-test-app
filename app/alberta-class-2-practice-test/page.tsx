@@ -16,7 +16,7 @@ import { examOffers } from "@/lib/examSeo";
 const siteUrl = SITE_URL;
 const path = "/alberta-class-2-practice-test";
 
-const title = "Free Alberta Class 2 Bus Practice Test 2026 - 30 Questions";
+const title = "Free Alberta Class 2 Bus Practice Test 2027 - 30 Questions";
 const metaDescription =
   "Practise for Alberta's Class 2 bus knowledge test with 120 original questions on passenger safety, bus checks, handling and road signs. Pass with 25 of 30.";
 const description =
@@ -143,7 +143,7 @@ export default function Caab2LandingPage() {
         <div className="absolute inset-0 bg-gradient-to-b from-brand-light to-white dark:to-transparent pointer-events-none" />
         <div className="relative max-w-4xl mx-auto px-6 pt-16 pb-20 md:pt-24 md:pb-28 text-center">
           <h1 className="text-4xl md:text-5xl lg:text-6xl font-bold text-gray-900 dark:text-gray-50 mb-6 tracking-tight">
-            Free Alberta Class 2 Bus Practice Test 2026
+            Free Alberta Class 2 Bus Practice Test 2027
           </h1>
           <ExamLandingHero
             dashboardHref="/alberta-class-2/dashboard"

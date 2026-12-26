@@ -13,7 +13,7 @@ import { examOffers } from "@/lib/examSeo";
 
 const siteUrl = SITE_URL;
 
-const title = "UK Motorcycle Theory Test Practice 2026 - Free";
+const title = "UK Motorcycle Theory Test Practice 2027 - Free";
 const metaDescription =
   "Free UK motorcycle theory test practice: 200 original questions on riding, hazards, the Highway Code and signs, every answer explained. Four mock tests.";
 const description =
@@ -23,7 +23,7 @@ export const metadata: Metadata = {
   title,
   description: metaDescription,
   keywords:
-    "motorcycle theory test, UK motorcycle theory test practice, DVSA motorcycle theory test, motorbike theory test 2026, moped theory test, free motorcycle theory test questions, CBT theory, Highway Code motorcycle",
+    "motorcycle theory test, UK motorcycle theory test practice, DVSA motorcycle theory test, motorbike theory test 2027, moped theory test, free motorcycle theory test questions, CBT theory, Highway Code motorcycle",
   alternates: {
     canonical: `${siteUrl}/uk-motorcycle-theory-test`,
   },
@@ -134,7 +134,7 @@ export default function UkMotoLandingPage() {
         <div className="absolute inset-0 bg-gradient-to-b from-brand-light to-white dark:to-transparent pointer-events-none" />
         <div className="relative max-w-4xl mx-auto px-6 pt-16 pb-20 md:pt-24 md:pb-28 text-center">
           <h1 className="text-4xl md:text-5xl lg:text-6xl font-bold text-gray-900 dark:text-gray-50 mb-6 tracking-tight">
-            Free UK Motorcycle Theory Test 2026
+            Free UK Motorcycle Theory Test 2027
           </h1>
           <ExamLandingHero
             dashboardHref="/uk-motorcycle-theory/dashboard"

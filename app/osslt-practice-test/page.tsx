@@ -15,7 +15,7 @@ import { examOffers } from "@/lib/examSeo";
 
 const siteUrl = SITE_URL;
 
-const title = "Free OSSLT Practice Test 2026 - Ontario Literacy Test";
+const title = "Free OSSLT Practice Test 2027 - Ontario Literacy Test";
 const metaDescription =
   "Free OSSLT practice for Grade 10: two practice tests with the four reading forms (information paragraph, news report, dialogue, real-life narrative) and the writing questions, plus drills that teach the basics first.";
 const description =
@@ -81,7 +81,7 @@ const jsonLd = {
   "@graph": [
     {
       "@type": "WebApplication",
-      name: "Tigertest - Free OSSLT Practice Test",
+      name: "Tigertest - Free OSSLT Practice Test 2027",
       description,
       url: `${siteUrl}/osslt-practice-test`,
       applicationCategory: "EducationalApplication",

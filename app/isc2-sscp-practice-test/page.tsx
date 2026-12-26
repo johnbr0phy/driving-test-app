@@ -16,7 +16,7 @@ import { examOffers } from "@/lib/examSeo";
 
 const siteUrl = SITE_URL;
 
-const title = "Free ISC2 SSCP Practice Test";
+const title = "Free ISC2 SSCP Practice Test 2027";
 const metaDescription =
   "260 original ISC2 SSCP multiple-choice questions. Seven domain drills and two fixed 100-question tests. Free to start; CAT and advanced formats are not simulated.";
 const description =
@@ -113,7 +113,7 @@ export default function SSCPLandingPage() {
         <LandingLanguageLink examId="sscp" lang="en" />
         <div className="relative max-w-4xl mx-auto px-6 pt-16 pb-20 md:pt-24 md:pb-28 text-center">
           <h1 className="text-4xl md:text-5xl lg:text-6xl font-bold text-gray-900 dark:text-gray-50 mb-6 tracking-tight">
-            Free ISC2 SSCP Practice Test
+            Free ISC2 SSCP Practice Test 2027
           </h1>
           <ExamLandingHero
             lang="en"

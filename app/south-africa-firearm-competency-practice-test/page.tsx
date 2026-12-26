@@ -15,7 +15,7 @@ import { examOffers } from "@/lib/examSeo";
 const siteUrl = SITE_URL;
 const path = "/south-africa-firearm-competency-practice-test";
 
-const title = "Free South Africa Firearm Competency Practice Test 2026";
+const title = "Free South Africa Firearm Competency Practice Test 2027";
 const metaDescription =
   "200 original South Africa Firearms Control Act knowledge questions on licensing, safe custody and legal duties. Unit Standard 117705 study. Free to start.";
 const description =
@@ -58,7 +58,7 @@ const jsonLd = {
   "@graph": [
     {
       "@type": "WebApplication",
-      name: "Tigertest - Free South Africa Firearm Competency Practice Test",
+      name: "Tigertest - Free South Africa Firearm Competency Practice Test 2027",
       description,
       url: `${siteUrl}${path}`,
       applicationCategory: "EducationalApplication",
@@ -107,7 +107,7 @@ export default function ZaFirearmLandingPage() {
         <div className="absolute inset-0 bg-gradient-to-b from-brand-light to-white dark:to-transparent pointer-events-none" />
         <div className="relative max-w-4xl mx-auto px-6 pt-16 pb-20 md:pt-24 md:pb-28 text-center">
           <h1 className="text-4xl md:text-5xl lg:text-6xl font-bold text-gray-900 dark:text-gray-50 mb-6 tracking-tight">
-            Free South Africa Firearm Competency Practice Test 2026
+            Free South Africa Firearm Competency Practice Test 2027
           </h1>
           <ExamLandingHero
             dashboardHref="/zafirearm/dashboard"

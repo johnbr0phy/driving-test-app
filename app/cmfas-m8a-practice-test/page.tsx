@@ -16,7 +16,7 @@ import { examOffers } from "@/lib/examSeo";
 const siteUrl = SITE_URL;
 const path = "/cmfas-m8a-practice-test";
 
-const title = "Free CMFAS M8A Practice Test 2026 - Collective Investment Schemes II";
+const title = "Free CMFAS M8A Practice Test 2027 - Collective Investment Schemes II";
 const metaDescription =
   "Practise Singapore CMFAS M8A with 200 questions on structured funds, derivatives and client cases. Take four 50-question tests with explanations. Start free.";
 const description =
@@ -145,7 +145,7 @@ export default function Sgm8aLandingPage() {
         <div className="absolute inset-0 bg-gradient-to-b from-brand-light to-white dark:to-transparent pointer-events-none" />
         <div className="relative max-w-4xl mx-auto px-6 pt-16 pb-20 md:pt-24 md:pb-28 text-center">
           <h1 className="text-4xl md:text-5xl lg:text-6xl font-bold text-gray-900 dark:text-gray-50 mb-6 tracking-tight">
-            Free CMFAS M8A Practice Test 2026
+            Free CMFAS M8A Practice Test 2027
           </h1>
           <ExamLandingHero
             dashboardHref="/cmfas-m8a/dashboard"

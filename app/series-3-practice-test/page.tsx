@@ -16,7 +16,7 @@ import { examOffers } from "@/lib/examSeo";
 const siteUrl = SITE_URL;
 const path = "/series-3-practice-test";
 
-const title = "Free Series 3 National Commodity Futures Practice Test 2026 - NFA Prep";
+const title = "Free Series 3 National Commodity Futures Practice Test 2027 - NFA Prep";
 const metaDescription =
   "Series 3 practice: 200 original questions on futures markets, margin, hedging, options, NFA rules, CPO and CTA disclosure and promotional material. Start free.";
 const description =
@@ -26,7 +26,7 @@ export const metadata: Metadata = {
   title,
   description: metaDescription,
   keywords:
-    "Series 3 practice test, Series 3 exam questions, National Commodity Futures Examination, NFA Series 3 study guide, futures license exam, commodity futures practice exam 2026, NCFE practice test",
+    "Series 3 practice test, Series 3 exam questions, National Commodity Futures Examination, NFA Series 3 study guide, futures license exam, commodity futures practice exam 2027, NCFE practice test",
   alternates: {
     canonical: `${siteUrl}${path}`,
   },
@@ -138,7 +138,7 @@ export default function Series3LandingPage() {
         <div className="absolute inset-0 bg-gradient-to-b from-brand-light to-white dark:to-transparent pointer-events-none" />
         <div className="relative max-w-4xl mx-auto px-6 pt-16 pb-20 md:pt-24 md:pb-28 text-center">
           <h1 className="text-4xl md:text-5xl lg:text-6xl font-bold text-gray-900 dark:text-gray-50 mb-6 tracking-tight">
-            Free Series 3 National Commodity Futures Practice Test 2026
+            Free Series 3 National Commodity Futures Practice Test 2027
           </h1>
           <ExamLandingHero
             dashboardHref="/series-3/dashboard"

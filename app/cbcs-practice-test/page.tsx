@@ -15,7 +15,7 @@ import { examOffers } from "@/lib/examSeo";
 
 const siteUrl = SITE_URL;
 
-const title = "CBCS Practice Test 2026 - Free NHA Billing and Coding Exam Prep";
+const title = "CBCS Practice Test 2027 - Free NHA Billing and Coding Exam Prep";
 const metaDescription =
   "Free CBCS practice test: 200 original billing and coding questions on the four domains of the NHA CBCS test plan, from HIPAA and eligibility to ICD-10-CM, CPT, claims, denials and collections.";
 const description =
@@ -25,7 +25,7 @@ export const metadata: Metadata = {
   title,
   description: metaDescription,
   keywords:
-    "cbcs practice test, cbcs exam practice, nha cbcs practice test, certified billing and coding specialist exam, billing and coding practice test, cbcs exam questions, medical billing and coding certification practice, nha billing and coding exam, cbcs practice test 2026",
+    "cbcs practice test, cbcs exam practice, nha cbcs practice test, certified billing and coding specialist exam, billing and coding practice test, cbcs exam questions, medical billing and coding certification practice, nha billing and coding exam, cbcs practice test 2027",
   alternates: {
     canonical: `${siteUrl}/cbcs-practice-test`,
   },
@@ -73,7 +73,7 @@ const jsonLd = {
   "@graph": [
     {
       "@type": "WebApplication",
-      name: "Tigertest - Free CBCS Practice Test",
+      name: "Tigertest - Free CBCS Practice Test 2027",
       description,
       url: `${siteUrl}/cbcs-practice-test`,
       applicationCategory: "EducationalApplication",
@@ -122,7 +122,7 @@ export default function CbcsLandingPage() {
         <div className="absolute inset-0 bg-gradient-to-b from-brand-light to-white dark:to-transparent pointer-events-none" />
         <div className="relative max-w-4xl mx-auto px-6 pt-16 pb-20 md:pt-24 md:pb-28 text-center">
           <h1 className="text-4xl md:text-5xl lg:text-6xl font-bold text-gray-900 dark:text-gray-50 mb-6 tracking-tight">
-            Free CBCS Practice Test 2026
+            Free CBCS Practice Test 2027
           </h1>
           <ExamLandingHero
             dashboardHref="/cbcs/dashboard"

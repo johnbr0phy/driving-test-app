@@ -12,7 +12,7 @@ import { shareImageUrl } from "@/lib/shareImageUrl";
 import { examOffers } from "@/lib/examSeo";
 import { SITE_URL } from "@/lib/siteUrl";
 
-const title = "Free CompTIA SecurityX Practice Test";
+const title = "Free CompTIA SecurityX Practice Test 2027";
 const metaDescription = "240 original SecurityX CAS-005 multiple-choice questions. Six topic drills and two 90-question tests. Free to start; interactive performance tasks are not included.";
 const description = "Free to start CompTIA SecurityX (CAS-005, formerly CASP+) practice with 240 original multiple-choice questions weighted to the CAS-005 V5 objectives: Governance, Risk and Compliance, Security Architecture, Security Engineering and Security Operations. Six topic drills and two 90-question tests in 165 minutes. Interactive performance tasks are not included.";
 const url = `${SITE_URL}/comptia-securityx-practice-test`;
@@ -102,7 +102,7 @@ export default function SecurityXLandingPage() {
         <div className="absolute inset-0 bg-gradient-to-b from-brand-light to-white dark:to-transparent pointer-events-none" />
         <div className="relative max-w-4xl mx-auto px-6 pt-16 pb-20 md:pt-24 md:pb-28 text-center">
           <h1 className="text-4xl md:text-5xl lg:text-6xl font-bold text-gray-900 dark:text-gray-50 mb-6 tracking-tight">
-            Free CompTIA SecurityX Practice Test
+            Free CompTIA SecurityX Practice Test 2027
           </h1>
           <ExamLandingHero
             dashboardHref="/comptia-securityx/dashboard"

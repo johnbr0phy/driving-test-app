@@ -13,7 +13,7 @@ import { examOffers } from "@/lib/examSeo";
 
 const siteUrl = SITE_URL;
 
-const title = "Malaysia KPP01 Practice Test 2026 - Free JPJ Theory Test";
+const title = "Malaysia KPP01 Practice Test 2027 - Free JPJ Theory Test";
 const metaDescription =
   "Try four 50-question KPP01 car mock tests with explanations. Preparing for the 70-question KPP Gabungan? Practise shared road rules here.";
 const description =
@@ -23,7 +23,7 @@ export const metadata: Metadata = {
   title,
   description: metaDescription,
   keywords:
-    "kpp01 practice test, jpj theory test, ujian kpp01, kpp test malaysia, soalan kpp01, malaysia driving theory test, ujian undang-undang bahagian 1, ldl test malaysia, kpp gabungan, jpj computer test 2026",
+    "kpp01 practice test, jpj theory test, ujian kpp01, kpp test malaysia, soalan kpp01, malaysia driving theory test, ujian undang-undang bahagian 1, ldl test malaysia, kpp gabungan, jpj computer test 2027",
   alternates: {
     canonical: `${siteUrl}/malaysia-kpp01-practice-test`,
   },
@@ -75,7 +75,7 @@ const jsonLd = {
   "@graph": [
     {
       "@type": "WebApplication",
-      name: "Tigertest - Free Malaysia KPP01 Practice Test",
+      name: "Tigertest - Free Malaysia KPP01 Practice Test 2027",
       description,
       url: `${siteUrl}/malaysia-kpp01-practice-test`,
       applicationCategory: "EducationalApplication",
@@ -125,7 +125,7 @@ export default function MalaysiaKpp01LandingPage() {
         <div className="absolute inset-0 bg-gradient-to-b from-brand-light to-white dark:to-transparent pointer-events-none" />
         <div className="relative max-w-4xl mx-auto px-6 pt-16 pb-20 md:pt-24 md:pb-28 text-center">
           <h1 className="text-4xl md:text-5xl lg:text-6xl font-bold text-gray-900 dark:text-gray-50 mb-6 tracking-tight">
-            Free Malaysia KPP01 Practice Test 2026
+            Free Malaysia KPP01 Practice Test 2027
           </h1>
           <ExamLandingHero
             dashboardHref="/malaysia-kpp/dashboard"

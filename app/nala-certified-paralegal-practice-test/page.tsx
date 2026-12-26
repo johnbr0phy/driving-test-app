@@ -17,7 +17,7 @@ import { examOffers } from "@/lib/examSeo";
 const siteUrl = SITE_URL;
 const path = "/nala-certified-paralegal-practice-test";
 
-const title = "Free NALA Certified Paralegal Practice Test 2026 - CP Knowledge Exam Prep";
+const title = "Free NALA Certified Paralegal Practice Test 2027 - CP Knowledge Exam Prep";
 const metaDescription =
   "NALA Certified Paralegal practice: 200 original Knowledge Exam questions on civil litigation, contracts, torts, property, ethics and bankruptcy. Start free.";
 const description =
@@ -27,7 +27,7 @@ export const metadata: Metadata = {
   title,
   description: metaDescription,
   keywords:
-    "NALA certified paralegal practice test, CP exam practice questions, NALA knowledge exam, certified paralegal exam 2026, paralegal certification exam questions, NALA CP exam prep, paralegal practice test",
+    "NALA certified paralegal practice test, CP exam practice questions, NALA knowledge exam, certified paralegal exam 2027, paralegal certification exam questions, NALA CP exam prep, paralegal practice test",
   alternates: {
     canonical: `${siteUrl}${path}`,
   },
@@ -142,7 +142,7 @@ export default function NalacpLandingPage() {
         <div className="absolute inset-0 bg-gradient-to-b from-brand-light to-white dark:to-transparent pointer-events-none" />
         <div className="relative max-w-4xl mx-auto px-6 pt-16 pb-20 md:pt-24 md:pb-28 text-center">
           <h1 className="text-4xl md:text-5xl lg:text-6xl font-bold text-gray-900 dark:text-gray-50 mb-6 tracking-tight">
-            Free NALA Certified Paralegal Practice Test 2026
+            Free NALA Certified Paralegal Practice Test 2027
           </h1>
           <ExamLandingHero
             dashboardHref="/nala-certified-paralegal/dashboard"

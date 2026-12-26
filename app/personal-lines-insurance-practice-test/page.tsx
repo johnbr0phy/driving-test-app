@@ -17,7 +17,7 @@ import { examOffers } from "@/lib/examSeo";
 const siteUrl = SITE_URL;
 const path = "/personal-lines-insurance-practice-test";
 
-const title = "Free Personal Lines Insurance Practice Test 2026 - Producer Exam Prep";
+const title = "Free Personal Lines Insurance Practice Test 2027 - Producer Exam Prep";
 const metaDescription =
   "Personal lines insurance practice: 200 original questions on homeowners, personal auto, dwelling, flood and umbrella policies and provisions. Start free.";
 const description =
@@ -27,7 +27,7 @@ export const metadata: Metadata = {
   title,
   description: metaDescription,
   keywords:
-    "personal lines insurance practice test, personal lines producer exam, personal lines practice exam 2026, homeowners insurance exam questions, personal auto policy practice questions, HO-3 practice questions, dwelling policy exam questions",
+    "personal lines insurance practice test, personal lines producer exam, personal lines practice exam 2027, homeowners insurance exam questions, personal auto policy practice questions, HO-3 practice questions, dwelling policy exam questions",
   alternates: {
     canonical: `${siteUrl}${path}`,
   },
@@ -147,7 +147,7 @@ export default function PersonallinesLandingPage() {
         <div className="absolute inset-0 bg-gradient-to-b from-brand-light to-white dark:to-transparent pointer-events-none" />
         <div className="relative max-w-4xl mx-auto px-6 pt-16 pb-20 md:pt-24 md:pb-28 text-center">
           <h1 className="text-4xl md:text-5xl lg:text-6xl font-bold text-gray-900 dark:text-gray-50 mb-6 tracking-tight">
-            Free Personal Lines Insurance Practice Test 2026
+            Free Personal Lines Insurance Practice Test 2027
           </h1>
           <ExamLandingHero
             dashboardHref="/personal-lines-insurance/dashboard"

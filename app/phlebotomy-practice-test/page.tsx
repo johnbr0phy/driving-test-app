@@ -14,7 +14,7 @@ import { examOffers } from "@/lib/examSeo";
 
 const siteUrl = SITE_URL;
 
-const title = "Free Phlebotomy Practice Test 2026 - NHA CPT Exam";
+const title = "Free Phlebotomy Practice Test 2027 - NHA CPT Exam";
 const metaDescription =
   "Free phlebotomy practice tests: 200 questions on the NHA CPT test plan, from order of draw and routine collections to safety and processing. ASCP PBT too.";
 const description =
@@ -24,7 +24,7 @@ export const metadata: Metadata = {
   title,
   description: metaDescription,
   keywords:
-    "phlebotomy practice test, NHA CPT practice test, phlebotomy exam questions, order of draw quiz, certified phlebotomy technician exam prep, ASCP PBT practice test, phlebotomy test 2026, free phlebotomy practice questions",
+    "phlebotomy practice test, NHA CPT practice test, phlebotomy exam questions, order of draw quiz, certified phlebotomy technician exam prep, ASCP PBT practice test, phlebotomy test 2027, free phlebotomy practice questions",
   alternates: {
     canonical: `${siteUrl}/phlebotomy-practice-test`,
   },
@@ -126,7 +126,7 @@ export default function PhlebotomyLandingPage() {
         <div className="absolute inset-0 bg-gradient-to-b from-brand-light to-white dark:to-transparent pointer-events-none" />
         <div className="relative max-w-4xl mx-auto px-6 pt-16 pb-20 md:pt-24 md:pb-28 text-center">
           <h1 className="text-4xl md:text-5xl lg:text-6xl font-bold text-gray-900 dark:text-gray-50 mb-6 tracking-tight">
-            Free Phlebotomy Practice Test 2026
+            Free Phlebotomy Practice Test 2027
           </h1>
           <ExamLandingHero
             dashboardHref="/phlebotomy/dashboard"

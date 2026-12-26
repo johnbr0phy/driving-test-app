@@ -13,7 +13,7 @@ import { examOffers } from "@/lib/examSeo";
 
 const siteUrl = SITE_URL;
 
-const title = "Nigerian Army Recruitment Practice Test 2026 - Free Aptitude Questions";
+const title = "Nigerian Army Recruitment Practice Test 2027 - Free Aptitude Questions";
 const metaDescription =
   "Free Nigerian Army recruitment aptitude test practice: 200 original questions in English, maths, reasoning and general knowledge, four 50-question mock tests, every answer explained.";
 const description =
@@ -23,7 +23,7 @@ export const metadata: Metadata = {
   title,
   description: metaDescription,
   keywords:
-    "nigerian army recruitment test, nigerian army aptitude test, army recruitment past questions, nigerian army rri exam, 91rri screening, ssc army exam, dssc army exam, nigerian army general knowledge questions, army recruitment cbt nigeria, nigerian army exam 2026",
+    "nigerian army recruitment test, nigerian army aptitude test, army recruitment past questions, nigerian army rri exam, 91rri screening, ssc army exam, dssc army exam, nigerian army general knowledge questions, army recruitment cbt nigeria, nigerian army exam 2027",
   alternates: {
     canonical: `${siteUrl}/nigerian-army-recruitment-practice-test`,
   },
@@ -71,7 +71,7 @@ const jsonLd = {
   "@graph": [
     {
       "@type": "WebApplication",
-      name: "Tigertest - Free Nigerian Army Recruitment Practice Test",
+      name: "Tigertest - Free Nigerian Army Recruitment Practice Test 2027",
       description,
       url: `${siteUrl}/nigerian-army-recruitment-practice-test`,
       applicationCategory: "EducationalApplication",
@@ -121,7 +121,7 @@ export default function NigerianArmyRecruitmentLandingPage() {
         <div className="absolute inset-0 bg-gradient-to-b from-brand-light to-white dark:to-transparent pointer-events-none" />
         <div className="relative max-w-4xl mx-auto px-6 pt-16 pb-20 md:pt-24 md:pb-28 text-center">
           <h1 className="text-4xl md:text-5xl lg:text-6xl font-bold text-gray-900 dark:text-gray-50 mb-6 tracking-tight">
-            Free Nigerian Army Recruitment Practice Test 2026
+            Free Nigerian Army Recruitment Practice Test 2027
           </h1>
           <ExamLandingHero
             dashboardHref="/nigerian-army-recruitment/dashboard"

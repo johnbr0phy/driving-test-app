@@ -15,7 +15,7 @@ import { examOffers } from "@/lib/examSeo";
 
 const siteUrl = SITE_URL;
 
-const title = "Free CCT Practice Test 2026 - CCI Cardiographic Technician Questions";
+const title = "Free CCT Practice Test 2027 - CCI Cardiographic Technician Questions";
 const metaDescription =
   "Free-to-start CCT practice test: 200 original questions on the CCI Certified Cardiographic Technician outline, four 50-question practice tests and five training sets, every answer explained.";
 const description =
@@ -52,7 +52,7 @@ export const metadata: Metadata = {
   title,
   description: metaDescription,
   keywords:
-    "cct practice test, cci cct practice test, cct exam questions, certified cardiographic technician practice test, cardiographic technician exam, cci ekg practice test, cct 2026",
+    "cct practice test, cci cct practice test, cct exam questions, certified cardiographic technician practice test, cardiographic technician exam, cci ekg practice test, cct 2027",
   alternates: {
     canonical: `${siteUrl}/cct-practice-test`,
   },
@@ -77,7 +77,7 @@ const jsonLd = {
   "@graph": [
     {
       "@type": "WebApplication",
-      name: "Tigertest - Free CCT (CCI) Practice Test",
+      name: "Tigertest - Free CCT (CCI) Practice Test 2027",
       description,
       url: `${siteUrl}/cct-practice-test`,
       applicationCategory: "EducationalApplication",
@@ -128,7 +128,7 @@ export default function CctLandingPage() {
         <div className="absolute inset-0 bg-gradient-to-b from-brand-light to-white dark:to-transparent pointer-events-none" />
         <div className="relative max-w-4xl mx-auto px-6 pt-16 pb-20 md:pt-24 md:pb-28 text-center">
           <h1 className="text-4xl md:text-5xl lg:text-6xl font-bold text-gray-900 dark:text-gray-50 mb-6 tracking-tight">
-            Free CCT (CCI) Practice Test 2026
+            Free CCT (CCI) Practice Test 2027
           </h1>
           <ExamLandingHero
             dashboardHref="/cct/dashboard"

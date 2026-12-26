@@ -13,7 +13,7 @@ import { examOffers } from "@/lib/examSeo";
 
 const siteUrl = SITE_URL;
 
-const title = "CFP Exam Practice Test 2026 - Free CFP Certification Exam Questions";
+const title = "CFP Exam Practice Test 2027 - Free CFP Certification Exam Questions";
 const metaDescription =
   "CFP exam practice, free to start: 200 original questions on CFP Board's eight Principal Knowledge Domains, from ethics and the planning process to tax, retirement and estate planning, with every calculation explained.";
 const description =
@@ -23,7 +23,7 @@ export const metadata: Metadata = {
   title,
   description: metaDescription,
   keywords:
-    "cfp practice test, cfp exam practice questions, cfp certification exam, certified financial planner exam 2026, cfp board exam sample questions, cfp mock exam",
+    "cfp practice test, cfp exam practice questions, cfp certification exam, certified financial planner exam 2027, cfp board exam sample questions, cfp mock exam",
   alternates: {
     canonical: `${siteUrl}/cfp-practice-test`,
   },
@@ -71,7 +71,7 @@ const jsonLd = {
   "@graph": [
     {
       "@type": "WebApplication",
-      name: "Tigertest - Free CFP Exam Practice Test",
+      name: "Tigertest - Free CFP Exam Practice Test 2027",
       description,
       url: `${siteUrl}/cfp-practice-test`,
       applicationCategory: "EducationalApplication",
@@ -121,7 +121,7 @@ export default function CfpLandingPage() {
         <div className="absolute inset-0 bg-gradient-to-b from-brand-light to-white dark:to-transparent pointer-events-none" />
         <div className="relative max-w-4xl mx-auto px-6 pt-16 pb-20 md:pt-24 md:pb-28 text-center">
           <h1 className="text-4xl md:text-5xl lg:text-6xl font-bold text-gray-900 dark:text-gray-50 mb-6 tracking-tight">
-            Free CFP Exam Practice Test 2026
+            Free CFP Exam Practice Test 2027
           </h1>
           <ExamLandingHero
             dashboardHref="/cfp/dashboard"

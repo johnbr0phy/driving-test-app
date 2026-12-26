@@ -15,7 +15,7 @@ import { examOffers } from "@/lib/examSeo";
 
 const siteUrl = SITE_URL;
 
-const title = "First Aid at Work Practice Test 2026 - Free UK FAW Mock Tests";
+const title = "First Aid at Work Practice Test 2027 - Free UK FAW Mock Tests";
 const metaDescription =
   "Free First Aid at Work practice: 200 original questions on CPR and AEDs, bleeding, fractures, burns, choking and major illness, to the 2025 UK guidelines, every answer explained.";
 const description =
@@ -50,7 +50,7 @@ const jsonLd = {
   "@graph": [
     {
       "@type": "WebApplication",
-      name: "Tigertest - Free First Aid at Work Practice Test",
+      name: "Tigertest - Free First Aid at Work Practice Test 2027",
       description,
       url: `${siteUrl}/first-aid-at-work-practice-test`,
       applicationCategory: "EducationalApplication",
@@ -137,7 +137,7 @@ export default function FirstAidAtWorkLandingPage() {
         <div className="absolute inset-0 bg-gradient-to-b from-brand-light to-white dark:to-transparent pointer-events-none" />
         <div className="relative max-w-4xl mx-auto px-6 pt-16 pb-20 md:pt-24 md:pb-28 text-center">
           <h1 className="text-4xl md:text-5xl lg:text-6xl font-bold text-gray-900 dark:text-gray-50 mb-6 tracking-tight">
-            Free First Aid at Work Practice Test 2026
+            Free First Aid at Work Practice Test 2027
           </h1>
           <ExamLandingHero
             dashboardHref="/first-aid-at-work/dashboard"

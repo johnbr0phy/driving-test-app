@@ -17,7 +17,7 @@ import { examOffers } from "@/lib/examSeo";
 const siteUrl = SITE_URL;
 const path = "/california-ccw-practice-test";
 
-const title = "Free California CCW Practice Test 2026 - Concealed Carry Course Exam Prep";
+const title = "Free California CCW Practice Test 2027 - Concealed Carry Course Exam Prep";
 const metaDescription =
   "California CCW practice test: 200 original questions on firearm safety, storage, transport, where you may carry, lethal force and mental health. Start free.";
 const description =
@@ -27,7 +27,7 @@ export const metadata: Metadata = {
   title,
   description: metaDescription,
   keywords:
-    "California CCW practice test, California CCW test questions, CCW class written test California, California concealed carry exam, CCW permit test California 2026, CCW renewal class test, Penal Code 26165 course",
+    "California CCW practice test, California CCW test questions, CCW class written test California, California concealed carry exam, CCW permit test California 2027, CCW renewal class test, Penal Code 26165 course",
   alternates: {
     canonical: `${siteUrl}${path}`,
   },
@@ -146,7 +146,7 @@ export default function CaccwLandingPage() {
         <div className="absolute inset-0 bg-gradient-to-b from-brand-light to-white dark:to-transparent pointer-events-none" />
         <div className="relative max-w-4xl mx-auto px-6 pt-16 pb-20 md:pt-24 md:pb-28 text-center">
           <h1 className="text-4xl md:text-5xl lg:text-6xl font-bold text-gray-900 dark:text-gray-50 mb-6 tracking-tight">
-            Free California CCW Practice Test 2026
+            Free California CCW Practice Test 2027
           </h1>
           <ExamLandingHero
             dashboardHref="/california-ccw/dashboard"

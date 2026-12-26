@@ -14,7 +14,7 @@ import { examOffers } from "@/lib/examSeo";
 
 const siteUrl = SITE_URL;
 
-const title = "NZ Day Skipper Practice Test 2026 - Free Boating Rules Questions";
+const title = "NZ Day Skipper Practice Test 2027 - Free Boating Rules Questions";
 const metaDescription =
   "Free-to-start practice for the Coastguard Boating Education Day Skipper course assessment: 200 original questions on New Zealand's boating rules, give-way rules, lights, IALA A buoys, tides, weather and emergencies, in four 50-question tests.";
 const description =
@@ -24,7 +24,7 @@ export const metadata: Metadata = {
   title,
   description: metaDescription,
   keywords:
-    "day skipper practice test nz, day skipper nz, coastguard day skipper, day skipper course questions, nz boating rules test, boating test nz, skipper course nz, 5 knot rule nz, nz day skipper practice test 2026, boatmaster nz",
+    "day skipper practice test nz, day skipper nz, coastguard day skipper, day skipper course questions, nz boating rules test, boating test nz, skipper course nz, 5 knot rule nz, nz day skipper practice test 2027, boatmaster nz",
   alternates: {
     canonical: `${siteUrl}/nz-day-skipper-practice-test`,
   },
@@ -126,7 +126,7 @@ export default function NzBoatLandingPage() {
         <div className="absolute inset-0 bg-gradient-to-b from-brand-light to-white dark:to-transparent pointer-events-none" />
         <div className="relative max-w-4xl mx-auto px-6 pt-16 pb-20 md:pt-24 md:pb-28 text-center">
           <h1 className="text-4xl md:text-5xl lg:text-6xl font-bold text-gray-900 dark:text-gray-50 mb-6 tracking-tight">
-            Free NZ Day Skipper Practice Test 2026
+            Free NZ Day Skipper Practice Test 2027
           </h1>
           <ExamLandingHero
             dashboardHref="/nz-day-skipper/dashboard"

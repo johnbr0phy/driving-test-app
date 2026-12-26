@@ -13,7 +13,7 @@ import { examOffers } from "@/lib/examSeo";
 
 const siteUrl = SITE_URL;
 
-const title = "SA Learner's Theory Test Practice 2026 - Free";
+const title = "SA Learner's Theory Test Practice 2027 - Free";
 const metaDescription =
   "Free South Australia learner's theory test practice: 200 questions on giving way, P1 and P2 rules, speed limits and signs, every answer explained.";
 const description =
@@ -23,7 +23,7 @@ export const metadata: Metadata = {
   title,
   description: metaDescription,
   keywords:
-    "SA learners practice test, South Australia learner's theory test, SA learners permit test, SA road rules test 2026, Driver's Handbook SA test, myLs theory test practice, free SA learners test, Adelaide learner's permit",
+    "SA learners practice test, South Australia learner's theory test, SA learners permit test, SA road rules test 2027, Driver's Handbook SA test, myLs theory test practice, free SA learners test, Adelaide learner's permit",
   alternates: {
     canonical: `${siteUrl}/sa-learners-practice-test`,
   },
@@ -135,7 +135,7 @@ export default function SaLearnersLandingPage() {
         <div className="absolute inset-0 bg-gradient-to-b from-brand-light to-white dark:to-transparent pointer-events-none" />
         <div className="relative max-w-4xl mx-auto px-6 pt-16 pb-20 md:pt-24 md:pb-28 text-center">
           <h1 className="text-4xl md:text-5xl lg:text-6xl font-bold text-gray-900 dark:text-gray-50 mb-6 tracking-tight">
-            Free SA Learner&apos;s Practice Test 2026
+            Free SA Learner&apos;s Practice Test 2027
           </h1>
           <ExamLandingHero
             dashboardHref="/sa-learners/dashboard"

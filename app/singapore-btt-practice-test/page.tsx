@@ -13,7 +13,7 @@ import { examOffers } from "@/lib/examSeo";
 
 const siteUrl = SITE_URL;
 
-const title = "Singapore BTT Practice Test 2026 - Free Basic Theory Test Questions";
+const title = "Singapore BTT Practice Test 2027 - Free Basic Theory Test Questions";
 const metaDescription =
   "Free Singapore Basic Theory Test practice: 200 original questions from the 2026 Basic Theory of Driving handbook, four 50-question mock tests, every answer explained.";
 const description =
@@ -23,7 +23,7 @@ export const metadata: Metadata = {
   title,
   description: metaDescription,
   keywords:
-    "singapore btt practice test, basic theory test singapore, btt questions 2026, btt mock test, singapore driving theory test, basic theory of driving handbook, bbdc btt, ssdc btt, cdc btt, btt singapore free",
+    "singapore btt practice test, basic theory test singapore, btt questions 2027, btt mock test, singapore driving theory test, basic theory of driving handbook, bbdc btt, ssdc btt, cdc btt, btt singapore free",
   alternates: {
     canonical: `${siteUrl}/singapore-btt-practice-test`,
   },
@@ -71,7 +71,7 @@ const jsonLd = {
   "@graph": [
     {
       "@type": "WebApplication",
-      name: "Tigertest - Free Singapore BTT Practice Test",
+      name: "Tigertest - Free Singapore BTT Practice Test 2027",
       description,
       url: `${siteUrl}/singapore-btt-practice-test`,
       applicationCategory: "EducationalApplication",
@@ -120,7 +120,7 @@ export default function SingaporeBttLandingPage() {
         <div className="absolute inset-0 bg-gradient-to-b from-brand-light to-white dark:to-transparent pointer-events-none" />
         <div className="relative max-w-4xl mx-auto px-6 pt-16 pb-20 md:pt-24 md:pb-28 text-center">
           <h1 className="text-4xl md:text-5xl lg:text-6xl font-bold text-gray-900 dark:text-gray-50 mb-6 tracking-tight">
-            Free Singapore BTT Practice Test 2026
+            Free Singapore BTT Practice Test 2027
           </h1>
           <ExamLandingHero
             dashboardHref="/singapore-btt/dashboard"

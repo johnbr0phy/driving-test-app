@@ -17,7 +17,7 @@ import { examOffers } from "@/lib/examSeo";
 const siteUrl = SITE_URL;
 const path = "/red-seal-steamfitter-pipefitter-practice-test";
 
-const title = "Free Red Seal Steamfitter/Pipefitter Practice Test 2026 - 307A Prep";
+const title = "Free Red Seal Steamfitter/Pipefitter Practice Test 2027 - 307A Prep";
 const metaDescription =
   "Red Seal Steamfitter/Pipefitter practice: 200 original questions on fabrication, rigging, steam, hydronic and process piping, with explanations. Start free.";
 const description =
@@ -27,7 +27,7 @@ export const metadata: Metadata = {
   title,
   description: metaDescription,
   keywords:
-    "Red Seal steamfitter practice test, Red Seal pipefitter practice exam, 307A practice test, steamfitter pipefitter exam questions, steamfitter certificate of qualification, steamfitter IP exam 2026, pipefitter exam Canada",
+    "Red Seal steamfitter practice test, Red Seal pipefitter practice exam, 307A practice test, steamfitter pipefitter exam questions, steamfitter certificate of qualification, steamfitter IP exam 2027, pipefitter exam Canada",
   alternates: {
     canonical: `${siteUrl}${path}`,
   },
@@ -139,7 +139,7 @@ export default function CarssteamLandingPage() {
         <div className="absolute inset-0 bg-gradient-to-b from-brand-light to-white dark:to-transparent pointer-events-none" />
         <div className="relative max-w-4xl mx-auto px-6 pt-16 pb-20 md:pt-24 md:pb-28 text-center">
           <h1 className="text-4xl md:text-5xl lg:text-6xl font-bold text-gray-900 dark:text-gray-50 mb-6 tracking-tight">
-            Free Red Seal Steamfitter/Pipefitter Practice Test 2026
+            Free Red Seal Steamfitter/Pipefitter Practice Test 2027
           </h1>
           <ExamLandingHero
             dashboardHref="/red-seal-steamfitter/dashboard"

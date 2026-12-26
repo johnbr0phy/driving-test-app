@@ -16,7 +16,7 @@ import { examOffers } from "@/lib/examSeo";
 const siteUrl = SITE_URL;
 const path = "/pmdc-nle-practice-test";
 
-const title = "PMDC NRE (NLE) Practice Test 2026 - Free Step 1 MCQs";
+const title = "PMDC NRE (NLE) Practice Test 2027 - Free Step 1 MCQs";
 const metaDescription =
   "Free practice for the PMDC National Registration Examination (formerly NLE) Step 1 for foreign medical graduates: 200 original MCQs on basic and clinical sciences, every answer explained.";
 const description =
@@ -26,7 +26,7 @@ export const metadata: Metadata = {
   title,
   description: metaDescription,
   keywords:
-    "pmdc nre, pmdc nle, nre step 1, national registration examination pakistan, national licensing exam pakistan, nle step 1 mcqs, foreign medical graduates pakistan exam, pmdc exam for foreign graduates 2026, nums nre, nre mcqs practice",
+    "pmdc nre, pmdc nle, nre step 1, national registration examination pakistan, national licensing exam pakistan, nle step 1 mcqs, foreign medical graduates pakistan exam, pmdc exam for foreign graduates 2027, nums nre, nre mcqs practice",
   alternates: {
     canonical: `${siteUrl}${path}`,
   },
@@ -74,7 +74,7 @@ const jsonLd = {
   "@graph": [
     {
       "@type": "WebApplication",
-      name: "Tigertest - Free PMDC NRE Step 1 Practice Test",
+      name: "Tigertest - Free PMDC NRE Step 1 Practice Test 2027",
       description,
       url: `${siteUrl}${path}`,
       applicationCategory: "EducationalApplication",
@@ -141,7 +141,7 @@ export default function PknleLandingPage() {
         <div className="absolute inset-0 bg-gradient-to-b from-brand-light to-white dark:to-transparent pointer-events-none" />
         <div className="relative max-w-4xl mx-auto px-6 pt-16 pb-20 md:pt-24 md:pb-28 text-center">
           <h1 className="text-4xl md:text-5xl lg:text-6xl font-bold text-gray-900 dark:text-gray-50 mb-6 tracking-tight">
-            Free PMDC NRE (NLE) Step 1 Practice Test 2026
+            Free PMDC NRE (NLE) Step 1 Practice Test 2027
           </h1>
           <ExamLandingHero
             dashboardHref="/pmdc-nle/dashboard"

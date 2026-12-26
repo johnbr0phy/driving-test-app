@@ -13,7 +13,7 @@ import { examOffers } from "@/lib/examSeo";
 
 const siteUrl = SITE_URL;
 
-const title = "ADI Part 1 Practice Test 2026 - Free Mock Tests";
+const title = "ADI Part 1 Practice Test 2027 - Free Mock Tests";
 const metaDescription =
   "Free ADI part 1 practice: 200 questions across the four bands, from road procedure to instructional techniques, every answer explained. Four mock tests.";
 const description =
@@ -23,7 +23,7 @@ export const metadata: Metadata = {
   title,
   description: metaDescription,
   keywords:
-    "ADI part 1 practice test, ADI theory test, driving instructor theory test, ADI part 1 questions, DVSA ADI part 1 2026, free ADI theory test practice, approved driving instructor test",
+    "ADI part 1 practice test, ADI theory test, driving instructor theory test, ADI part 1 questions, DVSA ADI part 1 2027, free ADI theory test practice, approved driving instructor test",
   alternates: {
     canonical: `${siteUrl}/adi-part-1-practice-test`,
   },
@@ -135,7 +135,7 @@ export default function AdiPart1LandingPage() {
         <div className="absolute inset-0 bg-gradient-to-b from-brand-light to-white dark:to-transparent pointer-events-none" />
         <div className="relative max-w-4xl mx-auto px-6 pt-16 pb-20 md:pt-24 md:pb-28 text-center">
           <h1 className="text-4xl md:text-5xl lg:text-6xl font-bold text-gray-900 dark:text-gray-50 mb-6 tracking-tight">
-            Free ADI Part 1 Practice Test 2026
+            Free ADI Part 1 Practice Test 2027
           </h1>
           <ExamLandingHero
             dashboardHref="/adi-part-1/dashboard"

@@ -17,7 +17,7 @@ import { examOffers } from "@/lib/examSeo";
 const siteUrl = SITE_URL;
 const path = "/nccco-rigger-signalperson-practice-test";
 
-const title = "Free NCCCO Rigger Level I and Signalperson Practice Test 2026 - CCO Written Exam Prep";
+const title = "Free NCCCO Rigger Level I and Signalperson Practice Test 2027 - CCO Written Exam Prep";
 const metaDescription =
   "NCCCO Rigger Level I and Signalperson practice: 200 original questions on sling inspection, hitches, hand signals, voice signals and OSHA crane rules. Start free.";
 const description =
@@ -27,7 +27,7 @@ export const metadata: Metadata = {
   title,
   description: metaDescription,
   keywords:
-    "NCCCO rigger practice test, rigger level 1 practice test, CCO rigger level I exam questions, NCCCO signalperson practice test, signal person test questions, crane hand signals practice test, rigging certification practice, qualified rigger test 2026",
+    "NCCCO rigger practice test, rigger level 1 practice test, CCO rigger level I exam questions, NCCCO signalperson practice test, signal person test questions, crane hand signals practice test, rigging certification practice, qualified rigger test 2027",
   alternates: {
     canonical: `${siteUrl}${path}`,
   },
@@ -149,7 +149,7 @@ export default function NcccoriggerLandingPage() {
         <div className="absolute inset-0 bg-gradient-to-b from-brand-light to-white dark:to-transparent pointer-events-none" />
         <div className="relative max-w-4xl mx-auto px-6 pt-16 pb-20 md:pt-24 md:pb-28 text-center">
           <h1 className="text-4xl md:text-5xl lg:text-6xl font-bold text-gray-900 dark:text-gray-50 mb-6 tracking-tight">
-            Free NCCCO Rigger Level I and Signalperson Practice Test 2026
+            Free NCCCO Rigger Level I and Signalperson Practice Test 2027
           </h1>
           <ExamLandingHero
             dashboardHref="/nccco-rigger/dashboard"

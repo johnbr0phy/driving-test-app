@@ -13,7 +13,7 @@ import { examOffers } from "@/lib/examSeo";
 
 const siteUrl = SITE_URL;
 
-const title = "PPSC Test 2026 - Free General Ability MCQ Practice";
+const title = "PPSC Test 2027 - Free General Ability MCQ Practice";
 const metaDescription =
   "Free PPSC general ability practice: 200 original MCQs on English, basic mathematics, reasoning, Pakistan Studies, the 1973 Constitution, geography, Islamiat and computers, four 50-question mock tests and every answer explained.";
 const description =
@@ -23,7 +23,7 @@ export const metadata: Metadata = {
   title,
   description: metaDescription,
   keywords:
-    "ppsc test preparation, ppsc mcqs, ppsc general ability test, ppsc one paper mcq, ppsc past papers style practice, punjab public service commission test, ppsc pakistan studies mcqs, ppsc english mcqs, ppsc screening test, ppsc 2026",
+    "ppsc test preparation, ppsc mcqs, ppsc general ability test, ppsc one paper mcq, ppsc past papers style practice, punjab public service commission test, ppsc pakistan studies mcqs, ppsc english mcqs, ppsc screening test, ppsc 2027",
   alternates: {
     canonical: `${siteUrl}/ppsc-practice-test`,
   },
@@ -71,7 +71,7 @@ const jsonLd = {
   "@graph": [
     {
       "@type": "WebApplication",
-      name: "Tigertest - Free PPSC Practice Test",
+      name: "Tigertest - Free PPSC Practice Test 2027",
       description,
       url: `${siteUrl}/ppsc-practice-test`,
       applicationCategory: "EducationalApplication",
@@ -122,7 +122,7 @@ export default function PpscLandingPage() {
         <div className="absolute inset-0 bg-gradient-to-b from-brand-light to-white dark:to-transparent pointer-events-none" />
         <div className="relative max-w-4xl mx-auto px-6 pt-16 pb-20 md:pt-24 md:pb-28 text-center">
           <h1 className="text-4xl md:text-5xl lg:text-6xl font-bold text-gray-900 dark:text-gray-50 mb-6 tracking-tight">
-            Free PPSC Test Practice 2026
+            Free PPSC Test Practice 2027
           </h1>
           <ExamLandingHero
             dashboardHref="/ppsc/dashboard"

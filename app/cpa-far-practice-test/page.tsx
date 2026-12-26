@@ -13,7 +13,7 @@ import { examOffers } from "@/lib/examSeo";
 
 const siteUrl = SITE_URL;
 
-const title = "CPA FAR Practice Test 2026 - Free Questions with Explanations";
+const title = "CPA FAR Practice Test 2027 - Free Questions with Explanations";
 const metaDescription =
   "Free CPA Exam FAR practice: 200 original multiple-choice questions on the AICPA 2026 blueprint, four 50-question tests weighted by content area, every answer and calculation explained.";
 const description =
@@ -23,7 +23,7 @@ export const metadata: Metadata = {
   title,
   description: metaDescription,
   keywords:
-    "cpa far practice test, far practice questions, cpa exam far, financial accounting and reporting practice test, cpa far mcq, cpa far 2026, free cpa practice questions, far section cpa exam",
+    "cpa far practice test, far practice questions, cpa exam far, financial accounting and reporting practice test, cpa far mcq, cpa far 2027, free cpa practice questions, far section cpa exam",
   alternates: {
     canonical: `${siteUrl}/cpa-far-practice-test`,
   },
@@ -71,7 +71,7 @@ const jsonLd = {
   "@graph": [
     {
       "@type": "WebApplication",
-      name: "Tigertest - Free CPA FAR Practice Test",
+      name: "Tigertest - Free CPA FAR Practice Test 2027",
       description,
       url: `${siteUrl}/cpa-far-practice-test`,
       applicationCategory: "EducationalApplication",
@@ -116,7 +116,7 @@ export default function CpaFarLandingPage() {
         <div className="absolute inset-0 bg-gradient-to-b from-brand-light to-white dark:to-transparent pointer-events-none" />
         <div className="relative max-w-4xl mx-auto px-6 pt-16 pb-20 md:pt-24 md:pb-28 text-center">
           <h1 className="text-4xl md:text-5xl lg:text-6xl font-bold text-gray-900 dark:text-gray-50 mb-6 tracking-tight">
-            Free CPA FAR Practice Test 2026
+            Free CPA FAR Practice Test 2027
           </h1>
           <ExamLandingHero
             dashboardHref="/cpa-far/dashboard"

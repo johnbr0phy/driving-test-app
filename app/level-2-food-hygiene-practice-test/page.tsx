@@ -15,7 +15,7 @@ import { examOffers } from "@/lib/examSeo";
 
 const siteUrl = SITE_URL;
 
-const title = "Food Hygiene Level 2 Quiz 2026 - Free UK Practice Test with Answers";
+const title = "Food Hygiene Level 2 Quiz 2027 - Free UK Practice Test with Answers";
 const metaDescription =
   "Free Level 2 Food Safety and Hygiene for Catering practice: 200 original questions on temperatures, the 14 allergens, HACCP, cleaning and personal hygiene, every answer explained.";
 const description =
@@ -50,7 +50,7 @@ const jsonLd = {
   "@graph": [
     {
       "@type": "WebApplication",
-      name: "Tigertest - Free Level 2 Food Hygiene Practice Test",
+      name: "Tigertest - Free Level 2 Food Hygiene Practice Test 2027",
       description,
       url: `${siteUrl}/level-2-food-hygiene-practice-test`,
       applicationCategory: "EducationalApplication",
@@ -137,7 +137,7 @@ export default function Level2FoodHygieneLandingPage() {
         <div className="absolute inset-0 bg-gradient-to-b from-brand-light to-white dark:to-transparent pointer-events-none" />
         <div className="relative max-w-4xl mx-auto px-6 pt-16 pb-20 md:pt-24 md:pb-28 text-center">
           <h1 className="text-4xl md:text-5xl lg:text-6xl font-bold text-gray-900 dark:text-gray-50 mb-6 tracking-tight">
-            Free Level 2 Food Hygiene Practice Test 2026
+            Free Level 2 Food Hygiene Practice Test 2027
           </h1>
           <ExamLandingHero
             dashboardHref="/uk-food-hygiene/dashboard"

@@ -15,7 +15,7 @@ import { examOffers } from "@/lib/examSeo";
 
 const siteUrl = SITE_URL;
 
-const title = "Free PSW Practice Test 2026 - Ontario PSW Exam Prep";
+const title = "Free PSW Practice Test 2027 - Ontario PSW Exam Prep";
 const metaDescription =
   "Free Ontario PSW practice tests: 200 original questions on the PSW role, consent, abuse reporting, infection control, daily living, medication, palliative care and dementia. All explained.";
 const description =
@@ -25,7 +25,7 @@ export const metadata: Metadata = {
   title,
   description: metaDescription,
   keywords:
-    "PSW practice test, PSW exam Ontario, personal support worker practice test, NACC PSW exam practice, PSW final exam questions, PSW test 2026, free PSW practice questions, Ontario PSW certificate",
+    "PSW practice test, PSW exam Ontario, personal support worker practice test, NACC PSW exam practice, PSW final exam questions, PSW test 2027, free PSW practice questions, Ontario PSW certificate",
   alternates: {
     canonical: `${siteUrl}/psw-practice-test`,
   },
@@ -138,7 +138,7 @@ export default function CapswLandingPage() {
         <div className="absolute inset-0 bg-gradient-to-b from-brand-light to-white dark:to-transparent pointer-events-none" />
         <div className="relative max-w-4xl mx-auto px-6 pt-16 pb-20 md:pt-24 md:pb-28 text-center">
           <h1 className="text-4xl md:text-5xl lg:text-6xl font-bold text-gray-900 dark:text-gray-50 mb-6 tracking-tight">
-            Free PSW Practice Test 2026
+            Free PSW Practice Test 2027
           </h1>
           <ExamLandingHero
             dashboardHref="/psw/dashboard"

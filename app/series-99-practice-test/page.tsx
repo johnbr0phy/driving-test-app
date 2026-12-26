@@ -16,7 +16,7 @@ import { examOffers } from "@/lib/examSeo";
 const siteUrl = SITE_URL;
 const path = "/series-99-practice-test";
 
-const title = "Free Series 99 Practice Test 2026 - FINRA Operations Professional";
+const title = "Free Series 99 Practice Test 2027 - FINRA Operations Professional";
 const metaDescription =
   "Prepare for FINRA Series 99 with 200 original questions. Practice transfers, custody, margin, settlement, records and conduct in four 50-question tests.";
 const description =
@@ -26,7 +26,7 @@ export const metadata: Metadata = {
   title,
   description: metaDescription,
   keywords:
-    "Series 99 practice test, FINRA Operations Professional exam, Series 99 practice questions, Series 99 exam prep 2026",
+    "Series 99 practice test, FINRA Operations Professional exam, Series 99 practice questions, Series 99 exam prep 2027",
   alternates: {
     canonical: `${siteUrl}${path}`,
   },
@@ -149,7 +149,7 @@ export default function Series99LandingPage() {
         <div className="absolute inset-0 bg-gradient-to-b from-brand-light to-white dark:to-transparent pointer-events-none" />
         <div className="relative max-w-4xl mx-auto px-6 pt-16 pb-20 md:pt-24 md:pb-28 text-center">
           <h1 className="text-4xl md:text-5xl lg:text-6xl font-bold text-gray-900 dark:text-gray-50 mb-6 tracking-tight">
-            Free Series 99 Practice Test 2026
+            Free Series 99 Practice Test 2027
           </h1>
           <ExamLandingHero
             dashboardHref="/series-99/dashboard"

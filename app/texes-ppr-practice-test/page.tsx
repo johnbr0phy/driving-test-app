@@ -13,7 +13,7 @@ import { examOffers } from "@/lib/examSeo";
 
 const siteUrl = SITE_URL;
 
-const title = "TExES PPR Practice Test 2026 - Free PPR EC-12 (160) Questions";
+const title = "TExES PPR Practice Test 2027 - Free PPR EC-12 (160) Questions";
 const metaDescription =
   "Free TExES PPR EC-12 (160) practice: 200 original scenario questions across all 13 competencies, four 50-question tests weighted like the real domains, every answer explained.";
 const description =
@@ -48,7 +48,7 @@ const jsonLd = {
   "@graph": [
     {
       "@type": "WebApplication",
-      name: "Tigertest - Free TExES PPR Practice Test",
+      name: "Tigertest - Free TExES PPR Practice Test 2027",
       description,
       url: `${siteUrl}/texes-ppr-practice-test`,
       applicationCategory: "EducationalApplication",
@@ -131,7 +131,7 @@ export default function TexesPprLandingPage() {
         <div className="absolute inset-0 bg-gradient-to-b from-brand-light to-white dark:to-transparent pointer-events-none" />
         <div className="relative max-w-4xl mx-auto px-6 pt-16 pb-20 md:pt-24 md:pb-28 text-center">
           <h1 className="text-4xl md:text-5xl lg:text-6xl font-bold text-gray-900 dark:text-gray-50 mb-6 tracking-tight">
-            Free TExES PPR Practice Test 2026
+            Free TExES PPR Practice Test 2027
           </h1>
           <ExamLandingHero
             dashboardHref="/texes-ppr/dashboard"

@@ -13,7 +13,7 @@ import { examOffers } from "@/lib/examSeo";
 
 const siteUrl = SITE_URL;
 
-const title = "Free NZ Drone Rules Practice Test 2026 - Part 101 Questions";
+const title = "Free NZ Drone Rules Practice Test 2027 - Part 101 Questions";
 const metaDescription =
   "Free-to-start New Zealand drone rules practice test: 200 original questions on CAA Part 101 and CATI 101-1, four 50-question practice tests and four training sets, every answer explained.";
 const description =
@@ -71,7 +71,7 @@ const jsonLd = {
   "@graph": [
     {
       "@type": "WebApplication",
-      name: "Tigertest - Free NZ Drone (Part 101) Practice Test",
+      name: "Tigertest - Free NZ Drone (Part 101) Practice Test 2027",
       description,
       url: `${siteUrl}/nz-drone-part-101-practice-test`,
       applicationCategory: "EducationalApplication",
@@ -117,7 +117,7 @@ export default function NzDroneLandingPage() {
         <div className="absolute inset-0 bg-gradient-to-b from-brand-light to-white dark:to-transparent pointer-events-none" />
         <div className="relative max-w-4xl mx-auto px-6 pt-16 pb-20 md:pt-24 md:pb-28 text-center">
           <h1 className="text-4xl md:text-5xl lg:text-6xl font-bold text-gray-900 dark:text-gray-50 mb-6 tracking-tight">
-            Free NZ Drone Rules Practice Test 2026
+            Free NZ Drone Rules Practice Test 2027
           </h1>
           <ExamLandingHero
             dashboardHref="/nz-drone-part-101/dashboard"

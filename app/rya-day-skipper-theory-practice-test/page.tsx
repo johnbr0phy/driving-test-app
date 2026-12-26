@@ -17,7 +17,7 @@ import { examOffers } from "@/lib/examSeo";
 const siteUrl = SITE_URL;
 const path = "/rya-day-skipper-theory-practice-test";
 
-const title = "Free RYA Day Skipper Theory Practice Test 2026 - Exam Questions";
+const title = "Free RYA Day Skipper Theory Practice Test 2027 - Exam Questions";
 const metaDescription =
   "RYA Day Skipper theory practice: 200 original questions on seamanship, chartwork, buoyage, tides, weather and the collision regulations. Start free.";
 const description =
@@ -27,7 +27,7 @@ export const metadata: Metadata = {
   title,
   description: metaDescription,
   keywords:
-    "RYA Day Skipper theory practice test, Day Skipper exam questions, Day Skipper theory mock exam, RYA Day Skipper 2026, Day Skipper shorebased questions, colregs practice questions UK, IALA buoyage quiz, Day Skipper tides questions",
+    "RYA Day Skipper theory practice test, Day Skipper exam questions, Day Skipper theory mock exam, RYA Day Skipper 2027, Day Skipper shorebased questions, colregs practice questions UK, IALA buoyage quiz, Day Skipper tides questions",
   alternates: {
     canonical: `${siteUrl}${path}`,
   },
@@ -141,7 +141,7 @@ export default function RydayskipLandingPage() {
         <div className="absolute inset-0 bg-gradient-to-b from-brand-light to-white dark:to-transparent pointer-events-none" />
         <div className="relative max-w-4xl mx-auto px-6 pt-16 pb-20 md:pt-24 md:pb-28 text-center">
           <h1 className="text-4xl md:text-5xl lg:text-6xl font-bold text-gray-900 dark:text-gray-50 mb-6 tracking-tight">
-            Free RYA Day Skipper Theory Practice Test 2026
+            Free RYA Day Skipper Theory Practice Test 2027
           </h1>
           <ExamLandingHero
             dashboardHref="/rya-day-skipper/dashboard"

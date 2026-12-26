@@ -17,7 +17,7 @@ import { examOffers } from "@/lib/examSeo";
 const siteUrl = SITE_URL;
 const path = "/new-jersey-permit-to-carry-practice-test";
 
-const title = "Free New Jersey Permit to Carry Practice Test 2026 - NJ Carry Class Prep";
+const title = "Free New Jersey Permit to Carry Practice Test 2027 - NJ Carry Class Prep";
 const metaDescription =
   "NJ permit to carry practice test: 200 original questions on use of force, the duty to retreat, safe carry rules, sensitive places and firearm safety. Start free.";
 const description =
@@ -27,7 +27,7 @@ export const metadata: Metadata = {
   title,
   description: metaDescription,
   keywords:
-    "NJ carry permit test, New Jersey permit to carry training, NJ concealed carry test, NJ CCW practice test, New Jersey use of force training, NJ sensitive places, CCARE qualification, NJ permit to carry a handgun 2026",
+    "NJ carry permit test, New Jersey permit to carry training, NJ concealed carry test, NJ CCW practice test, New Jersey use of force training, NJ sensitive places, CCARE qualification, NJ permit to carry a handgun 2027",
   alternates: {
     canonical: `${siteUrl}${path}`,
   },
@@ -147,7 +147,7 @@ export default function NjcarryLandingPage() {
         <div className="absolute inset-0 bg-gradient-to-b from-brand-light to-white dark:to-transparent pointer-events-none" />
         <div className="relative max-w-4xl mx-auto px-6 pt-16 pb-20 md:pt-24 md:pb-28 text-center">
           <h1 className="text-4xl md:text-5xl lg:text-6xl font-bold text-gray-900 dark:text-gray-50 mb-6 tracking-tight">
-            Free New Jersey Permit to Carry Practice Test 2026
+            Free New Jersey Permit to Carry Practice Test 2027
           </h1>
           <ExamLandingHero
             dashboardHref="/new-jersey-carry-permit/dashboard"

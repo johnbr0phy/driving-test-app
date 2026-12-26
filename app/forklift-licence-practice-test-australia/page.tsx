@@ -15,7 +15,7 @@ import { examOffers } from "@/lib/examSeo";
 
 const siteUrl = SITE_URL;
 
-const title = "Free Forklift Licence Practice Test Australia (LF) 2026";
+const title = "Free Forklift Licence Practice Test Australia (LF) 2027";
 const metaDescription =
   "Free forklift licence practice test for the Australian LF high risk work licence (TLILIC0003): 200 original questions on load charts, calculations, checks and safe operation.";
 const description =

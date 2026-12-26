@@ -15,7 +15,7 @@ import { examOffers } from "@/lib/examSeo";
 
 const siteUrl = SITE_URL;
 
-const title = "Free ExCPT Practice Test 2026 - NHA Pharmacy Technician Questions";
+const title = "Free ExCPT Practice Test 2027 - NHA Pharmacy Technician Questions";
 const metaDescription =
   "Free-to-start ExCPT (NHA CPhT) practice test: 200 original questions on the 2023 ExCPT test plan, four 50-question practice tests and five training sets, every answer explained.";
 const description =
@@ -52,7 +52,7 @@ export const metadata: Metadata = {
   title,
   description: metaDescription,
   keywords:
-    "excpt practice test, nha excpt practice test, excpt exam questions, nha pharmacy technician practice test, cpht nha practice test, pharmacy technician practice test, excpt 2026",
+    "excpt practice test, nha excpt practice test, excpt exam questions, nha pharmacy technician practice test, cpht nha practice test, pharmacy technician practice test, excpt 2027",
   alternates: {
     canonical: `${siteUrl}/excpt-practice-test`,
   },
@@ -77,7 +77,7 @@ const jsonLd = {
   "@graph": [
     {
       "@type": "WebApplication",
-      name: "Tigertest - Free ExCPT (NHA) Practice Test",
+      name: "Tigertest - Free ExCPT (NHA) Practice Test 2027",
       description,
       url: `${siteUrl}/excpt-practice-test`,
       applicationCategory: "EducationalApplication",
@@ -131,7 +131,7 @@ export default function ExcptLandingPage() {
         <div className="absolute inset-0 bg-gradient-to-b from-brand-light to-white dark:to-transparent pointer-events-none" />
         <div className="relative max-w-4xl mx-auto px-6 pt-16 pb-20 md:pt-24 md:pb-28 text-center">
           <h1 className="text-4xl md:text-5xl lg:text-6xl font-bold text-gray-900 dark:text-gray-50 mb-6 tracking-tight">
-            Free ExCPT (NHA) Practice Test 2026
+            Free ExCPT (NHA) Practice Test 2027
           </h1>
           <ExamLandingHero
             dashboardHref="/excpt/dashboard"

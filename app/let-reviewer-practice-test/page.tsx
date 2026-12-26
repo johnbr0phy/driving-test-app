@@ -15,7 +15,7 @@ import { examOffers } from "@/lib/examSeo";
 
 const siteUrl = SITE_URL;
 
-const title = "LET Reviewer 2026 - Free LET Practice Test (Elementary)";
+const title = "LET Reviewer 2027 - Free LET Practice Test (Elementary)";
 const metaDescription =
   "Free LET reviewer: 200 original General Education and Professional Education questions on the PRC table of specifications, four 50-question mock exams, every answer explained.";
 const description =
@@ -25,7 +25,7 @@ export const metadata: Metadata = {
   title,
   description: metaDescription,
   keywords:
-    "let reviewer, let reviewer 2026, let practice test, lept reviewer, licensure examination for teachers reviewer, let elementary reviewer, general education reviewer, professional education reviewer, let mock exam, prc let exam questions",
+    "let reviewer, let reviewer 2027, let practice test, lept reviewer, licensure examination for teachers reviewer, let elementary reviewer, general education reviewer, professional education reviewer, let mock exam, prc let exam questions",
   alternates: {
     canonical: `${siteUrl}/let-reviewer-practice-test`,
   },
@@ -50,7 +50,7 @@ const jsonLd = {
   "@graph": [
     {
       "@type": "WebApplication",
-      name: "Tigertest - Free LET Reviewer",
+      name: "Tigertest - Free LET Reviewer 2027",
       description,
       url: `${siteUrl}/let-reviewer-practice-test`,
       applicationCategory: "EducationalApplication",
@@ -138,7 +138,7 @@ export default function LetReviewerLandingPage() {
         <div className="absolute inset-0 bg-gradient-to-b from-brand-light to-white dark:to-transparent pointer-events-none" />
         <div className="relative max-w-4xl mx-auto px-6 pt-16 pb-20 md:pt-24 md:pb-28 text-center">
           <h1 className="text-4xl md:text-5xl lg:text-6xl font-bold text-gray-900 dark:text-gray-50 mb-6 tracking-tight">
-            Free LET Reviewer 2026
+            Free LET Reviewer 2027
           </h1>
           <ExamLandingHero
             dashboardHref="/let-reviewer/dashboard"

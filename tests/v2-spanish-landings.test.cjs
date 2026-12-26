@@ -241,6 +241,9 @@ for (const [examId, language, expectedPath, landing] of [
   ["az900", "zh", "/zh/moni-kaoshi/az-900", require("../app/zh/moni-kaoshi/az-900/page.tsx")],
   ["aws", "zh", "/zh/moni-kaoshi/aws-cloud-practitioner", require("../app/zh/moni-kaoshi/aws-cloud-practitioner/page.tsx")],
   ["sc900", "zh", "/zh/moni-kaoshi/sc-900", require("../app/zh/moni-kaoshi/sc-900/page.tsx")],
+  ["az900", "ar", "/ar/az-900", require("../app/ar/az-900/page.tsx")],
+  ["sc900", "ar", "/ar/sc-900", require("../app/ar/sc-900/page.tsx")],
+  ["ai901", "ar", "/ar/ai-901", require("../app/ar/ai-901/page.tsx")],
 ]) test(`the ${examId} ${language} landing starts localized practice and uses only free questions`, async () => {
   const exam = getExamV2(examId);
   const path = landingIn(getCatalogEntry(exam.id), language);
@@ -249,6 +252,7 @@ for (const [examId, language, expectedPath, landing] of [
   assert.ok(isHeld(path));
   assert.equal(landing.metadata.robots.index, false);
   const tree = await landing.default();
+  if (language === "ar") assert.equal(tree.props.dir, "rtl");
   const nodes = elements(tree);
   const hero = nodes.find(e => e.type === ExamLandingHeroClient).props;
   const cta = nodes.find(e => e.type === ExamLandingCTA).props;

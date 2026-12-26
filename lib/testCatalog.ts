@@ -3,6 +3,7 @@ import type { Language, TestLanguage } from "@/i18n";
 import { EXAMS_V2, getExamV2 } from "./v2/registry";
 import { hasSpanishV2, v2Languages } from "./v2/languages";
 import { koreanV2Path } from "./v2/koreanLandings";
+import { arabicV2Path } from "./v2/arabicLandings";
 import { frenchV2Path } from "./v2/frenchLandings";
 import { chineseV2Path } from "./v2/chineseLandings";
 import { spanishV2Path } from "./v2/spanishLandings";
@@ -927,6 +928,8 @@ const EXAM_BLURBS: Record<string, string> = {
 export function landingIn(test: TestCatalogEntry, lang: string): string {
   const korean = lang === "ko" && koreanV2Path(test.id);
   if (korean) return korean;
+  const arabic = lang === "ar" && arabicV2Path(test.id);
+  if (arabic) return arabic;
   const french = lang === "fr" && frenchV2Path(test.id);
   if (french) return french;
   const chinese = lang === "zh" && chineseV2Path(test.id);

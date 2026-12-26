@@ -2,16 +2,18 @@ import Link from "next/link";
 import { Languages } from "lucide-react";
 import { getExamV2 } from "@/lib/v2/registry";
 import { koreanV2Path } from "@/lib/v2/koreanLandings";
+import { arabicV2Path } from "@/lib/v2/arabicLandings";
 import { frenchV2Path } from "@/lib/v2/frenchLandings";
 import { chineseV2Path } from "@/lib/v2/chineseLandings";
 import { spanishV2Path } from "@/lib/v2/spanishLandings";
 
-export function LandingLanguageLink({ examId, lang }: { examId: string; lang: "es" | "en" | "fr" | "zh" | "ko" }) {
+export function LandingLanguageLink({ examId, lang }: { examId: string; lang: "es" | "en" | "fr" | "zh" | "ko" | "ar" }) {
   const exam = getExamV2(examId);
   const links = [
     { to: "en", href: exam.landingPath, label: "Practice in English" },
     { to: "es", href: spanishV2Path(exam), label: "Practicar en español" },
     { to: "ko", href: koreanV2Path(examId), label: "한국어로 연습하기" },
+    { to: "ar", href: arabicV2Path(examId), label: "تدرب بالعربية" },
     { to: "fr", href: frenchV2Path(examId), label: "S'entraîner en français" },
     { to: "zh", href: chineseV2Path(examId), label: "用简体中文练习" },
   ].filter(item => item.to !== lang && item.href);

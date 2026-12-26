@@ -84,3 +84,15 @@ translated landing JSON and Spanish v2. Share artwork is year-neutral.
 Keep handbook editions, legal citations, release dates, exam codes and
 assessment windows intact. Do not change index holds or landingDates to
 promote a new year. A practice year alone conveys no review status.
+
+### Verified practice labels
+
+Only add a language-specific entry to `lib/practiceReviews.json` after the
+owner comparison in `audits/exam-changes/2027-review.csv`. Keep the effective
+date empty if the owner gives none. Record SHA-256 of the reviewed bank and
+landing source. Changed files retire the label on the next build. Recheck
+the affected change before recording a new digest. The build excludes held
+URLs. The server uses the exact exam and language, without family fallback.
+Use `verified unchanged` for matching requirements and `verified repair`
+with a repair reference only after checking a substantive fix. A notice or
+new year in the title alone never grants a label.

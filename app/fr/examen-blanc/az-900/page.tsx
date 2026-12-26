@@ -1,3 +1,4 @@
+import { PracticeReview } from "@/components/exam/PracticeReview";
 import type { Metadata } from "next";
 import { ExamLandingCTA, tryRichNodes } from "@/components/exam/ExamLandingHero";
 import { ExamLandingHeroClient } from "@/components/exam/ExamLandingHeroClient";
@@ -26,6 +27,7 @@ export default async function AzureFrenchLanding() {
         <LandingLanguageLink examId="az900" lang="fr" />
         <div className="mx-auto max-w-4xl px-6 py-12 text-center md:py-20">
           <h1 className="mb-6 text-4xl font-bold tracking-tight md:text-5xl">{exam.name} 2027</h1>
+          <PracticeReview examId={exam.id} lang="fr" />
           <ExamLandingHeroClient lang="fr" dashboardHref={dashboardHref} shortName="AZ-900"
             subtitle="Entraînez-vous en français sur les notions de cloud, les services Azure et la gouvernance. Gratuit pour commencer, sans compte."
             shots={{ mobile: "/landing/az900-mobile.png", desktop: "/landing/az900-desktop.png" }}

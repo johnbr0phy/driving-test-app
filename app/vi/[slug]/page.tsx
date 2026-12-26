@@ -1,3 +1,4 @@
+import { PracticeReview } from "@/components/exam/PracticeReview";
 import { shareImageUrl } from "@/lib/shareImageUrl";
 import { Metadata } from "next";
 import { notFound } from "next/navigation";
@@ -282,6 +283,7 @@ export default async function VietnameseStateDMVPage({ params }: PageProps) {
           <h1 className="text-3xl md:text-4xl lg:text-5xl font-bold text-gray-900 dark:text-gray-50 mb-6">
             Thi Thử DMV {state.name} Miễn Phí 2027
           </h1>
+          <PracticeReview examId={`dmv-${state.code.toLowerCase()}`} lang="vi" />
           <p className="text-lg md:text-xl text-gray-600 dark:text-gray-300 mb-8 max-w-2xl mx-auto">
             {dmvStateHeroText("vi", state, landingInfo)}
           </p>

@@ -4,4 +4,6 @@ Japanese practice at `/jp/capm` shares English question IDs, grading and access.
 
 - Arabic practice at `/ar/capm` uses the full English bank with an Arabic overlay, the original grading and access rules, and guest-only samples. [PMI lists Arabic for CAPM](https://www.pmi.org/certifications/certified-associate-capm). The landing stays noindex.
 
+German practice at `/de/capm-uebungstest` preserves English IDs, scoring and access. [PMI](https://www.pmi.org/certifications/certified-associate-capm) offers CAPM in German. The landing remains on index hold with guest samples only.
+
 [PMI lists Korean for CAPM](https://www.pmi.org/certifications/certified-associate-capm). The Korean overlay preserves English IDs, grading, timing and access. The landing at `/ko/moui-gosa/capm` is held from search and uses guest questions outside Test 2. Tigertest practice tests have half the official length at the same pace.

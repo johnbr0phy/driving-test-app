@@ -105,6 +105,7 @@ import ai200Fr from "./examTranslations/ai200.fr.json";
 import ai200Ja from "./examTranslations/ai200.ja.json";
 import ai200Es from "./examTranslations/ai200.es.json";
 import nzroadKo from "./examTranslations/nzroad.ko.json";
+import aumotonswKo from "./examTranslations/aumotonsw.ko.json";
 import wset3Es from "./examTranslations/wset3.es.json";
 import nscacscsEs from "./examTranslations/nscacscs.es.json";
 import cia1Es from "./examTranslations/cia1.es.json";
@@ -23583,8 +23584,9 @@ const aumotonsw: ExamConfig = {
   id: "aumotonsw",
   translations: {
     es: examTranslation(aumotonswEs),
+    ko: examTranslation(aumotonswKo),
   },
-  review: { es: "machine" },
+  review: { es: "machine", ko: "machine" },
   stateCode: "AUMOTONSW",
   idBase: 6355800,
   slug: "/nsw-rider-knowledge",

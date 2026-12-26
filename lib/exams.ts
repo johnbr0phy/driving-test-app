@@ -23,6 +23,7 @@ import stateSpanishIds from "./stateSpanishIds.json";
 import { stateLabelEs, stateSpanishTranslation } from "./stateSpanish";
 import { withoutHiddenSpanish } from "./hiddenSpanish";
 import type { Language, TestLanguage } from "@/i18n";
+import sgbttZh from "./examTranslations/sgbtt.zh.json";
 import ai200Zh from "./examTranslations/ai200.zh.json";
 import awsdeaZh from "./examTranslations/awsdea.zh.json";
 import az305Zh from "./examTranslations/az305.zh.json";
@@ -30152,6 +30153,8 @@ const zak53c3: ExamConfig = {
 
 const sgbtt: ExamConfig = {
   id: "sgbtt",
+  translations: { zh: examTranslation(sgbttZh) },
+  review: { zh: "machine" },
   stateCode: "SGBTT",
   idBase: 12400,
   slug: "/singapore-btt",

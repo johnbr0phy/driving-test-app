@@ -130,6 +130,7 @@ import rodrpcivRo from "./examTranslations/rodrpciv.ro.json";
 import grdrivingEl from "./examTranslations/grdriving.el.json";
 import bedrivingNl from "./examTranslations/bedriving.nl.json";
 import nltheorieNl from "./examTranslations/nltheorie.nl.json";
+import carssheetFr from "./examTranslations/carssheet.fr.json";
 import cacitFr from "./examTranslations/cacit.fr.json";
 import bedrivingFr from "./examTranslations/bedriving.fr.json";
 import plcpcPl from "./examTranslations/plcpc.pl.json";
@@ -22279,6 +22280,8 @@ const series57: ExamConfig = {
 
 const carssheet: ExamConfig = {
   id: "carssheet",
+  translations: { fr: examTranslation(carssheetFr) },
+  review: { fr: "machine" },
   stateCode: "CASMW",
   idBase: 8720100,
   slug: "/red-seal-sheet-metal-worker",

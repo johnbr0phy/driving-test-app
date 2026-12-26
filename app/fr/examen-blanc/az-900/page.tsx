@@ -7,8 +7,13 @@ import { getTigerAsset } from "@/lib/tigerAssets";
 import { getExamV2, v2Routes } from "@/lib/v2/registry";
 import { translatedLandingQuestions } from "@/lib/v2/spanishLandingQuestions";
 
+const title = "Examen blanc AZ-900 en français 2027";
+const description = "Préparez l’AZ-900 en français avec des questions sur le cloud, les services Azure et la gouvernance. Commencez gratuitement.";
 export const metadata: Metadata = {
-  title: "Examen blanc AZ-900 en français 2027 | Tigertest",
+  title,
+  description,
+  openGraph: { title, description, locale: "fr_FR" },
+  twitter: { title, description },
   robots: { index: false, follow: true },
 };
 

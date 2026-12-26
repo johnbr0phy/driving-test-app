@@ -13,19 +13,22 @@ const { renderToStaticMarkup } = require('react-dom/server');
 const { TIMESTABLES } = require('../lib/v2/exams/timestables.ts');
 const { SAT } = require('../lib/v2/exams/sat.ts');
 const { NCLEX } = require('../lib/v2/exams/nclex.ts');
-const { goalFor } = require('../lib/v2/goals.ts');
+const { testProgress } = require('../lib/v2/testProgress.ts');
+const { PSM } = require('../lib/v2/exams/psm.ts');
+const { NZENSF } = require('../lib/v2/exams/nzensf.ts');
+require('../lib/v2/banks/psm.ts');
 const { getBank, getQuestionIndex } = require('../lib/v2/bank.ts');
 const { basicsFor, basicsKey, basicsComplete } = require('../lib/v2/basics.ts');
 const { drillQuestions, drillKey } = require('../lib/v2/training.ts');
 const { createSession, scoreSession } = require('../lib/v2/session.ts');
-const { v2Routes } = require('../lib/v2/registry.ts');
+const { v2Routes, EXAMS_V2 } = require('../lib/v2/registry.ts');
 const { getTigerAsset } = require('../lib/tigerAssets.ts');
 require('../lib/v2/banks/timestables.ts');
 require('../lib/v2/banks/sat.ts');
 require('../lib/v2/banks/nclex.ts');
 
 const root = path.resolve(__dirname, '..');
-const emptyState = () => ({ sessions: {}, results: {}, drills: {}, basics: {}, goals: {}, firstQuestions: {}, syncedUid: null, restoreFirstQuestion() {}, setGoal() {}, removeSession() {} });
+const emptyState = () => ({ sessions: {}, results: {}, drills: {}, basics: {}, goals: {}, firstQuestions: {}, syncedUid: null, restoreFirstQuestion() {}, removeSession() {} });
 let state = emptyState();
 let cards = [];
 let images = [];
@@ -40,14 +43,14 @@ const stubs = {
   },
   '@/hooks/useHydration': { useHydration: () => true },
   '@/contexts/AuthContext': { useAuth: () => ({ user: null, loading: false }) },
-  '@/hooks/useIsPremium': { useIsPremium: () => ({ isPremium: false, ready: true }) },
-  '@/hooks/usePurchaseReturn': { usePurchaseReturn: () => ({ justPurchased: false }) },
-  '@/store/useStore': { useStore: (select) => select({ setPrimaryExam() {} }) },
+  '@/hooks/useV2Premium': { useV2Premium: () => ({ isPremium: false, ready: true }) },
+  '@/store/useStore': { useStore: (select) => select({ setPrimaryExam() {}, setTestLanguage() {} }) },
   '@/store/useV2Store': {
     useV2Store: (select) => select(state),
     resultsForExam: (results, id) => Object.values(results).filter((r) => r.examId === id),
   },
   './V2Paywall': { useV2Paywall: () => ({ modalProps: {} }), V2Paywall: () => null },
+  '@/components/TestLanguageChoice': { TestLanguageSettings: () => null },
   '@/components/CheckoutRetry': { CheckoutRetry: () => null },
   '@/components/GuestSaveCard': { GuestSaveCard: () => null, v2GuestAnswered: () => 0 },
   '@/components/exam/ClassBanner': { ClassBanner: () => null },
@@ -138,16 +141,11 @@ function completePhoneSteps() {
   }
 }
 
-test('Times Tables always resolves a fixed 100 target, overriding stale saved goals', () => {
-  assert.equal(TIMESTABLES.fixedGoal, 100);
-  assert.equal(TIMESTABLES.defaultGoal, 100);
-  for (const savedGoal of [undefined, 60, 80, 90, 100]) {
-    assert.equal(goalFor(TIMESTABLES, savedGoal), 100);
-  }
-  for (const exam of [SAT, NCLEX]) {
-    assert.equal(exam.fixedGoal, undefined);
-    assert.equal(goalFor(exam, undefined), exam.defaultGoal);
-    for (const savedGoal of exam.goalChoices) assert.equal(goalFor(exam, savedGoal), savedGoal);
+test('every V2 exam uses steps without a score picker or default target', () => {
+  for (const exam of EXAMS_V2) {
+    for (const key of ['defaultGoal', 'fixedGoal', 'goalChoices', 'goalNotes']) assert.ok(!(key in exam), exam.id);
+    assert.doesNotMatch(exam.copy.heroSubs.join(' '), /your goal|goal hit|you.re ready/i, exam.id);
+    if (exam.passPct !== undefined) assert.equal(exam.composite.unit, '%', exam.id);
   }
 });
 
@@ -161,7 +159,7 @@ test('new and returning Times Tables learners skip the score picker and cannot e
     const html = dashboard();
     assert.doesNotMatch(html, /What score are you aiming for\?|Change your goal|Pick a target/);
     assert.doesNotMatch(plainText(html), /Change/);
-    assert.match(plainText(html), /Goal 100%/);
+    assert.doesNotMatch(plainText(html), /Goal 100%/);
     assert.match(html, /aria-valuetext="0\/16"/);
     assert.equal(cards[0].stamp.label, 'Start here');
     assert.equal(cards[0].href, routes.basics(firstDrill.key, firstSkill.id));
@@ -172,13 +170,13 @@ test('new and returning Times Tables learners skip the score picker and cannot e
   }
 });
 
-test('returning Times Tables progress stays visible with a fixed target', () => {
+test('returning Times Tables progress stays visible with an obsolete saved target', () => {
   state = emptyState();
   state.goals.timestables = 60;
   learnBasics(TIMESTABLES.drills[0]);
   const html = dashboard();
   assert.doesNotMatch(html, /What score are you aiming for\?|Pick a target/);
-  assert.match(plainText(html), /Goal 100%/);
+  assert.doesNotMatch(plainText(html), /Goal 100%/);
   assert.match(html, /aria-valuetext="1\/16"/);
   assert.equal(cards[0].completed, true);
   assert.equal(cards[0].stamp.label, 'Complete!');
@@ -213,38 +211,72 @@ test('completion return links have focusable progress rows on the dashboard', ()
   }
 });
 
-test('non-fixed SAT and NCLEX dashboards start on the default goal and keep saved editable targets', () => {
+test('SAT and NCLEX show the first step immediately and accept any finished score', () => {
   for (const [exam, savedGoal] of [[SAT, 1300], [NCLEX, 75]]) {
     state = emptyState();
     const fresh = dashboard(exam);
-    // Nobody is asked for a goal up front: steps, the default goal and Change.
-    assert.doesNotMatch(fresh, /Change your goal|Pick a target/);
-    assert.match(plainText(fresh), new RegExp(`Goal ${exam.defaultGoal}`));
-    assert.match(plainText(fresh), /Change/);
+    assert.doesNotMatch(fresh, /What score are you aiming for|goal|pick a target/i);
     assert.equal(cards[0].stamp.label, 'Start here');
-    assert.deepEqual(state.goals, {}, 'the default is never saved as a choice');
-
+    assert.equal(testCards()[0].completed, false);
+    assert.deepEqual(state.goals, {}, 'no score target saved');
     state.goals[exam.id] = savedGoal;
-    const returning = dashboard(exam);
-    assert.doesNotMatch(returning, /Change your goal|Pick a target/);
-    assert.match(plainText(returning), new RegExp(`Goal ${savedGoal}`));
-    assert.match(plainText(returning), /Change/);
+    assert.equal(dashboard(exam), fresh);
     const routes = v2Routes(exam);
     const firstDrill = exam.drills[0];
     assert.equal(cards[0].href, basicsFor(firstDrill).length ? routes.drill(firstDrill.key) : routes.drillQuestions(firstDrill.key));
 
-    // A saved target remains the completion boundary in both shared views.
-    for (const score of [savedGoal - 1, savedGoal]) {
+    for (const score of [exam.composite.min, savedGoal - 1, savedGoal]) {
       state.results = {
         sample: { key: 'sample', examId: exam.id, testNumber: 1, completedAt: '2026-01-01T00:00:00.000Z', composite: score, sections: [], items: [] },
       };
       dashboard(exam);
-      assert.equal(testCards()[0].completed, score >= savedGoal);
+      assert.equal(testCards()[0].completed, true);
+      assert.equal(testCards()[0].subtitle, `Best: ${score}${exam === SAT ? '' : '%'}`);
+      assert.equal(testCards()[1].completed, false);
       const resultHtml = render(ResultsV2, { exam, testNumber: 1 });
-      assert.match(plainText(resultHtml), new RegExp(`goal ${savedGoal}`));
-      assert.match(resultHtml, score >= savedGoal ? /At your goal/ : /1 to your goal/);
+      assert.match(resultHtml, /Practice test complete!/);
+      assert.doesNotMatch(resultHtml, /goal|passed/i);
     }
   }
+});
+
+test('a published pass mark uses actual correct counts even when the percentage rounds up', () => {
+  const attempt = { sections: [{raw: 4, total: 5}, {raw: 28, total: 41}], composite: 70, length: 'half' };
+  const below = testProgress(NZENSF, attempt);
+  assert.equal(below.complete, false);
+  assert.equal(below.score, 69.6);
+  attempt.sections[1].raw++;
+  attempt.composite = 72;
+  assert.equal(testProgress(NZENSF, attempt).complete, true);
+});
+
+test('a passing attempt stays complete after a lower retake, while results reflect the latest attempt', () => {
+  state = emptyState();
+  state.goals.psm = 60;
+  const attempt = (raw) => {
+    const session = createSession(PSM, getBank(PSM.id).questions, 1);
+    const byId = getQuestionIndex(PSM.id);
+    for (const id of session.stages[0].questionIds.slice(0, raw)) session.stages[0].answers[id] = byId.get(id).correct;
+    return scoreSession(PSM, session, byId);
+  };
+  state.results.latest = attempt(67);
+  dashboard(PSM);
+  assert.equal(testCards()[0].completed, false);
+  assert.equal(testCards()[0].stamp.label, 'Retake it');
+  assert.match(testCards()[0].subtitle, /Best: 84%.*Need 85%/);
+  assert.match(render(ResultsV2, { exam: PSM, testNumber: 1 }), /Need 85%/);
+  state.results.latest = attempt(68);
+  assert.match(render(ResultsV2, { exam: PSM, testNumber: 1 }), /Passed!/);
+  state.results.earlier = state.results.latest;
+  state.results.latest = attempt(40);
+  dashboard(PSM);
+  assert.equal(testCards()[0].completed, true);
+  assert.equal(testCards()[0].stamp.label, 'Passed!');
+  assert.equal(testCards()[0].subtitle, 'Best: 85%');
+  const html = render(ResultsV2, { exam: PSM, testNumber: 1 });
+  assert.match(html, /50%/);
+  assert.match(html, /-35 vs last attempt/);
+  assert.doesNotMatch(html, /Passed!/);
 });
 
 test('Basics completion does not depend on test scores or a saved target', () => {
@@ -264,57 +296,42 @@ test('Basics completion does not depend on test scores or a saved target', () =>
   }
 });
 
-test('test stamps, step bar, tiger and Super Amazing require full marks on every check', () => {
-  for (const savedGoal of [60, 80, 90]) {
-    state = emptyState();
-    state.goals.timestables = savedGoal;
-    completePhoneSteps();
-    for (const check of TIMESTABLES.tests) saveResult(timesTablesResult(24, check.number));
-    let html = dashboard();
-    assert.match(html, /aria-valuetext="12\/16"/);
-    assert.ok(testCards().every((card) => !card.completed && card.stamp.label === 'Retake it'));
-    assert.ok(testCards().every((card) => card.subtitle === 'Best 96 · 4 to your goal of 100'));
-    assert.equal(heroTiger(), getTigerAsset(TIMESTABLES.id, 2));
-    assert.equal(celebration.allComplete, false);
-
-    for (const [index, check] of TIMESTABLES.tests.entries()) {
-      // Keep the sub-100 attempt, so completion must use the best score.
-      state.results[`perfect-${check.number}`] = timesTablesResult(25, check.number);
-      html = dashboard();
-      const done = 13 + index;
-      assert.match(html, new RegExp(`aria-valuetext="${done}/16"`));
-      assert.equal(testCards().filter((card) => card.completed).length, index + 1);
-      assert.equal(testCards()[index].stamp.label, 'Goal hit!');
-      assert.equal(testCards()[index].subtitle, 'Best 100 · goal 100 hit');
-      assert.equal(celebration.dashboardKey, 'v2:timestables');
-      assert.equal(celebration.totalSteps, 16);
-      assert.equal(celebration.allComplete, done === 16);
-      assert.equal(heroTiger(), getTigerAsset(TIMESTABLES.id, done === 16 ? 1 : 2));
-    }
+test('test stamps, step counter, tiger and Super Amazing count finished checks once', () => {
+  state = emptyState();
+  state.goals.timestables = 100;
+  completePhoneSteps();
+  assert.match(dashboard(), /aria-valuetext="12\/16"/);
+  assert.equal(celebration.allComplete, false);
+  for (const [index, check] of TIMESTABLES.tests.entries()) {
+    saveResult(timesTablesResult(24, check.number));
+    state.results[`lower-${check.number}`] = timesTablesResult(12, check.number);
+    const html = dashboard();
+    const done = 13 + index;
+    assert.match(html, new RegExp(`aria-valuetext="${done}/16"`));
+    assert.equal(testCards().filter((card) => card.completed).length, index + 1);
+    assert.equal(testCards()[index].stamp.label, 'Complete!');
+    assert.equal(testCards()[index].subtitle, 'Best: 96%');
+    assert.equal(celebration.dashboardKey, 'v2:timestables');
+    assert.equal(celebration.totalSteps, 16);
+    assert.equal(celebration.allComplete, done === 16);
+    assert.equal(heroTiger(), getTigerAsset(TIMESTABLES.id, done === 16 ? 1 : 2));
   }
 });
 
-test('Times Tables Results use the same 100 target and tiger boundary as the dashboard', () => {
-  for (const savedGoal of [undefined, 60, 80, 90]) {
-    for (const raw of [0, 15, 20, 23, 24, 25]) {
-      state = emptyState();
-      if (savedGoal !== undefined) state.goals.timestables = savedGoal;
-      const result = timesTablesResult(raw);
-      saveResult(result);
-      const html = render(ResultsV2, { exam: TIMESTABLES, testNumber: 1 });
-      assert.match(plainText(html), /Your score · goal 100/);
-      assert.doesNotMatch(html, /Score estimate/);
-      assert.match(html, raw === 25 ? /At your goal/ : new RegExp(`${100 - result.composite} to your goal`));
-      if (raw < 25) assert.doesNotMatch(html, /At your goal/);
-      assert.equal(images[0].src, getTigerAsset(TIMESTABLES.id, raw === 25 ? 1 : 4));
-      if (raw === 25) {
-        assert.match(html, /Full marks!/);
-        assert.match(html, /href="\/times-tables\/dashboard\?completed=test:1"/);
-      } else {
-        assert.doesNotMatch(html, /Full marks!|\?completed=test:1/);
-      }
-      dashboard();
-      assert.equal(testCards()[0].completed, raw === 25);
-    }
+test('Times Tables distinguishes completing a check from getting full marks', () => {
+  for (const raw of [0, 15, 20, 23, 24, 25]) {
+    state = emptyState();
+    state.goals.timestables = 60;
+    const result = timesTablesResult(raw);
+    saveResult(result);
+    const html = render(ResultsV2, { exam: TIMESTABLES, testNumber: 1 });
+    assert.match(plainText(html), /Your score/);
+    assert.doesNotMatch(html, /Score estimate|goal/i);
+    assert.ok(plainText(html).includes(`${result.composite}%`));
+    assert.match(html, /href="\/times-tables\/dashboard\?completed=test:1"/);
+    if (raw === 25) assert.match(html, /Full marks!/);
+    else assert.doesNotMatch(html, /Full marks!/);
+    dashboard();
+    assert.equal(testCards()[0].completed, true);
   }
 });

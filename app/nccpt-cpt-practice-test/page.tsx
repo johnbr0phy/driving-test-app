@@ -26,7 +26,7 @@ const faqs = [
   },
   {
     "q": "What is the NCCPT-CPT passing score?",
-    "a": "NCCPT uses scaled scoring. Its current Certification Exam Policies and Procedures Manual does not publish a numeric passing cutoff or a raw-percent conversion. Tigertest reports percent correct. The default 80% goal is an editorial study target, not an official passing rule or prediction."
+    "a": "NCCPT uses scaled scoring. Its current Certification Exam Policies and Procedures Manual does not publish a numeric passing cutoff or a raw-percent conversion. Tigertest reports percent correct."
   },
   {
     "q": "What topics does NCCPT-CPT cover?",

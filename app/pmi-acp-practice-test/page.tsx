@@ -33,7 +33,7 @@ const faqs = [
   },
   {
     q: "What is the passing score for the PMI-ACP?",
-    a: "PMI does not publish a passing score for the PMI-ACP. Here you get a percent score, with 70 percent shown as a readiness line; aim higher than that before you book.",
+    a: "PMI does not publish a passing score for the PMI-ACP. Tigertest shows the percentage of practice questions you got right.",
   },
   {
     q: "Is this practice test the same format as the real PMI-ACP exam?",

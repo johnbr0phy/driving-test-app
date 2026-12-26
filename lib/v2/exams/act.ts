@@ -106,24 +106,14 @@ export const ACT: ExamV2Config = {
       return Math.round(core.reduce((a, s) => a + s.scaled, 0) / Math.max(1, core.length));
     },
   },
-  defaultGoal: 24,
-  goalChoices: [20, 24, 28, 30, 33, 35],
-  goalNotes: {
-    20: "Around the national average",
-    24: "Above average, opens most state schools",
-    28: "Top 10 percent, competitive for selective schools",
-    30: "Top 6 percent, honors programs and scholarships",
-    33: "Top 2 percent, the most selective colleges",
-    35: "Top 1 percent",
-  },
   testLength: "2 hr 45 min",
   copy: {
     heroSubs: [
       "Learn the basics, then drill each skill.",
       "Master each drill first.",
       "Take the full test to see your score.",
-      "Hit your composite goal on a full test.",
-      "Goal hit. Go register for the ACT.",
+      "Check your answers after the test.",
+      "Use your results to pick a topic to review.",
     ],
     sourceLine: "Original passages and questions written to the enhanced ACT format (2025): four choices, 50/45/36/40 questions, Science optional. Not affiliated with ACT, Inc. Score estimates are unofficial.",
     scoreNote: "Section scores are estimates on the 1 to 36 scale from a typical conversion. The composite averages English, Math and Reading; Science is reported on its own, as on the enhanced ACT.",

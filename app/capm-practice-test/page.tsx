@@ -33,7 +33,7 @@ const faqs = [
   },
   {
     q: "What score do I need to pass the CAPM?",
-    a: "PMI does not publish a passing percentage. Your report shows pass or fail plus a rating for each domain: Above Target, Target, Below Target or Needs Improvement. Tigertest scores percent correct on its own practice items, so treat 70 percent as a readiness line and aim for 75 to 80 percent with every domain solid.",
+    a: "PMI does not publish a passing percentage. Your report shows pass or fail plus a rating for each domain: Above Target, Target, Below Target or Needs Improvement. Tigertest shows the percentage of practice questions you got right. Review the breakdown by domain to see what to study next.",
   },
   {
     q: "Is this practice test the same format as the real CAPM?",
@@ -250,7 +250,7 @@ export default function CapmLandingPage() {
             <div>
               <h3 className="text-xl font-semibold text-gray-900 dark:text-gray-50 mb-3">4. Practice the math, then drill your weak areas</h3>
               <p>
-                Cost and schedule variance, CPI and SPI, critical path and float, communication channels and velocity forecasts are quick points if you know the formulas. Tigertest tracks your accuracy by domain, so retake the drill you miss most until you are comfortably over the 70 percent readiness line.
+                Cost and schedule variance, CPI and SPI, critical path and float, communication channels and velocity forecasts are quick points if you know the formulas. Tigertest tracks your accuracy by domain, so repeat the drill where you missed the most questions.
               </p>
             </div>
           </div>

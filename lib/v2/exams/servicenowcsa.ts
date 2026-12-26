@@ -29,13 +29,11 @@ export const SERVICENOWCSA: ExamV2Config = {
     { key: "database", name: "Database and Platform Security", section: "servicenowcsa", domains: ["servicenowcsaDatabase"], blurb: "Tables, references, imports, access controls and CMDB relationships." },
     { key: "migration", name: "Data Migration and Integration", section: "servicenowcsa", domains: ["servicenowcsaMigration"], blurb: "Client and server behavior, configuration migration and validation." },
   ],
-  composite: { name: "Percent correct", min: 0, max: 100, combine: overallPercent },
-  defaultGoal: 80, goalChoices: [70, 75, 80, 85, 90],
-  goalNotes: { 70: "Practice target", 75: "Practice target", 80: "Practice target", 85: "Practice target", 90: "Practice target" },
+  composite: { name: "Percent correct", min: 0, max: 100, unit: "%", combine: overallPercent },
   testLength: "90 minutes",
   copy: {
-    heroSubs: ["Six drills and two practice tests. Start with platform navigation.", "Work through the domain drills and explanations.", "Use Practice Test 1 to check your understanding.", "Review missed concepts before Practice Test 2.", "Practice goals complete. Continue with the official outline and hands-on platform preparation."],
+    heroSubs: ["Six drills and two practice tests. Start with platform navigation.", "Work through the domain drills and explanations.", "Use Practice Test 1 to check your understanding.", "Review missed concepts before Practice Test 2.", "Continue with the official outline and hands-on platform preparation."],
     sourceLine: "Original questions following the January 2026 CSA blueprint. Selected conceptual and applied administration; not exhaustive or hands-on platform assessment. Not affiliated with ServiceNow.",
-    scoreNote: "Percentage correct for study only. ServiceNow does not publish the official cut score. The 80% practice goal is editorial and does not predict certification results. Multiple-select items receive no partial credit.",
+    scoreNote: "Percentage correct for study only. ServiceNow does not publish the official cut score. Practice scores do not predict certification results. Multiple-select items receive no partial credit.",
   },
 };

@@ -160,22 +160,11 @@ export const FI: V2UiTranslation = {
 
   dashboard: {
     tigerAlt: "Tiikerimaskotti",
-
-    goalChangeTitle: "Vaihda tavoitettasi",
-    goalPickHint: "Valitse tavoite. Suunnitelmasi on valmis, kun täysi harjoituskoe yltää siihen.",
-    keepGoal: (goal: number) => `Pidä ${goal}`,
-
-    goalLabel: "Tavoite",
     bestLabel: "Paras",
-    changeGoal: "Vaihda",
-    takeTestToSeeScore: "Tee koko testi nähdäksesi pisteesi",
-    goalHitShort: "Tavoite saavutettu",
-    pointsToGo: (c: number) => `${c} jäljellä`,
 
     stampComplete: "Valmis!",
     stampStartHere: "Aloita tästä",
     stampKeepGoing: "Jatka",
-    stampGoalHit: "Tavoite saavutettu!",
     stampRetake: "Tee uudelleen",
 
     phoneHeading: "Harjoittele taidoittain · puhelimella",
@@ -196,8 +185,6 @@ export const FI: V2UiTranslation = {
     testSubtitleLocked: (shape: string, length: string, heldOut: boolean) =>
       `Premium · ${shape} · ${length}${heldOut ? " · ei koskaan harjoituksissa" : ""}`,
     testInProgress: (sectionName: string, module: number) => `Kesken · ${sectionName}, moduuli ${module}`,
-    testBestHit: (best: number, goal: number) => `Paras ${best} · tavoite ${goal} saavutettu`,
-    testBestToGo: (best: number, goal: number) => `Paras ${best} · vielä ${goal - best} tavoitteeseen ${goal}`,
     attempts: (c: number) => n(c, "yritys", "yritystä"),
     practiceTestN: (i: number) => `Harjoituskoe ${i}`,
 
@@ -245,16 +232,10 @@ export const FI: V2UiTranslation = {
     takeTheTest: "Tee testi",
 
     eyebrow: (examShortName: string, testNumber: number) => `${examShortName} · Harjoituskoe ${testNumber}`,
-    goalReachedEyebrow: "Harjoitustavoite saavutettu",
     fullMarks: "Täydet pisteet!",
-    hitYourGoal: "Saavutit tavoitteesi!",
-    testCompleteGreen: (testNumber: number) =>
-      `Harjoituskoe ${testNumber} on suoritettu. Näet sen muuttuvan vihreäksi yleisnäkymässäsi.`,
+    testComplete: "Harjoituskoe suoritettu!",
     compositeEstimate: (compositeName: string) => `${compositeName}, arvio`,
-    scoreLabelWithGoal: (scoreLabel: string, goal: number) => `${scoreLabel} · tavoite ${goal}`,
-    atYourGoal: "Tavoitteessasi",
     vsLastAttempt: (delta: number) => `${delta >= 0 ? "+" : ""}${delta} edelliseen yritykseen verrattuna`,
-    toYourGoal: (c: number) => `${c} tavoitteeseesi`,
     seeYourProgress: "Katso edistymisesi",
     reviewYourAnswers: "Tarkista vastauksesi",
     untimedNote: "Harjoittelu ilman aikarajaa. Tämä yritys ei jäljitellyt kokeen aikarajaa.",
@@ -302,9 +283,6 @@ export const FI: V2UiTranslation = {
     startADrill: "Aloita harjoitus",
 
     estimatedScore: (examShortName: string) => `Arvioidut ${examShortName}-pisteet`,
-    atYourGoalOf: (goal: string) => `Tavoitteessasi ${goal}`,
-    goalToGo: (goal: string, gap: number, percent: boolean) =>
-      `Tavoite ${goal} · ${percent ? `${gap} prosenttiyksikköä` : gap} jäljellä`,
     sectionToGo: (c: number) => `${c} jäljellä`,
     neededOne: (c: number) => `Vielä ${kys(c)}, niin näet pisteesi.`,
     neededSections: (parts: { needed: number; sectionShortName: string }[]) =>

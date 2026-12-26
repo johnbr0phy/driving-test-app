@@ -3,7 +3,9 @@
 import { takeAchievementCelebration } from "@/lib/achievementCelebration";
 import { Fireworks } from "@/components/Fireworks";
 import { AchievementCelebration } from "@/components/AchievementCelebration";
-import { goalFor } from "@/lib/v2/goals";
+import { testProgress } from "@/lib/v2/testProgress";
+import { examUi } from "@/lib/examUi";
+import { createT, interfaceForTest } from "@/i18n";
 
 import { useEffect, useMemo, useState } from "react";
 import Link from "next/link";
@@ -27,28 +29,26 @@ export function ResultsV2({ exam, testNumber }: { exam: ExamV2Config; testNumber
   const routes = v2Routes(exam);
   const hydrated = useHydration();
   const results = useV2Store((s) => s.results);
-  const savedGoal = useV2Store((s) => s.goals[exam.id]);
-  const goal = goalFor(exam, savedGoal);
   const byId = useMemo(() => getQuestionIndex(exam.id), [exam.id]);
   const history = useMemo(() => resultsForExam(results, exam.id).filter((r) => r.testNumber === testNumber), [results, exam.id, testNumber]);
   const [filter, setFilter] = useState<"wrong" | "all">("all");
   const [open, setOpen] = useState<string | null>(null);
   const [sectionFilter, setSectionFilter] = useState<string>("all");
 
-  const latestResult = history[0];
+  const result: TestResultV2 | undefined = history[0];
+  const progress = result && testProgress(exam, result);
   const [earnedResult, setEarnedResult] = useState<string | null>(null);
   useEffect(() => {
-    if (!hydrated || !latestResult) return;
-    const eventId = `v2:${latestResult.key}:${latestResult.completedAt}`;
-    if (takeAchievementCelebration(eventId) && latestResult.composite >= goal) {
+    if (!hydrated || !result) return;
+    const eventId = `v2:${result.key}:${result.completedAt}`;
+    if (takeAchievementCelebration(eventId) && progress?.complete) {
       setEarnedResult(eventId);
     }
-  }, [hydrated, latestResult, goal]);
-  const earned = !!latestResult && earnedResult === `v2:${latestResult.key}:${latestResult.completedAt}`;
+  }, [hydrated, result, progress?.complete]);
+  const earned = !!result && earnedResult === `v2:${result.key}:${result.completedAt}`;
 
   if (!hydrated) return <div className="p-8 text-center text-gray-600 dark:text-gray-300">{ui.common.loading}</div>;
-  const result: TestResultV2 | undefined = history[0];
-  if (!result) {
+  if (!result || !progress) {
     return (
       <div className="mx-auto w-full max-w-xl px-4 py-12 text-center">
         <h1 className="text-xl font-bold">{t.noResultYet(testNumber)}</h1>
@@ -58,7 +58,11 @@ export function ResultsV2({ exam, testNumber }: { exam: ExamV2Config; testNumber
   }
 
   const previous = history[1];
-  const delta = previous ? result.composite - previous.composite : null;
+  const delta = previous ? Number((progress.score - testProgress(exam, previous).score).toFixed(2)) : null;
+  const fullMarks = exam.id === "timestables" && progress.score === 100;
+  const scoreLabel = exam.copy.scoreLabel ?? t.compositeEstimate(exam.composite.name);
+  const eyebrow = t.eyebrow(exam.shortName, testNumber);
+  const lang = exam.language ?? "en";
   const weakest = [...result.sections]
     .flatMap((s) => Object.entries(s.byDomain).map(([domain, v]) => ({ domain, section: s.section, pct: v.total ? v.correct / v.total : 1, ...v })))
     .filter((d) => d.total > 0)
@@ -73,22 +77,20 @@ export function ResultsV2({ exam, testNumber }: { exam: ExamV2Config; testNumber
 
   return (
     <div className="mx-auto w-full max-w-3xl px-4 py-6 md:py-10">
-      {earned && <Fireworks duration={5000} />}
-      <div className="text-sm font-semibold uppercase tracking-wide text-brand-dark">{t.eyebrow(exam.shortName, testNumber)}</div>
-      {result.composite >= goal ? (
+      {earned && (exam.passPct !== undefined || fullMarks) && <Fireworks duration={5000} />}
+      {progress.complete ? (
         <AchievementCelebration
           examId={exam.id}
           earned={earned}
           headingLevel={1}
           className="mt-4"
-          eyebrow={t.goalReachedEyebrow}
-          title={exam.id === "timestables" ? t.fullMarks : t.hitYourGoal}
-          description={t.testCompleteGreen(testNumber)}
+          eyebrow={eyebrow}
+          title={fullMarks ? t.fullMarks : exam.passPct !== undefined ? createT(interfaceForTest(lang))("dashboard.stampPassed") : t.testComplete}
+          description={t.correctOfTotal(progress.raw, progress.total)}
           detail={
             <>
-              <span className="block text-4xl font-black tabular-nums">{result.composite}{exam.composite.max === 100 ? "%" : ""}</span>
-              <span className="block mt-1">{t.scoreLabelWithGoal(exam.copy.scoreLabel ?? t.compositeEstimate(exam.composite.name), goal)}</span>
-              <span className="block mt-1">{t.atYourGoal}</span>
+              <span className="block text-4xl font-black tabular-nums">{progress.score}{exam.composite.unit}</span>
+              <span className="block mt-1">{scoreLabel}</span>
               {delta !== null && <span className="block mt-1">{t.vsLastAttempt(delta)}</span>}
             </>
           }
@@ -97,21 +99,26 @@ export function ResultsV2({ exam, testNumber }: { exam: ExamV2Config; testNumber
           <a href="#result-breakdown" className="v2-tap flex items-center justify-center rounded-xl px-4 py-2 text-sm font-semibold text-gray-700 dark:text-gray-200">{t.reviewYourAnswers}</a>
         </AchievementCelebration>
       ) : (
-      <div className="mt-2 flex flex-wrap items-end gap-x-6 gap-y-2">
-        <Image src={getTigerAsset(exam.id, result.composite >= goal ? 2 : 4)} alt="" width={80} height={80} className="h-20 w-20 shrink-0 object-contain" />
-        <div>
-          <div className="text-5xl font-black tabular-nums md:text-6xl">{result.composite}</div>
-          <div className="text-sm text-gray-600 dark:text-gray-300">{t.scoreLabelWithGoal(exam.copy.scoreLabel ?? t.compositeEstimate(exam.composite.name), goal)}</div>
-        </div>
-        {delta !== null && (
-          <div className={`rounded-full px-3 py-1 text-sm font-bold ${delta >= 0 ? "bg-green-50 dark:bg-green-950 text-green-700 dark:text-green-300" : "bg-red-50 dark:bg-red-950 text-red-700 dark:text-red-300"}`}>
-            {t.vsLastAttempt(delta)}
+        <>
+          <h1 className="text-sm font-semibold uppercase tracking-wide text-brand-dark">{eyebrow}</h1>
+          <div className="mt-2 flex flex-wrap items-end gap-x-6 gap-y-2">
+            <Image src={getTigerAsset(exam.id, 4)} alt="" width={80} height={80} className="h-20 w-20 shrink-0 object-contain" />
+            <div>
+              <div className="text-5xl font-black tabular-nums md:text-6xl">{progress.score}{exam.composite.unit}</div>
+              <div className="text-sm text-gray-600 dark:text-gray-300">{scoreLabel}</div>
+            </div>
+            {delta !== null && (
+              <div className={`rounded-full px-3 py-1 text-sm font-bold ${delta >= 0 ? "bg-green-50 dark:bg-green-950 text-green-700 dark:text-green-300" : "bg-red-50 dark:bg-red-950 text-red-700 dark:text-red-300"}`}>
+                {t.vsLastAttempt(delta)}
+              </div>
+            )}
+            {exam.passPct !== undefined && (
+              <div className="rounded-full bg-amber-50 px-3 py-1 text-sm font-bold text-amber-800 dark:bg-amber-950 dark:text-amber-300">
+                {examUi(lang).needToPass(exam.passPct)}
+              </div>
+            )}
           </div>
-        )}
-        <div className={`rounded-full px-3 py-1 text-sm font-bold ${result.composite >= goal ? "bg-green-50 dark:bg-green-950 text-green-700 dark:text-green-300" : "bg-amber-50 dark:bg-amber-950 text-amber-800 dark:text-amber-300"}`}>
-          {result.composite >= goal ? t.atYourGoal : t.toYourGoal(goal - result.composite)}
-        </div>
-      </div>
+        </>
       )}
       <p className="mt-2 text-xs text-gray-500 dark:text-gray-400">{exam.copy.scoreNote}</p>
       {result.timing === "untimed" && <p className="mt-1 text-sm font-semibold">{t.untimedNote}</p>}

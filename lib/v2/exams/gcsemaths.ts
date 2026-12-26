@@ -87,26 +87,17 @@ export const GCSEMATHS: ExamV2Config = {
     { key: "geometry", name: "Geometry and Measures", section: "p3", domains: ["gcseGeometry"], blurb: "Angles and polygons, area and perimeter, circles, volume and surface area, Pythagoras, SOH CAH TOA, bearings and transformations. About 15% of the marks.", basicsLocale: "en-GB", basics: ["triangleAngles", "areaPerimeter", "circleBasics", "volume", "pythagorean", "sohcahtoa"] },
     { key: "stats", name: "Probability and Statistics", section: "p3", domains: ["gcseStats"], blurb: "Mean, median, mode and range, frequency tables, pie charts, scatter graphs, probability, two-way tables and Venn diagrams. About 15% of the marks.", basicsLocale: "en-GB", basics: ["meanMedian", "fsmGroupedMean", "readingTable", "probabilityTable"] },
   ],
-  composite: { name: "Overall score", min: 0, max: 100, combine: overallPercent },
+  composite: { name: "Overall score", min: 0, max: 100, unit: "%", combine: overallPercent },
   // Recent Foundation boundaries (out of 240): grade 4 about 142 to 160
   // (59-67%), grade 5 about 175 to 188 (73-78%), varying by board and year.
-  defaultGoal: 65,
-  goalChoices: [50, 60, 65, 75, 80],
-  goalNotes: {
-    50: "50% practice score target, a first step up",
-    60: "60% practice score target, near a grade 4 on some recent papers",
-    65: "65% practice score target, around a grade 4 on recent papers",
-    75: "75% practice score target, around a grade 5, the top Foundation grade",
-    80: "80% practice score target, a safe margin over a grade 5",
-  },
   testLength: "1 hr 45 min",
   copy: {
     heroSubs: [
       "Learn the basics, then drill each topic.",
       "Master each drill first.",
       "Take a full practice test to see your score.",
-      "Hit your goal on the full test.",
-      "Goal hit. You're ready for the real papers.",
+      "Check your answers after the test.",
+      "Use your results to pick a topic to review.",
     ],
     sourceLine: "Based on the DfE GCSE mathematics subject content (2013) and Ofqual's Foundation tier weightings, used by AQA, Pearson Edexcel and OCR. Original questions; not affiliated with any exam board.",
     scoreNote: "Scores here are percent correct. The real papers award marks for working and grade boundaries change by board and year, so treat about 65% as a rough grade 4 and 75% as a rough grade 5. Multi-mark questions here are one final answer.",

@@ -87,23 +87,15 @@ export const ITCILSB2: ExamV2Config = {
     { key: "pronomi", name: "Pronomi e situazioni", section: "strutture", domains: ["itb2Pronomi", "itb2Situazioni"], blurb: "Pronomi e aggettivi, e la frase giusta per ogni situazione." },
   ],
   fromV1: { drills: { lettura: [35301], verbi: [35302], periodo: [35303], pronomi: [35304] } },
-  composite: { name: "Risposte giuste", min: 0, max: 100, combine: overall },
-  defaultGoal: 65,
-  goalChoices: [55, 65, 75, 85],
-  goalNotes: {
-    55: "Vicino alla sufficienza del CILS (11 su 20 per abilità)",
-    65: "Un margine sopra la sufficienza",
-    75: "Solido in lettura e strutture",
-    85: "Ottimo: pronto per il livello successivo",
-  },
+  composite: { name: "Risposte giuste", min: 0, max: 100, unit: "%", combine: overall },
   testLength: "1 h 10 min",
   copy: {
     heroSubs: [
       "Quattro esercitazioni e quattro prove da 50 domande. Comincia dalla comprensione della lettura.",
       "Prendi sicurezza con le esercitazioni, poi fai la prova.",
       "Continua così. Ripassa il congiuntivo e la concordanza dei tempi.",
-      "Raggiungi il tuo obiettivo in tutte le prove.",
-      "Obiettivo raggiunto. Lettura e strutture del CILS B2 non ti fanno più paura.",
+      "Controlla le risposte dopo ogni prova.",
+      "Hai completato tutte le prove. Ripassa gli argomenti più difficili.",
     ],
     sourceLine:
       "Domande originali sul formato CILS DUE-B2 (comprensione della lettura e analisi delle strutture di comunicazione), novembre 2026. Ascolto, produzione scritta e orale non sono inclusi. Non affiliato all'Università per Stranieri di Siena.",

@@ -19,7 +19,7 @@ import { curve } from "../scales";
 // tables' raw-score thresholds (reading 25/50 for 100, GPS 34/70, maths
 // 56/110) at the same fraction of our item counts: an estimate, not an
 // official conversion. The composite is the lowest of the three scaled
-// scores, so a goal of 100 means the expected standard in every subject.
+// scores, so 100 means the expected standard in every subject.
 // Test 2 is held out of the drills.
 const minutes = (n: number) => n * 60;
 
@@ -102,13 +102,6 @@ export const KS2: ExamV2Config = {
     max: 120,
     combine: (sections) => (sections.length ? Math.min(...sections.map((s) => s.scaled)) : 80),
   },
-  defaultGoal: 100,
-  goalChoices: [100, 105, 110],
-  goalNotes: {
-    100: "The expected standard in reading, GPS and maths",
-    105: "Comfortably above the expected standard",
-    110: "A high score in every subject",
-  },
   testLength: "2 hr 4 min",
   copy: {
     scoreLabel: "Lowest subject score",
@@ -117,7 +110,7 @@ export const KS2: ExamV2Config = {
       "One drill at a time. You're doing brilliantly!",
       "Take a practice test to see your score.",
       "Nearly there. Keep practising.",
-      "SATs ready. Well done!",
+      "Use your results to pick a topic to review.",
     ],
     sourceLine: "Follows the Standards and Testing Agency's key stage 2 test frameworks for English reading, grammar, punctuation and spelling, and mathematics. Original questions; not affiliated with the Department for Education or the Standards and Testing Agency.",
     scoreNote: "Each subject is shown as an estimated scaled score from 80 to 120, where 100 is the expected standard. These practice tests are shorter than the real papers and the conversion is our estimate from published STA tables, not an official result. The score shown is your lowest subject.",

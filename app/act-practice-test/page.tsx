@@ -59,7 +59,7 @@ const faqs = [
   },
   {
     q: "What is a good ACT score?",
-    a: "The national average composite is around 20. A 24 is above average and opens most state universities, a 28 is roughly the top 10 percent, and a 30 or higher is competitive for the most selective schools and many scholarships. Set the score your target colleges expect as your goal on the dashboard.",
+    a: "The national average composite is around 20. A 24 is above average and opens most state universities, a 28 is roughly the top 10 percent, and a 30 or higher is competitive for the most selective schools and many scholarships. Check the ACT score range for each college on your list.",
   },
   {
     q: "Why are there two practice tests?",

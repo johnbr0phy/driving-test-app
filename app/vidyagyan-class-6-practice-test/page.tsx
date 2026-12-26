@@ -35,7 +35,7 @@ const faqs = [
   },
   {
     q: "What score is needed for admission?",
-    a: "This app does not provide a current official admission cutoff. The displayed percentage measures only these skills questions. Choose a study goal from 50% to 90%, then review mistakes with a teacher. Selection depends on the official process and requirements, not a Tigertest score.",
+    a: "This app does not provide a current official admission cutoff. The displayed percentage measures only these skills questions. Review any mistakes with a teacher. Selection depends on the official process and requirements, not a Tigertest score.",
   },
   {
     q: "Are both tests and all drills free?",

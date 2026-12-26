@@ -225,14 +225,9 @@ export interface ExamV2Config {
    */
   fromV1?: { drills: Record<string, number[]> };
   /** Composite from the scored sections (scaled, raw and total per section, in exam order). */
-  composite: { name: string; min: number; max: number; combine: (sections: SectionResult[]) => number };
-  /** Default goal for the goal picker. */
-  /** Fixed targets skip the picker and override previously saved goals. */
-  fixedGoal?: number;
-  defaultGoal: number;
-  goalChoices: number[];
-  /** One line under each goal choice, e.g. "Top 25% of test takers". */
-  goalNotes: Record<number, string>;
+  composite: { name: string; min: number; max: number; unit?: "%"; combine: (sections: SectionResult[]) => number };
+  /** Only for exams with a published overall pass percentage on the practice scoring scale. */
+  passPct?: number;
   /** Total test time shown on the test step, e.g. "2 hr 14 min". */
   testLength: string;
   /**
@@ -248,7 +243,7 @@ export interface ExamV2Config {
     benefits: string[];
   };
   copy: {
-    /** Optional guidance shown beside goal selection and dashboard progress. */
+    /** Optional guidance shown alongside dashboard progress. */
     progressNote?: string;
     /** Optional results label replacing the default composite estimate label. */
     scoreLabel?: string;
@@ -262,7 +257,7 @@ export interface ExamV2Config {
 
 /** Text fields only. Sections, tests and drills follow registry order. */
 export type SpanishV2Copy = Pick<ExamV2Config,
-  "name" | "shortName" | "fullName" | "tagline" | "domainLabels" | "goalNotes" | "testLength" | "copy" | "breakNote"
+  "name" | "shortName" | "fullName" | "tagline" | "domainLabels" | "testLength" | "copy" | "breakNote"
 > & {
   compositeName: string;
   sections: Pick<SectionDef, "name" | "shortName" | "directions" | "reference">[];

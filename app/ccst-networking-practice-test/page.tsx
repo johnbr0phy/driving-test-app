@@ -29,7 +29,7 @@ const faqs = [
   },
   {
     q: "What is the passing score for CCST Networking?",
-    a: "Cisco reports the result as Pass or Fail right after the exam and does not publish a passing score. The 80 percent goal on these practice tests is Tigertest's own readiness target, not a Cisco figure.",
+    a: "Cisco reports the result as Pass or Fail right after the exam and does not publish a passing score. Tigertest shows the percentage of practice questions you got right.",
   },
   {
     q: "What is on the CCST Networking exam?",

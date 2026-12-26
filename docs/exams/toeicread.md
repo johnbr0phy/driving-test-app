@@ -12,6 +12,7 @@ held out. Six drills use all Test 1 questions: grammar 15, vocabulary 15,
 completion 16, short texts 14, longer texts 15, multiple texts 25. These six
 teaching groups are editorial subdivisions, not official TOEIC subweights.
 Six drills and two tests give eight completable dashboard steps without Basics.
+Each test step counts as complete after a finished attempt, regardless of score.
 The dashboard banner's shared line makes no pass or readiness claim, so it needs no exam-specific copy.
 
 Scoring uses the identity 0 to 100 table, band 0: practice percent correct,
@@ -20,8 +21,7 @@ shows actual correct/total. New attempts default to four consecutive sittings
 of 25 questions. Each sitting keeps whole passages together, lasts 18 minutes
 45 seconds and has its own score. The next clock starts when the learner starts
 that sitting. The full mock covers all 100 in one 75-minute sitting. Either
-format can be taken untimed. Goals are personal
-practice targets; there is no official score conversion, pass standard,
+format can be taken untimed. There is no official score conversion, pass standard,
 readiness claim or combined Listening and Reading score. Only standard
 Reading Parts 5 to 7 are covered, not Listening, Speaking, Writing, adaptive
 institutional testing or the official paper answer sheet interface.

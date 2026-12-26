@@ -59,7 +59,7 @@ const faqs = [
   },
   {
     q: "What is a good SAT score?",
-    a: "The national average total is usually a little above 1000. Around 1200 puts you in the top quarter of test takers, 1400 in roughly the top 5 percent. The score that matters is the one your target colleges expect, so check their middle 50 percent range and set that as your goal on the dashboard.",
+    a: "The national average total is usually a little above 1000. Around 1200 puts you in the top quarter of test takers, 1400 in roughly the top 5 percent. Check the middle 50 percent SAT range for each college on your list.",
   },
   {
     q: "Why are there two practice tests?",

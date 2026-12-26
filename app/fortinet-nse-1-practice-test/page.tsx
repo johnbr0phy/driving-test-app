@@ -30,7 +30,7 @@ const faqs = [
   },
   {
     q: "How many questions are on the NSE 1 exam, and what is the pass mark?",
-    a: "Fortinet does not publish a question count, time limit or pass mark for the NSE 1 online exam. Each Tigertest practice test is 40 questions in 60 minutes, and the 80 percent goal is our own readiness line, not Fortinet's.",
+    a: "Fortinet does not publish a question count, time limit or pass mark for the NSE 1 online exam. Each Tigertest practice test is 40 questions in 60 minutes.",
   },
   {
     q: "What does the NSE 1 course cover?",

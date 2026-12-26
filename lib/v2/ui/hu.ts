@@ -157,22 +157,11 @@ export const HU: V2UiTranslation = {
 
   dashboard: {
     tigerAlt: "Tigris kabala",
-
-    goalChangeTitle: "Módosítsd a célodat",
-    goalPickHint: "Válassz egy célt. A terved akkor teljesül, amikor egy teljes gyakorló teszten eléred.",
-    keepGoal: (goal: number) => `Marad: ${goal}`,
-
-    goalLabel: "Cél",
     bestLabel: "Legjobb",
-    changeGoal: "Módosítás",
-    takeTestToSeeScore: "Írd meg a teljes tesztet, hogy lásd a pontszámod",
-    goalHitShort: "Cél elérve",
-    pointsToGo: (n: number) => `még ${n}`,
 
     stampComplete: "Kész!",
     stampStartHere: "Kezdd itt",
     stampKeepGoing: "Csak így tovább",
-    stampGoalHit: "Cél elérve!",
     stampRetake: "Írd meg újra",
 
     phoneHeading: "Gyakorolj készségenként · a telefonodon",
@@ -193,8 +182,6 @@ export const HU: V2UiTranslation = {
     testSubtitleLocked: (shape: string, length: string, heldOut: boolean) =>
       `Premium · ${shape} · ${length}${heldOut ? " · sosem szerepel a gyakorlásokban" : ""}`,
     testInProgress: (sectionName: string, module: number) => `Folyamatban · ${sectionName}, ${module}. modul`,
-    testBestHit: (best: number, goal: number) => `Legjobb: ${best} · cél (${goal}) elérve`,
-    testBestToGo: (best: number, goal: number) => `Legjobb: ${best} · még ${goal - best} a célodig (${goal})`,
     attempts: (n: number) => `${n} próbálkozás`,
     practiceTestN: (n: number) => `${n}. gyakorló teszt`,
 
@@ -241,16 +228,10 @@ export const HU: V2UiTranslation = {
     takeTheTest: "Írd meg a tesztet",
 
     eyebrow: (examShortName: string, testNumber: number) => `${examShortName} · ${testNumber}. gyakorló teszt`,
-    goalReachedEyebrow: "Gyakorlási cél elérve",
     fullMarks: "Maximális pontszám!",
-    hitYourGoal: "Elérted a célodat!",
-    testCompleteGreen: (testNumber: number) =>
-      `Kész: ${testNumber}. gyakorló teszt. Nézd meg, ahogy zöldre vált az áttekintésben.`,
+    testComplete: "Elkészültél a gyakorló teszttel!",
     compositeEstimate: (compositeName: string) => `${compositeName} (becslés)`,
-    scoreLabelWithGoal: (scoreLabel: string, goal: number) => `${scoreLabel} · cél: ${goal}`,
-    atYourGoal: "Elérted a célt",
     vsLastAttempt: (delta: number) => `${delta >= 0 ? "+" : ""}${delta} az előző próbálkozáshoz képest`,
-    toYourGoal: (n: number) => `még ${n} a célodig`,
     seeYourProgress: "Nézd meg a haladásod",
     reviewYourAnswers: "Nézd át a válaszaid",
     untimedNote: "Gyakorlás időkorlát nélkül. Ez a próbálkozás nem a vizsga időkorlátjával zajlott.",
@@ -298,9 +279,6 @@ export const HU: V2UiTranslation = {
     startADrill: "Gyakorlás indítása",
 
     estimatedScore: (examShortName: string) => `Becsült ${examShortName} pontszám`,
-    atYourGoalOf: (goal: string) => `Elérted a célod: ${goal}`,
-    goalToGo: (goal: string, gap: number, percent: boolean) =>
-      `Cél: ${goal} · még ${percent ? `${gap} százalékpont` : gap}`,
     sectionToGo: (n: number) => `még ${n}`,
     neededOne: (n: number) => `Még ${n} kérdés, és láthatod a pontszámod.`,
     neededSections: (parts: { needed: number; sectionShortName: string }[]) =>

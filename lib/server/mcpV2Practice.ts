@@ -205,7 +205,6 @@ type UserData = {
     basics?: Record<string, BasicsSkillState>;
     sessions?: Record<string, TestSessionV2>;
     results?: { examId?: string; key?: string; completedAt?: string }[];
-    goals?: Record<string, number>;
   };
 };
 type Pending = { drill: string; questionId: string; optionOrder: number[]; attemptId: string; servedAt: string; targeted: boolean };

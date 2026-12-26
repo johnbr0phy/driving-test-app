@@ -7,7 +7,7 @@ import { percentScale, overallPercent } from "../scales";
 // NSE 2). The certification needs a pass on the online exam presented at the
 // end of the free self-paced course. Fortinet publishes no question count,
 // time limit or pass mark, so the 40 questions in 60 minutes here are
-// Tigertest's pace and the goal is a readiness line. Weighted evenly across
+// Tigertest's pace. Weighted evenly across
 // the ten modules of the course agenda (Fortinet publishes no weights): intro
 // to cybersecurity, threat landscape, social engineering, malware,
 // cryptography and PKI, secure networking, authentication and access control,
@@ -68,26 +68,17 @@ export const FORTINSE: ExamV2Config = {
     { key: "endpoint", name: "Endpoint Security", section: "fcf", domains: ["fcfEndpoint"], blurb: "Hardening and patching, antivirus, EDR and XDR, mobile and IoT devices, encryption and backups." },
     { key: "datacloud", name: "Data, Apps and Cloud", section: "fcf", domains: ["fcfData", "fcfCloud"], blurb: "Classification and DLP, injection and XSS, sanitization, then IaaS, PaaS and SaaS, shared responsibility, VMs, containers and SASE." },
   ],
-  composite: { name: "Percent correct", min: 0, max: 100, combine: overallPercent },
-  defaultGoal: 80,
-  goalChoices: [70, 75, 80, 85, 90],
-  goalNotes: {
-    70: "A first target",
-    75: "Getting there",
-    80: "Ready for the course exam",
-    85: "Strong on every module",
-    90: "Top band",
-  },
+  composite: { name: "Percent correct", min: 0, max: 100, unit: "%", combine: overallPercent },
   testLength: "1 hr",
   copy: {
     heroSubs: [
       "Drill each module, then take a full test.",
       "Master each drill first.",
       "Take Practice Test 1 to see your score.",
-      "Hit your goal on both practice tests.",
-      "Goal hit. Take the NSE 1 course exam.",
+      "Review your answers after each practice test.",
+      "Use your results to pick a topic to review.",
     ],
     sourceLine: "Written to the ten modules of Fortinet's NSE 1 Cybersecurity and Cloud Fundamentals course, which replaced FCF in July 2026. Not affiliated with Fortinet.",
-    scoreNote: "Percent correct. Fortinet's NSE 1 exam comes at the end of its online course, and Fortinet publishes no question count, time limit or pass mark, so the 60-minute clock and the 80 percent goal here are Tigertest's.",
+    scoreNote: "Percent correct. Fortinet's NSE 1 exam comes at the end of its online course, and Fortinet publishes no question count, time limit or pass mark, so Tigertest uses a 60-minute timer for practice.",
   },
 };

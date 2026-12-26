@@ -2,4 +2,6 @@
 
 German practice at `/de/pmp-uebungstest` preserves English IDs, scoring and access. [PMI](https://www.pmi.org/certifications/project-management-pmp) offers PMP in German. The landing remains on index hold with guest samples only.
 
+Japanese practice at `/jp/pmp` shares English question IDs, grading and access. [PMI](https://www.pmi.org/certifications/project-management-pmp) lists Japanese for PMP. The landing remains on index hold.
+
 [PMI lists Korean for PMP](https://www.pmi.org/certifications/project-management-pmp). The Korean overlay preserves English IDs, grading, timing and access. The landing at `/ko/moui-gosa/pmp` is held from search and uses guest questions outside Test 2. Tigertest practice tests have half the official length at the same pace.

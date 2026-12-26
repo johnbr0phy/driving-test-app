@@ -81,3 +81,5 @@ The [California board](https://www.barbercosmo.ca.gov/applicants/national.shtml)
 [Pennsylvania written exam language options](https://www.pearsonvue.com/content/dam/VUE/vue/en/documents/clients/pa-cosmetology-and-barber/203900.pdf#page=11) include Korean. The 200-question Korean state bank uses the same state IDs, forms, scoring and access. Its landing at `/ko/moui-gosa/cosmetology-pa` uses guest samples and is held from search.
 
 [Nevada written exam language options](https://www.pearsonvue.com/content/dam/VUE/vue/en/documents/publications/202900.pdf#page=9) include Korean. The 200-question Korean state bank uses the same state IDs, forms, scoring and access. Its landing at `/ko/moui-gosa/cosmetology-nv` uses guest samples and is held from search.
+
+[Arkansas written exam language options](https://provexam.com/test-information/arkansas-board-of-cosmetology/bulletin.pdf#page=5) include Korean. The 200-question Korean state bank uses the same state IDs, forms, scoring and access. Its landing at `/ko/moui-gosa/cosmetology-ar` uses guest samples and is held from search.

@@ -65,3 +65,5 @@ All three states use the PSI national outline: 75 scored plus 10 unscored questi
 [Pennsylvania written exam language options](https://www.pearsonvue.com/content/dam/VUE/vue/en/documents/clients/pa-cosmetology-and-barber/203900.pdf#page=11) include Korean. The 200-question Korean state bank uses the same state IDs, forms, scoring and access. Its landing at `/ko/moui-gosa/esthetician-pa` uses guest samples and is held from search.
 
 [Nevada written exam language options](https://www.pearsonvue.com/content/dam/VUE/vue/en/documents/publications/202900.pdf#page=9) include Korean. The 200-question Korean state bank uses the same state IDs, forms, scoring and access. Its landing at `/ko/moui-gosa/esthetician-nv` uses guest samples and is held from search.
+
+[Arkansas written exam language options](https://provexam.com/test-information/arkansas-board-of-cosmetology/bulletin.pdf#page=5) include Korean. The 200-question Korean state bank uses the same state IDs, forms, scoring and access. Its landing at `/ko/moui-gosa/esthetician-ar` uses guest samples and is held from search.

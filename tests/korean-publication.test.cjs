@@ -13,7 +13,7 @@ function elements(node) {
   return [node, ...React.Children.toArray(node.props.children).flatMap(elements)];
 }
 
-for (const examId of ["esthetician-nv", "nailtech-nv", "cosmetology-nv", "esthetician-pa", "cosmetology-pa", "nailtech-pa", "esthetician-va", "nailtech-va", "barber-va", "cosmetology-va", "esthetician-mi", "nailtech-mi", "barber-mi", "cosmetology-mi", "barber-tx", "esthetician-tx", "nailtech-tx", "cosmetology-tx", "esthetician-ca", "nailtech-ca", "barber-ca", "cosmetology-ca", "awsscs", "cisa", "awsdea", "awssoa", "pl300", "sc300", "az305", "dp700", "ai200"]) {
+for (const examId of ["esthetician-ar", "nailtech-ar", "cosmetology-ar", "esthetician-nv", "nailtech-nv", "cosmetology-nv", "esthetician-pa", "cosmetology-pa", "nailtech-pa", "esthetician-va", "nailtech-va", "barber-va", "cosmetology-va", "esthetician-mi", "nailtech-mi", "barber-mi", "cosmetology-mi", "barber-tx", "esthetician-tx", "nailtech-tx", "cosmetology-tx", "esthetician-ca", "nailtech-ca", "barber-ca", "cosmetology-ca", "awsscs", "cisa", "awsdea", "awssoa", "pl300", "sc300", "az305", "dp700", "ai200"]) {
   test(examId + " Korean landing sends guests to Korean practice and exposes only free samples", async t => {
     const exam = getExamById(examId);
     const path = exam.translations.ko.landingPath;

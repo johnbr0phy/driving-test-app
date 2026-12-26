@@ -1,3 +1,4 @@
+import { PracticeReview } from "@/components/exam/PracticeReview";
 import { shareImageUrl } from "@/lib/shareImageUrl";
 import { Metadata } from "next";
 import { notFound, permanentRedirect } from "next/navigation";
@@ -337,6 +338,7 @@ export default async function StateDMVPracticeTestPage({
           <h1 className="text-3xl md:text-4xl lg:text-5xl font-bold text-gray-900 dark:text-gray-50 mb-6">
             {landingInfo.seo?.h1 ?? `Free ${state.name} Permit Practice Test 2027`}
           </h1>
+          <PracticeReview examId={`dmv-${state.code.toLowerCase()}`} lang="en" />
           <p className="text-lg md:text-xl text-gray-700 dark:text-gray-200 mb-8 max-w-2xl mx-auto">
             {DMV_FREE_COUNTS.questions} practice questions written from the official {landingInfo.handbookName},{" "}
             {stateQuestionCount} of them on {state.name} law. Free to start, no account needed.

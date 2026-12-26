@@ -1,9 +1,10 @@
+import { PracticeReview } from "@/components/exam/PracticeReview";
 import { ExamLandingHeroClient } from "@/components/exam/ExamLandingHeroClient";
 import { RichTextStatic } from "@/components/v2/richTextNodes";
 import { TopicTryCard, type TryRichNodes } from "@/components/exam/LandingTryQuestion";
 import { pickLandingTryQuestion, type LandingTryQuestion, type TryTopic } from "@/lib/landingTryQuestion";
-import { examBaseLanguage, getExamById, localizeExam } from "@/lib/exams";
-import { getExamV2 } from "@/lib/v2/registry";
+import { examBaseLanguage, getExamById, getExamByPath, localizeExam } from "@/lib/exams";
+import { getExamV2, getExamV2ByPath } from "@/lib/v2/registry";
 import { getTigerAsset } from "@/lib/tigerAssets";
 import type { TestLanguage } from "@/i18n";
 import { stateLandingFamily } from "@/lib/landingState";
@@ -51,9 +52,12 @@ export function ExamLandingHero({
       facts: tryFrom ? "#state-facts" : "#exam-facts",
     } : undefined,
   };
-  return family
+  const content = family
     ? <StateLandingHero key={props.dashboardHref} {...hero} familyId={family.id} language={props.lang ?? examBaseLanguage(family)} />
     : <ExamLandingHeroClient key={props.dashboardHref} {...hero} />;
+  const id = tryFrom?.examId ?? q?.examId ?? getExamByPath(props.dashboardHref)?.id ?? getExamV2ByPath(props.dashboardHref)?.id;
+  const review = PracticeReview({ examId: id, lang: props.lang });
+  return review ? <>{review}{content}</> : content;
 }
 
 // Keep the badge to one short, localized topic. Never use an internal key.

@@ -1,0 +1,1602 @@
+{
+  "PL300-GET-001": {
+    "question": "Microsoft empfiehlt in Power BI standardmäßig den Speichermodus „Import“. Wann empfiehlt Microsoft stattdessen DirectQuery?",
+    "optionA": "Die Daten ändern sich schneller, als sie aktualisiert werden können",
+    "optionB": "Visuals müssen möglichst schnell reagieren",
+    "optionC": "Die Quelle ist ein Ordner mit CSV-Dateien auf einem freigegebenen Laufwerk",
+    "optionD": "Das Modell benötigt berechnete Datumstabellen",
+    "explanation": "Microsoft empfiehlt zunächst den Import und rät zu DirectQuery, wenn sich die Daten selbst für die höchste geplante Aktualisierungshäufigkeit beim Import zu oft ändern. Beim Import reagieren Visuals meist schneller."
+  },
+  "PL300-GET-002": {
+    "question": "In Power BI Desktop wurde eine Tabelle von DirectQuery auf „Import“ umgestellt. Was passiert, wenn du sie zurückstellen möchtest?",
+    "optionA": "Nach der nächsten Aktualisierung wechselt sie zurück",
+    "optionB": "Eine Rückkehr zu DirectQuery ist nicht möglich",
+    "optionC": "Sie wechselt ohne Datenverlust zu DirectQuery zurück",
+    "optionD": "Bis zur erneuten Veröffentlichung verwendet sie den Modus „Dual“",
+    "explanation": "Wenn du eine Tabelle in Power BI Desktop von DirectQuery auf „Import“ oder „Dual“ umstellst, kannst du sie nicht mehr auf DirectQuery zurückstellen."
+  },
+  "PL300-GET-003": {
+    "question": "Wie beantwortet eine Power BI-Tabelle im Speichermodus „Dual“ eine Abfrage?",
+    "optionA": "Immer per DirectQuery-Abfrage an die Quelle",
+    "optionB": "Nur mit zwischengespeicherten Daten der letzten Aktualisierung",
+    "optionC": "Möglichst aus dem Cache, sonst per Abfrage an die Quelle",
+    "optionD": "Zuerst per Abfrage an die Quelle, dann aus dem Cache",
+    "explanation": "Eine Tabelle im Modus „Dual“ liefert nach Möglichkeit zwischengespeicherte Daten. Andernfalls sendet sie eine DirectQuery-Abfrage an die Quelle. Je nach Abfrage verhält sie sich so wie eine Import- oder eine DirectQuery-Tabelle."
+  },
+  "PL300-GET-004": {
+    "question": "Ein Modell kombiniert Import- und DirectQuery-Faktentabellen. Welcher Speichermodus reduziert eingeschränkte Beziehungen bei gemeinsamen Dimensionen wie „Datum“?",
+    "optionA": "Import",
+    "optionB": "DirectQuery",
+    "optionC": "Liveverbindung",
+    "optionD": "Dual",
+    "explanation": "Wenn du gemeinsame Dimensionstabellen wie „Datum“ und „Kunde“ auf „Dual“ setzt, gibt es weniger eingeschränkte Beziehungen zwischen Import- und DirectQuery-Tabellen. Eine Tabelle im Modus „Dual“ lässt sich mit beiden Arten von Faktentabellen verknüpfen."
+  },
+  "PL300-GET-005": {
+    "question": "Ein DirectQuery-Modell nutzt gemeinsam genutzte Kapazität mit dem standardmäßigen Zeilenlimit. Ein Visual sendet eine Abfrage, die 1.200.000 Zeilen aus der Quelle zurückgibt. Was passiert?",
+    "optionA": "Die Abfrage schlägt mit einer Fehlermeldung fehl",
+    "optionB": "Das Visual zeigt die ersten 1.000.000 Zeilen an",
+    "optionC": "Die Zeilen werden in den Cache importiert",
+    "optionD": "Das Visual stellt die Tabelle auf „Import“ um",
+    "explanation": "In DirectQuery schlägt eine Abfrage fehl, wenn sie oder ein Zwischenergebnis mehr als 1.000.000 Zeilen zurückgibt. Power BI kürzt das Ergebnis nicht und importiert es auch nicht."
+  },
+  "PL300-GET-006": {
+    "question": "Bei einer DirectQuery-Tabelle lässt sich ein Power Query-Schritt nicht in die native Abfrage falten. Was passiert?",
+    "optionA": "Der Schritt wird nach der Quellabfrage lokal ausgeführt",
+    "optionB": "Power Query meldet einen Fehler",
+    "optionC": "Die Tabelle wechselt in den Modus „Import“",
+    "optionD": "Bei jeder Aktualisierung wird der Schritt übersprungen",
+    "explanation": "Bei DirectQuery müssen sich alle Power Query-Schritte in eine einzige native Abfrage falten lassen. Ist das für einen Schritt nicht möglich, tritt ein Fehler auf. Beim Import können Schritte lokal ausgeführt werden."
+  },
+  "PL300-GET-007": {
+    "question": "Alle Tabellen eines Power BI-Modells verwenden DirectQuery. Was braucht das Modell für Analysen nach Jahr, Quartal und Monat?",
+    "optionA": "Die aktivierte Option „Autom. Datum/Uhrzeit“",
+    "optionB": "In Text umgewandelte Datumsspalten",
+    "optionC": "Eine explizit zum Modell hinzugefügte Datumstabelle",
+    "optionD": "Eine ausschließlich in Power Query erstellte Hierarchie",
+    "explanation": "Ein DirectQuery-Modell erhält keine automatische Datumshierarchie und benötigt deshalb eine explizite Datumstabelle. „Autom. Datum/Uhrzeit“ gilt nicht für DirectQuery-Tabellen."
+  },
+  "PL300-GET-008": {
+    "question": "In einem zusammengesetzten Modell fügst du einer DirectQuery-Tabelle eine berechnete Spalte hinzu. Auf welche Spalten darf sie verweisen?",
+    "optionA": "Spalten in beliebigen Tabellen des Modells",
+    "optionB": "Nur Spalten in verknüpften Importtabellen",
+    "optionC": "Über RELATED erreichbare Spalten",
+    "optionD": "Nur Spalten derselben Tabelle",
+    "explanation": "Eine berechnete Spalte einer DirectQuery-Tabelle kann nur auf Spalten derselben Tabelle verweisen. Auf verknüpfte Tabellen kann sie nicht zugreifen."
+  },
+  "PL300-GET-009": {
+    "question": "Welchen Speichermodus verwendet eine berechnete Tabelle in Power BI immer?",
+    "optionA": "Import",
+    "optionB": "DirectQuery",
+    "optionC": "Dual",
+    "optionD": "Den Modus ihrer Quelltabelle",
+    "explanation": "Eine berechnete Tabelle wird immer importiert, unabhängig vom Speichermodus der Tabellen, aus denen sie erstellt wurde."
+  },
+  "PL300-GET-010": {
+    "question": "Eine berechnete Tabelle basiert auf der DirectQuery-Tabelle „Sales“. Welche Werte aus „Sales“ zeigt sie an?",
+    "optionA": "Bei jeder Abfrage die Livewerte",
+    "optionB": "Die Werte zum Zeitpunkt der letzten Aktualisierung",
+    "optionC": "Die beim Öffnen des Berichts zwischengespeicherten Werte",
+    "optionD": "Die Werte der letzten Änderung an der Quelle",
+    "explanation": "Eine berechnete Tabelle wird immer importiert. Basiert sie auf einer DirectQuery-Tabelle, zeigt sie daher den Stand der letzten Aktualisierung statt der Livewerte."
+  },
+  "PL300-GET-011": {
+    "question": "Ein zusammengesetztes Modell sendet Abfragen an zwei verschiedene Quellen. Warum sehen die Administratoren einer Quelle möglicherweise Daten, die sie normalerweise nicht lesen dürfen?",
+    "optionA": "Gatewayprotokolle geben die Ergebnisse aller Benutzer frei",
+    "optionB": "Zusammengesetzte Modelle ignorieren die Berechtigungen jeder Quelle",
+    "optionC": "Abfragen können Werte aus der anderen Quelle enthalten",
+    "optionD": "Importtabellen werden in jede Quelle kopiert",
+    "explanation": "In einem zusammengesetzten Modell kann eine Abfrage an eine Quelle Werte enthalten, die aus einer anderen Quelle stammen. So können die Administratoren der ersten Quelle Daten sehen, für die sie keine Leseberechtigung haben."
+  },
+  "PL300-GET-012": {
+    "question": "Wie viele Zeilen liest Power Query standardmäßig bei der Spaltenprofilerstellung?",
+    "optionA": "Die ersten 200 Zeilen",
+    "optionB": "Die ersten 10.000 Zeilen",
+    "optionC": "Das gesamte Dataset",
+    "optionD": "Die ersten 1.000 Zeilen",
+    "explanation": "Die Spaltenprofilerstellung verwendet standardmäßig die ersten 1.000 Zeilen. Über die Statusmeldung unten links kannst du auf das gesamte Dataset umstellen."
+  },
+  "PL300-GET-013": {
+    "question": "In Power Query zeigt die Spaltenqualität keine Fehler an, obwohl weit unten in einer großen Tabelle Fehler vorkommen. Was solltest du ändern?",
+    "optionA": "Das Profil für das gesamte Dataset erstellen",
+    "optionB": "Unter „Ansicht“ das Spaltenprofil aktivieren",
+    "optionC": "Unter „Start“ die Vorschau aktualisieren",
+    "optionD": "Den Schritt „Geänderter Typ“ entfernen",
+    "explanation": "Die Profilerstellung berücksichtigt standardmäßig die ersten 1.000 Zeilen und übersieht daher Fehler weiter unten. Stelle über die Statusmeldung unten links auf das gesamte Dataset um."
+  },
+  "PL300-GET-014": {
+    "question": "Eine Spalte enthält die Werte A, A, B und C. Was zeigt die Spaltenverteilung in Power Query an?",
+    "optionA": "4 verschiedene, 2 nur einmal vorkommende Werte",
+    "optionB": "3 verschiedene, 2 nur einmal vorkommende Werte",
+    "optionC": "2 verschiedene, 3 nur einmal vorkommende Werte",
+    "optionD": "3 verschiedene, 1 nur einmal vorkommender Wert",
+    "explanation": "„Distinct“ zählt die verschiedenen Werte (A, B und C ergeben 3). „Unique“ zählt die Werte, die nur einmal vorkommen (B und C ergeben 2)."
+  },
+  "PL300-GET-015": {
+    "question": "Was bewirkt ein Fehler auf Schrittebene in Power Query?",
+    "optionA": "In jeder betroffenen Zelle erscheint „Error“",
+    "optionB": "Zeilen ohne Fehler werden geladen",
+    "optionC": "Die Abfrage wird nicht geladen",
+    "optionD": "Fehlerhafte Werte werden durch null ersetzt",
+    "explanation": "Ein Fehler auf Schrittebene verhindert das Laden der Abfrage. Bei einem Fehler auf Zellebene wird die Abfrage geladen und in der betroffenen Zelle steht „Error“."
+  },
+  "PL300-GET-016": {
+    "question": "Nach einer Typänderung steht in einigen Power Query-Zellen „Error“, aber der Schritt selbst funktioniert. Was passiert mit der Abfrage?",
+    "optionA": "Der Ladevorgang bricht ab",
+    "optionB": "Alle Zeilen nach dem ersten Fehler werden übersprungen",
+    "optionC": "Die Abfrage kehrt zum vorherigen Schritt zurück",
+    "optionD": "Sie wird weiterhin geladen",
+    "explanation": "Hier liegt ein Fehler auf Zellebene vor. Die Abfrage wird geladen und in der Zelle erscheint „Error“. Ein Fehler auf Schrittebene dagegen verhindert das Laden."
+  },
+  "PL300-GET-017": {
+    "question": "Welcher Power Query-Fehler tritt auf, wenn eine Abfrage Quellen mit unvereinbaren Datenschutzebenen kombiniert?",
+    "optionA": "Formula.Firewall",
+    "optionB": "DataSource.Error",
+    "optionC": "Expression.Error",
+    "optionD": "DataFormat.Error",
+    "explanation": "Der Fehler Formula.Firewall tritt auf, wenn eine Abfrage Datenquellen kombiniert, deren Datenschutzebenen sich nicht miteinander vereinbaren lassen."
+  },
+  "PL300-GET-018": {
+    "question": "Welche beiden Quellen können gemäß den Datenschutzebenen von Power Query dieselbe Firewallpartition nutzen?",
+    "optionA": "Zwei private Quellen",
+    "optionB": "Zwei Organisationsquellen",
+    "optionC": "Eine öffentliche Quelle und eine Organisationsquelle",
+    "optionD": "Eine Organisationsquelle und eine private Quelle",
+    "explanation": "Nur zwei öffentliche Quellen oder zwei Organisationsquellen können sich eine Firewallpartition teilen. Bei zwei privaten Quellen ist das nicht möglich."
+  },
+  "PL300-GET-019": {
+    "question": "Eine CSV-Datei und eine SQL-Tabelle haben beide die Datenschutzebene „Privat“. Bei welcher Einstellung kann Power Query zur Optimierung einer Zusammenführung CSV-Zeilen an SQL senden?",
+    "optionA": "Abfragefaltung deaktiviert, Datenschutzebenen ignoriert",
+    "optionB": "Abfragefaltung aktiviert, Datenschutzebenen erzwungen",
+    "optionC": "Abfragefaltung aktiviert, Datenschutzebenen ignoriert",
+    "optionD": "Abfragefaltung deaktiviert, Datenschutzebenen erzwungen",
+    "explanation": "Wenn du die Datenschutzebenen ignorierst, deaktivierst du die Datenschutzfirewall. Bei der Abfragefaltung können dann CSV-Werte in die SQL-Anweisung für den Join eingebettet werden."
+  },
+  "PL300-GET-020": {
+    "question": "Eine Abfrage in Power Query kombiniert zwei Quellen. Die Datenschutzebenen werden ignoriert. Was kann dann passieren?",
+    "optionA": "Kein Schritt wird mehr in die Quellabfrage gefaltet",
+    "optionB": "Die Anmeldeinformationen beider Quellen werden gelöscht",
+    "optionC": "Die Aktualisierung des Modells im Dienst wird blockiert",
+    "optionD": "Die Abfragefaltung kann Daten einer Quelle an die andere senden",
+    "explanation": "Bei deaktivierter Datenschutzfirewall können Daten während der Abfragefaltung ungeprüft von einer Quelle an eine andere gelangen."
+  },
+  "PL300-GET-021": {
+    "question": "Welche Option gibt es für die vorgeschlagenen Werte eines Power Query-Parameters NICHT?",
+    "optionA": "Wertebereich",
+    "optionB": "Beliebiger Wert",
+    "optionC": "Liste von Werten",
+    "optionD": "Abfrage",
+    "explanation": "Du kannst „Beliebiger Wert“, eine Liste von Werten oder eine Abfrage auswählen, die eine Liste ausgibt. Einen Wertebereich kannst du nicht einstellen."
+  },
+  "PL300-GET-022": {
+    "question": "Ein Power Query-Parameter verwendet die Option „Abfrage“ für vorgeschlagene Produktnamen. Was muss die Abfrage zurückgeben?",
+    "optionA": "Eine einspaltige Tabelle",
+    "optionB": "Eine Liste mit Namen",
+    "optionC": "Einen Datensatz mit Namensfeldern",
+    "optionD": "Einen durch Kommas getrennten Textwert",
+    "explanation": "Die Einstellung „Abfrage“ erwartet eine Liste. Auch eine Tabelle mit nur einer Spalte ist eine Tabelle."
+  },
+  "PL300-GET-023": {
+    "question": "Du wählst für eine Power Query-Abfrage mit zwei Parametern „Funktion erstellen“ aus. Was wird aus den Parametern?",
+    "optionA": "Variablen im Funktionskörper",
+    "optionB": "Feste Werte innerhalb der Funktion",
+    "optionC": "Argumente der erstellten Funktion",
+    "optionD": "Filter für die Ausgabe der Funktion",
+    "explanation": "Wenn du bei einer Abfrage mit Parametern „Funktion erstellen“ auswählst, werden diese Parameter zu Argumenten der Funktion."
+  },
+  "PL300-GET-024": {
+    "question": "Welche Einstellung in Power Query ermöglicht es dir, einen Parameter als Wert in einem Zeilenfilter auszuwählen?",
+    "optionA": "„Erforderlich“ unter „Parameter verwalten“",
+    "optionB": "„Laden aktivieren“ für den Parameter",
+    "optionC": "Typ „Beliebig“ unter „Parameter verwalten“",
+    "optionD": "„Immer zulassen“ auf der Registerkarte „Ansicht“",
+    "explanation": "Du kannst einen Parameter als Filterwert auswählen, sobald du auf der Registerkarte „Ansicht“ in der Gruppe „Parameter“ die Option „Immer zulassen“ ausgewählt hast."
+  },
+  "PL300-TRN-001": {
+    "question": "Wie viele Nachkommastellen speichert der Datentyp „Feste Dezimalzahl“ in Power Query?",
+    "optionA": "Vier",
+    "optionB": "Zwei",
+    "optionC": "Sechs",
+    "optionD": "Fünfzehn",
+    "explanation": "„Feste Dezimalzahl“ speichert vier Nachkommastellen und ist immer exakt. Die Genauigkeit von 15 Stellen gehört zum Gleitkommatyp „Dezimalzahl“."
+  },
+  "PL300-TRN-002": {
+    "question": "Warum kann es in einer Power Query-Spalte vom Typ „Dezimalzahl“ zu kleinen Genauigkeitsabweichungen kommen?",
+    "optionA": "Fest vorgegebene vier Nachkommastellen",
+    "optionB": "Gleitkommadarstellung mit 15 Stellen Genauigkeit",
+    "optionC": "Speicherung der Werte als Zeichenfolgen",
+    "optionD": "Rundung auf die nächste ganze Zahl",
+    "explanation": "„Dezimalzahl“ ist ein Gleitkommatyp mit 15 Stellen Genauigkeit. Bei manchen Dezimalwerten kommt es daher zu kleinen Abweichungen. Der Typ „Feste Dezimalzahl“ ist exakt."
+  },
+  "PL300-TRN-003": {
+    "question": "Wie viele Zeilen liest Power Query bei CSV-, Excel- und Textdateien, um Spaltentypen und Überschriften zu erkennen?",
+    "optionA": "Die ersten 1.000 Zeilen",
+    "optionB": "Die ersten 100 Zeilen",
+    "optionC": "Die ersten 200 Zeilen",
+    "optionD": "Alle Zeilen der Datei",
+    "explanation": "Bei CSV-, Excel- und Textdateien erkennt Power Query Spaltentypen und Überschriften anhand der ersten 200 Zeilen. Die Zahl von 1.000 Zeilen bezieht sich auf die Spaltenprofilerstellung."
+  },
+  "PL300-TRN-004": {
+    "question": "Beim Herstellen einer Verbindung mit einer CSV-Datei läuft die automatische Typerkennung. Welche Schritte fügt sie in welcher Reihenfolge hinzu?",
+    "optionA": "Geänderter Typ, dann höher gestufte Header",
+    "optionB": "Quelle, dann erkannter Typ",
+    "optionC": "Höher gestufte Header, dann entfernte Spalten",
+    "optionD": "Höher gestufte Header, dann geänderter Typ",
+    "explanation": "Die automatische Typerkennung fügt zuerst den Schritt „Höher gestufte Header“ und danach den Schritt „Geänderter Typ“ hinzu."
+  },
+  "PL300-TRN-005": {
+    "question": "Eine Power Query-Spalte vom Typ „Datum/Uhrzeit/Zeitzone“ wird in das Power BI-Modell geladen. Welchen Typ erhält sie?",
+    "optionA": "Datum/Uhrzeit",
+    "optionB": "Datum",
+    "optionC": "Text",
+    "optionD": "Datum/Uhrzeit/Zeitzone",
+    "explanation": "Beim Laden in das Modell wird eine Spalte vom Typ „Datum/Uhrzeit/Zeitzone“ in „Datum/Uhrzeit“ umgewandelt."
+  },
+  "PL300-TRN-006": {
+    "question": "Eine Power Query-Spalte vom Typ „Dauer“ wird in das Power BI-Modell geladen. Welchen Typ erhält sie?",
+    "optionA": "Text",
+    "optionB": "Dezimalzahl",
+    "optionC": "Ganze Zahl",
+    "optionD": "Uhrzeit",
+    "explanation": "Beim Laden in das Modell wird eine Spalte vom Typ „Dauer“ in „Dezimalzahl“ umgewandelt."
+  },
+  "PL300-TRN-007": {
+    "question": "Datumsangaben liegen als Text im Format Tag/Monat/Jahr vor, aber deine Windows-Regionseinstellung erwartet zuerst den Monat. Welche Power Query-Option konvertiert die Angaben korrekt?",
+    "optionA": "Typ in „Datum/Uhrzeit“ ändern",
+    "optionB": "Datentyp erkennen",
+    "optionC": "Typ mit Gebietsschema ändern",
+    "optionD": "Werte ersetzen",
+    "explanation": "Wenn du den Typ mit Gebietsschema änderst, kannst du das Gebietsschema auswählen, in dem der Text geschrieben wurde. So wird Tag/Monat/Jahr auch dann richtig gelesen, wenn dein eigenes Gebietsschema den Monat zuerst erwartet."
+  },
+  "PL300-TRN-008": {
+    "question": "Für eine Power Query-Spalte wurde kein Datentyp explizit festgelegt. Welchen Typ hat sie?",
+    "optionA": "Text",
+    "optionB": "Binär",
+    "optionC": "Datensatz",
+    "optionD": "Beliebig",
+    "explanation": "Eine Spalte ohne expliziten Datentyp hat den Typ „Beliebig“. Microsoft empfiehlt, diesen Typ in der Abfrageausgabe zu vermeiden."
+  },
+  "PL300-TRN-009": {
+    "question": "Du wählst bei einer Power Query-Abfrage „Verweis“ aus. Wie hängt die neue Abfrage mit der ursprünglichen zusammen?",
+    "optionA": "Sie geht vom Ergebnis der ursprünglichen Abfrage aus",
+    "optionB": "Sie kopiert alle Schritte der ursprünglichen Abfrage",
+    "optionC": "Sie läuft unabhängig von der ursprünglichen Abfrage",
+    "optionD": "Sie ersetzt die ursprüngliche Abfrage im Modell",
+    "explanation": "„Verweis“ erstellt eine Abfrage, die vom Ergebnis der ursprünglichen Abfrage ausgeht. Spätere Änderungen am Original fließen deshalb in die neue Abfrage ein. „Duplizieren“ kopiert alle Schritte."
+  },
+  "PL300-TRN-010": {
+    "question": "Warum lässt sich eine Power Query-Abfrage für eine Excel-Arbeitsmappe nicht falten?",
+    "optionA": "Excel-Arbeitsblätter haben keine Primärschlüssel",
+    "optionB": "Excel hat keine Abfrage-Engine",
+    "optionC": "Excel benötigt ein Gateway für die Abfragefaltung",
+    "optionD": "Die Arbeitsmappe enthält über 200 Zeilen",
+    "explanation": "CSV- und Excel-Dateien haben keine Abfrage-Engine. Deshalb lassen sich Abfragen für diese Dateien nicht falten."
+  },
+  "PL300-TRN-011": {
+    "question": "Welcher Power Query-Schritt lässt sich bei einer SQL Server-Quelle nicht falten?",
+    "optionA": "Oberste Zeilen beibehalten",
+    "optionB": "Absteigend sortieren",
+    "optionC": "Unterste Zeilen beibehalten",
+    "optionD": "Zeilen filtern",
+    "explanation": "„Unterste Zeilen beibehalten“ lässt sich nicht in SQL falten. Absteigendes Sortieren und das Beibehalten der obersten Zeilen lassen sich beide falten."
+  },
+  "PL300-TRN-012": {
+    "question": "Du benötigst aus der SQL Server-Tabelle „Orders“ die 10 Bestellungen mit dem neuesten „OrderDate“. Die Power Query-Schritte müssen sich falten lassen. Was solltest du tun?",
+    "optionA": "Die untersten 10 Zeilen beibehalten",
+    "optionB": "„OrderDate“ aufsteigend sortieren, dann die untersten Zeilen beibehalten",
+    "optionC": "Eine Indexspalte hinzufügen und dann filtern",
+    "optionD": "„OrderDate“ absteigend sortieren, dann die obersten Zeilen beibehalten",
+    "explanation": "Das Beibehalten der untersten Zeilen lässt sich nicht in SQL falten. Absteigend zu sortieren und danach die obersten Zeilen beizubehalten lässt sich dagegen falten."
+  },
+  "PL300-TRN-013": {
+    "question": "Eine Power Query-Abfrage enthält sowohl faltbare als auch nicht faltbare Schritte. Wohin gehören die nicht faltbaren Schritte?",
+    "optionA": "Hinter die faltbaren Schritte",
+    "optionB": "Vor die faltbaren Schritte",
+    "optionC": "In eine separate Abfrage, auf die verwiesen wird",
+    "optionD": "Ganz an den Anfang der Abfrage",
+    "explanation": "Nicht faltbare Schritte sollten nach den faltbaren Schritten kommen. So erledigt die Quelle zuerst die Arbeit, die sich falten lässt."
+  },
+  "PL300-TRN-014": {
+    "question": "Bei einer SQL Server-Abfrage ist die Option „Native Abfrage anzeigen“ für einen Schritt ausgegraut. Was bedeutet das?",
+    "optionA": "SQL Server kann keine Schritte falten",
+    "optionB": "Der Schritt hat die Abfragefaltung unterbrochen",
+    "optionC": "Der Schritt hat einen Fehler zurückgegeben",
+    "optionD": "Die native Abfrage läuft noch",
+    "explanation": "SQL Server unterstützt die Abfragefaltung. Ist „Native Abfrage anzeigen“ bei einem Schritt ausgegraut, hat dieser Schritt die Abfragefaltung unterbrochen."
+  },
+  "PL300-TRN-015": {
+    "question": "Wann solltest du gemäß den Empfehlungen für Power Query Zeilen filtern und wann sortieren?",
+    "optionA": "Früh sortieren, zuletzt filtern",
+    "optionB": "Zu Beginn filtern und sortieren",
+    "optionC": "Früh filtern, zuletzt sortieren",
+    "optionD": "Am Ende filtern und sortieren",
+    "explanation": "Für Power Query empfiehlt es sich, Zeilen früh zu filtern und aufwendige Vorgänge wie das Sortieren bis zum Schluss aufzuschieben."
+  },
+  "PL300-TRN-016": {
+    "question": "Was bewirkt „Vorherige extrahieren“ bei einem Power Query-Schritt?",
+    "optionA": "Die vorherigen Schritte werden gelöscht",
+    "optionB": "Der Schritt wird in eine Funktion umgewandelt",
+    "optionC": "Der Schritt rückt an den Anfang",
+    "optionD": "Die Abfrage wird in zwei Abfragen aufgeteilt",
+    "explanation": "„Vorherige extrahieren“ teilt eine Abfrage in zwei Abfragen auf. Die ursprüngliche Abfrage verweist danach auf die neue."
+  },
+  "PL300-TRN-017": {
+    "question": "„Customers“ ist die linke Tabelle und „Orders“ die rechte. Welche Join-Art in Power Query liefert Kunden ohne Bestellungen?",
+    "optionA": "Linker Anti-Join",
+    "optionB": "Linker äußerer Join",
+    "optionC": "Rechter Anti-Join",
+    "optionD": "Innerer Join",
+    "explanation": "Ein linker Anti-Join behält nur die Zeilen der linken Tabelle bei, für die es in der rechten Tabelle keine Übereinstimmung gibt."
+  },
+  "PL300-TRN-018": {
+    "question": "Du führst in Power Query zwei Tabellen zusammen und musst alle Zeilen beider Tabellen behalten. Welche Join-Art passt?",
+    "optionA": "Linker äußerer Join",
+    "optionB": "Vollständiger äußerer Join",
+    "optionC": "Innerer Join",
+    "optionD": "Rechter äußerer Join",
+    "explanation": "Ein vollständiger äußerer Join behält alle Zeilen beider Tabellen bei. Ein innerer Join behält nur übereinstimmende Zeilen bei."
+  },
+  "PL300-TRN-019": {
+    "question": "Beim Zusammenführen von „Orders“ und „Products“ in Power Query sollen nur Zeilen zurückgegeben werden, die in beiden Tabellen übereinstimmen. Welche Join-Art passt?",
+    "optionA": "Linker äußerer Join",
+    "optionB": "Rechter Anti-Join",
+    "optionC": "Innerer Join",
+    "optionD": "Vollständiger äußerer Join",
+    "explanation": "Ein innerer Join behält nur übereinstimmende Zeilen bei. Ein vollständiger äußerer Join behält alle Zeilen beider Tabellen bei."
+  },
+  "PL300-TRN-020": {
+    "question": "Welche Join-Art verwendet das Dialogfeld „Zusammenführen“ in Power BI Desktop standardmäßig?",
+    "optionA": "Innerer Join",
+    "optionB": "Vollständiger äußerer Join",
+    "optionC": "Linker Anti-Join",
+    "optionD": "Linker äußerer Join",
+    "explanation": "Im Dialogfeld „Zusammenführen“ in Power BI Desktop ist der linke äußere Join voreingestellt."
+  },
+  "PL300-TRN-021": {
+    "question": "Nach einer Zusammenführung in Power Query steht in jeder Zeile der neuen Spalte „Table“. Wie erhältst du als Nächstes die Felder der rechten Tabelle?",
+    "optionA": "Die Spalte erweitern und die gewünschten Spalten auswählen",
+    "optionB": "Den Typ der Spalte in „Text“ ändern",
+    "optionC": "Die Spalte entfernen und erneut zusammenführen",
+    "optionD": "Die Spalte anhand der Schlüsselspalte pivotieren",
+    "explanation": "Beim Zusammenführen entsteht eine nach der rechten Tabelle benannte Spalte mit Tabellenwerten. Wenn du sie erweiterst, erhältst du die Spalten der rechten Tabelle."
+  },
+  "PL300-TRN-022": {
+    "question": "Zwei beim Zusammenführen in Power Query einander zugeordnete Spalten haben unterschiedliche Namen. Was sollte für korrekte Ergebnisse übereinstimmen?",
+    "optionA": "Der Spaltenname",
+    "optionB": "Der Datentyp",
+    "optionC": "Die Spaltenposition",
+    "optionD": "Die Sortierreihenfolge",
+    "explanation": "Beim Zusammenführen müssen die zugeordneten Spalten denselben Datentyp haben, sonst können die Ergebnisse falsch sein. Die Namen dürfen sich unterscheiden."
+  },
+  "PL300-TRN-023": {
+    "question": "Wie ordnet Power Query beim Anfügen die Spalten der kombinierten Tabellen einander zu?",
+    "optionA": "Nach Spaltenposition",
+    "optionB": "Nach Datentyp",
+    "optionC": "Nach Spaltenüberschrift",
+    "optionD": "Nach dem Schlüssel der ersten Spalte",
+    "explanation": "Beim Anfügen richtet sich die Zuordnung nach der Spaltenüberschrift. Die Position spielt keine Rolle."
+  },
+  "PL300-TRN-024": {
+    "question": "Tabelle A hat eine Spalte „Region“, Tabelle B hat sie nicht. Was steht in den Zeilen von B unter „Region“, nachdem du B an A angefügt hast?",
+    "optionA": "Error",
+    "optionB": "Leerer Text",
+    "optionC": "Der letzte Wert aus „Region“ in A",
+    "optionD": "null",
+    "explanation": "Wenn beim Anfügen eine Spalte in einer Tabelle fehlt, erhalten die Zeilen dieser Tabelle in der betreffenden Spalte den Wert null."
+  },
+  "PL300-TRN-025": {
+    "question": "Was macht der Befehl „Spalten entpivotieren“ in Power Query aus den ausgewählten Spalten?",
+    "optionA": "Die Spalten „Attribut“ und „Wert“",
+    "optionB": "Die Spalten „Name“ und „Wert“",
+    "optionC": "Die Spalten „Schlüssel“ und „Daten“",
+    "optionD": "Die Spalten „Column1“ und „Column2“",
+    "explanation": "„Spalten entpivotieren“ wandelt die ausgewählten Spalten in zwei Spalten mit den Namen „Attribut“ und „Wert“ um."
+  },
+  "PL300-TRN-026": {
+    "question": "In einer Quelle kommt jeden Monat eine neue Monatsspalte hinzu. Welcher Power Query-Befehl entpivotiert bei jeder Aktualisierung auch die neuen Spalten?",
+    "optionA": "Nur ausgewählte Spalten entpivotieren",
+    "optionB": "Andere Spalten entpivotieren",
+    "optionC": "Spalte pivotieren",
+    "optionD": "Transponieren",
+    "explanation": "„Andere Spalten entpivotieren“ erfasst auch Spalten, die später in der Quelle hinzukommen. „Nur ausgewählte Spalten entpivotieren“ erfasst diese nicht."
+  },
+  "PL300-TRN-027": {
+    "question": "Was versucht der Power Query-Befehl „Spalte pivotieren“ im Basismodus mit der Wertespalte zu tun?",
+    "optionA": "Ihre Zeilen zählen",
+    "optionB": "Den ersten Wert beibehalten",
+    "optionC": "Ihre Werte summieren",
+    "optionD": "Sie ohne Aggregation übernehmen",
+    "explanation": "„Spalte pivotieren“ macht aus jedem unterschiedlichen Wert der ausgewählten Spalte eine neue Überschrift und versucht im Basismodus, die Werte der Wertespalte zu summieren."
+  },
+  "PL300-TRN-028": {
+    "question": "Du pivotierst eine Spalte mit „Nicht aggregieren“. Für einige Kombinationen aus Zeile und Spalte gibt es zwei Werte. Was zeigen die betreffenden Zellen an?",
+    "optionA": "Den ersten Wert",
+    "optionB": "Die Summe der Werte",
+    "optionC": "null",
+    "optionD": "Error",
+    "explanation": "Beim Pivotieren mit „Nicht aggregieren“ erscheint in jeder Zelle ein Fehler, für deren Kombination aus Zeile und Spalte mehr als ein Wert vorliegt."
+  },
+  "PL300-TRN-029": {
+    "question": "Was passiert mit den ursprünglichen Spaltenüberschriften, wenn du eine Tabelle in Power Query transponierst?",
+    "optionA": "Sie werden durch „Column1“, „Column2“ usw. ersetzt",
+    "optionB": "Sie werden zur ersten Datenzeile",
+    "optionC": "Sie werden zur ersten Spalte",
+    "optionD": "Sie bleiben als Spaltenüberschriften erhalten",
+    "explanation": "„Transponieren“ verwirft die ursprünglichen Spaltenüberschriften. Die neuen Spalten heißen „Column1“, „Column2“ usw. und haben den Typ „Beliebig“."
+  },
+  "PL300-TRN-030": {
+    "question": "Du fügst der Abfrage „Product“ in Power Query eine Indexspalte als Ersatzschlüssel hinzu. Wie gelangt dieser Schlüssel in die Faktentabelle?",
+    "optionA": "Durch Anfügen an die Faktenabfrage",
+    "optionB": "Durch Zusammenführen mit der Faktenabfrage",
+    "optionC": "Durch Entpivotieren in die Faktenabfrage",
+    "optionD": "Durch Markieren als Datumsschlüssel des Modells",
+    "explanation": "Um einer Dimension einen Ersatzschlüssel zu geben, fügst du in Power Query eine Indexspalte hinzu. Anschließend übernimmst du den Schlüssel durch Zusammenführen mit der Faktenabfrage in die Faktentabelle."
+  },
+  "PL300-TRN-031": {
+    "question": "Eine Faktentabelle enthält Bestellstatus, Zahlungsstatus und Lieferstatus mit jeweils wenigen möglichen Werten. Was empfehlen die Richtlinien zum Sternschema?",
+    "optionA": "Für jeden Status eine eigene Dimensionstabelle erstellen",
+    "optionB": "Alle in eine Spalte entpivotieren",
+    "optionC": "Alle drei in einer Junk-Dimension zusammenfassen",
+    "optionD": "Alle aus dem Modell entfernen",
+    "explanation": "Eine Junk-Dimension fasst viele Attribute mit niedriger Kardinalität wie Bestellstatus und Lieferstatus in einer einzigen Dimensionstabelle zusammen."
+  },
+  "PL300-TRN-032": {
+    "question": "Wohin gehört in einem Sternschema eine Bestellnummer ohne weitere Attribute?",
+    "optionA": "In eine eigene Dimensionstabelle für Bestellungen",
+    "optionB": "In eine Junk-Dimension mit den Statusangaben",
+    "optionC": "In eine Brückentabelle zu „Customer“",
+    "optionD": "Sie bleibt in der Faktentabelle",
+    "explanation": "Eine Bestellnummer ist eine degenerierte Dimension. Sie bleibt ohne eigene Dimensionstabelle in der Faktentabelle."
+  },
+  "PL300-MOD-001": {
+    "question": "Bei einer Aktualisierung in Power BI werden doppelte Werte in die Spalte auf der 1-Seite einer Beziehung geladen. Was passiert?",
+    "optionA": "Die gesamte Datenaktualisierung schlägt fehl",
+    "optionB": "Duplikate werden ohne Hinweis verworfen",
+    "optionC": "Die Beziehung wird zu einer m:n-Beziehung",
+    "optionD": "Nur die Aktualisierung dieser Tabelle schlägt fehl",
+    "explanation": "Werden bei einer Aktualisierung doppelte Werte in die Spalte auf der 1-Seite einer Beziehung geladen, schlägt die gesamte Datenaktualisierung fehl. Der Fehler betrifft damit auch die übrigen Tabellen."
+  },
+  "PL300-MOD-002": {
+    "question": "Welche Kreuzfilterrichtung ist in Power BI bei einer 1:1-Beziehung möglich?",
+    "optionA": "Einzeln",
+    "optionB": "Beide",
+    "optionC": "Einzeln oder Beide",
+    "optionD": "Beide oder Keine",
+    "explanation": "Bei einer 1:1-Beziehung ist nur die Kreuzfilterrichtung „Beide“ möglich."
+  },
+  "PL300-MOD-003": {
+    "question": "„Sales“ hat zwei Beziehungen zu „Date“, eine über „OrderDate“ und eine über „ShipDate“. Wie viele können gleichzeitig aktiv sein?",
+    "optionA": "Zwei",
+    "optionB": "Beliebig viele",
+    "optionC": "Eine",
+    "optionD": "Keine, bis sie markiert werden",
+    "explanation": "Zwischen zwei Tabellen kann nur ein Filterpfad aktiv sein. Die andere Beziehung bleibt inaktiv."
+  },
+  "PL300-MOD-004": {
+    "question": "„Date“ filtert „Sales“ über „OrderDate“ (aktiv) und ist auch mit „ShipDate“ verknüpft (inaktiv). Welche Zeilen zählt COUNTROWS(Sales), wenn im Datenschnitt für „Date“ der April ausgewählt ist?",
+    "optionA": "Im April versandte Bestellungen",
+    "optionB": "Im April aufgegebene und versandte Bestellungen",
+    "optionC": "Im April aufgegebene oder versandte Bestellungen",
+    "optionD": "Im April aufgegebene Bestellungen",
+    "explanation": "Der Datenschnitt filtert „OrderDate“ über die aktive Beziehung. Dieses Measure lässt „ShipDate“ ungefiltert und zählt deshalb auch Bestellungen aus dem April mit, die später versandt wurden."
+  },
+  "PL300-MOD-005": {
+    "question": "Eine Tabelle „Date“ ist über „OrderDate“ (aktiv) und „ShipDate“ (inaktiv) mit „Sales“ verknüpft. Was brauchst du, um den Umsatz nach Versanddatum zu summieren?",
+    "optionA": "Ein eigenes Measure für die Rolle „ShipDate“",
+    "optionB": "Eine zweite aktive Beziehung zu „Date“",
+    "optionC": "Eine berechnete Spalte in der Tabelle „Date“",
+    "optionD": "Einen bidirektionalen Filter für „OrderDate“",
+    "explanation": "Bei inaktiven Beziehungen benötigt jede inaktive Rolle ein eigenes Measure. Zwischen zwei Tabellen kann nur eine Beziehung aktiv sein."
+  },
+  "PL300-MOD-006": {
+    "question": "Berichtsbenutzer müssen ein Visual gleichzeitig nach Bestelldatum und Versanddatum filtern können. Welcher Modellaufbau ermöglicht das?",
+    "optionA": "Eine Datumstabelle mit zwei aktiven Beziehungen",
+    "optionB": "Je eine eigene Datumstabelle für jede Rolle",
+    "optionC": "Eine inaktive Beziehung über „ShipDate“ und ein Measure",
+    "optionD": "Ein Filter in beide Richtungen für die Beziehung zu „Date“",
+    "explanation": "Wenn du für jede Rolle einer Dimension mit mehreren Rollen eine eigene Tabelle lädst, lassen sich Visuals gleichzeitig nach mehreren Rollen filtern. Mit inaktiven Beziehungen geht das innerhalb eines Visuals nicht."
+  },
+  "PL300-MOD-007": {
+    "question": "Du brauchst eine Tabelle „ShipDate“, die die Dimension „Date“ für eine zweite Rolle abbildet. Wie erstellst du sie in Power Query?",
+    "optionA": "„Date“ an sich selbst anfügen",
+    "optionB": "„Date“ mit „Sales“ zusammenführen",
+    "optionC": "Einen Verweis auf die Abfrage „Date“ erstellen",
+    "optionD": "Die Abfrage „Date“ entpivotieren",
+    "explanation": "Mit einer verweisenden Abfrage oder einer berechneten Tabelle kannst du für jede Rolle eine separate Tabelle erstellen. So wird jede Rolle als eigene Tabelle geladen."
+  },
+  "PL300-MOD-008": {
+    "question": "Wann ist eine Beziehung in Power BI eingeschränkt?",
+    "optionA": "Wenn sie nur die Kreuzfilterrichtung „Einzeln“ verwendet",
+    "optionB": "Wenn sie im Modell inaktiv ist",
+    "optionC": "Wenn sie zwei Importtabellen verbindet",
+    "optionD": "Wenn sie eine m:n-Beziehung ist oder Quellgruppen verbindet",
+    "explanation": "Eine Beziehung ist eingeschränkt, wenn sie eine m:n-Beziehung ist oder in einem zusammengesetzten Modell verschiedene Quellgruppen verbindet."
+  },
+  "PL300-MOD-009": {
+    "question": "Was gilt bei einer eingeschränkten Beziehung in Power BI?",
+    "optionA": "Keine leere Zeile für Schlüssel ohne Übereinstimmung",
+    "optionB": "Eine zusätzliche leere Zeile für Schlüssel ohne Übereinstimmung",
+    "optionC": "RELATED liest Werte von der 1-Seite",
+    "optionD": "Nur die Kreuzfilterrichtung „Beide“ ist zulässig",
+    "explanation": "Eine eingeschränkte Beziehung fügt bei Schlüsseln ohne Übereinstimmung keine leere Zeile hinzu. RELATED kann über diese Beziehung keine Werte von der 1-Seite abrufen."
+  },
+  "PL300-MOD-010": {
+    "question": "Bei welcher Beziehung kannst du in Power BI „Referenzielle Integrität annehmen“ verwenden?",
+    "optionA": "Zwei Importtabellen aus derselben Quelle",
+    "optionB": "Zwei DirectQuery-Tabellen derselben Quellgruppe",
+    "optionC": "Import und DirectQuery in beliebigen Quellgruppen",
+    "optionD": "Dual und Import in derselben Datenbank",
+    "explanation": "„Referenzielle Integrität annehmen“ ist nur zwischen DirectQuery-Tabellen derselben Quellgruppe verfügbar. Die Spalte auf der n-Seite darf keine null-Werte enthalten."
+  },
+  "PL300-MOD-011": {
+    "question": "„Referenzielle Integrität annehmen“ ist aktiviert, aber die Schlüssel einiger Faktenzeilen fehlen in der Dimension. Was passiert mit den Summen?",
+    "optionA": "Zeilen ohne Übereinstimmung werden einem leeren Element zugeordnet",
+    "optionB": "Die Aktualisierung scheitert an den fehlenden Schlüsseln",
+    "optionC": "Zeilen ohne Übereinstimmung entfallen und die Summen fallen zu niedrig aus",
+    "optionD": "Die Summen bleiben korrekt, aber die Visuals reagieren langsamer",
+    "explanation": "Bei aktivierter Option „Referenzielle Integrität annehmen“ verwenden native Abfragen INNER JOIN. Dadurch entfallen Zeilen ohne Übereinstimmung und die Ergebnisse fallen zu niedrig aus."
+  },
+  "PL300-MOD-012": {
+    "question": "Welche Verknüpfung verwenden die nativen Power BI-Abfragen an die Datenquelle, wenn „Referenzielle Integrität annehmen“ aktiviert ist?",
+    "optionA": "LEFT OUTER JOIN",
+    "optionB": "FULL OUTER JOIN",
+    "optionC": "CROSS JOIN",
+    "optionD": "INNER JOIN",
+    "explanation": "Bei aktivierter Option „Referenzielle Integrität annehmen“ verwenden native Abfragen einen INNER JOIN anstelle eines äußeren Joins."
+  },
+  "PL300-MOD-013": {
+    "question": "In einem zusammengesetzten Modell erstellst du eine Beziehung zwischen Tabellen aus zwei verschiedenen Quellen. Auf einer Seite ist der Schlüssel eindeutig. Welche Kardinalität legt Power BI fest?",
+    "optionA": "Viele-zu-viele",
+    "optionB": "Eins-zu-viele",
+    "optionC": "Eins-zu-eins",
+    "optionD": "Viele-zu-eins",
+    "explanation": "Eine quellenübergreifende Beziehung in einem zusammengesetzten Modell wird unabhängig von der tatsächlichen Kardinalität als Viele-zu-viele-Beziehung erstellt."
+  },
+  "PL300-MOD-014": {
+    "question": "Vertriebskräfte betreuen mehrere Regionen und jede Region hat mehrere Vertriebskräfte. Was empfiehlt der Leitfaden zum Sternschema als Brücke?",
+    "optionA": "Berechnete Spalte, die beide Namen verknüpft",
+    "optionB": "Faktentabelle ohne Fakten mit den beiden Schlüsseln",
+    "optionC": "Direkte Viele-zu-viele-Beziehung ohne Brücke",
+    "optionD": "Junk-Dimension aus Vertriebskraft und Region",
+    "explanation": "Als Brücke für eine Viele-zu-viele-Beziehung empfiehlt sich eine Faktentabelle ohne Fakten, die nur Schlüssel enthält, etwa für Vertriebskraft und Region."
+  },
+  "PL300-MOD-015": {
+    "question": "Warum benötigt eine sich langsam ändernde Kundendimension vom Typ 2 einen Ersatzschlüssel?",
+    "optionA": "Kundennamen sind nicht eindeutig",
+    "optionB": "Power BI verknüpft nur über ganzzahlige Schlüssel",
+    "optionC": "Der Geschäftsschlüssel wiederholt sich über mehrere Versionen hinweg",
+    "optionD": "Alte Zeilen verlieren ihren Geschäftsschlüssel",
+    "explanation": "Eine sich langsam ändernde Dimension vom Typ 2 enthält für jede Version eine Zeile. Da sich der Geschäftsschlüssel wiederholt, braucht man einen Ersatzschlüssel, um die Versionen zu unterscheiden."
+  },
+  "PL300-MOD-016": {
+    "question": "Du markierst in Power BI eine Tabelle als Datumstabelle. Welche Spalte eignet sich dafür?",
+    "optionA": "Datumsangaben als Text im Format JJJJ-MM-TT",
+    "optionB": "Datumswerte ohne Wochenenden",
+    "optionC": "Ganzzahlige Datumsschlüssel wie 20241231",
+    "optionD": "Eindeutige, lückenlose Datumswerte ohne Leerwerte",
+    "explanation": "Zum Markieren einer Datumstabelle benötigst du eine Spalte vom Typ Datum oder Datum/Uhrzeit mit eindeutigen, lückenlosen Werten ohne Leerwerte."
+  },
+  "PL300-MOD-017": {
+    "question": "Eine Spalte vom Typ Datum/Uhrzeit in einer Datumstabelle enthält meist Mitternacht und in einigen Zeilen 06:00 Uhr. Kannst du damit die Tabelle als Datumstabelle markieren?",
+    "optionA": "Nein, alle Zeilen müssen dieselbe Uhrzeit haben",
+    "optionB": "Ja, wenn die Datumswerte lückenlos sind",
+    "optionC": "Ja, die Uhrzeit wird ignoriert",
+    "optionD": "Nein, Datum/Uhrzeit ist nie zulässig",
+    "explanation": "Eine Spalte vom Typ Datum/Uhrzeit eignet sich zum Markieren einer Datumstabelle, wenn alle Zeilen dieselbe Uhrzeit und eindeutige, lückenlose Datumswerte ohne Leerwerte enthalten."
+  },
+  "PL300-MOD-018": {
+    "question": "Du markierst eine Tabelle als Datumstabelle. Was passiert mit Visuals, die auf der automatischen Datums-/Uhrzeithierarchie ihrer Datumsspalte basieren?",
+    "optionA": "Sie wechseln zur markierten Tabelle",
+    "optionB": "Sie funktionieren nicht mehr richtig",
+    "optionC": "Sie funktionieren unverändert weiter",
+    "optionD": "Sie werden aus dem Bericht gelöscht",
+    "explanation": "Beim Markieren als Datumstabelle wird die integrierte Tabelle für automatische Datums-/Uhrzeitangaben entfernt. Darauf aufbauende Visuals funktionieren deshalb nicht mehr richtig."
+  },
+  "PL300-MOD-019": {
+    "question": "Sales ist über ganzzahlige Schlüssel wie 20241231 mit der Tabelle Calendar verknüpft. Measures nutzen klassische Zeitintelligenzfunktionen wie TOTALYTD. Was musst du mit Calendar tun?",
+    "optionA": "Den Speichermodus auf „Dual“ setzen",
+    "optionB": "Die Schlüssel in Text umwandeln",
+    "optionC": "Als Datumstabelle markieren",
+    "optionD": "Automatische Datums-/Uhrzeitangaben dafür deaktivieren",
+    "explanation": "Eine Datumstabelle muss als solche markiert werden, wenn Measures klassische Zeitintelligenzfunktionen nutzen oder Beziehungen auf ganzzahligen Datumsschlüsseln wie 20241231 beruhen."
+  },
+  "PL300-MOD-020": {
+    "question": "Deine Tabelle Calendar ist über eine Spalte vom Typ Datum mit Sales verknüpft. Wann musst du Calendar trotzdem als Datumstabelle markieren?",
+    "optionA": "Du zeigst eine Datumshierarchie in Visuals an",
+    "optionB": "Du erstellst Calendar als berechnete Tabelle",
+    "optionC": "Du fügst einen relativen Datumsdatenschnitt hinzu",
+    "optionD": "Du verwendest klassische Zeitintelligenzfunktionen",
+    "explanation": "Eine Datumstabelle muss als solche markiert werden, wenn klassische Zeitintelligenzfunktionen zum Einsatz kommen oder Beziehungen auf ganzzahligen Datumsschlüsseln beruhen."
+  },
+  "PL300-MOD-021": {
+    "question": "Was gibt die DAX-Funktion CALENDARAUTO zurück?",
+    "optionA": "Vollständige Jahre, die den Bereich der nicht berechneten Datumswerte abdecken",
+    "optionB": "Nur Datumswerte aus Faktentabellen",
+    "optionC": "Datumswerte von heute bis vor einem Jahr",
+    "optionD": "Jedes Datum zwischen einem von dir angegebenen Start- und Enddatum",
+    "explanation": "CALENDARAUTO ermittelt das früheste und das späteste Datum im Modell und lässt dabei berechnete Spalten und Tabellen außen vor. Die Funktion gibt alle Datumswerte für die gesamten entsprechenden Geschäftsjahre zurück."
+  },
+  "PL300-MOD-022": {
+    "question": "Wann werden berechnete DAX-Spalten ausgewertet und wo werden ihre Werte gespeichert?",
+    "optionA": "Bei der Abfrage, ohne Speicherung",
+    "optionB": "Bei der Aktualisierung, im Modell",
+    "optionC": "Bei der Aktualisierung, in der Datenquelle",
+    "optionD": "Bei der Abfrage, im Zwischenspeicher der Visuals",
+    "explanation": "Berechnete Spalten werden bei der Datenaktualisierung berechnet und im Modell gespeichert. Dadurch wird das Modell größer. Measures werden zum Abfragezeitpunkt berechnet."
+  },
+  "PL300-MOD-023": {
+    "question": "Eine Preisspanne soll in einem Datenschnitt auswählbar sein. Was muss sie im Modell sein?",
+    "optionA": "Measure",
+    "optionB": "Visuelle Berechnung",
+    "optionC": "Spalte",
+    "optionD": "Spalte oder Measure",
+    "explanation": "Ein Wert für einen Datenschnitt, einen Filter oder eine Zeilen- bzw. Spaltenüberschrift muss aus einer Spalte stammen. Measures kannst du nur als Werte in Visuals oder als Filter auf Visualebene verwenden."
+  },
+  "PL300-MOD-024": {
+    "question": "Berichtsnutzer fragen ein Modell über PivotTables mit „In Excel analysieren“ ab. Was muss das Modell für die Werte bereitstellen?",
+    "optionA": "Berechnete Spalten",
+    "optionB": "Implizite Measures",
+    "optionC": "Visuelle Berechnungen",
+    "optionD": "Explizite Measures",
+    "explanation": "Explizite Measures sind erforderlich, wenn Berichtsnutzer das Modell über MDX abfragen, wie es PivotTables bei „In Excel analysieren“ tun."
+  },
+  "PL300-MOD-025": {
+    "question": "In der Leistungsanalyse zeigt ein Visual eine lange Dauer unter „Sonstiges“. Was umfasst diese Zeit?",
+    "optionA": "Vorbereiten von Abfragen oder Warten auf andere Visuals",
+    "optionB": "Ausführen der DAX-Abfrage in der Engine",
+    "optionC": "Zeichnen des Visuals auf dem Bildschirm",
+    "optionD": "Warten auf SQL aus einer DirectQuery-Quelle",
+    "explanation": "„Sonstiges“ erfasst die Zeit, die ein Visual zum Vorbereiten von Abfragen oder zum Warten auf den Abschluss anderer Visuals benötigt."
+  },
+  "PL300-MOD-026": {
+    "question": "Mehrere Visuals laden gleichzeitig. Eines wartet, bis die anderen fertig sind. Welche Dauer steigt in der Leistungsanalyse?",
+    "optionA": "DAX-Abfrage",
+    "optionB": "Sonstiges",
+    "optionC": "Visuelle Anzeige",
+    "optionD": "Direkte Abfrage",
+    "explanation": "Die Wartezeit, bis andere Visuals fertig sind, wird unter „Sonstiges“ erfasst."
+  },
+  "PL300-MOD-027": {
+    "question": "Was kopiert „Abfrage kopieren“ in der Leistungsanalyse bei einem Visual, das auf einer DirectQuery-Tabelle basiert?",
+    "optionA": "JSON-Definition des Visuals",
+    "optionB": "Power Query M-Code der Tabelle",
+    "optionC": "DAX und die Übersetzung in SQL oder KQL",
+    "optionD": "Anzeigezeiten des Visuals",
+    "explanation": "„Abfrage kopieren“ kopiert die DAX-Abfrage des Visuals und bei DirectQuery-Tabellen auch die Übersetzung in SQL oder KQL."
+  },
+  "PL300-MOD-028": {
+    "question": "Die Leistungsanalyse zeichnet gerade auf. Was bewirkt „Visuals aktualisieren“?",
+    "optionA": "Lädt die Daten aus allen Quellen neu",
+    "optionB": "Misst nur die Dauer für das ausgewählte Visual",
+    "optionC": "Leert den Cache für alle Seiten",
+    "optionD": "Misst die Dauer für jedes Visual der aktuellen Seite",
+    "explanation": "Während einer Aufzeichnung misst „Visuals aktualisieren“ im Bereich „Leistungsanalyse“ die Dauer für jedes Visual der aktuellen Seite."
+  },
+  "PL300-DAX-001": {
+    "question": "Sales enthält die numerischen Spalten Cost und Price. [Margin] ist ein Measure. Welchen booleschen Filter kann CALCULATE verwenden?",
+    "optionA": "Sales[Price] > Sales[Cost]",
+    "optionB": "[Margin] > Sales[Cost]",
+    "optionC": "Sales[Price] > [Margin]",
+    "optionD": "[Margin] > 100",
+    "explanation": "Beim Vergleich von Price und Cost stammen beide Spalten aus derselben Tabelle. Ein boolesches Filterargument darf nicht auf das Measure Margin verweisen."
+  },
+  "PL300-DAX-002": {
+    "question": "Eine Zeile eines Visuals ist auf Color = Red gefiltert. Das Measure lautet CALCULATE([Sales], Product[Color] = \"Blue\"). Was zeigt die Zeile an?",
+    "optionA": "Leerwert",
+    "optionB": "Umsatz für Blue",
+    "optionC": "Umsatz für Red",
+    "optionD": "Umsatz für Red und Blue zusammen",
+    "explanation": "Ein CALCULATE-Filter auf einer bereits gefilterten Spalte ersetzt den vorhandenen Filter. Die Zeile zeigt daher den Umsatz für Blue. Mit KEEPFILTERS um den Filter bliebe auch der Filter für Red erhalten."
+  },
+  "PL300-DAX-003": {
+    "question": "Welche Funktion kann den Filterkontext in CALCULATE ändern, aber allein keine Tabelle zurückgeben?",
+    "optionA": "ALL",
+    "optionB": "ALLEXCEPT",
+    "optionC": "REMOVEFILTERS",
+    "optionD": "ALLNOBLANKROW",
+    "explanation": "REMOVEFILTERS entfernt Filter, ohne eine Tabelle zurückzugeben. ALL und seine Varianten geben auch Tabellenobjekte zurück."
+  },
+  "PL300-DAX-004": {
+    "question": "Welches DAX-Measure gibt für jede Produktkategorie ihren Anteil am Gesamtumsatz zurück?",
+    "optionA": "DIVIDE([Sales], CALCULATE([Sales], KEEPFILTERS(Product[Category])))",
+    "optionB": "DIVIDE(CALCULATE([Sales], REMOVEFILTERS(Product[Category])), [Sales])",
+    "optionC": "DIVIDE([Sales], CALCULATE([Sales], VALUES(Product[Category])))",
+    "optionD": "DIVIDE([Sales], CALCULATE([Sales], REMOVEFILTERS(Product[Category])))",
+    "explanation": "Für den Anteil am Gesamtwert teilst du das Measure durch den mit CALCULATE berechneten Wert desselben Measures, wobei REMOVEFILTERS den Filter auf der Gruppierungsspalte entfernt. Vertauschst du die Argumente, teilst du den Gesamtumsatz durch den Kategorieumsatz."
+  },
+  "PL300-DAX-005": {
+    "question": "Datenschnitte filtern Customer nach Country und City. Welche Filter bleiben bei CALCULATE([Sales], ALLEXCEPT(Customer, Customer[Country])) erhalten?",
+    "optionA": "Nur Country",
+    "optionB": "Nur City",
+    "optionC": "Country und City",
+    "optionD": "Weder Country noch City",
+    "explanation": "ALLEXCEPT behält den Filter auf der angegebenen Spalte Country bei und entfernt die anderen Filter auf Customer, darunter den für City."
+  },
+  "PL300-DAX-006": {
+    "question": "In den Zeilen einer Matrix stehen Monate. Ein Datenschnitt für das Jahr ist auf 2026 gesetzt. Welchen Filter entfernt ALLSELECTED in einem Measure der Matrix?",
+    "optionA": "Jahresfilter aus dem Datenschnitt",
+    "optionB": "Monatsfilter aus den Zeilen",
+    "optionC": "Monats- und Jahresfilter zusammen",
+    "optionD": "Gar keinen Filter",
+    "explanation": "ALLSELECTED entfernt die Filter aus den Zeilen und Spalten der aktuellen Abfrage. Andere Filter, etwa aus Datenschnitten, bleiben erhalten."
+  },
+  "PL300-DAX-007": {
+    "question": "Ein Measure verwendet in CALCULATE die Funktion USERELATIONSHIP für die inaktive Beziehung über ShipDate. Was passiert mit der aktiven Beziehung über OrderDate?",
+    "optionA": "Sie bleibt auch für diese Berechnung aktiv",
+    "optionB": "Sie wird aus dem Modell gelöscht",
+    "optionC": "Sie ist für diese Berechnung inaktiv",
+    "optionD": "Sie wird dafür auf beide Filterrichtungen eingestellt",
+    "explanation": "Als Modifizierer in CALCULATE aktiviert USERELATIONSHIP die inaktive Beziehung für diese Berechnung. Die bisher aktive Beziehung wird dabei inaktiv."
+  },
+  "PL300-DAX-008": {
+    "question": "In einer berechneten Spalte ist der Ausdruck in CALCULATE eingebettet. Was macht CALCULATE mit dem Zeilenkontext?",
+    "optionA": "Ignoriert ihn und verwendet die gesamte Tabelle",
+    "optionB": "Behält ihn nur als Zeilenkontext bei",
+    "optionC": "Verwirft ihn nach der ersten Zeile",
+    "optionD": "Wandelt ihn in einen Filterkontext um",
+    "explanation": "In einem Zeilenkontext, etwa in einer berechneten Spalte, wandelt CALCULATE den Zeilenkontext in einen Filterkontext um. Bei einem Measureverweis passiert das automatisch."
+  },
+  "PL300-DAX-009": {
+    "question": "Der Filterkontext enthält sowohl Red als auch Blue. Was gibt SELECTEDVALUE(Product[Color], \"Many\") zurück?",
+    "optionA": "Many",
+    "optionB": "Red",
+    "optionC": "BLANK",
+    "optionD": "Red, Blue",
+    "explanation": "SELECTEDVALUE gibt den Spaltenwert nur zurück, wenn die Filterung genau einen eindeutigen Wert ergibt. Bei zwei Werten wird das alternative Ergebnis zurückgegeben."
+  },
+  "PL300-DAX-010": {
+    "question": "Was gibt DIVIDE(100, 0) in DAX zurück, wenn kein alternatives Ergebnis angegeben ist?",
+    "optionA": "0",
+    "optionB": "BLANK",
+    "optionC": "Unendlich",
+    "optionD": "Fehler",
+    "explanation": "Ist der Nenner null und hast du kein alternatives Ergebnis angegeben, gibt DIVIDE den Wert BLANK zurück."
+  },
+  "PL300-DAX-011": {
+    "question": "Was ergibt BLANK() + 20 in DAX?",
+    "optionA": "BLANK",
+    "optionB": "Fehler",
+    "optionC": "20",
+    "optionD": "0",
+    "explanation": "Bei dieser Addition in DAX wird BLANK wie null behandelt. Daher ergibt BLANK plus 20 den Wert 20."
+  },
+  "PL300-DAX-012": {
+    "question": "Was gibt der Ausdruck 1 & 2 in DAX zurück?",
+    "optionA": "Zahl 3",
+    "optionB": "Zahl 12",
+    "optionC": "Text 3",
+    "optionD": "Text 12",
+    "explanation": "Der Operator & verkettet Werte als Text. Daher gibt 1 & 2 den Text 12 zurück. Dagegen ergibt \"1\" + \"2\" die Zahl 3."
+  },
+  "PL300-DAX-013": {
+    "question": "Eine Umfrage erfasst Bewertungen von 500 zufällig ausgewählten Kunden aus insgesamt 8.000 Kunden. Welche DAX-Funktion schätzt die Standardabweichung anhand der Bewertungsspalte?",
+    "optionA": "STDEV.S",
+    "optionB": "STDEV.P",
+    "optionC": "VAR.S",
+    "optionD": "VAR.P",
+    "explanation": "Die Antworten stammen aus einer Stichprobe der Kunden. Verwende deshalb STDEV.S. STDEV.P geht von der gesamten Grundgesamtheit aus und die VAR-Funktionen geben die Varianz zurück."
+  },
+  "PL300-DAX-014": {
+    "question": "In welchem Bereich darf k bei der DAX-Funktion PERCENTILE.INC liegen?",
+    "optionA": "1 bis 100 einschließlich",
+    "optionB": "0 bis 1 einschließlich",
+    "optionC": "0 bis 100 ausschließlich der Grenzen",
+    "optionD": "Ganze Zahlen von 1 bis 99",
+    "explanation": "PERCENTILE.INC erwartet für k einen Anteil zwischen 0 und 1 einschließlich beider Grenzen, keinen Prozentwert von 1 bis 100."
+  },
+  "PL300-DAX-015": {
+    "question": "TOTALYTD wird ohne Datum für das Jahresende aufgerufen. Welches Datum gilt als Jahresende?",
+    "optionA": "30. Juni",
+    "optionB": "Letztes Datum der Datumstabelle",
+    "optionC": "31. Dezember",
+    "optionD": "In den Berichtsoptionen festgelegtes Datum",
+    "explanation": "Standardmäßig verwendet TOTALYTD den 31. Dezember als Jahresende."
+  },
+  "PL300-DAX-016": {
+    "question": "In einem Modell mit dem Gebietsschema en-US verwendet TOTALYTD eine Datumsspalte. Das Geschäftsjahr beginnt am 1. Juli. Welches Argument für year_end_date passt?",
+    "optionA": "\"7/1\"",
+    "optionB": "\"6/1\"",
+    "optionC": "\"12/31\"",
+    "optionD": "\"6/30\"",
+    "explanation": "Das Geschäftsjahr endet am 30. Juni. TOTALYTD akzeptiert eine Datumszeichenfolge im Gebietsschema des Clients. Für US-Englisch passt daher \"6/30\"."
+  },
+  "PL300-DAX-017": {
+    "question": "Welcher DAX-Ausdruck verschiebt die Datumswerte im aktuellen Kontext um ein Jahr zurück?",
+    "optionA": "DATEADD('Date'[Date], -1, YEAR)",
+    "optionB": "DATEADD('Date'[Date], 1, YEAR)",
+    "optionC": "DATEADD('Date'[Date], -1, \"YEAR\")",
+    "optionD": "DATEADD('Date'[Date], YEAR, -1)",
+    "explanation": "Eine negative Anzahl von Intervallen verschiebt die Datumswerte mit DATEADD zurück. Das Intervall, etwa YEAR, steht ohne Anführungszeichen."
+  },
+  "PL300-DAX-018": {
+    "question": "Wann gibt DATEADD bei einer Datumsspalte einen Fehler zurück?",
+    "optionA": "Die Datumstabelle ist als solche markiert",
+    "optionB": "Die Datumswerte im Kontext bilden keinen lückenlosen Bereich",
+    "optionC": "Das Intervallargument ist auf MONTH gesetzt",
+    "optionD": "Das Visual filtert auch nach Produkt",
+    "explanation": "DATEADD gibt bei einer Datumsspalte einen Fehler zurück, wenn die Datumswerte im aktuellen Kontext keinen zusammenhängenden Bereich bilden."
+  },
+  "PL300-DAX-019": {
+    "question": "Welche Gruppe von Quickmeasures lässt sich in einem DirectQuery-Modell nicht erstellen?",
+    "optionA": "Aggregat pro Kategorie",
+    "optionB": "Filter",
+    "optionC": "Zeitintelligenz",
+    "optionD": "Summen",
+    "explanation": "In einem DirectQuery-Modell kannst du keine Quickmeasures für Zeitintelligenz erstellen."
+  },
+  "PL300-DAX-020": {
+    "question": "Du erstellst in Power BI Desktop ein Quickmeasure. Wo kannst du den generierten DAX-Code sehen und bearbeiten?",
+    "optionA": "Nur im Dialogfeld für Quickmeasures",
+    "optionB": "Leistungsanalyse",
+    "optionC": "Power Query-Editor",
+    "optionD": "Formelleiste",
+    "explanation": "Der für ein Quickmeasure generierte DAX-Code erscheint in der Formelleiste. Dort kannst du ihn bearbeiten."
+  },
+  "PL300-DAX-021": {
+    "question": "Ein Modell enthält eine Berechnungsgruppe. Welche Modelleinstellung muss aktiviert sein?",
+    "optionA": "Implizite Measures unterbinden",
+    "optionB": "Automatische Datums-/Uhrzeitangaben",
+    "optionC": "Referenzielle Integrität annehmen",
+    "optionD": "Als Datumstabelle markieren",
+    "explanation": "Zum Erstellen einer Berechnungsgruppe musst du „Implizite Measures unterbinden“ aktivieren, da Berechnungselemente nur für explizite Measures gelten."
+  },
+  "PL300-DAX-022": {
+    "question": "Welche DAX-Funktion steht in einem Berechnungselement für das jeweilige Measure, auf das es angewendet wird?",
+    "optionA": "SELECTEDVALUE",
+    "optionB": "SELECTEDMEASURE",
+    "optionC": "ISSELECTEDMEASURE",
+    "optionD": "CURRENTGROUP",
+    "explanation": "Ein Berechnungselement verwendet SELECTEDMEASURE als Platzhalter für das jeweilige Measure, auf das es angewendet wird."
+  },
+  "PL300-DAX-023": {
+    "question": "Ein Modell enthält zwei Berechnungsgruppen. Was bestimmt, in welcher Reihenfolge sie angewendet werden?",
+    "optionA": "Ordnungszahl jedes Elements",
+    "optionB": "Reihenfolge im Bereich „Daten“",
+    "optionC": "Eigenschaft „Rangfolge“",
+    "optionD": "Alphabetische Reihenfolge der Namen",
+    "explanation": "Bei mehreren Berechnungsgruppen im Modell bestimmt die Eigenschaft „Rangfolge“ die Reihenfolge ihrer Anwendung. Die Ordnungszahl sortiert die Elemente innerhalb einer Gruppe."
+  },
+  "PL300-DAX-024": {
+    "question": "Worauf kann sich eine visuelle Berechnung in Power BI beziehen?",
+    "optionA": "Auf jede Spalte im Modell",
+    "optionB": "Auf Measures beliebiger Tabellen",
+    "optionC": "Auf Spalten in Tabellen mit Bezug zum Visual",
+    "optionD": "Auf Felder und Berechnungen in diesem Visual",
+    "explanation": "Eine visuelle Berechnung wird im Visual gespeichert und kann nur auf Felder und Berechnungen dieses Visuals verweisen."
+  },
+  "PL300-DAX-025": {
+    "question": "Die Zeilen eines Visuals sind nach Jahr, Quartal und Monat gegliedert. Welche visuelle Berechnung lässt die laufende Summe jedes Jahr neu beginnen?",
+    "optionA": "RUNNINGSUM mit HIGHESTPARENT",
+    "optionB": "RUNNINGSUM mit NONE",
+    "optionC": "RUNNINGSUM mit LOWESTPARENT",
+    "optionD": "RUNNINGSUM mit ROWS",
+    "explanation": "RUNNINGSUM mit HIGHESTPARENT beginnt die laufende Summe für jeden Wert der obersten Ebene neu, etwa für jedes Jahr in der Hierarchie Jahr, Quartal, Monat."
+  },
+  "PL300-DAX-026": {
+    "question": "Du berechnest in einem Visual den prozentualen Anteil am übergeordneten Wert. Welche Funktion wertet den Wert auf der übergeordneten Ebene aus?",
+    "optionA": "COLLAPSEALL",
+    "optionB": "COLLAPSE",
+    "optionC": "EXPAND",
+    "optionD": "EXPANDALL",
+    "explanation": "COLLAPSE wertet den Ausdruck auf der übergeordneten Ebene aus und eignet sich daher für den prozentualen Anteil am übergeordneten Wert. COLLAPSEALL wertet ihn auf der Ebene der Gesamtsumme aus."
+  },
+  "PL300-DAX-027": {
+    "question": "Welche DAX-Funktion ist in visuellen Berechnungen NICHT verfügbar?",
+    "optionA": "RUNNINGSUM",
+    "optionB": "COLLAPSE",
+    "optionC": "RELATED",
+    "optionD": "MOVINGAVERAGE",
+    "explanation": "RELATED, RELATEDTABLE und USERELATIONSHIP sind in visuellen Berechnungen nicht verfügbar."
+  },
+  "PL300-DAX-028": {
+    "question": "Ein Feld ist in einem Visual ausgeblendet. Kann eine visuelle Berechnung in diesem Visual es weiterhin verwenden?",
+    "optionA": "Nein, ausgeblendete Felder werden aus dem Visual entfernt",
+    "optionB": "Nur wenn es wieder eingeblendet wird",
+    "optionC": "Nur wenn das Feld ein Measure ist",
+    "optionD": "Ja, es bleibt in der Matrix des Visuals",
+    "explanation": "Ein ausgeblendetes Feld bleibt in der Matrix des Visuals. Visuelle Berechnungen können daher weiterhin darauf verweisen."
+  },
+  "PL300-RPT-001": {
+    "question": "Du wendest ein neues Berichtsdesign an, nachdem du einige Visuals manuell formatiert hast. Was passiert mit diesen Visuals?",
+    "optionA": "Sie behalten ihre Formatierung",
+    "optionB": "Sie übernehmen die Formatierung des neuen Designs",
+    "optionC": "Sie kehren zum alten Design zurück",
+    "optionD": "Sie verlieren sämtliche Formatierungen",
+    "explanation": "Ein Berichtsdesign gilt für den gesamten Bericht. Individuell formatierte Visuals behalten jedoch ihre Formatierung, bis du sie auf die Standardwerte zurücksetzt."
+  },
+  "PL300-RPT-002": {
+    "question": "Du wählst bei einem Visual „Auf Standard zurücksetzen“. Was wird außer der benutzerdefinierten Formatierung entfernt?",
+    "optionA": "Felder und Filter auf Visualebene",
+    "optionB": "Bedingte Formatierung und Schaltflächenaktionen",
+    "optionC": "Lesezeichen, die den Zustand des Visuals erfassen",
+    "optionD": "Auf die Seite angewendetes Design",
+    "explanation": "„Auf Standard zurücksetzen“ entfernt bei einem Visual auch die Regeln für die bedingte Formatierung und die Aktionen der Schaltflächen."
+  },
+  "PL300-RPT-003": {
+    "question": "Ein Kollege schickt dir ein Berichtsdesign als JSON-Datei. Mit welchem Befehl im Menüband von Power BI Desktop wendest du es direkt an?",
+    "optionA": "Start > Design importieren",
+    "optionB": "Entwurf > Design herunterladen",
+    "optionC": "Entwurf > Design importieren",
+    "optionD": "Start > Daten abrufen",
+    "explanation": "Wähle im Menüband „Entwurf“ den Befehl „Design importieren“, um die JSON-Datei anzuwenden. „Design herunterladen“ exportiert das aktuelle Berichtsdesign."
+  },
+  "PL300-RPT-004": {
+    "question": "Welcher Stil für die bedingte Formatierung erfordert numerische Werte?",
+    "optionA": "Regeln",
+    "optionB": "Feldwert",
+    "optionC": "Web-URL",
+    "optionD": "Farbverlauf",
+    "explanation": "Die bedingte Formatierung mit einem Farbverlauf erfordert numerische Werte. Regeln akzeptieren auch Textwerte."
+  },
+  "PL300-RPT-005": {
+    "question": "Eine Regel zur bedingten Formatierung soll ein Prozentfeld bei Werten unter 25 % rot färben. Wie gibst du den Schwellenwert ein?",
+    "optionA": "0,25 mit der Auswahl „Zahl“",
+    "optionB": "25 mit der Auswahl „Prozent“",
+    "optionC": "25 % als Text",
+    "optionD": "0,25 mit der Auswahl „Prozent“",
+    "explanation": "Für Regeln bei einem Prozentfeld gibst du Dezimalwerte wie 0,25 ein und wählst „Zahl“ statt „Prozent“."
+  },
+  "PL300-RPT-006": {
+    "question": "Welche Art von Measure steuert in Power BI die bedingte Formatierung nach Feldwert?",
+    "optionA": "Numerisches Measure von 0 bis 1",
+    "optionB": "Textmeasure, das eine Farbe zurückgibt",
+    "optionC": "Measure mit Wahrheitswert pro Zeile",
+    "optionD": "Measure, das eine Symbolnummer zurückgibt",
+    "explanation": "Die Formatierung nach Feldwert nutzt ein Textmeasure, das einen Farbnamen oder Hexadezimalcode zurückgibt, etwa über SWITCH für eine Statusspalte."
+  },
+  "PL300-RPT-007": {
+    "question": "Welche Power BI-Visuals bieten Datenbalken und Symbole als Optionen für die bedingte Formatierung an?",
+    "optionA": "Linien- und Flächendiagramme",
+    "optionB": "Karten für Einzelwerte und Tachometer",
+    "optionC": "Tabellen und Matrizen",
+    "optionD": "Landkarten und Punktdiagramme",
+    "explanation": "Bei Tabellen und Matrizen stehen Datenbalken und Symbole für die bedingte Formatierung zur Verfügung."
+  },
+  "PL300-RPT-008": {
+    "question": "Ein SWITCH-Measure für Status gibt \"#FF0000\" oder \"Green\" zurück. Welcher Stil für die bedingte Formatierung nutzt dieses Measure?",
+    "optionA": "Regeln",
+    "optionB": "Farbverlauf",
+    "optionC": "Datenbalken",
+    "optionD": "Feldwert",
+    "explanation": "Die Formatierung nach Feldwert nutzt ein Textmeasure, das einen Farbnamen oder Hexadezimalcode zurückgibt, etwa über SWITCH für eine Statusspalte."
+  },
+  "PL300-RPT-009": {
+    "question": "Welche Einstellungen bietet „Interaktionen bearbeiten“ für die Wirkung eines Visuals auf ein anderes?",
+    "optionA": "Filtern, Hervorheben oder Keine",
+    "optionB": "Filtern, Drilldown oder Keine",
+    "optionC": "Hervorheben, Sortieren oder Keine",
+    "optionD": "Filtern, Hervorheben oder Anheften",
+    "explanation": "Unter „Interaktionen bearbeiten“ legst du mit „Filtern“, „Hervorheben“ oder „Keine“ fest, wie ein Visual ein anderes beeinflusst."
+  },
+  "PL300-RPT-010": {
+    "question": "Bei welchem Power BI-Visual ist eine Kreuzfilterung möglich, aber keine Kreuzhervorhebung?",
+    "optionA": "Gestapeltes Säulendiagramm",
+    "optionB": "Liniendiagramm",
+    "optionC": "Gruppiertes Balkendiagramm",
+    "optionD": "Ringdiagramm",
+    "explanation": "Liniendiagramme, Punktdiagramme und Karten unterstützen die Kreuzfilterung, aber keine Kreuzhervorhebung."
+  },
+  "PL300-RPT-011": {
+    "question": "Ein Punktdiagramm soll Punkte, die eine Auswahl in einem Säulendiagramm ausschließt, abblenden, statt sie zu entfernen. Was gilt?",
+    "optionA": "Unter „Interaktionen bearbeiten“ die Option „Hervorheben“ wählen",
+    "optionB": "Den Spotlight-Modus für das Punktdiagramm aktivieren",
+    "optionC": "Das geht nicht, Punktdiagramme unterstützen nur die Filterung",
+    "optionD": "Das geht nicht, Punktdiagramme ignorieren andere Visuals",
+    "explanation": "Punktdiagramme unterstützen wie Liniendiagramme und Karten die Kreuzfilterung, aber keine Kreuzhervorhebung. Deshalb lassen sich die übrigen Punkte nicht abblenden."
+  },
+  "PL300-RPT-012": {
+    "question": "In Power BI Desktop ist für ein Diagramm „Drilldownfilter anwenden auf“ auf „Gesamte Seite“ eingestellt. Welche Aktionen aktualisieren die übrigen Visuals beim Navigieren durch die Hierarchie?",
+    "optionA": "Nur Drilldown",
+    "optionB": "Nur Drillup",
+    "optionC": "Weder Drilldown noch Drillup",
+    "optionD": "Drilldown und Drillup",
+    "explanation": "Bei „Gesamte Seite“ spiegeln die anderen Visuals beim Navigieren in beide Richtungen die aktuelle Ebene und Auswahl wider."
+  },
+  "PL300-RPT-013": {
+    "question": "Du wählst in einem Datenschnitt „Alle auswählen“ und entfernst dann zwei Elemente aus der Auswahl. Was passiert mit neuen Werten, die bei einer Aktualisierung hinzukommen?",
+    "optionA": "Sie werden automatisch einbezogen",
+    "optionB": "Sie bleiben ausgeschlossen, bis du sie auswählst",
+    "optionC": "Der Datenschnitt springt auf „Alle auswählen“ zurück",
+    "optionD": "Die Aktualisierung des Datenschnitts schlägt fehl",
+    "explanation": "Wenn du nach „Alle auswählen“ einzelne Elemente abwählst, gilt ein Filter vom Typ „ist nicht“. Neue Werte werden bei einer Aktualisierung deshalb automatisch einbezogen."
+  },
+  "PL300-RPT-014": {
+    "question": "Ein relativer Datumsdatenschnitt ist auf die letzten sieben Tage eingestellt. Wann berechnet er seinen Zeitraum neu?",
+    "optionA": "Bei jeder geplanten Aktualisierung",
+    "optionB": "Bei jedem Laden des Berichts",
+    "optionC": "Einmal täglich um Mitternacht UTC",
+    "optionD": "Wenn der Autor den Bericht erneut veröffentlicht",
+    "explanation": "Ein relativer Datumsdatenschnitt berechnet seinen Zeitraum bei jedem Laden des Berichts neu."
+  },
+  "PL300-RPT-015": {
+    "question": "Die Finanzleitung möchte zeigen, wie sich aus Umsatz, Kosten und Steuern der Nettogewinn ergibt. Welches Visual eignet sich am besten?",
+    "optionA": "Trichterdiagramm",
+    "optionB": "Menübanddiagramm",
+    "optionC": "Wasserfalldiagramm",
+    "optionD": "Analysebaum",
+    "explanation": "Ein Wasserfalldiagramm zeigt, wie sich eine laufende Summe durch Addieren oder Subtrahieren einzelner Werte verändert, etwa durch die Bestandteile des Nettogewinns."
+  },
+  "PL300-RPT-016": {
+    "question": "Rechnungen mit detaillierten Tabellen über viele Seiten müssen pixelgenau gedruckt werden. Was solltest du erstellen?",
+    "optionA": "Dashboard",
+    "optionB": "Seite mit mobilem Layout",
+    "optionC": "Matrix auf einer Berichtsseite",
+    "optionD": "Paginierten Bericht",
+    "explanation": "Paginierte Berichte eignen sich für pixelgenaue, druckfertige Layouts und detaillierte Tabellen, die sich über viele Seiten erstrecken."
+  },
+  "PL300-RPT-017": {
+    "question": "Für welches Visual steht im Bereich „Analyse“ eine Prognose zur Verfügung?",
+    "optionA": "Liniendiagramm mit Zeitdaten",
+    "optionB": "Säulendiagramm mit Zeitdaten",
+    "optionC": "Liniendiagramm mit Kategorien",
+    "optionD": "Punktdiagramm mit Datumswerten",
+    "explanation": "Im Bereich „Analyse“ sind Prognosen und Anomalieerkennung nur für Liniendiagramme mit Zeitdaten verfügbar."
+  },
+  "PL300-RPT-018": {
+    "question": "Für welches Visual ist im Bereich „Analyse“ die Symmetrieschattierung verfügbar?",
+    "optionA": "Liniendiagramm",
+    "optionB": "Punktdiagramm",
+    "optionC": "Gruppiertes Säulendiagramm",
+    "optionD": "Gestapeltes Flächendiagramm",
+    "explanation": "Im Bereich „Analyse“ ist die Symmetrieschattierung nur für Punktdiagramme verfügbar."
+  },
+  "PL300-RPT-019": {
+    "question": "Fehlerbalken werden über Felder festgelegt. Wie lassen sich die Felder für die Ober- und Untergrenze interpretieren?",
+    "optionA": "Als Perzentile oder Standardabweichungen",
+    "optionB": "Nur als Mittelwerte oder Mediane",
+    "optionC": "Als absolute Grenzen oder relative Abstände",
+    "optionD": "Nur als Mindest- oder Höchstwerte",
+    "explanation": "Bei feldbasierten Fehlerbalken geben die Felder für die Ober- und Untergrenze entweder absolute Grenzen oder relative Abstände zum Measurewert an."
+  },
+  "PL300-RPT-020": {
+    "question": "Welches Verfahren verwendet das Visual „Wichtige Einflussfaktoren“ für eine kategoriale Analyse, etwa Kundenabwanderung ja oder nein?",
+    "optionA": "Lineare Regression",
+    "optionB": "K-Means-Clustering der Zeilen",
+    "optionC": "Zeitreihenprognose",
+    "optionD": "Logistische Regression",
+    "explanation": "Das Visual „Wichtige Einflussfaktoren“ nutzt für kategoriale Analysen die logistische Regression und für numerische Analysen die lineare Regression."
+  },
+  "PL300-RPT-021": {
+    "question": "Das Visual „Wichtige Einflussfaktoren“ analysiert eine numerische Zielgröße wie den Hauspreis. Welches Verfahren verwendet es?",
+    "optionA": "Lineare Regression",
+    "optionB": "Logistische Regression",
+    "optionC": "Exponentielle Glättung",
+    "optionD": "Hauptkomponenten",
+    "explanation": "Für numerische Analysen verwendet das Visual „Wichtige Einflussfaktoren“ die lineare Regression. Die logistische Regression dient der kategorialen Analyse."
+  },
+  "PL300-RPT-022": {
+    "question": "Du ziehst ein Measure in das Feld „Analysieren“ des Visuals „Wichtige Einflussfaktoren“. Welche Analyseart gilt?",
+    "optionA": "Immer kategorial",
+    "optionB": "Immer kontinuierlich",
+    "optionC": "Du kannst zwischen beiden wählen",
+    "optionD": "Kategorial bei weniger als 10 Werten",
+    "explanation": "Wenn das Visual „Wichtige Einflussfaktoren“ ein Measure oder ein zusammengefasstes Feld analysiert, ist die Analyse immer kontinuierlich. Du kannst die Analyseart dann nicht ändern."
+  },
+  "PL300-RPT-023": {
+    "question": "Ein Vertriebsmodell greift per DirectQuery auf SQL Server zu. Kannst du dem Bericht das Visual „Wichtige Einflussfaktoren“ hinzufügen?",
+    "optionA": "Ja, es funktioniert in jedem Speichermodus",
+    "optionB": "Ja, sobald referenzielle Integrität angenommen wird",
+    "optionC": "Nein, es unterstützt DirectQuery nicht",
+    "optionD": "Nein, es funktioniert nur mit Liveverbindungen",
+    "explanation": "Das Visual „Wichtige Einflussfaktoren“ unterstützt weder DirectQuery noch eine Liveverbindung mit Analysis Services."
+  },
+  "PL300-RPT-024": {
+    "question": "Was zeigt die Registerkarte „Topsegmente“ im Visual „Wichtige Einflussfaktoren“?",
+    "optionA": "Einzelne Faktoren nach Einfluss sortiert",
+    "optionB": "Ausreißer im analysierten Measure",
+    "optionC": "Eine Ergebnisprognose für die nächsten Zeiträume",
+    "optionD": "Faktorkombinationen nach Ergebnisanteil sortiert",
+    "explanation": "Die Registerkarte „Topsegmente“ zeigt Kombinationen von Faktorwerten, sortiert nach dem Anteil des gewählten Ergebnisses. Einzelne Faktoren findest du auf der Registerkarte „Wichtige Einflussfaktoren“."
+  },
+  "PL300-RPT-025": {
+    "question": "Du analysierst mit „Wichtige Einflussfaktoren“ die Kundenabwanderung. Ein Feld unter „Erklären nach“ enthält mehrere Geräte je Kunde. Was passiert?",
+    "optionA": "Das Visual zeigt einen Fehler an",
+    "optionB": "Die Geräte werden je Kunde gemittelt",
+    "optionC": "Pro Kunde wird das erste Gerät verwendet",
+    "optionD": "Das Feld entfällt ohne Hinweis",
+    "explanation": "Ist ein Feld unter „Erklären nach“ feiner gegliedert als die analysierte Tabelle, zeigt das Visual „Wichtige Einflussfaktoren“ einen Fehler an. Ein Beispiel sind mehrere Geräte je Kunde."
+  },
+  "PL300-RPT-026": {
+    "question": "Was muss im Analysebaum im Feld „Analysieren“ stehen?",
+    "optionA": "Eine Datumsspalte",
+    "optionB": "Ein Measure oder ein Aggregat",
+    "optionC": "Eine Textkategorie",
+    "optionD": "Eine Spaltenhierarchie",
+    "explanation": "Im Analysebaum muss das Feld „Analysieren“ ein Measure oder ein Aggregat enthalten."
+  },
+  "PL300-RPT-027": {
+    "question": "Ein Analysebaum soll den Umsatz zuerst nach Region und dann nach Produkt aufschlüsseln. Welches Feld gehört unter „Analysieren“?",
+    "optionA": "Region",
+    "optionB": "Produkt",
+    "optionC": "Umsatz",
+    "optionD": "Region und Produkt",
+    "explanation": "Unter „Analysieren“ muss ein Measure oder ein Aggregat stehen, hier also der Umsatz. Region und Produkt sind die Felder, nach denen du ihn aufschlüsselst."
+  },
+  "PL300-RPT-028": {
+    "question": "Was bewirkt eine mit einer Glühbirne gekennzeichnete KI-Aufteilung im Analysebaum?",
+    "optionA": "Sie wählt das Feld mit den meisten unterschiedlichen Kategorien",
+    "optionB": "Sie teilt nach dem nächsten Feld in der Liste auf",
+    "optionC": "Sie teilt nach dem Feld mit den wenigsten Leerwerten auf",
+    "optionD": "Sie wählt das Feld mit dem höchsten oder niedrigsten Ergebnis",
+    "explanation": "Eine KI-Aufteilung wählt für den nächsten Schritt das Feld, das den höchsten oder niedrigsten Wert des Measures ergibt."
+  },
+  "PL300-RPT-029": {
+    "question": "Wonach sucht der Analysebaum im Analysemodus „Relativ“?",
+    "optionA": "Nach hohen Werten im Vergleich zu den übrigen Werten derselben Spalte",
+    "optionB": "Nach hohen Werten im Vergleich zum Wert des übergeordneten Knotens",
+    "optionC": "Nach hohen Werten im Vergleich zur Gesamtsumme des Measures",
+    "optionD": "Nach hohen Werten im Vergleich zu einem von dir festgelegten Ziel",
+    "explanation": "Der Modus „Relativ“ sucht nach hohen Werten, die sich von den anderen Werten in derselben Spalte abheben."
+  },
+  "PL300-RPT-030": {
+    "question": "Für ein Liniendiagramm mit Datumsachse ist die Anomalieerkennung nicht verfügbar. Welche Konfiguration ist die Ursache?",
+    "optionA": "Eine Datumshierarchie auf der Achse",
+    "optionB": "Ein Feld im Bereich „Legende“",
+    "optionC": "Ein Modell im Speichermodus „Import“",
+    "optionD": "Ein deaktivierter Titel",
+    "explanation": "Liniendiagramme mit Legende, mehreren Werten oder sekundären Werten unterstützen die Anomalieerkennung nicht."
+  },
+  "PL300-RPT-031": {
+    "question": "Welches Liniendiagramm unterstützt die Anomalieerkennung?",
+    "optionA": "Zwei Measures auf einer Datumsachse",
+    "optionB": "Ein nach Legende aufgeteiltes Measure",
+    "optionC": "Ein Measure auf einer Datumsachse",
+    "optionD": "Ein Measure mit sekundären Werten",
+    "explanation": "Die Anomalieerkennung funktioniert nicht bei Liniendiagrammen mit Legende, mehreren Werten oder sekundären Werten. Ein einzelnes Measure im Zeitverlauf eignet sich daher."
+  },
+  "PL300-RPT-032": {
+    "question": "Ein Liniendiagramm zeigt nur drei Datenpunkte. Kannst du dafür die Anomalieerkennung aktivieren?",
+    "optionA": "Ja, drei Punkte reichen aus",
+    "optionB": "Nein, mindestens zehn Punkte sind nötig",
+    "optionC": "Ja, die Anzahl spielt keine Rolle",
+    "optionD": "Nein, mindestens vier Punkte sind nötig",
+    "explanation": "Die Anomalieerkennung setzt mindestens vier Datenpunkte voraus."
+  },
+  "PL300-USE-001": {
+    "question": "Was speichert ein Power BI-Lesezeichen NICHT?",
+    "optionA": "Die Positionen der Visuals",
+    "optionB": "Filter und Datenschnitte",
+    "optionC": "Die Sortierreihenfolge",
+    "optionD": "Die Drillposition",
+    "explanation": "Ein Lesezeichen speichert Seite, Filter, Datenschnitte, Sortierreihenfolge, Drillposition, die im Auswahlbereich festgelegte Sichtbarkeit und die Hervorhebung per Spotlight. Die Positionen der Visuals speichert es nicht."
+  },
+  "PL300-USE-002": {
+    "question": "Ein Lesezeichen soll ein Diagramm durch eine Tabelle ersetzen, ohne Datenschnitte zu verändern. Welche Lesezeichenoption deaktivierst du?",
+    "optionA": "Anzeige",
+    "optionB": "Daten",
+    "optionC": "Aktuelle Seite",
+    "optionD": "Alle Visuals",
+    "explanation": "Deaktivierst du für ein Lesezeichen die Option „Daten“, ändert es weder Filter noch Datenschnitte. Das eignet sich für Lesezeichen, die nur die Ansicht wechseln."
+  },
+  "PL300-USE-003": {
+    "question": "Bei einem Lesezeichen ist die Option „Aktuelle Seite“ deaktiviert. Wo gelten die Einstellungen, wenn jemand das Lesezeichen auswählt?",
+    "optionA": "Auf der Seite, auf der es erstellt wurde",
+    "optionB": "Auf der ersten Berichtsseite",
+    "optionC": "Auf der gerade geöffneten Seite",
+    "optionD": "Auf allen Seiten gleichzeitig",
+    "explanation": "Ist „Aktuelle Seite“ deaktiviert, gelten die Einstellungen des Lesezeichens auf der Seite, die der Betrachter gerade geöffnet hat."
+  },
+  "PL300-USE-004": {
+    "question": "Du fügst einer Seite mit vorhandenen Lesezeichen einen Datenschnitt hinzu. Was passiert mit ihm, wenn jemand eines dieser Lesezeichen auswählt?",
+    "optionA": "Seine Auswahl bleibt erhalten",
+    "optionB": "Er wird ausgeblendet",
+    "optionC": "Er wird von der Seite entfernt",
+    "optionD": "Seine Auswahl wird aufgehoben",
+    "explanation": "Fügst du einer Seite mit vorhandenen Lesezeichen einen Datenschnitt hinzu, wird seine Auswahl beim Aufrufen dieser Lesezeichen aufgehoben."
+  },
+  "PL300-USE-005": {
+    "question": "Wie löst du beim Bearbeiten eines Berichts in Power BI Desktop die Aktion einer Schaltfläche aus?",
+    "optionA": "Strg gedrückt halten und die Schaltfläche auswählen",
+    "optionB": "Doppelt auf die Schaltfläche klicken",
+    "optionC": "Die Umschalttaste gedrückt halten und die Schaltfläche auswählen",
+    "optionD": "Mit der rechten Maustaste klicken und „Ausführen“ wählen",
+    "explanation": "Um beim Bearbeiten in Power BI Desktop die Aktion auszulösen, hältst du Strg gedrückt und wählst die Schaltfläche aus."
+  },
+  "PL300-USE-006": {
+    "question": "Ein Übersichtsvisual verwendet Product[Name]. Wo platzierst du dieses Feld, damit Nutzer per Drillthrough zu einer Detailseite gelangen?",
+    "optionA": "In den Drillthroughfiltern der Übersichtsseite",
+    "optionB": "In den Drillthroughfiltern der Detailseite",
+    "optionC": "In den Seitenfiltern der Detailseite",
+    "optionD": "In den Visualfiltern der Übersichtsseite",
+    "explanation": "Auf der Detailseite muss das Feld aus dem Quellvisual im Bereich für Drillthroughfilter stehen. Wenn du es hinzufügst, fügt Power BI die Schaltfläche „Zurück“ hinzu."
+  },
+  "PL300-USE-007": {
+    "question": "Eine Drillthroughseite verwendet „Kunde“ als Drillthroughfeld. Wann wird bei einem anderen Visual ein Drillthrough angeboten?",
+    "optionA": "Wenn das Visual eine Tabelle ist",
+    "optionB": "Wenn der berichtsübergreifende Drillthrough aktiviert ist",
+    "optionC": "Wenn das Visual „Kunde“ enthält",
+    "optionD": "Wenn ein Datenschnitt „Kunde“ filtert",
+    "explanation": "Ein Drillthrough wird nur angeboten, wenn das Quellvisual das Drillthroughfeld enthält."
+  },
+  "PL300-USE-008": {
+    "question": "Welche Voraussetzung gilt in Power BI für einen berichtsübergreifenden Drillthrough?",
+    "optionA": "Beide Berichte sind in Power BI Desktop geöffnet",
+    "optionB": "Beide Berichte verwenden dasselbe Design",
+    "optionC": "Der Quellbericht ist per Link freigegeben",
+    "optionD": "Beide Berichte liegen im selben Arbeitsbereich",
+    "explanation": "Für den berichtsübergreifenden Drillthrough müssen beide Berichte im selben Arbeitsbereich liegen und die Option muss im Zielbericht aktiviert sein. Diese Funktion ist nur im Power BI-Dienst verfügbar."
+  },
+  "PL300-USE-009": {
+    "question": "Du erstellst eine QuickInfoseite für einen Bericht. Was brauchst du dafür von den beiden Elementen „QuickInfo“-Schalter und „QuickInfo“-Canvasvorlage?",
+    "optionA": "Nur den Schalter unter „Seiteninformationen“",
+    "optionB": "Nur die Canvasvorlage",
+    "optionC": "Sowohl den Schalter als auch die Vorlage",
+    "optionD": "Weder den Schalter noch die Vorlage",
+    "explanation": "Aktiviere „QuickInfo“ unter „Seiteninformationen“. Die Canvasvorlage „QuickInfo“ passt die Abmessungen an, grundsätzlich funktioniert aber jede Seitengröße."
+  },
+  "PL300-USE-010": {
+    "question": "Nutzer möchten per Rechtsklick auf ein Produkt in einem Diagramm die nach diesem Produkt gefilterten Details öffnen und dort Datenschnitte ändern. Was solltest du im Bericht erstellen?",
+    "optionA": "Eine Berichtsseiten-QuickInfo",
+    "optionB": "Eine Drillthroughseite",
+    "optionC": "Ein Berichtslesezeichen",
+    "optionD": "Einen Seitennavigator",
+    "explanation": "Eine Drillthroughseite übernimmt das ausgewählte Produkt als Filter und unterstützt interaktive Datenschnitte. In einer Berichtsseiten-QuickInfo lässt sich keine Auswahl in Datenschnitten treffen."
+  },
+  "PL300-USE-011": {
+    "question": "Was steuert die Spalte „Sichtbar“ im Bereich „Datenschnitte synchronisieren“?",
+    "optionA": "Auf welchen Seiten die Auswahl gilt",
+    "optionB": "Welche Nutzer den Datenschnitt sehen dürfen",
+    "optionC": "Auf welchen Seiten der Datenschnitt erscheint",
+    "optionD": "Ob der Datenschnitt eine Kopfzeile zeigt",
+    "explanation": "Die Spalte „Synchronisieren“ legt fest, wo die Auswahl gilt. Die Spalte „Sichtbar“ bestimmt, wo der Datenschnitt erscheint."
+  },
+  "PL300-USE-012": {
+    "question": "Für Seite 3 ist beim Datenschnitt „Region“ die Option „Synchronisieren“ aktiviert und „Sichtbar“ deaktiviert. Was passiert, wenn jemand auf Seite 1 „West“ auswählt?",
+    "optionA": "Seite 3 bleibt unverändert und der Datenschnitt ist ausgeblendet",
+    "optionB": "Seite 3 wird auf „West“ gefiltert und zeigt den Datenschnitt",
+    "optionC": "Seite 3 zeigt „West“, aber die Diagramme bleiben unverändert",
+    "optionD": "Seite 3 wird auf „West“ gefiltert, ohne den Datenschnitt anzuzeigen",
+    "explanation": "„Synchronisieren“ bestimmt, welche Seiten die Auswahl übernehmen. Auch ein ausgeblendeter synchronisierter Datenschnitt filtert Seite 3."
+  },
+  "PL300-USE-013": {
+    "question": "Zwei getrennte Datenschnitte auf verschiedenen Seiten sollen synchron bleiben. Was müssen sie unter „Erweiterte Optionen“ gemeinsam haben?",
+    "optionA": "Denselben Gruppennamen",
+    "optionB": "Denselben Titeltext",
+    "optionC": "Dieselbe Reihenfolge der Feldbereiche",
+    "optionD": "Denselben Datenschnittstil",
+    "explanation": "Getrennte Datenschnitte bleiben synchron, wenn sie unter „Erweiterte Optionen“ denselben Gruppennamen haben."
+  },
+  "PL300-USE-014": {
+    "question": "Wie lang darf der Alternativtext eines Power BI-Visuals höchstens sein?",
+    "optionA": "100 Zeichen",
+    "optionB": "250 Zeichen",
+    "optionC": "500 Zeichen",
+    "optionD": "1.000 Zeichen",
+    "explanation": "Der Alternativtext eines Power BI-Visuals ist auf 250 Zeichen begrenzt."
+  },
+  "PL300-USE-015": {
+    "question": "Wo legst du die Aktivierreihenfolge der Visuals für die Tabulatortaste fest und nimmst dekorative Formen davon aus?",
+    "optionA": "Im Bereich „Format“",
+    "optionB": "Im Bereich „Lesezeichen“",
+    "optionC": "Im Bereich „Auswahl“",
+    "optionD": "Im Bereich „Filter“",
+    "explanation": "Im Bereich „Auswahl“ legst du die Aktivierreihenfolge fest und kannst dekorative Elemente aus dieser Reihenfolge ausblenden."
+  },
+  "PL300-USE-016": {
+    "question": "Welches Mindestkontrastverhältnis zwischen Text und Hintergrund sieht Microsoft in den Richtlinien zur Barrierefreiheit in Power BI vor?",
+    "optionA": "2,5:1",
+    "optionB": "1,5:1",
+    "optionC": "6:1",
+    "optionD": "4,5:1",
+    "explanation": "Die Microsoft-Richtlinien zur Barrierefreiheit sehen für Text und Hintergrund ein Kontrastverhältnis von mindestens 4,5:1 vor."
+  },
+  "PL300-USE-017": {
+    "question": "Welche Tastenkombination öffnet die Daten eines Visuals in einer für Bildschirmleseprogramme geeigneten Tabelle?",
+    "optionA": "Alt+Umschalt+F11",
+    "optionB": "Strg+Umschalt+F11",
+    "optionC": "Alt+F11",
+    "optionD": "Strg+Alt+T",
+    "explanation": "Alt+Umschalt+F11 öffnet die Daten des Visuals in einer für Bildschirmleseprogramme geeigneten Tabelle. Sie übernimmt die Sortierreihenfolge des Visuals."
+  },
+  "PL300-USE-018": {
+    "question": "Wichtige Kennzahlen stehen nur in einer Berichtsseiten-QuickInfo. Warum ist das für Nutzer von Bildschirmleseprogrammen problematisch?",
+    "optionA": "QuickInfos stören die Aktivierreihenfolge",
+    "optionB": "Bildschirmleseprogramme können diese QuickInfos nicht vorlesen",
+    "optionC": "QuickInfos verdecken den Alternativtext",
+    "optionD": "QuickInfos deaktivieren den Modus für hohen Kontrast",
+    "explanation": "Bildschirmleseprogramme können Berichtsseiten-QuickInfos nicht vorlesen. Benötigte Informationen dürfen daher nicht ausschließlich in einer QuickInfo stehen."
+  },
+  "PL300-USE-019": {
+    "question": "Was können Leser ohne Bearbeitungsberechtigung mit „Visuals personalisieren“ tun?",
+    "optionA": "Dem Modell neue Measures hinzufügen",
+    "optionB": "Das Berichtsdesign ändern",
+    "optionC": "Den Visualtyp ändern und Felder austauschen",
+    "optionD": "Änderungen für alle Leser veröffentlichen",
+    "explanation": "Mit „Visuals personalisieren“ können Leser ohne Bearbeitungsberechtigung den Visualtyp ändern, Felder austauschen und die Aggregation anpassen. Sie können ihre Änderungen als persönliche Lesezeichen speichern."
+  },
+  "PL300-USE-020": {
+    "question": "Wo können Leser „Visuals personalisieren“ NICHT verwenden?",
+    "optionA": "Auf einem Tablet",
+    "optionB": "Im Desktopbrowser",
+    "optionC": "Im Browser auf einem Mac",
+    "optionD": "Auf einem Smartphone",
+    "explanation": "„Visuals personalisieren“ wird auf Tablets unterstützt, auf Smartphones jedoch nicht."
+  },
+  "PL300-USE-021": {
+    "question": "Alle Tabellen im Modell eines Berichts verwenden den Importmodus. Kannst du die automatische Seitenaktualisierung aktivieren?",
+    "optionA": "Nein, dafür brauchst du DirectQuery oder eine Livequelle",
+    "optionB": "Ja, in jedem beliebigen festen Intervall",
+    "optionC": "Ja, aber nur alle 30 Minuten",
+    "optionD": "Nein, dafür brauchst du zuerst Premium-Kapazität",
+    "explanation": "Für Importtabellen ist die automatische Seitenaktualisierung nicht verfügbar. Sie erfordert DirectQuery oder eine andere Livequelle."
+  },
+  "PL300-USE-022": {
+    "question": "Welches ist das kürzeste feste Intervall für die automatische Seitenaktualisierung in einem Arbeitsbereich mit gemeinsam genutzter Kapazität?",
+    "optionA": "Jede Minute",
+    "optionB": "Alle 30 Minuten",
+    "optionC": "Alle 5 Minuten",
+    "optionD": "Alle 60 Minuten",
+    "explanation": "In einem Arbeitsbereich mit gemeinsam genutzter Kapazität darf die automatische Seitenaktualisierung mit festem Intervall höchstens alle 30 Minuten ausgeführt werden."
+  },
+  "PL300-USE-023": {
+    "question": "Ein Modell in einer Premium-Kapazität nutzt die Seitenaktualisierung mit Änderungserkennung. Wie viele Measures zur Änderungserkennung sind im Modell zulässig?",
+    "optionA": "Zwei",
+    "optionB": "Eines pro Seite",
+    "optionC": "Eines",
+    "optionD": "Eines pro Bericht",
+    "explanation": "Die Seitenaktualisierung mit Änderungserkennung erfordert eine Premium-, Fabric- oder PPU-Kapazität. Pro Modell ist ein Measure zur Änderungserkennung zulässig."
+  },
+  "PL300-USE-024": {
+    "question": "Ein Bericht hat ein mobiles Layout. Was zeigt die mobile Power BI-App, wenn du das Smartphone ins Querformat drehst?",
+    "optionA": "Das in die Breite skalierte mobile Layout",
+    "optionB": "Nur das mobile Layout",
+    "optionC": "Die Dashboardansicht",
+    "optionD": "Das Standardlayout",
+    "explanation": "Auf dem Smartphone zeigen die mobilen Apps im Hochformat das mobile Layout des Berichts und im Querformat das Standardlayout."
+  },
+  "PL300-MNG-001": {
+    "question": "Eine Führungskraft soll zwei Nutzer aus einem Arbeitsbereich entfernen und die Rolle eines anderen Nutzers ändern. Mit welcher Arbeitsbereichsrolle geht das?",
+    "optionA": "Administrator",
+    "optionB": "Mitglied",
+    "optionC": "Mitwirkender",
+    "optionD": "Betrachter",
+    "explanation": "Nur ein Administrator kann den Arbeitsbereich aktualisieren oder löschen sowie Nutzer entfernen oder deren Rollen ändern."
+  },
+  "PL300-MNG-002": {
+    "question": "Ein Mitglied möchte einen Kollegen zum Arbeitsbereich hinzufügen. Welche Rollen kann das Mitglied vergeben?",
+    "optionA": "Administrator oder niedriger",
+    "optionB": "Mitglied oder niedriger",
+    "optionC": "Mitwirkender oder niedriger",
+    "optionD": "Nur Betrachter",
+    "explanation": "Ein Mitglied kann Nutzer mit der Rolle „Mitglied“ oder einer niedrigeren Berechtigungsstufe hinzufügen, aber keine Nutzer entfernen."
+  },
+  "PL300-MNG-003": {
+    "question": "Welche Arbeitsbereichsrollen dürfen die Arbeitsbereichs-App veröffentlichen und deren Berechtigungen ändern?",
+    "optionA": "Nur Administrator",
+    "optionB": "Administrator, Mitglied und Mitwirkender",
+    "optionC": "Administrator und Mitglied",
+    "optionD": "Mitglied und Mitwirkender",
+    "explanation": "Administratoren und Mitglieder können die Arbeitsbereichs-App veröffentlichen, die Veröffentlichung aufheben und Berechtigungen ändern. Mitwirkende können das nicht."
+  },
+  "PL300-MNG-004": {
+    "question": "Welche ist die niedrigste Arbeitsbereichsrolle, mit der du die Veröffentlichung einer Arbeitsbereichs-App aufheben kannst?",
+    "optionA": "Mitwirkender",
+    "optionB": "Betrachter",
+    "optionC": "Administrator",
+    "optionD": "Mitglied",
+    "explanation": "Administratoren und Mitglieder können die Arbeitsbereichs-App veröffentlichen und die Veröffentlichung aufheben. „Mitglied“ ist somit die niedrigste dafür ausreichende Rolle. Mitwirkende dürfen das nicht."
+  },
+  "PL300-MNG-005": {
+    "question": "Wann darf ein Mitwirkender im Arbeitsbereich die Arbeitsbereichs-App aktualisieren?",
+    "optionA": "Wenn ein Administrator es Mitwirkenden erlaubt",
+    "optionB": "Wenn ein Mitglied jede Änderung genehmigt",
+    "optionC": "Nie, das dürfen nur Administratoren",
+    "optionD": "Immer wenn er einen Bericht veröffentlicht",
+    "explanation": "Mitwirkende dürfen die Arbeitsbereichs-App nur aktualisieren, wenn ein Administrator dies für Mitwirkende erlaubt."
+  },
+  "PL300-MNG-006": {
+    "question": "Ein Betrachter im Arbeitsbereich benötigt „In Excel analysieren“. Welche zusätzliche Berechtigung braucht er für das semantische Modell?",
+    "optionA": "Erneut freigeben",
+    "optionB": "Erstellen",
+    "optionC": "Schreiben",
+    "optionD": "Lesen",
+    "explanation": "Erteile einem Betrachter, der das semantische Modell in Excel analysieren soll, für dieses Modell die Berechtigung „Erstellen“."
+  },
+  "PL300-MNG-007": {
+    "question": "Welche Lizenz und welche Arbeitsbereichsrolle brauchst du, um für andere Personen ein Berichtsabonnement einzurichten?",
+    "optionA": "Kostenlose Lizenz und Rolle „Betrachter“",
+    "optionB": "Pro oder PPU und Rolle „Betrachter“",
+    "optionC": "Pro oder PPU und mindestens die Rolle „Mitwirkender“",
+    "optionD": "Kostenlose Lizenz und Rolle „Administrator“",
+    "explanation": "Für Berichtsabonnements, die du für andere Personen einrichtest, brauchst du eine Pro- oder PPU-Lizenz und mindestens die Rolle „Mitwirkender“."
+  },
+  "PL300-MNG-008": {
+    "question": "Wie viele Arbeitsbereichs-Apps kann ein Power BI-Arbeitsbereich haben und wie viele Zielgruppen sind pro App möglich?",
+    "optionA": "Eine App mit bis zu 10 Zielgruppen",
+    "optionB": "Fünf Apps mit bis zu 25 Zielgruppen",
+    "optionC": "Beliebig viele Apps mit je einer Zielgruppe",
+    "optionD": "Eine App mit bis zu 25 Zielgruppen",
+    "explanation": "Ein Arbeitsbereich kann eine Arbeitsbereichs-App haben. Diese App kann bis zu 25 Zielgruppen haben."
+  },
+  "PL300-MNG-009": {
+    "question": "Du änderst einen Bericht in einem Arbeitsbereich, dessen App bereits veröffentlicht wurde. Wann sehen die Nutzer der Arbeitsbereichs-App die Änderung?",
+    "optionA": "Nachdem jemand „App aktualisieren“ ausgewählt hat",
+    "optionB": "Sobald der Bericht gespeichert ist",
+    "optionC": "Nach der nächsten geplanten Aktualisierung",
+    "optionD": "Automatisch innerhalb von 24 Stunden",
+    "explanation": "Änderungen im Arbeitsbereich erreichen die Nutzer der Arbeitsbereichs-App erst, nachdem jemand „App aktualisieren“ ausgewählt hat."
+  },
+  "PL300-MNG-010": {
+    "question": "Du veröffentlichst eine Arbeitsbereichs-App. Später fügst du dem Arbeitsbereich einen neuen Bericht hinzu und aktualisierst die App. Was sehen die Zielgruppen der App vom neuen Bericht?",
+    "optionA": "Er wird allen Zielgruppen angezeigt",
+    "optionB": "Er bleibt ausgeblendet, bis du ihn einblendest",
+    "optionC": "Er wird nur der ersten Zielgruppe angezeigt",
+    "optionD": "Er ersetzt die Startseite der App",
+    "explanation": "Inhalte, die du dem Arbeitsbereich nach Veröffentlichung seiner App hinzufügst, bleiben für jede Zielgruppe ausgeblendet, bis du sie einblendest."
+  },
+  "PL300-MNG-011": {
+    "question": "Nutzer mit kostenloser Lizenz sollen eine Arbeitsbereichs-App anzeigen können. Welche Kapazität benötigt der Arbeitsbereich?",
+    "optionA": "Fabric F2 oder höher",
+    "optionB": "Gemeinsam genutzte Kapazität mit Autoren mit Pro-Lizenz",
+    "optionC": "Premium oder Fabric F64 oder höher",
+    "optionD": "Premium-Einzelbenutzerlizenz (PPU)",
+    "explanation": "Nutzer mit kostenloser Lizenz können eine App nur anzeigen, wenn ihr Arbeitsbereich eine Premium-Kapazität oder eine Fabric-Kapazität ab F64 nutzt."
+  },
+  "PL300-MNG-012": {
+    "question": "Du gibst einen Bericht per Link frei und behältst die Standardeinstellungen für den Link bei. Welche Berechtigungen haben die Empfänger?",
+    "optionA": "Erstellen, aber nicht erneut freigeben",
+    "optionB": "Erneut freigeben und erstellen",
+    "optionC": "Weder erneut freigeben noch erstellen",
+    "optionD": "Erneut freigeben, aber nicht erstellen",
+    "explanation": "Bei einer Freigabe per Link ist standardmäßig die erneute Freigabe erlaubt, die Berechtigung „Erstellen“ aber nicht enthalten. Empfänger können den Bericht weitergeben. Eigene Inhalte auf Basis seiner Daten können sie nur erstellen, wenn du „Erstellen“ in den Linkeinstellungen aktivierst."
+  },
+  "PL300-MNG-013": {
+    "question": "Ein Gast öffnet einen Freigabelink für einen Bericht mit der Einstellung „Personen in Ihrer Organisation“. Was passiert?",
+    "optionA": "Der Link funktioniert für den Gast nicht",
+    "optionB": "Der Gast erhält nur Lesezugriff",
+    "optionC": "Der Gast erhält nach der Anmeldung Zugriff",
+    "optionD": "Der Gast kann den Bericht anzeigen, aber nicht exportieren",
+    "explanation": "Ein Freigabelink mit der Einstellung „Personen in Ihrer Organisation“ funktioniert für Gastbenutzer nicht."
+  },
+  "PL300-MNG-014": {
+    "question": "Vor der Freigabe eines Berichts blendest du eine Tabelle mit vertraulichen Daten und eine Seite aus. Sind die Daten vor den Empfängern geschützt?",
+    "optionA": "Ja, ausgeblendete Tabellen lassen sich nicht abfragen",
+    "optionB": "Nein, sie haben Lesezugriff auf das semantische Modell",
+    "optionC": "Ja, sobald auch die Seite ausgeblendet ist",
+    "optionD": "Nein, es sei denn, du gibst den Bericht für bestimmte Personen frei",
+    "explanation": "Mit der Berichtsfreigabe gewährst du auch Lesezugriff auf das semantische Modell. Das Ausblenden von Tabellen oder Seiten schützt die Daten nicht."
+  },
+  "PL300-MNG-015": {
+    "question": "Welche Art von semantischem Modell benötigt in Power BI eine geplante Datenaktualisierung?",
+    "optionA": "DirectQuery",
+    "optionB": "Liveverbindung",
+    "optionC": "Import",
+    "optionD": "Jedes Modell im Arbeitsbereich",
+    "explanation": "Nur semantische Modelle im Importmodus benötigen eine geplante Datenaktualisierung. Modelle mit DirectQuery oder Liveverbindung fragen die Quelle bei jeder Interaktion ab."
+  },
+  "PL300-MNG-016": {
+    "question": "Ein Modell importiert Daten ausschließlich aus Azure SQL-Datenbank. Braucht es zur Aktualisierung im Power BI-Dienst ein Gateway?",
+    "optionA": "Ja, ein Gateway im persönlichen Modus",
+    "optionB": "Ja, ein lokales Datengateway im Standardmodus",
+    "optionC": "Nein, außer bei stündlicher Aktualisierung",
+    "optionD": "Nein, eine Cloudquelle benötigt keines",
+    "explanation": "Eine Cloudquelle wie Azure SQL-Datenbank braucht kein Gateway, es sei denn, du kombinierst sie in derselben Abfrage mit einer Quelle, die ein Gateway benötigt."
+  },
+  "PL300-MNG-017": {
+    "question": "Ein semantisches Modell verwendet zwei lokale SQL Server-Datenquellen. Welche Voraussetzung gilt für die Aktualisierung?",
+    "optionA": "Beide Quellen nutzen dasselbe Gateway",
+    "optionB": "Jede Quelle hat ein eigenes Gateway",
+    "optionC": "Eine Quelle nutzt ein persönliches Gateway",
+    "optionD": "Nur die größere Quelle nutzt ein Gateway",
+    "explanation": "Ein semantisches Modell kann nur eine Gatewayverbindung nutzen. Deshalb müssen alle seine lokalen Datenquellen dasselbe Gateway verwenden."
+  },
+  "PL300-MNG-018": {
+    "question": "Für wen ist ein Gateway im persönlichen Modus gedacht?",
+    "optionA": "Für ein Team mit gemeinsam genutzten Datenquellen",
+    "optionB": "Für einen einzelnen Nutzer, der keine Datenquellen teilt",
+    "optionC": "Für Administratoren, die viele Modelle verwalten",
+    "optionD": "Für Nutzer von DirectQuery-Berichten",
+    "explanation": "Ein Gateway im persönlichen Modus ist für einen einzelnen Nutzer gedacht, der keine Datenquellen für andere freigeben muss."
+  },
+  "PL300-MNG-019": {
+    "question": "Wie viele geplante Aktualisierungen sind pro Tag für ein semantisches Modell in einer Premium-, PPU- oder Fabric-Kapazität möglich?",
+    "optionA": "8",
+    "optionB": "24",
+    "optionC": "48",
+    "optionD": "96",
+    "explanation": "Geplante Aktualisierungen sind bei gemeinsam genutzter Kapazität bis zu 8-mal täglich möglich, bei Premium, PPU oder Fabric bis zu 48-mal täglich."
+  },
+  "PL300-MNG-020": {
+    "question": "Für ein Modell in gemeinsam genutzter Kapazität wurden heute bereits 8 geplante Aktualisierungen ausgeführt. Kann ein Nutzer im Dienst noch „Jetzt aktualisieren“ wählen?",
+    "optionA": "Nein, das Tageslimit ist erreicht",
+    "optionB": "Ja, heute aber nur noch einmal",
+    "optionC": "Nein, erst um Mitternacht UTC wieder",
+    "optionD": "Ja, das fällt nicht unter das Tageslimit",
+    "explanation": "„Jetzt aktualisieren“ im Dienst zählt bei gemeinsam genutzter Kapazität nicht zu den 8 geplanten Aktualisierungen pro Tag."
+  },
+  "PL300-MNG-021": {
+    "question": "Wann deaktiviert Power BI den Aktualisierungszeitplan eines semantischen Modells aufgrund von Fehlern?",
+    "optionA": "Nach vier Fehlschlägen in Folge",
+    "optionB": "Nach zwei Fehlschlägen in Folge",
+    "optionC": "Nach zehn Fehlschlägen in einer Woche",
+    "optionD": "Nach acht Fehlschlägen in Folge",
+    "explanation": "Power BI deaktiviert den Aktualisierungszeitplan nach vier aufeinanderfolgenden Fehlschlägen oder bei einem Fehler wie abgelaufenen Anmeldeinformationen."
+  },
+  "PL300-MNG-022": {
+    "question": "Innerhalb welcher Zeit muss die Aktualisierung eines semantischen Modells bei gemeinsam genutzter Kapazität abgeschlossen sein?",
+    "optionA": "5 Stunden",
+    "optionB": "2 Stunden",
+    "optionC": "30 Minuten",
+    "optionD": "24 Stunden",
+    "explanation": "Bei gemeinsam genutzter Kapazität muss die Aktualisierung innerhalb von 2 Stunden abgeschlossen sein, bei Premium innerhalb von 5 Stunden."
+  },
+  "PL300-MNG-023": {
+    "question": "Für welche Nutzer eines Arbeitsbereichs schränkt die Sicherheit auf Zeilenebene den Zugriff ein?",
+    "optionA": "Mitwirkende",
+    "optionB": "Mitglieder",
+    "optionC": "Betrachter",
+    "optionD": "Administratoren",
+    "explanation": "Die Sicherheit auf Zeilenebene gilt im Arbeitsbereich nur für Betrachter. Administratoren, Mitglieder und Mitwirkende sehen alle Zeilen."
+  },
+  "PL300-MNG-024": {
+    "question": "Die Rollen für die Sicherheit auf Zeilenebene (RLS) und ihre DAX-Filter sind in Power BI Desktop definiert. Wo fügst du den Rollen Mitglieder hinzu?",
+    "optionA": "In Power BI Desktop",
+    "optionB": "Im Power Query-Editor",
+    "optionC": "Im Microsoft Entra Admin Center",
+    "optionD": "Im Power BI-Dienst",
+    "explanation": "RLS-Rollen und ihre DAX-Filter definierst du in Power BI Desktop. Die Mitglieder fügst du den Rollen im Power BI-Dienst hinzu."
+  },
+  "PL300-MNG-025": {
+    "question": "Was gibt USERPRINCIPALNAME in Power BI Desktop für den angemeldeten Benutzer zurück?",
+    "optionA": "user@domain",
+    "optionB": "DOMAIN\\user",
+    "optionC": "Anzeigename",
+    "optionD": "Objekt-ID",
+    "explanation": "In Power BI Desktop gibt USERPRINCIPALNAME den Wert user@domain zurück, USERNAME dagegen DOMAIN\\user."
+  },
+  "PL300-MNG-026": {
+    "question": "Welche Art von Gruppe kannst du einer RLS-Rolle nicht als Mitglied hinzufügen?",
+    "optionA": "Sicherheitsgruppe",
+    "optionB": "Microsoft 365-Gruppe",
+    "optionC": "Verteilergruppe",
+    "optionD": "E-Mail-aktivierte Sicherheitsgruppe",
+    "explanation": "Microsoft 365-Gruppen können keine Mitglieder einer RLS-Rolle sein. Sicherheitsgruppen und Verteilergruppen kannst du dagegen hinzufügen."
+  },
+  "PL300-MNG-027": {
+    "question": "Ein Nutzer gehört sowohl der RLS-Rolle „Europa“ als auch der RLS-Rolle „Asien“ an. Welche Zeilen sieht er?",
+    "optionA": "Nur Zeilen, die beide Rollen erlauben",
+    "optionB": "Die Zeilen der zuerst hinzugefügten Rolle",
+    "optionC": "Zeilen, die mindestens eine der Rollen erlaubt",
+    "optionD": "Keine Zeilen, bis eine Rolle entfernt wird",
+    "explanation": "Die Berechtigungen der Rollen addieren sich. Wer zwei RLS-Rollen angehört, sieht alle Zeilen, die mindestens eine der Rollen erlaubt."
+  },
+  "PL300-MNG-028": {
+    "question": "Eine Beziehung in Power BI verwendet Kreuzfilterung in beide Richtungen. Wie werden RLS-Filter ohne zusätzliche Sicherheitseinstellungen weitergegeben?",
+    "optionA": "In beide Richtungen",
+    "optionB": "Nur innerhalb der gefilterten Tabelle",
+    "optionC": "In die vom jeweiligen Visual gewählte Richtung",
+    "optionD": "In eine Richtung",
+    "explanation": "RLS-Filter wirken standardmäßig in eine Richtung. Für bidirektionale RLS musst du die separate Einstellung „Sicherheitsfilter in beide Richtungen anwenden“ aktivieren."
+  },
+  "PL300-MNG-029": {
+    "question": "Ein Bericht mit RLS wird per Abonnement versendet. Wessen RLS-Berechtigungen bestimmen, welche Daten im Bild in der E-Mail zu sehen sind?",
+    "optionA": "Die des Abonnementbesitzers",
+    "optionB": "Die des jeweiligen Empfängers",
+    "optionC": "Die des Arbeitsbereichsadministrators",
+    "optionD": "Die des Besitzers des semantischen Modells",
+    "explanation": "Das Bild in der Abonnement-E-Mail zeigt die Daten gemäß den RLS-Berechtigungen des Abonnementbesitzers, unabhängig von den Berechtigungen des Empfängers."
+  },
+  "PL300-MNG-030": {
+    "question": "Ein Abonnement soll den vollständigen Bericht als PDF anhängen. Was ist dafür erforderlich?",
+    "optionA": "Eine Pro-Lizenz für jeden Empfänger",
+    "optionB": "Ein Premium- oder PPU-Arbeitsbereich",
+    "optionC": "Ein Dashboard statt eines Berichts",
+    "optionD": "Ein per Link freigegebener Bericht",
+    "explanation": "Für einen vollständigen PDF- oder PowerPoint-Anhang im Abonnement brauchst du einen Premium- oder PPU-Arbeitsbereich. Diese Funktion ist für Berichte verfügbar, für Dashboards nicht."
+  },
+  "PL300-MNG-031": {
+    "question": "Wie viele Abonnements kann ein einzelner Power BI-Bericht haben?",
+    "optionA": "Bis zu 10",
+    "optionB": "Bis zu 50",
+    "optionC": "Bis zu 24",
+    "optionD": "Bis zu 100",
+    "explanation": "Ein Bericht oder Dashboard kann bis zu 24 Abonnements haben."
+  },
+  "PL300-MNG-032": {
+    "question": "Eine Dashboardkachel stammt aus einem DirectQuery-Modell. Wie oft wird sie standardmäßig aktualisiert?",
+    "optionA": "Alle 15 Minuten",
+    "optionB": "Einmal täglich",
+    "optionC": "Einmal wöchentlich",
+    "optionD": "Jede Stunde",
+    "explanation": "Eine DirectQuery-Dashboardkachel wird standardmäßig stündlich aktualisiert. Das Intervall lässt sich von 15 Minuten bis zu einer Woche einstellen."
+  }
+}

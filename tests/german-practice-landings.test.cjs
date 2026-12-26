@@ -25,7 +25,7 @@ test("German practice pages use the right dashboard and guest questions for the 
   });
   const { ExamLandingHero, ExamLandingCTA } = require("../components/exam/ExamLandingHero.tsx");
   const { ExamSampleQuestions } = require("../components/exam/ExamSampleQuestions.tsx");
-  for (const id of ["pl300", "md102", "sc300", "dp700", "ai200", "az305", "nlvca", "cams", "cisa", "dktruck", "dkmoto", "dkteori", "ccsp"]) {
+  for (const id of ["pl300", "md102", "sc300", "dp700", "ai200", "az305", "nlvca", "cams", "cisa", "dktruck", "dkmoto", "dkteori", "cia1", "caab", "camb", "ccsp"]) {
     const exam = getExamById(id);
     const path = exam.translations.de.landingPath;
     const { default: Page, metadata } = require("../app" + path + "/page.tsx");
@@ -36,12 +36,15 @@ test("German practice pages use the right dashboard and guest questions for the 
     const tree = page.type(page.props);
     const hero = find(tree, ExamLandingHero);
     for (const element of [hero, find(tree, ExamLandingCTA)]) {
-      assert.equal(element.props.dashboardHref, getExamRoutes(id).dashboard);
+      assert.equal(element.props.dashboardHref, getExamRoutes(id).dashboard + "?lang=de");
       assert.equal(element.props.lang, "de");
     }
     const guest = v1BankForAccess(exam, false).translations.de.filter(q => q.question);
     const first = ExamLandingHero(hero.props).props.tryQuestion;
     assert.equal(first.examId, id);
+    const target = new URL(first.practiceHref, "https://example.test");
+    assert.equal(target.searchParams.get("lang"), "de");
+    assert.ok(target.pathname.startsWith(exam.slug + "/practice/"));
     assert.equal(first.stem, guest.find(q => q.questionId === first.questionId)?.question);
     const samples = find(tree, ExamSampleQuestions);
     const section = ExamSampleQuestions(samples.props);

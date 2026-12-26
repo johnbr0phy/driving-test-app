@@ -1,0 +1,50 @@
+{
+  "landingPath": "/de/cisa-uebungstest",
+  "name": "ISACA CISA Übungstest auf Deutsch",
+  "shortName": "CISA",
+  "examLabel": "ISACA-Prüfung CISA",
+  "fullName": "ISACA Certified Information Systems Auditor (CISA)",
+  "trainingSets": {
+    "1": {
+      "name": "Prüfungsprozess",
+      "weightLabel": "9 von 50 Fragen"
+    },
+    "2": {
+      "name": "IT-Governance und IT-Management",
+      "weightLabel": "9 von 50 Fragen"
+    },
+    "3": {
+      "name": "Beschaffung und Entwicklung",
+      "weightLabel": "6 von 50 Fragen"
+    },
+    "4": {
+      "name": "IT-Betrieb und Resilienz",
+      "weightLabel": "13 von 50 Fragen"
+    },
+    "5": {
+      "name": "Schutz von Informationen",
+      "weightLabel": "13 von 50 Fragen"
+    }
+  },
+  "categoryLabels": {
+    "cisaAudit": "Prüfung von Informationssystemen",
+    "cisaGovernance": "IT-Governance und IT-Management",
+    "cisaAcquisition": "Beschaffung, Entwicklung und Einführung von Informationssystemen",
+    "cisaOperations": "IT-Betrieb und betriebliche Resilienz",
+    "cisaProtection": "Schutz von Informationen"
+  },
+  "copy": {
+    "guestPrompt": "um deinen Lernfortschritt für CISA zu speichern und falsch beantwortete Fragen zu wiederholen",
+    "trainingHeading": "Nach Themen üben",
+    "trainingSub": "Wähle einen der fünf Themenbereiche der IT-Prüfung. Nach jeder Antwort erhältst du eine Erklärung. Falsch beantwortete Fragen kommen wieder.",
+    "testsHeading": "Übungstests · Je 50 Fragen, Übungsziel 70 %",
+    "heroSubs": [
+      "Fünf Themen und vier Tests. Beginne mit dem Prüfungsprozess.",
+      "Übe alle fünf Themen und probiere dann einen Test aus.",
+      "Jeder Test enthält Fragen aus allen fünf Bereichen.",
+      "Sieh dir deine Fehler an und wiederhole die Tests, in denen du das Ziel noch nicht erreicht hast.",
+      "Alle Themen und Tests abgeschlossen. Prüfe deine Ergebnisse."
+    ],
+    "sourceLine": "Eigene Fragen von Tigertest zur Prüfung von Informationssystemen. Das Übungsergebnis dient zur Orientierung. Tigertest ist unabhängig von ISACA."
+  }
+}

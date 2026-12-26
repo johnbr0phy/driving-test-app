@@ -54,6 +54,7 @@ import ccspDe from "./examTranslations/ccsp.de.json";
 import dkteoriDe from "./examTranslations/dkteori.de.json";
 import dkmotoDe from "./examTranslations/dkmoto.de.json";
 import dktruckDe from "./examTranslations/dktruck.de.json";
+import cisaDe from "./examTranslations/cisa.de.json";
 import pl300De from "./examTranslations/pl300.de.json";
 import pl300Fr from "./examTranslations/pl300.fr.json";
 import pl300Ja from "./examTranslations/pl300.ja.json";
@@ -38487,8 +38488,9 @@ const cisa: ExamConfig = {
   id: "cisa",
   translations: {
     es: examTranslation(cisaEs),
+    de: examTranslation(cisaDe),
   },
-  review: { es: "machine" },
+  review: { es: "machine", de: "machine" },
   stateCode: "CISA",
   idBase: 17100,
   slug: "/cisa",

@@ -1,3 +1,4 @@
+import { freeQuestionIds } from "@/lib/server/v1BankAccess";
 import { getExamQuestions } from "@/lib/examData";
 import { examBaseLanguage, getExamById, localizeExam, type ExamId } from "@/lib/exams";
 import { landingCopyLanguage, type LandingCopyLanguage } from "@/lib/landingAnswerFirstCopy";
@@ -222,11 +223,13 @@ export const SAMPLE_COPY: Partial<Record<LandingCopyLanguage, { title: (name: st
 export function ExamSampleQuestions({
   examId,
   count = 6,
+  guestOnly = false,
   lang,
   page,
 }: {
   examId: ExamId;
   count?: number;
+  guestOnly?: boolean;
   lang?: TestLanguage;
   /** A page that is not the exam's catalog landing (a state version): its own name, question total and URL path. */
   page?: { shortName: string; name: string; questions: number; path: string; tryId?: string };
@@ -239,7 +242,10 @@ export function ExamSampleQuestions({
   if (!exam || !test) return null;
   const language = lang ?? examBaseLanguage(exam);
   const bank = getExamQuestions(examId, language);
-  const eligible = page?.tryId ? bank.filter(q => q.questionId !== page.tryId) : bank;
+  const allowed = guestOnly ? freeQuestionIds(exam) : null;
+  const eligible = allowed || page?.tryId
+    ? bank.filter(q => q.questionId !== page?.tryId && (!allowed || allowed.has(q.questionId)))
+    : bank;
   const sample = pickSampleQuestions(eligible, count, !!page);
   if (sample.length === 0) return null;
   const copy = SAMPLE_COPY[landingCopyLanguage(language, examId)] ?? SAMPLE_COPY.en!;

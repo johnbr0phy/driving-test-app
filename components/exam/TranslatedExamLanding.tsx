@@ -99,7 +99,7 @@ export function TranslatedExamLanding({
   examId: string;
   lang: TestLanguage;
   content: TranslatedLandingContent;
-  samples?: boolean;
+  samples?: boolean | "guest";
   related?: boolean;
 }) {
   const { exam, url } = urls(examId, lang);
@@ -267,7 +267,7 @@ export function TranslatedExamLanding({
         </div>
       </div>
 
-      {samples && (v1 ? <ExamSampleQuestions examId={examId as ExamId} lang={lang} page={statePage} /> : <SampleQuestionsV2 examId={examId} />)}
+      {samples && (v1 ? <ExamSampleQuestions guestOnly={samples === "guest"} examId={examId as ExamId} lang={lang} page={statePage} /> : <SampleQuestionsV2 examId={examId} />)}
 
       {/* FAQ */}
       <div className="bg-gray-50 dark:bg-gray-950">

@@ -100,6 +100,7 @@ import rodrpcivRo from "./examTranslations/rodrpciv.ro.json";
 import grdrivingEl from "./examTranslations/grdriving.el.json";
 import bedrivingNl from "./examTranslations/bedriving.nl.json";
 import nltheorieNl from "./examTranslations/nltheorie.nl.json";
+import cacitFr from "./examTranslations/cacit.fr.json";
 import bedrivingFr from "./examTranslations/bedriving.fr.json";
 import plcpcPl from "./examTranslations/plcpc.pl.json";
 
@@ -5837,6 +5838,8 @@ const uklitu: ExamConfig = {
 
 const cacit: ExamConfig = {
   id: "cacit",
+  translations: { fr: examTranslation(cacitFr) },
+  review: { fr: "machine" },
   stateCode: "CACIT",
   idBase: 10200,
   slug: "/canadian-citizenship",

@@ -3,3 +3,5 @@
 German practice at `/de/safe-agilist-uebungstest` preserves English IDs, scoring and access. [Scaled Agile](https://scaledagile.com/certification/safe-agilist/) offers SAFe Agilist in German. The landing remains on index hold with guest samples only.
 
 French practice at `/fr/examen-blanc/safe-agilist` shares the English IDs, scoring and access rules. [Scaled Agile](https://support.scaledagile.com/en/articles/9791423-what-languages-are-safe-6-0-courses-available-in) lists French for SAFe Agilist. The landing remains on index hold.
+
+The [AI-Empowered SAFe Agilist exam guide](https://support.scaledagile.com/en/articles/13835858-exam-study-guide-ai-empowered-sa-safe-agilist-exam-for-leading-safe) dated October 20, 2026 and the [current certification page](https://scaledagile.com/certification/safe-agilist/) both specify 45 questions, 90 minutes and an 80% pass mark, checked December 26, 2026. The provider offers a bilingual exam with a French-language Leading SAFe session. The French practice page explains this booking distinction.

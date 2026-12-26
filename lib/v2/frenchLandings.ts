@@ -11,6 +11,7 @@ const paths: Record<string, string> = {
   capm: "/fr/examen-blanc/capm",
   safe: "/fr/examen-blanc/safe-agilist",
   eqao9: "/fr/examen-blanc/eqao-grade-9-math",
+  wonderlic: "/fr/examen-blanc/wonderlic",
   az900: "/fr/examen-blanc/az-900",
 };
 

@@ -23,6 +23,9 @@ import stateSpanishIds from "./stateSpanishIds.json";
 import { stateLabelEs, stateSpanishTranslation } from "./stateSpanish";
 import { withoutHiddenSpanish } from "./hiddenSpanish";
 import type { Language, TestLanguage } from "@/i18n";
+import nscacptZh from "./examTranslations/nscacpt.zh.json";
+import imacma1Zh from "./examTranslations/imacma1.zh.json";
+import camsZh from "./examTranslations/cams.zh.json";
 import ai200Zh from "./examTranslations/ai200.zh.json";
 import auhrZh from "./examTranslations/auhr.zh.json";
 import aumotonswZh from "./examTranslations/aumotonsw.zh.json";
@@ -15029,8 +15032,8 @@ const defisch: ExamConfig = {
 
 const cams: ExamConfig = {
   id: "cams",
-  translations: { de: examTranslation(camsDe) },
-  review: { de: "machine" },
+  translations: { de: examTranslation(camsDe), zh: examTranslation(camsZh) },
+  review: { de: "machine", zh: "machine" },
   stateCode: "CAMS",
   idBase: 62700,
   slug: "/cams",
@@ -19452,6 +19455,8 @@ const ukplab1: ExamConfig = {
 
 const imacma1: ExamConfig = {
   id: "imacma1",
+  translations: { zh: examTranslation(imacma1Zh) },
+  review: { zh: "machine" },
   stateCode: "IMACMA1",
   idBase: 68300,
   slug: "/ima-cma-part-1",
@@ -28703,8 +28708,9 @@ const nscacpt: ExamConfig = {
   translations: {
     es: examTranslation(nscacptEs),
     ja: examTranslation(nscacptJa),
+    zh: examTranslation(nscacptZh),
   },
-  review: { es: "machine", ja: "machine" },
+  review: { es: "machine", ja: "machine", zh: "machine" },
   stateCode: "NSCACPT",
   idBase: 51500,
   slug: "/nsca-cpt",

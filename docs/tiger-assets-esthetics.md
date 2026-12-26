@@ -10,7 +10,7 @@ Each of the seven variants was a separate identity-preserving edit of the happy 
 
 | Slot | Expression |
 | --- | --- |
-| 01 | Mastery: joyful open smile, starry eyes, small gold crown and sparkles |
+| 01 | Mastery: joyful open smile, dark brown eyes with round white catchlights, small gold crown and sparkles around the crown |
 | 02 | Celebration: laughing open smile, happy eyes and confetti, no crown |
 | 03 | Default: friendly open smile and open eyes |
 | 04 | Encouraging: confident closed smile, open eyes and relaxed brows |

@@ -1,0 +1,2366 @@
+{
+  "overlay": {
+    "questions": {
+      "PMIACP-T1-001": {
+        "stem": "Un élément du backlog est trop volumineux pour être terminé en une itération. Que devrait faire l’équipe ?",
+        "explanation": "L’affinement permet de décomposer les éléments du backlog pour que chacun puisse être terminé et apporter de la valeur en une itération. Découper par phases de conception, réalisation et test donne des éléments sans valeur autonome.",
+        "options": [
+          "Le répartir sur plusieurs itérations",
+          "Le découper en éléments plus petits ayant chacun de la valeur",
+          "Le diviser en tâches de conception, de réalisation et de test",
+          "Prolonger l’itération pour le terminer"
+        ],
+        "skillLabel": "Produit 1 · Affiner le backlog produit"
+      },
+      "PMIACP-T1-002": {
+        "stem": "Pourquoi créer un produit minimum viable avant la solution complète ?",
+        "explanation": "Un MVP est la réalisation minimale permettant de déterminer si la solution répond à un besoin réel avant d’investir davantage. Une exploration technique (spike) valide une approche et une MMF est la plus petite fonctionnalité commercialisable.",
+        "options": [
+          "Pour vérifier le besoin du marché à moindre coût",
+          "Pour valider une approche technique",
+          "Pour recueillir toutes les exigences au départ",
+          "Pour livrer la plus petite partie commercialisable"
+        ],
+        "skillLabel": "État d’esprit 1 · Expérimenter tôt"
+      },
+      "PMIACP-T1-003": {
+        "stem": "L’équipe ignore si une nouvelle base de données supportera la charge prévue. Que devrait-elle faire ?",
+        "explanation": "Une exploration (spike) d’architecture ou liée à un risque est une courte expérience de durée fixe visant à lever une incertitude technique avant de s’engager. Une entrée au backlog ou un conseil ne répond pas immédiatement à la question.",
+        "options": [
+          "Ajouter un test de charge à la définition de fini",
+          "Inscrire le sujet au backlog ajusté aux risques",
+          "Mener une exploration technique limitée dans le temps",
+          "Consulter la communauté de pratique"
+        ],
+        "skillLabel": "Livraison 3 · Gérer les obstacles et les risques"
+      },
+      "PMIACP-T1-004": {
+        "stem": "Quel outil rend visibles les progrès et les obstacles de l’équipe pour toute personne qui passe ?",
+        "explanation": "Un radiateur d’information est un grand affichage bien visible qui présente la situation, les progrès et les obstacles.",
+        "options": [
+          "La feuille de route produit",
+          "L’accord de travail",
+          "La cartographie des récits utilisateurs",
+          "Le radiateur d’information"
+        ],
+        "skillLabel": "État d’esprit 4 · Renforcer la transparence"
+      },
+      "PMIACP-T1-005": {
+        "stem": "Un développeur doit apprendre rapidement les fonctions de base d’un nouvel outil de test. Quelle approche convient ?",
+        "explanation": "La formation transmet une compétence ou un ensemble de connaissances défini. Le coaching aide chacun à trouver ses propres réponses. Le mentorat est un accompagnement à plus long terme par une personne expérimentée.",
+        "options": [
+          "La revue par les pairs",
+          "Le mentorat",
+          "La formation",
+          "Le coaching"
+        ],
+        "skillLabel": "Leadership 1 · Autonomiser les équipes"
+      },
+      "PMIACP-T1-006": {
+        "stem": "Quelle pratique donne le premier indice de satisfaction des clients ?",
+        "explanation": "Livrer par petits incréments permet aux clients d’utiliser tôt le produit fonctionnel et d’évaluer leur satisfaction en situation réelle. Les enquêtes, comités et rapports recueillent des avis sur les projets envisagés.",
+        "options": [
+          "Livrer fréquemment de petits incréments",
+          "Envoyer aux clients des rapports d’avancement hebdomadaires",
+          "Mener des enquêtes de satisfaction mensuelles",
+          "Créer un comité consultatif de clients"
+        ],
+        "skillLabel": "Livraison 1 · Recueillir des retours précoces"
+      },
+      "PMIACP-T1-007": {
+        "stem": "La compilation échoue sans cesse. Quelle technique consiste à répéter la question « pourquoi » pour remonter à la cause profonde ?",
+        "explanation": "Les cinq pourquoi consistent à rechercher la cause de chaque réponse jusqu’à trouver la cause profonde. Les autres techniques servent à estimer ou à établir les priorités.",
+        "options": [
+          "L’estimation par affinité",
+          "Les cinq pourquoi",
+          "MoSCoW",
+          "Le planning poker"
+        ],
+        "skillLabel": "Leadership 2 · Faciliter la résolution de problèmes"
+      },
+      "PMIACP-T1-008": {
+        "stem": "Avec quelle technique chacun révèle-t-il sa carte d’estimation au même moment que les autres ?",
+        "explanation": "Au planning poker, chaque personne choisit une carte en privé et toutes les cartes sont révélées simultanément pour limiter le biais d’ancrage. L’équipe discute ensuite des écarts.",
+        "options": [
+          "L’estimation ascendante",
+          "L’estimation par affinité",
+          "Le temps idéal",
+          "Le planning poker"
+        ],
+        "skillLabel": "Produit 1 · Affiner le backlog produit"
+      },
+      "PMIACP-T1-009": {
+        "stem": "Une équipe remanie le plan du mois prochain après une démonstration au client. Quelle valeur du Manifeste agile illustre-t-elle ?",
+        "explanation": "Le Manifeste agile privilégie l’adaptation au changement par rapport au suivi d’un plan. L’équipe applique cette valeur en s’adaptant aux retours obtenus pendant la démonstration.",
+        "options": [
+          "Des logiciels opérationnels",
+          "La collaboration avec les clients",
+          "L’adaptation au changement",
+          "Les individus et leurs interactions"
+        ],
+        "skillLabel": "État d’esprit 2 · Adopter la pensée agile"
+      },
+      "PMIACP-T1-010": {
+        "stem": "Qu’est-ce qu’un backlog ajusté aux risques ?",
+        "explanation": "Le backlog ajusté aux risques inclut le travail de réponse aux risques et le classe avec les fonctionnalités pour réduire les risques tôt.",
+        "options": [
+          "Un backlog classé par valeur par unité d’effort",
+          "Un backlog estimé en points de récit",
+          "Un backlog découpé par livraison",
+          "Un backlog intégrant les réponses aux risques dans ses priorités"
+        ],
+        "skillLabel": "Livraison 3 · Gérer les obstacles et les risques"
+      },
+      "PMIACP-T1-011": {
+        "stem": "Une équipe est répartie sur trois fuseaux horaires. Qu’est-ce qui favorise le mieux la transparence ?",
+        "explanation": "Une équipe distribuée a besoin d’une stratégie de communication qui offre à tous, à tout moment, les mêmes informations à jour. Un tableau numérique partagé en est un exemple.",
+        "options": [
+          "Un tableau en ligne commun",
+          "Un tableau par site",
+          "Un courriel quotidien de suivi",
+          "Une visioconférence hebdomadaire"
+        ],
+        "skillLabel": "État d’esprit 4 · Renforcer la transparence"
+      },
+      "PMIACP-T1-012": {
+        "stem": "À l’annonce d’un plan, un membre de l’équipe semble tendu et garde le silence. Que devrait faire le praticien agile ?",
+        "explanation": "Déceler les signes non verbaux et en reparler en privé relève de l’intelligence émotionnelle. Demander des objections en public ou attendre la rétrospective risque de ne pas susciter une réponse franche.",
+        "options": [
+          "Le noter pour la prochaine rétrospective",
+          "Lui parler en privé après l’annonce",
+          "Demander immédiatement à l’équipe si elle a des objections",
+          "Expliquer à nouveau le plan en détail"
+        ],
+        "skillLabel": "Leadership 1 · Autonomiser les équipes"
+      },
+      "PMIACP-T1-013": {
+        "stem": "Quel événement permet régulièrement aux parties prenantes de donner leur avis sur le produit ?",
+        "explanation": "À chaque revue d’itération, l’équipe présente l’incrément aux parties prenantes et recueille ainsi régulièrement leurs commentaires.",
+        "options": [
+          "La rétrospective",
+          "L’affinement du backlog",
+          "La réunion quotidienne",
+          "La revue d’itération"
+        ],
+        "skillLabel": "Livraison 1 · Recueillir des retours précoces"
+      },
+      "PMIACP-T1-014": {
+        "stem": "À quoi sert principalement un diagramme en arêtes de poisson ?",
+        "explanation": "Le diagramme en arêtes de poisson, ou diagramme d’Ishikawa, présente les causes possibles par catégorie pour faciliter la recherche de la cause profonde.",
+        "options": [
+          "À regrouper les causes possibles d’un problème",
+          "À classer les éléments du backlog par valeur métier",
+          "À prévoir une date de livraison",
+          "À suivre le travail en cours"
+        ],
+        "skillLabel": "Leadership 2 · Faciliter la résolution de problèmes"
+      },
+      "PMIACP-T1-015": {
+        "stem": "Qu’estiment les points de récit utilisateur ?",
+        "explanation": "Les points de récit sont une unité de taille relative qui permet de comparer les éléments. L’effort sans interruption correspond au temps idéal. Le temps écoulé se mesure après le travail et n’est pas estimé par rapport aux autres éléments.",
+        "options": [
+          "L’ordre de valeur métier",
+          "La taille relative du travail",
+          "Le temps écoulé jusqu’à la fin",
+          "L’effort sans interruption"
+        ],
+        "skillLabel": "Produit 1 · Affiner le backlog produit"
+      },
+      "PMIACP-T1-016": {
+        "stem": "Sur un nouveau marché, les liens de cause à effet ne se comprennent qu’après coup. Quelle approche convient ?",
+        "explanation": "Pour comprendre un système complexe, il faut interagir avec lui. L’équipe mène donc de petites expériences et amplifie ce qui fonctionne. L’analyse experte convient aux problèmes ordonnés et l’action immédiate au chaos.",
+        "options": [
+          "Agir immédiatement pour stabiliser la situation",
+          "Appliquer la meilleure pratique documentée",
+          "Mener de petites expériences dont l’échec serait sans gravité",
+          "Faire appel à des experts pour analyser la situation"
+        ],
+        "skillLabel": "État d’esprit 2 · Adopter la pensée agile"
+      },
+      "PMIACP-T1-017": {
+        "stem": "Un risque a 20 % de chances de se matérialiser et coûterait 15 jours. Quel est son impact attendu en jours ?",
+        "explanation": "L’impact attendu est le produit de la probabilité par l’impact. On obtient 0,2 × 15 = 3 jours. La réponse 15 ignore la probabilité.",
+        "options": [
+          "3",
+          "12",
+          "15",
+          "35"
+        ],
+        "skillLabel": "Livraison 3 · Gérer les obstacles et les risques"
+      },
+      "PMIACP-T1-018": {
+        "stem": "Pendant une rétrospective, une personne reproche à un collègue l’échec d’une mise en production. Que devrait faire le facilitateur ?",
+        "explanation": "Une culture sans reproches permet de rester objectif et d’examiner le système qui a permis l’échec. Demander au collègue de se défendre transforme la discussion en procès.",
+        "options": [
+          "Recentrer la discussion sur le processus plutôt que sur la personne",
+          "Poursuivre la discussion à part",
+          "Laisser le collègue expliquer les faits",
+          "Faire voter l’équipe sur la cause"
+        ],
+        "skillLabel": "État d’esprit 5 · Favoriser la sécurité psychologique"
+      },
+      "PMIACP-T1-019": {
+        "stem": "Qu’est-ce qui instaure un climat de confiance dans une équipe agile ?",
+        "explanation": "Le référentiel cite la communication transparente comme exemple pour établir la confiance. Les objectifs, les rôles et les activités ont d’autres fonctions.",
+        "options": [
+          "Des activités régulières de cohésion",
+          "Un partage ouvert de l’information",
+          "Une définition claire des rôles",
+          "Des objectifs de performance collectifs"
+        ],
+        "skillLabel": "Leadership 1 · Autonomiser les équipes"
+      },
+      "PMIACP-T1-020": {
+        "stem": "Une équipe a livré 20, 24 et 22 points au cours des trois dernières itérations. Il reste 132 points. Combien d’itérations faut-il encore prévoir environ ?",
+        "explanation": "La vélocité moyenne est de (20 + 24 + 22) ÷ 3, soit 22. Le calcul 132 ÷ 22 donne 6 itérations. Retenir uniquement la meilleure itération (24) donne une prévision optimiste de 5,5. Après 5 itérations à ce rythme, il resterait du travail.",
+        "options": [
+          "5",
+          "6",
+          "7",
+          "8"
+        ],
+        "skillLabel": "Livraison 2 · Gérer les indicateurs agiles"
+      },
+      "PMIACP-T1-021": {
+        "stem": "Quelle technique classe les exigences en indispensables, souhaitables, possibles et exclues pour cette fois ?",
+        "explanation": "MoSCoW est une technique de priorisation par la valeur dont le nom vient de ses quatre catégories en anglais.",
+        "options": [
+          "Le planning poker",
+          "L’analyse de Kano",
+          "Le vote par points",
+          "MoSCoW"
+        ],
+        "skillLabel": "Produit 1 · Affiner le backlog produit"
+      },
+      "PMIACP-T1-022": {
+        "stem": "L’équipe envisage trois façons de corriger un défaut récurrent. Comment choisir ?",
+        "explanation": "Le référentiel prévoit de déterminer avec l’équipe les stratégies de résolution qui apporteront le plus de valeur. Le coût, la rapidité et la sécurité comptent, mais la valeur tranche.",
+        "options": [
+          "S’accorder sur la correction la moins chère",
+          "S’accorder sur la correction la plus rapide",
+          "S’accorder sur la correction la plus utile",
+          "S’accorder sur la correction la plus sûre"
+        ],
+        "skillLabel": "Leadership 2 · Faciliter la résolution de problèmes"
+      },
+      "PMIACP-T1-023": {
+        "stem": "Une évaluation d’adéquation révèle que les exigences d’un livrable sont fixes et réglementées. Quelle réponse est raisonnable ?",
+        "explanation": "Les outils d’adéquation indiquent où l’agilité convient. Des exigences fixes et réglementées se prêtent mal aux itérations. Une approche hybride planifie donc cette partie de façon prédictive et traite le reste de manière adaptative.",
+        "options": [
+          "Le livrer quand même en sprints courts",
+          "Planifier cette partie de manière prédictive",
+          "Ajouter une exploration technique pour l’étudier",
+          "Utiliser Kanban pour cette partie"
+        ],
+        "skillLabel": "État d’esprit 2 · Adopter la pensée agile"
+      },
+      "PMIACP-T1-024": {
+        "stem": "Que montre un graphique de réduction des risques ?",
+        "explanation": "Ce graphique représente l’exposition totale aux risques à chaque itération. Elle devrait diminuer à mesure que les risques sont atténués. Les autres choix décrivent un graphique du reste à faire, un diagramme de flux cumulé et un graphique de progression.",
+        "options": [
+          "L’évolution de l’exposition totale aux risques",
+          "L’évolution du travail restant",
+          "L’évolution du travail dans chaque état",
+          "L’évolution du périmètre réalisé"
+        ],
+        "skillLabel": "Livraison 3 · Gérer les obstacles et les risques"
+      },
+      "PMIACP-T1-025": {
+        "stem": "Quelle technique permet d’estimer rapidement de nombreux récits en les plaçant au mur à côté de récits similaires ?",
+        "explanation": "L’estimation par affinité regroupe les éléments de taille similaire, ce qui permet d’estimer rapidement un backlog volumineux.",
+        "options": [
+          "La méthode Delphi à large bande",
+          "L’estimation à trois points",
+          "L’estimation par affinité",
+          "Le comptage des points de fonction"
+        ],
+        "skillLabel": "Produit 1 · Affiner le backlog produit"
+      },
+      "PMIACP-T1-026": {
+        "stem": "Qu’est-ce qui caractérise le dialogue par rapport au débat ?",
+        "explanation": "Le référentiel recommande de privilégier le dialogue. Celui-ci permet d’explorer ensemble les points de vue. Chercher à convaincre et départager des positions relève du débat.",
+        "options": [
+          "Convaincre les autres avec des preuves",
+          "Parvenir vite à une décision",
+          "Choisir entre deux positions",
+          "Explorer les idées pour les comprendre"
+        ],
+        "skillLabel": "État d’esprit 5 · Favoriser la sécurité psychologique"
+      },
+      "PMIACP-T1-027": {
+        "stem": "Quel type de leader le Guide Scrum décrit-il pour le Scrum Master ?",
+        "explanation": "Selon le Guide Scrum de 2020, les Scrum Masters sont de véritables leaders au service de la Scrum Team et de l’ensemble de l’organisation.",
+        "options": [
+          "Un leader qui se met au service des autres",
+          "Un leader qui attribue les tâches",
+          "Un leader qui réalise des audits",
+          "Un leader qui commande"
+        ],
+        "skillLabel": "Leadership 1 · Autonomiser les équipes"
+      },
+      "PMIACP-T1-028": {
+        "stem": "Un comité de pilotage demande quand une version sera prête. Quel indicateur convient à ce public ?",
+        "explanation": "Les indicateurs doivent convenir au public. Le graphique de progression de la version compare le périmètre réalisé au périmètre total au fil du temps et aide à prévoir la livraison. Les graphiques du sprint ne couvrent pas la version entière.",
+        "options": [
+          "Le tableau des tâches du sprint",
+          "Le graphique de progression de la version",
+          "Le graphique quotidien du reste à faire du sprint",
+          "Le graphique d’âge des éléments de travail"
+        ],
+        "skillLabel": "Livraison 2 · Gérer les indicateurs agiles"
+      },
+      "PMIACP-T1-029": {
+        "stem": "Une nouvelle équipe se dispute régulièrement sur le moment des revues de code. Que devrait-elle établir ?",
+        "explanation": "L’accord de travail regroupe les règles que l’équipe se donne pour collaborer, comme le moment des revues. La définition de fini fixe les exigences de qualité du travail terminé, pas les habitudes de l’équipe.",
+        "options": [
+          "Une définition de fini",
+          "Un plan de livraison",
+          "Un accord de travail",
+          "Une vision dans la charte d’équipe"
+        ],
+        "skillLabel": "État d’esprit 3 · Favoriser la collaboration dans l’équipe"
+      },
+      "PMIACP-T1-030": {
+        "stem": "Quelle pratique permet aux membres de plusieurs équipes de partager régulièrement leurs connaissances sur un sujet ?",
+        "explanation": "Les communautés de pratique rassemblent des personnes de différentes équipes qui partagent un intérêt et apprennent les unes des autres. Le Scrum de Scrums coordonne les dépendances entre équipes.",
+        "options": [
+          "La revue de sprint",
+          "La réunion quotidienne",
+          "Le Scrum de Scrums",
+          "La communauté de pratique"
+        ],
+        "skillLabel": "Leadership 3 · Favoriser le partage des connaissances"
+      },
+      "PMIACP-T1-031": {
+        "stem": "À qui montrer un incrément terminé pour recueillir rapidement des avis ?",
+        "explanation": "On présente les incréments qui apportent de la valeur pour recueillir tôt les avis des personnes qui utiliseront ou financeront le produit.",
+        "options": [
+          "À l’équipe d’assurance qualité",
+          "Aux parties prenantes et aux clients",
+          "À toute l’équipe de développement",
+          "D’abord au Product Owner"
+        ],
+        "skillLabel": "Produit 2 · Gérer les incréments"
+      },
+      "PMIACP-T1-032": {
+        "stem": "Quelle technique représente toutes les étapes de la demande à la livraison pour repérer les retards ?",
+        "explanation": "La cartographie de la chaîne de valeur montre le flux de valeur de bout en bout et distingue le temps à valeur ajoutée du temps sans valeur ajoutée.",
+        "options": [
+          "L’atelier d’adaptation du processus",
+          "La carte mentale",
+          "La cartographie de la chaîne de valeur",
+          "La cartographie des récits utilisateurs"
+        ],
+        "skillLabel": "Livraison 4 · Repérer et éliminer les gaspillages"
+      },
+      "PMIACP-T1-033": {
+        "stem": "Dans le référentiel, quelle action pour raccourcir les boucles de rétroaction concerne les parties prenantes ?",
+        "explanation": "Pour raccourcir les boucles de rétroaction, le référentiel indique d’associer les parties prenantes dès le premier jour. Diffuser les indicateurs, présenter les incréments et valider les critères d’acceptation relèvent d’autres tâches.",
+        "options": [
+          "Valider les critères avec elles",
+          "Leur présenter des incréments",
+          "Diffuser les indicateurs auprès d’elles",
+          "Les associer dès le premier jour"
+        ],
+        "skillLabel": "État d’esprit 6 · Raccourcir les boucles de retour"
+      },
+      "PMIACP-T1-034": {
+        "stem": "L’équipe attend toujours que le praticien agile prenne toutes les décisions. Que devrait-il faire ?",
+        "explanation": "Autonomiser une équipe consiste à l’accompagner pour qu’elle décide elle-même. Décider à sa place, même en expliquant pourquoi, entretient sa dépendance. Confier les décisions à un tiers ne développe pas cette capacité.",
+        "options": [
+          "Poser des questions qui aident l’équipe à décider",
+          "Confier les décisions au Product Owner",
+          "Organiser un roulement des décideurs",
+          "Décider et expliquer pourquoi"
+        ],
+        "skillLabel": "Leadership 1 · Autonomiser les équipes"
+      },
+      "PMIACP-T1-035": {
+        "stem": "La vélocité chute fortement pendant deux itérations sans raison connue. Que faire ?",
+        "explanation": "L’équipe examine et analyse ses indicateurs. La rétrospective permet d’étudier ce qui a changé. Les vélocités d’équipes différentes ne sont pas comparables.",
+        "options": [
+          "L’analyser ensemble en rétrospective",
+          "La comparer à la vélocité d’autres équipes",
+          "Demander au Product Owner de l’analyser",
+          "Faire contrôler les estimations par le facilitateur"
+        ],
+        "skillLabel": "Livraison 2 · Gérer les indicateurs agiles"
+      },
+      "PMIACP-T1-036": {
+        "stem": "Qu’est-ce qui devrait déterminer l’objectif d’un incrément ?",
+        "explanation": "Les objectifs de l’incrément sont définis en fonction des priorités métier actuelles. La vélocité limite la quantité de travail réalisable sans déterminer l’objectif.",
+        "options": [
+          "La vélocité de l’équipe",
+          "Le plan de projet initial",
+          "Les plus gros éléments restants",
+          "Les priorités métier actuelles"
+        ],
+        "skillLabel": "Produit 2 · Gérer les incréments"
+      },
+      "PMIACP-T1-037": {
+        "stem": "Cinq équipes développent un seul produit et se bloquent régulièrement. Quelle pratique les coordonne ?",
+        "explanation": "Le Scrum de Scrums se réunit fréquemment pour gérer les dépendances et blocages entre équipes. Les autres pratiques favorisent une vision commune sans traiter les blocages quotidiens.",
+        "options": [
+          "Des rétrospectives communes chaque mois",
+          "Une revue de sprint commune",
+          "Le Scrum de Scrums",
+          "Une définition de fini partagée"
+        ],
+        "skillLabel": "État d’esprit 3 · Favoriser la collaboration dans l’équipe"
+      },
+      "PMIACP-T1-038": {
+        "stem": "Quels temps distingue une cartographie de la chaîne de valeur ?",
+        "explanation": "La cartographie de la chaîne de valeur montre le flux de bout en bout. Elle distingue le temps à valeur ajoutée du temps sans valeur ajoutée, comme l’attente.",
+        "options": [
+          "Le temps idéal et le temps écoulé",
+          "Le temps à valeur ajoutée et le temps d’attente",
+          "Le temps du sprint et celui de la version",
+          "Le temps prévu et le temps réellement écoulé"
+        ],
+        "skillLabel": "Livraison 4 · Repérer et éliminer les gaspillages"
+      },
+      "PMIACP-T1-039": {
+        "stem": "Une nouvelle équipe va développer un système semblable à celui créé l’an dernier par une autre équipe. Que devrait-elle faire en premier ?",
+        "explanation": "Exploiter les connaissances de l’organisation consiste à s’appuyer sur les initiatives similaires, les personnes et les processus concernés. Les personnes qui ont réalisé le travail en savent bien plus que ce que contiennent un rapport, du code ou un backlog.",
+        "options": [
+          "Parler à l’équipe qui l’a créé",
+          "Étudier le code de ce système",
+          "Examiner le backlog de cette équipe",
+          "Lire le rapport final du projet"
+        ],
+        "skillLabel": "Leadership 3 · Favoriser le partage des connaissances"
+      },
+      "PMIACP-T1-040": {
+        "stem": "Quel tableau montre le travail qui passe par des colonnes comme À faire, En cours et Terminé ?",
+        "explanation": "Un tableau Kanban ou tableau des tâches représente les éléments de travail et leur état dans des colonnes qui suivent les étapes du flux de travail.",
+        "options": [
+          "La feuille de route produit",
+          "Le graphique du reste à faire",
+          "La cartographie des récits utilisateurs",
+          "Le tableau Kanban"
+        ],
+        "skillLabel": "Produit 3 · Visualiser le travail"
+      },
+      "PMIACP-T1-041": {
+        "stem": "Quelle technique teste rapidement une idée commerciale par des cycles de construction, de mesure et d’apprentissage ?",
+        "explanation": "Le Lean Startup s’appuie sur de courts cycles de construction, de mesure et d’apprentissage pour valider les idées auprès d’utilisateurs réels. Le design thinking part de l’empathie envers les utilisateurs et du prototypage.",
+        "options": [
+          "Le design thinking",
+          "La cartographie de la chaîne de valeur",
+          "Le Lean Startup",
+          "Le kaizen"
+        ],
+        "skillLabel": "État d’esprit 6 · Raccourcir les boucles de retour"
+      },
+      "PMIACP-T1-042": {
+        "stem": "Un désaccord entre deux développeurs a dégénéré en attaques personnelles. Par quoi commencer ?",
+        "explanation": "Le référentiel demande de déterminer la cause profonde et le niveau du conflit avant de choisir une intervention. Organiser une discussion ou rappeler l’accord sont des interventions qui viennent ensuite.",
+        "options": [
+          "Leur rappeler l’accord de travail",
+          "Comprendre ce qui sous-tend réellement le conflit",
+          "Les réunir pour en parler",
+          "Attendre la prochaine rétrospective"
+        ],
+        "skillLabel": "Leadership 6 · Faciliter la gestion des conflits"
+      },
+      "PMIACP-T1-043": {
+        "stem": "Comment l’équipe confirme-t-elle que les livrables d’une itération sont acceptables ?",
+        "explanation": "Le référentiel demande de vérifier que les livrables satisfont aux critères d’acceptation. La vélocité, les graphiques du reste à faire et les heures montrent l’avancement et l’effort sans établir que le livrable répond au besoin du client.",
+        "options": [
+          "En vérifiant sa vélocité",
+          "En vérifiant les heures consignées",
+          "En vérifiant le reste à faire du sprint",
+          "En vérifiant les critères d’acceptation"
+        ],
+        "skillLabel": "Livraison 6 · Impliquer activement les clients"
+      },
+      "PMIACP-T1-044": {
+        "stem": "Une rétrospective révèle que le passage du travail aux tests crée des retards. Quelle est la meilleure étape suivante ?",
+        "explanation": "On exploite la rétrospective en convenant d’une petite amélioration concrète à tester dès l’itération suivante. La revue de sprint examine le produit, le backlog produit concerne le travail sur celui-ci et la mesure seule ne change rien.",
+        "options": [
+          "En parler à la prochaine revue de sprint",
+          "Mesurer le délai de transfert et y revenir plus tard",
+          "Choisir un changement à essayer dès la prochaine itération",
+          "Ajouter le problème au backlog produit"
+        ],
+        "skillLabel": "État d’esprit 3 · Favoriser la collaboration dans l’équipe"
+      },
+      "PMIACP-T1-045": {
+        "stem": "Quel terme désigne les petites améliorations continues de la manière de travailler ?",
+        "explanation": "Le kaizen consiste à améliorer en continu par petits changements. Il figure parmi les techniques d’amélioration des processus du référentiel.",
+        "options": [
+          "Muda",
+          "Kaizen",
+          "Kanban",
+          "Jidoka"
+        ],
+        "skillLabel": "Livraison 5 · Améliorer en continu"
+      },
+      "PMIACP-T1-046": {
+        "stem": "Une colonne du tableau Kanban contient bien plus d’éléments que sa limite de travail en cours. Qu’est-ce que cela signale ?",
+        "explanation": "Le travail qui s’accumule au-delà de la limite dans une colonne signale que cette étape ne suit pas le rythme et constitue une contrainte. La visualisation permet à l’équipe de le constater et d’agir.",
+        "options": [
+          "Une contrainte à cette étape",
+          "Une capacité inutilisée à cette étape",
+          "Des reprises à une étape ultérieure",
+          "Une faible demande en amont"
+        ],
+        "skillLabel": "Produit 3 · Visualiser le travail"
+      },
+      "PMIACP-T1-047": {
+        "stem": "L’équipe règle discrètement un problème de processus sans qu’on le lui demande. Que devrait faire le praticien agile ?",
+        "explanation": "Reconnaître et célébrer un comportement agile le renforce. Une amélioration spontanée portée par l’équipe est précisément le comportement à encourager.",
+        "options": [
+          "La remercier seulement en privé",
+          "Lui demander d’en parler d’abord avec lui",
+          "Reconnaître publiquement cette initiative",
+          "La consigner dans la documentation des processus"
+        ],
+        "skillLabel": "Leadership 4 · Promouvoir les principes et pratiques agiles"
+      },
+      "PMIACP-T1-048": {
+        "stem": "Qu’est-ce qu’un spécialiste polyvalent ?",
+        "explanation": "Un spécialiste polyvalent possède une expertise approfondie dans un domaine et des compétences pratiques dans d’autres. Il peut donc aider là où l’équipe en a besoin.",
+        "options": [
+          "Un coordinateur de plusieurs spécialistes",
+          "Une personne aussi compétente en tout",
+          "Un expert d’une seule compétence étroite",
+          "Un expert d’un domaine capable d’agir dans d’autres"
+        ],
+        "skillLabel": "État d’esprit 7 · Accueillir le changement"
+      },
+      "PMIACP-T1-049": {
+        "stem": "Quelle approche résout généralement le mieux un conflit dans l’équipe ?",
+        "explanation": "Le référentiel préconise la collaboration. Les deux parties élaborent une solution qui répond à leurs intérêts communs. Le compromis et l’accommodement laissent certains besoins insatisfaits.",
+        "options": [
+          "Collaborer à une solution commune",
+          "Faire un compromis pour que chacun gagne un peu",
+          "Laisser le facilitateur proposer une solution",
+          "Accepter le point de vue de l’autre partie"
+        ],
+        "skillLabel": "Leadership 6 · Faciliter la gestion des conflits"
+      },
+      "PMIACP-T1-050": {
+        "stem": "Quelle technique aide l’équipe à découvrir qui sont ses clients et ce dont ils ont besoin ?",
+        "explanation": "Pour identifier les clients et analyser leurs besoins, on commence par leur parler. Les autres techniques portent sur les processus de l’équipe ou les estimations.",
+        "options": [
+          "La cartographie de la chaîne de valeur",
+          "Les entretiens avec les clients",
+          "Le planning poker",
+          "Les rétrospectives"
+        ],
+        "skillLabel": "Livraison 6 · Impliquer activement les clients"
+      },
+      "PMIACP-T1-051": {
+        "stem": "Un développeur défendait un autre cadre de travail, mais l’équipe a fait un choix différent. Que devrait-il faire maintenant ?",
+        "explanation": "Le référentiel demande de s’engager à respecter les décisions de l’équipe même en cas de désaccord. Un nouveau vote, une réouverture en rétrospective ou un prototype parallèle maintiennent le désaccord.",
+        "options": [
+          "Prototyper l’autre option pour comparer",
+          "Demander un nouveau vote au prochain sprint",
+          "Relancer le sujet en rétrospective",
+          "Soutenir pleinement la décision"
+        ],
+        "skillLabel": "État d’esprit 3 · Favoriser la collaboration dans l’équipe"
+      },
+      "PMIACP-T1-052": {
+        "stem": "À quoi une limite de travail en cours incite-t-elle l’équipe ?",
+        "explanation": "Limiter le travail en cours pousse l’équipe à terminer ce qui est commencé avant de prendre du travail supplémentaire, ce qui réduit le temps de cycle. L’estimation relative, la visualisation et le classement par valeur sont des pratiques distinctes.",
+        "options": [
+          "Terminer les éléments avant d’en prendre d’autres",
+          "Rendre le travail visible pour tous",
+          "Comparer la taille des éléments entre eux",
+          "Classer les éléments par valeur métier"
+        ],
+        "skillLabel": "Livraison 7 · Optimiser le flux"
+      },
+      "PMIACP-T1-053": {
+        "stem": "Quelle est la meilleure façon de définir comment se manifestera la valeur d’une fonctionnalité ?",
+        "explanation": "Le référentiel demande de définir la manifestation de la valeur, par exemple à l’aide de critères de réussite. Les critères d’acceptation et la définition de fini indiquent quand le travail est terminé sans établir la valeur apportée.",
+        "options": [
+          "Convenir de la définition de fini",
+          "Convenir du périmètre de la fonctionnalité",
+          "Convenir des critères de réussite",
+          "Convenir des critères d’acceptation"
+        ],
+        "skillLabel": "Produit 4 · Gérer la livraison de valeur"
+      },
+      "PMIACP-T1-054": {
+        "stem": "Les parties prenantes décrivent la finalité du produit de façons très différentes. Que devrait faire le praticien agile ?",
+        "explanation": "Le praticien définit avec toutes les parties prenantes une finalité et une vision comprises de tous. Choisir ou fusionner des versions ne garantit pas que chacun partage cette vision.",
+        "options": [
+          "Adopter la version du commanditaire",
+          "Construire une compréhension commune de cette finalité",
+          "Réunir toutes les versions dans un document",
+          "Laisser le Product Owner en choisir une"
+        ],
+        "skillLabel": "Leadership 5 · Promouvoir une vision et une finalité communes"
+      },
+      "PMIACP-T1-055": {
+        "stem": "Un client important change ses priorités en pleine préparation d’une version. Que devrait faire l’équipe ?",
+        "explanation": "Les équipes agiles réordonnent le backlog avec le client pour que les travaux suivants reflètent les nouvelles priorités. Imposer du travail à un sprint en cours ou attendre une procédure de changement ralentit la réaction.",
+        "options": [
+          "Reclasser le backlog avec lui",
+          "Présenter une demande officielle de changement",
+          "Finir la version puis refaire le plan",
+          "Ajouter le changement au sprint en cours"
+        ],
+        "skillLabel": "État d’esprit 7 · Accueillir le changement"
+      },
+      "PMIACP-T1-056": {
+        "stem": "Quelles actions motivent les membres de l’équipe à expérimenter et à prendre des risques ? (Choisissez deux réponses.)",
+        "explanation": "On expérimente quand on dispose de temps et que l’échec est une occasion d’apprendre. Pénaliser l’échec ou récompenser uniquement la réussite décourage la prise de risques.",
+        "options": [
+          "Compter les essais ratés lors des évaluations",
+          "Approuver chaque idée à l’avance",
+          "Récompenser uniquement les idées réussies",
+          "Prévoir du temps pour les expériences",
+          "Célébrer les leçons des essais ratés"
+        ],
+        "skillLabel": "Leadership 1 · Autonomiser les équipes"
+      },
+      "PMIACP-T1-057": {
+        "stem": "Un projet agile a une valeur acquise de 90 000 et un coût réel de 100 000. Quel est son indice de performance des coûts (CPI) ?",
+        "explanation": "Le CPI est la valeur acquise divisée par le coût réel. Le calcul 90 000 ÷ 100 000 donne 0,9. Chaque unité dépensée rapporte donc 0,9 unité de valeur prévue. Le résultat 1,11 inverse la division.",
+        "options": [
+          "0,1",
+          "0,9",
+          "1,11",
+          "10"
+        ],
+        "skillLabel": "Livraison 2 · Gérer les indicateurs agiles"
+      },
+      "PMIACP-T1-058": {
+        "stem": "Quelles caractéristiques aident un groupe à devenir une équipe agile très performante ? (Choisissez deux réponses.)",
+        "explanation": "Les équipes performantes se développent grâce à une composition stable et à la responsabilité collective des objectifs. Les rôles figés, l’attribution hiérarchique et la dispersion entre équipes vont à l’encontre de ces deux facteurs.",
+        "options": [
+          "La responsabilité collective des objectifs",
+          "Une composition stable dans le temps",
+          "Le travail attribué par un responsable",
+          "Des rôles fixés par l’intitulé du poste",
+          "Des membres répartis entre de nombreuses équipes"
+        ],
+        "skillLabel": "État d’esprit 3 · Favoriser la collaboration dans l’équipe"
+      },
+      "PMIACP-T1-059": {
+        "stem": "Des parties prenantes sollicitent sans cesse les développeurs pour des demandes annexes. Comment préserver le flux de travail ?",
+        "explanation": "Le référentiel recommande de protéger l’équipe des interruptions, par exemple en désignant un interlocuteur unique pour les demandes entrantes. Une réserve ou une rotation absorbe les interruptions sans les empêcher.",
+        "options": [
+          "Raccourcir les itérations",
+          "Organiser une rotation du support dans l’équipe",
+          "Faire passer les demandes par un interlocuteur unique",
+          "Garder une réserve de capacité à chaque sprint"
+        ],
+        "skillLabel": "Livraison 7 · Optimiser le flux"
+      },
+      "PMIACP-T1-060": {
+        "stem": "Une fonctionnalité coûte 20 000 à développer et rapporte 50 000 en bénéfices bruts. Quel est son retour sur investissement en pourcentage ?",
+        "explanation": "Le retour sur investissement est le gain net divisé par le coût. Le calcul (50 000 − 20 000) ÷ 20 000 donne 1,5, soit 150 %. Le résultat de 250 % omet de soustraire le coût des bénéfices bruts.",
+        "options": [
+          "30 %",
+          "60 %",
+          "150 %",
+          "250 %"
+        ],
+        "skillLabel": "Produit 4 · Gérer la livraison de valeur"
+      },
+      "PMIACP-T2-001": {
+        "stem": "Qui ordonne les éléments du backlog en tenant compte des avis du client et des parties prenantes ?",
+        "explanation": "Le Product Owner ordonne le backlog en déterminant les priorités avec les clients et les parties prenantes. Les développeurs estiment et planifient leur travail, mais ne fixent pas la priorité métier.",
+        "options": [
+          "Le commanditaire du projet",
+          "Les développeurs seuls",
+          "Le facilitateur de l’équipe",
+          "Le Product Owner"
+        ],
+        "skillLabel": "Produit 1 · Affiner le backlog produit"
+      },
+      "PMIACP-T2-002": {
+        "stem": "L’équipe ignore si les utilisateurs veulent une nouvelle fonctionnalité. Quel moyen permet de le savoir le plus vite ?",
+        "explanation": "Créer un petit incrément et observer l’usage réel valide le besoin par des faits. Les sondages, profils types et avis des ventes expriment des attentes sans montrer les comportements réels.",
+        "options": [
+          "Sonder les utilisateurs cibles",
+          "Livrer une petite partie et mesurer son utilisation",
+          "Tenir un atelier de conception avec les ventes",
+          "Décrire des profils types pour la fonctionnalité"
+        ],
+        "skillLabel": "État d’esprit 1 · Expérimenter tôt"
+      },
+      "PMIACP-T2-003": {
+        "stem": "Quel graphique examiné à chaque itération montre si le risque de l’équipe diminue ?",
+        "explanation": "Le graphique de réduction des risques présente l’exposition totale aux risques à chaque itération pour en assurer le suivi tout au long de la livraison.",
+        "options": [
+          "Le graphique du reste à faire du sprint",
+          "Le diagramme de flux cumulé",
+          "Le graphique de progression de la version",
+          "Le graphique de réduction des risques"
+        ],
+        "skillLabel": "Livraison 3 · Gérer les obstacles et les risques"
+      },
+      "PMIACP-T2-004": {
+        "stem": "Quels éléments ont leur place sur le radiateur d’information de l’équipe ? (Choisissez deux réponses.)",
+        "explanation": "Le radiateur indique la situation, l’avancement, les risques et les obstacles de l’équipe. Les heures individuelles et les classements en font un outil de surveillance qui nuit à la confiance.",
+        "options": [
+          "Les notes privées du responsable",
+          "Les obstacles actuels",
+          "Le classement des développeurs",
+          "Les heures de chaque personne",
+          "Le reste à faire du sprint"
+        ],
+        "skillLabel": "État d’esprit 4 · Renforcer la transparence"
+      },
+      "PMIACP-T2-005": {
+        "stem": "Un ingénieur expérimenté conseille un débutant dans ses choix de carrière pendant plusieurs mois. De quoi s’agit-il ?",
+        "explanation": "Le mentorat est un accompagnement suivi par une personne plus expérimentée, souvent sur la carrière et la pratique du métier. La formation enseigne une compétence précise.",
+        "options": [
+          "La supervision",
+          "Le mentorat",
+          "Le coaching",
+          "La formation"
+        ],
+        "skillLabel": "Leadership 1 · Autonomiser les équipes"
+      },
+      "PMIACP-T2-006": {
+        "stem": "Un client trouve un écran livré difficile à utiliser. Quel événement devrait faire ressortir ce problème ?",
+        "explanation": "Pour recueillir des avis tôt, on présente chaque incrément aux clients lors de sa revue, quand une correction coûte encore peu.",
+        "options": [
+          "L’affinement du backlog",
+          "La rétrospective de l’équipe",
+          "La revue de cet incrément",
+          "La planification d’itération"
+        ],
+        "skillLabel": "Livraison 1 · Recueillir des retours précoces"
+      },
+      "PMIACP-T2-007": {
+        "stem": "Quel outil classe les causes possibles en catégories comme les personnes, les processus et les outils ?",
+        "explanation": "Le diagramme d’Ishikawa, ou en arêtes de poisson, regroupe les causes par catégorie le long d’un axe représentant le problème. Le référentiel le cite pour rechercher les causes profondes.",
+        "options": [
+          "Le diagramme d’Ishikawa",
+          "Le graphique du reste à faire",
+          "Le modèle de Kano",
+          "La cartographie des récits utilisateurs"
+        ],
+        "skillLabel": "Leadership 2 · Faciliter la résolution de problèmes"
+      },
+      "PMIACP-T2-008": {
+        "stem": "À quoi sert principalement l’affinement du backlog ?",
+        "explanation": "L’affinement clarifie les éléments, les classe par priorité, les décompose au besoin et permet de les estimer collectivement. Les autres réponses décrivent une revue, la planification d’itération et une rétrospective.",
+        "options": [
+          "À clarifier, découper et estimer les éléments",
+          "À planifier le travail de l’itération",
+          "À améliorer la façon de travailler de l’équipe",
+          "À examiner l’incrément avec les parties prenantes"
+        ],
+        "skillLabel": "Produit 1 · Affiner le backlog produit"
+      },
+      "PMIACP-T2-009": {
+        "stem": "Selon les principes du Manifeste agile, quel est le principal indicateur d’avancement ?",
+        "explanation": "Selon ce principe, un logiciel opérationnel est la principale mesure des progrès. Les autres notions figurent dans d’autres principes.",
+        "options": [
+          "La conversation en face à face",
+          "La satisfaction du client",
+          "L’excellence technique",
+          "Des logiciels opérationnels"
+        ],
+        "skillLabel": "État d’esprit 2 · Adopter la pensée agile"
+      },
+      "PMIACP-T2-010": {
+        "stem": "Deux obstacles bloquent l’équipe en même temps. Comment les traiter ?",
+        "explanation": "Le référentiel demande de prioriser la levée des obstacles et l’atténuation des risques, donc de les classer selon leur impact sur l’objectif.",
+        "options": [
+          "Les classer selon le coût de résolution",
+          "Les classer selon leur ancienneté",
+          "Les classer selon leur impact sur l’objectif",
+          "Les classer par vote de l’équipe"
+        ],
+        "skillLabel": "Livraison 3 · Gérer les obstacles et les risques"
+      },
+      "PMIACP-T2-011": {
+        "stem": "Qu’apporte principalement une courte synchronisation quotidienne de l’équipe ?",
+        "explanation": "La synchronisation quotidienne rend les progrès et les obstacles visibles à toute l’équipe. La planification du sprint, la revue et la rétrospective couvrent les autres besoins.",
+        "options": [
+          "Une réflexion sur les processus de l’équipe",
+          "Une visibilité sur les progrès et les blocages",
+          "Une revue de l’incrément terminé",
+          "Un plan pour tout le sprint"
+        ],
+        "skillLabel": "État d’esprit 4 · Renforcer la transparence"
+      },
+      "PMIACP-T2-012": {
+        "stem": "Quelle compétence d’intelligence émotionnelle aide le plus face à la frustration d’un collègue ?",
+        "explanation": "Les techniques d’intelligence émotionnelle renforcent l’empathie. Celle-ci aide le praticien à comprendre la frustration avant de chercher à la résoudre.",
+        "options": [
+          "La motivation personnelle",
+          "L’aisance sociale",
+          "La maîtrise de soi",
+          "L’empathie"
+        ],
+        "skillLabel": "Leadership 1 · Autonomiser les équipes"
+      },
+      "PMIACP-T2-013": {
+        "stem": "Quelles pratiques aident à évaluer la satisfaction des clients au cours de la livraison ? (Choisissez deux réponses.)",
+        "explanation": "Les démonstrations et les courts sondages sollicitent directement l’avis des clients sur le produit. Le volume de code, les heures et le contrat ne renseignent pas sur leur satisfaction.",
+        "options": [
+          "Relire le contrat initial",
+          "Compter les lignes de code",
+          "Mener de courts sondages après utilisation",
+          "Suivre les heures des développeurs",
+          "Faire des démonstrations régulières aux clients"
+        ],
+        "skillLabel": "Livraison 1 · Recueillir des retours précoces"
+      },
+      "PMIACP-T2-014": {
+        "stem": "Un blocage figure au tableau depuis une semaine sans responsable. Quelle action prévue au référentiel manque ici ?",
+        "explanation": "Faciliter la résolution des problèmes implique de veiller à ce qu’ils soient réglés en temps utile. Un blocage sans responsable depuis une semaine ne respecte pas cette exigence.",
+        "options": [
+          "Affiner le backlog produit",
+          "Résoudre les problèmes en temps utile",
+          "Diffuser les indicateurs auprès de tous",
+          "Limiter le travail en cours"
+        ],
+        "skillLabel": "Leadership 2 · Faciliter la résolution de problèmes"
+      },
+      "PMIACP-T2-015": {
+        "stem": "Quelle technique procède par tours d’estimations anonymes entrecoupés de discussions ?",
+        "explanation": "La méthode Delphi à large bande recueille des estimations anonymes, fait discuter des écarts puis recommence jusqu’à ce que les estimations convergent.",
+        "options": [
+          "L’estimation en tailles de tee-shirts",
+          "Le planning poker",
+          "La méthode Delphi à large bande",
+          "Les jours idéaux"
+        ],
+        "skillLabel": "Produit 1 · Affiner le backlog produit"
+      },
+      "PMIACP-T2-016": {
+        "stem": "Une panne en production se propage et personne n’en connaît encore la cause. Que faire en premier ?",
+        "explanation": "Une situation chaotique exige d’abord une intervention immédiate de stabilisation. Les expériences et l’analyse experte suivent une fois la situation maîtrisée.",
+        "options": [
+          "Agir pour stabiliser puis évaluer",
+          "Attendre le rapport sur la cause profonde",
+          "Réunir des experts pour analyser la panne",
+          "Mener plusieurs petites expériences"
+        ],
+        "skillLabel": "État d’esprit 2 · Adopter la pensée agile"
+      },
+      "PMIACP-T2-017": {
+        "stem": "Que fait l’équipe lors d’une analyse pré-mortem ?",
+        "explanation": "L’équipe imagine que le projet a échoué et recherche les raisons possibles afin de détecter les risques à l’avance. Les autres choix décrivent une rétrospective, les cinq pourquoi et la cartographie de la chaîne de valeur.",
+        "options": [
+          "Elle passe en revue le dernier sprint",
+          "Elle imagine un échec et en cherche les raisons",
+          "Elle demande cinq fois pourquoi",
+          "Elle représente les étapes de l’idée au client"
+        ],
+        "skillLabel": "Livraison 3 · Gérer les obstacles et les risques"
+      },
+      "PMIACP-T2-018": {
+        "stem": "Un développeur débutant repère une faille dans la conception d’un collègue expérimenté mais garde le silence. Que suggère ce comportement ?",
+        "explanation": "Quand les personnes craignent de signaler un problème observé, l’équipe manque de sécurité psychologique. Les rôles ou la procédure de revue n’expliqueraient pas ce silence.",
+        "options": [
+          "Une faible sécurité psychologique",
+          "Des rôles mal définis",
+          "Une revue de conception insuffisante",
+          "Un faible engagement de l’équipe"
+        ],
+        "skillLabel": "État d’esprit 5 · Favoriser la sécurité psychologique"
+      },
+      "PMIACP-T2-019": {
+        "stem": "L’autoévaluation d’une équipe révèle des lacunes en matière de tests. Qui devrait être responsable du plan d’amélioration ?",
+        "explanation": "L’autoévaluation aide l’équipe à développer ses propres capacités. L’équipe est donc responsable du plan et le praticien l’accompagne.",
+        "options": [
+          "Le responsable des tests avec les RH",
+          "Le coach avec l’avis de l’équipe",
+          "Le Product Owner avec l’équipe",
+          "L’équipe avec l’aide du coach"
+        ],
+        "skillLabel": "Leadership 1 · Autonomiser les équipes"
+      },
+      "PMIACP-T2-020": {
+        "stem": "Quel indicateur correspond au nombre d’éléments de travail terminés par unité de temps ?",
+        "explanation": "Le Guide Kanban définit le débit comme le nombre d’éléments de travail terminés par unité de temps.",
+        "options": [
+          "L’âge des éléments de travail",
+          "Le délai de livraison",
+          "Le débit",
+          "Le temps de cycle"
+        ],
+        "skillLabel": "Livraison 2 · Gérer les indicateurs agiles"
+      },
+      "PMIACP-T2-021": {
+        "stem": "Un récit est vague et l’équipe n’arrive pas à en estimer la taille. Que faire ?",
+        "explanation": "On clarifie un élément du backlog avant de l’estimer ou de le découper. Si le besoin même est flou, le Product Owner peut le préciser directement, plus vite qu’une exploration technique.",
+        "options": [
+          "Le clarifier avec le Product Owner",
+          "L’estimer comme une épopée",
+          "Le découper en récits plus petits",
+          "Mener une exploration technique"
+        ],
+        "skillLabel": "Produit 1 · Affiner le backlog produit"
+      },
+      "PMIACP-T2-022": {
+        "stem": "Quand le partage des connaissances fonctionne-t-il le mieux dans une équipe agile ?",
+        "explanation": "Le référentiel demande de réserver du temps au partage des connaissances et aux mises à jour nécessaires. Un partage laissé aux rares moments libres se produit peu.",
+        "options": [
+          "Quand il a lieu à chaque livraison",
+          "Quand on y réserve du temps",
+          "Quand les experts le dirigent",
+          "Quand on le garde pour la fin"
+        ],
+        "skillLabel": "Leadership 3 · Favoriser le partage des connaissances"
+      },
+      "PMIACP-T2-023": {
+        "stem": "Un projet réglementé exige des documents de conformité prédéfinis, mais les fonctionnalités logicielles sont incertaines. Quelle approche convient ?",
+        "explanation": "Le praticien combine les modèles selon les besoins. Il planifie à l’avance les livrables réglementés fixes et procède par itérations pour les fonctionnalités incertaines.",
+        "options": [
+          "Scrum",
+          "Kanban",
+          "Une approche hybride",
+          "Une approche prédictive"
+        ],
+        "skillLabel": "État d’esprit 2 · Adopter la pensée agile"
+      },
+      "PMIACP-T2-024": {
+        "stem": "Un risque du backlog a une probabilité de 40 % et coûterait 25 points de récit. Quelle est l’exposition à ce risque en points ?",
+        "explanation": "L’exposition au risque est le produit de la probabilité par l’impact. Le calcul 0,4 × 25 donne 10 points. Un backlog ajusté aux risques s’en sert pour classer les réponses aux risques avec les fonctionnalités. La valeur 25 ignore la probabilité.",
+        "options": [
+          "10",
+          "15",
+          "25",
+          "65"
+        ],
+        "skillLabel": "Livraison 3 · Gérer les obstacles et les risques"
+      },
+      "PMIACP-T2-025": {
+        "stem": "Comment une équipe devrait-elle mesurer la valeur apportée par ses incréments ?",
+        "explanation": "La valeur se mesure aux résultats comme la satisfaction des clients ou la hausse des ventes. Le volume produit et la vitesse de réalisation ne mesurent pas cette valeur.",
+        "options": [
+          "Par les points livrés par sprint",
+          "Par les fonctionnalités demandées par les utilisateurs",
+          "Par les défauts détectés après livraison",
+          "Par les résultats pour les utilisateurs"
+        ],
+        "skillLabel": "Produit 2 · Gérer les incréments"
+      },
+      "PMIACP-T2-026": {
+        "stem": "Comment formuler une rétroaction constructive ?",
+        "explanation": "Une rétroaction utile est précise, proche de l’événement et centrée sur le comportement plutôt que sur la personnalité. L’entourer de compliments brouille le message et la reporter ou la rédiger le retarde.",
+        "options": [
+          "La réserver à un entretien individuel",
+          "L’écrire pour en garder une trace",
+          "L’entourer de compliments pour l’équilibrer",
+          "Être précis, intervenir à temps et viser le comportement"
+        ],
+        "skillLabel": "État d’esprit 5 · Favoriser la sécurité psychologique"
+      },
+      "PMIACP-T2-027": {
+        "stem": "Quelle pratique favorise la responsabilité collective des objectifs ?",
+        "explanation": "La responsabilité collective naît de l’engagement de toute l’équipe envers un objectif commun. Les cibles de vélocité, les matrices de compétences et la rotation des rôles ont d’autres buts.",
+        "options": [
+          "Une matrice des compétences de l’équipe",
+          "La rotation des rôles",
+          "Un engagement commun de toute l’équipe",
+          "Des objectifs de vélocité collectifs"
+        ],
+        "skillLabel": "Leadership 1 · Autonomiser les équipes"
+      },
+      "PMIACP-T2-028": {
+        "stem": "Pourquoi l’équipe devrait-elle diffuser ses indicateurs auprès du public concerné ?",
+        "explanation": "Diffuser les indicateurs permet à tous les décideurs de consulter les mêmes données et de s’appuyer sur leurs enseignements. La vélocité n’est pas comparable entre équipes.",
+        "options": [
+          "Pour fonder les décisions sur les mêmes données",
+          "Pour permettre à l’équipe de s’organiser elle-même",
+          "Pour donner confiance dans le plan aux parties prenantes",
+          "Pour comparer les vélocités"
+        ],
+        "skillLabel": "Livraison 2 · Gérer les indicateurs agiles"
+      },
+      "PMIACP-T2-029": {
+        "stem": "Une équipe qui débute en agilité veut supprimer les rétrospectives dès la deuxième semaine. Que devrait faire le praticien agile ?",
+        "explanation": "Le praticien évalue la compréhension de l’équipe et adapte son approche. Après deux semaines, l’équipe n’a pas encore vu la valeur de la réflexion. Abréger, sauter des séances ou se retirer avant cette prise de conscience affaiblit l’apprentissage.",
+        "options": [
+          "Les réduire à quinze minutes chacune",
+          "Les maintenir et expliquer leur utilité",
+          "Les organiser un sprint sur deux",
+          "Laisser l’équipe les mener sans lui"
+        ],
+        "skillLabel": "État d’esprit 3 · Favoriser la collaboration dans l’équipe"
+      },
+      "PMIACP-T2-030": {
+        "stem": "Quel exemple illustre une ressource de connaissances de l’organisation ?",
+        "explanation": "Les ressources de connaissances de l’organisation comprennent les enseignements, les personnes et les processus d’initiatives similaires sur lesquels une équipe peut s’appuyer.",
+        "options": [
+          "L’accord de travail de l’équipe",
+          "Le graphique du reste à faire du sprint actuel",
+          "Le backlog du sprint en cours",
+          "Les leçons tirées de travaux similaires"
+        ],
+        "skillLabel": "Leadership 3 · Favoriser le partage des connaissances"
+      },
+      "PMIACP-T2-031": {
+        "stem": "Qu’est-ce qu’une fonctionnalité minimale commercialisable ?",
+        "explanation": "Une MMF est la plus petite unité fonctionnelle ayant à elle seule une valeur sur le marché. Les autres choix décrivent un MVP, une exploration technique et un persona.",
+        "options": [
+          "La plus petite partie ayant une valeur réelle sur le marché",
+          "La réalisation minimale pour tester une hypothèse",
+          "Un utilisateur fictif représentant un groupe",
+          "Une courte expérience sur une inconnue technique"
+        ],
+        "skillLabel": "Produit 2 · Gérer les incréments"
+      },
+      "PMIACP-T2-032": {
+        "stem": "Quel exemple illustre du travail sans valeur ajoutée ?",
+        "explanation": "L’attente n’apporte rien que le client valorise. Développer, tester et présenter le produit lui apportent de la valeur.",
+        "options": [
+          "Faire une démonstration au client",
+          "Tester une fonctionnalité avant sa livraison",
+          "Attendre des signatures d’approbation",
+          "Écrire du code dont un client a besoin"
+        ],
+        "skillLabel": "Livraison 4 · Repérer et éliminer les gaspillages"
+      },
+      "PMIACP-T2-033": {
+        "stem": "Quelle technique part des besoins des utilisateurs, crée des prototypes et les teste rapidement auprès d’eux ?",
+        "explanation": "Le référentiel cite le design thinking pour accélérer les retours grâce à l’empathie, au prototypage et aux tests rapides. Le Lean Startup utilise le cycle construire, mesurer et apprendre pour une idée commerciale.",
+        "options": [
+          "La cartographie de la chaîne de valeur",
+          "Le design thinking",
+          "Kanban",
+          "Le Lean Startup"
+        ],
+        "skillLabel": "État d’esprit 6 · Raccourcir les boucles de retour"
+      },
+      "PMIACP-T2-034": {
+        "stem": "Que fait principalement un coach à la différence d’un formateur ?",
+        "explanation": "Le coaching fait émerger la réflexion et les solutions de la personne. Le formateur enseigne un contenu défini ou montre une technique. Partager les leçons de sa carrière relève davantage du mentorat.",
+        "options": [
+          "Partager les leçons de sa carrière",
+          "Montrer la bonne technique",
+          "Enseigner un programme défini",
+          "Aider les personnes à trouver leurs propres réponses"
+        ],
+        "skillLabel": "Leadership 1 · Autonomiser les équipes"
+      },
+      "PMIACP-T2-035": {
+        "stem": "Cinq éléments ont pris respectivement 2, 4, 3, 6 et 5 jours du début à la fin. Quel est le temps de cycle moyen en jours ?",
+        "explanation": "Le temps de cycle moyen est la durée totale de 20 jours divisée par 5 éléments, soit 4 jours. Le nombre 20 représente le total et non la moyenne.",
+        "options": [
+          "3",
+          "4",
+          "5",
+          "20"
+        ],
+        "skillLabel": "Livraison 2 · Gérer les indicateurs agiles"
+      },
+      "PMIACP-T2-036": {
+        "stem": "Les priorités métier changent après l’achèvement d’un incrément. Que faire ensuite ?",
+        "explanation": "Les incréments doivent rester alignés sur les priorités métier. On redéfinit donc l’objectif du suivant lorsque ces priorités changent. La vision et la vélocité peuvent rester inchangées.",
+        "options": [
+          "Redéfinir la date de livraison",
+          "Redéfinir l’objectif de l’incrément suivant",
+          "Redéfinir la vision globale du produit",
+          "Redéfinir la vélocité de l’équipe"
+        ],
+        "skillLabel": "Produit 2 · Gérer les incréments"
+      },
+      "PMIACP-T2-037": {
+        "stem": "Quelle pratique de collaboration décloisonne le mieux le travail des développeurs et des testeurs ?",
+        "explanation": "Travailler en binôme permet aux développeurs et testeurs de réaliser ensemble le travail et d’en partager la responsabilité. Avec les autres solutions, les deux groupes continuent à se transmettre le travail.",
+        "options": [
+          "Une réunion quotidienne commune",
+          "Un environnement de test partagé",
+          "Des binômes développeur-testeur",
+          "Un point hebdomadaire d’intégration"
+        ],
+        "skillLabel": "État d’esprit 3 · Favoriser la collaboration dans l’équipe"
+      },
+      "PMIACP-T2-038": {
+        "stem": "Quel indicateur de flux Kanban continue d’augmenter lorsqu’un travail entamé reste en attente ?",
+        "explanation": "L’âge d’un élément correspond au temps écoulé depuis le début d’un travail inachevé. Il augmente chaque jour d’attente. Le temps de cycle n’est connu qu’à la fin du travail.",
+        "options": [
+          "L’âge des éléments de travail",
+          "Le débit",
+          "La vélocité",
+          "Le temps de cycle"
+        ],
+        "skillLabel": "Livraison 4 · Repérer et éliminer les gaspillages"
+      },
+      "PMIACP-T2-039": {
+        "stem": "Un praticien présente le Manifeste à un nouveau service. À quelle action du référentiel cela correspond-il ?",
+        "explanation": "Pour promouvoir les principes et pratiques de l’état d’esprit agile, le référentiel prévoit de sensibiliser aux valeurs et principes agiles, de favoriser l’amélioration continue et de reconnaître les comportements agiles.",
+        "options": [
+          "Favoriser l’amélioration continue",
+          "Sensibiliser aux valeurs agiles",
+          "Reconnaître et célébrer les comportements agiles",
+          "Promouvoir une culture sans reproches"
+        ],
+        "skillLabel": "Leadership 4 · Promouvoir les principes et pratiques agiles"
+      },
+      "PMIACP-T2-040": {
+        "stem": "L’équipe actualise ses données de suivi seulement en fin de mois. Quelle mesure du référentiel manque-t-il ?",
+        "explanation": "Dans la tâche de visualisation du travail, le référentiel prévoit un processus de mise à jour des données et statistiques pour que la représentation reste actuelle.",
+        "options": [
+          "Un processus pour tenir les données à jour",
+          "La mesure de la valeur livrée",
+          "La limitation du travail en cours",
+          "La diffusion des indicateurs au public concerné"
+        ],
+        "skillLabel": "Produit 3 · Visualiser le travail"
+      },
+      "PMIACP-T2-041": {
+        "stem": "Le budget couvre encore six semaines. A offre 30 points de valeur pour 10 d’effort, B en offre 24 pour 6 et C en offre 40 pour 20. Quelle est la valeur maximale par point d’effort ?",
+        "explanation": "Les rapports sont de 30 ÷ 10 = 3 pour A, 24 ÷ 6 = 4 pour B et 40 ÷ 20 = 2 pour C. B passe donc en premier avec 4. Commencer par C, dont la valeur totale est la plus élevée, consacrerait le budget au rendement le plus faible.",
+        "options": [
+          "2",
+          "3",
+          "4",
+          "6"
+        ],
+        "skillLabel": "État d’esprit 6 · Raccourcir les boucles de retour"
+      },
+      "PMIACP-T2-042": {
+        "stem": "Des membres de l’équipe forment des camps et refusent de collaborer. Que révèle cette situation sur le conflit ?",
+        "explanation": "Un conflit qui crée des camps et rompt la coopération est à un niveau élevé. Il exige une facilitation plus directe qu’un problème courant.",
+        "options": [
+          "C’est un débat sain sur les idées",
+          "C’est un malentendu mineur",
+          "C’est un problème ordinaire à résoudre",
+          "C’est un conflit de niveau élevé"
+        ],
+        "skillLabel": "Leadership 6 · Faciliter la gestion des conflits"
+      },
+      "PMIACP-T2-043": {
+        "stem": "Un responsable compare deux équipes selon leur vélocité. Quel est le problème ?",
+        "explanation": "Les points de récit sont relatifs à l’équipe qui les estime. Ils ne permettent donc pas de comparer la vélocité entre équipes.",
+        "options": [
+          "La vélocité mesure le coût",
+          "La vélocité compte seulement les heures travaillées",
+          "Chaque équipe estime les points à sa manière",
+          "La vélocité doit rester interne à l’équipe"
+        ],
+        "skillLabel": "Livraison 2 · Gérer les indicateurs agiles"
+      },
+      "PMIACP-T2-044": {
+        "stem": "Les actions décidées en rétrospective ne sont jamais réalisées. Quel changement apporter ?",
+        "explanation": "Quelques actions visibles ayant chacune un responsable ont plus de chances d’aboutir qu’une longue liste. Multiplier les réunions, tout confier au facilitateur ou inscrire les actions dans la charte ne suffit pas à les réaliser.",
+        "options": [
+          "Confier les actions au facilitateur",
+          "Choisir moins d’actions et suivre leur réalisation",
+          "Ajouter les actions à la charte de l’équipe",
+          "Faire plus de rétrospectives"
+        ],
+        "skillLabel": "État d’esprit 3 · Favoriser la collaboration dans l’équipe"
+      },
+      "PMIACP-T2-045": {
+        "stem": "L’équipe a essayé une nouvelle règle de revue de code à la dernière itération. Où évaluer son utilité ?",
+        "explanation": "L’amélioration continue implique d’évaluer chaque changement du processus. La rétrospective permet à l’équipe d’examiner sa façon de travailler.",
+        "options": [
+          "À la rétrospective",
+          "À la réunion quotidienne",
+          "À l’affinement du backlog",
+          "À la revue de sprint"
+        ],
+        "skillLabel": "Livraison 5 · Améliorer en continu"
+      },
+      "PMIACP-T2-046": {
+        "stem": "Quel est l’objectif principal de la visualisation du travail ?",
+        "explanation": "La visualisation montre à tous l’état du travail, les files d’attente et les blocages pour que l’équipe puisse agir.",
+        "options": [
+          "Suivre les heures de chacun",
+          "Consigner les estimations de l’équipe",
+          "Montrer le plan au commanditaire",
+          "Révéler les flux, les files d’attente et les blocages"
+        ],
+        "skillLabel": "Produit 3 · Visualiser le travail"
+      },
+      "PMIACP-T2-047": {
+        "stem": "Une demande de fonctionnalité ne cadre pas avec la vision du produit. Quelle tâche du référentiel guide la réponse ?",
+        "explanation": "Promouvoir une vision et une finalité communes implique d’aligner en permanence le produit sur la vision et les objectifs de l’organisation. On examine donc d’abord la demande au regard de cette vision.",
+        "options": [
+          "Repérer et éliminer le gaspillage",
+          "Améliorer en continu",
+          "Promouvoir une vision et une finalité communes",
+          "Gérer les obstacles et les risques"
+        ],
+        "skillLabel": "Leadership 5 · Promouvoir une vision et une finalité communes"
+      },
+      "PMIACP-T2-048": {
+        "stem": "L’équipe découvre que les utilisateurs ignorent la moitié des fonctionnalités prévues. Que devrait-elle faire ?",
+        "explanation": "Accueillir le changement signifie notamment adapter le produit en fonction des enseignements et des retours. Finir ou promouvoir des fonctions délaissées ajoute du gaspillage. Attendre un sondage retarde la réponse.",
+        "options": [
+          "Achever d’abord les fonctionnalités prévues",
+          "Sonder les utilisateurs à la prochaine livraison",
+          "Adapter le produit à son usage réel",
+          "Créer un parcours d’initiation aux fonctions inutilisées"
+        ],
+        "skillLabel": "État d’esprit 7 · Accueillir le changement"
+      },
+      "PMIACP-T2-049": {
+        "stem": "Deux membres s’opposent sur une approche technique. Que devrait faire le praticien agile ?",
+        "explanation": "Une démarche collaborative amène les deux personnes à examiner ensemble les options au regard de l’objectif de l’équipe. Voter, faire un compromis ou fusionner les idées saute cette étape.",
+        "options": [
+          "Demander un vote de l’équipe",
+          "Les aider à évaluer les deux approches selon l’objectif",
+          "Leur demander de fusionner les deux idées",
+          "Leur demander de trouver un compromis"
+        ],
+        "skillLabel": "Leadership 6 · Faciliter la gestion des conflits"
+      },
+      "PMIACP-T2-050": {
+        "stem": "Un client participe rarement aux revues. Que devrait faire le praticien agile ?",
+        "explanation": "Le référentiel demande d’encourager la collaboration entre le client et l’équipe. Chercher un format adapté au client entretient sa participation. Un représentant ou une vidéo sont des solutions de repli.",
+        "options": [
+          "Trouver un format auquel le client peut participer",
+          "Demander à un représentant de le remplacer",
+          "Envoyer plutôt des démonstrations enregistrées",
+          "Espacer les revues"
+        ],
+        "skillLabel": "Livraison 6 · Impliquer activement les clients"
+      },
+      "PMIACP-T2-051": {
+        "stem": "Quel facteur compte le plus pour choisir le mode de coordination entre plusieurs équipes ?",
+        "explanation": "Le référentiel cite des facteurs pour choisir une approche interéquipes, comme le Scrum de Scrums ou l’équipe d’équipes. L’intensité des dépendances entre les travaux détermine le besoin de coordination.",
+        "options": [
+          "La localisation de chaque équipe",
+          "La maturité de chaque équipe",
+          "La fréquence des livraisons de chaque équipe",
+          "Les dépendances entre leurs travaux"
+        ],
+        "skillLabel": "État d’esprit 3 · Favoriser la collaboration dans l’équipe"
+      },
+      "PMIACP-T2-052": {
+        "stem": "Quel indicateur aide l’équipe à savoir si son flux s’améliore ?",
+        "explanation": "Le référentiel demande d’analyser et d’améliorer le flux grâce aux indicateurs. Un temps de cycle en baisse montre que les éléments avancent plus vite. La vélocité et le reste à faire renseignent sur la capacité et l’avancement.",
+        "options": [
+          "L’évolution de la vélocité",
+          "Le reste à faire du sprint",
+          "Les points de récit prévus",
+          "L’évolution du temps de cycle"
+        ],
+        "skillLabel": "Livraison 7 · Optimiser le flux"
+      },
+      "PMIACP-T2-053": {
+        "stem": "Une équipe développe une fonctionnalité de gestion des dossiers de patients. Quels éléments devraient entrer dans sa définition de la valeur ? (Choisissez deux réponses.)",
+        "explanation": "Pour définir la valeur, le référentiel cite les critères de réussite, la durabilité, la sécurité, la vie privée, les exigences réglementaires et les besoins de conformité.",
+        "options": [
+          "Le langage préféré de l’équipe",
+          "L’emplacement des bureaux",
+          "La protection de la vie privée",
+          "La conformité réglementaire",
+          "La durée du sprint"
+        ],
+        "skillLabel": "Produit 4 · Gérer la livraison de valeur"
+      },
+      "PMIACP-T2-054": {
+        "stem": "Quelles pratiques maintiennent la vision du produit présente pendant la livraison ? (Choisissez deux réponses.)",
+        "explanation": "Communiquer continuellement la vision lui permet de guider les décisions. Une vision rangée dans un dossier ou modifiée à chaque sprint cesse de jouer ce rôle.",
+        "options": [
+          "La changer à chaque sprint",
+          "La classer dans la charte initiale",
+          "La partager uniquement avec le commanditaire",
+          "L’afficher sur le lieu de travail de l’équipe",
+          "La revoir à chaque séance de planification"
+        ],
+        "skillLabel": "Leadership 5 · Promouvoir une vision et une finalité communes"
+      },
+      "PMIACP-T2-055": {
+        "stem": "Quelle affirmation traduit un état d’esprit de développement ?",
+        "explanation": "Cet état d’esprit considère les capacités comme perfectibles grâce à l’effort et aux retours. Il permet ainsi aux équipes agiles de répondre au changement.",
+        "options": [
+          "Le talent est largement fixé à l’embauche",
+          "Les experts n’ont plus besoin de retours",
+          "Les compétences progressent grâce à l’effort et aux retours",
+          "Les erreurs traduisent un manque de capacités naturelles"
+        ],
+        "skillLabel": "État d’esprit 7 · Accueillir le changement"
+      },
+      "PMIACP-T2-056": {
+        "stem": "Un développeur hésite à essayer une technique par crainte de ralentir le sprint. Comment devrait réagir le praticien agile ?",
+        "explanation": "Encourager l’expérimentation consiste à permettre un essai immédiat en acceptant un coût à court terme pour apprendre. Reporter l’essai ou y mettre des conditions décourage la prise de risques.",
+        "options": [
+          "Le mettre d’abord en binôme avec un expert",
+          "Le laisser essayer pendant ce sprint",
+          "Proposer une exploration au prochain sprint",
+          "Demander d’abord l’accord de l’équipe"
+        ],
+        "skillLabel": "Leadership 1 · Autonomiser les équipes"
+      },
+      "PMIACP-T2-057": {
+        "stem": "Qui devrait rédiger les critères d’acceptation d’un récit ?",
+        "explanation": "Les critères d’acceptation décrivent le besoin du client. Celui-ci ou son représentant les rédige avec l’équipe avant le début du travail.",
+        "options": [
+          "Le client avec l’équipe",
+          "Les testeurs avant le codage",
+          "Le Scrum Master à la planification",
+          "Les développeurs pendant le sprint"
+        ],
+        "skillLabel": "Livraison 6 · Impliquer activement les clients"
+      },
+      "PMIACP-T2-058": {
+        "stem": "Quelles actions aident l’équipe à bâtir une vision commune ? (Choisissez deux réponses.)",
+        "explanation": "Une vision commune naît de la formulation collective de la finalité et de sa confirmation avec les parties prenantes. Une vision imposée, empruntée ou reportée n’est pas partagée.",
+        "options": [
+          "Convenir de la vision avec les parties prenantes",
+          "Copier la charte d’une autre équipe",
+          "Rédiger ensemble un bref énoncé de la finalité",
+          "Laisser le responsable décider seul",
+          "Attendre la première livraison"
+        ],
+        "skillLabel": "État d’esprit 3 · Favoriser la collaboration dans l’équipe"
+      },
+      "PMIACP-T2-059": {
+        "stem": "Quelles pratiques améliorent le flux ? (Choisissez deux réponses.)",
+        "explanation": "Les petits lots et les limites de travail en cours facilitent l’avancement des éléments. Multiplier les démarrages, les transferts et les tâches simultanées crée des files d’attente.",
+        "options": [
+          "Ajouter des transferts entre les rôles",
+          "Commencer plus d’éléments en même temps",
+          "Limiter le travail en cours",
+          "Travailler simultanément sur plusieurs projets",
+          "Réduire la taille des lots"
+        ],
+        "skillLabel": "Livraison 7 · Optimiser le flux"
+      },
+      "PMIACP-T2-060": {
+        "stem": "Une version satisfait à tous les critères d’acceptation, mais les ventes stagnent en deçà de la cible. Que constate-t-on ?",
+        "explanation": "Les critères d’acceptation satisfaits montrent que le travail respecte ce qui était convenu. La valeur n’est confirmée que lorsque les résultats visés, comme les ventes, sont atteints.",
+        "options": [
+          "Il faut une nouvelle feuille de route produit",
+          "Les résultats visés ne sont pas encore atteints",
+          "L’équipe devrait tester à nouveau la version",
+          "La version a atteint son objectif de valeur"
+        ],
+        "skillLabel": "Produit 4 · Gérer la livraison de valeur"
+      },
+      "PMIACP-D-001": {
+        "stem": "Associez chaque situation à la réponse adaptée.",
+        "explanation": "Les problèmes ordonnés sont clairs ou peuvent être compris par l’analyse. Les problèmes complexes se comprennent par l’interaction. Le chaos exige une action immédiate pour stabiliser la situation.",
+        "rows": [
+          "Les causes et les effets sont évidents pour tous",
+          "Les experts peuvent déterminer la cause",
+          "Les tendances apparaissent seulement par des essais",
+          "Une crise ne laisse pas le temps de réfléchir"
+        ],
+        "columns": [
+          "Appliquer la pratique connue",
+          "Analyser puis agir",
+          "Explorer par des expériences",
+          "Agir pour stabiliser"
+        ],
+        "skillLabel": "État d’esprit 2 · Adopter la pensée agile"
+      },
+      "PMIACP-D-002": {
+        "stem": "Dans quel cadre de travail la communication osmotique fonctionne-t-elle le mieux ?",
+        "explanation": "La communication osmotique correspond aux informations captées en arrière-plan par les personnes qui travaillent les unes près des autres. Elle dépend donc de la proximité physique.",
+        "options": [
+          "Avec un tableau partagé en ligne",
+          "En mettant tout par écrit",
+          "En travaillant ensemble dans un même espace",
+          "En tenant une réunion quotidienne"
+        ],
+        "skillLabel": "État d’esprit 4 · Renforcer la transparence"
+      },
+      "PMIACP-D-003": {
+        "stem": "Associez chaque besoin à l’approche adaptée.",
+        "explanation": "Le référentiel demande de distinguer formation, coaching et mentorat et de savoir quand recourir à chaque approche.",
+        "rows": [
+          "Acquérir une nouvelle compétence précise",
+          "Trouver sa propre voie pour résoudre un problème",
+          "Bénéficier durablement des conseils d’une personne expérimentée"
+        ],
+        "columns": [
+          "La formation",
+          "Le coaching",
+          "Le mentorat"
+        ],
+        "skillLabel": "Leadership 1 · Autonomiser les équipes"
+      },
+      "PMIACP-D-004": {
+        "stem": "Après avoir identifié la cause profonde d’un défaut, quelle action prévient sa réapparition ?",
+        "explanation": "Éliminer la cause empêche le problème de revenir. Un meilleur test détecte une récidive et un nouveau réviseur déplace le problème. Aucun des deux n’élimine la cause.",
+        "options": [
+          "Modifier le processus qui l’a laissé passer",
+          "Changer la personne qui révise ce code",
+          "Modifier le test qui n’a pas détecté le défaut",
+          "Modifier la priorité du défaut"
+        ],
+        "skillLabel": "Leadership 2 · Faciliter la résolution de problèmes"
+      },
+      "PMIACP-D-005": {
+        "stem": "Associez chaque technique d’estimation à sa description.",
+        "explanation": "Ces techniques d’estimation relative figurent dans la liste des méthodes d’estimation agile du référentiel.",
+        "rows": [
+          "Cartes dévoilées simultanément puis discutées",
+          "Éléments regroupés au mur selon leur taille",
+          "Tailles comme S, M, L et XL"
+        ],
+        "columns": [
+          "Le planning poker",
+          "L’estimation par affinité",
+          "L’estimation en tailles de tee-shirts"
+        ],
+        "skillLabel": "Produit 1 · Affiner le backlog produit"
+      },
+      "PMIACP-D-006": {
+        "stem": "Que montre un graphique burndown ?",
+        "explanation": "Le burndown représente le travail restant au fil du temps. Le burnup compare le périmètre réalisé au total, le diagramme de flux cumulé montre les états et le graphique de réduction des risques indique l’exposition.",
+        "options": [
+          "Le périmètre réalisé par rapport au total",
+          "Les éléments dans chaque état du flux de travail",
+          "L’exposition aux risques par itération",
+          "L’évolution du travail restant"
+        ],
+        "skillLabel": "Livraison 2 · Gérer les indicateurs agiles"
+      },
+      "PMIACP-D-007": {
+        "stem": "Qu’est-ce qu’un spike d’architecture ?",
+        "explanation": "Un spike d’architecture est une courte expérience visant à valider ou écarter une approche technique. Les autres réponses décrivent un MVP, une MMF et une analyse pré-mortem.",
+        "options": [
+          "Un atelier où l’on imagine un échec",
+          "La plus petite fonctionnalité ayant une valeur marchande",
+          "Le produit minimal pour tester la demande",
+          "Une courte expérience pour tester une conception"
+        ],
+        "skillLabel": "Livraison 3 · Gérer les obstacles et les risques"
+      },
+      "PMIACP-D-008": {
+        "stem": "Comment les principes du Manifeste agile définissent-ils la simplicité ?",
+        "explanation": "Le principe définit la simplicité comme l’art de maximiser la quantité de travail que l’on ne fait pas. Les autres formulations renvoient à d’autres principes.",
+        "options": [
+          "Maximiser la quantité de travail évitée",
+          "Accepter les changements tardifs",
+          "Satisfaire le client rapidement",
+          "Réfléchir à intervalles réguliers"
+        ],
+        "skillLabel": "État d’esprit 2 · Adopter la pensée agile"
+      },
+      "PMIACP-D-009": {
+        "stem": "Une équipe distribuée manque souvent les décisions prises dans les couloirs. Quelle mesure aiderait le plus ?",
+        "explanation": "Une stratégie de communication adaptée à une équipe distribuée rend chaque décision visible à tous dès qu’elle est prise. Les appels vidéo et les réunions quotidiennes ne couvrent pas les discussions impromptues. Un résumé hebdomadaire arrive tard.",
+        "options": [
+          "Envoyer un résumé hebdomadaire des décisions",
+          "Consigner les décisions dans un canal partagé",
+          "Demander aux collègues à distance de se joindre par vidéo",
+          "Réserver les discussions clés à la réunion quotidienne"
+        ],
+        "skillLabel": "État d’esprit 4 · Renforcer la transparence"
+      },
+      "PMIACP-D-010": {
+        "stem": "Que représentent des bras croisés et l’absence de contact visuel pendant la planification ?",
+        "explanation": "L’interprétation des indices non verbaux lors des interactions dans l’équipe fait partie des actions du référentiel en faveur de l’autonomie.",
+        "options": [
+          "L’écoute active",
+          "Les normes de l’équipe",
+          "Des indices non verbaux",
+          "La communication osmotique"
+        ],
+        "skillLabel": "Leadership 1 · Autonomiser les équipes"
+      },
+      "PMIACP-D-011": {
+        "stem": "Qui devrait participer au choix de la méthode pour résoudre un problème de l’équipe ?",
+        "explanation": "Le référentiel prévoit de choisir les stratégies de résolution avec l’équipe, qui connaît le mieux le travail et appliquera ces stratégies.",
+        "options": [
+          "Les responsables de l’équipe réunis",
+          "L’équipe elle-même",
+          "L’ensemble des coachs agiles",
+          "Le Product Owner et les parties prenantes"
+        ],
+        "skillLabel": "Leadership 2 · Faciliter la résolution de problèmes"
+      },
+      "PMIACP-D-012": {
+        "stem": "En estimation agile, qu’appelle-t-on le temps idéal ?",
+        "explanation": "Le temps idéal est la durée que prendrait le travail sans interruption ni autre obligation. Il diffère donc du temps réellement écoulé.",
+        "options": [
+          "Le temps calendaire écoulé",
+          "Les points de récit par sprint",
+          "Le délai entre demande et livraison",
+          "Le temps sans interruption"
+        ],
+        "skillLabel": "Produit 1 · Affiner le backlog produit"
+      },
+      "PMIACP-D-013": {
+        "stem": "Quel indicateur mesure le temps écoulé entre le début et la fin d’un élément de travail ?",
+        "explanation": "Le Guide Kanban définit le temps de cycle comme la durée écoulée entre le début et la fin d’un élément de travail.",
+        "options": [
+          "Le débit",
+          "La vélocité",
+          "Le temps de cycle",
+          "Le temps takt"
+        ],
+        "skillLabel": "Livraison 2 · Gérer les indicateurs agiles"
+      },
+      "PMIACP-D-014": {
+        "stem": "Un obstacle échappe au contrôle de l’équipe. Que devrait faire le praticien agile ?",
+        "explanation": "Gérer les obstacles implique de les suivre et de les maîtriser. Si un obstacle échappe à l’équipe, sa résolution exige une intervention extérieure. La mobilisation collective seule convient aux obstacles que l’équipe maîtrise.",
+        "options": [
+          "Chercher de l’aide en dehors de l’équipe",
+          "Mobiliser toute l’équipe sur le problème",
+          "L’inscrire au tableau et attendre",
+          "Le signaler à la rétrospective"
+        ],
+        "skillLabel": "Livraison 3 · Gérer les obstacles et les risques"
+      },
+      "PMIACP-D-015": {
+        "stem": "Quelle place le Manifeste agile accorde-t-il à une documentation exhaustive ?",
+        "explanation": "Le Manifeste privilégie un logiciel opérationnel par rapport à une documentation exhaustive, la collaboration par rapport à la négociation contractuelle, l’adaptation au changement par rapport au suivi d’un plan et les individus par rapport aux processus et aux outils.",
+        "options": [
+          "Moins de valeur qu’à la collaboration",
+          "Moins de valeur qu’à l’adaptation au changement",
+          "Moins de valeur qu’aux individus",
+          "Moins de valeur qu’à un logiciel opérationnel"
+        ],
+        "skillLabel": "État d’esprit 2 · Adopter la pensée agile"
+      },
+      "PMIACP-D-016": {
+        "stem": "Pourquoi instaurer une boucle de rétroaction régulière au sein de l’équipe ?",
+        "explanation": "Les retours fréquents au sein de l’équipe font apparaître les problèmes tôt, quand les corrections coûtent encore peu.",
+        "options": [
+          "Pour détecter les problèmes tôt",
+          "Pour tenir les parties prenantes au courant",
+          "Pour affiner le backlog produit",
+          "Pour mesurer la production de chacun"
+        ],
+        "skillLabel": "État d’esprit 4 · Renforcer la transparence"
+      },
+      "PMIACP-D-017": {
+        "stem": "Attribuer les tâches aux membres d’une équipe auto-organisée nuit le plus directement à quelle action du référentiel ?",
+        "explanation": "Quand quelqu’un d’autre distribue le travail, les membres cessent de se l’approprier. Promouvoir la responsabilité collective des objectifs fait partie des actions pour autonomiser les équipes.",
+        "options": [
+          "Établir une boucle de rétroaction",
+          "Promouvoir la responsabilité collective des objectifs",
+          "Limiter le travail en cours",
+          "Diffuser les indicateurs auprès de l’équipe"
+        ],
+        "skillLabel": "Leadership 1 · Autonomiser les équipes"
+      },
+      "PMIACP-D-018": {
+        "stem": "Une analyse de cause profonde s’arrête toujours à « erreur humaine ». Quelle question devrait poser le facilitateur ?",
+        "explanation": "L’erreur humaine est un symptôme. Chercher dans le système ce qui l’a rendue probable conduit à la cause. Formation et validations seraient des solutions choisies avant de connaître cette cause.",
+        "options": [
+          "Faut-il davantage de formation ?",
+          "Qui a commis l’erreur ?",
+          "Qu’est-ce qui a rendu cette erreur facile à commettre ?",
+          "Faut-il ajouter une étape de validation ?"
+        ],
+        "skillLabel": "Leadership 2 · Faciliter la résolution de problèmes"
+      },
+      "PMIACP-D-019": {
+        "stem": "Comment une carte des récits utilisateurs organise-t-elle les récits ?",
+        "explanation": "La carte dispose les récits selon les étapes suivies par l’utilisateur et indique la priorité de haut en bas. Les colonnes d’état correspondent à Kanban, les quatre catégories à MoSCoW et le regroupement par taille à l’estimation par affinité.",
+        "options": [
+          "Selon le parcours utilisateur",
+          "Par groupes de tailles similaires",
+          "En colonnes par état du flux de travail",
+          "En indispensables, souhaitables, possibles et exclus"
+        ],
+        "skillLabel": "Produit 1 · Affiner le backlog produit"
+      },
+      "PMIACP-D-020": {
+        "stem": "Qu’est-ce que l’âge d’un élément de travail ?",
+        "explanation": "Le Guide Kanban définit l’âge comme le temps écoulé entre le début du travail et la date actuelle. Du début à la fin, on mesure le temps de cycle. De la demande à la livraison, on mesure le délai de livraison. Le nombre d’éléments par semaine est le débit.",
+        "options": [
+          "Le nombre d’éléments terminés par semaine",
+          "Le temps depuis le début d’un élément encore ouvert",
+          "Le délai entre demande et livraison",
+          "Le temps entre le début et la fin"
+        ],
+        "skillLabel": "Livraison 2 · Gérer les indicateurs agiles"
+      },
+      "PMIACP-D-021": {
+        "stem": "Quelle action du référentiel exploite les problèmes passés pour éviter que des risques ne se reproduisent ?",
+        "explanation": "Dans la gestion des obstacles et des risques, le référentiel demande de tirer parti des enseignements pour éviter que risques et obstacles ne se reproduisent.",
+        "options": [
+          "Surveiller et maîtriser les risques",
+          "Donner la priorité à l’atténuation des risques",
+          "Identifier les risques de manière proactive",
+          "Utiliser les leçons apprises pour éviter les récidives"
+        ],
+        "skillLabel": "Livraison 3 · Gérer les obstacles et les risques"
+      },
+      "PMIACP-D-022": {
+        "stem": "L’expérience d’un membre de l’équipe échoue. Comment le praticien agile devrait-il réagir ?",
+        "explanation": "Pour favoriser l’innovation et l’apprentissage, on traite d’abord l’échec comme un enseignement à partager. Relancer aussitôt une expérience, consigner un risque ou ajouter une approbation saute cette étape.",
+        "options": [
+          "Demander une approbation avant la suivante",
+          "Essayer immédiatement une version améliorée",
+          "Partager les enseignements avec l’équipe",
+          "Inscrire le résultat au registre des risques"
+        ],
+        "skillLabel": "État d’esprit 1 · Expérimenter tôt"
+      },
+      "PMIACP-D-023": {
+        "stem": "Que cherche à encourager une culture sans reproches ?",
+        "explanation": "Les personnes qui ne sont pas punies pour des erreurs de bonne foi les signalent plus tôt. Des erreurs moins fréquentes ou moins coûteuses et des corrections plus rapides peuvent en résulter, mais le but est de favoriser le signalement.",
+        "options": [
+          "La correction plus rapide des erreurs",
+          "Un coût moindre des erreurs",
+          "La réduction du nombre total d’erreurs",
+          "Le signalement ouvert des erreurs"
+        ],
+        "skillLabel": "État d’esprit 5 · Favoriser la sécurité psychologique"
+      },
+      "PMIACP-D-024": {
+        "stem": "Selon les principes du Manifeste, que faire pour les personnes motivées ?",
+        "explanation": "Le principe recommande de bâtir les projets autour de personnes motivées, de leur donner l’environnement et le soutien nécessaires et de leur faire confiance pour réaliser le travail. Les autres choix viennent d’autres principes.",
+        "options": [
+          "Discuter en face à face",
+          "Réfléchir à intervalles réguliers",
+          "Les soutenir et leur faire confiance",
+          "Maintenir un rythme constant"
+        ],
+        "skillLabel": "Leadership 1 · Autonomiser les équipes"
+      },
+      "PMIACP-D-025": {
+        "stem": "Quel événement sert principalement à une équipe agile pour recueillir les enseignements ?",
+        "explanation": "Le référentiel cite les rétrospectives comme cadre de collecte et de partage des connaissances, notamment des leçons utiles à l’amélioration continue.",
+        "options": [
+          "La réunion quotidienne",
+          "La rétrospective",
+          "L’affinement du backlog",
+          "La revue de sprint"
+        ],
+        "skillLabel": "Leadership 3 · Favoriser le partage des connaissances"
+      },
+      "PMIACP-D-026": {
+        "stem": "Pourquoi toutes les personnes qui feront le travail devraient-elles participer à l’estimation de sa taille ?",
+        "explanation": "L’estimation collective révèle ce que chacun sait du travail, faisant ressortir l’effort et les risques cachés. La vélocité n’est jamais comparable entre équipes.",
+        "options": [
+          "Les points de vue différents révèlent le travail caché",
+          "Les estimations s’alignent sur le budget",
+          "Le Product Owner peut fixer la taille",
+          "Les vélocités des équipes deviennent comparables"
+        ],
+        "skillLabel": "Produit 1 · Affiner le backlog produit"
+      },
+      "PMIACP-D-027": {
+        "stem": "Les développeurs choisissent quel élément bloqué aider à débloquer aujourd’hui. Quel indicateur leur sert le mieux ?",
+        "explanation": "Les indicateurs doivent convenir à leur public. L’âge des éléments montre lesquels s’éternisent actuellement, ce que les développeurs ont besoin de savoir.",
+        "options": [
+          "L’évolution trimestrielle du débit",
+          "Le graphique de progression de la version",
+          "L’âge des éléments de travail au tableau",
+          "La vélocité moyenne"
+        ],
+        "skillLabel": "Livraison 2 · Gérer les indicateurs agiles"
+      },
+      "PMIACP-D-028": {
+        "stem": "Quelle tâche du référentiel comprend la priorisation des activités de réduction du gaspillage ?",
+        "explanation": "Dans le domaine Livraison, la tâche Repérer et éliminer le gaspillage comprend la priorisation des actions de réduction, la visualisation de la chaîne de valeur et la recherche itérative de gaspillage.",
+        "options": [
+          "Repérer et éliminer le gaspillage",
+          "Améliorer en continu",
+          "Optimiser le flux",
+          "Gérer les obstacles et les risques"
+        ],
+        "skillLabel": "Livraison 4 · Repérer et éliminer les gaspillages"
+      },
+      "PMIACP-D-029": {
+        "stem": "Quel est le but principal d’une livraison précoce d’un incrément opérationnel dans un projet ?",
+        "explanation": "Un premier incrément livré tôt permet à l’équipe de valider la solution et le besoin du marché auprès d’utilisateurs réels.",
+        "options": [
+          "Fixer le périmètre des itérations futures",
+          "Valider la solution auprès de vrais utilisateurs",
+          "Montrer les progrès au commanditaire",
+          "Prouver que l’architecture choisie fonctionne"
+        ],
+        "skillLabel": "État d’esprit 1 · Expérimenter tôt"
+      },
+      "PMIACP-D-030": {
+        "stem": "Quelle action du référentiel porte sur la remise en question des méthodes de travail actuelles de l’équipe ?",
+        "explanation": "Les quatre actions favorisent la sécurité psychologique. Encourager la remise en cause du statu quo concerne précisément la façon de faire actuelle.",
+        "options": [
+          "Solliciter des retours constructifs",
+          "Promouvoir une culture sans reproches",
+          "Favoriser le dialogue plutôt que le débat",
+          "Encourager la remise en cause du statu quo"
+        ],
+        "skillLabel": "État d’esprit 5 · Favoriser la sécurité psychologique"
+      },
+      "PMIACP-D-031": {
+        "stem": "Un membre de l’équipe est en difficulté mais trop fier pour demander de l’aide. Quelle compétence aide le praticien à s’en apercevoir ?",
+        "explanation": "La conscience sociale est la composante de l’intelligence émotionnelle qui permet de lire les émotions des autres. Les trois autres concernent la connaissance et la gestion de soi.",
+        "options": [
+          "La maîtrise de soi",
+          "La conscience de soi",
+          "La conscience sociale",
+          "La motivation personnelle"
+        ],
+        "skillLabel": "Leadership 1 · Autonomiser les équipes"
+      },
+      "PMIACP-D-032": {
+        "stem": "Un seul spécialiste comprend les scripts de déploiement. Comment réduire ce risque ?",
+        "explanation": "Le travail en binôme diffuse les connaissances pratiques et réduit la dépendance envers une personne. La documentation aide mais vieillit. Un remplaçant ou un gel ne comble pas le manque de connaissances.",
+        "options": [
+          "Prévoir un remplaçant d’astreinte",
+          "Geler les modifications des scripts",
+          "Documenter les scripts en détail",
+          "Faire travailler d’autres personnes en binôme avec lui"
+        ],
+        "skillLabel": "Leadership 3 · Favoriser le partage des connaissances"
+      },
+      "PMIACP-D-033": {
+        "stem": "À quoi sert un persona en analyse agile ?",
+        "explanation": "Un persona est un utilisateur fictif qui représente un ensemble d’utilisateurs réels. Un récit décrit un besoin, une carte de parcours ou de récits montre les étapes et un prototype teste une idée.",
+        "options": [
+          "À décrire un besoin du point de vue de l’utilisateur",
+          "À représenter un type d’utilisateur",
+          "À tester vite une idée de conception",
+          "À montrer dans l’ordre les étapes d’un utilisateur"
+        ],
+        "skillLabel": "Produit 1 · Affiner le backlog produit"
+      },
+      "PMIACP-D-034": {
+        "stem": "La valeur planifiée est de 50 000 et la valeur acquise de 40 000. Quel est l’indice de performance des délais (SPI) ?",
+        "explanation": "Le SPI est la valeur acquise divisée par la valeur planifiée. Le calcul 40 000 ÷ 50 000 donne 0,8, ce qui indique un retard sur le calendrier.",
+        "options": [
+          "0,2",
+          "0,8",
+          "1,25",
+          "10"
+        ],
+        "skillLabel": "Livraison 2 · Gérer les indicateurs agiles"
+      },
+      "PMIACP-D-035": {
+        "stem": "Dans la tâche Repérer et éliminer le gaspillage, quelle action assure la continuité de l’effort dans le temps ?",
+        "explanation": "Le référentiel énumère quatre actions pour cette tâche. C’est la répétition du repérage et de la réduction du gaspillage qui rend l’effort continu.",
+        "options": [
+          "Répéter la recherche et la réduction du gaspillage",
+          "Prioriser la réduction du gaspillage",
+          "Repérer le gaspillage grâce aux indicateurs",
+          "Visualiser le flux de bout en bout"
+        ],
+        "skillLabel": "Livraison 4 · Repérer et éliminer les gaspillages"
+      },
+      "PMIACP-D-036": {
+        "stem": "Quel comportement traduit le mieux un état d’esprit agile ?",
+        "explanation": "Un état d’esprit agile s’adapte aux enseignements et aux retours, même si cela oblige à s’écarter du plan ou du processus convenu.",
+        "options": [
+          "Changer de cap au vu de nouvelles données",
+          "Terminer ce à quoi on s’est engagé",
+          "S’en tenir au processus convenu",
+          "Conserver le plan du sprint intact"
+        ],
+        "skillLabel": "État d’esprit 2 · Adopter la pensée agile"
+      },
+      "PMIACP-D-037": {
+        "stem": "L’équipe signale au praticien que ses réunions s’éternisent. Quel levier de sécurité psychologique concerne ce que le praticien devrait faire ensuite ?",
+        "explanation": "Pour favoriser la sécurité psychologique, le référentiel recommande de solliciter et de donner des retours constructifs et d’en tenir compte. Le praticien adapte donc les réunions et vérifie si cela aide. Privilégier le dialogue concerne le déroulement des échanges, pas les suites données aux retours.",
+        "options": [
+          "Favoriser le dialogue plutôt que le débat",
+          "Promouvoir une culture sans reproches",
+          "Donner suite aux retours reçus",
+          "Remettre en cause les habitudes"
+        ],
+        "skillLabel": "État d’esprit 5 · Favoriser la sécurité psychologique"
+      },
+      "PMIACP-D-038": {
+        "stem": "Quelle est la première étape pour gérer un conflit dans une équipe ?",
+        "explanation": "Le référentiel recommande d’abord de déterminer la cause profonde et le niveau du conflit, puis de favoriser une résolution collaborative.",
+        "options": [
+          "Réunir immédiatement les deux personnes",
+          "Fixer des règles de base pour l’équipe",
+          "Leur rappeler l’accord de travail",
+          "Identifier la cause profonde et le niveau du conflit"
+        ],
+        "skillLabel": "Leadership 6 · Faciliter la gestion des conflits"
+      },
+      "PMIACP-D-039": {
+        "stem": "Une équipe souhaite faire profiter d’autres équipes des enseignements de ses rétrospectives. Quel moyen est le plus utile ?",
+        "explanation": "Une communauté de pratique permet de recueillir et de partager des connaissances entre équipes, d’en discuter et de les appliquer. Bulletins, revues et courriels ne les diffusent que ponctuellement.",
+        "options": [
+          "Les publier dans le bulletin interne",
+          "Les partager dans une communauté de pratique",
+          "Les envoyer par courriel à tous les chefs d’équipe",
+          "Les présenter en revue de sprint"
+        ],
+        "skillLabel": "Leadership 3 · Favoriser le partage des connaissances"
+      },
+      "PMIACP-D-040": {
+        "stem": "Qu’est-ce qui caractérise un incrément en livraison agile ?",
+        "explanation": "Un incrément est une partie fonctionnelle et utilisable du produit qui apporte de la valeur. Les autres réponses décrivent les backlogs d’itération et de produit et la définition de fini.",
+        "options": [
+          "La liste ordonnée de tout le travail",
+          "Le plan d’une itération",
+          "Le seuil de qualité pour considérer le travail comme terminé",
+          "Un résultat utilisable qui apporte de la valeur à lui seul"
+        ],
+        "skillLabel": "Produit 2 · Gérer les incréments"
+      },
+      "PMIACP-D-041": {
+        "stem": "Le taux de défauts d’une équipe augmente à chaque itération. Que faire de cet indicateur ?",
+        "explanation": "Les indicateurs éclairent les décisions. Afficher le taux aide, mais seule une décision d’amélioration peut modifier la tendance.",
+        "options": [
+          "Ajouter une tâche qualité à chaque sprint",
+          "S’en servir pour choisir une amélioration",
+          "Le comparer à celui d’autres équipes",
+          "L’afficher sur le radiateur d’information"
+        ],
+        "skillLabel": "Livraison 2 · Gérer les indicateurs agiles"
+      },
+      "PMIACP-D-042": {
+        "stem": "Sur un diagramme de flux cumulé, quel signe indique qu’une file d’attente s’allonge ?",
+        "explanation": "Si une bande s’élargit, les éléments entrent dans cet état plus vite qu’ils n’en sortent. Le travail s’accumule.",
+        "options": [
+          "Une bande « En cours » étroite",
+          "Une bande « Terminé » qui monte régulièrement",
+          "Une bande qui s’élargit sans cesse",
+          "Des bandes parallèles et régulières"
+        ],
+        "skillLabel": "Livraison 4 · Repérer et éliminer les gaspillages"
+      },
+      "PMIACP-D-043": {
+        "stem": "Selon les principes du Manifeste, d’où émergent les meilleures architectures et conceptions ?",
+        "explanation": "Selon ce principe, les meilleures architectures, exigences et conceptions émergent d’équipes auto-organisées.",
+        "options": [
+          "Des équipes auto-organisées",
+          "D’une modélisation détaillée en amont",
+          "Des comités de revue d’architecture",
+          "D’architectes expérimentés travaillant seuls"
+        ],
+        "skillLabel": "État d’esprit 2 · Adopter la pensée agile"
+      },
+      "PMIACP-D-044": {
+        "stem": "Quel est le principal avantage d’itérations plus courtes ?",
+        "explanation": "Des itérations courtes présentent plus souvent un produit fonctionnel aux parties prenantes. L’équipe sait donc plus tôt si elle est sur la bonne voie. Cela n’accroît pas la vélocité et ne garantit pas la précision des plans à long terme.",
+        "options": [
+          "Des retours plus rapides sur le produit",
+          "Des plans à long terme plus précis",
+          "Une vélocité d’équipe accrue",
+          "Moins de tests par version"
+        ],
+        "skillLabel": "État d’esprit 6 · Raccourcir les boucles de retour"
+      },
+      "PMIACP-D-045": {
+        "stem": "Quand le praticien doit-il intervenir directement dans un désaccord au sein de l’équipe ?",
+        "explanation": "Les divergences d’idées sont saines et l’équipe peut les gérer. Quand le conflit devient personnel ou nuit à quelqu’un, le praticien doit faciliter les échanges.",
+        "options": [
+          "Quand il ralentit le sprint",
+          "Quand une décision tarde",
+          "Quand il devient personnel ou nuisible",
+          "Dès que deux personnes sont en désaccord"
+        ],
+        "skillLabel": "Leadership 6 · Faciliter la gestion des conflits"
+      },
+      "PMIACP-D-046": {
+        "stem": "Comment le praticien peut-il favoriser l’amélioration continue ?",
+        "explanation": "L’amélioration continue repose sur de petits ajustements fréquents effectués par l’équipe. Elle ne consiste pas à planifier des programmes ou des déploiements ni à attendre une dégradation pour agir.",
+        "options": [
+          "Changer dès que les indicateurs baissent",
+          "Prévoir des programmes d’amélioration trimestriels",
+          "Déployer un cadre méthodologique complet",
+          "Encourager de petits changements fréquents dans l’équipe"
+        ],
+        "skillLabel": "Leadership 4 · Promouvoir les principes et pratiques agiles"
+      },
+      "PMIACP-D-047": {
+        "stem": "À quoi sert une feuille de route produit ?",
+        "explanation": "La feuille de route indique où va le produit et à quelle échéance approximative. Les tableaux, les graphiques de travail restant et les cartes de récits ont d’autres fonctions.",
+        "options": [
+          "Montrer le parcours de chaque utilisateur",
+          "Montrer l’orientation prévue au fil du temps",
+          "Montrer le travail dans chaque état",
+          "Montrer le travail restant dans un sprint"
+        ],
+        "skillLabel": "Produit 2 · Gérer les incréments"
+      },
+      "PMIACP-D-048": {
+        "stem": "Pourquoi livrer le travail par petits incréments ?",
+        "explanation": "L’équipe peut tirer des enseignements de chaque petit incrément avant de construire le suivant. Le référentiel les associe donc à la recherche de retours précoces.",
+        "options": [
+          "Chacun est plus facile à estimer",
+          "Chacun suscite des retours avant le suivant",
+          "Chacun réduit le coût des tests",
+          "Chacun s’inscrit dans un contrat au forfait"
+        ],
+        "skillLabel": "Livraison 1 · Recueillir des retours précoces"
+      },
+      "PMIACP-D-049": {
+        "stem": "Qu’est-ce qu’une intraspective ?",
+        "explanation": "L’intraspective est une courte réflexion en cours d’itération lorsque l’équipe doit s’améliorer sans attendre la rétrospective.",
+        "options": [
+          "Un temps de réflexion en cours d’itération",
+          "Un entretien individuel avec un responsable",
+          "Une revue après la mise en production",
+          "Une démonstration aux parties prenantes"
+        ],
+        "skillLabel": "Livraison 5 · Améliorer en continu"
+      },
+      "PMIACP-D-050": {
+        "stem": "Dans un groupe qui vient de se former, tout le monde est courtois et personne ne conteste les idées. Qu’est-ce qui l’aidera à progresser ?",
+        "explanation": "Une équipe qui évite les désaccords manque encore de confiance pour être performante. Animer un débat franc l’aide à franchir ce cap. Des règles, des rôles ou un séminaire ne suffisent pas en soi.",
+        "options": [
+          "Organiser un séminaire de cohésion à l’extérieur",
+          "Convenir de règles pour les réunions",
+          "Clarifier le rôle de chacun",
+          "Animer un débat sur de vrais problèmes"
+        ],
+        "skillLabel": "État d’esprit 3 · Favoriser la collaboration dans l’équipe"
+      },
+      "PMIACP-D-051": {
+        "stem": "Une partie prenante ne verra le produit qu’à la livraison finale. Quel risque cela crée-t-il ?",
+        "explanation": "Sans revues précoces, les erreurs sur ce qui a été réalisé n’apparaissent qu’à la fin, quand elles coûtent le plus cher à corriger.",
+        "options": [
+          "Une extension du périmètre en fin de projet",
+          "Une baisse du moral de l’équipe",
+          "La découverte tardive que le travail ne correspond pas au besoin",
+          "Des défauts d’intégration tardifs"
+        ],
+        "skillLabel": "État d’esprit 6 · Raccourcir les boucles de retour"
+      },
+      "PMIACP-D-052": {
+        "stem": "Un différend sur les priorités revient sans cesse. Que recherche une approche collaborative ?",
+        "explanation": "La collaboration va au-delà des positions affichées pour dégager les intérêts communs sous-jacents, ce qui rend possible une solution durable.",
+        "options": [
+          "Une répartition équitable du travail",
+          "La décision du Product Owner",
+          "Les intérêts communs des deux parties",
+          "La position déclarée de chaque partie"
+        ],
+        "skillLabel": "Leadership 6 · Faciliter la gestion des conflits"
+      },
+      "PMIACP-D-053": {
+        "stem": "Quel comportement le praticien devrait-il valoriser pour renforcer les valeurs agiles ?",
+        "explanation": "Livrer de la valeur tôt est un comportement agile à encourager. Se surcharger, faire la course avec ses collègues ou chercher à tout prix à tenir les estimations ne l’est pas.",
+        "options": [
+          "Respecter toutes les estimations du sprint",
+          "Accepter des récits supplémentaires",
+          "Finir avant les autres",
+          "Livrer tôt une petite partie du produit"
+        ],
+        "skillLabel": "Leadership 4 · Promouvoir les principes et pratiques agiles"
+      },
+      "PMIACP-D-054": {
+        "stem": "Que montre un diagramme de flux cumulé ?",
+        "explanation": "Un diagramme de flux cumulé empile les effectifs des différents états du flux de travail au fil du temps. Les bandes qui s’élargissent révèlent les files d’attente.",
+        "options": [
+          "L’évolution du travail dans chaque état",
+          "Les points terminés par itération",
+          "Le périmètre réalisé par rapport au périmètre total",
+          "Le travail restant dans le sprint jour par jour"
+        ],
+        "skillLabel": "Produit 3 · Visualiser le travail"
+      },
+      "PMIACP-D-055": {
+        "stem": "Le retour d’une partie prenante contredit le plan du Product Owner. Que faut-il faire ?",
+        "explanation": "Les retours sont recueillis et pris en compte. Le Product Owner évalue le retour et adapte le backlog si cela apporte de la valeur, sans reporter l’examen ni intégrer la demande d’office.",
+        "options": [
+          "En parler à la prochaine revue",
+          "L’évaluer et ajuster le backlog",
+          "Demander au sponsor de trancher",
+          "En faire un récit prioritaire"
+        ],
+        "skillLabel": "Livraison 1 · Recueillir des retours précoces"
+      },
+      "PMIACP-D-056": {
+        "stem": "Sur un graphique chronologique, qu’aident à repérer les limites de contrôle ?",
+        "explanation": "Les limites de contrôle délimitent la plage des variations normales. Un point en dehors de cette plage indique un changement qui mérite une analyse.",
+        "options": [
+          "Le travail en cours par colonne",
+          "Le temps restant dans l’itération",
+          "Le nombre d’éléments terminés par semaine",
+          "Une variation inhabituelle du processus"
+        ],
+        "skillLabel": "Livraison 5 · Améliorer en continu"
+      },
+      "PMIACP-D-057": {
+        "stem": "Qui doit rédiger l’accord de travail d’un groupe de développeurs ?",
+        "explanation": "Les personnes qui devront respecter l’accord de travail l’élaborent elles-mêmes afin de se l’approprier et de s’y tenir.",
+        "options": [
+          "L’équipe et le Product Owner",
+          "L’équipe et son responsable",
+          "Toutes les personnes auxquelles il s’applique",
+          "Les membres les plus expérimentés de l’équipe"
+        ],
+        "skillLabel": "État d’esprit 3 · Favoriser la collaboration dans l’équipe"
+      },
+      "PMIACP-D-058": {
+        "stem": "Selon les principes du Manifeste, à quelle fréquence livrer un logiciel opérationnel ?",
+        "explanation": "Le principe recommande de livrer fréquemment un logiciel opérationnel, de quelques semaines à quelques mois, en privilégiant le délai le plus court. Les autres formulations renvoient à d’autres principes.",
+        "options": [
+          "À un rythme constant et soutenable",
+          "Toutes les quelques semaines à quelques mois, de préférence au plus tôt",
+          "À intervalles réguliers pour réfléchir",
+          "Chaque jour avec les représentants métier"
+        ],
+        "skillLabel": "État d’esprit 6 · Raccourcir les boucles de retour"
+      },
+      "PMIACP-D-059": {
+        "stem": "En pratique, que signifie donner de l’autonomie à une équipe ?",
+        "explanation": "L’équipe autonome décide comment travailler dans le cadre des objectifs et contraintes fixés. Les priorités métier et les clients relèvent du Product Owner et de l’organisation.",
+        "options": [
+          "Elle décide comment réaliser son travail",
+          "Elle fixe ses propres priorités métier",
+          "Son travail n’est soumis à aucune contrainte",
+          "Elle choisit ses propres clients"
+        ],
+        "skillLabel": "Leadership 1 · Autonomiser les équipes"
+      },
+      "PMIACP-D-060": {
+        "stem": "Qui doit partager une même compréhension de la finalité et de la vision d’un produit ?",
+        "explanation": "Le référentiel demande de veiller à ce que toutes les parties prenantes, internes et externes, partagent une même compréhension de la finalité et de la vision.",
+        "options": [
+          "Le Product Owner et le sponsor",
+          "Toute l’équipe de livraison",
+          "Toutes les parties prenantes",
+          "Uniquement l’ensemble du personnel interne"
+        ],
+        "skillLabel": "Leadership 5 · Promouvoir une vision et une finalité communes"
+      },
+      "PMIACP-D-061": {
+        "stem": "Qui doit pouvoir consulter le tableau de travail d’une équipe ?",
+        "explanation": "Partager l’information en continu implique de rendre le tableau accessible à toute personne intéressée par le travail.",
+        "options": [
+          "L’équipe et ses responsables",
+          "L’équipe de développement uniquement",
+          "L’équipe et le Product Owner",
+          "Toute personne intéressée par ce travail"
+        ],
+        "skillLabel": "Produit 3 · Visualiser le travail"
+      },
+      "PMIACP-D-062": {
+        "stem": "Selon les principes du Manifeste, comment les représentants métier et les développeurs doivent-ils travailler ?",
+        "explanation": "Le principe indique que les représentants métier et les développeurs doivent travailler ensemble chaque jour pendant tout le projet. Les autres formulations relèvent d’autres principes.",
+        "options": [
+          "Ensemble chaque jour",
+          "À intervalles réguliers",
+          "En face à face",
+          "À un rythme soutenable"
+        ],
+        "skillLabel": "Livraison 6 · Impliquer activement les clients"
+      },
+      "PMIACP-D-063": {
+        "stem": "Quel levier du référentiel indique ce qui doit guider l’amélioration continue ?",
+        "explanation": "Dans la rubrique sur l’amélioration continue, le référentiel préconise de recueillir des mesures et des retours pour orienter les améliorations, puis de mettre en œuvre des actions et de les évaluer.",
+        "options": [
+          "Mettre en œuvre des actions d’amélioration",
+          "Recueillir des mesures et des retours",
+          "Visualiser la chaîne de valeur",
+          "Évaluer l’efficacité des améliorations"
+        ],
+        "skillLabel": "Livraison 5 · Améliorer en continu"
+      },
+      "PMIACP-D-064": {
+        "stem": "Quelles pratiques aident à décloisonner les équipes ? (Choisissez deux réponses.)",
+        "explanation": "Travailler en binôme entre équipes et se montrer mutuellement les réalisations favorisent une compréhension commune. Les backlogs distincts, les documents de passation et les périmètres figés maintiennent la séparation.",
+        "options": [
+          "Des documents formels de passation",
+          "Des backlogs distincts par équipe",
+          "Des binômes entre équipes",
+          "Des démonstrations communes des travaux",
+          "Le verrouillage du périmètre de chaque équipe"
+        ],
+        "skillLabel": "État d’esprit 3 · Favoriser la collaboration dans l’équipe"
+      },
+      "PMIACP-D-065": {
+        "stem": "Une nouvelle exigence à forte valeur apparaît tard dans le développement. Que préconisent les principes du Manifeste ?",
+        "explanation": "Le principe invite à accueillir les changements d’exigences, même tard dans le développement, car les processus agiles exploitent le changement pour procurer au client un avantage concurrentiel.",
+        "options": [
+          "La refuser pour préserver le calendrier convenu",
+          "La reporter à un projet ultérieur",
+          "L’accueillir dans l’intérêt du client",
+          "Ne l’accepter qu’avec un avenant au contrat"
+        ],
+        "skillLabel": "État d’esprit 7 · Accueillir le changement"
+      },
+      "PMIACP-D-066": {
+        "stem": "Quel est le but ultime du coaching aux pratiques agiles ?",
+        "explanation": "Un bon accompagnement développe les capacités propres de l’équipe, qui a de moins en moins besoin du coach.",
+        "options": [
+          "L’équipe applique Scrum à la lettre",
+          "L’équipe n’a plus besoin du coach",
+          "Le coach anime tous les événements",
+          "La vélocité de l’équipe augmente"
+        ],
+        "skillLabel": "Leadership 1 · Autonomiser les équipes"
+      },
+      "PMIACP-D-067": {
+        "stem": "À quelle tâche du référentiel revient le maintien de l’alignement du produit sur les objectifs de l’organisation ?",
+        "explanation": "La tâche de leadership qui consiste à promouvoir une vision et une finalité communes inclut l’alignement permanent du produit sur la vision et les objectifs de l’organisation.",
+        "options": [
+          "Promouvoir une vision et une finalité communes",
+          "Faciliter la résolution des problèmes",
+          "Faciliter la gestion des conflits",
+          "Favoriser le partage des connaissances"
+        ],
+        "skillLabel": "Leadership 5 · Promouvoir une vision et une finalité communes"
+      },
+      "PMIACP-D-068": {
+        "stem": "Une fonctionnalité fonctionne comme prévu mais expose les données des clients. Quelle dimension de sa valeur manque-t-il ?",
+        "explanation": "Le référentiel inclut la sécurité et la confidentialité dans la valeur à livrer. Une fonctionnalité qui présente une exposition connue des données ne fournit donc pas cette valeur.",
+        "options": [
+          "La facilité d’utilisation",
+          "Extensibilité",
+          "Les performances",
+          "Sécurité"
+        ],
+        "skillLabel": "Produit 4 · Gérer la livraison de valeur"
+      },
+      "PMIACP-D-069": {
+        "stem": "Un nouveau groupe de clients commence à utiliser le produit. Comment l’équipe doit-elle les impliquer ?",
+        "explanation": "Impliquer activement les clients commence par les identifier et analyser directement avec eux leurs besoins avant de décider quoi réaliser.",
+        "options": [
+          "Demander aux commerciaux ce dont ils ont besoin",
+          "Analyser leurs besoins avec eux",
+          "Ajouter leurs demandes au backlog",
+          "Les sonder après la livraison"
+        ],
+        "skillLabel": "Livraison 6 · Impliquer activement les clients"
+      },
+      "PMIACP-D-070": {
+        "stem": "Selon le Guide Kanban, que crée la maîtrise du travail en cours (WIP) ?",
+        "explanation": "Selon le Guide Kanban, la maîtrise du travail en cours doit créer un système en flux tiré où le travail ne démarre que si la capacité le permet. L’équipe définit le flux de travail et l’attente de niveau de service. Ils ne découlent pas de la maîtrise du WIP.",
+        "options": [
+          "Un diagramme de flux cumulé",
+          "Une définition du flux de travail",
+          "Un système en flux tiré",
+          "Une attente de niveau de service"
+        ],
+        "skillLabel": "Livraison 7 · Optimiser le flux"
+      },
+      "PMIACP-D-071": {
+        "stem": "Une évaluation révèle des exigences floues et un client très impliqué. Qu’en déduire ?",
+        "explanation": "Les approches adaptatives conviennent lorsque les exigences sont incertaines et que le client peut donner des retours fréquents. Un modèle hybride à jalons ou un périmètre fixe convient aux exigences stables et bien comprises.",
+        "options": [
+          "Une démarche prédictive est plus adaptée",
+          "Un modèle hybride avec jalons de validation convient le mieux",
+          "Il faut d’abord figer le périmètre",
+          "Une démarche agile est bien adaptée"
+        ],
+        "skillLabel": "État d’esprit 2 · Adopter la pensée agile"
+      },
+      "PMIACP-D-072": {
+        "stem": "Quel problème la polyvalence des membres de l’équipe réduit-elle surtout ?",
+        "explanation": "Des membres polyvalents peuvent reprendre le travail qui bloque le flux. L’avancement ne dépend alors plus d’une seule personne.",
+        "options": [
+          "Les goulots d’étranglement liés à une seule personne",
+          "Les erreurs d’estimation de l’équipe",
+          "La dérive tardive du périmètre",
+          "La surcharge de réunions"
+        ],
+        "skillLabel": "État d’esprit 7 · Accueillir le changement"
+      },
+      "PMIACP-D-073": {
+        "stem": "Quels signes indiquent que l’équipe est prête à gagner en autonomie ? (Choisissez deux réponses.)",
+        "explanation": "Une équipe qui élimine elle-même ses obstacles et atteint ses objectifs de façon fiable fait preuve d’autogestion. Attendre des tâches ou une autorisation indique le contraire.",
+        "options": [
+          "Elle saute les rétrospectives",
+          "Elle demande des listes de tâches quotidiennes",
+          "Elle lève elle-même ses obstacles",
+          "Elle attend un accord pour commencer",
+          "Elle atteint régulièrement ses objectifs de sprint"
+        ],
+        "skillLabel": "Leadership 1 · Autonomiser les équipes"
+      },
+      "PMIACP-D-074": {
+        "stem": "Quelle est la meilleure manière de communiquer la vision du produit ?",
+        "explanation": "Le référentiel demande de communiquer la vision et la finalité en continu. Une réunion de lancement, une charte ou une page wiki ne donnent qu’une occasion d’en prendre connaissance.",
+        "options": [
+          "Bien la présenter au lancement",
+          "La publier sur le wiki de l’équipe",
+          "La rappeler souvent dans différents contextes",
+          "L’inscrire dans la charte d’équipe"
+        ],
+        "skillLabel": "Leadership 5 · Promouvoir une vision et une finalité communes"
+      },
+      "PMIACP-D-075": {
+        "stem": "Quelle mesure de priorisation par la valeur du référentiel ramène les flux de trésorerie futurs à leur valeur d’aujourd’hui ?",
+        "explanation": "La valeur actuelle nette actualise les bénéfices et les coûts futurs. Le retour sur investissement compare le bénéfice net au coût sans actualisation. La valeur acquise mesure l’avancement et ne sert pas à établir les priorités.",
+        "options": [
+          "La valeur actuelle nette",
+          "Le délai de récupération",
+          "Le retour sur investissement",
+          "La valeur acquise"
+        ],
+        "skillLabel": "Produit 4 · Gérer la livraison de valeur"
+      },
+      "PMIACP-D-076": {
+        "stem": "Un livrable de l’itération ne respecte pas l’un de ses critères d’acceptation. Que devient-il ?",
+        "explanation": "Un livrable est accepté lorsqu’il satisfait à ses critères d’acceptation. Dans le cas contraire, le travail retourne dans le backlog.",
+        "options": [
+          "Il est livré avec une note sur le problème connu",
+          "Il retourne dans le backlog",
+          "Il est scindé et accepté à moitié",
+          "Il est accepté avec un récit de suivi"
+        ],
+        "skillLabel": "Livraison 6 · Impliquer activement les clients"
+      },
+      "PMIACP-D-077": {
+        "stem": "Qu’est-ce qu’une attente de niveau de service en Kanban ?",
+        "explanation": "Le Guide Kanban définit l’attente de niveau de service comme une prévision du temps nécessaire pour traiter un élément. Elle associe une durée et une probabilité à partir des temps de cycle passés. Les autres réponses décrivent le débit, l’âge d’un élément et le travail en cours.",
+        "options": [
+          "Le temps depuis le début d’un élément encore ouvert",
+          "Le nombre d’éléments terminés par unité de temps",
+          "Le nombre d’éléments commencés mais non terminés",
+          "Une prévision du temps de cycle assortie d’une probabilité"
+        ],
+        "skillLabel": "Livraison 7 · Optimiser le flux"
+      },
+      "PMIACP-D-078": {
+        "stem": "Une équipe Scrum reçoit désormais surtout des tickets d’assistance urgents et imprévus. Que devrait-elle envisager ?",
+        "explanation": "Les praticiens intègrent les modèles agiles selon les besoins. Quand l’essentiel du travail est imprévu, une méthode fondée sur le flux telle que Kanban convient mieux que des engagements de sprint. Une marge n’aide que si les interruptions restent l’exception.",
+        "options": [
+          "Garder une marge dans chaque sprint",
+          "Affiner plus souvent le backlog",
+          "Allonger ses sprints",
+          "Passer à une méthode fondée sur le flux"
+        ],
+        "skillLabel": "État d’esprit 2 · Adopter la pensée agile"
+      },
+      "PMIACP-D-079": {
+        "stem": "Une rétrospective révèle que la méthode d’estimation de l’équipe ne fonctionne plus. Quelle est la réponse agile ?",
+        "explanation": "Accueillir le changement implique d’adapter le processus lui-même lorsqu’il ne répond plus aux besoins de l’équipe, puis de vérifier si ce changement a été utile.",
+        "options": [
+          "Demander au coach de choisir une méthode",
+          "Adopter la méthode d’une autre équipe",
+          "Adapter la méthode et en évaluer les effets",
+          "La conserver jusqu’à la fin de la livraison"
+        ],
+        "skillLabel": "État d’esprit 7 · Accueillir le changement"
+      },
+      "PMIACP-D-080": {
+        "stem": "Deux équipes se disputent la responsabilité d’un composant commun. Quelle mesure sera la plus utile ?",
+        "explanation": "Réunir les équipes pour convenir des responsabilités traite la cause du problème. Confier la décision ou le composant à d’autres laisse le désaccord intact.",
+        "options": [
+          "Diviser la responsabilité par fonctionnalité",
+          "Les aider à convenir ensemble des responsabilités",
+          "Confier le composant à une équipe plateforme",
+          "Demander aux deux Product Owners de trancher"
+        ],
+        "skillLabel": "Leadership 6 · Faciliter la gestion des conflits"
+      },
+      "PMIACP-D-081": {
+        "stem": "Quelles actions créent un climat propice à l’amélioration continue ? (Choisissez deux réponses.)",
+        "explanation": "L’amélioration exige du temps réservé à la réflexion et la liberté de changer sa façon de travailler.",
+        "options": [
+          "Récompenser uniquement le volume produit",
+          "Figer le processus pour l’année",
+          "Considérer que le processus peut évoluer",
+          "Sauter les revues les semaines chargées",
+          "Réserver du temps aux rétrospectives"
+        ],
+        "skillLabel": "Leadership 4 · Promouvoir les principes et pratiques agiles"
+      },
+      "PMIACP-D-082": {
+        "stem": "La fonctionnalité A apporte 8 points de valeur pour 4 points d’effort. La fonctionnalité B en apporte 9 pour 3. Quelle valeur B apporte-t-elle par point d’effort ?",
+        "explanation": "Pour B, on divise 9 par 3, soit 3 points de valeur par point d’effort. A en apporte 2, donc B passe en premier.",
+        "options": [
+          "2",
+          "3",
+          "12",
+          "27"
+        ],
+        "skillLabel": "Produit 4 · Gérer la livraison de valeur"
+      },
+      "PMIACP-D-083": {
+        "stem": "Quelles mesures de flux le Guide Kanban impose-t-il parmi les suivantes ? (Choisissez deux réponses.)",
+        "explanation": "Les quatre mesures obligatoires sont le travail en cours, le débit, l’âge des éléments de travail et le temps de cycle.",
+        "options": [
+          "Le débit",
+          "La vélocité",
+          "L’âge des éléments de travail",
+          "Les points de récit",
+          "La valeur acquise"
+        ],
+        "skillLabel": "Livraison 2 · Gérer les indicateurs agiles"
+      },
+      "PMIACP-D-084": {
+        "stem": "Où faut-il limiter le travail en cours ?",
+        "explanation": "Le référentiel demande de limiter le travail en cours à tous les niveaux, des tâches jusqu’aux initiatives.",
+        "options": [
+          "À tous les niveaux du travail",
+          "Pour chaque membre de l’équipe",
+          "À l’étape des tests",
+          "Au niveau des tâches de l’équipe"
+        ],
+        "skillLabel": "Livraison 7 · Optimiser le flux"
+      }
+    },
+    "stimuli": {}
+  },
+  "copy": {
+    "name": "Examen blanc PMI Agile Certified Practitioner (PMI-ACP)",
+    "shortName": "PMI-ACP",
+    "fullName": "PMI Agile Certified Practitioner",
+    "tagline": "60 questions en 90 minutes sur l’état d’esprit agile, le leadership, le produit et la livraison. Même rythme que le PMI-ACP, sur la moitié de sa durée.",
+    "domainLabels": {
+      "acpMindsetTeam": "État d’esprit agile et équipes",
+      "acpMindsetFlow": "Transparence et changement",
+      "acpLeadTeams": "Autonomie des équipes",
+      "acpLeadVision": "Problèmes, connaissances et vision",
+      "acpProduct": "Produit et backlog",
+      "acpDeliveryValue": "Retours, indicateurs et clients",
+      "acpDeliveryFlow": "Risques, gaspillages et flux"
+    },
+    "goalNotes": {
+      "65": "En dessous du repère de préparation",
+      "70": "Repère de préparation",
+      "75": "Une marge au-dessus du repère",
+      "80": "Une marge plus large",
+      "85": "Nettement au-dessus du repère"
+    },
+    "testLength": "1 h 30",
+    "copy": {
+      "heroSubs": [
+        "Travaillez chaque domaine puis passez un examen blanc.",
+        "Maîtrisez d'abord chaque série d'exercices.",
+        "Passez l'examen blanc 1 pour connaître votre score.",
+        "Atteignez votre objectif aux deux examens blancs.",
+        "Objectif atteint. Réservez votre examen PMI-ACP."
+      ],
+      "sourceLine": "Questions originales fondées sur le référentiel de l’examen PMI-ACP de novembre 2024, révisé en mars 2026. Tigertest n’est ni affilié au PMI ni approuvé par celui-ci.",
+      "scoreNote": "Votre score est le pourcentage de bonnes réponses. Le PMI ne publie pas de seuil de réussite pour le PMI-ACP. Les 70 % servent ici de repère de préparation. Visez plus haut."
+    },
+    "compositeName": "Pourcentage de bonnes réponses",
+    "sections": [
+      {
+        "name": "PMI Agile Certified Practitioner",
+        "shortName": "PMI-ACP",
+        "directions": "Vous avez 90 minutes pour répondre à 60 questions sur l’état d’esprit agile, le leadership, le produit et la livraison. C’est la moitié de l’épreuve officielle au même rythme. Certaines questions demandent deux réponses ou des associations dans une grille. Vous pouvez marquer une question et y revenir."
+      }
+    ],
+    "drills": [
+      {
+        "name": "État d’esprit agile et équipes",
+        "blurb": "Expérimentation précoce, valeurs et principes du Manifeste, complexité, choix du modèle, accords de travail et coordination des équipes."
+      },
+      {
+        "name": "Transparence et changement",
+        "blurb": "Radiateurs d’information, sécurité psychologique, boucles de retour plus courtes et accueil du changement."
+      },
+      {
+        "name": "Autonomie des équipes",
+        "blurb": "Confiance, coaching, formation, mentorat, intelligence émotionnelle et gestion des conflits."
+      },
+      {
+        "name": "Problèmes, connaissances et vision",
+        "blurb": "Analyse des causes profondes, communautés de pratique, promotion des valeurs agiles et d’une vision commune."
+      },
+      {
+        "name": "Produit et backlog",
+        "blurb": "Affinage et estimation des éléments du backlog, incréments, visualisation du travail et définition de la valeur."
+      },
+      {
+        "name": "Retours, indicateurs et clients",
+        "blurb": "Retours précoces, vélocité, indicateurs de flux, graphiques du travail réalisé et restant, valeur acquise et critères d’acceptation."
+      },
+      {
+        "name": "Risques, gaspillages et flux",
+        "blurb": "Explorations limitées dans le temps (spikes), backlogs ajustés aux risques, chaînes de valeur, amélioration continue et limites du travail en cours."
+      }
+    ],
+    "tests": [
+      {
+        "name": "Examen blanc 1"
+      },
+      {
+        "name": "Examen blanc 2"
+      }
+    ],
+    "benefits": [
+      "Examen blanc PMI-ACP nº 2, dont les questions restent réservées à cet examen",
+      "Exercices · Problèmes, connaissances et vision",
+      "Exercices · Produit et backlog",
+      "Exercices · Retours, indicateurs et clients",
+      "Exercices · Risques, gaspillages et flux",
+      "Séries et tests suivants de tous les autres examens Tigertest",
+      "Paiement unique, sans abonnement"
+    ]
+  }
+}

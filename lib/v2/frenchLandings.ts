@@ -1,8 +1,14 @@
 import { v2Translations } from "./languages";
 
 const paths: Record<string, string> = {
+  awsaif: "/fr/examen-blanc/aws-ai-practitioner",
+  snowpro: "/fr/examen-blanc/snowpro-core",
   sc900: "/fr/examen-blanc/sc-900",
   ai901: "/fr/examen-blanc/ai-901",
+  az104: "/fr/examen-blanc/az-104",
+  pmiacp: "/fr/examen-blanc/pmi-acp",
+  itil: "/fr/examen-blanc/itil-4-foundation",
+  capm: "/fr/examen-blanc/capm",
   az900: "/fr/examen-blanc/az-900",
 };
 

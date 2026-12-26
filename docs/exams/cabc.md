@@ -2,4 +2,5 @@
 
 Arabic practice at `/ar/icbc-practice-test` uses the same 200 IDs, scoring and access rules. [ICBC](https://www.icbc.com/driver-licensing/new-drivers/online-knowledge-test) lists Arabic for this test. The landing remains on index hold.
 
+French practice at `/fr/examen-icbc-colombie-britannique` uses the same 200 question IDs, scoring and access rules as English. [ICBC](https://icbc.com/driver-licensing/new-drivers/online-knowledge-test) lists French for the Class 7L knowledge test. The landing remains on index hold.
 Simplified Chinese practice at `/zh/moni-kaoshi/icbc` uses the original IDs and grading, with guest-only samples and Quiz data. The landing stays out of search. [ICBC language options](https://www.icbc.com/driver-licensing/new-drivers/online-knowledge-test).

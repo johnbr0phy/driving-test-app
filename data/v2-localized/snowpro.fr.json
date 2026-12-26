@@ -1,0 +1,2317 @@
+{
+  "overlay": {
+    "questions": {
+      "SNOWPRO-T1-001": {
+        "stem": "Quelle taille de fichier Snowflake recommande-t-il pour charger les données efficacement ?",
+        "explanation": "Des fichiers d’environ 100 à 250 Mo après compression équilibrent le chargement parallèle et le surcoût par fichier. Les 50 à 500 Mo sans compression correspondent à la taille d’une micropartition et non à la cible par fichier.",
+        "options": [
+          "100 à 250 Mo après compression",
+          "1 à 5 Go sans compression",
+          "1 à 10 Mo après compression",
+          "50 à 500 Mo sans compression"
+        ],
+        "skillLabel": "Taille des fichiers"
+      },
+      "SNOWPRO-T1-002": {
+        "stem": "Quelle couche de Snowflake authentifie chaque connexion avant l’exécution d’une requête ?",
+        "explanation": "L’authentification, la gestion des métadonnées, le contrôle d’accès et l’optimisation des requêtes relèvent de la couche des services cloud. Les entrepôts virtuels exécutent le travail dans la couche de traitement des requêtes.",
+        "options": [
+          "Pilote client",
+          "Services cloud",
+          "Traitement des requêtes",
+          "Stockage des bases de données"
+        ],
+        "skillLabel": "Couches d’architecture"
+      },
+      "SNOWPRO-T1-003": {
+        "stem": "Quelle est la durée de conservation Time Travel par défaut pour une nouvelle table permanente ?",
+        "explanation": "Time Travel est activé par défaut avec une durée de conservation de 1 jour. L’édition Enterprise permet de la porter à 90 jours pour les objets permanents.",
+        "options": [
+          "0 jour",
+          "90 jours",
+          "1 jour",
+          "7 jours"
+        ],
+        "skillLabel": "Time Travel"
+      },
+      "SNOWPRO-T1-004": {
+        "stem": "Quel rôle système sert exclusivement à créer et gérer les utilisateurs et les rôles ?",
+        "explanation": "USERADMIN gère uniquement les utilisateurs et les rôles. SECURITYADMIN en hérite et ajoute MANAGE GRANTS pour contrôler les attributions à l’échelle globale.",
+        "options": [
+          "ORGADMIN",
+          "SECURITYADMIN",
+          "SYSADMIN",
+          "USERADMIN"
+        ],
+        "skillLabel": "Rôles système"
+      },
+      "SNOWPRO-T1-005": {
+        "stem": "Quelle est l’édition minimale qui prend en charge le masquage dynamique des données ?",
+        "explanation": "La sécurité au niveau des colonnes, notamment le masquage dynamique des données et la tokenisation externe, exige l’édition Enterprise ou une édition supérieure.",
+        "options": [
+          "Enterprise",
+          "Standard",
+          "Virtual Private Snowflake uniquement",
+          "Business Critical"
+        ],
+        "skillLabel": "Sécurité au niveau des colonnes"
+      },
+      "SNOWPRO-T1-006": {
+        "stem": "Combien de temps un résultat de requête persistant est-il conservé si personne ne le réutilise ?",
+        "explanation": "Les résultats persistants expirent 24 heures après l’exécution de la requête. Chaque réutilisation relance ce délai dans la limite de 31 jours après la première exécution.",
+        "options": [
+          "31 jours",
+          "24 heures",
+          "7 jours",
+          "48 heures"
+        ],
+        "skillLabel": "Cache de résultats"
+      },
+      "SNOWPRO-T1-007": {
+        "stem": "Quelle fonction transforme chaque élément d’un tableau JSON en une ligne distincte du résultat ?",
+        "explanation": "FLATTEN, généralement avec LATERAL, développe les tableaux ou objets en lignes. ARRAY_AGG effectue l’opération inverse en rassemblant les lignes dans un tableau.",
+        "options": [
+          "PARSE_JSON",
+          "ARRAY_AGG",
+          "FLATTEN",
+          "OBJECT_CONSTRUCT"
+        ],
+        "skillLabel": "Fonctions sur les données semi-structurées"
+      },
+      "SNOWPRO-T1-008": {
+        "stem": "Un fournisseur partage une table avec un autre compte. Quelles données sont copiées chez le consommateur ?",
+        "explanation": "Secure Data Sharing ne copie rien. Le consommateur lit les données du fournisseur via la couche des services et le référentiel de métadonnées de Snowflake.",
+        "options": [
+          "Uniquement les micropartitions modifiées",
+          "Un instantané nocturne de la table",
+          "La table entière",
+          "Aucune donnée"
+        ],
+        "skillLabel": "Partage sécurisé des données"
+      },
+      "SNOWPRO-T1-009": {
+        "stem": "Quel est le paramètre ON_ERROR par défaut pour un chargement en masse avec COPY INTO <table> ?",
+        "explanation": "Par défaut, COPY en masse interrompt toute l’instruction à la première erreur. Snowpipe utilise par défaut SKIP_FILE.",
+        "options": [
+          "ABORT_STATEMENT",
+          "CONTINUE",
+          "SKIP_FILE",
+          "'SKIP_FILE_10%'"
+        ],
+        "skillLabel": "Options de COPY"
+      },
+      "SNOWPRO-T1-010": {
+        "stem": "Quel volume de données non compressées contient une micropartition ?",
+        "explanation": "Chaque micropartition contient 50 à 500 Mo de données non compressées, stockées sous forme compressée par colonne. La recommandation de 100 à 250 Mo après compression concerne les fichiers à charger et non les partitions.",
+        "options": [
+          "1 à 5 Go",
+          "50 à 500 Mo",
+          "16 à 64 Mo",
+          "100 à 250 Mo"
+        ],
+        "skillLabel": "Micropartitions"
+      },
+      "SNOWPRO-T1-011": {
+        "stem": "Combien de temps dure la période Fail-safe d’une table permanente ?",
+        "explanation": "La période Fail-safe est fixée à 7 jours et débute à la fin de la conservation Time Travel. Elle ne peut pas être modifiée.",
+        "options": [
+          "Autant que Time Travel",
+          "Jusqu’à 90 jours",
+          "7 jours non configurables",
+          "1 jour configurable"
+        ],
+        "skillLabel": "Fail-safe"
+      },
+      "SNOWPRO-T1-012": {
+        "stem": "Combien de temps COPY INTO conserve-t-il les métadonnées indiquant les fichiers chargés dans une table ?",
+        "explanation": "Les métadonnées de chargement d’une table durent 64 jours, ce qui permet à COPY d’ignorer les fichiers déjà chargés. Snowpipe conserve ses propres métadonnées pendant 14 jours par canal.",
+        "options": [
+          "14 jours",
+          "90 jours",
+          "24 heures",
+          "64 jours"
+        ],
+        "skillLabel": "Métadonnées de chargement"
+      },
+      "SNOWPRO-T1-013": {
+        "stem": "À quel rôle système Snowflake recommande-t-il de rattacher le sommet des hiérarchies de rôles personnalisés ?",
+        "explanation": "Rattacher ces rôles à SYSADMIN permet aux administrateurs système de gérer tous les objets créés par ces rôles. Seul un rôle disposant de MANAGE GRANTS peut gérer les rôles hors de cette chaîne.",
+        "options": [
+          "SYSADMIN",
+          "ACCOUNTADMIN",
+          "USERADMIN",
+          "PUBLIC"
+        ],
+        "skillLabel": "Hiérarchie des rôles"
+      },
+      "SNOWPRO-T1-014": {
+        "stem": "Que change dans le stockage l’application d’une politique de masquage à une colonne ?",
+        "explanation": "Les politiques de masquage ne modifient pas les données stockées. À l’exécution de la requête, les conditions de la politique déterminent si chaque utilisateur voit la valeur réelle ou masquée.",
+        "options": [
+          "Une copie masquée est conservée",
+          "Rien du tout",
+          "Les valeurs sont chiffrées de nouveau",
+          "Les valeurs sont réécrites au chargement"
+        ],
+        "skillLabel": "Sécurité au niveau des colonnes"
+      },
+      "SNOWPRO-T1-015": {
+        "stem": "En période de pointe, de nombreux utilisateurs attendent le même entrepôt alors que chaque requête est petite. Quelle option aide le plus ?",
+        "explanation": "La file d’attente due aux nombreux utilisateurs simultanés appelle une mise à l’échelle horizontale par entrepôt multicluster. Agrandir un entrepôt accélère surtout les grosses requêtes individuelles.",
+        "options": [
+          "Un délai de suspension automatique plus long",
+          "Une clé de clustering",
+          "Une mise à l’échelle automatique multicluster",
+          "Une taille d’entrepôt supérieure"
+        ],
+        "skillLabel": "Mise à l’échelle"
+      },
+      "SNOWPRO-T1-016": {
+        "stem": "Quand le décalage d’un flux avance-t-il ?",
+        "explanation": "Seule une instruction DML lisant le flux, comme INSERT ou MERGE, fait avancer le décalage lors de la validation de sa transaction. Un simple SELECT ne le modifie pas.",
+        "options": [
+          "Lors du clonage de sa table",
+          "Toutes les 24 heures",
+          "Chaque fois que quelqu’un l’interroge",
+          "Après lecture par une instruction DML et validation de la transaction"
+        ],
+        "skillLabel": "Flux"
+      },
+      "SNOWPRO-T1-017": {
+        "stem": "Qui paie le calcul lorsqu’un consommateur interroge des données partagées ?",
+        "explanation": "Les consommateurs paient uniquement les entrepôts utilisés pour leurs requêtes. Le fournisseur continue de payer le stockage des données partagées.",
+        "options": [
+          "Le consommateur",
+          "Les deux à parts égales",
+          "Personne, les partages sont gratuits",
+          "Le fournisseur pour chaque requête du consommateur"
+        ],
+        "skillLabel": "Partage sécurisé des données"
+      },
+      "SNOWPRO-T1-018": {
+        "stem": "Quelle est l’édition minimale qui propose des entrepôts virtuels multiclusters ?",
+        "explanation": "Les entrepôts multiclusters sont disponibles à partir de l’édition Enterprise. Les éditions supérieures comprennent les fonctions des éditions précédentes. Business Critical et VPS les proposent donc aussi mais ne sont pas les éditions minimales.",
+        "options": [
+          "Business Critical",
+          "Enterprise",
+          "Standard",
+          "Virtual Private Snowflake"
+        ],
+        "skillLabel": "Éditions"
+      },
+      "SNOWPRO-T1-019": {
+        "stem": "Quel type de table persiste jusqu’à sa suppression et bénéficie de Time Travel sans Fail-safe ?",
+        "explanation": "Les tables transitoires persistent entre les sessions comme les tables permanentes mais n’ont pas de période Fail-safe, ce qui réduit le coût de stockage. Les tables temporaires n’ont pas non plus de période Fail-safe mais disparaissent en fin de session.",
+        "options": [
+          "Permanente",
+          "Temporaire",
+          "Transitoire",
+          "Externe"
+        ],
+        "skillLabel": "Types de tables"
+      },
+      "SNOWPRO-T1-020": {
+        "stem": "Quelle référence désigne la zone de préparation personnelle de l’utilisateur courant ?",
+        "explanation": "@~ désigne la zone de préparation attribuée automatiquement à chaque utilisateur. @% suivi du nom d’une table désigne la zone de cette table.",
+        "options": [
+          "@%",
+          "@user",
+          "@.",
+          "@~"
+        ],
+        "skillLabel": "Zones de préparation"
+      },
+      "SNOWPRO-T1-021": {
+        "stem": "Quelles sont les deux architectures classiques de base de données combinées par Snowflake ?",
+        "explanation": "Snowflake conserve un stockage central unique comme les systèmes à disque partagé. Il traite les requêtes sur des clusters de calcul indépendants qui détiennent chacun une partie des données comme les systèmes sans partage.",
+        "options": [
+          "Disque partagé et architecture sans partage",
+          "Mémoire partagée et disque partagé",
+          "Mémoire partagée et architecture fédérée",
+          "Clusters primaires et réplicas"
+        ],
+        "skillLabel": "Conception de l’architecture"
+      },
+      "SNOWPRO-T1-022": {
+        "stem": "Une table a été supprimée il y a une heure et sa durée de conservation est de 1 jour. Quelle commande permet de la récupérer ?",
+        "explanation": "UNDROP restaure une table, un schéma ou une base de données supprimés dans leur dernier état tant que la période de conservation Time Travel n’est pas écoulée.",
+        "options": [
+          "ALTER TABLE ... RECOVER",
+          "UNDROP TABLE",
+          "CREATE TABLE ... LIKE",
+          "RESTORE TABLE"
+        ],
+        "skillLabel": "UNDROP"
+      },
+      "SNOWPRO-T1-023": {
+        "stem": "Dans un schéma à accès géré, qui peut accorder des privilèges sur les objets qu’il contient ?",
+        "explanation": "L’accès géré retire aux propriétaires des objets les décisions d’attribution. Seuls le propriétaire du schéma ou un rôle disposant de MANAGE GRANTS peuvent y accorder des privilèges.",
+        "options": [
+          "Uniquement ACCOUNTADMIN",
+          "Tout rôle disposant de USAGE",
+          "Le propriétaire du schéma ou un rôle ayant MANAGE GRANTS",
+          "Le rôle propriétaire de chaque objet"
+        ],
+        "skillLabel": "Accès géré"
+      },
+      "SNOWPRO-T1-024": {
+        "stem": "Quelle politique limite les données d’une table pour que les analystes ne voient que les enregistrements de leur région ?",
+        "explanation": "Une politique d’accès aux lignes renvoie TRUE ou FALSE pour chaque ligne selon le rôle qui interroge la table et filtre ainsi le résultat. Une politique de masquage modifie les valeurs des colonnes.",
+        "options": [
+          "Politique de projection",
+          "Politique d’agrégation",
+          "Politique de masquage",
+          "Politique d’accès aux lignes"
+        ],
+        "skillLabel": "Politiques d’accès aux lignes"
+      },
+      "SNOWPRO-T1-025": {
+        "stem": "Quelles ressources de calcul Snowpipe utilise-t-il pour charger des fichiers ?",
+        "explanation": "Snowpipe utilise des ressources sans serveur dimensionnées et gérées par Snowflake, facturées par Go chargé. COPY en masse utilise un entrepôt de votre choix.",
+        "options": [
+          "Calcul sans serveur géré par Snowflake",
+          "Un entrepôt X-Small par canal",
+          "La machine cliente qui a préparé les fichiers",
+          "L’entrepôt par défaut du compte"
+        ],
+        "skillLabel": "Snowpipe"
+      },
+      "SNOWPRO-T1-026": {
+        "stem": "Query Profile indique que des octets ont été déversés sur le stockage distant. Quelle mesure aide généralement le plus ?",
+        "explanation": "Le déversement indique que la requête a épuisé la mémoire et le disque local. Un entrepôt plus grand fournit davantage des deux ressources. Traiter moins de données à la fois peut aussi aider.",
+        "options": [
+          "Désactiver le cache de résultats",
+          "Exécuter la requête sur un entrepôt plus grand",
+          "Ajouter une clé de clustering",
+          "Augmenter le délai de suspension automatique"
+        ],
+        "skillLabel": "Query Profile"
+      },
+      "SNOWPRO-T1-027": {
+        "stem": "Une tâche vient d’être créée avec un calendrier. Que faut-il faire pour qu’elle s’exécute selon ce calendrier ?",
+        "explanation": "Les nouvelles tâches sont initialement suspendues. La reprise d’une tâche permet de suivre son calendrier.",
+        "options": [
+          "GRANT USAGE ON TASK",
+          "CALL SYSTEM\\$START_TASK()",
+          "ALTER TASK ... RESUME",
+          "ALTER TASK ... ENABLE"
+        ],
+        "skillLabel": "Tâches"
+      },
+      "SNOWPRO-T1-028": {
+        "stem": "Le partenaire d’un fournisseur n’a pas de compte Snowflake. Qu’est-ce qui lui permet d’interroger les données partagées ?",
+        "explanation": "Le fournisseur peut créer un compte lecteur pour un partenaire sans compte Snowflake. Il en est propriétaire et en assume les frais.",
+        "options": [
+          "Vue sécurisée",
+          "Table externe",
+          "Offre publique",
+          "Compte lecteur"
+        ],
+        "skillLabel": "Comptes lecteurs"
+      },
+      "SNOWPRO-T1-029": {
+        "stem": "Deux entrepôts virtuels interrogent simultanément la même table. Quel effet l’un a-t-il sur la vitesse de l’autre ?",
+        "explanation": "Chaque entrepôt virtuel est un cluster de calcul indépendant qui ne partage pas ses ressources de calcul avec les autres. Un traitement lourd dans l’un n’affecte donc pas l’autre.",
+        "options": [
+          "Aucun",
+          "Les deux ralentissent autant",
+          "Le second attend le premier",
+          "Le plus grand est prioritaire"
+        ],
+        "skillLabel": "Indépendance du calcul"
+      },
+      "SNOWPRO-T1-030": {
+        "stem": "Combien d’espace supplémentaire un clone sans copie utilise-t-il à sa création ?",
+        "explanation": "Le clone partage les micropartitions de la source et n’ajoute donc aucun stockage de données à sa création. Le stockage augmente seulement quand l’une des deux versions change.",
+        "options": [
+          "Une micropartition par colonne",
+          "Aucun au départ",
+          "Une copie complète de la source",
+          "La moitié du volume de la source"
+        ],
+        "skillLabel": "Clonage"
+      },
+      "SNOWPRO-T1-031": {
+        "stem": "Quelle option de COPY INTO vérifie les erreurs dans les fichiers en zone de préparation sans charger de lignes ?",
+        "explanation": "VALIDATION_MODE renvoie les erreurs ou des exemples de lignes au lieu de charger les données. ON_ERROR = CONTINUE charge les lignes valides et ignore les lignes erronées.",
+        "options": [
+          "FORCE = TRUE",
+          "PURGE = TRUE",
+          "VALIDATION_MODE",
+          "ON_ERROR = CONTINUE"
+        ],
+        "skillLabel": "Options de COPY"
+      },
+      "SNOWPRO-T1-032": {
+        "stem": "Quelle fonctionnalité de Snowflake fournit des fonctions SQL intégrées qui appellent de grands modèles de langage ?",
+        "explanation": "Cortex AI Functions exécute en SQL des tâches de grands modèles de langage comme la complétion, la classification et le résumé sur les données de Snowflake. Container Services héberge vos propres conteneurs.",
+        "options": [
+          "Service d’optimisation de la recherche",
+          "Snowpark Container Services",
+          "Snowpipe Streaming",
+          "Cortex AI Functions"
+        ],
+        "skillLabel": "Fonctionnalités d’IA"
+      },
+      "SNOWPRO-T1-033": {
+        "stem": "Quel type de données contient des valeurs JSON dans une seule colonne ?",
+        "explanation": "VARIANT stocke des valeurs semi-structurées comme des enregistrements JSON, Avro ou Parquet, interrogeables par notation de chemin. TEXT conserverait le JSON sous forme de chaîne simple.",
+        "options": [
+          "VARIANT",
+          "GEOGRAPHY",
+          "BINARY",
+          "TEXT"
+        ],
+        "skillLabel": "Données semi-structurées"
+      },
+      "SNOWPRO-T1-034": {
+        "stem": "Quel objet limite les adresses IP à partir desquelles les utilisateurs peuvent se connecter ?",
+        "explanation": "Une politique réseau comporte des listes d’adresses IP autorisées et bloquées, souvent via des règles réseau, et peut s’appliquer à un compte ou à un utilisateur. Une politique de session définit les délais d’inactivité.",
+        "options": [
+          "Politique de mot de passe",
+          "Politique réseau",
+          "Politique de session",
+          "Politique d’accès aux lignes"
+        ],
+        "skillLabel": "Politiques réseau"
+      },
+      "SNOWPRO-T1-035": {
+        "stem": "Quelle source conserve un an d’historique et inclut les objets supprimés ?",
+        "explanation": "Les vues ACCOUNT_USAGE conservent un an d’historique et incluent les objets supprimés avec un certain délai. INFORMATION_SCHEMA n’a pas de latence mais ne conserve que 7 jours à 6 mois d’historique sans les objets supprimés.",
+        "options": [
+          "INFORMATION_SCHEMA",
+          "Historique des requêtes dans Snowsight",
+          "ACCOUNT_USAGE",
+          "Résultat de RESULT_SCAN"
+        ],
+        "skillLabel": "Utilisation du compte"
+      },
+      "SNOWPRO-T1-036": {
+        "stem": "Quel filtre permet le moins d’écarter des micropartitions à la lecture ?",
+        "explanation": "Snowflake n’utilise pas les prédicats contenant une sous-requête pour écarter des micropartitions, même si elle renvoie une constante. Les filtres simples sur des colonnes bien regroupées sont efficaces.",
+        "options": [
+          "Plage de dates sur une colonne organisée par clustering",
+          "Liste IN sur une colonne à faible chevauchement",
+          "Égalité sur un identifiant trié",
+          "Comparaison avec une sous-requête"
+        ],
+        "skillLabel": "Élagage"
+      },
+      "SNOWPRO-T1-037": {
+        "stem": "Que définit TARGET_LAG sur une table dynamique ?",
+        "explanation": "TARGET_LAG indique le retard toléré par rapport aux tables de base. Snowflake planifie les actualisations pour le respecter. Le retard réel peut dépasser la cible si les actualisations prennent du temps.",
+        "options": [
+          "Le retard qu’elle peut prendre",
+          "Le délai avant la première création",
+          "La durée de conservation Time Travel",
+          "La taille de l’entrepôt d’actualisation"
+        ],
+        "skillLabel": "Tables dynamiques"
+      },
+      "SNOWPRO-T1-038": {
+        "stem": "Un consommateur se trouve dans une autre région que le fournisseur. Quelle option y rend les données disponibles ?",
+        "explanation": "Le partage direct fonctionne uniquement dans une même région. La distribution automatique des offres permet d’atteindre des consommateurs dans toute région ou tout cloud.",
+        "options": [
+          "Partage direct en l’état",
+          "Offre avec distribution automatique (auto-fulfillment)",
+          "Entrepôt plus grand chez le consommateur",
+          "Compte lecteur"
+        ],
+        "skillLabel": "Partage entre régions"
+      },
+      "SNOWPRO-T1-039": {
+        "stem": "Quelle commande exporte les résultats d’une requête vers une zone de préparation ?",
+        "explanation": "COPY INTO <location> écrit les lignes d’une table ou d’une requête dans des fichiers en zone de préparation. GET télécharge ensuite les fichiers d’une zone interne sur une machine locale.",
+        "options": [
+          "PUT",
+          "GET",
+          "COPY INTO <location>",
+          "INSERT INTO @stage SELECT"
+        ],
+        "skillLabel": "Exportation"
+      },
+      "SNOWPRO-T1-040": {
+        "stem": "Où Snowflake conserve-t-il physiquement les données des tables ?",
+        "explanation": "Les données sont réorganisées en micropartitions compressées par colonne dans un stockage objet cloud géré par Snowflake. Les entrepôts mettent seulement les données en cache pendant leur fonctionnement.",
+        "options": [
+          "Volumes de blocs gérés par le client",
+          "Disques locaux de chaque entrepôt",
+          "Référentiel de métadonnées des services cloud",
+          "Stockage objet du fournisseur cloud"
+        ],
+        "skillLabel": "Couche de stockage"
+      },
+      "SNOWPRO-T1-041": {
+        "stem": "Pourquoi créer une vue sécurisée au lieu d’une vue standard ?",
+        "explanation": "Une vue sécurisée masque son texte SQL aux utilisateurs qui n’en sont pas propriétaires et bloque les optimisations susceptibles d’exposer des lignes cachées. Elle est souvent plus lente.",
+        "options": [
+          "Pour dissimuler sa définition aux utilisateurs",
+          "Pour accélérer son exécution",
+          "Pour permettre les insertions via la vue",
+          "Pour mettre ses résultats en cache pendant un mois"
+        ],
+        "skillLabel": "Vues"
+      },
+      "SNOWPRO-T1-042": {
+        "stem": "Une application Java doit exécuter du SQL sur Snowflake. Quel client convient ?",
+        "explanation": "Les programmes Java se connectent via le pilote JDBC de Snowflake. Le connecteur Kafka transmet uniquement les données de sujets en continu et l’API REST Snowpipe soumet seulement des fichiers à un canal.",
+        "options": [
+          "Connecteur Kafka",
+          "Pilote JDBC",
+          "Connecteur Python",
+          "API REST Snowpipe"
+        ],
+        "skillLabel": "Pilotes"
+      },
+      "SNOWPRO-T1-043": {
+        "stem": "Quelles méthodes de connexion conviennent à un compte de service sans intervention humaine au clavier ? (Choisissez deux réponses.)",
+        "explanation": "Les programmes s’authentifient sans intervention humaine par paire de clés ou par fédération d’identités avec leur identité cloud. Les approbations par notification, le SSO par navigateur et les clés d’accès exigent une personne.",
+        "options": [
+          "Authentification par paire de clés",
+          "Clé d’accès sur téléphone",
+          "Mot de passe et approbation d’une notification Duo",
+          "Fédération d’identités de charges de travail",
+          "Connexion SAML par navigateur"
+        ],
+        "skillLabel": "Authentification"
+      },
+      "SNOWPRO-T1-044": {
+        "stem": "Quel rôle peut créer un moniteur de ressources ?",
+        "explanation": "Seul ACCOUNTADMIN peut créer des moniteurs de ressources. Il peut accorder MONITOR et MODIFY sur un moniteur pour permettre à d’autres rôles de le consulter ou de le modifier.",
+        "options": [
+          "SECURITYADMIN",
+          "Propriétaire de l’entrepôt",
+          "ACCOUNTADMIN",
+          "SYSADMIN"
+        ],
+        "skillLabel": "Moniteurs de ressources"
+      },
+      "SNOWPRO-T1-045": {
+        "stem": "Quelles affirmations sont exactes quand on augmente la taille d’un entrepôt en fonctionnement ? (Choisissez deux réponses.)",
+        "explanation": "On peut redimensionner un entrepôt en fonctionnement. Les requêtes en cours ne sont pas touchées. Une fois provisionnées, les ressources supplémentaires servent aux requêtes en attente et aux nouvelles requêtes.",
+        "options": [
+          "Les requêtes en cours redémarrent",
+          "Il faut suspendre l’entrepôt avant de le redimensionner",
+          "Les requêtes en cours conservent les anciennes ressources",
+          "La facturation est suspendue pendant le redimensionnement",
+          "Les requêtes en attente peuvent utiliser les nouvelles capacités"
+        ],
+        "skillLabel": "Dimensionnement des entrepôts"
+      },
+      "SNOWPRO-T1-046": {
+        "stem": "Dans quels langages peut-on écrire le gestionnaire d’une fonction définie par l’utilisateur (UDF) ? (Choisissez deux réponses.)",
+        "explanation": "Les gestionnaires d’UDF peuvent être écrits en SQL, JavaScript, Python, Java et Scala.",
+        "options": [
+          "Objective-C",
+          "C#",
+          "Go",
+          "JavaScript",
+          "Python"
+        ],
+        "skillLabel": "UDF"
+      },
+      "SNOWPRO-T1-047": {
+        "stem": "Quelles affirmations sont exactes pour le consommateur d’un partage ? (Choisissez deux réponses.)",
+        "explanation": "Tous les objets partagés sont en lecture seule pour le consommateur. Il ne crée qu’une base de données par partage. Le fournisseur paie le stockage.",
+        "options": [
+          "Une base de données par partage",
+          "Il peut repartager les données avec des tiers",
+          "Il peut exécuter UPDATE sur les tables partagées",
+          "Il paie le stockage partagé",
+          "Les objets partagés sont en lecture seule"
+        ],
+        "skillLabel": "Partage sécurisé des données"
+      },
+      "SNOWPRO-T1-048": {
+        "stem": "Quelles fonctionnalités deviennent disponibles à partir de l’édition Enterprise ? (Choisissez deux réponses.)",
+        "explanation": "Les vues matérialisées et l’optimisation de la recherche commencent avec Enterprise. Tri-Secret Secure exige Business Critical. Les moniteurs de ressources et le clonage sont disponibles dans toutes les éditions.",
+        "options": [
+          "Vues matérialisées",
+          "Tri-Secret Secure",
+          "Moniteurs de ressources",
+          "Optimisation de la recherche",
+          "Clonage de tables sans copie"
+        ],
+        "skillLabel": "Éditions"
+      },
+      "SNOWPRO-T1-049": {
+        "stem": "Quelles clauses permettent d’interroger une table dans son état à un instant antérieur ? (Choisissez deux réponses.)",
+        "explanation": "Time Travel utilise AT ou BEFORE avec TIMESTAMP, OFFSET en secondes ou STATEMENT avec un identifiant de requête. AS OF VERSION et HISTORY ne font pas partie de cette syntaxe Snowflake.",
+        "options": [
+          "WHERE METADATA\\$TIME < CURRENT_DATE()",
+          "HISTORY (DAYS => 1)",
+          "BEFORE (STATEMENT => '<query id>')",
+          "AT (OFFSET => -3600)",
+          "AS OF VERSION 3"
+        ],
+        "skillLabel": "Time Travel"
+      },
+      "SNOWPRO-T1-050": {
+        "stem": "Quels formats de fichier COPY INTO <location> peut-il produire ? (Choisissez deux réponses.)",
+        "explanation": "L’exportation produit des fichiers CSV, JSON ou Parquet. Avro, ORC et XML peuvent être chargés mais ne sont pas des formats d’exportation.",
+        "options": [
+          "ORC",
+          "JSON",
+          "Apache Avro",
+          "XML",
+          "Parquet"
+        ],
+        "skillLabel": "Exportation"
+      },
+      "SNOWPRO-T2-001": {
+        "stem": "Combien de temps un canal conserve-t-il les métadonnées des fichiers chargés ?",
+        "explanation": "Chaque canal garde en mémoire les fichiers traités pendant 14 jours et ignore les fichiers de même chemin et de même nom. Les métadonnées de COPY en masse durent 64 jours sur la table.",
+        "options": [
+          "64 jours",
+          "7 jours",
+          "1 an",
+          "14 jours"
+        ],
+        "skillLabel": "Snowpipe"
+      },
+      "SNOWPRO-T2-002": {
+        "stem": "Comment les micropartitions d’une table sont-elles créées ?",
+        "explanation": "Les micropartitions sont déduites automatiquement de l’ordre d’arrivée des données. Les utilisateurs n’ont donc pas à les définir ni à les entretenir. Une clé de clustering peut guider le regroupement sans définir les partitions.",
+        "options": [
+          "Automatiquement au chargement",
+          "Par une tâche de maintenance nocturne",
+          "Avec une commande CREATE PARTITION",
+          "À partir d’une clé de partition de la table"
+        ],
+        "skillLabel": "Micropartitions"
+      },
+      "SNOWPRO-T2-003": {
+        "stem": "Avec l’édition Enterprise, quelle est la durée maximale de conservation Time Travel d’une table permanente ?",
+        "explanation": "L’édition Enterprise et les éditions supérieures permettent une durée de 0 à 90 jours pour les objets permanents. L’édition Standard se limite à 1 jour.",
+        "options": [
+          "30 jours",
+          "90 jours",
+          "1 jour",
+          "7 jours"
+        ],
+        "skillLabel": "Time Travel"
+      },
+      "SNOWPRO-T2-004": {
+        "stem": "Quel rôle système possède par défaut le privilège MANAGE GRANTS ?",
+        "explanation": "SECURITYADMIN dispose de MANAGE GRANTS et peut donc accorder ou révoquer tout privilège dans le compte. SYSADMIN crée les entrepôts, bases de données et autres objets.",
+        "options": [
+          "USERADMIN",
+          "PUBLIC",
+          "SECURITYADMIN",
+          "SYSADMIN"
+        ],
+        "skillLabel": "Rôles système"
+      },
+      "SNOWPRO-T2-005": {
+        "stem": "Une colonne a une politique de masquage attribuée directement et une autre par balise. Laquelle s’applique ?",
+        "explanation": "Une politique de masquage appliquée directement à une colonne a priorité sur celle qui lui est associée par une balise.",
+        "options": [
+          "Les deux successivement",
+          "La politique liée à la balise",
+          "La plus récente",
+          "La politique attribuée directement"
+        ],
+        "skillLabel": "Masquage par balise"
+      },
+      "SNOWPRO-T2-006": {
+        "stem": "Avec la politique de mise à l’échelle Economy, quand un entrepôt multicluster démarre-t-il un cluster supplémentaire ?",
+        "explanation": "Economy privilégie la pleine utilisation des clusters. Elle n’en ajoute un que pour une charge suffisante pour environ 6 minutes. La politique Standard démarre vite les clusters pour éviter les files d’attente.",
+        "options": [
+          "Quand la charge l’occuperait 6 minutes",
+          "Dès qu’une requête est en attente",
+          "Uniquement sur démarrage manuel par un administrateur",
+          "Toutes les 6 minutes quelle que soit la charge"
+        ],
+        "skillLabel": "Politiques de mise à l’échelle"
+      },
+      "SNOWPRO-T2-007": {
+        "stem": "Quel type de flux enregistre uniquement les lignes insérées dans une table standard ?",
+        "explanation": "Les flux Append-only suivent les insertions dans les tables standard, les tables dynamiques et les vues. Les flux Insert-only font de même pour les tables externes et les tables Iceberg gérées en externe.",
+        "options": [
+          "Insert-only",
+          "Append-only",
+          "Delta",
+          "Standard"
+        ],
+        "skillLabel": "Flux"
+      },
+      "SNOWPRO-T2-008": {
+        "stem": "Quel type d’offre est visible par de nombreux consommateurs sur Snowflake Marketplace ?",
+        "explanation": "Les offres publiques apparaissent sur Snowflake Marketplace et tout compte peut les découvrir. Les offres privées sont réservées aux consommateurs choisis par le fournisseur.",
+        "options": [
+          "Compte lecteur",
+          "Partage direct",
+          "Offre publique",
+          "Offre privée"
+        ],
+        "skillLabel": "Offres"
+      },
+      "SNOWPRO-T2-009": {
+        "stem": "Quel est le comportement par défaut de ON_ERROR dans Snowpipe ?",
+        "explanation": "Par défaut, Snowpipe ignore un fichier contenant des erreurs pour qu’il ne bloque pas les autres. COPY en masse interrompt plutôt l’instruction.",
+        "options": [
+          "SKIP_FILE_5",
+          "CONTINUE",
+          "ABORT_STATEMENT",
+          "SKIP_FILE"
+        ],
+        "skillLabel": "Snowpipe"
+      },
+      "SNOWPRO-T2-010": {
+        "stem": "Quelle fonctionnalité exige au minimum l’édition Business Critical ?",
+        "explanation": "Tri-Secret Secure associe une clé gérée par le client à celle de Snowflake et exige au minimum Business Critical. Les trois autres fonctionnalités sont disponibles dès Enterprise.",
+        "options": [
+          "Tri-Secret Secure",
+          "Vues matérialisées",
+          "Entrepôts multiclusters",
+          "Politiques d’accès aux lignes"
+        ],
+        "skillLabel": "Éditions"
+      },
+      "SNOWPRO-T2-011": {
+        "stem": "Quel type de table disparaît à la fin de la session qui l’a créée ?",
+        "explanation": "Une table temporaire existe uniquement pendant sa session et reste invisible aux autres sessions. Une table transitoire persiste jusqu’à sa suppression.",
+        "options": [
+          "Hybride",
+          "Temporaire",
+          "Transitoire",
+          "Dynamique"
+        ],
+        "skillLabel": "Types de tables"
+      },
+      "SNOWPRO-T2-012": {
+        "stem": "Que fait FORCE = TRUE dans COPY INTO <table> ?",
+        "explanation": "FORCE ignore les métadonnées de chargement et recharge chaque fichier correspondant, ce qui peut créer des doublons. PURGE est l’option qui supprime les fichiers chargés.",
+        "options": [
+          "Supprime les fichiers chargés",
+          "Vide d’abord la table",
+          "Recharge les fichiers déjà chargés",
+          "Ignore les erreurs de format des fichiers"
+        ],
+        "skillLabel": "Options de COPY"
+      },
+      "SNOWPRO-T2-013": {
+        "stem": "Quel rôle est accordé automatiquement à chaque utilisateur et à chaque rôle ?",
+        "explanation": "Tout le monde possède PUBLIC. Ce qu’il possède ou ce qui lui est accordé est donc accessible à tous les utilisateurs du compte.",
+        "options": [
+          "SYSADMIN",
+          "ORGADMIN",
+          "USERADMIN",
+          "PUBLIC"
+        ],
+        "skillLabel": "Rôles système"
+      },
+      "SNOWPRO-T2-014": {
+        "stem": "Que suivent les moniteurs de ressources ?",
+        "explanation": "Les moniteurs de ressources concernent seulement les entrepôts, y compris les crédits des services cloud qui les prennent en charge. Les budgets servent au suivi des fonctionnalités sans serveur.",
+        "options": [
+          "Consommation de crédits des entrepôts",
+          "Octets stockés par base de données",
+          "Crédits des tâches sans serveur",
+          "Nombre de requêtes par utilisateur"
+        ],
+        "skillLabel": "Moniteurs de ressources"
+      },
+      "SNOWPRO-T2-015": {
+        "stem": "Que signifie une profondeur de clustering plus faible pour une table ?",
+        "explanation": "La profondeur de clustering est la profondeur moyenne du chevauchement des micropartitions pour les colonnes considérées. Une valeur inférieure indique moins de chevauchement. Une table vide a une profondeur de 0.",
+        "options": [
+          "Élagage plus lent",
+          "Meilleur regroupement des données",
+          "Chevauchement accru des partitions",
+          "Micropartitions plus grandes"
+        ],
+        "skillLabel": "Clustering"
+      },
+      "SNOWPRO-T2-016": {
+        "stem": "Quel objet peut exécuter des instructions DDL et DML avec une logique procédurale comme des boucles ?",
+        "explanation": "Les procédures stockées exécutent des instructions et des structures de contrôle et sont appelées avec CALL. Les UDF calculent et renvoient des valeurs dans une requête.",
+        "options": [
+          "Vue matérialisée sécurisée",
+          "Fonction de table définie par l’utilisateur",
+          "Procédure stockée",
+          "UDF SQL scalaire"
+        ],
+        "skillLabel": "Procédures stockées"
+      },
+      "SNOWPRO-T2-017": {
+        "stem": "Que peuvent faire les utilisateurs d’un compte lecteur avec les données qui leur sont partagées ?",
+        "explanation": "Les utilisateurs d’un compte lecteur peuvent interroger les données importées mais ne peuvent pas effectuer d’opérations DML comme le chargement, l’insertion ou la mise à jour.",
+        "options": [
+          "Les partager à leur tour",
+          "Y charger de nouvelles lignes",
+          "Mettre à jour les lignes",
+          "Les interroger uniquement"
+        ],
+        "skillLabel": "Comptes lecteurs"
+      },
+      "SNOWPRO-T2-018": {
+        "stem": "Quelle interface Snowflake permet de travailler dans des feuilles de calcul et d’administrer le compte depuis un navigateur ?",
+        "explanation": "Snowsight est l’interface web. SnowSQL et Snowflake CLI sont des clients en ligne de commande et Snowpark est une bibliothèque de développement pour le code DataFrame.",
+        "options": [
+          "Snowsight",
+          "Snowflake CLI",
+          "Snowpark",
+          "SnowSQL"
+        ],
+        "skillLabel": "Interfaces"
+      },
+      "SNOWPRO-T2-019": {
+        "stem": "Que se passe-t-il si DATA_RETENTION_TIME_IN_DAYS vaut 0 sur une table permanente ?",
+        "explanation": "Une conservation de 0 désactive Time Travel et empêche donc de restaurer une table supprimée avec UNDROP. Les données modifiées passent toujours en période Fail-safe pour une table permanente.",
+        "options": [
+          "Fail-safe est également désactivé",
+          "Time Travel est désactivé",
+          "La table passe en lecture seule",
+          "La table ne peut plus être clonée"
+        ],
+        "skillLabel": "Time Travel"
+      },
+      "SNOWPRO-T2-020": {
+        "stem": "Quelle limite s’applique à une zone de préparation de table comme @%orders ?",
+        "explanation": "Chaque table a automatiquement sa propre zone de préparation qui ne peut être ni modifiée ni supprimée. Ces zones ne prennent pas en charge une transformation SELECT comme source de COPY.",
+        "options": [
+          "Elle ne peut pas contenir de fichiers CSV",
+          "Il faut la créer manuellement",
+          "Aucune transformation pendant le chargement",
+          "Elle est commune à plusieurs tables"
+        ],
+        "skillLabel": "Zones de préparation"
+      },
+      "SNOWPRO-T2-021": {
+        "stem": "Quelle fonctionnalité permet de déléguer l’exécution du code DataFrame Python aux ressources de calcul de Snowflake ?",
+        "explanation": "Snowpark traduit les opérations DataFrame en SQL exécuté dans un entrepôt. Les données restent donc dans Snowflake. Les fonctions externes appellent un service extérieur à Snowflake.",
+        "options": [
+          "Fonctions externes",
+          "Snowpipe",
+          "Notebooks Snowsight uniquement",
+          "Snowpark"
+        ],
+        "skillLabel": "Fonctionnalités de développement"
+      },
+      "SNOWPRO-T2-022": {
+        "stem": "Une base de données est clonée. Quelles attributions de privilèges sur la base source elle-même sont reprises sur la nouvelle base ?",
+        "explanation": "Les objets enfants d’une base clonée conservent les privilèges accordés sur leurs objets sources. La base clonée n’hérite toutefois pas des privilèges accordés sur le conteneur source. Il faut les accorder de nouveau.",
+        "options": [
+          "Aucune",
+          "Toutes",
+          "Uniquement USAGE",
+          "Uniquement OWNERSHIP"
+        ],
+        "skillLabel": "Clonage"
+      },
+      "SNOWPRO-T2-023": {
+        "stem": "Quelle affirmation est vraie à propos des rôles de base de données ?",
+        "explanation": "Un rôle de base de données limite l’accès aux objets d’une seule base. Il ne peut pas être activé directement dans une session. Accordez-le à un rôle de compte.",
+        "options": [
+          "Ils peuvent posséder des entrepôts virtuels",
+          "Leur portée se limite à une seule base",
+          "Ils s’appliquent à tout le compte",
+          "Ils sont activés par USE ROLE"
+        ],
+        "skillLabel": "Rôles de base de données"
+      },
+      "SNOWPRO-T2-024": {
+        "stem": "Quelle vue ACCOUNT_USAGE indique à des fins d’audit les colonnes lues par chaque requête ?",
+        "explanation": "ACCESS_HISTORY consigne les objets et colonnes lus ou écrits par chaque requête. Cette vue exige l’édition Enterprise et présente environ 3 heures de latence.",
+        "options": [
+          "STAGES",
+          "LOGIN_HISTORY",
+          "ACCESS_HISTORY",
+          "WAREHOUSE_LOAD_HISTORY"
+        ],
+        "skillLabel": "Historique des accès"
+      },
+      "SNOWPRO-T2-025": {
+        "stem": "Quelle commande transfère des fichiers d’une machine locale vers une zone de préparation interne ?",
+        "explanation": "PUT téléverse les fichiers locaux vers une zone interne et les compresse par défaut. GET les télécharge et LIST affiche le contenu de la zone.",
+        "options": [
+          "COPY INTO",
+          "GET",
+          "LIST",
+          "PUT"
+        ],
+        "skillLabel": "Zones de préparation"
+      },
+      "SNOWPRO-T2-026": {
+        "stem": "Quelle fonctionnalité délègue aux ressources de calcul partagées une partie des gros balayages comportant des filtres sélectifs ?",
+        "explanation": "Le service d’accélération des requêtes loue des ressources supplémentaires sans serveur pour les requêtes atypiques admissibles. L’optimisation de la recherche crée plutôt un chemin d’accès pour les recherches ponctuelles.",
+        "options": [
+          "Service d’accélération des requêtes",
+          "Entrepôt optimisé pour Snowpark",
+          "Service d’optimisation de la recherche",
+          "Cache de résultats"
+        ],
+        "skillLabel": "Accélération des requêtes"
+      },
+      "SNOWPRO-T2-027": {
+        "stem": "Comment faire utiliser des ressources de calcul sans serveur à une nouvelle tâche ?",
+        "explanation": "Sans paramètre WAREHOUSE, la tâche utilise des ressources gérées par Snowflake, ce qui exige le privilège EXECUTE MANAGED TASK. Indiquer un entrepôt confie la gestion à l’utilisateur.",
+        "options": [
+          "Accorder uniquement EXECUTE TASK",
+          "Omettre le paramètre WAREHOUSE",
+          "Utiliser SCHEDULE = 'SERVERLESS'",
+          "Définir WAREHOUSE = SERVERLESS"
+        ],
+        "skillLabel": "Tâches"
+      },
+      "SNOWPRO-T2-028": {
+        "stem": "Qui paie les ressources de calcul utilisées par un compte lecteur ?",
+        "explanation": "Le fournisseur qui crée un compte lecteur le possède et paie son utilisation. C’est pourquoi les fournisseurs y configurent souvent des moniteurs de ressources.",
+        "options": [
+          "Snowflake lui-même",
+          "Les utilisateurs du compte lecteur",
+          "Le fournisseur qui l’a créé",
+          "La société mère du consommateur"
+        ],
+        "skillLabel": "Comptes lecteurs"
+      },
+      "SNOWPRO-T2-029": {
+        "stem": "Quelle fonctionnalité héberge des applications de données interactives Python dans un compte Snowflake ?",
+        "explanation": "Streamlit in Snowflake permet de créer et d’exécuter des applications Streamlit sur Snowflake avec des accès contrôlés par les rôles Snowflake. Marketplace répertorie des produits de données sans héberger vos applications.",
+        "options": [
+          "Snowpipe Streaming",
+          "Snowflake Marketplace",
+          "Snowflake Data Clean Rooms",
+          "Streamlit in Snowflake"
+        ],
+        "skillLabel": "Fonctionnalités applicatives"
+      },
+      "SNOWPRO-T2-030": {
+        "stem": "Quel objet permet d’interroger des fichiers du stockage cloud comme une table sans les charger ?",
+        "explanation": "Une table externe enregistre les métadonnées des fichiers et lit ceux-ci à leur emplacement dans le stockage externe. Une zone de préparation de table contient seulement les fichiers à charger.",
+        "options": [
+          "Table externe",
+          "Vue matérialisée",
+          "Zone de préparation de table",
+          "Table transitoire"
+        ],
+        "skillLabel": "Types de tables"
+      },
+      "SNOWPRO-T2-031": {
+        "stem": "Comment l’ingestion automatique de Snowpipe apprend-elle qu’un nouveau fichier est arrivé dans un compartiment S3 ?",
+        "explanation": "Avec AUTO_INGEST = TRUE, le service de stockage cloud envoie des notifications d’événements qui indiquent au canal les nouveaux fichiers à charger.",
+        "options": [
+          "Interrogation chaque minute",
+          "Notifications d’événements cloud",
+          "Tâche planifiée",
+          "Appels REFRESH manuels"
+        ],
+        "skillLabel": "Snowpipe"
+      },
+      "SNOWPRO-T2-032": {
+        "stem": "Que contient la couche de traitement des requêtes ?",
+        "explanation": "Les entrepôts virtuels exécutent les requêtes dans la couche de traitement. Les micropartitions se trouvent dans la couche de stockage. L’authentification et les métadonnées de l’optimiseur relèvent des services cloud.",
+        "options": [
+          "Fichiers des micropartitions",
+          "Service d’authentification",
+          "Entrepôts virtuels",
+          "Statistiques de l’optimiseur"
+        ],
+        "skillLabel": "Couches d’architecture"
+      },
+      "SNOWPRO-T2-033": {
+        "stem": "Quel type de table est conçu pour de nombreuses recherches et mises à jour rapides portant sur une seule ligne ?",
+        "explanation": "Les tables hybrides utilisent le stockage par ligne avec des index pour des opérations ponctuelles à faible latence, en complément de l’analyse en colonnes de Snowflake. Les tables dynamiques sont actualisées à partir d’une requête.",
+        "options": [
+          "Table dynamique",
+          "Table externe",
+          "Table transitoire",
+          "Table hybride"
+        ],
+        "skillLabel": "Types de tables"
+      },
+      "SNOWPRO-T2-034": {
+        "stem": "Une session comporte un rôle principal et des rôles secondaires. Quel rôle possède la table créée par l’utilisateur ?",
+        "explanation": "Les instructions CREATE sont autorisées par le rôle principal, qui devient propriétaire. Les rôles secondaires peuvent autoriser d’autres actions mais ne deviennent jamais propriétaires des nouveaux objets créés à ce titre.",
+        "options": [
+          "Le rôle principal",
+          "Chaque rôle secondaire",
+          "Le rôle le plus élevé de la session",
+          "USERADMIN"
+        ],
+        "skillLabel": "Rôles secondaires"
+      },
+      "SNOWPRO-T2-035": {
+        "stem": "Quand les données au repos sont-elles chiffrées dans Snowflake ?",
+        "explanation": "Dans toutes les éditions de Snowflake, les données stockées sont chiffrées au repos par défaut avec un chiffrement AES robuste. Business Critical ajoute les clés gérées par le client via Tri-Secret Secure.",
+        "options": [
+          "Uniquement dans les zones de préparation internes",
+          "Toujours, par défaut",
+          "Uniquement avec Business Critical",
+          "Uniquement après configuration d’une politique"
+        ],
+        "skillLabel": "Chiffrement"
+      },
+      "SNOWPRO-T2-036": {
+        "stem": "Quand une vue matérialisée est-elle adaptée ?",
+        "explanation": "Les vues matérialisées sont rentables pour les résultats coûteux à produire, souvent consultés et rarement modifiés. Elles ne permettent ni les jointures entre tables ni les fonctions de fenêtre.",
+        "options": [
+          "La table de base change constamment",
+          "La requête exige des fonctions de fenêtre",
+          "Le résultat est coûteux, souvent consulté et rarement modifié",
+          "La requête joint cinq tables"
+        ],
+        "skillLabel": "Vues matérialisées"
+      },
+      "SNOWPRO-T2-037": {
+        "stem": "Dans un flux, quelle colonne signale la paire de suppression et d’insertion produite par une même instruction UPDATE ?",
+        "explanation": "Une mise à jour apparaît sous forme de deux enregistrements DELETE et INSERT avec METADATA\\$ISUPDATE à TRUE. METADATA\\$ACTION indique seulement INSERT ou DELETE.",
+        "options": [
+          "METADATA\\$ACTION",
+          "METADATA\\$FILENAME",
+          "METADATA\\$ROW_ID",
+          "METADATA\\$ISUPDATE"
+        ],
+        "skillLabel": "Flux"
+      },
+      "SNOWPRO-T2-038": {
+        "stem": "Une offre Marketplace propose 30 jours d’accès restreint avant la demande d’accès complet. De quel type d’accès s’agit-il ?",
+        "explanation": "Les offres d’essai limité donnent un accès restreint immédiat pendant 1 à 90 jours. Le consommateur peut ensuite demander l’accès complet au fournisseur.",
+        "options": [
+          "Essai limité",
+          "Compte lecteur",
+          "Offre gratuite",
+          "Offre privée"
+        ],
+        "skillLabel": "Offres"
+      },
+      "SNOWPRO-T2-039": {
+        "stem": "Une application doit envoyer des lignes avec quelques secondes de latence sans préparer de fichiers intermédiaires. Quelle option convient ?",
+        "explanation": "Snowpipe Streaming écrit les lignes via son SDK ou son API REST sans fichier intermédiaire. L’ingestion automatique Snowpipe charge toujours des fichiers en zone de préparation.",
+        "options": [
+          "Tables externes",
+          "Snowpipe Streaming",
+          "COPY INTO en masse",
+          "Ingestion automatique Snowpipe"
+        ],
+        "skillLabel": "Ingestion en continu"
+      },
+      "SNOWPRO-T2-040": {
+        "stem": "Une équipe veut que les utilisateurs métier posent des questions en anglais courant et obtiennent des réponses SQL sur des tables structurées. Quelle fonctionnalité convient ?",
+        "explanation": "Cortex Analyst transforme les questions en langage naturel en SQL sur des données structurées décrites par un modèle sémantique. Cortex Search sert à la recherche à faible latence dans du texte non structuré.",
+        "options": [
+          "Historique des requêtes",
+          "Universal Search",
+          "Cortex Analyst",
+          "Cortex Search"
+        ],
+        "skillLabel": "Fonctionnalités d’IA"
+      },
+      "SNOWPRO-T2-041": {
+        "stem": "Quel objet génère des nombres uniques, par exemple pour des clés de substitution ?",
+        "explanation": "Une séquence renvoie des nombres uniques à chaque appel de NEXTVAL. Un flux suit les modifications d’une table et une balise étiquette des objets.",
+        "options": [
+          "Balise d’objet",
+          "Zone de préparation",
+          "Flux",
+          "Séquence"
+        ],
+        "skillLabel": "Objets"
+      },
+      "SNOWPRO-T2-042": {
+        "stem": "Quel objet contient l’identité d’accès au cloud des zones de préparation externes pour que les utilisateurs n’aient pas à manipuler de clés secrètes ?",
+        "explanation": "Une intégration de stockage enregistre une entité IAM générée pour le fournisseur cloud. Les zones de préparation y font référence au lieu de contenir des informations d’identification.",
+        "options": [
+          "Intégration de stockage",
+          "Format de fichier",
+          "Règle réseau",
+          "Intégration d’API"
+        ],
+        "skillLabel": "Intégrations"
+      },
+      "SNOWPRO-T2-043": {
+        "stem": "Quelles affirmations sur la propriété des objets sont exactes ? (Choisissez deux réponses.)",
+        "explanation": "Chaque objet sécurisable appartient à un seul rôle, par défaut celui qui l’a créé. GRANT OWNERSHIP transfère cette propriété à un autre rôle.",
+        "options": [
+          "Un objet peut avoir deux propriétaires",
+          "GRANT OWNERSHIP transfère la propriété",
+          "Chaque objet a un seul rôle propriétaire",
+          "ACCOUNTADMIN possède tous les objets",
+          "La propriété revient aux utilisateurs et non aux rôles"
+        ],
+        "skillLabel": "Propriété"
+      },
+      "SNOWPRO-T2-044": {
+        "stem": "À quoi sert principalement une balise d’objet ?",
+        "explanation": "Les balises sont des paires clé-valeur appliquées aux objets et colonnes pour suivre les données sensibles et les coûts. Elles peuvent aussi porter des politiques de masquage.",
+        "options": [
+          "Chiffrer à nouveau une colonne",
+          "Étiqueter les objets pour en assurer le suivi",
+          "Accorder des privilèges à des rôles",
+          "Accélérer l’élagage des partitions"
+        ],
+        "skillLabel": "Balisage des objets"
+      },
+      "SNOWPRO-T2-045": {
+        "stem": "Que devient le cache local de données d’un entrepôt lorsque celui-ci est suspendu ?",
+        "explanation": "Le cache réside sur les ressources de calcul de l’entrepôt et disparaît donc à sa suspension. C’est un inconvénient d’un délai de suspension automatique très court.",
+        "options": [
+          "Il est copié dans Fail-safe",
+          "Il passe aux services cloud",
+          "Il est supprimé",
+          "Il est conservé pendant 24 heures"
+        ],
+        "skillLabel": "Mise en cache"
+      },
+      "SNOWPRO-T2-046": {
+        "stem": "Quelle colonne de sortie de FLATTEN contient le contenu de chaque élément ?",
+        "explanation": "FLATTEN renvoie SEQ, KEY, PATH, INDEX, VALUE et THIS. VALUE contient l’élément et INDEX donne sa position dans un tableau.",
+        "options": [
+          "PATH",
+          "INDEX",
+          "KEY",
+          "VALUE"
+        ],
+        "skillLabel": "Fonctions sur les données semi-structurées"
+      },
+      "SNOWPRO-T2-047": {
+        "stem": "Quel objet un fournisseur peut-il ajouter à un partage ?",
+        "explanation": "Les partages peuvent contenir des bases, des tables, des tables dynamiques, externes ou Iceberg, des vues et certaines UDF. Les entrepôts, moniteurs et utilisateurs sont des objets de compte qui ne sont jamais partagés.",
+        "options": [
+          "Table dynamique",
+          "Moniteur de ressources",
+          "Entrepôt virtuel",
+          "Utilisateur"
+        ],
+        "skillLabel": "Partage sécurisé des données"
+      },
+      "SNOWPRO-T2-048": {
+        "stem": "Quelles affirmations sur les entrepôts virtuels sont exactes ? (Choisissez deux réponses.)",
+        "explanation": "Les entrepôts sont facturés à la seconde avec un minimum de 60 secondes à chaque démarrage. La suspension automatique est activée par défaut. Ils ne conservent pas de données permanentes, ne partagent pas leurs ressources de calcul et certaines instructions de métadonnées s’exécutent sans entrepôt.",
+        "options": [
+          "Ils conservent les données des tables après suspension",
+          "Ils peuvent se suspendre automatiquement en cas d’inactivité",
+          "Ils sont facturés à la seconde après une minute",
+          "Ils partagent leurs ressources de calcul avec d’autres entrepôts",
+          "Ils sont nécessaires pour toute instruction SQL"
+        ],
+        "skillLabel": "Entrepôts virtuels"
+      },
+      "SNOWPRO-T2-049": {
+        "stem": "Quels objets peut-on restaurer avec UNDROP ? (Choisissez deux réponses.)",
+        "explanation": "UNDROP fonctionne pour les tables, schémas, bases de données et quelques autres objets comme les balises. Il ne peut pas restaurer les entrepôts, rôles ou politiques réseau.",
+        "options": [
+          "Base de données",
+          "Entrepôt",
+          "Schéma",
+          "Politique réseau",
+          "Rôle"
+        ],
+        "skillLabel": "UNDROP"
+      },
+      "SNOWPRO-T2-050": {
+        "stem": "Quelles affirmations sur les zones de préparation internes nommées sont exactes ? (Choisissez deux réponses.)",
+        "explanation": "Les zones nommées sont des objets de base de données. On peut accorder des accès aux rôles, transférer la propriété et modifier ou supprimer ces zones. Les zones d’utilisateur et de table sont fixes.",
+        "options": [
+          "On peut les modifier ou les supprimer",
+          "Seul leur créateur peut les utiliser",
+          "Elles refusent les fichiers compressés",
+          "On peut y accorder des privilèges",
+          "Il en existe une par table"
+        ],
+        "skillLabel": "Zones de préparation"
+      },
+      "SNOWPRO-D-001": {
+        "stem": "Quelle option de COPY INTO retire les fichiers de la zone de préparation après un chargement réussi ?",
+        "explanation": "PURGE = TRUE demande à Snowflake de retirer les fichiers chargés avec succès. Si le retrait échoue, aucune erreur n’est renvoyée.",
+        "options": [
+          "FORCE = TRUE",
+          "PURGE = TRUE",
+          "SINGLE = TRUE",
+          "SIZE_LIMIT = 0"
+        ],
+        "skillLabel": "Options de COPY"
+      },
+      "SNOWPRO-D-002": {
+        "stem": "Une entreprise exige un référentiel de métadonnées distinct et des ressources de calcul sans matériel partagé avec d’autres comptes. Quelle édition convient ?",
+        "explanation": "Virtual Private Snowflake fournit un référentiel de métadonnées et un ensemble de ressources de calcul dédiés dans un environnement isolé. Business Critical ajoute des fonctions de conformité et de connectivité privée mais partage toujours l’infrastructure.",
+        "options": [
+          "Business Critical",
+          "Standard avec PrivateLink",
+          "Virtual Private Snowflake",
+          "Enterprise"
+        ],
+        "skillLabel": "Éditions"
+      },
+      "SNOWPRO-D-003": {
+        "stem": "Un compte fixe MIN_DATA_RETENTION_TIME_IN_DAYS à 5 et une table définit sa conservation à 2 jours. Quelle durée s’applique à la table ?",
+        "explanation": "La durée effective est la plus grande des deux valeurs entre le réglage de la table et le minimum du compte, soit 5 jours. Le minimum ne réduit jamais une durée supérieure.",
+        "options": [
+          "3 jours",
+          "7 jours",
+          "2 jours",
+          "5 jours"
+        ],
+        "skillLabel": "Time Travel"
+      },
+      "SNOWPRO-D-004": {
+        "stem": "Quel rôle système regroupe à la fois SYSADMIN et SECURITYADMIN ?",
+        "explanation": "ACCOUNTADMIN se situe au sommet des rôles système du compte et hérite de SYSADMIN et SECURITYADMIN. Snowflake recommande de l’accorder au moins d’utilisateurs possible.",
+        "options": [
+          "ACCOUNTADMIN",
+          "USERADMIN",
+          "GLOBALORGADMIN",
+          "ORGADMIN"
+        ],
+        "skillLabel": "Rôles système"
+      },
+      "SNOWPRO-D-005": {
+        "stem": "À combien de moniteurs de ressources de niveau inférieur au compte peut-on attribuer un entrepôt ?",
+        "explanation": "Un entrepôt ne peut avoir qu’un moniteur de ressources au niveau de l’entrepôt. Il peut aussi relever de l’unique moniteur au niveau du compte.",
+        "options": [
+          "Deux",
+          "Un",
+          "Nombre illimité",
+          "Cinq"
+        ],
+        "skillLabel": "Moniteurs de ressources"
+      },
+      "SNOWPRO-D-006": {
+        "stem": "Chaque réutilisation relance le délai de 24 heures d’un résultat persistant. Quelle est sa durée maximale à partir de la première exécution ?",
+        "explanation": "La réutilisation prolonge la conservation du résultat mais celui-ci est supprimé 31 jours après la première exécution de la requête.",
+        "options": [
+          "24 heures",
+          "90 jours",
+          "31 jours",
+          "7 jours"
+        ],
+        "skillLabel": "Cache de résultats"
+      },
+      "SNOWPRO-D-007": {
+        "stem": "Quelle clause permet de n’exécuter une tâche planifiée que si un flux contient de nouveaux enregistrements de modification ?",
+        "explanation": "WHEN SYSTEM\\$STREAM_HAS_DATA('<stream>') évite une exécution quand le flux est vide, économisant ainsi des ressources de calcul.",
+        "options": [
+          "WHEN STREAM_CHANGED(stream_name)",
+          "SCHEDULE = 'ON CHANGE'",
+          "AFTER stream_name",
+          "WHEN SYSTEM\\$STREAM_HAS_DATA"
+        ],
+        "skillLabel": "Tâches"
+      },
+      "SNOWPRO-D-008": {
+        "stem": "Quelle fonctionnalité copie une base de données dans un compte situé dans une autre région ?",
+        "explanation": "La réplication maintient une copie secondaire dans un autre compte, une autre région ou un autre cloud et l’actualise depuis la base principale. Le clonage ne fonctionne qu’à l’intérieur d’un même compte.",
+        "options": [
+          "Réplication de base de données",
+          "Clonage sans copie",
+          "Ingestion automatique Snowpipe",
+          "Compte lecteur"
+        ],
+        "skillLabel": "Réplication"
+      },
+      "SNOWPRO-D-009": {
+        "stem": "Quelle option charge les champs Parquet dans les colonnes de table portant les mêmes noms ?",
+        "explanation": "MATCH_BY_COLUMN_NAME associe les champs aux colonnes par nom avec ou sans distinction de casse pour JSON, Avro, ORC, Parquet et CSV.",
+        "options": [
+          "STRIP_OUTER_ARRAY",
+          "MATCH_BY_COLUMN_NAME",
+          "SKIP_HEADER",
+          "ENFORCE_LENGTH"
+        ],
+        "skillLabel": "Options de COPY"
+      },
+      "SNOWPRO-D-010": {
+        "stem": "Comment Snowflake organise-t-il les données dans sa couche de stockage ?",
+        "explanation": "Snowflake organise lui-même le stockage des données en micropartitions compressées par colonne. Les utilisateurs n’ont pas d’index à créer ou à entretenir pour ce stockage.",
+        "options": [
+          "Tas de lignes avec index",
+          "Blocs CSV non compressés",
+          "Format compressé par colonne",
+          "Un fichier par table"
+        ],
+        "skillLabel": "Couche de stockage"
+      },
+      "SNOWPRO-D-011": {
+        "stem": "Avec l’édition Enterprise, quelle est la durée maximale de Time Travel pour une table transitoire ?",
+        "explanation": "Les tables transitoires et temporaires sont limitées à 1 jour de Time Travel dans toutes les éditions. Le maximum de 90 jours s’applique uniquement aux objets permanents.",
+        "options": [
+          "30 jours",
+          "14 jours",
+          "90 jours",
+          "1 jour"
+        ],
+        "skillLabel": "Time Travel"
+      },
+      "SNOWPRO-D-012": {
+        "stem": "Quelle attribution de privilèges couvre les tables qui seront créées ultérieurement dans un schéma ?",
+        "explanation": "Une attribution future applique les privilèges aux objets créés ensuite dans le schéma. ON ALL TABLES ne couvre que les tables existantes au moment de l’attribution.",
+        "options": [
+          "GRANT SELECT ON FUTURE TABLES",
+          "GRANT OWNERSHIP ON ALL TABLES",
+          "GRANT SELECT ON ALL TABLES",
+          "GRANT USAGE ON SCHEMA"
+        ],
+        "skillLabel": "Privilèges"
+      },
+      "SNOWPRO-D-013": {
+        "stem": "Une action d’un moniteur de ressources peut-elle se déclencher à 110 % de son quota de crédits ?",
+        "explanation": "On peut définir des seuils supérieurs à 100 %, par exemple pour suspendre seulement après un léger dépassement.",
+        "options": [
+          "Non, le maximum est de 100 %",
+          "Oui, les seuils supérieurs à 100 % sont permis",
+          "Uniquement pour les notifications",
+          "Uniquement avec l’édition Enterprise"
+        ],
+        "skillLabel": "Moniteurs de ressources"
+      },
+      "SNOWPRO-D-014": {
+        "stem": "Qu’est-ce qui empêche une requête de réutiliser un résultat en cache ? (Choisissez deux réponses.)",
+        "explanation": "La réutilisation exige des données inchangées et l’absence de fonctions incompatibles comme RANDOM ou UUID_STRING. Le cache de résultats ne dépend pas de l’entrepôt qui exécute la requête.",
+        "options": [
+          "Les données de la table ont changé",
+          "Un autre entrepôt est utilisé",
+          "Elle est exécutée deux heures plus tard",
+          "Le même rôle la relance",
+          "Elle appelle RANDOM()"
+        ],
+        "skillLabel": "Cache de résultats"
+      },
+      "SNOWPRO-D-015": {
+        "stem": "Une tâche planifiée est encore en cours au moment prévu pour l’exécution suivante. Que se passe-t-il ?",
+        "explanation": "Snowflake n’exécute qu’une instance d’une tâche planifiée à la fois. Une exécution qui en chevaucherait une autre est donc ignorée.",
+        "options": [
+          "L’exécution suivante est mise en attente",
+          "Les deux s’exécutent en parallèle",
+          "L’exécution suivante est ignorée",
+          "La première exécution est annulée"
+        ],
+        "skillLabel": "Tâches"
+      },
+      "SNOWPRO-D-016": {
+        "stem": "Pendant une panne régionale, que permet un groupe de basculement à un compte ?",
+        "explanation": "Avec les groupes de basculement, un compte secondaire d’une autre région peut devenir principal pour permettre la poursuite du travail. Le basculement nécessite l’édition Business Critical.",
+        "options": [
+          "Déplacer des entrepôts entre clouds",
+          "Cloner le compte en panne",
+          "Annuler la panne",
+          "Promouvoir un compte secondaire"
+        ],
+        "skillLabel": "Basculement"
+      },
+      "SNOWPRO-D-017": {
+        "stem": "Un fichier JSON contient un grand tableau d’enregistrements. Quelle option de format charge chaque élément sur une ligne distincte ?",
+        "explanation": "STRIP_OUTER_ARRAY retire les crochets extérieurs pour que chaque élément forme une ligne. Cela aide aussi à maintenir chaque ligne bien en dessous de la taille limite.",
+        "options": [
+          "STRIP_OUTER_ARRAY = TRUE",
+          "SKIP_HEADER = 1",
+          "MULTI_LINE = TRUE",
+          "STRIP_NULL_VALUES = TRUE"
+        ],
+        "skillLabel": "Formats de fichier"
+      },
+      "SNOWPRO-D-018": {
+        "stem": "Quelle couche analyse et optimise une requête avant son exécution par un entrepôt ?",
+        "explanation": "La couche des services cloud analyse et optimise la requête puis transmet le plan à un entrepôt virtuel pour exécution.",
+        "options": [
+          "Cache local de l’entrepôt",
+          "Services cloud",
+          "Couche de stockage",
+          "Connecteur client"
+        ],
+        "skillLabel": "Couches d’architecture"
+      },
+      "SNOWPRO-D-019": {
+        "stem": "Comment un client peut-il récupérer des données de Fail-safe ?",
+        "explanation": "Les utilisateurs ne peuvent pas lire directement les données Fail-safe. Sur demande auprès de l’assistance, Snowflake tente de les récupérer sans garantie de succès. Cela peut prendre des heures ou des jours.",
+        "options": [
+          "Cloner la copie Fail-safe",
+          "L’interroger avec une clause AT",
+          "Contacter l’assistance Snowflake",
+          "Exécuter UNDROP avec une option FAILSAFE"
+        ],
+        "skillLabel": "Fail-safe"
+      },
+      "SNOWPRO-D-020": {
+        "stem": "Un rôle dispose de SELECT sur une table mais ne peut toujours pas l’interroger. Quel privilège manque le plus probablement ?",
+        "explanation": "Pour accéder à une table, un rôle a besoin de USAGE sur la base de données et le schéma qui la contiennent en plus de SELECT sur la table elle-même.",
+        "options": [
+          "REFERENCES sur chaque colonne",
+          "MONITOR sur le schéma",
+          "OWNERSHIP sur la table",
+          "USAGE sur sa base de données et son schéma"
+        ],
+        "skillLabel": "Privilèges"
+      },
+      "SNOWPRO-D-021": {
+        "stem": "Quelle action de moniteur de ressources annule les instructions en cours ?",
+        "explanation": "La suspension simple laisse les instructions en cours se terminer avant de suspendre l’entrepôt. La suspension immédiate les annule aussitôt.",
+        "options": [
+          "Suspension immédiate",
+          "Notification",
+          "Notification puis suspension ultérieure",
+          "Suspension"
+        ],
+        "skillLabel": "Moniteurs de ressources"
+      },
+      "SNOWPRO-D-022": {
+        "stem": "Quelle fonctionnalité accélère les recherches ponctuelles sélectives comme WHERE order_id = 4471 sur une table immense ?",
+        "explanation": "L’optimisation de la recherche enregistre les valeurs susceptibles de figurer dans chaque micropartition. Les recherches par égalité et autres recherches sélectives peuvent ainsi ignorer la plupart des partitions.",
+        "options": [
+          "Vue matérialisée",
+          "Service d’optimisation de la recherche",
+          "Service d’accélération des requêtes",
+          "Entrepôt multicluster plus grand"
+        ],
+        "skillLabel": "Optimisation de la recherche"
+      },
+      "SNOWPRO-D-023": {
+        "stem": "Quelle commande lance aussitôt une seule exécution d’une tâche, par exemple pour la tester ?",
+        "explanation": "EXECUTE TASK déclenche une exécution unique en dehors du calendrier. CALL sert aux procédures stockées.",
+        "options": [
+          "ALTER TASK ... RUN",
+          "CALL TASK",
+          "EXECUTE TASK",
+          "START TASK"
+        ],
+        "skillLabel": "Tâches"
+      },
+      "SNOWPRO-D-024": {
+        "stem": "Quelle fonctionnalité permet à deux entreprises de rapprocher leurs fichiers clients sans se dévoiler leurs enregistrements bruts ?",
+        "explanation": "Une salle blanche de données exécute des analyses approuvées sur les données des deux parties sans révéler les enregistrements sous-jacents.",
+        "options": [
+          "Partage direct",
+          "Offre publique",
+          "Compte lecteur",
+          "Salle blanche de données"
+        ],
+        "skillLabel": "Salles blanches de données"
+      },
+      "SNOWPRO-D-025": {
+        "stem": "Des fichiers placés en zone de préparation il y a 70 jours et dont l’état de chargement est inconnu sont ignorés. Quelle option permet de les charger ?",
+        "explanation": "Après 64 jours, COPY ne peut plus déterminer si un fichier a été chargé et l’ignore par défaut. LOAD_UNCERTAIN_FILES charge ces fichiers.",
+        "options": [
+          "LOAD_UNCERTAIN_FILES = TRUE",
+          "PURGE = TRUE",
+          "VALIDATION_MODE",
+          "ON_ERROR = CONTINUE"
+        ],
+        "skillLabel": "Métadonnées de chargement"
+      },
+      "SNOWPRO-D-026": {
+        "stem": "Quelle option de COPY INTO <location> écrit toutes les lignes dans un seul fichier ?",
+        "explanation": "SINGLE = TRUE écrit un fichier unique au lieu de plusieurs fichiers en parallèle. HEADER ajoute les noms de colonnes et OVERWRITE remplace les fichiers homonymes.",
+        "options": [
+          "MAX_FILE_SIZE = 0",
+          "SINGLE = TRUE",
+          "OVERWRITE = TRUE",
+          "HEADER = TRUE"
+        ],
+        "skillLabel": "Exportation"
+      },
+      "SNOWPRO-D-027": {
+        "stem": "Quand l’utilisation des services cloud est-elle facturée ?",
+        "explanation": "Les crédits des services cloud ne sont facturés que si leur consommation quotidienne dépasse 10 % de celle des entrepôts du même jour. L’ajustement de 10 % s’applique chaque jour.",
+        "options": [
+          "Par requête au double du tarif",
+          "Au forfait mensuel",
+          "Au-delà de 10 % de l’utilisation quotidienne des entrepôts",
+          "Jamais, elle est toujours gratuite"
+        ],
+        "skillLabel": "Facturation"
+      },
+      "SNOWPRO-D-028": {
+        "stem": "Comment créer un clone sans copie d’une table dans son état d’il y a deux heures ?",
+        "explanation": "CREATE TABLE ... CLONE accepte AT ou BEFORE pour reproduire l’état de la table à un instant donné. OFFSET est exprimé en secondes et 7 200 secondes correspondent à deux heures.",
+        "options": [
+          "UNDROP TABLE avec un horodatage AT",
+          "INSERT depuis RESULT_SCAN",
+          "COPY INTO depuis la copie Fail-safe",
+          "CLONE avec AT (OFFSET => -7200)"
+        ],
+        "skillLabel": "Clonage"
+      },
+      "SNOWPRO-D-029": {
+        "stem": "Quel rôle gère le cycle de vie des comptes de toute l’organisation depuis le compte d’organisation ?",
+        "explanation": "GLOBALORGADMIN exécute des tâches au niveau de l’organisation comme la création et la gestion des comptes. Il n’existe que dans le compte d’organisation. ACCOUNTADMIN gère un seul compte.",
+        "options": [
+          "GLOBALORGADMIN",
+          "ACCOUNTADMIN",
+          "SYSADMIN",
+          "SECURITYADMIN"
+        ],
+        "skillLabel": "Rôles d’organisation"
+      },
+      "SNOWPRO-D-030": {
+        "stem": "Quelle fonctionnalité suit les dépenses des services sans serveur qui échappent aux moniteurs de ressources ?",
+        "explanation": "Les moniteurs de ressources couvrent uniquement les entrepôts. Les budgets définissent des limites de dépenses et des notifications qui couvrent aussi les fonctionnalités sans serveur.",
+        "options": [
+          "Suspension automatique",
+          "Budgets",
+          "Balises de requêtes",
+          "Politiques réseau"
+        ],
+        "skillLabel": "Budgets"
+      },
+      "SNOWPRO-D-031": {
+        "stem": "Que privilégie la politique de mise à l’échelle Standard ?",
+        "explanation": "Standard est la politique par défaut et démarre des clusters dès que des requêtes attendent. Economy économise des crédits en gardant les clusters pleinement utilisés.",
+        "options": [
+          "Garder un nombre fixe de clusters",
+          "Économiser des crédits au détriment de la vitesse",
+          "Éviter la mise en attente des requêtes",
+          "Charger chaque cluster à pleine capacité"
+        ],
+        "skillLabel": "Politiques de mise à l’échelle"
+      },
+      "SNOWPRO-D-032": {
+        "stem": "Quand un flux devient-il obsolète ?",
+        "explanation": "Un flux devient obsolète quand son décalage est antérieur à la période de conservation des données de la table source. Les modifications nécessaires ne sont alors plus disponibles. Consommez les flux régulièrement.",
+        "options": [
+          "Personne ne l’interroge pendant une journée entière",
+          "Sa table source est regroupée à nouveau",
+          "Son entrepôt est suspendu",
+          "Son décalage sort de la période de conservation"
+        ],
+        "skillLabel": "Flux"
+      },
+      "SNOWPRO-D-033": {
+        "stem": "Quelle offre s’adresse uniquement aux consommateurs choisis par le fournisseur ?",
+        "explanation": "Les offres privées sont destinées à des comptes précis de toute région sans apparaître sur Marketplace.",
+        "options": [
+          "Offre privée",
+          "Jeu de données ouvert",
+          "Essai Marketplace",
+          "Offre publique"
+        ],
+        "skillLabel": "Offres"
+      },
+      "SNOWPRO-D-034": {
+        "stem": "Quelle est la taille cible par défaut de chaque fichier écrit par COPY INTO <location> ?",
+        "explanation": "MAX_FILE_SIZE vaut 16 Mo par défaut et peut atteindre 5 Go. Comme il s’agit d’une cible, la taille réelle des fichiers peut varier.",
+        "options": [
+          "100 Mo",
+          "16 Mo",
+          "5 Go",
+          "250 Mo"
+        ],
+        "skillLabel": "Exportation"
+      },
+      "SNOWPRO-D-035": {
+        "stem": "Quelle fonctionnalité offre une recherche approximative à faible latence dans du texte, par exemple pour ancrer les réponses d’un robot conversationnel ?",
+        "explanation": "Cortex Search indexe le texte pour une recherche hybride par vecteurs et mots-clés, étape fréquente de la récupération dans les applications RAG. Le service d’optimisation de la recherche accélère les recherches SQL sélectives.",
+        "options": [
+          "Tables de répertoire",
+          "Service d’optimisation de la recherche",
+          "Cortex Search",
+          "Cortex Analyst"
+        ],
+        "skillLabel": "Fonctionnalités d’IA"
+      },
+      "SNOWPRO-D-036": {
+        "stem": "Un schéma contenant des tâches est cloné. Dans quel état se trouvent les tâches clonées ?",
+        "explanation": "Les tâches d’une base ou d’un schéma cloné sont suspendues par défaut. Réactivez chacune avec ALTER TASK ... RESUME.",
+        "options": [
+          "Supprimées du clone",
+          "En cours selon l’ancien calendrier",
+          "En pause jusqu’à l’exécution de la source",
+          "Suspendues"
+        ],
+        "skillLabel": "Clonage"
+      },
+      "SNOWPRO-D-037": {
+        "stem": "Qu’ajoute l’authentification multifacteur à une connexion par mot de passe ?",
+        "explanation": "La MFA exige un élément en plus du mot de passe, comme une clé d’accès, un code d’application d’authentification ou l’approbation d’une notification. Les listes d’adresses IP autorisées relèvent des politiques réseau.",
+        "options": [
+          "Un second facteur comme une clé d’accès",
+          "Un mot de passe minimal plus long",
+          "Une liste obligatoire d’adresses IP autorisées",
+          "Un jeton d’accès OAuth"
+        ],
+        "skillLabel": "Authentification"
+      },
+      "SNOWPRO-D-038": {
+        "stem": "Quel retard les vues ACCOUNT_USAGE peuvent-elles présenter par rapport au temps réel ?",
+        "explanation": "La latence d’ACCOUNT_USAGE varie selon la vue, de 45 minutes pour QUERY_HISTORY à environ 3 heures pour ACCESS_HISTORY.",
+        "options": [
+          "Exactement 24 heures",
+          "De 45 minutes à 3 heures",
+          "Jusqu’à 7 jours",
+          "Aucun délai"
+        ],
+        "skillLabel": "Utilisation du compte"
+      },
+      "SNOWPRO-D-039": {
+        "stem": "Le minimum et le maximum de clusters d’un entrepôt multicluster valent tous deux 3. Dans quel mode fonctionne-t-il ?",
+        "explanation": "Quand le minimum égale le maximum et dépasse 1, tous les clusters démarrent avec l’entrepôt. C’est le mode maximisé. Economy et Standard sont des politiques du mode de mise à l’échelle automatique.",
+        "options": [
+          "Economy",
+          "Standard",
+          "Maximisé",
+          "Mise à l’échelle automatique"
+        ],
+        "skillLabel": "Entrepôts multiclusters"
+      },
+      "SNOWPRO-D-040": {
+        "stem": "Pour éviter qu’un flux devienne obsolète, Snowflake peut prolonger la conservation de la table source. Quelle est la limite par défaut ?",
+        "explanation": "MAX_DATA_EXTENSION_TIME_IN_DAYS vaut 14 jours par défaut. La conservation n’est prolongée que si la durée définie sur la table est plus courte.",
+        "options": [
+          "90 jours",
+          "7 jours",
+          "1 jour",
+          "14 jours"
+        ],
+        "skillLabel": "Flux"
+      },
+      "SNOWPRO-D-041": {
+        "stem": "Quel rôle peut créer une offre sans attribution de privilèges supplémentaires ?",
+        "explanation": "Créer une offre nécessite ACCOUNTADMIN ou un rôle ayant reçu des privilèges de fournisseur ainsi que l’acceptation des conditions du fournisseur.",
+        "options": [
+          "ACCOUNTADMIN",
+          "Propriétaire de la base de données",
+          "SECURITYADMIN",
+          "SYSADMIN"
+        ],
+        "skillLabel": "Offres"
+      },
+      "SNOWPRO-D-042": {
+        "stem": "Quelle commande télécharge des fichiers exportés depuis une zone de préparation interne vers un portable ?",
+        "explanation": "GET copie les fichiers d’une zone interne vers le système de fichiers local. REMOVE supprime les fichiers de la zone de préparation. UNLOAD n’est pas une commande Snowflake.",
+        "options": [
+          "PUT",
+          "GET",
+          "REMOVE",
+          "UNLOAD"
+        ],
+        "skillLabel": "Zones de préparation"
+      },
+      "SNOWPRO-D-043": {
+        "stem": "Quelle fonctionnalité convertit le langage naturel en SQL à l’aide d’un modèle sémantique des tables ?",
+        "explanation": "Cortex Analyst lit un modèle sémantique qui décrit les termes métier et les tables puis génère du SQL pour répondre aux questions sur les données structurées.",
+        "options": [
+          "Snowflake Scripting",
+          "Procédures stockées",
+          "Cortex Analyst",
+          "Cortex Search"
+        ],
+        "skillLabel": "Fonctionnalités d’IA"
+      },
+      "SNOWPRO-D-044": {
+        "stem": "Un schéma contenant un flux est cloné. Que deviennent les enregistrements non consommés du flux ?",
+        "explanation": "Les flux clonés ne peuvent pas renvoyer les enregistrements non consommés au moment du clonage. Le suivi des modifications commence dans le clone à sa création.",
+        "options": [
+          "Copiés dans le flux cloné",
+          "Fusionnés dans la table source",
+          "Consommés dans les deux schémas",
+          "Inaccessibles dans le clone"
+        ],
+        "skillLabel": "Clonage"
+      },
+      "SNOWPRO-D-045": {
+        "stem": "Quelle norme permet de se connecter à Snowflake via un fournisseur d’identité d’entreprise comme Okta ?",
+        "explanation": "L’authentification unique fédérée dans Snowflake utilise SAML 2.0 avec un fournisseur d’identité. Les utilisateurs se connectent donc avec leurs identifiants professionnels.",
+        "options": [
+          "SAML 2.0",
+          "RADIUS",
+          "Kerberos",
+          "Liaison LDAP"
+        ],
+        "skillLabel": "Authentification"
+      },
+      "SNOWPRO-D-046": {
+        "stem": "Comment ACCOUNTADMIN peut-il permettre à un rôle de production de rapports de lire les vues ACCOUNT_USAGE ?",
+        "explanation": "L’accès aux schémas de la base SNOWFLAKE repose sur l’attribution d’un rôle de cette base ou de IMPORTED PRIVILEGES. Les rôles de base de données sont recommandés pour limiter les données exposées.",
+        "options": [
+          "Lui accorder OWNERSHIP sur SNOWFLAKE",
+          "Lui accorder un rôle de la base SNOWFLAKE",
+          "Cloner la base SNOWFLAKE pour lui",
+          "Lui accorder MONITOR sur le compte"
+        ],
+        "skillLabel": "Utilisation du compte"
+      },
+      "SNOWPRO-D-047": {
+        "stem": "Un entrepôt Medium utilise 4 crédits par heure. Combien de crédits consomme-t-il avec 3 clusters pendant une heure complète ?",
+        "explanation": "La consommation dépend de la taille et du nombre de clusters actifs. À 4 crédits par cluster, 3 clusters consomment 12 crédits pour l’heure.",
+        "options": [
+          "4",
+          "16",
+          "12",
+          "7"
+        ],
+        "skillLabel": "Crédits"
+      },
+      "SNOWPRO-D-048": {
+        "stem": "Que stocke un flux ?",
+        "explanation": "Un flux ne conserve qu’un décalage. Il renvoie les modifications en comparant les versions de la table et n’utilise donc pas de stockage de table propre.",
+        "options": [
+          "Une copie de chaque ligne modifiée",
+          "Un instantané de toute la table",
+          "Un journal de chaque requête sur la table",
+          "Un décalage dans l’historique des versions de la table"
+        ],
+        "skillLabel": "Flux"
+      },
+      "SNOWPRO-D-049": {
+        "stem": "Quel framework permet à un fournisseur de regrouper du code et des données dans une application que les consommateurs installent ?",
+        "explanation": "Native App Framework regroupe les données, la logique et les interfaces dans un paquet applicatif que les consommateurs installent dans leur propre compte, souvent via une offre.",
+        "options": [
+          "Native App Framework",
+          "Snowpark Container Services",
+          "Streamlit in Snowflake",
+          "Salle blanche de données"
+        ],
+        "skillLabel": "Native Apps"
+      },
+      "SNOWPRO-D-050": {
+        "stem": "Un outil de rapport Windows se connecte via une API standard de pilote de base de données. Quel pilote Snowflake convient ?",
+        "explanation": "ODBC est l’interface standard de pilote utilisée par de nombreux outils de rapport et tableurs. Les pilotes Node.js et Go sont des bibliothèques pour les programmes écrits dans ces langages.",
+        "options": [
+          "Pilote Go",
+          "Pilote ODBC",
+          "Pilote Node.js",
+          "API Snowpark"
+        ],
+        "skillLabel": "Pilotes"
+      },
+      "SNOWPRO-D-051": {
+        "stem": "Quel objet enregistre les options d’analyse CSV pour les réutiliser dans de nombreuses instructions COPY ?",
+        "explanation": "Un format de fichier nommé conserve des options comme le délimiteur, l’en-tête et la compression. Les instructions COPY ou les zones de préparation peuvent y faire référence.",
+        "options": [
+          "Intégration de stockage",
+          "Définition de canal",
+          "Format de fichier nommé",
+          "Séquence"
+        ],
+        "skillLabel": "Formats de fichier"
+      },
+      "SNOWPRO-D-052": {
+        "stem": "À partir de quelle édition la connectivité privée comme AWS PrivateLink est-elle proposée ?",
+        "explanation": "La connectivité privée via AWS PrivateLink, Azure Private Link ou Google Cloud Private Service Connect est disponible à partir de Business Critical.",
+        "options": [
+          "Toutes les éditions",
+          "Standard",
+          "Enterprise",
+          "Business Critical"
+        ],
+        "skillLabel": "Éditions"
+      },
+      "SNOWPRO-D-053": {
+        "stem": "Quelle expression lit le champ city d’une colonne VARIANT nommée info ?",
+        "explanation": "Snowflake utilise les deux-points après le nom de la colonne pour le premier niveau d’un chemin semi-structuré puis des points ou des crochets pour les niveaux plus profonds.",
+        "options": [
+          "info:city",
+          "info\\$city",
+          "info->city",
+          "info#city"
+        ],
+        "skillLabel": "Données semi-structurées"
+      },
+      "SNOWPRO-D-054": {
+        "stem": "Quel protocole synchronise les utilisateurs et les groupes d’un fournisseur d’identité vers Snowflake ?",
+        "explanation": "Le provisionnement SCIM crée, met à jour et supprime les utilisateurs et les rôles dans Snowflake selon les changements chez le fournisseur d’identité. SAML gère la connexion et non le provisionnement.",
+        "options": [
+          "OAuth",
+          "SCIM",
+          "LDAP",
+          "SAML"
+        ],
+        "skillLabel": "Provisionnement des utilisateurs"
+      },
+      "SNOWPRO-D-055": {
+        "stem": "Quelle fonction d’une politique de masquage tient aussi compte des rôles hérités dans la hiérarchie des rôles de la session ?",
+        "explanation": "IS_ROLE_IN_SESSION vérifie les rôles principal et secondaires ainsi que leur hiérarchie. CURRENT_ROLE ne correspond qu’au nom exact du rôle principal.",
+        "options": [
+          "CURRENT_USER",
+          "CURRENT_ACCOUNT",
+          "IS_ROLE_IN_SESSION",
+          "CURRENT_ROLE"
+        ],
+        "skillLabel": "Sécurité au niveau des colonnes"
+      },
+      "SNOWPRO-D-056": {
+        "stem": "Combien de crédits par heure consomme un entrepôt standard X-Large ?",
+        "explanation": "Pour les entrepôts standard Gen1, la consommation horaire double à chaque taille. X-Small utilise 1 crédit, Small 2, Medium 4, Large 8 et X-Large 16.",
+        "options": [
+          "32",
+          "10",
+          "8",
+          "16"
+        ],
+        "skillLabel": "Crédits"
+      },
+      "SNOWPRO-D-057": {
+        "stem": "Quel est l’effet de TARGET_LAG = DOWNSTREAM sur une table dynamique intermédiaire ?",
+        "explanation": "DOWNSTREAM indique à la table intermédiaire de s’actualiser uniquement à la fréquence requise par les tables dynamiques qui la lisent.",
+        "options": [
+          "Actualisation uniquement selon les besoins des tables dépendantes",
+          "Copie du décalage de la source",
+          "Actualisation toutes les minutes",
+          "Arrêt définitif des actualisations"
+        ],
+        "skillLabel": "Tables dynamiques"
+      },
+      "SNOWPRO-D-058": {
+        "stem": "Comment un consommateur commence-t-il à utiliser un partage envoyé à son compte ?",
+        "explanation": "Le consommateur crée une base en lecture seule à partir du partage et accorde l’accès à cette base avec IMPORTED PRIVILEGES.",
+        "options": [
+          "COPY INTO depuis le partage",
+          "CREATE DATABASE ... FROM SHARE",
+          "IMPORT SHARE INTO une nouvelle base",
+          "CLONE SHARE INTO DATABASE"
+        ],
+        "skillLabel": "Partage sécurisé des données"
+      },
+      "SNOWPRO-D-059": {
+        "stem": "Quel type de zone de préparation pointe vers un compartiment S3 appartenant au client ?",
+        "explanation": "Une zone externe référence les fichiers du stockage cloud du client, généralement via une intégration de stockage. Les zones internes conservent les fichiers dans le stockage de Snowflake.",
+        "options": [
+          "Zone de préparation de table",
+          "Zone d’utilisateur",
+          "Zone externe",
+          "Zone interne nommée"
+        ],
+        "skillLabel": "Zones de préparation"
+      },
+      "SNOWPRO-D-060": {
+        "stem": "Quelle fonctionnalité exécute vos propres images de conteneurs sur des pools de calcul dans Snowflake ?",
+        "explanation": "Snowpark Container Services exécute les images de conteneurs OCI sur des pools de calcul gérés par Snowflake. Les entrepôts optimisés pour Snowpark fournissent davantage de mémoire au code Snowpark sans exécuter de conteneurs.",
+        "options": [
+          "Entrepôts optimisés pour Snowpark",
+          "Fonctions externes",
+          "Native App Framework",
+          "Snowpark Container Services"
+        ],
+        "skillLabel": "Fonctionnalités applicatives"
+      },
+      "SNOWPRO-D-061": {
+        "stem": "Quel type semi-structuré stocke des paires clé-valeur ?",
+        "explanation": "OBJECT contient des paires clé-valeur comme un objet JSON. ARRAY contient une liste ordonnée de valeurs.",
+        "options": [
+          "OBJECT",
+          "ARRAY",
+          "GEOMETRY",
+          "BINARY"
+        ],
+        "skillLabel": "Données semi-structurées"
+      },
+      "SNOWPRO-D-062": {
+        "stem": "Quel privilège sur un entrepôt permet à un rôle d’y exécuter des requêtes ?",
+        "explanation": "USAGE permet d’utiliser un entrepôt pour les requêtes. OPERATE permet de le démarrer, de l’arrêter, de le suspendre et de le réactiver. MONITOR permet de consulter l’utilisation et MODIFY de modifier des propriétés comme la taille.",
+        "options": [
+          "MONITOR",
+          "USAGE",
+          "MODIFY",
+          "OPERATE"
+        ],
+        "skillLabel": "Privilèges"
+      },
+      "SNOWPRO-D-063": {
+        "stem": "Une politique masque le courriel sauf si la colonne de consentement de la même ligne vaut TRUE. Comment appelle-t-on cela ?",
+        "explanation": "Le masquage conditionnel transmet à la politique d’autres colonnes de la même table ou vue et les utilise pour décider si le masquage doit s’appliquer.",
+        "options": [
+          "Filtrage d’accès aux lignes",
+          "Masquage par balise",
+          "Masquage conditionnel",
+          "Tokenisation externe"
+        ],
+        "skillLabel": "Sécurité au niveau des colonnes"
+      },
+      "SNOWPRO-D-064": {
+        "stem": "Un entrepôt reprend son activité, travaille 20 secondes puis se suspend. Combien de secondes sont facturées ?",
+        "explanation": "Un entrepôt est facturé à la seconde avec un minimum de 60 secondes à chaque démarrage. Les 20 secondes de travail sont donc facturées comme 60.",
+        "options": [
+          "20",
+          "3 600",
+          "30",
+          "60"
+        ],
+        "skillLabel": "Facturation"
+      },
+      "SNOWPRO-D-065": {
+        "stem": "Quelle exigence exclut l’utilisation d’une table dynamique ?",
+        "explanation": "Les tables dynamiques conviennent aux pipelines déclaratifs avec jointures, agrégations et fonctions de fenêtre. Elles ne conviennent pas aux charges exigeant des données de moins d’environ une minute ou des heures d’actualisation garanties.",
+        "options": [
+          "Des données de moins de 60 secondes",
+          "Des fonctions de fenêtre",
+          "Un pipeline en plusieurs étapes",
+          "Des jointures entre tables"
+        ],
+        "skillLabel": "Tables dynamiques"
+      },
+      "SNOWPRO-D-066": {
+        "stem": "Quelle commande permet à un fournisseur d’ajouter un compte consommateur à un partage existant ?",
+        "explanation": "ALTER SHARE ... ADD ACCOUNTS rend le partage visible aux comptes désignés. Le consommateur accorde IMPORTED PRIVILEGES sur la base qu’il crée.",
+        "options": [
+          "ALTER SHARE ... SET SECURE",
+          "ALTER SHARE ... ADD ACCOUNTS",
+          "GRANT IMPORTED PRIVILEGES",
+          "CREATE DATABASE FROM SHARE"
+        ],
+        "skillLabel": "Partage sécurisé des données"
+      },
+      "SNOWPRO-D-067": {
+        "stem": "Que fournit une table de répertoire sur une zone de préparation ?",
+        "explanation": "Une table de répertoire répertorie les fichiers de la zone avec leurs métadonnées comme la taille et l’URL, ce qui est utile pour les données non structurées.",
+        "options": [
+          "Une liste des canaux utilisant la zone",
+          "Un index de toutes les lignes déjà chargées",
+          "Un catalogue des fichiers de la zone",
+          "Une copie du contenu de chaque fichier"
+        ],
+        "skillLabel": "Tables de répertoire"
+      },
+      "SNOWPRO-D-068": {
+        "stem": "Que deviennent les données des tables à la suspension de l’entrepôt ?",
+        "explanation": "Le stockage et le calcul sont distincts. Suspendre un entrepôt arrête la facturation du calcul et laisse toutes les tables intactes dans la couche de stockage.",
+        "options": [
+          "Exportées vers une zone de préparation",
+          "Supprimées après 24 heures",
+          "Transférées dans Fail-safe",
+          "Conservées dans le stockage"
+        ],
+        "skillLabel": "Entrepôts virtuels"
+      },
+      "SNOWPRO-D-069": {
+        "stem": "Quel type d’URL accorde un accès temporaire au fichier uniquement à la personne qui l’a générée ?",
+        "explanation": "BUILD_SCOPED_FILE_URL renvoie une URL utilisable uniquement par son créateur qui expire avec le cache de résultats, actuellement après 24 heures.",
+        "options": [
+          "URL à portée limitée",
+          "URL présignée",
+          "URL de zone externe",
+          "URL de fichier"
+        ],
+        "skillLabel": "Données non structurées"
+      },
+      "SNOWPRO-D-070": {
+        "stem": "Quand les privilèges accordés directement à un utilisateur comptent-ils pour l’autorisation ?",
+        "explanation": "Les attributions directes relèvent du contrôle d’accès par utilisateur. Elles ne prennent effet que si les rôles secondaires de la session sont réglés sur ALL.",
+        "options": [
+          "Jamais, les utilisateurs ne peuvent pas en détenir",
+          "Avec USE SECONDARY ROLES ALL",
+          "Toujours, avant les privilèges des rôles",
+          "Uniquement pour les utilisateurs ACCOUNTADMIN"
+        ],
+        "skillLabel": "Privilèges accordés aux utilisateurs"
+      },
+      "SNOWPRO-D-071": {
+        "stem": "Que nécessite la tokenisation externe dans le corps de la politique de masquage ?",
+        "explanation": "La tokenisation externe rétablit les données d’origine en appelant un fournisseur tiers de tokenisation via une fonction externe dans la politique.",
+        "options": [
+          "Un appel à l’API REST Snowpipe",
+          "Procédure stockée",
+          "Un appel à une fonction externe",
+          "Un gestionnaire sécurisé d’UDF Java"
+        ],
+        "skillLabel": "Sécurité au niveau des colonnes"
+      },
+      "SNOWPRO-D-072": {
+        "stem": "Query Profile montre une jointure qui produit bien plus de lignes que chacune des deux entrées. Quelle est la cause probable ?",
+        "explanation": "Une explosion du nombre de lignes vient généralement d’une condition de jointure qui associe beaucoup trop de lignes, par exemple si une colonne clé manque. Corrigez d’abord la condition.",
+        "options": [
+          "Optimisation de la recherche désactivée",
+          "Cache de résultats périmé",
+          "Trop de clés de clustering",
+          "Mauvaise condition de jointure"
+        ],
+        "skillLabel": "Query Profile"
+      },
+      "SNOWPRO-D-073": {
+        "stem": "Quel type de fonction renvoie un ensemble de lignes à chaque appel ?",
+        "explanation": "Une fonction de table définie par l’utilisateur renvoie des résultats tabulaires et s’utilise dans la clause FROM. Une UDF scalaire renvoie une valeur par ligne d’entrée.",
+        "options": [
+          "UDTF",
+          "UDF scalaire",
+          "Politique de masquage",
+          "Fonction d’agrégation"
+        ],
+        "skillLabel": "UDTF"
+      },
+      "SNOWPRO-D-074": {
+        "stem": "Quel privilège permet à un partage d’exposer des objets d’une base du fournisseur ?",
+        "explanation": "Le fournisseur accorde au partage USAGE sur la base et le schéma puis SELECT sur les objets. Des rôles de base de données peuvent également être attribués aux partages.",
+        "options": [
+          "MONITOR sur la base",
+          "USAGE sur la base",
+          "IMPORTED PRIVILEGES au partage",
+          "OWNERSHIP sur la base"
+        ],
+        "skillLabel": "Partage sécurisé des données"
+      },
+      "SNOWPRO-D-075": {
+        "stem": "Que peut faire une transformation SELECT dans COPY INTO <table> ?",
+        "explanation": "Les transformations au chargement peuvent réordonner, omettre ou convertir des colonnes et tronquer des chaînes. Les jointures, les agrégations et le filtrage WHERE relèvent d’un INSERT ultérieur.",
+        "options": [
+          "Joindre deux fichiers préparés selon une clé",
+          "Agréger avec GROUP BY",
+          "Réordonner et omettre des colonnes du fichier",
+          "Filtrer des lignes avec une clause WHERE"
+        ],
+        "skillLabel": "Transformations COPY"
+      },
+      "SNOWPRO-D-076": {
+        "stem": "Comment le chargement de fichiers par Snowpipe est-il facturé ?",
+        "explanation": "Snowpipe facture un nombre fixe de crédits par Go, sans frais par fichier ni temps d’entrepôt.",
+        "options": [
+          "Au forfait mensuel",
+          "Par fichier plus le temps d’entrepôt",
+          "En crédits d’entrepôt par seconde",
+          "En crédits fixes par Go chargé"
+        ],
+        "skillLabel": "Snowpipe"
+      },
+      "SNOWPRO-D-077": {
+        "stem": "Quelle affirmation est vraie à propos de Snowflake en tant que service géré ?",
+        "explanation": "Snowflake est un logiciel en tant que service. Snowflake prend en charge le matériel, les logiciels, les mises à niveau et l’optimisation. Les utilisateurs gèrent les données, les rôles et les entrepôts.",
+        "options": [
+          "Aucun matériel ni logiciel à installer",
+          "Les tables nécessitent un nettoyage manuel par VACUUM",
+          "Il fonctionne sur les serveurs du client",
+          "Les clients appliquent les mises à niveau chaque trimestre"
+        ],
+        "skillLabel": "Modèle de service"
+      },
+      "SNOWPRO-D-078": {
+        "stem": "Quelle URL permet à une personne sans identifiants Snowflake de télécharger un fichier en zone de préparation jusqu’à l’expiration de l’URL ?",
+        "explanation": "GET_PRESIGNED_URL renvoie une URL valable jusqu’à son expiration qui ne nécessite pas d’authentification Snowflake. Toute personne qui la possède peut télécharger le fichier.",
+        "options": [
+          "URL à portée limitée",
+          "URL présignée",
+          "Chemin de table de répertoire",
+          "URL de fichier"
+        ],
+        "skillLabel": "Données non structurées"
+      },
+      "SNOWPRO-D-079": {
+        "stem": "Quelle politique définit combien de temps une session inactive reste ouverte ?",
+        "explanation": "Une politique de session définit le délai d’inactivité des sessions. Les politiques d’authentification contrôlent les méthodes de connexion et les clients autorisés.",
+        "options": [
+          "Politique réseau",
+          "Politique d’authentification",
+          "Politique de session",
+          "Politique de mot de passe"
+        ],
+        "skillLabel": "Politiques de session"
+      },
+      "SNOWPRO-D-080": {
+        "stem": "Quelle fonctionnalité analyse les colonnes et suggère des balises comme une adresse courriel ou un numéro de téléphone ?",
+        "explanation": "La classification analyse le contenu des colonnes et propose des catégories sémantiques et de confidentialité qui peuvent ensuite être appliquées comme balises système.",
+        "options": [
+          "Optimisation de la recherche",
+          "Accélération des requêtes",
+          "Historique des accès",
+          "Classification"
+        ],
+        "skillLabel": "Classification"
+      },
+      "SNOWPRO-D-081": {
+        "stem": "Dans quel cas le coût d’une clé de clustering se justifie-t-il le mieux ?",
+        "explanation": "Le clustering aide les tables de plusieurs téraoctets dont les requêtes filtrent sur la clé. Comme le reclustering coûte des crédits, les petites tables, celles toujours lues en entier ou constamment réécrites en tirent peu de bénéfices.",
+        "options": [
+          "Très grande table filtrée sur la clé",
+          "Table réécrite toutes les heures",
+          "Table toujours parcourue en entier",
+          "Petite table de moins de 1 Go"
+        ],
+        "skillLabel": "Clustering"
+      },
+      "SNOWPRO-D-082": {
+        "stem": "Quelle fonction convertit une chaîne JSON en valeur VARIANT ?",
+        "explanation": "PARSE_JSON interprète une chaîne en JSON et renvoie une valeur VARIANT. TO_JSON fait l’inverse en convertissant une valeur VARIANT en chaîne JSON.",
+        "options": [
+          "TRY_TO_BINARY",
+          "PARSE_JSON",
+          "TO_JSON",
+          "FLATTEN"
+        ],
+        "skillLabel": "Fonctions sur les données semi-structurées"
+      },
+      "SNOWPRO-D-083": {
+        "stem": "Pourquoi utiliser une UDF sécurisée pour partager une logique avec des consommateurs ?",
+        "explanation": "Une UDF sécurisée masque sa définition aux utilisateurs qui ne la possèdent pas. Les consommateurs peuvent ainsi l’appeler sans en voir la logique.",
+        "options": [
+          "Elle évite les contrôles de privilèges",
+          "Elle s’exécute beaucoup plus vite pour les consommateurs",
+          "Son code reste caché",
+          "Elle autorise les écritures"
+        ],
+        "skillLabel": "Fonctions sécurisées"
+      },
+      "SNOWPRO-D-084": {
+        "stem": "Dans les 14 jours, un fichier de même nom est replacé dans la zone de préparation avec un nouveau contenu. Que fait son canal ?",
+        "explanation": "Un canal ignore les fichiers dont il a déjà enregistré le chemin et le nom même si leur contenu a changé. Il faut employer un autre moyen pour recharger un tel fichier.",
+        "options": [
+          "Il remplace les lignes précédemment chargées",
+          "Il charge les nouvelles lignes",
+          "Il s’arrête avec une erreur",
+          "Il ignore le fichier considéré comme déjà chargé"
+        ],
+        "skillLabel": "Snowpipe"
+      },
+      "SNOWPRO-D-085": {
+        "stem": "Quel niveau se situe juste au-dessus des bases de données dans la hiérarchie des objets Snowflake ?",
+        "explanation": "La hiérarchie commence par l’organisation puis le compte, la base de données, le schéma et enfin les objets comme les tables et les vues. Les entrepôts et les rôles sont des objets de compte qui ne contiennent pas de bases de données.",
+        "options": [
+          "Compte",
+          "Schéma",
+          "Rôle",
+          "Entrepôt"
+        ],
+        "skillLabel": "Hiérarchie des objets"
+      },
+      "SNOWPRO-D-086": {
+        "stem": "Les fichiers d’une zone de préparation interne doivent être lisibles via des URL de fichier. Quel type de chiffrement doit utiliser la zone ?",
+        "explanation": "Les zones internes utilisent par défaut le chiffrement côté client et ces fichiers ne peuvent pas être lus via des URL. Créez plutôt la zone avec le chiffrement côté serveur SNOWFLAKE_SSE. Ce réglage ne peut pas être modifié par la suite.",
+        "options": [
+          "NONE",
+          "SNOWFLAKE_SSE",
+          "AWS_SSE_KMS",
+          "SNOWFLAKE_FULL"
+        ],
+        "skillLabel": "Données non structurées"
+      },
+      "SNOWPRO-D-087": {
+        "stem": "Qui peut créer un rôle de compte personnalisé ?",
+        "explanation": "La création de rôles de compte exige le privilège CREATE ROLE, détenu par défaut par USERADMIN et attribuable à d’autres rôles.",
+        "options": [
+          "Uniquement SYSADMIN",
+          "Tout rôle disposant de USAGE",
+          "Tout rôle disposant de CREATE ROLE",
+          "Uniquement ACCOUNTADMIN"
+        ],
+        "skillLabel": "Rôles personnalisés"
+      },
+      "SNOWPRO-D-088": {
+        "stem": "Quelle fonctionnalité Enterprise chiffre de nouveau les données stockées avec de nouvelles clés lorsque les clés ont un an ?",
+        "explanation": "Le renouvellement périodique des clés, disponible avec Enterprise, retire les clés de plus d’un an et chiffre de nouveau les données avec de nouvelles clés. Tri-Secret Secure ajoute une clé du client.",
+        "options": [
+          "Chiffrement côté client",
+          "Tri-Secret Secure",
+          "Rotation des paires de clés",
+          "Renouvellement périodique des clés de chiffrement"
+        ],
+        "skillLabel": "Chiffrement"
+      },
+      "SNOWPRO-D-089": {
+        "stem": "Que peut inclure la définition d’une vue matérialisée ?",
+        "explanation": "Les vues matérialisées interrogent une seule table et prennent en charge certains agrégats. Les jointures, les fonctions de fenêtre, ORDER BY et LIMIT ne sont pas autorisés.",
+        "options": [
+          "Agrégats sur une seule table",
+          "Fonction de fenêtre sur des partitions",
+          "Jointure de deux tables de base sur une clé",
+          "ORDER BY avec LIMIT"
+        ],
+        "skillLabel": "Vues matérialisées"
+      },
+      "SNOWPRO-D-090": {
+        "stem": "Quelle instruction applique en une étape les insertions, mises à jour et suppressions d’un flux à une table cible ?",
+        "explanation": "MERGE associe les lignes selon une clé et peut insérer, mettre à jour et supprimer en une seule instruction qui consomme également le flux. Snowflake n’a pas de commande UPSERT.",
+        "options": [
+          "INSERT OVERWRITE",
+          "MERGE",
+          "UPSERT",
+          "COPY INTO"
+        ],
+        "skillLabel": "Traitement des modifications"
+      },
+      "SNOWPRO-D-091": {
+        "stem": "Un fournisseur met à jour une table partagée. Quand les consommateurs voient-ils le changement ?",
+        "explanation": "Les consommateurs lisent les données en direct du fournisseur. Les modifications sont donc visibles dès leur validation sans copie ni actualisation.",
+        "options": [
+          "Après une synchronisation nocturne",
+          "Dès que le partage est recréé",
+          "Immédiatement",
+          "Après avoir actualisé le partage"
+        ],
+        "skillLabel": "Partage sécurisé des données"
+      },
+      "SNOWPRO-D-092": {
+        "stem": "Quel type de table conserve les données dans un format ouvert également lisible par des moteurs comme Spark ?",
+        "explanation": "Les tables Iceberg conservent données et métadonnées au format ouvert Apache Iceberg dans un stockage cloud externe pour permettre leur utilisation par d’autres moteurs.",
+        "options": [
+          "Table dynamique",
+          "Table transitoire",
+          "Table hybride",
+          "Table Iceberg"
+        ],
+        "skillLabel": "Formats de tables ouverts"
+      },
+      "SNOWPRO-D-093": {
+        "stem": "Quelles fonctionnalités apparaissent à partir de l’édition Business Critical ? (Choisissez deux réponses.)",
+        "explanation": "Business Critical ajoute le basculement et le retour au compte principal ainsi que la prise en charge de données réglementées, notamment les informations de santé protégées et les données soumises à PCI DSS. Les trois autres fonctionnalités sont disponibles dès Enterprise.",
+        "options": [
+          "Entrepôts multiclusters",
+          "Vues matérialisées",
+          "Basculement et retour au compte principal",
+          "Prise en charge de HIPAA et PCI DSS",
+          "Masquage dynamique des données de colonnes"
+        ],
+        "skillLabel": "Éditions"
+      },
+      "SNOWPRO-D-094": {
+        "stem": "Que se passe-t-il si vous exécutez UNDROP sur une table alors qu’une autre table du même nom existe ?",
+        "explanation": "UNDROP échoue si un objet du même nom existe déjà. Renommez d’abord la table existante puis exécutez UNDROP.",
+        "options": [
+          "La commande échoue tant qu’une table n’est pas renommée",
+          "La commande écrase la table la plus récente",
+          "Elle fusionne les deux tables",
+          "Elle restaure la table sous un nouveau nom"
+        ],
+        "skillLabel": "UNDROP"
+      },
+      "SNOWPRO-D-095": {
+        "stem": "Le rôle ANALYST est accordé au rôle MANAGER. Qu’obtient MANAGER ?",
+        "explanation": "Accorder un rôle à un autre le place plus bas dans la hiérarchie. Le rôle supérieur hérite donc de tous ses privilèges. La propriété du rôle est une attribution distincte.",
+        "options": [
+          "La propriété d’ANALYST",
+          "Tous les privilèges d’ANALYST",
+          "Seulement les futures attributions d’ANALYST",
+          "Rien avant activation par ANALYST"
+        ],
+        "skillLabel": "Hiérarchie des rôles"
+      },
+      "SNOWPRO-D-096": {
+        "stem": "Quelles actions un moniteur de ressources peut-il effectuer lorsqu’un seuil est atteint ? (Choisissez deux réponses.)",
+        "explanation": "Les moniteurs peuvent envoyer une notification, suspendre après la fin des instructions en cours ou suspendre immédiatement. Ils ne redimensionnent ni ne suppriment les entrepôts et ne redirigent pas les traitements.",
+        "options": [
+          "Déplacer les tâches en attente vers un autre entrepôt",
+          "Supprimer l’entrepôt",
+          "Redimensionner l’entrepôt",
+          "Envoyer une notification",
+          "Suspendre après la fin des requêtes en cours"
+        ],
+        "skillLabel": "Moniteurs de ressources"
+      },
+      "SNOWPRO-D-097": {
+        "stem": "Que limite le facteur d’échelle de l’accélération des requêtes ?",
+        "explanation": "Le facteur plafonne les ressources de calcul qu’un entrepôt peut louer pour l’accélération en multiple de sa taille. Sa valeur par défaut est 8 et la valeur 0 retire la limite.",
+        "options": [
+          "Le nombre de requêtes accélérées",
+          "Le budget mensuel de crédits",
+          "Les ressources de calcul en multiple de la taille de l’entrepôt",
+          "Le nombre de jours d’historique d’accélération"
+        ],
+        "skillLabel": "Accélération des requêtes"
+      },
+      "SNOWPRO-D-098": {
+        "stem": "Une procédure stockée doit s’exécuter avec les privilèges de l’utilisateur qui l’appelle. Quelle clause le précise ?",
+        "explanation": "Une procédure avec droits de l’appelant utilise ses privilèges et sa session. Par défaut, les droits du propriétaire s’appliquent et la procédure utilise les privilèges du rôle propriétaire.",
+        "options": [
+          "EXECUTE AS OWNER",
+          "SECURE = TRUE",
+          "EXECUTE AS SYSADMIN",
+          "EXECUTE AS CALLER"
+        ],
+        "skillLabel": "Procédures stockées"
+      },
+      "SNOWPRO-D-099": {
+        "stem": "Quels types d’objets un fournisseur peut-il inclure dans un partage ? (Choisissez deux réponses.)",
+        "explanation": "Un partage peut notamment contenir des tables et des vues sécurisées. Les entrepôts, rôles et utilisateurs relèvent du compte et ne sont pas partageables.",
+        "options": [
+          "Tables",
+          "Utilisateurs",
+          "Vues sécurisées",
+          "Entrepôts",
+          "Rôles"
+        ],
+        "skillLabel": "Partage sécurisé des données"
+      },
+      "SNOWPRO-D-100": {
+        "stem": "Quels clients peuvent exécuter PUT pour téléverser des fichiers locaux ? (Choisissez deux réponses.)",
+        "explanation": "PUT s’exécute depuis les clients ayant accès au système de fichiers local comme SnowSQL, les pilotes et les connecteurs. Une tâche s’exécute dans Snowflake et ne dispose pas de fichiers locaux.",
+        "options": [
+          "Connecteur Kafka",
+          "Connecteur Python",
+          "Tâche planifiée",
+          "SnowSQL",
+          "API REST Snowpipe"
+        ],
+        "skillLabel": "Zones de préparation"
+      }
+    },
+    "stimuli": {}
+  },
+  "copy": {
+    "name": "Examen blanc SnowPro Core (COF-C03)",
+    "shortName": "COF-C03",
+    "fullName": "SnowPro Core",
+    "tagline": "50 questions en 58 minutes avec des questions à réponse unique ou multiple.",
+    "domainLabels": {
+      "spArch": "Architecture et fonctionnalités",
+      "spObjects": "Objets et Time Travel",
+      "spAccess": "Rôles et accès",
+      "spGovern": "Gouvernance et surveillance",
+      "spLoad": "Chargement et exportation",
+      "spPerf": "Performances",
+      "spTransform": "Requêtes et transformations",
+      "spShare": "Collaboration sur les données"
+    },
+    "goalNotes": {
+      "70": "Proche du seuil de réussite estimé",
+      "75": "Petite marge de sécurité",
+      "80": "Bonne marge de sécurité visée",
+      "85": "Bon niveau pour réserver l'examen",
+      "90": "Excellent niveau"
+    },
+    "testLength": "58 min",
+    "copy": {
+      "heroSubs": [
+        "Travaillez chaque compétence puis passez un examen complet.",
+        "Maîtrisez d'abord chaque série d'exercices.",
+        "Passez l'examen blanc 1 pour connaître votre score.",
+        "Atteignez votre objectif aux deux examens blancs.",
+        "Objectif atteint. Réservez votre examen COF-C03."
+      ],
+      "sourceLine": "Pondération fondée sur les cinq domaines de la page SnowPro Core COF-C03 de Snowflake en novembre 2026. Tigertest est indépendant de Snowflake Inc.",
+      "scoreNote": "Votre résultat est le pourcentage de bonnes réponses. Snowflake utilise une échelle de 0 à 1 000 avec un seuil de réussite de 750, qui ne correspond pas à un pourcentage fixe. Visez 80 % ici."
+    },
+    "compositeName": "Pourcentage de bonnes réponses",
+    "sections": [
+      {
+        "name": "SnowPro Core",
+        "shortName": "COF-C03",
+        "directions": "Vous avez 58 minutes pour répondre à 50 questions sur les cinq domaines de l’examen COF-C03. Pour les réponses multiples, le nombre de choix est précisé. Vous pouvez marquer une question et y revenir."
+      }
+    ],
+    "drills": [
+      {
+        "name": "Architecture et fonctionnalités",
+        "blurb": "Services cloud, traitement des requêtes, éditions et outils de développement."
+      },
+      {
+        "name": "Objets et Time Travel",
+        "blurb": "Tables, vues, micropartitions, clonage, conservation et Fail-safe."
+      },
+      {
+        "name": "Rôles et accès",
+        "blurb": "Hiérarchie des rôles, privilèges, authentification et politiques réseau."
+      },
+      {
+        "name": "Gouvernance et surveillance",
+        "blurb": "Masquage, accès aux lignes, balises, chiffrement, moniteurs et budgets."
+      },
+      {
+        "name": "Chargement et exportation",
+        "blurb": "Zones de préparation, formats de fichier, COPY INTO, Snowpipe et tables Iceberg."
+      },
+      {
+        "name": "Performances",
+        "blurb": "Dimensionnement, crédits, caches, clustering et accélération des requêtes."
+      },
+      {
+        "name": "Requêtes et transformations",
+        "blurb": "Données semi-structurées, flux, tâches, tables dynamiques, fonctions et procédures."
+      },
+      {
+        "name": "Collaboration sur les données",
+        "blurb": "Partages, comptes lecteurs, offres, réplication, basculement et Native Apps."
+      }
+    ],
+    "tests": [
+      {
+        "name": "Examen blanc 1"
+      },
+      {
+        "name": "Examen blanc 2"
+      }
+    ],
+    "benefits": [
+      "Examen blanc COF-C03 nº 2, dont les questions restent réservées à cet examen",
+      "Exercices · Chargement et exportation",
+      "Exercices · Performances",
+      "Exercices · Requêtes et transformations",
+      "Exercices · Collaboration sur les données",
+      "Séries et tests suivants de tous les autres examens Tigertest",
+      "Paiement unique, sans abonnement"
+    ]
+  }
+}

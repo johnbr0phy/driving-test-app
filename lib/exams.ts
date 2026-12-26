@@ -102,6 +102,7 @@ import mnschoolmgrEs from "./examTranslations/mnschoolmgr.es.json";
 import mnsalonmgrEs from "./examTranslations/mnsalonmgr.es.json";
 import flcamEs from "./examTranslations/flcam.es.json";
 import gcpaceEs from "./examTranslations/gcpace.es.json";
+import cam1Fr from "./examTranslations/cam1.fr.json";
 import cam1Ar from "./examTranslations/cam1.ar.json";
 import cam1Es from "./examTranslations/cam1.es.json";
 import auhrAr from "./examTranslations/auhr.ar.json";
@@ -182,9 +183,12 @@ import caqcEs from "./examTranslations/caqc.es.json";
 import cabcAr from "./examTranslations/cabc.ar.json";
 import cabcEs from "./examTranslations/cabc.es.json";
 import caabAr from "./examTranslations/caab.ar.json";
-import caabDe from "./examTranslations/caab.de.json";
+import cabcFr from "./examTranslations/cabc.fr.json";
+import caabFr from "./examTranslations/caab.fr.json";
 import caabEs from "./examTranslations/caab.es.json";
 import cambAr from "./examTranslations/camb.ar.json";
+import cambFr from "./examTranslations/camb.fr.json";
+import caabDe from "./examTranslations/caab.de.json";
 import cambDe from "./examTranslations/camb.de.json";
 import cambEs from "./examTranslations/camb.es.json";
 import aunswAr from "./examTranslations/aunsw.ar.json";
@@ -223,6 +227,12 @@ import rodrpcivRo from "./examTranslations/rodrpciv.ro.json";
 import grdrivingEl from "./examTranslations/grdriving.el.json";
 import bedrivingNl from "./examTranslations/bedriving.nl.json";
 import nltheorieNl from "./examTranslations/nltheorie.nl.json";
+import carssheetFr from "./examTranslations/carssheet.fr.json";
+import carsmillFr from "./examTranslations/carsmill.fr.json";
+import carshdetFr from "./examTranslations/carshdet.fr.json";
+import caairbrakeFr from "./examTranslations/caairbrake.fr.json";
+import camccqeFr from "./examTranslations/camccqe.fr.json";
+import cahambasicFr from "./examTranslations/cahambasic.fr.json";
 import cacitFr from "./examTranslations/cacit.fr.json";
 import bedrivingFr from "./examTranslations/bedriving.fr.json";
 import plcpcPl from "./examTranslations/plcpc.pl.json";
@@ -2839,10 +2849,11 @@ const camb: ExamConfig = {
   translations: {
     de: examTranslation(cambDe),
     es: examTranslation(cambEs),
+    fr: examTranslation(cambFr),
     ko: examTranslation(cambKo),
     ar: examTranslation(cambAr),
   },
-  review: { de: "machine", es: "machine", ko: "machine", ar: "machine" },
+  review: { de: "machine", es: "machine", fr: "machine", ko: "machine", ar: "machine" },
   stateCode: "CAMB",
   idBase: 6600,
   slug: "/manitoba-class-5",
@@ -2978,10 +2989,11 @@ const caab: ExamConfig = {
   translations: {
     de: examTranslation(caabDe),
     es: examTranslation(caabEs),
+    fr: examTranslation(caabFr),
     ar: examTranslation(caabAr),
     ko: examTranslation(caabKo),
   },
-  review: { de: "machine", ar: "machine", es: "machine", ko: "machine" },
+  review: { de: "machine", ar: "machine", es: "machine", fr: "machine", ko: "machine" },
   stateCode: "CAAB",
   idBase: 6400,
   slug: "/alberta-class-7",
@@ -3191,10 +3203,11 @@ const cabc: ExamConfig = {
   id: "cabc",
   translations: {
     es: examTranslation(cabcEs),
+    fr: examTranslation(cabcFr),
     ar: examTranslation(cabcAr),
     zh: examTranslation(cabcZh),
   },
-  review: { ar: "machine", es: "machine", zh: "machine" },
+  review: { ar: "machine", es: "machine", fr: "machine", zh: "machine" },
   stateCode: "CABC",
   idBase: 6300,
   slug: "/icbc",
@@ -19659,8 +19672,9 @@ const cam1: ExamConfig = {
   translations: {
     es: examTranslation(cam1Es),
     ar: examTranslation(cam1Ar),
+    fr: examTranslation(cam1Fr),
   },
-  review: { ar: "machine", es: "machine" },
+  review: { ar: "machine", es: "machine", fr: "machine" },
   stateCode: "CAM1",
   idBase: 69400,
   slug: "/ontario-m1",
@@ -21721,6 +21735,8 @@ const ukif2: ExamConfig = {
 
 const carshdet: ExamConfig = {
   id: "carshdet",
+  translations: { fr: examTranslation(carshdetFr) },
+  review: { fr: "machine" },
   stateCode: "CAHDET",
   idBase: 70800,
   slug: "/red-seal-heavy-duty-equipment-technician",
@@ -22223,6 +22239,8 @@ const series26: ExamConfig = {
 
 const carsmill: ExamConfig = {
   id: "carsmill",
+  translations: { fr: examTranslation(carsmillFr) },
+  review: { fr: "machine" },
   stateCode: "CARSMILL",
   idBase: 6150400,
   slug: "/red-seal-millwright",
@@ -22407,6 +22425,8 @@ const series57: ExamConfig = {
 
 const carssheet: ExamConfig = {
   id: "carssheet",
+  translations: { fr: examTranslation(carssheetFr) },
+  review: { fr: "machine" },
   stateCode: "CASMW",
   idBase: 8720100,
   slug: "/red-seal-sheet-metal-worker",
@@ -25202,6 +25222,8 @@ const patentbar: ExamConfig = {
 
 const camccqe: ExamConfig = {
   id: "camccqe",
+  translations: { fr: examTranslation(camccqeFr) },
+  review: { fr: "machine" },
   stateCode: "CAMCCQE",
   idBase: 1169200,
   slug: "/mccqe",
@@ -42786,6 +42808,8 @@ const caabguard: ExamConfig = {
 
 const caairbrake: ExamConfig = {
   id: "caairbrake",
+  translations: { fr: examTranslation(caairbrakeFr) },
+  review: { fr: "machine" },
   stateCode: "CAAIRBRAKE",
   idBase: 33400,
   slug: "/ontario-air-brake",
@@ -43469,6 +43493,8 @@ const ea3: ExamConfig = {
 
 const cahambasic: ExamConfig = {
   id: "cahambasic",
+  translations: { fr: examTranslation(cahambasicFr) },
+  review: { fr: "machine" },
   stateCode: "CAHAM",
   idBase: 34800,
   slug: "/canada-amateur-radio-basic",

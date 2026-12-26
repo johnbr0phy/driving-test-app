@@ -1,11 +1,11 @@
-# California Life & Health (LINE=LH, ST=CA): sources (all accessed 2026-10-17)
+# California Life & Health (LINE=LH, ST=CA): sources (original source date 2026-10-17)
 
 ## Official exam facts
 
 | Fact | Value | Source |
 |---|---|---|
 | Regulator | California Department of Insurance (CDI) | insurance.ca.gov |
-| Vendor | PSI Services LLC (PSI test centers, CDI site in Los Angeles, or PSI online remote proctoring) | 2025 Life and A&H License Examination Objectives; PSI/CDI Candidate Information Bulletin rev. March 2026 |
+| Vendor | PSI. From January 1, 2027, take the producer exam in person at a California PSI test center or the Department of Insurance test center in Los Angeles. | https://www.insurance.ca.gov/0200-industry/0110-whats-new/upload/Notice-End-Online-Remote-Proctored-Producer-and-Bail-Agent-License-Examinations-2.pdf (vendor update checked 2026-12-26) |
 | Licenses | Life agent (Ins. Code 1626(a)(1)) and Accident and Health or Sickness agent (Ins. Code 1626(a)(2)) are separate license types | 2025 objectives |
 | Exams | Life: 75 questions. Accident and Health or Sickness: 75 questions. Combined "Life, Accident and Health or Sickness": 150 questions | CDI "Examinations: Time Limit and Number of Questions" page; CIB March 2026 time table |
 | Time | CDI page: Life 1.5 h, A&H 1.5 h, combined 3 h. CIB March 2026 table: Life 105 min, A&H 105 min, combined 195 min (the bulletin adds time for up to about 10% unscored experimental items) | both pages below |

@@ -22,8 +22,9 @@ for path in sorted(glob.glob("tools/**/sources.md", recursive=True)):
         out[exam] += [u for u in urls[:MAX_PER_EXAM] if u not in out[exam]]
 for e in json.load(open("lib/examFreshness.json", encoding="utf-8"))["events"]:
     lst = out.setdefault(e["exam"], [])
-    if e["source"] not in lst:
-        lst.append(e["source"])
+    for url in [e["source"], *e.get("additionalSources", [])]:
+        if url not in lst:
+            lst.append(url)
 text = json.dumps(dict(sorted(out.items())), indent=1, ensure_ascii=False) + "\n"
 target = "lib/examSources.json"
 if "--check" in sys.argv:

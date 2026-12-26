@@ -28,8 +28,13 @@ for i, e in enumerate(reg.get("events", [])):
     for key in ("what", "action"):
         if not str(e.get(key, "")).strip():
             errors.append(f"{where}: no {key}")
-    if not str(e.get("source", "")).startswith("https://"):
-        errors.append(f"{where}: source must be an https URL")
+    extra = e.get("additionalSources", [])
+    if not isinstance(extra, list):
+        errors.append(f"{where}: additionalSources must be a list")
+        extra = []
+    for url in [e.get("source"), *extra]:
+        if not isinstance(url, str) or not url.startswith("https://"):
+            errors.append(f"{where}: source must be an https URL")
 # lib/examReviews.json: {exam id: YYYY-MM-DD of the last yearly review} (scripts/exam-upkeep.ts).
 for exam, day in json.load(open("lib/examReviews.json", encoding="utf-8")).items():
     if exam not in ids:

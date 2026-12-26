@@ -3,6 +3,27 @@
   "reviewAfterDays": 365,
   "events": [
     {
+      "exam": "dmv",
+      "date": "2027-01-01",
+      "kind": "law",
+      "what": "California changes belt fit rules, Colorado changes permit courses, New Hampshire changes refusal penalties and Virginia changes first license requirements.",
+      "action": "On or after January 1, check CA-036 (five steps and the height exception), CO-008 (ages and in-person option), NH-022 and NH-023 (prior convictions or refusals), and VA-010 (ages 18 to 20). Check each state against its own source below and the current law. Update every supported language together. Keep each warning until the affected questions pass independent review.",
+      "source": "https://www.chp.ca.gov/siteassets/policy/hpm/hpm-100.68/hpm-100.68-ch-5-new.pdf#page=9",
+      "additionalSources": [
+        "https://dmv.colorado.gov/hb24-1021-motor-vehicle-minor-driver-education",
+        "https://gc.nh.gov/rsa/html/xxi/265-a/265-a-14.htm",
+        "https://www.dmv.virginia.gov/news/new-drivers-license-requirements-young-adults-take-effect-january-1-2027"
+      ]
+    },
+    {
+      "exam": "notary",
+      "date": "2027-01-01",
+      "kind": "law",
+      "what": "California changes maximum fees for notarial acts.",
+      "action": "California only. On or after January 1, check Government Code 8211 and workbook page 54 against CANOT-FEE-001 through 007, 029 and 030. Check the separate immigration form limit. Rebuild from source and keep the fee warning until independent verification passes.",
+      "source": "https://notary.cdn.sos.ca.gov/forms/notary-education-sample-workbook-2027.pdf#page=54"
+    },
+    {
       "exam": "pecivilwr",
       "date": "2027-04-01",
       "kind": "outline",
@@ -919,9 +940,9 @@
     {
       "exam": "r410a",
       "date": "2027-01-01",
-      "kind": "notice",
-      "what": "VRF systems with a GWP above 700 built from components made before 2026 may no longer be installed (40 CFR 84.54(c)(2)); January 1, 2028 for projects with a building permit.",
-      "action": "None for the bank (the EPA rules items already state these dates); re-read EPA's Technology Transitions page and check the dates still stand.",
+      "kind": "law",
+      "what": "The general installation extension ends for new residential or light commercial VRF systems with GWP of 700 or more. A narrower permit exception runs until January 1, 2028.",
+      "action": "Check R410A-REG-016, 021 and 022 against 40 CFR 84.54(c)(1) and (2). Include GWP 700. For the VRF exception, all specified components must have been made or imported before 2026. The approved permit must have been issued before October 5, 2023 and specify the restricted substance or blend in that system. Keep the warning until independent verification passes.",
       "source": "https://www.ecfr.gov/current/title-40/section-84.54"
     },
     {

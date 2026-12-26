@@ -1,3 +1,4 @@
+import zh from "@/i18n/cisa/zh.json";
 import es from "@/i18n/cisa/es.json";
 import { Question } from "@/types";
 import cisaQuestions from "@/data/cisa-questions.json";
@@ -5,4 +6,4 @@ import { registerExamBanks } from "@/lib/examData";
 
 // The ISACA CISA bank. Imported for its side effect by this exam's app pages only, so no other
 // exam's pages bundle it.
-registerExamBanks({ cisa: cisaQuestions as Question[] }, { cisa: { es } });
+registerExamBanks({ cisa: cisaQuestions as Question[] }, { cisa: { es, zh } });

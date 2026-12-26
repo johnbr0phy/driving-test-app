@@ -7,9 +7,16 @@ import { getTigerAsset } from "@/lib/tigerAssets";
 import { getExamV2, v2Routes } from "@/lib/v2/registry";
 import { translatedLandingQuestions } from "@/lib/v2/spanishLandingQuestions";
 
+const providers = {
+  az900: "Microsoft", sc900: "Microsoft", ai901: "Microsoft",
+  aws: "AWS", awsaif: "AWS", awssap: "AWS",
+  capm: "PMI", pmp: "PMI", pmiacp: "PMI",
+  cism: "ISACA",
+} as const;
+
 // Each of these banks keeps its second mock out of drills and reserves it for Premium.
-export async function chineseFundamentalsLanding(id: "az900" | "sc900" | "awsaif" | "awssap" | "ai901" | "capm" | "pmiacp" | "pmp" | "aws", topics: string, registration: string) {
-  const provider = id.startsWith("aws") ? "AWS" : id === "capm" || id.startsWith("pm") ? "PMI" : "Microsoft";
+export async function chineseFundamentalsLanding(id: keyof typeof providers, topics: string, registration: string) {
+  const provider = providers[id];
   const { exam, first, sample } = await translatedLandingQuestions(getExamV2(id), "zh");
   const dashboardHref = v2Routes(exam).dashboard + "?lang=zh";
   return (

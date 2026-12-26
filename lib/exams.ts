@@ -53,6 +53,7 @@ import calrbsEs from "./examTranslations/calrbs.es.json";
 import pl300Zh from "./examTranslations/pl300.zh.json";
 import pl300Fr from "./examTranslations/pl300.fr.json";
 import pl300Ja from "./examTranslations/pl300.ja.json";
+import ccspZh from "./examTranslations/ccsp.zh.json";
 import ccspJa from "./examTranslations/ccsp.ja.json";
 import awssoaJa from "./examTranslations/awssoa.ja.json";
 import pl300Es from "./examTranslations/pl300.es.json";
@@ -81,6 +82,7 @@ import danbrhsEs from "./examTranslations/danbrhs.es.json";
 import danbiceEs from "./examTranslations/danbice.es.json";
 import foodmgrEs from "./examTranslations/foodmgr.es.json";
 import txadjusterEs from "./examTranslations/txadjuster.es.json";
+import cisaZh from "./examTranslations/cisa.zh.json";
 import cisaEs from "./examTranslations/cisa.es.json";
 import caonEs from "./examTranslations/caon.es.json";
 import caqcEs from "./examTranslations/caqc.es.json";
@@ -15730,8 +15732,8 @@ const awssoa: ExamConfig = {
 
 const ccsp: ExamConfig = {
   id: "ccsp",
-  translations: { ja: examTranslation(ccspJa) },
-  review: { ja: "machine" },
+  translations: { ja: examTranslation(ccspJa), zh: examTranslation(ccspZh) },
+  review: { ja: "machine", zh: "machine" },
   stateCode: "CCSP",
   idBase: 63300,
   slug: "/ccsp",
@@ -38478,8 +38480,9 @@ const cisa: ExamConfig = {
   id: "cisa",
   translations: {
     es: examTranslation(cisaEs),
+    zh: examTranslation(cisaZh),
   },
-  review: { es: "machine" },
+  review: { es: "machine", zh: "machine" },
   stateCode: "CISA",
   idBase: 17100,
   slug: "/cisa",

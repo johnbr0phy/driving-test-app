@@ -8,6 +8,7 @@ const paths: Record<string, string> = {
   capm: "/zh/moni-kaoshi/capm",
   pmiacp: "/zh/moni-kaoshi/pmi-acp",
   pmp: "/zh/moni-kaoshi/pmp",
+  cism: "/zh/moni-kaoshi/cism",
   aws: "/zh/moni-kaoshi/aws-cloud-practitioner",
   sc900: "/zh/moni-kaoshi/sc-900",
 };

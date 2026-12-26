@@ -1,0 +1,108 @@
+{
+  "metaTitle": "Examen blanc Microsoft MD-102 en français",
+  "metaDescription": "Préparez MD-102 avec 200 questions expliquées sur la gestion des appareils avec Microsoft Intune. Entraînez-vous par thème ou passez un examen blanc de 50 questions.",
+  "keywords": "Microsoft MD-102, la gestion des appareils avec Microsoft Intune, examen blanc",
+  "breadcrumb": {
+    "home": "Accueil",
+    "allTests": "Tous les examens",
+    "current": "Microsoft MD-102"
+  },
+  "h1": "Examen blanc Microsoft MD-102 en français",
+  "subtitle": "Entraînez-vous sur la gestion des appareils avec Microsoft Intune. Gratuit pour commencer, sans compte.",
+  "facts": {
+    "h2": "Que faut-il savoir pour MD-102 ?",
+    "answer": "Le MD-102 porte sur l’administration des terminaux. Les scénarios abordent notamment l’inscription dans Intune, la configuration des appareils, la protection des applications et la gestion des mises à jour.",
+    "tigertest": "Tigertest propose quatre examens blancs de 50 questions et des séries par thème. Les premiers exercices sont gratuits, les suivants nécessitent Premium.",
+    "rows": [
+      {
+        "label": "Identité et inscription",
+        "value": "12 questions sur 50"
+      },
+      {
+        "label": "Gestion des appareils",
+        "value": "14 questions sur 50"
+      },
+      {
+        "label": "Sécurité et mises à jour",
+        "value": "9 questions sur 50"
+      },
+      {
+        "label": "Déploiement et protection des applications",
+        "value": "9 questions sur 50"
+      },
+      {
+        "label": "Automatisation et surveillance",
+        "value": "6 questions sur 50"
+      }
+    ],
+    "footnote": "Cette répartition concerne les examens blancs de Tigertest. Le nombre de bonnes réponses ne donne pas le score officiel de Microsoft.",
+    "source": {
+      "name": "Microsoft Learn · MD-102",
+      "url": "https://learn.microsoft.com/en-us/credentials/certifications/modern-desktop/"
+    }
+  },
+  "howItWorks": {
+    "h2": "Comment utiliser les exercices",
+    "cards": [
+      {
+        "h3": "Révisez un thème",
+        "p": "Commencez par distinguer l’inscription des appareils et leur jonction à Entra."
+      },
+      {
+        "h3": "Passez un examen blanc",
+        "p": "Répondez aux 50 questions, puis repérez les thèmes qui vous ont coûté des points."
+      },
+      {
+        "h3": "Reprenez vos erreurs",
+        "p": "Reprenez les scénarios manqués en précisant qui utilise l’appareil et à qui il appartient."
+      }
+    ]
+  },
+  "topics": {
+    "h2": "Thèmes de révision",
+    "p": "Chaque examen blanc combine les thèmes suivants.",
+    "items": [
+      "Identité et inscription",
+      "Gestion des appareils",
+      "Sécurité et mises à jour",
+      "Déploiement et protection des applications",
+      "Automatisation et surveillance"
+    ]
+  },
+  "howToPass": {
+    "h2": "Comment départager les réponses",
+    "steps": [
+      {
+        "h3": "Identifiez le propriétaire",
+        "p": "Pour un téléphone Android personnel, distinguez le profil professionnel de la gestion complète d’un appareil d’entreprise."
+      },
+      {
+        "h3": "Repérez la cible",
+        "p": "Un filtre d’inclusion conserve les appareils qui remplissent la condition. Un filtre d’exclusion les écarte."
+      },
+      {
+        "h3": "Distinguez les deux services",
+        "p": "Intune évalue la conformité de l’appareil. L’accès conditionnel Entra peut utiliser ce résultat pour autoriser ou refuser l’accès."
+      }
+    ]
+  },
+  "faqTitle": "Questions fréquentes",
+  "faqs": [
+    {
+      "q": "Une application Win32 disponible est-elle réinstallée après sa suppression par l’utilisateur ?",
+      "a": "Intune ne la réinstalle pas automatiquement si elle était simplement proposée comme disponible."
+    },
+    {
+      "q": "Faut-il inscrire un téléphone personnel pour protéger les données d’une application ?",
+      "a": "Une stratégie de protection Intune peut aussi s’appliquer sans inscription à une application mobile compatible."
+    },
+    {
+      "q": "Puis-je changer la langue du test ?",
+      "a": "Oui. Dans les réglages de ce test, choisissez le français, l’anglais ou l’espagnol. Le pays et la langue du site restent inchangés."
+    }
+  ],
+  "finalCta": {
+    "h2": "Essayez un examen blanc en français",
+    "p": "Répondez à 50 questions, puis consultez vos résultats."
+  }
+}

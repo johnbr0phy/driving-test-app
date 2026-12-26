@@ -2,6 +2,7 @@ import { EXAMS, ExamConfig, getExamById, examBaseLanguage, examEnglishName, exam
 import type { Language, TestLanguage } from "@/i18n";
 import { EXAMS_V2, getExamV2 } from "./v2/registry";
 import { hasSpanishV2, v2Languages } from "./v2/languages";
+import { koreanV2Path } from "./v2/koreanLandings";
 import { frenchV2Path } from "./v2/frenchLandings";
 import { chineseV2Path } from "./v2/chineseLandings";
 import { spanishV2Path } from "./v2/spanishLandings";
@@ -924,6 +925,8 @@ const EXAM_BLURBS: Record<string, string> = {
  *  to a landing goes through this: cards, the country list, About each test
  *  and the JSON-LD ItemList. */
 export function landingIn(test: TestCatalogEntry, lang: string): string {
+  const korean = lang === "ko" && koreanV2Path(test.id);
+  if (korean) return korean;
   const french = lang === "fr" && frenchV2Path(test.id);
   if (french) return french;
   const chinese = lang === "zh" && chineseV2Path(test.id);

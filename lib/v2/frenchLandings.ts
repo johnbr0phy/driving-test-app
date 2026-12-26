@@ -5,6 +5,7 @@ const paths: Record<string, string> = {
   snowpro: "/fr/examen-blanc/snowpro-core",
   sc900: "/fr/examen-blanc/sc-900",
   ai901: "/fr/examen-blanc/ai-901",
+  az104: "/fr/examen-blanc/az-104",
   az900: "/fr/examen-blanc/az-900",
 };
 

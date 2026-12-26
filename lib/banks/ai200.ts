@@ -1,3 +1,4 @@
+import de from "@/i18n/ai200/de.json";
 import ja from "@/i18n/ai200/ja.json";
 import fr from "@/i18n/ai200/fr.json";
 import es from "@/i18n/ai200/es.json";

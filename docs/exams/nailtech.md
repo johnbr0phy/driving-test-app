@@ -49,3 +49,5 @@ All three states use the PSI national outline: 60 scored plus 5 unscored questio
 - `nailtech-ks` (`/nail-technician/ks/dashboard`, landing `/nail-technician-practice-test/kansas`): state `NAILTECH_KS`, block 16728500, prefix `NAILKS-`. Follows the [National Testing Network bulletin of September 2025](../nailtech-state-sources/ks.md): 100 questions in 2 hours, 75 to pass, 25% of it Kansas law. The separate written practical exam (125 questions) is not modelled.
 
 The [California board](https://www.barbercosmo.ca.gov/applicants/national.shtml) offers the written exam in Korean. The 200-question Korean state bank uses the same state IDs, forms, scoring and access. Its landing at `/ko/moui-gosa/nailtech-ca` uses guest samples and is held from search.
+
+[Texas written exam language options](https://www.tdlr.texas.gov/news/2022/05/03/tdlr-class-a-barber-cosmetology-operator-esthetician-and-manicurist-exams-now-available-in-korean-and-simplified-chinese/) include Korean. The 200-question Korean state bank uses the same state IDs, forms, scoring and access. Its landing at `/ko/moui-gosa/nailtech-tx` uses guest samples and is held from search.

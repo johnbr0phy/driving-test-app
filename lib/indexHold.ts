@@ -34,6 +34,7 @@ export const HELD_FROM_INDEX: readonly string[] = [
   "/fr/examen-blanc/md-102",
   "/fr/examen-blanc/dp-700",
   "/fr/examen-blanc/aws-ai-practitioner",
+  "/fr/examen-blanc/snowpro-core",
   "/fr/examen-blanc/az-900",
   "/fr/examen-citoyennete-canadienne",
   ...spanishRelease.held,

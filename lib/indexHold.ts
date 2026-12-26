@@ -61,6 +61,8 @@ export const HELD_FROM_INDEX: readonly string[] = [
   "/ko/moui-gosa/esthetician-ar",
   "/ko/moui-gosa/nz-learner-licence",
   "/ko/moui-gosa/nsw-rider-knowledge",
+  "/ko/moui-gosa/nz-heavy-vehicle-licence",
+  "/ko/moui-gosa/nsw-dkt",
   "/ko/moui-gosa/pl-300",
   "/fr/examen-blanc/pl-300",
   "/jp/pl-300",

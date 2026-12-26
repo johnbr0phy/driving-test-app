@@ -1,1 +1,3 @@
 - **NSW DKT** (`/nsw-dkt/*`, landing `/nsw-dkt-practice-test`): `data/nsw-dkt-questions.json` (200 questions: licences, penalties & seatbelts 24, speed limits & safe distance 24, alcohol, drugs, fatigue & phones 28, giving way, intersections & crossings 36, sharing the road 24, overtaking, lanes & motorways 28, parking & stopping 16, hazards, crashes & your vehicle 20), test IDs 7201-7204, sets 7201-7204 (by topic), state `AUNSW`, 91% pass. 6/6/7/9/6/7/4/5 per test.
+
+[Official exam languages](https://www.service.nsw.gov.au/transaction/book-a-driver-knowledge-test-dkt-in-person) include Korean. The Korean bank preserves the 200 English IDs, original scoring, order and access. Its landing at `/ko/moui-gosa/nsw-dkt` uses only guest questions and is held from search.

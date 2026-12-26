@@ -1,0 +1,2307 @@
+{
+  "overlay": {
+    "questions": {
+      "ISTQB-T1-001": {
+        "stem": "Welche zwei Faktoren bestimmen zusammen die Risikostufe?",
+        "explanation": "Ein Risiko ist durch seine Eintrittswahrscheinlichkeit und das Ausmaß des Schadens bei Eintritt gekennzeichnet. Zusammen ergeben sie die Risikostufe.",
+        "options": [
+          "Schweregrad und Priorität",
+          "Eintrittswahrscheinlichkeit und Schadensausmaß",
+          "Schadensausmaß und Fehlerdichte",
+          "Eintrittswahrscheinlichkeit und Testaufwand"
+        ],
+        "skillLabel": "Risikostufe"
+      },
+      "ISTQB-T1-002": {
+        "stem": "Was geschieht bei der testgetriebenen Entwicklung unmittelbar nach dem Schreiben eines neuen Tests?",
+        "explanation": "Bei TDD schreibt man zuerst den Test, dann den Code, der ihn erfüllt. Anschließend folgt das Refactoring beider Teile.",
+        "options": [
+          "Der Test wird einem Refactoring unterzogen.",
+          "Akzeptanzkriterien werden vereinbart.",
+          "Code wird geschrieben, der den Test besteht.",
+          "Der Test kommt in die CI-Pipeline."
+        ],
+        "skillLabel": "Test-First-Ansätze"
+      },
+      "ISTQB-T1-003": {
+        "stem": "Welcher einzelne Test erreicht für diesen Code 100 % Anweisungsüberdeckung?\n\n$$\\begin{array}{l}\\texttt{READ a}\\\\\\texttt{READ b}\\\\\\texttt{IF a > b THEN}\\\\\\texttt{\\ \\ PRINT a}\\\\\\texttt{ENDIF}\\\\\\texttt{PRINT b}\\end{array}$$",
+        "explanation": "Nur wenn a größer als b ist, wird PRINT a innerhalb der IF-Anweisung ausgeführt. Bei a = 5 und b = 2 laufen alle Anweisungen durch. Die übrigen Tests überspringen PRINT a.",
+        "options": [
+          "a = 0, b = 1",
+          "a = 4, b = 4",
+          "a = 2, b = 5",
+          "a = 5, b = 2"
+        ],
+        "skillLabel": "Anweisungstest"
+      },
+      "ISTQB-T1-004": {
+        "stem": "Ein Team führt seit zwei Jahren dieselbe unveränderte Regressionstestsuite aus und findet damit keine neuen Fehlerzustände mehr. Welcher Grundsatz erklärt das?",
+        "explanation": "Oft wiederholte Tests decken mit der Zeit weniger neue Fehlerzustände auf. Daher müssen Tests und Testdaten aktualisiert werden. Die Unmöglichkeit vollständigen Testens betrifft den Umfang und nicht die Wiederholung.",
+        "options": [
+          "Tests nutzen sich ab.",
+          "Testen ist kontextabhängig.",
+          "Vollständiges Testen ist unmöglich.",
+          "Fehlerzustände treten gehäuft auf."
+        ],
+        "skillLabel": "Grundsätze des Testens"
+      },
+      "ISTQB-T1-005": {
+        "stem": "Warum bleiben Black-Box-Testfälle nützlich, wenn sich die Implementierung ändert, das geforderte Verhalten aber gleich bleibt?",
+        "explanation": "Black-Box-Verfahren beruhen auf dem spezifizierten Verhalten ohne Bezug zur internen Struktur. Die Testfälle sind daher unabhängig von der Implementierung der Software.",
+        "options": [
+          "Sie testen nur die Benutzeroberfläche.",
+          "Sie beruhen auf der Erfahrung der Tester.",
+          "Sie sind vom Code unabhängig.",
+          "Sie sind immer automatisiert."
+        ],
+        "skillLabel": "Kategorien von Testverfahren"
+      },
+      "ISTQB-T1-006": {
+        "stem": "Welche Rolle vermittelt beim Review, achtet auf die Zeit und sorgt dafür, dass alle unbesorgt zu Wort kommen können?",
+        "explanation": "Der Moderator sorgt für effektive Reviewsitzungen, vermittelt, achtet auf die Zeit und schafft eine sichere Atmosphäre. Der Reviewleiter organisiert das gesamte Review.",
+        "options": [
+          "Moderator",
+          "Reviewleiter",
+          "Manager",
+          "Protokollant"
+        ],
+        "skillLabel": "Rollen im Review"
+      },
+      "ISTQB-T1-007": {
+        "stem": "Fachleute schätzen eine Testaufgabe im günstigsten Fall auf 4, im wahrscheinlichsten auf 10 und im ungünstigsten auf 22 Personentage. Wie viele Personentage ergibt E = (a + 4m + b) / 6?",
+        "explanation": "E = (4 + 4 × 10 + 22) / 6 = 66 / 6 = 11 Personentage. 12 ist der einfache Mittelwert der drei Zahlen und 10 nur der wahrscheinlichste Wert.",
+        "options": [
+          "10",
+          "11",
+          "12",
+          "13"
+        ],
+        "skillLabel": "Schätzverfahren"
+      },
+      "ISTQB-T1-008": {
+        "stem": "Welche Testaktivität beantwortet die Frage „Wie soll getestet werden?“",
+        "explanation": "Im Testentwurf werden Testbedingungen zu Testfällen und weiteren Testmitteln ausgearbeitet. So wird festgelegt, wie zu testen ist. Die Testanalyse klärt, was zu testen ist.",
+        "options": [
+          "Testanalyse",
+          "Testüberwachung",
+          "Testplanung",
+          "Testentwurf"
+        ],
+        "skillLabel": "Testaktivitäten"
+      },
+      "ISTQB-T1-009": {
+        "stem": "Was ist ein Projektrisiko?",
+        "explanation": "Projektrisiken betreffen die Leitung und Steuerung des Projekts, etwa Lieferantenprobleme durch Ausfall oder Insolvenz eines Dritten. Falsche Berechnungen, lange Antwortzeiten und Sicherheitslücken sind Produktrisiken.",
+        "options": [
+          "Die Anmeldeseite ist langsam.",
+          "Der Werkzeuglieferant wird insolvent.",
+          "Ein Formular lässt SQL-Injection zu.",
+          "Steuersummen werden falsch berechnet."
+        ],
+        "skillLabel": "Projekt- und Produktrisiken"
+      },
+      "ISTQB-T1-010": {
+        "stem": "Welche Vorgehensweise ist ein Beispiel für Shift Left?",
+        "explanation": "Shift Left verlagert Tests im Entwicklungslebenszyklus nach vorn. Beispiele sind Reviews von Spezifikationen, das Schreiben der Tests vor dem Code und statische Analysen vor dynamischen Tests.",
+        "options": [
+          "Statische Analyse vor der Ausführung",
+          "Ergänzung von Regressionstests nach Produktivstart",
+          "Verschieben der Performanztests auf den Systemtest",
+          "Benutzerabnahme nach der Freigabe"
+        ],
+        "skillLabel": "Shift Left"
+      },
+      "ISTQB-T1-011": {
+        "stem": "Wie viele Testfälle sind für 100 % Zweigüberdeckung dieses Codes mindestens nötig?\n\n$$\\begin{array}{l}\\texttt{IF x > 0 THEN}\\\\\\texttt{\\ \\ y = 1}\\\\\\texttt{ELSE}\\\\\\texttt{\\ \\ y = 2}\\\\\\texttt{ENDIF}\\\\\\texttt{IF z > 0 THEN}\\\\\\texttt{\\ \\ w = 1}\\\\\\texttt{ENDIF}\\end{array}$$",
+        "explanation": "Jede Entscheidung kann wahr oder falsch sein. Ein Test mit x > 0 und z > 0 sowie einer mit x <= 0 und z <= 0 decken alle vier Ergebnisse ab. Zwei Tests genügen.",
+        "options": [
+          "1",
+          "2",
+          "3",
+          "4"
+        ],
+        "skillLabel": "Zweigtest"
+      },
+      "ISTQB-T1-012": {
+        "stem": "Ein Entwickler liest eine Anforderung falsch und programmiert 15 % Rabatt statt 5 %. An der Kasse wird Kunden ein falscher Betrag berechnet. Was ist diese falsche Abrechnung?",
+        "explanation": "Das Verlesen ist die Fehlhandlung eines Menschen. Der falsche Rabatt im Code ist der Fehlerzustand. Der bei der Ausführung sichtbare falsche Rechnungsbetrag ist die Fehlerwirkung.",
+        "options": [
+          "Eine Fehlhandlung",
+          "Ein Fehlerzustand",
+          "Eine Fehlerwirkung",
+          "Eine Grundursache"
+        ],
+        "skillLabel": "Fehlhandlung, Fehlerzustand, Fehlerwirkung"
+      },
+      "ISTQB-T1-013": {
+        "stem": "Ein Bestellmengenfeld weist 0 und negative Werte ab. Für 1 bis 49 Stück gibt es keinen Rabatt, für 50 bis 199 Stück 5 % Rabatt und ab 200 Stück den Großmengenpreis. Wie viele Äquivalenzklassen gibt es?",
+        "explanation": "Es gibt eine ungültige Klasse (0 und kleiner) und drei gültige Klassen (1 bis 49, 50 bis 199, ab 200), also vier Klassen. Ein Test je Klasse erreicht 100 % Äquivalenzklassenüberdeckung.",
+        "options": [
+          "4",
+          "5",
+          "6",
+          "8"
+        ],
+        "skillLabel": "Äquivalenzklassenbildung"
+      },
+      "ISTQB-T1-014": {
+        "stem": "Welche Reaktion auf ein Produktrisiko mindert es durch Testen?",
+        "explanation": "Risikominderung durch Testen umfasst qualifizierte Tester, einen angemessenen Grad an Unabhängigkeit, Reviews und statische Analyse, geeignete Verfahren und Überdeckung sowie dynamische Tests. Eine Versicherung überträgt das Risiko.",
+        "options": [
+          "Das Risiko unverändert akzeptieren",
+          "Einen Notfallplan erstellen",
+          "Eine Versicherung abschließen",
+          "Die Unabhängigkeit des Testens erhöhen"
+        ],
+        "skillLabel": "Produktrisikosteuerung"
+      },
+      "ISTQB-T1-015": {
+        "stem": "Welche Reviewart leitet der Autor?",
+        "explanation": "Der Autor leitet den Walkthrough. Dieser kann Wissen vermitteln, Konsens schaffen und Anomalien aufdecken. Ein Moderator leitet das technische Review. Bei einer Inspektion darf der Autor die Leitung nicht übernehmen.",
+        "options": [
+          "Inspektion",
+          "Walkthrough",
+          "Technisches Review",
+          "Audit"
+        ],
+        "skillLabel": "Reviewarten"
+      },
+      "ISTQB-T1-016": {
+        "stem": "Was ist ein typisches Eingangskriterium?",
+        "explanation": "Eingangskriterien sind Voraussetzungen für den Start, etwa verfügbare Ressourcen, Testmittel und ein anfängliches Qualitätsniveau wie bestandene Smoke-Tests. Die drei anderen Beispiele sind typische Endekriterien.",
+        "options": [
+          "Das Überdeckungsziel ist erreicht.",
+          "Die Regressionstests sind automatisiert.",
+          "Alle Smoke-Tests wurden bestanden.",
+          "Alle gefundenen Fehlerzustände sind gemeldet."
+        ],
+        "skillLabel": "Eingangs- und Endekriterien"
+      },
+      "ISTQB-T1-017": {
+        "stem": "Zu welcher Teststufe gehört der Test der Schnittstelle zwischen einem Webshop und einem externen Zahlungsanbieter?",
+        "explanation": "Der Systemintegrationstest untersucht die Schnittstellen des getesteten Systems zu anderen Systemen und externen Diensten. Der Komponentenintegrationstest prüft Schnittstellen zwischen Komponenten innerhalb des Systems.",
+        "options": [
+          "Systemintegrationstest",
+          "Systemtest",
+          "Komponentenintegrationstest",
+          "Abnahmetest"
+        ],
+        "skillLabel": "Teststufen"
+      },
+      "ISTQB-T1-018": {
+        "stem": "Welche Aussage zur Anweisungs- und Zweigüberdeckung trifft zu?",
+        "explanation": "100 % Zweigüberdeckung schließen 100 % Anweisungsüberdeckung ein. Umgekehrt gilt das nicht, da sich bei einem IF ohne ELSE alle Anweisungen abdecken lassen, ohne den Falsch-Zweig zu durchlaufen.",
+        "options": [
+          "Volle Anweisungsüberdeckung garantiert volle Zweigüberdeckung.",
+          "Zweigüberdeckung zählt nur unbedingte Zweige.",
+          "Beide erfordern immer gleich viele Tests.",
+          "Volle Zweigüberdeckung garantiert volle Anweisungsüberdeckung."
+        ],
+        "skillLabel": "Zweigtest"
+      },
+      "ISTQB-T1-019": {
+        "stem": "Ein dynamischer Test löst eine Fehlerwirkung aus. Bei welcher Aktivität wird sie anschließend reproduziert und der Fehlerzustand diagnostiziert und beseitigt?",
+        "explanation": "Beim Debugging wird die Ursache einer Fehlerwirkung gefunden, analysiert und beseitigt. Der anschließende Fehlernachtest prüft, ob die Korrektur erfolgreich war.",
+        "options": [
+          "Fehlernachtest",
+          "Debugging",
+          "Regressionstest",
+          "Testanalyse"
+        ],
+        "skillLabel": "Testen und Debugging"
+      },
+      "ISTQB-T1-020": {
+        "stem": "Bei welcher Aktivität werden Testabläufe in einem Testausführungsplan angeordnet?",
+        "explanation": "Die Testrealisierung erstellt die zur Durchführung nötigen Testmittel, fasst Testabläufe zu Testsuiten zusammen und ordnet sie in einem Testausführungsplan an. Außerdem wird die Testumgebung aufgebaut und verifiziert.",
+        "options": [
+          "Testüberwachung und Teststeuerung",
+          "Testentwurf",
+          "Testdurchführung",
+          "Testrealisierung"
+        ],
+        "skillLabel": "Testaktivitäten"
+      },
+      "ISTQB-T1-021": {
+        "stem": "Eine Temperatureinstellung akzeptiert ganze Zahlen von 10 bis 30. Welche kleinste Wertemenge erreicht bei der 2-Wert-Grenzwertanalyse 100 % Überdeckung der Grenzen der gültigen Klasse?",
+        "explanation": "Bei der 2-Wert-Grenzwertanalyse gibt es je Grenze zwei Überdeckungselemente, den Grenzwert und seinen nächsten Nachbarn in der angrenzenden Klasse. Unten sind das 9 und 10, oben 30 und 31. Die Menge mit sechs Werten entspricht der 3-Wert-Grenzwertanalyse.",
+        "options": [
+          "10, 20, 30",
+          "10, 11, 29, 30",
+          "9, 10, 30, 31",
+          "9, 10, 11, 29, 30, 31"
+        ],
+        "skillLabel": "Grenzwertanalyse"
+      },
+      "ISTQB-T1-022": {
+        "stem": "Zu welcher Art von Testmetrik gehört die Fehlerdichte?",
+        "explanation": "Fehlermetriken umfassen Anzahl und Prioritäten gefundener und behobener Fehlerzustände, Fehlerdichte und Fehlerfindungsrate. Die mittlere Zeit bis zum Ausfall ist eine Produktqualitätsmetrik.",
+        "options": [
+          "Überdeckungsmetrik",
+          "Fehlermetrik",
+          "Testfortschrittsmetrik",
+          "Produktqualitätsmetrik"
+        ],
+        "skillLabel": "Testmetriken"
+      },
+      "ISTQB-T1-023": {
+        "stem": "Nach einer Korrektur wiederholt ein Tester den Test, der den Fehlerzustand aufgedeckt hat. Was ist das?",
+        "explanation": "Der Fehlernachtest prüft, ob der ursprüngliche Fehlerzustand behoben ist. Der Regressionstest prüft, ob die Änderung an anderer Stelle etwas beeinträchtigt hat.",
+        "options": [
+          "Fehlernachtest",
+          "Smoke-Test",
+          "Regressionstest",
+          "Komponentenintegrationstest"
+        ],
+        "skillLabel": "Fehlernachtest und Regressionstest"
+      },
+      "ISTQB-T1-024": {
+        "stem": "Was leitet den Tester beim sitzungsbasierten explorativen Testen innerhalb des vorgegebenen Zeitrahmens?",
+        "explanation": "Beim sitzungsbasierten Testen arbeitet der Tester in einem festen Zeitrahmen anhand einer Test-Charta mit Testzielen. Meist folgt eine Nachbesprechung.",
+        "options": [
+          "Ein detailliertes Testskript",
+          "Ein Testausführungsplan",
+          "Eine Entscheidungstabelle",
+          "Eine Test-Charta"
+        ],
+        "skillLabel": "Exploratives Testen"
+      },
+      "ISTQB-T1-025": {
+        "stem": "Was lässt sich typischerweise durch statische Tests leichter finden als durch dynamische Tests?",
+        "explanation": "Statische Tests finden Programmierfehler wie unerreichbaren oder doppelten Code und undefinierte Variablen. Für Performanz und Laufzeitverhalten muss der Code ausgeführt werden.",
+        "options": [
+          "Unerreichbarer Code",
+          "Falsche Ergebnisse zur Laufzeit",
+          "Ein Absturz bei hoher Last",
+          "Langsamer Seitenaufbau"
+        ],
+        "skillLabel": "Statischer und dynamischer Test"
+      },
+      "ISTQB-T1-026": {
+        "stem": "Wie sind die Tests auf der obersten Ebene der Testpyramide beschaffen?",
+        "explanation": "Auf höheren Ebenen sinken Granularität und Isolation, während die Ausführungszeit steigt. Oben stehen wenige langsame End-to-End-Tests, unten viele kleine, schnelle, isolierte Tests.",
+        "options": [
+          "Viele schnelle, isolierte Tests",
+          "Wenige schnelle Tests auf hoher Abstraktionsebene",
+          "Wenige langsame Tests auf hoher Abstraktionsebene",
+          "Viele langsame, isolierte Tests"
+        ],
+        "skillLabel": "Testpyramide"
+      },
+      "ISTQB-T1-027": {
+        "stem": "Was gehört in einen Testfortschrittsbericht?",
+        "explanation": "Regelmäßige Fortschrittsberichte während des Testens nennen Testzeitraum, Fortschritt, Hindernisse, Metriken, neue Risiken und die nächsten geplanten Tests. Gewonnene Erkenntnisse und die abschließende Zusammenfassung gehören in den Testabschlussbericht.",
+        "options": [
+          "Erfahrungen für das nächste Projekt",
+          "Geplante Tests im nächsten Zeitraum",
+          "Bei Abschluss ungeminderte Risiken",
+          "Die abschließende Testzusammenfassung"
+        ],
+        "skillLabel": "Testberichte"
+      },
+      "ISTQB-T1-028": {
+        "stem": "Welche Beschreibung passt zur Qualitätssicherung im Unterschied zum Testen?",
+        "explanation": "Qualitätssicherung wirkt prozessorientiert und vorbeugend. Sie verbessert Prozesse, damit ein gutes Produkt entsteht. Testen ist produktorientiert, korrigierend und eine Form der Qualitätskontrolle.",
+        "options": [
+          "Abgleich eines Produkts mit den Anforderungen",
+          "Produktorientiert und korrigierend",
+          "Eine wesentliche Form der Qualitätskontrolle",
+          "Prozessorientiert und vorbeugend"
+        ],
+        "skillLabel": "Testen und Qualitätssicherung"
+      },
+      "ISTQB-T1-029": {
+        "stem": "Die Tabelle zeigt die Versandregeln eines Shops. Ein Test verwendet einen Kunden ohne Mitgliedschaft mit einem Bestellwert von 60. Welche Regel prüft er?\n\n| Bedingung oder Aktion | R1 | R2 | R3 | R4 |\n|---|---|---|---|---|\n| Mitglied | T | T | F | F |\n| Bestellung über 100 | T | F | T | F |\n| Kostenloser Versand | X | X | X | |",
+        "explanation": "Ohne Mitgliedschaft gilt „Mitglied = F“, bei 60 gilt „Bestellung über 100 = F“. Nur R4 enthält zweimal F. Erwartet wird daher kein kostenloser Versand.",
+        "options": [
+          "R1",
+          "R2",
+          "R3",
+          "R4"
+        ],
+        "skillLabel": "Entscheidungstabellentest"
+      },
+      "ISTQB-T1-030": {
+        "stem": "Was löst einen Wartungstest aus?",
+        "explanation": "Auslöser für Wartungstests sind Änderungen, Upgrades oder Migrationen der Betriebsumgebung sowie die Außerbetriebnahme.",
+        "options": [
+          "Eine Sprint-Retrospektive",
+          "Migration auf eine neue Plattform",
+          "Genehmigung des Testkonzepts",
+          "Aufnahme eines neuen Testers ins Team"
+        ],
+        "skillLabel": "Wartungstest"
+      },
+      "ISTQB-T1-031": {
+        "stem": "Was sollte eine Checkliste beim checklistenbasierten Testen auslassen?",
+        "explanation": "Automatisch prüfbare, zu allgemeine oder besser als Eingangs- oder Endekriterien geeignete Punkte gehören nicht auf die Checkliste. Jeder Punkt sollte einzeln prüfbar sein.",
+        "options": [
+          "Eine Heuristik zur Gebrauchstauglichkeit",
+          "Eine Frage zu Fehlermeldungen",
+          "Eine bereits automatisch vom Werkzeug geprüfte Eigenschaft",
+          "Eine Prüfung der sichtbaren Kennzeichnung von Pflichtfeldern"
+        ],
+        "skillLabel": "Checklistenbasiertes Testen"
+      },
+      "ISTQB-T1-032": {
+        "stem": "Ein Fehlerbericht enthält Kennung, Titel, Testschritte, Schweregrad und Priorität. Welche zentrale Information fehlt?",
+        "explanation": "Ein beim dynamischen Test erfasster Fehlerbericht sollte erwartete und tatsächliche Ergebnisse sowie Testobjekt, Umgebung, Kontext, Datum, Autor, Status und Verweise enthalten.",
+        "options": [
+          "Erwartete und tatsächliche Ergebnisse",
+          "Aufwandsschätzung des Entwicklers für die Korrektur",
+          "Grundursache des Fehlerzustands",
+          "Genehmigung des Testmanagers"
+        ],
+        "skillLabel": "Fehlerbericht"
+      },
+      "ISTQB-T1-033": {
+        "stem": "Welches Arbeitsergebnis entsteht typischerweise bei der Testanalyse?",
+        "explanation": "Die Testanalyse liefert priorisierte Testbedingungen und Fehlerberichte zur Testbasis. Testabläufe und Umgebungselemente entstehen in der Testrealisierung, Testprotokolle in der Testdurchführung.",
+        "options": [
+          "Priorisierte Testbedingungen",
+          "Testprotokolle",
+          "Testabläufe und Testskripte",
+          "Elemente der Testumgebung"
+        ],
+        "skillLabel": "Testmittel"
+      },
+      "ISTQB-T1-034": {
+        "stem": "Bei welcher Reviewaktivität werden jeder Anomalie ein Status, eine verantwortliche Person und Maßnahmen zugewiesen?",
+        "explanation": "Anomalien sind nicht zwangsläufig Fehlerzustände. Bei der Kommunikation und Analyse bespricht man daher jede Anomalie und legt Status, Zuständigkeit und erforderliche Maßnahmen fest, meist in einer Reviewsitzung.",
+        "options": [
+          "Einleitung des Reviews",
+          "Kommunikation und Analyse",
+          "Individuelles Review",
+          "Behebung und Berichterstattung"
+        ],
+        "skillLabel": "Reviewprozess"
+      },
+      "ISTQB-T1-035": {
+        "stem": "Priorität 1 ist die höchste. In welcher Reihenfolge sollten diese Testfälle ausgeführt werden?\n\n| Test | Priorität | Abhängig von |\n|---|---|---|\n| A | 3 | keine |\n| B | 1 | D |\n| C | 2 | keine |\n| D | 4 | keine |",
+        "explanation": "B hat die höchste Priorität, hängt aber von D ab. Daher kommt zuerst D, dann B. Die übrigen folgen nach Priorität, zuerst C (2), dann A (3).",
+        "options": [
+          "D, C, B, A",
+          "B, C, A, D",
+          "D, B, C, A",
+          "B, D, C, A"
+        ],
+        "skillLabel": "Priorisierung von Testfällen"
+      },
+      "ISTQB-T1-036": {
+        "stem": "Wer bietet beim Test einer Komponente die größte Unabhängigkeit?",
+        "explanation": "Externe Tester bieten sehr hohe Unabhängigkeit. Ein Tester aus einem anderen Team derselben Organisation bietet hohe, ein Teamkollege gewisse und der Autor selbst keine Unabhängigkeit.",
+        "options": [
+          "Ein Tester aus einem anderen Team",
+          "Der Entwickler der Komponente",
+          "Ein Kollege aus dem Team des Autors",
+          "Ein externes Testunternehmen"
+        ],
+        "skillLabel": "Unabhängigkeit des Testens"
+      },
+      "ISTQB-T1-037": {
+        "stem": "Ein Dokumentenprozess hat die folgenden gültigen Übergänge. Wie viele jeweils im Zustand „Entwurf“ beginnende Ereignisfolgen sind für 100 % Überdeckung der gültigen Übergänge mindestens nötig?\n\n| Von | Ereignis | Nach |\n|---|---|---|\n| Entwurf | einreichen | In Prüfung |\n| In Prüfung | ablehnen | Entwurf |\n| In Prüfung | genehmigen | Genehmigt |\n| Genehmigt | veröffentlichen | Veröffentlicht |",
+        "explanation": "Eine Folge und damit ein Testfall deckt alle vier Übergänge ab. Man reicht ein, lehnt ab, reicht erneut ein, genehmigt und veröffentlicht. Ein Testfall kann mehrere Übergänge abdecken und tut dies meist auch.",
+        "options": [
+          "1",
+          "2",
+          "3",
+          "4"
+        ],
+        "skillLabel": "Zustandsübergangstest"
+      },
+      "ISTQB-T1-038": {
+        "stem": "Welche Testart prüft, ob eine Suche binnen zwei Sekunden Ergebnisse liefert?",
+        "explanation": "Die Antwortzeit gehört zur Performanzeffizienz, einem nicht-funktionalen Qualitätsmerkmal. Sie beschreibt, wie gut das System seine Aufgabe erfüllt.",
+        "options": [
+          "Funktionaler Test",
+          "Nicht-funktionaler Test",
+          "White-Box-Test",
+          "Komponentenintegrationstest"
+        ],
+        "skillLabel": "Testarten"
+      },
+      "ISTQB-T1-039": {
+        "stem": "Welche Testfälle schreibt das Team bei ATDD üblicherweise zuerst?",
+        "explanation": "Zuerst bestätigen positive ATDD-Testfälle typischerweise korrektes Verhalten ohne Fehler. Es folgen Negativtests und dann nicht-funktionale Merkmale. Die Tests sollten innerhalb der Story bleiben.",
+        "options": [
+          "Positivfälle für erwartetes Verhalten",
+          "Nicht-funktionale Performanztestfälle",
+          "Fälle über die Story hinaus",
+          "Negativfälle für jede Fehlerbedingung"
+        ],
+        "skillLabel": "ATDD"
+      },
+      "ISTQB-T1-040": {
+        "stem": "Was ist ein Risiko der Testautomatisierung?",
+        "explanation": "Risiken sind unrealistische Erwartungen, ungenaue Schätzungen, zu großes Vertrauen ins Werkzeug und Abhängigkeit von einem Anbieter, der das Werkzeug einstellen oder schlechten Support leisten kann. Die übrigen Punkte sind Vorteile.",
+        "options": [
+          "Weniger einfache menschliche Fehlhandlungen",
+          "Schnelleres Feedback zu Änderungen",
+          "Abhängigkeit vom Werkzeuganbieter",
+          "Objektivere Überdeckungswerte"
+        ],
+        "skillLabel": "Nutzen und Risiken der Automatisierung"
+      },
+      "ISTQB-T2-001": {
+        "stem": "Bei einer quantitativen Risikobewertung beträgt die Eintrittswahrscheinlichkeit 0,25 und das Schadensausmaß 40. Wie hoch ist die Risikostufe?",
+        "explanation": "Quantitativ ergibt sich die Risikostufe aus Eintrittswahrscheinlichkeit mal Schadensausmaß. 0,25 × 40 = 10. Eine Division ergäbe 160.",
+        "options": [
+          "0,25",
+          "10",
+          "40",
+          "160"
+        ],
+        "skillLabel": "Produktrisikoanalyse"
+      },
+      "ISTQB-T2-002": {
+        "stem": "Welcher Ansatz beschreibt gewünschtes Verhalten durch natürlichsprachliche Fälle, meist im Format Gegeben/Wenn/Dann?",
+        "explanation": "BDD beschreibt gewünschtes Verhalten in einfacher, für Stakeholder verständlicher natürlicher Sprache, meist im Format Gegeben/Wenn/Dann. Anschließend werden die Fälle in ausführbare Tests überführt.",
+        "options": [
+          "FDD",
+          "DDD",
+          "TDD",
+          "BDD"
+        ],
+        "skillLabel": "Test-First-Ansätze"
+      },
+      "ISTQB-T2-003": {
+        "stem": "Eine Komponente enthält 40 ausführbare Anweisungen. Test A führt 28 aus, Test B 30. Davon führen beide 22 aus. Welche Anweisungsüberdeckung erreichen A und B zusammen?",
+        "explanation": "Zusammen führen die Tests 28 + 30 − 22 = 36 verschiedene Anweisungen aus. 36 / 40 = 90 %. A allein erreicht 70 %, B allein 75 %.",
+        "options": [
+          "55 %",
+          "70 %",
+          "75 %",
+          "90 %"
+        ],
+        "skillLabel": "Anweisungstest"
+      },
+      "ISTQB-T2-004": {
+        "stem": "Im Betrieb gehen die meisten gemeldeten Fehlerwirkungen auf 3 von 40 Modulen einer Anwendung zurück. Welchen Grundsatz veranschaulicht das?",
+        "explanation": "Meist enthält eine kleine Anzahl von Komponenten die meisten Fehlerzustände. Das ist ein Beispiel für das Pareto-Prinzip. Vermutete und beobachtete Häufungen fließen in risikobasiertes Testen ein.",
+        "options": [
+          "Tests nutzen sich ab.",
+          "Testen ist kontextabhängig.",
+          "Fehlerzustände treten gehäuft auf.",
+          "Frühes Testen spart Zeit und Geld."
+        ],
+        "skillLabel": "Grundsätze des Testens"
+      },
+      "ISTQB-T2-005": {
+        "stem": "Welche Kategorie von Testverfahren hängt am stärksten vom Können der Tester ab und ergänzt die übrigen?",
+        "explanation": "Erfahrungsbasierte Verfahren nutzen Wissen und Erfahrung der Tester. Ihre Wirksamkeit hängt daher stark vom Können ab. Sie können Fehlerzustände finden, die Black-Box- und White-Box-Verfahren entgehen.",
+        "options": [
+          "Erfahrungsbasiert",
+          "Spezifikationsbasiert",
+          "Strukturbasiert",
+          "Kollaborationsbasiert"
+        ],
+        "skillLabel": "Kategorien von Testverfahren"
+      },
+      "ISTQB-T2-006": {
+        "stem": "Welche Aussage über eine Inspektion trifft zu?",
+        "explanation": "Die Inspektion ist die formalste Reviewart und folgt dem vollständigen Prozess. Der Autor darf weder Reviewleiter noch Protokollant sein. Metriken werden erhoben.",
+        "options": [
+          "Der Autor leitet die Sitzung.",
+          "Der Autor darf kein Protokollant sein.",
+          "Sie erfordert keine dokumentierten Ergebnisse.",
+          "Individuelle Vorbereitung ist optional."
+        ],
+        "skillLabel": "Reviewarten"
+      },
+      "ISTQB-T2-007": {
+        "stem": "In früheren Projekten lag das Verhältnis von Entwicklungs- zu Testaufwand konstant bei 5:2. Jetzt wird die Entwicklung auf 750 Personentage geschätzt. Wie viele Personentage beträgt der geschätzte Testaufwand?",
+        "explanation": "Der Testaufwand beträgt 2/5 des Entwicklungsaufwands. 750 × 2 / 5 = 300 Personentage. 1875 ergibt sich beim Umkehren des Verhältnisses, 214 bei Verwendung der insgesamt sieben Teile als Nenner.",
+        "options": [
+          "150",
+          "214",
+          "300",
+          "1875"
+        ],
+        "skillLabel": "Schätzverfahren"
+      },
+      "ISTQB-T2-008": {
+        "stem": "Wie heißt der laufende Abgleich aller Testaktivitäten mit dem Plan?",
+        "explanation": "Die Testüberwachung prüft alle Testaktivitäten und vergleicht den tatsächlichen Fortschritt mit dem Plan. Die Teststeuerung ergreift die nötigen Maßnahmen zum Erreichen der Testziele.",
+        "options": [
+          "Teststeuerung",
+          "Testanalyse",
+          "Testabschluss",
+          "Testüberwachung"
+        ],
+        "skillLabel": "Testaktivitäten"
+      },
+      "ISTQB-T2-009": {
+        "stem": "Was ist ein Produktrisiko?",
+        "explanation": "Produktrisiken betreffen Qualitätsmerkmale des Produkts, etwa schlechte Antwortzeiten oder fehlerhafte Funktionalität. Personalmangel, schlechte Schätzungen und verspätete Umgebungen sind Projektrisiken.",
+        "options": [
+          "Zu wenige Tester",
+          "Unzureichende Antwortzeit",
+          "Ungenaue Aufwandsschätzungen",
+          "Verspätete Testumgebung"
+        ],
+        "skillLabel": "Projekt- und Produktrisiken"
+      },
+      "ISTQB-T2-010": {
+        "stem": "Welchen Vorteil hat DevOps für das Testen?",
+        "explanation": "DevOps liefert schnell Feedback zur Codequalität und dazu, ob Änderungen bestehenden Code beeinträchtigen. Manuelle Tests aus Benutzersicht bleiben nötig. Die Pipeline muss aufgebaut und gepflegt werden.",
+        "options": [
+          "Insgesamt weniger Komponententests nötig",
+          "Keine Pipeline zu warten",
+          "Schnelles Feedback zur Codequalität",
+          "Keinerlei manuelle Tests"
+        ],
+        "skillLabel": "DevOps und Testen"
+      },
+      "ISTQB-T2-011": {
+        "stem": "Was ist eine Schwäche des White-Box-Tests?",
+        "explanation": "Fehlt die Umsetzung einer Anforderung, kann dieser Auslassungsfehler dem White-Box-Test entgehen. Seine Stärke ist die Anwendbarkeit auch bei unklarer oder veralteter Spezifikation.",
+        "options": [
+          "Er benötigt eine vollständige Spezifikation.",
+          "Er liefert kein Überdeckungsmaß.",
+          "Er ist beim statischen Test völlig unbrauchbar.",
+          "Er kann nicht umgesetzte Anforderungen übersehen."
+        ],
+        "skillLabel": "Nutzen von White-Box-Tests"
+      },
+      "ISTQB-T2-012": {
+        "stem": "Was ist ein typisches Testziel?",
+        "explanation": "Vertrauen in die Qualität des Testobjekts aufzubauen ist ein typisches Testziel. Fehlerzustände zu beseitigen gehört zum Debugging. Testen kann nie beweisen, dass keine Fehlerzustände mehr vorliegen.",
+        "options": [
+          "Vertrauen in die Qualität aufbauen",
+          "Anforderungen schreiben",
+          "Fehlerzustände aus dem Code entfernen",
+          "Verbleibende Fehlerfreiheit beweisen"
+        ],
+        "skillLabel": "Testziele"
+      },
+      "ISTQB-T2-013": {
+        "stem": "Die Zahlungsart hat drei Klassen (Karte, Gutschein, Bargeld), der Versand zwei (Standard, Express). Wie viele Testfälle sind für die Each-Choice-Überdeckung mindestens nötig?",
+        "explanation": "Für Each Choice muss jede Klasse jeder Menge mindestens einmal geprüft werden. Alle Kombinationen sind nicht erforderlich. Drei Tests können je eine andere Zahlungsart und zusammen beide Versandarten nutzen. Drei ist daher das Minimum.",
+        "options": [
+          "3",
+          "4",
+          "5",
+          "6"
+        ],
+        "skillLabel": "Äquivalenzklassenbildung"
+      },
+      "ISTQB-T2-014": {
+        "stem": "Was ist ein Beispiel für eine Anweisung der Teststeuerung?",
+        "explanation": "Die Teststeuerung leitet aus Überwachungsdaten Anweisungen ab, etwa bei Eintritt eines Risikos Tests neu zu priorisieren, den Zeitplan anzupassen oder Ressourcen aufzustocken.",
+        "options": [
+          "Tatsächliche Ergebnisse protokollieren",
+          "Fehlerdichte berechnen",
+          "Tests neu priorisieren",
+          "Wiederverwendbare Testmittel archivieren"
+        ],
+        "skillLabel": "Testüberwachung und Teststeuerung"
+      },
+      "ISTQB-T2-015": {
+        "stem": "Welches Arbeitsergebnis ist für statische Tests ungeeignet?",
+        "explanation": "Fast jedes Arbeitsergebnis lässt sich statisch testen. Ausgenommen sind für Menschen schwer verständliche Ergebnisse, die auch Werkzeuge nicht analysieren sollen, etwa ausführbare Fremdprogramme aus rechtlichen Gründen.",
+        "options": [
+          "Ein Product-Backlog-Eintrag",
+          "Ausführbarer Code eines Drittanbieters",
+          "Eine Test-Charta für eine Sitzung",
+          "Ein Liefervertrag"
+        ],
+        "skillLabel": "Arbeitsergebnisse für statische Tests"
+      },
+      "ISTQB-T2-016": {
+        "stem": "Zu welchem Testquadranten gehören exploratives Testen, Gebrauchstauglichkeitstests und Benutzerabnahmetests?",
+        "explanation": "Q3 ist fachlich ausgerichtet und bewertet das Produkt kritisch. Explorative Tests, Gebrauchstauglichkeitstests und Benutzerabnahmetests sind benutzerorientiert und oft manuell. Q4 umfasst die übrigen nicht-funktionalen Tests.",
+        "options": [
+          "Q1",
+          "Q2",
+          "Q3",
+          "Q4"
+        ],
+        "skillLabel": "Testquadranten"
+      },
+      "ISTQB-T2-017": {
+        "stem": "Wer führt normalerweise Komponententests durch?",
+        "explanation": "Entwickler führen Komponententests normalerweise in ihren Entwicklungsumgebungen aus, häufig mit Testrahmen oder Unit-Test-Frameworks.",
+        "options": [
+          "Betriebspersonal",
+          "Fachanwender",
+          "Ein unabhängiges Testteam",
+          "Entwickler"
+        ],
+        "skillLabel": "Teststufen"
+      },
+      "ISTQB-T2-018": {
+        "stem": "Welches Testverfahren lässt sich durch Fehlerangriffe (Fault Attacks) umsetzen?",
+        "explanation": "Bei einem Fehlerangriff erstellt oder beschafft der Tester eine Liste möglicher Fehlhandlungen, Fehlerzustände und Fehlerwirkungen und entwirft Tests zu deren Aufdeckung. Das ist eine Form der intuitiven Testfallermittlung.",
+        "options": [
+          "Intuitive Testfallermittlung",
+          "Checklistenbasiertes Testen",
+          "Äquivalenzklassenbildung",
+          "Exploratives Testen"
+        ],
+        "skillLabel": "Intuitive Testfallermittlung"
+      },
+      "ISTQB-T2-019": {
+        "stem": "Eine Retrospektive zeigt, dass Entwickler wegen enger Fristen Eingabeprüfungen ausließen. Daraus entstanden mehrere Fehlerzustände. Was sind die engen Fristen?",
+        "explanation": "Eine Grundursache ist der grundlegende Auslöser eines Problems, etwa die Situation, die zu einer Fehlhandlung führt. Ihre Beseitigung kann ähnliche Fehlerzustände verhindern. Jede ausgelassene Prüfung steht für eine Fehlhandlung. Die daraus entstandenen Mängel sind Fehlerzustände.",
+        "options": [
+          "Eine Grundursache",
+          "Ein Fehlerzustand",
+          "Ein Projektrisiko",
+          "Eine Fehlerwirkung"
+        ],
+        "skillLabel": "Fehlhandlung, Fehlerzustand, Fehlerwirkung"
+      },
+      "ISTQB-T2-020": {
+        "stem": "Was kann ein Team bewerten, wenn es Testergebnisse zu Risiken zurückverfolgt?",
+        "explanation": "Durch Verfolgbarkeit der Testergebnisse zu Risiken lässt sich die Höhe des Restrisikos im Testobjekt bewerten. Die Verfolgbarkeit von Testfällen zu Anforderungen zeigt die Anforderungsüberdeckung.",
+        "options": [
+          "Den Testaufwand des nächsten Releases",
+          "Die Kosten jedes Fehlerzustands",
+          "Die Höhe des Restrisikos",
+          "Die Produktivität der Entwickler"
+        ],
+        "skillLabel": "Verfolgbarkeit"
+      },
+      "ISTQB-T2-021": {
+        "stem": "Ein Passwort muss 8 bis 20 Zeichen lang sein. Welche Längen erreichen bei der 3-Wert-Grenzwertanalyse an beiden Grenzen der gültigen Klasse 100 % Überdeckung?",
+        "explanation": "Die 3-Wert-Grenzwertanalyse betrachtet je Grenzwert drei Überdeckungselemente, den Wert selbst und beide Nachbarn. Für 8 sind es 7, 8 und 9, für 20 sind es 19, 20 und 21. Die Menge 7, 8, 20, 21 entspricht der 2-Wert-Grenzwertanalyse.",
+        "options": [
+          "7, 8, 20, 21",
+          "7, 8, 9, 19, 20, 21",
+          "6, 7, 8, 20, 21, 22",
+          "8, 9, 19, 20"
+        ],
+        "skillLabel": "Grenzwertanalyse"
+      },
+      "ISTQB-T2-022": {
+        "stem": "Was wird aus einem zum Test freigegebenen Konfigurationselement?",
+        "explanation": "Ein freigegebenes Konfigurationselement wird zur Baseline. Änderungen sind dann nur über ein formales Änderungskontrollverfahren möglich. Man kann zu einer früheren Baseline zurückkehren.",
+        "options": [
+          "Eine Testbasis",
+          "Eine Testbedingung",
+          "Ein Releasehinweis",
+          "Eine Baseline"
+        ],
+        "skillLabel": "Konfigurationsmanagement"
+      },
+      "ISTQB-T2-023": {
+        "stem": "Was empfiehlt sich vor einem Regressionstest, um dessen Umfang festzulegen?",
+        "explanation": "Die Auswirkungsanalyse zeigt, welche Teile der Software eine Änderung betreffen könnte. Das bestimmt den Umfang der Regressionstests.",
+        "options": [
+          "Eine Retrospektive",
+          "Eine Grundursachenanalyse",
+          "Eine Auswirkungsanalyse",
+          "Eine Risikoakzeptanz"
+        ],
+        "skillLabel": "Fehlernachtest und Regressionstest"
+      },
+      "ISTQB-T2-024": {
+        "stem": "Wofür steht das E in INVEST, den Kriterien für gute User-Storys?",
+        "explanation": "Gute User-Storys sind unabhängig (Independent), verhandelbar (Negotiable), wertvoll (Valuable), schätzbar (Estimable), klein (Small) und testbar (Testable).",
+        "options": [
+          "Estimable (schätzbar)",
+          "Efficient (effizient)",
+          "Essential (wesentlich)",
+          "Explicit (ausdrücklich)"
+        ],
+        "skillLabel": "Gemeinsames Verfassen von User-Storys"
+      },
+      "ISTQB-T2-025": {
+        "stem": "Was ist ein Erfolgsfaktor für Reviews?",
+        "explanation": "Kleine Abschnitte helfen den Gutachtern, konzentriert zu bleiben. Die Bewertung der Teilnehmer darf nie ein Ziel sein. Gutachter benötigen ausreichend Vorbereitungszeit.",
+        "options": [
+          "Das gesamte Dokument auf einmal prüfen",
+          "In kleinen Abschnitten prüfen",
+          "Die Vorbereitungszeit kürzen",
+          "Die Teilnehmer bewerten"
+        ],
+        "skillLabel": "Erfolgsfaktoren für Reviews"
+      },
+      "ISTQB-T2-026": {
+        "stem": "Was gehört typischerweise in ein Testkonzept?",
+        "explanation": "Ein Testkonzept umfasst typischerweise Kontext, Annahmen und Einschränkungen, Stakeholder, Kommunikation, Risikoregister, Testvorgehen, Budget und Zeitplan. Testprotokolle und Fehlerberichte entstehen bei der Durchführung.",
+        "options": [
+          "Die Fehlerberichte",
+          "Die Sitzungsprotokolle der Testsitzungen",
+          "Die Testprotokolle",
+          "Das Risikoregister"
+        ],
+        "skillLabel": "Testkonzept"
+      },
+      "ISTQB-T2-027": {
+        "stem": "Welches Ziel verfolgt ein Fehlerbericht?",
+        "explanation": "Fehlerberichte liefern genügend Informationen zur Fehlerbehebung, ermöglichen die Verfolgung der Qualität des Arbeitsergebnisses und geben Anregungen zur Verbesserung des Entwicklungs- und Testprozesses.",
+        "options": [
+          "Das Testprotokoll ersetzen",
+          "Die Qualität des Arbeitsergebnisses verfolgen",
+          "Den Verursacher des Fehlers festhalten",
+          "Den Testaufwand schätzen"
+        ],
+        "skillLabel": "Fehlerbericht"
+      },
+      "ISTQB-T2-028": {
+        "stem": "Warum sind Kommunikationsfähigkeiten für Tester besonders wichtig?",
+        "explanation": "Tester überbringen oft schlechte Nachrichten. Testergebnisse können als Kritik am Produkt und seinem Autor aufgefasst werden. Konstruktiv kommunizierte Fehlerzustände akzeptiert das Team leichter.",
+        "options": [
+          "Tester schreiben den Großteil des Codes.",
+          "Reviews brauchen einen Moderator.",
+          "Ergebnisse können als Kritik empfunden werden.",
+          "Fehlerberichte müssen mündlich erfolgen."
+        ],
+        "skillLabel": "Allgemeine Fähigkeiten"
+      },
+      "ISTQB-T2-029": {
+        "stem": "Eine Geschäftsregel hängt von drei booleschen Bedingungen ab. Eine Kombination ist unmöglich. Wie viele Spalten müssen für 100 % Entscheidungstabellenüberdeckung geprüft werden?",
+        "explanation": "Drei boolesche Bedingungen ergeben 2 × 2 × 2 = 8 Kombinationen. Überdeckungselemente sind die Spalten mit möglichen Kombinationen, also 8 − 1 = 7 Spalten.",
+        "options": [
+          "3",
+          "6",
+          "7",
+          "8"
+        ],
+        "skillLabel": "Entscheidungstabellentest"
+      },
+      "ISTQB-T2-030": {
+        "stem": "Wo hält man die Ergebnisse einer Retrospektive normalerweise fest?",
+        "explanation": "Ergebnisse der Retrospektive sollten dokumentiert werden und sind normalerweise Teil des Testabschlussberichts. Die empfohlenen Verbesserungen müssen anschließend nachverfolgt werden.",
+        "options": [
+          "Im Testabschlussbericht",
+          "Im Testkonzept der nächsten Iteration",
+          "Im Fehlerprotokoll",
+          "Im Testkonzept"
+        ],
+        "skillLabel": "Retrospektiven"
+      },
+      "ISTQB-T2-031": {
+        "stem": "Was bezeichnet „Confirmation“ bei den drei C einer User-Story?",
+        "explanation": "Die drei C sind Card (das Medium), Conversation (das Gespräch über die Nutzung der Software) und Confirmation (die Akzeptanzkriterien).",
+        "options": [
+          "Das Gespräch über die Nutzung",
+          "Die Freigabe durch den Product Owner",
+          "Die Karte oder den Eintrag auf dem Board",
+          "Die Akzeptanzkriterien"
+        ],
+        "skillLabel": "Gemeinsames Verfassen von User-Storys"
+      },
+      "ISTQB-T2-032": {
+        "stem": "Ein Team nutzt Container, damit alle Tester eine identische Umgebung erhalten. Welche Art von Werkzeugunterstützung ist das?",
+        "explanation": "Virtuelle Maschinen und Containerwerkzeuge unterstützen Skalierbarkeit und standardisierte Bereitstellung. Testmanagementwerkzeuge verwalten Anforderungen, Tests und Fehlerzustände.",
+        "options": [
+          "Zusammenarbeit",
+          "Testentwurf und Testrealisierung",
+          "Standardisierung der Bereitstellung",
+          "Testmanagement"
+        ],
+        "skillLabel": "Werkzeugunterstützung"
+      },
+      "ISTQB-T2-033": {
+        "stem": "Auf welche Aktivitäten konzentriert sich die Testrolle hauptsächlich?",
+        "explanation": "Die Testrolle deckt die technischen Aufgaben Testanalyse, Testentwurf, Testrealisierung und Testdurchführung ab. Die Testmanagementrolle konzentriert sich auf Planung, Überwachung, Steuerung und Abschluss.",
+        "options": [
+          "Von der Testanalyse bis zur Testdurchführung",
+          "Releaseplanung und Budgetierung",
+          "Planung, Überwachung, Steuerung und Abschluss",
+          "Debugging und Fehlerbehebung"
+        ],
+        "skillLabel": "Rollen beim Testen"
+      },
+      "ISTQB-T2-034": {
+        "stem": "Was hilft frühes und häufiges Feedback der Stakeholder zu verhindern?",
+        "explanation": "Häufiges Feedback der Stakeholder beugt Missverständnissen bei Anforderungen vor und hilft, Änderungen früher zu verstehen und umzusetzen. Das vermeidet teure Nacharbeit.",
+        "options": [
+          "Häufungen von Fehlerzuständen",
+          "Jede Art von Regression",
+          "Den Bedarf an Endekriterien",
+          "Missverständnisse bei Anforderungen"
+        ],
+        "skillLabel": "Feedback von Stakeholdern"
+      },
+      "ISTQB-T2-035": {
+        "stem": "Was tut ein Tester typischerweise bei der Iterationsplanung?",
+        "explanation": "Bei der Iterationsplanung beteiligen sich Tester an der detaillierten Risikoanalyse der Storys, beurteilen die Testbarkeit, zerlegen Storys in Aufgaben, insbesondere Testaufgaben, und schätzen deren Testaufwand.",
+        "options": [
+          "Den Releasetermin festlegen",
+          "Storys in Testaufgaben aufteilen",
+          "Das Product Backlog des Releases festlegen",
+          "Den Code für jede Story schreiben"
+        ],
+        "skillLabel": "Iterations- und Releaseplanung"
+      },
+      "ISTQB-T2-036": {
+        "stem": "Wer ist beim Whole-Team-Ansatz für Qualität verantwortlich?",
+        "explanation": "Beim Whole-Team-Ansatz kann jedes Mitglied mit den nötigen Fähigkeiten jede Aufgabe übernehmen. Alle sind für Qualität verantwortlich.",
+        "options": [
+          "Der Product Owner",
+          "Allein die Tester",
+          "Die Leitung der Qualitätssicherung",
+          "Alle im Team"
+        ],
+        "skillLabel": "Whole-Team-Ansatz"
+      },
+      "ISTQB-T2-037": {
+        "stem": "Eine Pumpe hat die drei Zustände und drei Ereignisse der folgenden Zustandstabelle. Leere Zellen kennzeichnen ungültige Übergänge. Wie viele Überdeckungselemente gibt es für die Überdeckung aller Übergänge?\n\n| Zustand | starten | stoppen | Störung |\n|---|---|---|---|\n| Aus | Läuft | | |\n| Läuft | | Aus | Fehler |\n| Fehler | | Aus | |",
+        "explanation": "Die Überdeckung aller Übergänge zählt jede Zelle der Zustandstabelle. Vier gültige und fünf ungültige Übergänge ergeben 3 × 3 = 9. Für die Überdeckung nur der gültigen Übergänge genügen vier.",
+        "options": [
+          "3",
+          "4",
+          "5",
+          "9"
+        ],
+        "skillLabel": "Zustandsübergangstest"
+      },
+      "ISTQB-T2-038": {
+        "stem": "Eine Anwendung wird außer Betrieb genommen, ihre Daten müssen aber jahrelang aufbewahrt werden. Welche Tests können nötig sein?",
+        "explanation": "Bei langer Aufbewahrungsfrist kann die Außerbetriebnahme Tests der Datenarchivierung erfordern. Auch die Verfahren zur Wiederherstellung und zum Abruf für einen späteren Bedarf können zu testen sein.",
+        "options": [
+          "Tests der Datenarchivierung und des Datenabrufs",
+          "Komponentenintegrationstests",
+          "Gebrauchstauglichkeitstests neuer Bildschirmmasken",
+          "Lasttests des Altsystems"
+        ],
+        "skillLabel": "Wartungstest"
+      },
+      "ISTQB-T2-039": {
+        "stem": "Welches Format haben Akzeptanzkriterien in der Form Gegeben/Wenn/Dann?",
+        "explanation": "Gängig sind das szenarioorientierte Format wie Gegeben/Wenn/Dann bei BDD und das regelorientierte Format wie eine stichpunktartige Prüfliste oder eine Eingabe-Ausgabe-Tabelle.",
+        "options": [
+          "Eingabe-Ausgabe-Tabelle",
+          "Freitextnotizen",
+          "Szenarioorientiert",
+          "Regelorientiert"
+        ],
+        "skillLabel": "Akzeptanzkriterien"
+      },
+      "ISTQB-T2-040": {
+        "stem": "Ein verteiltes Team arbeitet über mehrere Zeitzonen hinweg. Wie lässt sich der Teststatus hier eventuell am besten vermitteln?",
+        "explanation": "Formellere Kommunikation kann für verteilte Teams geeigneter sein, wenn Entfernung oder Zeitunterschiede den direkten persönlichen Kontakt begrenzen.",
+        "options": [
+          "Gar keine Statusberichte",
+          "Formellere Kommunikation",
+          "Nur Chatnachrichten",
+          "Nur tägliche mündliche Meldungen"
+        ],
+        "skillLabel": "Kommunikation des Teststatus"
+      },
+      "ISTQB-D-001": {
+        "stem": "Ein System besteht alle Tests der spezifizierten Anforderungen, doch die Benutzer lehnen es als ungeeignet für ihre Arbeit ab. Welcher Grundsatz trifft zu?",
+        "explanation": "Selbst nach Prüfung aller spezifizierten Anforderungen und Behebung aller Fehlerzustände kann das System die Benutzerbedürfnisse verfehlen. Neben Verifizierung ist auch Validierung nötig.",
+        "options": [
+          "Trugschluss der Fehlerfreiheit",
+          "Vollständiges Testen ist unmöglich.",
+          "Fehlerzustände treten gehäuft auf.",
+          "Frühes Testen spart Zeit und Geld."
+        ],
+        "skillLabel": "Grundsätze des Testens"
+      },
+      "ISTQB-D-002": {
+        "stem": "Welche Aufgabe gehört zum Testabschluss?",
+        "explanation": "Beim Testabschluss archiviert oder übergibt man später nutzbare Testmittel, fährt die Umgebung bis zum vereinbarten Zustand herunter und erstellt einen Abschlussbericht.",
+        "options": [
+          "Testumgebung aufbauen",
+          "Tatsächliche Ergebnisse protokollieren",
+          "Wiederverwendbare Testmittel archivieren",
+          "Testbedingungen ableiten"
+        ],
+        "skillLabel": "Testaktivitäten"
+      },
+      "ISTQB-D-003": {
+        "stem": "Wann können dynamische Tests in einem sequenziellen Modell wie dem V-Modell üblicherweise beginnen?",
+        "explanation": "In sequenziellen Modellen entsteht ausführbarer Code meist später, sodass dynamische Tests typischerweise erst dann beginnen können. Tester wirken zunächst an Anforderungsreviews, Analyse und Entwurf mit.",
+        "options": [
+          "Erst nach der Freigabe",
+          "In den späteren Phasen",
+          "Bevor Anforderungen vorliegen",
+          "In der ersten Phase"
+        ],
+        "skillLabel": "Einfluss des Softwareentwicklungslebenszyklus"
+      },
+      "ISTQB-D-004": {
+        "stem": "Bei welcher Reviewaktivität werden Umfang, Endekriterien und Zeitrahmen festgelegt?",
+        "explanation": "Die Planung legt den Umfang des Reviews fest. Dazu gehören Zweck, Arbeitsergebnis, Qualitätsmerkmale, Schwerpunkte, Endekriterien, unterstützende Informationen, Aufwand und Zeitrahmen.",
+        "options": [
+          "Einleitung des Reviews",
+          "Individuelles Review",
+          "Behebung und Berichterstattung",
+          "Planung"
+        ],
+        "skillLabel": "Reviewprozess"
+      },
+      "ISTQB-D-005": {
+        "stem": "Was sind die Überdeckungselemente bei der Äquivalenzklassenbildung?",
+        "explanation": "Bei der Äquivalenzklassenbildung sind die Äquivalenzklassen einschließlich der ungültigen Klassen die Überdeckungselemente. Grenzwerte sind die Überdeckungselemente der Grenzwertanalyse.",
+        "options": [
+          "Die Entscheidungsregeln",
+          "Die Übergänge",
+          "Die Klassen",
+          "Die Grenzwerte"
+        ],
+        "skillLabel": "Äquivalenzklassenbildung"
+      },
+      "ISTQB-D-006": {
+        "stem": "Warum kann eine Division durch null trotz 100 % Anweisungsüberdeckung unentdeckt bleiben?",
+        "explanation": "Die Ausführung einer Anweisung deckt nicht jeden Fehlerzustand auf. Die Division durch null schlägt nur bei einem Nenner von null fehl und ist somit datenabhängig.",
+        "options": [
+          "Der Code wurde nicht kompiliert.",
+          "Die Zweigüberdeckung wurde nicht gemessen.",
+          "Eine Division ist keine Anweisung.",
+          "Der Fehler hängt von den Daten ab."
+        ],
+        "skillLabel": "Anweisungstest"
+      },
+      "ISTQB-D-007": {
+        "stem": "Eine Dreipunktschätzung ergibt optimistisch 5, am wahrscheinlichsten 11 und pessimistisch 29 Personenstunden. Wie viele Personenstunden beträgt die Standardabweichung nach SD = (b − a) / 6?",
+        "explanation": "SD = (29 − 5) / 6 = 24 / 6 = 4 Personenstunden. Der Schätzwert selbst beträgt (5 + 44 + 29) / 6 = 13. Das Ergebnis lautet also 13 ± 4.",
+        "options": [
+          "4",
+          "6",
+          "13",
+          "24"
+        ],
+        "skillLabel": "Schätzverfahren"
+      },
+      "ISTQB-D-008": {
+        "stem": "Aus welchen zwei Aktivitäten besteht die Risikoanalyse?",
+        "explanation": "Die Risikoanalyse umfasst Risikoidentifikation und Risikobewertung. Die Risikosteuerung umfasst Risikominderung und Risikoüberwachung.",
+        "options": [
+          "Risikosteuerung und Berichterstattung",
+          "Risikoidentifikation und Risikobewertung",
+          "Risikominderung und Risikoüberwachung",
+          "Risikoübertragung und Risikoakzeptanz"
+        ],
+        "skillLabel": "Risikomanagement"
+      },
+      "ISTQB-D-009": {
+        "stem": "Nach 500 bestandenen Tests erklärt ein Manager die Software für fehlerfrei. Welchen Grundsatz missachtet er?",
+        "explanation": "Testen kann die Anwesenheit von Fehlerzuständen zeigen, ihre Abwesenheit aber nicht beweisen. Es senkt lediglich die Wahrscheinlichkeit, dass Fehlerzustände unentdeckt bleiben.",
+        "options": [
+          "Testen zeigt die Anwesenheit von Fehlerzuständen.",
+          "Frühes Testen spart Zeit und Geld.",
+          "Testen ist kontextabhängig.",
+          "Fehlerzustände treten gehäuft auf."
+        ],
+        "skillLabel": "Grundsätze des Testens"
+      },
+      "ISTQB-D-010": {
+        "stem": "Was untersucht die Testanalyse an der Testbasis neben der Ermittlung testbarer Merkmale?",
+        "explanation": "Bei der Testanalyse werden Testbasis und Testobjekt auch auf mögliche Fehlerzustände untersucht und auf ihre Testbarkeit hin bewertet.",
+        "options": [
+          "Dauer der Testdurchführung",
+          "Fehlerzustände und Testbarkeit",
+          "Lizenzkosten für Werkzeuge",
+          "Das Können jedes Testers"
+        ],
+        "skillLabel": "Testaktivitäten"
+      },
+      "ISTQB-D-011": {
+        "stem": "Was bevorzugen agile Projekte beim Testen üblicherweise?",
+        "explanation": "Agile Ansätze rechnen während des gesamten Projekts mit Änderungen. Daher bevorzugen sie schlanke Dokumentation und weitgehende Automatisierung der Regressionstests. Manuelle Tests sind überwiegend erfahrungsbasiert.",
+        "options": [
+          "Schlanke Dokumentation, viel Automatisierung",
+          "Detaillierte Skripte, wenig Automatisierung",
+          "Formale Inspektionen jeder Story",
+          "Tests erst am Ende eines Releases"
+        ],
+        "skillLabel": "Einfluss des Softwareentwicklungslebenszyklus"
+      },
+      "ISTQB-D-012": {
+        "stem": "Was ist das Ziel der Einleitung eines Reviews?",
+        "explanation": "Die Einleitung stellt sicher, dass alle vorbereitet sind. Jeder Teilnehmer hat Zugriff auf das Arbeitsergebnis, versteht seine Rolle und erhält alles Nötige.",
+        "options": [
+          "Fehlerberichte werden verfasst.",
+          "Jeder Anomalie wird eine verantwortliche Person zugewiesen.",
+          "Alle haben, was sie zum Start benötigen.",
+          "Das Arbeitsergebnis wird formal abgenommen."
+        ],
+        "skillLabel": "Reviewprozess"
+      },
+      "ISTQB-D-013": {
+        "stem": "Ein Tester ermittelt fünf Äquivalenzklassen. Die Tests prüfen vier davon. Wie hoch ist die Äquivalenzklassenüberdeckung?",
+        "explanation": "Die Überdeckung ergibt sich aus der Anzahl geprüfter Klassen geteilt durch die Anzahl ermittelter Klassen. 4 / 5 = 80 %.",
+        "options": [
+          "20 %",
+          "75 %",
+          "80 %",
+          "100 %"
+        ],
+        "skillLabel": "Äquivalenzklassenbildung"
+      },
+      "ISTQB-D-014": {
+        "stem": "Wie viele Testfälle sind für 100 % Zweigüberdeckung dieses Codes mindestens nötig?\n\n$$\\begin{array}{l}\\texttt{IF a > 0 THEN}\\\\\\texttt{\\ \\ IF b > 0 THEN}\\\\\\texttt{\\ \\ \\ \\ x = 1}\\\\\\texttt{\\ \\ ENDIF}\\\\\\texttt{ENDIF}\\end{array}$$",
+        "explanation": "Die äußere Entscheidung muss einmal wahr und einmal falsch sein. Die innere wird nur bei wahrer äußerer Entscheidung erreicht. Die Tests (a > 0, b > 0), (a > 0, b <= 0) und (a <= 0) decken alle vier Ergebnisse ab. Drei Tests sind nötig.",
+        "options": [
+          "1",
+          "2",
+          "3",
+          "4"
+        ],
+        "skillLabel": "Zweigtest"
+      },
+      "ISTQB-D-015": {
+        "stem": "In den letzten drei Iterationen betrug der Testaufwand 18, 22 und 26 Personentage. Welche Schätzung ergibt die Extrapolation mit dem Mittelwert für die nächste Iteration?",
+        "explanation": "Der Mittelwert der letzten drei Iterationen beträgt (18 + 22 + 26) / 3 = 22 Personentage. Extrapolation nutzt frühe Messwerte aus dem laufenden Projekt und eignet sich für iterative Entwicklungslebenszyklen.",
+        "options": [
+          "18",
+          "22",
+          "26",
+          "66"
+        ],
+        "skillLabel": "Schätzverfahren"
+      },
+      "ISTQB-D-016": {
+        "stem": "Was ist das Ziel der Risikoüberwachung?",
+        "explanation": "Die Risikoüberwachung prüft die Wirksamkeit der Minderungsmaßnahmen, sammelt Informationen zur Verbesserung der Risikobewertung und erkennt neu entstehende Risiken.",
+        "options": [
+          "Eintrittswahrscheinlichkeit festlegen",
+          "Risiko auf Lieferanten oder Versicherer übertragen",
+          "Alle denkbaren Risiken auflisten",
+          "Wirksamkeit der Risikominderung prüfen"
+        ],
+        "skillLabel": "Produktrisikosteuerung"
+      },
+      "ISTQB-D-017": {
+        "stem": "Ein Formular hat 12 Felder mit jeweils Hunderten möglicher Werte. Was empfiehlt der Lehrplan anstelle der Prüfung aller Kombinationen?",
+        "explanation": "Vollständiges Testen ist nur in trivialen Fällen praktikabel. Testverfahren, Testfallpriorisierung und risikobasiertes Testen helfen, den Aufwand gezielt einzusetzen.",
+        "options": [
+          "Testen bis zur Fehlerfreiheit",
+          "Jedes Feld nur einmal testen",
+          "Jede mögliche Kombination automatisieren",
+          "Testverfahren, Priorisierung und Risikoorientierung"
+        ],
+        "skillLabel": "Grundsätze des Testens"
+      },
+      "ISTQB-D-018": {
+        "stem": "Wie heißt das Ergreifen der nötigen Maßnahmen zum Erreichen der Testziele?",
+        "explanation": "Die Teststeuerung nutzt Informationen aus der Testüberwachung für die Maßnahmen, die zum Erreichen der Testziele nötig sind.",
+        "options": [
+          "Testentwurf",
+          "Testplanung",
+          "Teststeuerung",
+          "Testüberwachung"
+        ],
+        "skillLabel": "Testaktivitäten"
+      },
+      "ISTQB-D-019": {
+        "stem": "Was ist in jedem Softwareentwicklungslebenszyklus eine bewährte Testpraktik?",
+        "explanation": "Jede Entwicklungsaktivität sollte eine entsprechende Testaktivität haben. So unterliegt die gesamte Entwicklungsarbeit der Qualitätskontrolle.",
+        "options": [
+          "Reviews erst nach der Freigabe",
+          "Testaktivitäten zu jeder Entwicklungsaktivität",
+          "Testbeginn erst nach Abschluss der gesamten Programmierung",
+          "Eine Teststufe für das gesamte System"
+        ],
+        "skillLabel": "Bewährte Testpraktiken"
+      },
+      "ISTQB-D-020": {
+        "stem": "Was protokollieren Gutachter beim individuellen Review?",
+        "explanation": "Beim individuellen Review wendet jeder Gutachter Reviewverfahren an und protokolliert alle festgestellten Anomalien, Empfehlungen und Fragen.",
+        "options": [
+          "Anomalien, Empfehlungen und Fragen",
+          "Ergebnisse der Testdurchführung",
+          "Nur vom Autor bestätigte Fehlerzustände",
+          "Den Zeitaufwand jedes Gutachters"
+        ],
+        "skillLabel": "Reviewprozess"
+      },
+      "ISTQB-D-021": {
+        "stem": "Welche Aussage über Äquivalenzklassen trifft zu?",
+        "explanation": "Klassen dürfen weder überlappen noch leer sein. Gültige und ungültige Klassen lassen sich für Eingaben, Ausgaben, interne Werte und mehr bilden. Ein Test je Klasse genügt.",
+        "options": [
+          "Sie dürfen sich nicht überschneiden.",
+          "Sie enthalten nur gültige Werte.",
+          "Jede benötigt zwei Testfälle.",
+          "Sie gelten nur für Eingaben."
+        ],
+        "skillLabel": "Äquivalenzklassenbildung"
+      },
+      "ISTQB-D-022": {
+        "stem": "Was ist ein bedingter Zweig?",
+        "explanation": "Bedingte Zweige entsprechen Entscheidungsergebnissen, etwa wahr oder falsch bei IF, einem Ergebnis von switch/case oder der Entscheidung, eine Schleife zu verlassen oder fortzusetzen. Geradliniger Code ergibt unbedingte Zweige.",
+        "options": [
+          "Zwei Anweisungen in geradlinigem Code",
+          "Die Entscheidung, eine Schleife zu verlassen oder fortzusetzen",
+          "Ein Aufruf einer Protokollierungsfunktion",
+          "Eine Wertzuweisung an eine Variable"
+        ],
+        "skillLabel": "Zweigtest"
+      },
+      "ISTQB-D-023": {
+        "stem": "Fachleute schätzen einzeln, diskutieren Schätzungen weit außerhalb der vereinbarten Spanne und schätzen erneut einzeln, bis sie sich einig sind. Welches Verfahren ist das?",
+        "explanation": "Breitband-Delphi ist ein iteratives Expertenverfahren. Die Beteiligten schätzen unabhängig voneinander, diskutieren Ausreißer und wiederholen den Vorgang bis zum Konsens.",
+        "options": [
+          "Dreipunktschätzung",
+          "Extrapolation",
+          "Breitband-Delphi",
+          "Verhältnisbasierte Schätzung"
+        ],
+        "skillLabel": "Schätzverfahren"
+      },
+      "ISTQB-D-024": {
+        "stem": "Wie ermittelt man bei der qualitativen Risikobewertung üblicherweise die Risikostufe?",
+        "explanation": "Beim qualitativen Ansatz lässt sich die Risikostufe mit einer Risikomatrix bestimmen. Beim quantitativen Ansatz multipliziert man Eintrittswahrscheinlichkeit und Schadensausmaß.",
+        "options": [
+          "Aus der Fehlerdichte",
+          "Aus der Testausführungszeit",
+          "Durch Multiplikation von Geldbeträgen",
+          "Mit einer Risikomatrix"
+        ],
+        "skillLabel": "Produktrisikoanalyse"
+      },
+      "ISTQB-D-025": {
+        "stem": "Ein Team testet ein Handyspiel und die Steuerung eines medizinischen Geräts ganz unterschiedlich. Welchen Grundsatz spiegelt das wider?",
+        "explanation": "Es gibt kein überall passendes Testvorgehen. Unterschiedliche Kontexte wie ein Spiel und ein sicherheitskritisches Gerät erfordern unterschiedliche Tests.",
+        "options": [
+          "Trugschluss der Fehlerfreiheit",
+          "Vollständiges Testen ist unmöglich.",
+          "Tests nutzen sich ab.",
+          "Testen ist kontextabhängig."
+        ],
+        "skillLabel": "Grundsätze des Testens"
+      },
+      "ISTQB-D-026": {
+        "stem": "Bei welcher Aktivität werden tatsächliche mit erwarteten Ergebnissen verglichen?",
+        "explanation": "Bei der Testdurchführung werden Tests ausgeführt, tatsächliche mit erwarteten Ergebnissen verglichen, Ergebnisse protokolliert und Anomalien analysiert.",
+        "options": [
+          "Testanalyse",
+          "Testdurchführung",
+          "Testentwurf",
+          "Testrealisierung"
+        ],
+        "skillLabel": "Testaktivitäten"
+      },
+      "ISTQB-D-027": {
+        "stem": "Wann sollten Testanalyse und Testentwurf für eine Teststufe beginnen?",
+        "explanation": "Testanalyse und Testentwurf einer Teststufe beginnen gemäß dem Grundsatz des frühen Testens in der zugehörigen Entwicklungsphase.",
+        "options": [
+          "Beim Testabschluss",
+          "Nach Fertigstellung des gesamten Codes dieser Stufe",
+          "In der entsprechenden Entwicklungsphase",
+          "Nach Behebung aller Fehlerzustände"
+        ],
+        "skillLabel": "Bewährte Testpraktiken"
+      },
+      "ISTQB-D-028": {
+        "stem": "Wann kann das im Review geprüfte Arbeitsergebnis abgenommen werden?",
+        "explanation": "Bei Behebung und Berichterstattung wird für jeden Fehlerzustand ein Fehlerbericht erstellt, um Korrekturmaßnahmen nachzuverfolgen. Sind die Endekriterien erfüllt, kann das Arbeitsergebnis abgenommen werden.",
+        "options": [
+          "Sobald die Endekriterien erfüllt sind",
+          "Wenn der Autor zustimmt",
+          "Unmittelbar nach der Reviewsitzung",
+          "Nach dem individuellen Review"
+        ],
+        "skillLabel": "Reviewprozess"
+      },
+      "ISTQB-D-029": {
+        "stem": "Auf welche Eingabe lässt sich die Grenzwertanalyse nicht anwenden?",
+        "explanation": "Die Grenzwertanalyse benötigt geordnete Klassen, damit Grenzen existieren. Eine Menge von Farben hat keine Ordnung und somit weder Minimum noch Maximum.",
+        "options": [
+          "Ein Geburtsdatum",
+          "Ein Preis in Cent",
+          "Die Auswahl einer Lackfarbe",
+          "Ein Liefertermin im Kalender"
+        ],
+        "skillLabel": "Grenzwertanalyse"
+      },
+      "ISTQB-D-030": {
+        "stem": "Wie lassen sich White-Box-Verfahren ohne Codeausführung einsetzen?",
+        "explanation": "White-Box-Verfahren lassen sich im statischen Test etwa bei Schreibtischtests von Code einsetzen. Sie eignen sich für noch nicht ausführbaren Code, Pseudocode und andere als Kontrollflussgraph darstellbare Logik.",
+        "options": [
+          "Bei Schreibtischtests im statischen Test",
+          "Durch Vergleich von Bildschirmmasken mit Mock-ups",
+          "Durch ein Review der Anforderungsspezifikation",
+          "Durch Prüfung der Formulierungen im Benutzerhandbuch"
+        ],
+        "skillLabel": "Nutzen von White-Box-Tests"
+      },
+      "ISTQB-D-031": {
+        "stem": "Von welchem Schätzverfahren ist Planning Poker eine Variante?",
+        "explanation": "Das in agilen Teams verbreitete Planning Poker ist eine Variante von Breitband-Delphi, bei der die Teilnehmer mit nummerierten Karten schätzen.",
+        "options": [
+          "Verhältnisbasierte Schätzung",
+          "Dreipunktschätzung",
+          "Extrapolation",
+          "Breitband-Delphi"
+        ],
+        "skillLabel": "Schätzverfahren"
+      },
+      "ISTQB-D-032": {
+        "stem": "Ein Unternehmen versichert sich gegen Verluste beim Ausfall seines Buchungssystems. Welche Risikoreaktion ist das?",
+        "explanation": "Nach der Analyse kann man ein Risiko durch Tests mindern, akzeptieren, übertragen oder mit einem Notfallplan absichern. Eine Versicherung überträgt das Risiko auf einen Dritten.",
+        "options": [
+          "Risikoüberwachung",
+          "Risikoübertragung",
+          "Risikoakzeptanz",
+          "Risikominderung"
+        ],
+        "skillLabel": "Produktrisikosteuerung"
+      },
+      "ISTQB-D-033": {
+        "stem": "Ein Review findet einen Fehlerzustand in einem Entwurfsdokument. Was umfasst das Debugging hier?",
+        "explanation": "Statische Tests finden Fehlerzustände direkt und können keine Fehlerwirkungen auslösen. Es gibt daher nichts zu reproduzieren oder zu diagnostizieren. Debugging beschränkt sich auf die Beseitigung des Fehlerzustands.",
+        "options": [
+          "Zuerst die Fehlerwirkung reproduzieren",
+          "Zuerst die Fehlerwirkung diagnostizieren",
+          "Nur den Fehlerzustand beseitigen",
+          "Zuerst Fehlernachtests ausführen"
+        ],
+        "skillLabel": "Testen und Debugging"
+      },
+      "ISTQB-D-034": {
+        "stem": "Bei welcher Aktivität werden üblicherweise Überdeckungselemente ermittelt?",
+        "explanation": "Im Testentwurf werden häufig Überdeckungselemente ermittelt, an denen sich die Testfalleingaben orientieren. Auch die Anforderungen an Testdaten und Testumgebung werden festgelegt.",
+        "options": [
+          "Testdurchführung",
+          "Testentwurf",
+          "Testabschluss",
+          "Testplanung"
+        ],
+        "skillLabel": "Testaktivitäten"
+      },
+      "ISTQB-D-035": {
+        "stem": "Welcher Ansatz leitet im Rahmen des Systementwurfs Tests aus Akzeptanzkriterien ab?",
+        "explanation": "Bei ATDD werden während des Systementwurfs Tests aus Akzeptanzkriterien abgeleitet und vor der Umsetzung des betreffenden Anwendungsteils geschrieben.",
+        "options": [
+          "BDD",
+          "TDD",
+          "XP",
+          "ATDD"
+        ],
+        "skillLabel": "Test-First-Ansätze"
+      },
+      "ISTQB-D-036": {
+        "stem": "Welche Reviewrolle entscheidet, was geprüft wird, und stellt Personal und Zeit bereit?",
+        "explanation": "Der Manager bestimmt den Prüfgegenstand und stellt Ressourcen wie Personal und Zeit bereit. Der Reviewleiter organisiert, wer wann beteiligt ist.",
+        "options": [
+          "Manager",
+          "Autor",
+          "Reviewleiter",
+          "Moderator"
+        ],
+        "skillLabel": "Rollen im Review"
+      },
+      "ISTQB-D-037": {
+        "stem": "Ein Paket darf in ganzen Kilogramm 1 bis 30 kg wiegen. Welcher Wert ist bei der 2-Wert-Grenzwertanalyse kein Überdeckungselement für die gültige Klasse?",
+        "explanation": "Die 2-Wert-Grenzwertanalyse betrachtet jede Grenze und den nächsten Nachbarn in der angrenzenden Klasse. Unten sind es 0 und 1, oben 30 und 31. Erst die 3-Wert-Grenzwertanalyse berücksichtigt 29 als Nachbarn.",
+        "options": [
+          "0",
+          "1",
+          "29",
+          "31"
+        ],
+        "skillLabel": "Grenzwertanalyse"
+      },
+      "ISTQB-D-038": {
+        "stem": "Was liefert ausschließliches Black-Box-Testen nicht?",
+        "explanation": "Black-Box-Tests allein messen keine Codeüberdeckung. White-Box-Überdeckungsmaße sind objektiv und zeigen, wo zusätzliche Tests die Überdeckung erhöhen würden.",
+        "options": [
+          "Einen Bezug zur Spezifikation",
+          "Tests der Benutzeroberfläche",
+          "Aus Geschäftsregeln abgeleitete Tests",
+          "Ein Maß für die tatsächliche Codeüberdeckung"
+        ],
+        "skillLabel": "Nutzen von White-Box-Tests"
+      },
+      "ISTQB-D-039": {
+        "stem": "Wie kann ein Team den Aufwand einer sehr großen Testaufgabe genauer schätzen?",
+        "explanation": "Schätzungen für kleine Aufgaben sind meist genauer als für große. Eine große Aufgabe lässt sich daher in kleinere Aufgaben zerlegen, die man einzeln schätzt.",
+        "options": [
+          "Erst nach Testende schätzen",
+          "Die Aufgabe in kleinere Aufgaben zerlegen",
+          "Den optimistischsten Wert verwenden",
+          "Einen festen Sicherheitspuffer addieren"
+        ],
+        "skillLabel": "Schätzverfahren"
+      },
+      "ISTQB-D-040": {
+        "stem": "Wie können Ergebnisse der Produktrisikoanalyse das Testen beeinflussen?",
+        "explanation": "Die Ergebnisse bestimmen Testumfang, Teststufen und Testarten, Verfahren und Überdeckung, Aufwand und Priorisierung. Sie zeigen auch, ob andere Maßnahmen außerhalb des Testens Risiken senken könnten.",
+        "options": [
+          "Sie legen Verfahren und Überdeckung fest.",
+          "Sie beheben besonders riskante Fehlerzustände.",
+          "Sie ersetzen das Testkonzept.",
+          "Sie machen Reviews überflüssig."
+        ],
+        "skillLabel": "Produktrisikoanalyse"
+      },
+      "ISTQB-D-041": {
+        "stem": "Wer sollte nach einer Fehlerbehebung vorzugsweise den Fehlernachtest durchführen?",
+        "explanation": "Am besten führt dieselbe Person wie beim ursprünglichen Test den Fehlernachtest durch. Sie weiß genau, wie sich die Fehlerwirkung gezeigt hat.",
+        "options": [
+          "Ein Benutzervertreter",
+          "Der Testmanager",
+          "Die Person, die den ursprünglichen Test ausgeführt hat",
+          "Der Entwickler, der den Fehlerzustand behoben hat"
+        ],
+        "skillLabel": "Testen und Debugging"
+      },
+      "ISTQB-D-042": {
+        "stem": "Wie werden die Hauptgruppen der Testaktivitäten üblicherweise durchgeführt?",
+        "explanation": "Auch wenn die Aktivitäten wie eine logische Abfolge aussehen, werden sie oft iterativ oder parallel umgesetzt und an System und Projekt angepasst.",
+        "options": [
+          "In beliebiger Reihenfolge nach Wunsch des Testers",
+          "Nur einmal je Projekt",
+          "Oft iterativ oder parallel",
+          "Immer in einer streng festgelegten Reihenfolge"
+        ],
+        "skillLabel": "Testaktivitäten"
+      },
+      "ISTQB-D-043": {
+        "stem": "Was ist beim Testen mit DevOps ein Risiko oder eine Herausforderung?",
+        "explanation": "DevOps erfordert die Definition und Einrichtung der Auslieferungspipeline sowie die Einführung und Pflege von CI/CD-Werkzeugen. Auch Automatisierung benötigt Ressourcen.",
+        "options": [
+          "Das Regressionsrisiko steigt.",
+          "Das Feedback zur Codequalität kommt langsamer.",
+          "Testumgebungen werden deutlich instabiler.",
+          "Die Pipeline muss definiert und aufgebaut werden."
+        ],
+        "skillLabel": "DevOps und Testen"
+      },
+      "ISTQB-D-044": {
+        "stem": "Welche Reviewrolle sammelt Anomalien und dokumentiert Entscheidungen der Reviewsitzung?",
+        "explanation": "Der Protokollant trägt die Anomalien der Gutachter zusammen und dokumentiert Reviewinformationen wie Entscheidungen und während der Sitzung neu gefundene Anomalien.",
+        "options": [
+          "Protokollant",
+          "Moderator",
+          "Gutachter",
+          "Reviewleiter"
+        ],
+        "skillLabel": "Rollen im Review"
+      },
+      "ISTQB-D-045": {
+        "stem": "Die Regel „if n >= 50“ wurde versehentlich als „if n = 50“ programmiert. Welcher Wert der 3-Wert-Grenzwertanalyse würde den Fehlerzustand aufdecken?",
+        "explanation": "Bei 51 ergibt der korrekte Code wahr und der fehlerhafte falsch. Der Test schlägt fehl. Bei 49 und 50 stimmen beide Versionen überein, sodass die 2-Wert-Grenzwertanalyse mit 49 und 50 den Fehler übersieht.",
+        "options": [
+          "48",
+          "49",
+          "50",
+          "51"
+        ],
+        "skillLabel": "Grenzwertanalyse"
+      },
+      "ISTQB-D-046": {
+        "stem": "Welches Wissen nutzt die intuitive Testfallermittlung?",
+        "explanation": "Die intuitive Testfallermittlung leitet mögliche Fehlhandlungen, Fehlerzustände und Fehlerwirkungen aus früherem Anwendungsverhalten, typischen Fehlhandlungen der Entwickler und Fehlerwirkungen ähnlicher Anwendungen ab.",
+        "options": [
+          "Projektbudget und Zeitplan",
+          "Häufige Fehlhandlungen von Entwicklern",
+          "Anzahl der Anweisungen im Code",
+          "Nur die formale Spezifikation"
+        ],
+        "skillLabel": "Intuitive Testfallermittlung"
+      },
+      "ISTQB-D-047": {
+        "stem": "Bei Priorisierung nach zusätzlicher Überdeckung wird Test A zuerst ausgeführt. Welcher Test folgt an zweiter Stelle?\n\n| Test | Überdeckte Anweisungen |\n|---|---|\n| A | 1, 2, 3, 4, 5, 6 |\n| B | 5, 6, 7, 8, 9 |\n| C | 1, 2, 3, 10 |\n| D | 7, 8, 9, 10 |",
+        "explanation": "Nach A ergänzt B die Anweisungen 7, 8 und 9 (drei neue), C nur 10 (eine) und D die Anweisungen 7, 8, 9 und 10 (vier). D bietet die größte zusätzliche Überdeckung und kommt daher als Zweites.",
+        "options": [
+          "Test B",
+          "Test D",
+          "B und D liegen gleichauf",
+          "Test C"
+        ],
+        "skillLabel": "Priorisierung von Testfällen"
+      },
+      "ISTQB-D-048": {
+        "stem": "Welche Werte kann die Eintrittswahrscheinlichkeit eines Risikos annehmen?",
+        "explanation": "Die Wahrscheinlichkeit, dass ein Risiko eintritt, ist größer als null und kleiner als eins.",
+        "options": [
+          "Größer als 0 und kleiner als 1",
+          "Jeden Wert von 1 bis 10",
+          "Jede ganzzahlige Anzahl von Ereignissen",
+          "Entweder genau 0 oder genau 1"
+        ],
+        "skillLabel": "Risikostufe"
+      },
+      "ISTQB-D-049": {
+        "stem": "Wie vertritt das Testen die Benutzer indirekt in einem Projekt?",
+        "explanation": "Tester sorgen dafür, dass ihr Verständnis der Benutzerbedürfnisse während der gesamten Entwicklung berücksichtigt wird. Eine repräsentative Gruppe echter Benutzer einzubeziehen ist meist zu teuer oder unpraktikabel.",
+        "options": [
+          "Benutzer genehmigen jeden Testfall.",
+          "Tester ersetzen alle Benutzerabnahmetests.",
+          "Tester behalten die Bedürfnisse der Benutzer im Blick.",
+          "Benutzer schreiben das Testkonzept."
+        ],
+        "skillLabel": "Notwendigkeit des Testens"
+      },
+      "ISTQB-D-050": {
+        "stem": "Welcher Kontextfaktor beeinflusst das Testvorgehen?",
+        "explanation": "Zu den Kontextfaktoren zählen Stakeholder, Teammitglieder, Fachdomäne einschließlich Kritikalität und Vorschriften, technische Faktoren, Projektbeschränkungen, organisatorische Faktoren, Entwicklungslebenszyklus und Werkzeuge.",
+        "options": [
+          "Die bevorzugte Werkzeugmarke des Testers",
+          "Die Nummerierung der Testfallkennungen",
+          "Die Schriftart der Testberichte",
+          "Die Kritikalität der Fachdomäne"
+        ],
+        "skillLabel": "Testprozess im Kontext"
+      },
+      "ISTQB-D-051": {
+        "stem": "Wie wirkt sich Shift Left üblicherweise auf Kosten und Aufwand aus?",
+        "explanation": "Shift Left kann anfangs zusätzliche Schulungen, Aufwand und Kosten erfordern. Später werden Einsparungen bei Aufwand und Kosten erwartet. Die Stakeholder müssen das Vorgehen mittragen.",
+        "options": [
+          "Testkosten entfallen.",
+          "Anfangs weniger, später mehr",
+          "Anfangs mehr, später weniger",
+          "Die Kosten verlagern sich in den Betrieb."
+        ],
+        "skillLabel": "Shift Left"
+      },
+      "ISTQB-D-052": {
+        "stem": "Welche Reviewrolle legt fest, wer teilnimmt und wann und wo das Review stattfindet?",
+        "explanation": "Der Reviewleiter trägt die Gesamtverantwortung für das Review, einschließlich der Auswahl der Teilnehmer sowie der Festlegung von Zeit und Ort.",
+        "options": [
+          "Gutachter",
+          "Reviewleiter",
+          "Protokollant (Schriftführer)",
+          "Manager"
+        ],
+        "skillLabel": "Rollen im Review"
+      },
+      "ISTQB-D-053": {
+        "stem": "Bei der 2-Wert-Grenzwertanalyse ermittelt ein Tester vier Grenzwerte. Die Tests prüfen drei. Wie hoch ist die Überdeckung?",
+        "explanation": "Die Überdeckung bei der Grenzwertanalyse ergibt sich aus der Anzahl geprüfter Grenzwerte geteilt durch die Anzahl ermittelter Grenzwerte. 3 / 4 = 75 %.",
+        "options": [
+          "25 %",
+          "50 %",
+          "75 %",
+          "100 %"
+        ],
+        "skillLabel": "Grenzwertanalyse"
+      },
+      "ISTQB-D-054": {
+        "stem": "Wann ist exploratives Testen besonders nützlich?",
+        "explanation": "Exploratives Testen eignet sich bei wenigen oder unzureichenden Spezifikationen oder erheblichem Zeitdruck und ergänzt formalere Verfahren.",
+        "options": [
+          "Bei automatisierten Regressionstestsuiten",
+          "Wenn die Überdeckung genau gemessen werden muss",
+          "Wenn ein Test exakt wiederholbar sein muss",
+          "Bei mangelhaften Spezifikationen oder Zeitdruck"
+        ],
+        "skillLabel": "Exploratives Testen"
+      },
+      "ISTQB-D-055": {
+        "stem": "Wer legt bei der anforderungsbasierten Priorisierung die für die Testfallreihenfolge maßgeblichen Prioritäten fest?",
+        "explanation": "Anforderungsbasierte Priorisierung ordnet Tests nach den Prioritäten der Anforderungen, auf die sie sich zurückführen lassen. Diese Prioritäten legen die Stakeholder fest.",
+        "options": [
+          "Die Stakeholder",
+          "Das Testmanagementwerkzeug",
+          "Die Tester",
+          "Die Entwickler"
+        ],
+        "skillLabel": "Priorisierung von Testfällen"
+      },
+      "ISTQB-D-056": {
+        "stem": "Welche Folge eines Produktrisikos nennt der Lehrplan nur für Extremfälle?",
+        "explanation": "Produktrisiken können zu unzufriedenen Benutzern, Umsatz- und Reputationsverlusten, Schäden bei Dritten, hohen Wartungskosten und strafrechtlichen Sanktionen führen. Im Extremfall drohen Sachschäden, Verletzungen oder Tod.",
+        "options": [
+          "Überlastung des Helpdesks",
+          "Unzufriedenheit der Benutzer",
+          "Verletzung oder Tod",
+          "Reputationsverlust"
+        ],
+        "skillLabel": "Projekt- und Produktrisiken"
+      },
+      "ISTQB-D-057": {
+        "stem": "Welche Aussage zu Fehlerzuständen und Fehlerwirkungen trifft zu?",
+        "explanation": "Einige Fehlerzustände führen bei jeder Ausführung zu Fehlerwirkungen, andere nur unter bestimmten Umständen und manche nie. Auch Umgebungsbedingungen können Fehlerwirkungen verursachen. Fehlerzustände können in Dokumenten vorliegen.",
+        "options": [
+          "Jeder Fehlerzustand führt bei jeder Ausführung zu einer Fehlerwirkung.",
+          "Manche Fehlerzustände verursachen nie eine Fehlerwirkung.",
+          "Fehlerzustände gibt es nur im Code.",
+          "Fehlerwirkungen entstehen immer durch Fehlerzustände."
+        ],
+        "skillLabel": "Fehlhandlung, Fehlerzustand, Fehlerwirkung"
+      },
+      "ISTQB-D-058": {
+        "stem": "Bei welcher Aktivität entsteht ein Risikoregister?",
+        "explanation": "Die Testplanung liefert Testkonzept, Testzeitplan, Risikoregister sowie Eingangs- und Endekriterien. Das Risikoregister führt Risiken mit Eintrittswahrscheinlichkeit, Schadensausmaß und Minderungsmaßnahmen auf.",
+        "options": [
+          "Testdurchführung",
+          "Testanalyse",
+          "Testabschluss",
+          "Testplanung"
+        ],
+        "skillLabel": "Testmittel"
+      },
+      "ISTQB-D-059": {
+        "stem": "Das Betriebspersonal testet vor dem Produktivstart Datensicherung, Wiederherstellung und Notfallwiederherstellung. Welche Form des Abnahmetests ist das?",
+        "explanation": "Der betriebliche Abnahmetest prüft die Betriebsbereitschaft, etwa Datensicherung und Wiederherstellung. Der Benutzerabnahmetest prüft die Eignung für die fachlichen Bedürfnisse der Benutzer.",
+        "options": [
+          "Betrieblicher Abnahmetest",
+          "Benutzerabnahmetest",
+          "Vertraglicher Abnahmetest",
+          "Regulatorischer Abnahmetest"
+        ],
+        "skillLabel": "Teststufen"
+      },
+      "ISTQB-D-060": {
+        "stem": "Welche Reviewart wird von einem Moderator geleitet und zielt auf Konsens über ein technisches Problem ab?",
+        "explanation": "Technisch qualifizierte Gutachter führen unter Leitung eines Moderators ein technisches Review durch. Ziele sind unter anderem Konsens und Entscheidungen zu einem technischen Problem.",
+        "options": [
+          "Walkthrough",
+          "Technisches Review",
+          "Managementreview",
+          "Informelles Review"
+        ],
+        "skillLabel": "Reviewarten"
+      },
+      "ISTQB-D-061": {
+        "stem": "Was bedeutet ein Strich (-) in einer Bedingungszelle einer Entscheidungstabelle?",
+        "explanation": "Ein Strich bedeutet, dass der Bedingungswert für das Aktionsergebnis unerheblich ist. N/A kennzeichnet eine unmögliche Kombination, F eine falsche Bedingung. Bei leerer Aktionszelle soll die Aktion ausbleiben.",
+        "options": [
+          "Der Wert ist irrelevant.",
+          "Die Kombination ist unmöglich.",
+          "Die Bedingung ist falsch.",
+          "Die Aktion darf nicht stattfinden."
+        ],
+        "skillLabel": "Entscheidungstabellentest"
+      },
+      "ISTQB-D-062": {
+        "stem": "Was folgt beim sitzungsbasierten explorativen Testen üblicherweise auf eine Sitzung?",
+        "explanation": "Auf die Testsitzung folgt meist eine Nachbesprechung zwischen dem Tester und den am Ergebnis interessierten Stakeholdern. Sitzungsprotokolle halten Schritte und Erkenntnisse fest.",
+        "options": [
+          "Eine formale Inspektion der Test-Charta",
+          "Ein Code-Freeze",
+          "Eine Nachbesprechung mit Stakeholdern",
+          "Ein neues Testkonzept"
+        ],
+        "skillLabel": "Exploratives Testen"
+      },
+      "ISTQB-D-063": {
+        "stem": "Ein Lasttestwerkzeug ist nur am Donnerstag verfügbar. Wie sollte sich das auf den Testausführungsplan auswirken?",
+        "explanation": "Die Ausführungsreihenfolge muss die Verfügbarkeit von Ressourcen berücksichtigen, etwa Werkzeuge, Umgebungen oder Personen, die nur in einem bestimmten Zeitfenster verfügbar sind.",
+        "options": [
+          "Seine Tests unabhängig von der Priorität zuerst ausführen",
+          "Die Tests ausschließlich nach Priorität ordnen",
+          "Seine Tests nach allen anderen ausführen",
+          "Seine Tests für den verfügbaren Tag einplanen"
+        ],
+        "skillLabel": "Priorisierung von Testfällen"
+      },
+      "ISTQB-D-064": {
+        "stem": "Welche Art von Testmetrik ist die mittlere Zeit bis zum Ausfall?",
+        "explanation": "Produktqualitätsmetriken umfassen Verfügbarkeit, Antwortzeit und mittlere Zeit bis zum Ausfall.",
+        "options": [
+          "Projektfortschrittsmetrik",
+          "Kostenmetrik",
+          "Produktqualitätsmetrik",
+          "Fehlermetrik"
+        ],
+        "skillLabel": "Testmetriken"
+      },
+      "ISTQB-D-065": {
+        "stem": "Strahlung beschädigt die Firmware eines Satelliten und dieser reagiert nicht mehr. Was zeigt das?",
+        "explanation": "Neben Fehlhandlungen und Fehlerzuständen gibt es weitere Ursachen von Fehlerwirkungen. Umweltbedingungen wie Strahlung oder elektromagnetische Felder können Fehlerzustände in Firmware verursachen.",
+        "options": [
+          "Statische Tests hätten das gefunden.",
+          "Es lag eine menschliche Fehlhandlung beim Testen vor.",
+          "Firmware kann keine Fehlerzustände enthalten.",
+          "Umweltbedingungen können Fehlerwirkungen auslösen."
+        ],
+        "skillLabel": "Fehlhandlung, Fehlerzustand, Fehlerwirkung"
+      },
+      "ISTQB-D-066": {
+        "stem": "Welche Arbeitsergebnisse entstehen typischerweise bei der Testdurchführung?",
+        "explanation": "Die Testdurchführung liefert Testprotokolle und Fehlerberichte. Testfälle und Test-Chartas entstehen im Testentwurf, Testbedingungen in der Analyse und Pläne in der Planung.",
+        "options": [
+          "Testprotokolle und Fehlerberichte",
+          "Testbedingungen",
+          "Testfälle und Test-Chartas",
+          "Testkonzepte und Zeitpläne"
+        ],
+        "skillLabel": "Testmittel"
+      },
+      "ISTQB-D-067": {
+        "stem": "Wovon hängt der Komponentenintegrationstest stark ab?",
+        "explanation": "Der Komponentenintegrationstest prüft Schnittstellen und Wechselwirkungen zwischen Komponenten. Er hängt stark von der Integrationsstrategie ab, etwa Bottom-up, Top-down oder Big Bang.",
+        "options": [
+          "Von den Akzeptanzkriterien",
+          "Von der Integrationsstrategie",
+          "Vom Entwurf der Benutzeroberfläche",
+          "Vom Fehlermanagementwerkzeug"
+        ],
+        "skillLabel": "Teststufen"
+      },
+      "ISTQB-D-068": {
+        "stem": "Welche Reviewart folgt keinem definierten Prozess und erfordert kein formales Ergebnis?",
+        "explanation": "Informelle Reviews folgen keinem definierten Prozess und erfordern keine dokumentierten Ergebnisse. Ihr Hauptziel ist die Entdeckung von Anomalien.",
+        "options": [
+          "Technisches Review",
+          "Informelles Review",
+          "Inspektion",
+          "Walkthrough"
+        ],
+        "skillLabel": "Reviewarten"
+      },
+      "ISTQB-D-069": {
+        "stem": "Wie viele Spalten hat eine vollständige Entscheidungstabelle mit beschränkten Einträgen für vier unabhängige boolesche Bedingungen?",
+        "explanation": "Jede boolesche Bedingung verdoppelt die Zahl der Kombinationen. 2 × 2 × 2 × 2 = 16 Spalten. Die Zahl der Regeln wächst exponentiell mit der Zahl der Bedingungen.",
+        "options": [
+          "4",
+          "8",
+          "12",
+          "16"
+        ],
+        "skillLabel": "Entscheidungstabellentest"
+      },
+      "ISTQB-D-070": {
+        "stem": "Warum sollten Checklisten im Lauf der Zeit aktualisiert werden?",
+        "explanation": "Manche Einträge verlieren an Wirksamkeit, wenn Entwickler die betreffenden Fehlhandlungen vermeiden. Neue schwerwiegende Fehlerzustände können weitere Einträge erfordern. Deshalb aktualisiert man Checklisten anhand der Fehleranalyse.",
+        "options": [
+          "ISO 29119 schreibt die Aktualisierung vor.",
+          "Eine Checkliste darf nur zehn Punkte enthalten.",
+          "Entwickler begehen diese Fehlhandlungen nicht mehr.",
+          "Alte Punkte werden immer automatisiert."
+        ],
+        "skillLabel": "Checklistenbasiertes Testen"
+      },
+      "ISTQB-D-071": {
+        "stem": "Wann kann Zeitmangel als Endekriterium gelten?",
+        "explanation": "Erschöpfte Zeit- oder Geldmittel können ein gültiges Endekriterium sein, wenn die Stakeholder das Risiko eines Produktivstarts ohne weitere Tests geprüft und akzeptiert haben.",
+        "options": [
+          "Wenn die Stakeholder das Risiko akzeptieren",
+          "Wenn der Product Owner ein Datum festlegt",
+          "Wenn der Testmanager den Abbruch beschließt",
+          "Wenn alle geplanten Tests durchgeführt sind"
+        ],
+        "skillLabel": "Eingangs- und Endekriterien"
+      },
+      "ISTQB-D-072": {
+        "stem": "Was gehört in einen Testabschlussbericht?",
+        "explanation": "Ein Testabschlussbericht enthält Zusammenfassung, Planabgleich, Abweichungen, Hindernisse, Metriken, ungeminderte Risiken, nicht behobene Fehlerzustände und gewonnene Erkenntnisse.",
+        "options": [
+          "Für nächste Woche geplante Tests",
+          "Nur die heutigen Hindernisse",
+          "Die tägliche Buildnummer",
+          "Nicht behobene Fehlerzustände"
+        ],
+        "skillLabel": "Testberichte"
+      },
+      "ISTQB-D-073": {
+        "stem": "Wie heißt die Prüfung, ob ein System in seiner Betriebsumgebung die Bedürfnisse der Benutzer erfüllt?",
+        "explanation": "Die Validierung prüft, ob das System in seiner Betriebsumgebung die Bedürfnisse der Benutzer und anderer Stakeholder erfüllt. Die Verifizierung prüft die Erfüllung der spezifizierten Anforderungen.",
+        "options": [
+          "Validierung",
+          "Debugging",
+          "Verifizierung",
+          "Statische Analyse"
+        ],
+        "skillLabel": "Was ist Testen?"
+      },
+      "ISTQB-D-074": {
+        "stem": "Bei welcher Aktivität erstellt man Platzhalter, Treiber und Simulatoren?",
+        "explanation": "Elemente der Testumgebung wie Platzhalter, Treiber, Simulatoren und Dienstvirtualisierungen sind Arbeitsergebnisse der Testrealisierung.",
+        "options": [
+          "Testüberwachung und Teststeuerung",
+          "Testanalyse",
+          "Testentwurf",
+          "Testrealisierung"
+        ],
+        "skillLabel": "Testmittel"
+      },
+      "ISTQB-D-075": {
+        "stem": "Welche Testart leitet Tests aus Code, Architektur oder Datenflüssen ab?",
+        "explanation": "Der strukturbasierte White-Box-Test leitet Tests aus der internen Struktur oder Implementierung ab. Der Black-Box-Test leitet sie aus Spezifikationen ab.",
+        "options": [
+          "Abnahmetest",
+          "White-Box-Test",
+          "Black-Box-Test",
+          "Funktionaler Test"
+        ],
+        "skillLabel": "Testarten"
+      },
+      "ISTQB-D-076": {
+        "stem": "Was erhöht den erforderlichen Formalitätsgrad eines Reviews?",
+        "explanation": "Der erforderliche Formalitätsgrad hängt vom Entwicklungslebenszyklus, der Prozessreife, der Kritikalität und Komplexität des Arbeitsergebnisses, gesetzlichen oder regulatorischen Anforderungen und der Notwendigkeit eines Prüfpfads ab.",
+        "options": [
+          "Ein sehr erfahrener Autor",
+          "Ein kurzes Dokument",
+          "Die Notwendigkeit eines Prüfpfads",
+          "Ein kleines Team"
+        ],
+        "skillLabel": "Reviewarten"
+      },
+      "ISTQB-D-077": {
+        "stem": "Die Tabelle zeigt die Ticketregeln. Eine Person, die nicht studiert, kauft an einem Wochentag ein Ticket. Welches Ergebnis sollte der Test erwarten?\n\n| Bedingung oder Aktion | R1 | R2 | R3 | R4 |\n|---|---|---|---|---|\n| Student | T | T | F | F |\n| Wochentag | T | F | T | F |\n| 50 % Rabatt | X | | | |\n| 20 % Rabatt | | X | X | |",
+        "explanation": "„Student = F“ und „Wochentag = T“ entsprechen Regel R3. Die einzige mit X markierte Aktion ist dort 20 % Rabatt.",
+        "options": [
+          "20 % Rabatt",
+          "50 % und 20 % Rabatt",
+          "50 % Rabatt",
+          "Kein Rabatt"
+        ],
+        "skillLabel": "Entscheidungstabellentest"
+      },
+      "ISTQB-D-078": {
+        "stem": "Was bewirkt die Verwendung grob gehaltener Checklisten?",
+        "explanation": "Bei grob gehaltenen Checklisten sind Abweichungen in der tatsächlichen Testdurchführung wahrscheinlich. Das kann die Überdeckung erhöhen und die Wiederholbarkeit verringern.",
+        "options": [
+          "Keine Unterschiede zwischen Testern",
+          "Exakte Wiederholbarkeit jedes Durchlaufs",
+          "Weniger Überdeckung, mehr Wiederholbarkeit",
+          "Mehr Überdeckung, weniger Wiederholbarkeit"
+        ],
+        "skillLabel": "Checklistenbasiertes Testen"
+      },
+      "ISTQB-D-079": {
+        "stem": "Wie heißen in der agilen Entwicklung oft die Endekriterien für ein auslieferbares Element?",
+        "explanation": "Endekriterien, die objektive Maßstäbe des Teams für ein auslieferbares Element festlegen, heißen oft Definition of Done. Eingangskriterien für den Arbeitsbeginn an einer Story heißen Definition of Ready.",
+        "options": [
+          "Definition of Ready",
+          "Definition of Done",
+          "Iterationsziel",
+          "Akzeptanzkriterien"
+        ],
+        "skillLabel": "Eingangs- und Endekriterien"
+      },
+      "ISTQB-D-080": {
+        "stem": "Welcher Meilenstein löst typischerweise Testabschlussaktivitäten aus?",
+        "explanation": "Testabschlussaktivitäten finden an Meilensteinen statt, etwa am Ende einer Teststufe oder agilen Iteration, bei Abschluss oder Abbruch eines Testprojekts oder bei Freigabe eines Systems.",
+        "options": [
+          "Jeder neue Testfall",
+          "Der erste in einem Sprint gefundene Fehlerzustand",
+          "Das Ende einer agilen Iteration",
+          "Jedes tägliche Stand-up"
+        ],
+        "skillLabel": "Testüberwachung und Teststeuerung"
+      },
+      "ISTQB-D-081": {
+        "stem": "Wie nutzt die Qualitätssicherung Testergebnisse?",
+        "explanation": "Beim Testen dienen Ergebnisse der Fehlerbehebung. In der Qualitätssicherung geben sie Aufschluss darüber, wie gut Entwicklungs- und Testprozesse funktionieren.",
+        "options": [
+          "Als Feedback zur Leistungsfähigkeit von Prozessen",
+          "Zur Messung der Produktivität der Tester",
+          "Zum Schreiben neuer Testfälle",
+          "Zur Entscheidung, welche Fehlerzustände zuerst behoben werden"
+        ],
+        "skillLabel": "Testen und Qualitätssicherung"
+      },
+      "ISTQB-D-082": {
+        "stem": "Was wird beim Testabschluss für noch offene Fehlerzustände erstellt?",
+        "explanation": "Für alle offenen Fehlerzustände werden beim Testabschluss Änderungsanträge oder Einträge im Product Backlog erstellt.",
+        "options": [
+          "Jeweils ein Bericht zur Grundursache",
+          "Ein neues Testkonzept",
+          "Änderungsanträge oder Backlog-Einträge",
+          "Neue Testbedingungen"
+        ],
+        "skillLabel": "Testaktivitäten"
+      },
+      "ISTQB-D-083": {
+        "stem": "Welche Aussage über Testarten und Teststufen trifft zu?",
+        "explanation": "Alle vier Testarten sind auf allen Teststufen anwendbar. Der Schwerpunkt unterscheidet sich je nach Stufe. Nicht-funktionale Tests können bereits in Reviews oder im Komponententest beginnen.",
+        "options": [
+          "Jede Teststufe nutzt nur eine Testart.",
+          "Jede Testart ist auf jeder Teststufe einsetzbar.",
+          "White-Box-Tests laufen nur im Komponententest.",
+          "Nicht-funktionale Tests laufen nur im Systemtest."
+        ],
+        "skillLabel": "Testarten"
+      },
+      "ISTQB-D-084": {
+        "stem": "Was muss ein Arbeitsergebnis aufweisen, damit es statisch analysiert werden kann?",
+        "explanation": "Jedes für Menschen lesbare Arbeitsergebnis lässt sich einem Review unterziehen. Die statische Analyse benötigt eine prüfbare Struktur wie bei Modellen, Code oder Text mit formaler Syntax.",
+        "options": [
+          "Mindestens einen Testfall",
+          "Ein abgeschlossenes Review",
+          "Einen ausführbaren Build des Codes",
+          "Eine formale Struktur oder Syntax"
+        ],
+        "skillLabel": "Arbeitsergebnisse für statische Tests"
+      },
+      "ISTQB-D-085": {
+        "stem": "Was ist eine wesentliche Stärke des Entscheidungstabellentests?",
+        "explanation": "Entscheidungstabellen erfassen systematisch alle Bedingungskombinationen und helfen, Lücken oder Widersprüche in Anforderungen zu finden. Die Regelanzahl wächst exponentiell mit der Zahl der Bedingungen.",
+        "options": [
+          "Er deckt Lücken in Anforderungen auf.",
+          "Er misst die Codeüberdeckung.",
+          "Er ersetzt die Grenzwertanalyse.",
+          "Er benötigt unabhängig von der Zahl der Bedingungen wenige Spalten."
+        ],
+        "skillLabel": "Entscheidungstabellentest"
+      },
+      "ISTQB-D-086": {
+        "stem": "Was ist der erste Schritt bei ATDD?",
+        "explanation": "ATDD beginnt mit einem Spezifikationsworkshop. Das Team analysiert, bespricht und formuliert die User-Story und ihre Akzeptanzkriterien und klärt Mehrdeutigkeiten. Danach erstellt es Testfälle.",
+        "options": [
+          "Code schreiben",
+          "Regressionstests ausführen",
+          "Tests automatisieren",
+          "Ein Spezifikationsworkshop"
+        ],
+        "skillLabel": "ATDD"
+      },
+      "ISTQB-D-087": {
+        "stem": "Welche Funktion hat das Testkonzept in Bezug auf Testpolitik und Teststrategie?",
+        "explanation": "Das Testkonzept zeigt, dass das Testen die bestehende Testpolitik und Teststrategie einhalten wird, oder begründet Abweichungen davon.",
+        "options": [
+          "Es ersetzt sie für das Projekt.",
+          "Es zeigt die Einhaltung oder erklärt Abweichungen.",
+          "Es ignoriert sie in agilen Projekten.",
+          "Es legt sie für die gesamte Organisation fest."
+        ],
+        "skillLabel": "Testkonzept"
+      },
+      "ISTQB-D-088": {
+        "stem": "Wie unterstützt Konfigurationsmanagement die Reproduktion früherer Testergebnisse?",
+        "explanation": "Beim Erstellen einer neuen Baseline erfasst das Konfigurationsmanagement die geänderten Konfigurationselemente. So kann das Team zu einer früheren Baseline zurückkehren und frühere Ergebnisse reproduzieren.",
+        "options": [
+          "Es verhindert alle weiteren Änderungen.",
+          "Es wiederholt fehlgeschlagene Tests automatisch.",
+          "Es ermöglicht die Rückkehr zu einer früheren Baseline.",
+          "Es speichert ausschließlich die Notizen der Tester."
+        ],
+        "skillLabel": "Konfigurationsmanagement"
+      },
+      "ISTQB-D-089": {
+        "stem": "Wann könnte der Whole-Team-Ansatz ungeeignet sein?",
+        "explanation": "In bestimmten Situationen, etwa bei sicherheitskritischen Arbeiten, kann eine hohe Unabhängigkeit des Testens erforderlich sein. Dann ist der Whole-Team-Ansatz möglicherweise ungeeignet.",
+        "options": [
+          "Wenn Entwickler Komponententests durchführen",
+          "Wenn hohe Unabhängigkeit erforderlich ist",
+          "Wenn Tester Abnahmetests schreiben",
+          "Wenn das Team einen gemeinsamen Arbeitsbereich hat"
+        ],
+        "skillLabel": "Whole-Team-Ansatz"
+      },
+      "ISTQB-D-090": {
+        "stem": "Was ermöglicht gute Verfolgbarkeit neben der Bewertung der Überdeckung?",
+        "explanation": "Gute Verfolgbarkeit unterstützt die Bewertung der Überdeckung und der Auswirkungen von Änderungen. Sie erleichtert Audits und hilft bei der Erfüllung von IT-Governance-Kriterien.",
+        "options": [
+          "Auswirkungen von Änderungen beurteilen",
+          "Fehlerzustände automatisch finden",
+          "Regressionstests auslassen",
+          "Reviews überflüssig machen"
+        ],
+        "skillLabel": "Verfolgbarkeit"
+      },
+      "ISTQB-D-091": {
+        "stem": "Was ist nach dem im Lehrplan verwendeten Modell der ISO/IEC 25010 ein nicht-funktionales Qualitätsmerkmal auf oberster Ebene?",
+        "explanation": "Der Lehrplan nennt als nicht-funktionale Merkmale nach ISO/IEC 25010 Performanzeffizienz, Kompatibilität, Gebrauchstauglichkeit, Zuverlässigkeit, IT-Sicherheit, Wartbarkeit, Übertragbarkeit und Betriebssicherheit. Testbarkeit ist ein Untermerkmal der Wartbarkeit. Funktionale Korrektheit ist ein funktionaler Aspekt.",
+        "options": [
+          "Testbarkeit",
+          "Funktionale Korrektheit",
+          "Verfolgbarkeit",
+          "Übertragbarkeit"
+        ],
+        "skillLabel": "Testarten"
+      },
+      "ISTQB-D-092": {
+        "stem": "Welches Qualitätsmerkmal lässt sich beim statischen Test ohne Codeausführung messen?",
+        "explanation": "Statische Tests können ausführungsunabhängige Merkmale wie Wartbarkeit messen. Ausführungsabhängige Merkmale wie Performanzeffizienz misst man durch dynamische Tests.",
+        "options": [
+          "Antwortzeit",
+          "Zuverlässigkeit unter Last",
+          "Wartbarkeit",
+          "Performanzeffizienz"
+        ],
+        "skillLabel": "Statischer und dynamischer Test"
+      },
+      "ISTQB-D-093": {
+        "stem": "Was bedeutet eine leere Zelle in einer Zustandstabelle?",
+        "explanation": "Zeilen stehen für Zustände, Spalten für Ereignisse. Anders als ein Zustandsdiagramm weist eine Zustandstabelle ungültige Übergänge ausdrücklich durch leere Zellen aus.",
+        "options": [
+          "Ein Übergang in einen Endzustand",
+          "Eine Wächterbedingung",
+          "Ein ungültiger Übergang",
+          "Ein irrelevantes Ereignis"
+        ],
+        "skillLabel": "Zustandsübergangstest"
+      },
+      "ISTQB-D-094": {
+        "stem": "Ein Akzeptanzkriterium lautet „Ab 50 Artikeln ist die Lieferung kostenlos.“ Welcher ATDD-Testfall deckt ein negatives Szenario ab?",
+        "explanation": "Ein negatives Szenario prüft das Verhalten außerhalb der Regel. Bei 49 Artikeln darf die Lieferung nicht kostenlos sein. Die Fälle mit 50 und 120 Artikeln sind positiv. Die Ladegeschwindigkeit ist eine im Kriterium nicht genannte nicht-funktionale Prüfung.",
+        "options": [
+          "Bei 50 Artikeln ist die Lieferung kostenlos.",
+          "Bei 120 Artikeln ist die Lieferung kostenlos.",
+          "Die Bestellseite lädt in 2 Sekunden.",
+          "Bei 49 Artikeln fallen Versandkosten an."
+        ],
+        "skillLabel": "ATDD"
+      },
+      "ISTQB-D-095": {
+        "stem": "Wie sind die Tests auf der untersten Ebene der Testpyramide beschaffen?",
+        "explanation": "Die unterste Ebene enthält kleine, isolierte, schnelle Tests. Jeder prüft einen kleinen Teil der Funktionalität, sodass viele Tests für eine angemessene Überdeckung erforderlich sind.",
+        "options": [
+          "End-to-End über die Benutzeroberfläche",
+          "Viele kleine, isolierte und schnelle Tests",
+          "Wenige große und langsame Tests",
+          "Manuell und explorativ"
+        ],
+        "skillLabel": "Testpyramide"
+      },
+      "ISTQB-D-096": {
+        "stem": "Eine gemeldete Anomalie erweist sich nicht als echter Fehlerzustand. Was könnte sie stattdessen sein?",
+        "explanation": "Gemeldete Anomalien können echte Fehlerzustände oder etwa falsch positive Ergebnisse oder Änderungsanträge sein. Das klärt sich bei der Bearbeitung der Berichte.",
+        "options": [
+          "Ein falsch positives Ergebnis",
+          "Eine fehlende Testbedingung",
+          "Eine Grundursache",
+          "Eine Baseline"
+        ],
+        "skillLabel": "Fehlermanagement"
+      },
+      "ISTQB-D-097": {
+        "stem": "Was ist ein Nachteil unabhängigen Testens?",
+        "explanation": "Unabhängige Tester können von Entwicklern isoliert sein, und Entwickler können ihr Verantwortungsgefühl für Qualität verlieren. Unabhängigkeit fördert normalerweise die Entdeckung anderer Fehlerarten und das Hinterfragen von Annahmen.",
+        "options": [
+          "Tester teilen die Voreingenommenheit des Autors.",
+          "Annahmen bleiben unhinterfragt.",
+          "Entwickler fühlen sich möglicherweise weniger verantwortlich.",
+          "Insgesamt werden weniger Arten von Fehlerzuständen gefunden."
+        ],
+        "skillLabel": "Unabhängigkeit des Testens"
+      },
+      "ISTQB-D-098": {
+        "stem": "Auf welche Aktivitäten konzentriert sich die Testmanagementrolle hauptsächlich?",
+        "explanation": "Die Testmanagementrolle trägt die Gesamtverantwortung für den Testprozess und konzentriert sich auf Testplanung, Testüberwachung, Teststeuerung und Testabschluss.",
+        "options": [
+          "Anforderungen schreiben",
+          "Planung, Überwachung, Steuerung und Abschluss",
+          "Entwurf, Realisierung und Testdurchführung",
+          "Programmierung und Unit-Tests"
+        ],
+        "skillLabel": "Rollen beim Testen"
+      },
+      "ISTQB-D-099": {
+        "stem": "Nach einer Korrektur ist die Zeit knapp. Was ist das Minimum für den Fehlernachtest?",
+        "explanation": "Bei Zeit- oder Geldmangel kann sich der Fehlernachtest darauf beschränken, die zur Reproduktion der Fehlerwirkung nötigen Schritte zu wiederholen und zu prüfen, ob sie ausbleibt.",
+        "options": [
+          "Die gesamte Regressionstestsuite ausführen",
+          "Neue Tests für das gesamte Modul schreiben",
+          "Den Nachtest auslassen und auf Regressionstests vertrauen",
+          "Die Schritte wiederholen, die die Fehlerwirkung gezeigt haben"
+        ],
+        "skillLabel": "Fehlernachtest und Regressionstest"
+      },
+      "ISTQB-D-100": {
+        "stem": "Eine Schnittstellenspezifikation nennt Parameter in anderer Reihenfolge als der aufrufende Code. Welcher Test findet das am kostengünstigsten?",
+        "explanation": "Fehlerhafte Schnittstellenspezifikationen, etwa bei abweichender Anzahl, Art oder Reihenfolge von Parametern, lassen sich mit statischen Tests leichter und günstiger finden.",
+        "options": [
+          "Statischer Test",
+          "Exploratives Testen",
+          "Lasttest",
+          "Abnahmetest"
+        ],
+        "skillLabel": "Statischer und dynamischer Test"
+      },
+      "ISTQB-D-101": {
+        "stem": "Welches Überdeckungskriterium garantiert die vollständige Überdeckung gültiger Übergänge?",
+        "explanation": "Bei Überdeckung aller Übergänge wird jeder gültige Übergang ausgeführt und jeder ungültige versucht. Damit sind alle gültigen Übergänge und alle Zustände abgedeckt. Die Überdeckung aller Zustände ist das schwächste Kriterium.",
+        "options": [
+          "Each-Choice-Überdeckung",
+          "Überdeckung aller Übergänge",
+          "Anweisungs- und Zweigüberdeckung",
+          "Überdeckung aller Zustände"
+        ],
+        "skillLabel": "Zustandsübergangstest"
+      },
+      "ISTQB-D-102": {
+        "stem": "Ein Stakeholder kann nicht sagen, wie sich eine User-Story testen ließe. Worauf könnte das hindeuten?",
+        "explanation": "Möglicherweise ist die Story unklar, bietet dem Stakeholder keinen erkennbaren Wert oder der Stakeholder benötigt einfach Hilfe beim Testen.",
+        "options": [
+          "Die Story ist zu klein.",
+          "Die Story braucht keine Kriterien.",
+          "Die Story ist nicht klar genug.",
+          "Der Tester sollte den Code schreiben."
+        ],
+        "skillLabel": "Gemeinsames Verfassen von User-Storys"
+      },
+      "ISTQB-D-103": {
+        "stem": "Zu welchem Testquadranten gehören in der kontinuierlichen Integration (CI) automatisierte Komponenten- und Komponentenintegrationstests?",
+        "explanation": "Q1 ist technologieorientiert und unterstützt das Team. Komponenten- und Komponentenintegrationstests sollten automatisiert und in der CI ausgeführt werden.",
+        "options": [
+          "Q1",
+          "Q2",
+          "Q3",
+          "Q4"
+        ],
+        "skillLabel": "Testquadranten"
+      },
+      "ISTQB-D-104": {
+        "stem": "Was beschreibt der Schweregrad in einem Fehlerbericht?",
+        "explanation": "Der Schweregrad beschreibt das Ausmaß der Auswirkungen auf Interessen oder Anforderungen der Stakeholder. Die Behebungspriorität wird getrennt erfasst.",
+        "options": [
+          "Das Ausmaß der Auswirkungen",
+          "Wer den Fehlerzustand gefunden hat",
+          "Welches Werkzeug ihn erfasst hat",
+          "Wie schnell er zu beheben ist"
+        ],
+        "skillLabel": "Fehlerbericht"
+      },
+      "ISTQB-D-105": {
+        "stem": "Welche allgemeine Fähigkeit von Testern steigert vor allem die Effizienz des Testens, etwa durch Werkzeugeinsatz?",
+        "explanation": "Technisches Wissen steigert die Effizienz, etwa durch geeignete Testwerkzeuge. Domänenwissen hilft Testern, Endbenutzer zu verstehen und mit ihnen zu kommunizieren.",
+        "options": [
+          "Domänenwissen",
+          "Aktives Zuhören",
+          "Detailgenauigkeit",
+          "Technisches Wissen"
+        ],
+        "skillLabel": "Allgemeine Fähigkeiten"
+      },
+      "ISTQB-D-106": {
+        "stem": "Welche Aussage zu den beiden Rollen beim Testen trifft zu?",
+        "explanation": "Verschiedene Personen können die Rollen zu unterschiedlichen Zeiten übernehmen. Eine Person kann auch gleichzeitig die Testrolle und die Testmanagementrolle ausüben.",
+        "options": [
+          "Agile Teams verzichten auf die Testrolle.",
+          "Die Rollen wechseln nie die Person.",
+          "Nur Tester können das Testen managen.",
+          "Eine Person kann beide Rollen übernehmen."
+        ],
+        "skillLabel": "Rollen beim Testen"
+      },
+      "ISTQB-D-107": {
+        "stem": "Warum eignen sich Regressionstests besonders für die Automatisierung?",
+        "explanation": "Regressionstestsuiten werden oft ausgeführt und wachsen meist mit jeder Iteration oder jedem Release. Daher lohnt sich ihre Automatisierung. Sie sollte früh beginnen.",
+        "options": [
+          "Sie benötigen keine erwarteten Ergebnisse.",
+          "Die Testsuiten laufen häufig und wachsen.",
+          "Sie ersetzen Fehlernachtests.",
+          "Sie finden den ursprünglichen Fehlerzustand immer wieder."
+        ],
+        "skillLabel": "Fehlernachtest und Regressionstest"
+      },
+      "ISTQB-D-108": {
+        "stem": "Reviews verursachen Aufwand. Warum senken sie meist die gesamten Projektkosten?",
+        "explanation": "Obwohl Reviews teuer sein können, fallen die gesamten Projektkosten meist deutlich niedriger aus als ohne Reviews. Spätere Fehlerbehebung erfordert weniger Zeit und Aufwand.",
+        "options": [
+          "Geringerer Aufwand für spätere Fehlerbehebung",
+          "Sie machen Tester überflüssig.",
+          "Sie verkürzen jeden späteren Testzyklus.",
+          "Sie ersetzen dynamische Tests."
+        ],
+        "skillLabel": "Nutzen statischer Tests"
+      },
+      "ISTQB-D-109": {
+        "stem": "Ein Übergang trägt die Beschriftung „bezahlen [Guthaben > 0] / Beleg drucken“. Was ist „Guthaben > 0“?",
+        "explanation": "Die Beschriftung hat die Form „Ereignis [Wächterbedingung] / Aktion“. Hier ist „bezahlen“ das Ereignis, „Guthaben > 0“ die Wächterbedingung und „Beleg drucken“ die Aktion.",
+        "options": [
+          "Eine Aktion",
+          "Ein auslösendes Ereignis",
+          "Eine Wächterbedingung",
+          "Ein Zielzustand"
+        ],
+        "skillLabel": "Zustandsübergangstest"
+      },
+      "ISTQB-D-110": {
+        "stem": "Wozu dienen Akzeptanzkriterien?",
+        "explanation": "Akzeptanzkriterien grenzen die Story ab, schaffen Konsens, beschreiben positive und negative Szenarien, bilden die Grundlage für Abnahmetests und ermöglichen genaue Planung und Schätzung.",
+        "options": [
+          "Testprotokolle erfassen",
+          "Anweisungsüberdeckung des Codes messen",
+          "Planung und Schätzung unterstützen",
+          "Fehlerprioritäten zuweisen"
+        ],
+        "skillLabel": "Akzeptanzkriterien"
+      },
+      "ISTQB-D-111": {
+        "stem": "Zu welchem Testquadranten gehören Smoke-Tests und nicht-funktionale Tests mit Ausnahme der Gebrauchstauglichkeitstests?",
+        "explanation": "Q4 ist technologieorientiert und bewertet das Produkt kritisch. Er umfasst die oft automatisierten Smoke-Tests und nicht-funktionalen Tests mit Ausnahme der Gebrauchstauglichkeitstests. Diese gehören zu Q3.",
+        "options": [
+          "Q1",
+          "Q2",
+          "Q3",
+          "Q4"
+        ],
+        "skillLabel": "Testquadranten"
+      },
+      "ISTQB-D-112": {
+        "stem": "Was ist ein Vorteil der Testautomatisierung?",
+        "explanation": "Vorteile sind Zeitersparnis bei Routinearbeiten, weniger einfache Fehlhandlungen, objektivere Messwerte, leichterer Zugang zu Testinformationen, schnelleres Feedback und mehr Zeit für den Entwurf tiefergehender Tests.",
+        "options": [
+          "Keine weitere Werkzeugwartung nötig",
+          "Mehr Zeit für den Entwurf tiefergehender Tests",
+          "Kein menschliches Urteilsvermögen nötig",
+          "Geringerer Schulungsbedarf"
+        ],
+        "skillLabel": "Nutzen und Risiken der Automatisierung"
+      },
+      "ISTQB-D-113": {
+        "stem": "Welche zwei Aktivitäten gehören neben der Testausführung zum Softwaretesten? Wähle zwei Antworten.",
+        "explanation": "Testen umfasst statische Tests wie Reviews und muss geplant, gemanagt, überwacht und gesteuert werden. Fehlerbehebung gehört zum Debugging und liegt außerhalb des Testens.",
+        "options": [
+          "Anforderungen im Review prüfen",
+          "Planen und Überwachen",
+          "Gemeldete Fehlerzustände beheben",
+          "Den Releasetermin festlegen",
+          "Neue Funktionen programmieren"
+        ],
+        "skillLabel": "Was ist Testen?"
+      },
+      "ISTQB-D-114": {
+        "stem": "Welche zwei Aufgaben gehören zur Testrealisierung? Wähle zwei Antworten.",
+        "explanation": "Bei der Testrealisierung erstellt oder beschafft man Testmittel wie Testdaten, stellt Testabläufe und Testsuiten zusammen und baut die Testumgebung auf und verifiziert sie. Testbedingungen werden in der Analyse definiert.",
+        "options": [
+          "Testdaten erstellen",
+          "Das Testkonzept schreiben",
+          "Testbedingungen definieren",
+          "Gefundene Fehlerzustände protokollieren",
+          "Die Testumgebung aufbauen"
+        ],
+        "skillLabel": "Testaktivitäten"
+      },
+      "ISTQB-D-115": {
+        "stem": "Welche zwei Faktoren bestimmen typischerweise den Umfang des Wartungstests? Wähle zwei Antworten.",
+        "explanation": "Der Umfang des Wartungstests hängt von der Risikostufe der Änderung, der Größe des bestehenden Systems und der Größe der Änderung ab.",
+        "options": [
+          "Das Budget des ursprünglichen Projekts",
+          "Das Alter der Testwerkzeuge",
+          "Die Zahl verfügbarer Tester",
+          "Die Größe der Änderung",
+          "Die Risikostufe der Änderung"
+        ],
+        "skillLabel": "Wartungstest"
+      },
+      "ISTQB-D-116": {
+        "stem": "Welche zwei Beispiele sind Werkzeuge der statischen Analyse? Wähle zwei Antworten.",
+        "explanation": "Die statische Analyse führt die Software nicht aus. Der Lehrplan nennt Rechtschreibprüfungen und Werkzeuge zur Lesbarkeitsprüfung für die statische Analyse. Last- und Überdeckungswerkzeuge erfordern eine Ausführung.",
+        "options": [
+          "Testausführungsroboter",
+          "Werkzeuge zur Überdeckungsmessung",
+          "Lastgeneratoren",
+          "Werkzeuge zur Lesbarkeitsprüfung",
+          "Rechtschreibprüfungen"
+        ],
+        "skillLabel": "Grundlagen des statischen Tests"
+      },
+      "ISTQB-D-117": {
+        "stem": "Eine Bestellung erlaubt die Übergänge Neu → Bezahlt, Bezahlt → Versandt, Versandt → Zugestellt, Neu → Storniert und Bezahlt → Storniert. Jede Ereignisfolge beginnt in Neu und endet in Zugestellt oder Storniert. Wie viele Folgen sind für 100 % Überdeckung der gültigen Übergänge mindestens nötig?",
+        "explanation": "Jede Folge endet in einem Endzustand. Zwei verschiedene Übergänge führen zu Storniert, daher braucht man drei Pfade. Diese sind Neu → Bezahlt → Versandt → Zugestellt, Neu → Storniert und Neu → Bezahlt → Storniert. Zwei Folgen würden nur alle Zustände abdecken.",
+        "options": [
+          "1",
+          "2",
+          "3",
+          "5"
+        ],
+        "skillLabel": "Zustandsübergangstest"
+      },
+      "ISTQB-D-118": {
+        "stem": "Welche zwei Beispiele sind regelorientierte Akzeptanzkriterien? Wähle zwei Antworten.",
+        "explanation": "Regelorientierte Kriterien umfassen stichpunktartige Prüflisten oder tabellarische Zuordnungen von Ein- und Ausgaben. Gegeben/Wenn/Dann ist das szenarioorientierte Format.",
+        "options": [
+          "Eine stichpunktartige Prüfliste",
+          "Ein Zustandsübergangsdiagramm",
+          "Eine Tabelle zur Zuordnung von Ein- und Ausgaben",
+          "Eine explorative Test-Charta",
+          "Ein Gegeben/Wenn/Dann-Szenario"
+        ],
+        "skillLabel": "Akzeptanzkriterien"
+      },
+      "ISTQB-D-119": {
+        "stem": "Wobei hilft ein Tester üblicherweise während der Releaseplanung?",
+        "explanation": "Bei der Releaseplanung helfen Tester, testbare User-Storys und Akzeptanzkriterien zu formulieren. Sie beteiligen sich an Projekt- und Qualitätsrisikoanalysen, schätzen den Testaufwand und planen die Tests für das Release.",
+        "options": [
+          "Code für eine Story schreiben",
+          "Das Budget jeder Iteration genehmigen",
+          "Die Sprintlänge festlegen",
+          "Testbare Storys und Kriterien formulieren"
+        ],
+        "skillLabel": "Iterations- und Releaseplanung"
+      },
+      "ISTQB-D-120": {
+        "stem": "Welche zwei Risiken birgt Testautomatisierung? Wähle zwei Antworten.",
+        "explanation": "Risiken umfassen aufgegebene Open-Source-Werkzeuge, unrealistische Erwartungen, schlechte Schätzungen, übermäßiges Vertrauen und inkompatible Werkzeuge. Wiederholbarkeit, Geschwindigkeit und leichterer Statistikzugriff sind Vorteile.",
+        "options": [
+          "Leichterer Zugriff auf Teststatistiken",
+          "Unrealistische Erwartungen an das Werkzeug",
+          "Einstellung eines Open-Source-Werkzeugs",
+          "Kürzere Testausführungszeit",
+          "Einheitliche, wiederholbare Testausführung"
+        ],
+        "skillLabel": "Nutzen und Risiken der Automatisierung"
+      }
+    },
+    "stimuli": {}
+  },
+  "copy": {
+    "name": "ISTQB CTFL Übungsprüfung",
+    "shortName": "ISTQB CTFL",
+    "fullName": "Prüfung zum ISTQB Certified Tester Foundation Level (CTFL v4.0)",
+    "tagline": "Wie in der echten ISTQB Foundation Level-Prüfung hast du 60 Minuten für 40 Fragen und bestehst mit 26 Punkten.",
+    "domainLabels": {
+      "istqbFundamentals": "Grundlagen und Grundsätze",
+      "istqbTestProcess": "Testaktivitäten, Testmittel und Rollen",
+      "istqbLifecycle": "Testen im Softwareentwicklungslebenszyklus",
+      "istqbStatic": "Statischer Test und Reviews",
+      "istqbBlackBox": "Black-Box-Testverfahren",
+      "istqbTechniques": "White-Box-Verfahren, Erfahrung und Zusammenarbeit",
+      "istqbPlanning": "Testplanung und Aufwandsschätzung",
+      "istqbManaging": "Risiken, Überwachung, Fehler und Werkzeuge"
+    },
+    "goalNotes": {
+      "65": "Bestehensgrenze von 26 aus 40 Punkten",
+      "70": "Bestanden mit kleinem Puffer",
+      "75": "Sicherer Abstand zu 65 %",
+      "80": "Starke Leistung, bereit zur Anmeldung",
+      "90": "Spitzenbereich"
+    },
+    "testLength": "1 Std.",
+    "copy": {
+      "heroSubs": [
+        "Übe jedes Kapitel des Lehrplans und absolviere dann eine vollständige Prüfung.",
+        "Beherrsche zuerst jede Übungsreihe.",
+        "Absolviere Übungsprüfung 1, um deinen Punktestand zu sehen.",
+        "Erreiche dein Ziel in beiden Übungsprüfungen.",
+        "Ziel erreicht. Melde dich zur ISTQB Foundation Level-Prüfung an."
+      ],
+      "sourceLine": "Eigene Übungsfragen zum Lehrplan ISTQB Certified Tester Foundation Level v4.0.1. ISTQB ist eine eingetragene Marke des International Software Testing Qualifications Board. Tigertest ist weder mit ISTQB, einem seiner Mitgliedsboards oder einem Prüfungsanbieter verbunden noch wird es von diesen empfohlen.",
+      "scoreNote": "Dein Ergebnis ist der Prozentsatz richtiger Antworten. In der echten CTFL-Prüfung gibt es für jede der 40 Fragen einen Punkt. Mit 26 Punkten (65 %) bestehst du. Für falsche Antworten gibt es keinen Punktabzug. Ziele hier auf 75 %, damit dir am Prüfungstag ein paar ungewohnte Fragen nichts ausmachen."
+    },
+    "compositeName": "Anteil richtiger Antworten in Prozent",
+    "sections": [
+      {
+        "name": "ISTQB Foundation Level",
+        "shortName": "CTFL",
+        "directions": "Wie in der echten CTFL-Prüfung v4.0 hast du 60 Minuten für 40 Multiple-Choice-Fragen. Pro Frage ist genau eine Antwort richtig und einen Punkt wert. Zum Bestehen brauchst du 26 Punkte (65 %). Du kannst Fragen markieren und später zu ihnen zurückkehren."
+      }
+    ],
+    "drills": [
+      {
+        "name": "Grundlagen und Grundsätze",
+        "blurb": "Testziele, Fehlhandlung, Fehlerzustand und Fehlerwirkung, die sieben Grundsätze, Fähigkeiten und Unabhängigkeit."
+      },
+      {
+        "name": "Testaktivitäten und Rollen",
+        "blurb": "Von der Planung bis zum Abschluss, die Testmittel jeder Aktivität, Verfolgbarkeit und die beiden Rollen."
+      },
+      {
+        "name": "Testen im Entwicklungslebenszyklus",
+        "blurb": "TDD, ATDD und BDD, DevOps, Shift Left, Teststufen und Testarten, Regressions- und Wartungstests."
+      },
+      {
+        "name": "Statischer Test und Reviews",
+        "blurb": "Unterschiede zwischen statischem und dynamischem Test, Reviewprozess, Rollen und Reviewarten."
+      },
+      {
+        "name": "Black-Box-Testverfahren",
+        "blurb": "Übungen zu Äquivalenzklassenbildung, Grenzwerten, Entscheidungstabellen und Zustandsübergängen."
+      },
+      {
+        "name": "White-Box-Verfahren und Erfahrung",
+        "blurb": "Anweisungs- und Zweigüberdeckung, intuitive Testfallermittlung, exploratives Testen, User-Storys und ATDD."
+      },
+      {
+        "name": "Planung und Aufwandsschätzung",
+        "blurb": "Testkonzepte, Eingangs- und Endekriterien, Schätzaufgaben, Priorisierung, Testpyramide und Testquadranten."
+      },
+      {
+        "name": "Risiken, Fehler und Werkzeuge",
+        "blurb": "Risikostufe, Produkt- und Projektrisiken, Metriken und Berichte, Fehlerberichte und Testautomatisierung."
+      }
+    ],
+    "tests": [
+      {
+        "name": "Übungsprüfung 1"
+      },
+      {
+        "name": "Übungsprüfung 2"
+      }
+    ],
+    "benefits": [
+      "ISTQB CTFL Übungsprüfung 2 mit exklusiv für diese Prüfung reservierten Fragen",
+      "Übungen zu Black-Box-Testverfahren",
+      "Übungen zu White-Box-Verfahren und Erfahrung",
+      "Übungen zu Planung und Aufwandsschätzung",
+      "Übungen zu Risiken, Fehlern und Werkzeugen",
+      "Weitere Übungsreihen und Tests aller anderen Tigertest-Prüfungen",
+      "Einmalzahlung ohne Abo"
+    ]
+  }
+}

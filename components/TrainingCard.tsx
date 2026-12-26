@@ -1,3 +1,4 @@
+import type { TestLanguage } from "@/i18n";
 import { Card, CardContent } from "@/components/ui/card";
 import { Button } from "@/components/ui/button";
 import { CheckCircle2, XCircle } from "lucide-react";
@@ -11,6 +12,7 @@ import { ExplanationDiagram } from "@/components/ExplanationDiagram";
 const READY_MS = 300;
 
 interface TrainingCardProps {
+  testLanguage?: TestLanguage;
   question: Question;
   selectedAnswer: string | null;
   onAnswerSelect: (answer: string) => void;
@@ -21,6 +23,7 @@ interface TrainingCardProps {
 
 export function TrainingCard({
   question,
+  testLanguage,
   selectedAnswer,
   onAnswerSelect,
   onNext,
@@ -88,7 +91,7 @@ export function TrainingCard({
       <CardContent className="p-4 md:p-8">
         <div className="flex flex-wrap md:flex-nowrap items-start gap-4 mb-4 md:mb-6">
           <h2 id={headingId} ref={heading} tabIndex={-1} className="text-lg md:text-2xl font-semibold flex-1">{question.question}</h2>
-          <QuestionImage questionId={question.questionId} />
+          <QuestionImage testLanguage={testLanguage} questionId={question.questionId} />
         </div>
 
         <div role="group" aria-labelledby={headingId} className="space-y-2 md:space-y-3 mb-4 md:mb-6">

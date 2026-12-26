@@ -2,4 +2,6 @@
 
 Japanese practice at `/jp/ccsp` uses the same 200 question IDs, scoring and access rules as English. The [exam owner](https://www.isc2.org/certifications/ccsp/ccsp-certification-exam-outline) lists Japanese. The landing remains on index hold.
 
+German practice at `/de/ccsp-uebungstest` preserves all 200 English IDs, scoring and access. [ISC2](https://www.isc2.org/certifications/ccsp/ccsp-certification-exam-outline) lists German as an exam language. The landing stays on index hold.
+
 Simplified Chinese practice at `/zh/moni-kaoshi/ccsp` uses the original IDs and grading, with guest-only samples and Quiz data. The landing stays out of search. [ISC2 lists Simplified Chinese in selected appointment windows](https://www.isc2.org/exams/exam-language-availability).

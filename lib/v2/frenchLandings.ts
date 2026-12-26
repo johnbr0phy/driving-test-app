@@ -7,6 +7,7 @@ const paths: Record<string, string> = {
   ai901: "/fr/examen-blanc/ai-901",
   az104: "/fr/examen-blanc/az-104",
   pmiacp: "/fr/examen-blanc/pmi-acp",
+  itil: "/fr/examen-blanc/itil-4-foundation",
   az900: "/fr/examen-blanc/az-900",
 };
 

@@ -253,7 +253,7 @@ for (const [id, langs] of Object.entries(require("../lib/v2/translationIds.json"
   });
 }
 
-for (const [id, slug] of Object.entries({ az900: "az-900", pmiacp: "pmi-acp", az104: "az-104", sc900: "sc-900", ai901: "ai-901", awsaif: "aws-ai-practitioner", snowpro: "snowpro-core" })) {
+for (const [id, slug] of Object.entries({ itil: "itil-4-foundation", az900: "az-900", pmiacp: "pmi-acp", az104: "az-104", sc900: "sc-900", ai901: "ai-901", awsaif: "aws-ai-practitioner", snowpro: "snowpro-core" })) {
   test(`the French ${slug} landing starts French practice and uses only free questions`, async () => {
     const exam = getExamV2(id);
     const path = landingIn(getCatalogEntry(exam.id), "fr");

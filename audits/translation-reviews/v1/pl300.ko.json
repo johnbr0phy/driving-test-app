@@ -4,7 +4,7 @@
   "exam": "pl300",
   "baseLanguage": "en",
   "language": "ko",
-  "bankSha256": "d0baa772fc58ac19eaa04e5f9892a0f1ed68f23ee856b845b53db7e5d850ca25",
+  "bankSha256": "a3fbbaf1c0fdaa2a9aba856757dd06f9d9b1561029847b1c20ee234bd762dd09",
   "verdict": "approved",
   "author": "/root, /root/pl300",
   "reviewer": "/root/pl300_read",
@@ -212,5 +212,5 @@
     "PL300-MNG-032"
   ],
   "stimulusIds": [],
-  "notes": "Independently reviewed all 200 English-Korean questions, ordered options, keys, complete explanations, localized exam copy and landing. Verified the correction of the GET-014 Power Query terminology cue and all 200 served rows against the source and overlay. The independent reader confirmed that the ko-KR locale was the only change to the reviewed loader input."
+  "notes": "Independent English-Korean comparison of all 200 questions, ordered choices, keys, explanations, localized exam copy and landing. Checked the GET-014 Power Query cue correction, ko-KR metadata and final DAX-002 wording change that preserves answer shuffling. Reverting only that choice reproduced the prior approved digest."
 }

@@ -110,6 +110,8 @@ import nzroadKo from "./examTranslations/nzroad.ko.json";
 import aumotonswKo from "./examTranslations/aumotonsw.ko.json";
 import nzheavyKo from "./examTranslations/nzheavy.ko.json";
 import aunswKo from "./examTranslations/aunsw.ko.json";
+import cambKo from "./examTranslations/camb.ko.json";
+import caabKo from "./examTranslations/caab.ko.json";
 import wset3Es from "./examTranslations/wset3.es.json";
 import nscacscsEs from "./examTranslations/nscacscs.es.json";
 import cia1Es from "./examTranslations/cia1.es.json";
@@ -2788,8 +2790,9 @@ const camb: ExamConfig = {
   id: "camb",
   translations: {
     es: examTranslation(cambEs),
+    ko: examTranslation(cambKo),
   },
-  review: { es: "machine" },
+  review: { es: "machine", ko: "machine" },
   stateCode: "CAMB",
   idBase: 6600,
   slug: "/manitoba-class-5",
@@ -2925,8 +2928,9 @@ const caab: ExamConfig = {
   translations: {
     es: examTranslation(caabEs),
     ar: examTranslation(caabAr),
+    ko: examTranslation(caabKo),
   },
-  review: { ar: "machine", es: "machine" },
+  review: { ar: "machine", es: "machine", ko: "machine" },
   stateCode: "CAAB",
   idBase: 6400,
   slug: "/alberta-class-7",

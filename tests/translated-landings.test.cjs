@@ -16,9 +16,7 @@ const { SAMPLE_COPY } = require("../components/exam/ExamSampleQuestions.tsx");
 const { EXAM_FACTS } = require("../lib/examFacts.ts");
 const { states } = require("../data/states.ts");
 
-// Read the actual page exports, so a route left off disk or wired to another
-// exam or language fails even when the registry itself is consistent.
-test("each selectable registry translation has a matching, reciprocal landing", async t => {
+function setupLandingRender(t) {
   const css = require.extensions[".css"];
   require.extensions[".css"] = () => {};
   t.after(() => {
@@ -27,6 +25,12 @@ test("each selectable registry translation has a matching, reciprocal landing", 
   });
   global.React = require("react");
   t.after(() => { delete global.React; });
+}
+
+// Read the actual page exports, so a route left off disk or wired to another
+// exam or language fails even when the registry itself is consistent.
+test("each selectable registry translation has a matching, reciprocal landing", async t => {
+  setupLandingRender(t);
   const { translatedLandingCurrency } = require("../components/exam/TranslatedExamLanding.tsx");
   assert.equal(translatedLandingCurrency("CA"), "CAD");
   assert.equal(translatedLandingCurrency("AU"), "AUD");
@@ -111,11 +115,10 @@ test("DMV has a localized landing for exactly the languages available in each st
 });
 
 test("Canadian citizenship samples and Quiz answers use guest rows in both languages", t => {
+  setupLandingRender(t);
   const { ExamSampleQuestions } = require("../components/exam/ExamSampleQuestions.tsx");
   const { v1BankForAccess } = require("../lib/server/v1BankAccess.ts");
   const { TranslatedExamLanding } = require("../components/exam/TranslatedExamLanding.tsx");
-  global.React = require("react");
-  t.after(() => { delete global.React; });
   const exam = EXAMS.find(e => e.id === "cacit");
   const findSample = node => {
     if (node?.type === ExamSampleQuestions) return node;

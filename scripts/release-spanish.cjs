@@ -1,14 +1,11 @@
-// Production builds are serialized. Only the last deployed record advances
-// the clock. A failed build, a preview or a rerun cannot spend another batch.
+// Production builds are serialized. Only a successful deploy records publication.
 const fs = require("node:fs");
 const path = require("node:path");
 const plan = require("../lib/spanishRelease.json");
 
-const day = 86_400_000;
-
 function nextRelease(plan, live, today) {
-  const { batches, intervalDays, paused } = plan;
-  if (!Number.isSafeInteger(intervalDays) || intervalDays < 1 || typeof paused !== "boolean") {
+  const { batches, paused } = plan;
+  if (typeof paused !== "boolean") {
     throw new Error("Invalid Spanish release schedule");
   }
   const { releasedOn, published } = live;
@@ -19,19 +16,17 @@ function nextRelease(plan, live, today) {
   for (const [i, date] of releasedOn.entries()) {
     if (typeof date !== "string" || !Number.isFinite(Date.parse(date)) ||
         new Date(date).toISOString().slice(0, 10) !== date || date > today ||
-        (i > 0 && releasedOn[i - 1] >= date)) {
+        (i > 0 && releasedOn[i - 1] > date)) {
       throw new Error("Invalid Spanish release date");
     }
     if (JSON.stringify(published[i]) !== JSON.stringify(batches[i])) {
       throw new Error("A published Spanish batch was changed");
     }
   }
-  const last = releasedOn.at(-1);
-  if (paused || published.length === batches.length ||
-      (last && Date.parse(today) - Date.parse(last) < intervalDays * day)) return live;
+  if (paused || published.length === batches.length) return live;
   return {
-    releasedOn: [...releasedOn, today],
-    published: batches.slice(0, published.length + 1),
+    releasedOn: [...releasedOn, ...batches.slice(published.length).map(() => today)],
+    published: batches,
   };
 }
 
@@ -59,7 +54,7 @@ async function prepare(plan, site, today, read) {
     return live;
   }
   const published = new Set(live.published.flat());
-  for (const p of plan.batches.flat()) {
+  for (const p of [...plan.batches.flat(), ...plan.held]) {
     if (urls.has(site + p) && !published.has(p)) throw new Error("Spanish release record trails the live sitemap");
   }
   if ([...published].some(p => !urls.has(site + p))) {

@@ -267,7 +267,7 @@ export function TranslatedExamLanding({
         </div>
       </div>
 
-      {samples && (v1 ? <ExamSampleQuestions guestOnly={samples === "guest"} examId={examId as ExamId} lang={lang} page={statePage} /> : <SampleQuestionsV2 examId={examId} />)}
+      {samples && (v1 ? <ExamSampleQuestions guestOnly={lang === "es" || samples === "guest"} examId={examId as ExamId} lang={lang} page={statePage} /> : <SampleQuestionsV2 examId={examId} />)}
 
       {/* FAQ */}
       <div className="bg-gray-50 dark:bg-gray-950">

@@ -2,9 +2,9 @@ import spanishRelease from "./spanishRelease.json";
 import releaseRecord from "../public/spanish-release.json";
 
 // The production build freezes one snapshot for headers, static pages and
-// request-time routes. Development and CI preview the initial batch.
+// request-time routes. Development and CI preview the reviewed batches.
 export const spanishReleaseDates: readonly string[] = releaseRecord.releasedOn;
-export const publishedBatches = spanishReleaseDates.length || (spanishRelease.paused ? 0 : 1);
+export const publishedBatches = spanishReleaseDates.length || (spanishRelease.paused ? 0 : spanishRelease.batches.length);
 
 /**
  * New pages held back from search until they are ready (docs/claude/seo.md,
@@ -29,7 +29,7 @@ export const publishedBatches = spanishReleaseDates.length || (spanishRelease.pa
 export const HELD_FROM_INDEX: readonly string[] = [
   "/fr/examen-blanc/az-900",
   "/fr/examen-citoyennete-canadienne",
-  // Practice and direct links work in every batch, including those awaiting indexing.
+  ...spanishRelease.held,
   ...spanishRelease.batches.slice(publishedBatches).flat(),
   // Dec 13 2026, held at launch: each has under 21 questions of its own (the
   // rest come from the national bank). Release when the state bank grows.

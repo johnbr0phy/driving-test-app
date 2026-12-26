@@ -1,3 +1,4 @@
+import { reportPayments } from "@/lib/server/paymentReports";
 import type { Firestore } from "firebase-admin/firestore";
 import { buildCostsAdmin } from "@/lib/server/costsAdmin";
 import { getInternalUids } from "@/lib/server/internalUsers";
@@ -28,13 +29,13 @@ export async function readWeeklyMoney(db: Firestore, now = Date.now()): Promise<
     const [snap, internalUids] = await Promise.all([
       db.collection("payments")
         .where("createdAt", ">=", paymentsSinceIso(now))
-        .select("userId", "email", "status", "createdAt", "amount", "currency", "amountUsdCents", "refundedCents")
+        .select("userId", "email", "status", "createdAt", "amount", "currency", "amountUsdCents", "stripePaymentIntentId", "stripeSessionId", "refundedCents")
         .get(),
       getInternalUids(),
     ]);
     const c = await costs;
     return weeklyMoney({
-      payments: snap.docs.map((d) => d.data() as PaymentDoc),
+      payments: await reportPayments(snap.docs) as PaymentDoc[],
       costDays: c?.days ?? null,
       costSources: c?.sources,
       internalUids,

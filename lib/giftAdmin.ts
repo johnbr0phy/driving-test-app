@@ -75,7 +75,7 @@ export interface GiftAdminRow {
   /** Paid in the buyer's currency, minor units. */
   amount: number;
   currency: string;
-  netUsdCents: number;
+  netUsdCents: number | null;
   country: string | null;
   /** lib/giftSource.ts label, or "" when not recorded. */
   source: string;
@@ -85,6 +85,7 @@ export interface GiftAdminPayload {
   sold: number;
   sold30d: number;
   revenueCents: number;
+  missingPayments: number;
   revenue30dCents: number;
   stages: Record<GiftStage, number>;
   /** Checkouts opened but never paid. */
@@ -139,6 +140,7 @@ export function summarizeGifts(
     for (const [k, n] of Object.entries(counts)) if (isGiftSource(k) && typeof n === "number") sourceRow(k).visits30d += n;
   }
   const visitDays = Object.keys(visits.daily ?? {}).sort();
+  let missingPayments = 0;
   let sold = 0, sold30d = 0, revenueCents = 0, revenue30dCents = 0, abandoned = 0, internal = 0;
 
   for (const g of gifts) {
@@ -154,7 +156,9 @@ export function summarizeGifts(
       continue;
     }
     const p = paymentByGift.get(g.id);
-    const net = p ? paymentNetUsdCents(p, typeof p.refundedCents === "number" ? p.refundedCents : 0) : 0;
+    const settled = p ? paymentNetUsdCents(p) : null;
+    if (settled === null) missingPayments++;
+    const net = settled ?? 0;
     const paidAt = g.paidAt ?? g.createdAt ?? "";
     const recentSale = Date.parse(paidAt) >= since30;
     sold++;
@@ -180,7 +184,7 @@ export function summarizeGifts(
       claimedAt: g.claimedAt ?? null,
       amount: typeof p?.amount === "number" ? p.amount : 0,
       currency: (p?.currency ?? "usd").toLowerCase(),
-      netUsdCents: net,
+      netUsdCents: settled,
       country: p?.country ?? null,
       source: isGiftSource(g.source) ? GIFT_SOURCE_LABELS[g.source] : "",
     });
@@ -190,7 +194,7 @@ export function summarizeGifts(
   const byOccasion = [...occasions.values()].sort((a, b) => b.sold - a.sold || b.revenueCents - a.revenueCents);
   const bySource = [...sources.values()].filter((r) => r.source !== "unknown" || r.checkouts > 0);
   return {
-    sold, sold30d, revenueCents, revenue30dCents, stages, abandoned, byOccasion, recent,
+    missingPayments, sold, sold30d, revenueCents, revenue30dCents, stages, abandoned, byOccasion, recent,
     bySource, visitsSince: visitDays[0] ?? null, internal,
   };
 }

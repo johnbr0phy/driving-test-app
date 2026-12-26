@@ -1,5 +1,7 @@
 "use client";
 
+import { fmtUsd as fmtDollars } from "@/lib/costs";
+
 import { useMemo, useState } from "react";
 import Link from "next/link";
 import { TrendingDown, TrendingUp } from "lucide-react";
@@ -26,7 +28,6 @@ const UP = "#006300";
 const DOWN = "#d03b3b";
 
 const fmtInt = (n: number) => n.toLocaleString("en-US");
-const fmtDollars = (cents: number) => `${cents < 0 ? "-" : ""}$${Math.round(Math.abs(cents) / 100).toLocaleString("en-US")}`;
 
 /** Up or down against the period before, as a percent, or "no earlier data". */
 function Delta({ now, prev, format = fmtInt, lowerIsBetter = false }: { now: number; prev: number | null; format?: (n: number) => string; lowerIsBetter?: boolean }) {
@@ -114,6 +115,7 @@ function Scoreboard({ opp, money, moneyError }: { opp: OppResponse | null; money
         </div>
       </div>
       <div className="grid grid-cols-2 lg:grid-cols-4 gap-3 sm:gap-4">
+        {s.missingPayments > 0 && <p>Revenue and profit exclude {s.missingPayments} payments with missing USD details across all dates.</p>}
         <Tile label="Revenue" value={fmtDollars(revenue.cur)} sub={<Delta now={revenue.cur} prev={revenue.prev} format={fmtDollars} />} />
         <Tile label="Purchases" value={fmtInt(purchases.cur)} sub={<Delta now={purchases.cur} prev={purchases.prev} />} />
         <Tile

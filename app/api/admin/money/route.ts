@@ -21,7 +21,7 @@ export async function GET(request: NextRequest) {
     const [{ payload, cache, at }, fixed] = await Promise.all([
       cachedAdminPayload({
         // Bump the version when MoneyData changes shape, so an old cached copy is never served.
-        key: 'money-v1',
+        key: 'money-v1-usd',
         ttlMs: 3_600_000,
         staleMs: 7 * 24 * 3_600_000,
         refresh: wantsRefresh(request),

@@ -1,3 +1,4 @@
+import { reportPayments } from "@/lib/server/paymentReports";
 import type { Firestore } from 'firebase-admin/firestore';
 import { isInternalEmail } from '@/lib/internal';
 import { paymentNetUsdCents } from '@/lib/pricing';
@@ -16,26 +17,25 @@ import {
 /**
  * Net revenue and purchases by UTC day from `payments`, in US cents after
  * refunds (paymentNetUsdCents, refundedCents from the Stripe webhook).
- * Internal accounts never count. Premium granted without a payment record
- * (before payments existed) is not here: the Today numbers count it at list
- * price, which only matters for days long before this page's window.
+ * Internal accounts and grants without a payment never count.
  */
 export async function readRevenueByDay(db: Firestore, internalUids: Set<string>, from: string) {
   const snap = await db.collection('payments').where('createdAt', '>=', `${from}T00:00:00.000Z`).get();
   const revenueByDay: Record<string, number> = {};
   const purchasesByDay: Record<string, number> = {};
-  for (const doc of snap.docs) {
-    const p = doc.data();
+  const missingByDay: Record<string, number> = {};
+  for (const p of await reportPayments(snap.docs)) {
     const userId = typeof p.userId === 'string' ? p.userId : null;
     if ((userId && internalUids.has(userId)) || isInternalEmail(p.email as string | undefined)) continue;
     const t = typeof p.createdAt === 'string' ? Date.parse(p.createdAt) : NaN;
     if (Number.isNaN(t)) continue;
     const day = dayKeyOf(t);
-    const refunded = typeof p.refundedCents === 'number' ? p.refundedCents : 0;
-    revenueByDay[day] = (revenueByDay[day] ?? 0) + paymentNetUsdCents(p, refunded);
+    const cents = paymentNetUsdCents(p);
+    if (cents === null) missingByDay[day] = (missingByDay[day] ?? 0) + 1;
+    else revenueByDay[day] = (revenueByDay[day] ?? 0) + cents;
     purchasesByDay[day] = (purchasesByDay[day] ?? 0) + 1;
   }
-  return { revenueByDay, purchasesByDay };
+  return { missingByDay, revenueByDay, purchasesByDay };
 }
 
 export async function buildMoneyAdmin(db: Firestore, internalUids: Set<string>, now = new Date()): Promise<MoneyData> {

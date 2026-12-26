@@ -90,3 +90,5 @@ Someone can buy Premium for someone else at `/gift` (`app/gift/page.tsx`, `compo
 - **Admin.** The Conversion tab's Gift sales card (`admin.md`) includes visits and sales by source, including the Premium thank-you and historical Settings links.
 - **Language.** The checkout language is saved as `buyerLanguage` for receipts and refunds. At paid delivery the recipient's account language takes precedence over the buyer's language. Save `recipientLanguage` before sending so retries match. The season campaign uses the account language, with the same country and date filters. These emails support all 19 interface languages.
 - **Not built.** The gift form and redemption page are in English. There are no reminders for unclaimed gifts or GA purchase events for gifts.
+
+**Settlement timing.** For both regular and gift purchases, the checkout webhook can run before a charge has its balance transaction. Leave missing USD values null. Admin reads the charge and refund balance transactions again on report rebuild (see USD revenue in admin.md). The webhook's refundedCents is in the buyer's currency, never a USD estimate.

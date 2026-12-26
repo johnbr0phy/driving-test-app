@@ -1,3 +1,4 @@
+import { reportPayments } from "@/lib/server/paymentReports";
 import { NextRequest, NextResponse } from 'next/server';
 import { getAdminDb } from '@/lib/firebase-admin';
 import { requireAdmin } from '@/lib/server/adminAuth';
@@ -15,7 +16,7 @@ import { paymentNetUsdCents } from '@/lib/pricing';
 // the payments collection (real Stripe amounts). The client only buckets and
 // renders; all uniqueness-sensitive aggregation (active users) happens here.
 
-const PREMIUM_FALLBACK_CENTS = 999; // premium users who predate the payments collection
+
 
 // The payload is kept in lib/server/adminCache: fresh for 15 minutes, and
 // an older copy is served at once while a rebuild runs after the response.
@@ -58,7 +59,7 @@ export async function GET(request: NextRequest) {
   if (denied) return denied;
   try {
     const { payload, cache, at } = await cachedAdminPayload({
-      key: 'metrics',
+      key: 'metrics-usd',
       ttlMs: ACCOUNT_REPORT_TTL_MS,
       staleMs: 24 * 3_600_000,
       refresh: wantsRefresh(request),
@@ -132,14 +133,13 @@ async function buildMetrics() {
   // ── Real payments first ─────────────────────────────────────────────────
   const paidUserIds = new Set<string>();
   let revenueAllTimeCents = 0;
-  paymentsSnap.docs.forEach((doc) => {
-    const p = doc.data() as Record<string, unknown>;
+  let missingPayments = 0;
+  (await reportPayments(paymentsSnap.docs)).forEach((p) => {
     if (isInternalPayment(p)) return;
-    // A refunded payment (Stripe webhook) still marks its buyer as paid, so
-    // the $9.99 fallback below never counts them, but adds only what was kept.
     if (p.userId) paidUserIds.add(p.userId as string);
-    if (p.status !== 'succeeded' && p.status !== 'partially_refunded') return;
-    const amount = paymentNetUsdCents(p, typeof p.refundedCents === 'number' ? p.refundedCents : 0);
+    const net = paymentNetUsdCents(p);
+    if (net === null) missingPayments++;
+    const amount = net ?? 0;
     const day = typeof p.createdAt === 'string' ? dayKey(p.createdAt) : null;
     revenueAllTimeCents += amount;
     if (day) {
@@ -159,7 +159,7 @@ async function buildMetrics() {
   let paywallUsers = 0;
   let stateChosenUsers = 0;
   let totalQuestions = 0;
-  let estimatedPurchases = 0; // premium users with no payment record ($9.99 assumed)
+  let estimatedPurchases = 0; // premium users with no payment record
   const daysToPurchase: number[] = [];
   const premiumIds = new Set<string>();
   // Post-signup stages per account, for the visitor funnel's tracked cohort.
@@ -222,14 +222,7 @@ async function buildMetrics() {
       premiumIds.add(doc.id);
       const purchasedAt = typeof sub.purchasedAt === 'string' ? sub.purchasedAt : undefined;
       if (!paidUserIds.has(doc.id)) {
-        // No Stripe record (legacy / comped) — count at the fallback price
         estimatedPurchases++;
-        revenueAllTimeCents += PREMIUM_FALLBACK_CENTS;
-        const day = purchasedAt ? dayKey(purchasedAt) : null;
-        if (day) {
-          revenueCentsByDay[day] = (revenueCentsByDay[day] || 0) + PREMIUM_FALLBACK_CENTS;
-          purchasesByDay[day] = (purchasesByDay[day] || 0) + 1;
-        }
       }
       if (purchasedAt && signupDay) {
         const ms = new Date(purchasedAt).getTime() - new Date(signupDay + 'T00:00:00.000Z').getTime();
@@ -315,6 +308,7 @@ async function buildMetrics() {
       revenueThisMonthCents: sumPrefix(revenueCentsByDay, thisMonthPrefix),
       revenuePrevMonthCents: sumPrefixToDay(revenueCentsByDay, prevMonthPrefix),
       estimatedPurchases,
+      missingPayments,
       payingUsers,
       purchasesThisMonth: sumPrefix(purchasesByDay, thisMonthPrefix),
       conversionRate: totalUsers > 0 ? payingUsers / totalUsers : 0,

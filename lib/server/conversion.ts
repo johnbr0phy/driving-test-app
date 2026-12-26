@@ -1,3 +1,9 @@
+import { isLanguage, TEST_LANGUAGES } from '@/i18n';
+import { examBaseLanguage, examPracticeLanguages, getExamById } from '@/lib/exams';
+import { dmvLanguagesFor, testLanguageFor } from '@/lib/testLanguage';
+import { EXAMS_V2 } from '@/lib/v2/registry';
+import { v2Language } from '@/lib/v2/languages';
+import { reportPayments } from "@/lib/server/paymentReports";
 import { getAdminAuth, getAdminDb } from '@/lib/firebase-admin';
 import { isInternalEmail } from '@/lib/internal';
 import { getInternalUids } from '@/lib/server/internalUsers';
@@ -6,7 +12,7 @@ import { paywallHitFeature, purchaseExam, purchaseLocationLabel } from '@/lib/pu
 import { byGroup, dayNumber, grid, isLive, payChance, type ConvRow } from '@/lib/conversion';
 import { emptyTopPrepperResult, inTopPrepperHoldout, tallyTopPrepper, topPrepperPct, type TopPrepperResult } from '@/lib/topPrepper';
 import { REGIONS, isRegion, regionFromCountry, regionOfTest } from '@/lib/region';
-import { formatPrice, paymentNetUsdCents, premiumPriceFor, priceFromStripe } from '@/lib/pricing';
+import { formatPrice, paymentGrossUsdCents, paymentNetUsdCents, premiumPriceFor, priceFromStripe } from '@/lib/pricing';
 
 // The Conversion tab on /admin (components/admin/ConversionTab.tsx): the
 // headline numbers, pay rate by country, the latest payers and the unpaid
@@ -23,6 +29,7 @@ export interface ConversionPayload {
   totalAccounts: number;
   /** Accounts that answered a question, saw a paywall or paid. */
   activeAccounts: number;
+  missingPayments: number;
   overview: {
     revenue30dCents: number;
     revenuePrev30dCents: number;
@@ -61,7 +68,10 @@ export interface ConversionPayload {
     market: string;
     country: string | null;
     paid: string;
-    usdCents: number;
+    siteLanguage: string | null;
+    testLanguage: string | null;
+    usdCents: number | null;
+    currency: string;
     /** Signed in when paying, or a guest checkout (new account made, or matched an existing one). */
     account: 'signed_in' | 'guest_new' | 'guest_existing';
     status: string;
@@ -253,6 +263,23 @@ const EMAIL_LABELS: Record<string, string> = {
 };
 const emailLabel = (key: string) => EMAIL_LABELS[key] ?? key;
 
+// Current account settings only. Checkout locale and billing country do not
+// establish which language the learner uses for questions.
+export function payerLanguages(user: FirebaseFirestore.DocumentData | undefined, examId: string) {
+  const name = (code: unknown) => TEST_LANGUAGES.find(l => l.code === code)?.englishName ?? null;
+  const site = user && isLanguage(user.language) ? user.language : null;
+  const siteLanguage = name(site);
+  if (!user || !examId) return { siteLanguage, testLanguage: null };
+  const pick = user.testLanguages?.[examId];
+  const v2 = EXAMS_V2.find(e => e.id === examId);
+  if (v2) return { siteLanguage, testLanguage: name(v2Language(v2, pick)) };
+  const exam = getExamById(examId);
+  const offered = examId === 'dmv' ? dmvLanguagesFor(user.selectedState) : exam ? examPracticeLanguages(exam) : [];
+  const base = exam ? examBaseLanguage(exam) : 'en';
+  const lang = site ? testLanguageFor(pick, offered, site, base) : offered.find(l => l === pick);
+  return { siteLanguage, testLanguage: offered.length ? name(lang) : null };
+}
+
 export async function buildConversion(): Promise<ConversionPayload> {
   const db = getAdminDb();
   const [usersSnap, paymentsSnap, paywallsDoc, originsSnap, funnelDoc, buyerCacheDoc, internalUids] = await Promise.all([
@@ -289,24 +316,22 @@ export async function buildConversion(): Promise<ConversionPayload> {
   const paidExam = new Map<string, string>();
   const purchasesByDay: Record<string, number> = {};
   const paidCountry = new Map<string, string>();
-  const paidUids = new Set<string>();
+  let missingPayments = 0;
   type RawSale = { day: number; uid: string | null; country: string | null; cents: number };
   const rawSales: RawSale[] = [];
-  type RawPayment = { at: number | null; p: Record<string, unknown>; uid: string | null; cents: number };
+  type RawPayment = { at: number | null; p: Record<string, unknown>; uid: string | null };
   const payments: RawPayment[] = [];
-  for (const doc of paymentsSnap.docs) {
-    const p = doc.data();
+  for (const p of await reportPayments(paymentsSnap.docs)) {
     const uid = typeof p.userId === 'string' ? p.userId : null;
     if ((uid && internalUids.has(uid)) || isInternalEmail(p.email as string | undefined)) continue;
     const day = dayKey(p.createdAt);
     if (day) purchasesByDay[day] = (purchasesByDay[day] || 0) + 1;
-    const cents = paymentNetUsdCents(p, typeof p.refundedCents === 'number' ? p.refundedCents : 0);
-    payments.push({ at: ms(p.createdAt), p, uid, cents });
-    if (p.status === 'succeeded' || p.status === 'partially_refunded') {
-      rawSales.push({ day: dayNumber(day), uid, country: typeof p.country === 'string' && p.country ? p.country : null, cents });
-    }
+    const cents = paymentNetUsdCents(p);
+    payments.push({ at: ms(p.createdAt), p, uid });
+    if (cents === null) missingPayments++;
+    if (day) rawSales.push({ day: dayNumber(day), uid, country: typeof p.country === 'string' && p.country ? p.country : null, cents: cents ?? 0 });
     if (!uid) continue;
-    paidUids.add(uid);
+
     if (typeof p.country === 'string' && p.country) paidCountry.set(uid, p.country);
     const at = ms(p.createdAt);
     if (at !== null && (!paidAt.has(uid) || at < paidAt.get(uid)!)) paidAt.set(uid, at);
@@ -506,15 +531,10 @@ export async function buildConversion(): Promise<ConversionPayload> {
   const byUid = new Map(accounts.map((a) => [a.uid, a]));
 
   // ── Sales, with their market ───────────────────────────────────────────
-  // Premium accounts with no payment record (before payments were stored)
-  // count at list price on their purchase day, like the other tabs.
   const sales: { day: number; market: string; cents: number }[] = rawSales
     .filter((x) => x.day >= 0)
     .map((x) => ({ day: x.day, market: marketOf(x.country) ?? (x.uid ? byUid.get(x.uid)?.market : undefined) ?? UNKNOWN, cents: x.cents }));
-  for (const a of accounts) {
-    if (!a.row.paid || paidUids.has(a.uid) || !a.purchaseDay) continue;
-    sales.push({ day: dayNumber(a.purchaseDay), market: a.market, cents: 999 });
-  }
+  for (const sale of sales) if (!marketCodes.includes(sale.market)) marketCodes.push(sale.market);
   const inDays = (day: number, from: number, to: number) => day >= today - from && day <= today - to;
   const sumSales = (from: number, to: number, f: (s: (typeof sales)[number]) => number) =>
     sales.reduce((n, s) => (inDays(s.day, from, to) ? n + f(s) : n), 0);
@@ -639,10 +659,14 @@ export async function buildConversion(): Promise<ConversionPayload> {
       nextEmail: nextEmailFor(a).label,
     };
   });
-  const recentPayers = latest.map(({ at, p, uid, cents }) => {
+  const payerIds = [...new Set(latest.flatMap(x => x.uid ? [x.uid] : []))];
+  const settings = payerIds.length ? await db.getAll(...payerIds.map(id => db.collection('users').doc(id)),
+    { fieldMask: ['language', 'testLanguages', 'selectedState'] }) : [];
+  const settingsByUid = new Map(settings.map(doc => [doc.id, doc.data()]));
+  const recentPayers = latest.map(({ at, p, uid }) => {
     const a = uid ? byUid.get(uid) : undefined;
     const origin = uid ? originSource.get(uid) : undefined;
-    const currency = typeof p.currency === 'string' ? p.currency : 'usd';
+    const currency = typeof p.currency === 'string' ? p.currency.toLowerCase() : '';
     const amount = typeof p.amount === 'number' ? p.amount : null;
     const location = typeof p.location === 'string' && p.location ? p.location : a?.soldFeature ?? null;
     const exam = typeof p.exam === 'string' && p.exam ? p.exam : location ? purchaseExam(location) : a?.examId ?? '';
@@ -652,8 +676,10 @@ export async function buildConversion(): Promise<ConversionPayload> {
       email: (uid && emails.get(uid)) || (typeof p.email === 'string' ? p.email : '(no email)'),
       market: marketName(marketOf(country) ?? a?.market ?? UNKNOWN),
       country,
-      paid: amount !== null ? formatPrice(priceFromStripe(currency, amount)) : '',
-      usdCents: cents,
+      paid: amount !== null && currency ? formatPrice(priceFromStripe(currency, amount)) : '',
+      currency,
+      usdCents: paymentGrossUsdCents(p),
+      ...payerLanguages(uid ? settingsByUid.get(uid) : undefined, p.gift ? '' : exam),
       account: p.guestCheckout === 'new_account' ? 'guest_new' as const : p.guestCheckout === 'existing_account' ? 'guest_existing' as const : 'signed_in' as const,
       status: typeof p.status === 'string' ? p.status : '',
       exam: exam ? examName(exam) : '',
@@ -674,6 +700,7 @@ export async function buildConversion(): Promise<ConversionPayload> {
     generatedAt: new Date(now).toISOString(),
     totalAccounts,
     activeAccounts: accounts.length,
+    missingPayments,
     overview,
     countries,
     recentPayers,

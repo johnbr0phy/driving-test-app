@@ -4,10 +4,10 @@
   "exam": "nailtech-ca",
   "baseLanguage": "en",
   "language": "ko",
-  "bankSha256": "ad5f1c7b6b304a8806213b565c9f8360bf22e2d374c7b9985c5f4a9be31089cb",
+  "bankSha256": "2a3d8cc459f0b2da8ab938640ae5023b17a7b9bcee492076df53098bf44683fd",
   "verdict": "approved",
   "author": "/root, /root/nailca, /root/cosca, /root/barca",
-  "reviewer": "/root/nailca_read",
+  "reviewer": "/root/nailca_read, /root/paread",
   "reviewedAt": "2026-12-26",
   "questionIds": [
     "NAILCA-INF-001",
@@ -212,5 +212,5 @@
     "NAILCA-XVA-MAN-013"
   ],
   "stimulusIds": [],
-  "notes": "All 200 questions and 800 choices checked with keys, explanations and exam and landing copy. Verified 29 exact reuses and 171 new translations with the served loader and regenerated packet."
+  "notes": "All 200 questions and 800 choices checked with keys, explanations and exam and landing copy. Verified 29 exact reuses and 171 new translations with the served loader and regenerated packet. /root/paread verified the neutral autoclave stem in NAILCA-XBARBERPA-SAFE-024 against the updated loader digest."
 }

@@ -61,3 +61,7 @@ All of these versions offer four training sets, three short tests and the full p
 The [California board](https://www.barbercosmo.ca.gov/applicants/national.shtml) offers the written exam in Korean. The 200-question Korean state bank uses the same state IDs, forms, scoring and access. Its landing at `/ko/moui-gosa/barber-ca` uses guest samples and is held from search.
 
 [Texas written exam language options](https://www.tdlr.texas.gov/news/2022/05/03/tdlr-class-a-barber-cosmetology-operator-esthetician-and-manicurist-exams-now-available-in-korean-and-simplified-chinese/) include Korean. The 200-question Korean state bank uses the same state IDs, forms, scoring and access. Its landing at `/ko/moui-gosa/barber-tx` uses guest samples and is held from search.
+
+[Michigan written exam language options](https://test-takers.psiexams.com/api/content/bulletin/647) include Korean. The 200-question Korean state bank uses the same state IDs, forms, scoring and access. Its landing at `/ko/moui-gosa/barber-mi` uses guest samples and is held from search.
+
+[Virginia written exam language options](https://provexam.com/test-information/virginia-barbers-and-cosmetology-board) include Korean. Virginia law questions remain in English on the official test, so Korean explanations include the original practice stem for these items. The 200-question Korean state bank uses the same state IDs, forms, scoring and access. Its landing at `/ko/moui-gosa/barber-va` uses guest samples and is held from search.

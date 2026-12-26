@@ -1,0 +1,2525 @@
+{
+  "overlay": {
+    "questions": {
+      "CCNA-T1-001": {
+        "stem": "PCを接続したCisco IP電話につながるスイッチポートを次のように設定しました。\n$$\\begin{array}{l}\\texttt{interface GigabitEthernet0/7}\\\\\\texttt{\\ switchport mode access}\\\\\\texttt{\\ switchport access vlan 10}\\\\\\texttt{\\ switchport voice vlan 110}\\end{array}$$\nGi0/7での通信の扱いはどれですか。",
+        "explanation": "音声VLANではアクセスポートが電話の通信をVLAN 110の802.1Qタグ付きで、PCの通信をアクセスVLANでタグなしで運びます。トランク設定は不要でスイッチはCDPで音声VLANを電話に知らせます。",
+        "skillLabel": "音声VLAN",
+        "options": [
+          "電話がVLAN 110でフレームを送る前にポートをトランクに変える必要がある",
+          "電話もPCもタグなしで送りスイッチはすべてVLAN 10に入れる",
+          "電話は音声フレームにVLAN 110のタグを付け、PCのフレームはタグなしでVLAN 10に届く",
+          "PCはVLAN 10のタグを付け、電話はVLAN 110でタグなし送信する"
+        ]
+      },
+      "CCNA-T1-002": {
+        "stem": "ルーターのIOSには細工されたパケットで機器が再起動する公表済みの欠陥があり、まだ悪用されていません。欠陥自体を何と呼びますか。",
+        "explanation": "脆弱性は被害につながり得る弱点です。エクスプロイトは実際にその弱点を悪用するコードや手法です。",
+        "skillLabel": "脅威と脆弱性",
+        "options": [
+          "脆弱性",
+          "軽減手法",
+          "脅威アクター",
+          "エクスプロイト"
+        ]
+      },
+      "CCNA-T1-003": {
+        "stem": "R1が10.1.1.70宛てのパケットを受信します。経路表を参照してください。\n$$\\begin{array}{l}\\texttt{R1\\#show ip route}\\\\\\texttt{Gateway of last resort is not set}\\\\\\texttt{O\\ \\ \\ \\ 10.1.0.0/16 [110/3] via 192.168.1.2}\\\\\\texttt{S\\ \\ \\ \\ 10.1.1.64/26 [1/0] via 192.168.2.2}\\\\\\texttt{D\\ \\ \\ \\ 10.1.1.0/24 [90/3072] via 192.168.3.2}\\end{array}$$\nR1はどのネクストホップに転送しますか。",
+        "explanation": "10.1.1.64/26は10.1.1.64～10.1.1.127を含み10.1.1.70に一致する最長プレフィックスです。管理距離よりプレフィックス長が優先されるので、一致する/24のEIGRP経路や/16のOSPF経路は使いません。",
+        "skillLabel": "最長プレフィックス一致",
+        "options": [
+          "192.168.1.2",
+          "192.168.3.2",
+          "192.168.2.2",
+          "該当せずR1が破棄する"
+        ]
+      },
+      "CCNA-T1-004": {
+        "stem": "2台のルーターが最初のHello受信から完全な隣接関係を築くまでのOSPFネイバー状態を順に並べてください。",
+        "explanation": "Helloに自分のルーターIDがまだなければInit、あれば2-Wayです。ExStartでデータベース交換のマスターを決め、ExchangeでDBDパケットを交換し、Loadingで不足するLSAを要求し、Fullでデータベースが一致します。",
+        "skillLabel": "OSPFネイバー状態",
+        "options": [
+          "Init",
+          "2-Way",
+          "ExStart",
+          "Exchange",
+          "Loading",
+          "Full"
+        ]
+      },
+      "CCNA-T1-005": {
+        "stem": "インターネット境界にインライン機器を1台置き、ポートだけでなくアプリ別に通信を絞り既知の攻撃パターンを遮断します。適切な機器はどれですか。",
+        "explanation": "次世代ファイアウォールはステートフル検査にアプリ識別と侵入防止エンジンを加えます。ステートレスなルーターACLはアドレスとポートだけを照合し、アプリや攻撃を識別できません。",
+        "skillLabel": "ネットワーク構成要素",
+        "options": [
+          "ルーターのステートレスパケットフィルター",
+          "次世代ファイアウォール",
+          "レイヤー2アクセススイッチ",
+          "無線LANコントローラー"
+        ]
+      },
+      "CCNA-T1-006": {
+        "stem": "192.168.10.0/24のLANの境界ルーターR1で変換表を確認します。\n\n| Pro | Inside global | Inside local | Outside local | Outside global |\n|---|---|---|---|---|\n| tcp | 203.0.113.5:1024 | 192.168.10.21:51544 | 198.51.100.80:443 | 198.51.100.80:443 |\n| tcp | 203.0.113.5:1025 | 192.168.10.37:49822 | 198.51.100.80:443 | 198.51.100.80:443 |\n\n198.51.100.80のWebサーバーから見てホスト192.168.10.37の通信の送信元アドレスはどれですか。",
+        "explanation": "内部グローバルアドレスは外部に対して内部ホストを表す公開アドレスです。ここでは2台がPATで203.0.113.5を共有しポートで区別されます。内部ローカルアドレス192.168.10.37はLAN外には出ません。",
+        "skillLabel": "NAT用語",
+        "options": [
+          "198.51.100.80",
+          "192.168.10.1",
+          "203.0.113.5",
+          "192.168.10.37"
+        ]
+      },
+      "CCNA-T1-007": {
+        "stem": "キャンパス網をコントローラーベースに移行します。各機器で個別に行わずコントローラーに集約する機能はどれですか。",
+        "explanation": "コントローラーは制御プレーンの経路計算とポリシー配布を担います。データプレーンの転送は各機器に残り、フレームやパケットは引き続きローカルで回線速度で処理されます。",
+        "skillLabel": "コントローラーベースのネットワーク",
+        "options": [
+          "経路計算やポリシーなど制御プレーンの判断",
+          "利用者通信を回線速度でトンネルにカプセル化する処理",
+          "フレームやパケットを正しいインターフェースに転送する処理",
+          "銅線や光ファイバーにビット信号を送る処理"
+        ]
+      },
+      "CCNA-T1-008": {
+        "stem": "IPv4の/27サブネットで使用可能なホストアドレスはいくつですか。数値のみを入力してください。",
+        "explanation": "/27はホスト部が5ビットです。2の5乗＝32からネットワークとブロードキャストのアドレスを引き30台分使えます。",
+        "skillLabel": "IPv4サブネット分割"
+      },
+      "CCNA-T1-009": {
+        "stem": "新品のCisco Catalystスイッチを工場出荷時設定で起動しました。VLAN 1について正しいのはどれですか。",
+        "explanation": "既定では全ポートがネイティブVLANでもあるVLAN 1に属し、VLAN 1は削除も改名もできません。別のVLANに割り当てるまで利用者フレームはVLAN 1で転送されます。",
+        "skillLabel": "デフォルトVLAN",
+        "options": [
+          "全ポートがVLAN 1に割り当てられVLAN 1は削除できない",
+          "VLAN 1は管理通信専用で利用者フレームは通さない",
+          "全ポートを他のVLANに移せばVLAN 1を削除できる",
+          "アクセスVLANを個別に割り当てるまでポートはどのVLANにも属さない"
+        ]
+      },
+      "CCNA-T1-010": {
+        "stem": "複数の社員が偽ログインページにパスワードを入力したため、会社が模擬フィッシングメールを送り、クリックした社員に短い講習を行います。どの要素ですか。",
+        "explanation": "模擬訓練と事後講習で利用者の意識を高め、自分を狙う攻撃を見分ける方法を教えます。物理アクセス制御の対象は扉、入館証、施錠した部屋などです。",
+        "skillLabel": "セキュリティプログラム",
+        "options": [
+          "利用者の意識向上",
+          "侵入防止",
+          "物理アクセス制御",
+          "ロールベースアクセス制御"
+        ]
+      },
+      "CCNA-T1-011": {
+        "stem": "$\\texttt{show ip route}$の出力でコードLの経路は何を表しますか。",
+        "explanation": "Lはルーターのインターフェースに設定したアドレスの/32ホスト経路であるローカル経路です。直結サブネット自体はC（connected）で表示されます。",
+        "skillLabel": "経路表のコード",
+        "options": [
+          "ルーターのインターフェースに接続されたサブネット",
+          "ローカルの送出インターフェースだけを指定した静的経路",
+          "ルーター自身のインターフェースアドレスを示す/32",
+          "OSPFなどのリンクステート型プロトコルで学習した経路"
+        ]
+      },
+      "CCNA-T1-012": {
+        "stem": "R1がスイッチのトランクへの1本のリンクでVLAN間をルーティングします。VLAN 20用にサブインターフェースG0/0.20を作りました。IPアドレス割り当て前にそこで入力する必要のあるコマンドはどれですか。",
+        "explanation": "IOSがIPアドレスを受け付ける前にencapsulation dot1QでルーターのサブインターフェースをVLANに結び付けます。switchportコマンドはルーターのサブインターフェースではなくスイッチのインターフェースで使います。",
+        "skillLabel": "Router-on-a-stick",
+        "options": [
+          "$\\texttt{encapsulation dot1Q 20}$",
+          "$\\texttt{vlan 20}$",
+          "$\\texttt{switchport access vlan 20}$",
+          "$\\texttt{switchport trunk allowed vlan 20}$"
+        ]
+      },
+      "CCNA-T1-013": {
+        "stem": "OSPFエリア内の全ルーターに$\\texttt{auto-cost reference-bandwidth 10000}$（10 Gbps）を設定しています。1 GbpsのGigabitEthernetインターフェースのOSPFコストはいくつですか。数値のみを入力してください。",
+        "explanation": "コストは基準帯域幅÷インターフェース帯域幅で10,000 Mbps÷1,000 Mbps＝10です。既定の基準100 Mbpsなら同じインターフェースのコストは1です。",
+        "skillLabel": "OSPFコスト"
+      },
+      "CCNA-T1-014": {
+        "stem": "新しい軽量アクセスポイントの近くに電源がなく、カテゴリ6のUTPでアクセススイッチのポートに接続しています。別の電源アダプターなしでAPを動かせるのは何によりますか。",
+        "explanation": "Power over Ethernetではスイッチポートが給電側、APが受電側となり同じ銅線で電力とデータを送ります。CAPWAPは制御とデータのトンネルで電力は送りません。",
+        "skillLabel": "PoE",
+        "options": [
+          "WLCがCAPWAPトンネル経由で給電する",
+          "クロスケーブルの未使用の対で給電する",
+          "スイッチがPoEの給電機器として動作する",
+          "光を電力に変える光トランシーバー"
+        ]
+      },
+      "CCNA-T1-015": {
+        "stem": "R1でACL 1が許可する全ホストが外部インターフェースG0/1の単一の公開アドレスを共有してインターネットに出られるようにします。設定を完成させるコマンドはどれですか。",
+        "explanation": "overloadでPATが有効になり、送信元ポートを変えて多数の内部ローカルアドレスが1つの内部グローバルアドレスを共有します。overloadなしでは同時に1台しかインターフェースアドレスに変換できません。",
+        "skillLabel": "PAT設定",
+        "options": [
+          "$\\texttt{ip nat inside source list 1 interface g0/1 overload}$",
+          "$\\texttt{ip nat outside source list 1 interface g0/1 overload}$",
+          "$\\texttt{ip nat inside source static 1 interface g0/1}$",
+          "$\\texttt{ip nat inside source list 1 interface g0/1}$"
+        ]
+      },
+      "CCNA-T1-016": {
+        "stem": "運用チームが指定リリースより古いソフトウェアの全機器一覧をネットワークコントローラーに求めるPythonスクリプトを書きます。使うインターフェースはどれですか。",
+        "explanation": "ノースバウンドAPIはコントローラーとそれを使うアプリやスクリプトの間にあります。NETCONFなどのサウスバウンドAPIはコントローラーと管理対象機器の間で使います。",
+        "skillLabel": "ノースバウンドAPIとサウスバウンドAPI",
+        "options": [
+          "コントローラーのサウスバウンドAPI",
+          "コントローラーのノースバウンドAPI",
+          "アンダーレイのルーティングプロトコル",
+          "機器のコンソールポート"
+        ]
+      },
+      "CCNA-T1-017": {
+        "stem": "500台のホストを収容するVLANで、十分な使用可能アドレスが得られる最長プレフィックス長はいくつですか。数値のみを入力してください。",
+        "explanation": "/23ならホスト部が9ビットで512アドレスのうち510台分使えます。/24は254台分で不足します。",
+        "skillLabel": "IPv4サブネット分割"
+      },
+      "CCNA-T1-018": {
+        "stem": "スイッチに$\\texttt{enable password Cisco1}$と$\\texttt{enable secret Tiger9!}$が設定されています。管理者が特権EXECモードに入るには何を入力しますか。",
+        "explanation": "両方ある場合はenable secretが優先されenable passwordは無視されます。secretは平文ではなく一方向ハッシュとして保存されます。",
+        "skillLabel": "機器のパスワード",
+        "options": [
+          "Tiger9!",
+          "Cisco1に続いてTiger9!",
+          "どちらのパスワードでもよい",
+          "Cisco1"
+        ]
+      },
+      "CCNA-T1-019": {
+        "stem": "レイヤー3スイッチに次の設定を追加しました。\n$$\\begin{array}{l}\\texttt{interface Vlan10}\\\\\\texttt{\\ ip address 10.1.10.1 255.255.255.0}\\\\\\texttt{\\ no shutdown}\\\\\\texttt{interface Vlan20}\\\\\\texttt{\\ ip address 10.1.20.1 255.255.255.0}\\\\\\texttt{\\ no shutdown}\\end{array}$$\n両SVIはup/upで各VLANのホストは自分のゲートウェイにpingできますがVLAN 10からVLAN 20のホストに到達できません。何が不足していますか。",
+        "explanation": "マルチレイヤースイッチでSVI間を転送するにはip routingでIPルーティングを全体で有効にします。SVIはすでにレイヤー3なのでno switchportは適用されず、両サブネットは直結なので静的経路も不要です。",
+        "skillLabel": "SVIによるVLAN間ルーティング",
+        "options": [
+          "グローバルコマンド$\\texttt{ip routing}$",
+          "各SVIの$\\texttt{no switchport}$コマンド",
+          "外部ルーターへのトランクリンク",
+          "スイッチの静的デフォルト経路"
+        ]
+      },
+      "CCNA-T1-020": {
+        "stem": "OSPFで学習した経路の既定の管理距離はいくつですか。数値のみを入力してください。",
+        "explanation": "OSPFの既定の管理距離は110です。EIGRP内部経路は90、静的経路は1で、同じプレフィックスではどちらもOSPFより優先されます。",
+        "skillLabel": "管理距離"
+      },
+      "CCNA-T1-021": {
+        "stem": "ブロードキャスト型イーサネットセグメント上のR1の出力です。\n$$\\begin{array}{l}\\texttt{R1\\#show ip ospf neighbor}\\\\\\texttt{Neighbor ID\\ \\ Pri\\ \\ State\\ \\ \\ \\ \\ \\ \\ \\ \\ Dead Time\\ \\ Address\\ \\ \\ Interface}\\\\\\texttt{2.2.2.2\\ \\ \\ \\ \\ \\ \\ \\ 1\\ \\ FULL/DR\\ \\ \\ \\ \\ \\ \\ 00:00:36\\ \\ \\ 10.0.0.2\\ \\ Gi0/0}\\\\\\texttt{3.3.3.3\\ \\ \\ \\ \\ \\ \\ \\ 1\\ \\ FULL/BDR\\ \\ \\ \\ \\ \\ 00:00:38\\ \\ \\ 10.0.0.3\\ \\ Gi0/0}\\\\\\texttt{4.4.4.4\\ \\ \\ \\ \\ \\ \\ \\ 1\\ \\ 2WAY/DROTHER\\ \\ 00:00:33\\ \\ \\ 10.0.0.4\\ \\ Gi0/0}\\end{array}$$\nネイバー4.4.4.4の状態を説明するのはどれですか。",
+        "explanation": "ブロードキャスト網ではDROTHERはDR、BDRとのみ完全な隣接関係を築き、互いには2-Wayのままが正常です。エリア不一致ならネイバーが表示されず、MTU不一致ならExStartやExchangeになります。",
+        "skillLabel": "OSPFネイバー表",
+        "options": [
+          "4.4.4.4は別エリアなのでHelloだけ交換する",
+          "4.4.4.4は優先度0なのでどのルーターも完全な隣接関係を築けない",
+          "R1も4.4.4.4もDROTHERなので仕様上2-Wayで止まる",
+          "2台のMTUが異なりデータベースを交換できない"
+        ]
+      },
+      "CCNA-T1-022": {
+        "stem": "SW1のVLAN 30のホストからGi0/1経由でSW2のVLAN 30のホストに到達できません。両スイッチにVLAN 30があります。\n$$\\begin{array}{l}\\texttt{SW1\\#show interfaces trunk}\\\\\\texttt{Port\\ \\ \\ Mode\\ \\ Encapsulation\\ \\ Status\\ \\ \\ \\ Native vlan}\\\\\\texttt{Gi0/1\\ \\ on\\ \\ \\ \\ 802.1q\\ \\ \\ \\ \\ \\ \\ \\ \\ trunking\\ \\ 1}\\\\\\texttt{\\ }\\\\\\texttt{Port\\ \\ \\ Vlans allowed on trunk}\\\\\\texttt{Gi0/1\\ \\ 1-20,40}\\\\\\texttt{\\ }\\\\\\texttt{Port\\ \\ \\ Vlans allowed and active in management domain}\\\\\\texttt{Gi0/1\\ \\ 1,10,20,40}\\end{array}$$\n原因は何ですか。",
+        "explanation": "許可は1～20と40でVLAN 30のフレームはGi0/1を通りません。出力ではonモードで802.1Qトランクが動作しネイティブVLANの問題を示す情報はありません。",
+        "skillLabel": "トランクの許可VLAN",
+        "options": [
+          "トランクのネイティブVLANがSW2と異なる",
+          "トランクが802.1Qの代わりにISLでタグを付けている",
+          "Gi0/1がまだDTPでトランクを交渉中",
+          "トランクの許可VLANリストにVLAN 30がない"
+        ]
+      },
+      "CCNA-T1-023": {
+        "stem": "スパインリーフ型データセンターでリーフ1のサーバーがリーフ4のサーバーへ送信します。通過するスパインスイッチは何台ですか。",
+        "explanation": "各リーフは全スパインに接続しリーフ間の直結はないため、リーフ間経路はリーフ、スパイン1台、リーフです。リーフが増えても遅延を予測できます。",
+        "skillLabel": "トポロジー構成",
+        "options": [
+          "リーフの設置数による",
+          "ちょうど1台",
+          "上りと下りで1台ずつ計2台",
+          "リーフ同士が直結するので0台"
+        ]
+      },
+      "CCNA-T1-024": {
+        "stem": "$\\texttt{service password-encryption}$の有効化後、稼働設定に回線パスワードがタイプ7の文字列で表示されます。監査人がなお問題視する理由は何ですか。",
+        "explanation": "service password-encryptionは簡単に元に戻せるタイプ7で難読化するだけです。のぞき見は防げても十分な保護にはならず強いハッシュを使うシークレットが推奨されます。",
+        "skillLabel": "機器のパスワード",
+        "options": [
+          "SSHがタイプ7を平文で送る",
+          "タイプ7はenable secretのハッシュを無効にする",
+          "タイプ7は弱い可逆暗号を使う",
+          "タイプ7はコンソールのパスワードしか隠さない"
+        ]
+      },
+      "CCNA-T1-025": {
+        "stem": "R2に$\\texttt{ntp server 10.0.0.1}$を設定しました。10.0.0.1の機器は同期済みでストラタム2です。R2の同期後にR2が報告するストラタムはいくつですか。数値のみを入力してください。",
+        "explanation": "NTPクライアントは同期先より1大きな値を報告するためストラタム2のサーバーのクライアントは3です。値が小さいほど基準時計に近くなります。",
+        "skillLabel": "NTPの階層"
+      },
+      "CCNA-T1-026": {
+        "stem": "各HTTPメソッドをREST APIで通常行うCRUD操作に対応付けてください。",
+        "explanation": "POSTは作成、GETは読み取り、PUTとPATCHは更新（PATCHは送った項目のみ変更）、DELETEは削除を行います。",
+        "skillLabel": "RESTとHTTPメソッド",
+        "rows": [
+          "$\\texttt{GET}$",
+          "$\\texttt{DELETE}$",
+          "$\\texttt{POST}$",
+          "$\\texttt{PATCH}$"
+        ],
+        "columns": [
+          "作成",
+          "読み取り",
+          "更新",
+          "削除"
+        ]
+      },
+      "CCNA-T1-027": {
+        "stem": "次の経路を参照してください。\n$$\\begin{array}{l}\\texttt{O\\ \\ 172.16.5.0/24 [110/3] via 10.0.0.2, 00:12:44, Gi0/0}\\end{array}$$\n110と3は何を表しますか。",
+        "explanation": "角括弧内は[管理距離/メトリック]です。OSPFのADは110でメトリックはコスト、ここでは3です。プロセスIDとエリアは経路表エントリに表示されません。",
+        "skillLabel": "経路表のコード",
+        "options": [
+          "OSPFコスト110と管理距離3",
+          "OSPFプロセス110とホップ数3",
+          "エリア110と等コスト経路3本",
+          "管理距離110とOSPFコスト3"
+        ]
+      },
+      "CCNA-T1-028": {
+        "stem": "SW1がSW2へのトランクについて次のメッセージを記録しました。\n$$\\begin{array}{l}\\texttt{\\%CDP-4-NATIVE\\_VLAN\\_MISMATCH: Native VLAN}\\\\\\texttt{mismatch discovered on GigabitEthernet0/1 (99),}\\\\\\texttt{with SW2 GigabitEthernet0/1 (1).}\\end{array}$$\nSW1の設定は正しいとします。SW2のGi0/1で問題を解決するコマンドはどれですか。",
+        "explanation": "ネイティブVLANはSW1で99、SW2で1です。SW2を99にすれば一致します。許可リストを変更してもタグなしで送るVLANは変わりません。",
+        "skillLabel": "ネイティブVLAN不一致",
+        "options": [
+          "$\\texttt{switchport mode trunk}$",
+          "$\\texttt{switchport trunk native vlan 99}$",
+          "$\\texttt{switchport access vlan 99}$",
+          "$\\texttt{switchport trunk allowed vlan 99}$"
+        ]
+      },
+      "CCNA-T1-029": {
+        "stem": "ホストの設定は172.16.45.130/20です。このサブネットのブロードキャストアドレスの第3オクテットはいくつですか。数値のみを入力してください。",
+        "explanation": "/20は255.255.240.0なので第3オクテットで32、48のように16刻みです。45は172.16.32.0に属しブロードキャストは172.16.47.255です。",
+        "skillLabel": "IPv4サブネット分割"
+      },
+      "CCNA-T1-030": {
+        "stem": "同じイーサネットセグメントの4台が同時にOSPFを開始します。優先度とルーターIDはR1が1と4.4.4.4、R2が10と1.1.1.1、R3が10と2.2.2.2、R4が0と9.9.9.9です。DRはどれですか。",
+        "explanation": "インターフェース優先度の最大値10でR2とR3が並び、ルーターIDが大きいR3（2.2.2.2）がDR、R2がBDRです。R4は最大IDでも優先度0で対象外です。",
+        "skillLabel": "DRとBDRの選出",
+        "options": [
+          "R1",
+          "R3",
+          "R2",
+          "R4"
+        ]
+      },
+      "CCNA-T1-031": {
+        "stem": "VPNではすでにパスワードを求めています。単独で追加して真の多要素認証になるものはどれですか。2つ選んでください。",
+        "explanation": "MFAは知識、所持、生体の異なる種類を組み合わせます。認証アプリのコードは所持、指紋は生体ですが、別のパスワードや秘密の回答は知識の追加にすぎません。",
+        "skillLabel": "多要素認証",
+        "options": [
+          "パスワードの最低文字数の増加",
+          "別の2つ目のパスワード",
+          "認証アプリのワンタイムコード",
+          "指紋スキャン",
+          "秘密の質問への回答"
+        ]
+      },
+      "CCNA-T1-032": {
+        "stem": "キャンパス内で8 km離れた2棟を10 Gbpsで接続するにはどのケーブルを選びますか。",
+        "explanation": "シングルモードは細いコアとレーザーで何kmも届きます。10 Gbpsのマルチモードは数百mまで、銅線イーサネットは100 mまでです。",
+        "skillLabel": "ケーブル配線",
+        "options": [
+          "カテゴリ6a UTP",
+          "シングルモード光ファイバー",
+          "マルチモード光ファイバー",
+          "シールド付きカテゴリ7銅線"
+        ]
+      },
+      "CCNA-T1-033": {
+        "stem": "Ciscoスイッチ2台をともにDTP対応のポートで接続します。リンク両端の各設定の組み合わせで実際の動作モードを選んでください。",
+        "explanation": "一方が積極的に要求し（desirableまたはtrunk）他方が応じる（auto、desirable、trunk）とトランクになります。両側autoは互いに待つためアクセスのままで、access固定でもトランクになりません。",
+        "skillLabel": "DTPモード",
+        "rows": [
+          "dynamic autoとdynamic auto",
+          "dynamic autoとdynamic desirable",
+          "trunkとdynamic auto",
+          "accessとdynamic desirable"
+        ],
+        "columns": [
+          "トランク",
+          "アクセス"
+        ]
+      },
+      "CCNA-T1-034": {
+        "stem": "R1はEIGRPとOSPFを実行し、既定設定で両方から192.168.50.0/24を学習します。R1が採用する経路はどれですか。",
+        "explanation": "異なる情報源でプレフィックスが同じ場合は管理距離が小さい方を採用しEIGRP内部（90）がOSPF（110）に勝ちます。異なるプロトコルのメトリック同士は比較しません。",
+        "skillLabel": "管理距離",
+        "options": [
+          "R1が先に学習した方を取り消されるまで使う",
+          "OSPFコストの方が正確なのでOSPF経路",
+          "R1が両プロトコル間で負荷分散するため両経路",
+          "管理距離90の方が小さいのでEIGRP経路"
+        ]
+      },
+      "CCNA-T1-035": {
+        "stem": "アドレスのないWindowsノートPCがDHCPサーバーのあるLANに接続します。DHCPメッセージを交換順に並べてください。",
+        "explanation": "DHCPリースはDORAの順です。クライアントがDiscoverをブロードキャストし、サーバーがOfferで応じ、クライアントが提案アドレスをRequestで要求し、サーバーがAcknowledgmentで確定します。",
+        "skillLabel": "DHCPの動作",
+        "options": [
+          "クライアントからのDHCPDISCOVER",
+          "サーバーからのDHCPOFFER",
+          "クライアントからのDHCPREQUEST",
+          "サーバーからのDHCPACK"
+        ]
+      },
+      "CCNA-T1-036": {
+        "stem": "コントローラーがインターフェースについて次のJSONを返します。\n$$\\begin{array}{l}\\texttt{\\{}\\\\\\texttt{\\ \\ \"name\": \"GigabitEthernet1/0/1\",}\\\\\\texttt{\\ \\ \"enabled\": true,}\\\\\\texttt{\\ \\ \"mtu\": 1500,}\\\\\\texttt{\\ \\ \"vlans\": [10, 20]}\\\\\\texttt{\\}}\\end{array}$$\n$\\texttt{\"enabled\"}$の値のJSONデータ型はどれですか。",
+        "explanation": "引用符なしのtrueとfalseはJSONの真偽値です。二重引用符付きの\"true\"は文字列、1500は数値、[10, 20]は配列です。",
+        "skillLabel": "JSONデータ型",
+        "options": [
+          "真偽値",
+          "文字列",
+          "数値",
+          "配列"
+        ]
+      },
+      "CCNA-T1-037": {
+        "stem": "拠点間トンネルでペイロードの機密性を保ちNAT機器を通過するには、どのIPsecプロトコルで通信を運びますか。",
+        "explanation": "ESPは暗号化と完全性を提供しNATトラバーサルでNATを通れます。AHはIPヘッダーを含め認証するため暗号化は行わず、NATでアドレスが変わると認証に失敗します。",
+        "skillLabel": "IPsecプロトコル",
+        "options": [
+          "ESP",
+          "IKE",
+          "AH",
+          "GRE"
+        ]
+      },
+      "CCNA-T1-038": {
+        "stem": "Cisco CatalystスイッチのLLDPについて正しい記述はどれですか。2つ選んでください。",
+        "explanation": "LLDPはベンダー中立のIEEE 802.1ABで、Catalyst IOSとIOS XEではグローバルでlldp runを入力するまで無効です（Nexusなどでは既定で有効）。既定で有効な独自規格で更新60秒、保持180秒なのはCDPです。LLDPは既定で30秒と120秒で、どちらもIPなしでレイヤー2で動作します。",
+        "skillLabel": "LLDP",
+        "options": [
+          "Cisco独自で全インターフェースで既定で有効",
+          "IEEE 802.1AB規格で他社製の隣接機器も検出できる",
+          "60秒ごとに広告を送り保持時間は180秒",
+          "情報交換前に両隣接機器にIPアドレスが必要",
+          "CatalystのIOSおよびIOS XEスイッチでは既定で無効"
+        ]
+      },
+      "CCNA-T1-039": {
+        "stem": "同じイーサネットリンクのルーター2台がOSPFネイバーになりません。隣接関係の成立を妨げる不一致はどれですか。2つ選んでください。",
+        "explanation": "HelloとDeadのタイマー、エリアID、サブネット、認証が一致する必要があります。プロセスIDはローカルのみで意味を持ち、優先度はDR選出だけに影響し、ルーターIDは異なる必要があります。",
+        "skillLabel": "OSPF隣接関係の条件",
+        "options": [
+          "両インターフェースのOSPF優先度",
+          "両ルーターのOSPFプロセスID",
+          "リンクのHello間隔とDead間隔",
+          "両ルーターのルーターID",
+          "接続インターフェースのエリアID"
+        ]
+      },
+      "CCNA-T1-040": {
+        "stem": "10.20.0.0/22を/26に分割します。/26サブネットはいくつできますか。数値のみを入力してください。",
+        "explanation": "/22から/26へ4ビット借りるので2の4乗＝16サブネットとなり、各64アドレスです。",
+        "skillLabel": "IPv4サブネット分割"
+      },
+      "CCNA-T1-041": {
+        "stem": "サーバーNICは100 Mbps全二重固定です。接続先スイッチポートの次の出力から最も考えられるエラー原因はどれですか。\n$$\\begin{array}{l}\\texttt{SW1\\#show interfaces gigabitEthernet0/2}\\\\\\texttt{GigabitEthernet0/2 is up, line protocol is up}\\\\\\texttt{\\ \\ Half-duplex, 100Mb/s, media type is RJ45}\\\\\\texttt{\\ \\ \\ \\ \\ 2014 output errors, 1735 collisions}\\\\\\texttt{\\ \\ \\ \\ \\ 0 babbles, 611 late collision, 0 deferred}\\end{array}$$",
+        "explanation": "片側が固定だとスイッチの自動交渉では速度だけ検出でき、100 Mbpsリンクは半二重になります。半二重側で衝突や遅延衝突を記録します。速度不一致ならリンクダウンし、干渉ならCRCエラーが出ます。",
+        "skillLabel": "インターフェースエラー",
+        "options": [
+          "SW1とサーバーの二重方式の不一致",
+          "SW1とサーバーの速度の不一致",
+          "ケーブル付近の電磁干渉",
+          "サーバーNICのMTU設定の不一致"
+        ]
+      },
+      "CCNA-T1-042": {
+        "stem": "R1がOSPFで10.20.0.0/16を学習します。OSPF経路が消えた場合だけ使う172.16.9.1経由の予備静的経路を設定するコマンドはどれですか。",
+        "explanation": "予備の静的経路は主経路より高い管理距離が必要で115ならOSPF経路（110）がある間は表に入りません。AD 100や既定の1では即座にOSPFを置き換えます。静的経路にはワイルドカードでなくサブネットマスクを使います。",
+        "skillLabel": "フローティングスタティックルート",
+        "options": [
+          "$\\texttt{ip route 10.20.0.0 255.255.0.0 172.16.9.1}$",
+          "$\\texttt{ip route 10.20.0.0 0.0.255.255 172.16.9.1 115}$",
+          "$\\texttt{ip route 10.20.0.0 255.255.0.0 172.16.9.1 100}$",
+          "$\\texttt{ip route 10.20.0.0 255.255.0.0 172.16.9.1 115}$"
+        ]
+      },
+      "CCNA-T1-043": {
+        "stem": "CiscoスイッチでCDP非対応の隣接他社製スイッチを検出します。必要なプロトコルを有効にするグローバル設定コマンドはどれですか。",
+        "explanation": "lldp runで他社機器も対応する標準規格LLDPが全体で有効になります。lldp transmitは全体でLLDPが稼働後にのみ機能するインターフェースコマンドです。",
+        "skillLabel": "LLDP",
+        "options": [
+          "$\\texttt{lldp transmit}$",
+          "$\\texttt{cdp advertise-v2}$",
+          "$\\texttt{cdp run}$",
+          "$\\texttt{lldp run}$"
+        ]
+      },
+      "CCNA-T1-044": {
+        "stem": "ホテルで働く営業担当者がノートPCから本社網へ安全に接続するのに適したVPNはどれですか。",
+        "explanation": "リモートアクセスVPNは通常クライアントやTLSベースのポータルで個人を社内網に接続します。拠点間VPNはルーターやファイアウォールなどのゲートウェイでネットワーク同士を結びます。",
+        "skillLabel": "VPNの種類",
+        "options": [
+          "MPLS VPN",
+          "IPsecなしのGREトンネル",
+          "リモートアクセスVPN",
+          "拠点間VPN"
+        ]
+      },
+      "CCNA-T1-045": {
+        "stem": "インターフェース停止時にルーターがSNMPマネージャーに通知し、確認応答がなければ再送するにはどのSNMPメッセージを使いますか。",
+        "explanation": "Informは要求なしに送る通知でマネージャーが確認応答するため、応答がなければエージェントが再送します。Trapも自発通知ですが確認応答がなく失われても再送されません。",
+        "skillLabel": "SNMPメッセージ",
+        "options": [
+          "Set-request",
+          "Get-response",
+          "Inform",
+          "Trap"
+        ]
+      },
+      "CCNA-T1-046": {
+        "stem": "ネットワーク構成管理でのAnsibleについて正しい記述はどれですか。",
+        "explanation": "Ansibleは対象機器にエージェントを必要とせず制御ノードが接続し（多くのネットワーク機器はSSH）、YAMLプレイブックのタスクを実行します。エージェント型プル方式はPuppetやChef、HCLと状態ファイルはTerraformです。",
+        "skillLabel": "Ansible",
+        "options": [
+          "各機器からテレメトリをストリーミングしSNMPポーリングを置き換える",
+          "機器構成をHCLの状態ファイルとしてのみ格納する",
+          "エージェント不要で通常SSH経由でYAMLプレイブックのタスクをプッシュする",
+          "各スイッチに定期的に設定を取得するエージェントが必要"
+        ]
+      },
+      "CCNA-T1-047": {
+        "stem": "R1に$\\texttt{router-id}$コマンドはありません。Loopback0は10.255.0.1、Loopback1は10.255.0.9、GigabitEthernet0/0は192.168.1.1で全て稼働中です。OSPFが選ぶルーターIDはどれですか。",
+        "explanation": "手動指定がないと稼働中のループバックの最大IPv4アドレス10.255.0.9を選びます。物理インターフェースはループバックにアドレスがないときだけ使うので、数値の大きい192.168.1.1は選ばれません。",
+        "skillLabel": "OSPFルーターID",
+        "options": [
+          "10.255.0.1",
+          "192.168.1.1",
+          "0.0.0.0",
+          "10.255.0.9"
+        ]
+      },
+      "CCNA-T1-048": {
+        "stem": "SW1とSW2を2本のリンクで接続します。SW1の両ポートに$\\texttt{channel-group 1 mode passive}$を設定し、SW2の両ポートも同じ設定です。結果はどうなりますか。",
+        "explanation": "passiveはLACPパケットに応答するだけで自ら開始しません。両端passiveだと交渉がなくリンクは別々のままでスパニングツリーが1本を遮断します。少なくとも一方はactiveが必要です。",
+        "skillLabel": "LACPモード",
+        "options": [
+          "どちらもLACPを開始せずEtherChannelは形成されない",
+          "LACP開始失敗後PAgPのEtherChannelが形成される",
+          "2本を束ねたLACPのEtherChannelが形成される",
+          "チャネル設定ミスでポートがerr-disabledになる"
+        ]
+      },
+      "CCNA-T1-049": {
+        "stem": "各特徴に該当するトランスポートプロトコルを選んでください。",
+        "explanation": "接続指向のTCPはハンドシェイク、シーケンス番号、確認応答、ウィンドウ制御を使います。UDPは8バイトの小さなヘッダーで配送保証がなく、再送が間に合わない遅延に敏感な音声や映像に適します。",
+        "skillLabel": "TCPとUDP",
+        "rows": [
+          "3ウェイハンドシェイクでセッションを確立する",
+          "シーケンス番号のない8バイトヘッダーを使う",
+          "受信側がフローを制御できるウィンドウ制御を使う",
+          "RTPでリアルタイム音声を運ぶのによく使う"
+        ],
+        "columns": [
+          "TCP",
+          "UDP"
+        ]
+      },
+      "CCNA-T1-050": {
+        "stem": "RFC 1918のプライベート範囲に属するアドレスはどれですか。",
+        "explanation": "範囲は10.0.0.0/8、172.16.0.0/12（172.16～172.31）、192.168.0.0/16で、172.20.14.9が該当します。172.32は範囲のすぐ外で100.64.0.0/10はRFC 1918ではなくキャリアグレードNAT用の共有空間です。",
+        "skillLabel": "プライベートIPv4",
+        "options": [
+          "192.169.1.10",
+          "172.32.1.9",
+          "100.64.3.2",
+          "172.20.14.9"
+        ]
+      },
+      "CCNA-T1-051": {
+        "stem": "デフォルト経路を設定するコマンドはどれですか。2つ選んでください。",
+        "explanation": "全宛先に一致するIPv4の0.0.0.0/0とIPv6の::/0がデフォルトです。/32や/128は単一アドレスに一致するホスト経路で、0.0.0.0に255.255.255.255のマスクなら0.0.0.0自体だけに一致します。",
+        "skillLabel": "デフォルト経路",
+        "options": [
+          "$\\texttt{ip route 255.255.255.255 255.255.255.255 198.51.100.1}$",
+          "$\\texttt{ipv6 route ::/128 2001:db8:acad::1}$",
+          "$\\texttt{ipv6 route ::/0 2001:db8:acad::1}$",
+          "$\\texttt{ip route 0.0.0.0 0.0.0.0 198.51.100.1}$",
+          "$\\texttt{ip route 0.0.0.0 255.255.255.255 198.51.100.1}$"
+        ]
+      },
+      "CCNA-T1-052": {
+        "stem": "R1配下の10.1.1.0/24からR3配下のサーバーLAN 10.3.3.0/24への到達だけを禁止し、他の全ネットワークへは到達可能にします。10.1.1.0 0.0.0.255を拒否する標準ACLはどこに適用しますか。",
+        "explanation": "標準ACLは送信元だけを見るため、できるだけ宛先に近づけないと他の通信も遮断します。R1の入力方向では10.1.1.0/24を全ネットワークから切り離します。",
+        "skillLabel": "ACLの配置",
+        "options": [
+          "R3のサーバーLAN側の出力方向",
+          "R3のサーバーLAN側の入力方向",
+          "R1の10.1.1.0/24 LAN側の入力方向",
+          "R1のR3に向かうWAN側の出力方向"
+        ]
+      },
+      "CCNA-T1-053": {
+        "stem": "LACP EtherChannelを確認しました。\n$$\\begin{array}{l}\\texttt{SW1\\#show etherchannel summary}\\\\\\texttt{Flags: D - down\\ \\ P - bundled in port-channel}\\\\\\texttt{\\ \\ \\ \\ \\ \\ \\ s - suspended\\ \\ U - in use\\ \\ S - Layer2}\\\\\\texttt{\\ }\\\\\\texttt{Group\\ \\ Port-channel\\ \\ Protocol\\ \\ Ports}\\\\\\texttt{1\\ \\ \\ \\ \\ \\ Po1(SU)\\ \\ \\ \\ \\ \\ \\ LACP\\ \\ \\ \\ \\ \\ Gi0/1(P) Gi0/2(s)}\\end{array}$$\nGi0/2が束ねられない最も可能性の高い原因はどれですか。",
+        "explanation": "保留されたポートは通常、速度、二重方式、アクセスVLAN、許可VLANなどが他と一致しません。停止ならD、Po1はSU（使用中）で、Gi0/1のように相手がpassiveでもactive側と束ねられます。",
+        "skillLabel": "EtherChannelのトラブルシューティング",
+        "options": [
+          "Gi0/2の速度、二重方式、VLANのいずれかがGi0/1と異なる",
+          "SW1でGi0/2が管理上停止されている",
+          "Port-channel 1がダウンし全メンバーが転送不能",
+          "隣接機器のポートがLACP passive設定"
+        ]
+      },
+      "CCNA-T1-054": {
+        "stem": "R1のGi0/0は172.16.20.1/26、Gi0/1は172.16.20.65/26です。Gi0/0だけでOSPFエリア0を有効にするコマンドはどれですか。",
+        "explanation": "ワイルドカード0.0.0.0は1つのインターフェースアドレスだけに一致します。0.0.0.255と0.0.0.127は172.16.20.65も含み、0.0.0.63のコマンドはエリア1です。",
+        "skillLabel": "OSPFのnetworkコマンド",
+        "options": [
+          "$\\texttt{network 172.16.20.0 0.0.0.63 area 1}$",
+          "$\\texttt{network 172.16.20.1 0.0.0.0 area 0}$",
+          "$\\texttt{network 172.16.20.0 0.0.0.255 area 0}$",
+          "$\\texttt{network 172.16.20.0 0.0.0.127 area 0}$"
+        ]
+      },
+      "CCNA-T1-055": {
+        "stem": "ルーターにsyslogサーバーと$\\texttt{logging trap warnings}$を設定しました。サーバーに送られるメッセージはどれですか。2つ選んでください。",
+        "explanation": "設定レベルとそれより重大な小さい番号をすべて送ります。warningsは4なので0～4が送られ、軽いnotifications（5）、informational（6）、debugging（7）は除外されます。",
+        "skillLabel": "Syslogの重大度",
+        "options": [
+          "重大度6（informational）",
+          "重大度5（notifications）",
+          "重大度4（warnings）",
+          "重大度2（critical）",
+          "重大度7（debugging）"
+        ]
+      },
+      "CCNA-T1-056": {
+        "stem": "望ましいクラウド網（VPC、サブネット、セキュリティグループ）を設定ファイルに記述し、記録済み状態と比較して作成、変更、削除の対象を判断するツールはどれですか。",
+        "explanation": "Terraformは宣言型のIaCです。HCLファイルで最終状態を記述し状態ファイルに現状を記録するため、計画に必要な変更が示されます。Ansibleのアドホックコマンドは状態を保存せず1つのタスクを即時実行します。",
+        "skillLabel": "Terraform",
+        "options": [
+          "Ansibleのアドホックコマンド",
+          "SNMPv3",
+          "Terraform",
+          "Syslog"
+        ]
+      },
+      "CCNA-T1-057": {
+        "stem": "10.1.1.0/24のLANにつながるR1のG0/0の入力方向にACL 110を適用しました。\n$$\\begin{array}{l}\\texttt{R1\\#show access-lists}\\\\\\texttt{Extended IP access list 110}\\\\\\texttt{\\ \\ \\ \\ 10 deny tcp 10.1.1.0 0.0.0.255 any eq telnet}\\\\\\texttt{\\ \\ \\ \\ 20 permit tcp 10.1.1.0 0.0.0.255 any eq 22}\\\\\\texttt{\\ \\ \\ \\ 30 permit icmp any any}\\end{array}$$\nホスト10.1.1.5から許可される通信はどれですか。",
+        "explanation": "SSH（TCP 22）は行20で許可されます。DNSとHTTPSはどの行にも一致せず各ACL末尾の暗黙の拒否に該当し、Telnetは行10で拒否されます。",
+        "skillLabel": "拡張ACL",
+        "options": [
+          "192.0.2.10へのSSH",
+          "192.0.2.10へのTelnet",
+          "8.8.8.8へのDNS問い合わせ",
+          "192.0.2.10へのHTTPS"
+        ]
+      },
+      "CCNA-T1-058": {
+        "stem": "4台のスイッチがVLAN 1でRapid PVST+を実行しています。\n\n| Switch | Bridge priority | MAC address |\n|---|---|---|\n| SW1 | 32769 | 0011.1111.1111 |\n| SW2 | 4097 | 00aa.aaaa.aaaa |\n| SW3 | 4097 | 0022.2222.2222 |\n| SW4 | 32769 | 0000.0000.0001 |\n\nルートブリッジになるのはどれですか。",
+        "explanation": "最小ブリッジIDが選ばれ、まず優先度を比較します。SW2とSW3は4097で同じなのでMACアドレスの小さいSW3が選ばれます。SW4のMACは最小ですが優先度の数値が大きくMACの比較に進みません。",
+        "skillLabel": "ルートブリッジ選出",
+        "options": [
+          "SW1",
+          "SW3",
+          "SW2",
+          "SW4"
+        ]
+      },
+      "CCNA-T1-059": {
+        "stem": "R1が10.200.1.1宛てのパケットを受信します。経路表を参照してください。\n$$\\begin{array}{l}\\texttt{R1\\#show ip route}\\\\\\texttt{Gateway of last resort is 192.0.2.1 to network 0.0.0.0}\\\\\\texttt{S*\\ \\ \\ 0.0.0.0/0 [1/0] via 192.0.2.1}\\\\\\texttt{O\\ \\ \\ \\ 10.0.0.0/8 [110/20] via 10.9.0.2}\\\\\\texttt{O\\ \\ \\ \\ 10.100.0.0/16 [110/10] via 10.9.0.6}\\end{array}$$\nR1はどこへ送りますか。",
+        "explanation": "10.200.1.1は10.100.0.0/16には入りませんが、デフォルトの/0より長い10.0.0.0/8に一致します。最終手段のゲートウェイはより具体的な一致がない場合のみ使います。",
+        "skillLabel": "最終手段のゲートウェイ",
+        "options": [
+          "10.9.0.6へ",
+          "10.9.0.2へ",
+          "送らず破棄する",
+          "192.0.2.1へ"
+        ]
+      },
+      "CCNA-T1-060": {
+        "stem": "ヘルプデスク担当者がWindows PCのIPアドレス、デフォルトゲートウェイ、DNSサーバー、MACアドレスを1つのコマンドで確認します。どれを実行しますか。",
+        "explanation": "ipconfig /allはIPアドレスとゲートウェイに加え物理アドレス、DHCP詳細、DNSサーバーも表示します。ipconfig単独ではMACアドレスとDNSサーバーが省かれます。",
+        "skillLabel": "クライアントIPの確認",
+        "options": [
+          "$\\texttt{ipconfig /all}$",
+          "$\\texttt{arp -a}$",
+          "$\\texttt{netstat -r}$",
+          "$\\texttt{ipconfig}$"
+        ]
+      },
+      "CCNA-T1-061": {
+        "stem": "2001:0db8:0000:0000:0a00:0000:0000:0010の正しい短縮表記はどれですか。",
+        "explanation": "各グループの先頭のゼロを省き、連続した全ゼログループを1か所だけ::にできます。::を2回使うと曖昧で無効です。省けるのは先頭だけなのでa00はaになりません。2001:db8::a00:10はa00の前にゼログループが4つある別のアドレスです。",
+        "skillLabel": "IPv6アドレス指定",
+        "options": [
+          "2001:db8::a00::10",
+          "2001:db8::a00:10",
+          "2001:db8:0:0:a::10",
+          "2001:db8::a00:0:0:10"
+        ]
+      },
+      "CCNA-T1-062": {
+        "stem": "短いパスコスト方式でSW3からルートブリッジへの経路が2本あります。Gi0/1は100 Mbpsでルートに直結し、Gi0/2は10 GbpsでSW2に接続し、SW2は別の10 Gbpsでルートに接続します。SW3のルートポートとルートパスコストはどれですか。",
+        "explanation": "短い方式では100 Mbpsが19、10 Gbpsが2です。SW2経由は2＋2＝4で直結の19より小さく、Gi0/2がコスト4のルートポートです。2ではSW3のリンクしか数えずSW2からルートまでを無視しています。",
+        "skillLabel": "ルートポート選択",
+        "options": [
+          "Gi0/2、コスト4",
+          "Gi0/2、コスト2",
+          "Gi0/1、コスト19",
+          "Gi0/1、コスト4"
+        ]
+      },
+      "CCNA-T1-063": {
+        "stem": "R1のGi0/1には利用者PCだけがつながります。サブネットをOSPFで広告し続けながらR1がこのポートからHelloを送らないようにするコマンドはどれですか。",
+        "explanation": "パッシブインターフェースは広告されますがHelloを送らないのでネイバーは成立しません。network文を消すとサブネットの広告が止まり、優先度0ではDR選出から外れるだけです。",
+        "skillLabel": "パッシブインターフェース",
+        "options": [
+          "$\\texttt{passive-interface GigabitEthernet0/1}$",
+          "Gi0/1で$\\texttt{ip ospf priority 0}$",
+          "Gi0/1のサブネットに$\\texttt{no network}$",
+          "GigabitEthernet0/1で$\\texttt{ip ospf hello-interval 0}$"
+        ]
+      },
+      "CCNA-T1-064": {
+        "stem": "ACLエントリを172.16.8.32/27の全アドレスに一致させます。ワイルドカードマスクが0.0.0.xのときxはいくつですか。数値のみを入力してください。",
+        "explanation": "/27のマスク255.255.255.224を反転し、255－224＝31なので0.0.0.31です。172.16.8.32～172.16.8.63の32アドレスに一致します。",
+        "skillLabel": "ワイルドカードマスク"
+      },
+      "CCNA-T1-065": {
+        "stem": "VLAN 20（10.20.0.0/24）のホストが別サブネットのDHCPサーバー10.99.0.10からアドレスを取得できません。ルーターのG0/0.20がVLAN 20のデフォルトゲートウェイです。$\\texttt{ip helper-address 10.99.0.10}$をどこに設定しますか。",
+        "explanation": "クライアントのDiscoverブロードキャストを受信するルーターインターフェースに設定するとサーバーへユニキャスト転送します。サーバー側にはブロードキャストが届かないので設定しても無効です。",
+        "skillLabel": "DHCPリレー",
+        "options": [
+          "各クライアントのアクセススイッチポート",
+          "ルーターのグローバル設定モード",
+          "DHCPサーバー側のインターフェース",
+          "クライアント側のG0/0.20"
+        ]
+      },
+      "CCNA-T1-066": {
+        "stem": "スクリプトがトークンヘッダーなしでコントローラーAPIにGET要求を送りHTTP 401を受け取りました。意味は何ですか。",
+        "explanation": "401 Unauthorizedは未認証なのでスクリプトでログインしてトークンを送る必要があります。404はNot Found、201はCreated、500はサーバー内部エラーです。",
+        "skillLabel": "RESTステータスコード",
+        "options": [
+          "リソースが作成され場所が返された",
+          "要求に有効な認証情報がない",
+          "URIがサーバーのどのリソースにも一致しない",
+          "処理時にサーバー内部エラーが起きた"
+        ]
+      },
+      "CCNA-T1-067": {
+        "stem": "ネクストホップ10.1.1.2経由でサーバー192.168.10.25へのホスト経路を作るコマンドはどれですか。",
+        "explanation": "単一アドレスに一致させるため/32（255.255.255.255）を使います。255.255.255.0は/24全体で、$\\texttt{ip host}$は経路ではなくローカルの名前とアドレスの対応を作ります。",
+        "skillLabel": "静的ルーティング",
+        "options": [
+          "$\\texttt{ip route 192.168.10.25 255.255.255.255 10.1.1.2}$",
+          "$\\texttt{ip host 192.168.10.25 10.1.1.2}$",
+          "$\\texttt{ip route 192.168.10.25 0.0.0.0 10.1.1.2}$",
+          "$\\texttt{ip route 192.168.10.25 255.255.255.0 10.1.1.2}$"
+        ]
+      },
+      "CCNA-T1-068": {
+        "stem": "安定したRapid PVST+構成で破棄状態になるポートの役割はどれですか。2つ選んでください。",
+        "explanation": "代替（ルートへの予備経路）とバックアップ（共有セグメントの指定ポートの予備）が破棄します。ルートと指定は転送し、エッジは即座に転送するPortFastポートです。",
+        "skillLabel": "RSTPポートの役割",
+        "options": [
+          "指定",
+          "エッジ",
+          "ルート",
+          "代替",
+          "バックアップ"
+        ]
+      },
+      "CCNA-T1-069": {
+        "stem": "北米で隣接APが重複しないよう2.4 GHz帯を計画します。どのチャネルの組み合わせを使いますか。",
+        "explanation": "2.4 GHz帯では各チャネルが約22 MHz幅で中心間隔は5 MHzしかなく、北米で重複しない3つは1、6、11だけです。4チャネル差では一部重なります。",
+        "skillLabel": "無線の原理",
+        "options": [
+          "1、6、11",
+          "1、4、7、10",
+          "1、5、9",
+          "2、7、12"
+        ]
+      },
+      "CCNA-T1-070": {
+        "stem": "VLAN 10でDHCPスヌーピングを有効にすると全クライアントがアドレスを取得できません。正規サーバーへはアップリンクG1/0/24を通ります。どうしますか。",
+        "explanation": "有効化すると全ポートが非信頼となり正規サーバーのOfferも含め受信したサーバーメッセージを破棄します。正規サーバー側のアップリンクだけを信頼すればOfferを通し、アクセスポートの不正サーバーは遮断し続けます。",
+        "skillLabel": "DHCPスヌーピング",
+        "options": [
+          "アクセスポートのポートセキュリティを無効にする",
+          "G1/0/24に$\\texttt{ip dhcp snooping trust}$を設定する",
+          "全アクセスポートに$\\texttt{ip dhcp snooping trust}$を設定する",
+          "スイッチにip helper-addressを追加する"
+        ]
+      },
+      "CCNA-T1-071": {
+        "stem": "境界ルーターR1にISPへの静的デフォルト経路があります。R1が他のOSPFルーターにデフォルト経路を広告するコマンドはどれですか。",
+        "explanation": "$\\texttt{default-information originate}$は経路表にデフォルト経路があるとOSPFに注入します。network文は一致するインターフェースでOSPFを有効にするだけで、直結経路の再配布でも静的デフォルトは広告されません。",
+        "skillLabel": "OSPFデフォルト経路",
+        "options": [
+          "$\\texttt{redistribute connected}$を$\\texttt{router ospf 1}$配下で実行",
+          "$\\texttt{default-information originate}$を$\\texttt{router ospf 1}$配下で実行",
+          "$\\texttt{network 0.0.0.0 255.255.255.255 area 0}$を$\\texttt{router ospf 1}$配下で実行",
+          "$\\texttt{ip default-gateway}$にISPアドレスを指定"
+        ]
+      },
+      "CCNA-T1-072": {
+        "stem": "各IPv6アドレスの種類を選んでください。",
+        "explanation": "FE80::/10はリンクローカル、2000::/3はグローバルユニキャスト、FC00::/7（実質FD00::/8）はユニークローカル、FF00::/8はマルチキャストです。FF02::5は全OSPFルーターのグループです。",
+        "skillLabel": "IPv6アドレスの種類",
+        "rows": [
+          "FE80::1A2B:3CFF:FE4D:5E6F",
+          "2001:DB8:ACAD:1::1",
+          "FD12:3456:789A::1",
+          "FF02::5"
+        ],
+        "columns": [
+          "グローバルユニキャスト",
+          "ユニークローカル",
+          "リンクローカル",
+          "マルチキャスト"
+        ]
+      },
+      "CCNA-T1-073": {
+        "stem": "アクセスポートGi0/5に$\\texttt{spanning-tree portfast}$と$\\texttt{spanning-tree bpduguard enable}$が設定されています。利用者がBPDUを送る小型スイッチをGi0/5に接続するとどうなりますか。",
+        "explanation": "BPDUガードはBPDU受信直後にポートをerr-disabledにします。ガードがなければPortFastポートはエッジ状態を失うだけです。root-inconsistentにするのはルートガードです。",
+        "skillLabel": "BPDUガード",
+        "options": [
+          "Gi0/5はBPDUを無視し転送を続ける",
+          "Gi0/5はroot-inconsistentになる",
+          "Gi0/5はerr-disabledになる",
+          "Gi0/5はPortFastを解除して転送を続ける"
+        ]
+      },
+      "CCNA-T1-074": {
+        "stem": "各経路の情報源をCiscoルーターの既定の管理距離に対応付けてください。",
+        "explanation": "最も信頼される直結は0、静的経路は1、EIGRP内部は90、OSPFは110です。同じプレフィックスを複数の情報源から得た場合は小さい方が優先されます。",
+        "skillLabel": "管理距離",
+        "rows": [
+          "OSPF経路",
+          "直結インターフェース",
+          "EIGRP内部経路",
+          "ネクストホップアドレス付き静的経路"
+        ],
+        "columns": [
+          "0",
+          "1",
+          "90",
+          "110"
+        ]
+      },
+      "CCNA-T1-075": {
+        "stem": "音声ベアラ（RTP）通信を低遅延、低ジッターで扱うための標準的なDSCPマーキングはどれですか。",
+        "explanation": "音声ペイロードに推奨されるホップごとの動作はExpedited Forwarding（DSCP 46）です。AF41は対話型映像に多く使われ、CS1はベストエフォートより低いスカベンジャー通信を示します。",
+        "skillLabel": "QoSマーキング",
+        "options": [
+          "デフォルト（DF）",
+          "AF41",
+          "CS1",
+          "EF"
+        ]
+      },
+      "CCNA-T1-076": {
+        "stem": "400台のスイッチの手動CLI変更をテンプレートによる自動変更に置き換えます。期待できる利点はどれですか。2つ選んでください。",
+        "explanation": "自動化では同じ検証済みテンプレートを毎回適用し、数百台にも迅速に展開できます。変更管理、監視、機器冗長化は依然必要で、誤ったテンプレートなら失敗が速く広く及びます。",
+        "skillLabel": "自動化の効果",
+        "options": [
+          "設定ミスが減り一貫性が増す",
+          "変更管理や相互レビューが不要になる",
+          "スクリプトがスイッチの機器故障を防ぐ",
+          "多数の機器への変更展開時間が大幅に短縮される",
+          "変更後のネットワーク監視が不要になる"
+        ]
+      },
+      "CCNA-T1-077": {
+        "stem": "ポートセキュリティ違反後の各動作に該当する違反モードを選んでください。",
+        "explanation": "Protectは未知のMACからのフレームを黙って破棄します。Restrictは破棄に加え違反ごとにログと回数を記録し、既定のShutdownはポート全体をerr-disabledにします。",
+        "skillLabel": "ポートセキュリティ違反モード",
+        "rows": [
+          "フレームを破棄しログも違反回数も記録しない",
+          "フレームを破棄しsyslogを送り違反カウンターを増やす",
+          "ポートをerr-disabledにする"
+        ],
+        "columns": [
+          "Protect",
+          "Restrict",
+          "Shutdown"
+        ]
+      },
+      "CCNA-T1-078": {
+        "stem": "新しいサーバー機器にESXiを直接導入し複数の仮想マシンを動かします。どの種類のハイパーバイザーですか。",
+        "explanation": "タイプ1は下層にホストOSを置かず機器上で直接動きます。デスクトップ仮想化アプリなどのタイプ2は既存OS上のプログラムとして動きます。",
+        "skillLabel": "仮想化",
+        "options": [
+          "コンテナランタイム",
+          "タイプ1のベアメタル型",
+          "仮想ルーティング・フォワーディングインスタンス",
+          "タイプ2のホスト型"
+        ]
+      },
+      "CCNA-T1-079": {
+        "stem": "優位なBPDUの受信でポートをroot-inconsistentにし、そのBPDUが止まると自動復旧させるスパニングツリー機能はどれですか。",
+        "explanation": "ルートガードはルートポートへの移行を防ぎ、優位なBPDUが止まるまでroot-inconsistentにします。BPDUガードはどのBPDUでもerr-disabledにし手動またはタイマー復旧が必要です。",
+        "skillLabel": "ルートガード",
+        "options": [
+          "BPDUフィルター",
+          "ループガード",
+          "ルートガード",
+          "BPDUガード"
+        ]
+      },
+      "CCNA-T1-080": {
+        "stem": "ホストはHSRPバージョン1のグループ10をデフォルトゲートウェイに使います。仮想IPについてARPで学習する仮想MACアドレスはどれですか。",
+        "explanation": "HSRPv1は0000.0c07.acXXを使い、XXはグループ番号の16進表記で10は0aです。0000.5e00.01XXはVRRPの形式です。",
+        "skillLabel": "HSRP",
+        "options": [
+          "0007.b400.0a01",
+          "0000.0c07.ac0a",
+          "0000.0c07.ac10",
+          "0000.5e00.010a"
+        ]
+      },
+      "CCNA-T1-081": {
+        "stem": "R1に$\\texttt{ip route 10.5.0.0 255.255.0.0 GigabitEthernet0/1}$を設定します。Gi0/1はR2へのイーサネットリンクです。R1は10.5.0.0/16宛てのパケットをどう扱いますか。",
+        "explanation": "マルチアクセスリンクで送出インターフェースだけを指定するとR1は全宛先を直結とみなし個別にARPを行います。R2がプロキシARPで代理応答した場合のみ成功するためイーサネットではネクストホップアドレスの指定が推奨されます。",
+        "skillLabel": "静的ルーティング",
+        "options": [
+          "ネクストホップ未指定のため全パケットをGi0/1からブロードキャストする",
+          "OSPFネイバー表から学習したR2のMACアドレスに送る",
+          "宛先ごとにARPを行うのでR2がプロキシARPで応答する場合だけ機能する",
+          "イーサネットの静的経路にはネクストホップが必要なので破棄する"
+        ]
+      },
+      "CCNA-T1-082": {
+        "stem": "スパニングツリーの収束手順を発生順に並べてください。",
+        "explanation": "以降の判断の基準になるルートブリッジを最初に決めます。各非ルートスイッチでルートへの最低コスト経路をルートポートとし、各セグメントで指定ポートを1つ選び、残りを遮断します。",
+        "skillLabel": "STPの収束",
+        "options": [
+          "最小ブリッジIDのスイッチをルートブリッジに選ぶ",
+          "各非ルートスイッチでルートポートを選ぶ",
+          "各セグメントで指定ポートを選ぶ",
+          "残りの全ポートをブロッキング（破棄）にする"
+        ]
+      },
+      "CCNA-T1-083": {
+        "stem": "ルーターがMACアドレス001A.2B3C.4D5Eから修正EUI-64で作るIPv6インターフェースIDはどれですか。",
+        "explanation": "修正EUI-64ではMACを半分に分け中央にFFFEを挿入し先頭バイトの第7ビットを反転するため00が02になります。反転し忘れると001Aのままで、挿入値はFEFFではなくFFFEです。",
+        "skillLabel": "修正EUI-64",
+        "options": [
+          "001A:2BFF:FE3C:4D5E",
+          "021A:2BFF:FE3C:4D5E",
+          "001A:2BFE:FF3C:4D5E",
+          "021A:2BFE:FF3C:4D5E"
+        ]
+      },
+      "CCNA-T1-084": {
+        "stem": "企業がルーターへの管理者ログインにRADIUSよりTACACS+を選びました。その判断を裏付けるTACACS+の特徴はどれですか。2つ選んでください。",
+        "explanation": "TACACS+はTCP 49を使いペイロード全体を暗号化し認可を分離するため機器管理でコマンド単位の認可ができます。UDP 1812と1813、パスワードのみの暗号化、802.1XはRADIUSの特徴です。",
+        "skillLabel": "TACACS+とRADIUS",
+        "options": [
+          "802.1Xネットワークアクセスで使うオープン標準",
+          "認証、認可、アカウンティングを分離する",
+          "利用者のパスワードだけ暗号化する",
+          "UDPポート1812と1813を使う",
+          "各パケットの本体全体を暗号化する"
+        ]
+      },
+      "CCNA-T1-085": {
+        "stem": "新しいルーターで$\\texttt{crypto key generate rsa}$を入力するとドメイン名を求めるエラーが出ました。先に入力すべきコマンドはどれですか。",
+        "explanation": "RSA鍵ペアの名前はホスト名とドメイン名から付けるため、生成前に既定以外のホスト名とIPドメイン名が必要です。SSHバージョンやvtyのトランスポートコマンドは後で設定し鍵は生成しません。",
+        "skillLabel": "SSH設定",
+        "options": [
+          "$\\texttt{ip domain-name example.com}$",
+          "$\\texttt{username admin secret Str0ng!}$",
+          "$\\texttt{transport input ssh}$",
+          "$\\texttt{ip ssh version 2}$"
+        ]
+      },
+      "CCNA-T1-086": {
+        "stem": "ネットワーク品質保証基盤が数か月のインターフェーステレメトリを分析し、来週火曜午後にWANリンクが飽和しそうだと警告します。どの種類のAIですか。",
+        "explanation": "履歴データのパターンから将来を予測するのは機械学習に基づく予測AIです。生成AIは文章や設定などを新たに作り、固定しきい値は値を超えてから反応します。",
+        "skillLabel": "ネットワーク運用のAI",
+        "options": [
+          "技術者が設定した固定しきい値アラーム",
+          "手書きのif/then規則によるエキスパートシステム",
+          "履歴データの機械学習を使う予測AI",
+          "新しい機器設定案を作る生成AI"
+        ]
+      },
+      "CCNA-T1-087": {
+        "stem": "再起動直後のSW1のMACアドレス表は空です。Gi0/1のPC-Aが同じVLANのGi0/5のPC-Bへユニキャストフレームを送ります。SW1はどうしますか。",
+        "explanation": "スイッチは各フレームの送信元MACから学習しGi0/1にPC-Aを記録します。宛先不明なので同じVLANの他の全ポートに送ります。ARPはホストでIPをMACに対応付けるもので、スイッチがポートを探すためには使いません。",
+        "skillLabel": "MAC学習",
+        "options": [
+          "ARP要求を送りPC-Bのポートを調べる",
+          "宛先を学習するまでフレームを破棄する",
+          "Gi0/1でPC-Aを学習しVLAN内の他の全ポートへフラッディングする",
+          "Gi0/5でPC-Bを学習しGi0/5だけに転送する"
+        ]
+      },
+      "CCNA-T1-088": {
+        "stem": "小売業者の200店舗に軽量APが数台ずつあり中央データセンターのWLCで管理します。WAN障害時も店内の無線端末が店舗内サーバーに接続できるようにするAPモードはどれですか。",
+        "explanation": "FlexConnectは端末通信をローカルでスイッチングできWLCへの接続が切れてもサービスを継続できます。Localは端末通信をすべてCAPWAPでWLCに送るためWAN障害で切断されます。",
+        "skillLabel": "APモード",
+        "options": [
+          "Monitor",
+          "FlexConnect",
+          "Local",
+          "Bridge"
+        ]
+      },
+      "CCNA-T1-089": {
+        "stem": "R1（HSRP優先度110）がアクティブ、R2（優先度100）がスタンバイでした。R1の障害でR2が引き継ぎ、R1は復帰後もスタンバイです。なぜですか。",
+        "explanation": "R1に$\\texttt{standby 1 preempt}$がないと優先度が高くても稼働中のアクティブルーターから役割を取り戻しません。プリエンプション有効なら110が100に勝ちR1がアクティブに戻ります。",
+        "skillLabel": "HSRP",
+        "options": [
+          "R1でプリエンプションが未設定",
+          "HSRPは常に最新のアクティブルーターを維持する",
+          "R2のインターフェースIPアドレスの方が大きい",
+          "役割を取り戻すにはR1の優先度が最低200必要"
+        ]
+      },
+      "CCNA-T1-090": {
+        "stem": "R1からGigabitEthernet0/0上の隣接機器のリンクローカルアドレスfe80::2経由で2001:db8:10::/64に到達する有効なコマンドはどれですか。",
+        "explanation": "リンクローカルアドレスは同一リンク内のみで一意なのでIPv6静的経路のネクストホップに使う際は送出インターフェースも指定します。IPv6経路には$\\texttt{ipv6 route}$を使い、/128は/64網ではなく単一ホスト用です。",
+        "skillLabel": "IPv6静的ルーティング",
+        "options": [
+          "$\\texttt{ipv6 route 2001:db8:10::/64 GigabitEthernet0/0 fe80::2}$",
+          "$\\texttt{ipv6 route 2001:db8:10::/64 fe80::2}$",
+          "$\\texttt{ipv6 route 2001:db8:10::/128 GigabitEthernet0/0 fe80::2}$",
+          "$\\texttt{ip route 2001:db8:10::/64 GigabitEthernet0/0 fe80::2}$"
+        ]
+      },
+      "CCNA-T1-091": {
+        "stem": "小規模オフィスがWPA2-PersonalからWPA3-Personalに移行します。事前共有鍵のハンドシェイクに代わり取得された通信へのオフライン辞書攻撃を防ぐものはどれですか。",
+        "explanation": "WPA3-PersonalはSAEというパスワード認証付き鍵交換を使い、ハンドシェイクが記録されてもオフライン推測に耐性があります。EAPは企業用（802.1X）モードで使い、TKIPとWEPは古く弱い方式です。",
+        "skillLabel": "WPA3",
+        "options": [
+          "Temporal Key Integrity Protocol (TKIP)",
+          "104ビット鍵のWired Equivalent Privacy",
+          "Simultaneous Authentication of Equals (SAE)",
+          "Extensible Authentication Protocol (EAP)"
+        ]
+      },
+      "CCNA-T1-092": {
+        "stem": "ローカルモードの軽量APは無線クライアントのデータ通信をどう処理しますか。",
+        "explanation": "ローカルモードは端末データをCAPWAPに格納しWLCに送り、WLCが有線VLANに載せます。APでローカルVLANに転送するのはFlexConnectのローカルスイッチングです。",
+        "skillLabel": "軽量APの通信",
+        "options": [
+          "AP自身がデフォルトゲートウェイにルーティングする",
+          "CAPWAPトンネル内でWLCに送る",
+          "APのスイッチポートでVLANに振り分ける",
+          "IPsecトンネルでWLCに転送する"
+        ]
+      },
+      "CCNA-T1-093": {
+        "stem": "サブネット192.168.10.64/26で使用可能なホストアドレスはどれですか。2つ選んでください。",
+        "explanation": "/26は64アドレスで192.168.10.64（ネットワーク）～192.168.10.127（ブロードキャスト）、ホストは.65～.126です。192.168.10.128は次のサブネットの先頭です。",
+        "skillLabel": "IPv4サブネット分割",
+        "options": [
+          "192.168.10.127",
+          "192.168.10.64",
+          "192.168.10.65",
+          "192.168.10.128",
+          "192.168.10.126"
+        ]
+      },
+      "CCNA-T1-094": {
+        "stem": "UDPポート69を使いユーザー名やパスワードのないプロトコルでサーバーからIOSイメージをコピーします。どのプロトコルですか。",
+        "explanation": "TFTPはUDPポート69で認証がなく簡単ですが安全ではありません。FTPはTCPポート20と21でログインを要し、SCPとSFTPはSSH上で動きます。",
+        "skillLabel": "TFTPとFTP",
+        "options": [
+          "SFTP",
+          "FTP",
+          "SCP",
+          "TFTP"
+        ]
+      },
+      "CCNA-T1-095": {
+        "stem": "ソフトウェア定義型キャンパスファブリックのアンダーレイとは何ですか。",
+        "explanation": "アンダーレイはIGPを動かし全ノードが相互到達できるようにするスイッチとルーターの物理網です。その上で端末通信を運ぶ仮想網（VXLANトンネル）がオーバーレイです。",
+        "skillLabel": "オーバーレイ、アンダーレイ、ファブリック",
+        "options": [
+          "利用者通信を運ぶVXLANトンネルの仮想網",
+          "ITサービス管理ツールに公開するノースバウンドAPI群",
+          "運用者がグループ別ポリシーを定めるコントローラーアプリ",
+          "ファブリックノード間のIP到達性を提供するルーティングされた物理網"
+        ]
+      },
+      "CCNA-T1-096": {
+        "stem": "2階層（コラプストコア）型キャンパス設計の特徴はどれですか。2つ選んでください。",
+        "explanation": "コラプストコアはコアとディストリビューションの機能を1組のスイッチにまとめ小規模拠点で経済的です。専用コアは3階層型、リーフとスパインの配線はデータセンターのスパインリーフ型です。",
+        "skillLabel": "トポロジー構成",
+        "options": [
+          "コア層とディストリビューション層を1層に統合する",
+          "各アクセススイッチが他の全アクセススイッチにつながる",
+          "各リーフが全スパインに接続する",
+          "独立したコアが不要な小規模キャンパスに適する",
+          "ディストリビューションブロック間に必ず専用コア層を追加する"
+        ]
+      },
+      "CCNA-T1-097": {
+        "stem": "R1の$\\texttt{show ip ospf interface GigabitEthernet0/2}$にNetwork Type POINT_TO_POINTと表示されます。このリンクについて正しいのはどれですか。",
+        "explanation": "ポイントツーポイントリンクは隣接相手が1台だけなのでOSPFはDR/BDR選出を省き直接隣接関係を築きます。ポイントツーポイントとブロードキャストのHello既定間隔は10秒です。",
+        "skillLabel": "OSPFネットワーク種別",
+        "options": [
+          "neighborコマンドで隣接機器を設定する必要がある",
+          "最高優先度のルーターがDRになる",
+          "DRもBDRも選出しない",
+          "既定で30秒ごとにHelloを送る"
+        ]
+      },
+      "CCNA-T1-098": {
+        "stem": "出力を参照してください。\n$$\\begin{array}{l}\\texttt{R1\\#show ip route ospf}\\\\\\texttt{O\\ \\ 10.30.0.0/16 [110/20] via 10.0.12.2, Gi0/0}\\\\\\texttt{\\ \\ \\ \\ \\ \\ \\ \\ \\ \\ \\ \\ \\ \\ \\ \\ [110/20] via 10.0.13.3, Gi0/1}\\end{array}$$\nR1は10.30.0.0/16宛ての通信をどう転送しますか。",
+        "explanation": "両経路のプレフィックス、管理距離、メトリックが同じなのでOSPFは両方登録しR1が負荷分散します。IOSは既定で等コストOSPF経路を最大4本（maximum-paths 4）登録し、片方を予備にはしません。",
+        "skillLabel": "等コスト経路",
+        "options": [
+          "どちらかのコストが下がるまで破棄する",
+          "両ネクストホップ間で負荷分散する",
+          "10.0.12.2を使い10.0.13.3を予備にする",
+          "ルーターIDが大きい隣接機器を使う"
+        ]
+      },
+      "CCNA-T1-099": {
+        "stem": "Cisco WLCのGUIで共有パスフレーズのWPA2を使うゲストWLANを作ります。SecurityタブのLayer 2でAESのWPA2ポリシーを選択済みです。入力前に有効にするAuthentication Key Managementの項目はどれですか。",
+        "explanation": "Auth Key MgmtでPSKを選ぶとASCIIか16進で事前共有鍵を入力できます。802.1XとFT 802.1Xはパスフレーズに代わりRADIUSサーバーを必要とします。",
+        "skillLabel": "WLAN設定",
+        "options": [
+          "802.1X",
+          "FT 802.1X",
+          "PSK",
+          "CCKM"
+        ]
+      },
+      "CCNA-T1-100": {
+        "stem": "唯一のアップリンクが切れてIP接続が全くないスイッチを管理者が設定できる手段はどれですか。",
+        "explanation": "帯域外のコンソールポートにはケーブルと端末エミュレーターが必要でIP経路は不要です。SSH、HTTPS、TelnetにはスイッチへのIP到達性が必要です。",
+        "skillLabel": "管理アクセス",
+        "options": [
+          "Web画面へのHTTPS",
+          "VTY回線へのTelnet",
+          "管理SVIへのSSH",
+          "コンソールポート"
+        ]
+      },
+      "CCNA-T2-001": {
+        "stem": "$\\texttt{switchport voice vlan 150}$を設定したスイッチポートにCisco IP電話が接続されています。VLAN 150のタグを音声通信に付けるよう電話に伝える既定のプロトコルはどれですか。",
+        "explanation": "スイッチはCDPメッセージでCisco IP電話に音声VLANを広告します。DTPはトランクを交渉しVTPはスイッチ間でVLANデータベースを共有しますが、どちらも電話に音声VLANを伝えません。",
+        "skillLabel": "音声VLANとCDP",
+        "options": [
+          "VTP",
+          "CDP",
+          "DTP",
+          "STP"
+        ]
+      },
+      "CCNA-T2-002": {
+        "stem": "社員が入館証で扉を通ると閉まる前に見知らぬ人が直後について入りました。脅威と最適な対策の組み合わせはどれですか。",
+        "explanation": "権限者について扉を通るのが共連れで、1人ずつ通す前室（マントラップ）で防ぎます。入力を見るのはのぞき見で、プライバシーフィルターが対策です。",
+        "skillLabel": "物理セキュリティ",
+        "options": [
+          "のぞき見とプライバシーフィルター",
+          "口実を使った詐取と多要素ログイン",
+          "フィッシングとメールフィルタリング",
+          "共連れと入退室管理用の前室"
+        ]
+      },
+      "CCNA-T2-003": {
+        "stem": "R1が172.16.45.10宛てのパケットを受信します。経路表を参照してください。\n$$\\begin{array}{l}\\texttt{R1\\#show ip route}\\\\\\texttt{S*\\ \\ \\ 0.0.0.0/0 [1/0] via 203.0.113.1}\\\\\\texttt{O\\ \\ \\ \\ 172.16.0.0/16 [110/30] via 10.0.0.1}\\\\\\texttt{O\\ \\ \\ \\ 172.16.32.0/20 [110/20] via 10.0.0.5}\\\\\\texttt{S\\ \\ \\ \\ 172.16.40.0/21 [1/0] via 10.0.0.9}\\end{array}$$\nR1はどのネクストホップに転送しますか。",
+        "explanation": "172.16.40.0/21は172.16.40.0～172.16.47.255、172.16.32.0/20は172.16.32.0～172.16.47.255で両方一致しますが/21が長い方です。/16とデフォルトも一致しますが具体性が低くなります。",
+        "skillLabel": "最長プレフィックス一致",
+        "options": [
+          "10.0.0.9",
+          "10.0.0.1",
+          "10.0.0.5",
+          "203.0.113.1"
+        ]
+      },
+      "CCNA-T2-004": {
+        "stem": "R1はR2経由でR3のLAN 10.50.0.0/24に到達します。出力インターフェースのコストはR1からR2が1、R2からR3が10、R3の10.50.0.0/24側が1です。R1から10.50.0.0/24への合計OSPFコストはいくつですか。数値のみを入力してください。",
+        "explanation": "宛先ネットワーク上のルーターのインターフェースを含む経路上の出力インターフェースのコスト合計なので1＋10＋1＝12です。",
+        "skillLabel": "OSPFコスト"
+      },
+      "CCNA-T2-005": {
+        "stem": "リンク上にインラインで配置し通信をシグネチャと比較して攻撃に一致するパケットを破棄する機器はどれですか。",
+        "explanation": "IPSはインラインなので通過時に悪意のある通信を破棄できます。SPANポートのIDSはコピーしか見ないので警告できても遮断できません。",
+        "skillLabel": "ネットワーク構成要素",
+        "options": [
+          "SPANポートの侵入検知システム",
+          "無線LANコントローラー",
+          "レイヤー2アクセススイッチ",
+          "侵入防止システム"
+        ]
+      },
+      "CCNA-T2-006": {
+        "stem": "R1にWebサーバー用の次の静的NATエントリがあります。\n$$\\begin{array}{l}\\texttt{ip nat inside source static 10.1.1.50 203.0.113.50}\\end{array}$$\nNAT用語で10.1.1.50は何ですか。",
+        "explanation": "内部ローカルは内部ホストに実際に割り当てられ内部網から見えるアドレスです。203.0.113.50は外部クライアントがサーバーに接続する内部グローバルアドレスです。",
+        "skillLabel": "NAT用語",
+        "options": [
+          "外部グローバルアドレス",
+          "外部ローカルアドレス",
+          "内部グローバルアドレス",
+          "内部ローカルアドレス"
+        ]
+      },
+      "CCNA-T2-007": {
+        "stem": "コントローラーベースのネットワークでサウスバウンドインターフェースの例はどれですか。",
+        "explanation": "サウスバウンドはNETCONF、RESTCONF、OpenFlow、SSHなどでコントローラーと配下の管理機器を結びます。スクリプト、ダッシュボード、ITSM連携はノースバウンド側を使います。",
+        "skillLabel": "ノースバウンドAPIとサウスバウンドAPI",
+        "options": [
+          "Pythonの資産管理スクリプトが呼ぶコントローラーのREST API",
+          "コントローラーからスイッチへのNETCONFセッション",
+          "ITSM基盤でチケットを発行する連携",
+          "運用チームが使うコントローラーのWebダッシュボード"
+        ]
+      },
+      "CCNA-T2-008": {
+        "stem": "マスク255.255.255.240で使用可能なホストアドレスはいくつですか。数値のみを入力してください。",
+        "explanation": "255.255.255.240は/28でホスト部が4ビットです。16からネットワークとブロードキャストを引き14台分使えます。",
+        "skillLabel": "IPv4サブネット分割"
+      },
+      "CCNA-T2-009": {
+        "stem": "SW1で誤ってVLAN 30を削除しました。Gi0/3には$\\texttt{switchport access vlan 30}$が残っています。Gi0/3はどうなりますか。",
+        "explanation": "アクセスVLANが存在しなくなるとポートは非アクティブとなり、リンクは上がっていてもVLANを再作成するまで転送しません。VLAN 1には戻りません。",
+        "skillLabel": "削除されたVLAN",
+        "options": [
+          "err-disabledになり停止して再開する必要がある",
+          "VLAN 1に移り利用者通信を転送し続ける",
+          "他のVLANを運べるようトランクになる",
+          "リンクは上がったままVLAN 30が戻るまで転送しない"
+        ]
+      },
+      "CCNA-T2-010": {
+        "stem": "アクセスポートの攻撃者がデフォルトゲートウェイのIPを名乗るGratuitous ARP応答を送り、ホストの通信が攻撃者に向かいます。防止するスイッチ機能はどれですか。",
+        "explanation": "動的ARP検査は非信頼ポートのARPをDHCPスヌーピングバインディング表と照合し、IPとMACの組が一致しない応答を破棄します。BPDUガードやルートガードはスパニングツリーを保護する機能です。",
+        "skillLabel": "レイヤー2攻撃",
+        "options": [
+          "ストーム制御",
+          "BPDUガード",
+          "アクセスポートのIPv6 RAガード",
+          "動的ARP検査"
+        ]
+      },
+      "CCNA-T2-011": {
+        "stem": "R1の経路表に「Gateway of last resort is not set」と表示され172.20.1.1に一致する経路もありません。R1は172.20.1.1宛てのパケットをどうしますか。",
+        "explanation": "一致経路もデフォルト経路もなければ破棄し通常ICMP宛先到達不能を返します。宛先不明時のフラッディングはスイッチが未知のMACに行う動作でルーターは行いません。",
+        "skillLabel": "最終手段のゲートウェイ",
+        "options": [
+          "破棄し送信元にICMP宛先到達不能を返す",
+          "管理距離が最も小さい隣接機器に送る",
+          "受信した以外の全インターフェースからフラッディングする",
+          "ルーティングプロトコルがネットワークを学習するまでキューに置く"
+        ]
+      },
+      "CCNA-T2-012": {
+        "stem": "レイヤー3スイッチの出力です。\n$$\\begin{array}{l}\\texttt{SW1\\#show ip interface brief | include Vlan}\\\\\\texttt{Vlan10\\ \\ 10.1.10.1\\ \\ YES manual up\\ \\ \\ \\ up}\\\\\\texttt{Vlan30\\ \\ 10.1.30.1\\ \\ YES manual up\\ \\ \\ \\ down}\\end{array}$$\nVLAN 30は存在します。Vlan30がup/downの最も可能性が高い理由はどれですか。",
+        "explanation": "SVIの回線プロトコルが上がるには該当VLANで最低1ポート（アクセスまたは転送中のトランク）が稼働している必要があります。ip routingは状態に影響せず、停止したSVIはadministratively downになります。",
+        "skillLabel": "SVIの状態",
+        "options": [
+          "SVIのサブネットが他のインターフェースと重複する",
+          "SVIに$\\texttt{no shutdown}$コマンドが必要",
+          "VLAN 30で稼働し転送中のポートがない",
+          "スイッチでIPルーティングが無効"
+        ]
+      },
+      "CCNA-T2-013": {
+        "stem": "R1の出力を参照してください。\n$$\\begin{array}{l}\\texttt{R1\\#show ip ospf interface Gi0/0}\\\\\\texttt{GigabitEthernet0/0 is up, line protocol is up}\\\\\\texttt{\\ \\ Internet Address 10.1.1.1/24, Area 0}\\\\\\texttt{\\ \\ Process ID 1, Router ID 1.1.1.1, Network Type BROADCAST, Cost: 1}\\\\\\texttt{\\ \\ Transmit Delay is 1 sec, State DR, Priority 1}\\\\\\texttt{\\ \\ Timer intervals configured, Hello 10, Dead 40, Wait 40, Retransmit 5}\\end{array}$$\n同一セグメントのR2には$\\texttt{ip ospf hello-interval 5}$と$\\texttt{ip ospf dead-interval 20}$があります。どうなりますか。",
+        "explanation": "各Helloに含まれるHello間隔とDead間隔は一致が必要で、互いのHelloを破棄しネイバーは表示されません。ルーターは相手のタイマーに合わせません。",
+        "skillLabel": "OSPF隣接関係の条件",
+        "options": [
+          "2-Wayにはなるがデータベース交換はしない",
+          "R2がR1のタイマーに合わせて隣接関係が成立する",
+          "R1とR2はネイバーにならない",
+          "タイマーは目安なので完全な隣接関係になる"
+        ]
+      },
+      "CCNA-T2-014": {
+        "stem": "キャンパスのディストリビューション層で数十のVLAN間を回線速度でルーティングし、多数のイーサネットポートを備える最適な機器はどれですか。",
+        "explanation": "マルチレイヤースイッチはSVIを使いハードウェアでVLAN間をルーティングし高密度のポートを提供します。レイヤー2ではルーティングできず、2ポートの境界ルーターはボトルネックになります。",
+        "skillLabel": "ネットワーク構成要素",
+        "options": [
+          "レイヤー2アクセススイッチ",
+          "2ポートのインターネット境界ルーター",
+          "無線LANコントローラー",
+          "マルチレイヤー（レイヤー3）スイッチ"
+        ]
+      },
+      "CCNA-T2-015": {
+        "stem": "R1は公開アドレス3個のプールでoverloadなしの動的NATを使います。内部ホスト3台がインターネットを閲覧中に4台目がWebページを開きます。4台目の通信はどうなりますか。",
+        "explanation": "overloadなしでは各内部ホストに専用のプールアドレスが必要で、枯渇すると新規フローは変換できず破棄されます。ポート番号での共有はPAT（overload）のみです。",
+        "skillLabel": "動的NAT",
+        "options": [
+          "既存の変換のどれかがタイムアウトするまで破棄される",
+          "送信元のプライベートアドレスを変換せず送信する",
+          "代わりに外部インターフェースのアドレスに変換する",
+          "プールの先頭アドレスと新しい送信元ポートに変換する"
+        ]
+      },
+      "CCNA-T2-016": {
+        "stem": "有効なJSONはどれですか。",
+        "explanation": "JSONのキーは二重引用符付きの文字列で、直後にコロンが必要です。最後の組の後にカンマは付けられません。キーを二重引用符で囲み、コロンで値を結び末尾にカンマがない例だけが3条件を満たします。",
+        "skillLabel": "JSON構文",
+        "options": [
+          "$\\texttt{\\{\"vlan\": 10, \"name\": \"Sales\"\\}}$",
+          "$\\texttt{\\{vlan: 10, name: \"Sales\"\\}}$",
+          "$\\texttt{\\{\"vlan\" = 10, \"name\" = \"Sales\"\\}}$",
+          "$\\texttt{\\{\"vlan\": 10, \"name\": \"Sales\",\\}}$"
+        ]
+      },
+      "CCNA-T2-017": {
+        "stem": "10.10.0.0/16を最低60個の等しいサブネットに分割し各ホスト数を最大化します。各サブネットのプレフィックス長はいくつですか。数値のみを入力してください。",
+        "explanation": "2の5乗は32、2の6乗は64なので60個には6ビット借ります。16＋6で/22となり各サブネットにホスト部が10ビット残ります。",
+        "skillLabel": "IPv4サブネット分割"
+      },
+      "CCNA-T2-018": {
+        "stem": "$\\texttt{username netops secret Lab\\#2026}$を設定しました。コンソールでこのユーザー名とパスワードを要求し5分間操作がなければログアウトする方針です。$\\texttt{line console 0}$配下で必要なコマンドはどれですか。2つ選んでください。",
+        "explanation": "login localはローカルのユーザー名データベースで回線認証し、exec-timeout 5 0は5分間未操作のセッションを終了します。login単独は回線パスワードを確認し、transport inputはvty回線に適用します。",
+        "skillLabel": "機器アクセス",
+        "options": [
+          "$\\texttt{exec-timeout 5 0}$",
+          "$\\texttt{transport input ssh}$",
+          "$\\texttt{password Lab\\#2026}$",
+          "$\\texttt{login local}$",
+          "$\\texttt{login}$"
+        ]
+      },
+      "CCNA-T2-019": {
+        "stem": "Gi0/24のトランクは現在VLAN 10と20を許可します。既存の許可を消さずにVLAN 30を加えるインターフェースコマンドはどれですか。",
+        "explanation": "addは既存リストにVLAN 30を追加します。addなしのswitchport trunk allowed vlan 30はリストを置き換えVLAN 10と20が通らなくなります。",
+        "skillLabel": "トランクの許可VLAN",
+        "options": [
+          "$\\texttt{switchport trunk allowed vlan except 30}$",
+          "$\\texttt{switchport trunk allowed vlan add 30}$",
+          "$\\texttt{switchport trunk allowed vlan 30}$",
+          "$\\texttt{switchport trunk native vlan 30}$"
+        ]
+      },
+      "CCNA-T2-020": {
+        "stem": "EIGRP内部経路の予備の静的経路を、主経路がある間は経路表に入れないようにします。管理距離をEIGRPより高くする場合、条件を満たす最小値はいくつですか。数値のみを入力してください。",
+        "explanation": "EIGRP内部経路の管理距離は90なので予備には最低91が必要です。同じADでは静的経路を確実に表から外せません。",
+        "skillLabel": "フローティングスタティックルート"
+      },
+      "CCNA-T2-021": {
+        "stem": "OSPFセグメントで優先度1のDRが稼働中です。優先度255のルーターが加わるとどうなりますか。",
+        "explanation": "DR選出は先取り方式でなく、DRとBDRが決まると高優先度の新機器も待ちます。DRかBDRの障害やOSPFプロセスのクリア後にのみ交代できます。",
+        "skillLabel": "DRとBDRの選出",
+        "options": [
+          "再選出で最大ルーターIDの機器が勝つ",
+          "既存DRは障害かOSPF再起動まで役割を保つ",
+          "BDRのルーターIDが小さい場合のみ新機器がBDRになる",
+          "255は最大なので新機器が直ちにDRになる"
+        ]
+      },
+      "CCNA-T2-022": {
+        "stem": "802.1QトランクでネイティブVLANのフレームをどう送りますか。",
+        "explanation": "802.1QではネイティブVLANはタグなしで送り、受信側はタグのないフレームを自分のネイティブVLANに入れます。そのため両端で一致が必要です。",
+        "skillLabel": "ネイティブVLAN",
+        "options": [
+          "タグなし",
+          "既定で破棄",
+          "VLAN 1のタグ付き",
+          "ISLヘッダー付き"
+        ]
+      },
+      "CCNA-T2-023": {
+        "stem": "小企業がサーバー購入をやめ、数分で容量を追加し時間単位で支払い、事業者にデータセンター運営を任せたいと考えています。適切なモデルはどれですか。",
+        "explanation": "パブリックIaaSは必要時に自分で容量を確保し使用分を支払い、事業者が施設を所有運営します。プライベートクラウドやコロケーションでは自社で機器購入と管理が必要です。",
+        "skillLabel": "クラウドとオンプレミス",
+        "options": [
+          "オンプレミスのプライベートクラウド",
+          "自社所有サーバーを収容するコロケーションラック",
+          "ルーター1台のSOHO網",
+          "パブリッククラウドのIaaS"
+        ]
+      },
+      "CCNA-T2-024": {
+        "stem": "全機器で秘密を共有せず社内CAが署名したIDでIPsec用にルーターを相互認証します。どの認証情報ですか。",
+        "explanation": "信頼するCAの証明書は機器固有の鍵ペアで身元を証明するため全機器に共有秘密を設定する必要がありません。事前共有鍵こそ避けたい共有秘密です。",
+        "skillLabel": "証明書",
+        "options": [
+          "事前共有鍵",
+          "指紋認証テンプレート",
+          "デジタル証明書",
+          "ワンタイムパスワード"
+        ]
+      },
+      "CCNA-T2-025": {
+        "stem": "インターネット接続のない実験室でR1の内部時計を使い他のルーターに時刻を提供します。R1を権威あるNTP時刻源にするコマンドはどれですか。",
+        "explanation": "ntp masterは指定ストラタム（省略時8）の時刻源にし、クライアントがntp serverで指定できます。clock setは内部時計を設定するだけで時刻を配信しません。",
+        "skillLabel": "NTP設定",
+        "options": [
+          "$\\texttt{clock set 09:00:00 30 Oct 2026}$",
+          "$\\texttt{ntp server 127.0.0.1}$",
+          "$\\texttt{ntp peer 10.0.0.2}$",
+          "$\\texttt{ntp master 4}$"
+        ]
+      },
+      "CCNA-T2-026": {
+        "stem": "コントローラーAPIが次のJSONを返します。\n$$\\begin{array}{l}\\texttt{\\{}\\\\\\texttt{\\ \\ \"hostname\": \"SW1\",}\\\\\\texttt{\\ \\ \"interfaces\": [}\\\\\\texttt{\\ \\ \\ \\ \\{\"name\": \"Gi1/0/1\", \"vlan\": 10\\},}\\\\\\texttt{\\ \\ \\ \\ \\{\"name\": \"Gi1/0/2\", \"vlan\": 20\\},}\\\\\\texttt{\\ \\ \\ \\ \\{\"name\": \"Gi1/0/3\", \"vlan\": 10\\}}\\\\\\texttt{\\ \\ ]}\\\\\\texttt{\\}}\\end{array}$$\ninterfaces配列にオブジェクトはいくつありますか。数値のみを入力してください。",
+        "explanation": "角括弧内の配列にはインターフェースごとに波括弧で囲んだオブジェクトが計3個あります。hostnameは外側のオブジェクトの別のキーと値の組で配列外です。",
+        "skillLabel": "JSONデータ型"
+      },
+      "CCNA-T2-027": {
+        "stem": "ルーターに10.0.0.0/8、10.10.0.0/16、10.10.10.0/24、10.10.10.0/28の経路があります。10.10.10.20宛てのパケットを受信したとき使う経路のプレフィックス長はいくつですか。数値のみを入力してください。",
+        "explanation": "10.10.10.0/28は10.10.10.0～10.10.10.15だけで.20には一致しません。残る最長の一致は10.10.10.0/24です。",
+        "skillLabel": "最長プレフィックス一致"
+      },
+      "CCNA-T2-028": {
+        "stem": "Gi0/1に$\\texttt{switchport mode trunk}$を設定しDTP非対応のファイアウォールに接続しています。このポートからスイッチがDTPフレームを送らないよう追加するコマンドはどれですか。",
+        "explanation": "switchport nonegotiateは静的トランク設定済みポートでDTPを無効にします。dynamic autoではDTPが動き続けトランクにならない可能性があります。他の2つはCDPとスパニングツリーに作用します。",
+        "skillLabel": "DTP",
+        "options": [
+          "$\\texttt{no cdp enable}$",
+          "$\\texttt{spanning-tree bpdufilter enable}$",
+          "$\\texttt{switchport mode dynamic auto}$",
+          "$\\texttt{switchport nonegotiate}$"
+        ]
+      },
+      "CCNA-T2-029": {
+        "stem": "PCは192.168.5.77/28です。このサブネットのブロードキャストアドレスの最終オクテットはいくつですか。数値のみを入力してください。",
+        "explanation": "/28は64、80のように16刻みです。77は192.168.5.64サブネットに属し、ブロードキャストは192.168.5.79です。",
+        "skillLabel": "IPv4サブネット分割"
+      },
+      "CCNA-T2-030": {
+        "stem": "OSPFのブロードキャストインターフェースで$\\texttt{ip ospf priority 0}$の効果は何ですか。",
+        "explanation": "優先度0ならDRとBDRの対象外ですがDROTHERとして隣接関係は築きます。Helloを止めるのは$\\texttt{passive-interface}$です。",
+        "skillLabel": "DRとBDRの選出",
+        "options": [
+          "そのセグメントでDRにもBDRにもならない",
+          "そのセグメントでインターフェースコストが0になる",
+          "そのインターフェースからOSPFがHelloを送らなくなる",
+          "そのセグメントのDR選出に必ず勝つ"
+        ]
+      },
+      "CCNA-T2-031": {
+        "stem": "2拠点のルーターがLAN間の通信をIPsecで守ります。元のホストの送信元と宛先IPアドレスをインターネットから隠すのに必要なモードはどれですか。",
+        "explanation": "トンネルモードは元のIPヘッダーを含むパケット全体を暗号化しゲートウェイのアドレスの新ヘッダーを加えます。トランスポートはペイロードだけを保護し元のヘッダーが見えます。メインモードはIKEフェーズ1の交換方式でIPsecのモードではありません。",
+        "skillLabel": "IPsecのモード",
+        "options": [
+          "トランスポートモードのAH",
+          "トンネルモード",
+          "メインモード",
+          "トランスポートモード"
+        ]
+      },
+      "CCNA-T2-032": {
+        "stem": "300 m離れた配線室間を10 Gbpsで結び、その距離に対応する最も安い光モジュールを使いたい場合どの媒体を選びますか。",
+        "explanation": "OM3やOM4のマルチモードなら安価な短距離用光モジュールで10 Gbpsを約300 m以上伝送できます。シングルモードでも可能ですが長距離用は高価で、銅線イーサネットは100 mまでです。",
+        "skillLabel": "ケーブル配線",
+        "options": [
+          "カテゴリ5e UTP",
+          "カテゴリ6a UTP",
+          "シングルモード光ファイバー",
+          "マルチモード光ファイバー"
+        ]
+      },
+      "CCNA-T2-033": {
+        "stem": "直結したCiscoルーターの管理IPアドレスとソフトウェアバージョンを両方表示するスイッチコマンドはどれですか。",
+        "explanation": "show cdp neighbors detailは隣接機器ごとのIPアドレス、プラットフォーム、ソフトウェアバージョンを表示します。要約のshow cdp neighborsでは機器ID、両端のポート、機能、プラットフォームだけでアドレスとバージョンは表示されません。",
+        "skillLabel": "CDP",
+        "options": [
+          "$\\texttt{show cdp neighbors detail}$",
+          "$\\texttt{show interfaces status}$",
+          "$\\texttt{show cdp neighbors}$",
+          "$\\texttt{show ip interface brief}$"
+        ]
+      },
+      "CCNA-T2-034": {
+        "stem": "次の経路を参照してください。\n$$\\begin{array}{l}\\texttt{D\\ \\ 10.40.0.0/16 [90/3072] via 10.0.1.2, Gi0/2}\\end{array}$$\nコードDの意味は何ですか。",
+        "explanation": "IOS経路表でDはEIGRPなので管理距離も90です。直結網はCでデフォルト候補はアスタリスクが付きます。",
+        "skillLabel": "経路表のコード",
+        "options": [
+          "EIGRPで学習した経路",
+          "R1に直結したネットワーク",
+          "DHCPで学習した経路",
+          "デフォルト経路"
+        ]
+      },
+      "CCNA-T2-035": {
+        "stem": "example.comの利用者宛てのメールを受け取るサーバーを指定するDNSレコードはどれですか。",
+        "explanation": "メール交換レコードはそのドメインのメールを受信するホストを指定します。PTRは逆引き用にアドレスを名前に対応付け、CNAMEは別の名前への別名です。",
+        "skillLabel": "DNSレコード",
+        "options": [
+          "MX",
+          "PTR",
+          "AAAA",
+          "CNAME"
+        ]
+      },
+      "CCNA-T2-036": {
+        "stem": "コントローラーベースのネットワークと比べ従来型の特徴はどれですか。",
+        "explanation": "従来型は各ルーターやスイッチが独自に制御判断し多くはCLIで個別設定します。コントローラーが経路計算と方針配布を担うのはコントローラー型です。どちらも転送はコントローラーに移りません。",
+        "skillLabel": "従来型とコントローラー型のネットワーク",
+        "options": [
+          "各機器が独自の制御プレーンを実行し個別に設定される",
+          "データプレーンがスイッチからコントローラーへ移る",
+          "中央コントローラーが経路計算し全機器の表を設定する",
+          "ポリシーを一度定めサウスバウンドAPIで全機器に配布する"
+        ]
+      },
+      "CCNA-T2-037": {
+        "stem": "通常のIPsecトンネルで結ぶ2拠点でトンネル越しにOSPF隣接関係が築けません。一般的な対策はどれですか。",
+        "explanation": "基本的なIPsecトンネルはユニキャストIPのみを運び、OSPFのマルチキャストHelloが通りません。GREでマルチキャストをユニキャスト内に格納しIPsecでGREパケットを保護します。",
+        "skillLabel": "GRE over IPsec",
+        "options": [
+          "OSPFヘッダーが見えるようトランスポートモードにする",
+          "Hello認証のためESPをAHに替える",
+          "トンネルを長く保つためIKEの有効期間を延ばす",
+          "GRE over IPsecでマルチキャストを運ぶ"
+        ]
+      },
+      "CCNA-T2-038": {
+        "stem": "スイッチ全体でLLDPが稼働中です。事業者側のGi0/24でLLDP広告の送信は止め、受信フレームから事業者の機器情報は学習し続けるインターフェースコマンドはどれですか。",
+        "explanation": "no lldp transmitは広告を止め受信LLDPの処理を続けます。no lldp receiveは逆で、no lldp runはスイッチ全体でLLDPを無効にします。",
+        "skillLabel": "LLDP",
+        "options": [
+          "$\\texttt{no lldp transmit}$",
+          "$\\texttt{no lldp run}$",
+          "$\\texttt{no cdp enable}$",
+          "$\\texttt{no lldp receive}$"
+        ]
+      },
+      "CCNA-T2-039": {
+        "stem": "出力を参照してください。\n$$\\begin{array}{l}\\texttt{R1\\#show ip ospf neighbor}\\\\\\texttt{Neighbor ID\\ \\ Pri\\ \\ State\\ \\ \\ \\ \\ \\ \\ \\ \\ Dead Time\\ \\ Address\\ \\ \\ Interface}\\\\\\texttt{3.3.3.3\\ \\ \\ \\ \\ \\ \\ \\ 1\\ \\ EXSTART/DR\\ \\ \\ \\ 00:00:35\\ \\ \\ 10.2.2.3\\ \\ Gi0/1}\\end{array}$$\n数分間EXSTARTのままです。最も可能性の高い原因はどれですか。",
+        "explanation": "互いのHelloが見えてもExStartやExchangeで止まる場合、多くはMTU不一致でDBDパケットが拒否されています。エリアやタイマーが違えばネイバー自体が表示されません。",
+        "skillLabel": "OSPFのトラブルシューティング",
+        "options": [
+          "2台のOSPFプロセスIDが違う",
+          "Hello間隔とDead間隔が一致しない",
+          "2台のインターフェースMTUが一致しない",
+          "2台が別々のエリアに設定されている"
+        ]
+      },
+      "CCNA-T2-040": {
+        "stem": "マスク255.255.248.0のサブネットで使用可能なホストアドレスはいくつですか。数値のみを入力してください。",
+        "explanation": "255.255.248.0は/21でホスト部は11ビットです。2の11乗＝2048からネットワークとブロードキャストを除いて2046です。",
+        "skillLabel": "IPv4サブネット分割"
+      },
+      "CCNA-T2-041": {
+        "stem": "リンクの両端は1000 Mbps全二重と確認済みで、エラーカウンターが増え続けます。最も可能性の高い原因はどれですか。\n$$\\begin{array}{l}\\texttt{SW2\\#show interfaces gigabitEthernet1/0/4}\\\\\\texttt{GigabitEthernet1/0/4 is up, line protocol is up}\\\\\\texttt{\\ \\ Full-duplex, 1000Mb/s, link type is auto}\\\\\\texttt{\\ \\ \\ \\ \\ 48211 input errors, 47906 CRC, 0 frame}\\\\\\texttt{\\ \\ \\ \\ \\ 0 output errors, 0 collisions}\\end{array}$$",
+        "explanation": "全二重で衝突なしにCRCエラーが増える場合、ケーブルやコネクターの不良、電気的干渉などフレームを破損する物理問題が疑われます。二重方式は一致し、輻輳ならCRCではなく出力破棄が出ます。",
+        "skillLabel": "インターフェースエラー",
+        "options": [
+          "ケーブル破損または配線経路の干渉",
+          "両スイッチの二重方式の不一致",
+          "トランクのネイティブVLAN不一致",
+          "送出キューの出力輻輳"
+        ]
+      },
+      "CCNA-T2-042": {
+        "stem": "$\\texttt{show ip route}$の出力で$\\texttt{S*\\ \\ 0.0.0.0/0 [1/0] via 192.0.2.1}$のアスタリスクは何を示しますか。",
+        "explanation": "アスタリスクはデフォルト候補で最終手段のゲートウェイとして使います。予備静的経路に専用コードはなく、ネクストホップに到達不能なら静的経路は表に載りません。",
+        "skillLabel": "経路表のコード",
+        "options": [
+          "デフォルト経路の候補",
+          "フローティングスタティックルート",
+          "ネクストホップが現在到達不能",
+          "OSPFから再配布された経路"
+        ]
+      },
+      "CCNA-T2-043": {
+        "stem": "リンク両端のchannel-groupモードの組み合わせごとにEtherChannelが形成されるか選んでください。",
+        "explanation": "LACPは少なくとも一方がactive、PAgPは少なくとも一方がdesirableである必要があります。onは交渉せず相手もonの場合のみ機能しLACPやPAgPとは組めません。",
+        "skillLabel": "EtherChannelの交渉",
+        "rows": [
+          "activeとpassive",
+          "passiveとpassive",
+          "onとactive",
+          "desirableとauto",
+          "autoとauto"
+        ],
+        "columns": [
+          "形成される",
+          "形成されない"
+        ]
+      },
+      "CCNA-T2-044": {
+        "stem": "R2のサーバーLAN側G0/1の設定です。\n$$\\begin{array}{l}\\texttt{access-list 10 permit 192.168.5.0 0.0.0.255}\\\\\\texttt{interface g0/1}\\\\\\texttt{\\ ip access-group 10 out}\\end{array}$$\n送信元が192.168.6.20でG0/1から送出されるようルーティングされたパケットはどうなりますか。",
+        "explanation": "各ACL末尾には暗黙のdeny anyがあり許可行に一致しないパケットを破棄します。log付きの明示的な行に一致しない限り記録されません。",
+        "skillLabel": "暗黙の拒否",
+        "options": [
+          "標準ACLは入力のみ調べるので転送される",
+          "拒否する行がないため転送される",
+          "暗黙の拒否で破棄される",
+          "既定で破棄されログに記録される"
+        ]
+      },
+      "CCNA-T2-045": {
+        "stem": "ルーターに$\\texttt{logging trap notifications}$を設定しました。syslogサーバーに送られる重大度の番号の最大値はいくつですか。数値のみを入力してください。",
+        "explanation": "notificationsは5です。設定値とそれより重大な小さい番号、つまり0～5が送られます。informational（6）とdebugging（7）は除外されます。",
+        "skillLabel": "Syslogの重大度"
+      },
+      "CCNA-T2-046": {
+        "stem": "サーバーが要求間にセッションを保持せず、認証を含む必要な全情報を毎回の要求に含めることを意味するRESTの制約はどれですか。",
+        "explanation": "RESTはステートレスでサーバーが要求間にクライアントの状態を保存しないため、毎回トークンや認証情報を送ります。キャッシュ可能は応答の再利用、クライアント・サーバーは役割分離に関する制約です。",
+        "skillLabel": "RESTの特性",
+        "options": [
+          "キャッシュ可能",
+          "階層型システム",
+          "クライアント・サーバー",
+          "ステートレス"
+        ]
+      },
+      "CCNA-T2-047": {
+        "stem": "OSPFルーターIDについて正しい記述はどれですか。2つ選んでください。",
+        "explanation": "手動指定が常に優先され変更には$\\texttt{clear ip ospf process}$か再起動が必要です。IDは経路到達性が不要な32ビット識別子で、自動選択では最大のループバックアドレスを使います。エリア内の重複は問題を起こします。",
+        "skillLabel": "OSPFルーターID",
+        "options": [
+          "未設定時は最小のループバックアドレスを選ぶ",
+          "OSPFに広告されるアドレスでなければならない",
+          "$\\texttt{router-id}$コマンドは全ループバックや物理アドレスより優先される",
+          "同一エリアでもネイバーでなければIDを共有できる",
+          "新しいIDはOSPFプロセスのクリアまたはルーター再起動後に有効になる"
+        ]
+      },
+      "CCNA-T2-048": {
+        "stem": "EtherChannelを構成する全メンバーポートで一致が必要な設定はどれですか。2つ選んでください。",
+        "explanation": "速度、二重方式、スイッチポートのVLAN設定が一致しないポートは保留されます。説明、CDP状態、ポート番号は異なって構いません。",
+        "skillLabel": "EtherChannelの要件",
+        "options": [
+          "アクセスVLAN、トランクなら許可VLANとネイティブVLAN",
+          "インターフェースの説明",
+          "CDPの有効・無効",
+          "各スイッチの物理ポート番号",
+          "速度と二重方式"
+        ]
+      },
+      "CCNA-T2-049": {
+        "stem": "受信側が送信側に、確認応答を待つ前に送れるデータ量を知らせるTCPの仕組みはどれですか。",
+        "explanation": "ウィンドウサイズ欄で受信可能なバイト数を広告しフローを制御します。3ウェイハンドシェイクは接続と初期シーケンス番号を設定します。",
+        "skillLabel": "TCPとUDP",
+        "options": [
+          "ヘッダーチェックサム",
+          "ポート多重化",
+          "3ウェイハンドシェイク",
+          "ウィンドウ制御"
+        ]
+      },
+      "CCNA-T2-050": {
+        "stem": "ISPが企業に2001:db8:4a00::/48を割り当てました。/64サブネットをいくつ作れますか。数値のみを入力してください。",
+        "explanation": "/48から/64ではサブネット部が16ビットで2の16乗＝65,536個の/64サブネットを作れます。",
+        "skillLabel": "IPv6プレフィックス"
+      },
+      "CCNA-T2-051": {
+        "stem": "Ciscoルーターの経路選択について正しい記述はどれですか。2つ選んでください。",
+        "explanation": "完全に同じプレフィックスを提供する情報源間ではADの小さい方が勝ちます。転送時はまずプレフィックス長を確認しADに関係なく最長一致が勝ちます。ADは広告しないローカル値です。",
+        "skillLabel": "転送判断",
+        "options": [
+          "管理距離は経路更新でネイバーに広告される",
+          "異なるルーティングプロトコルのメトリックを管理距離より先に比較する",
+          "ADの小さい短いプレフィックスがADの大きい長いプレフィックスに勝つ",
+          "管理距離は大きい値より小さい値が優先される",
+          "管理距離を比較するのはプレフィックスと長さが同一の経路間だけ"
+        ]
+      },
+      "CCNA-T2-052": {
+        "stem": "名前付きACLがWebサーバーを保護しています。\n$$\\begin{array}{l}\\texttt{ip access-list extended WEB}\\\\\\texttt{\\ 10 permit tcp any host 192.0.2.10 eq 443}\\\\\\texttt{\\ 20 permit tcp any host 192.0.2.10 eq 80}\\end{array}$$\nホスト10.2.2.9からサーバーへの全通信を遮断します。$\\texttt{ip access-list extended WEB}$モードでどのエントリを追加しますか。",
+        "explanation": "ACLは番号順で最初の一致が優先されるので拒否には10未満の番号が必要です。番号なしでは30として末尾に追加され、Web通信はそれより前に許可されてしまいます。",
+        "skillLabel": "名前付きACL",
+        "options": [
+          "$\\texttt{15 deny tcp host 10.2.2.9 any eq 80}$",
+          "$\\texttt{5 deny ip host 10.2.2.9 host 192.0.2.10}$",
+          "$\\texttt{30 deny ip host 10.2.2.9 host 192.0.2.10}$",
+          "$\\texttt{deny ip host 10.2.2.9 host 192.0.2.10}$"
+        ]
+      },
+      "CCNA-T2-053": {
+        "stem": "SW2をブリッジ優先度4096でVLAN 10のルートブリッジにするグローバルコマンドはどれですか。",
+        "explanation": "優先度はVLANごとに4096の倍数で設定するため4000は拒否されます。root secondaryは28672を設定し予備ルートにします。",
+        "skillLabel": "ブリッジ優先度",
+        "options": [
+          "$\\texttt{spanning-tree vlan 10 priority 4096}$",
+          "$\\texttt{spanning-tree vlan 10 root secondary}$",
+          "$\\texttt{spanning-tree vlan 10 priority 4000}$",
+          "$\\texttt{spanning-tree priority 4096}$"
+        ]
+      },
+      "CCNA-T2-054": {
+        "stem": "R1からある網へのGigabitEthernet経由とFastEthernet経由のOSPF経路が既定設定で等価です。ギガビット側を優先させる変更はどれですか。",
+        "explanation": "既定基準100 Mbpsでは100 Mbpsも1 Gbpsもコスト1です。基準を1000に上げるとギガビットが1、FastEthernetが10になり全ルーターでそろえます。FastEthernetは既定で100000 kbpsで、優先度はDR選出だけに影響します。",
+        "skillLabel": "OSPFコスト",
+        "options": [
+          "ギガビット側で$\\texttt{ip ospf hello-interval 1}$",
+          "ギガビット側で$\\texttt{ip ospf priority 255}$",
+          "全OSPFルーターで$\\texttt{auto-cost reference-bandwidth 1000}$",
+          "FastEthernet側で$\\texttt{bandwidth 100000}$"
+        ]
+      },
+      "CCNA-T2-055": {
+        "stem": "SNMPメッセージを利用者ごとに認証し内容を暗号化する方針を満たすのはどれですか。",
+        "explanation": "SNMPv3 authPrivは各利用者を認証しペイロードを暗号化します。authNoPrivは認証しても平文送信し、SNMPv2cは平文のコミュニティ文字列に依存します。",
+        "skillLabel": "SNMPバージョン",
+        "options": [
+          "authNoPrivのSNMPv3",
+          "コミュニティにACLを設定したSNMPv2c",
+          "authPrivのSNMPv3",
+          "読み取り専用コミュニティ文字列のSNMPv2c"
+        ]
+      },
+      "CCNA-T2-056": {
+        "stem": "スクリプトがコントローラーの認証エンドポイントへユーザー名とパスワードをPOSTし、受け取った文字列を以後毎回の要求ヘッダーに入れます。どの認証方式ですか。",
+        "explanation": "認証情報を一度だけトークンに交換し以後ヘッダーに載せるのがトークンベース認証です。基本認証では毎回エンコードしたユーザー名とパスワードを送ります。",
+        "skillLabel": "REST認証",
+        "options": [
+          "毎回のHTTP基本認証",
+          "SNMPv3 authPriv認証",
+          "事前共有鍵認証",
+          "トークンベース認証"
+        ]
+      },
+      "CCNA-T2-057": {
+        "stem": "番号付きIPv4 ACLについて正しい記述はどれですか。2つ選んでください。",
+        "explanation": "標準ACL（1～99、1300～1999）は送信元しか見ないため宛先近くに置き、拡張ACL（100～199、2000～2699）は細かく照合できるため送信元近くに置きます。IPv4 ACLは各インターフェースで方向ごとに1つです。",
+        "skillLabel": "ACLの種類",
+        "options": [
+          "標準ACLは送信元近くへの配置が最適",
+          "標準ACLは番号1～99を使い送信元アドレスだけを照合する",
+          "同一インターフェースで入力方向にIPv4 ACLを2つ同時に使える",
+          "拡張ACLは番号1～99を使いプロトコルとポートを照合する",
+          "拡張ACLは送信元近くへの配置が最適"
+        ]
+      },
+      "CCNA-T2-058": {
+        "stem": "SW1は既定のブリッジ優先度と拡張システムIDでRapid PVST+を実行します。SW1がVLAN 20のブリッジIDで広告するブリッジ優先度の値はいくつですか。数値のみを入力してください。",
+        "explanation": "既定の優先度32768に拡張システムIDでVLAN番号を加え32768＋20＝32788です。",
+        "skillLabel": "拡張システムID"
+      },
+      "CCNA-T2-059": {
+        "stem": "R1の設定と経路表を参照してください。\n$$\\begin{array}{l}\\texttt{ip route 192.168.100.0 255.255.255.0 10.9.9.9}\\\\\\texttt{\\ }\\\\\\texttt{R1\\#show ip route}\\\\\\texttt{C\\ \\ \\ \\ 10.1.1.0/24 is directly connected, Gi0/0}\\\\\\texttt{O\\ \\ \\ \\ 10.9.0.0/16 [110/2] via 10.1.1.2, Gi0/0}\\\\\\texttt{S\\ \\ \\ \\ 192.168.100.0/24 [1/0] via 10.9.9.9}\\end{array}$$\nR1が192.168.100.5宛てのパケットを受信します。レイヤー2で使うネクストホップはどれですか。",
+        "explanation": "10.9.9.9は直結網にないためR1が再検索し10.1.1.2経由の10.9.0.0/16を見つけます。フレームは10.1.1.2のMACに向かいます。静的経路のネクストホップは到達可能なら直結不要です。",
+        "skillLabel": "再帰的静的経路",
+        "options": [
+          "10.9.9.9は遠隔なので静的経路は使えず該当なし",
+          "10.9.9.9にARP要求を送り同アドレスを使う",
+          "10.9.9.9の再帰検索で見つかる10.1.1.2",
+          "宛先サブネットのデフォルトゲートウェイ192.168.100.1"
+        ]
+      },
+      "CCNA-T2-060": {
+        "stem": "Linuxホストで各インターフェースに割り当てたIPアドレスを表示するコマンドはどれですか。",
+        "explanation": "ip addr show（旧来のifconfigも同様）は各インターフェースのIPv4とIPv6アドレスを表示します。ipconfigはWindows用でnetstat -rは経路表を表示します。",
+        "skillLabel": "クライアントIPの確認",
+        "options": [
+          "$\\texttt{ipconfig /all}$",
+          "$\\texttt{arp -a}$",
+          "$\\texttt{ip addr show}$",
+          "$\\texttt{netstat -r}$"
+        ]
+      },
+      "CCNA-T2-061": {
+        "stem": "RFC 1918の/12プレフィックスを持つプライベートブロックはどれですか。",
+        "explanation": "172.16.0.0/12は172.16.0.0～172.31.255.255です。10.0.0.0/8はより大きいプライベートブロック、169.254.0.0/16はRFC 1918ではなくリンクローカル（APIPA）です。",
+        "skillLabel": "プライベートIPv4",
+        "options": [
+          "169.254.0.0～169.254.255.255",
+          "172.16.0.0～172.16.255.255",
+          "172.16.0.0～172.31.255.255",
+          "10.0.0.0～10.255.255.255"
+        ]
+      },
+      "CCNA-T2-062": {
+        "stem": "SW4はSW2に同じ速度の並列リンク2本で接続し、ルートパスコストも同じです。この条件でSW4がルートポートを決める際、次に差が付くのはどの値ですか。",
+        "explanation": "STPはルートパスコストの後で送信元ブリッジIDを比較しますが、ここでは両方SW2なので同じです。次の判定基準が送信元ポートID（優先度と番号）です。SW4自身のポートIDは送信元ポートIDも同じときだけ使います。",
+        "skillLabel": "ルートポートの同点判定",
+        "options": [
+          "SW4の各ポートのMACアドレス",
+          "SW4の最小ローカルポート番号",
+          "SW2の送信ポートの優先度と番号",
+          "各BPDUを送ったスイッチのブリッジID"
+        ]
+      },
+      "CCNA-T2-063": {
+        "stem": "$\\texttt{network 10.0.0.0 0.255.255.255 area 0}$を$\\texttt{router ospf 1}$配下で実行するとどうなりますか。",
+        "explanation": "networkはインターフェースアドレスをワイルドカードで照合し0.255.255.255なら第1オクテットが10の全アドレスに一致します。集約経路は作らず各インターフェースのサブネットを広告します。",
+        "skillLabel": "OSPFのnetworkコマンド",
+        "options": [
+          "エリア0のプロセスのルーターIDを10.0.0.0にする",
+          "アドレスが10で始まる全インターフェースでOSPFエリア0を有効にする",
+          "10.0.0.0/8の集約経路をエリア0へ広告する",
+          "アドレス10.0.0.0のインターフェースだけでOSPFを有効にする"
+        ]
+      },
+      "CCNA-T2-064": {
+        "stem": "R1の標準ACLを確認します。\n$$\\begin{array}{l}\\texttt{Standard IP access list 20}\\\\\\texttt{\\ \\ \\ \\ 10 permit 10.1.1.0, wildcard bits 0.0.0.63}\\\\\\texttt{\\ \\ \\ \\ 20 deny\\ \\ \\ 10.1.1.64, wildcard bits 0.0.0.31}\\\\\\texttt{\\ \\ \\ \\ 30 permit any}\\end{array}$$\n10.1.1.70からのパケットが一致するシーケンス番号はいくつですか。数値のみを入力してください。",
+        "explanation": "行10は10.1.1.0～10.1.1.63で10.1.1.70は該当しません。行20は10.1.1.64～10.1.1.95で一致し、行30の確認前に拒否されます。",
+        "skillLabel": "ACLの照合"
+      },
+      "CCNA-T2-065": {
+        "stem": "各動作がトラフィックポリシングとシェーピングのどちらか選んでください。",
+        "explanation": "シェーピングは超過分をキューに入れて後で送り遅延と引き換えにバーストを平滑化し出力方向で働きます。ポリシングは蓄えず即座に破棄か再マーキングし入出力の両方向で使えます。",
+        "skillLabel": "ポリシングとシェーピング",
+        "rows": [
+          "超過通信をバッファーに蓄えて後で送る",
+          "レート超過通信を破棄または再マーキングする",
+          "遅延が加わるが出力レートを平滑化する",
+          "インターフェースの入力通信に適用できる"
+        ],
+        "columns": [
+          "ポリシング",
+          "シェーピング"
+        ]
+      },
+      "CCNA-T2-066": {
+        "stem": "コントローラーのREST APIから機器一覧を読み取るスクリプトの処理を順に並べてください。",
+        "explanation": "保護されたリソースの呼び出し前にトークンが必要です。それを添えてGETを送り、200 OKとJSONペイロードを受け取ってから目的のデータを解析します。",
+        "skillLabel": "REST APIの処理手順",
+        "options": [
+          "コントローラーで認証しトークンを受け取る",
+          "ヘッダーにトークンを入れGET要求を送る",
+          "JSON本文を含むHTTP 200応答を受け取る",
+          "JSONを解析し各機器のホスト名を抽出する"
+        ]
+      },
+      "CCNA-T2-067": {
+        "stem": "R1に次の2コマンドがあり両ネクストホップに到達できます。\n$$\\begin{array}{l}\\texttt{ip route 0.0.0.0 0.0.0.0 203.0.113.1}\\\\\\texttt{ip route 0.0.0.0 0.0.0.0 198.51.100.1 5}\\end{array}$$\n$\\texttt{show ip route}$に表示されるデフォルト経路はどれですか。",
+        "explanation": "最初の経路は既定の静的AD 1なのでAD 5より優先されます。2番目は予備の静的経路で、最初の経路が消えた場合だけ表に入ります。",
+        "skillLabel": "フローティングスタティックルート",
+        "options": [
+          "競合するためどちらもない",
+          "203.0.113.1経由のみ",
+          "198.51.100.1経由のみ",
+          "両方で均等に負荷分散"
+        ]
+      },
+      "CCNA-T2-068": {
+        "stem": "SW1とSW3間の光リンクが片方向で故障し、SW3の代替ポートがBPDUを受信しなくなりました。転送状態に移ってループを生じるのを防ぐ機能はどれですか。",
+        "explanation": "ループガードはBPDUが来なくなったルートまたは代替ポートを指定ポートにせずloop-inconsistent（遮断）にします。ルートガードはBPDU消失ではなく優位なBPDUの受信に反応します。",
+        "skillLabel": "ループガード",
+        "options": [
+          "ルートガード",
+          "PortFast",
+          "BPDUガード",
+          "ループガード"
+        ]
+      },
+      "CCNA-T2-069": {
+        "stem": "端末の密集したオフィスで2.4 GHzの同一チャネル干渉が激しく、5 GHzへの端末移行が役立つのはなぜですか。",
+        "explanation": "5 GHzは2.4 GHzの3つより多くの重複しない20 MHzチャネルがあり隣接APを分けられます。実際は高周波ほど到達距離が短く壁に吸収されやすくなります。",
+        "skillLabel": "無線の原理",
+        "options": [
+          "重複しないチャネルがはるかに多い",
+          "波長が長く広範囲に届く",
+          "2.4 GHzより壁を通りやすい",
+          "WPA3対応の唯一の帯域である"
+        ]
+      },
+      "CCNA-T2-070": {
+        "stem": "ホストがDHCPでアドレスを得るVLAN 30で動的ARP検査を有効にしました。非信頼ポートのARP応答の妥当性を何で判断しますか。",
+        "explanation": "DAIはARPメッセージの送信元IPとMACをDHCPスヌーピングが記録した対応と比べます。MACアドレス表はMACとポートを結び付けIP情報はありません。",
+        "skillLabel": "動的ARP検査",
+        "options": [
+          "MACアドレス表",
+          "ポートセキュリティのスティッキーMACリスト",
+          "ルーターのARPキャッシュ",
+          "DHCPスヌーピングバインディング表"
+        ]
+      },
+      "CCNA-T2-071": {
+        "stem": "キャンパスで2社のルーターをゲートウェイに使い両社対応のファーストホップ冗長プロトコルが必要です。どれですか。",
+        "explanation": "VRRPはIETFのオープン標準で異なる会社のルーターが仮想ゲートウェイを共有できます。HSRPとGLBPはCisco独自でCDPは検出プロトコルです。",
+        "skillLabel": "VRRP",
+        "options": [
+          "HSRP",
+          "CDP",
+          "GLBP",
+          "VRRP"
+        ]
+      },
+      "CCNA-T2-072": {
+        "stem": "IPv6が有効な全インターフェースで自動作成され、ネイバーから学習した経路のネクストホップに使われるIPv6アドレスの種類はどれですか。",
+        "explanation": "全IPv6インターフェースはFE80::/10のリンクローカルアドレスを持ち、ルーティングプロトコルはネクストホップとして広告します。グローバルユニキャストは設定か学習が必要で必ずあるとは限りません。",
+        "skillLabel": "IPv6アドレスの種類",
+        "options": [
+          "ユニークローカル",
+          "グローバルユニキャスト",
+          "エニーキャスト",
+          "リンクローカル"
+        ]
+      },
+      "CCNA-T2-073": {
+        "stem": "新しい軽量APがクライアントへのサービスを開始するまでの手順を正しく並べてください。",
+        "explanation": "まずIPアドレスを取得してWLCを検出し（DHCPオプション43、DNS、ブロードキャスト）、参加要求で保護されたCAPWAPトンネルを築き、最後にWLCからソフトウェアとWLAN設定を取得します。",
+        "skillLabel": "APの参加手順",
+        "options": [
+          "通常DHCPでIPアドレスを取得する",
+          "DHCPオプション43やDNSなどでWLCを検出する",
+          "CAPWAPトンネルを築いてWLCに参加する",
+          "WLCからイメージと設定をダウンロードする"
+        ]
+      },
+      "CCNA-T2-074": {
+        "stem": "イーサネットインターフェースで受信したIPv4パケットをルーターが転送する手順を順に並べてください。",
+        "explanation": "ルーターはまず受信フレームを検証し外装を取り除き、宛先IPで経路を決めます。ネクストホップが決まって初めてそのMACを解決し新しいレイヤー2ヘッダーを作れます。",
+        "skillLabel": "パケット転送",
+        "options": [
+          "フレームのFCSでエラーを調べる",
+          "レイヤー2ヘッダーを外し宛先IPアドレスを読む",
+          "経路表で最長一致を探す",
+          "必要に応じARPでネクストホップのMACを解決する",
+          "新しいフレームを作り送出インターフェースから送る"
+        ]
+      },
+      "CCNA-T2-075": {
+        "stem": "WANルーターの出力キューが頻繁に満杯になり、テールドロップで多数のTCPセッションが同時に減速、加速します。対応するQoSツールはどれですか。",
+        "explanation": "Weighted Random Early Detectionは満杯になる前に低優先度のマーキングを中心に一部を破棄し、TCP送信者の減速時点をずらして全体の同期を防ぎます。LLQは遅延に敏感な通信の優先キューを追加しますが他のキューのテールドロップは防げません。",
+        "skillLabel": "輻輳回避",
+        "options": [
+          "WRED",
+          "LLQ",
+          "トラフィックシェーピング",
+          "NBARによる分類"
+        ]
+      },
+      "CCNA-T2-076": {
+        "stem": "生成AIに平易な英語でセキュリティ方針を説明しACL設定の作成を頼みました。出力の使用前にどうすべきですか。",
+        "explanation": "生成AIはありそうな文を予測するため架空のコマンド、許可と拒否の逆転、暗黙の拒否の見落としが起こり得ます。草案として展開前に人が確認し実験室や変更時間帯にテストします。",
+        "skillLabel": "ネットワーク運用のAI",
+        "options": [
+          "生成AIはネットワーク設定文を一切作れないので破棄する",
+          "コントローラーが誤りを直すのでそのまま貼り付ける",
+          "もっともらしい誤ったコマンドが出るためレビューしテストする",
+          "IOS構文で検証済みなので直ちに本番適用する"
+        ]
+      },
+      "CCNA-T2-077": {
+        "stem": "利用者が社内の保護されたポートに私物ノートPCを接続しました。出力は次のとおりです。\n$$\\begin{array}{l}\\texttt{SW1\\#show port-security interface g0/5}\\\\\\texttt{Port Security\\ \\ \\ \\ \\ \\ \\ \\ \\ \\ \\ \\ \\ \\ : Enabled}\\\\\\texttt{Port Status\\ \\ \\ \\ \\ \\ \\ \\ \\ \\ \\ \\ \\ \\ \\ \\ : Secure-shutdown}\\\\\\texttt{Violation Mode\\ \\ \\ \\ \\ \\ \\ \\ \\ \\ \\ \\ \\ : Shutdown}\\\\\\texttt{Maximum MAC Addresses\\ \\ \\ \\ \\ \\ : 1}\\\\\\texttt{Sticky MAC Addresses\\ \\ \\ \\ \\ \\ \\ : 1}\\\\\\texttt{Security Violation Count\\ \\ \\ : 1}\\end{array}$$\nPCを外した後、何でポートを復旧できますか。",
+        "explanation": "shutdownモードで違反するとerr-disabledとなり、管理者がshutdownとno shutdownで再起動するまで停止します（errdisable recoveryの設定がある場合を除く）。後でモードを変えても復旧しません。",
+        "skillLabel": "ポートセキュリティ",
+        "options": [
+          "G0/5でshutdown、続いてno shutdownを入力",
+          "SW1のMACアドレス表をクリア",
+          "違反モードをrestrictに変更",
+          "フレームが止まれば復旧するため何もしない"
+        ]
+      },
+      "CCNA-T2-078": {
+        "stem": "コンテナと仮想マシンの比較で正しい記述はどれですか。2つ選んでください。",
+        "explanation": "コンテナはアプリとライブラリをまとめホストカーネルを共有するため小さく高速に起動します。VMは完全なゲストOSを持ち、コンテナはベアメタルでもVM内でも動きます。",
+        "skillLabel": "仮想化",
+        "options": [
+          "コンテナはホストOSのカーネルを共有する",
+          "コンテナはタイプ1ハイパーバイザー上でしか動かない",
+          "仮想マシン内でコンテナは動かない",
+          "通常コンテナはVMより起動が速くディスク消費も少ない",
+          "各コンテナに完全なゲストOSがある"
+        ]
+      },
+      "CCNA-T2-079": {
+        "stem": "Cisco AireOS WLC（3504や5520など）が1台のスイッチへのディストリビューションポートでリンク集約（LAG）を使います。正しい記述はどれですか。2つ選んでください。",
+        "explanation": "AireOS WLCのLAGは全ポートを1つの論理ポートにしLACPやPAgPで交渉しないため（新しいCatalyst 9800はLACP対応）、スイッチ側はmode onの静的EtherChannelにします。束全体に管理インターフェースは1つです。",
+        "skillLabel": "WLCのLAG",
+        "options": [
+          "スイッチのポートチャネルは$\\texttt{channel-group mode on}$を使う必要がある",
+          "スイッチ側でPAgP desirableが必要",
+          "スイッチ側でLACP activeが必要",
+          "LAG内の各ディストリビューションポートに専用管理IPが必要",
+          "WLCの全ディストリビューションポートを1つの論理リンクに束ねる"
+        ]
+      },
+      "CCNA-T2-080": {
+        "stem": "R2の出力を参照してください。\n$$\\begin{array}{l}\\texttt{R2\\#show standby}\\\\\\texttt{GigabitEthernet0/1 - Group 1}\\\\\\texttt{\\ \\ State is Standby}\\\\\\texttt{\\ \\ Virtual IP address is 10.1.1.1}\\\\\\texttt{\\ \\ Active virtual MAC address is 0000.0c07.ac01}\\\\\\texttt{\\ \\ Active router is 10.1.1.2, priority 110}\\\\\\texttt{\\ \\ Standby router is local}\\\\\\texttt{\\ \\ Priority 90 (configured 90)}\\end{array}$$\nアクティブルーター10.1.1.2が故障するとどうなりますか。",
+        "explanation": "アクティブからのHelloが止まるとスタンバイが仮想IPと仮想MACを引き継ぎホストのゲートウェイとARPエントリは変わりません。プリエンプションは高優先度側が役割を取り戻すかだけを制御し障害時の切り替えには不要です。",
+        "skillLabel": "HSRP",
+        "options": [
+          "R2がアクティブになり仮想IPを自分のインターフェースアドレスに変更する",
+          "R2がアクティブになり同じ仮想MACで10.1.1.1に応答する",
+          "preemptが無効なので10.1.1.2が戻るまでR2はスタンバイのまま",
+          "ホストはR2自身のMACをARPで調べデフォルトゲートウェイを変える必要がある"
+        ]
+      },
+      "CCNA-T2-081": {
+        "stem": "R1に$\\texttt{ipv6 route ::/0 2001:db8:f::1}$があり全インターフェースにIPv6アドレスがありますが相互にIPv6パケットを転送しません。不足しているのはどれですか。",
+        "explanation": "IOSはIPv4を既定でルーティングしますがIPv6は$\\texttt{ipv6 unicast-routing}$の入力後に転送します。$\\texttt{ipv6 enable}$はインターフェースにリンクローカルアドレスを作るだけでルーティングを有効にしません。",
+        "skillLabel": "IPv6静的ルーティング",
+        "options": [
+          "グローバル設定の$\\texttt{ip routing}$",
+          "送出インターフェースも指定したデフォルト経路",
+          "グローバル設定の$\\texttt{ipv6 unicast-routing}$",
+          "外部インターフェースの$\\texttt{ipv6 enable}$"
+        ]
+      },
+      "CCNA-T2-082": {
+        "stem": "自律型APが異なるVLANに対応するSSIDを3つ提供します。APに接続するスイッチポートをどう設定しますか。",
+        "explanation": "自律型APは各SSIDを固有のVLANにブリッジするためトランクで渡します。通常アクセスポートにつなぐのは利用者通信をWLCにトンネル転送するローカルモードの軽量APです。",
+        "skillLabel": "APのスイッチポート",
+        "options": [
+          "3つのVLANを運ぶ802.1Qトランク",
+          "管理VLANのアクセスポート",
+          "音声VLAN付きのアクセスポート",
+          "SSIDごとに1つのIPアドレスを持つルーテッドポート"
+        ]
+      },
+      "CCNA-T2-083": {
+        "stem": "別の都市にあるDNSサーバー2台に同じIPv6アドレスを割り当て、ルーターは各問い合わせを最寄りの1台に届けます。どの種類ですか。",
+        "explanation": "エニーキャストは複数の機器に割り当て、ルーティングで最寄りの機器に届けます。マルチキャストは最寄りだけでなくグループ全員に届きます。",
+        "skillLabel": "IPv6アドレスの種類",
+        "options": [
+          "ユニークローカル",
+          "マルチキャスト",
+          "リンクローカル",
+          "エニーキャスト"
+        ]
+      },
+      "CCNA-T2-084": {
+        "stem": "各記述がTACACS+とRADIUSのどちらか選んでください。",
+        "explanation": "TACACS+はTCP 49でペイロード全体を暗号化し認可を分けるため機器のコマンド認可に適します。RADIUSはUDPでパスワードだけを暗号化し認証と認可をまとめるため802.1Xなどのネットワークアクセスに適します。",
+        "skillLabel": "TACACS+とRADIUS",
+        "rows": [
+          "TCPポート49を使用",
+          "アクセス要求のパスワードだけ暗号化",
+          "認証と認可を一段階で実行",
+          "コマンド単位の機器管理に好まれる"
+        ],
+        "columns": [
+          "TACACS+",
+          "RADIUS"
+        ]
+      },
+      "CCNA-T2-085": {
+        "stem": "ローカル利用者を作りRSA鍵を生成しました。$\\texttt{line vty 0 4}$配下でSSHだけを受け付けローカル利用者データベースで確認するためのコマンドはどれですか。2つ選んでください。",
+        "explanation": "transport input sshでvty回線のTelnetを遮断しlogin localでルーター上のユーザー名を使い認証します。loginだけではSSHで使えない回線パスワードしか確認しません。",
+        "skillLabel": "SSH設定",
+        "options": [
+          "$\\texttt{transport input ssh}$",
+          "$\\texttt{transport input telnet ssh}$",
+          "$\\texttt{password cisco}$",
+          "$\\texttt{login local}$",
+          "$\\texttt{login}$"
+        ]
+      },
+      "CCNA-T2-086": {
+        "stem": "Ansibleで管理対象機器とその所属グループを一覧にするファイルはどれですか。",
+        "explanation": "インベントリはホストとコアスイッチ、アクセススイッチなどのグループを列挙します。プレイブックには対象ホストで実行するプレイとタスクがあり、モジュールはタスクが呼ぶ作業単位です。",
+        "skillLabel": "Ansible",
+        "options": [
+          "モジュール",
+          "プレイブック",
+          "インベントリ",
+          "テンプレート"
+        ]
+      },
+      "CCNA-T2-087": {
+        "stem": "ユニキャストフレーム受信時のスイッチの処理を順に並べてください。",
+        "explanation": "まず送信元アドレスで送信者を学習し、宛先アドレスで転送を決めます。既知の宛先には1ポートから送り、未知のユニキャストはVLAN内でフラッディングします。",
+        "skillLabel": "フレームスイッチング",
+        "options": [
+          "入力ポートでフレームを受信する",
+          "送信元MACと入力ポートをMAC表に記録する",
+          "MAC表で宛先MACを調べる",
+          "該当ポートから転送し宛先不明ならフラッディングする"
+        ]
+      },
+      "CCNA-T2-088": {
+        "stem": "APを専用スペクトラムアナライザーとして使い、生のRFデータを分析ソフトが動く遠隔PCへ送り電子レンジなどWi-Fi以外の干渉を探します。どのAPモードですか。",
+        "explanation": "SE-ConnectはAPを遠隔分析アプリ用の専用スペクトラム分析センサーにします。Snifferはパケット解析用に802.11フレームを取得するためWi-Fi以外の干渉を表示できません。",
+        "skillLabel": "APモード",
+        "options": [
+          "Sniffer",
+          "Local",
+          "SE-Connect",
+          "Monitor"
+        ]
+      },
+      "CCNA-T2-089": {
+        "stem": "各説明を対応するファーストホップ冗長プロトコルに結び付けてください。",
+        "explanation": "VRRPはマスターとバックアップ、0000.5e00.01XXのMACを使うオープン標準です。GLBPは1つの仮想IPで複数台が同時に転送し、HSRPはアクティブ1台とスタンバイを使います。",
+        "skillLabel": "ファーストホップ冗長化",
+        "rows": [
+          "マスター1台とバックアップルーターを使うオープン標準",
+          "1つの仮想IPを共有する複数のルーターが転送を行うCiscoの方式",
+          "アクティブ1台とスタンバイ1台を使うCiscoの方式",
+          "0000.5e00.01で始まる仮想MACを使う"
+        ],
+        "columns": [
+          "HSRP",
+          "VRRP",
+          "GLBP"
+        ]
+      },
+      "CCNA-T2-090": {
+        "stem": "R1はOSPFで2台から10.8.8.0/24を学習します。R2経由はコスト30、R3経由は20です。R1が登録するのはどれですか。",
+        "explanation": "同一プロトコル内ではメトリック最小の経路が優先されるためコスト20のR3経由を登録します。OSPFは等コスト経路間だけで負荷分散します。",
+        "skillLabel": "転送判断",
+        "options": [
+          "両経路でコストに応じて分散",
+          "R3経由のみ",
+          "R2経由のみ",
+          "ルーターIDが大きいネイバーの経路"
+        ]
+      },
+      "CCNA-T2-091": {
+        "stem": "RADIUSサーバーを使う802.1X設定済みスイッチポートにノートPCを接続します。手順を順に並べてください。",
+        "explanation": "サプリカントは認証装置（スイッチ）とEAP over LANで通信し、スイッチはEAPをRADIUSに格納して認証サーバーに中継します。Access-Accept後に初めてポートが認可状態になります。",
+        "skillLabel": "802.1X",
+        "options": [
+          "サプリカントがEAPOLでスイッチにIDを送る",
+          "スイッチが認証情報をRADIUSサーバーに中継する",
+          "RADIUSサーバーが認証情報を検証しAccess-Acceptを返す",
+          "スイッチがポートを認可しノートPCの通信を転送する"
+        ]
+      },
+      "CCNA-T2-092": {
+        "stem": "Cisco WLCの新規WLANはVoIP端末専用です。どのQoSプロファイルを割り当てますか。",
+        "explanation": "Platinumは音声用、Goldは映像用、Silverはベストエフォート（既定）、Bronzeはバックグラウンド通信用です。",
+        "skillLabel": "WLCのQoSプロファイル",
+        "options": [
+          "Platinum",
+          "Bronze",
+          "Silver",
+          "Gold"
+        ]
+      },
+      "CCNA-T2-093": {
+        "stem": "ホストがSLAACでグローバルIPv6アドレスを得る手順を順に並べてください。",
+        "explanation": "RFC 4862ではまずリンクローカルアドレスを作りDADで確認してリンク上で通信可能にします。続いてルーターに要請し、広告から/64プレフィックスを学習してグローバルユニキャストアドレスを作ります。これも使用前にDADで確認します。",
+        "skillLabel": "IPv6 SLAAC",
+        "options": [
+          "FE80::/64とインターフェースIDでリンクローカルアドレスを作る",
+          "リンクローカルアドレスの重複検出を行う",
+          "FF02::2へルーター要請を送る",
+          "プレフィックスを含むルーター広告を受け取る",
+          "広告されたプレフィックスとインターフェースIDでグローバルアドレスを作る"
+        ]
+      },
+      "CCNA-T2-094": {
+        "stem": "支店ルーターのインターネット側G0/1がISPのDHCPサーバーからIPv4アドレスを取得するためのインターフェースコマンドはどれですか。",
+        "explanation": "ip address dhcpでインターフェースはISPからアドレスを借りるDHCPクライアントになります。ip helper-addressは他ホストの要求を中継しip dhcp poolはルーターをサーバーに設定します。",
+        "skillLabel": "DHCPクライアント",
+        "options": [
+          "$\\texttt{ip address dhcp}$",
+          "$\\texttt{ip dhcp client request}$",
+          "$\\texttt{ip helper-address dhcp}$",
+          "$\\texttt{ip dhcp pool ISP}$"
+        ]
+      },
+      "CCNA-T2-095": {
+        "stem": "Cisco Catalyst Center管理下などのコントローラーベースのネットワークを説明する記述はどれですか。2つ選んでください。",
+        "explanation": "コントローラーは方針、プロビジョニング、品質保証を集約しAPIで機器に設定を配布します。各機器はデータプレーンで転送を継続し、スパニングツリーを無効にする必要はありません。",
+        "skillLabel": "コントローラーベースのネットワーク",
+        "options": [
+          "方針と管理をコントローラーに集約する",
+          "スイッチは転送をやめ全通信をコントローラーに送る",
+          "引き続き全機器を1台ずつ手動設定する必要がある",
+          "手動CLIに代わりコントローラーがAPIで機器を設定する",
+          "全アクセススイッチでスパニングツリーを無効にする必要がある"
+        ]
+      },
+      "CCNA-T2-096": {
+        "stem": "宛先MAC 0050.56a1.9f10のVLAN 10フレームをGi0/3で受信しました。この出力からSW1はどう処理しますか。\n$$\\begin{array}{l}\\texttt{SW1\\#show mac address-table dynamic}\\\\\\texttt{Vlan\\ \\ \\ \\ Mac Address\\ \\ \\ \\ \\ \\ \\ Type\\ \\ \\ \\ \\ \\ Ports}\\\\\\texttt{----\\ \\ \\ \\ -----------\\ \\ \\ \\ \\ \\ \\ ----\\ \\ \\ \\ \\ \\ -----}\\\\\\texttt{\\ \\ 10\\ \\ \\ \\ 0050.56a1.2b3c\\ \\ \\ \\ DYNAMIC\\ \\ \\ Gi0/3}\\\\\\texttt{\\ \\ 10\\ \\ \\ \\ 0050.56a1.9f10\\ \\ \\ \\ DYNAMIC\\ \\ \\ Gi0/7}\\\\\\texttt{\\ \\ 20\\ \\ \\ \\ 0050.56c4.0e21\\ \\ \\ \\ DYNAMIC\\ \\ \\ Gi0/5}\\end{array}$$",
+        "explanation": "VLAN 10の表で宛先MACはGi0/7にあるのでそこだけに転送します。フラッディングは宛先不明のときだけでGi0/5は別VLANです。",
+        "skillLabel": "MACアドレス表",
+        "options": [
+          "Gi0/7だけから転送",
+          "入力ポートがGi0/3なので破棄",
+          "Gi0/7とGi0/5から転送",
+          "VLAN 10の全ポートにフラッディング"
+        ]
+      },
+      "CCNA-T2-097": {
+        "stem": "$\\texttt{network 192.168.5.16 \\_\\_\\_\\_ area 0}$を完成させ192.168.5.16/28だけに一致させるワイルドカードマスクはどれですか。",
+        "explanation": "サブネットマスクを反転するので255.255.255.255－255.255.255.240＝0.0.0.15で192.168.5.16～192.168.5.31に一致します。0.0.0.31は/27用で255.255.255.240はサブネットマスク自体です。",
+        "skillLabel": "OSPFのnetworkコマンド",
+        "options": [
+          "0.0.0.16",
+          "255.255.255.240",
+          "0.0.0.15",
+          "0.0.0.31"
+        ]
+      },
+      "CCNA-T2-098": {
+        "stem": "R1がOSPFv3（管理距離110）でIPv6デフォルト経路を学習します。OSPFv3経路消失時のみ使う2001:db8:f::1経由の予備デフォルト経路を追加するコマンドはどれですか。",
+        "explanation": "予備静的デフォルトにはOSPFv3の110を超えるADが必要でIPv6のデフォルトは::/0です。AD 100や既定の1では直ちにOSPFv3を置き換え、::/128は未指定アドレスのホスト経路です。",
+        "skillLabel": "IPv6静的ルーティング",
+        "options": [
+          "$\\texttt{ipv6 route ::/0 2001:db8:f::1 115}$",
+          "$\\texttt{ipv6 route ::/0 2001:db8:f::1}$",
+          "$\\texttt{ipv6 route ::/0 2001:db8:f::1 100}$",
+          "$\\texttt{ipv6 route ::/128 2001:db8:f::1 115}$"
+        ]
+      },
+      "CCNA-T2-099": {
+        "stem": "病院がWi-Fi利用者ごとの個別アカウントをRADIUSサーバーで確認し、1つのパスワード漏えいで全員が危険にさらされるのを防ぎます。どのWLANモードですか。",
+        "explanation": "Enterpriseは802.1XとRADIUSで各利用者を認証しセッションごとに固有の鍵を導出します。PersonalではSAEを使うWPA3でも全員で1つのパスフレーズを共有します。",
+        "skillLabel": "無線セキュリティ",
+        "options": [
+          "WPA2-Personal (PSK)",
+          "WPA3-Personal (SAE)",
+          "キャプティブポータル付きオープン",
+          "WPA2-Enterprise (802.1X)"
+        ]
+      },
+      "CCNA-T2-100": {
+        "stem": "監査で管理者が認証情報を平文で送る方法でスイッチを管理していると判明しました。セッション全体を暗号化するため標準採用すべき方法はどれですか。2つ選んでください。",
+        "explanation": "SSHとHTTPSはユーザー名とパスワードを含めセッションを暗号化します。TelnetとHTTPはすべて平文で送り、TFTPは認証も暗号化もありません。",
+        "skillLabel": "機器の管理アクセス",
+        "options": [
+          "Web画面へのHTTPS",
+          "VTY回線へのSSH",
+          "設定ファイルコピー用のTFTP",
+          "VTY回線へのTelnet",
+          "Web画面へのHTTP"
+        ]
+      },
+      "CCNA-D-001": {
+        "stem": "各機能を実行する機器を選んでください。",
+        "explanation": "WLCは軽量APを管理しレイヤー2スイッチはMACで転送しルーターはIP網間で転送します。次世代ファイアウォールはステートフル検査にアプリ識別と侵入防止を加えます。",
+        "skillLabel": "ネットワーク構成要素",
+        "rows": [
+          "軽量APを集中管理・設定する",
+          "MACアドレスでVLAN内のフレームを転送する",
+          "IPアドレスでネットワーク間のパケットを転送する",
+          "アプリ識別と脅威シグネチャで通信を絞る"
+        ],
+        "columns": [
+          "無線LANコントローラー",
+          "レイヤー2スイッチ",
+          "ルーター",
+          "次世代ファイアウォール"
+        ]
+      },
+      "CCNA-D-002": {
+        "stem": "172.16.0.0/16を/21に分割するとサブネットはいくつできますか。数値のみを入力してください。",
+        "explanation": "/16から/21へ5ビット借りるので2の5乗＝32サブネットです。",
+        "skillLabel": "IPv4サブネット分割"
+      },
+      "CCNA-D-003": {
+        "stem": "300 m離れた2棟の有線網間で光ファイバーが使えず無線リンクが必要です。この用途向けのCisco APモードはどれですか。",
+        "explanation": "メッシュにも使うBridgeモードはAPで網同士を無線で1対1または1対多に接続できます。FlexConnectは遠隔拠点の端末向けで2つの有線網は結びません。",
+        "skillLabel": "APモード",
+        "options": [
+          "FlexConnect",
+          "Bridge",
+          "Monitor",
+          "Sniffer"
+        ]
+      },
+      "CCNA-D-004": {
+        "stem": "R1に次の経路があります。\n$$\\begin{array}{l}\\texttt{O\\ \\ \\ \\ 10.0.0.0/8 [110/40] via 10.1.1.1}\\\\\\texttt{S\\ \\ \\ \\ 10.20.0.0/16 [1/0] via 10.2.2.2}\\\\\\texttt{O\\ \\ \\ \\ 10.20.30.0/24 [110/20] via 10.3.3.3}\\\\\\texttt{S*\\ \\ \\ 0.0.0.0/0 [1/0] via 10.4.4.4}\\end{array}$$\n各宛先についてR1が使うネクストホップを選んでください。",
+        "explanation": "各宛先に最長一致を使います。10.20.30.7は/24、10.20.99.1は/16、10.99.1.1は具体的な経路では/8のみ、172.16.1.1はデフォルトだけに一致します。",
+        "skillLabel": "最長プレフィックス一致",
+        "rows": [
+          "10.20.30.7",
+          "10.20.99.1",
+          "10.99.1.1",
+          "172.16.1.1"
+        ],
+        "columns": [
+          "10.1.1.1",
+          "10.2.2.2",
+          "10.3.3.3",
+          "10.4.4.4"
+        ]
+      },
+      "CCNA-D-005": {
+        "stem": "既定の基準帯域幅100 Mbpsで帯域幅1544 kbpsのシリアルインターフェースのOSPFコストはいくつですか。数値のみを入力してください。",
+        "explanation": "100,000 kbps÷1,544 kbpsは約64.8でOSPFは小数部を切り捨てるため64です。",
+        "skillLabel": "OSPFコスト"
+      },
+      "CCNA-D-006": {
+        "stem": "ルーターはデータクラスにCBWFQを使います。音声を他の全キューより優先しながら上限を設けデータ通信の帯域枯渇を防ぐ方式はどれですか。",
+        "explanation": "Low Latency QueuingはCBWFQに厳格な優先キューを加え設定帯域に制限し、他クラスを枯渇させず音声を優先します。WREDはスケジューラーでなく輻輳回避です。",
+        "skillLabel": "QoSのキュー制御",
+        "options": [
+          "WRED",
+          "FIFO",
+          "重み付き公平キューイングのみ",
+          "LLQ"
+        ]
+      },
+      "CCNA-D-007": {
+        "stem": "802.1Xでアクセススイッチの役割はどれですか。",
+        "explanation": "スイッチはオーセンティケーターとしてポートを制御し端末とサーバー間のEAPを中継します。端末はサプリカント、RADIUSサーバーは認証サーバーです。",
+        "skillLabel": "802.1X",
+        "options": [
+          "サプリカント",
+          "認証サーバー",
+          "オーセンティケーター",
+          "アカウンティングサーバー"
+        ]
+      },
+      "CCNA-D-008": {
+        "stem": "各記述に該当する構成管理ツールを選んでください。",
+        "explanation": "AnsibleはYAMLでプレイブックを書き通常SSHでエージェントなしに機器へ接続します。TerraformはHCLでインフラを記述し構築したものを状態ファイルで追跡します。",
+        "skillLabel": "AnsibleとTerraform",
+        "rows": [
+          "YAMLプレイブックを使う",
+          "HCL設定ファイルを使う",
+          "管理リソースの状態ファイルを保持する",
+          "通常エージェントなしでSSH経由でタスクを実行する"
+        ],
+        "columns": [
+          "Ansible",
+          "Terraform"
+        ]
+      },
+      "CCNA-D-009": {
+        "stem": "事業者のルーターで2顧客がともに10.1.1.0/24を使っていても経路を分離する必要があります。1台で実現できる機能はどれですか。",
+        "explanation": "VRFは1台に別々の経路表を作り重複プレフィックスを共存させます。VLANはレイヤー2を分けても経路表は共通です。",
+        "skillLabel": "仮想化",
+        "options": [
+          "1つのSVI上の別VLAN",
+          "タイプ2ハイパーバイザー",
+          "VRFインスタンス",
+          "アクセスポートのポートセキュリティ"
+        ]
+      },
+      "CCNA-D-010": {
+        "stem": "各IPv4アドレスの種類を選んでください。",
+        "explanation": "10.0.0.0/8と192.168.0.0/16はプライベートです。172.33.0.5は172.16.0.0/12の外なのでパブリックです。169.254.0.0/16はDHCP失敗時にホストが自己割り当てします。",
+        "skillLabel": "プライベートIPv4",
+        "rows": [
+          "10.200.1.1",
+          "172.33.0.5",
+          "192.168.255.254",
+          "169.254.20.1"
+        ],
+        "columns": [
+          "プライベート（RFC 1918）",
+          "パブリック",
+          "リンクローカル（APIPA）"
+        ]
+      },
+      "CCNA-D-011": {
+        "stem": "端末のネットワーク一覧に新しいWLANが表示されません。WLCのWLANsページは次のとおりです。\n\n| WLAN ID | Type | Profile Name | WLAN SSID | Admin Status |\n|---|---|---|---|---|\n| 1 | WLAN | Corp | Corp | Enabled |\n| 2 | WLAN | Guest-Profile | Guest | Disabled |\n\n利用者が探しているのはGuestです。何を変更しますか。",
+        "explanation": "WLANはAdmin Statusが有効のときだけブロードキャストされます。端末に見えるSSIDはすでにGuestでプロファイル名はWLC内部のラベルです。",
+        "skillLabel": "WLC GUIのWLAN設定",
+        "options": [
+          "プロファイルGuest-ProfileをGuestに改名",
+          "GuestのWLAN IDを1に変更",
+          "WLAN 2のWLAN SSIDをGuest-Profileに変更",
+          "WLAN 2のAdmin StatusをEnabledに設定"
+        ]
+      },
+      "CCNA-D-012": {
+        "stem": "$\\texttt{ip route 172.16.0.0 255.255.0.0 10.1.1.1}$を入力しても$\\texttt{show ip route}$に経路が表示されません。R1には10.1.1.1を含む経路がありません。静的経路がない理由はどれですか。",
+        "explanation": "IOSは別の経路でネクストホップを解決できる場合だけ静的経路を登録します。10.1.1.1への経路ができると表示されます。OSPFのADは静的経路より大きい値です。",
+        "skillLabel": "静的ルーティング",
+        "options": [
+          "マスクをワイルドカードで書く必要がある",
+          "OSPFの管理距離が小さい",
+          "ネクストホップに到達できずIOSが登録しない",
+          "静的経路は稼働設定ファイルにしか表示されない"
+        ]
+      },
+      "CCNA-D-013": {
+        "stem": "R1でR2がINITと表示され進みません。何がわかりますか。",
+        "explanation": "InitはR1がR2のHelloに自分のIDを見つけられず、R2がR1のHelloを受けていない状態です。ACLが224.0.0.5を片方向で遮断するなどの問題を確認します。MTU問題ならExStartやExchangeで止まります。",
+        "skillLabel": "OSPFのトラブルシューティング",
+        "options": [
+          "R1はR2のHelloを受信するがR2のHelloにR1のルーターIDがない",
+          "R1とR2のMTUが違いデータベースパケットを交換できない",
+          "R1が交換を終え不足LSAをまだ要求中",
+          "R2の優先度が0なのでR1がR2との完全な隣接関係を拒否する"
+        ]
+      },
+      "CCNA-D-014": {
+        "stem": "syslogサーバーにIPアドレスしか出ないのでアドレスから機器名を検索して表示します。応答するDNSレコードはどれですか。",
+        "explanation": "逆引きはアドレスのPTRレコードを問い合わせ名前を返します。Aレコードは名前からIPv4アドレスを得る正引きです。",
+        "skillLabel": "DNSレコード",
+        "options": [
+          "CNAME",
+          "MX",
+          "A",
+          "PTR"
+        ]
+      },
+      "CCNA-D-015": {
+        "stem": "インターネットからルーターへのSSHログイン失敗が数千件記録されています。繰り返し失敗後にログインを遮断しパスワード推測を遅らせるコマンドはどれですか。",
+        "explanation": "login block-forは60秒以内に3回失敗すると120秒間全ログイン試行を止め、高速な推測を防ぎます。authentication-retriesは接続単位の制限にとどまり再接続後には及ばず、exec-timeoutは未操作セッションを終了するだけです。",
+        "skillLabel": "ログイン保護",
+        "options": [
+          "$\\texttt{ip ssh authentication-retries 2}$",
+          "$\\texttt{exec-timeout 2 0}$",
+          "$\\texttt{service password-encryption}$",
+          "$\\texttt{login block-for 120 attempts 3 within 60}$"
+        ]
+      },
+      "CCNA-D-016": {
+        "stem": "新拠点を追加するためスクリプトがコントローラーにPOSTしAPIが201を返しました。意味は何ですか。",
+        "explanation": "201 CreatedはPOSTによる追加成功です。不正形式は400、禁止は403、サーバー利用不能は503です。",
+        "skillLabel": "RESTステータスコード",
+        "options": [
+          "サーバーが利用不能",
+          "要求が許可されていない",
+          "リソースが作成された",
+          "要求の形式が不正"
+        ]
+      },
+      "CCNA-D-017": {
+        "stem": "macOSノートPCに169.254.37.12が表示されデフォルトゲートウェイがありません。最も可能性の高い意味はどれですか。",
+        "explanation": "169.254.0.0/16はDHCP失敗時に端末が自分で選ぶリンクローカル（APIPA）範囲です。DHCPなら通常ゲートウェイも渡し、169.254はRFC 1918の範囲外です。",
+        "skillLabel": "クライアントIPの確認",
+        "options": [
+          "DHCPサーバーの応答がなかった",
+          "IPv6専用網でIPv4ゲートウェイが不要",
+          "静的IPv4アドレス設定済み",
+          "DHCPサーバーがプライベートプールから割り当てた"
+        ]
+      },
+      "CCNA-D-018": {
+        "stem": "IPv6ユニークローカルアドレスを示すプレフィックスはどれですか。",
+        "explanation": "ユニークローカルはFC00::/7でRFC 1918と同様に組織内でのみルーティングされます。FE80::/10はリンクローカルで単一リンク内にとどまります。",
+        "skillLabel": "IPv6アドレスの種類",
+        "options": [
+          "FC00::/7",
+          "2000::/3",
+          "FE80::/10",
+          "FF00::/8"
+        ]
+      },
+      "CCNA-D-019": {
+        "stem": "各APモードについて無線クライアントにサービスを提供するか選んでください。",
+        "explanation": "LocalとFlexConnectは提供します。Monitorはチャネルのスキャン（不正検出、位置特定、IDS）のみ、Snifferは解析用フレームの取得のみです。",
+        "skillLabel": "APモード",
+        "rows": [
+          "Local",
+          "FlexConnect",
+          "Monitor",
+          "Sniffer"
+        ],
+        "columns": [
+          "提供する",
+          "提供しない"
+        ]
+      },
+      "CCNA-D-020": {
+        "stem": "EIGRP内部経路の既定の管理距離はいくつですか。数値のみを入力してください。",
+        "explanation": "EIGRP内部は90でOSPFの110より小さく、EIGRP外部は170です。",
+        "skillLabel": "管理距離"
+      },
+      "CCNA-D-021": {
+        "stem": "OSPFブロードキャスト網のDRについて正しい記述はどれですか。2つ選んでください。",
+        "explanation": "マルチアクセスではDROTHERはDRとBDRとのみFullになり、DRとBDRがフラッディングするよう224.0.0.6に更新を送ります。同点なら最大ルーターIDが勝ち、先取りはなくポイントツーポイントではDRを選びません。",
+        "skillLabel": "DRとBDRの選出",
+        "options": [
+          "DROTHERはDRとBDRとのみ完全な隣接関係を築く",
+          "優先度の高い新規ルーターが直ちにDRを引き継ぐ",
+          "同じ優先度なら最小ルーターIDが勝つ",
+          "ポイントツーポイントリンクでもDRを選出する",
+          "DROTHERは全DRルーター宛ての224.0.0.6へLSUを送る"
+        ]
+      },
+      "CCNA-D-022": {
+        "stem": "R1がLANの内部送信元PATを実行しています。ホストの通信相手のインターネットサーバーに実際に割り当てられたルーティング可能なアドレスを示すNAT表の項目はどれですか。",
+        "explanation": "外部グローバルは外部ホストに実際に割り当てられたアドレスです。内部送信元NATだけなら外部ローカルも同じ値ですが、意味は内部から見たアドレスです。内部グローバルはR1の公開アドレスです。",
+        "skillLabel": "NAT用語",
+        "options": [
+          "外部ローカル",
+          "外部グローバル",
+          "内部グローバル",
+          "内部ローカル"
+        ]
+      },
+      "CCNA-D-023": {
+        "stem": "ACLエントリ$\\texttt{permit 10.4.0.0 0.0.0.255}$はどのアドレスに一致しますか。",
+        "explanation": "ワイルドカードの0は対応ビットの一致が必要で1は無視するため0.0.0.255では先頭3オクテットが固定で最後は任意です。10.4.0.0/16全体には0.0.255.255が必要です。",
+        "skillLabel": "ワイルドカードマスク",
+        "options": [
+          "10.4.0.255のみ",
+          "10.4.0.0～10.4.255.255",
+          "10.4.0.0のみ",
+          "10.4.0.0～10.4.0.255"
+        ]
+      },
+      "CCNA-D-024": {
+        "stem": "JSONで角括弧が囲むのは何ですか。",
+        "explanation": "角括弧は値を順番に並べた配列を囲みます。波括弧はキーと値の組からなるオブジェクトを囲み、JSONにコメント構文はありません。",
+        "skillLabel": "JSONデータ型",
+        "options": [
+          "キーと値の組からなるオブジェクト",
+          "順序のある値の配列",
+          "パーサーが無視するコメント",
+          "単一の文字列値"
+        ]
+      }
+    },
+    "stimuli": {}
+  },
+  "copy": {
+    "name": "CCNA 日本語模擬試験",
+    "shortName": "CCNA",
+    "fullName": "Cisco CCNA（200-301）試験",
+    "tagline": "120分で100問。CLI出力の読み取り、サブネット計算の数値入力、ドラッグ＆ドロップ形式に近い問題を、200-301本試験と同じく順番に解きます。",
+    "domainLabels": {
+      "ccnaFundamentals": "ネットワークの基礎",
+      "ccnaAddressing": "IPv4とIPv6のアドレス指定",
+      "ccnaAccess": "ネットワークアクセス",
+      "ccnaRouting": "ルーティングと静的経路",
+      "ccnaOspf": "OSPFとファーストホップ冗長化",
+      "ccnaServices": "IPサービス",
+      "ccnaSecurity": "セキュリティの基礎",
+      "ccnaAutomation": "自動化とプログラマビリティ"
+    },
+    "goalNotes": {
+      "70": "目標まであと一歩",
+      "75": "もう少し分野別練習を続けたい水準",
+      "80": "余裕を持って受験するための目安",
+      "85": "受験を予約できる高い水準",
+      "90": "最上位の水準"
+    },
+    "testLength": "2時間",
+    "copy": {
+      "heroSubs": [
+        "分野ごとに練習してから模擬試験に挑戦しましょう。",
+        "まずは各練習セットを習得しましょう。",
+        "模擬試験1を受けて得点を確認しましょう。",
+        "模擬試験2回分の両方で目標を達成しましょう。",
+        "目標達成です。CCNAの受験を予約しましょう。"
+      ],
+      "sourceLine": "Cisco CCNA 200-301の試験範囲v1.1に合わせた出題比率です。並べ替えと組み合わせでドラッグ＆ドロップ問題に近い練習ができます。シミュレーション問題は再現していません。TigertestはCiscoと提携していません。",
+      "scoreNote": "結果は正答率で表示します。CiscoはCCNAの固定合格点を公表しておらず、本試験は換算スコアを使います。受験予約前にここで80%を目指しましょう。"
+    },
+    "compositeName": "正答率",
+    "sections": [
+      {
+        "name": "CCNA 200-301",
+        "shortName": "CCNA",
+        "directions": "CCNA 200-301の6分野から100問を120分で解きます。本試験と同じく順番に解答し、前の問題には戻れません。ルーターやスイッチの出力を読む問題もあります。サブネット計算では数値を入力してください。"
+      }
+    ],
+    "drills": [
+      {
+        "name": "ネットワークの基礎",
+        "blurb": "機器、トポロジー、配線、インターフェースエラー、TCPとUDP、無線、仮想化、スイッチング。"
+      },
+      {
+        "name": "サブネット分割とIPv6",
+        "blurb": "IPv4サブネットの手計算、プライベート範囲、IPv6アドレスと種類、EUI-64。"
+      },
+      {
+        "name": "ネットワークアクセス",
+        "blurb": "VLAN、トランク、CDPとLLDP、EtherChannel、Rapid PVST+、無線アーキテクチャ。"
+      },
+      {
+        "name": "ルーティングと静的経路",
+        "blurb": "経路表の読み方、最長一致、管理距離、静的経路。"
+      },
+      {
+        "name": "OSPFとFHRP",
+        "blurb": "単一エリアOSPFv2のネイバー、DRとBDR、コスト、ルーターID、HSRPとVRRP。"
+      },
+      {
+        "name": "IPサービス",
+        "blurb": "NATとPAT、NTP、DHCP、DNS、SNMP、syslog、QoS、SSH。"
+      },
+      {
+        "name": "セキュリティの基礎",
+        "blurb": "ACL、ポートセキュリティ、DHCPスヌーピング、AAA、VPN、無線セキュリティ。"
+      },
+      {
+        "name": "自動化",
+        "blurb": "コントローラーベースのネットワーク、REST API、JSON、Ansible、Terraform、AI。"
+      }
+    ],
+    "tests": [
+      {
+        "name": "模擬試験1"
+      },
+      {
+        "name": "模擬試験2"
+      }
+    ],
+    "benefits": [
+      "CCNA模擬試験2（この試験だけに出題される問題を収録）",
+      "分野別練習「OSPFとFHRP」",
+      "分野別練習「IPサービス」",
+      "分野別練習「セキュリティの基礎」",
+      "分野別練習「自動化」",
+      "Tigertestの他の全試験でも続きの練習セットと模擬試験を利用可能",
+      "買い切りで定期課金なし"
+    ]
+  }
+}

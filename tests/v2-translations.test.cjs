@@ -75,3 +75,38 @@ test("French overlays preserve redactions and grading and cannot inherit Spanish
   delete overlay.questions.a;
   assert.throws(() => translatedBank("mapgrowth", base, overlay, "fr"), /Missing/);
 });
+
+test("Chinese Fundamentals practice retains progress, grading and access when returning to English", async () => {
+  const { createSession, scoreSession } = require("../lib/v2/session.ts");
+  const { drillQuestions } = require("../lib/v2/training.ts");
+  const index = bank => new Map(bank.questions.map(q => [q.id, q]));
+  for (const id of ["az900", "sc900", "aws"]) {
+    const exam = getExamV2(id);
+    for (const paid of [false, true]) {
+      const bank = await getV2BankForAccess(exam, paid, "zh");
+      const localized = localizeV2(exam, bank.localizedCopy.copy, "zh");
+      const base = await getV2BankForAccess(exam, paid, "en");
+      assert.deepEqual(localized.premium.lockedTests, exam.premium.lockedTests);
+      assert.deepEqual(localized.premium.lockedDrills, exam.premium.lockedDrills);
+      for (const [i, drill] of localized.drills.entries()) {
+        if (!paid && exam.premium.lockedDrills.includes(drill.key)) continue;
+        const rows = drillQuestions(bank.questions, drill, localized);
+        assert.ok(rows.length && rows.every(q => !q.redacted && q.test !== 2));
+        assert.deepEqual(rows.map(q => q.id), drillQuestions(base.questions, exam.drills[i], exam).map(q => q.id));
+      }
+      for (const n of paid ? [1, 2] : [1]) {
+        const session = createSession(localized, bank.questions, n);
+        const stage = session.stages[0];
+        assert.equal(stage.remaining, exam.sections[0].modules[0].timeLimit);
+        assert.equal(stage.questionIds.length, exam.sections[0].modules[0].questionCount);
+        const questions = index(bank);
+        for (const key of stage.questionIds) stage.answers[key] = questions.get(key).correct;
+        const saved = JSON.parse(JSON.stringify(session));
+        const result = scoreSession(localized, session, questions);
+        assert.equal(result.composite, 100);
+        assert.deepEqual(scoreSession(exam, saved, index(base)).items, result.items);
+        assert.deepEqual(saved.stages, JSON.parse(JSON.stringify(session.stages)));
+      }
+    }
+  }
+});

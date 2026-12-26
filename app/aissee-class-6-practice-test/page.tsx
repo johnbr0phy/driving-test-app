@@ -23,7 +23,7 @@ const description =
 const faqs = [
   {
     q: "What is the AISSEE Class 6 exam pattern?",
-    a: "Under the AISSEE-2026 Information Bulletin, the Class 6 paper has 125 multiple-choice questions for 300 marks in 150 minutes: Language 25 questions (50 marks), Mathematics 50 questions (150 marks), Intelligence 25 questions (50 marks) and General Knowledge 25 questions (50 marks). Mathematics questions carry 3 marks each and the others 2. It is a pen and paper test on an OMR sheet, offered in English, Hindi and 11 other languages. Check the AISSEE-2027 bulletin on NTA's website when it is published.",
+    a: "NTA schedules the Class 6 exam for Sunday, January 31, 2027. Under the AISSEE-2027 Information Bulletin, the Class 6 paper has 125 multiple-choice questions for 300 marks in 150 minutes: Language 25 questions (50 marks), Mathematics 50 questions (150 marks), Intelligence 25 questions (50 marks) and General Knowledge 25 questions (50 marks). Mathematics questions carry 3 marks each and the others 2. It is a pen and paper test on an OMR sheet, offered in English, Hindi and 11 other languages.",
   },
   {
     q: "Is there negative marking in the Sainik School entrance exam?",

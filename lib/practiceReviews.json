@@ -1655,7 +1655,7 @@
     "outcome": "verified unchanged",
     "checkedFiles": {
       "data/kcna-questions.json": "de875f8d2ae145cd07f01bf467172a51024398f74cc2542af65318f9bdbb400e",
-      "app/kcna-practice-test/page.tsx": "27e87cf0fc890fafb7433b514f33eeec25035ce5f2dcb053504c65a4154e7570"
+      "app/kcna-practice-test/page.tsx": "8dcc148b01022ab44f844dd37f1180c630cdc6ab006f6e0c1cc55917084858da"
     }
   },
   {
@@ -4170,7 +4170,7 @@
     "outcome": "verified unchanged",
     "checkedFiles": {
       "data/aws-data-engineer-questions.json": "4caa61b779970b6dffc865204d83c16506c75013d6ad56d2d21ba44f6e107124",
-      "app/aws-data-engineer-associate-practice-test/page.tsx": "3d887614d19a2ee720a0b998aaa6e092edfe692b60c6982d4295d9b1f2ad913b"
+      "app/aws-data-engineer-associate-practice-test/page.tsx": "51a680d1199e3f439683b981a4439f7bafddf78dbf5c32661aaae8fcc554c27a"
     }
   },
   {
@@ -4183,7 +4183,7 @@
     "outcome": "verified unchanged",
     "checkedFiles": {
       "data/aws-security-specialty-questions.json": "98490593e20367747486c053aabe8ebbcf22b010345ff146830252a73cd0cf47",
-      "app/aws-security-specialty-practice-test/page.tsx": "00fbec6c193087d96877254c1049dae6f7607637937b4b00f740c0bcecfd17c7"
+      "app/aws-security-specialty-practice-test/page.tsx": "dd7379c58e0fcbacb6c4af138b6f19bb81f2aa093c7f50f784b9cb377cbff29b"
     }
   },
   {
@@ -4560,7 +4560,7 @@
     "outcome": "verified unchanged",
     "checkedFiles": {
       "data/associate-google-workspace-administrator-questions.json": "c40ea0336b08b9615e0f16f053a7914233376cabde25341af092fc5f56e43cbe",
-      "app/associate-google-workspace-administrator-practice-test/page.tsx": "08fef76946f2c7419c63becf890150d2b4c1f9a1e5ddc25989c389bd4f2e2c5f"
+      "app/associate-google-workspace-administrator-practice-test/page.tsx": "ef7bc9aab9535c2d60b24a82dab235d2718268745e3dd25c8fbec4fce4b74c6d"
     }
   },
   {
@@ -9042,6 +9042,136 @@
     "checkedFiles": {
       "data/canadian-securities-course-2-questions.json": "a2b58ea74576f54d29ab35b4ccbd531d2377263c842b5ad13d6d86ed103a0dd4",
       "app/canadian-securities-course-exam-2-practice-test/page.tsx": "775478a2ef0dba96bce2ab2d110ea05e2f6852aa09d5aab9362d2ca2c0246835"
+    }
+  },
+  {
+    "exam": "realestate-ar",
+    "lang": "en",
+    "path": "/real-estate-practice-test/arkansas",
+    "reviewed": "2026-12-26",
+    "effective": "",
+    "source": "https://www.pearsonvue.com/content/dam/VUE/vue/en/documents/publications/090400.pdf",
+    "outcome": "verified unchanged",
+    "checkedFiles": {
+      "data/real-estate-ar-questions.json": "d72f5df35904b83d0d3b2ec4eb3e7d36ea3564e2b0c4a24bfdc175b32ab09174",
+      "lib/stateExamFacts.json": "1b54d0d90d8adbbe8fdd94cf437e1b40bc4a4915e8f7b8d560cf1769fd9dd8ce"
+    }
+  },
+  {
+    "exam": "realestate-in",
+    "lang": "en",
+    "path": "/real-estate-practice-test/indiana",
+    "reviewed": "2026-12-26",
+    "effective": "",
+    "source": "https://www.pearsonvue.com/content/dam/VUE/vue/en/documents/publications/091500.pdf",
+    "outcome": "verified unchanged",
+    "checkedFiles": {
+      "data/real-estate-in-questions.json": "18782f7540675498755b5cae8d94109b1c0e334704e157275b6dec22b58fbc4c",
+      "lib/stateExamFacts.json": "1b54d0d90d8adbbe8fdd94cf437e1b40bc4a4915e8f7b8d560cf1769fd9dd8ce"
+    }
+  },
+  {
+    "exam": "realestate-ne",
+    "lang": "en",
+    "path": "/real-estate-practice-test/nebraska",
+    "reviewed": "2026-12-26",
+    "effective": "",
+    "source": "https://www.pearsonvue.com/content/dam/VUE/vue/en/documents/publications/092800.pdf",
+    "outcome": "verified unchanged",
+    "checkedFiles": {
+      "data/real-estate-ne-questions.json": "7ec8b8257bc0e41acbaeccde86e4b3f56ec2a94139f182802fa73d7b19d74d33",
+      "lib/stateExamFacts.json": "1b54d0d90d8adbbe8fdd94cf437e1b40bc4a4915e8f7b8d560cf1769fd9dd8ce"
+    }
+  },
+  {
+    "exam": "realestate-id",
+    "lang": "en",
+    "path": "/real-estate-practice-test/idaho",
+    "reviewed": "2026-12-26",
+    "effective": "",
+    "source": "https://www.pearsonvue.com/content/dam/VUE/vue/en/documents/publications/091300.pdf",
+    "outcome": "verified unchanged",
+    "checkedFiles": {
+      "data/real-estate-id-questions.json": "d930ec8c51cca3d71512c726919d66593d7fa74e97a2712996295a113a76fa09",
+      "lib/stateExamFacts.json": "1b54d0d90d8adbbe8fdd94cf437e1b40bc4a4915e8f7b8d560cf1769fd9dd8ce"
+    }
+  },
+  {
+    "exam": "realestate-me",
+    "lang": "en",
+    "path": "/real-estate-practice-test/maine",
+    "reviewed": "2026-12-26",
+    "effective": "",
+    "source": "https://www.pearsonvue.com/content/dam/VUE/vue/en/documents/publications/092000.pdf",
+    "outcome": "verified unchanged",
+    "checkedFiles": {
+      "data/real-estate-me-questions.json": "df140f6e45f2c2e17dbc6cf55c2476ee197a490068a9a07e16073f86e5e2e479",
+      "lib/stateExamFacts.json": "1b54d0d90d8adbbe8fdd94cf437e1b40bc4a4915e8f7b8d560cf1769fd9dd8ce"
+    }
+  },
+  {
+    "exam": "realestate-ks",
+    "lang": "en",
+    "path": "/real-estate-practice-test/kansas",
+    "reviewed": "2026-12-26",
+    "effective": "",
+    "source": "https://www.pearsonvue.com/content/dam/VUE/vue/en/documents/publications/091705.pdf",
+    "outcome": "verified unchanged",
+    "checkedFiles": {
+      "data/real-estate-ks-questions.json": "4c71877ca747305488217b5fd76ed70231689701d1f034fe0b347d9a05cc7c33",
+      "lib/stateExamFacts.json": "1b54d0d90d8adbbe8fdd94cf437e1b40bc4a4915e8f7b8d560cf1769fd9dd8ce"
+    }
+  },
+  {
+    "exam": "cna-ca",
+    "lang": "en",
+    "path": "/cna-practice-test/california",
+    "reviewed": "2026-12-26",
+    "effective": "",
+    "source": "https://www.goldenwestcollege.edu/rtc/cna-testing.html",
+    "outcome": "verified unchanged",
+    "checkedFiles": {
+      "data/cna-ca-questions.json": "52796c126637076f4edc1f3f3988b5fb5e5bed77d32be324f24f0aca9fda60e6",
+      "lib/stateExamFacts.json": "1b54d0d90d8adbbe8fdd94cf437e1b40bc4a4915e8f7b8d560cf1769fd9dd8ce"
+    }
+  },
+  {
+    "exam": "dmv-nv",
+    "lang": "en",
+    "path": "/nevada-dmv-practice-test",
+    "reviewed": "2026-12-26",
+    "effective": "",
+    "source": "https://www.leg.state.nv.us/Division/Legal/LawLibrary/NRS/NRS-484B.html",
+    "outcome": "verified unchanged",
+    "checkedFiles": {
+      "data/questions.json": "f0197d478a173052ac3522fe1dd235ef3977d0c474e3895656da60973b7d743f",
+      "data/stateLandingData.ts": "2fc0105675eb82c9a26584e1fa77aea5e9ecdb7d9c0eb254db2b50fc68f602c0"
+    }
+  },
+  {
+    "exam": "bcspchst",
+    "lang": "en",
+    "path": "/construction-health-safety-technician-practice-test",
+    "reviewed": "2026-12-26",
+    "effective": "",
+    "source": "https://www.bcsp.org/hubfs/Website/Blueprints-References/CHST-Blueprint.pdf?hsLang=en",
+    "outcome": "verified unchanged",
+    "checkedFiles": {
+      "data/construction-health-safety-technician-questions.json": "a5bb1fee250e9553ac690d2f817e215ddaf3b4428d85c4c94f31c197b93ea825",
+      "app/construction-health-safety-technician-practice-test/page.tsx": "c9635b376d5b8c4f3a2c6fb65af57d776ba69e5170412c72f60346fe734a9690"
+    }
+  },
+  {
+    "exam": "comlex2ce",
+    "lang": "en",
+    "path": "/osteopathic-clinical-knowledge-practice-test",
+    "reviewed": "2026-12-26",
+    "effective": "",
+    "source": "https://www.nbome.org/assessments/comlex-usa/comlex-usa-blueprint/",
+    "outcome": "verified unchanged",
+    "checkedFiles": {
+      "data/osteopathic-clinical-knowledge-questions.json": "1e21ac616dfa22cfe06d92e0b6778280694e1c14919c951a867b8c0223d67052",
+      "app/osteopathic-clinical-knowledge-practice-test/page.tsx": "1495359e686d50670db799598c8bde4bffec4a48f2c3718b863bb7126b14245f"
     }
   }
 ]

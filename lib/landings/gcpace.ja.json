@@ -1,0 +1,108 @@
+{
+  "metaTitle": "Google Cloud Associate Cloud Engineer 日本語模擬試験（2027年の練習用）｜ACE 解説付き200問",
+  "metaDescription": "Google Cloud Associate Cloud Engineer（ACE）の解説付き練習問題200問。Compute Engine、GKE、Cloud Run、Cloud Storage、VPC、IAM、Cloud Loggingを分野別練習と各50問の模擬試験で学べます。",
+  "keywords": "Google Cloud Associate Cloud Engineer, ACE, GKE, IAM, 模擬試験",
+  "breadcrumb": {
+    "home": "ホーム",
+    "allTests": "試験一覧",
+    "current": "Google Cloud Associate Cloud Engineer"
+  },
+  "h1": "Google Cloud Associate Cloud Engineer 日本語模擬試験 2027",
+  "subtitle": "試験ガイドの4分野を網羅した200問を日本語で練習できます。登録不要で無料で始められます。",
+  "facts": {
+    "h2": "Associate Cloud Engineerの模擬試験では何が出題されますか？",
+    "answer": "プロジェクトと予算の設定、Compute EngineやGKEの運用、Cloud Runのトラフィック分割、ストレージクラスの選択、VPCの通信制御、IAMや監査ログの管理などを扱います。",
+    "tigertest": "Tigertestでは、各50問の模擬試験4回分と分野別の練習問題を用意しています。最初の練習は無料で、続きにはPremiumが必要です。",
+    "rows": [
+      {
+        "label": "プロジェクト、ポリシー、請求",
+        "value": "50問中10問"
+      },
+      {
+        "label": "Compute Engine、GKE、Cloud Run",
+        "value": "50問中11問"
+      },
+      {
+        "label": "ストレージ、データ、ネットワーク",
+        "value": "50問中12問"
+      },
+      {
+        "label": "IAMとサービスアカウント",
+        "value": "50問中10問"
+      },
+      {
+        "label": "モニタリング、ロギング、ツール",
+        "value": "50問中7問"
+      }
+    ],
+    "footnote": "上記はTigertestの模擬試験で各練習セットから出題される問題数です。練習の目標正答率は70%です。Googleは本試験の合格点を公表していません。",
+    "source": {
+      "name": "Google Cloud Associate Cloud Engineer",
+      "url": "https://cloud.google.com/learn/certification/cloud-engineer"
+    }
+  },
+  "howItWorks": {
+    "h2": "練習の進め方",
+    "cards": [
+      {
+        "h3": "分野を選んで練習",
+        "p": "まずはプロジェクトIDと名前の違い、組織ポリシーの継承、予算アラートの条件を確認しましょう。"
+      },
+      {
+        "h3": "模擬試験に挑戦",
+        "p": "50問に解答し、どの分野で失点したかを確認しましょう。"
+      },
+      {
+        "h3": "間違えた問題を復習",
+        "p": "解説で判断の根拠を確かめ、苦手な分野を練習してから再挑戦しましょう。"
+      }
+    ]
+  },
+  "topics": {
+    "h2": "練習できる分野",
+    "p": "試験ガイドの4分野を5つの練習セットに分けました。",
+    "items": [
+      "プロジェクト、ポリシー、請求",
+      "Compute Engine、GKE、Cloud Run",
+      "ストレージ、データ、ネットワーク",
+      "IAMとサービスアカウント",
+      "モニタリング、ロギング、ツール"
+    ]
+  },
+  "howToPass": {
+    "h2": "選択肢を見分けるポイント",
+    "steps": [
+      {
+        "h3": "権限を付与する場所に注目する",
+        "p": "プロジェクトを請求先アカウントに関連付けるには、双方でどのロールが必要かを確認しましょう。"
+      },
+      {
+        "h3": "障害時の動作を区別する",
+        "p": "ロードバランサが異常なVMへの送信を止める場合と、自動修復でVMが再作成される場合を比較しましょう。"
+      },
+      {
+        "h3": "ログの種類と保存先を確認する",
+        "p": "管理アクティビティとデータアクセスの監査ログについて、デフォルトの記録設定や読み取りに必要なロールを整理しましょう。"
+      }
+    ]
+  },
+  "faqTitle": "よくある質問",
+  "faqs": [
+    {
+      "q": "本試験の合格点は何点ですか？",
+      "a": "Googleは合格点を公表しておらず、合否が通知されます。Tigertestでは練習の目安として正答率70%を設定しています。"
+    },
+    {
+      "q": "Googleの本試験と同じ問題ですか？",
+      "a": "いいえ。Tigertestが公開試験ガイドとGoogle Cloudドキュメントを基に独自に作成した問題です。TigertestはGoogle Cloudと提携していません。"
+    },
+    {
+      "q": "標準試験は日本語で受験できますか？",
+      "a": "はい。GoogleはAssociate Cloud Engineerの標準試験の言語に日本語を含めています。Tigertestでは国やサイトの表示言語を変えずに出題言語を切り替えられます。"
+    }
+  ],
+  "finalCta": {
+    "h2": "日本語の模擬試験に挑戦",
+    "p": "50問に解答して結果を確認しましょう。"
+  }
+}

@@ -1,0 +1,1602 @@
+{
+  "SC300-USR-001": {
+    "question": "Der Helpdesk soll Kennwörter für eine einzelne Niederlassung zurücksetzen. Worauf sollte seine Rolle beschränkt sein?",
+    "optionA": "Verwaltungseinheit",
+    "optionB": "Benannter Standort",
+    "optionC": "Zugriffspaket",
+    "optionD": "Verwaltungsgruppe",
+    "explanation": "Beschränke die Rolle auf eine Einheit, die diese Niederlassung umfasst. Eine mandantenweite Zuweisung würde auch andere Benutzer erfassen."
+  },
+  "SC300-USR-002": {
+    "question": "Eine Verwaltungseinheit enthält eine Gruppe, aber keine Benutzer. Wessen Kennwörter kann ein auf diese Einheit beschränkter Administrator darüber zurücksetzen?",
+    "optionA": "Die der direkten Mitglieder",
+    "optionB": "Die keines Gruppenmitglieds",
+    "optionC": "Die der indirekten Mitglieder über verschachtelte Gruppen",
+    "optionD": "Die der Gruppenbesitzer",
+    "explanation": "Wenn du eine Gruppe hinzufügst, delegierst du die Verwaltung der Gruppe selbst. Zum Zurücksetzen von Kennwörtern müssen die einzelnen Benutzer im Gültigkeitsbereich liegen."
+  },
+  "SC300-USR-003": {
+    "question": "Ein regionaler Administrator sieht in Entra andere Niederlassungen. Was bleibt von der Beschränkung auf die Verwaltungseinheit unberührt?",
+    "optionA": "Delegiertes Zurücksetzen von Kennwörtern",
+    "optionB": "Delegierte Gruppenverwaltung",
+    "optionC": "Standardmäßiges Durchsuchen des Verzeichnisses",
+    "optionD": "Auf die Einheit beschränkte Kontoänderungen",
+    "explanation": "Verwaltungseinheiten schränken die Verwaltung ein. Das gewöhnliche Durchsuchen des Verzeichnisses bleibt möglich."
+  },
+  "SC300-USR-004": {
+    "question": "Ein Team will die Verwaltung nach Regionen delegieren. Welches Objekt lässt sich einer Verwaltungseinheit hinzufügen?",
+    "optionA": "Dienstprinzipal",
+    "optionB": "App-Registrierung",
+    "optionC": "Benannter Standort",
+    "optionD": "Firmengerät",
+    "explanation": "Verwaltungseinheiten können Benutzer, Gruppen und Geräte enthalten."
+  },
+  "SC300-USR-005": {
+    "question": "Eine bestehende Sicherheitsgruppe kann keine Rollen erhalten. Wie können Administratoren eine Gruppe für Entra-Rollen nutzen?",
+    "optionA": "Eine Gruppe erstellen, der Rollen zugewiesen werden können",
+    "optionB": "Auf Microsoft 365-Mitgliedschaft umstellen",
+    "optionC": "Das Kennzeichen der bestehenden Gruppe ändern",
+    "optionD": "Einen berechtigten Besitzer in PIM hinzufügen",
+    "explanation": "Eine bestehende Gruppe lässt sich nicht umwandeln. Erstelle eine neue Gruppe mit aktiviertem isAssignableToRole."
+  },
+  "SC300-USR-006": {
+    "question": "Eine neue Gruppe soll eine Entra-Verzeichnisrolle erhalten. Welcher Mitgliedschaftstyp eignet sich?",
+    "optionA": "Dynamischer Benutzer",
+    "optionB": "Zugewiesen",
+    "optionC": "Dynamisches Gerät",
+    "optionD": "Dynamischer Benutzer mit memberOf",
+    "explanation": "Beim Typ „Zugewiesen“ können dynamische Regeln nicht automatisch eine Verzeichnisrolle gewähren."
+  },
+  "SC300-USR-007": {
+    "question": "Eine Automatisierung verwaltet die Mitgliedschaft in Gruppen, denen Rollen zugewiesen werden können. Welche Graph-Berechtigung benötigt sie?",
+    "optionA": "Group.ReadWrite.All",
+    "optionB": "Directory.ReadWrite.All",
+    "optionC": "RoleManagement.ReadWrite.Directory",
+    "optionD": "GroupMember.ReadWrite.All",
+    "explanation": "Graph verlangt für Änderungen an diesen privilegierten Gruppen RoleManagement.ReadWrite.Directory. Group.ReadWrite.All reicht nicht aus."
+  },
+  "SC300-USR-008": {
+    "question": "Zwei Analysten sollen Mitglieder einer Gruppe werden, der Rollen zugewiesen werden können. Wie geht das?",
+    "optionA": "Ihre Sicherheitsgruppe verschachteln",
+    "optionB": "Ihre Microsoft 365-Gruppe verschachteln",
+    "optionC": "Eine Abteilungsregel erstellen",
+    "optionD": "Beide Benutzer direkt hinzufügen",
+    "explanation": "Eine Gruppe, der Rollen zugewiesen werden können, kann keine Gruppe als Mitglied haben."
+  },
+  "SC300-USR-009": {
+    "question": "Welche Verzeichnisrolle benötigt ein Techniker mindestens, um eine Gruppe zu erstellen, der Entra-Rollen zugewiesen werden können?",
+    "optionA": "Administrator für privilegierte Rollen",
+    "optionB": "Gruppenadministrator",
+    "optionC": "Administrator für privilegierte Authentifizierung",
+    "optionD": "Administrator für Identity Governance",
+    "explanation": "Zum Erstellen einer Gruppe, der Rollen zugewiesen werden können, ist mindestens die Rolle „Administrator für privilegierte Rollen“ erforderlich."
+  },
+  "SC300-USR-010": {
+    "question": "Ein Administrator überprüft eine neue Stammdomäne. Welche beiden DNS-Eintragstypen kommen alternativ infrage?",
+    "optionA": "A oder AAAA",
+    "optionB": "TXT oder MX",
+    "optionC": "CNAME oder SRV",
+    "optionD": "PTR oder NS",
+    "explanation": "Für die Überprüfung jeder neuen Stammdomäne ist ein eigener TXT- oder MX-Eintrag im DNS erforderlich."
+  },
+  "SC300-USR-011": {
+    "question": "Eine regionale Verwaltungseinheit enthält nur die Vertriebsgruppe. Wie nimmst du deren Mitarbeiter in den Gültigkeitsbereich der Benutzerverwaltung auf?",
+    "optionA": "Einen zweiten Gruppenbesitzer zuweisen",
+    "optionB": "Die Gruppe unter „Vertrieb“ verschachteln",
+    "optionC": "Die einzelnen Benutzer hinzufügen",
+    "optionD": "Die Vertriebsgruppe in eine dynamische Gruppe umwandeln",
+    "explanation": "Der Gültigkeitsbereich umfasst die Gruppe selbst. Füge die Benutzer der Einheit hinzu, um sie einzeln zu verwalten."
+  },
+  "SC300-USR-012": {
+    "question": "Bei einer Gruppe ist isAssignableToRole aktiviert. Was passiert, wenn ein Besitzer das Kennzeichen vor der Rollenzuweisung deaktivieren will?",
+    "optionA": "Entra entfernt das Kennzeichen",
+    "optionB": "Die Änderung wird nach der Synchronisierung wirksam",
+    "optionC": "Das Kennzeichen wird bei der ersten Zuweisung entfernt",
+    "optionD": "Entra lehnt die Änderung ab",
+    "explanation": "Sobald die Gruppe erstellt ist, lässt sich das Kennzeichen für die Zuweisbarkeit von Rollen nicht mehr ändern."
+  },
+  "SC300-USR-013": {
+    "question": "Eine dynamische Gruppe soll Firmenlaptops erfassen. Welchen Gruppentyp sollte der Techniker wählen?",
+    "optionA": "Sicherheit",
+    "optionB": "Microsoft 365",
+    "optionC": "Verteilerliste",
+    "optionD": "E-Mail-Kontaktliste",
+    "explanation": "Für dynamische Gerätemitgliedschaften ist eine Sicherheitsgruppe erforderlich. Eine Microsoft 365-Gruppe eignet sich dafür nicht."
+  },
+  "SC300-USR-014": {
+    "question": "Die Personalabteilung bittet eine Führungskraft, Mitarbeiter und Laptops regelbasiert zu gruppieren. Welcher Ansatz funktioniert?",
+    "optionA": "Getrennte Klauseln in einer Sicherheitsgruppe",
+    "optionB": "Eine Benutzergruppe und eine Gerätegruppe",
+    "optionC": "Eine Benutzerregel für beide Typen",
+    "optionD": "Eine Geräteregel für beide Typen",
+    "explanation": "Eine einzelne dynamische Regel kann Benutzer und Geräte nicht kombinieren."
+  },
+  "SC300-USR-015": {
+    "question": "Die Personalabteilung versetzt einen Mitarbeiter aus der Finanzabteilung. Was passiert, wenn Entra die Abteilungsregel für die Finanzabteilung erneut auswertet?",
+    "optionA": "Der Besitz wird übertragen",
+    "optionB": "Die Mitgliedschaft wechselt zu „Zugewiesen“",
+    "optionC": "Entra beendet die Mitgliedschaft",
+    "optionD": "Der Zugriff wartet auf die Prüfung durch den Besitzer",
+    "explanation": "Entra entfernt Mitglieder, die die Regel der dynamischen Gruppe nicht mehr erfüllen."
+  },
+  "SC300-USR-016": {
+    "question": "Ein Laptop ist ausschließlich in Microsoft Entra eingebunden. Mit welcher Identität meldet sich der Mitarbeiter bei Windows an?",
+    "optionA": "Persönliches Microsoft-Konto",
+    "optionB": "Zertifikat für die Geräteregistrierung",
+    "optionC": "Verwaltetes Dienstkonto",
+    "optionD": "Organisationskonto",
+    "explanation": "Bei einer Entra-Einbindung ist die Geräteanmeldung an ein Geschäftskonto gekoppelt. Bei einer Registrierung kann der Benutzer seine persönliche Anmeldung beibehalten."
+  },
+  "SC300-USR-017": {
+    "question": "Die IT hilft einem Mitarbeiter, seine lokale Windows-Anmeldung beizubehalten und eine Geräteidentität für den Arbeitsplatz hinzuzufügen. Welcher Status passt?",
+    "optionA": "In Entra registriert",
+    "optionB": "In Entra eingebunden",
+    "optionC": "Hybrid eingebunden",
+    "optionD": "In eine AD-Domäne eingebunden",
+    "explanation": "Bei der Entra-Registrierung ist eine persönliche Anmeldung am Gerät ohne Organisationskonto möglich."
+  },
+  "SC300-USR-018": {
+    "question": "Bei der Einrichtung lässt sich ein Windows 11-PC nicht in Entra einbinden. Welche Edition erklärt das Problem?",
+    "optionA": "Pro",
+    "optionB": "Home",
+    "optionC": "Education",
+    "optionD": "Enterprise",
+    "explanation": "Die Home-Editionen von Windows unterstützen die Einbindung in Microsoft Entra nicht."
+  },
+  "SC300-USR-019": {
+    "question": "Ein Designer soll neue Gehaltsattribute definieren, ohne Werte zuzuweisen. Welche Rolle passt?",
+    "optionA": "Administrator für Attributzuweisungen",
+    "optionB": "Administrator für Attributprotokolle",
+    "optionC": "Administrator für Attributdefinitionen",
+    "optionD": "Leseberechtigter für Attributdefinitionen",
+    "explanation": "Mit der Rolle für Attributdefinitionen verwaltest du die verfügbaren Attributsätze und Felder. Für die Zuweisung konkreter Werte ist eine separate Berechtigung nötig."
+  },
+  "SC300-USR-020": {
+    "question": "Ein Techniker muss bei einem Dienstprinzipal ein Projektattribut festlegen. Welche Rolle erlaubt ihm das?",
+    "optionA": "Administrator für Attributdefinitionen",
+    "optionB": "Leseberechtigter für Attributzuweisungen",
+    "optionC": "Cloudanwendungsadministrator",
+    "optionD": "Administrator für Attributzuweisungen",
+    "explanation": "Mit der Rolle für Attributzuweisungen kannst du Werte bei Dienstprinzipalen und Benutzern aktualisieren. Die Definition der Felder ist eine andere Aufgabe."
+  },
+  "SC300-USR-021": {
+    "question": "Ein globaler Administrator hat keine weiteren Rollen. Welchen Zugriff hat er standardmäßig auf benutzerdefinierte Sicherheitsattribute?",
+    "optionA": "Keine Berechtigungen",
+    "optionB": "Werte lesen",
+    "optionC": "Definitionen bearbeiten",
+    "optionD": "Werte zuweisen",
+    "explanation": "Globale Administratoren haben für diese Felder keine impliziten Lese- oder Schreibrechte. Spezielle Rollen regeln den Zugriff."
+  },
+  "SC300-USR-022": {
+    "question": "Für einen neuen Mitarbeiter ist kein Nutzungsstandort festgelegt. Welchen Standort verwendet die gruppenbasierte Lizenzierung?",
+    "optionA": "Land der Führungskraft",
+    "optionB": "Standort des Mandanten",
+    "optionC": "Anmeldestandort",
+    "optionD": "Adresse des Rechnungskontakts",
+    "explanation": "Fehlt der Nutzungsstandort des Benutzers, verwendet die gruppenbasierte Lizenzierung den Standort des Mandanten."
+  },
+  "SC300-USR-023": {
+    "question": "Eine dynamische Gruppe erfasst die Mitarbeiter einer Abteilung. Warum lässt sich keine Gerätebedingung hinzufügen?",
+    "optionA": "Sie verweist auf eine leere Gruppe",
+    "optionB": "Sie erfordert einen E-Mail-Alias",
+    "optionC": "Sie vermischt Objekttypen",
+    "optionD": "Sie zielt auf registrierte Geräte ab",
+    "explanation": "Eine Regel wertet entweder Benutzer oder Geräte aus. Ein zweiter Objekttyp in derselben Regel wird nicht unterstützt."
+  },
+  "SC300-USR-024": {
+    "question": "Ein Analyst soll ein vorhandenes benutzerdefiniertes Sicherheitsattribut bei Mitarbeitern aktualisieren. Welche Rolle gewährt ihm dieses Recht?",
+    "optionA": "Leseberechtigter für Attributdefinitionen",
+    "optionB": "Administrator für Attributprotokolle",
+    "optionC": "Administrator für Attributdefinitionen",
+    "optionD": "Administrator für Attributzuweisungen",
+    "explanation": "Das Aktualisieren von Attributwerten bei Benutzern ist eine Zuweisungsaufgabe. Das Definieren des Attributs erfordert eine gesonderte Berechtigung."
+  },
+  "SC300-USR-025": {
+    "question": "Contoso schränkt den Zugriff seiner Mitarbeiter auf Fabrikam-Apps ein. Welche Einstellung bei Contoso steuert das?",
+    "optionA": "Ausgehender Zugriff",
+    "optionB": "Eingehender Zugriff",
+    "optionC": "Eingehendes Vertrauen",
+    "optionD": "Einschränkungen für Gasteinladungen",
+    "explanation": "Die Mitarbeiter verlassen ihr Heimatverzeichnis, um eine Partnerressource zu nutzen. Deshalb steuert Contoso den ausgehenden Zugriff."
+  },
+  "SC300-USR-026": {
+    "question": "Eine Hochschule hostet eine App für Lehrkräfte von Partnerhochschulen. Wo schränkt sie ein, welche Partnerbenutzer darauf zugreifen dürfen?",
+    "optionA": "Ausgehender Zugriff",
+    "optionB": "Eingehender Zugriff",
+    "optionC": "Zustimmungsworkflow",
+    "optionD": "Domänenverbund",
+    "explanation": "Der Hochschule gehört die Ressource. Über die Einstellungen für eingehenden Zugriff steuert sie den Zugriff aus anderen Verzeichnissen."
+  },
+  "SC300-USR-027": {
+    "question": "Partner führen bereits in ihrem Heimatmandanten eine MFA durch. Welche Einstellung im Ressourcenmandanten ermöglicht es dem bedingten Zugriff, diesen Nachweis zu akzeptieren?",
+    "optionA": "Anwendungsbereich für ausgehenden Zugriff",
+    "optionB": "Automatische Einlösung",
+    "optionC": "Vertrauenseinstellungen für eingehenden Zugriff",
+    "optionD": "Standardeinstellungen für externe Zusammenarbeit",
+    "explanation": "Über die Vertrauenseinstellungen für eingehenden Zugriff lassen sich MFA- oder Geräteansprüche eines Partners für den bedingten Zugriff akzeptieren."
+  },
+  "SC300-USR-028": {
+    "question": "Contoso benötigt eine direkte B2B-Verbindung mit einem Kunden. Was brauchen beide Mandanten?",
+    "optionA": "Einseitigen Verbund",
+    "optionB": "Verzeichniskonsolidierung",
+    "optionC": "Gemeinsamen Domänenbesitz",
+    "optionD": "Gegenseitiges Vertrauen",
+    "explanation": "Für eine direkte Verbindung müssen beide Seiten einander vertrauen. Eine einseitige Vereinbarung reicht nicht aus."
+  },
+  "SC300-USR-029": {
+    "question": "Eine B2B-Einladung fordert trotz automatischer Einlösung für ausgehenden Zugriff an der Quelle zur Zustimmung auf. Was fehlt?",
+    "optionA": "Eingehende Einlösung am Ziel",
+    "optionB": "Eingehende Einlösung an der Quelle",
+    "optionC": "Ausgehende Einlösung am Ziel",
+    "optionD": "Gerätevertrauen an der Quelle",
+    "explanation": "Die automatische Einlösung unterdrückt die B2B-Einladung und die Zustimmungsaufforderung, wenn sie im Heimatmandanten für ausgehenden und im Ressourcenmandanten für eingehenden Zugriff aktiviert ist."
+  },
+  "SC300-USR-030": {
+    "question": "Nach einer Fusion sollen Personaländerungen in einem Verzeichnis die Gastkonten in einem anderen aktualisieren. Welche Funktion passt?",
+    "optionA": "Mandantenübergreifende Zugriffseinstellungen",
+    "optionB": "Mandantenübergreifende Synchronisierung",
+    "optionC": "Berechtigungsverwaltung",
+    "optionD": "Einstellungen für externe Zusammenarbeit",
+    "explanation": "Die mandantenübergreifende Synchronisierung verwaltet den Lebenszyklus von B2B-Konten einschließlich ihrer Entfernung."
+  },
+  "SC300-USR-031": {
+    "question": "Ein Quellmandant enthält Mitarbeiter und externe Gäste. Wen kann die mandantenübergreifende Synchronisierung als Benutzer übertragen?",
+    "optionA": "Externe Gäste",
+    "optionB": "Beide Personengruppen",
+    "optionC": "Interne Mitglieder",
+    "optionD": "Nur Sponsoren von Gästen",
+    "explanation": "Die Quelle kann ihre eigenen internen Mitglieder übertragen. Konten, die in diesem Verzeichnis bereits extern sind, liegen außerhalb des Gültigkeitsbereichs."
+  },
+  "SC300-USR-032": {
+    "question": "Die Personalabteilung benötigt eine Änderung an einer mandantenübergreifenden Attributzuordnung. Wo bearbeitet der Administrator sie?",
+    "optionA": "Im Zielmandanten",
+    "optionB": "Im Manifest der Ressourcen-App",
+    "optionC": "Im empfangenden Katalog",
+    "optionD": "Im Quellmandanten",
+    "explanation": "Der Quellmandant steuert den Synchronisierungsbereich und die Attributzuordnungen."
+  },
+  "SC300-USR-033": {
+    "question": "Einem Gast steht kein anderer nutzbarer Identitätsanbieter zur Verfügung. Was kann Entra als Ersatz senden?",
+    "optionA": "Einmalkennung per E-Mail",
+    "optionB": "Temporärer Zugriffspass",
+    "optionC": "Nur den Link zum Einlösen der Einladung",
+    "optionD": "Kennworthashsynchronisierung",
+    "explanation": "Mit Einmalkennungen per E-Mail können sich B2B-Gäste ohne anderen nutzbaren Identitätsanbieter authentifizieren."
+  },
+  "SC300-USR-034": {
+    "question": "Ein Gast verwendet Einmalkennungen per E-Mail. Welche Zugriffssteuerung für die Gewährung beim bedingten Zugriff soll einen zweiten Faktor erzwingen?",
+    "optionA": "Kennwortlose Authentifizierungsstärke verlangen",
+    "optionB": "MFA erfordern",
+    "optionC": "Phishingresistente Authentifizierungsstärke verlangen",
+    "optionD": "Benutzerdefinierte Authentifizierungsstärke verlangen",
+    "explanation": "Bei Gästen mit E-Mail-Einmalkennung musst du für MFA die Steuerung „MFA erfordern“ anstelle einer Richtlinie zur Authentifizierungsstärke verwenden."
+  },
+  "SC300-USR-035": {
+    "question": "Die verwalteten Laptops eines Kunden durchlaufen doppelte Konformitätsprüfungen. Welche Einstellung kann den Geräteanspruch des Heimatmandanten akzeptieren?",
+    "optionA": "Ressourcenbereich für ausgehenden Zugriff",
+    "optionB": "Regeln für die Einladungseinlösung",
+    "optionC": "Vertrauen für eingehenden Zugriff",
+    "optionD": "Einstellungen für Verbunddomänen",
+    "explanation": "Über das Vertrauen für eingehenden Zugriff kann der empfangende Mandant Ansprüche des Partners für konforme Geräte akzeptieren."
+  },
+  "SC300-USR-036": {
+    "question": "Fabrikam empfängt synchronisierte Benutzer von Contoso. Wer wählt die zu erfassenden Mitarbeiter aus?",
+    "optionA": "Katalogbesitzer von Fabrikam",
+    "optionB": "Synchronisierungsadministrator von Fabrikam",
+    "optionC": "Katalogbesitzer von Contoso",
+    "optionD": "Synchronisierungsadministrator von Contoso",
+    "explanation": "Der sendende Mandant legt fest, welche Benutzer sein mandantenübergreifender Synchronisierungsauftrag überträgt."
+  },
+  "SC300-USR-037": {
+    "question": "Eine Verbunddomäne plant einen Pilotversuch, bevor alle Benutzer zur Cloudauthentifizierung wechseln. Welche Funktion eignet sich?",
+    "optionA": "Gestaffelter Rollout",
+    "optionB": "Bereichsfilterung",
+    "optionC": "Nahtloses einmaliges Anmelden",
+    "optionD": "Aktualisierung der Verbundmetadaten",
+    "explanation": "Beim gestaffelten Rollout wechseln ausgewählte Benutzer zur Cloudauthentifizierung. Die übrigen können weiterhin die Verbundauthentifizierung nutzen."
+  },
+  "SC300-USR-038": {
+    "question": "Ein Unternehmen benötigt eine Cloudauthentifizierung, die AD-Anmeldezeiten sofort prüft. Welche Methode passt?",
+    "optionA": "Kennworthashsynchronisierung",
+    "optionB": "Passthrough-Authentifizierung",
+    "optionC": "Nahtloses einmaliges Anmelden",
+    "optionD": "Reine Cloudkennwörter",
+    "explanation": "Der Agent fragt bei jeder Anmeldung das lokale AD ab. So kann AD die festgelegten Anmeldezeiten sofort durchsetzen."
+  },
+  "SC300-USR-039": {
+    "question": "Entra übergibt die Kennwortprüfung an AD FS. Welches Anmeldemodell wird verwendet?",
+    "optionA": "Passthrough-Authentifizierung",
+    "optionB": "Kennworthashsynchronisierung",
+    "optionC": "Verbundanmeldung",
+    "optionD": "Cloudkennwort",
+    "explanation": "Beim Verbund wird die Kennwortprüfung an einen vertrauenswürdigen Dienst wie AD FS delegiert."
+  },
+  "SC300-USR-040": {
+    "question": "Ein Unternehmen mit Verbund benötigt Berichte über kompromittierte Anmeldeinformationen synchronisierter Benutzer. Was sollte es aktivieren?",
+    "optionA": "Kennwortrückschreiben",
+    "optionB": "Nahtloses einmaliges Anmelden",
+    "optionC": "Passthrough-Authentifizierung",
+    "optionD": "Kennworthashsynchronisierung",
+    "explanation": "Der Bericht über kompromittierte Anmeldeinformationen benötigt synchronisierte Hashwerte, auch wenn AD FS die Anmeldungen prüft."
+  },
+  "SC300-USR-041": {
+    "question": "Ein Passthrough-Agent erreicht die Domänencontroller. Welche Netzwerkverbindung muss zusätzlich verfügbar sein?",
+    "optionA": "Ausgehender Internetzugriff",
+    "optionB": "Eingehendes öffentliches HTTPS",
+    "optionC": "Eingehender Verbunddatenverkehr",
+    "optionD": "Ausgehendes E-Mail-Relay",
+    "explanation": "Passthrough-Agents benötigen ausgehenden Internetzugriff und Zugriff auf Domänencontroller."
+  },
+  "SC300-USR-042": {
+    "question": "Auf dem Connect-Server läuft ein Passthrough-Agent. Wie viele weitere empfiehlt Microsoft für die Verfügbarkeit?",
+    "optionA": "Einen",
+    "optionB": "Zwei",
+    "optionC": "Drei",
+    "optionD": "Vier",
+    "explanation": "Für die Verfügbarkeit empfiehlt Microsoft zusätzlich zum ersten Passthrough-Agent zwei weitere."
+  },
+  "SC300-USR-043": {
+    "question": "Alle Passthrough-Agents fallen aus. Die Kennworthashsynchronisierung steht als Ersatz bereit. Wie stellst du die Cloudanmeldung wieder her?",
+    "optionA": "Auf automatisches Failover warten",
+    "optionB": "Eine vollständige Verzeichnissynchronisierung starten",
+    "optionC": "Die Methode manuell wechseln",
+    "optionD": "Kennwortrückschreiben aktivieren",
+    "explanation": "Der Wechsel von ausgefallenen Passthrough-Agents zur eingerichteten Ersatzlösung mit Kennworthashsynchronisierung erfordert einen manuellen Eingriff."
+  },
+  "SC300-USR-044": {
+    "question": "Während ein Benutzer online arbeitet, wird eine Kennwortänderung synchronisiert. Wie wirkt sich allein die Synchronisierung auf seine aktuelle Cloudsitzung aus?",
+    "optionA": "Sie endet sofort",
+    "optionB": "Sie fordert zur MFA auf",
+    "optionC": "Sie wechselt zur Verbundauthentifizierung",
+    "optionD": "Sie bleibt geöffnet",
+    "explanation": "Die Kennworthashsynchronisierung unterbricht die aktuelle Cloudsitzung eines angemeldeten Benutzers nicht."
+  },
+  "SC300-USR-045": {
+    "question": "Durch eine Übernahme kommen getrennte AD-Gesamtstrukturen in einem Mandanten zusammen. Welcher Dienst unterstützt das nativ?",
+    "optionA": "Microsoft Entra Cloud Sync",
+    "optionB": "Anwendungsproxy",
+    "optionC": "Mandantenübergreifende Synchronisierung",
+    "optionD": "Passthrough-Authentifizierung",
+    "explanation": "Cloud Sync unterstützt mehrere voneinander getrennte AD-Gesamtstrukturen."
+  },
+  "SC300-USR-046": {
+    "question": "Ein Kunde stellt Entra Cloud Sync bereit. Welcher Agent läuft in seinem Netzwerk?",
+    "optionA": "Connector für private Netzwerke",
+    "optionB": "Entra-Bereitstellungs-Agent",
+    "optionC": "Authentifizierungs-Agent",
+    "optionD": "Global Secure Access-Client",
+    "explanation": "Cloud Sync synchronisiert Verzeichnisdaten über einen Bereitstellungs-Agent. Ein Passthrough-Agent prüft Kennwörter."
+  },
+  "SC300-USR-047": {
+    "question": "Das Konto eines Mitarbeiters ist im lokalen AD gesperrt. Welche Cloudmethode prüft diesen Status bei der Kennwortprüfung?",
+    "optionA": "Kennwortprüfung in der Cloud",
+    "optionB": "Kennworthashsynchronisierung",
+    "optionC": "Passthrough-Authentifizierung",
+    "optionD": "Self-Service-Kennwortzurücksetzung",
+    "explanation": "Der Passthrough-Agent fragt bei der Anmeldung AD ab. Ein gesperrtes Konto wird deshalb abgewiesen."
+  },
+  "SC300-USR-048": {
+    "question": "Eine Passthrough-Bereitstellung nutzt die Hashsynchronisierung als Ersatzlösung. Was löst bei einem Ausfall den Wechsel zur Ersatzlösung aus?",
+    "optionA": "Erste fehlgeschlagene Authentifizierungsanforderung",
+    "optionB": "Verbindungsabbruch des letzten Agents",
+    "optionC": "Nächste geplante Hashsynchronisierung",
+    "optionD": "Eingriff eines Administrators",
+    "explanation": "Die Hashsynchronisierung dient als Ersatzlösung. Die Anmeldemethode muss jedoch manuell gewechselt werden."
+  },
+  "SC300-AUT-001": {
+    "question": "Ein Mitarbeiter hat keine Faktoren registriert. Welche Entra-Anmeldeinformation ermöglicht den Einstieg in die kennwortlose Anmeldung?",
+    "optionA": "Temporärer Zugriffspass",
+    "optionB": "Einmalkennung per E-Mail",
+    "optionC": "ID-Token",
+    "optionD": "Code zum Einlösen einer B2B-Einladung",
+    "explanation": "Ein temporärer Zugriffspass (TAP) gibt dem Benutzer ein begrenztes Zeitfenster, um sich anzumelden und eine kennwortlose Methode zu registrieren."
+  },
+  "SC300-AUT-002": {
+    "question": "Die IT hat einen Mitarbeiter von der TAP-Anmeldung ausgeschlossen. Wo sollte ein Administrator die Zielgruppe anpassen?",
+    "optionA": "Einstellungen für die Kennwortzurücksetzung",
+    "optionB": "Authentifizierungsmethoden",
+    "optionC": "Registrierungskampagne",
+    "optionD": "Sitzungssteuerungen",
+    "explanation": "Für die TAP-Anmeldung musst du in der Richtlinie für Authentifizierungsmethoden die Methode aktivieren und die Benutzer als Zielgruppe festlegen."
+  },
+  "SC300-AUT-003": {
+    "question": "Ein globaler Administrator verliert einen Sicherheitsschlüssel. Mit welcher Rolle kann ein Kollege diesem Administrator einen TAP ausstellen?",
+    "optionA": "Authentifizierungsadministrator",
+    "optionB": "Administrator für privilegierte Rollen",
+    "optionC": "Administrator für privilegierte Authentifizierung",
+    "optionD": "Administrator für Authentifizierungsrichtlinien",
+    "explanation": "Die privilegierte Rolle darf Pässe für andere Administratoren ausstellen. Der reguläre Authentifizierungsadministrator ist für Mitglieder zuständig."
+  },
+  "SC300-AUT-004": {
+    "question": "Eine Führungskraft bittet einen Mitarbeiter, den TAP-Gültigkeitsbereich zu ändern. Welche Rolle ist dafür zuständig?",
+    "optionA": "Administrator für privilegierte Authentifizierung",
+    "optionB": "Administrator für bedingten Zugriff",
+    "optionC": "Authentifizierungsadministrator",
+    "optionD": "Administrator für Authentifizierungsrichtlinien",
+    "explanation": "Administratoren für Authentifizierungsrichtlinien können die Zielgruppe der TAP-Richtlinie ändern."
+  },
+  "SC300-AUT-005": {
+    "question": "Ein Administrator ersetzt einen gültigen TAP. Welcher Pass ist danach verwendbar?",
+    "optionA": "Der Ersatzpass",
+    "optionB": "Der ursprüngliche Pass",
+    "optionC": "Beide Pässe",
+    "optionD": "Keiner der Pässe",
+    "explanation": "Beim Erstellen eines Ersatz-TAP verliert der bisher gültige Pass seine Gültigkeit."
+  },
+  "SC300-AUT-006": {
+    "question": "Die Self-Service-Kennwortzurücksetzung (SSPR) erfordert zwei Methoden. Ein Mitarbeiter hat eine zulässige und eine deaktivierte Methode registriert. Was zählt?",
+    "optionA": "Beide Methoden",
+    "optionB": "Eine Methode",
+    "optionC": "Keine der Methoden",
+    "optionD": "Nur die deaktivierte Methode",
+    "explanation": "Nur in der Zurücksetzungsrichtlinie aktivierte Methoden zählen. Der Mitarbeiter erfüllt daher die Anforderung von zwei Methoden nicht."
+  },
+  "SC300-AUT-007": {
+    "question": "Bei synchronisierten Mitarbeitern sollen Kennwortzurücksetzungen in der Cloud auch im lokalen AD ankommen. Welche Funktion ist unverzichtbar?",
+    "optionA": "Kennworthashsynchronisierung",
+    "optionB": "Cloudvertrauen",
+    "optionC": "Kennwortrückschreiben",
+    "optionD": "Verbund",
+    "explanation": "SSPR benötigt das Kennwortrückschreiben, um lokal verwaltete Kennwörter zurückzusetzen."
+  },
+  "SC300-AUT-008": {
+    "question": "Ein Kunde fügt eine eigene Kennwortsperrliste hinzu. Was geschieht mit der integrierten Liste von Microsoft?",
+    "optionA": "Sie wechselt in den Überwachungsmodus",
+    "optionB": "Eigene Einträge ersetzen sie",
+    "optionC": "Sie schließt synchronisierte Benutzer aus",
+    "optionD": "Sie gilt weiterhin",
+    "explanation": "Microsoft wendet seine globale Liste automatisch an. Mandantenspezifische Einträge ergänzen diese Liste, ohne sie zu ersetzen."
+  },
+  "SC300-AUT-009": {
+    "question": "Ein Unternehmen möchte bei Kennwortänderungen auf seinen Markennamen prüfen. Welche Liste nimmt den Begriff auf?",
+    "optionA": "Benutzerdefinierte Sperrliste",
+    "optionB": "Globale Sperrliste",
+    "optionC": "Kennwortverlauf",
+    "optionD": "SSPR-Ausschlüsse",
+    "explanation": "Die benutzerdefinierte Sperrliste nimmt unternehmensspezifische Begriffe wie Markennamen auf. Die globale Liste gilt weiterhin."
+  },
+  "SC300-AUT-010": {
+    "question": "Zwei Kennwortvarianten unterscheiden sich in der Groß- und Kleinschreibung. Welcher Schritt beseitigt diesen Unterschied?",
+    "optionA": "Tokenisierung",
+    "optionB": "Normalisierung",
+    "optionC": "Hashing",
+    "optionD": "Bewertung",
+    "explanation": "Die Kennwortnormalisierung wandelt Buchstaben in Kleinbuchstaben um und verarbeitet gängige Zeichenersetzungen."
+  },
+  "SC300-AUT-011": {
+    "question": "Für Führungskräfte sollen strengere FIDO2-Anforderungen gelten als für die übrigen Mitarbeiter. Welches Werkzeug unterstützt gruppenspezifische Regeln?",
+    "optionA": "Authentifizierungskampagnen",
+    "optionB": "Geräteeinschränkungen",
+    "optionC": "Passkeyprofile",
+    "optionD": "Berichte zur Registrierung von Anmeldeinformationen",
+    "explanation": "Mit Passkeyprofilen lassen sich für verschiedene Gruppen unterschiedliche Anforderungen an Passkeys festlegen."
+  },
+  "SC300-AUT-012": {
+    "question": "Ein Anbieter übermittelt eine AAGUID. Was identifiziert sie bei der FIDO2-Registrierung?",
+    "optionA": "Einen bestimmten Mitarbeiter",
+    "optionB": "Die Seriennummer des Schlüssels",
+    "optionC": "Das Mandantenverzeichnis",
+    "optionD": "Das Authentifikatormodell",
+    "explanation": "Die AAGUID identifiziert den Typ des FIDO2-Schlüssels. Sie identifiziert nicht dessen individuellen Besitzer."
+  },
+  "SC300-AUT-013": {
+    "question": "Die IT hilft einem Mitarbeiter, der einen kennwortlosen Anmeldenachweis verloren hat. Welche Wiederherstellungsmethode ermöglicht mehrere Anmeldungen in einem begrenzten Zeitraum?",
+    "optionA": "Mehrfach verwendbarer TAP",
+    "optionB": "E-Mail-Einladung",
+    "optionC": "Gerätecode",
+    "optionD": "Einmalig verwendbarer TAP",
+    "explanation": "Ein TAP kann während seiner begrenzten Gültigkeitsdauer mehrere Anmeldungen erlauben und so die Wiederherstellung von Anmeldeinformationen unterstützen."
+  },
+  "SC300-AUT-014": {
+    "question": "Priya und Jo haben beide die Rolle „Administrator für privilegierte Authentifizierung“. Priya benötigt einen TAP. Wer kann ihn ausstellen?",
+    "optionA": "Nur Priya",
+    "optionB": "Nur Jo",
+    "optionC": "Beide",
+    "optionD": "Niemand von beiden",
+    "explanation": "Administratoren für privilegierte Authentifizierung können Pässe für andere Administratoren ausstellen, aber nicht für sich selbst."
+  },
+  "SC300-AUT-015": {
+    "question": "Das lokale AD verwaltet die Kennwörter. Das Kennwortrückschreiben für SSPR fehlt. Wohin verweist der Zurücksetzungsvorgang die Benutzer?",
+    "optionA": "Zu „Mein Zugriff“",
+    "optionB": "Zur Einrichtung von Authenticator",
+    "optionC": "An ihren Administrator",
+    "optionD": "Zur Geräteregistrierung",
+    "explanation": "Ohne Kennwortrückschreiben fordert SSPR Benutzer mit lokal verwalteten Kennwörtern auf, sich an einen Administrator zu wenden."
+  },
+  "SC300-AUT-016": {
+    "question": "Ein Anbieter hat mehrere FIDO2-Schlüsselmodelle im Angebot. Welche Kennung unterscheidet die Produkttypen?",
+    "optionA": "UPN",
+    "optionB": "Geräte-ID",
+    "optionC": "Anmeldeinformations-ID",
+    "optionD": "AAGUID",
+    "explanation": "Eine AAGUID steht für den Authentifikatortyp und kann daher dasselbe Modell bei verschiedenen Benutzern identifizieren."
+  },
+  "SC300-AUT-017": {
+    "question": "Separate Richtlinien verlangen MFA und Gerätekonformität. Beide gelten. Was ist für den Zugriff erforderlich?",
+    "optionA": "Beide Steuerungen erfüllen",
+    "optionB": "Eine beliebige der beiden Steuerungen erfüllen",
+    "optionC": "Die neuere Richtlinie erfüllen",
+    "optionD": "Die spezifischere Richtlinie erfüllen",
+    "explanation": "Die Steuerungen gehören zu getrennten, durchgesetzten Richtlinien. Auch nach Erfüllung der ersten Anforderung bleibt die zweite bestehen."
+  },
+  "SC300-AUT-018": {
+    "question": "Eine durchgesetzte Blockierung gilt für einen Mitarbeiter, der die MFA abgeschlossen hat. Mit welchem Ergebnis sollte der Support rechnen?",
+    "optionA": "Nur Lesezugriff",
+    "optionB": "Zugriff verweigert",
+    "optionC": "Erneute Authentifizierungsanforderung",
+    "optionD": "Zugriff gewährt",
+    "explanation": "Eine zutreffende, durchgesetzte Blockierung verhindert den Zugriff auch dann, wenn eine andere Richtlinie ihn gewährt."
+  },
+  "SC300-AUT-019": {
+    "question": "Eine App muss nach der Prüfung der Gerätekonformität die Sitzung einschränken. In welcher Reihenfolge geht Entra vor?",
+    "optionA": "Sitzung, dann Gewährung",
+    "optionB": "Beides parallel",
+    "optionC": "Gewährung, dann Sitzung",
+    "optionD": "Sitzung, dann Zuweisung",
+    "explanation": "Entra wendet die Sitzungssteuerungen an, nachdem die Anforderungen für die Zugriffsgewährung erfüllt sind."
+  },
+  "SC300-AUT-020": {
+    "question": "Für die Zugriffsgewährung genügt entweder MFA oder Konformität. Welche Logik sollte der zuständige Mitarbeiter auswählen?",
+    "optionA": "Alle Steuerungen erfordern",
+    "optionB": "Getrennte durchgesetzte Richtlinien",
+    "optionC": "Getrennte Richtlinien im Modus „Nur Bericht“",
+    "optionD": "Eine Steuerung erfordern",
+    "explanation": "Bei der ODER-Verknüpfung reicht eine der ausgewählten Steuerungen. Die standardmäßige UND-Verknüpfung würde beide erfordern."
+  },
+  "SC300-AUT-021": {
+    "question": "Entra authentifiziert einen Mitarbeiter mit Windows Hello for Business. Welche Anforderung für die Zugriffsgewährung erfüllt das direkt?",
+    "optionA": "MFA",
+    "optionB": "Gerätekonformität",
+    "optionC": "Hybride Einbindung",
+    "optionD": "App-Schutz",
+    "explanation": "Windows Hello for Business erfüllt die MFA-Anforderung des bedingten Zugriffs."
+  },
+  "SC300-AUT-022": {
+    "question": "Ein konformer Windows-Laptop besteht im InPrivate-Modus von Edge eine Geräteprüfung nicht. Wie stuft der bedingte Zugriff ihn ein?",
+    "optionA": "Konform",
+    "optionB": "Nicht konform",
+    "optionC": "Nur hybrid eingebunden",
+    "optionD": "Nur registriert",
+    "explanation": "Im InPrivate-Modus von Edge unter Windows gilt das Gerät für die Steuerung der Gerätekonformität als nicht konform."
+  },
+  "SC300-AUT-023": {
+    "question": "Eine Führungskraft möchte, dass eine App den Zugriff anhand von Gerätedetails aus Entra einschränkt. Welche Sitzungssteuerung eignet sich?",
+    "optionA": "Anmeldehäufigkeit",
+    "optionB": "Dauerhafte Browsersitzung",
+    "optionC": "Durch die App erzwungene Einschränkungen",
+    "optionD": "Authentifizierungsstärke",
+    "explanation": "Bei durch die App erzwungenen Einschränkungen werden Geräteinformationen an unterstützte Apps übergeben."
+  },
+  "SC300-AUT-024": {
+    "question": "Eine Finanz-App soll nach vier Stunden erneut zur Anmeldung auffordern. Welche Steuerung legt das Intervall fest?",
+    "optionA": "App-Schutz",
+    "optionB": "Sitzungspersistenz",
+    "optionC": "Gerätefilterung",
+    "optionD": "Anmeldehäufigkeit",
+    "explanation": "Die Anmeldehäufigkeit bestimmt, wann Entra eine erneute Authentifizierung verlangt. Die Browserpersistenz regelt das Verhalten beim erneuten Öffnen des Browsers."
+  },
+  "SC300-AUT-025": {
+    "question": "Mitarbeiter sollen nach dem erneuten Öffnen des Browsers angemeldet bleiben. Welche Browsereinstellung unterstützt das?",
+    "optionA": "Dauerhafte Sitzung",
+    "optionB": "Anmeldehäufigkeit",
+    "optionC": "Tokenschutz",
+    "optionD": "App-Einschränkungen",
+    "explanation": "Bei einer dauerhaften Sitzung bleibt die Anmeldung über Browserneustarts hinweg erhalten. Die Anmeldehäufigkeit legt fest, wann eine erneute Authentifizierung fällig ist."
+  },
+  "SC300-AUT-026": {
+    "question": "Ein Team möchte eine geplante Blockierung bei echten Anmeldungen auswerten, ohne den Zugriff zu verweigern. Welcher Status passt?",
+    "optionA": "Deaktiviert",
+    "optionB": "Nur Bericht",
+    "optionC": "Aktiviert",
+    "optionD": "Erzwungen",
+    "explanation": "Richtlinien im Modus „Nur Bericht“ protokollieren ihre Ergebnisse in den Anmeldedetails, ohne sie durchzusetzen."
+  },
+  "SC300-AUT-027": {
+    "question": "Eine simulierte Blockierung trifft auf einen Mitarbeiter zu. Welches Ergebnis erscheint für diese Richtlinie im Modus „Nur Bericht“?",
+    "optionA": "Nicht angewendet",
+    "optionB": "Erfolg",
+    "optionC": "Fehler",
+    "optionD": "Benutzeraktion erforderlich",
+    "explanation": "Eine zutreffende Blockierung würde den Zugriff verweigern. Die Simulation protokolliert daher „Fehler“, ohne den Zugriff tatsächlich zu verweigern."
+  },
+  "SC300-AUT-028": {
+    "question": "Eine simulierte Richtlinie würde zur MFA auffordern. Welches Ergebnis im Modus „Nur Bericht“ zeigt die ausstehende Aufforderung an?",
+    "optionA": "Nicht angewendet",
+    "optionB": "Fehler",
+    "optionC": "Erfolg",
+    "optionD": "Benutzeraktion erforderlich",
+    "explanation": "Eine MFA-Aufforderung würde eine Benutzeraktion erfordern. Der Modus „Nur Bericht“ protokolliert dieses Ergebnis, ohne die Aufforderung anzuzeigen."
+  },
+  "SC300-AUT-029": {
+    "question": "Eine Richtlinie schließt Priya ausdrücklich aus. Welches Ergebnis sollte bei ihrer Anmeldung im Modus „Nur Bericht“ erscheinen?",
+    "optionA": "Nicht angewendet",
+    "optionB": "Fehler",
+    "optionC": "Erfolg",
+    "optionD": "Unterbrochen",
+    "explanation": "Wegen des Ausschlusses trifft die Richtlinie nicht zu. „Erfolg“ würde bedeuten, dass die Bedingungen und Steuerungen erfüllt wurden."
+  },
+  "SC300-AUT-030": {
+    "question": "Ein Administrator wählt Konformität und MFA aus und behält den Operator für die Zugriffsgewährung bei. Was erfüllt die Richtlinie?",
+    "optionA": "Eine der beiden Anforderungen",
+    "optionB": "MFA und Konformität zusammen",
+    "optionC": "Nur Konformität",
+    "optionD": "Nur MFA",
+    "explanation": "Der Standardoperator verlangt die Erfüllung aller ausgewählten Steuerungen für die Zugriffsgewährung."
+  },
+  "SC300-AUT-031": {
+    "question": "Die IT bittet einen Mitarbeiter, sich unter einer simulierten Richtlinie anzumelden. Wo kann ein Analyst deren Auswertung einsehen?",
+    "optionA": "Bereitstellungsverlauf",
+    "optionB": "Details des Überwachungsprotokolls",
+    "optionC": "Details des Anmeldeprotokolls",
+    "optionD": "Ergebnisse der Zugriffsüberprüfung",
+    "explanation": "In den Anmeldedetails zeigt die Registerkarte „Nur Bericht“ die Auswertungen ohne Durchsetzung an."
+  },
+  "SC300-AUT-032": {
+    "question": "Welche zutreffende Steuerung für die Zugriffsgewährung beendet die Auswertung des bedingten Zugriffs vor weiteren Aufforderungen?",
+    "optionA": "MFA erfordern",
+    "optionB": "Konformität erfordern",
+    "optionC": "Kennwortänderung erfordern",
+    "optionD": "Zugriff blockieren",
+    "explanation": "Eine durchgesetzte Blockierung verhindert den Zugriff, bevor Entra weitere Anforderungen für die Zugriffsgewährung stellt."
+  },
+  "SC300-AUT-033": {
+    "question": "Ein Analyst bestätigt einen Fehlalarm. Welche Rolle mit den geringsten Rechten kann das Benutzerrisiko verwerfen?",
+    "optionA": "Sicherheitsoperator",
+    "optionB": "Sicherheitsleseberechtigter",
+    "optionC": "Sicherheitsadministrator",
+    "optionD": "Globaler Leser",
+    "explanation": "Der Sicherheitsoperator ist die Rolle mit den geringsten Berechtigungen, mit der sich ein Benutzerrisiko verwerfen lässt."
+  },
+  "SC300-AUT-034": {
+    "question": "Eine riskante Anmeldung löst eine MFA-Richtlinie aus. Was kann das Risiko dieses Ereignisses noch bei der Anmeldung beheben?",
+    "optionA": "Geräteregistrierung",
+    "optionB": "Erfolgreiche MFA",
+    "optionC": "Administratorzustimmung",
+    "optionD": "Kontoentsperrung",
+    "explanation": "Bei einer risikobasierten MFA-Richtlinie kann eine erfolgreiche MFA das Anmelderisiko beheben."
+  },
+  "SC300-AUT-035": {
+    "question": "Ein als riskant eingestufter Benutzer kennt sein aktuelles Kennwort. Welche Steuerung für die Zugriffsgewährung kann eine sichere Korrektur der Anmeldeinformationen erzwingen?",
+    "optionA": "Konformität erfordern",
+    "optionB": "Hybride Einbindung erfordern",
+    "optionC": "Kennwortänderung erfordern",
+    "optionD": "App-Schutz erfordern",
+    "explanation": "Die Anforderung einer Kennwortänderung in einer Richtlinie für Benutzerrisiken löst eine sichere Kennwortänderung aus."
+  },
+  "SC300-AUT-036": {
+    "question": "Mitarbeiter lassen riskante Anmeldungen ungeklärt. Welche Bewertung auf Kontoebene kann das beeinflussen?",
+    "optionA": "Gerätevertrauen",
+    "optionB": "App-Zustimmung",
+    "optionC": "Gruppenberechtigung",
+    "optionD": "Benutzerrisiko",
+    "explanation": "Ein ungeklärtes Anmelderisiko trägt zum Benutzerrisiko bei."
+  },
+  "SC300-AUT-037": {
+    "question": "Ein Sitzungsnachweis ist ungewöhnlich lange gültig und wurde offenbar wiederverwendet. Welche Warnung passt?",
+    "optionA": "Anomales Token",
+    "optionB": "Unmöglicher Ortswechsel",
+    "optionC": "Anonyme IP-Adresse",
+    "optionD": "Bösartige IP-Adresse",
+    "explanation": "Entra prüft Sitzungs- und Aktualisierungstoken auf ungewöhnliche Merkmale wie die Gültigkeitsdauer. Auffälligkeiten können auch ohne Ortswechsel auf einen Replay-Angriff hindeuten."
+  },
+  "SC300-AUT-038": {
+    "question": "Bei einem bekannten Datenleck tauchen gültige Kontozugangsdaten auf. Welche Erkennung sollte der Analyst untersuchen?",
+    "optionA": "Atypischer Ortswechsel",
+    "optionB": "Kompromittierte Anmeldeinformationen",
+    "optionC": "Anomales Token",
+    "optionD": "Verdächtiger Browser",
+    "explanation": "Für diese Erkennung müssen gültige Anmeldeinformationen in den Daten eines Lecks gefunden werden. Eine verdächtige Anmeldung allein liefert diesen Nachweis nicht."
+  },
+  "SC300-AUT-039": {
+    "question": "Eine Anmeldung weicht von den bisher verwendeten Geräten und Netzwerken eines Benutzers ab. Welche Erkennung vergleicht diese Muster?",
+    "optionA": "Kompromittierte Anmeldeinformationen",
+    "optionB": "Kennwortspray",
+    "optionC": "Unbekannte Anmeldeeigenschaften",
+    "optionD": "Anonyme IP-Adresse",
+    "explanation": "Entra vergleicht Gerät, Browser und Netzwerk mit früheren Anmeldungen. Eine Änderung kann für diesen Benutzer ungewöhnlich sein, selbst wenn die IP-Adresse nicht bösartig ist."
+  },
+  "SC300-AUT-040": {
+    "question": "Welche Anmeldeerkennung führt die Tabelle von Entra ID Protection vom Dezember 2026 als Offlineerkennung auf?",
+    "optionA": "Atypischer Ortswechsel",
+    "optionB": "Anonyme IP-Adresse",
+    "optionC": "Verdächtige Genehmigung einer MFA-Authentifizierung",
+    "optionD": "Unmöglicher Ortswechsel",
+    "explanation": "Im Gegensatz zum atypischen Ortswechsel wird ein unmöglicher Ortswechsel offline erkannt."
+  },
+  "SC300-AUT-041": {
+    "question": "Ein bösartiger Reverseproxy hat eine Anmeldesitzung abgefangen. Welche Risikoerkennung beschreibt genau diesen Fall?",
+    "optionA": "Adversary-in-the-Middle",
+    "optionB": "Kennwortspray",
+    "optionC": "Kompromittierte Anmeldeinformationen",
+    "optionD": "Unbekannte Anmeldeeigenschaften",
+    "explanation": "Ein bösartiger Reverseproxy kann während der Authentifizierung Anmeldeinformationen und ausgestellte Token abfangen. Entra bezeichnet den zwischengeschalteten Angreifer als „Adversary-in-the-Middle“."
+  },
+  "SC300-AUT-042": {
+    "question": "Ein Sicherheitsleseberechtigter muss nachweislich harmlose Warnungen zu Benutzern verwerfen. Welche zusätzliche Rolle gewährt dafür möglichst wenige Rechte?",
+    "optionA": "Sicherheitsadministrator",
+    "optionB": "Sicherheitsoperator",
+    "optionC": "Globaler Administrator",
+    "optionD": "Globaler Leser",
+    "explanation": "Der Sicherheitsoperator ist die Rolle mit den geringsten Rechten, die das Verwerfen von Benutzerrisiken erlaubt."
+  },
+  "SC300-AUT-043": {
+    "question": "Ein Mitarbeiter behebt das Anmelderisiko durch eine erfolgreiche MFA. Welcher Risikostatus folgt?",
+    "optionA": "Verworfen",
+    "optionB": "Gefährdet",
+    "optionC": "Behoben",
+    "optionD": "Als sicher bestätigt",
+    "explanation": "Wenn die MFA das Risiko der Anmeldung behebt, wechselt deren Status zu „Behoben“."
+  },
+  "SC300-AUT-044": {
+    "question": "Ein Sicherheitsteam benötigt eine Echtzeitwarnung zu Ortswechseln. Welche Erkennung passt laut Entra-Risikotabelle vom Dezember 2026?",
+    "optionA": "Unmöglicher Ortswechsel",
+    "optionB": "Neues Land",
+    "optionC": "Bösartige IP-Adresse",
+    "optionD": "Atypischer Ortswechsel",
+    "explanation": "Microsoft stuft atypische Ortswechsel als Echtzeiterkennung und unmögliche Ortswechsel als Offlineerkennung ein."
+  },
+  "SC300-AUT-045": {
+    "question": "Bei einem Client treffen alle drei Datenverkehrstypen von Global Secure Access zu. Welches Profil wird zuerst berücksichtigt?",
+    "optionA": "Microsoft",
+    "optionB": "Privat",
+    "optionC": "Internet",
+    "optionD": "Das mit der niedrigsten Priorität",
+    "explanation": "Der Dienst prüft zuerst Microsoft-Datenverkehr, dann privaten Datenverkehr und zuletzt Internetdatenverkehr. Er beginnt also nicht mit dem umfassendsten Profil."
+  },
+  "SC300-AUT-046": {
+    "question": "Zwei Profile desselben Typs treffen auf ein Gerät zu. Wonach löst der Client den Konflikt auf?",
+    "optionA": "Erstellungsdatum",
+    "optionB": "Profilpriorität",
+    "optionC": "Kombinierte Regeln",
+    "optionD": "Zuweisungsdatum",
+    "explanation": "Treffen mehrere Profile eines Datenverkehrstyps zu, verwendet der Client das zutreffende Profil mit der höchsten Priorität."
+  },
+  "SC300-AUT-047": {
+    "question": "Ein Administrator möchte Exchange durch den Tunnel leiten und Teams daran vorbeiführen. Wo konfiguriert er diese Aufteilung?",
+    "optionA": "Internetprofil",
+    "optionB": "Privates Profil",
+    "optionC": "Microsoft-Profil",
+    "optionD": "Connectorgruppe",
+    "explanation": "Im Microsoft-Profil kannst du für Teams, SharePoint Online und Exchange Online je Workload die Weiterleitung oder Umgehung wählen."
+  },
+  "SC300-AUT-048": {
+    "question": "Eine Niederlassung benötigt Schutz für den Microsoft-Datenverkehr ohne Desktop-Agents. Was sollte das Team konfigurieren?",
+    "optionA": "Connector für private Netzwerke",
+    "optionB": "Verbundvertrauen für den Standort",
+    "optionC": "Anwendungsproxyconnector",
+    "optionD": "Verbindung mit einem Remotenetzwerk",
+    "explanation": "Microsoft-Datenverkehr kann den Dienst über eine Remotenetzwerkverbindung oder den Client erreichen."
+  },
+  "SC300-AUT-049": {
+    "question": "Ein Unternehmen definiert interne Ziele in „Schnellzugriff“. Welches Weiterleitungsprofil ist dafür zuständig?",
+    "optionA": "Private Access",
+    "optionB": "Internet Access",
+    "optionC": "Microsoft-Datenverkehr",
+    "optionD": "Öffentliches SaaS",
+    "explanation": "Private Profile leiten Datenverkehr zu Ressourcen weiter, die über „Schnellzugriff“ und Private Access-Unternehmensanwendungen definiert sind."
+  },
+  "SC300-AUT-050": {
+    "question": "Außendienstgeräte benötigen andere interne Apps als Bürogeräte. Welche Konfiguration passt?",
+    "optionA": "Benutzerdefinierte Internetprofile",
+    "optionB": "Benutzerdefinierte Private Access-Profile",
+    "optionC": "Standardmäßiges Microsoft-Profil",
+    "optionD": "Standardmäßiges Internetprofil",
+    "explanation": "Benutzerdefinierte Private Access-Profile können Anwendungen nach Benutzer oder Gerät in unterschiedliche Gruppen aufteilen."
+  },
+  "SC300-AUT-051": {
+    "question": "Öffentliche Websites sind abgedeckt, aber der Exchange Online-Datenverkehr fehlt. Was ergänzt das Internetprofil?",
+    "optionA": "Privates Profil",
+    "optionB": "Schnellzugriff",
+    "optionC": "Microsoft-Profil",
+    "optionD": "Anwendungssegment",
+    "explanation": "Das Internetprofil schließt Ziele aus, die das Microsoft-Profil abdeckt."
+  },
+  "SC300-AUT-052": {
+    "question": "Für „Schnellzugriff“ ist ein Weiterleitungsprofil vorhanden. Welcher Agent muss in der zugehörigen Connectorgruppe laufen?",
+    "optionA": "Bereitstellungs-Agent",
+    "optionB": "Agent für Passthrough-Authentifizierung",
+    "optionC": "Global Secure Access-Client",
+    "optionD": "Connector für private Netzwerke",
+    "explanation": "„Schnellzugriff“ benötigt das private Profil und eine Connectorgruppe mit einem aktiven Connector für private Netzwerke."
+  },
+  "SC300-AUT-053": {
+    "question": "Ein Unternehmen veröffentlicht einen internen Host über „Schnellzugriff“. Wodurch lassen sich zwei Dienste unter dieser Adresse unterscheiden?",
+    "optionA": "Ports und Protokoll",
+    "optionB": "Mandant und Benutzer",
+    "optionC": "Subnetz und Identität",
+    "optionD": "Region und Gerät",
+    "explanation": "Segmente in „Schnellzugriff“ können vollqualifizierte Domänennamen oder IP-Adressen mit Ports und Protokoll als Ziele verwenden."
+  },
+  "SC300-AUT-054": {
+    "question": "Der Datenverkehr passt zu keiner Microsoft-Regel. Welchen Profiltyp wertet Global Secure Access als Nächstes aus?",
+    "optionA": "Internet Access",
+    "optionB": "Private Access",
+    "optionC": "Microsoft-Fallback",
+    "optionD": "Globale Umgehung",
+    "explanation": "Der Dienst prüft zuerst die Microsoft-Regeln, danach die privaten Regeln und zuletzt die Internetregeln."
+  },
+  "SC300-AUT-055": {
+    "question": "Ein Mitarbeiter im Homeoffice hat keine Verbindung zum Niederlassungsnetz. Was kann Microsoft-Datenverkehr vom Desktop aus weiterleiten?",
+    "optionA": "AD FS-Proxy",
+    "optionB": "Connector für private Netzwerke",
+    "optionC": "Global Secure Access-Client",
+    "optionD": "Cloud Sync-Agent",
+    "explanation": "Der Client kann Microsoft-Datenverkehr ohne Verbindung zum Niederlassungsnetz direkt weiterleiten."
+  },
+  "SC300-AUT-056": {
+    "question": "Ein privater Dienst wechselt seine Adresse, behält aber seinen DNS-Namen. Welches Ziel eignet sich für „Schnellzugriff“?",
+    "optionA": "IPv4-Adresse",
+    "optionB": "IP-Bereich",
+    "optionC": "Subnetz",
+    "optionD": "FQDN",
+    "explanation": "„Schnellzugriff“ akzeptiert einen vollqualifizierten Domänennamen. Eine feste IP-Adresse ist daher unnötig."
+  },
+  "SC300-APP-001": {
+    "question": "Eine VM benötigt Speicherzugriff, ohne selbst Anmeldeinformationen zu verwalten. Was kann Azure der VM dafür zuweisen?",
+    "optionA": "Verwaltete Identität",
+    "optionB": "Geräteregistrierung",
+    "optionC": "Vorlage für eine Verzeichnisrolle",
+    "optionD": "Anwendungskennwort",
+    "explanation": "Mit verwalteten Identitäten können Azure-Computeressourcen auf nachgelagerte Ressourcen zugreifen, ohne Anwendungsgeheimnisse zu speichern."
+  },
+  "SC300-APP-002": {
+    "question": "Eine VM mit eigener systemseitig zugewiesener Identität wird gelöscht. Was passiert mit dem zugehörigen Dienstprinzipal?",
+    "optionA": "Er wird benutzerseitig zugewiesen",
+    "optionB": "Azure löscht ihn",
+    "optionC": "Er bleibt deaktiviert",
+    "optionD": "Azure weist ihn neu zu",
+    "explanation": "Azure koppelt diesen Dienstprinzipal an den Lebenszyklus der VM. Mit der VM wird auch ihre systemseitig zugewiesene Identität entfernt."
+  },
+  "SC300-APP-003": {
+    "question": "Drei Replikate benötigen eine gemeinsame Azure-Identität, die unabhängig von jedem einzelnen Replikat besteht. Welcher Typ passt?",
+    "optionA": "Systemseitig zugewiesen",
+    "optionB": "Hybrid eingebunden",
+    "optionC": "Benutzerseitig zugewiesen",
+    "optionD": "Als Gerät registriert",
+    "explanation": "Eine benutzerseitig zugewiesene Identität besteht unabhängig von der Computeressource. Mehrere Replikate können dieselbe Identität verwenden."
+  },
+  "SC300-APP-004": {
+    "question": "Eine Datenbankberechtigung muss bereits vor der Bereitstellung einer VM bestehen. Was sollte das Team zuerst bereitstellen?",
+    "optionA": "Systemseitig zugewiesene Identität",
+    "optionB": "Erweiterung für virtuelle Computer",
+    "optionC": "Geräteregistrierung der VM",
+    "optionD": "Benutzerseitig zugewiesene Identität",
+    "explanation": "Die benutzerseitig zugewiesene Identität kann schon vor der Bereitstellung bestehen und vorab eine Rolle erhalten. Eine systemseitig zugewiesene Identität entsteht mit der VM."
+  },
+  "SC300-APP-005": {
+    "question": "Ein Pool erstellt in kurzer Zeit viele temporäre VMs. Welche Identität empfiehlt Microsoft?",
+    "optionA": "Benutzerseitig zugewiesene Identität",
+    "optionB": "Systemseitig zugewiesene Identität",
+    "optionC": "Geräteidentität",
+    "optionD": "Benutzerkonto im Verbund",
+    "explanation": "Die Wiederverwendung einer benutzerseitig zugewiesenen Identität verringert die Zahl neuer Verzeichnisobjekte. Viele gleichzeitig erstellte systemseitig zugewiesene Identitäten können die Erstellungslimits erreichen."
+  },
+  "SC300-APP-006": {
+    "question": "Prüfer müssen Server anhand der Identitäten in ihren Protokollen unterscheiden. Welchen Aufbau empfiehlt Microsoft?",
+    "optionA": "Benutzerseitig zugewiesene Identität pro Region",
+    "optionB": "Systemseitig zugewiesene Identität pro Server",
+    "optionC": "Systemseitig zugewiesene Identität pro Cluster",
+    "optionD": "Benutzerseitig zugewiesene Identität pro Dienst",
+    "explanation": "Microsoft empfiehlt systemseitig zugewiesene Identitäten, um einzelne Ressourcen in Überwachungsprotokollen zu unterscheiden."
+  },
+  "SC300-APP-007": {
+    "question": "Eine verwaltete Identität tritt einer Gruppe bei, doch der Zugriff schlägt Stunden später noch fehl. Was könnte das erklären?",
+    "optionA": "Verzögerung beim Kennwortrückschreiben",
+    "optionB": "Cookies der Browsersitzung",
+    "optionC": "Zwischengespeicherte Token",
+    "optionD": "Ablauf der Benutzerzuweisung",
+    "explanation": "Azure speichert Token verwalteter Identitäten zwischen. Ein altes Token kann noch stundenlang die frühere Gruppenmitgliedschaft widerspiegeln."
+  },
+  "SC300-APP-008": {
+    "question": "Änderungen der Gruppenmitgliedschaft einer verwalteten Identität dauern zu lange. Welche Alternative empfiehlt Microsoft?",
+    "optionA": "Gruppenberechtigungen für eine systemseitig zugewiesene Identität",
+    "optionB": "Verschachtelte Gruppen für benutzerseitig zugewiesene Identitäten",
+    "optionC": "Dynamische Gruppen für systemseitig zugewiesene Identitäten",
+    "optionD": "Direkte Berechtigungen für eine benutzerseitig zugewiesene Identität",
+    "explanation": "Weise einer benutzerseitig zugewiesenen Identität die Berechtigungen direkt zu. So musst du nicht auf die Aktualisierung der Gruppenmitgliedschaft warten."
+  },
+  "SC300-APP-009": {
+    "question": "Welches Entra-Objekt fehlt bei einer verwalteten Identität trotz ihres Dienstprinzipals?",
+    "optionA": "Anwendungsobjekt",
+    "optionB": "Objekt-ID des Prinzipals",
+    "optionC": "Verzeichnisidentität",
+    "optionD": "Dienstprinzipaleintrag",
+    "explanation": "Entra stellt die Identität durch einen speziellen Dienstprinzipal dar. Anders als bei einer registrierten Anwendung ist kein Anwendungsobjekt damit verknüpft."
+  },
+  "SC300-APP-010": {
+    "question": "Eine Anwendung verwendet eine verwaltete Identität. Wie sollte ihr Entwickler das Geheimnis der Identität abrufen?",
+    "optionA": "Aus Key Vault exportieren",
+    "optionB": "Kein Abruf erforderlich",
+    "optionC": "Aus dem Manifest lesen",
+    "optionD": "Bei der Zuweisung kopieren",
+    "explanation": "Entwickler können nicht auf die Anmeldeinformationen verwalteter Identitäten zugreifen. Azure verwaltet diese Anmeldeinformationen für die Anwendung."
+  },
+  "SC300-APP-011": {
+    "question": "Benutzer gehören einer Untergruppe einer Gruppe an, der eine App zugewiesen wurde. Welcher Zugriff ergibt sich daraus?",
+    "optionA": "Direkte App-Zuweisung",
+    "optionB": "Zugriff nach der Synchronisierung",
+    "optionC": "Kein Zugriff über die Verschachtelung",
+    "optionD": "Geerbte Standardrolle",
+    "explanation": "Gruppenzuweisungen werden nicht an verschachtelte Gruppen weitergegeben. Die Untergruppe allein gewährt ihren Benutzern keinen Zugriff auf diese App."
+  },
+  "SC300-APP-012": {
+    "question": "Ein Mitarbeiter weist Gruppen Unternehmensanwendungen zu. Welche Entra ID-Lizenzstufe ist mindestens erforderlich?",
+    "optionA": "Free",
+    "optionB": "P2",
+    "optionC": "Nur das Governance-Add-On",
+    "optionD": "P1",
+    "explanation": "Gruppenbasierte App-Zuweisungen erfordern Entra ID P1 oder P2. P1 ist die niedrigere der beiden geeigneten Stufen."
+  },
+  "SC300-APP-013": {
+    "question": "Mitarbeiter im Homeoffice benötigen über Entra Zugriff auf eine interne Webanwendung. Welcher Dienst kann sie veröffentlichen?",
+    "optionA": "Entra-Anwendungsproxy",
+    "optionB": "Passthrough-Authentifizierung",
+    "optionC": "Mandantenübergreifende Synchronisierung",
+    "optionD": "Nahtloses einmaliges Anmelden",
+    "explanation": "Der Anwendungsproxy ermöglicht den Remotezugriff auf interne Webanwendungen."
+  },
+  "SC300-APP-014": {
+    "question": "Der Anwendungsproxy verwendet Vorauthentifizierung. Was passiert mit einer Anforderung ohne gültiges Token?",
+    "optionA": "Sie wird zur lokalen Prüfung gesendet",
+    "optionB": "Sie wird vor der Weiterleitung blockiert",
+    "optionC": "Sie geht an einen Reserveconnector",
+    "optionD": "Sie wird an eine alternative App geleitet",
+    "explanation": "Bei aktivierter Vorauthentifizierung blockiert der Anwendungsproxy Anforderungen ohne gültiges Token, bevor sie das interne Netzwerk erreichen."
+  },
+  "SC300-APP-015": {
+    "question": "Eine Firewall blockiert unaufgeforderten eingehenden Datenverkehr. Wie erreichen Connectors für private Netzwerke den Proxydienst?",
+    "optionA": "Über eingehende Verbindungen",
+    "optionB": "Über einen eingehenden Verwaltungstunnel",
+    "optionC": "Über ausgehende Verbindungen",
+    "optionD": "Über einen öffentlichen Listener für jede App",
+    "explanation": "Die Connectors für private Netzwerke auf internen Windows-Servern bauen ausgehende Verbindungen auf."
+  },
+  "SC300-APP-016": {
+    "question": "Zwei Standorte hosten unterschiedliche Anwendungen. Was ordnet jeder App die passenden Proxy-Agents zu?",
+    "optionA": "Verwaltungseinheit",
+    "optionB": "Profil für die Datenverkehrsweiterleitung",
+    "optionC": "Benannter Netzwerkstandort",
+    "optionD": "Connectorgruppe",
+    "explanation": "Eine Connectorgruppe leitet den Datenverkehr bestimmter Apps über ausgewählte Connectors und unterstützt so Lastenausgleich und Verfügbarkeit."
+  },
+  "SC300-APP-017": {
+    "question": "Wie viele Connectors empfiehlt Microsoft für Hochverfügbarkeit mindestens pro Anwendungsproxygruppe?",
+    "optionA": "Zwei Connectors",
+    "optionB": "Einen Connector",
+    "optionC": "Drei Connectors",
+    "optionD": "Vier Connectors",
+    "explanation": "Microsoft empfiehlt für Hochverfügbarkeit mindestens zwei Connectors pro Gruppe."
+  },
+  "SC300-APP-018": {
+    "question": "Ein Mitarbeiter kann die von einer App angeforderten Berechtigungen nicht gewähren. Welche Funktion leitet einen Antrag an Prüfer weiter?",
+    "optionA": "Verlängerung eines Zugriffspakets",
+    "optionB": "Workflow für die Administratorzustimmung",
+    "optionC": "Anforderung einer Benutzerzuweisung",
+    "optionD": "Richtlinie zur App-Zertifizierung",
+    "explanation": "Über den Workflow für die Administratorzustimmung können Benutzer eine Genehmigung beantragen, wenn sie nicht selbst zustimmen können."
+  },
+  "SC300-APP-019": {
+    "question": "Ein benannter Prüfer kann angeforderte Berechtigungen nicht gewähren. Was verleiht ihm allein die Benennung?",
+    "optionA": "Mandantenweite Zustimmungsrechte",
+    "optionB": "Besitz der Anwendung",
+    "optionC": "Keine neuen Rechte",
+    "optionD": "Temporäre Verzeichnisrolle",
+    "explanation": "Prüfer benötigen unabhängig von ihrer Benennung im Workflow die Berechtigung, die Zustimmung zu erteilen."
+  },
+  "SC300-APP-020": {
+    "question": "Ein Analyst soll die Berechtigungen von Dienstprinzipalen im Mandanten prüfen. Welche Seite sollte er öffnen?",
+    "optionA": "App-Registrierungen",
+    "optionB": "Authentifizierungsmethoden",
+    "optionC": "Einstellungen für externe Zusammenarbeit",
+    "optionD": "Unternehmensanwendungen",
+    "explanation": "Auf der Seite „Unternehmensanwendungen“ verwaltest du die Dienstprinzipale des Mandanten und ihre Berechtigungen."
+  },
+  "SC300-APP-021": {
+    "question": "Ein Kunde erteilt die Administratorzustimmung für eine mehrinstanzenfähige App. Was erscheint im Kundenverzeichnis?",
+    "optionA": "Dienstprinzipal",
+    "optionB": "Kopie der Registrierung",
+    "optionC": "Verwaltete Identität",
+    "optionD": "Verbundanmeldeinformation",
+    "explanation": "Nach der Administratorzustimmung verfügt jeder Mandant, der eine mehrinstanzenfähige App nutzt, über einen eigenen Dienstprinzipal für diese App."
+  },
+  "SC300-APP-022": {
+    "question": "Ein Connector fällt aus, während er eine App bedient. Welche anderen Connectors teilen sich laut Konzept die Last?",
+    "optionA": "Alle Connectors im Mandanten",
+    "optionB": "Die übrigen Connectors seiner Gruppe",
+    "optionC": "Agents im selben Subnetz",
+    "optionD": "Alle Agents seiner Region",
+    "explanation": "Die Connectors einer Gruppe arbeiten für Lastenausgleich und Verfügbarkeit als Einheit zusammen."
+  },
+  "SC300-APP-023": {
+    "question": "Ein Zustimmungsantrag geht im konfigurierten Workflow ein. Wie werden die Prüfer benachrichtigt?",
+    "optionA": "Per PIM-Warnung",
+    "optionB": "Per SMS",
+    "optionC": "Per E-Mail",
+    "optionD": "Per Anmeldeaufforderung",
+    "explanation": "Wenn ein Benutzer eine Genehmigung beantragt, sendet der Workflow den benannten Prüfern eine E-Mail."
+  },
+  "SC300-APP-024": {
+    "question": "Zwei Kundenmandanten stimmen derselben App eines Herausgebers zu. Welches Objekt unterscheidet sich zwischen diesen Mandanten?",
+    "optionA": "Ursprüngliches Anwendungsobjekt",
+    "optionB": "Registrierung des Herausgebers",
+    "optionC": "Objekt im Heimatverzeichnis",
+    "optionD": "Lokaler Dienstprinzipal",
+    "explanation": "Jedes nutzende Verzeichnis verwaltet einen lokalen Dienstprinzipal, der die eigene Nutzung der Anwendung darstellt."
+  },
+  "SC300-APP-025": {
+    "question": "Ein mehrinstanzenfähiger Dienst hat weltweit Kunden. In welchem Verzeichnis befindet sich sein ursprüngliches Registrierungsobjekt?",
+    "optionA": "Im Heimatmandanten",
+    "optionB": "Im ersten Kundenmandanten",
+    "optionC": "In jedem zustimmenden Mandanten",
+    "optionD": "Im neuesten Kundenmandanten",
+    "explanation": "Das Anwendungsobjekt befindet sich im Heimatmandanten."
+  },
+  "SC300-APP-026": {
+    "question": "Eine Automatisierung erstellt eine Anwendung über Microsoft Graph. Welches Objekt erfordert noch eine separate Erstellungsanforderung?",
+    "optionA": "Anwendungsdefinition",
+    "optionB": "Dienstprinzipal",
+    "optionC": "App-Registrierungsobjekt",
+    "optionD": "Verzeichnis des Herausgebers",
+    "explanation": "Anders als bei der Registrierung im Portal entsteht beim Erstellen eines Anwendungsobjekts über Graph der lokale Dienstprinzipal nicht im selben Schritt."
+  },
+  "SC300-APP-027": {
+    "question": "Ein Team muss die Tokenausstellung aussetzen und beide App-Objekte erhalten. Welche Maßnahme passt?",
+    "optionA": "Registrierung löschen",
+    "optionB": "Dienstprinzipal entfernen",
+    "optionC": "App deaktivieren",
+    "optionD": "Clientzertifikat rotieren",
+    "explanation": "Die Deaktivierung blockiert neue Token und erhält sowohl das Anwendungsobjekt als auch den Dienstprinzipal."
+  },
+  "SC300-APP-028": {
+    "question": "Ein Mitarbeiter gewährt die delegierte Berechtigung Files.Read.All. Welche Dokumente kann die App in seinem Namen lesen?",
+    "optionA": "Alle Dateien im Mandanten",
+    "optionB": "Dateien im Besitz der App",
+    "optionC": "Vom Benutzer erstellte Dateien",
+    "optionD": "Dateien, die der Benutzer lesen darf",
+    "explanation": "Delegierte Berechtigungen gelten innerhalb der Rechte des angemeldeten Benutzers. Auch mit Files.Read.All bleiben Dateien ausgeschlossen, die dieser Benutzer nicht lesen darf."
+  },
+  "SC300-APP-029": {
+    "question": "Ein geplanter Auftrag ruft eine API ohne angemeldeten Benutzer auf. Welches Berechtigungsmodell passt?",
+    "optionA": "Anwendungsberechtigungen",
+    "optionB": "Delegierte Berechtigungen",
+    "optionC": "Verzeichnisrollenzuweisung",
+    "optionD": "Benutzeridentitätswechsel",
+    "explanation": "Kein Benutzer delegiert seine Rechte. Der Auftrag benötigt daher Anwendungsberechtigungen, die dem Client selbst gewährt wurden."
+  },
+  "SC300-APP-030": {
+    "question": "Ein Daemon hat die Graph-Anwendungsberechtigung Files.Read.All. Welche Dateien darf er lesen?",
+    "optionA": "Persönliche Dateien des Betreibers",
+    "optionB": "Dateien im gesamten Mandanten",
+    "optionC": "Von der App erstellte Dateien",
+    "optionD": "Für seinen Besitzer freigegebene Dateien",
+    "explanation": "Mit der Anwendungsberechtigung Files.Read.All kann die App über Graph ohne Benutzer Dateien im gesamten Mandanten lesen."
+  },
+  "SC300-APP-031": {
+    "question": "Ein Entwickler definiert die Rolle „Auditor“ für eine API. Wo sollte er diese Rolle deklarieren?",
+    "optionA": "Bei der Zuweisung der Unternehmensanwendung",
+    "optionB": "Im Rollenkatalog des Mandanten",
+    "optionC": "In der API-Registrierung",
+    "optionD": "In den Geräteeinstellungen des Clients",
+    "explanation": "App-Rollen werden in der Anwendungsregistrierung definiert."
+  },
+  "SC300-APP-032": {
+    "question": "Ein Dienstprinzipal erhält über eine Gruppenmitgliedschaft eine App-Rolle. Was erscheint aufgrund dieser Zuweisung in seinem Token?",
+    "optionA": "Gruppenname als Rolle",
+    "optionB": "Wert der zugewiesenen Rolle",
+    "optionC": "Bereich der delegierten Berechtigung",
+    "optionD": "Kein roles-Anspruch",
+    "explanation": "Wird einem Dienstprinzipal eine App-Rolle über eine Gruppe zugewiesen, erhält er durch diese Zuweisung keinen roles-Anspruch."
+  },
+  "SC300-APP-033": {
+    "question": "Eine App-Rolle soll Dienstprinzipale zulassen. Welches Feld steuert das?",
+    "optionA": "Zulässige Mitgliedstypen",
+    "optionB": "Anzeigename der Rolle",
+    "optionC": "Anwendungs-ID-URI",
+    "optionD": "Unterstützte Kontotypen",
+    "explanation": "„Zulässige Mitgliedstypen“ bestimmt, ob Benutzer oder Anwendungen eine App-Rolle erhalten können."
+  },
+  "SC300-APP-034": {
+    "question": "Der Code erwartet im Token die Zeichenfolge Invoice.Read. Welche Eigenschaft der App-Rolle muss damit übereinstimmen?",
+    "optionA": "Beschreibung",
+    "optionB": "Wert",
+    "optionC": "Anzeigename",
+    "optionD": "Bezeichner",
+    "explanation": "Der Wert der App-Rolle muss mit der Zeichenfolge übereinstimmen, die der Code im roles-Anspruch erwartet."
+  },
+  "SC300-APP-035": {
+    "question": "Ein Webrückruf in der Produktionsumgebung verwendet eine öffentliche Domäne. Welches URI-Schema sollte der Entwickler angeben?",
+    "optionA": "HTTP",
+    "optionB": "FTP",
+    "optionC": "HTTPS",
+    "optionD": "MSAL",
+    "explanation": "Webumleitungs-URIs in der Produktionsumgebung erfordern außerhalb von localhost HTTPS."
+  },
+  "SC300-APP-036": {
+    "question": "Nach einer Änderung der Groß- und Kleinschreibung im Rückrufpfad scheitert die Anmeldung mit AADSTS50011. Welche Einstellung solltest du prüfen?",
+    "optionA": "Anwendungs-ID-URI",
+    "optionB": "Herausgeberdomäne",
+    "optionC": "Delegierte Bereiche",
+    "optionD": "Umleitungs-URI",
+    "explanation": "Entra vergleicht die Groß- und Kleinschreibung des Rückrufpfads mit den registrierten Umleitungs-URIs. Eine Abweichung kann AADSTS50011 auslösen."
+  },
+  "SC300-APP-037": {
+    "question": "Ein Client hat die Zustimmung für weitreichende delegierte Leserechte erhalten. Wessen Rechte beschränken weiterhin den Dokumentzugriff?",
+    "optionA": "Die des angemeldeten Benutzers",
+    "optionB": "Die des Anwendungsbesitzers",
+    "optionC": "Die des zustimmenden Administrators",
+    "optionD": "Die des Herausgebers",
+    "explanation": "Die eigenen Berechtigungen des Benutzers begrenzen den delegierten Zugriff auch bei einer weitreichenden delegierten Berechtigung."
+  },
+  "SC300-APP-038": {
+    "question": "Ein Entwickler gibt ein Leerzeichen in ein vom Code verwendetes Feld einer App-Rolle ein. Welches Feld lehnt das ab?",
+    "optionA": "Beschreibung",
+    "optionB": "Wert",
+    "optionC": "Anzeigename",
+    "optionD": "Herausgebername",
+    "explanation": "Der Rollenwert erscheint im roles-Anspruch und darf keine Leerzeichen enthalten."
+  },
+  "SC300-APP-039": {
+    "question": "Ein Analyst möchte die SaaS-Nutzung anhand von Proxyprotokollen bewerten. Welche Funktion von Defender for Cloud Apps eignet sich?",
+    "optionA": "Sitzungssteuerungen",
+    "optionB": "App-Governance",
+    "optionC": "Cloud Discovery",
+    "optionD": "Erkenntnisse zum bedingten Zugriff",
+    "explanation": "Cloud Discovery vergleicht Datenverkehrsprotokolle mit dem Katalog von Defender for Cloud Apps, um das App-Risiko zu bewerten."
+  },
+  "SC300-APP-040": {
+    "question": "Ein Analyst lädt die gestrigen Firewallprotokolle manuell hoch. Welcher Ermittlungsbericht passt dazu?",
+    "optionA": "Fortlaufender Bericht",
+    "optionB": "OAuth-Berechtigungen",
+    "optionC": "Konfigurationsbewertung",
+    "optionD": "Momentaufnahme",
+    "explanation": "Eine Momentaufnahme analysiert einen einmaligen Protokollupload. Die fortlaufende Ermittlung empfängt dagegen einen stetigen Strom weitergeleiteter Protokolle."
+  },
+  "SC300-APP-041": {
+    "question": "Ein Gateway leitet täglich Netzwerkprotokolle weiter. Welcher Bericht verfolgt Änderungen der App-Nutzung im Zeitverlauf?",
+    "optionA": "Fortlaufende Ermittlung",
+    "optionB": "Ermittlung per Momentaufnahme",
+    "optionC": "Einmalige Risikoanalyse",
+    "optionD": "Export des Anwendungsinventars",
+    "explanation": "Fortlaufende Berichte analysieren weitergeleitete Netzwerkprotokolle über einen längeren Zeitraum."
+  },
+  "SC300-APP-042": {
+    "question": "Mitarbeiter dürfen Dropbox im Browser, aber nicht über den nativen Client verwenden. Welche Defender-Richtlinie sollte diesen Client blockieren?",
+    "optionA": "Sitzungsrichtlinie",
+    "optionB": "Zugriffsrichtlinie",
+    "optionC": "Dateiprüfungsrichtlinie",
+    "optionD": "App-Ermittlungsrichtlinie",
+    "explanation": "Eine Zugriffsrichtlinie kann einem bestimmten Client den Zugang verweigern. Sitzungssteuerungen regeln Aktionen nach gewährtem Zugriff."
+  },
+  "SC300-APP-043": {
+    "question": "Mitarbeiter dürfen OneDrive öffnen, aber keine vertraulichen Dateien lokal speichern. Welche Defender-Steuerung passt?",
+    "optionA": "App-Ermittlungsregel",
+    "optionB": "Zugriffsrichtlinie",
+    "optionC": "Sitzungsrichtlinie",
+    "optionD": "OAuth-App-Richtlinie",
+    "explanation": "Sitzungssteuerungen können den Download einer vertraulichen Datei blockieren, während die App geöffnet bleibt. Eine Zugriffssperre würde den Zugang ganz verhindern."
+  },
+  "SC300-APP-044": {
+    "question": "Außerhalb von Edge erhält die Adresse einer geschützten App das Suffix mcas.ms. Was verarbeitet diese Sitzung?",
+    "optionA": "Lokaler Gerätebroker",
+    "optionB": "Passthrough-Agent",
+    "optionC": "Verbunddienst",
+    "optionD": "Reverseproxy",
+    "explanation": "Edge unterstützt den Schutz direkt im Browser. Andere Browser verwenden einen Reverseproxy mit dem Suffix mcas.ms."
+  },
+  "SC300-APP-045": {
+    "question": "Benutzer sollen eine Cloud-App aufrufen können, während ihre Aktivitäten in Echtzeit überwacht werden. Welche Richtlinie ermöglicht das?",
+    "optionA": "Sitzungsrichtlinie",
+    "optionB": "Zugriffsrichtlinie",
+    "optionC": "Ermittlungsrichtlinie",
+    "optionD": "OAuth-Zustimmungsrichtlinie",
+    "explanation": "Sitzungsrichtlinien können Aktivitäten überwachen und einschränken und zugleich den App-Zugriff erlauben."
+  },
+  "SC300-APP-046": {
+    "question": "Für Teams gilt eine Defender-Zugriffsrichtlinie. Was steuert den Zugriff auf Dateien, die über Teams in SharePoint geöffnet werden?",
+    "optionA": "Geerbte Hostrichtlinie",
+    "optionB": "Separate Ressourcenrichtlinie",
+    "optionC": "Gemeinsame Connectorregeln",
+    "optionD": "Zustimmungseinstellungen von Teams",
+    "explanation": "Eine Zugriffsrichtlinie für Teams erfasst die zugehörigen SharePoint-Ressourcen nicht automatisch."
+  },
+  "SC300-APP-047": {
+    "question": "Eine geschützte App öffnet sich in Edge ohne das Suffix mcas.ms. Welcher Zugriffsweg erklärt das?",
+    "optionA": "Routing über einen Forwardproxy",
+    "optionB": "Geräteauthentifizierung",
+    "optionC": "Schutz direkt im Browser",
+    "optionD": "Verbundumleitung",
+    "explanation": "Edge unterstützt den Schutz direkt im Browser, ohne Sitzungen über den Reverseproxy umzuleiten."
+  },
+  "SC300-APP-048": {
+    "question": "Mitarbeiter dürfen vertrauliche OneDrive-Dokumente online lesen, aber keine heruntergeladene Kopie behalten. Welche Sitzungsaktion passt?",
+    "optionA": "Zutreffende Downloads überwachen",
+    "optionB": "Downloads mit Bezeichnungen schützen",
+    "optionC": "Zutreffende Uploads blockieren",
+    "optionD": "Zutreffende Downloads blockieren",
+    "explanation": "„Blockieren“ verhindert Downloads, die den Filtern entsprechen. „Überwachen“ lässt sie zu, und „Schützen“ versieht die heruntergeladenen Dateien mit Bezeichnungen."
+  },
+  "SC300-GOV-001": {
+    "question": "Auftragnehmer sollen mit einem Antrag Zugriff auf eine Gruppe, eine App und eine Projektwebsite erhalten. Was sollte die Personalabteilung veröffentlichen?",
+    "optionA": "Zugriffspaket",
+    "optionB": "Katalogrolle",
+    "optionC": "Zugriffsüberprüfung",
+    "optionD": "Dynamische Gruppe",
+    "explanation": "Ein Zugriffspaket kann eine Gruppe, eine Anwendung und eine SharePoint-Website bündeln."
+  },
+  "SC300-GOV-002": {
+    "question": "Ein Paket ist für Lieferanten und Mitarbeiter vorgesehen. Wo sollte der zuständige Mitarbeiter ihre Genehmigungswege trennen?",
+    "optionA": "Beim Katalogbesitz",
+    "optionB": "In den Zuweisungsrichtlinien",
+    "optionC": "In den Ressourcenrollen",
+    "optionD": "In den Überprüfungszeitplänen",
+    "explanation": "Ein Paket kann beiden Personengruppen dienen, weil jede Zuweisungsrichtlinie eigene Zugriffsregeln festlegt."
+  },
+  "SC300-GOV-003": {
+    "question": "Ein Projekt endet im September. Wo kann der Administrator das Enddatum für den beantragten Zugriff festlegen?",
+    "optionA": "In der Ressourcenliste des Katalogs",
+    "optionB": "Im Wiederholungsintervall der Überprüfung",
+    "optionC": "In der Zuweisungsrichtlinie des Pakets",
+    "optionD": "In der verbundenen Organisation",
+    "explanation": "Zugriffspaketrichtlinien können festlegen, wann der Zugriff abläuft."
+  },
+  "SC300-GOV-004": {
+    "question": "Welches Objekt der Berechtigungsverwaltung verknüpft die Domäne eines Partners mit Anträgen auf Zusammenarbeit?",
+    "optionA": "Externer Identitätsanbieter",
+    "optionB": "Überprüfte Domäne",
+    "optionC": "Partnerzugriffsrichtlinie",
+    "optionD": "Verbundene Organisation",
+    "explanation": "Verbundene Organisationen stellen externe Verzeichnisse oder Domänen für die Zusammenarbeit dar."
+  },
+  "SC300-GOV-005": {
+    "question": "Ein Partner kann direkte Zuweisungen erhalten, aber dasselbe Paket nicht beantragen. Welche Katalogeinstellung könnte das erklären?",
+    "optionA": "Für externe Benutzer aktiviert",
+    "optionB": "Genehmigung durch den Gastsponsor",
+    "optionC": "Verlängerung externer Zuweisungen",
+    "optionD": "Einlösung von Gasteinladungen",
+    "explanation": "Die Einstellung für externe Benutzer steuert Self-Service-Anträge. Direkte Zuweisungen an externe Benutzer richten sich dagegen nach der Paketrichtlinie."
+  },
+  "SC300-GOV-006": {
+    "question": "Die IT sendet einem Kunden per E-Mail einen Link zum Beantragen von Projektressourcen. Welches Portal verarbeitet den Antrag?",
+    "optionA": "Meine Apps",
+    "optionB": "Mein Zugriff",
+    "optionC": "Mein Konto",
+    "optionD": "Unternehmensportal",
+    "explanation": "Externe Antragsteller beantragen ein Paket über das Portal „Mein Zugriff“."
+  },
+  "SC300-GOV-007": {
+    "question": "Ein Gast verliert sein letztes Zugriffspaket. Welche Einstellungen können jetzt die Anmeldung automatisch blockieren?",
+    "optionA": "Genehmigung externer Anträge",
+    "optionB": "Einstellungen für Gasteinladungen",
+    "optionC": "Lebenszyklus externer Benutzer",
+    "optionD": "Einschränkungen für externe Domänen",
+    "explanation": "Die Einstellungen zum Lebenszyklus externer Benutzer können den Zugriff nach dem Ende der letzten Paketzuweisung blockieren."
+  },
+  "SC300-GOV-008": {
+    "question": "Die Finanzabteilung möchte zusammengehörige Zugriffspakete und Ressourcen einem gemeinsamen Besitzer unterstellen. Welcher Container passt?",
+    "optionA": "Zugriffsüberprüfung",
+    "optionB": "Verwaltungseinheit",
+    "optionC": "Gruppensammlung",
+    "optionD": "Katalog",
+    "explanation": "Kataloge organisieren zusammengehörige Ressourcen und Pakete."
+  },
+  "SC300-GOV-009": {
+    "question": "Ein Katalog lehnt eine aus AD synchronisierte Gruppe ab. Welche Änderung ist für diese Gruppe in Entra nicht möglich?",
+    "optionA": "Mitgliedschaften ändern",
+    "optionB": "Überprüfungen planen",
+    "optionC": "Berichte herunterladen",
+    "optionD": "Anmeldungen analysieren",
+    "explanation": "Die Mitgliedschaft einer synchronisierten AD-Gruppe wird an der Quelle verwaltet. Deshalb kann der Katalog sie nicht als Ressource zuweisen."
+  },
+  "SC300-GOV-010": {
+    "question": "Nina erstellt einen Katalog für Omars Ressourcen. Lee genehmigt Anträge. Wem gehört der Katalog anfangs?",
+    "optionA": "Omar",
+    "optionB": "Nina",
+    "optionC": "Lee",
+    "optionD": "Nina und Omar",
+    "explanation": "Wer den Katalog erstellt, ist zunächst dessen Besitzer und kann die Verwaltung durch Hinzufügen weiterer Besitzer delegieren."
+  },
+  "SC300-GOV-011": {
+    "question": "Ein Team betreut interne und externe Antragsteller. Was kann sich innerhalb eines einzigen Pakets unterscheiden?",
+    "optionA": "Heimatmandant",
+    "optionB": "Übergeordneter Katalog",
+    "optionC": "Anforderungsrichtlinien",
+    "optionD": "Paketkennung",
+    "explanation": "Getrennte Richtlinien können für dasselbe Ressourcenpaket interne und externe Antragswege festlegen."
+  },
+  "SC300-GOV-012": {
+    "question": "Der Ersteller eines Katalogs möchte einem Stellvertreter die Verwaltung des gesamten Katalogs übertragen. Welche Rolle sollte er zuweisen?",
+    "optionA": "Zugriffspaket-Manager",
+    "optionB": "Genehmiger für Zugriffspakete",
+    "optionC": "Sponsor einer verbundenen Organisation",
+    "optionD": "Katalogbesitzer",
+    "explanation": "Der erste Besitzer kann die Verwaltung delegieren, indem er demselben Katalog einen weiteren Besitzer hinzufügt."
+  },
+  "SC300-GOV-013": {
+    "question": "Die Personalabteilung bittet eine Führungskraft, eine Gruppe mit einer Untergruppe zu überprüfen. Wie sehen die Prüfer die Mitglieder der Untergruppe?",
+    "optionA": "Als einzelne Benutzer",
+    "optionB": "Als eine Untergruppe",
+    "optionC": "Als unbekannte Benutzer",
+    "optionD": "Als indirekte Besitzer",
+    "explanation": "Bei Überprüfungen erscheinen die Benutzer verschachtelter Gruppen einzeln."
+  },
+  "SC300-GOV-014": {
+    "question": "Eine Überprüfung durch Vorgesetzte umfasst einen Benutzer ohne eingetragenen Vorgesetzten. Welche Zuweisung deckt diesen Fall ab?",
+    "optionA": "Alternativer Genehmiger",
+    "optionB": "Ersatzprüfer",
+    "optionC": "Ressourcensponsor",
+    "optionD": "Delegierter Besitzer",
+    "explanation": "Ist kein Vorgesetzter eingetragen, erhält der Ersatzprüfer die Aufgabe, die Entscheidung zu treffen."
+  },
+  "SC300-GOV-015": {
+    "question": "Ein Team möchte abgelehnte direkte Zuweisungen am Ende einer Überprüfung ohne Eingriff eines Administrators entfernen. Welche Option passt?",
+    "optionA": "Empfehlungen übernehmen",
+    "optionB": "Personen ohne Antwort entfernen",
+    "optionC": "Ergebnisse automatisch anwenden",
+    "optionD": "Wiederholung planen",
+    "explanation": "„Ergebnisse automatisch anwenden“ entfernt abgelehnte direkte Zugriffsrechte am Ende der Überprüfung."
+  },
+  "SC300-GOV-016": {
+    "question": "Bei nicht überprüften Benutzern soll der Rat des Systems gelten. Welche Option für ausbleibende Antworten passt?",
+    "optionA": "Zugriff genehmigen",
+    "optionB": "Keine Änderung",
+    "optionC": "Zugriff entfernen",
+    "optionD": "Empfehlungen übernehmen",
+    "explanation": "Bei ausbleibender Antwort kann die Einstellung der Empfehlung des Systems folgen."
+  },
+  "SC300-GOV-017": {
+    "question": "Nach einer abgeschlossenen Überprüfung sind abgelehnte Mitarbeiter noch in einer Cloudgruppe. Welche Aktion setzt die Entscheidungen um?",
+    "optionA": "Anwenden",
+    "optionB": "Zurücksetzen",
+    "optionC": "Herunterladen",
+    "optionD": "Beenden",
+    "explanation": "Der Abschluss der Überprüfung hält die Entscheidungen fest. Ist die automatische Umsetzung deaktiviert, entfernt „Anwenden“ die abgelehnten direkten Mitgliedschaften."
+  },
+  "SC300-GOV-018": {
+    "question": "Ein Mitarbeiter hat in Entra eine aus AD synchronisierte Gruppe überprüft. Wo sollten abgelehnte Mitgliedschaften entfernt werden?",
+    "optionA": "In der Überprüfungsinstanz",
+    "optionB": "Im lokalen AD",
+    "optionC": "In den Unternehmensanwendungen",
+    "optionD": "Im Zugriffspaketkatalog",
+    "explanation": "Änderungen an Mitgliedschaften lokaler Gruppen müssen an der Quelle umgesetzt werden."
+  },
+  "SC300-GOV-019": {
+    "question": "Eine Führungskraft hat bei einer Überprüfung eine Person abgelehnt, die über eine Untergruppe Mitglied ist. Was geschieht beim Anwenden der Ergebnisse der übergeordneten Gruppe?",
+    "optionA": "Die Verknüpfung zur übergeordneten Gruppe wird entfernt",
+    "optionB": "Die Mitgliedschaft in der Untergruppe endet",
+    "optionC": "Die Mitgliedschaft in der Untergruppe bleibt bestehen",
+    "optionD": "Der Zugriff wird direkt gewährt",
+    "explanation": "Das Anwenden der Überprüfung der übergeordneten Gruppe ändert die verschachtelte Gruppe nicht. Die Mitgliedschaft in der Untergruppe kann weiterhin Zugriff gewähren."
+  },
+  "SC300-GOV-020": {
+    "question": "Bei einer Überprüfung wird ein Mitarbeiter abgelehnt, der über eine Gruppe auf eine App zugreift. Was passiert, wenn die Ergebnisse wirksam werden?",
+    "optionA": "Der Gruppenzugriff endet",
+    "optionB": "Die Mitgliedschaft läuft ab",
+    "optionC": "Die Zuweisung wird direkt",
+    "optionD": "Der Gruppenzugriff bleibt bestehen",
+    "explanation": "Anwendungsüberprüfungen entfernen Benutzer nicht aus Gruppen, über die ihnen die Anwendung zugewiesen wird."
+  },
+  "SC300-GOV-021": {
+    "question": "Ein abgelehnter Benutzer erfüllt weiterhin die Regel einer dynamischen Gruppe. Was bestimmt, ob er Mitglied bleibt?",
+    "optionA": "Regelauswertung",
+    "optionB": "Überprüfungsergebnis",
+    "optionC": "Dienstalter des Prüfers",
+    "optionD": "Ablehnungsdatum",
+    "explanation": "Auch nach einer Ablehnung bestimmen die Regeln der dynamischen Gruppe weiterhin die Mitgliedschaft."
+  },
+  "SC300-GOV-022": {
+    "question": "Ein Team wählt Gruppenbesitzer als Prüfer aus. Wann übernimmt der Ersatzprüfer?",
+    "optionA": "Ein Besitzer versäumt eine Frist",
+    "optionB": "Die Gruppe hat keinen Besitzer",
+    "optionC": "Ein Besitzer lehnt einen Antrag ab",
+    "optionD": "Die Gruppe hat mehrere Besitzer",
+    "explanation": "Ein Ersatzprüfer springt bei fehlenden Besitzern oder Vorgesetzten ein, wenn diese als Prüfer ausgewählt wurden."
+  },
+  "SC300-GOV-023": {
+    "question": "Eine Führungskraft genehmigt das Entfernen von Mitarbeitern aus einer synchronisierten Gruppe. Wie sollte der zuständige Mitarbeiter die Entscheidungen nach AD übertragen?",
+    "optionA": "Die Serie zurücksetzen",
+    "optionB": "Das Rückschreiben in der Überprüfung aktivieren",
+    "optionC": "Die Überprüfungsergebnisse herunterladen",
+    "optionD": "Automatisches Anwenden aktivieren",
+    "explanation": "Lade die Entscheidungen herunter und setze sie im Ursprungsverzeichnis um. Entra kann die Mitgliedschaft dieser Gruppe nicht aktualisieren."
+  },
+  "SC300-GOV-024": {
+    "question": "Ein abgelehnter Mitarbeiter erscheint immer wieder in einer regelbasierten Gruppe. Was sollte der Support untersuchen?",
+    "optionA": "Genehmigungsfrist",
+    "optionB": "Instanzverlauf",
+    "optionC": "Verfügbarkeit der Prüfer",
+    "optionD": "Mitgliedschaftsbedingungen",
+    "explanation": "Überprüfungsentscheidungen können Mitgliedschaftsregeln nicht außer Kraft setzen. Prüfe, warum der Benutzer die Bedingungen weiterhin erfüllt."
+  },
+  "SC300-GOV-025": {
+    "question": "Ein Entwickler soll dauerhaft erhöhte Rechte beantragen können, ohne sie ständig zu besitzen. Welche PIM-Zuweisung passt?",
+    "optionA": "Dauerhaft berechtigt",
+    "optionB": "Dauerhaft aktiv",
+    "optionC": "Zeitlich befristet aktiv",
+    "optionD": "Zeitlich befristet berechtigt",
+    "explanation": "Durch die Berechtigung steht die Rolle bei Bedarf zur Verfügung. Der Entwickler muss sie aktivieren, bevor er ihre Rechte nutzen kann."
+  },
+  "SC300-GOV-026": {
+    "question": "Ein Techniker verwaltet in PIM Zuweisungen für Azure-Ressourcen. Welche Rolle an der jeweiligen Ressource erlaubt das?",
+    "optionA": "Sicherheitsadministrator",
+    "optionB": "Benutzerzugriffsadministrator",
+    "optionC": "Gruppenadministrator",
+    "optionD": "Administrator für privilegierte Rollen",
+    "explanation": "Besitzer und Benutzerzugriffsadministratoren von Azure-Ressourcen können deren Rollenzuweisungen in PIM verwalten."
+  },
+  "SC300-GOV-027": {
+    "question": "Welche Rolle benötigt ein Techniker mindestens, um Einstellungen für Entra-Verzeichnisrollen in PIM zu bearbeiten?",
+    "optionA": "Benutzeradministrator",
+    "optionB": "Sicherheitsoperator",
+    "optionC": "Administrator für privilegierte Rollen",
+    "optionD": "Authentifizierungsadministrator",
+    "explanation": "Zum Verwalten der Einstellungen für Entra-Rollen in PIM ist mindestens die Rolle „Administrator für privilegierte Rollen“ erforderlich."
+  },
+  "SC300-GOV-028": {
+    "question": "Ein Mitarbeiter ändert die PIM-Einstellungen einer Verzeichnisrolle. Für welche Zuweisungen gelten die Änderungen?",
+    "optionA": "Nur für seine eigene Zuweisung",
+    "optionB": "Nur für künftige Zuweisungen",
+    "optionC": "Für jede Rolle des Mandanten",
+    "optionD": "Für alle Zuweisungen dieser Rolle",
+    "explanation": "Die Einstellungen einer Entra-Rolle gelten für sämtliche Zuweisungen dieser Rolle."
+  },
+  "SC300-GOV-029": {
+    "question": "Ein Team möchte erhöhte Rechte auf zwei Stunden begrenzen. Welche PIM-Einstellung steuert das?",
+    "optionA": "Maximale Aktivierungsdauer",
+    "optionB": "Ablauf der Berechtigung",
+    "optionC": "Startzeit der Zuweisung",
+    "optionD": "Genehmigungsfrist",
+    "explanation": "Die maximale Aktivierungsdauer begrenzt, wie lange eine Rolle nach der Aktivierung aktiv bleibt."
+  },
+  "SC300-GOV-030": {
+    "question": "Ein Mitarbeiter muss in PIM eine Ticketnummer eingeben. Was passiert beim Absenden der Nummer?",
+    "optionA": "Sie wird ohne Abfrage verworfen",
+    "optionB": "Sie wird ohne Abfrage gespeichert",
+    "optionC": "Sie wird mit dem Antragsteller abgeglichen",
+    "optionD": "Es wird geprüft, ob das Ticket offen ist",
+    "explanation": "PIM speichert das Ticket als Information, ohne es mit dem Supportsystem abzugleichen."
+  },
+  "SC300-GOV-031": {
+    "question": "Ein Mitarbeiter soll die PIM-Aktivierung eines Kollegen genehmigen. Welche Administratorrolle muss der Genehmiger haben?",
+    "optionA": "Globaler Leser",
+    "optionB": "Administrator für privilegierte Rollen",
+    "optionC": "Keine erforderlich",
+    "optionD": "Sicherheitsoperator",
+    "explanation": "Für die Genehmigung einer Aktivierung muss dem Genehmiger keine Administratorrolle zugewiesen sein."
+  },
+  "SC300-GOV-032": {
+    "question": "Vorgesetzte sollen vorübergehend Besitzer einer Sicherheitsgruppe werden. Welche Funktion unterstützt das?",
+    "optionA": "Zugriffsüberprüfungen",
+    "optionB": "Dynamische Mitgliedschaft",
+    "optionC": "Self-Service-Gruppenbeitritt",
+    "optionD": "PIM für Gruppen",
+    "explanation": "PIM für Gruppen ermöglicht die bedarfsgerechte Aktivierung von Mitgliedschaft und Besitz."
+  },
+  "SC300-GOV-033": {
+    "question": "Ein Entwickler aktiviert seine Rolle als Gruppenbesitzer. Anschließend scheidet der andere Besitzer aus. Was kann beim Ablauf der erhöhten Rechte passieren?",
+    "optionA": "Die Deaktivierung bleibt ausstehend",
+    "optionB": "Die Gruppe verliert ihren Besitzer",
+    "optionC": "Stattdessen läuft die Mitgliedschaft ab",
+    "optionD": "Der frühere Besitzer kehrt zurück",
+    "explanation": "PIM darf die Gruppe nicht ohne aktiven Besitzer lassen. Mit einem weiteren aktiven Besitzer kann die Deaktivierung abgeschlossen werden."
+  },
+  "SC300-GOV-034": {
+    "question": "Bei einer Störung fällt der Verbund aus. Welche Notfallidentität entspricht der Empfehlung von Microsoft?",
+    "optionA": "Synchronisierter Benutzer mit onmicrosoft.com-Domäne",
+    "optionB": "Reiner Cloudbenutzer mit onmicrosoft.com-Domäne",
+    "optionC": "Verbundbenutzer mit benutzerdefinierter Domäne",
+    "optionD": "Cloudgast eines Partners",
+    "explanation": "Microsoft empfiehlt mindestens zwei reine Cloudnotfallkonten mit der Domäne onmicrosoft.com."
+  },
+  "SC300-GOV-035": {
+    "question": "Der Notfallzugriff muss auch bei Ausfall der PIM-Aktivierung funktionieren. Wie sollte die Rolle „Globaler Administrator“ zugewiesen sein?",
+    "optionA": "Dauerhaft berechtigt",
+    "optionB": "Zeitlich befristet berechtigt",
+    "optionC": "Dauerhaft aktiv",
+    "optionD": "Genehmigung erforderlich",
+    "explanation": "Im Notfall sollte die Rolle „Globaler Administrator“ dauerhaft aktiv zugewiesen sein. Eine bloße Berechtigung zur Aktivierung reicht nicht aus."
+  },
+  "SC300-GOV-036": {
+    "question": "Ein Einsatzmitarbeiter muss ohne Rollenaktivierung sofort arbeiten können. Welche PIM-Zuweisung gewährt unmittelbar Rechte?",
+    "optionA": "Berechtigt",
+    "optionB": "Genehmigung ausstehend",
+    "optionC": "Aktivierung ausstehend",
+    "optionD": "Aktiv",
+    "explanation": "Aktive Zuweisungen gewähren die Rechte bereits. Bei einer berechtigten Zuweisung ist ein separater Aktivierungsschritt erforderlich."
+  },
+  "SC300-GOV-037": {
+    "question": "Die Deaktivierung des einzigen Gruppenbesitzers steht aus. Welche Änderung ermöglicht PIM den Abschluss des Vorgangs?",
+    "optionA": "Einen aktiven Besitzer hinzufügen",
+    "optionB": "Einen berechtigten Besitzer hinzufügen",
+    "optionC": "Ein aktives Mitglied hinzufügen",
+    "optionD": "Ein berechtigtes Mitglied hinzufügen",
+    "explanation": "Entra behält den letzten aktiven Besitzer bei. Wenn ein zweiter aktiver Besitzer hinzukommt, kann der erste ausscheiden."
+  },
+  "SC300-GOV-038": {
+    "question": "Eine Organisation hat ein reines Cloudnotfallkonto. Wie viele solcher Konten empfiehlt Microsoft insgesamt mindestens?",
+    "optionA": "Ein Konto",
+    "optionB": "Zwei Konten",
+    "optionC": "Drei Konten",
+    "optionD": "Vier Konten",
+    "explanation": "Microsoft empfiehlt zwei oder mehr reine Cloudnotfallkonten. Ein einzelnes Konto reicht daher nicht aus."
+  },
+  "SC300-GOV-039": {
+    "question": "Entra zeigt einem Mitarbeiter bei der Anmeldung zur Gehaltsabrechnung einen Fehler an. Wo sollte der Support zuerst nachsehen?",
+    "optionA": "Überwachungsprotokolle",
+    "optionB": "Bereitstellungsprotokolle",
+    "optionC": "Anmeldeprotokolle",
+    "optionD": "Verlauf der Zugriffsüberprüfungen",
+    "explanation": "Anmeldeereignisse erfassen Authentifizierungsfehler und helfen festzustellen, auf welche Anwendung ein Benutzer zugreifen wollte."
+  },
+  "SC300-GOV-040": {
+    "question": "Gestern hat jemand die Mitgliedschaft einer Gruppe geändert. Welche Entra-Datensätze erfassen diese Änderung?",
+    "optionA": "Risikoerkennungen",
+    "optionB": "Anmeldeprotokolle",
+    "optionC": "Nutzungsberichte",
+    "optionD": "Überwachungsprotokolle",
+    "explanation": "Das Überwachungsprotokoll erfasst Verzeichnisänderungen einschließlich Gruppenaktualisierungen. Anmeldeprotokolle konzentrieren sich auf die Authentifizierung."
+  },
+  "SC300-GOV-041": {
+    "question": "Ein neuer Mitarbeiter erscheint nicht im SaaS-Zielverzeichnis. Wo kann der Support jeden Erstellungsschritt prüfen?",
+    "optionA": "Bereitstellungsprotokolle",
+    "optionB": "Anmeldungen von Dienstprinzipalen",
+    "optionC": "Authentifizierungsdetails",
+    "optionD": "Überprüfungsverlauf",
+    "explanation": "Der Bereitstellungsdatensatz zeigt jeden Schritt der Kontoerstellung in der Ziel-App einschließlich Details zur Problembehandlung."
+  },
+  "SC300-GOV-042": {
+    "question": "Eine Sicherheitsplattform verarbeitet einen Livestream von Entra-Ereignissen. Welches Diagnoseziel passt?",
+    "optionA": "Speicherkonto",
+    "optionB": "Event Hub",
+    "optionC": "Zugriffsüberprüfung",
+    "optionD": "Arbeitsmappe",
+    "explanation": "Über die Diagnoseeinstellungen lassen sich Entra-Protokolle an einen Event Hub streamen."
+  },
+  "SC300-GOV-043": {
+    "question": "Ein Mandant muss Protokolle in Azure-Blobs archivieren. Welches Diagnoseziel sollten die Administratoren verwenden?",
+    "optionA": "Event Hub",
+    "optionB": "Log Analytics-Arbeitsbereich",
+    "optionC": "Speicherkonto",
+    "optionD": "Azure-Arbeitsmappe",
+    "explanation": "Über die Diagnoseeinstellungen lassen sich Protokolle in einem Speicherkonto archivieren."
+  },
+  "SC300-GOV-044": {
+    "question": "Ein Prüfer benötigt Diagnoseeinstellungen für Ereignisse zu benutzerdefinierten Sicherheitsattributen. Welche Rolle kann diese einrichten?",
+    "optionA": "Administrator für Attributdefinitionen",
+    "optionB": "Administrator für Attributzuweisungen",
+    "optionC": "Leseberechtigter für Attributprotokolle",
+    "optionD": "Administrator für Attributprotokolle",
+    "explanation": "Für die Protokolldiagnose benutzerdefinierter Sicherheitsattribute ist die Rolle „Administrator für Attributprotokolle“ erforderlich."
+  },
+  "SC300-GOV-045": {
+    "question": "Das Berichtsteam benötigt KQL-Abfragen zu Entra-Aktivitäten. Wohin sollten die Diagnoseeinstellungen diese Ereignisse leiten?",
+    "optionA": "Log Analytics-Arbeitsbereich",
+    "optionB": "Azure Storage",
+    "optionC": "Event Hub",
+    "optionD": "Verlauf der Zugriffsüberprüfungen",
+    "explanation": "Sende die Aktivitätsdatensätze vor der Abfrage an einen Arbeitsbereich. Die Abfrage liest die dorthin geleiteten Daten."
+  },
+  "SC300-GOV-046": {
+    "question": "Bei einer einzigen interaktiven Anmeldung erscheinen mehrere Anforderungen. Welche Kennung kann sie verknüpfen?",
+    "optionA": "Mandanten-ID",
+    "optionB": "Korrelations-ID",
+    "optionC": "Anwendungs-ID",
+    "optionD": "Benutzer-ID",
+    "explanation": "Mehrere Anforderungen derselben interaktiven Anmeldung können dieselbe Korrelations-ID haben."
+  },
+  "SC300-GOV-047": {
+    "question": "Ein Dashboard zeigt als Prozentwert an, wie weit die Identitätsempfehlungen von Microsoft umgesetzt sind. Welche Kennzahl ist das?",
+    "optionA": "Benutzerrisikostufe",
+    "optionB": "Anmelderisikostufe",
+    "optionC": "Identity Secure Score",
+    "optionD": "Abschlussquote der Zugriffsüberprüfungen",
+    "explanation": "Dieser Prozentwert vergleicht die Mandanteneinstellungen mit empfohlenen Sicherheitsmaßnahmen. Er misst nicht das Risiko einer bestimmten Anmeldung."
+  },
+  "SC300-GOV-048": {
+    "question": "Das Portal zeigt eine Anmeldung, Log Analytics aber mehrere zusammengehörige Zeilen. Was könnte das erklären?",
+    "optionA": "Doppelte Benutzerobjekte",
+    "optionB": "Überlappende Zugriffspakete",
+    "optionC": "Abgelaufene Zuweisungen",
+    "optionD": "Mehrere Anforderungen bei einer Anmeldung",
+    "explanation": "Log Analytics kann für eine interaktive Anmeldung mehrere Anforderungen mit derselben Korrelations-ID anzeigen."
+  }
+}

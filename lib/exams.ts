@@ -24,10 +24,13 @@ import { stateLabelEs, stateSpanishTranslation } from "./stateSpanish";
 import { withoutHiddenSpanish } from "./hiddenSpanish";
 import type { Language, TestLanguage } from "@/i18n";
 import cdlEs from "./examTranslations/cdl.es.json";
+import dp700De from "./examTranslations/dp700.de.json";
 import dp700Fr from "./examTranslations/dp700.fr.json";
 import dp700Es from "./examTranslations/dp700.es.json";
+import sc300De from "./examTranslations/sc300.de.json";
 import sc300Fr from "./examTranslations/sc300.fr.json";
 import sc300Es from "./examTranslations/sc300.es.json";
+import md102De from "./examTranslations/md102.de.json";
 import md102Fr from "./examTranslations/md102.fr.json";
 import md102Es from "./examTranslations/md102.es.json";
 import txmassageEs from "./examTranslations/txmassage.es.json";
@@ -26872,8 +26875,9 @@ const md102: ExamConfig = {
   translations: {
     es: examTranslation(md102Es),
     fr: examTranslation(md102Fr),
+    de: examTranslation(md102De),
   },
-  review: { es: "machine", fr: "machine" },
+  review: { es: "machine", fr: "machine", de: "machine" },
   stateCode: "MD102",
   idBase: 8788500,
   slug: "/md-102",
@@ -26935,8 +26939,9 @@ const sc300: ExamConfig = {
   translations: {
     es: examTranslation(sc300Es),
     fr: examTranslation(sc300Fr),
+    de: examTranslation(sc300De),
   },
-  review: { es: "machine", fr: "machine" },
+  review: { es: "machine", fr: "machine", de: "machine" },
   stateCode: "SC300",
   idBase: 2601600,
   slug: "/microsoft-sc-300",
@@ -27301,8 +27306,9 @@ const dp700: ExamConfig = {
   translations: {
     es: examTranslation(dp700Es),
     fr: examTranslation(dp700Fr),
+    de: examTranslation(dp700De),
   },
-  review: { es: "machine", fr: "machine" },
+  review: { es: "machine", fr: "machine", de: "machine" },
   stateCode: "DP700",
   idBase: 8689000,
   slug: "/dp-700",

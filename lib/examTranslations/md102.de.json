@@ -1,0 +1,50 @@
+{
+  "landingPath": "/de/md-102-uebungstest",
+  "name": "Microsoft MD-102 Übungstest auf Deutsch",
+  "shortName": "MD-102",
+  "examLabel": "Microsoft-Prüfung MD-102",
+  "fullName": "Microsoft MD-102 · Geräteverwaltung mit Microsoft Intune",
+  "trainingSets": {
+    "1": {
+      "name": "Identitäten und Registrierung",
+      "weightLabel": "12 von 50 Fragen"
+    },
+    "2": {
+      "name": "Geräteverwaltung",
+      "weightLabel": "14 von 50 Fragen"
+    },
+    "3": {
+      "name": "Endpunktsicherheit und Updates",
+      "weightLabel": "9 von 50 Fragen"
+    },
+    "4": {
+      "name": "Apps bereitstellen und schützen",
+      "weightLabel": "9 von 50 Fragen"
+    },
+    "5": {
+      "name": "Automatisierung und Überwachung",
+      "weightLabel": "6 von 50 Fragen"
+    }
+  },
+  "categoryLabels": {
+    "md102Infrastructure": "Identitäten und Registrierung",
+    "md102Devices": "Geräteverwaltung",
+    "md102Protection": "Endpunktsicherheit und Updates",
+    "md102Applications": "Apps bereitstellen und schützen",
+    "md102Operations": "Automatisierung und Überwachung"
+  },
+  "copy": {
+    "guestPrompt": "um deinen Lernfortschritt für MD-102 zu speichern und falsch beantwortete Fragen zu wiederholen",
+    "trainingHeading": "Nach Themen üben",
+    "trainingSub": "Übe Entscheidungen in Intune nach Themen. Sieh dir deine Fehler an, bevor du zum nächsten Bereich wechselst.",
+    "testsHeading": "MD-102 · 50 Fragen pro Übungstest · Anzahl richtiger Antworten",
+    "heroSubs": [
+      "Beginne mit der Frage, wie Geräte in Microsoft Entra eingebunden und in Intune registriert werden.",
+      "Probiere nach dem ersten Thema einen Übungstest aus.",
+      "Vergleiche die Intune-Richtlinien, die du verwechselt hast.",
+      "Wiederhole vor dem nächsten Test das Thema mit den meisten Fehlern.",
+      "Alle Themen abgeschlossen. Sieh dir vor der Prüfung deine Fehler noch einmal an."
+    ],
+    "sourceLine": "Eigene Fragen von Tigertest auf Grundlage des Studienleitfadens zu MD-102 auf Microsoft Learn. Dein Ergebnis zeigt die Anzahl richtiger Antworten."
+  }
+}

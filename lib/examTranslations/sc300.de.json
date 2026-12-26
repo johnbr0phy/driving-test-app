@@ -1,0 +1,45 @@
+{
+  "landingPath": "/de/sc-300-uebungstest",
+  "name": "Microsoft SC-300 Übungstest auf Deutsch",
+  "shortName": "SC-300",
+  "examLabel": "Microsoft-Prüfung SC-300",
+  "fullName": "Microsoft SC-300 · Identitäts- und Zugriffsverwaltung mit Microsoft Entra",
+  "trainingSets": {
+    "1": {
+      "name": "Benutzeridentitäten verwalten",
+      "weightLabel": "12 von 50 Fragen"
+    },
+    "2": {
+      "name": "Authentifizierung und Zugriff",
+      "weightLabel": "14 von 50 Fragen"
+    },
+    "3": {
+      "name": "Workloadidentitäten",
+      "weightLabel": "12 von 50 Fragen"
+    },
+    "4": {
+      "name": "Identitätsgovernance",
+      "weightLabel": "12 von 50 Fragen"
+    }
+  },
+  "categoryLabels": {
+    "sc300Usr": "Benutzeridentitäten verwalten",
+    "sc300Aut": "Authentifizierung und Zugriff",
+    "sc300App": "Workloadidentitäten",
+    "sc300Gov": "Identitätsgovernance"
+  },
+  "copy": {
+    "guestPrompt": "um deinen Lernfortschritt für SC-300 zu speichern und falsch beantwortete Fragen zu wiederholen",
+    "trainingHeading": "Nach Themen üben",
+    "trainingSub": "Übe vier Themen zu Microsoft Entra. Falsch beantwortete Fragen kommen wieder, bis du sie sicher beherrschst.",
+    "testsHeading": "SC-300 · 50 Fragen pro Übungstest · Anzahl richtiger Antworten",
+    "heroSubs": [
+      "Beginne mit der Verwaltung von Benutzeridentitäten und probiere danach einen gemischten Test aus.",
+      "Prüfe zuerst, wer Zugriff benötigt.",
+      "Vergleiche die Berechtigungen der Anwendung mit denen des Benutzers.",
+      "Sieh dir vor dem nächsten Test deine Fehler an.",
+      "Alle vier Themen und Tests abgeschlossen. Schau dir deine Ergebnisse an."
+    ],
+    "sourceLine": "Eigene Fragen von Tigertest auf Grundlage des Studienleitfadens zu SC-300 auf Microsoft Learn. Dein Ergebnis zeigt die Anzahl richtiger Antworten."
+  }
+}

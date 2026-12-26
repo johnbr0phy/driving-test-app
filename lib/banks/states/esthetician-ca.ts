@@ -3,9 +3,10 @@ import { Question } from "@/types";
 import questions from "@/data/esthetician-ca-questions.json";
 import es from "@/i18n/esthetician-ca/es.json";
 import ko from "@/i18n/esthetician-ca/ko.json";
+import zh from "@/i18n/esthetician-ca/zh.json";
 import national from "@/data/universal/shared/esthetician-questions.json";
 import list from "@/data/universal/esthetician-ca.json";
 import { withUniversal } from "@/lib/stateUniversal";
 import { registerExamBanks } from "@/lib/examData";
 
-registerExamBanks({ "esthetician-ca": withUniversal(questions as Question[], national as Question[], list, "CA", {"state":"ESTHCA-","national":"ESTH-"}) }, { "esthetician-ca": { es, ko } });
+registerExamBanks({ "esthetician-ca": withUniversal(questions as Question[], national as Question[], list, "CA", {"state":"ESTHCA-","national":"ESTH-"}) }, { "esthetician-ca": { es, ko, zh } });

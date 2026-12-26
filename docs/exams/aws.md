@@ -3,3 +3,5 @@
 Simplified Chinese practice uses the existing `zh` locale. [AWS lists Simplified Chinese for CLF-C02](https://aws.amazon.com/certification/certified-cloud-practitioner/). The noindex landing at `/zh/moni-kaoshi/aws-cloud-practitioner` links to `?lang=zh` and uses guest questions outside Test 2. The split drills still select on the original skill identifiers.
 
 [AWS lists Korean as an exam language](https://aws.amazon.com/certification/certified-cloud-practitioner/). Korean practice uses the same 200 question IDs, skill filters, scoring and Premium restrictions as English. The Korean landing at `/ko/moui-gosa/clf-c02` stays out of search and samples only guest questions outside Test 2.
+
+- Arabic practice at `/ar/aws-cloud-practitioner` uses the full English bank with an Arabic overlay, the original grading and access rules, and guest-only samples. [AWS lists Arabic for AWS Cloud Practitioner (CLF-C02)](https://docs.aws.amazon.com/aws-certification/latest/arabic-exams/arabic-exams.html). The landing stays noindex.

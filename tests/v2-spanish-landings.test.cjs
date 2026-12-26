@@ -296,6 +296,16 @@ for (const [examId, language, expectedPath, landing] of [
   ["prince2", "zh", "/zh/moni-kaoshi/prince2-7-foundation", require("../app/zh/moni-kaoshi/prince2-7-foundation/page.tsx")],
   ["aws", "zh", "/zh/moni-kaoshi/aws-cloud-practitioner", require("../app/zh/moni-kaoshi/aws-cloud-practitioner/page.tsx")],
   ["sc900", "zh", "/zh/moni-kaoshi/sc-900", require("../app/zh/moni-kaoshi/sc-900/page.tsx")],
+  ["dp900", "ar", "/ar/dp-900", require("../app/ar/dp-900/page.tsx")],
+  ["pl900", "ar", "/ar/pl-900", require("../app/ar/pl-900/page.tsx")],
+  ["capm", "ar", "/ar/capm", require("../app/ar/capm/page.tsx")],
+  ["pmp", "ar", "/ar/pmp", require("../app/ar/pmp/page.tsx")],
+  ["aws", "ar", "/ar/aws-cloud-practitioner", require("../app/ar/aws-cloud-practitioner/page.tsx")],
+  ["awsaif", "ar", "/ar/aws-ai-practitioner", require("../app/ar/aws-ai-practitioner/page.tsx")],
+  ["pmiacp", "ar", "/ar/pmi-acp", require("../app/ar/pmi-acp/page.tsx")],
+  ["az900", "ar", "/ar/az-900", require("../app/ar/az-900/page.tsx")],
+  ["sc900", "ar", "/ar/sc-900", require("../app/ar/sc-900/page.tsx")],
+  ["ai901", "ar", "/ar/ai-901", require("../app/ar/ai-901/page.tsx")],
 ]) test(`the ${examId} ${language} landing starts localized practice and uses only free questions`, async () => {
   const exam = getExamV2(examId);
   const path = landingIn(getCatalogEntry(exam.id), language);
@@ -304,6 +314,7 @@ for (const [examId, language, expectedPath, landing] of [
   assert.ok(isHeld(path));
   assert.equal(landing.metadata.robots.index, false);
   const tree = await landing.default();
+  if (language === "ar") assert.equal(tree.props.dir, "rtl");
   const nodes = elements(tree);
   const hero = nodes.find(e => e.type === ExamLandingHeroClient).props;
   const cta = nodes.find(e => e.type === ExamLandingCTA).props;

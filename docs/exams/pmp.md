@@ -4,4 +4,6 @@ German practice at `/de/pmp-uebungstest` preserves English IDs, scoring and acce
 
 Japanese practice at `/jp/pmp` shares English question IDs, grading and access. [PMI](https://www.pmi.org/certifications/project-management-pmp) lists Japanese for PMP. The landing remains on index hold.
 
+- Arabic practice at `/ar/pmp` uses the full English bank with an Arabic overlay, the original grading and access rules, and guest-only samples. [PMI lists Arabic for PMP](https://www.pmi.org/certifications/project-management-pmp). The landing stays noindex.
+
 [PMI lists Simplified Chinese for PMP](https://www.pmi.org/-/media/pmi/documents/public/pdf/certifications/generic-certification-handbook.pdf#page=7). The noindex landing at `/zh/moni-kaoshi/pmp` starts `?lang=zh` practice. Only guest questions outside Test 2 appear in samples.

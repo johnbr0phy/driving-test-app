@@ -76,15 +76,18 @@ test("French overlays preserve redactions and grading and cannot inherit Spanish
   assert.throws(() => translatedBank("mapgrowth", base, overlay, "fr"), /Missing/);
 });
 
-test("Simplified Chinese practice retains progress, grading and access when returning to English", async () => {
+for (const [language, exams] of [
+  ["zh", ["az900", "sc900", "awsaif", "awssap", "ai901", "capm", "pmiacp", "pmp", "cism", "itil", "prince2", "aws"]],
+  ["ar", ["az900", "pmiacp", "awsaif", "aws", "pmp", "capm", "pl900", "dp900", "sc900", "ai901"]],
+]) test(`${language} practice retains progress, grading and access when returning to English`, async () => {
   const { createSession, scoreSession } = require("../lib/v2/session.ts");
   const { drillQuestions } = require("../lib/v2/training.ts");
   const index = bank => new Map(bank.questions.map(q => [q.id, q]));
-  for (const id of ["az900", "sc900", "awsaif", "awssap", "ai901", "capm", "pmiacp", "pmp", "cism", "itil", "prince2", "aws"]) {
+  for (const id of exams) {
     const exam = getExamV2(id);
     for (const paid of [false, true]) {
-      const bank = await getV2BankForAccess(exam, paid, "zh");
-      const localized = localizeV2(exam, bank.localizedCopy.copy, "zh");
+      const bank = await getV2BankForAccess(exam, paid, language);
+      const localized = localizeV2(exam, bank.localizedCopy.copy, language);
       const base = await getV2BankForAccess(exam, paid, "en");
       assert.deepEqual(localized.premium.lockedTests, exam.premium.lockedTests);
       assert.deepEqual(localized.premium.lockedDrills, exam.premium.lockedDrills);
@@ -101,8 +104,8 @@ test("Simplified Chinese practice retains progress, grading and access when retu
         assert.equal(stage.questionIds.length, exam.sections[0].modules[0].questionCount);
         const questions = index(bank);
         for (const key of stage.questionIds) {
-          const q = questions.get(key);
-          stage.answers[key] = q.format === "numeric" ? q.numeric.answers[0] : q.correct;
+          const question = questions.get(key);
+          stage.answers[key] = question.format === "numeric" ? question.numeric.answers[0] : question.correct;
         }
         const saved = JSON.parse(JSON.stringify(session));
         const result = scoreSession(localized, session, questions);
@@ -128,4 +131,19 @@ test("German PMP serves each case study only with its accessible module", async 
     assert.equal(full.questions.filter(q => q.stimulusId === id).length, 5);
     assert.equal(guest.questions.filter(q => q.stimulusId === id).length, id === "PMP-CS1" ? 5 : 0);
   }
+});
+
+test("Arabic V2 controls cover all screen groups without replacing the English labels", () => {
+  const { v2Ui } = require("../lib/v2/ui/registry.ts");
+  const { AR } = require("../lib/v2/ui/ar.ts");
+  const english = v2Ui("en");
+  function compare(base, translated) {
+    for (const [key, value] of Object.entries(base)) {
+      assert.equal(typeof translated[key], typeof value, key);
+      if (typeof value === "object") compare(value, translated[key]);
+    }
+  }
+  compare(english, AR);
+  assert.equal(v2Ui("ar").common.next, "التالي");
+  assert.equal(v2Ui("en").common.next, "Next");
 });

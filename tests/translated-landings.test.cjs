@@ -127,7 +127,7 @@ test("Canadian citizenship and Arabic practice samples and Quiz answers use gues
       if (found) return found;
     }
   };
-  for (const [id, lang] of [["cacit", "en"], ["cacit", "fr"], ["cabc", "ar"], ["aunsw", "ar"], ["caab", "ar"], ["auvic", "ar"], ["nyctlc", "ar"], ["nzroad", "en"], ["nzroad", "ar"], ["ai200", "ar"]]) {
+  for (const [id, lang] of [["cacit", "en"], ["cacit", "fr"], ["cabc", "ar"], ["aunsw", "ar"], ["caab", "ar"], ["auvic", "ar"], ["nyctlc", "ar"], ["nzroad", "en"], ["nzroad", "ar"], ["cam1", "ar"], ["ai200", "ar"]]) {
     const exam = EXAMS.find(e => e.id === id);
     const path = landingIn(getCatalogEntry(exam.id), lang);
     const page = require("../app" + path + "/page.tsx").default();

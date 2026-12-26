@@ -36,6 +36,7 @@ export const HELD_FROM_INDEX: readonly string[] = [
   "/ar/az-900",
   "/ar/sc-900",
   "/ar/ai-901",
+  "/ar/ontario-m1-practice-test",
   "/ar/ai-200-practice-test",
   "/fr/examen-blanc/ai-200",
   "/fr/examen-blanc/pl-300",

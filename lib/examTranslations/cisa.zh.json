@@ -1,0 +1,51 @@
+{
+  "landingPath": "/zh/moni-kaoshi/cisa",
+  "name": "CISA 简体中文模拟考试",
+  "shortName": "CISA",
+  "examLabel": "CISA 考试",
+  "fullName": "ISACA 注册信息系统审计师（CISA）",
+  "trainingSets": {
+    "1": {
+      "name": "审计流程",
+      "weightLabel": "每套 50 题中占 9 题"
+    },
+    "2": {
+      "name": "IT 治理与管理",
+      "weightLabel": "每套 50 题中占 9 题"
+    },
+    "3": {
+      "name": "采购与开发",
+      "weightLabel": "每套 50 题中占 6 题"
+    },
+    "4": {
+      "name": "运营与韧性",
+      "weightLabel": "每套 50 题中占 13 题"
+    },
+    "5": {
+      "name": "信息资产保护",
+      "weightLabel": "每套 50 题中占 13 题"
+    }
+  },
+  "categoryLabels": {
+    "cisaAudit": "信息系统审计流程",
+    "cisaGovernance": "IT 治理与管理",
+    "cisaAcquisition": "信息系统采购、开发与实施",
+    "cisaOperations": "信息系统运营与业务韧性",
+    "cisaProtection": "信息资产保护"
+  },
+  "copy": {
+    "guestPrompt": "以保存 CISA 练习进度并跟踪每道错题",
+    "trainingHeading": "按领域练习",
+    "trainingSub": "五组练习分别对应 CISA 的五个工作领域。作答后立即查看反馈，错题会重复出现，直到你掌握为止。",
+    "testsHeading": "模拟考试 · 每套 50 题，按正式考试的领域权重分配，备考参考线为 70%",
+    "heroSubs": [
+      "五组分领域练习，四套模拟试卷。运营与韧性、信息资产保护这两个领域的题量最多。",
+      "掌握各组练习后，做一套模拟试卷。",
+      "继续努力，做一套模拟试卷检验备考情况。",
+      "复习错题，再重做未通过的试卷。",
+      "全部完成！可以预约 CISA 考试了。"
+    ],
+    "sourceLine": "Tigertest 根据 ISACA 于 2024 年 8 月生效的 CISA 工作领域大纲编写原创练习题。每套 50 题，各领域权重与正式考试一致。Tigertest 与 ISACA 无隶属关系。"
+  },
+  "locale": "zh-Hans"
+}

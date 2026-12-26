@@ -1,0 +1,1602 @@
+{
+  "DP700-MGT-001": {
+    "question": "某工作区将 Spark 作业的最长运行时间设为 2 小时。一个笔记本和一个湖屋表维护作业都已运行超过 2 小时。哪项任务会被终止？",
+    "optionA": "仅笔记本运行",
+    "optionB": "仅表维护作业",
+    "optionC": "两项都会",
+    "optionD": "两项都不会",
+    "explanation": "此设置会终止用户提交的作业，例如运行笔记本或 Spark 作业定义。湖屋表维护等由系统管理的作业会一直运行到完成。"
+  },
+  "DP700-MGT-002": {
+    "question": "按默认设置，Fabric 中最多有多少个笔记本可以共享一个高并发 Spark 会话？",
+    "optionA": "3 个",
+    "optionB": "5 个",
+    "optionC": "10 个",
+    "optionD": "50 个",
+    "explanation": "默认情况下，最多有 5 个笔记本可以共享一个高并发会话。只有在环境中调高 spark.highConcurrency.max 后，上限才能达到 50 个。"
+  },
+  "DP700-MGT-003": {
+    "question": "某工作区将 OneLake 诊断事件发送到湖屋。该湖屋与工作区必须使用相同的什么？",
+    "optionA": "域",
+    "optionB": "工作区",
+    "optionC": "容量",
+    "optionD": "Git 分支",
+    "explanation": "接收 OneLake 诊断事件的湖屋必须与产生这些事件的工作区位于同一容量中，无需位于该工作区或其所属的域中。"
+  },
+  "DP700-MGT-004": {
+    "question": "在 Fabric 的 Git 集成中，使用“分支到其他工作区”功能所需的最低工作区角色是什么？",
+    "optionA": "查看者",
+    "optionB": "成员",
+    "optionC": "管理员",
+    "optionD": "参与者",
+    "explanation": "参与者及以上角色都可以将分支创建到其他工作区。分支操作中，需要工作区管理员角色的是“签出新分支”。"
+  },
+  "DP700-MGT-005": {
+    "question": "目标阶段已有一个项，与待部署项的名称、类型和所在文件夹相同，但两者未配对。部署时会发生什么？",
+    "optionA": "创建重复副本",
+    "optionB": "覆盖目标项",
+    "optionC": "因配对错误而停止",
+    "optionD": "跳过该项",
+    "explanation": "即使名称、类型和文件夹都相同，未配对的项也不会被覆盖。部署会在目标阶段创建重复副本。"
+  },
+  "DP700-MGT-006": {
+    "question": "某笔记本已部署到测试阶段，现为其添加默认湖屋规则。保存规则后，笔记本会使用哪个湖屋？",
+    "optionA": "沿用当前湖屋，直到下次运行笔记本",
+    "optionB": "沿用当前湖屋，直到下次部署到测试阶段",
+    "optionC": "立即使用规则指定的湖屋",
+    "optionD": "所有者批准后使用规则指定的湖屋",
+    "explanation": "仅保存部署规则不会产生任何更改。下次向该规则所属的阶段部署内容时，规则才会生效。"
+  },
+  "DP700-MGT-007": {
+    "question": "在 Fabric 工作区中，交互式 Spark 笔记本会话的默认过期时间是多久？",
+    "optionA": "2 分钟",
+    "optionB": "10 分钟",
+    "optionC": "20 分钟",
+    "optionD": "60 分钟",
+    "explanation": "交互式 Spark 会话默认在 20 分钟后过期。2 分钟是自定义池的默认自动暂停等待时间。"
+  },
+  "DP700-MGT-008": {
+    "question": "工作区管理员无法创建自定义 Spark 池。谁需要先更改哪项设置？",
+    "optionA": "Fabric 管理员启用自定义工作区池",
+    "optionB": "容量管理员关闭入门池",
+    "optionC": "Fabric 管理员关闭入门池",
+    "optionD": "容量管理员启用自定义工作区池",
+    "explanation": "容量管理员必须先在容量的 Spark 计算设置中启用“自定义工作区池”，工作区管理员才能创建自定义池。"
+  },
+  "DP700-MGT-009": {
+    "question": "按默认设置，自定义 Spark 池空闲多久后会自动暂停？",
+    "optionA": "2 分钟",
+    "optionB": "1 分钟",
+    "optionC": "5 分钟",
+    "optionD": "20 分钟",
+    "explanation": "自定义 Spark 池默认在空闲 2 分钟后自动暂停。20 分钟是交互式会话的默认过期时间。"
+  },
+  "DP700-MGT-010": {
+    "question": "团队正在配置 Fabric 自定义 Spark 池的规模。一个池最多可以有多少个节点？",
+    "optionA": "50 个",
+    "optionB": "200 个",
+    "optionC": "100 个",
+    "optionD": "500 个",
+    "explanation": "一个自定义 Spark 池最多可以配置 200 个节点。"
+  },
+  "DP700-MGT-011": {
+    "question": "Fabric 的 Spark 入门池使用哪种大小的节点？",
+    "optionA": "小型",
+    "optionB": "大型",
+    "optionC": "中型",
+    "optionD": "特大型",
+    "explanation": "Spark 入门池使用中型节点。团队如果需要其他大小的节点，可以创建自定义 Spark 池。"
+  },
+  "DP700-MGT-012": {
+    "question": "两个笔记本以同一用户身份运行，且 Spark 计算设置相同。要共享一个高并发会话，还有哪一项必须相同？",
+    "optionA": "笔记本语言",
+    "optionB": "工作区文件夹",
+    "optionC": "敏感度标签",
+    "optionD": "默认湖屋",
+    "explanation": "笔记本以同一用户身份运行、使用同一个默认湖屋且 Spark 计算设置相同时，才能共享高并发会话。"
+  },
+  "DP700-MGT-013": {
+    "question": "Apache Airflow 作业的入门池空闲多久后会关闭？",
+    "optionA": "20 分钟",
+    "optionB": "5 分钟",
+    "optionC": "30 分钟",
+    "optionD": "120 分钟",
+    "explanation": "Apache Airflow 作业的入门池会在空闲 20 分钟后关闭。自定义池则会一直运行，直到手动暂停。"
+  },
+  "DP700-MGT-014": {
+    "question": "为自定义 Apache Airflow 池增加一个节点后，池中可以多运行多少个工作进程？",
+    "optionA": "1 个",
+    "optionB": "3 个",
+    "optionC": "2 个",
+    "optionD": "5 个",
+    "explanation": "自定义 Apache Airflow 池每增加一个节点，就能多运行 3 个工作进程。"
+  },
+  "DP700-MGT-015": {
+    "question": "谁可以重命名 Fabric 域或为其添加其他域管理员？",
+    "optionA": "域管理员",
+    "optionB": "域参与者",
+    "optionC": "Fabric 管理员",
+    "optionD": "容量管理员",
+    "explanation": "域管理员不能删除域、重命名域，也不能添加或移除其他域管理员。这些操作需要 Fabric 管理员执行。"
+  },
+  "DP700-MGT-016": {
+    "question": "将某个域设为用户的默认域后，该用户的哪些工作区会被分配到这个域？",
+    "optionA": "仅新建的工作区",
+    "optionB": "仅尚未分配域的工作区",
+    "optionC": "所有现有和新建的工作区",
+    "optionD": "尚未分配域的工作区和新建的工作区",
+    "explanation": "已分配域的工作区会保留原来的域。尚未分配域的工作区以及用户以后创建的工作区都会被分配到默认域。"
+  },
+  "DP700-MGT-017": {
+    "question": "在 Fabric 中，谁负责管理子域？",
+    "optionA": "父域管理员",
+    "optionB": "子域自己的管理员",
+    "optionC": "父域参与者",
+    "optionD": "子域内各工作区的管理员",
+    "explanation": "子域没有自己的域管理员，由其父域的管理员负责管理。"
+  },
+  "DP700-MGT-018": {
+    "question": "谁可以将 Fabric 工作区连接到 Git 存储库？",
+    "optionA": "工作区成员或管理员",
+    "optionB": "仅工作区管理员",
+    "optionC": "工作区参与者及以上角色",
+    "optionD": "对存储库有写入权限的任何用户",
+    "explanation": "只有工作区管理员可以将工作区连接到 Git 存储库或断开连接。"
+  },
+  "DP700-MGT-019": {
+    "question": "在 Fabric 的 Git 集成中，“更新”会将哪些内容同步到工作区？",
+    "optionA": "整个分支的指定提交版本",
+    "optionB": "所选项的最新提交版本",
+    "optionC": "整个分支的最新提交版本",
+    "optionD": "所选项的指定提交版本",
+    "explanation": "“更新”会将整个分支同步到最新提交的版本。提交和撤销时可以选择项，更新时不能。"
+  },
+  "DP700-MGT-020": {
+    "question": "用户将已连接 Git 的 Fabric 工作区切换到另一个分支。工作区中的项会怎样？",
+    "optionA": "与该分支的内容合并",
+    "optionB": "与新项并存",
+    "optionC": "移到新的工作区",
+    "optionD": "被该分支的内容覆盖",
+    "explanation": "切换分支时，所选分支的内容会覆盖工作区中的所有项。"
+  },
+  "DP700-MGT-021": {
+    "question": "团队尝试将多个 Fabric 工作区连接到 Git。哪个工作区会被拒绝连接？",
+    "optionA": "安装了模板应用的工作区",
+    "optionB": "已分配到某个域的工作区",
+    "optionC": "具有自定义 Spark 池的工作区",
+    "optionD": "用作管道阶段的工作区",
+    "explanation": "安装了模板应用的工作区无法连接到 Git。“我的工作区”也无法连接。"
+  },
+  "DP700-MGT-022": {
+    "question": "Fabric 部署管道可以包含多少个阶段？",
+    "optionA": "2 至 20 个",
+    "optionB": "2 至 10 个",
+    "optionC": "3 至 10 个",
+    "optionD": "3 至 20 个",
+    "explanation": "部署管道可以包含 2 至 10 个阶段。"
+  },
+  "DP700-MGT-023": {
+    "question": "创建部署管道时设有四个阶段。根据 Microsoft 关于部署过程的文档，之后可以更改阶段数量还是阶段名称？",
+    "optionA": "只能更改名称",
+    "optionB": "只能更改数量",
+    "optionC": "两者都不能更改",
+    "optionD": "两者都能更改",
+    "explanation": "阶段的数量和名称是固定的。管道创建后，两者都不能更改。"
+  },
+  "DP700-MGT-024": {
+    "question": "部署管道将语义模型从开发阶段部署到测试阶段。哪些内容会复制到测试阶段？",
+    "optionA": "模型定义和数据",
+    "optionB": "仅模型数据，不含定义",
+    "optionC": "指向开发阶段模型的链接",
+    "optionD": "仅模型定义，不含数据",
+    "explanation": "部署只会复制项的定义，不会复制数据。因此，部署后需要刷新目标阶段的语义模型。"
+  },
+  "DP700-MGT-025": {
+    "question": "在 Fabric 部署管道中，一次最多可以部署多少个项？",
+    "optionA": "300 个",
+    "optionB": "100 个",
+    "optionC": "500 个",
+    "optionD": "1,000 个",
+    "explanation": "一次部署最多可以部署 300 个项。"
+  },
+  "DP700-MGT-026": {
+    "question": "待部署的项依赖另一个项，但目标阶段和本次部署中都没有该依赖项。结果会怎样？",
+    "optionA": "部署时跳过该项",
+    "optionB": "部署失败",
+    "optionC": "部署时添加缺少的项",
+    "optionD": "部署等待批准",
+    "explanation": "如果某个项依赖的另一个项既不在目标阶段中，也不在本次部署范围内，部署就会失败。"
+  },
+  "DP700-MGT-027": {
+    "question": "部署规则可以为目标阶段的笔记本设置什么？",
+    "optionA": "附加的环境",
+    "optionB": "Spark 池大小",
+    "optionC": "默认湖屋",
+    "optionD": "运行计划",
+    "explanation": "笔记本可用的规则类型是默认湖屋规则，用于指定目标阶段中该笔记本的默认湖屋。"
+  },
+  "DP700-MGT-028": {
+    "question": "取消工作区与部署管道某个阶段的关联后，该阶段会丢失什么？",
+    "optionA": "工作区中的项",
+    "optionB": "Git 连接和分支",
+    "optionC": "工作区角色分配",
+    "optionD": "部署历史记录和规则",
+    "explanation": "取消工作区分配后，该阶段的部署历史记录和已配置的规则会丢失。"
+  },
+  "DP700-SEC-001": {
+    "question": "用户仅具有工作区查看者角色，没有单独授予的项权限。该用户可以通过哪种方式读取湖屋数据？",
+    "optionA": "在 SQL 终结点上使用 T-SQL",
+    "optionB": "在笔记本中使用 Spark",
+    "optionC": "使用 OneLake API",
+    "optionD": "使用 Spark 作业定义",
+    "explanation": "查看者可以通过 SQL 终结点使用 T-SQL 读取湖屋和仓库中的数据。通过 OneLake API 和 Spark 读取数据需要参与者或更高角色。"
+  },
+  "DP700-SEC-002": {
+    "question": "启用了行级安全筛选策略后，Fabric 仓库中某张表的所有者查询该表。会返回哪些行？",
+    "optionA": "表中的所有行",
+    "optionB": "谓词允许的行",
+    "optionC": "不返回任何行",
+    "optionD": "所有行，但部分列被掩码处理",
+    "explanation": "仓库的行级安全策略也会对 dbo 用户、db_owner 成员和表所有者筛选行。表的所有权不能绕过谓词。"
+  },
+  "DP700-SEC-003": {
+    "question": "对电话号码 555.123.1234 应用掩码 partial(1,\"XXXXXXX\",0) 后，会显示什么？",
+    "optionA": "XXXXXXX4",
+    "optionB": "5XXXXXXX4",
+    "optionC": "5XXXXXXX",
+    "optionD": "555XXXXXXX",
+    "explanation": "第一个参数表示保留开头的一个字符，接着插入填充字符串，最后一个参数表示不保留末尾的任何字符。结果为 5XXXXXXX。"
+  },
+  "DP700-SEC-004": {
+    "question": "用户在同一湖屋中属于两个 OneLake 安全角色。这两个角色的访问权限如何组合？",
+    "optionA": "取两个角色权限的交集",
+    "optionB": "仅应用先创建的角色",
+    "optionC": "仅应用后创建的角色",
+    "optionD": "取两个角色权限的并集",
+    "explanation": "在同一个角色内，对象、行和列规则取交集。对于多个角色，OneLake 将各角色的结果取并集，采用限制最少的方式。"
+  },
+  "DP700-SEC-005": {
+    "question": "修改 OneLake 安全角色定义后，大约需要多久才能生效？",
+    "optionA": "5 分钟",
+    "optionB": "30 秒",
+    "optionC": "2 小时",
+    "optionD": "24 小时",
+    "explanation": "Microsoft 给出的角色定义更改生效时间约为 5 分钟。2 小时指的是撤销项权限后，更改对已登录用户生效可能需要的时间。"
+  },
+  "DP700-SEC-006": {
+    "question": "按照 Fabric 的认可机制，谁可以对项进行认证？",
+    "optionA": "对该项有写入权限的任何用户",
+    "optionB": "Fabric 管理员指定的用户",
+    "optionC": "该工作区的任何成员",
+    "optionD": "该项的所有者",
+    "explanation": "任何具有项写入权限的用户都可以推广该项，任何用户都可以请求认证。只有 Fabric 管理员指定的用户才能执行认证。"
+  },
+  "DP700-SEC-007": {
+    "question": "哪些工作区角色可以将用户以成员身份添加到工作区？",
+    "optionA": "仅管理员",
+    "optionB": "管理员、成员和参与者",
+    "optionC": "管理员和成员",
+    "optionD": "全部四种工作区角色",
+    "explanation": "成员和管理员都可以添加成员及角色级别较低的用户，参与者则不能。添加另一名管理员需要管理员角色。"
+  },
+  "DP700-SEC-008": {
+    "question": "用户属于多个组，各组在同一工作区中具有不同的角色。该用户最终具有什么权限级别？",
+    "optionA": "这些角色中的最低权限级别",
+    "optionB": "最新创建的组对应的权限级别",
+    "optionC": "人数最多的组对应的权限级别",
+    "optionD": "这些角色中的最高权限级别",
+    "explanation": "当用户属于多个组时，其权限级别为这些组的角色所提供的最高级别。"
+  },
+  "DP700-SEC-009": {
+    "question": "与用户共享湖屋时未勾选额外权限，因此用户仅获得“读取”(Read) 权限。根据 Microsoft 的 Fabric 权限模型文档，用户可以通过哪些途径读取湖屋中的数据？",
+    "optionA": "SQL 和 OneLake 都不行",
+    "optionB": "仅 SQL",
+    "optionC": "仅 OneLake",
+    "optionD": "SQL 和 OneLake 都可以",
+    "explanation": "共享时默认授予项的 Read 权限。仅凭此权限，接收者无法通过 SQL 或 OneLake 访问底层数据。"
+  },
+  "DP700-SEC-010": {
+    "question": "撤销已登录用户对某个项的访问权限后，最长可能需要多久才能生效？",
+    "optionA": "15 分钟",
+    "optionB": "2 小时",
+    "optionC": "1 小时",
+    "optionD": "24 小时",
+    "explanation": "对于已登录的用户，撤销项权限后最多可能需要 2 小时才能生效。"
+  },
+  "DP700-SEC-011": {
+    "question": "Fabric 有四种工作区角色。其中多少种可以取消管道运行，多少种可以查看运行输出？",
+    "optionA": "2 种可取消，4 种可查看",
+    "optionB": "3 种可取消，3 种可查看",
+    "optionC": "3 种可取消，4 种可查看",
+    "optionD": "2 种可取消，3 种可查看",
+    "explanation": "管理员、成员和参与者都能执行或取消管道。查看者能查看管道和笔记本的运行输出，但不能执行或取消运行。"
+  },
+  "DP700-SEC-012": {
+    "question": "在 Direct Lake 报表所用的 SQL 分析终结点中定义了行级安全性。报表查询会怎样？",
+    "optionA": "保持 Direct Lake 模式",
+    "optionB": "切换到导入模式",
+    "optionC": "在删除策略前一直失败",
+    "optionD": "回退到 DirectQuery 模式",
+    "explanation": "在 SQL 分析终结点中定义行级或对象级安全性后，Direct Lake 查询会自动回退到 DirectQuery 模式。"
+  },
+  "DP700-SEC-013": {
+    "question": "创建安全策略时设置了 SCHEMABINDING = OFF。用户查询该表还需要什么权限？",
+    "optionA": "对谓词函数的 SELECT 或 EXECUTE 权限",
+    "optionB": "对安全策略的 ALTER 或 CONTROL 权限",
+    "optionC": "对架构的 VIEW DEFINITION 权限",
+    "optionD": "对受筛选列的 UNMASK 权限",
+    "explanation": "设置 SCHEMABINDING = OFF 时，用户需要对谓词函数具有 SELECT 或 EXECUTE 权限。采用默认值 ON 时，会跳过这些权限检查。"
+  },
+  "DP700-SEC-014": {
+    "question": "湖屋的 SQL 分析终结点不允许执行哪条语句？",
+    "optionA": "CREATE SCHEMA",
+    "optionB": "CREATE TABLE",
+    "optionC": "CREATE FUNCTION",
+    "optionD": "CREATE SECURITY POLICY",
+    "explanation": "湖屋的 SQL 分析终结点不允许执行 CREATE TABLE，但允许执行 CREATE SCHEMA、CREATE FUNCTION 和 CREATE SECURITY POLICY。"
+  },
+  "DP700-SEC-015": {
+    "question": "哪条 T-SQL 语句可以将 Fabric 仓库用户的访问范围限制在表中的指定列？",
+    "optionA": "带筛选器的 CREATE SECURITY POLICY",
+    "optionB": "带 ADD MASKED 的 ALTER COLUMN",
+    "optionC": "带列列表的 GRANT SELECT",
+    "optionD": "带列列表的 CREATE ROLE",
+    "explanation": "要设置列级安全性，可在 GRANT SELECT 语句中列出允许访问的列。此后，该用户执行 SELECT * 会因无权访问未列出的列而失败。"
+  },
+  "DP700-SEC-016": {
+    "question": "工作区参与者默认可以在 Fabric 仓库中看到未经掩码处理的数据。他们对仓库具有什么权限？",
+    "optionA": "ALTER ANY MASK",
+    "optionB": "VIEW DEFINITION",
+    "optionC": "SELECT",
+    "optionD": "CONTROL",
+    "explanation": "按系统设计，工作区管理员、成员和参与者都对仓库具有 CONTROL 权限，因此默认能看到未经掩码处理的数据。"
+  },
+  "DP700-SEC-017": {
+    "question": "对地址 anna@contoso.org 应用 email() 掩码后，会显示什么？",
+    "optionA": "aXXX@XXXX.com",
+    "optionB": "aXXX@XXXX.org",
+    "optionC": "XXXX@contoso.org",
+    "optionD": "aXXX@contoso.com",
+    "explanation": "email() 掩码保留地址的首字母，并使用固定的 .com 后缀，显示为 aXXX@XXXX.com。"
+  },
+  "DP700-SEC-018": {
+    "question": "哪种列数据类型可以使用 random() 掩码函数？",
+    "optionA": "varchar",
+    "optionB": "int",
+    "optionC": "date",
+    "optionD": "uniqueidentifier",
+    "explanation": "random() 掩码适用于数值类型，会将原值替换为指定范围内的随机值。"
+  },
+  "DP700-SEC-019": {
+    "question": "对 date 类型的列应用 default() 掩码后，会显示什么？",
+    "optionA": "1970-01-01",
+    "optionB": "0001-01-01",
+    "optionC": "1900-01-01",
+    "optionD": "XXXX",
+    "explanation": "对于日期和时间类型，default() 掩码会显示 1900-01-01。对于字符串类型，则会显示 XXXX。"
+  },
+  "DP700-SEC-020": {
+    "question": "用户只能看到经过掩码处理的工资。在工资列上使用 WHERE 子句时，比较的是哪些值？",
+    "optionA": "经过掩码处理的值",
+    "optionB": "每行都按 NULL 比较",
+    "optionC": "每行使用一个随机值",
+    "optionD": "真实值",
+    "explanation": "WHERE 子句仍然根据真实值进行筛选，因此用户有可能推断出真实值。仅靠掩码不能防止这种推断。"
+  },
+  "DP700-SEC-021": {
+    "question": "在 OneLake 安全性中可以创建哪些类型的角色？",
+    "optionA": "授予角色",
+    "optionB": "拒绝角色",
+    "optionC": "授予角色和拒绝角色",
+    "optionD": "所有者角色和读取者角色",
+    "explanation": "OneLake 安全性有授予角色，没有拒绝角色。默认拒绝访问，因此在角色授予相应权限之前，用户无法访问数据。"
+  },
+  "DP700-SEC-022": {
+    "question": "授予 ReadWrite 权限的 OneLake 安全角色不能包含哪一项？",
+    "optionA": "作为成员的 Entra 安全组",
+    "optionB": "行级安全规则",
+    "optionC": "Files 下的文件夹",
+    "optionD": "多张表",
+    "explanation": "授予 ReadWrite 权限的 OneLake 安全角色不能包含行级或列级安全限制。"
+  },
+  "DP700-SEC-023": {
+    "question": "新建湖屋的 OneLake 安全角色 DefaultReader 涵盖哪些用户？",
+    "optionA": "具有 Read 权限的用户",
+    "optionB": "具有 ReadData 权限的用户",
+    "optionC": "具有 ReadAll 权限的用户",
+    "optionD": "具有 Reshare 权限的用户",
+    "explanation": "新建湖屋会获得一个 DefaultReader 角色，该角色向所有具有 ReadAll 权限的用户授予 Read 权限。"
+  },
+  "DP700-SEC-024": {
+    "question": "按默认设置，OneLake 内部的快捷方式使用哪个标识访问其在 OneLake 中的目标？",
+    "optionA": "快捷方式创建者的标识",
+    "optionB": "工作区自身的标识",
+    "optionC": "已存储的服务主体",
+    "optionD": "发起调用的用户的标识",
+    "explanation": "从 OneLake 指向 OneLake 的快捷方式默认会传递调用用户的标识。指向外部系统的快捷方式使用委托身份验证。"
+  },
+  "DP700-SEC-025": {
+    "question": "下列哪个项可以获得“主数据”徽章？",
+    "optionA": "湖屋",
+    "optionB": "管道",
+    "optionC": "笔记本",
+    "optionD": "环境",
+    "explanation": "“主数据”徽章适用于包含数据的项，例如湖屋和语义模型。"
+  },
+  "DP700-SEC-026": {
+    "question": "在哪里搜索 Fabric 审核日志？",
+    "optionA": "Fabric 管理门户",
+    "optionB": "Microsoft Purview 门户",
+    "optionC": "Fabric 监视中心",
+    "optionD": "Azure 门户",
+    "explanation": "可在 Microsoft Purview 门户中搜索审核日志。执行搜索需要在 Exchange Online 中具有 Audit Logs 角色。"
+  },
+  "DP700-SEC-027": {
+    "question": "租户启用了强制敏感度标签。哪些项如果未添加标签就无法再保存？",
+    "optionA": "湖屋和仓库",
+    "optionB": "管道和笔记本",
+    "optionC": "Power BI 项",
+    "optionD": "所有类型的 Fabric 项",
+    "explanation": "强制添加标签的要求适用于 Power BI 项。湖屋、管道或仓库即使没有标签仍然可以保存。"
+  },
+  "DP700-SEC-028": {
+    "question": "敏感度标签的下游继承不支持哪个方向？",
+    "optionA": "从 Fabric 项到 Power BI 项",
+    "optionB": "从 Fabric 项到 Fabric 项",
+    "optionC": "从 Power BI 项到 Power BI 项",
+    "optionD": "从 Power BI 项到 Fabric 项",
+    "explanation": "下游继承支持从 Fabric 项到 Power BI 项，但不支持从 Power BI 项到 Fabric 项。"
+  },
+  "DP700-ORC-001": {
+    "question": "管道计划传入了一个参数，其名称与管道中的任何参数名都不匹配。运行时会发生什么？",
+    "optionA": "忽略该参数",
+    "optionB": "运行一开始就失败",
+    "optionC": "禁用该计划",
+    "optionD": "创建新参数",
+    "explanation": "计划中的参数名必须与管道中的参数名完全一致。名称不匹配的参数在运行时会被忽略，因此不会导致运行失败。"
+  },
+  "DP700-ORC-002": {
+    "question": "在 Fabric 管道的动态内容中，字符串 \"@@\" 会返回什么？",
+    "optionA": "包含两个字符的字符串 '@@'",
+    "optionB": "包含一个字符的字符串 '@'",
+    "optionC": "空字符串",
+    "optionD": "null 值",
+    "explanation": "连续两个 @ 是表示字面字符 @ 的转义写法。\"@@\" 返回只包含 '@' 的单字符字符串。"
+  },
+  "DP700-ORC-003": {
+    "question": "根据 Microsoft 的决策指南，要以低代码方式先全量加载启用 CDC 的表，再进行增量加载，应使用哪种工具？",
+    "optionA": "复制活动",
+    "optionB": "Dataflow Gen2",
+    "optionC": "复制作业",
+    "optionD": "镜像",
+    "explanation": "对于启用了 CDC 的源表，如果需要用低代码方式先全量加载、再自动切换到增量加载，指南推荐使用复制作业。"
+  },
+  "DP700-ORC-004": {
+    "question": "根据 Microsoft 的决策指南，Power Query 用户需要清洗不太大的数据集并写入多个目标，适合用哪种工具？",
+    "optionA": "复制作业",
+    "optionB": "Spark 笔记本",
+    "optionC": "事件流",
+    "optionD": "Dataflow Gen2",
+    "explanation": "对于使用 Power Query 清洗中小规模数据并将结果写入多个目标的用户，指南推荐使用 Dataflow Gen2。"
+  },
+  "DP700-ORC-005": {
+    "question": "“调用管道（旧版）”活动可以调用哪些管道？",
+    "optionA": "同一工作区中的 Fabric 管道",
+    "optionB": "任意工作区中的 Fabric 管道",
+    "optionC": "同一区域中的 Data Factory 管道",
+    "optionD": "任意区域中的 Data Factory 管道",
+    "explanation": "旧版活动可以调用与父管道位于同一工作区的 Fabric 管道，不能调用 Azure Data Factory 或 Synapse 管道。"
+  },
+  "DP700-ORC-006": {
+    "question": "Fabric 管道计划必须设置哪些日期？",
+    "optionA": "必须设置开始日期，结束日期可选",
+    "optionB": "必须设置开始日期和结束日期",
+    "optionC": "必须设置结束日期，开始日期可选",
+    "optionD": "都不必设置，两个日期均可选",
+    "explanation": "管道计划既要有开始日期，也要有结束日期，不能设置没有截止日期的计划。"
+  },
+  "DP700-ORC-007": {
+    "question": "一个 Fabric 管道最多可以有多少个计划？",
+    "optionA": "5 个",
+    "optionB": "10 个",
+    "optionC": "20 个",
+    "optionD": "50 个",
+    "explanation": "一个管道最多可以有 20 个计划。"
+  },
+  "DP700-ORC-008": {
+    "question": "已为 Fabric 管道配置失败通知。哪些运行会触发通知邮件？",
+    "optionA": "失败的按需运行",
+    "optionB": "两种运行方式下的失败运行",
+    "optionC": "用户取消的运行",
+    "optionD": "失败的计划运行",
+    "explanation": "计划运行失败时会发送失败通知邮件，按需运行失败时不会发送。"
+  },
+  "DP700-ORC-009": {
+    "question": "向 Fabric 管道添加存储事件触发器后，该触发器在工作区中会保存为哪种项？",
+    "optionA": "Reflex 项",
+    "optionB": "环境项",
+    "optionC": "KQL 查询集项",
+    "optionD": "Spark 作业定义",
+    "explanation": "触发器在工作区中保存为 Reflex 项，系统还会为这些事件创建事件流。"
+  },
+  "DP700-ORC-010": {
+    "question": "管道运行一个含有参数单元格的笔记本。传入的值如何送到笔记本中？",
+    "optionA": "写入参数单元格上方的新单元格",
+    "optionB": "写入参数单元格下方的新单元格",
+    "optionC": "直接修改参数单元格",
+    "optionD": "通过会话环境变量传入",
+    "explanation": "引擎在参数单元格下方添加一个新单元格，将传入的值写入其中，从而覆盖默认值。"
+  },
+  "DP700-ORC-011": {
+    "question": "Fabric 笔记本可以通过哪个调用向运行它的管道返回一个值？",
+    "optionA": "mssparkutils.notebook.run",
+    "optionB": "mssparkutils.session.stop",
+    "optionC": "mssparkutils.notebook.exit",
+    "optionD": "mssparkutils.runtime.context",
+    "explanation": "笔记本在运行完成前调用 mssparkutils.notebook.exit 并传入要返回的值，即可将该值返回给调用方。"
+  },
+  "DP700-ORC-012": {
+    "question": "在 Fabric 管道表达式中，触发器日期和时间系统变量以什么格式和时区返回值？",
+    "optionA": "ISO 8601 格式，使用计划的时区",
+    "optionB": "Unix 时间戳（秒），使用 UTC",
+    "optionC": "Unix 时间戳（秒），使用计划的时区",
+    "optionD": "ISO 8601 格式，使用 UTC",
+    "explanation": "触发器日期和时间系统变量以 ISO 8601 格式返回 UTC 时间。"
+  },
+  "DP700-ING-001": {
+    "question": "在 Microsoft 使用水印进行增量复制的教程中，复制完成后由哪种管道活动保存新水印？",
+    "optionA": "存储过程活动",
+    "optionB": "查找活动",
+    "optionC": "设置变量活动",
+    "optionD": "脚本活动",
+    "explanation": "管道通过两个查找活动分别读取上次的水印和新的最大值，复制两者之间的行，然后运行存储过程活动，保存新水印供下次运行使用。"
+  },
+  "DP700-ING-002": {
+    "question": "Dataflow Gen2 增量刷新允许单个查询使用多少个存储桶？",
+    "optionA": "10 个",
+    "optionB": "50 个",
+    "optionC": "150 个",
+    "optionD": "300 个",
+    "explanation": "单个查询最多可使用 50 个存储桶。150 个是整个数据流的上限。"
+  },
+  "DP700-ING-003": {
+    "question": "OneLake 快捷方式可以指向另一个快捷方式。快捷方式之间最多允许多少个直接链接？",
+    "optionA": "2 个",
+    "optionB": "10 个",
+    "optionC": "5 个",
+    "optionD": "20 个",
+    "explanation": "快捷方式之间最多允许 5 个直接链接。10 指的是单条 OneLake 路径支持的快捷方式数量。"
+  },
+  "DP700-ING-004": {
+    "question": "某个镜像数据库只复制选定的表。源端删除了其中一张表，对应的镜像表会怎样？",
+    "optionA": "保留，监视界面无变化",
+    "optionB": "删除，监视界面显示错误",
+    "optionC": "删除，监视界面无变化",
+    "optionD": "保留，监视界面显示错误",
+    "explanation": "只对选定的表进行镜像时，即使源表被删除，镜像表也会保留。监视界面会显示“源表不存在”错误。"
+  },
+  "DP700-ING-005": {
+    "question": "Fabric 仓库中的 COPY INTO 语句未指定凭据。读取源文件时使用哪个标识？",
+    "optionA": "执行语句的用户的 Entra 标识",
+    "optionB": "工作区的托管标识",
+    "optionC": "仓库所有者的 Entra 标识",
+    "optionD": "共享访问签名令牌",
+    "explanation": "默认情况下，COPY INTO 使用运行该语句的用户的 Microsoft Entra 标识访问源。"
+  },
+  "DP700-ING-006": {
+    "question": "已关闭“要求快速复制”。CSV 文件大小达到多少时，Dataflow Gen2 会自动启用快速复制？",
+    "optionA": "4 MB",
+    "optionB": "100 MB",
+    "optionC": "1 GB",
+    "optionD": "5 GB",
+    "explanation": "对于大小至少为 100 MB 的 CSV 或 Parquet 文件，或至少包含 500 万行的数据库源，系统会自动启用快速复制。启用“要求快速复制”可绕过这些阈值。"
+  },
+  "DP700-ING-007": {
+    "question": "Dataflow Gen2 增量刷新会检查每个存储桶是否有变化。它会将什么与上次刷新时的结果比较？",
+    "optionA": "更改检测列的最小值",
+    "optionB": "存储桶中的行数",
+    "optionC": "更改检测列的最大值",
+    "optionD": "每行的校验和",
+    "explanation": "如果某个存储桶中所选更改检测列的最大值与上次刷新时不同，就会重新提取该存储桶的数据。否则会跳过该存储桶。"
+  },
+  "DP700-ING-008": {
+    "question": "当某个存储桶发生变化时，Dataflow Gen2 增量刷新如何更新目标？",
+    "optionA": "按键列合并行",
+    "optionB": "追加发生变化的行",
+    "optionC": "截断整张表后重新加载",
+    "optionD": "删除该桶的行后再插入新行",
+    "explanation": "更新方式是替换，即删除发生变化的存储桶中的旧行并插入新行。该桶范围以外的数据不受影响。"
+  },
+  "DP700-ING-009": {
+    "question": "Dataflow Gen2 增量刷新要求目标表具备什么条件？",
+    "optionA": "固定架构",
+    "optionB": "动态架构",
+    "optionC": "主键",
+    "optionD": "分区列",
+    "explanation": "增量刷新要求目标表使用固定架构。如果使用的是动态架构，需要先将其改为固定架构。"
+  },
+  "DP700-ING-010": {
+    "question": "Dataflow Gen2 的增量刷新涵盖过去 12 个月的存储桶。目标中还有三年前的数据行。刷新时会如何处理这些行？",
+    "optionA": "因超出范围而删除",
+    "optionB": "保持原样",
+    "optionC": "从源重新加载",
+    "optionD": "移到暂存表",
+    "explanation": "增量刷新会替换发生变化的存储桶中的行。目标中位于存储桶范围之外的数据不受影响。"
+  },
+  "DP700-ING-011": {
+    "question": "根据 Microsoft 的决策指南，在仓库和湖屋之间选择时，除了团队技能，还主要考虑什么？",
+    "optionA": "预计的数据量",
+    "optionB": "是否需要流式引入",
+    "optionC": "是否需要跨表事务",
+    "optionD": "每 TB 的存储成本",
+    "explanation": "指南指出，选择仓库还是湖屋时，主要考虑团队掌握的技能以及是否需要跨多张表执行事务。"
+  },
+  "DP700-ING-012": {
+    "question": "根据 Microsoft 的决策指南，团队既有 PySpark 用户，也有 T-SQL 用户，且 T-SQL 用户只读取数据。哪种存储最适合？",
+    "optionA": "仓库",
+    "optionB": "事件屋",
+    "optionC": "SQL 数据库",
+    "optionD": "湖屋",
+    "explanation": "如果团队同时具备 PySpark 和 T-SQL 技能，且 T-SQL 用户只读取数据，指南推荐使用湖屋。"
+  },
+  "DP700-ING-013": {
+    "question": "哪种 Fabric 数据存储需要手动启用相应选项，才能以开放表格式在 OneLake 中使用其数据？",
+    "optionA": "KQL 数据库",
+    "optionB": "仓库",
+    "optionC": "湖屋",
+    "optionD": "镜像数据库",
+    "explanation": "Fabric 数据存储默认以开放表格式在 OneLake 中提供数据，事件屋中的 KQL 数据库除外。该数据库需要手动启用 OneLake 可用性。"
+  },
+  "DP700-ING-014": {
+    "question": "在湖屋的 Tables 文件夹中，可以在哪个位置创建快捷方式？",
+    "optionA": "下一级目录",
+    "optionB": "顶层目录",
+    "optionC": "任意深度的目录",
+    "optionD": "某张表的文件夹内",
+    "explanation": "在 Tables 文件夹中，快捷方式只能创建在顶层，不能创建在 Tables 的子目录中。"
+  },
+  "DP700-ING-015": {
+    "question": "湖屋的 Tables 文件夹中有一个快捷方式，名称中包含空格。这会造成什么影响？",
+    "optionA": "创建时被拒绝",
+    "optionB": "空格被替换为下划线",
+    "optionC": "无法被识别为 Delta 表",
+    "optionD": "改为列在 Files 下",
+    "explanation": "如果快捷方式的名称包含空格，湖屋就不会将其识别为 Delta 表。"
+  },
+  "DP700-ING-016": {
+    "question": "KQL 数据库中有一个 OneLake 快捷方式。数据库将它视为什么？",
+    "optionA": "物化视图",
+    "optionB": "本机表",
+    "optionC": "存储函数",
+    "optionD": "外部表",
+    "explanation": "KQL 数据库将快捷方式视为外部表，可使用 external_table 函数查询。"
+  },
+  "DP700-ING-017": {
+    "question": "OneLake 快捷方式缓存最多可以保留一个文件多少天？",
+    "optionA": "28 天",
+    "optionB": "7 天",
+    "optionC": "56 天",
+    "optionD": "90 天",
+    "explanation": "快捷方式缓存的保留期可以设置为 1 至 28 天。"
+  },
+  "DP700-ING-018": {
+    "question": "单个文件超过多大时，OneLake 快捷方式缓存会跳过它？",
+    "optionA": "100 MB",
+    "optionB": "1 GB",
+    "optionC": "6 GB",
+    "optionD": "50 GB",
+    "explanation": "快捷方式缓存不会缓存大于 1 GB 的单个文件。"
+  },
+  "DP700-ING-019": {
+    "question": "单条 OneLake 路径最多支持多少个快捷方式？",
+    "optionA": "5 个",
+    "optionB": "20 个",
+    "optionC": "10 个",
+    "optionD": "100 个",
+    "explanation": "单条 OneLake 路径最多支持 10 个快捷方式。5 是快捷方式之间直接链接数量的上限。"
+  },
+  "DP700-ING-020": {
+    "question": "在湖屋的 Files 文件夹中创建一个指向 Delta 表的快捷方式。湖屋会如何显示它？",
+    "optionA": "显示为文件夹，直到下次元数据同步",
+    "optionB": "自动发现并显示为表",
+    "optionC": "显示为只读表",
+    "optionD": "显示为文件夹，未发现表",
+    "explanation": "湖屋只在 Tables 文件夹中对快捷方式执行表发现。Files 文件夹中不会执行此操作，因此其中的快捷方式仍显示为文件夹。"
+  },
+  "DP700-ING-021": {
+    "question": "Fabric 镜像是否需要处于运行状态的容量？后台复制是否消耗容量单位？",
+    "optionA": "需要容量，不消耗容量单位",
+    "optionB": "需要容量，消耗容量单位",
+    "optionC": "不需要容量，不消耗容量单位",
+    "optionD": "不需要容量，消耗容量单位",
+    "explanation": "镜像需要处于运行状态的 Fabric 容量，但用于复制数据的后台计算不消耗容量单位。"
+  },
+  "DP700-ING-022": {
+    "question": "镜像存储用量尚未超过该容量的免费额度。在哪种情况下仍会收取存储费？",
+    "optionA": "调高容量规格时",
+    "optionB": "暂停容量时",
+    "optionC": "暂停复制时",
+    "optionD": "重新启动复制时",
+    "explanation": "镜像存储的免费额度由容量大小决定。超出该额度或暂停容量时，就会收取存储费。"
+  },
+  "DP700-ING-023": {
+    "question": "被镜像的源数据库中包含普通表和视图。镜像会复制哪些对象？",
+    "optionA": "仅视图",
+    "optionB": "普通表和视图",
+    "optionC": "仅普通表",
+    "optionD": "普通表和索引视图",
+    "explanation": "数据库镜像会复制普通表，不会复制源数据库中的视图。"
+  },
+  "DP700-ING-024": {
+    "question": "需要在使用不同本地网关的两个数据源之间复制数据。应如何操作？",
+    "optionA": "用一个活动同时连接两个网关",
+    "optionB": "用一个活动连接网关群集",
+    "optionC": "用两个活动通过第三个网关中转",
+    "optionD": "用两个活动通过云存储中转",
+    "explanation": "一个复制活动只能使用一个本地数据网关。需要通过中间云存储，分两个复制活动传输数据。"
+  },
+  "DP700-ING-025": {
+    "question": "复制活动中的工作区暂存会在多久后超时？",
+    "optionA": "60 分钟",
+    "optionB": "15 分钟",
+    "optionC": "30 分钟",
+    "optionD": "120 分钟",
+    "explanation": "复制活动中的工作区暂存会在 60 分钟后超时。"
+  },
+  "DP700-ING-026": {
+    "question": "使用 T-SQL 将数据引入 Fabric 仓库时，源表必须位于哪里？",
+    "optionA": "同一 Fabric 容量中",
+    "optionB": "同一 Fabric 工作区中",
+    "optionC": "同一 Fabric 域中",
+    "optionD": "租户中的任意工作区内",
+    "explanation": "使用 T-SQL 引入数据时，作为源的表必须位于同一 Fabric 工作区中。若源为文件，则文件必须位于 Azure Data Lake 或 Azure Blob 存储中。"
+  },
+  "DP700-ING-027": {
+    "question": "将文件作为外部数据加载到 Fabric 仓库时，为获得最佳性能，每个文件应有多大？",
+    "optionA": "至少 1 MB",
+    "optionB": "至少 64 MB",
+    "optionC": "至少 4 MB",
+    "optionD": "至少 256 MB",
+    "explanation": "为获得最佳性能，作为外部数据加载到仓库的每个文件应至少为 4 MB。"
+  },
+  "DP700-ING-028": {
+    "question": "快速复制需要将数据写入湖屋以外的目标。Dataflow Gen2 会如何处理查询？",
+    "optionA": "关闭暂存后直接加载",
+    "optionB": "按分区拆分，每个分区一个查询",
+    "optionC": "在网关上一次执行完毕",
+    "optionD": "先暂存，再由第二个查询读取",
+    "explanation": "先暂存第一个查询的结果，再由引用该查询的第二个查询将数据写入所需目标。"
+  },
+  "DP700-TRN-001": {
+    "question": "加载与类型 2 缓慢变化维度 (SCD) 关联的事实行时，需要查找哪个维度键？",
+    "optionA": "当前版本的代理键",
+    "optionB": "首个版本的代理键",
+    "optionC": "当前版本的自然键",
+    "optionD": "首个版本的自然键",
+    "explanation": "类型 2 维度成员的多个版本共用一个自然键，因此加载事实行时需要获取该成员当前版本的代理键。"
+  },
+  "DP700-TRN-002": {
+    "question": "查询需要为每个 Key 返回 Timestamp 最新的完整行。哪条 KQL 语句可以做到？",
+    "optionA": "summarize max(Timestamp) by Key",
+    "optionB": "summarize arg_max(Timestamp, *) by Key",
+    "optionC": "summarize arg_max(Key, *) by Timestamp",
+    "optionD": "summarize max(Timestamp), take_any(*) by Key",
+    "explanation": "arg_max() 能在返回最大值的同时返回其他列，因此使用星号可以取回 Timestamp 最新的完整行。max() 只返回 Timestamp 值。"
+  },
+  "DP700-TRN-003": {
+    "question": "某个推断维度成员的详细数据已从源端传来。加载时如何处理该成员的行和 IsInferredMember 标志？",
+    "optionA": "更新现有行，标志保持为 TRUE",
+    "optionB": "插入新版本，将标志设为 FALSE",
+    "optionC": "更新现有行，将标志设为 FALSE",
+    "optionD": "插入新版本，标志保持为 TRUE",
+    "explanation": "加载时会更新现有行的属性，并将标志设为 FALSE。这种情况不作为缓慢变化维度 (SCD) 的更改处理，因此不会插入新版本。"
+  },
+  "DP700-TRN-004": {
+    "question": "类型 2 缓慢变化维度 (SCD) 发生变化时，会对维度表执行什么操作？",
+    "optionA": "就地更新现有行",
+    "optionB": "覆盖该行，同时保留旧值",
+    "optionC": "删除该行并重新加载",
+    "optionD": "将当前行标为过期，再插入新行",
+    "explanation": "类型 2 更改会使当前版本的行过期，并插入新行。类型 1 更改则就地更新现有行。"
+  },
+  "DP700-TRN-005": {
+    "question": "在类型 2 缓慢变化维度 (SCD) 中，同一个成员的多个版本共用什么？",
+    "optionA": "自然键",
+    "optionB": "代理键",
+    "optionC": "开始日期",
+    "optionD": "当前版本标志",
+    "explanation": "同一个成员的多个版本共用相同的自然键，因此类型 2 维度需要使用代理键。"
+  },
+  "DP700-TRN-006": {
+    "question": "哪些维度表不应先截断再全量重新加载？",
+    "optionA": "仅以自然键作为键的表",
+    "optionB": "使用自动生成的代理键的表",
+    "optionC": "少于 1,000 行的表",
+    "optionD": "每天加载一次的表",
+    "explanation": "如果维度表使用自动生成的代理键，就不应先截断该表再全量重新加载。"
+  },
+  "DP700-TRN-007": {
+    "question": "哪种缓慢变化维度 (SCD) 会覆盖现有行，并用额外的属性保留有限的历史记录？",
+    "optionA": "类型 1",
+    "optionB": "类型 2",
+    "optionC": "类型 3",
+    "optionD": "类型 6",
+    "explanation": "类型 3 更改与类型 1 一样会覆盖现有行，但还会用额外的属性保留有限的历史记录，不会插入新行。"
+  },
+  "DP700-TRN-008": {
+    "question": "周期性快照事实表按产品、门店和日期记录现有库存。库存数量属于哪类度量值？",
+    "optionA": "完全可加",
+    "optionB": "不可加",
+    "optionC": "派生",
+    "optionD": "半可加",
+    "explanation": "周期性快照事实表中的这类度量值具有半可加性。可以跨产品或门店等某些维度求和，但不能跨时间段求和。"
+  },
+  "DP700-TRN-009": {
+    "question": "KQL 的 join 未指定 kind 时，会执行哪种联接？",
+    "optionA": "innerunique",
+    "optionB": "inner",
+    "optionC": "leftouter",
+    "optionD": "fullouter",
+    "explanation": "未指定 kind 时，默认使用 innerunique。它会在匹配之前先对左表中的键去重。"
+  },
+  "DP700-TRN-010": {
+    "question": "KQL 的 dcount() 函数返回什么？",
+    "optionA": "不同值的精确数量",
+    "optionB": "不同值的估计数量",
+    "optionC": "值不为 null 的行数",
+    "optionD": "重复行数",
+    "explanation": "dcount() 返回不同值数量的估计值，不能保证得到精确计数。"
+  },
+  "DP700-TRN-011": {
+    "question": "某个 KQL 列的值为 10、null 和 20。在 summarize 中对该列调用 avg() 会返回什么？",
+    "optionA": "10",
+    "optionB": "30",
+    "optionC": "15",
+    "optionD": "null",
+    "explanation": "avg() 会忽略 null 值，因此只对 10 和 20 求平均，返回 15。"
+  },
+  "DP700-TRN-012": {
+    "question": "KQL 表有四行，Price 分别为 7、9、null 和 12。执行 summarize count() 会返回什么？",
+    "optionA": "3",
+    "optionB": "1",
+    "optionC": "28",
+    "optionD": "4",
+    "explanation": "count() 也会统计包含 null 值的行，因此四行都会计入。"
+  },
+  "DP700-TRN-013": {
+    "question": "在 Fabric 仓库中，UNIQUE 约束必须带哪个选项？",
+    "optionA": "NOT ENFORCED",
+    "optionB": "WITH CHECK",
+    "optionC": "CLUSTERED",
+    "optionD": "NOT FOR REPLICATION",
+    "explanation": "Fabric 仓库接受带有 NOT ENFORCED 选项的 PRIMARY KEY、UNIQUE 和 FOREIGN KEY 约束。"
+  },
+  "DP700-TRN-014": {
+    "question": "加载事实数据时插入一个仅已知自然键的维度成员。其余属性会填入什么？",
+    "optionA": "NULL 值",
+    "optionB": "Unknown 值",
+    "optionC": "空字符串",
+    "optionD": "自然键的副本",
+    "explanation": "这样的行称为推断成员。其余属性会填入 Unknown，并将 IsInferredMember 设为 TRUE。"
+  },
+  "DP700-TRN-015": {
+    "question": "加载事实行时关联了特殊的 Unknown 维度成员。之后需要由定期运行的流程执行什么操作？",
+    "optionA": "删除并重新加载这些行",
+    "optionB": "插入冲销行",
+    "optionC": "更新这些行的维度键",
+    "optionD": "将这些行移入错误表",
+    "explanation": "后续的定期处理流程会将这些事实行的维度键更新为真实值。"
+  },
+  "DP700-TRN-016": {
+    "question": "表 A 中有两行的 Key 为 1，表 B 中有三行的 Key 为 1。A | join B on Key 会返回多少行？",
+    "optionA": "1 行",
+    "optionB": "2 行",
+    "optionC": "6 行",
+    "optionD": "3 行",
+    "explanation": "未指定 kind 的 join 默认使用 innerunique，这种内部联接会先对左表的键去重。表 A 只保留一行，与表 B 的三行匹配，因此返回三行。"
+  },
+  "DP700-STR-001": {
+    "question": "事件流将事件发送到一张尚不存在的湖屋表。它会依据什么确定新表的列？",
+    "optionA": "第一条记录",
+    "optionB": "前 100 条记录",
+    "optionC": "第一批记录",
+    "optionD": "第一批的最后一条记录",
+    "explanation": "新 Delta 表的架构根据第一条记录创建。如果后续记录中出现表架构没有的列，写入数据时会忽略这些列。"
+  },
+  "DP700-STR-002": {
+    "question": "事件流的事件保留期最长可以设为多久？",
+    "optionA": "7 天",
+    "optionB": "90 天",
+    "optionC": "30 天",
+    "optionD": "365 天",
+    "explanation": "事件流默认将事件保留 1 天。保留期最长可以调到 90 天。"
+  },
+  "DP700-STR-003": {
+    "question": "哪种 Spark 方法只能减少分区数，不能增加分区数，而且比完全洗牌移动的数据更少？",
+    "optionA": "repartition()",
+    "optionB": "partitionBy()",
+    "optionC": "coalesce()",
+    "optionD": "bucketBy()",
+    "explanation": "coalesce() 只能减少分区数，数据移动量较小。repartition() 可以增加或减少分区数，但会进行完全洗牌。"
+  },
+  "DP700-STR-004": {
+    "question": "KQL 更新策略的函数使用了 join 运算符。必须禁用哪项策略，该函数才能正常运行？",
+    "optionA": "批量引入策略",
+    "optionB": "缓存策略",
+    "optionC": "保留策略",
+    "optionD": "流式引入策略",
+    "explanation": "只有在禁用流式引入策略后，使用 join 运算符的函数才能在更新策略中运行。"
+  },
+  "DP700-STR-005": {
+    "question": "流查询按 HoppingWindow(second,10,5) 进行分组。每隔多久会启动一个新窗口？",
+    "optionA": "每 5 秒",
+    "optionB": "每 2 秒",
+    "optionC": "每 10 秒",
+    "optionD": "每 15 秒",
+    "explanation": "窗口长度为 10 秒，跳跃步长为 5 秒，因此每 5 秒启动一个新窗口。同一事件可以落入多个窗口。"
+  },
+  "DP700-STR-006": {
+    "question": "事件流的事件屋目标提供哪两种引入模式？",
+    "optionA": "直接引入和排队引入",
+    "optionB": "直接引入和引入前处理事件",
+    "optionC": "流式引入和排队引入",
+    "optionD": "流式引入和引入前处理事件",
+    "explanation": "事件屋目标有两种引入模式，即直接引入和引入前处理事件。如果要在写入数据之前执行筛选或聚合等运算，应选择后一种模式。"
+  },
+  "DP700-STR-007": {
+    "question": "事件流的某个目标不支持在引入前使用运算符。运算符的输出应发送到哪里？",
+    "optionA": "默认流",
+    "optionB": "暂存表",
+    "optionC": "派生流",
+    "optionD": "自定义终结点",
+    "explanation": "如果目标不支持在引入前使用运算符，应将运算符的输出发送到派生流。"
+  },
+  "DP700-STR-008": {
+    "question": "对于事件流的湖屋目标，每个文件的“最小行数”最高可以设为多少？",
+    "optionA": "10 万行",
+    "optionB": "100 万行",
+    "optionC": "1,000 万行",
+    "optionD": "200 万行",
+    "explanation": "每个文件的“最小行数”可设为 1 行至 200 万行。"
+  },
+  "DP700-STR-009": {
+    "question": "事件流中的事件如何被移除？",
+    "optionA": "保留期到期时移除",
+    "optionB": "通过手动清除命令移除",
+    "optionC": "目标确认收到事件时移除",
+    "optionD": "重新发布事件流时移除",
+    "explanation": "事件流中的事件不能手动删除。保留期到期后，事件会被移除。"
+  },
+  "DP700-STR-010": {
+    "question": "事件流传输数据库 CDC 数据，且数据架构不断变化。Microsoft 不建议为这种事件流使用哪个目标？",
+    "optionA": "事件屋",
+    "optionB": "湖屋",
+    "optionC": "Activator",
+    "optionD": "自定义终结点",
+    "explanation": "湖屋目标根据第一条记录创建表架构，所以架构发生变化时可能丢失某些列甚至整条记录。对于此类事件流，例如数据库 CDC 数据流，Microsoft 不建议使用湖屋作为目标。"
+  },
+  "DP700-STR-011": {
+    "question": "事件流的默认流在何时创建？",
+    "optionA": "添加目标时",
+    "optionB": "添加运算符时",
+    "optionC": "添加源时",
+    "optionD": "发布事件流时",
+    "explanation": "添加源时会自动创建默认流。默认流经过处理操作后就会形成派生流。"
+  },
+  "DP700-STR-012": {
+    "question": "为事件屋中的 OneLake 快捷方式设置查询加速策略。该策略规定了缓存数据的哪项参数？",
+    "optionA": "列数",
+    "optionB": "文件数",
+    "optionC": "行数",
+    "optionD": "天数",
+    "explanation": "该策略指定缓存外部 Delta 表中多少天的数据，以加快查询速度。"
+  },
+  "DP700-STR-013": {
+    "question": "与查询已引入的数据相比，通过事件屋中的普通 OneLake 快捷方式查询数据可能更慢。以下哪项是原因之一？",
+    "optionA": "数据没有索引",
+    "optionB": "数据没有架构",
+    "optionC": "没有保留策略",
+    "optionD": "没有分区文件夹",
+    "explanation": "通过普通快捷方式查询时，需要通过网络访问存储，而且数据没有索引，因此查询可能更慢。"
+  },
+  "DP700-STR-014": {
+    "question": "使用事件屋查询加速时，外部表最多可以有多少列？",
+    "optionA": "300 列",
+    "optionB": "900 列",
+    "optionC": "500 列",
+    "optionD": "1,600 列",
+    "explanation": "查询加速支持的外部表最多可以有 900 列。"
+  },
+  "DP700-STR-015": {
+    "question": "某张 KQL 表无法重命名。该表启用了哪项设置？",
+    "optionA": "流式引入",
+    "optionB": "查询加速",
+    "optionC": "OneLake 可用性",
+    "optionD": "热缓存策略",
+    "explanation": "当 KQL 表启用了 OneLake 可用性时，不能重命名该表。"
+  },
+  "DP700-STR-016": {
+    "question": "Spark 结构化流式处理查询没有设置触发器。每个微批次会在何时启动？",
+    "optionA": "新文件到达后立即启动",
+    "optionB": "每 10 秒启动一次",
+    "optionC": "每分钟启动一次",
+    "optionD": "上一个微批次结束后立即启动",
+    "explanation": "未设置触发器时，每个微批次都会在上一个微批次结束后立即启动。使用 processingTime 触发器可以将事件合并成更大的批次，减少写入次数。"
+  },
+  "DP700-STR-017": {
+    "question": "对于必须在生产环境中连续运行的流式处理作业，Microsoft 推荐哪种方案？",
+    "optionA": "配置重试策略的 Spark 作业定义",
+    "optionB": "按日计划运行的 Spark 作业定义",
+    "optionC": "每分钟运行一次的笔记本",
+    "optionD": "在高并发会话中运行的笔记本",
+    "explanation": "对于需要连续运行的流式处理作业，Microsoft 推荐使用配置了重试策略的 Spark 作业定义，而非笔记本。"
+  },
+  "DP700-STR-018": {
+    "question": "某更新策略的 IsTransactional 保持默认值，且策略的查询失败。数据会引入哪些表？",
+    "optionA": "仅目标表",
+    "optionB": "仅源表",
+    "optionC": "两张表都会引入",
+    "optionD": "两张表都不引入",
+    "explanation": "IsTransactional 的默认值为 false。此时，即使更新策略执行失败，数据仍会引入源表，但不会引入目标表。"
+  },
+  "DP700-STR-019": {
+    "question": "只应保留转换后的数据。应将哪张表的软删除期限设为 0sec，并采用哪种更新策略设置？",
+    "optionA": "源表，非事务性策略",
+    "optionB": "目标表，事务性策略",
+    "optionC": "源表，事务性策略",
+    "optionD": "目标表，非事务性策略",
+    "explanation": "应将源表的软删除期限设为 0sec，并将更新策略设为事务性策略。"
+  },
+  "DP700-STR-020": {
+    "question": "使用 materialized_view() 函数进行查询时，可能遗漏哪些记录？",
+    "optionA": "最早的记录",
+    "optionB": "键为 null 的记录",
+    "optionC": "热缓存中的记录",
+    "optionD": "最新的记录",
+    "explanation": "该函数只查询视图中已物化的部分，速度更快，但可能会遗漏最新的记录。"
+  },
+  "DP700-STR-021": {
+    "question": "将跳跃窗口的步长设为与窗口大小相等。此时它的行为与哪种窗口一致？",
+    "optionA": "滚动窗口",
+    "optionB": "滑动窗口",
+    "optionC": "会话窗口",
+    "optionD": "快照窗口",
+    "explanation": "跳跃窗口的步长与窗口大小相等时，其行为与滚动窗口相同。"
+  },
+  "DP700-STR-022": {
+    "question": "滑动窗口何时产生输出？",
+    "optionA": "每隔一个固定步长",
+    "optionB": "窗口内容发生变化时",
+    "optionC": "每个固定时段结束时",
+    "optionD": "没有事件到达并超时时",
+    "explanation": "滑动窗口只在窗口内容实际发生变化的时刻产生输出。"
+  },
+  "DP700-STR-023": {
+    "question": "哪种窗口接受超时时间、最长持续时间和可选的分区键作为参数？",
+    "optionA": "滚动窗口",
+    "optionB": "跳跃窗口",
+    "optionC": "会话窗口",
+    "optionD": "滑动窗口",
+    "explanation": "会话窗口接受超时时间、最长持续时间和可选的分区键。只要在超时前有新事件到达，窗口就会继续延长，直到达到最长持续时间。"
+  },
+  "DP700-STR-024": {
+    "question": "被同一个快照窗口分为一组的事件有什么共同点？",
+    "optionA": "分区键相同",
+    "optionB": "来自同一个源流",
+    "optionC": "跳跃步长均为 5 秒",
+    "optionD": "时间戳相同",
+    "explanation": "快照窗口将时间戳相同的事件归为一组。"
+  },
+  "DP700-MON-001": {
+    "question": "默认情况下，Fabric 工作区监视功能将收集到的数据保留多久？",
+    "optionA": "30 天",
+    "optionB": "7 天",
+    "optionC": "14 天",
+    "optionD": "90 天",
+    "explanation": "工作区监视数据的默认保留期为 30 天。"
+  },
+  "DP700-MON-002": {
+    "question": "按默认设置，管道中的“语义模型刷新”活动执行哪种刷新？",
+    "optionA": "增量刷新",
+    "optionB": "完全刷新",
+    "optionC": "元数据刷新",
+    "optionD": "单表刷新",
+    "explanation": "该活动默认执行完全刷新。也可以选择特定的表和分区，以加快刷新速度。"
+  },
+  "DP700-MON-003": {
+    "question": "一条有状态的 Activator 规则跟踪冷冻柜温度是否高于 5。读数依次为 4、6、8、8、3、7。根据 Microsoft 的 Activator 规则概述，该规则会触发几次？",
+    "optionA": "1",
+    "optionB": "3",
+    "optionC": "2",
+    "optionD": "4",
+    "explanation": "有状态规则只在进入新状态时触发。读数两次进入高于 5 的状态，一次是在 6，另一次是降至 3 后又升至 7。虽然有四个读数高于 5，且有三次上升，但两个 8 都处于之前的同一状态，因此不会触发规则。降至 3 时会退出该状态，也不会触发规则。"
+  },
+  "DP700-MON-004": {
+    "question": "Fabric 监视中心会向用户列出哪些活动？",
+    "optionA": "该用户启动的活动",
+    "optionB": "该用户管理的工作区中的活动",
+    "optionC": "整个容量中的活动",
+    "optionD": "该用户可以查看的项的活动",
+    "explanation": "任何 Fabric 用户都可以打开监视中心。中心会列出该用户有权查看的各个项的活动。"
+  },
+  "DP700-MON-005": {
+    "question": "需要将管道运行日志保存在事件屋中，并使用 KQL 进行查询。应启用哪项功能？",
+    "optionA": "工作区监视",
+    "optionB": "OneLake 诊断",
+    "optionC": "查询见解",
+    "optionD": "容量指标应用",
+    "explanation": "工作区监视功能将管道和活动级别的运行日志保存在事件屋中，可使用 KQL 查询整个工作区的日志。"
+  },
+  "DP700-MON-006": {
+    "question": "同一时间可以有多少个监视项为一个 Fabric 工作区收集遥测数据？",
+    "optionA": "2",
+    "optionB": "1",
+    "optionC": "5",
+    "optionD": "10",
+    "explanation": "同一时间只能有一个监视项为工作区收集遥测数据。"
+  },
+  "DP700-MON-007": {
+    "question": "以下哪位用户可以查询工作区的监视数据库？",
+    "optionA": "工作区查看者",
+    "optionB": "没有工作区角色的容量管理员",
+    "optionC": "工作区参与者",
+    "optionD": "没有工作区角色的域管理员",
+    "explanation": "要查询监视数据库，用户至少需要具有该工作区的参与者角色。"
+  },
+  "DP700-MON-008": {
+    "question": "某个 Dataflow Gen2 本月已刷新 80 次。刷新历史记录页面会显示多少次刷新？",
+    "optionA": "10",
+    "optionB": "30",
+    "optionC": "80",
+    "optionD": "50",
+    "explanation": "刷新历史记录页面最多显示 50 次刷新。"
+  },
+  "DP700-MON-009": {
+    "question": "某个 Dataflow Gen2 每周刷新一次。其刷新历史记录页面最远可追溯到多久以前？",
+    "optionA": "6 个月",
+    "optionB": "1 个月",
+    "optionC": "3 个月",
+    "optionD": "12 个月",
+    "explanation": "该页面最多显示过去 6 个月的历史记录。每周刷新一次时，这段时间内的刷新次数不会超过显示上限。"
+  },
+  "DP700-MON-010": {
+    "question": "Dataflow Gen2 的详细刷新日志在多长时间内可以下载？",
+    "optionA": "14 天",
+    "optionB": "28 天",
+    "optionC": "30 天",
+    "optionD": "60 天",
+    "explanation": "详细刷新日志最多可供下载 28 天。"
+  },
+  "DP700-MON-011": {
+    "question": "Fabric 仓库的查询见解功能会保留多长时间的查询历史记录？",
+    "optionA": "24 小时",
+    "optionB": "7 天",
+    "optionC": "30 天",
+    "optionD": "180 天",
+    "explanation": "查询见解会保留 30 天的查询历史记录。"
+  },
+  "DP700-MON-012": {
+    "question": "刚刚完成了一次仓库查询。最长可能需要多久才能在查询见解中看到它？",
+    "optionA": "5 分钟",
+    "optionB": "60 分钟",
+    "optionC": "24 小时",
+    "optionD": "15 分钟",
+    "explanation": "已完成的查询最多可能需要 15 分钟才会显示在查询见解中。"
+  },
+  "DP700-MON-013": {
+    "question": "Fabric 仓库的查询见解不会记录哪些查询？",
+    "optionA": "系统查询",
+    "optionB": "执行失败的用户查询",
+    "optionC": "耗时不足 1 秒的查询",
+    "optionD": "来自 Power BI 的查询",
+    "explanation": "查询见解记录在用户上下文中运行的查询，不包括系统查询。"
+  },
+  "DP700-MON-014": {
+    "question": "使用默认设置的“语义模型刷新”活动之后是发送邮件的活动。要确保刷新结束后才发送邮件，需要怎么做？",
+    "optionA": "启用“等待完成”",
+    "optionB": "保留默认设置",
+    "optionC": "在刷新后添加等待活动",
+    "optionD": "用 Until 活动包裹刷新活动",
+    "explanation": "“等待完成”默认已启用，管道会等刷新完成后再继续执行，无需添加任何活动。"
+  },
+  "DP700-MON-015": {
+    "question": "管道中的“语义模型刷新”活动适用于哪些语义模型？",
+    "optionA": "同一工作区中的模型",
+    "optionB": "用户具有生成权限的模型",
+    "optionC": "用户自己创建的模型",
+    "optionD": "同一容量上的模型",
+    "explanation": "该活动适用于用户自己创建的语义模型。"
+  },
+  "DP700-MON-016": {
+    "question": "已启用 Fabric 工作区监视。团队希望在收集的日志中出现特定类型的条目时收到警报。应基于这些数据创建什么？",
+    "optionA": "指标警报",
+    "optionB": "操作组",
+    "optionC": "诊断设置",
+    "optionD": "激活器",
+    "explanation": "可以基于工作区监视收集的数据创建激活器，让日志触发警报。指标警报、操作组和诊断设置属于 Azure Monitor，而这些日志不存储在 Azure Monitor 中。"
+  },
+  "DP700-ERR-001": {
+    "question": "当容量中的 Spark 虚拟核心已全部占用时，用户提交了一个笔记本。运行失败时返回的 HTTP 响应代码是什么？",
+    "optionA": "430",
+    "optionB": "409",
+    "optionC": "429",
+    "optionD": "503",
+    "explanation": "笔记本运行失败，报错 TooManyRequestsForCapacity，HTTP 响应代码为 430，表示已达到该容量的 Spark 计算上限。"
+  },
+  "DP700-ERR-002": {
+    "question": "Fabric 仓库中的两个事务更新同一张表，发生了快照隔离更新冲突。哪个事务会成功？",
+    "optionA": "最先启动的事务",
+    "optionB": "最先提交的事务",
+    "optionC": "最后提交的事务",
+    "optionD": "更改行数较少的事务",
+    "explanation": "发生写入冲突时，最先提交的事务会完成。其他事务会回滚并报错。"
+  },
+  "DP700-ERR-003": {
+    "question": "通过网关运行的 Dataflow Gen2 从湖屋 SQL 分析终结点读取暂存数据时失败。读取操作需要哪个出站端口？",
+    "optionA": "TCP 443",
+    "optionB": "TCP 445",
+    "optionC": "TCP 1433",
+    "optionD": "TCP 3389",
+    "explanation": "通过湖屋 SQL 分析终结点读取暂存数据需要使用网关的出站 TCP 端口 1433。端口 443 用于向湖屋写入数据。"
+  },
+  "DP700-ERR-004": {
+    "question": "查询正在向数据目标写入行，此时你取消了 Dataflow Gen2 刷新。已写入的行会怎样？",
+    "optionA": "回滚",
+    "optionB": "移到暂存表",
+    "optionC": "在下次刷新时删除",
+    "optionD": "保留在目标中",
+    "explanation": "查询正在将数据加载到目标时，如果取消刷新，取消前已写入的数据仍然可用，不会回滚。"
+  },
+  "DP700-ERR-005": {
+    "question": "某张表的列名中包含星号，无法为该表创建 KQL 数据库快捷方式。如何解决？",
+    "optionA": "先重命名相关列",
+    "optionB": "启用查询加速",
+    "optionC": "启用 OneLake 可用性",
+    "optionD": "用方括号括住名称",
+    "explanation": "只要表中任一列的名称含有星号，就无法为该表创建快捷方式。应先重命名相关列，再创建快捷方式。"
+  },
+  "DP700-ERR-006": {
+    "question": "Spark 容量已满。此时收到两个笔记本运行请求，一个由计划程序启动，另一个通过笔记本公共 API 提交。哪个会排队？",
+    "optionA": "仅通过公共 API 提交的运行",
+    "optionB": "仅计划程序启动的运行",
+    "optionC": "两者都会",
+    "optionD": "两者都不会",
+    "explanation": "通过管道、计划程序和 Spark 作业定义启动的作业会排队并重试。交互式笔记本作业以及通过笔记本公共 API 提交的作业不适用排队机制。"
+  },
+  "DP700-ERR-007": {
+    "question": "排队中的 Spark 作业会在提交多久后被移出队列？",
+    "optionA": "2 小时",
+    "optionB": "12 小时",
+    "optionC": "24 小时",
+    "optionD": "72 小时",
+    "explanation": "排队中的 Spark 作业会在提交 24 小时后被移出队列，之后必须手动重新提交。"
+  },
+  "DP700-ERR-008": {
+    "question": "某个 Fabric 容量处于限流状态。管道新提交的 Spark 作业会怎样？",
+    "optionA": "排队并重试",
+    "optionB": "先排队，24 小时后被拒绝",
+    "optionC": "使用突发核心运行",
+    "optionD": "立即被拒绝",
+    "explanation": "容量处于限流状态时，新的 Spark 作业会被拒绝，不会进入队列。"
+  },
+  "DP700-ERR-009": {
+    "question": "向湖屋表加载数据时出现列名无效的错误。湖屋列名最长可以有多少个字符？",
+    "optionA": "128 个字符",
+    "optionB": "64 个字符",
+    "optionC": "256 个字符",
+    "optionD": "1,024 个字符",
+    "explanation": "湖屋列名最长为 128 个字符，只能使用 Unicode 单词字符，不能包含空格。否则，加载会失败并报告列名无效。"
+  },
+  "DP700-ERR-010": {
+    "question": "笔记本运行失败，提示用户至少需要对该项具有 ReadAll 权限。它正在读写哪种项？",
+    "optionA": "仓库",
+    "optionB": "湖屋",
+    "optionC": "事件屋",
+    "optionD": "语义模型",
+    "explanation": "此错误表明，笔记本或 Spark 作业定义在读写湖屋时缺少所需的项级权限。"
+  },
+  "DP700-ERR-011": {
+    "question": "针对 Fabric 仓库表的 MERGE 操作仅添加新行。此时另一个事务也在修改这张表。MERGE 操作会怎样？",
+    "optionA": "像普通 INSERT 一样提交",
+    "optionB": "等待获取表锁",
+    "optionC": "产生写入冲突",
+    "optionD": "跳过发生变化的行",
+    "explanation": "即使 MERGE 只追加行，也会与该表上并发执行的数据操作语言 (DML) 语句产生写入冲突。系统不会将其视为普通的 INSERT 操作。"
+  },
+  "DP700-ERR-012": {
+    "question": "仓库中的一个显式事务创建了两张表，随后该事务中的一条语句执行失败。这两张表会怎样？",
+    "optionA": "回滚第二张表，保留第一张表",
+    "optionB": "两张表都保留原状",
+    "optionC": "两张表都保留，但清空数据",
+    "optionD": "两张表的创建操作都会回滚",
+    "explanation": "在 Fabric 仓库中，如果显式事务中的某条语句执行失败，该事务所做的架构更改会回滚。"
+  },
+  "DP700-ERR-013": {
+    "question": "在 Fabric 仓库中，哪条语句会因不支持相应的对象类型而执行失败？",
+    "optionA": "CREATE TRIGGER",
+    "optionB": "CREATE VIEW",
+    "optionC": "CREATE PROCEDURE",
+    "optionD": "CREATE FUNCTION",
+    "explanation": "Fabric 仓库不支持触发器，也不支持同义词、递归查询和物化视图。"
+  },
+  "DP700-ERR-014": {
+    "question": "使用网关的 Dataflow Gen2 在读取暂存数据时失败。哪种重新设计方案可以解决这个问题？",
+    "optionA": "通过网关加载，再使用第二个网关",
+    "optionB": "通过网关加载，再使用仅连接云端的数据流",
+    "optionC": "为每个网关查询启用快速复制",
+    "optionD": "每张网关源表使用一个查询",
+    "explanation": "一种解决方案是先通过使用网关的数据流将数据写入存储，再用仅包含云连接的第二个 Dataflow Gen2 转换数据。"
+  },
+  "DP700-ERR-015": {
+    "question": "一个 Dataflow Gen2 有 6 个查询，其中 2 个配置了网关。有多少个查询通过该网关传输数据？",
+    "optionA": "2 个",
+    "optionB": "3 个",
+    "optionC": "6 个",
+    "optionD": "4 个",
+    "explanation": "只要 Dataflow Gen2 中有一个查询配置为使用网关，该数据流中的所有查询都会通过网关传输数据。"
+  },
+  "DP700-ERR-016": {
+    "question": "Dataflow Gen2 中单个查询的求值时限是多久？",
+    "optionA": "1 小时",
+    "optionB": "24 小时",
+    "optionC": "72 小时",
+    "optionD": "8 小时",
+    "explanation": "单个查询的求值时限是 8 小时。24 小时是整个数据流单次刷新的时限。"
+  },
+  "DP700-ERR-017": {
+    "question": "一个 Dataflow Gen2 中，启用暂存的查询和设置了输出目标的查询合计最多可以有多少个？",
+    "optionA": "50 个",
+    "optionB": "20 个",
+    "optionC": "100 个",
+    "optionD": "500 个",
+    "explanation": "一个 Dataflow Gen2 中，启用暂存或设置了输出目标的查询合计最多为 50 个。"
+  },
+  "DP700-ERR-018": {
+    "question": "管道中的 Web 活动执行失败，错误代码为 2001。它的执行输出大约超过了多大？",
+    "optionA": "256 KB",
+    "optionB": "4 MB",
+    "optionC": "16 MB",
+    "optionD": "64 MB",
+    "explanation": "Web 活动的执行输出大于约 4 MB 时，活动会失败并返回错误代码 2001。"
+  },
+  "DP700-ERR-019": {
+    "question": "某个 ZIP 文件使用了不受支持的算法，导致复制活动失败。必须用哪种算法重新压缩该文件？",
+    "optionA": "deflate64",
+    "optionB": "bzip2",
+    "optionC": "deflate",
+    "optionD": "LZMA",
+    "explanation": "Data Factory 的 ZIP 库支持 deflate。使用 deflate64 压缩的文件会导致复制失败，需要改用 deflate 重新压缩。"
+  },
+  "DP700-ERR-020": {
+    "question": "事件屋的数据引入失败记录会保留多久？",
+    "optionA": "3 天",
+    "optionB": "21 天",
+    "optionC": "90 天",
+    "optionD": "14 天",
+    "explanation": "事件屋的数据引入失败记录会保留 14 天。"
+  },
+  "DP700-ERR-021": {
+    "question": "KQL 命令 .show ingestion failures 涵盖哪些失败情况？",
+    "optionA": "数据引入管理命令失败",
+    "optionB": "引入过程各阶段的失败",
+    "optionC": "对表执行查询失败",
+    "optionD": "导出命令失败",
+    "explanation": "该命令涵盖数据引入管理命令导致的失败，不包括引入过程中其他阶段的失败。"
+  },
+  "DP700-ERR-022": {
+    "question": "某个 KQL 更新策略读取外部 Delta 表时，持续因架构不匹配而失败。连续失败多少天后，该策略会被禁用？",
+    "optionA": "1 天",
+    "optionB": "7 天",
+    "optionC": "3 天",
+    "optionD": "14 天",
+    "explanation": "架构不匹配等永久性错误持续 7 天后，更新策略会自动禁用。"
+  },
+  "DP700-ERR-023": {
+    "question": "快捷方式的源表设置了 OneLake 行级安全性。采用委托模式的 SQL 分析终结点会如何处理该快捷方式？",
+    "optionA": "阻止访问用户无权查看的行",
+    "optionB": "返回所有行，不做筛选",
+    "optionC": "阻止访问该快捷方式",
+    "optionD": "返回空表",
+    "explanation": "在委托标识模式下，如果快捷方式的源表在 OneLake 安全性中定义了行级、列级或对象级安全性，该快捷方式就会被阻止。"
+  },
+  "DP700-ERR-024": {
+    "question": "一个 OneLake 快捷方式因名称不符合要求而被拒绝。根据 Microsoft 规定的快捷方式限制，名称中不能包含哪两个字符？",
+    "optionA": "# 和 &",
+    "optionB": "? 和 =",
+    "optionC": "@ 和 !",
+    "optionD": "% 和 +",
+    "explanation": "快捷方式名称、父路径和目标路径中都不允许包含 % 或 + 字符。"
+  },
+  "DP700-OPT-001": {
+    "question": "某个 Fabric 容量已购买 128 个 Spark 虚拟核心。启用突发扩展后，Spark 作业最多能使用多少个虚拟核心？",
+    "optionA": "384 个",
+    "optionB": "192 个",
+    "optionC": "256 个",
+    "optionD": "512 个",
+    "explanation": "突发扩展允许使用的 Spark 虚拟核心数最多为已购买数量的 3 倍，128 × 3 = 384。"
+  },
+  "DP700-OPT-002": {
+    "question": "某张 KQL 表的软删除期限为 56 天，热缓存策略为 28 天。可以查询多少天的数据？",
+    "optionA": "14 天",
+    "optionB": "56 天",
+    "optionC": "28 天",
+    "optionD": "84 天",
+    "explanation": "最近 28 天的数据存放在 SSD 上，再往前 28 天的数据位于冷存储中。仍然可以查询全部 56 天的数据。"
+  },
+  "DP700-OPT-003": {
+    "question": "通过门户对湖屋表发起 VACUUM 请求，要求保留 3 天的数据。Spark 属性均为默认值。会发生什么？",
+    "optionA": "删除超过 3 天的文件",
+    "optionB": "删除超过 7 天的文件",
+    "optionC": "请求失败",
+    "optionD": "改为压缩合并该表的文件",
+    "explanation": "默认保留期阈值为 7 天。按默认设置，通过门户或 API 提交的维护请求如果指定的保留期短于此阈值，就会失败。"
+  },
+  "DP700-OPT-004": {
+    "question": "在 queryinsights.exec_requests_history 中，result_cache_hit 为哪个值表示查询使用了结果集缓存？",
+    "optionA": "0",
+    "optionB": "1",
+    "optionC": "3",
+    "optionD": "2",
+    "explanation": "值为 2 表示命中缓存，1 表示该查询创建了缓存，0 表示缓存不适用。"
+  },
+  "DP700-OPT-005": {
+    "question": "在 Fabric 仓库中，可以用 CLUSTER BY 为一张表的多少列定义数据聚类？",
+    "optionA": "1 至 4 列",
+    "optionB": "仅 1 列",
+    "optionC": "1 至 8 列",
+    "optionD": "1 至 16 列",
+    "explanation": "CLUSTER BY 至少需要 1 列，最多允许 4 列，在创建表时设置。"
+  },
+  "DP700-OPT-006": {
+    "question": "三个笔记本共享一个高并发 Spark 会话。费用计入哪个笔记本？",
+    "optionA": "运行时间最长的笔记本",
+    "optionB": "启动会话的笔记本",
+    "optionC": "结束会话的笔记本",
+    "optionD": "按各自运行时间分别计费",
+    "explanation": "在高并发模式下，费用计入启动共享 Spark 会话的笔记本或管道活动。"
+  },
+  "DP700-OPT-007": {
+    "question": "一个 Fabric 容量具有 64 个容量单位。在突发扩展前，这相当于多少个 Spark 虚拟核心？",
+    "optionA": "32 个",
+    "optionB": "64 个",
+    "optionC": "128 个",
+    "optionD": "192 个",
+    "explanation": "对于 Spark，1 个容量单位等于 2 个 Spark 虚拟核心，因此 64 个容量单位相当于 64 × 2 = 128 个虚拟核心。"
+  },
+  "DP700-OPT-008": {
+    "question": "某个 Fabric 容量禁用了作业级突发扩展。Spark 作业还能使用突发核心吗？",
+    "optionA": "能，但仅限没有其他作业排队时",
+    "optionB": "不能，所有作业合计不能超过基础核心数",
+    "optionC": "不能，突发核心已从该容量中移除",
+    "optionD": "能，但单个作业不能超过基础核心数",
+    "explanation": "禁用作业级突发扩展后，单个 Spark 作业最多只能使用基础核心数。容量仍然可以使用突发核心，为其他作业留出余量。"
+  },
+  "DP700-OPT-009": {
+    "question": "自动调优默认关闭。可以在哪些范围内使用 spark.ms.autotune.enabled=true 启用它？",
+    "optionA": "环境或单个会话",
+    "optionB": "工作区或容量",
+    "optionC": "容量或租户",
+    "optionD": "单张表或单个查询",
+    "explanation": "可使用 spark.ms.autotune.enabled=true 为整个环境或单个会话启用自动调优。"
+  },
+  "DP700-OPT-010": {
+    "question": "Fabric Spark 的自动调优对哪些查询最有效？",
+    "optionA": "使用 Spark SQL API，耗时不足 15 秒",
+    "optionB": "使用 Spark SQL API，耗时超过 15 秒",
+    "optionC": "使用 RDD API，耗时超过 15 秒",
+    "optionD": "使用 RDD API，耗时不足 15 秒",
+    "explanation": "自动调优最适合反复执行且运行时间超过 15 秒的 Spark SQL API 查询，不适用于 RDD API 代码。"
+  },
+  "DP700-OPT-011": {
+    "question": "按默认设置，Fabric Spark 池的智能缓存大小是多少？",
+    "optionA": "10%",
+    "optionB": "25%",
+    "optionC": "50%",
+    "optionD": "80%",
+    "explanation": "Fabric Spark 池默认启用智能缓存，缓存大小为 50%。缓存满时，系统会释放读取次数最少的数据所占的空间。"
+  },
+  "DP700-OPT-012": {
+    "question": "事件屋的默认批量引入策略会在达到 500 个项或 1 GB 时结束一个批次。它的时间上限是多少？",
+    "optionA": "1 分钟",
+    "optionB": "10 分钟",
+    "optionC": "30 分钟",
+    "optionD": "5 分钟",
+    "explanation": "默认策略会在达到 5 分钟、500 个项或 1 GB 中任一条件时结束该批次，以最先达到的条件为准。"
+  },
+  "DP700-OPT-013": {
+    "question": "排队中的事件要等很久才能在 KQL 表中查询。要缩短这段延迟，降低哪项上限最有效？",
+    "optionA": "批处理策略的时间上限",
+    "optionB": "批处理策略的项数上限",
+    "optionC": "批处理策略的大小上限",
+    "optionD": "分片策略的行数上限",
+    "explanation": "使用批量引入策略控制端到端延迟时，最有效的方法是在表级别调整时间上限。项数和大小达到上限也会结束批次，但 Microsoft 指明用于控制延迟的是时间上限。"
+  },
+  "DP700-OPT-014": {
+    "question": "某项 KQL 保留策略启用了可恢复性。数据被软删除后，多长时间内可以恢复？",
+    "optionA": "24 小时",
+    "optionB": "14 天",
+    "optionC": "7 天",
+    "optionD": "56 天",
+    "explanation": "启用可恢复性后，策略移除的数据可以在软删除后的 14 天内恢复。"
+  },
+  "DP700-OPT-015": {
+    "question": "事件流中有处于活动状态且支持暂停和恢复的节点。要更改吞吐量级别，首先要做什么？",
+    "optionA": "删除这些节点",
+    "optionB": "重新发布事件流",
+    "optionC": "停用这些节点",
+    "optionD": "调高容量规格",
+    "explanation": "这些节点处于活动状态时，无法更改吞吐量级别。需要先停用节点，更新完成后再重新激活它们。"
+  },
+  "DP700-OPT-016": {
+    "question": "在采用默认设置的新 Fabric 工作区中，V-Order 处于什么状态？这种设置有利于哪种工作负载？",
+    "optionA": "关闭，有利于读取密集型工作负载",
+    "optionB": "开启，有利于写入密集型工作负载",
+    "optionC": "开启，有利于读取密集型工作负载",
+    "optionD": "关闭，有利于写入密集型工作负载",
+    "explanation": "新工作区默认禁用 V-Order，以便优化写入密集型工作负载。对于交互式查询和仪表板等读取密集型工作负载，则会启用它。"
+  },
+  "DP700-OPT-017": {
+    "question": "使用自适应目标文件大小时，对于小于 10 GB 的 Delta 表，Fabric Spark 将目标文件大小设为多少？",
+    "optionA": "128 MB",
+    "optionB": "64 MB",
+    "optionC": "256 MB",
+    "optionD": "1 GB",
+    "explanation": "对于小于 10 GB 的 Delta 表，Fabric Spark 的目标文件大小为 128 MB。随着表增大，目标文件大小也会增加，当表超过 10 TB 时可达 1 GB。"
+  },
+  "DP700-OPT-018": {
+    "question": "根据 Microsoft 的说明，Delta 表的哪种写入模式通常能从优化写入功能中受益？",
+    "optionA": "向未分区的表大量追加数据",
+    "optionB": "涉及许多文件的 MERGE 操作",
+    "optionC": "完全覆盖未分区的表",
+    "optionD": "一次性批量加载预先排好序的数据",
+    "explanation": "优化写入对分区表、频繁进行少量插入的表，以及涉及许多文件的 MERGE、UPDATE 或 DELETE 操作最有效。"
+  },
+  "DP700-OPT-019": {
+    "question": "用户可以在 Fabric 仓库中手动创建哪种统计信息？",
+    "optionA": "多列直方图统计信息",
+    "optionB": "单列筛选统计信息",
+    "optionC": "单列直方图统计信息",
+    "optionD": "多列筛选统计信息",
+    "explanation": "用户可以手动创建和更新单列直方图统计信息。不支持多列统计信息。"
+  },
+  "DP700-OPT-020": {
+    "question": "在未更改任何设置的情况下，Fabric 仓库的结果集缓存是如何配置的？",
+    "optionA": "默认关闭，按项设置",
+    "optionB": "默认开启，按工作区设置",
+    "optionC": "默认关闭，按工作区设置",
+    "optionD": "默认开启，按项设置",
+    "explanation": "Fabric 仓库和湖屋的 SQL 分析终结点默认启用结果集缓存，并在项级别进行配置。"
+  },
+  "DP700-OPT-021": {
+    "question": "Fabric 仓库中的缓存结果集多久未使用后就不再复用？",
+    "optionA": "24 小时",
+    "optionB": "1 小时",
+    "optionC": "12 小时",
+    "optionD": "7 天",
+    "explanation": "如果缓存的查询已 24 小时未被使用，系统就不会再复用该缓存结果集。"
+  },
+  "DP700-OPT-022": {
+    "question": "仓库中的一张大表按 OrderDate 进行数据聚类。根据 Microsoft 的指南，在反复执行的查询中，哪个子句从这种聚类中获益最大？",
+    "optionA": "ORDER BY OrderDate DESC",
+    "optionB": "WHERE OrderDate BETWEEN @StartDate AND @EndDate",
+    "optionC": "GROUP BY OrderDate",
+    "optionD": "COUNT(DISTINCT OrderDate)",
+    "explanation": "对聚类列使用 WHERE 筛选条件且反复执行的查询可以从数据聚类中受益，因为系统只需扫描包含筛选范围内数据行的文件。"
+  },
+  "DP700-OPT-023": {
+    "question": "某个复制活动的“复制并行度”设为 8。该值限制什么？",
+    "optionA": "到数据存储的连接数",
+    "optionB": "本次运行的容量单位数",
+    "optionC": "活动内部的线程数",
+    "optionD": "同时运行的复制活动数",
+    "explanation": "复制并行度是复制活动内部的最大线程数。智能吞吐量优化是另一项设置，可选值为自动、标准、均衡或最大。"
+  },
+  "DP700-OPT-024": {
+    "question": "某个复制活动未设置复制并行度。服务在每次运行时依据什么确定并行复制设置？",
+    "optionA": "容量大小和空闲核心数",
+    "optionB": "上次运行的持续时间和行数",
+    "optionC": "网关的 CPU 数量和内存",
+    "optionD": "源与目标的组合以及数据模式",
+    "explanation": "未指定此设置时，服务会根据源与目标的组合以及数据模式，为每次运行选择并行复制设置。"
+  }
+}

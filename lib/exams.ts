@@ -23,6 +23,22 @@ import stateSpanishIds from "./stateSpanishIds.json";
 import { stateLabelEs, stateSpanishTranslation } from "./stateSpanish";
 import { withoutHiddenSpanish } from "./hiddenSpanish";
 import type { Language, TestLanguage } from "@/i18n";
+import ai200Zh from "./examTranslations/ai200.zh.json";
+import auhrZh from "./examTranslations/auhr.zh.json";
+import aumotonswZh from "./examTranslations/aumotonsw.zh.json";
+import aunswZh from "./examTranslations/aunsw.zh.json";
+import auvicZh from "./examTranslations/auvic.zh.json";
+import awsdeaZh from "./examTranslations/awsdea.zh.json";
+import az305Zh from "./examTranslations/az305.zh.json";
+import cabcZh from "./examTranslations/cabc.zh.json";
+import ccspZh from "./examTranslations/ccsp.zh.json";
+import cia1Zh from "./examTranslations/cia1.zh.json";
+import cisaZh from "./examTranslations/cisa.zh.json";
+import dp700Zh from "./examTranslations/dp700.zh.json";
+import md102Zh from "./examTranslations/md102.zh.json";
+import pl300Zh from "./examTranslations/pl300.zh.json";
+import sc300Zh from "./examTranslations/sc300.zh.json";
+import sgbttZh from "./examTranslations/sgbtt.zh.json";
 import cdlEs from "./examTranslations/cdl.es.json";
 import dp700De from "./examTranslations/dp700.de.json";
 import dp700Fr from "./examTranslations/dp700.fr.json";
@@ -3045,8 +3061,9 @@ const aunsw: ExamConfig = {
   translations: {
     es: examTranslation(aunswEs),
     ar: examTranslation(aunswAr),
+    zh: examTranslation(aunswZh),
   },
-  review: { ar: "machine", es: "machine" },
+  review: { ar: "machine", es: "machine", zh: "machine" },
   stateCode: "AUNSW",
   idBase: 7200,
   slug: "/nsw-dkt",
@@ -3116,8 +3133,9 @@ const cabc: ExamConfig = {
     es: examTranslation(cabcEs),
     fr: examTranslation(cabcFr),
     ar: examTranslation(cabcAr),
+    zh: examTranslation(cabcZh),
   },
-  review: { ar: "machine", es: "machine", fr: "machine" },
+  review: { ar: "machine", es: "machine", fr: "machine", zh: "machine" },
   stateCode: "CABC",
   idBase: 6300,
   slug: "/icbc",
@@ -3382,8 +3400,9 @@ const auvic: ExamConfig = {
   translations: {
     es: examTranslation(auvicEs),
     ar: examTranslation(auvicAr),
+    zh: examTranslation(auvicZh),
   },
-  review: { ar: "machine", es: "machine" },
+  review: { ar: "machine", es: "machine", zh: "machine" },
   stateCode: "AUVIC",
   idBase: 7300,
   slug: "/vic-learner-permit",
@@ -12975,8 +12994,9 @@ const cia1: ExamConfig = {
   id: "cia1",
   translations: {
     es: examTranslation(cia1Es),
+    zh: examTranslation(cia1Zh),
   },
-  review: { es: "machine" },
+  review: { es: "machine", zh: "machine" },
   stateCode: "CIA1",
   idBase: 58800,
   slug: "/cia-part-1",
@@ -15776,8 +15796,8 @@ const awssoa: ExamConfig = {
 
 const ccsp: ExamConfig = {
   id: "ccsp",
-  translations: { ja: examTranslation(ccspJa), de: examTranslation(ccspDe) },
-  review: { ja: "machine", de: "machine" },
+  translations: { ja: examTranslation(ccspJa), de: examTranslation(ccspDe), zh: examTranslation(ccspZh) },
+  review: { ja: "machine", de: "machine", zh: "machine" },
   stateCode: "CCSP",
   idBase: 63300,
   slug: "/ccsp",
@@ -16191,8 +16211,9 @@ const ai200: ExamConfig = {
     ja: examTranslation(ai200Ja),
     de: examTranslation(ai200De),
     ar: examTranslation(ai200Ar),
+    zh: examTranslation(ai200Zh),
   },
-  review: { es: "machine", fr: "machine", ja: "machine", de: "machine", ar: "machine" },
+  review: { es: "machine", fr: "machine", ja: "machine", de: "machine", ar: "machine", zh: "machine" },
   stateCode: "AI200",
   idBase: 64000,
   slug: "/ai-200",
@@ -18472,8 +18493,9 @@ const pl300: ExamConfig = {
     fr: examTranslation(pl300Fr),
     ja: examTranslation(pl300Ja),
     de: examTranslation(pl300De),
+    zh: examTranslation(pl300Zh),
   },
-  review: { es: "machine", fr: "machine", ja: "machine", de: "machine" },
+  review: { es: "machine", fr: "machine", ja: "machine", de: "machine", zh: "machine" },
   stateCode: "PL300",
   idBase: 67300,
   slug: "/pl-300",
@@ -19289,8 +19311,9 @@ const az305: ExamConfig = {
     fr: examTranslation(az305Fr),
     ja: examTranslation(az305Ja),
     de: examTranslation(az305De),
+    zh: examTranslation(az305Zh),
   },
-  review: { es: "machine", fr: "machine", ja: "machine", de: "machine" },
+  review: { es: "machine", fr: "machine", ja: "machine", de: "machine", zh: "machine" },
   stateCode: "AZ305",
   idBase: 68100,
   slug: "/az-305",
@@ -19922,8 +19945,9 @@ const auhr: ExamConfig = {
   id: "auhr",
   translations: {
     es: examTranslation(auhrEs),
+    zh: examTranslation(auhrZh),
   },
-  review: { es: "machine" },
+  review: { es: "machine", zh: "machine" },
   stateCode: "AUHR",
   idBase: 68500,
   slug: "/nsw-heavy-vehicle-licence",
@@ -19990,8 +20014,8 @@ const auhr: ExamConfig = {
 
 const awsdea: ExamConfig = {
   id: "awsdea",
-  translations: { ja: examTranslation(awsdeaJa) },
-  review: { ja: "machine" },
+  translations: { ja: examTranslation(awsdeaJa), zh: examTranslation(awsdeaZh) },
+  review: { ja: "machine", zh: "machine" },
   stateCode: "AWSDEA",
   idBase: 68600,
   slug: "/aws-data-engineer",
@@ -23591,8 +23615,9 @@ const aumotonsw: ExamConfig = {
   id: "aumotonsw",
   translations: {
     es: examTranslation(aumotonswEs),
+    zh: examTranslation(aumotonswZh),
   },
-  review: { es: "machine" },
+  review: { es: "machine", zh: "machine" },
   stateCode: "AUMOTONSW",
   idBase: 6355800,
   slug: "/nsw-rider-knowledge",
@@ -26956,8 +26981,9 @@ const md102: ExamConfig = {
     fr: examTranslation(md102Fr),
     ja: examTranslation(md102Ja),
     de: examTranslation(md102De),
+    zh: examTranslation(md102Zh),
   },
-  review: { es: "machine", fr: "machine", ja: "machine", de: "machine" },
+  review: { es: "machine", fr: "machine", ja: "machine", de: "machine", zh: "machine" },
   stateCode: "MD102",
   idBase: 8788500,
   slug: "/md-102",
@@ -27021,8 +27047,9 @@ const sc300: ExamConfig = {
     fr: examTranslation(sc300Fr),
     ja: examTranslation(sc300Ja),
     de: examTranslation(sc300De),
+    zh: examTranslation(sc300Zh),
   },
-  review: { es: "machine", fr: "machine", ja: "machine", de: "machine" },
+  review: { es: "machine", fr: "machine", ja: "machine", de: "machine", zh: "machine" },
   stateCode: "SC300",
   idBase: 2601600,
   slug: "/microsoft-sc-300",
@@ -27391,8 +27418,9 @@ const dp700: ExamConfig = {
     fr: examTranslation(dp700Fr),
     ja: examTranslation(dp700Ja),
     de: examTranslation(dp700De),
+    zh: examTranslation(dp700Zh),
   },
-  review: { es: "machine", fr: "machine", ja: "machine", de: "machine" },
+  review: { es: "machine", fr: "machine", ja: "machine", de: "machine", zh: "machine" },
   stateCode: "DP700",
   idBase: 8689000,
   slug: "/dp-700",
@@ -30180,6 +30208,8 @@ const zak53c3: ExamConfig = {
 
 const sgbtt: ExamConfig = {
   id: "sgbtt",
+  translations: { zh: examTranslation(sgbttZh) },
+  review: { zh: "machine" },
   stateCode: "SGBTT",
   idBase: 12400,
   slug: "/singapore-btt",
@@ -38550,8 +38580,9 @@ const cisa: ExamConfig = {
     es: examTranslation(cisaEs),
     ja: examTranslation(cisaJa),
     de: examTranslation(cisaDe),
+    zh: examTranslation(cisaZh),
   },
-  review: { es: "machine", de: "machine", ja: "machine" },
+  review: { es: "machine", de: "machine", ja: "machine", zh: "machine" },
   stateCode: "CISA",
   idBase: 17100,
   slug: "/cisa",

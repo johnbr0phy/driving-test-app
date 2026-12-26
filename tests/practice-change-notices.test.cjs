@@ -55,3 +55,57 @@ test("2027 application, fee and sitting changes stay scoped to the right event",
   assert.match(EXAM_FACTS.aissee.source.name, /AISSEE-2027/);
   assert.match(EXAM_FACTS.aissee.basedOn, /AISSEE-2026.*practice content/);
 });
+
+test("NASAA retake windows and Wyoming residency requirements stay distinct", () => {
+  for (const id of ["series63", "series65", "series66"]) {
+    const retake = examCostRows(id).find(row => row.label === "Retakes");
+    assert.match(retake.url, /nasaa\.org/);
+    assert.match(retake.value, /30 days.*third failure within two years.*60 days.*January 4, 2027.*180 days/);
+    assert.ok(EXAM_FACTS[id].rows.some(row => row.value.includes("In-person testing only")));
+  }
+  for (const id of ["insurance-wy", "pnc-wy"]) {
+    const row = facts[id].rows.find(row => row.label === "Resident applications");
+    assert.match(row.value, /January 1, 2027.*fingerprints.*FBI.*resident.*transfers/);
+    assert.equal(row.url, "https://doi.wyo.gov/");
+  }
+});
+
+test("DMV study and licensing guidance does not imply a wrong answer", () => {
+  for (const [code, date, languages] of [
+    ["WA", "January 1", ["en", "es", "ko", "vi", "zh"]],
+    ["MN", "January 1", ["en", "es", "vi"]],
+    ["MS", "July 1", ["en", "es"]],
+  ]) {
+    for (const lang of languages) {
+      const html = renderToStaticMarkup(DmvRuleChange({code, lang}));
+      assert.ok(html.includes('lang="' + lang + '"'));
+      assert.match(html, /2027/);
+      if (lang === "en") {
+        assert.ok(html.includes(date + ", 2027"));
+        assert.doesNotMatch(html, /practice answers/);
+      }
+    }
+  }
+});
+
+test("each CCA form fits both outlines without assuming every new task is covered", () => {
+  require("../lib/banks/cca");
+  const exam = require("../lib/exams").getExamById("cca");
+  const { examTestQuestions } = require("../lib/examTestGenerator");
+  const seen = new Set();
+  for (let n = 1; n <= exam.testCount; n++) {
+    const counts = {};
+    const questions = examTestQuestions(exam, n);
+    assert.equal(questions.length, 50);
+    for (const q of questions) {
+      seen.add(q.questionId);
+      counts[q.category] = (counts[q.category] || 0) + 1;
+    }
+    assert.deepEqual([
+      counts.ccaIcdcm + counts.ccaPcs + counts.ccaCpt + counts.ccaEm,
+      counts.ccaPayment + counts.ccaClaims,
+      counts.ccaRecords, counts.ccaCompliance, counts.ccaIt, counts.ccaPrivacy,
+    ], [16, 12, 7, 7, 4, 4]);
+  }
+  assert.equal(seen.size, 200);
+});

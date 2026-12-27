@@ -51,15 +51,23 @@ const faqs = [
   },
   {
     q: "What do I need to sit the learner licence test?",
-    a: "You must be at least 16. At the licensing agent you pass an eyesight check, show proof of identity and pay the learner licence application fee. The test is offered in several languages besides English, including te reo Māori. If you fail twice on the same day you must wait 10 working days before trying again.",
+    a: "You must be at least 16. At the licensing agent, show proof of identity, meet the eyesight requirements and pay the learner licence application fee. From 25 January 2027 the routine eyesight check ends for restricted and full car licence applications. Learners still need to meet the eyesight requirements. The test is offered in several languages besides English, including te reo Māori. If you fail twice on the same day you must wait 10 working days before trying again.",
   },
   {
     q: "What can I do on a learner licence?",
     a: "You may drive only with a supervisor beside you in the front passenger seat who has held a full licence for that class for at least two years. L plates must be shown on the front and back of the car, you may carry passengers only if your supervisor agrees, and if you are under 20 your alcohol limit is zero.",
   },
   {
-    q: "Are the licence rules changing in 2026 and 2027?",
-    a: "Yes. From 1 October 2026 drivers must leave at least 1.5 metres when passing cyclists, horse riders, pedestrians and others not in a motor vehicle going the same way, and on roads of 60 km/h or less must give way to a bus that has signalled for 3 seconds to pull out. From 25 January 2027 the car learner stage becomes 12 months for drivers under 25 (six with an approved course or logged supervised hours), the restricted stage becomes 12 months for under 25s and 6 months for older drivers, hazard perception moves into the restricted test and the full licence practical test is removed. The theory test itself stays 35 questions with 32 to pass. Check NZTA before you book.",
+    q: "What changed on 1 October 2026?",
+    a: "From 1 October 2026 drivers must leave at least 1.5 metres when passing cyclists, horse riders, pedestrians and others not in a motor vehicle going the same way, and on roads of 60 km/h or less must give way to a bus that has signalled for 3 seconds to pull out.",
+  },
+  {
+    q: "How long do I need to hold a car learner licence from 25 January 2027?",
+    a: "Count from the date you got your learner licence, even if you already have it when the rules change. If you are 25 or older, the minimum is 6 months. If you are under 25, the minimum is 12 months. You can cut it to 6 months by completing an approved learner course or logging 60 hours of supervised driving. For the 60 hours, use an approved logbook and have your supervisor confirm each drive. Only driving you do and log from 25 January 2027 counts.",
+  },
+  {
+    q: "How do I move from a restricted to a full car licence from 25 January 2027?",
+    a: "The minimum restricted period is 12 months if you are under 25 and 6 months if you are 25 or older. This includes drivers who already hold a restricted licence. Each time qualifying demerit points are recorded on your restricted licence, you have to wait an extra 6 months. Points recorded from 7 May 2026 can count. Pending demerits can delay your full licence. Hazard perception moves to the restricted test. On the standard car licence path, you no longer sit a separate full licence practical test.",
   },
   {
     q: "Are these the real learner licence test questions?",
@@ -238,7 +246,7 @@ export default function NzLearnerLicenceLandingPage() {
             <div>
               <h3 className="text-xl font-semibold text-gray-900 dark:text-gray-50 mb-3">3. Know your own licence rules</h3>
               <p>
-                Expect questions on the learner and restricted conditions, the zero alcohol limit for under 20s, the adult limits of 250 micrograms per litre of breath and 50 milligrams per 100 millilitres of blood, and 100 demerit points in two years. These are the rules you will drive under for the next year or more.
+                Expect questions on the learner and restricted conditions, the zero alcohol limit for under 20s, the adult limits of 250 micrograms per litre of breath and 50 milligrams per 100 millilitres of blood, and 100 demerit points in two years.
               </p>
             </div>
             <div>
@@ -264,6 +272,9 @@ export default function NzLearnerLicenceLandingPage() {
             </div>
           ))}
         </div>
+        <p className="mt-8 text-gray-600 dark:text-gray-300">
+          <a className="underline" href="https://nzta.govt.nz/assets/Driver-Licences/docs/GDLS-DL-leaflet.pdf">NZTA guide to the licence changes</a> and <a className="underline" href="https://nzta.govt.nz/assets/resources/rules/transport-instruments/driver-licensing-supervised-driving-hours-instrument-LTI-DLR-17A.1.pdf#page=3">rules for logging supervised driving</a>
+        </p>
       </div>
 
       <ExamSampleQuestions examId="nzroad" guestOnly />

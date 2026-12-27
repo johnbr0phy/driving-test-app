@@ -2342,7 +2342,7 @@ export const EXAM_FACTS: Record<string, ExamFacts> = {
       { label: "Pass mark", value: "70% on each assessment" },
     ],
     basedOn: "AAT's Level 3 Diploma in Accounting qualification specification (version 5.13, September 2026), checked December 2026",
-    source: { name: "AAT: Level 3 Diploma in Accounting qualification specification", url: "https://aat.org.uk/files/AAT-Level-3-Diploma-in-Accounting-qualification-specification.pdf" },
+    source: { name: "AAT: Level 3 Diploma in Accounting qualification specification", url: "https://www.aat.org.uk/files/AAT-Level-3-Diploma-in-Accounting-qualification-specification.pdf" },
   },
   fnp: {
     answer:
@@ -7407,7 +7407,8 @@ export const EXAM_FACTS: Record<string, ExamFacts> = {
     answer:
       "SERU (Safety, Equality and Regulatory Understanding) is the computer-based assessment that people applying for or holding a London private hire (PHV) driver's licence take at a TfL assessment centre. It tests the PHV Driver's Handbook: licensing rules, carrying out bookings, staying safe, driver behaviour, driving and parking in London, equality and disability, safeguarding and ridesharing. Passing it also shows the English reading and writing a London PHV licence needs. TfL does not publish the question count; driver guides report about 36 to 37 multiple-choice and sentence-completion questions with a 60 percent pass mark.",
     rows: [
-      { label: "From 4 January 2027", value: "Unless your private hire vehicle is exempt, check that it displays the required TfL signs with safety information and instructions for making a complaint." },
+      { label: "From 4 January 2027", value: "Unless your private hire vehicle is exempt, it must display TfL signs with safety information and instructions for making a complaint." },
+      { label: "Driver licence condition", value: "If TfL issued or renewed your PHV driver licence on or after 1 July 2025, you must check that the signs are in place unless the vehicle is exempt." },
       { label: "Questions", value: "About 36 to 37 (reported)" },
       { label: "Format", value: "Multiple choice and sentence completion" },
       { label: "Time", value: "45 to 60 minutes (reported)" },
@@ -8931,7 +8932,7 @@ export const EXAM_FACTS: Record<string, ExamFacts> = {
   },
   nlmoto: {
     answer:
-      "The Dutch motorcycle theory exam (theorie-examen motor) is one CBR exam for every motorcycle licence, A1, A2 and A. You answer 50 questions on traffic rules and traffic insight on a touchscreen, plus 2 unscored test questions, after 2 practice questions. You have 30 minutes, or 45 minutes with extra time or an individually guided exam, and you pass with at least 41 of the 50 correct. The result appears straight after the exam. You can sit it from age 17. The exam is in Dutch; for another language you book an exam with an approved interpreter. Questions come in several formats, often on a picture. After the theory exam come the practical exams AVB (vehicle control) and AVD (traffic participation).",
+      "The CBR uses the same motorcycle theory exam (theorie-examen motor) for A1, A2 and A. You answer 50 questions on traffic rules and traffic insight on a touchscreen, plus 2 unscored test questions, after 2 practice questions. You have 30 minutes, or 45 minutes with extra time or an individually guided exam, and you pass with at least 41 of the 50 correct. The result appears straight after the exam. You can sit it from age 17. The exam is in Dutch. For another language, book an exam with an approved interpreter. Questions come in several formats, often with a picture. The practical test covers vehicle control (AVB) and road riding (AVD). Riders who have held A1 for at least two years can move to A2 with a practical test alone. A2 holders moving to A also skip the theory test.",
     rows: [
       { label: "Run by", value: "CBR (Centraal Bureau Rijvaardigheidsbewijzen)" },
       { label: "Questions", value: "50 scored, plus 2 unscored test questions" },
@@ -10557,17 +10558,17 @@ export const EXAM_FACTS: Record<string, ExamFacts> = {
   },
   nzmoto: {
     answer:
-      "The Class 6 learner licence is the first step to riding a motorcycle in New Zealand. You must be at least 16 and pass a basic handling skills test with an approved motorcycle instructor, then a computer-based multi-choice theory test on the road rules for motorcyclists at a driver licensing agent. Published guidance gives it the same format as the car learner test, 35 questions with at least 32 right to pass (drive.govt.nz gives 30 minutes for that test). On a learner licence you ride with no passenger, show an L plate on the rear, stay off the road between 10 pm and 5 am, do not tow, and ride only a LAMS-approved motorcycle.",
+      "To get a Class 6 motorcycle learner licence in New Zealand, you must be at least 16. Pass a basic handling skills test with an approved motorcycle riding instructor, then take a 35-question theory test on a computer at a driver licensing agent. On a learner licence you ride with no passenger, show an L plate on the rear, stay off the road between 10 pm and 5 am, do not tow, and ride only a LAMS-approved motorcycle.",
     rows: [
-      { label: "Questions", value: "35 multi-choice (as the car learner test)" },
-      { label: "Pass mark", value: "32 of 35" },
+      { label: "Questions", value: "35 multiple choice" },
+      { label: "Tigertest practice pass mark", value: "32 of 35" },
       { label: "Minimum age", value: "16" },
       { label: "First", value: "Basic handling skills test with an instructor" },
       { label: "Learner conditions", value: "No pillion, rear L plate, no riding 10 pm to 5 am, LAMS bike" },
       { label: "Run by", value: "NZTA Waka Kotahi, at licensing agents" },
     ],
-    basedOn: "drive.govt.nz learner test page, ACC Ride Forever licensing and LAMS pages, and Wikipedia's summary of NZ licensing, checked November 2026 (NZTA's motorcycle pages could not be read)",
-    source: { name: "drive.govt.nz: Doing the learner licence test", url: "https://drive.govt.nz/learner-licence/doing-the-learner-licence-test" },
+    basedOn: "NZTA Factsheet 28, Learning to ride, checked December 2026",
+    source: { name: "NZTA: Learning to ride", url: "https://www.nzta.govt.nz/assets/resources/factsheets/28/docs/28-learning-to-ride.pdf" },
   },
   nzheavy: {
     answer:

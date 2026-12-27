@@ -124,6 +124,7 @@ test("local requirements stay specific to vehicle, region and test date", () => 
     assert.match(notice(id, "From 1 January 2027"), /before 29 May 2026.*standard theory test.*31 December 2026/);
   }
   assert.match(notice("ukseru", "From 4 January 2027"), /private hire vehicle is exempt/);
+  assert.match(notice("ukseru", "Driver licence condition"), /issued or renewed your PHV driver licence on or after 1 July 2025.*vehicle is exempt/);
   assert.match(notice("ukcabseru", "From 4 January 2027"), /Taxi drivers.*designated position/);
   for (const lang of ["en", "es", "vi", "ko", "zh"]) {
     const html = renderToStaticMarkup(DmvRuleChange({ code: "MD", lang }));
@@ -133,4 +134,12 @@ test("local requirements stay specific to vehicle, region and test date", () => 
   }
   assert.match(facts["cna-ma"].rows.find(r => r.label === "Exam transition").value, /expects.*early 2027/);
   assert.match(notice("sat", "From spring 2027"), /does not count toward your total/);
+});
+
+test("NZ motorcycle facts keep the car test time and licence changes separate", () => {
+  const { answer, rows, source } = EXAM_FACTS.nzmoto;
+  assert.match(answer, /35-question theory test/);
+  assert.doesNotMatch(answer, /30 minutes|supervised driving hours/);
+  assert.equal(rows.find(row => row.label === "Tigertest practice pass mark").value, "32 of 35");
+  assert.match(source.url, /28-learning-to-ride\.pdf$/);
 });

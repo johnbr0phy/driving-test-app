@@ -23,6 +23,9 @@ const metaDescription =
 const description =
   "Practice for the AAT Level 3 Diploma in Accounting: 200 original questions across all four units, from depreciation, accruals, the extended trial balance and partnership accounts to marginal and absorption costing, overheads, variances, break-even and cash, VAT schemes, tax points, returns and payroll, and business awareness, ethics and money laundering. Four 50-question tests weighted like AAT's unit grade weights, with the 70% pass mark and an explanation on every question.";
 
+const taxAssessmentVersion =
+  "AAT lists two start dates for Finance Act 2026. The tax unit says 25 January 2027 and the update table says 26 January. If you sit the assessment around those dates, ask your training provider whether to study Finance Act 2025 or 2026. These questions use December 2026 UK VAT and payroll rules and exclude Northern Ireland.";
+
 export const metadata: Metadata = {
   title,
   description: metaDescription,
@@ -99,7 +102,7 @@ const jsonLd = {
           name: "Which Finance Act does Tax Processes for Businesses use?",
           acceptedAnswer: {
             "@type": "Answer",
-            text: "AAT updates the unit for each Finance Act. The specification has a Finance Act 2025 version and a Finance Act 2026 version for assessments from 25 January 2027. The questions here use the UK VAT and payroll rules current in December 2026, and Northern Ireland rules are not covered, as in the real unit.",
+            text: taxAssessmentVersion,
           },
         },
         {
@@ -294,7 +297,7 @@ export default function Ukaat3LandingPage() {
           <div>
             <h3 className="font-semibold text-lg text-gray-900 dark:text-gray-50 mb-2">Which Finance Act does Tax Processes for Businesses use?</h3>
             <p className="text-gray-600 dark:text-gray-300">
-              AAT updates the unit for each Finance Act. The specification has a Finance Act 2025 version and a Finance Act 2026 version for assessments from 25 January 2027. The questions here use the UK VAT and payroll rules current in December 2026, and Northern Ireland rules are not covered, as in the real unit.
+              {taxAssessmentVersion}
             </p>
           </div>
           <div>

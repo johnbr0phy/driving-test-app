@@ -46,11 +46,15 @@ export const metadata: Metadata = {
 const faqs = [
   {
     q: "What is the NZ motorcycle learner licence theory test like?",
-    a: "It is a computer-based multi-choice test on New Zealand's road rules for motorcyclists, taken at a driver licensing agent. Published guidance gives the same format as the car learner test, 35 questions with at least 32 right to pass, and drive.govt.nz gives 30 minutes for that test. NZTA's motorcycle pages could not be checked for this page, so confirm the details when you book. The mock tests here are 35 questions with 32 as the pass line.",
+    a: "At a driver licensing agent you answer 35 multiple-choice questions on a computer. They cover road rules and safe riding. Each Tigertest practice test has 35 questions, with 32 correct answers needed to pass.",
   },
   {
     q: "What do I need to do before the motorcycle theory test?",
-    a: "You must be at least 16, and before the theory test you complete a basic handling skills test (BHST) with a motorcycle instructor. For the car learner licence, NZTA's learner site lists an eyesight check and proof of identity at the licensing agent; check NZTA's motorcycle licence page for what to bring.",
+    a: "You must be at least 16 to apply for a motorcycle learner licence. First pass a basic handling skills test with an approved motorcycle riding instructor. Take your certificate and proof of identity to a driver licensing agent. You must also show that your eyesight meets the required standard.",
+  },
+  {
+    q: "What changes for motorcycle licences on 25 January 2027?",
+    a: "You still need to meet the eyesight requirements when you apply for a Class 6 learner licence. The standard eyesight check ends for restricted and full motorcycle licence applications. To move from a restricted to a full motorcycle licence, riders still need to pass a practical test or complete an approved competency-based assessment.",
   },
   {
     q: "What can I do on a motorcycle learner licence?",
@@ -263,6 +267,9 @@ export default function NzMotorcycleLearnerLandingPage() {
             </div>
           ))}
         </div>
+        <p className="mt-8 text-gray-600 dark:text-gray-300">
+          <a className="underline" href="https://www.nzta.govt.nz/assets/resources/factsheets/28/docs/28-learning-to-ride.pdf#page=2">NZTA guide to motorcycle licences</a> and <a className="underline" href="https://nzta.govt.nz/assets/Driver-Licences/docs/GDLS-DL-leaflet.pdf">eyesight changes from 25 January 2027</a>
+        </p>
       </div>
 
       <ExamSampleQuestions examId="nzmoto" />

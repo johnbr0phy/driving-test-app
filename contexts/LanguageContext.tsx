@@ -2,7 +2,8 @@
 
 import { createContext, useContext, useEffect, useMemo, useCallback, useState } from "react";
 import { useParams, usePathname, useRouter } from "next/navigation";
-import { Language, interfaceForTest, type EnglishLocale, type TestLanguage } from "@/i18n";
+import { DMV_LANGUAGES, Language, interfaceForTest, type EnglishLocale, type TestLanguage } from "@/i18n";
+import { testLanguageFor } from "@/lib/testLanguage";
 import { createTestT } from "@/i18n/testOnly";
 import { useStore } from "@/store/useStore";
 import { isDmvLandingPath, pageLanguage, testPageLanguage, pageEnglishLocale } from "@/lib/pageLanguage";
@@ -81,7 +82,10 @@ export function LanguageProvider({ children, documentRoot = false }: {
   const testLang = testPageLanguage(pathname, preferredLanguage, testLanguages ?? {}, dmvState);
   // Both an exam URL and an active test can request exam-only copy. The
   // shared controls use a site dictionary for any labels it doesn't define.
-  const contentLang = emailLang ?? homeLang ?? testLang ?? pageLanguage(pathname, pagePreferred, chosen);
+  // The national DMV landing has a single URL for all question languages.
+  const nationalDmv = mounted && pathname === "/dmv-practice-test"
+    ? testLanguageFor(testLanguages?.dmv, DMV_LANGUAGES, preferredLanguage, "en") : null;
+  const contentLang = emailLang ?? homeLang ?? testLang ?? nationalDmv ?? pageLanguage(pathname, pagePreferred, chosen);
   const language = interfaceForTest(contentLang);
 
   // Cookie-only visitors (including geo-selected UK) may not have an account

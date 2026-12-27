@@ -10,6 +10,7 @@ All questions are original. The California Board of Behavioral Sciences (BBS) an
 - [`pearson` Pearson California BBS examination directory](https://www.pearsonvue.com/us/en/cabbs.html), fetched 2026-12-26. Vendor index of current outlines and candidate information.
 - [`handbook` Pearson 580500, California BBS Candidate Handbook](https://www.pearsonvue.com/content/dam/VUE/vue/en/documents/publications/580500.pdf), fetched 2026-12-26. October 2026, pp. 6, 10, 15 and 16. Time, item counts, pretest items, scoring and retakes.
 - [`bbsexam` BBS California Law and Ethics examinations](https://www.bbs.ca.gov/exams/calaw_ethics.html), fetched 2026-12-26. Board guidance and candidate eligibility.
+- [BBS 2025 Sunset Review Report](https://www.bbs.ca.gov/pdf/publications/bbs_2025_sunset_report.pdf), fetched 2026-12-27. Page 59 describes the multiple-choice format. The current outline and candidate handbook govern the exam content and timing.
 - [`bbsexamnews` BBS exam news](https://www.bbs.ca.gov/exams/news.html), fetched 2026-12-26. Exam development and format announcements.
 - [`approved25` BBS 2025 legislation table](https://www.bbs.ca.gov/pdf/legarchive_25.pdf), fetched 2026-12-26. Enacted bills for the 2026 cycle, including SB 775.
 - [`approved26` BBS 2026 legislation table](https://www.bbs.ca.gov/pdf/legarchive_26.pdf), fetched 2026-12-26. Enacted bills, effective dates and deferred provisions for 2027 and later.
@@ -181,10 +182,11 @@ These professional recommendations inform applied ethics scenarios. Identify the
     "authority": "https://leginfo.legislature.ca.gov/faces/billNavClient.xhtml?bill_id=202520260AB1598",
     "crossCheck": "https://www.bbs.ca.gov/pdf/legarchive_26.pdf",
     "edition": "AB 1598 and BBS 2026 legislation table",
-    "checked": "2026-12-26",
+    "checked": "2026-12-27",
     "effective": null,
-    "outcome": "confirmed",
-    "finding": "The chaptered text and Board schedule place changes after this sitting. The January 2027 transition and delayed 2030 provision are excluded."
+    "outcome": "resolved",
+    "conflict": "https://www.bbs.ca.gov/pdf/ab_1598_fact_sheet.pdf",
+    "finding": "The Board describes the seven-year rule as starting January 1, 2030. AB 1598 section 19, Business and Professions Code 4992.09(d), expressly exempts covered applications received through that date. The statute controls. The bank excludes this rule and the January 2027 examination changes."
   },
   {
     "kind": "law",

@@ -10,9 +10,9 @@ Clinical publications below generally give publication dates without a separate 
 
 - [NBRC Respiratory Therapy Examination, 2026 application cycle](https://www.nbrc.org/rt/), fetched 2026-12-26. United States, English RT exam format, credentials and first administration.
 - [NBRC examinations directory](https://www.nbrc.org/nbrcexaminations/), fetched 2026-12-26. Exam availability including the separate TMC and CSE transition dates.
-- [NBRC RT Detailed Content Outline, January 2027](https://www.nbrc.org/wp-content/uploads/2025/10/NBRC-RT-Detailed-Content-Outline-January-2027.pdf), fetched 2026-12-26. Tasks and scored distribution on pp. 22 to 24, including clinical judgment cases by patient group.
+- [NBRC RT Detailed Content Outline, January 2027](https://www.nbrc.org/wp-content/uploads/2025/10/NBRC-RT-Detailed-Content-Outline-January-2027.pdf), fetched 2026-12-26. Domain counts on pp. 2, 11 and 15. Totals and clinical judgment cases by patient group on pp. 22 to 24.
 - [NBRC Examination Changes Coming in 2027](https://www.nbrc.org/examination-changes-coming-in-2027-new-details-added/), fetched 2026-12-26. Single-exam transition and continuing CSE access for qualifying TMC candidates.
-- [NBRC Candidate Handbook](https://www.nbrc.org/candidate-handbook), fetched 2026-12-26. Credential transition on January 1, 2027, p. 4. The FAQ separately specifies the first administration.
+- [NBRC Candidate Handbook](https://www.nbrc.org/candidate-handbook), fetched 2026-12-26. Pretesting on printed p. 4 and credential transition on January 1, 2027 on printed p. 5. The FAQ separately specifies the first administration.
 
 ## Testing, equipment and interventions
 
@@ -70,10 +70,10 @@ Clinical publications below generally give publication dates without a separate 
     "authority": "https://www.nbrc.org/rt/",
     "crossCheck": "https://www.nbrc.org/wp-content/uploads/2025/10/NBRC-RT-Detailed-Content-Outline-January-2027.pdf",
     "edition": "NBRC Respiratory Therapy Examination, 2026 application cycle",
-    "checked": "2026-12-26",
+    "checked": "2026-12-27",
     "effective": "2026-10-01",
     "outcome": "confirmed",
-    "finding": "The FAQ opens applications October 1, 2026 for a first test date of January 4, 2027. The effective date here is for applications. The linked January 2027 outline assigns 100 scored items to breadth and 60 to clinical judgment. With 25 pretest items candidates answer 185 questions in four hours. Low and high cut scores lead to CRT and RRT respectively. No numerical thresholds are specified on this page."
+    "finding": "The FAQ opens applications October 1, 2026 for a first test date of January 4, 2027. The effective date here is for applications. The credential change takes effect January 1, 2027. This bank offers advance practice for the new examination. It does not model the TMC or CSE. The linked January 2027 outline assigns 100 scored items to breadth and 60 to clinical judgment. With 25 pretest items candidates answer 185 questions in four hours. Low and high cut scores lead to CRT and RRT respectively. No numerical thresholds are specified on this page."
   },
   {
     "kind": "guidance",

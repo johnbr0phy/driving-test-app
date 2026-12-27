@@ -11706,6 +11706,34 @@
     --brand-gradient-to: 213 40% 96%;
   }
 
+  /* NBRC Respiratory Therapy, deep leaf green */
+  [data-theme="nbrcrt"] {
+    --brand: 94 100% 10%;
+    --brand-foreground: 0 0% 100%;
+    --brand-light: 94 40% 96%;
+    --brand-hover: 94 100% 6%;
+    --brand-dark: 94 100% 5%;
+    --brand-darker: 94 95% 4%;
+    --brand-muted: 94 30% 68%;
+    --brand-border: 94 30% 80%;
+    --brand-border-light: 94 25% 90%;
+    --brand-gradient-to: 84 40% 96%;
+  }
+
+  /* California LCSW Law and Ethics */
+  [data-theme="calcswle"] {
+    --brand: 294 35% 10%;
+    --brand-foreground: 0 0% 100%;
+    --brand-light: 294 40% 96%;
+    --brand-hover: 294 35% 6%;
+    --brand-dark: 294 35% 5%;
+    --brand-darker: 294 30% 4%;
+    --brand-muted: 294 30% 68%;
+    --brand-border: 294 30% 80%;
+    --brand-border-light: 294 25% 90%;
+    --brand-gradient-to: 284 40% 96%;
+  }
+
   /* Dark mode. Tokens follow Tailwind's gray scale so the dark: variants
      written in components (gray-950 page, gray-900 card, gray-800 border)
      and the shadcn primitives read as one surface system. */
@@ -11752,6 +11780,30 @@
     --chart-3: 30 80% 55%;
     --chart-4: 280 65% 60%;
     --chart-5: 340 75% 55%;
+  }
+
+  .dark [data-theme="calcswle"] {
+    --brand: 294 35% 50%;
+    --brand-hover: 294 35% 42%;
+    --brand-light: 294 40% 13%;
+    --brand-gradient-to: 284 40% 11%;
+    --brand-border-light: 294 25% 24%;
+    --brand-border: 294 30% 34%;
+    --brand-muted: 294 30% 45%;
+    --brand-dark: 294 35% 65%;
+    --brand-darker: 294 30% 78%;
+  }
+
+  .dark [data-theme="nbrcrt"] {
+    --brand: 94 100% 26.1%;
+    --brand-hover: 94 100% 18.1%;
+    --brand-light: 94 40% 13%;
+    --brand-gradient-to: 84 40% 11%;
+    --brand-border-light: 94 25% 24%;
+    --brand-border: 94 30% 34%;
+    --brand-muted: 94 30% 45%;
+    --brand-dark: 94 100% 65%;
+    --brand-darker: 94 95% 78%;
   }
 
   .dark [data-theme="abrcore"] {

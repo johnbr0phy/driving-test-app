@@ -200,7 +200,7 @@ for (const [id, langs] of Object.entries(require("../lib/v2/translationIds.json"
     const samples = nodes.find(e => e.type === SampleCardsV2).props.sample;
     assert.equal(samples.length, 4);
     for (const item of samples) assert.deepEqual(item, guest.get(item.id));
-    for (const lang of ["en", "es", ...langs.filter(l => l !== "ko")]) {
+    for (const lang of require("../lib/v2/languages.ts").v2Languages(exam).filter(l => l !== "ko")) {
       const links = elements(LandingLanguageLink({ examId: exam.id, lang }));
       assert.ok(links.some(e => e.props.href === path && e.props.hrefLang === "ko"));
     }
@@ -246,7 +246,7 @@ for (const [id, langs] of Object.entries(require("../lib/v2/translationIds.json"
     const samples = nodes.find(e => e.type === SampleCardsV2).props.sample;
     assert.equal(samples.length, 4);
     for (const item of samples) assert.deepEqual(item, guest.get(item.id));
-    for (const lang of ["en", "es", ...langs.filter(l => l !== "de")]) {
+    for (const lang of require("../lib/v2/languages.ts").v2Languages(exam).filter(l => l !== "de")) {
       const links = elements(LandingLanguageLink({ examId: exam.id, lang }));
       assert.ok(links.some(e => e.props.href === path && e.props.hrefLang === "de"));
     }
@@ -276,7 +276,7 @@ for (const [id, slug] of Object.entries({ wonderlic: "wonderlic", safe: "safe-ag
     const samples = nodes.find(e => e.type === SampleCardsV2).props.sample;
     assert.equal(samples.length, 4);
     for (const item of samples) assert.deepEqual(item, guest.get(item.id));
-    for (const lang of ["en", "es"]) {
+    for (const lang of require("../lib/v2/languages.ts").v2Languages(exam).filter(l => l !== "fr")) {
       const links = elements(LandingLanguageLink({ examId: exam.id, lang }));
       assert.ok(links.some(e => e.props.href === path && e.props.hrefLang === "fr"));
     }

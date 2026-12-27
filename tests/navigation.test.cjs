@@ -124,7 +124,7 @@ test("Hungarian translated and native exam pages use the right name even with an
   assert.match(runner, /aria-label="Kilépés"/);
 });
 
-test("header uses the resolved practice copy and renders links for every exam language", () => {
+test("header uses the resolved practice copy and identifies the current exam language and links all alternatives", () => {
   const dashboard = header("/nyc-food-protection/dashboard", "es");
   assert.match(dashboard, /Protección de alimentos de NYC/);
   assert.match(dashboard, /Iniciar sesión/);
@@ -133,9 +133,12 @@ test("header uses the resolved practice copy and renders links for every exam la
   const urls = ["", "/es", "/zh", "/ru", "/bn"].map(prefix => prefix + "/nyc-food-protection-practice-test");
   for (const url of urls) {
     const html = header(url, "es");
-    for (const link of urls) assert.ok(html.includes(`href="${link}"`), url + " links to " + link);
+    for (const link of urls.filter(link => link !== url)) assert.ok(html.includes(`href="${link}"`), url + " links to " + link);
     assert.ok(html.includes("Русский") && html.includes("বাংলা"));
-    assert.ok(html.match(/<a [^>]*aria-current="page"[^>]*>/g)?.some(a => a.includes(`href="${url}"`)));
+    const lang = url === urls[0] ? "en" : url.split("/")[1];
+    const label = require("../i18n/index.ts").TEST_LANGUAGES.find(l => l.code === lang).label;
+    assert.ok(html.includes(`<details lang="${lang}"`), url);
+    assert.ok(html.match(/<strong aria-current="page"[^>]*>[^<]+<\/strong>/)?.[0].includes(`>${label}</strong>`), url);
   }
   assert.doesNotMatch(header("/cdl-practice-test", "es"), /Русский|বাংলা/);
 });

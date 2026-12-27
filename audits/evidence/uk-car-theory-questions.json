@@ -1,0 +1,63 @@
+{
+  "bank": "data/uk-car-theory-questions.json",
+  "sources": "tools/intl/ukcar/sources.md",
+  "items": {
+    "UKCAR-EMG-003": {
+      "author": "uk-first-aid-author",
+      "citations": [
+        {
+          "claim": "During CPR, ask a bystander for an AED first and start using it promptly.",
+          "url": "https://www.gov.uk/government/news/new-theory-test-questions-aim-to-boost-cardiac-arrest-survival-rate",
+          "edition": "DVSA first aid update, 13 August 2025",
+          "locator": "If you think somebody has gone into cardiac arrest",
+          "quote": "If there is someone with you, ask them to find an AED and use it as soon as you can."
+        },
+        {
+          "claim": "AED means automated external defibrillator.",
+          "url": "https://www.gov.uk/government/news/new-theory-test-questions-aim-to-boost-cardiac-arrest-survival-rate",
+          "edition": "DVSA first aid update, 13 August 2025",
+          "locator": "Theory test question bank changes",
+          "quote": "automated external defibrillators (AEDs)"
+        },
+        {
+          "claim": "Call 999 for emergency help.",
+          "url": "https://www.gov.uk/guidance/the-highway-code/annex-7-first-aid-on-the-road",
+          "edition": "The Highway Code, 22 October 2025",
+          "locator": "Annex 7, section 2, Get help",
+          "quote": "Get someone to call the appropriate emergency services on 999 or 112 as soon as possible."
+        },
+        {
+          "claim": "Start chest compressions and keep giving CPR while help is on the way.",
+          "url": "https://www.gov.uk/guidance/the-highway-code/annex-7-first-aid-on-the-road",
+          "edition": "The Highway Code, 22 October 2025",
+          "locator": "Annex 7, section 4, Breathing",
+          "quote": "If there are no signs of breathing, start CPR."
+        },
+        {
+          "claim": "Continue CPR while another person fetches the AED.",
+          "url": "https://www.gov.uk/guidance/the-highway-code/annex-7-first-aid-on-the-road",
+          "edition": "The Highway Code, 22 October 2025",
+          "locator": "Annex 7, section 4, Breathing",
+          "quote": "Don’t stop until the casualty starts breathing again or a medical professional takes over."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "83b92175955efa74b6664771514c07ee40c9810ae4de95ecc96de09145cc0c15",
+        "reviewer": "finalsource",
+        "reason": "DVSA's 2026 first aid guidance for car candidates directs a second person to find an AED for prompt use after 999 and CPR. Highway Code Annex 7 supports continuing CPR while the helper is away. A general first aid kit, a pocket mask for breaths and an oxygen cylinder cannot deliver defibrillation or take priority under that guidance.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-26",
+      "documents": {
+        "https://www.gov.uk/government/news/new-theory-test-questions-aim-to-boost-cardiac-arrest-survival-rate": "0a35af9e09850ab4e26e6f326743af7ba13536e5f94c4df5f7d2cb1d939a426d",
+        "https://www.gov.uk/guidance/the-highway-code/annex-7-first-aid-on-the-road": "b410c1d38fbba87fd7876b6cfd57ff8c56fc21e994d28f1929c6c73253d199e1"
+      }
+    }
+  }
+}

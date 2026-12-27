@@ -134,3 +134,47 @@ test("local requirements stay specific to vehicle, region and test date", () => 
   assert.match(facts["cna-ma"].rows.find(r => r.label === "Exam transition").value, /expects.*early 2027/);
   assert.match(notice("sat", "From spring 2027"), /does not count toward your total/);
 });
+
+test("California's 2027 notarial fees leave the immigration form limit separate", () => {
+  const bank = require("../data/notary-ca-questions.json");
+  const answer = id => {
+    const row = bank.find(q => q.questionId === "CANOT-" + id);
+    return row["option" + row.correctAnswer];
+  };
+  assert.deepEqual(["001", "002", "003", "004", "005", "006", "007", "029", "030"].map(
+    n => answer("FEE-" + n)
+  ), ["$20 per signature", "$60", "$20", "Taking a deposition", "$59", "$12",
+    "Certifying a power of attorney copy", "$40", "$80"]);
+  assert.equal(answer("IMM-003"), "$15 per person per set");
+  assert.doesNotMatch(facts["notary-ca"].rows.find(r => r.label === "Notary fees").value, /still use/);
+});
+
+test("R-410A installation dates depend on the equipment and scope of the permit", () => {
+  const bank = require("../data/r410a-questions.json");
+  const [split, vrf, permit] = ["016", "021", "022"].map(
+    n => bank.find(q => q.questionId === "R410A-REG-" + n)
+  );
+  for (const q of [split, vrf]) assert.match(q.explanation, /700 or more/);
+  assert.match(split["option" + split.correctAnswer], /before 2025/);
+  assert.equal(vrf["option" + vrf.correctAnswer], "January 1, 2027");
+  assert.equal(permit["option" + permit.correctAnswer], "January 1, 2028");
+  assert.match(permit.explanation, /before October 5, 2023.*specify.*for that system/);
+  for (const q of [vrf, permit]) assert.match(q.explanation, /before January 1, 2026/);
+});
+
+test("both UK theory banks teach AED use and keep adult CPR practice", () => {
+  const { getExamById } = require("../lib/exams");
+  const { examTestQuestions, getExamTrainingSetQuestions } = require("../lib/examTestGenerator");
+  for (const id of ["ukcar", "ukmoto"]) {
+    require("../lib/banks/" + id);
+    const exam = getExamById(id);
+    const tests = [1, 2, 3, 4].flatMap(n => examTestQuestions(exam, n));
+    const sets = exam.trainingSets.flatMap(s => getExamTrainingSetQuestions(exam, s.setNumber));
+    for (const rows of [tests, sets]) {
+      assert.equal(new Set(rows.map(q => q.questionId)).size, 200);
+      assert.ok(rows.some(q => /defibrillator/i.test(q["option" + q.correctAnswer]) && /AED/.test(q.explanation)));
+      assert.ok(rows.some(q => /adult/.test(q.question) && /5 to 6/.test(q["option" + q.correctAnswer])));
+    }
+    assert.match(EXAM_FACTS[id].rows.find(r => r.label === "First aid").value, /CPR.*AED/);
+  }
+});

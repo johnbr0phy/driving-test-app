@@ -93,3 +93,11 @@ Guidance for 24 confirmed changes covers 30 landing routes. The CSV records the 
 - **Owner access or detail.** Confirm CBR pricing for A and B, NFA notice I-26-21 before quoting new day counts, and specific AQA maths paper changes before adding format claims. Do not copy FINRA periods onto Series 3.
 - **Final specifications or agency dates.** Await the final Massachusetts CNA roll-out, SIA role specifications and dated NASAA advertising update. Retain regional and exam-language exceptions.
 - **Content comparison.** The CCA AI tasks, CPA examples, SC-200 objectives, new CCSE manual, state producer law outlines and future payroll figures still need scoped, sourced review. The review queue remains at 706 scoped unchanged, 208 changes, 226 unknown and 98 source blocked. A confirmed change may be fully reflected on a page or may concern administration only.
+
+## Question repairs, December 27
+
+Independent readers checked nine California notary fee questions against the 2027 workbook, three R-410A installation questions against 40 CFR 84.54 and two UK first aid questions against DVSA guidance. Both theory banks retain their adult CPR questions. The new AED questions replace repeated licence and MOT facts. The four banks retain all question IDs and answer positions.
+
+A blind read flagged the timing options for the motorcycle question, missing context in the fee and equipment questions and a clue in the deposition totals. The revisions passed a fresh read. The final options-only review found 3 correct choices out of 14, all among 9 guesses. No surface clue identified a key. One blind answer used the earlier $44 deposition total. The Secretary of State confirms the $59 maximum from January 1, 2027.
+
+Four English pages now qualify for Updated. The shared state facts changed only for California notary. All 251 previously reviewed state fact entries matched their prior values. The DMV warnings remain pending separate verification.

@@ -1,0 +1,63 @@
+{
+  "bank": "data/uk-motorcycle-theory-questions.json",
+  "sources": "tools/intl/ukmoto/sources.md",
+  "items": {
+    "UKMOTO-DOC-006": {
+      "author": "uk-first-aid-author",
+      "citations": [
+        {
+          "claim": "The helper should fetch a defibrillator while the other rider gives CPR. Use the device as soon as it arrives.",
+          "url": "https://www.gov.uk/government/news/new-theory-test-questions-aim-to-boost-cardiac-arrest-survival-rate",
+          "edition": "DVSA first aid update, 13 August 2025",
+          "locator": "If you think somebody has gone into cardiac arrest",
+          "quote": "If there is someone with you, ask them to find an AED and use it as soon as you can."
+        },
+        {
+          "claim": "AED means automated external defibrillator.",
+          "url": "https://www.gov.uk/government/news/new-theory-test-questions-aim-to-boost-cardiac-arrest-survival-rate",
+          "edition": "DVSA first aid update, 13 August 2025",
+          "locator": "Theory test question bank changes",
+          "quote": "automated external defibrillators (AEDs)"
+        },
+        {
+          "claim": "Call 999 for emergency help.",
+          "url": "https://www.gov.uk/guidance/the-highway-code/annex-7-first-aid-on-the-road",
+          "edition": "The Highway Code, 22 October 2025",
+          "locator": "Annex 7, section 2, Get help",
+          "quote": "Get someone to call the appropriate emergency services on 999 or 112 as soon as possible."
+        },
+        {
+          "claim": "Start chest compressions and keep giving CPR while help is on the way.",
+          "url": "https://www.gov.uk/guidance/the-highway-code/annex-7-first-aid-on-the-road",
+          "edition": "The Highway Code, 22 October 2025",
+          "locator": "Annex 7, section 4, Breathing",
+          "quote": "If there are no signs of breathing, start CPR."
+        },
+        {
+          "claim": "Continue CPR while another person fetches the AED.",
+          "url": "https://www.gov.uk/guidance/the-highway-code/annex-7-first-aid-on-the-road",
+          "edition": "The Highway Code, 22 October 2025",
+          "locator": "Annex 7, section 4, Breathing",
+          "quote": "Don’t stop until the casualty starts breathing again or a medical professional takes over."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "6d3fd443c89f5d6ff2fa78c7cebca1dc5c5390770cea902e308734b4c0803d09",
+        "reviewer": "finalsource",
+        "reason": "DVSA includes motorcycle candidates in the first aid update for 2026. With 999 called and a rider continuing CPR, the helper should bring the AED and use it promptly. A heart monitor only monitors rhythm, and the oxygen mask and resuscitation bag assist breathing. None fulfils the AED role assigned to the second rescuer.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-26",
+      "documents": {
+        "https://www.gov.uk/government/news/new-theory-test-questions-aim-to-boost-cardiac-arrest-survival-rate": "0a35af9e09850ab4e26e6f326743af7ba13536e5f94c4df5f7d2cb1d939a426d",
+        "https://www.gov.uk/guidance/the-highway-code/annex-7-first-aid-on-the-road": "b410c1d38fbba87fd7876b6cfd57ff8c56fc21e994d28f1929c6c73253d199e1"
+      }
+    }
+  }
+}

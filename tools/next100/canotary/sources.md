@@ -12,7 +12,7 @@ From the official pages below, original source date 2026-12-02. These rows feed 
 
 | Fact | Value | Source |
 |---|---|---|
-| Notary fees | Fee limits change on January 1, 2027. Some practice answers still use the 2026 limits. Check page 54 of the 2027 state workbook. | https://notary.cdn.sos.ca.gov/forms/notary-education-sample-workbook-2027.pdf#page=54 (fee notice checked 2026-12-26) |
+| Notary fees | Fee limits change on January 1, 2027. The 2027 practice questions use the maximum fees on page 54 of the state workbook. | https://notary.cdn.sos.ca.gov/forms/notary-education-sample-workbook-2027.pdf#page=54 (fetched 2026-12-27) |
 | Exam provider | CPS HR Consulting, the only organization contracted by the Secretary of State | CPS HR "Notary Exam Information", https://cpshr.us/services/california-notary-exam-2/notary-exam-information/ |
 | Format | 45 multiple-choice items (40 scored, 5 not scored), one hour, closed book, proctored | CPS HR "Notary Exam Information" and FAQ |
 | Content areas | Misconduct and fees 15, notarial acts and documentation 12, administrative procedures 5, identification and subscribing witnesses 4, immigration and foreign language 4 (scored items) | CPS HR "Notary Exam Information" |
@@ -21,6 +21,27 @@ From the official pages below, original source date 2026-12-02. These rows feed 
 | Results | About 15 to 20 business days | CPS HR "Notary Exam Information" |
 | Required course | Six-hour approved course (three-hour refresher for renewals); proof of completion valid two years | Secretary of State "Complete Approved Education", https://www.sos.ca.gov/notary/checklist/complete-approved-education |
 | Study source | All questions are based on the Notary Public Handbook (Government Code 8201(a)(4)) | Secretary of State "Notary Public Handbook 2026", https://www.sos.ca.gov/notary/handbook |
+
+## January 1, 2027 fee schedule
+
+- California Secretary of State, *Functions and Duties of a California Notary Public*, 2027
+  [workbook](https://notary.cdn.sos.ca.gov/forms/notary-education-sample-workbook-2027.pdf#page=54),
+  fetched 2026-12-27. Page 54, Part C, section 1 sets the maximums for CANOT-FEE-001
+  through 007 and 029 through 030. Each question specifies when the new fees apply.
+  Pages 51 and 52 retain the separate $15 per person per set of immigration forms.
+- California Legislature, [AB 1597, chapter 39, section 2](https://leginfo.legislature.ca.gov/faces/billNavClient.xhtml?bill_id=202520260AB1597),
+  fetched 2026-12-27. The amendment to Government Code 8211(a), (b), (c) and (e) sets
+  $20 per signature acknowledged, $20 per person for the oath and jurat together,
+  $35 per deposition plus $12 each for the witness oath and certificate, and $20
+  for certifying a power of attorney copy.
+- Secretary of State, [November 2026 Notary Newsletter](https://notary.cdn.sos.ca.gov/forms/notary-newsletter-november-2026.pdf#page=1),
+  fetched 2026-12-27. Page 1 confirms the change date and both schedules. Its separate
+  oath and jurat rows do not authorize two charges for one jurat.
+- California Legislature, [Government Code 8211](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?sectionNum=8211.&lawCode=GOV)
+  and [8223](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=GOV&sectionNum=8223.),
+  fetched 2026-12-27. The earlier fee schedule in the 2026 handbook applies through
+  December 31, 2026. Section 8223(b) still permits separate charges for notarial acts
+  related to the forms.
 
 ## Outline (content areas and weights)
 
@@ -95,8 +116,46 @@ From the official pages below, original source date 2026-12-02. These rows feed 
   not perform it under current law. Only that present-day rule is tested.
 - Live Scan and county recording fees, processing times, office addresses and phone numbers,
   office-holders: they change. The statutory maximum notary fees and civil penalty ceilings
-  are tested as printed in the 2026 handbook because they are fixed by statute and are a named
-  exam area; a change in the handbook means a rebuild.
+  are a named exam area. The dated fee questions use the 2027 workbook.
 - The long reprint of Code of Civil Procedure 2093 on retired judges and shorthand reporters,
   Gov Code 8216 (release of surety) and 8222 (injunctions): outside a notary's own duties.
 - Details in the Disciplinary Guidelines booklet (not reprinted in the handbook).
+
+```source-review
+[
+  {
+    "kind": "exam",
+    "topic": "California Notary Public examination, misconduct and fees",
+    "authority": "https://cpshr.us/services/california-notary-exam-2/notary-exam-information/",
+    "crossCheck": "https://www.sos.ca.gov/notary/checklist/take-exam",
+    "edition": "CPS HR candidate information and Secretary of State exam checklist, December 2026",
+    "checked": "2026-12-27",
+    "effective": null,
+    "outcome": "confirmed",
+    "finding": "CPS HR includes handbook updates and 15 scored items on misconduct and fees. The Secretary of State confirms the handbook and passing score of 70. Neither page specifies a new outline start date."
+  },
+  {
+    "kind": "law",
+    "topic": "California notarial fee transition",
+    "authority": "https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?sectionNum=8211.&lawCode=GOV",
+    "crossCheck": "https://leginfo.legislature.ca.gov/faces/billNavClient.xhtml?bill_id=202520260AB1597",
+    "edition": "Government Code 8211, AB 2217 and scheduled replacement under AB 1597",
+    "checked": "2026-12-27",
+    "effective": "2017-01-01",
+    "until": "2027-01-01",
+    "outcome": "confirmed",
+    "finding": "The earlier limits still apply in December 2026. Only questions set on or after January 1, 2027 use the enacted replacement rates in AB 1597."
+  },
+  {
+    "kind": "guidance",
+    "topic": "Published schedule for California notarial services from January 1, 2027",
+    "authority": "https://notary.cdn.sos.ca.gov/forms/notary-education-sample-workbook-2027.pdf#page=54",
+    "crossCheck": "https://notary.cdn.sos.ca.gov/forms/notary-newsletter-november-2026.pdf#page=1",
+    "edition": "2027 Secretary of State workbook and November 2026 Notary Newsletter",
+    "checked": "2026-12-27",
+    "effective": null,
+    "outcome": "confirmed",
+    "finding": "Both publications announce the January 1, 2027 fee schedule. The workbook and amended statute specify a single combined fee for administering the oath and executing the jurat."
+  }
+]
+```

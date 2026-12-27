@@ -16,7 +16,7 @@ import { examOffers } from "@/lib/examSeo";
 const siteUrl = SITE_URL;
 const path = "/fortianalyzer-analyst-practice-test";
 
-const title = "Free FortiAnalyzer Analyst Practice Test 2027 - NSE 5 Exam Prep";
+const title = "Free FortiAnalyzer Analyst Practice Test 2027 - December 2026 Sources";
 const metaDescription =
   "Practice for Fortinet NSE 5 FortiAnalyzer 7.6 Analyst with 200 original questions on logs, FortiView, incidents, playbooks and reports. Start free.";
 const description =
